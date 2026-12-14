@@ -332,4 +332,32 @@ What is the goodness in it?
 - *idhu kANminE* – Another explanation – as said in thiruvAimozhi 7.3.1 “*veLLaich churisangodAzhi Endhith thAmaraik kaNNan en nenjinUdE, puLLaik kadAginRa ARRaik kANIr*” (lotus eyed emperumAn‘s riding his garuda in my heart, holding his white curved conch), the friend is showing the form that is shining in her (parAnkuSa nAyaki‘s) heart, “Whether you give the remedy I suggested to her or not; if done in the proper way, you can see the result now”. In this explanation, the pAsuram ends with “*nanREyil peRum*” and “*idhu kANminE*” will be considered as a separate sentence.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திசைக்கின்றதே யிவள் நோயிது மிக்க பெருந்தெய்வம், இசைப்பின்றி நீரணங்காடும் இளந்தெய்வம் அன்றிது, திசைப்பின்றியே சங்கு சக்கரமென்றிவள் கேட்க, நீர் இசைக்கிற்றிராகில் நன்றேயில் பெறுமிது காண்மினே. Verse. This disease of hers deranges [her] — it is [wrought by] a mighty, great Divinity; it is not [the work of] a callow [petty] deity, for which you go dancing the deity-dance (aṇaṅkāṭu) out of tune. Without being [yourselves] deranged, if you would [but] utter, so that she may hear, “the conch! the discus!” — then well [and good], she may be had. Behold this! Commentary. (திசைக்கின்றதே) You know nothing at all of her disease. This disease came from a mighty, great Divinity (perun-teyvam). It is not wrought by a petty deity (kṣudra-daiva-kṛta), for whose [propitiation] you stand dancing the deity-dance in [ways] unbefitting (visadṛśa). If [it be asked] “what is its remedy?” — without being deranged, hearing what [any] speakers say, if you will [but] utter, so that she may hear, “the conch! the discus!” then indeed she may be had [made well]. Even now, this truth may be seen proved [before your eyes] (pratyakṣī) — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+திசைக்கின்றதேஇவள்நோய் இதுமிக்கபெருந்தெய்வம்
+இசைப்பின்றி நீரணங்காடும் இளந்தெய்வமன்றிது
+திசைப்பின்றியே சங்குசக்கரமென்றிவள்கேட்க நீர்
+இசைக்கிற்றிராகில் நன்றேயில்பெறுமிதுகாண்மினே.
+
+**IAST transliteration**
+
+ticaikkiṉṟatēivaḷnōy itumikkaperunteyvam
+icaippiṉṟi nīraṇaṅkāṭum iḷanteyvamaṉṟitu
+ticaippiṉṟiyē caṅkucakkarameṉṟivaḷkēṭka nīr
+icaikkiṟṟirākil naṉṟēyilpeṟumitukāṇmiṉē.
+
+**Verse translation:** This illness throws her into confusion, for it comes from the Great Divinity! It is not a visitation by some insignificant spirit whose name you thoughtlessly chant while dancing. If, without confusion, you can sing in her hearing of the conch and discus, it will be well: behold, her body will survive.
+
+**Commentary — introductory note:** The illness cannot be removed by propitiating petty deities. Instead, if they speak of the Supreme Lord without agitation, the girl can be saved.
+
+**Commentary — detailed explanation:** “Her illness has bewildered you”: you do not comprehend what she suffers. It was caused by the Supreme Deity, not by the paltry deity whose possession-dance you conduct without reason. “Without distraction” means without delusion. “If you can sing” means if you are capable of uttering the Lord's attributes and names. “Her body will recover” means that she will remain alive; *il* here denotes the body.
+</details>
 </details>

@@ -337,4 +337,9 @@ emperumAn mercifully arrives and has my heart as his residence and cares for my 
 ऎंबॆरुमान्  दयतो ना वद्दकु वच्चि ना हृदयान्नि अतनि निवासंगा मार्चुकुनि नन्नु संरक्षिंचि पोषिस्तुन्नाडु मरियु परमपद निवासितुल संरक्षणनु वृद्दि चेस्तुन्नाडु; ई प्रपंचानिके अतडु प्रथम तल्लि मरियु तंड्रि वंटिवाडु; समस्थ लोकालनु तन कडुपुलो दाचुकॊनि रक्षकत्वमु वहिस्तुन्नाडु. अटुवंटि अनंत कोटि गुणालुन्न ऎंबॆरुमान्,  कैंकर्य रूपमुगा वेदानुसारंगा नीजायती परुलचे निरंतरमु  भगवत् आराधनलु अंदुकुंटू श्रीवरमंगळ नगर्लो निवासुडै उन्नाडु. दयचेसि नन्नु नीनुंडि दूरं चेयवद्दु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வந்தருளி யென்னெஞ்சிடங் கொண்ட வானவர் கொழுந்தே, உலகுக்கோர் முந்தைத் தாய்தந்தையே! முழு ஏழுலகு முண்டாய், செந்தொழிலவர் வேத வேள்வியறாச் சிரீவர மங்கலநகர், அந்தமில் புகழாய்! அடியேனை அகற்றேலே. Verse. O tender shoot of the celestials, who came graciously and took my heart for [your] dwelling! O primal mother-and-father of the world! O you who swallowed the whole seven worlds! O you of endless glory [in] Śrīvaramaṅkalanakar, where the Vedic sacrifices of those of upright action (cen-toḻil) never cease! Do not put me, your servant, [far] away! Commentary. (வந்தருளி) O you who, being the tender shoot of the celestials, [yet] came graciously and took my heart for [your] dwelling! O primal mother-and-father of the world! O supremely compassionate one (parama-kāruṇika) who, setting all the worlds within your sacred belly, protected [them]! O you of the innumerable auspicious qualities (asaṅkhyeya-kalyāṇa-guṇa), enthroned in Śrīvaramaṅkalanakar, whose pair of feet are unceasingly attended (anavarata-paricarita-caraṇa-yugaḷa) by the folk whose essential nature is defined [solely] by [their] delight in service (kaiṅkaryaika-ratitvanirūpaṇīya-svarūpa)! Do not put your servant [far] away — so he says.
+</details>
 </details>

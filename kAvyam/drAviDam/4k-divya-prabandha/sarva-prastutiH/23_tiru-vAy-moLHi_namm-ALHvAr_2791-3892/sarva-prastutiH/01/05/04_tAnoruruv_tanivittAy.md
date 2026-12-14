@@ -396,4 +396,24 @@ See nampiLLai‘s vyAkyAnam.
 - *emperumAnE* – He is my Lord. When a property is slipping way, would the owner leave it? A mother who gives birth to a child after many difficult vrathams (sacrifices etc.), when the boy grows up and says “I want to go overseas”, can she bear that? Similarly, when I was suffering long time in this samsAram without knowledge, he is the one who gave me true knowledge and made me realise who I am. But if I try to leave him using that knowledge (saying he is supreme and I am very lowly), can he bear it?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+He alone, of one [peerless] form, the unique seed; from Himself the three [gods] as the first, and the many celestials and sages, and all else besides, He became; He who brings forth a vast expanse of water within Himself and sleeps within it; the Lord of the celestials, the great Wondrous
+
+One, the Lord of Vaikuṇṭha — my Lord! (Thānoruruvē) Having extolled His condescension, the Āzhwār reflects: this sauśīlya of our Lord — possessed of both glories, the retinue of sport and the retinue of enjoyment — could not be established (siddha) unless He united with one utterly base as I. Therefore, for the very sake of establishing His quality of condescension, I will henceforth render Him every kind of service, to the very end of my being, he says. TRANSLATOR’S NOTE The pivot of the whole decad. The Āzhwār’s earlier logic (‘my baseness disgraces Him’) is turned inside out: precisely his baseness is the occasion for the Lord’s condescension to shine. If God’s sīla is real, it needs a lowly object to be ‘established’ — and so the devotee must let himself be served,  must  offer  service,  for  God’s  own  glory. Self-reproach flowers into self-offering.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He is Himself the solitary form and unique seed, and He is all beings—beginning with the three [great gods], the immortals, sages, and every other thing. He brings forth a great ocean and reposes within it: that wondrous Lord of the heavens, Vaikuṇṭha's Lord, is my own Master.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the fourth verse he regains composure: “He who needs nothing and yet undertook the many labours of creation and the rest to claim me will not abandon me through His *sauśīlya*, even should I say, ‘I am not fit.’”
+
+**Vyākhyāna:** “He is Himself ...”: He Himself is all three kinds of cause—efficient (*nimitta*), material (*upādāna*), and auxiliary (*sahakārin*)—in bringing forth all things, beginning with the three great gods associated with Him and including gods, animals, plants, and immovable beings. “In Himself” may also mean “in His own will.” He brings forth by His resolve the single vast ocean and graciously rests within it. Although He is Vaikuṇṭha's Lord and Master of the immortals, He has made Himself my Master and me His servant, endowed with astonishing *sauśīlya*, so that escape from Him is impossible.
+</details>
 </details>

@@ -319,4 +319,22 @@ What is the reason for such mercy of emperumAn?
 - *nArAyaNanAlE* – Disregarding his own supremacy, not giving up even those who don’t accept him – since he is the one with vAthsalyam (motherly forbearance). Instead of saying “*samithai pAdhi sAvithri pAdhi*” (Half samith (wooden blocks/sticks used in fire sacrifices) and Half sAvithri (gAyathri manthram), it is purely out of bhagavAn‘s nirhEthuka krupai (unconditional grace) \[brahmAchAris while performing samithAdhAnam, need to recite gAyathri manthram 1008 times and also place 1008 samith in the hOmam – it cannot be substituted by half count of manthram and samith. Similarly, this can be accomplished only by unconditional grace – not based on the combination of jIvAthmA‘s self effort and his mercy\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கேசவன் தமர் கீழ்மேலெமரேழெழு பிறப்பும், மாசதிரிது பெற்று நம்முடை வாழ்வு வாய்க்கின்றவா, ஈசனென் கருமாணிக்கமென் செங்கோலக் கண்ணன் விண்ணோர் நாயகன், எம்பிரானெம்மான் நாராயணனாலே. Verse. The folk of Keśava — my people for the seven-times-seven births below and above — how splendidly we have gained this great good fortune, and how our life prospers! — through Nārāyaṇa: the Lord (Īśa), my dark-sapphire, my scarlet-and-lovelyeyed Kaṇṇaṉ, chief of the celestials, my Benefactor, my Master. Commentary. (கேசவன் தமர்) Through Nārāyaṇa — who is Lord of all (sarveśvara), possessed of the auspicious qualities beginning with unsurpassed beauty, chief of the never-wearying immortals, and my Master — all who are connected with me in any way whatsoever, whether directly or through a chain of relation (sākṣād vā paramparayā vā), have become sole enjoyers of the Lord (bhagavad-eka-bhoga). It is through that connection that the glory of Śrīvaiṣṇavahood (śrīvaiṣṇava-śrī) — whose mark is having the Lord as one's sole enjoyment — flourishes for us — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Keśava's own people are all my relations, seven generations below and above! How splendidly we have gained this great fortune, and how our prosperity has come to fruition—through Nārāyaṇa, the Lord, my dark jewel, my splendid Kṛṣṇa, Master of heaven, our Benefactor and our own Lord!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Rejoicing that the Lord has become deeply attached even to the Āḻvār's relatives, he says that this demonstrates the magnitude of His personal acceptance of him.
+
+**Vyākhyāna:** “Keśava's own people, my seven-times-seven relations above and below”: All who are related to me for seven generations earlier and later have become accepted possessions of the Lord (*bhagavat-parigraha*). “Having obtained this great distinction”: they obtained the splendid dignity of being Keśava's people; alternatively they received the Lord's grace unexpectedly and without any other cause. “How our prosperity has come to fruition!”: how marvelously our good fortune grows! It is by Nārāyaṇa, tender toward His dependants (*āśrita-vatsala*), who took me into service just as He takes into service the tireless immortals.
+</details>
 </details>

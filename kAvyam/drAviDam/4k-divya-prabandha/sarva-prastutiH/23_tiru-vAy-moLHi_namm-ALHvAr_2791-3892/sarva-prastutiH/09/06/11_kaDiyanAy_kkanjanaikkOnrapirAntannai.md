@@ -266,4 +266,13 @@ See nampiLLai‘s vyAkyAnam.
 - *nAsam kaNdIrgaL em kAnalE* – The samsAra which is the root-cause for birth will also be finished. kAnal – mirage. Instead of taking birth here anymore, they will enter where bhagavAn’s qualities can be enjoyed to the full satisfaction.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கடியனாய்க் கஞ்சனைக் கொன்ற பிரான் தன்னைக்
+
+கொடிமதிள் தென்குருகூர்ச் சடகோபன் சொல் வடிவமையாயிரத் திப்பத்தினால் சன்மம் முடிவெய்தி நாசங்கண்டீர்கள் எங்கானலே. Verse. On that Lord, the fierce one (kaḍiyaṉ) who slew Kaṃsa — [as sung by] Caṭakōpaṉ of southern Kurukūr of banner-decked ramparts — by these ten of the well-formed thousand, [your] birth (sanmam) shall reach its end: behold [it] destroyed, O our seashore-grove [i.e. birth's wilderness]! Commentary. (கடியனாய்) These ten, [sung] on him whose nature it is — even when he does any deed for his dependents (āśrita) — to do it thus, beyond all measure (atimātra), will remove, together with its cause (sakāraṇa), our transmigration (saṃsāra), which is an obstacle to the experience of the Lord (bhagavadanubhava-virodhi) — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 9 . 7 திருவாய்மொழி ஒன்பதாம் பத்து Ninth Pattu · Decade 7
+</details>
 </details>

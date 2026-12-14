@@ -365,4 +365,22 @@ See nampiLLai‘s vyAkyAnam.
   - *ivvANudhalE (ivvAL nudhalE)* – having a shining forehead. She is going through such suffering which those who become attracted to her will go through. Are you staying away from her thinking that you can create someone like her if she dies? Are you planning to create (someone like her) again as said in thaiththirya upanishadh nArAyaNavalli “*dhAthA yathApUrvamakalpayath*” (brahmA created like it was present in previous times (before praLayam))? The signs of the union you had with her in “*Unil vAzhuyir*” has still not disappeared. Just like one who was destroyed by arrows and one who drowned in water will be clearly identified, she is suffering due to separation from emperumAn who has abundance of auspicious qualities.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆடியாடி யகம் கரைந்து, இசை பாடிப்பாடிக் கண்ணீர் மல்கி, எங்கும் நாடிநாடி நரசிங்கா வென்று, வாடி வாடு மிவ்வாணுதலே. Verse. Dancing and dancing, melting within; singing and singing songs, her eyes brimming with tears; searching and searching everywhere, crying “O Narasiṃha!” — this bright-browed girl wilts and withers away. Commentary. (ஆடியாடி) Unable to sustain herself in the anguish of separation from the Lord, she sang and danced upon his qualities and deeds for her own solace; but when even that brought her no comfort (āśvāsa) and only deeper dejection (avasāda), she reflected, “Now I cannot bear up unless I behold him,” and, searching for him everywhere, called out, “O you whose nature it is to appear at once (sahasaiva) in the dire straits of those who resort to you!” — so the foster-mother laments: “This brightbrowed girl has withered utterly away, withered past all recovery even were she now to behold him.”
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Dancing and dancing, melting inwardly, singing and singing with overflowing tears, seeking everywhere and crying “Narasimha!”, this fair-browed girl wastes away and wastes away.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Her mother grieves: “She is wasting because the One who came as Narasiṃha and rescued Prahlāda from danger does not now come to her aid.”
+
+**Vyākhyāna:** “Dancing and dancing”: Her repeated movements, caused by excessive distress, are nevertheless captivating; alternatively, the repetition expresses the intensity of her trembling. Compare the quotation “like a mother dancing” (नृत्यन्तीमिव मातरम्; *nṛtyantīm iva mātaram*). “Melting within”: the extraordinary misery has utterly enfeebled her inner faculties (*antaḥkaraṇa*). “Singing and singing”: the words in which she expresses her inability to endure become a song. “Overflowing” means becoming abundant. “Seeking everywhere”: Thinking that He surely cannot fail to come in this state of complete distress, she searches repeatedly in every place. Not finding Him, she wastes away still further. “This lovely-browed girl”: She possesses a beautiful forehead. Her mother grieves to think that He remains silent even while such beauty is being destroyed.
+</details>
 </details>

@@ -375,4 +375,22 @@ When questioned as to what is the benefit which you got?
 - *ennudaith thOLiNaiyAnE* – He stayed on my shoulder like staying on garudAzhwAr’s shoulder.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The Wondrous One is within my heart — and for all others too, that same is His way; the body and the soul are Himself; the wind and the fire are He; far [from the hostile], near [to devotees], beyond the reach of any mind; the pure One, the bewilderer, the deluder — He is [now] upon my two shoulders. (Māyan) He who is the Self (ātman) of the bodies of gods and the rest, of the souls (jīvas) dwelling within them, and of the elements; easy of access to His devotees (āśrita-sulabha), yet ungraspable ground (abhūmi) to the non-devotees — so ungraspable that, however exalted such [non-devotees] be, He lies beyond even their minds — when His sitting upon my chest became agreeable to me,  being  One  whose  sole  purpose  is  union (saṃśleṣaika-prayojana), and having by His qualities and deeds melted me and taken away my [very] senses, then, just as He sits upon the sacred shoulder of Garuḍa, He mounted and sat upon my shoulder. Has He done this for anyone else? Such is the ardour (abhiveśa) He bears toward me, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The wondrous Lord is in my heart—He is the body and life of everyone else, wind and fire and all the elements. Remote yet near to all, beyond any mind, pure yet causing bewilderment, He dwells upon my two shoulders.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the sixth verse he says that it is a singular excess of grace toward him that the Lord, the Self within all things, difficult for non-devotees to reach but accessible to devotees, has come and become his very pair of shoulders.
+
+**Vyākhyāna:** “Would anyone else have obtained this?” The sense of “that, too, for anyone else” is: has anyone obtained the great good I have obtained? “Body and life ...”: He is the indwelling Self of all bodily forms, such as those of gods, and of the selves who inhabit them; He is also the indwelling Self of earth and the other elements from which the world is formed. “Wind and fire” stand for all five elements. “Far and near ...”: He is exceedingly remote from non-devotees but exceedingly accessible to those who seek Him. However great their worldly knowledge, He causes non-devotees to be confused through doubt and erroneous understanding, so that they cannot know Him.
+</details>
 </details>

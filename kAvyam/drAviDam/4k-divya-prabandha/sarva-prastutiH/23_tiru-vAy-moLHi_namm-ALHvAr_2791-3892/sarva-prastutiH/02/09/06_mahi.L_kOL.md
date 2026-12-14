@@ -279,4 +279,22 @@ When asked by emperumAn “Whatever you have said is done by me! What should I d
 - *magizh koL* … – you should make my heart become joyful by experiencing you; you should make the same to my speech too; my actions should become loving service to you; I too should exclusively experience you and feel blissful; you should arrive here for me to experience you always.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மகிழ்கொள் தெய்வ முலோகம் அலோகம், மகிழ்கொள் சோதி மலர்ந்த வம்மானே, மகிழ்கொள் சிந்தை சொல் செய்கை கொண்டு, என்றும் மகிழ்வுற்றுன்னை வணங்க வாராயே. Verse. O Lord who, [as] the joy-bringing divine [cause], put forth the world and the nonworld [of enjoyment], your radiance blossoming in delight! Come, that with heart, word, and deed full of joy I may for ever, rejoicing, worship you. Commentary. (மகிழ்கொள்) O you who, out of supreme compassion (parama-kāruṇya), put forth all this world! You must come, so that with all my faculties (sarva-karaṇa), at all times, having as my sole nature the experience of you (tvad-anubhavaika-svabhāva), I may experience you — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O blossoming Lord who created gods full of joy, conscious and unconscious worlds, and the rejoicing lights of sun and moon! Come, so that with joyful mind, speech and bodily action I may always worship You in happiness.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** As You created the gods and the various other entities, establishing each with its own fixed nature, similarly enable me, with mind, speech and body filled with love, to enjoy You in loving delight forever.
+
+**Vyākhyāna:** “With joy” means endowed with bliss. “World and not-world” refers respectively to conscious and nonconscious entities (*cit* and *acit*). “Light” means the sun, moon and other luminaries. “Blossoming Lord” is the Supreme Lord who brought them all into being. Thus the prayer is for a life of willing worship in every faculty, not a separate possession of a heavenly world.
+</details>
 </details>

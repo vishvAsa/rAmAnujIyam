@@ -312,4 +312,22 @@ See nampiLLai‘s vyAkyAnam.
 In the ne xt article we will enjoy the next pAsuram.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நொந்தாராக் காதல் நோய் மெல்லாவி யுள்ளுலர்த்த, நந்தா விளக்கமே நீயுமளியத்தாய், செந்தாமரைத் தடங்கண் செங்கனிவா யெம்பெருமான், அந்தாமத் தண்டுழா யாசையால் வேவாயே. Verse. O unfading lamp, you too are to be pitied! — while the unslaked affliction of love, never ceasing though endured, dries up your tender inner life. Have not you too come to burn in the fire that is longing for the cool, beautiful tuḷasī of my Lord, he of the wide red-lotus eyes and the red ripe-fruit lips? Commentary. (நொந்தாரா) O unfading lamp! You, who were not fit to endure such suffering — like me, though you experience it through the whole expanse of time, the unslaked affliction of love dries up your tender inner life, so that you too have come to burn in the great fire (mahāgni) that is longing, within the cool beautiful tuḷasī, for my Lord of the wide red-lotus eyes and the red ripe-fruit lips — is it not so? — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O never-extinguished lamp! When the relentless sickness of love dries up my delicate life within, you too are pitiable. Are you burning in desire for the lovely cool tulasī garland of our Lord with great red-lotus eyes and red fruit-like lips?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Driven back into her mansion by her inability to endure, she sees a lamp burning there. Supposing that it burns with anguish from separation from the Lord, she wonders whether it too has suffered as she has.
+
+**Vyākhyāna:** “As my delicate life dries within”: The malady of love, which torments without interruption, dries up every remaining trace of moisture within the self already weakened by recollecting the Lord's qualities. O lamp which continues burning without interruption, you too are in this condition, not I alone! “You are pitiable”: how tender and dear you are. “With great red-lotus eyes”: Has remembrance of His gracious treatment tormented you with yearning? With large sacred eyes like newly blossomed red lotuses He casts His glance, comforts His beloved, takes the garland from her divine shoulder and places it upon His own. Is it desire for the favour He thus bestows, and for His cool garland, that makes you burn?
+</details>
 </details>

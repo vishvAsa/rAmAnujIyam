@@ -227,4 +227,11 @@ When asked “Certainly AzhwAr will see him one day; now, what is the reason to 
 - *em kOvalar kOvE* – Just as you incarnated as krishNa and became easily approachable for the cowherd clan, you arrived in thirunAvAy and became easily approachable for me!
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கண்டே களிக்கின்ற திங்கென்று கொல் கண்கள்? தொண்டே யுனக்கா யொழிந்தேன் துரிசின்றி வண்டார் மலர்ச் சோலைகள் சூழ் திருநாவாய் கொண்டே யுறைகின்ற எங்கோவலர் கோவே!. Verse. When shall it be that [my] eyes exult, beholding [you]? Without flaw (turicu iṉṟi), I have become purely servitude to you. O King of our cowherds, who take Tirunāvāy — girt by flower-groves thick with bees — [as your dwelling] and abide [there]!
+
+Commentary. (கண்டே) O King of cowherds who, for my sake, take Tirunāvāy as [your] temple and stand [there]! When shall it be that my eyes — [I] who bear toward you a love that seeks no other end (ananya-prayojana-sneha) — behold you at Tirunāvāy and exult? — so he says.
+</details>
 </details>

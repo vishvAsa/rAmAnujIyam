@@ -266,4 +266,11 @@ See nampiLLai‘s vyAkyAnam.
 - *nedumARku adimai seyya nErpattAr* – This means “those who recite these pAsurams, will get to engage in AzhwAr‘s activities \[of singing emperumAn\]”. nErpadugai – to be spoken about; implies, they are spoken about. Thus, with this pAsuram, AzhwAr explained the true nature of sarvESvara, the true nature of self, the greatness of this prabandham which reveals about these aspects and the greatness of the result which is attained by those who recite this decad.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நேர்பட்ட நிறை மூவுலகுக்கும் நாயகன் தன்னடிமை, நேர்பட்ட தொண்டர் தொண்டர் தொண்டர் தொண்டன் சடகோபன், சொல் நேர்பட்ட தமிழ்மாலை யாயிரத்துள் இவை பத்தும் நேர்பட் டாரவர், நேர்பட்டார் நெடுமாற்கடிமை செய்யவே. Verse. Of the fitting Tamil garland of a thousand [verses] — the word of Caṭakōpaṉ, servant of the servants of the servants of the servants who have fittingly [attained] service to the Lord (nāyaka) of the full three worlds — those who fittingly [master] these ten too have [thereby] been made fit to do service to Neṭumāl. Commentary. (நேர்பட்ட) Caṭakōpaṉ — who, through the love (prīti) born of experiencing (anubhava) such beauty and other qualities of the Lord (evaṃ-vidha-bhagavat-saundarya-ādi-guṇa), had reached the utmost limit of servitude to the Lord (bhagavac-cheṣatva-kāṣṭhām upagata) — [it is his] word: of the fitting Tamil garland of a thousand, those who fittingly [master] these ten too will obtain [the grace] to do service to Neṭumāl, and [so] flourish — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 8 . 1 0 திருவாய்மொழி எட்டாம் பத்து Eighth Pattu · Decade 10
+</details>
 </details>

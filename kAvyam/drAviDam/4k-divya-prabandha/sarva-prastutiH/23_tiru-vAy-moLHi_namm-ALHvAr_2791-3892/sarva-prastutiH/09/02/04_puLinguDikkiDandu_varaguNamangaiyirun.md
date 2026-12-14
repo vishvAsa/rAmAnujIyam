@@ -302,4 +302,11 @@ See nampiLLai‘s vyAkyAnam.
 - *nI kANavArAyE* – You should come in front of me to let me see you. This is how his dance is. The way he walks placing step by step, resembles the dance of an expert dancer. Once namperumAL (SrIranganAtha) invited piLLai azhagiya maNavALa araiyar and told him “I will walk here; you dance matching my steps” and araiyar replied to that saying “thampirAnE (Oh lord)! Can I dance matching your steps? periyAzhwAr thirumozhi 3.6.4 ‘*kAnagam padi ulAvi ulAvi*‘ (walking around the forest) … – as they heard your highness’ divine flute music, they stopped their songs; they stopped their expert dance on seeing your natural walk; can I compete with you in dance with these inferior limbs?”
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+புளிங்குடிக்கிடந்து வரகுணமங்கையிருந்து வைகுந்தத்துள்நின்று தெளிந்தஎன் சிந்தையகங்கழியாதே என்னையாள்வாய் எனக்கருளி நளிர்ந்த சீருலகம் மூன்றுடன் வியப்ப நாங்கள் கூத்தாடி நின்றார்ப்ப
+
+பளிங்குநீர் முகிலின் பவளம்போல் கனிவாய் சிவப்ப நீ காணவாராயே. Verse. Reclining at Puḷiṅkuṭi, seated at Varaguṇamaṅgai, standing within Vaikuṇṭha — you who rule me without ever leaving the inner chamber of my cleared [devoted] mind — showing grace to me, that the cool, glorious three worlds together may marvel, and we may dance and stand and shout for joy, come, that I may see [you], your fruit-[red] mouth reddening like coral within a crystal-watered cloud! Commentary. (புளிங்குடி) Just as, by your compassion (kāruṇya), for my sake — reclining at Puḷiṅkuṭi, seated at Varaguṇamaṅgai, standing within Vaikuṇṭha — you rule me [as your slave] without leaving the inner chamber of my cleared mind, so still, by your supreme compassion (parama-kāruṇya), opening your radiant mouth, looking [on me] with your lotus eyes, placing your sacred feet upon my head, and abiding together with Pirāṭṭi — that, beholding this auspicious quality (kalyāṇa-guṇa) and [seeing that] "he has done what the Āḻvār sought," all the world may marvel (vismaya), and we may dance and stand and raise a clamour — come, so that I may see [you] with the redness of your beautiful sacred coral [mouth], like coral within a beautifully-hued cloud (megha)! — so he says.
+</details>
 </details>

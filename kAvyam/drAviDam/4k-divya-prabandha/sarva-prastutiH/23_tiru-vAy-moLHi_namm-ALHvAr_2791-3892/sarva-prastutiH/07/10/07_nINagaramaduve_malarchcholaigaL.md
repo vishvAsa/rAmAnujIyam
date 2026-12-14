@@ -248,4 +248,9 @@ See nampiLLai‘s vyAkyAnam.
 - *anRi maRRu onRu ilamE* – We will not consider anything else as the means and goal.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நீணகரமதுவே மலர்ச்சோலைகள் சூழ் திருவாறன்விளை நீணகரத்துறைகின்ற பிரான் நெடுமால் கண்ணன் விண்ணவர் கோன் வாணபுரம் புக்கு முக்கட்பிரானைத் தொலைய வெம்போர்கள் செய்து வாணனை யாயிரந்தோள் துணித்தான் சரணன்றி மற்றொன்றிலமே. Verse. That long city itself — Tiruvāṟaṉviḷai, girt with flower-groves: the Benefactor who dwells in [that] long city, [tall] Māl (Nedumāl), Kaṇṇaṉ, the King of the celestials, [who,] entering Bāṇa's city (Vāṇapuram), and making fierce wars so that the three-eyed Benefactor [Śiva, his ally] was overcome (tolaiya), lopped off the thousand shoulders of Bāṇa (Vāṇaṉ) — save his refuge (caraṇ) [feet], we have naught else (maṟṟu oṉṟu ilam)! Commentary. (நீணகரமதுவே) That long city (nīṇakaram) called Tiruvāṟaṉviḷai is the supreme goal (parama-prāpya). The means (upāya) to gain it [is] he who graciously stands within it. And he is — being sovereign of the never-wearying immortals, [yet] a great ocean of tender love toward those who resort to him (āśrita-vātsalya-mahodadhi), and, therefore, having come and made [his] sacred descent (avatāra) in Śrī Mathurā for the deliverance of those who resort to him (āśrita-paritrāṇārtha), [and being] one whose sole enjoyment is the destroying of the enemies of those who resort to him (āśrita-virodhinirasanaika-bhoga) — Kṛṣṇa. Save him there is no means (upāya). Take refuge (śaraṇa) in him! — so he says.
+</details>
 </details>

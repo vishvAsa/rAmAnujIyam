@@ -371,4 +371,24 @@ bhagavAn is distinct from chith (sentients) which are unchanging by nature and 
 नित्यमैन  चित् (चेतनुलु) लकि,  निरंतरं विविध रूपाल्लो मारुतू उन्न अचित् (अचेतनुलु) लकि भिन्नमैनवाडु भगवानुडु. काबट्टि, इतर अल्प भौतिकांशाल पट्ल आसक्तिनि विडिचिपॆट्टिन तरुवात, आनंद स्वरूपुडैन भगवानुडिनि भक्तितो आश्रयिंचंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+His nature is neither the non-existent nor the existent [neither matter subtle nor gross];
+
+freed of [all other] attachment, embrace that boundless goodness. (Illadhum) ‘Only if the object said to be worth resorting to is truly better than the material objects said to be worth abandoning can one give up these and cling to that.’ To this: because He — being antithetical to all that is to be shunned and wholly of auspicious nature — is of an essential nature utterly distinct from all these sentient and insentient  beings,  and  is  possessed  of  boundless auspicious  qualities,  He  is  therefore  of  boundless enjoyability (niravadhika-bhogya). Therefore, giving up attachment to those things that are to be shunned, ‘embrace Him,’ he says. TRANSLATOR’S NOTE The verse’s “neither non-existent nor existent” means: God is not to be identified with insentient matter in either its subtle (unmanifest, ‘non-existent’) or gross (manifest, ‘existent’) state. He is a third thing, wholly other and wholly enjoyable — which is precisely what makes exchanging the world for Him a gain, not a loss.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+His essential nature is other than what is called nonexistent and what is called existent. Embrace that limitless excellence, free of all attachment.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the fourth verse he declares the excellence of the object to be embraced.
+
+**Vyākhyāna:** “Other than what is nonexistent and existent”: Unlike unconscious nature, which may be called nonexistent because it does not retain a single form, and unlike conscious selves, called existent because they retain their essential nature, stands His own nature. “Limitless excellence”: How does His nature subsist? It is endowed with innumerable auspicious attributes. Give up worldly attachment and resort to Him. The expression “embrace” suggests that taking refuge in Him is itself delightful.
+</details>
 </details>

@@ -330,4 +330,38 @@ See nampiLLai‘s vyAkyAnam.
 - *emmai* – His lordship is common towards all as mentioned in jithanthA 1.2 “*dhEvAnAm dhAnvAnAm cha sAmAnyamadhidhaivatham*” (Oh the one who is the common lord for dhEvas and asuras!); but bhAgavthas are lords for those who acquired special knowledge as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhi nalam*” (faultless knowledge and devotion) like myself (AzhwAr). When we look at bhagavAn‘s glories, it will overshadow the worldly aspects \[of bhAgavathas\]; As said in mahAbhAratham SAnthi parvam “*dhurAchArOpi …*” (even if he has bad conduct etc., if one is fully faithful to SrIman nArAyaNan who is the cause of everything, he is to be known as faultless), even if a devotee is seen to have certain faults, if he is surrendered to emperumAn, he should be considered as faultless. Why should he be considered faultless when there are faults? As said in the same “*dhurAchArOpi*” SlOkam, “*prabhAvAth paramAthmana:*” (by the greatness of paramAthmA), after being a devotee, if we consider inferior \[due to the faults\], it is equal to considering bhagavAn to be incapable of purifying him. Two dear Sishyas of nanjIyar named vIrap piLLai and pAligaivALip piLLai who were always together, went to a different town, became angry at each other due to a fight and did not talk to each other. Seeing that nanjIyar said to them “Dear sons! only if material wealth and lust are not to be given up, only if bhagavath vishayan is not sufficient / conclusive, a SrIvaishNava can be angry at another SrIvaishNava and avoid talking to him”. Hearing that, they both offered obeisances to nanjIyar and became friendly again.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The Lord [of all]; him of the fragrant tuḷasī-blossom whom earth and heaven praise; my Father-Benefactor of the long golden discus — those, behold, who bow to those able to bow to his feet are, through every recurring birth, the ones who hold me [as theirs]. Commentary. (Nātaṉai) Those, behold, who bow to those able to bow at the feet of the Lord — who is the Lord of all (sarva-svāmin); whose nature it is to give himself equally to all who resort to him, gods, men, and the rest, without regard to their high or low estate (utkarṣāpakarṣa); and who is adorned by Tiruvāḻiyāḻvāṉ (the discus) — those are our masters for ever — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நாதனைஞாலமும்வானமும் ஏத்தும் நறுந்துழாய்ப்
+போதனை* பொன்னெடுஞ்சக்கரத்து எந்தைபிரான்தன்னை*
+பாதம்பணியவல்லாரைப் பணியுமவர்கண்டீர்*
+ஓதும்பிறப்பிடைதோறு எம்மையாளுடையார்களே.
+
+**IAST-style transliteration**
+
+nātaṉaiñālamumvāṉamum ēttum naṟuntuḻāyp
+pōtaṉai* poṉṉeṭuñcakkarattu entaipirāṉtaṉṉai*
+pātampaṇiyavallāraip paṇiyumavarkaṇṭīr*
+ōtumpiṟappiṭaitōṟu emmaiyāḷuṭaiyārkaḷē.
+
+**English translation of the pāsuram**
+
+He is the Lord praised by earth and heaven, garlanded with fragrant tulasī blossoms, our beneficent father bearing the great golden discus. Those who bow to devotees able to bow to his feet are the ones who own and govern me in every birth.
+
+**English translation of the commentary — Avatārikā**
+
+Śrīvaiṣṇavas enchanted by the beauty of the Lord adorned with sacred tulasī are my masters.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The Lord…”: he is naturally everyone’s master. The garland of sacred tulasī draws everyone toward him without distinguishing between those possessed of special knowledge and those without it. Displaying the beauty of the vast luminous divine discus, he has brought me into service. “Those who worship the worshipers”: those who bow, casting off self-importance, to great souls who themselves bow at his divine feet—these are the ones who will govern me in every birth, even births whose name alone ordinarily suggests an unworthy condition. Alternatively, “the births spoken of” are births that the scriptures themselves speak of as undesirable.
+</details>
 </details>

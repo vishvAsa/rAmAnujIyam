@@ -302,4 +302,32 @@ Subsequently, emperumAn’s efforts to kindle such love in AzhwAr, is explained;
 - *kAla chakkaram* – He \[sudharSana chakkaraththAzhwAr\] can turn day into night. thiruvAzhi (divine chakram) which controls time. Also explained as the divine chakram that can eliminate our binding to time. In the dark times as said in SrIvishNu purANam 6.1.41 “… *nArchayishyanthi*” (In the kaliyuga, by the influence of crooked persons, people will stop worshipping vishNu, the sarvESvara) and in the samsAram \[material realm\] which is said as in thiruvAimozhi 10.6.1 “*iruL tharu mA gyAlam*” (this world which gives us ignorance), the divine chakra which drives out the darkness as said in thiruviruththam 33 “*aruLAr thiruchchakkaram*” (the divine chakra which is filled with mercy), which kindles my taste \[towards him\] and keeps me inseparable at his divine feet as he resides inseparable in his hand. chakkaraththAzhwAr will stay in his hand and make everyone fall at emperumAn‘s divine feet.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கண்ணி யெனதுயிர் காதல் கனகச் சோதி முடிமுதலா, எண்ணில் பல்கலன்களும் ஏலு மாடையு மஃதே, நண்ணி மூவுலகும் நவிற்றும் கீர்த்தியு மஃதே, கண்ணனெம்பிரா னெம்மான் கால சக்கரத்தானுக்கே. Verse. The garland is my soul; my love [is his ornament] — beginning with the goldenradiant crown, the countless many ornaments too, and the fitting garment, are that same [love]; and the glory that all three worlds draw near and rehearse is that same [love] — for Kaṇṇaṉ my Benefactor, my Lord, of the [Time-]wheel discus (kāla-cakra). Commentary. (கண்ணி) For Kaṇṇaṉ, who possesses the sacred discus whose nature is to destroy the hostile (pratikūla-nirasana-svabhāva): the sacred tuḷasī that is to be worn upon his feet, his breast, and his shoulders is my soul (ātman); the innumerable divers divine ornaments (asaṅkhyeya-nānā-vidha-divya-bhūṣaṇa), the divine yellow garment fit for him (svocita-divya-pītāmbara), the glory (kīrti) that all the worlds utter in praise, and all else besides — [all these] are my very love (kātal) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கண்ணிஎனதுயிர் காதல்கனகச்சோதிமுடிமுதலா
+எண்ணில்பல்கலன்களும் ஏலுமாடையுமஃதே
+நண்ணிமூவுலகும் நவிற்றுங்கீர்த்தியுமஃதே
+கண்ணனெம்பிரானெம்மான் காலசக்கரத்தானுக்கே.
+
+**IAST transliteration**
+
+kaṇṇieṉatuyir kātalkaṉakaccōtimuṭimutalā
+eṇṇilpalkalaṉkaḷum ēlumāṭaiyumaḥtē
+naṇṇimūvulakum naviṟṟuṅkīrttiyumaḥtē
+kaṇṇaṉempirāṉemmāṉ kālacakkarattāṉukkē.
+
+**Verse translation:** My life is your garland, my love your luminous golden crown, your countless jewels and fit garments; my love is also the praise sung of you throughout the three worlds—O Kṛṣṇa, our benefactor and Lord, who holds the discus of Time!
+
+**Commentary — introductory note:** Each of his states, particularly love, becomes in itself all the ornaments and every accessory of the Lord.
+
+**Commentary — detailed explanation:** The extraordinary coronation crown, the countless divine ornaments, the garment befitting his waist, and the fame lovingly and constantly celebrated throughout the three worlds—all are nothing other than my love. This is for Kṛṣṇa, my Lord and benefactor, who holds in his hand the divine discus which guides the passage of time, and who through the beauty of this form renders me wholly devoted to him alone: the greatest benefit, the condition of belonging to no other.
+</details>
 </details>

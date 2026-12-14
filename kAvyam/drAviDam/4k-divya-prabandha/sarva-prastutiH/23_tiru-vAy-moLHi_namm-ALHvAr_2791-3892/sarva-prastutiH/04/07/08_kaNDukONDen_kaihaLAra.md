@@ -300,4 +300,32 @@ emperumAn says “This is what I was also planning to do. Once you shed this bod
 - *vandhidagillAyE* – AzhwAr is saying that it is not sufficient to just say “*kUviyum koLLAy*” (even after calling, you have not accepted me). You are not coming. This is the aspect I have not attained yet. What is the nature of this? Neither has AzhwAr been freed from this material world; nor has he attained \[eternal\] kainkaryam \[in paramapadham\]; this being the case, how can he say “I have attained this aspect; I am yet to attain this other aspect”? Here, one \[kainkaryam\] is the goal, and the other \[being freed from material bondage\] is ancillary to that goal.  AzhwAr considers to have attained freedom from bondage thinking “As I have said in the beginning itself in thiruviruththam 1 ‘*inninRa nIrmai iniyAmuRAmai’* (I cannot bear this existence in this lowly samsArm) and as he is fully capable \[of liberating me\], this bondage must have been extinguished \[by him\]”; and since AzhwAr cannot sustain himself without being engaged in kainkaryam, and since he has not achieved it \[in paramapadham\] yet, he is longing for that.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கண்டு கொண்டென் கைகளார நின்திருப் பாதங்கள்மேல், எண்டிசையுமுள்ள பூக்கொண்டேத்தி யுகந்துகந்து, தொண்டரோங்கள் பாடியாடச் சூழ்கடல் ஞாலத்துள்ளே, வண்டுழாயின் கண்ணி வேந்தே! வந்திடகில்லாயே. Verse. Beholding and taking [you], to my hands' [full] content, upon your sacred feet [strewing] the flowers of [all] the eight directions, extolling [you], rejoicing and rejoicing, that we, your servants, might sing and dance within the sea-girt world — O King of the bounteous tuḷasī-garland! — you [still] come not. Commentary. (கண்டு கொண்டு) If [it be asked], “If all your transmigratory suffering (sāṃsārika-duḥkha) is [already] gone, for what else, then, do you cry out?” — I cry out because I long: to behold and take you with my eyes, and to my hands' content, upon your sacred feet [strewing] the flowers of [all] the eight directions, to extol [you], rejoicing and rejoicing, and, standing together with the Śrīvaiṣṇavas, to sing and dance. “O King of the bounteous tuḷasī-garland! Though I suffer thus, you do not come graciously” — so he grieves at the Lord — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கண்டுகொண்டென்கைகளார நின்திருப்பாதங்கள்மேல்
+எண்டிசையுமுள்ளபூக்கொண்டு ஏத்தியுகந்துகந்து
+தொண்டரோங்கள்பாடியாடச் சூழ்கடல்ஞாலத்துள்ளே
+வண்டுழாயின்கண்ணிவேந்தே! வந்திடகில்லாயே.
+
+**IAST transliteration**
+
+kaṇṭukoṇṭeṉkaikaḷāra niṉtiruppātaṅkaḷmēl
+eṇṭicaiyumuḷḷapūkkoṇṭu ēttiyukantukantu
+toṇṭarōṅkaḷpāṭiyāṭac cūḻkaṭalñālattuḷḷē
+vaṇṭuḻāyiṉkaṇṇivēntē! vantiṭakillāyē.
+
+**Verse translation:** May I see you, fold my hands to their fullest upon your sacred feet, offer the flowers found in the eight directions, praise you with delight, and join your servants in song and dance! Why will you not come into this sea-surrounded world, O King crowned with beautiful tulasī?
+
+**Commentary — introductory note:** When asked, “What more have we not done for you?” he answers, “You do not come into this world for us your servants to see you, offer every kind of service, and thereby live.”
+
+**Commentary — detailed explanation:** I wish to behold you until my eyes' longing is satisfied and perform service at your supremely enjoyable feet until my hands are filled with it; then, in limitless delight, I wish to sing and dance along with Śrīvaiṣṇavas. “In the ocean-enclosed world”: I desire this service here within saṃsāra itself. “King adorned with tulasī”: you are Supreme Lord and wear the garland that reveals your sovereignty over everything.
+</details>
 </details>

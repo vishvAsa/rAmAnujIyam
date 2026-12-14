@@ -73,3 +73,52 @@ title = "24 निर्विशेषत्वानुमानभङ्ग�
 ॥ वत्सकुलतिलकनृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणी टीकायां चतुर्विंशः समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 24 — Refutation of the Inference That Consciousness Has No Qualities (*Nirviśeṣatvānumānabhaṅgavāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> विभूतिगुणवर्गेण विशिष्टं यमधीमहे ।
+> अप्रतर्क्यविशेषाय तस्मै भगवते नमः ॥
+
+Salutation to that Lord, distinguished by his manifestations and hosts of qualities, whom we meditate upon, whose distinctions transcend conjecture.
+
+The opponent argues: **“Experience is without any determinations, because it is experience. Whatever has determinations is not experience, just as a pot is not. Were experience qualified by determinations, it would be non-experience like a pot.”**
+
+First we ask whether the word **“without determinations”** in the thesis conveys anything beyond what is already asserted by the word **“experience.”** If not, it is merely a repetition and constitutes a defect in debate. If it conveys the absence of every characteristic, is that absence identical with the nature of experience, or something additional? In the first case there is still repetition and the opponent proves only what is conceded; we do not object to naming consciousness by any number of synonyms. In the second case an additional characteristic has been admitted, so absolute absence of determination is lost.
+
+**Objection.** The absence of all distinctions is not a *quality* in the way form and colour are qualities. **Answer.** Does this mean only that it is not a quality of a particular category, or that it does not qualify the subject in **any** manner? Under the first interpretation, the absence still qualifies consciousness in another way. Why is qualification through such a special absence permitted while qualification through positive qualities is rejected? Under the second, the alleged property does not belong to the subject at all; hence the thesis fails by your own admission.
+
+**Objection.** This one determination—the absence of determinations—is allowed because of the force of proof. **Answer.** Do you mean this very inference, or another authority such as revelation? You cannot establish the trustworthiness of the very inference in dispute by citing it as your warrant. And we shall show that scripture does not teach a Brahman utterly free of attributes. If an *absence* is allowed to function as a determination, why reject other determinations? If you reject them because they are positive, that objection applies equally to the presence of a distinguishing absence; if because they lack evidence, you yourselves attempt to prove eternity, self-luminosity and related characteristics by argument.
+
+You might reply that eternity and the like are only transactional and ultimately unreal. Then **absence of determinations**, established by the same sort of transactional argument, must be unreal too. If you gladly accept that result, the rival claims that consciousness is impermanent or possesses determinations can no longer be ruled out on your proposed grounds.
+
+**Objection.** The thesis negates every sort of determination including the very state of “being indeterminate,” through the common concept of determination; there is thus nothing left to dispute. **Answer.** The difficulty is precisely that the proposed predicate no longer belongs to its subject. Does the term “all other determinations” mean *having determinations generally*, or specific ones like taste and colour? Under the first reading, “it is not qualified and it is not unqualified” combines opposites without explaining how a third alternative exists. Under the second, removing taste and colour and the proposed state of indeterminacy still leaves qualities such as omniscience, supported by scripture.
+
+Does the thesis also remove the distinguishing feature invoked as its **reason**, namely “being experience”? If yes, the reason is absent and the proof undermines itself. If not, the reason already qualifies its subject. If you maintain that an empirical reason can establish an ultimately unqualified conclusion, then—as a supposed inference of actual fire from vapour mistaken for smoke, or ornaments made from wealth acquired in a dream—your conclusion has only the standing of its alleged empirical support, and we have no need to defend it as an ultimately valid conclusion. Suppose you invoke accidentally correct inference from a misleading sign. Is its product certainty or doubt? It cannot yield certainty when error remains possible; if it yields doubt, pursuing the same sign again will only establish doubt, not the required decision. The more general issue of attaining reality from unreality is addressed in its own place.
+
+The example of the pot is also defective. You do not admit that the pot has **ultimately real** determinations; therefore it is not an example of something known to possess the predicate's opposite. If you invoke merely unreal determinations to distinguish it, consciousness too has such appearances according to your doctrine, so the reason fails to exclude the contrary. The revised conclusion “free of ultimately real determinations” again lacks the demanded negative example.
+
+Others argue that cognition lacks **perceptible qualities**. That qualification does not help, since the opponent accepts no additional imperceptible qualities, and the same objection to unsupported qualification returns. Parallel proofs employing “being the inner self,” “not being insentient,” or “being luminous” fall under the same criticism.
+
+Next consider the arguments that make *qualities themselves* the subject: “Difference and other attributes cannot belong to experience, because they are apprehended, or because they are attributes, like form and so forth.” If the range includes your own attributes such as eternity, the argument contradicts your admitted doctrine; if you exclude them, they become counterexamples to the alleged universal rule. Saying they are unreal makes the labour of defending them against rivals futile. If they are merely alternative names for the bare nature of awareness, you have lost any reason for disputing with rival systems that accept awareness but deny its alleged eternity. The attempted denial of their impermanence is itself either another unexplained characteristic or only the subject restated.
+
+If “experience” means the experienced, everyday cognition, its distinction from subject, object and the many particular states is established by ordinary cognition, and contradicts your conclusion. If it means the supreme Brahman made known by revelation, scripture describes innumerable genuine qualities in Brahman, again contradicting your conclusion. The *Śrībhāṣya* sums up the refutation by noting that the opponent's alleged proof of a nature without any discernible attribute is **inconclusive in light of eternity, self-luminosity and other very attributes the opponent accepts as established by proof**.
+
+There are also counter-inferences: “Experience possesses determinations, because it is manifest, like a pot”; and “Eternity and similar features are characteristics of awareness, because they are established by evidence as belonging to the experience acknowledged by the opponent.” The objections that these proofs lack negative examples do not hold, since the incoherence of the rival indeterminate thesis itself supplies a defeater, while the opponents themselves had treated pots as appropriate contrasting examples. Our proposed reasons are accordingly stronger.
+
+*Here ends the twenty-fourth vāda, refuting the inference that consciousness is devoid of all determinations.*
+
+**Explanation in simple terms**
+
+The opponent claims that consciousness is real but possesses **no distinguishing features whatever**. Deśika asks: is “featureless” a feature, or is it not? If it is, absolute featurelessness has already failed. If it is not, the word contributes nothing that an inference can prove. The same opponent nevertheless speaks of Brahman as eternal, self-revealing, and uncreated; these too are determinations. Calling them merely “conventional” makes the final inference only conventional. Deśika then explains that the ordinary awareness we experience is demonstrably directed to objects and belongs to a subject, while scripture gives Brahman positive attributes. The chapter is about the logical form of the proof, not simply about preferring the word *saguṇa* to *nirguṇa*.
+
+---
+
+---
+</details>
+
+</details>

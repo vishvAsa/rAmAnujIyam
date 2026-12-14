@@ -331,4 +331,9 @@ Another explanation:
 - *vAnE* … – AzhwAr is saying “the wealth of spiritual and material realms came to me”. Just as one who is attached to worldly pleasures thinks that his object of liking is every wealth in this world, AzhwAr is thinking emperumAn is every wealth for him. As said in thiruvAimozhi 4.3.3 “*un AgamuRRum agaththadakki*” (consumed and enjoyed all your beautiful form).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+போனாய் மாமருதின் நடுவே யென்பொல்லாமணியே, தேனே! இன்னமுதே! என்றென்றே சில கூற்றுச்சொல்ல, தானே லெம்பெருமானவ னென்னாகி யொழிந்தான், வானே மாநிலமே மற்று முற்றுமென் னுள்ளனவே. Verse. “O you who went [crawling] between the two great marutu-trees, O my flawed [dear] jewel! O honey! O sweet nectar!” — [crying] thus, again and again, though I uttered [only] a few [empty] words — the Lord himself has become mine [wholly]. The sky, the great earth, and moreover all else, are within me! Commentary. (போனாய்) Though I was devoid of any scent of love (prema-gandharahita) toward him, when I [merely] uttered the words that those full of unsurpassed love (niratiśaya-prema-yukta) utter, the Lord of all (sarveśvara) himself came and entered within me — [me,] the most utterly lowly (atyanta-nihīnatara) — together with his retinue (saparikara) — so he says.
+</details>
 </details>

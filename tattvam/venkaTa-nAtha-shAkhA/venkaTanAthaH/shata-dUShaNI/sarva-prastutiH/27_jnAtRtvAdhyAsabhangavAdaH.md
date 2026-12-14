@@ -153,3 +153,149 @@ title = "27 ज्ञातृत्वाध्यासभङ्गवाद�
 । वत्सजलधिकौस्तुभनृसिंहगुरुउतेन सिंहदेवेन कृतायां शतदूषणीटीकायां सप्तविंशः समाप्तः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 27 — Refutation of the Thesis That Knowership Is Merely Superimposed**
+
+**Translation**
+
+> तमाश्रये यस्त्विह चेतनानामेको बहूनां विदधाति कामान् । शक्तिः परा यस्य समस्तसूतिः स्वाभाविकी ज्ञानबलक्रिया च ॥
+>
+> I take refuge in Him who, being one, grants the desires of the many conscious beings, whose supreme power is the source of everything, and whose knowledge, strength, and activity are natural to Him.
+
+The opponent offers this inference: “The appearance of knowership and similar properties is illusory, since it arises only in someone who mistakes the body for the self, like the appearances ‘I am fat’ and similar bodily self-identifications.” This is untrue, because the alleged reason is not established. The Supreme Lord, accomplished yogins, and liberated souls are not under the illusion that the body is the self, yet their knowership is proclaimed. The Supreme Brahman Himself resolves:
+
+> हन्ताऽहमिमास्तिस्रो देवता ।
+>
+> “Come, let Me [enter] these three deities [and differentiate them].” [Chāndogya Upaniṣad 6.3.1; contextual completion in brackets.]
+
+The Gītā likewise contains many first-person assertions of the Lord's knowledge, including:
+
+> वेदाहं समतीतानि ।
+>
+> “I know the beings of the past ...” [Bhagavadgītā 7.26]
+
+And the scriptures concerning seers and liberated beings declare:
+
+> तद्वैतत्पश्यन् ऋषिर्वामदेवः प्रतिपेदे अहं मनुरभवं सूर्यश्च ।
+>
+> “Seeing this, the seer Vāmadeva realized: ‘I became Manu, and the Sun as well.’” [Bṛhadāraṇyaka Upaniṣad; quotation and reference as supplied.]
+
+> सर्वं ह पश्यः पश्यति ।
+>
+> “The seer indeed sees everything.” [Chāndogya Upaniṣad 7.26.2; transmitted wording retained.]
+
+These passages display self-reference and knowership even without bodily misidentification. Otherwise the opponent would also have to classify the recognition of consciousness itself as an illusion merely because ordinary ignorant persons experience it.
+
+The opponent replies that consciousness still appears after the removal of body-confusion, unlike the imagined knower. But on what authority is this asserted? If by revelation, revelation similarly establishes knowership. Moreover, is the superimposed appearance of knowership without a substratum, or with one? The first is contrary to the opponent's own account, which demands a basis for superimposition. In the second, if consciousness is the substratum, the illusion should present the knower and knowership in the same locus as consciousness, just as one sees silver “here” where a shell is present. There is no other genuine substratum available to the opponent. An unreal intermediary would ultimately depend upon consciousness as its basis and reproduce the same problem.
+
+The opponent invokes the seeming face in a mirror as an instance of projection across different loci. But the familiar example too rests upon definite real conditions. A real mirror is apprehended as the apparent location of the reflected face, and an attribution of spatial location is superimposed. There is thus an intelligible locative coordination even there. Here, however, the supposed basis—featureless consciousness—is apprehended as the attribute or experience, while the “I” said to be projected is experienced as the **subject** in which that attribute resides. Unlike the real mirror supporting a mistaken face-location, the alleged real consciousness is not presented as the substratum of a merely imagined knower.
+
+Perhaps one alleges that, as the location of the mirror is attributed to a face, so the location of the “I” is attributed to consciousness. The analogies are not comparable. In a mirror the eye receives reflected light from an actual face and apprehends the location of the mirror; similarity of spatial presentation and failure to discriminate the two positions explain the false localization. One can likewise understand a person mistakenly thinking that Devadatta is in a fancied celestial city because an actual person's spatial relations are misapprehended. But an absolutely qualityless consciousness has no resembling location or distinguishable spatial features upon which the particular false attribution of knowerhood could operate. If instead consciousness is projected upon the “I,” the “I,” allegedly itself a fiction, would have to be apprehended in a manner making it the substratum of the projection. That is not how shell-silver superimposition works.
+
+Nor is the case like a gem confused with its radiance. There the gem is a real source of the radiance and the confusion proceeds from genuinely shared or associated observable conditions. Were the real subject of consciousness similarly admitted, one might ask how some feature of the subject came to be misattributed to its knowledge. But our theory holds that knowledge, like a gem's radiance, is inherently a quality of its bearer; it cannot manifest apart from that bearer. When the radiance is actually seen **as a property of the gem**, one does not mistake the radiance *for the gem*. Nor does a person's movement simply become “the mover” because it is perceived as his movement. Proper recognition of attribute and substantive makes the supposed confusion less rather than more plausible.
+
+The examples of a crystal appearing red near a hibiscus or iron appearing hot near a fire do not establish the theory either. In those cases the flower and fire genuinely possess colour and heat, and real physical relations make the resulting appearances intelligible. In the present theory neither pure consciousness nor the material ego is admitted to possess **real knowership**. What genuine characteristic is being transferred, reflected, or appropriated? To project a merely fictional knowership from one to another produces mutual dependence and regress. If it is simply knowledge or illumination that is transferred, one would expect the appearance “I am illumination,” not the distinct presentation “I know.” The talk of consciousness reflected in a mental modification is likewise unsupported: it is not evident how formless consciousness is optically reflected as a face or coloured object is. The theory of failure to distinguish two objects also cannot function when one alleged element is expressly devoid of all distinguishable features.
+
+The opponent may say that, like a new colour arising from the conjunction of turmeric and lime, knowership appears though absent from the original components. If it is produced as a genuinely new property, then knowership is real and the thesis of superimposition is abandoned. If an insentient conjunction generates consciousness, one has approached the materialists' claim:
+
+> पृथिव्यप्तेजोवायव एव तत्त्वानि, तेभ्यश्चैतन्यं किण्वादिभ्यो मदशक्तिवत् ।
+>
+> “Earth, water, fire, and air alone are fundamental realities; consciousness arises from them as intoxicating power arises from fermenting ingredients.” [Materialist dictum as cited in the source.]
+
+“But we do not say knowership is produced,” the opponent protests. “The ego or inner organ has the power of action and serves like a mirror to manifest the eternally present consciousness. Because consciousness is manifested through its activity, the false impression ‘I know’ arises.” Yet the eternally self-luminous consciousness of the opponent's theory requires no manifesting agency. Even if some assistance were admitted, the insentient ego does not directly disclose consciousness. Sense organs are called aids to knowing only because they contribute to the arising of determinate cognitions. The opponent rejects such cognitions as ultimately new. If the ego somehow caused another cognition of consciousness, the latter would make consciousness an object and subject it to the opponent's own arguments equating objecthood with unreality.
+
+Is the ego supposed to reveal consciousness while the ego itself is unmanifest, or only after the ego has become manifest? The first would fail to explain the definite attribution of illumination to a displayed ego. The second makes the explanation circular: the ego is manifested through consciousness, yet consciousness is supposedly manifested through the ego. An already manifest ego cannot be made the necessary prior cause of the illumination which first manifested it.
+
+An analogy is offered: sunlight is already visible, but appears especially vivid when reflected from the palm of a hand; likewise the ego makes consciousness especially vivid. This fails because an absolutely indivisible, featureless consciousness does not admit varying degrees of brightness or manifestation. Sunlight, by contrast, is physically distributed and can be concentrated or reflected. A palm or mirror can alter the density and direction of received light; sunlight and its intensification are not models for a qualityless, partless awareness. We can understand these optical differences from ordinary reflection—for example a reflected beam entering a dark room—and from the degree of illumination at different points in a beam. The analogy therefore supplies the very material conditions absent from the metaphysical hypothesis.
+
+What exactly, then, is the ego's “manifesting” function? Is it itself knowledge? Is it the producer of knowledge? Is it a sense organ, an auxiliary to the senses, the cause of contact between cognition and object, the remover of an obstacle belonging to the knower or object, or an originating cause of an experience supposedly not different from itself? The first is denied because the ego is insentient. Knowledge-production and the other functions do not single out the ego; different sense organs, unseen conditions, the Lord, sense activities, and disciplines such as self-restraint are likewise involved in cognition. Nor is the ego acknowledged as one of the senses; scripture counts separately the eleven organs emerging from the ego-principle. The mirror illustration does not contain the proposed distinguishing reason.
+
+The ego cannot independently remove the inner or outer obstacles alleged to prevent an experience of consciousness. External darkness and internal faults are not eliminated simply by the presence of the ego. If ignorance is held to be removed by knowledge, making the ego its remover contradicts the assertion. If a prior absence of cognition is called the obstacle, a new cognition must already arise to remove it; but its production is exactly what is being denied. And if the ego is made the original cause of the presentation of the knower, the appeal to its insentient state and its supposedly inherent distortion of truth yields further problems for the validity of ordinary and scriptural knowledge.
+
+The opponent shifts to a different argument: scripture declares the self unchanging; actual knowership would be a changing action, like walking. Therefore the faculty of action belongs to the inner organ; when that organ is illuminated by the self, its activity appears to be an act of knowing. No self is a real knower. Various formal inferences are then proposed: “Knowership, agency, the ‘I’-notion, and similar attributes do not belong to the self because they involve alteration, are apprehensible, reside in the apprehended, or are predicated in the same locus as the empirical ‘I’.” Or: “The disputed ‘I’-cognition does not concern the true self, because it is an ‘I’-cognition, like the mistaken identification with the body.” Or: “The self is without knowing or agency because it is unchanging, distinct from the inner organ, not insentient, inward, and a self.”
+
+We answer that the same scripture which declares the self free from intrinsic alteration also expressly declares it a **knower**. For example:
+
+> अथ यो वेदेदं जिघ्राणीति स आत्मा ।
+>
+> “That which knows, ‘I am smelling this,’ is the self.” [Chāndogya Upaniṣad; cited wording]
+
+> एष हि द्रष्टा ... श्रोता ... विज्ञानात्मा पुरुषः ।
+>
+> “For this is the seer ... the hearer ... the person whose self is consciousness.” [Praśna Upaniṣad; the original excerpt is abbreviated, with an uncertain intervening word.]
+
+One cannot dismiss the verses teaching knowership as mere presentations of illusion simply because another group of passages teaches changelessness; by the same procedure the opponent's opponent could dismiss *changelessness*. The correct method is to understand how both sets of statements can be true. And why must knowership imply a **transformation of the self's essential nature**? It does not involve the self's substance turning into something else, as a lump of clay becomes a pot. Nor does the mere use of a verb establish essential modification. Even expressions “it exists” and “it becomes” are verbs, yet the existence of an eternal entity need not imply alteration. If particular cognition arises at particular moments, those variations can concern its attributive knowledge and the conditions under which it discloses objects, without the self itself undergoing destructive transformation.
+
+Scripture affirms enduring knowership:
+
+> न विज्ञातुर्विज्ञातेर्विपरिलोपो विद्यते ।
+>
+> “There is no disappearance of the knowing of the knower.” [Bṛhadāraṇyaka Upaniṣad; quotation/reference as transmitted.]
+
+The descriptions “arising” and “setting” apply to knowledge's manifestation through the senses and karmic conditions, not to creation or annihilation of the self's intrinsic nature. Śaunaka's teaching supplies analogies:
+
+> यथा न क्रियते ज्योत्स्रा मलप्रक्षालनान्मणेः । दोषप्रहाणान्न ज्ञानमात्मनः क्रियते तथा ॥
+>
+> “As cleaning dirt from a gem does not create its light, so removing faults does not create the self's knowledge.” [Viṣṇudharma, as cited]
+
+> यथोदपानकरणात्क्रियते न जलाम्बरम् । सदेव नीयते व्यक्तिमसतः संभवः कुतः ॥
+>
+> “As digging a well does not manufacture the water or the surrounding space, but reveals what already is, how could what does not exist be produced?” [Viṣṇudharma, as cited]
+
+> तथा हेयगुणध्वंसादवबोधादयो गुणाः । प्रकाश्यन्ते न जन्यन्ते नित्या एवात्मनो हि ते ॥
+>
+> “Likewise, through the removal of qualities to be abandoned, awareness and the other properties are manifested, not generated; for they are eternally the self's.” [Viṣṇudharma, as cited]
+
+Thus the restriction of attributive knowledge under karmic conditions explains why eternally existing knowledge is not everywhere fully manifest. Its contraction and expansion occur in the attribute, not as a destructive modification of the self's essence. Saying that the self is thereby modified only indirectly or relationally does not contradict statements denying intrinsic corruption. This also reconciles scriptural teaching with ordinary perception.
+
+The opponent's inferences fail accordingly. If “involving change” means essential alteration of the self's substance, the alleged reason has not been established of knowership. If it merely means participation in a verbal action or an occasional cognitive condition, eternal entities can be associated with such expressions too; the inference is inconclusive. The claims based on being an object of knowledge and residing in what is perceived were already refuted when discussing featurelessness and knowability. If “not residing in the knower” is made the reason to deny knowership to the self, the result is self-contradictory: knowership is necessarily the feature of a knower. That the “I” and “self” are predicated together cannot prove unreality, for one also says **“I am the self.”** If the opponent merely stipulates that “knower” is a real word but “knowership” is unreal, the inference has been abandoned rather than established.
+
+Likewise the inference that any “I”-cognition is false simply because some bodily “I”-cognitions are false is overgeneralization. An erroneous employment of a valid mode of cognition does not invalidate every employment of it. Arguments from the self's separateness from the inner organ could be used with equal arbitrariness to deny that the self is knowledge-like at all; the proposed reason lacks the claimed necessary connection. The additional predicates non-insentience, inwardness, and selfhood do not establish a self unable to know, because there is no contradiction in a true self being a genuine knower.
+
+Finally, how can the opponent assign knowership to the insentient ego or inner organ while arguing that the gross body, because it is a product of material nature and an object of apprehension, cannot be conscious? The inner organ is likewise a product of material nature and an object. If the opponent arbitrarily grants knowing power to one modification of matter, the objection against giving it to another modification has no basis. A theory that tries to deny the knowing self by positing consciousness arising from an alteration of material conditions risks sliding back toward the doctrine of material consciousness. Hence knowership belongs genuinely to the self; **it is not a superimposed illusion**.
+
+Thus concludes the twenty-seventh debate.
+
+**Explanation of Vāda 27**
+
+The opponent argues that the feeling **“I know”** is no more reliable than **“I am this body”**: both allegedly arise only from ignorance. Deśika begins with counterexamples. The Lord says “I know,” and the scriptures speak of enlightened seers who continue to know, despite lacking bodily self-confusion. He then tests proposed mechanisms of the illusion—reflection in a mirror, a red crystal, reflected sunlight, a mental organ “manifesting” consciousness—and explains why each requires real properties, causal processes, or relations unavailable in the opponent's account. The second major issue is **whether to know is to change**. Deśika differentiates a substantial transformation of the self from the various manifestations of its eternal attributive knowledge, which are affected by conditions. The cited gem and well analogies illustrate knowledge becoming manifest when obstacles are removed, without the underlying self having to be remade. Thus the real “I” can know without losing its eternal identity, and the material mind is an instrument rather than the ultimate knower.
+
+**Supplementary source collation: why knowership is not merely superimposed**
+
+The target inference is: “Knowership appears only in association with the mistaken identification of self and body; therefore it is an illusion, like the judgment ‘I am stout.’” Deśika first rejects the **minor premise**. Bodily confusion is not found in the omniscient Lord, in accomplished yogins, or in liberated souls, yet their knowledge and first-person awareness are declared in scripture. The alleged invariable association of knowership with bodily misidentification is therefore unestablished.
+
+> हन्ताऽहमिमास्तिस्रो देवताः
+
+“Come, let Me [enter] these three deities.”
+
+> वेदाहं समतीतानि
+
+“I know the things that are past.”
+
+> अहं मनुरभवं सूर्यश्च
+
+“I became Manu and the sun.”
+
+The source invokes these as counterexamples to the claim that all authentic first-person knowing must be a delusion. If the opponent insists that even these are only superimposed appearances, the same unargued maneuver could be used to erase the consciousness claimed to constitute the self. Deśika also asks **where the allegedly illusory knowership is superimposed**. It cannot be a groundless illusion under the opponent's theory of illusion. If its locus is pure consciousness, how does that ground appear as “the knower” without admitting the very relation being denied? If the locus is some separate real entity, non-dualism has already been given up.
+
+The opponent argues from the self's **changelessness**: to know appears to be an activity, and so knowership must be a modification. Deśika replies that the presence of a verb or a relation to an act does not itself prove alteration in the underlying substance. Nor does the occasional appearance of particular knowledge entail the self's production and destruction. An eternal capacity for knowing can manifest differently as bodily and karmic obstructions come and go. Thus scriptural declarations of both immutability and knowership need not clash.
+
+> न विज्ञातुर्विज्ञातेर्विपरिलोपो विद्यते
+
+“There is no cessation of the knower's knowing.”
+
+The comparison is to light from a gem: washing away the dirt does not manufacture the gem's brilliance. The scriptural and remembered examples of cognition's manifestation do not require an absolutely new self or an illusory knower at every moment. The source distinguishes the self's essential stability from the varying breadth of its manifested knowledge.
+
+A further series of arguments attempts to establish superimposition because knowership is **cognized**, because it is predicated of the “I,” because it resembles the powers of an internal organ, or because it allegedly belongs to a changing entity. Deśika challenges these inferences one by one. Being knowable does not make a property unreal; the predicate “I am the self” has the same grammatical form as “I am a knower.” A proof that knowing does not reside in the knower is close to self-contradictory unless “knowing” has first been redefined away from its usual meaning.
+
+Finally he points out the danger in assigning genuine knowership to the material *ahaṃkāra* or an internal instrument while denying it to the enduring self. If one kind of material product can be sentient simply because it has an advantageous constitution, similar reasoning becomes available to materialist theories of consciousness arising from matter. An immaterial self would have been needlessly stripped of the property that scriptures expressly give it. Deśika therefore concludes that **knowing is a real attribute of the self, not merely a projection created by bodily confusion**. The complete vāda examines many more inferential formulations; this supplement restores central steps rather than claiming sentence-for-sentence identity with every Sanskrit clause.
+
+---
+
+---
+</details>
+
+</details>

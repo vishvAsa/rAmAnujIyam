@@ -317,4 +317,38 @@ To whom is this done?
 - *emmai nAL uyyak koLginRa nambarE* – those trustworthy persons who will conduct our servitude towards his divine feet forever; it can indicate our mudhaligaL (Acharyas).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The Father who, guarding [them] through birth after birth, takes his servants and leads them forth, bestows [his own] nature [upon them], and holds them beneath his paired feet — those, behold, who babble of those able to babble of that ancient [glory] are our exalted ones who, gaining us, take us up day by day to be saved. Commentary. (Saṉma-saṉmāntaram) Those, behold, who babble of those able to babble of this natural quality (svābhāvika-guṇa) of the Father — who, birth after birth, himself comes and is born in this world and protects those who resort to him, and then leads them forth, makes them of unshrinking knowledge (asaṅkucita-jñāna), and holds them beneath his paired feet — those shall give us the wealth of sole delight in being subordinate to him (sva-śeṣataika-ratitva-sampat) and make it eternally established (nitya-siddha) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சன்மசன்மாந்தரம்காத்து அடியார்களைக்கொண்டுபோய்*
+தன்மைபெறுத்தித் தன்தாளிணைக்கீழ்க்கொள்ளும் அப்பனை*
+தொன்மைபிதற்றவல்லாரைப் பிதற்றுமவர்கண்டீர்*
+நன்மைபெறுத்துஎம்மை நாளுய்யக்கொள்கின்றநம்பரே.
+
+**IAST-style transliteration**
+
+caṉmacaṉmāntaramkāttu aṭiyārkaḷaikkoṇṭupōy*
+taṉmaipeṟuttit taṉtāḷiṇaikkīḻkkoḷḷum appaṉai*
+toṉmaipitaṟṟavallāraip pitaṟṟumavarkaṇṭīr*
+naṉmaipeṟuttuemmai nāḷuyyakkoḷkiṉṟanamparē.
+
+**English translation of the pāsuram**
+
+He guards his devotees through countless births, brings them to his own abode, restores their proper nature and places them beneath his paired feet. Those who speak in praise of people able to proclaim this Lord’s ancient kindness are our masters, granting us goodness and preserving us every day.
+
+**English translation of the commentary — Avatārikā**
+
+Those who praise persons who lovingly recount the Lord’s great benefits to his dependents will be my masters forever.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Through birth after birth”: he comes again and again to protect his devotees, takes them to his own abode, bestows full and unobstructed knowledge on them, and accepts their uninterrupted service beneath his feet. Thus he is their supreme kinsman. “His ancient nature”: those who lovingly speak of his innate qualities, and those who praise such speakers, give us the wealth of being servants of his devotees (*bhāgavata-śeṣatva*), and make that condition abide forever.
+</details>
 </details>

@@ -255,4 +255,9 @@ See nampiLLai‘s vyAkyAnam.
 - *yAvarkkum puNNiyamE* – Other than his glories, there is no means for the uplifting of everyone. Whatever one seeks for one’s own uplifting will only be a hurdle in reality; in “minnidai madavAr”, as he was coming, AzhwAr said “don’t come” and was going to be finished; the means sought by AthmA is a hurdle for himself; the means shown by emperumAn will bind emperumAn himself \[for uplifting; this is the firm nature of the upAyam \[means\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நகரமும் நாடுகளும் ஞானமும் மூடமுமாய் நிகரில் சூழ்சுடராய் இருளாய் நிலனாய் விசும்பாய்ச் சிகரமாடங்கள் சூழ் திருவிண்ணகர் சேர்ந்த பிரான் புகர்கொள் கீர்த்தியல்லாலில்லை யாவர்க்கும் புண்ணியமே. Verse. Being city and countrysides, knowledge and folly (mūḍa); being the peerless encompassing radiance, [and] darkness, [being] earth [and] sky — [save] the resplendent glory of the Benefactor who abides at Tiruviṇṇakar, girt with peaked mansions, there is no [other] meritorious [means of salvation] (puṇṇiyam) for any [soul]! Commentary. (நகரமும்) [The Lord] — being the controller of all: city and countryside, knowledge and ignorance, darkness and light, earth [and] sky (nagara-janapadajñānājñāna-tamaḥ-prakāśāvani-gagana-sarva-niyantā) — [there is,] save the boundless compassion (niravadhika-kāruṇya) of the Benefactor who abides at Tiruviṇṇakar, girt with peaked mansions, no [other] means of salvation (ujjīvanopāya). [Thus] he experiences the quality of compassion (kāruṇya-guṇa) that is his means of salvation — so he says.
+</details>
 </details>

@@ -276,4 +276,9 @@ See nampiLLai‘s vyAkyAnam.
 - *engum idam koNdanavE* – Had all regions as their abodes. The disciples and subsequent disciples \[of such bhAgavathas\] pervaded everywhere so that there is no space for bAhyas (those who reject vEdhas) and kudhrushtis (those who misinterpret vEdhas). As said in SrI rAmAyaNam yudhdha kANdam 41.97 “*prakAram vAnarIkrutham*” (The rAkshasas saw the fort which was surrendered by monkeys, to be made of monkeys).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திரியும் கலியுகம் நீங்கித் தேவர்கள் தாமும் புகுந்து, பெரிய கிதயுகம் பற்றிப் பேரின்ப வெள்ளம் பெருக, கரிய முகில்வண்ண னெம்மான் கடல்வண்ணன் பூதங்கள் மண்மேல், இரியப் புகுந்திசை பாடி எங்கும் இடங் கொண்டனவே. Verse. The wandering Kali age [now] departed, and the [celestial] gods themselves [too] entering [here], the great Kṛta [golden] age taking hold, and a flood of great bliss swelling up — the hosts of our dark-cloud-hued Lord, the sea-hued one, upon the earth, entering with a rush, singing the tune, have taken [their] place everywhere. Commentary. (திரியும்) So that the Kali age (kali-yuga) — which is the cause of the perversion of Vaiṣṇava practice (vaiṣṇava-karma-viparyaya-hetu) — departs, and it comes to pass that at all times, unbroken by the Kali age and the rest (kali-yugādyavyavahita), the pure Kṛta age alone (kevala-kṛta-yuga) runs on; and so that the neverwearying immortals too enter [here] and a flood of great bliss swells up — the hosts of our dark-cloud-hued Lord, the sea-hued one, upon the earth, entering with a rush, singing the tune, have taken [their] place everywhere. Worshipping and worshipping these [devotees], let us stand and shout; come, all of you devotees — so he says.
+</details>
 </details>

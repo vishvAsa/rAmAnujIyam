@@ -250,4 +250,9 @@ See nampiLLai‘s vyAkyAnam.
 - *uLLAnE* – As the mind which was focussed outward is turned  inward \[towards the self\], emperumAn whose beauty is generally heard in “*yuvAkumAra:*” (youth and adolescent), is shiningly visible with his beautiful limbs, beautiful ornaments and beautiful weapons as in a box containing diamonds.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கண்கள் சிவந்து பெரியவாய் வாயுஞ்சிவந்து கனிந்து, உள்ளே வெண்பலிலகு சுடரிலகு விலகு மகரகுண்டலத்தன் கொண்டல் வண்ணன் சுடர்முடியன் நான்கு தோளன் குனிசார்ங்கன் ஒண்சங்கதை வாளாழியான் ஒருவனடியேனுள்ளானே. Verse. With eyes reddened and grown large, his mouth too reddened and mellow-sweet, within it his white teeth gleaming — [wearing] flashing, radiant makara ear-pendants; cloud-hued, with radiant crown, four shoulders, the curved Śārṅga bow; [bearing] the bright conch, mace, sword, and discus — the peerless One dwells within me, his servant. Commentary. (கண்கள் சிவந்து) [The Āḻvār says that,] to make firm (sthairya) the union (saṃśleṣa) he had joined with me, [the Lord] showed his boundless (niravadhika) beauty, subdued me (vaśī-karaṇa), and abode within me — so he says.
+</details>
 </details>

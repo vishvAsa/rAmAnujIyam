@@ -332,4 +332,38 @@ nampiLLai is now repeating the meaning once more \[a SrIvaishNava arrived late t
 - *alai koL* – AzhwAr says that they will enter \[remain\] in the hell of samsAram \[material realm\]. Another explanation – being not engaged in such dancing and jumping around itself is hell. \[Isn’t there a separate place called naraka (hell)?\] SrI rAmAyaNam ayOdhyA kANdam 30.18 “*yasthvayA saha sa svarga: nirayO yasthvayA vinA \| ithi jAnan parAm prIthim gachcha rAmamayAsaha \|\|*” (sIthA pirAtti says to SrI rAma – To be with you is heaven for me and to be separated from you is hell for me; knowing this great love of mine towards you, you go along with me to the forest) – svarga and naraka will be different for each individual. Since AzhwAr feels like being in hell when not dancing like that, he says so.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The Benefactor who lifted the mountain and warded off the hail-rain and saved the herds of cows from destruction — those who do not, telling and telling of him at all times, soar [in ecstasy] so that head and seat strike together [leaping wildly], are worthless ones who lie sunk in the tossing hell and writhe. Commentary. (Malaiyai) Those who do not, dwelling upon the One who possesses the great quality (mahā-guṇa) whose sole enjoyment is the protection of cattle and the like that know nothing of [his] favour (upakārānabhijña-paśvādi-rakṣaṇaika-bhogatva), become carried out of their material selves (aprakṛtiṅgata) — they, look you, are the ones who experience the torments of the hells beginning with Raurava (rauravādinaraka-yātanā)! — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மலையையெடுத்துக்கல்மாரிகாத்துப் பசுநிரைதன்னை*
+தொலைவுதவிர்த்தபிரானைச் சொல்லிச்சொல்லிநின்றுஎப்போதும்*
+தலையினோடாதனந்தட்டத் தடுகுட்டமாய்ப்பறவாதார்*
+அலைகொள்நரகத்தழுந்திக் கிடந்துழைக்கின்றவம்பரே.
+
+**IAST-style transliteration**
+
+malaiyaiyeṭuttukkalmārikāttup pacuniraitaṉṉai*
+tolaivutavirttapirāṉaic colliccolliniṉṟueppōtum*
+talaiyiṉōṭātaṉantaṭṭat taṭukuṭṭamāyppaṟavātār*
+alaikoḷnarakattaḻuntik kiṭantuḻaikkiṉṟavamparē.
+
+**English translation of the pāsuram**
+
+He lifted the mountain, sheltered the cows from the hail of stones, and saved the herds from destruction. Those who, continually speaking of that beneficent Lord, do not leap up, strike hands and head in joyous rhythm, and whirl about—such wretches will sink and suffer in surging hell.
+
+**English translation of the commentary — Avatārikā**
+
+Even the cows and their like, though incapable of knowing the benefit received, were delivered from danger by the lifting of Govardhana. To contemplate so great an act and nevertheless remain unchanged is itself equivalent to experiencing hell.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The Lord who removed destruction”: the mighty benefactor who averted ruin. “With head and hands…”: those who fail to be overwhelmed, performing enthusiastic bowing-dances and whirling movements, become beings suffering daily in a hell filled with affliction, helplessly subject to Yama’s attendants and treated by them as unprecedented objects of torment.
+</details>
 </details>

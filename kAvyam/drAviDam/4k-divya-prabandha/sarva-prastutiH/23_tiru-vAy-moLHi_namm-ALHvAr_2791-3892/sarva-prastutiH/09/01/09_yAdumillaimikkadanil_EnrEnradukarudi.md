@@ -251,4 +251,9 @@ When explained in context of *kaivalya* (self enjoyment),
 - *yAdhum …* – Thinking “there is nothing greater than this self enjoyment”, though there is the joy of enjoying bhagavAn, the individual focusses on self enjoyment; just as a person who tries to pierce the ear, trying many times and ends up even losing the ear, the individual who is in samsAram where there is scope for surrendering unto bhagavAn, ends up even losing the option to enjoy in worldly pleasures \[by attaining kaivalyam\]; hence, krishNa, who is greater than everyone, is the ultimate goal.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+யாதுமில்லை மிக்கதனில் என்றென்றது கருதி காது செய்வான் கூதை செய்து கடைமுறை வாழ்க்கையும் போம் மாதுகிலின் கொடிக்கொள் மாட வடமதுரைப் பிறந்த தாதுசேர்தோட் கண்ணனல்லால் இல்லை கண்டீர் சரணே. Verse. "There is nothing greater than this" — thinking so, again and again [if one turns instead to kaivalya] — [it is] as one who, setting out to enlarge [pierce] his ear, botches it and [ruins even the ear he had]: [so] even his former, lowly [worldly] way of life is lost. There is, behold, no [other] refuge (caraṇ) but Kṛṣṇa of the pollen-dusted shoulders, born in Vaṭamadurai of mansions bannered with fine silk. Commentary. (யாதுமில்லை) If one grasps as [the] human end (puruṣārtha) that kaivalya which is [merely] the cessation of transmigratory sorrow (sāṃsārika-duḥkha-nivṛtti-rūpa) — [saying] "surely that is the human end above all" — then, like one who, setting out to widen his ear, spoils even the [ear] he had and makes it botched (kūtai), he loses even the transmigratory happiness (sāṃsārika-sukha) he formerly had. Therefore Kṛṣṇa — of the beauty freshly blooming (putukkaṇitta) by reason of his sacred incarnation (avatāra) in Śrī Mathurā — is [alone] the supremely attainable (parama-prāpya) — so he says.
+</details>
 </details>

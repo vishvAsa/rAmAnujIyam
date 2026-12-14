@@ -126,4 +126,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+The Āḻvār has called upon the Lord in utter anguish. The Lord, an ocean of qualities such as *sauśīlya* and able to remove all adversaries, nevertheless does not appear. Believing himself neglected, the Āḻvār concludes: “If the self and all that belongs to it exist for his sake, but he does not regard them as desirable, I have no use for them either.” He expresses his detachment from body, faculties, and their adornments through the indirect speech of a heroine.
+</details>
 </details>

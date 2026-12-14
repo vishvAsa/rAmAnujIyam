@@ -308,4 +308,9 @@ emperumAn who is my lord, is having a pure form for me to acquire sathva guNam \
 ऎर्रटि पॆद्द पॆद्द तामर पुव्वुलु पुष्कलंगा उन्न तिरुक्कुडंदैलो विश्रमिस्तुन्नवाडा! नेनु एमि चेयालि? अनेक कमल पुष्पालु  विकसिस्तुन्नप्पटिकी, नी रॆंडु कमल पुव्वुलु (नेत्रालु) नन्नु चूसि विकसिंचट्लेदु अनि अर्थमु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எம்மானே! என் வெள்ளை மூர்த்தி! என்னை ஆள்வானே!, எம்மா வுருவும் வேண்டு மாற்றால் ஆவாய் எழிலேறே, செம்மா கமலம் செழுநீர் மிசை கண்மலரும் திருக்குடந்தை, அம்மா மலர்க்கண் வளர்கின்றானே! என் நான் செய்கேனே. Verse. O my Lord! O my white [flawless] Being! O you who rule me [as your servant]! O beautiful bull[-strong one], who become whatever form [you] will [to protect]! O you who repose with [your] beautiful, great flower-eyes [closed] in Tirukkuṭantai, where the red, great lotus opens [its] eyes upon the fertile water! What shall I do? Commentary. (எம்மானே) O my Benefactor! O you of the divine form (divya-rūpa) [whose] sole tenor is auspiciousness, wholly opposed to every fault (aśeṣa-doṣapratyanīka-kalyāṇaika-tāna-divya-rūpa)! O you who, by the beauty inherent in that divine form (divya-rūpa-gata-saundarya), vanquished me and made me your servant! O you who take birth (piṟandu), possessed of a divine form answering to [your] will (icchānuguṇa-divya-rūpa-viśiṣṭa), for the sake of protecting those who resort to you! O you of unsurpassed radiance (niratiśaya-dīpti-yukta)! While in Tirukkuṭantai all the lotuses blossom, your sacred eyes, [which are as] lotuses, do not open. What shall I do? — so he says.
+</details>
 </details>

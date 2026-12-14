@@ -559,6 +559,30 @@ Your situation is totally different from mine. Whatever you tell me, who has aff
 ना परिस्थिति वेरु नी परिस्थिति वेरु. माधवुडि (श्री महालक्ष्मीकि पति) पट्ल प्रेम ऎंतो ऎत्तुकि ऎदिगिन नाकु मीरु एमि चॆप्पिना अदि मूग चॆविटि वाडि मध्य संभाषण वलॆ व्यर्थकरमैनदि. मीरु चेयगलिगिनदि ऒक्कटे. तन कन्न तल्लि अयिन देवकिनि विडिचिपॆट्टि यशोध दग्गर पॆरिगिन कृष्णुडु उन्न मधुरकि नन्नु तीसुकॆळ्लंडि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+To you who remain otherwise, the love called “Mādhava” cannot be known. Whatever you say to me, who have been seized by that love, is like speech between the mute and the deaf. Take me to the outskirts of Mathurā, where the complete One—who left the mother who bore Him and was raised by another mother—entered the wrestling arena to fight the wrestlers.
+
+**English Translation of the Commentary**
+
+She begins by distinguishing her state from that of the people around her. **“You who remain otherwise”** are those who have not been overtaken by this particular love. Mere physical proximity, kinship, age, or sympathy cannot produce knowledge of what it is to be possessed by love for Mādhava.
+
+The name **Mādhava** is significant. He is the Lord of Śrī, and therefore the one in whom compassion, beauty, sovereignty, and accessibility are inseparably united. Her love is not an undefined passion but a love whose object is this Śrī-associated Supreme Person. The commentary also hears in the name the assurance that the mediating presence of Śrī makes Him the proper refuge of the helpless.
+
+**“Whatever you tell me is like speech between a mute and the deaf.”** A mute cannot properly convey; a deaf person cannot receive. Their attempts at ordinary consolation therefore fail from both sides: they do not possess the language of her experience, and her love makes her incapable of receiving advice aimed at separation from Him. The comparison is not contempt for her relatives; it declares the absence of a common experiential medium.
+
+Rather than continuing a useless argument, she asks for action: **carry me to Mathurā.** She has become too weak to go on foot. This helplessness makes the request a practical form of dependence—let those who cannot understand at least use their bodies to carry the body that love has weakened.
+
+The Kṛṣṇa she seeks is the **Nampi**, the complete One, who left Devakī, the mother who bore Him, and was raised by Yaśodā. The commentary sees in this a precedent for astonishing transfers produced by divine purpose. If He could leave one maternal household for another, her own removal from home to His place is not intrinsically impossible or improper.
+
+Mathurā is named especially as the place where He entered the wrestling arena against Cāṇūra, Muṣṭika, and the other wrestlers. He did not hesitate to enter danger publicly. She asks to be taken at least to the region whose earth witnessed those limbs in heroic movement. If she cannot yet embrace Him, contact with the place of His bodily action may preserve her.
+
+---
+</details>
 </details>
 ## ०२ नाणियिनियोर् करुममिल्लै
 
@@ -832,6 +856,30 @@ There is no more benefit in feeling ashamed. People in the place have come to kn
 सिग्गुपडडंलो इक प्रयोजनं लेदु. ऊरि जनालकु अन्नि विषयालु तॆलुसिपोयायि. नन्नु ऎंबॆरुमानुडितो एकं काक मुंदु, अतनि नुंडि वीडि इला बाध पडक मुंदु उन्न स्थितिलो नन्नु चूडालनुकुंटे, एमात्रं आलस्यं चेयकुंडा, नन्नु तिरुवायर्पाडि (श्री गोकुलं) कि तीसुकॆळ्लंडि. वामनुडि रूपंलो अवतरिंचि समस्थ लोकालनु कॊलिचिन आ भगवानुडिनि आराधिस्ते ना रोगं मायमौतुंदि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+There is no longer any purpose in shame; all the neighboring people have already come to know. If without delay you wish to treat me with a remedy and restore me to my former state, then—by my solemn word—if you truly wish to save me, carry me to Āyppāḍi, where I may see the wondrous One who, in a dwarf's form, measured the worlds; on seeing Him this fever will disappear.
+
+**English Translation of the Commentary**
+
+Her relatives may object that carrying an unmarried young woman openly toward the cowherd settlement will produce scandal. Āṇḍāḷ answers that the time for guarding reputation has passed. **“All four sides, all the neighbors, already know.”** Her emaciation, sleeplessness, speech, and repeated longing have made the cause public.
+
+The commentary distinguishes shame that protects dharma from shame that obstructs the soul's true relation. Once concealment is impossible, continuing to value mere appearance over her life would be irrational. If they sincerely want to restore her, they must apply the medicine suited to the disease.
+
+**“Make me as I was before.”** Before separation consumed her, she possessed color, bodily fullness, bangles, sleep, and composure. No ordinary medicine can restore these because their loss has a single cause: Kṛṣṇa. Hence Kṛṣṇa's sight is also the medicine.
+
+She identifies Him through the Vāmana-Trivikrama act: the **Māyan** who took a small brahmacārin form and measured the worlds. The commentary draws attention to the contrast between diminutive appearance and limitless reach. A Lord capable of compressing immeasurable sovereignty into the form of a small youth is fully capable of appearing in Āyppāḍi to one helpless girl.
+
+**“If I see Him, my head/frenzy will change.”** The disorder that others treat as madness is separation. His vision alone reverses it. Her solemn **āṇai**, “by my word/command,” underscores that she is not making a casual request.
+
+Thus the relatives' true act of protection is not to keep her away from Kṛṣṇa but to carry her to the place where He made Himself most accessible among cowherds.
+
+---
+</details>
 </details>
 ## ०३ तन्दैयुम् तायुमुऱ्ऱारुम्
 
@@ -1085,6 +1133,28 @@ After the words spread in the world “She has started on her own, on the street
 ऊरंता ई विषयमु पाकिपोयिंदि.  तल्लि तंड्रुलु बंधुमित्रुलु वीधिलो उंडगा, वाळ्ळकि कळंकं तॆच्चे पनि चेयकूडदु, कानी ऒंटरिगा कूडा वॆळ्लडं साध्यं कादु. दिव्य लीललु आडिन आ श्री कृष्णुडु तन दिव्य स्वरूपंतो ना मुंदुकु वच्चि नन्नु आकर्षिस्तुन्नाडु. आडपिल्ललतो जगडालु आडि, अल्लरि चेसि नाकु निंदलु तॆच्चिन आ श्री नंदगोप तनयुडि दिव्य भवनमु यॊक्क प्रवेश द्वारं वद्दकु अर्धरात्रि वेळ नन्नु तीसुकॆळ्लंडि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Once the saying has arisen, “Though father, mother, and relatives were present, she went alone by a solitary path,” it is hard afterward to guard against blame. The wondrous One comes and shows me His form. Carry me in the deep darkness of night to the very threshold of Nandagopa, who begot the son that tosses His curls, roams about, and performs mischievous deeds.
+
+**English Translation of the Commentary**
+
+She anticipates another concern: if the relatives do nothing, the pressure of love may drive her to leave alone. **That** would create the very scandal they hope to avoid. Once the town can say that she abandoned father, mother, and kin and went by herself, reputation cannot easily be repaired.
+
+The practical solution is therefore paradoxical: if they wish to prevent public disgrace, they should themselves carry her secretly at night. The commentary does not present this as deception for selfish pleasure; it is compassionate accommodation to one whose life is in danger and whose sole object is the Lord.
+
+Why can she no longer remain? **“Māyan comes and shows His form.”** Whether through mental vision, remembrance, dreamlike manifestation, or objects that reproduce His beauty, He continually appears before consciousness and then remains physically unattained. The gap between appearance and possession drives her outward.
+
+She asks to be brought to **Nandagopa's threshold**. A threshold is the humblest point of access; she does not first demand the inner chamber. Let her merely be deposited where His household begins. The commentary hears in this the mood of a servant content to wait at the entrance of the Master's house.
+
+Kṛṣṇa is described as the mischievous son who lets His curls become disordered and roams about performing pranks. His childhood *sauśīlya* is the medicine. The supreme Lord who measured the worlds also allowed Himself to be known as “Nandagopa's boy.” If they put her at that doorway in the **middle of the night**, He who moves freely in the cowherd settlement may encounter her.
+
+---
+</details>
 </details>
 ## ०४ अङ्गैत्तलत्तिडैयाऴिकॊण्डानवन् मुहत्तन्ऱिविऴियेनॆन्ऱु
 
@@ -1333,6 +1403,28 @@ Oh mothers! Look closely at my bosoms. They have covered themselves in reddish c
 
 ओ तल्लुलारा! ना स्तनमुलनु दग्गरगा गमनिंचंडि. अल्पमैन वाळ्ळनि चूडटानिकि सिग्गुपडुतू तमपैन ऎर्रटि वस्त्रान्नि कप्पुकुन्नायि. अंदमैन तन हस्थमुलो दिव्य चक्रान्नि धरिंचिन कृष्णुडि मुखं तप्पा मरॆव्वरिनी चूडनंटुन्नायि. गोविंदुडि इंटि द्वारमु तप्पा मरॆवरि इंटि द्वारान्नि चूडनंटुन्नायि. इक्कड इक उंडलेनु, काबट्टि इक्कड जीविंचे कन्ना नन्नु यमुना तीरानिकि तीसुकॆळ्लंडि.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+See these breasts of mine: as though declaring, “We will not open our eyes except to the One who holds the discus in His palm,” they bind a red cloth over their eyes and feel shame at seeing petty mortal men. They will not pass through any doorway except for Govinda. Abandon this life here and take me instead to the bank of the Yamunā.
+
+**English Translation of the Commentary**
+
+Āṇḍāḷ points to the bodily signs of exclusive belonging. Her breasts, the marks of feminine maturity, exist only for union with Govinda. She personifies them as refusing even to look toward ordinary men and covering their eyes in modesty.
+
+The **red cloth** evokes both the garment over the breast and the act of blindfolding. The commentary uses the image to explain *ananya-bhogyatva*: the body of the servant is not available for an independent worldly purpose. Its proper fulfillment is service and loving union with the one Lord.
+
+He is identified as **the One who bears the discus in His palm**. The weapon marks supreme sovereignty and protective power. Exclusive bridal desire is therefore directed toward the same Supreme Person whom Vedānta recognizes as Lord, not toward an ordinary cowherd youth understood independently of His divinity.
+
+**“They will not go through another doorway.”** No other household, marriage, or human arrangement can receive her. If the relatives try to preserve her by arranging an ordinary worldly future, they misunderstand the very constitution of her body and self.
+
+Hence **“leave this life here.”** The commentary takes this not as contempt for embodied life but as rejection of the present mode of life cut off from its purpose. Carry her to the **Yamunā bank**, the landscape of Kṛṣṇa's childhood sport, where His feet, flute, cattle, and companions moved. A life there, even in waiting, is more congruent with her nature than socially respectable life elsewhere.
+
+---
 </details>
 </details>
 ## ०५ आर् क्कूमॆन्नोयिदऱियलाहादु
@@ -1653,6 +1745,28 @@ Oh mothers! My disease is not comprehendable by anyone. Without feeling sorrowfu
 ओ मातलारा! ना बाध मीकॆव्वरिकी अर्थं कादु. मीरु दुःखिंचकुंडा, मीरु नन्नु यमुना तीरमुन वदिलि पॆट्टंडि.  कदंब वृक्षमु पैकि ऎक्किन कृष्णुडु, कालिय अने सर्प राक्षसुडि शिरस्सुपैकि दूकि नटनमाडि यमुन तीरमुनि युद्द भूमिगा मार्चाडु. नल्लटि सागरपु वर्णतो उन्न अटुवंटि कृष्णुडु तन दिव्य हस्तालतो नन्नु मॆल्लगा रासि मंदलिस्ते ई व्याधि नयमवुतुंदि. तक्षण परिहारं कावालंटे इदि ऒक्कटे मार्गं.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O mothers, this disease of mine cannot be understood by just anyone. Do not become agitated. It will be cured when touched by the proven remedy in the hand of that One who is dark as the stormy sea. Carry me to the bank of the pool where He climbed the kadamba tree on the water's edge, leapt dancing upon Kāliya's heads, and turned the place into an arena of dance and battle.
+
+**English Translation of the Commentary**
+
+She now explicitly names her condition a **disease**, but one that ordinary people cannot diagnose. The relatives' agitation, folk remedies, rebukes, or attempts at restraint cannot reach its cause.
+
+The phrase **“the remedy known in His hand”** means a treatment whose efficacy has been directly established: the Lord's touch. The hand that protects, embraces, removes fear, and accepts service is the only medicine suited to a disease produced by longing for His body.
+
+The commentator warns against mistaking this language for ordinary sensuality. The same Lord is the **dark-ocean-colored Supreme Person**, and bodily contact is desired because the soul and all its embodied faculties belong exclusively to Him. Divine embrace is the experiential completion of *śeṣatva*.
+
+She chooses the **Kāliya pool**. Kṛṣṇa climbed the kadamba tree, plunged into the poisoned water, mounted the serpent's hoods, and danced. What was a deadly pool became His stage. The commentary sees a fitting analogy: a place made poisonous by Kāliya became purifying through His feet; her body made poisonous by separation can likewise be healed by the touch of those feet.
+
+The battle itself became dance. In Him destruction of evil and beautiful play coincide. Let her therefore be taken to the bank where His heroic feet left their memory.
+
+---
+</details>
 </details>
 ## ०६ कार् त्तण्
 
@@ -1900,6 +2014,28 @@ During the rainy season, the clouds which had formed, the *karuviLa* flower(from
 
 वर्षाकालंलो एर्पडिन मेघालु, करुविळा पुष्पालु, कायांबु पुष्पालु, तामर पुष्पालु ना मुंदु निलबडि “नुव्वु कूडा हृशीकेशुडि दग्गरकु वॆळ्ळु, अनि नन्नु बलवंतं चेशायि“. आवुल कापरिगा भक्तविलोचनुडु, आवुलनु मेपुटकु वॆळ्लि चॆमटलु कार्चुकुंटू, आकलितो कृंशिंचुकु पोयिन कडुपुतो अलसिपोयि, अन्नं पट्टुकु वच्चे ऋषिपत्नुल राककै ऎदुरुचूसि, वाळ्ळु रागाने “नुव्वु कावलसिनंत तिनु” अनि लील आडिन प्रदेशानिकि नन्नु  तीसुकॆळ्लंडि.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The cool dark cloud, the karuviḷai, the kāyā blossom, and the lotus all come and pull me, saying, “Go to Hṛṣīkeśa!” Carry me to Bhāṇḍīravana, where, sweating, hungry, and with stomach drawn in, He waits and casts a long look for the meal He desires, asking, “Is this it?”
+
+**English Translation of the Commentary**
+
+The familiar coalition of dark and beautiful natural objects returns: cloud, karuviḷai, kāyā, lotus. Each resembles some part of His form. But here their action is interpreted almost benevolently: they **pull her toward Hṛṣīkeśa**, Lord of the senses. Since all senses are His instruments, their refusal to rest in any other object is proper.
+
+The name **Hṛṣīkeśa** is especially apt. Her eyes, nose, mind, skin, and hearing have all been conquered by reminders of Him. Their true Master is calling them home through the forms that resemble Him.
+
+She asks to be carried to **Bhāṇḍīravana**, a woodland associated with Kṛṣṇa's cowherd life and meals. The Supreme Lord is pictured as a hungry boy who has been roaming with the cows, perspiring, stomach contracted, waiting eagerly for food. He looks again and again: **“Is this the food?”**
+
+The commentary savors the *sauśīlya* of the image. The one whom Veda declares complete and desireless willingly becomes dependent upon a meal prepared and offered by His own people. For a servant longing to feed Him, such dependence is irresistible. The memory also links back to Āṇḍāḷ's vows of butter and sweet rice: she wants to be where He receives food from loving hands.
+
+If He will not come to accept her offering, let her be carried to the place where He waits to eat. There the very hunger of the self-sufficient Lord gives the servant hope of usefulness.
+
+---
 </details>
 </details>
 ## ०७ वण्णन्तिरुवुम् मनङ्कुऴैवुम्
@@ -2157,6 +2293,26 @@ I have change in my complexion, tiredness in my mind, a shameless state, palenes
 
 ना मुखचायलो मार्पु, मनस्सुलो अलसट, निर्लज्ज स्थिति, पालिपोयिन ना पॆदवुलु, आहारं सहिंचकपोवडं, ज्ञानमु क्षीणिंचुट वंटि प्रेम सूचनमु नालो कनिपिस्तुन्नायि. आ नील वर्णुडु अद्वितीयुडैन कृष्णुडु धरिंचिन चल्लनि, अंदमैन दिव्य तुळसि मालनु नेनु धरिंचिनप्पुडु इवन्नी नन्नु वदिलिवेस्तायि. मीरु दानिनि इक्कडिकि तीसुकुरालेरु काबट्टि, नन्नु बांडीरं अने मर्रि चॆट्टु उन्न प्रदेशानिकि तीसुकॆळ्लंडि. कृष्णुडि सोदरुडैन बलरामुडु प्रलंबासुरुडु अने राक्षसुडि ऎमुकलु विरिचि  वधिंचिन प्रदेशमदि.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+My color changes; my mind melts; shame is gone; my mouth grows pale; I cannot eat; inwardly I waste away. All this will cool if that One who is colored like the surging sea places upon me His cool tulasī garland. Carry me to Bhāṇḍīravana, where Balarāma destroyed Pralamba so that his strength and design were ruined.
+
+**English Translation of the Commentary**
+
+She gives a clinical catalogue of separation: loss of complexion, mental dissolution, disappearance of social reserve, pallor of the mouth, inability to eat, and inward emaciation. These are not six unrelated illnesses but one syndrome whose cause is the ocean-colored Lord.
+
+Accordingly there is one medicine: **His cool tulasī garland.** The garland has touched His chest and bears His fragrance, warmth, and bodily association. Unlike flowers that merely resemble Him, this is a direct *sambandha-vastu*, an object actually connected with His person. Contact with it can transmit the comfort of contact with Him.
+
+The commentator stresses that the heroine asks not for generic sacred leaves but **the garland worn by Him**. The salvific force lies in relationship. This anticipates the next decad, where she repeatedly asks for garments, garlands, water, dust, and other substances made efficacious by bodily contact with Kṛṣṇa.
+
+She again asks to be taken to the woodland associated with His cowherd sports, specifying the episode where **Balarāma killed Pralamba**. The defeat of the demon symbolizes the removal of a hostile obstruction. Just as strength opposed to Kṛṣṇa's circle was broken there, may the obstruction called separation be broken for her.
+
+---
 </details>
 </details>
 ## ०८ कऱ्ऱिनम् मेय्
@@ -2419,6 +2575,26 @@ kaNNan had grazing of herds of calves as his full time occupation. He also got t
 कृष्णुडिकि गोवुलु, वाटि दूडल मंदलनि मेपुट वृत्तिगा उंडेदि. तम इंड्लु वदिलि अडवुललो कापरिगा निवसिंचे यादव वंशंलो जन्मिंचाडु. आतडु वॆन्न दॊंगिलिस्तू पट्टुबड्डाडु, रोटिकि कूडा काट्टिवेयबड्डाडु. आतडि गुणालनु अल्लरि पनुलनु तप्पुगा अर्थचेसुकुने वाळ्ळारा! नाचे मीरु तिट्टिंचुकोडानिकि इवे कारणालैनवि ! मीरु विन्नदि नाकु चॆप्पि नातो तिट्टिंचुकुने बदुलु, गॊडुगुला कृष्णुडु गोवर्धनगिरिनि ऎत्ति गोवुलनु आदुकुन्न चोटिकि नन्नु तीसुकॆळ्लंडि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He was permitted even to herd the calves; He became one of the forest-dwelling cowherd people; He was even caught and tied between the mortars. O sinners, is any of this a disgrace to you? Do not speak your learned counsels and earn blame. Carry me to Govardhana, which He lifted and held as a victorious umbrella, stopping the rain so that the cattle might live.
+
+**English Translation of the Commentary**
+
+Her relatives may think the destinations she names beneath her family status. She answers by enumerating the Lord's own chosen lowliness. He herded calves, lived among forest cowherds, stole butter, and allowed Yaśodā to bind Him to a mortar. If the Supreme Person did not regard these as disgrace, why should His servant be ashamed to go where He lived?
+
+The commentary treats this as a powerful statement of **sauśīlya**: the great freely mixes with the low without diminution. Social calculation that would separate her from the cowherd Lord is therefore precisely contrary to the quality by which He reveals Himself.
+
+**“O sinners!”** They incur fault not because they care for her but because their well-meant counsel could obstruct the relation for which she exists. **“Do not speak what you have learned”** means: do not bring worldly prudence, family prestige, or conventional instruction against the evidence of His own līlā.
+
+She asks for **Govardhana**. When Indra poured destructive rain, Kṛṣṇa lifted the mountain like a royal umbrella and sheltered cows and cowherds. The site is therefore a monument to protection of the utterly dependent. If her relatives truly wish to protect her, let them deposit her under the memory of the Protector rather than keep her away in the name of protection.
+
+---
+</details>
 </details>
 ## ०९ कूट्टिलिरुन्दु किळियॆप्पोदुम्
 
@@ -2663,6 +2839,28 @@ The parrot which I was nurturing was calling out gOvindhA! govindhA! from its ca
 नेनु पॆंचुकुंटुन्न चिलुक पंजरंलो नुंडि  गोविंदा! गोविंदा !अनि पिलुस्तोंदि! नेनु दानिकि आहारान्नि इव्वकुंडा शिक्षिंचिनट्लयिते, अदि उलगलंद पॆरुमाने! अनि अंटुंदि. कानी आ दिव्य नामालनु नेनु विंटे मूर्च वच्चि पडिपोतुन्नानु. अंदुके, ई प्रपंचंलो पॆद्द निंदनु संपादिंचि पेरु पाडुचेसुकॊनि, मी तललु वंचुकुने कंटे, ऎत्तैन भवनालतो मॆरिसिपोतुन्न द्वारककु नन्नु तीसुकॆळ्लंडि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The parrot in its cage always cries, “Govinda! Govinda!” If I become angry and refuse to feed it, it shouts even louder, “He who measured the worlds!” Do not interfere and thereby lose your own good name and incur the chief blame in the land. Carry me to Dvārakā, appearing surrounded by lofty, splendid mansions.
+
+**English Translation of the Commentary**
+
+Even the household parrot has learned the name that dominates Āṇḍāḷ's life. It cries **“Govinda!”** continually. If she tries to silence it by withholding food, it does not stop; it escalates to **“the One who measured the worlds!”** Thus the Lord has colonized not only her mind and landscape but even the speech of her pet.
+
+The commentator treats the parrot as an image of indestructible remembrance. Suppression intensifies the name. Likewise the relatives cannot cure her by removing reminders or forbidding speech; the more they restrain, the more the inward relation asserts itself.
+
+She warns them not to acquire **“the great blame in the country.”** Earlier they feared blame if they allowed her to go. Now she reverses the standard: the true blame would be obstructing one wholly given to Govinda. Their own welfare lies in assisting, not preventing, the journey.
+
+The destination is **Dvārakā**, the royal city of Kṛṣṇa, surrounded by high mansions. The sequence has moved from His birth and childhood places toward His kingly city. Whether cowherd boy or sovereign, He is the same Lord; she accepts every mode in which He makes Himself available.
+
+At Dvārakā He lives surrounded by His queens. The commentary allows the bridal implication to stand: take her to the city where He openly receives women who have chosen Him, rather than trying to maintain an impossible life apart from Him.
+
+---
+</details>
 </details>
 ## १० मन्नुमदुरैतॊडक्कमाह वण्
 
@@ -2898,6 +3096,44 @@ ANdAL has hanging tresses and is the divine daughter of periyAzhwAr who is the h
 
 बंगारु भवनालतो प्रकाशिंचे श्रीविल्लिपुत्तुरुकि नायकुडैन पॆरियाळ्वार्ल दिव्य कुमार्तॆ आंडाळ्, पॊडगाटि शिरोजालतो अति सौदर्यवति अयिन आमॆ तन बंधुवुलनु मधुरतो प्रारंभिंचि द्वारक वरकु उन्न दिव्य स्थानालकु तीसुकॆळ्लमनि प्रार्थिस्तू आमॆ ई पदि पाशुरालनु कूर्चिंदि. मधुरमैन संगीतान्नि जोडिंचि पदाल माल वंटि ई दिव्य कीर्तनलु पठिंचगल सामर्थ्यं उन्नवारिकि निवास स्थलं खच्चितंगा परमपदमे.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Beginning with enduring Mathurā and extending as far as prosperous Dvārakā, the long-haired maiden resolved that her own people should carry and place her in His places. This steadfast resolve was sung in sweet music as a garland of refined words by Kōtai, daughter of Viṭṭucittar, lord of Pudu-vai whose golden mansions shine. Vaikuṇṭha is the abode of those able to praise this garland.
+
+**English Translation of the Commentary**
+
+The final verse gathers the geographical movement of the decad into a spiritual resolve. Āṇḍāḷ did not merely list famous places; she **resolved to have herself carried and deposited** wherever Kṛṣṇa's embodied līlā could be approached. Her weakness prevented independent travel, but not desire. Dependence upon others became an instrument of movement toward Him.
+
+Mathurā and Dvārakā mark the span from His early heroic manifestation to His royal dwelling, while the intervening verses dwell upon the cowherd landscape. The full Kṛṣṇa-līlā is therefore embraced as a network of places made sacred by His presence.
+
+The poet is again identified through **Viṭṭucittar**. Her resolve is not detached romantic wandering; it arises from the house of the great devotee and remains protected by that sambandha. The commentary continues to see Periyāḻvār's relation as the stable background of her most extreme bridal speech.
+
+Those who recite and praise this **garland of true/refined words** do not merely admire poetry. By entering the mood in which no place is desired except through relation to the Lord, they become fitted for **Vaikuṇṭha**, the supreme place where separation is finally absent and service is uninterrupted.
+
+---
+
+**Conclusion to the Twelfth Tirumoḻi**
+
+The twelfth decad replaces argument with transport: if the family cannot understand love for Mādhava, let them at least carry the lover to His traces. The commentary uses the whole sequence to show that the soul's true geography is determined by the Lord's presence. Mathurā, Āyppāḍi, Yamunā, Kāliya's pool, Bhāṇḍīravana, Govardhana, and Dvārakā are desired not as independent holy objects but as extensions of His body and līlā.
+
+The next decad intensifies the same principle. When even reaching His places does not immediately produce direct union, Āṇḍāḷ asks for **objects that have actually touched Him**—His yellow garment, tulasī, forest garland, mouth-water, flute-moisture, foot-dust, and finally His embrace itself.
+
+# Thirteenth Tirumoḻi — **Kaṇṇan Ennum** (627–636)
+
+**Avatārikā**
+
+Those who see Āṇḍāḷ's condition are overwhelmed. They try to cure her in the way affectionate relatives naturally would: by speaking of Kṛṣṇa's beauty, qualities, compassion, and deeds, hoping that the nectar of His *kalyāṇa-guṇas* will console her. But in the present stage this remedy has the opposite effect. The commentary compares it to pouring something sharp into an open wound. The Lord's qualities are indeed nectar; yet when the one possessed of those qualities does not come, praise spoken from a distance intensifies the consciousness of absence.
+
+Āṇḍāḷ therefore says, in effect: **do not stand outside me and describe Him. Bring me something that has touched Him.** The decad is organized as a series of bodily remedies derived from His bodily contact: the yellow garment from His waist, cool tulasī from Him, the forest-garland from His chest, moisture from His nectar-mouth, water from the holes of His flute, dust from His footprints, and finally direct contact with His shoulders and chest. The logic is that mere conceptual recollection has become inadequate; only *sambandha*—physical association with Him—can answer a separation whose symptoms have occupied the whole body.
+
+The commentator does not flatten this into ordinary erotic medicine. The Kṛṣṇa whom she seeks is repeatedly identified as the Supreme Lord: the One on the banyan leaf, destroyer of Kaṃsa, Lord of the senses, Govardhana-lifter, bearer of Garuḍa. Bridal bodily language and Vedāntic lordship are one object. Her body is His property, and its anguish arises because what belongs exclusively to Him has not yet been brought into the service and intimacy for which it exists.
+
+---
 </details>
 </details>
 

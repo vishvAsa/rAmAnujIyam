@@ -294,4 +294,22 @@ When asked when did this incident happen?
 - *paim thuzhAyAn perumai* – The supremacy of sarvESvara is highlighted by his wearing fresh/green thiruthuzhAy (thuLasi) garlands; is that needed to be analysed by any less-intelligent people now?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தீர்த்தனுல களந்த சேவடிமேல் பூந்தாமம், சேர்த்தி யவையே சிவன் முடி மேல் தான் கண்டு, பார்த்தன் தெளிந்தொழிந்த பைந்துழாயான் பெருமை, பேர்த்து மொருவரால் பேசக் கிடந்ததே? Verse. Placing the flower-garland upon the purifier's sacred red feet that measured the worlds, and then himself beholding those very [flowers] upon Śiva's crown, Pārtha (Arjuna) attained clarity: the greatness of Him of the cool tuḷasī — is it a thing to be told over again by anyone [as though unknown]? Commentary. (தீர்த்தன்) By bearing upon his head (śiraseā vahana) the water that has washed the feet (pādodaka) of a certain One, Rudra became wholly pure (pariśuddha); and the flower-garland placed upon the feet of that same One was seen upon Rudra's head. Is not the greatness of Him of the cool tuḷasī, who is thus [supreme], well known (suprasiddha)? Need it be told? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Pārtha (Arjuna) offered beautiful flower garlands to His pure feet which measured the world; seeing those very flowers upon Śiva's head, he understood the greatness of the cool-tulasī Lord. Can anyone really speak of it anew?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Must others still investigate the supremacy of the Lord when Arjuna has already examined and established it?
+
+**Vyākhyāna:** “The Purifier's feet that measured the world”: The waters of the Gaṅgā issued from those universally accessible divine feet. Through contact with that water, Rudra became purified and received the name Śiva (“auspicious”). To such feet Arjuna offered lovely flowers. “Arjuna understood the greatness of the One with fresh tulasī”: He understood the Supreme Lord's superiority by finding that worship ultimately reaches Him, even when offered in the way described here. Thus Arjuna's inquiry already demonstrated the Lord's *paratva*.
+</details>
 </details>

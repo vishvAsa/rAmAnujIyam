@@ -88,3 +88,94 @@ title = "58 निर्विशेषब्रह्मणः नित्य�
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 58 — The Distinctionless Doctrine Cannot Establish Brahman's Unique Eternity**
+
+*Nirviśeṣabrahmaṇo Nityatvabhaṅgavādaḥ — aṣṭapañcāśaḥ*
+
+**Close translation of the complete argument**
+
+> पूर्ववृत्तचतुष्केऽपि पूर्वत्वेनोपवर्णिते ।
+> नित्यानित्यविवेकेऽत्र नित्यत्वं वो निरस्यते ॥
+
+Although four preceding topics have already been discussed, here, in the discrimination of the eternal from the noneternal, your interpretation of eternality is refuted.
+
+Scripture teaches the eternality of the true Self in passages beginning:
+
+> नित्यं विभुं सर्वगतम् ।
+
+“Eternal, all-pervading, present everywhere.”
+
+> नित्यो नित्यानाम् ।
+
+“The Eternal among the eternal.”
+
+That eternality cannot be accounted for on your position. Your established teaching is that all things other than Brahman—including ignorance, time and so forth—are noneternal even in their own natures, and Brahman alone is eternal. What is the unique eternality you thus attribute to Brahman? Does it mean (1) existence at all times; (2) freedom from limitation by time; (3) absence of subsequent destruction; (4) absence of sublation; (5) freedom from transformation; (6) having neither a beginning nor an ending; or (7) some other property?
+
+**Not the first:** ignorance too would become eternal. In your doctrine ignorance is related to all time, because you admit that time itself in its entirety is a product of ignorance. How could ignorance fail to be related to that which it produces? If you say ignorance will someday cease, what does that establish? When it disappears, the time which has it as material cause cannot remain, so no time can be shown to exist that stands outside ignorance. If you insist that although ignorance is connected with all time it does not exist **throughout** all time, the word “all time” is redundant in the definition. You could define eternality as mere existence and thereby exclude everything other than Brahman. But the meanings of “existent” and “eternal” are universally acknowledged not to be synonyms, so you cannot adopt that definition. Eternity must therefore involve a thing's obtaining its existence through all times; on your account this condition belongs to ignorance too, so it does not provide a distinction.
+
+**Not the second:** time itself would be free from limitation by time, and thus Brahman would not be uniquely eternal. Time cannot be limited by **another** time, since an infinite regress would follow; nor can it delimit itself, since that would conflict with the distinction of agent and object. You might suggest that it is delimited by its own portions arranged as earlier and later. But then time would become momentary or otherwise have the same impermanence as objects. Perhaps the totality of its portions constitutes its temporal boundary and avoids that consequence. What, then, is “being bounded” by that totality? Is it simply being related to it, or being absent before and after it, or being simultaneous with it, or being identical with it?
+
+If it is simple relation, Brahman too becomes noneternal, since relation to time cannot be avoided. If you evade this by declaring the relation unreal, pots and other empirical objects would become eternal for precisely the same reason. If it is absence before and after time, the alleged periods **before and after time** have no referents. Even a child would not say that time exists before time and after time; nor can one consistently make that very statement in the negative without falling into a self-defeating use of temporal concepts. Time is thereby shown to be without beginning or end; what, then, distinguishes Brahman from it? If delimitation means simultaneity, “simultaneous” lacks meaning where no second time is admitted. If it means identity with a portion of time, pots would become eternal, since the alleged delimitation by being identical with a temporal part does not obtain in them either.
+
+**Not the third:** a destruction [an event of cessation] would itself become eternal because it does not undergo a further destruction. You may ask why this matters. It matters because infinitely many destructions other than Brahman would then be eternal, contradicting your insistence that Brahman alone is so.
+
+**Not the fourth:** “eternal” is not used in ordinary speech as an exact synonym of “unsublated.” In the things commonly regarded as real—for example [the text has a damaged expression mentioning silver]—we do not see the word “eternal” used merely because the cognition has not been sublated. Nor can a word's relation to its meaning be established without ordinary linguistic usage. Conversely, ordinary speakers who have never learned your doctrine call pots and the like “noneternal,” even though they have not experienced the philosophical sublation that your account alleges. Thus their use of “noneternal” does not arise from such sublation.
+
+**Not the fifth:** modifications themselves would be eternal since they are not necessarily modified further. If every modification were itself modified, an endless series would follow. If it becomes the material cause of some further modification, then it assumes the role of a substance. This would produce the astonishing result that substances are noneternal while their modifications are eternal, contrary to ordinary experience and other evidences. Moreover, the impossibility of proving that Brahman is entirely without modification will be discussed in the appropriate place.
+
+**Not the sixth:** empirical possession of a beginning and an end would belong also to Brahman considered as consciousness in your theory, while the absolute possession of such two boundaries would not apply even to the world—so the world too would become eternal. Similarly, the proposed definition “having an unsublated absence of both boundaries” has already been rejected, because the worldly absence of such absolute boundaries is itself not sublated.
+
+**Not the seventh:** if the proposed additional condition is the established, ordinary ground for applying the word “eternal,” common linguistic practice will oppose you. If it is not, then Brahman's eternity is merely metaphorical or a special terminological stipulation, which fails to establish eternity in the ordinary relevant sense. Where, then, is the discrimination of eternal and noneternal things?
+
+There is a further challenge. In arguing against Buddhists and others who call consciousness noneternal, do you intend to prove the eternality of the **object-apprehending cognitions universally known in ordinary life**, or of some consciousness outside common experience?
+
+On the first view there is conflict with perception and other evidence, and the unwanted consequence that **objects** become eternal. Our present perception of a pot apprehends the pot as existing at the time of that perception; it does not apprehend its existence in earlier and later times, even where the object may in fact exist then. Why is this? Because a cognition, as ordinarily understood, illuminates its object under the temporal conditions associated with its own occurrence. If the cognition itself were unrestricted by time, its object should likewise be illuminated without temporal restriction. Its eternality would then be unavoidable on the strength of the very same unsublated apprehension. Even if you say that cognition apprehends an object in the form in which the object is bound to its own time, a **single** sense cognition would still have to reveal the object throughout its entire existence, which is contrary to experience.
+
+The same difficulty affects inferences and other cognitions which apprehend objects as present. Cognitions that apprehend their objects as past or future do so relative to **their own** time. If cognitions themselves had no temporal restriction, the objects apprehended by them could not bear the limitations described by “past” and “future.”
+
+On the second view, where some extraordinary consciousness is invoked, the very subject to which the inference is applied has not been established. If you say that scripture establishes it, then, if scripture already proves it eternal, inference is unnecessary. If scripture establishes it as noneternal, that defeats the conclusion. Mere consciousness, being already known in ordinary experience, is not the extraordinary thing for which separate scriptural proof is claimed.
+
+There is also the question: is eternality the **essence** of consciousness, or a **property** of it? If it is its very essence, it should be immediately apprehended as “eternal” through self-luminosity alone. If a property, is the property known solely through the self-luminosity of consciousness, or by another cognition? In the first case the same difficulty recurs. In the second, is the property apprehended as residing **in consciousness**, or in some other manner? If it resides in consciousness, consciousness itself becomes an object of another cognition, possesses a genuine property, and incurs the consequences you wish to reject. On the last interpretation, the eternity of consciousness is not proved: merely showing that *some* eternity exists somewhere does not establish that consciousness is eternal. Otherwise everything indiscriminately would become eternal.
+
+Competent readers should apply parallel dilemmas to the alleged properties of bliss and so forth.
+
+For these reasons the inference “consciousness is eternal because it is unproduced; what is noneternal is produced, like a pot” is also defeated. It is inconclusive because of prior nonexistence (*prāgabhāva*), which lacks origination in the relevant sense and yet is not eternal [as an enduring positive substance]. Even if the inferential subject is restricted by adding “being a positive entity,” your own ignorance remains a counterexample: in your system ignorance has no beginning but has an end.
+
+Further, what is to be the subject denoted by the word “consciousness” in this inference? Is it the self known inwardly as “I”? Or the object-cognizing awareness recognized everywhere? Or that very awareness, deprived of every object and every bearer, which, as it were, has taken the renunciant's path in the company of your philosophy?
+
+Not the first: that would prove only what we already grant [the eternality of the real self]. Not the second: it contradicts universal experience, and the proposed inferential ground is not established. It would also make the senses and other instruments, as well as this very effort to formulate an inference, useless. If you say those instruments are required to **manifest** consciousness, your claim that consciousness is always manifest excludes such a requirement. If you abandon eternal manifestation, you approach our own view. If you say the instruments merely serve to make the ever-self-luminous Self's consciousness **clearer**, that too fails; the difficulty with degrees of clarity has been treated elsewhere. Nor the third: the subject itself is unestablished, as has already been argued.
+
+If you say that the very inference under discussion establishes that special consciousness, you reason in a circle: the inference can be applied only after that consciousness has been established as its subject, yet the subject is supposed to be established only by applying the inference. The same method may be used to refute arguments concluding “consciousness is immutable because it has not been produced” and similar assertions.
+
+Thus Brahman's unique eternality has not been established on your doctrine, and so the intended discrimination of an eternal reality from noneternal things fails. After careful examination, even the general discrimination “the eternal is to be chosen” becomes unproductive as you use it.
+
+The concluding verses state:
+
+> आनन्त्यानन्दनित्यत्वप्रभृतीनां स्वरूपतः ।
+> विभागे सविशेषत्वमविभागे त्वसत्यता ॥
+
+“If infinity, bliss, eternity and the like are intrinsically distinguished, the result is a reality with attributes; if they are not distinguished, [their separate predication] is untrue.”
+
+> सौगतोक्तेऽपि विज्ञाने स्वरूपं विद्यते ततः ।
+> नित्यतावदिवि(वाद)वेकस्ते नैरर्थक्येन जायते ॥
+
+“Even the consciousness spoken of by the Buddhist is assigned a nature; therefore your distinction concerning eternity comes to be without purpose.” **Reading note:** The source has the damaged form `नित्यतावदिवि(वाद) वेकस्ते`; the rendering reflects only the intelligible argumentative sense, without claiming a settled critical reading.
+
+> ॥ इति शतदूषण्यां निर्विशेषनित्यत्वभङ्गवादः अष्टपञ्चाशः ॥५८॥
+
+Thus ends Vāda 58, “Refutation of Eternity in the Distinctionless Doctrine.”
+
+**Explanation of the vāda in simpler terms**
+
+Deśika accepts that Brahman is eternal. He rejects the *particular definitions* of eternity proposed when Brahman is said to be the only real thing and absolutely without properties. He tries out seven definitions—existing at all times, beyond time, never destroyed, never contradicted, never changing, without beginning or end, and a miscellaneous further property—and asks whether each accidentally applies to ignorance, time, prior absence, or the phenomenal world too. He also attacks an inference from *unproduced* to *eternal*, emphasizing that a logically valid reason cannot have counterexamples and that one must first establish exactly what “consciousness” is the subject of the proof. If eternity is an attribute genuinely distinguishing Brahman, the reality is not entirely attribute-free; if no genuine difference can be made between eternity, bliss, infinity, and consciousness, the scriptural words risk becoming empty labels.
+
+---
+
+---
+</details>
+
+</details>

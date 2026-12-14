@@ -256,4 +256,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ulagil thirivEnO* – Unable to either be finished or survive happily, I am grieving here like a yAthanASarIram (the subtle body) which is tormenting in hell.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பாயோரடி வைத்து அதன்கீழ்ப் பரவை நிலமெல்லாம் தாய் ஓரடியால் எல்லாவுலகும் தடவந்த மாயோன் ! உன்னைக் காண்பான் வருந்தி யெனை நாளும் தீயோடுடன்சேர் மெழுகாய் உலகில் திரிவேனோ ? Verse. Setting one striding foot, and, beneath it, [covering] all the wide-sea earth; with one [other] foot straddling and measuring all the worlds — O wondrous one (Māyōṉ)! To behold you, toiling, for how many days shall I wander in the world, [like] wax joined together with fire? Commentary. (பாயோரடி வைத்து) [Longing] “I must behold you, [you] who, [saying] ‘I must join him to my holy feet,’ wandered seeking me with your sacred foot, with great toil — like one who searches [for] a priceless gem (ratna) that he has lost, under the pretext of striding the worlds (loka-vikramaṇa-vyāja)” — and, longing [thus] to behold you, [crying] “Where art thou, O my Lord?”, and, toiling and searching, not being granted to behold [you] — shall I, burning (dahyamāna) [like] wax joined together with fire through the fire of grief (śokāgni), [go on] wandering in this world as long as [my] days last? — so he says.
+</details>
 </details>

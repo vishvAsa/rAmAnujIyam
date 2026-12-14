@@ -303,4 +303,32 @@ See nampiLLai‘s vyAkyAnam.
 - *ni pUth thaN mAlai nedu mudikku* – For your divine crown which reveals your supremacy over everyone which cannot survive without cool flower garland, my prANa/saththai (life/existence) is the desired garland.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மாய்த்தல் எண்ணி வாய்முலை தந்த மாயப் பேயுயிர் மாய்த்த, ஆய மாயனே, வாமனனே மாதவா, பூத்தண் மாலை கொண்டுன்னைப் போதால் வணங்கேனேலும், நின் பூத்தண் மாலை நெடுமுடிக்குப் புனையும் கண்ணி எனதுயிரே. Verse. O wondrous Cowherd (Māyaṉ) who destroyed the life of the wily demoness (Pūtanā), who, intending [your] destruction, gave [you] her breast to [your] mouth! O Vāmana! O Mādhava! Though I do not worship you with cool flower-garlands and blossoms — yet the garland [woven] to deck your cool flower-garlanded lofty crown is my very soul. Commentary. (மாய்த்தல்) Though, at the [proper] times of attainment (prāpta-kāla), I did not worship you — whose nature it is to destroy the enemies of those who resort to you (āśrita-virodhi-nirasana-svabhāva), who grant what those who resort to you desire (āśrita-samīhita-prada), and who are the consort of Śrī (śriyaḥ-pati) — with cool flowergarlands, yet my very soul (ātman) has become the garland that decks your cool flowergarlanded lofty crown — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மாய்த்தலெண்ணி வாய்முலைதந்த மாயப்பேயுயிர்
+மாய்த்த ஆயமாயனே! வாமனனே! மாதவா!
+பூத்தண்மாலைகொண்டு உன்னைப்போதால்வணங்கேனேலும் நின்
+பூத்தண்மாலைநெடுமுடிக்குப் புனையும்கண்ணிஎனதுயிரே.
+
+**IAST transliteration**
+
+māyttaleṇṇi vāymulaitanta māyappēyuyir
+māytta āyamāyaṉē! vāmaṉaṉē! mātavā!
+pūttaṇmālaikoṇṭu uṉṉaippōtālvaṇaṅkēṉēlum niṉ
+pūttaṇmālaineṭumuṭikkup puṉaiyumkaṇṇieṉatuyirē.
+
+**Verse translation:** O wonder-working cowherd boy who slew the life of the deceitful demoness who offered her breast intending to kill! O Vāmana! O Mādhava! Though I cannot come at the appointed times to worship you with a cool flower-garland, my life-breath itself is the garland adorning your great, flower-crowned head.
+
+**Commentary — introductory note:** Rejoicing, he says that his very life has become the cooling ministration suited both to the exhaustion caused by the act of drinking Pūtanā’s poisoned milk and to the tenderness of the Lord who is the Consort of Śrī.
+
+**Commentary — detailed explanation:** Even though I have not been able to come into your presence at the proper times and serve you with a cool garland of flowers, my life itself has become the sacred wreath placed upon your head, which cannot remain without its refreshing divine garland.
+</details>
 </details>

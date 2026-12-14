@@ -259,4 +259,11 @@ See nampiLLai‘s vyAkyAnam.
 - *en thUdhu uraiththal seppuminE* – Please go an inform the message of me who is having withered flowers in my head, to him. Inform him my state of having to send messenger while he had lovingly said that he will come himself.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தெளிவிசும்பு கடிதோடித் தீவளைத்து மின்னிலகும் ஒளிமுகில்காள்! திருமூழிக்களத்துறையும் ஒண்சுடர்க்குத் தெளிவிசும்பு திருநாடாத் தீவினையேன் மனத்துறையும் துளிவார்கட்குழலார்க்கு என் தூதுரைத்தல் செப்புமினே. Verse. O radiant clouds that run swiftly across the clear sky, girding [it] with fire and gleaming with lightning! To the bright radiance that dwells at Tirumūḻikkaḷam — [him] of the dripping [tuḻasī-]garland tresses, who dwells in the mind of me of cruel karma [as] in his sacred Realm, [that] clear sky — declare, [as] my message, [what I bid you] tell!
+
+Commentary. (தெளிவிசும்பு) "Is it enough to say, 'Grant to her'? Need one not say, 'Grant to so-and-so'?" [If it be asked:] Say, "Grant to her whose heart you [now] take as your sacred Realm and dwell in!" — so she says.
+</details>
 </details>

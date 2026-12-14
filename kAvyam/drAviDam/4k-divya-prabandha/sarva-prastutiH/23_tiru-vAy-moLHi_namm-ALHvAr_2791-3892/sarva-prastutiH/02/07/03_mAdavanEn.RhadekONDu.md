@@ -334,4 +334,22 @@ Would he give a bitter medicine to eliminate these?
 - *en gOvindhanE* – AzhwAr thinks that krishNAvathAram was done for AzhwAr only. periyAzhwAr thirumozhi 1.7.11 “*AtkoLLath thOnRiya Ayar tham kO*” (emperumAn who appeared to win over others as the leader of cowherd clan).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மாதவனென்றதே கொண்டென்னை யினி யிப்பால் பட்டது, யாதவங்களும் சேர்கொடேனென் றென்னுள் புகுந்திருந்து, தீதவம் கெடுக்குமமுதம் செந்தாமரைக் கட்குன்றம், கோதவமிலென் கன்னற்கட்டி யெம்மானென் கோவிந்தனே. Verse. “On the strength of my having said ‘Mādhava’ alone, henceforth I will not tally against you any penances [I did] in the time before this” — so [saying], he entered and abode within me: the nectar that destroys evil, the hill of red-lotus eyes, my flawless lump of cane-sugar, my Lord, my Govinda. Commentary. (மாதவன்) If it be asked, “What is the merit in me that was the cause of the Lord's making me a Vaiṣṇava, so that he draws into his fold even those connected with me?” — this tells what it was. When one whom Pirāṭṭi (Śrī) has accepted by her own free choice (yadṛcchayā) utters some word, the Lord, with the very look with which he regards one truly accepted by Pirāṭṭi, taking that word alone as sufficient, regarded me; and, thinking, “It is only for want of this one that I have gone so long a time bereft,” he grew bewildered (mohita) as he dwelt upon the time he had lost, and remained long absorbed. Then, roused (prabuddha), [reflecting] “What is past cannot now be undone; at least in the time henceforth I shall not let him go” — the Lord, possessed of unsurpassed beauty, the supreme object of enjoyment, accessible to those who resort to him (āśrita-sulabha), and supremely compassionate (parama-kāruṇika), entered and abode within me, and, removing both the fault rooted in my very nature (svarūpaprayukta-doṣa) and the fault produced by [secondary] causes (hetu-kṛta-doṣa) that obstruct union with himself, became to me the supreme object of enjoyment — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Merely upon my uttering “Mādhava,” He entered me, saying, “From this time I will not let any of those defects reach him.” He is nectar removing all evil, a mountain of red-lotus eyes, a pure lump of sugar without blemish, my Lord, my Govinda.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Through the bare utterance of the sacred name Mādhava, He removed all my faults and graciously accepted me.
+
+**Vyākhyāna:** “Mādhava”: He regarded the mere speaking of this divine name as equivalent to taking refuge by a discipline ordinarily accomplished only with great expenditure and difficulty. “We lost him throughout the long past; at least in the time that remains I will permit not a single fault to touch him.” With this resolve He entered me and abides without interruption. While becoming unsurpassably delightful to me, He destroys both the defects inherited from beginningless existence, which might seem intrinsic to my nature, and fresh defects that arise daily through particular causes. Through union with me His divine eyes grew red and blossomed, and His sacred body became expansive. Another explanation takes “evil and loss” as sins admitting expiation and sins for which no expiation is available. “Pure sugar lump”: He is delightful like a mass of sugar whose preparation has suffered no mistake and which is unstained by contact with anything alien; by revealing this sweetness He won me as His servant. “My Govinda”: He became Govinda in order to accept me.
+</details>
 </details>

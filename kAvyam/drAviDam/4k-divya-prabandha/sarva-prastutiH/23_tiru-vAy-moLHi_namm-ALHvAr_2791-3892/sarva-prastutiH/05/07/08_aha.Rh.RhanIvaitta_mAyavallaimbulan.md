@@ -335,4 +335,9 @@ I have truly well understood the senses which are created by you, having amazing
 नी नुंडि दूरमय्ये वारिनि बहिष्करिंचडानिकि, नीवु सृष्टिंचिन जयिंचलेनि इंद्रियालनु नेनु बागा अर्थं चेसुकुन्नानु. नीवु नन्नु कष्टकरमैन बुरदलोकि नॆट्टिवेस्तुन्नावेमोननि नेनु भयपडुतुन्नानु. ओ! दगदग मॆरिसे माणिक्यमुलतो निर्मिंचबडिन ऎत्तैन भवनमुलुन्न सिरीवरमंगै दिव्य देश नियामकुडा! बकासुरुनि मुक्कुनु चील्चिन ओ ना स्वामी!  “ई विधंगा ऎंबॆरुमान्  सर्वशक्ति संपन्नुडु अयिनप्पटिकी, अतडु नाकु सहाय पडकुंडा नन्नु दूरंगा नॆट्टिवेस्तुन्नाडु” अनि आळ्वारु भाविस्तुन्नारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அகற்ற நீவைத்த மாயவல்லைம் புலன்களாமவை நன்கறிந்தனன், அகற்றி என்னையும் நீ அருஞ் சேற்றில் வீழ்த்தி கண்டாய், பகற்கதிர் மணிமாட நீடு சிரீவர மங்கை வாணனே, என்றும் புகற்கரிய எந்தாய்! புள்ளின் வாய் பிளந்தானே!. Verse. The wondrous, strong five senses that you set [in me] to put [me far] away [from you] — these I have now well known [for what they are]. [Do not,] putting me too away, cast [me] into the hard mire, behold! O Lord (vāṇaṉ) of Śrīvaramaṅkai of tall jewelmansions [bright as] the day's rays! O my Father, ever hard [for the unworthy] to reach! O you who split the [demon-]bird's beak! Commentary. (அகற்ற) [When the Lord seems to say,] “What if [I did] put you away?” — The objects of sound and the rest (śabdādi-viṣaya), which ought to be shunned as being obstacles to attaining you (tvat-prāpti-virodhitayā parihārya), [these you] set in my hand — did you not [already] put [me] away, in that very moment? [But] this hardness [of access] of yours — is it [only] for the hostile (pratikūla)? Is it hard [to reach you] for the favourable (anukūla) too? — so he says.
+</details>
 </details>

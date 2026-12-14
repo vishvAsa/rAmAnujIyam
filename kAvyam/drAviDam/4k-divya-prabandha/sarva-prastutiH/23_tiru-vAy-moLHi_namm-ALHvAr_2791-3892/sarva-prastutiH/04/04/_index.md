@@ -117,4 +117,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+In order that the Āḻvār might assimilate the joy arising from contemplation of the Lord's extraordinary affection, the Lord, who knows the Āḻvār's nature, loosens their union. Unable to see the Lord so devoted to him, the Āḻvār becomes distraught. He obtains momentary relief by seeing things resembling the Lord or connected with him, only to suffer all the more because he cannot actually see him. He sets forth this state through indirect representation (*anyāpadeśa*).
+</details>
 </details>

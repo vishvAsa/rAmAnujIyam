@@ -281,4 +281,38 @@ See nampiLLai‘s vyAkyAnam.
 - *oLi maNivaNNanaiyE* – The aforementioned aspects look similar to the distinguished form of bhagavAn.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Shall I call him the source of the celestials? Shall I call him the divinity of the celestials? Shall I call him the enjoyment of the celestials? Shall I call him the all-in-all of the celestials? Shall I call him flawless wealth? Shall I call him flawless heaven? Shall I call him flawless Release (mōkṣa)? — the bright-jewel-hued one. Commentary. (Vāṉavar) Shall I say he is the support (dhāraka) of the celestials? Shall I say he is their divinity (daiva)? their enjoyment (bhoga)? their all-in-all (sarvasva)? Shall I say he is the Self (ātma-bhūta) of the full worldly prosperity (aihika pūrṇa-sampat)? the Self of the full heavenly human end (pūrṇa-svarga-puruṣārtha)? the Self of Release (mokṣa), which is the mark of the supreme human end (parama-puruṣārtha-lakṣaṇa)? Speaking him how, would he ever be spoken of in full (pūrṇa)? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வானவராதியென்கோ? வானவர்தெய்வமென்கோ?*
+வானவர் போகமென்கோ? வானவர்முற்றுமென்கோ?*
+ஊனமில்செல்வமென்கோ? ஊனமில்சுவர்க்கமென்கோ?*
+ஊனமில்மோக்கமென்கோ? ஒளிமணிவண்ணனையே.
+
+**IAST-style transliteration**
+
+vāṉavarātiyeṉkō? vāṉavarteyvameṉkō?*
+vāṉavar pōkameṉkō? vāṉavarmuṟṟumeṉkō?*
+ūṉamilcelvameṉkō? ūṉamilcuvarkkameṉkō?*
+ūṉamilmōkkameṉkō? oḷimaṇivaṇṇaṉaiyē.
+
+**English translation of the pāsuram**
+
+Shall I call the radiant, gem-hued One the origin of the immortals, their deity, their enjoyment, or the entirety of the immortals themselves? Shall I call him wealth without defect, heaven without defect, or faultless liberation?
+
+**English translation of the commentary — Avatārikā**
+
+The Lord possesses every human goal, beginning with worldly dominion, as his own dominion.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The immortals”: shall I call him everything constituting the essential nature, continued existence, and all else belonging to the undeluded eternals? “Without defect”: shall I call him the entirely complete goals of humanity, including liberation? “The gem-hued one”: the Lord distinguished by extraordinary beauty.
+</details>
 </details>

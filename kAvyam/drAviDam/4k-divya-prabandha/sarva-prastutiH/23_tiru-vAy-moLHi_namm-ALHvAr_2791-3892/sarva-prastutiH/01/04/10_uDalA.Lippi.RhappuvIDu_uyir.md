@@ -364,4 +364,24 @@ See nampiLLai‘s vyAkyAnam.
 - *vinaiyOm onRAm aLavum vidal* – While the whole purpose of creation is to reach him and perform kainkaryam to him, I am being separated due to my sins; you have to hold on to him until I reach him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+O my tender heart! When you see the Lord who bears the mighty disc — He who, being the source of the ocean of body, of birth, release, soul, and all, creates the ocean’s water and sleeps within it — tell Him this, and let Him not go, until we the karma-laden become one [with Him]. (Uḍalāzhi) ‘When you see our supremely compassionate Lord, who, having created the whole universe, reclines upon  the  Milk-Ocean  bearing  His  divine  weapons beginning with the sacred disc, for the protection of the created world — tell Him this: “My being was ordained [only for His service] … what is this plight, my service undone?” [as in the previous verse]; and until He grants
+
+what we long for, do you, O heart, hold me up in life.’ So she speaks to her own heart. TRANSLATOR’S NOTE The sequence of messengers ends where it began the inner drama — with the heart itself. Having exhausted herons, cuckoos, swans, anrils, bees, parrot, and myna, the heroine turns to her own neñju (heart/mind), begging it to keep her alive until union comes. The image of the Lord reclining on the Milk-Ocean (Kṣīrābdhi-śāyin) reasserts His protective sovereignty even amid her despair.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He creates all bodies and births, the self and all else, and brings forth the ocean of waters wherein He reposes; His divine discus destroys the enemies of those who seek refuge. O foolish, swirling mind, see Him and convey this message; do not abandon me until the evil of our karmas has come to an end.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the tenth verse she contemplates the condition of being entirely His possession that was expressed in the previous verse. She entreats her agitated mind to convey her case to the Lord and remain with her until their matter is settled.
+
+**Vyākhyāna:** “Bodies, births ...”: He brings about the birth of innumerable bodies, unites selves with those bodies, and produces everything else. Creating the vast single ocean of waters, He lies therein to carry out subsequent acts of creation and so forth. He bears the divine discus, whose nature is to remove obstacles that threaten devotees. When you see such a Lord, convey what was said in the preceding verse. “Do not abandon ...”: O foolish mind, turning restlessly round, do not desert me until our business reaches its conclusion. Alternatively the expression may address the mind as well-proportioned and gentle.
+</details>
 </details>

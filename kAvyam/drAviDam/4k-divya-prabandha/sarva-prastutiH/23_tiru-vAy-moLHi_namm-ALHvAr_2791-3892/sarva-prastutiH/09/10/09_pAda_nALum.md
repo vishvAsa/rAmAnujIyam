@@ -279,4 +279,11 @@ As his divine feet are enjoyed always, previous sorrows will go; further sorrows
 अतडि दिव्य पादालु ऎल्लप्पुडू आनंदान्नि प्रसादिस्तायि, मुनुपटि मन दुःखालनु तॊलगिस्तायि; आपै मळ्ळी दुःखालु कलुगकुंडा चेस्तायि; अंदुवल्ल, नाकु ए चिंता लेदु? केवलमु वेदमु द्वारा मात्रमे तॆलियगल आदि मूलमैन भगवानुडु तिरुक्कण्णपुरंलो निवासुडै उन्नाडु. अटुवंटि भगवानुडिनि नित्यमु वेद उपासनमु चेयुवारु कोरुकुंटारु, वारिकि ऎटुवंटि दुःखमु कलुगदु. ‘पिणि’, ‘एदम्’ पूर्वागं (शराणागतिकि मुंदु चेसिन पापालु) मरियु उत्तरागं (शराणागतिकि तरुवात चेसिन पापालु) अन्न अर्थमुलनु सूचिस्तायि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பாதம் நாளும் பணியத் தணியும் பிணி ஏதம் சாரா எனக்கேல் இனியென் குறை?
+
+வேதநாவர் விரும்பும் திருக்கண்ணபுரத்து ஆதியானை அடைந்தார்க்கு அல்லலில்லையே. Verse. [If,] day by day, [one] bows to [his] feet, malady abates; harm comes not; for me, then, what lack is there now? To those who reach the Primal One (Āti) at Tirukkaṇṇapuram — [him] whom the Vedatongued [sages] cherish — there is no distress. Commentary. (பாதம் நாளும்) When one thus resorts to his sacred feet, all the after- and fore-sins (uttara-pūrva-agha) that are obstacles to the experience of the Lord (bhagavad-anubhava-virodhi) depart. In this there is no doubt (saṃśaya) — [so] saying, [he continues:] I have obtained to grasp his sacred feet alone as both the thing to be attained (prāpya) and the means of attaining (prāpaka). What lack have I now? — [thus] he speaks of his own gain (svalābha) — so he says.
+</details>
 </details>

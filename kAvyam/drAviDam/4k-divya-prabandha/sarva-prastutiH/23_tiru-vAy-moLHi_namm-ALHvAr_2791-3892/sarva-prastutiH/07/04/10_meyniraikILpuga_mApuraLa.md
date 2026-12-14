@@ -296,4 +296,9 @@ krishNa, who eliminates danger, lifted up the gOvardhana hill, stopped the disas
 आपदलनि तॊलगिंचे कृष्णुडु गोवर्धन गिरिनि पैकि ऎत्ति रेपल्लॆ (तिरुवाय् प्पाडि) वासुलकि मरियु गोवुलकि विपत्तु कलिगिंचे वर्षान्नि आपाडु. वाळ्ळु आ पर्वतमु क्रिंद आश्रयं पॊंदटानिकि, कॊंडपैन उन्न पशुवुलु दॊरिलि क्रिंदकु वच्चि आ पर्वतमु क्रिंद तलदाचुकोवडानिकि, नीरु निंडिन कॊलनुलु पॊंगि घोरमैन शब्दालु चेसुकुंटू प्रवहिंचडानिकि  कृष्णुडु गोवर्धन गिरिनि पैकि ऎत्ति व्रेपल्लॆनु रक्षिंचाडु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மேய்நிரை கீழ்புக மாபுரளச், சுனை வாய் நிறைநீர் பிளிறிச் சொரிய, இன ஆநிரை பாடி யங்கே யொடுங்க, அப்பன் தீமழை காத்துக் குன்றமெடுத்தானே. Verse. The grazing herds entering below, the beasts [elephants] rolling [down], the mouths of the springs [pouring] their full waters roaring [down], the herds of kine and the cowherd-village (pāṭi) sheltering there — [ah,] my Father, warding off the cruel rain, lifted up the hill! Commentary. (மேய் நிரை) So that the cattle (paśu) and the cowherds (iṭaiyar), entering below, might abide fearless (nirbhaya); and so that the herds of forest-elephants moving upon the mountain (mahīdharopari-vartamāna-vana-kari-yūtha) [might] roll below; and so that the springs full of water (pūrṇa-rasa-saras), face-downward (adho-mukha) [and] with a roar (sa-ghoṣa), [might] pour [down] (pravahaṇa) — [my Father,] lifting up Śrī Govardhana, warded off the afflicting (bādhaka) rain (varṣa) and conquered (jaya) Indra — [so] my Father [did] — so he says.
+</details>
 </details>

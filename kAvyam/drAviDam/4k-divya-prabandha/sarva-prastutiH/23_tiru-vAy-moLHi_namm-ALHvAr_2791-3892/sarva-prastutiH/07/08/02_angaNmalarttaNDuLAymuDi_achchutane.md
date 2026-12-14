@@ -251,4 +251,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ivai enna vichiththiramE* – How variegated are these! Kindly explain.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அங்கண் மலர்த் தண்டுழாய் முடி அச்சுதனே! அருளாய் திங்களும் ஞாயிறுமாய்ச் செழும்பல் சுடராயிருளாய் பொங்கு பொழி மழையாய்ப் புகழாய் பழியாய்ப் பின்னும் நீ வெங்கண் வெங்கூற்றமுமாம் இவையென்ன விசித்திரமே! Verse. O Acyuta of the crown [decked with] cool tuḷasī of beautiful-eyed blossoms! Make [it] clear [to me]! Being [the inner Self of] moon and sun, being the rich, many luminaries [stars], being darkness; being the surging, pouring rain; being fame, being blame; and, moreover, being fierce-eyed, fierce Death (kūṟṟam) — [ah,] what [a] wonder (vicittiram) are these! Commentary. (அங்கண் மலர்) O you who have on [your] sacred crown the sacred tuḷasī [decked] with lovely honeyed (madhu) blossoms, and to whose beauty there is never any lapse (cyuti)! Being moon and sun, being the beautiful, manifold constellations (nakṣatra), being darkness (tamas), being the surging, pouring rain, being fame, being blame, and, moreover, being fierce-eyed, fierce Death (mṛtyu) — what [a] variegation (vaicitri) [is this]! — so he says.
+</details>
 </details>

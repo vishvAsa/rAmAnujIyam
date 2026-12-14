@@ -125,3 +125,127 @@ title = "02 जिज्ञासानुपपत्तिवादः"
 । वत्सकुलजलधिकौस्तुभनृसिंहगुरुसुतेन सिंहदेवेन कृतायांशतदूषणीटीकायां द्वितीयो वादस्समाप्तः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 2 — The Impossibility of Inquiry into Brahman on the Opponent's Account**
+
+*Jijñāsānupapattivādaḥ dvitīyaḥ*
+
+**Translation**
+
+> अथ स्वात्मैकभासस्य निर्विशेषस्य दुष्यतः ।
+> विशुद्धस्यापि जिज्ञासा परेष्टा प्रतिषिध्यते ॥
+
+Next, we refute the inquiry (*jijñāsā*) accepted by the opponents concerning what they regard as distinctionless Brahman—Brahman that shines by itself alone, yet is said both to suffer [the appearance of] defilement and to be completely pure.
+
+They say that what is designated by the word *brahman* and made the object of inquiry is a reality consisting solely of the illumination of its own nature, without beginning or end to that illumination, utterly empty of all distinctions, obscured by beginningless ignorance and yet eternally pure. Here there is a remarkable contradiction.
+
+How can there be a desire to know something which is not an object of cognition? Inquiry arises with regard to a thing known in a general way and requiring to be known in a more particular way. Otherwise, in the absence of a cause and purpose, such inquiry is impossible. But our opponents do not admit that Brahman is an object of both these sorts of knowing.
+
+An examination preceded by the desire to know is undertaken here. Such an examination proceeds by the presentation of a means of valid knowledge. And a means of valid knowledge cannot be examined if it has no object. If it has an object, however, that object is thereby knowable; then the unwelcome consequences asserted by the opponents themselves follow: what is knowable is unreal, insentient, and so forth.
+
+You might say: “The self-illumination of Brahman's own nature is both the cause and the result of the inquiry.” No: we ordinarily find that the cause and result of inquiry occupy their proper places in relation to it, whereas such an illumination does not stand in the required relation as an effect produced in the person who inquires. If illumination, being beginningless, were the independent cause of inquiry, the inquiry itself would have no beginning. If the cause depended on something else, then, as in ordinary experience, it would depend on awareness of the object to be investigated. As for the proposed result, if it had not existed before, it would have to be either a sheer nonentity or a produced entity; if it existed already, it could not be the result. Moreover, if it really came to be a result, its beginningless character would be destroyed.
+
+Perhaps inquiry is possible because Brahman, in its adjunct-qualified aspect, is an object of both kinds of knowledge. Not so. Even if its being the object that motivates inquiry is admitted, should the result also concern this conditioned aspect, that result would be an erroneous cognition. No sensible person embarks upon an undertaking for the purpose of producing an error, because an error is not something to be accomplished as a genuine end. If you say that those who mistake such error for valid cognition do undertake to produce it, then people who confidently take their initial erroneous impressions for knowledge would be just as competent as accomplished examiners. Moreover, such a view contradicts your teacher's instruction that everything other than Brahman's own nature is unreal.
+
+You might suggest that what is to be accomplished is only self-witnessing, or greater clarity, as in the case of meditative absorption, even though the relevant reality is eternal. But if self-witnessing and clarity are of the very nature of Brahman, they are accomplished already. If they are attributes, a difficulty arises: are they real or unreal? If clarity is the shining forth of some additional form, that very form is subject to the same alternative. In what is eternally self-witnessing, partless, and without distinctions, what new form is there now to be illumined?
+
+Again, what form could the inquiry take: “What is this?” or “How is it?” In each case it is impossible to dispense with a distinction between some known and some unknown aspect. If everything is already known, inquiry is useless; if nothing whatever is known, it has no ground. Perhaps it will be objected: “What about questions like ‘What?’ and ‘How?’” But in these too the interrogative is directed toward determining something particular within an aggregate already apprehended in general. It is concerning such particulars that “what?” and “how?” arise.
+
+One who would deny the very nature of inquiry by challenging the division into known and unknown elements would thereby seek to destroy inquiry into Brahman as well. What relevance would such a manoeuvre have to the present argument? We too accept inquiry here as it is accepted in ordinary life. Otherwise the inquiry would never begin and scriptural investigation would perish.
+
+It may be argued: “Let there be an initial cognition of Brahman's nature in general, followed by inquiry into its particular character as opposed to superimposition.” Do not say so. Where there is absolutely no distinction, a general nature cannot be established; and where no generality exists, there can be no particularity. Should you appeal to imagination to account for both, then, if the general nature is imaginary, the genuine nature of the object disappears and a corresponding real particular is impossible. What is utterly nothing cannot become a particular something: no one asks whether the horn of a donkey is blunt.
+
+Besides, the revealed statement:
+
+> अस्ति ब्रह्मेति चेद्वेद सन्तमेनं ततो विदुः ।
+
+“If one knows ‘Brahman exists,’ then they know Him as existent” [Taittirīya, as cited], cannot tolerate the denial of a general apprehension of Brahman's existence. For this reason the suggestion that an imagined appearance of existence in general gives rise to the desire to know a particular is also answered; it contradicts your own position. If the particular itself is only imagined, inquiry into it is fruitless. Nobody who remains within the Vedic tradition can accept that the inquiry into Brahman is intended either to invent a previously nonexistent characteristic of Brahman or merely to become aware of another characteristic imagined earlier.
+
+Perhaps the aim is to know that an imagined characteristic is unreal. In that case Brahman is not the object of inquiry at all. Rather, what is investigated is whether this particular characteristic is real or unreal. You may ask why that matters. First, it destroys the natural sense of the revealed texts and of the Sūtras. It also contradicts your own position that the identity of Brahman and self is to be known from scripture.
+
+If you answer that knowing the unreality of the imagined difference is itself knowing that identity, it will not do. Such a description could apply even to the doctrine of the Madhyamika [Buddhists]; your intended nondual identity would not thereby have been established, and your disagreement with them would disappear.
+
+Further, you maintain that by knowing the unreality of imagined attributes we may establish Brahman's freedom from them, and thus make inquiry possible. But if that freedom was already included in the general understanding of Brahman, it need not be investigated. If it lies beyond that general understanding and is real, Brahman has a second real determinant. If it is unreal, one has asserted the reality of the conjunction with its counterpositive [that whose absence is being asserted]. Presence and absence of association are mutually incompatible by nature; and where a contradiction occurs, there is no third way of maintaining their joint status. If even freedom from the imagined qualification is itself imaginary, how is the imagined qualification thereby removed? Mere removal of one imagined thing or another could be had already; why suffer the labour of inquiry for that? Therefore either admit that a real existent is characterized by two real modes of apprehension, or abandon inquiry into it.
+
+Furthermore, if what the seeker is to know is impure Brahman, the uselessness is unavoidable, since you do not admit that its appearing in that way cures transmigration. If you did, liberation would already have been obtained and what purpose would inquiry serve? In what sense could a scripture teaching an impure thing be a revealer of reality? And how could knowledge of what is not real dissolve error? You might compare a mistaken apprehension of an object [such as a rope] that removes another mistaken apprehension [such as a snake]. It cannot work: on that analogy some further error continues, so one has not established the complete finality of release. As already explained, genuinely reality-revealing knowledge capable of eliminating that further error is not available in your system. Nor will you be able to posit the destruction of error without any cause, for that will be refuted later.
+
+If, on the other hand, what is to be known is pure Brahman, that also cannot be the object of inquiry on your account, because you do not admit that a cognitive act directly touches its intrinsic nature. You may compare it to the method of pointing out the moon by directing someone first toward a branch: the branch serves only as an indicator of the moon. Yet without the relevant knowledge reaching its proper object, how can the example and the case illustrated stand in a relation of indicator and indicated? And if Brahman is made the object of that cognition, how does it escape the undesirable consequences you attach to being known? If you answer that the cognition itself is true, while error concerns only the knowability of its object, the role of sentences that reveal reality vanishes. Error cannot arise without the relevant falsity concerning what is known; nor has the detour through an incidental indicator achieved anything.
+
+Now, is Brahman's purity eternal or not eternal? If it is eternal, what is inquiry for, since the eventual aim of inquiry is precisely that purity? You might say: “The purpose is certainty about purity, not producing purity.” But even that certainty must be for the sake of accomplishing something; otherwise it is fruitless. Perhaps the benefit is the removal of superimposed impurity. Yet if the supposed superimposition is possible in Brahman, it cannot be eternally pure [in the sense the opponent needs].
+
+It might be said that the two are compatible, as a crystal retains its whiteness even when redness is falsely attributed to it. No: you have misunderstood the issue. We do not infer impurity merely from the possibility of speaking about an impurity that is falsely attributed. Our point is that your view admits the vision of various defects within Brahman itself, as imagined by mistaken thinkers, and therefore treats Brahman as the seat of error and its associated conditions. A crystal does not itself falsely superimpose redness upon itself. Whether the appearance of redness is imagined by some other person or otherwise, it does not oppose the whiteness that constitutes the crystal's purity. But in your account Brahman, through its own defect, is itself deluded about itself. How then can it possess purity understood as the very opposite of delusion and the like?
+
+If you say that the beginningless delusion, like the crystal's redness, does not really exist, then the uselessness of inquiry is established once again. You might reply that a nonexistent error appears as though it existed, and removing that appearance is the result. But is the cognition that this error exists real or unreal? If real, you have admitted a second reality; if unreal, an infinite regress arises. Perhaps you say that Brahman does not err in its essential nature, but only in the forms of the individual soul and the Lord. Alas, in escaping one contradiction you embrace many. How does something not subject to error become the individual soul and the Lord in that manner? How could an omniscient Lord also be deluded? And how could the one self simultaneously comprehend itself as omniscient and as ignorant? This will be developed further in the thirty-sixth vāda [as numbered in the source].
+
+If purity is not eternal, the scriptural statements that Brahman is eternally pure are contradicted. Furthermore, does that non-eternal purity have both a beginning and an end, only an end, or only a beginning? It cannot have both, for then the attainment of worldly goals and the highest liberation would be placed on the same level; instruction about detachment and other disciplines would become pointless; and scriptural statements that there is no return after liberation would be contradicted. Nor can it have only an end, since the sequence of bondage and release would be reversed, and an unproducible purity would make inquiry and other means fruitless. Nor can it have only a beginning, if purity is identical with the eternal intrinsic nature of Brahman, for having no temporal limit and having a temporal limit are eternally incompatible. If purity is something other than that nature, the earlier alternative about its being real or unreal returns.
+
+Although in our system both the Lord, who is eternally pure, and the individual self, whose attainable purity is an object of inquiry, are discussed, this is not a parallel difficulty. The Lord's purity is not something to be accomplished; the individual self's purity, though attainable, is distinct from the self's intrinsic nature and is real.
+
+The ancient established principle is that the Supreme Person, an ocean of excellent qualities, pleased by scripturally prescribed worship directed to Him, bestows the three worldly aims [dharma, artha, and kāma] and liberation. If that Lord were Himself deluded, or lacked the qualities needed to protect those dependent on Him, He would not be a worthy object of inquiry: one incapable even of protecting oneself could not protect another.
+
+Perhaps He might still be worshipped through attributes such as omniscience falsely imagined in Him, or through the practice of worshipping holy places even though they lack those attributes. Not so. If imagining omniscience and the rest were sufficient, such attributes could equally be imagined in Jina and others, and one would be driven to worship them too. If you say not everyone attributes those qualities to them, the distinction has no real basis. If you appeal to acceptance by great people, how can one establish greatness in the sense of authentic authority when your doctrine allows all people everywhere to be confused? Mere numerical predominance carries no force because of disagreement.
+
+As for the comparison with a sacred bathing place: it would be tolerable if worship of the Lord, like visiting such a place, were a means of pleasing some other, genuinely existent benefactor. For the Vedic path does not hold that action, its inherent potency, or an unseen potency (*apūrva*) independently awards the fruits.
+
+By the reasoning stated here, the impossibility of inquiry should also be recognized in the doctrines of the Jain-influenced Vedāntins [the expression in the transcript is textually uncertain].
+
+Having all this in mind, the author of the *Śrībhāṣya* introduces the Supreme Lord denoted by the word *brahman*, characterized by both kinds of [scripturally declared] marks, and explains that this is the very object intended by the opening Sūtra:
+
+> तापत्रयातुरैरमृतत्वाय स एव जिज्ञास्यः ।
+
+“He alone is to be inquired into for immortality by those afflicted by the three kinds of suffering.”
+
+*Thus ends the Second Vāda, on the impossibility of inquiry [as conceived by the opponent], in the Śatadūṣaṇī of Śrī Vedānta Deśika.*
+
+**Explanation of Vāda 2 in simple terms**
+
+**Why does Vedānta begin with inquiry?** The opening of the Brahmasūtra calls for *brahmajijñāsā*, a desire to know Brahman. Deśika asks what such inquiry could mean if the object sought is said to be absolutely without difference, already self-illuminating, and not an object of cognition.
+
+**Inquiry normally needs a known element and an unknown element.** If you ask “What is that animal?” you already know that something is there but have not determined its species. Likewise, “How is it?” presumes an object that can be more fully characterized. Deśika thinks a completely distinctionless reality leaves neither a meaningful preliminary understanding nor a further determination to seek. If an Advaitin replies that the distinction is only imaginary, the purpose of inquiry becomes problematic: why inquire merely to manufacture an imaginary determination?
+
+**The opponent's alternatives.** Perhaps the inquiry concerns Brahman as conditioned by ignorance. Deśika replies that knowledge of this conditioned appearance would, by Advaita's own account, not be the ultimate liberating knowledge. Perhaps it concerns pure Brahman. But pure Brahman, said to be never genuinely objectified by knowledge, cannot straightforwardly be taught through the object-directed inquiries that scripture prescribes. Even the example of showing the moon by indicating a branch requires a real relation between what is indicated and what the learner finally knows.
+
+**The key purity dilemma.** The opponent says Brahman is always pure and that bondage is caused by an unreal misapprehension. Deśika distinguishes between (1) an external observer's false notion that a crystal is red and (2) the allegedly unitary consciousness itself being the locus of the ignorance from which living beings suffer. If the pure Brahman is really never affected or deluded, how can inquiry remove a condition that was never there? If the delusion genuinely belongs to Brahman, how is Brahman eternally pure? If a second awareness of the delusion is introduced, does it create another reality or lead to further regress?
+
+**Liberation must also be intelligible over time.** A purity that ends cannot be final liberation. A purity that simply begins cannot be identical to the timeless essence of Brahman unless the relationship between an eternal self and a newly realized condition is carefully distinguished. Deśika's own distinction is between the Lord's intrinsic, unchanging purity and the individual soul's real and attainable liberation from karmic obstruction.
+
+**Why the nature of God matters practically.** The closing argument links metaphysics with worship. An omniscient, perfectly good and effective Lord can knowingly grant liberation; a supposedly ignorant Lord, or one whose power and goodness are only imagined, cannot serve the same purpose. The comparison with shrines and sacred waters does not remove the issue, since in Deśika's account the efficacious recipient and giver of the fruits of worship is ultimately the real Supreme Person.
+
+**Deśika's intended result.** Brahman is truly knowable, without being reduced to an ordinary finite object. Inquiry is meaningful because one can first apprehend His existence and then determine His actual nature, qualities, relations, and liberating significance. The liberated individual's purity is gained by removal of real obstruction, not by a change in Brahman's eternal essence. Here “the opponent” refers to the nondual doctrine Deśika is arguing against; the objections are his presentation of its difficulties, not a neutral statement accepted by all Advaita philosophers.
+
+**Editorial notes to Vāda 2**
+
+- The supplied reading **जैनगन्धिवेदान्तिमते** is difficult to construe securely. “Jain-influenced Vedāntins” is a provisional contextual rendering rather than a textual emendation claimed with certainty.
+- The source gives **षड्त्रिंश**-related cross-reference in the body (“thirty-sixth vāda”); this has been retained as Deśika's internal reference rather than treated as proof of matching numbering in every edition.
+
+**Supplementary source collation: inquiry, purity, and the aim of the treatise**
+
+The Sanskrit begins by describing the opponent's supposed Brahman as a self-shining reality that has never begun or ceased, has no distinctions, is darkened by beginningless ignorance, and is nevertheless always pure. Deśika's first challenge is about the intelligibility of **inquiry** (*jijñāsā*). Inquiry arises when something is known in a general way yet remains to be determined more specifically. If the proposed object cannot be the object of either general or specific knowledge, there is no opening for inquiry. If inquiry introduces a means of knowing and that means has a subject-matter, the opponent must explain why the subject does not become an object, contrary to his claim that being an object makes it inert or unreal. If the means has no object, it cannot establish the intended conclusion.
+
+The second problem concerns the supposed **result**. Is the goal of inquiry the eternal manifestation of Brahman, or a new manifestation? If it is eternal and complete already, inquiry does not bring it about. If it is not yet established, it is either something unreal or an effect produced later; but the opponent does not accept Brahman itself as a newly produced effect. If inquiry brings only a clearer presentation, is clarity identical with the featureless essence, or an additional property? If identical, it was already present; if additional, featurelessness has been lost, and one must ask in turn whether the additional clarity is real or unreal.
+
+When the question is expressed as “What is this?” or “How is this?” Deśika insists that it involves a distinction between an already apprehended element and an unknown element. To say that even the **general nature** of Brahman is illusory would remove the genuine subject about which further distinctions are asked. But scripture states:
+
+> अस्ति ब्रह्मेति चेद्वेद सन्तमेनं ततो विदुः
+
+“If one knows ‘Brahman exists,’ they therefore know it as existing.” [The source cites the *Taittirīya* tradition.]
+
+The intended force is that Brahman's existence is not simply a fictional placeholder for later verbal manipulation. Nor is the Brahman-text designed to generate previously nonexistent imaginary attributes. Suppose the only inquiry is whether **imposed attributes** are false. Then those attributes, not Brahman itself, are the object under investigation; and the very claim that knowledge of Brahman and self are one would cease to be the scriptural aim. A generalized refutation of difference would be compatible with radically different philosophical systems and would not by itself establish Advaita's distinctive identity thesis.
+
+The prolonged analysis of **purity** is crucial. If Brahman is always genuinely pure, an inquiry meant to purify it is pointless. If the inquiry is meant only to prove that it is pure, Deśika asks how this knowledge actually accomplishes liberation if it leaves untouched the supposed appearance of bondage. The opponent compares a white crystal appearing red near a red flower. Deśika replies that the problem is not the admission of an externally **attributed colour**, but the placement of **the error and its experience in Brahman itself**. A crystal does not misconstrue itself as red; the conscious Brahman on the opponent's account is somehow made the subject and sufferer of ignorance. If ignorance is real, eternal purity fails; if the very ignorance and its appearance are said eternally to be nonexistent, the treatment of them by inquiry becomes obscure.
+
+When an allegedly impure Brahman is proposed, the contradiction is even sharper. A truth-teaching cannot achieve final liberation merely by teaching a false state of the truth; one illusion removing another still does not guarantee the final absence of illusion. When Brahman is proposed as always absolutely pure, the opponent cannot make it **both** the eternally self-liberated Lord and a presently deluded self without explaining the opposed properties. The positive alternative of Rāmānuja's tradition distinguishes the eternally faultless Lord from individual souls whose ignorance is removable through the Lord's worship. The opening aphorism, Deśika concludes, concerns that Lord:
+
+> तापत्रयातुरैरमृतत्वाय स एव जिज्ञास्य
+
+“It is he alone who should be inquired into by those tormented by the threefold sufferings, for the attainment of immortality.”
+
+---
+
+---
+</details>
+
+</details>

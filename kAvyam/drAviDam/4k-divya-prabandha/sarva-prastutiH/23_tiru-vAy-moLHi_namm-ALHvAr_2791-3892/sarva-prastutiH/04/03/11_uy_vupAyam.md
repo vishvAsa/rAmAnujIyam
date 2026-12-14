@@ -400,4 +400,38 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உய்வுபாயம் மற்றின்மை தேறிக் கண்ணன் ஒண்கழல்கள் மேல் செய்ய தாமரைப்பழனத் தென்னன் குருகூர்ச் சடகோபன், பொய்யில் பாடல் ஆயிரத்துள் இவையும் பத்தும் வல்லார்கள், வையம் மன்னி வீற்றிருந்து விண்ணும் ஆள்வர் மண்ணூடே. Verse. Discerning that there is no other means of salvation, upon the beautiful feet of Kaṇṇaṉ — of the false-less song of Caṭakōpaṉ of southern Kurukūr of red-lotus fields; of the thousand, those able [to recite] these ten too shall, abiding firm over the world, be enthroned, and, [even while] within the earth, shall rule the heaven too. Commentary. (உய்வுபாயம்) “False-less song” [means]: that all this intercourse — the whole of the intimate dealings whereby the Lord, with boundless yearning (niravadhika abhiniveśa), united with me and disported with me — is [utterly] true (mey) — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · FOURTH PAT TU · DECADE 4 4.4 — “Maṇṇai iruntu tuḻāvi” மண்ணை இருந்து துழாவி A heroine (Pirāṭṭi), parted from the Lord of amorous nature (praṇaya-svabhāva), speaks — mad with love from the anguish of separation (viśleṣa-vyasana) — words that her sacred mother now repeats, wailing. In her love-madness the heroine mistakes earth, sky, sun, red fire, cool breeze, the full moon, the hill, dark rain-clouds, calves, a gliding serpent, pot-dancers, flute-sound, butter, ash-marks, tuḷasī, kings, and cowherds — each for the Lord or a thing of his — and acts accordingly; and the mother cries, “What am I to do?”
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+உய்வுபாயம்மற்றின்மைதேறிக் கண்ணனொண்கழல்கள்மேல்
+செய்யதாமரைப்பழனத் தென்னன்குருகூர்ச்சடகோபன்
+பொய்யில்பாடலாயிரத்துள் இவையும்பத்தும்வல்லார்கள்
+வையம்மன்னிவீற்றிருந்து விண்ணும்ஆள்வர்  மண்ணூடே.
+
+**IAST transliteration**
+
+uyvupāyammaṟṟiṉmaitēṟik kaṇṇaṉoṇkaḻalkaḷmēl
+ceyyatāmaraippaḻaṉat teṉṉaṉkurukūrccaṭakōpaṉ
+poyyilpāṭalāyirattuḷ ivaiyumpattumvallārkaḷ
+vaiyammaṉṉivīṟṟiruntu viṇṇumāḷvar  maṇṇūṭē.
+
+**Verse translation:** Caṭakōpaṉ of southern Kurukūr, with red-lotus fields, knowing that there is no other means of life, composed a thousand truthful songs upon Kṛṣṇa's radiant ankleted feet. Those who master these ten shall abide in sovereignty here upon earth and rule heaven itself.
+
+**Commentary — concluding note:** Those who learn this decade obtain both the Lord’s dominions—the transient and the eternal—as things subject to their will.
+
+**Commentary — detailed explanation:** “No other way of life”: knowing that he could not survive without speaking of the Lord’s love. The songs concern the supremely delightful feet of Kṛṣṇa, from Caṭakōpaṉ of the southern sacred city with its red-lotus fields. They truthfully proclaim his extraordinary union with me, undertaken through immeasurable affection: in this there is no untruth. “Dwelling enthroned upon the earth” means living long in the world with the wealth of belonging to Viṣṇu and his devotees (*vaiṣṇava-śrī*).
+
+*நஞ்சீயர் திருவடிகளே ஶரணம் — Nanjīyar tiruvaṭikaḷē śaraṇam: The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

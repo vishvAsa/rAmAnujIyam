@@ -275,4 +275,9 @@ Do we need to highlight a historical incident to prove that you can do the impos
 - *vinaiyEn vinai thIr marundhE* – Oh one who is the medicine to cure the sin of me who is an embodiment of sin! Have you not eliminated my attachment towards the worldly pleasures through Sabdha etc, and made me suffer \[in separation like this\]!
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சூதுநான் அறியாவகைச் சுழற்றி ஓரைவரைக் காட்டி, உன்னடிப் போது நான் அணுகா வகை செய்து போதி கண்டாய் யாதும் யாவருமின்றி நின்னகம்பாலொடுக்கி ஒராலினீளிலை மீது சேர் குழவி வினையேன் வினை தீர்மருந்தே. Verse. Whirling [me about] in a way I, in [my] simplicity (cūtu aṟiyā), cannot [fathom], showing [me] the Five, and making [it] so that I approach not the flower [that is] your foot — you [make] to go [your way]! O infant that lay upon the long banyan-leaf, having drawn all things and all beings within your belly, so that nothing and none [remained without]! O medicine that cures the karma of me, the ill-fated one! Commentary. (சூது) Though you are able to remove my affliction wrought by the senses (indriya-kṛta-bādhā), and are of an essential-nature appointed [precisely] for the removing of my affliction (bādhā-nivṛtty-artha-kḷpta-svarūpa) — [yet,] showing me the sensefaculties [so] as to confound (kalaṅki) me, so that even this knowledge of mine — the [conviction] “the means (upāya) to gain your holy feet is your holy feet [alone]” — is undone, and making [it] so that I reach not your holy feet, [ought you] to make [thus] to go [your way]? — so he says.
+</details>
 </details>

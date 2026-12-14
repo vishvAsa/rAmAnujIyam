@@ -331,4 +331,22 @@ See nampiLLai‘s vyAkyAnam.
 - *ini agalumO* – Only when two entities are visible, could they be separated. Once prakAra (body) and prakAri (substratum) are understood as one, can they be separated? \[bhagavAn is the substratum \[that which beholds everything\] and AthmA is a body/attribute of bhagavAn\]. Just like a form and its attributes are inseparable, when an entity (jIvAthmA) becomes fully attached to another entity (bhagavAn), those also become inseparable.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The primal One, whole cause of the immortals; the tender shoot of the cowherds, who gave the immortals nectar — my soul, having churned close and clung till we are fixed as one, has so embraced Him: will it part now? (Amarar) Because [my soul] has united with our Lord — sovereign of the unwearying immortals, granter of [His devotees’] desires (arthi-kalpaka), of matchless beauty — so closely that the two can no longer be spoken of apart (pṛthaṅ-nirdeśa-anarha), henceforth not even I can let Him go, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He is the prime source of all the immortals, the young leader of the cowherds who gave nectar to the gods. My self sought and searched for Him with eager longing and embraced Him closely in union; will it ever depart again?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the ninth verse he says that the intimacy of his union with the Lord leaves no possibility of separation.
+
+**Vyākhyāna:** “The prime source of the immortals ...”: He is Himself the source of all the tireless immortals and the cause of this world. He gives the desired fruits even to Brahmā and others when they ask for insignificant goals, and yet He came among the cowherds, living only as they lived. “With eager longing ...”: My self entered into such intimate, close union with Him that no one can possibly separate us.
+</details>
 </details>

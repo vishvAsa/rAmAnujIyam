@@ -399,4 +399,24 @@ Similar to nampiLLai‘s vyAkyAnam.
 - *yAn vaLarththa nIyalaiyE* – You are raised/nurtured by me (like my child) – would you also do the same that is done by [sriya:pathi](%20 (husband of srI mahAlakhsmi) who was not-born to any one? Would my own offspring do the same thing that is done by those who mixed with me and left me in separation? Since I have raised you, you also would behave like me only – is there any fault in you?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The cold north wind cuts me, as if to thread strand upon strand into [my anguish]; to Tirumāl, who, mindful only of my fault, shows no grace — O young parrot who [now] wrong me, are you not the one I reared? — say one word: ‘What did she do wrong, measured against the [gracious] nature of Your feet?’ (Enpizhai) ‘Even as the cold north wind cuts me — as though threading strand after strand into my very bones,
+
+upon the anguish of separation — He, mindful only of my fault and never once of His own compassion, shows me no grace. If I have done any wrong, is there any wrong at all that lies beyond the reach of His compassion? Say Him this one word.’ ‘O young parrot, who by your very cooing show His hue and speak His holy name, and so thread through my bones — you whom I myself reared! When you tell Him, even should He refuse your word, set it before the Lady (Śrī) and speak. Is not our bond enough for even this much?’ TRANSLATOR’S NOTE Two turns of note here. First, the decisive theological move: her fault, whatever it be, cannot exceed the reach of His grace. Second, the recourse to the Lady — Śrī, the Divine Mother — as intercessor: if the Lord will not hear, appeal to Her who softens Him toward the erring soul. This puruṣakāra (mediation) of Śrī is a pillar of Śrīvaiṣṇava theology.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The cold northern wind cuts me as though stringing together my very bones. To the Lord of Śrī, who remembers my faults and will not have mercy, say this one thing: “What offence has she committed against the forgiving nature of Your sacred feet?” O young parrot raised by me, you torment me so; are you not my own?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the seventh verse she remembers His defining quality of forgiving offences and asks her own parrot to say, “Am I outside the reach of that quality?”
+
+**Vyākhyāna:** “As if threading my bones ...”: Beyond the affliction of separation, the icy wind tears at her as though threading her very bones. It may also mean: although He possesses unsurpassed compassion, He does not consider that He cannot bear to watch me suffering; instead, together with His Consort, He recollects my offences and withholds pity—therefore beg the divine Consort to persuade Him to forgive every offence. “What fault has she committed ...”: Say to Him, “Master, what has she done that she should suffer, rather than become a proper object of Your forgiveness?” “O young parrot ...”: Your soothing colour, beauty, gentleness, lovely speech, red beak, and youth resemble the Lord's qualities, and by showing me these you draw out my bones and prolong my anguish! “What wrong ...” can also mean “What wrong have I done to you?” “Did I not raise you?” Do children, too, cause their mothers to suffer?
+</details>
 </details>

@@ -78,3 +78,80 @@ title = "54 मायोपादानत्वान्यथानुपप�
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 54 — Refutation of the Argument That *Māyā* as Material Cause Proves the World's Unreality (*Māyopādānatvānyathānupapatti-bhaṅga-vāda*)**
+
+**Expanded English translation**
+
+> यत्प्रपत्तिं विना सर्वैर्यस्य माया दुरत्यया ।
+> धनञ्जयरथोत्तंसं तत्प्रपद्ये परं महः ॥
+
+“I surrender to that supreme radiance, who adorns Arjuna's chariot, whose *māyā* is difficult for everyone to transcend without taking refuge in Him.”
+
+**Opponent.** Scripture says:
+
+> मायां तु प्रकृतिं विद्याद् मायिनं तु महेश्वरम् ।
+
+“Know māyā to be prakṛti, and the wielder of māyā to be the Great Lord.” Therefore the material cause (*upādāna*) of the universe is *māyā*. Since the word *māyā* signifies illusion or falsehood, the cause is unreal. An effect cannot be more real than its material cause; consequently the universe is unreal.
+
+**Deśika replies.** This is an argument such as an infant might make. First, the very grammatical sense of scripture has been reversed. The passage does **not** begin with *prakṛti* as the known subject and then announce that it is unreal. It uses the word *māyā*, which has occurred already, and explains **what it means here**: it is *prakṛti*. The particle *tu* fits this explanation. Earlier scripture says:
+
+> अस्मान्मायी सृजते विश्वमेतत्तस्मिंश्चान्यो मायया सन्निरुद्धः ।
+
+“The wielder of māyā creates this world from this [source], and another is bound within it by māyā.” The terms *māyā* and *māyin* here invite explanation. Thus the Upaniṣad teaches that the *māyā* under discussion is the very *prakṛti* which other Upaniṣads describe as the **material cause of the universe**, while the *māyin* is Maheśvara, the supreme Lord who rules that material cause and has conscious and nonconscious realities as His body. The ordering of subject and explanation can be established from the context even without relative pronouns; grammarians and interpreters recognise the priority of what was earlier introduced.
+
+**Objection.** Still, the text has called *prakṛti* by the word *māyā*. If that word literally means falsehood, the conclusion follows. **Reply.** Even supposing for argument that “illusion” were the word's usual sense, this specific application might be figurative; merely being **referred to** by a term does not guarantee possession of its primary supposed meaning. The scripture does not say that “prakṛti is denoted by the word māyā in every usage”; rather, it says “the māyā spoken of here is prakṛti.” **Objection.** Figurative use needs a reason to depart from the primary sense. **Reply.** There is a reason: the Upaniṣad presents *prakṛti* as the genuine material cause. Clay and other examples in scripture repeatedly establish a real cause. Further, texts speak of *prakṛti* as insentient, imperishable, and continually subject to transformation, and as the originator of future beings. These are not descriptions of a sheer illusion.
+
+If it is nevertheless sometimes called “illusion,” a figurative reason is available: it produces transient pleasures which are, from the standpoint of one seeking liberation, as worth abandoning as a dream's objects. But there is a stronger answer. The word *māyā* **does not primarily signify unreality at all**. It signifies a remarkable power or means by which diverse and astonishing things are produced or manifested. Where one continuous explanatory ground works for its many uses, one should not invent a collection of disconnected meanings. It is not used only of imaginary things. A verse speaks of the grains of earth being counted by “divine māyā”:
+
+> यावन्तः पांसवो भूमेः संख्याता देवमायया ।
+
+“However many particles of dust are upon the earth, counted by divine māyā.” The actual reckoning cannot simply be an unreal event. Lexicographers also record:
+
+> माया वयुनं ज्ञानम् ।
+
+“Māyā [is associated with] discernment and knowledge.” Another statement speaks of māyā discerning the good and bad of living creatures. Still another says that the power of a divine weapon overcame a thousand **māyās** of Śambara. If such things are struck down by weapons, they are not thereby unreal cognitive errors, which are dispelled by understanding rather than cut by physical weapons.
+
+**Objection.** To save unity of meaning, ought we not treat these as figurative and make false appearance the primary meaning? **Reply.** On what evidence? “Māyā” has not been established as a familiar simple synonym for *mithyā*. A person misperceiving shell as silver or rope as serpent does not commonly call the mistaken object *māyā* merely because it is false. The word occurs especially where **a special and astonishing productive capacity** is involved, as in a conjuror's magic and in the *māyās* attributed to Indrajit and other powerful beings. Calling a performer *māyin* does not require saying that the performer is himself unreal. Rather, *māyin* denotes someone capable of producing or exhibiting extraordinary events, whether the resulting display is ultimately genuine or deceptive. The capacity may be a real mantra, medicinal substance, other instrument, or extraordinary power attached to such an instrument. The deceptive thing **appearing as a product** of that capacity can then be called *māyā* by a secondary extension, because it is the thing known through māyā-generated cognition:
+
+> मायोत्थज्ञानवेद्येऽर्थे युक्ता मायेति लक्षणा ।
+> मिथ्यासम्बन्धरहिते नास्त्रादौ सत्यकारणे ॥
+
+“It is fitting to apply ‘māyā’ by implication to an object apprehended through cognition produced by māyā; that is not fitting for a real cause such as a weapon, having no connection at all with falsehood.” Divine missiles creating mountains, ocean-like effects, or fire can be called extraordinary powers even when their effective causes and results are real. The proposal that every such use is figurative merely because the effect resembles an illusion would again reverse the relationship between primary and secondary usage; moreover, direct and implied meanings are sufficient without assigning priority to a weaker construction.
+
+**Objection.** Does the proposed primary meaning actually fit **every** case? The texts speak of clouds gathering, the arrangements of oceans, and other marvels as the “manifold māyās of Viṣṇu”; of something fashioned “like a divine māyā”; of particles “counted by divine māyā”; and of māyā that continually knows beings' virtues and vices. **Reply.** In the cloud and ocean examples a secondary extension from power to its **work** is perfectly normal, and one could even understand the clouds and oceans themselves as instruments employed by the Lord in wondrous creations such as rainfall. “Made as though by divine māyā” is a comparison with extraordinary production; no error about its literal existence need be inferred. In the two passages about counting or judging, the recorded lexical meaning **knowledge or discernment** is appropriate. If one objects that ordinary knowledge of a pot is not called “pot-māyā,” the intended distinction may be that the knowledge is extraordinary, such as counting the uncountable grains of earth. Lexicographers frequently register the range of a word's referents without deciding that every use is an equally primary grammatical sense. Or one may grant a distinct lexical sense “knowledge” where needed, while preserving the established sense of extraordinary productive power elsewhere. One should not multiply meanings in cases where the principal sense and ordinary secondary usage already explain them.
+
+**And even if**, for the sake of argument, *māyā* really denoted an unreal material cause, it would **still not follow** that every product from it is unreal. The opponent already allows that things of one character may produce things of a different character, and accepts in some contexts that what is unreal may give rise to something real. **Objection.** “We permit an unreal **efficient** cause (*nimitta*) for a real result, not an unreal **material** cause (*upādāna*).” **Reply.** This distinction has not been demonstrated. There is no sovereign decree that an unreal thing may serve as one sort of cause but never as the other. **Objection.** “A material cause and its effect have a kind of identity. If one were false and the other real, the same thing would be both real and false.” **Reply.** Their respective conditions can differ in time, just as the same material undergoes distinct causal and resultant conditions. Causal and resultant relations already change across a temporal sequence without contradiction.
+
+**Objection.** “That shows only that an already real substance may have successive real states, not that what was false in essence can become real.” **Reply.** If “not previously present” means absence in the earlier time, something can then be present in a later time, just as a new condition of a thing is. You may reply that what arises must in a way be already real even in the earlier period because it exists in the later one. But that is only to confuse **being an ascertainable later fact** with **already existing at that earlier time**. The latter does not follow. Therefore, even if an unreal material cause had been proved—which it has not—the conclusion that the effect must be unreal would remain unproved.
+
+Scripture, in fact, affirms the reality of the material cause in its teaching of the **existent** as origin of the world, while rejecting the origination of sheer being from absolute non-being. The sayings:
+
+> मृत्तिकेत्येव सत्यम् ।
+> सन्मूलाः सोम्य इमाः ।
+
+“Clay alone [is the underlying] reality”; “Dear one, these things have Being as their root,”
+
+are relevant here. By the same reasoning, if one allowed a false effect for the sake of argument, this would not prove its **material cause** to be false. The opponent's imagined *anirvacanīya ajñāna*—a peculiar neither-real-nor-unreal ignorance invented as the material cause of the world—is thus unnecessary and cannot be established by this argument.
+
+> इति शतदूषण्यां मायोपादानत्वान्यथानुपपत्तिभङ्गवादः चतुःपञ्चाशः ॥
+
+“Thus ends the fifty-fourth debate, refuting the supposed necessity of understanding the world's material cause as unreal māyā.”
+
+**Explanation in simple terms**
+
+The opposing inference is: “The Upaniṣad calls the material cause *māyā*. Māyā means illusion. What comes from illusion is illusory. Therefore the universe is unreal.” Deśika disputes **each connection**. The quoted Upaniṣad actually uses the word to **identify prakṛti**, which is described elsewhere as a real, changing material principle. The Sanskrit word *māyā* also commonly means extraordinary power, skill, or its astonishing manifestation. Moreover, even a false causal antecedent would not, without further proof, make every effect false.
+
+This is an argument about **lexical meaning**, **sentence structure**, and **causal inference**. The positive Viśiṣṭādvaita account is of a real God wielding a real, dependent material nature; the changing universe is not explained by a material ignorance that itself lacks a determinate ontological status.
+
+**Editorial note:** The source's lexical examples, objections and replies are preserved in order; major Sanskrit quotations are retained, with uncertain readings treated cautiously.
+
+---
+
+---
+</details>
+
+</details>

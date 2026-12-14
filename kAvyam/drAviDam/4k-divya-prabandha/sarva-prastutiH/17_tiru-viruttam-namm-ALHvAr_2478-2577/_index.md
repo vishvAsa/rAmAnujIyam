@@ -2,6 +2,207 @@
 title = "+१७ तिरुविरुत्तम्-नम्माऴ्वर् २४७८-२५७७ पॊय् न्निन्ऱ"
 
 +++
+<details><summary>उत्तमूर् वीरराघवाचार्यः - अवतारिका (GPT 5.6 Sol.)</summary>
+
+# Tiruvīruttam — Vyākhyā of Uttamūr T. Vīrarāghavācārya
+
+**Complete English Translation**
+
+**Source:** Transcribed Manipravāḷa (Tamil + Sanskrit) text of *Prabandha Rakṣā — Tiruvīruttam*, by Uttamūr T. Vīrarāghavācārya.
+
+Obvious transcription/OCR noise, repeated running titles, stamps, and page-number artifacts have been omitted. Meaningful textual material is retained in sequence. Where the Sanskrit transcript is visibly corrupt, the uncertainty is noted rather than silently inventing a reading.
+
+---
+
+**Avatārikā / Introduction**
+
+**Śrī.**
+
+Refuge at the sacred feet of the Āḻvārs, Emperumānār, and Deśika.
+
+*Tiruvīruttam*, graciously composed by Nammāḻvār in the *Iyaṟpā*; *Prabandha Rakṣā* composed by Śrī Uttamūr T. Vīrarāghavācārya, disciple at the feet of Śrī Raṅgarāmānuja Mahādeśika (Śrī Koḻiyālam Svāmi), the Paramahaṃsa-Parivrājaka and Ubhaya-Vedāntācārya.
+
+**Verse of Śrī Deśika's *Prabandha Sāram* concerning Nammāḻvār's prabandhas**
+
+**Tamil Mūlam**
+
+முன்னுரைத்த திருவிருத்தம் நூறு பாட்டும்  
+முறையின் வருமாசிரியமேழு பாட்டும்  
+மன்னிய நற்பொருள் பெரிய திருவந்தாதி  
+மறவாதபடி யெண்பத்தெழு பாட்டும்  
+பின்னுரைத்ததோர் திருவாய்மொழி, எப்போதும்  
+பிழையற வாயிரத்தொரு நூற்றிரண்டு பாட்டும்  
+இந்நிலத்தில் வைகாசி விசாகந்தன்னில்  
+எழிற்குருகை வருமாறா! இரங்கு நீயே.
+
+**IAST Transliteration**
+
+muṉṉuraitta tiruviruttam nūṟu pāṭṭum  
+muṟaiyiṉ varumāciriyam ēḻu pāṭṭum  
+maṉṉiya naṟporuḷ periya tiruvantāti  
+maṟavātapaṭi yeṇpatteḻu pāṭṭum  
+piṉṉuraittatōr tiruvāymoḻi, eppōtum  
+piḻaiyaṟa āyirattoru nūṟṟiraṇṭu pāṭṭum  
+innilattil vaikāci vicākantaṉṉil  
+eḻiṟkurukai varumāṟā! iraṅku nīyē.
+
+**English Translation**
+
+The hundred songs of *Tiruvīruttam* first uttered;  
+the seven songs of *Tiruvāciriyam* that follow in due order;  
+the abiding, excellent truth of *Periya Tiruvantāti*,  
+eighty-seven songs, never to be forgotten;  
+and thereafter the *Tiruvāymoḻi*, at all times  
+without error, one thousand one hundred and two songs—  
+O Māṟaṉ who came to beautiful Kurukūr in this world  
+on the Viśākha day of the month Vaikāci, show mercy!
+
+**Prefatory discussion**
+
+Those who desire to understand the meaning of *Tiruvīruttam* clearly should first contemplate the words of Śrī Deśika in one of his rahasya-granthas, the *Upakāra Saṅgraha*. There he first dwells upon Nammāḻvār, who bestowed the four Divya Prabandhas, and at the conclusion introduces those prabandhas and comments upon the first pāsuram of *Tiruvīruttam*. Those very passages are reproduced here first, so that they may be reverentially studied. From them certain special meanings not stated later can also become clear.
+
+At the beginning of the *Upakāra Saṅgraha*, Śrī Deśika says:
+
+**Tamil Mūlam**
+
+அந்தமிலாப்பேரின்பம் அருந்த ஏற்கும்  
+அடியோமை அறிவுடனே என்றும் காத்து  
+முந்தைவினை நிரைவழியிலொழுகாதெம்மை  
+முன்னிலையாம் தேசிகர் தம் முன்னே சேர்த்து  
+மந்திரமும் மந்திரத்தின் வழியும் காட்டி  
+வழிப்படுத்தி வானேற்றி அடிமைகொள்ள  
+தந்தையென நின்ற தனித்திருமால் தாளில்  
+தலைவைத்தோம் சடகோபனருளினாலே.
+
+**IAST Transliteration**
+
+antamilāppēriṉpam arunta ēṟkum  
+aṭiyōmai aṟivuṭaṉē eṉṟum kāttu  
+muntaiviṉai niraivaḻiyiloḻukātemmai  
+muṉṉilaiyām tēcikar tam muṉṉē cērttu  
+mantiramum mantirattiṉ vaḻiyum kāṭṭi  
+vaḻippaṭutti vāṉēṟṟi aṭimaikoḷḷa  
+tantaiyeṉa niṉṟa taṉittirumāl tāḷil  
+talaivaittōm caṭakōpaṉaruḷiṉālē.
+
+**English Translation**
+
+Through the grace of Śaṭhakopa we have placed our heads  
+at the feet of the matchless Tirumāl who stands as our father:  
+He guards us, His servants who are fit to taste endless supreme bliss,  
+always endowing us with knowledge;  
+He prevents us from being swept along the courses of accumulated former karma;  
+He brings us before the preceptors who stand at the forefront;  
+He reveals the mantra and the way taught by the mantra,  
+sets us upon that way, raises us to heaven, and accepts us for service.
+
+**Explanation**
+
+We, who are servants and are entitled to experience the imperishable great bliss that is the happiness of mokṣa, are granted knowledge and protected from falling into *āsura-sampat*, demonic disposition. We are prevented from being carried away by the courses of karmas accumulated from beginningless time. We are brought into relation with the sacred feet of Ācāryas who appeared precisely for this purpose; the mantra and such matters as *prapatti*, which is the meaning of the mantra, are unfolded to us; we are made to perform prapatti, admitted into Paramapada, and established in kainkarya. That we can enter and sit beneath the sacred feet of the peerless Lord of Śrī, who stands as our father solely in order to accomplish all this, is due only to Nammāḻvār having bestowed upon us his four prabandhas.
+
+At the end of the *Upakāra Saṅgraha* the following teaching occurs. Having first recollected the succession of benefactions already conferred by Sarveśvara independently of our asking or not asking, through special assisting factors and special qualities of relationship that depend upon His own will, the mumukṣu must thereafter seek the further benefaction that culminates in divine kainkarya unrestricted by place or time. Therefore Nammāḻvār—who was graciously endowed by Tirumāl, the Lord of the unfailing immortals, with unfailing knowledge and excellence of understanding—begins, through the first song of the first of his four prabandhas, which are the overflow of his experience and which is called *Tiruvīruttam* because it places his own circumstances (*vṛttānta*) in the foreground, by recollecting former benefactions and seeking the benefactions yet to come: “poy nindra … viṇṇappamē.”
+
+“False-standing knowledge, evil conduct, and a filthy body” mean: the delusive cognition that is the root of saṃsāra; the hostile conduct arising from it; and, arising from that, the material body dominated by rajas and tamas. These stand by implication for all other defects as well; one may understand here an inclusion of things not explicitly stated. “False-standing knowledge” may also mean the cognition of enjoyability that arises through the senses toward an object which is in truth unenjoyable and which, because it is perishable, may properly be called false. The phrase expresses the remorse of one who has lost the supreme human end from beginningless time and lain caught in saṃsāra. “This state that stands so” means this very manner of existence. “So that we may not hereafter attain it” means: we who have awakened toward You, the refuge of all worlds and the lover of those who seek refuge, should no longer fall into this succession of adverse states. The plural “we” indicates the plurality of sādhus implied in “for the protection of the good” (*paritrāṇāya sādhūnām*); it may also include those related to them, as in expressions beginning “animal, man,” and so forth.
+
+“To give life” means to make the self, which had lain as though non-existent, experience its eternal servitude in accordance with “I am of the nature of a servant” (*dāsabhūto'ham*), holding it to be a dependent entity fit for none other than You. “You were born as every kind of womb/species that exists”: among the four classes of beings established by scripture—deva, animal, human, and immobile—you take births in such a manner that You may be called homogeneous with them. Yet, in accordance with the mystery of the Lord's birth, those births are real, free from any possibility of defects such as contraction of knowledge, constituted by the transformation of a divine auspicious body of eternally flawless pure sattva, caused by His will alone, unconstrained by karmically produced time, and undertaken solely for such purposes as the protection of the good. Through the series of manifestations as vyūha and further vyūhas, vibhava and further vibhavas, He is born in innumerable forms, possessing “the whole plenitude of radiant excellence.”
+
+“O Lord of the immortals!” Though the relations such as master and servant are the same, we lie fallen through beginningless karma while the nitya-sūris enjoy You eternally. You are impartial toward all and the Master of all. “Truth” (*mey*): are not my conditions, which make me fit to be protected, and Your conditions, which make You intent on protection, both established by valid knowledge? Only if one of them were not authoritative could blame be attached to You. “Stand and graciously hear”: remain facing me, without turning toward anything else, until, as in “You surrounded me so that desire ceased,” I attain release with all craving ended. It may also be construed as “standing in truth/body” (*mey ninṟu*): so that all Your incarnations may prove fruitful, stand manifest before me in Your incarnation-body, who yearn “come that I may see You one day.” Or, as in “He is within this servant; He is within the body,” stand near without disgust even within my filthy body.
+
+“Graciously hear the petition made by this servant”: because You bestowed on me knowledge and insight free of delusion, my understanding is permanently fixed in unconditional servitude. Impelled by You, the independent Lord who needs nothing, I have undertaken “to sing You in sweet poetry through me.” Incline Your sacred ear toward all four prabandhas, which are services in the form of petitions, and graciously make this material that belongs to the domain of revelation into nectar for Your servants to consume. Such is the purport.
+
+On this construction, in “mey ninṟu,” *mey* may mean “in the body of the Āḻvār.” At the beginning, “petition” may be intended to include all four prabandhas. The statement at the end of *Tiruvīruttam*, “Māṟaṉ made his petition,” can refer to the completion of one portion of the petition. Refuge-taking in *Tiruvāymoḻi* is also a cause for no longer obtaining “this state that stands so.” It is of course also possible to understand “petition” as referring only to the first prabandha; nevertheless, the idea that all he is about to say is already present in his intention is included here. “Kēṭṭaruḷāy” may also be divided as “hear, and show grace.”
+
+In this pāsuram one should contemplate, each in its proper place, verbally or by implication: the distinction between insentient entities of pure and impure form; the distinction between cit and acit; the mutual distinction among jīvas divided into bound and liberated; the distinction between jīva and Īśvara; the unity of Īśvara; the distinction between knowledge and knower; the distinction between true and false cognition; the distinction between proper and improper conduct; the distinction between the already-accomplished means and the means to be accomplished; and the distinction between lower and higher human ends.
+
+In “O Lord of the immortals” is briefly contemplated the nature of Brahman, the attainable Lord and possessor of the dependent self. In “we” is the nature of the individual self, the dependent entity who is to attain Him. In “to give life” is the nature of the fruit, namely the special form of unconditional dependent service. In “false-standing knowledge, evil conduct, and a filthy body” is the nature of what opposes such service. In “graciously hear the petition made by this servant” is the scripturally enjoined dependent activity, conditioned by auxiliaries, that becomes a pretext for removal of the obstruction. And in “Lord of the immortals—this servant” is the special relation that functions as the key for contemplating the *artha-pañcaka*, the five truths beginning with the Brahman to be attained. Thus everything taught later is an expansion of what is contained here.
+
+The principal purport of the pāsuram is this benefaction: the Lord of Śrī, possessing the supremacy taught in the Puruṣottama-vidyā (the fifteenth chapter of the Bhagavad Gītā), makes known His own mode of divine incarnation—as taught in passages concerning His descent for the good of the worlds, and beginning with “Many births of Mine have passed” (*bahūni me vyatītāni*)—and, to all who know it as He has taught, completes the appropriate means according to their qualification and grants the attainment of Himself so that after abandoning this body there is no further birth. Thus did Śrī Deśika teach in the *Upakāra Saṅgraha*.
+
+*Tiruvīruttam* is composed in the literary mode called *kiḷavi-tuṟai*, that is, the domain of *akam* or interior/love poetry. We have classified and explained these modes in detail both at the end of the commentary on this prabandha and separately; see there. Periyavāccāṉ Piḷḷai too indicates these *tuṟais* at their respective places. Vādikeśari Aḻagiya Maṇavāḷa Jīyar, who gives one manner of *svāpadeśa* interpretation for *Tiruvīruttam*, sometimes rejects the intention of Nampiḷḷai and Periyavāccāṉ Piḷḷai and explains passages differently. For example, at the eighteenth section he takes the situation not as a confusion of time, as in the seventh pāsuram, but as the lament of the friend. In our commentary there we have instead established a type of temporal confusion. Similar differences occur in many places. In some editions of the mūla too, the *tuṟais* have been marked in ways that do not agree with the commentaries. Since there are several possible *tuṟais*, learned readers may examine them and accept the one that fits; a separate investigation of the matter is unnecessary here. *Svāpadeśa* interpretations likewise vary in many ways, and all have their use. We have therefore commented concisely, presenting what appeared most natural in context.
+
+When we say that the subject is the *artha-pañcaka*, it is not merely those five objects; the principal relation such as the body-self relation (*śarīrātma-bhāva*) is also taught. The Puruṣottama-vidyā is the fifteenth chapter of the Śrī Bhagavad Gītā.
+
+Because the text teaches this benefaction, it was taken up in the *Upakāra Saṅgraha*. One may also bear in mind that in the twenty-sixth pāsuram, in the words “beyond the young honeyed grove, that is security in every direction,” the benefit that comes through Śrī Deśika is indicated. The details will appear in the commentary. In keeping with this, Śrī Deśika composed a śloka here as well.
+
+**Sanskrit śloka**
+
+**Original**
+
+अयमप्यपरो महोपकारः कलिदोषाबिल-चेतसां नराणाम् ।  
+करणुजलधिर्यदेय देवः प्थयामास मया निजोपकारान् ॥
+
+**IAST Transliteration**
+
+ayam apy aparo mahopakāraḥ kalidoṣābila-cetasāṃ narāṇām |  
+[second pāda corrupt in the transcript: *karaṇu-jaladhir yadeya devaḥ pthayāmāsa mayā nijopakārān*] ||
+
+**English Translation**
+
+“This too is another great benefaction for men whose minds are muddied by the defects of the Kali age …” The remainder of the śloka is corrupt in the supplied transcript; its purport is that the compassionate Lord caused His own benefactions to be set forth through the author. No conjectural Sanskrit restoration is imposed here.
+
+**Sanskrit benedictory śloka**
+
+**Original**
+
+सवृत्तरक्षणभरः शठकोफसूरिः श्रृङ्गार रूप परभक्ति समाकुलात्मा ।  
+श्रीवृत्तमाविरकृताद्भुत काव्यमादी दिव्यं यदेतदिह मे दिशतु स्वपर्थम् ॥
+
+**IAST Transliteration**
+
+savṛtta-rakṣaṇa-bharaḥ śaṭhakopa-sūriḥ śṛṅgāra-rūpa-parabhakti-samākulātmā |  
+śrīvṛttam āvirakṛtādbhuta-kāvyam ādi divyaṃ yad etad iha me diśatu sva-panthām ||
+
+**English Translation**
+
+May Śaṭhakopa Sūri, bearing the charge of protecting right conduct and with a heart overwhelmed by supreme devotion taking the form of love, who manifested this wondrous and foremost divine poem, the auspicious *Tiruvīruttam*, show me his own path here. [The source's Sanskrit has minor transcriptional corruption; the translation follows its evident sense.]
+
+**Nammāḻvār and the four prabandhas**
+
+*Tiruvīruttam* is the fifth Divya Prabandha in the *Iyaṟpā*. Its author is Nammāḻvār. Among the ten Āḻvārs, the learned regard Nammāḻvār as the principal body and the others as his limbs. He is the foundational ancestor of the lineage of prabandha-recitation. In a state of yoga he became the Ācārya of Śrīman Nāthamuni and taught him all the Divya Prabandhas.
+
+His history is as follows. Kāri, who ruled at Tirukkurukūr, and his wife Uḍaiya Naṅgai worshipped the Lord of the divya-deśa Tirukkuṟuṅkuṭi and performed austerities for the blessing of a son. By the Lord's command, Viṣvaksena incarnated as their son on the Viśākha day of the month Vaikāci. They named the child Kāri Māṟaṉ. Because he was born having conquered the *śaṭha-vāyu*, the wind said to cause the deceitful condition associated with ordinary birth from the womb, he also received the sacred name Śaṭhakopa. Because he wore a garland of vakula flowers, he is also called Vakuḷabhūṣaṇa. From birth he neither opened his eyes nor, even when his mouth opened, drank milk. Nevertheless he grew wondrously day by day. His parents and others therefore regarded him as a divine manifestation and brought him to the sanctuary of Ādippirān to ask the Lord what they should do. Meanwhile Māṟaṉ, by divine command, went beneath the unique sacred tamarind tree in that temple—the manifestation of Ādiśeṣa—and remained seated there in padmāsana with the gesture of knowledge.
+
+Madhurakavi Āḻvār, who had been born earlier, was on pilgrimage in the northern country and staying at Ayodhyā when he saw a radiance in the south. Desiring to discover its source, he abandoned the remainder of his pilgrimage and returned south, following that light as his sign. He came to the sacred tamarind tree near the Ādippirān shrine, circumambulated the sanctuary, beheld the Āḻvār, and inquired into his history. He learned with astonishment that for sixteen years from birth the youth had remained inwardly absorbed without food or drink. Longing to know whether the Āḻvār would graciously look upon him, he waited; the Āḻvār did look upon him. Madhurakavi then tested whether he possessed the faculties of hearing and speech by asking a question, received the famous answer, and rejoiced. From this extraordinary history he concluded that the Āḻvār was a special incarnation, took refuge in him as teacher, wrote down the Divya Prabandhas he graciously uttered, preserved them, and thus attained fulfilment. Further details may be seen in the commentary on *Kaṇṇinuṇ Ciṟuttāmpu*.
+
+The four Divya Prabandhas that then overflowed from his experience of the Lord are *Tiruvīruttam*, *Tiruvāciriyam*, *Periya Tiruvantāti*, and *Tiruvāymoḻi*. They are said respectively to be the essences of the Ṛg, Yajur, Atharva, and Sāma Vedas. Among the Vedas, the Sāma is pre-eminent because the Teacher of the Gītā identifies Himself with the Sāma Veda. Since *Tiruvāymoḻi*, excellent and numbering not less than a thousand pāsurams like the thousand branches of the Sāma, is called its essence, the third prabandha, *Periya Tiruvantāti*, correspondingly becomes the Atharva Veda.
+
+The first prabandha, *Tiruvīruttam*, corresponds to the first Veda, the Ṛg Veda. Just as in the Ṛg Veda one addresses the respective deities and states what one desires, so here too the word “petition” (*viṇṇappam*) expresses what is sought. The reader is taught that words apparently denoting various deities in the Veda are ultimately to be understood as reaching the Lord who is the inner ruler of all deities; that one should abandon desire for limited fruits and desire Him alone; that even one engaged in household life should try to conduct that life with the Lord as the true partner and find a way toward that aim; and that even this mode of instruction is adopted in order to follow the mind that has sunk into household attachments and correct it by proceeding along its own path, until finally one should remember that He is the Master and oneself His eternal servant and ask for the true object of desire.
+
+The word *viruttam* can mean an event, course of conduct, or report. Since this prabandha informs the Lord of the Āḻvār's condition, and since at its beginning and end he says respectively, “Stand in truth and graciously hear the petition made by this servant” and “Māṟaṉ made his petition,” his request itself may be called the *viruttam*. Since its direct subject is the Lord and its supreme human goal is the attainment of Him alone, it is exalted and hence called *Tiru-viruttam*, the sacred report. The Āḻvār's request here is that the obstacle constituted by connection with prakṛti be removed. This is also dramatized as a prayer from the standpoint of a heroine that the separation (*viraha*) from Bhagavān be removed. Because he assumes the condition of the divine Consort, it is *Tiruvīruttam* in that sense too. Although he speaks in his own identity in some intervening pāsurams and concludes with several pāsurams explicitly in his own identity, the heroine-mood is subordinate to that larger purpose. We shall explain in detail below the various identities in which the Āḻvār imagines himself.
+
+---
+
+**Taniyan of Kiḍāmbi Āccān**
+
+**Tamil Mūlam**
+
+கருவிருத்தக்குழி நீத்தபின் காமக்கடுங்குழி வீழ்ந்து  
+ஒரு விருத்தம் புக்குழலுறுவீர்! உயிரின் பொருள்கட்கு  
+ஒரு விருத்தம் புகுதாமற் குருகையர்கோனுரைத்த  
+திருவிருத்தத்தோரடி கற்றிரீர் திருநாட்டகத்தே.
+
+**IAST Transliteration**
+
+karuviruttakkuḻi nīttapiṉ kāmakkaṭuṅkuḻi vīḻntu  
+oru viruttam pukkuḻaluṟuvīr! uyiriṉ poruḷkaṭku  
+oru viruttam pukutāmaṟ kurukaiyarkōṉuraitta  
+tiruviruttattōraṭi kaṟṟirīr tirunāṭṭakattē.
+
+**English Translation**
+
+You who, after leaving the rounded pit of the womb, fall into the terrible pit of desire and enter another *viruttam*, the condition of old age, wandering in distress! Learn but one line of the sacred *Tiruvīruttam* uttered by the lord of the people of Kurukūr, so that no obstructing *viruttam* may enter among the true aims of the soul; then abide in the sacred realm.
+
+**English Translation of the Commentary**
+
+This prabandha, like the Āḻvār's other prabandhas, is also an *antāti*. The taniyan plays on the word *viruttam* with different meanings in successive lines. “The pit of the *karu-viruttam*” is the rounded pit of the womb. “After leaving it” means after emerging from it. “The pit of fierce desire” is the deep hollow called intense sensual passion. “Falling” means lying fallen there. “Entering another *viruttam*” means entering a certain condition of agedness and wandering in it. “For the objects of the soul” means for the *puruṣārthas* of the ātman. “So that another *viruttam* may not enter” means so that no obstruction may arise. “The lord of the people of Kurukūr” is the Āḻvār, leader of those at Tirukkurukūr. “Of the *Tiruvīruttam* uttered by him” means this divya-prabandha graciously composed by him. “Learn one line” means practise even a single line. “In the sacred country” means in Śrī Vaikuṇṭha. “Abide” means attain true existence and shine there.
+
+Thus *viruttam* is employed respectively in the senses of roundness, old age/condition, and obstruction. What continually happens to embodied beings is that they alternately fall into the pit of the womb and the pit of desire and suffer by wandering in them. If this obstruction is removed, every attainment required for the soul to gain true life can be obtained merely by learning even one line of *Tiruvīruttam*. When one sacred *Tiruvīruttam* is obtained, three other *viruttams* are removed. This *viruttam* is itself sacred and leads to the sacred realm.
+
+The Āḻvār, intending to unite those who have fallen into the pit of sensual desire with the Lord, adopted the heroine-and-hero mode and made the course of divine love the central literary *viruttam* of this *Tiruvīruttam*. It is as though, wishing women and śūdras who lack Vedic eligibility also to be saved through his Divya Prabandha, he stood in the condition of a heroine so as to kindle in women love for the Lord. Once those born from the womb fall into the pit of desire, climbing out again is difficult. Therefore, in accordance with Prahlāda's instruction, “the wise should practise [devotion] in childhood” (*kaumāra ācaret prājñaḥ*), the Āḻvār's intention in composing *Tiruvīruttam* with love while still in the stage of youth was that everyone, like Āṇḍāḷ, should become attached to the Lord before adolescence. Men too, if they think of themselves as women in relation to the Lord and become absorbed in Him like the Āḻvār, will for the most part avoid falling into the terrible pit of worldly lust. “The objects of the soul” are the experiences and kainkaryas toward Bhagavān and His devotees taught in this prabandha.
+
+---
+</details>
+
 <details><summary>Anbil Srinivasan (en)</summary>
 
 *By Anbil Srinivasan (`sadagopan.org`, AV064, English).*
@@ -10338,6 +10539,58 @@ vyAkyAthA (commentator for this pAsuram) periyavAchchAn piLLai shows further tha
 We will take up the second pAsuram in the next article.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār first indicates the fruit of his divine prabandha in the form of a prayer that the Lord graciously hear his petition.
+
+**Tamil Mūlam**
+
+பொய்ந்நின்ற ஞானமும் பொல்லாவொழுக்குமழுக்குடம்பும்  
+இந்நின்ற நீர்மையினியாமுறாமை, உயிரளிப்பான்  
+எந்நின்றயோனியுமாய்ப் பிறந்தாய் இமையோர் தலைவா!  
+மெய்ந்நின்று கேட்டருளாய், அடியேன் செய்யும் விண்ணப்பமே.
+
+**IAST Transliteration**
+
+poynniṉṟa ñāṉamum pollāvoḻukkum aḻukkuṭampum  
+inniṉṟa nīrmaiyiṉi yām uṟāmai, uyiraḷippāṉ  
+enniṉṟa yōṉiyumāyp piṟantāy imaiyōr talaivā!  
+meynniṉṟu kēṭṭaruḷāy, aṭiyēṉ ceyyum viṇṇappamē.
+
+**English Translation of the Pāsuram**
+
+O Lord of the immortals! You were born in every kind of embodied birth in order to give life. Graciously stand manifest and hear the petition made by this servant: may we hereafter never again attain this condition consisting of false-standing knowledge, evil conduct, and a filthy body.
+
+**English Translation of the Commentary**
+
+“O Lord of the immortals” means “O Lord of the unfailing immortals!” “To give life” means in order to grace sentient beings. “As whatever kind of womb/species exists” means appearing as every type of class of being. “You were born” means “You descended in incarnation.” “False-standing knowledge” is cognition of the nature of delusion; “evil conduct” is sinful action; “filthy body” is the impure body. “This state that stands” is this condition that has persisted beginninglessly. “So that we may no longer attain it” means so that we saṃsārins may not obtain it henceforth. “The petition made by this servant” is the supplication of one who is Your servant. “Standing in truth/body” means standing with Your divine body. “Graciously hear” means incline Your sacred ear.
+
+“False-standing knowledge” includes *ahaṅkāra*, taking body and the like to be the self; taking the dependent jīvātman to be independent; *mamakāra*, regarding objects that do not truly belong to oneself as “mine”; and all such inverted cognition. “Evil conduct” means wicked actions performed in accordance with that inverted knowledge. Hence the saying, “What sin has not been committed by the thief who steals the self?” (*kiṃ tena na kṛtaṃ pāpaṃ coreṇātmāpahāriṇā*). “Filthy body”: its impurity is evident as soon as one recognizes semen and blood as its causes. It is a causal aggregate filled with flesh, blood, foul odor, feces, urine, sweat, and the secretions of eyes, ears, nose, and so forth. Knowledge, conduct, and body are each, in different ways, causes and effects of one another. The word “standing” indicates that this stream has continued beginninglessly without interruption. “This” qualifies “state.” The expression “to give life” may be syntactically connected with “was born,” “show grace,” and “does.”
+
+“You were born as the womb/species.” As in the statements, “This world, under the sway of māyā, sees You, O Lord, when You bear bodies such as that of a fish, as those very beings,” and “Fools disregard Me when I have assumed a human body” (*avajānanti māṃ mūḍhā mānuṣīṃ tanum āśritam*), although in each incarnation He in reality possesses a non-material divine body, His form and activity are made so similar to the particular species that people take Him to be of that very class. His purpose is that if He were not so completely similar, these people would not approach Him.
+
+“Petition” means supplication. Because in this first Divya Prabandha the Āḻvār addresses Peraruḷāḷan, Devarāja, as “Lord of the immortals,” and in the final prabandha too says “Lord of the immortals,” one may understand Nammāḻvār's prabandhas as especially directed to Devapperumāḷ. From the phrase “a body resembling an emerald mountain,” one may infer the basis for “emerald mountain” in *Tiruvāciriyam*. The Lord described in *Periya Tiruvantāti* as having the hue of the *pūvai* flower is likewise this same Lord. In *Tiruvāymoḻi* he says “my mind”; here he says “what this servant does.” This may also allude to the Āḻvār's arcā-form in the presence of Devarāja, where the Lord graciously keeps him joined to His sacred hand and chest. “Viṇṇappam” can mean both a respectful representation (*vijñāpana*) and an entreaty. Whatever is spoken to the friend, mother, hero, or others ultimately reaches the Lord Himself. “Mey” can also be connected so as to mean “the true petition that this servant makes.”
+
+One may also understand a theological narrative behind the verse. The Lord of the immortals addresses Viṣvaksena: “I take birth in many species and mingle with the beings of the *līlā-vibhūti* in order to grace them. Yet their false-standing knowledge does not disappear. On the contrary, it causes them to deny My greatness, to think of Me merely as belonging to the species of each incarnation, and thereby not to approach Me for mokṣa. Therefore you must incarnate, bestow prabandhas, establish true knowledge, make them practise good conduct, strip away the filthy body, grant them an ambrosial body, and make them hasten to come and remain with Us for all time, rendering faultless service without interruption.” Receiving this command with joy, Viṣvaksena assumes, in the manner expressed by the Upaniṣadic passage “if he desires the world of the fathers” (*sa yadi pitṛloka-kāmo bhavati*), the condition of having parents and is born as the son of Uḍaiya Naṅgai and Kāriyār. So that people should not treat him with the ordinary human notion that they apply to the Lord's incarnations, he grows without food, drink, conversation, or ordinary social dealings. In order to establish attachment to the Lord's arcā-form, he sits beneath the incomparable sacred tamarind tree at the shrine of Ādippirān, the place that makes his own incarnation evident; when Madhurakavi and others take refuge in him, he uses that as the occasion to begin carrying out the Lord's command, announces its purpose, and makes this petition.
+
+Vaṅgipurattu Nampi is said to have taught that the Āḻvārs are incarnations of the Lord Himself; the *Guruparamparā-sāra* also calls them a new tenfold incarnation. The traditional view, however, is famous that they are portions of nitya-sūris such as Viṣvaksena, Garuḍa, the divine discus, and others. Some say that liberated souls incarnated as the Āḻvārs; others call them souls virtually liberated. Periyavāccāṉ Piḷḷai says that crying out “Will You show many things to this sinner and destroy me?” and hastening toward liberation because separation cannot be borne are possible precisely if one stands in the condition of a bound devotee. Since Śrī Deśika cites the śloka, “In the Kali age Acyuta enters the beings who had been born formerly, each in each place, and accomplishes what He intends” (*pūrvotpanneṣu bhūteṣu teṣu teṣu kalau prabhuḥ / anupraviśya kurute yat samīhitam acyutaḥ*), one may reason that sentient beings entered by the Lord could be bound souls like Paraśurāma or residents of Paramapada like Balarāma. Just as the Āḻvārs who acted for the instruction of others assume the roles of heroine and so forth, they may enact the condition of a bound soul and urgency for release. We also see elders explain certain statements of Ācāryas as teachings of how *we* are to contemplate, rather than as descriptions of the Ācāryas' own actual condition.
+
+In any case, it is reasonable that the Lord wished to save sentient beings through instructors who appeared as beings of their own class and therefore taught through the Āḻvārs. If one asks why, among so many bound souls, He granted some this special qualification to teach, some compare it to an elephant in a kingless country garlanding one person, whose being chosen becomes the very reason for his kingship; thus the Lord's will itself is the cause. The *Aśokavanikā-nyāya* may be remembered here. Yet if one insists on a completely causeless glance of grace, it becomes difficult to call them bound souls, because some prior merit would still have to be admitted as a cause. Since unseen merit is inferred from its effect, one may simply say that such extraordinary fortune was theirs. When the Āḻvār speaks in grief because he has not obtained union as he desires, he stands in the state of bound devotees. When he speaks with direct realization of the Lord as his self and master, he stands in the state of those in Paramapada. Passages like “becoming me, He sang Himself” may be understood as showing the Lord's own state.
+
+This pāsuram indicates all five members of the *artha-pañcaka*: Brahman to be attained, the jīva who attains, the means of attainment, the fruit, and the obstacle. The obstacle is first described in detail. “We” indicates the jīva who attains. “Not attain” indicates the mokṣa-fruit, removal of the obstacle. Expressions such as “to give” indicate things that function directly or indirectly as means to attainment. The attainable Parabrahman is designated by “O Lord of the immortals.”
+
+“False-standing knowledge”: false knowledge is *mithyā-jñāna*, error. The intervening word “standing” indicates knowledge that stands as false: no reasoning can ever establish this error as true knowledge; it always remains false. The construction is intended to mean “false knowledge,” not “knowledge of something false.” By this, Parāṅkuśa refutes the Māyāvādin theory that error has as its object an indescribable entity called false. Note also the plural “we” and the singular “this servant.” The single Āḻvār petitions for the removal of evil for all jīvas. Because one cognition is explicitly called false knowledge, “mey” may be connected with “petition” to show that the knowledge obtained through this petition is true; even without such a connection this is implicit.
+
+At “graciously hear,” it is good to divide the phrase as “hear—and show grace.” There is no need to object that otherwise the fruit has not been prayed for: because “so that we may not attain” is connected with “graciously hear,” asking Him to hear so that we no longer obtain saṃsāric bondage is itself a prayer for the removal of bondage. Another nuance is: Your own efforts so far have not succeeded, and now You have made me the instrument and begun another effort. Graciously hear this prabandha in order to determine whether this new undertaking will bear fruit. Also, there is no need for You, after being born in every species, to wander everywhere without remaining in one place and suffer so much. Remain permanently in an arcā or other divine auspicious form that may properly be called “truth,” without wandering, and hear whether the petition of this servant pleases Your heart. In this way the radiance of Your divine body, O Lord of the immortals, will not be diminished but will shine still more. “Imaiyōr” ordinarily means those who do not blink, the *animiṣas*; by taking “imai” in the sense of shining, it may also suggest “the radiant ones.” One may even understand the speaker to say, “I think all Your deficiencies will thereby be removed.”
+
+Or, “Please hear this petition, the first prabandha; by it our non-attainment of that condition may become possible.” Even if You decide that this alone is not enough and that further prabandhas are required, and therefore do not remove saṃsāric bondage through this alone, still please hear it, because it may serve as the opening by which the petitions of the later prabandhas are received. On this reading the full fruit is not asked for here; only the hearing is requested. Perhaps the subjects may fail even to listen to this. If at least You listen, the Āḻvār can rejoice, “I have done what this servant could do.” This also implies that bringing the people into this path, without leaving matters at the present state, is Your task.
+
+In “viṇṇappamē,” the final *ē* may simply be a metrical ending. Or it may be restrictive: “Please hear this petition of mine alone.” The Āḻvār is not asking the Lord—who might think that the Veda, Itihāsa, Purāṇa, Pāñcarātra and other authorities have not produced the complete result—to hear those texts again. He has confidence that this work, their essence and composed in accord with the Lord's heart, will please Him. Thus *ē* may be emphatic.
+
+---
+</details>
 </details>
 
 ## ००२ शॆमिनीर् त्तडत्तुक्कयल्
@@ -10510,6 +10763,44 @@ The divine feet of krishNa who is having the complexion of a cloud replete with 
 
 **sUzh kuzhaRkE** – locks which are curled; alternatively, locks which attract others and make them to follow.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having prayed that his petition be heard, the Āḻvār now begins the petition itself. In order that false-standing knowledge and the rest may no longer be ours, one must become deeply attached to the Lord, and specifically reach the state “we shall serve You alone.” Although many relations can exist between the Lord and the jīvas, the husband-wife relation is especially powerful: it contains joy in union, anguish in separation, and the state of belonging to no other. Therefore the Āḻvār desires to experience Him as a woman. The Lord is famous as one who steals even men's hearts merely by being seen; in relation to Him “the rest of the world is virtually female.” Thus Parāṅkuśa Nāyaki comes into being. From the second through roughly the eighty-seventh pāsuram, except for a few verses, this heroine-mood predominates; from the eighty-eighth onward the Āḻvār's own direct identity becomes stable again. The teaching is that the soul should stand like a faithful wife toward the Lord. Here the second pāsuram is spoken as though by a female friend who comes near and describes the condition of the heroine after union and separation. Alternatively, it may represent those near the Āḻvār, such as Madhurakavi, describing the intensity of his experience; or it may present the condition of any woman deeply attached to the Lord in order to teach every person the feminine relation to Him. A further possibility is that the verse need not presuppose separation at all: the moment he prayed “stand manifest and hear,” the Lord, as Lord of the immortals, stood and inclined His ear; the Āḻvār placed his head beneath the paired feet, experienced Him, and shed tears of bliss, while observers blessed that condition to endure.
+
+**Tamil Mūlam**
+
+செழுநீர்த்தடத்துக் கயல் மிளிர்ந்தாலோப்ப, சேயரிக்கண்  
+அழுநீர் துளும்ப அலமருகின்றன, வாழியரோ  
+முழுநீர் முகில்வண்ணன் கண்ணன் விண்ணாட்டவர் மூதுவராம்  
+தொழுநீரிணையடிக்கே, அன்பு சூட்டிய சூழ் குழற்கே.
+
+**IAST Transliteration**
+
+ceḻunīrttaṭattuk kayal miḷirntālōppa, cēyarikkaṇ  
+aḻunīr tuḷumpa alamarukiṉṟaṉa, vāḻiyarō  
+muḻunīr mukilvaṇṇaṉ kaṇṇaṉ viṇṇāṭṭavar mūtuvarām  
+toḻunīriṇaiyaṭikkē, aṉpu cūṭṭiya cūḻ kuḻaṟkē.
+
+**English Translation of the Pāsuram**
+
+Like darting fish flashing in a pond brimming with rich water, her red-lined eyes reel as tears of weeping overflow. Long may this state endure for the maiden of encircling tresses who has garlanded with her love only the twin feet worshipped by the ancient dwellers of heaven—the feet of Kṛṣṇa, dark as a cloud holding all waters!
+
+**English Translation of the Commentary**
+
+“The cloud holding all waters” means a rain-cloud filled with every kind of water; “Kṛṣṇa of that color” is the Lord whose hue is such a cloud. “The ancient inhabitants of the heavenly country” are the residents of Paramapada. “The twin feet of a nature to be worshipped” are His two sacred feet. The heroine with enveloping hair has made her love into a garland and placed it on those feet alone. Her red-lined eyes resemble fish shining and moving in a pond filled with abundant water; tears produced by weeping brim over and the eyes move restlessly. “May she live!” means: may this condition endure.
+
+From Periyavāccāṉ Piḷḷai's introductory explanation, the heroine is clearly one who first united and then became separated. But when one looks at the *svāpadeśa*, a construction in which she remains in union is also possible. If the condition is one of union, the “tears of weeping” are tears of bliss. Compare Parāśara Bhaṭṭar's explanation of the name Rudra in the *Sahasranāma-bhāṣya*: “He is Rudra because He makes [devotees] cry tears of joy” (*sānanda-bāṣpān kurvan rodayatīti rudraḥ*). The simile of fish glittering in a pond also fits a condition of enlivened union.
+
+“Alamarukiṉṟaṉa” means the eyes stagger because the tears themselves obstruct vision, as in Tirumālai 18: “The eyes that saw Kṛṣṇa shed budding drops of dew; what shall I, the sinner, do?” If the verse describes grief from separation, the syntax is: “Her eyes reel; we fear for her; therefore may the tressed maiden be blessed with life.” If it describes joy, “vāḻi” means “long live this blessed condition.” “Muḻunīr mukil” may mean simply a water-filled cloud, or by an impossible/hyperbolic simile, a single cloud that has gathered all the waters in the world. “Kannan”: her eyes and His eyes mingle with one another.
+
+The “heavenly people” are the immortals who inhabit Paramapada; they may include the liberated. The adjective “ancient” makes it especially clear that the nitya-sūris are intended, in accordance with “where the former Sādhyas, the gods, dwell” (*yatra pūrve sādhyāḥ santi devāḥ*). In “toḻunīr,” *nīr* can mean nature or disposition: the feet are by nature objects of worship. Perhaps, since the first pāsuram said “O Lord of the immortals, [hear] the petition,” all the residents of the heavenly realm gathered around in eagerness, because on earth it is rare to find someone who submits such a petition, and the Lord came and stood while they worshipped Him. “Twin feet” are two sacred feet matching one another. Since her love is said to be “placed” upon them, she must have made that love itself into a fitting flower-garland.
+
+“Sūḻ kuḻal” can mean hair surrounded by flowers or hair that itself encircles the head like a crown. One need not object that Parāṅkuśa Nāyaki has no actual flowers in her hair. When she bowed so that her hair touched the feet, the very intensity of her love became the flower-garland for those feet. Thus the instruction of the verse is that all should live continuously experiencing the Lord in delight, with tears overflowing.
+
+---
 </details>
 </details>
 
@@ -10684,6 +10975,48 @@ periya pirAtti will condone the faults of those who attain her. SrI bhUmippirAtt
 
 *svApadhEsam* (distinguished/internal meaning of the pAsuram): By referring to pirAttimArs and nithyasUris, she \[AzhwAr in feminine pathos\] affirms the superiority of emperumAn and says that affection towards SrIvaikuNtanAthan (the lord of SrIvaikuNtam) was created in her.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Because tears overflowed and obstructed sight, the Lord introduced some pretext and disappeared from view. The motif resembles the “good garlands one offers” discussed at pāsuram 21: a pretext is used for separation. Unable to bear it, the heroine watched as long as possible and then sent her heart after Him. The heart did not return. The next pāsuram is spoken by the heroine herself about that situation. For the heart to “return” would mean that, once the Lord became externally present to the eyes in union, the mind no longer needed extraordinary internal effort. The hidden suggestion is that if He is not available even to the mind—just as He is absent from the eyes—then perhaps there would at least be no torment of restless thought.
+
+**Tamil Mūlam**
+
+குழற் கோவலர் மடப்பாவையும் மண்மகளும் திருவும்  
+நிழற் போல்வனர் கண்டு நிற்குங்கொல் மீளுங்கொல், தண்ணந்துழாய்  
+அழற்போலடுஞ் சக்கரத்தண்ணல் விண்ணோர் தொழக்கடவும்  
+தழற்போற் சினத்த, அப்புள்ளின் பின் போன தனிநெஞ்சமே.
+
+**IAST Transliteration**
+
+kuḻaṟ kōvalar maṭappāvaiyum maṇmakaḷum tiruvum  
+niḻaṟ pōlvaṉar kaṇṭu niṟkuṅkol mīḷuṅkol, taṇṇantuḻāy  
+aḻaṟpōlaṭuñ cakkarattaṇṇal viṇṇōr toḻakkaṭavum  
+taḻaṟpōṟ ciṉatta, appuḷḷiṉ piṉ pōṉa taṉineñcamē.
+
+**English Translation of the Pāsuram**
+
+My lonely heart went after that bird of flame-like wrath which the Lord—wearer of cool, lovely tulasī and wielder of the discus that burns and strikes like fire—mounts and drives while the celestials worship Him. Will that heart, seeing the modest cowherd maiden, the Earth-maiden, and Śrī, who cling to Him like shadows, remain there transfixed, or will it return to me?
+
+**English Translation of the Commentary**
+
+The heroine tells the friend who recognized her state of separation in the preceding pāsuram how she now suffers. Even if the previous verse is understood as describing joyful union, the hero has now gone outside under some pretext. Some beings, he says, are suffering intensely; “I shall quickly go on Garuḍa with the discus and return.” Thus the Lord whose twin feet are worshipped by the immortals departs while they worship, wearing the tulasī-garland and carrying the divine discus, mounted upon Garuḍa blazing with fierce anger. The heroine watches Him with her eyes as far as possible, then sends only her heart after Him.
+
+Although He leaves this one heroine behind, He travels accompanied by Śrī, Bhūmi, and Nīlā. They are said to be “like shadows” because they remain ever close to Him. As supremely faithful wives they conform in every respect to Him: if He stands they stand, if He walks they walk, if He sits they sit. Seeing them, the heroine's heart seems to have thought, “Why should our lady not also remain united with Him like these?” and therefore stopped there, refusing to leave. Hence the heroine says in distress: will it simply remain there, or will it return to me?
+
+By mentioning all three divine Consorts, the verse teaches that those who wish to draw near the Lord in the condition of a heroine should not resent the heroines already with Him but should strive to delight in Him together with them. They themselves strive to unite every sentient being with Him. As Śrī Deśika teaches in the *Dayāśataka*, the great Goddess bestows knowledge; Bhūmi Devī makes Him tolerate the sins He sees; Nappinnai makes it so that, as far as possible, He does not even see those sins. Thus He becomes attainable together with them.
+
+Because “the cowherds who play the flute” qualifies the modest maiden, the relation among the Consorts is also suggested. Śrī is the Lord's chief Consort; the Earth-maiden is younger; the cowherd maiden is younger still—Nappinnai. The particle *na* is taken as indicating excellence: because she is the especially cherished younger Consort, He supports her together with her relatives and thereby displays His tenderness toward her. The cowherds themselves, delighted at having obtained such a son-in-law, live happily playing their flutes. The heroine thinks: “If I am to be cherished as one even younger than this youngest Consort, how can He neglect me?” Her heart must have reflected in this way and remained there.
+
+“Cool, lovely tulasī”: if the hero is hurrying to destroy the enemies of those who seek refuge, let Him take the discus that burns like fire and Garuḍa who rages like flame. But what work does the cool, beautiful tulasī have there? Could He not leave it with me? The elders also connect the words as “the discus whose heat is like the heat of the cool tulasī”: in union the tulasī is cooling, but in separation even it burns. The tulasī afflicts those who are separated from the Beloved; the discus afflicts enemies as well as others. Since in union both are favorable, but in separation the tulasī burns, the verse compares its heat with the discus that burns in battle and thereby conveys the heroine's extreme pain.
+
+Although the Āḻvār often yearns to obtain the tulasī itself, there is no contradiction in saying that it now emits fire. If she obtained the tulasī of the absent Lord, joy might arise as though she had directly obtained Him, just as Sītā in Aśokavana rejoiced on receiving the ring. But if the Lord leaves the tulasī behind while departing, even that can become an instrument of pain through memory. The thought may therefore be: “Just as the tulasī He left behind now scorches me, His discus will pour out flame there.” The next pāsuram explicitly develops the torment caused by tulasī.
+
+“Lonely heart” means the mind sent alone after the eyes could follow Him no farther. Had the self itself gone with the mind, there would be no pain; the suffering arises because the mind left me behind. “Will it return?” may imply that it will not return unless He Himself returns, and that it must employ the three Consorts as mediators and bring Him back with it.
+
+---
 </details>
 </details>
 
@@ -10871,6 +11204,46 @@ How did she (AzhwAr in feminine mood) know that emperumAn had thuLasi on his cro
 We will take up the 5th pAsuram in the next article.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār now expands the statement that the sacred tulasī itself causes torment in separation.
+
+**Tamil Mūlam**
+
+தனிநெஞ்சம் முன்னவர் புள்ளே கவர்ந்தது, தண்ணந்துழாய்க்கு  
+இனி நெஞ்சமிங்குக் கவர்வதி யாமிலம், நீ நடுவே  
+முனிவஞ்சப் பேய்ச்சி முலை சுவைத்தான் முடி சூடு துழாய்ப்  
+பனிநஞ்சமாருதமே, எம்மதாவி பனிப்பியல்வே.
+
+**IAST Transliteration**
+
+taṉineñcam muṉṉavar puḷḷē kavarntatu, taṇṇantuḻāykku  
+iṉi neñcamiṅkuk kavarvati yāmilam, nī naṭuvē  
+muṉivañcap pēycci mulai cuvaittāṉ muṭi cūṭu tuḻāyp  
+paṉinañcamārutamē, emmatāvi paṉippiyalvē.
+
+**English Translation of the Pāsuram**
+
+My lonely heart was already carried away by His bird. I have no heart left here now for the cool, lovely tulasī to steal. O cold, poisonous breeze from the tulasī worn upon the crown of Him who sucked the breast of the wrathful, deceitful demoness! Is it your nature, intervening now, to make my very life tremble?
+
+**English Translation of the Commentary**
+
+The heroine says to the breeze: “If my mind had remained here with me, you might have blown upon me from the cool tulasī and attempted to console it. But that mind, not satisfied with anything here, went off with Garuḍa at a speed no less than his. Among the three swift things—Garuḍa, mind, and wind—the first two have gone there; you too might have gone where they went. There is no mind left here to examine your qualities and say, ‘this is beautiful, this is cool, this is the tulasī worn on the Lord's crown.’ In this condition I can only take you as one who has come to kill me.”
+
+Her imaginative complaint is that when Kṛṣṇa once sucked the breast of the deceitful, furious Pūtanā, the poison that was in her breast somehow accumulated in the tulasī worn upon His crown, entered the breeze, and now spreads over the heroine to agitate her life. Ordinary breeze does not have this nature; it must be the nature of a poisonous breeze. When a wind blows carrying the fragrance of tulasī, the heroine, unable to bear the association, speaks in this way.
+
+Another construction is that she sees the Lord's tulasī lying nearby after being separated from Him and fears that even its touch will hurt. A breeze rises from it and blows upon her; unable to endure it she complains. The larger teaching is that great devotees who long for direct experience of the Lord do not necessarily find consolation merely by seeing those associated with Him in His absence. Just as tulasī separated from His crown withers, His devotees too suffer in separation; seeing them can make the yearning devotee ask all the more intensely, “When shall we be united with Him?”
+
+In “His bird,” the plural honorific for “His” indicates the greatness of the hero who makes the mind run after Him. By contrast, the singular “He who sucked” evokes His condition as a tiny child and perhaps the apparent innocence by which the demoness was able to approach Him. “We have no [mind]” uses the plural in a significant way: as in “when Hanumān has abandoned life, even if we remain alive we are slain” (*hanumaty ujjhita-prāṇe jīvanto'pi vayaṃ hatāḥ*), although all the other senses and the body remain, the absence of the mind makes the sufferer speak as though nothing remains. The plural may also suggest that unlike some other faculties, no one possesses a second mind.
+
+“Between” (*naṭuvē*) can mean during the time when He is absent; between me and that tulasī; before He comes to unite with me; or before the mind has time to return. “Is it your nature to make the life tremble?” To make the body shiver is indeed the nature of a cold wind; but is it also your nature to make the very life-principle tremble? The *prāṇa* called “life” is of a kind akin to wind; how can you torment one of your own class? Or perhaps the wind is not to blame: because poison has mixed with it, this chilling torment has become its present nature.
+
+In the expression *kavarvati yām*, at sandhi the *u* changes to *i*. The *Nannūl* rule is cited: “before *y*, it becomes *i*.”
+
+---
+</details>
 </details>
 
 ## ००५ पनिप्पियल् वाह
@@ -11023,6 +11396,44 @@ Making things cool is the nature of northerly wind. But even that wind, in this 
 *svApadhEsam* (distinguished meaning): While for all the people, in samsAram (materialistic realm), while outside entities (those which are not connected with emperumAn) are favourable, for AzhwAr who cannot sustain himself without emperumAn, even the entities which are close to emperumAn are creating trouble.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Seeing the heroine suffer from the northern wind and hearing her say that it has the nature of making one shiver, one near her grieves and says: “Its nature is supposed to be chilling; has it not rather changed into burning?” The Āḻvār can speak in his own identity and, after assuming the role of heroine, as the heroine herself; but how can he also speak as mother, friend, and so forth? One possible explanation is that when he saw an intimate devotee of the Lord near him suffering in the same way, he imagined that great soul as a heroine like the divine Consort and imagined himself variously as her friend, mother, and so forth. If so, however, what of places where he speaks as the hero or as someone connected with the hero? The elders therefore understand that the Āḻvār's own adopted heroine-mood remains throughout. He speaks as though the friend, mother, and others were speaking *to* himself as heroine; he does not literally become those persons. Why use all these voices rather than simply speaking directly as heroine? Because some thoughts cannot suitably be uttered directly in that condition and must be voiced through such other speakers. The teaching is that when one member of a family becomes a devotee of Bhagavān, the others should encourage that devotee, act favorably toward him, and themselves make efforts toward the Lord. The Lord places special affection upon such a family. To serve Him generation after generation is our duty. The heroine-mode is especially cherished in order to show that the Tamil Veda is principally accessible also to women. In the same way Periyāḻvār assumed the role of Yaśodā.
+
+**Tamil Mūlam**
+
+பனிப்பியல்வாக வுடைய தண்வாடை, இக்கால மிவ்வூர்  
+பனிப்பியல்வெல்லாம் தவிர்ந்தெரிவீசும், அந்தண்ணந் துழாய்ப்  
+பனிப்புயல் சோரும் தடங்கண்ணி மாமைத்திறத்துக் கொலாம்  
+பனிப்புயல் வண்ணன், செங்கோல் ஒரு நான்று தடாவியதே.
+
+**IAST Transliteration**
+
+paṉippiyalvāka vuṭaiya taṇvāṭai, ikkālam ivvūr  
+paṉippiyalvellām tavirnterivīcum, antaṇṇan tuḻāyp  
+paṉippuyal cōrum taṭaṅkaṇṇi māmaittiṟattuk kolām  
+paṉippuyal vaṇṇaṉ, ceṅkōl oru nāṉṟu taṭāviyatē.
+
+**English Translation of the Pāsuram**
+
+The cool northern wind, whose very nature is to cause shivering, in this season and in this place has abandoned every rule of chillness and blows only fire. Is it for the sake of the complexion of the broad-eyed maiden, who sheds a rain of tears at the beautiful cool tulasī, that the righteous sceptre of Him whose hue is a cool rain-cloud has, just this once, bent awry?
+
+**English Translation of the Commentary**
+
+The gloss is: the cool northern breeze naturally possesses the quality of causing trembling. But now, in this time and place, it has abandoned all the laws according to which chilling is its nature and sends out heat everywhere. The heroine, broad-eyed, pours a “rain” of tears born of fear and anguish at the lovely, cool tulasī. Has the just command of the Lord, who has the color of a cool rain-cloud, become crooked on this single occasion for the sake of her bodily complexion?
+
+The Lord Himself is cooling like a rain-cloud, removing heat and distress. By union with Himself He makes His sacred tulasī cool, luxuriant, and beautiful, and He makes the breeze issuing from it cool as well. Moreover, for people who are not afflicted by the sorrow “we have been separated from Him,” the wind remains cooling. Thus it is certain that chilling is the breeze's natural function. It is also true that such a breeze occurs only at certain times and places. Yet the heroine, wishing to remain somewhere where no northern wind blows and thereby escape the pain of separation, finds that somehow a breeze has arrived from somewhere. On its way it passes over the cool tulasī. The tulasī itself has lost its coolness and become fiery; the wind picks up that fire and brings it to her. One cannot even hope that this passing gust will vanish in a moment, because in separation that very moment seems as long as an aeon. The “cool wind” may also be the gentle breeze. Its quality should be coolness, and its action should be to chill; now neither remains, and the opposite, fire, is what it emits.
+
+People say that whatever intrinsic nature the Lord has assigned to an entity does not change. Rāmānuja gives this meaning also to the Upaniṣadic statement, “He is the bridge, the divider, for preventing these worlds from being confounded” (*eṣa setur vidharaṇa eṣāṃ lokānām asaṃbhedāya*). Samudrarāja likewise told Śrī Rāma that, being of the nature of water, he could not alter the inherent nature that the Lord Himself had fixed for him. Yet now, in the case of this heroine, even that straight sceptre seems to have bent. What a wonder! If the Lord deliberately makes natural forces favorable in the case of devotees, that is understandable. Sītā Pirāṭṭi said “be cool for Hanumān” (*śīto bhava hanumataḥ*) and made fire cool for him. But this rain-cloud-hued Lord has removed the wind's natural chillness in the case of a devotee and made it produce the opposite. Was merely ordaining the separation not enough? Did He have to do this as well?
+
+Alternatively, perhaps the breeze has transgressed His command and torments even Him in the same way. Then what can He do? Perhaps no one can conquer time. What, then, is the meaning of calling Him “one for whom there is no untimely time”? Did He Himself not say, “I could not live even for a moment” (*na jīveyaṃ kṣaṇam api*)? Such is the heroine's sarcasm born of pain.
+
+In “am taṇṇam tuḻāy,” because *am* is already an adjective meaning “beautiful,” the *am* in *taṇṇam* may be merely the euphonic connective; or *taṇṇam* itself may be a word for coolness. Another reading understands *taṇṇam kāṭu* and takes “taṇṇam tuḻāy” as “the cool forest-like tulasī.” With consonant doubling in “tuḻāy-paṉi,” the expression can mean “the trembling caused by the tulasī.” Some also supply an omitted expression “desiring the tulasī” and construe the next phrase as “the broad-eyed girl who pours a cool rain [of tears].” *Vāṭai* is the north wind. *Taṭavudal* means bending or becoming crooked. It is perhaps to show that what should never bend has in fact bent that the ordinary form *taṭaviyatu* itself has been altered into the unusual *taṭāviyatu*.
+
+---
+</details>
 </details>
 
 ## ००६ तडावियवम्बुम् मुरिन्द
@@ -11122,6 +11533,52 @@ Protect yourselves:”
 
 **murindha silaigaLum** – the term *murindha* would refer to being curved. Since it is bent on its own, it cannot be said that it was bent for a particular person or that it was bent by a particular person. In other words, the implied meaning is that her glance is not meant for a few specific people. Instead of saying *ambugaLum silaigaLum*, addressing both in plural, why has it been said as *ambum silaigaLum*? Since *ambu* refers to eyes where the vision is singular \[two eyes are seeing the same entity\] and *silaigaL* refers to eyebrows and eyes together, it has been said this way. **pOgavittuk kadAyina koNdu** – she was thinking as to on whom she has to glance with her eyes. Since there was none in this world worth her glance, she controlled her glance within herself. The fact that AzhwAr did not open his divine eyes for a long time when he was in samsAram, has been brought out by this narration. **olgum valli idhEnum** – just as a creeper would be in anguish without a supporting pole for leaning onto, even though she is without her leading man to lend her support, her activity is like this. **asurar mangak kadAviya vEgap paRavaiyin pAgan**– the lord who conducts garuda who gains speed on looking at the armies of demons in order to annihilate them. If demons come to witness such a fight, even if they were not willing to fight with sarvESvaran, garudan will destroy them on his own. Through the term *paRavaiyin pAgan* he refers to the superior quality of emperumAn. **madhana sengOl nadAviya** – Just as emperumAn has rukmiNi pirAttiyAr (SrI mahAlakshmi), he treats AzhwAr too, who is like a creeper, as his dear consort. She herself (AzhwAr in feminine pathos) is here to carry out the orders of manmatha (cupid). The implied meaning is that AzhwAr conducts the devotion towards the lord of garuda. Instead of bewildering us with the arrows of cupid, she unites us with emperumAn and ends our miseries. **uyir kANmingaL gyAlaththuLLE** – thus, if you wish to be immersed in this samsAram, escape from her glance. *svApadhEsam* (distinguished meaning): If you wish to remain in this samsAram forever, worrying about your consort and children, do not go to AzhwAr thirunagari and see this AzhwAr who is sitting under a tamarind tree there. If AzhwAr sees you, he would aim the arrows of devotion, towards emperumAn, on you and make you lose your lives. In the next article, we will take up the 7th pAsuram. adiyEn krishNa rAmAnuja dhAsan archived in pramEyam (goal) – pramANam (scriptures) – pramAthA (preceptors) – SrIvaishNava education/kids portal –
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Just as many kings desire to obtain a royal princess, many will intensely desire this maiden who has become the heroine. The hero and others look at her beauty and describe it. The preceding pāsuram spoke of the heroine being tormented by the wind and of the hero's sceptre becoming crooked; correspondingly, this verse shows the hero himself losing composure on seeing her form.
+
+**Tamil Mūlam**
+
+தடாவிய அம்பும் முரிந்த சிலைகளும் போகவிட்டுக்  
+கடாயின கொண்டொல்கும் வல்லி யிதேனும், அசுரர் மங்கக்  
+கடாவிய வேகப் பறவையின் பாகன் மதன செங்கோல்  
+நடாவிய கூற்றம் கண்டீர், உயிர் காமின்கள் ஞாலத்துள்ளே.
+
+**IAST Transliteration**
+
+taṭāviya ampum murinta cilaikaḷum pōkaviṭṭuk  
+kaṭāyiṉa koṇṭolkum valli yitēṉum, acurar maṅkak  
+kaṭāviya vēkap paṟavaiyiṉ pākaṉ mataṉa ceṅkōl  
+naṭāviya kūṟṟam kaṇṭīr, uyir kāmiṉkaḷ ñālattuḷḷē.
+
+**English Translation of the Pāsuram**
+
+Casting aside arrows that veer crooked and bows that break, this creeper-like maiden bends beneath the weight of arrows and bows that truly strike. Know her to be Death itself, enforcing the royal command of Love even upon the Lord of the swift bird driven forth to make the asuras perish. You who desire life in this world—guard it well!
+
+**English Translation of the Commentary**
+
+The words mean: she has discarded arrows that curve away and bows that break. Instead she possesses missiles that can actually be discharged and bows that can truly send them forth; bearing them she sways like a tender creeper. Though she is only such a creeper-like maiden, she is the very Death that executes the sceptre, the command, of Manmatha upon the Lord of Garuḍa, the swift bird sent forth so that the asuras may perish. Therefore, people of the world who desire to preserve their lives, take care.
+
+Asuras possess many kinds of arrows and bows; Manmatha likewise has various flowers as bow and arrows. When these are aimed, they may miss, curve away, or break. This heroine, however, possesses unfailing arrows such as her glances and unbroken bows in the form of her brows, bent and ready to release those arrows. Even these need not be considered: merely to stand swaying like a creeper with a slender waist is enough. Unless one recognizes the limitless superiority of such beauty, one must simply call her Death, for she brings about stages of suffering ending in death itself.
+
+The Lord, who personally drives the swift Garuḍa in agitation and who has arrows and bows for destroying asuras, finds that none of His valor works against her. This creeper is Death enforcing Love's royal decree against Him. If even such a hero is subdued, what possibility is there that ordinary men will escape alive? Hence the warning: be alert and protect yourselves. Grammatically, *pākan* may be connected with “Death”: she is “the Death of the Lord of the bird.” Others take “pākan-madanan” to mean Manmatha associated with that Lord, or Manmatha who was born as His son Pradyumna.
+
+A further interpretation of the upper lines recalls the churning of the ocean. Garuḍa carried Mount Mandara; the Lord then assumed the Mohinī form so that the asuras would be ruined, and as Garuḍa-bannered Lord became a “Death” that enforced the sceptre of Love. Just as that Mohinī form deluded Rudra and others, this heroine's form too produces delusion. Thus the poem can reverse the situation: she now makes even the one who once wielded enchantment subject to enchantment.
+
+One might object: if she enforces Manmatha's rule only upon the Lord of the bird, why should people in the world fear for their own lives? Because if her beauty can bewilder Him who is Hṛṣīkeśa, Lord of the senses, how could it fail to bewilder ordinary beings who are themselves controlled by their senses? Even if she has no desire for them, they may see her and become infatuated. What, then, must one do to preserve life? If one says, “Do not look at her; stay away from her net,” that would seem to teach people not to approach the Āḻvār, which cannot be intended. Rather, consider what the Lord Himself must do if she has become Death enforcing Love's decree: He must avoid separation from her, remain united with her, and not make her into His own death. Correspondingly, everyone should seek connection with the Āḻvār. This is how life is to be protected here.
+
+If the heroine becomes death to the Lord and the whole world thereby loses Him, what life would remain for us? Therefore the instruction is also: unite the Lord with her. Hanumān likewise taught that if harm came to Rāma, all would perish. Thus “guard your life” ultimately means guard the divine union on which all life depends.
+
+Does this mean that only the Lord is the Āḻvār's hero, or that everyone becomes a hero? A simile should be carried only as far as it properly applies. A faithful wife cannot look upon or unite with any man other than her husband. Yet the Lord's intention is that devotees who rejoice in union with Bhagavān, grieve in separation, and desire unbroken relation with Him should also bear a corresponding relation of servitude to His devotees. Therefore “being a dependent fit for no other” (*ananyārha-śeṣatva*) means that servitude to anyone other than Bhagavān and the Bhāgavatas is rejected. Just as a faithful wife renders service also to her husband's relatives, a devotee of Bhagavān is also a servant of the Bhāgavatas.
+
+The verse therefore also teaches Nammāḻvār's greatness: he can captivate even people who have not been caught in the nets of sages such as Vyāsa, Vālmīki, and Parāśara and make them become absorbed in the Lord. The Lord Himself is extremely responsive to the Āḻvār's speech. It is therefore good to take refuge in him and be saved. His divine utterances do not merely protect the soul by bringing it to liberation; if one enters the subject of Bhagavān through them, they protect one even while still living in this world. There is no other genuine protection here. The pāsuram resembles an instruction by those who are portions of the nitya-sūris, urging all people in the world to obtain connection with the Āḻvār.
+
+As in *taṭāviya*, there is a lengthening alteration also in *naṭāviya*. “The lord of the bird” may also be explained as “the master who is dear to the bird.”
+
+---
 </details>
 </details>
 
@@ -11277,6 +11734,50 @@ kAlam kolO aRiyEn vinaiyAttiyEn kANginRavE*
 
 *swApadhEsam* (distinguished meaning): Looking at the sorrowful condition of AzhwAr in separation from emperumAn, it becomes pertinent on the part of SrIvaishNavas to sustain him even if they have to tell lies that something doesn’t exist \[in this case, saying that the monsoon season has not arrived\].
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār has been grieving: “The Lord of the celestials mounted the bird and disappeared while the celestials surrounded Him.” Many who are portions of nitya-sūris, unwilling to leave the Āḻvār alone, gather around him. Yet seeing only them without seeing the Lord who grants them His own likeness makes the grief still greater. The pāsuram suggests this through the speech of a friend of a heroine.
+
+**Tamil Mūlam**
+
+ஞாலம் பனிப்பச் செறித்து, நன்நீரிட்டுக்கால் சிதைந்து  
+நீலவல்லேறுபொரா நின்ற வானமிது, திருமால்  
+கோலஞ்சுமந்து பிரிந்தார் கொடுமை குழறுதண்பூங்  
+காலங்கொலோ அறியேன், வினையாட்டியேன் காண்கின்றவே.
+
+**IAST Transliteration**
+
+ñālam paṉippac ceṟittu, naṉnīriṭṭukkāl citaintu  
+nīlavallēṟuporā niṉṟa vāṉamitu, tirumāl  
+kōlañcumantu pirintār koṭumai kuḻaṟutaṇpūṅ  
+kālaṅkolō aṟiyēṉ, viṉaiyāṭṭiyēṉ kāṇkiṉṟavē.
+
+**English Translation of the Pāsuram**
+
+Is this merely the sky where mighty blue bulls crowd together, making the world tremble, pouring abundant water, their legs collapsing as they clash? Or is it the cool, flower-rich rainy season, bearing the very form of Tirumāl and indistinctly muttering the cruelty suffered by those who are separated? I, a woman of karma, cannot tell what it is that I am seeing.
+
+**English Translation of the Commentary**
+
+The detailed gloss is: “I, a woman afflicted by karma,” cannot clearly determine and state what the object before me is. Is this the sky in which powerful blue bulls crowd against one another, making the earth tremble, discharge great quantities of water, and have their legs buckle while they fight? Or is it the cool, beautiful rainy season, taking on the form of Tirumāl united with Śrī and incoherently describing the suffering of women and men separated from one another? “I do not know.” A variant reads *ceṟuttu* for *ceṟittu*; the meaning is substantially the same, though it may also suggest “angrily.”
+
+While the heroine was already suffering from the northern wind, clouds suddenly gathered in the sky, thundered, flashed, and began to rain. She immediately says to her friend: “What is this? The rainy season has already arrived, but my husband is not here. Knowing how cruel it is to remain separated in this season, he had promised that he would return before it came.” The friend begins to console her by saying that it is not really the rainy season. Yet she realizes that the heroine will not be deceived by a simple denial: the clouds are not merely blue; they unmistakably bear the form of Tirumāl. So she decides at least to speak as though she herself were uncertain and thereby reduce the heroine's distress.
+
+“Perhaps,” she says, “these are simply huge blue bulls fighting one another in the sky because there is no room for them on earth. When bulls fight, it is natural for them to discharge urine in abundance. That water only appears to you as rain. If so many bulls have gathered and are fighting so fiercely that the earth itself trembles, surely this much water can be produced.” To make her certainty sound convincing she first says not “is it the sky?” but “this is the sky.” Yet, seeing the heroine's face and fearing that she will think her a liar, the friend immediately shifts into uncertainty.
+
+The dark masses may indeed be clouds rather than blue bulls, because they bear the form of the dark Lord joined with Śrī. The thunder too may not be the bellowing of bulls; it may be the cloud's roar that increases the pain of lovers in separation. Nor does the season say that the cruelty belongs only to you: its indistinct rumbling seems to say that the separated man suffers too. *Kuḻaṟutal* means speaking indistinctly. One cannot therefore conclude that the season is describing only your pain. A separated man too cries, in effect, “Above me is a dense mass of clouds, and my beloved is far away—what calamity is this?” Thus even if it is truly the rainy season, there is no need to despair. Your husband will come soon; in the next moment this very season will appear to you as a cool, flower-filled time of delight.
+
+But when the heroine hears the friend admit even the possibility that it is the rainy season, her fever of separation increases: “So even my friend has now begun to think it really is the rains!” Seeing this, the friend adds, “Or perhaps—I do not know.” The heroine asks, “How can you not know?” The answer is: “I am a woman burdened by karma. I lack the good karma by which true knowledge would arise and I could tell you the truth clearly.” At the same time she may inwardly mean the opposite: “I possess the good fortune to avoid bluntly telling you a truth that would increase your pain and instead to speak with uncertainty so as to console you.” Hence she says the more neutral “one ruled by karma” rather than simply “sinner.”
+
+The heroine, afraid even to look at the sky, says: “Why do you doubt without examining it properly? Look with your own eyes and tell me.” The friend answers with the phrase “what I am seeing”: “I am indeed looking carefully with both eyes, but still cannot reach a definite conclusion.” The heroine says, “You yourself mentioned lightning; then these cannot be bulls.” The friend replies that even this is uncertain. Śrī is always on Tirumāl's chest, whereas lightning appears and disappears. Here the redness seems continuously visible; it could therefore be the blood on the bodies of fighting bulls. Thus even what I see leaves me doubtful; it is far away in the sky, and I cannot know with certainty.
+
+The rainy season mutters the cruelty endured by all separated lovers. Because it bears the form of Tirumāl, it is especially cruel to me who suffer from separation from Tirumāl: it reminds me of Him and makes me ask, “Why does He not hold me without leaving me, as He holds Śrī?” Even if you call these “mighty blue bulls,” He Himself was the mighty bull among the cowherds who subdued seven bulls to obtain one maiden; how then can He abandon me like this? The heroine laments in this way. The friend in turn thinks: “Alas! I descended into this speech to give comfort but have only intensified her fever. These things I see have indeed become the work of my unfortunate karma!”
+
+The Āḻvār's comparison of the clouds to powerful blue bulls is extraordinarily beautiful; similar descriptions will occur later. In the *svāpadeśa*, the nitya-sūris and liberated souls who have attained a likeness to Tirumāl either by their very nature or through bhakti or prapatti form a noble, cool season in which excellent instruction is given: “The cruelty of those separated from the Lord cannot be expressed.” The Āḻvār's grief is that amid such great persons he sees them alone but cannot see Tirumāl Himself.
+
+---
 </details>
 </details>
 
@@ -11441,6 +11942,46 @@ If we analyse the activities carried out and words spoken of, by the lord of the
 
 **thiNNanavE** – from where did this harshness come in you, superseding the earlier softness?
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+As the friend had said, the rainy season was cruel also to the man who had gone away. The husband therefore quickly returned and united with the heroine. Yet, as the Āḻvār says elsewhere, “Today He has made me a real entity and placed Himself within me—what did He intend when formerly He joined me only to go away?” the heroine now speaks a few words of loving quarrel (*praṇaya-kalaha*). To gladden her mind, the hero behaves with extreme humility. The friend rejoices at the good fortune the heroine has obtained. The heroine, however, suspicious in a manner appropriate to a lovers' quarrel, addresses the friend.
+
+**Tamil Mūlam**
+
+காண்கின்றகளும் கேட்கின்றகளும் காணில், இந்நாள்  
+பாண்குன்றநாடர் பயில்கின்றன, இதெல்லாமறிந்தோம்  
+மாண்குன்றமேந்தி தண்மாமலை வேங்கடத்தும்பர் நம்பும்  
+சேண்குன்றம் சென்று, பொருள் படைப்பான் கற்ற திண்ணெனவே.
+
+**IAST Transliteration**
+
+kāṇkiṉṟakaḷum kēṭkiṉṟakaḷum kāṇil, innāḷ  
+pāṇkuṉṟanāṭar payilkiṉṟaṉa, itellāmaṟintōm  
+māṇkuṉṟamēnti taṇmāmalai vēṅkaṭattumpar nampum  
+cēṇkuṉṟam ceṉṟu, poruḷ paṭaippāṉ kaṟṟa tiṇṇeṉavē.
+
+**English Translation of the Pāsuram**
+
+If one examines what we see and what we hear—the things that this lord of the hill-country, where music resounds, has now begun repeatedly to do—we understand it all. It is certainly conduct he has practised because he intends to go to the lofty peak of cool, great Vēṅkaṭa, trusted by the celestials, the peak of Him who once lifted the glorious Govardhana, and there accumulate wealth.
+
+**English Translation of the Commentary**
+
+The heroine says to her friend: “Do not imagine that he is behaving this way out of extraordinary love for me. He dwells among many hills. As lord of a hill-land filled with musical sound, he has listened to the songs of bees and has become expert in charming speech and behavior. He says, ‘You yourself are my wealth; when you are ready for me, what other wealth could I possibly seek?’ But he never behaved like this before. Now he displays desire in many ways, praises me, bows humbly, and stays continuously without leaving. Do you know the reason? He is about to go out to gather wealth.”
+
+There is, she imagines, some elevated place where groups of people are waiting for his arrival. There can be no doubt that he will collect wealth there. What he intends is the lofty summit of the great, cool Vēṅkaṭa mountain, full of superior peaks and perpetually washed by torrents and waterfalls. Compared with other places, what doubt is there that wealth will be obtained by staying there? Day after day money accumulates in the offering box; hardly anyone fails to come there and worship. Moreover, he has set his mind on giving everything to everyone there. Otherwise, would even the celestials come trusting him? His mind has long held the belief that a mountain yields wealth.
+
+Was it not for this very reason that when he incarnated as Kṛṣṇa, he urged the cowherds not to worship Indra but to worship Govardhana? When Indra later caused danger, he raised that mountain in his hand and showed that the mountain itself gives every protection, thus making the name Govardhana truly meaningful as “that which increases wealth.” Moreover, when subjects obtain their desired ends from him, the fame arising from their gratitude is itself his “wealth.” He calls all such devotees “generous” in the Gītā—*udārāḥ sarva evaite*—and he rejoices when his cultivation bears fruit. Hence the cited idea: “This garland of one who has sought refuge delights the Lord of Vṛṣaśaila, the cultivator.” A mountain region naturally gathers clouds; rains increase rivers, and fertile lands prosper through the abundance of water. Thus the one who raised a mountain and protected people from the cold rain has determined to climb another mountain, gather “wealth,” and live there.
+
+Therefore, the heroine says, “He is about to leave me for that purpose. To keep me from seeing the coming separation, he speaks all kinds of flattering words and acts out intense love. Even if he does not tell me, I understand everything. I am one who knows that he once lifted a mountain; everyone knows the māyā of that Kṛṣṇa who lifted the mountain. Perhaps even the celestials approach him in fear precisely because he is the mountain-lifter. When Indra became angry, he himself remained calm, lifted the mountain, and protected the people rather than harming the celestials; this is why the celestials trust him. The point is that he certainly gives the fruit to those who offer wealth.”
+
+Because “nāṭar,” “lord of the land,” is in the third person, this speech is not addressed directly to the hero but to the friend or another companion. Grammatically, the construction from “the things we see” down to “certain” forms one sentence, with “we have understood all this” inserted parenthetically. Though “the things we see” is plural, the singular demonstrative “this” may be supplied in accord with the singular *tiṇṇeṉavu*, “certainty.” *Ēnti* can mean “the one who lifted”; the suffix carries an agentive sense and can be connected with “practised.” Others explain “the cool great mountain belonging to the One who lifted [Govardhana].” *Tiṇṇeṉavu* means certainty; a variant reads *tiṇṇanavu*.
+
+Some interpreters give the *svāpadeśa* thus: Śrīvaiṣṇavas came to remove the Āḻvār's pain of separation; when they prepared to depart to worship the Lord of Tiruvēṅkaṭam, the Āḻvār, unable to bear separation from them, spoke this pāsuram. In that reading the Śrīvaiṣṇavas are placed in the role of heroes, and “lords of the musical hill-land” refers to them. Periyavāccāṉ Piḷḷai's commentary first also makes clear the reading in which the Lord Himself is the hero. The inner teaching is that the Lord who resides in the divya-deśas stands at Vēṅkaṭa, the mountain desired by both earthly and heavenly beings, “accumulating wealth” by protecting everyone. This is what we hear through scripture and see directly; this is what people of every land practise. In accordance with that purpose, He has bestowed unfailing knowledge and insight upon the Āḻvārs, praised them, and remained united with them.
+
+---
 </details>
 </details>
 
@@ -11620,6 +12161,48 @@ Oh one who is like a beautiful creeper and who is full of enjoyment similar to t
 *svApadhESam* – even when he is together with SrIvaishNavas, AzhwAr is sorrowful anticipating that they would separate from him and go away and wonders as to what will happen should they separate from him. This pAsuram is the result of their mocking at him because of his doubts.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+This pāsuram describes the heroine's beauty, which brings the hero under her control.
+
+**Tamil Mūlam**
+
+திண் பூஞ் சுடர் நுதி நேமியஞ் செல்வர், விண்ணாடனைய  
+வண்பூமணிவல்லி யாரே பிரிபவர்தாம், இவையோ  
+கண்பூங் கமலம் கருஞ்சுடராடி வெண்முத்தரும்பி  
+வண்பூங்குவளை, மடமான் விழிக்கின்ற மாயிதழே.
+
+**IAST Transliteration**
+
+tiṇ pūñ cuṭar nuti nēmiyañ celvar, viṇṇāṭaṉaiya  
+vaṇpūmaṇivalli yārē piripavartām, ivaiyō  
+kaṇpūṅ kamalam karuñcuṭarāṭi veṇmuttarumpi  
+vaṇpūṅkuvaḷai, maṭamāṉ viḻikkiṉṟa māyitaḻē.
+
+**English Translation of the Pāsuram**
+
+O noble-lipped maiden! Who could ever leave this precious flowering creeper, like the heavenly realm itself, belonging to the beautiful wealthy Lord whose discus is firm, lovely, radiant, and sharp? And these eyes—once blooming lotuses darkened by the gleam of collyrium—now bud with white pearl-like tears and become lovely blue lilies with great petals, opening like the eyes of a timid doe!
+
+**English Translation of the Commentary**
+
+Some say this is spoken by the hero, who cannot bear to see the heroine's condition and suffering described in the previous pāsuram. A traditional incident is recalled: when Piḷḷai Uṟaṅgāvilli Dāsar heard that Emperumānār was going to Tirumalai, he contemplated the pāsuram beginning “what we see” and grieved. Hearing of this through another person, Emperumānār is said to have remarked that one could console him with the line “Who indeed would leave the precious flowering creeper?” On that analogy, this pāsuram may be taken as the hero's reply after hearing the heroine's previous words. The elders also said that when the Āḻvār suffered at separation from Vaiṣṇavas, it was the Vaiṣṇavas themselves who had to remove that suffering.
+
+Thus it can be the consoling speech of the friend to a heroine who fears that the hero is about to leave her. The story about Emperumānār implies that a Vaiṣṇava who can console another need not wait for the hero himself to speak; therefore the verse may be uttered by intimates who know the hero's mind. Its sense, in continuity with the previous pāsuram, is as follows.
+
+“O heroine, you imagine that the hero speaks of mountains because he intends to go earn wealth. Do not think so. What remains for this wealthy one to desire? He is *avāpta-samasta-kāma*, one whose every desire is already fulfilled, the very treasury of Śrī. Do not imagine that he sets out thinking, ‘What if someone steals this wealth? What if many competitors arise to divide it? I must therefore earn wealth independently.’ Who can steal from the wielder of the strong, beautiful, radiant, sharp discus? He is the Lord of Śrī who alone performs creation, maintenance, and dissolution; Brahmā, Rudra, and the others do not arise as equals to compete with Him for a share. Are only these musical hills and the cool great Vēṅkaṭa His property? The heavenly realm too is His.”
+
+Nor should one say, “Perhaps this wealthy Lord is going merely to inspect heaven.” How could he leave you, who are yourself comparable to that heavenly realm? Hanumān—the “small sacred bird,” so to speak—declared: “Whether the kingdom in the three worlds or Sītā, daughter of Janaka: the entire sovereignty of the three worlds does not equal even a fraction of Sītā” (*rājyaṃ vā triṣu lokeṣu sītā vā janakātmajā / trailokya-rājyaṃ sakalaṃ sītāyā nāpnuyāt kalām*). He will never think that celestial sovereignty is superior to you; he regards all this wealth as existing for your sake. You are like an excellent golden creeper blooming with many flowers—face, eyes, lips, and other limbs—supremely generous in producing delight for him and for us. Who could possibly leave you?
+
+Whatever human end a person seeks among dharma, artha, kāma, and mokṣa, no one would think it superior to union with you. When even women who saw Draupadī desired to become men, how could we, your female friends, bear to leave you? Would Puruṣottama, who is immersed in the enjoyment of you, leave? Every kind of relative, according to his own relation, wishes only to remain with you. Why then, not knowing the steadfastness of your beloved, do your eyes stare in fear like those of a deer? Your wide-petalled eyes, formerly like fully blossomed lotuses darkened by collyrium, pour forth separate pearl-like tears. As the collyrium runs and spreads, they become extraordinary, like dark blue lilies with great petals. There is no cause for so much fear and distress. “O great-lipped one!”: hearing this consolation, your lip quivers because you are agitated and want to say something in reply.
+
+If the pāsuram is taken as the speech of the hero, that hero cannot straightforwardly be the Lord, because the wording “the wealthy one with the discus … like the heavenly realm” does not fit a first-person divine speaker. One must then place Bhagavān's devotees in the position of hero. The plural implication in “who would leave?” need not mean many erotic heroes; affection, not erotic desire, is the reason for not abandoning her. Some say that the first two lines give the reason why no one would depart and that the later lines describe the heroine's eyes. On that construction “budding with white pearls” and “opening like a doe” are not redundant, because they intensify the consolation. The reason for non-separation is also conveyed through her likeness to the heavenly realm.
+
+How is the heroine like heaven? Like Paramapada, she gives such bliss that one who has joined her cannot turn back. The *svāpadeśa* follows the same principle: whoever sees the Āḻvār's extraordinary qualities will not leave him, just as the Lord does not. They value union with him above residence in heaven. In general devotees say, in effect, “If one of Your servants joins us, O Lord, saṃsāra itself becomes liberation.” Association with devotees is valued even above mokṣa. One who says “we do not even want heaven” is not going to leave for Vēṅkaṭa because of a lesser attraction. Attaining Bhagavān is the goal for one who lacks the association of Bhāgavatas; for a Bhāgavata, the greatness of fellow devotees is even higher. Grammatically *viḻikkiṉṟa* stands for plural *viḻikkiṉṟaṉa*, a finite form whose expected agreement is not expressed.
+
+---
+</details>
 </details>
 
 ## ०१० मायोन् वडतिरुवेङ्गडनाड,
@@ -11777,6 +12360,50 @@ Oh women who are like the creeper plant and who are dwelling in thiruvEngadam hi
 
 We will take up the 11th pAsuram in the next article.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மாயோன் வடதிருவேங்கட நாட, வல்லிக் கொடிகாள்  
+நோயோ வுரைக்கிலும் கேட்கின்றிலீருரையீர், நுமது  
+வாயோ வதுவன்றி வல்வினையேனும் கிளியுமெள்கும்  
+ஆயோ அடும் தொண்டையோ, அறையோ இது அறிவரிதே.
+
+**IAST Transliteration**
+
+māyōṉ vaṭatiruvēṅkaṭa nāṭa, vallik koṭikāḷ  
+nōyō vuraikkilum kēṭkiṉṟilīr uraiyīr, numatu  
+vāyō vatuvaṉṟi valviṉaiyēṉum kiḷiyumeḷkum  
+āyō aṭum toṇṭaiyō, aṟaiyō itu aṟivaritē.
+
+**English Translation of the Pāsuram**
+
+O creeper-like maidens of the northern Tiruvēṅkaṭa country of the wondrous Lord! Though I tell you my sickness again and again, you do not listen. Tell me—what is it that torments me? Is it your speech? Or is it the cry “āy!” with which both the parrot and sinful me droop? Or is it your throat's sweet voice that strikes me? Alas! I cannot discern it.
+
+**English Translation of the Commentary**
+
+Because the verse mentions the cry “āy!” that makes parrots droop, it clearly belongs to a situation in which girls are guarding a field or grove and driving away birds. Just as people shout “hey!” to chase animals or “hāy!” to call a crow, *āy!* is a cry used to drive off birds. The birds have come to peck grain in a field or shoots, flowers, and fruits in a garden, and the girls are chasing them away.
+
+The heroine and her friends are wandering playfully in the garden. The hero sees this as the moment to win the heroine's love and enters. The girls ask, “Who is this man, and why has he entered here?” and, speaking in various teasing ways, drive him away just as they drive away parrots. He then reveals his love for the heroine. The phrase “sinful me and the parrot” means: do not chase me like a parrot. “O women like creepers! By nature you should appear modest like tender vines. I think of you as the creepers of Vēṅkaṭa itself.”
+
+At Vēṅkaṭa—north of Tiruchanur where Śrī appeared according to her own divine will, brought from the heavenly realm by the Varāha form, removing sins and giving nectar—the wondrous Lord dwells with Śrī. The cited verse says in substance: “The wondrous one, abandoning supreme Vaikuṇṭha, delights with Ramā on the bank of Svāmi Puṣkariṇī.” Many nitya-sūris there take forms resembling plants, creepers, bees, parrots, and so forth in order to experience Him. You girls are so much like those sacred creepers that you ought naturally to know my condition. Yet even when I state my sickness, you do not listen; you hurry only to drive me away.
+
+When you chase me as though chasing a parrot with the cry “āy,” several things torment me: the slanderous or dismissive words you utter about me; the sharp cry itself; and the naturally sweet voice that emerges because fear and excitement have arisen in you. Each alone would be enough; all have combined against me. The hero therefore asks whether the cause of his pain is their “mouth,” their cry, or their throat/voice.
+
+The wording “the northern Tiruvēṅkaṭa of Māyōṉ” seems at first to distinguish the hero from Māyōṉ, the wondrous Lord. Who other than the Lord could be hero to the Āḻvār-heroine? Because the Āḻvār bears servitude to the devotees just as to the Lord, Śrīvaiṣṇavas too may be imagined in the position of hero. By depicting hero and heroine as speaking to one another only on the basis of their shared relation to Bhagavān, the Āḻvār also indicates that one should belong to Vaiṣṇava families generation after generation. Alternatively, the Lord Himself may have altered His appearance and concealed His identity in order to test these women, referring to Himself indirectly in the third person as “Māyōṉ.” “Sinful me and the parrot” may then hint that He Himself has the greenish hue of a parrot. “If you creeper-like women, comparable to the vines of Vēṅkaṭa, drive away even me who resembles a parrot, then, as in the saying ‘surely some great sin is mine,’ I must indeed be the sinful one. My own disguise and behavior seem to have hidden me from you.”
+
+When this pāsuram is read together with the fifteenth, one can see an allusion to the story of the Lord of Tiruvēṅkaṭa and Padmāvatī, daughter of Ākāśarāja. He fell in love with her; while she and her friends were plucking flowers in a grove, He entered while pursuing an elephant. The girls spoke with Him, and the heroine behaved very sternly. The Āḻvār seems to imagine himself as that heroine and the Lord of Tiruvēṅkaṭa—who there concealed rather than plainly stated His identity—as the hero. This also explains the repeated prominence given to Vēṅkaṭa in these pāsurams.
+
+Another way of connecting the narrative is this. In the previous pāsuram the friend told the heroine, “The Lord will not leave you.” The heroine asks, “How can you know that?” The friends call her “great-lipped maiden” and remind her of what once happened when He spoke to Padmāvatī in the garden: “If you recall those words, you will understand.” Remembering that old episode, the heroine becomes sweet and pacified; this pāsuram can express that transition.
+
+Why use both *valli* and *koṭi*, words both meaning “creeper”? The elders explain that *valli* is a Sanskrit-derived word and, being feminine in gender, suggests that all feminine qualities are full in these girls; *koṭi* suggests something that must grow by clinging to a supporting branch. Others say simply that *koṭi* means women. Although these girls are not literally at Tiruvēṅkaṭa but in another garden, the verse metaphorically makes them creepers and compares them with the vines of the Vēṅkaṭa country. In pāsuram 15 the grove is at Tiruvēṅkaṭa itself; here it is another grove.
+
+In *vāyō vatuvaṉṟi*, *aṭum* can be taken as the finite verb and distributed: “Does the mouth torment? If not, does the cry *āy* torment? Does the throat torment?” Some interpret *vāy* as face and *toṇṭai* as lip. It would be improper for the hero to become absorbed in the bodily beauty of the friends rather than that of the heroine, so it is more fitting to understand these terms through the words they utter and the pain those words cause. Another play is possible: in *vatuvaṉṟi*, *vatu* may suggest “bride.” “Let it be that the heroine who should become my wife says something harsh; but why do you, apart from her, also drive me away like this?” On this reading he reveals the intensity of his love for her. *Aṟaiyō* is an exclamation cried out in distress. “This is hard to know” may also mean: “In my present condition it is difficult for these women to understand me.”
+
+---
 </details>
 </details>
 
@@ -11958,6 +12585,44 @@ Oh one who gives happiness similar to krishNa’s paramapadham (SrIvaikuNtam)! I
 *svApadhESam* (distinguished meaning): AzhwAr wanted to be together with SrIvaishNavas all the time. He expressed his feelings in this pAsuram as though they would separate from him and go on their own.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The friends now speak to the heroine, who continues to be agitated by the very thought that the hero might go away to acquire wealth.
+
+**Tamil Mūlam**
+
+அரியனயாம் இன்று காண்கின்றன, கண்ணன் விண்ணனையாய்  
+பெரியன காதம் பொருட்கோ? பிரிவென, ஞாலமெய்தற்கு  
+உரியன ஒண்முத்தும் பைம்பொன்னும் ஏந்தியோரோ குடங்கைப்  
+பெரியன கொண்டைக்குலம் இவையோ, வந்து போகின்றவே.
+
+**IAST Transliteration**
+
+ariyaṉayām iṉṟu kāṇkiṉṟaṉa, kaṇṇaṉ viṇṇaṉaiyāy  
+periyaṉa kātam poruṭkō? piriveṉa, ñālameytaṟku  
+uriyaṉa oṇmuttum paimpoṉṉum ēntiyōrō kuṭaṅkaip  
+periyaṉa koṇṭaikkulam ivaiyō, vantu pōkiṉṟavē.
+
+**English Translation of the Pāsuram**
+
+O maiden like Kṛṣṇa's heaven! Strange indeed are the things we see today. Would he really separate from you and go many great *kātams* for the sake of wealth? At the very word “separation,” are these your eyes—large as the hollow of a palm and like a shoal of fish—coming forward and turning away, carrying bright pearls and pale gold, things fit to purchase the whole world?
+
+**English Translation of the Commentary**
+
+The friends console her. “You are yourself like Kṛṣṇa's heaven, a place whose enjoyment makes return impossible. What sensible man would leave you and travel a very great distance merely for wealth? There is no reason for such a separation. Yet today we are seeing things in you that are astonishing.” Merely hearing the word “separation” makes her assume that the beloved has already left.
+
+The “bright pearls” are her tears. Because they wash away the black collyrium, they shine clear and white. The “pale gold” is the yellowish pallor that spreads over her body and about the eyes under the pressure of separation. Her eyes are enormous—each could be compared with the hollow of a palm—and they move like a whole shoal of fish. She looks toward the direction in which she fears he may have gone and then turns away, ashamed that the others should see her tears; again she looks and again she turns. Thus they “come and go.” The ornaments of pearl and gold that the eyes bear are so precious that they may poetically be said to be worth the whole world.
+
+The question “would he go a great *kātam* for wealth?” emphasizes the absurdity. He would have to travel an immense distance and leave behind one who is herself greater wealth than anything he might obtain. The verse can be taken as the friends speaking directly to the heroine; alternatively, they may be speaking among themselves about her, with the vocative “O one like Kṛṣṇa's heaven” supplied in their speech.
+
+Some take the hero himself as the speaker, marveling at the heroine's eyes after worldly people have mentioned that men separate from their wives to seek wealth. But the explicit third-person reference to Kṛṣṇa makes the speech of the friends the more natural construction. Even if a male companion or hero is imagined, the central point remains: the mere suggestion of separation produces tears and pallor of extraordinary magnitude.
+
+In the *svāpadeśa*, the heroine is the Āḻvār and those speaking are Vaiṣṇavas who have gathered around him. The Āḻvār fears that they may leave for other sacred places—Tiruvēṅkaṭam and the like—to experience the Lord in arcā form. They console him: “Having obtained association with you, which is itself like heaven, why should we leave merely to seek some other spiritual wealth?” Association with a Bhāgavata is here valued even above an isolated experience of Bhagavān. The Āḻvār's divine utterances are compared to the eyes: each is capable of enriching the entire world. Their “pearls and gold” are the tears of divine experience and the splendour of the Lord's qualities that they convey to devotees.
+
+---
+</details>
 </details>
 
 ## ०१२ पेर् किन्ऱदुमणिमामै
@@ -12126,6 +12791,46 @@ krishNa is holding the beautiful divine disc and is splitting me with his beauty
 *svApadhESam* (distinguished meaning) for the pAsuram: AzhwAr is mercifully mentioning through the words of the leading lady, her inability to suffer separation from her leading man, since her heart has got fully engaged with him, as a result of which how she decayed being unable to bear the separation.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The heroine now speaks to her intimate friend. The beloved has in fact gone away, and she describes the devastation produced by separation.
+
+**Tamil Mūlam**
+
+பேர்கின்றது மணிமாமை பிறங்கியன்னற் பயலை  
+ஊர்கின்றது கங்குல் ஊழிகளே, இதெல்லா மினவே  
+ஈர்கின்ற சக்கரத்தெம்பெருமான் கண்ணன் தண்ணந்துழாய்  
+சார்கின்ற நன்னெஞ்சினார், தந்து போன தனிவளமே.
+
+**IAST Transliteration**
+
+pērkiṉṟatu maṇimāmai piṟaṅkiyaṉṉaṟ payalai  
+ūrkiṉṟatu kaṅkul ūḻikaḷē, itellām iṉavē  
+īrkiṉṟa cakkarattemperumāṉ kaṇṇaṉ taṇṇantuḻāy  
+cārkiṉṟa naṉṉeñciṉār, tantu pōṉa taṉivaḷamē.
+
+**English Translation of the Pāsuram**
+
+My jewel-like complexion departs; pallor, bright and intimate, spreads over me. The night becomes aeons, and everything else is of the same kind. My good heart has gone away and clings to the cool, beautiful tulasī of our Lord Kṛṣṇa, whose discus cleaves his foes. Such is the incomparable prosperity it has given me before departing!
+
+**English Translation of the Commentary**
+
+Kṛṣṇa has gone away, taking the discus that cleaves the enemy. Although the discus is physically with him, its cutting power seems to have remained here: it is the heroine whom separation now cuts. Hoping to obtain the cool tulasī from his body, she sent her mind after him. The mind, swift beyond all ordinary movement, reached him and attached itself to that tulasī. It has not returned.
+
+Her former jewel-like bodily radiance is therefore changing and leaving her. In its place a conspicuous pallor creeps over the body. The night no longer has the measure of a night; it stretches into aeons. The wind, darkness, moonlight, cries of birds, and every other object that meets a woman in separation become instruments of the same suffering. The expression “all these are of this kind” gathers them together without needing to list each one separately.
+
+Her mind could at least have remained with her and consoled her with the thought of the Lord and his tulasī. Instead it has gone and clings there. Complexion, bodily strength, bangles, and the other signs of her former condition cannot themselves travel to him; they simply perish here. Because the mind is absent, there is no inner instrument left to provide consolation. Hence she calls it a “good mind” with painful irony.
+
+The final word *vaḷam* ordinarily signifies wealth, excellence, or prosperity. Here it is used by contrary indication: “See the unique wealth my mind has bestowed upon me! It has abandoned me to pallor, endless nights, and every manner of torment.” Or it may be taken more literally: the mind has indeed obtained the supreme treasure by reaching Kṛṣṇa and his tulasī, but it has done so by leaving the heroine utterly destitute.
+
+The mind remains there contemplating the Lord's sharp discus, his beauty, his eyes, and the cool garland. Those very objects of contemplation become causes of agony for the body left here. Thus the good mind has, as it were, transferred all its wealth to the beloved and left only the consequences of separation behind.
+
+Some interpreters take earlier pāsurams as involving Vaiṣṇava heroes and understand the Supreme Lord to enter explicitly as the hero here. Another *svāpadeśa* is also possible: “those of good mind who cling to the cool tulasī” can denote devotees who have gone to places such as Tiruvēṅkaṭam. Yet because the succeeding verses naturally continue with the Lord as the beloved, the direct erotic-theological reading is quite appropriate.
+
+---
+</details>
 </details>
 
 ## ०१३ तनिवळर् शॆङ्गोल्
@@ -12290,6 +12995,48 @@ sUriyan (sUrya), who is the lord of heat and who is unique, is ruling the world 
 
 **enai UzhigaL IrvanavE** – the nights which are like this, appear to be stretching to several eons. This implies that the world is not congruent with AzhwAr.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Night has fallen. The heroine suffers at once from darkness and the cold northern wind carrying the fragrance of the Lord's tulasī.
+
+**Tamil Mūlam**
+
+தனிவளர் செங்கோல் நடாவு தழல் வாயரசவியப்  
+பனிவளர் செங்கோலிருள் வீற்றிருந்தது பார்முழுதும்  
+துனிவளர் காதற்றுழாயைத் துழாவுதண்வாடை தடிந்து  
+இனி வளை காப்பவரார், எனையூழிகள் ஈர்வனவே.
+
+**IAST Transliteration**
+
+taṉivaḷar ceṅkōl naṭāvu taḻal vāyaracaviyap  
+paṉivaḷar ceṅkōliruḷ vīṟṟiruntatu pārmuḻutum  
+tuṉivaḷar kātaṟṟuḻāyait tuḻāvutaṇvāṭai taṭintu  
+iṉi vaḷai kāppavarār, eṉaiyūḻikaḷ īrvaṉavē.
+
+**English Translation of the Pāsuram**
+
+When the fiery-mouthed king, who alone caused his just sceptre to prevail, has disappeared, darkness—with its cold-growing sceptre—has seated itself in sovereignty over the whole earth. The chill northern wind, wandering through the tulasī for which my love and anguish grow, attacks me. Who now will restrain it and preserve my bangles? How many aeons will these things continue to rend me?
+
+**English Translation of the Commentary**
+
+The “fiery-mouthed king” is the sun. While he rules, the lesser lights—stars, fire, moon, and the rest—cannot usurp his place. When that great sovereign sets, darknesses that had been hiding everywhere emerge and occupy the world, just as lawless men who had hidden themselves while a powerful king lived may spread everywhere when he dies. Thus darkness is pictured as sitting upon a throne and establishing its own cold sceptre over the entire earth.
+
+At the same time the northern wind gains unrestricted room to move. Worse still, it has passed over the Lord's tulasī and carries its fragrance. The tulasī is the very object for which the heroine's longing increases; consequently what is naturally cool becomes an instrument that increases her pain. Desire for the beloved and for the garland that touches him is itself the source of ever-growing anguish when union is absent.
+
+“Who will strike down this wind and protect my bangles?” The bangles become loose and fall as her body wastes away. The force capable of checking the cold wind would be the fiery sun, but that king has disappeared. The night and wind are therefore not experienced as things that will pass in a few hours. Each moment becomes an aeon; hence she asks how many aeons they will continue to tear her apart.
+
+The very fact that the wind carries the fragrance of the Lord's tulasī can also intimate that the beloved is not very far away and is approaching. Appropriately, the next pāsuram presents the hero in close proximity. The word *eṉai* can be understood as “how many/how great,” yielding the question “how many aeons?” It may also be heard in relation to “me,” emphasizing the heroine as the one being torn. On either construction the speech may belong to the heroine herself or to those close to her who describe her state.
+
+In the *svāpadeśa*, the sun-like king is the authoritative ācārya who establishes the ancient Bhagavad-siddhānta through instruction and sacred composition. When such an ācārya is no longer visibly present, doctrines based on ignorance, faulty reasoning, and denial of the Vedic truth emerge as darkness. Just as thieves become bold in the absence of a sovereign, teachers of false views spread when great authorities such as Vyāsa are no longer physically present to refute them.
+
+The “wind” can then represent the assaults of sophistry and heterodox reasoning that shake established practice. Who will restrain them so that Bhagavad-kainkarya and the disciplines that support it are not destroyed? Āḻvār's own appearance and teaching answer that anxiety: Vedic truth must be re-established so that false doctrines do not dominate the whole of Kali-yuga.
+
+The bangles signify the general and special duties taught by scripture, including the duties appropriate to varṇa and āśrama and, more deeply, the marks of exclusive belonging to the Lord. Just as a married woman carefully protects auspicious ornaments connected with her husband, the devotee guards the forms of service that express the soul's relation to Bhagavān. Darkness and the hostile wind threaten these; the true teacher protects them.
+
+---
 </details>
 </details>
 
@@ -12458,6 +13205,50 @@ Her eyes are like the sharp spear as well as like beautiful fish. They are pounc
 **kaNNO ichchezhum kayalE** – makes one wonder initially whether they are eyes, but subsequently ascertain that they are fish only.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The hero has now come close. This verse praises the extraordinary beauty of the heroine, especially her eyes; it may be spoken by the hero himself or by the male companion who has come with him.
+
+**Tamil Mūlam**
+
+ஈர்வன வேலும் அஞ்சேலும், உயிர்மேல் மிளிர்ந்திவையோ  
+பேர்வனவோ அல்ல, தெய்வ நல்வேட்கணைப் பேரொளியே  
+சோர்வன நீலச்சுடர்விடுமேனி யம்மான் விசும்பூர்  
+தேர்வன, தெய்வமந்நீர கண்ணோ? இச்செழுங்கயலே.
+
+**IAST Transliteration**
+
+īrvaṉa vēlum añcēlum, uyirmēl miḷirntivaiyō  
+pērvaṉavō alla, teyva nalvēḷ-kaṇaip pēroḷiyē  
+cōrvaṉa nīlaccuṭarviṭu mēṉiyammāṉ vicumpūr  
+tērvaṉa, teyvamannīra kaṇṇō? icceḻuṅkayalē.
+
+**English Translation of the Pāsuram**
+
+Are these two things that flash upon life itself and split it—spears, or lovely fish? Or are they the arrows of the beautiful divine Love-god, which, once they strike, do not depart? Or are they eyes pouring forth a vast radiance, searching even the heavenly abode for the Lord whose body sends out blue splendour, eyes endowed with a divine nature? No—these are indeed these luxuriant fish!
+
+**English Translation of the Commentary**
+
+The word-by-word sense is developed through a succession of alternatives. “These two” leap or flash upon the very life of the beholder and split it. Are they spears? Are they beautiful *cēl* fish? Are they the flower-arrows of the handsome divine Love-god, which enter and remain rather than passing straight through? Or are they truly eyes that emit an immense radiance and search as far as Vaikuṇṭha, asking where the Lord with the blue-radiant body is? They possess a nature belonging to the divine. Finally the first comparison with fish is affectionately restored: “These are indeed flourishing, splendid fish.”
+
+If the verse is taken as the hero's own speech, a difficulty arises. The heroine's eyes are said to search for the Lord with the blue-radiant body; if that very Lord is the hero, why would he refer to himself indirectly in the third person as “the Lord”? The answer is that he conceals his identity and speaks of himself as though of another. Alternatively, the speaker is the hero's male companion, who has accompanied him because he desires to bring about the union and who now praises the heroine before him.
+
+The three interrogative *ō*s invite three successive hypotheses. In the first, spear and fish are grouped together. One must not too quickly call these ordinary eyes: could eyes possibly cut in this fashion? Perhaps they are weapons. A spear has sharpness, but it does not possess this beauty and restless movement; perhaps, then, they are fish. Yet an ordinary spear splits the body, while these split life itself. Fish too do not normally carve such a path through the heart. Perhaps they are the arrows of Manmatha. His arrows are lotus or dark water-lily flowers; because the Love-god is both divine and beautiful, even soft flowers acquire through his power the capacity to torment.
+
+But that hypothesis also fails. How could ordinary flowers possess such radiance? These objects send their light to an immense distance, all the way to the heavenly realm, and search there for the Lord whose body emits a blue brilliance. Therefore they must really be eyes. One should not object that ordinary eyes cannot see so far. These are *divine-natured eyes*. Just as Arjuna received a divine eye (*divya-cakṣus*), this heroine's eyes have acquired a power belonging to the divine.
+
+Then again, perhaps the speaker's first intuition was right: they are indeed beautiful *cēl* fish. They are flourishing fish whose very water, the support of their life, is the divine Lord himself. Since they cannot see that life-sustaining “water,” they writhe like fish pulled out of water—*jalān matsyāv ivoddhṛtau*, “like fish lifted out of water.” Thus the fish comparison becomes not merely visual but an image of the heroine's dependence on Bhagavān.
+
+Another syntactic construction makes the words through “they do not depart” one sentence and what follows another: these may be eyes like luxuriant fish, pouring out the great radiance of the Love-god's arrows. “They search the sky that is the Lord's city” is also explained by some as “they seek to equal the sky, the abode of the Lord,” so vast and brilliant are they.
+
+The transmitted expression *teyvamannīr* admits more than one reading, as Nampiḷḷai's explanation itself suggests. On one reading it means “having the nature of the divine”; on another, *teyvam annīr* addresses or denotes “you who are like divine beings,” including the heroine and her companions, who possess an extraordinary, non-material beauty. The sound is nearly the same, and the tradition recognizes both possibilities. On the second reading the companions too are included in the praise, appropriately after they had come forward to answer in the preceding episode.
+
+*Nīr-kaṇ* may additionally evoke “eyes full of water,” that is, eyes overflowing with tears. Or *nīr* can be connected with the fish: these flourishing fish have the divine Lord himself as the “water” that sustains their life. All of these senses converge on the same point—the heroine's eyes are beautiful, deadly to the beholder, divinely empowered, and utterly dependent upon seeing the Lord.
+
+---
+</details>
 </details>
 
 ## ०१५ कयलो नुमकण्
@@ -12612,6 +13403,44 @@ The leading man complimented the leading lady about her eyes. Seeing this, the l
 *svApadhESam* (distinguished meaning): AzhwAr had told the SrIvaishNavas “We would like to instruct you about matters related to emperumAn; hence please come soon” However, the SrivaishNavas arrived, after a delay. AzhwAr tells them “What is the purpose in coming now? He \[emperumAn\] has granted us SrIvaikuNtam. You have come this late!”
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The companions, slightly angered by the stranger's extravagant praise of the heroine's eyes while pretending to inquire about an elephant, answer him sharply.
+
+**Tamil Mūlam**
+
+கயலோ நும் கண்கள்? என்று களிறு வினவி நிற்றீர்  
+அயலோரறியிலும் ஈதென்ன வார்த்தை, கடல் கவர்ந்த  
+புயலோடுலாம் கொண்டல் வண்ணன் புனவேங்கடத்தெம்மொடும்  
+பயலோவிலீர், கொல்லை காக்கின்ற நாளும் பலபலவே.
+
+**IAST Transliteration**
+
+kayalō num kaṇkaḷ? eṉṟu kaḷiṟu viṉavi niṟṟīr  
+ayalōraṟiyilum īteṉṉa vārttai, kaṭal kavarnta  
+puyalōṭulām koṇṭal vaṇṇaṉ puṉavēṅkaṭattemmoṭum  
+payalōvilīr, kollai kākkiṉṟa nāḷum palapalavē.
+
+**English Translation of the Pāsuram**
+
+You stand here asking about an elephant, yet saying, “Are your eyes fish?” What sort of talk is this, when even outsiders may come to know of it? In the field-grove of Vēṅkaṭa belonging to the cloud-hued Lord, dark as the storm-cloud that has drunk the sea, you have no recognized share with us. We have guarded this enclosure for many, many days.
+
+**English Translation of the Commentary**
+
+The girls have been guarding a field or pleasure-grove. The hero approaches under a pretext—he asks about an elephant—but instead of keeping to that subject he praises the heroine's eyes: “Are these fish?” The companions object: “What kind of speech is this? If you stand here so long, saying such things to young women, even unrelated outsiders will notice and gossip.” Their rebuke protects the heroine's modesty and also tests the stranger's intentions.
+
+The verse recalls the well-known episode of the Lord of Tiruvēṅkaṭa and Padmāvatī. Pursuing an elephant, he entered the place where Padmāvatī and her companions were gathering flowers and began speaking with them. The present hero similarly uses an inquiry about an elephant as the occasion for approaching the women. Thus the heroine may be imagined in Padmāvatī's position and the Lord of Tiruvēṅkaṭa as the disguised lover.
+
+The friends say in effect: “This is the grove of the Lord whose hue is like a rain-cloud swollen after drawing up the waters of the sea. We have been guarding it for a very long time. What recognized relationship or share do you have here with us? If you were the owner, a fellow guardian, or someone known to those who belong here, we would have seen you before. Yet through all the many days we have kept watch, we have never known you. Why then do you behave as though you possess an intimate right over us?”
+
+There is deliberate irony in their words. In the deeper sense he is of course the true Lord and owner of the grove; they themselves exist only by his right. Their question forces him to reveal the relationship he is concealing. The line may therefore carry a second sense: “We have guarded this grove for so long precisely for the sake of obtaining you. Now that you have come, why hide your identity and torment this girl with riddling talk? Is such behavior fitting for the cloud-hued Lord?”
+
+“Cloud that has seized the sea” describes a dark rain-cloud full of water. The Lord's complexion is compared with such a cloud, and the Vēṅkaṭa grove is thereby made inseparable from its divine owner. The girls' apparent exclusion of the stranger—“you have no share with us”—thus becomes especially forceful if he is the very Lord whose place it is.
+
+---
+</details>
 </details>
 
 ## ०१६ पलपलवूऴिहळायिडुम्, अन्ऱियोर्
@@ -12765,6 +13594,50 @@ Oh one who is enjoyable like krishNa’s paramapadham! Even if one were united w
 
 *svApadhESam* (distinguished meaning): this pAsuram conveys the unwillingness of AzhwAr to stay in samsAram (materialistic world)
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Those who share the heroine's grief speak about the extraordinary transformations of time produced by union and separation.
+
+**Tamil Mūlam**
+
+பலபலவூழிகளாயிடும், அன்றியோர் நாழிகையைப்  
+பலபல கூறிட்ட கூறாயிடும், கண்ணன் விண்ணனையாய்!  
+பலபல நாளன்பர் கூடிலும் நீங்கிலும் யாமெலிதும்  
+பலபல சூழலுடைத்து அம்ம! வாழி இப்பாயிருளே.
+
+**IAST Transliteration**
+
+palapalavūḻikaḷāyiṭum, aṉṟiyōr nāḻikaiyaip  
+palapala kūṟiṭṭa kūṟāyiṭum, kaṇṇaṉ viṇṇaṉaiyāy!  
+palapala nāḷaṉpar kūṭilum nīṅkilum yāmelitum  
+palapala cūḻaluṭaittu amma! vāḻi ippāyiruḷē.
+
+**English Translation of the Pāsuram**
+
+It becomes many, many aeons; or it becomes a mere fraction obtained by dividing a single *nāḻigai* into many, many parts. O maiden like Kṛṣṇa's heaven! Whether the beloved remains united for many, many days or departs, we grow weak. Alas, this spreading darkness possesses many, many strange devices. Long live this darkness!
+
+**English Translation of the Commentary**
+
+The verse deliberately crosses two opposite experiences of time. During separation even the tiniest interval expands into many aeons; during union even many days shrink into a fraction of a *nāḻigai*, and that fraction may itself be divided again and again. The well-known sentiment is *truṭir yugāyate tvām apaśyatām*: for those who do not see the beloved, a mere moment becomes an age.
+
+Conversely, when lovers are united, immense stretches of time vanish without being noticed. Stories tell of sages who, absorbed in celestial women, experienced long periods as if they were moments. Āḷavandār similarly praises the Lord whose consort is delighted by him in such a way that vast cosmic measures of time are cast aside as though they were no more than an instant. In the eternal divine couple there is of course no actual separation; their enjoyment makes even the lifespan of Brahmā seem less than a moment.
+
+The heroine, however, still exists in relation to *prakṛti*. She has no secure experiential assurance that union will never again be interrupted. Therefore, even while the beloved remains with her for many days, anxiety about future separation can make her weak; once he leaves, the actual separation makes her weaker still. Darkness has “many devices”: it can lengthen time, shorten it, produce fear while the beloved is absent, and even intrude upon the happiness of union through the anticipation that night will end.
+
+One syntactic arrangement connects “many aeons” with separation and “a fraction of a *nāḻigai*” with union. Another supplies the word “time” to both clauses and allows the grammatical pieces to be distributed differently. The multiplicity of constructions suits the theme: time itself has become bewilderingly unstable under the force of love.
+
+The speech may be the heroine's to a friend, in which case “O one like Kṛṣṇa's heaven” praises the friend who is a source of consolation. It may also be the friends' speech concerning the heroine. The plural *anbar* can function honorifically for the single beloved.
+
+Another literary situation is possible. After a heroine has lived with her husband for a long time, the girlfriends of her maiden days say at the moment she leaves them: “Now whether we friends remain with you or separate from you, we suffer; our former uninterrupted companionship has ended.” The sentiment resembles the companions of Śakuntalā grieving when she goes to her husband's house.
+
+In the *svāpadeśa*, Bhāgavatas lament the fragility of association in this world. Scripture compares embodied beings to pieces of wood meeting in a great ocean and then separating again when the proper time comes: *yathā kāṣṭhaṃ ca kāṣṭhaṃ ca sameyātāṃ mahodadhau / sametya ca vyapeyātāṃ kālam āsādya kañcana*—“As one piece of wood meets another in the great ocean, so, having met, they separate again when a certain time arrives.” The Āḻvār asks whether permanent *sat-saṅga* can be secured while one remains in the realm of *prakṛti*.
+
+“Long live this darkness!” is sarcastic praise. It really means: may this cruel darkness that performs so many tricks come to an end.
+
+---
 </details>
 </details>
 
@@ -12928,6 +13801,50 @@ Oh ocean on whom sarvESvaran, who is like a bluish gem emitting darkness, who is
 *svApadhESam* (distinguished meaning): It appears to AzhwAr that everything which causes separation for him from SrIvaishNavas is harmful for him.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The heroine, separated from the beloved, consoles herself by looking at the tracks left by his chariot. She begs the sea not to erase them. The literary situation is explicitly the *tērvazhi tūral* theme—the obliteration of the chariot-track.
+
+**Tamil Mūlam**
+
+இருள் விரிந்தாலன்ன, மாநீர்த் திரை கொண்டு வாழியரோ  
+இருள் பிரிந்தார் அன்பர் தேர்வழி தூரல், அரவணைமேல்  
+இருள் விரிநீலக் கருநாயிறு சுடர்கால்வது போல்  
+இருள் விரிசோதிப் பெருமானுறையும் எறிகடலே.
+
+**IAST Transliteration**
+
+iruḷ virintālaṉṉa, mānīrt tirai koṇṭu vāḻiyarō  
+iruḷ pirintār aṉpar tērvaḻi tūral, aravaṇaimēl  
+iruḷ virinīlak karunāyiṟu cuṭarkālvatu pōl  
+iruḷ viricōtip perumāṉuṟaiyum eṟikaṭalē.
+
+**English Translation of the Pāsuram**
+
+O tossing sea in which the radiant Lord abides upon the serpent couch—like a black sun of spreading blue darkness pouring forth rays of darkness! Live long; do not, with your great water-waves resembling expanded night, cover and erase the chariot-track of my beloved who departed unseen in the darkness.
+
+**English Translation of the Commentary**
+
+The hero had said that he would not leave her during the dark night. He joined her, but later slipped away without her knowing and departed by chariot. When she wakes and discovers his absence, she follows the wheel-tracks as far as she can. At last the tracks reach the shore and can be followed no farther. She decides that even seeing the path by which he went will sustain her life until he returns. She therefore begs the one thing capable of destroying that consolation—the sea—not to wash the tracks away.
+
+Another narrative detail is possible: the hero set out by chariot on a journey for wealth, reached the seashore, and from there embarked by ship. The chariot-track therefore ends at the sea. The waves are continually capable of covering it with water or sand. “O sea, preserve it for me until he returns.”
+
+The appeal to the sea is especially apt. The ocean is the father of Śrī, and Śrī remains inseparably with the heroine's beloved. “Your own daughter is never abandoned by him. You therefore know what a woman's relation to her beloved should be; do not destroy the one visible sign by which I survive.” The sea once restrained itself when Rāma constructed the bridge to Laṅkā; the tradition remembers that the ocean rendered him favor. It can similarly restrain its waves now for this devotee.
+
+The Āḻvār identifies the reclining Lord of the Milk Ocean as the source from whom the manifestations that enter the world arise. Hence the beloved who has gone away by chariot can finally be contemplated as dwelling in the ocean on the serpent couch. The verse then describes that Lord as a “black sun.” This is deliberately an impossible or wondrous comparison: an ordinary sun is not black and does not radiate darkness. His body, however, is a mass of deep-blue brilliance that pours out dark radiance even while he lies on the white serpent.
+
+A Sanskrit verse cited in the commentary poetically explains the growth of this divine dark beauty. Though the transcript is corrupt in places, its sense is that the blackness of the Slayer of Kaiṭabha is continually nourished by intimate contact with the lotus-like beauty of Lakṣmī's eyes, supported by swarms of bees moving about the lotus springing from his navel, magnified by dense garlands of tulasī, and capable of stealing even the charm of the dark Yamunā. The imagery presents every surrounding dark or blue object as increasing the Lord's incomparable complexion.
+
+The white serpent couch itself seems darkened by the radiance of his body. The verse says *perumāṉ* rather than insisting on a compound explicitly naming Tirumāl with Śrī; one explanation is that the lightning-like brilliance of Śrī would otherwise complicate the exclusive description of the blue-black hue. Another is the opposite and more intimate point: the blackness of Lakṣmī's eyes itself nourishes and intensifies his colour.
+
+The waves resemble darkness and threaten to wipe away the track left in darkness. “Live long” is a plea: the sea's true flourishing consists not in destroying but in protecting the path by which the beloved may be remembered.
+
+In the *svāpadeśa*, the sea is the ocean of saṃsāra. The Lord extends the radiance of his arms and body through incarnations in order to rescue beings submerged in it. The Āḻvār asks that saṃsāra not cover over the saving path—love of Bhagavān, bhakti, prapatti, and the line of divine instruction—by the waves of sin and fruit-seeking *pravṛtti*-dharma that lead repeatedly to heaven, hell, and rebirth. Preserve that path from darkness to the Supreme Light; then both the beings and, in a figurative sense, the ocean itself “live.” *Tūral* is thus understood as “covering over, filling in, or erasing”; the plea is “do not erase it.”
+
+---
+</details>
 </details>
 
 ## ०१८ कडल् नॊण्डॆमिन्दु
@@ -13090,6 +14007,50 @@ Oh lady who is shedding tears like a flood, which can defeat the water contained
 *svApadhESam* (distinguished meaning) for this pAsuram: This pAsuram appears to have been narrated by those who are unable to bear the anguish of AzhwAr who is anxious to unite with emperumAn or his followers at the correct time. It appears that since deluge has come in, it has created an urge in him to unite with emperumAn and has bewildered his knowledge.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+A new confusion concerning the season is presented. The heroine believes that the rainy season promised for the hero's return has come; her companion attempts to explain the apparent flood in another way.
+
+**Tamil Mūlam**
+
+கடல்கொண்டெழுந்தது வானம், அவ்வானத்தை யன்றிச்சென்று  
+கடல் கொண்டொழிந்த வதனாலிது, கண்ணன் மண்ணும் விண்ணும்  
+கடல் கொண்டெழுந்த அக்காலங்கொலோ? புயற்காலங்கொலோ?  
+கடல் கொண்ட கண்ணீர் அருவி செய்யா நிற்கும் காரிகையே.
+
+**IAST Transliteration**
+
+kaṭalkoṇṭeḻuntatu vāṉam, avvāṉattai yaṉṟicceṉṟu  
+kaṭal koṇṭoḻinta vataṉālitu, kaṇṇaṉ maṇṇum viṇṇum  
+kaṭal koṇṭeḻunta akkālaṅkolō? puyaṟkālaṅkolō?  
+kaṭal koṇṭa kaṇṇīr aruvi ceyyā niṟkum kārikaiyē.
+
+**English Translation of the Pāsuram**
+
+The sky rose after taking the sea; then the sea, angered, went after that sky, recovered what had been taken, and withdrew—hence what remains is only this. O maiden whose tears, themselves containing an ocean, stand pouring down as waterfalls! Is this that time when the ocean rose and engulfed Kṛṣṇa's earth and heaven, or is it truly the rainy season?
+
+**English Translation of the Commentary**
+
+This is another form of “confusion of the season,” but it is not a mere repetition of pāsuram 7. There the rainy season had only begun; here much rain has already fallen and a considerable interval has passed. A love-stricken heroine cannot be consoled forever by exactly the same device. The change of imagery also displays the Āḻvār's knowledge of poetry, worldly processes, and Vedic cosmology.
+
+The heroine cries: “The rainy season is here and has lasted so long. My beloved promised to return before it; he has broken his word.” Her companion constructs a deliberately ingenious explanation. “Yes, clouds first drew up the waters of the ocean and rose into the sky. But once the seas lost their water, the creatures in them suffered. The seas therefore became angry, chased the clouds, took their water back, and have now withdrawn. What you see falling is only the small residue left from that struggle. It need not be the rainy season at all.”
+
+Then she introduces a still grander uncertainty. “If you insist that so much water is everywhere, perhaps this is not seasonal rain but the cosmic dissolution, the time when the ocean rises and covers both the earthly and heavenly worlds that belong to Kṛṣṇa.” She does not wish to assert a lie too directly; instead, like a skilled friend, she presents alternatives that prevent the heroine from fixing her mind upon the painful conclusion “the rains have come and he has not.”
+
+Finally she reaches the real explanation: “Why speculate about clouds, rain, or dissolution? I know the source of the flood before us. It is you. Your eyes contain an ocean of tears, and those tears descend like waterfalls. The deluge you see is the projection of your own immeasurable grief.” The heroine does not recognize the strength of her own love; the friend does.
+
+In pāsuram 7 the companion suspended judgment so that she would not have to utter an outright falsehood. Here she develops both sides of the uncertainty—rainy season or cosmic flood—and then dissolves both: the ocean has already recovered its water, so the rain has ceased, and the present torrents are the heroine's tears. The visible sky itself can be cited as evidence that there is no continuous cloud-cover.
+
+Periyavāccāṉ Piḷḷai's explanation is to the same effect: first she raises the doubt “is it this or that?” and then says, “Why all this argument? We know the root of the flood.” In the heroine's deluded state even an implausible alternative can momentarily console her because it interrupts the single thought that the beloved has failed to return.
+
+Grammatically, *niṟkum* is best taken as the finite verb governing the final description rather than treating the whole fourth line merely as a vocative. The interrogative *kolō* can form two separate questions or be drawn into one larger sentence. *Aṉṟi* can carry the sense of being angered or refusing; *oḻintavataṉāl* indicates that the action has ceased or withdrawn. The singular verbal usage need not prevent *kaṭal* from bearing a collective or plural sense.
+
+The commentary adds a practical comparison. Suppose one country secretly seizes weapons from another and causes harm. The injured country attacks, recovers its property, and in the process some lesser damage occurs. One should not magnify that residue into a new catastrophe by endless speculation—“what if the rescuers themselves now attack us?” In the same way, a devotee should not waste the small present opportunity for experiencing Bhagavān by constantly grieving over possible future obstacles of saṃsāra. Courage, proper consolation, and use of the opportunity actually available are required.
+
+---
+</details>
 </details>
 
 ## ०१९ कारिहैयार् निऱैकाप्पवर्
@@ -13249,6 +14210,50 @@ The clouds, becoming darker, have gathered on all sides and ask uproariously “
 
 **chinmozhikkE** – it is not the age for her to crave like this! Isn’t her age such that even if she were asked to say something, she is unable to utter anything!
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The companion's attempt to confuse the season no longer succeeds. The mother now laments the daughter's condition and the public blame that is beginning to spread.
+
+**Tamil Mūlam**
+
+காரிகையார் நிறை காப்பவர் யாரென்று, கார்கொண்டின்னே  
+மாரிகையேறி அறையிடும் காலத்தும், வாழியரோ  
+சாரிகைப் புள்ளரன் தண்ணந்துழாயிறை கூயருளார்  
+சேரிகையேறும், பழியாய் விளைந்தது என் சின்மொழிக்கே.
+
+**IAST Transliteration**
+
+kārikaiyār niṟai kāppavar yāreṉṟu, kārkoṇṭiṉṉē  
+mārikaiyēṟi aṟaiyiṭum kālattum, vāḻiyarō  
+cārikaip puḷḷaraṉ taṇṇantuḻāyiṟai kūyaruḷār  
+cērikaiyēṟum, paḻiyāy viḷaintatu eṉ ciṉmoḻikkē.
+
+**English Translation of the Pāsuram**
+
+Even now, when the dark rain-clouds mount the sky in battle-array and shout, “Who is there to protect the fullness and modesty of maidens?”, may my little-spoken daughter live! The Lord of the circling bird does not call to her and graciously give even a little of his cool, lovely tulasī. His neglect has grown into blame that rises on the hands and tongues of the whole settlement against my girl.
+
+**English Translation of the Commentary**
+
+The clouds are pictured as a hostile army. Dark with gathered rain, they mount the sky, roar like warriors, and challenge women: “Which of you can preserve your *niṟai*—your completeness, reserve, chastity, fear, innocence, and modesty—when we attack with this season of separation?” The mother sees that her daughter can no longer hide her love and therefore fears public blame.
+
+The beloved has still not returned. Yet the mother says that he need not even come in person. It would be enough if he sent a little tulasī from his body. His vehicle is Garuḍa, the bird capable of circling the sky and moving with the speed of a whirlwind. Did he not rush on Garuḍa when an elephant-devotee cried for him? Let Garuḍa at least pass overhead; let the Lord call out “Parāṅkuśa Nāyaki!” and cast down a small portion of the cool garland so that she may catch it. However violent the wind, even the tiniest remnant would sustain her.
+
+The phrase “the circling bird” evokes Garuḍa's capacity to wheel through the heavens. The mother therefore finds the Lord's failure to send help especially inexplicable. He has every means of reaching her immediately. The tulasī that would cure her is his own ornament; it requires no costly gift or elaborate action.
+
+Because no such favor comes, the entire settlement begins to gossip. People point with their hands and speak with their mouths. The blame “rises upon the hand” in the sense that they gesture toward the girl while talking. Some are outright unbelievers who mock, “God, God—see what has come of this obsession.” Others are believers but blame her from different angles: “Why should she make God himself her husband? Why does she not wait until he comes and properly takes her? Is this the conduct of a modest girl? Is she even of an age to speak of such things?” The mother suffers because every group finds a different reason to criticize.
+
+She calls the daughter *ciṉmoḻi*, “one of few/little words.” A truly reserved young woman does not normally announce her love publicly. The fact that even this quiet girl now babbles under the pressure of rain and separation shows how completely the season threatens her modesty. Her speech is “small” also because weakness has reduced her power to speak.
+
+“May she live!” can be heard as a mother's anguished blessing in the midst of helplessness. The cloud challenges the chastity of women; the Lord who could protect her does not grant even a little tulasī; and the consequence has become a public accusation directed against the daughter.
+
+Several grammatical relations are possible in the first line: “Who will protect the chastity of women?”, “O women, who will protect your chastity?”, or “which women are capable of protecting their own chastity?” All bring out the same challenge of the rainy season. The subject of “has grown into blame” is most naturally the Lord's failure to grant the tulasī described in the third line, with “this” understood. Some instead take her very love for him as the subject: that love, because it is no longer concealed, has become the object of village censure.
+
+In the *svāpadeśa*, one who cannot yet enjoy the Lord directly sustains life through objects connected with him—his tulasī, sacred remains, prasāda, the words and belongings of devotees, and similar signs of contact. The verse therefore teaches the spiritual necessity and power of *tadīya* objects, things belonging to Bhagavān, for one suffering from the absence of direct experience.
+
+---
 </details>
 </details>
 
@@ -13414,6 +14419,52 @@ sonmozhi mAlai andhaNNandhuzhAy koNdu sUttuminE*
 *svApadhESam* (distinguished meaning) – for nammAzhwAr, connection with other deities and their followers is harmful while connection with emperumAn and his followers is the reason for his sustenance.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Seeing the public blame gathering around the girl, the mothers become desperate to cure her and begin preparations for worship of a minor deity through a possession-rite. The intimate friend intervenes. This is the classical *veṟi-vilakku* situation—the stopping of the possession-dance.
+
+**Tamil Mūlam**
+
+சின்மொழி நோயோ கழிபெருந்தெய்வம், இந்நோயினதென்று  
+இன்மொழி கேட்குமிளந் தெய்வமன்றிது, வேல! நில் நீ  
+என்மொழி கேண்மின் என்னம்மனைமீர் உலகேழு முண்டான்  
+சொல் மொழி மாலை, அந்தண்ணந்துழாய் கொண்டு சூட்டுமினே.
+
+**IAST Transliteration**
+
+ciṉmoḻi nōyō kaḻiperunteyvam, innōyiṉateṉṟu  
+iṉmoḻi kēṭkumiḷan teyvamaṉṟitu, vēla! nil nī  
+eṉmoḻi kēṇmiṉ eṉṉammaṉaimīr ulakēḻu muṇṭāṉ  
+col-moḻi mālai, antaṇṇantuḻāy koṇṭu cūṭṭumiṉē.
+
+**English Translation of the Pāsuram**
+
+The sickness of this girl of few words belongs to the exceedingly great Deity; it is not a sickness belonging to some petty god that listens approvingly when such pleasant but false words are spoken. O *vēlan*, stop! And you, my mothers, listen to my words: utter a garland of words—the names of Him who swallowed all seven worlds—and adorn her with His beautiful, cool tulasī.
+
+**English Translation of the Commentary**
+
+The family has already tried various treatments for the heroine's illness. When nothing works, they begin to wonder whether some divine offence or possession is responsible. A fortune-telling woman or people accustomed to such rites suggest that worship of a minor deity will cure her. A deity is believed to possess a performer, the *vēlan*, who begins the ecstatic *veṟiyāṭṭu*. The mothers take the possession as confirmation and become absorbed in the rite.
+
+The heroine herself cannot bear this. Her love is directed exclusively to Tirumāl; worship of another deity is contrary to her very nature. She tries to stop them, but she is physically weak and can utter only “small words.” The mothers fail to understand. Her intimate friend therefore speaks with clarity: “My mothers, you are elders and I am young. I fear you may not value my words, but what I say is true. Look at the condition of this quiet girl while I speak.”
+
+Her disease is not caused by a petty deity. It concerns the *kaḻi-perum-deyvam*, the surpassingly great Deity, Tirumāl himself. Lesser gods may be pleased when worshippers flatter them by attributing greatness that they do not in fact possess in fullness; whether through delusion or by acting as though the praise were true, they accept the worship offered. Do not therefore take this possession-dance as proof.
+
+The friend first demonstrates her certainty by addressing the performer: “O *vēlan*, stop your dance. I know what this is.” The possession immediately subsides. She then turns back to the mothers. “If you ask what sacrifice should be offered to the Great Deity, listen: no pot of cooked offering and no blood-sacrifice are required. What could we possibly give to Him who swallowed all the worlds? He is *avāpta-samasta-kāma*, one whose every desire is already fulfilled. Even His swallowing of the universe at dissolution is for the purpose of protecting it within Himself, not because He has hunger to satisfy.”
+
+The remedy is the Lord's name. As the cited expression says, *saṅkīrta-nārāyaṇa-śabda-mātram*—the mere utterance in praise of the word “Nārāyaṇa” destroys distress. By singing his names one also removes the fault incurred by attempting the worship of the lesser deity. Do not utter only one or two disconnected names; make them a “garland of spoken words.” Such continuous *nāma-saṅkīrtana* can make the Lord himself manifest. He may then speak a few words to her, and those divine words themselves become another garland with which she may be adorned.
+
+Along with that verbal garland, place upon her the Lord's beautiful, cool tulasī. In the previous verse the complaint was that “he does not call and grant even a little of the cool tulasī.” If all you desire is that the Lord should call out and give something, he will grant precisely the good garland appropriate to her. Conversely, by the words you utter you yourselves can metaphorically weave a tulasī-garland for Him who swallowed the seven worlds. He is delighted by the simplest offering made with devotion, as in “a leaf, a flower, a fruit, or water” (*patraṃ puṣpaṃ phalaṃ toyam*). Thus in every sense he is the incomparable Great Deity, and this girl's sickness concerns only him.
+
+The *ō* in *nōyō* marks separation or distinction: this disease is unlike ordinary diseases. *Kaḻi-peru* is an intensive expression, “exceedingly great.” *Iṉatu* means “belonging to this [deity].” *Iṉ-moḻi*, “pleasant speech,” also suggests *il-moḻi*, “non-speech” or “empty speech”: praise directed to any being other than the Supreme Lord cannot apply to that finite being in the full sense of the words. It is therefore ultimately speech lacking its complete referent. The Lord's greatness, by contrast, is beyond the reach of speech; he is the reality whose fullness words cannot encompass.
+
+*Vēlan* is the performer of the possession-dance; *veṟi* is the ritual dance undertaken for a deity. *Ammaṉai* means “mother.” Uttamūr points to Tiruvāymoḻi 4.6, the decad beginning with the question of who can cure the heroine, as an extended development of the same theme. There she is described as one who “will not, having fixed her mind elsewhere, worship another deity apart from Him,” and the family is warned not to perform possession-rites to lesser gods.
+
+The expressions “He who swallowed the seven worlds,” the repeated naming of the great God, the conch and discus, Māyappirān's feet, and the Lord's sacred names correspond to the “garland of spoken words.” That verbal garland is the internal medicine because it requires contemplation of its meaning; the cool tulasī applied externally is the outward medicine. Together they are the proper treatment.
+
+---
+</details>
 </details>
 
 ## ०२१ शूट्टु नन्
@@ -13578,6 +14629,52 @@ Just as it has been mentioned in SrI rAmAyaNam AraNya kANdam 14-1 “*atha panch
 **adalAyar tham kombinukkE** – just as it has been said “*krishNASrayA: krishNabalA: krishNanAthAScha: pANdavA:*” (krishNa was the refuge, strength and lord for the pANdavas), after krishNa was born amidst them in the clan of herdsmen, the herdspeople looked upon him as their strength and did not respect their enemies. Why was nappinnaip pirAtti not offered to him immediately after he came to gOkulam by pouring water on his hands as symbolic of offering her, but bulls were lined up for him to fight with? If he had to embrace nappinnai who was like a *kombu* (she had waist as thin as a stick; the term *kombu* would refer both to thinness of the waist of a lady and to the horns of a bull), he had to fight with the bulls which had *kombu* (horns). The term *tham* refers to his identification with the clan of herdsmen, just as it has been mentioned in SrI rAmAyaNam bAla kANdam 67-22 “*janakAnAm kulE kIrthim Aharishyathi mE suthA*” (king janaka tells of his daughter “My daughter sIthA will bring celebrity to the clan of janakas”)
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+After the friend stops the rite, the mothers remember the extraordinary condescension (*sauśīlya*) of the Lord worshipped by the celestials. Either they themselves speak, or the friend continues to instruct them; the elders also transmit a reading in which the Āḻvār speaks directly in his own persona rather than through an *akam* situation.
+
+**Tamil Mūlam**
+
+சூட்டு நன்மாலைகள் தூயனவேந்தி, விண்ணோர்கள் நன்னீர்  
+ஆட்டி அந்தூபம் தரா நிற்கவே அங்கு, ஓர் மாயையினால்  
+ஈட்டிய வெண்ணெய் தொடுவுண்ணப் போந்து இமிலேற்று வன்கூன்  
+கோட்டிடையாடினை கூத்து, அடலாயர் தம் கொம்பினுக்கே.
+
+**IAST Transliteration**
+
+cūṭṭu naṉmālaikaḷ tūyaṉavēnti, viṇṇōrkaḷ naṉṉīr  
+āṭṭi antūpam tarā niṟkavē aṅku, ōr māyaiyiṉāl  
+īṭṭiya veṇṇey toṭuvuṇṇap pōntu imilēṟṟu vaṉkūṉ  
+kōṭṭiṭaiyāṭiṉai kūttu, aṭalāyar tam kompiṉukkē.
+
+**English Translation of the Pāsuram**
+
+While the celestials there bear pure and excellent garlands fit to adorn You, bathe You with sacred water, and offer lovely incense, by one incomparable marvel You came here to eat, by stealth, the butter they had stored up; and for the creeper-like maiden of the valiant cowherds You danced amid the strong, curved horns of the humped bulls.
+
+**English Translation of the Commentary**
+
+Once the mothers have been persuaded to stop dancing for a lesser deity, they remember that the One who swallowed the worlds is worshipped in Paramapada by the nitya-sūris, yet came among the cowherds, ate butter, and himself performed a dangerous “dance” for Nappinnai. “Why should we dance for a petty god? The Great Lord can himself dance for our girl, as he once did for Nappinnai.” On this basis the verse celebrates his *sauśīlya*, the capacity of the supremely exalted Lord to mix intimately with those far below him.
+
+The nitya-sūris possess unsurpassed knowledge and power. With pure divine substances they offer faultless worship: excellent garlands, sacred bathing-water, fragrant incense, and the other services. Scripture calls the Lord *satyakāmaḥ satyasaṅkalpaḥ*, one whose desires and will are true and fulfilled. Yet, while such perfect worship is actually proceeding, he appears to slip away.
+
+The image is delightful: at the very moment the celestials offer incense, its smoke spreads and conceals his body. Before the cloud of incense has cleared, by his incomparable power of will he seems to have entered the world of *prakṛti* unseen and appeared among the simple cowherds. The nitya-sūris complete nearly all the ritual services there; only the “taking of the food-offering” appears to happen here, where he steals butter.
+
+Even that butter is not formally offered. The cowherd women deliberately store and hide it because they do not want him to take it; he eats it secretly without their permission. Yet he regards this as worship superior even to a ceremonious offering: their resistance gives him the joy of stealing from those he loves. What a marvel! They did not think “let us prepare *naivedya*”; nevertheless his delight makes their hidden butter the offering he most eagerly receives.
+
+Nor was butter his deepest reason for coming. That too was a disguise. He came for Nappinnai, the tender “creeper” among the strong cowherds. Her relatives made prowess the bride-price and set seven formidable, humped bulls before the suitor. To obtain the maiden he entered between their powerful curved horns and “danced,” subduing them. If he willingly performed such a dangerous feat to win Nappinnai, can he not show compassion to this little-spoken girl, whom he can obtain without such danger? Even a small favor from him would suffice to save her.
+
+“By one *māyā*” means through his extraordinary power of resolve and wondrous action. The commentary compares the apparent rapidity with which Indrajit, after losing equipment in battle against Lakṣmaṇa, could disappear into the city and reappear equipped again, a feat that earned him the name “great master of illusion.” The Lord's wonder is immeasurably greater: before the incense-smoke of Paramapada can disperse, an entire sequence of earthly Kṛṣṇa-līlās may unfold.
+
+The difference between divine and human measures of time helps the poetic idea. A day of the gods corresponds to a much longer human period, and Brahmā's measure is greater still. During the brief interval in which Brahmā stole Kṛṣṇa's calves, a full year passed on earth. In the same fashion, one may imagine many avatāra-deeds occurring here while the incense-cloud of the eternal realm has not yet cleared. The point is not a literal chronology but the Lord's unrestricted omnipotence: one so powerful can certainly show compassion here now.
+
+*Toṭu* is explained as stealth or theft, as in Tiruvāymoḻi's phrase about “the thief who ate seven measures of butter by stealth.” Since “theft” is already explicit in some contexts, *toṭu* may also be connected with digging: Kṛṣṇa plunges his arm deeply into the butter-pot, almost to the shoulder, scooping out what was stored. Either way the comic excess of his butter-theft displays his intimacy with the cowherds. The Great Deity of perfect celestial worship is the same child who steals butter and risks himself for a cowherd girl.
+
+Another traditional *akam* classification is “urging marriage by mentioning the bull-embrace”: because he subdued the bulls for Nappinnai, the friend may be urging the present hero to follow the custom appropriate to his clan and formally marry the heroine. Or the heroine herself, unable to tolerate the worship of a lesser deity, may invoke her beloved before her friends and mothers and ask him to come.
+
+---
+</details>
 </details>
 
 ## ०२२ कॊम्बार् तऴैहै
@@ -13738,6 +14835,56 @@ It is only foliage which is held by this respectable person in his hands. There 
 
 *svApadhESam* (distinguished meaning): these are words mentioned by nammAzhwAr to SrIvaiNavas who were engaged with the *svarUpam* (true nature), *rUpam* (form) and *gUnam* (qualities) of AzhwAr who himself is fully engaged with the *svarUpam, rUpam* and *guNam* of emperumAn.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The girls go again to the grove in hope of seeing him. The hero returns under the old pretext of searching for an elephant, carrying a leafy branch. They now recognize who he is, but refuse to unite their friend with him independently of the elders and answer his strange questions with playful reproach.
+
+**Tamil Mūlam**
+
+கொம்பார் தழைகை சிறுநாணெறிவிலம், வேட்டை கொண்டாட்டு  
+அம்பார்களிறு வினவுவதையர், புள்ளூரும் கள்வர்  
+தம் பாரகத்தென்றுமாடாதன தம்மிற் கூடாதன  
+வம்பார் வினாச் சொல்லவோ, எம்மை வைத்ததிவ் வான் புனத்தே.
+
+**IAST Transliteration**
+
+kompār taḻaikai ciṟunāṇeṟivilam, vēṭṭai koṇṭāṭṭu  
+ampār kaḷiṟu viṉavuvataiyar, puḷḷūrum kaḷvar  
+tam pārakatteṉṟumāṭātaṉa tammiṟ kūṭātaṉa  
+vampār viṉāc collavō, emmai vaittativ vāṉ puṉattē.
+
+**English Translation of the Pāsuram**
+
+This gentleman's hand carries a branch thick with leaves, and we see not even the slightest mark made by a bowstring. His “hunt” consists of praising us, while the elephant he asks about is supposedly one bearing an arrow! Did the thief who rides the bird place us in this vast field merely to answer novel questions that have never occurred anywhere in his world and that do not even agree with one another?
+
+**English Translation of the Commentary**
+
+Before returning to the grove, the hero deliberately takes a branch with leaves. Earlier the girls spoke of the “creeper” maiden for whom he should undertake the proper act of obtaining a bride. He now carries a *kombu*—a branch or horn-like stem—as though to indicate that “taking the creeper” is indeed his business. A bridegroom's arrival with auspicious greenery can also signify prosperity: the leaf-bearing branch has become exceptionally fresh merely by touching his hand, silently promising that the girl, now withered in separation, will flourish if joined to him.
+
+As soon as he sees the heroine he again begins praising her eyes, as in pāsuram 14. The friends show irritation. He immediately resumes the elephant-question. By now they have determined that this is indeed the Lord whom they desire as her hero; nevertheless they cannot independently give their companion to him, so they respond in a way that both recognizes and restrains him.
+
+“You appear to be an *ārya*, a gentleman of good conduct. You claim that you entered this field while hunting. But a king who hunts should have a bow. Perhaps you might say that attendants are carrying it, or that like Kṛṣṇa killing Kuvalayāpīḍa you hunt an elephant with your bare hands. Yet there is not even the faintest bowstring-mark on your hand. What, then, are the leafy branch and horn doing there?”
+
+The answer is obvious to them: he is presenting himself as a suitor. His real “hunt” is not for wild animals but for women; the moment he sees the girl he begins celebrating her eyes and limbs. Then why ask whether an elephant has passed? Worse, he says that he shot an arrow into it and that the arrow remains in its body, though no weapon is visible. This is not *ambu*, an arrow; it is *vambu*, fanciful novelty.
+
+Such mutually contradictory words and acts have never occurred in this great world. The girls have been stationed in a vast field to keep animals away from crops, plants, and trees; that duty alone fills their time. Were they placed there to spend the day answering an endless succession of unprecedented riddles?
+
+Yet beneath the reproach is recognition. “You, sir, are really the thief who rides the bird.” Their previous prayer was precisely that he should come riding Garuḍa; now he has appeared as a hunter pursuing an elephant. They desired cool tulasī, and he carries a leaf-filled branch. These absurd questions could belong only to the divine trickster. “Surely the One who rides the bird and dwells as inner ruler did not place us in this lofty field merely for idle conversation. He placed us here so that the heroine and hero might be united. Why, then, do you remain praising us instead of proceeding in the proper way with the elders?”
+
+“They do not agree with one another” means that one statement does not fit the next; it can also mean that the speaker himself does not match the speech he gives. Several grammatical segmentations are possible. *Ilam* may be taken as a first-person plural finite form, “we do not have/see,” yielding “we have not seen even a small bowstring-mark”; or as a noun of absence, “there is no bowstring-mark on the hand.” The line beginning “the thief who rides the bird” may stand as its own sentence—“these are things never done in his world”—or be connected directly with “questions.” A reading “our lord, the thief who rides the bird” makes their recognition of the Lord explicit.
+
+One *svāpadeśa* says that Śrīvaiṣṇavas, seeing the Āḻvār's form and qualities produced by absorption in the Lord's form and qualities, praise him. The Āḻvār replies by teaching them not to regard any greatness as his independently; everything belongs to Bhagavān.
+
+A second inner interpretation is polemical. In the world there are true Vaidikas who understand and practice the Veda, and there are outsiders who reject it. More dangerous are certain *kudṛṣṭis* who claim to protect the forest of the Veda and to hunt the beasts that destroy it, while the “weapon” in their hands is only leafy fodder that nourishes the very beasts they pretend to kill. Publicly they speak of hunting false doctrine; secretly they honor it. They boast, “I have struck such-and-such elephantine opponent with my arrow,” though their doctrines actually contradict the Veda.
+
+Such thinkers are “thieves of the self,” fitting the cited verse: *yo 'nyathā santam ātmānam anyathā pratipadyate / kiṃ tena na kṛtaṃ pāpaṃ coreṇātmāpahāriṇā*—“What sin has not been committed by the thief who steals the self, taking the self that exists in one way to be something else?” Their speech is neither what an avowed non-Vaidika would say nor what a true Vaidika would say; its claims contradict one another. The commentary has in view doctrines such as those of “crypto-Buddhists” who speak of what is neither truly real nor unreal and generate endless paradoxical questions.
+
+“Did God place us here merely to spend our time answering such questions?” The Āḻvār's proper occupation is to delight in the Lord's nature, form, qualities, and manifestations, loving him and passing time in the condition described by “they are satisfied and rejoice in one another” (*tuṣyanti ca ramanti ca*). He need not answer every worldly challenge posed by relatives who want to draw him into ordinary life; he answers questions such as Madhurakavi's that serve the divine purpose and remains in this vast field of *prakṛti* to protect beings by true instruction.
+
+---
 </details>
 </details>
 
@@ -13903,6 +15050,50 @@ Oh girls who are in a way similar to nithyasUris who live in the enjoyable param
 
 *svApadhESam* (distinguished meaning): Looking at the affection of nammAzhwAr towards nithyavibhUthi, these are the words spoken by SrIvaishNavas.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The hero answers the women in a manner matching their teasing reproach. He turns their claim that they guard the field into the assertion that they must also guard his mind.
+
+**Tamil Mūlam**
+
+புனமோ புனத்தயலே வழிபோகும் அருவினையேன்  
+மனமோ, மகளிர் நும் காவல் சொல்லீர், புண்டரீகத் தம்கேழ்  
+வனமோரனைய கண்ணான் கண்ணன் வானாடமருந் தெய்வத்து  
+இனமோரனையீர்களாய், இவையோ நும்மியல்வுகளே.
+
+**IAST Transliteration**
+
+puṉamō puṉattayalē vaḻipōkum aruviṉaiyēṉ  
+maṉamō, makaḷir num kāval collīr, puṇṭarīkat tam-kēḻ  
+vaṉamōraṉaiya kaṇṇāṉ kaṇṇaṉ vāṉāṭamarun teyvattu  
+iṉamōraṉaiyīrkaḷāy, ivaiyō nummiyalvukaḷē.
+
+**English Translation of the Pāsuram**
+
+Ladies, tell me: is it this field that is under your protection, or is it the mind of me—possessed of rare karma—who merely travels along a path beside the field? You resemble the matchless host of divine beings who dwell in Kṛṣṇa's heaven, Kṛṣṇa whose eyes are like an incomparably beautiful and radiant forest of lotuses. Can conduct such as this really be your nature?
+
+**English Translation of the Commentary**
+
+“You say you were appointed to guard the field. I have no relation to the field at all; I am only a traveller on a road beside it. Yet you chastise me as though something in me has strayed into your jurisdiction. Perhaps my karma is exceptionally strange. Is it not, then, my mind that has come under your protection? Any number of people can guard a field; only you can guard my mind. Tell me yourselves whether this is not so.”
+
+When the women avert their eyes from him, he celebrates precisely those eyes. When they refuse to answer, he urges, “Tell me.” His speech converts their every attempt to repel him into further praise.
+
+He compares them with the nitya-sūris in Kṛṣṇa's heavenly realm. Imagine a very deep lake, filled with luxuriant lotuses blooming on flourishing stalks, opened perfectly by the sun: all the color, radiance, form, and beauty of that entire forest of great red lotuses gathered together would barely approximate the Lord's two eyes. He is the ruler of both manifestations, and the eternal beings of Paramapada remain forever conformed to his will. If the whole incomparable congregation of those nitya-sūris were assembled, the girls before him could be said to resemble it.
+
+“Women of such quality, what blame could anyone attach to your speaking with me? Can anger, harshness, or behavior that turns my mind away really belong to you? If my mind has deviated after seeing you, should you not admit that you yourselves caused that deviation? Is it natural for persons of your excellence to drive my understanding away rather than guide it?”
+
+His inner meaning reverses the surface once more. “I myself caused you to be in this field. You have come precisely as guardians of my mind so that I may discover whether it has softened toward you. The nitya-sūris delight in Kṛṣṇa's lotus eyes; you share that same delight. Far from wandering off the path, I have been fortunate enough to travel along the road beside this very field and encounter you. I must have performed some rare good deed; otherwise would you have taken such possession of my mind?”
+
+Those like the nitya-sūris surely know everything relevant. Is it natural for them to remain guarding inert crops in the material realm, or to suffer without obtaining him? Their true nature is to unite with the Lord and rejoice in him. He speaks of “Kṛṣṇa's heaven” rather than “my heaven” because, in the dramatic situation, he still conceals his identity. *Ōr aṉaiyīr* may mean “comparable in one extraordinary respect,” not necessarily identical in every respect.
+
+The inner sense is that for the Āḻvār, whose nature is like that of a nitya-sūri, the proper activity is manifold experience of Bhagavān. Guarding insentient matter and the embodied souls who travel by many karmic roads is not, in itself, the Āḻvār's natural delight. Yet because he directly knows the Lord's will, he accepts the command to remain in the world and perform even these tasks as divine service, like the liberated being who “moves according to his desire in whatever form is desired” (*kāmān nī kāmarūpī anusañcaran*) for service.
+
+Bhāgavatas, overwhelmed by the Āḻvār's greatness, may also be understood as saying: “What extraordinary good fortune has brought us into relation with you?” The verse teaches embodied souls to recognize why the great saints remain here: they accept worldly presence not because it is their own preferred state but because Bhagavān has assigned them the service of protecting and uplifting others.
+
+---
 </details>
 </details>
 
@@ -14076,6 +15267,48 @@ Her eyes are darting here and there due to the disease of love which occurs natu
 *svApadhESam* (distinguished meaning): SrIvaishNavas took comfort with the presence of nammAzhwAr in samsAram; however, on seeing his excessive involvement with matters related to emperumAn, they were worried as to what will happen to him.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The mothers have partly overheard the exchange between the hero and the companions. Hoping he will hear their lament, take pity, and give tulasī to cure the girl, they speak among themselves.
+
+**Tamil Mūlam**
+
+இயல்வாயின வஞ்சநோய் கொண்டுலாவும், ஓரோ குடங்கைக்  
+கயல் பாய்வன பெருநீர்க் கண்கள் தம்மொடும், குன்றமொன்றால்  
+புயல்வாயின் நிரை காத்த புள்ளூர்தி கள்ளூரும் துழாய்க்  
+கொயல்வாய் மலர்மேல் மனத்தொடென்னாங்கொல் எங்கோல் வளைக்கே.
+
+**IAST Transliteration**
+
+iyalvāyiṉa vañcanōy koṇṭulāvum, ōrō kuṭaṅkaik  
+kayal pāyvaṉa perunīrk kaṇkaḷ tammoṭum, kuṉṟamoṉṟāl  
+puyalvāyiṉ nirai kātta puḷḷūrti kaḷḷūrum tuḻāyk  
+koyalvāy malarmēl maṉattoṭeṉṉāṅkol eṅkōl vaḷaikkē.
+
+**English Translation of the Pāsuram**
+
+What will become of our lovely bangled girl, with her eyes—each broad as a palm—restlessly roaming under a naturally arisen, deceitfully hidden disease of love, great with tears in which fish seem to leap; and with her mind fixed upon the honey-flowing flower of the freshly plucked tulasī of the bird-riding Lord who once protected his herds from the storm with a single mountain?
+
+**English Translation of the Commentary**
+
+Love-sickness is called “natural” because it arises of itself, without another person having to teach or prescribe it. It is “deceitful” because it remains hidden and cannot easily be spoken about to others. Ordinary worldly love-sickness can often be remedied by arranging the desired union; this love for Bhagavān is far more difficult to contain and does not disappear merely with age. That such a disease has become the girl's very nature is the mother's astonishment.
+
+Because the beloved can be present in every direction, the girl's eyes roam in all four directions searching for him. Each eye is naturally broad and beautiful, like the hollow of a palm; after constant weeping it seems to have swollen still more. The eyes dart from place to place like fish leaping swiftly in water, seeking some food. Because tears pour continuously from them, the comparison becomes almost literal: they are fish moving in abundant water.
+
+Her mind meanwhile does not wander. It is fixed upon the tulasī of Kṛṣṇa, who once protected the cowherds and cattle—the community he had accepted as his own—when Indra sent the devastating storm. He held the great Govardhana mountain aloft like an umbrella. The mother thinks: “Just as he protected those cowherds after they abandoned worship of another deity, will he not love this girl who too could not tolerate worship of a lesser god? Can he not effortlessly mount Garuḍa and bring her even one tulasī leaf?”
+
+The desired tulasī is so saturated with contact with his divine body that even after being plucked it seems to put forth flowers and drip honey. Her mind longs intensely for that flower. What will become of her when the eyes insist on searching everywhere while the mind remains wholly fastened there? She cannot reconcile the two. It is as if she quarrels with her own senses: the mind thinks only of him, the eyes look everywhere for him, and neither will leave her in peace.
+
+The mother cannot tell whether eyes and mind of this sort are blessings or calamities. She repeatedly places beautiful bangles on the girl's arms, but they fall as the body grows thin. She replaces them with smaller ones appropriate to the next stage of emaciation; those too slip off. “What is to become of my beautifully bangled daughter?” she cries. The hope is that the hero, conversing nearby with the friends, will hear this lament and take pity without needing a direct appeal.
+
+In the *svāpadeśa*, from the very moment of his manifestation Nammāḻvār's attention was turned to Kṛṣṇa. His eyes opened, as it were, only to see Kṛṣṇa and the *paramaikāntins* devoted exclusively to him. The Lord's prasāda—tulasī and its honey—became his food and drink. The elders and devotees around him therefore wondered how long such an Āḻvār could bear to remain within the material sphere for the sake of reforming them. Their anxiety is reflected in the mother's fear for the girl's life.
+
+“Great water in which fish leap” may also be construed as “tears abundant enough for fish to leap in.” The heroine's own eyes then shine within the flood like fish. *Tuḻāy-k-koyal-vāy-malar* can mean the flower found at the cut or plucked place of the tulasī, a blossom produced through continued contact with the divine body; or more simply the tulasī-flower obtained by plucking. In every construction, the mind's object is not an ordinary plant but the Lord's tulasī charged with the intimacy of his body.
+
+---
+</details>
 </details>
 
 ## ०२५ ऎङ्गोल् वळै
@@ -14220,6 +15453,66 @@ He is the lord of brahmA who is the lord of all the dhEvas who are more powerful
 
 **ugakkum thuzhAy** – thuLasi is such that it is desired by even such a lord, as mentioned in thiruvAimozhi pAsuram 1-9-7 *thOLiNai mElum nanmArbin mElum* (the garland of divine thuLasi is in contact with his divine shoulders and divine and distinguished chest).
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+This too is the speech of the mothers and companions. Their complaint shifts from the Lord to his tulasī: if the garland that he loves behaves cruelly toward their girl, the very justice of his universal rule seems to be called into question.
+
+**Tamil Mūlam**
+
+எங்கோல்வளை முதலாக் கண்ணன் மண்ணும் விண்ணும் அளிக்கும்  
+செங்கோல் வளைவு விளைவிக்குமால், திறல் சேரமரர்  
+தங்கோனுடைய தங்கோன் உம்பரெல்லாயவர்க்கும் தங்கோன்  
+நங்கோனுகக்கும் துழாய், என் செய்யாது இனி நானிலத்தே.
+
+**IAST Transliteration**
+
+eṅkōlvaḷai mutalāk kaṇṇaṉ maṇṇum viṇṇum aḷikkum  
+ceṅkōl vaḷaivu viḷaivikkumāl, tiṟal cēramarar  
+taṅkōṉuṭaiya taṅkōṉ umparellāyavarkkum taṅkōṉ  
+naṅkōṉ ukakkum tuḻāy, eṉ ceyyātu iṉi nāṉilattē.
+
+**English Translation of the Pāsuram**
+
+Beginning with our beautifully bangled girl, the tulasī cherished by our Lord—Kṛṣṇa, the Lord of the lord of the mighty immortals, the Lord of all the dwellers above, who rules and protects earth and heaven with a straight sceptre—now makes that sceptre appear bent. Alas! What will this tulasī not dare to do hereafter anywhere in the fourfold earth?
+
+**English Translation of the Commentary**
+
+The Lord is the ruler not merely of human beings but of both *vibhūtis*: the material realm and the eternal realm. He is Lord over Brahmā, who in turn presides over powerful immortals such as Rudra and Indra; he is also the Lord individually acknowledged by all liberated souls and nitya-sūris in Paramapada. He is “our Lord” as fully as he is theirs.
+
+Yet the tulasī that he delights to wear seems, through some inexplicable pride at having become the object of his affection, to neglect this beautifully bangled girl without cause. If it really acts independently in that way, people will transfer the blame to its master: “Would the servant refuse to come if the Lord of both realms had ordered it?” It is a grave defect in a kingdom when the officials do not correspond to the justice of the sovereign.
+
+The Lord's sceptre is *ceṅkōl*, a straight and righteous sceptre. The tulasī seems not even to think, “By my conduct I am making his straight rule appear crooked.” If it is bold enough to do this to her, what will it not dare elsewhere in the fourfold world? It would not treat Brahmā, the gods, nitya-sūris, or liberated souls so negligently, because the Lord would immediately see the offence. Perhaps, they lament, royal servants become careless only toward poor and helpless subjects.
+
+The complaint can itself become praise. The speakers assume that the Lord must already have sent the tulasī; the failure lies only in the garland's not arriving in proper order. “Could *he* have forgotten her? Impossible. Perhaps the delay occurred on the way.” Thus apparent blame of the tulasī protects the Lord's compassion.
+
+Because the verse says “our” (*em*), it is not naturally the isolated speech of the heroine. It belongs to the mothers, or to several friends speaking together. When they were told that the Lord's tulasī could be obtained in the garden, they saw someone appear who could be identified as “he,” but still did not see the actual prasāda of the universal Lord. The friends therefore shift the blame to the tulasī. “Beautiful bangles” denotes the girl adorned by them. *Mutal* means cause or occasion: because of what is happening to our girl, the tulasī is producing a blemish in the king's rule.
+
+A remembered Sanskrit sentiment asks, in effect, “Is this vow of yours directed against me alone?” The implication is: does he exercise lordship and righteous protection over everyone except this one girl? *Viḷaivikkum* is best taken with the tulasī as subject—“the tulasī produces the bend”—rather than saying that Kṛṣṇa himself produces it.
+
+The repetition of “Lord” is deliberate. Brahmā and other deities may sometimes forget their dependence, but the nitya-sūris and liberated ones never do. “Our Lord” asserts that his relation to us is no less real than his relation to those who eternally acknowledge him. He loves tulasī without limit, wearing it upon his paired shoulders, chest, radiant crown, and feet; precisely because his delight in it is so great, its apparent misconduct becomes all the more astonishing.
+
+“Fourfold earth” refers to the traditional Tamil divisions—*mullai*, *kuṟiñci*, *marutam*, and *neytal*. A fifth, *pālai*, is also spoken of. Since *pālai* lacks water and shade, one jocular explanation is that there is no living victim there for tulasī to torment and so it is omitted. Another view treats *pālai* not as an independent fifth geographical type but as any portion of the four lands that has become parched. The next pāsuram expressly turns to the *pālai* image.
+
+The fear resembles the anxiety of Sugrīva and the others at Vibhīṣaṇa's surrender: will something associated with the Lord oppose the very protection that the Lord's nature demands? Uttamūr accordingly asks us to remember two Sanskrit prayers.
+
+> **भूयोऽपि हन्त वसतिर्यदि मे भवित्री याम्यासु दुर्विषहवृत्तिषु यातनासु ।  
+> सम्यग्भविष्यति ततः शरणागतानां संरक्षितेति बिरुदं वरद त्वदीयम् ॥**
+>
+> “Alas, if I must again dwell amid the unbearable torments of Yama, then, O Varada, Your celebrated title ‘Protector of those who seek refuge’ will not stand in its proper truth.”
+
+And Āḷavandār's prayer:
+
+> **अभूतपूर्वं मम भावि किं वा सर्वं सहे मे सहजं हि दुःखम् ।  
+> किन्तु त्वदग्रे शरणागतानां पराभवो नाथ न तेऽनुरूपः ॥**
+>
+> “What unprecedented thing could yet happen to me? I can bear everything; suffering is native to me. But, O Lord, the defeat of those who have sought refuge in Your very presence is not fitting for You.”
+
+The theological force is the same: the sufferer's deepest argument is not “I deserve comfort,” but “Your own title, justice, and protective lordship must not be compromised in one who has come under You.”
+
+---
 </details>
 </details>
 
@@ -14390,6 +15683,72 @@ Oh one with the complexion of gold! sUriyan, who is beautiful and who has fiery 
 *svApadhESam* (distinguished meaning) – nammAzhwAr knows that samsAram is to be given up and bhagavath vishayam (matters relating to emperumAn) is to be attained. Since the attainment \[of SrIvaikuNtam\] is getting delayed, he feels distressed. SrIvaishNavas, who look at him, comfort him saying “It shouldn’t matter that samsAram has still not left; since divine lands are nearby, you are standing in SrivaikuNtam only”
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The hero hears the lament “what will tulasī not do anywhere in the fourfold land?” Their confidence in him moves him to address the heroine directly. He shows her a safe city; the literary theme is *nakaram kāṭṭal*, “showing the city.”
+
+**Tamil Mūlam**
+
+நானிலம் வாய்க்கொண்டு நன்நீரறமென்று கோதுகொண்ட  
+வேனிலஞ்செல்வன் சுவைத்துமிழ் பாலை கடந்த பொன்னே!  
+கானிலந்தோய்ந்து விண்ணோர் தொழுங் கண்ணன் வெஃகாவுது, அம்பூந்  
+தேனிளஞ்சோலை அப்பாலது, எப்பாலைக்கும் சேமத்ததே.
+
+**IAST Transliteration**
+
+nāṉilam vāykkoṇṭu naṉnīraṟameṉṟu kōtukoṇṭa  
+vēṉilañcelvaṉ cuvaittumiḻ pālai kaṭanta poṉṉē!  
+kāṉilantōyntu viṇṇōr toḻuṅ kaṇṇaṉ veḥkāvutu, ampūn  
+tēṉiḷañcōlai appālatu, eppālaikkum cēmattatē.
+
+**English Translation of the Pāsuram**
+
+O golden maiden who has crossed the desert that the wealthy lord of summer produced—taking the fourfold earth into his mouth, chewing it until its good water was separated, tasting the sap and spitting out the exhausted refuse! There, only a little way away, is Kṛṣṇa's Veḥkā, where even the celestials stand with their feet touching earth and worship. Beyond it is the young grove rich in beautiful flowers and honey; it is safety for every *pālai* and for every condition.
+
+**English Translation of the Commentary**
+
+The rays are the sun's “mouth.” Because they spread everywhere, he can be said to take the whole fourfold earth into his mouth. By heat he draws water upward, a process that later assists rain. Why, then, do some places become desert? The poet imagines the sun chewing the whole earth, sucking out the nourishing water and sap from certain portions, and spitting the tasteless residue away as *pālai*, desert-land.
+
+There is an old grammatical-geographical question: Tamil tradition can speak of four lands or five. Nanjīyar says both usages occur. Periyavāccāṉ Piḷḷai remarks that people also speak of five and that this too is the Āḻvār's view. If one takes “four lands” as the whole earth, then any portion chewed dry and spat out by the sun becomes *pālai*. If one counts *pālai* separately as a fifth, the “four lands” are the other four and parched portions among them are described through the same poetic conceit.
+
+The hero says, “Golden maiden, do not imagine from the complaint about tulasī that the entire inhabited world is now hostile and that no divine place can give you the Lord's experience. You have already crossed the desert. You have no further relation with it. A golden woman like you now belongs only in a place where her beauty and worth cannot diminish.”
+
+Even celestials who normally remain in their own heavenly realm descend to Kāñcī and worship at Tiruveḥkā, the shrine of Yathoktakārī, “the Lord who did as He was told.” When gods come to receive sacrificial offerings they might, figuratively, be reluctant even to set foot upon ordinary earth, remaining aloof while receiving the oblation. Yet at this place they willingly plant their feet on the ground and worship. Tiruveḥkā is only a short distance away.
+
+Near it lies Tiruttaṇkā, the “cool grove,” called Himopavana and graced by Viḷakkoli Perumāḷ, the Lord of Radiant Light. Its youthful grove overflows with beautiful flowers and honey. There the heroine can join the hero stably and rejoice. The light of that “lamp” also suggests the *dharma-bhūta-jñāna* of selves associated with the place, spreading everywhere and turning bad land into good land, making every state of embodied existence capable of receiving welfare.
+
+Hence the wordplay *eppālaikkum cēmattatē*. It is safety “for every desert”: its radiance removes the heat of every *pālai*, supplying as it were shade and water even where none exists. Nanjīyar explains, “See, that is the place which removes the heat produced by all deserts and protects us.” It can mean that the place transforms desert into fertile ground, or that anyone who presently occupies any desert may cross it and reach safety there.
+
+Periyavāccāṉ Piḷḷai also gives the broader sense “for every state or condition.” If *-ai* is treated lightly and *pāl* as nature, side, or condition, it can extend to “everywhere” or “for every kind.” The hero's intent includes reassurance even against a later separation: once this saving relation is obtained, no condition need finally be feared.
+
+The word *pālai* also permits a play on Sanskrit *bālā*, “young woman.” “You are one *bālā*; that place gives welfare to all *bālās*.” In Śrīvaiṣṇava theology all individual selves stand, as it were, on the feminine side in relation to the one Supreme Male—*strī-prāyam itarat jagat*, “the rest of the universe is, in relation to Him, virtually feminine.” Thus the place that saves this heroine can save all souls. *Pālai* can further suggest the separation of a man travelling for wealth; it is therefore a refuge for all who cannot endure separation.
+
+The dramatic hero can be identified here with Viḷakkoli Perumāḷ, showing the heroine a route from the grove, past nearby Yathoktakārī, to Tiruttaṇkā. Having already crossed so much desert, why fear this small remaining distance? Tiruttaṇkā is also near Hastigiri, the abode of the Lord addressed in the opening as “Lord of the immortals,” which may explain the demonstrative “there, a little distance away.”
+
+Uttamūr then develops an important *svāpadeśa*. Nammāḻvār might lament: “If even we do not receive the Lord's grace, what welfare can there be anywhere in the fourfold world?” The Lord answers: “Great one who has crossed the deserts constituted by non-Vedic systems! Exclusive devotee who has crossed even those portions of the four Vedas that direct seekers toward limited fruits such as prosperity or isolated self-experience! Nearby stands Yathoktakārī, associated with Brahmā's Aśvamedha and the path of bhakti. But for you, who are absorbed in prapatti for the sake of the world, look beyond to Tiruttaṇkā. Prapatti itself gives safety to every condition.”
+
+This is then connected with the future appearance of Śrī Vedānta Deśika at Tūppul near Tiruttaṇkā. He would expound the śāstra of prapatti in detail and make the Lord accessible from learned Brahmins to those at the farthest social margins. Hence there is no need to fear that the Lord's righteous rule will fail and the world be lost. Deśika's birth itself becomes part of the Lord's future reassurance.
+
+Uttamūr sees this as one reason Deśika cites Tiruvīruttam at the end of *Upakāra-saṅgraha* after beginning with the grace of Śaṭhakopa, and why he composed *Śaraṇāgati-dīpikā* to Viḷakkoli Perumāḷ: Tiruttaṇkā is a place where the light of surrender shines.
+
+A Sanskrit verse from that stotra is cited in a transcript that is partially corrupt; its clear sense is a prayer that the Lord make the speaker's life fruitful in Him alone, after the speaker has been exhausted by other goals that are small, unstable, troublesome, end in suffering, are mixed with pain, unfitting, and rooted in ignorance. These defective limited fruits belong to the “desert.”
+
+The commentary also recalls Deśika's enumeration of alternatives:
+
+> **भक्तिः प्रपत्तिरथ वा भगवन् तदुक्तिः तन्निष्ठसंश्रय इतीव विकल्प्यमानम् …**
+>
+> “Bhakti, or prapatti, O Lord; the utterance prescribed for it, or taking shelter of one established in it—these appear as differentiated alternatives …”
+
+The “four lands” may accordingly symbolize four classes of persons, four modes of approach, or the disciplines of karma-yoga, jñāna-yoga, bhakti-yoga, and prapatti-yoga. The desert can stand for mixed or degraded states, or for goals such as mere worldly prosperity and *kaivalya* that become arid for the exclusive seeker of Bhagavān.
+
+Nammāḻvār's own explicit act of refuge is remembered from Tiruvāymoḻi: “O Lord of Tiruvēṅkaṭam desired by peerless hosts of immortals and sages! I, Your servant without another refuge, have come and seated myself beneath Your feet.” If later souls could not follow such surrender, the world would languish uselessly. The future Deśika at Tiruttaṇkā will show a path of welfare for all beings.
+
+Finally the harshest “deserts” are the states described in the Gītā for those attached to false notions of the self: *āsurīṃ yonim āpannā mūḍhā janmani janmani / mām aprāpyaiva kaunteya tato yānty adhamāṃ gatim*—“Fools, entering demonic births birth after birth, never attaining Me, O Kaunteya, go from there to still lower states.” The body-as-self doctrine and the doctrine of an independently sovereign self lead to such terrible terrain. Once mokṣa is attained, however, even remembered past sufferings cease to wound; they are understood as the exhausted results of one's own karma. In that sense too the saving place is “security for every desert.”
+
+---
+</details>
 </details>
 
 ## ०२७ शेमञ्जॆङ्गॊनरुळे –
@@ -14542,6 +15901,46 @@ Oh the mercy of the beautiful emperumAn who is the lord for all! During the time
 
 **IdhO vandhu thaN enRadhE** – now it is blowing with a comforting coolness. Thus it proves the words of the people of the world “Those who carry out harmful deeds towards us will do us beneficial acts once we get sarvESvaran’s mercy”
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The hero has reassured her, remained near, and given her his tulasī. Delighted by both the beloved and the garland, the heroine speaks.
+
+**Tamil Mūlam**
+
+சேமம் செங்கோனருளே, செறுவாரு நட்பாகுவரென்று  
+ஏமம் பெற வையம் சொல்லும் மெய்யே, பண்டெல்லாம் அறைகூய்  
+யாமங்கடோறெரிவீசு நங்கண்ணனந் தண்ணந்துழாய்த்  
+தாமம் புனைய, அவ்வாடை யீதோ வந்து தண்ணென்றதே.
+
+**IAST Transliteration**
+
+cēmam ceṅkōṉaruḷē, ceṟuvārum naṭpākuvareṉṟu  
+ēmam peṟa vaiyam collum meyyē, paṇṭellām aṟaikūy  
+yāmaṅkaṭōṟ erivīcu naṅkaṇṇaṉan taṇṇantuḻāyt  
+tāmam puṉaiya, avvāṭai yītō vantu taṇṇeṉṟatē.
+
+**English Translation of the Pāsuram**
+
+Safety is nothing but the grace of the righteous King: then even enemies become friends. The world's saying is true, and now I know it with joy and assurance. For all the former time, in every watch of night, that northern wind came shouting victory and throwing fire; but when I put on the beautiful, cool tulasī-garland of our Kṛṣṇa, behold—the very same wind came and became cool!
+
+**English Translation of the Commentary**
+
+A familiar worldly maxim says that once one has gained the favor of a truly just and affectionate king, even those who had been hostile become favorable, because all stand under his authority. Who is a greater righteous king than the King of kings, Bhagavān? Before his grace came, the harm inflicted by the north wind was beyond words. After he heard the complaint that even his tulasī seemed to bend his sceptre and came close in compassion, the wind itself changed function: without ceasing to be a cool northern wind, it now became genuinely cooling.
+
+The setting at Tiruttaṇkā makes the wordplay especially apt: in the “cool grove,” the wind at last says *taṇ*, “cool.” “Is this that very same wind, or has another come? It has become cool. Or: behold, it has come here and become cool.” All constructions emphasize reversal. When the Lord resolves to favor someone, who can resist? Even opponents become benefactors. Sugrīva and the others, who initially opposed Vibhīṣaṇa's admission but became supporters once Rāma accepted him, illustrate the principle.
+
+The earlier attempt to obtain grace by possession-dances for lesser deities is therefore exposed as mistaken. “Safety is the righteous King's grace alone.” One must become clear about this exclusively.
+
+The grammar of *vaiyam collum meyyē* allows several nuances. *Collum* may mean “says” or “said”: “the statement that the world says is true.” The old commentary's phrase “the old saying proved true” permits splitting *col + um*: “the saying too became true.” The expression *ēmam* can mean security, protection, firmness, or abundant delight. Accordingly the line may mean “because I obtained joyful assurance, I realized the world's saying is true,” or “the wind cooled so that the world's true saying about safety and enemies becoming friends might obtain confirmation.”
+
+Before the Lord's grace, hostile beings—including even subordinate deities—may attempt harm. After his acceptance they cannot. Rather, as scriptural formulations say, “the gods bring tribute to him,” demons flee, and deities bow or become favorable. The Upaniṣadic *bhīṣāsmād vātaḥ pavate*—“from fear of Him the wind blows”—shows that even wind acts under his command. The surrendered soul should therefore possess an extraordinary degree of confidence.
+
+Uttamūr connects this with the previous promise that Tiruttaṇkā is “safety for every condition” and with Deśika, the Tūppul saint related to that place. Nammāḻvār directly learns from the Lord's own face that the King's grace is safety. The commentary remembers Rāmānuja's statement *madīyayaiva dayayā atiprabuddhaḥ*, “awakened exceedingly by My own compassion,” and Deśika's *kṛtinaḥ kamalāvāsa-kāruṇyaikāntino bhaje*, praising the blessed ones wholly dependent on the compassion of the Dweller with Kamalā. Thus “safety is the King's grace” becomes a concentrated meditation on divine mercy as the decisive cause of protection.
+
+---
 </details>
 </details>
 
@@ -14703,6 +16102,52 @@ With the help of their bent beaks, birds are trying to peck and take away the sn
 
 **uLavO paNdum innannavE** – is it not famously known that “emperumAn has showered his mercy on those who had cried to him in distress”? Has this not been seen in the cases of dhraupadhi, SrI gajEndhrAzhwAn, SrI prahlAdhan, SrI vibhIshaNan, kAkAsuran et al?
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The hero leads the heroine across the desert little by little toward Tiruttaṇkā, tells her to come later to the bedchamber, and goes ahead. She immediately finds even this brief interval unbearable and calls to him, now envisioning Śrīraṅgam as the place of stable union.
+
+**Tamil Mūlam**
+
+தண்ணந்துழாய் வளைகொள்வது யாமிழப்போம், நடுவே  
+வண்ணந்துழாவியோர் வாடையுலாவும், வள்வாயலகால்  
+புண்ணந் துழாமே பொருநீர்த் திருவரங்கா வருளாய்  
+எண்ணந் துழாவுமிடத்து, உளவோ பண்டும் இன்னன்னவே.
+
+**IAST Transliteration**
+
+taṇṇantuḻāy vaḷaikoḷvatu yāmiḻappōm, naṭuvē  
+vaṇṇantuḻāviyōr vāṭaiyulāvum, vaḷvāyalakāl  
+puḷ-nantuḻāmē porunīrt tiruvaraṅkā! aruḷāy,  
+eṇṇan tuḻāvumiṭattu, uḷavō paṇṭum iṉṉaṉṉavē.
+
+**English Translation of the Pāsuram**
+
+If the cool tulasī takes my bangles, let us lose them; that is fitting. But in between, with no such relation, an incomparable northern wind wanders about wiping away my bodily colour. O Lord of Śrīraṅgam, whose battling river-waters prevent a bird with sharp beak from stirring up a snail! Grant Your grace. When my mind searches and searches, were there ever before things such as these?
+
+**English Translation of the Commentary**
+
+The tradition distinguishes the Āḻvār's mental experience of the Lord, which moves freely and vividly, as a kind of union, and the anguish that arises when that experience gives birth to a desire for external, bodily vision that is not yet granted, as the pain of separation. This explains how separation can arise immediately after an intensely experienced union.
+
+In the dramatic situation, the hero and heroine were together at Tiruttaṇkā. He asks her to come to the bedchamber in the evening and goes there first. She leaves the place where they had been sitting and looks for the appointed location. Śrīraṅgam appears especially suitable. The lovers who were cool and happy at Tiruttaṇkā can lie in a place surrounded by the great waters of the Kāverī; the serpent-bed is itself supremely enjoyable, and if the hero reclines there perhaps he will remain and not rise to leave again.
+
+But in the short interval while she travels, the northern wind attacks her. She calls to the hero who has gone ahead to Śrīraṅgam. “I chose a place where the strong should not be allowed to torment the weak. Even the insentient Kāverī there behaves compassionately. If a sharp-beaked water-bird tries to peck and disturb a snail, the waves rise and keep the creature hidden so that the beak cannot reach it. Should not You, a conscious and compassionate Lord, likewise refuse to give this wind freedom to torment me?”
+
+She distinguishes tulasī from the wind. If the cool tulasī, exalted by intimate contact with him, makes her waste away so that her bangles fall, that is in one sense fitting. She longs for the garland; whether she has not obtained it, or has obtained it but lacks the same fullness of relation to him that it enjoys, she acknowledges its superiority. If it were angry and said, “Why do you seek to share my Lord while he is not beside you?” and tormented her, she could submit. Losing bangles through tulasī would at least reveal her dependence upon something belonging to him.
+
+But what relation does the northern wind have either to her or to the Lord? Why should it hold a grievance against her? How can something unrelated dare to afflict one who has taken refuge in him? Scripture says *bhīṣāsmād vātaḥ pavate*—“from fear of Him the wind blows.” It ought to fear the very Lord whose dependent she is.
+
+The wind may be called unrelated because it starts outside Tiruttaṇkā and strikes her before ever touching the Lord at Śrīraṅgam. If it had first touched him, there would be room for consolation like Rāma's lamenting request to the wind: *vāhi vāta yataḥ kāntā tāṃ spṛṣṭvā mām api spṛśa*—“O wind, blow from where my beloved is; having touched her, touch me too.” A wind carrying the touch of the beloved would be a messenger; this one is merely an attacker.
+
+The line about tulasī does not necessarily mean that the garland previously given has already caused the bangles to fall. It may mean: “Even if the tulasī given for consolation were to take the bangles, I would accept it; but now it is this unrelated wind that torments me and takes them. That is unjust.”
+
+“Aruḷāy” can be a request for an answer to the question “were such things ever seen before?”—“Tell me the truth.” It can also simply mean “show grace,” or by anguished implication “You are not showing grace.” She searches her mind through all precedent: “Have You ever tolerated one unrelated to You tormenting one who belongs to You? Even when one connected with You harms a refugee, do You tolerate it?” The stories of Draupadī, Vibhīṣaṇa, and others show the contrary.
+
+Her mind “searches” (*tuḻāvutal*) because intense experience of the Lord's qualities and increasingly urgent desire to attain him make the fear of saṃsāra grow still sharper. The deeper teaching is that service to Bhāgavatas—those who possess special relation to Bhagavān—is wholly fitting. One may even submit to their will, as the line “those servants who say ‘Keśava! Puruṣottama! blazing Light! Dwarf!’ may even sell us” declares. But mere contact with non-Bhāgavatas is itself unfitting; if such persons are allowed to inflict suffering upon the Lord's dependent, the apparent defect touches the Lord's own protecting greatness. That is the inner argument of the verse.
+
+---
 </details>
 </details>
 
@@ -14868,6 +16313,68 @@ Oh swans who do not have the distinction of having been born in a distinguished 
 *svApadhESam* (distinguished meaning) – AzhwAr is in distress due to separation from emperumAn. This pAsuram speaks about his state where even those who are helping him to attain emperumAn are not to his liking.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Suffering again from the northern wind, the heroine decides to send a messenger and turns to nearby swans. They do not immediately depart, so she examines possible reasons for their reluctance.
+
+**Tamil Mūlam**
+
+இன்னன்ன தூதெம்மை யாளற்றப்பட்டிரந்தாள் இவளென்று  
+அன்னன்ன சொல்லாப் பெடையொடும் போய்வரும், நீலமுண்ட  
+மின்னன்ன மேனிப் பெருமானுலகிற் பெண் தூது செல்லா  
+அன்னன்ன நீர்மைகொலோ, குடிச்சீர்மையிலன்னங்களே!
+
+**IAST Transliteration**
+
+iṉṉaṉṉa tūtemmai yāḷaṟṟappaṭṭirantāḷ ivaḷeṉṟu  
+aṉṉaṉṉa collāp peṭaiyoṭum pōyvarum, nīlamuṇṭa  
+miṉṉaṉṉa mēṉip perumāṉulakiṟ peṇ tūtu cellā  
+aṉṉaṉṉa nīrmaikolō, kuṭiccīrmaiyil aṉṉaṅkaḷē!
+
+**English Translation of the Pāsuram**
+
+Surely swans of noble hereditary excellence would understand, “For lack of anyone else she has begged us to carry such-and-such a message,” would go with their mates and return without saying improper things. Or is there, in the world of the Lord whose body is like lightning that has swallowed blue, some such rule that a woman's message must not go? O swans—are you perhaps without the excellence of your lineage?
+
+**English Translation of the Commentary**
+
+Swans are traditionally endowed with precisely the qualities needed in messengers. They should understand without difficulty that the heroine has no suitable person available and has therefore begged them to carry a particular message. They should not alter her words into something else or say things unfitting to be said before the hero. They should go, convey what is useful, and return.
+
+They should moreover travel with their female mates. The heroine does not want female swans to suffer separation as she does. Travelling together also helps the messengers speak sympathetically about union; seeing a paired couple may awaken the same desire in the hero. Nor should a swan say to itself, “Since my mate is with me, why bother returning quickly?” It must come back and console the sender.
+
+Perhaps, she wonders, they rely on some worldly convention: “Women do not send messengers.” Even if that were a convention, refusal would contradict the swan's noble lineage. Uttamūr recalls Deśika's *Haṃsa-sandeśa*, which praises the swan as descended from the universal Lord who took the haṃsa form and, according to the sages, as related to the vehicle of the Lotus-seated Brahmā. The transcript quotes a partially corrupt line whose clear import is: “The accomplished ones call you a descendant of the cosmic form who knows the division and exposition of the Veda, and the vehicle of the lotus-dweller.” The divine Haṃsa spread Vedic knowledge and removed the world's darkness.
+
+The swan is also Brahmā's vehicle, and is traditionally unequalled among birds in speed, strength, long-distance travel as far as Lake Mānasa, and discrimination—the famous ability to separate milk from water. Moreover, a swan once acted as messenger between King Nala and Damayantī. Sweet speech and service to others should therefore be hereditary qualities. If the present swans lack them, they are “swans without the excellence of their family.”
+
+One cannot escape by saying, “Nala, a man, sent a messenger; no precedent exists for a woman's message.” When someone is burning in separation, compassion does not depend on whether the sufferer is male or female. By that logic one might keep narrowing the precedent indefinitely: “A messenger went for a king, not for ordinary people; it went between humans, not to the Supreme Lord.” Such manufactured restrictions would turn a noble nature into its opposite.
+
+The heroine then gives a theological reason why a woman's message is particularly appropriate in this world. Whose world is it? It belongs to the Lord whose form is “like lightning that has swallowed blue.” The expression describes the relation of the Lord and Śrī. A dark cloud is normally thought to contain lightning, but when lightning spreads its radiance it can visually engulf the entire cloud and hide its blueness. In the same way Śrī, the lightning-like divine consort on his chest, surrounds and subordinates his dark blue form with her splendour.
+
+The Lord is unquestionably *Perumāṉ*, the Supreme Person; yet he willingly stands under the influence of the great Lady. The Rāmāyaṇa says, *aprameyaṃ hi tat tejo yasya sā Janakātmajā*—“immeasurable indeed is the splendour of him whose [consort] is that daughter of Janaka.” Another remembered line says that through her glances the Supreme Brahman became what he is for us. He is supreme together with and, in the mode of mercy, through her. If a woman is so exalted in the very structure of divine lordship, why should the message of a woman be disqualified?
+
+Indeed her presence is favorable to the success of the message. As a cloud joined with lightning relieves the heat of the world, the Lord especially relieves our suffering when he stands with Śrī, the *puruṣakāra*, the mediatrix who recommends the dependent soul. What is actually an assisting condition must not be misrepresented as an obstacle.
+
+The commentary rejects the less natural inversion “a blue body that has swallowed lightning.” The intended sense of *nīlam-uṇṭa miṉṉaṉṉa mēṉi* is a lightning-like body or consort whose brilliance has engulfed the blue. A Vedic image is cited:
+
+> **नीलतोयदमध्यस्था विद्युल्लेखेव भास्वरा …**
+>
+> “Radiant like a streak of lightning with a dark rain-cloud in its midst …”
+
+The ordinary explanation places the lightning “in the midst of the blue cloud.” Rāmānuja, as Uttamūr notes from *Vedārtha-saṅgraha*, accepts a construal in which the lightning has the blue cloud situated within itself: *madhyastha-nīlatoyadā*. Deśika follows this imagery with *saudāminīva nibhṛtā navamegha-garbhā*. In nature lightning arises within a cloud yet floods the whole cloud with its light; similarly Śrī's radiance extends over the Lord's body. Uttamūr says the Āḻvār's wording itself helps make this hidden Vedic sense clear.
+
+*Iṉṉaṉṉa* means “of this and this kind.” “Us” can include the swans together with their mates, subtly expressing the heroine's wish: “As you remain with your females, so should my hero remain with me.” *Āḷ-aṟṟappaṭṭu* means being reduced to the absence of any other agent. Her mind, the most obvious messenger, has already been sent and is no longer available; she cannot now send away the intimate friend and remain entirely alone. The swans therefore must help out of compassion rather than calculate a wage.
+
+“I begged” heightens the shame of their delay: they ought to have taken pity and volunteered merely on seeing her; how can they remain still even after an explicit plea? “Without saying such-and-such things” can mean without saying anything contrary to the message, or travelling with mates who do not oppose their intention. More importantly, a skilled messenger must discriminate between what should and should not be reported. Hanumān saw all of Sītā's sufferings in Aśokavana, including Rāvaṇa's approach, her contemptuous rebukes, her declarations of chastity, and her near decision to abandon life. Yet when reporting to Rāma he did not narrate every painful detail in a way that would crush Rāma's heart. A messenger should convey what effectively brings the hero, not merely reproduce every fact.
+
+Thus the swans should not give a minimising report such as: “She merely wants tulasī and is troubled by the wind; stop the wind and send a garland, that will be enough.” They must understand that she desires his presence.
+
+The pāsuram can be read as the heroine genuinely testing whether swans are capable messengers and then, having reasoned that they are, sending them in the next verse. Another reading takes their continued playful roaming with their mates as refusal: she first calls them “swans of noble lineage” hopefully, then turns the same phrase bitterly into “swans without lineage-excellence!” The older commentaries and later explanations differ slightly in where that rhetorical reversal is placed, but all agree that her analysis arises from their hesitation.
+
+In the inner meaning the swans are ācāryas. Their whiteness and swan-nature signify *sattva* and the discrimination born of it; hereditary excellence signifies noble spiritual lineage and possession of a true *sat-sampradāya*. “Having no other agent” indicates the disciple's condition of *ananya-sādhyatā*—the desired end cannot be achieved by another means. “With the female mate” can suggest the fullness of the householder condition, supporting resources, learning, and other qualifications that enable the ācārya to carry the dependent soul's need to the Lord.
+
+---
+</details>
 </details>
 
 ## ०३० अन्नञ्जॆल् वीरुम्
@@ -15016,6 +16523,54 @@ I took refuge under and beseeched the swans and storks who are going (as my mess
 **isaimingaLE** – tell that heart, she informs the birds. She tells them to speak boldly and with pride in such a way that it destroys his \[her heart\] *svarUpam* (true nature). She is not sure whether to address the heart as a masculine gender or as a feminine gender.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Seeing swans and cranes together, the heroine imagines them consulting about her request. She now formally sends them, asking for a second service as well: if they find the mind she had previously sent, they must persuade it to return.
+
+**Tamil Mūlam**
+
+அன்னம் செல்வீரும் வண்டானம் செல்வீரும் தொழுதிரந்தேன்  
+முன்னம் செல்வீரர்கள் மறவேன்மினோ, கண்ணன் வைகுந்தனோடு  
+என் நெஞ்சினாரைக் கண்டாலென்னைச் சொல்லியவரிடை நீர்  
+இன்னஞ் செல்லீரோ, இதுவோ தகவென்று இசைமின்களே.
+
+**IAST Transliteration**
+
+aṉṉam celvīrum vaṇṭāṉam celvīrum toḻutirantēṉ  
+muṉṉam celvīrarkaḷ maṟavēṉmiṉō, kaṇṇaṉ vaikuntaṉōṭu  
+eṉ neñciṉāraik kaṇṭāl eṉṉaic colli avariṭai nīr  
+iṉṉañ cellīrō, ituvō takaveṉṟu icaimiṉkaḷē.
+
+**English Translation of the Pāsuram**
+
+O swans who will go, and you cranes who will go—I bow and beg you. You who go ahead, do not forget. If you find my honoured mind together with Kṛṣṇa, the Lord of Vaikuṇṭha, tell it about me and say to it: “Even after all this time, will you not go back to her? Is this fitting conduct?” Persuade it so that it truly agrees.
+
+**English Translation of the Commentary**
+
+The heroine sees swans and cranes near one another and imagines that they are deliberating over her case. Since she has no other messenger, they ought to help. Their hesitation cannot really come from a rule that women may not send messages. Perhaps, however, the swans are thinking: “The Lord has the hue of a cloud, and clouds and swans are conventionally opposed. Can we safely approach a cloud-like person?” The cranes reply that countless haṃsas remain with him, detached from all worldly ties, so “cloud-like” cannot imply hostility toward actual swans. Finally all the birds decide that everyone may go together.
+
+The heroine then imagines another source of delay: perhaps they are unsure whom to address if they cannot speak directly to him. Her answer is: “My mind is already there. Remind it of me. But do not stop with that—carry the message yourselves as well, and then perform the further kindness of sending my mind back.”
+
+The *um* in “swans … and cranes” indicates that all are to travel together. “You who go ahead” may mean whichever birds among the group reach him first. It can also praise them as swifter than the mind itself: “You can arrive even before the mind I sent.” A third sense is “go before that mind decides to leave him and return on its own.”
+
+“Do not forget” is important. The mind reached the beloved and, overwhelmed by the bliss there, forgot the heroine who sent it. The birds must not imitate it. Their principal duty is to speak to the hero; nevertheless the secondary duty of rebuking the mind must not be omitted. She had merely begged for the first service; for this additional service she says she bows and begs.
+
+“Kṛṣṇa, the Vaikuṇṭha Lord” is interpreted through the sequence of places in the previous pāsurams. The easily accessible Kṛṣṇa who is associated with Veḥkā and cool tulasī has gone to Śrīraṅgam, the earthly Vaikuṇṭha. Śrīraṅgam, with its seven enclosures and thousand-pillared hall, is itself famed as Vaikuṇṭha on earth. The heroine therefore grieves that his movement to accessible earthly Vaikuṇṭha has become for her as difficult as his ascent to transcendent Paramapada: “When shall I ever join him?” Some, however, take the wording directly as a message to the transcendent Vaikuṇṭha.
+
+The grammar permits different orders. “Tell me to him” can be joined with the Lord: “Birds, tell Kṛṣṇa about me; then, when you see my mind, say to it, ‘Will you still not go back?’” Or “tell me to the mind” can mean “describe my present suffering to my mind and make it remember me.” What does not fit is to take “will you still not go?” as though addressed to the Lord, because the line has already placed the mind together with him.
+
+*Icai-miṉkaḷ* is stronger than “say.” Do not merely deliver the rebuke and leave the mind happily standing there after saying “very well.” See to it that it is persuaded, agrees, and actually comes back. Pāsuram 46 will again discuss the wandering mind.
+
+The *svāpadeśa* develops an important doctrine of ācāryas. A person need not have only one teacher in every possible respect. Different teachers can be gurus with regard to different aspects: benefit and harm are manifold, branches of knowledge are many, Brahma-vidyā has many modes, and the obligations connected with those modes vary. Everyone who properly explains a relevant distinction can in that respect function as ācārya. Vibhīṣaṇa likewise appealed to the entire community of monkeys—*nivedayata māṃ kṣipram*, “quickly announce me [to Rāma]”—making all of them helpers in his approach.
+
+One who seeks relation with Bhagavān therefore needs the goodwill of all Bhāgavatas. The first line's bowing indicates that all such devotees are worthy of reverence.
+
+The request to send the mind back also rejects a metaphysical misreading. If the individual self sends its mind to Brahman and the mind never returns because the individual has simply dissolved, one might infer an identity of jīva and Brahman in which the distinction of servant and Lord disappears. “Ācāryas, prevent me from falling into that doctrine. Let the mind grasp the Supreme Self, then return to me, reveal to me my own nature and attributes, and establish me in servitude to him.” The respectful “my honoured mind” (*neñciṉār*) acknowledges the dignity it has acquired through association with Bhagavān, while the rebuke acknowledges its smallness in failing to do what its sender asked.
+
+---
+</details>
 </details>
 
 ## ०३१ इशैमिन् हळ्
@@ -15158,6 +16713,48 @@ thiruvEngadam is emitting a glow which is shining like gold and various gems in 
 
 **pOvAn vazhikkoNda** – the clouds are fully focussed on their path towards thiruvEngadam. Will they carry my message if I ask them to carry it? Will they keep their feet on my head if I request them to? Just as thirumangai AzhwAr says in periya thirumozhi 7-4-1 “*thaNchERai emperumAn thAL thozhuvAr kANmin en thalai mElArE*” (the feet of those who worship the divine feet of emperumAn who is residing at thiruchchERai will be on my head), this AzhwAr too considers the divine feet of those who proceed towards thiruvEngadam to be of high esteem.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The heroine now turns to clouds that are moving toward Tiruvēṅkaṭam. Since the birds have not visibly responded, she tries another messenger; her grief is so great that every suitable object becomes a possible envoy.
+
+**Tamil Mūlam**
+
+இசைமின்கள் தூதென்றிசைத்தாலிசையிலம், என் தலைமேல்  
+அசைமின்களென்றால் அசையுங்கொலாம், அம்பொன் மாமணிகள்  
+திசை மின்மிளிருந் திருவேங்கடத்து வன்தாட் சிமயம்  
+மிசை மின் மிளிரிய போவான், வழிக்கொண்ட மேகங்களே.
+
+**IAST Transliteration**
+
+icaimiṉkaḷ tūteṉṟicaittāl icaiyilam, eṉ talaimēl  
+acaimiṉkaḷeṉṟāl acaiyuṅkolām, ampoṉ māmaṇikaḷ  
+ticai miṉmiḷirun tiruvēṅkaṭattu vaṉtāṭ-cimayam  
+micai miṉ miḷiriya pōvāṉ, vaḻikkoṇṭa mēkaṅkaḷē.
+
+**English Translation of the Pāsuram**
+
+O clouds that have taken the road in order to go and flash lightning over the firm lower slopes and peaks of Tiruvēṅkaṭam, where beautiful gold and great gems send lightning-like radiance through every direction! If I say, “Consent to carry my message,” I receive no consent. If I say, “At least pass over my head,” perhaps you will move that way? Ah—yes!
+
+**English Translation of the Commentary**
+
+The clouds appear to be hurrying toward Tiruvēṅkaṭam. The heroine calls, “Carry my message,” but they do not stop or visibly assent. “Very well; let the message go. At least move over my head.” To have persons or objects bound for the sacred hill pass over one's head is itself a great fortune. Tiruvāymoḻi likewise has the heroine ask a red-legged crane, “Will your feet, together with those of your kin, come upon my head?” Reverence for the messenger becomes almost as intense as the need for the message.
+
+One reading therefore sees her doubly disappointed: they neither consent to the errand nor tarry over her head. Another, which Uttamūr prefers because it gives force to the final *ām*, sees the second request actually fulfilled. She doubts—“will they perhaps pass above me?”—and just then the clouds move directly over her. Delighted, she exclaims, “Yes!” That moment of joy leads naturally to the praise of clouds in the next pāsuram.
+
+There is also a geographical narrative. The previous birds were sent toward Śrīraṅgam in the south. The heroine sees clouds high in the southern sky and thinks, “Let me entrust the same message to them as well.” But these clouds are actually moving from south to north, toward Tiruvēṅkaṭam. She realizes that they will not carry a message to Śrīraṅgam. Yet because they have come from the direction of Śrīraṅgam, she asks them to pass over her body just as Rāma asked the wind coming from Sītā's direction to touch Sītā and then touch him. Their contact may convey the Lord's touch and remove her fever.
+
+Conversely, even clouds moving north-to-south can fit the request if the point is simply that she wants them directly overhead. What matters is the devotional intuition: “I lack the fortune to go where my beloved is. If those fortunate beings travelling toward him touch the space over my head, that contact itself may bear fruit.”
+
+The clouds themselves are praised as servants of pilgrims. Tiruvēṅkaṭam is not truly a dark and pathless forest: magnificent gold and gemstones already shine throughout the mountains like lightning. Nevertheless the clouds do not say, “There is enough light without us.” From the foothills to the highest peaks they remain cool and give their own lightning as additional illumination for pilgrims going to worship. Their eagerness to render a service that is not strictly needed is the mark of noble character.
+
+*Icai-ilam* should not be forced into a first-person plural verbal ending; the surrounding “my” is singular. It is best understood as “there is no assent,” “assent is absent.” *Acai-miṉkaḷ* naturally means “move/pass”; the sense “settle” is less apt. The final *ām* confirms an observed outcome and should not be left semantically idle: her doubt is resolved by seeing the clouds indeed pass above her.
+
+The larger point is that contact with something on its way to the Lord is itself sacred. Even when the intended message is not accepted, the devotee discovers another benefit in the messenger's relation to the divine place.
+
+---
 </details>
 </details>
 
@@ -15303,6 +16900,55 @@ Oh clouds! Through which means did you get the complexion equalling the divine f
 
 **nundham AgangaL …** – is it because of the penance that you are doing by subjecting your forms to such difficulties that you got such a divine complexion?
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having just experienced the clouds' kindness, the heroine marvels that they resemble Tirumāl's own body and asks what austerity produced such a form. As she watches them travel bearing water for the world, she discovers the answer herself.
+
+**Tamil Mūlam**
+
+மேகங்களோ உரையீர், திருமால் திருமேனி யொக்கும்  
+யோகங்கள் உங்களுக்கெவ்வாறு பெற்றீர்? உயிரளிப்பான்  
+மாகங்களெல்லாம் திரிந்து நன்னீர்கள் சுமந்து நுந்தம்  
+ஆகங்கள் நோவ, வருத்தும் தவமாம் அருள் பெற்றதே.
+
+**IAST Transliteration**
+
+mēkaṅkaḷō uraiyīr, tirumāl tirumēṉi yokkum  
+yōkaṅkaḷ uṅkaḷukku evvāṟu peṟṟīr? uyiraḷippāṉ  
+mākaṅkaḷellām tirintu naṉṉīrkaḷ cumantu nuntam  
+ākaṅkaḷ nōva, varuttum tavamām aruḷ peṟṟatē.
+
+**English Translation of the Pāsuram**
+
+O clouds, tell me: by what means did you obtain the fortune of forms that resemble the sacred body of Tirumāl? Ah, I see! To give life, you roam through all the vast spaces bearing good waters, letting your own bodies ache and distress themselves. That austerity of yours has received grace and borne this fruit.
+
+**English Translation of the Commentary**
+
+The clouds are far away and in haste, so she calls loudly: “O clouds! At least answer my question while you continue moving.” Their lightning-lit dark form resembles the divine body of the Lord together with Śrī. Such *sārūpya*, likeness of form, is no easily obtained result. “What extraordinary practice gave you this rare attainment? If I knew it, perhaps I too could assume his appearance and pass my time enacting Kṛṣṇa's deeds—killing Pūtanā, lifting Govardhana, and so on.”
+
+While she asks, the clouds keep moving. Watching them carry water makes the answer obvious. “This itself is your austerity.” The Upaniṣadic idea *āpo-mayaḥ prāṇaḥ*—life is bound up with water—is remembered. Without rain there is no grain, and without food embodied life cannot continue; every creature lives by taking water in an appropriate form. The clouds bear all those life-giving waters.
+
+They draw salty water from the ocean, transform it into sweet rain fit for use, and carry it despite bodily strain. They do not immediately dump everything in one place to relieve themselves. They travel vast expanses, making no discrimination between high ground and low, high-born and low-born, pouring for the benefit of all. Who labors for others as selflessly as clouds? The heroine concludes that this very *tapas* of universal service has received the Lord's grace and produced a body resembling his.
+
+Even if the heroine does not literally crave a cloud-body for herself, the verse unmistakably praises the clouds' beneficence. *Yoga* can mean the means or practice by which something is attained; it can also carry the familiar sense of acquisition—obtaining what was not previously possessed, in contrast with *kṣema*, preserving what has been obtained. The question is thus both “What means did you practice?” and “How did this acquisition come to you?”
+
+The final *ām* confirms her conclusion. No fruit is obtained without some relevant causal condition, though the conditions may be consciously or unconsciously accumulated across beginningless saṃsāra. The Supreme Lord sees every such condition and, through his grace, assigns its appropriate fruit. Uttamūr takes this as the Āḻvār's doctrinal intention: grace is not blind arbitrariness; it is the Lord's knowing bestowal of fruit in relation to the relevant disposition and act.
+
+Once the clouds obtain a form like Tirumāl's, they also manifest conduct like his: they benefit every living being. The commentary compares the Purāṇic story of Svāhā, wife of Agni. When she assumed the forms of the wives of the seven sages, taking on a chaste woman's form also entailed conduct appropriate to that role. Even in dramatic acting, one must act according to the costume; and acting a good act can itself yield good. Here, however, the clouds are not merely acting. From the very moment they take water from the sea, their intention is life-giving, as the phrase “to give life” indicates.
+
+Uttamūr inserts a Sanskrit *muktaka*:
+
+> **मेघातसीतमालव्योम्नामेकं विधिः सृजन् रूपम् ।  
+> कमलेशरूपतुल्यं कलयति किं नो विजानीमः ॥**
+>
+> “Why the Creator, making one and the same hue for the cloud, flax-flower, tamāla tree and sky, thereby fashions them as comparable to the form of the Lord of Kamalā—we do not know!”
+
+The inner contemplation extends to Vyāsa, Kṛṣṇa Dvaipāyana, whose dark complexion resembles Kṛṣṇa's, and to ācāryas whom scripture instructs one to honor “like a god”: *devam ivācāryam upāsīta* and, because they remove the darkness of ignorance, *devavat syād upāsyaḥ*. Bhāgavatas who resemble such teachers are likewise “clouds”: dark with the Lord's form, carrying knowledge like water, travelling for the life of others.
+
+---
 </details>
 </details>
 
@@ -15463,6 +17109,56 @@ Oh the one who has AdhiSEshan as your mattress! You are ruling both the expansiv
 **ivaL mAmai** – her complexion is very difficult to get. Are you thinking that since you are the creator of everything, you could create her again, should she perish? Your quality of *suhrudham sarvabhUthAnAm* – friendly towards all – seems to be failing in her case. If a child falls into a well, the blame will fall on the mother. The world will say that she had pushed the child into the well. In the same way, the world will blame you for destroying her. When looking at her position and his status, there is no shortcoming for her attaining him. However, considering the delay in his coming to her rescue, the mother feels sad, fearing as to what will happen.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The clouds and their lightning, although praised, also remind the heroine of the Lord and his discus and therefore deepen her suffering. The mother or friend turns to the Lord of Śrīraṅgam and demands to know why his universal righteous rule does not protect this girl.
+
+**Tamil Mūlam**
+
+அருளார் திருச்சக்கரத்தாலகல் விசும்பும் நிலனும்  
+இருளார் வினை கெடச் செங்கோல் நடாவுதிர், ஈங்கோர் பெண்பால்  
+பொருளோவெனுமிகழ்வோ இவற்றின் புறத்தாளென்றெண்ணோ  
+தெருளோம் அரவணையீர், இவள் மாமை சிதைக்கின்றதே.
+
+**IAST Transliteration**
+
+aruḷār tiruccakkarattāl akal vicumpum nilaṉum  
+iruḷār viṉai keṭac ceṅkōl naṭāvutir, īṅkōr peṇpāl  
+poruḷōveṉumikaḻvō ivaṟṟiṉ puṟattāḷeṉṟeṇṇō  
+teruḷōm aravaṇaiyīr, ivaḷ māmai citaikkiṉṟatē.
+
+**English Translation of the Pāsuram**
+
+O Lord who reclines upon the serpent! With Your grace-filled sacred discus You make the straight sceptre prevail through the vast heaven and this earth so that deeds born of darkness may perish. Yet this girl's complexion is being destroyed. Do You despise her, thinking, “Is a woman here really a thing of value?” Or do You count her outside the realms subject to that sceptre? We cannot understand.
+
+**English Translation of the Commentary**
+
+Ignorance is the root of evil action. Freedom from such action depends upon right knowledge, and that knowledge is produced through divine grace. The Lord's weapons function within this dispensation; indeed all divine weapons are understood as manifestations of the discus, and the discus is also associated with the mind. One who receives that grace should not act in darkness here any more than inhabitants of the vast eternal realm do.
+
+Yet the girl's bodily radiance is being destroyed. There is no need to ask exactly which object is the destroyer. Whatever harms her falls within the jurisdiction of the sovereign whose sceptre rules everywhere. Moreover the weapon named here is not merely a wheel but the *tiru-c-cakkaram*, the sacred, Śrī-associated discus, full of grace and moving in accordance with the intention of the divine Lady.
+
+Perhaps her complexion faded the instant she saw the cloud. Was it the cloud that destroyed it, or the lightning? In either case the Lord must enforce his law here too. Did he not send the discus to protect Ambarīṣa from Durvāsas? If one argues that the lightning did nothing physically, the situation is worse: seeing lightning reminded her of the discus, and seeing the cloud reminded her of the Lord. Then the Lord and his own discus have become the causes of her wasting away. “How beautiful a situation this is! If the fence itself eats the crop, where can the crop survive?”
+
+Why would he neglect her? Is she not *poruḷ*, something of value and, more deeply, a *puruṣārtha*? An objection is imagined: can a woman be counted as a *puruṣārtha*? Even the Veda, when defining the highest human measure of happiness, says “let him be a youthful man, well trained in study” (*yuvā syāt sādhu yuvādhyāyakaḥ* or the transmitted equivalent), listing education, wealth and strength without explicitly adding “a wife.” Perhaps because it wishes the measure of happiness to apply across āśramas, it omits a woman.
+
+But ordinary experience and the Lord's own existence with Śrī, Bhū, and Nīḷā contradict any contempt for womanhood. In relation to him all selves are on the “feminine” side, and Parāṅkuśa Nāyaki's womanhood expresses precisely that dependence. If “woman” means dependent upon a husband and therefore he says, “Her husband must request protection,” that too fails. Draupadī had five human husbands, yet when she cried directly, “Hā Kṛṣṇa! Dweller in Dvārakā!” the Lord protected her. If women with other husbands are his possessions worthy of protection, can the unique woman who accepts him himself as Lord be excluded?
+
+Nor can she lie outside his jurisdiction. Is she to be classed with the nitya-sūris, the liberated, or the bound? Whichever category one chooses, he rules both the vast heaven and the earth. There is nowhere outside his sceptre.
+
+Perhaps he says, “I protect only those free of dark karma; otherwise I continue to punish them,” as in the Gītā's *kṣipāmy ajasram aśubhān āsurīṣv eva yoniṣu*—“I cast the evil again and again into demonic births.” But the verse itself has said that his rule operates *so that karma may perish*. Can there ever be a conscious being whom his grace is in principle unable to make fit? And this girl knows his greatness and would not worship another even by forgetfulness. How could she be treated as an outsider?
+
+“We cannot understand.” No matter how all the women reason, they cannot make his neglect seem coherent with his nature.
+
+“O Lord of the serpent couch!” carries another pointed reminder. He told her, in effect, “I am going to the serpent-bed; come and join me.” How, then, can he lie there alone? He should rise from the couch and come fetch her. Has the delight of the serpent-bed somehow made him fall into an unprecedentedly deep sleep?
+
+Nor will her suffering vanish merely when the cloud passes away. The cloud has already awakened memory of the Lord's hand and discus. That memory persists and continues to destroy her complexion. It is impossible for the women to think, “The Lord whose discus is filled with grace will not show us grace.” The contradiction itself is their complaint.
+
+“May karma perish” ultimately means the state of *apahatapāpmatva*, complete freedom from evil. All residents of Paramapada possess this condition; the Lord's protective rule aims to bring the dependent soul to the same purity.
+
+---
+</details>
 </details>
 
 ## ०३४ शिदैक्किन्ऱदाऴि यॆन्ऱाऴि
@@ -15611,6 +17307,58 @@ Oh my lord! She (my daughter) is kicking the ocean with her beautiful feet since
 
 **aRiyEn seyaRpAl adhuvE** – I do not know as to what you intend doing with her. Attaining him in course of time and her craving are not the means, since he is the end goal.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The heroine, impatient to know whether the beloved will return and when she will wear his cool tulasī, performs the folk divination called *kūṭal iḻaittal*, drawing a circular figure and counting its curls or marks for an omen of union. The result appears unfavorable. Her friend reports the resulting agitation to the Lord.
+
+**Tamil Mūlam**
+
+சிதைக்கின்றதாழியென்றாழியைச்சீறி, தன்சீறடியால்  
+உதைக்கின்ற நாயகந்தன்னொடு மாலே! உனது தண்தார்  
+ததைக்கின்ற தண்ணந்துழாயணிவானதுவே மனமாய்ப்  
+பதைக்கின்ற மாதின் திறத்து, அறியேன் செயற்பாலதுவே.
+
+**IAST Transliteration**
+
+citaikkiṉṟatāḻiyeṉṟāḻiyaiccīṟi, taṉ cīṟaṭiyāl  
+utaikkiṉṟa nāyakantaṉṉoṭu mālē! uṉatu taṇtār  
+tataikkiṉṟa taṇṇantuḻāyaṇivāṉatuvē maṉamāyp  
+pataikkiṉṟa mātiṉ tiṟattu, aṟiyēṉ ceyaṟpālatuvē.
+
+**English Translation of the Pāsuram**
+
+“O, this circle is destroying my hope!”—so she becomes angry with the *āḻi* and kicks it with her little angry foot, assuming lordship over it. O Māl, Lord mad with love! Her mind is fixed on one thing alone: wearing Your cool, beautiful tulasī, densely covered with fresh, cool flower-buds. She is a young woman trembling in this condition. I do not know what ought to be done for her.
+
+**English Translation of the Commentary**
+
+The preceding verse ended with a collective “we cannot understand.” Here a single intimate friend reports what happened when she and the heroine were alone. She may go directly to the hero and tell him, or, because the hero is Tirumāl and can hear from wherever he is, call out to him from her present place.
+
+The phrase involving *āḻi* has produced several traditional explanations. The elders usually say that the heroine kicks the *kūṭal* divination-circle. Some have attributed to Bhaṭṭar an interpretation in which she kicks the sea. The textual history of Periyavāccāṉ Piḷḷai's commentary has led different annotators to count two or three constructions. Uttamūr carefully preserves the alternatives rather than suppressing them.
+
+*Kūṭal iḻaittal* is performed by drawing a circular boundary and filling it with a winding sequence of curls or loops. The marks are counted in pairs. If the final count is even, it predicts union; if one remains unpaired, it predicts non-union. Because the figure is circular and filled with spirals, it too can be called *āḻi*, “circle/discus.”
+
+On the first, older interpretation, the heroine draws and counts the figure, discovers that it predicts failure, and cries, “This *āḻi* is destroying [my union]!” In fury she kicks the circle. Bhaṭṭar's variation is that she has already become hostile to the divination from the outset because it possesses the power to show either union or non-union: “A thing capable of declaring separation at all is destructive.” She therefore kicks it in anger.
+
+Why repeat *āḻi*—“this circle destroys, so she rages against the circle”—when the pronoun would suffice? The repetition helps reveal her agitation. The figure is insentient; it has no hatred toward her. A calm person would know that and not become angry. Her irrational rage at an inert omen shows the force of longing.
+
+A third interpretation, associated with Nampiḷḷai, gives the two occurrences different meanings. The first *āḻi* is the circular *kūṭal* figure, the second the sea. The heroine performs the divination on sand near the shore; a wave comes and destroys the figure before the count is completed. “The sea is destroying my *kūṭal*!” She becomes angry with the sea and kicks it. This setting is possible because pāsuram 17 already placed her near the shore. Her “lordship” in kicking the ocean amusingly resembles her beloved's own lordship: Rāma too became angry with the sea.
+
+One could ask whether, in harmony with pāsuram 17, she simply kicks the sea because its waves erase the chariot tracks. Uttamūr replies that the wording permits two meanings of *āḻi* and that the explicit folk act of *kūṭal iḻaittal* is itself appropriate here. He cautions against deciding interpretation merely by ranking commentators; one should respectfully identify the transmitted explanations and then accept the construction that best fits the text.
+
+For this reason his own word-gloss foregrounds the first explanation. If the heroine deliberately performs *kūṭal*, an actual circular figure must exist, and the present tense “is destroying” fits the omen she is watching. If one places the act so close to the sea that waves can erase it, one may ask why she does not simply sit a little above the water-line. If the sea is the object of anger, the already established chariot-track episode supplies an easier reason. These are considerations for weighing the variants, not grounds for erasing any of them.
+
+*Cīṟaṭi* ordinarily means “small/little foot,” but here it also plays with *cīṟu*, anger: the “little foot” itself becomes an “angry foot.” What fortune the inert circle or ocean has, to be kicked by her! The hero might even think, “When will such fortune be mine?” If an insentient object “destroys,” the ultimate inner ruler who enables all action is still the Lord; perhaps her kick is really aimed at him. The friend calls him *Māl*, one possessed by overwhelming love, so that he will understand that he cannot remain untouched by the heroine's anger.
+
+His tulasī is crowded with cool new flower-buds produced through contact with his divine body. “Could you not send it to her as Rāma sent the signet-ring to Sītā?” Her love has reached the stage described in the Gītā sequence *kāmāt krodho 'bhijāyate*—from desire arises anger—here anger not against the beloved's welfare but against whatever appears to obstruct union.
+
+After the unfavorable omen she may conclude that direct union is not imminent and shift desperately to a smaller hope: “At least may I wear his cool tulasī.” Her mind has become one-pointed upon that alone and she trembles.
+
+“I do not know what should be done.” The friend's practical meaning is plain: the girl cannot somehow reach him in her present condition; he should come. At the very least, can she not receive the tulasī? The burden is placed upon the Lord who is himself *Māl*, mad with love for his dependent.
+
+---
 </details>
 </details>
 
@@ -15765,6 +17513,59 @@ The western direction is like a lady who has lost daytime, her husband, and was 
 
 *svApadhESam* (distinguished meaning): Looking at the condition of AzhwAr for whom even favourable entities appear to be inimical because of separation from emperumAn, the SrIvaishNavas are fearing as to what will happen to his existence.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Evening has arrived. The heroine asks how she can now reach Tirumāl, or at least obtain his tulasī, when the evening wind itself has become a new torment.
+
+**Tamil Mūlam**
+
+பால்வாய்ப் பிறைப்பிள்ளை ஒக்கலைக்கொண்டு, பகலிழந்த  
+மேல்பாற்றிசைப் பெண் புலம்புறு மாலை, உலகளந்த  
+மால்பாற்றுழாய்க்கு மனமுடையார்க்கு நல்கிற்றையெல்லாம்  
+சோல்வான் புகுந்து, இதுவோர் பனிவாடை துழாகின்றதே.
+
+**IAST Transliteration**
+
+pālvāyp piṟaippiḷḷai okkalaikkoṇṭu, pakaliḻanta  
+mēlpāṟṟicaip peṇ pulampuṟu mālai, ulakaḷanta  
+mālpāṟṟuḻāykku maṉamuṭaiyārkku nalkiṟṟaiyellām  
+cōlvāṉ pukuntu, ituvōr paṉivāṭai tuḻākiṉṟatē.
+
+**English Translation of the Pāsuram**
+
+It is evening: the woman who is the western quarter, having lost her husband Day, laments while holding at her side the child that is the milk-mouthed crescent moon. At such an evening, this unique, shivering northern wind has entered and searches over me as though to steal away every comfort that had been granted to those whose hearts desire the tulasī belonging to Māl who measured the worlds.
+
+**English Translation of the Commentary**
+
+One construction joins “evening” with “what it granted”: “the evening granted something to those who long for the tulasī, and now the wind steals even that.” What did evening grant? Apparently nothing. The elders therefore explain that at least evening had left the heroine's life untaken; the wind now seems ready to take even life. Another traditional explanation says evening did grant something to the western direction: like a conquering king who, however hostile, leaves a child alive so that the enemy's lineage may continue, it left the infant crescent moon.
+
+Uttamūr prefers to let “evening” mean simply “at the time of evening” and takes the verse as an elaborate poetic imagining of the cruelty of dusk. The sun has set; the young crescent appears in the western sky; birds cry and the sea roars as is natural at that time. The Āḻvār transforms all of this into a marvellous *utprekṣā*, imaginative supposition—one reason Tiruvīruttam is called an extraordinary poem.
+
+The western direction is personified as a noble woman who flourished while her husband, Day, was present. Evening has caused that husband to disappear. She is now a widow-like, helpless woman, holding the young crescent as her child at her hip. The child's mouth is white with milk because it is a baby at the breast; alternatively the moon itself contains nectar-like “milk” in its rays. The mother laments the loss of Day while nursing this last child. Evening is the force that has created her bereavement.
+
+The heroine sees this cosmic image of widowhood and fears what evening will do to her. She longs to join the body of the Great Lord who once measured the worlds so that his foot touched every being. Unable to obtain him directly, she at least desires the tulasī that touched that body. Earlier she actually wore his cool garland and celebrated the wind: “Behold, the very wind came and became cool.”
+
+Now the circumstance has changed. Daylight has vanished, and the wind, joined to the cruelty of evening, becomes a *paṉi-vāṭai*, a cold wind that produces trembling. It roams over her as though searching for every consolation that the tulasī had bestowed and stealing it away. If this happens even to one who already received the garland, what can be said of women who still wait to obtain it?
+
+The old tulasī on her body may by now have withered through contact with her suffering body. She is already longing, as in the previous verse, to wear a fresh garland crowded with cool buds. The wind seems to say, “I will wipe away even the tulasī you have.” And because evening has arrived, she cannot simply set out to reach the Lord. Thus time, wind, and the remembered garland all converge on the same separation.
+
+“Those whose minds desire the tulasī” is cast in the third person although the heroine herself is foremost among them. The generalization says that this is not a merely private law: anyone who recognizes the auspicious qualities of the world-measuring Māl and longs for his tulasī will be attacked by such reminders in separation.
+
+The elders sometimes take this as the mother's speech rather than the heroine's. Both are possible; the direct anguish suits the heroine, while the mother's observation suits the generalizing tone.
+
+The *svāpadeśa* sees the earlier ages, when knowers of truth shone everywhere, as the departed “Day.” In Kali-yuga only a slender crescent remains—some surviving Vedic branches, the Pāñcarātra, and the Divya Prabandham, all of which feed the world with nectar. Even then, worship of the world-measuring Viṣṇu and reception of his prasāda are threatened by the spread of heterodoxy. Parāśara's lament is cited:
+
+> **कलौ जगत्पतिं विष्णुं सर्वस्रष्टारमीश्वरम् ।  
+> नार्चयिष्यन्ति मैत्रेय पाषण्डोपहता जनाः ॥**
+>
+> “In Kali, O Maitreya, people overpowered by heresy will not worship Viṣṇu, the Lord of the world, the omnipotent creator of all.”
+
+The cold wind therefore also signifies the pressure of Kali that seeks to steal even the remaining access to divine worship and prasāda.
+
+---
 </details>
 </details>
 
@@ -15924,6 +17725,48 @@ Night time came, like an unending *kalpa kAlam* (the day of brahmA running into 
 
 **ilangai . . . pirAnAr kodumaigaLE** – while interpreting this, embAr \[cousin of rAmAnujar as well as the one who succeeded him in the AchArya guruparamparai\] would say “What happened to the one who destroyed the huge mansions of lankA for the sake of one lady, by bridging the ocean and shooting arrows which carried the names of SrI rAma and lakshmaNa, and the one who destroyed the gardens such that all the coconut trees lost all their leaves and looked like tonsured heads?” thirumalai nambi \[maternal uncle of rAmAnujar as well as one of his AchAryas\] would interpret this as “He destroyed lankA out of jealousy since it appeared more beautiful than ayOdhyA and it was not due to a lady”.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The crescent too disappears and full night arrives. Darkness and the northern wind intensify, while only the word “cool garland” remains to the heroine. Those beside her lament the Lord's apparent cruelty, though the verse can also be taken as her own speech.
+
+**Tamil Mūlam**
+
+துழா நெடுஞ்சூழிருளென்று, தம் தண் தாரது பெயரா  
+எழாநெடுவூழி யெழுந்த விக்காலத்தும், ஈங்கிவளோ  
+வழாநெடுந் துன்பத்தளென்று இரங்கார் அம்மனே! இலங்கைக்  
+குழா நெடுமாடம், இடித்த பிரானார் கொடுமைகளே.
+
+**IAST Transliteration**
+
+tuḻā neṭuñcūḻiruḷeṉṟu, tam taṇ tāratu peyarā  
+eḻāneṭuvūḻi yeḻunta vikkālattum, īṅkivaḷō  
+vaḻāneṭun tuṉpattaḷeṉṟu iraṅkār ammaṉē! ilaṅkaik  
+kuḻā neṭumāṭam iṭitta pirāṉār koṭumaikaḷē.
+
+**English Translation of the Pāsuram**
+
+Night has arisen as an immeasurable aeon, an all-surrounding darkness that seems to search out whom it may torment; nothing moves away, and only the name of His “cool garland” remains upon her lips. Even at such a time He does not take pity, thinking, “Here this girl is sunk in unwavering, immense suffering.” Alas! These are the cruelties of the Benefactor who once smashed the clustered lofty mansions of Laṅkā!
+
+**English Translation of the Commentary**
+
+*Tuḻā* is the verbal noun from “to search, probe, investigate.” The darkness seems equipped with deliberate inquiry: “Who is suffering in separation, and by what method can such a person be tormented?” It spreads everywhere as though looking for victims. The heroine meanwhile repeatedly utters the name of the Lord's cool tulasī because nothing of the actual garland is available.
+
+The phrase about the garland permits alternatives. “Only its name does not depart” means she has no tulasī itself and can do nothing but mutter the words “his cool garland.” *Peyarā* can also be taken as “not moving/not arriving”: the cool garland itself has not moved toward her and cannot be obtained. In another segmentation “their cool garland” is joined with “he does not pity”: “he has no compassion even in the matter of his garland,” while *peyara* describes the long aeon as immovable or indestructible. All interpretations intensify one fact: actual relief does not come.
+
+The night is not merely long; it is an aeon that has risen with no room for another aeon to arise after it. The heroine's distress too is “unfailing” and continuously expanding. “Here,” in precisely the unsuitable material place where she should not have to remain, she suffers without interruption, yet the Lord apparently does not say, “Alas, she suffers,” and show compassion.
+
+Then comes the painful contrast with Rāma. For one woman he dammed the ocean and sent arrows into the towering clustered palaces of Laṅkā until they were shattered. Embār is remembered as asking: “Where has all the nature of that benefactor gone?” If he once acted so decisively for Sītā, why this indifference now?
+
+Tirumalai Nambi gives a deliberately provocative counter-reading of Rāma's act: “Do not say he destroyed Laṅkā merely to help one woman; perhaps he destroyed it from envy because he could not bear that such an exquisitely beautiful city should exist!” This ironic explanation heightens the current complaint: if one refuses to infer compassion even from the destruction of Laṅkā, then “the benefactor's cruelties” can be read as “the cruel rule of that Lord.”
+
+But the natural devotional force is stronger precisely because Rāma *was* such a benefactor to Sītā. If he neglects this heroine after doing so much for another separated woman, Sītā's own self-blaming thought becomes applicable here: “There must surely be some enormous evil deed of mine.” Perhaps he has, absurdly, convinced himself that “this girl here is not really in unceasing suffering” and therefore does not pity her. “Alas! What cruelty!”
+
+The serpent-bed remains in the background from pāsuram 33: he is the one who can rise from repose and act, just as Rāma crossed an ocean. The complaint is not unbelief in his compassion but an argument from his own history of compassion.
+
+---
 </details>
 </details>
 
@@ -16091,6 +17934,54 @@ I, who am having cruel sins, prayed to the long, lotus-like divine feet of krish
 **sUzh kadam** – the forest which had pervaded in a cruel way.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+While the mother and others cry in the enveloping darkness, the heroine, driven by intense desire to reach the beloved, suddenly moves away and disappears from their sight. The mother imagines that her delicate girl has entered the dangerous wilderness.
+
+**Tamil Mūlam**
+
+கொடுங்காற் சிலையர் நிரைகோளுழவர், கொலையில் வெய்ய  
+கடுங்காலிளைஞர் துடிபடும் கவ்வைத்து, அருவினையேன்  
+நெடுங்காலமும் கண்ணன் நீண்மலர்ப்பாதம் பரவிப்பெற்ற  
+தொடுங்காலோசியுமிடை, இளமான் சென்ற சூழ்கடமே.
+
+**IAST Transliteration**
+
+koṭuṅkāṟ cilaiyar niraikōḷuḻavar, kolaiyil veyya  
+kaṭuṅkāliḷaiñar tuṭipaṭum kavvaittu, aruviṉaiyēṉ  
+neṭuṅkālamum kaṇṇaṉ nīṇmalarppātam paravippeṟṟa  
+toṭuṅkāl ōciyum iṭai, iḷamāṉ ceṉṟa cūḻkaṭamē.
+
+**English Translation of the Pāsuram**
+
+The surrounding desert into which my young doe has gone resounds with the drums of fierce-footed young men—men with cruel, powerful bows, whose occupation is stealing herds and who are savage in killing. I, a woman of extraordinary evil karma, worshipped for a very long time the long lotus-feet of Kṛṣṇa and obtained this daughter, whose slender waist would break at the mere touch—and now she has gone there!
+
+**English Translation of the Commentary**
+
+One literary interpretation is that the hero, having secretly united with the heroine, sees public blame increasing and decides to take her through a forest route to his own town; the mother, learning only part of the situation, laments the perilous road. Uttamūr notes, however, that there is no dispute that the heroine had already known union and separation. To make the hero suddenly arrive in the deep night immediately after the previous lament and physically take her away would require extra narrative invention. It is more economical to continue the state of separation: the heroine runs a short distance after mistaking some object for the beloved and disappears from those guarding her.
+
+The mother's first lament is against herself. “I was a great sinner because I remained childless. For a long time, without interruption, I worshipped Kṛṣṇa's lotus feet and finally received this girl. The Lord can give fruit even to brief worship; that I had to worship for such a long time shows the extraordinary obstruction of my karma.”
+
+The daughter is indescribably delicate. Her waist is so slender that one fears it will snap if touched by a hand or by anything at all. Her eyes are like those of a young doe, darting fearfully at every sight. Yet not knowing her own fragility, without telling her mother and even without the friend noticing, she has set out believing she can reach the beloved by herself.
+
+The region around their settlement—or specifically the direction in which the beloved lies—is surrounded by *pālai*, a dangerous wilderness. It is not an empty desert in which the absence of a second person would make travel safe. It is filled with predatory young men. Their bows are always in their hands, even in private domestic moments, and are characterized by both strength and cruelty.
+
+Their “agriculture” or occupation is stealing cattle. What the moral world condemns as a cruel act is their normal livelihood. They kill not only those guarding the herds but anyone who happens to appear before them. Their legs are powerful enough to run however many *kātams* are necessary in pursuit. They beat loud drums so that the screams of their victims will not be heard by anyone else. Innumerable youths of this sort move through the great wild region.
+
+“How can my deer-like child survive a night in such a place? What karma made me leave her vulnerable to this?” The word *kaṭam* can mean wilderness; because nobody can safely settle there, a great forest too can function as *pālai*.
+
+Uttamūr says that the previous verse makes the actual event less extreme: the heroine has rushed only a little distance after mistaking some resemblance for the hero. The mother's imagination magnifies the danger because of love.
+
+The inner teaching is pastoral. When Bhagavad-bhaktas become mentally unsteady through the very intensity of devotion, those around them must make sure they do not leave the places suited to their protection. They should care for devotees with the tenderness of mothers toward children. Since material society contains many people moving contrary to the devotee's nature, one should feel real anxiety at the thought of a Vaiṣṇava wandering where no fellow devotees are present.
+
+The verse also reveals the Āḻvār's own *vātsalya*. Even imagining that one devotee related to him has gone somewhere unknown produces this level of concern. Spiritual greatness does not diminish protective affection; it intensifies it.
+
+*Koduṅ-kāl-cilai* may also be parsed with *kāl* as the shaft or stave of the bow, its cruel quality being its bent shape. “Long lotus-feet” of Kṛṣṇa can mean the feet that extended everywhere in Trivikrama's world-measuring act, the feet that remain long before the mind in meditation, or the feet that endure without decay and extend protection wherever devotees exist.
+
+---
+</details>
 </details>
 
 ## ०३८ कडमायिनहळ् कऴित्तुत्तम्
@@ -16242,6 +18133,57 @@ In krishNAvatharam he danced with pots such that this earth and the upper worlds
 The vyAkyAthA says that the knowledge that AzhwAr had was such that even if he wanted to look at worldly objects due to separation from emperumAn, even those objects remind him of emperumAn only.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The heroine had moved toward what she thought was the beloved. Coming closer, she realizes that the blue objects are only dark water-lilies. She praises—or half-reproaches—them for having obtained a colour resembling his.
+
+**Tamil Mūlam**
+
+கடமாயினகள் கழித்துத் தம்கால் வன்மையால், பலநாள்  
+தடமாயின புக்கு நீர் நிலை நின்ற தவமிது கொல்  
+குடமாடி இம்மண்ணும் விண்ணும் குலுங்கவுலகளந்து  
+நடமாடிய பெருமான், உருவொத்தன நீலங்களே!
+
+**IAST Transliteration**
+
+kaṭamāyiṉakaḷ kaḻittut tam-kāl vaṉmaiyāl, palanāḷ  
+taṭamāyiṉa pukku nīr nilai niṉṟa tavamitu kol  
+kuṭamāṭi immaṇṇum viṇṇum kuluṅkavulakaḷantu  
+naṭamāṭiya perumāṉ uruvottaṉa nīlaṅkaḷē!
+
+**English Translation of the Pāsuram**
+
+O dark lilies that resemble the form of the Great Lord who danced the pot-dance and strode in dance after measuring the worlds so that earth and heaven thrilled! Is this resemblance the fruit of your austerity—having discharged all your *kaṭam*, entered the great tanks, and for many days stood in water upon the strength of your own stalk-feet?
+
+**English Translation of the Commentary**
+
+Pāsuram 32 treated the clouds' Kṛṣṇa-like hue as the result of austerity; the heroine now applies the same logic to the blue water-lilies she mistook for him. From far away the dark forms looked compact, and she imagined that Kṛṣṇa, the pot-dancer, was there. As she came nearer, the blue spread across an entire large tank and she thought of the world-measuring Lord's vast body. Only on close approach did she recognize individual *nīlotpalas*.
+
+“How did you acquire a colour capable of deceiving me in this way?” Had the flowers grown on dry land, they would not have gained this suspicious likeness. They have abandoned forests and entered tanks. Their stalks are their “legs,” and standing on those legs they remain continually in water through summer, rains, and cold. It is as though they perform the severe austerity of standing in water for many days, and their reward is resemblance to the Lord.
+
+The word *kaṭam* supports a threefold play: forest, sin/debt, and duty. The flowers “leave the forests” (*kaṭam*) and enter tanks. A ritual practitioner seeking a desired fruit first performs obligatory duties—the karmic “debts” that cannot be omitted—and only after discharging them performs optional *kāmya* rites. If sins obstruct the fruit, expiations remove those *kaṭams*. A severe ascetic absorbed in penance may stand so continuously that ordinary divisions of morning and evening are forgotten; when one is fully established in such an austerity, routine obligations themselves are transcended in a different sense. The lilies appear to have done everything required before commencing their water-penance, which is why its fruit has come swiftly and visibly.
+
+The Lord's pot-dance makes both his body and the pots sway without falling. In the Trivikrama act earth and heaven likewise “shook”—not necessarily from fear, but from delighted astonishment that they had received the contact of those feet. Since the pot-dance was performed publicly at crossroads for everyone to see, one may also connect “earth and heaven rejoiced” with that dance.
+
+Are the flowers being praised or blamed? The comparison with the Lord's form is itself extraordinary praise, and a separated lover can obtain some consolation from objects resembling the beloved. But when the resemblance intensifies pain, praise turns into reproach. Āṇḍāḷ similarly calls dark flowers “five great sinners” for possessing the colour of the Lord at Tirumāliruñcōlai. Thus this verse may be a *nindā-stuti*: “You must have cleared countless debts to obtain such likeness; but by tormenting me now, you are accumulating new *kaṭam* that may make you lose the very colour you gained.”
+
+The commentary recalls the doctrinal principle expressed in verses such as:
+
+> **जन्मान्तरसहस्रेषु तपो-ध्यान-समाधिभिः नराणां क्षीणपापानां कृष्णे भक्तिः प्रजायते**  
+> “After thousands of births, through austerity, meditation and concentration, when people's sins have been worn away, devotion to Kṛṣṇa arises.”
+
+And the Gītā's idea:
+
+> **प्रयत्नाद्यतमानस्तु योगी संशुद्धकिल्बिषः । अनेकजन्मसंसिद्धस्ततो याति परां गतिम् ॥**
+>
+> “The yogin who strives with effort, purified of faults and perfected through many births, then reaches the supreme goal.”
+
+Another inner hint is that the lilies have obtained a likeness to the Lord yet do not recognize that likeness as relation to him. They thus resemble selves who attain *kaivalya*: they gain a kind of purified self-experience but fail to know the fullness of similarity and service that should be directed toward Bhagavān.
+
+---
+</details>
 </details>
 
 ## ०३९ नीलत्तडवरैमेऱ् पुण्डरीक
@@ -16389,6 +18331,59 @@ He is the benefactor of earth which has three types of agitating water – water
 
 **kaNNin kOlangaLE** – the distinguished eyes of one who is my benefactor. Just as lotus ponds have occupied the entire mountain of bluish gems, these eyes shine in all the places that I see.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+From the false resemblance of the lilies the heroine's mind moves to the Lord's true dark body, and from the body to the still more captivating eyes that distinguish it. Long meditation makes those eyes appear everywhere.
+
+**Tamil Mūlam**
+
+நீலத் தடவரைமேல், புண்டரீக நெடுந்தடங்கள்  
+போலப் பொலிந்து, எமக்கெல்லாவிடத்தவும், பொங்கு முந்நீர்  
+ஞாலப்பிரான் விசும்புக்கும் பிரான் மற்றும் நல்லோர் பிரான்  
+கோலம் கரியபிரான், எம்பிரான் கண்ணின் கோலங்களே.
+
+**IAST Transliteration**
+
+nīlat taṭavaraimēl, puṇṭarīka neṭuntaṭaṅkaḷ  
+pōlap polintu, emakkellāviṭattavum, poṅku munnīr  
+ñālappirāṉ vicumpukkum pirāṉ maṟṟum nallōr pirāṉ  
+kōlam kariyapirāṉ, empirāṉ kaṇṇiṉ kōlaṅkaḷē.
+
+**English Translation of the Pāsuram**
+
+Like vast tanks full of red lotuses upon a broad mountain of blue gem, they shine; and for me they have come to be everywhere—the beauties of the eyes of our Lord, the beautifully dark Benefactor: Benefactor of this earth surrounded by the swelling threefold sea, Benefactor of heaven, and Benefactor also of the good ones who seek the self alone.
+
+**English Translation of the Commentary**
+
+The Lord's body is not adequately compared with a cluster of individual blue lilies. It is a great, broad mountain made wholly of blue gem. If one wants a comparison for his eyes, then imagine vast lakes upon that blue mountain, filled everywhere with tall red lotuses. The contrast of red lotus against blue mountain captures the eyes against the dark body far better than the previous flower-bed.
+
+The heroine has thus moved from the deceptive lilies to a true mental vision of the black-blue body and the eyes that form its supreme counter-beauty. For a few moments her attention settles on the eyes. Their charm then captures the mind so completely that she leaves even the rest of the body behind and thinks continuously of them alone.
+
+It is well known that one who maintains one-pointed contemplation, whether in formal yoga or by another intense mode of attention, begins to see the contemplated object everywhere. Texts express this with phrases such as “in every tree I see [him].” Thus the heroine says that the Lord's eyes now appear in every place.
+
+“The beauties of the eyes” are not a single feature. Tiruppāṇāḻvār described those great eyes as dark, spreading widely, flashing, streaked with red, long, and making him lose ordinary reason. Their *kōlam* includes blackness, coolness, greatness, blossoming openness, red streaks, length, and the unique arrangement by which all these qualities coexist.
+
+*Kōlam* can also mean the different modes of gracious glance suited to different seekers. The preceding line names the Lord as benefactor of several groups. For those who seek worldly ends he glances in a mode of accessibility; for those who seek celestial lordship, in another; for seekers of *kaivalya*, isolated self-experience, he grants that fruit; for *paramaikāntins* who regard his very body as the supreme attainment and desire service, his glance carries *sauśīlya*, *saulabhya*, compassion, parental tenderness, and intimate love. For women like Parāṅkuśa Nāyaki who suffer in separation, his glance answers the special prayer for union.
+
+The Upaniṣads first describe the divine body as wholly golden or luminous—*sarva eva suvarṇaḥ*—and then draw attention to the eyes: *tasya yathā kapyāsaṃ puṇḍarīkam evam akṣiṇī*, “his two eyes are like lotuses opened by the sun.” Uttamūr suggests that this very order recognizes how the eyes pull the yogin's mind away from the entire body and capture it for themselves. The Lord's eyes are also remembered as the organs of welcome and universal gift—*svāgatodāra-netram*, the generously welcoming eyes.
+
+Deśika's *Dayāśataka* is cited:
+
+> **रूढा वृषाचलपतेः पादे मुखकान्तिपत्रलच्छाया ।  
+> करुणे सुखयसि विनतान् कटाक्षविटपैः करापचेयफलैः ॥**
+>
+> “O Compassion, grown at the feet of the Lord of Vṛṣācala, with foliage shaded by the radiance of His face, you delight those who bow through branches of sidelong glances whose fruits can be plucked by the hand.”
+
+Simply seeing the Lord is not enough; Rāvaṇa and other enemies also saw him with their eyes. The desired vision is one in which *he* looks back with a cooling, gracious glance. The heroine's meditation is therefore on the “forms” of the eyes as bestowers of grace, not mere anatomy.
+
+“Munnīr,” “three waters,” traditionally describes the sea as containing river-water, rain-water, and spring-water. It also permits further symbolic triads among worldly beings: sāttvika, rājasa and tāmasa natures; seekers of fruits in this world, the next world, or both; seekers of dharma, artha and kāma; and those who rely on worldly means, worship of other deities, or worship of the Supreme Lord. The Benefactor of the “three-water world” accommodates all while drawing the exclusive devotee through the eyes toward himself.
+
+---
+
+---
 </details>
 </details>
 
@@ -16552,6 +18547,57 @@ A unique elephant, called as the most beautiful sUriyan, entered the western set
 **emmai nOkkuvadhu enRu kolO** – he \[AzhwAr in feminine mood\] is asking as to when he will get the protection which he needs.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having returned from the false likeness of the lilies to the Lord's true form and eyes, the heroine is now found by her companions. Her mothers too follow slowly behind. In the darkness she expands on what she had called “our Lord” in the preceding pāsuram.
+
+**Tamil Mūlam**
+
+கோலப்பகற்களிறொன்று கற்புய்யக், குழாம் விரிந்த  
+நீலக் கங்குற் களிறெல்லாம் நிறைந்தன, நேரிழையீர்!  
+ஞாலப்பொன்மாதின் மணாளன் துழாய் நங்கள் சூழ் குழற்கே  
+ஏலப்புனைந்தென்னைமார், எம்மை நோக்குவதென்று கொலோ.
+
+**IAST Transliteration**
+
+kōlappakaṟ-kaḷiṟ oṉṟu kaṟpuyyak, kuḻām virinta  
+nīlak kaṅkuṟ-kaḷiṟ ellām niṟaintaṉa, nēr-iḻaiyīr!  
+ñālappoṉ-mātiṉ maṇāḷaṉ tuḻāy naṅkaḷ cūḻ-kuḻaṟkē  
+ēlappuṉaintu eṉṉaimār, emmai nōkkuvatu eṉṟu kolō.
+
+**English Translation of the Pāsuram**
+
+O straight-adorned maidens! When the single splendid elephant of daytime was seized and hidden away, all the blue elephants of night spread out in herds and filled the world. When indeed will our mothers fittingly adorn our encircling tresses with the tulasī of the Bridegroom of the golden Lady of the world, and look upon us with delight?
+
+**English Translation of the Commentary**
+
+The heroine speaks to the companions who have now reached her. The sun, splendidly ornamenting the day, is imagined as a single elephant. The western mountain has, as it were, seized that elephant and concealed it. When the one elephant of day disappears, innumerable “elephants” of deep-blue darkness spread everywhere in groups. The darkness is not experienced as one undifferentiated mass: lamps and other lights break it into successive masses, so that to the frightened heroine the night seems crowded with herds of dark elephants.
+
+During the day she had only one such “elephant” to fear; now there are many. Had the hero been at her side, she would have had no fear of any of them. The traditional sentiment may be illustrated by the verse:
+
+> **गजं वा वीक्ष्य सिंहं वा व्याघ्रं वापि वरानना ।  
+> नाहारयति संत्रासं बाहू रामस्य संश्रिता ॥**
+>
+> “Whether she sees an elephant, a lion, or a tiger, the lovely-faced woman who has taken refuge in Rāma's arms does not admit fear.”
+
+The companions are themselves beautifully adorned. One possible suggestion is that, having found the heroine, they intend to take her to the Lord - particularly to Śrīraṅgam, to the divine bedchamber - and bring about her union with him. But in such enveloping darkness, how are they to travel? The heroine therefore longs for another resolution: may the mothers themselves obtain the tulasī-*prasāda* of the Lord, the bridegroom of the divine Lady, place it upon the heroine's hair, and behold with satisfaction the safe and harmonious state of the lovers.
+
+The expression “the Bridegroom of the golden Lady of the world” can be understood with Śrī and Bhū both in view. The Lord is inseparable from the divine Consorts; the heroine does not imagine herself as a rival who displaces them, but as one whose relation is fulfilled only in their company. Thus the plurals “our” and “us” are significant. They may include Śrī, Bhū and the heroine, or more immediately the heroine together with the women surrounding her.
+
+Why specifically his tulasī? It is not merely an untouched garland that happens to belong to him. Its supreme value is that it has been worn, pressed and made fragrant by contact with his divine body. Such a garland, placed on her hair, would communicate his presence and remove the pain of separation. Another traditional explanation takes the mothers as formally adorning the heroine and giving her to the hero. Since earlier verses can be read as describing a clandestine union followed by separation, however, the precise dramatic sequence must be judged according to the chosen *turai*; the text permits more than one arrangement.
+
+The word *kaṅkul* ordinarily means “night.” Yet the plural construction here lends itself to the image of multiple masses of darkness - the “night-elephants” spread in herds. Poets likewise imagine dense darkness as elephants; the commentator recalls such imagery from works such as the *Yādavābhyudaya*. *Kaṟpuyya* is explained in the sense of being seized or carried away: the western horizon has snatched the sun-elephant from sight.
+
+The anguished *eṉṟu kolō* - “when indeed?” - shows that this desired restoration has not yet occurred. She can imagine the mothers adorning her with the Lord's tulasī and gazing happily upon her, but in her present state that moment seems indefinitely postponed.
+
+The commentator also records a striking contemporary application. He playfully sees in the imagery of the white daytime ruler disappearing in the west and dark “elephants” filling the land a resemblance to the end of white colonial rule and the coming of Indian self-rule, and asks whether the resulting life will truly flourish or whether the effort will prove vain. This is an incidental application by the commentator, not the literal dramatic sense of the pāsuram, but it is part of his exposition and is therefore retained here.
+
+Finally, the poem is in *kaṭṭaḷai-k-kalittuṟai*, whose cadence normally calls for an ending in *-ē*. For that metrical reason the commentator notes the conjectural arrangement **“என்று கொலோ எம்மை நோக்குவதே”** (*eṉṟu kolō emmai nōkkuvatē*), “when indeed will they look upon us?”, as a possible way of restoring the expected ending.
+
+---
+</details>
 </details>
 
 ## ०४१ ऎन्ऱुम् पुन्
@@ -16713,6 +18759,46 @@ We have experienced this northerly breeze. However, we have not known any entity
 
 *svApadhESam* (distinguished meaning): this pAsursm narrates as to how despite staying in samsAram for a very long time, as engagement with emperumAn starts increasing, compatibility with samsAram starts disappearing.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The mothers had feared that their daughter had gone out into the dangerous wilderness, and people nearby began to criticize the situation. Her friends have now reached her and the mothers and gossiping townspeople are approaching. As the heroine moves southward, the wind carries their words to her ears; she complains that this wind is crueler than any she has known before.
+
+**Tamil Mūlam**
+
+என்றும் புன்வாடையிது கண்டறிதும், இவ்வாறு வெம்மை  
+ஒன்றும் உருவும் சுவடும் தெரியிலம், ஓங்கசுரர்  
+பொன்றும் வகை புள்ளையூர்வான் அருளருளாத இந்நாள்  
+மன்றில் நிறைபழி தூற்றி, நின்று என்னை வன்காற்றடுமே.
+
+**IAST Transliteration**
+
+eṉṟum puṉ-vāṭaiy itu kaṇṭaṟitum, ivvāṟu vemmai  
+oṉṟum uruvum cuvaṭum teriyilam, ōṅk-acurar  
+poṉṟum vakai puḷḷaiy-ūrvāṉ aruḷ aruḷāta innāḷ  
+maṉṟil niṟai-paḻi tūṟṟi, niṉṟu eṉṉai vaṉ-kāṟṟaṭumē.
+
+**English Translation of the Pāsuram**
+
+We have always known this miserable northern wind; yet never have we known a form of it, or even a trace, with heat like this. On this day when the Rider of the Bird - he by whom the swelling demons perish - has not bestowed his grace, the fierce wind stands in the public square, scatters a full measure of blame, and beats upon me.
+
+**English Translation of the Commentary**
+
+“We have experienced bad winds before,” she says, “but never one of this kind.” The present wind possesses an unprecedented heat, a body seemingly capable of carrying everything with it, and marks left by its blows. The point is not merely meteorological. It has become the vehicle of public reproach. Words spoken in the *maṉṟam*, the public gathering place, are picked up and poured into her ears; the same wind can carry those words onward to other assemblies. Thus it “scatters a full measure of blame.” The cruelty is *abhūtapūrva* - something not experienced before.
+
+Why does she call upon the Lord as the rider of Garuḍa who destroys mighty demons? One who mounts the great Bird in order to destroy the enemies of his dependants should surely know how violently this wind torments her. There is no need for him to slay it bodily as he slew the whirlwind-demon Tṛṇāvarta. If he would only grant his grace and come to her, this very wind would in the next instant become cooling and welcome. Its heat is therefore a symptom of his absence.
+
+The “blame” may take several forms. Some townspeople may criticize the heroine: “Why did she leave without telling anyone? Other women endure for years when their husbands depart in search of wealth; she cannot bear even a moment.” Others may turn the reproach toward the Lord: “You summoned her to come to you, yet it is now night, the path is dark and dangerous, and demons may be abroad. Why do you not mount Garuḍa and bring her safely?” In either case, the wind spreads words damaging to the lovers' reputation. It does not even protect the Lord from reproach.
+
+This distinguishes the present wind from winds lamented earlier in the prabandha. There the breeze tormented by its coldness, fragrance, or association with his tulasī. Here its special cruelty is that it transmits public slander. The verb *tūṟṟi* need not mean that the wind invents the accusation; sound travels with the air, and so the air is poetically said to “scatter” what others say.
+
+The construction *vemmai oṉṟum uruvum* may also be joined so as to convey “a form possessing such heat”; *teriyilam* then means “we have never known it at all.” The “full blame” can equally be prospective: those who see the heroine afflicted by the wind may blame both her and her beloved for the state into which love has brought her.
+
+In the inner, spiritual application, the “fault” imputed to an aspirant can be the attempt to secure the supreme good by independent self-effort before the Lord comes of his own accord to accept the soul. Yet the opposite defect is also serious: without any relish for the goal there is spiritual deficiency, and without dread of saṃsāra there is ignorance. Hence the intense longing and agitation of the devotee are not themselves to be condemned. If outsiders mock such longing, the devotee should regard them compassionately - much as one bears with those who blame the Lord for the unequal distribution produced by beings' own karma - and endure their words without abandoning attachment to him.
+
+---
 </details>
 </details>
 
@@ -16878,6 +18964,44 @@ Whose eyes are they?
 **empirAna thadakkangaLE** – he took the efforts for mahAbali to get the benefit. That sarvESvaran feels happy that the benefit is his, is clear from the blossoming of his divine eyes.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+After speaking of the fierce wind, the heroine returns to the Lord's eyes and describes how they appear before her.
+
+**Tamil Mūlam**
+
+வன்காற்றறைய வொருங்கே மறிந்து கிடந்தலர்ந்த  
+மென்காற் கமலத்தடம் போற் பொலிந்தன, மண்ணும் விண்ணும்  
+என்காற்கு அளவின்மை காண்மினென்பானொத்து வான் நிமிர்ந்த  
+தன்காற் பணிந்தவென்பால், எம்பிரான தடங்கண்களே.
+
+**IAST Transliteration**
+
+vaṉ-kāṟṟaṟaiya voruṅkē maṟintu kiṭantalarnta  
+meṉ-kāṟ kamalattaṭam pōṟ polintaṉa, maṇṇum viṇṇum  
+eṉ-kāṟku aḷaviṉmai kāṇmiṉ eṉpāṉ ottu vāṉ nimirnta  
+taṉ-kāṟ paṇinta eṉpāl, empirāṉa taṭaṅ-kaṇkaḷē.
+
+**English Translation of the Pāsuram**
+
+Toward me, who bowed to his foot when it rose into the sky as though saying, “Behold! Earth and heaven alike are too small to measure my foot,” the broad eyes of my Lord shone like a great lotus-pond whose soft-stalked lotuses, beaten by a fierce wind, had all bent together to one side, lain there, and blossomed.
+
+**English Translation of the Commentary**
+
+The heroine tells her companions that the broad eyes of her benefactor have appeared before her. In the previous verse she complained that the fierce wind was striking her. Now imagination born of love carries that same wind to the Lord: perhaps it has struck him too, awakened in him a matching eagerness to see her, and caused his glances to turn toward her in a single direction. His eyes therefore resemble a lotus-tank in which all the tender-stalked flowers have been beaten by one wind, bent together to one side, and opened there.
+
+How can eyes that are physically far away appear here? The answer is supplied through the memory of Trivikrama. When the Lord measured the worlds, one foot expanded over the earth and the other rose through heaven. Each, as it were, proclaimed that even earth and heaven were inadequate measures for it. The two worlds themselves set the practical limit to those immeasurable feet, and when Mahābali could provide no place for the remaining step, his head completed the gift and he was sent below. The heroine had bowed to that world-transcending foot.
+
+Foot and eye belong to one divine body and are not unrelated members. Even in ordinary experience an act performed to the feet may communicate benefit to the eyes - the commentator uses the familiar example that oil applied at the feet can cool the eyes. Much more, then, can the heroine's reverential contact with the Lord's foot be “communicated” to his eyes. The eye now seems to expand and reach her as the foot once expanded through the worlds. Yet the eyes appear only to her, just as a whole field of lotuses may bend together toward one side under the pressure of a single wind.
+
+There is also an alternative dramatic exchange. A companion might object: “At night the red lotuses close and only dark water-lilies bloom. How can you say you are seeing red-lotus ponds?” The heroine replies in effect: “These are not ordinary flowers that I have mistaken for his eyes. My Lord, precisely because he is my benefactor, has made his true eyes shine before me.” The comparison therefore runs from the actual eyes to the lotus-pond, not from an accidental pond to an imagined Lord.
+
+Grammatically, *eṉpāṉ ottu* means “as though he were saying”; *nimirnta* goes with his own foot. *Taṉ-kāl* is naturally “his foot,” though variant ways of construing the case are recorded, and some texts read a form equivalent to *taṉpāl*. The phrase *empirāṉa taṭaṅ-kaṇkaḷ* employs the genitival force of the final *-a*: “the broad eyes of our Lord.”
+
+---
+</details>
 </details>
 
 ## ०४३ कण्णुञ्जॆन्दामरै कैयुमवैयडियोववैयो,
@@ -17023,6 +19147,42 @@ madhi vigaRpAl** – due to differences in the level of intellect. Even though t
 - kEnOpanishath 1-2 *yasyAmatham thasya matham* – one who thinks that he does not know (about emperumAn), knows; one who thinks that he knows, does not know.
 - SrI rAmAyaNam AraNya kANdam 1-12 *rUpasamhananam lakshmIm saukumAryam suvESathAm dhadhru vismithAkArA rAmasya vanavAsina:* – the sages dwelling in \[dhandakAraNya\] forest saw the physical build, its augustness and softness, and the fine arrangement of limbs, remaining in wondrous form. Sri rAma’s softness of divine form is such that even if sIthappirAtti or lakshmaNa looks at his form, it will wither away. Such a *dharSan* (sight) which even the dwellers of his kingdom ayOdhyA could not get, was manifested to these sages who dwell in forests.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+From the Lord's eyes the heroine lets contemplation spread to his hands, feet, and entire dark divine body.
+
+**Tamil Mūlam**
+
+கண்ணும் செந்தாமரை கையுமவை யடியோ அவையே  
+வண்ணம் கரியதோர் மால்வரை போன்று, மதிவிகற்பால்  
+விண்ணுங்கடந்து உம்பரப்பால் மிக்கு மற்றெப்பால் யவர்க்கும்  
+எண்ணுமிடத்ததுவோ, எம்பிரானதெழில் நிறமே.
+
+**IAST Transliteration**
+
+kaṇṇum centāmarai kaiyum avai yaṭiyō avaiyē  
+vaṇṇam kariyatōr māl-varai pōṉṟu, mati-vikaṟpāl  
+viṇṇuṅ-kaṭantu umparappāl mikku maṟṟeppāl yavarkkum  
+eṇṇumiṭattatuvō, empirāṉatu eḻil niṟamē.
+
+**English Translation of the Pāsuram**
+
+His eyes are red lotuses; his hands are the same; and are not his feet those very lotuses too? His hue is like a vast dark mountain. Transcending heaven and exceeding even the realm above it, can the radiant colour of my Lord ever be contained within the thought of anyone, whatever the variation of intellect?
+
+**English Translation of the Commentary**
+
+The broad eyes just described are red lotuses. His palms possess the same lotus-beauty, and his feet are most famously the same. The saints cling precisely to those lotus feet. The commentator recalls scriptural and devotional phrases in which the soul is placed in the Lord's nectar-streaming lotus feet - **tavāmṛtasyandini pādapaṅkaje niveśitātmā**, “one whose self has been placed in your lotus-foot from which nectar streams.”
+
+The rest of the divine body is like a colossal dark mountain. Yet even this comparison is only a support for thought. His beauty transcends every simile. The minds of the inhabitants of heaven, of Brahmā and other exalted beings, and even of the liberated and eternal residents of Paramapada cannot circumscribe the fullness of that form. *Mati-vikarpu* indicates the innumerable varieties and degrees of intelligence. Whatever the capacity of the knower, the Lord's splendour always exceeds it.
+
+This does not mean that he is inaccessible or incapable of manifestation. On the contrary, he graciously presents a visible form to his devotees. The point is that what is manifested can be truly seen without being exhaustively comprehended. A comparison such as “lotus” or “dark mountain” directs the mind toward him but never sets a limit to what he is.
+
+The syntax may therefore be heard almost as a sequence of wonder: “The eyes - red lotuses; the hands - just the same; the feet - surely those very lotuses; the body's complexion - a mighty dark mountain! Yet can the beauty of our Lord actually be an object fully bounded by anyone's thought?” The answer implied is no. The comparisons are true as far as they go, but the original always surpasses the image.
+
+---
 </details>
 </details>
 
@@ -17205,6 +19365,53 @@ People who are firmly established in the path of righteousness may instruct abou
 **perumaiyai onRum peRa muyanRArillaiyAl** – they had not attempted to attain the knowledge about emperumAn’s greatness. They could not say anything in full about his greatness other than what he had manifested to them out of his mercy.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The heroine now reflects that the experience she has just had resembles the inward manifestation attained by accomplished contemplatives. Precisely because the Lord appears so vividly in awareness while external union is still absent, her sorrow deepens.
+
+**Tamil Mūlam**
+
+நிறமுயர் கோலமும் பேருமுருவும் இவையிவையென்று  
+அறமுயல் ஞானச் சமயிகள் பேசிலும், அங்கங்கெல்லாம்  
+உறவுயர் ஞானச்சுடர் விளக்காய் நின்றதன்றி யொன்றும்  
+பெறமுயன்றாரில்லையால், எம்பிரான் தன் பெருமையையே.
+
+**IAST Transliteration**
+
+niṟam-uyar kōlamum pērum uruvum ivai ivai eṉṟu  
+aṟam-uyal ñāṉac-camayikaḷ pēcilum, aṅkaṅk ellām  
+uṟavu-uyar ñāṉac-cuṭar viḷakkāy niṉṟataṉṟi oṉṟum  
+peṟa-muyaṉṟār illaiyāl, empirāṉ taṉ perumaiyaiyē.
+
+**English Translation of the Pāsuram**
+
+Though the schools of contemplative knowledge that strive in dharma speak, each in its own place, saying, “His ornaments exalted by his colour are such and such; his names are these; his forms are these,” he stands there only as the radiant lamp of exalted knowledge joined to him. Alas, none has thereby sought and obtained even a portion of my Lord's greatness as an externally possessed reality.
+
+**English Translation of the Commentary**
+
+The “schools” or *samayas* here are not, according to the elders, rival non-Vedic religions. They are the recognized traditions of the Vedic *para-vidyās* and forms of *bhakti-yoga*. Their practitioners pursue the dharmas that sustain contemplative discipline, learn from a transmitted tradition, and meditate upon Brahman under the particular names, forms and auspicious attributes taught by their respective *vidyās*.
+
+Thus Dahara-vidyā, Vaiśvānara-vidyā, Upakosala-vidyā, Śāṇḍilya-vidyā, Sat-vidyā and other contemplations take up distinct scripturally taught aspects. Names such as *ut*, *ahaḥ*, *aham*, *akṣaram*, *vaiśvānaraḥ* and *sat* occur according to the relevant teaching. The difference is not that there are many supreme realities, but that one Brahman is contemplated under different scriptural qualifications and meditative supports.
+
+The phrase *niṟam-uyar kōlam* is significant. Ordinarily ornaments are said to beautify a body. In the Lord's case the causality is reversed: the brilliance of his body makes the ornaments themselves beautiful and raises them to excellence. The commentator recalls the *Rāmāyaṇa* description:
+
+> **आयताश्च सुवृत्ताश्च बाहवः परिघोपमाः ।  
+> सर्वभूषणभूषार्हाः किमर्थं न विभूषिताः ॥**
+>
+> “These arms are long, well-rounded, and like iron bars; they are fit to be the adornment of every ornament. Why then are they left without ornaments?”
+
+The force is not merely that Rāma's arms are suitable to *receive* ornaments; his limbs themselves beautify whatever ornament is placed upon them. So too the Lord's colour exalts his ornaments.
+
+What do the contemplatives obtain while still embodied? Through sustained meditation there arises a cognition with a form comparable to direct vision - *darśana-samānākāra-jñāna*. Bhagavān shines within that cognition as a lamp. Their experience is not false; its object is the real Lord and it is produced through a true relation to him. The Gītā's language is recalled: **teṣām evānukampārtham ... jñānadīpena bhāsvatā** - “out of compassion for them ... with the shining lamp of knowledge.” Likewise the mutual relation “they are in me and I in them” distinguishes such true devotion from the imagination of a merely inferred deity lacking saving relation.
+
+Yet while this contemplative realization may equal vision in the form of cognition, it is not the same as physically obtaining the Lord before one, touching his feet, embracing him, or serving his externally manifest body. The yogins themselves understand this distinction. They do not suppose that the inward manifestation achieved in meditation is already the complete, external possession of his divine greatness. Only when the discipline reaches completion, the present body is left behind, and mokṣa is attained does the uninterrupted, fully manifest experience and service of Brahman arise.
+
+The expression *aṟam-uyal* - “striving in dharma” - is therefore deliberate. The verse does not teach that isolated intellectual knowledge, apart from scripturally enjoined discipline, produces liberation. Nor does *peṟa-muyaṉṟār illai* mean that the contemplatives make no effort. They exert immense effort; but they do not mistake the result presently available to their meditation for the external, complete possession that depends finally upon the Lord's grace and the attainment of the supreme state.
+
+This comparison intensifies the heroine's grief. She too has just seen his eyes and form with such vividness that they seemed present everywhere. Yet she cannot embrace him. “If even the great practitioners of the many Vedic contemplations obtain him here only as a blazing presence in knowledge, where am I to obtain the embodied Lord whom I can actually possess?” The final *-āl* carries this lamenting force. Her experience is genuine, but its very vividness makes the absence of outward union unbearable.
+</details>
 </details>
 ## ०४५ पॆरुङ्गेविलार् तम्
 
@@ -17360,6 +19567,44 @@ varAhap perumAn (Sriman nArAyaNa who incarnated as the divine wild boar) with hi
 
 **sollu vAzhi mada nenjamE** – Oh heart, you have been roaming around everywhere, giving your opinion on everything. Tell me on this. This AzhwAr is going to say in the 66^(th) pAsuram of this prabandham “*vaigundham annAL kuzhalvAy virai poL viNdugaL vArum malaruLavO*”. Oh heart! You are obedient to me. May you live long.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Because the preceding pāsuram said that even those established in *bhakti-yoga* do not obtain direct external vision while still embodied, one might despair that even *bhakti-yoga* is fruitless. The present pāsuram teaches instead that it is fully capable of freeing one from saṃsāra and that, when we see the miserable conditions of worldly existence, we should take courage from what the Lord has already done for us. The heroine therefore speaks to her own heart so that the companions around her may not grieve excessively. The commentator also recalls the teaching of the Kena Upaniṣad: when the disciple is anxious about how the senses can be mastered so as to see the Lord fully, the teacher answers that it is enough to know and worship him as the one who gives power to all the senses; such contemplation too leads to mokṣa.
+
+**Tamil Mūlam**
+
+பெருங்கேழலார் தம்பெருங்கண் மலர்ப்புண்டரீகம், நம்மேல்  
+ஒருங்கே பிறழவைத்தார் இவ்வகாலம், ஒருவர் நம் போல் வருங்கேழ் பவருளரே? தொல்லை வாழியம் சூழ்பிறப்பு  
+மருங்கே வரப்பெறுமே? சொல்லு வாழி மட நெஞ்சமே!
+
+**IAST Transliteration**
+
+peruṅkēḻalār tam-peruṅkaṇ malar-p-puṇṭarīkam, nammēl  
+oruṅkē piṟaḻa-vaittār ivvakālam, oruvar nam pōl varuṅ-kēḻpavar uḷarē? tollai vāḻiyam cūḻ-piṟappu  
+maruṅkē vara-p-peṟumē? collu vāḻi maṭa neñcamē!
+
+**English Translation of the Pāsuram**
+
+O guileless heart, live long and tell me this! The great Boar-Lord has made his vast lotus-blossom eyes turn and shine upon us, all at once, even at this untimely hour. Is there anyone whose long-enduring love equals ours? We have lived in relation with him from of old. Can the surrounding succession of births ever again come near us?
+
+**English Translation of the Commentary**
+
+“O gentle, compliant heart! May you flourish; answer this question.” The “great Boar” is Varāha, possessed of the greatness spoken of below. His enormous divine eyes are like fully opened red lotuses. Upon us, his dependants, he has caused those eyes to flash together with the single intention that we should be saved - and he has done so even at this “untimely” hour. Is there anyone whose attachment has endured as ours has? We have lived in this relation from ancient time. Can the saṃsāric bondage of ever-recurring birth still approach us?
+
+At the danger of cosmic dissolution the earth lay submerged within the shell of the universe. Varāha raised her on his tusk, placed her above the waters, and cast his glance upon all beings with the lotus-eyes praised in the phrase **mahāvarāhaḥ sphuṭa-padma-locanaḥ**, “the Great Boar, whose eyes are fully blossomed lotuses.” Those eyes seemed to transform the very ocean into a lotus-grove. He then made known to his beloved Bhū-devī his concern: “When will these creatures be saved?” One who remembers such *vātsalya*, such parental tenderness, has no reason for anxiety.
+
+Did he first cast that saving glance only after we had consciously placed our trust in him? No. He looked upon us in that “wrong time,” before we even knew him. If so, will he abandon us after love has arisen? Some people love another only for the sake of some separate benefit and depart when that benefit has been obtained. We are not of that kind. Who has an attachment enduring like ours? Nor are we about to establish a completely new relation with him. Our state as heroine is compared to that of a *mumukṣu* who has already entered *karma-yoga* with *sāttvika-tyāga* and continues to live in relation to the Lord while advancing through *bhakti-yoga*. In such a state, why should there be room for the discouraging words of mothers or others who do not appreciate the depth of this attachment?
+
+The heroine therefore asks her heart: “You have always been amenable to me; tell me the truth. Even if the companions say something else, you will answer correctly.” It is certain that another birth surrounded by sorrow will not be ours. Nor is the basis of confidence merely that long ago, when he raised the earth, he cast his glance upon beings. That very Great Person has now made the beauty of his own eyes manifest to me. Why did the greatness described in the previous pāsurams and the splendour of those eyes arise so readily before me in this dark, untimely night? Because my love for him has been long and steadfast. Therefore there is no deficiency on our side.
+
+The inner instruction is that one striving to obtain the Lord through a means should not perpetually collapse in despondency. One must retain courage and make the proper effort. The Upaniṣadic expression **kaścid dhīraḥ pratyag-ātmānam aikṣat**, “some resolute one beheld the inward Self,” is recalled in this connection.
+
+Grammatically, *vāḻiyam* may be taken as a first-person plural finite verb: “we live” or “we have obtained life.” Because Periyavāccāṉ Piḷḷai glosses the phrase as referring to birth that is ancient, abundant, evil, and inescapably enclosing, some adopt the reading *tollai āḻi añ-cūḻ-piṟappu*, with *āḻi* meaning “ocean.” With the reading *vāḻi* retained, however, *tollai*, *vāḻi*, and *am-cūḻ* can all qualify *piṟappu*: a birth that is ancient, possessed of prolonged continuance and abundance, and evil. Here *am* can carry a negative or fearful force, as in expressions such as “good serpent” used euphemistically for a dangerous one. (45)
+
+---
 </details>
 </details>
 
@@ -17543,6 +19788,40 @@ AzhwAr is mentioning a connection that he has with him.
 **inRu . . .** – let us at the least hear that the heart felt bad saying “Now that I have left him, to whom will he cry about his distress in separation? How bad that we have left him like this?” The heart was roaming around, like this.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The heroine had called upon her heart, but now realizes that even the heart is of no assistance. One might ask: if the Lord himself must bestow grace, what action remains for her? The answer is that one must not become completely inactive. Periyavāccāṉ Piḷḷai explicitly teaches that even after one has discerned, through discrimination of what is attainable and unattainable, that the Lord alone is the means, there are still things that properly arise from the side of the dependent soul. The heroine had sent her heart as a messenger; it has not returned. Or, having spoken as though the heart were still with her and receiving no response, she suddenly remembers that she had already dispatched it even before sending the birds. She laments that at this critical time even her heart does not remain to help her.
+
+**Tamil Mūlam**
+
+மடநெஞ்சமென்றும் தமதென்றும், ஓர் கர்மங்கருதி  
+விடநெஞ்சையுற்றார் விடவோவமையும், அப் பொன் பெயரோன் தடநெஞ்சங்கீண்ட பிரானார் தமதடிக்கீழ் விடப்போய்த்  
+திட நெஞ்சமாய், எம்மை நீத்தின்று தாறும் திரிகின்றதே.
+
+**IAST Transliteration**
+
+maṭa-neñcam eṉṟum tamat-eṉṟum, ōr karmaṅ-karuti  
+viṭa neñcai uṟṟār viṭavō amaiyum, ap poṉ-peyarōṉ taṭa-neñcaṅ kīṇṭa pirāṉār tamatu aṭikkīḻ viṭap-pōyt  
+tiṭa neñcamāy, emmai nīttu iṉṟu tāṟum tirikiṉṟatē.
+
+**English Translation of the Pāsuram**
+
+Those who, thinking “the heart is innocent” and “it is our own,” resolve upon some undertaking and send the heart forth - perhaps it is best that they abandon the undertaking itself! For I sent mine beneath the feet of the Lord who tore open the broad chest of that one whose name means “gold”; it went there, became a firm and immovable heart, abandoned me, and even to this day continues to wander there.
+
+**English Translation of the Commentary**
+
+People ordinarily assume that their own minds, like their bodies and other instruments, exist for their sake and will obediently serve their purposes. They therefore employ the mind in actions intended to secure desired results. The verse asks: is it really proper to send such a mind forth? If the desired end cannot be relinquished but the end cannot be achieved through this mind, perhaps the proper course is not to commission it at all.
+
+The phrase *poṉ-peyarōṉ* indicates Hiraṇyakaśipu, whose name contains *hiraṇya*, “gold,” and whose body was extraordinarily powerful and hard like gold. The Lord examined whether even his broad chest contained the slightest trace of goodness; finding none, he tore that chest open with his nails and thereby bestowed grace upon the devotee Prahlāda. Trusting my heart as “gentle” and “mine,” I sent it to that Narasiṃha and told it: “Go, bow at his feet, describe my condition, and return.” How long ago it left me! It has still not come back.
+
+Thus the heroine wonders whether everyone's heart behaves in this way. Does the Lord think it enough if the heart alone remains with him? Or does he positively wish that only the heart should be there, leaving its owner behind? She cannot tell. One might reply that if the heart has gone to the Lord and refuses to return, it is at least occupied continuously with him, and this is surely good. But her point is that constant remembrance of the absent beloved only intensifies the pain. If the heart returned and allowed her even a little interval of non-remembrance, the suffering would not increase so violently. The verse can also serve as her answer to companions who advise, “Do not think of him.” She replies, in effect: “I too would like not to think of him. My mistake was sending my heart in the first place; it has not returned. What can I do now?” The verse therefore reveals both the Lord's captivating qualities and the overwhelming degree of her love.
+
+A secondary reading takes *viṭa neñcai* as “the poisonous heart,” punning on *viṣa*. (46)
+
+---
+</details>
 </details>
 
 ## ०४७ तिरिहिन्ऱदु वडमारुदम्,
@@ -17701,6 +19980,46 @@ The northerly wind is blowing everywhere. Moon is showering cruel fire. Other en
 
 *svApadhESam* (distinguished meaning): AzhwAr sings through the pAsuram of those who were nearby, and who felt, on seeing his natural softness and distressed condition as well as the entity that he desired is confidential “Would we lose him forever?” seeing his condition in separation.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The mother and the other women come to the place where the girl is standing and are distressed by what they see.
+
+**Tamil Mūlam**
+
+திரிகின்றது வடமாருதம் திங்கள் வெந்தீமுகந்து  
+சொரிகின்றது வதுவுமது கண்ணன், விண்ணூர் தொழவே  
+சரிகின்றது சங்கம் தண்ணந்துழாய்க்கு வண்ணம்பயலை  
+விரிகின்றது முழுமெய்யும், என்னாங்கொல் என் மெல்லியற்கே.
+
+**IAST Transliteration**
+
+tirikiṉṟatu vaṭa-mārutam tiṅkaḷ ventī mukantu  
+corikiṉṟatu; atuvum atu; kaṇṇaṉ viṇṇūr toḻavē  
+carikiṉṟatu caṅkam; taṇṇan-tuḻāykku vaṇṇam payalai  
+virikiṉṟatu muḻu-meyyum; eṉṉāṅkol eṉ melliyaṟkē.
+
+**English Translation of the Pāsuram**
+
+The northern wind roams about, scooping up the moon's burning fire; the moon too pours that very fire down. As she worships Kṛṣṇa's heavenly abode, her bangles slip away; for the cool, beautiful tulasī, the colour of pallor spreads over her whole body. What, alas, will become of my tender daughter?
+
+**English Translation of the Commentary**
+
+The cold northern wind has abandoned its own cool nature. It seems to draw hot fire from the moon and wander about searching for the girl wherever she may hide, determined not to let her escape. Even without the moon the wind would be tormenting, but now it has acquired an additional burning heat. Wind and fire have joined forces - and it is, after all, the nature of wind to carry the qualities of another substance.
+
+Thinking that the wind will not spare her even indoors, the girl comes outside. Since Kṛṣṇa is not near, she raises her face toward heaven and worships his celestial abode, hoping that he may descend again as before. Seizing the opportunity, the moon itself appears to pour down red-hot fire directly upon her. Thus when the wind blows, she must suppose that it is carrying the moon's fire. Though the moon is conventionally said to possess cool rays, its light is received from the sun; perhaps the sun has deliberately supplied it with hot rays appropriate to this occasion. It is also said that at night fire receives the sun's radiance; perhaps that fire has now entered the moon directly. Or this may be an entirely different “burning fire.” In any case, because the moon pours it out, the wind can easily scoop it up and bring it to her.
+
+Unable to endure these assaults, the tender girl has wasted away so much that her bangles and other ornaments fall loose. Her former dark-golden beauty has disappeared; pallor has spread everywhere, leaving scarcely any strength in her body. The mother fears whether she will remain alive at all. If only Kṛṣṇa were to come, every disorder would be cured.
+
+Several syntactical divisions are possible. The first line may be one complete sentence and the second another. Or in the second line one may pause after “it too pours that,” and then take “as she worships Kṛṣṇa's heavenly abode, the conch-bangle slips” as a unit. The slipping would occur through the extremity of her grief: because Kṛṣṇa is far away she worships his distant realm, and the bangles simultaneously fall from her emaciated arms. Another traditional parsing takes “the northern wind wanders” as a complete thought, comparing it to a rutting elephant roaming about in search of a human victim. Then the moon pours the burning fire, and the wind in turn carries that fire. Yet another interpretation makes “that too, that” include other tormentors besides wind and moon - the *aṉṟil* bird, the southern breeze, the cuckoo, and the like. *Tirikiṉṟatu* can also be understood as “it changes,” i.e. the wind has changed its natural quality.
+
+*Muḻu-mey* means “the entire body,” not merely the particular place where a tulasī garland might rest. Tulasī adorns the Lord's whole divine body; merely thinking of it therefore transforms the heroine's whole body with pallor.
+
+The inner doctrinal meaning is also stated. *Karma-yoga*, in which action is prominent, and *bhakti-yoga*, which culminates in direct experience, themselves produce burning anguish when contemplated by one who longs for immediate attainment. Nevertheless the desire to attain Kṛṣṇa's heavenly world remains; because of that desire the “conch,” interpreted as worldly attachment, slips away. Since the Lord has still not appeared, *kārpaṇya* or utter helplessness grows ever stronger. What will become of the jīva whose knowledge and power are so exhausted? Will the Lord establish it in *prapatti* and grant the heavenly realm, or will it simply perish in despondency? The distress of the Vaiṣṇavas who perceive Āḻvār's state is the *svāpadeśa*. More generally, the elders say that the inner meaning of all these pāsurams is the spiritual condition actually experienced by Āḻvār. (47)
+
+---
 </details>
 </details>
 
@@ -17878,6 +20197,59 @@ A worm, which has a soft form, is born in this samsAram which is like a wound. W
 **paNdu paNdE** – from time immemorial, we have seen respect for lizard’s sounds like this. sarvESvaran made that to be seen in AzhwAr’s matter, by all.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Lord, as it were, says: “Āḻvār, even if you enter *prapatti*, do not enter the intensely urgent form of surrender and demand the heavenly world in the very next moment. If one such as you departs at once, how will later people obtain knowledge of reality? Remain for some time, compose the Prabandhams, and let the world be saved.” Correspondingly, in the dramatic situation, although the hero loves the heroine deeply, he remains apart for a while so that through her separation she may teach later heroines how one should conduct oneself in separation. Hearing such consolation from her companions, the heroine answers with profound humility.
+
+**Tamil Mūlam**
+
+மெல்லியலாக்கைக் கிருமி, குருவில் மிளிர்தந்தாங்கே  
+செல்லிய செல்கைத்துலகை யென் காணும், என்னாலும் தன்னைச்  
+சொல்லிய சூழல் திருமாலவன் கவி யாது கற்றேன்  
+பல்லியின் சொல்லும் சொல்லாக், கொள்வதோவுண்டு பண்டு பண்டே.
+
+**IAST Transliteration**
+
+melliyal-ākkaik kirumi, kuruvil miḷir-tantu āṅkē  
+celliya celkaittu ulakai eṉ kāṇum? eṉṉālum taṉṉaic  
+colliya cūḻal tirumāl-avaṉ kavi yātu kaṟṟēṉ?  
+palliyiṉ collum collāk koḷvatō uṇṭu paṇṭu paṇṭē.
+
+**English Translation of the Pāsuram**
+
+How can a soft-bodied worm, born glistening in a sore and moving only within that very sore, know the world and its ways? So too, what poetry of that Tirumāl have I learned - I, whom he has cunningly made speak about himself? Yet from time immemorial people have taken even the cry of a lizard, which cannot form a single syllable, as meaningful speech.
+
+**English Translation of the Commentary**
+
+The “soft-bodied worm” may mean a worm living in our body, or *ākkai* may denote the worm's own body. It is born in a wound, glistens there, feeds there, moves there, and regards that narrow existence as a great fortune. Lacking even a hard skin, it trembles when touched by anything. How could such a creature know the affairs of the world outside its sore?
+
+The speaker compares himself to precisely such a worm. This universe of *prakṛti* changes from moment to moment and generates ignorance. Within that waste, the low birth into which he has appeared is like a sore. Situated there, he knows almost nothing of the Lord's greatness, including his two vibhūtis. Yet the Lord, whose nature extends over the higher and lower realms, has chosen to make such a person sing about him. This itself is one of the Lord's stratagems for protecting the world.
+
+Because he is *Tirumāl*, the Lord inseparably united with Śrī, he acts in accordance with her compassionate intention. In the Rāma incarnation Śrī herself became Sītā, endured ten months of separation in Aśokavana, and by her conduct and words demonstrated for the world how a heroine separated from her beloved should behave - and, correspondingly, how the jīva separated from the Lord should conduct itself. Now, however, he wishes to teach similar truths through me, who know nothing and am not even literally a woman, by causing me to stand in a woman's condition and speak the words of separation. What am I actually composing? Since he is the indwelling controller, it is he who speaks of himself through me.
+
+Thus *avaṉ kavi* can mean “the poetry made by him” or “poetry whose subject is him.” *Yātu kaṟṟēṉ?* can mean “what have I learned?” or “what do I even remember?” The sense may be: “I have merely repeated, like a pupil after a teacher, what Tirumāl himself has spoken; how could I independently know how to compose poetry about him?” Or it may mean: “Of the already existing poetry about him - the Rāmāyaṇa, Mahābhārata, and the hymns of the earlier Āḻvārs - what have I actually mastered?”
+
+The commentator cites a Sanskrit statement on the prerequisites of poetry:
+
+> **śaktir nipuṇatā loka-śāstra-kāvyādy-avekṣaṇāt |  
+> kāvyajña-śikṣayābhyāsa iti hetus tad-udbhave ||**
+>
+> “Creative power, skill born of observation of the world, śāstra and poetry, instruction from one who knows poetry, and practice - these are the causes of the arising of poetry.”
+
+A poet therefore requires *pratibhā*, a creative capacity supported by impressions accumulated through experience in previous births; familiarity with worldly life, the course of the śāstras, and the manner of poetry; and training under accomplished teachers. “I possess none of these. And the subject is Tirumāl, the supremely exalted one. Why should he accept my utterance as real poetry?”
+
+Yet from very ancient times people have treated even the sound of a lizard - an animal incapable of articulating a single meaningful phoneme - as though it were meaningful speech. The lizard has no conscious intention to announce a particular result to a particular person, yet its call is traditionally interpreted differently according to the day, direction, and circumstance. Likewise, whatever significance my words possess is ultimately the Lord's arrangement.
+
+The dramatic interpretation can be retained as well. The hero appears to depend upon this heroine to teach other separated heroines how they should behave. She replies: “All these are really the Lord's own words. What have I learned? Those who do not recognize that he causes me to speak may, like those who assign many meanings to the cry of a lizard, regard my utterance as suggestive *dhvani-kāvya* capable of multiple meanings.”
+
+There is, however, an old interpretive tradition according to which Āḻvār occasionally leaves the assumed heroine-state and speaks directly in his own person. On that approach pāsurams such as 21, 48, 58, 61, and 64 need not be forced into a hero-heroine framework. This is the way of certain elders, and the reader should adopt what fits the context.
+
+If the heroine-state is maintained throughout, the fourth line receives another meaning. People have long found comfort in a lizard's cry as an omen of such good things as acquisition of wealth, sight of relatives, or the arrival of loved ones. “I too have heard the lizard and gained a little consolation. But of all the clever, love-provoking things Tirumāl, my hero, speaks at different times - as though composing poetry or inventing elaborate narratives - I now understand nothing. I writhe like a worm born in a wound and do not even know what people are saying about me. In this condition only the lizard's cry gives me a little comfort.” Tirumaṅkai Āḻvār likewise treats the lizard, along with birds such as the *cempōttu*, crow, cuckoo, and cock, as announcing the beloved's approach. Thus the first interpretation is especially suitable to *svāpadeśa*, while the latter works naturally within the heroine's dramatic state. (48)
+
+---
+</details>
 </details>
 
 ## ०४९ पण्डुम् पलपल
@@ -18044,6 +20416,46 @@ sarvESvaran has the divine thuLasi garland from which dark coloured beetles are 
 **oNNudhalE** – I had cited an example (bhUmi) only to illustrate that you are his wealth. However, will that bhUmi match you? Don’t you alone have the beauty of form which will attract him?
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+In pāsuram 47 the mother thought that if Kṛṣṇa descended from heaven the girl would recover; in 48 the heroine found a little consolation in the lizard's omen. Now she believes that the hero is actually approaching and stands with a delighted, lifted face. Those around her look in every direction but cannot see him, and speak as follows.
+
+**Tamil Mūlam**
+
+பண்டும் பலபலவீங்கிருள் காண்டும், இப் பாயிருள்போல்  
+கண்டும் அறிவதும் கேட்பதும் யாமிலம், காளவண்ண  
+வண்டுண் துழாய்ப் பெருமான் மதுசூதனன் தாமோதரன்  
+உண்டு முமிழ்ந்தும் கடாய, மண்ணேரன்ன வொண்ணுதலே.
+
+**IAST Transliteration**
+
+paṇṭum pala-pala vīṅk-iruḷ kāṇṭum, ip pāy-iruḷ pōl  
+kaṇṭum aṟivatum kēṭpatum yām ilam, kāḷa-vaṇṇa  
+vaṇṭuṇ-tuḻāyp perumāṉ madhusūdanaṉ dāmōdaraṉ  
+uṇṭum umiḻntum kaṭāya, maṇ-nēr aṉṉa oṇ-nutalē.
+
+**English Translation of the Pāsuram**
+
+O radiant-browed girl, whose forehead is broad like the earth that the Lord - dark as the kāḷa-cloud, wearing tulasī on which dark bees drink, Madhusūdana, Dāmodara - repeatedly swallows and emits and governs! We have seen many kinds of swelling darkness before, but darkness spread like this we have neither seen, inferred, nor ever heard of.
+
+**English Translation of the Commentary**
+
+Because the heroine is convinced that the beloved is coming, the beauty of her forehead has become extraordinarily clear and bright; the lizard's omen has given her immense joy. The mothers and companions look at her and also search here and there for the approaching hero, but they themselves can see nothing. They therefore say: “He may indeed be coming. We cannot say that he is not. We have never seen darkness like this; we could not even infer that such darkness might exist, nor have we heard of it from any authoritative source. Since a person could approach invisibly in such darkness, how can we deny that he is here?”
+
+Moreover the hero himself is *kāḷa-vaṇṇa*, dark like a rain-cloud. How is such a one to be seen in darkness? The tulasī he wears is dark *kṛṣṇa-tulasī*, and the bees drinking its honey are dark as well. Lord, tulasī, and bees are all black; their presence would only deepen the night. Indeed, perhaps the unprecedented thickness of this darkness is itself evidence that he has come and his dark complexion has merged with it.
+
+The names *Madhusūdana* and *Dāmodara* bring together his supremacy and accessibility. He destroys hostile forces, yet as the child Dāmodara allows himself to be bound at the waist. From the first glance upon a being at birth onward, he is the Lord who conducts and protects all things. The companions therefore conclude that such a master will not abandon his dependent and will surely come.
+
+*Maṇ-nēr aṉṉa* means that the girl's shining forehead is broad and expansive like the earth; it need not be a statement of monetary value. The elders divide the phrase in this way. Some read *maṇ-ēr aṉṉa*, “possessing the beauty of the earth.” Her forehead, which had previously been invaded by pallor, now shines. The phrase “swallowing and emitting” describes the Lord's repeated acts of withdrawing the earth at dissolution and projecting it again at creation. Just as the earth appears golden and radiant when freshly projected, the heroine's forehead has become brilliant. It may also imply that the Lord cherishes her forehead as greatly as he cherishes Bhū-devī, or even that the heroine herself resembles Bhū-devī.
+
+The three verbs “seeing, knowing, hearing” are not merely redundant. “Knowing” can indicate inference distinct from direct perception and verbal testimony. Thus the pāsuram itself can be read as invoking the three accepted *pramāṇas*: *pratyakṣa*, *anumāna*, and *āgama/śabda*. None of these, they say, has ever supplied knowledge of a darkness equal to the present one.
+
+The inner meaning is that Āḻvār's experience is not necessarily accessible to those standing nearby. (49)
+
+---
+</details>
 </details>
 
 ## ०५० ऒण्णुदल् मामैयॊळि
@@ -18198,6 +20610,48 @@ The *nAyakan* tells his charioteer “Oh charioteer who is strong! Before the co
 
 *svApadhESam* (distinguished meaning): looking at the anguish of AzhwAr in separation, the followers of sarvESvaran come quickly to console him. Just as pirAtti (SrI mahAlakshmi) forgot all about mithilA after attaining SrInivAsan who is standing amidst cool streams, AzhwAr also forgot about \[AzhwAr\]thirunagari and the followers are rushing to see him in this state.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The hero, learning by omens of the heroine's condition, urges that his chariot be driven swiftly toward the sacred mountain so that he may reach her before her restored complexion fades again.
+
+**Tamil Mūlam**
+
+ஒண்ணுதல் மாமையொளி பயவாமை, விரைந்து நந்தேர்  
+நண்ணுதல் வேண்டும் வலவ! கடாகின்று, தேன்நவின்ற  
+விண்முதல் நாயகன் நீண்முடி வெண்முத்தவாசிகைத்தாய் மண்முதல் சேர்வுற்ற, அருவி செய்யா நிற்கும் மாமலைக்கே.
+
+**IAST Transliteration**
+
+oṇ-nutal māmai-oḷi payavāmai, viraintu nam-tēr  
+naṇṇutal vēṇṭum valava! kaṭākiṉṟu, tēṉ naviṉṟa  
+viṇ-mudal nāyakaṉ nīṇ-muṭi veṇ-mutta-vācikaittāy maṇ-mudal cērvuṟṟa, aruvi ceyyā niṟkum mā-malaikkē.
+
+**English Translation of the Pāsuram**
+
+O master charioteer, drive! Before the radiant-browed one's lovely complexion loses its light, our chariot must swiftly draw near - draw near precisely to that great mountain where bees rehearse their song, and where torrents descend toward the earth like a garland of white pearls upon the long crown of the First Lord of heaven.
+
+**English Translation of the Commentary**
+
+“Skilled charioteer, now is the time to display your skill. Certain omens have restored brightness to the heroine's forehead and caused her beauty to swell. If we do not reach her quickly, pallor will spread again and she will no longer be able to take consolation even from favourable signs. Therefore drive with speed.”
+
+One need not object that she is far away. It is enough to reach Tirumalai, the sacred Vēṅkaṭa mountain, swiftly. The commentator compares this to Rāma's eagerness to reach Bharata. Although Rāma ordinarily had no need of extraordinary conveyance, he accepted the Puṣpaka aerial car because of his urgency. He first came as far as Bharadvāja's āśrama and then sent Hanumān ahead. In the same manner the hero may first reach Tirumalai and from there send a sign or messenger to console the heroine.
+
+There is a reason not to appear before one who has suffered terribly with the full result all at once: the shock of sudden joy may be impossible to bear. Rāma therefore did not present himself immediately to Bharata but sent Hanumān ahead to discover his state. Merely announcing, “Rāma has returned to take the kingdom,” might itself have killed Bharata if the joy were too great; if that happened, malicious people might even say that Bharata died because the kingdom was being taken away from him, and someone like Kaikeyī might imagine that Rāma could simply have himself crowned without further concern. Rāma therefore first tested whether Bharata would welcome him. The cited sentiment is: **saṅgatyā bharataḥ śrīmān rājyārthī cet svayaṃ bhavet** - in effect, “Ascertain whether the prosperous Bharata himself desires the kingdom.” The purpose was to make the reunion bearable and remove every doubt. The present hero can do the same.
+
+Tirumalai itself is like Vaikuṇṭha on earth, constantly sung by the nitya-sūris. Great pure cascades fall from its summit to the foot of the mountain. They resemble a long necklace of white pearls resting upon the crown of Paravāsudeva, the supreme Lord of the heavenly realm. If those cascades become visible to the heroine, she may find consolation as though beholding the pearl-garland upon his own crown. The mountain is so immense and exalted that the chariot should make directly for it; even the bees there, already practising their songs, can become heralds of the hero's arrival.
+
+The commentary also reconciles the geography with earlier pāsurams. In pāsuram 28 Tiruvāraṅgam appeared as the intended destination, while here the hero goes toward Tirumalai. Kṛṣṇa had united with the heroine at Tiruttaṇkā, departed toward heaven, and was expected to come quickly to Tiruvāraṅgam, but he remained long in heaven. When descending from the heavenly region, Tirumalai, because of its great height, naturally forms an intermediate point before Tiruvāraṅgam. Hence the Lord of Śrīraṅgam is praised elsewhere as “Vēṅkaṭavāṇan,” the Lord of Vēṅkaṭa. Or the hero may simply have named one excellent place while departing and the heroine may have imagined either Tiruvāraṅgam or Tirumalai; accordingly she had previously sent the clouds toward the mountain.
+
+Who is the speaker? Because the verse says “our chariot,” it is difficult to make it the speech of people belonging solely to the heroine's party. The traditional reading therefore makes it the hero's speech. If the hero is Tirumāl himself, why does he refer to himself in the third person as “the First Lord of heaven, with the long crown”? He may deliberately conceal his identity while speaking of himself. Alternatively the speaker may be Śrī or another intimate attendant riding with the hero and directing Ananta, Garuḍa, Viśvaksena, or another servant in the appropriate service.
+
+*Kaṭākiṉṟu* derives from *kaṭāval*, “to drive, propel,” and functions adverbially: “driving on.” *Vācikaittu āy* may mean “possessing a necklace/garland,” or *āy* can be understood in the sense “being considered”: “the great mountain regarded as possessing such a pearl-necklace.” When the cascade first falls from summit to foothill it looks like the pearl ornament of a crown; after reaching the earth it becomes a broad flood. *Maṇ-mudal* uses *mudal* with the sense of an ablative or terminal relation, and *cērvuṟṟu* means “being intent upon reaching.”
+
+The spiritual point is the Lord's haste toward devotees who have taken refuge and await him, just as he hurried toward Sītā, who awaited the promised destruction of the Rākṣasas by his arrows. (50)
+
+---
 </details>
 </details>
 
@@ -18358,6 +20812,50 @@ sarvESvaran had done great benefits such as keeping the manthara mountain as the
 
 **azhaikkinRadhE** – it is calling like a waylaying robber. When the omnipotent entity immersed a huge pestle inside it, churned it with the power of his shoulders and took away nectar from it, this ocean did not have the capability to challenge him and retrieve that nectar. Since I am a helpless lady, it is trying to harm me. The vyAkyAtha cites an example of how the sounds made by the ocean troubled the *nAyaki*, from a SlOkam in SrI rAmAyaNam kishkindhA kANdam “*nisvanam chakravAkAnAm niSamya sahachArinAm puNdarIka visAlAkshI kathamEshA bhavishyathi*” (on merely hearing the noise made by chakravAka birds when they fly, sIthAppirAtti will be joyous; what sort of difficulty is she in, who has eyes like lotus flower?) Just as the noise made by the birds brought memories of sIthAppirAtti to SrI rAma and troubled him, the sound made by the ocean troubled the *nAyaki*.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The hero has set out quickly so that the heroine's restored complexion will not fade, but she cannot bear even that short interval. A moment stretches into an age. Hearing the roar of the sea, she interprets it as another hostile claimant upon her life and ornaments.
+
+**Tamil Mūlam**
+
+மலைகொண்டு மத்தாவரவாற் சுழற்றிய மாயப்பிரான்  
+அலைகண்டு கொண்டவமுதம் கொள்ளாது கடல், பரதர்  
+விலைகொண்டு தந்த சங்கமிவை வேரித்துழாய்த் துணையாத்  
+துலைகொண்டு தாயம் கிளர்ந்து, கொள்வானொத்த அழைக்கின்றதே.
+
+**IAST Transliteration**
+
+malaikoṇṭu mattā aravāṟ cuḻaṟṟiya māyap-pirāṉ  
+alaikaṇṭu koṇṭa amutam koḷḷātu kaṭal, paratar  
+vilaikoṇṭu tanta caṅkam ivai vērit-tuḻāyt tuṇaiyāt  
+tulaikoṇṭu tāyam kiḷarntu, koḷvāṉ otta aḻaikkiṉṟatē.
+
+**English Translation of the Pāsuram**
+
+The ocean, unable to retain the nectar that the wondrous Lord obtained when he took the mountain as churn and made the serpent whirl around it, now roars as though rising in a lawsuit to seize these conch-bangles that the fisherfolk sold me for a price. Taking fragrant tulasī as its ally, it seems like a co-heir who has risen to claim my share as its own.
+
+**English Translation of the Commentary**
+
+It is natural for a heroine separated from her beloved to hear the sea and have her passion stirred into anguish. Parāṅkuśa Nāyaki, separated from Kṛṣṇa, hears the sea roaring at night. The consolation that had arisen from the thought that Tirumāl was approaching disappears, and she searches for a reason for the sea's cruelty. She arrives at this imaginative conclusion: “The sea's anger is really directed against my beloved; because it cannot prevail against him, it vents its hostility upon me.”
+
+The wondrous Lord once churned the ocean in an astonishing way. He used a mere mountain - something of stone and earth liable to crumble - as the churning rod, and the huge living serpent Vāsuki as the rope. By his own power he entered everywhere and sustained the operation above and below, assuming whatever forms were required. The sea was agitated beyond its natural measure until its choicest treasures rose in the waves. The Lord then took not only the gods' nectar but, as the heroine sees it, the still sweeter nectar that is Śrī herself. The ocean lost many of its finest possessions.
+
+Perhaps, she says, this old resentment explains why the Ocean-king once delayed responding when Rāma performed surrender before him. Yet what strength can the sea display against the omnipotent Lord? It therefore attacks a weak woman simply because she belongs to him. The divine nectar has already been consumed by the gods; the supreme Nectar, Śrī, has taken permanent residence on his chest, declaring “I will never leave.” Neither can be recovered by the sea. So it torments me instead.
+
+Had the Lord already bestowed some direct favour, the sea could do nothing. But surely he has not wholly neglected me. Like Rāma, who on reaching Bharadvāja's āśrama sent Hanumān ahead, he may have sent the fragrant tulasī from his own body before arriving himself. Its perfume should travel from afar and console me.
+
+The heroine then imagines the sea intercepting its own “daughter,” the tulasī - regarded in the mythic setting as another treasure connected with the Milk Ocean - and persuading her not to help the heroine: “Dear daughter, will you not do one service for your parent? Must every child born from my depths abandon me? Obey me and do not go to that woman. The man who plundered my treasures cannot be harmed directly; the only revenge left is to waste away this woman who belongs to him.” Thus the sea wins the fragrant tulasī as an ally. Like Sugrīva, naturally weaker than Vāli but emboldened by Rāma's alliance, the sea now rises noisily with the tulasī's assistance and tries to strip away the heroine's bangles.
+
+The roar even appears to present a legal claim: “Those conch-shell bangles are mine. You may say you bought them for money - but from whom? From the *paratar*, the fisherfolk of the littoral. They live on my shore. If they stole my shells and sold them without my consent, payment does not make them yours. If you lost your money, what is that to me? My conches must return to me. I shall sue and recover them.” Thus the sea behaves like a co-heir asserting a hereditary share. “The property belongs either to me or to descendants such as tulasī; who are you to appropriate it?”
+
+If tulasī herself stood beside the heroine, heroine and garland together could silence this uproar. “Could I not obtain that tulasī as Sītā obtained Rāma's signet-ring?” she asks. But the sea seems determined to keep even that consolation from her.
+
+The larger suggestion is that when an intensely desired end is delayed, the mind imagines enemies everywhere: “when the eyes are darkened, everything looks frightening.” The verse simultaneously teaches how mature and overwhelming love for the Lord ought to become. (51)
+
+---
 </details>
 </details>
 
@@ -18525,6 +21023,46 @@ When sarvESvaran is united with periya pirAtti, both bhUdhEvii and neeLAdhEvi wo
 
 *svApadhESam* (distinguished meaning): Since AzhwAr cannot sustain himself without attaining sarvESvaran, he has to be consoled by pointing to events which take place nearby, which may not be true.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+As the heroine is already distressed by the sound of the sea, the monsoon rain begins and increases her suffering. Her companion therefore tries to confuse her about the season, inventing an elaborate explanation so that she will not recognize the rain as the arrival of the rainy season. The commentator praises the incomparable poetic sweetness with which Āḻvār constructs such “confusion of time.”
+
+**Tamil Mūlam**
+
+அழைக்கும் கருங்கடல் வெண்டிரைக்கைக் கொண்டுபோய், அலர்வாய்  
+மழைக்கண் மடந்தை யரவணையேற, மண்மாதர் விண்வாய்  
+அழைத்துப் புலம்பி முலைமலை மேனின்றும் ஆறுகளாய்  
+மழைக்கண்ண நீர், திருமால் கொடியானென்று வார்கின்றதே.
+
+**IAST Transliteration**
+
+aḻaikkum karuṅ-kaṭal veṇ-ṭiraik-kai koṇṭu pōy, alar-vāy  
+maḻaik-kaṇ maṭantai aravaṇai ēṟa, maṇ-mātar viṇ-vāy  
+aḻaittup pulampi mulai-malai mēl-niṉṟum āṟukaḷāy  
+maḻaik-kaṇṇa nīr, tirumāl koṭiyāṉ eṉṟu vārkiṉṟatē.
+
+**English Translation of the Pāsuram**
+
+The dark ocean calls the young Lady of the Lotus, she of cool rain-like eyes, takes her by its white wave-hands, and leads her away to mount the serpent-bed. Seeing this, the Earth-maiden cries out through the mouth of the sky and laments, “Tirumāl is cruel!” From the mountains that are her breasts, her rain-tears stream down as rivers.
+
+**English Translation of the Commentary**
+
+The companion tells the heroine: “Do not be distressed thinking, ‘Alas, the rainy season has arrived and the rain is falling.’ This is not seasonal rain at all. You said that the sea was harming you; it does not harm only you. It has even injured Bhū-devī, who is greater than you.”
+
+The dark ocean, she imagines, maliciously desires that only its own daughter Śrī should enjoy the Lord. It causes Ādiśeṣa to remain in its middle and tries to fix the Lord there upon the serpent couch, drawing him away from earthly shrines such as Śrīraṅgam. Then it calls its daughter, the maiden who dwells in the lotus, to join him. Śrī, whose rain-like eyes reveal her compassion and desire that everyone should share in the Lord, hesitates: “How can I travel over these rising and falling waves?” The ocean insists, turns its white waves into hands, takes hold of her, and gently conducts her to the serpent-bed.
+
+When Bhū-devī sees this, she cries: “How can an insentient natural body such as the ocean act with such partiality? What hatred does it bear toward me? But why blame the sea alone? Why did Tirumāl himself leave this place and go lie down there merely because the ocean asked him? It is more fitting to say that Tirumāl is the cruel one.” She therefore calls out his name through the vast mouth of the sky and weeps. Her breasts are the mountains of the earth; her tears fall upon them and run down as rivers. What you see as monsoon rain, the companion says, is only Bhū-devī's weeping.
+
+Why is the ocean called “dark”? Water is naturally colourless or whitish, and elsewhere the ocean may be said to become dark because the radiance of the blue Lord spreads through it. But that explanation is awkward here because the verse immediately calls its waves white. The elders therefore say that deep water simply appears dark; alternatively “dark” can convey vastness or intensity. The ocean in question is especially the Milk Ocean. Some read *tiraikkē koṇṭu pōy*, “taking her precisely to the waves,” a reading congenial to the older commentary. If so, *pōy* is understood in an altered participial sense, “having gone/so as to go.” In *alar-vāy* and *viṇ-vāy*, *vāy* functions locatively, “in the lotus,” “through the sky.”
+
+A theological objection naturally arises: Śrī, Bhū, and Nīlā are famously united without rivalry in enjoying the Lord; indeed Śrī regards Bhū and the others as her own limbs. How then can Bhū be represented as lamenting that Śrī is taken to him? Different ācāryas supplied different solutions. Āḷavandār is said to have explained Bhū's complaint as: “Why take this delicate lotus-maiden out into the middle of the sea, making her tremble in the water? I myself would gladly lie down and serve as the bed.” Earlier teachers explained that Bhū laments because she is unable to assist Śrī's enjoyment by serving as sandal paste, flowers, or other accessories.
+
+Bhaṭṭar, however, offered an even simpler dramatic explanation. There is actually no real reason for Bhū to lament. Precisely because the story is implausible, the companion invents it. If the suffering heroine pauses to think, “That cannot possibly be right,” her attention will be diverted for a moment from the agony of separation. What if she rejects the story and concludes, “No, this really is the rainy season”? Even that conclusion requires some thought. The companion is satisfied if the heroine can endure for as long as she is occupied in examining the explanation. This is the point of the elaborate *kāla-mayakku*, the deliberate confusion of the season. (52)
+
+---
 </details>
 </details>
 
@@ -18720,6 +21258,48 @@ It is due to the connection between the cause of her disease \[sarvESvaran\] and
 *svApadhESam* (distinguished meaning): This pAsuram brings out AzhwAr’s belief that contact with other deities will be the cause of destruction of one’s existence and contact with any material which has even a remote connection with sarvESvaran will be the cause for one’s existence
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The rain is in fact falling, so the heroine can no longer remain outside. She enters the house with her mother and companions, rejects all their attempts to confuse her about the season, and experiences each instant as an age. Everyone now tries to find some remedy. Some consider offerings to other deities, but the intimate companion remembers the heroine's earlier words about fragrant tulasī being an ally and insists that only something connected with the Lord's tulasī can cure this disease.
+
+**Tamil Mūlam**
+
+வாராயினமுலையாளிவள் வானோர் தலைமகனாம்  
+சீராயின தெய்வநன்னோயிது, தெய்வத் தண்ணந்துழாய்த்  
+தாராயினும் தழையாயினும் தண்கொம்பதாயினும் கீழ்  
+வேராயினும் நின்ற மண்ணாயினும், கொண்டு வீசுமினே.
+
+**IAST Transliteration**
+
+vār-āyiṉa mulaiyāḷ ivaḷ vāṉōr talaimakaṉām  
+cīr-āyiṉa teyva-nan-nōy itu, teyvat taṇṇan-tuḻāyt  
+tār āyiṉum taḻai āyiṉum taṇ-kompatu āyiṉum kīḻ  
+vēr āyiṉum niṉṟa maṇ āyiṉum, koṇṭu vīcumiṉē.
+
+**English Translation of the Pāsuram**
+
+This girl, whose breasts have grown to fill the binding cloth, suffers from a good divine illness - an illness caused by the glorious God who is Lord of the celestials. Therefore bring and cast upon her anything at all from that God's cool, lovely tulasī: whether the garland, a leaf, a fresh twig, the root below, or even the earth that clings where the root stood.
+
+**English Translation of the Commentary**
+
+The companion observes that the girl's breasts have now developed fully enough to fill the breast-band. “Alas,” she thinks, “the season of this awakened womanhood is passing while she remains separated from her husband.” Yet the illness is not caused by some angry minor deity. Its object and cause is the true Lord, the ruler of the nitya-sūris, the very embodiment of auspicious qualities. It is therefore a “good disease,” one that everyone ought to desire.
+
+This divine Lord is not like lesser deities who demand terrifying offerings and bloody sacrifices. He is supremely accessible. Nor is any difficult treatment required for the disease produced by love of him. Anything, however small, that belongs to the tulasī fortunate enough to adorn his divine body can cure it: a whole garland, a single leaf, a cool twig, the root, or even a little soil adhering to the root.
+
+The commentator recalls ritual authorities concerning offerings of tulasī to Vāsudeva, including a verse of the following sense:
+
+> **ṣaṭ-patrāṃ vā catuṣ-patrāṃ tulasī-mañjarīṃ haret |  
+> śuṣkaṃ paryuṣitaṃ vāpi kāṣṭhaṃ vā tulasī-dalam |  
+> arcane vāsudevasya lakṣa-koṭi-guṇaṃ bhavet ||**
+>
+> “Whether it has six leaves or four, one may offer a cluster of tulasī; whether dried or withered, whether a twig or a leaf - in the worship of Vāsudeva it yields merit multiplied by hundreds of thousands and crores.”
+
+Such statements, preserved in compilatory works such as the *Ratnākara*, support the idea that anything associated with tulasī is sacred and efficacious. Accordingly, even soil from its root can cool the heroine's fever of separation. (53)
+
+---
+</details>
 </details>
 
 ## ०५४ वीशुञ्जिऱकाऱ् पऱत्तिर्,
@@ -18880,6 +21460,48 @@ The vyAkyAthA explains the SlOkam 40-3 in SrI rAmAyaNam sundhara kANdam “*yath
 
 *svApadhESam* (distinguished meaning): AzhwAr is conveying his distress in separation to sarvESvaran’s divine heart through the mode of sending messengers.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Following the companion's advice, they bring a little tulasī that has received the fragrance of the Lord's body, and the heroine gains some relief. She then sees bees flying from its blossoms, recalls her earlier image of bees around the pearl-garland of the Lord of heaven, and instructs them how to act as messengers.
+
+**Tamil Mūlam**
+
+வீசுஞ் சிறகால் பறத்திர், விண்ணாடு நுங்கட்கெளிது  
+பேசும் படியன்ன பேசியும் போவது, நெய்தொடுவுண்டு  
+ஏசும் படியன்ன செய்யும் எம்மீசர் விண்ணோர் பிரானார்  
+மாசின் மலரடிக்கீழ், எம்மைச் சேர்விக்கும் வண்டுகளே!
+
+**IAST Transliteration**
+
+vīcuñ ciṟakāl paṟattir, viṇṇāṭu nuṅkaṭku eḷitu;  
+pēcum paṭi aṉṉa pēciyum pōvatu, ney toṭuv-uṇṭu  
+ēcum paṭi aṉṉa ceyyum em īcar viṇṇōr pirāṉār  
+mācil malar-aṭikkīḻ, emmaic cērvikkum vaṇṭukaḷē!
+
+**English Translation of the Pāsuram**
+
+O bees who will unite me beneath the stainless lotus-feet of our Lord, the benefactor of the celestials - he who, stealing and eating butter, performs deeds that make people revile him! You fly with beating wings; the heavenly realm is easy for you to reach. Before you go, tell me also something of the manner in which you intend to speak there.
+
+**English Translation of the Commentary**
+
+“O bees! You came here seated among the tulasī blossoms and now fly about beating your wings. From the sight of you it is certain that even Paramapada is easy for you to reach. It is also clear that you intend to unite me with the Lord of the nitya-sūris. But tell me what exactly you plan to do.”
+
+Will they unite her with his feet in his transcendent condition as Lord of heaven? Or will they bring her to the same Lord in his condition of supreme accessibility, the Kṛṣṇa who thrust his arms deep into butter-pots, stole and ate the butter, and performed countless deeds that caused both loving cowherd women and hostile persons such as Śiśupāla to shower him with reproaches? He is at once the ruler within all beings and the child who makes himself available to their scolding.
+
+“If you intend to take me all the way to the heavenly realm, that journey is easy for you because you possess wings. I, without wings, cannot simply follow. Better, perhaps, that the Lord in whom supremacy and accessibility are both complete should come here, as he once came among the cowherd women, and be my Lord here also. If you will speak in a way suitable to that end, tell me beforehand what you are going to say. Merely hearing and tasting the sweetness of your message will console me. And if your plan is indeed to take me there, explain how one without wings is to reach that place.”
+
+Some do not connect these bees literally with the tulasī brought in the previous pāsuram; they take them simply as bees that happen to appear before the heroine in daylight, as in other messenger-poems. *Paṟattir* is a second-person plural present verb, “you are flying.” “Stainless lotus-feet” may imply that the feet would “wilt” if made to travel from there to here, so the bees wisely plan to take her to them instead. It is also wondrous that the feet of the one who stole and ate butter remain “stainless.” More importantly, they are free from the stain of partiality: they do not accept one dependent and reject another.
+
+She may tell the bees to say that she believes his feet to be thus impartial and stainless. Even if she herself has uttered reproachful words about him, those should not necessarily be reported as abuse. If, however, he takes even such reproaches as a form of intimate enjoyment, the bees may mention them. In any case, because the bees seem spontaneously intent upon finding a way to unite her with him, she asks that they confer with her before departing: what will they say, what should she ask them to say, and how might he answer? Discussing these things itself gives relief to her mind.
+
+The *svāpadeśa* concerns the ācāryas who unite dependants with the Lord's feet. “You possess the two beating wings of *jñāna* and *anuṣṭhāna*, knowledge and proper conduct; therefore the heavenly realm is easy for you.” A traditional statement is recalled to the effect that after establishing knowledge in a worthy recipient the teacher may cast off the body. In other words, what must be taught to those who follow should be taught before the ācārya departs. It is true that mere connection with the ācārya may itself be sufficient to bring the disciple to the Lord, since the Lord acts in accordance with the teacher's wish - as expressed in the idea that Raṅganātha grants even his own supreme abode in obedience to the ācārya's command. Yet if the teacher also speaks and transmits the knowledge, that wisdom remains useful to later generations and enables the world repeatedly to be uplifted.
+
+Thus the pāsuram praises both *ācārya-niṣṭhā* and the responsibility of those established in it to spend the rest of life fruitfully after attaining knowledge. Grammatically *pōvatu* can have an optative force, “you should go.” An alternative construal is: “O bees, your speaking in just that manner and then going will itself unite us beneath his lotus-feet,” in which case *cērvikkum* is the principal finite verb. (54)
+
+---
 </details>
 </details>
 
@@ -19046,6 +21668,50 @@ Oh beetles! I am going to tell you all, who are drinking honey from flowers whic
 
 *svApadhESam* (distinguished meaning): SrIvaishNavas enjoy the auspicious qualities of sarvESvaran in his para, vyUha, vibhava etc forms (sarvESvaran in paramapadham, in thiruppARkadal, in incarnations etc). They are asked “Among all the qualities which you enjoy there, have you seen any quality similar to the one that AzhwAr has?” In other words, the greatness of *bhAgavatha* (follower of sarvESvaran) is higher than that of *bhagavAn* (sarvESvaran). vyAkyAthA quotes from thaiththirIya upanishath nArAyaNavalli “*ambasyapArE bhuvanasya madhyE nAkasya prushtE*” wherein *ambasya* is taken as being equivalent to vyUham, *bhuvanasya* is taken as being equivalent to vibhavam and archchai, and *nAkasya* is taken as being equivalent to param. These are the three different types of flowers mentioned in the first line.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The preceding pāsuram praised the heroine while addressing the bees. Here the hero's own love and inability to endure separation are brought out. True aesthetic relish requires that love exist on both sides.
+
+**Tamil Mūlam**
+
+வண்டுகளோ வம்மின் நீர்ப்பூ நிலப்பூ மரத்திலொண்பூ  
+உண்டு களித்துழல்வீர்க் கொன்றுரைக்கியம், ஏனமொன்றாய்  
+மண்துகளாடி வைகுந்தமன்னாள் குழல் வாய் விரைபோல்  
+விண்டுகள் வாரும் மலருளவோ, நும் வியலிடத்தே.
+
+**IAST Transliteration**
+
+vaṇṭukaḷō vammiṉ, nīr-p-pū nila-p-pū marattil oṇ-pū  
+uṇṭu kaḷittu uḻalvīrkku oṉṟu uraikkiyam: ēṉam oṉṟāy  
+maṇ-tuḷ āṭi, vaikuṇṭam aṉṉāḷ kuḻal-vāy virai pōl  
+viṇṭukaḷ vārum malar uḷavō, num viyal-iṭattē?
+
+**English Translation of the Pāsuram**
+
+O bees, come here! You wander rejoicing, drinking from flowers of the water, flowers of the ground, and lovely flowers high on trees. I will tell you one important thing. In all the wide region through which you roam, is there any blossom that opens and pours fragrance like the scent from the hair and mouth of that maiden who is like Vaikuṇṭha - she for whose sake he once became the unique Boar and bathed himself in the dust of the earth?
+
+**English Translation of the Commentary**
+
+The bees taste lotus and other aquatic flowers; jasmine, mullai, creepers, and ground-flowers; and beautiful blossoms high on trees, untouched by dirt. They drink whatever honey they please and wander in delight as though no pleasure could exceed it. The speaker calls them over and gently mocks them: “Why remain like frogs in a well? I have experienced a fragrance that you will never find among all these flowers.”
+
+The heroine is compared to Vaikuṇṭha itself. The Lord regards Vaikuṇṭha as supremely delightful because enjoyment there is limitless, and the nitya-sūris likewise regard it as the highest realm. Yet once, out of extraordinary concern for Bhū-devī when she lay covered in mire, he became the Boar - a form that did not shrink from mud or water - and raised her. The verse imaginatively suggests that he acted so because a heroine equal in excellence to his own Vaikuṇṭha was destined to appear here. No woman surpasses her. The natural fragrance of her hair and the scent that flows from her lotus-face when her coral mouth opens are evidence enough. “If you ever taste a fragrance like this, your attachment to ordinary flowers will disappear of itself.”
+
+Who is speaking to the bees? The preferred reading is the hero. The poetic situation is *nalam pārāṭṭu*, praise of the heroine's excellence. Standing at some distance and hesitating to address her directly, the hero speaks instead to nearby bees so that his love may become known to her. Since the hero of Parāṅkuśa Nāyaki is the Lord himself, why does he say “the Boar who played in the earth-dust” in the third person rather than “I”? He simply speaks of himself indirectly, just as the Gītā can say, “The Lord dwells in the heart of all beings ... seek refuge in him,” though the speaker is that very Lord.
+
+Another possibility is that, just as the heroine sends bees as messengers, the hero also sees bees on his side and sends them toward her. When they linger among flowers instead of departing, he tells them that the mission will bring them a profit greater than ordinary honey. Or these may be the very bees previously sent by the heroine; the hero finds them still wandering among flowers and rebukes them: “If you came to me and delivered her message, that would be service to another; if you stayed near her and enjoyed her fragrance, that would at least be your own great benefit. You do neither, but wander meaninglessly elsewhere.” A further possibility is that the hero's companions, seeing the bees slow to depart and wishing to console him, themselves urge the insects to hurry by describing the immense reward awaiting them in the heroine's presence.
+
+If the previous pāsuram is taken to imply that the hero has already come, united, and then separated again, this pāsuram may instead be situated just before union, when he reveals his love for her indirectly. The phrase *maṇ-tuḷ āṭi* should be read in light of the elders' explanation: Varāha “trampled this whole earth with his divine feet and, in proud affection, covered his entire body with its dust.” Others say that the whole earth looked like a mere particle of dust upon his tusk, emphasizing the immensity of his form. *Āṭi* means “he who played/bathed”; being covered in earth-dust was like bathing for him.
+
+The comparison of the heroine with Vaikuṇṭha occurs repeatedly in this Prabandham; indeed, the whole of Vaikuṇṭha does not fully equal her. *Kuḻal-vāy-virai* may refer to fragrance in the hair, with *vāy* functioning relationally, or to the actual mouth. “Flowers that open and pour forth” then evokes both the perfume released when she lets down her hair and the stream of sweet words that flows when her coral mouth opens. *Viyal* means breadth or vast expanse; the elders also allow the sense “wondrous region.”
+
+The doctrinal *svāpadeśa* teaches that the relish of experiencing the devotees (*bhāgavata-anubhava*) exceeds even the relish of experiencing Bhagavān directly. The three classes “water-flower, ground-flower, lovely tree-flower” are also interpreted symbolically. They can represent divine manifestations in the waters, on earth, and in the highest heaven, recalling the Vedic sequence **ambhasya pāre, bhuvanasya madhye, nākasya pṛṣṭhe**, “beyond the waters, in the midst of the world, on the summit of heaven.” The “tree” can be the Vedic tree itself, whose supreme blossom is Paravāsudeva, the source of all manifestations.
+
+Another extended interpretation sees “water-flowers” as the *vibhava* incarnations that arise and disappear like a flowing stream and are taught in Itihāsa and Purāṇa; “ground-flowers” as the *arcā* manifestations installed according to the Pāñcarātra; and the “lovely flower on the tree” as Paravāsudeva, the indwelling and transcendent Lord taught by the Vedas. Higher in experiential sweetness even than these scriptural flowers are the Divya Prabandhams that pour ever-fresh honey whenever the flute-like divine mouth of Āḻvār - “the maiden like Vaikuṇṭha” - opens. (55)
+
+---
 </details>
 </details>
 
@@ -19231,6 +21897,43 @@ The friend asks her as to what happened further? . . . .
 *svApadhESam* (distinguished meaning): AzhwAr describes that he survived due to the knowledge of sarvESvaran’s auspicious qualities. thaiththirIya upanishath Anandhavalli says *Anandham brahmaNO vidhvAn nabibhEthi kuthaSchana* – one who knows about the joyfulness of brahmam (sarvESvaran) does not fear anything.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+After suffering continuously up to the point of sending bees as messengers, the heroine is seen to enjoy a brief interval of relief. Her companion is astonished, and the heroine explains the reason. The “cool southern breeze” can be understood as a veiled reference to the hero himself; or, because a breeze would not be cooling during separation unless the hero had been in contact with it, the description itself implies his nearness or recent union. If, as in the preceding pāsuram, the hero has come close but is not yet visible, the wind that has touched him consoles her. This resembles Rāma's words, **vāhi vāta yataḥ kāntā**, “O wind, blow from the place where my beloved is,” because a wind that has touched Sītā becomes favourable to him.
+
+**Tamil Mūlam**
+
+வியலிடமுண்ட பிரானார் விடுத்த திருவருளால்  
+உயலிடம் பெற்றுய்ந்தம் அஞ்சலந்தோழி!, ஓர் தண் தென்றல் வந்து அயலிடையாருமறிந்திலர் அம்பூந்துழாயின் இன் தேன்  
+புயலுடை நீர்மையினால், தடவிற்றென் புலன்கலனே.
+
+**IAST Transliteration**
+
+viyal-iṭam uṇṭa pirāṉār viṭutta tiruvaruḷāl  
+uyal-iṭam peṟṟu uyntam; añcalam tōḻi! ōr taṇ-teṉṟal vantu  
+ayal-iṭai yārum aṟintilar; am-pūn-tuḻāyiṉ in-tēṉ  
+puyal-uṭai nīrmaiyiṉāl, taṭaviṟṟu eṉ pulaṉ-kalaṉē.
+
+**English Translation of the Pāsuram**
+
+By the sacred grace sent forth by the Lord who swallowed the vast worlds, we have obtained room to survive and are saved. Fear not, my companion! A unique cool southern breeze came; no one nearby perceived it. Taking on the nature of a rain-cloud, it bathed my senses and my ornaments in the sweet honey of his beautiful flowering tulasī.
+
+**English Translation of the Commentary**
+
+“The Lord protected the vast worlds in his own belly even during the danger of dissolution; will such a Lord abandon us now? We once begged, ‘O Lord of Śrīraṅgam, grant grace before the bird begins to peck and disturb the tulasī.’ In accordance with that request he has now sent his grace. Once an opportunity for survival has appeared, we may say that we are already saved. The fear that he will not show compassion has disappeared.”
+
+What form did that grace take? The Lord of Śrīraṅgam sent to her the breeze that normally serves and refreshes his own divine body. Through contact with him, his beautifully blossoming tulasī, and the honey flowing from it, the breeze became uniquely cool. It carried that sweetness to the heroine and poured it over her like a rain-cloud. Her senses, which had been exhausted, were gently revived, and even the bangles and other ornaments that had been on the point of slipping away were restored to their place.
+
+The breeze did not touch anyone else and did not allow others even to perceive the sweetness it carried. Such is the nature of personal grace: it can occur without others knowing it and cannot necessarily be appropriated by another. A wind not sent by him and not sanctified by contact with his body could never have become so cooling and beneficial in the midst of separation.
+
+“Fear not, companion!” can also mean: “There is no need for either of us to fear.” The commentator invokes the sentiment **ekaṃ duḥkhaṃ sukhaṃ ca nau**, “our sorrow and happiness are one.” Because heroine and intimate companion share one joy and one grief, the heroine's relief removes the companion's fear as well.
+
+The Upaniṣadic teaching **yam evaiṣa vṛṇute tena labhyaḥ; tasya eṣa ātmā vivṛṇute tanūṃ svām** is recalled: “He is attained by the one whom he himself chooses; to that person this Self reveals his own form.” The pāsuram thus teaches that the Lord manifests himself to devotees, grants grace, and leads them gradually from one stage of rescue to the next. (56)
+
+---
+</details>
 </details>
 
 ## ०५७ पुलक्कुण्डल प्पण्डरीकत्त
@@ -19386,6 +22089,53 @@ The eyes of the *nAyaki* which appear to be battling each other, present on her 
 
 *svApadhESam* (distinguished meaning): SrIvaishNavas were fully engaged with AzhwAr’s *SrIvaishNavaSrI* (wealth of AzhwAr’s service). They could not be retrieved even by showing them matters relating to sarvESvaran. This pAsuram depicts such a position of SrIvaishNavas, who remained just like madhurakavi AzhwAr who said as in kaNNinuN siRuththAmbu 2 “*dhEvumaRRaRiyEn*” (I do not know of any deity other than nammAzhwAr). They will take a liking to matters relating to sarvESvaran only because AzhwAr liked them, just like the saying *bhavatha: paramOmatha:.*
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+In ordinary love it is natural that a heroine should think constantly of her hero, since fidelity requires it. But why must the hero suffer equally for her? Could he not remain with another wife and forget the first heroine? The hero's intimate male companion attempts to dispel his grief in this way. The hero replies: “I am overpowered by her beauty. Had you been present when the cause of my condition first arose, you would not now question me.” The commentator compares this with Hanumān's initial wonder at Rāma's intense grief on Ṛśyamūka and with Hanumān's later realization, after seeing Sītā in Aśokavana, that Rāma's continued life without her was itself astonishing:
+
+> **duṣkaraṃ kurute rāmo hīno yad anayā prabhuḥ |  
+> dhārayaty ātmano dehaṃ na duḥkhenāvasīdati ||**
+>
+> “Rāma performs something exceedingly difficult: though deprived of her, the Lord still sustains his body and does not sink beneath his grief.”
+
+To understand the justice of the hero's love, one must see both lovers - and more clearly still, see them exchanging love with one another. The pāsuram is thus spoken by the hero to his companion.
+
+**Tamil Mūlam**
+
+புலக்குண்டலப் புண்டரீகத்த போர்க்கொண்டை, வல்லியொன்றால்  
+விலக்குண்டுலாகின்று வேல்விழிக்கின்றன, கண்ணன் கையால்  
+மலக்குண்டமுதஞ் சுரந்த மறிகடல் போன்றவற்றாற்  
+கலக்குண்ட நான்று கண்டார், எம்மை யாரும் கழறலரே.
+
+**IAST Transliteration**
+
+pulak-kuṇṭalap puṇṭarīkattu pōr-keṇṭai, valli oṉṟāl  
+vilakkuṇṭu ulākiṉṟu vēl viḻikkiṉṟaṉa; kaṇṇaṉ kaiyāl  
+malakkuṇṭu amutañ curanta maṟi-kaṭal pōṉṟu avaṟṟāl  
+kalakkuṇṭa nāṉṟu kaṇṭār, emmai yārum kaḻaṟalarē.
+
+**English Translation of the Pāsuram**
+
+Within that round, sense-enchanting lotus are two battling *keṇṭai* fish. Kept apart by a single creeper, they move outward and flash like spears. When those eyes threw me into turmoil, I became like the surging ocean churned by Kṛṣṇa's hand until nectar poured forth. Anyone who had seen me at that moment would never reproach me now.
+
+**English Translation of the Commentary**
+
+The heroine's face is presented as a complete metaphor. There is a round lotus so beautiful in colour, coolness, taste, fragrance, and charm that it captures all the senses. Within it are two *keṇṭai* fish seeming to fight each other. A single slender creeper stands between them and prevents them from joining battle, so the fish stretch outward on either side and their glances become sharp like spear-points. The lotus is the face, the two fish are the eyes, and the creeper between them is the nose. The hero says: “The instant those spear-like eyes struck me, I was thrown into confusion. Had you seen me then, you would have concluded that such bewilderment was entirely fitting.”
+
+The commentary recalls the scriptural theme that the Lord himself becomes overcome by Śrī's glance. The point to the male companion is: “Perhaps until now you have been so strict about not looking at another woman that you have never actually seen her face. Had you seen these eyes, you would understand why I am helpless.”
+
+Some gloss *pulak-kuṇṭalam* as “possessing beautiful earrings,” but because the whole description deliberately avoids directly naming face, nose, and eyes, preferring a sustained metaphor, the elders favour taking *kuṇṭalam* here in the basic sense “round.” The two eyes spread on either side of the nose exactly like fish restrained from fighting by a creeper. Their glances pierce like spears; by those glances the hero becomes agitated like the ocean churned by Kṛṣṇa.
+
+The image of “nectar pouring forth” adds a spiritual suggestion. The ocean's thorough agitation was not pointless: it enabled nectar to emerge and become available for the devas, those of divine disposition. Likewise, because the Lord allowed himself to become compliant toward Parāṅkuśa Nāyaki, the nectar of the Divya Prabandhams emerged for everyone to enjoy and thereby save the world. Thus the Lord avoids the reproach that he created the world only to abandon it.
+
+A more elaborate *svāpadeśa* is also given. The “round field” can be the heart-lotus containing both awareness and ignorance, including the coiled power of māyā. The two *keṇṭai* are Īśvara and jīva, apparently in conflict through claims such as “you are mine” and “I am my own.” The single creeper that separates and redirects this conflict is the creeper of devotion sprouting through previously accumulated, perhaps unrecognized, merit. Through hearing, reflection, and the other disciplines, the hostile karmas are removed. The “eyes” then become the Lord's gracious resolve, *darśana-samānākāra-jñāna*, or alternatively *prapatti*, by which the relation between jīva and Lord is rightly established.
+
+Thus the Lord entered Āḻvār's vision and caused the hymns to arise in such a form that knowledge of reality, the saving means, and the highest experience available in embodied life could all be understood even by women, Śūdras, and those otherwise excluded from formal Vedic learning - indeed even by sceptics. (57)
+
+---
 </details>
 </details>
 
@@ -19550,6 +22300,66 @@ The vyAkyAthA cites the reference of bhagavath gIthA 7-16 “*Artha: jigyAsu art
 **ennO ingu aLakkinRadhE** – Will anyone measure if the entity to be measured is extremely small and the entity, which is measuring it, is too large? Thus, the opinion here is that since the people to be protected are very small, he stood as if he has nothing to do.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The heroine now reflects on Trivikrama. He once grew beyond measure and, under the pretext of “measuring,” took the whole universe as his own. Why then does such a Lord measure out his grace so sparingly to her?
+
+**Tamil Mūlam**
+
+கழறலமொன்றே நிலமுழுதாயிற்று, ஒருகழல்போய்  
+நிழறர வெல்லாவிசும்பும் நிறைந்தது, நீண்ட வண்டத்து  
+உழறலர் ஞானச்சுடர் விளக்காய் உயர்ந்தோரை யில்லா  
+அழறலர் தாமரைக் கண்ணன், என்னோ இங்களக்கின்றதே.
+
+**IAST Transliteration**
+
+kaḻal-talam oṉṟē nilam muḻutu āyiṟṟu; oru kaḻal pōy  
+niḻal tara ellā vicumpum niṟaintatu; nīṇṭa aṇṭattu  
+uḻaṟalar ñāṉac-cuṭar viḷakkāy, uyarntōrai illā  
+aḻaṟalar tāmarai-k-kaṇṇaṉ, eṉṉō iṅku aḷakkiṉṟatē?
+
+**English Translation of the Pāsuram**
+
+One sole of his foot became the whole earth; the other foot went upward and filled all the heavens, spreading shade beneath. In the vast universe he stands as the lamp that illumines the roaming radiance of knowledge, with none above him; his eyes are lotuses blossoming from deep, fertile mire. What is this, then, that such a Lord is “measuring out” so narrowly here to me?
+
+**English Translation of the Commentary**
+
+The moment Mahābali granted the request for three steps, the Lord's intention flashed forth. One sole expanded so completely that it included not merely the place where the other foot had stood but the whole surface of the earth. At that very instant the other foot traversed the cosmic shell and spread through all the upper worlds. Thus it became literally true that every being lives in the shade of his feet.
+
+A traditional verse praises that shade:
+
+> **vāsudeva-taru-cchāyā nātiśītā na gharmadā |  
+> aṅgāra-śamanī sā hi kimarthaṃ na niṣevyate ||**
+>
+> “The shade of the tree that is Vāsudeva is neither excessively cold nor heat-producing; it extinguishes burning embers. Why should one not seek it?”
+
+The commentary understands the shade as removing threefold suffering - sorrows arising from heavenly or supernatural causes, from earthly causes, and from hellish conditions - or, under another theological mapping, the deficiencies associated with lesser goals such as worldly sovereignty and isolated self-experience, as well as the misery of hell.
+
+Another celebrated description of Rāma is invoked:
+
+> **nivāsa-vṛkṣaḥ sādhūnām āpannānāṃ parā gatiḥ |  
+> ārti-bhañjanaḥ śrīmān yaśasaś caika-bhājanam ||**
+>
+> “He is the sheltering tree of the good, the supreme refuge of those in distress, the destroyer of affliction, the possessor of Śrī, and the sole abode of glory.”
+
+The Lord stands like a vast tree beneath which all may dwell, spreading his immeasurable radiance throughout the sky. Periyavāccāṉ Piḷḷai's explanation of the Rāma verse is rehearsed at length. Tārā could say that Vāli had not obtained residence under Rāma's shelter because Vāli was not a *sādhu*. Even if some argue that Vāli too worshipped the Supreme, the phrase “supreme refuge of those in distress” specifies a person who has become *ārta*, one who cries out for deliverance. Vāli had suffered danger from his brother but had not become such a helpless seeker of refuge. If asked whether he could not seek another protector, the answer is that Rāma, the *śrīmān* who is the unique abode of glory, has no equal capable of overcoming him.
+
+The commentator notes that the four classes of Gītā devotees are here effectively grouped into three. “Sheltering tree of the sādhus” refers especially to the *jñānin* or mature contemplative; “supreme refuge” can be connected with the seeker of isolated self-realization; and “destroyer of the distress of those in trouble” embraces the *ārta* and *arthārthī*, those who seek relief and worldly benefit. Thus the fame of bestowing every kind of fruit belongs ultimately to this Lord alone.
+
+He alone is truly *Śrīmān*, because Periya Pirāṭṭi remains inseparably with him and causes him both to empower lesser deities to grant limited benefits and to protect all who seek him in every matter. As Rāma, he was the “sheltering tree” cultivated by Daśaratha, entered the forest for the sake of endangered sages, became refuge for the distressed Sugrīva, was destined to recover Sītā, and would destroy Rāvaṇa and establish righteous royal rule. All these are aspects of his unique glory.
+
+As Trivikrama he spread everywhere as pure radiance. Brahmā offered water to his raised foot; that water later came to rest upon Śiva's head, thereby showing that there is no higher deity. Yet he did not merely touch the worlds with his body and feet. His long, broad lotus-eyes - like lotuses springing from deep, water-filled, fertile mud, in the Upaniṣadic image *kapyāsaṃ puṇḍarīkam* - also cast unlimited grace upon them.
+
+This is the heroine's complaint: “He touched everything with those immeasurable feet and glanced upon everyone with those immeasurable eyes. Why then does he not touch me or look at me? Why is his grace, which knew no limit there, measured and rationed here?” One can also take *eṉṉō ... aḷakkiṉṟatē* as an exclamation of wonder: if his two feet themselves occupied the two great regions, what remained outside the place where he stood for him still to “measure”? That everything was measured in only two steps is itself astonishing.
+
+*Nīṇṭa aṇṭattu* may also refer upward to limitless Paramapada, where he shines as a mass of light including the nitya-sūris within his sovereign radiance. The Lord who once measured and blessed all worlds with his feet now pervades the knowledge of all blossoming jīvas as the lamp that illumines their cognitive light, standing as supreme Emperor of the devas and bestowing his glance. This present form of “measuring” - illuminating all beings through Āḻvār - is beyond speech and can itself be regarded as the greatest act of grace.
+
+This pāsuram may also be linked with the preceding one and taken as the mother's speech. (58)
+
+---
+</details>
 </details>
 
 ## ०५९ अळप्परुन्तन्मैय ऊऴियङ्कङ्गुल्,
@@ -19713,6 +22523,45 @@ What is the reason for the mother saying that it is her sin which is the reason 
 *svApadhESam* (distinghished meaning) – this refers to the words of SrIvaishNavas who speak of the distress of separation caused by the incongruence of the connection and knowledge of true nature of AzhwAr with the time suitable for enjoyment.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Unable to bear the heroine's incapacity to endure the night, her mother speaks.
+
+**Tamil Mūlam**
+
+அளப்பரும் தன்மைய ஊழியங்கங்குல், அந்தண்ணந்துழாய்க்கு  
+உளப்பெருங்காதலின் நீளியவாயுள, ஓங்குமுந்நீர்  
+வளப்பெருநாடன் மதுசூதனனென்னும், வல்வினையேன் தளப்பெரு நீண் முறுவல், செய்ய வாய தடமுலையே.
+
+**IAST Transliteration**
+
+aḷapparum taṉmaiya ūḻiyam kaṅkul, am taṇṇan-tuḻāykku  
+uḷap-perum kātaliṉ nīḷiyavāy uḷa; ōṅku mun-nīr  
+vaḷap-peru nāṭaṉ madhusūdanaṉ eṉṉum, val-viṉaiyēṉ  
+taḷap-peru nīḷ-muṟuval, ceyya-vāy taṭa-mulaiyē.
+
+**English Translation of the Pāsuram**
+
+The nights have become immeasurable - harsher even than a cosmic age - and stretch longer than the vast love in her heart for his lovely cool tulasī. My broad-breasted daughter, with her long flower-petal smile and red mouth - alas, the daughter of sinful me - keeps saying only, “Madhusūdana, Lord of the rich great land ringed by the swelling threefold waters!”
+
+**English Translation of the Commentary**
+
+Trivikrama's feet expanded so greatly that one might ask what meaning “measuring the worlds” could still have. Yet even those immeasurable feet cannot measure this night. He measured space; why has he not descended to measure time? If he had measured time as well, his foot-contact should be found even in this night. Because no trace of his feet appears in the heroine's long, cruel night, it must be beyond even his measurement - worse than a *kalpa*. One might say that he “measures” the cosmic age while lying as an infant on the banyan leaf at dissolution, but this single night seems more unbounded still.
+
+If some comparison must be found for the length of the night, it is the heroine's own love for the cool tulasī adorning his body, a love swollen by innumerable desires and imaginings. Or perhaps even that fails: the heroine herself may die and her love disappear, while the night will continue to stretch on. Only Madhusūdana, destroyer of hostile forces, can prevent it from growing further.
+
+But where is he? He is Lord of the whole rich earth encircled by surging waters. Perhaps he is occupied somewhere among the three kinds of water - flowing river-water, spring-water, and rain-water. Or perhaps, ashamed that there is one night in his own ocean-ringed realm that he cannot measure, he is hiding lest the heroine call him merely “a woman in the form of a man,” one whose prowess has failed. If only he came near her, he could destroy this one night and gain immense fame. The mother's grief is: “Who will go find him and bring him here?”
+
+Meanwhile she looks upon her daughter's delicate smile, red mouth, and fully formed breasts and laments her own karma: “Why did such a daughter have to be born to sinful me, only to suffer like this?”
+
+Several lexical notes follow. Because the consonant is doubled in *uḷap-peru*, it should be divided with *uḷam*, “heart,” not as a form of *uḷ*, “within.” *Taḷam* corresponds to Sanskrit *dala*, a flower-petal. Some derive the expression instead from a corrupted form of *taḷavu*, “jasmine.” *Muṟuval* does not refer to each tooth individually but to the collective gentle smile, hence the adjectives “great” and “long.” *Ceyya-vāy* is ordinarily “red mouth,” though some attach it to the breasts as “having beautiful tips.”
+
+If one insists on treating this as the heroine's own speech rather than the mother's, *eṉṉum* must not be made the main finite verb without supplying additional words: “I, sinful woman who say thus - alas, what are my long smile and broad breasts for?” The omission of such completing words could itself be taken as indicating that the heroine is faint and unable to finish her thought. On that reading one can reconcile her own reference to broad breasts with the mother's description in the next pāsuram of her as very young by saying that maternal affection habitually imagines even a mature daughter as a small child. Otherwise one would have to suppose that her divine madness began already in earliest childhood. (59)
+
+---
+</details>
 </details>
 
 ## ०६० मुलैयो मुऴुमुऱ्ऱुम्
@@ -19869,6 +22718,46 @@ The bosoms of this girl have not sprouted. Her locks which are dense and beautif
 *svApadhEsam* (distinguished meaning): Just as it has been mentioned in SrI rAmAyaNam bAla kANdam 18-28 “*bAlyAth prabhruthi susnigdha*:” (amiable since childhood) and thiruvAimozhi 2-3-3 ”*aRiyAkkAlaththuLLE*” (at that age when I did not know about servitude), this pAsuram speaks about how AzhwAr’s engagement with matters relating to emperumAn has always been his sustaining force.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+After hearing the girl's words, the mother is distressed that such extreme anguish should afflict one she regards as still almost a child.
+
+**Tamil Mūlam**
+
+முலையோ முழுமுற்றும் போந்தில, மொய்பூங்குழல் குறிய  
+கலையோ அரையில்லை நாவோ குழறும், கடல் மண்ணெல்லாம்  
+விலையோ வென மிளிரும் கண் இவள்பரமே பெருமான்  
+மலையோ திருவேங்கடமென்று, கற்கின்ற வாசகமே.
+
+**IAST Transliteration**
+
+mulaiyō muḻu-muṟṟum pōntila; moy-pūṅ-kuḻal kuṟiya;  
+kalaiyō araiyillai; nāvō kuḻaṟum; kaṭal maṇ ellām  
+vilaiyō eṉa miḷirum kaṇ; ivaḷ paramē, perumāṉ  
+malaiyō “tiruvēṅkaṭam” eṉṟu kaṟkiṉṟa vācakamē.
+
+**English Translation of the Pāsuram**
+
+Her breasts have not yet fully developed; her thick flower-like hair is still short; she scarcely keeps a garment at her waist; her tongue still lisps. Yet her eyes flash as though ocean and earth together would not be sufficient price for them. And the one burden of this child is the phrase she keeps learning and repeating: “The Lord's mountain - Tiruvēṅkaṭam!”
+
+**English Translation of the Commentary**
+
+Although the girl has in fact reached womanhood, the mother's overwhelming affection makes her speak as though the daughter were much younger. First she says that the breasts have only begun to rise enough to show that this is a girl rather than a boy, but have not yet developed as they should in full youth. Her affection increases and pushes the imagined age still lower: the thick, flower-like hair has not grown long enough for a hanging braid. Still more childlike, her clothes are practically in the storage chest rather than properly tied around her waist. What can the mother say? Even her tongue is unable to form adult speech and produces a child's lisp.
+
+Yet look at those eyes. They shine with such value that if the hero saw them, he would judge the entire earth surrounded by the surging ocean insufficient as their price. How has such a gaze of love appeared in one so young? Her speech matches it. When someone asks about “the Lord's mountain,” she does not give a vague answer. She repeatedly utters the very name “Tiruvēṅkaṭam,” as though contemplating all that the word Vēṅkaṭa signifies. Her pronunciation may be childish, but the object intended by her speech is unmistakable. This is itself a wonder.
+
+The commentary then offers another way to understand the maternal exaggeration. Perhaps the mother means not merely that the girl *seems* young now, but that this very condition existed from her earliest childhood. “What wonder is there in her speaking with such love now? Even when her breasts had not begun to develop at all, when her hair was extremely short, when she did not yet know that a garment should be worn at the waist, and when all her speech was childish babble, her eyes and her words were already different from those of ordinary children.” Thus divine orientation was present from the beginning.
+
+*Kuṟiya* is plural in sense, “short ones.” *Param* means the object aimed at, the principal concern or intended goal. Another reading of the “ocean and earth” line is still stronger: when she knew almost nothing and looked upon the beloved as innocently as upon her own mother, even then ocean and earth together seemed insufficient value for those eyes. If that was so in childhood, now perhaps even both vibhūtis and their Lord would be no adequate “price.” If she already said “Tiruvēṅkaṭam” then, what elaborate descriptions might she utter now?
+
+Just as *ō* accompanies *kuḻal*, it may be supplied mentally with “eyes” and “speech” as well, emphasizing each in wonder. The *ō* in *malaiyō* can be connected with the concluding *vācakamē*. Because the metre is *kaṭṭaḷai-k-kalittuṟai*, the final *ē* may be treated as metrical closure; the same metrical awareness helps in examining variant readings elsewhere, such as *kolō* in pāsuram 40. *Param* can also mean “a great burden”: because her tongue still lisps, even this sacred expression is a heavy effort, spoken with strain.
+
+The *svāpadeśa* is explicit: Āḻvār's mind was fixed exclusively upon the Lord from childhood itself. (60)
+
+---
+</details>
 </details>
 
 ## ०६१ वाशजञ्जॆय् वदु
@@ -20007,6 +22896,40 @@ Is it possible for us to speak about the incarnation, in the clan of herdsfolk, 
 
 **vandhu thOnRiRRu** – didn’t SrI vishNu purANam 5-3-2 say “*AvirbhUtham*” (he appeared)? \[bhagavAn’s incarnations are unlike AthmAs assuming bodies, by their karma\]
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The mother had wondered whether the phrase “the Lord's mountain is Tiruvēṅkaṭam” was too great a burden for so small a child. Now, absorbed in the Lord's qualities, she says that even people of great age and discrimination cannot produce speech adequate to him. The elders often take this pāsuram as Āḻvār speaking directly in his own person. Later interpreters, noting that the preceding and following passages remain in the *akam* mode, fit it into that dramatic setting and make it the companion consoling the afflicted heroine by describing the hero's *saulabhya* and *sauśīlya*. Since the previous pāsuram is traditionally the mother's speech, this too may also be hers. All these placements are acknowledged.
+
+**Tamil Mūlam**
+
+வாசகம் செய்வது நம்பரமே, தொல்லை வானவர் தம்  
+நாயகன் நாயகரெல்லாந் தொழுமவன், ஞாலமுற்றும்  
+வேயகமாயினுஞ் சோராவகை யிரண்டேயடியால்  
+தாயவன், ஆய்க்குலமாய் வந்து தோன்றிற்று நம்மிறையே.
+
+**IAST Transliteration**
+
+vācakam ceyvatu nam-paramē? tollai vāṉavar tam  
+nāyakaṉ, nāyakar ellām toḻum avaṉ, ñālam muṟṟum  
+vēy-akam āyiṉum cōrā-vakai iraṇṭē aṭiyāl  
+tāyavaṉ, āyk-kulamāy vantu tōṉṟiṟṟu nam iṟaiyē.
+
+**English Translation of the Pāsuram**
+
+Is it within our capacity to make adequate speech about him? He is the Lord of the eternal celestials, worshipped by all other lords; with only two steps he measured the whole universe without leaving out even a tiny place where a bamboo shoot might grow. Yet that very Lord of ours came and manifested himself as one of the cowherd clan!
+
+**English Translation of the Commentary**
+
+He is the sovereign of both vibhūtis, the universal Lord whose divine body is pervasive in a manner consonant with his all-pervading essential nature. Yet he concealed that supremacy. First he appeared in the royal line at Mathurā. Unsatisfied even with that degree of accessibility, he entered the clan of cowherds, people socially far below kings, and became so completely “of that clan” that every ordinary simplicity associated with those born there appeared fully in him. He behaved so humbly that even the cowherds could reproach him as though his conduct were beneath their own standards.
+
+Can we speak adequately of such a manifestation? The Vedas, realizing that the Lord's accessibility cannot be exhausted in words, first seem to retreat toward the apparently easier task of describing his transcendence. They speak of creation and his cosmic sovereignty, only to discover that even there they cannot reach the end. If the Vedas themselves cannot finish speaking about his supremacy, how can we hope to exhaust his *saulabhya*?
+
+The emotional force is: “One who is this accessible has for some reason become inaccessible only to our daughter.” *Paramē* may be interrogative, “is it possible for us?” The words “he came as the cowherd clan” are meant to evoke the very simplicity that caused Āḻvār to fall unconscious in Tiruvāymoḻi 1.3.1: the Lord who stole freshly churned butter, was caught, bound to the mortar, and stood weeping in fear. *Tōṉṟiṟṟu* is an impersonal or neuter-like formulation: “such a manifestation occurred in this matter.” (61)
+
+---
 </details>
 </details>
 
@@ -20157,6 +23080,48 @@ The dark ocean, despite being beseeched by her, is not taking any pity on her, e
 *svApadhESam* (distinguished meaning): This pAsuram illustrates how the distress in separation makes one to destroy one’s *svarUpam* (true nature) to attain the end benefit, instead of waiting for the appropriate time, in line with one’s *svarUpam*.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The one who once “came as the cowherd clan” is now hidden. Remembering the Milk Ocean from which he emerged and where he reclines, the mother imaginatively takes the girl there. But even that ocean torments her, so the mother appeals directly to the Lord lying upon Ādiśeṣa.
+
+**Tamil Mūlam**
+
+இறையோ இரக்கினுமீங்கோர் பெண்பாலெனவு மிரங்காது  
+அறையோவென நின்றதிரும் கருங்கடல், ஈங்கிவள் தன்  
+நிறையோவினியுன் திருவருளாலன்றிக் காப்பரிதால்  
+முறையோ, அரவணை மேற் பள்ளிகொண்ட முகில்வண்ணனே!
+
+**IAST Transliteration**
+
+iṟaiyō, irakkiṉum īṅku ōr peṇ-pāl eṉavum iraṅkātu  
+aṟaiyō eṉa niṉṟu atirum karuṅ-kaṭal; īṅku ivaḷ taṉ  
+niṟaiyō iṉi uṉ tiruvaruḷāl aṉṟik kāpparitu; āl  
+muṟaiyō, aravaṇai mēl paḷḷikoṇṭa mukil-vaṇṇaṉē!
+
+**English Translation of the Pāsuram**
+
+O Lord! Though we plead, this dark ocean has not the least pity even for a helpless girl; it stands roaring as though crying, “Have I not conquered?” Alas, what will become now of her womanly restraint? Apart from your sacred grace she cannot be protected. Is this justice, O cloud-hued One reclining upon the serpent-bed?
+
+**English Translation of the Commentary**
+
+The way of the great is to protect a distressed person as soon as that person comes near. Here the girl has come and begged, yet the ocean does not subside. Anger toward one who stands and fights may be understandable; anger toward a person who bows and supplicates is not. Moreover she is weak and ignorant, a mere helpless woman. If the sea has pride and wishes to show anger, why not show it toward you, the male hero, rather than toward her?
+
+The Ocean-king had already learned in the Rāma incarnation what it means to withstand the Lord. If, remembering that experience, he had now remained quiet, one could understand. Instead he still surges against this woman who has sought refuge in you, roaring as though declaring victory. Is that proper?
+
+This Milk Ocean has become “dark.” If its darkness comes from the hue of you, the cloud-coloured Lord who lies within it, should it not also have acquired the cloud's beneficial quality of removing heat? Of course, one might reply that clouds too increase the pain of those separated from their beloveds and roar menacingly. In that respect the sea has certainly acquired cloud-like qualities: its blackness appears as anger and its sound as threatening thunder.
+
+Because this occurs in your very presence, perhaps you have permitted it. The sea gave you a place in which to recline, and in return you have given it freedom to torment her. How can you sink into the pleasure of the serpent-bed while one who has sought you is suffering so greatly?
+
+The mother's next fear concerns the girl's *niṟai*, her fullness of feminine virtues - especially modesty, restraint, and shame. If these break under the force of suffering, she may soon run everywhere crying aloud, “The one who lies on the serpent-bed has abandoned even those who seek refuge!” Once she has performed surrender, it is not proper for us to imagine that we can save her independently if you do not save her through your grace. Nor should we have to keep begging you again and again. If your own grace does not come forward, at least let the grace of your Śrī protect her.
+
+Thus the repeated *muṟaiyō?* is a formal complaint about justice and proper order. *Iṟaiyō* may simply be a vocative, “O Lord,” addressed to the cloud-hued one. Or it may itself be a reproach: “O cloud-coloured one reclining carefree upon the serpent - are you truly the master?”
+
+The doctrinal point is that even though dependants possess firm confidence that Īśvara himself will protect them, they must still feel the horror of saṃsāra in every moment and turn urgently toward him. (62)
+
+---
+</details>
 </details>
 
 ## ०६३ वण्णञ्जिवन्दुळ वानडमरुङ्गुळिर्
@@ -20302,6 +23267,41 @@ thaN . . .** – the divine eyes appear like a pond whose surface is full of jus
 
 **irukkinRavE** – just as it has been said in chAdhOgya upanishath 8-15 “*na cha punarAvarthathE* ” (those who reach SrIvaikuNtam do not return), it appears as if mOksham has been attained. It appeared that he would not separate again from her. It appeared that he had come right in front of her.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The mother's cries of “O Lord! Is this justice?” become harder for him to bear than even the roaring sea. He leaves the complacency of the serpent-bed and, moved by Śrī, casts a cool, intensely loving glance upon the heroine. Receiving the same cooling eyes that delight the assembly of the nitya-sūris, the heroine rejoices and speaks.
+
+**Tamil Mūlam**
+
+வண்ணம் சிவந்துள வானாடமரும் குளிர்விழிய  
+தண்மென் கமலத்தடம் போற்பொலிந்தன, தாமிவையோ  
+கண்ணன் திருமால் திருமுகந்தன்னொடும் காதல் செய்தேற்கு எண்ணம் புகுந்து, அடியேனொடு இக்காலம் இருக்கின்றவே.
+
+**IAST Transliteration**
+
+vaṇṇam civantuḷa vāṉāṭu amarum kuḷir-viḻiya  
+taṇ-meṉ kamalat-taṭam pōl polintaṉa; tām ivaiyō  
+kaṇṇaṉ tirumāl tirumukam taṉṉoṭum kātal ceytēṟku  
+eṇṇam pukuntu, aṭiyēṉoṭu ikkālam irukkiṉṟavē.
+
+**English Translation of the Pāsuram**
+
+Their colour is red, yet their glances are the cool glances that abide in the heavenly realm; they shine like a broad pond of tender, cool lotuses. Are these indeed those very eyes? Together with the sacred face of Kṛṣṇa, Tirumāl, they have entered the mind of me who loves him and remain with this servant without leaving, at this very time.
+
+**English Translation of the Commentary**
+
+The eyes are streaked red and glow with intense affection. There is no room to suspect, as one might from the roaring dark sea, that redness indicates anger. These are the very eyes that remain forever cool toward the nitya-sūris of Paramapada, without changing even for an instant. Their nature is manifestly cooling and compassionate.
+
+Thus the heroine recognizes them as the same eyes she praised earlier as great lotus-lakes shining upon the dark mountain of his form. Nor do the eyes appear in isolation. In accordance with her love, they reveal themselves together with Kṛṣṇa's whole sacred face.
+
+The manifestation also reveals its cause. The mother had pleaded, “Apart from your sacred grace she cannot be protected.” Śrī heard that plea and prompted the Lord. Because Tirumāl is passionately attached to Śrī, her intercession moved him immediately, and the cool glance flowed from that union of compassion and love.
+
+The eyes now “enter her thought”: they become the uninterrupted object of *mānasa-sākṣātkāra*, direct inward realization. They appear before her and remain without departing, dwelling with her at this very moment. The heroine's *ivaiyō?* expresses astonishment: “Can these truly be those wondrous eyes themselves, now so near?” (63)
+
+---
 </details>
 </details>
 
@@ -20463,6 +23463,73 @@ Alternative explanation:
 **kani inmaiyil karukkAy kadippavar pOl** – just as those who eat the unripened fruit when ripened ones are not available, AzhwAr had to make do with reciting divine names. He wanted to see sarvESvaran with his eyes and embrace him with his hands. In such a situation, what could he do with only reciting of divine names? There is another interpretation for the word *kani inmai*. Just as people would eat an unripened fruit before it becomes ripened, before nithyasUris could enjoy him \[sarvESvaran\], AzhwAr destroyed him by only speaking about him.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Āḻvār now reflects that he performed no proportionate means capable of producing the Lord's extraordinary self-manifestation. He expresses his humility in language that can fit both his own direct voice and the assumed heroine-state. The commentator calls this one of the particularly important pāsurams of *Thiruviruttam*.
+
+**Tamil Mūlam**
+
+இருக்கார் மொழியால் நெறியிழுக்காமை, உலகளந்த  
+திருத்தாளிணை நிலத்தேவர் வணங்குவர், யாமுமவா  
+ஒருக்கா வினையொடு மெம்மொடும் நொந்து கனியின்மையின்  
+கருக்காய் கடிப்பவர் போல், திருநாமச் சொல் கற்றனமே.
+
+**IAST Transliteration**
+
+irukkār moḻiyāl neṟi iḻukkāmai, ulakaḷanta  
+tirut-tāḷ-iṇai nilat-tēvar vaṇaṅkuvar; yāmum avā  
+orukkā viṉaiyoṭum emmoṭum nontu, kaṉiyiṉmaiyiṉ  
+karukkāy kaṭippavar pōl, tirunāmac-col kaṟṟaṉamē.
+
+**English Translation of the Pāsuram**
+
+The “gods on earth” worship, without deviating from the proper path, the pair of sacred feet that measured the worlds, using the full and abundant speech of the Ṛg Veda. We, however, grieve both over the karma that will not allow our longing to be fulfilled and over ourselves who performed that karma. With ripe fruit unavailable, like people biting an unripe fruit, we have merely learned words that speak the meanings contained in his sacred names.
+
+**English Translation of the Commentary**
+
+This pāsuram is one of the indications that *Thiruviruttam* is regarded as the essence of the Ṛg Veda. Many Brāhmaṇas possess the fortune of worshipping the Lord through the foremost Veda. The Ṛg Veda is divided into sūktas apparently addressed to many deities, but whenever any deity is praised, the ultimate intention is the Lord who indwells all deities. Statements of the kind **tad evāgnis tad vāyus tat sūryas tad u candramāḥ** - “that itself is Agni, that is Vāyu, that is Sūrya, and that is the Moon” - make this principle clear.
+
+In addition, the Ṛg Veda contains hymns such as the Puruṣa Sūkta that speak directly of the Supreme without joining him to a subordinate deity and identify him as the cause of all. These are the *ār moḻi*, the “full, abundant utterances.” Through the Viṣṇu Sūkta's account of Trivikrama the Ṛg Veda especially establishes Śrīpati as supreme. The condensed lesson of the Trivikrama story is that one deity stretched forth his foot, another brought water to wash that foot, and still another received that water upon his head. The event therefore broadcasts the supremacy of Śrīman Nārāyaṇa. Because *Thiruviruttam* is the essence of that Veda, Āḻvār repeatedly takes the World-Measurer as his subject.
+
+The “earthly gods” are Brāhmaṇas qualified to recite such mantras and worship Viṣṇu in the Vedic manner. Āḻvār says in humility: “We are not qualified to stand in precisely their position. Even if we desire that mode of worship, because of the birth produced by previous karma we do not have its formal eligibility. We should not blame the Lord for that. We should grieve over the karma and over ourselves, since the first resolve and initial effort that produced that karma were ours.”
+
+Yet one should do whatever service lies within one's actual qualification. “We cannot recite those Vedic mantras or perform the worship they enjoin, but we can learn the Lord's sacred names and the pāsurams that reveal the qualities and deeds contained in those names.” Compared with the Brāhmaṇas' direct savoring of ripe fruit, this is like biting an unripe fruit because ripe fruit is unavailable. Nevertheless, it is still vastly superior to receiving no fruit at all.
+
+The humility is striking because the grace actually received has been immeasurable. By merely learning “words of the sacred names,” Āḻvār has now been granted direct realization. Vedic ritualists recite the Vedas, worship with their mantras, purify the mind, undertake meditation, and perhaps after many births obtain realization of the Lord. Āḻvār has received that realization from the very practice he calls only “learning the words of the names.” Thus the result obtainable through mantra-supported meditation, sacrifice, and worship has come through *nāma-saṅkīrtana* alone. When he says “there is no fruit,” therefore, the difference cannot lie in the final saving result; it lies in his inability to taste the particular experiential relish of those Vedic disciplines themselves.
+
+One might ask: if he longs for that experience too, why not simply perform the practices? The answer is that even if one had personal ability, one should not violate one's own *varṇa-dharma*. Āḻvār deliberately presents restraint within one's proper eligibility as a virtue.
+
+The lexical explanation deepens the theology. *Ār moḻi* means “full speech”: words that speak the Lord alone with his auspicious qualities, without dependence upon another deity, and Vedic speech so powerful that it can remove karmic faults. *Neṟi iḻukkāmai*, “without slipping from the path,” means recognizing and worshipping the Lord either directly or as the indwelling Self of other deities. To abandon him and take another deity as independent, or to fail even to understand those deities rightly in the manner of certain ritualist schools, is deviation from the path.
+
+*Tirunāmac-col* does not merely mean “the word that is the sacred name.” The extra word *col* indicates expressions that unfold the qualities and acts embedded in those names. Thus all these pāsurams can themselves be called “speech of the sacred names.” *Kaṟṟaṉamē*, “we have learned,” removes any claim of independence: even these words are not self-generated. The indwelling Lord speaks, and Āḻvār learns them from him. Since *Thiruviruttam* is being produced as the essence of the Ṛg Veda, although the language is Tamil, its meaning is Vedic; hence “we have learned” rather than “we invented.”
+
+Āḻvār wished to reveal that this Prabandham is Ṛg-Vedic essence, but because humility overwhelmed him he concealed the claim beneath the contrast: “the earthly gods recite the full Ṛg-Vedic speech; we merely learned these name-words.” If one directly investigates the Vedic meanings, that is like tasting ripe fruit; if one approaches them through his Tamil pāsurams, he says humbly, it is like biting the unripe fruit.
+
+Could such a statement demean the Divya Prabandhams? The commentary emphatically rejects that conclusion. Statements such as “we now understand the obscure places of the Veda” testify to the Prabandhams' greatness. Yet no one uses the superiority of an explanatory text to dismiss the Veda it explains. Śāṇḍilya is said to have taught Pāñcarātra because he had not attained settled mastery of all four Vedas; the Mahābhārata is called the fifth Veda and is praised as outweighing the four Vedas on a scale, but such stories do not license contempt for the Vedas. Āḻvār himself praises the radiant Veda and instructs devotees to worship the Lord's feet through those learned in it.
+
+Indeed, we ourselves cannot exhaust even the meaning of the Divya Prabandhams. The Āḻvārs, who received faultless knowledge by divine grace and composed them, nevertheless speak reverentially of the difficulty of penetrating all Vedic meaning. The Prabandhams are especially accessible signs of the experience of those immersed in the Lord's qualities. The Vedas possess an immeasurable majesty of another order: every Vedic syllable can be contemplated as a name of Hari, as expressed in the verse:
+
+> **vedākṣarāṇi yāvanti paṭhitāni dvijātibhiḥ |  
+> tāvanti hari-nāmāni kīrtitāni na saṃśayaḥ ||**
+>
+> “As many Vedic syllables as are recited by the twice-born, so many names of Hari have been proclaimed - of this there is no doubt.”
+
+The Vedas also prescribe everything required for Vedic rites such as sacrifice, cause the relevant divine realities to be remembered during performance, and remove sins through recitation. Āḻvār's self-description as one “biting the unripe fruit” therefore serves, among other things, to guard thoughtful readers from diminishing the Veda's value. The *upabṛṃhaṇas* - explanatory scriptures such as Itihāsa, Purāṇa, and Prabandha - should be contemplated together with the Veda they unfold. To use them while abandoning the Veda itself would indeed resemble eating an unripe fruit.
+
+A further objection is raised. The greatness of the Lord's name is itself immeasurable. A traditional verse says in substance: “O Hari, as great as the power of your name is to destroy sin, even a dog-eater is incapable of committing enough sin to exceed that power.” If the divine name removes every fault, why compare it to unripe fruit while treating Vedic mantra as ripe fruit? The answer is that Āḻvār is not comparing a non-Vedic divine name with a Vedic mantra devoid of the Lord's names. *Irukkār moḻi* itself includes the Puruṣa Sūkta and similar Vedic texts filled with Bhagavān's names, while *tirunāmac-col* refers to his own words containing the same divine names. There is therefore no occasion here to assert inferiority of the holy name. Moreover, once every Vedic syllable is recognized as a name of the Lord, the same praise of the name applies to the Veda as well.
+
+The intended distinction is instead one of eligibility and mode. It is excellent to recite Vedic mantras with clear knowledge that they concern the Lord and to perform the mantra-enjoined disciplines according to their meanings. Those without that formal eligibility, moved nevertheless by hunger for the Lord's qualities, should learn and repeat the name-bearing Tamil words to the extent possible; doing so is immeasurably superior to having no such orientation at all.
+
+*Avā orukkā viṉai* is explained by the elders as sins that redirect desire toward worldly objects and prevent it from becoming one-pointed toward Bhagavān; the karmas causing birth in circumstances without Vedic eligibility are included. Another traditional interpretation surprisingly takes “karma” to mean devotion itself: if one possessed no devotion and remained wholly absorbed in worldly objects, one could live without the painful awareness “I have not yet obtained the Lord.” Because devotion generates this unbearable longing, Āḻvār ironically calls it a troublesome “karma.” *Avā orukkā* may also be parsed negatively as “without suppressing desire.” Once hunger for Bhagavān has arisen, if one cannot satisfy it by eating the ripe fruit available to Vedic ritualists, how could one refrain even from biting the unripe fruit? Intense longing therefore drives him to the sacred-name speech.
+
+Finally, “we learned the sacred-name speech” can mean: “We did not learn the injunctions that prescribe Vedic worship, nor the mantras required to execute those injunctions. We have only continued uttering words that praise his qualities, and learning the sacred-name expressions graciously composed by our predecessors.”
+
+The overall conclusion is that when Āḻvār asks what caused the realization granted in the previous pāsuram, he finds no proportionate practice in himself except the learning of these name-filled words. The Lord himself is therefore the real cause. Alternatively, after the realization of pāsuram 63 fades again, Āḻvār may be saying: “When Vedic ritualists experience a decline in realization they can perform mantra-supported sacrifices and disciplines to restore it. What can we do? Only repeat the sacred-name speech.” In either case his reverence for the Veda remains profound. (64)
+
+---
+</details>
 </details>
 
 ## ०६५ कऱ्ऱुप्पिणै मलर्
@@ -20597,6 +23664,48 @@ The eyes of the *nAyaki,* emerging victorious over the eyes of a rangale of deer
 
 *svApadhESam* (distinguished meaning): This is the situation of SrivaishNavas who are looking at AzhwAr’s situation. The verse *kaRRuppiNaimalarkkaNNin kulam venRu* refers to innocence regarding what is to be done. *OrO karumam uRRup payinRu* refers to *prapaththi* (SaraNAgathi, the act of surrendering to sarvESvaran). Is this not related to knowledge? How is there a connection with the previously stated innocence? Even though *prapaththi* is manifestation of knowledge, there is a lack of focus in it, due to innocence. The act of *prapaththi* arises out of one’s true nature as a jIvAthmA and is not to be considered as an effort taken by the jIvAthmA to attain the means.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having voiced the heroine's words, Āḻvār now gives the speech of those connected with both heroine and hero who observe her condition. Some take the pāsuram as the hero speaking to his intimate companion; in *svāpadeśa* the older gloss is simply, “this is how those who saw Āḻvār's condition remained,” so the same more general standpoint is also possible.
+
+**Tamil Mūlam**
+
+கற்றுப்பிணை மலர்க்கண்ணின் குலம் வென்று, ஒரோ கருமம்  
+உற்றுப் பயின்று செவியொடுசாவி, உலகமெல்லாம்  
+முற்றும் விழுங்கி யுமிழ்ந்த பிரானார் திருவடிக்கீழ்  
+உற்றுமுறாது மிளிர்ந்த கண்ணாய், எம்மை யுண்கின்றனவே.
+
+**IAST Transliteration**
+
+kaṉṟup-piṇai malar-k-kaṇṇiṉ kulam veṉṟu, orō karumam  
+uṟṟup payiṉṟu ceviyoṭu ucāvi, ulakam ellām  
+muṟṟum viḻuṅki umiḻnta pirāṉār tiruvaṭikkīḻ  
+uṟṟum uṟātum miḷirnta kaṇṇāy, emmai uṇkiṉṟaṉavē.
+
+**English Translation of the Pāsuram**
+
+Her eyes surpass the whole race of flower-like eyes of young doe-fawns. Fixing themselves intently upon one object, then withdrawing and seeming to converse with her ears, they alternately rest beneath and turn away from the sacred feet of the Benefactor who swallowed the entire universe and emitted it again. Shining in this way as eyes that both cling and do not cling, they consume us who understand her state.
+
+**English Translation of the Commentary**
+
+Gather together all the beauty and timidity found in the eyes of every young doe: the heroine's eyes still surpass them. We see those eyes fixed upon the hero because they long to behold him; yet the instant he looks back, feminine modesty makes them turn elsewhere and stretch sideways toward the ears. What else could explain their being simultaneously “attached” and “unattached”?
+
+This is familiar in worldly love: a young heroine desires to see her beloved and yet, when his gaze meets hers, bashfully turns her own eyes aside. “Conversing with the ear” can also be imagined literally: the eye says to the ear, “O ear, what I previously heard in the words ‘having heard the qualities of the most beautiful one on earth’ I am now seeing with my own sight.”
+
+One might object that this heroine's beloved is the Lord of all worlds; should she not keep her eyes permanently fixed upon him? The answer is that even though she burns to behold the One who protects all beings by swallowing them at dissolution and bringing them forth again at creation, the turning away of the eye is the natural product of feminine modesty, not lack of love.
+
+In Āḻvār's direct spiritual state, the same alternation means something slightly different. When the Lord grants realization, Āḻvār's eyes are “attached” to him; when the manifestation is withdrawn, longing makes him look anxiously in other directions in hope of seeing him somewhere. The dramatic heroine-state can be read in the same manner.
+
+Those who belong to both lovers are therefore unable to sustain themselves. “She had placed her eyes beneath his feet; if those eyes now look elsewhere, perhaps he has withdrawn from sight. Can he remain away long enough to make such timid eyes turn from him?” Their understanding of her inner condition makes her eyes “consume” them with worry.
+
+If the hero himself is made speaker, the phrase “the Benefactor's sacred feet” would require him to refer to himself indirectly; the commentator finds that somewhat less natural. Another option is to treat the speakers as ācāryas, the “leading persons” who wished to understand Āḻvār in the heroine-state.
+
+A further *svāpadeśa* is given. Just as Raikva's knowledge and action were said to contain within them the knowledge and action of others, the heroine's fear born of the threefold sufferings contains and surpasses the fear of all beings. “Fixing upon one undertaking” signifies performing *prapatti*. “Conversing with the ear” then signifies remaining without independent effort after surrender, having heard the teaching. “Resting beneath the sacred feet” indicates urgency for the attainable Lord, while “not resting” signifies withdrawing the hand from alternative means such as *bhakti-yoga*. (65)
+
+---
 </details>
 </details>
 
@@ -20765,6 +23874,38 @@ She is like SrIvaikuNtam, which is the abode of sarvESvaran who remains as the i
 *svApadhESam* (distinguished meaning): Thus, for the SrIvaishNavas who are enjoying the *SrIvaishNavaSrI* (wealth of service to sarvESvaran) of AzhwAr, this gives their position of *dhEvum maRRaRiyEn* (we do not know of any other deity). They cherish him because of connection with sarvESvaran. This states how his *SrIvaishNavaSrI* is so complete that they do not cherish sarvESvaran but cherish him. Those who are engaging with *charamAvathi* (ultimate position) will not engage with *prathamAvathi* (primary position) \[in other words, AchAryan takes precedence over sarvESvaran, which is the underlying principle of SrIvaishNavam\]
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+In the preceding pāsuram, those near the heroine were said to be “consumed” by her eyes. Here the excellent ācārya-like hero speaks directly of their greatness.
+
+**Tamil Mūlam**
+
+உண்ணாதுறங்காது உணர்வுறுமெத்தனை யோகியர்க்கும்  
+எண்ணாய் மிளிருமியல்லினவாம், எரி நீர் வளி வான் மண்ணாகிய வெம்பெருமான் தனது வைகுந்த மன்னாள் கண்ணாய், அருவினையேன் உயிராயின காவிகளே.
+
+**IAST Transliteration**
+
+uṇṇātu uṟaṅkātu uṇarvu uṟum ettaṉai yōkiyarkkum  
+eṇṇāy miḷirum iyalviṉavām, eri nīr vaḷi vāṉ maṇṇākiya em-perumāṉ taṉatu vaikuṇṭam aṉṉāḷ kaṇṇāy, aru-viṉaiyēṉ uyir āyiṉa kāvikaḷē.
+
+**English Translation of the Pāsuram**
+
+These red *kāvi* flowers, which have become the eyes of the maiden who is like the Vaikuṇṭha of our Lord - he who manifests as fire, water, wind, ether, and earth - have become the very life of sinful me. Such is their nature that even the greatest yogins, who neither eat nor sleep but remain absorbed in awareness, would let their thought shine continuously upon these eyes.
+
+**English Translation of the Commentary**
+
+The Lord manifests as the five great elements - fire, water, air, ether, and earth - whose qualities constitute the objects that captivate the five senses. Yet above all such sense-objects there is one thing he himself takes as supremely enjoyable: Vaikuṇṭha. This heroine possesses a delightfulness comparable to that realm. The red *kāvi* blossoms that have become her eyes have in turn become the very life of the hero.
+
+Because she is even more delightful than Vaikuṇṭha, the verse imagines that great *paramaikāntin* yogins who have renounced ordinary sense-experience, abandoned eating and sleeping, cultivated complete detachment, and immersed themselves in the auspicious divine form of Bhagavān would themselves suspend their yoga if they saw her eyes, choosing instead to contemplate them. The hero says this to his companion to show that his own captivity to her beauty is entirely reasonable.
+
+The inner meaning is that the sight of Āḻvār is capable of conferring a relish greater even than what exalted yogins seek in their own discipline. Another reading, from the standpoint of disciples such as Madhurakavi, identifies the “kāvi-flowers” with Āḻvār's poems. Born from the rare good fortune of his divine heart, those poems are his “eyes,” and they become the very life of those who receive them. Even persons established in yoga can celebrate the Divya Sūktis as more directly enjoyable than the yogic practice itself.
+
+Syntactically, the negatives “not eating, not sleeping” are to be carried forward not only to “remaining in awareness” but also to “keeping them in thought”: the yogins who renounce ordinary functions would continuously contemplate these eyes. (66)
+
+---
+</details>
 </details>
 ## ०६७ कावियुम् नीलमुम्
 
@@ -20917,6 +24058,45 @@ This nAyaki is like a female swan which is permanently residing in thiruvEngadam
 *svApadhESam* (distinguished meaning): AzhwAr is enjoying the pAsuram of SrivaishNavAs who say that as per AzhwAr there is no limit to those who enjoy the simplicity of one who stands in thirumalai \[sarvESvaran\].
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The previous pāsuram compared the heroine's eyes to *kāvi* flowers. This pāsuram corrects even that comparison by declaring the eyes incomparable.
+
+**Tamil Mūlam**
+
+காவியும் நீலமும் வேலும் கயலும் பலபலவென்று  
+ஆவியின் தன்மை யளவல்ல பாரிப்பு, அசுரைச் செற்ற  
+மாவியம் புள் வல்ல மாதவன் கோவிந்தன் வேங்கடம்சேர் தூவியம் பேடையன்னாள், கண்களாய துணைமலரே.
+
+**IAST Transliteration**
+
+kāviyum nīlamum vēlum kayalum pala-palaveṉṟu  
+āviyiṉ taṉmai aḷavalla pārippu; acuraic ceṟṟa  
+mā-viyam puḷ valla mādhavaṉ gōvindaṉ vēṅkaṭam cēr  
+tūvi-am pēṭai aṉṉāḷ, kaṇkaḷ āya tuṇai-malarē.
+
+**English Translation of the Pāsuram**
+
+The paired flowers that are the eyes of this maiden - she like a beautiful winged female bird bound for Vēṅkaṭa, where Mādhava and Govinda dwell, the Lord skilled in guiding the mighty wondrous bird that destroys the Asuras - spread beyond measure. They conquer, each in its own quality, many a red *kāvi*, blue water-lily, spear, and *kayal* fish. Their expanse is beyond even the measure of the soul's own nature.
+
+**English Translation of the Commentary**
+
+The Lord is called *Mādhava* because he is never separated from Mahālakṣmī, and *Govinda* because he remains united with Bhū-devī. When he goes forth to destroy Asuras, he can still take his consorts with him, as Kṛṣṇa took Satyabhāmā during the destruction of Narakāsura. Garuḍa, the vast and wondrous divine bird, is powerful enough to carry them beautifully upon his great body even while serving as the vehicle in battle.
+
+That Lord has come to Vēṅkaṭa, where he manifests as both the field-Lord Varāha and Śrīnivāsa. Hence the two names Mādhava and Govinda are especially appropriate there. Even today crowds of devotees gather crying “Govindā!” - perhaps invoking together Varāha, the presiding Lord of the field, and Śrīnivāsa who appeared there upon earth.
+
+Longing to reach the Vēṅkaṭa where such a Lord eternally dwells, the heroine imagines herself as a beautiful female swan or bird with splendid wings. A swan can travel great distances without exhaustion. Likewise she spreads the two wings of her own knowledge and action, however weak she may be, determined to reach the Lord. In another poetic mapping, love and chastity themselves are her two wings. Seeing her power to fly toward him, perhaps the Lord fears that she may rush all the way to Paramapada and thus frustrate his intention to keep her on earth for some time; therefore he himself mounts mighty Garuḍa, comes as Mādhava-Govinda, and stands at Vēṅkaṭa to meet her sooner.
+
+Her eyes defy description. The red *kāvi* flower possesses redness, the dark-blue water-lily blackness, the spear sharpness, and the *kayal* fish shapely movement. Her eyes possess all these qualities at once and therefore conquer every one of those comparisons. They are called “flowers” only because they blossom; there is no actual flower equal to them. At most, the two eyes are companions and counterparts to one another.
+
+Their greatness is “beyond the measure of the soul's nature.” This can mean that no finite experience of the jīva can exhaust them. Or “the soul's nature” can signify *dharma-bhūta-jñāna*, the soul's attributive consciousness; even that expanding cognition cannot measure the beauty. Another possibility takes the soul's defining trait to be imperishability: the eyes' excellence endures beyond the transient excellence of flowers and remains, as it were, perpetually radiant. Yet another reads *āvi* as the universal Soul, Sarveśvara himself: their beauty exceeds even the measure one ordinarily attributes to the indwelling Lord, rhetorically heightening the hero's helplessness before them. “How could one see eyes like these and not be conquered?”
+
+The *svāpadeśa* develops the Garuḍa image. The Lord accompanied by Śrī and Bhū guides Garuḍa, who is the embodiment of the Veda and who destroys demonic disposition while conferring divine disposition. Vēṅkaṭa itself is Garuḍācala. Āḻvār's exceptionally pure Divya Sūktis, absorbed in that Vēṅkaṭa, contain within themselves the many branches of the four Vedas and also the Mahābhārata, Pāñcarātra, Ekāyana, Praṇava, and other scriptural bodies that unfold their meaning. (67)
+
+---
+</details>
 </details>
 
 ## ०६८ मलर्न्दे योऴिन्दिल
@@ -21067,6 +24247,40 @@ Oh one who gives joy like SrIvaikuNtam which belongs to sarvESvaran, who had mea
 
 *svApadhESam* (distinguished meaning): this pAsuram states how those who were nearby comforted AzhwAr, saying that due to his knowledge of sarvESvaran’s auspicious qualities and due to the fact that sarvESvaran had entered his mind, sarvESvaran will not remain without coming during the time which is apt for enjoyment.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The hero had promised to return in the rainy season, but has not yet come. Seeing the *koṉṟai* trees budding, the heroine thinks the monsoon has arrived and grieves. Her companion consoles her through another deliberate “confusion of time,” arguing that the trees have not actually flowered and therefore the season has not yet begun.
+
+**Tamil Mūlam**
+
+மலர்ந்தே யொழிந்தில மாலையும் மாலைப் பொன் வாசிகையும்  
+புலந்தோய் தழைப் பந்தர் தண்டுற நாற்றி, பொருகடல் சூழ்  
+நிலம் தாவிய எம்பெருமான் தனது வைகுந்த மன்னாய்  
+கலந்தார் வர வெதிர்கொண்டு, வன் கொன்றைகள் கார்த்தனவே.
+
+**IAST Transliteration**
+
+malarntē oḻintila, mālaiyum mālaip-poṉ vācikaiyum  
+pulam-tōy taḻaip-pantar taṇṭu uṟa nāṟṟi, poru-kaṭal cūḻ  
+nilam tāviya em-perumāṉ taṉatu vaikuṇṭam aṉṉāy!  
+kalantār varavu etirkoṇṭu, vaṉ-koṉṟaikaḷ kārttaṉavē.
+
+**English Translation of the Pāsuram**
+
+O you who are like the Vaikuṇṭha of our Lord who strode across the earth encircled by the battling sea! These sturdy *koṉṟai* trees have only budded in expectation of the return of the One who united with you. They have not actually burst into bloom, hanging rows of flowers and golden garland-clusters from the branches of leafy bowers that reach the ground.
+
+**English Translation of the Commentary**
+
+The companion says: “Do not conclude that the rainy season has arrived. The Tall Lord once made it clear that this entire sport-world is his own by measuring the whole earth with a single foot. You, like the Vaikuṇṭha that is his eternal object of enjoyment, are likewise permanently delightful to him. Remembering his promise to return to you, the *koṉṟai* trees merely formed buds in anticipation.”
+
+When he failed to appear immediately, the trees understood that even the rainy season itself is dependent upon the will of the Lord who is the cause and controller of time. They therefore restrained their buds and refused to let them open. If the monsoon had truly arrived, the branches would now be covered from top to ground with long rows of blossoms and multiple golden hanging clusters that seize the eye. Since that full flowering is absent, the heroine should be certain that the rainy season has not yet come and that the hero's promise has not been broken.
+
+*Nāṟṟi* derives from a verb meaning “to hang down”; the flowers would be suspended from the branches. Although the pāsuram admits of several syntactic divisions, the commentator finds it most elegant to take the whole as a single extended sentence. (68)
+
+---
 </details>
 </details>
 
@@ -21233,6 +24447,48 @@ The bull of darkness had lost out to the bull of reddishly splendrous sUriyan. H
 In the previous pAsuram, how AzhwAr sustained himself through the knowledge of sarvESvaran’s auspicious qualities and through sarvESvaran entering his mind, was mentioned. In this pAsuram he says that even that is not required; mere knowledge that he is the protector and we are the entities to be protected is sufficient. *varundhEl un vaLaiththiRamE* – this is similar to the saying in bhagavath gIthA 18-66 SlOkam “*mA Sucha*:” (do not grieve). Through the words *aham thvA*, the true nature of both (sarvESvaran and AzhwAr) has been explained and only after that has *mA Sucha*: been said.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The heroine is no longer deceived merely about the rainy season. Seeing the approach of evening and her bangles slipping, the companion again attempts a *kāla-mayakku*, an imaginative denial of the time.
+
+**Tamil Mūlam**
+
+காரேற்றிருள் செகிலேற்றின் சுடருக்குளைந்து வெல்வான்  
+போரேற்றெதிர்ந்தது புன்றலை மாலை, புவனியெல்லாம்  
+நீரேற்றளந்த நெடிய பிரானருளாவிடுமே  
+வாரேற்றிள முலையாய்!, வருந்தேலுன் வளைத்திறமே.
+
+**IAST Transliteration**
+
+kār-ēṟṟu iruḷ cekil-ēṟṟiṉ cuṭarukku uḷaintu velvāṉ  
+pōr ēṟṟu etirntatu puṉ-talai mālai; puvaṉiyellām  
+nīr ēṟṟu aḷanta neṭiya pirāṉ aruḷā viṭumē?  
+vār ēṟṟu iḷa-mulaiyāy! varuntēl uṉ vaḷait-tiṟamē.
+
+**English Translation of the Pāsuram**
+
+O young-breasted girl whose breasts are held by the band, do not grieve over the slipping of your bangles. What you take for evening is only this: the black bull of darkness, once weakened by the radiance of the red bull, has now accepted battle and stands confronting him again in order to win. It is merely a poor, dying “evening.” Would the tall Benefactor who accepted the gift-water and measured all the worlds fail to show you grace?
+
+**English Translation of the Commentary**
+
+“Do not think this is the end of day and the beginning of night,” says the companion. Earlier, at sunrise, the black “bull” of darkness fought the red bull of the sun and was defeated. Nursing resentment, it has now waited for the proper moment and returned to challenge its former enemy. The temporary struggle between the black and red bulls merely looks like twilight. Soon the black bull will prevail; therefore do not reason that evening is ending and a still more terrible night is about to begin.
+
+Even if one concedes that this is evening, it is a *puṉ-talai mālai*, an evening of mean authority, already at the point of extinction. How could the Trivikrama who accepted Mahābali's water of gift and, in order to bless all beings, expanded to measure all the worlds fail to show grace to you, who possess divine disposition? A paltry evening cannot prevail against his protection.
+
+The phrase “young breasts supported by the band” also carries a tender implication. At the proper time, she ought to be embraced and supported by the Lord's own hands; he will not leave her merely supported by a cloth-band. Therefore there is no true cause for the bangles to slip away, and she should not grieve.
+
+The commentary gives several grammatical and poetic alternatives for *puṉ-talai mālai*. The heroine may perceive the companion's explanation as transparent falsehood. Recognizing that, the companion changes strategy: “Very well, call it evening if you wish. But it is only a poor evening at the very end of its power; it will disappear at once, so do not grieve.” Or the phrase can be attached to the later clause: “Would the Lord fail to show you grace in such an insignificant twilight?” *Puṉ-talai* can mean having only a small remnant of existence, something nearly finished. The red sky at sunset may also be imagined as a garland upon the “head” of the black bull of approaching darkness. The sentence may even be completed before *puṉ-talai mālai*, leaving the phrase as a separate characterization.
+
+“Having accepted water and measured all the worlds” primarily means receiving Mahābali's water of donation before measuring the three worlds. Some might think of Brahmā's water offered to the raised foot, though that is less fitting to the syntax here.
+
+The commentator then detects a possible allusion to the Vāli-Sugrīva combat from the Rāmāyaṇa, especially because the heroine is addressed in a manner evocative of Sītā. The black and red bulls can represent Vāli and Sugrīva in different ways. If Vāli is the black bull, the “poor garland on his head” can be the golden garland given by Indra that he wore, while Sugrīva is the reddish-golden bull. Vāli was already weakened before the second encounter, making *uḷaintu* appropriate. Alternatively Sugrīva is the dark bull - compared in the Rāmāyaṇa to a rain-cloud adorned with a garland - and Vāli the reddish bull, described as emerging like the setting sun. Before the second battle Lakṣmaṇa placed a *gaja-puṣpī* garland upon Sugrīva so Rāma could identify him; thus the “garland” is especially apt. Sugrīva's fear before combat also suits “having become faint.”
+
+On this allusive reading the final assurance is addressed to Sītā: Rāma did not fail the garland-marked Sugrīva but destroyed Vāli and protected his ally. The same Kākutstha who acted thus for your sake will certainly come; therefore do not grieve. (69)
+
+---
+</details>
 </details>
 
 ## ०७० वळैवाय् त्तिरुच्चक्करत्तॆङ्गळ्
@@ -21374,6 +24630,48 @@ I desired the cool, beautiful thuLasi garland which is fragrant and has the nice
 
 *svApadhESam* (distinguished meaning): this pAsuram explains the benefit that AzhwAr desired similar to the benefit which sIthAppirAtti attained in SrI rAmAyaNam as mentioned in ayOdhyA kANdam 16-21 “*pathi sammAnithA sIthA*” (sIthAppirAtti who was given a happy message by her husband) and how it became extremely difficult to spend time on not attaining that benefit.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+No matter how cleverly the companion speaks, the heroine knows that the rainy season has come, that evening is now upon her, and that deep night will follow. She therefore suffers from the cruelty of the night.
+
+**Tamil Mūlam**
+
+வளைவாய்த் திருச்சக்கரத் தெங்கள் வானவனார் முடிமேல்  
+தளைவாய் நறுங்கண்ணித் தண்ணந் துழாய்க்கு வண்ணம் பயலை விளைவான் மிகவந்து நாள் திங்களாண்டுழி நிற்கவெம்மை  
+உளைவான் புகுந்து, இதுவோர் கங்குலாயிரம் ஊழிகளே.
+
+**IAST Transliteration**
+
+vaḷai-vāyt tiruc-cakkarattu eṅkaḷ vāṉavaṉār muṭimēl  
+taḷai-vāy naṟuṅ-kaṇṇit taṇṇan-tuḻāykku vaṇṇam payalai  
+viḷaivāṉ mika vantu, nāḷ tiṅkaḷ āṇṭu ūḻi niṟkav emmai  
+uḷaivāṉ pukuntu, itu ōr kaṅkul āyiram ūḻikaḷē.
+
+**English Translation of the Pāsuram**
+
+Longing for the cool, beautiful, fragrant, well-woven tulasī garland upon the crown of our heavenly Lord who bears the sacred discus with its curved rim, the daytime has already come greatly against me and stretched into months, years, and an aeon so that pallor might grow upon my body. Was that not enough? Now this unique night has entered in order to torment me and has become a thousand aeons.
+
+**English Translation of the Commentary**
+
+The Lord of Vaikuṇṭha stands, as the scripture says, beyond darkness, bearing the conch, discus, mace, and other distinctive weapons so that no danger may reach his dependants. The tulasī on his crown is especially sacred because it has been gathered and offered by the nitya-sūris, those servants immersed in endless bliss. A traditional text says that whatever exclusive devotees lovingly offer, the Lord himself receives upon his head:
+
+> **yāḥ kriyāḥ sampravartante ekānta-gata-buddhibhiḥ |  
+> tāḥ sarvāḥ śirasā devaḥ pratigṛhṇāti svayam ||**
+>
+> “Whatever acts of offering are undertaken by those whose minds are exclusively fixed upon him, the Lord himself receives all of them upon his head.”
+
+The heroine longs so intensely that even one petal from that crown-garland would suffice. Because the desire remains unfulfilled, pallor spreads across her body. Day itself seems to have conspired to produce that pallor, extending through month, year, and finally an entire cosmic age. “Was not that enough?” she asks. “Must a single night now enter as a fresh enemy and expand into a thousand cosmic ages?”
+
+The phrase “tulasī upon his crown” can also suggest the lover's reconciliation: when the hero finally returns after fault, he bows his crowned head at the heroine's feet and asks forgiveness. Her longing for the crown-garland therefore contains longing for the entire scene of reunion.
+
+Some syntactically carry “day, month, year, aeon” into the final line: this one night itself becomes first a day, then month, year, aeon, and finally a thousand aeons. The commentator, however, finds it equally natural to distinguish the two torments: the day already stretched successively into longer periods, and now the night has separately become a thousand ages.
+
+The *svāpadeśa* is simple: because of Āḻvār's urgency for the bliss of Paramapada, even a short remaining period in this world appears unbearably long. (70)
+
+---
 </details>
 </details>
 
@@ -21536,6 +24834,43 @@ What is the greatness of the *nAyaki*?
 *svApadhESam* (distinguished meaning): this pAsuram says that it is not possible to sustain oneself without looking at entities which are equivalent to sarvESvaran and that it is not possible to redeem someone who is having overflowing affection towards sarvESvaran.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The heroine obtains slight consolation by seeing objects that resemble the hero and thereby remembering him. Her mother, however, treats even those innocent words as evidence of her obsession. The heroine complains about this to her companions.
+
+**Tamil Mūlam**
+
+ஊழிகளாய் உலகேழுமுண்டான் என்றிலம், பழங்கண்டு  
+ஆழிகளாம் பழவண்ணம் என்றேற்கு, அஃதே கொண்டன்னை நாழிவளோவென்னும் ஞாலமுண்டான் வண்ணம் சொல்லிற்றென்னும்  
+தோழிகளோ உரையீர், எம்மை யம்மனை சூழ்கின்றவே.
+
+**IAST Transliteration**
+
+ūḻikaḷāy ulakēḻum uṇṭāṉ eṉṟilam; paḻam kaṇṭu  
+“āḻi kaḷām-paḻa-vaṇṇam” eṉṟēṟku, aḵtē koṇṭu aṉṉai  
+“nāḻ ivaḷō!” eṉṉum; “ñālam uṇṭāṉ vaṇṇam colliṟṟu” eṉṉum.  
+tōḻikaḷō, uraiyīr, emmai am-maṉai cūḻkiṉṟavē.
+
+**English Translation of the Pāsuram**
+
+O companions, tell me what answer I can give to the words with which this mother surrounds and accuses me! Seeing a dark *kaḷā* fruit, I did not say, “It is the colour of him who, through the aeons, swallowed all seven worlds.” I merely said, “The ocean is the colour of the *kaḷā* fruit.” Yet from that alone my mother cries, “Ah, this girl is guilty! She has spoken of the complexion of the One who swallowed the world.”
+
+**English Translation of the Commentary**
+
+Like the preceding pāsuram, this belongs to the long night. *Ūḻikaḷāy* may mean “the One who governs the aeons.” Or, because the night itself has become a thousand aeons, the syntax may be: “While I am suffering through all these aeons, I happened to see a *kaḷā* fruit.” The heroine complains: even if, after enduring such torment, she had openly said “the One who swallowed the seven worlds,” surely people should have shown some tolerance. Instead her mother invents fault even in words that have no explicit connection with him.
+
+“If I had simply said ‘the colour of the *kaḷā* fruit,’ one might plausibly claim that I was thinking of his body, since that complexion resembles the fruit. But I did not even say that. I said, ‘the ocean has the colour of the *kaḷā* fruit.’ Here *āḻi* plainly means the sea, not Bhagavān. How can such a sentence count as speaking about him?”
+
+Yet the mother insists. Perhaps, she says, “āḻi” secretly refers to the Lord because he is ocean-like in depth - *samudra iva gāmbhīrye* - or perhaps the daughter means “the *kaḷā*-fruit-coloured body of the One who lies in the ocean.” Thus the mother transforms even a neutral phrase into theological speech and rebukes her. The heroine humorously observes that her mother may actually remember the Lord more constantly than she herself does.
+
+“So, companions, you tell me the proper reply. If there is truly fault in my speech, tell me that too.” Although the heroine's mind is wholly fixed on the beloved, fear of the mother causes her to conceal that condition beneath plausible denials.
+
+The spiritual teaching is that even persons of limitless love for the Lord may sometimes need, according to place, time, and circumstance, to hide their inner state and behave outwardly like ordinary people. The Upaniṣadic ideal **pāṇḍityaṃ nirvidya bālyena tiṣṭhāset**, “after becoming disillusioned even with learned display, one should remain in childlike simplicity,” is relevant. The verse also reflects a common feature of worldly life: even those who walk a proper path may have defects falsely attributed to them and be criticized. (71)
+
+---
+</details>
 </details>
 ## ०७२ शूळ् हिन्ऱ
 
@@ -21693,6 +25028,45 @@ The verses should be arranged this way to convey the sequential meaning: *thinga
 *svApadhESam* (distinguished meaning): Just as it has been said in periya thiruvandhAdhi 24 “*iruLanna mAmEni*” (divine form which resembles darkness), the dark night reminded AzhwAr of sarvESvaran’s divine form and tormented him. On top of that, chandhiran reminded him of sarvESvaran’s divine face and divine conch and tormented him even further.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The heroine now laments that the very thing expected to remove one enemy has become an even greater enemy.
+
+**Tamil Mūlam**
+
+சூழ்கின்ற கங்குற் சுருங்காவிருளின் கருந்திணிம்பை போழ்கின்ற திங்களம் பிள்ளையும் போழ்க, துழாய் மலர்க்கே  
+தாழ்கின்ற நெஞ்சத்தொரு தமியாட்டியேன் மாமைக்கின்று  
+வாழ்கின்றவாறு இதுவோ, வந்து தோன்றிற்று வாலியதே.
+
+**IAST Transliteration**
+
+cūḻkiṉṟa kaṅkuṟ curuṅkā iruḷiṉ karun-tiṇimpai  
+pōḻkiṉṟa tiṅkaḷ-am-piḷḷaiyum pōḻka; tuḻāy malarkkē  
+tāḻkiṉṟa neñcattu oru tamiyāṭṭiyēṉ māmaikku iṉṟu  
+vāḻkiṉṟavāṟu ituvō? vantu tōṉṟiṟṟu valiyatē.
+
+**English Translation of the Pāsuram**
+
+Let even the lovely child of the moon, which splits the dense black mass of the unshrinking darkness that surrounds the night, split me as well! I am a woman unmatched in loneliness, my heart bowed down only for his tulasī blossom. Is this the way my beautiful complexion is to survive now? What has come and appeared is stronger even than the darkness.
+
+**English Translation of the Commentary**
+
+As the night advanced, the surrounding darkness became ever denser and more frightening. When the crescent moon began to rise and split that darkness, the heroine initially thought an enemy had been removed. Instead the moon, notorious for tormenting separated lovers, inflicted an even more severe pain.
+
+Her heart has one desire only: to obtain the tulasī blossom worn by the Lord. She already suffers in unparalleled loneliness, and now the moonlight steals away all the remaining beauty and colour of her body. The moon is thus more powerful and cruel than the darkness. In darkness the neighbours at least cannot see and criticize her; in moonlight everyone can look upon her and say, “See how blameworthy this girl has become!”
+
+Piḷḷai Amudanār compared the condition to a gentle Brāhmaṇa in a forest who, pursued by a cow, somehow kills it, only to fall immediately into the mouth of a tiger. Escape from one calamity merely leads into a worse one.
+
+The final phrase may be parsed: “The lovely child of the moon came and appeared precisely as something powerful,” or “that which came into manifestation proved stronger.” The Tārkikas define darkness as a mere absence of light, an *abhāva*, whereas Vedāntins can treat it as a positive entity. In either case darkness ordinarily seems simply to be present or to appear; one does not perceive it physically travelling from elsewhere. The moon, however, visibly “comes and appears.” The heroine therefore says that the thing that actively arrived has proved stronger than the darkness that merely manifested.
+
+In the dark, her desire for the Lord might be explained simply as fear of being alone; that loneliness could in principle be relieved by the presence of a companion. Under moonlight, however, longing for the beloved is no longer merely desire to remove fear. Moonlight is precisely the season for positive enjoyment and union. Failure to obtain the desired beloved at the very time suited for delight produces a sharper pain. Hence the moon is crueller than darkness.
+
+*Tiṅkaḷ-am-piḷḷai* can denote the young crescent, a “child-moon,” though because the preceding pāsuram can be read with a full moon, some extend the reference to the moon more generally. The darkness reminds her of the Lord's dark body; the moon reminds her of his luminous face and of the white Pāñcajanya. Both therefore become instruments of remembrance and pain. (72)
+
+---
+</details>
 </details>
 
 ## ०७३ वाल् वॆण्णिल
@@ -21838,6 +25212,44 @@ This matured evening (night) is filling up the milk of whitish moon in the conta
 
 *svApadhESam* (distinguished meaning): This pAsuram states the doubt that those, who saw AzhwAr suffering from the distress due to separation, had in the protective ability of sarvESvaran.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+In the previous pāsuram the heroine blamed the moon as crueler than darkness. Here the companion or mother instead praises the moon and locates the real fault in the absent hero.
+
+**Tamil Mūlam**
+
+வால் வெண்ணிலவு உலகாரச் சுரக்கும் வெண்திங்களென்னும்  
+பால் விண் சுரவி சுர முதிர்மாலை, பரிதிவட்டம்  
+போலுஞ் சுடாடலாழிப்பிரான் பொழிலேழளிக்கும்  
+சால்பின் தகைமை கொலாம், தமியாட்டி தளர்ந்ததுவே.
+
+**IAST Transliteration**
+
+vāl-veṇ-nilavu ulakāra-c curakkum veṇ-tiṅkaḷ eṉṉum  
+pāl viṇ-curavi curam utir-mālai, pariti-vaṭṭam  
+pōluñ cuṭar-aṭal-āḻip-pirāṉ poḻil-ēḻ aḷikkum  
+cālpiṉ takaimai kolām, tamiyāṭṭi taḷarntatuvē.
+
+**English Translation of the Pāsuram**
+
+The white moon is the udder of the sky-cow, pouring out exceedingly white moonlight like milk until the whole world is filled. At this mature evening, why then has this lonely girl collapsed? Perhaps this is the manner of the sovereignty by which the Benefactor, who bears the fierce discus blazing like the solar orb, “protects” all the seven worlds.
+
+**English Translation of the Commentary**
+
+The sky is imagined as a cow. Its udder is the white moon, and the intensely white moonlight is milk being poured out until the vessel of the whole world is full. Mature evening is, as it were, the cowherd who milks this sky-cow. A person drinking such cooling milk ought to become clear-minded and strong. If the heroine instead grows faint, the blame belongs not to the moon but to the rule of her hero.
+
+The Lord holds the mighty discus whose surrounding blaze resembles the luminous circle around the sun and whose power destroys every enemy. He is celebrated as the protector of all seven worlds. Yet he has left this particular dependent alone. Her collapse is therefore the result of his manner of “protecting.” If he appeared with his discus, the same moon would pour cooling milk for her instead of tormenting her. “What can the moon do?” asks the companion; the decisive factor is his presence or absence.
+
+Some commentators make the moon itself the cow rather than its udder. In *curam utir-mālai*, *cura* can be treated as a verbal noun meaning “flowing, secretion.” Others compare this image with a verse in the *Sundara Kāṇḍa* of Kampaṉ's Rāmāyaṇa, where the sky is a cow, the white moon the udder, the rays streams from the teat, and moonlight milk. The cited Tamil verse describes just this extended metaphor. On that comparison *viṇ-curavi* means “the cow that is the sky,” while “moon” is joined with *curam*, the place from which the milk flows. *Curam* may be understood as the udder, teat, or outlet. *Pāl* can be joined explicitly with “moonlight,” though the identity of moonlight with milk is obvious even if left implicit.
+
+The word *vāl* can mean both whiteness and abundance; here the commentator prefers the sense “greatly, abundantly.” *Curam-utir-mālai* can make evening the milker. Evening's relation to the udder is temporal, while the cowherd's relation is physical; the compound compresses both.
+
+The doctrinal lesson is that created things become favourable or hostile according to the Lord's will. Therefore one should not ultimately hate an intermediary object such as the moon; one should understand the sovereign source that makes it beneficial or painful in a given state. (73)
+
+---
 </details>
 </details>
 
@@ -21990,6 +25402,46 @@ sarvESvaran is lying on the divine mat of thiruppARkadal in which the huge waves
 
 *svApadhESam* (distinguished meaning): By this, the pAsuram explains how those who were near AzhwAr comforted him \[when he was suffering from separation from sarvESvaran\] by telling him about the qualities of sarvESvaran lying in thiruppARkadal, protecting the worlds by keeping them in his divine stomach and carrying out *gOvardhanOddhAraNam* (lifting the gOvardhana mountain) to protect the people. AzhwAr sustains himself by meditating on such qualities.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Once the heroine's complaint about the Lord's way of protecting the worlds becomes known, the hero arranges some consolation. After experiencing its effect, she speaks this pāsuram.
+
+**Tamil Mūlam**
+
+தளர்ந்தும் முறிந்தும் வருதிரைப் பாயல், திருநெடுங்கண்  
+வளர்ந்து மறிவுற்றும் வையம் விழுங்கியும், மால் வரையைக்  
+கிளர்ந்து மறிதரக் கீண்டெடுத்தான் முடிசூடுதுழாய்  
+அளைந்துண் சிறு பசுந்தென்றல், அந்தோ! வந்துலாகின்றதே.
+
+**IAST Transliteration**
+
+taḷarntum muṟintum varu-tiraip pāyal, tiru-neṭuṅ-kaṇ  
+vaḷarntum aṟivu uṟṟum, vaiyam viḻuṅkiyum, māl-varaiyaik  
+kiḷarntu maṟitara-k kīṇṭeṭuttāṉ muṭi-cūṭu tuḻāy  
+aḷaintu uṇ ciṟu pacun-teṉṟal, antō! vantu ulākiṉṟatē.
+
+**English Translation of the Pāsuram**
+
+On the serpent-bed amid waves that rise, weaken, break, and come as spray, he lets his long sacred eyes “sleep” while remaining fully aware; he swallows the world, and he once tore up the great mountain and raised it high, turning it over as a shelter. Now a small fresh southern breeze, having mingled within and drunk deeply of the tulasī that crowns that Lord, has come and moves about here - ah, what a wonder!
+
+**English Translation of the Commentary**
+
+One interpretation places the hero on his way to unite with the heroine. Thinking of her collapse, he comes toward her, and before his body itself becomes visible the gentle breeze arrives carrying the fragrance of the tulasī on him and announces his approach. The heroine experiences it and speaks in joy.
+
+Periyavāccāṉ Piḷḷai's explanation instead makes the companion the speaker. The heroine sees a breeze approaching from a distance and fears another tormentor. The companion says, “This is not an ordinary wind; it is the wind carrying the fragrance of his sacred tulasī.” The older commentary explicitly says that the breeze “entered and wandered within the tulasī, filled itself with its fragrance, and, without stopping anywhere in between, came directly here.” Although the transmitted text reads *antō!*, “alas!/ah!”, the older explanation can almost suggest *aṉṟō?*, “is it not indeed [the tulasī-breeze]?” If *antō* is retained, it may express the companion's pain that the heroine still grieves at a moment when she ought to rejoice; or the heroine herself may use it as an exclamation of wonder and joy.
+
+The first half of the pāsuram expands the Lord's protective paradoxes. The waves of the Milk Ocean are liquid and therefore lose form as they rise; the force of wind breaks them into spray. Those droplets spread without obstructing the Lord reclining upon Ādiśeṣa. In that bed he “grows his eyes,” a Tamil idiom for sleeping, yet simultaneously remains perfectly conscious. Why can he sleep? Because at dissolution he has swallowed the whole universe into his belly, so there is nothing external still requiring his glance. Even while “asleep,” he remains aware of the welfare of all beings.
+
+The verse then passes from this universal protection to a special act of affection. In Kṛṣṇa's incarnation he uprooted Govardhana, raised it, and turned the mountain into an umbrella to protect the cows and cowherds, thereby crushing Indra's pride and receiving from him the name Govinda. He is thus crowned as universal Lord both by preserving all beings at dissolution and by protecting particular dependants in intimate situations.
+
+There is also a devotional etiquette in the tulasī image. The Lord is said to receive upon his head what *paramaikāntins* offer exclusively to him, while offerings from others may be received at his feet. Wishing to honour this chaste heroine as one of those highest dependants, he plans to reward her with the tulasī of his crown. Though tulasī adorns him from blazing crown to sacred feet, he sends a wind that specifically touches the crown-garland. Because that fragrance mingles with the scent of his hair, its arrival reveals both the intimacy of the contact and the respect he bears for her.
+
+The breeze therefore proves that the hero values her and is drawing near. In such circumstances, why continue to grieve? Joy is the proper response. (74)
+
+---
 </details>
 </details>
 
@@ -22157,6 +25609,46 @@ Oh you people who have radiant face having splendorous eyes which are like arrow
 *svApadhESam* (distinguished meaning): those who saw AzhwAr said “There is none like AzhwAr in both the vibhUthis”. Those who are in nithyavibhUthi are constantly in engagement with bhagavath vishayam (matters relating to sarvESvaran). Those who are here (leelAvibhUthi) are constantly engaging with worldly matters. AzhwAr is distinct from both of them. He is without permanent engagement with bhagavath vishayam \[since he is still here\]. He is not sustaining himself with food, water etc \[like the chEthanas who are here\]. Thus this explains how he is outside the nature of both vibhUthis.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Those belonging to the hero praise and question the companions who belong to the heroine.
+
+**Tamil Mūlam**
+
+உலாகின்ற கெண்டை யொளியம்பு, எம்மாவியை யூடுருவக்  
+குலாகின்ற வெஞ்சிலை வாள் முகத்தீர்!, குனிசங்கிடறிப்  
+புலாகின்ற வேலைப்புணரி யம்பள்ளியம்மானடியார்  
+நிலாகின்ற வைகுந்தமோ?, வையமோ? நும் நிலையிடமே.
+
+**IAST Transliteration**
+
+ulākiṉṟa keṇṭai oḷi-ampu, em āviyai ūṭuruvak  
+kulākiṉṟa veñ-cilai vāḷ-mukattīr! kuṉi-caṅku iṭaṟip  
+pulākiṉṟa vēlaip puṇari am-paḷḷi ammāṉ-aṭiyār  
+nilākiṉṟa vaikuṇṭamō, vaiyamō, num nilai-iṭamē?
+
+**English Translation of the Pāsuram**
+
+O radiant-faced women whose cruel bow-like brows bend so that the shining arrows - the roaming *keṇṭai*-fish of your eyes - pass straight through our very souls! Tell us: is the place where you dwell Vaikuṇṭha, where the servants of the Lord abide - the Lord whose lovely couch is the ocean with its shore, where curved conches move about and strike the feet of those who walk - or is your dwelling really this earth?
+
+**English Translation of the Commentary**
+
+Seeing the companions of the heroine, who loves Śrīpati intensely, the attendants of the hero conceive a thought. Scripture describes the liberated as eating, playing, and delighting in the company of the Lord, even moving with him and Śrī wherever the Divine Couple goes. These attendants desire to accompany the two Lords everywhere and perform the services appropriate to both. They therefore think: “If we married these women who are intimate companions of Śrī-like heroine, our service to the Divine Couple could be carried out even more perfectly.”
+
+With that intention they look upon the companions. Their radiant faces contain brows curved like bows, and those bows discharge the bright arrows of fish-like eyes. The arrows pierce the very selves of the men who behold them. The men therefore ask in wonder: “You are so intimate with this heroine who resembles Pirāṭṭi. Did you too descend from Paramapada along with her? Or were you actually born in this world and somehow attained such astonishing fortune? Will you accept us as partners so that together we may serve the two who are our *śeṣins*?” It is extraordinarily rare to find embodied beings in this world so detached from ordinary objects and so completely absorbed in service.
+
+The pāsuram thereby indirectly establishes the greatness of the heroine, that is Āḻvār. Similar pāsurams that describe the companions can, where appropriate, be read with the attendants of the hero as prospective lovers whose real purpose is shared divine service.
+
+The commentator draws an ethical lesson: women and men alike should be absorbed in the Lord's service, and marriage should be desired not merely for worldly attraction but because each recognizes the other as a partner favourable to service of the Divine Couple. Their absorption in *kaiṅkarya* ought to be so complete that observers wonder whether they are incarnate beings descended from the divine realm.
+
+Some make the Lord himself the speaker praising the companions. In that case there is no fault in describing their bodies, because the ultimate intention remains the praise of the heroine; by the *kaimutika-nyāya*, praising the extraordinary companions only magnifies the one they serve.
+
+Several lexical readings are recorded. *Pulākiṉṟa* can be understood as “making a sound,” “dawning,” “always remaining like the time of dawn,” or even “smelling of fish.” If derived from a root meaning “to join,” it can signify being united or established. *Vēlai* can mean the sea, the seashore, or the breaking line of waves; *puṇari* is the wave-filled ocean. The curved conches are imagined as moving along the shore and striking the feet of walkers. (75)
+
+---
+</details>
 </details>
 
 ## ०७६ इडम् पोय्
@@ -22307,6 +25799,41 @@ Oh mind which is craving for the beautiful divine thuLasi garland of sarvESvaran
 
 *svApadhESam* (distinguished meaning): AzhwAr is narrating about how in a situation when he could not get the beautiful divine thuLasi garland which sarvESvaran wore when he mercifully measured the worlds, even favourable objects \[such as chandhiran\] turn out to be harmful.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The heroine speaks to her heart about the cruelty of the moonlight.
+
+**Tamil Mūlam**
+
+இடம் போய் விரிந்திவ்வுலகளந்தான், எழிலார் தண்டுழாய் வடம் போதினையும் மடநெஞ்சமே!, நங்கள் வெள்வளைக்கே  
+விடம் போல் விரிதலிது வியப்பே வியன் தாமரையின்  
+தடம் போதொடுங்க, மெல்லாம்பல் அலர்விக்கும் வெண்திங்களே.
+
+**IAST Transliteration**
+
+iṭam pōy virintu ivvulakaḷantāṉ, eḻil-ār taṇ-tuḻāy  
+vaṭam pōtil naiyum maṭa-neñcamē! naṅkaḷ veḷ-vaḷaikkē  
+viṭam pōl virital itu viyappē? viyan-tāmaraiyiṉ  
+taṭam pōtu oṭuṅka, mel-āmpal alarvikkum veṇ-tiṅkaḷē.
+
+**English Translation of the Pāsuram**
+
+O foolish heart, you waste away for a flower in the beautiful cool tulasī garland of him who went upward, expanded, and measured these worlds. Is it any wonder that the white moon spreads like poison against our white bangles? It is the same moon that makes the broad blossoms of the magnificent lotus close while causing the paltry water-lilies to open.
+
+**English Translation of the Commentary**
+
+“Do not be surprised that the moon, which floods everywhere with white light, does not make us blossom as it makes the small *āmpal* flowers bloom. Look at its established character. It causes the great lotus - a flower comparable to the Lord's feet and other limbs and fit for his worship - to close. Such a being naturally waits for the very moment when you are withering for a blossom of his tulasī and then attacks.”
+
+The heroine's body wastes away; the bangles therefore loosen and fall. If the Tall Lord who expanded everywhere and measured the worlds were now close by, the moon itself would disappear without leaving a trace. In his absence, alas, its light spreads like poison. The heroine says all this to her own mind.
+
+*Pōtu naiyum* can be divided “withers for the flower,” or *pōtu inaiyum*, “laments for the flower”; the meaning is essentially the same. The phrase “against our white bangles” is ironic: because the moon is white, one might expect sympathy with white bangles, just as it favours pale water-lilies. Instead it treats the bangles as it treats the white lotus - as an enemy.
+
+The commentator suggests a theological play behind this hostility. Both lotus and bangles derive their true excellence through relation with the solar source - and, symbolically, through relation with the *Sūris* or with the Lord who is their support. Perhaps the moon opposes them precisely because their greatness arises from such a superior refuge. (76)
+
+---
 </details>
 </details>
 
@@ -22466,6 +25993,46 @@ It was the time of dusk when the King sUriyan, who has been ruling righteously w
 *svApadhESam* (distinguished meaning): In the previous pAsuram, AzhwAr’s distress in not getting the garland which sarvESvaran wore at the time he measured the worlds, and which he desired, was narrated. In this pAsuram, AzhwAr’s distress in not getting the garland which sarvESvaran wore after annihilating rAvaNa, which AzhwAr desired, has been narrated.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The heroine protests: “Why speak only of what happens when moonlight spreads? Evening itself is already torment enough.”
+
+**Tamil Mūlam**
+
+திங்களம் பிள்ளை புலம்பத் தன் செங்கோலரசுபட்ட  
+செங்களம் பற்றி நின்றெள்கு புன்மாலை, தென்பாலிலங்கை  
+வெங்களம் செய்த நம் விண்ணோர் பிரானார் துழாய் துணையா  
+நங்களை மாமை கொள்வான், வந்து தோன்றி நலிகின்றதே.
+
+**IAST Transliteration**
+
+tiṅkaḷ-am-piḷḷai pulampat taṉ ceṅkōl aracu paṭṭa  
+ceṅ-kaḷam paṟṟi niṉṟu eḷku puṉ-mālai, teṉpāl ilaṅkai  
+veṅ-kaḷam ceyta nam viṇṇōr pirāṉār tuḻāy tuṇaiyā  
+naṅkaḷatu māmai koḷvāṉ, vantu tōṉṟi nalikiṉṟatē.
+
+**English Translation of the Pāsuram**
+
+This wretched evening, grieving while its beautiful child the moon laments, clings to the red battlefield where its righteous king, the sun, has fallen. Taking as its ally the tulasī of our Lord of the celestials - he who turned southern Laṅkā into a terrible battlefield - it has come forth to strip away our complexion and now torments us.
+
+**English Translation of the Commentary**
+
+“Look at the wicked nature of this miserable evening,” says the heroine. The sun had ruled throughout the day, extending his rays everywhere like a just king wielding a straight sceptre. Evening is imagined as his wife, remaining hidden within the inner apartments during his reign together with their child, the moon. When the sun falls on the red battlefield of the western sky, the wife comes to that battlefield with her moon-child and laments the death of her husband. Yet instead of limiting herself to her own grief, she decides that because she suffers, others too must suffer.
+
+She cannot torment the heroine unaided, so she seeks an ally. Astonishingly, the very tulasī of the Lord - an object ordinarily beyond her reach - becomes her helper. Tulasī belonging to the universally expanded Trivikrama might at least be imagined as accessible everywhere. But tulasī associated with Rāma is much harder to obtain, since he insists, “I consider myself a human,” and does not generally display himself adorned in overtly divine insignia. Yet after he transformed Laṅkā into a battlefield and destroyed the Rākṣasas, Brahmā and the other gods praised him openly as Nārāyaṇa, Lord of the nitya-sūris. Perhaps at that time they adorned him with tulasī as well. Thus even this rare tulasī can be poetically imagined as available to evening.
+
+The heroine's own intense desire for that rare garland makes its absence painful. Evening therefore finds the perfect weapon: it allies itself with the unattainable tulasī and increases her longing until her bodily colour fades.
+
+The commentary playfully entertains further Rāmāyaṇa identifications. Perhaps Tārā, enraged because Vāli was slain, has returned as Evening with her son Aṅgada in the form of the moon and now torments the heroine who belongs to Tirumāl. Or perhaps Tāṭakā, once queenlike in the forest and struck down by Rāma while her son Mārīca lamented, has returned as this avenging evening. Such fanciful associations illustrate the heroine's delirious tendency to discover hostile agency everywhere.
+
+Another reading changes the emotional point. The heroine may be so sympathetic that seeing evening itself afflicted - grieving over the fallen sun - doubles her sorrow. Because Āḻvār, as in the Tiruvāymoḻi passage beginning “the mouth and the waves,” often sees every sentient and insentient thing before him as sharing his own grief, the mere appearance of a suffering evening can itself torment him.
+
+The reference to the Lord who made southern Laṅkā a battlefield finally becomes an accusation. “He made immense effort to recover Sītā; why is he idle in my case?” Sītā herself told Hanumān that the Rāma who used even the Brahmāstra against a mere crow for her sake ought surely to act against Rāvaṇa and the Rākṣasas. Parāṅkuśa Nāyaki now reasons similarly: “For Sītā he turned Laṅkā into a field of slaughter. Could he not at least give me one tiny tulasī blossom?” (77)
+
+---
+</details>
 </details>
 
 ## ०७८ नलियुम् नरहनै
@@ -22612,6 +26179,39 @@ Then, was it due to someone else?
 
 **meliyum mada nenjinAr** – if one desires something which is possible to get, yet if it is not obtained, there will be sorrow. But what will happen if one desires to get something which is impossible to get? This is what the stubborn heart did for me, leading to this agony.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The thought extends beyond Sītā. The Lord did not grace only one woman who had already sought him. He killed Narakāsura for sixteen thousand captive women who did not yet personally know him, and he fought Bāṇa and even the assembled gods for Uṣā, an Asura princess who loved his grandson Aniruddha. Why, then, does he neglect only this heroine? Unlike Rāma, Kṛṣṇa is also characteristically adorned with tulasī, making the complaint still sharper.
+
+**Tamil Mūlam**
+
+நலியும் நரகனை வீட்டிற்றும் வாணன் திண்டோள் துணித்த  
+வலியும் பெருமையும் யாம் சொல்லும் நீர்த்தல்ல, மைவரை போல் பொலியுமுருவிற் பிரானார் புனை பூந்துழாய் மலர்க்கே  
+மெலியு மடநெஞ்சினார், தந்து போயின வேதனையே.
+
+**IAST Transliteration**
+
+naliyum narakaṉai vīṭṭiṟṟum, vāṇaṉ tiṇ-tōḷ tuṇitta  
+valiyum perumaiyum yām collum nīrttalla; mai-varai pōl  
+poliyum uruvil pirāṉār puṉai pūn-tuḻāy malarkkē  
+meliyum maṭa-neñciṉār, tantu pōyiṉa vētaṉaiyē.
+
+**English Translation of the Pāsuram**
+
+The strength with which he destroyed the tormenting Naraka and cut off Bāṇa's mighty arms, and the greatness displayed therein, are not of a kind that we can adequately describe. Yet my foolish heart, wasting away merely for a blossom of the flowering tulasī worn by that Lord whose body shines like a mountain of dark collyrium, has left me and gone to him, giving me nothing but pain.
+
+**English Translation of the Commentary**
+
+The Lord's power in overthrowing Narakāsura and severing the massive arms of Bāṇāsura cannot be measured in ordinary speech. Nor can his supremacy over Śiva and the other gods, manifest in the Bāṇa episode, be adequately expressed. His form gleams like a dark mountain made of black pigment, and on that form he wears flowering tulasī.
+
+The heroine's heart had been speaking with her and sharing her distress. Now even that foolish heart has left her and gone to the very Lord who performed such rescues. It departed because it could no longer endure the desire for a single tulasī blossom from him. What has it left behind for its owner? Only *vedanā*, suffering. Thus even the inner organ that should have supported her joins the absent Lord and becomes another cause of separation.
+
+The verb *vīṭṭiṟṟu* means “caused to fall, destroyed.” (78)
+
+---
 </details>
 </details>
 
@@ -22773,6 +26373,43 @@ sarvESvaran is described by the vEdhas, he wears the divine sacred thread with w
 
 **viNNuLArilum sIriyarE** – unlike those who are permanently enjoying sarvESvaran from *that* place \[nithyavibhUthi\], those who are in samsAram, which is the exact opposite of nithyavibhUthi, and having the activity of worshipping him as a constant behaviour, are more eminent than nithyasUris.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Āḻvār now praises the devotees, teaching that their grace itself brings one to the Lord. The mood resembles Sītā's lament in the Sundara Kāṇḍa: “Blessed are those who behold my Lord - lotus-petal-eyed, lion-gaited, grateful, and sweet-spoken.”
+
+**Tamil Mūlam**
+
+வேதனை, வெண்புரி நூலனை, விண்ணோர் பரவுகின்ற நாதனை ஞாலம் விழுங்கும் அநாதனை, ஞாலம் தத்தும்  
+பாதனைப் பாற்கடற் பாம்பணைமேற் பள்ளிகொண்டருளும்  
+சீதனையே தொழுவார், விண்ணுளாரிலுஞ் சீரியரே.
+
+**IAST Transliteration**
+
+vētaṉai, veṇ-puri nūlaṉai, viṇṇōr paravukiṉṟa  
+nātaṉai, ñālam viḻuṅkum anātaṉai, ñālam tattum  
+pātaṉaip pāṟ-kaṭaṟ pāmp-aṇai mēl paḷḷikoṇṭaruḷum  
+cītaṉaiyē toḻuvār, viṇṇuḷārilum cīriyarē.
+
+**English Translation of the Pāsuram**
+
+Those who worship him are more glorious even than the dwellers of heaven: him who knows all the Vedas, who wears the pure white sacred thread, whom the celestials praise as their Lord, who swallows the worlds and has no Lord above himself, whose feet measured all the worlds, and who graciously reclines cool and compassionate upon the serpent-bed in the Milk Ocean.
+
+**English Translation of the Commentary**
+
+*Vētaṉ* can mean “the knower of all the Vedas” or “the One taught by all the Vedas.” *Veṇ-puri nūlaṉ* straightforwardly depicts him with the white yajñopavīta and can be especially relished in an *arcā* manifestation where the sacred thread is visibly adorned upon him.
+
+The phrase admits a symbolic interpretation too. “White” signifies *sattva*, *puri* desire or intention, and *nūl* scripture. Thus “white-threaded” can mean the author and subject of scriptures whose intention is fixed on pure *sattva*, especially the sāttvika śāstras such as Pāñcarātra. He composes them and is perfectly determined by them.
+
+*Cītaṉ* is “the cool one,” one whose nature removes burning distress. A variant association with *Śrī-dhan* is also noted, yielding the sense “the giver of knowledge and every auspicious wealth.”
+
+Why say that those who worship him are superior even to the nitya-sūris? There is little wonder in flawless, omniscient heavenly beings worshipping the Lord in the environment of Paramapada. The astonishing thing is to find someone in this world who has fallen into the waste of *prakṛti*, is assaulted by the five senses and their petty pleasures, lives among people who distrust the Vedas and sāttvika śāstras, honour almost demonic rulers, and make betrayal of others their occupation - yet still refuses that current and seeks the Supreme Person alone. To remain uncontaminated while surrounded by obstacles gives such earthly devotees a distinctive excellence.
+
+The heroine's prayer beneath the praise is: “May such a condition become firm in me. Let my mothers and companions not behave in ways that obstruct it. A woman dependent upon others may otherwise be prevented from worshipping only him.” The pāsuram therefore both exalts the devotees and asks for the social freedom to remain wholly oriented toward the Lord. (79)
+
+---
 </details>
 </details>
 
@@ -22938,6 +26575,49 @@ What is the need to shower his mercy here, now?
 *svApadhESam* (distinguished meaning): AzhwAr mercifully says that since the time of stay in samsAram creates ignorance, he wants sarvESvaran to redeem him soon from it.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Through the merit of praising the devotees, the heroine gains a state in which the Lord becomes responsive to her. She now prays that evening and darkness cease tormenting her. She compares his present “rule” over her to earthly kingships and to the daytime rule of the sun: all such regimes end. Let this deceptive reign end too, so that his true, natural sovereignty of grace may arise.
+
+**Tamil Mūlam**
+
+சீரரசாண்டு தன்செங்கோல் சிலநாள் செலீஇக் கழிந்த பாரரசொத்து மறைந்தது நாயிறு, பாரளந்த  
+பேரரசே! எம்விசும்பரசே! எம்மை நீத்து வஞ்சித்  
+தோரரசே! அருளாய், இருளாய் வந்துறுகின்றதே.
+
+**IAST Transliteration**
+
+cīr-aracāṇṭu taṉ ceṅkōl cila-nāḷ celīik kaḻinta  
+pār-aracu ottu maṟaintatu nāyiṟu; pār-aḷanta  
+pēr-aracē! em vicumpu-aracē! emmai nīttu vañcittu  
+ōr-aracē! aruḷāy; iruḷāy vantu uṟukiṉṟatē.
+
+**English Translation of the Pāsuram**
+
+The sun has disappeared like an earthly king who ruled splendidly for a time, sent forth his just sceptre, and then lost his throne. O Great King who measured the earth! O King of our heavenly realm! O unique king who has abandoned us and ruled by deception - show grace! Darkness has taken form and has come upon me, surrounding and touching me.
+
+**English Translation of the Commentary**
+
+Great earthly kings - Māndhātṛ, Bhagīratha, Sagara, and others - governed excellently enough that people remembered an era by the ruler's own name, just as they speak of “Rāma's reign.” Yet all were subject to time; eventually their kingships ended. The sun too has ruled by day, benefiting people like the heroine, and has now vanished. The present night is so long that it seems as though, like a dead king, the sun will never return.
+
+But the Lord once devised a great strategy to end the sovereignty of the Asura Mahābali. Surely it is easy for him to end the “kingdom of darkness.” If he merely appears before the heroine, its cruelty vanishes by itself. Why then does he refrain?
+
+She sarcastically proposes an answer: perhaps, alongside titles such as “Lord of the sport-world” and “Lord of Paramapada,” he desires a new imperial name - “the Sovereign who deceived the devotee Parāṅkuśa.” Such a kingship is unworthy of him. His true and splendid sovereignty extends naturally over both vibhūtis; why seek this one disgraceful little “kingdom” established by abandoning a dependent? Let him see her miserable state and return to his natural rule of compassion.
+
+The final image has a double force. Darkness has come to touch and envelop her. Instead, she wants *him*, dark as that darkness, to come and “be joined” to her. Let the false darkness be displaced by the dark Lord himself.
+
+The plural “us” in “abandoning us” may imply: “We are not like those born with demonic disposition in Asura and Rākṣasa lineages. Even us, filled with *daivī-sampat* and attached only to you, will you abandon?” The syntax also permits “having separated us and deceived us, O unrivalled ruler,” or “having lied ‘I will never leave you’ and then removed yourself, you have become unequalled in the art of abandoning devotees.”
+
+Traditional commentators differ over the sequence of *vañcittu* and *nīttu*. One explanation, attributed to Piḷḷān, takes “deceiving” first as a participial qualification; Bhaṭṭar is said to reverse the order, “deceiving and then separating.” Another simply construes “O king who deceived,” with an elided nominal ending. All preserve the accusation that the Lord's present conduct contradicts his proper sovereignty.
+
+*Celīi* is an extended metrical form of “having caused to proceed,” referring to the sun's sceptre or command. “O king of our heaven” contains another lament: “You once treated me as equal in value to heaven itself; now you have placed me below even the earth. You measured the earth with your feet and personally came into contact with it; I have not received even that.”
+
+*Uṟukiṉṟatu* can mean “comes and stands touching,” “draws close,” or simply “torments.” One may supply “night” as the subject: “the night has become darkness and comes near.” Or *iruḷ āy* can mean that darkness itself has acquired positive presence and now touches her. The heroine's distress is like the horror of Rāvaṇa touching Sītā: the Lord ought to be the one who comes into intimate contact, yet hostile darkness has usurped that place. (80)
+
+---
+</details>
 </details>
 
 ## ०८१ उऱुहिन्ऱ तन्मङ्गळ्
@@ -23097,6 +26777,45 @@ Should the disease as well as the remedy be fully analysed before doing anything
 *svApadhESam* (distinguished meaning): this pAsuram narrates the way AzhwAr is immersed in matters relating to bhagavAn such that it becomes difficult both for those who try to sustain him and for sarvESvaran \[the protector\].
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+This is the companion's speech rejecting the mothers' attempted remedies and their resort to possession-rites or lesser deities.
+
+**Tamil Mūlam**
+
+உறுகின்ற கன்மங்கள் மேலன ஓர்ப்பிலராய், இவளைப்  
+பெறுகின்ற தாயர் மெய்நொந்து பெறார் கொல், துழாய் குழல்வாய் துறுகின்றிலர் தொல்லை வேங்கடம் ஆட்டவும் சூழ்கின்றிலர்  
+இறுகின்றதால் இவளாகம், மெல்லாவி யெரி கொள்ளவே.
+
+**IAST Transliteration**
+
+uṟukiṉṟa kaṉmaṅkaḷ mēlaṉa ōrppilarāy, ivaḷaip  
+peṟukiṉṟa tāyar mey-nontu peṟār kol? tuḻāy kuḻal-vāy  
+tuṟukiṉṟilar; tollai vēṅkaṭam āṭṭavum cūḻkiṉṟilar;  
+iṟukiṉṟatāl ivaḷ ākam, mel-āvi eri koḷḷavē.
+
+**English Translation of the Pāsuram**
+
+These mothers, though they have this girl with them, do not examine which of the higher remedies truly applies to her. Will they wear themselves out and lose the very daughter they claim to have borne? They do not heap the Lord's tulasī into her hair; they do not even resolve to take her to ancient Vēṅkaṭa and bathe her there. Meanwhile her body is dying, her delicate life consumed by the fire of separation.
+
+**English Translation of the Commentary**
+
+Because the verse says that the mothers fail to inquire into “higher acts” and do not resort to the ancient Vēṅkaṭa, it implicitly criticizes them for turning instead toward recently adopted deities and inferior rites. This makes the pāsuram a classic speech of the intimate companion who rejects the *veṟi* or possession-ritual.
+
+The proper “higher acts” are those capable of removing this girl's suffering. The mothers have not paused to distinguish which remedies genuinely correspond to the cause. They have the girl physically near them, yet behave almost as though they had never truly become her mothers. A real mother would not merely watch her body burn and perform irrelevant rites.
+
+They should first do what was taught earlier: bring tulasī connected with the Lord and not merely wave a token amount over her. If they truly bore this child and possess maternal compassion, they ought to take tulasī in great heaps and fill her hair with it. Earlier the companion had said that even a garland, a leaf, a twig, a root, or the soil from the root would suffice; genuine mothers, hearing that, would overwhelm her with the sacred plant.
+
+Nor do they plan to take her to the ancient Vēṅkaṭa. Several meanings are possible. They could bring her to the sacred waters of Tiruvēṅkaṭa and bathe her. They could immerse her in the divine pool identified with Brahman itself, recalling a statement such as “this Brahman has entered here” and the imagery of sacred tanks shining like the lotus of his navel. They could at least make a vow or prayer to Vēṅkaṭa. Instead, the mothers themselves “dance” in ceremonies for some newly adopted deity, physically shaking their bodies in possession-rites, while failing to turn toward the old family Lord, the ancient resident of Vēṅkaṭa brought, as it were, from Paramapada itself.
+
+*Uṟukiṉṟa kaṉmaṅkaḷ mēlaṉa* can alternatively mean “improper acts are being performed one after another,” with *mēlaṉa* indicating repeated escalation. *Peṟukiṉṟa* can be glossed “those who bore her,” though the present-tense sense “those who presently have her near them” gives elegant agreement with *ōrppilarāy*. *Peṟār kol* may mean “perhaps they did not really bear her,” as though she were only an adopted girl. Or the sentence can mean that the mothers themselves will exhaust their bodies in these new rites and thereby fail to preserve the daughter.
+
+The immediate urgency is simple: separation-fire has entered her delicate life and her body is dying. Every moment spent on a remedy unrelated to the Lord is dangerous. (81)
+
+---
+</details>
 </details>
 
 ## ०८२ ऎरिकॊळ् शॆन्नायिऱिरण्डुडने
@@ -23245,6 +26964,50 @@ Alternatively
 
 **viriva solleer** – tell me a refuge. In this context, the term *viriva* refers to being expansive and thus implies a refuge.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Through uninterrupted remembrance of the Lord, the heroine experiences an intense visionary manifestation. She tries to embrace him as though he had appeared externally, but cannot. Not realizing that this is an inward manifestation, she interprets the unattainable vision as something that has appeared only to destroy her and complains to her companions.
+
+**Tamil Mūlam**
+
+எரிகொள் செந்நாயிறிரண்டுடனே, யுதயம் மலைவாய்  
+விரிகின்ற வண்ணத்த எம்பெருமான் கண்கள், மீண்டவற்றுள்  
+எரிகொள் செந்தீவீழசுரரைப்போல எம்போலியர்க்கும்  
+விரிவ சொல்லீரிதுவோ, வையமுற்றும் விளரியதே.
+
+**IAST Transliteration**
+
+erikoḷ ceṉ-nāyiṟu iraṇṭuṭaṉē, utaya-malai-vāy  
+virikiṉṟa vaṇṇatta em-perumāṉ kaṇkaḷ; mīṇṭu avaṟṟuḷ  
+erikoḷ cen-tī vīḻ acuraraip pōla em-pōliyar-k-kum  
+viriva; collīr, ituvō vaiyam muṟṟum viḷariyatē?
+
+**English Translation of the Pāsuram**
+
+My Lord's two eyes spread like two red suns, blazing with fire and rising together from the mouth of the dawn-mountain. They possess their own returning strength; within their red flame Asuras may rightly fall. But why do they spread that same burning even toward people like us? Tell me, companions: is this what is meant when people say that he causes the whole world to flourish under his gaze?
+
+**English Translation of the Commentary**
+
+Vedic tradition describes the sun at dawn as attacked by the Mandeha demons of a distant region. Brāhmaṇas and other qualified persons offer *arghya* water sanctified by the Gāyatrī mantra; strengthened by that rite, the sun overcomes the attackers, who fall like moths into the red fire blazing within him.
+
+The heroine adapts the image. “Take the Lord before me as the dawn-mountain. His two eyes are not one sun but two suns rising together from that mountain, each filled with red flame.” Unlike the ordinary sun, which requires the offered water to recover strength after the demonic assault, these two eyes are inherently powerful and self-restored.
+
+If their fiery power were directed only against persons of *āsurī-sampat*, that would be just. The Lord's glance can destroy demonic tendencies just as the dawn-sun destroys the hostile demons. But these eyes burn even someone like the heroine, who possesses *daivī-sampat* and is devoted to him. “Is this,” she asks ironically, “the celebrated way in which his eyes lovingly cause the whole world to grow?”
+
+The Gītā speaks of two fundamental classes of beings in the world, divine and demonic: **dvau bhūta-sargau loke 'smin daiva āsura eva ca**. If his eyes burn both classes without distinction, what remains of the claim that he preserves and nourishes creation?
+
+One need not object that the Mandehas are technically Rākṣasas while the pāsuram says “Asuras.” The verse does not explicitly name the Mandehas at all; that myth is only the background suggestion evoked by the sunrise image. “Those who fall into the fire” are interpreted broadly as all who possess demonic disposition. The Mandeha episode is therefore implied, not literally reproduced.
+
+Other construals of the final line are also recorded. Perhaps the heroine asks whether the whole world's morning cry of “Hari! Hari! Hari!” arises because these eyes torment everyone in this way. Or she may compare the Lord's former universal spreading as Trivikrama with the present spreading of the eyes: “Did he expand through the whole world then only in the same destructive fashion?” Another possibility is: “Has the whole world desired him only in order to fall and perish in this fire?”
+
+Is such reproach proper from Parāṅkuśa Nāyaki, who reveres the Lord so deeply? The commentator answers that she is actually defending his greatness. Because she herself is scorched by eyes she cannot attain, she imagines that all similarly devoted people must suffer the same way. She then protests: “Such conduct is incompatible with his essential nature; if it continues, even his reputation as protector of the world will be damaged.” Her criticism is therefore born from concern that no deficiency be attributed to the Lord's glory.
+
+*Viriva* is an uninflected or special finite form equivalent to “they spread.” *Viḷari* can mean desire, flourishing, or growth. (82)
+
+---
 </details>
 </details>
 
@@ -23400,6 +27163,41 @@ There is a palm tree in the frontyard of *nAyakí*’s house where a male nighti
 *svApadhESam* (distinguished meaning): those who saw AzhwAr found that his form was getting tormented a lot. They said “Would we see him sustain himself until he reaches his end goal of attaining sarvESvaran? It appears that there is hope only after he leaves this physical form”
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The companion hears the heroine's delirious complaints, observes what the separation has done to her, and speaks in helpless anxiety.
+
+**Tamil Mūlam**
+
+விளரிக்குரலன்றில் மென்பெடை மேகின்ற முன்றிற் பெண்ணை முளரிக்குரம்பை யிதுவிதுவாக, முகில்வண்ணன்பேர்  
+கிளரிக்கிளரிப் பிதற்று மெல்லாவியும் நைவுமெல்லாம்  
+தளரிற்கொலோ வறியேன், உய்யலாவதித் தையலுக்கே.
+
+**IAST Transliteration**
+
+viḷarik-kural aṉṟil meṉ-peṭai mēkiṉṟa muṉṟiṟ peṇṇai  
+muḷarik-kurampai itu ituvāka, mukil-vaṇṇaṉ pēr  
+kiḷarik kiḷarip pitaṟṟum; mel-āviyum naivum ellām  
+taḷaril kolō? aṟiyēṉ, uyyal āvatu it-taiyalukkē.
+
+**English Translation of the Pāsuram**
+
+In the courtyard palm, the male *aṉṟil* bird with its heavy call lives together with its tender mate in this very thorn-built nest. Seeing and hearing them, she repeatedly drags up the Cloud-hued Lord's name with effort and babbles it aloud. Her delicate life weakens; her body wastes away. Must all even these stages collapse still further before this girl can be saved? I do not know how she is to live.
+
+**English Translation of the Commentary**
+
+In the courtyard stands a palm tree in which the *aṉṟil* birds have built a thorny nest. The male remains there with his tender female, making its resonant call and enjoying union. The heroine sees and hears this inseparable pair and immediately thinks: “When will the cloud-coloured Lord remain with me like that?” She struggles to bring his sacred name to her lips again and again and mutters it in delirium.
+
+Even the fragile life still left within her has now diminished. The companion fears that the Lord may be waiting for this state to collapse too and for some still worse condition to arise before he comes personally to unite with her and restore her. “Can the cloud-hued one really be so hard? If she declines beyond even this point, how can she remain alive? Does he intend that she be saved in this very birth at all? Or is he perhaps already approaching? I cannot understand anything.”
+
+A question was reportedly raised: why would a palm tree be allowed to grow in a domestic courtyard? Vaṅgipurattu Nambi is said to have replied, in effect, “That too is part of the way her affair proceeds, with sprouts and drying branches alike.” The heroine is so compassionate that, because the paired birds live in the tree, she will not have it cut down and destroy their home. The cloud-coloured Lord seems willing to send rain merely to keep that palm from withering for the birds' sake, yet does not think of remaining with this heroine as the male bird remains with its mate. The very survival of the inconvenient palm in the courtyard therefore becomes another cruelty of fate.
+
+*Itu ituvāka* can mean “while this very thing is here so near before her.” The *-um* in *āviyum* coordinates it with her babbling and bodily wasting. *Pitaṟṟu* can be taken as the verbal noun “babbling,” or attached adjectivally to the life as “the life that babbles in delirium.” (83)
+
+---
+</details>
 </details>
 
 ## ०८४ तैयनल्लार् हळ्
@@ -23544,6 +27342,44 @@ Oh one who has a divine form like a black pigment which is comforting for the be
 
 **enRan mANikkamE** – absolutely inestimable.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The heroine now abandons shame and cries directly to the hero. Even if he will not appear specifically for her sake, she will be satisfied merely to see him somewhere in a crowd when he appears for others.
+
+**Tamil Mūlam**
+
+தையல் நல்லார்கள் குழாங்கள் குழிய குழிவினுள்ளும்  
+ஐயநல்லார்கள் குழிய விழவினும், அங்கங்கெல்லாம்  
+கையபொன்னாழி வெண்சங்கொடும் காண்பான், அவாவுவன் நான்  
+மையவண்ணா! மணியே! முத்தமே!, என்தன் மாணிக்கமே!.
+
+**IAST Transliteration**
+
+taiyal-nallārkaḷ kuḻāṅkaḷ kuḻiya kuḻuviṉuḷḷum  
+aiya-nallārkaḷ kuḻiya viḻaviṉum, aṅkaṅk ellām  
+kaiya poṉ-āḻi veṇ-caṅkoṭum kāṇpāṉ avāvuvan nāṉ,  
+maiya-vaṇṇā! maṇiyē! muttamē! eṉ-taṉ māṇikkamē!
+
+**English Translation of the Pāsuram**
+
+O one dark as collyrium! O jewel! O pearl! O my own precious ruby! I long to see you somewhere - in the great gatherings where excellent women assemble in groups, in festivals where noble men come together, or in any other such place - but I must see you unmistakably with the golden discus and white conch in your hands.
+
+**English Translation of the Commentary**
+
+To those who delight simply by looking, the Lord is like dark collyrium pleasing to the eye. To those who would knot him into the corner of their garment and keep him close, he is like a precious jewel. To those who desire the coolness of bodily contact, he is like a pearl. To those who behold his transcendence with reverence, he is like a rare ruby. The heroine therefore cries out through a succession of intimate jewel-images.
+
+She is willing to search wherever he may appear for the sake of others. Perhaps he will come among the sixteen thousand queens, among the cowherd women, or among other groups of excellent women. Perhaps he will appear in assemblies of great men - sages, the five Pāṇḍavas, the first Āḻvārs, and other noble devotees. She will even look among children like Dhruva who were devoted to him from earliest childhood, or among great warriors such as Bhīṣma gathered on a battlefield. “Let me wander from gathering to gathering; it is enough if somehow, somewhere, I see you.”
+
+Her mother and companions, however, control her movements. To reach such assemblies she needs them to accompany or permit her. The lament therefore also exposes the constraint of one whose longing is absolute but whose worldly independence is limited.
+
+*Kuḻiya* is understood as a contracted metrical form of *kuḻīiya/kuḻuviya*, “having gathered.” The heroine insists upon the conch and discus because she does not want to mistake someone else for him. “Appear in a form by which I can know with certainty that it is you.” Even if he hides his supremacy while moving among enemies, or appears among certain women without divine weapons in order to conceal his identity, he should reveal himself to *her* with the golden discus and white conch.
+
+The last address, “my own ruby,” explains why such an unmistakably transcendent form is appropriate. Because he has made himself rare to her like an extremely precious jewel, he should at least acknowledge that relation by appearing with the marks of his supreme identity. That alone is what she asks. (84)
+
+---
 </details>
 </details>
 
@@ -23690,6 +27526,68 @@ Instead of merely speaking about evening, she now speaks about sarvESvaran’s g
 
 **adiyAvi** – If these are the *nAyaki*’s words, this would refer to the *Athmavasthu* (her soul) which is subservient to sarvESvaran. It is so much subservient to sarvESvaran that even offering it to him would tantamount to being an act in excess \[it belongs to sarvESvaran; hence there is no need even to offer it to him\]. It is to be offered as soon as one is bewildered; once offered, it would be so severed from him/her that it would make him/her shrink from thinking “I offered an entity of mine to him”. It will be similar to sthOthra rathnam 53 “*athavA kinnu samarppayAmi thE*” (What can I offer you?) and thiruvAimozhi 7-9-10 “*uRReNNil adhuvum aRRu AngavanRannadhu*” (if I wanted to call it as mine, even that *Athmavasthu* happened to be his). The vyAkyAthA (periyavAchchAn piLLai, commentator for this prabandham) narrates an incident when kUraththAzhwAn was sent by bhagavdh rAmAnujar to thirukkOttiyUr nambi (rAmAnujar’s AchAryan) to find out whether it is *gyAthruthvam* (being with knowledge about matters relating to sarvESvaran) or *SEshathvam* (being a servitor of sarvESvaran) which is *AthmasvarUpam* (the true nature of AthmA). nambi mercifully informed kUraththAzhwAn “Oh my child! Where he should have said *ennuLLAn* \[within me\] as in thiruvAimozhi 8-8-2 ‘*adiyEnuLLAn udaluLLAn*’ (he is within me), he had said *adiyEnnuLLAn* to signify that it is servitude which is the true identity for AthmA”
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having understood that there is no other refuge, and realizing that in this cruel evening she cannot remain alone, separated from him, she performs śaraṇāgati. It may be understood either that the heroine herself takes refuge in the hero, or that the heroine's mother takes refuge on her behalf. It may also be taken that she surrenders saying: “Even if, through the cruelty of this evening, I lose my life, You alone must protect this self; and You alone must preserve this prāṇa of mine, which is indispensable for experiencing You.”
+
+**Tamil Mūlam**
+
+மாணிக்கங்கொண்டு குரங்கேறிவொத்து இருளோடு முட்டி  
+ஆணிப் பொன்னன்ன சுடர்படுமாலை, உலகளந்த  
+மாணிக்கமே! என்மரதகமே! மற்றொப்பாரையில்லா  
+ஆணிப்பொன்னே!, அடியேனடி யாவி யடைக்கலமே. 
+
+**IAST Transliteration**
+
+māṇikkaṅ koṇḍu kuraṅkeṟivottu iruḷōḍu muṭṭi  
+āṇip poṉṉaṉṉa cuṭar paṭum mālai, ulakaḷanta  
+māṇikkamē! eṉ maratakame! maṟṟoppārai illā  
+āṇip poṉṉē! aṭiyēṉ aṭi-y-āvi aṭaikkalamē.
+
+**English Translation of the Pāsuram**
+
+O Jewel who measured the worlds! O my emerald! O purest gold, without another equal to You! In this evening, when darkness collides with the sun, whose radiance is like refined gold, and casts it away as a monkey might take a gem and fling it aside—my very self, the life at my root, belonging to me Your servant, is placed in You as its refuge.
+
+**English Translation of the Commentary**
+
+*ulaku aḷanta* — “who measured the three worlds.” *māṇikkamē* — O supreme and precious object! *eṉ maratakame* — O You who are dear to me like an emerald! *maṟṟu oppārai illā* — You who have no one else equal to You. *āṇi poṉṉē* — You who are like the highest, most refined gold. *māṇikkam koṇḍu kuraṅku eṟivu ottu* — like a monkey taking a jewel in its hand and throwing it away. *āṇi poṉ aṉṉa cuṭar* — the sun, whose radiance is like pure gold. *iruḷōḍu muṭṭi* — being met and overwhelmed by the darkness that spreads everywhere. *paṭu mālai* — at evening, when it suffers destruction, that is, setting. *aṭiyēṉ* — of me, who exist as a servant. *aṭi āvi* — the fundamental life, namely the self. *aṭaikkalamē* — it is an object to be protected by You.
+
+A monkey enveloped in the darkness of ignorance may see a jewel, take it into its hand, fail to recognize its excellence, and throw it into some desolate place. In just that fashion, when darkness thickens in the evening, it seems to cast the red sun, which had shone like gold of the highest assay, beyond the mountain of sunset. Seeing this, I am plunged into great sorrow.
+
+A poet has described a jewel in the following verse:
+
+**Sanskrit**
+
+आघ्रातं परिचुम्बितं परिमुहुर्लीढं पुनश्चावतं  
+त्यक्तं वा भुवि नीरसेन मनसा तत्र व्यथां मा कृथाः ।  
+हे सद्रत्न! तवैतदद्य सुकृतं यद् वानरेणादरात्  
+अन्तःसारविलोकनव्यसनिना चूर्णीकृतं नाश्मना ॥
+
+**IAST**
+
+āghrātaṃ paricumbitaṃ parimuhur līḍhaṃ punaś cāvataṃ  
+tyaktam vā bhuvi nīrasena manasā tatra vyathāṃ mā kṛthāḥ |  
+he sadratna! tavaitad adya sukṛtaṃ yad vānareṇādarāt  
+antaḥsāra-vilokana-vyasaninā cūrṇīkṛtaṃ nāśmanā ||
+
+**English Translation**
+
+“O excellent jewel! Do not grieve because a monkey smelled you, kissed you, repeatedly licked and sucked you, and finally cast you upon the ground with an unappreciative mind. Count it instead as your good fortune today that the monkey, eager to discover what was inside you, did not crush you to powder with a stone.”
+
+Thus, there is at least some cause for joy in the fact that the darkness has merely hidden the sun and has not destroyed it, so that it will return. Yet I cannot endure even that interval—indeed, I cannot endure even this single evening.
+
+The sun is only a radiant jewel whose rays spread over certain regions of the world. You, by contrast, are the Jewel who measured all the worlds with Your own sacred feet and thereby manifested Yourself as the God of all gods. When I behold Your green hue, You are the emerald who measured the worlds; because Your divine body is golden in another mode of manifestation, You are also the refined gold who measured them. You are without equal, for You alone are Your equal. How, then, could I remain separated from You?
+
+Since my life cannot stand apart from You, I have taken refuge in You, the Lord of all. Accept me as Your servant and bestow Your grace upon me.
+
+*cuṭar-paṭu-mālai* means “in the evening in which the solar radiance is extinguished.” The darkness of non-discrimination surrounds me then. The purport is that, if I obtain You, who are the radiant Jewel, that darkness will disappear.
+
+*aṭi-y-āvi*: the word *āvi* can denote either the self (*ātman*) or the vital breath (*prāṇa*). Since the phrase says “the foundational/root life,” it may mean the self, which is fundamental. Alternatively, *aṭi* may mean “that which is at the root,” and *āvi* may mean the prāṇa which is the basis of embodied life. There is also a reading *aṭiyēṉuṭaiya āvi*—“the life/self belonging to me, Your servant.” (85)
+
+---
 </details>
 </details>
 
@@ -23862,6 +27760,52 @@ brahmA was born in the lotus flower which originates from the divine navel of sa
 **en sollip pulambuvanE** – I desired for him now and am wailing since I could not attain him. I was not there when he carried out his activites in krishNAvathAram and I cannot point out to any deficiency in him. I am unable to attain him now because of the result of my past deeds. He has no shortcoming in him for me to blame him.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The qualities required in the Lord who protects one who performs śaraṇāgati are *paratva* (supreme transcendence and power) and *saulabhya* (easy accessibility). Because He is supreme and omnipotent, He is capable of granting fearlessness. Because He is exceedingly accessible, He is boundlessly compassionate and bestows grace immediately. The heroine says: “What deficiency can I possibly allege in such a hero?”
+
+**Tamil Mūlam**
+
+அடைக்கலத்தோங்கு கமலத்தலரயன் சென்னியென்னும்  
+முடைக்கலத்தூண் முன் அரனுக்கு நீக்கியை, ஆழி சங்கம்  
+படைக்கலமேந்தியை வெண்ணெய்க்கன்றாய்ச்சி வன் தாம்புகளால்  
+புடைக் கலந்தானை யேம்மானை, என் சொல்லிப் புலம்புவனே. 
+
+**IAST Transliteration**
+
+aṭaikkalattōṅku kamalattalar ayaṉ ceṉṉiy eṉṉum  
+muṭaikkalattu ūṇ muṉ araṉukku nīkkiyai, āḻi caṅkam  
+paṭaikkalam ēntiyai veṇṇeykku aṉṟu āycci vaṉ tāmpukaḷāl  
+puṭaikka alantāṉai emmāṉai, eṉ colli pulampuvaṉē.
+
+**English Translation of the Pāsuram**
+
+He removed, for Hara long ago, the necessity of eating alms from the foul-smelling skull-bowl called the head of Brahmā, who arose in the lofty lotus that is the Lord's refuge; He bears the discus and conch as weapons; yet once, for stealing butter, He suffered when the cowherdess struck Him with strong cords. Of our Lord such as this—what fault could I name, and on what ground could I lament?
+
+**English Translation of the Commentary**
+
+*aṭaikkalattu* — in the Lord who is the refuge. *ōṅku kamalattu alar* — who arose in the flourishing lotus from His navel. *ayaṉ* — Brahmā. *ceṉṉi eṉṉum muṭai-k-kalattu* — in the foul-smelling skull-bowl called Brahmā's head. *ūṇ* — the eating of alms. *muṉ* — formerly, when Hara petitioned Him at Badarikāśrama. *araṉukku nīkkiyai* — You removed it for Rudra. *āḻi caṅkam paṭaikkalam ēntiyai* — You bear as weapons the divine discus and conch. *aṉṟu*, in the Kṛṣṇa incarnation, *veṇṇeykku* — because of butter stolen by Him, *āycci* — the cowherdess Yaśodā, *vaṉ tāmpukaḷāl* — with strong ropes, *puṭaikka* — when she struck Him, *alantāṉai* — Him who suffered distress. *emmāṉai* — our Lord. *eṉ colli pulampuvaṉ* — what deficiency could I state and lament about Him?
+
+Rudra, not even regarding Brahmā as his own father, could not tolerate that Brahmā, like himself, possessed five heads, and severed one of Brahmā's heads. Brahmā is the son of the Lord who is the refuge of all; he is one who depends on the Lord; and he resides in the lotus from the Lord's navel. Rudra did not reflect that one ought not commit an offense against one possessed of such greatness. Consequently, because of the sin of Brahmin-slaying, that skull adhered to Rudra's hand and would not leave it. He had to wander eating alms from that skull. The gods told him that the sin would not depart until the skull was filled and split apart. So he wandered taking alms in it, unable to find a way to remove that dreadful sin. At last he reached Badarikāśrama and petitioned Śrīman Nārāyaṇa. The Lord opened a portion of His divine body, caused blood to flow, filled the skull, and made it split and fall away. Such is the immense greatness of this greatly compassionate Lord, who removes even dreadful sins.
+
+He possesses the divine discus and conch both as *paṭai*—weapons—and as *kalam*—ornaments. It is astonishing that one such as He should descend and appear among the cowherds. He is Lord of all. If it was His will to take and eat butter, who could have authority to question Him? Indeed, one should understand even that act of taking butter as an act of great grace.
+
+Yet a mere cowherdess, Yaśodā, unaware of such greatness, tried to bind Him with ropes. She failed to perceive the greatness He initially revealed by making every cord too short. At last, when He allowed Himself to be bound with a slender little cord, she used all the stronger ropes even to strike Him. Then He concealed the discus and conch, hid all His power, and stood crying in boundless fear of His mother. Merely recalling such accessibility makes me faint. How exalted He is, and yet how lowly and accessible He makes Himself! The purport is: He who is so easily reached by devotees full of devotion, and yet inscrutable to others, has for some reason become inscrutable even to me; I cannot understand why.
+
+*aṭaikkalattu*: the word *aṭaikkalam* may refer either to one who seeks refuge or to the place/person in whom refuge is sought. In the previous pāsuram it denoted the surrendered sentient being, the object to be protected. Here it denotes the protector in whom refuge is taken. This is also the interpretation of the earlier teachers. Some others divide the expression differently: *aṭai* as “leaf” and *kalam* as “place,” taking it to mean “upon the Lord's green divine body, which resembles a lotus leaf.”
+
+*paṭaikkalam*: *paṭai* means battle; the implement required for it is a weapon. Thus *paṭai-k-kalam* can mean a weapon. Or it may be divided as *paṭai* “weapon” and *kalam* “ornament”: the discus and conch are successively weapons and ornaments. Alternatively, both are weapons toward enemies and ornaments toward those who bow to Him.
+
+*puṭaikka alantāṉai*: this may be construed as “He who suffered under the blows made with the strong cords.” Or one may separate *āl* as an expletive or exclamation and take *āycci vaṉ tāmpukaḷ puṭaikku aṭikku alantāṉai*—“He who suffered under the blows of the cowherdess's strong ropes.” It may also be taken as a verbal participle with its ending elided: *puṭaikka, aṭikka, alantāṉai*—“He who suffered as she struck and beat Him.”
+
+It is related that, when Bhaṭṭar had left Śrīraṅgam and was residing at Tirukkōṭṭiyūr, someone petitioned him to explain the meaning of *Tiruviruttam*. Because Bhaṭṭar was himself overcome with the sorrow of separation from Namperumāḷ and could not directly expound it, he instructed Nañjīyar to do so. While listening as Nañjīyar explained this pāsuram, Bhaṭṭar is said to have remarked concerning the word *alantāṉai*: “Today it occurs to me that there might have been a reading *alarntāṉai* (‘He whose face blossomed’). Then one could say that, rather than suffering when beaten, His face blossomed with joy: ‘We have actually received this blessing!’” From this one understands that the Pūrvācāryas would sometimes conjecture readings that fit the devotional relish. Some say that, unlike the Veda, the Divya Prabandham is not subject to an absolute restriction concerning every sound; others explain the variations as belonging to different recensional branches (*śākhās*).
+
+*eṉ colli* — what could be said? His greatness and His accessibility are both without measure; they are beyond the range of speech. (86)
+
+---
+</details>
 </details>
 
 ## ०८७ पुलम्बुम्कनकुरऱ् कनकुरऱ्
@@ -24010,6 +27954,48 @@ What is her fault for these entities to harm her?
 
 *svApadhESam* (distinguished meaning): Those who are near AzhwAr are asking sarvESvaran “Will it not be a deficiency for you if you delay coming to him when he is so distressed, being unable to overcome separation from you?”
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Even though the Lord possesses both *paratva* and *sauśīlya*, someone might object that He does not possess *saulabhya*: “He becomes accessible only when some special cause arises that requires an incarnation.” At that moment the *anril* bird and the ocean resound loudly, and the heroine sings the excellence of His mighty Garuḍa. Because this seems to proclaim the Lord's quality of accessibility, those nearby begin to say that she is replying to their assertion. Hearing them, the companion grieves: “If even those who are near speak like this, to whom can we complain?” Thinking that all of this has arisen only because the hero neglects her, she sorrowfully addresses Him and speaks within herself.
+
+**Tamil Mūlam**
+
+புலம்புங் கனகுரற் போழ்வாயவன்றிலும், பூங்கழி பாய்ந்து  
+அலம்புங் கனகுரற் சூழ்திரை யாழியும், ஆங்கவை நின்  
+வலம்புள்ளது நலம்பாடுமிது குற்றமாக வையம்  
+சிலம்பும்படி செய்வதே, திருமால் இத்திருவினையே. 
+
+**IAST Transliteration**
+
+pulampuṅ kaṉa-kural pōḻ-vāy aṉṟilum, pūṅ-kaḻi pāyntu  
+alampuṅ kaṉa-kural cūḻ-tirai āḻiyum, āṅkavai niṉ  
+valam puḷḷatu nalam pāḍum itu kuṟṟam-āka vaiyam  
+cilampumpaṭi ceyvatē, tirumāl it-tiruv-iṉaiyē.
+
+**English Translation of the Pāsuram**
+
+The *anril* bird, with split beak and heavy lamenting cry, and the ocean, whose encircling waves thunder as they rush into the lovely backwaters—there they are. Is it because this maiden sings the excellence of Your mighty bird that You make the whole world reproach her as though this were a fault? O Tirumāl, lover of Śrī! Is this what You do to this very embodiment of Śrī?
+
+**English Translation of the Commentary**
+
+*tirumāl* — O You who are deeply attached to Periya Pirāṭṭiyār! *it tiruv-iṉai* — this maiden, who is an incarnation or embodiment of Śrī. *pulampum* — crying because she is separated from Him. *kaṉa-kural* — possessing a heavy voice. *pōḻ-vāy* — having a split beak. *aṉṟilum* — the *krauñca/anril* bird. *pūṅ-kaḻi pāyntu alampum* — entering and tossing about in the beautiful lagoon/backwater. *kaṉa-kural cūḻ-tirai āḻiyum* — the ocean with waves surrounded by a deep, loud roar. *āṅku avai* — those things, each remaining there with its own nature. *niṉ valam puḷḷatu nalam pāḍum itu* — this act of praising the excellence of Your powerful Garuḍa. *kuṟṟam āka* — being treated as a grave offense. *vaiyam* — even those who are close to her, like the rest of the world, *cilampumpaṭi* — so as to revile her. *ceyvatē* — is this what You do? Is this proper? Can You bring such a state upon her?
+
+The way in which the praise of Garuḍa is connected here should be understood from the introduction given to the corresponding earlier pāsuram. The male *anril* bird, unable to bear separation from its mate, remains upon the palmyra and laments in a heavy cry through its split beak, as though splitting the hearts of those who suffer separation. The ocean too, desiring its consort, the beautiful lagoon, rises with roaring waves and enters into the lagoon, as though embracing it with its wave-hands.
+
+Seeing these states, the heroine laments: “Will Tirumāl not become accessible to me in this same manner? His mighty bird is a servant of both the Lord and the Goddess. Will he not remove my suffering, delight me, and bring Him here? Hanumān, the younger divine bird, when he learned that Pirāṭṭi suffered in the Aśoka grove, was ready to carry Rāma upon his shoulders and bring Him quickly. Surely Garuḍa, the elder divine bird, possesses excellence even beyond this!”
+
+Some nearby had said, “He is not so easily accessible.” They now see her standing as though replying to them by praising the excellence of His bird and begin saying various things about her. Are the *anril* and the ocean not enough, since by their own actions they stimulate love and torment her? Must these people also raise their voices against her? O Tirumāl! Since there is no essential difference between the nature of Śrī and the nature of this maiden—indeed, she is as though Śrī herself—if the world reviles one who has sought refuge in You, will that not bring blame upon Your very name?
+
+She did not even praise Garuḍa merely in order to answer these people. Did she not begin her praise on hearing the cry of the *anril*? Let it nevertheless count as a reply to them. Even then, how have they acquired such boldness to speak against her?
+
+*āṅkavai*: there are those objects there that torment her, and these people here. Thus, the sense is that the whole world has begun to reproach her. Or *āṅku avai* may include the many other things that cause the pain of separation—the rising moon, the sound of bells on bulls, the cuckoo's call, and so forth.
+
+*tiruv-iṉaiyē*: perhaps Āḻvār ends here with the expression “this action/state of Śrī” in order to indicate that this Prabandham is called *Tiru-viruttam* because it speaks of the sacred *viruttam*, the condition and course of one who has taken the state of Śrī. Up to this point Āḻvār has revealed his condition while standing in the state of Pirāṭṭi, as Parāṅkuśa Nāyaki. From here onward the pāsurams are largely suitable to his own direct state. (87)
+
+---
 </details>
 </details>
 
@@ -24160,6 +28146,50 @@ Alternatively,
 
 **nangatku** – for us, who are involved in matters related to sarvESvaran. Just as the saying goes “*avaSyam anubhOkthavyam krutham karma SubhASubham*” (everyone has to necessarily experience the results of their deeds, whether good or bad), are our deeds capable of creating any fault in us?
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Unable to bear separation from the Lord, Āḻvār had suffered like a chaste wife separated from her husband, uttering many words of love and somehow gaining a measure of consolation. Now, seeing signs that union with the Lord is approaching, he retains the orientation toward the heroine-state but speaks in a manner suitable to his own proper identity, immersed in the Lord's experience; for an assumed heroine-state cannot yield, in actual union, the same experience as a real female birth.
+
+The remaining pāsurams can be understood quite naturally without assuming the heroine's dramatic state. Therefore there is no necessity to force the *akam* categories of hero and heroine everywhere. In certain intermediate pāsurams above, since the *akam* mode appeared both before and after them, we adopted it in the intervening passages as well; some ācāryas did not insist on it there. Thus, just as in the first pāsuram, the remaining pāsurams may be understood as spoken by Āḻvār in his own state. There is no need to labor to impose a *kiḷavi-tuṟai* interpretation.
+
+If, on seeing objects that merely resemble something, a person no longer even thinks “these are resemblances,” but instead takes them to be that very thing itself, then intense absorption is manifest. We have heard that Nāthamuni once saw a king proceeding in royal adornment and, taking him to be the Lord Himself, followed after him. The demonic disposition denies Him even if the Lord Himself appears directly; the state of supreme devotees is to see even a resemblance and become bewildered, thinking “He Himself is here.” Even short of that state, when a person sees a resemblance, remembers the Lord's divine body and other features, longs to obtain them, and speaks incoherently from yearning, that too can arise from intense devotion. Yet Āḻvār here says that the former, higher state is what is truly desired.
+
+**Tamil Mūlam**
+
+திருமாலுரு வொக்கும் மேரு, அம்மேருவிற் செஞ்சுடரோன்  
+திருமால் திருச்கைத் திருச்சக்கரமொக்கும், அன்ன கண்டும்  
+திருமாலுருவோடு அவன் சின்னமே பிதற்றா நிற்பதோர்  
+திருமால் தலைக்கொண்ட நங்கட்கு, எங்கே வருந் தீவினையே. 
+
+**IAST Transliteration**
+
+tirumāl uru okkum mēru, am-mēruviṟ ceñ-cuṭarōṉ  
+tirumāl tirukkait tiruccakkaram okkum, aṉṉa kaṇḍum  
+tirumāl uruvōṭu avaṉ ciṉṉamē pitaṟṟā niṟpatōr  
+tiru-māl talaikkoṇḍa naṅkaṭku, eṅkē varum tīviṉaiyē.
+
+**English Translation of the Pāsuram**
+
+Mount Meru resembles Tirumāl's form; the red-rayed sun upon that Meru resembles the sacred discus in Tirumāl's divine hand. Though we see only such things as these, we stand raving, “It is Tirumāl's very form! It is His own distinctive emblem!” For us, over whose heads such a wondrous divine infatuation with Tirumāl has taken possession—where could evil karma possibly come from?
+
+**English Translation of the Commentary**
+
+*mēru* — the golden mountain. *tirumāl uru okkum* — it is comparable to the form of the Lord, the Husband of Śrī. *am mēruvil* — upon that Meru. *ceñ-cuṭarōṉ* — the sun with red rays. *tirumāl tirukkai tiruccakkaram okkum* — it resembles the glorious discus in the divine hand of the Husband of Śrī. *aṉṉa kaṇḍum* — even while seeing only such resembling objects. *tirumāl uruvōṭu avaṉ ciṉṉamē* — “This is the golden divine body of Tirumāl itself, and this is His own unique identifying emblem, the discus!” *pitaṟṟā niṟpatu* — standing and uttering this praise in devotional ecstasy. *ōr tiru-māl* — an incomparable, glorious infatuation. *talaikkoṇḍa* — having increased and taken possession. *naṅkaṭku* — for us. *tīviṉai eṅkē varum?* — where could the effects of evil karma find any entrance?
+
+When the Lord's divine body is considered in isolation, one may say that a cloud resembles it. But when one sees Him specifically as Tirumāl, inseparably associated with Śrī, then the vision is, in the words “I beheld Śrī; I beheld the golden body,” that of a golden divine form. Therefore either a cloud crossed by lightning or Mount Meru may serve as its comparison.
+
+Some take the expression to mean “Tirumāl's divine body resembles Meru.” That is not proper. In a comparison, the more excellent object is normally the standard of comparison. Since the Lord's divine body is the superior object, one must say instead: “Meru resembles His divine body.” In the same way, the red-rayed sun standing upon Meru may be said to resemble the discus shining in His divine hand.
+
+In any case, Tirumāl's body is one thing and Meru another; the divine discus is one thing and the sun another. Yet if devotees see Meru and the sun and, taking them to be the very divine body and discus of Tirumāl, become overwhelmed and rave in devotion, what karma could possibly remain for them? The Upaniṣadic teaching is that for one who has attained the state of seeing the Lord everywhere, past sins and even sins that would otherwise approach become like cotton cast into fire.
+
+A person who, in the state of yoga, meditates upon Tirumāl and His discus may, because the impressions of that meditation have become powerful, see even a merely similar object and cognize it in the very form upon which he meditated. Since such a person has attained *dhyāna*, a cognition having the same form as direct seeing, what room can there be for the fruit of evil karma?
+
+Moreover, for one who, even while seeing ordinary objects, grasps some point of likeness and thereby obtains only knowledge directed toward Tirumāl, there is no dispersal of consciousness among worldly objects. Hence there is no path by which new evil karma can enter. (88)
+
+---
 </details>
 </details>
 
@@ -24331,6 +28361,44 @@ Next he explains as to why he removes our sins and creates an engagement in us, 
 **egyAnRu thalaippeyvanE** – when sarvESvaran’s activites are like these, AzhwAr knows that he is bound to attain him but is not sure as to when. Just as it has been said in SrI rAmAyaNam ayOdhyA kANdam 24-37 “*apIdhAnIm sa kAlassyAdh*” ((kausalyA dhEvi tells SrI rAma) may that time be just now), though kausalyA knows that SrI rAma would come at the end of fourteen years, she could not wait for those fourteen years to end and wished that that day had come then itself. AzhwAr too is in the same state.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+One should not think that, because the previous pāsuram said “Where can evil karma come?”, the desired goal has already been attained. The destruction of karmas is not itself the complete goal. The true attainment is to reach Him who possesses the mediating grace of Śrī (*puruṣakāra*), accessibility (*saulabhya*), gracious condescension (*sauśīlya*), and an equal regard toward all. Āḻvār therefore asks when he will actually attain Him.
+
+**Tamil Mūlam**
+
+தீவினைக் காருநஞ்சை நல்வினைக்கமுதத்தினை  
+பூவினை மேவியதேவி மணாளனைப், புன்மையெள்காது  
+ஆவினை மேய்க்கும் வல்லாயனை அன்றுலகீரடியால்  
+தாவின ஏற்றை யெம்மானை, யெஞ்ஞான்று தலைப்பெய்வனே. 
+
+**IAST Transliteration**
+
+tīviṉaikku āru nañcai nalviṉaikku amutattiṉai  
+pūviṉai mēviya tēvi maṇāḷaṉaip, puṉmai eḷkātu  
+āviṉai mēykkum val āyaṉai aṉṟu ulaku īr-aṭiyāl  
+tāviṉa ēṟṟai emmāṉai, eññāṉṟu talaippeyvaṉē.
+
+**English Translation of the Pāsuram**
+
+He is the fitting poison that destroys evil karma, and nectar that nourishes good karma; He is the Bridegroom of the Goddess who dwells upon the flower; without despising the lowliness of the task, He became the mighty cowherd who tended cattle; and once, with two strides, the exalted One traversed the worlds. When shall I reach our Lord such as this?
+
+**English Translation of the Commentary**
+
+*tīviṉaikku* — for terrible karmas. *ārum nañcai* — a poison suited to destroy them. *nalviṉaikku* — for good acts such as bhakti. *amutattiṉai* — like nectar, nourishing them. *pūviṉai mēviya tēvi* — the Goddess Pirāṭṭi, who has taken the lotus as her abode. *maṇāḷaṉai* — her Husband. *puṉmai eḷkātu* — without despising the lowliness of the occupation. *āviṉai mēykkum val āyaṉai* — the powerful cowherd who tended cattle. *aṉṟu* — in the Trivikrama incarnation. *īr-aṭiyāl* — by the placing of two steps. *tāviṉa ēṟṟai* — the supreme One who strode over and measured everything. *emmāṉai* — our Master. *eññāṉṟu talaippeyvaṉ* — when shall I reach Him?
+
+The expression *āru nañcu* may be understood from *ārtal*, “to fit, be appropriate”: the poison appropriate to evil karma. *āru* may also be *aru*, “rare, extraordinary,” lengthened by phonetic variation. Or, as in the expression “the ocean filled with grace,” one may divide *ārum* independently as “filled with.”
+
+The term *tīviṉai* can, in a certain perspective, include both merit and demerit, because both are undesirable for one who seeks mokṣa. If so, *nalviṉai* here specifically means the disciplines oriented toward cessation and liberation, such as bhakti. Thus the two results—removal of the undesirable and attainment of the desirable—are obtained through the mediating activity (*puruṣakāra-vyāpāra*) of Periya Pirāṭṭiyār.
+
+For this purpose the Lord makes Himself readily accessible even to the humblest devotees and regards their occupations as intensely delightful to Himself. He does not strive merely to bless those of divine disposition who are already devotees; as far as possible He seeks to bless even those of demonic disposition. The Trivikrama incarnation too should be examined in this light: by measuring everything He visibly proclaimed, “I am entitled and committed to protect all sentient beings in this manner.”
+
+When He is so accessible, I have nevertheless failed to reach Him. The lament is therefore: “When, now, shall I ever attain Him?” (89)
+
+---
+</details>
 </details>
 ## ०९० तलैप्पॆय्दि यानुन्
 
@@ -24486,6 +28554,54 @@ In this thought process, while it appears that carrying out good deeds in the pa
 
 **thollai . . .** – this time which is ancient is not shrinking \[viz., it is not reducing in terms of its length\]; it is extending further. Alternatively, if I keep thinking about this amazing nature, time does not seem to shrink; time is not passing.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Lord might say: “I have undertaken incarnations precisely to bestow grace, and you too desire to attain Me. Why, then, do you worry, ‘When shall I attain You?’” Āḻvār explains that the attainment might still seem to lie after many aeons, and that this delay itself is unbearable.
+
+**Tamil Mūlam**
+
+தலைப்பெய்தி யானுன் திருவடி சூடும் தகைமையினால்  
+நிலைப்டெய்த வாக்கைக்கு நோற்ற விம்மாயமும், மாயம் செவ்வே  
+நிலைப்பெய்திலாத நிலைமையும் காண்டோறு, அசுரர் குழாம்  
+தொலைப் பெய்த நேமி யெந்தாய், தொல்லை யூழி சுருங்கலதே. 
+
+**IAST Transliteration**
+
+talaippeyti yāṉ uṉ tiruvaṭi cūḍum takaimaiyiṉāl  
+nilaippeyta vākkai-kku nōṟṟa im-māyamum, māyam cevvē  
+nilaippeytilāta nilaimaiyum kāṇṭōṟu, acurar kuḻām  
+tolaippeyta nēmi entāy, tollai ūḻi curuṅkalatē.
+
+**English Translation of the Pāsuram**
+
+O my Father, whose discus brings destruction upon the hosts of asuras! I have obtained the fitness to reach You, to wear Your divine feet upon my head, and to gain a body established solely for that service. Yet when I behold the wonder of the austerity by which such a body was obtained, and also behold that this very māyā still does not become firmly ordered so as to yield its fruit at once, the ancient aeon of separation does not seem to shrink at all.
+
+(Alternatively, the closing may be read: “That ancient, immeasurably long aeon itself seems small” in comparison with the delay that remains.)
+
+**English Translation of the Commentary**
+
+*asurar kuḻām* — the hosts of asuras. *tolaippeyta nēmi* — the discus that inflicts their destruction abundantly. *entāy* — O my Father! *yāṉ* — I, who suffer in this manner. *talaippeytu* — attaining You. *uṉ tiruvaṭi cūḍum takaimaiyiṉāl* — acquiring the fitness to bear Your exalted divine feet upon my head. *nilaippeyta* — becoming firmly established in the experience of You and in service to You alone. *ākkai-kku* — for obtaining a body suited to that. *nōṟṟa im-māyamum* — the astonishing fact that I must have performed meritorious disciplines before. *māyam cevvē nilaippeytilāta nilaimaiyum* — and the condition in which this māyā does not yet stand aright so as quickly to yield the desired fruit. *kāṇṭōṟu* — whenever I contemplate this. *tollai ūḻi* — the ancient, long span of time opposed to the experience of You. *curuṅku alatē* — it does not shrink, but seems to grow. Alternatively, *tollai ūḻi curuṅkal itu*—“that ancient long age itself appears small.”
+
+O Father! In the creation which You Yourself have divided into the divine and demonic classes, You destroy the demonic side with Your discus. With that discus, whose presiding principle is the mind, You instill right knowledge and destroy the demonic tendency of mind.
+
+To reach You at all is extraordinarily difficult in this world. Even when people reach You, most do so for some other result; once that result is obtained, they forget You. I, by contrast, have come to understand that our true duty is to reach You, bear Your divine feet upon our heads, and serve You; and that the purpose of taking a body is to acquire fitness for this and remain established in that service. Otherwise, what purpose would such a human body have?
+
+Having understood this, I must surely have performed good acts in former births; without them I could hardly have received such a body and such understanding. Yet even though I appear to have attained it through some discipline, this very fact deserves to be called a *māyam*, a wonder. For how easy is it for those caught in the net of the three-guṇa māyā to perform such a discipline at all? The decisive factor must be Your grace, You who bear the discus to destroy the demonic element. You have evidently counted some small act as merit, treated it as though I had performed a great discipline, and used it merely as a pretext (*vyāja*) to grant me this body and this disposition.
+
+Yet despite all this, this wonder has still not properly yielded its fruit. If the discipline accumulated through an ancient span of births has not even now immediately brought me to You for direct service, then, when I look at matters in this way, the beginningless time during which I have remained separated from You seems not yet to have contracted.
+
+Indeed, when I examine the products of the three-guṇa māyā—the body, senses, and sense-objects—which can ensnare even the greatest pinnacles of renunciation, it seems that the beginningless time already passed was comparatively short, while the time I may still have to remain apart from You is immensely long. You and Your discus alone must remove this sorrow of mine.
+
+*cūḍum takaimaiyiṉāl* may also mean “in the glory constituted by wearing [His feet].” *nilaippeyta* = *nilaippu eyt(a)*, a verbal participle: “having attained stability.” *eytal* means “to attain.” The phrase has been connected either as an adjective to *ākkai* or to *māyam*. Thus some explain: “the wonder undergone for a body that has become established through the nature of taking refuge in the divine feet”; or “the māyā that has become established through that nature, and the wonder undergone for obtaining the body.”
+
+*māyam* can mean “wonder.” The cause is inferred because its effect is directly visible; hence the effect itself is spoken of as though one had seen the cause. Some take the second occurrence of *māyam* in the sense of *prakṛti*. Just as the word *avyakta* in “higher than the great principle is the unmanifest” can, by extension, denote its transformation, the body, so *māyam* can refer to the body and, more broadly, to all material entities—body, senses, and objects of sense.
+
+*tolaippeyta*: *tolai* means destruction. The verbal form has been repeated in correspondence with the earlier lines. *curuṅkalatu* may be divided either as *curuṅku alatu* (“it does not shrink”) or *curuṅkal atu* (“that shrinking/that which is contracted”). (90)
+
+---
 </details>
 </details>
 
@@ -24643,6 +28759,46 @@ My heart will not like anyone other than sarvESvaran who ate butter from the hoo
 **nenjam pENaladhE** – he will not desire even the supremacy of the supreme entity, just like hanuman did in SrI rAmAyaNam uththara kANdam 40-15 “*bhAvO nAnyathra gachchathi*” (my thoughts will not go to anyone other than you0
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+One might say: “Even if you must not join the demonic class, could you not at least belong among the divine class, obtain other desirable results, and pass the time in great happiness?” Āḻvār replies that the wonder spoken of as “this māyā acquired for this embodied state” has shaped his mind so that it cannot agree to such lesser goals.
+
+**Tamil Mūlam**
+
+சுருங்குறி வெண்ணெய் தொடுவுண்ட கள்வனை வையமுற்றும்  
+ஒருங்குறவுண்ட பெரு வயிற்றாளனை, மாவலி மாட்டு  
+இருங்குறளாகி யிசையவோர் மூவடி வேண்டிச்சென்ற  
+பெருங் கிறியானை யல்லால், அடியேன் நெஞ்சம் பேணலதே. 
+
+**IAST Transliteration**
+
+curuṅku uṟi veṇṇey toṭu uṇḍa kaḷvaṉai vaiyam muṟṟum  
+oruṅku uṟa uṇḍa peru-vayiṟṟāḷaṉai, māvali māṭṭu  
+iruṅ-kuṟaḷ-āki icaiya ōr mūvaṭi vēṇṭic ceṉṟa  
+peruṅ-kiṟiyāṉai allāl, aṭiyēṉ neñcam pēṇalatē.
+
+**English Translation of the Pāsuram**
+
+My servant-heart cherishes none but that great strategist: the thief who reached into the tightly suspended pots and ate the butter; the possessor of the vast stomach who swallowed all the worlds together at once; and He who, becoming an exceedingly little dwarf, went to Mahābali and asked for just three incomparable steps in such a way that the king would gladly consent.
+
+**English Translation of the Commentary**
+
+*curuṅku uṟi veṇṇey* — the butter kept in pots suspended high in a tightly gathered sling. *toṭu uṇḍa kaḷvaṉai* — the thief who reached in as far as the arm/shoulder and ate it. *vaiyam muṟṟum oruṅku uṟa uṇḍa* — He who swallowed the entire universe together, as one mouthful. *peru-vayiṟṟāḷaṉai* — He who possesses that vast stomach. *icaiya* — so that the other would agree, or so that it would please him. *iruṅ-kuṟaḷ-āki* — assuming an extremely diminutive dwarf form. *ōr mūvaṭi vēṇṭi* — asking for the incomparable measure of three steps. *māvali māṭṭu ceṉṟa* — going on foot to Mahābali. *peruṅ-kiṟiyāṉai* — the Lord of tremendous stratagem. *allāl* — apart from Him. *aṭiyēṉ neñcam* — the mind of me who am His servant. *pēṇal atu* — it desires nothing else.
+
+Even though butter was kept high in hanging pots, the cords of the slings gathered and fastened tightly, He would climb upon the backs of the other children, stand so that His shoulders were level with the pots, force apart the tightly gathered bands where not even a finger could enter, put His hand deep into the pot up to the arm, and eat everything. In this sense He may be called “the possessor of a stomach.” But when one remembers that, at the dissolution, He swallowed the entire universe, He must truly be called the possessor of a vast stomach. And because He kept the whole world placed within that stomach without allowing it to perish—without digesting it—He is again properly called “the possessor of the stomach.”
+
+Thus, even when others appropriate what belongs to Him, and even when they regard His reclaiming His own property as theft, He takes it from them only with a mind of grace toward them.
+
+Consider another wonder. By simply assuming the Trivikrama form He could have brought the worlds under His control and restored them to Indra without asking Mahābali anything; no one could have questioned Him. Even if He had said directly, “Give Me the three worlds,” Mahābali might well have given them. Yet perhaps fearing that Mahābali's celebrated liberality might suffer some diminution, He became an exceedingly tiny dwarf, appeared in a form that would delight the king, deceptively asked merely for “three steps,” and thereby received all three worlds.
+
+The heart, having confidence that the Lord who devises every possible means to recover what is truly His will likewise never abandon me, His servant, has by the excellence of this wondrous divine working come to cherish nothing but Him.
+
+*toṭu* can itself mean “theft”; but since the word *kaḷvaṉ* already makes theft explicit, it may instead be taken in the sense “to dig/reach deeply into.” *oruṅku* means “coming together as one.” *icaiya* may mean that the gods desired that He incarnate as Vāmana; or that He Himself desired to become Vāmana; or that Mahābali would consent—that is, that merely seeing the form would move him to give. Perhaps if He had asked openly for the three worlds Mahābali might not have agreed so readily. *māvali māṭṭu*: *māṭu* means “side, place, in relation to.” *kiṟi* means stratagem or means. (91)
+
+---
+</details>
 </details>
 
 ## ०९२ पेणलमिल्ला वरक्कर्
@@ -24799,6 +28955,52 @@ The celestial entities worship you everyday, both during dawn and dusk, planting
 
 **vaigal mAlaiyum kAlaiyumE** – the worshipping carried out by celestial entities is not for the purpose of seeing your divine form which your followers will worship for; yet they will keep worshipping you incessantly, for a much longer time \[in order to destroy the demons and enable them to live peacefully\].
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Instead of being absorbed in the beauty of His limbs—His hand, mouth, stomach, and divine feet—as manifested in such acts as stealing butter, swallowing the worlds, and measuring the universe, the gods remain intent merely on small benefits obtained from Him. Āḻvār therefore teaches that such a “divine” disposition, insofar as it fails to seek Him Himself, is to be rejected almost as much as the demonic disposition.
+
+**Tamil Mūlam**
+
+பேணலமில்லா வரக்கர் முந்நீர் பெரும் பதிவாய்  
+நீணகர் நீளெரிவைத்தருளாயென்று, நின்னை விண்ணோர்  
+தாணிலம் தோய்ந்து தொழுவர், நின்மூர்த்தி பல்கூற்றிலொன்று  
+காணலுமாங்கொலே என்றே, வைகல் மாலையும் காலையுமே. 
+
+**IAST Transliteration**
+
+pēṇalam illā arakkar munnīr perum-pati-vāy  
+nīḷ-nakar nīḷ-eri vaittaruḷāy eṉṟu, niṉṉai viṇṇōr  
+tāḷ nilam tōyntu toḻuvar, niṉ mūrtti pal-kūṟṟil oṉṟu  
+kāṇalum āṅkolē eṉṟē, vaikal mālaiyum kālaiyumē.
+
+**English Translation of the Pāsuram**
+
+The heavenly gods descend until their feet touch the earth and worship You, praying: “Please set a great, enduring fire in the vast city of those rākṣasas who possess no loving concern, in that mighty domain encircled by the threefold waters!” They do this day after day, evening and morning—but is it because they hope to behold even one among the many portions of Your divine form? Alas, no.
+
+**English Translation of the Commentary**
+
+*viṇṇōr* — the gods who dwell in heaven. *tāḷ nilam tōyntu* — placing their feet upon the earth. *niṉṉai* — worshipping You, who have incarnated precisely for this purpose. *pēṇ nalam illā arakkar* — the rākṣasas who possess neither loving concern for living beings nor devotion toward You. *munnīr* — the sea, having three kinds of water. *ap perum-pati-vāy nīḷ-nakar* — the long, great city, such as Laṅkā, in that vast fortified domain. *nīḷ-eri vaittaruḷāy* — “Please place there a fire that burns for long, and protect us.” *eṉṟu toḻuvar* — they bow and petition thus. *vaikal mālaiyum kālaiyum* — every day, at all times, evening and morning. *niṉ mūrtti pal-kūṟṟil oṉṟu kāṇalum ām kol?* — is it perhaps in order that they may behold at least one among the many parts of Your divine body? No.
+
+The phrase “one among the many portions of Your form” shows that, unlike Āḻvār, the gods have not the slightest longing to experience the Lord's limbs; when one's eye is fixed upon some other result, one's eye does not fall upon His divine beauty. The introduction has already stated the purport.
+
+These rākṣasas possess no loving concern for themselves, for other living beings, or for You. The gods pray: “Destroy them. Their splendid, long-inhabited city stands upon a great mountainous island whose fortress is the ocean, filled by three kinds of water—river water, spring water, and rain water. Place there fire, the very opposite of those waters, and reduce the city to ruin.”
+
+Before the incarnation, the gods had stood at the shore of the Milk Ocean and petitioned Him, without placing their feet upon the earth. As though even that were insufficient, after He incarnated they descended from heaven, overcame their reluctance to set foot upon this mortal earth, stood here, and continued to petition Him. They prayed day after day, at every moment. Yet did they experience even a single limb of His divine form? They did not. What sort of “divine nature” is this?
+
+“Placing fire” may mean placing the fire of arrows—destroying the city with flaming missiles. Compare the line, “For Sītā's sake He who sent the fire of arrows against the city of Laṅkā, like a branch” (*Tiruvāymoḻi* 4.2.8).
+
+When Hanumān first went alone to Laṅkā, Rāvaṇa ordered that fire be placed on his tail, and Hanumān burned the long city. Later, during the war, Indrajit's Brahmāstra caused the whole army, including Rāma and Lakṣmaṇa, to fall as though slain. When Hanumān brought the mountain of herbs and all regained life—even vanaras who had previously fallen—and rose again with enthusiasm, the vanaras took burning brands in their hands, entered Laṅkā, and set fire everywhere.
+
+One may ask: was the conducting of matters in this way truly pleasing to Rāma, celebrated as “Rāma is dharma embodied” (*rāmo vigrahavān dharmaḥ*)? Perhaps Āḻvār here gives a kind of answer. Even if Rāma Himself did not desire the destruction for its own sake, the gods, pained by the splendor and invulnerability of Laṅkā, had repeatedly petitioned Rāma concerning it. Rāma, being responsive to those who seek refuge, did not reject their request. The gods then watched for the proper opportunity and caused their desire to be fulfilled.
+
+Some connect *munnīr ap-perum-pati-vāy* with *pēṇalam illā*, interpreting: “the rākṣasas who, lacking compassion, destroy the creatures inhabiting the great earth surrounded by the ocean.” Although *nīḷ-nakar nīḷ-eri* most naturally refers to Laṅkā, it can also encompass cities such as Kāśī that were burned in the Kṛṣṇa and other incarnations.
+
+*kāṇalum* — let alone expending all one's concern on the destruction of enemies; could they not at least become absorbed a little in the beauty of the Lord's divine body? Kampaṉ says in describing Rāma: “Those who saw the shoulders saw only the shoulders; those who saw the lotus-like feet adorned with anklets saw only those feet; and those who saw the broad hands saw only those.” Even Śūrpaṇakhā, whose nose was cut off, became absorbed in His beauty and described the brothers as *taruṇau rūpa-sampannau sukumārau*—“young, endowed with beauty, and tender.” Yet the gods remain without even that experience. Such is the lament. (92)
+
+---
 </details>
 </details>
 
@@ -24965,6 +29167,98 @@ There is no distinction between knowing other \[worldly\] matters and sewing rag
 **ninaiyAr avan meyppadiyE** – no one thinks about the divine form \[of sarvESvaran’s\] which cannot be given up even if he does only harmful activities towards us instead of being infatuated with us and carrying out benevolent activities. sUrppaNakA says in SrI rAmAyaNam, after looking at the divine form of SrI rAma \[and lakshmaNa} *tharuNau* – youthful entities; despite being severed of her nose and ears by SrI rAma, this is how she described to rAvaNa of their physical beauty. Other than being filled with happiness on seeing their divine forms, for what did she have to describe them this way, despite being harmed by them?
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Āḻvār laments that it is not surprising if the immortal gods, sunk in enjoyment, fail to experience the Lord; even human beings on earth, though constantly undergoing many forms of suffering, pass their lives in the same heedless manner.
+
+**Tamil Mūlam**
+
+காலை வெய்யோற்கு முன் ஓட்டுக் கொடுத்த கங்குற் குறும்பர்  
+மாலை வெய்யோன் பட வையகம் பரவுவர், அன்ன கண்டும்  
+காலை நன்ஞானத்துறை படிந்தாடிக் கண் போது செய்து  
+மாலை நன்னாவிற் கொள்ளார், நினையாரவன் மைப்படியே. 
+
+**IAST Transliteration**
+
+kālai veyyōṟku muṉ ōṭṭuk koṭutta kaṅkuṟ kuṟumpar  
+mālai veyyōṉ paṭa vaiyakam paravuvar, aṉṉa kaṇḍum  
+kālai naṉ-ñāṉattuṟai paṭintāṭik kaṇ pōtu ceytu  
+mālai nan-nāviṟ koḷḷār, niṉaiyār avaṉ mai-paṭiyē.
+
+**English Translation of the Pāsuram**
+
+In the morning, before the blazing sun can even confront them, the ruffians called Night give themselves over to flight; in the evening, when that blazing sun falls, they spread across the whole world. Though people see this constant instability, they do not, at dawn, bathe deeply in the pure bathing-place of true knowledge and make the inner eye blossom; they do not take Tirumāl upon their good tongue, nor do they contemplate the dark, collyrium-like beauty of His form.
+
+**English Translation of the Commentary**
+
+*kālai* — at morning. *veyyōṟku muṉ* — even before the sun. *ōṭṭuk koṭutta* — unable to stand, they give themselves flight of their own accord. *kaṅkul kuṟumpar* — the wicked ruffians called darkness. *mālai* — when evening comes. *veyyōṉ paṭa* — when the sun disappears. *vaiyakam paravuvar* — they spread over the whole earth. *aṉṉa kaṇḍum* — though people daily see in this way that no one remains stable. *kālai* — by day, or at dawn. *nal ñāṉattuṟai* — in the pure bathing-ghats constituted by excellent knowledge of Bhagavān. *paṭintu āṭi* — entering, settling, and immersing themselves. *kaṇ pōtu ceytu* — making their inner eye blossom like a flower. *mālai* — Tirumāl. *nal nāvil koḷḷār* — they do not take Him upon their purified tongue. *avaṉ mai-paṭi* — His divine body, dark like collyrium. *niṉaiyār* — they do not even think of it.
+
+*veyyōṟku muṉ* may also be explained as “in front of, or before the presence of, the sun.” *ōṭṭu* means running or flight.
+
+At Citrakūṭa, Rāma lamented to Bharata:
+
+**Sanskrit**
+
+नन्दन्त्युदित आदित्ये नन्दन्त्यस्तमिते रवौ ।  
+आत्मनो नावबुध्यन्ते मनुष्या जीवितक्षयम् ॥
+
+**IAST**
+
+nandanty udite āditye nandanty astamite ravau |  
+ātmano nāvabudhyante manuṣyā jīvita-kṣayam ||
+
+**English Translation**
+
+“People rejoice when the sun rises and rejoice when the sun sets, but they do not understand that their own span of life is being diminished.”
+
+Human beings are delighted both when day comes and when night comes; they do not reflect even a little: “Day and night arrive rapidly and steal away our lifetime. We are failing to perform what ought to be done.”
+
+Here, whether one considers good men or wicked men, no one has lasting worldly happiness. The fierce sun is like a king of overwhelming majesty. Before the ruffians of darkness even see him in the morning, at the very dawn they find no place to remain; before he arrives they themselves flee and disappear. But they watch for the time when, in the evening, that same sun must enter the gateway of the western mountain, and then they return and surround the world. Thus, simply by personifying the sun and darkness as sentient beings, one can understand that neither side possesses permanent happiness. People do in fact observe this every day.
+
+Yet, instead of becoming disgusted with worldly life, entering—as one enters a bathing-ghat in the morning—the many “ghats” that are the ācāryas and the paths of bhakti and prapatti, immersing themselves in knowledge, and opening the eye of the mind, they do not utter even a single word about Tirumāl, who, out of loving attachment to them, dwells intimately within their own embodied abode. The Upaniṣadic teaching says:
+
+**Sanskrit**
+
+अङ्गुष्ठमात्रः पुरुषो मध्य आत्मनि तिष्ठति ।  
+ईशानो भूतभव्यस्य न ततो विजुगुप्सते ॥
+
+**IAST**
+
+aṅguṣṭha-mātraḥ puruṣo madhya ātmani tiṣṭhati |  
+īśāno bhūta-bhavyasya na tato vijugupsate ||
+
+**English Translation**
+
+“The Person of the measure of a thumb abides in the midst of the self; He is the Lord of what has been and what shall be. Knowing Him thus, one no longer shrinks away.”
+
+And it is said:
+
+**Sanskrit**
+
+नारायण इति शब्दोऽस्ति वागस्ति वशवर्तिनी ।  
+तथापि नरके घोरे पतन्तीत्येतदद्भुतम् ॥
+
+**IAST**
+
+nārāyaṇa iti śabdo 'sti vāg asti vaśavartinī |  
+tathāpi narake ghore patantīty etad adbhutam ||
+
+**English Translation**
+
+“The word ‘Nārāyaṇa’ exists, and the faculty of speech lies under one's control; yet people still fall into terrible hell—this is truly astonishing.”
+
+Could they not at least say with the tongue, “namo nārāyaṇāya”? Let even that be set aside: could they not at least think inwardly of His dark-hued form? When they see night spreading, could that not remind them of His body, dark like collyrium? Not even that happens. This is the lament.
+
+Another interpretation connects the upper lines differently: during the day people immerse themselves in numerous “bathing-ghats” of worldly knowledge and activity; in the evening and night they “make the eye into a flower,” that is, close their eyes and sleep, or spend themselves describing the eyes of women as flowers. Yet they neither take upon the tongue nor contemplate His collyrium-dark form.
+
+*paravuvar*: *paravutal* means spreading.
+
+The author adds a playful contemporary observation: nowadays some people “give a vote” (*vote*, English) to obtain offices for certain others. Once those people obtain office, they drive away the very ones who gave them the vote; only after they fall from office do benefits again come to the latter. Something of this too can be humorously glimpsed in the wording of the first line. (93)
+
+---
+</details>
 </details>
 
 ## ०९४ मैप्पडि मेनियुम्
@@ -25113,6 +29407,82 @@ sarvESvaran asks of AzhwAr “That may be so. If only such people are apt to att
 
 **adiyEn maRRu yAdhu enbanE** – am I, in a state of devotional trance towards you, capable of speaking clearly about you and completing it? Alternatively, am I, leaving you after speaking in an inapt way about you, capable of speaking anything matching your auspicious qualities and completing it?
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having shown through the condition of gods and human beings how difficult it is to obtain the fitness to wear the Lord's divine feet, Āḻvār continues the theme begun earlier—“the wonder undergone to obtain the body fit for this has not yet come to firm fruition”—and, in an attitude of humility (*naicya-anusandhāna*), speaks as though his lack of Vedic eligibility were the reason.
+
+**Tamil Mūlam**
+
+மைப்படி மேனியும் செந்தாமரைக்கண்ணும், வைதிகரே  
+மெய்ப்படியால் உன் திருவடிச் சூடும் தகைமையினார்,  
+எப்படியூரா மிலைக்கக் குருட்டா மிலைக்குமென்னும்  
+அப்படியானும் சொன்னேன், அடியேன் மற்றி யாதென்பனே. 
+
+**IAST Transliteration**
+
+mai-paṭi mēṉiyum cen-tāmaraik-kaṇṇum, vaitikarē  
+mey-paṭiyāl uṉ tiruvaṭi cūḍum takaimaiyiṉār,  
+eppaṭi ūr ā milaikka kuruṭṭā milaikkum eṉṉum  
+appaṭi yāṉum coṉṉēṉ, aṭiyēṉ maṟṟu yātu eṉpaṉē.
+
+**English Translation of the Pāsuram**
+
+You possess a body dark as collyrium and red-lotus eyes. It is the Vedic practitioners who, in the proper and truthful way, possess the fitness to wear Your divine feet. As a blind cow follows in whatever way the seeing cattle graze and reach the village, so too have I spoken only by following that path. What else can I, Your lowly servant, say of myself?
+
+**English Translation of the Commentary**
+
+*mai-paṭi* — resembling collyrium. *mēṉiyum* — possessing such a divine body. *cen-tāmarai kaṇṇum* — and sacred eyes like red lotus petals. *uṉ tiruvaṭi* — Your exalted divine feet. *vaitikarē* — those who recite, understand, and practice the Veda. *mey-paṭiyāl* — according to the true and proper method. *cūḍum takaimaiyiṉār* — they are those who possess the fitness to wear those feet upon their heads. *ā* — seeing cattle. *ūr milaikka* — as they graze and come to the village, or graze toward the village. *kuruṭṭu ā* — the blind cow. *eppaṭi milaikkum* — in whatever way it joins or grazes, following them. *appaṭi eṉṉum yāṉum* — I too, who think of myself in that manner. *appaṭi coṉṉēṉ* — I have spoken only in that way. *aṭiyēṉ maṟṟu yātu eṉpaṉ* — what else could I, lowly servant that I am, think or say?
+
+Your divine body, shining with black brilliance like collyrium, and the red-lotus eyes that enhance its splendor, are impossible adequately to describe. As a verse says:
+
+**Sanskrit**
+
+प्राची सन्ध्या काचिदन्तर्निशायाः  
+प्रज्ञादृष्टेरञ्जनश्रीरपूर्वा ।
+
+**IAST**
+
+prācī sandhyā kācid antar-niśāyāḥ  
+prajñā-dṛṣṭer añjana-śrīr apūrvā |
+
+**English Translation**
+
+“Within the night there is, as it were, a unique eastern dawn—an unprecedented collyrium-like beauty that grants the eye of wisdom.”
+
+This dark divine body is singularly such that it gives the very eye of *prajñā*, true insight. Even one who undertakes jñāna-yoga, if the mind is not to waver but to become steady and capable of knowing the truth, must meditate upon Your divine body.
+
+So long as one remains in the condition expressed as “that which Rāma does not see…,” there is separation and deficiency; but through the grace of You whose eyes are red lotuses, the condition “the one whom Rāma does not see” is removed. One may then say with the Gītā:
+
+**Sanskrit**
+
+तस्याहं न प्रणश्यामि स च मे न प्रणश्यति ।
+
+**IAST**
+
+tasyāhaṃ na praṇaśyāmi sa ca me na praṇaśyati |
+
+**English Translation**
+
+“I am never lost to him, and he is never lost to Me.”
+
+To bring You under the control of devotion in this fashion and wear Your divine feet is, in the regular śāstric order, possible for those who study, understand, and practice the Vedas. Yet my attaining You can be compared to a blind cow reaching the village by following a seeing cow that grazes and knows the path. Everything I have said up to this point has been in that mode and in no other. When I said earlier, “this māyā has not properly attained stable fruition,” that too referred to my not being like the seeing cow who is a Vedic practitioner.
+
+Yet even if a cow is blind, it is not thereby excluded from grazing or from reaching the village. In just that way, I possess firm confidence that I too shall obtain the wearing of Your divine feet.
+
+Some give another shade of meaning: Vedic practitioners, even if they enter upon bhakti-yoga without becoming overwhelmed by ecstatic devotion, perform the prescribed yoga in an orderly fashion and thus wear Your divine feet according to the proper procedure. I, by contrast, am overcome by bhakti and speak in an irregular, uncontrolled fashion. On this reading the verse contains a mild criticism of a merely formal bhakti-yoga practitioner.
+
+Still, one should not say that mature love of the degree found in Āḻvār is altogether absent among those established in bhakti-yoga. Rather, Āḻvār considers in himself the deficiency that he cannot personally recite and perform the Vedic injunctions in the same formal manner and therefore compares himself to a blind cow. This is his contemplation of lowliness (*naicya-anusandhāna*).
+
+In *mēṉiyum, kaṇṇum*, one may understand a *bahuvrīhi* compound and connect the resulting description with *uṉ* (“You whose body is… and whose eyes are…”). *eṉṉum* should likewise be connected with *yāṉ*. Otherwise *eṉṉum appaṭi* may mean: “in that manner which is expressed by the saying ‘as the blind cow grazes/joins in whatever way…’.” Or one can explain: “in whatever manner the world says, ‘when the seeing cow reaches the village and lows, the blind cow too lows,’ in that same manner I have spoken.” Here *eṉṉum* is a finite verb.
+
+Some explain *ūr ā milaikka* as: “when the seeing cow comes into the village and lows, the blind cow too lows.” If *milaital/milaittal* truly has the sense “to low,” that interpretation may be accepted. The present gloss instead takes *milaital* as “to approach/adorn” and *milaittal* as “to graze,” hence the alternative word-by-word explanation above. It is also more direct not to supplement extra words such as “come and join” after *ūr*. Earlier teachers have glossed *milaikkum* as “becomes agitated/eager.”
+
+*maṟṟiyātu* = *maṟṟu yātu*. By the grammatical rule that *y* may become *iy* in sandhi, the form has become *iy-yātu*. (94)
+
+---
 </details>
 </details>
 
@@ -25278,6 +29648,68 @@ From when has this stumbling and existing been like this?
 **vaNanguvanE** – it is not possible for us to carry out a beneficial act to sarvESvaran matching his beneficial act towards us in creating a distaste in us for worldly matters and affection towards him. The only action that we can do is to submit the entity which was his, always (AthmA).
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Even if he lacks eligibility to undertake bhakti-yoga, and even if merely repeating the language used by those established in bhakti-yoga cannot by itself produce mokṣa, Āḻvār now declares that he performs prapatti and thereby obtains the result.
+
+**Tamil Mūlam**
+
+யாதானும் ஓராக்கையிற் புக்கு, அங்காப்புண்டும் ஆப்பவிழ்ந்தும்  
+மூதாவியில் தடுமாறும் உயிர் முன்னமே, அதனால்  
+யாதானும் பற்றி நீங்கும் விரதத்தை நல்வீடு செய்யும்  
+மாதாவினைப் பிதுவைத், திருமாலை வணங்குவனே. 
+
+**IAST Transliteration**
+
+yātāṉum ōr ākkaiyiṟ pukku, aṅku āppuṇḍum āppu aviḻntum  
+mūtāviyil taṭumāṟum uyir muṉṉamē, ataṉāl  
+yātāṉum paṟṟi nīṅkum viratattai nal-vīṭu ceyyum  
+mātāviṉaip pituvait, tirumālai vaṇaṅkuvaṉē.
+
+**English Translation of the Pāsuram**
+
+The self enters one body or another, there experiences bondage, is released from that particular bond, and wanders bewildered in the ancient, beginningless material connection. Even before such a self turns toward Him, Tirumāl—its Mother and Father—takes hold of some slight thing or other belonging to it, frees it from the firm vow of turning away, and brings it to good liberation. Him I shall worship and take as my refuge.
+
+**English Translation of the Commentary**
+
+*yātāṉum ōr ākkaiyil* — into some body or other. *pukku aṅku* — entering and remaining there. *āppu uṇḍum* — experiencing bondage. *āppu aviḻntum* — being released from that particular bond. *mūtu āviyil* — within the beginningless connection with prakṛti. *taṭumāṟum uyir* — the individual self wandering in confusion. *ataṉāl* — precisely because of that bondage. *yātāṉum paṟṟi* — taking hold of whatever small thing may be found in it as though it were a great good. *nīṅkum viratattai* — its firm resolve to remain away from the Lord, the vow “I will not depend on Him.” *muṉṉamē* — even before the individual performs any conscious act of turning toward Him; taking some unknown merit (*ajñāta-sukṛta*) as a pretext. *nal-vīṭu ceyyum* — He makes the soul attain true and excellent release. *mātāviṉai pituvai* — Him who is both mother and father. *tirumālai* — Śrīyaḥpati, the Lord inseparable from Śrī. *vaṇaṅkuvaṉ* — I shall bow to Him, that is, take refuge in Him.
+
+Some end the first sentence as *muṉṉamē uyir taṭumāṟum*—“the soul has wandered from ancient times”—and begin a new sentence thereafter. In that case *muṉṉamē* means “from beginningless time.” But that sense is already conveyed by *mūtu āviyil*.
+
+According to karma, the soul enters bodies even of dogs, pigs, and the like, experiences pleasure and pain there, and, once the relevant karma is exhausted, departs from those bodies. Thus it goes repeatedly upward and downward through the worlds within beginningless prakṛti. Because of body-self confusion and related errors, bondage itself appears to it as the highest good. Whatever body it occupies, it fails to realize that attaining the Lord is greater than preserving that embodiment. Like Rāvaṇa and others who declared *na nameyam*—“I will not bow”—it becomes proud and adopts a perverse vow of opposition.
+
+On seeing such a jīva, Tirumāl does not think, “I shall help him after he has first become favorable toward Me.” Instead, even before that, He begins to act. He seizes upon some tiny, unknown good deed belonging to that soul, treats it as a ground for grace, and thoroughly removes the soul from its vow of opposition. The Lord who acts with such affection is truly both mother and father. The meaning is: I take refuge in that Lord of such vast *vātsalya* in order to attain good liberation.
+
+The “vow” may be compared to the expression *asmādṛśām apakṛtau cira-dīkṣitānām*—“of persons such as us, long consecrated to doing what is harmful/offensive,” that is, steadfast in a contrary disposition.
+
+*mūtu āvi*: *āvi* can mean prāṇa. Since prāṇa is present from the beginning of embodied creation, it can be called “ancient.” In that case the expression denotes the subtle body composed together with prāṇa and the senses. Alternatively, *āvi* may refer metaphorically to prakṛti itself, the formless material principle common even to the state of dissolution; because it is beginningless, it is called ancient.
+
+*taṭumāṟum*—the soul wanders everywhere, as expressed in the verse:
+
+**Sanskrit**
+
+पितृपथघटो यन्त्रारोहावरोहपरिभ्रमैः  
+निरयपदवीयातायातक्रमैश्च निरन्तरैः ।
+
+**IAST**
+
+pitṛ-patha-ghaṭo yantrārohāvaroha-paribhramaiḥ  
+niraya-padavī-yātāyāta-kramaiś ca nirantaraiḥ |
+
+**English Translation**
+
+“It is whirled ceaselessly through ascent and descent as upon a machine on the ancestral path, and through repeated comings and goings along the road to hell.”
+
+If *yātāṉum paṟṟi* is connected with *nīṅkum*, it refers to the soul taking hold of some incidental worldly result and then leaving it. If connected with *nal-vīṭu ceyyum*, it refers to the Lord taking hold of unknown merit and similar slight grounds as a pretext for granting liberation.
+
+For *mātāviṉai pituvai*, the natural meaning is that the Lord Himself is both mother and father. Periyavāccān Piḷḷai explains, in substance: “Why is He spoken of in these two forms? Because *Tirumāl* means Śrīyaḥpati, and thus, as in the expression *pitā ca mātā ca mādhavaḥ*—‘Mādhava is both father and mother’.” Even though *Tirumāl* directly means Śrīyaḥpati, if one says that through inseparable association with Pirāṭṭi He functions as mother, the intention can also be understood as “She is the mother and He is the father.” Or, if desired, *tirumālai* can be taken distributively as “Śrī and Māl [the Lord].” According to the earlier commentary, it is Pirāṭṭi and the Lord together who remove the soul's perverse vow and establish it in the good release. Thus the act of *vaṇaṅkutal* in this pāsuram clearly signifies taking refuge in both.
+
+This pāsuram is capable of being applied to several forms: prapatti performed as an auxiliary to bhakti-yoga; prapatti functioning in the place of bhakti-yoga as the direct means; *ukti-niṣṭhā*, for one unable to perform prapatti independently in *sva-niṣṭhā*; and *ācārya-niṣṭhā*, for one who, lacking knowledge, simply bows and depends upon the ācārya. Yet, in interpreting Nammāḻvār, the fountainhead of the line of Prabandham transmission, one should choose the application most befitting his exalted state. (95)
+
+---
+</details>
 </details>
 
 ## ०९६ वणङ्गुन्तुऱैहळ् पलपलवाक्कि,
@@ -25422,6 +29854,60 @@ sarvESvaran asked AzhwAr “You are saying that I had pushed these chEthanas in 
 
 **nin kaN vEtkai ezhuvippanE** – I will stop these activities of yours which you are carrying out due to your unlimited independence; I will stop them \[samsAris\] from experiencing the results of their activities which they are indulging in due to the faults in their knowledge; I will make them run towards you with desire, just like me. This has arisen out of AzhwAr getting faultless knowledge even while he was in samsAram.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+One may object: “You have compared yourself to a blind cow. What if you stray into some other doctrine?” Āḻvār replies that this very act of surrender and the clarity he has received will awaken and increase in him a single devotion: relish for service to the uniquely supreme Lord who, while establishing many paths and doctrines, pervades all as their inner ruler. He thereby indicates that there will be no further wandering for him.
+
+**Tamil Mūlam**
+
+வணங்குந் துறைகள் பலபலவாக்கி, மதிவிகற்பால்  
+பிணங்கும் சமயம் பலபலவாக்கி, அவையவைதோறு  
+அணங்கும் பலபலவாக்கி நின் மூர்த்தி பரப்பிவைத்தாய்  
+இணங்கு நின்னோரையில்லாய், நின் கண் வேட்கை யெழுவிப்பனே. 
+
+**IAST Transliteration**
+
+vaṇaṅkum tuṟaikaḷ pala-palav-ākki, mati-vikaṟpāl  
+piṇaṅkum camayam pala-palav-ākki, avai-y-avai-tōṟu  
+aṇaṅkum pala-palav-ākki niṉ mūrtti parappi-vaittāy  
+iṇaṅku niṉṉōrai illāy, niṉ-kaṇ vēṭkai eḻuvippaṉē.
+
+**English Translation of the Pāsuram**
+
+You established many, many paths of worship; through variations and distortions of intellect You allowed many mutually conflicting systems to arise; within each of them You created many, many deities, and throughout them all You have spread Your own presence. O One who has none belonging to You who is truly Your equal! I shall make my longing for You alone arise and grow.
+
+**English Translation of the Commentary**
+
+*vaṇaṅkum pala-pala tuṟaikaḷ* — the many modes of worship, including Vedic paths of sāttvika, rājasa, and tāmasa character, practiced with or without clear understanding that Śrīyaḥpati is the Supreme and the others are subordinate. *ākki* — You prescribed them in śāstra. *mati-vikaṟpāl* — through the divergent tendencies of those who do not properly grasp the hierarchy of higher and lower reality. *piṇaṅkum* — mutually conflicting. *pala-pala camayam* — the many systems such as Śaiva and logical schools. *ākki* — You permitted or caused them to be formulated in the world. *avai avai tōṟu* — in each respective system. *pala-pala aṇaṅgum ākki* — creating many actual deities. *niṉ mūrtti parappi-vaittāy* — just as in the paths of bhakti, You have extended Your own indwelling presence even through heterodox systems. *iṇaṅkum niṉṉōrai illāy* — O You who have no one who belongs to You and is equal to You in every respect! *niṉ-kaṇ vēṭkai eḻuvippaṉ* — I shall cause love and longing for You to arise and increase.
+
+Because the next phrase, *mati-vikaṟpāl*, speaks of many doctrines contrary to the Veda, “many paths of worship” in the first line should include the śāstrically prescribed routes to liberation: the various *vidyās* such as *sad-vidyā* and *dahara-vidyā* belonging to the path of bhakti, the several forms of prapatti distinguished by their mantras and other details, and also other scripturally recognized modes such as those described in the Gītā:
+
+**Sanskrit**
+
+यजन्ते सात्त्विका देवान् यक्षरक्षांसि राजसाः ।  
+प्रेतान् भूतगणांश्चान्ये यजन्ते तामसा जनाः ॥
+
+**IAST**
+
+yajante sāttvikā devān yakṣa-rakṣāṃsi rājasāḥ |  
+pretān bhūta-gaṇāṃś cānye yajante tāmasā janāḥ ||
+
+**English Translation**
+
+“Sāttvika persons worship the gods; rājasa persons worship yakṣas and rākṣasas; and other people of tāmasa disposition worship ghosts and hosts of spirits.”
+
+Beginning with *mati-vikaṟpāl*, the passage refers to systems such as Sāṅkhya and certain logical schools that, while professing confidence in the Veda, give primacy to autonomous reasoning and bend Vedic statements to fit that reasoning; it also includes Buddhists, Pāśupatas, and others who disregard or stand outside the Veda.
+
+Even among those outside the Veda, certain results are visibly obtained through admixture of Vedic mantras, seed syllables, and the like. Through yoga and other accumulations of merit, figures such as Kapila and Paramaśiva attain extraordinary powers and are then established before the world as deities. Wherever any result at all is obtained, it is obtained only because some participation in Śrīman Nārāyaṇa's power is present there; there is no other independent source.
+
+Likewise all the deities such as Brahmā and Rudra enumerated in śāstra are bodies of the Lord. Empowered by Him, they acquire exalted status, receive from Him the capacities and fruits assigned to them, and distribute those fruits to those who approach them. They cannot act independently. This is abundantly established in the Gītā and other scriptures.
+
+One might then reason: “Even if these deities are subordinate to the Lord while functioning in the realm of karma, and even though no one exists who is ever truly outside His rule, could those who depend upon Him eventually attain supreme equality with Him and become independent like Him?” The words *iṇaṅku niṉṉōrai illāy* deny precisely this: even those who belong to Him can never become equal to Him in every respect. There is no second being comparable to the Supreme Lord in His essential lordship and independence. (96)
+
+---
 </details>
 </details>
 
@@ -25574,6 +30060,76 @@ Second interpretation: **ezhuvadhum . . .** – repeated rising and setting \[of
 
 **uNdO . . .** – we have heard that the fully independent perumAL (SrI rAma) had slept; however, have we ever heard that iLayaperumAL (lakshmaNa) who followed him to the forest, had ever slept? Have we ever heard before that those who are involved with sarvESvaran had closed their eyes \[slept\]?
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having directly addressed the Lord in the previous pāsuram, Āḻvār now turns to general instruction. Those who have fallen in love with Him upon recognizing the greatness that awakens longing for Him will also carefully examine the defects inherent in even the greatest other forms of prosperity, acquire detachment from them, and never sink into them.
+
+**Tamil Mūlam**
+
+எழுவதும் மீண்டே படுவதும் பட்டு, எனையூழிகள் போய்க்  
+கழிவதும் கண்டு கண்டு எள்கலல்லால், இமையோர்கள் குழாம்  
+தொழுவதும் சூழ்வதும் செய் தொல்லை மாலைக் கண்ணாரக் கண்டு  
+கழிவதோர் காதலுற்றார்க்கும் உண்டோ கண்கள் துஞ்சுதலே. 
+
+**IAST Transliteration**
+
+eḻuvatum mīṇḍē paṭuvatum paṭṭu, eṉai-y-ūḻikaḷ pōyk  
+kaḻivatum kaṇḍu kaṇḍu eḷkal allāl, imaiyōrkaḷ kuḻām  
+toḻuvatum cūḻvatum cey tollai mālaik kaṇṇārak kaṇḍu  
+kaḻivatu ōr kātal uṟṟārkkum uṇḍō kaṇkaḷ tuñcutalē.
+
+**English Translation of the Pāsuram**
+
+Having repeatedly undergone rising into birth and falling again into death, and seeing that even after countless aeons everything passes away, one can only despise such states. For those who have acquired the incomparable love of spending their time with eyes filled by the vision of the beginningless Māl—Him whom the hosts of immortals bow to and circle around—can there ever be a closing of the eyes, any interruption in that experience?
+
+**English Translation of the Commentary**
+
+*imaiyōrkaḷ kuḻām* — the entire assembly of the gods. *toḻuvatum cūḻvatum cey* — they perform prostrations and circumambulations. *tollai mālai* — the beginningless Tirumāl, who is thus worshipped. *kaṇ ārak kaṇḍu kaḻivatu* — spending one's time seeing Him until the eyes are filled. *ōr kātal uṟṟārkkum* — even, or rather especially, for those who have such incomparable devotion. *eḻuvatum* — being born. *mīṇḍē paṭuvatum* — falling again and again, as before, into repeated death. *paṭṭu* — experiencing the resulting suffering. *eṉai ūḻikaḷ pōy* — even if one lives through as many kalpas as Brahmā and others. *kaḻivatum kaṇḍum* — understanding well, by reasoning and scripture, that in the end even those states perish. *eḷkal allāl* — there is nothing to do but despise them. *kaṇkaḷ tuñcutal uṇḍō?* — could there be any closing of the eyes, that is, any interruption of the divine experience?
+
+Brahmā, Rudra, and other gods remain for immense spans in celestial regions of enjoyment. The nitya-sūris shine in the eternal realm without any deficiency. Yet all of them bow, circumambulate, and move around Him eagerly, hoping to obtain further service. Tirumāl is thus the object of their intense longing; at the same time He Himself has intense loving attachment toward us. For those who possess the great desire, “May we pass all our time beholding Him fully with our eyes,” there can be firm confidence of the kind expressed earlier—“Where could evil karma come to us?” There will be no “sleep of the eyes,” no obstruction to this experience.
+
+By contrast, one who looks upon the repeated pains of birth and death, and even upon the condition of Brahmā and other office-holding cosmic beings who live for many kalpas yet remain subject to the burdens of their offices and eventual ending, will go on despising every such limited attainment.
+
+It is with the meaning of this pāsuram's first line in mind that Rāmānuja, in the *Gītābhāṣya*, explains the scriptural statement quoted in the transcript as:
+
+**Sanskrit (as transmitted in the transcript)**
+
+न जायते म्रियते वा विपश्चित् ... भूत्वा भविता वा न भूयः ।
+
+**IAST**
+
+na jāyate mriyate vā vipaścit ... bhūtvā bhavitā vā na bhūyaḥ |
+
+**English Translation**
+
+“The conscious self is not born and does not die; having come to be, it is not something that repeatedly becomes anew through birth.”
+
+The transcript of the middle portion of the quotation is corrupt, but the commentary clearly invokes the teaching that birth and death do not belong to the essential self. Therefore it is better to take *eḻuvatu* and *paṭuvatu* here as “birth” and “death” rather than as the rising and setting of the sun.
+
+*tollai mālai*: all the gods have been brought into being by Him. As the Gītā teaches:
+
+**Sanskrit**
+
+अहमादिर्हि देवानां महर्षीणां च सर्वशः ...  
+यो मामजमनादिं च ...
+
+**IAST**
+
+aham ādir hi devānāṃ maharṣīṇāṃ ca sarvaśaḥ ...  
+yo mām ajam anādiṃ ca ...
+
+**English Translation**
+
+“I am in every respect the origin of the gods and the great seers ... whoever knows Me as unborn and beginningless ...”
+
+Thus He alone is beginningless. *anādi-y-āṉa Māl* can also mean “the beginningless One who is the object of overwhelming love.” The affection of ordinary deities toward us exists only for some limited time; He alone has had loving concern for us beginninglessly.
+
+*kātaluṟṟārkkum*: obstacles properly belong to the undiscriminating. The force of the expression is: “Could such an interruption exist even for these lovers of the Lord?” It cannot. (97)
+
+---
 </details>
 </details>
 
@@ -25743,6 +30299,50 @@ The pAsuram should be rearranged to read like this to get sequential meaning:
 
 *thunjA munivarum allAdhavarm enjAppiRavi idar kadivAn thudara ninRa than sArvilAdha thanipperu mUrththi udaiya veNNey UN ennum InachchollAna mayAmaAnadhu imaiyOr thamakkum sevvE nenjAl ninaipparidhAl*
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The previous pāsuram taught that love for the Lord removes attachment to everything else. Āḻvār now reflects that his own absorption in Kṛṣṇa, who has become the very depth into which he has sunk, is by itself sufficient—just as it was for the gopīs—to produce detachment from every other object.
+
+**Tamil Mūlam**
+
+துஞ்சாமுனிவரும் அல்லாதவரும் தொடர நின்ற  
+எஞ்சாப்பிறவி யிடர் கடிவான், இமையோர் தமக்கும்  
+தன்சார்விலாத தனிப்பெருமூர்த்திதன் மாயம் செவ்வே  
+நெஞ்சால் நினைப்பரிதால், வெண்ணெயூண் என்னுமீனச்சொல்லே. 
+
+**IAST Transliteration**
+
+tuñcā muṉivarum allātavarum toṭara niṉṟa  
+eñcāp piṟavi iṭar kaṭivāṉ, imaiyōr tamakkum  
+taṉ cārvilāta taṉip-peru-mūrtti taṉ māyam cevvē  
+neñcāl niṉaipparitāl, veṇṇey-ūṇ eṉṉum īṉac collē.
+
+**English Translation of the Pāsuram**
+
+To remove the suffering of endless births, sleepless sages and those unlike them alike follow after Him. He is the incomparable great Person, dependent on no support of His own, Lord even of the immortals. Yet the mystery expressed by that lowly phrase, “Butter is His food,” cannot truly be comprehended by anyone's mind—what a wonder!
+
+**English Translation of the Commentary**
+
+*eñcā piṟavi* — births without remainder or limit, innumerable births. *iṭar kaṭivāṉ* — for the purpose of cutting off their suffering. *tuñcā muṉivarum* — sages such as Sanaka, who do not sleep. *allātavarum* — others such as Brahmā, who sleep at intervals. *toṭara niṉṟa* — He stands as the One whom all of them follow and attend upon. *taṉ cārvu ilāta* — He requires no support or refuge for Himself. *taṉi-peru* — He possesses incomparable greatness. *imaiyōr tamakkum mūrtti* — He is the sovereign Person even for the nitya-sūris. *veṇṇey ūṇ eṉṉum īṉam col* — the apparently degrading expression, “His food is butter,” that is, the wondrous act indicated by that phrase. *māyam cevvē neñcāl niṉaippu aritu* — it cannot be fully and correctly encompassed by anyone's mind. *āl* is an expression of wonder.
+
+Through great merit accumulated in a previous birth, sages such as Sanaka recognized the nature of the individual self and the Supreme Self from the very beginning of their embodied existence and never became immersed in saṃsāra even for a moment. Others, such as Brahmā, have a mixed orientation, desiring both mokṣa and lordly prosperity. All of them worship Him by whatever disciplines are within their capacity in order to remove the suffering of birth that has continued without interruption from beginningless time.
+
+He is also thoroughly worshipped by the nitya-sūris, for whom there is no room for even the slightest suffering. He Himself has no supporting refuge beyond Himself; and even toward Periya Pirāṭṭi, whose greatness is comparable to His in the appropriate sense, He remains the *śeṣin*, the sovereign to whom she belongs in the relation of service. Thus Nārāyaṇa possesses singular, incomparable greatness.
+
+Yet this very Nārāyaṇa appears in the socially lowly cowherd clan and performs an act so astonishing that the cowherds themselves can tease and rebuke Him: “O thief who dug into and ate the stolen butter!” The mystery whereby He makes Himself available to be spoken of in this way cannot be fully comprehended—not merely by us, but by those sages, by the immortals, by Pirāṭṭi, and in a sense not even by the Lord's own ordinary measure of majesty. His *saulabhya* is beyond all calculation.
+
+Periyavāccān Piḷḷai expands this point in his commentary approximately as follows:
+
+> “He removes the suffering even of Brahmā and others. Is the astonishing condition that has come upon Him through contact with His devotees something that even He Himself can adequately account for? He is the Lord of all, the refuge even of Brahmā and the others, and one whose every desire is already fulfilled. Yet a substance touched by His devotees becomes the very thing that sustains Him. Unable to obtain it openly and directly, He must consume it even by stealing. And even then His project does not reach completion: He is caught with the food still at His mouth, bound, beaten, unable to retaliate, His body growing pale, standing there bewildered and helpless. Is such a condition within anyone's power to measure?”
+
+Thus one should contemplate the extraordinary expansion of the meaning here.
+
+*iṭar kaṭivāṉ*: the suffix *-vāṉ* may be purposive—“for the sake of cutting off suffering”—and the phrase then connects with *toṭara niṉṟa*. If *kaṭivāṉ* is instead explained as “He who cuts off suffering,” it becomes an adjective of *mūrtti*. (98)
+
+---
 </details>
 </details>
 ## ०९९ ईनच्चॊल्लायिनुमाह, ऎऱितिरैवैयमुऱ्ऱुम्
@@ -25928,6 +30528,67 @@ Once thirukkOttiyUr nambi had come to SrIrangam to witness a temple festival. He
 
 **nAn kaNda** – since knowledge is composed of both virtues and vices, when virtues surface, the knowledge gets manifested clearly and when vices surface, it gets bewildered. However, this knowledge that I received as bhagavath prasAdham (blessed by sarvESvaran) is not meant to bewilder the others through any deceitful acts. I did not reveal it in order to tell others. I revealed it as an outlet for my enjoyment.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Beginning with “Stand in truth and graciously hear the petition made by Your servant,” Āḻvār has petitioned the Lord that He alone is the attainable goal, has expressed his urgency to attain Him, and has stated his contempt for repeated birth and death. Now, treating even his instruction to other people as another petition and keeping the Lord Himself as witness—“You must graciously listen also to the instruction I give to Your subjects; this too is my petition”—Āḻvār gives, in compressed form at the end, the central conclusion of his exalted doctrine.
+
+**Tamil Mūlam**
+
+ஈனச் சொல்லாயினுமாக, எறிதிரை வையம் முற்றும்  
+ஏனத்துருவாயிடந்த பிரான், இருங்கற்பகஞ்சேர்  
+வானத்தவர்க்கும் அல்லாதவர்க்கும் மற்றெல்லாயவர்க்கும்  
+ஞானப்பிரானை யல்லாலில்லை, நான் கண்ட நல்லதுவே. 
+
+**IAST Transliteration**
+
+īṉac coll āyiṉum āka, eṟi-tirai vaiyam muṟṟum  
+ēṉattu uruvāy iṭanta pirāṉ, iruṅ-kaṟpakam cēr  
+vāṉattavarkkum allātavarkkum maṟṟu ellāyavarkkum  
+ñāṉap pirāṉai allāl illai, nāṉ kaṇḍa nallatuvē.
+
+**English Translation of the Pāsuram**
+
+Let this be dismissed as a low and useless utterance if it must. For those in heaven where the great wish-fulfilling tree stands, for those who are not there, and for every other class of beings, there is no true good apart from the Lord of Knowledge—the Benefactor who once assumed the form of the Boar and raised up the whole earth encircled by tossing waves. This alone is the good that I have directly seen.
+
+**English Translation of the Commentary**
+
+*iruṅ-kaṟpakam cēr vāṉattavarkkum* — for those who live in heaven, where the great wish-fulfilling tree grows. *allātavarkkum* — for those who live elsewhere within the sphere of prakṛti. *maṟṟu ellāyavarkkum* — and for all others, including beings such as the nitya-sūris. *nāṉ* — I, who have been granted unfailing knowledge and clarity. *kaṇḍa nallatu* — that which I have distinctly perceived to be good and truly beneficial. *eṟi-tirai vaiyam muṟṟum* — the whole earth surrounded by tossing waves. *ēṉattu uru āy* — taking the form of the Varāha. *iṭanta pirāṉ* — the Benefactor who lifted it from the wall or lower reaches of the cosmic egg and rendered this great help. *ñāṉap pirāṉai allāl illai* — there is no beneficial refuge apart from the Lord who also bestowed knowledge and instruction. *īṉam col āyiṉum āka* — even if what I say is regarded as a worthless, profitless utterance, let it be so.
+
+I, who have received knowledge free of delusion, have directly seen that for every soul—for the bound, the liberated, and the eternally free—the one true good is Śrīman Nārāyaṇa alone.
+
+One might imagine that, for the gods in heaven, the wish-fulfilling tree in Nandana supplies every desired result, so why should they need another refuge beyond it? But when Kṛṣṇa took the Pārijāta wish-fulfilling tree, Indra opposed Him. Did that tree then give Indra victory? We observe innumerable such humiliations among the gods. Therefore He alone is refuge not only for them, but also for higher cosmic rulers such as Brahmā, and for the non-material nityas and muktas.
+
+When Brahmā was carrying out the various creations upon earth, the earth surrounded by the ocean became unable to bear the burden and sank; Hiraṇyākṣa carried it down below Pātāla. Who was the Great Person who then lifted it upon His tusk and brought it back? It is therefore evident that He alone is the true good of those upon earth. And by the same episode it is evident that even for the gods and others there is no refuge apart from Him, the One who slew Hiraṇyākṣa.
+
+There is another special feature of that Varāha form. He is the embodiment of sacrifice (*yajña-mūrti*) and also the Lord who teaches knowledge (*jñāna-pirān*). One should study the secret teaching known as the *Varāha Caramaśloka*. Śrī Deśika composed the *Rahasya Śikhāmaṇi* as an exposition of it.
+
+That teaching makes explicit that, if while our body and faculties are in proper condition we once remember the Lord and entrust ourselves to Him, then when death arrives and we are insentient like stone or wood, He will not forget us; He Himself remembers us and brings us to the supreme destination. Thus He Himself has disclosed that He is our refuge, and therefore He is the *Jñāna-pirān*, the Lord who gives saving knowledge.
+
+Consequently, rather than a bhakti-yoga that must be maintained with strenuous effort until the very departure of the vital breath, it is sufficient once to make Him the object of prapatti and remember Him in that act. Prapatti declares to Him, “There is no other means apart from You,” and places the burden upon Him. In accordance with that surrender, He Himself becomes the means (*upāya*). Indeed, beginning with the nitya-sūris and extending to every class of being, He eternally conducts ever higher forms of service toward Himself and, by sustaining them, remains their ultimate means.
+
+I reveal this truth under the Lord's command. Those who, through good fortune, receive it will obtain good. If no one accepts it and everyone leaves it aside, so that people in the world regard my statement as fruitless and “low speech,” I have no sorrow on that account. We have merely spoken what the Lord of Knowledge wrote within our heart.
+
+The commentary recalls another Tamil utterance:
+
+**Tamil**
+
+கொள்ளத்துணியினும் கொதென்றிகழினும் கூர்மதியீர்!  
+எள்ளத்தனையுக வாதிகழாது எனெழின் மனது.
+
+**English Translation**
+
+“O sharp-minded ones! Whether you have the courage to accept this, or reject it saying ‘What is this?’, my mind neither swells with pride nor declines even by the measure of a sesame seed.”
+
+To remove the “false-standing knowledge” of the opening pāsuram, what is required is precisely the knowledge bestowed by the *Jñāna-pirān*. This, says Āḻvār, is the settled doctrine.
+
+Earlier teachers sometimes interpret *maṟṟu ellāyavarkkum* as referring to beings such as the nitya-sūris. The ascending sequence of expressions then indicates that, for progressively higher classes of beings too, He remains indispensable. Others take *allātavarkkum* as human beings and *ellāyavarkkum* as those in hell. An earlier commentary also allows *ellāyavarkkum* to include even those who hold the body to be the self.
+
+Alternatively one may connect *ellāyavarkkum* with *ñāṉap pirāṉ*: “He is the Lord who grants knowledge to everyone.” Grammatically, however, connecting the dative *ellāyavarkkum* with the finite predication is more natural. Some also construe the sentence with a few supplied words: “The good I have discovered is this—that for everyone there is no means apart from the Lord of Knowledge.” (99)
+
+---
 </details>
 </details>
 
@@ -26203,5 +30864,156 @@ Just as nammAzhwAr did not realise the full impact of the benediction he receive
 *nAdinEn nAdi nAn kaNdu koNdEn*  
 *nArAyaNA ennum nAmam*
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having used the pretext of petitioning the Lord to deliver the highest spiritual instruction, Āḻvār now concludes the Prabandham by declaring the fruit for those who learn it.
+
+**Tamil Mūlam**
+
+நல்லார் நவில் குருகூர் நகரான், திருமால் திருப்பேர்  
+வல்லாரடிக்கண்ணி சூடிய, மாறன் விண்ணப்பம் செய்த  
+சொல்லார் தொடையலிந்நூறும் வல்லார் அழுந்தார் பிறப்பாம்  
+பொல்லா வருவினை, மாயவன் சேற்றள்ளல் பொய்ந்நிலத்தே. 
+
+**IAST Transliteration**
+
+nallār navil kurukūr nakarāṉ, tirumāl tiruppēr  
+vallār aṭik-kaṇṇi cūḍiya, māṟaṉ viṇṇappam ceyta  
+collār toṭaiyal in-nūṟum vallār aḻuntār piṟappām  
+pollā aruviṉai, māya vaṉ-cēṟṟaḷḷal poyn-nilattē.
+
+**English Translation of the Pāsuram**
+
+Māṟan, the inhabitant of Kurukūr praised by the good, wears as a garland upon his head the feet of those who are proficient in the sacred names of Tirumāl. These hundred verses are the richly worded garland that he offered as his petition. Those who master all hundred will not sink, in this false land, into the wondrous, inescapable mire and deep mud of cruel, hard-to-exhaust karma that takes the form of repeated birth.
+
+**English Translation of the Commentary**
+
+*nallār navil* — praised by the good; alternatively, frequented and made familiar by the good. *kurukūr nakarāṉ* — the one who dwells in the city of Tirukkurukūr. *tirumāl tiruppēr* — the sacred names of Tirumāl, Śrīyaḥpati. *vallār* — those who study and become proficient in them. *aṭi-kaṇṇi cūḍiya māṟaṉ* — Nammāḻvār, who wears their divine feet as a garland upon his head. *viṇṇappam ceyta* — composed as a petition or respectful representation. *col ār toṭaiyal* — a garland densely filled with refined Tamil words, linked together in fitting sequence. *in-nūṟum* — these hundred pāsurams. *vallār* — those who learn them thoroughly. *piṟappām* — producing many births. *pollā aruviṉai* — grievous karmas that cannot easily be exhausted. *māya vaṉ-cēṟu* — the astonishing, hard mire that cannot be removed. *aḷḷal* — deep slushy mud. *poyn-nilattē* — in saṃsāra, a land into which the self has only adventitiously entered. *aḻuntār* — they will not become trapped and submerged there.
+
+*nallār navil* most naturally qualifies the city of Kurukūr: “Kurukūr praised by good people.” Even if it is taken as qualifying Āḻvār, “Āḻvār who associates with the good,” that would simply repeat what is already conveyed by the following qualification extending through “he wears the feet of those who know Tirumāl's names.” Therefore the sense “praised by the good” is preferable.
+
+One may ask: would Āḻvār himself say that many praise him? The answer is that, after saying in the preceding verse, “Even if this is regarded as low speech,” he now prevents us from thinking that no one receives this utterance or this doctrine. He indicates that there are many good persons here besides Madhurakavi who appreciate it. As has been said:
+
+**Sanskrit**
+
+सन्ति सहस्रशः शितधियः शिक्षाधिकग्राहिणः ।
+
+**IAST**
+
+santi sahasraśaḥ śita-dhiyaḥ śikṣādhika-grāhiṇaḥ |
+
+**English Translation**
+
+“There exist by the thousands keen-minded people capable of receiving exalted instruction.”
+
+*tirumāl tiruppēr*: Āḻvār does not become servant only to the foremost Vedic scholars filled with knowledge, discipline, and absorption in bhakti-yoga. As he already said in pāsuram 64, he is servant even to one who has merely learned to utter the sacred Name, like a person biting an unripe fruit. Compare also the declarations:
+
+**Tamil quotations**
+
+பயிலும் திருவுடையார் எவரேலுமவர் கண்டீர்  
+எம்மையாளும் பரமரே.
+
+வானுளாரறியலாகா வானவா என்பராகில் ...
+
+**English Translation**
+
+“Whoever possesses the fortune of constantly practicing and uttering [His name]—know that such a person is the supreme master who rules us.”
+
+“If one merely says, ‘O Lord of heaven, whom even those in heaven cannot fully know ...’”
+
+The force is that even simple, sincere attachment to the divine Name establishes a relation worthy of reverence.
+
+*Māṟaṉ*: it is said that the name Māṟan belonged traditionally to his lineage, but in him it acquired a special aptness. From the moment of his birth he conquered hunger, thirst, and all ordinary conditions and lived in a manner contrary (*māṟu*) to the world's usual course.
+
+*viṇṇappam*: this is one of the four great petitions he addressed to the Lord in the form of his four Prabandhams. Although at times he speaks directly to people in the world, he regards some among them as superior to himself and, in contemplation of his own lowliness, calls even those instructions a “petition,” just as respected elders speaking before an assembly may humbly call their teaching a *viṇṇappam*, a respectful submission.
+
+*toṭaiyal*: Āḻvār wears the devotees' feet as a garland upon himself; in return, his own garland filled with words is fit to be worn upon our minds and speech.
+
+*poy-nilam*: this world is called “false” because the self's relation to it is adventitious (*aupādhika*) and because it undergoes transformation from moment to moment and has no abiding stability. The *Śrī Viṣṇu Purāṇa* similarly uses *asat* of insentient matter because transformation is its nature. Alternatively, *poy-nilam* means “the land that gives rise to inversion and falsity”: it is directly visible that knowledge, speech, and action become distorted within the sphere of prakṛti. In Paramapada, by contrast, everything stands in proper order through true knowledge of the Lord and conduct corresponding to that knowledge.
+
+Periyāḻvār likewise says (4.10.5), in effect, “Considering the humans of the world to be ‘false,’ You created Yama along with them.” It is obvious that *poy* there cannot mean that the beings literally do not exist. If humans did not exist at all, why create Yama to destroy or punish them? Thus “false land” means this realm of saṃsāra with its deceptive, unstable condition.
+
+At first sight this saṃsāric earth looks like good, solid ground. In reality it is false ground: the moment one sets foot upon it, one discovers inescapable mud. Births here arise from difficult karmas. Birth itself presses the soul down into the mud of many forms of suffering. Everything experienced in saṃsāra is pain-laden, like deep slushy mire. Once caught in it, a person cannot easily pull out a foot and rise beyond it.
+
+*aruviṉai māya* can also be divided so as to mean: “because the difficult karmas perish, [those who learn this] do not sink.” The statement of removal of the undesirable—“they do not sink”—also implies attainment of the desirable.
+
+The phrase *poy-nilattē* at the end also throws light back upon *poy-niṉṟa ñāṉam* in the first pāsuram. It may then mean “knowledge that stands rooted in the false land of prakṛti”—knowledge that arises here but cannot belong to Paramapada—and is therefore delusive cognition.
+
+One may connect *piṟappām* with *vaṉ-cēṟṟaḷḷal*: “in the sphere of prakṛti, they will not sink in the deep mire that is birth itself.” At the beginning, Āḻvār petitioned: “May we no longer attain this condition of false-standing knowledge, evil conduct, and impure body; graciously hear my petition.” Correspondingly, at the end he says that those who learn this Prabandham, which is itself that petition, will not sink in the mire of birth.
+
+This establishes the principal purport of the Prabandham: Āḻvār could not tolerate remaining in the realm of prakṛti and petitioned the Lord to terminate that condition. The intermediate presentation of the Lord as the hero and of beings comparable to the nitya-sūris who remain united with Him as fellow protagonists serves this same purpose, because the undesirable cannot be completely removed except through attaining Him. The positive attainment of the desired goal is expounded still more centrally in the later Prabandhams.
+
+**The Four Prabandhams in Sequence**
+
+Concerning Nammāḻvār's four Divya Prabandhams—*Tiruviruttam*, *Tiruvāciriyam*, *Periya Tiruvantāti*, and *Tiruvāymoḻi*—a Sanskrit verse summarizes their progression:
+
+**Sanskrit**
+
+आद्ये स्वीये प्रबन्धे शठजिदभिदधे संसृतेर्दुःसहत्वम् ।  
+द्वैतीयके स्वरूपाखिलमपि हरेरन्वभूत् स्पष्टदृष्टम् ।  
+तार्तीयके स्वकीयां भगवदनुभवे स्फोरयामास तीव्राम्  
+आशां तुर्ये यथेष्टं भगवदनुभवादाप मुक्तिं शठारिः ॥
+
+**IAST**
+
+ādye svīye prabandhe śaṭhajid abhidadhe saṃsṛter duḥsahatvam |  
+dvaitīyake svarūpākhilam api harer anvabhūt spaṣṭa-dṛṣṭam |  
+tārtīyake svakīyāṃ bhagavad-anubhave sphorayām āsa tīvrām  
+āśāṃ turye yatheṣṭaṃ bhagavad-anubhavād āpa muktiṃ śaṭhāriḥ ||
+
+**English Translation**
+
+“In his first Prabandham Śaṭhajit declared the intolerability of saṃsāra. In the second he experienced, with clear vision, the Lord's entire nature, form, qualities, and manifestations. In the third he made manifest his own intense longing for uninterrupted experience of Bhagavān. In the fourth Śaṭhāri, experiencing Bhagavān according to the full measure of that desire, attained liberation.”
+
+Thus in the first Prabandham he declares that saṃsāra cannot be endured; in the second he experiences the Lord's *svarūpa*, divine form, qualities, and manifestations; in the third he reveals his longing that this experience should continue without interruption; and in the fourth, experiencing Him to the full measure of that longing, he describes entry beneath the Lord's divine feet.
+
+Saṃsāra is unbearable because it consists in remaining separated from the Lord. As the saying goes:
+
+**Sanskrit**
+
+यस्त्वया सह स स्वर्गो निरयो यस्त्वया विना ।
+
+**IAST**
+
+yas tvayā saha sa svargo nirayo yas tvayā vinā |
+
+**English Translation**
+
+“That which is with You is heaven; that which is without You is hell.”
+
+When one is united with Him, everything becomes favorable. Therefore, because saṃsāra is painful precisely through separation from Him, Āḻvār reveals his own suffering in saṃsāra through the dramatic condition of a heroine suffering separation from her beloved. This is why *Tiruviruttam* is composed in the *kiḷavi-tuṟai*, the classical *akam* or interior-love mode.
+
+Some hold that, apart from the first and final pāsurams, all the remaining ninety-eight can be fitted into this *kiḷavi-tuṟai*. The intention of the Pūrvācāryas, however, is that no such dramatic framework need be imposed on those pāsurams which can naturally be taken as spoken directly by Āḻvār in his own person. Hence, in pāsurams such as “cūṭṭu nan-mālaikaḷ” (21), the great commentators did not follow the *akam* category. Nevertheless, the majority say that where preceding and following pāsurams clearly belong to the *kiḷavi-tuṟai*, it is fitting to maintain continuity and explain the intervening one in a manner consistent with that mode. Even if one proceeds in this way through pāsuram 87, we have already stated in the introduction to pāsuram 83 that beyond that point there is no necessity to retain the dramatic framework.
+
+**The Akam / Kiḷavi Categories Used in the Prabandham**
+
+Pāsurams that enter the *kiḷavi-tuṟai* can proceed in many different ways. In this literary mode many speakers are possible: the heroine, her companions, her mothers, the hero, the hero's friend or intermediary, and others. *Kiḷavi-tuṟai* is the *akam* or interior-love convention, based on kinds of separation between heroine and hero such as *poruḷ-vayiṉ pirivu*, separation because the hero has gone to acquire wealth.
+
+Within it may occur: the heroine telling her own heart, her companion, or others that she cannot endure; those persons consoling her; those same persons themselves becoming agitated and speaking; seeing things that resemble the beloved (*pōli-kāṇal*); suffering on seeing evening, night, moon, breeze, darkness, or cold wind; confusion regarding the season or time (*kāla-mayakku*); drawing or performing the *kūṭal* divination; following or contemplating the tracks of the hero's chariot (*tēr-vaḻi tūral*); preventing a possession-rite performed under a mistaken diagnosis (*veṟi-vilakku*); sending a messenger; and receiving a little consolation through the messenger. Many such situations are included.
+
+*poruḷ-vayiṉ pirivu* means separation caused by the acquisition of wealth. *vayiṉ* functions as a seventh-case relation: *poruḷ-vayiṉ* = “with respect to wealth,” “because of wealth.”
+
+*pōli-kāṇal* is seeing objects such as lotuses that resemble the beloved's eyes and thereby remembering him.
+
+*kāla-mayakku* is the following: the heroine thinks, “This is evening,” or “This is the monsoon,” and suffers; the companion or others invent some alternative explanation of the signs, reinterpret the indication of time, and deny that the feared season has really arrived, in order to console her.
+
+*tēr-vaḻi tūral*: the heroine identifies the route taken by the hero by recognizing the marks of his chariot and walks along it. She hopes that, if those traces remain undestroyed, she may at least gain consolation from that sign and speaks accordingly.
+
+*veṟi-vilakku*: those around the heroine do not understand the true cause of her illness and prepare to worship some other deity through a possession or ecstatic rite; one who understands prevents them from doing so.
+
+*mati-uṭam-paṭuttal* means that the hero, understanding and consenting to the heroine's intention, reveals his presence to her.
+
+*nakar-kāṭṭal* means that, while the hero is taking the heroine toward his town and she suffers thinking, “How much farther must we still travel?”, he points it out—“Look, we have nearly arrived”—and consoles her. Other categories should be understood similarly.
+
+**Svāpadeśa: the Spiritual Correspondences**
+
+A jīva endowed with extraordinary devotion like Āḻvār is the heroine. The Lord of all, who is the object of that devotion, is the chief hero; beings who are to be attained together with Him, such as the nitya-sūris Ananta, Garuḍa, and Viṣvaksena, can also function as associated “heroes” in the extended application. Great elders who take special concern for the growth of this devotee are the mothers. Those such as Madhurakavi, who share alike in the devotee's joy and sorrow, are the companions.
+
+Knowledge concerning the Lord is day; ignorance is darkness. Association with the good (*sat-saṅga*) is the sun; its absence is night. Attraction toward the enjoyments of higher but still finite worlds is the moon. Orientation toward enjoyment in this present world is the cold or hostile wind. Ācāryas and other mediating persons (*ghaṭaka-puruṣas*) are those who carry the message.
+
+One need not object: “Disciples are lesser persons and can be sent as messengers, but how can teachers be sent on an errand as messengers?” The proper messenger is precisely one who is capable of going to the person to whom the message must be delivered. A disciple cannot by his own power go before the Lord and convey the matter. Moreover, Kṛṣṇa Himself went as messenger for the Pāṇḍavas. Rukmiṇī Devī bowed to and petitioned an eminent brāhmaṇa to undertake the message to Kṛṣṇa. In messenger-poems (*sandeśa-kāvyas*), clouds, swans, and similar beings are praised at great length and sent with the highest respect. In ordinary śāstric life too, those who properly unite men and women and who can remedy their deficiencies are respected elders. Thus there is no impropriety in understanding ācāryas as divine messengers.
 </details>
 </details>

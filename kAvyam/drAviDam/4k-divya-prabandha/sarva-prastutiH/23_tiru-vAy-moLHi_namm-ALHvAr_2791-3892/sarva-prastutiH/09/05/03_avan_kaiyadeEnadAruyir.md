@@ -243,4 +243,11 @@ See nampiLLai‘s vyAkyAnam.
 - *num …* – While surviving in separation, after hearing the sounds of all of you who are immersed in union, will I able to survive that sound! Would your sound, not finish off those who hear it! Are you calling out, after closing your ears? \[Are you not hearing your own voice?\] SrI rAmAyaNam kishkindhA kANdam 80.10 “*nisvanam chakravAgAnAm niSamya sahachAriNAm \| puNdarIka viSAlAkshI katham EshA bhavishyathi \|\|*” (perumAL said – How will sIthAp pirAtti, the one with a huge lotus like eyes, feel after hearing the sweet sounds of female chakravAka birds with their spouses?)
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அவன் கையதே யெனதாருயிர் அன்றிற்பேடைகாள்! எவன் சொல்லி நீர் குடைந்தாடுதிர் புடை சூழவே
+
+தவஞ்செய்தில்லா வினையாட்டியேனுயிரிங்குண்டோ ? எவன் சொல்லி நிற்றும் நும் ஏங்கு கூக்குரல் கேட்டுமே. Verse. My dear life is [already] in his hand, O hen-curlews! Saying what [words] do you plunge and sport, ringing round [me]? Is there any life [left] here in me, the karma-cursed woman who did no austerity (tapas)? Hearing your yearning cries, saying what shall I [go on] standing [alive]? Commentary. (அவன் கையதே) While my life — bereft of the fortune (bhāgya-hīna) to consort and deal with Emperumāṉ — lies swooning at the hearing of your yearning cries, why, on top of that, do you plunge and sport, saying whatever [you say], standing about me? — so she says.
+</details>
 </details>

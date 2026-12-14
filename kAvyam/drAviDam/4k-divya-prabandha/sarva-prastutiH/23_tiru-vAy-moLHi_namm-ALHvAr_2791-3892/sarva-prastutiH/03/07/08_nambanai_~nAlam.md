@@ -294,4 +294,38 @@ For whose pleasure was this done?
 - *em pal piRappidai thORu em thozhu kulam thANgaLE* – In our many types of births and in every moment of such births, not just those who recited the divine names, are our desired target; but even the descendants of such persons are the AchAryas (master) for our clan. Is it possible for some one to recite the divine names when they are going through so much suffering in hell? AzhwAr hopes “Even at that stage, shall they at least not scream ‘*ammA! appA*” (mother! father!) \[since bhagavAn is the natural mother and father, that will indicate him\]?”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The trustworthy one (nampaṉ); he who created the world; he of the sacred breast [where Śrī dwells]; he whom none in the worlds above can [fully] comprehend — even if it be men [fit for] the Kumbhī hell who praise him, those, behold, are, through my every birth, my worshipful lineage. Commentary. (Nampaṉai) Even if those who praise — with no [other] purpose (ananyaprayojana) — him who is the Lord of all (sarva-svāmin), the creator of the world (jagatsraṣṭṛ), the consort of Śrī (śriyaḥ-pati), and of a greatness beyond the measure of speech and mind (vāṅ-manasā-paricchedya-mahiman) to Brahmā and the rest, be those who have committed sins fit for the experience of the torments of the Kumbhī hell (kumbhī-naraka-yātanānubhavānuguṇa-pāpa) — those, behold, are, through my every birth, my worshipful clan (toḻu-kulam) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நம்பனைஞாலம்படைத்தவனைத் திருமார்பனை*
+உம்பருலகினில்யார்க்கும் உணர்வரியான்தன்னை*
+கும்பிநரகர்களேத்துவரேலும் அவர்கண்டீர்*
+எம்பல்பிறப்பிடைதோறு எம்தொழுகுலம்தாங்களே.
+
+**IAST-style transliteration**
+
+nampaṉaiñālampaṭaittavaṉait tirumārpaṉai*
+umparulakiṉilyārkkum uṇarvariyāṉtaṉṉai*
+kumpinarakarkaḷēttuvarēlum avarkaṇṭīr*
+empalpiṟappiṭaitōṟu emtoḻukulamtāṅkaḷē.
+
+**English translation of the pāsuram**
+
+Our trusted Lord is the creator of the world and the bearer of Śrī upon his breast, inconceivable even to those in the higher world. Though those who praise him be inhabitants of the fearful Kumbhīpāka hell, they are, in every one of our births, our lineage’s objects of worship.
+
+**English translation of the commentary — Avatārikā**
+
+Those who contemplate that he is Śrī’s husband, the foundation of all his divine riches, are to be revered by me and by my entire lineage in every birth.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Our trusted Lord”: in any state he is one in whom the soul may trust as its refuge. He creates all the world, and he is the husband of Śrī, the source of his gracious acts; even Brahmā and others of whatever limited greatness in higher worlds cannot comprehend him. Creation itself, in which he supplies bodies and faculties, demonstrates that he is a refuge. “Even if they are in Kumbhīpāka”: even while experiencing torment in that hell, if they praise him, they are our appropriate objects of reverence. The reference to hell means that people are fit to be sought by us whatever their degraded circumstances may be.
+</details>
 </details>

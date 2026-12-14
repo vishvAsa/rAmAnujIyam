@@ -305,4 +305,32 @@ You explained his bliss and your bliss to be at par; that being so, what is spec
 - *mEviyE* – His bliss is natural; but my bliss a result of worshipping / attaining him; there is no cause for his bliss \[it’s natural\]; but mine has a cause \[he is the cause\]. I have the greatness as said in thaiththirIya upanishath Anandhavalli 7 “*Esha hyEvAnandhayAthi*” (bhagavAn only gives pleasure to jIvAthmA); for him it is “*thAn thOnRi*” (causeless).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வீவிலின்பம் மிக எல்லை நிகழ்ந்த நம் அச்சுதன், வீவில் சீரன் மலர்க்கண்ணன் விண்ணோர் பெருமான் தன்னை, வீவில் காலம் இசைமாலைகள் ஏத்தி மேவப் பெற்றேன், வீவி லின்பம் மிக எல்லை நிகழ்ந்தனன் மேவியே. Verse. Our Acyuta, in whom unfailing bliss has come to pass in surpassing measure; he of unfailing glory, the lotus-eyed, the Lord of the sky-dwellers — extolling [him] with garlands of song for [all] unfailing time, I have been granted to unite [with him]; and, [so] uniting, I too have come to unfailing bliss in surpassing measure. Commentary. (வீவிலின்பம்) When one sets side by side the boundless bliss (niravadhikānanda) that came to the Lord — endowed with the boundless auspicious qualities of tender love toward those who resort to him, gracious accessibility, lordship, beauty, and the rest (āśrita-vātsalya-sauśīlyaiśvarya-saundaryādy-anavadhika-maṅgaḷaguṇa); unceasingly served (anavarata-saṃsevyamāna) by the unlimited, eternallyestablished supreme sages who are the appurtenances of his own divine service and enjoyment, Śeṣa, Garuḍa the serpent-eater, and the rest (sva-paricaraṇa-bhoga-śeṣa- śeṣāśanādy-aparimita-nitya-siddha-parama-sūri); dwelling in Śrīvaikuṇṭha; the Lord (nāyaka) of Lakṣmī, Bhūmi, and Nīḷā — from his experiencing his own self, and the bliss that came to me from singing the Tiruvāymoḻi to him: does that [former] amount even to a thousandth part of this [latter]? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வீவிலின்பம் மிக எல்லைநிகழ்ந்தநம்அச்சுதன்
+வீவில்சீரன்மலர்க்கண்ணன் விண்ணோர்பெருமான்தன்னை
+வீவில்காலமிசைமாலைகளேத்தி மேவப்பெற்றேன்
+வீவிலின்பம்மிக எல்லைநிகழ்ந்தனன்மேவியே.
+
+**IAST transliteration**
+
+vīviliṉpam mika ellainikaḻntanamaccutaṉ
+vīvilcīraṉmalarkkaṇṇaṉ viṇṇōrperumāṉtaṉṉai
+vīvilkālamicaimālaikaḷētti mēvappeṟṟēṉ
+vīviliṉpammika ellainikaḻntaṉaṉmēviyē.
+
+**Verse translation:** Our Acyuta has eternal joy surpassing all limits, inexhaustible glory, lotus-eyes, and lordship over heaven. I have attained the fortune of praising and enjoying him with melodic garlands forever; through that very enjoyment I too have crossed the bounds of immeasurable, unending delight.
+
+**Commentary — introductory note:** The delight born from being enabled to serve by singing Tiruvāymoḻi has surpassed the immeasurable joy of the Lord himself as taught in the Ānandavallī.
+
+**Commentary — detailed explanation:** He is known as possessing everlasting and unparalleled bliss and accordingly bears the name Acyuta. The eternal wealth underlying that bliss is his, and his beautiful eyes reveal that wealth. Out of excessive delight that the flawless immortals are recipients and enjoyers of his riches, the Āḻvār repeatedly calls him “Lord of the heavenly ones.” “For endless time”: I have been permitted to sing Tiruvāymoḻi and enjoy him without an end of time. By this experience I too have become permanently filled with unsurpassed bliss.
+</details>
 </details>

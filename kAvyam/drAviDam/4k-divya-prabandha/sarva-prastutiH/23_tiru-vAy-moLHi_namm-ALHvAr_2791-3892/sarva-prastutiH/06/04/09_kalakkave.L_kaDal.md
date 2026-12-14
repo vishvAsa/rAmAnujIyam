@@ -269,4 +269,9 @@ See nampiLLai‘s vyAkyAnam.
 - *immaNNin misai – mARuLadhO* – To even hypothetically say that there is some one to compare or not, it is possible only in nithya vibhUthi (paramapadham) \[So, there is none to compare in this realm\]!
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கலக்க ஏழ்கடல் ஏழ்மலை உலகேழுங் கழியக் கடாய் உலக்கத் தேர்கொடு சென்ற மாயமும் உட்பட மற்றும் பல வலக்கையாழி இடக்கைச்சங்கம் இவையுடை மால்வண்ணனை மலக்கு நாவுடையேற்கு மாறுளதோ இம்மண்ணின் மிசையே ! Verse. How, so that the seven seas, the seven hills, and the seven worlds were stirred [and] shaken, he drove [his] chariot past [and] beyond all [these]; and, besides, many more — I, who have a tongue that can bewilder [even] the sea-hued one who has the discus in [his] right hand and the conch in [his] left — is there any match [rival] for me upon this earth? Commentary. (கலக்க) Beholding the manner in which [the Lord] went to fetch the son of the brāhmaṇa (vaidika-putrānayanārtha), I extol — with sweet-to-the-ear, red [true] words (cev-col) [such as] would even undo the Lord himself [i.e. overwhelm even him] — the wonder whereby, so that, through excess of love (prīty-atiśaya), all things sentient and insentient  (cetanācetana-samasta-vastu)  were  stirred  (kṣubhita),  he  effortlessly (anāyasena) drove [his] sacred chariot to the Sacred Land, past all the worlds; and, beginning [with this], all the [other] divine deeds; and the beauty whereby — his sole nature being tender love toward those who resort to him (āśrita-vātsalyaika-svabhāva) — he bears, for the destroying of their enemies (tad-virodhi-nirasanārtha), the conch, discus, and all the [other] divine weapons (śaṅkha-cakrādi-sarva-divyāyudha). Is there, in this world, any equal to me? — so he says.
+</details>
 </details>

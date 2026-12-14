@@ -233,4 +233,9 @@ See nampiLLai‘s vyAkyAnam.
 Thus, with these two pAsurams, AzhwAr considered \[and explained\] the thirumanthram and its meanings.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அவனே யகல்ஞாலம் படைத்திடந்தான் அவனே யஃது உண்டு உமிழ்ந்தான் அளந்தான் அவனே யவனும் அவனும் அவனும் அவனே மற்றெல்லாமும் அறிந்தனமே. Verse. He alone created the wide earth and dug it up; he alone swallowed it, gave it forth, [and] measured it; he [is] that one [Brahmā] and that one [Rudra] and that one [Indra]; he alone [is] all else too — this we have come to know. Commentary. (அவனே) "Are not Brahmā, Rudra, and the rest [also] lords (īśvara)? How have you come to know that Nārāyaṇa alone is the sovereign of all (sarveśvara)?" [If it be asked:] Both because he alone performs the divine deeds proper to the sovereign of all and to none else (sarveśvara-asādhāraṇa-divya-ceṣṭita) — the creation, raising-up, swallowing, giving-forth, striding-across, and the rest, of the whole universe (nikhila-jagan-nirmāṇa-uddharaṇanigiraṇa-udgiraṇa-kramaṇa-ādi) — and because he is the inner Self (ātma-bhūta) of all souls (sarva-ātman), from the four-faced [Brahmā], Paśupati [Śiva], the hundred-sacrificer [Indra], and the rest, down to unmoving things (sthāvara-paryanta) — I have come to know that Nārāyaṇa alone is the sovereign of all — so he says.
+</details>
 </details>

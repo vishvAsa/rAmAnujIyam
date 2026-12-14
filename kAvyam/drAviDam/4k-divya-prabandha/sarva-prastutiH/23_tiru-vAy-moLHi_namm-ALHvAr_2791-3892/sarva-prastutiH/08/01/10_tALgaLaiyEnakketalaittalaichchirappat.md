@@ -260,4 +260,11 @@ See nampiLLai‘s vyAkyAnam.
 - *periya appanE* – Your favour is not limited! You did not show your mercy due to any noble quality that is present in me, but due to the prApthi (natural connection/responsibility).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தாள்களை யெனக்கே தலைத்தலைச் சிறப்பத் தந்த பேருதவிக் கைம்மாறா தோள்களை யாரத்தழுவி என்னுயிரை யறவிலை செய்தனன் சோதி! தோள்களாயிரத்தாய்! முடிகளாயிரத்தாய்! துணைமலர்க் கண்களாயிரத்தாய்! தாள்களாயிரத்தாய் ! பேர்களாயிரத்தாய் ! தமியனேன் பெரிய வப்பனே ! Verse. In return for the great favour by which you granted your feet to me [alone], surpassingly, at each and every turn — as recompense I embraced your shoulders to my fill and made my very self over [to you], O Radiance (Jyoti)! O you of a thousand shoulders! O you of a thousand crowns! O you of a thousand paired flower-eyes! O you of a thousand feet! O you of a thousand names! O great Father of me, the solitary one! Commentary. (தாள்களை) While all [other] bound souls (saṃsārin) remain such that material objects (prākṛta-viṣaya) alone are their support, their sustenance, and their enjoyment, you have graciously made me such that your sacred feet alone are my support, sustenance, and object of enjoyment (dhāraka-poṣaka-bhogya). Is not this single great benefaction (mahopakāra) enough? Overcome with delight (prīti) at the thought, "In return for this benefaction I have given my very self (ātman) to be your slave alone" — and having given his self as a slave to the very utmost (ātmānta-śeṣa) — [he yearns:] I must, if only once, behold you who wrought
+
+this great benefaction. "Is beholding you easy?" [If it be asked:] Is it not precisely for the sake of the dependents (āśrita) who yearned, "We must see [him]," that you possess innumerable divine forms (asaṅkhyeya-divya-rūpa) and innumerable auspicious qualities? Can you, then, be hard to attain even for me, who cannot pass a single moment (kṣaṇa) apart from you? O my Benefactor (pirāṉ)! — so he says.
+</details>
 </details>

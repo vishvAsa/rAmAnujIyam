@@ -320,4 +320,22 @@ Who are those persons who call him “lord”?
 - *puL Urdhi kazhal paNindhu EththuvarE* – Since these people cannot enter the quarters of sarvESvaran where he enjoys with periya pirAttiyAr, to bestow his presence when these dhEvathAs call out from this side of milk ocean, he will appear in his playground where he takes a stroll on his garuda’s shoulders.  dhEvathAs will wait for  him to appear and then praise his glories there.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கள்வா எம்மையு மேழுலகும், நின் னுள்ளே தோற்றிய இறைவா. என்று, வெள்ளேறன் நான்முக னிந்திரன் வானவர், புள்ளூர்தி கழல் பணிந்தேத்துவரே. Verse. “O cunning one! O sovereign who brought forth within yourself both us and the seven worlds!” — so crying, the white-bull-rider (Śiva), the four-faced (Brahmā), Indra, and the celestials bow to and praise the feet of Him who rides the bird (Garuḍa). Commentary. (கள்வா) If it be asked, “What is the authority (pramāṇa) for saying that the Lord is thus the very cause and the Īśvara even of the gods — the four-faced Brahmā, Paśupati (Śiva), Śatamakha (Indra), and the rest?” — their own words are the authority — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+“O thief! O Lord who brought us and the seven worlds forth within Yourself!” Thus the bull-rider, the four-faced one, Indra and the other celestials bow and sing the praises of the shining feet of Him who rides the great bird.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Having said that our Lord alone is Lord and the other deities are not independent sovereigns, he now appeals to their own words of praise as the evidence.
+
+**Vyākhyāna:** “O thief!” means: O One who stands among us concealing Your sovereignty so that we do not recognize it! “Lord who produced us and the seven worlds within Yourself!” means: O Master who caused us and the worlds in which we dwell to appear by Your resolve. “They bow and praise His feet as He rides the bird”: When He mounts Garuḍa, the great divine vehicle, and sets out on behalf of the world, these deities fall at His divine feet and praise Him.
+</details>
 </details>

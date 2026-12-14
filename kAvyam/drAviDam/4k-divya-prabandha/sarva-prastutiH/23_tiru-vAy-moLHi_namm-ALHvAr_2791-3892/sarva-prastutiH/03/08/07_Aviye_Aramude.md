@@ -283,4 +283,38 @@ See nampiLLai‘s vyAkyAnam.
 - *una kOlamE* – The distinguished beauty of emperumAn, which makes AzhwAr conduct himself in such a way that damages the nature of both bhagavAn and himself \[as explained in the previous point in detail\]. Is bhagavAn so cheap that, while in separation from him, we can easily spend our time by sleeping, playing chess etc? It is difficult to sleep or spend the time being awake as said in thiruviruththam 97 “*uNdO kaNgaL thunjudhal*” (will the eyes close ever?) and in periya thiruvanthAdhi 86 “*en ninaindhu pOkkuvar ippOdhu*” (how will they spend their time?) respectively.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. O [my] soul! O rare nectar! O you who possess me [as yours], who possess the beautiful, feathered bird (Garuḍa)! O you of the radiant discus! — though my sinful heart wails and I call out many times over, I do not obtain the sight of your [lovely] form. Commentary. (Āviyē) O you who are my support (dhāraka)! O my object of enjoyment (bhogya)! O you who possess the great bird (Garuḍa) as your divine vehicle (divyavāhana), that you may come this very moment, before I perish in this state in which I lie sunk (avasanna) through separation from you, and take me into your service! O you of the discus that never leaves your hand, [ready] at all times to sever my karma, which obstructs union with you (tvat-saṃśleṣa-virodhi)! — though my sinful heart wails and I call out many times over, I do not obtain the sight of your beauty — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஆவியே! ஆரமுதே! என்னையாளுடை*
+தூவியம்புள்ளுடையாய்! சுடர்நேமியாய்!*
+பாவியேன்நெஞ்சம் புலம்பப்பலகாலும்*
+கூவியும்காணப்பெறேன் உனகோலமே.
+
+**IAST-style transliteration**
+
+āviyē! āramutē! eṉṉaiyāḷuṭai*
+tūviyampuḷḷuṭaiyāy! cuṭarnēmiyāy!*
+pāviyēṉneñcam pulampappalakālum*
+kūviyumkāṇappeṟēṉ uṉakōlamē.
+
+**English translation of the pāsuram**
+
+O my life, my insatiable nectar! O master of me who has the feathered divine bird! O bearer of the radiant discus! Though my sinful heart cries out in grief and I call you again and again, I cannot behold your beautiful form.
+
+**English translation of the commentary — Avatārikā**
+
+Being a great sinner, I cannot even satisfy the thirst of my heart, and despite crying for a long time I have not received a vision of your beauty.
+
+**English translation of the commentary — Vyākhyāna**
+
+“O my life, O sweet nectar”: you are both my sustainer and my supremely enjoyable treasure. “He who possesses the great bird”: by appearing upon Garuḍa you made me your servant; you also bear the discus of boundless brightness. These two expressions may alternatively signify his equipment for coming swiftly to protect devotees and for destroying what opposes them.
+</details>
 </details>

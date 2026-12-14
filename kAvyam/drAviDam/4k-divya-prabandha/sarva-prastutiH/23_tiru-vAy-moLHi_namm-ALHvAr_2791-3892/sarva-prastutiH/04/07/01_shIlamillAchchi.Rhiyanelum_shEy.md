@@ -351,4 +351,32 @@ emperumAn says “Though I help during danger and have the knowledge to know and
 Even if I pray continuously, you are not appearing with your divine form; even if I call out, you are not accepting and coming; reason for this is, even though I am miniscule without any good qualities, my sins are great;. \[[artha panchakam](http://ponnadi.blogspot.in/2015/12/artha-panchakam.html) explanation\] By saying “*nArAyaNa*“, prApyam (bhagavAn) is explained. “*siRiyan*” explains Athma svarUpam (nature of AthmA); “*vArAy*” explains upAyam (means); “*kANa*” explains palam (goal); “*seyvinaiyO peridhu*” explains virOdhi (obstacle); thus artha panchakam is explained.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சீலம் இல்லாச் சிறியனேலும் செய்வினையோ பெரிதால், ஞாலம் உண்டாய் ஞானமூர்த்தி நாராயணா! என்றென்று, காலந் தோறும் யானிருந்து கைதலை பூசலிட்டால் கோல மேனி காண வாராய் கூவியும் கொள்ளாயே. Verse. Though I be a small [base] one, devoid of [good] character — yet my wrought karma is great [surely]! “O you who swallowed the world! O embodiment of knowledge (jñāna-mūrti)! O Nārāyaṇa!” — [crying] thus, again and again, at all times, though I sit [pleading], hands on head, raising an outcry — you come not, that I might behold [your] beautiful form; nor do you call me to yourself. Commentary. (சீலமில்லா) It is not that you [cannot] dispel the distress (ārti) of the distressed (ārta); it is not that you know not [their] distress; it is not that you are unable to dispel [it]. Yet, though at all times I sit and worship you and beseech, you do not come, that I might behold [your] beautiful form; nor do you call me to yourself. How is it that I — baser (atikṣudra) than [even] worms and the like (kīṭādi) — have become the very seat (āśraya) of all this great sin (mahā-pāpa), which has kept me from [ever] being an object of your grace (kṛpā)? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சீலமில்லாச்சிறியனேலும் செய்வினையோபெரிதால்
+ஞாலமுண்டாய் ஞானமூர்த்தீ! நாராயணா! என்றென்று
+காலந்தோறும்யானிருந்து கைதலைபூசலிட்டால்
+கோலமேனிகாணவாராய் கூவியும்கொள்ளாயே.
+
+**IAST transliteration**
+
+cīlamillācciṟiyaṉēlum ceyviṉaiyōperitāl
+ñālamuṇṭāy ñāṉamūrttī! nārāyaṇā! eṉṟeṉṟu
+kālantōṟumyāṉiruntu kaitalaipūcaliṭṭāl
+kōlamēṉikāṇavārāy kūviyumkoḷḷāyē.
+
+**Verse translation:** Though I am lowly and without virtue, how vast my evil deeds must be! Again and again I cry, “You who swallowed the world, embodiment of knowledge, Nārāyaṇa!” At every moment I sit crying with my hands raised to my head; yet you do not come to show your beautiful form, nor do you accept me though I call!
+
+**Commentary — introductory note:** When I have called for so long and you still do not take me to yourself, how great must be the sins I have committed!
+
+**Commentary — detailed explanation:** Though I am an utterly insignificant being with no goodness, the sins I have committed are greater than the three realities of the conscious, the unconscious, and the Lord (*cit-acit-īśvara-tattva-traya*). “You who swallowed the world” addresses one whose nature is to help in calamity; “embodiment of knowledge” one who knows how to avert danger; “Nārāyaṇa” the unconditionally related kinsman. Uttering these names repeatedly, I constantly worship, moment after moment. “Crying with hands and head” may also mean holding my hands upon my head as I call aloud. Yet you neither come and let me see your lovely divine form nor, if you will not come, call me to your own place.
+</details>
 </details>

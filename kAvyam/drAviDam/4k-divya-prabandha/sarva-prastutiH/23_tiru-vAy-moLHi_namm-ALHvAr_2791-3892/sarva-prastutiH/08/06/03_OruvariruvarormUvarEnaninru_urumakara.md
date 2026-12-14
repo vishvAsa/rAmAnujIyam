@@ -224,4 +224,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thiru amar mArvan thirukkadiththAnaththai maruvi uRaiginRa mAyap pirAn uLLum thORum thiththippAn* – Whenever I think of emperumAn who is having the divine chest where periya pirAtti eternally resides, who fittingly resides in thirukkadiththAnam and who shows amazing love towards me, he feels sweet as a new person every time.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஒருவரிருவரோர் மூவரென நின்று, உருவு கரந்துள்ளுந் தோறும் தித்திப்பான், திருவமர் மார்வன் திருக்கடித்தானத்தை, மருவி யுரைகின்ற மாயப் பிரானே. Verse. He who, standing forth as one, as two, as three, hiding his form, grows [ever] sweeter the more one [dwells on him] within — He of the chest where Śrī abides, the wondrous Lord (māyap-pirāṉ), now abides and dwells at Tirukkaṭittāṉam. Commentary. (ஒருவர்) Still further — relishing his very deed, that "he who, appearing as one, as two, as three, in form indiscernible, rained arrows" — [the Āḻvār says that,] beyond that, today he has come and entered, together with Pirāṭṭi, both Tirukkaṭittāṉam and my heart, so he says.
+</details>
 </details>

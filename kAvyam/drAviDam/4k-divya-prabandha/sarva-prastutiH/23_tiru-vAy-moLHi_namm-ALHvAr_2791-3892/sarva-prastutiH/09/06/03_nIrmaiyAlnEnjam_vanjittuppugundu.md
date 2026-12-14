@@ -219,4 +219,9 @@ When asked “What was that?” AzhwAr says,
 - *aRigilEn* – The lord who is greater than everyone else should not interact in this humble manner; am I confused? AzhwAr is talking about what is said in thiruvAimozhi 8.7.3 “*maruL thAn IdhO*” (is this hallucination?) in union.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நீர்மையால் நெஞ்சம் வஞ்சித்துப் புகுந்து என்னை ஈர்மை செய்து என்னுயிராய் என்னுயிருண்டான் சீர்மல்கு சோலைத் தென்காட்கரை யென்னப்பன் கார்முகில் வண்ணன் தன் கள்வம் அறிகிலேன். Verse. Beguiling my heart with [feigned] tenderness (nīrmai), entering, drenching me, [and] becoming my [very] life, he devoured my life — my Father of southern Kāṭkarai of glory-abounding groves, the dark-cloud-hued one — his thievery (kaḷvam) I cannot fathom. Commentary. (நீர்மையால்) "Did he do more than [needed] to take you as servant?" [If it be asked:] Like one who [truly] takes a servant, he beguiled my heart, entered, and — by his qualities and deeds — undid me, and, becoming my life, enjoyed (bhoga) my life. The way he first came and entered like one true [to me], and the way he then acted — I cannot fathom at all how anyone could [so] beguile — so he says.
+</details>
 </details>

@@ -357,4 +357,24 @@ Is it because you are enjoying him partially?
 - *padindhu kudaindhE* – enjoy him in all manners deeply – still I am unable to stop enjoying him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+If one withdraws, He withdraws; if one draws near, He draws near; hard to reach [for the hostile], our Lord is beyond all compare. Singing the peerless One’s praise, we shall not weary — day and night, immersed and plunging deep. (Agalil agalum) If one who has resorted to Him for some other benefit takes that benefit and withdraws, He too withdraws, counting Himself the loser; and if those very ones give up that benefit and turn even a little toward Him, He is of a nature to fall upon them with matchless ardour. He is hard to reach for the hostile (pratikūla); yet for those inclined to take refuge He is so easy that they
+
+may enter and resort to Him without hindrance; and He is my  Master.  ‘Immersing  and  plunging  into  the incomparable auspicious qualities of our Lord, and singing, I still do not grow sated’ — thus he experiences the qualities of our Lord who has united with him. TRANSLATOR’S NOTE The famous mirror-verse: God matches the soul’s own motion — receding as it recedes, approaching as it approaches. He compels no one, yet stands wholly open to whoever turns. Freedom and grace are held in perfect balance.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+If one withdraws, He withdraws; if one approaches, He approaches. He is difficult to approach for enemies and matchless in His power; He is our Lord. Immersed in His unequalled fame, we shall never weary of singing it day and night.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the tenth verse the Āḻvār declares that he could experience the Lord's qualities for as long as time endures and still never be satisfied.
+
+**Vyākhyāna:** “If one withdraws ...”: When people first approach Him and afterward turn away in pursuit of other fruits, He withdraws as the one who is himself the loser. But when they have no purpose other than Him, He joins them with unsurpassed love. To those hostile to Him He is inaccessible; to those who are ready to seek Him there is no obstacle to His easy accessibility. Through just these dispositions He took me as His servant. “His incomparable fame ...”: I immerse myself deeply in His peerless qualities and sing them continually. Their sweetness is such that I cannot bring myself to stop.
+</details>
 </details>

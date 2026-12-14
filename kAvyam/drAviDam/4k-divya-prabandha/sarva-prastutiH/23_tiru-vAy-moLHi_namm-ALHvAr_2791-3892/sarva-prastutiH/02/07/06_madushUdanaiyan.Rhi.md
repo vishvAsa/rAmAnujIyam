@@ -300,4 +300,22 @@ When asked “what is the reason for his favours?”, AzhwAr says “*vidhi sUzh
 - *enakkEl …* – bhagavAn being sarvESvaran (lord of all), took birth as a dwarf, measured the worlds in three feet and placed all the worlds under his lotus feet and mingled with everyone; that act of simplicity looks like supremacy when compared to his being wrapped with compassion to accept me.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மதுசூதனையன்றி மற்றிலேனென் றெத்தாலும் கருமமின்றி, துதிசூழ்ந்த பாடல்கள் பாடியாட நின்றூழி யூழிதொறும், எதிர்சூழல் புக்கெனைத்தோர் பிறப்பு மெனக்கே யருள்கள் செய்ய, விதிசூழ்ந்ததா லெனக்கே லம்மான் திரிவிக்கிரமனையே. Verse. “I have none other than Madhusūdana” — with no [other] purpose by any means, singing and dancing songs woven of praise, standing so age upon age; entering the encircling path ahead [in birth after birth], showing his graces to me alone in each and every birth — Fate has encircled [me] for my sake: for me, the Lord Trivikrama himself. Commentary. (மதுசூதனை) From beginningless time down to this very day, in each of the births in which I was born, he came and was born, taking on forms fit to subdue me (vaśīkṛ), and subdued me; and he made me resolve (adhyavasita), “I have no thing to attain (prāpya) other than Madhusūdana,” so that, forsaking all that is other than him, I stand at all times singing and dancing songs woven of praise. To grant this abundance (samṛddhi) to me alone, Fate (vidhi) — which is nothing but his grace (kṛpā) — encircled Trivikrama for my sake alone — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Declaring “There is none for me but Madhusūdana,” free of desire for any other result, I stand singing hymns of praise and dancing age after age. To claim me in every birth He came toward me and bestowed grace on me alone. Such was the destiny arranged for me by my Lord Trivikrama!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** He says that all the effort the Lord has expended over countless ages to turn him toward Himself was prompted by the Lord's compassion alone.
+
+**Vyākhyāna:** “There is none but Madhusūdana”: He led me to the settled determination that no other object is to be attained and that I have nothing to do with other goals of human life. For as long as time lasts, I am to sing lucid hymns directly praising Him and dance in the joy they awaken. “Coming toward me”: Through many births He descended again and again in forms appropriate for reaching and claiming me. “Bestowing grace on me alone”: Though Supreme Ruler of all and though He became Trivikrama for universal accessibility, His special and boundless favour was turned particularly upon me. By what law or destiny (*vidhi*) did such kindness surround me? The Āḻvār calls the Lord's compassion itself “destiny,” since that compassion would not allow Him to rest until He had accepted him.
+</details>
 </details>

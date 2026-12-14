@@ -350,4 +350,22 @@ bhagavAn says “Good! Now, you analyse and see whose you have submitted and to 
 - *thandha nI koNdu AkkinaiyE* – you who first created the AthmA, accepted it too. How can AthmA be created when it is eternal? It is because of his eternal desire that the AthmAs are eternally existing as explained by kUraththAzhwAn in SrIvaikuNta sthavam 36 “*ichchAtha Eva viSvapadhArthasaththA…*” (the creation of all entities is based on your vow/desire).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எனதாவியுள் கலந்த பெரு நல்லுதவிக் கைம்மாறு, எனதாவி தந்தொழிந்தே னினி மீள்வதென்ப துண்டே, எனதாவி யாவியும் நீ பொழிலேழு முண்ட வெந்தாய், எனதாவியார்? யானார்? தந்த நீ கொண்டாக்கினையே. Verse. In return for the great, good help of your mingling within my soul, I have given you my very soul, and it is done. Is there now any taking it back? O my Father who swallowed the seven groves — you are the very soul of my soul! Who is my soul? Who am I [to give]? Having “given,” you have but taken it and made it your own. Commentary. (எனதாவி) Thus, through the boundless love (niravadhika-prīti) born of his union with the Lord, his ordinary awareness dissolved; unable to determine that “this soul is not mine [to give],” he gave his own soul to the Lord as an irrevocable slave in return for this great and good help of the Lord's mingling with him. Then, discerning his own essential nature (svarūpa) as it truly is, he says: “Who am I who give? Who is this soul that comes to be given? This soul, which is yours as your subordinate (śeṣa) from of old — you have but graciously taken it back, that is all” — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+In return for the great benefit of mingling within my soul I have surrendered my soul to You; can it ever return to me? You are the life of my very life, O Father who swallowed all seven worlds! Whose is my soul? Who am I? You took for Yourself what You Yourself had given.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Unable to discover any adequate return for the good the Lord has done him, he is overwhelmed and confused.
+
+**Vyākhyāna:** “The great benefit of entering and mingling with my soul”: You came of Your own accord, as though obtaining something precious for Yourself, and joined me to end the anguish of one as utterly insignificant as I am. I offered my soul to You as recompense for this supreme kindness. “You are the life of my soul”: You are the Owner (*śeṣin*) to whom my self belongs. As You held the worlds within Your sacred stomach so that dissolution could not harm them, You came into union with me, removed all the misery I suffered when separated from You, and accepted my service. After You take what is Yours, what relation have I either to the self that is supposedly being given or to the supposed giver who says “I give”? Both already belong to You.
+</details>
 </details>

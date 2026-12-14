@@ -379,4 +379,24 @@ Similar to nampiLLai‘s vyAkyAnam.
 - *nanneela maganRilgAL nalgudhirO nalgIrO* – Both perumAL and you have dark-complexion. So, are the actions also similar (both trying to not help me)? Out of sorrow, she asks “will you help or not?”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+O fair dark anril birds! What can I say, and how, to Him of the blue-cloud hue — who, seeing my [helpless] state, will not relent and say, ‘this is not right’?
+
+Will you carry Him one word — ‘her good life will linger in her no more’ — will you show me that grace, or will you not? (En nīrmai) ‘What word can I send to Him who — though He knows my nature, that I cannot hold on even a moment if parted from Him — takes no pity, and does not consider, “She is not one who can bear to be parted from us”?’ Having spoken thus of our Lord, and still unable to give Him up, she bids some anril birds: ‘Carry Him this one word — that her good life-breath will not linger in her a moment longer.’ And when these too did not go, she asks: ‘Are you able to say even this much, or are you not?’ TRANSLATOR’S NOTE The anril (a bird fabled to die if parted from its mate) is a fitting emissary for one perishing of separation. The heroine’s grief is not that the Lord cannot help but that He seemingly will not — a note of loving reproach that heightens the intimacy.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+What more can I say to my blue-cloud-hued Lord, who saw my condition but did not pity me and say “This is unjust”? O fair, dark waterbirds, will you or will you not grant me this one message: “Her good condition cannot remain in her much longer”?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the fourth verse she grows despondent: “What can be said to One who knew my very nature yet chose to separate?” But renewed hope makes her ask the waterbirds whether they can tell Him of her present state.
+
+**Vyākhyāna:** “To my blue-cloud-hued Lord”: Having once captivated me by showing His beauty and other excellences, what remains for me now to tell Him? “Her good condition ...”: Say only one word—“Unless you go at once and unite with her, you will not find her alive”—and thereby restore me to life. “O lovely dark waterbirds”: Your colour resembles His. Will you behave like Him, or will you accomplish the thing I ask?
+</details>
 </details>

@@ -287,4 +287,38 @@ See nampiLLai‘s vyAkyAnam.
 - *vandhE* – You cannot tell that without appearing in front of me; you have to come in front of me. You have to mercifully assume an incarnation specifically for me like you descended as SrI rAma, krishNa et al.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சூழ்ச்சி ஞானச் சுடரொளியாகி, என்றும் ஏழ்ச்சிக் கேடின்றி எங்கணும் நிறைந்த வெந்தாய், தாழ்ச்சி மற்றெங்கும் தவிர்ந்து நின் தாளிணைக்கீழ் வாழ்ச்சி, யான் சேரும் வகை யருளாய் வந்தே. Verse. Being the radiant light of encompassing knowledge, ever without rise or ruin [changeless], O my Father who fill all places! — turning aside [my] sinking everywhere else, graciously grant the way by which I may reach the life that is beneath your paired feet: come [and grant it]. Commentary. (சூழ்ச்சி) Your divine knowledge, too — which is able to hold all souls within your intent, which is eternally established (nitya-siddha), and which is allpervading (sarva-gata) — proved of no avail for me. Turning aside all inclination toward material objects (samasta-prākṛta-viṣaya-prāvaṇya), which obstructs your acts of worldcreation, divine descent and deeds, and divine knowledge from availing me, and [granting] that I may reach the life beneath your paired feet — you must yet again come and be born, as you came and were born as the sacred son of the emperor (Daśaratha) and as the sacred son of Śrī-Vasudeva, and so do this for me — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சூழ்ச்சிஞானச் சுடரொளியாகி* என்றும்
+ஏழ்ச்சிக்கேடின்றி எங்கணும் நிறைந்தஎந்தாய்!
+தாழ்ச்சிமற்றெங்கும் தவிர்ந்து நின்தாளிணைக்கீழ்
+வாழ்ச்சி* யான்சேரும்வகை அருளாய்வந்தே.
+
+**IAST-style transliteration**
+
+cūḻcciñāṉac cuṭaroḷiyāki* eṉṟum
+ēḻccikkēṭiṉṟi eṅkaṇum niṟaintaentāy!
+tāḻccimaṟṟeṅkum tavirntu niṉtāḷiṇaikkīḻ
+vāḻcci* yāṉcērumvakai aruḷāyvantē.
+
+**English translation of the pāsuram**
+
+O my Lord, whose radiant wisdom surrounds all, who without increase or decline pervades everywhere and forever! Remove every inclination to lower things; come and grant me the means to live beneath your paired feet.
+
+**English translation of the commentary — Avatārikā**
+
+Your omnipresence, intended for the protection of everyone, has likewise failed to help me. You yourself must provide my way of attaining you.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Wisdom that surrounds”: you possess extraordinary knowledge capable of encompassing and gathering all conscious beings to yourself. Without either growth or decay, you pervade all things, everywhere and at all times, in order to claim me as your servant. “Leaving all lowness behind”: remove my longing for objects outside your feet. By coming in yet another incarnation if necessary, grant that I may receive unsurpassed and enjoyable *kaiṅkarya*, service beneath those feet.
+</details>
 </details>

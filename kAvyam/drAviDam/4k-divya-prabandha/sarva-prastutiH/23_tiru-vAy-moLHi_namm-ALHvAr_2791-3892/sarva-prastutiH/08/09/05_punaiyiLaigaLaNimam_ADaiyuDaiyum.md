@@ -255,4 +255,9 @@ When asked “What did you comprehend from all of these?” parAnguSa nAyaki‘s
 - *thiruvaruL mUzhginaLE* – How can we retrieve something which is drowned in the ocean? Is it possible for you to redeem her who has drowned in the ocean of emperumAn‘s mercy?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+புனையிழைகள் அணிவும் ஆடையுடையும் புதுக்கணிப்பும், நினையும் நீர்மையதன்றிவட்கிது நின்று நினைக்கப்புக்கால், சுனையினுள் தடந்தாமரை மலரும் தண் திருப்புலியூர், முனைவன் மூவுலகாளி யப்பன் திருவருள் மூழ்கினளே. Verse. Her wearing of wrought jewels, her dress and raiment, her fresh bloom — if one stands and reflects, this is not of a [merely natural] state to be [so] accounted for in her; [rather] she has plunged into the sacred grace of the primordial Lord (muṉaivaṉ), the Father who rules the three worlds, [dwelling in] cool Tiruppuliyūr, where great lotuses blossom within the mountain-pools. Commentary. (புனையிழைகள்) When the mother says, "What if he possesses the qualities of beauty, character, and the rest (saundarya-śīla-ādiguṇa)? We have not been able to know him beforehand [as a suitor]; and since it has already been declared that she is to be sought a match and given to another, there is now nothing to be done" — the friend, though it was not [otherwise] fitting to disclose the spontaneous union (iyaṟkaiyil puṇarcci), yet out of the fear (bhaya) "lest we lose her," [says] that she had already, beforehand, united with the sovereign of all (sarveśvara), the primordial Lord of Tiruppuliyūr — so she says.
+</details>
 </details>

@@ -269,4 +269,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thigazhum …* – She will praise the beauty of thiruppuliyUr which has tall mansions with radiant carbuncles, and which remains until the end of kalpa (brahmA’s day). vaLam – beauty. To stop the enemies from approaching him, even he is not needed, just the town is sufficient. Just as sIthAp pirAtti will ignore SrI mithilA and praise SrI ayOdhyA as said in SrI rAmAyaNam sundhara kANdam 33.17 “*rAghavasya nivESanE*” (the abode of SrI rAma), parAnguSa nAyaki is praising the glories of thiruppuliyUr ignoring AzhwArthirunagari. Just as she thinks about paramapadham which is explained as “*ayOdhyA aparAjithA*” (paramapadham which is invincible by enemies), she is thinking about thiruppuliyUr. Even for paramapadham AzhwAr is saying in thiruvAimozhi 9.3.7 “*mAga vaigundham kANbadhaRku en manamEgam eNNum irAp pagal inRiyE*” (My heart will continuously think about seeing paramapadham).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+புகழுமிவள் நின்றிராப்பகல் பொருநீர்க்கடல் தீப்பட்டு, எங்கும் திகழு மெரியொடு செல்வதொப்பச் செழுங்கதி ராழிமுதல் புகழும் பொருபடை யேந்திப் போர் புக்கசுரரைப் பொன்றுவித்தான் திகழு மணிநெடு மாடம் நீடு திருப்புலியூர் வளமே. Verse. She praises, standing [thus] night and day, the richness of Tiruppuliyūr — where tall gem-mansions gleam — [the town] of him who, bearing his praised battle-weapons headed by the richly radiant discus, as though the battling watery sea had caught fire and moved on with flame blazing everywhere, entered the fray and destroyed the asuras. Commentary. (புகழுமிவள்) "Even if he be beautiful, must he not also possess manliness?" [If it be asked:] It is those very qualities of heroism, valour, and the rest (śaurya-vīrya-ādi-guṇa) that, behold, she praises night and day — so she says.
+</details>
 </details>

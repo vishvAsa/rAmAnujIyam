@@ -327,4 +327,38 @@ See nampiLLai‘s vyAkyAnam.
 - *muzhudhuNar nIrmaiyinArE* – As said in “*Eka vigyAnEna sarva vigyAnAm*” (one who knows that one \[supreme\] thing, he knows everything), they become all-knowing; i.e., omniscient. Once they know the result of true knowledge \[bhagavAn and his qualities\], there is nothing they don’t know. Just by the emotional manifestation in their body, their great knowledge can be understood. They become fully knowledgeable.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The sole one who, [becoming] men and all else and everything, took wondrous birth, [yet] is birthless; the Benefactor who reposed on the vast ocean; the fruit, the juice of the sugar-cane, the sugar-lump, the honey, the nectar — those who, without spite, praise him and dance [in rapture] — they are the ones of the nature of full [true] knowledge. Commentary. (Maṉicarum) Those who, free of envy (anasūyu), praise and dance over the One who is dissimilar in kind from all else (svetara-samasta-vastu-visajātīya), free of birth bound by karma (karmādhīna-janana-rahita), whose abode is the milk-ocean (kṣīrārṇava-niketana), and who, to protect those who resort to him (āśrita-paritrāṇa), by his own will (sva-saṅkalpa) descended into all the wombs — of men and the rest (manuṣyādi-sarva-yoni) — untouched by the least trace of material fault (prākṛta-doṣa), and who is the boundless object of enjoyment (niratiśaya-bhogya) — they, look you, are the omniscient ones (sarvajña) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மனிசரும்மற்றும்முற்றுமாய் மாயப்பிறவிபிறந்த*
+தனியன்பிறப்பிலிதன்னைத் தடங்கடல்சேர்ந்தபிரானை*
+கனியைக்கரும்பினின்சாற்றைக் கட்டியைத்தேனையமுதை*
+முனிவின்றியேத்திக்குனிப்பார் முழுதுணர்நீர்மையினாரே.
+
+**IAST-style transliteration**
+
+maṉicarummaṟṟummuṟṟumāy māyappiṟavipiṟanta*
+taṉiyaṉpiṟappilitaṉṉait taṭaṅkaṭalcērntapirāṉai*
+kaṉiyaikkarumpiṉiṉcāṟṟaik kaṭṭiyaittēṉaiyamutai*
+muṉiviṉṟiyēttikkuṉippār muḻutuṇarnīrmaiyiṉārē.
+
+**English translation of the pāsuram**
+
+The One without birth was born in wondrous forms, as humans and every other kind of being; he, the matchless Lord, reclines upon the broad ocean. He is fruit, sugarcane juice, sugar, honey, and nectar! Those who praise and dance without hostility are those who have fully understood.
+
+**English translation of the commentary — Avatārikā**
+
+If people are moved to ecstasy by contemplating the Lord’s delightful incarnations in human and other forms, they have obtained the fruit of all knowledge.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Humans and all else”: he descends into wonderfully varied births as humans and other beings. Yet although no one else is equal to him in this gracious nature, his uniqueness does not make him neglect his dependents. Before these incarnations he reclined in the ocean of milk for the sake of those who seek refuge, though he was not subject to birth. His favor extends to all living beings. “Fruit and the rest”: he is unsurpassably enjoyable. Those who praise him and dance without envy or malice have understood fully. Alternatively, “without *munivu*” can mean without the composed calm of a sage, as they praise and dance in unrestrained delight.
+</details>
 </details>

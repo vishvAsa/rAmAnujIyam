@@ -279,4 +279,32 @@ See nampiLLai‘s vyAkyAnam.
 - *kOdhaiyE* – \[kOdhai means flower garland, lock \[hair\] and a girl who is wearing garland\] Four explanations – 1) She, who will torment those who see her garland and lock, is herself being tormented now! 2) She who is having such lock is desiring for another garland \[that is worn by emperumAn\]. 3) She herself, being a garland on \[emperumAn’s\] chest, is desiring for another garland! 4) emperumAn is crazy about the garland on his chest and she is crazy on such emperumAn.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பாவியல் வேதநன் மாலை பலகொண்டு, தேவர்கள் மாமுனிவ ரிறைஞ்ச நின்ற சேவடி மேலணி செம்பொன் துழாயென்றே கூவுமால், கோள்வினை யாட்டியேன் கோதையே. Verse. “The red-gold tuḷasī that adorns the red feet of Him who stood [there] while the gods and the great sages worshipped [him], taking the many good garlands that are the Vedas of metrical verse (pā)!” — only this my garland[-like daughter], [child] of me seized by karma, cries out. Commentary. (பாவியல்) She keeps crying out “[the] red-gold tuḷasī” — [the tuḷasī] worn upon the beautiful feet of the Supreme who reposed in the milk-ocean, giving himself [there] so that the gods, Brahmā and the rest (caturmukhādi-deva), and the sages, Sanaka and the rest (sanakādi-muni), might worship [him], taking the garlands that are the Vedas — [Vedas] composed in well-formed words (sādhu-pada-viracita), utterly auspicious (atimaṅgaḷa), and innumerable (asaṅkhyeya) — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பாவியல்வேத நன்மாலைபலகொண்டு
+தேவர்கள்மாமுனிவர் இறைஞ்சநின்ற
+சேவடிமேலணி செம்பொன்துழாயென்றே
+கூவுமால் கோள்வினையாட்டியேன்கோதையே.
+
+**IAST transliteration**
+
+pāviyalvēta naṉmālaipalakoṇṭu
+tēvarkaḷmāmuṉivar iṟaiñcaniṉṟa
+cēvaṭimēlaṇi cempoṉtuḻāyeṉṟē
+kūvumāl kōḷviṉaiyāṭṭiyēṉkōtaiyē.
+
+**Verse translation:** “The rich, golden tulasī adorning the red feet of him before whom gods and great sages stood in worship, offering many excellent Vedic hymns in regulated meter!” So cries my garlanded daughter, I who am caught in irresistible karma.
+
+**Commentary — introductory note:** The mother says her daughter yearns for the tulasī upon the feet of the Lord who measured the worlds.
+
+**Commentary — detailed explanation:** “With excellent Vedic hymns arranged as songs” refers to the many Viṣṇu-directed hymns of the Ṛgveda, composed in fine metrical forms. He made himself available so that gods and seers might seek refuge in him. “Irresistible karma” means sin that will not depart until its effect has been exhausted. “My garlanded daughter” suggests a young woman whose hair and garlands have the power to throw spectators into the same state of anguish she experiences.
+</details>
 </details>

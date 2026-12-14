@@ -238,4 +238,9 @@ When asked “Which favour of his are you thinking about which will leave you un
 - *pala in kavi sonna* – As said in SrI rAmAyaNam bAla kANdam 4.2 “*chathur vimSath sahasrANi SlOkAnAm ukthavAnrushi:*” (Sage vAlmeeki recited twenty four thousand SlOkams), AzhwAr is amazed thinking “In this samsAram, emperumAn has sung these thousand distinguished pAsurams \[through me\]!”. For such favour, even if enjoyed SrIman nArAyaNan’s qualities in the past and future, will I be satisfied?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திறத்துக்கே துப்புரவாம் திருமாலின் சீர் இறப்பெதிர் காலம் பருகிலும் ஆர்வனோ மறப்பிலா என்னைத் தன்னாக்கி என்னால் தன்னை உறப்பல இன்கவி சொன்ன வுதவிக்கே. Verse. The glory (cīr) of Tirumāl, [which is] very sustenance (tuppuravu) for [my] estate [of servitude] (tiṟam) — even were [I] to drink [it through all] the past and future time (iṟappu, etir kālam), would I be sated? — for the help (utavi) [wherewith], making me — [now] forgetting-less (maṟappilā) — his own, and through me, he uttered many close- [fitting], sweet poems of himself! Commentary. (திறத்துக்கு) Making me — [who,] being not [even] a ground (āśraya) for [so much as] ignorance (ajñāna), was [as good as] insentient (acit-kalpa) — [to be] like himself; and, taking me, singing the Tiruvāymoḻi [as] Pirāṭṭi and himself [both] — [the doing of] this great benefit (mahopakāra): even were [I], possessed of all the instruments spoken of before (sarvopakaraṇa-yukta), to experience [it through all] the past, future, and present time (bhūta-bhaviṣyad-vartamāna-kāla), would I [ever] be sated? — so he says.
+</details>
 </details>

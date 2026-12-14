@@ -273,4 +273,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kasindha nenjinaLAy emmai nIththa em kArigai – osindha oNmalarAL kozhunan thirukkOLUrkkE – kasindha nenjinaLAyk kaNNa nIr thuLumbach chellum kol* – Would the great desire which made her leave me, not let her enter into the town too? The mother knows firmly that “she has left”; but she is doubting about her reaching there; would the desire/love not accomplish both? It may induce pAravaSyam (totally helpless state) and leave her in between; or it may bring her to thirukkOLUr.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஒசிந்த நுண்ணிடை மேல் கையை வைத்து நொந்து நொந்து கசிந்த நெஞ்சினளாய்க் கண்ணநீர் துளும்பச் செல்லுங்கொல்! ஒசிந்த வொண்மலராள் கொழுநன் திருக்கோளூர்க்கே கசிந்த நெஞ்சினளாய் எம்மை நீத்த எம் காரிகையே. Verse. Placing [her] hand upon [her] drooping, slender waist, aching and aching, with a heart melted [in love], her tears welling — will she go, my lovely one (kārikai), who, with melted heart, forsook us, [going] to Tirukkōḷūr [of] the Consort of the drooping[-slender], bright flower-Lady (Śrī)? Commentary. (ஒசிந்த) My lovely one, who forsook me, [going] out of the longing to behold the manner in which he reposes at Tirukkōḷūr with Pirāṭṭi — [she] whose sacred body is [as] drooping [as] a flower-garland trampled by bees [i.e. drooping through her union with the Lord] — placing [her] hand, through her excess of fatigue (śramātiśaya), upon [her] slender waist wasted by anguish, aching and aching, [her] tears welling, [with] that fixation (abhiniveśa) itself for [her only] companion — will she be able to enter that town and win [her end]? — so she says.
+</details>
 </details>

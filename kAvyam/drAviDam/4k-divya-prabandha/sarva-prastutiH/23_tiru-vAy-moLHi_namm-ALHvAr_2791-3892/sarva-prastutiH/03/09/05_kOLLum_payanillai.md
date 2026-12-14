@@ -287,4 +287,38 @@ When asked, “How did you know?”, AzhwAr says,
 - *vammin* – instead of hesitating, join fast.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. O poets who, praising [as] “generous!” a wealth that is [worth no more than] a raked-up heap of refuse, [thereby] with no profit to be got, forfeit your [own] truthfulness! — come, [rather,] to make poetry upon my faultless, generous, jewel-hued one, who is never deficient [when one] would take [of him], and who grants all that is desired. Commentary. (Koḷḷum) Without forfeiting your beautiful poems by singing, to no purpose (prayojana-śūnya), of despicable objects (heya-viṣaya): are you [not rather] able to make poetry upon the Lord — who is able, by his boundless, eternal, faultless auspicious qualities (niravadhika-nitya-nirdoṣa-kalyāṇa-guṇa), to make your poems fulfil their purpose (kṛtārtha); who is supremely generous (paramodāra), granting you all that you desire; who, even when he has given, is of the nature to think “What [more] shall I do for these?”; and who is accessible to those who resort to him (āśrita-sulabha)? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கொள்ளும்பயனில்லை குப்பைகிளர்த்தன்னசெல்வத்தை*
+வள்ளல்புகழ்ந்து நும்வாய்மையிழக்கும்புலவீர்காள்!*
+கொள்ளக்குறைவிலன் வேண்டிற்றெல்லாந்தரும்கோதில்* என்
+வள்ளல்மணிவண்ணன்தன்னைக் கவிசொல்லவம்மினோ.
+
+**IAST-style transliteration**
+
+koḷḷumpayaṉillai kuppaikiḷarttaṉṉacelvattai*
+vaḷḷalpukaḻntu numvāymaiyiḻakkumpulavīrkāḷ!*
+koḷḷakkuṟaivilaṉ vēṇṭiṟṟellāntarumkōtil* eṉ
+vaḷḷalmaṇivaṇṇaṉtaṉṉaik kavicollavammiṉō.
+
+**English translation of the pāsuram**
+
+O poets, why lose the truthfulness of your speech by praising as generous one whose wealth resembles stirred-up refuse, from which no benefit can be taken? Come and compose poems on my faultless, blue-gem-hued generous Lord, who suffers no loss by giving and grants all that is asked!
+
+**English translation of the commentary — Avatārikā**
+
+Leave humans who have undesirable qualities and confer no benefits, and come to sing the Lord who is the storehouse of every auspicious quality and gives us whatever we desire.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Nothing worth receiving”: there is nothing of benefit to be acquired from them. Looking closely at their so-called riches resembles stirring through a rubbish heap and discovering what is loathsome. By enthusiastically praising such wealth you reveal the patron’s defects and lose your own truthful eloquence, although you call yourselves knowledgeable poets. “He is not diminished by receiving”: he is perfectly qualified to be the object of our poetry, naturally gives all desired enjoyments including worldly pleasures and liberation, and gives abundantly without distinguishing land from water or one class of beneficiary from another. He has none of the pride, “See how generously we give.” Even if he lacked all these excellent qualities, his sheer beauty would justify offering a reward in order to sing of him! Come and compose poetry on such a one.
+</details>
 </details>

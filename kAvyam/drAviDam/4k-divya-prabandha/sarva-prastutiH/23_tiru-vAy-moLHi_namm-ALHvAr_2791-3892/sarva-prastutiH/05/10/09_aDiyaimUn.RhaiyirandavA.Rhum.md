@@ -274,4 +274,9 @@ See nampiLLai‘s vyAkyAnam.
 - *unnai enRu kol kUduvadhE* – When will I sustain myself and enjoy you? When I reach you to enjoy you?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அடியை மூன்றை யிரந்தவாறும் அங்கே நின்றாழ்கடலும் மண்ணும் விண்ணும் முடிய, ஈரடியால் முடித்துக் கொண்ட முக்கியமும், நொடியுமாறவை கேட்குந்தோறு மென்நெஞ்சம் நின்தனக்கே கரைந்துகும், கொடிய வல்வினையேன் உன்னை யென்று கொல் கூடுவதே? Verse. The manner in which you begged the three feet [of ground from Bali]; and the essential [greatness] (mukkiyam) whereby, standing right there, with two feet you brought to completion [and encompassed] the deep sea, and the earth, and the sky — as often as [these are] told and I hear [them], my heart melts away for you alone. I, of cruel, strong karma — when [shall it be] that I join myself to you? Commentary. (அடியை) The manner in which [you] begged three feet [of ground] from Mahābali; and the wondrousness whereby, standing in that [very] posture, with two feet you seized [and encompassed] the three worlds (trailokya) and brought what you intended to completion — as often as [these] are told and I hear [them], my inner faculty (antaḥkaraṇa) melts away at the [least] mention (prastāva-mātra) of you. I, who wrought the great sin (mahā-pāpa) [that makes me] enervated (śithila) whenever I contemplate you — when [shall it be] that I hold [on] and experience (anubhava) you? — so he says.
+</details>
 </details>

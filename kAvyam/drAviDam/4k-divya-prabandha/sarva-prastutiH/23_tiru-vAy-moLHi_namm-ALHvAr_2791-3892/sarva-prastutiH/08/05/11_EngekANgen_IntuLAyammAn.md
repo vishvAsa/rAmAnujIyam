@@ -296,4 +296,11 @@ See nampiLLai‘s vyAkyAnam.
 - *ingE …* – In this world itself, in this current birth itself, they will become joyful due to experiencing bhagavAn continuously in day and night without any break; ISvara who did not present himself for AzhwAr when AzhwAr called him saying in thiruvAimozhi 8.5.6 “*ALak kUppittazhaiththakkAl*” (when I call out for you to enslave me) and was blamed for that, eliminated that blame by quickly presenting himself for those who recite this decad; this is similar to a husband who had a fight with his wife, would praise the children to get her attention.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எங்கே காண்கேன் ஈன்துழாயம்மான் தன்னை யான்? என்றென்று அங்கே தாழ்ந்த சொற்களால் அந்தண் குருகூர்ச் சடகோபன், செங்கேழ் சொன்ன வாயிரத்துள் இவையும் பத்தும் வல்லார்கள், இங்கே காண இப்பிறப்பே மகிழ்வர் எல்லியும் காலையே. Verse. "Where shall I behold him, the Lord of sweet tuḻasī?" — saying this again and again, with words humbled [in love] toward that [Lord], Caṭakōpaṉ of fair, cool Kurukūr [uttered these]. Of the thousand nobly uttered, those who master these ten too will, here in this very birth, rejoice — beholding [him] evening and morning. Commentary. (எங்கே காண்கேன்) "Where shall I behold him, the Lord of sweet tuḻasī?" — saying this again and again, his mind bent low [in love] toward that [Lord] (pravaṇa-manaska), Caṭakōpaṉ of fair, cool Kurukūr, with words melting and overcome with love (prema-ārdra-vihvala), uttered [these] with sincerity (ārjava-upeta). Of the thousand, those who master these ten too will, here in this world and in this very birth, obtain the sight of Emperumāṉ at every moment — so that all may see — and rejoice — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 8 . 6 திருவாய்மொழி எட்டாம் பத்து Eighth Pattu · Decade 6
+</details>
 </details>

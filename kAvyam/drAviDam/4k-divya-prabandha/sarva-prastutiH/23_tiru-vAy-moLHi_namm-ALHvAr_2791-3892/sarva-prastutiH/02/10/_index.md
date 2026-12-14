@@ -157,4 +157,11 @@ AzhwAr desired for the kainkaryam which is pleasing to emperumAn. emperumAn thou
 भगवानुडिकि प्रीति कलिगिंचे कैंकर्यान्नि आळ्वार् कोरुकुन्नारु. भगवान् तॆऱ्कुत्तिरुमल अनि पिलुवबडे तिरुमालिरुंजोलैलो तानु वासमुन्नाडनि आळ्वार्कि चूपिंचि, “नेनु मी कोसं इक्कडकु वेंचेशानु, नीवु इक्कडकु वच्चि अन्नि रकाल कैंकर्यालनु नाकंदिंचु” अनि अंटारु. अदि विन्न आळ्वार् पवित्रमैन कॊंडनु अनुभविंचि आनंदिस्तारु.
 </details>
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction (*Avatārikā*)**
+
+**Tenth Tiruvāymoḻi — “Kiḷaroḷi.”** In “Emmā vīṭu” the Āḻvār asked for the goal of absolute service, and the Lord agreed to bestow it. The Āḻvār then desired to receive that service here, in this very body. The Lord, to satisfy the longing for service which consumed him, revealed Tirumalai as the place where that service could be rendered even now. The Āḻvār, overcome with delight at this revelation, exclaims: “What further need is there even to speak of service? Tirumalai itself has become my supreme end to be attained!” The specific hill celebrated through the following verses is Tirumāliruñcōlai.
+</details>
 </details>

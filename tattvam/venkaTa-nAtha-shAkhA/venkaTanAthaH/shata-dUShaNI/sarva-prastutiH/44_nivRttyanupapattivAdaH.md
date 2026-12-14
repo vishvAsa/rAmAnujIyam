@@ -85,3 +85,59 @@ title = "44 निवृत्त्यनुपपत्तिवादः"
 वत्सकुलजलधिकौस्तुभ नृसिंहगुरुसुतेन सिंह देवेनकृतायां शतदूषणीटीकायां चतुश्चत्वारिंशोवादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 44 — The Incoherence of the Removal of Avidyā (*Nivṛttyanupapattivādaḥ*)**
+
+**Expanded translation from the Sanskrit**
+
+> सत्त्वानीव विरुद्धजातिजनुषा सिद्धानि सिद्धाश्रमे वैरं यत्र मिथस्त्यजन्ति विधयस्सर्वैर्निषेधैस्सह ।
+> तं रङ्गेशयमङ्गसङ्गिकमलालक्ष्येश्वरप्रक्रियं शान्तावद्यमनन्तमङ्गलगुणं देवं प्रपद्येमहि ॥
+
+We seek refuge in the Lord reclining at Śrīraṅgam, attended by Lakṣmī who dwells at His breast, free from all faults and possessed of endless auspicious qualities. In Him, affirmative and negative descriptions, though apparently opposed, lose their hostility when understood in their proper places.
+
+**The object of examination.** The opponent posits the complete cessation of ignorance brought about by a clear understanding of the meaning of nondualistic scripture, following hearing, reflection, and sustained contemplation. Is this cessation itself a superimposition, or is it not? If superimposed, how can ignorance have ceased completely? An imagined appearance presupposes the ignorance from which it arises; a product cannot persist without its material basis. If Brahman itself is posited as the material basis for cessation, Brahman must undergo transformation. If a real basis distinct from Brahman is posited, its real product adds a second ultimate reality. The opponent does not ordinarily accept superimposition without a defect, for then ignorance as its explanatory cause would be pointless.
+
+Suppose cessation has no material basis, just like Brahman and the very ignorance whose cessation is sought. Then how does ignorance continue to coexist with that cessation? If it does coexist, why does it not persist later? Perhaps the cessation itself will eventually cease, since it is other than Brahman and hence unreal, yet ignorance will not return. But once the cessation of ignorance itself has ceased, the condition it negated seems liable to return; or the earlier supposed cessation will not have been genuine. The opponent illustrates by the disappearance of a pot, which is the cessation of its own prior absence, without the prior absence returning; or by the disappearance on waking of a dream-lamp that had driven away dream-darkness. These are not parallels. In the first, the destruction of the pot is a presently existing condition that prevents the restoration of that very prior absence; in the second, the waking state supplies an independent and incompatible cognition. In the proposed case there is no acknowledged **third condition** incompatible with both ignorance and the alleged cessation of ignorance.
+
+It may be answered that Brahman's true nature remains. But if that nature is always opposed to ignorance and to the cessation as superimpositions, its very eternality would prevent either from arising in the first place. If it was previously compatible with them, its nature cannot simply acquire opposition afterward. To say that it appears as “isolated” Brahman in the liberated state fails: if this isolation is nothing beyond Brahman's essence, the same problem recurs. If it is an additional true fact, there are two realities. If unreal, the ignorance that supports it would have to remain. Hence no distinct, independent cessation has been established.
+
+**Suppose the cessation is not an imagined appearance.** Is it included in Brahman's very nature or outside it? If included, then as Brahman is beginningless, the removal of ignorance is beginningless too. One may compare a pot that is the cessation of its previous nonexistence: but a pot follows its own prior absence. If Brahman is the cessation of ignorance, it too would, by that analogy, have to come **after** ignorance and thus be non-eternal. To evade this by referring to the ground that existed before the destruction of a pot is unsuccessful: after destruction the ground possesses a distinct condition incompatible with conjunction to the pot; that condition is established by perception and is not simply the unchanged ground taken in abstraction. Neither an independent relation between cause and prior absence nor its purported dissolution changes this result; if relations are admitted, their distinct states must be accounted for, while if they are not, the proposed analogy loses its basis.
+
+The opponent challenges our own view: do we not hold that removing ignorance is merely the manifestation of the self that already existed, as suggested by
+
+> स्वेन रूपेणाभिनिष्पद्यते
+
+“He manifests in his own form”? But our “manifestation” has a determinate content. The self possesses *dharma-bhūta-jñāna*, attributive consciousness, whose manifestation of objects is contracted by karma during bondage and whose expansion becomes unobstructed on the cessation of that karma. No new essential property of Brahman is manufactured; a previously obstructed capacity is revealed in the individual. By contrast, an absolutely qualityless Brahman eternally consisting in self-manifest consciousness has no new feature whose manifestation can begin.
+
+Perhaps the opponent says that Brahman is the cessation of its own ignorance only as **indicated** by a particular mental modification, which is itself a transformation or appearance of Brahman; when its cause disappears, the modification and the temporary indication disappear, so no second eternal reality remains. But the indicating condition itself would then constitute the alleged cessation, reproducing the previously rejected alternative of an imagined removal. The same alternatives must be examined concerning the cessation of the mental modification and of its basis. If the removal is outside Brahman, an additional ultimate reality is posited; if simultaneously inside and outside, contradiction follows. If different aspects of one entity are claimed, regress arises; if there is only one aspect, identity and difference have been confused.
+
+If the cessation lies outside Brahman, is it beginningless or does it begin? If beginningless, ignorance has always been removed. If it begins, what causes it? Something that is merely false cannot produce a true event, as argued elsewhere concerning production of truth from unreality. Brahman itself cannot be proposed as the changeless cause of the novel removal, because Brahman's eternity would make the removal eternal. Nor can “Brahman after losing its impurity” cause the loss of that impurity, for this would make the very condition to be produced the cause of its own production.
+
+**Real, unreal, both, neither—or a fifth category?** The opponent says that cessation of ignorance cannot be real, since it is other than Brahman; nor both real and unreal; nor simply in the disputed category of something different from both reality and unreality. Perhaps it is unreal, or perhaps all four alternatives must be transcended by admitting a fifth category, suitable to the strange nature of an ignorance that is itself neither real nor unreal. Deśika answers that this is to supply one's own opponent with the strongest criticism. If cessation is unreal in the sense of some other positive thing, that positive thing is a second reality. If an additional absence is meant, the absence and its real counterpositive again create a distinction. If absolute nonentity is meant, like a hare's horn, it does not begin at a particular time: ignorance would then always have been absent, destroying the notion of worldly bondage. If such cessation is compatible with bondage, there can be no definitive liberation. If one says there has never been real bondage or real liberation, the very conventional distinction between bound and liberated persons—needed for religious teaching—is lost; giving up even that distinction destroys ordinary and Vedic practice alike.
+
+Nor can the destruction of a pot be taken as absolute nonentity. A pot's subsequent absence is an ascertainable condition belonging to a definite time, even though it is of the nature of absence; if such absence were sheer nothingness, even the pot's continued existence could not be ruled out. And to demand that Deśika grant the opponent's own impossible definition of cessation before criticism is like demanding acceptance of an absurd premise as the price of discussion. The fifth category fares no better. It approaches the Mādhyamika's assertion that ultimate reality transcends all four alternatives:
+
+> न सन्नासन्न सदसन्न चाप्यनुभयात्मकम् ।
+> चतुष्कोटिविनिर्मुक्तं तत्त्वं माध्यमिका विदुः ॥
+
+“The Mādhyamikas take reality to be neither existent, nor nonexistent, nor both, nor of the nature of neither—freed from the four alternatives.” Once the special fifth alternative is freely admitted, the opponent's qualifying claims about Brahman and ignorance lose their privileged standing as well. The supposed analogy that a suitable oblation must fit the recipient does not save the theory: if similarity between ignorance and its removal means likeness, the removal would be just as indefinable and would not oppose ignorance; if the likeness is their opposition, that very opposition gives a determinate intelligible relation and defeats the proposed fifth category.
+
+Finally Deśika mocks the multiplicity of terms required for the theory: a featureless Brahman, an indeterminable substantial ignorance, imagined ego and mental modifications, a cognition indirectly derived from *tat tvam asi*, and an even more indeterminable cessation that removes the whole imagined world. The great compound of impossibilities in the source is intentionally satirical; its comparisons to imaginary wonders are not separate metaphysical postulates. The point is that placing an unexplained “fifth category” at the end does not make the sequence intelligible.
+
+> इति शतदूषण्यां निवृत्त्यनुपपत्तिवादः चतुश्चत्वारिंशः ॥४४॥
+
+Thus ends the forty-fourth debate on the incoherence of the alleged cessation of ignorance.
+
+**Explanation in simpler terms**
+
+The earlier debates ask what ignorance **is** and what removes it. This debate asks what its **removal** is. If removal is another illusion, it seems to require the original ignorance. If removal is a new real event, it creates an additional reality or a change in the changeless Brahman. If it is absolutely nonexistent, it cannot be the new achievement called liberation. Deśika contrasts this with the Śrīvaiṣṇava account: the enduring individual self is freed from karmic obstruction, and the expansion of its knowledge is a meaningful change in its condition without implying a change in God's essence.
+
+---
+
+---
+</details>
+
+</details>

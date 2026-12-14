@@ -252,4 +252,9 @@ See nampiLLai‘s vyAkyAnam.
 - *izhandhadhu kaRpE* – parAnguSa nAyaki is so knowledgeable that she can bestow knowledge to emperumAn who bestows knowledge to all; such parAnguSa nAyaki lost her knowledge! SrI rAmAyaNam ayodhAya kANdam 26.4 “*abhigyArAjadharmANAm*” (One who knows the identities of kings). kaRpu – kalvi (education), that is knowledge.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பண்புடை வேதம் பயந்த பரனுக்கு மண்புரை வையம் இடந்த வராகற்கு தெண்புனற்பள்ளி எம் தேவபிரானுக்கு என் கண்புனை கோதை இழந்தது கற்பே. Verse. To the Supreme (paraṉ) who brought forth the excellent Veda; to the Boar (Varāha) who dug up [rescued] the earth [sunk] in the mire; to our divine Benefactor who reposes on the clear water — my [girl] of the eye-adorning garland [of tresses] has lost her chastity (kaṟpu)! Commentary. (பண்புடை) To [his] supreme generosity (paramaudārya) [wherewith] he gave to Brahmā and the [other] gods the Vedas — [which are] more excellent than [any] other thing, being that which sets forth his own essential-nature, form, and qualities (svarūpa-rūpa-guṇa-pratipādaka); and to the beauty of the sacred form of Śrī Varāha, [wherewith] he uplifted the Lady Earth and united with her; and to the beauty [wherewith] he reposes with Pirāṭṭi in the milk-ocean — [a beauty] able to vanquish even the neverwearying immortals who behold and experience his abiding in the Sacred Land, and make [them his] servants — my girl of beautiful-to-behold (darśanīya) sacred tresses has lost her chastity — so she says.
+</details>
 </details>

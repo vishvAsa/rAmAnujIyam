@@ -287,4 +287,32 @@ When they ask “So, what is to be done?”, parAnkuSa nAyaki‘s friend,
 - *thozhudhAdumE* – Once she regains conscious, this is what she will do. She will gain the strength to sustain herself and dance with joy.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உன்னித்து மற்றொரு தெய்வம் தொழாளவனை யல்லால், நும்மிச்சை சொல்லி நும் தோள் குலைக்கப்படும் அன்னைமீர், மன்னப் படும் மறை வாணனை வண்துவ ராபதி மன்னனை, ஏத்துமின் ஏத்துதலும் தொழுதாடுமே. Verse. She will not, [even] with intent, worship any other deity than him. O mothers who [go] uttering your own [wilful] fancy and shaking your shoulders! — Extol the Lord [revealed] by the abiding Veda, the King of bounteous Dvārakā; and as you extol [him], she will [rise and] worship and dance [made whole]. Commentary. (உன்னித்து) Even as it is inconceivable (asaṃbhāvita) for her to worship any deity other than him, so it is inconceivable that she should think of any other deity even in a dream (svapna). Since she is thus without a trace of connection with other deities (devatāntara-saṃbandha-gandha), instead of worshipping — for the curing of her disease — some petty deity outside the Veda (veda-bāhya), by a path outside the Veda (veda-bahir-bhūta-mārga) that is both vain (vyartha) and [even] an obstacle (virodhi), and [so] coming to grief: extol the King of bounteous Dvārakā — knowable through the whole Veda with its auxiliaries (sāṅga-sakala-veda-vedya), a great ocean of the host of boundless auspicious qualities, [his] tender love toward those who resort to him and the rest (āśrita-vātsalyādy-anavadhika-kalyāṇa-guṇa-gaṇa-mahodadhi). When you [so] extol [him], she will be saved (ujjīvi) — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+உன்னித்துமற்றொருதெய்வம்தொழாள் அவனையல்லால்
+நும்மிச்சைசொல்லி நும்தோள்குலைக்கப்படும்அன்னைமீர்!
+மன்னப்படுமறைவாணனை வண்துவராபதி
+மன்னனை ஏத்துமின் ஏத்துதலும்தொழுதாடுமே.
+
+**IAST transliteration**
+
+uṉṉittumaṟṟoruteyvamtoḻāḷ avaṉaiyallāl
+nummiccaicolli numtōḷkulaikkappaṭumaṉṉaimīr!
+maṉṉappaṭumaṟaivāṇaṉai vaṇtuvarāpati
+maṉṉaṉai ēttumiṉ ēttutalumtoḻutāṭumē.
+
+**Verse translation:** She will not consciously worship another deity besides him! Yet you mothers make false claims and shake your shoulders. Praise the king of bountiful Dvārakā, Kṛṣṇa, whom the steadfast Veda proclaims. Such praise is itself worship and dancing.
+
+**Commentary — introductory note:** Consider the girl's exclusive devotion (*aikāntya*) to Kṛṣṇa's feet and praise him accordingly. Once you do so, she will regain life.
+
+**Commentary — detailed explanation:** She is not one whose nature allows her even to acknowledge, much less worship, a different deity besides him. You mothers, however, make assertions of things supposedly known to you and exhaust yourselves with shoulder-shaking. He is established by the Veda, the firm and unshakable authority, and yet came down as Kṛṣṇa to be king of generous Dvārakā. Just as water is the remedy for one overwhelmed by water, so praise of Kṛṣṇa’s qualities—the very cause of her illness—is its true remedy.
+</details>
 </details>

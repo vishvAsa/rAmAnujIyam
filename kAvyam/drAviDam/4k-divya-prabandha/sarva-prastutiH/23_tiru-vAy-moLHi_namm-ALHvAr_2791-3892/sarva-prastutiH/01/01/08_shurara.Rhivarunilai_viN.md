@@ -466,4 +466,26 @@ bhagavAn being the cause for mUla prakruthi etc, which cannot be comprehended by
 ब्रह्म, शिवुडु मॊदलैन इतर देवतलु कूडा अवगाह्युडु कानि भगवानुडु मूल प्रकृतिकि कारण भूतुडु. ई देवतलंदरिकी सर्वाधिकारिगा उंडि ई भौतिक संसारान्नि तनलोकि तीसुकुंटाडु (म्रिंगुताडु), मूडु पट्टणाल (त्रिपुर संहारं) नाशनं चेयडानिकि रुद्र रूपान्नि धरिस्ताडु, समस्थ जगत्तुनि नाशनं चेसि, मरळा सृष्टिंचि आया देवतलकि ज्ञानान्नि प्रसादिस्ताडु. इवन्नी अया देवतलकि अंतर्यामिगा उंडि आ कार्यमुलनु वहिस्ताडतडु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The state hard for the gods to know, the sky and all beginning from it — being their very source, He took all that within Himself, the Supreme beyond the supreme; burning the three cities [as Rudra], granting knowledge to the immortals, as Hara and as Aja (Brahmā) He dissolves and re-fashions the worlds — [thus] He is. (Surarariyanilai) This verse refutes the false views (kudṛṣṭis) which hold that the Lord of all — famed in śruti as just described — is really Brahmā (because Brahmā is competent for world-creation) or really Rudra (because
+
+Rudra is competent for destruction). How is this refuted? By texts such as: ‘In that egg was born Brahmā, the grandsire of all worlds’; ‘at the beginning of the aeon, as He meditated on a son equal to Himself, there appeared on the Lord’s lap the boy of dark-blue and red hue [Rudra]’; ‘by whose grace I [Brahmā], being of the imperishable, became the maker of creatures, and Rudra the ender… while in the midst is the Person supreme’; ‘these two chief gods, born of His favour and His wrath, are remembered as the agents of creation and destruction along the path He shows’; ‘that highest abode of Viṣṇu, which neither the gods nor sages, nor I, nor Śaṅkara know’; ‘I, and Bhava (Śiva), and you all — everything is of the nature of Nārāyaṇa’; ‘your inner Self, and mine, and of all others called embodied ones’ — and the like. Since such texts say that Brahmā was born within the cosmic egg, and that Rudra was born from that Brahmā, it follows that Brahmā, Rudra, and the rest, being contained within the egg, cannot know the principles — prakṛti, mahat, ahaṅkāra, and so on — that lie outside the egg, and cannot perform their creation and destruction. It is our Lord who performs the creation and destruction of those. And by texts such as ‘He who fashions Brahmā at the first’ and ‘Viṣṇu is the Self of the boundlessly radiant Bhava’, it is established that, just as — abiding within the four-faced Brahmā and within Rudra, and hence denoted by the very words ‘Brahmā’ and ‘Rudra’ — our Lord granted knowledge to the immortals and burned the three cities, so too, unknown even to them, He Himself performs the
+
+creation and destruction of the things within the egg. Therefore our Lord alone is the God (īśwara) even of Brahmā, Rudra, and the rest. TRANSLATOR’S NOTE Against the claim that Brahmā or Śiva is the ultimate creator/destroyer, Piḷḷān argues from scale and knowledge: Brahmā and Rudra are themselves born within the cosmic egg (aṇḍa), so they cannot be the source of the vast principles outside it. The subtle move is that when scripture credits “Brahmā” or “Rudra” with cosmic acts, it speaks of Viṣṇu indwelling them — so even Rudra’s burning of the three cities is really the Lord’s act through him.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He, beyond the highest, swallowed all that exists from the primordial cause through the sky, beyond even the understanding of the gods. He created and ordered the world so that Hara burnt the three cities and Aja [Brahmā] imparted knowledge to the immortals.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The eighth verse refutes misguided interpreters who ask whether the Supreme Lord established by revelation might be one of Brahmā, Rudra, and the others, renowned as creators and destroyers.
+
+**Vyākhyāna:** “Unknowable even to the gods”: He is the supreme cause of all products of primordial nature (*prakṛti*), beginning with primordial nature itself, whose condition cannot be understood even by Brahmā and others. “Sky” applies the term for *ākāśa*, a product of nature, to its cause, nature itself. “He swallowed them all”: Among entities created by the Lord and by Brahmā acting in accordance with His direction, Rudra can destroy only one portion. The Lord withdraws even Rudra the destroyer and entities such as the *mahat* principle that lie beyond Rudra's realm. “Beyond the highest”: Brahmā and Rudra stand above creatures such as ourselves because by His command they create or dissolve limited portions of the world. He is higher even than those high beings, for He performs creation and dissolution beyond their scope. “Burnt the three cities ...”: He granted Rudra the fame of burning Tripura and Brahmā the fame of imparting Vedic knowledge to the gods. Yet He Himself, standing within them as their indwelling Self, accomplished those benefits for the world, just as He Himself brings about every creation and destruction. Consequently one cannot maintain that there are independent creators or destroyers besides Him.
+</details>
 </details>

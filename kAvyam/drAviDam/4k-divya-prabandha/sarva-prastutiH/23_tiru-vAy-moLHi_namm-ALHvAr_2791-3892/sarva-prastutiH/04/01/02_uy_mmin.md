@@ -341,4 +341,32 @@ Those kings who rule over the world saying \[to regional kings and others\] “y
 प्रपंचान्नि एले राजुलु, “मी निवाळुलतो मनुगड सागुतुंदि अनि सामंत राजुलतो अंटारु”, कानी अदे जीवितंलो, वारि प्रियमैन तम भार्यलनु इतर राजुलचेत हिंसिंचबडेंदुकु वदिलिपॆट्टि, वारि राज्यंलो उंडलेक, मंडे ऎंडलो अडवुललोकि वॆळ्लवलसि वस्तुंदि. अंदुकनि, मीरु त्वरगा श्रीमहालक्ष्मिकि पति अयिन अनंत कोटि सूर्युल तेजस्सुगल किरीटान्नि धरिंचिन भगवानुडि पादालकु शरणागति चेयंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உய்ம்மின் திறைகொணர்ந் தென்றுலகாண்டவர், இம்மையே தம்மின் சுவைமடவாரைப் பிறர் கொள்ளத் தாம்விட்டு வெம்மி னொளிவெயில் கானகம் போய்க்குமை தின்பர்கள், செம்மின் முடித் திருமாலை விரைந்தடி சேர்மினோ. Verse. Those who ruled the world, [commanding] “Bring tribute and save yourselves!” — in this very life, having [had to] give up their own sweet, delicate women for others to take, will go into the forest of fierce, glaring sun-heat and eat [suffer] torment. Make haste and reach the feet of Tirumāl of the red-flashing crown! Commentary. (உய்ம்மின்) Not only will they thus pass away with their kingdom stripped from them (apahṛta-rājya); they will also become men whose beloved wives and the rest are carried off (apahṛta-svābhimata-kaḷatrādi), fallen from their several lands (tat-tad-deśād-bhraṣṭa), wandering in the wilds (vana-cara), and there too harried by their former enemies (pūrva-śatrubhiḥ bādhyamāna). Therefore resort quickly to the feet of Him who, adorned with divine ornaments — crown, diadem, and the rest (kirīṭamakuṭādi-divya-bhūṣaṇa-bhūṣita) — is the consort of Śrī (śriyaḥ-pati) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+உய்ம்மின் திறைகொணர்ந்தென்றுலகாண்டவ ரிம்மையே
+தம்மின்சுவைமடவாரைப் பிறர்கொள்ளத்ததாம்விட்டு
+வெம்மினொளிவெயிற்கானகம்போய்க் குமைதின்பர்கள்
+செம்மின்முடித்திருமாலை விரைந்தடிசேர்மினோ.
+
+**IAST transliteration**
+
+uymmiṉ tiṟaikoṇarnteṉṟulakāṇṭava rimmaiyē
+tammiṉcuvaimaṭavāraip piṟarkoḷḷattatāmviṭṭu
+vemmiṉoḷiveyiṟkāṉakampōyk kumaitiṉparkaḷ
+cemmiṉmuṭittirumālai viraintaṭicērmiṉō.
+
+**Verse translation:** Those who ruled the world saying “Bring tribute and live!” must themselves give up their delightful women to others, flee through forests burning with the fierce sun, and undergo oppression. Quickly approach the feet of Tirumāl, whose crown shines like red lightning!
+
+**Commentary — introductory note:** They will even lose their queens to enemies whom they had formerly subdued.
+
+**Commentary — detailed explanation:** Kings who ordered other kings, “Pay me tribute if you wish to survive,” and exercised dominion over the whole earth through the effective force of this command, will in the same lifetime find no way of preserving the women who were supremely delightful to them. They will themselves be obliged to beg their enemies to take those women away, so that they themselves may survive. Unable to travel among settled lands, they will go into forests scorched by severe sunlight, and even there suffer torment from enemies. If you desire a life free from such humiliation, swiftly take refuge in the Consort of Śrī, who wears the splendid coronation crown with its red radiance. The intention is that he wears that crown in order to place his feet upon the heads of those who have sought refuge.
+</details>
 </details>

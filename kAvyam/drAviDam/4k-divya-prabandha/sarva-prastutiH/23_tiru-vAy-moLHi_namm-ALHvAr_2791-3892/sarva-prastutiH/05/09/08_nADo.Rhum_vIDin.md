@@ -261,4 +261,9 @@ See nampiLLai‘s vyAkyAnam.
 - *nIdu …* – The greatness of this abode is – unlike the incarnations, specifically thrivikrama avathAram where emperumAn placed his easily approachable divine feet on everyone’s end without checking their qualities or the lack of them, here in this dhivyadhESam, he is eternally residing and favouring everyone.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நாடொறும் வீடின்றியே தொழக்கூடுங்கொல் நன்னுதலீர், ஆடுறு தீங்கரும்பும் விளைசெந்நெலுமாகி யெங்கும், மாடுறு பூந்தடஞ்சேர் வயல்சூழ் தண் திருவல்லவாழ், நீடுறைகின்ற பிரான் நிலந்தாவிய நீள்கழலே? Verse. Will it come to pass that, day by day, without ceasing (vīṭu inṟi), we worship — O [women] of fair brows! — the long feet, [that] strode the earth, of the Benefactor who dwells long in cool Tiruvallavāḻ, girt with fields [where] flowering pools lie close by, [full] everywhere of the swaying sweet sugar-cane and the ripening red paddy? Commentary. (நாடொறும்) O [women of] fair brows — [may I see] you [with] foreheads made worthy [and] dust-marked by [your] prostrations (praṇāma-pāṃsula-parārthyalalāṭa)! When [shall it be]? Are we bound to worship at all times, without ceasing, the feet — [feet that] go to the place where those who resort to him are (āśrita) [and] that receive (aṅgīkāra) all [alike] without any reckoning of quality and non-quality (guṇāguṇa-nirūpaṇa) — of him who abides unceasingly (nirantara-vāsa), full of the disposition to grace (anugraha-śīla), in fatigue-dispelling (śrama-hara) Tiruvallavāḻ, girt with fields joined to blossoming pools that lie ever near, [their fruit] always ripe (pakvaphala)? — so she says.
+</details>
 </details>

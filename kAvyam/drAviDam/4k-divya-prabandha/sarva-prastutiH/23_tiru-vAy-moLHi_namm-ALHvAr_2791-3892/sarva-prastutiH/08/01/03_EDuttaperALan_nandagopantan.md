@@ -295,4 +295,11 @@ emperumAn says “Leave that aside; why are you worried now?”, AzhwAr says
 - *enganam thERuvar umarE* – If you don’t come even now, would those who sustain themselves by your qualities, survive? That is, saying “How will those who consider ‘your qualities are our refuge’ have faith in you?”
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எடுத்த பேராளன் நந்தகோபன்தன் இன்னுயிர்ச் சிறுவனே! அசோதைக்கு
+
+அடுத்த பேரின்பக் குலவிளங்களிறே! அடியனேன் பெரியவம்மானே! கடுத்த போரவுணனுடலிரு பிளவாக் கையுகிராண்ட எங்கடலே! அடுத்ததோருருவாய் இன்று நீ வாராய் எங்ஙனந்தேறுவர் உமரே! Verse. O little child, the sweet life-breath of Nandagopa, the mighty lifter [of earth]! O noble young elephant-cub of great bliss belonging to Yaśodā! O great Lord (ammāṉ) of me, your servant! O my ocean [of grace], who with the nails of your hand split into two the body of the fierce, warring demon (avuṇaṉ / asura)! [Yet] today you do not come in some fitting form — how then shall your people (umar) gain conviction? Commentary. (எடுத்த) [He who was] supremely easy of access (paramasulabha) to Śrī Nandagopa and to Yaśodā-Pirāṭṭi, so that they might relish [him] as one relishes a treasure (nidhi) come to hand without effort (ayatnena); who arose at the very hour of Śrī Prahlāda's [defended] vow (pratijñā); who took the form of Śrī Nṛsiṃha, fit for the destruction of the demon (asura) hostile to that [devotee]; whose myriad sharp nail-tips (nakha) tore open that [demon's] chest; and who is Himself the boundless ocean (mahodadhi) of tender love toward His dependents (āśrita-vātsalya) — the very cause of that rending — being all this, today you do not come, remaining hard to attain for me, your dependent (āśrita). If you fail to come, how shall your dependent folk (āśrita-jana), for whom your quality of vātsalya is the sole support (dhāraka), sustain themselves? — so he says.
+</details>
 </details>

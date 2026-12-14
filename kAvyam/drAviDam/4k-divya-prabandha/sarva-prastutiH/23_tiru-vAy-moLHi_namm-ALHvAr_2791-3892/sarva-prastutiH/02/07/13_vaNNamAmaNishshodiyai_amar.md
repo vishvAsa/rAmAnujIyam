@@ -380,4 +380,17 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Of the thousand Tamil garlands composed by Sadagopan of southern Kurukūr to the Lord of great jewel-like light, the Leader of the immortals, Kṛṣṇa and boundless Māl, these twelve hymns on the twelve divine names, when sung according to their melody, will bring one to the feet of the Supreme Lord.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** [The transcript gives this as a concluding commentary under the label *vyākhyāna*.]
+
+**Vyākhyāna:** At the conclusion he says that this Tiruvāymoḻi itself brings its students and reciters to the sacred feet of the Lord. Its twelve hymns praise Him by His twelve names and thus guide the worshipper to His feet.
+</details>
 </details>

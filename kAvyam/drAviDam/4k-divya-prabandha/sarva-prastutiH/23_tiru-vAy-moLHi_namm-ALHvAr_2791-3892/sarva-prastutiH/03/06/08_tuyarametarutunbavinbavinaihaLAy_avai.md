@@ -324,4 +324,38 @@ Where did we see such act from emperumAn?
 emperumAnAr had veNNeykkAdum piLLai (nardhana krishNa – krishNa who would dance for butter) in his thiruvArAdhanam (personal worship); one day, a SrIvaishNava brought a deity of chakravarthith thirumagan (SrI rAma) and presented the same to emperumAnAr; seeing him, emperumAnAr said “one who did not demand ‘*mAmEkam SaraNam vraja*‘ (surrender unto me only), has arrived). \[Generally Abhimukhyam \[being friendly\] in the form of allowing emperumAn to protect/rescue us, is explained as prapaththi.\] When we look at *Abhimukhyam* as the cause \[for emperumAn’s protection\], for the chEthana \[who is bound in this material realm\], even such Abhimukhyam is as difficult as parama bhakthi to perform – so saying “there is nothing more than Abhimukhyam which is needed in him” is due to the simplicity \[magnanimity\] of SaraNyan (emperumAn who is giving shelter); but if we look at what is required, it is explained as “*mAhaviSvAsa pUrvakam*” (with complete faith). \[Would we need such faith as a prerequisite on our side?\] When some one goes on a sea voyage, he has faith in the ship and carries food, water etc in the hope of managing with that for six months; for those who surrender to bhagavAn, would they at least not need such faith?”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Being the sorrow-bringing deeds of pain and of pleasure [the karmas], yet [himself] not those; being a Radiance that stood on high; he who swallowed and spewed forth the seven worlds; Acyuta, the cruel poison to the men of Yama who drag [souls] off to swoon [at death] — other than him, the son of Daśaratha, I have none for [my] refuge (taṉcam). Commentary. (Tuyaramē taru) Other than the son of Daśaratha — who has merit and demerit under his own control (svādhīna-puṇya-pāpa-svarūpa); who is not subject to karma (akarma-vaśya); who possesses boundless radiance (niravadhika-tejas); who is the protector of all the worlds (sarva-loka-rakṣaka); whose nature it is to protect the folk who resort to him so that Yama's servants (yama-kiṅkara) cannot harm them; and whose nature it is to unite with them so long as the soul endures (ātmānta) — I have none. Do you too resort to him as [your] refuge — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+துயரமேதருதுன்பவின்பவினைகளாய் அவையல்லனாய்*
+உயரநின்றதோர்சோதியாய் உலகேழுமுண்டுமிழ்ந்தான்தன்னை*
+அயரவாங்கும்நமன்தமர்க்கு அருநஞ்சினைஅச்சுதன்தன்னை*
+தயரதற்குமகன்தன்னையன்றி மற்றிலேன்தஞ்சமாகவே.
+
+**IAST-style transliteration**
+
+tuyaramētarutuṉpaviṉpaviṉaikaḷāy avaiyallaṉāy*
+uyaraniṉṟatōrcōtiyāy ulakēḻumuṇṭumiḻntāṉtaṉṉai*
+ayaravāṅkumnamaṉtamarkku arunañciṉaiaccutaṉtaṉṉai*
+tayarataṟkumakaṉtaṉṉaiyaṉṟi maṟṟilēṉtañcamākavē.
+
+**English translation of the pāsuram**
+
+He is the ruler of painful deeds that yield sorrow, yet himself untouched by them; the transcendent Light who swallowed and emitted the seven worlds; the terrible poison to Yama’s servants when they seize the helpless; Acyuta, Daśaratha’s son. Other than him I accept no refuge.
+
+**English translation of the commentary — Avatārikā**
+
+To help others recognize and desire his own settled conclusion, the Āḻvār declares that he takes none but Daśaratha’s son as his rescuer in distress.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Deeds that produce sorrow”: he directs karmas in the forms of merit and sin, which are causes of suffering, but he is not subjected to karma. Existing beyond darkness, he possesses the supreme realm made of supramundane light. Yet, though replete with all excellence, he personally intervenes whenever even a small portion of his worldly dominion is threatened by calamities such as dissolution. “The poison to Yama’s servants”: beyond this general protection, he makes even Yama and his agents powerless against those who seek his feet. He is eternally united with such devotees. “Daśaratha’s son” establishes this nature as the distinctive object to be affirmed.
+</details>
 </details>

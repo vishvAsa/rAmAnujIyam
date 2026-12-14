@@ -309,4 +309,32 @@ See nampiLLai‘s vyAkyAnam.
 - *vari vaLaiyAl* – \[First two lines are explained again\] SrI pAnchajanyam, who stays at the tip of emperumAn’s mouth, burned down enemies. When the enemies set out to attack him, he stays at the tip of emperumAn‘s mouth and makes such noise that the enemies will be roasted fully. When the residents (divine consorts) of emperumAn’s private quarters complain to emperumAn “SrI pAnchajanyam is stealing our food \[your nectar of lips\]”, he would say “\[what can I do?\] he is always attached to my mouth”. He is with sound and radiance, he will just blow away the enemies. Though the other AzhwArs \[weapons are also nithyasUris who are fully engrossed in emperumAn, so they are called AzhwArs\] are sharper, and are known as thadiyar (heavy – mace etc), kazhundhar (bent – bow), but no one else is known as “*sushi*” (knowledgeable, having holes). Since they \[enemies\] are as said in thirumAlai 27 “*marangaL pOl valiya nenjyu*” (hardened heart like a tree), they are burned by blowing fire into them. What is the use of my mEgalai which is not like by such emperumAn who protected his devotees?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வரிவளையால் குறைவில்லாப் பெருமுழக்கால் அடங்காரை, எரியழலம் புகவூதி யிருநிலமுன் துயர்தவிர்த்த, தெரிவரிய சிவன் பிரமன் அமரர் கோன் பணிந்தேத்தும், விரிபுகழான் கவராத மேகலையால் குறைவிலமே. Verse. With the great blast [of his conch], flawless in [its] streaked spirals, [driving] the unsubmissive [foes so that] the burning fire[-of-death] entered [their hearts], he dispelled the ancient sorrow of the broad earth; he of the wide glory whom Śiva, [hard] to discern, and Brahmā, and the king of the immortals (Indra) bow to and extol — since he does not desire it, by my girdle (mēkalai) I have no lack. Commentary.  (வரிவளையால்)  Sounding  the  sacred  Pāñcajanya  [conch]  of exceedingly deep note (atigambhīra-nāda), so that the fire-of-time (kālāgni) entered the hearts of Duryodhana and the rest, he dispelled the ancient sorrow of the broad earth, and stood as one crowned with the glory of victory (vijaya-śrīka), praised by all the gods, Brahmā, Īśāna, and the rest (brahmeśānādi-sarva-devaiḥ saṃstūyamāna). Since he does not desire [it], by my girdle I have no lack — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வரிவளையாற்குறைவில்லாப் பெருமுழக்காலடங்காரை
+எரியழலம்புகவூதி இருநிலமுன்துயர்தவிர்த்த
+தெரிவரியசிவன்பிரமன் அமரர்கோன்பணிந்தேத்தும்
+விரிபுகழான்கவராத மேகலையாற்குறைவிலமே.
+
+**IAST transliteration**
+
+varivaḷaiyāṟkuṟaivillāp perumuḻakkālaṭaṅkārai
+eriyaḻalampukavūti irunilamuṉtuyartavirtta
+terivariyacivaṉpiramaṉ amararkōṉpaṇintēttum
+viripukaḻāṉkavarāta mēkalaiyāṟkuṟaivilamē.
+
+**Verse translation:** With an immense roar he blew searing fire into his enemies, removing in ages past the burden of suffering from the great earth; even Śiva, Brahmā, and Indra bow to and praise his far-reaching fame. If he does not desire it, what value is there in my waist-girdle?
+
+**Commentary — introductory note:** What is the use of the girdle if he who destroyed all harmful enemies and removed the afflictions of the world, receiving praise from Brahmā and Rudra, does not desire it?
+
+**Commentary — detailed explanation:** Placing Śrī Pāñcajanya, whose cry surpasses the noise of enemies, at his coral-red lips, he sounded it so that Duryodhana and the others became terrified, and in olden times thereby removed this great earth's suffering. Rudra and the other exalted gods, difficult to fathom themselves, were overcome by the majesty of his victorious splendor and bowed at his divine feet in praise.
+</details>
 </details>

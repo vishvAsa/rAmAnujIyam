@@ -259,4 +259,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thiruppuliyUr pugazhum ivaLE* – Dear child \[the friend speaking in exclamation\]! How did she know about this town? Does she not appear to be immersed in the gardens in the town, the town itself just as she is immersed in his beautiful ornaments?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அன்னைமீ ரிதற்கென் செய்கேன்? அணிமேருவின் மீதுலவும், துன்னு சூழ்சுடர் ஞாயிறும் அன்றியும் பல் சுடர்களும்போல், மின்னு நீண்முடியாரம் பல்கலன் தானுடை யெம்பெருமான், புன்னை யம்பொழில் சூழ்திருப்புலியூர் புகழுமிவளே. Verse. O mothers, what am I to do for this? Our Lord, who has a flashing tall crown, a garland, and manifold ornaments — like the dense encircling radiant sun that roves over lovely Meru, and, besides, like manifold [other] lights — [dwells at] Tiruppuliyūr girt by lovely puṉṉai groves; and she praises [him]! Commentary. (அன்னைமீர்) Telling of the beauty [he wears] when he graciously adorns himself, [the friend says] it is into that beauty that she has fallen — so she says.
+</details>
 </details>

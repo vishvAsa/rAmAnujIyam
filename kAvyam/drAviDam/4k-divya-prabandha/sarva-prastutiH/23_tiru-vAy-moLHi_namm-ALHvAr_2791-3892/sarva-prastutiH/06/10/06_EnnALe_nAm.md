@@ -302,4 +302,9 @@ Groups of nithyasUris are always standing and praising emperumAn saying “When
 “अति सुलभुडिवि, समस्थ लोकालनु कॊलिचिन नी दिव्य पादयुगळिनि मेमु ऎप्पुडु चूस्तामो? अनि नित्यासूरुल समूहालु नित्यमू भक्तितो निलबडि भगवानुडिनि स्तुतिस्तू उंटारु. तिरुमललो उंडि  वारिचे ई विधिगा आराधिंचबडुतू  सेविंचबडुतुन्न ओ भगवानुडा! नी विशेष सेवकुडिनैन नेनु नी दिव्य पादालनु ऎप्पुडु चेरुकुंटानो?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எந்நாளே நாம் மண்ணளந்த இணைத்தாமரைகள் காண்பதற்கென்று எந்நாளும் நின்று இமையோர்களேத்தி இறைஞ்சி யினமினமாய் மெய்ந்நா மனத்தால் வழிபாடு செய்யும் திருவேங்கடத்தானே ! மெய்ந்நானெய்தி எந்நாள் உன்னடிக்கண் அடியேன் மேவுவதே? Verse. “When [shall it be] that we behold the paired lotuses [feet] that measured the earth?” — [so saying,] standing every day, extolling, bowing, group upon group, the [unwinking] celestials do worship with body, tongue, and mind — O you of Tiruveṅkaṭam! When [shall it be] that I, [your] servant, truly reaching [there], abide close upon your feet? Commentary. (எந்நாளே) [If it be said,] “Is not the goal (prāpya) for all [souls] the rendering of all-service (sarva-śeṣa-vṛtti) to the Lord of all (sarva-svāmin), who dwells in the supreme heaven?” — Even the never-wearying immortals there, longing “when [shall it be] that we behold the holy feet of Tiruveṅkaṭamuṭaiyāṉ?”, come here group upon group, and it is at your holy feet [here] that they render all-service at all times with speech, mind, and body (vāṅ-manaḥ-kāya). Since [this] is thus the goal for me too — I, who am not [even] fit to say “I must go to the sacred hill,” truly coming to the sacred hill: when [shall it be] that I abide upon your holy feet, rendering all-service with all my faculties (sarva-karaṇa) at all times? — so he says.
+</details>
 </details>

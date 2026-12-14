@@ -298,4 +298,22 @@ See nampiLLai‘s vyAkyAnam.
 - *pU …* – Having nicely woven flowers; being decorated with nicely decorated thuLasi garland, wearing beautiful divine crown which signifies his supremacy, and after bestowing such wonderful experience to nithyasUris and feeling prideful due to that, he is looking like a bull which is ready for a fight. It is also like AzhwAr saying “all of these are done by emperumAn for me (to enjoy)”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பாம்பணைமேல் பாற்கடலுள் பள்ளியமர்ந்ததுவும், காம்பணைதோள் பின்னைக்கா ஏறுடனேழ் செற்றதுவும், தேம்பணைய சோலை மராமரமே ழெய்ததுவும், பூம்பிணைய தண்துழாய்ப் பொன்முடியம் போரேறே. Verse. His resting upon the serpent-couch within the ocean of milk; his subduing the seven bulls together for the sake of Piṉṉai of the bamboo-like arms; his shooting through the seven marā trees of the honey-laden grove — [all these are the deeds of] the golden-crowned war-bull garlanded with the cool tuḷasī woven of flowers. Commentary. (பாம்பணை) He has made all his deeds (sarva-ceṣṭita) an enjoyment for me alone — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He reclined upon the serpent-bed in the Milk Ocean; for Nappinnai, whose shoulders resemble bamboo, He destroyed seven bulls; He shot through seven *marā* trees in a honey-rich grove. He is the golden-crowned battle-bull adorned with fair clusters of cool tulasī.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The Lord displays His divine acts, and the Āḻvār experiences them.
+
+**Vyākhyāna:** “Reclining on the serpent in the Milk Ocean”: As refuge to whom the gods may turn, He graciously rests on the divine serpent couch in the Milk Ocean. “He killed seven bulls”: He did so for the sake of Nappinnai Pirāṭṭi, whose beauty is unsurpassably delightful. *Kāmpu* denotes bamboo. “He shot the seven marā trees”: The trees stood in a thick grove, rich in honey and palmyras, so dense that their bases could not easily be distinguished, yet He pierced all seven with His arrow. “Adorned with cool tulasī”: Beautifully arranged sacred tulasī ornaments His body, and He wears a golden crown, making His magnificent splendour shine forth.
+</details>
 </details>

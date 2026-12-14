@@ -272,4 +272,9 @@ See nampiLLai‘s vyAkyAnam.
 - *seyya kani vAy …* – Due to her enactment of bhagavAn, as during the time of samSlEsham (union), her lips are red; what shall I say about my daughter who is emotionally charged and very young? While the lips become pale during separation, they are red due to her sustenance by enactment. \[What shall I say about \] the matters relating to my daughter who is having reddish lips and is resembling a very young deer.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+செய்கின்ற கிதியெல்லாம் யானே என்னும் செய்வானின்றனகளும் யானே என்னும், செய்து முன்னிறந்தனவும் யானே என்னும் செய்கைப்பய னுண்பேனும் யானே என்னும், செய்வார்களைச் செய்வேனும் யானே என்னும் செய்ய கமலக்கண்ண னேறக் கொலோ? செய்ய வுலகத்தீர்க் கிவையென் சொல்லுகேன் செய்ய கனிவா யிளமான் திறத்தே? Verse. “All the deeds [now] being done are I myself” — she says; “The things [yet] to be done are I myself” — she says; “The things done and passed of old are I myself” — she says; “It is I myself who enjoy the fruit of [each] deed” — she says; “It is I myself who make the doers [do their deeds]” — she says. Has the beautiful red-lotus-eyed one descended [into her]? O [you] of the red[-good] world, what shall I tell of these — concerning the young doe [my daughter] of the red-fruit[-ripe] mouth? Commentary. (செய்கின்ற) She says that the deeds present (vartamāna-kriyā), and the deeds to come hereafter, and the deeds done of old, and “it is I who enjoy the fruit of [each] deed (kriyā-phala),” and “it is I who set the doers of deeds (kriyā-kartṛ) about them.” It is as though he had descended [into her] through the beauty of her eyes [too]. What shall I tell — to you who cannot fathom the depth (āḻam) and are baffled [in] the affair of the little girl of the mouth like a red ripe fruit? — so she says.
+</details>
 </details>

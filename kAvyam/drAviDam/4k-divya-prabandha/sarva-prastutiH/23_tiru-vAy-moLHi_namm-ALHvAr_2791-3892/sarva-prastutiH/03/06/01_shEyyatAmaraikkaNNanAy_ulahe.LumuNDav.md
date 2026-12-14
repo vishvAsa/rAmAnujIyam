@@ -340,4 +340,38 @@ With this, bhagavAn‘s jagath kAraNathvam (being the creator/cause of universe)
 This pAsuram should be read as “The supreme lord with abundant radiance and who became the trio – further – appearing as everything such as earth, higher planets, humans, celestial beings, animals, planets, five great elements, primary matter – with fully pervaded radiant knowledge – reddish lotus-eyed lord who consumed all the worlds – created them – this being the case, surrender unto him”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. It is he, behold, who, being the red-lotus-eyed one, swallowed the seven worlds; being world, heaven, men, gods, and yet more and more and more and all, being the red, encompassing, radiant knowledge, he came forth and created these; and further, uniting with the dense radiance [of his form], he is the one Being who [dwells] as the three [Brahmā, Viṣṇu, Rudra]. Commentary. (Ceyya tāmaraik kaṇṇaṉ) The Lord of all (sarveśvara) — who, by a single part of a thousandth of his will (saṅkalpa-sahasraika-deśa), is the creator (sraṣṭṛ) of all these things that appear as world, heaven, men, gods, and more and more and all; who is further endowed with innumerable auspicious qualities beginning with radiance (tejaḥ-prabhṛty-asaṃkhyeya-kalyāṇa-guṇa); who, abiding as the inner Self of Brahmā and Rudra, is the cause of the creation and dissolution of the whole world; and who, abiding in his own form, is the protector of the whole world (sarva-jagad-rakṣaka) — “that is he who, being the red-lotus-eyed one, swallowed the seven worlds; behold him!” — thus he tells who is the Person to be resorted to (samāśrayaṇīya-puruṣa) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+செய்யதாமரைக்கண்ணனாய் உலகேழுமுண்டஅவன்கண்டீர்*
+வையம்வானம்மனிசர்தெய்வம் மற்றும்மற்றும்மற்றும்முற்றுமாய்*
+செய்யசூழ்சுடர்ஞானமாய் வெளிப்பட்டிவைபடைத்தான்* பின்னும்
+மொய்கொள்சோதியோடாயினான் ஒருமூவராகியமூர்த்தியே.
+
+**IAST-style transliteration**
+
+ceyyatāmaraikkaṇṇaṉāy ulakēḻumuṇṭaavaṉkaṇṭīr*
+vaiyamvāṉammaṉicarteyvam maṟṟummaṟṟummaṟṟummuṟṟumāy*
+ceyyacūḻcuṭarñāṉamāy veḷippaṭṭivaipaṭaittāṉ* piṉṉum
+moykoḷcōtiyōṭāyiṉāṉ orumūvarākiyamūrttiyē.
+
+**English translation of the pāsuram**
+
+Behold the red-lotus-eyed One who swallowed the seven worlds! He became earth, heaven, humans, gods, all else and everything completely. With radiant, encompassing knowledge he created and manifested them; further he became possessed of amassed splendor—the one Lord appearing as three forms.
+
+**English translation of the commentary — Avatārikā**
+
+Beginning from the Lord’s quality as creator of the world, the Āḻvār attributes to him the lotus eyes and other defining excellences and identifies who truly is to be sought as refuge.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The red-lotus-eyed One”: as the Vedas, epics, and Purāṇas consistently proclaim in establishing his exclusive lordship, he has eyes like red lotuses newly blossomed. At dissolution he protected the world, keeping it within his divine stomach lest it be lost in the cosmic waters. That very Lord created earth, upper worlds, the humans, gods, animals, stationary beings inhabiting them, the five constituent elements, and the transformations beginning with *mahat*—in short everything established by perception and other valid means of knowledge. He created them effortlessly through the clearest knowledge in the form of his resolve, pervading them all. “He also became possessed of abundant radiance”: over and above this he has the supramundane eternal dominion (*nitya-vibhūti*). Another explanation is that he is distinguished by innumerable auspicious qualities beginning with splendor. “The one form appearing as three”: as the indwelling controller (*antaryāmin*) of Brahmā and Rudra he performs creation and destruction, while in his own form he protects the world. Alternatively, he has Brahmā, Rudra, and Indra as his three forms or modes.
+</details>
 </details>

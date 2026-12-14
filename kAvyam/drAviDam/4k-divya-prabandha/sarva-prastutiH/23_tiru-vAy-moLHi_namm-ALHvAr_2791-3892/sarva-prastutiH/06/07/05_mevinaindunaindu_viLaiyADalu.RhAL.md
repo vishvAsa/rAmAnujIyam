@@ -274,4 +274,9 @@ See nampiLLai‘s vyAkyAnam.
 - *inRE* – When I am grieving here today, she is having great enjoyment! How is the same day bringing different emotions to different persons! The reaction is based on the object \[she is enjoying due to attaining him, and I am suffering due to losing her\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மேவி நைந்து நைந்து விளையாடலுறாள் என் சிறுத் தேவி போய் இனித்தன் திருமால் திருக்கோளூரில் பூவியல் பொழிலுந் தடமுமவன் கோயிலுங் கண்டு ஆவியுள் குளிர எங்ஙனே யுகக்குங்கொல் இன்றே? Verse. Wasting and wasting [in longing], my little queen (ciṟu-tēvi) sets not [herself] to play; having gone, now, in her Tirumāl's Tirukkōḷūr, beholding the flower-filled grove, and the pool, and his temple, so that [her] soul within grows cool — how, [O] how, does she rejoice this day? Commentary. (மேவி நைந்து) Whereas [it were] the [proper] state (padam) for a child to play with children, my little queen, having no delight [in that] but, [rather,] wasting and wasting through having longed “I must behold the Lord!” and not gaining [it] — having gone, now, in her Tirumāl's Tirukkōḷūr, beholding the flower-filled grove, and the lotuspools within it, and his temple within [them], so that all her boundless torment (niravadhika-santāpa) departs [and] her soul within grows cool — how does she rejoice this day? I am not [even] granted to behold that abundance (samṛddhi) — so she says.
+</details>
 </details>

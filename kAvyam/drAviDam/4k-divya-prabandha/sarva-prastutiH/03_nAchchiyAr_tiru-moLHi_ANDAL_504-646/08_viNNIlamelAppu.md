@@ -526,6 +526,30 @@ Oh clouds who appear to be like a canopy for the blue coloured sky! Has my swAmy
 नीलि आकाशमुलो पंदिरिला कनिपिंचे ओ मेघमा! स्वच्छमैन सॆलयेरुलु प्रवहिंचे तिरुवेंगट गिरिपै नित्य निवासुडै उंटुन्न ना स्वामि तिरुमाल् मीतो पाटु वच्चाडा? ना कन्नीटि चुक्कलु ना स्तनमु अंचुन पडेटंत क्षोभिस्तुन्नानु. इदि अतनिकि एदैना कीर्तिनि तॆच्चिपॆडुतुंदा?
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O clouds, spread out like a blue canopy across the sky! Has my Tirumāl also come to Vēṅkaṭam where clear waters pour? Tears fall drop by drop over the slopes of my breasts as I waste away. Is the destruction of my womanly dignity such a greatness for Him?
+
+**English Translation of the Commentary**
+
+The clouds cover the upper sky **“like a blue canopy.”** For one who longs for the dark Lord, their color, mass, and coolness immediately recall His body. A canopy is spread over a place where honored persons meet and enjoy; Āṇḍāḷ bitterly imagines that the heavens themselves have prepared a pavilion for reunion, while the Bridegroom remains absent.
+
+**“Has my Tirumāl also come?”** The possessive **“my”** is crucial. He is the Lord of Śrī and of all beings, but her experience of *śeṣatva* makes Him personally indispensable. The commentary notes the pathos of asking the clouds instead of seeing Him: if He had actually come with them, they would have become clear and joyful to her; because He is missing, even their beauty agitates the mind.
+
+Vēṅkaṭa is described by its **clear streaming waterfalls**. The clouds pour water upon the mountain, while her eyes pour another kind of water upon her body. The commentary develops the parallel: as streams descend from the mountain peaks, tear-drops fall from the eyes to the rounded slopes of her breasts. Separation has transformed the body itself into a landscape of grief.
+
+**“I waste away.”** Her tears are not a decorative symptom. The inner fire of separation consumes her; the outward water cannot cool it. The commentator considers whether the drops may be imagined almost as sparks when they fall upon a body heated by *viraha*. Either way, the point is bodily collapse under love.
+
+**“He destroys my womanliness.”** Feminine modesty normally conceals private desire and bodily distress. Here the suffering has become visible. She must speak publicly to clouds; tears run openly over her breasts; reserve is lost. Because this has been caused by the Lord’s delay, she asks whether such destruction can count as His **“greatness.”**
+
+The reproach is theological. A protector does not gain fame by ruining one who belongs to Him, least of all the daughter of Periyāḻvār who has placed herself entirely in His hands. If He is truly great, His greatness should appear as rescue. Thus the verse transforms personal shame into an appeal to His own reputation.
+
+---
+</details>
 </details>
 ## ०२ मा मुत्तनिदि
 
@@ -820,6 +844,28 @@ Oh monsoon clouds who rain distinguished pearls and gold! Is there any message f
 मुत्यालु मरियु बंगारान्नि कुरिपिंचे ओ मेघालारा! अद्भुतमैन नील वर्णुडु, तिरुवॆंगडंलो नित्य निवासुडै उन्न भगवानुडि नुंडि एदैना संदेशं तॆच्चारा? नालो प्रवेशिंचि नन्नु आवहिंचिन काम ज्वालतो नेनु सतमतमौतुन्नानु. ई कारणंगा अर्धरात्रि वेळ ई चल्लनि गालि नन्नु बाधिस्तुंदि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O great clouds that pour down a treasure of great pearls! What word is there from the mighty Lord of Vēṅkaṭa, whose color is dark like the night? The fire of love has entered within and scorches me, and in the middle of the night I lie here as a target for the deceitful cool breeze.
+
+**English Translation of the Commentary**
+
+The rain-drops shining as they fall are imagined as a **treasure of pearls**. The clouds possess abundance and distribute it freely. That generosity becomes an argument: “You pour treasure upon the world; at least pour one word from Him upon me.”
+
+The Lord of Vēṅkaṭa is described as **dark-hued**, sharing the cloud’s own color. This resemblance gives the clouds a special responsibility. They look like Him, live upon His mountain, and move through His rainy season; they should therefore know His mind. **“What is His word?”** She does not initially demand His body. A single reliable message could preserve life.
+
+Her condition, however, is double assault. **The fire of kāma has entered within.** It is not an external flame that can be escaped by moving elsewhere; it burns in the heart. At night, when ordinary people rest and when separated lovers feel absence most keenly, the **cool breeze** comes from outside. Ordinarily a breeze relieves heat, but for one burning in separation its coolness sharpens the contrast and becomes an enemy.
+
+The commentary calls the breeze deceptive because it presents itself as soothing while in fact intensifying memory of bodily union. It carries fragrance, moves over the skin, and reminds the heroine of the touch she lacks. Thus she is **“a target”** placed between inner fire and outer wind.
+
+The phrase **“in the middle of the night”** marks helplessness. Social assistance is absent; companions sleep; the mind has no distractions. If the Lord delays then, His promised protection seems most remote. She therefore asks the clouds, who are active in the night sky, to bring His word.
+
+---
+</details>
 </details>
 ## ०३ ऒळिवण्णम् वळैचिन्दै
 
@@ -1083,6 +1129,28 @@ Oh merciful clouds! The radiance and complexion of my form, my bangles, heart an
 ओ दयगल मेघालारा! ना रूपं यॊक्क तेजमु, रंगु, ना कंकणालु, मनस्सु मरियु निद्र ना दुःख स्थितिनि चूसि नन्नु विडिचिपॆट्टि वॆळ्ळि पोयायि, नन्नु बलहीनमु चेशायि. अय्यो! चल्लनि सॆलयेरुलु प्रवहिंचे तिरुवेंगडंलो  नित्यमू निवसिंचे ना स्वामि गोविंदुडि दिव्य नामालनु मंगळ गुणाल चिंतन चेस्तू नन्नु नेनु ओदार्चुकोगलना?
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+My radiance, complexion, bangles, mind, and sleep - all these, because of my helpless simplicity, have abandoned me and gone, leaving me ruined. O compassionate clouds, sing the qualities of my Govinda at Vēṅkaṭa of cool waterfalls. Perhaps I may keep my life from departing.
+
+**English Translation of the Commentary**
+
+She now lists what separation has taken. **Radiance** has gone because the body is weakened; **complexion** has altered; **bangles** slip from arms made thin; **mind** no longer remains under rational control; **sleep** has fled. The sequence moves from visible body to inner faculty and ordinary bodily function. Nothing remains untouched.
+
+The cause is her **“simplicity”** or guileless dependence. She did not protect herself by calculation. She believed His words, surrendered to His charm, and treated His promise as true. The commentary does not condemn this simplicity; it makes the Lord more responsible. If a trusting person is ruined because she trusted Him, where is His *vātsalya*?
+
+The clouds are called **compassionate** because they pour water upon the parched world. Āṇḍāḷ asks them to extend the same nature toward her. They need not create a new remedy. **“Sing Govinda’s qualities.”** The sound of His auspicious qualities can act as life-support even before He arrives.
+
+The name **Govinda** is particularly consoling. It recalls the protector of cows, earth, Veda, and those who seek Him. If the qualities expressed by that name are real, one abandoned servant should not perish. The commentator therefore treats *guṇa-kīrtana* as both medicine and accusation: singing His mercy can revive her while reminding Him to act consistently with the mercy being sung.
+
+**“I may keep my life.”** She does not claim certainty. The disease has advanced too far. At best, hearing His qualities may prevent immediate death until contact comes. The humility of the request increases its force.
+
+---
+</details>
 </details>
 ## ०४ मिन्नाहत्तॆऴुहिन्ऱ मेगङ्गाळ्
 
@@ -1338,6 +1406,28 @@ Oh clouds which have lightning streaking across in the form! I have a desire tha
 ओह्, मॆरुपुल चारलतो उन्नमेघालारा! तिरुवेंगडंलो शाश्वतंगा निवसिंचे ऎंबॆरुमानुडु तन अंदमैन दिव्य छातिपै ना यव्वन स्थनमुलनु हत्तुकॊनि आलिंगनं चेसुकोवालनि नाकु कोरिकगा उंदि. आतडि दिव्य वक्ष स्थलमुलो पिराट्टि दयतो निवासं उंडे ऎंबॆरुमानुडिकि ई विषयं चॆप्पुमु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O clouds rising with lightning as your body! To Him at Vēṅkaṭa, on whose glorious chest Śrī permanently dwells, tell this intention of mine: my young breasts desire, day after day, to embrace His golden body.
+
+**English Translation of the Commentary**
+
+Lightning flashes within the dark cloud. The commentator sees in this an image of Śrī upon the dark body of the Lord: golden brilliance inseparable from cloud-like blackness. The clouds therefore become especially suitable messengers to **the chest on which Tirumaṅgai, Śrī, permanently resides**.
+
+This reference prevents a misunderstanding of Āṇḍāḷ’s bridal longing. She does not seek a Lord detached from Śrī. The very chest she desires is eternally marked by the divine Consort. Śrī’s presence assures accessibility and mediation; it is precisely through the Lord-with-Śrī that the soul seeks union.
+
+Āṇḍāḷ now sends an explicit bodily message. **Her youthful breasts desire His golden body.** The commentary preserves the erotic language rather than dissolving it into abstraction. The body of the devotee, understood as belonging to the Lord, seeks the bodily form of the Lord that exists for the devotee’s enjoyment. Bridal mysticism here expresses *ananyabhogyatva*: no other possessor is acceptable.
+
+**“Day after day”** shows that this is not a passing agitation. Every day of delay renews and strengthens the same desire. The clouds are to tell Him her **purivu**, her deliberate intention or loving resolve: she seeks the embrace, not a substitute such as fame, heaven, or merely intellectual knowledge.
+
+The contrast between **young breasts** and **His golden body** is also purposeful. Youth is passing; if He delays, the proper season of union is being wasted. The message therefore carries urgency: His own gift of embodied bridal capacity is being left without its divinely intended object.
+
+---
+</details>
 </details>
 ## ०५ वान् कॊण्डु
 
@@ -1567,6 +1657,28 @@ Oh clouds which rise with a flourish, swallowing the sky and pour rain from the 
 
 तिरुवेंगडंपै आकाशान्नि म्रिंगि वेस्तुन्नट्लु नल्लनि मेघालु अलुमुकॊनि तेनॆतो निंडि उन्न पुष्पालु चॆल्लाचॆदुरु अय्येटट्टु  आकाशं नुंडि वर्षं कुरिपिस्तुन्न ओ मेघालारा! हिरण्य कशिपुडने राक्षसुडि देहान्नि तन पदुनैन गोर्लतो चील्चाडु ऎंबॆरुमानुडु.  ऒकवेळ आ भगवानुडु ना नुंडि तीसुकुन्न कंकणालनु तिरिगि इस्ते, ना स्थिति गुरिंचि अतनिकि दयचेसि तॆलियजेयुमु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O great clouds that rise filling the sky, gather over Vēṅkaṭa and rain so that honey-filled flowers scatter! If He who tore open Hiraṇya’s body with sharp flesh-bearing claws will return the slipping bangles He has taken from me, tell me so.
+
+**English Translation of the Commentary**
+
+The clouds fill the whole sky and pour upon Vēṅkaṭa until blossoms heavy with honey are scattered. The external world overflows with fullness, while Āṇḍāḷ’s body grows empty. Her arms have become so thin that the bangles slip away.
+
+She calls the Lord **Narasimha**, the one who tore Hiraṇyakaśipu with sharp claws. The choice is deliberate. He once appeared instantly for Prahlāda, breaking every obstacle and destroying a tyrant to protect one devotee. Such decisiveness should now be turned toward her suffering.
+
+Yet the heroic image is transformed into playful accusation. **“The bangles He took.”** Physiologically they fall because she has wasted away; poetically, He is the thief who has stolen them. Since He caused the love that caused the emaciation, their loss belongs to His account.
+
+“If He will give them back, tell me.” The return of the bangles means more than receiving jewelry. Only union, restored health, and restored fullness of the arms will make them stay. Thus she asks indirectly whether He intends to come and restore her condition.
+
+The commentary notes the irony: claws that once ripped open an enemy’s chest should not now be associated with stripping ornaments from a dependent woman. His prowess must serve protection, not increase the devotee’s vulnerability. The messenger is therefore to confront Him with His own Narasimha-history.
+
+---
 </details>
 </details>
 ## ०६ शलङ्कॊण्डु किळर्न्दॆऴुन्द
@@ -1819,6 +1931,28 @@ Oh cool clouds which have risen up after drinking cool water! Oh clouds which ri
 चल्लनि नीटिनि त्रागि पॆद्दवैन मेघालारा! महाबलि नुंडि प्रपंचालनु भिक्षगा पॊंदिन ऎंबॆरुमानुडु नित्य निवासं उंटुन्न तिरुवेंगडं कॊंडपैकि ऎक्कि व्यापिंचिन मेघालारा! ऒक पंडु नुंडि पुरुगु रसं लागेसिनट्लु, ऎंबॆरुमानुडु नालो प्रवेशिंचि ना स्त्रीत्वान्नि दॊंगिलिंचाडु. बाधाकरमैन ना व्यध गुरिंचि आ ऎंबॆरुमानुनिकि तॆलुपुमु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O cool clouds swelling up with water, climb thickly over Vēṅkaṭa of Him who took the earth from Mahābali and rain! Tell Nārāyaṇa, who has taken away my well-being and entered within so that I waste like a bright fruit hollowed out from inside, of this tormenting disease of mine.
+
+**English Translation of the Commentary**
+
+The clouds are **cool and water-laden**, precisely the opposite of her internally consumed state. She asks them to climb densely over Vēṅkaṭa and pour. Their physical movement toward the Lord’s abode makes the messenger fiction vivid.
+
+The Lord is recalled as **Vāmana-Trivikrama**, who obtained the worlds from Mahābali. He asked for a small measure and then took everything. Āṇḍāḷ applies the pattern to herself: Nārāyaṇa entered her life and has **taken her entire well-being** - color, sleep, mental stability, bodily fullness, ornaments, modesty.
+
+The image of the fruit is striking. Outwardly a fruit may still appear bright, while inwardly insects or heat have consumed it. So she may remain visibly alive while the inside has been eaten away by separation. The commentary uses this to distinguish external appearance from the inward collapse that only the beloved truly knows.
+
+The name **Nārāyaṇa** heightens the charge. He is the ground, refuge, and indwelling Lord of all beings. If He Himself has entered within, how can that indwelling become the cause of wasting rather than preservation? The contradiction is only apparent: His remembered presence without visible embrace intensifies longing. Still, because He is Nārāyaṇa, He must finally rescue.
+
+The clouds are to **“tell my disease.”** The messenger does not need ornate rhetoric. The state itself is the argument. If He knows her inward wasting and remains unmoved, His reputation for compassion is at stake.
+
+---
+</details>
 </details>
 ## ०७ शङ्गमाकडल् कडैन्दान्
 
@@ -2066,6 +2200,28 @@ emperumAn churned the ocean which has fame and lot of conches. Oh cool clouds wh
 अनेक शंखमुलु मरियु महा कीर्ति उन्न महा समुद्रान्नि भगवानुडु चिलिकाडु. अटुवंटि ऎम्पॆरुमान् नित्य निवासुडै उन्न तिरुवेंगडं कॊंडल चुट्टू विहरिंचे ओ चल्लनि मेघालारा! ऎर्रटि नेत्रालुन्न आ भगवानुनि दिव्य ऎर्रटि पादालकु इदि ना विन्नपमु- ना स्थनमुलपै उन्न केसरि नलुगु लेपनमु रालि पडेला आ भगवानुडु ऒकरोजु इक्कडकु वच्चि नातो एकमैतेने ना जीवितं निलबडुतुंदि. वॆळ्लि अतनिकि ई विषयं चॆप्पुमु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O cool clouds of Him who churned the vast ocean with its conches! At Vēṅkaṭa fall at the feet of the red-eyed Lord and submit this petition: if He will enter, even for one day, and remain so that the paste of kuṅkuma upon my breasts is rubbed away, then my life will remain. Tell Him so.
+
+**English Translation of the Commentary**
+
+The clouds are instructed in formal messenger-conduct: go to Vēṅkaṭa, **fall at His red feet**, and present a *viṇṇappam*, a humble petition. Even passionate bridal speech is framed by servitude. The desired Lord remains the Master before whom one bows.
+
+He is **the churner of the great ocean**. At the churning He labored for the sake of gods and the world and brought forth treasures including nectar and Śrī. If He could undertake such cosmic exertion for others, can He not come one day for one dependent devotee?
+
+The petition is explicit: **the kuṅkuma paste on her breasts must be rubbed away by His embrace.** The commentary does not spiritualize away the physical image. The union of the divine Bridegroom and the soul is expressed through the signs proper to a bride: decorated breasts, bodily closeness, and the traces of embrace.
+
+**“Even one day.”** She has reduced the request to the smallest imaginable measure. Continuous union is her true desire, but life has become so fragile that one day’s embrace would suffice to preserve it. The statement functions like a medical prognosis: if He comes, life stays; if He does not, it departs.
+
+The commentators also hear in this the language of *puruṣakāra* and surrender. The messenger approaches through the Lord’s feet, while the reference to the churned ocean remembers Śrī. Her erotic urgency and Śrīvaiṣṇava dependence remain inseparable.
+
+---
+</details>
 </details>
 ## ०८ कार् कालत्तॆऴुहिन्ऱ
 
@@ -2276,6 +2432,28 @@ Oh dark clouds which are present in thiruvEAngadamalai during the monsoon time! 
 
 वानाकालंलो तिरुवेंगड कॊंडपै उन्न ओ मेघालारा! युद्ध समयंलो ऎंबॆरुमानुडु दयतो युद्धरंगंलोकि प्रवेशिंचि विजयुडै वस्ताडु. आ भगवानुनि दिव्यनामालनु नेनु पठिंचि वानाकालंलो अंदमैन जिल्लॆडु चॆट्टु आकुल वलॆ क्रिंद पडतानु. ना जीवितमिंतेना, ऒक्क रोजु कूडा दयतो ऊरडिल्ले ऒक्क माट कूडा माट्लाडडा?
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O dark clouds that rise in the rainy season! Speak the name of Him who rose in the time of battle and fought, the Lord of Vēṅkaṭa. I am falling like an erukku leaf struck in the rainy season. Will He not, at some fitting time, graciously give me even one word of His?
+
+**English Translation of the Commentary**
+
+The rainy season is precisely the season that should produce reunion, but it instead produces collapse. The cloud’s darkness again recalls Kṛṣṇa, while its seasonal arrival exposes His non-arrival.
+
+She tells the clouds to invoke **the Lord who rises in battle**. When devotees or dharma require Him, He is famed for springing into action rather than remaining indifferent. His heroic name should be pronounced before Him as a reminder of that nature.
+
+Āṇḍāḷ compares herself to a fragile leaf beaten down by seasonal rain. The natural world flourishes under rain, yet a delicate leaf can be torn loose and fall. So the same season that should nourish love instead overwhelms the separated heroine.
+
+Her request has now become extraordinarily small: **one word**. A single sentence such as “I will come” would sustain her. The commentary emphasizes the reliability expected of divine speech. The Lord’s *vākyam* is not like ordinary human consolation; once truly given, it becomes a support because He is *satya-saṅkalpa*.
+
+The question **“Will He not give it?”** is both hope and reproach. He need not yet cross the distance; He need only send speech. If even this is withheld, what explanation can remain for His celebrated compassion?
+
+---
 </details>
 </details>
 ## ०९ मदयानैपोलॆऴुन्द मामुहिल्
@@ -2529,6 +2707,28 @@ Oh dear clouds which are like exulting elephants, rising uproariously, having th
 आह्लादंगा तिरुवॆंगड कॊंडलनु निवासमुगा चेसुकॊनि मद्द गजमुलला उप्पॊंगुतू विलसिस्तुन्न ओ प्रियमैन मेघालारा! आदिशेषुनिपै पव्वळिंचि उन्न आ ऎंबॆरुमानुनि संगति एमिटि! आतडु नन्नु इलाने निर्लक्ष्यमु चेस्ते, “सर्व रक्षकुडैन आतडि स्वभावानिकि मच्च कलिगिस्तुंदनि आलोचिंचकुंडा ऒक अम्मायिनि चंपाडु” अनि ई प्रपंच प्रजलु अनरा?
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O great clouds rising like rutting elephants, who dwell with Vēṅkaṭa as your home! What word is there from Him who reclines on the serpent-bed? If He, who is always the sole refuge, gives no thought and destroys a tender creeper-like woman, the people of the world will not esteem such a report.
+
+**English Translation of the Commentary**
+
+The clouds rise massive and dark like intoxicated elephants and **live at Vēṅkaṭa as citizens**. Because they are not mere travelers but residents, they cannot plead ignorance of the Lord’s affairs. “You dwell in His country; tell me what He says.”
+
+He is **the serpent-bed Lord**, recalling His repose upon Ādiśeṣa. That image ordinarily conveys protection, sovereign ease, and intimate accessibility to His attendants. It becomes painful when one devotee is left sleepless while He reclines comfortably.
+
+The decisive argument is reputation. He is **the refuge at all times**, *gati*. If such a Lord allows a **woman-creeper** - tender, dependent, unable to stand without support - to be destroyed by separation, the world will speak of it. A creeper requires a tree or support; the soul requires the Lord. Refusing support contradicts the relation built into their natures.
+
+Āṇḍāḷ does not say merely “I will die.” She says that a report will circulate: “The one praised as universal refuge killed a helpless woman who depended on Him.” The commentary often uses this kind of argument as *svaguṇa-rakṣaṇa*: the Lord should act to protect His own auspicious qualities and fame even when the devotee has no other qualification.
+
+**“The world will not respect it.”** The statement is bold but not irreverent. Bridal intimacy permits reproach precisely because confidence in His goodness is absolute. She knows such behavior cannot finally be true of Him; therefore she presses the contradiction until mercy acts.
+
+---
+</details>
 </details>
 ## १० नाहत्तिनणैयानै नन्नुदलाळ्
 
@@ -2775,6 +2975,40 @@ ANdAL, the daughter of periyAzhwAr, enjoyed the emperumAn who has beautiful divi
 
 अंदमैन दिव्य नुदुरु, अंदमैन दिव्य श्री मुखं उन्न ऎंबॆरुमानुनि पॆरियाळ्वार्ल कुमार्तॆ अयिन आंडाळ् आनंदिंचिंदि. आदिशेषुडु शय्यगा उन्न भगवानुनि आंडाळ् कोरुतू, मेघालनु दूतलुगा उपयोगिंचि ई पदि पाशुरमुलनु दयतो मनकंदिंचिंदि. ई तमिळ पाशुरमुलनु तम हृदयाललो उंचुकुनि, वाटिनि पठिंचगल सामर्थ्यं उन्नवारु प्रतिरोजू कैंकर्यालु चेस्तू आतडि दासुलुगा उंटारु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The fair-browed maiden lovingly spoke to the clouds, sending them as messengers with her petition to the Lord of Vēṅkaṭa, the One who reclines upon the serpent. Those who keep in their hearts and recite this Tamil of Kōdai, daughter of the lord of Puduvai, who never swerves from divine enjoyment, will become His servants.
+
+**English Translation of the Commentary**
+
+The phalaśruti identifies the entire decad as **a messenger-petition**. The clouds were not idle poetic scenery; Āṇḍāḷ deliberately invested them with the office of carrying her state to Vēṅkaṭa’s Lord.
+
+She is **“the fair-browed maiden.”** Even while separation destroys complexion, bangles, sleep, and reserve, her essential auspiciousness is not lost. The description also reminds the reader that these words come from a bride, not from detached philosophical analysis.
+
+The Lord is again **the serpent-recliner** and **king of Vēṅkaṭa**. The transcendent reclining Lord and the accessible deity of the hill are one. The message is therefore sent neither to a mere local god nor to an unreachable transcendence, but to the Lord who has chosen a place where devotees may approach Him.
+
+Kōdai is described as **“one who does not deviate in enjoyment.”** Her single object is the Lord. Even when she addresses clouds, flowers, conch, breeze, or companions, these are not alternate objects of devotion; they are means by which her exclusive orientation to Him speaks.
+
+The required practice is to **place these Tamil words in the heart and recite them**. Intellectual reading without inward retention is insufficient. The listener must inhabit the mood of dependence, urgency, and confidence in His qualities.
+
+The fruit is direct: **they become His servants**. As the decad began with clouds resembling the Lord, it ends by promising something greater than resemblance - actual belonging and service. The desired resolution of separation is *kainkarya* at His feet.
+
+# Ninth Tirumoḻi — **Cintūracc Cempoṭi / At Tirumāliruñcōlai** (587–596)
+
+**Avatārikā**
+
+The clouds to whom Āṇḍāḷ entrusted her message have gone on their way. They rain, fulfill their natural function, and disappear, but the Lord does not immediately come. The rain, however, has transformed the land. Flowers open, insects spread across the slopes, birds call, pools fill, and the whole season becomes saturated with colors and forms that resemble His body, eyes, lips, garlands, and ornaments.
+
+This is worse than simple absence. When He alone was absent, she could at least seek reminders of Him; now every reminder has become a weapon. The commentary describes the rainy-season objects as though they had deliberately joined together to attack her. Tirumāliruñcōlai itself, the sacred hill where the beautiful Lord stands, becomes both refuge and trap: to look toward it is to remember Him, yet not to look is impossible.
+
+The decad therefore moves through three related states. First, she accuses the natural forms that reproduce His colors and smile. Next, she turns to the Lord of Tirumāliruñcōlai directly through a vow of butter and *akkāra-aṭisil*. Finally, hope returns through birdsong and the imagined sound of His conch and Śārṅga bow. The commentator reads this movement as the oscillation proper to intense *anurāga*: pain itself continually becomes a new route toward the beloved.
+
+---
 </details>
 </details>
 

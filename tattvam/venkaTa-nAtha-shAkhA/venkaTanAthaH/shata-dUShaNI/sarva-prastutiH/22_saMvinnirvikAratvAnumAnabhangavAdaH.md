@@ -79,3 +79,61 @@ title = "22 संविन्निर्विकारत्वानुम�
 ॥ वत्सजलधिकौस्तुभ नृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणी टीकायां द्वाविंशस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 22 — Refutation of the Inference That Consciousness Is Changeless (*Saṃvinnirvikāratvānumānabhaṅgavāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> परिणमयति विश्वं यस्स्वयं निर्विकारः परिणमति च योऽसौ तत्तदर्थान्तरात्मा ।
+>
+> विषमविषयतृष्णाधन्वकान्तारजातं व्यपनयतु भयं मे विश्वजिष्णुस्स विष्णुः ॥
+
+May that all-conquering Viṣṇu remove my fear born in the wilderness of thirst for harmful objects: he transforms the universe while remaining himself free from alteration, and he also assumes transformations in the forms of those different things [as their indwelling Self].
+
+The opponent argues: **“Experience, or consciousness, is without modification, because it has not been produced. Whatever has the proposed property’s absence also lacks the proposed reason, as in the case of a pot and similar things.”** The claim rests upon a negative concomitance: things that undergo change arise, while consciousness, said to be unoriginated, does not change.
+
+**Answer.** Once the production and other conditions of cognition have been established, both the alleged reason’s absence from the subject (*asiddhi*) and the contradiction of the thesis (*bādha*) are easy to see. But there is a more fundamental problem. What exactly does “changelessness” mean? Is it (1) having no later limit or termination; (2) lacking distinguishable states worthy of different names, as a pot may become a potsherd; or (3) lacking any states whatever?
+
+**Against the first meaning.** The inferential reason is inconclusive. A prior absence (*prāgabhāva*) is unproduced but has an end, namely when the previously absent object is produced. On your own doctrine the positive ignorance (*bhāvarūpājñāna*) likewise supplies a counterexample. You might object that, on our account of absence as another positive fact, there is no unproduced prior absence; even so, your own admitted categories suffice to expose the uncertainty. If you add the qualification “among positive entities,” you have changed the originally advanced reason during the debate. Besides, it does no work against our position; dropping it again forfeits the qualification, while positive ignorance remains a counterexample. This is why the *Śrībhāṣya* comments ironically upon the alleged cleverness of adding “among entities.”
+
+Your beginningless *avidyā*, which comes to an end with the arising of true knowledge, defeats even the qualified inference. If you say its destruction is unreal because *avidyā* itself is unreal, then the destruction of pots and the like is also unreal for you. How, then, will you establish the negative concomitance involving a real ending? If you rely on their ordinary or transactional ending, you have admitted the equally transactional ending of *avidyā*. The counterexample remains.
+
+Perhaps “changelessness” means **absence of an ultimately real ending**. Then negative concomitance is unavailable, for you cannot assert without abandoning your own position: “Whatever possesses ultimately real alteration has been produced, as a pot has.” Suppose you relinquish negative concomitance and place ignorance among the positive instances, treating the reason as one of merely affirmative pervasion. The qualification “ultimately real alteration” still invokes a kind of alteration whose instance has never been established. You do not acknowledge any alteration to be ultimately real. If you do acknowledge one, you contradict your doctrine; if none exists, there is nothing from which the qualification distinguishes your thesis.
+
+The *Śrībhāṣya* therefore asks:
+
+> किं भवतः परमार्थभूतोऽप्यस्ति विकारः? येनैतद्विशेषणमर्थवद्भ (विष्य) वती
+
+“Do you recognize even one alteration that is ultimately real, so that this qualification would have a purpose?” [The parenthesized reading in the supplied transcript is uncertain.]
+
+You may say that the added word is useful simply because it avoids the counterexample. But then one might prove that consciousness is “free of alterations consisting of hare’s horns”: that too neatly excludes a supposed counterexample, but introduces an unestablished property. If you instead call the qualification necessary to prevent us from replying that **mere absence of unreal change** was already granted, the same device could be added indiscriminately to every inference. Instead of “the mountain has fire,” one would have to say “the mountain has ultimately real fire”; and, in your arguments for self-luminosity, “consciousness is ultimately self-luminous.” Otherwise an opponent could agree that it has only unreal self-luminosity and allege that your thesis is already proved. We, however, posit no realm of “unreal modifications” of which the absence in consciousness is a concession. The qualification is useless.
+
+**Against the second and third meanings.** Your own *avidyā*, while unproduced, is admitted to be the basis of a vast variety of modifications. You hold that the various conditions described as *mahat* and so on ultimately belong to *avidyā*: pot, potsherd, and lump of clay are, on your premises, further phases of it. Likewise we directly experience cognition under distinguishable forms, such as present experience and memory. You cannot infer that these are absent. If you reply that differences such as “being an experience” are false, you have not escaped the answer already given: your theory leaves you no acknowledged **real** state of alteration by reference to which you could determine the inferential rule.
+
+Nor can consciousness lack all states whatsoever. Your own account involves appearances of worldly plurality, their eventual cessation, a search for the means to bring that about, performance of those means, and initiation of a scripture devoted to them. To deny these even as transactional stages makes your philosophical enterprise impossible; to admit them leaves the supposed absence of states unestablished. To say that your own scriptural project is unnecessary would abandon the very practice in which you are engaged. You must either remain on the side of reality or renounce the enterprise of constructing a doctrine concerning it.
+
+If your intended conclusion is only that **modifications of consciousness are unreal**, the negative concomitance again fails. You have not observed that all things undergoing *real* change have originated, with the pot as example, for real alteration is precisely what you decline to concede. Ordinary observation does not privilege changes in pots over changes in awareness; and your own account, which dismisses both, supplies no established inferential universal. The earlier objection to a merely affirmative inference applies here too.
+
+**A final objection.** “You yourselves hold Brahman to be unproduced and changeless. Why are you angry when we defend exactly this?”
+
+**Reply.** You have misunderstood what our school means by Brahman. We do not simply identify the supreme Brahman with the familiar consciousness that belongs as an attribute to the “I,” exhibiting its many forms of appearance and disappearance; still less do we imagine that familiar consciousness stripped of every subject and object and name the remainder Brahman. Rather, Brahman is the Lord, qualified by all sentient and insentient things, their inner Self, untouched in his own nature by their suffering, birth, and transformations. He is endowed with boundless auspicious qualities and with knowledge whose scope is not constricted. If you prove this Lord to be free from alteration in his essential nature, by all means do so—but first carefully distinguish that thesis from yours, and examine the proof.
+
+Even concerning the Lord, it would be wrong to infer the absence of **every** condition or state. As with space and other all-pervading realities, there may be changing conjunctions and disjunctions with embodied things; scripture also describes innumerable states of divine intention within his knowledge, which is always fully manifest. Such states are not the products of karma, and therefore do not imply defects or the frustration of divine purpose. The beginningless succession of states, like the succession of seed and sprout, does not introduce the imagined problems concerning an initial cause. On a matter established by revelation, mere unsettling argument cannot overthrow the scriptural teaching.
+
+*Thus ends the twenty-second vāda, on the inference purporting to establish the changelessness of consciousness.*
+
+**Explanation in simple terms**
+
+Deśika does **not** reject the statement “God is changeless.” He challenges the argument that *every form of awareness* must be an eternally identical and absolutely state-free thing. He first asks what the opponent means by “unchanging.” When each definition is made precise, the opponent’s own theory of ignorance—beginningless yet removable, and supposedly capable of many appearances—defeats the proposed universal rule. If change is defined as “ultimately real change,” Advaita has no accepted example with which to establish the rule. Deśika then distinguishes a real, changing field of cognition in embodied selves from the Lord, whose essential nature is unaffected by the changing world which depends on him. His crucial distinction is between change that compromises the divine essence and relational or intentional states that do not.
+
+**Source caution.** The Sanskrit quotation from the *Śrībhāṣya* has an OCR-damaged parenthesis in the supplied source and is retained as printed rather than silently reconstructed.
+
+---
+
+---
+</details>
+
+</details>

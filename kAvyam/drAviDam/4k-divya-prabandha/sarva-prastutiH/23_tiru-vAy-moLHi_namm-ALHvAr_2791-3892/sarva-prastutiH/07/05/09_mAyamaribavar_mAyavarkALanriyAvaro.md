@@ -229,4 +229,9 @@ See nampiLLai‘s vyAkyAnam.
 He did all the previous acts \[as explained in previous pAsurams\], while he was supremely independent. In narasimhAvathAram, he at least had his nails for his protection; it is not like that here; he transformed himself to be totally subservient to his followers; instead of caring for his own divine body, he accepted the arrows of the enemies; will the previously explained qualities match his simplicity explained here?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மாயமறிபவர் மாயவற்காளன்றி யாவரோ? தாயஞ்செறுமொரு நூற்றுவர் மங்க ஓரைவர்க்காய் தேசமறிய ஓர் சாரதியாய்ச் சென்று சேனையை நாசஞ் செய்திட்டு நடந்த நல்வார்த்தை யறிந்துமே. Verse. Would those who know [his] wonder (māyam) be servants to any but the wondrous one (Māyaṉ)? — [even] having known the good tale (nal-vārttai) [of] how, for the sake of the Five [Pāṇḍavas], so that the Hundred [Kauravas] who [wrongly] seized [their] inheritance (tāyam) might perish, becoming a single charioteer (sārathi) [that] all the land might know [of], he went and wrought the destruction of the [Kaurava] army, and walked [on his way]! Commentary. (மாயமறிபவர்) [Even] having known the auspicious quality (kalyāṇa-guṇa) [wherewith], doing charioteer-service (sārathya) for the Pāṇḍavas, with all the worlds for witness (sarva-loka-sākṣika), he wrought the destruction of the Duryodhana-and-the-rest (duryodhanādi) and their armies (senā) — [they who were] the enemies of the Pāṇḍavas' enjoyment of the kingdom that was their inheritance-right (dāya-prāpta-rājyānubhavavirodhin) — and ascended to the Sacred Land: would those who know [what is] good be servants to any but that wondrous one (āścarya-bhūta)? — so he says.
+</details>
 </details>

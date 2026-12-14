@@ -346,4 +346,38 @@ emperumAn, the supreme lord, who lifted up a hill to protect from hailstorm (whi
 गोवर्धन गिरिनि तन चिटिकॆन व्रेलुतो ऎत्ति रेपल्लॆ वासुलनु मरियु गोवुलनु  रक्षिंचिन आ देवादि देवुडु, सर्वरक्षकुडिगा तन पादमुतो भूमिनि कॊलिचि महाबलि नुंडि रक्षिंचिन आ देवादि देवुडु वॆळ्लि दिव्य कॊंड अयिन तिरुमलकि चेरुकुन्नाडु. मनमु आ तिरुमलकि चेरुकॊनि वेंकटनाथुनि दर्शिंचडं चेतने मन अवरोधाल रूपमुलो उन्न मन पापालु मायमौतायि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. He who lifted the hill and warded off the cold rain; the Benefactor who of old measured the world; the Supreme — the great hill of Tiruvēṅkaṭam that he came and reached: to worship that one alone, our karma shall cease. Commentary. (Kuṉṟam ēnti) The Sacred Hill, which is the supreme goal (parama-prāpya) even for the Lord — who by all his essential nature, qualities, and deeds is the boundless object of enjoyment both to himself and to others (svasya parasya ca niratiśaya-bhogya-bhūta) — need it grant anything else? Is it not itself the supreme goal? Therefore, to experience the Sacred Hill itself, all our affliction (kleśa) departs — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+குன்றமேந்திக் குளிர்மழைகாத்தவன்*
+அன்றுஞாலம் அளந்தபிரான்* பரன்
+சென்றுசேர் திருவேங்கடமாமலை*
+ஒன்றுமேதொழ நம்வினை ஓயுமே.
+
+**IAST-style transliteration**
+
+kuṉṟamēntik kuḷirmaḻaikāttavaṉ*
+aṉṟuñālam aḷantapirāṉ* paraṉ
+ceṉṟucēr tiruvēṅkaṭamāmalai*
+oṉṟumētoḻa namviṉai ōyumē.
+
+**English translation of the pāsuram**
+
+He lifted the hill and sheltered all from the cold rain; in ancient time that Lord measured the world. If we go and worship only the great mountain Tiruvēṅkaṭam, where that supreme One chooses to abide, our karmas will cease.
+
+**English translation of the commentary — Avatārikā**
+
+Must the hill give us something beyond itself? Tirumalai, the highest object of attainment even to the Lord who is supremely enjoyable through lifting Govardhana and similar acts, is itself the supreme goal.
+
+**English translation of the commentary — Vyākhyāna**
+
+“He lifted the hill”: the sovereign Lord removed his devotees’ danger by lifting Govardhana; he did not stop there but did the immense service of measuring all the worlds for their sake. “Going to the great Tiruvēṅkaṭam”: when we experience that mountain, which he himself has approached and embraced as supremely desirable, the pain of “we have failed to attain our goal” will disappear. Alternatively, the mountain itself removes the obstacles to service faced by those who seek refuge there.
+</details>
 </details>

@@ -292,4 +292,38 @@ See nampiLLai‘s vyAkyAnam.
 - *Edhum allal ilanE* – For me who meditated upon his akarma vaSyathA (not being bound by karma), there is no karma vaSyathA (binding by karma); for me who meditated upon his creation etc as part of his sport, there is no sorrow of being involved in this material realm. SrI bhagavath gIthA 4.14 “*na mAm karmANi limpanthi na mE karmapalE spruhA \| ithi mAm yO ’bhijAnAthi karmabhir na sa badhyathE \|\|*” (Activities such as creation etc do not bind me (who is sarvESvara); There is no desire for me in the fruits of the activities such as creation etc; Whosoever knows me well in this manner, he is not bound by the sins). SrI bhagavath gIthA 7.14 “… *mama mAyA dhurathyayA \| mAmEvayE prapadhyanthE mAyAmEthAm tharanthi thE \|\|*” (My material nature is difficult to crossover; those who surrender unto me, will cross over this material realm). As said by bhagavAn himself “one who knows me thus, will not be bound by karma” and “Only those who surrender unto me to remove the bindings, are the ones who can cross over the material realm”, for me who fully depend on him to be relieved, there is no suffering.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Being the wrought deeds [karmas] that are [both] sorrow and joy, and the worlds [where they bear fruit], and the joyless burning hell, and the sweet, good, lofty heavens, and the many enduring souls [that experience them] — having gained him who possesses this play (viḷaiyāṭṭu), taking delight through many, many wondrous modes, I have no distress whatsoever. Commentary. (Tuṉpamum) Having gained him who is the inner Self (antarātma-bhūta) of the karmas of the form of merit and demerit (puṇya-pāpa-rūpa-karma), of the worlds that are the ground for experiencing [their] fruit (phala-bhoga-bhūmi), of heaven and hell that are the fruits of karma (karma-phala-bhūta), and of the souls (ātman) that experience the fruits [such as] heaven, hell, and the rest; and who has as his play the origination, sustenance, dissolution, and the rest of the entire universe (nikhila-jagadudaya-vibhava-layādi-līla) — I have no distress whatsoever — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+துன்பமும் இன்பமுமாகிய செய்வினையாய்உலகங்களுமாய்*
+இன்பமில்வெந்நரகாகி இனியநல்வான்சுவர்க்கங்களுமாய்*
+மன்பல்லுயிர்களுமாகிப் பலபலமாயமயக்குக்களால்*
+இன்புறும் இவ்விளையாட்டுடையானைப்பெற்று ஏதும் அல்லல் இலனே.
+
+**IAST-style transliteration**
+
+tuṉpamum iṉpamumākiya ceyviṉaiyāyulakaṅkaḷumāy*
+iṉpamilvennarakāki iṉiyanalvāṉcuvarkkaṅkaḷumāy*
+maṉpalluyirkaḷumākip palapalamāyamayakkukkaḷāl*
+iṉpuṟum ivviḷaiyāṭṭuṭaiyāṉaippeṟṟu ētum allal ilaṉē.
+
+**English translation of the pāsuram**
+
+He is the controller of acts that produce sorrow and happiness, the worlds themselves, the burning hell without delight and the lovely heavenly realms, and all the enduring souls. His countless mysterious transformations give rise to the play in which he takes delight. I have attained that Lord of divine play and have no affliction whatsoever.
+
+**English translation of the commentary — Avatārikā**
+
+I am freed from sorrow through experiencing the delight that comes to the Lord from the instruments of his divine play (*līlā*).
+
+**English translation of the commentary — Vyākhyāna**
+
+“Acts producing suffering and pleasure”: he rules karmas of merit and sin, which yield happiness and sorrow. “The worlds”: he governs the field of action where such karma is acquired; alternatively, the expression includes the fields where its fruits are experienced. “Burning hell without joy, and beautiful heaven”: he governs hell where only sorrow without any trace of joy is experienced, and heaven where only pleasure is experienced. Alternatively, the words “hell” and “heaven” themselves stand for misery and happiness. “The many enduring souls”: he sustains the souls who undergo the experience of heavens, hells, and the rest throughout long periods. “Countless wondrous delusions”: he possesses delightful *līlā* through the diverse confusions of consciousness arising from innumerable transformations of material nature. How could a Lord of supreme compassion take delight in reflecting on the sorrows of others? When his compassion moves him to protect them, their condition of finding even that very protection unwelcome becomes a cause for wonder or laughter to him, and in this manner the situation serves as an occasion for the enjoyment of his divine play.
+</details>
 </details>

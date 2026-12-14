@@ -140,3 +140,85 @@ title = "39 भावरूपाज्ञानभङ्गवादः"
 वत्सकुलजलधिकौस्तुभनृसिंहगुरुसुतेन सिन्देवेनकृतायां शतदूषणीटीकायाम् एकोन चत्वारिंशो वादस्समाप्तः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 39 — Refutation of Positively Existing Ignorance (*Bhāvarūpājñānabhaṅgavādaḥ*)**
+
+**Expanded translation from the supplied Sanskrit**
+
+> श्रुतिकिरीटनिरूपणनिर्भरप्रसरयैव धिया परिशोधिताम् ।
+> सुखिमलां पदवीमदवीयसीं भजत माधवभक्तिमयीमिमाम् ॥
+
+Follow this path filled with devotion to Mādhava, close at hand and purified by an intelligence that spreads abundantly through contemplation of the crown of revelation.
+
+> भावरूपं यदज्ञानं ये जनाः परिचक्षते ।
+> तच्चिते तत्तथाभूतं निश्चिन्वन्ति विपश्चितः ॥
+
+Those who describe ignorance as a positive entity are themselves, so the wise observe, fit subjects for reflection on the nature of that supposed ignorance. [The transmitted opening verse is textually awkward; the English expresses the clear rhetorical point rather than an assuredly reconstructed reading.]
+
+**The opponent's proof from experience.** Those who have lost their grasp of reality claim that a positive entity called ignorance is proved by perception, inference, and scripture. They begin with the familiar experiences “I am ignorant,” “I do not know myself or another,” and similar assertions. What do these reveal: a positive ignorance, or an absence of knowledge? The opponent argues for the former. An absence is understood only through its positive counter-term. To cognize the absence of knowledge, one must first cognize knowledge; but cognition is itself understood with reference to its object. Thus, when one speaks of the absence of knowledge of a particular object, knowledge of that very object has already arisen. How could its absence be perceived at the same time? The speaker who identifies the object of the allegedly absent knowledge has, says the opponent, contradicted his own denial.
+
+One may object that the knowledge used to establish the counter-term and the knowledge denied are different individual cognitions. The opponent replies that an absence of contact or association denies every qualifying member of the relevant class. Just as one would not ordinarily declare the ground wholly devoid of pots while a pot stands there, one cannot say there is absolutely no knowledge when any knowledge whatsoever is present. The assertion “All this time I knew nothing” would be incompatible with any cognition present throughout the period concerned.
+
+It might be said that the knowledge establishing the absence occurs later than the absence itself; the two need not coexist. But ordinary perception concerns the present, as Jaimini's definition of perception makes clear:
+
+> सत्संप्रयोगे पुरुषस्येन्द्रियाणां बुद्धिजन्म तत्प्रत्यक्षमनिमित्तं विद्यमानोपलम्भनत्वात्
+
+“When cognition arises from the conjunction of a person's senses with an existent object, that is perception; it cannot establish what is not present, for it apprehends an existing object.” Yogic perception of past or future events can be admitted on scriptural authority, but ordinary perception is present-directed. Perhaps past ignorance is inferred, as when one says “I was asleep; I knew nothing during that period.” Yet “I am ignorant” and “I do not know this” assert a present condition, and a person questioned about a matter now replies “I do not know.” The same contradiction allegedly attaches to any different cognition used to establish ignorance: such a cognition itself defeats the universal absence of cognition. Apprehending the underlying subject of ignorance also requires knowledge of that subject.
+
+The opponent therefore says that positive ignorance is directly apprehended in its own right. Phrases such as “I am bewildered” or “I am confused” purportedly present an actual condition, not a negation. Against the claim that an all-pervading eternal witness should make everything known, the opponent distinguishes the witnessing of a thing **as known** from witnessing it **as unknown**. In “I know this” the object is qualified by knowledge; in “I do not know this” by ignorance. Witness-consciousness does not remove the ignorance simply by presenting the object, because that presentation is allegedly of a deceptive kind. In the shell-silver illusion, seeing “this” does not remove the error; similarly, presentation of what is obscured by ignorance does not itself remove ignorance. A valid correcting cognition alone removes it. The witness's illumination of Brahman and of an external object before a correction is therefore said to coexist with ignorance. Thus, claims the opponent, positive ignorance is established by perception.
+
+**The inference.** The opponent next offers a carefully qualified inference: a valid cognition under dispute presupposes, in the same locus, some distinct covering entity other than its own prior absence, which it removes, because it illuminates an object not previously illuminated—just as the first lamp-light arising in darkness illuminates a previously unlit object. The words are deliberately multiplied to exclude continuous later cognitions, erroneous knowledge, the mere sense-organ or its auxiliary conditions, the prior nonexistence of cognition, the previously unmanifest function of cognition, unseen merit that produces or obstructs the cognition, a lamp added to an already illuminated room, the second illumination in a sequence, and other possible counterexamples. The opponent treats those qualifications as strengthening the inference rather than as an admission of its fragility.
+
+**Scriptural support claimed.** Finally, the opponent cites texts about concealment by untruth, about primordial darkness, and about Indra's appearance in many forms through *māyā*:
+
+> अनृतेन हि प्रत्यूढाः
+
+“They are covered over by untruth.”
+
+> इन्द्रो मायाभिः पुरुरूप ईयते
+
+“Indra takes many forms by his māyā-powers.” The opponent concludes that a positively existing, indescribable ignorance obscuring Brahman is proved by all three kinds of evidence.
+
+**Deśika's first reply: what exactly is perceived?** Does the supposedly positive ignorance appear in perception **as contrary to knowledge** or without that opposition? If as contrary to knowledge, the opponent's very arguments against apprehending an absence return: a contrary is apprehended by reference to the knowledge it opposes, and the presence of that knowledge would then allegedly exclude the ignorance. If the proposed positive ignorance only opposes a particular cognition, not cognition in general, the same distinction could be made for an **absence** of knowledge. If the cognition establishing the opposed entity is allowed to operate generally while ignorance remains in a more specific regard, why refuse that same explanation to a lack of knowledge? Adding a second positive thing is merely a heavier hypothesis.
+
+If the illumination of the intended object can coexist with a positive ignorance because the object is presented only as qualified by ignorance, then the same can be said for an absent cognition: a general presentation of the object need not imply the specific cognition whose absence is asserted. If every illumination of the object necessarily opposes a positive ignorance concerning it, the witness's own presentation of that object would already have destroyed the ignorance. The example of shell-silver is inapposite: apprehending the general “this” does not remove the error precisely because it does **not** present the distinguishing features of mother-of-pearl. If the opponent admits analogous differentiating features here, there is no special problem with an absence-of-knowledge account; if he rejects all differentiating features, the comparison cannot work.
+
+The opponent himself, by explicitly excluding “its own prior absence” from the inferred cause, has acknowledged that an absence of cognition is a meaningful candidate for the role of ignorance. If positive ignorance does not even appear as opposed to knowledge, the proposed perceptual evidence has no such content. The utterance “I am bewildered” is intelligible through the failure of knowledge, much like the language of destruction, termination, dissolution, and cessation; terms that do not contain a visible negative particle can still express negative conditions. The absence of the syllable “not” is no proof of a positive independent entity.
+
+And if the opponent denied that absence of cognition can ever be apprehended by any means, he would have to accept the permanence of every valid cognition, since no prior absence or subsequent cessation of knowledge could be known. His own inferential qualification “other than the prior absence of the cognition” would become meaningless. Thus positive substantial ignorance is **not** proved by perception.
+
+**Reply to the inference.** The inference depends on “illuminating what was not previously illuminated.” What does *illuminating* mean? Does it mean **being a cognition**, **directly producing cognition**, **assisting an instrument of cognition**, **being a cause of cognition in some way**, **producing manifestation**, or **promoting a practical dealing with an object, directly or indirectly**? If merely being cognition, lamp-light is not the required example; if directly producing cognition, the cognition under examination is not itself its own producer, and lamp-light generally assists the eye rather than acting as the immediate cognitive faculty. If assisting an instrument, the property is absent in the subject of the inference. If simply causing knowledge, the reason applies too broadly to sense-organs and other causes. If producing an additional manifestation, either such a manifestation is not accepted by the theory or the lamp's light is not shown to produce it in the required special sense. If aiding practical dealings with objects, the reason again applies too broadly to sense-organs. None of the alternatives secures the necessary pervasion between the inferential reason and a positive covering ignorance.
+
+Moreover, does the proposed inference itself illuminate an unilluminated object or not? If it does, must it remove some ignorance covering **its own** object? If so, recognition of that covering ignorance demands another covering ignorance, leading to regress; or the inference already dispels the ignorance it is supposed merely to prove, making the philosophical construction self-defeating. If it does **not** remove ignorance, the inference is useless for the intended objective and serves as a counterexample to itself. If the inference only illuminates what is already illuminated, its work is superfluous; if it illuminates nothing, it is not a valid cognition. Thus the elaborately qualified inference is not sound.
+
+**Reply to scripture.** The scriptural passages do not assert the opponent's peculiar ignorance which is neither real nor unreal. “Untruth” can refer to karma that contracts and obstructs the exercise of knowledge, including merit that is still an impediment to one seeking liberation:
+
+> न सुकृतं न दुष्कृतं सर्वे पाप्मानोऽतो निवर्तन्ते
+
+“Neither good acts nor evil acts [remain]; all sins depart from him.” [The transcript's form of the quotation is supplied with orthographic normalization.] The word *tamas*, “darkness,” can designate primordial material nature, as in passages that speak of darkness becoming unified or of darkness as the Lord's body. The denial of “existence” and “nonexistence” in a description of the primordial condition concerns the disappearance of **distinct, manifest entities** at dissolution, not the absolute unreality of everything; dissolution is a transition between states, not a refutation of the reality of the world.
+
+So too *māyā* need not mean falsehood. Scripture itself identifies *māyā* with *prakṛti*:
+
+> मायां तु प्रकृतिं विद्यान्मायिनं तु महेश्वरम्
+
+“Know māyā to be material nature, and the wielder of māyā to be the great Lord.” The context first introduces māyā and then identifies it as prakṛti; this does not imply that material nature is unreal. The word can also mean the power or means of producing wonderful forms, as in accounts of unusual creations attributed to demons, magical weapons, and magicians. Such usage does not compel a doctrine of universal falsity. The Mārican deer fashioned by Mārīca in the Rāmāyaṇa is part of a real narrative event; if it were sheer nothing, its destruction by Rāma's arrow could not be intelligibly described. Nor is ordinary mistaken shell-silver typically named *māyā* in the particular sense insisted upon by the opponent.
+
+**A final terminological objection.** But, says the opponent, in your own school an absence is understood as a distinct positive condition; have you not thereby admitted that ignorance is positive? Deśika replies: we reject what **you are trying to prove**, not every use of the adjective “positive.” If you only intend a lack of knowledge apprehended as a real condition of the self, we have no quarrel. A prior-absence state differs from a fully actualized, object-directed mode of an eternally existent cognition, and that difference can be recognized. What the opponent actually seeks to establish, however, is a special ignorance distinct from the prior absence of cognition, indefinable as existent or nonexistent, causing the appearance of the entire universe and hiding Brahman's own nature. Such an entity is not established by any of the cited evidence.
+
+> इति शतदूषण्यां भावरूपाज्ञानभङ्गवादः एकोनचत्वारिंशः ॥३९॥
+
+Thus ends the thirty-ninth debate refuting positively existing ignorance.
+
+**Explanation in simpler terms**
+
+When we say “I don't know,” have we perceived some **positive substance called ignorance**, or have we recognized a deficiency of knowledge? Deśika argues that ordinary language, perception, and scripture do not establish the special positive entity that Advaita needs for its account of Brahman's apparent concealment. He scrutinizes the exact inference, including its carefully chosen exclusions, and argues that the everyday scriptural words *anṛta*, *tamas*, and *māyā* have intelligible alternatives referring to karma, material nature, and productive power, respectively.
+
+---
+
+---
+</details>
+
+</details>

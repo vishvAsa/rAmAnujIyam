@@ -115,3 +115,90 @@ title = "45 शब्दावेद्यत्वनिरासवादः"
 वत्सकुलजलधिकौस्तुभनृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणी टीकायां पञ्चचत्वारिंशोवादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 45 — Refutation of the Claim That Brahman Cannot Be Expressed by Words (*Śabdāvedyatvanirāsavādaḥ*)**
+
+**Expanded translation from the Sanskrit**
+
+> यन्नामनि परोरजांसि गृणतां यादृच्छिकैर्हेतुभिर्दुर्लङ्घोऽप्युपयाति गोष्पदतुलां संसारवारां निधिः ।
+> दूरे नित्यमसीमभूमकतया वाचां यदाचक्षते तद्वन्देमहि सर्वशब्दविषयं त्रय्यन्तवेद्यं महः ॥
+
+We worship that splendour known from the end of the Veda and reached by every appropriate word: through pronouncing its names, the otherwise uncrossable ocean of saṃsāra becomes like the puddle in a cow's hoof-print. That splendour is said to be always beyond words on account of its immeasurable greatness.
+
+**The opponent.** No word can signify Brahman as pure self-revealing consciousness free from all conceptual distinctions. Words require grounds for their application, which do not exist in something without attributes. A thing that is not an object of cognition cannot be the object of verbal cognition; what is self-evident to its own witness requires no other illuminator. Nevertheless scriptural instruction is not useless: it removes fancied disturbances from the self, confirms what is already understood, or prompts recognition of it. Words such as “existent,” “Brahman,” “self,” and “knowledge,” when used in contexts teaching the removal of imagined adjuncts, are merely indicators like a branch pointed to in order to locate the moon. Their own meanings never truly touch Brahman.
+
+It follows, the opponent continues, that speaking of Brahman does not contradict its ineffability. Nor do injunctions to praise its names do so, because these concern Brahman with qualities. For the highest Brahman, the teachers even say:
+
+> मौनं मन्त्रजपः
+
+“Silence is mantra-recitation.” How otherwise could there be *asaṃprajñāta-samādhi*, meditation without determinate cognition? Statements that Brahman possesses manifold names and forms can refer to Brahman qualified by its products. Even if ultimate reality is the ground of the element of speech, speech in its ordinary operation is only another imagined transformation of Brahman. Hence one remembers that mastery of *śabda-brahman* leads onward to supreme Brahman. The opponent cites traditional sayings about the Lord as the ultimate light appearing under the aspects of word and meaning.
+
+The opponent also answers the inference “Brahman is denoted by words because it is a thing, like a pot.” Only imagined word-denotation, he says, has been established; that much is accepted. Denotation with ultimate reality is not admitted even of the pot, which is itself ultimately unreal. If “thinghood” means mere appearance, erroneous shell-silver appears without becoming genuinely real. If “denotability” itself must be denoted, a regress of denotations arises; if it is not denoted, denotability fails to follow universally from existence. There is also the counter-inference “Brahman is not denoted by words because it is devoid of distinctions.” Scripture supports the negation:
+
+> यतो वाचो निवर्तन्ते अप्राप्य मनसा सह
+
+“From which words turn back, together with the mind, without reaching it,” and other passages declaring the supreme state beyond the scope of words and fit for the contemplation of yogins. The opponent invokes the verse of Parāśara:
+
+> प्रत्यस्तमितभेदं यत्सत्तामात्रमगोचरम् ।
+> वचसामात्मसंवेद्यं तज्ज्ञानं ब्रह्मसंज्ञितम् ॥
+
+“That knowledge called Brahman in which distinctions have subsided, which is sheer existence, inaccessible to speech, and apprehended by the self itself.” Accordingly, he concludes, Brahman is not denoted by any word.
+
+**Reply: words have appropriate grounds for application.** The argument from Brahman's absence of attributes fails once real divine attributes have been established. Moreover, let the opponent explain how he uses words to state the very ground on which words apply: if every ground itself needed some distinct prior ground of signification, no word would ever apply. A word may be intelligibly applied to a thing through its own nature or a recognized qualifying feature. If certain words cease to apply when their particular ground is absent, that proves at most that **those words** do not apply, not that all meaningful designation is impossible. Even if no established everyday word signified Brahman in the relevant way, one could institute a convention for communication.
+
+The objection that Brahman is not cognizable also fails, since the self-luminous may be the object of another act of awareness, as argued earlier. And even if the Upaniṣads merely remove imagined qualifications, how can they do so while absolutely refusing to identify the reality from which those qualifications are removed? The opponent would not even be able to express “Brahman is without distinguishing qualities,” since a negation requires some determinate subject of which the negation is asserted.
+
+One may reply that the sentences merely tell us every perceived quality is false while Brahman remains self-manifest. But phrases such as
+
+> निर्गुणं निरञ्जनम्
+
+“Without qualities, stainless,” occur as qualifying expressions applied **to Brahman**. If what is being denied were everything that appears, Brahman too would be swept away. If what is denied is only “everything other than Brahman,” then Brahman has already been indicated as the counter-term required for the negation. Calling this indication only a secondary signification does not make the object altogether unexpressible.
+
+The “branch and moon” illustration does not help. In every such identification there is an unavoidable relation between the thing to be recognized and the means by which recognition occurs. This is already sufficient to make the intended thing an object of verbal knowledge. If the opponent concedes **secondary** signification only, it still proves that verbal knowledge reaches Brahman. Moreover, secondary signification itself requires a primary meaning or relation that provides its ground. If every signification is denied in the absolute sense, one has no authority to assign only this single permitted exception while ruling out all others. It is simpler to interpret the denial of words as a statement about the **inexhaustibility of Brahman's glory**.
+
+Nor is instruction merely a reminder of an already known fact evidence of ineffability: familiar persons and things are quite plainly named again when someone recognizes them. As for instructions to repeat divine names, these indeed concern qualified Brahman—but this supports the realist if no other ultimately separate, qualityless Brahman can be demonstrated. The saying “silence is mantra-recitation” is intelligible as praise of silence, not as repeal of injunctions to recite mantras. Such injunctions are given even to persons engaged in meditation. Absorption without determinate cognition is not a proof of ineffability: it indicates the absence of current discursive reflection, not the impossibility of meaningful designation outside that state. Where texts ascribe names and forms to Brahman as immanent in products, the names appropriately terminate in the Brahman who enters and rules them, just as scriptural accounts of the Lord's wish “May I become many” and differentiation of names and forms require.
+
+The distinction between ultimate Brahman and the element of speech does not establish that the former is wholly unspeakable. To treat all ordinary denotation as “imagined” makes the original example of the pot collapse into the very denial the opponent is supposed to prove: both sides acknowledge ordinary meaningful speech, and Brahman's denotation need not involve some exotic form of signification unavailable in the world. A word can signify any intelligible relation of a perceived entity, including a supposed shell-silver and its relation to a substrate. If the word “denotability” is applied to denotability itself, regress need not follow: the **same general character** of being denotable is expressed in speaking both about a pot and about denotability. One does not require infinitely many wholly new species of denotation.
+
+The counter-inference from Brahman's purported featurelessness is unproved, and indeed defeats itself: the subject “Brahman,” the property “without distinctions,” and the negation of denotability have themselves been put into words. If primary denotation is prohibited but secondary indication is allowed, the same reasoning can be turned against secondary indication; if no verbal identification is allowed, the very inference cannot be formulated.
+
+**The passages on the retreat of speech.** The cited passage “From which words turn back” follows a scriptural discussion of the increasingly surpassing degrees of happiness and declares that Brahman's happiness exceeds every possible measure. Its point is that the grandeur of Brahman **cannot be exhaustively delimited** by speech and mind, not that no word can signify Brahman at all. The adjoining expression
+
+> आनन्दं ब्रह्मणो विद्वान्
+
+“Knowing the bliss of Brahman,” itself speaks of a quality of Brahman. If the earlier verse rejected every verbal reference, its own relative expression “from which” would become meaningless. Similar passages are to be harmonized with the full scriptural testimony rather than isolated as absolute prohibitions of reference. Here too the power of mere indication is not wholly denied by the opponent himself; the attempt to deny all further denotation lacks a stable basis.
+
+The cited verse of Parāśara is treated in the *Śrībhāṣya* in relation to the pure self under discussion; even if it were instead directly applied to supreme Brahman, it cannot override the many explicit passages identifying the Lord through divine names. Indeed Parāśara says:
+
+> शुद्धे महाविभूत्याख्ये परे ब्रह्मणि शब्द्यते ।
+> मैत्रेय भगवच्छब्दस्सर्वकारणकारणे ॥
+
+“In the pure supreme Brahman, known as the possessor of magnificent glory and the cause of all causes, Maitreya, the word *Bhagavān* is employed.”
+
+He further indicates that this is the proper usage for Vāsudeva, rather than a merely figurative application to other beings. How could the same authority deny all word-denotation to Brahman? The texts also declare “He is called the Supreme Brahman because He is great and causes greatness,” speak of divine secret names, denote the eternal support by the name Viṣṇu, and teach the *praṇava*:
+
+> ॐ इति ब्रह्म
+
+“Om is Brahman.” Other passages call Him the abiding support of words and the highest object of speech. The Lord declares:
+
+> वेदैश्च सर्वैरहमेव वेद्यः
+
+“By all the Vedas I alone am to be known,” and the Vedic teaching refers to the goal which all the Vedas proclaim. Therefore the retreat of speech means its inability to **exhaustively comprehend and describe** the Lord's immeasurable excellence; it does not negate the ordinary and scripturally indispensable possibility of naming and knowing Him through words.
+
+> इति शतदूषण्यां शब्दावेद्यत्वनिरासवादः पञ्चचत्वारिंशः ॥४५॥
+
+Thus ends the forty-fifth debate refuting the claim of Brahman's absolute inexpressibility.
+
+**Explanation in simpler terms**
+
+Deśika does not deny that God exceeds what human language can fully describe. He denies the very different claim that language cannot **refer to God at all**. “Words return without reaching Him” can mean that words never exhaust His infinite qualities. If Brahman were absolutely unspeakable, then calling Brahman “unspeakable” and quoting sentences that purportedly prove this would be self-undermining. Nor does the use of a metaphor or an indirect indication make its intended object unknowable by language.
+
+---
+
+---
+</details>
+
+</details>

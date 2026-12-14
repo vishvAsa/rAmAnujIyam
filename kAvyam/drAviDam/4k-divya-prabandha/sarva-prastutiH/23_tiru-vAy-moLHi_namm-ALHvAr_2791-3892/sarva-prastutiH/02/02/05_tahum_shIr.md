@@ -303,4 +303,22 @@ See nampiLLai‘s vyAkyAnam.
 - *yavarE* – This is similar to ALavandhAr challenging everyone in sthOthra rathnam 11 “*vaidhika: ka:*” (which vEdhAntha scholar who rejects your supremacy over all other dhEvathAs? – implies no one will do that). Is there any vEdhAntha scholar who shows jealousy towards you who is clearly glorified in nArAyaNa anuvAkam etc? If such a person exists, he can be declared as avaidhika (one who is ignorant of vEdhAntha). This is explained in pAdhma purANam “*vishNu bhakthi vihInO … thasya uthpaththir nirUpyathAm*” (Even though one is well learned in all SAsthram, if he does not accept the supremacy of vishNu, he is not entitled to be called a brAhmaNa and his birth is questionable).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தகும்சீர்த் தன்தனி முதலினுள்ளே, மிகும்தேவு மெப்பொருளும் படைக்க, தகும்கோலத் தாமரைக் கண்ணனெம்மான், மிகும் சோதி மேலறிவார் யவரே. Verse. Within his own sole first-cause of fitting glory, to create the abounding gods and every thing — our Lord, the lotus-eyed of fitting beauty: who are they that can know the full reach of his surpassing radiance? Commentary. (தகும் சீர்) He possesses the auspicious qualities befitting his own divine essential nature (divyātma-svarūpa); the whole universe is fashioned by his mere will (sva-saṅkalpa-kalpita-nikhila-jagat); and He has those beautiful holy eyes befitting his supreme lordship. Is the beauty of the sacred form of such a Lord a thing that anyone can [fully] conceive? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He can create the exalted gods and every thing within His own matchless originating power. Who can know anything higher than the overflowing radiance of our Lord, the lotus-eyed One of such fitting beauty?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The fifth verse declares that He is Lord by virtue of being the lotus-eyed *Puṇḍarīkākṣa*.
+
+**Vyākhyāna:** “Within His own singular first cause, possessed of fitting greatness” refers to His own will (*saṅkalpa*), endowed with the power to create. Another explanation takes “singular first cause” (*taṉi mutal*) to mean primordial matter (*prakṛti*). His divine eyes themselves reveal that He can create the gods who excel in prosperity and every other entity. By their beauty He has graciously won me into His service. This Lord of mine alone is the Supreme Reality (*paratattva*). “Who knows aught above Him?” There is no authoritative means of knowledge (*pramāṇa*) establishing any other superior Lord.
+</details>
 </details>

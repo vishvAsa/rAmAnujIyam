@@ -405,4 +405,40 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மாரி மாறாத தண்ணம்மலை வேங்கடத் தண்ணலை, வாரி மாறாத பைம்பூம் பொழில்சூழ் குருகூர் நகர், காரி மாறன் சடகோபன் சொல்லாயிரத் திப்பத்தால், வேரி மாறாத பூமேலிருப்பாள் வினை தீர்க்குமே. Verse. The Lord of Vēṅkaṭam, the cool, beautiful hill where the rains never fail — by these ten of the thousand words of Māṟaṉ Caṭakōpaṉ, [son] of Kāri, of the city of Kurukūr girt with fresh-flowered groves where the flood [of fertility] never fails — She who dwells upon the [lotus-]flower where the honey-fragrance never fails shall dispel the karma [of the reciters]. Commentary. (மாரி மாறாத) Periya Pirāṭṭi — whose sole enjoyment is the auspicious qualities of the Lord, [his] tender love toward those who resort to him and the rest (bhagavad-āśrita-vātsalyādi-kalyāṇa-guṇaika-bhogā) — shall dispel all the sufferings of those able [to recite] this Tiruvāymoḻi, which sets forth the auspicious qualities, [his] tender love toward those who resort to him and the rest (āśrita-vātsalyādi-kalyāṇa-guṇapratipādaka), of Tiruvēṅkaṭamuṭaiyāṉ — who has, as his divine abode (divya-dhāman), the cool Sacred Hill that destroys the fever of all creatures burnt by the forest-fire of transmigration (saṃsāra-dāvāgni-dagdha-sarva-jantu-santāpa-nāśakara) — so he says.
+
+ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · FOURTH PAT TU · DECADE 6 4.6 — “Tīrppārai yāmiṉi” தீர்ப்பாரை யாம் இனி எங்ஙனம் நாடுதும் Pirāṭṭi, parted from the Lord, has become utterly sunk and fallen into a swoon. Her mother and kinsfolk, thinking it the work of a petty deity (kṣudra-devatā), consult a soothsayer-woman and set about propitiatory rites — liquor, flesh, and the frenzied deity-dance (aṇaṅkāṭutal). Her friend (tōḻi) intervenes, turning them back: this is no petty-deity affliction and these rites are worse than useless; the one cure is to bless the names of the Lord, the King of bounteous Dvārakā, and to resort to the Vedic Śrīvaiṣṇavas.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மாரிமாறாததண்ணம்மலை வேங்கடத்தண்ணலை
+வாரிமாறாதபைம்பூம்பொழில்சூழ் குருகூர்நகர்க்
+காரிமாறன்சடகோபன் சொல்லாயிரத்துஇப்பத்தால்
+வேரிமாறாதபூமேலிருப்பாள் வினைதீர்க்குமே.
+
+**IAST transliteration**
+
+mārimāṟātataṇṇammalai vēṅkaṭattaṇṇalai
+vārimāṟātapaimpūmpoḻilcūḻ kurukūrnakark
+kārimāṟaṉcaṭakōpaṉ collāyirattuippattāl
+vērimāṟātapūmēliruppāḷ viṉaitīrkkumē.
+
+**Verse translation:** Upon the Lord of Veṅkaṭa, the cool mountain of unfailing rain, Kāri Māṟaṉ Caṭakōpaṉ of Kurukūr, encircled by ever-fresh green flowering groves, sang these ten among his thousand words. By these songs the Lady seated upon the ever-fragrant lotus will herself remove karma.
+
+**Commentary — concluding note:** The great Lady, delighted by the wondrous attribute declared in the line “delight to us and to the Lady upon the lotus,” and pleased to have the Āḻvār who recognizes it as her companion, assumes as her responsibility those who learn this decade about that quality. She removes all their suffering and lovingly protects them.
+
+**Commentary — detailed explanation:** “The cool mountain of never-failing rain” is Tirumalai, richly blessed by ceaseless rainfall, which the Lord of Veṅkaṭa has chosen as his divine residence. “The groves that never lack moisture” describe the city of the Āḻvār, enriched by his attainment of the Lord. “Vēri” means fragrance.
+
+*நஞ்சீயர் திருவடிகளே ஶரணம் — Nanjīyar tiruvaṭikaḷē śaraṇam: The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

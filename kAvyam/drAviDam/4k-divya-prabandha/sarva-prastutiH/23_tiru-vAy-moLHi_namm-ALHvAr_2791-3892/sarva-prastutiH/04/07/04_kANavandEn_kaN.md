@@ -281,4 +281,32 @@ See nampiLLai‘s vyAkyAnam.
 - *pENi* … – Can he be seen by those (dhEvathAs) who do not place their feet on the earth? As said in uththara mImAmsA 1.3.25 “*thadhuparyapibAdharAyaNassambhavAth*“, even brahmA et al engage in upAsanam (worship) of lord. pENugai – desiring, which indicates upAsanam. There is greatness of not being seen by even those celestial beings who worship him; How can I, such shameless, ignorant person, lament to see him? AzhwAr considers himself very inferior that when compared to him even brahmA et al (dhEvathAs) appear to be like nithyasUris.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காண வந்தென் கண்முகப்பே தாமரைக் கண்பிறழ, ஆணி செம்பொன் மேனியெந்தாய்! நின்றருளாய் என்றென்று, நாணமில்லாச் சிறுதகையேன் நானிங்கலற்றுவதென், பேணி வானோர் காணமாட்டாப் பீடுடை யப்பனையே? Verse. “O my Father of pure fine-gold body, come, that I may behold [you], and stand [here] graciously before my eyes, your lotus-eyes glancing [in love]!” — [crying] thus, again and again — I, a shameless, mean-natured little one — what [use] is it that I rave here, [crying out] for the majestic Father whom [even] the celestials, [for all their] longing, cannot behold? Commentary. (காண வந்து) “O my Father of pure fine-gold body, coming that I may behold [you], stand graciously before my eyes, your lotus-eyes shining [in love]!” — [crying] thus, again and again — that I, utterly base (atikṣudra), should lie here and rave for the majestic Father, whom even Brahmā and the rest (brahmādi), for [all their] longing, cannot behold — what [shameless thing] is this! What a shameless one (nirlajja) [am I]! — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+காணவந்துஎன்கண்முகப்பே தாமரைக்கண்பிறழ
+ஆணிசெம்பொன்மேனியெந்தாய்! நின்றருளாயென்றென்று
+நாணமில்லாச்சிறுதகையேன் நானிங்கலற்றுவதென்?
+பேணிவானோர்காணமாட்டாப் பீடுடையப்பனையே.
+
+**IAST transliteration**
+
+kāṇavantueṉkaṇmukappē tāmaraikkaṇpiṟaḻa
+āṇicempoṉmēṉiyentāy! niṉṟaruḷāyeṉṟeṉṟu
+nāṇamillācciṟutakaiyēṉ nāṉiṅkalaṟṟuvateṉ?
+pēṇivāṉōrkāṇamāṭṭāp pīṭuṭaiyappaṉaiyē.
+
+**Verse translation:** “Come and stand graciously before my eyes, with lotus eyes shining and your beautiful body like pure red gold, O Father!” Why do I, an insignificant one without shame, remain crying here for the exalted Lord whom even the heavenly ones cannot behold despite their longing?
+
+**Commentary — introductory note:** Brahmā and others, even though they long to see him, cannot behold the all-sovereign Lord. What shamelessness that someone as lowly as I should cry out asking to see him!
+
+**Commentary — detailed explanation:** “Come and appear”: stand before me so that I may see you, your lotus-like eyes glistening and revealing the divine body which enslaved me by its beauty, as flawless as pure red gold. “Stand graciously!” What purpose can there be in this shameful, insignificant man's cries while he remains here upon earth? “Piṟaḻa” may also mean “to shine” rather than “to move.”
+</details>
 </details>

@@ -314,4 +314,32 @@ See nampiLLai‘s vyAkyAnam.
 - *veruvilum* … –  She constantly desires for krishNa’s divine feet whether she is fearful seeing her relatives or she is ignorant while being unconscious. Her state of mind remains the same always. The change is in whether she is being conscious or unconscious. With this, it is established that, for AzhwAr, bhagavath prAvaNyam (attachment to bhagavAn) is that which sustains him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திருவுடை மன்னரைக் காணில் திருமாலைக் கண்டேனே என்னும், உருவுடை வண்ணங்கள் காணில் உலகளந்தான் என்று துள்ளும், கருவுடைத் தேவில்க ளெல்லாம் கடல்வண்ணன் கோயிலே என்னும் வெருவிலும் வீழ்விலும் ஓவாக் கண்ணன் கழல்கள் விரும்புமே. Verse. If she sees kings possessed of majesty (tiru = Śrī), she says, “I have seen Tirumāl!”; if she sees form-bearing [dark, lustrous] hues, she leaps, [crying] “he who measured the world!”; all the sanctums-with-embryo she calls, “the temple of the seahued one!”; whether in terror or in [swooning] collapse, unceasingly she desires the feet of Kaṇṇaṉ. Commentary. (திருவுடை) If she sees kings possessed of majesty (śrīmān), then — since such majesty (śrīmattā) can belong to none but the Lord of all (sarveśvara), the consort of Śrī (śriyaḥ-pati) — taking it firmly that this [king] is [that] consort of Śrī, she says, “I have seen Tirumāl.” If she sees beautiful dark clouds, blue lilies, kāyā-blossoms, [or] the sea, she leaps, [crying] “he who measured the world!” All the sanctums bearing [an image within] (garbha-gṛha) she calls, “the temple of the sea-hued one”; and going and entering there, when it proves not to be he, she sinks down [swooning] and pines. And still, without ceasing, she desires the feet of Kaṇṇaṉ — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+திருவுடைமன்னரைக்காணில்திருமாலைக்கண்டேனேயென்னும்
+உருவுடைவண்ணங்கள்காணில் உலகளந்தானென்றுதுள்ளும்
+கருவுடைத்தேவில்களெல்லாம் கடல்வண்ணன்கோயிலேயென்னும்
+வெருவிலும்வீழ்விலு மோவாக் கண்ணன்கழல்கள்விரும்புமே.
+
+**IAST transliteration**
+
+tiruvuṭaimaṉṉaraikkāṇiltirumālaikkaṇṭēṉēyeṉṉum
+uruvuṭaivaṇṇaṅkaḷkāṇil ulakaḷantāṉeṉṟutuḷḷum
+karuvuṭaittēvilkaḷellām kaṭalvaṇṇaṉkōyilēyeṉṉum
+veruvilumvīḻvilu mōvāk kaṇṇaṉkaḻalkaḷvirumpumē.
+
+**Verse translation:** If she sees kings endowed with fortune, she says, “I have seen Tirumāl!” Seeing things of lovely color she leaps, saying, “He who measured the worlds!” She calls all shrines furnished with images “temples of the ocean-hued Lord.” Whether frightened or fainting, she unceasingly loves Kṛṣṇa's feet.
+
+**Commentary — introductory note:** Even amid the most difficult circumstances, she remains devoted solely to him.
+
+**Commentary — detailed explanation:** Seeing prosperous kings endowed with fortune, she becomes satisfied, thinking, “I have seen the Consort of Śrī.” On seeing things of beautiful hues, such as the *kāyām* flower, she decides that their beauty belongs to the Lord who measured the worlds, and trembles with delight. All temples containing images of deities she calls the ocean-hued Lord’s temples. Whether she is in fear before her relatives or in a state of swooning, her desire for Kṛṣṇa’s feet never ceases.
+</details>
 </details>

@@ -277,4 +277,32 @@ See nampiLLai‘s vyAkyAnam.
 - *kAttElE* – Like dhrushti visham (the poison which kills on seeing it), if AzhwAr sees this world, he will die. Since AzhwAr is requesting emperumAn to hide this world from his vision, it is to be understood that he is not seeing it. But when emperumAn shows the world to him just as he mercifully bestowed faultless knowledge and devotion to AzhwAr, AzhwAr will see it. But how does it match with AzhwAr saying “*ivai enna ulagiyaRkai*” (How sad are these worldly situations!) – due to “parahitham” (well-wishing for others), AzhwAr meditated upon that before; here, AzhwAr is saying “You should make sure that such worldly situations do not touch me”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆயே? இவ்வுலகத்து நிற்பனவும் திரிவனவும் நீயே மற்றொரு பொருளும் இன்றி நீ நின்றமையால், நோயே மூப்பிறப்பிறப்புப் பிணியே யென்றிவை யொழியக், கூயே கொள் அடியேனைக் கொடுவுலகம் காட்டேலே. Verse. Is it not so? — In this world, the standing [things] and the moving [things], you [alone] are; since you stand [as their Self], with no other thing [besides]. That [all] these — disease, old age, birth, death, malady — may cease, call [me] and take me, your servant; do not [make me] behold this cruel world. Commentary. (ஆயே) Though [this world], being of your very self (tvad-ātmaka), is [truly] of the sole savour of subordination to you (tvac-cheṣataika-rasa), [yet it is] devoid of the knowledge that it is of the sole savour of subordination to you (tvac-cheṣataikarasatva-jñāna-rahita), devoid of the knowledge that its sole sorrow is separation from you (tvad-viśleṣaika-duḥkhatva-jñāna-rahita), and [full] of the sufferings of birth, old age, disease, death, and the rest (janma-jarā-vyādhi-maraṇādi-duḥkha) — this evil world I cannot behold with my eye. From here, quickly, draw me, your servant, [out] — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஆயேயிவ்வுலகத்து நிற்பனவுந்திரிவனவும்
+நீயேமற்றொருபொருளு மின்றிநீநின்றமையால்
+நோயேமூப்பிறப்பிறப்புப் பிணியேயென்றிவையொழியக்
+கூயேகொள்ளடியேனைக் கொடுவுலகங்காட்டேலே.
+
+**IAST transliteration**
+
+āyēyivvulakattu niṟpaṉavuntirivaṉavum
+nīyēmaṟṟoruporuḷu miṉṟinīniṉṟamaiyāl
+nōyēmūppiṟappiṟappup piṇiyēyeṉṟivaiyoḻiyak
+kūyēkoḷḷaṭiyēṉaik koṭuvulakaṅkāṭṭēlē.
+
+**Verse translation:** You alone are all that lives rooted or roaming in this world; since there is nothing independent of you and you remain as the Self of all, call and take your servant away from disease, age, birth, death, and their torments. Do not show me this cruel world!
+
+**Commentary — introductory note:** When he does not immediately obtain his desire, he imagines that the Lord might remain silent as though telling him to make the effort himself. All things, however, depend upon the Lord in their essential nature, continuance, and activities. Therefore he must himself find the way and bring the Āḻvār to his feet instead of keeping him in a world turned away from him.
+
+**Commentary — detailed explanation:** There is not a single being capable of independently sustaining life in this world. The essential nature, subsistence, and every activity of things, whether stationary or moving, depend entirely upon you, for you stand as their inner Self. “Āyē” may also be interpreted “O compassionate one!” “Death and birth” can be understood in that order. “Call and take” means simply “call me to yourself.”
+</details>
 </details>

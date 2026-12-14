@@ -373,4 +373,32 @@ Oh you who are kudhrushtis due to being faithful to thAmasa (mode of ignorance) 
 ओ तामस पुराणालनु अनुसरिंचि नम्मे कुदृष्ठुलारा ! ओ जैनुलारा! ओ बौद्दुलारा! ओ वैशेषिकुलारा! वितंड वादनलु चेसेवारा! मीरु पॊंदालनु कॊनि लक्ष्यमुगा पॆट्टुकॊन्न आ भिन्न भिन देवतलु ऎंबॆरुमानुडिकि परतंत्रुलु. समृद्धिगा उन्नलेता वरि पंटलु इटु अटु ऊगुलाडुतू विंजामर वीस्तुन्नट्टुन्न आ तिरुनगरिलो कॊलुवै उन्न सर्वेश्वरुडिनि मीरंदरू स्तुतिंचंडि. इला अनुकोवडंलो ऎटुवंटि अबद्धमु लेदु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இலிங்கத்திட்ட புராணத்தீரும் சமணரும் சாக்கியரும் வலிந்து வாது செய்வீர்களும் மற்று நுந் தெய்வமுமாகி நின்றான் மலிந்து செந்நெல் கவரி வீசும் திருக்குருகூரதனுள், பொலிந்து நின்ற பிரான் கண்டீரொன்றும் பொய்யில்லை போற்றுமினே. Verse. You who abide by the liṅga-Purāṇa, and the Jains (Samaṇar), and the Buddhists (Sākkiyar), and you who forcibly wage disputation, and moreover your [several] deities — [as the inner Self of all these] he stands. In Tirukkurukūr, where the abundant red paddy waves [like] fly-whisks, [there] is the Benefactor who stands resplendent — behold [him]! There is no falsehood at all [in this]; extol [him]! Commentary. (இலிங்கத்திட்ட) You who abide by the Laiṅga-Purāṇa (laiṅga-purāṇaniṣṭha), and those who follow the doctrines of the Buddhists, the Vaiśeṣikas, the Naiyāyikas, the Jains, the Sāṃkhyas, and the Yoga (śākya-aulūkya-akṣapāda-kṣapaṇakakapila-patañjali-matānusārin), and moreover all your deities — [all these] are of the Self of Nārāyaṇa (nārāyaṇātmaka). If [it be asked] “what is the proof (pramāṇa)?” — such sayings as: “the inner Ruler who has entered within, the Self of all folk”; “I, Bhava, and you and all are of the Self of Nārāyaṇa”; “the inner Self of you and of me and of the others called embodied [souls].” Therefore, resort to Him — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+இலிங்கத்திட்டபுராணத்தீரும் சமணரும்சாக்கியரும்
+வலிந்துவாதுசெய்வீர்களும் மற்றுநுந்தெய்வமுமாகிநின்றான்
+மலிந்துசெந்நெல்கவரிவீசும் திருக்குருகூரதனுள்
+பொலிந்துநின்றபிரான்கண்டீர் ஒன்றும்பொய்யில்லைபோற்றுமினே.
+
+**IAST transliteration**
+
+iliṅkattiṭṭapurāṇattīrum camaṇarumcākkiyarum
+valintuvātuceyvīrkaḷum maṟṟununteyvamumākiniṉṟāṉ
+malintucennelkavarivīcum tirukkurukūrataṉuḷ
+polintuniṉṟapirāṉkaṇṭīr oṉṟumpoyyillaipōṟṟumiṉē.
+
+**Verse translation:** You adherents of the Purāṇa glorifying the liṅga, Jains, Buddhists, and all who contend obstinately, together with the gods you worship—he stands as the inner Self of all. Behold the Lord standing resplendent in Kurukūr, where red rice grows so richly that its waving ears seem to fan him. Nothing here is false: praise him!
+
+**Commentary — introductory note:** You followers of the Liṅga Purāṇa, and all the rest, together with your chosen deities, have Nārāyaṇa as your inner Self. Therefore take refuge in him.
+
+**Commentary — detailed explanation:** The Purāṇa that praises the liṅga arose to extol it when a seer's mind was predominated by tamas; its adherents, as also the disputants belonging to Jain and Buddhist doctrines who forcefully sustain their controversies by reasoning, and the deities they acknowledge, are all indwelt by Nārāyaṇa. He stands in sacred Kurukūr, where the rich stalks of red rice sway as though waving ceremonial flywhisks. This is the gloriously manifest Lord (*Polintu Niṉṟa Pirāṉ*), and the declaration contains not the slightest mere exaggeration (*arthavāda*).
+</details>
 </details>

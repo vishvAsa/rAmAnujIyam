@@ -295,4 +295,9 @@ When asked “So, what can be done?” She says,
 - *mAyaththAzhndhEn – ennai en munindhE* – There is benefit only if you show your anger on the one you controls! \[I have already become emperumAn’s property – so you cannot show your anger on me\]
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இழந்த எம்மாமைத் திறத்துப்போன என்னெஞ்சினாரும் அங்கே யொழிந்தார் உழந்தினி யாரைக்கொண்டு என்உசாகோ! ஓதக்கடலொலிபோல! எங்கும் எழுந்த நல்வேதத்தொலி நின்றோங்கு தென்திருப்பேரையில் வீற்றிருந்த முழங்கு சங்கக்கையன் மாயத் தாழ்ந்தேன் அன்னையர்காள்! என்னையென் முனிந்தே. Verse. My dear heart, that went off after [regaining] my lost fair complexion, has [itself] stayed behind there [and comes not back]! Toiling [in vain], with whom, now, am I to take counsel? Sunk am I in the wondrous [beauty] (māyam) of him of the sounding conch in [his] hand, enthroned in Teṉ Tiruppērai, where the sound of the good Veda, risen everywhere like the roar of the surging sea, stands [and] swells high! O mothers! — what [gain] by chiding me? Commentary. (இழந்த) When the mothers chide her, [saying] “Is one to go without pondering (nirūpaṇa) whether it be fitting (yukta) or unfitting (ayukta)?” — [she says:] my dear heart, that went off after [regaining] my lost fair complexion, beholding his beauty, has forgotten me and, not coming [back], stayed behind there. Henceforth, what human end (puruṣārtha) is to be gained by staying here? with whom is what to be pondered? I entered and sank in the flood of the beauty [wherewith] he bore Śrī Pāñcajanya, that sounds so that the un-resorting asuras come to grief and the good immortals come to flourishing — [Śrī Pāñcajanya] of him enthroned in Teṉ Tiruppērai, abounding (samṛddha) with the auspicious sound of the Veda (maṅgaḷa-veda-ghoṣa), like the roar of the surging sea. What profit (prayojana), now, by chiding me? — [so] she speaks, addressing her mothers — so she says.
+</details>
 </details>

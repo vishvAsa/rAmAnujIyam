@@ -252,4 +252,9 @@ See nampiLLai‘s vyAkyAnam.
 - *adiyEnukkum pORRuminE* – You should inform about my purpose too to him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உணர்த்தலூடலுணர்ந்து உடன் மேயும் மடவன்னங்காள்! திணர்த்த வண்டல்கள் மேல் சங்குசேருந் திருவண்வண்டூர் புணர்த்த பூந்தண் துழாய்முடி எம்பெருமானைக் கண்டு புணர்த்த கையினராய் அடியேனுக்கும் போற்றுமினே. Verse. O tender swans that, [after] reconciling [from] the sulking [and] the making-up, feed together! Beholding my Benefactor of the crown [decked] with the beautiful, cool tuḷasī bound [into a garland], [enshrined] in Tiruvaṇvaṇṭūr — where conches gather upon the thick silt-banks — with folded hands, extol [him] for me, [his] servant, too! Commentary. (உணர்த்தல்) [If it be asked,] “and if he does not heed the word we speak for your sake, what [then]?” — Just as you, worshipping [your mates] through the sulking (ūṭal) you have with your cocks, dispelled your [own] sulking, so you too, for my sake, worshipping him, dispel the sulking he has with me, and [only] afterward speak my plight. It needs not so much trouble for you [as this]: he himself is [even now] making [himself] ready to set forth here this very moment — [only] the telling [of it] is what is needed — so she says.
+</details>
 </details>

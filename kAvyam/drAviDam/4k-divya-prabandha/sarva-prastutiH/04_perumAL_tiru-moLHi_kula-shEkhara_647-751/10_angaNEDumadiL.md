@@ -242,6 +242,62 @@ SrIman nArAyaNan incarnated as SrI rAma, in the beautiful city of ayOdhdhi which
 We will take up the second pAsuram of this decad, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அங்கணெடு மதிள் புடை சூழ் அயோத்தியென்னும் அணி நகரத்து உலகனைத்தும் விளக்கும் சோதி  
+வெங்கதிரோன் குலத்துக்கோர் விளக்காய் தோன்றி  
+விண்முழுதும் உயக் கொண்ட வீரன் தன்னைச்  
+செங்கணெடுங் கருமுகிலை யிராமன் தன்னைத்  
+தில்லைநகர்த் திருச்சித்ரகூடந் தன்னுள்  
+எங்கள் தனிமுதல்வனை யெம்பெருமான் தன்னை  
+என்று கொலோ கண் குளிரக் காணு நாளே.
+
+**IAST Transliteration**
+
+aṅkaṇeṭu matiḷ puṭai cūḻ ayōttiyeṉṉum aṇi nakarattu ulakaṉaittum viḷakkum cōti  
+veṅkatirōṉ kulattukkōr viḷakkāy tōṉṟi  
+viṇmuḻutum uyak koṇṭa vīraṉ taṉṉaic  
+ceṅkaṇeṭuṅ karumukilai yirāmaṉ taṉṉait  
+tillainakart tiruccitrakūṭan taṉṉuḷ  
+eṅkaḷ taṉimutalvaṉai yemperumāṉ taṉṉai  
+eṉṟu kolō kaṇ kuḷirak kāṇu nāḷē.
+
+**English Translation of the Pāsuram**
+
+In the ornament of a city called Ayodhyā, encircled on every side by beautiful and lofty ramparts, there appeared, as the peerless lamp of the lineage of the sun with fierce rays, the Supreme Light that illumines all worlds — the Hero who undertook to save the whole celestial world. He is Rāma, the great dark cloud with red eyes; he is our unique First Cause, our Lord. When, within Tirucchitrakūṭam in the city of Tillai, shall I behold him until my eyes are cooled and fulfilled?
+
+**English Translation of the Commentary**
+
+The word-by-word meaning is as follows. Ayodhyā possesses beautiful places and is surrounded on all four sides by tall fortification-walls. It is an ornamental city — indeed an ornament to the world. In that city the One who is the radiance giving illumination to all worlds appeared as the incomparable auspicious lamp of the dynasty of the hot-rayed sun. Having appeared, the great Hero undertook deeds by which the whole celestial world might be delivered. He has red lotus-like eyes and resembles an exceedingly dark rain-cloud. He is “our unique First One,” the founding Lord of our lineage, and he is our Master, Śrī Rāma. He now abides in the divine place called Tirucchitrakūṭam in Tillai. “On what day shall I serve him there, seeing him until my eyes become cool with satisfaction?”
+
+“Ayodhyā”: just as the Lord’s city in Paramapada bears the name Ayodhyā, this earthly city too has borne the ancient name Ayodhyā. Since beauty has already been conveyed by *aṅkaṇ*, “beautiful places,” *aṇi* here may be taken in the stronger sense “ornament”: Ayodhyā is the ornament of the world.
+
+It is preferable to construe “radiance” (*cōti*) as qualifying the “lamp.” All kings of that solar lineage may be called lamps of their dynasty in accordance with the saying:
+
+**Cited Sanskrit**
+
+नाविष्णुः पृथिवीपतिः ।
+
+**IAST**
+
+nāviṣṇuḥ pṛthivīpatiḥ |
+
+**Translation**
+
+“A ruler of the earth is not one in whom Viṣṇu is absent.”
+
+Yet the special glory here is that the Supreme Light himself became the lamp of that lineage.
+
+“Great dark [cloud]”: a cloud becomes intensely dark by taking in the waters that stand in the ocean; so too is Rāma’s dark beauty suggested here.
+
+“Our unique First One” may also mean the One who, being both the material and efficient cause of the universe, is the unique Cause of all. On that interpretation “our” means “the One worshipped by us.”
+
+“Tillai city”: the mountain named Citrakūṭa in the fourth pāsuram of this decade is the Citrakūṭa at which Rāma dwelt during his *vibhava* incarnation. This, however, is **Tirucchitrakūṭam**, the name of the temple in which the Lord permanently abides in arcā-form; the town itself is Tillai. (1)
+</details>
 </details>
 ## ०२ वन्दॆदिर् ताटैकैतन्नुरत्तैक्कीऴि
 
@@ -435,6 +491,62 @@ SrI rAma killed the demon thAtakA, who came with anger and opposed the yAgam, co
 
 Next, we will take up the 3rd pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வந்தெதிர்ந்த தாடகைதன் உரத்தைக் கீறி  
+வருகுருதி பொழிதர வன்கணை யொன்றேவி  
+மந்திரம் கொள் மறை முனிவன் வேள்வி காத்து  
+வல்லரக்கர் உயிருண்ட மைந்தன் காண்மின்  
+செந்தளிர்வாய் மலர் நகைசேர் செழுந்தண் சோலைத்  
+தில்லை நகர்த் திருச்சித்ரகூடந் தன்னுள்  
+அந்தணர்கள் ஒரு மூவாயிரவர் ஏத்த  
+அணிமணியாசனத்திருந்த அம்மான் தானே.
+
+**IAST Transliteration**
+
+vanteṭirnta tāṭakaitaṉ urattaik kīṟi  
+varukuruti poḻitara vaṉkaṇai yoṉṟēvi  
+mantiram koḷ maṟai muṉivaṉ vēḷvi kāttu  
+vallarakkar uyiruṇṭa maintaṉ kāṇmiṉ  
+centaḷirvāy malar nakaicēr ceḻuntaṇ cōlait  
+tillai nakart tiruccitrakūṭan taṉṉuḷ  
+antaṇarkaḷ oru mūvāyiravar ētta  
+aṇimaṇiyācaṉattirunta ammāṉ tāṉē.
+
+**English Translation of the Pāsuram**
+
+Behold that youthful Hero! When Tāṭakā came against him, he discharged a single mighty arrow that tore open her chest and made the gushing blood pour forth. He guarded the sacrifice of the Veda-knowing sage, whose rite was filled with mantras, and consumed the lives of the powerful Rākṣasas. He is that very Lord who sits upon the beautiful jeweled throne in Tirucchitrakūṭam of Tillai, whose luxuriant cool groves are filled with blossoming flowers amid red young shoots, while the unique company of three thousand Brāhmaṇas praises him.
+
+**English Translation of the Commentary**
+
+Tāṭakā came forth and opposed Rāma because he had entered the forest that she claimed as her own. He employed only a single powerful arrow; it split her chest so that the blood welling from it poured forth. Thereafter he came forward to protect the pure sacrifice of Viśvāmitra, the Brahmarṣi, a sacrifice performed by means of Vedic mantras, and he destroyed the lives of the fierce Rākṣasas such as Subāhu. Though still a young prince, he displayed extraordinary prowess.
+
+The Lord thus described is to be seen at Tirucchitrakūṭam in Tillai. There the cool, flourishing groves possess red tender shoots among which flowers open as though smiling. Three thousand Brāhmaṇas praise him, and he sits majestically upon a beautiful, jewel-made lion-throne.
+
+In *urattaik kīṟi*, “tearing the chest,” *kīṟi* may be understood as an adjectival form with an *-i* ending carrying an agentive sense, qualifying the arrow: “a chest-rending arrow.” Otherwise it may be a modified participial form for *kīṟa*, “so as to tear.”
+
+“*Mantiram koḷ maṟai*” may mean “the sacrifice carried out through the Veda that contains all mantras.” It can also be connected with the sage: Viśvāmitra was a sage qualified to receive and possess the Bala, Atibala, and weapon-mantras. Calling him a “Vedic sage” indicates not merely that he was a Rājarṣi but that he had attained the status of a Brahmarṣi. Thus, although he himself possessed great power, he did not undertake the combat; the protection of the sacrifice was entrusted to Rāma.
+
+“*Maintaṉ*,” “the youthful hero,” emphasizes that he showed such strength while still a boy. The commentary recalls the Rāmāyaṇa description:
+
+**Cited Sanskrit**
+
+बालो द्वादश वर्षोऽयं … अजातव्यञ्जनः श्रीमान् ।
+
+**IAST**
+
+bālo dvādaśa varṣo 'yaṃ … ajātavyañjanaḥ śrīmān |
+
+**Translation**
+
+“This boy is twelve years old … the auspicious one has not yet even developed the marks of manhood.”
+
+The point is precisely that such mighty exploits were performed while he was still a young prince. (2)
 </details>
 </details>
 ## ०३ शॆव्वरि नऱ्
@@ -633,6 +745,64 @@ SrI rAma broke the bow of Sivan, who rides an angry bull, in order to marry sIth
 We will next take up the 4th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having first worshipped the Lord of Śrīraṅgam and then, in the earlier Tirumoḻis, worshipped the devotees of the Lord of Śrīraṅgam, Kulacēkara follows the same movement here. He continues the events of the Bālakāṇḍa, worships Rāma, and then declares that he worships the very feet of those who worship Rāma.
+
+**Tamil Mūlam**
+
+செவ்வரி நற் கரு நெடுங்கண் சீதைக்காகிச்  
+சினவிடையோன் சிலையறுத்து மழுவாளேந்தி  
+வெவ்வரி நற்சிலை வாங்கி வென்றி கொண்டு  
+வேல்வேந்தர் பகைதடிந்த வீரன் தன்னைத்  
+தெவ்வரஞ்சு நெடும்புரிசை யுயர்ந்த பாங்கர்த்  
+தில்லைநகர்த் திருச்சித்ரகூடந்தன்னுள்  
+எவ்வரி வெஞ்சிலைத் தடக்கை இராமன் தன்னை  
+இறைஞ்சுவார் இணையடியே யிரைஞ்சினேனே.
+
+**IAST Transliteration**
+
+cevvari naṟ karu neṭuṅkaṇ cītaikkākic  
+ciṉaviṭaiyōṉ cilaiyaṟuttu maḻuvāḷēnti  
+vevvari naṟcilai vāṅki veṉṟi koṇṭu  
+vēlvēntar pakaitaṭinta vīraṉ taṉṉait  
+tevvarañcu neṭumpuricai yuyarnta pāṅkart  
+tillainakart tiruccitrakūṭantaṉṉuḷ  
+evvari veñcilait taṭakkai irāmaṉ taṉṉai  
+iṟaiñcuvār iṇaiyaṭiyē yiraiñciṉēṉē.
+
+**English Translation of the Pāsuram**
+
+For Sītā, whose long, lovely dark eyes bear beautiful red lines, he broke the bow of the wrathful Bull-rider; then, confronting the axe-bearer, he took the fierce and excellent great bow from him and gained victory, and this Hero destroyed the hostility of weapon-bearing kings. In Tirucchitrakūṭam of Tillai, beside the lofty ramparts that make enemies tremble, dwells Rāma, whose broad hand holds the terrible bow fashioned for the setting of arrows. I have bowed to the pair of feet of those who bow to him.
+
+**English Translation of the Commentary**
+
+The opening phrase describes Sītā as possessing beautiful, dark, elongated eyes marked with red lines. Rāma became deeply engaged with her, broke the bow of Rudra, the Lord who has the fierce bull as his mount, and then faced Paraśurāma, the bearer of the axe. From him he took the formidable and excellent bow, achieved victory, and destroyed the hostility of the spear-bearing and weapon-bearing kings. That great Hero is Rāma, who at Tirucchitrakūṭam carries in his broad hand the fierce Kodaṇḍa suited to the setting and discharge of arrows. The Āḻvār says: “I worship only the paired feet of those who worship that Rāma.”
+
+The reading is *cītaikku āki*, “becoming [engaged] for Sītā,” and the earlier commentators too have *āki*, not merely *āka*. Their explanation is that he was “captivated by the beauty of the eyes described as *asitekṣaṇā*, ‘the dark-eyed one.’”
+
+“*Vevvari naṟcilai*”: an alternative division takes *ari* as Hari, giving “the excellent bow belonging to Hari — Viṣṇu.” The word *nal*, “excellent,” would then indicate the superiority of this Viṣṇu-bow as Paraśurāma himself explained it, in contrast to the bow of Śiva.
+
+*Tevvar* means enemies; *tevvu* is hostility. *Pāṅkar* can mean a side or a place. It may refer to the positions constructed atop the fortification-walls for the convenient placement of weapons and other defensive equipment; alternatively the phrase can simply mean that the city possesses both walls and lofty upper structures.
+
+There is no serious doubt that the transmitted reading is *evvari veñcilai*. It has the same sense as the earlier phrase “*ēvari veñcilai valavā*” (8.10): the bow is configured for fitting an arrow to it. This is what is illustrated by the Sanskrit expression cited in the commentary, transmitted here as:
+
+**Cited Sanskrit**
+
+अवष्टभ्य … धनुः ।
+
+**IAST**
+
+avaṣṭabhya … dhanuḥ |
+
+**Translation**
+
+“Having firmly taken hold of the bow …”
+
+Some, following an explanation “which cannot be subdued or controlled by another,” propose the reading *evvaru*. They derive *ēvu aru* → *evaru* → *evvaru*, comparing the phonetic alteration by which *evari* is read as *evvari* in the principal reading. (3)
+</details>
 </details>
 ## ०४ तॊत्तलर् पूञ्जुरिकुऴल्
 
@@ -830,6 +1000,50 @@ SrI rAma had to leave the ancient kingdom of ayOdhdhi and go to the forest, in l
 
 We will take up the 5th pAsuram of this decad, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The events of the Ayodhyākāṇḍa are now narrated.
+
+**Tamil Mūlam**
+
+தொத்தலர் பூஞ்சுரிகுழல் கைகேசி சொல்லால்  
+தொன்னகரம் துறந்து துறைக் கங்கை தன்னைப்  
+பத்தியுடைக் குகன் கடத்த வனம் போய்ப் புக்குப்  
+பரதனுக்குப் பாதுகமும் அரசுமீந்து  
+சித்திரகூடத்திருந்தான் தன்னையின்று  
+தில்லைநகர்த் திருச்சித்ரகூடந்தன்னுள்  
+எத்தனையும் கண்குளிரக் காணப்பெற்ற  
+இருநிலத்தார்க்கு இமையவர் நேரொவ்வார் தாமே.
+
+**IAST Transliteration**
+
+tottalar pūñcurikuḻal kaikēci collāl  
+toṉṉakaram tuṟantu tuṟaik kaṅkai taṉṉaip  
+pattiyuṭaik kukaṉ kaṭatta vaṉam pōyp pukkup  
+parataṉukkup pātukamum aracumīntu  
+cittirakūṭattiruntāṉ taṉṉaiyiṉṟu  
+tillainakart tiruccitrakūṭantaṉṉuḷ  
+ettaṉaiyum kaṇkuḷirak kāṇappeṟṟa  
+irunilattārkku imaiyavar nērovvār tāmē.
+
+**English Translation of the Pāsuram**
+
+By the word of Kaikeyī, whose curling hair was adorned with clustered blossoms, he abandoned the ancient capital. Devoted Guha conveyed him across the river Gaṅgā; he entered the forest and dwelt at Citrakūṭa, entrusting to Bharata both his sandals and the kingdom. Those upon this great earth who today obtain even the slightest sight of that very Rāma, until their eyes are cooled, cannot be equalled even by the immortals who never blink and ever behold the Lord — for now he is within Tirucchitrakūṭam in Tillai.
+
+**English Translation of the Commentary**
+
+Kaikeyī is described as having curled hair adorned with flowers blooming in clusters. In accordance with her command Rāma abandoned the ancient capital and its kingship. Guha, the devoted king of the hunters, conveyed him across the Gaṅgā by boat. Rāma then went into the forest and entered the mountain Citrakūṭa. He gave Bharata his sandals and, through them, entrusted the kingdom itself to him, while he remained there without returning to Ayodhyā.
+
+Today that same Rāma is present within Tirucchitrakūṭam at Tillai. Those dwelling upon this broad earth who receive even a small measure of his sight, enough for their eyes to become cool with delight, possess a fortune that even the *imaiyavar* — the unblinking Nityasūris who always behold the Lord — cannot equal.
+
+“*Tuṟaik kaṅgai*”: one should not object that when one crosses the whole Gaṅgā it is inappropriate to say that one crossed merely a “ford.” Here *tuṟai* itself has the sense of “river.” Thus Yāmunācārya is called *Yamunaittuṟaivar*, “the Lord of the Yamunā-river.” The placement of *tuṟai* before “Gaṅgā” is therefore unobjectionable.
+
+Some connect *ettaṉaiyum* with “eyes becoming cool,” taking it to mean “until they are thoroughly cooled.” Others join it to the end of the sentence: “however much [the gods may see], they do not become equal.” In the word-by-word explanation it has been connected in a way suited to *imaiyavar*.
+
+Why should earthly worshippers be superior to Nityasūris who see him always? Periyavāccāṉ Piḷḷai explains: “These people have objects other than him available to their eyes, yet they abandon those and choose to see him; for those [Nityasūris], seeing him is simply their very way of life.” The special merit lies in turning away from alternatives and choosing the Lord alone. (4)
 </details>
 </details>
 ## ०५ वलिवणक्कुवरैनॆडुन्दोळ् विरादैक्कॊन्ऱु
@@ -1032,6 +1246,66 @@ SrI rAma killed demon virAdha, whose shoulders were like mountains and whose str
 We will next take up the 6th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+This pāsuram narrates the first portion of the Araṇyakāṇḍa.
+
+**Tamil Mūlam**
+
+வலிவணக்கு வரை நெடுந்தோள் விராதைக் கொன்று  
+வண்தமிழ் மாமுனி கொடுத்த வரிவில் வாங்கிக்  
+கலைவணக்கு நோக்கரக்கி மூக்கை நீக்கிக்  
+கரனோடு தூடணன்தன் உயிரை வாங்கிச்  
+சிலைவணக்கி மான்மறிய எய்தான் தன்னைத்  
+தில்லைநகர்த் திருச்சித்ரகூடந்தன்னுள்  
+தலை வணக்கிக் கைகூப்பி ஏத்தவல்லார்  
+திரிதலால், தவமுடைத்துத் தரணிதானே.
+
+**IAST Transliteration**
+
+valivaṇakku varai neṭuntōḷ virātaik koṉṟu  
+vaṇtamiḻ māmuṉi koṭutta varivil vāṅkik  
+kalaivaṇakku nōkkarakki mūkkai nīkkik  
+karaṉōṭu tūṭaṇaṉtaṉ uyirai vāṅkic  
+cilaivaṇakki māṉmaṟiya eytāṉ taṉṉait  
+tillainakart tiruccitrakūṭantaṉṉuḷ  
+talai vaṇakkik kaikūppi ēttavallār  
+tiritalāl, tavamuṭaittut taraṇitāṉē.
+
+**English Translation of the Pāsuram**
+
+He killed Virādha, whose mountain-high shoulders subdued the strength of adversaries; he received the firm bow given by the great sage who generously fostered Tamil; he caused the nose to be removed from the demoness whose glance humbled the deer; he took the lives of Khara, Dūṣaṇa, and their host; and, bending his bow, he shot so that the deceptive deer died. Because those capable of bowing their heads, joining their hands, and praising that Rāma at Tirucchitrakūṭam of Tillai roam upon it, this earth itself is indeed possessed of great austerity-earned fortune.
+
+**English Translation of the Commentary**
+
+Virādha had shoulders like lofty mountains, capable of bringing down the strength of his opponents. Rāma killed him. He then accepted the strong Vaiṣṇava bow offered by the great sage Agastya, the generous sage famed for having established a grammar for refined Tamil. Śūrpaṇakhā came in the form of a beautiful woman; her glance was said to put even the deer to shame. Rāma had her nose cut off, destroyed the lives of Khara, Dūṣaṇa, and their companions, and afterward bent his bow and shot the arrow that killed Mārīca when he had taken the form of the golden deer.
+
+Those great persons who are capable of going to Tirucchitrakūṭam, bowing their heads, joining their hands in *añjali*, and praising this Rāma move about upon the earth. Merely because such persons walk upon her, the whole earth has become one possessed of the fruit of great austerity — that is, the earth has attained the condition of bringing its creatures to blessedness.
+
+Virādha first carried Sītā away and afterward lifted Rāma and Lakṣmaṇa upon his shoulders and ran. The pāsuram therefore specifically describes the magnitude and power of his shoulders.
+
+“Generous Tamil”: Agastya understood that the Lord, through a fresh manifestation of the ten avatāras, would protect the world by giving the Tamil *aruḷicceyal*; recognizing thereby that the southern language too, like Sanskrit, deserved reverent cultivation, the sage himself composed its grammar and remained established in the Tamil land. Hence he is the generous great sage associated with Tamil.
+
+He is called “great sage” also because of his extraordinary deeds: the episode of Tāṭakā’s curse, restraining the Vindhya mountain, destroying Vātāpi, drinking the vast ocean as though taking *ācamana*, and being surrounded by an immeasurable circle of disciples.
+
+“The glance that humbles the deer”: this is said because the Rākṣasī Śūrpaṇakhā approached in the assumed form of a beautiful woman. In reality her eyes are described as resembling a fiery wheel or burning brand. The commentary recalls the transmitted Rāmāyaṇa expression:
+
+**Cited Sanskrit**
+
+इत्युक्त्वा मृगशावाक्षीम् अलातसदृशेक्षणा …
+
+**IAST**
+
+ity uktvā mṛgaśāvākṣīm alātasadṛśekṣaṇā …
+
+**Translation**
+
+“Having spoken thus to the doe-eyed lady, she whose own eyes resembled a burning firebrand …”
+
+Thus the poetic praise of her “deer-humbling glance” belongs to the attractive form she had assumed, not to her actual demonic appearance. (5)
+</details>
 </details>
 ## ०६ तनमरुवुवैतेहिपिरियलुऱ्ऱु त्तळर्
 
@@ -1216,6 +1490,110 @@ SrI rAma became mentally fatigued after separating from sIthAp pirAtti, who was 
 Next, we will take up the 7th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The narrative now moves to the Kiṣkindhākāṇḍa.
+
+**Tamil Mūlam**
+
+தனமருவு வைதேகி பிரியலுற்றுத்  
+தளர்வெய்திச் சடாயுவை வைகுந்தத்தேற்றி  
+வனமருவு கவியரசன் காதல் கொண்டு  
+வாலியைக் கொன்று இலங்கை நகர் அரக்கர் கோமான்  
+சினமடங்க மாருதியால் சுடுவித்தானைத்  
+தில்லைநகர்த் திருச்சித்ரகூடந்தன்னுள்  
+இனிதமர்ந்த வம்மானை இராமன் தன்னை  
+ஏத்துவார் இணையடியே ஏத்தினேனே.
+
+**IAST Transliteration**
+
+taṉamaruvu vaitēki piriyaluṟṟut  
+taḷarveytic caṭāyuvai vaikuntattēṟṟi  
+vaṉamaruvu kaviyaracaṉ kātal koṇṭu  
+vāliyaik koṉṟu ilaṅkai nakar arakkar kōmāṉ  
+ciṉamaṭaṅka mārutiyāl cuṭuvittāṉait  
+tillainakart tiruccitrakūṭantaṉṉuḷ  
+iṉitamarnta vammāṉai irāmaṉ taṉṉai  
+ēttuvār iṇaiyaṭiyē ēttiṉēṉē.
+
+**English Translation of the Pāsuram**
+
+Separated from Vaidehī, the treasure who belonged inseparably to him, he became weak with grief; yet he raised Jaṭāyu to Vaikuṇṭha. He accepted the friendship of the monkey-king who dwelt in the forest, killed Vāli, and, through Māruti, caused the city of Laṅkā to be burned so that the wrath of the Rākṣasa-king might be brought low. I praise only the pair of feet of those who praise that Rāma, that Lord who now dwells sweetly in Tirucchitrakūṭam of Tillai.
+
+**English Translation of the Commentary**
+
+“*Taṉam maruvu Vaidehī*” admits several interpretations. First, *taṉam* may refer to the breasts: Vaidehī, Sītā, possessed a beauty of form that made separation from her unbearable. Rāma was separated from her and became weakened by grief. The earlier commentary’s sense — “the Lady from whom separation was impossible because of the beauty of the expanse of her breasts” — may be illustrated by Rāma’s lament, transmitted here as:
+
+**Cited Sanskrit**
+
+तौ लोहितस्य प्रियदर्शनस्य सदोचितावुत्तमचन्दनस्य ।  
+वृत्तौ स्तनौ शोणितपङ्कदिग्धौ नूनं प्रियाया मम … ॥
+
+**IAST**
+
+tau lohitasya priyadarśanasya sadocitāv uttamacandanasya |  
+vṛttau stanau śoṇitapaṅkadigdhau nūnaṃ priyāyā mama … ||
+
+**Translation**
+
+“Those two rounded breasts of my beloved, so lovely to behold and always accustomed to the finest sandal-paste — surely now they are smeared with the mire of blood …”
+
+The citation is invoked to show the intensity of Rāma’s anguish in separation.
+
+Others take *taṉam* as “wealth.” On that reading Sītā herself is the wealth surpassing every other wealth, in accordance with the saying:
+
+**Cited Sanskrit**
+
+राज्यं वा त्रिषु लोकेषु सीता वा जनकात्मजा ।  
+त्रैलोक्यराज्यं सकलं सीतायाः नाप्नुयात् कलाम् ॥
+
+**IAST**
+
+rājyaṃ vā triṣu lokeṣu sītā vā janakātmajā |  
+trailokyarājyaṃ sakalaṃ sītāyā nāpnuyāt kalām ||
+
+**Translation**
+
+“Set on one side sovereignty over the three worlds, and on the other Sītā, Janaka’s daughter: the entire kingship of the three worlds does not attain even a fraction of Sītā.”
+
+A still subtler interpretation takes *maruvu taṉam* as “the treasure ever abiding [on him]”: Śrī is inseparably present on Viṣṇu’s chest, as expressed in the formula:
+
+**Cited Sanskrit**
+
+विष्णोः श्रीरनपायिनी ।
+
+**IAST**
+
+viṣṇoḥ śrīr anapāyinī |
+
+**Translation**
+
+“Śrī is never separated from Viṣṇu.”
+
+Then “the separation of Vaidehī” means the apparent separation of the particular Sītā-form of the Goddess. Though that form was spatially separated during the episode, in truth Śrī never ceases to abide with the Lord.
+
+Rāma became exhausted with grief, yet in that very state he raised Jaṭāyu — a bird who had sacrificed his life in service — to Vaikuṇṭha solely by his grace. The juxtaposition is astonishing: he stands within the apparent limitations of human nature and suffers helplessly in separation, while at that same moment displaying a superhuman act by granting the supreme state to an animal. Following precisely this wonder, Kūreśa expressed the idea in a Sanskrit verse transmitted by the commentary:
+
+**Cited Sanskrit**
+
+अक्षुण्णयोगपथमर्हत्तं जटायुं तिर्यञ्चमेव बत मोक्षपथे नियोक्तुम् ।  
+शक्नोषि वेत्थ च यदा स तदा त्वं देवीमवाप्तुमनलं व्यथितो विचिन्वन् ॥
+
+**IAST**
+
+akṣuṇṇayogapatham arhantaṃ jaṭāyuṃ tiryañcam eva bata mokṣapathe niyoktum |  
+śaknoṣi vettha ca yadā sa tadā tvaṃ devīm avāptum analaṃ vyathito vicinvan ||
+
+**Translation**
+
+“Wonderful indeed: you are able to place Jaṭāyu, though born as an animal, upon the path to liberation without requiring the ordinary course of yoga; yet at that very time, distressed, you wander searching as though unable to attain the Goddess.”
+
+The wording of the transmitted citation is imperfect in the transcript, but the commentary’s theological point is unambiguous: the simultaneous manifestation of human grief and transcendent saving power is itself a marvel of the avatāra.
+
+Rāma then received the friendship (*mitrabhāva*) of Sugrīva, the monkey-king dwelling near the forest of Ṛśyamūka, killed the sinful Vāli, and through Hanumān caused Laṅkā to be burned with the fire the Rākṣasas themselves had placed upon Hanumān’s tail, thereby humbling the rage of their king Rāvaṇa. The Rāma who accomplished these acts now dwells with even greater delight at southern Tirucchitrakūṭam. Kulacēkara again refuses to stop at direct devotion to the Lord: “I praise the pair of feet of those who praise him.” (6)
+</details>
 </details>
 ## ०७ कुरैकडलैयडलम् पाल्
 
@@ -1399,6 +1777,44 @@ SrI rAma built a bridge on the ocean, which roars, by shooting a harsh arrow and
 Next, we will take up the 8th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+குரைகடலை யடலம்பால் மறுகவெய்து  
+குலைகட்டி மறுகரையை யதனாலேறி  
+எரிநெடுவேல் அரக்கரொடும் இலங்கை வேந்தன்  
+இன்னுயிர் கொண்டு, அவன் தம்பிக்கு அரசுமீந்து  
+திருமகளோடினிதமர்ந்த செல்வன் தன்னைத்  
+தில்லைநகர்த் திருச்சித்ரகூடந்தன்னுள்  
+அரசமர்ந்தான் அடி சூடுமரசையல்லால்  
+அரசாக எண்ணேன் மற்றரசுதானே.
+
+**IAST Transliteration**
+
+kuraikaṭalai yaṭalampāl maṟukaveytu  
+kulaikaṭṭi maṟukaraiyai yataṉālēṟi  
+erineṭuvēl arakkaroṭum ilaṅkai vēntaṉ  
+iṉṉuyir koṇṭu, avaṉ tampikku aracumīntu  
+tirumakaḷōṭiṉitamarnta celvaṉ taṉṉait  
+tillainakart tiruccitrakūṭantaṉṉuḷ  
+aracamarntāṉ aṭi cūṭumaracaiyallāl  
+aracāka eṇṇēṉ maṟṟaracutāṉē.
+
+**English Translation of the Pāsuram**
+
+With his deadly arrow he made the roaring ocean tremble; he built the causeway, crossed by it to the farther shore, and took the dear life of the king of Laṅkā together with the Rākṣasas who bore long, fiery spears. He then bestowed the kingdom upon Rāvaṇa’s younger brother and joyfully reunited with Śrī. That wealthy Lord now reigns in Tirucchitrakūṭam of Tillai. Apart from the sovereignty that consists in wearing his feet upon my head, I will never regard any other kingship as kingship at all.
+
+**English Translation of the Commentary**
+
+Rāma distressed the roaring ocean with an arrow whose power was to destroy. He caused the sea to tremble, constructed the *kulai* — the artificial embankment or bridge — and by that causeway reached the southern shore. He killed the Rākṣasas equipped with long spears that burned their enemies and took away the precious life of Rāvaṇa, king of Laṅkā. He then granted the Rākṣasa kingdom to Rāvaṇa’s younger brother Vibhīṣaṇa and joyfully reunited with Sītā, Śrī herself.
+
+That Lord, the possessor of Śrī, now exercises his kingship at Tirucchitrakūṭam in Tillai. Kulacēkara, himself a king, declares: “I recognize as sovereignty only that sovereignty which consists in bearing the feet of this Lord upon my head. Any other royal dominion I do not count as kingship at all.”
+
+*Kul(ai)* means an artificial bank or causeway — here, the bridge across the sea. At “*celvaṉ taṉṉai*,” the accusative ending may function metrically; alternatively *celvaṉ taṉ* can be joined directly to *aṭi*, “the feet of that wealthy Lord.” “He who is established in kingship” then qualifies *celvaṉ*. The grammatical possibilities do not change the theological force: Kulacēkara’s true crown is the Lord’s feet. (7)
+</details>
 </details>
 ## ०८ अम्बॊनॆडु मणिमाडवयोत्तियॆय्दि
 
@@ -1575,6 +1991,66 @@ After reaching ayOdhdhi which had beautiful and distinguished mansions decorated
 We will take up the 9th pAsuram of this decad, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The narrative now takes up events told in the Uttarakāṇḍa.
+
+**Tamil Mūlam**
+
+அம்பொனெடு மணிமாட வயோத்தி யெய்தி  
+அரசெய்தி அகத்தியன் வாய்த் தான் முன் கொன்றான் தன்  
+பெருந்தோல் கதை கேட்டு மிதிலைச் செல்வி  
+உலகுய்யத் திருவயிறு வாய்த்த மக்கள்  
+செம்பவளத்திரள் வாய்த் தன் சரிதை கேட்டான்  
+தில்லைநகர்த் திருச்சித்ரகூடந்தன்னுள்  
+எம்பெருமான் தன் சரிதை செவியால் கண்ணால்  
+பருகுவோம், இன்னமுதம் மதியோமொன்றே.
+
+**IAST Transliteration**
+
+ampoṉeṭu maṇimāṭa vayōtti yeyti  
+araceyti akattiyaṉ vāyt tāṉ muṉ koṉṟāṉ taṉ  
+peruntōl katai kēṭṭu mitilaic celvi  
+ulakuyyat tiruvayiṟu vāytta makkaḷ  
+cempavaḷattiraḷ vāyt taṉ caritai kēṭṭāṉ  
+tillainakart tiruccitrakūṭantaṉṉuḷ  
+emperumāṉ taṉ caritai ceviyāl kaṇṇāl  
+parukuvōm, iṉṉamutam matiyōmoṉṟē.
+
+**English Translation of the Pāsuram**
+
+He reached Ayodhyā with its lofty jeweled mansions of beautiful gold and assumed the kingdom. From the mouth of Agastya he heard the great ancient story of the one whom he had earlier slain; and from the coral-red clustered mouths of the sons born from the sacred womb of the princess of Mithilā for the salvation of the world, he heard his own history. We who, in Tirucchitrakūṭam of Tillai, drink through ear and eye the history of that Rāma, our Lord, do not value even the sweet nectar of the gods as anything at all.
+
+**English Translation of the Commentary**
+
+Rāma returned to sacred Ayodhyā, a city filled with tall mansions fashioned with beautiful gold and jewels, and took up the kingship. While he sat upon the throne, the great sage Agastya came to see him and narrated the ancient history of Rāvaṇa, whom Rāma had already slain: his birth, his austerities, his oppression of the worlds, and the other events of his earlier life.
+
+Later, in the course of time, the princess of Mithilā, Sītā, bore from her sacred womb the children Kuśa and Lava for the welfare and uplift of the world. From their mouths, like clusters of red coral, Rāma himself heard his own history — the Śrīmad Rāmāyaṇa.
+
+The Uttarakāṇḍa contains many events, but the pāsuram selects two as principal: the account of Rāvaṇa’s former history and the episode in which Kuśa and Lava learned and recited the story of Rāma himself.
+
+“We drink his history with ear and eye”: the principal experiences are hearing the Śrīmad Rāmāyaṇa and beholding Rāma with one’s own eyes at Tirucchitrakūṭam. There is also another sense: when Kulacēkara heard the Rāmāyaṇa with his ears, he experienced it as vividly as though he were seeing it with his eyes. The Śrīmad Rāmāyaṇa itself is a poem that presents those past events as though placed directly before the eyes. When Śatrughna heard the poem at Vālmīki’s āśrama, the tradition recalls the remark:
+
+**Cited Sanskrit**
+
+चिरनिर्वृत्तमप्येतत् प्रत्यक्षमिव दर्शितम् ।
+
+**IAST**
+
+ciranirvṛttam apy etat pratyakṣam iva darśitam |
+
+**Translation**
+
+“Though this occurred long ago, it has been shown as though directly present before the eyes.”
+
+It is likewise well known that when Kulacēkara listened to the Rāmāyaṇa he experienced the narrated events as if actually seeing them.
+
+“We do not value even sweet nectar”: Rāmāyaṇa-nectar is more enjoyable than the nectar drunk by the gods. There is also a doctrinal implication. Those who truly drink the Śrīmad Rāmāyaṇa hold the supreme goal in their hands; they therefore have no need to wander within saṃsāra by seeking residence in the worlds of the gods. The reading accepted by the earlier commentators is *matiyōm oṉṟē* — “we do not regard [that nectar] as anything.” Compare their succinct saying: “We do not reckon as anything the nectar enjoyed by the class of gods.”
+
+As in the preceding pāsuram, some read *aṉṟē* instead. Then *aṉṟē* may mean “at that very time”; some also understand it rhetorically as “is it not so?” (8)
+</details>
 </details>
 ## ०९ शॆऱितवच्चम् पुहन्
 
@@ -1748,6 +2224,82 @@ When a person by name jambukan, born in a lowly family, was carrying out a penan
 Next, we will take up the 10th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The events of the Uttarakāṇḍa are not presented here in precisely the order in which they occur there. In the preceding pāsuram, when the Āḻvār mentioned Rāma hearing the story of Rāvaṇa, he also immediately mentioned his hearing the Rāmāyaṇa; but that recitation by Kuśa and Lava occurred after the killing of Lavaṇa. Likewise, in the present pāsuram the destruction of Lavaṇa, though chronologically earlier, is mentioned only after other events. Having already given the principal matters in the preceding pāsuram, Kulacēkara here mentions additional Uttarakāṇḍa episodes.
+
+**Tamil Mūlam**
+
+செறிதவச்சம்புகன் தன்னைச் சென்று கொன்று  
+செழுமறையோனுயிர் மீட்டுத் தவத்தோனீந்த  
+நிறைமணிப்பூணணியும் கொண்டு, இலவணன் தன்னைத்  
+தம்பியால் வானேற்றி, முனிவன் வேண்டத்  
+திறல் விளங்கும் இலக்குமனைப் பிரிந்தான் தன்னைத்  
+தில்லைநகர்த் திருச்சித்ரகூடந்தன்னுள்  
+உறைவானை, மறவாத உள்ளம் தன்னையுடையோம்  
+மற்றுறு துயரம் அடையோமன்றே.
+
+**IAST Transliteration**
+
+ceṟitavaccampukaṉ taṉṉaic ceṉṟu koṉṟu  
+ceḻumaṟaiyōṉuyir mīṭṭut tavattōṉīnta  
+niṟaimaṇippūṇaṇiyum koṇṭu, ilavaṇaṉ taṉṉait  
+tampiyāl vāṉēṟṟi, muṉivaṉ vēṇṭat  
+tiṟal viḷaṅkum ilakkumaṉaip pirintāṉ taṉṉait  
+tillainakart tiruccitrakūṭantaṉṉuḷ  
+uṟaivāṉai, maṟavāta uḷḷam taṉṉaiyuṭaiyōm  
+maṟṟuṟu tuyaram aṭaiyōmaṉṟē.
+
+**English Translation of the Pāsuram**
+
+He went and killed Śambūka, who was engaged in intense austerity, and restored the life of the Brāhmaṇa boy rich in Vedic learning. He accepted the jewel-ornament of inexhaustible abundance given by the ascetic; through his younger brother he sent Lavaṇa to the celestial realm of fallen warriors; and, when the sage demanded immediate audience, he parted from mighty Lakṣmaṇa. That Rāma now dwells in Tirucchitrakūṭam of Tillai. We possess minds that never forget him; surely we shall not hereafter attain any other approaching sorrow.
+
+**English Translation of the Commentary**
+
+Śambūka, a Śūdra, was performing severe austerity. Rāma went south to the northern side of the lake by Mount Śaivala and beheaded him. He thereby restored to life the Brāhmaṇa boy who was especially proficient in reciting the Veda. According to the social-temporal rule presupposed by the Uttarakāṇḍa narrative, austerity of this kind by a Śūdra is appropriate in the Kali age but not in the earlier ages; hence Śambūka’s undertaking was treated as a violation of the kingly order, through which the Brāhmaṇa child had suffered premature death. Rāma killed Śambūka and the child revived. The commentary is explaining the narrative exactly as transmitted in this source.
+
+Rāma also received from the ascetic Agastya, who offered it with affection at his āśrama, a jeweled ornament possessing the power of inexhaustible giving. The commentary cites the description:
+
+**Cited Sanskrit**
+
+इदं तावत् सुवर्णं च धनं वस्त्राणि च द्विज ।  
+भक्ष्यं भोज्यं च बह्वर्पे ददात्याभरणानि च ॥
+
+**IAST**
+
+idaṃ tāvat suvarṇaṃ ca dhanaṃ vastrāṇi ca dvija |  
+bhakṣyaṃ bhojyaṃ ca bahv arpe dadāty ābharaṇāni ca ||
+
+**Translation**
+
+“This ornament bestows gold, wealth, garments, food to be eaten and enjoyed, and many other objects, O Brāhmaṇa.”
+
+The transcript of the cited verse is somewhat corrupt, but this is the sense for which Uttamūr invokes it: the ornament can provide many kinds of objects.
+
+Rāma caused Lavaṇāsura, who dwelt near the Yamunā, to be slain by his younger brother Śatrughna — literally, “sent to the sky,” that is, to the warrior’s heaven. Later came the separation from Lakṣmaṇa. Kāla was speaking privately with Rāma under a pledge that anyone who entered or witnessed the confidential meeting would have to be put to death. At that very time the sage Durvāsas arrived and demanded immediate admission, threatening to curse the entire city if he were not allowed to enter. Lakṣmaṇa resolved to protect both the city and Rāma. Though he himself was forbidden to intrude, he entered the place of conversation and informed Rāma that the enraged Durvāsas had come.
+
+By the terms of the pledge Rāma would therefore have had to kill Lakṣmaṇa. The commentary recalls the maxim:
+
+**Cited Sanskrit**
+
+त्यागो वधो वा विहितः साधूनां तूभयं समम् ।
+
+**IAST**
+
+tyāgo vadho vā vihitaḥ sādhūnāṃ tūbhayaṃ samam |
+
+**Translation**
+
+“For the righteous, abandonment and killing are prescribed as equivalent in such a case.”
+
+Accordingly, by separating himself from Lakṣmaṇa, Rāma fulfilled the force of his pledge without literally executing him.
+
+“Dwells”: the Rāma who had once appeared in *vibhava* form at Ayodhyā and then disappeared now has Tirucchitrakūṭam as the place of his permanent residence.
+
+“Aṉṟē”: it can be an emphatic particle, “surely, is it not so?” There is also a reading *iṉṟē*, “now.” On that reading the sense can be “in this very birth,” or “from the very moment we acquire a mind that does not forget him.” The reading *aṉṟē* too can be understood in a way yielding this emphatic sense. The source numbers the concluding parenthesis here as “(10),” evidently a numbering slip; this is pāsuram 9 in the decade’s sequence. (9)
+</details>
 </details>
 ## १० अन्ऱु चराचरङ्गळैवैहुन्दत्तेऱ्ऱि
 
@@ -1916,6 +2468,200 @@ On that day \[when SrI rAma returned to paramapadham from ayOdhdhi\], he made al
 
 Next we will take up the last pAsuram of this decad, as well as of this prabandham.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அன்று சராசரங்களை வைகுந்தத்தேற்றி  
+அடலரவப்பகையேறி அசுரர் தம்மை வென்று  
+இலங்கு மணி நெடுந்தோள் நான்கும் தோன்ற  
+விண்முழுதும் எதிர்வரத் தன்தாமம் மேவி  
+சென்று, இனிது வீற்றிருந்த அம்மான் தன்னைத்  
+தில்லைநகர்த் திருச்சித்ரகூடந்தன்னுள்  
+என்றும் நின்றான் அவனிவன் என்றேத்தி, நாளும்  
+இறைஞ்சுமினோ எப்பொழுதும் தொண்டீர் நீரே.
+
+**IAST Transliteration**
+
+aṉṟu carācarangaḷai vaikuntattēṟṟi  
+aṭalaravappakaiyēṟi acurar tammai veṉṟu  
+ilaṅku maṇi neṭuntōḷ nāṉkum tōṉṟa  
+viṇmuḻutum etirvarat taṉtāmam mēvi  
+ceṉṟu, iṉitu vīṟṟirunta ammāṉ taṉṉait  
+tillainakart tiruccitrakūṭantaṉṉuḷ  
+eṉṟum niṉṟāṉ avaṉivaṉ eṉṟētti, nāḷum  
+iṟaiñcumiṉō eppoḻutum toṇṭīr nīrē.
+
+**English Translation of the Pāsuram**
+
+O servants of the Lord! At the end of that avatāra he raised the moving and unmoving beings of Ayodhyā to Vaikuṇṭha; mounting Garuḍa, the mighty enemy of serpents, he conquered the Asuras; his four long, jewel-bright arms became manifest, and all the celestial world came forth to receive him. He proceeded to his own abode and sat there in bliss. Praise him every day, at every moment, saying: “That very Lord is this one — he stands forever here in Tirucchitrakūṭam of Tillai.” Bow down to him!
+
+**English Translation of the Commentary**
+
+“O devotees! When he was returning to his own effulgent state, he caused all the moving and unmoving beings of Ayodhyā to ascend to *Vaikuṇṭha*; he mounted Garuḍa, the mighty enemy of serpents, defeated the Asuras, and manifested the four beautiful, lofty arms that had not been displayed in the ordinary human appearance of the Rāma avatāra. All those in the upper worlds came forth to receive him. He proceeded toward his own station, desired it, entered it, and sat there in bliss. That Lord of old is none other than this Lord who stands eternally in Tirucchitrakūṭam at Tillai. Therefore, O servants, praise him and bow to him every day and at every time.”
+
+**On “raising them to Vaikuṇṭha”**
+
+Uttamūr pauses for an extended doctrinal clarification of the word *Vaikuṇṭha*. The Śrīmad Rāmāyaṇa explicitly says that the beings who followed Rāma were sent to worlds called the **Sāntānika worlds**:
+
+**Cited Sanskrit**
+
+तत् श्रुत्वा विष्णुवचनं ब्रह्मा लोकगुरुः प्रभुः ।  
+लोकान् सान्तानिकान् नाम यास्यन्तीमे समागताः ॥
+
+**IAST**
+
+tat śrutvā viṣṇuvacanaṃ brahmā lokaguruḥ prabhuḥ |  
+lokān sāntānikān nāma yāsyantīme samāgatāḥ ||
+
+**Translation**
+
+“Hearing Viṣṇu’s word, Brahmā, the lord and teacher of the worlds, declared: ‘These who have assembled here shall go to the worlds called Sāntānika.’”
+
+The Rāmāyaṇa further describes their attainment in language to the effect that, having reached that state under the cosmic ordinance, they went there with radiant bodies. This shows, says the commentary, that the Sāntānika world remains under the rule of the created cosmos — within the Brahmāṇḍa — rather than being the transcendent Paramapada. Accordingly, the word “Vaikuṇṭha” in this pāsuram is explained as that Sāntānika world. Since it is a dwelling of Viṣṇu, who is called Vikuṇṭha, it too may legitimately be called a Vaikuṇṭha.
+
+Uttamūr then compares Nammāḻvār’s Tiruvāymoḻi 7.5.1:
+
+**Cited Tamil**
+
+கற்பார் இராமபிரானை யல்லால் மற்றும் கற்பரோ  
+புற்பா முதலாப் புல்லெறும் பாதி ஒன்றின்றியே  
+நற்பாலயோத்தியில் வாழும் சராசரம் முற்றவும்  
+நற்பாலுக்குய்த்தனன் நான்முகனார் பெற்ற நாட்டுளே.
+
+**IAST**
+
+kaṟpār irāmapirāṉai allāl maṟṟum kaṟparō  
+puṟpā mutalāp pullerum pāti oṉṟiṉṟiyē  
+naṟpāl ayōttiyil vāḻum carācaram muṟṟavum  
+naṟpālukkuyttaṉaṉ nāṉmukaṉār peṟṟa nāṭṭuḷē.
+
+**Translation**
+
+“Will those who truly learn take anyone as their lesson other than Lord Rāma? Without excluding anything, beginning with grass and even the crawling creatures upon it, he raised all the moving and unmoving beings dwelling in blessed Ayodhyā to an excellent state within the realm brought forth by the Four-faced One.”
+
+This too, according to Uttamūr, need not mean that all those entities were immediately conveyed to transcendent Paramapada. Grammatically, “within the realm created by the Four-faced One” permits the sense that Rāma led them to the excellent Sāntānika world within Brahmā’s cosmos. Yet the *Tiruvāymoḻi* six-thousand-padi commentary deliberately brings out a different theological emphasis.
+
+Its point is that all those entities — even the plants — became, like the inhabitants of the divine realm, entirely supported, sustained, and delighted by Rāma, and acquired the extraordinary quality of languishing in separation from him. The Rāmāyaṇa is cited:
+
+**Cited Sanskrit**
+
+विषये ते महाराज रामव्यसनकर्शिताः ।  
+अपि वृक्षाः परिम्लानाः सपुष्पाङ्कुरकोरकाः ॥
+
+**IAST**
+
+viṣaye te mahārāja rāmavyasanakarśitāḥ |  
+api vṛkṣāḥ parimlānāḥ sapuṣpāṅkurakorakāḥ ||
+
+**Translation**
+
+“In your realm, O great king, all are wasted by the affliction of separation from Rāma; even the trees have withered, though furnished with flowers, sprouts, and buds.”
+
+It was precisely this extraordinary *mahāguṇa*, this intense Rāma-centered condition, that Rāma made the basis for granting them the Sāntānika world. Thus there is no marvel in the subsequent gift of that world once they had received such a qualification. The greater marvel — and the point on which the six-thousand-padi commentary fixes its gaze — is that Rāma caused even such beings to acquire this great spiritual quality without their having performed karma-yoga or the other usual disciplines. By that fact one should praise the extraordinary nature, form, and qualities of Rāma himself.
+
+On this basis, says Uttamūr, the word *mukti* in Deśika’s *Dramiḍopaniṣad-Tātparya-Ratnāvalī* phrase
+
+**Cited Sanskrit**
+
+साकेते मुक्तिदानात् स्थिरचरजनुषाम् …
+
+**IAST**
+
+sākete muktidānāt sthiracarajanuṣām …
+
+**Translation**
+
+“Because at Sāketa he bestowed liberation upon beings born as moving and unmoving entities …”
+
+may be understood as **arvācīna-mukti**, a proximate or lower liberation, rather than requiring immediate final Paramapada-prāpti. Since the six-thousand-padi takes the pāsuram’s principal purport to be the extraordinary spiritual quality Rāma caused in those beings, the Tātparya-Ratnāvalī can be understood as looking to the liberation that eventually results from that *mahāguṇa*.
+
+The Śrīmad Rahasyatrayasāra likewise demonstrates that residence in Viṣṇu’s worlds and related states are sometimes designated by the word *mokṣa*. It cites passages such as:
+
+**Cited Sanskrit**
+
+लोकेषु विष्णोर्निवसन्ति केचित् …
+
+**IAST**
+
+lokeṣu viṣṇor nivasanti kecit …
+
+**Translation**
+
+“Some dwell in the worlds of Viṣṇu …”
+
+and:
+
+**Cited Sanskrit**
+
+मोक्षं सालोक्यसारूप्यं प्रार्थये न कदाचन ।  
+इच्छाम्यहं महाबाहो सायुज्यं तव सुव्रत ॥
+
+**IAST**
+
+mokṣaṃ sālokyasārūpyaṃ prārthaye na kadācana |  
+icchāmy ahaṃ mahābāho sāyujyaṃ tava suvrata ||
+
+**Translation**
+
+“I never pray for a liberation consisting merely of sharing the same world or the same form. O mighty-armed, noble-vowed Lord, I desire union in intimate participation with you.”
+
+The point of the examples is terminological: *mukti* and *mokṣa* can be used in more than one graded sense, and therefore one must determine the intended state from context.
+
+The *Pādukā-sahasra* too explicitly describes the beings of Uttarakosala as obtaining the Sāntānika world after their fourteen years of service to Rāma’s sandals:
+
+**Cited Sanskrit**
+
+उपास्य वर्षाणि चतुर्दश त्वामुत्तारिकामुत्तरकोसलस्थाः ।  
+सनन्दनाद्यैरपि दुर्विगाहं सान्तानिकं लोकमवापुरग्र्यम् ॥
+
+**IAST**
+
+upāsya varṣāṇi caturdaśa tvām uttārikām uttarakosalasthāḥ |  
+sanandanādyair api durvigāhaṃ sāntānikaṃ lokam avāpur agryam ||
+
+**Translation**
+
+“The inhabitants of Uttarakosala, having worshipped you for fourteen years as their means of crossing over, attained the excellent Sāntānika world, difficult even for Sanandana and the other sages to penetrate.”
+
+Accordingly, the *Tātparya-Ratnāvalī* must be interpreted in a way that does not contradict this. There is no conflict between the six-thousand-padi commentary on Tiruvāymoḻi and the present Tirumoḻi. This Tirumoḻi is directly restating the Rāmāyaṇa narrative and can therefore be taken, following that narrative, in a sense compatible with **krama-mukti**, liberation reached through stages. The preceding discussion also explains why the six-thousand-padi chooses to emphasize instead the extraordinary quality Rāma produced in the beings of Ayodhyā.
+
+**On “entering his own abode”**
+
+The commentary next explains *taṉ tāmam mēvi*. Brahmā addresses Rāma at the conclusion of the avatāra in a passage transmitted here as:
+
+**Cited Sanskrit**
+
+… इच्छसि महाबाहो तां तनुं प्रविश स्वकाम् ।  
+वैष्णवीं तां महातेजस् तद्वाकाशं सनातनम् ॥
+
+**IAST**
+
+… icchasi mahābāho tāṃ tanuṃ praviśa svakām |  
+vaiṣṇavīṃ tāṃ mahātejas tad vākāśaṃ sanātanam ||
+
+**Translation**
+
+“O mighty-armed, greatly radiant Lord, as you desire: you may enter that Vaiṣṇava form, or that eternal transcendent abode.”
+
+The source’s first words are textually corrupt, but Uttamūr explicitly explains Brahmā’s meaning: Rāma may re-enter the Viṣṇu-form or proceed to the imperishable Paramapada, entirely according to his own will. The Rāmāyaṇa then says:
+
+**Cited Sanskrit**
+
+विवेश वैष्णवं तेजः ।
+
+**IAST**
+
+viveśa vaiṣṇavaṃ tejaḥ |
+
+**Translation**
+
+“He entered the Vaiṣṇava splendour.”
+
+That re-entry is what the pāsuram has in view. Grammatically, “that Lord” (*ammāṉ taṉṉai*) is to be connected with the imperatives “praise” and “bow”: “Praise that Lord and bow to him.” (10)
 </details>
 </details>
 ## ११ तिल्लैनहर् त्तिरुच्चित्रकूटन्तन्नुळ्
@@ -2120,5 +2866,119 @@ periya perumAL periya pirAtti thiruvdigaLE SaraNam
 kulaSEkharap perumAL thiruvadigaLE SaraNam  
 periyavAchchAN piLLai thiruvadigaLE SaraNam
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தில்லைநகர்த் திருச்சித்ரகூடந்தன்னுள்,  
+திறல் விளங்கு மாருதியோடு அமர்ந்தான் தன்னை  
+எல்லையில் சீர்த் தயரதன் தன்மகனாய்த் தோன்றிற்று அது முதலாத், தன்னுலகம் புக்கதீறாக்  
+கொல்லியலும் படைத் தானைக் கொற்றவொள்வாள்  
+கோழியர்கோன் குடைக் குலசேகரன் சொற் செய்த  
+நல்லியலின் தமிழ் மாலை பத்தும் வல்லார்  
+நலம் திகழ் நாரணனடிக்கீழ் நண்ணுவாரே.
+
+**IAST Transliteration**
+
+tillainakart tiruccitrakūṭantaṉṉuḷ,  
+tiṟal viḷaṅku mārutiyōṭu amarntāṉ taṉṉai  
+ellaiyil cīrt tayarataṉ taṉmakaṉāyt tōṉṟiṟṟu atu mutalāt, taṉṉulakam pukkatīṟāk  
+kolliyalum paṭait tāṉaik koṟṟavoḷvāḷ  
+kōḻiyarkōṉ kuṭaik kulacēkaraṉ coṟ ceyta  
+nalliyaliṉ tamiḻ mālai pattum vallār  
+nalam tikaḻ nāraṇaṉaṭikkīḻ naṇṇuvārē.
+
+**English Translation of the Pāsuram**
+
+Concerning the Lord who sits in Tirucchitrakūṭam of Tillai together with mighty Māruti: beginning with his appearing as the son of Daśaratha of measureless glory and ending with his entering his own world, Kulacēkara — king beneath the royal umbrella, lord of the people of Kōḻi, possessing armies skilled in killing and a radiant sword of victory — fashioned this excellent garland of ten sweet Tamil verses. Those who master it will reach beneath the feet of Nārāyaṇa, who shines with all auspicious excellence.
+
+**English Translation of the Commentary**
+
+Kulacēkara Perumāḷ is a king with an army furnished with weapons and skilled in destroying enemies, a radiant sword that brings victory, lord of the people of Kōḻi (Uṟaiyūr), and a sovereign who shines beneath the royal umbrella. He composed this Tirumoḻi about Śrī Rāma, who sits in Tirucchitrakūṭam in Tillai together with Māruti, the son of Vāyu, resplendent in prowess.
+
+The decade encompasses the Rāmāyaṇa in summary: it begins with Rāma’s appearance as the son of Daśaratha Cakravartin, whose auspicious qualities were without limit, and extends through the end, when Rāma entered his own world, the world of Viṣṇu. Those who learn these ten poems, composed in sweet Tamil with excellent grammatical and literary form, will draw near and remain under the feet of Nārāyaṇa, who shines with the auspicious qualities beginning with bliss.
+
+“Prowess” (*tiṟal*) comprehends the cluster of heroic excellences referred to by the Sanskrit words transmitted in the commentary:
+
+**Cited Sanskrit**
+
+पौरुषं विक्रमो बुद्धिः … एतानि सर्वशः ।
+
+**IAST**
+
+pauruṣaṃ vikramo buddhiḥ … etāni sarvaśaḥ |
+
+**Translation**
+
+“Manly strength, valour, intelligence — all such qualities in their fullness …”
+
+*Toṉṟiṟṟu* means “that which appeared.” By beginning the description of Kulacēkara with “possessing an army skilled in killing,” the pāsuram also indicates the Āḻvār’s steadfast observance of his own royal *svadharma*.
+
+“Nārāyaṇa’s feet”: those who learn this summary of the Rāmāyaṇa, whose subject is Rāma, the refuge of all worlds, will flourish by grasping the feet of Nārāyaṇa both as the **means** (*prāpaka*) and as the **goal** (*prāpya*). The commentary recalls declarations identifying Rāma with Nārāyaṇa:
+
+**Cited Sanskrit**
+
+तं मन्ये राघवं वीरं नारायणमनामयम् ।
+
+**IAST**
+
+taṃ manye rāghavaṃ vīraṃ nārāyaṇam anāmayam |
+
+**Translation**
+
+“I regard that heroic Rāghava as Nārāyaṇa, free from every defect.”
+
+and:
+
+**Cited Sanskrit**
+
+भवान् नारायणो देवः ।
+
+**IAST**
+
+bhavān nārāyaṇo devaḥ |
+
+**Translation**
+
+“You are the Lord Nārāyaṇa.”
+
+It is none other than Śrīman Nārāyaṇa who dwells in Paramapada who descended as Śrī Rāma and established the truth of his Nārāyaṇa-hood in this world.
+
+One may also explain “Nārāyaṇa in whom auspiciousness shines” as follows. Nārāyaṇa possesses the six divine qualities of *jñāna*, *śakti*, *bala*, *aiśvarya*, *vīrya*, and *tejas*. When he descended as Rāma he displayed, with special distinction, six further auspicious qualities that bring welfare to the world:
+
+**Cited Sanskrit**
+
+आनृशंस्यमनुक्रोशः क्षमा सत्यं दमः शमः ।  
+राघवं शोभयन्त्येते षड्गुणाः पुरुषोत्तमम् ॥
+
+**IAST**
+
+ānṛśaṃsyam anukrośaḥ kṣamā satyaṃ damaḥ śamaḥ |  
+rāghavaṃ śobhayanty ete ṣaḍguṇāḥ puruṣottamam ||
+
+**Translation**
+
+“Kindness, compassion, patience, truth, self-restraint, and inner tranquillity — these six qualities adorn Rāghava, the Supreme Person.”
+
+Thus he is the Nārāyaṇa in whom auspicious excellence is manifest.
+
+“They will reach”: Rāma elevated even moving creatures down to the smallest ant and stationary beings down to the grass spread over the earth. Those who contemplate such extraordinary qualities of his will have the fortune, here and everywhere, to draw near and remain immersed in service. The commentary recalls the expression:
+
+**Cited Sanskrit**
+
+गुणैर्दास्यमुपागतः ।
+
+**IAST**
+
+guṇair dāsyam upāgataḥ |
+
+**Translation**
+
+“By his qualities one is brought into servitude to him.”
+
+That is, the Lord’s own qualities capture the contemplator and establish him in *dāsya*.
 </details>
 </details>

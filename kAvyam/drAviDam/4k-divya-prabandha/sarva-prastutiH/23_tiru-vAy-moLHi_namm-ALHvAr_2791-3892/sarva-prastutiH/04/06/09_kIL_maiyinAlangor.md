@@ -276,4 +276,32 @@ While doing that,
 - *unniththu* – As said in SrIvishNu purANam 1.17.78 “*smruthOyachchathiSOpanam*” (As soon as one thinks about bhagavAn, bhagavAn brings auspiciousness to them), all of you together meditate and perform mangaLASAsanam to him. By doing this, it will be the protection for all births; and the cure for her disease too; it is also done in the proper way.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கீழ்மையினா லங்கோர் கீழ்மகனிட்ட முழவின் கீழ், நாழ்மை பலசொல்லி நீரணங்காடும் பொய் காண்கிலேன், ஏழ்மைப் பிறப்புக்கும் சேமமிந் நோய்க்குமீதே மருந்து, ஊழ்மையில் கண்ணபிரான் கழல் வாழ்த்துமின் உன்னித்தே. Verse. In [your] baseness, beneath a drum struck up there by some base fellow, uttering much idle stuff, you dance the deity-dance — a falsehood in which I see [no use]. This is the safeguard for [all] the seven [kinds of] births, and this [alone] is the medicine for this disease: mindfully bless the feet of Kaṇṇaṉ the Benefactor, in [due] order [without fail]! Commentary. (கீழ்மையினால்) In [your] baseness, beneath a drum struck up there by some base fellow, uttering much idle stuff, you dance the deity-dance — by these vain doings (vyartha-pravṛtti) I see no profit (prayojana). Now, if one looks truly, this [alone] is the safeguard for her for ever, and this [alone] is the medicine for this disease. Ascertain (nirūpaṇa) this and do it. If [it be asked] “what is it?” — bless the feet of Kaṇṇaṉ the Benefactor — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கீழ்மையினால்அங்கு ஓர்கீழ்மகனிட்டமுழவின்கீழ்
+நாழ்மைபலசொல்லி நீரணங்காடும்பொய்காண்கிலேன்
+ஏழ்மைப்பிறப்புக்கும்சேமம் இந்நோய்க்கும்ஈதேமருந்து
+ஊழ்மையில்கண்ணபிரான் கழல்வாழ்த்துமின்உன்னித்தே
+
+**IAST transliteration**
+
+kīḻmaiyiṉālaṅku ōrkīḻmakaṉiṭṭamuḻaviṉkīḻ
+nāḻmaipalacolli nīraṇaṅkāṭumpoykāṇkilēṉ
+ēḻmaippiṟappukkumcēmam innōykkumītēmaruntu
+ūḻmaiyilkaṇṇapirāṉ kaḻalvāḻttumiṉuṉṉittē
+
+**Verse translation:** Beneath the drum beaten by a base man, you utter many ignoble words and dance in supposed possession—this falsehood I cannot endure. The protection of her through all seven births, and the medicine for this illness, are one and the same: contemplate and praise the ankleted feet of Lord Kṛṣṇa according to the proper way!
+
+**Commentary — introductory note:** “I cannot look upon your futile spirit-dance. If you wish this girl to survive, think of Kṛṣṇa’s feet and bless them.”
+
+**Commentary — detailed explanation:** Because of your baseness, you dance to the music produced by a person of low standing, speaking many shameful words and exaggerating the power of these supposed deities. “Protection through seven births” means that it will protect her for as long as time itself lasts. This is the medicine for her present illness as well. “In the proper way” explains *ūḻmaiyil*, in accordance with what is fitting.
+</details>
 </details>

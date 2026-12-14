@@ -193,4 +193,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction (*Avatārikā*)**
+
+**Ninth Tiruvāymoḻi — “Emmā vīṭu.”** In the preceding decade liberation was taught as the goal to be attained, and the Lord began to grant it to the Āḻvār. But the Āḻvār, like Lakṣmaṇa and Bharata, can exist only in complete dependence upon the Lord (*bhagavat-pāratantrya*). He considers that taking even exalted liberation as a goal “for oneself” is tainted by the possessive notion “I” and “mine,” and so should be rejected just as the pursuit of worldly power or prosperity should be rejected. He therefore sets aside liberation conceived as a self-owned achievement and determines his proper goal: “Whether I remain happy in *paramapada* or suffer in *saṃsāra* is not a matter on which I insist. All I seek is to belong exclusively to You.” He prays that the Lord grant him this very state immediately.
+</details>
 </details>

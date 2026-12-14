@@ -244,4 +244,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction to the decade (*Avatārikā*)**
+
+In the fifth *Tiruvāymoḻi*, after the Āḻvār has communicated the Lord's forgiveness of offences through the pretext of sending messengers, the Lord returns, willing to unite with him. But the Āḻvār considers the Lord's incomparable excellence and his own lowliness: “As poison contaminates nectar, it would be improper that I, a worldly being, contaminate the Lord who is fit for the enjoyment of the exalted.” He thinks, “Rather than unite with Him, bring blame upon Him and survive, let me be separated and perish.” He accepts his own destruction, much as Iḷaiya Perumāḷ (Lakṣmaṇa), disregarding his personal grief, sought permission to depart from Rāma in fulfilment of Rāma's word when the messenger of the gods was speaking privately with Him and Durvāsas threatened to curse Rāma if not admitted. The Āḻvār thus refuses the union, saying, “We have already erred in our previous intercourse with Him,” and moves away. The Lord makes him understand that such union does not bring discredit upon Him but instead enhances His virtue of *sauśīlya*, His gracious intimacy with the lowly. With difficulty the Āḻvār consents to unite; but again, comparing his own condition with the Lord's, he prepares to withdraw, saying, “The Lord has no need for the gracious accessibility that would come from contact with me.” Then, just as Kṛṣṇa dispelled Arjuna's paralysis on the battlefield through instruction in reality and impelled him once more to fight, the Lord shows His own nature in the manner described by the passage beginning “One who has approached in the spirit of friendship” (मित्रभावेन संप्राप्तं; *mitrabhāvena saṃprāptam*) and draws the Āḻvār back into union.
+</details>
 </details>

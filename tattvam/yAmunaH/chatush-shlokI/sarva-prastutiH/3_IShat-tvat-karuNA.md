@@ -668,4 +668,128 @@ www.srihayagrivan.org
 
 www.srihayagrivan.org
 </details>
+
+<details><summary>पेरियवाच्चान् पिळ्ळै (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Śloka**
+
+The three worlds, formerly as good as lost through the absence of that glance, are now protected and rise to boundless prosperity through even the slightest vivifying touch of the nectar of your compassionate gaze. For human beings, no good whatever - whether on the path of worldly existence and prosperity, of the imperishable state of kaivalya, or of the Vaiṣṇava path to the Supreme Abode - can ever be conceived apart from the grace of you who are dear to the heart of the Lotus-eyed Lord.
+
+**Padavurai - Word-by-word Explanation**
+
+**tad-alābhataḥ** - because that gracious glance was absent; **prāk naṣṭam** - formerly lying as though destroyed; **tribhuvanam** - the three worlds; **samprati** - now; **īṣat** - even for a little while, or even in the slightest degree; **tvat-karuṇā-nirīkṣaṇa-sudhā-sandhukṣaṇāt** - through the nectarean shower, the enlivening impulse, of your compassionate glance; **anantodayam** - so as to attain limitless flourishing and greatness; **rakṣyate** - is protected. **nṛṇām** - for human beings; **saṃsṛti-akṣara-vaiṣṇavādhvasu** - in the attainments of *aiśvarya* within saṃsāra, *kaivalya* or isolation of the self, and the Vaiṣṇava path culminating in Paramapada; **śreyaḥ** - any excellence or blessed attainment; **aravinda-locana-manaḥ-kāntā-prasādāt ṛte** - apart from the grace of Śrīdevī, the beloved of the heart of the Lotus-eyed One; **na hi sambhāvyate** - cannot indeed come to be.
+
+**English Translation of the Commentary**
+
+**“īṣat tvat-karuṇā-nirīkṣaṇa-sudhā-sandhukṣaṇād rakṣyate naṣṭaṃ prāk tad-alābhatas tribhuvanam”** - To explain the condition of the universe at dissolution, the authorities declare: “Earth dissolves into water; the waters dissolve into fire; fire dissolves into air; air dissolves into ether; ether dissolves into the unmanifest; the unmanifest dissolves into the imperishable; the imperishable dissolves into darkness; and darkness becomes one with the Supreme Deva.” Another text says, **“na brahmā neśānaḥ; neme dyāvāpṛthivī”** - “There was no Brahmā, no Īśāna, nor even these heaven and earth.” The Veda says, **34. “ānīd avātaṃ svadhayā tad ekaṃ; tasmād dhānyan na paraḥ kiṃcanāsa”** - “That One breathed, windless, by its own power; apart from That there was nothing else whatsoever.” Another text says, **35. “tad dhedaṃ tarhy avyākṛtam āsīt”** - “At that time this [universe] was indeed undifferentiated.” And the Smṛti says, **36. “āsīd idaṃ tamobhūtam aprajñātam alakṣaṇam; apratarkyam avijñeyaṃ prasuptam iva sarvataḥ”** - “This universe existed as darkness, unperceived, without distinguishing marks, beyond inference and cognition, as though wholly asleep.” The Āḻvār says, **“ஒன்றும் தேவுலகமுயிரும் மற்றும் யாதுமில்லாவன்று”** - “when there was nothing at all - neither the world of the gods, nor living beings, nor anything else.” Thus Śruti, Smṛti, and the Āḻvār's pāsuram all teach the state of dissolution without disagreement.
+
+From that state, creation is taught by statements such as **37. “nārāyaṇād brahmā jāyate; nārāyaṇād rudro jāyate”** - “From Nārāyaṇa Brahmā is born; from Nārāyaṇa Rudra is born”; **“sa ekākī na rameta”** - “Being alone, He did not delight”; **38. “bahu syāṃ prajāyeyeti”** - “May I become many; may I bring forth”; **39. “tat sṛṣṭvā tad evānuprāviśat”** - “Having created it, He entered that very creation”; **35. “tan nāmarūpābhyāṃ vyākriyata”** - “It became differentiated by name and form”; **40. “sarvāṇi rūpāṇi vicitya dhīro nāmāni kṛtvābhivadan yad āste”** - “The wise Lord fashioned all forms, assigned the names, and abides calling them by those names”; and **41. “sarve nimeṣā jajñire vidyutaḥ puruṣād adhi”** - “All moments of time arose from that radiant Puruṣa.”
+
+Likewise the Smṛti teaches: **42. “apa eva sasarjādau tāsu vīryam avāsṛjat; tad aṇḍam abhavad dhaimaṃ sahasrāṃśu-samaprabham; tasmin jajñe svayaṃ brahmā sarvaloka-pitāmahaḥ ...”** - “At the beginning He created the waters and deposited His potency in them. That became a golden egg, radiant like the sun of a thousand rays; in it was born Brahmā, the self-born grandsire of all worlds. Then the self-existent Bhagavān, manifesting this [universe] out of the unmanifest, appeared with mighty energy through the great elements and dispelled the darkness.”
+
+The Āḻvārs say the same: **“நான்முகன் தன்னொடு தேவருலகோடு உயிர் படைத்தான்”** - “He created the four-faced Brahmā, the divine worlds, and the living beings”; and **“நான்முகனை நாராயணன் படைத்தான் நான்முகனும், தான்முகமாய்ச் சங்கரனைத்தான் படைத்தான்”** - “Nārāyaṇa created the four-faced Brahmā; and that four-faced one, as His instrument, created Śaṅkara.”
+
+Now, when Īśvara wills and rejoices in the creation of Brahmā and all the rest that is taught in this way, the tradition praises Pirāṭṭi's role. A cited verse says, in substance, that the gradation in Murāri's arrangement of moving and unmoving beings is measured by her sign and that the Vedāntas cross the inquiry into truth by the marks of her feet upon the chest of the Slayer of Mura. Another says, **43. “ullāsa-pallavita-pālita-saptalokī-nirvāha-...-kaṭākṣa-līlām”** - praising “the play of her glances by which the seven worlds bud forth, blossom, are protected, and are administered.” Thus the manifestation and maintenance of creation take place with her glance as their immediate occasion.
+
+The commentary preserves a traditional incident. Naḍātūr Ammāḷ asked Piḷḷān: “Does Pirāṭṭi really have participation (*anvaya*) in the causality of the universe?” Piḷḷān replied: “What is this? Is there any doubt about the matter? Does not the text say **44. ‘āvābhyāṃ karmāṇi kartavyāni; prajāś cotpādayitavyāḥ’** - ‘The acts are to be performed by the two of us, and progeny are to be brought forth by the two of us’? Is she not His *sahadharmacāriṇī*, the partner who shares His dharma?” The transcript notes that this anecdote is also found in Nāyaṉār Āccāṉ Piḷḷai's commentary.
+
+Thus Śruti, Smṛti, the pāsurams of the Āḻvārs, and the verses of those who follow in their footsteps all converge on the same teaching. When Īśvara looks forth with the creative resolve **38. “tadaikṣata: bahu syāṃ prajāyeyeti”** - “He saw/willed: ‘May I become many; may I be born as many’” - your glances, filled to overflowing with the waters of compassion, move in harmony with His look. Is it not through those castings of your glance that the universe is protected?
+
+**“naṣṭaṃ prāk tad-alābhataḥ” - “formerly lost through the lack of that.”** When that glance, a shower of nectar, is absent, the universe remains in the condition described by **45. “asann eva sa bhavati”** - “it is as though non-existent”: it exists only in a subtle state not yet fit for the differentiation of name and form.
+
+**“sampraty anantodayam” - “now of limitless arising and prosperity.”** A crop scorched and withered in a fierce summer recovers when clouds gather and rain upon it. In the same way, because you cast your gracious glance, the universe now rises into limitless manifestation and prosperity. What does that manifested abundance include? It includes the world in the forms of earth, mountains, oceans and all the rest; and it includes the countless selves who enter the four kinds of bodies - divine, animal, human, and immobile or plant bodies - that exist within that universe.
+
+**“śreyo na hy aravinda-locana-manaḥ-kāntā-prasādād ṛte” - “no good exists apart from the grace of the beloved of the Lotus-eyed Lord's heart.”** The scripture says **46. “tasya yathā kapyāsaṃ puṇḍarīkam evam akṣiṇī”** - “His two eyes are like a lotus fully opened by the sun.” Thus the Lord's sacred eyes possess the beauty of fully blossomed lotuses. This quality remains evident in every divine manifestation: **47. “matsyaḥ kamalalocanaḥ”** - “Matsya is lotus-eyed”; **48. “mahāvarāhaḥ sphuṭa-padma-locanaḥ”** - “the Great Boar has eyes like fully opened lotuses”; **49. “rāmo rājīvalocanaḥ”** - “Rāma is lotus-eyed”; and **50. “kṛṣṇaḥ kamalalocanaḥ”** - “Kṛṣṇa is lotus-eyed.” Even when He assumes bodies such as fish, boar, man, and the rest, His eyes cannot be concealed. Even if armour were to cover all His other limbs, He would not armour over His eyes. By calling Him “the Lotus-eyed One,” therefore, the text also evokes His state as **avāpta-samasta-kāma**, one in whom every desire is already fulfilled.
+
+**“aravinda-locana-manaḥ-kāntā” - “she who is beloved of the heart of the Lotus-eyed One.”** She gives delight to the sacred heart of Īśvara who possesses such majesty. Why say **kāntā**, “beloved,” rather than merely **bhāryā**, “wife”? Because the authorities say: **“உனக்கேற்கும் கோலமலர்ப்பாவைக்கன்பாகிய என் அன்பேயோ!”** - “O my Love, beloved of the beautiful lotus Lady suited to You!”; **“பித்தர் பனிமலர்மேல் பாவைக்கு”** - “He is madly enamoured of the Lady upon the cool lotus”; and **51. “asyā devyā manas tasmiṃs tasya cāsyāṃ pratiṣṭhitam”** - “the mind of this Goddess is established in Him, and His mind is established in her.” Therefore Āḷavandār deliberately uses the word *kāntā*, expressing the fullness of mutual love.
+
+**“prasādād ṛte” - “apart from her grace.”** That is: apart from the gracious favour of this Lady whose relation to Him is of such a kind.
+
+**“saṃsṛty-akṣara-vaiṣṇavādhvasu nṛṇāṃ sambhāvyate karhicit”** - Here **saṃsṛti** means worldly sovereignty and prosperity (*aiśvarya*) within saṃsāra. **Akṣara** means the liberation called *kaivalya*, the self's isolated experience of itself. **Vaiṣṇavādhvan**, “the Vaiṣṇava path,” means Paramapada, taught in statements such as **52. “na ca punarāvartate; na ca punarāvartate”** - “he does not return again; he does not return again,” and **53. “tad viṣṇoḥ paramaṃ padam”** - “that supreme abode of Viṣṇu.” The Āḻvār likewise says **“பிணைகொடுக்கிலும் போகவொட்டார்”** - “even if one were to offer a surety, they would not permit [the liberated one] to leave and return [to saṃsāra].” Thus Śruti and the Āḻvār alike teach Paramapada without divergence.
+
+Accordingly, on any of these paths - whether one seeks worldly prosperity, kaivalya, or the supreme Vaiṣṇava goal - no human being ever obtains any *śreyas*, any true good or desired excellence, apart from the grace of the Lady who is the beloved of the Lotus-eyed Lord's heart. This is what Āḷavandār declares.
+
+**Source references noted in the transcript:** Tiruvāymoḻi 4.10.1; Nāṉmukaṉ Tiruvantāti 1; Tiruvāymoḻi 10.10.6; Tiruneḍuntāṇḍakam 18; Periyāḻvār Tirumoḻi 4.5.2.
+
+---
+</details>
+
+<details><summary>गोपालः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Verse**
+
+The three worlds, formerly brought to ruin through the loss of that favor, are now seen to possess boundless resurgence, kindled by even a slight draught of nectar from Your compassionate glance. For no good whatsoever can ever be expected for human beings—whether on the path of saṃsāra, the path of the imperishable (*akṣara*), or the Vaiṣṇava path—apart from the gracious favor of the Lotus-eyed Lord and the Beloved of His heart.
+
+> **Grammatical note reflected in the commentary:** the compound in the third pāda is deliberately capable of stressing the conjoint grace of the divine couple. The commentator also considers a secondary analysis in which it means “the grace of Her who is the heart’s beloved of the Lotus-eyed Lord.”
+
+**English Translation of the Commentary**
+
+The *Stotraratna* says:
+
+> तत्त्वेन यश्चिदचिदीश्वरतत्स्वभावभोगापवर्गतदुपायगतीरुदारः । सन्दर्शयन्निरमिमीत पुराणरत्नं तस्मै नमो मुनिवराय पराशराय ॥
+>
+> “Salutation to the noble sage Parāśara, who composed the jewel among Purāṇas, clearly displaying according to truth the realities of the conscious, the non-conscious, and Īśvara; their respective natures; enjoyment and liberation; and the means and paths to those goals.”
+
+This firmly establishes that the *Viṣṇu Purāṇa*, the jewel among Purāṇas composed by Parāśara, gives an exceptionally clear and exclusive presentation of truth concerning *cit*, *acit*, Īśvara, their respective natures, the enjoyment and liberation desired by persons, and the means and courses leading to those ends.
+
+The same work must therefore, without doubt, be honored as the decisive authority also regarding the Īśvara-tattva in the form of the Śrī-tattva. Taking that Purāṇa as its direct foundation, the latter half of this hymn—the two verses that are genuine praise in the most direct sense—reveals the heart of Parāśara, knower of the true supremacy of the Deity.
+
+These verses teach that the divine pair together constitute the reality of Īśvara. The relevant Vedic principle may be seen in paired deities such as Agni-Viṣṇu and Agni-Soma: when an oblation is offered by the sacrificer to a deity expressed as a pair, the status of being the recipient and intended object of that offering resides jointly in the two members of the pair as a *vyāsajya-vṛtti*. In the same way, in the *ātma-yāga* in which the self itself is offered as the oblation, the divine Husband and Wife form one undivided conjoint object to whom that self-offering is made.
+
+The first half of the present verse summarizes, with extreme brevity, the episode of the churning of the nectar as narrated in the *Śrī Viṣṇu Purāṇa*. Its purpose is to display Parāśara’s own conclusion: by the positive and negative concomitance of presence and absence (*anvaya-vyatireka*), the grace of Lakṣmī is shown to be invariably causal for the attainment of every kind of good.
+
+At the end of the second pāda of the *Sādhana-adhyāya*, the Brahma-sūtra says, “The fruit is from Him, because that is reasonable” (*phalam ata upapatteḥ*). The word *ataḥ*, “from Him/therefore,” refers back to the very reality of Īśvara already determined in the preceding and following adhikaraṇas: the Parabrahman well known from the Upaniṣads and taught by the *Śārīraka-śāstra* as the cause of all fruits, up to liberation.
+
+In the *Brahma-jijñāsā* sūtra, that Parabrahman is explained to be the object proposed for inquiry; in the *janmādi* sūtra it is defined; and it is named Puruṣottama, the Husband of Śrī. The *Sārāvalī* on the *Janmādyadhikaraṇa* establishes this with statements such as “because Brahman is declared as possessed of Śrī” and “the treasure of qualities, the destroyer of sin, well known from the Puruṣa-sūkta and other texts, is declared to be the meaning of the word *Brahman*.”
+
+Bhagavān Parāśara both promises and demonstrates in the churning-of-the-ocean episode that Brahman precisely as the Husband of Śrī is the cause of all fruits. The verbal similarity between the present verse and Indra’s hymn in that episode is especially pleasing:
+
+> त्वया देवि परित्यक्तं सकलं भुवनत्रयम् । विनष्टप्रायमभवत् त्वयेदानीं समेधितम् ॥
+>
+> “O Devī, when abandoned by You, the whole of the three worlds became almost destroyed; now, through You, it has again been made to flourish.”
+
+There, as here, the positive and negative concomitance is emphatic: with Her favor, prosperity; without it, ruin.
+
+In the narrative of Durvāsas’s curse, the anger of Durvāsas—whose entire nature seems to be made of impatience and who is naturally prone to wrath—is described, as is his utterance of the curse that deprived the three worlds of Śrī. The reason for the curse is repeated twice: Indra failed to honor the flower-garland of the Goddess that Durvāsas had given him and which ought to have been borne upon Indra’s head. Durvāsas says, “You did not rejoice in the garland, the abode of Śrī, that I gave you,” and again, “Because you do not highly honor this garland given by me, O fool, the Śrī of the three worlds shall therefore perish.”
+
+Yet nowhere does any narrator describe the Goddess Herself as becoming angry over this offense. Therefore the words “formerly ruined through the loss of that” do not mean that She actively cursed or rejected the worlds. They mean only that, through the force of Durvāsas’s curse, the previously continuing least trace of Her gracious glance ceased to continue; the former condition of possessing Śrī was simply no longer seen.
+
+“**Now, through the kindling produced by even a slight nectar of Your compassionate glance, the three worlds are seen to have boundless resurgence.**” The word “now” teaches that this compassionate glance and the revival kindled by it occurred immediately after the ceremonial bathing and honors offered to Her by the celestial elephants, Indra, and the others who had previously incurred fault.
+
+The cause here is not a multitude of sidelong glances. It is merely the slightest fraction of a glance from the Goddess. The *Śrīguṇaratnakośa* says, “Where two or three of Your glances fall, there arise Śatakratu [Indra] and the others beneath that higher station.” On that model, even one, two, or three complete glances would, at the very least, suffice to confer on someone the office of Indra. Here, by contrast, the cause of the restoration of all prosperity is qualified by *īṣat*, “only slightly,” while the resulting prosperity of all three worlds is qualified as *ananta*, “boundless.” This contrast powerfully strengthens the implied *kaimutya*: if even the faintest fraction of Her glance produces unlimited prosperity for the three worlds, what could a full glance not accomplish?
+
+There is also a particularly delightful poetic propriety in calling Her glance *sudhā*, “nectar,” in the very context of the episode in which, through enormous exertion, nectar itself was produced by churning. The totality of gods and demons, suffering great hardship and aided by many forms of Bhagavān’s assistance, produced material nectar. That nectar can never bestow the immortality of liberation; it bears the name “amṛta” only in a secondary sense. Yet Indra and the others valued it exceedingly.
+
+Even while directly seeing Bhagavān, who is Himself the true Immortal and the very essence of immortality, they did not contemplate Him as the real nectar. Instead they employed His cooperation merely in their arduous effort to obtain material nectar for themselves. The Goddess arose together with that nectar. After Her consecratory bath, these gods and lords of gods worshipped Her not as seekers of liberation but only as the two lower classes of devotees mentioned in the Gītā—*ārta*, those in distress, and *arthārthī*, those desiring worldly goods. Their purpose was a result vastly inferior to liberation, the immortality that lies beyond the road of saṃsāra.
+
+They were not *mumukṣus*, seekers of liberation; they were *bubhukṣus*, seekers of enjoyment—and indeed extremely eager seekers of enjoyment. This is suggested later in the verse by describing their course as the road of saṃsāra.
+
+The expression “now it is seen; formerly it was lost” should be understood carefully. “Formerly lost” means that it had gone out of sight; it does not mean absolute nonexistence or annihilation. This follows the natural force of the verbal root and is made explicit by the statement “now it is seen.” Immediately afterward, the word “rise” (*udaya*) in “boundless rise” likewise suggests that what had occurred before was only a setting or disappearance, and that such a setting lasted only until the renewed rising.
+
+The second half of the verse strongly asserts the negative concomitance: apart from Śrī, how could the attainment of any good whatsoever by anyone even be conceivable? The negation is emphatic both at the beginning—“there is indeed no good”—and in the concluding expression “can never at any time be expected.” The particle *hi* has both causal and well-known/assured force.
+
+The expression “**from the grace of the Lotus-eyed One and the Beloved of His mind**” naturally invites interpretation as a *dvandva* compound. Bhagavān Himself praises the *dvandva* in the Gītā: “Among compounds, I am the *dvandva*.” The Lord, who delights in equality everywhere, has a special affinity for the *dvandva* because it preserves the equal prominence of both its members; neither member is subordinated.
+
+Śaṅkara explains: “I am the *dvandva* compound among the collection of compounds.” The Śrī Gītā Bhāṣya says: “Among the collection of compounds I am the *dvandva*, for it is superior because the meanings of both words are principal.” The *Tātparyacandrikā* further explains that the Lord declares the superiority of the *dvandva* over the *avyayībhāva*, *tatpuruṣa*, and *bahuvrīhi*, in which respectively a preceding member, a following member, or an external referent becomes principal.
+
+On this *dvandva* interpretation, the wording also follows the manner of a Drāviḍa hymn concerning the Lord of the birthplace of Śrī Śaṭhakopa Muni:
+
+**English Translation**
+
+“From ancient time, possessing both Your sacred grace and the sacred grace of the Lady seated on the lotus.”
+
+The *puruṣakāra* performed by Śrī is not, taken merely as mediation, the direct efficient cause of liberation. Yet it is a real, invariably operative, perfectly certain, and utterly unfailing causal factor, because it alone unfailingly kindles the liberating glance of Bhagavān. For that reason one may, if one adopts a genitive *tatpuruṣa* analysis instead, understand the phrase as referring to “the grace of Śrī, who is the Beloved of the mind of the Lotus-eyed Lord,” with Her “grace” meaning specifically the *puruṣakāra* that is invariably required for the arising of Bhagavān’s gracious resolve to liberate.
+
+In the granting of results other than liberation, however, an invariable requirement for Śrī’s intercession is not always observed. In such cases—results belonging to the roads of saṃsāra and *akṣara*—the conclusion of the *Phalādhikaraṇa* requires us to speak of the favorable disposition of both members of the divine couple together. Therefore, for such contexts, the *dvandva* interpretation, in which both are conjointly gracious, becomes difficult to avoid.
+
+The principle stated by Śrī Parāśara Bhaṭṭar—“Because You are included within Him, even the śruti does not mention You separately”—may be intended to establish that whenever Bhagavān is explicitly named as the agent in the operations that sustain the universe, the Goddess too is included as co-agent. But if only the Goddess is explicitly named as agent, whether Bhagavān must always be included in exactly the same way is a question whose answer cannot be asserted so easily in every context. Hence, in the conferral of fruits lower than liberation, where no fixed rule requires Śrī’s *puruṣakāra* as mediation, the direct *dvandva* sense—joint favor of both—is the most natural. In every case, the *dvandva* analysis has genuine support and must be taken seriously here.
+
+The Gītā declares, “Four kinds of persons worship Me.” Although four types are named, the commentator explains the *ārta*, “distressed person,” as one whose distress arises from the loss of prosperity previously possessed. Such a person is therefore also an *arthārthī*, one who seeks an object of worldly prosperity—specifically, the recovery of what was formerly lost. In this way *ārta* and *arthārthī* can be treated as a single class, yielding a threefold classification of qualified seekers.
+
+That threefold classification corresponds to the threefold set of aspirants indicated in the present verse by the roads of saṃsāra, *akṣara*, and the Vaiṣṇava goal. A comparable threefold classification of aspirants is shown in the Drāviḍa hymnal work *Tiruppallāṇḍu*, and we find the same pattern in the hymns of Śrī Śaṭhakopa Muni.
+
+**End of the commentary on Verse 3.**
+
+---
+</details>
 </details>

@@ -188,6 +188,92 @@ Oh one who incarnated as the divine son of kausalyA, who has firm greatness, in 
 We will take up the 2nd pAsuram of thisdecad, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மன்னு புகழ் கௌசலை தன் மணிவயிறு வாய்த்தவனே  
+தென்னிலங்கைக் கோன் முடிகள் சிந்துவித்தாய்! செம்பொன் சேர்  
+கன்னி நன்மாமதிள் புடைசூழ் கண்புரத்தென் கருமணியே!  
+என்னுடைய இன்னமுதே இராகவனே தாலேலோ!
+
+**IAST Transliteration**
+
+maṉṉu pukaḻ kaucalai taṉ maṇivayiṟu vāyttavaṉē  
+teṉṉilaṅkaik kōṉ muṭikaḷ cintuvittāy! cempoṉ cēr  
+kaṉṉi naṉmāmatiḷ puṭaicūḻ kaṇpuratteṉ karumaṇiyē!  
+eṉṉuṭaiya iṉṉamutē irākavaṉē tālēlō!
+
+**English Translation of the Pāsuram**
+
+O you who were blessed to arise from the precious womb of Kauśalyā, whose fame abides forever! O you who made the crowns and heads of the king of southern Laṅkā fall! O my dark jewel at Kaṇṇapuram, surrounded on every side by great, excellent, inviolate walls joined with ruddy gold! O my own sweet nectar, Rāghava — *tālēlō*, accept my lullaby!
+
+**English Translation of the Commentary**
+
+The word-by-word sense is as follows. “Abiding fame” means the stable and enduring renown of Kauśalyā, the chief queen of Emperor Daśaratha. “Precious womb” means her excellent womb, in which Rāma manifested. “The king of southern Laṅkā” is Rāvaṇa; the Lord caused his crowns or heads to fall. Tirukkaṇṇapuram is surrounded by an excellent, great wall that is imperishable and associated with red gold. “My dark jewel” means the dark-hued precious one who has become exceedingly accessible to me there. “My own sweet nectar” is the nectar uniquely delightful to the Āḻvār. “Rāghava” means the son of the Raghu dynasty. *Tāl el* means, “Accept the lullaby”; *ō* is an exclamatory vocative sound.
+
+In the history of Śrī Rāma, this first pāsuram states that he manifested as Kauśalyā’s son. The second line states the purpose of the avatāra. One should therefore not object that Rāvaṇa’s destruction belongs at the end of the story and is out of sequence here. At Daśaratha Mahārāja’s sacrifice, the assembled gods bowed and prayed, and Śrī Viṣṇu, in accordance with their request, descended as Rāma with Rāvaṇa’s destruction as the principal purpose. Vālmīki says:
+
+**Cited Sanskrit**
+
+स हि देवैरुदीर्णस्य रावणस्य वधार्थिभिः ।  
+अर्थितो मानुषे लोके जज्ञे विष्णुः सनातनः ॥
+
+**IAST**
+
+sa hi devair udīrṇasya rāvaṇasya vadhārthibhiḥ |  
+arthito mānuṣe loke jajñe viṣṇuḥ sanātanaḥ ||
+
+**Translation**
+
+“For the sake of slaying the overbearing Rāvaṇa, the gods petitioned him; the eternal Viṣṇu therefore took birth in the human world.”
+
+One might ask: having descended for this purpose, could he not have been born to one of Daśaratha’s other queens and destroyed Rāvaṇa as easily as Śatrughna later destroyed Lavaṇāsura? But would he leave Kauśalyā of enduring fame and take birth elsewhere? It seems that because he wished specifically to become **her** son, he chose Daśaratha as father:
+
+**Cited Sanskrit**
+
+पितरं रोचयामास तदा दशरथं नृपम् ।
+
+**IAST**
+
+pitaraṃ rocayāmāsa tadā daśarathaṃ nṛpam |
+
+**Translation**
+
+“He then chose King Daśaratha to be his father.”
+
+Kauśalyā excelled both in character and in religious observance. The Rāmāyaṇa describes her as hearing of her son’s proposed consecration under Puṣya, practicing *prāṇāyāma*, meditating upon Janārdana, and remaining with eyes closed in contemplation:
+
+**Cited Sanskrit**
+
+श्रुत्वा पुष्येण पुत्रस्य यौवराज्याभिषेचनम् ...  
+प्राणायामेन पुरुषं ध्यायमाना जनार्दनम् ...  
+तस्थौ आमीलितेक्षणा ।
+
+**IAST**
+
+śrutvā puṣyeṇa putrasya yauvarājyābhiṣecanam ...  
+prāṇāyāmena puruṣaṃ dhyāyamānā janārdanam ...  
+tasthau āmīlitekṣaṇā |
+
+**Translation**
+
+“Having heard of her son’s installation as crown-prince under Puṣya ... meditating upon Janārdana, the Supreme Person, through *prāṇāyāma* ... she remained with her eyes closed.”
+
+To say merely that Rāma became Kauśalyā’s child because he happened to come under her care, as Sītā came into Janaka’s hands and was raised by him, would be insufficient. He became her child by actually entering her precious womb. In this respect her greatness appears even greater than Janaka’s. For a woman, unswerving *pātivratya*, fidelity to her husband, is itself a sufficient dharma; Kauśalyā possessed that and was also accomplished in disciplines of sacred observance. The combination gave her an excellence like gold that is also fragrant.
+
+“Made the crowns fall”: *cintu* means to scatter or cause to fall. Rāvaṇa was ten-headed. First his ten crowns were struck down in humiliation, and even when his heads reappeared one after another, Rāma severed them repeatedly — as indicated by the expression “thus it was cut one hundred and one times.” Hence the plural “crowns/heads.”
+
+“Joined with red gold” may mean that the walls were constructed with gold, or simply that they possessed a beauty like gold. Alternatively, *cempoṉ cēr* may qualify “dark jewel”: he is a dark gem joined with gold — that is, the Lord joined with Pirāṭṭi.
+
+“My own sweet nectar”: the gods obtained their nectar only by churning the ocean. The Lord’s divine forms are sweeter nectar to his devotees, and to Kulacēkara the Rāma-form in particular is his own nectar. Therefore Rāma manifests to him as an infant fit to be lulled to sleep.
+
+“Rāghava”: the Rāmāyaṇa’s account of the wedding of Sītā explains the lineage of the Raghu dynasty in detail.
+
+*Tālēlō*: *tāl* may perhaps be a transformed form of the Sanskrit *tālu*. Since the palate and the other organs of the mouth are the instruments by which words are produced, the name of an organ may by metonymy have come to denote the sounds of a lullaby. In Tamil usage *tālu* can also denote the tongue. Thus *tāl* signifies the vocalized soothing sounds beginning with such syllables as “uḷuḷuḷāyī,” and thereby the act of singing a lullaby. The matter is explained more fully under *Periyāḻvār Tirumoḻi* 1.4.1, “Māṇikkam Kaṭṭi.” (1)
+</details>
 </details>
 ## ०२ पुण्डरीक मलरतन्
 
@@ -344,6 +430,54 @@ Oh one who created all the worlds through your lotus-like, divine navel! Oh one 
 
 We will consider the 3rd pAsuram of this decad, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The one who was born to destroy the rākṣasas first slew Tāṭakā; this is now stated.
+
+**Tamil Mūlam**
+
+புண்டரிக மலரதன் மேல் புவனியெல்லாம் படைத்தவனே!  
+திண்டிறலாள் தாடகைதன் உரமுருவச் சிலைவளைத்தாய்!  
+கண்டவர் தம் மனம் வழங்கும் கணபுரத்தென் கருமணியே!  
+எண்டிசையும் ஆளுடையாய்! இராகவனே! தாலேலோ.
+
+**IAST Transliteration**
+
+puṇṭarika malarataṉ mēl puvaṉiyellām paṭaittavaṉē!  
+tiṇṭiṟalāḷ tāṭakaitaṉ uramuruvac cilaivaḷaittāy!  
+kaṇṭavar tam maṉam vaḻaṅkum kaṇapuratteṉ karumaṇiyē!  
+eṇṭicaiyum āḷuṭaiyāy! irākavaṉē! tālēlō.
+
+**English Translation of the Pāsuram**
+
+O you who, upon the lotus, created all the worlds! O you who bent your bow so that the breast of Tāṭakā, the woman of massive strength, was pierced through! O my dark jewel of Kaṇṇapuram, who rules the minds of those who behold you! O sovereign of all eight directions, Rāghava — *tālēlō*!
+
+**English Translation of the Commentary**
+
+“Upon the lotus” refers, in his state as Nārāyaṇa, to the lotus born from his divine navel. Upon it he brought forth the whole cosmos through Brahmā. In the Rāmāvatāra he bent the bow and pierced the chest of Tāṭakā, who possessed the firmly established strength of a thousand elephants, rendering her lifeless. “He rules the minds of those who see him” indicates his complete bodily beauty: merely by being beheld, the Lord of Tirukkaṇṇapuram takes possession of the beholder’s mind. He is the dark jewel who has become accessible to the Āḻvār and the ruler of all eight directions.
+
+The opening words should recall Brahmā’s declaration to Rāma in the *Yuddhakāṇḍa*:
+
+**Cited Sanskrit**
+
+भवान् नारायणो देवः श्रीमांश्चक्रायुधो विभुः ।  
+त्वं त्रयाणां हि लोकानामादिकर्ता स्वयं प्रभुः ।  
+अहं ते हृदयं राम जिह्वा देवी सरस्वती ॥
+
+**IAST**
+
+bhavān nārāyaṇo devaḥ śrīmāṃś cakrāyudho vibhuḥ |  
+tvaṃ trayāṇāṃ hi lokānām ādikartā svayaṃ prabhuḥ |  
+ahaṃ te hṛdayaṃ rāma jihvā devī sarasvatī ||
+
+**Translation**
+
+“You are the divine Nārāyaṇa, the glorious, all-pervading bearer of the discus. You yourself are the primordial creator and sovereign of the three worlds. O Rāma, I am your heart, and the goddess Sarasvatī is your tongue.”
+
+The pāsuram deliberately sees the child Rāma who slew Tāṭakā as none other than this primordial Nārāyaṇa. (2)
 </details>
 </details>
 ## ०३ कॊङ्गुमलि करुङ्गुऴलाळ्
@@ -508,6 +642,120 @@ Oh one who uplifted the clan of kausalai, who has abundantly fragrant black lock
 We will take up the 4th pAsuram of this decad, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār now speaks of Rāma’s conduct by which King Janaka came to regard him as his own son-in-law.
+
+**Tamil Mūlam**
+
+கொங்குமலி கருங்குழலாள் கௌசலைதன் குலமதலாய்  
+தங்கு பெரும் புகழ்ச்சனகன் திருமருகா! தாசரதீ!  
+கங்கையிலும் தீர்த்தமலி கணபுரத்தென் கருமணியே!  
+எங்கள் குலத்தின்னமுதே! இராகவனே! தாலேலோ!
+
+**IAST Transliteration**
+
+koṅkumali karuṅkuḻalāḷ kaucalaitaṉ kulamatalāy  
+taṅku perum pukaḻccaṉakaṉ tirumarukā! tācaratī!  
+kaṅkaiyilum tīrttamali kaṇapuratteṉ karumaṇiyē!  
+eṅkaḷ kulattiṉṉamutē! irākavaṉē! tālēlō!
+
+**English Translation of the Pāsuram**
+
+O child and uplifter of the lineage of Kauśalyā, she of dark tresses overflowing with fragrance! O blessed son-in-law of Janaka, whose great fame abides! O son of Daśaratha! O my dark jewel of Kaṇṇapuram, rich in sacred waters even greater than the Gaṅgā! O sweet nectar of our lineage, Rāghava — *tālēlō*!
+
+**English Translation of the Commentary**
+
+The glosses are: *koṅku mali* — filled abundantly with fragrance; *karuṅkuḻalāḷ* — Kauśalyā of dark hair; *kula-matalāy* — child of, and child who raises up, her lineage. Janaka is of “great fame that abides,” and Rāma is his auspicious son-in-law. *Dāśarathi* means the son of Emperor Daśaratha. Tirukkaṇṇapuram possesses sacred bathing places, such as the Nitya-puṣkariṇī, whose sanctity is said to surpass even that of the Gaṅgā. Rāma is the nectar not merely of Kulacēkara personally but of “our lineage.”
+
+From the very moment the people of Mithilā and King Janaka saw Rāma, they thought, “This is the bridegroom fit for our Sītā.” The phrase “Kauśalyā of fragrant dark tresses” suggests that the astonishing beauty they saw in the son was itself inherited from Kauśalyā. Mārīca later describes the young Rāma’s beauty during Viśvāmitra’s sacrificial expedition:
+
+**Cited Sanskrit**
+
+एकवस्त्रधरो धन्वी शिखी कनकमालया ।  
+शोभयन् दण्डकारण्यं दीप्तेन स्वेन तेजसा ॥
+
+**IAST**
+
+ekavastradharo dhanvī śikhī kanakamālayā |  
+śobhayan daṇḍakāraṇyaṃ dīptena svena tejasā ||
+
+**Translation**
+
+“Clad in a single garment, bearing his bow, his hair bound and adorned with a golden band, he illumined the Daṇḍaka forest with his own blazing splendour.”
+
+*Matalai* means “child,” and *matalāy* is its vocative. Daśaratha’s dynasty was raised up by Rāma together with Bharata and the other princes; Kauśalyā’s own maternal lineage, however, receives its unique elevation through Rāma alone. Periyavāccāṉ Piḷḷai therefore explains it as “the one who uplifts the lineage.” Some take *kulam* itself in the sense “excellence.”
+
+To show that Janaka, the father of Sītā, is a fitting relative for Kauśalyā, the mother of Rāma, the Āḻvār praises him as possessing “great abiding fame.” Since Pirāṭṭi’s qualities are in a certain sense spoken of as excelling even those of the Lord, the place from which she manifests must possess a corresponding distinction. Hence Janaka’s “great abiding fame” is stated even more strongly than the earlier “abiding fame of Kauśalyā.”
+
+His greatness includes extraordinary clarity in Vedic ritual practice, of the kind evoked by the well-known declaration:
+
+**Cited Sanskrit**
+
+कर्मणैव हि संसिद्धिमास्थिता जनकादयः ।
+
+**IAST**
+
+karmaṇaiva hi saṃsiddhim āsthitā janakādayaḥ |
+
+**Translation**
+
+“Janaka and others indeed attained perfection through action itself.”
+
+It also includes supreme knowledge of Brahman, for those eminent in *brahma-jñāna* flocked to Janaka; the source alludes to the celebrated Upaniṣadic scene in which people go to “Janaka of Videha.” And it includes profound detachment:
+
+**Cited Sanskrit**
+
+अनन्तं बत मे वित्तं यस्य मे नास्ति किञ्चन ।  
+मिथिलायां प्रदीप्तायां न मे किञ्चित् प्रदह्यते ॥
+
+**IAST**
+
+anantaṃ bata me vittaṃ yasya me nāsti kiñcana |  
+mithilāyāṃ pradīptāyāṃ na me kiñcit pradahyate ||
+
+**Translation**
+
+“Boundless indeed is my wealth, for nothing is mine. Even if Mithilā burns, nothing of mine is being burned.”
+
+Nor was Janaka merely an inactive ascetic. When kings, thinking him detached and therefore weak, opposed him because they could not easily obtain Sītā from him, he relied upon divine strength and defeated them in battle, as his own account says in substance:
+
+**Cited Sanskrit**
+
+ततो भग्ना नृपतयो हन्यमाना दिशो ययुः ।  
+अवीर्या वीर्यसन्दिग्धाः सामात्याः पापकर्मिणः ॥
+
+**IAST**
+
+tato bhagnā nṛpatayo hanyamānā diśo yayuḥ |  
+avīryā vīryasandigdhāḥ sāmātyāḥ pāpakarmiṇaḥ ||
+
+**Translation**
+
+“Then those kings, broken and struck down, fled in every direction — their valour shattered, those sinful men together with their ministers.”
+
+*Marukan* means son-in-law. Janaka, whose detachment had matured with respect to everything except the Supreme Reality constituted by the Divine Couple, nevertheless cherished the thoughts “my daughter” and “my son-in-law” precisely because they are that Divine Couple.
+
+The vocative “Dāśarathi!” also recalls Rāma’s obedience to his father. When Śiva’s bow was broken and Janaka joyfully hastened to give Sītā in marriage, Rāma did not simply accept a maiden on his own authority. He waited until Daśaratha had been informed, had arrived, and had granted permission. Sītā herself told Anasūyā:
+
+**Cited Sanskrit**
+
+दीयमानां न तु तदा प्रतिजग्राह राघवः ।  
+अविज्ञाय पितुश्छन्दमयोध्याधिपतेः प्रभोः ॥
+
+**IAST**
+
+dīyamānāṃ na tu tadā pratijagrāha rāghavaḥ |  
+avijñāya pituś chandaṃ ayodhyādhipateḥ prabhoḥ ||
+
+**Translation**
+
+“Though I was being offered to him, Rāghava did not then accept me without first knowing the will of his father, the sovereign lord of Ayodhyā.”
+
+“Rich in sacred waters beyond the Gaṅgā” refers to the Nitya-puṣkariṇī and the other holy waters of Tirukkaṇṇapuram. (3)
+</details>
 </details>
 
 ## ०४ तामरैमेलयनवनैप्पडैत्तवने, तयरतन्
@@ -653,6 +901,36 @@ Oh one who created brahmA on the divine lotus-like navel! Oh one who is the elde
 
 We will next take up the 5th pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The marriage with Maithilī and the events connected with it are now spoken of.
+
+**Tamil Mūlam**
+
+தாமரைமேல் அயனவனைப் படைத்தவனே, தயரதன் தன்  
+மாமதலாய்! மைதிலிதன் மணவாளா!, வண்டினங்கள்  
+காமரங்களிசை பாடும் கணபுரத்தென் கருமணியே!  
+ஏமருவுஞ்சிலைவலவா! இராகவனே! தாலேலோ!.
+
+**IAST Transliteration**
+
+tāmaraimēl ayaṉavaṉaip paṭaittavaṉē, tayarataṉ taṉ  
+māmatalāy! maitilitaṉ maṇavāḷā! vaṇṭiṉaṅkaḷ  
+kāmaraṅkaḷicai pāṭum kaṇapuratteṉ karumaṇiyē!  
+ēmaruvuñcilaivalavā! irākavaṉē! tālēlō!
+
+**English Translation of the Pāsuram**
+
+O you who created Brahmā upon the lotus! O great son of Daśaratha! O bridegroom of Maithilī! O my dark jewel of Kaṇṇapuram, where swarms of bees sing the melody called Kāmaraṃ! O mighty master of the bow fitted with arrows, Rāghava — *tālēlō*!
+
+**English Translation of the Commentary**
+
+The second pāsuram spoke of the Lord’s creation of the worlds; here the Āḻvār speaks more specifically of his first producing Brahmā upon the navel-lotus so that Brahmā might create the beings within those worlds. The first two lines also state that, after Daśaratha Mahārāja personally came and gave his authorization, Rāma joyfully married Sītā — wives being, as the cited maxim says, “given by the father” (*dārāḥ pitṛkṛtāḥ*).
+
+“Master of the bow fitted with arrows” alludes to the episode immediately following the wedding, when Rāma effortlessly received Viṣṇu’s bow from Paraśurāma, strung it, fitted an arrow to it, and stood ready. A variant reading is *ēmaruvu em-cilai*; the essential meaning is the same. (4)
 </details>
 </details>
 
@@ -802,6 +1080,38 @@ Oh one who mercifully gave the huge wealth of kingdom, through which the entire 
 
 We will next take up the 6th pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having described the Bālakāṇḍa in four pāsurams, the Āḻvār condenses the Ayodhyākāṇḍa into a single pāsuram.
+
+**Tamil Mūlam**
+
+பாராளும் படர் செல்வம் பரதநம்பிக்கே யருளி  
+ஆராவன்பிளையவனோடு அருங்கான மடைந்தவனே!  
+சீராளும் வரைமார்பா! திருக்கண்ணபுரத்தரசே  
+தாராளும் நீண்முடி என் தாசரதீ! தாலேலோ!
+
+**IAST Transliteration**
+
+pārāḷum paṭar celvam paratanampikkē yaruḷi  
+ārāvaṉpiḷaiyavaṉōṭu aruṅkāṉa maṭaintavaṉē!  
+cīrāḷum varaimārpā! tirukkaṇṇapurattaracē  
+tārāḷum nīṇmuṭi eṉ tācaratī! tālēlō!
+
+**English Translation of the Pāsuram**
+
+Having bestowed upon noble Bharata alone the far-spreading sovereignty of ruling the earth, you entered the difficult forest with your younger brother of insatiable love! O mountain-like chest ruled by Śrī! O king of Tirukkaṇṇapuram! O my Dāśarathi, whose lofty crown is ruled by its royal garland — *tālēlō*!
+
+**English Translation of the Commentary**
+
+“Far-spreading wealth by which the earth is ruled” means imperial sovereignty. Rāma firmly granted it to Bharata, the noble one full of auspicious qualities, and entered the inaccessible forest together with Lakṣmaṇa, whose devotion could never be satiated. “Mountain-chest ruled by Śrī” means the immense divine chest over which Pirāṭṭi exercises her sovereignty. The final line describes the *arcā*-form at Tirukkaṇṇapuram: the king there bears a lofty royal crown adorned and, as it were, ruled by its garland.
+
+Why “to noble Bharata **alone**”? Rāma knew Bharata’s virtues perfectly and knew that Bharata would never seek to rule for himself but would instead try to enthrone his elder brother. Nevertheless Rāma had resolved that his mother’s boon must somehow be fulfilled, and therefore deliberately left the kingdom for Bharata. He himself later expressed this understanding to Lakṣmaṇa when Bharata’s army was seen approaching: Bharata, he suggested, must have rebuked Kaikeyī, appeased their father, and come to restore the kingdom to Rāma. The cited verse is transmitted here in a slightly corrupt form, but its point is precisely Bharata’s refusal to covet Rāma’s sovereignty.
+
+The third and fourth lines directly describe the installed deity. Only in this pāsuram the full form *Tirukkaṇṇapuram* occurs; it also serves the alliterative pattern, as though “cīr-k-kaṇṇa…” were sounding through the line. (5)
 </details>
 </details>
 ## ०६ शुऱ्ऱमॆल्लाम् पिन्
@@ -953,6 +1263,88 @@ Oh one who went to the old forest, followed by all your relatives! Oh one who is
 
 We will next take up the 7th pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The sixth pāsuram concerns the events of the Araṇyakāṇḍa.
+
+**Tamil Mūlam**
+
+சுற்றமெல்லாம் பின்தொடரத் தொல்கானமடைந்தவனே!  
+அற்றவர்கட்கு அருமருந்தே அயோத்திநகர்க்கு அதிபதியே!  
+கற்றவர்கள் தாம் வாழும் கணபுரத்தென் கருமணியே!  
+சிற்றவைதன் சொற்கொண்ட சீராமா! தாலேலோ!
+
+**IAST Transliteration**
+
+cuṟṟamellām piṉtoṭarat tolkāṉamaṭaintavaṉē!  
+aṟṟavarkaṭku arumaruntē ayōttinakarkku atipatiyē!  
+kaṟṟavarkaḷ tām vāḻum kaṇapuratteṉ karumaṇiyē!  
+ciṟṟavaitaṉ coṟkoṇṭa cīrāmā! tālēlō!
+
+**English Translation of the Pāsuram**
+
+O you who entered the ancient forest while all your kin and people followed behind! O rare medicine for those who have severed every other attachment, O lord of Ayodhyā! O my dark jewel of Kaṇṇapuram, where the truly learned dwell! O glorious Rāma who accepted the word of your younger mother — *tālēlō*!
+
+**English Translation of the Commentary**
+
+When Rāma departed for the forest, all the people of Ayodhyā followed him. Even with so many following, he remained resolute in carrying out the forest exile. He reasoned: “If they all accompany me, my younger mother’s intention will be frustrated. What kingdom will Bharata rule if the city has no subjects? Kaikeyī would not even permit a small military escort to accompany me; how much more distressed would she be if everyone left?” Thus, during the night, he departed unseen by the citizens who had followed and disappeared into the forest. This may be the intent of the first line.
+
+A traditional report says that disciples once asked in the presence of Emperumāṉār: if the citizens stopped and did not actually proceed into the deep forest, how can the phrase “when all his kin followed, he reached the ancient forest” be accurate? Emperumāṉār replied that even if all the others stopped, Lakṣmaṇa alone — who was every kind of relation to Rāma — continued to follow him, and that this alone could justify the phrase. Since it is in any case historically true that all the citizens initially followed Rāma, one can explain the line directly from that episode. Some therefore say Emperumāṉār’s answer was a brilliant *camatkāra* offered for the delight of the listeners at that moment and need not have been intended as the sole definitive interpretation. The report itself teaches that one should not treat inherited anecdotes as though every detail mechanically determines the one possible meaning of a pāsuram.
+
+Others may object that Lakṣmaṇa has already been mentioned in the preceding pāsuram as “the younger one of insatiable love,” so there is no need to repeat the same point. Yet one may respond that the repetition is purposeful. In Daṇḍakāraṇya, when Rāma saw Lakṣmaṇa’s love and skill in constructing the leaf-hut, he embraced him and praised him almost as his own father:
+
+**Cited Sanskrit**
+
+भावज्ञेन कृतज्ञेन धर्मज्ञेन च लक्ष्मण ।  
+त्वया पुत्रेण धर्मात्मा न संवृत्तः पिता मम ॥
+
+**IAST**
+
+bhāvajñena kṛtajñena dharmajñena ca lakṣmaṇa |  
+tvayā putreṇa dharmātmā na saṃvṛttaḥ pitā mama ||
+
+**Translation**
+
+“O Lakṣmaṇa, knower of my heart, grateful and knower of dharma — with you as my son, my righteous father has not truly passed away.”
+
+This displays the special nature of Lakṣmaṇa, the manifestation of Ādiśeṣa and the bearer of every form of service, who could become every kind of relative to the Lord. It is possible that only one among several explanations reflecting Emperumāṉār’s thought reached later hearers.
+
+There is still another possible reading. Because Bharata, the mothers, and the whole royal party had come to Citrakūṭa, Rāma could foresee that they might repeatedly continue following and that he would continually remember them there. He therefore left Citrakūṭa and entered the truly ancient, distant forest of Daṇḍakāraṇya. The Rāmāyaṇa expresses the painful memory that pursued him:
+
+**Cited Sanskrit**
+
+इह मे भरतो दृष्टो मातरश्च सनागराः ।  
+सा च मे स्मृतिरन्वेति तान् नित्यमनुशोचतः ॥
+
+**IAST**
+
+iha me bharato dṛṣṭo mātaraś ca sanāgarāḥ |  
+sā ca me smṛtir anveti tān nityam anuśocataḥ ||
+
+**Translation**
+
+“Here I saw Bharata, my mothers, and the citizens; the memory of them follows me as I continually grieve for them.”
+
+“Rare medicine for those who have nothing else”: the sages regarded Rāma as the medicine that cures the diseases of their minds. Their words convey the principle:
+
+**Cited Sanskrit**
+
+नगरस्थो वनस्थो वा त्वं नो राजा जनेश्वर ।
+
+**IAST**
+
+nagarastho vanastho vā tvaṃ no rājā janeśvara |
+
+**Translation**
+
+“Whether dwelling in the city or in the forest, you are our king, O lord of men.”
+
+One may also remember Śarabhaṅga, who departed for heaven after seeing Rāma, and the fruits Rāma bestowed on Jaṭāyu, Śabarī, and others. The sages’ recognition of Rāma as their king is echoed in “lord of the city of Ayodhyā.”
+
+“Having accepted the word of the younger mother” is mentioned here to show that most of the fourteen years were spent in that very forest. “Śrī-Rāma” indicates the heroic splendour acquired through the destruction at Janasthāna; it also preserves the theological truth that even during the period of physical separation from Sītā, he is never in reality separated from Śrī. (6)
 </details>
 </details>
 ## ०७ आलिनिलैप्पालकनाय् अन्ऱुलह
@@ -1120,6 +1512,44 @@ Oh one who lay on a tender banyan leaf after protecting all the worlds, during t
 We will next take up the 8th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The events of the Kiṣkindhākāṇḍa are now stated.
+
+**Tamil Mūlam**
+
+ஆலினிலைப் பாலகனாய் அன்றுலக முண்டவனே!  
+வாலியைக் கொன்று அரசு இளையவாநரத்துக்கு அளித்தவனே!  
+காலின் மணி கரையலைக்கும் கணபுரத்தென் கருமணியே!  
+ஆலிநகர்க்கதிபதியே! அயோத்திமனே! தாலேலோ!
+
+**IAST Transliteration**
+
+āliṉilaip pālakaṉāy aṉṟulaka muṇṭavaṉē!  
+vāliyaik koṉṟu aracu iḷaiyavānarattukku aḷittavaṉē!  
+kāliṉ maṇi karaiyalaikkum kaṇapuratteṉ karumaṇiyē!  
+ālinakarkkatipatiyē! ayōttimaṉē! tālēlō!
+
+**English Translation of the Pāsuram**
+
+O you who, at the time of dissolution, became a little child upon the tender banyan leaf and swallowed the worlds! O you who slew Vāli and granted the kingdom to the younger monkey, his brother! O my dark jewel of Kaṇṇapuram, where channels wash precious gems up upon their banks! O lord also of Tiruvāli, O king of Ayodhyā — *tālēlō*!
+
+**English Translation of the Commentary**
+
+“At that time” means the cosmic dissolution. The Lord took the form of a tiny infant small enough to rest upon the tender leaf of a banyan tree, yet in that form swallowed all worlds and preserved them within his belly. In the Rāma incarnation he slew the wicked monkey-king Vāli and graciously bestowed the monkey kingdom upon Vāli’s frightened younger brother Sugrīva.
+
+The Āḻvār may seem to marvel that Rāma, seeking Sītā’s recovery from Rāvaṇa, took refuge in Sugrīva — who himself was hiding in fear of Vāli — and then, in response to Sugrīva’s request, killed Vāli, who had once been powerful enough to bind Rāvaṇa in his tail. But once one knows the greater wonder that the Lord could become a tiny infant upon a banyan leaf and hold all worlds within that little body, what wonder remains in this?
+
+The channels of Tirukkaṇṇapuram bring the nine precious gems and deposit them upon their banks. Thus the “dark jewel,” the king of Ayodhyā manifest there, dwells in a place that itself becomes jewel-filled through its waters.
+
+“Iḷaiya,” “younger,” denotes Sugrīva’s status as Vāli’s younger brother. The earlier commentators also see in it an allusion to his having been worn down by fear of Vāli and forced to hide. The phrase “to the monkey” also makes a theological point: a monkey kingdom properly belongs to a monkey; it is not something Rāma would appropriate for himself or for his own younger brother. The source invokes a Rāmāyaṇa-style statement contrasting the Lord’s lineage with another claimant’s desire for kingship; the point is that Rāma has no covetous interest in another race’s throne. How extraordinary that he made a mere monkey into a Mahārāja!
+
+After Vāli was killed, the kingdom was effectively at Rāma’s disposal. He could have commanded the monkeys directly and used them to search for Sītā. Instead he did not seize the kingdom but gave it away and pursued his purpose through Sugrīva. This was truly to magnify Sugrīva. One should not ask, “Since Lakṣmaṇa, acting under Rāma’s order, performed Sugrīva’s consecration, can Rāma really be called the giver of the kingdom?” The question is itself strange. If Vasiṣṭha and the priests perform a king’s consecration, do they thereby become the ones who granted him sovereignty?
+
+“Ayodhyā-king” therefore celebrates Rāma’s great quality: he first gives kingdoms to all his devotees and only afterward accepts the kingship of Ayodhyā for himself. *Maṉ* means king. Āli is Tiruvāli, another sacred place like Tirukkaṇṇapuram. The verb “washes to the bank” may be construed with Tirukkaṇṇapuram, or poetically even with the dark jewel himself. (7)
+</details>
 </details>
 ## ०८ मलै अदऩाल् अणै कट्टि मदिळ् इलङ्गै अऴित्तवऩे
 
@@ -1250,6 +1680,36 @@ Oh one who constructed a bridge with mountains and destroyed lankA, which had fo
 
 We shall take up the 9th pAsuram of this decad, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மலையதனால் அணை கட்டி மதிளிலங்கை யழித்தவனே!  
+அலைகடலைக் கடைந்து அமரர்க்க் அமுதருளிச் செய்தவனே!  
+கலைவலவர் தாம் வாழும் கணபுரத்தென்கருமணியே!  
+சிலைவலவா! சேவகனே! சீராமா! தாலேலோ!
+
+**IAST Transliteration**
+
+malaiyataṉāl aṇai kaṭṭi matiḷilaṅkai yaḻittavaṉē!  
+alaikaṭalaik kaṭaintu amararkk amutaruḷic ceytavaṉē!  
+kalaivalavar tām vāḻum kaṇapuratteṉ karumaṇiyē!  
+cilaivalavā! cēvakaṉē! cīrāmā! tālēlō!
+
+**English Translation of the Pāsuram**
+
+O you who built the causeway with mountains and destroyed walled Laṅkā! O you who churned the tossing ocean and graciously gave nectar to the gods! O my dark jewel of Kaṇṇapuram, where masters of the sacred sciences joyfully dwell! O master archer, O great hero, O glorious Rāma — *tālēlō*!
+
+**English Translation of the Commentary**
+
+In the ocean, Rāma built the bridge using many lofty mountains and destroyed the fortified city of Laṅkā. Earlier, when he incarnated as the Tortoise, the Lord churned the billowing Milk Ocean with Mount Mandara and ultimately bestowed the nectar upon the gods.
+
+The first line thus speaks of the punishment of the wicked (*duṣṭa-nigraha*), while the second speaks of the protection of the good (*śiṣṭa-rakṣaṇa*). When the Lord churned the Milk Ocean with effortless power, he assumed multiple forms — beneath Mandara, above it, and at the shore — solely to favour the gods. For one endowed with such power, what difficulty could there be in crossing the salt ocean and destroying Laṅkā?
+
+The ocean-king himself came and bowed at Rāma’s feet. Laṅkā, using the sea as a water-fortress and standing upon Trikūṭa mountain behind massive fortifications, was nevertheless reduced to ruin. “Master of the bow” and “great hero” therefore indicate both the irresistible power of his bow and his heroic prowess. (8)
 </details>
 </details>
 ## ०९ तळैयविऴुम् नऱुङ्गुञ्जित्तयरतन्
@@ -1406,6 +1866,72 @@ Oh one whose divine hair is fragrant and which gets loosened despite being tied 
 We shall take up next, the 10th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The eighth pāsuram emphasizes the building of the bridge; this ninth one emphasizes the destruction of Laṅkā.
+
+**Tamil Mūlam**
+
+தளையவிழும் நறுங்குஞ்சித் தயரதன் தன் குலமதலாய்!  
+வளையவொரு சிலையதனால் மதிளிலங்கை யழித்தவனே!  
+களைகழுநீர் மருங்கலரும் கணபுரத்தென் கருமணியே!  
+இளையவர்கட்கருளுடையாய்! இராகவனே! தாலேலோ.
+
+**IAST Transliteration**
+
+taḷaiyaviḻum naṟuṅkuñcit tayarataṉ taṉ kulamatalāy!  
+vaḷaiyavoru cilaiyataṉāl matiḷilaṅkai yaḻittavaṉē!  
+kaḷaikaḻunīr maruṅkalarum kaṇapuratteṉ karumaṇiyē!  
+iḷaiyavarkaṭkaruḷuṭaiyāy! irākavaṉē! tālēlō.
+
+**English Translation of the Pāsuram**
+
+O child and uplifter of Daśaratha’s lineage, with luxuriant fragrant locks loosening from their tie! O you who, bending that one incomparable bow, destroyed walled Laṅkā with it! O my dark jewel of Kaṇṇapuram, where discarded red water-lilies bloom again along the watery margins! O you who are gracious to your younger brothers, Rāghava — *tālēlō*!
+
+**English Translation of the Commentary**
+
+*Taḷai aviḻtal* means either the loosening of a binding or blossoming. Rāma’s thick masculine hair was so abundant that the knot appeared ready to come loose. Precisely for this reason, when he was still a young boy his hair was tied with a golden band, as recalled by the expression *śikhī kanakamālayā*, “with a topknot bound by gold.” This emphasizes the strongly masculine beauty appropriate to a *mahāvīra*. *Kuñci* denotes male hair or locks, and *naṟu* indicates intense fragrance. Some also explain that just as flowers open when their fragrance becomes abundant, so the fragrant locks seem themselves to blossom and loosen.
+
+*Kula-matalai* is “the child who uplifts the lineage”; some take *kulam* in the sense “excellence.” “One bow” may refer specifically to the divine Vaiṣṇava bow given to Rāma by the great sage Agastya:
+
+**Cited Sanskrit**
+
+इदं दिव्यं महच्चापं हेमरत्नविभूषितम् ।  
+वैष्णवं पुरुषव्याघ्र निर्मितं विश्वकर्मणा ॥
+
+**IAST**
+
+idaṃ divyaṃ mahac cāpaṃ hemaratnavibhūṣitam |  
+vaiṣṇavaṃ puruṣavyāghra nirmitaṃ viśvakarmaṇā ||
+
+**Translation**
+
+“O tiger among men, this is a great divine Vaiṣṇava bow, adorned with gold and gems and fashioned by Viśvakarman.”
+
+“Walled Laṅkā”: from the first breaking of the fortifications during the entry into the city until the complete destruction of Laṅkā, the whole achievement was accomplished through that one bow.
+
+“Gracious to the younger ones” is plural. Rāma had already shown grace to Sugrīva, the younger brother of Vāli; similarly he bestowed his favour upon Vibhīṣaṇa, the younger brother of Rāvaṇa. Though Vibhīṣaṇa had been symbolically consecrated even before Rāvaṇa’s fall, his formal coronation in Laṅkā occurred afterward. The plural may also look ahead to Rāma’s return to Ayodhyā, where he would shower grace upon his own younger brothers Bharata and Śatrughna.
+
+On the battlefield Daśaratha appeared together with Brahmā and the other gods. Rāma bowed and, at the proper moment, prayed that Daśaratha’s terrible rejection of Kaikeyī and Bharata should no longer take effect:
+
+**Cited Sanskrit**
+
+सपुत्रां त्वां त्यजामीति यदुक्ता कैकयी त्वया ।  
+स शापः कैकयीं घोरः सपुत्रां न स्पृशेदिति ॥
+
+**IAST**
+
+saputrāṃ tvāṃ tyajāmīti yad uktā kaikayī tvayā |  
+sa śāpaḥ kaikayīṃ ghoraḥ saputrāṃ na spṛśed iti ||
+
+**Translation**
+
+“You had said to Kaikeyī, ‘I abandon you together with your son.’ May that terrible curse not touch Kaikeyī or her son.”
+
+The phrase thus also recalls Rāma’s extraordinary goodness in seeking grace even for those whose actions had caused his exile. (9)
+</details>
 </details>
 
 ## १० देअरैयुमशुररैयुम् दिशैहळैयुम्
@@ -1558,6 +2084,36 @@ Oh one who created celestial entities, demonic entities and the worlds in all th
 
 We shall take up the last pAsuram of this decad, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தேவரையும் அசுரரையும் திசைகளையும் படைத்தவனே!  
+யாவரும் வந்தடி வணங்க அரங்கநகர்த் துயின்றவனே!  
+காவிரிநல் நதிபாயும் கணபுரத்தென் கருமணியே!  
+ஏவரிவெஞ்சிலை வலவா! இராகவனே! தாலேலோ.
+
+**IAST Transliteration**
+
+tēvaraiyum acuraraiyum ticaikaḷaiyum paṭaittavaṉē!  
+yāvarum vantaṭi vaṇaṅka araṅkanakart tuyiṉṟavaṉē!  
+kāvirinal natipāyum kaṇapuratteṉ karumaṇiyē!  
+ēvariveñcilai valavā! irākavaṉē! tālēlō.
+
+**English Translation of the Pāsuram**
+
+O creator of the gods, the asuras, and all the directions! O you who reclined in the city of Araṅgam so that all might come and worship your feet! O my dark jewel of Kaṇṇapuram, through which the excellent Kāverī flows! O mighty wielder of the long, fierce bow that dispatches its arrows, Rāghava — *tālēlō*!
+
+**English Translation of the Commentary**
+
+The first line states that he created the sentient beings of both auspicious and inauspicious dispositions — Brahmā, Śiva, and the other devas on the one hand, the asuras on the other — together with all directions and the entire cosmos that serves as the field of their experience. This recalls the hymns addressed to Rāma by Brahmā and the gods, and by sages at Ayodhyā.
+
+The second line indicates a further mystery. Rāma gave Śrī Raṅganātha to Vibhīṣaṇa; then, becoming as it were that very Lord, he remained reclining at Śrīraṅgam instead of going on to Laṅkā, so that even people like us who cannot journey to Laṅkā may come near and worship him. The third line says that this same Lord also grants Vibhīṣaṇa his vision at Tirukkaṇṇapuram.
+
+*Ē-vari veñ-cilai*: in the fourth pāsuram the expression was *ē-maruvum cilai* or *ē-maruvu veñ-cilai*. Here *varittal* can mean “to direct or appoint,” so the bow is one that directs arrows; *vari* may also mean beauty or length. (10)
 </details>
 </details>
 ## ११ कन्निनन् मामदिळ्
@@ -1721,6 +2277,83 @@ kulaSEkhara AzhwAr, who has the regal, white coloured umbrella and who holds the
 
 Next, we shall take up the pravESam of the 9th decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கன்னி நன்மாமதிள் புடை சூழ் கணபுரத்தென் காகுத்தன்  
+தன்னடிமேல் தாலேலோ வென்றுரைத்த தமிழ்மாலை  
+கொல்நவிலும் வேல் வலவன் குடைக் குலசேகரன் சொன்ன  
+பன்னிய நூல் பத்தும் வல்லார் பாங்காய பத்தர்களே.
+
+**IAST Transliteration**
+
+kaṉṉi naṉmāmatiḷ puṭai cūḻ kaṇapuratteṉ kākuttaṉ  
+taṉṉaṭimēl tālēlō veṉṟuraitta tamiḻmālai  
+kolnavilum vēl valavaṉ kuṭaik kulacēkaraṉ coṉṉa  
+paṉṉiya nūl pattum vallār pāṅkāya pattarkaḷē.
+
+**English Translation of the Pāsuram**
+
+These ten recited Tamil verses are a garland sung upon the feet of my Kākutstha at Kaṇṇapuram, encircled by excellent, great, imperishable walls, each verse saying “*tālēlō*” as a lullaby. They were spoken by Kulacēkara beneath the royal umbrella, mighty with the spear practiced in killing. Those who master all ten are devotees of excellent and intimate devotion.
+
+**English Translation of the Commentary**
+
+The gloss is: Tirukkaṇṇapuram is surrounded on every side by an excellent, great, imperishable wall. “My Kākutstha” is Rāma, the Āḻvār’s own family-deity. The Tamil garland is composed upon his sacred feet and repeatedly includes the word *tālēlō*, “this is my lullaby for you.” Kulacēkara, a king beneath the royal umbrella and a warrior whose spear is practiced in killing, says that these ten verses contain the meanings of the sacred texts that are recited and studied. Those who master them become excellent devotees.
+
+“Kaṇapuram — my Kākutstha”: because every pāsuram has said “my dark jewel at Kaṇapuram,” the lullaby is plainly directed to the Lord of that sacred place. The most natural syntactic connection is therefore between “at Kaṇapuram” and “my Kākutstha,” not between “Kaṇapuram” and “spoken by Kulacēkara.” “My Kākutstha” may indicate that even if the deity there is Saurirāja, the Kṛṣṇa-form, he manifested to the Āḻvār specifically as Kākutstha, Rāma.
+
+There is no needless repetition between “uttered” and “spoken.” One verb belongs to the subject-matter — the lullaby uttered upon the Lord’s feet — while the other belongs to the speaker, the Āḻvār who composed it. Alternatively, “uttered with *tālēlō*” may mean that the Āḻvār repeats the sort of lullaby that Kauśalyā’s nurses and attendants would have uttered.
+
+It is difficult to say that the Āḻvār literally imagined himself to be Kauśalyā throughout this Tirumoḻi, because the opening “the precious womb of Kauśalyā of abiding fame” would then amount to his praising himself. Since he begins by saying “my Kākutstha,” *Kulacēkaraṉ* should accordingly be understood as “I, who am called Kulacēkara.”
+
+Śrī Parāśara Bhaṭṭar too, in his commentary on the *Viṣṇu-sahasranāma*, brings the Lord of Tirukkaṇṇapuram into his explanation of the name occurring in the sequence:
+
+**Cited Sanskrit**
+
+कालनेमिनिहा शौरिः ... शूरः ...
+
+**IAST**
+
+kālaneminīhā śauriḥ ... śūraḥ ...
+
+**Translation**
+
+“Destroyer of Kālanemi; Śauri ... the Hero ...”
+
+There Bhaṭṭar explains *Śauri* as “the son of Vasudeva, who is called Śūra.” The immediately following name *Śūraḥ*, however, is explained with reference to Rāma. In that discussion he cites the Rāma dwelling at Citrakūṭa:
+
+**Cited Sanskrit**
+
+धराधरे चित्रकूटे रक्षःक्षयकरो महान् ।  
+संस्थितश्च परो रामः पद्मपत्रायतेक्षणः ॥
+
+**IAST**
+
+dharādhare citrakūṭe rakṣaḥ-kṣayakaro mahān |  
+saṃsthitaś ca paro rāmaḥ padmapatrāyatekṣaṇaḥ ||
+
+**Translation**
+
+“On the mountain Citrakūṭa abides the supreme and mighty Rāma, destroyer of the rākṣasas, whose long eyes are like lotus petals.”
+
+Kulacēkara, having here enjoyed Saurirāja, proceeds only one Tirumoḻi later to enjoy Rāma in the form beginning “within sacred Citrakūṭa in the city of Tillai.” It may be that Bhaṭṭar likewise follows this linkage when he interprets the name *Śūra* through the Rāma of Citrakūṭa. (11)
+
+**Colophon**
+
+The sacred feet of the Āḻvārs, Emperumāṉār, and Deśika are our refuge. Thus ends the commentary in *Prabandha-rakṣā* on Perumāḷ Tirumoḻi 8, “Maṉṉu Pukaḻ.”
+
+---
+# Ninth Tirumoḻi — “Vaṉ Tāḷiṉ Iṇai”: Daśaratha’s Lament at Rāma’s Exile
+
+**Introductory Commentary**
+
+Devakī grieved because she did not obtain the experience of the Lord’s childhood. Kauśalyā, by contrast, did enjoy that childhood. Remembering Kauśalyā’s fortune, Kulacēkara himself has just sung a lullaby to Rāma. Now, wishing to experience Śrī Rāma more completely, he turns to another form of separation. Among all those who suffered because they could no longer see Rāma, the Āḻvār considers none comparable to Daśaratha, and he therefore voices the manner of the emperor’s grief.
+
+Devakī was separated from Kṛṣṇa when he was only an infant. Even so, she endured the pain and later enjoyed him fully in his youth. Rāma, on the other hand, had already reached an age at which he could protect himself when he went to the forest; moreover Daśaratha’s separation from him would have been only for a limited number of years. Yet Daśaratha found even that separation unbearable. His grief may be compared to that of Cintayantī, who, unlike the other cowherd women, could not reach Kṛṣṇa at all and gave up her life. Thus the Āḻvār contemplates the state of the emperor who could not survive separation from Rāma.
 </details>
 </details>
 

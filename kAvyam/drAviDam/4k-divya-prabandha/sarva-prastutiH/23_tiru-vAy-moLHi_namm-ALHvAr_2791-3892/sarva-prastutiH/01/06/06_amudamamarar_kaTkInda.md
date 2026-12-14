@@ -322,4 +322,24 @@ Deriding their motives, AzhwAr explains the distinction between their goal and h
 - *nimir thirai nIL kadalAnE* – Are they giving him up due to lack of proximity? He is lying down in the same ocean where the nectar is found. Even for those who don’t understand his glories, he is readily available to be woken up and engaged in resolving their issues. The ocean is broad as explained in thiruvAimozhi 8.10.8 “*thALum thOLum mudigaLum samanilAtha pala parappi*” (spread out his feet, shoulders and heads which are incomparable) and with high tides (due to his touch). It is said in mudhal thiruvandhAdhi 19 “*mAlum karungadalE en nORRAy*” (Oh dark ocean! what penance did you do to have emperumAn lying in such a mesmerized state in you?).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Nedumāl, of the upraised radiant disc, who gave the nectar to the immortals — He of the long ocean of surging waves is far sweeter even than that nectar. (Amudam) Our Lord — tenderly loving to His devotees, of a nature to give His very Self to them, of boundless splendour, and, by the beauty of bearing the sacred disc, an object of supreme enjoyment surpassing even amṛta — [is such that,] though people behold His disc and His
+
+hand, some yet carry off utterly petty lesser benefits! ‘What luckless ones!’ Contemplating the loss of the seekers-of-other-benefits raised in the previous verse, the Āzhwār grows miserable, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Great Tirumāl, bearer of the fiercely radiant discus, gave nectar to the immortals; yet He Himself is immeasurably sweeter than nectar. He reposes in the long ocean of swelling waves.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the sixth verse the Āḻvār reproaches those who make the supremely enjoyable Lord their means but turn away from Him to seek other rewards.
+
+**Vyākhyāna:** “Gave nectar to the immortals ...”: He does not despise the gods because they desire an inferior human end; He churned the ocean and gave them nectar. He bears the radiant divine discus of unlimited brilliance, and is overcome with affection by the mere approach of a devotee. Yet He is infinitely more enjoyable than the nectar they sought as their enjoyment. “He of the great ocean ...”: He is not far away. Indeed, to make Himself helpful to those who approach Him, He graciously reposes in the very ocean from which the desired nectar arose.
+</details>
 </details>

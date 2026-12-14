@@ -371,4 +371,24 @@ Similar to nampiLLai‘s vyAkyAnam.
   - The omniscient lord himself cannot comprehend this since he himself says in bhagavath gIthA 4.9 “*janma karma cha mE dhivyam*” (my birth and activities are so divine that I myself am bewildered thinking about them).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Risen supreme — with none higher — above the whole perfect path of righteousness; He who is the very ground of dharma through creation, dissolution, and the interval between; He who becomes the well-appointed immortals, and all things, and all beings — that all-embracing Nārāyaṇa: who can [fully] know His wondrous nature? (Amaivuḍai) Nārāyaṇa possesses that sovereignty which consists in having, ready at hand, the agency of the creation, the dissolution, and the intermediate dissolution of the world — a sovereignty established by the flawless, supreme, matchless path of all merit, superior to every other human end, and utterly self-sufficient (nirapekṣa). He possesses too the self-sufficient sovereignty of being the Self even of the self-sufficient gods — Brahmā, Rudra, and the rest — and of all other sentient and insentient beings. And yet this same Nārāyaṇa comes and is born as one of the same kind [as His devotees] and remains easy
+
+of access. This astonishing quality — is it within anyone else’s reach? he asks. TRANSLATOR’S NOTE The paradox sharpened: the very One who is self-sufficient Lord even of the great gods, who needs nothing, chooses to be born “of the same kind” as lowly creatures. That a being of infinite majesty should also be infinitely approachable is, for Piḷḷān, the wonder no rival deity can match.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He rises beyond every properly established way of righteousness. He is the well-ordered cause of creation and dissolution and of the intervening states; He Himself is the ordered immortals, all things, and all persons. Who can comprehend the wonder of Nārāyaṇa's manifestation?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The third verse explains that the praiseworthy secret of the incarnations of Nārāyaṇa, the Lord of all, is inaccessible even to Brahmā and others of surpassing knowledge.
+
+**Vyākhyāna:** “All established ways of righteousness”: He is supreme even over all paths of dharma, each of which has the settled order “By performing this practice one obtains this result.” He also possesses the established ability to produce creation, total dissolution, and intermediate dissolution merely by resolving that they occur; this condition is especially well established in Him. Brahmā and other gods likewise possess their ordered capacities; and there are all insentient things and all sentient persons. “He Himself is all”: All of these function as His distinguishing modes or attributes (*viśeṣaṇas*), so that it is proper to predicate them of Nārāyaṇa Himself. Who, then, comprehends His wondrous manner?
+</details>
 </details>

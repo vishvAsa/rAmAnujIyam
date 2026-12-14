@@ -481,4 +481,24 @@ Different adhikAris (qualified persons) based on their level of knowledge take s
 ‌विभिन्न अधिकारुलु (अर्हतगल व्यक्तुलु) वाळ्ळ ज्ञानस्थायिनि बट्टि वारि कोरिकल प्रकारं वरालिच्चु देवतलगा भाविंचि अयादेवतलनु आश्रयिस्तारु. आ कोरिकलु नॆरवेर्चुट आया देवतलकि तगुनु कूडा. कानी, सर्वाधिकारि अयिन भगवान् आ देवतललो अंतरात्म (अंतर्यामि) गा उंडि, वाळ्ळ कर्मानुसारंगा  आ अधिकारुलनु वाळ्ळ लक्ष्यालकि चेरुस्ताडु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+According to each one’s own knowledge, in each one’s own way, those various persons approach ‘that one is our deity’ and become his servants; and those various deities they approach are not lacking [in granting the fruits]; each attains the fruit according to his own ordained path. (Avaravar) Those various persons, devoted to acts such as the Jyotiṣṭoma that are means to heaven and the like, according to their own knowledge conceive of the various deities — Indra and the rest — as the ones to be worshipped by their rites and as the bestowers of the fruits they desire, and so worship them by those acts. And those various deities — Indra and the others — who are thus worshipped are not deficient in granting the fruits desired by their several worshippers. How so? Because it is the Supreme Person Himself who, standing as the inner Self (antarātman) of those deities — Indra and the rest — is the bestower of the fruit of all acts
+
+and the One truly worshipped in all worship, so that, by the path laid down in scripture, those persons worship Indra and the others and obtain the fruits they desire. What is the authority (pramāṇa) for this? Such śruti and smṛti texts as: ‘The world, manifold, born and being born as offering and gift, He upholds — the navel of creation’; ‘where the four priests attain their wealth through the gods’; ‘whatever form [of deity] a devotee wishes to worship with faith’; ‘I alone am the enjoyer and the Lord of all sacrifices’; ‘the enjoyer of sacrifices and austerities’; ‘those who worship the ancestors and the gods’ — and so on. Thus what this verse teaches is: since our Lord, as the inner Self of all deities, is the One worshipped in every act and the giver of every fruit, the protection of the world too is dependent upon Him. TRANSLATOR’S NOTE A pivotal verse for the tradition’s account of other gods. Piḷḷān does not deny that Indra and the rest give real fruits; he explains why they can — because Viṣṇu indwells them as their Self, so all worship ultimately reaches Him and all fruits flow from Him. The chain of Veda-and-Smṛti citations (from  the  Puruṣa-sūkta  context,  the  Gītā,  etc.)  is characteristic of the Ārāyirappaḍi’s method of anchoring the Tamil verse in Sanskrit scripture.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Each, according to the kind and extent of his understanding, approaches as his own Lord the deity he conceives as such. These lords of theirs lack no power to give the desired fruit: the Supreme Lord stands in them all, according to each one's appointed order.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The fifth verse states that the continuance and support (*sthiti*) of all things depend upon the Lord.
+
+**Vyākhyāna:** “Each according to his understanding”: Aspirants with various desires for particular fruits, conditioned by their own natures, resort by the different ways known to them to those several deities who can bestow the fruits they seek, considering each deity their exclusive master. “Their own deities”: The deities sought are not powerless to fulfil the requests of their worshippers. The worshippers approach their deities in the prescribed manner; the deities can confer fruits because the Lord of all stands within them as their indwelling Self (*antaryāmin*), making their power effective.
+</details>
 </details>

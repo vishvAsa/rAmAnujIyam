@@ -257,4 +257,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ivai enna upAyangaLE* – As the chEthanas are many, their protection will also be in many forms; and since emperumAn is sarvagya (omniscient) he will know all such means; what \[amazing\] means are these!
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கள்ளவிழ் தாமரைக்கண் கண்ணனே! எனக்கொன்றருளாய் உள்ளது மில்லதுமாய் உலப்பில்லனவாய் வியவாய் வெள்ளத் தடங்கடலுள் விடநாகணை மேன்மருவி உள்ளப்பல் யோகுசெய்தி இவையென்ன வுபாயங்களே! Verse. O Kaṇṇaṉ of the lotus-eyes where the honey (kaḷ) opens! Make [me] clear [about] one [thing]! Being [both] that which is (uḷḷatu) and that which is not (illatu), endless, [ever] a wonder — clinging upon the poison-serpent couch within the flood-[filled] great sea, you work in [your] mind (uḷḷam) many contrivings (yōku): what [manner of] devices (upāyam) are these! Commentary. (கள்ளவிழ்) O Kaṇṇaṉ of sacred eyes like the honey-dripping (madhusyandi) lotus! You must make [it] clear [about] one [thing] for me: being both the sentient one (cetana) — [who] may be said to “be” (uḷḷatu), being eternal (nitya); and material nature (prakṛti) — [which] may be said “not to be” (illatu), being of the nature of transformation (pariṇāma-svabhāva) and partaking of a different state each moment (prati-kṣaṇam avasthāntara-bhāk) — clinging upon the poison-serpent couch within the flood-[filled] great sea, you work in [your] sacred heart (tiru-uḷḷam) many thoughts of protection (rakṣaṇa-cintā): what [manner of] contrivances (viraku) are these? — so he says.
+</details>
 </details>

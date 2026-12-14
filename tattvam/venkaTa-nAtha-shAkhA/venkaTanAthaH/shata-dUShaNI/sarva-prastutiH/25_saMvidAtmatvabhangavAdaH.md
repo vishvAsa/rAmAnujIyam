@@ -89,3 +89,66 @@ title = "25 संविदात्मत्वभङ्गवादः"
 इति वत्सकुलजलधिकौसुतेननृसिंहगुरुसतेन सिंहदेवेन कृतायांशतदूषणी टीकायां पञ्चविंशस्समाप्तः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 25 — Refutation of the Thesis That Consciousness Is the Self (*Saṃvidātmatvabhaṅgavāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> अन्योन्यव्यतिरिक्तयोरविजहद्धर्मत्वधर्मित्वयोर्व्यापारे गृहमेधिनोरिव ययोः साहित्यमासूत्र्यते ।
+>
+> सा संवित्सकलार्थसाधकवपुस्तत्सिद्धभोगः प्रभुः, श्रीमानस्तु स मे समस्तदुरितोत्ताराय नारायणः ॥
+
+May the glorious Lord Nārāyaṇa deliver me from every evil. His consciousness and his lordly self, though distinct, stand inseparably related as attribute and possessor of the attribute; their conjunction in activity resembles that of partners in a household. That consciousness reaches all objects, and the Lord enjoys what is apprehended through it.
+
+The opponent infers: **“Consciousness is the self, because it is not insentient. Whatever is not the self lacks this property, like a pot.”** This is unsound. If “not insentient” means appearing to itself, the alleged reason is not established in cognition as we understand it. If it means possessing illumination inseparably, the property belongs to pleasure and similar states as well, which even the opponent, following discussions with Buddhist philosophers, does not identify as the conscious self. If it means not needing another item of its own kind, the property belongs to lamps and sometimes to pots. Moreover, cognition is **not independent of a self**: it appears to its possessor, not to every other conscious individual. Were it wholly independent of a subject, its revelation to others would follow without explanation.
+
+If the opponent means “self-luminous without any other cognition,” one must ask whether it is self-revealing **to itself or to another**. The first is not established; the second works against the thesis, since cognition illuminates another subject and thus functions like an object rather than the subject itself. Otherwise every pot too could be called a self merely because it becomes manifest to someone. What remains is simply “because it is knowledge,” or “because it is illuminating.” But illumination for whom? To itself? To someone else? Or to no one? The first two face the same difficulty; if to no one, “illumination” has lost its meaning.
+
+Consider next **what is meant by “being a self,”** the very property to be proved. Is it (1) being a knower; (2) being distinct from both what knows and what is known; (3) appearing to itself; (4) possessing illumination without interruption; (5) illuminating itself; (6) not differing from oneself; or (7) some other condition?
+
+**1. Being a knower.** Knowledge belongs to a knower; it is the latter's attribute. Making one and the same cognition both its own possessor and the possessed property assigns it contrary relations. It does not solve the difficulty to identify knowledge with its substrate, and even the opponent does not accept an unqualified identity-and-difference between attribute and possessor. Nor is cognition ordinarily experienced as the bearer of another cognition, any more than one desire is normally the substantive possessor of a second desire. If you make a momentary cognition the knower, you incur the difficulties about recognition and remembrance already raised against the Buddhist theory. If you make it enduring, is it a **subjectless** cognition or does it have a subject? If what you mean by subjectless cognition is simply our self with its cognitive character, you have established something we accept; if it means cognition without any possessor, that condition has not been established. If cognition already belongs to a knower, you have multiplied the knowers. If further cognitions are also knowers for the same reason, either an infinite regress results or the reason is inconsistent. Proving **real** knowership in your consciousness contradicts your own view; proving only an **imputed** knowership grants what we already accept, that self-ascriptions can be incorrectly superimposed. The thesis that ordinary knowership is only imputed will be answered separately.
+
+**2. Being different from what knows and from what is known.** This falls with the first alternative, and it also makes a supposedly unobjectifiable awareness something spoken of as an object of cognition.
+
+**3. Appearing to oneself.** Ordinary experience shows cognition as manifest **to its owner**. The idea that the result of illumination belongs to some subject means that the subject can act in consequence of the awareness. You yourselves do not give bare cognition the entire capacity for action or ordinary transactions. Proving merely a *superimposed* subjecthood is, as before, no substantial disagreement.
+
+**4. Never losing manifestation.** Even if admitted, this does not establish selfhood. Pleasure and pain too can be manifest whenever present, yet they are not selves.
+
+**5–6. Illuminating itself, or not being other than itself.** Each can either be granted without entailing selfhood or collapses into an irrelevant truism.
+
+**7. Some other condition.** If this means identity with the self already accepted by both parties, the contradictions remain. If it only means being called “self” by some usage, nothing disputed has been proved.
+
+**New proposal.** Instead take the self as subject and prove it identical with knowledge because it is a self. **Answer.** That merely reverses the same confusion of a possessor with a possessed property. If it proves that the self is conscious, we agree. If it asserts that what is ordinarily called knowledge is no more than a particular state of the self, that state is precisely what we identify as cognition, while the substrate of the state is the knower. Even on a view close to Vaiśeṣika, a possessor of knowledge must be distinct from its cognitive states.
+
+Perhaps the state is unreal. Yet the absence of a genuine corrective cognition makes the reality of these experienced states hard to deny. It may be said that this proves only a self possessing infinitely many changing states, not the distinction between a knowing subject and its knowledge. But that very account already supplies what we need: an enduring subject and the knowledge belonging to it. If one debates whether eternal knowledge undergoes contraction and expansion or instead infinitely many cognitive states arise in a knower, the scriptural approach supports the former; the alternative depends merely upon an economy of assumptions. **Neither account establishes the Advaitin's proposed identity of bare consciousness and self.**
+
+**Scriptural objection.** Scripture says the self is knowledge. **Answer.** We must reconcile that with the many scriptural statements that directly describe the self as **knower**, as well as with perception. A verse expresses the interpretive principle:
+
+> श्रुतिप्रत्यक्षसंसिद्धे ज्ञातृत्वे ज्ञानताश्रुतिः ।
+> नेया तद्गुणसारत्वात्स्वप्रकाशतयाऽपि वा ॥
+
+“When knowership is established by revelation and perception, passages that call the self ‘knowledge’ should be understood as emphasizing its essential possession of knowledge, or its self-luminous nature.”
+
+For instance, scripture asks:
+
+> विज्ञातारमरे केन विजानीयात्
+
+“By what could one know the knower?” [The citation as transcribed in the source is incomplete.]
+
+Hundreds of such passages affirm that the self is a knower. Statements associating the self with knowledge exclude inertness, not the fact of its knowing. Otherwise the scripture which was supposed to establish the doctrine could have **no listener**. A mere awareness without knowership cannot listen. Perhaps the ego listens. For whose sake—its own or another's? Not for its own, since in the opponent's liberation the ego must perish; no one knowingly listens to teaching solely in order to be annihilated. Not for another's, since no such purpose has been established through its self-destruction. By contrast, what we call “I” is a genuine conscious self capable of listening, knowing and seeking liberation.
+
+*Here ends the twenty-fifth vāda, refuting the identification of the self with awareness taken as a bare attribute.*
+
+**Explanation in simple terms**
+
+Deśika argues that **knowing** is something a **knower** does, and that the awareness by which the knower apprehends objects should not be confused with the knower as a substantial self. His opponent tries to infer selfhood from consciousness's being non-inert or self-revealing. Deśika tests several possible meanings of both the reason and the conclusion, finding that they either prove too much, prove something already granted, or confuse the bearer of a quality with the quality itself. He reads scriptural phrases that call the self “knowledge” alongside passages such as “By what could the knower be known?” The self is essentially conscious but not reducible to an objectless episode of knowing.
+
+---
+
+---
+</details>
+
+</details>

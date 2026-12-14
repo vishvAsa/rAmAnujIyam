@@ -298,4 +298,32 @@ But why is this “desire to see emperumAn” considered as ignorance?
 - *ninnai aRindhu aRindhu* – It is only my ignorance that I am not remaining peacefully without realizing that emperumAn does not have the intention to be present in front of me even after being 1) the apt protector for me, 2) one who is omniscient to know the cause of this situation and provide a remedy, 3) being omnipotent to fulfil the task which is taken up, 4) having compassion to show his mercy to me and 5) is omnipresent. It is not that I am apt (to protect myself) and you are not; it is not that I am omniscient and you are ignorant; its not that I am omnipotent and you are incapable; it is not that I am omnipresent and you are miniscule; it is not that you are cruel to let me suffer; being the owner and not caring for your belonging only implies that you don’t have the intention to do so – not being  at peace \[knowing all these\] is purely due to my ignorance only.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நோக்கி நோக்கி உன்னைக் காண்பான் யானென தாவியுள்ளே, நாக்கு நீள்வன் ஞானமில்லை நாடோறு மென்னுடைய, ஆக்கையுள்ளு மாவியுள்ளும் அல்லபுறத்தினுள்ளும், நீக்க மின்றி யெங்கும் நின்றாய்! நின்னை யறிந்தறிந்தே. Verse. Looking and looking, [longing] to behold you, I stretch out my tongue [in yearning] within my very soul; [yet] I have no [wisdom]. Day after day — O you who stand everywhere, without removal [without ceasing], within my body, and within my soul, and within [all] else besides! — [even] knowing and knowing you [thus present]! Commentary. (நோக்கி) Knowing full well that your withholding yourself from me — [you] who stand present (sannihita) everywhere without removal, within my body, and within my soul, and within [all] else besides — is [only] your not being minded to show yourself: yet even so, looking and looking, I go on longing within myself to behold you. What an ignorant one (ajña) [am I]! — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நோக்கிநோக்கிஉன்னைக்காண்பான் யானெனதாவியுள்ளே
+நாக்குநீள்வன்ஞானமில்லை நாள்தோறும்என்னுடைய
+ஆக்கையுள்ளும்ஆவியுள்ளும் அல்லபுறத்தினுள்ளும்
+நீக்கமின்றிஎங்கும்நின்றாய் நின்னையறிந்தறிந்தே.
+
+**IAST transliteration**
+
+nōkkinōkkiuṉṉaikkāṇpāṉ yāṉeṉatāviyuḷḷē
+nākkunīḷvaṉñāṉamillai nāḷtōṟumeṉṉuṭaiya
+ākkaiyuḷḷumāviyuḷḷum allapuṟattiṉuḷḷum
+nīkkamiṉṟieṅkumniṉṟāy niṉṉaiyaṟintaṟintē.
+
+**Verse translation:** Searching and searching to see you, I long for you deep within my soul, unable even to express the desire fully. I have no understanding! Every day you dwell without separation everywhere—in my body, my soul, and beyond them—and yet I keep seeking you, knowing this again and again.
+
+**Commentary — introductory note:** Though the Lord is constantly present within me, he does not show himself because he does not choose to do so. Knowing this, I still crave to see him every instant; the reason is my lack of sense.
+
+**Commentary — detailed explanation:** I look everywhere in order to see you; unable to fill my mouth with words expressing the desire, I keep longing in my innermost heart. “No knowledge” means lack of discernment. Although you are present without interruption in my soul, body, senses, and other things, constantly and everywhere, I clearly know that what you do not do is simply what you have not chosen to do. Nevertheless I go on longing.
+</details>
 </details>

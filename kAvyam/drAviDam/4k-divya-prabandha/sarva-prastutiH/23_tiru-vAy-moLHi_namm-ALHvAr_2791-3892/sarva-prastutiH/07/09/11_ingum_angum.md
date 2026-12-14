@@ -268,4 +268,11 @@ When asked “These pAsurams were mercifully spoken by you with mind, speech and
 - *inbam payakkumE* – As said in thaiththirIya upanishath Anandhavalli 7 “*EshahyEvAnandhayAthi*” (he – emperumAn – himself makes jIvAthmA ecstatic), the bliss acquired by eternal bhagavath anubhavam will be granted.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இங்குமங்கும் திருமாலன்றி யின்மை கண்டு அங்ஙனே வண்குருகூர்ச் சடகோபன் இங்ஙனே சொன்ன வோராயிரத்திப்பத்து எங்ஙனே சொல்லிலுமின்பம் பயக்குமே. Verse. Beholding [that,] here or there, [there is] none save Tirumāl [as benefactor], and so [filled with that feeling], Caṭakōpaṉ of bounteous Kurukūr [thus] uttered — of the thousand [thus] uttered so, these ten, however (eṅṅaṉē) one utter [them], shall yield bliss (iṉpam)! Commentary. (இங்குமங்கும்) Contemplating (anusandhāna) [the truth] that there is no benefactor (upakāraka) save him who is the Lord of Śrī (śriyaḥ-pati), and being filled with that feeling (bhāva-yukta), the Āḻvār told the great benefit (mahopakāra) [wherewith the Lord] graciously made him sing the Tiruvāymoḻi: this Tiruvāymoḻi, however one utter [it], shall yield bliss (iṉpam) — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · SEVENTH PAT TU · DECADE 10 7.10 — “Iṉpam payakka” இன்பம் பயக்க எழில் மலர் மாதரும் தானும் To make the Āḻvār sing the Tiruvāymoḻi, the Lord came — just as he was enshrined in the Sacred Land, with his whole retinue — to Tiruvāṟaṉviḷai, and made him sing, and, listening to the song as Garuḍa recited his qualities, sat content, as Pirāṭṭi sat content in the aśokagrove. Now the Āḻvār longs to go and experience Tiruvāṟaṉviḷai: verse by verse he yearns for the day to reach it, circumambulate, and worship it; then turns to his fellow devotees — contemplate and worship it, and your sufferings end; take refuge in him, for there is no other means; he is the tender protector who saved Gajendra. At the last he affirms that Tiruvāṟaṉviḷai itself is the goal, even for those in the Sacred Land, and that the Lord, being all-knowing, knows how his heart lies bowed at its very name. This decade closes the Seventh Pattu, and the volume.
+</details>
 </details>

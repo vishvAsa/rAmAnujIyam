@@ -81,3 +81,65 @@ title = "23 संविन्नानात्वनिषेधकानु�
 वत्सकुलजलधिकौस्तुभनृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणीटीकायां त्रयोविंशः समाप्तः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 23 — Refutation of the Inference Denying the Plurality of Cognitions (*Saṃvinnānātvanishedhakānumānabhaṅgavāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> प्रतिपुरुषमनेकाः प्रत्यवस्थं विचित्राश्शुभगतिषु धियो यश्चोदयत्यञ्जसा नः ।
+>
+> अखिलचिदचिदन्तर्यामि तद्विष्णुसंज्ञं सवितुरहमुपासे तस्य देवस्य भर्गः ॥
+
+I meditate on that brilliance of the divine Sun, called Viṣṇu, the inner ruler of all conscious and unconscious realities, who sets in motion in each individual the many and diverse cognitions appropriate to their states and directed toward auspicious ends.
+
+The opponent proposes: “Consciousness is not manifold, because it is unborn. Whatever is many is born, as a pot is. The differences of cognition now perceived arise only through distinctions of object and subject, as the one space seems divided by pots, or one moon appears as several moons in moving water, or—as others teach—through relations superimposed upon one thing. To posit genuinely different cognitions is to multiply entities needlessly.”
+
+We reply that the proposed conclusion is ambiguous. Is consciousness to be proved (1) different from nothing whatever; (2) not different from anything of another kind; (3) not different from consciousness considered as its own nature; (4) not different from any other cognition; or (5) lacking any other members of its own kind?
+
+**1. Not different from anything.** This contradicts perception and makes it impossible to distinguish the body from the self. It also contradicts your teaching that knower and known are incompatible like darkness and light, as Śaṅkara's introductory remarks explicitly declare. Calling that difference merely unreal would make them identical in truth. If you merely deny unreal difference, you have said nothing meaningful; if you deny real difference, your negative concomitance fails, since you recognize no genuinely differentiated pot as the illustration. The *Śrībhāṣya* asks:
+
+> जन्मप्रतिबद्धः परमार्थविभागः किं क्वचिद्दृष्टस्त्वया
+
+“Have you ever observed a real distinction that is bound up with being born?” [Source spacing normalized in presenting the quotation.]
+
+If you admit that your unproduced ignorance is really distinct from consciousness, the inferential reason occurs in something possessing the opposite of what is to be proved. If you deny this real difference, ignorance becomes no different in reality from the self, exactly the consequence identified by the *Śrībhāṣya*:
+
+> अविद्याया आत्मनः परमार्थतो विभागाभावे वस्तुतोऽविद्यैव स्यादात्मा
+
+“If ignorance is not really distinct from the self, the self would in truth be nothing but ignorance.”
+
+**2. Not different from something of another kind.** No one says cognition is itself of a different kind from cognition. If this is all you prove, your conclusion is granted. Moreover ignorance, which is different in kind from cognition, is another claimed unproduced counterexample to the inference; the previous replies about its difference or unreality apply.
+
+**3. Not different from one's own cognition-nature.** The proposition is likewise granted: a thing is not distinct from its own nature.
+
+**4. Not different from another cognition.** If the “other cognition” is an actually established cognition, its distinct existence is already available, so the difference cannot simply be denied. If there is no second cognition, how can the purported difference from it become the object of negation? Perhaps “another cognition” only describes one's own awareness when it seems numerically different, as one moon is falsely reflected as many. Yet the alleged reason applies to ignorance, which certainly is not free of difference from supposed other cognitions. On a theory of ignorance composed of a beginningless succession of states, the antecedent absence of one such state is another unproduced but distinct counterexample.
+
+If you exclude such absences from your ontology, your reason becomes peculiar to the subject, and cannot be established through any suitable positive class of instances. Calling all differences merely unreal does not help: then the very consciousness under discussion is admitted to have unreal differences from “other consciousnesses,” so your thesis of freedom from such differences is unproved. If what you intend is only the **unreality** of the differences, pots too have unreal differences from another cognition on your doctrine and again furnish the unwanted class of examples. Whether a pot is unreal as a whole while consciousness is real does not remove this parallel in the precise respect to be inferred.
+
+The analogy of the reflection in water also fails. An illusory or reflected moon cannot become identical with the genuine moon merely through a statement of identity; at most the claim says the extra moons do not exist independently. When countless acts of cognition directed to differing subjects and objects are already experienced, how does one choose which cognition is genuine and which ones are illusory? Without a criterion, either all cognitions become unreal or all must be granted reality. Nor is a single real “cognition in general” independently established to serve as the one genuine item: it is the individual cognitions themselves that are experienced. If numerical unity has already been established, the inference has no further work to do.
+
+**5. Having no cognition of the same kind.** This too fails when placed alongside the opponent's one beginningless ignorance or series of prior absences, on which the unproduced reason has cases not fitting the conclusion. If sameness of type is called unreal, the type-relations of pots become unreal too, and the negative pervasion originally exhibited cannot be secured. Invoking **transactional** distinctions in pots permits equally transactional distinctions in the antecedent absences. If there is no genuine universal class in absences, the same objection applies to consciousness, whose species-character you also deny; your conclusion would simply be granted and irrelevant.
+
+The *Śrībhāṣya* therefore says in substance that the plurality of distinct **objects**, when established through undefeated perception, also establishes a corresponding differentiation among acts of seeing, as distinct things cut can indicate distinct operations of cutting.
+
+**Objection.** One act can cognize both pot and cloth, just as one blow can cut several stalks; the number of objects does not determine the number of cognitions. **Answer.** The intended differences are not merely differences in physical objects but differences in their **causal role as the particular objects of distinct cognitive acts**. Several things jointly presented through one cognitive episode may count together as its object, just as two particular sacrificial performances may together constitute a single specified instrument. Likewise several stalks cut in a single stroke may collectively stand as the object of a single cutting. But if all cognitions were numerically the same, then an episode confined to a pot would also disclose everything supposedly disclosed in every other episode. It plainly does not. Distinct cognitive operations have different and mutually non-overlapping ranges, just as distinct cuttings can.
+
+The direct perception of these different episodes defeats the appeal to “economy of assumptions”; no unnecessary multiplication occurs when differences are already experienced. Nor is that cognition itself discredited by any demonstrated defeater.
+
+**Final objection.** If Viśiṣṭādvaita accepts that the self's knowledge is eternal, how can it also admit different cognitions? **Answer.** Although knowledge belongs eternally to a self, it contracts and expands in its field of objects in accordance with karma. The differentiated **states and object-relations** of cognition therefore account for different acts of knowing. Your conception of consciousness as an absolutely unchanging, self-luminous essence allows no comparable account of distinctions. The attempted explanations in terms of concealment by *māyā* have been rejected elsewhere.
+
+*Here ends the twenty-third vāda, rejecting the inference against plurality in awareness.*
+
+**Explanation in simple terms**
+
+The opponent says: “Consciousness is unborn; only what is born can be multiple. Therefore every seeming cognition is really one and the same consciousness.” Deśika points out that **separate episodes of awareness have separately determined contents**: knowing a pot does not simultaneously mean knowing whatever another episode presents. The example of one blow cutting several stalks does not undermine this, because distinct acts are distinguished by their actual object-directed roles, not by a rigid count of physical items. Viśiṣṭādvaita can accept the self's enduring *dharma-bhūta-jñāna* and still recognize changing, karma-conditioned fields of awareness; what it rejects is the reduction of all these experienced distinctions to an absolutely featureless, invariant awareness.
+
+---
+
+---
+</details>
+
+</details>

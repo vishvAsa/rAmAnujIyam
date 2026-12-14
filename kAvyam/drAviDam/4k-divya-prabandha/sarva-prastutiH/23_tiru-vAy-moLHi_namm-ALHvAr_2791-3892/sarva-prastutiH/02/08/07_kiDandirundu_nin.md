@@ -337,4 +337,22 @@ See nampiLLai‘s vyAkyAnam.
 - *Ar kANbArE* – can anyone comprehend it?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கிடந்திருந்து நின்றளந்து கேழலாய்க் கீழ்புக் கிடந்திடும், தன்னுள் கரக்கு முமிழும், தடம்பெருந் தோளாரத் தழுவும் பாரென்னும் மடந்தையை, மால் செய்கின்ற மாலார் காண்பாரே. Verse. He lies down, sits, stands, measures; as the Boar he plunged below and lay [with her]; he hides her within himself and spews her forth; he embraces to the full with his broad, mighty shoulders the Lady called Earth — who can [fully] behold the great love (māl) that Māl works upon her? Commentary. (கிடந்து) Since this world is to the Lord the object of all his desired deeds (iṣṭa-sarva-ceṣṭā-viṣaya), it is subordinate (śeṣa) to Him alone — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He reclines, sits, stands, measures all; as a Boar He goes below and raises the earth, hides all things within and sends them out again. He embraces the wide-shouldered maiden called Earth. Who can comprehend the greatness of Māl and His love for her?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The Āḻvār had begun to list proofs of the Lord's sovereignty, each independent and sufficient, such as His reclining on the Milk Ocean. But these divine acts are without end, and he concludes that no one can comprehend them all.
+
+**Vyākhyāna:** *Kēḻal* means the Boar (*varāha*). “The maiden called Earth” signifies Bhūmi Pirāṭṭi, the divine Lady who presides over the earth. *Māl* designates the Supreme Lord; “the love that Māl shows” indicates His overwhelming attachment or infatuated concern (*vyāmoha*) for her. The expressions concerning lying, sitting, standing, measuring, rescuing, withdrawing and projecting signify His innumerable acts of protection.
+</details>
 </details>

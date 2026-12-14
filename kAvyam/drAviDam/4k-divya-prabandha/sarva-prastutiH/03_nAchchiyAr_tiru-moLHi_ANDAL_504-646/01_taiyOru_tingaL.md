@@ -1258,6 +1258,32 @@ Throughout the (thamizh) month of *thai*, I had mopped the area in which he woul
 पुष्यमि मासमु (तमिळंलो तै मासमु) अंता, आतडु वच्चे प्रांतान्नि नेनु तुडिचि शुभ्रं चेशानु. मंडपान्नि तयारु चेसानु (मंडल पूजनु निर्वहिंचडं कोसं). माघमासमुलो (तमिळंलो मासि मासमु)  मॊदटि पदिहेनु रोजुलु, वीधि गुंडा आतडु नडुस्ताडनि चक्कटि सन्ननि इसुकतो (इदि अतनि मृदुवैन पादालनु गायपरच कूडदनि) आ वीधिनि नेनु अलंकरिंचानु. अतनिनि चूसि नेनु “ओ मन्मधा! नीवु ना कोरिकनु नॆरवेरुस्तावा?” नेनु निन्नु मरियु नी सोदरुडु अयिन सामुडिनि आराधिंचानु. तन दिव्य हस्तमुलो दिव्य चक्रान्नि धरिंचिन तिरुवेंकटनाथुडिकि नीवु नन्नु दासिगा चेयालि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Throughout the month of Tai I swept and purified the ground; before the month of Māsi I drew the cool sacred maṇḍala. With fine, soft sand I adorned the streets, making them beautiful for you, O bodiless god of love. Saying, "Will I thereby be saved?" I worshiped you and your younger brother. Assign me to the Lord of Vēṅkaṭa, whose hand bears the discus that spits fierce flame.
+
+**English Translation of the Commentary**
+
+**Ananga-deva** means, literally, "bodiless god," and is here the personified form of Manmatha-like love. "Throughout one month of Tai" indicates a period of preparatory observance. She cleans and brightens the earth, makes a cool maṇḍala, and decorates the street with extremely fine sand. The external delicacy of the sand answers to the delicacy required for approach to the supremely tender Lord. The street is not decorated for an independent deity as an ultimate end; all the arrangement is directed toward securing the union she desires with Śrīmannārāyaṇa.
+
+"Before Māsi" indicates the beginning of the next phase of the vow. The observance extends across the appropriate days and is described as a complete *maṇḍala*-like discipline. The commentary notes the calendrical sequence because Āṇḍāḷ's expression is deliberate: an earlier month prepares for the climactic observance in the next.
+
+The address to Kāma is to be understood in the light of the avatārikā. If one were to imagine an ordinary independent deity who could grant what the Lord withholds, the passage would be doctrinally unacceptable. Instead the commentary understands the invoked power as the love that has arisen toward the Lord, or as the Lord appearing in a love-provoking form. She honors the force of that love because she needs its fruit, not because her refuge has changed.
+
+**"Will I thereby be saved?"** expresses the extremity of longing and not doctrinal uncertainty about the Lord as savior. The doubt concerns the immediate fruition of her love: "Will this unbearable state end in union?" A lover whose life depends on the result naturally speaks in this anxious manner. The commentary compares this to cases where certainty about the ultimate protector coexists with acute distress over delay.
+
+**"I worshiped you and your younger brother"** is read dramatically. The younger companion represents another aspect of the same love-power; alternatively the pair belongs to the conventional iconography of the vow. Her purpose remains one: to be united with the Lord. The commentary insists that the entire syntactic movement culminates in **"assign me to the Lord of Vēṅkaṭa."** The final object controls the preceding actions.
+
+**"The Lord of Vēṅkaṭa"** is described through the blazing discus. The fiery Sudarśana is significant because it destroys every obstacle to the Lord's acceptance of a dependent soul. The discus in His hand makes Him unmistakably the one who removes hostile impediments. Āṇḍāḷ therefore asks the personified force of her own love to become the occasion for His taking her: "Arrange me, adorn me as fit for Him, and cause me to be accepted as His heroine and servant."
+
+The pāsuram thus makes her *anurāga* face the Lord's *vātsalya*. If the Lord appears not yet to turn toward her, love presses forward as an intermediary; once He is favorable, the supposed intermediary has no independent function. Her prayer is therefore for the swift manifestation of what is already proper to her essential relation to Him.
+
+---
+</details>
 </details>
 ## ०२ वॆळ्ळैनुण् मणऱ्
 
@@ -1855,6 +1881,36 @@ Oh manmadha! I decorate the street through which you would come with white, fine
 
 ओ मन्मधा! नीवु वच्चे वीधुलनि अंदमैन रंगवल्लुलतो अलंकरिंचॆदनु. वेकुवने निद्र लेचि नदि स्नानमु चेसि, मुळ्ळु लेनि इंदनमुतो याज्ञ्नमु चेसि नी कॊरकु नॊमुनि आचरिंचॆदनु. नीवु नील वर्णुडैन आ ऎंपॆरुमानुडि वैपु तेनॆलु कारे पुष्पपु प्रेम बाणालनु गुरिपॆट्टि आतडु नन्नु कौगिलिंचुकुनेला चेयालि.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+With fine white sand I decorate the street; before dawn I bathe at the bathing-place. I gather thornless twigs, kindle the fire, and strive in this vow for you, O Kāma. String your flower-arrows dripping honey, write upon them the name "the Ocean-hued One," and shoot me so that I enter the target called "He who split open the bird's beak."
+
+**English Translation of the Commentary**
+
+The fine white sand is chosen because it is soft, pure, and suitable for the carefully prepared approach. "Decorating the street" means making the route itself fit for the desired divine encounter. The whiteness also suggests purity of intention: there is no second goal hidden within her vow.
+
+**"Before it becomes light"**: she enters the water at the bathing place while night has not fully passed. The austerity is intentional. She does not postpone the effort until comfort is available. The commentary treats the early bath as one of the conventional components of the vow while repeatedly reminding the reader that such acts are subordinate to her single desire for Kṛṣṇa.
+
+**"Thornless culli twigs"** are gathered for the fire. The absence of thorns is mentioned because the offering material must be suitable and because the lover who is already pierced by separation seeks no additional obstruction. The fire becomes an image for the burning of the impediments that block union. The commentary links this to *ātma-samarpaṇa*: the self itself is, as it were, offered in the fire of Brahman, with every contrary claim burned away.
+
+She says **"I undertake the vow for you, Kāma"**. Again, the meaning is not that Kāma is the ultimate giver of liberation. Her own *anurāga* has become so commanding that she speaks to it as a visible agent. She worships that love so that love may become fruitful by joining her to its only real object.
+
+**"Flower-arrows dripping honey"**: flowers are the arrows because the operative force is not violence but attraction. Their honey suggests the sweetness that draws the mind. She asks that the bow be strung and that the arrow carry the Lord's own name.
+
+**"Write the name 'the Ocean-hued One'"**: His name displays His body and His qualities. The color of the ocean evokes the beautiful dark form; the name also carries the inexhaustibility, depth, coolness, and salvific quality associated with the ocean-like Lord. To inscribe His name on the arrow means that the love which pierces her is qualified from the beginning by Him alone.
+
+**"He who split the bird's beak"** refers to Kṛṣṇa's destruction of Bakāsura. The incident proves that He removes enemies and obstructions with effortless power. Āṇḍāḷ asks to be shot directly into that target: "Make me enter Him; use me for Him; let the arrow of love end nowhere else."
+
+The commentary draws out the paradox of self-offering. One may ask: "If the Lord has already stolen the self as its true owner, how can she offer herself again?" The answer is that surrender does not create His ownership; it acknowledges it. The soul's mistaken self-appropriation is the theft. By offering herself, she abandons the theft and places the whole self consciously within Brahman's ownership.
+
+The associated fire-image reinforces this: obstacles are consumed, the burden is given over, and the self becomes fit to be used as His *bhogopakaraṇa*, an instrument of His enjoyment and service. Thus the arrow metaphor is another form of *ātma-nikṣepa*: "Shoot this self into the Lord to whom it already belongs."
+
+---
 </details>
 </details>
 ## ०३ मत्तनन् नऱुमलर्
@@ -2505,6 +2561,34 @@ Taking the purple coloured strawmony flowers and palAsa flowers, I will fall at 
 पलाश पुष्पालनु तीसुकॊनि रोजुकि मूडु सार्लु नी पादाल यंदु समर्पिंचॆदनु (ना कोरिक तीरुस्तावनि). दीनि तर्वात कूडा, नीवु ना कोरिकनु नॆरवेर्चकपोते, ना मनस्सु रगिलि ऊरंता चुट्टि नी यॊक्क प्रतिष्थ भंगमैय्येला “मन्मधुडु मन कोरिकलु नॆरवेर्चे देवुडुकाडु” अनि नी गुरिंचि दुष्प्रचारमु चेसॆदनु. अला नेनु चेयकुंडा उंडालंटे, अप्पुडे विकसिंचिन पुष्पपु बाणालनु गुरिपॆट्टि, ना हृदयंलो ‘गोविंद’ अनि पेरुनि व्रासि, दिव्य तेजोमयुडैन आ तिरुवेंकटनाथुडिनि नेनु चेरुकोगलिगेला नीवु चेयालि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Taking fragrant *mattam* flowers and blossoms of the coral-tree, I bow at your feet three times each day. Do not make my heart burn so that, crying "you have no true nature!", I destroy my speech by reviling you. String clustered flower-arrows, write upon them the name "Govinda," and ordain that I enter the radiant lamp who is the wondrous Lord of Vēṅkaṭa.
+
+**English Translation of the Commentary**
+
+The *mattam* and *murukku* flowers are fragrant and seasonally appropriate. She gathers them with care and approaches three times a day. The commentary reads **"three times"** as the three regular divisions of worship and as a sign of constancy: love is not an occasional impulse but has occupied the whole day.
+
+**"I bow at your feet"** again speaks to love as though it possessed feet. The figure is legitimate because the force of love has become the immediate thing she experiences. Yet the prostration is ultimately directed to the Lord who is the owner of that love, just as in meditation upon a quality the qualified possessor remains the final referent.
+
+She warns: **"Do not cause me to say 'you are tattva-less' and abuse you."** If this love fails to perform its function - if after awakening such violent longing it does not carry her to Kṛṣṇa - people may call it false, powerless, or devoid of its proper nature. More painfully, she herself may speak in grief. The commentary does not take the insult as a calm theological judgment; it is the speech of intolerable separation. Her heart "burns" because the very love that should unite has become the instrument of pain.
+
+The line can also be read as an appeal: "Do not become an object of blame among those who know you. Fulfill the purpose for which you have arisen." Since the love is Kṛṣṇa-directed, its failure would reflect back upon the Lord's own reputation as one whose qualities never fail His dependent.
+
+**"String clustered flower-arrows"**: the flowers are gathered in bunches, emphasizing an abundance of attractive qualities. The commentary treats them as the many auspicious qualities through which the Lord conquers the mind.
+
+**"Write 'Govinda'"**: the name Govinda is especially dear because it proclaims His accessibility and His relation to the cows, the earth, and His dependents. The very name is a weapon of love. Once it is written on the arrow, there can be no question where the arrow belongs.
+
+**"The wondrous Lord of Vēṅkaṭa, the lamp"**: Vēṅkaṭeśa is a lamp because He illumines everything while remaining self-luminous and because His manifested form dispels the darkness of the bound soul. The commentary also recalls the Lord of Vēṅkaṭa as the astonishingly accessible one who stands where both the eternally liberated and the bound may approach Him.
+
+The prayer **"make me enter that lamp"** is a request for complete incorporation into His service. It continues the language of burden-surrender from the preceding pāsuram. The self and all its burden belong to Him; the devotee asks only that He make the truth effective in experience.
+
+---
+</details>
 </details>
 ## ०४ शुवरिऱ् पुराणनिन्
 
@@ -3123,6 +3207,32 @@ Oh one who has been existing for a long time! I wrote your names on the walls an
 
 ऎंतो कालंगा उन्न ओ मन्मधा! नेनु नी पेर्लनु गोडलपै व्रासानु,  मीकु सॊर्रमीनमुलु चित्रिंचिन ध्वजालनु समर्पिंचानु (मन्मधुनि ध्वजमुपैन चेप उंटुंदि), अश्वालु,  चॆरकुतो चेसिन विल्लुनि \[इदि कूडा मन्मधुनिकि गुर्तिंपु\] समर्पिंचानु. द्वारककि अधिपति अयिन श्री कृष्णुडिनि ना स्थनमुलु ऎदुगुतुन्न तॊलिरोजुल नुंडि आराधिस्तुन्नानु. नीवु नन्नु त्वरगा अतडिनि चेरुकुनेला चेयालि.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+On the wall I have written your ancient name and displayed your good fish-banner, horses, yak-tail fans, attendants, and sugarcane bow, O Kāma-deva. From the time when I came of age, these full breasts of mine have risen with longing; I have solemnly dedicated them only to the Lord of Dvārakā. I have worshiped and set them apart for Him. Quickly bring this to fulfillment.
+
+**English Translation of the Commentary**
+
+Having described the vow, she now describes its signs. **"I wrote your ancient name upon the wall"**: the commentary takes *purāṇa* to indicate the ancient and well-known designation of Kāma. But because the whole context is governed by Kṛṣṇa, this writing is not a transfer of allegiance. One may commemorate the instrumental power of love while intending all its fruit for the Lord.
+
+The **fish-banner**, **horses**, **cāmaras**, attendants, and **sugarcane bow** are the conventional emblems of Manmatha. She has represented the complete apparatus of love. The commentary interprets them at a deeper level as all the instruments by which divine attraction has taken possession of her mind. Nothing represented on the wall is desired for itself.
+
+The passage is also connected with the Lord's own festive manifestation. The commentary remembers an occasion at the temple of Vaṭaperuṅkōyil-uḍaiyān when the Lord appeared in the form of **Madana-Gopāla**, bearing signs associated with Manmatha. Thus the language of Kāma can directly point to Kṛṣṇa in a form that embodies love. On this reading, the wall-emblems do not even require an intermediate deity.
+
+**"From the time I came of age"**: the growth of her body has had only one purpose. Her breasts did not arise as objects intended for ordinary human marriage. From the first emergence of womanhood she had inwardly consecrated them to the Lord.
+
+**"To the Lord of Dvārakā alone I made the saṅkalpa"** is decisive. *Saṅkalpa* means deliberate assignment by resolve. She has set apart her body, its beauty, and its capacity for bridal enjoyment exclusively for Him. The exclusivity particle **-kkē** - "for Him alone" - confirms the paramaikāntika sense of the entire decad.
+
+**"I worshiped and placed them [at His disposal]"** indicates conscious self-dedication. She does not claim independent ownership even over her own embodied femininity. The body is one part of the burden and property surrendered to the Lord.
+
+**"Quickly ordain it"**: delay is now the only problem. The ownership has been settled; the dedication has been made; the Lord is fit and able; the soul is His. What remains is the experiential completion. Hence the urgency of *ollai* - "quickly, without delay."
+
+---
 </details>
 </details>
 ## ०५ वानिडैवाऴुमव्वानवर् क्कू
@@ -3855,6 +3965,28 @@ Oh manmadha! brAhmaNas \[in this world\] create *havis* \[offering made of ghee,
 ओ मन्मधा! यज्ञ यागमुल समयंलो आया देवतलकु हविस्सु (नॆय्यि, पालु, पॆरुगु मॊदलैन वाटिनि समर्पिंचडं) अर्पिंचेंदुकु तयारुचेस्तारु. कानी अटुनुंचि अडविलो विहरिस्तुन्न ऒक नक्क वासन चूसिना आ नैवेद्यं वृधा अवुतुंदि. अदेविधंगा, शंख चक्रमुलनु तन दिव्य हस्थाललो धरिंचिन आ महा पुरुषुडु ऎंपॆरुमानुडि कोसमे ऎदिगिन ना स्थनमुलु उन्नदि. मरो मनिषि कोसमन्न माटे तलॆत्तदु, नेनु जीविंचलेनु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+If the sacrificial oblation which Vedic priests have apportioned in sacrifice for the gods dwelling in heaven were entered by a jackal roaming the forest, sniffed and defiled, it would be just like this: my full breasts have arisen with the resolve that they belong to Him whose body bears the discus and conch. If there is even talk of their being for mortal men, I cannot live, O Manmatha.
+
+**English Translation of the Commentary**
+
+The comparison is deliberately severe. In a Vedic sacrifice the *havis* is ritually set apart for a particular deity. Once so consecrated, it is not common property. If a forest jackal enters, sniffs, steps across, or touches it, the act is not merely unpleasant; it violates an already established dedication.
+
+So too Āṇḍāḷ's body. **"Within this body, these breasts arose for the One adorned with discus and conch."** The discus and conch mark Nārāyaṇa unmistakably. Her embodied beauty has already been assigned as His *bhogopakaraṇa*, an instrument for His divine enjoyment. It is therefore not available for reassignment.
+
+The commentary emphasizes the ontological ground: the soul and body are in any case His property. Her *saṅkalpa* does not manufacture the Lord's ownership. It makes her awareness conform to reality. To speak of giving her to another human being would therefore repeat the primal error of *svātantrya* - imagining that the self can belong elsewhere or dispose of itself independently.
+
+**"If there is even talk of mortal men"**: she does not say only that she refuses an actual marriage. Mere speech suggesting such a possibility is intolerable. The analogy of the jackal's sniffing is chosen precisely because even preliminary contact is pollution relative to the exclusiveness of the consecrated offering.
+
+**"I cannot live"** is not ornamental exaggeration. For one whose essential nature is *ananya-śeṣatva* and whose conscious life has fully awakened to it, the proposal of another master is experienced as destruction of the self's very identity. The pāsuram therefore turns erotic exclusivity into a vivid expression of metaphysical *śeṣatva*.
+
+---
+</details>
 </details>
 ## ०६ उरुवुडैयारिळैयार् कणल्लार्
 
@@ -4080,6 +4212,32 @@ Oh manmadha! Invoking those with beautiful forms, youthful state, good conduct a
 
 ओ मन्मधा! काम शास्त्रमुलो निपुणुलै  अंदमैन स्वरूपमु, यव्वनमु, मंचि नडवडि उन्न वारिनि वेडुकुंटू, नीवु उन्न वीधिलोकि प्रवेशिंचि, स्वच्छमैन मनस्सुतो नी पंगुनि उत्सवमुलो निन्नु आराधिंचानु. नील मेघ वर्णुडु, काया पुष्पपु नील वर्णमु कलिगिन भगवानुडि दिव्य श्रीमुखान उन्न कमल नेत्रमुलनु नाकु प्रसादिंचालनि नीवु नन्नु आशीर्वदिंचुमु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+With handsome, youthful, virtuous men learned in recitation, I meet you daily in the street; through the days of Paṅkuni I perform this vow properly, O Kāma-deva. Grant that the dark-cloud-hued One, the kāyā-flower-hued One, the dark-lily-hued One, from His auspicious lotus-colored face, may look fully and graciously upon me with His divine eyes.
+
+**English Translation of the Commentary**
+
+She now specifies the attendants appropriate to the observance: persons who are **well formed**, **young**, **good**, and **capable of correct Vedic recitation**. The point is not attraction to them. Their fitness protects the rite from defect and directs it toward the desired sacred end.
+
+**"Daily, in the street, I meet [the observance]"** means she performs it openly and regularly, not secretly as one ashamed of an improper act. The commentary uses this to support the non-deviant interpretation: the activity is incorporated into her exclusive desire for Kṛṣṇa.
+
+**"During Paṅkuni I perform the vow correctly"**: each stage is executed with attention, because her longing is not careless. Yet the correctness of ritual remains subordinate. What she wants is stated in the second half without ambiguity.
+
+The Lord is successively **dark like a rain-cloud**, **like the kāyā blossom**, and **like the dark karuviḷai flower**. These comparisons are not redundant. The cloud gives cooling and life, the flower gives beauty and tenderness, and the dark blossom gives depth of color. All are attempts to speak of the one incomparable dark body.
+
+His **face is lotus-colored**. Against the dark body the bright auspicious face becomes still more captivating. The commentary lingers on the contrast because divine beauty itself has generated the *anurāga* now personified as Kāma.
+
+The true boon is **His glance**. She asks that His sacred eyes look at her *tirundavē* - fully, rightly, favorably, without turning aside. Pirāṭṭi's glance makes a soul fit; the Lord's glance accepts and claims. Thus a single look can complete the entire movement of surrender and longing.
+
+The commentary also connects the verse with the temple manifestation of Madana-Gopāla: the same Lord who appears as the very source of love must now turn those beauty-filled eyes upon the one whom He has made love-stricken. Her observance asks for no independent result beyond this recognition.
+
+---
 </details>
 </details>
 ## ०७ कायुडैनॆल्लोडु करुम्बमैत्तुक्कट्टियरिशियवलमैत्तु
@@ -4317,6 +4475,32 @@ Oh manadha! I will cook unripened fruit and sugarcane, along with rice, jaggery 
 
 ओ मन्मधा! कामशास्त्र नैपुण्यं उन्नवारितो, मंचि गान प्राविण्यं कलिगिन वारि मंत्रालतो, चॆरकु, बॆल्लमुतो पाटु अटुकुलनु नीकु नैवेध्यमुगा चेसि आराधिस्तानु. मुल्लोकालनु तन दिव्य पादमुलतो कॊलिचिन ऎंपॆरुमानुडु  ना अंदमैन उदरमुनि मरियु ना मृदुवैन स्थनमुलनु ताकि नेनु ई प्रपंचंलो प्रसिद्दि पॊंदेला नीवु चेयालि.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I arrange paddy in the husk and sugarcane, prepare cooked rice and beaten rice, and through the mantras of Vedic reciters with trained speech I worship you, O Manmatha. Cause the Trivikrama who formerly measured the worlds to touch me with His sacred hands, so that my shapely waist and full breasts may gain supreme renown upon the earth.
+
+**English Translation of the Commentary**
+
+The offerings - unhusked rice, sugarcane, cooked rice, and beaten rice - are enumerated to show completeness of the vow. The sweetness of sugarcane is particularly apt to the imagery of love, but the commentary treats all these as conventional materials whose significance comes from the desired Lord.
+
+The **Vedic reciters** possess *vāy* in the sense of competent, disciplined speech; their mantras are not casual utterance. The rite is performed with recognized sacred sound. Again this is evidence that Āṇḍāḷ is not depicting a lawless abandonment of the Vedic order.
+
+**"I bow to you, Manmatha"** is controlled by the petition that follows. The real desired touch is the Lord's. The personified love is asked to carry her to that touch.
+
+**Trivikrama** is He who once measured all the worlds. The commentary draws a powerful implication: the hands of the One whose feet encompassed everything are not incapable of reaching this single dependent. He who claimed the whole cosmos as His possession can and should now visibly claim her body.
+
+**"May He touch me with His sacred hands"**: touch is the requested sign of acceptance and intimate possession. It is also service-bestowing contact. The body that has been surrendered becomes meaningful when the Lord Himself uses and sanctifies it.
+
+The expression concerning her **waist and full breasts** does not seek worldly fame for bodily beauty. Their "renown" consists in becoming known as limbs touched, accepted, and employed by the Supreme Lord. The commentary interprets the physical imagery through the principle already stated: every limb is His possession and is fulfilled only in relation to Him.
+
+Thus the glory she seeks "upon the earth" is the glory of divine acceptance, a public vindication of her exclusive dedication.
+
+---
 </details>
 </details>
 ## ०८ माशुडैयुडम् बॊडु
@@ -4564,6 +4748,32 @@ Oh manmadha who has effulgence and strength, and who is my lord! Remember that I
 ओ मन्मधा! तेजस्सु मरियु बलमु कलिगि उन्न ना स्वामी! नेनु ई नोमुनि स्नानं चेयनि ई शरीरंतो (दुःखमु कारणंगा), चॆदिरि वियबोसिन जुट्टुतो, पालिपोयिन पॆदालतो चेस्तुन्नाननि, रोजुकि ऒक्कसारि मात्रमे तिंटुन्नाननि नीवु गुर्तुंचुकोवालि. नेनु इप्पुडु मीकु ऒक विषयं चॆप्पालि. केशि अने राक्षसुडिनि वधिंचिन दिव्य मंगळ गुण पूरितुडैन ऎंपॆरुमानुडि दिव्य पादालनु सेविंचिन फलमु नाकु दक्केला नीवु चूडुमु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+With an unwashed body, hair disheveled, lips pale, taking only one meal, I keep this vow. O radiant and powerful Kāma-deva, take note of it. I have one thing to say: grant me this attainment - that people may say, "She made her womanhood reach its supreme fulfillment: she is the one who grasps the feet of Kēsava, the Perfect Lord."
+
+**English Translation of the Commentary**
+
+Āṇḍāḷ now describes the visible marks of austerity: the body is not adorned, the hair is dry and disordered, the mouth has lost its normal color, and she eats only once. These are not praised as independent self-torture. They demonstrate what separation has done to her and how seriously she directs herself toward the desired encounter.
+
+**"Take account of the vow I am observing"** means: do not let all this longing remain fruitless. The invoked love has produced these effects; therefore it must, as it were, accept responsibility for their completion.
+
+She says, **"There is one thing I have to say."** That one thing excludes all rival fruits. She does not ask for wealth, progeny, heaven, fame in an ordinary sense, or even liberation conceived apart from service.
+
+**"May my femininity attain its head, its summit"**: womanhood reaches its consummation when it is related to the unsurpassed divine Bridegroom. The commentary treats *peṇmai talaiyuṭaittākkum* as the full flowering of her embodied and spiritual nature, not as mere sexual satisfaction.
+
+The defining phrase is **"she grasps the feet of Kēsava Nambi."** To grasp the feet is to obtain both intimate union and unshakeable service. *Nambi* means the One complete in every auspicious quality. Kēsava is therefore not merely a handsome human beloved but the perfect Lord whose feet are the refuge of all.
+
+The hoped-for public saying - "She is the woman who holds Kēsava's feet" - is the true fame requested in the previous pāsuram. Her essential nature becomes visible to the world: she is His and has attained the service for which she exists.
+
+The commentary also points out that such speech is *phalopahita*: language shaped by the desired fruit. Emotional utterance at this height should not be flattened into the rules governing ordinary, dispassionate discourse.
+
+---
+</details>
 </details>
 ## ०९ तॊऴुदु मुप्पोदुम् उऩ् अडि वणङ्गित्
 
@@ -4761,6 +4971,40 @@ Worshipping you three times a day, bowing down to you with my head, offering pur
 
 नी ऎदुट रोजुकु मूडु सार्लु ना शिरस्सु वंचि, स्वच्छमैन पूलनु नी पादालकु समर्पिस्तू मंत्रालतो निन्नु आराधिस्तुन्नानु. प्रपंचान्नि चुट्टुमुट्टिन समुद्र रूपान्नि कलिगि उन्नवाडिनि नेनु सेविंचकपोते, नेनु  पदेपदे एडुस्तू, मति भ्रमिंचि अस्थिरंगा तिरुगुतू,  “अम्मा!” अनि गोलपॆट्टेस्तानु. ई दुस्थिति फलमु नीकु चेरुतुंदि.  रैतु तन ऎद्दुतो पॊलान्नि दुन्निंचुकॊनि दानिकि तिंडि पॆट्टकुंडा कॊट्टि तरिमिन दानिकि इदि समानमैनदौतुंदि.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I worship; three times a day I bow at your feet, scatter pure flowers, serve, and praise. If I do not obtain the life of faultlessly serving the Milk-Ocean-hued Lord alone, I shall cry and cry, wander distraught, and pour out my lament; that will become blame upon you. It would be like driving a plough-ox hard under the yoke and then, without feeding it, chasing it away.
+
+**English Translation of the Commentary**
+
+**"Three times"** indicates the regular divisions of worship - morning, midday, and evening, or the three daily periods in the broad sense. Her service is sustained across time.
+
+**"I worship and bow at your feet"**: prostration is the completion of approach. The commentary compares the formula to regular salutations in which one names the Lord and falls at His feet. Even when Kāma-language is used, the purpose remains the grace of the true Master.
+
+**"Scattering pure flowers"**: these are genuinely pure, fit blossoms, such as campaka, jasmine, and other fragrant flowers. The commentary distinguishes them from some of the earlier blossoms whose mention belonged particularly to the iconography of love. Here the stress is purity and suitability for worship.
+
+**"I serve and praise"**: worship reaches completion in praise. Her devotion is not confined to an action of the body; speech and mind are included. But she explicitly denies attachment to any subsidiary reward or to another deity as a separate refuge. Her only desire is union and service.
+
+**"To the Milk-Ocean-hued One alone"**: the ocean imagery allows several resonances. It can evoke the ocean that surrounds the earth, the Milk Ocean where the Lord reclines, the cool depth that removes fatigue, and especially the Lord as an ocean of jewel-like auspicious qualities - a *guṇa-ratnākara*. The particle "alone" again fixes exclusive service.
+
+**"If I do not obtain the life of serving Him"**: service is life itself. To live without that service is not a lesser version of the same life but the failure of life's defining purpose. The commentary recalls the language of the Āḻvārs, where a day without divine service is treated as unbearable.
+
+Service to the Lord's paramaikāntika servants is not opposed to this exclusivity. Because they belong wholly to Him, service to them is itself part of service to Him. What is excluded is service accepted as an independent relation to an unrelated master.
+
+If the desired service is withheld, she says she will **weep, wander in delirium, and proclaim her grief**. This will produce blame - not because she wishes maliciously to defame the Lord, but because the universe itself will ask: "Is He not an ocean of compassion? Is He not accessible? Is He not rich in qualities? Does He not possess tenderness for His dependent?" The distress of a fully surrendered soul would appear to contradict the very qualities by which He is known.
+
+The commentary vividly extends this. Earth, ocean, sky, and every kind of conscious and non-conscious being would become witnesses. They would speak in ways that generate a distorted appearance of His nature. Such an outcome is painful even to the personified love that has driven her toward Him. Thus she says, "This blame will fall upon you too."
+
+The **plough-ox analogy** makes the moral force unmistakable. Suppose a man binds an ox to the yoke, makes it plough until it is exhausted, gives it no fodder, and then beats or drives it away. Everyone would condemn him. Likewise the Lord - or the love proceeding from Him - has placed Āṇḍāḷ under the yoke of intense longing. To exhaust her through that longing and then deny the sustaining fruit of service would look like cruelty.
+
+She is not asserting that the Lord is actually cruel. The analogy is a lover's argumentative pressure: "Do not allow Your unfailing qualities to appear otherwise. Finish what Your grace began."
+
+---
 </details>
 </details>
 ## १० करुप्पुविल् मलर्
@@ -7109,6 +7353,62 @@ I worshipped the feet of manmadha who has a bow made of sugarcane and arrows of 
 
 चॆरकुतो चेसिन विल्लु मरियु पूल बाणालु कलिगिन मन्मधुनि पादालनु नेनु आराधिंचानु. मधुरलो बाणाल उत्सव रंग द्वारमु यंदु  कुवलयापीडं अने एनुगु दंतालनु विरिचि वधिंचिन वाडु, विशालमैन सारसपक्षि (कॊंग) रूपमुलो वच्चिन बकासुरुडिनि चंपिनवाडु, नील मणि वंटि वर्णमु उन्न श्री कृष्णुडिनि चेरेला चेयमनि अतडिनि कोरानु. नेनु पर्वतालला कनिपिंचे भवनालतो निंडिन श्रीविल्लिपुत्तुर्कि नायकुडैन पॆरियाळ्वार्ल कुमार्तॆ कोदैनि. ई पदि मधुरमैन तमिळ पाशुरालनु कोरिकतो पाडेवारु, नित्यसूरुल नायकुडैन श्रीमान्नारायण यॊक्क दिव्य पादालनु पॊंदुतारु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Bowing to the pair of feet of the lord of love who bears the sugarcane bow and flower-arrows, she prayed: "Assign me to the jewel-hued Lord who made a great elephant cry as He broke its tusk and who split open the bird's beak." Kōtai, daughter of Viṭṭucittan, lord of Puduvai whose mountain-like mansions rise in splendor, composed this desired garland of sweet Tamil. Those who master it will reach the feet of the King of the celestials.
+
+**English Translation of the Commentary**
+
+The **sugarcane bow** and **flower-arrows** gather up the imagery of the whole decad. She bows to the pair of feet of Kāma - that is, to the love whose sole function is to carry her toward Kṛṣṇa, or to Kṛṣṇa manifest as Madana-Gopāla.
+
+The commentary explicitly recalls the temple episode mentioned earlier. On an occasion when Vaṭaperuṅkōyil-uḍaiyān came forth in the beautiful form of **Madana-Gopāla**, with the emblems of love, Āṇḍāḷ is understood to have encountered Him directly, bowed, and had her desire fulfilled. The Lord who is **"the Manmatha of Manmatha"**, the One whose beauty overwhelms even the god of love, is therefore the true terminus of the address.
+
+**"A great elephant cried"** refers to Kuvalayāpīḍa. Kṛṣṇa effortlessly seized and broke its tusk. **"He split the bird's beak"** refers again to Bakāsura. Both deeds demonstrate the removal of powerful obstacles. The commentary stresses the effortless character: if He can dispose of such enemies, He can certainly remove whatever separates a dependent soul from Himself.
+
+**"The jewel-hued One"** means Kṛṣṇa, whose dark shining body resembles a precious blue gem. The jewel metaphor carries luminosity as well as color.
+
+**"Assign me to Him" (*ennai vakuttiṭu*)**: the prayer is not for an ordinary bodily enjoyment. It means, "Restore the proper order of my essential nature; allot me to the Master to whom I belong; cause me to be taken into His service and enjoyment." To be "assigned" to the Lord is the correction of the soul's disordered assumption of independence.
+
+The commentary explains *vakuttiṭu* as bringing about *svarūpāvirbhāva*: the manifestation of the soul's true nature. What appears poetically as bridal union is therefore inseparable from metaphysical restoration and *kainkarya*.
+
+**"Puduvai whose mansions are like mountains"** is Śrīvilliputtūr, splendid with towering residences. **"The lord of the people of Puduvai"** is Viṣṇucitta, Periyāḻvār, their pre-eminent leader and teacher. **Kōtai** is his divine daughter.
+
+**"The garland of sweet Tamil endowed with desire"**: *viruppu* is not ordinary worldly passion. It is her gracious, God-centered desire - a form of *anugraha* by which her own experience is made available to others. The Tamil is *in*, sweet and enjoyable, because it communicates this divine taste.
+
+Those who **master this garland** do not merely memorize attractive poetry. They enter the disposition it teaches. They come to understand the Lord as the sole Master, themselves as His property, and love as fulfilled in service.
+
+**"They will reach the feet of the King of the celestials."** The King is the Supreme Lord, not a limited heavenly ruler. His feet are the final refuge and goal. The commentary states the result without hesitation: those who learn and live this decad reach Him; there is no room for doubt.
+
+**Concluding Note to the First Tirumoḻi**
+
+The decad began with what could superficially look like recourse to another deity. Its conclusion makes the governing intention explicit: the whole movement has been toward the jewel-hued Kṛṣṇa. The commentary therefore returns to its principal interpretive rule. Scripture proclaims the Lord Himself as the means; Āṇḍāḷ does not invent a second saving power. She allows her intense love to become a dramatic mediator, and by doing so shows the strength of the desire for the *upeya* after the *upāya* has already been settled.
+
+The Madana-Gopāla tradition supplies a complementary reading: the "Kāma" before whom she bows is Kṛṣṇa Himself in the form that embodies erotic divine beauty. On either explanation paramaikāntya remains intact.
+
+The final prayer, "assign me to the jewel-hued One," therefore means the restoration and fruition of her true nature as His servant and beloved. The phalaśruti extends that same grace to those who master her Tamil garland.
+
+**Thus ends Śrī Periya Parakāla Svāmi's commentary on the First Tirumoḻi of Nācciyār Tirumoḻi.**
+
+# Second Tirumoḻi - **Nāmam Āyiram** (514-523)
+
+**Avatārikā**
+
+In the preceding decad Āṇḍāḷ made an intense appeal, placing her God-centered love before herself as though it were a mediator. Yet the Lord delayed the visible completion of her prayer. Seeing the increasing force of her longing, He now comes nearer in the playful mode of Kṛṣṇa among the cowherd girls.
+
+The commentary explains the transition as follows. The Lord knows that she seeks Him alone and that even the earlier language of Kāma was only the expression of exclusive love. He also knows that, out of feminine reserve, she will not simply announce, "I am suffering because I want You." Therefore He chooses a form of approach that permits loving quarrel, pretext, and play. He comes to the girls who are making little houses of sand and begins to destroy them.
+
+The Lord is otherwise the One conquered by *nyāsa* or surrender, described in the tradition as the most powerful of all disciplines because it places the burden wholly upon Him. When a soul who has thus surrendered becomes helpless through longing, His heart cannot remain unmoved. The commentary recalls the Bhāgavata expression **"tāsām āvirabhūc chauriḥ"** - "Śauri manifested Himself among them." So here He appears, but He does so in a way that lets the girls conceal their love under complaint.
+
+The girls on their side decide not to confess too quickly. He wishes to engage them, they wish to make Him work for their favor, and an affectionate contest arises. The apparently childish quarrel over sand-houses is thus an *anyāpadeśa*, an indirect way of speaking about the Lord's treatment of the soul and the soul's craving for His uninterrupted presence.
+
+The first pāsuram establishes who this mischievous boy really is: Nārāyaṇa praised by a thousand names, yet so accessible that He has become the son of their aunt. That conjunction of *paratva* and *saulabhya* governs the decad.
+
+---
 </details>
 </details>
 

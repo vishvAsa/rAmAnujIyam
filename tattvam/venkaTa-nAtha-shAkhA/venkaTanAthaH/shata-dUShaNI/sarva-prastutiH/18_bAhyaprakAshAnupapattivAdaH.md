@@ -69,3 +69,60 @@ title = "18 बाह्यप्रकाशानुपपत्तिवा�
 इति वत्सकुलजलधिकौस्तुभेन नृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणी टीकायाम् अष्टादशो वादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 18 — The Difficulty of Explaining Awareness of External Objects (*Bāhyaprakāśānupapattivāda*)**
+
+**Close translation from the Sanskrit**
+
+> अज्ञानसन्तमसमाश्रयणोन्मुखानां संवित्प्रदीपमहसा सहसा निरुन्धन् ।
+>
+> विद्यास्वयंवरपतिर्व्यपहन्त्वविद्यां सर्वानुभूस्स भगवान्पुरुषोत्तमो नः ॥
+
+May the blessed Supreme Person, knower of all, chosen lord of knowledge, who swiftly checks those inclined to shelter in the darkness of ignorance by the brilliance of the lamp of awareness, remove our ignorance.
+
+When discussing the defects in the theory of a positive ignorance, the *Śrībhāṣya* says, in substance, that ignorance cannot be experienced by Brahman whose sole nature is eternally liberated, self-luminous consciousness. Its intention is that on the opponent's view no **awareness of things external to pure consciousness** can ultimately be explained. We now establish this point.
+
+The claim is that Brahman, though eternally liberated, experiences beginningless ignorance present in itself. How can this be? Bondage consists in experience of that ignorance and of its effects, whereas liberation is their removal. If eternally liberated Brahman is bound, eternal liberation is impossible; if bondage is itself eternal, its removal is impossible; and if there is no bondage, there can be no deliverance from it.
+
+**Objection.** You too accept ignorance and accept that an omniscient, eternally liberated God knows it. **Answer.** Knowing **another's** ignorance is not itself bondage; we have never admitted that it is. Nor does the difficulty arise if someone else's ignorance is known by Brahman while remaining in that other person. **Objection.** Then make ignorance reside in our internal organ, called *ahaṃkāra*, and let Brahman, which is consciousness, know it. **Answer.** In deep sleep, death, and swoon, the ego or internal organ is no longer manifest; your theory would then lose the experience and even the locus of ignorance. An illusion without any substrate cannot be admitted. If Brahman itself is the locus, it has once more been made the experiencer of its own ignorance.
+
+**Objection.** That experience is itself illusory, so it does not compromise eternal liberation. **Answer.** The bondage from which your system promises release is precisely this allegedly illusory experience. To deny it any relevance to bondage renders the undertaking of scripture for its removal pointless. If liberation, defined as the removal of that experience, is eternal, how can the thing opposed to that removal also remain present? In an eternally liberated Brahman which has no ignorance, how could ignorance produce its offspring—the ego and other apparent entities—and how could Brahman perceive them? Thus external experience cannot arise on this account.
+
+The first ground has been explained in treating ignorance as resident in Brahman, and the third in examining witnesshood. Here the middle ground is developed: **Brahman, although said to be consciousness itself, is also said to be engrossed exclusively in its own experience.** Is its awareness of ignorance, which is other than its own nature, due to itself, or to something else?
+
+Not **due to itself**: that contradicts its supposed absorption in self-experience alone, and makes the end of bondage impossible. If the experience of ignorance is natural to Brahman, it remains even in liberation; if it does not, its nature has been altered. Moreover, on the opponent's theory, where the object of cognition—such as imagined silver in a shell—is unreal, the cognition with that particular false content is also sublated by corrective knowledge. If Brahman's own essential awareness is an awareness of unreal ignorance, then Brahman's essential awareness too becomes subject to sublation.
+
+Nor can the experience arise **from something else**, since you deny any independent principle beyond Brahman and ignorance. If some further principle is admitted, it is either real—in which case nonduality has been lost—or unreal, in which case the same explanation is needed again without end.
+
+**Objection.** Ignorance need not be a separate cause of awareness: it conceals the nature of Brahman, and the experience of ignorance arises on account of this concealment. **Answer.** If pure light or consciousness as such is concealed, the consequences include the destruction of that which is Brahman's very nature, as explained elsewhere. There is also circularity: concealed Brahman is supposed to experience ignorance, but ignorance, once experienced and thereby established, is supposed to conceal Brahman. If concealment operates without being experienced, ignorance would obscure Brahman merely by existing, like an independent intervening screen. It would no longer depend upon consciousness for its manifestation and would not be dispelled by knowledge; the world that it projects would acquire the same sort of independent reality.
+
+> काचादिवत्तिरस्कारे दोषो वाचामगोचरः ।
+> ज्ञानबाध्यत्वहानिस्स्यात्स्यात्प्रपञ्चस्य सत्यता ॥
+
+“If concealment is like that of glass [or a covering], the resulting difficulty exceeds description: it would cease to be removable by knowledge, and the phenomenal world would become real.”
+
+If concealment depends on the experience of ignorance but experience itself is independent, the earlier impossibility of final release returns. It is simpler to admit that Brahman's own essential nature is not hidden.
+
+**Objection.** You yourselves affirm that Brahman is self-experiencing and omniscient. What is the difference? **Answer.** On our view Brahman's nature is self-manifest, but Brahman possesses, as an attribute, knowledge whose nature it is to illuminate objects and by which it apprehends all things. Likewise the liberated soul is self-manifest while possessing object-revealing knowledge. In embodied souls this knowledge, though capable by nature of extending to all objects, undergoes contraction and expansion due to the beginningless stream of karma and related conditions; no infinite regress follows. Thus one must admit knowledge **as an attribute distinct from the self's bare essence** if one wants to explain external awareness.
+
+**Objection.** We will abandon external awareness: no distinct external object is ever known. **Answer.** Which of four things do you intend? (1) What appears external is actually awareness itself; (2) what differs from awareness is not real; (3) external things, whether real or unreal, are not even presented to awareness; or (4) the cognition of externality itself is unreal.
+
+The **first** is the *ātmakhyāti* theory which you have yourself refuted. The **second** does not establish the unreality of the world, and even an unreal content would still be something presented as external. The **third** contradicts the experience of ordinary people and trained investigators alike, and would dissolve the entire activity of inquiry. The **fourth** collapses into the position associated with the Mādhyamika. If the awareness presenting an external object is unreal, how can that very awareness, suitably purified, be the Brahman you proclaim? The supposed alternative that remains distinct from it has not been proved. And even if some such alternative were established, without any awareness of externality it could not explain another kind of external experience: the third view would return.
+
+Your system therefore cannot either accept external awareness or successfully dispense with it.
+
+*Here ends the eighteenth discussion, on the impossibility of external apprehension on the opponent's account.*
+
+**Explanation in simple terms**
+
+Deśika begins with a dilemma about *avidyā*: if Brahman experiences its own ignorance, it is bound and not eternally free; if that ignorance is never experienced, it cannot explain appearance. Attempts to move ignorance to the ego fail in deep sleep, where the ego is absent. Attempts to make ignorance conceal Brahman either destroy the notion of self-luminous consciousness or make ignorance too independent to be eliminated by knowledge. The positive Viśiṣṭādvaita alternative is **a self-manifest conscious being that possesses object-directed knowledge as an attribute**. This allows one to distinguish the existence of a knower from that knower's variable knowledge of things. The final four-part argument shows that merely pronouncing external objects unreal does not make the phenomenon of *appearing to know them* disappear.
+
+---
+
+---
+</details>
+
+</details>

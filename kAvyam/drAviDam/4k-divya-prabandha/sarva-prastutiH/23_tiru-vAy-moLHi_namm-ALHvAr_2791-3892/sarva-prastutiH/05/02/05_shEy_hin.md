@@ -277,4 +277,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thoNdIr* – As said in manu smruthi “*sEvASvavruththi:*” (serving others, is dog’s job), you who all are serving worldly aspects, will be tortured \[and consumed\] by the time \[deluge\] and time will itself also change; alternative explanation – the devotees of vaikuNtanAthan will destroy you all and also change the bad times into good times.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+செய்கின்றதென் கண்ணுக் கொன்றே ஒக்கின்ற திவ்வுலகத்து, வைகுந்தன் பூதங்களேயாய் மாயத்தினாலெங்கும் மன்னி, ஐயமொன் றில்லை யரக்கர் அசுரர் பிறந்தீருள்ளீரேல், உய்யும்வகை யில்லை தொண்டீர்! ஊழி பெயர்த்திடும் கொன்றே. Verse. What is happening seems to my eye like one [wondrous] thing [a marvel]: in this world, [all] becoming the [very] hosts of the Vaikuṇṭha-Lord, abiding everywhere by [his] wondrous power (māyā). There is no doubt [of it]: if there be [any] of you born as rākṣasas or asuras [the God-averse], there is no way for [you] to be saved, O devotees — [the age] shall shift the aeon [and destroy them], surely. Commentary. (செய்கின்றது) What is happening is as though [some marvel] is being done before my eye. If [it be asked] “what?” — everywhere in this world, in wondrous wise (āścarya), all becoming the [very] hosts of the Vaikuṇṭha-Lord; and, since they alone abide everywhere, for you non-Vaiṣṇavas (avaiṣṇava) there is no way to be saved. It is as though all you who are inclined toward [what is] not His object [i.e., toward other deities] (atad-viṣaya-pravaṇa) are [now] gathered up [withdrawn] (upasaṃhṛta), [as] at [the time of a new] creation (sṛṣṭi). This is beyond doubt (nissaṃśaya) — so he says.
+</details>
 </details>

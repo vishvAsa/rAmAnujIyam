@@ -278,4 +278,22 @@ See nampiLLai‘s vyAkyAnam.
 - *uL uLE* – vAchA magOcharam (beyond the capacity of words). It can also be explained as “melting more and more”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தகவுடையவனே யென்னும், பின்னும் மிக விரும்பும் பிரான் என்னும், என தகவுயிர்க் கமுதே, என்னும், உள்ளம் உகவுருகி நின்றுள்ளுளே. Verse. “O you who possess graciousness!” she cries; and again, “O Benefactor whom I utterly desire!” she cries; “O nectar to my life's very nature!” she cries; her heart melting with yearning, standing there, within her very self. Commentary. (தகவு) Thereupon, from the turn of her own words, thinking of his grace (kṛpā), she cries out, “O supremely compassionate one!” Reflecting, “One who has such grace will not forsake us,” she yearns again all the more. And not obtaining him the very moment she yearns, through the resulting dejection (avasāda) her heart melts and melts; and, unable to speak aloud for others to hear, she goes within herself, murmuring, “O Benefactor!” and “O my delight (bhogya)!” — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+“O One endowed with compassion!” she says; then, “O Benefactor whom I love exceedingly!” And “O nectar to the very life within me!” she says, her heart dissolving and melting deep inside.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The mother says: “Unable to tolerate my accusation that the Lord lacks an excellent quality, she begins speaking of His compassion and other qualities and becomes absorbed in them.”
+
+**Vyākhyāna:** “Then she loves Him very much”: Although it might appear she could no longer say anything in His favour, she still loves Him greatly. Remembering the benefits He rendered her in the past, she calls Him “Benefactor!” “Nectar to the life within me”: She says, “You are the unsurpassably delightful object of my self.” She stands weakened until the inner organ itself nearly melts away. “Deep inside” indicates that the suffering proceeding within her heart lies beyond the reach of speech (*vācām agocara*).
+</details>
 </details>

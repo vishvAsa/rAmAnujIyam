@@ -286,4 +286,22 @@ See nampiLLai‘s vyAkyAnam.
 - *ivaL pattanavE* – The torture you are giving to her seems as lengthy as mahAbhAratham (which is a huge epic). You have not made her to be like samsAris (since she feels even your deception is a great favour); you have not given yourself to her like you have done with nithyasUris (since her heart is still burning in separation); you have not made her to be like us who have patience and full faith as said by sIthA pirAtti in SrI rAmAyaNam sundhara kANdam 9.30 “… *thath thasya sadhruSam bhavEth*“(SrI rAma himself destroying lankA and rescuing me is that which will fit his nature – so I will wait for his arrival) \[Generally, mothers are supposed to be focused on upAyam (means) – where they wait for bhagavAn to protect us at his will, friends are focused on sambhandham/svarUpam (one’s relationship with bhagavAn) and beloved-girl is focused on upEyam (goal of being with bhagavAn)\]; you have not killed her like you killed kamsa. Instead of accepting my approach, she has taken up to you directly – how long are you going to make her suffer?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வஞ்சனே, என்னும் கைதொழும், தன் நெஞ்சம் வேவ நெடிதுயிர்க்கும், விறல் கஞ்சனை வஞ்சனை செய்தீர், உம்மைத் தஞ்சமென்றிவள் பட்டனவே. Verse. “O deceiver!” she cries, and joins her hands in worship; her heart burning, she sighs long sighs. O you who worked deceit upon the mighty Kaṃsa! — that this girl, who took you for her refuge, should suffer these things! Commentary. (வஞ்சனே) “O you who ensnared me in your qualities!” she cries. Then, unable to say anything more with her sacred lips, she stays worshipping with her hands. Not seeing him even then, her heart burns and she sighs long sighs. That this girl too, who trusted (viśvasita) you as the helper in her distress (āpat), should suffer what Kaṃsa — who was hostile (pratikūla) to you — suffered! — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+“O deceiver!” she says, and joins her hands. She sighs long as her heart burns. You deceived mighty Kaṃsa: see what she has suffered through taking You as her refuge!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Has this girl who took refuge in You, her refuge indeed, to suffer the fate that befalls those who stand against You?
+
+**Vyākhyāna:** “O deceiver!” means “O You who deceived and overpowered me by Your qualities, deeds and other excellences!” Yet she worships Him with folded hands, regarding even such captivity as a blessing. Her heart, already dried up by grief, burns in the fire of separation and she sighs heavily. The One who deceived His enemy Kaṃsa surely ought not let His devotee suffer as though she were an enemy.
+</details>
 </details>

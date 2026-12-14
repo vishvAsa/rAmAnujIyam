@@ -223,6 +223,40 @@ Oh the son of vasudhEva! There are many women in this AyarppAdi with beautiful f
 We will next take up the 2nd pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஏர்மலர்ப்பூங்குழல் ஆயர் மாதர் எனைப் பலருள்ள இவ்வூரில், உன்றன்  
+மார்வதழுவுகற்கு ஆசையின்மை யறிந்தறிந்தே உன்தன் பொய்யைக் கேட்டுக்  
+கூர்மழை போல் பனிக்கூதலெய்திக் கூசி நடுங்கி யமுனையாற்றில்  
+வார்மணற் குன்றில் புலர நின்றேன் வாசுதேவா! உன்வரவு பார்த்தே.
+
+**IAST Transliteration**
+
+ērmalarrpūṅkuḻal āyar mātar eṉaip palaruḷḷa ivvūril, uṉṟaṉ  
+mārvataḻuvukaṟku ācaiyiṉmai yaṟintaṟintē uṉtaṉ poyyaik kēṭṭuk  
+kūrmaḻai pōl paṉikkūtaleytik kūci naṭuṅki yamuṉaiyāṟṟil  
+vārmaṇaṟ kuṉṟil pulara niṉṟēṉ vācutēvā! uṉvaravu pārttē.
+
+**English Translation of the Pāsuram**
+
+O Vāsudeva! In this village, filled with countless cowherd maidens whose lovely flower-like tresses are adorned with beautiful blossoms, I knew well that my desire to embrace your chest would not be fulfilled here. Yet, hearing your false promise that you would come, and knowing even then that you would not, I stood until dawn upon a long sand-bank of the Yamunā, waiting for your arrival, shrinking and trembling in the frost-cold that fell like a piercing rain.
+
+**English Translation of the Commentary**
+
+“Flower-like hair” may mean hair adorned with flowers, hair beautiful as a flower, or hair possessing flower-like softness and fragrance. *Eṉaip palar* means “how very many!” or “many of every sort.” “Absence of desire” here does not mean that she herself lacks desire; it means the non-fulfilment of that desire.
+
+The repeated “knowing, knowing” (*aṟintu aṟintē*) has two stages. The first “knowing” means: “Knowing that, with so many women in the village, I cannot embrace you here, I understood that I must ask you to meet me elsewhere.” The second means: “Even after arranging another place, I knew that you would be unable or unwilling to come there too.” The cause of his failure in both places is precisely the multitude of women who surround him.
+
+*Paṉikkūtal*: since *kūtal* itself can mean cold, it need not be divided as “the blowing of frost.” *Ūtal* could mean wind or swelling, but the earlier commentary explains simply, “caught in the cold produced by frost.” She “shrinks and trembles” both because she is alone outdoors at night in the frost and because she is embarrassed and fearful that someone may come and see her waiting there.
+
+*Pulara* can relate to withering, but here it means “until daybreak.”
+
+“O Vāsudeva!” Since you are said to be *Vāsu*, the one who dwells everywhere, why must I languish so much? In Mathurā you later appeared simultaneously in a distinct form for each of sixteen thousand women. Had you appeared here likewise, one form for each gopī, there would have been no need for this torment. Perhaps, since you are the divine Lord (*deva*), causing us to wait in this way is one more of your sports. (1)
+</details>
 </details>
 ## ०२ कॆण्डैयॊण् कण्
 
@@ -414,6 +448,40 @@ Oh dhAmOdharA! There is a beautiful girl, with eyes matching shining carp fish, 
 
 We will take up pAsuram 6,3, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The first woman had never once obtained Kṛṣṇa’s embrace. Though deceived by him, she spoke from intense longing rather than real anger. A second woman now speaks with somewhat greater boldness. In the succeeding pāsurams the women become progressively more openly reproachful.
+
+**Tamil Mūlam**
+
+கெண்டையொண்கண் மடவாளொருத்தி கீழையகத்துத் தயிர்கடையக்  
+கண்டு, ஒல்லை நானும் கடைவனென்று கள்ள விழியை விழித்துப்புக்கு  
+வண்டமர் பூங்குழல் தாழ்ந்துலாவ வாண்முகம் வேர்ப்பச் செவ்வாய் துடிப்பத்  
+தண்தயிர் நீ கடைந்திட்டவண்ணம் தாமோதரா! மெய்யறிவன் நானே.
+
+**IAST Transliteration**
+
+keṇṭaiyoṇkaṇ maṭavāḷorutti kīḻaiyakattut tayirkaṭaiyak  
+kaṇṭu, ollai nāṉum kaṭaivaṉeṉṟu kaḷḷa viḻiyai viḻittuppukku  
+vaṇṭamar pūṅkuḻal tāḻntulāva vāṇmukam vērppac cevvāy tuṭippat  
+taṇtayir nī kaṭaintiṭṭavaṇṇam tāmōtarā! meyyaṟivaṉ nāṉē.
+
+**English Translation of the Pāsuram**
+
+O Dāmodara! I know the truth of how you churned that cool curd. You saw a modest girl in the house down the lane, with bright eyes like *keṇṭai* fish, churning curd. Saying, “Quickly - I too shall churn with you!”, you entered while casting your sly glance. Then the flower-decked locks on which bees had settled fell loose and swayed, the radiant face perspired, and the red lips quivered. I know very well what that “churning of curd” really was.
+
+**English Translation of the Commentary**
+
+“I was waiting for you to come to my house, but you entered the house down the street instead. She did not even call you; she was merely churning curd. Yet she is modest and has beautiful fish-like eyes, and precisely for that reason you are especially attached to her. How could the red-lotus-eyed Kṛṣṇa fail to be drawn toward beauty of the eyes?”
+
+You looked at that beautiful-eyed girl with a deceitful sidelong glance, and offered, “I shall quickly churn with you.” Why the urgency? If she churned slowly, what would be lost? But you have a taste for butter - are you not Dāmodara, the butter-thief bound by Yaśodā? More truly, after the curd was churned quickly, your eye was fixed upon union with her. Therefore you both churned together with excessive haste.
+
+Yet if it was only curd-churning, why did both of you end up with hair falling and swaying, faces sweating, and lips trembling? “I know all about the beauty of your curd-churning. Perhaps you did not churn curd at all. Was it really only to churn curd that you entered her house? I know the truth perfectly.”
+
+The address “Dāmodara!” sharpens the taunt. “Looking at your waist, it almost seems that she untied the rope and sent you off! Or did she bind you because you stole butter? Or perhaps she decided there was no point in your associating with women like me!” The jealousy speaks through deliberate double meanings. (2)
 </details>
 </details>
 ## ०३ करुमलऎ क्कून्द
@@ -607,6 +675,50 @@ You were glancing at a girl with dark locks and flowers. You kept your mind firm
 We will take up the 4th pAsuram of the 6th decad, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Another woman, who has watched Kṛṣṇa deceive many women, speaks next.
+
+**Tamil Mūlam**
+
+கருமலர்க்கூந்தல் ஒருத்தி தன்னைக்  
+கடைக்கணித்து, ஆங்கே ஒருத்தி தன்பால்  
+மருவி மனம் வைத்து மற்றொருத்திக்குரைத்து  
+ஒரு பேதைக்குப் பொய் குறித்துப்  
+புரிகுழல் மங்கையொருத்தி தன்னைப்  
+புணர்தி. யவளுக்கும் மெய்யனல்லை  
+மருதிறுத்தாய் உன்வளர்த்தியோடே  
+வளர்கின்றதால் உன்தன் மாயைதானே.
+
+**IAST Transliteration**
+
+karumalarkkūntal orutti taṉṉaik  
+kaṭaikkaṇittu, āṅkē orutti taṉpāl  
+maruvi maṉam vaittu maṟṟoruttikkuraittu  
+oru pētaikkup poy kuṟittup  
+purikuḻal maṅkaiyorutti taṉṉaip  
+puṇarti. yavaḷukkum meyyaṉallai  
+marutiṟuttāy uṉvaḷarttiyōṭē  
+vaḷarkiṉṟatāl uṉtaṉ māyaitāṉē.
+
+**English Translation of the Pāsuram**
+
+You cast a sidelong glance at one girl whose dark hair was decked with flowers; there itself you drew close to another and set your mind upon her; to a third you spoke as though you belonged to her; to an innocent fourth you gave a false appointment; and then you embraced yet another maiden with curling locks. Even to the one you embrace you are not true! O breaker of the twin arjuna trees, your own deceit grows and grows together with your own growth - that indeed is your māyā!
+
+**English Translation of the Commentary**
+
+*Puri-kuḻal* means curled or twisted hair; it can also mean carefully dressed and beautified hair, made especially attractive.
+
+Why does the verse say, “You joined another, placed your mind upon her, and spoke to yet another”? How could the speaker know that his mind was in one place while his speech was directed elsewhere? It is possible to see that the eyes are one place and the speech another, but how is the location of the mind known? Through *gotra-skhalana*: while speaking to one woman, he accidentally calls her by another woman’s name. From that slip, the woman knows where his mind truly is.
+
+“Even to her you are not true”: even the woman actually embraced does not receive complete enjoyment; before giving her full union, you see yet another and depart. “If you treat even these women in this way, what will become of me, whom you have not made the recipient of even one of the favors you gave them? What ground have I for thinking you love me? If this is their fate, what is mine?”
+
+Perhaps Kṛṣṇa asks, “Then on whom do you think I place my greatest affection?” She answers: “I know that too. Your greatest attachment is to Māyā herself. Your deceit grows together with you, perfectly suited to your growth. How would you possess discrimination about which woman is the ‘real’ woman? The very word *māyā* is feminine in grammatical gender, and so naturally you are infatuated with her! As the days increase, your tricks and fraud only grow heavier.”
+
+“O breaker of the arjuna trees!” That event followed the Dāmodara episode. The address is chosen pointedly: “Using yourself for the sake of many at once has always been your nature. To end the curse of two beings you broke two arjuna trees together, and at the same time destroyed the demons inhabiting them.” The details are discussed in the commentary on Periyāḻvār Tirumoḻi 1.6.5. (3)
+</details>
 </details>
 ## ०४ ताय् मुलैप्पालिल
 
@@ -798,6 +910,38 @@ Those things were done when I was a child. Now, I am grown up. What is the fooli
 We will next take up pAsuram 6.5
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+A further woman protests, “You have abandoned beautiful me and chosen someone utterly unworthy!” In doing so she remembers the destruction of Pūtanā.
+
+**Tamil Mūlam**
+
+தாய் முலைப்பாலில் அமுதிருக்கத் தவழ்ந்து தளர்நடையிட்டுச் சென்று  
+பேய்முலை வாய்வைத்து நஞ்சையுண்டு பித்தனென்றே பிறரேச நின்றாய்  
+ஆய்மிகுகாதலோடு யானிருப்ப யான் விடவந்த என் தூதியோடே  
+நீ மிகுபோகத்தை நன்குகந்தாய் அதுவுமுன்கோரம்புக்கேற்கு மன்றே.
+
+**IAST Transliteration**
+
+tāy mulaippālil amutirukkat tavaḻntu taḷarnaṭaiyiṭṭuc ceṉṟu  
+pēymulai vāyvaittu nañcaiyuṇṭu pittaṉeṉṟē piṟarēca niṉṟāy  
+āymikukātalōṭu yāṉiruppa yāṉ viṭavanta eṉ tūtiyōṭē  
+nī mikupōkattai naṉkukantāy atuvumuṉkōrampukkēṟku maṉṟē.
+
+**English Translation of the Pāsuram**
+
+Though nectar was present in the milk of your loving mother’s breast, you crawled, rose into a tottering infant walk, went to the breast of the demoness, put your mouth to it, and drank poison, so that others could only revile you as mad. In the same way, while I - entirely suitable and filled with overflowing love - remain here, you delighted in intense enjoyment with my own messenger whom I sent to you. Surely that too is perfectly in keeping with the mischief that is yours!
+
+**English Translation of the Commentary**
+
+Yaśodā lovingly took you up, placed you on her lap, and fed you nectar-like milk from her own breast, yet you seemed indifferent to that. Instead, though not even old enough to run properly, you yourself crawled, struggled into an unsteady walk, went to Pūtanā, and labored to drink the poison from her breast. Anyone watching would say, “This child is mad!” The speaker now agrees with them.
+
+Why? “I am here with immense love for you. To inform you of that love I send a messenger. If she were truly only a messenger, she would carry my message and return without herself falling in love with you. But you, who bear the name ‘my lover,’ forcibly made my own messenger the object of your enjoyment. It is now obvious that you lack discrimination between what deserves desire and what deserves rejection - just as you preferred Pūtanā’s poisoned breast to Yaśodā’s nectar.”
+
+The earlier commentators divide “mulaippālil amutu” as “in the breast, milk-nectar,” separating the case-ending differently. In *āy-miku*, some say a final *a* has dropped from *āya*. Another interpretation takes *āy* in the sense of pain or distress: “I remain with a love intensified by great suffering.” *Kōrampu* is explained as harmful mischief or wickedness. (4)
+</details>
 </details>
 ## ०५ मिन्नॊत्त नुण्णिडैयाळैक्कॊण्डु
 
@@ -987,6 +1131,42 @@ She says further that he was not true to that girl too…
 We will consider pAsuram 6.6, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மின்னொத்த நுண்ணிடையாளைக் கொண்டு  
+வீங்கிருள்வாய் என்றன் வீதியூடே  
+பொன்னொத்தவாடை குக் கூடலிட்டுப்  
+போகின்றபோது நான் கண்டு நின்றேன்  
+கண்ணுற்றவளை நீ கண்ணாலிட்டுக் கை விளிக்கின்றதும் கண்டே நின்றேன்  
+என்னுக்கு அவளை விட்டிங்கு வந்தாய்?  
+இன்னம் அங்கே நட நம்பி! நீயே.
+
+**IAST Transliteration**
+
+miṉṉotta nuṇṇiṭaiyāḷaik koṇṭu  
+vīṅkiruḷvāy eṉṟaṉ vītiyūṭē  
+poṉṉottavāṭai kuk kūṭaliṭṭup  
+pōkiṉṟapōtu nāṉ kaṇṭu niṉṟēṉ  
+kaṇṇuṟṟavaḷai nī kaṇṇāliṭṭuk kai viḷikkiṉṟatum kaṇṭē niṉṟēṉ  
+eṉṉukku avaḷai viṭṭiṅku vantāy?  
+iṉṉam aṅkē naṭa nampi! nīyē.
+
+**English Translation of the Pāsuram**
+
+O perfect one! I stood and saw you, in the swelling darkness, pass straight through my own street embracing a girl whose slender waist was like lightning, while you had drawn a gold-colored cloth around you like a covering. I also stood watching as you caught sight of yet another woman, looked directly at her, and signaled to her with your hand to come. Why have you left her and come here to me? Go on - you yourself keep walking back to those places!
+
+**English Translation of the Commentary**
+
+“Like lightning” can qualify either the slender waist specifically or the woman herself. *Kukkūṭal* is explained as a wrap or covering, a cloth drawn around the body.
+
+Because your body is dark, if you went through deep night with nothing bright upon you, no one could see you. Yet you wrapped yourself in a golden garment and walked with a lightning-waisted girl - and, most audaciously, you went directly through my street. I saw you and stood astonished at your boldness. You left me, though I was visibly watching, and then saw still another woman, cast your eye upon her, and summoned her with a hand-signal. I continued standing there, half expecting that perhaps you would signal to me too.
+
+Now, after leaving both the woman you were embracing and the one you summoned, why have you come here? “Go on wandering repeatedly between those two places. You are *Nampi*, complete in every quality; what deficiency could you possibly suffer by lacking association with me? Do not stand here hesitating as though I must send you off with a messenger. Walk away by yourself.” The honorific “Nampi” is deliberately edged with sarcasm. (5)
+</details>
 </details>
 ## ०६ मऱ् पॊरुदोळुडै
 
@@ -1171,6 +1351,44 @@ Oh the son of vasudhEvar, and who has the shoulders with which you fought agains
 
 We will consdier pAsuram 6.7, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மற்பொரு தோளுடை வாசுதேவா வல்வினையேன் துயில் கொண்டவாறே  
+இற்றையிரவிடை யேமத்தென்னை இன்னணைமேலிட்டகன்று நீ போய்  
+அற்றையிரவுமோர் பிற்றைநாளும் அரிவையரோடும் அணைந்து வந்தாய்  
+எற்றுக்கு நீ என்மருங்கில் வந்தாய்? எம்பெருமான்! நீ எழுந்தருளே.
+
+**IAST Transliteration**
+
+maṟporu tōḷuṭai vācutēvā valviṉaiyēṉ tuyil koṇṭavāṟē  
+iṟṟaiyiraviṭai yēmatteṉṉai iṉṉaṇaimēliṭṭakaṉṟu nī pōy  
+aṟṟaiyiravumōr piṟṟaināḷum arivaiyarōṭum aṇaintu vantāy  
+eṟṟukku nī eṉmaruṅkil vantāy? emperumāṉ! nī eḻuntaruḷē.
+
+**English Translation of the Pāsuram**
+
+O Vāsudeva, whose shoulders wrestled with the mighty wrestlers! The moment I, sinner that I am, fell asleep in the middle watch of that night, you left me upon the pleasant bed and went away. You spent that night and the whole following day joined with young women, and now you have come back. Why have you come near me? O my Lord - graciously rise and depart!
+
+**English Translation of the Commentary**
+
+Though originally Vāsudeva, son of Vasudeva, Kṛṣṇa lived before the world as the son of Nandagopa until, in Mathurā, he wrestled with and destroyed the great wrestlers; thereafter his identity as Vāsudeva again became manifest. The woman addresses him “O Vāsudeva with wrestling shoulders!” to say: “Your relation to me has been similar. You began as my lover, wandered about the town, and now return to stand beside me again as though reclaiming the old role.”
+
+By calling herself “one of terrible karma,” she indicates that when she says “please depart,” it is not the deepest wish of her heart; her bad fortune alone forces such speech from her.
+
+A textual question arises with “iṟṟai iravu,” “this night.” The night on which he left her appears to have been two nights earlier, so one might expect *aṟṟai iravu*, “that night,” as in the later line. The commentary itself paraphrases it at one point as “that night,” so if *aṟṟai* were the original reading, why would that need explicit repetition? All reciters, however, read *iṟṟai*, “this,” and the earlier commentator may simply have interpreted that form with the sense “that.”
+
+The word-by-word explanation offers another way of making the received reading meaningful. Kṛṣṇa comes back on the third night, around midnight. The woman has remained awake. She says: “At this very point of tonight - when so much of the night has elapsed - remember that former night when, trusting that you would not go anywhere, I fell asleep. You saw your chance, left me on the bed, and went away. Even if I had fallen asleep only after enjoying union with you, I might somehow have been pacified; instead, because the bed was so pleasant, sleep came upon me after the weariness of the day, and you took advantage of it. Did you at least return quickly? No. That entire night and the whole next day passed; now again, after the same amount of the present night has gone, you finally appear. Whom have you deceived tonight before arriving here?”
+
+Moreover, the “middle” or “full measure” (*iṭai*) of this night was also the crucial point of that earlier night. “You abandoned me then; is it certain that you will remain now?” The use of “this night” thus deliberately makes the former betrayal present again.
+
+*Ēmam* can be explained as a watch of the night (*yāmam*), though senses such as night itself or confusion are also well attested. Even though “night” has already been explicitly mentioned, the word may repeat that sense. *Arivai* means a young woman; it can also denote a celestial woman or woman generally.
+
+“O my Lord, depart.” She now says: “There is no longer between you and me the relation of lover and beloved. Only the relation of master and female servant remains. As your servant, I ought henceforth merely to facilitate your pleasure with those whom you desire. So please go to the places where you wish to enjoy yourself.” *Aṇaintu vantāy* is commonly divided with “came,” though it can also suggest “came delighted after embracing.” (6)
 </details>
 </details>
 ## ०७ पैयरविन्नणैप्पळ्ळियिनाय् पण्डैयोमल्लोम्
@@ -1361,6 +1579,36 @@ When he said “Even though you are not the earlier ones, I am always of the old
 
 We will take up pAsuram 6.8, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பையரவின்னணைப் பள்ளியினாய் பண்டையோமல்லோம் நாம், நீயுகக்கும்  
+மையரியொண் கண்ணினாரும் அல்லோம் வைகி எம்சேரி வரவொழி நீ  
+செய்யவடையும் திருமுகமும் செங்கனிவாயும் குழலும் கண்டு  
+பொய்யொரு நாள் பட்டதேயமையும் புள்ளுவம் பேசாதே போகு நம்பீ.
+
+**IAST Transliteration**
+
+paiyaraviṉṉaṇaip paḷḷiyiṉāy paṇṭaiyōmallōm nām, nīyukakkum  
+maiyariyoṇ kaṇṇiṉārum allōm vaiki emcēri varavoḻi nī  
+ceyyavaṭaiyum tirumukamum ceṅkaṉivāyum kuḻalum kaṇṭu  
+poyyoru nāḷ paṭṭatēyamaiyum puḷḷuvam pēcātē pōku nampī.
+
+**English Translation of the Pāsuram**
+
+O you who recline upon the pleasant couch that is the hooded serpent! We are no longer the old women who could be easily deceived, nor are we the bright-eyed women, darkened with collyrium and captivating to the mind, whom you now favor. Stop lingering and coming to our quarter. Once, seeing your lovely garment, divine face, red fruit-like lips, and hair, we fell for your false words; once is enough. Speak no more trickery. Go, O perfect one!
+
+**English Translation of the Commentary**
+
+Although one woman speaks, she has acquired the strength to resist his net of enchantment and not be deceived as before. Conscious of that new dignity, she says “we.” Alternatively, *cēri* denotes not merely a single house but a whole street or settlement. Thus all the women of one quarter may have gathered and spoken together, or one chief woman may speak on behalf of all: “Even if you cannot enter my house, do not imagine you can simply enter another house in this street. Go somewhere else.”
+
+The phrase about the collyrium-dark, captivating, brilliant eyes suits both the women he prefers and the address *Nampi*: “You are not a trustworthy ‘perfect one’ for us; those women are the ones suited to you.” *Ari* in *mai-ari* may also refer to the red streak or reddish beauty within the eye.
+
+When she says “we are not as before,” Kṛṣṇa may reply, “I too am not as before; now I truly desire only you.” She answers with “after lingering, cease coming to our quarter”: “You cannot say that. If your affection were now truly fixed, why did you linger elsewhere and come only now? Why did you not come at once? Therefore this too is merely another deceitful speech.” (7)
 </details>
 </details>
 ## ०८ ऎन्नैवरुहवॆनक्कूऱित्तिट्टु इनमलर्
@@ -1556,6 +1804,40 @@ periyavAchchAn piLLai, the commentator for this prabandham, has narrated an inci
 We will take up pAsuram 6.9, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+என்னை வருக வெனக் குறித்திட்டு இனமலர் முல்லையின் பந்தர் நீழல்  
+மன்னியவளைப் புணரப்புக்கு மற்றென்னைக் கண்டு உழறா நெகிழ்ந்தாய்  
+பொன்னிறவாடையைக்கையில் தாங்கிப் பொய்யச்சம் காட்டி நீ போதியேலும்  
+இன்னம் என்கையகத்து ஈங்கொரு நாள் வருதியேல் என்சினம் தீர்வன் நானே.
+
+**IAST Transliteration**
+
+eṉṉai varuka veṉak kuṟittiṭṭu iṉamalar mullaiyiṉ pantar nīḻal  
+maṉṉiyavaḷaip puṇarappukku maṟṟeṉṉaik kaṇṭu uḻaṟā nekiḻntāy  
+poṉṉiṟavāṭaiyaikkaiyil tāṅkip poyyaccam kāṭṭi nī pōtiyēlum  
+iṉṉam eṉkaiyakattu īṅkoru nāḷ varutiyēl eṉciṉam tīrvaṉ nāṉē.
+
+**English Translation of the Pāsuram**
+
+You gave me the secret sign, “Come,” but beneath the shade of the jasmine bower crowded with blossoms you entered to embrace another girl who was already waiting there. Then, seeing me arrive, you became confused and slipped away, holding your loosened golden garment in your hand and pretending to be frightened as you left. Go now if you wish - but if on some future day you fall again into my hands here, I shall then satisfy this anger of mine!
+
+**English Translation of the Commentary**
+
+Kṛṣṇa saw one woman, gave her a secret signal to come to a certain place, and went ahead. After he had gone some distance, she set out according to the arrangement. But beneath the jasmine bower he entered, another woman had already come and was waiting. Kṛṣṇa thought he could embrace this woman before the appointed woman arrived, and went inside. Just then he saw the first woman approaching.
+
+He was so frightened of being caught that he did not even delay to put his loosened yellow garment back on properly. Holding it up with his hand so that it would not fall, he rushed out. If, after emerging, he had at least approached the woman to whom he had given the appointment, perhaps he could have offered some explanation. Instead he moved away as though afraid even to come near her. She therefore concludes that he must be setting off with yet another woman in mind. The pāsuram is spoken in that situation.
+
+“If you ever come into my hands again, I shall relieve my anger.” Until he returns, this anger cannot subside. She intends to humiliate him upon catching him and thereby become calm.
+
+A traditional anecdote illustrates how this was understood in performance. During the Tiruvadhyayanotsava at the temple, an Araiyar named Uynta Piḷḷai is said to have enacted the line as though the gopī would leap forward and kick Kṛṣṇa with her foot. Embār, who was nearby, corrected him: “Not so! If she did that, it would be a great gain for him. To receive the kick of a gopī’s foot upon his head is itself a blessing he covets.” Embār then demonstrated by covering his own face with his hands and turning away. The intention, according to the tradition, is that she would refuse to show Kṛṣṇa her face and turn it away from him.
+
+The wording of the pāsuram supports this. It does not say “if you come into my house,” but “if you come into my hand,” that is, “if I catch you.” Thus one need not imagine a kick. Another possibility is that she intends to seize him with her hands and tie him with his face turned toward a bedpost so that he cannot see her face at all. *Uḻaṟā* is related to *uḻal*, to whirl or be agitated, especially in mind; it functions as a negative-looking verbal form with the sense “having become confused/agitated.” (8)
+</details>
 </details>
 ## ०९ मङ्गलनल् वनमालै
 
@@ -1748,6 +2030,42 @@ The auspicious and beautiful divine garland is shining on your divine chest. You
 
 We will next take up the last pAsuram, 6.10, of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+After sulking separately in this way, the women finally gather together and reflect: “We are repeatedly deceived because we try to enjoy him separately. It would be better for all of us to unite, let our anger subside in his presence, and openly tell him what we actually want.” They now make that request.
+
+**Tamil Mūlam**
+
+மங்கல நல் வனமாலை மார்வில் இலங்க மயில் தழைப்பீலி சூடிப்  
+பொங்கிளவாடை யரையிற் சாத்திப் பூங்கொத்துக் காதில் புணரப் பெய்து  
+கொங்குநறுங் குழலார்களோடு குழைந்து குழலினிதூதி வந்தாய்  
+எங்களுக்கே ஒருநாள் வந்தூத வுன் குழலின்னிசை போதராதே.
+
+**IAST Transliteration**
+
+maṅkala nal vaṉamālai mārvil ilaṅka mayil taḻaippīli cūṭip  
+poṅkiḷavāṭai yaraiyiṟ cāttip pūṅkottuk kātil puṇarap peytu  
+koṅkunaṟuṅ kuḻalārkaḷōṭu kuḻaintu kuḻaliṉitūti vantāy  
+eṅkaḷukkē orunāḷ vantūta vuṉ kuḻaliṉṉicai pōtarātē.
+
+**English Translation of the Pāsuram**
+
+With the auspicious, excellent forest-garland shining upon your chest, a cluster of luxuriant peacock feathers upon your head, the bright and delicate yellow garment wrapped around your waist, and a spray of flowers set upon your ear, you come mingling with girls whose fragrant hair is rich with honey, sweetly playing your flute. Could not the sweet music of your flute come forth for us too - just once, on one day, when you come and play it for us alone?
+
+**English Translation of the Commentary**
+
+The women gather and ask, “If you go on deceiving us in this fashion, when shall we ever fulfill our longing?” Kṛṣṇa replies in effect: “What can I do? I love all of you. If acting favorably toward one necessarily becomes unfavorable to another, perhaps I must abandon all of you.”
+
+They answer, “No, do not do that. Every day you go to the forest to graze the cattle, and when you return you dress yourself in manifold ornaments, mingle joyfully with your companions and with the very young flower-haired girls who accompany you, and come playing the flute. Could you not, on one night at midnight, stand in the forest and play the flute so that all of us young women may gather together around you and rejoice? Hearing it, we would immediately leave our homes, hurry there, and enjoy you together.”
+
+Thus those who have until now been quarrelling soften, humble themselves, and openly petition him.
+
+“Koṅgu-naṟuṅ-kuḻalār”: hair can naturally possess fragrance, but not literal honey. *Koṅgu* therefore implies the flowers worn in the hair; it can mean both fragrance and honey. Those fortunate enough already to mingle with you have the leisure and happiness to decorate themselves with flowers. “When our own fortune arrives, we too shall be adorned like that.”
+
+“Would the music not come?” The playful implication is: “Even if you yourself consent, perhaps the music is unwilling to come forth for us!” (9)
 </details>
 </details>
 ## १० अल्लि मलर्
@@ -1960,6 +2278,61 @@ Youthful cowherd girls, in the middle of the night, had a love-quarrel with kaNN
 
 We will, next, take up the 7th decad of this prabandham.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அல்லி மலர்த் திருமங்கை கேள்வன் தன்னை நயந்திளவாய்ச்சிமார்கள்  
+எல்லிப்பொழிதினில் ஏமத்தூடி யெள்கியுரைத்த வுரையதனைக்  
+கொல்லி நகர்க்கிறை கூடற் கோமான் குலசேகரன் இன்னிசையில் மேவி  
+சொல்லியவின் தமிழ்மாலை பத்தும் சொல்லவல்லார்க்கில்லை துன்பந்தானே.
+
+**IAST Transliteration**
+
+alli malart tirumaṅkai kēḷvaṉ taṉṉai nayantiḷavāyccimārkaḷ  
+ellippoḻitiṉil ēmattūṭi yeḷkiyuraitta vuraiyataṉaik  
+kolli nakarkkiṟai kūṭaṟ kōmāṉ kulacēkaraṉ iṉṉicaiyil mēvi  
+colliyaviṉ tamiḻmālai pattum collavallārkkillai tuṉpantāṉē.
+
+**English Translation of the Pāsuram**
+
+The young cowherd maidens loved the Lord, husband of the divine Lady who arose upon the many-petalled lotus; in the night, bewildered by love, they sulked, then softened and spoke these words. Kulacēkara, lord of Kolli and ruler of Kūṭal, entered into their feeling and set those words to lovely melody as this garland of ten sweet Tamil verses. For those who can recite them, sorrow itself will not remain.
+
+**English Translation of the Commentary**
+
+The Lord whose chest is the abode of the lotus-born Lady already dwells together with her. Yet when he desires the cowherd maidens, would it be fitting to approach one and abandon another? Grieving over precisely this, the gopīs love him, quarrel with him, and finally reveal the depth of their own attachment.
+
+Kulacēkara Perumāḷ likewise sank into the experience of that Lord. The Lord who arises vividly in the mind could not at that moment be obtained before his physical eyes, and the Āḻvār wished somehow to utter the pain of that absence. But if he remained openly within the formal relation “Lord and servant,” reverence would prevent him from letting the mind range freely in the intimate language of love. Therefore, in a manner suited to the *pātivratya-dharma* - the exclusive fidelity - of *paramaikāntins*, he assumes the personae of the cowherd women and speaks through them. All the distress they experienced is gathered and made present in his own heart in this Tirumoḻi.
+
+Even if later devotees cannot sing these verses with the same beautiful melody and dramatic absorption as Kulacēkara, mere devoted recitation and contemplation of them removes sorrow and yields joy. (10)
+
+**Colophon**
+
+The sacred feet of the Āḻvārs, Emperumāṉār, and Deśika are our refuge. Thus ends the commentary in *Prabandha-rakṣā* on Perumāḷ Tirumoḻi 6, “Ēr Malar.”
+
+---
+# Seventh Tirumoḻi — “Ālai Nīḷ Karumpu”: Devakī’s Lament over Kṛṣṇa’s Childhood
+
+Toward the Supreme Lord, who is related to the soul in every possible way, different relational attitudes arise according to the occasion and the condition of the devotee’s mind. Traditional authorities say:
+
+**Cited Sanskrit**
+
+सतीव प्रियभर्तारं जननीव स्तनन्धयम् ।  
+आचार्यं शिष्यवन्मित्रं मित्रवल्लालयेद्धरिम् ॥
+
+**IAST**
+
+satīva priya-bhartāraṃ jananīva stanandhayam |  
+ācāryaṃ śiṣyavan mitraṃ mitraval lālayed harim ||
+
+**English Translation**
+
+“One should cherish Hari in many loving modes: as a faithful wife cherishes her beloved husband, as a mother her nursing child, as a disciple his teacher, and as one friend another.”
+
+Just as the Āḻvār assumed the disposition of a faithful woman in the previous Tirumoḻi, he now assumes the disposition of a mother. Bhagavān, imagined as his own child, is not physically before him. He therefore becomes like Devakī, who gave birth to the child but had to send him away to Tiruvāyppāṭi and remain apart from him. The Āḻvār speaks in Devakī’s voice, and the childhood experiences she lost are recalled successively, stage by stage.
 </details>
 </details>
 

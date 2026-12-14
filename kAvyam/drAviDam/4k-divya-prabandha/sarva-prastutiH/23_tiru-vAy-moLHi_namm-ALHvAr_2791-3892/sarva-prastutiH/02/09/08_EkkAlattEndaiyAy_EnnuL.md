@@ -282,4 +282,22 @@ emperumAnAr mercifully heard this \[from thirumAlai ANdAn\] and said “This exp
 - *maRRu yAdhu onRum vENdEn* – I will not ask for anything other than this \[you being in my heart in the proper manner\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எக்காலத் தெந்தையா யென்னுள் மன்னில், மற் றெக்காலத்திலும் யாதொன்றும் வேண்டேன், மிக்கார் வேதவிமலர் விழுங்கும், என் அக்காரக் கனியே, உன்னை யானே. Verse. If, at whatever time, you become my Father and abide within me — then at no other time do I want any single thing else. O my sugar-fruit whom the exalted, stainless knowers of the Veda swallow [i.e., relish] — [I want only] you. Commentary. (எக்காலத்து) “If, making me perform every service at all times, you abide within me, then I desire nothing else at any other time whatsoever” — thus he beseeches the Lord; and then, out of the yearning (spṛhā) to render service to the Lord, he asks: “Who are the great souls (mahātmā) that behold and experience the Lord as He truly is?”
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+My Father, if You remain within me even for a moment—or for all time—I shall never seek anything else at any time. O my sugar-sweet fruit, eaten with delight by the pure ones exalted in Vedic knowledge: it is You alone that I seek!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** His thirst for service is such that he declares: “If I were permitted even a very little time of union with You as my Master, I would ask for nothing else thereafter.”
+
+**Vyākhyāna:** “At whatever time” can also mean “at every time without exception.” “The exalted Vedic pure ones”: The tireless immortals, pure by nature and renowned in the Vedas, excel in knowledge and devotion. You are for them the unsurpassably delightful object of enjoyment, sweet like a sugar-fruit. Yet You have shown Yourself to me, though I had no fitness like theirs. The speech expresses the greatness of such a favour and the sufficiency of the relationship with Him alone.
+</details>
 </details>

@@ -192,3 +192,1259 @@ and that He is the object of blissful enjoyment for those who have attained mok�
 आदुदरिन्दले त्रिमूरिगळु समवु ऎम्बिवे मॊदलाद सिद्धान्तगळन्नु पण्डितरु आदरिसलाररु. हीगॆ [[तय्यगळॆल्ला|त्रय्यन्तगळॆल्ला]], [[ऐककं त्यदिन्द|ऐककण्ठ्यदिन्द]] श्रीमन्नारायणने परतत्ववॆन्दू, लक्ष्मीनारायणने उपायोपेयरॆन्दू हेळिरुत्तवॆ. ई लक्ष्मीनारायणरिगॆ [[सत्ववू|सर्ववू]] शरीरवागि अवरु ऎल्ला चिदचित्तुगळिगू आत्मरादुदरिन्द अखिलतनुः ऎन्दु हेळिरुत्तारॆ, इल्लि अदन्नु मुख्यवागि एकॆ हेळिदरॆन्दरॆ सामानाधिकरण्यदिन्द [[सत्ववू|सर्ववू]] परब्रह्मवॆन्दु हेळिरुव [[सन्दरदल्लि|सन्दर्भदल्लि]] शाङ्करर हागॆ स्वरूपैक्यवॆम्ब तप्पाद अभिप्रायवन्नु हेळदॆ विशिष्टतॆयिन्द ऐक्यवन्नु बोधिसुवदक्कागि अखिलतनुः ऎन्दु इल्लि प्रयोगिसिरुत्तारॆ. इदरिन्द ब्रह्मरुद्रेन्द्रादि सकल देवतॆगळू श्रीमन्नारायणनिगॆ शरीरवॆन्दु सूचिसुवदक्कागियू अखिलतनुवॆन्दु हेळिरुत्तारॆ. आदुदरिन्दले “[[सब्रह्मा सशिवन )ति|स ब्रह्मा स शिवः]]” इत्यादि सामानाधिकरण्य हेळुव [[सन्दरगळल्लि|सन्दर्भगळल्लि]] नारायणने ब्रह्मशिवेनात्मकनु ऎन्दरॆ ब्रह्मशिव इन्द्र शरीरकनॆन्दु तिळियतक्कद्दॆन्दु बोधिसुवदक्कागियू अखिलतनुः ऎन्दु प्रयोगिसिरुत्तारॆ. परतत्ववु [[तीर्मा आद|निर्धारितनाद]] नारायणनु ऎन्दु हेळुवदरिन्द, बरी नारायणनॊब्बने तत्ववल्लवॆन्दु तिळिसुत्तारॆ. लक्ष्मियू ईश्वरियागि ऐकमत्यवुळ्ळवळागि, [[सत्व श्वरनॊन्दिगॆ|सर्वेश्वरनॊन्दिगॆ]] यावागलू नित्ययोगवुळ्ळवळादुदरिन्द श्रीमन्नारायणने परतत्ववॆम्बुवदु सिद्धान्तवॆम्ब अभिप्रायवु.
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**The Section on the Reality of the Supreme Deity (*Paradevatā-pāramārthya-adhikāra*)**
+
+Salutations to Śrī.
+
+Salutations to Śrī Rāmānuja.
+
+Salutations to Śrī Nigamānta Mahādeśika.
+
+**Mūlam**
+
+The doctrines to be examined include: identity of all selves, identity of the deities, equality among the triad, identity of the three, supremacy belonging elsewhere, and related alternatives. **[The initial list is spread across following pages.]**
+
+**Sāraprakāśikā**
+
+The preceding section established the Lord who governs both conscious and non-conscious reality. The present section asks: who, in particular, is that Lord? It establishes that the ruler so described is Śrīman Nārāyaṇa.
+
+It was previously said, by the example of discerning a person from a post, that once the referent of "Puruṣa" is determined as Nārāyaṇa, doubts that he might instead be Rudra or another deity are blocked. An objection now says that the determination itself is not secure, because the Upaniṣads appear to teach several rival theses: that all selves are one, that all deities are one, that the members of the triad are equal, that the three are one, or that supremacy belongs to some other principle. The section therefore takes up these competing interpretations and rejects them.
+
+**Sāraprakāśikāsaṅgraha**
+
+Granted, one might determine the three realities as above; but which form within what is called the Lordly category is the Supreme? If plurality among selves and other distinctions are themselves disputed, another section is necessary. It begins by collecting the rival positions: identity of selves and so forth. The first doctrine says that the many conscious and non-conscious things are in truth only one self, with no real distinction. **[Text continues.]**
+
+**Sāraprakāśikā**
+
+The saints do not accept crude assertions such as "identity of all selves is the ultimate truth," "identity of the deities is the ultimate truth," "the triad is equal," "the three are one," or "lordship belongs elsewhere." Rather, they accept with one voice the teaching of the ends of the three Vedas, reinforced by Vyāsa and the other seers: the one who possesses every body, grants liberation, is the object enjoyed by the liberated, and is inseparably united with Śrī - Nārāyaṇa - is our Lord.
+
+First, consider the doctrine of universal self-identity. Passages such as "Puruṣa alone is all this," "all this indeed is Brahman," "there is no plurality here," and "where everything has become the Self" may seem to teach the identity of everything with the Supreme Lord. But other passages teach real difference: "knowing the enjoyer, the enjoyed, and the impeller"; "knowing the self and the impeller as distinct"; "on the same tree the person, sunk in powerlessness, grieves through delusion until he sees the other, the Lord"; "two birds, inseparable friends, cling to the same tree, one eating the sweet fruit and the other not eating but merely witnessing"; and "the one eternal among the many eternal, the one conscious among the many conscious, who grants the desires of the many."
+
+It would be unreasonable to declare one set of revelation invalid merely because the two sets appear contradictory. Both must be preserved. The reconciliation is supplied by the inner-ruler texts: "whose body is earth," "whose body is water," "whose body is fire," "whose body is air," "whose body is ether," "whose body is intellect," "whose body is the unmanifest," "whose body is the imperishable," "whose body is darkness," "whose body is the self," "this is your Self, the immortal inner ruler"; and "having entered within, he is ruler of beings, the Self of all," "this one divine Nārāyaṇa, free from evil, is the inner Self of all beings." Statements of unity therefore concern the body-soul relation between the universe and Brahman, while statements of difference concern difference of essential nature. Once the subjects of the two classes of text are distinguished, there is no contradiction.
+
+The identity and difference are thus not both asserted in one and the same respect. Conscious and non-conscious things cannot be absolutely identical with the Lord, for that would contradict their directly established natures and would even make the conscious proponents of such an identity non-conscious by their own thesis. Consequently the Yādava view that all is one Brahman-substance through transformation, the Māyāvāda view that there is no real distinction between Supreme and conscious self, and related theories are rejected. The same reasoning also removes the positions associated with Śaṅkara and Bhāskara where they conflict with the established body-soul distinction. **[Terminology follows the commentary's polemical framing.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The Yādava doctrine says that through transformation everything is one Brahman-substance. The Māyin doctrine says that there is no real difference between the Supreme Self and conscious beings. A cited verse summarizes rival views by denying difference between Lord and self or between selves and non-conscious things. The present doctrine instead preserves both the real plurality of selves and non-conscious things and their inseparable dependence upon the Supreme. **[Text cut.]**
+
+**Mūlam**
+
+Next: the doctrine of the identity of the deities.
+
+**Sāraprakāśikā**
+
+Even if universal self-identity is rejected, one might argue for the identity of all deities. Passages say in effect: "that alone is fire, that is air, that is the sun and moon; that is all the deities"; and the Gītā says, "I alone am the enjoyer and Lord of all sacrifices." Since all rites ultimately worship one deity, and since separate texts sometimes ascribe supremacy to Rudra, Indra, and others, perhaps the several gods are ultimately one and no particular deity can be identified as supreme.
+
+This interpretation is rejected by the many texts that distinguish the deities and derive them from Nārāyaṇa: "the moon was born from his mind; the sun from his eye; Indra and Agni from his mouth; Vāyu from his breath"; "from Nārāyaṇa arise the twelve Ādityas, the Rudras, the Vasus, and all the metres"; and enumerations of the eight Vasus, eleven Rudras, and twelve Ādityas. Ritual passages themselves invoke distinct deities in conjunction, such as Agni with Viṣṇu and Indra with other powers, which presupposes difference.
+
+Smṛti also says that Brahmā, Śambhu, the sun, moon, Indra, and the others function by being joined to Viṣṇu's splendor; at the end of the cosmic cycle they are separated from that splendor and, deprived of it, perish. Thus the Supreme and these gods are mutually distinct.
+
+Statements placing several gods in apposition are explained by the body-soul relation and indwelling control: "whose body is the sun," "whose body is Indra and the stars," "who is in the sun, in Varuṇa, in Vāyu, in the moon, in Brahmā, in Rudra, in Indra, in Prajāpati - he is the Lord of all, the ruler of beings, the inner controller." In the same way that one may say "the luminaries are Viṣṇu" because Viṣṇu indwells them, texts apparently identifying different gods are resolved by antaryāmitva. Moreover, passages that praise a particular deity within a limited ritual context do so relative to that rite or offering; they do not establish an absolute identity of all gods. Thus a specific supreme deity can indeed be determined. **[Text cut at the end of the page.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The doctrine of deity-identity says that the one deity appears in many forms such as Hiraṇyagarbha and Indra, so there is no real difference among the gods. The response is that all such beings are dependent manifestations or bodies of the one Supreme, not numerically identical independent deities. **[Text cut.]**
+
+**Mūlam**
+
+Next: the doctrine that the triad are equal. **[The reading "trika-samadhigata/tulyatā" is discussed extensively below.]**
+
+**Sāraprakāśikā**
+
+Suppose one abandons identity of all deities but argues that Brahmā, Viṣṇu, and Śiva are equal because creation, maintenance, and destruction are respectively assigned to them. Texts say: "that deity created gods, seers, ancestors, demons, humans, animals, yakṣas, and beings of earth, sky, and water"; "Brahmā created the universe"; "Rudra causes the destruction of all moving and unmoving beings"; and "none but Hari has the power to maintain." From these one might infer three independent causes in three cosmic functions and therefore deny Nārāyaṇa's supremacy.
+
+The saints reject that equality. Scripture and Smṛti explicitly deny anyone equal or superior to the Supreme: "none equal to him or greater is seen," "there is none equal to you; how could there be another greater?" Texts explain Brahmā and Rudra as manifestations associated with the Lord's favor and wrath, following paths shown by him and carrying out creation and destruction. "There is eternally no independent being in the world apart from that one ancient Vāsudeva." Hari himself assumes *rajas* and, becoming Brahmā, acts in creation; bearing *sattva* as Viṣṇu he protects the created world throughout the ages; at the end of the cycle, with *tamas* predominant, Janārdana appears in the form of Rudra and consumes beings. Because Hari withdraws Brahmā, Indra, Rudra, Yama, Varuṇa, and others, he is called Hari.
+
+Thus explicit revelation and the necessary implications of the texts deny absolute equality. The expression under discussion is therefore explained as denying a fully ascertained equality among the triad. There can be a limited generic similarity - Brahmā and Rudra also possess some delegated lordly function - but equality in universal sovereignty is precisely what is denied. **[The commentary then enters a long textual discussion of the reading.]**
+
+The transmitted phrase is debated as *trika-samadhigatā tulyatā* versus alternative readings such as *trika-samadhikatā*. The commentary argues at length for the reading that qualifies the "equality" as an equality deliberately and fully posited by the rival view. This avoids the absurd consequence that every similarity between Brahmā, Viṣṇu, and Rudra - such as being conscious, self-luminous, or possessing agency - would be denied. What is rejected is equality in the relevant respect of supreme lordship.
+
+The order of rival positions in Vedānta Deśika's own exposition is also used in support. The successive views are: universal identity; deity-identity; equality of the triad; identity of the triad; supremacy in some other entity; and other associated alternatives. Because the word "and so forth" later gathers additional positions, the reading that preserves this sequence and does not introduce redundant categories is preferred. Varadācārya's alternative enumeration is explained as expanding what is included under "and so forth," not as overturning Deśika's order. **[Several pages of grammatical-textual argument are condensed only where the transcript itself is repetitive and partially corrupt; the doctrinal content and stated reasons are retained.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The rival position is that among the three forms there is no inferiority or superiority. The commentary distinguishes this "equality" doctrine from the subsequent doctrine that the three are actually one. **[Text cut.]**
+
+**Mūlam**
+
+Next: "the three are one" and "supremacy belongs elsewhere." **[The list continues.]**
+
+**Sāraprakāśikā**
+
+Even if one does not say that the triad are merely equal, one may claim that they are really one. Some texts say: "at the beginning of the age Bhagavān, becoming Brahmā whose inner self is Nārāyaṇa, created the creatures; afterward the imperishable Bhagavān, bearing the form of Viṣṇu and Rudra, becomes Rudra at the appointed time and withdraws all; one Janārdana assumes the forms of Brahmā, Viṣṇu, and Śiva for creation, maintenance, and destruction." From this one might infer actual identity of the three and deny a unique supremacy of Nārāyaṇa.
+
+The saints reject that conclusion. Other revelation says explicitly: "from Nārāyaṇa Brahmā is born; from Nārāyaṇa Rudra is born; from Nārāyaṇa Indra is born; the twelve Ādityas, Rudras, Vasus, and all metres arise from Nārāyaṇa." "In the beginning Nārāyaṇa alone existed, not Brahmā, not Īśāna." "From him these arose: Viśva, Hiraṇyagarbha, Agni, Yama, Varuṇa, Rudra, and the others." The great Prajāpati is said to arise from the lotus of his navel, and the four-faced Brahmā is born there. Rudra too is described as a son arising subsequently. Smṛti likewise calls Brahmā, Dakṣa, time, Rudra, and all creatures manifestations dependent upon Hari, and declares Nārāyaṇa prior to Brahmā and Rudra.
+
+The texts themselves make the distinction explicit: "the two of us arose from your limbs; therefore you bear the name Keśava"; Brahmā and Rudra are described as arising from divine favor and wrath and as carrying out creation and destruction along paths shown by the Supreme. Bhagavān says of Bhava, "I, Viṣṇu, the self of Bhagavān, shall enter him with my splendor." Statements of apposition are therefore naturally explained through indwelling, as in "I shall create, entering you, O Prajāpati," and "Hara destroys" through the power of the indwelling Lord. Real difference remains intact, and a specific Supreme can be determined.
+
+A further opponent says: perhaps the Supreme is beyond all three members of the triad. Some texts call Viṣṇu too a manifestation alongside Manu and time; another passage seems to speak of a "Puruṣa" beyond whom is a further, stainless form, and says that those who know it become immortal; the Lord is called a "bridge" to immortality, perhaps suggesting that he is merely a means leading to some still higher reality. Thus, it is argued, the true universal cause may be a principle transcending the triad, not Nārāyaṇa in the form recognized as Viṣṇu.
+
+The reply is that the relevant passages themselves identify the highest Puruṣa as Nārāyaṇa and deny anything superior: "this universe indeed is the Puruṣa"; "he is the Lord of the universe, the Self, the ruler"; "there is none who rules him"; "his name and glory are great"; "higher than the high, greater than the great"; "none equal to him or greater is seen"; "Viṣṇu is the highest among the deities"; "there is nothing higher than me, O Dhanañjaya"; "at the great dissolution, when the entire manifest order is merged in prakṛti, the one universal Self who remains is remembered as Nārāyaṇa"; "nothing higher than the Lotus-eyed Lord has been or will be"; "there is no deity higher than Viṣṇu"; "there is nothing higher than Vāsudeva"; and many similar declarations.
+
+Texts further state that whatever greatness is attributed elsewhere is only a portion of Hari's glory. From Brahmā down to a blade of grass, every moving and unmoving thing is his manifestation, while he remains greater than that whole manifestation. In brilliance, form, fame, valor, pervasion, and rulership Janārdana is greater than all. Place the whole universe on one side and Janārdana on the other: in essential worth Janārdana exceeds the entire universe. "There is no deity higher than Keśava"; he is "king of kings" and "higher than the high, where none of the afflictions exist."
+
+The Nārāyaṇa identified as the protector within the triad is also identified as the consort of Lakṣmī by "the ruler of this world is the spouse of Viṣṇu." The Mahāpuruṣa with a thousand heads taught as the cause of all in the preceding section is recognized again in "I know that great Puruṣa." That same text teaches him as the husband of Śrī, the giver of liberation, possessed of unsurpassed radiance, and the source of all light. It then says: "there is nothing higher than him, nothing subtler or greater; he stands alone in heaven like a tree, and by that Puruṣa all this is filled." A subsequent passage speaks of him as possessing heads and necks everywhere, dwelling in the cave of every being, all-pervading and divine. These are the very attributes elsewhere established as peculiar to Nārāyaṇa: the inner Self of all beings, free from evil, the one divine Nārāyaṇa; possessor in fullness of knowledge, power, strength, lordship, vigor, and splendor; bearer of the unconditioned names Bhagavān and Puruṣa.
+
+By the principle of contextual linkage, the higher-than-high Puruṣa in these passages must therefore be Nārāyaṇa. Otherwise a text would first declare that there is nothing beyond a certain Puruṣa and then immediately introduce a different entity superior to him, producing self-contradiction. Moreover, the same Nārāyaṇa whose worship, qualified by Lakṣmī, was taught as the sole means after excluding other means is also taught as the sole attainable goal after excluding other goals. Descriptions such as "he enjoys all desires together with the omniscient Brahman," "he is rasa; attaining that rasa one becomes blissful," and "he reaches the divine Puruṣa higher than the high" therefore culminate in Nārāyaṇa himself.
+
+His being called a "bridge" does not imply a goal beyond him. A bridge may be called such because it brings one to itself or establishes the crossing to its own state; and elsewhere Viṣṇu is called the cause of the world's state without thereby becoming a manifestation of some higher being. Therefore Nārāyaṇa's supreme status remains established. **[The source continues to additional rival views.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The rival doctrines are distinguished as follows: "equality" says the three are distinct but none is higher; "identity of the three" says they are really one; "supremacy elsewhere" says that some entity among or beyond the three other than the Nārāyaṇa identified here is the Supreme. The expression "and so forth" gathers still more alternatives. **[Text cut.]**
+
+**Mūlam**
+
+The saints do not accept such unskilled assertions.
+
+**Sāraprakāśikā**
+
+Another set of opponents cites texts such as "Brahmā, Viṣṇu, and Rudra are all produced" and passages calling Hiraṇyagarbha or Śiva the sole first principle, and concludes that Hiraṇyagarbha, Śiva, or another deity rather than Viṣṇu must be highest. These positions are included under "and so forth." They are called unskilled because those who propound them lack the capacity to determine the intended purport of all revelation together.
+
+The decisive scriptural sequence says: "Nārāyaṇa alone existed, not Brahmā, not Īśāna"; "from Nārāyaṇa Brahmā is born; from Nārāyaṇa Rudra is born"; "one Prajāpati arose on the lotus leaf"; "the great Prajāpati arose from the lotus of his navel"; and "he first fashioned Brahmā." Such texts explicitly name the dependent origin of Brahmā and Rudra. Of Bhagavān, in contrast, scripture declares eternal existence: "then Nārāyaṇa is eternal," and "there is eternally no independent moving or unmoving being apart from the one ancient Vāsudeva." Therefore beings explicitly produced from Nārāyaṇa cannot be superior to him.
+
+Further, Hiraṇyagarbha is described as subject to fear, whereas the Supreme is declared free from evil and fear. This too prevents identifying Hiraṇyagarbha with the absolutely highest Lord. Those who know the contradictions between the rival positions and the totality of Śruti and Smṛti therefore reject them.
+
+The commentary describes the marks of such trustworthy Vaiṣṇavas: bearing the divine weapons as emblems, wearing the upward *puṇḍra* formed with earth from Hari's sacred places, wearing garlands of lotus-seed, tulasī, and gems, and possessing purity of conduct. Bharadvāja and other authorities state that the distinctive names and marks of those belonging to Viṣṇu are recognized by the wise. Such people, having repeatedly churned all the śāstras, conclude: "having examined all the śāstras again and again, this alone is firmly established - Nārāyaṇa is always to be meditated upon"; "raising my arm I again declare the truth: there is no authority higher than the Veda, and no deity higher than Keśava." Thus the saints know Śrīman Nārāyaṇa alone as the Lord of all and do not accept the rival positions.
+
+Yet a final objection is raised. The Upaniṣads employ many apparently different causal names: "Being alone was this in the beginning," "the Self alone was this in the beginning," "Brahman alone was this in the beginning," and elsewhere they mention space, Hiraṇyagarbha, Śiva, or Nārāyaṇa as the first principle. Since all are equally Śruti, why determine only Nārāyaṇa as the cause of the entire universe? Could "Nārāyaṇa" perhaps be a collective or compositional designation, like a chariot or gateway made of several components?
+
+The reply is introduced by the statement that "the ends of the three Vedas speak with one voice." The Vedānta passages are not genuinely divided. They all converge upon the one who possesses every body, grants liberation, is enjoyed by the liberated, and is inseparably united with Śrī: Nārāyaṇa. **[Argument continues in the next passage.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+This summarizes the doctrine of a Supreme beyond the triad and the other views collected under "and so forth." The one-voiced Vedānta must be used to determine the intended referent of the various causal terms. **[Text cut.]**
+
+**Mūlam**
+
+The Vedāntas, speaking with one voice, and the statements of Vyāsa and the other principal sages in harmony with them, teach that Śrīman Nārāyaṇa - whose body is the entire universe and who grants liberation - is our Lord. **[Opening words continue the preceding sentence.]**
+
+**Sāraprakāśikā**
+
+This means that the conclusion accepted by the saints is supported both by the Vedāntas themselves and by the words of Vyāsa, Parāśara, and the other trustworthy teachers that agree with them.
+
+Consider the causal texts beginning with "Being alone was this in the beginning." Because each such sentence is expressed with an exclusive force, each appears to identify its own term as the cause of everything other than itself. They therefore cannot all be combined as if several independently denoted entities together formed the cause; such a combined causal plurality would contradict the exclusive form of the passages.
+
+Where a causal or meditative sentence uses a general term and elsewhere a distinctive term fixes the intended referent, the general term must terminate in the particular referent. This is analogous to the interpretive rule by which, when the general word "animal" occurs in a sacrificial context and another statement specifies a goat, the general expression is understood as referring to the goat. To refuse such specification and insist that every possible animal remains equally intended would be as absurd as treating a donkey and a goat as equally fit merely because both are animals.
+
+Nor can a non-conscious substance be the final referent of the causal and meditative texts. If the object of meditation were non-conscious simply because some general causal term could denote it, the rule "as a person meditates here, so he becomes after death" would imply attainment of a non-conscious state. That cannot be the supreme human goal; moreover, non-conscious matter cannot engage in the willing or seeing described in the causal texts.
+
+Likewise, names such as Rudra, Indra, Vaiśvānara, and others, when applied to familiar individual deities, cannot independently establish those beings as the universal cause. Scripture itself establishes their created status and dependence upon karma. By contrast, the distinctive names belonging to the Lord of Śrī - Puruṣa, Nārāyaṇa, Viṣṇu, Vāsudeva, Bhagavān, and related names - are nowhere taught as denoting a being subject to karma. When his "birth" is spoken of, scripture itself teaches it as voluntary incarnation: "unborn, he is born in many forms," thereby excluding karmically compelled birth. Therefore the only interpretation that allows all causal texts to agree is that they culminate in Nārāyaṇa.
+
+Otherwise, the preliminary causal statements containing the words Being, Brahman, Self, Puruṣa, Nārāyaṇa, and so forth would each teach a separate entity as the exclusive cause of everything else and would contradict one another.
+
+The same conclusion follows from the texts concerning liberation. "I know that great Puruṣa, sun-colored, beyond darkness. Knowing him thus, one becomes immortal here; there is no other path for going there." This teaches the worship of the Lord of Lakṣmī as the sole means to liberation, expressly excluding another way. The quality of being *Brahman*, which grounds the word Brahman in different liberating meditations, therefore cannot belong independently to several mutually exclusive objects; otherwise the passages would undermine one another.
+
+Different Upaniṣads say, for example: "the knower of Brahman reaches the Supreme"; "the higher knowledge is that by which the Imperishable is known"; "knowing Śiva, one reaches ultimate peace"; "knowing the god, one is released from all bonds"; "Śambhu is to be meditated upon in the midst of the ether"; "knowing him one crosses death; there is no other path to liberation"; "all dissolve into Nārāyaṇa"; and "one obtains union with Nārāyaṇa." The Nārāyaṇa Anuvāka explicitly gathers these terms into one referent: "the all-eyed, beneficent to the universe, the divine Nārāyaṇa, the imperishable supreme Lord, ruler of the universe, Self and sovereign, eternal, auspicious, unfailing; Nārāyaṇa is the Supreme Brahman, Nārāyaṇa the supreme reality, Nārāyaṇa the supreme light, Nārāyaṇa the supreme Self ... he is Brahmā, he is Śiva, he is Indra, he is the supreme sovereign." It even states in apposition that Brahmā is Nārāyaṇa, Śiva is Nārāyaṇa, and Śakra is Nārāyaṇa. This shows that the words Brahman, Imperishable, God, Śambhu, Śiva, supreme light, Supreme Self, sovereign, and so forth in the various Upaniṣads ultimately designate Nārāyaṇa.
+
+Where an Upaniṣad contains characteristic references to Brahmā, Rudra, Indra, or another deity, the method of the Pratardana-vidyā is applied: the passage concerns Nārāyaṇa qualified by that deity as his body, that is, Nārāyaṇa as its inner ruler. **[Text continues with an objection based on Śiva-centered passages.]**
+
+**Sāraprakāśikā**
+
+An opponent cites passages such as: "Rudra the great seer is higher than the universe"; "he generated Hiraṇyagarbha in the beginning"; "the great seer Rudra saw Hiraṇyagarbha being born"; "the cause is to be meditated upon"; "Śambhu, endowed with all lordship, is to be meditated upon in the ether"; "there was neither being nor non-being; Śiva alone was"; "therefore Śiva is all-pervading"; "knowing the one ruler who surrounds the universe"; "when humans can roll up the sky like leather, then without knowing Śiva there will be an end to suffering"; "meditate in the stainless lotus of the heart upon the pure, clear, sorrowless one"; "the infinite, unmanifest, inconceivable, auspicious, tranquil, immortal source of Brahmā"; "without beginning, middle, or end, one, all-pervading, of consciousness and bliss"; "with Umā, the Supreme Lord, three-eyed and blue-throated"; and "meditating, the sage reaches the source of beings, witness of all, beyond darkness." Another passage says: "he is Brahmā, he is Śiva, he is Indra, he is the Imperishable supreme sovereign; he is the universe, life, time, fire, and moon; he is all that has been and will be; knowing him one crosses death; there is no other path to liberation." Why should all Vedānta not therefore culminate in Śiva?
+
+The reply is that the broader textual context and the explicit causal hierarchy must control the interpretation. Scripture says: "the Self alone was in the beginning; being one, it became manifold and created the kṣatra-forms - Indra, Varuṇa, Soma, Rudra, Parjanya, Yama, Mṛtyu, and Īśāna"; "Nārāyaṇa alone existed, not Brahmā, not Īśāna"; "Nārāyaṇa alone existed, not Brahmā, not Śaṅkara; from him these arose - Viśva, Hiraṇyagarbha, Agni..."; "Viṣṇu then existed alone, without parts"; "Agni is the lowest of the gods, Viṣṇu the highest; the other deities are between"; and "he is the inner Rudra, the life of life, the ruler, Hari, Ananta, Viṣṇu, higher and greater."
+
+Other passages make Rudra's production explicit: from Nārāyaṇa he is born; the fierce Rudra arises from wrath from the forehead; from the thought of Nārāyaṇa another spear-bearing Puruṣa arises. In the Brāhmaṇa narratives Prajāpati creates beings and the child Rudra is born within the year. The child weeps; Prajāpati asks why he weeps and, when the child asks for a name because he is not free of evil, gives him the name Rudra. Fire becomes one of his forms. The same passage gives further names - Bhava, Śarva, Īśāna, Paśupati, Ugra, Bhīma, Mahādeva - and describes Prajāpati creating the gods. Rudra receives lordship over animals as a boon and is associated with offerings addressed to the Lord Viṣṇu. These texts establish Rudra's created status, dependence upon Brahmā in that narrative, acquisition of the title Paśupati, and participation in worship of Viṣṇu; they therefore prevent interpreting every apparently supreme Rudra-passage as referring to the conditioned deity Rudra himself.
+
+The Śvetāśvatara's phrase "higher than the universe" must be read in its own context. The Upaniṣad begins with Brahmavādins asking what the cause is and then rejects time, nature, necessity, the individual self, and other finite candidates because the self too is powerless with regard to pleasure and pain. It says that sages through meditation saw the divine Self-power hidden by its own guṇas, "the one who rules all those causes," and speaks of the infinite Self, the universal form, the one creator. These are recognizable characteristics of Nārāyaṇa: the one divine inner Self of all, free from evil, the thousand-headed Lord, and the one who pervades everything within and without. **[Text continues.]**
+
+**Sāraprakāśikā**
+
+The subsequent passages reinforce the recognition. "Whatever is seen or heard in this world, Nārāyaṇa stands pervading all of it within and without." "The one God is hidden in all beings, all-pervading, the inner Self of all." "The one God who is beyond death becomes one with that by which the entire universe is encompassed." "Let us worship with oblation the first-born God." "The self-born Brahman is the supreme austerity." "Through faith the God is known." And the epic says: "that very God whom I formerly saw, lotus-eyed, is this Janārdana." These Nārāyaṇa-specific marks - universal inner rulership and the unqualified divine names - are repeatedly recalled.
+
+The expressions "knowing this God one is freed from all sins," "the perishable is *pradhāna*, the immortal imperishable is Hara," "the one God enters with the perishable self," "knowing this, all bonds fall away," "one God extends in every direction," "the God who is in fire, in water, who entered the whole universe, who is in plants and trees - repeated homage to that God" - combine universal antaryāmitva and liberating knowledge. In conjunction with the other Nārāyaṇa-specific signs, the unqualified word *deva* is therefore recognized as referring to the Lord of Lakṣmī.
+
+The word *īśa* in "Lord of the universe" is not merely a conventional name of a particular deity; it has the etymological meaning of ruler, made clear by the later phrase describing the individual self as *anīśa*, powerless. Likewise *ananta* in "the infinite Self, universal form" signifies freedom from limitation by place, time, and object. The contextual signs are thus not accidental.
+
+In the second section of the Upaniṣadic sequence, after giving the method of meditation, the text recognizes the meditated being by a phrase referring to the well-known one who lies upon the ocean, a feature especially characteristic of Nārāyaṇa. It then recalls many expressions of the Puruṣa Sūkta. In later portions it repeatedly uses the same terms that other Upaniṣads unmistakably apply to Nārāyaṇa, again teaches him as the giver of liberation, and ultimately closes with language of devotion to the one God. The terms Śambhu and Śiva can themselves denote Nārāyaṇa by derivation: the one from whom auspiciousness comes, and the one who purifies or makes beings auspicious. Scripture uses them generically in phrases such as "eternal, auspicious, unfailing Nārāyaṇa," "the auspicious of the auspicious," "may the paths be auspicious," "the benefactor of the universe," and Purāṇic usages where Śambhu or Bhagavān explicitly refers to Nārāyaṇa. Thus the words are not exclusive technical names of Rudra.
+
+The Kālāgni-Rudra and Atharvaśiras materials are handled in the same way. The Atharvaśiras first presents the universal inner ruler with names peculiar to Nārāyaṇa such as Bhagavān, Ananta, and Puruṣa, and then teaches the deity of particular syllabic portions as Viṣṇu/Puruṣa. A meditation upon the indwelling Lord in Rudra is prescribed; the subsequent instructions about ashes and the Pāśupata vow occur within that subordinate ritual context. Hence those passages do not overturn the Nārāyaṇa-centered identification of the ultimate referent. **[Several source lines are corrupt; translation preserves the argumentative structure.]**
+
+**Sāraprakāśikā**
+
+More generally, many Upaniṣads - the Puruṣa Sūkta tradition, Muṇḍaka, Subāla, Mahopaniṣad, the inner-ruler Brāhmaṇas of different recensions, Taittirīya materials, Tāpanīya texts, Brahmabindu, and others - plainly converge on Nārāyaṇa. By the rule that the greater mass of convergent evidence outweighs isolated ambiguous expressions, and because the recurring marks are universal inner rulership, freedom from evil, granting of liberation, being the exclusive object of the liberating meditation, being the liberated soul's goal, being cause of the whole universe and of Brahmā and Rudra, and being denoted by the names Viṣṇu, Vāsudeva, Devakī's son, Nārāyaṇa, Rāma, Puruṣa, Ananta, Janārdana, and Bhagavān, all Vedānta must be understood as ultimately converging on one object.
+
+Only a representative sample of Śruti has been displayed, by the principle of testing a whole pot of cooked rice with a single grain. The same method applies to the remaining texts.
+
+There are also hundreds or thousands of Smṛti passages supporting the supremacy of the Lord of Lakṣmī. Manu and Vyāsa are particularly authoritative because revelation itself treats them as trustworthy transmitters. Tradition says that a Smṛti contrary to Manu is not praised; the epics and Bhārata are treated as authoritative extensions of the Veda.
+
+Manu begins with the darkness before creation and then says: "the waters are called *nārāḥ* because they are the offspring of Nara; because they were his first resting-place (*ayana*), he is remembered as Nārāyaṇa." Thus Nārāyaṇa is taught as the cause of all.
+
+The Mahābhārata likewise says: "one Bhagavān alone knows that Veda, the self-existent Nārāyaṇa"; "Viṣṇu himself in the beginning of creation becomes the self-born Lord"; "Nārāyaṇa is the supreme God, the eternal Supreme Self"; "Nārāyaṇa is Śambhu, Bhagavān, Lord of the universe"; "he is Aniruddha, Īśāna, manifest in all actions; Rudra with many heads, Babhru, the pure source of the universe." Hymns that begin by praising Mahādeva culminate in recognizing the bearer of Śārṅga as the enjoyer of sacrifices and austerities, the great Lord of all worlds and friend of all beings; the gods and sages then perform a Vaiṣṇava sacrifice according to Vedic rule. Another passage has the gods attain the sun-colored Puruṣa beyond darkness; the bodiless Supreme Lord then declares: "there has not been and will not be a God higher than Nārāyaṇa; this is the secret accepted by gods and Purāṇas." Thus even the names Dhātṛ, Svayambhū, Śambhu, Rudra, Mahādeva, and Maheśvara may, in the intended contexts, be names of Nārāyaṇa, as the Sūtrakāra's method shows.
+
+One might say that in such passages Nārāyaṇa is repeatedly placed in apposition with many Rudra-names, so perhaps "Nārāyaṇa" itself should be interpreted as a name of Rudra. The reply is that the opposite inference is stronger. Numerous authoritative texts expressly teach that the other names find their ultimate reference in Viṣṇu, whereas Nārāyaṇa and related distinctive names do not migrate in the reverse direction. The Skanda and Vāmana traditions say in effect that the Puruṣottama gives his own status to others but that the names Nārāyaṇa and the like do not properly belong elsewhere; other names find their culmination in Viṣṇu alone. Therefore explicit apposition is needed precisely to disclose when a generic or shared name is being used of Nārāyaṇa.
+
+The Bhārata itself explains: "because he causes weeping he is called Rudra; because he rules he is Īśāna; because of greatness he is Mahādeva; because of expansion he is Brahman; because of lordship he is Īśa. Thus the one Trivikrama is sung in Veda and Purāṇa by many names as Puruṣottama." The Brahmāṇḍa Purāṇa similarly explains Rudra and other names of Vedānta as ultimately applicable to Nārāyaṇa.
+
+Yama-smṛti and related texts assign particular domains to other gods but say, "to Viṣṇu, Lord of all, svāhā." The Rāmāyaṇa, whose truthfulness is guaranteed by Brahmā, repeatedly presents Viṣṇu as supreme: the gods and sages, seeing the bow bent through Viṣṇu's valor, judged Viṣṇu greater; Rāma is addressed as the manifest great yogin, eternal Supreme Self, without beginning, middle, or end, greater than the great, beyond darkness, bearer of conch, discus, and mace, marked with Śrīvatsa; "you are the divine Nārāyaṇa, glorious, discus-bearing, all-pervading"; Sītā is Lakṣmī and Rāma Kṛṣṇa/Prajāpati; and enemies themselves recognize him as the imperishable slayer of Madhu. **[Some wording is corrupt but the quoted purport is clear.]**
+
+Parāśara is praised as one who knew the reality of the deities through his teacher's grace and composed Purāṇa accordingly. In his Smṛti, after teaching Śrīman Nārāyaṇa as the means to liberation, he prescribes worship directed to that same Lord, confirming him as the Supreme Deity. In the Viṣṇu Purāṇa, Maitreya's general question concerning the cause of the universe receives the explicit answer that the world arises from Viṣṇu, remains in him, and is withdrawn into him. From beginning to middle to end the same Purāṇa repeatedly attributes creation, maintenance, destruction, and universal sovereignty to Viṣṇu.
+
+Even Purāṇas devoted to Rudra's greatness contain statements of Viṣṇu's supremacy. The Liṅga tradition says that there is no refuge equal to Viṣṇu, that Rudra arises from Viṣṇu's wrath and is enveloped by *tamas*, while Brahmā is enveloped by *rajas*; Viṣṇu is beginning and end, prakṛti and Puruṣa, Lord of the universe, Supreme Brahman, primal Puruṣa, supreme light, Supreme Self and supreme abode, Lord of Śrī. The Śaiva tradition itself presents Bhagavān correcting a boast of Brahmā and teaching the supremacy of Viṣṇu. The commentary says that tens of thousands of such passages could be produced, but refrains to avoid making the work excessively long.
+
+Since all Vedānta thus culminates in Nārāyaṇa and the sāttvika Purāṇas accord with Vedānta, texts in rājasa or tāmasa Purāṇas that directly contradict this convergent revelation cannot determine the final doctrine.
+
+**Mūlam**
+
+He is the object enjoyed by the liberated. **[This fragment completes the preceding description of the Supreme.]**
+
+**Sāraprakāśikā**
+
+Even after establishing Nārāyaṇa by exclusion, one might think that since Nārāyaṇa, Hiraṇyagarbha, and Rudra are all in some texts praised as supreme, one may simply worship any one of them and expect liberation. The reply is that exclusive devotion to the specifically determined Supreme Deity is itself necessary. Authorities say: "one who has taken refuge at Viṣṇu's lotus feet should not bow to another god, worship another god, or continually meditate on another god"; the highest *ekāntins* are those for whom no other deity functions as an independent object; Bhagavān himself is their destination; and one who is not truly Vaiṣṇava does not attain liberation even if he has studied many śāstras. Thus determination of the specific Supreme Deity is required for the *paramaikāntya* that serves liberation.
+
+**Mūlam**
+
+Even if, on the basis of the previously stated distinctions, one knows in general the difference between *prakṛti*, the self, and the Lord, the teaching "there is but one God" and related statements require a specific determination of the Supreme Deity. Otherwise one cannot satisfy the condition expressed by the Āḻvār: "except for the one who, having reflected, does not worship another god." Without such exclusive devotion, uninterrupted attainment of liberation is not possible.
+
+**Sāraprakāśikā**
+
+The author answers the objection that precise deity-determination is unnecessary for an impoverished seeker who already knows the general distinction between ruler and ruled. The purpose is to establish *paramaikāntya*. The Tamil phrase means: after firmly determining the impossibility of supremacy in other deities, one worships no deity other than the Supreme. Scripture even gives a progression: one devoted to the sun over many births becomes through that grace devoted to Rudra; one devoted to Śaṅkara over many births becomes through that grace devoted to Viṣṇu; one devoted to Vāsudeva over many births, by Vāsudeva's own grace, dissolves into or attains Vāsudeva. The intended point is the removal of intermediacy and the establishment of unbroken exclusive orientation toward Vāsudeva.
+
+Having shown the purpose of determining the deity, the commentary returns to the original verse and begins explaining its rival positions in sequence. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+A general notion of supremacy is insufficient. The seeker must exclude the possibility that any entity other than Bhagavān is independently supreme. "Having reflected" means having ascertained that supremacy cannot belong elsewhere. **[Text cut.]**
+
+**Mūlam**
+
+Therefore a final determination is required: which specific deity is the Lord? At this point the doctrines of identity between conscious and non-conscious reality and the other rival positions must be examined.
+
+**Sāraprakāśikā**
+
+The commentary now explicitly rejects the Yādava-type position that conscious and non-conscious reality are ultimately one. **[Text cut.]**
+
+**Mūlam**
+
+The extreme difference between conscious and non-conscious reality is established by valid means of knowledge; hence the doctrine that all of it is one Brahman-substance cannot stand. Likewise, the difference between the individual self and the Lord is established in their very natures. Differences of individual selves in divine, human, and other embodiments, and the ordered distribution of pleasure and pain, are also authoritative facts. **[Text continues.]**
+
+**Sāraprakāśikā**
+
+The intended evidence includes texts such as "knowing the enjoyer, the enjoyed, and the impeller" and the other difference-passages cited earlier. The same reasoning rejects related positions attributed to Śaṅkara and Bhāskara. Arguments that establish identity between conscious and non-conscious entities are self-defeating because they would make even the conscious proponent of the argument non-conscious. The commentary next turns to the deity-identity doctrine. **[Text cut.]**
+
+**Mūlam**
+
+If it be said that even a single individual is non-different from all the other selves and that all of them, together with him, are non-different from him, that position too is untenable. **[Reconstructed from context; the transcript is damaged.]**
+
+**Sāraprakāśikā**
+
+The intended authorities include such passages as: “From fear of Him the wind blows; from fear of Him the sun rises”; “He is the Supreme Deity of the deities”; “the moon was born from His mind”; “the sun was born from His eye”; and “Agni is the lowest of the deities, Viṣṇu the highest.” Thus, having rejected first the doctrine of the identity of all selves and then the doctrine of the identity of all deities, the author proceeds to reject the remaining alternatives: equality among the Trimūrti, identity among them, the doctrine of a supreme entity distinct from Viṣṇu and transcending the Trimūrti, and related positions. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+He is the inner ruler of all. If all the gods were literally identical with Īśvara, the scripture would not say, in the singular, “He who abides in the self ... is the inner ruler.” Rather, it would have to teach that all the gods are inner rulers of all. Since this is not heard, and since scripture teaches a single inner ruler of all, neither the doctrine that all deities are one nor the doctrine that all selves are one can stand. **[Text cut.]**
+
+**Mūlam**
+
+Brahmā, Rudra, Indra, and the other deities spoken of as principal among the gods are effects and are subject to karma. Hence they cannot be the Supreme Lord. Scripture and Smṛti say, for example: “When the dissolution of all beings has arrived and the great principle has merged into Prakṛti, one alone remains, the Self of the universe; He is Lord Nārāyaṇa”; and “The primordial Deity is Nārāyaṇa. From Him Brahmā arose, and thereafter Bhava. Nārāyaṇa is the Supreme Deity; from Him the four-faced Brahmā was born.” **[The end of the passage is cut.]**
+
+**Sāraprakāśikā**
+
+The author rejects these several positions in sequence through a single line of reasoning. “Among these deities” is illustrated by Indra, Agni, and the others. Just as Agni, Indra, and other beings that are sometimes spoken of in the śruti with lordly terminology are nevertheless known to be non-Supreme because they are produced effects and are subject to karma, so too Brahmā and Rudra, for precisely the same two reasons, cannot be the Supreme Lord.
+
+One might object that texts such as “Hiraṇyagarbha arose in the beginning” show the arising of Hiraṇyagarbha and similar beings but do not prove Nārāyaṇa to be the cause of all. The answer is supplied by “When the dissolution of all beings has arrived ...” The immediately preceding context says that Brahmā and the others have dissolved and the world of moving and unmoving beings has perished. There is no corresponding authority declaring the non-existence of Nārāyaṇa before creation, as there is in statements such as “there was neither Brahmā nor Īśāna.” On the contrary, scripture itself explicitly teaches that Brahmā and Rudra are born from Nārāyaṇa. Therefore their inferiority and Nārāyaṇa’s supremacy are established. Their own production is also taught in statements to the effect that all these, including Viṣṇu, Rudra, and Indra, arise from Him. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Ābhūta-saṃplava” means the total destruction of created beings at the great dissolution. The cited passages are to be connected with the statement that Nārāyaṇa alone remains at that time. **[Transcript fragmentary.]**
+
+**Mūlam**
+
+Again it is said: “Then you too, O invincible one, from that eternal source, assumed the state of Viṣṇu for the protection of all beings.” Thus the one denoted by the names Viṣṇu and Nārāyaṇa, who voluntarily descends as the member of the Trimūrti called Viṣṇu, is himself the cause of all even in his state prior to that manifestation. **[Reconstructed from context.]**
+
+**Sāraprakāśikā**
+
+One might argue from statements such as “from Him Rudra was born” that the causal reality must be something distinct from the Trimūrti. The author therefore cites “Then you too, O invincible one ...” The expression means that the very Nārāyaṇa who is the source of Brahmā and Rudra assumes the state of Viṣṇu. The verse “Having produced you from Me ... I assigned to you the work of Prajāpati,” and related passages, show that Nārāyaṇa himself enters or assumes the function designated by “Viṣṇu.” Thus Viṣṇu and Nārāyaṇa are not two independent entities. His “birth” as Viṣṇu is an avatāra, as taught by “Though unborn, He is born in many ways.” Brahmā and Rudra, by contrast, are actually produced beings and the karmic dependence implied by that production is not cancelled. Therefore Nārāyaṇa alone is the Supreme Cause. The expression “from Him Rudra arose,” and similar passages, are to be connected with the statement that He is the cause of all. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Assumed the state of Viṣṇu” means: He descended in the form and office of Viṣṇu. **[Text cut.]**
+
+**Mūlam**
+
+It is also said: “There is nothing in the universe, moving or unmoving, apart from that one eternal Person, Vāsudeva.” Accordingly, the positions which speak of all three as Supreme, or of an equality among the Trimūrti, or of their identity, or which posit some other entity beyond them, are all rejected. That Brahmā, Rudra, and the others are dependent upon Him is also established. **[Reconstructed from context; several words in the transcript are corrupt.]**
+
+**Sāraprakāśikā**
+
+The position is as follows. Passages such as “When Brahmā and the others have dissolved, the primordial Deity is Nārāyaṇa, the Supreme Deity is Nārāyaṇa” establish Nārāyaṇa as the being who remains when Brahmā and Rudra, themselves known to have been created by Him, have ceased to exist. Hence neither identity nor equality between Nārāyaṇa and Brahmā or Rudra is possible. Nor can those two, being effects produced by their own cause, be superior to that cause.
+
+Statements such as “The one Lord Janārdana assumes the forms of Brahmā, Viṣṇu, and Śiva for creation, preservation, and dissolution” can be explained through His indwelling rulership, in conformity with texts such as “Viṣṇu is the Self of Bhava of immeasurable splendor; Hara destroys through His power,” and “I shall create; enter Prajāpati.” Likewise, passages beginning with “The Lord of this universe has Viṣṇu’s consort” and those describing Nārāyaṇa as taking up the function of Viṣṇu show that it is Nārāyaṇa himself who appears as Viṣṇu within the Trimūrti. The statement “There is nothing in the universe, moving or unmoving, apart from the one eternal Person Vāsudeva” expressly declares the eternality of that Person who is elsewhere identified with Nārāyaṇa. Thus it is impossible to place the Supreme Cause beyond Nārāyaṇa as some fourth entity transcending the Trimūrti.
+
+Having shown the failure of these alternative positions, the author now adduces many authorities establishing that Brahmā and Rudra are effects and subject to karma, thereby making clear their inferiority despite the fact that human beings frequently worship them because of the rapidity with which they grant limited fruits. **[Text cut.]**
+
+**Mūlam**
+
+It is said: “That person, having been created by Him, is celebrated in the world as Brahmā.” Again: “Having previously withdrawn the worlds by My own Māyā and desiring to create them again, I first produced you. ‘Ka’ is the name of Brahmā; I am Īśa, the lord of embodied beings. You two arose from the body of Him whose name is Keśava. I was born from His favor on one occasion, and you, O child, from His wrath in an earlier creation, O eternal one.” Such statements, together with the statements of Brahmā and Rudra themselves, establish the point. **[Some wording reconstructed from a damaged citation.]**
+
+**Sāraprakāśikā**
+
+The phrase indicates that the opponent, as it were, supplies the document of his own defeat: Brahmā and Rudra themselves testify to their dependent origin. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Created by Him” means “created in a special manner by Him.” “I first produced you” means precisely “I caused you to arise.” The author thus shows that the opponent’s own authorities become evidence against the opponent. **[Text cut.]**
+
+**Mūlam**
+
+That these two are subject to karma and worship Nārāyaṇa in order to obtain their own offices is taught in passages such as: “All the gods worship Vāsudeva; all the gods bow to Vāsudeva”; “Together with Brahmā and Rudra, with Indra and the gods and great seers, they worship the Supreme God Nārāyaṇa, Hari”; “Brahmā, Īśāna, and the others contemplate Him, the Lord, yet do not reach a complete determination of His nature; I therefore take refuge in Him”; “Having produced you from Myself, I assigned to you the work of Prajāpati. Thus I, having cast my burden upon You, worship You, Lord of the universe”; and “Having worshipped Viṣṇu for thousands of crores of yugas, he obtained again the office of creator of the three worlds, so we have heard.” The statement that they cannot fully determine Him means that they cannot comprehend the measure of His nature and attributes. “The office of creator of the three worlds” means the position of Brahmā. **[Reconstructed punctuation and broken words.]**
+
+**Sāraprakāśikā**
+
+The doctrines that Brahmā and Rudra are identical with Bhagavān, equal to Him, or themselves independent Lords are contradicted by authorities which teach their creation by Him, their dependence upon Him, their meditation upon Him, their carrying out functions assigned by Him, and their receiving their limited lordship from Him. This is the purport of the passage beginning “These, being subject to karma ...” **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The cited material itself constitutes, as it were, a written declaration against the opposing thesis. **[Transcript fragmentary.]**
+
+**Mūlam**
+
+Again: “The great god, assuming the cosmic form, in the great Sarvamedha sacrifice offered all beings and himself by himself. Having offered himself in the Sarvamedha, the great-souled great god became ‘god of gods.’ Having pervaded and supported all the worlds, the radiant one of the hide-garment shines in fame. ‘He who assigned to Me My share in this great sacrifice—by Me he was made entitled to the share of sacrifice.’” Such passages are relevant. They also show that Brahmā and Rudra are dependent upon Bhagavān’s Māyā, subject to the guṇas, and liable to contraction and expansion of knowledge. Accounts such as the theft of the Veda further demonstrate this. **[Some phrases reconstructed.]**
+
+**Sāraprakāśikā**
+
+If Brahmā and Rudra were the Supreme Lord or literally non-different from Him, it would be incompatible for them to be obscured by His Māyā. The author therefore says that “they are dependent upon Bhagavān’s Māyā,” and so forth. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The expression “cosmic form” is used because the form of Rudra is intimately connected with, and sustained by, Nārāyaṇa who is denoted by the word *viśva*. **[Text cut.]**
+
+**Mūlam**
+
+It is said: “Brahmā and all the other gods, human beings, beasts, and the rest are enveloped by the blinding darkness of the great whirlpool of Viṣṇu’s Māyā. Brahmā, the creator of the universe, Dharma, Mahat, and the Unmanifest—sages declare this supreme sāttvika course to be the way [toward Him].” **[The transmitted reading of the second half is damaged; translated according to context.]**
+
+**Sāraprakāśikā**
+
+The words “they call it the sāttvika course” show their dependence upon the three guṇas. This too conflicts with the theories of equality and the like. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The plural expression qualifies the several beings beginning with Brahmā. “Creator of the universe” refers to Brahmā; “Dharma” to Yama; “Mahat” to the deity presiding over the Mahat principle; “the Unmanifest” to the deity presiding over the Avyakta. “Sāttvika” means that which conduces to sattva. “This,” namely the deity called Nārāyaṇa, is declared by the wise to be the course or means that grants liberation. **[Reconstructed from a damaged line.]**
+
+**Mūlam**
+
+From such passages the matter is perfectly clear. These deities, with the knowledge and powers given to them by the Lord who is their Inner Self, perform the service assigned by Him. It is therefore said: “These two foremost among the gods are remembered as born from His favor and wrath, and as the agents of creation and destruction.” Their activity is a regulated service under Him. **[Reconstructed from context.]**
+
+**Sāraprakāśikā**
+
+Authorities teaching that their functions are performed under His command contradict the doctrines that Brahmā and Rudra are independent Lords. The author therefore says that they act through what He has bestowed upon them. Moreover, on the doctrines of equality, identity, or a distinct supreme entity, their being unfit objects of meditation for the seeker of liberation would be inexplicable. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Service” here means a regulated function assigned by the Supreme Lord. **[Text cut.]**
+
+**Mūlam**
+
+That they are not *śubhāśraya*—the flawless auspicious support suitable for liberating meditation—is taught beginning with “Hiraṇyagarbha, Bhagavān Vāsava, Prajāpati ...” and concluding, “all those gods and others, whose births are caused by karma, are impure.” Again: “From Brahmā down to a blade of grass, all creatures situated within the universe are subject to saṃsāra generated by karma.” And: “When karmas have come to maturity ... understanding this, the dispassionate man has Vāsudeva as his supreme goal.” Parāśara, Śaunaka, Śuka, and the other authoritative teachers explain this. These passages show both that Bhagavān is the refuge to be sought by those deities and that those deities are not the refuge to be sought in place of Bhagavān. **[Text cut at the end.]**
+
+**Sāraprakāśikā**
+
+The authorities just cited establish that Brahmā and Rudra cannot be the auspicious meditative support required for mokṣa. They therefore refute the positions that they are the Supreme Lord, non-different from Him, or equal to Him. Nārāyaṇa depends on no other refuge; Brahmā and Rudra do depend upon another. This asymmetry itself contradicts all three positions. **[Text cut.]**
+
+**Mūlam**
+
+The Lord himself declares this. Brahmā and Rudra are counted among His *vibhūtis*, just as Dakṣa, Kāla, Rudra, Kālāntaka, and other beings are counted in lists of His manifestations or possessions. Thus, like the other realities, they too exist as modes (*prakāras*) of the Lord, the master of both vibhūtis. **[The opening quotation is badly damaged.]**
+
+**Sāraprakāśikā**
+
+The scriptural classification of Brahmā and Rudra among the Lord’s vibhūtis, alongside Dakṣa, Kālāntaka, Kāla, and others, is another authority against their being independent Supreme Lords. One might ask whether, just as the preserving Viṣṇu is called a vibhūti, this language is merely figurative when applied to Brahmā and Rudra. The answer follows. **[Text cut.]**
+
+**Mūlam**
+
+The application of words such as *Nārāyaṇa* in co-ordination (*sāmānādhikaraṇya*) to these beings and to other entities is established because they are His bodies and He is their Self. This is the meaning taught in passages such as: “I and all others who are called embodied beings—He is the witness of all; He cannot be grasped [as an ordinary object].” **[Reconstructed from context.]**
+
+**Sāraprakāśikā**
+
+If the vibhūti-status of Brahmā and Rudra were merely figurative because their functions concern creation and dissolution, the same difficulty would arise elsewhere. Scripture says: “Brahmā is Nārāyaṇa; Śiva is Nārāyaṇa; Śakra is Nārāyaṇa; the Ādityas, Maruts, Vasus, Aśvins, Ṛg, Yajus, Sāman, mantra, the royal power, and the oblation are Nārāyaṇa”; “this whole universe is the Puruṣa”; “He is with Brahmā, Śiva, and Indra”; and “the beings are Viṣṇu, the worlds are Viṣṇu, the forests are Viṣṇu, the mountains and the directions are Viṣṇu.”
+
+Texts such as “the earth is His body” show that such co-ordination is grounded in the body-self relation. If, abandoning that principle, one were to say that co-ordination is based on literal identity only in the case of Brahmā and Rudra, while treating their vibhūti-status figuratively, the explanation would become inconsistent: one would abandon what is explicitly heard, invent what is not heard, adopt figurative meaning where a primary explanation is available, and leave the same constructions concerning Indra and others without any coherent basis. Hence the body-self relation is the proper ground of these statements.
+
+If this ground were denied, one would also contradict the four-faced Brahmā’s own statement about the Lord as the Self of himself and others. **[Text cut.]**
+
+**Mūlam**
+
+These beings are *śeṣas*—dependents existing for Him—and He is their *śeṣin*, their Lord and possessor. Thus it is said in the royal hymn: “All selves are naturally servants of the Supreme Self. Therefore I too, understanding myself to be Your servant, bow to You.” In every such way Nārāyaṇa is shown to be without an equal or a superior: “Nothing beyond the lotus-eyed Lord is seen ...” **[Text cut.]**
+
+**Sāraprakāśikā**
+
+If Brahmā and Rudra were themselves Supreme Lords, the statement of Rudra acknowledging another as his own ruler would contradict that claim. The cited authorities establish for Śrīpati, in contrast with Brahmā, Rudra, and the rest, such characteristics as independence from karma, the power to grant mokṣa, being the refuge to be sought by all, being the Self whose body is all, and being the universal *śeṣin*. These establish His universal lordship.
+
+The author now shows His supremacy by passages which explicitly employ names distinctive of Nārāyaṇa, such as Viṣṇu and Vāsudeva: “In this manner, by all modes ...” **[Text cut.]**
+
+**Mūlam**
+
+Authorities declare: “Nothing beyond the lotus-eyed Lord is seen, O best of men. Nothing beyond the lotus-eyed Lord has been, nor shall be”; “There is no god higher than Viṣṇu, O best of kings”; “There is no auspicious reality higher than Vāsudeva; there is nothing more purifying than Vāsudeva; there is no deity higher than Vāsudeva; having bowed to Vāsudeva one does not fall”; “In the three worlds no one like Him has been born nor shall be born; there is no god higher than Keśava”; and “We know Viṣṇu, the great one, king of all kings, to be Brahman; He is the Lord, the Father, Prajāpati.”
+
+Those who are blessed even from the womb, whose minds at birth are not overwhelmed by rajas and tamas, are naturally drawn to Madhusūdana. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+Thus Lakṣmīpati’s supremacy has been established by reason and by authoritative statements. The author next indicates a confirming argument: those blessed from the womb are oriented toward Him. “Blessed in the womb” means endowed even from birth with the fortune of true knowledge of the real nature of self, other, and the Supreme. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“In the womb” means from the very beginning of embodied life; their “fortune” is the wealth of correct knowledge concerning the true nature of oneself and the Supreme. **[Text cut.]**
+
+**Mūlam**
+
+Seekers of liberation who possess this auspicious disposition are devoted to Madhusūdana, whereas those whose minds are corrupted by rajas and tamas turn toward Brahmā and Rudra. This is taught: “The person whom Madhusūdana beholds at birth is to be known as sāttvika; he is one who thinks upon the purpose of liberation. But the one whom Brahmā or Rudra beholds at birth has a mind overwhelmed by rajas and tamas.”
+
+It is also taught both that these other deities are not the proper object of meditation for seekers of liberation and that the Supreme Lord, who is their own cause, is the object of meditation for them and for all others: “For those whose minds are seized by saṃsāra, there is no other raft than Viṣṇu”; “Rudra, the blue-throated one, Brahmā, and the other remembered deities are worshipped by the unawakened because the fruit they give is limited”; and “Hari alone is always to be meditated upon by those established in sattva. He is always to be worshipped, O Brāhmaṇas; He is the means.” **[End of quotation damaged.]**
+
+**Sāraprakāśikā**
+
+The fact that Brahmā and Rudra themselves must take refuge elsewhere for freedom from saṃsāra, while the seeker of mokṣa is forbidden to take them as the ultimate refuge, is itself incompatible with their being Supreme. The repeated word “alone” in passages such as “Hari alone is always to be meditated upon” and “for those sunk in the ocean of saṃsāra” excludes other deities from the status of the direct saving upāya. **[Text cut.]**
+
+**Mūlam**
+
+Accordingly, places where Brahmā or Rudra are said to be connected with liberation are to be understood in the same way as statements about an ācārya and similar instrumental causes: they are causes only through bringing about the relevant knowledge or devotion. This is clarified by the sequence: “A man who is a devotee only of Sūrya for seven births, by Sūrya’s grace becomes a devotee of Rudra. One who is a devotee of Śaṅkara for seven births ...” **[Quotation continues on the next passage.]**
+
+**Sāraprakāśikā**
+
+From the force of the statements that prohibit them as the direct means to mokṣa and require Hari alone, it follows that He alone is the ultimate refuge for liberation. One may object that this conflicts with occasional statements treating Brahmā or Rudra as causes of liberation. The author replies that such statements can be reconciled by understanding them as mediate causes. Rudra himself says, in effect, “I am a means insofar as I lead one to the worship of Bhagavān.” Thus there is no contradiction. Rudra’s being a cause of mokṣa consists in his being a cause of devotion to Bhagavān. The next quotation makes this explicit. **[Text cut.]**
+
+**Mūlam**
+
+The sequence continues: “One who is a devotee of Śaṅkara for seven births, through that deity’s grace becomes a devotee of Viṣṇu. One who is a devotee of Vāsudeva for seven births, through Vāsudeva’s grace, becomes absorbed in Vāsudeva.” Thus devotion to Sūrya and the others functions only mediately by eventually producing devotion to Bhagavān.
+
+Yet mistaken conceptions may arise along this path: confusing higher and lower realities, conceiving identity where there is difference, reversing the proper hierarchy, imagining equality, and other forms of intellectual delusion. Such errors arise from an āsuric disposition and from offenses toward the Supreme. **[Some connective wording reconstructed.]**
+
+**Sāraprakāśikā**
+
+If worship of other deities can mediately lead to devotion to Bhagavān, one may ask why, since devotion to Rudra is now common among human beings, everyone has not eventually attained liberation through an infinite sequence of past births. The answer is that the intermediate path is liable to deviations. The very devotion that ought eventually to lead toward Bhagavān can become mixed with false conceptions about the relative status of the deities, with notions of identity, inversion of hierarchy, equality, and other errors. Such delusions obstruct the maturation of devotion into bhakti or prapatti directed toward Bhagavān. **[Text cut.]**
+
+**Mūlam**
+
+Moreover, one must understand that those who regard the other deities as equal in status to Puruṣottama are condemned by authoritative texts: “Those who, with a notion of generic equality, regard Puruṣottama [as merely one among them] are to be known as pāṣaṇḍins and are excluded from all Vedic rites.” Thus, for those whose knowledge is distorted in these ways, devotion to other deities may itself become a cause of further downfall rather than an approach to the Supreme. Therefore the Lord has also allowed teachings that bewilder such persons. **[Last sentence reconstructed from the following context.]**
+
+**Sāraprakāśikā**
+
+The author speaks of the forms of ignorance and doubt that arise when the proper distinction of higher and lower is absent. One may then ask: if worship of Rudra and others as the Supreme is a mistaken practice, how can its adherents sometimes obtain visible results? The answer follows. **[Text cut.]**
+
+**Mūlam**
+
+The Lord has revealed deluding śāstras which display an easily obtained, limited fruit, so that persons of such disposition may be attracted to them. The apparent success of the fruits promised in these deluding teachings is itself permitted by His will, while the teachings ultimately lead those who cling to them into lower states. When the one Lord of unfailing resolve has determined that a particular person is to be restrained, neither Brahmā the self-born four-faced one, nor Rudra the three-eyed destroyer of Tripura, nor Indra, lord of the gods, can save him—just as the verse says that no wielder of weapons could save one marked out for death by Rāma. **[Quotation continues.]**
+
+**Sāraprakāśikā**
+
+One might ask why Brahmā and Rudra do not protect their worshippers when those worshippers develop hostility toward Viṣṇu. The reply is that they cannot override the will of the Supreme Lord whose resolve is truth. This is the point of the passage beginning “the Lord of true resolve ...” **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“If He has resolved it” means: if the Supreme Lord has willed that the person be checked or punished. **[Text cut.]**
+
+**Mūlam**
+
+The quotation concludes: “Whether Brahmā the self-born four-faced one, Rudra the three-eyed destroyer of Tripura, or Indra, Mahendra, lord of the gods—none is able to protect one whom Rāma has resolved to slay in battle.” Thus the other deities have no independent power to save against His will.
+
+Conversely, even a deity who is especially close to the Lord cannot harm one who has truly taken refuge in Him. If such a deity were to think of injuring the Lord’s refugee, the Lord’s own vow—“To one who has sought refuge in Me even once ...”—stands as the unfailing guarantee. **[Text cut at the end.]**
+
+**Sāraprakāśikā**
+
+The same principle applies in the opposite direction. Brahmā, Rudra, and the rest cannot obstruct the liberation of one devoted exclusively to Bhagavān, whether through hostility or through some contrary disposition, because the Lord protects the one who has taken refuge in Him. The phrase “if they should think of harming him” means “if they should form a resolve to cause obstruction.” **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“If they should think of harming him” means: if they were to form an intention to injure or obstruct the one who has sought refuge. **[Text cut.]**
+
+**Mūlam**
+
+For the preservation of His own unfailing vow, the Lord rejects those who, like Rāvaṇa and others, stand opposed to Him and seek to destroy His devotees; while He favors persons of good disposition, such as the Vānaras, who act in harmony with Him. As for worship of other deities, the Gītā says: “Those who desire success in actions worship the deities here, for success born of action comes quickly in the human world.” Hence the various limited fruits associated with those deities are obtained quickly. Even those fruits, however, are bestowed only by Him: “From that deity he obtains those desires, but they are in truth granted by Me alone.” **[Quotation cut in transcript.]**
+
+**Sāraprakāśikā**
+
+“If they set themselves to obstruct” is the sense of the preceding phrase. One might object: if Bhagavān alone possesses the unfailing resolve, then the Vedic injunctions enjoining sacrifices to Indra and other gods would become pointless, because people would fear that the deity’s intention could fail and no fruit would result. The author therefore says: “In the case of the other deities ...” Their power to bestow the promised fruits is itself established by and dependent upon Bhagavān’s resolve, just as the Gītā declares: “Those desires, indeed, are granted by Me.” **[Text cut.]**
+
+**Sāraprakāśikā**
+
+Thus the bestowal of small, finite fruits through sacrifice and the like is established. One might then reason: if the limited fruits granted through other deities ultimately arise through Bhagavān’s will, perhaps mokṣa too could arise simply through that same will even from worship of another deity, as in certain vidyās where another deity functions as an access point. The author replies with the teaching “because the fruit is limited.” Scripture says, “There is no other path for going [to Him],” “I am not attainable through the Vedas, austerity [alone] ...,” and “those perfected in yoga attain Me,” and similar texts teach that meditation upon Śrīpati himself is the means to mokṣa. Therefore worship of another deity performed in aversion to Bhagavān leads not to liberation even after delay, but to continued saṃsāra or lower states. **[Text cut.]**
+
+**Mūlam**
+
+Therefore mokṣa is not available from them as an independent fruit. But from the Supreme Lord one may obtain even extraordinary lordships. Thus Brahmā is said to have worshipped Viṣṇu for thousands of crores of yugas in order to obtain his office. Afterwards, just as a person who drinks water to relieve thirst may incidentally wash away something impure, the very nature of worshipping Bhagavān brings about an incidental destruction of sin. **[Reconstructed from a badly damaged Tamil sentence.]**
+
+**Sāraprakāśikā**
+
+Having denied that the other deities can independently grant mokṣa, the author now states another excellence inseparable from supremacy: even when Bhagavān is worshipped for some other purpose, the worshipper is gradually led by Him toward liberation. In “from the Supreme Lord ...” the Tamil postposition means “from” or “at the hands of.” **[Text cut.]**
+
+**Mūlam**
+
+When rajas and tamas are gradually weakened, sattva increases. In this way kings and devotees such as Janaka, Ambarīṣa, and Kekaya, though beginning from various circumstances, are led step by step toward mokṣa. Hence scripture and Smṛti say that only after many births does the wise person arrive at this culmination. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+“Afterwards” means subsequently. One may ask: if worship of Bhagavān undertaken for some other fruit also destroys the sins that obstruct the desire for liberation, why does it not generate the wish for mokṣa immediately, before the worshipper experiences the finite fruit originally sought? The answer follows. As the maxim says, “Meritorious action, performed again and again, increases discernment; one whose discernment has increased continually undertakes merit.” Yet the repeated enjoyment of finite objects, governed by the principle “desire is never appeased by enjoyment of desirable things,” repeatedly regenerates desire for similar fruits. Only after a long period, through observing the limitations, instability, mixture with pain, and other defects in those fruits, does dispassion arise. **[Text cut.]**
+
+**Mūlam**
+
+Thus it is said: “He attains [Me]. Those who have become perfected through crores of births finally become established in Him”; and “After thousands of births, through austerity, meditation, and samādhi, devotion to Kṛṣṇa arises in men whose sins have been exhausted.” When a genuine taste for mokṣa arises and a competent means is undertaken, the Lord himself says: “For them I become the deliverer from the ocean of death and saṃsāra ...” **[Quotation continues.]**
+
+**Sāraprakāśikā**
+
+The sense is that repeated experience of finite worldly fruits eventually reveals their smallness, instability, mixture with suffering, and their basis in mistaken identification. Then dispassion from such objects arises. Even worship of Bhagavān that was begun for other fruits gradually removes the sins obstructing the means to direct experience of Bhagavān; when those obstructions diminish, the desire for liberation arises and the person begins the appropriate discipline.
+
+One might worry that if even small fruits require very long worship of Bhagavān, mokṣa—the greatest of all fruits—must require still longer practice, discouraging anyone from attempting it. The author therefore says: “When the taste for mokṣa arises ...” For one who, having become dispassionate toward limited goals, takes up the prescribed upāya with genuine desire for liberation, Bhagavān himself brings about the required result. **[Text cut.]**
+
+**Mūlam**
+
+The Lord says: “For those whose minds are fixed on Me, O Pārtha, I quickly become the deliverer from the ocean of death and saṃsāra.” Therefore liberation is not delayed once the appropriate condition is present.
+
+For one established in independent *prapatti*, the determining point is the limit fixed by the prapanna’s own prayer; there is no other fixed term applicable to all. All such arrangements are manifestations of the Lord’s “unquestionable freedom,” as when sovereignty is defined as absolute independence which admits of no interrogation. **[A few words reconstructed.]**
+
+**Sāraprakāśikā**
+
+Scripture and Smṛti say that He himself supplies the means and grants mokṣa without delay: “To those who are ever steadfast and worship Me with love, I give the buddhi-yoga by which they come to Me,” and similar passages. Hence there is no contradiction.
+
+One may ask: if even one established in bhakti-yoga attains liberation without delay once the discipline is complete, why is prapatti commonly described as yielding fruit without delay, while bhakti is described as delayed? The author replies: the distinction concerns the relation to *prārabdha* karma. Bhakti-upāsanā normally yields its final result after the exhaustion of prārabdha; *bharanyāsa* can yield the fruit at the very time prayed for by the prapanna, even while prārabdha remains, because the Lord’s protection is governed by the prapanna’s chosen time insofar as that prayer is accepted.
+
+One might further ask why the Lord allows some worshippers of other deities to remain in saṃsāra, gradually liberates those who worship Him for finite aims, liberates exclusive upāsakas at the end of prārabdha, and liberates the prapanna at the time desired by that prapanna. The answer is that these gradations are all dependent upon the sovereign Lord’s free will, operating in conformity with the relevant karmas and scriptural conditions. **[Text cut.]**
+
+**Mūlam**
+
+All these arrangements belong to Him alone. It is precisely for those who do not understand them clearly that worship of other deities is regulated by the rule “let them be served by those who are not awakened.” Yet when a person worships another deity with knowledge that the deity is the body of Bhagavān, the act is not wholly divorced from the Supreme. It is comparable to applying sandal-paste to a particular limb of one’s beloved body: the honor reaches the embodied person through the limb. **[Reconstructed from context.]**
+
+**Sāraprakāśikā**
+
+The various arrangements are known from the relevant authorities. Those authorities themselves teach that the Lord’s will, joined with the appropriate karma, is the determinant; there is no need to seek some further regulator.
+
+One may object that if worship of other deities is blameworthy, no worshipper of them should ever obtain a fruit. The answer is that the śāstra itself teaches: “I am the enjoyer and Lord of all sacrifices.” Every ritual act is ultimately worship of Bhagavān who has the particular deity as His body. Even an unawakened performer may not know Bhagavān’s true nature, yet because the act is objectively worship of the qualified whole—the Lord together with the deity as His body—the Lord can grant the fruit despite the performer’s incomplete knowledge. The author explains this with an analogy. **[Text cut.]**
+
+**Mūlam**
+
+Therefore, in whatever manner another deity is worshipped, the śāstric relation makes the act ultimately reach the Lord: “Even those devotees of other gods who worship with faith, O Kaunteya, worship Me alone, though not according to the proper understanding.” Hence the fruits stated in the śāstra are not rendered void. But those who desire the finite fruits quickly possess a special attachment to those intermediary forms of worship. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+Although such worshippers do not know Bhagavān, the act objectively has the form of worship of Him as qualified by His body, and Bhagavān knows it as worship of Himself. Thus His granting the fruit is intelligible.
+
+An objection may be raised from sacrifices in which a substance is offered to Agni or Indra: why should the fruit arise here if merely worshipping an associated entity is not enough there? The answer is that every Vedic action, through the deity explicitly designated as its immediate recipient, is ultimately worship of Bhagavān, who is the inner ruler of that deity. Even if the performer does not know the ultimate indwelling recipient, he does know the immediate deity that functions as the doorway; through pleasing that deity, Bhagavān who indwells it is also pleased.
+
+Where a mantra or injunction specifically directs an offering to Indra rather than Agni, however, one cannot simply substitute the other deity, because the linguistic designation and prescribed intention differ. In the present case, by contrast, authorities teach that all words ultimately terminate in Bhagavān: “the supreme object expressed by speech,” “how much more then the support of all speech,” “as many syllables as there are in the Veda, so many names of Hari are declared,” “that supreme station which all the Vedas proclaim,” “where all the Vedas become one,” and “the tail, the support, is the supreme space of speech,” together with the corresponding statements about Brahman. Therefore terms such as Agni and Indra, by their ultimate denotation, can refer also to Bhagavān. Even without knowing this, an act directed by those words objectively becomes worship of Bhagavān and can yield its stated fruit.
+
+The incompleteness lies in the worshipper’s knowledge of the qualified whole; hence the fruit is correspondingly limited. When the act is performed with explicit knowledge that the deity is Bhagavān’s body, the worship is fuller. Just as service rendered to an intimate officer of a king can please the king even if the servant does not fully appreciate the royal connection, but service with full awareness has greater propriety and fruit, so here there is a gradation.
+
+Nor is there a universal rule that an awakened person seeking some finite fruit must directly worship Bhagavān alone in every case. If he desires a quickly obtained limited result, a śāstrically authorized intermediary worship may be appropriate. **[Text cut.]**
+
+**Mūlam**
+
+But if one worships those deities while correctly knowing them as the bodies of the Supreme, the prescribed fruits are obtained in their fullness. And if, with this understanding, one turns directly to Him—“the distressed, the seeker of knowledge, the seeker of wealth, and the knower”—then even those finite fruits become connected with a higher course. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+One may object: if worship of another deity with knowledge of its status as Bhagavān’s body can grant even finite fruits fully, why would anyone seeking such a fruit worship Bhagavān directly, whose granting might appear less immediate? The author answers: just as a king has a special regard for one who serves those who belong to him, while an even greater regard is shown to one who directly serves the king, so direct worship has a superior excellence. In particular, when Bhagavān is worshipped even for another fruit, His favor can extend that fruit toward mokṣa.
+
+The division of deity-worship is therefore as follows. Śāstrically authorized worship of deities is of two kinds: performed by one who is awakened to their relation to Bhagavān, and by one who is not. The unawakened person worships another deity without understanding that deity to be Bhagavān’s body. The awakened person worships with that knowledge. The latter again is either a seeker of mokṣa or one who is not. Worship undertaken by a seeker of mokṣa is again of two kinds: through an intermediary deity, as in the Pratardana-vidyā, or directly, as in the Dahara-vidyā and similar meditations. **[Text cut.]**
+
+**Mūlam**
+
+Even for those who seek no other purpose, incidental fruits may arise. Thus it is said: “Hari, the giver of liberation, continually grants to those who meditate upon Him health of body and also the other enjoyments that follow incidentally.” Śrī Kulaśekhara Āḻvār likewise teaches that such wealth may come without being independently sought: “Seeking You alone, I do not ask for long-lasting wealth ...” **[Verse cut.]**
+
+**Sāraprakāśikā**
+
+The principle “Hari removes sins” shows that the very nature of worship produces incidental destruction of sin. Similar incidental fruits are mentioned in various vidyās: “he shines, he glows, he becomes glorious, endowed with brahma-varcas; he becomes possessed of food and an eater of food; he becomes great; in his family no non-knower of Brahman is born,” and so forth.
+
+The question is whether every such incidental result belongs indiscriminately to every vidyā or only to the particular meditation in whose context it is taught. By the rule that what is stated in a specific section is taken as an accessory of that specific teaching, these fruits generally belong to the respective vidyās and practitioners concerned. The author therefore adduces scriptural proof in connection with one who has entered meditation after correctly understanding the Lord’s nature and yet has no independent desire for such incidental fruits. If a vidyā without such fruits is available, a person who positively rejects them may choose it; if he enters a vidyā to which such fruits are organically attached, however, the absence of an independent desire for them does not prevent them from arising. **[Text cut.]**
+
+**Mūlam**
+
+The Āḻvār says that such prosperity comes “like the wealth that comes of itself when one desires Him alone.” Likewise the stotra declares: “When the desired goal, difficult to attain, is sought, the enjoyments once desired enter us of themselves like streams entering the ocean.” Such incidental results depend on the particular vidyā, the particular disposition of the worshipper, and related determining conditions. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+The phrase means “like a prosperity that comes to one of its own accord.” The “particular disposition” includes, for example, the fact that liberated and eternal beings enter the *līlā-vibhūti* only by the Lord’s will, while embodied meditators may acquire particular forms of knowledge or secondary experiences according to the Lord’s purpose in sustaining and uplifting particular conscious beings. These are not universal conditions but depend upon the relevant context. **[Text cut.]**
+
+**Mūlam**
+
+The divya-sūris who directly realized the true hierarchy of the deities teach the same doctrine. They say: “Are there any gods who are not the remnants vomited forth after our Lord had swallowed [all worlds]?” And: “Nārāyaṇa created the four-faced one; the four-faced one, with Nārāyaṇa as his inner Self, created Śaṅkara.” **[The Tamil is translated idiomatically; ‘remnants’ refers to beings re-emitted after cosmic dissolution.]**
+
+**Sāraprakāśikā**
+
+The author appeals to the divya-sūris because their statements arise from direct realization of the true distinction between higher and lower deities. “The gods who are the remnants swallowed and then brought forth by our Lord” means that at the great dissolution the Lord placed them within His own body, preserving them, and later brought them forth again. They are therefore dependent beings, not independent supreme realities. “Are there any others?” asks whether any deity exists apart from those thus dependent on Him. No such independently existing deity is established by any authority.
+
+“Nārāyaṇa created the four-faced one; the four-faced one himself became the face [instrument] through which Śaṅkara was created” means that Brahmā, himself entered and ruled by Nārāyaṇa, acts as the immediate instrument in Śaṅkara’s production. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+At the great dissolution our Lord protects the gods by taking them into His own belly, and at the proper time brings them forth again and gives them continued existence. Are there any gods other than those who thus depend upon Him? “Becoming the face” means functioning as the immediate instrument while Nārāyaṇa remains the principal agent. **[Text cut.]**
+
+**Mūlam**
+
+The divya-sūris further say: “For Brahmā, Śiva, Indra, and all the others who draw near and worship, He is the primal root beneath the lotus of the navel.” Again: “Arjuna saw upon Śiva’s head the very flower-garland he had offered to the beautiful feet of the Holy One who measured the worlds,” and thereby became firmly convinced of the greatness of the Lord adorned with fresh tulasī. **[Verse completion reconstructed from the commentary.]**
+
+**Sāraprakāśikā**
+
+“Brahmā, Śiva, Indra, and the others who approach and worship” refers to those deities who, when some crisis arises, lay aside pride, assemble, and take refuge in Him. He is “the primal root beneath the lotus of the navel,” the ultimate supporting cause even of the navel-lotus from which Brahmā arises.
+
+The next verse recalls the well-known account: Arjuna offered distinctive flowers at the lotus feet of Madhusūdana and later saw those very flowers upon the crown of Gaṅgādhara. As the cited Sanskrit verse says, “Pārtha, the conqueror, saw in the crown of the bearer of Gaṅgā the variegated flowers offered at the lotus feet of Madhusūdana, and thereby his conviction was renewed.” The Lord’s feet, from which the Gaṅgā issues, sanctify Śaṅkara and the three worlds; this itself reveals the hierarchy. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Even in the creation of Śaṅkara, Nārāyaṇa is the principal agent, Brahmā only the immediate instrument. The verse also shows Brahmā and the others approaching the feet of the One who is the root of the navel-lotus. The feet reddened in measuring the three worlds are themselves a holy source. **[Text cut.]**
+
+**Mūlam**
+
+The Āḻvār speaks of “the greatness of the Lord of fresh green tulasī which became perfectly clear.” Again: “The ruler of the celestials, the four-faced one, and the lord with matted locks—each, in rectitude, goes about meditating upon and praising His lotus feet.”
+
+**Sāraprakāśikā**
+
+The flowers seen upon the head of the one called Śiva—“the auspicious one”—were the very flowers that had first been offered to Bhagavān. By that unmistakable sign Arjuna saw that Bhagavān alone is the Supreme Lord and understood the supremacy signified by the tulasī garland adorning Him.
+
+“The ruler of the celestials” is Indra. “The four-faced one” is Brahmā. “The lord with matted locks” is Rudra, whose matted hair itself indicates the posture of a practitioner, even though he may be imagined by some to be the Supreme. “In rectitude they meditate upon and praise His lotus feet” means that all three, whether seeking secondary benefits or the highest good, acknowledge the Lord’s grace and worship His feet. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Arjuna, seeing upon Śiva’s head the very distinctive flowers he had offered to Kṛṣṇa, abandoned any residual confusion about another deity’s supremacy and confirmed Kṛṣṇa’s greatness. The verse further identifies Indra as ruler of the gods, Brahmā as four-faced, and Rudra as the matted-haired one—all of them worshippers of the Lord. **[Text cut.]**
+
+**Mūlam**
+
+Again the Āḻvār says: “He alone is the Lord of Śiva who stands as though proclaimed supreme, of Brahmā, and of all the others.” And: “O One of such greatness that neither the unique bull-rider nor the four-faced one can know You!” And: “The bearer of the bull-banner, Brahmā, Indra, and every other being ...” **[Verse continues.]**
+
+**Sāraprakāśikā**
+
+“Śiva who stands as though proclaimed supreme” refers to Rudra, whom persons devoid of true knowledge sometimes present as the Supreme because of his function of dissolution. “And of Brahmā” refers to the four-faced creator. “Lord of the others” includes Indra, all other deities, and all moving and unmoving beings. Though karmically established relations of ruler and ruled may exist among them, Śrīman Nārāyaṇa alone is the unconditional Lord of all.
+
+“The unique bull-rider” is Rudra, bearer of the singular bull mount; “the four-faced one” is Brahmā. “Such is Your greatness that they cannot know You” means that the greatness of the Supreme exceeds what either can comprehend. “The bearer of the bull-banner, Brahmā, Indra, and every other one” extends the same point to all remaining deities. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+These gods praise Him with unsurpassed devotion. Rudra may appear in texts such as the Atharvaśiras as the immediate subject of exalted language, but his status must be determined in the light of the complete body of revelation. The crescent-bearing Rudra and the four-faced Brahmā are both subordinate to the One whose greatness they cannot fully know. **[Text cut.]**
+
+**Mūlam**
+
+The verse concludes that none of these beings knows the medicine for the disease called this birth. In many such statements the divya-sūris have taught the same truth. This reality of the Supreme Deity is to be contemplated in the sacred three secrets: in the first syllable of the *Tirumantra*; in the word *Nārāyaṇa*; in the qualified expression concerning Nārāyaṇa in the *Dvaya*; and in the expression “I” (*aham*) in the *Carama-śloka*.
+
+**Sāraprakāśikā**
+
+“No other one knows the medicine for the disease called this birth” means that none of those subordinate beings knows or possesses, as an independent Lord, the saving remedy for saṃsāra.
+
+Since this treatise is an exposition of the three Rahasyas, the author now makes explicit that the supremacy just established is encoded in particular words of all three. In the first syllable *a* of the Praṇava, authorities say: “By the letter *a* Viṣṇu is denoted”; “the letter *a* is a word for Viṣṇu”; “because *a* is naturally the root of all words, Brahman is naturally the root of all that is denoted; the relation between word and meaning is thereby understood.” Thus the distinctive marks of the Supreme Deity—being the cause of all, protector of all, and *śeṣin* of all—are to be contemplated as belonging specifically to Nārāyaṇa denoted by Viṣṇu.
+
+In the word *Nārāyaṇa*, whose derivation and established usage uniquely identify Lakṣmī’s Lord, one contemplates that He is the inner ruler of all, the support of all, the abode of every auspicious quality, and the goal attained by the liberated; thereby He is taught as the Supreme Lord.
+
+The qualified expression in the *Dvaya* makes this even more explicit: the Lord is inseparably associated with Lakṣmī. And in the *Carama-śloka*, the contextual force of “I” (*aham*) refers to that very Lord who descended as Kṛṣṇa: “This Nārāyaṇa, the glorious One whose abode is the Milk Ocean, abandoned the serpent couch and came to the city of Mathurā.” The “I” therefore carries the full contextual content of His being the treasure-house of all auspicious qualities necessary for being both goal and means, His complete freedom from defects, and His sovereign independence joined with compassion intensified by the act of *bharanyāsa*. That very Kṛṣṇa-Nārāyaṇa is the Supreme Lord. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The rival deities possess only limited greatness. “This disease” means the disease of saṃsāra. **[Text cut.]**
+
+**Mūlam**
+
+Because one who possesses this determination regarding the particular Supreme Deity has no other protector, the Āḻvārs say: “There is no eye—no true knowledge—other than Kṛṣṇa, the Eye.” And: “Remove my suffering, or do not remove it; I have no other refuge.”
+
+**Sāraprakāśikā**
+
+Having established the supremacy of this particular Deity, the author now turns to the special form of *ekāntitva* announced at the beginning, and proves from the words of the divya-sūris that exclusive orientation is necessary. “There is no eye other than Kṛṣṇa” can mean that there is no protector other than Kṛṣṇa, or, by the play on “eye,” no true knowledge apart from knowledge directed to Him. “Remove the suffering if You will; do not remove it if You will; I have no other refuge” expresses exclusive dependence regardless of whether immediate relief is granted. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Eye” signifies knowledge: there is no second knowledge apart from knowledge of Kṛṣṇa, for it is said, “That alone is knowledge; all else is ignorance.” “Suffering” is saṃsāra. Whether He removes it immediately or not, no other upāya exists. **[Text cut.]**
+
+**Mūlam**
+
+Likewise: “For my life I know no supporting branch apart from You”; and, “Even if You do not ward off the suffering that has come upon me, there is no refuge other than Your feet.” In these and the other *Tirumoḻi* passages, the state of having no other refuge (*ananya-śaraṇatva*) is taught. Once the truth of the Supreme Deity has been understood in this way, even the deities belonging to Him are related to the devotee only through their relation to Him. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+“For my life I know no supporting branch apart from You” means: apart from You I know nothing that can serve as my support. “Even if You do not stop the suffering, there is no refuge other than Your feet” means: even if You do not immediately remove the sinful causes of suffering, I recognize no other protector apart from Your lotus feet. The reference is to this and the succeeding cluster of verses in the *Tirumoḻi*. The author therefore qualifies *ekāntitva* through the indispensable condition of recognizing the sole Supreme Deity. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Refuge” means the upāya. I am devoid of any other means for ending saṃsāra. “For my life” means: I have known no other support upon which my life and knowledge can lean. Even if the painful karmas that yield their fruits are not immediately destroyed, no other refuge is accepted. **[Text cut.]**
+
+**Mūlam**
+
+The devotee’s *śeṣatva* to Bhagavān extends to His own devotees, but never becomes independent allegiance to another deity. This is expressed in the verse: “I have no association with those who think, ‘There exists some other deity.’ What I have attained is servitude to the servants of His ancient feet.” Thus even service to others is embraced only as service to those who belong to the Supreme Lord. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+“I have no association with those who think there is another deity” means that I have no connection with those who posit an independently worshipful divine reality apart from Him. “What I have attained is servitude to the servants of His ancient feet” means that my relation to Bhagavān’s devotees is consciously accepted as an extension of my relation to Bhagavān. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“I have no association with those who think there are deities fit for worship even apart from You.” **[Text cut.]**
+
+**Mūlam**
+
+The Āḻvār teaches the same doctrinal method in the verse beginning “earth in form, water, fire, wind ...” There he sets before us the three beings who are the subject of the dispute concerning the sequence of cosmic functions; then, by examining the relevant authorities, he excludes two and determines the Supreme. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+The author says this to show that the method of determination is traditional and rooted in the sampradāya. The verse beginning “earth in form, water, fire, wind ...” has the following sense. “Earth,” “water,” “fire,” “wind,” and “space” refer to the five elements. Having created them, and having at different times brought forth various mutually distinct deities and beings, He stands pervading them all as their inner ruler. He possesses a supremely beautiful divine form. Of the three who appear, at first sight, capable of being spoken of as the highest among the imperishable gods, the verse directs us to determine which one is truly Supreme by the evidence of scripture. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Earth” means the earth and the things established upon it; “water” is water; “fire” is fire; “wind” is air, and so forth. The verse proceeds from the elemental cosmos to the deities who preside over its functions, and then toward the determination of the Supreme among them. **[Text cut.]**
+
+**Mūlam**
+
+After the other two have been eliminated by this residual method of proof, the one who remains as the Supreme Light is described as “the cloud-hued form—the form of our Lord.” **[The beginning of the sentence is damaged; reconstructed from the commentary.]**
+
+**Sāraprakāśikā**
+
+When each form is considered separately, “one form” is the form of the four-faced Brahmā; “the golden form” is a form like gold; “one is red fire” is the fiery form associated with dissolution; and “one is the form of the great ocean” is the form of Mahāviṣṇu, resembling the vast dark sea. These expressions imply respectively the functions of creation, dissolution, and preservation and the qualities appropriate to those functions.
+
+When the “three forms standing together” are examined by authoritative evidence—although they appear comparable because each is associated with one of creation, preservation, and dissolution—the residual “one Light” is the eternal radiance described by the text: “There is nothing moving or unmoving in the universe apart from that one eternal Person, Vāsudeva.” **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“The form of our Lord” means the divine body of my Master. “Cloud-form” means a form like a dark rain-cloud. **[Text cut.]**
+
+**Mūlam**
+
+That Supreme Person possessing this form is the One taught by all the Vedas. Periyāḻvār therefore teaches him through the Praṇava, which is the essence and root of all the Vedas: “If you take up the single primordial syllable, endowed with three mātrās, and meditate upon the One whose hue is that of the ocean ...” **[Verse continues.]**
+
+**Sāraprakāśikā**
+
+The single form that remains is indeed “the form of our Lord,” namely Śrīman Nārāyaṇa. “Cloud-hued” means dark like a rain-bearing cloud and therefore capable of removing the exhaustion of those scorched by saṃsāra. “Having excluded the two” means that Brahmā and Rudra are not the Supreme.
+
+“The single primordial syllable” is the Praṇava, described as the root of the Vedas. “Endowed with three mātrās” recalls the Upaniṣadic teaching: “He who meditates upon the Supreme Person by means of this three-mātrā Om ...” Thus the threefold Praṇava itself directs meditation toward that Supreme Person. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“The primordial single syllable” means the Praṇava, root of the Veda, consisting of three mātrās and culminating in its subtle sound. By it the Supreme Person is to be meditated upon. **[Text cut.]**
+
+**Mūlam**
+
+The Āḻvār completes the instruction: “If you approach and meditate upon the One whose color is that of the ocean.” The determination of this particular Supreme Deity is confirmed by the mark of being the Lord of Śrī, as taught in the Taittirīya and related revelations concerning the Mahāpuruṣa. **[Reconstructed from commentary.]**
+
+**Sāraprakāśikā**
+
+“Approach the ocean-hued One” means: meditate through the Praṇava upon Śrīman Nārāyaṇa, dark like the great ocean. The distinctive deity is determined through the mark of being Śrī’s Lord. The author recalls the Taittirīya passage concerning the Mahāpuruṣa, where the Supreme Person is differentiated precisely through His relation to Lakṣmī. **[Text cut.]**
+
+**Mūlam**
+
+The Āḻvār says, “I beheld Śrī; I beheld the golden body,” and in the verse beginning “our support,” he teaches the same truth. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+“I beheld Śrī” means that he saw Her whose sidelong glance determines even the manifestation of Brahman’s lordly greatness, as expressed in the statement that by Her glance Brahman becomes fully manifest. “I beheld the golden body” means that he saw the Lord’s form, supremely desirable even to Her and the object of Her intense love.
+
+In the verse “our support is the discus-bearing Lord,” the Lord is described as bearing the discus and having a mountain-like broad chest cooled and adorned by the garland of tulasī. Upon that chest abides the Lady whose very presence causes Him to act with tender compassion toward the devotees. She is lotus-eyed, radiant as a dark cloud is radiant beside lightning, and inseparable from Him. **[Several Tamil expressions are damaged; translated from the commentary’s sense.]**
+
+**Mūlam**
+
+For us who are awakened, the true refuge and goal is this Lord who always exists together with Periya Pirāṭṭiyār and carries out all divine activity inseparably with Her. Apart from this divine Couple, no other independent goal or refuge is accepted. **[Reconstructed from context.]**
+
+**Sāraprakāśikā**
+
+“Śrī who dwells upon the flower” means Lakṣmī abiding on the nectar-filled lotus. She is the cherished One who dwells upon the chest of the discus-bearing Lord decorated with tulasī and who sustains and administers His sovereignty. She is therefore our mediating refuge.
+
+“Together with Periya Pirāṭṭiyār, acting in perfect conjunction” means Nārāyaṇa performs, inseparably together with Lakṣmī, the acts of creation, preservation, dissolution, granting mokṣa, and the other cosmic functions. Thus the supremacy of the Lord of Śrī is established, as in the boon received by Vasiṣṭha from Pulastya: “You shall know the true reality of the Supreme Deity.” **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The “form” is the divine body that was directly seen. “Support” is that which is both the goal and the refuge. He is never a protector apart from Śrī but protects together with Her. **[Text cut.]**
+
+**Mūlam**
+
+This truth of the Supreme Deity was known by the great Brahmarṣi Parāśara through the grace of Pulastya and Vasiṣṭha. Yamunācārya, the revered elder praised with the words “obeisance to that best of sages, Parāśara,” elaborated it. Parāśara says: “Among gods, animals, and humans, whatever is male is Bhagavān Hari; whatever is female is Lakṣmī, O Maitreya. There is nothing superior to these two.” **[A few connecting words reconstructed.]**
+
+**Sāraprakāśikā**
+
+The author’s point is that this doctrine is of the highest authority because it is taught also by Śrī Parāśara, who possessed true knowledge obtained through the boon of Pulastya to Vasiṣṭha and its transmission. “The revered elder” refers to the supremely venerable Yāmunācārya, who expounded this doctrine at length. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Yāmunācārya first establishes that Śrīman Nārāyaṇa, the cause even of Brahmā, alone is Īśvara and not Śaṅkara or another; then, because Lakṣmī is inseparable as His qualifier, Her divine lordship is included within His sovereign reality. To make firm Her status as both mediatrix and goal, he adduces the teachings of Parāśara and Parāṅkuśa. “Whatever is male is Hari” means that every male being belongs to Hari as His vibhūti; “whatever is female is Śrī” similarly expresses universal dependence upon Her. Nothing is superior to the divine pair Śrī and Hari. **[Text cut.]**
+
+**Mūlam**
+
+This supreme secret is to be taught only to a worthy and faithful disciple. The same truth was directly realized by Nammāḻvār, foremost in the lineage of the prapannas, “who received from Him flawless knowledge free of bewilderment.” He says: “I beheld the wonder: You and the slender-bangled Lady Tirumagaḷ standing inseparably together.”
+
+**Sāraprakāśikā**
+
+Śaṭhakopa, who directly realized the Supreme Lord, likewise teaches that the One inseparably qualified by Lakṣmī is both the *upāya* and the *upeya*. This is in accordance with statements such as: “Keśava, together with the Goddess whose form is compassion, is sung in all established doctrines and in the Vedāntas as the protector.”
+
+“Having received good knowledge free from bewilderment” means that, by Bhagavān’s grace, ignorance, doubt, and error were destroyed and firm knowledge arose. Thus the Āḻvār’s vision is not conjectural but direct and grace-born. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Having obtained knowledge and bliss in which ignorance was utterly destroyed, the Āḻvār sees the Lord, bearer of the discus, never apart from Śrī adorned with lovely bracelets. “I beheld the wonder” means: through direct vision I perceived Your unique capacity to protect me precisely as You stand together with Her. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha — continued**
+
+The pleasures grasped by the five senses—seen by the eye, heard by the ear, touched by the skin, smelled by the nose, and tasted by the tongue—are the enjoyments produced through the five instruments. Even the comparatively subtle joy of isolated self-experience (*kaivalya*) is small and immeasurable only from the standpoint of ordinary people; in comparison with the complete experience of Bhagavān it is negligible. Having abandoned all such other goals, the devotee says in effect: “For the sake of Your abundant grace alone, I have taken Your sacred feet themselves as my sole support.” **[Reconstructed from damaged Tamil-Sanskrit mixture.]**
+
+**Sāraprakāśikā**
+
+Authorities also ascribe to Śrī universal protection, universal bestowal of fruits, pervasiveness, and the granting of mokṣa: “When You, O Goddess, abandoned the three worlds they nearly perished; now that You have returned they flourish,” and related texts. These attributes cannot belong to an ordinary individual self, so Lakṣmī cannot be reduced to a finite jīva.
+
+Yet neither is She a second independent Supreme Lord. If Śrī were independent of Nārāyaṇa and a separate Īśvara, this would conflict with śruti such as “no equal or superior to Him is seen,” would imply two independent Lords, and would make one of them redundant. If, on the other hand, She were absolutely identical with Nārāyaṇa as merely another name, then no distinct reality would remain to qualify Him; conjugal relation and the distinctive sign “Lord of Śrī” would become impossible, and the name Śrī could no longer perform the differentiating function required in determining the particular Supreme Deity.
+
+The proper account is supported by śruti: “She is the sovereign of all beings,” “Śrī, honored by the gods, is generous,” “those whose end is Śrī attain immortality,” and “She milks immortality like a wish-cow.” The Śrī Pāñcarātra likewise teaches that the Goddess is of the nature of Sāman, Ṛg, and Yajus, is the womb of the Veda, and is the cause through whose glance all the Lord’s vibhūtis are activated. The Svāyambhuva tradition says: “I contemplate Lakṣmī, delightful, giver of all desired things, who carries beings across the ocean of saṃsāra, quickly gracious, and worthy of refuge.” Lists of Her names call Her “the giver of supreme nirvāṇa.” **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The devotee abandons the false hope of obtaining either another goal or another savior and relies only upon the lotus feet of the divine Couple. **[Text cut.]**
+
+**Mūlam**
+
+All these matters were explained extensively, together with the rejection of opposing positions, in the commentary on the *Catuḥślokī*. They should be understood from there. **[This is a cross-reference, not an omission in this translation.]**
+
+**Sāraprakāśikā**
+
+Statements such as “radiant, bearing immortality” establish Her divine sovereignty and capacity to grant mokṣa. Nevertheless, the Vedic expression “Hrī and Lakṣmī are Your consorts” teaches distinction through the relation of wife to husband; it therefore does not erase Her difference from Him. Because Her very sovereignty is exercised in dependence upon and as *śeṣatva* to Nārāyaṇa, His unsurpassed status is not compromised and there is no duality of independent Īśvaras.
+
+The objection that dependence is incompatible with being called Īśvarī is rejected because reasoning cannot be used to override direct scriptural declarations. Nor does Her participation in granting mokṣa make either member of the divine Couple redundant. Bhagavān’s knowledge and power are intrinsically sufficient, but the scriptures that attribute causal efficacy to Lakṣmī show the divinely willed order in which His saving action includes Her mediating operation. Her power is not independent of Him; therefore Her role does not diminish His supremacy. Thus the distinctive title “Lord of Śrī” is fully coherent. The author refers the detailed polemical treatment to the *Catuḥślokī* commentary. **[Text cut.]**
+
+**Mūlam**
+
+When the Vedas tremble before the arrogant dialectics of disputants, and good people shrink in fear, the teachers of the Upaniṣads do not each separately proclaim some different beginning—“this one is the first,” “that one is the first.” Rather, they establish as the one primordial cause the Ancient Person who stands together with our Lady, Śrī. **[Tamil verse reconstructed from the commentary.]**
+
+**Sāraprakāśikā**
+
+The author concludes by saying that his own understanding of the reality of the Supreme Deity has been obtained through the grace of his ācāryas. The verse is to be construed: “When the arrogant and firmly rooted dialectics of disputants make the Veda itself seem to tremble, and when good people are subdued and fearful, the teachers of the Āraṇyakas do not declare separately that each of various entities is the primordial cause; they establish as the beginning the Ancient Person who stands together with our Tirumādu, Lakṣmī.”
+
+“Disputants” means contentious debaters. Their “firm arrogance of reasoning” is the pride born of great facility in deploying argument. The fact that such reasoning is “firm” means that, within their own systems, immediate refutations may not occur to them even through many layers of debate. “The Veda trembles” is figurative: under their forced interpretations it appears as though the Veda fears being overthrown. “Good people shrink” means that sincere persons, hearing such aggressive argumentation, become uncertain or frightened.
+
+“Each separately as the first” indicates the rival claims: “time alone is the cause,” “nature is the cause,” “necessity is the cause,” “chance is the cause,” “the elements are the cause,” “the womb is the cause,” “the Puruṣa is the cause,” “Hiraṇyagarbha is the cause,” and so forth. The teachers of the Āraṇyakas—the Upaniṣads and the ācāryas who determine their meaning—do not speak in this mutually contradictory fashion. They establish the one Ancient Person Śrīman Nārāyaṇa as the cause of all.
+
+“Our Lady” is Lakṣmī, abiding in the lotus. “Together with” means inseparably accompanied by Her. “The Ancient Person” is therefore Śrīman Nārāyaṇa together with Śrī, and it is He whom the Upaniṣadic teachers establish as the Supreme Lord. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The teachers who determine the meaning of the Upaniṣads do not proclaim, each in isolation, that Hiraṇyagarbha or some other entity is the ultimate cause. Through passages beginning with “Reality alone existed,” and the entire body of Vedānta, they establish the Ancient Person standing together with my Lady, Śrī, as both protector and cause. **[Text cut.]**
+
+**Mūlam**
+
+Among rulers seated in triumphant seats over towns, worlds, and still higher stations, each has only a temporary and derivative dominion. In a world made thorny by ignorance, the rare creature who has become familiar with Vedānta sees Śrī’s Companion alone as the true and unfailing refuge. **[The verse is reconstructed from its commentary and surviving final line.]**
+
+**Sāraprakāśikā**
+
+One may ask: it has been said that teachings of equality, identity, or supremacy of Brahmā and Rudra are passed down in some traditions. Why do such teachings arise? The author answers by pointing out that Brahmā and Rudra, like Manu, Māndhātṛ, Agni, Indra, and other rulers, are neither eternal nor omniscient. The practical fruit of knowing this is knowledge that Bhagavān alone is the protector.
+
+The verse means: in this world made uneven and painful by ignorance—ignorance here including the varied karmas of merit and demerit that produce unequal stations of master and servant—a rare fortunate person, acquainted with the Upaniṣads and with authoritative expositions of Vedānta, sees that the lordships of all beings other than the Lord of Śrī are merely local and temporary. From civic rulers, to rulers of regions, to lords of worlds, and onward even to Brahmā and Rudra, each occupies a seat of power obtained under karma. Their seeming permanence lasts only because their destruction is separated from ordinary experience by immense stretches of time. Scripture nevertheless teaches their eventual disappearance. Seeing this, the knower recognizes Śrīpati, who creates, sustains, and dissolves even them, as his own true protector. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Even among those who have heard Vedānta, the qualified person who truly knows the Supreme Deity is rare. “Town” means a city, “world” a cosmic region, and the “higher stations” include those of Rudra, Hiraṇyagarbha, and the like. Though ordinary people, under the force of avidyā, look upon the occupants of such offices as supreme, the one genuinely familiar with Vedānta sees beyond them. **[Text cut.]**
+
+**Mūlam**
+
+“Among perishing lords, the one creature familiar with the end of the Veda sees Śrī’s Companion as the goal in this world made thorny by ignorance.”
+
+**Sāraprakāśikā**
+
+“To be seated in a triumphant seat” means to occupy those exalted positions which make people think, “this realm has been conquered by him.” “Their own story passes away” means that their personal history and office eventually cease. Thus one who knows the true conclusion of Vedānta recognizes the Lord of Śrī as the cause even of their creation, duration, and dissolution, and therefore as the sole protector. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“He sees Śrī’s Companion” means that he recognizes Nārāyaṇa together with Lakṣmī as both the means of attainment and the goal to be attained. Thus ends verse 58. **[Number follows the source commentary.]**
+
+**Thus ends the sixth section, the Section on the Reality of the Supreme Deity (*Paradevatā-pāramārthya-adhikāra*), in the Sāraprakāśikā and the Sāraprakāśikāsaṅgraha.**
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+६. देवतापारमार्थ्याधिकारः (श्रीमन्नारायण ही परदेवता हैं — इस तथ्य के निर्णय का अधिकार)
+
+परदेवता का निर्णय क्यों आवश्यक है
+
+समस्त तत्त्वों को, उनके बीच पहले बताए गए भेदों के आधार पर, तीन वर्गों में वर्गीकृत किया गया है—जड़ द्रव्य (प्रकृति), व्यष्टि आत्मा (जीव), तथा परमात्मा अथवा ईश्वर।
+
+केवल इस वर्गीकरण के ज्ञान मात्र से, अन्य समस्त को छोड़कर किसी एक ही देवता के प्रति परम भक्ति प्राप्त करना सम्भव नहीं, जब तक यह सत्य निश्चित न हो जाए कि परदेवता कौन हैं; जैसा आळ्वार के इन शब्दों में है—
+
+'वह भगवान् से भिन्न किसी अन्य देव का अर्चन नहीं करेगी, और न ही स्वप्न में किसी ऐसे देव की कल्पना करेगी।'
+
+इसके अतिरिक्त, परदेवता के अनन्य भक्त के अतिरिक्त किसी अन्य को मोक्ष की प्राप्ति बिना विलम्ब के सम्भव नहीं। अतएव यह निश्चित करना आवश्यक है कि परदेवता कौन हैं।
+
+भ्रान्त मतों की समीक्षा
+
+इस प्रसंग में, यह मत कि समस्त (वस्तुएँ तथा प्राणी) ब्रह्म का ही द्रव्य (स्वरूप) हैं, स्वीकार नहीं किया जा सकता, क्योंकि प्रमाणों द्वारा चेतन तथा अचेतन पदार्थ परस्पर सर्वथा भिन्न ज्ञात होते हैं।
+
+इसी प्रकार, जीव और ईश्वर के बीच स्वरूपगत भेदों की उपेक्षा नहीं की जा सकती (और वे भेद इस मत का खण्डन करते हैं कि दोनों एक हैं)।
+
+इसी प्रकार, देवताओं के बीच परस्पर भेद भी प्रमाणों पर आधारित हैं, क्योंकि वे भिन्न-भिन्न सुख-दुःखों के संसर्ग से युक्त हैं।
+
+अतएव, यद्यपि अन्तर्यामी परमात्मा एक ही हैं, तथापि यह मत कि ब्रह्मा, रुद्र तथा अन्य देव न तो ईश्वर से भिन्न हैं और न परस्पर भिन्न—युक्तिसंगत नहीं ठहराया जा सकता।
+
+ब्रह्मा, रुद्र आदि सृष्ट (कर्माधीन) प्राणी हैं
+
+इन देवताओं में जो मुख्य माने जाते हैं, अर्थात् ब्रह्मा, रुद्र, इन्द्र आदि, वे कर्म के नियम के अधीन सृष्ट प्राणी हैं, जैसा प्रमाणों द्वारा सिद्ध किया जा सकता है।
+
+कहा गया है—
+
+'जब समस्त व्यष्टि प्राणी तथा समष्टि जीव भी प्रलय में लीन हो जाते हैं, और जब महत् तत्त्व (जिससे वह उत्पन्न हुआ था, उस) प्रकृति में विलीन हो जाता है, तब एक ही शेष रहता है, जो समस्त विश्व की आत्मा है—और वे हैं भगवान् नारायण।'
+
+पुनः कहा गया है—
+
+'सृष्टि के आदि में देव नारायण हैं; उन्हीं से ब्रह्मा उत्पन्न होते हैं।'
+
+'नारायण ही परदेवता हैं; हे देवि! उन्हीं से चतुर्मुख ब्रह्मा उत्पन्न हुए, और ब्रह्मा से रुद्र प्रकट हुए।'
+
+और आगे कहा गया है—
+
+'तत्पश्चात् हे अजेय! समस्त प्राणियों की रक्षा के लिए आपने उस नित्य अस्तित्व (अर्थात् नारायण) से विष्णु का रूप धारण किया।'
+
+इससे स्पष्ट है कि अपनी ही इच्छा से उन्होंने त्रिमूर्ति के मध्यवर्ती (अर्थात् विष्णु) के रूप में अवतार लिया। जो विष्णु तथा नारायण नामों से अभिहित हैं, वे अपनी पूर्व एवं मूल अवस्था में जगत् के परम कारण कहे गए हैं।
+
+अन्यत्र भी कहा गया है—
+
+'जगत् में, चर तथा अचर प्राणियों में, कोई भी नित्य नहीं है, केवल उस एक आदिपुरुष को छोड़कर जो वासुदेव कहलाते हैं।' यह घोषित करता है कि केवल वे ही नित्य हैं।
+
+अतएव अग्रलिखित जैसे अन्य मत—
+
+'त्रिमूर्ति के तीनों देव (ब्रह्मा, विष्णु और शिव) समान महत्ता वाले हैं';
+
+'त्रिमूर्ति के तीनों देव वस्तुतः एक ही हैं';
+
+'ईश्वर त्रिमूर्ति से ऊपर तथा परे हैं';
+
+'त्रिमूर्ति में ब्रह्मा अथवा रुद्र में से कोई एक ही परमेश्वर है'—
+
+—ये मत, जो क्रमशः समानता, अभेद (एकता), तीनों त्रिमूर्ति से श्रेष्ठ किसी सत्ता के अस्तित्व, तथा त्रिमूर्ति के किसी भिन्न सदस्य की सर्वोच्चता का प्रतिपादन करते हैं, प्रमाणों के विरुद्ध हैं।
+
+ब्रह्मा, रुद्र आदि कर्माधीन सृष्ट प्राणी हैं—यह अग्रलिखित वचनों में देखा जा सकता है—
+
+'उन (नारायण) के द्वारा सृजित पुरुष लोक में ब्रह्मा कहलाता है।'
+
+'पहले लोकों का प्रलय करके, आप महासागर के जल पर शयन करते रहे और आपने अपनी माया (इच्छा) से सर्वप्रथम मुझे उत्पन्न किया।'
+
+'ब्रह्मा का नाम "क" है, और मैं "ईश" समस्त देहधारी प्राणियों पर शासन करता हूँ। हम दोनों आपके अंगों से उत्पन्न हुए। अतएव आप "केशव" (क तथा ईश के स्वामी) कहलाते हैं।'
+
+आगे ब्रह्मा कहते हैं—
+
+'किसी कारण से मैं उनकी प्रसन्नता से उत्पन्न हुआ, और किसी अन्य कारण से आप, किसी पूर्व सृष्टि में, उनके क्रोध से उत्पन्न हुए।'
+
+इन प्रतिद्वन्द्वी देवों के ये अपने ही वचन, जो मानो अपने ही हाथों लिखा हुआ अपनी अधीनता का अंगीकार-पत्र हैं, इसी सत्य की घोषणा करते हैं।
+
+ब्रह्मा और रुद्र कर्म के अधीन हैं और उन्होंने विशिष्ट अनुष्ठानों द्वारा सर्वेश्वर की उपासना करने के कारण ही अपना उच्च पद प्राप्त किया—यह अग्रलिखित वचनों में देखा जा सकता है—
+
+'समस्त देव वासुदेव के लिए यज्ञ करते हैं, और समस्त देव वासुदेव को प्रणाम करते हैं।'
+
+'ब्रह्मा, रुद्र और इन्द्र, तथा अन्य समस्त देव और महर्षिगण—सब देवताओं में श्रेष्ठ, दिव्य नारायण अथवा हरि की उपासना करते हैं।'
+
+'निरन्तर भगवान् का ध्यान करते हुए भी ब्रह्मा, ईशान (रुद्र) आदि अब तक उनके स्वरूप का साक्षात्कार नहीं कर पाए हैं। मैं उन्हीं की शरण चाहता हूँ।'
+
+और ब्रह्मा कहते हैं—
+
+'सूर्य के समान देदीप्यमान अपनी नाभि के दिव्य कमल में मुझे उत्पन्न करके, आपने मुझे सृष्टि (प्रजापति) के समस्त कर्तव्य सौंप दिए; और इस भार को अपने ऊपर धारण किए हुए मैं आप जगदीश्वर की उपासना करता हूँ।'
+
+और अन्यत्र हमें यह प्राप्त होता है—
+
+'कमल से उत्पन्न ब्रह्मा ने, करोड़ों-सहस्र युगों तक विष्णु की उपासना करके, त्रिलोकी के स्रष्टा का पद पुनः प्राप्त किया। ऐसा हमने सुना है।'
+
+इसी प्रकार कहा गया है—
+
+'विश्वरूप कहलाने वाले महादेव (रुद्र) ने सर्वमेध नामक महायज्ञ में समस्त वस्तुओं का हवन किया और तत्पश्चात् मानसिक रूप से स्वयं का भी हवन कर दिया।'
+
+'महादेव ने सर्वमेध में स्वयं का हवन किया और देवों के देव बन गए। गजचर्म धारण किए हुए देदीप्यमान रुद्र अपने ज्ञान से समस्त लोकों में व्याप्त होते हैं और अपने यश से देदीप्यमान रहते हैं।'
+
+'(भगवान् कहते हैं—) चूँकि इस महायज्ञ में उसने मुझे मेरे हविर्भाग का अंश दिया, अतएव मैंने ही वेदों तथा सूत्रों में उसे हविर्भाग का अंश प्राप्त करने के योग्य अधिकृत किया है।'
+
+ये देव—ब्रह्मा, रुद्र आदि—भगवान् की माया (अर्थात् प्रकृति) पर आश्रित हैं और तीन गुणों (सत्त्व, रजस् और तमस्) के प्रभाव के अधीन हैं। उनका ज्ञान भी संकोच और विस्तार के अधीन है। यह सब वेदों के लुप्त हो जाने आदि की घटनाओं से तथा अग्रलिखित श्लोक से समझा जा सकता है—
+
+'ब्रह्मा से आरम्भ होने वाले समस्त देव, समस्त मनुष्य तथा समस्त प्राणी, विष्णु की माया (प्रकृति) के प्रचण्ड आवर्त से उत्पन्न मोह के घोर अन्धकार से आवृत हैं।'
+
+'बुद्धिमान् जन कहते हैं कि ये (पद) सत्त्व के शुभ मार्ग का अनुसरण करने वालों के पुरस्कार हैं—अर्थात् ब्रह्मा तथा अन्य स्रष्टाओं के, और कर्म, महत् तथा अव्यक्त के अधिष्ठाता देवताओं के।'
+
+ये (ब्रह्मा और रुद्र) अपने अन्तरात्मा भगवान् की, उन्हीं के द्वारा प्रदत्त ज्ञान की सहायता से, सेवा करते हैं—यह अग्रलिखित श्लोक में देखा जा सकता है—
+
+'ये दोनों, जो देवताओं में सर्वश्रेष्ठ हैं, क्रमशः उन (भगवान्) की प्रसन्नता तथा क्रोध से उत्पन्न माने जाते हैं; और वे उन्हीं के द्वारा निर्धारित मार्ग के अनुसार सृष्टि तथा संहार के कर्तव्य सम्पन्न करते हैं।'
+
+वे शुद्ध नहीं हैं और आध्यात्मिक ध्यान के विषय (शुभाश्रय) नहीं हैं, क्योंकि कहा गया है—
+
+'भगवान् हिरण्यगर्भ (ब्रह्मा), वासव (इन्द्र), प्रजापति... ये समस्त देव तथा अन्य, अशुद्ध हैं, क्योंकि उनका जन्म पूर्वकर्म के कारण हुआ है।'
+
+और पुनः—
+
+'ब्रह्मा से लेकर तृण-पर्यन्त, जगत् में विद्यमान समस्त प्राणियों का जन्म कर्म के फलस्वरूप हुआ है और वे जन्म-मृत्यु के चक्र (संसार) के अधीन हैं।'
+
+और आगे—
+
+'जिस मनुष्य की (इस लोक की वस्तुओं में) कोई आसक्ति नहीं, उसे यह जान लेना चाहिए कि ब्रह्मा-सहित प्रत्येक प्राणी कर्म के परिपाक से कलुषित होने के कारण अशुद्ध है—उसके लिए केवल वासुदेव ही परम लक्ष्य अथवा शरण हैं।'
+
+ये कथन पराशर, शौनक, शुक आदि के द्वारा किए गए हैं।
+
+ब्रह्मा, रुद्र आदि को भगवान् की शरण लेनी पड़ती है, किन्तु भगवान् को किसी अन्य की शरण नहीं लेनी पड़ती।
+
+'हे राजन्! देव रुद्र के संरक्षण में हैं, और रुद्र ब्रह्मा के संरक्षण में हैं। ब्रह्मा मेरे संरक्षण में हैं, और मैं किसी की शरण नहीं लेता। ऐसा कोई नहीं जिसकी मुझे अपनी रक्षा के लिए आवश्यकता हो, क्योंकि मैं ही सबका आश्रय हूँ।'
+
+यह उन्हीं के अपने वचनों से स्पष्ट है।
+
+ये देव भगवान् की महान् विभूतियों में से हैं, जो लीलाविभूति तथा नित्यविभूति—दोनों के स्वामी हैं; क्योंकि कहा गया है—
+
+'ब्रह्मा, दक्ष आदि, तथा काल,'
+
+'रुद्र तथा काल का संहारक—ये सब भगवान् की विभूतियों में से हैं,'
+
+जहाँ ब्रह्मा और रुद्र को दक्ष आदि के ही समकक्ष कहा गया है।
+
+अन्य देव भगवान् के प्रकार (मोड) हैं
+
+ये देव (ब्रह्मा, रुद्र आदि) भी, अन्य समस्त की भाँति, उस सर्वेश्वर के प्रकार हैं, जिनका शरीर समस्त वस्तुएँ हैं। यह उस व्याकरणिक समानाधिकरण (सामानाधिकरण्य) से स्पष्ट है, जिसमें अन्य द्रव्यों की भाँति ही, इन्हें नारायण जैसे शब्दों के साथ प्रयुक्त किया जाता है। (उदाहरणार्थ, कहा जाता है कि रुद्र नारायण हैं, ब्रह्मा नारायण हैं, पृथ्वी नारायण हैं, इत्यादि।)
+
+ये उनके शरीर हैं और वे इनके अन्तरात्मा अथवा लक्ष्य हैं—यह रुद्र से कहे गए ब्रह्मा के इन वचनों से स्पष्ट है—
+
+'वे आपके, मेरे, तथा उन समस्त के अन्तरात्मा हैं जो देहधारी प्राणी कहलाते हैं। वे सबको देखते हैं, किन्तु कहीं भी, किसी के द्वारा गृहीत (ज्ञात) नहीं किए जा सकते।'
+
+ये शेष हैं, जो केवल उनके प्रयोजनों की सिद्धि के लिए ही विद्यमान हैं, और वे इनके शेषी हैं।
+
+'समस्त प्राणी स्वभावतः परमात्मा के सेवक हैं। अतएव मैं भी आपका सेवक हूँ, और इस ज्ञान के साथ मैं आपको प्रणाम करता हूँ।'
+
+इस सत्य को सर्वज्ञ रुद्र ने स्वयं मन्त्रराजपदस्तोत्र में इस प्रकार व्यक्त किया, जहाँ वे कहते हैं—
+
+[महाभारत, शान्तिपर्व 361-4]
+
+भगवान् का न कोई समान है, न कोई श्रेष्ठ
+
+इस प्रकार, नारायण सर्वथा समान तथा श्रेष्ठ—दोनों से रहित हैं। यह अग्रलिखित श्लोकों में देखा जा सकता है—
+
+'हे पुरुषश्रेष्ठ! कमल-सदृश नेत्रों वाले (नारायण) देव से श्रेष्ठ कोई नहीं है।'
+
+'न भूतकाल में उनसे श्रेष्ठ कोई था, न भविष्य में उनसे श्रेष्ठ कोई होगा। हे राजश्रेष्ठ! विष्णु से श्रेष्ठ कोई देव नहीं है।'
+
+'वासुदेव से अधिक मंगलमय कुछ नहीं, वासुदेव से अधिक पवित्र करने वाला कुछ नहीं। वासुदेव से बढ़कर कोई देवत्व नहीं। जो वासुदेव का आराधन करता है, वह कभी नष्ट नहीं होता।'
+
+'तीनों लोकों में उनके सदृश न कभी कोई उत्पन्न हुआ, और न भविष्य में उनके सदृश कोई उत्पन्न होगा।'
+
+'केशव से उच्चतर कोई देवत्व नहीं।'
+
+'वे समस्त राजाओं के राजा हैं, विष्णु हैं, महान् ब्रह्म हैं। हम उन्हें ईश्वर के रूप में जानते हैं। वे ही पिता हैं, वे ही स्रष्टा हैं।'
+
+जो भाग्यशाली जन, माता के गर्भ में रहते हुए ही, जन्म लेने की अवस्था में मधुसूदन की दृष्टि प्राप्त कर लेते हैं, वे मोक्ष के अभिलाषी हो जाते हैं; क्योंकि उनकी दृष्टि रजस् और तमस् को दूर कर देती है। किन्तु जिन्हें जन्म से ठीक पूर्व ब्रह्मा और रुद्र देख लेते हैं, वे रजस् और तमस् के प्रभाव के अधीन हो जाते हैं। यह भेद अग्रलिखित वचनों में प्रकट किया गया है—
+
+'जिसे जन्म लेते ही मधुसूदन देख लेते हैं, उसे शुद्ध आत्मा (सात्त्विक) समझना चाहिए, और वह सदा मोक्ष के लक्ष्य का ही चिन्तन करेगा।'
+
+'इसके विपरीत, यदि किसी को जन्म के तत्क्षण ब्रह्मा अथवा रुद्र देख लें, तो उसका मन रजस् और तमस् से अभिभूत हो जाएगा।'
+
+मुमुक्षु को केवल भगवान् की ही उपासना करनी चाहिए
+
+मोक्ष की अभिलाषा रखने वालों को इन देवों की उपासना नहीं करनी चाहिए, और इन देवों के कारणभूत सर्वेश्वर नारायण ही एकमात्र वे देवता हैं जिनकी उपासना मोक्षाभिलाषी समस्त जनों (इन देवों-सहित) को करनी चाहिए—यह अग्रलिखित श्लोकों में देखा जा सकता है—
+
+'जो संसार-सागर में डूबे हुए हैं और जिनके मन विषय-सुखों से अभिभूत हैं, उनके लिए विष्णुरूपी नौका के अतिरिक्त कोई अन्य आश्रय नहीं है।'
+
+'विवेकशील बुद्धि वाले जन ब्रह्मा, रुद्र अथवा अन्य किसी देव की उपासना कभी नहीं करते, क्योंकि उनकी उपासना का फल अत्यन्त परिमित है।'
+
+'हे ब्राह्मणो! अपने सत्त्व के लिए प्रसिद्ध आप लोगों के द्वारा एकमात्र हरि ही ध्यान करने योग्य हैं। वे ही सदा आराधनीय हैं, और मैं (उन हरि का) स्मरण कराने में आप लोगों के लिए साधन हूँ।'
+
+यदि कहीं-कहीं इन देवों को मोक्ष-प्राप्ति में सहायक कहा गया है, तो इसका अर्थ यह समझना चाहिए कि वे आचार्यों की भाँति ज्ञान प्रदान करके तथा ऐसे ही अन्य प्रकारों से सहायता करते हैं।
+
+अग्रलिखित वचन का भी यही तात्पर्य है—
+
+'जो सूर्यदेव का भक्त है, वह सूर्य की कृपा से, और सात जन्मों के पश्चात्, रुद्र का भक्त बन जाएगा।'
+
+'जो शङ्कर का भक्त है, वह शङ्कर की कृपा से, और सात जन्मों के पश्चात्, विष्णु का भक्त बन जाएगा।'
+
+और पुनः—
+
+'जो वासुदेव का भक्त है, वह उन सात जन्मों के पश्चात्, उनकी कृपा से वासुदेव के साथ एकत्व को प्राप्त हो जाएगा।'
+
+इस प्रसंग में यह कहना आवश्यक है कि सूर्य आदि की भक्ति क्रमशः भगवान् की भक्ति की ओर केवल उन्हीं जनों के विषय में ले जाती है, जो परमात्मा तथा उससे निम्न आत्माओं के विषय में मानसिक भ्रान्तियों से ग्रस्त नहीं हैं—ऐसी भ्रान्तियाँ, जैसे यह मानना कि वे सब एक ही हैं, अथवा निम्न आत्मा ही परमात्मा है, अथवा ये समस्त देव समान सामर्थ्य वाले हैं—और बशर्ते कि वे आसुरी अथवा राक्षसी स्वभाव के स्वाभाविक द्वेष से परिपूर्ण न हों।
+
+यह अग्रलिखित श्लोक से स्पष्ट है—
+
+'जो पुरुषोत्तम को अन्य देवताओं के सदृश मानते हैं, वे पाखण्डी समझे जाने चाहिए, और किसी भी कर्म अथवा अनुष्ठान के अयोग्य हैं।'
+
+जिन जनों के ज्ञान (तथा उपासना) में ऐसी भ्रान्तियाँ हैं, वे अन्य देवताओं के प्रति भक्ति रखते हुए भी, भगवान् द्वारा दिए गए दण्ड के कारण पराजय को प्राप्त होंगे।
+
+अग्रलिखित श्लोक से—
+
+'हे महाबली रुद्र! भ्रान्तिकारक अर्थ वाले शास्त्रों की रचना करवाओ, और मनुष्यों को अल्प प्रयत्न में प्रवृत्त करके, इन कर्मों का फल यथाशीघ्र दिखा दो।'
+
+—इस श्लोक से हम यह अनुमान कर सकते हैं कि यदि इन मिथ्या शास्त्रों का अनुसरण करके किसी प्रत्यक्ष फल की प्राप्ति में सफलता मिलती भी है, तो वह केवल मनुष्यों को भ्रान्ति में, और वहाँ से नरक में, गिराने के लिए ही है।
+
+यदि अप्रतिहत-संकल्प भगवान् यह निश्चय कर लें कि कोई उनके दण्ड का पात्र है, तो रामायण में कहा गया है—
+
+'यदि किसी मनुष्य ने राम के हाथों मृत्यु का पात्र बनने योग्य कर्म किया है, तो न किसी मर्त्य से उत्पन्न न होने वाले चतुर्मुख ब्रह्मा, न त्रिपुर का संहार करने वाले त्रिनेत्र रुद्र, न देवों के नायक महेन्द्र—कोई भी उसे युद्ध में बचा नहीं सकेगा।'
+
+तब वह मनुष्य अपनी रक्षा करने में समर्थ कोई अन्य देव नहीं पाएगा।
+
+इसके विपरीत, यदि कोई मनुष्य भगवान् की शरण ग्रहण करता है, तो चाहे समस्त देव तथा उनके अन्तरंग मित्र भी—जैसे महाराज सुग्रीव—उसे हानि पहुँचाना चाहें, तब भी ईश्वर उसकी रक्षा करेंगे; वे रावण जैसे दुष्ट जनों को, जिनका दमन करना चाहिए, परास्त करके, और विभीषण के विरुद्ध बोलने वाले वानर-नायकों जैसे सज्जनों को, जिनके लिए वही मार्ग उचित है, समझा-बुझाकर सहायता करके, ऐसा करेंगे। क्योंकि क्या उन्होंने यह नहीं कहा—
+
+'जिसने एक बार भी मेरी शरण ग्रहण कर ली और मुझसे यह कहकर याचना की—"मैं तुम्हारा हूँ"—उसे मैं समस्त प्राणियों से अभय (रक्षा) प्रदान करता हूँ। यह मेरा व्रत है।'
+
+और क्या वे ऐसे नहीं हैं जो सदा अपना वचन निभाते हैं और यह ध्यान रखते हैं कि उनके व्रत कभी विफल न हों?
+
+अन्य देवताओं द्वारा दिए गए वरदान भी भगवत्कृपा पर आश्रित हैं
+
+क्योंकि कहा गया है—
+
+'जो कर्मों अथवा अनुष्ठानों के फलों की अभिलाषा रखते हैं, वे देवताओं के लिए यज्ञ करते हैं और मनुष्यलोक में अपने कर्मों के फल शीघ्र ही प्राप्त कर लेते हैं।'
+
+यदि मनुष्य अन्य देवों की कृपा चाहते हैं, तो वे शीघ्र ही ऐसे लघु फल प्राप्त कर लेते हैं जो मधु में मिले हुए विष के समान हैं।
+
+और पुनः—
+
+'वे उनसे अपनी अभिलाषा की वस्तुएँ प्राप्त करते हैं, जो मेरे ही द्वारा विहित (निर्धारित) की गई हैं।'
+
+भगवान् ने देवताओं से कहा—
+
+'यह ब्रह्मा तुम्हारे पिता, माता और पितामह हैं, और मेरे आदेश से समस्त प्राणियों को वरदान देंगे।'
+
+'और उनके अनुज रुद्र, जिनका उद्भव मेरे ललाट से हुआ, ब्रह्मा के आदेश से समस्त प्राणियों को वरदान देंगे।'
+
+जैसा इन वचनों में कहा गया है, ये (देव) भगवान् पर आश्रित हैं।
+
+कहा गया है—
+
+'(इन देवताओं से प्राप्त होने वाले) फल अत्यन्त परिमित स्वभाव के हैं।'
+
+'जिन कल्पों अथवा युगों में सत्त्व प्रधान होता है, उनमें हरि की महिमा महती हो जाती है, और केवल उन्हीं में, जिन्होंने शास्त्रानुसार योग का सम्यक् अभ्यास किया है, वे परम लक्ष्य को प्राप्त करते हैं।'
+
+अतएव इन अन्य देवताओं से मोक्ष दीर्घकाल के पश्चात् भी प्राप्त नहीं किया जा सकता।
+
+जैसे ब्रह्मा ने करोड़ों-सहस्र युगों तक विष्णु की उपासना करने के पश्चात् अपना उच्च पद प्राप्त किया; इसके विपरीत, सर्वेश्वर से मनुष्य अनुपम धन आदि प्राप्त करता है, और तत्पश्चात्, जैसे कोई मनुष्य शारीरिक स्फूर्ति के लिए गंगा में स्नान करता है और उससे अपने समस्त पापों से भी शुद्धि प्राप्त कर लेता है, वैसे ही वह प्रासंगिक रूप से पापों से मुक्ति भी पा लेता है; उसके रजस् और तमस् क्षीण हो जाते हैं, उसका सत्त्व प्रधान हो जाता है, और कालान्तर में वह जनक, अम्बरीष, कैकय आदि की भाँति मोक्ष प्राप्त करेगा।
+
+'अनेक पुण्यमय जन्मों के अन्त में मनुष्य आध्यात्मिक ज्ञान प्राप्त करता है और मेरी शरण ग्रहण करता है।'
+
+और पुनः—
+
+'जिन्होंने करोड़ों जन्मों में सिद्धि प्राप्त की है, वे अन्ततः यहाँ भलीभाँति प्रतिष्ठित हो जाएँगे।'
+
+'जो अनेक सहस्र जन्मों में तप, ध्यान और योग (समाधि) द्वारा अपने पापों से शुद्ध हो चुके हैं, वे कृष्ण के प्रति भक्ति प्राप्त करेंगे।'
+
+किन्तु ऐसे मामलों में विलम्ब होता है, जैसा उपर्युक्त वचनों में देखा जा सकता है।
+
+जब मोक्ष की अभिलाषा प्रबल हो जाती है, और जब मनुष्य अपनी सामर्थ्य के भीतर के उपाय का अभ्यास करता है—
+
+'जिन्होंने अपने मन मुझमें स्थिर कर लिए हैं—उनके लिए मैं उद्धारकर्ता बन जाता हूँ और उन्हें संसार-सागर से शीघ्र ही बचा लेता हूँ।'
+
+तब मोक्ष-प्राप्ति में कोई विलम्ब नहीं होगा, क्योंकि उन्होंने उपर्युक्त घोषणा की है।
+
+जो प्रपत्ति को स्वतन्त्र उपाय के रूप में ग्रहण करता है, उसके लिए न विलम्ब है, न अविलम्ब—केवल उसकी अपनी इच्छा के अनुसार ही (फल मिलता है)।
+
+इन भेदों को वे सब स्वीकार करेंगे जिन्हें प्रमाणों का आदर है, और ये भेद ईश्वर के उस संकल्प से प्रभावी होते हैं जिस पर प्रश्न नहीं किया जा सकता; क्योंकि क्या यह नहीं कहा गया—
+
+'ईश्वर का स्वामित्व (ऐश्वर्य) परम स्वतन्त्र है और किसी प्रश्न को सहन नहीं करता।'
+
+जो इन सिद्धान्तों को इस प्रकार स्पष्ट रूप से नहीं समझते, उनके लिए अन्य देवताओं की उपासना अग्रलिखित जैसे वचनों में विहित है—
+
+'विवेकशील बुद्धि वाले जनों से भिन्न मनुष्यों द्वारा उनकी उपासना की जा सकती है।'
+
+जो इन अन्य देवताओं की उपासना यह जाने बिना करते हैं कि वे भगवान् के शरीर हैं, वे उस चार्वाक-अनुयायी के समान हैं (जो भौतिकवादी यह मानता है कि आत्मा नामक वस्तु शरीर से भिन्न कुछ नहीं है), जो अपने स्वामी राजा के शरीर का यह जाने बिना अभ्यंगन (तैलमर्दन) करता है कि उसके स्वामी में आत्मा भी है। यह सत्य है कि राजा की आत्मा उसके शरीर की की गई सेवा से प्रसन्न होती है। इसी प्रकार, वस्तुतः इन अन्य देवताओं के प्रति भक्ति यथार्थतः भगवान् की ही उपासना है, क्योंकि वे केवल उन्हीं के शरीर हैं।
+
+(इस प्रसंग में हम गीता के उस श्लोक का स्मरण कर सकते हैं) जो कहता है—
+
+'जो श्रद्धा और तत्परता से अन्य देवताओं के लिए यज्ञ करते हैं—वे भी वस्तुतः मेरे लिए ही यज्ञ करते हैं, किन्तु उस विधि तथा उसके लिए विहित नियमों के अनुसार नहीं।'
+
+तथापि, इन निम्न देवताओं के प्रति इस भक्ति का फल केवल आंशिक और अपूर्ण ही होगा। चूँकि अनुष्ठान समस्त नियमों के पालन के बिना अविधिपूर्वक किया जाता है, अतएव उसका फल आंशिक और अपूर्ण होगा।
+
+इसके विपरीत, यदि कोई मनुष्य यह जानते हुए कि ये अन्य देव केवल भगवान् के शरीर हैं, जीवन के लघु फलों को शीघ्र प्राप्त करने की किसी विशेष अभिलाषा से उनकी उपासना करता है, तो उसका फल पूर्ण एवं परिपूर्ण मात्रा में प्राप्त होगा।
+
+गीता इस प्रकार उन जनों के विषय में कहती है जो लघु फलों के लिए भगवान् की शरण में आते हैं—
+
+'जो अपना धन खोकर उसे पुनः पाना चाहता है, जो अपनी आत्मा का अनुभव करना चाहता है, और जो समृद्धि प्राप्त करना चाहता है—इन सबको और भी अधिक मात्रा में फल प्राप्त होगा।'
+
+जो भगवान् की आराधना ऐसी किसी लघु-फल की अभिलाषा के बिना, केवल मोक्ष के लिए करते हैं, उनके विषय में कहा गया है—
+
+'मोक्ष प्रदान करने वाले हरि, अपने उन उपासकों को जो उनका ध्यान करते हैं, उनकी अभिलाषित वस्तु—अर्थात् मोक्ष—के अतिरिक्त, शारीरिक स्वास्थ्य, धन और भोग भी प्रदान करते हैं।'
+
+ये, मानो, प्रासंगिक अथवा आनुषंगिक फल हैं, जिन्हें उन्होंने चाहा नहीं था।
+
+श्रीकुलशेखर पेरुमाळ्, जिन्हें ऐसी आनुषंगिक समृद्धि प्रदान की गई थी, इस प्रसंग में कहते हैं—
+
+'जो मनुष्य केवल आपको ही चाहता है और महती समृद्धि नहीं चाहता—समृद्धि स्वयं आकर उसे ढूँढ़ती है।'
+
+'जो भोग पहले चाहे गए थे किन्तु प्राप्त न हो सके, वे अब हमारे किसी प्रयत्न अथवा परिश्रम के बिना ही, स्वयमेव, समुद्र में मिलने वाली नदियों की भाँति हमारे पास चले आते हैं (यद्यपि अब हम उन्हें चाहते नहीं)।'
+
+ईशंडन् ने भी अपने स्तोत्र में इसे इसी प्रकार कहा है।
+
+(यहाँ यह प्रश्न किया जा सकता है कि जो केवल मोक्ष चाहते हैं, उन सबको इस जीवन की उत्तम वस्तुएँ क्यों नहीं प्राप्त होतीं।) (इसका उत्तर यह है—) यह भक्त द्वारा अभ्यस्त ध्यान अथवा विद्या के विशेष रूप के कारण, तथा उसके पूर्व-जीवन की विशेष अभिलाषाओं के कारण होता है। (कुछ विद्याएँ मृत्यु के पश्चात् मोक्ष के अतिरिक्त लौकिक समृद्धि भी प्रदान करती हैं, जबकि अन्य केवल मोक्ष ही प्रदान करती हैं।)
+
+आळ्वारों ने भी एक ओर सर्वेश्वर तथा दूसरी ओर ब्रह्मा, रुद्र आदि देवों के बीच इन भेदों को अग्रलिखित जैसे वचनों में कहा है—
+
+'ये देव तो केवल वह अन्न हैं जिसे भगवान् ने खाया और तत्पश्चात् वमन कर दिया (प्रलय में खाया और सृष्टि के पश्चात् वमन कर दिया); क्या कोई (देव) ऐसा है जो इस वमन के स्वरूप का न हो?'
+
+'नारायण ने चतुर्मुख देव (ब्रह्मा) की सृष्टि की, और चतुर्मुख देव ने शङ्कर की सृष्टि की।'
+
+'हे आप, जो उस नाभि-कमल के मूल कन्द हैं, जिससे ब्रह्मा, शिव, इन्द्र और अन्य देव उत्पन्न हुए, जो आदरपूर्वक आपकी उपासना करते हैं।'
+
+'अर्जुन ने शिव के मस्तक पर उस माला के पुष्प देखे जिसे उसने उन पवित्र भगवान् के चरणों में अर्पित किया था, जिन्होंने समस्त जगत् को नाप लिया था; और उसने स्पष्ट रूप से समझ लिया कि हरित तुलसी की माला धारण करने वाले श्रीकृष्ण ही परदेवता हैं।'
+
+'देवों पर शासन करने वाले इन्द्र, चतुर्मुख देव ब्रह्मा, और जटाजूटधारी महान् शिव—(ये सब) तत्परता और निष्ठा से उनके कमल-सदृश चरणों का ध्यान करते हैं और उनकी स्तुति करते हुए विचरण करते हैं।'
+
+'वे ही उन शिव के, जिनकी उच्च शब्दों में स्तुति की जाती है, तथा ब्रह्मा के, और अन्य समस्त के स्वामी हैं।'
+
+'हे प्रभो! जिनकी महिमा को वह भी, जो अद्वितीय वृषभ पर सवारी करता है (शिव), और ब्रह्मा भी भलीभाँति नहीं समझ सकते।'
+
+और पुनः—
+
+'न वृषभध्वज देव, अर्थात् शिव, न ब्रह्मा, न इन्द्र, न कोई अन्य—"जन्म" नामक रोग (अर्थात् संसार) की औषधि जानता है।'
+
+भगवान् के परदेवता होने का यह सत्य—तिरुमन्त्र के 'ॐ' के प्रथम अक्षर 'अ' में तथा उसमें आने वाले 'नारायण' पद में, द्वय में आने वाले 'नारायण' पद में—उसके विशेषण 'श्रीमान्' (श्री अथवा लक्ष्मी सहित) के साथ, और इसी प्रकार चरमश्लोक में आने वाले 'माम्' (मुझको) तथा 'अहम्' (मैं) पदों में—विद्यमान समझा जाना चाहिए।
+
+परदेवता के विषय में इस दृढ़ विश्वास से रहित मनुष्यों के लिए (आळ्वारों की ये उक्तियाँ हैं)—
+
+'कृष्ण के अतिरिक्त कोई अन्य आश्रय नहीं।'
+
+'चाहे आप मेरे दुःख का उन्मूलन करें अथवा न करें, उसे दूर करने का मेरे पास कोई अन्य उपाय नहीं।'
+
+'मैं अपनी आत्मा के लिए किसी अन्य आधार-दण्ड (सहारे) को नहीं जानता।'
+
+(हम उन दस पद्यों को भी देख सकते हैं जो इस प्रकार आरम्भ होते हैं—)
+
+'यदि आप मेरे कर्म के कारण होने वाले दुःख को दूर नहीं करते।'
+
+आळ्वारों के इन तथा अन्य वचनों में वर्णित उस अवस्था में—जिसमें केवल भगवान् ही एकमात्र रक्षक होते हैं—स्थित होना (ऐसे भ्रान्तचित्त जनों के लिए) सम्भव नहीं।
+
+(जिन आळ्वार ने समस्त आध्यात्मिक सत्य साक्षात् सर्वेश्वर से सीखे) उन्होंने तिरुमन्त्र में परदेवता का सत्य पहचान लिया, अन्य देवताओं के प्रति समस्त भक्ति का (जो उनके भक्तों तक भी विस्तृत होती है) त्याग कर दिया, और भगवान् के प्रति अनन्य भक्ति में—जो उनके भक्तों तक विस्तृत है—तथा भगवान् एवं उनके भक्तों की अनन्य सेवा में भलीभाँति प्रतिष्ठित हो गए।
+
+इसे वे अग्रलिखित पद्य में व्यक्त करते हैं—
+
+'जो यह मानते हैं कि (भगवान् से भिन्न) कोई अन्य देवता है, उनके साथ मैं मेल-मिलाप में नहीं रह सकता; और मुझे आपके भक्तों की सेवा करने का सौभाग्य भी प्राप्त हुआ है।'
+
+'पृथ्वी, जल, अग्नि, वायु, आकाश—इनकी सृष्टि करके' इस प्रकार आरम्भ होने वाले पद्य में, आळ्वार इस विवाद से सम्बद्ध तीनों देवों को (अपने समक्ष) रखते हैं, और प्रमाणों पर विचार करके, उनमें से दो की उपेक्षा कर देते हैं और शेष उस देवता का निश्चय करते हैं जो परम ज्योति हैं—
+
+'अपने उस देव के रूप में, जिनकी कान्ति मेघ के सदृश है।'
+
+पेरियाळ्वार भी अग्रलिखित पद्य में यह घोषित करते हैं कि इस रूप और वर्ण वाले देवता ही समस्त वेदों में वर्णित परम तत्त्व हैं—
+
+'यदि तुम समुद्र के वर्ण वाले उस देव का ध्यान समस्त वेद के उद्गम—अर्थात् तीन मात्राओं वाले "ॐ" अक्षर—का उच्चारण करते हुए करो, इत्यादि।'
+
+तैत्तिरीय (उपनिषद्) के उस वचन को स्मरण में रखते हुए, जो परदेवता को लक्ष्मी के पति के रूप में वर्णित करता है, आळ्वार यह समझते हैं कि यह वर्णन अन्य देवों का व्यवच्छेद (निषेध) करता है, और उद्गार करते हैं—
+
+'मैंने लक्ष्मी को, और स्वर्ण के समान देदीप्यमान भगवान् के उस विग्रह को देखा है, जिस पर वे विराजती हैं।'
+
+इस पद्य से आरम्भ करके, वे इस कथन के साथ उपसंहार करते हैं कि—
+
+'बुद्धिमान् जनों के लिए, केवल वे ही भगवान्—जो सदा लक्ष्मी के साथ संयुक्त होकर कार्य करते हैं—आश्रय (उपाय) तथा लक्ष्य (उपेय) दोनों हैं।'
+
+इसे वे अग्रलिखित पद्य में घोषित करते हैं—
+
+'हमारा आश्रय वह देवी है, जो मधु से आप्लावित सुन्दर कमल में निवास करती है, जिसके नेत्र आयत (लम्बे) हैं, और जो ऐसी आभा से देदीप्यमान है जो श्याम मेघ में स्थित विद्युत् को भी फीका कर देती है; जो अपने सौन्दर्य से उन देव को मोहित करती है जो चक्र धारण किए हुए हैं और अपने विशाल वक्षःस्थल पर तुलसी की माला पहने हुए हैं।'
+
+यह निष्कर्ष निकाला गया है कि यह युगल (भगवान् तथा श्री) ही हमारा प्राप्तव्य लक्ष्य तथा हमारा आश्रय हैं।
+
+'तुम परदेवता के विषय में सत्य को समझ जाओगे।'
+
+'पुलस्त्य ने तुमसे जो कहा था, वह निश्चय ही सत्य होगा।'
+
+(इन ऋषि पराशर ने परदेवता-विषयक ज्ञान पुलस्त्य तथा वसिष्ठ की कृपा से प्राप्त किया, जिन्होंने उन्हें यह वरदान दिया था।)
+
+हमारे महान् आचार्य श्रीयमुनमुनि (आळवन्दार) भी पराशर का अत्यन्त आदर के साथ इन शब्दों में स्मरण करते हैं—
+
+'मैं ऋषिश्रेष्ठ पराशर को प्रणाम करता हूँ।'
+
+'हे मैत्रेय! समस्त प्राणियों में—देवों, मनुष्यों तथा पशुओं में—जो कुछ पुल्लिंग है वह भगवान् हरि हैं, और जो कुछ स्त्रीलिंग है वह लक्ष्मी हैं, और उन दोनों से भिन्न कोई अन्य नहीं है।'
+
+परदेवता-विषयक इस सत्य को महर्षि पराशर ने अपने उस योग्य शिष्य को, जो महान् आध्यात्मिक रहस्यों को ग्रहण करने के योग्य था, उपर्युक्त श्लोक में विस्तारपूर्वक उपदिष्ट किया।
+
+और नम्माळ्वार, जिन्होंने भगवान् से समस्त भ्रान्ति से रहित ज्ञान तथा भक्ति का वरदान प्राप्त किया और जो प्रपत्ति करने वालों की परम्परा में सर्वोच्च स्थान रखते हैं, उन्होंने भी उसी सत्य को कहा है (अर्थात् यह कि लक्ष्मी को भी भगवान् के साथ हमारा आश्रय तथा हमारा लक्ष्य समझना चाहिए)—
+
+'आपने मुझे अपना तथा अपनी देदीप्यमान कंकणों वाली सहधर्मिणी (लक्ष्मी) का—दोनों को एक साथ खड़े हुए—दर्शन कराने की कृपा की है।'
+
+इस प्रसंग में जो कुछ कहा जाना चाहिए, वह सब हम (यामुनाचार्य के) 'चतुःश्लोकी' पर अपनी व्याख्या में विपक्षियों के मतों के खण्डन-सहित पहले ही कह चुके हैं, और पाठक को उसी की ओर निर्दिष्ट करते हैं।
+
+हमारे आचार्यों ने स्पष्ट शब्दों में यह घोषित किया है कि कमल पर विराजमान अपनी सहधर्मिणी सहित हमारे नित्य प्रभु ही परदेवता हैं—जिससे तर्क तथा वाद-विवाद के अपने ज्ञान पर गर्व करने वाले विवादी, अपनी-अपनी इच्छानुसार यह घोषित न कर सकें कि परम कारण अमुक अथवा अमुक (ब्रह्मा, रुद्र अथवा इन्द्र) है, और इस प्रकार वेदों में भय तथा समस्त भक्तों में कम्पन उत्पन्न न कर सकें।
+
+अविद्या अथवा कर्म से आवृत इस जगत् में, कहीं-कहीं कोई एक ही व्यक्ति ऐसा मिल सकता है जिसने वेदान्त का गहन अध्ययन किया हो और जो यह अनुभव कर सके कि अपनी सहधर्मिणी श्री सहित नारायण ही एकमात्र आश्रय हैं—जबकि विजयी सिंहासनों पर देशों के, सम्पूर्ण जगत् के, और स्वयं ब्रह्माण्ड के अधिपति के रूप में विराजमान शासक भी अपने जीवन-वृत्तान्त सहित पूर्णतः नष्ट हो जाते हैं।
+
+भ्रान्त मतों की समीक्षा
+
+इस प्रसंग में, यह मत कि समस्त (वस्तुएँ तथा प्राणी) ब्रह्म का ही द्रव्य (स्वरूप) हैं, स्वीकार नहीं किया जा सकता, क्योंकि प्रमाणों द्वारा चेतन तथा अचेतन पदार्थ परस्पर सर्वथा भिन्न ज्ञात होते हैं।
+
+इसी प्रकार, जीव और ईश्वर के बीच स्वरूपगत भेदों की उपेक्षा नहीं की जा सकती (और वे भेद इस मत का खण्डन करते हैं कि दोनों एक हैं)।
+
+इसी प्रकार, देवताओं के बीच परस्पर भेद भी प्रमाणों पर आधारित हैं, क्योंकि वे भिन्न-भिन्न सुख-दुःखों के संसर्ग से युक्त हैं।
+
+अतएव, यद्यपि अन्तर्यामी परमात्मा एक ही हैं, तथापि यह मत कि ब्रह्मा, रुद्र तथा अन्य देव न तो ईश्वर से भिन्न हैं और न परस्पर भिन्न—युक्तिसंगत नहीं ठहराया जा सकता।
+</details>
+
+</details>

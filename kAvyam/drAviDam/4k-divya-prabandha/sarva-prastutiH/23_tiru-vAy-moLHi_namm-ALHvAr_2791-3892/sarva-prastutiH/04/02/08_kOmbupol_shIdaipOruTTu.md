@@ -276,4 +276,32 @@ See nampiLLai‘s vyAkyAnam.
 - *nangaimIr* – While you all are complete, please see her suffering.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொம்புபோல் சீதை பொருட்டிலங்கை நகர் அம்பெரி யுய்த்தவர் தாளிணை மேலணி, வம்பவிழ் தண்ணந்துழாய் மலர்க்கே யிவள் நம்புமால், நானிதற்கென் செய்கேன் நங்கைமீர். Verse. “For the fragrance-loosing, cool, beautiful tuḷasī-blossom that adorns the paired feet of Him who, for the sake of Sītā [slender] as a [flowering] bough, sent the arrowfire [of destruction] upon the city of Laṅkā!” — upon this [alone] my [daughter] sets her heart. What am I to do for this, O ladies? Commentary. (கொம்பு) All those [tuḷasīs] one might [rightly] long for. [But] is there anyone who would long for the sacred tuḷasī on the feet of the son of Daśaratha, who sent the arrow-fire upon the city of Laṅkā for the sake of the daughter of Śrī-Janaka the emperor (śrī-janaka-cakravarti) — she who was even more excellent (utkṛṣṭatarā) than Periya Pirāṭṭi herself, the supreme divine consort (parama-puruṣa-divya-mahiṣī) and Sovereign of all (sarva-maheśvarī) by her divine qualities of self and of form (divyātmaguṇa, divya-rūpa-guṇa)? [Yet] this [daughter of mine] longs for that very sacred tuḷasī. What am I to do for this, O ladies? — thus she cries out.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கொம்புபோல்சீதைபொருட்டு இலங்கைநகர்
+அம்பெரியுய்த்தவர் தாளிணைமேலணி
+வம்பவிழ்தண்ணந்துழாய்மலர்க்கே இவள்
+நம்புமால் நான்இதற்குஎன்செய்கேன்?  நங்கைமீர்!
+
+**IAST transliteration**
+
+kompupōlcītaiporuṭṭu ilaṅkainakar
+amperiyuyttavar tāḷiṇaimēlaṇi
+vampaviḻtaṇṇantuḻāymalarkkē ivaḷ
+nampumāl nāṉitaṟkueṉceykēṉ?  naṅkaimīr!
+
+**Verse translation:** “Only the fresh, fragrant, cool tulasī blossoms upon the paired feet of him who sent the flaming arrow upon Laṅkā for Sītā, slender as a creeper!” For them she places all hope; what can I do, O women?
+
+**Commentary — introductory note:** The mother says her daughter desires the incomparable tulasī upon the feet of the emperor Daśaratha’s son, who destroyed Laṅkā for the sake of King Janaka’s daughter.
+
+**Commentary — detailed explanation:** “He sent the arrow of fire” means that he caused the arrow carrying fire to enter Laṅkā.
+</details>
 </details>

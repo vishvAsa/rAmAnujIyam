@@ -277,4 +277,11 @@ As the mothers hear this, they will naturally say “What! As the heart belongs 
 - *eRiyumAlO* – it \[the northerly breeze\] blew on her staying far away from her, so that it is not affected by her virahAgni (fire of separation); just as those who would heat the arrow and shoot from a distance.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆருக்கென் சொல்லுகே னன்னைமீர்காள்! ஆருயிரளவன்று இக்கூர் தண்வாடை, காரொக்கு மேனி நங்கண்ணன் கள்வம் கவர்ந்த அத்தனி நெஞ்சம் அவன் கணஃதே, சீருற்ற வகிற்புகை யாழ் நரம்பு பஞ்சமந் தண் பசுஞ் சாந்தணைந்து, போருற்ற வாடை தண்மல்லிகைப்பூப் புதுமணமுகந்து கொண்டெறியுமாலோ! Verse. To whom shall I tell [it], O mothers? This keen cool north wind is beyond [the measure of] my dear life [to bear]; the lone heart which our Kṛṣṇa of the cloud-hued body stole away by [his] thievery — that is with him. Joined with the fragrant aloe-smoke, the lute-string, the pañcama [note], and the cool fresh sandal-paste, the warring north wind scoops up the fresh fragrance of the cool jasmine flower and flings [it at me] — alas! Commentary. (ஆருக்கென் சொல்லுகேன்) Vanquished by his beauty and his deeds, the heart that was my companion has gone after him. The way this north wind afflicts (bādha) [me] is beyond the measure of my dear life — [and] how [so]? Joined with the
+
+fragrant aloe-smoke, the lute-string, the pañcama [note], and the cool fresh sandal-paste — [thus] taking on a battle-array (pōr-kōlam) — the warring north wind scoops up the fresh fragrance of the cool jasmine flower, which is like the flame of the doomsday fire (kālaagni-jvālā), and flings [it at me]. To whom shall I tell [it], O mothers! — [so,] with boundless affliction (niravadhika-vyasana), she cries out — so she says.
+</details>
 </details>

@@ -267,4 +267,11 @@ See nampiLLai‘s vyAkyAnam.
 - *ammAnE* – Oh sarvESvara! When a samsAri \[bound soul\] becomes a mukthAthmA \[liberated soul\], to remove his sorrow, emperumAn manifests his divine hair to him \[mukthAthmA\]. It is said “*kESava: klESa nASana:*” (kESava is the one who destroys the sorrows).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காண வாரா யென்றென்று கண்ணும் வாயும் துவர்ந்து அடியேன் நாணி நன்னாட்டலமந்தால் இரங்கி யொருநாள் நீயந்தோ!
+
+காணவாராய் கருநாயிறுதிக்கும் கருமாமாணிக்க நாள் நல் மலைபோல் சுடற்சோதி முடிசேர் சென்னியம்மானே! Verse. "Come, that I may see [you]!" — saying this again and again, my eyes and mouth parched, I your servant [put to] shame, wallowing [in grief] in this good land — take pity, and one day, alas, come that I may see you! O Lord, on whose crowned head sits a blazing radiance, [you who are] like a dark sun rising, like a fine mountain of great dark ruby! Commentary. (காணவாராய்) "Come, that I may see [you]!" — crying this again and again, my eyes and mouth parched; and when, though I suffer so, you fail to come, the people of the world call you pitiless (nirghṛṇa), and I your servant am ashamed (lajjita); when, in this rich (samṛddha) land where [others] obtain your sight, I alone, deprived of it, lie wallowing [in grief] — take pity (kṛpā) on me, and come that I may see you: [you] who are like a mountain of dark ruby whose topmost limb is graced by a knot of glossy dark curls (jājvalyamāna-nīla-alaka-bandha-bandhurauttamāṅga), of divine form all of blue radiance (nīla-jyotir-maya-divyarūpa), gleaming like the up-rising rays of a blue [gem] (udyan-nīla-gabhastimāli-vilasita), and tender as the smile of a flower (puṣpa-hāsa-sukumāra), walking [toward me] — so he says.
+</details>
 </details>

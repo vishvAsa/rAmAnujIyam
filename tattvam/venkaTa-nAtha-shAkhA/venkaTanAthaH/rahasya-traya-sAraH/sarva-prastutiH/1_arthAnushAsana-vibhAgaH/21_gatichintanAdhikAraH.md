@@ -7104,4 +7104,890 @@ que es como la sombra de un sandalia.
 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+२१. अर्चिरादिमार्गाधिकारः (विहित मार्ग — अर्चिरादि-गति का अधिकार)
+
+अर्चिरादि नामक मार्ग
+
+अग्नि (अर्चिस्), दिन का समय, शुक्ल पक्ष, उत्तरायण तथा वर्ष, तत्पश्चात् वायु, सूर्य, चन्द्र, और फिर विद्युत्, वरुण, इन्द्र, प्रजापति अथवा ब्रह्मा—इस मार्ग को उपर्युक्त क्रम से पार करके, आत्मा विरजा नदी को पार करती है; तत्पश्चात् वह आश्चर्य आता है जो शब्दों में समस्त वर्णन से परे है।
+
+इस प्रकार, हृदय में निवास करने वाले और जीव के प्रति प्रेम से परिपूर्ण भगवान् उस आत्मा के साथ प्रस्थान करते हैं जो मुक्ति की अभिलाषा करती है और जो ब्रह्मपुरी—अर्थात् स्थूल शरीर—से बाहर, ब्रह्मनाड़ी के द्वारा, जो मानो उस नगरी का मुख्य द्वार है, मस्तक की नाड़ी में प्रवेश कर चुकी है। इसमें वे उस राजा के सदृश हैं जो अपने मनोहर शिशु को गोद में लिए इधर-उधर टहलता है।
+
+जैसा अग्रलिखित पद्यों में कहा गया है—
+
+'आत्मा सूर्यमण्डल के मध्य में एक सुन्दर छिद्र से होकर निकलती है।'
+
+'आत्मा सूर्यमण्डल में एक छिद्र बनाती है, जिसकी किरणें उसके रथ को भर देती हैं।'
+
+'वह देदीप्यमान सूर्य के मण्डल के मध्य से होकर जाती है।'
+
+'भगवान् उसे सूर्य के उस मण्डल से होकर, जिसकी उष्ण किरणें अन्धकार को दूर करती हैं, एक सीढ़ी के द्वारा वैकुण्ठ तक चढ़ने में सहायता करते हैं और तत्पश्चात् उस सीढ़ी को हटा देते हैं,'
+
+—जैसा इन पद्यों में वर्णित है, भगवान् आत्मा को देवयान कहलाने वाले मार्ग पर स्थापित कर देते हैं।
+
+जैसा आळ्वार कहते हैं—
+
+'इन अमर मार्गदर्शकों के साथ, वह वैकुण्ठ पहुँचती है और संसार के इस सुन्दर कारागार को त्याग देती है।'
+
+अग्नि, दिन, शुक्ल पक्ष, उत्तरायण तथा वर्ष—ये निस्सन्देह अचेतन हैं; किन्तु इनके अधिष्ठाता देवता (अभिमानी देवता) ही यहाँ निर्दिष्ट मार्गदर्शक हैं।
+
+और अपने मार्गदर्शन के लिए निम्नलिखित के साथ, अर्थात् अर्चिस् अथवा अग्नि, दिन, शुक्ल पक्ष, उत्तरायण तथा वर्ष, वायु, सूर्य और चन्द्र तथा विद्युत्—विद्युत्, जो 'अमानव' भी कहलाती है, तथा उसके सहचर वरुण, इन्द्र और प्रजापति के साथ, आत्मा को उसके मार्ग पर सहायता मिलती है।
+
+वे स्वयं उसे ले जाते हैं—भगवान् ने कहा है—
+
+'मैं अपने भक्त का स्मरण करता हूँ और उसे परम लक्ष्य की ओर ले जाता हूँ।'
+
+मार्ग में आतिथ्य
+
+मार्ग में इन प्रत्येक प्रदेशों में, जो क्रमशः सूर्य, चन्द्र आदि के हैं, आत्मा उन समस्त आनन्दों का उपभोग करती है जिनका वर्णन भगवान् के शास्त्रों (आगमों) में विस्तारपूर्वक किया गया है।
+
+...वह लोक जो वैकुण्ठ कहलाता है? वह देदीप्यमान रूप से प्रकाशित होता है, वह सदा उन भगवान् के साथ है जो ज्ञान जैसे छह गुणों से युक्त हैं; वह उनके द्वारा कभी प्राप्त नहीं किया जा सकता जो विष्णु के प्रति अनुरक्त नहीं हैं; वह प्रकृति अथवा जड़ द्रव्य के तीन गुणों (सत्त्व, रजस् और तमस्) से रहित है।
+
+वह उन नित्यसूरियों से परिपूर्ण है जो दिन को पाँच भागों में विभक्त करते हैं और प्रत्येक के अनुरूप भगवान् की सेवा करते हैं; वह उन मुक्त आत्माओं से भी परिपूर्ण है जो नित्यसूरियों के समान हैं। उसमें दरबार-कक्ष, सभा-भवन तथा भवन हैं। वह वनों तथा उद्यानों से सुन्दर है;
+
+उसमें विस्तृत एवं गहरे कूप, सरोवर तथा कुञ्ज हैं जो उसे सुशोभित करते हैं। वह प्रकृति से उत्पन्न कष्टों से रहित है; वह देवों द्वारा स्तुति के योग्य है। वह एक साथ प्रकाशित होते दस सहस्र सूर्यों के समान देदीप्यमान है; वह शुद्ध सत्त्व से निर्मित है, जो रजस् और तमस् से अमिश्रित है। मैं उसे अपने ही नेत्रों से कब देखूँगा?
+
+तत्पश्चात् वह उस प्रदेश में पहुँचती है जिसे देखने के लिए वह दीर्घ काल से उत्सुक थी और जिसका वर्णन उपर्युक्त रूप में किया गया है।
+
+जैसे ही आत्मा इस प्रदेश में पहुँचती है, वह सूक्ष्म शरीर को त्याग देती है जो केवल यात्रा के लिए रखा गया था, न कि पूर्वकर्म के फल भोगने के लिए; वह इस सूक्ष्म शरीर को उस नौका के समान त्याग देती है जो नदी पार करने के पश्चात् बहा दी जाती है,
+
+और जब आत्मा विरजा नदी को पार कर लेती है, तब भगवान् आत्मा को एक ऐसा शरीर प्रदान करते हैं जो अप्राकृत (इन्द्रियातीत) है और जड़ द्रव्य अथवा प्रकृति से निर्मित नहीं;
+
+उसे ऐरम्मदीय नामक सरोवर तक पहुँचने में सहायता मिलती है,
+
+और तत्पश्चात् सोमसवन नामक अश्वत्थ वृक्ष के निकट जाने में,
+
+और तब पाँच सौ दिव्य अप्सराएँ उसका स्वागत मालाओं, अनुलेपनों, सुगन्धित चूर्णों, वस्त्रों तथा आभूषणों के साथ करती हैं।
+
+तब वे उसे ब्रह्म के अनुरूप अलंकरणों से सुसज्जित करती हैं,
+
+और ब्रह्म की सुगन्धियाँ, रस तथा तेज उसमें प्रविष्ट कराए जाते हैं।
+
+तब उसका स्वागत नित्यसूरि करते हैं। जैसा आळ्वार कहते हैं—
+
+'अपने मस्तकों पर मुकुट धारण किए नित्यसूरि इन आत्माओं का स्वागत करने के लिए समूहों में आते हैं, जो पीढ़ी-दर-पीढ़ी गोविन्द के सेवकों के रूप में आदृत हैं। वे आत्मा को उस ऊँची दीवारों वाले गोपुर तक ले जाते हैं जो ध्वजाओं से सुशोभित है।'
+
+तब आत्मा को उस प्रवेश-द्वार तक ले जाया जाता है जहाँ द्वारों की रक्षा इन्द्र तथा प्रजापति नामक द्वारपाल करते हैं,
+
+और जैसा 10.9.9 से आरम्भ होने वाले तीन पद्यों में वर्णित है—
+
+'जैसे ही वे (मुक्त) द्वार पर पहुँचते हैं, नित्यसूरि द्वारपाल कहते हैं—"भगवान् के भक्त हमारे स्वामी हैं। अतएव कृपया हमारे धाम में प्रवेश कीजिए।" वहाँ स्थित सूरियों ने पृथ्वी से आने वाली इन मुक्त आत्माओं को प्रदान किए गए आशीर्वाद पर आश्चर्य किया। उन्होंने इसे अपना ही सौभाग्य माना कि ये आत्माएँ वैकुण्ठ में प्रविष्ट हुईं, और उनके चरण धोए, और सुन्दर स्त्रियों ने उनका स्वागत धन-सम्पदा, सुगन्धित चूर्ण, पूर्णकुम्भ तथा दीप के साथ किया। तत्पश्चात् ये आत्माएँ नित्यसूरियों के साथ सर्वदा निवास करती हुईं अनन्त आनन्दों का उपभोग करने लगीं।'
+
+(आत्मा) राजा के योग्य अप्राकृत (इन्द्रियातीत) सम्मान प्राप्त करती है।
+
+तत्पश्चात् आत्मा को आनन्दमय नामक रत्नजटित मण्डप में स्थित उस मनोहर सभा में ले जाया जाता है।
+
+जैसा इन श्लोकों में कहा गया है—
+
+'मैं नहीं जानता कि मैंने इस प्रकृति के अधीन रहकर, उसके वश में, कितना समय व्यर्थ बिताया है। मैं इस प्रकृति के साथ कैसे सम्बद्ध रह सकता हूँ, जो देवों के उत्तम रूप अथवा शरीर, मनुष्यों के मध्यम रूप अथवा शरीर, और नरक के कष्टों का अनुभव करने वाले नीच रूप अथवा शरीर धारण कराती है? मैं उससे प्रस्थान करूँगा और उसके साथ समस्त सम्बन्ध त्याग दूँगा, और उन भगवान् को प्राप्त करूँगा जो समस्त दोषों से रहित हैं। मैं उनके साथ एक हो जाऊँगा और इस अचेतन प्रकृति के साथ एक नहीं रहूँगा। यही उचित है कि मैं उनके साथ एक होऊँ, न कि इस प्रकृति के साथ,'
+
+और—
+
+'मैं अपने नेत्रों से केशव को कब देखूँगा, जो मेघ के समान श्याम हैं, जिनके नेत्र आयत हैं और जो उद्यानों में लक्ष्मी के साथ क्रीड़ा कर रहे हैं?'
+
+और—
+
+'हम सब श्रीराम को कब देखेंगे, जिनका वर्ण मेघ के समान श्याम है और जिनकी भुजाएँ लम्बी हैं, वे राम जो सत्त्व में दृढ़ता से स्थित हैं, जिन्होंने उनकी रक्षा का दृढ़ व्रत लिया है जो उनकी सहायता चाहते हैं, और जो जगत् के शोक को दूर करने पर उद्यत हैं? जैसे उदित होता सूर्य सम्पूर्ण जगत् के अन्धकार को दूर कर देता है, वैसे ही श्रीराम, जिस क्षण हम उन्हें देखेंगे, हमारे समस्त शोक को दूर कर देंगे।'
+
+—जैसा इन श्लोकों में कहा गया है, भगवान् मुक्त को अपना आनन्दमय रूप प्रकट करते हैं जिससे वह अपने समस्त शोकों से मुक्त हो जाए,
+
+उसे आठ महान् गुणों-सहित अपने स्वरूप को प्राप्त करने में समर्थ बनाते हैं—पाप से मुक्ति, वृद्धावस्था का अभाव, मृत्यु का अभाव, शोक का अभाव, क्षुधा का अभाव, तृषा का अभाव, समस्त अभिलषित वस्तुओं का होना (सत्यकाम), तथा ऐसा संकल्प जिसमें कोई विघ्न न आए (सत्यसंकल्प),
+
+उसे अपने चरणों में ले लेते हैं,
+
+और अपने साथ सायुज्य के द्वारा—जिसका अर्थ है समान भोग—उसे अपने उन नित्य सेवकों (नित्यसूरियों) के मध्य स्थापित कर देते हैं जो नित्य आनन्द का उपभोग करते हैं और जो अब से उसी वर्ग के हैं जिस वर्ग का वह है।
+
+तब भगवान् उसे उन समस्त सेवाओं के प्रदान का आशीर्वाद देते हैं जो उसके द्वारा अभिलषित थीं और जो उन्हें प्रिय हैं—पहले ही समस्त विघ्नों को दूर करके और उसे अपने स्वरूप को अभिव्यक्त रूप में, तथा स्थान, काल एवं परिस्थिति की किसी सीमा के बिना, प्राप्त करने में समर्थ बनाकर—जिससे ये सेवाएँ तब तक बनी रहें जब तक उसकी आत्मा बनी रहती है।
+
+ठीक उसी प्रकार जैसे वे उन सूरियों के साथ व्यवहार करते हैं, जो नित्य रूप से समस्त दोषों से मुक्त हैं और जो परस्पर तथा भगवान् के साथ समवयस्क मित्रों के समान हैं। भगवान् उस मुक्त का, जो अभी-अभी पहुँचा है, आलिंगन करते हैं और उसके साथ तनिक भी भेद के बिना व्यवहार करते हैं।
+
+जैसा आळवन्दार ने अपने स्तोत्र में और श्रीरामानुज ने अपने वैकुण्ठगद्य में अभिलषित किया। स्तोत्र तथा गद्य में श्रीआळवन्दार और श्रीरामानुज, मानो, यह पुकार उठते हैं—
+
+'मैं वैकुण्ठ कब जाऊँगा और भगवान् को साक्षात् देखूँगा और उनका अनुरक्त एवं नित्य सेवक बनूँगा?'
+
+भगवान् अपने इस नित्य सेवक द्वारा भोगे जाने वाले आनन्द पर अत्यधिक आनन्दित होते हैं, जो उनके प्रति दृढ़ एवं अनन्य रूप से अनुरक्त है और जिसने वह उच्च पद प्राप्त कर लिया है।
+
+अर्चिरादि मोक्ष अथवा वैकुण्ठ का एकमात्र मार्ग नहीं है; अन्य मार्ग भी हैं
+
+मधुविद्या जैसी उन उपासनाओं के समान, जो वसुओं जैसे पदों को प्राप्त करने के पश्चात् मोक्ष-प्राप्ति के साधन हैं,
+
+'सत्त्व का शुद्ध गुण आत्मा को अनिरुद्ध के रूप वाले नारायण की प्राप्ति कराता है। अनिरुद्ध के शुद्ध स्वभाव वाले भगवान् उसे स्वयं परम वासुदेव (परवासुदेव) की ओर ले जाते हैं,'
+
+और पुनः—
+
+'हे ब्राह्मणश्रेष्ठ! जान लो कि यह सत्य है। जो पुण्य और पाप से मुक्त हो चुके हैं, जो उस कर्म से रहित हैं जो संसार की अग्नि को प्रज्वलित करने वाले ईंधन के समान है, और जो विष्णु के लोक की ओर जाने वाले मार्ग पर चलते हैं—उनके लिए—सूर्य, जो सम्पूर्ण जगत् के अन्धकार को दूर करते हैं, द्वार कहे जाते हैं। यह जगत् सूर्य द्वारा धारित है। अपने भौतिक शरीर के सूर्य द्वारा भस्म हो जाने पर, वे अदृश्य हो जाते हैं, क्योंकि उनके कोई शरीर नहीं रहते और वे अणु-परिमाण आत्मा के स्वरूप के होते हैं। तब वे अनिरुद्ध देव में प्रवेश करते हैं। कुछ काल तक अनिरुद्ध के शरीर में रहकर, और उसे छोड़कर, वे प्रद्युम्न को प्राप्त होते हैं, और अब केवल मन के रूप में रहते हैं। प्रद्युम्न को छोड़कर, वे संकर्षण में प्रवेश करते हैं, जो जीवों के अधिष्ठाता देवता (अभिमानी देवता) हैं। उनके साथ वे भी आगे बढ़ते हैं जिन्होंने ज्ञानयोग तथा कर्मयोग किया है। तीन गुणों—सत्त्व, रजस् और तमस्—से मुक्त होकर, वे परमेश्वर में प्रवेश करते हैं, जो सबके आवास हैं, जो आत्मा के भीतर निवास करते हैं और जो समस्त दोषों से रहित हैं। जान लो कि वासुदेव समस्त वास के आवास हैं और वे, वस्तुतः, सबमें अन्तर्यामी के रूप में व्याप्त हैं। जिन्होंने अपने को आध्यात्मिक अनुशासनों के अधीन किया है, जिनका अपनी इन्द्रियों पर पूर्ण नियन्त्रण है और जिन्होंने चित्त की शान्ति प्राप्त कर ली है, वे वासुदेव में प्रवेश करते हैं, उन्हें ही एकमात्र प्राप्तव्य मानकर।'
+
+मधुविद्या के समान, तथा महाभारत से उद्धृत इन वचनों में, यह भी कहा गया है कि मुक्तों के लिए एक अन्य मार्ग भी है।
+
+'वे यहाँ से श्वेतद्वीप को जाते हैं, और उन हरि को प्राप्त होते हैं जिनका रूप विश्व है। तत्पश्चात् वे क्षीरसागर में स्थित अनिरुद्ध के रूप वाले हरि को प्राप्त होते हैं। वहाँ से वे प्रद्युम्न को जाते हैं, जो ब्रह्मा तथा अन्य समस्त के स्वामी हैं। तत्पश्चात् वे संकर्षण, नित्य भगवान्, की ओर बढ़ते हैं। जो ब्रह्म के आनन्द को सर्वदा पाना चाहते हैं, जिन्होंने भगवान् के प्रति दृढ़ एवं अनन्य भक्ति में सफलता प्राप्त कर ली है, और जो दिन के पाँच भिन्न-भिन्न कालों में भगवान् की उपासना करते हैं—उनके लिए यह मोक्ष की ओर ले जाने वाला एक अन्य मार्ग है।'
+
+—और जयत्संहिता से उद्धृत इन वचनों में (कहा गया है)।
+
+श्रीभाष्य में पाञ्चरात्र को समर्पित प्रकरण में यह भी कहा गया है कि—
+
+'जो मुक्ति प्राप्त करते हैं, वे अवतार-रूप (विभव) की उपासना का त्याग करते हैं, वहाँ से व्यूह की उपासना की ओर बढ़ते हैं, और अन्ततः व्यूह की उपासना के पश्चात्, वासुदेव कहलाने वाले परमेश्वर को प्राप्त करते हैं।'
+
+ये विशेष मामलों पर लागू होते हैं, जैसे क्रममुक्ति (क्रम से मुक्ति)।
+
+इसी प्रकार, जो सत्यलोक—ब्रह्मा के लोक—में कुछ काल रहने के पश्चात् मुक्ति प्राप्त करते हैं, उनके लिए कुछ विशिष्ट मार्ग निर्धारित किए गए हैं।
+
+ये भी मुक्ति प्राप्त करने वालों के कुछ विशिष्ट वर्गों को निर्दिष्ट करते हैं।
+
+मुक्ति के मार्गों के इन भेदों का वर्णन करना, जो भिन्न-भिन्न आत्माओं के लिए भिन्न-भिन्न हैं, हमारा प्रयोजन नहीं है, क्योंकि उनका ज्ञान केवल तत्तद् अधिकारियों के लिए ही विहित है।
+
+मार्ग का ध्यान—प्रपन्न के लिए उपयोगी
+
+जिस मनुष्य ने भक्ति अथवा उपासना को अपना उपाय बनाया है, उसके लिए मुक्ति के मार्ग का ध्यान प्रतिदिन किए जाने वाले अंग के रूप में विहित है। किन्तु जिस मनुष्य ने प्रपत्ति को साधन बनाया है, उसके लिए ऐसी कोई आवश्यकता नहीं है।
+
+तथापि, इस उपाय को ग्रहण करते समय, चूँकि उसे यह जानना चाहिए कि उसका लक्ष्य क्या है, जिससे वह उपाय ग्रहण करने के योग्य हो, अतएव यह ध्यान परम लक्ष्य का स्मरण करने में सहायक हो सकता है।
+
+यह स्वयं में साध्य बन जाता है, क्योंकि यह इस ज्ञान से एक तीव्र आनन्द उत्पन्न करता है कि प्रपत्ति के समय जिस परम लक्ष्य की याचना की गई थी, वह शीघ्र ही प्राप्त होगा। इस दृष्टि से यह आगामी विवाह से पूर्व दिन गिनने के समान है।
+
+प्रपन्न मार्ग के केवल सामान्य ज्ञान से भी अभिलषित वस्तु प्राप्त कर लेगा, यद्यपि उसे उसका विस्तृत विवरण ज्ञात न हो।
+
+मुक्ति के मार्ग के इस ध्यान का, सीता की अवस्था एक उदाहरण है, जिनके विषय में कहा गया है—
+
+'ऐसा प्रतीत होता था मानो सीता अपने मन के रथ में, जो उनकी अभिलाषाओं-रूपी वेगवान् अश्वों द्वारा खींचा जा रहा था, राजाओं में श्रेष्ठ श्रीराम की ओर बढ़ रही हों—वे राम जो अपने उस स्वभाव के प्रति सचेत थे जो सदा उनकी रक्षा पर आग्रह करता था जो उनकी सहायता चाहते थे।'
+
+अग्नि, दिन का समय, शुक्ल पक्ष, उत्तरायण, वर्ष, बीच में वायु, सूर्य, चन्द्र, विद्युत्, वरुण, देवों के राजा शासकत्व-सूचक छत्र सहित इन्द्र, तथा प्रजापति—इनके द्वारा मुक्त की आत्मा मार्ग में आनन्दों के साथ आतिथ्य पाती है और तत्पश्चात् वह आनन्द के धाम में प्रवेश करती है।
+
+पितरों के मार्ग—धूम के मार्ग—पर स्वर्ग को बारम्बार आरोहण और पृथ्वी को पुनः अवरोहण से हम क्लान्त हो जाते हैं, जैसे रहट (जल-चक्र) के घूमने से कूप में ऊपर-नीचे जाता हुआ जल-घट। इसी प्रकार नरक के मार्ग पर निरन्तर आवागमन से भी हम क्लान्त हो जाते हैं। अतएव हरि अर्चिस् के देदीप्यमान मार्ग पर विविध देवताओं से हम क्लान्तों का आतिथ्य कराते हैं और अन्ततः हमें, मानो, अपनी छाया में—जो चन्दन-वृक्ष की छाया के समान है—रखकर आनन्द प्रदान करते हैं।
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Twenty-first Adhikāra: Contemplation of the Path (*Gati-cintanādhikāra*)**
+
+श्रियै नमः। श्रीनिवासाय नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः॥
+
+Obeisance to Śrī, to Śrīnivāsa, to Śrī Rāmānuja, and to Śrī Nigamānta Mahādeśika.
+
+The following verse by the revered Deśika introduces the subject. Its first line is imperfectly preserved in the scan:
+
+> ज्वलन-दिनस-ज्योत्स्नापक्षोत्तरायण-वत्सरा[न्] …  
+> पवन-तपन-प्रालेयांशू[न्] अथाचिरद्युतिम् …  
+> जलधरपतिं देवानधीशं प्रजापतिमागतः …  
+> तरति विरजां … वाचः … परमद्भुतम्॥
+
+[Reading uncertain: portions of the metrical Sanskrit are indistinct; the following word-by-word explanation establishes its intended sequence and sense, but not the precise letters of every pāda.] The surrendered traveller encounters, in their order, the presiding deities of fire, day, the bright fortnight, the northern course of the sun, the year, wind, sun, moon, lightning, Varuṇa, Indra, and Prajāpati. He crosses Virajā and reaches the astonishing transcendental realm, whose excellence speech cannot describe.
+
+**Introduction.** In the preceding adhikāra the acts accomplished while the surrendered person still remains in the body, preparing him for his journey to divine Vaikuṇṭha, were explained. The present adhikāra teaches which path he takes to the supreme abode after relinquishing his gross body, who escorts him along it, and the hospitality and honour he receives from them. It is called the path beginning with flame (*arcirādi-mārga*), or the path of the gods (*devayāna*); in the Gītā it is called the bright path (*śukla-gati*). Beginning with fire, twelve presiding deities, appointed by the Lord, attend him. They are known as the *ātivāhika* deities, those who convey the traveller onward. Since this section sets out the way in which the surrendered person recalls both the honours to be bestowed upon him and the route he is to follow, it is called the *Gati-cintanādhikāra*. Bhāradvāja Śrīnivāsācārya, the commentator of the *Sāraprakāśikā*, alone calls it *Gati-viśeṣādhikāra*, the chapter on the particular path. The title *Gati-cintanādhikāra* occurs in the four other commentaries mentioned here: Śrībhāṣya Śrīnivāsācārya's *Sāradīpikā*, Śrī Nṛgopāla Mahādeśika's *Uttara-sārāsvādinī* [the personal name and title are uncertain in the scan], Śrīśaila Śrīnivāsācārya's *Sāravivaraṇa*, and Śrī Parakāla Saṃyamīndra's *Sūtraprakāśikā* [Reading uncertain: the exact spelling of two commentary titles].
+
+**Word by word.** *Jvalana* means fire; *dinasa*, day; *jyotsnā-pakṣa*, the fortnight illuminated by moonlight, namely the bright fortnight; *uttarāyaṇa*, the sun's northern passage; *vatsara*, the year. *Pavana* means wind; *tapana*, the sun; *prāleyāṃśu*, the cold-rayed moon. *Kramāt* means successively, in the sequence just stated. *Acira-dyuti* means the brilliance that appears for an instant, lightning. *Jaladhara-pati* is Varuṇa, lord of the clouds; *devādhīśa* is Indra, lord of the gods; *prajāpati* is Brahmā. *Āgataḥ* describes the traveller as received and welcomed by these beings. *Virajā* is the river of that name; *tarati* means that he crosses it. *Tataḥ param* means on its farther bank, or after entering, bathing in, and crossing that river. *Adbhutam* means marvellous beyond imagining, referring to divine Vaikuṇṭha; *vācaḥ dūre* means beyond the reach of speech. The verb “is” may be supplied: that realm is beyond any possible description of its greatness. Alternatively, “beyond speech” may qualify the wondrous Supreme Being himself, and the verb “crosses/reaches” may be understood in the extended sense “attains.” Thus he is guided and honoured by these presiding deities, crosses Virajā, and reaches wondrous Vaikuṇṭha.
+
+**Purport.** Having entered the Suṣumṇā or upward-leading channel and abandoned the gross body, the prapanna is to traverse the path beginning with flame. Each of the twelve appointed conveying deities comes to welcome him, treats him with distinction, accompanies him as far as his own territorial limit, and hands him over to the next. This path is for surrendered persons; it is not the path of those who are destined to be reborn. Such persons depart through one or another of the remaining hundred channels according to the Lord's resolve, and follow the route beginning with smoke. Its stages are explained in the Chāndogya and other Upaniṣads, and need not be set out in the present discussion.
+
+A question arises whether every prapanna has this same bright road or whether there are several roads. By the aphorism beginning **अर्चिरादिना तत्प्रथितेः** [Conjectural restoration of a damaged quotation], Vyāsa establishes that the highway beginning with flame is one and the same for all who attain Brahman. Other routes may be described in Purāṇic works; nevertheless the revealed texts teach the path beginning with flame. That is why the prapannas have one common path.
+
+There is a second point to understand. Are these twelve deities stationed at their several places merely to indicate a road, like someone who gives directions to a newly arrived traveller? No. They have been commanded by the Lord of Śrī to conduct the travellers to divine Vaikuṇṭha; they themselves approach the prapannas, receive them with respect, and lead them up to their own boundary. At that point the deity next in succession comes forward to receive them. The aphorism **आतिवाहिकास्तल्लिङ्गात्**—“They are conducting deities, as indicated by the signs in the text”—establishes this. The very word *ātivāhika* indicates conveyance from one stage to the next. Since revelation says of the lightning-associated, nonhuman guide, **स एनान् ब्रह्म गमयति**—“He leads them to Brahman”—that guide brings them to the Supreme. Varuṇa, Indra and Prajāpati, who follow the lightning stage, assist and honour the traveller and are also counted among these deities.
+
+A third matter is the order of these conducting deities: which comes first and which follows it? The principal revelations used to determine their order are the following.
+
+The Chāndogya says:
+
+> अथ यद्यस्मिञ्छव्यं कुर्वन्ति यदि च न … अर्चिषमभिसम्भवन्ति । अर्चिषोऽहरह्न आपूर्यमाणपक्षम् … आपूर्यमाणपक्षाद्यान्षण्मासानुदङ्ङादित्य एति … मासेभ्यः संवत्सरम् … आदित्याच्चन्द्रमसं चन्द्रमसो विद्युतम् । तत्पुरुषोऽमानवः । स एनान् ब्रह्म गमयति । एष देवपथो ब्रह्मपथः । एतेन प्रतिपद्यमाना इमं मानवमावर्तं नावर्तन्ते॥
+
+[Reading uncertain: this is a cautiously normalized outline of the damaged Sanskrit quotation; its sequence is explained immediately below.] Whether their sons perform funeral rites or do not, the knowers of Brahman reach, first, flame—that is, its presiding conveying deity, who comes forward, honours the person, and conducts him. From flame they go to the presiding deity of day, thence to that of the bright fortnight, thence the northern course of the sun, and from there to the presiding deity of the year; afterwards they encounter the sun, the moon, and lightning. The nonhuman person associated with lightning shows the knower of Brahman the way and conducts him to the Supreme Brahman. This is the *devayāna*, the road of the gods, and this is the route along which the successive deities conduct him to their respective boundaries. Those who traverse it do not return to the cycle of human and other bodies, and thus to repeated birth and death, like a revolving water-wheel. Only some of the twelve stages are directly specified here; others are omitted.
+
+Similarly the Kauṣītaki says:
+
+> स एतं देवयानं पन्थानमापद्याग्निलोकमागच्छति, स वायुलोकं, स वरुणलोकं, स आदित्यलोकं, स इन्द्रलोकं, स प्रजापतिलोकम्॥
+
+[Reading uncertain: quotation normalized from its Kannada-script transcription.] The knower of Brahman takes the divine road and goes through the worlds of fire, wind, Varuṇa, the sun, Indra, and Prajāpati, ultimately attaining the realm of the Supreme Brahman, Vaikuṇṭha. In this account, after fire, the day, bright fortnight and northern course are not mentioned, but wind, Varuṇa, sun, Indra and four-faced Brahmā are. This is like a person describing a route that contains twelve towns but naming only a few of them. The Upaniṣad is not thereby prescribing a different road.
+
+Again, the Bṛhadāraṇyaka, in the context of the knowledge of the five fires, states:
+
+> ये चेमेऽरण्ये श्रद्धां सत्यमुपासते तेऽर्चिषमभिसम्भवन्ति … अह्न आपूर्यमाणपक्षम् … षण्मासानुदङ्ङादित्य एति … देवलोकम् … आदित्यं … वैद्युतम् । वैद्युतात्पुरुषोऽमानवः स एत्य ब्रह्मलोकान्गमयति॥
+
+[Reading uncertain: this is an outline of the transmitted quotation, with ellipses where the text is lost.] The five fires spoken of here are the heavenly world, the rain-bearing cloud, the earth, man and woman. Those who know the living self's passage in relation to faith or the oblation, rain, food and seed through these five fires, and know the Supreme Brahman as its inner self, are the knowers of the five fires. Others dwell in the forest and, with faith, contemplate the Supreme Self designated by the word “Truth.” Both groups eventually encounter the presiding deity of flame; thereafter come day, the bright fortnight, the northern course, wind, sun and moon, until the nonhuman guide associated with lightning leads them to the Supreme Brahman. Here too certain members of the sequence are named and others left unmentioned.
+
+Because the texts name differing portions of the route, a variety of prima facie objections arise concerning the exact succession. These are rejected and the conclusion is established in the third pāda of the fourth chapter of the Śrībhāṣya. Following that settlement, Svāmī Nigamānta Deśika presents the order in the introductory verse here. The same order can be seen in the verse of the *Paramārtha-stuti* composed by Śrī Vātsyavarada Deśika, quoted next. The scan damages much of this Sanskrit verse; its readable constituents explicitly name flame, day, the bright fortnight, the sun's northern course, the year, wind, sun, moon, lightning, Varuṇa, Indra and the creator, and mention bathing in Virajā before reaching eternal Vaikuṇṭha. Its concluding words describe attaining union with the Supreme Brahman, sharing enjoyment with Him, and no longer having the obligations of an embodied person. [Reading uncertain: the actual Sanskrit is not reproduced in full because its transmitted letters cannot be established from this image.] Another mnemonic verse, also quoted here, enumerates the same stages:
+
+> अर्चिरहः सितपक्षानुदगयनाब्दमरुदर्केन्दून् ।  
+> … वैद्युतवरुणेन्द्रप्रजापतीन् आतिवाहिकान् …॥
+
+[Reading uncertain: incomplete transcription.] Its meaning is that fire, day, the bright half of the month, northern passage, year, wind, sun, moon, lightning, Varuṇa, Indra and Prajāpati constitute the series of twelve conveying deities. The surrendered person leaves the gross body still associated with the subtle body, the vital breath and the senses. Where is this subtle body made of matter finally abandoned? The explanation below answers: through immersion in the river Virajā. Until that point it accompanies the soul.
+
+**The route beginning with flame and its guides**
+
+A lengthy original Tamil sentence now sets out the journey. Before explaining the expression “sets out,” the author brings together the sense of the preceding chapter by an illustration:
+
+> இப்படி மூர்த்தந்ய நாடியிலே பிரவேசிதனான முமுக்ஷுவை, ஸ்தூல சரீரமாகிற பிரஹ்மபுரத்தினின்றும், பிரஹ்மநாடியாகிற தலைவாசலாலே, வத்ஸலனான ஹார்தன், வார்த்தை சொல்லக் கற்கிற முகவச்யனான ராஜகுமாரனை ராஜா எடுத்துக்கொண்டு உலாவினாற்போலே கொண்டு புறப்பட்டு …
+
+[Conjectural restoration: Tamil quotation rendered from its Kannada-script transcription; *mūrtdhanya* and certain participles are doubtful.] “In this manner the Lord dwelling within the heart, who cherishes the aspirant for liberation entering the upward channel, takes him out of the gross body, which is called the city of Brahman, by the principal doorway called the Brahma-channel. He takes him out as a king lovingly carries about a little prince whose tender first words and enchanting face win over his father.”
+
+The expression “in this manner” refers to the preceding account. *Mūrdhanya-nāḍiyile* means “in the channel leading upward through the head, situated in the region of the heart”—the one special channel, distinguished from the other hundred. *Praveśitanāna* means “having been made to enter”; *mumukṣuvai* refers here to the prapanna, the person desirous of liberation; and *brahmapurattin ninṛum* means “from the gross body, known in scripture as the city of Brahman.” *Brahmanāḍiyākiṟa talai-vācalāle* means “through the principal gateway called the Brahma-channel.” *Vatsalanāna hārdan* means the Supreme Lord resident in the cavity of the heart, filled with a special father's love for that prapanna. This Lord is the subject governing all the verbs that follow. The traveller has remained separated from Him for so long; now, having sought refuge, he comes home. The Lord's fatherly love prompts Him to perform—or have His attendants perform—each subsequent favour.
+
+The original Tamil passage uses an extended series of verbs: bringing forth, revealing the road, conducting, giving experiences, sending onward, drawing near, giving, joining, bringing close, receiving face to face, adorning, making enter, immersing, making see, causing the appropriate service to be performed, making enter, showing, taking, seating, and permitting to remain. [Reading uncertain: certain closely related verbs in the Kannada-script transcript are indistinct; the following explanations clarify them where possible.] The subject of all these is the Lord who dwells in the heart. The little prince is *vārttai colla kaṟkiṟa*, just learning to speak and uttering charming words. He is *mukha-vaśyana*, one whose lovely face captivates both the king and everyone who looks upon him. *Rājā eṭuttukkoṇṭu ulāvinār pōlē* describes how the royal father picks up the child and carries him around in loving delight. Just so the Lord lovingly brings out His recovered child.
+
+The upward channel and the Brahma-channel should not be understood as two different channels. The author explains why this one passage is called *mūrdhanya*, “leading to the crown,” why the gross body is called *brahmapura*, “the city of Brahman,” and why the channel may be regarded as the grand gateway leading towards the Supreme. When a devoted servant of the Lord who has taken refuge at His lotus feet arrives for the first time at His own city, divine Vaikuṇṭha, it is fitting to give him an honourable welcome and bring him into the palace. It is therefore fitting to picture the Lord standing at the grand entrance, the Brahma-channel, and commissioning His attendants, the conveying deities, to escort the returning soul to Vaikuṇṭha.
+
+There is another possible understanding. The Lord has been abiding in the minute chamber of the surrendered soul's heart within the gross body. Now that the gross body is to become a corpse, there is no reason for Him to remain there in that particular fashion. He may be understood to go out together with His beloved companion, illuminating the grand gateway that is the Brahma-channel and causing the soul to enter it. This is another reason for the expression “principal doorway.” Or the intention may be to teach that there is one common bright road for all prapannas, as stated by the aphorism that declares the single route beginning with flame; this is the sole principal doorway of access to that highway. Why has the gross body been called the city of Brahman? Because the scripture, in its teaching of the small space within the heart, says:
+
+> अथ यदिदमस्मिन् ब्रह्मपुरे दहरं पुण्डरीकं वेश्म …
+
+“Now, within this city of Brahman is the small lotus-shaped dwelling …” That revealed usage supplies the name. One may wonder how the Lord, immeasurably supreme through His eight qualities, glory and sovereignty, could render such affectionate service to an individual lodged in an inferior body. The adjective *vatsala* dispels the doubt. A cow has an exceptional affection for its calf even when the calf is covered with dirt; likewise the Lord loves the soul that has sought Him, without dwelling on its faults. The text begins a Sanskrit comparison about the cow giving milk out of affection for its calf:
+
+> यथैव धेनुः स्नेहाद्वत्से वत्सला …
+
+[Reading uncertain: remaining words lost in the scan.] Just as the mother cow, overflowing with tenderness for the calf, yields her milk, the Lord, moved by a boundless paternal tenderness for this individual soul, pours out the series of benefactions that follow. As the cow pours milk, He showers nectar upon the soul.
+
+This recalls the illustration used in the introductory portion of the work. At that time the prince was separated from his royal father while he was still too small even to speak. The present illustration takes up the story at the point when he has acquired a few words and returns through the favour of the supreme preceptor. Earlier he had been wholly without knowledge. Now the teachers, like nurses who tend a child, have imparted the first elements of understanding and taught him a word or two. The king, seeing this charming child, endowed with the eight qualities resembling his own and now beginning to speak, delights in him and takes him up in his arms. In exactly this way the Lord honours the individual Himself, commissions His servants to welcome and escort him, and then establishes him in His own palace to experience endless joy uninterruptedly.
+
+The passage next turns from the image of the father and son to the actual bright path and cites four divine utterances of the Āḻvārs concerning passage through the solar orb. The first speaks of proceeding through the exact centre of the enduring disk of the sun with its fierce rays; the second of piercing and entering the orb of the sun whose rays fill the ten directions; the third of entering the middle of the fierce solar disk; and the fourth of being raised through the middle of the burning solar orb that dispels darkness, then placed beyond it, with the ladder of return removed. The Kannada-script transcription of the four Tamil verses is damaged; their securely legible pieces are:
+
+> … கடுங்கதிரோன் மண்டலத்தின் நன்னடுவுள் … போய் …  
+> தேரார் … கதிரோன் மண்டலத்தைக் கீண்டு புக்கு …  
+> சண்ட மண்டலத்தினூடு சென்று …  
+> இருள் அகற்றும் எரிகதிரோன் மண்டலத்தின் ஊடு ஏற்றி வைத்து ஏணியை நீக்கி …
+
+[Reading uncertain: these are surviving phrases normalized to Tamil script, not a claimed reconstruction of the four complete original verses.] In the first citation, *mannum* conveys enduring or abiding, *kaḍum* means intense, *kadirōn* is the sun with his rays, *maṇḍalam* his orb, *nannaḍuvuḷ* its very centre, and *annadōr* such a surpassing or singular one; *pōy* means having gone. The intended meaning is that the soul following the route beginning with flame reaches the solar disk, receives the hospitality of the presiding sun-deity, and departs through an opening indicated by that deity. The Bṛhadāraṇyaka is cited to this effect:
+
+> स आदित्यमागच्छति । तस्मै स तत्र विजिहीते यथाम्बरस्य खम् । तेन स ऊर्ध्व आक्रमते॥
+
+[Reading uncertain: the damaged Sanskrit is normalized according to the Kannada explanation.] The knower of Brahman reaches the world of the sun from the world of wind; the sun opens for him a passage, compared to the hole in a particular musical instrument called *ambara*, and he passes upward through it. That, the commentator explains, is the intended sense of the first Tamil citation.
+
+In the second utterance *tēr ār* refers to one who possesses or fills the chariot, *nikka* to filling or pervading, *kadirōn* to the sun with his rays, and *maṇḍalattai kīṇḍu pukku* to penetrating and entering his disk. The expressions **मण्डलं भित्त्वा** and **आदित्यं भिनत्ति**—“having pierced the orb” and “he passes through the sun”—describe the same stage. “Piercing” means proceeding through the aperture that the sun-deity discloses. In the third quotation *caṇḍa maṇḍalattin* signifies the orb with fierce or scorching rays, which those who are not prapannas cannot approach on this particular route; *ūḍu cenṟu* means going through its middle. The fourth says that the Lord makes the traveller pass through the middle of the radiantly burning sun that drives away darkness, takes him as far as divine Vaikuṇṭha, establishes him there, and then removes the “ladder” by which he might fall back into saṃsāra. Its meaning is that he will never return from that place.
+
+The Tamil exposition therefore speaks of the Lord “showing the route” (*vaḻippaḍutti*) upon the path called *devayāna*, *arcirādi*, *brahmapatha*, and the bright way. One of the Āḻvār's verses says that the gods ascend with him and that the cruel prison of birth is broken open as he crosses Virajā. The words *avarōḍu* and *cenṟu* indicate his proceeding in the company of the guides; *tan piṟavikaḷiṉ ciṟai* signifies the imprisoning chain of births; and *aṟuvar* indicates its severing, which is understood here to involve casting off the subtle body. At the conclusion of the ten verses of the *Tiruvāymoḻi* cited here, Nammāḻvār praises the Lord of Śrī who churned the auspicious milk ocean where the gods find refuge, and speaks of those who learn the ten verses, rich in the relish of word and meaning and constituting his verbal service. Those practitioners, according to the commentator's understanding, are honoured by the conveying deities, cast away the subtle body that binds them to birth when they reach Virajā, and escape the prison. [Reading uncertain: the original concluding Tamil verse is substantially damaged and is not reproduced as a complete verse.]
+
+The Tamil then enumerates the welcoming guides by name: flame or Agni, day, the bright half of the month (*pūrva-pakṣa* in the transcription), the northern course, year, wind, sun, moon, lightning, and Varuṇa, Indra and Prajāpati assisting the lightning-associated guide. These are the *vaḻinaḍattum mutalikaḷ*, the wise appointed guides who receive a traveller and lead him forward. The Lord Himself remains the principal director, according to the cited Varāha Purāṇa saying:
+
+> अहं स्मरामि मद्भक्तं नयामि परमां गतिम्॥
+
+“I remember My devotee and lead him to the highest destination.” In context the Lord brings about the remembrance appropriate to the time of departure and assures the devotee of the highest journey. Thus *tān pradhānanāy naḍatti* means “He Himself, acting as principal guide, conducts him.” *Avvarō ellaihaḷil* means at all the boundaries of the twelve deities. The Lord also makes the prapanna enjoy there the varieties of delightful experience described at length in the Bhagavat-śāstras, including the Pāñcarātra scriptures. The list, then, establishes not only the number and names of the twelve guides but also how each receives and escorts the newcomer until his assigned boundary, how lightning's nonhuman guide takes him all the way to the Supreme, how the subsequent three gods assist, how the traveller enjoys hospitality and delights upon the way, and how the Supreme Lord is the chief cause of all these arrangements.
+
+The commentator adds that there are authoritative statements in the Bhagavat-śāstras attesting such honours. A Sanskrit passage is quoted as beginning:
+
+> अथैनममरास्तत्र सह दिव्याप्सरोगणैः ।  
+> सोपहाराः प्रहर्षेण प्रत्युद्यन्त्युपागतम् ॥  
+> अर्चिरादिकया गत्या तत्र तत्र कृतसत्कृतिः ।  
+> अतीत्य लोकानभ्येति वैकुण्ठं नीतकल्मषः ॥
+
+[Conjectural restoration: several inflections of this stanza have been supplied from its Kannada gloss.] “Then the gods there, together with hosts of divine celestial maidens, delightedly come forward bearing offerings to welcome the one who has arrived. Having journeyed by the way beginning with flame, received honours at the successive stations, and passed beyond their worlds, the person, cleansed of all defilement, reaches Vaikuṇṭha.”
+
+The Śākaṭāyana-saṃhitā mentions another presiding deity, Kaumudī, between day and the bright fortnight. Here, however, the twelve stages taught by revelation are treated as decisive. The moon is also said to be reached on a different route by those who are not prapannas; the presiding moon-deity directs those persons onward towards the path to heaven, not along the bright way to Vaikuṇṭha. A prapanna who dies in the southern half-year is, according to a Taittirīya passage discussed here, received at the moon and rests there briefly before proceeding. The sun makes an opening, like the aperture of a musical instrument; when the traveller enters it the moon-deity comes forth, welcomes him, honours him, and sends him through another aperture likened to a drum. Then the deity of lightning immediately receives him. That guide is called the *amānava*, “nonhuman.” He conducts the prapanna through the territories of Varuṇa, Indra and four-faced Brahmā to the Supreme Brahman. The latter three honour and assist him within their own territories and are therefore described as favourable helpers rather than the principal guide. The nonhuman guide has also been called *Mānasa* in other revealed texts; some distinguish these figures and arrange the accounts differently, but that debate is not required here. As the Lord governs innumerable cosmic eggs, the bright passage must be understood to exist in each cosmic system. Deśika's *Paramapada-sopāna*, in its section on the bright path, explains these matters at length.
+
+**Relinquishing the subtle body**
+
+The next topic is the removal of the subtle material body. A quotation opens with the words:
+
+> लोकं वैकुण्ठनामानं दिव्यं षाड्गुण्यसंयुतम् ।  
+> अवैष्णवानामप्राप्यं गुणत्रयविवर्जितम् …
+
+[Reading uncertain: the remainder continues beyond the preserved phrase.] “The divine world called Vaikuṇṭha, possessed of the sixfold excellence, beyond the reach of those who do not belong to Viṣṇu and free from the three material qualities …” Here *divyam* means not constituted by matter; *ṣāḍguṇya-saṃyutam* means endowed with the six attributes—knowledge, strength, sovereignty, valour, splendour and power.
+
+The quotation proceeds to enumerate that world's excellences. It is populated by the *nityasiddhas*, those eternally established in Bhagavat-kaiṅkarya and engaged in the obligations appropriate to the five daily periods. It is furnished with halls and palaces, gardens and pleasure groves, wells with steps, ponds and lakes, and stands of beautiful trees. It is *aprākṛta*: untouched by the matter that gives rise to alternating pleasure and pain, and instead the abode of pure joy. It is praised by gods, self-luminous with brilliance like that of countless suns, and an unsurpassed accumulation of pure *sattva* [the use of *sattva* here concerns the substance of the transcendental realm, not the ordinary material constituent]. “When,” the verse asks, “shall I behold with divine eyes this renowned world named Vaikuṇṭha, possessing such excellences?” This expresses a longing cherished over a long time.
+
+The original Tamil exposition speaks of arrival at this special region. The subtle body which had accompanied the liberated traveller up to now is not retained to experience the fruits of karma. Its continued existence has been established through the knowledge and practice of surrender and serves only to enable travel along the bright route. The Lord causes him to relinquish it as someone who has crossed a river dismisses the raft or ferry that carried him. He causes him to reach and cross Virajā. These adjoining statements teach two acts: abandonment of the subtle body and the crossing of the river.
+
+The lightning-associated nonhuman guide has escorted him beyond the realm of material nature to the confines of divine Vaikuṇṭha. The preceding Dvitīya-jitanta verses have described the exceptional excellence of that divine domain. Between the material and eternal domains lies the river Virajā. Since the author says that the subtle body is retained for the sake of the journey only, there is a question: Why should any subtle material body be present after death? Does not revelation declare:
+
+> तस्य पुत्रा दायमुपयन्ति सुहृदः साधुकृत्यां द्विषन्तः पापकृत्याम्॥
+
+“His sons receive his estate, his friends his good deeds, and his enemies his evil deeds.” The implication is that at departure all remaining good and evil karma pass away in the prescribed fashion. There is then no karma-fruit left to be enjoyed. One might suggest that the subtle body is necessary to experience the hospitality of the conveying deities; but if that were its purpose, why should that same subtle body not be retained for enjoyment in the eternal realm also? The author's answer is more precise: the subtle body is maintained only to move along the path from the material cosmos to the Supreme Abode. After passing beyond the cosmos and approaching Virajā it is no longer required.
+
+The passage indicates that the release of the subtle body occurs on this side of the river, before the crossing. This is the force of the words likening it to a raft left behind on reaching the far bank, and of the expression “upon reaching a certain special place.” The river is a boundary between *līlā-vibhūti* and *nitya-vibhūti*. The Kauṣītaki-Brāhmaṇa is drawn upon in the phrases “the great river Virajā on Vaikuṇṭha's frontier” and “having reached Virajā, he casts away the subtle body” [Reading uncertain: the exact Sanskrit of these phrases is damaged]. A raft is useful to a person who must cross a river, but useless once that crossing has been accomplished. Similarly this subtle body, useful only for travel through the material realm, goes back to its material source when that service is complete. Being a configuration of matter, it is resolved into matter; it need not be conceived as destroyed into absolute nothingness. Scripture speaks of material nature itself as unborn:
+
+> अजामेकां लोहितशुक्लकृष्णाम् …
+
+“One unborn [principle], red, white and black …” That which is unborn is not annihilated in the sense of ceasing to be absolutely. The writer adds that, in the face of such authority, he does not see how the doctrine that things are mere illusion can stand.
+
+If the subtle body is dropped on the near shore of Virajā, how does the soul cross the river without a body? The Kauṣītaki-Brāhmaṇa says:
+
+> स आगच्छति विरजां नदीं तां मनसैवात्येति॥
+
+“He approaches the river Virajā and crosses it by mind alone.” He thus acquires the capacity to cross by intention alone. The Lord Himself makes the crossing possible: that is why the original text uses a causative verb for bringing him across Virajā.
+
+After Virajā, the Lord bestows an *aprākṛta* body upon the liberated soul. The *Paramapada-sopāna*, in its chapter on reaching the divine land, states that the nonhuman guide makes him enter the sweet-smelling, cooling, delightful Virajā, and that the crossing makes him pure, while contact with the guide and attainment of the divine region are followed by acquisition of the extraordinary, unconditioned divine form. [Reading uncertain: the intervening Tamil wording in the scan is fragmentary.] Thus *sālokya*—being in the Lord's realm—and *sārūpya*—possession of a corresponding divine form—are indicated; *sāyujya* will be explained later. The present passage does not separately describe touching the nonhuman guide; it says directly that the Lord gives a nonmaterial, perfectly pure and beautiful divine body. This resembles the Lord's own form: it has four arms and bears conch and discus.
+
+The Kauṣītaki-Brāhmaṇa describes what follows on the way to the Lord's assembly. The traveller comes to the lake called *Ara* or *Ārammadīya* [Reading uncertain: the scan's form is “Iraṃmadīya”], and thereafter to the *Somasavana* aśvattha tree. Scripture is quoted as mentioning a lake of that name, the Soma-related aśvattha, the unconquered city, the court of the Lord, and its golden brilliance [the transmitted Sanskrit line is not fully legible]. They are encountered on the road to the divine palace. The etymology of the lake's name suggests a place of refreshing delight. The Soma tree, compared with the moon, gives intense coolness and pleasure. The later text calls the court the abode of the Supreme Lord's auspicious body and describes its radiance. The Chāndogya also speaks of a great devotee, steadfast in *brahmacarya*, being enabled to enjoy the Lord, and points to this lake and tree along his route. Three lakes are named in that Upaniṣadic context—*Ara*, *Nya* or *Aṇya* [Reading uncertain], and *Ārammadīya*. Deśika names the last, leaving the other two to be inferred by inclusion; mentioning the principal member of a group can indicate the entire group.
+
+The Kauṣītaki goes on to describe the honours brought to the traveller. A company of five hundred divine women, or celestial attendants, comes forward carrying floral garlands, fragrant powders, rich clothes, ornaments and other suitable gifts. The work divides them into groups of one hundred: one hundred with garlands, one hundred with fragrant unguent or powder, one hundred with aromatic substances, one hundred with garments, and one hundred with ornaments. [Reading uncertain: the first two kinds of scented offerings are imperfectly distinguished in the scanned wording.] They come so that the traveller may be adorned with attire and ornaments suitable for entering the assembly hall of the Lord of Śrī, dressed in a mode befitting His servants. The Upaniṣadic passage is quoted in part:
+
+> तं पञ्चशतान्यप्सरसां प्रतिधावन्ति … शतं मालाहस्ताः, शतमञ्जनहस्ताः, शतं चूर्णहस्ताः, शतं वासोहस्ताः, शतं … । तं ब्रह्मालङ्कारेणालङ्कुर्वन्ति॥
+
+[Conjectural restoration: the garland, ointment, powder, clothing and ornament clauses are reconstructed from the Kannada exposition; the exact recension is uncertain.] “Five hundred celestial attendants come forward … one hundred bearing garlands, one hundred unguents, one hundred powders, one hundred clothing, and one hundred [ornaments]. They adorn him with the adornment appropriate to Brahman.” The phrase *brahmālaṅkāra* does not mean a merely earthly decoration: it signifies the distinction appropriate to one destined for the Supreme Lord.
+
+The traveller also receives the Lord's own fragrance, flavour and splendour. The Kauṣītaki describes the fragrance of Brahman entering him as he approaches a designated point, the flavour of Brahman entering him at another, and the splendour of Brahman at the unconquered abode:
+
+> स आगच्छति … तं ब्रह्मगन्धः प्रविशति । स आगच्छति … तं ब्रह्मरसः प्रविशति । स आगच्छत्यपराजितमायतनं तं ब्रह्मतेजः प्रविशति॥
+
+[Reading uncertain: names of the first two stopping places are unreadable.] These are the scent, taste and effulgence fitted to one who will embellish the Lord's assembly, and they are communicated to him on his way.
+
+The next honour occurs at the gate of the Lord's citadel, and Nammāḻvār's divine words describe it:
+
+> குடியடியார் இவர் கோவிந்தன் தனக்கு …  
+> முடியுடை வானவர் முறைமுறை எதிர்கொள்ளக்  
+> கொடியணி நெடுமதிள் கோபுரம் குறுகினார் …
+
+[Reading uncertain: only these clauses of the verse are legible in the Kannada transcription.] “These are the Lord Govinda's servants by hereditary belonging; the crowned celestial ones come separately, in order, to welcome them; thus they approach the gateways and lofty, banner-adorned ramparts.” *Ivar* indicates the outstanding devotees now arriving at Vaikuṇṭha. *Govindan tanakku* means “belonging to Govinda.” The commentator offers two senses of “Govinda”: the Lord who possesses and governs the earth, or the one who tended cows in His incarnate sport. *Kuḍiyaḍiyār* means servants through the succession of their families; it can also indicate those who belong to His household just as Śrī is its presiding goddess, and who have always belonged to Him as servants. On recognizing them as such, the eternal attendants praise and honour them.
+
+*Muḍiyuḍai vānavar* are the crowned or enthroned eternal beings. One may ask how they are enthroned when the Lord alone possesses sovereignty. Their coronation is in the realm of service: knowing the grandeur of the empire of *kaiṅkarya*, they are the exalted servants able to declare, “I shall do everything.” *Muṟai muṟai edirkoḷḷa* means that they come separately, one after another, to welcome the new arrival. *Koḍiyaṇi* means adorned with banners; *neḍumadiḷ-gōpuram* means the high walled gateway. *Kuṟukinar* signifies drawing near to it. The remaining thought of the verse, which is not fully quoted here, explains why the guides have brought him as far as the gate: so that he might enter Vaikuṇṭha, the realm of the infinitely beautiful Lord of Śrī, the Lord indicated by the word *śrīmat* in the latter part of the *dvaya*. The nityasūris go out beyond the gate, bid him welcome, extol his service to God and His devotees in the material world, introduce themselves individually, and accompany him to the gateway.
+
+The Lord then causes the traveller to reach the distinguished gatekeepers called Indra and Prajāpati. These gatekeepers should not be confused with the king of the gods and four-faced Brahmā mentioned earlier in the route; the wording gives them their names as titles of the gatekeepers. The Kauṣītaki says in part:
+
+> स आगच्छतीन्द्रप्रजापती द्वारगोपौ …
+
+“He approaches the gatekeepers Indra and Prajāpati …” [Reading uncertain: the end of the quotation is damaged.] The distinction explains why the apparent repetition of these two names must not be taken as a return to the earlier stations.
+
+The Āḻvār's next verse tells of still more exceptional royal honours, beginning:
+
+> வைகுந்தம் புகுதலும் வாசலில் வானவர்  
+> வைகுந்தன் தமர் எமர் எமது இடம் புகுத …  
+> வைகுந்தத்து அமரரும் முனிவரும் வியந்தனர் …
+
+[Reading uncertain: the verse is given only in securely interpretable clauses.] Immediately upon his entering Vaikuṇṭha, the eternal beings at its door declare, “Those dear to the Lord of Vaikuṇṭha are dear to us. Enter this place and share in the riches of service that we enjoy!” Those who are established in the qualities of the Lord and devoted to His service stand amazed or rejoice that embodied beings from the earth, once constrained by the senses, should now enter their own realm. The sense of the exclamation is one of generous happiness that those formerly bound by nature will henceforth enjoy the same kingdom of service as the eternal attendants.
+
+The verse following this one further describes the reception. Its readable Tamil includes:
+
+> நிதியவர் … நல்ல வேதியர் … பாதங்கள் கழுவினர் …  
+> நிதியும் … நிறைகுட விளக்கமும் … எதிர்கொண்டனர் …
+
+[Reading uncertain: the complete metrical quotation is badly damaged.] The eternal attendants, renowned in revelation as wise, devoted to the Lord's praise and accomplished in His experience, emerge from their several stations with satisfaction, offering water for the newcomer's feet and washing them. They bring the Lord's auspicious feet, the true treasure of one who seeks refuge, to mind. Exquisite celestial women come with the auspicious *śrī-cūrṇa*, filled ceremonial vessels and lighted lamps, and with the honours of *Śrī Śaṭhāri*, the emblem of the divine feet. All of them praise the travellers for having left the realm of bondage to dwell among them and, without the conceit that they themselves are ancient liberated attendants, humbly wash the newcomers' feet. These honours, remarks the commentator, are still given when eminent devotees visit temples on earth.
+
+The three cited verses depict the Lord arranging truly *aprākṛta* royal attentions. Worldly honours are impermanent, fraught with fear, and often prompted by fear of power rather than pure affection. Here there is neither a condition limiting the honours nor any material motive; they are offered entirely out of love. The objects used for them are themselves free from the three material constituents. These are two reasons for calling them “nonmaterial.” The Lord then causes the person to enter the beautiful royal assembly where Śrī and her Lord are enthroned, a hall full of unconditioned, unsurpassed bliss.
+
+The author now quotes a saying from the dialogue between Vasiṣṭha and Karāla Janaka:
+
+> अनयाहं वशीभूतः कालमेतन्न बुद्धवान् ।  
+> उच्चमध्यमनीचान्तां तामहं कथमावसे ॥  
+> अपेत्याहमिमां हित्वा संश्रयिष्ये निरामयम् ।  
+> अनेन साम्यं यास्यामि नानयाहमचेतसा ॥  
+> क्षमं मम सहानेन नैकत्वमनया सह॥
+
+[Conjectural restoration: damaged grammatical forms have been normalized where the continuous Kannada explanation establishes the intended reading.] “I have been held in subjection by this material nature and have passed so long without understanding. Why should I dwell in it, whether in the highest, intermediate or lowest bodies? Leaving this behind I shall take refuge in the faultless Lord. I shall attain likeness with Him, not with this insentient nature. Association with Him is fitting for me; union with this nature is not.”
+
+The commentator glosses each word. *Anayā* means “by this nature”; *vaśībhūtaḥ*, brought under its power; *etat kālam*, up to the present; *na buddhavān*, “I did not understand,” and hence wasted the period in ignorance. *Ucca* covers exalted bodies such as those of gods, *madhyama* the intermediate human body, and *nīca* animal, bird, insect and other lower bodies. *Kathām āvase* asks how one can continue to dwell in any of these as though they were one's proper self. *Imāṃ hitvā*, abandoning this material nature; *apetya*, departing from it; *nirāmayam*, the Lord who is faultless and of the nature of pure joy; *saṃśrayiṣye*, “I shall seek Him completely.” *Sāmyaṃ yāsyāmi* means “I shall obtain likeness,” as revelation says, **निरञ्जनः परमं साम्यमुपैति**, “spotless, he attains supreme likeness.” *Na anayā acetasa* denies such likeness with insentient matter. *Kṣamaṃ mama sahānena* says that remaining joined to the Supreme Self is fitting, while *naikatvam anayā saha* declares that becoming identified with matter is unfitting.
+
+The meaning is that one has wasted life through the ignorance which identifies the self with a succession of bodies. Knowledge of one's difference from the body leads to its rejection as an object of self-identification and to the choice of the Lord alone as refuge. In liberation one will attain likeness with Brahman; identification with nonconscious matter never accorded with the self's true nature. The Taittirīya quotation about the one unborn, three-coloured material principle, enjoyed by one unborn being and abandoned by another, is recalled:
+
+> अजामेकां लोहितशुक्लकृष्णां बह्वीः प्रजाः सृजमानां सरूपाः ।  
+> अजो ह्येको जुषमाणोऽनुशेते जहात्येनां भुक्तभोगामजोऽन्यः॥
+
+“One unborn, red, white and black, produces numerous offspring of similar form. One unborn being lies with her in enjoyment; another unborn being, having enjoyed, leaves her.”
+
+The next yearning concerns seeing the Lord Himself:
+
+> क्रीडन्तं रमया सार्धं लीलाभूमिषु केशवम् ।  
+> मेघश्यामं विशालाक्षं कदा द्रक्ष्यामि चक्षुषा॥
+
+“When shall I behold with my own eyes Keśava, sporting with Ramā in the realms of divine play, dark as a rain-cloud and wide-eyed?” *Ramayā sārdham* means in Śrī's company; *līlā-bhūmiṣu*, in places of His joyous sport; *Keśavam*, the Lord who governs even Brahmā and Rudra; *megha-śyāmam*, dark like the rain-cloud; *viśālākṣam*, endowed with spacious eyes. The cloudlike complexion indicates a sight that removes affliction and His eyes the fullness of mercy; *cakṣuṣā* here means with divine, nonmaterial sight. The passionate words “when shall I see?” express the intense desire that precedes complete experience of Brahman. Just as the townspeople who go to meet Bharata long to see their prince, so does the prapanna bound for Vaikuṇṭha. The cloudlike aspect relieves all sorrow merely by being seen; the succeeding epithet *mahābāhu* points to His long, beautifully rounded arms.
+
+The longing just expressed is illustrated further by a verse about Śrī Rāma:
+
+> मेघश्यामं महाबाहुं स्थिरसत्त्वं दृढव्रतम् ।  
+> कदा द्रक्ष्यामहे रामं जगतः शोकनाशनम् ॥  
+> दृष्ट एव हि नः शोकमपनेष्यति राघवः ।  
+> तमः सर्वस्य लोकस्य समुद्यन्निव भास्करः॥
+
+“When shall we see Rāma, rain-cloud dark, mighty-armed, firm in goodness and steadfast in His vow, the destroyer of the world's sorrow? The very sight of Rāghava will remove our grief as the rising sun dispels darkness from the whole world.” *Mahābāhu* signifies arms that are long, full and lovely. *Sthira-sattva* describes Him as unshakably resolved to protect those who seek refuge. *Dṛḍha-vrata* means steadfast in His promise to save a refugee such as Vibhīṣaṇa, a promise from which even objections voiced by Sugrīva and others cannot turn Him. *Jagataḥ śoka-nāśana* indicates that all manner of affliction is removed by Him. *Draṣṭāmahe* is “when shall we behold?” and *dṛṣṭa eva* means that as soon as He comes before our eyes—when we approach Him and He casts His gracious gaze upon us—He destroys our entire burden of sorrow. Just as the sun removes the whole world's darkness at its rising, so does Rāma destroy grief. These verses do not express desire for a merely visual spectacle; the sight is valued because it leads to the service of the Lord. The traveller to Vaikuṇṭha longs for the Lord's delightfulness in just this fashion, so that no regret of the kind “I have never enjoyed Him until now” may remain.
+
+The Lord who indwells the heart reveals Himself to His beloved servant, manifesting His own form. The Tamil explanatory sentence next says that He shows Himself, receives the soul beneath His lotus feet, and gives *sāyujya*, characterized by equality in enjoyment. The revelation on the manifestation of the self—**स्वेन रूपेणाभिनिष्पद्यते**, “he manifests in his own form”—applies: the Lord makes the self's obscured true nature shine forth. He brings into manifestation the eight innate excellences indicated by the Upaniṣadic description:
+
+> अपहतपाप्मा विजरो विमृत्युर्विशोको विजिघत्सोऽपिपासः सत्यकामः सत्यसङ्कल्पः॥
+
+“Free from sin, old age, death, sorrow, hunger and thirst; possessed of true desires and a will that is fulfilled.” The Lord receives him *under His lotus feet*. One commentary explains this as making him like a cushion for the divine feet, while the *Sāraprakāśikā* understands it as establishing him as the attendant who serves those feet. These are two explanations of the same language of complete service.
+
+*Sāyujya*, here, means communion distinguished by equal enjoyment with Brahman, not the disappearance of the soul as a separate being. The souls remain distinct even when joined to the Supreme. The new prapanna is placed among kindred attendants who have no end and enjoy boundless bliss, namely the nityasūris. Since the Lord, the newly liberated and the eternal attendants participate equally in the experience of the divine, the original phrase calls it *samāna-bhogatva-lakṣaṇa-sāyujya*. The statement **परमं साम्यमुपैति**, “he attains supreme likeness,” is brought in here. The Brahmasūtra **भोगमात्रसाम्यलिङ्गाच्च** teaches precisely equality with regard to enjoyment, not equality in the Lord's exclusive functions such as creating, sustaining, ruling and dissolving the worlds. The comparison is made with a father who shares with his child the pleasures of eating, clothing and dwelling, while still remaining the father; another poetic comparison is with milk imparting its qualities to water mixed with it. The Lord is able to manifest in the liberated soul the excellences befitting the soul and to admit it to like enjoyment, without transferring His unique cosmic rulership.
+
+Why should anyone doubt that the Lord will grant the returned child a joy comparable with His own? Scripture says:
+
+> सोऽश्नुते सर्वान्कामान्सह ब्रह्मणा विपश्चिता॥
+
+“He enjoys all desirable things together with the all-knowing Brahman.” His enjoyment of Brahman's auspicious qualities is an experience of enjoyment *with* Brahman. The word *saha*, “together with,” independently establishes that the enjoyer and Brahman are not to be collapsed into one identical subject. Hence an interpretation of “likeness” as sheer identity cannot account for the wording. Equally, it would be wrong to take equality of enjoyment as equality of essential nature, or to infer that there is a higher and lower quantum of bliss among the liberated. The association of distinct beings in **द्वा सुपर्णा सयुजा सखाया**, “two birds, united companions,” is a better comparison for the *sāyujya* meant here. Already in the material world the heart-dwelling Lord accompanies the soul; in the Supreme Abode that companionship is completely manifested.
+
+In ordinary existence the pleasure attainable by a person is narrow and mixed with pain. The contemplative worshipper may receive a higher enjoyment, yet even that remains circumscribed by the particular condition. In Vaikuṇṭha, by contrast, enjoyment is unsurpassed and without such limitation: the liberated shares in the delight proper to the Lord. If this is so in relation to the Lord, how much more surely is it so in relation to the eternal attendants. Hence the phrase “He establishes him among the servants who enjoy endless delight” is especially apt. Their companionship does not introduce rivalry in enjoyment.
+
+The earlier clauses describe the Lord's series of benefactions; the next sentence gathers together their end: every impediment is removed, the self's own nature is manifested, and all the services that it desires in accord with the Lord's wish are graciously accepted without limitation of country, time or condition, for as long as the self exists. Good and bad karma were the impediments; when both are extinguished, the impediments have ceased. Material embodiment had veiled the soul's nature. That veil having been wholly removed, its original nature shines forth; its eight excellences become manifest and its knowledge is free to expand. There is now no restriction confining it to one place rather than another, or to one time and circumstance rather than another. This does not mean that the servant undertakes whatever private fancy might occur, but rather that service is open to it in a manner consonant with the Lord's intention. It understands that its nature as *śeṣa* consists in serving its *śeṣin*, just as the devoted servant in the Rāmāyaṇa says, **अहं सर्वं करिष्यामि**, “I shall do everything.” Through the grace of Śrī it understands the service that pleases the divine couple, performs it, and the Lord graciously receives it. It never undertakes what displeases Him.
+
+Could such happiness come to an end? The expression “without contraction in country, time or condition” excludes it. Someone might imagine that a liberated soul and the Lord could one day differ and that the Lord might then send the soul back to bondage. Scripture and the Brahmasūtra decisively reject this:
+
+> न च पुनरावर्तते । न च पुनरावर्तते॥
+
+“It does not return, it does not return.” The Lord, the repository of compassion, tenderness and every auspicious quality, cannot give assurance of fearlessness to His beloved knower and then abandon His own truthfulness. The Śrībhāṣya makes this clear. The Gītā likewise says:
+
+> मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।  
+> नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः॥
+
+“Having reached Me, the great souls who attain the highest perfection do not obtain renewed birth in this impermanent abode of sorrow.” Liberated from karmic bonds, with unobstructed knowledge, they participate in the experience of Brahman and understand service to Him as their very nature. There can be no renewed fall into the miserable, transient world. That is why the exposition speaks both of perpetual absence of contraction and of service lasting as long as the self itself.
+
+But Ananta, Garuḍa and Viśvaksena have served the Lord from eternity. The newly liberated soul cannot claim their ancient record of service. Does it therefore suffer a limitation in the sorts of service that it can enjoy? No. The servant's very nature is to perform the service desired by the Lord, not to insist upon a particular task contrary to His intention. The statement that the Lord receives “all the services desired in accordance with His own wish” rules out rivalry between servants. They offer fitting services through the Lord's pleasure, and He graciously accepts them. The Śrīguṇaratnakośa supplies the comparison of the nityasūris to friends of the same age, utterly free from estrangement or the slightest trace of fault. They have never suffered material bondage and always engage in service. The newly liberated too is brought into fellowship with them, with no obstruction or estrangement between any of them.
+
+One may ask whether the Lord might love those ancient eternal attendants more than this newcomer. He has no partiality or cruelty. Parāśara Bhaṭṭar's hymn to Śrī speaks of the nityasūris as friends of a single age, with equal attributes, divine forms, essential nature and enjoyment, free from differences and always without even a scent of evil. These servants belong to Śrī and to her Lord of Śrīraṅgam, and have hearts filled with loving eagerness for the service of their feet. [Reading uncertain: the long Sanskrit quotation in the scanned *Śrīguṇaratnakośa* is too damaged to reproduce letter for letter.] Here *guṇa* includes the eight excellences; *rūpa* their divine forms equipped with conch, discus and the like; *svarūpa* the soul's knowledge, bliss and dependence; *bhoga* their enjoyment; *savayasa iva* describes them as same-aged companions; *nirviśeṣāḥ* denies inequality; and *nitya-nirdoṣa-gandhāḥ* indicates freedom from even a trace of fault. Their constant service is no ground for the Lord to withhold love from a newly arrived servant. Among the liberated themselves, too, the experience is free from gradations of lesser and greater joy.
+
+The Lord then enjoys unsurpassed happiness through the service of these attendants, including the newly liberated. This accords with the prayers recorded in the *Stotra-ratna* and Rāmānuja's *Śrī Vaikuṇṭha-gadya*. *Aikāntika* means fixed in one and only one end, without desire for another; *ātyantika* means that it never ceases; and *nitya-kiṅkara* means always engaged as a servant. The Lord is supremely pleased by this servant because the servant performs only those services that accord with His wish. His service is a source of pleasure to the Lord; the Lord in turn communicates the unsurpassed bliss of His own presence to the servant. The Upaniṣad says:
+
+> रसो वै सः । रसं ह्येवायं लब्ध्वाऽऽनन्दी भवति । को ह्येवान्यात्कः प्राण्यात् यदेष आकाश आनन्दो न स्यात्॥
+
+“He indeed is blissful essence. Having gained that essence this one becomes joyful. Who could breathe or live if this one, present in the space of the heart, were not bliss?” The Supreme is the source of joy for every being. What is experienced as worldly pleasure, as well as the soul's own nonmaterial delight, depends upon Him. This dependence is why He is the supreme object to be attained.
+
+Śrī Yāmuna prays in the *Stotra-ratna*:
+
+> भवन्तमेवानुचरन्निरन्तरं  
+> प्रशान्तनिःशेषमनोरथान्तरः ।  
+> कदाहमैकान्तिकनित्यकिङ्करः  
+> प्रहर्षयिष्यामि सनाथजीवितः॥
+
+“When, serving You alone continuously, with every other wish utterly pacified, shall I, Your exclusive and eternal servant, delight You, my life at last endowed with its true Lord?” This is a prayer for service without extraneous reward, the very summit of human attainment. *Bhavantam eva* means You and You alone; even service to Your devotees is service rendered to You. *Anucaran* means attending upon or serving. *Nirantaram* means without an interval. *Praśānta-niḥśeṣa-manorathāntaraḥ* means that by Your grace not one of the petty desires directed to other ends survives, now or later. *Aikāntika* means fixed upon You as the sole desired end; *nitya-kiṅkara* means an ever-serving attendant. *Praharṣayiṣyāmi* means “I shall make You rejoice.” Causing the pleasure of one's Lord, and nothing else, is the servant's principal end. There is no illusion that the soul acts independently, belongs to itself or has a private end other than this service. By rejoicing in service it gives occasion for the Lord's own delight; *sanātha-jīvitaḥ* means that life, formerly spent in a desolate condition, now becomes meaningful because it is under its true Lord.
+
+The *Śrī Vaikuṇṭha-gadya* reiterates this aspiration in several formulations. One calls Śrīman Nārāyaṇa, the great treasury of auspicious qualities, one's master, dearest friend and guru, and longs for exclusive and unending service to His lotus feet. Another prays: “When shall I become fit for service to the Lord's two lotus feet, find that service itself my only enjoyment, and actually serve them?” A third petitions Him, “Accept me for the performance of that exclusive, unending service.” These are not requests for a separable material benefit; the performance of service itself is what is wanted.
+
+**The alternative routes do not concern this prapanna**
+
+A question may arise: the Mahābhārata, Jaya-saṃhitā and the Pāñcarātra-adhikaraṇa of the Brahmasūtra mention other routes or successions by which liberation can occur. Why have these not been enumerated here? The answer is that those accounts address other specifically qualified practitioners. The present discussion concerns the prapanna and the road relevant to him. It is unnecessary to describe every pathway said to exist for a different discipline.
+
+First consider the *madhu-vidyā* and related disciplines which are said to lead, by way of the worlds of the Vasus and other divinities, eventually to liberation. The word “and so forth” here also includes the *pañcāgni-vidyā*. In the teaching on the honey of the sun, its eastern, southern, western, northern and upper portions are connected respectively with groups of gods such as the Vasus, Rudras, Ādityas, Maruts and Sādhyas; those portions are contemplated as sources of sweetness or delight for the corresponding divinities. A point of contention is whether the Vasus and Ādityas themselves are eligible for this meditation. Jaimini is cited as denying such eligibility, because it would imply treating one's own self as the object of worship; moreover the Supreme Brahman, as the light of lights, is the object of the deities' worship. Vyāsa's view is that these deities too can have eligibility, when their bodies are understood as bodies of the Supreme Lord. The worshipper can receive an intermediate attainment in those divine worlds at the appropriate epoch, and afterwards reach liberation. For the practitioner of the *pañcāgni-vidyā*, the experience of the self can likewise serve as an intermediate benefit, as the attainment of the Vasus' worlds does for the practitioner of the honey doctrine; the ultimate benefit is still reached later. These are particular disciplines with their own described routes, not the route now being prescribed for the prapanna. It would also be contradictory to identify the intermediate solar station as the final goal of the bright route, since that route explicitly continues by piercing the sun and passing beyond it.
+
+A further passage in the Śānti-parvan describes another sequence. In the account of Sāṃkhya practitioners addressed by Bhīṣma to Yudhiṣṭhira, purified seekers proceed through the rays of the sun, then space, darkness, *rajas* and *sattva*, and in a sequence related to the vyūha manifestations of the Lord. One cited expression says that the pure, sovereign being called Nārāyaṇa leads the traveller to the Supreme Self. Here the commentator understands “Nārāyaṇa” as a manifestation in the form of Saṅkarṣaṇa and “the Supreme Self” as Vāsudeva, in view of the detailed vyūha teaching in the later chapter of the epic. Another scholar, Śrī Seṭṭilūr Narasiṃhācārya [Reading uncertain: the precise place-name], explains it with Aniruddha as the manifestation designated by Nārāyaṇa. In either case the discussion concerns the vyūha form. It is not the present topic.
+
+Another epic passage says that for Sāṃkhya yogins who have burned up their karmic fuel, have cast away merit and demerit, and are proceeding along the road of highest welfare, the sun is called the doorway. The sun is “garlanded with flames,” is of mighty brilliance, and supports the creatures of the world. The text develops the itinerary: the yogins, made invisible and fine as atoms, enter Aniruddha; released from that state and furnished with mind as their subtle means, they enter Pradyumna; thereafter Saṅkarṣaṇa; and, released from the three material constituents, they attain the Supreme Self, Vāsudeva. The passage addresses Nārada as an excellent twice-born and treats the disciplined, self-controlled Sāṃkhya yogin, as well as certain practitioners of karma-yoga. It is a described succession for them; it is not being made the obligatory path of this prapanna.
+
+Still another quotation describes the path from this world to Śvetadvīpa, to Hari who assumes a universal form there, to Hari in the milk ocean, to Pradyumna, Saṅkarṣaṇa, and finally the eternal Bhagavān. It says that this is another route for *paramaikāntika* siddhas who follow the Lord's fivefold daily discipline—*abhigamana*, *upādāna*, worship, recitation or study, and meditation. The Jaya-saṃhitā and other works cite similar progressions for particular qualifications. Likewise Rāmānuja, in the Brahmasūtra discussion on Pāñcarātra sometimes called the *utpatty-asambhava-adhikaraṇa*, mentions the view that worship of the manifestation forms such as Rāma and Kṛṣṇa leads to the vyūha manifestations; worship of the vyūhas then leads to the subtler Vāsudeva called the sixfold-excellent Supreme Brahman. That is the successive order taught for those worshippers; it does not replace the common bright road set out here.
+
+There are accounts, moreover, of progressive liberation for inhabitants of Satyaloka and other high worlds. A Purāṇic citation states that when cosmic dissolution is reached they enter the Supreme Abode together with Brahmā:
+
+> ब्रह्मणा सह ते सर्वे संप्राप्ते प्रतिसंचरे ।  
+> परस्यान्ते कृतात्मानः प्रविशन्ति परं पदम्॥
+
+“When dissolution comes and the term of the higher ruler is complete, those perfected beings enter the Supreme Abode with Brahmā.” Some have understood this as meaning that nobody attains liberation immediately, but must wait until the end of Brahmā's lifetime in Satyaloka; that position, associated here with Bādari, is rejected by Bādarāyaṇa and the commentators. The citation is to be applied specifically to those who dwell in Satyaloka and attain in that order. The wording “and other worlds” includes Tapoloka, traditionally inhabited by Sanaka and his companions, and the Sāntānika world, associated in the narrative with Ayodhyā's inhabitants who entered the Sarayū with Śrī Rāma. The timing and stations of such practitioners are for those qualified to follow those routes to understand. There is no benefit in expanding them here. For the person established in independent surrender (*svatantra-prapatti-niṣṭhā*) there is no such requirement of delay: the path beginning with flame is what has been established.
+
+**What contemplating this path accomplishes, before and after surrender**
+
+One may ask what purpose is served by contemplating the route to liberation. Is daily recollection of the path necessary for a person established in independent surrender (*svatantra-prapatti-niṣṭhā*) in the same way that meditation is an indispensable part of the discipline of the practitioner who employs devotion as his means? Is this recollection required before surrender, and is it required afterward? If one says that it is compulsory before surrender, it has not been enumerated among the constituents of the act of surrender. If it is said to be compulsory afterward, it seems that one has added a further constituent to an act already completed. How then can contemplation of the path be a duty at either stage? The author answers by distinguishing an indispensable constituent of the means from something beneficial and appropriate both before and after it.
+
+For the person who has performed *bhara-nyāsa*, the daily recollection of the bright path, the honours bestowed along the way, and the final attainment is not enjoined with the same obligatory force as it is for the practitioner of the path of devotion. Yet it brings a benefit of its own. Before surrender it forms part of the desire for the final result, which qualifies one to undertake the act. Afterwards it increases delight in the very result for which surrender was performed. It is thus useful at both stages without becoming a second, separate means of liberation.
+
+When a seeker approaches the practice of surrender, he must possess a longing for its fruit; otherwise the relevant qualification would be absent. The inquiry, “What is the end I am seeking and how shall I attain it?” therefore also includes a conception of the path to liberation. Contemplating the road is embraced by the contemplation of the result. There is no need to establish it as an extraneous, independently obligatory rite. This is what is meant by saying that its recollection is included in the consideration of the fruit and serves the establishment of eligibility.
+
+After the act of surrender, the position is different. The result has already been requested. The seeker now contemplates how he will receive the complete experience of Brahman, and his love for that anticipated attainment becomes stronger. The text compares this with a person whose wedding day has been determined. Such a person says, “There are ten days left; now nine; now eight,” counting down the days in affectionate expectation. Counting does not itself bring the marriage about: the event will occur whether the days are counted or not. Nevertheless the counting deepens delight in the approaching ceremony. Precisely so, contemplating the successive stages of departure and reception does not produce liberation by an independent efficacy; it intensifies the prapanna's joy in the promised fulfilment. For the soul naturally existing as the Lord's servant, union with its supremely beloved Master is the object of such longing. Hence the contemplation is described as a benefit in itself.
+
+Must an ordinary prapanna know every subtle detail of the itinerary, every honour on the road, and every form of enjoyment in the Lord's presence? The text answers that a complete technical knowledge of the separate stages is not required for the desired benefit. A general understanding suffices: by the Lord's compassion a distinctive path opens; the conveying divinities honour the soul and take it onward; the soul is divinely adorned; and ultimately it enjoys Brahman in fullness. Such collective knowledge establishes the relevant aspiration before surrender, nourishes glad anticipation after surrender, and makes the promised attainment an object of present delight. Knowledge of each minute feature is not a further qualification without which surrender would fail.
+
+**Sītā's longing as an illustration**
+
+The commentator gives a beautiful illustration from Sītā in captivity. A verse describes her as reaching the presence of Rāma in her mind, as though travelling in chariots drawn by the steeds of her resolves:
+
+> [Reading uncertain: the opening Sanskrit words in the witness are damaged.] … राजसिंहस्य रामस्य विदितात्मनः ।
+> संकल्पहयसंयुक्तैर्मनोरथैर्यान्तीमिव … ॥
+
+“By the mind's chariots yoked with the horses of her resolutions, she seemed already to be going to the presence of Rāma, the lion among kings, who knows the inner self.” The chariot belongs to the mind; its horses are the successive thoughts that impel it. She is physically in the presence of Rāvaṇa, yet mentally she is constantly with Rāma. The plural “chariots” may reflect the repeated arising of longing, or it may be a plural employed for one object, as occurs elsewhere in Sanskrit usage. Thus, “When shall I behold Rāma again?” arises in her heart over and over. Such was her inward attention to her beloved that she hardly regarded Rāvaṇa's arrival. The commentator also refers to another explanation of the expression “going by mind-chariots,” given by Śrī Seṭṭalūr Narasiṃhācārya [Reading uncertain: the place-name], who similarly interprets it as movement by the chariots of thought.
+
+Sītā speaks to Hanumān of the practical form that the rescue must take:
+
+> बलैस्तु संकुलां कृत्वा लङ्कां परबलार्दनः ।
+> मां नयेद्यदि काकुत्स्थस्तत्तस्य सदृशं भवेत् ॥
+
+“If Kākutstha, the crusher of hostile might, were to overwhelm Laṅkā with his forces and take me away, that would be worthy of him.” She is contemplating the path and manner of the rescue while remaining in her present distress, fixed upon reunion with Rāma. She anticipates the arrival of her husband, expects to go to him and feels both an urgency and a heightening of love. The prapanna should look upon himself likewise. He is confined, as it were, within the Laṅkā of this body, surrounded by the bonds of a hostile ruler. The Lord of Śrī will graciously destroy those bonds, establish the bright route and conduct him to His own city. The remembrance of that forthcoming rescue should be repeatedly cultivated, as Sītā constantly recollected her Lord.
+
+A Tamil sacred utterance is then invoked to condense the route. Its transmitted beginning names fire, day, the bright days, the northern course and the year; it goes on to the intervening wind, the sun, the lord of the night, lightning, Varuṇa, Indra and the creator. [Reading uncertain: the extended Tamil verse in the Kannada transcription is too damaged for a reliable letter-for-letter restoration in the Tamil alphabet.] The commentary explains each term rather than positing another route. “When the way is opened” denotes the moment after the bodily senses have been gathered into their subtler basis and the soul has departed through the upward channel. *Aṅgi* means the deity of fire; *pakal*, day; the bright days, the waxing fortnight; then come the northern course and the year. “The wind in between” means the wind situated between the year and the sun, though one Upaniṣadic recital passes directly from the year to the sun. The sun is followed by the moon, “lord of night,” then lightning, Varuṇa, the lord of the gods Indra, and Prajāpati, four-faced Brahmā. At each stage the soul receives the hospitality appropriate to that station; proceeding beyond all of them, it ascends to the uniquely excellent divine Vaikuṇṭha. The expression for excellence calls to mind the revealed description of Viṣṇu's transcendent supreme abode, shining with surpassing distinction. The mention of ascent also anticipates the ensuing treatment of the full experience of Brahman.
+
+The commentarial reconciliation of the scriptural witnesses deserves notice. The Chāndogya says “from the year to the sun”; the Bṛhadāraṇyaka speaks of passing from the world of the gods to the sun; another recital speaks of wind before the sun. The expression *deva-loka* can in this context designate the wind world. Vyāsa's sūtra, cited with the opening **वायुमब्दादविशेषविशेषाभ्याम्** [Conjectural restoration], harmonizes them by placing wind after the year and before the sun. The divine hospitality mentioned along the way—attendants, ornaments, honours and the other delights of those stations—is itself called enjoyment; it must not, however, be confused with the incomparable experience in the immediate presence of the supreme Vāsudeva. The culminating term for the splendid destination marks that difference.
+
+**How the return-bound road differs**
+
+Having set out the way of the prapanna, the teacher explains the route of those who have not attained that position. Countless births have passed since the beginning of creation. At repeated deaths the individual must have gone by roads that allow a return; otherwise he would not now be here. The opposite of the divine road is the *pitṛyāna*, the ancestral road, also called the road beginning with smoke. It resembles a water-lifting wheel, rising and descending without rest. Its travellers ascend to enjoy the reward of their deeds and fall again when the allotted enjoyment is exhausted. There is, moreover, the route into places of punishment, with its own going and coming. Such countless ascents, descents and painful wandering have brought the embodied soul extreme weariness.
+
+The Chāndogya's teaching of the ancestral road describes those who undertake meritorious works such as the prescribed fires, sacrifices, the making of wells and reservoirs, and gifts given as public benefactions. They reach smoke, night, the dark fortnight, and the months of the southern course; unlike the travellers on the bright route, they do not reach the deity of the year by the same progression. They pass to the ancestral realm, space and moon, and there receive a body fit to enjoy their heavenly reward. When the remaining force of their karma requires a return, the process reverses. From the moon they return through space; from space to wind, and into smoke, mist, cloud and rain. Through the rain they reach the earth and become connected with grain, wheat, rice, herbs, sugarcane or another food plant. Through its consumption they enter the seed of a man, then the womb of a woman, and acquire another gross body. According to what remains of their deeds, a higher human birth or another embodied birth ensues. The text mentions a Brahmin and other honoured human conditions among the former, and births among dogs, pigs and other disfavoured conditions among the latter. These are the distinctions asserted by the cited traditional passage, not a separate biological account.
+
+Hence the statement:
+
+> क्षीणे पुण्ये मर्त्यलोकं विशन्ति॥
+
+“When merit is exhausted, they enter the mortal world.” The alternation of ascent and descent is why this road is compared to the continuously moving water-wheel. The commentator observes that the image of a wheel for going up and coming down is discussed in earlier Vedānta exegesis as well. For the person who performs prescribed merit as a means to finite enjoyment, this is the appropriate road. But the mere performance of a meritorious deed by a prapanna does not force him onto that road. Because he has relinquished personal authorship and ownership of the fruit, his works do not have that function; the distinction was established in the previous teaching on the removal of offences.
+
+And what of those who perform grave wrongdoing? A third course is taught in the same Chāndogya discussion: repeated lowly births, as insects and other small creatures, in which the creature lives and dies again and again. Another sentence mentions thieves of gold, drinkers of intoxicants, violators of the guru's bed and killers of a Brahmin as liable to dreadful consequences; other scriptural passages speak of the worlds of punishment. This is the sense of the phrase “going and coming along the road to hell.” The commentary is reporting the moral and eschatological distinctions of its sources.
+
+We have not previously completed the bright road: to have completed it would be not to return. We may have ascended to heaven and descended, weary like the wheel's bucket; or may have suffered the terrible consequences of misdeeds before being born again. A verse of Parāśara is cited to express the dust of impressions accumulated during so many births:
+
+> अनेकजन्मसाहस्रीं संसारपदवीं व्रजन् ।
+> मोहश्रमं प्रयातोऽसि वासनारेणुकुण्ठितः ॥
+
+[Reading uncertain: the precise wording of the second line is affected by the scan.] “Traversing the road of worldly existence for thousands of births, you have grown exhausted and confused, blunted by the dust of old tendencies.” The teacher points back to the earlier introductory explanation of that comparison.
+
+Śrī Hari, the ocean of compassion, knows the exhaustion of the creature. At the moment when it asks to belong to Him and performs surrender, He gazes upon it with affectionate grace—as the Rāmāyaṇa says, **लोचनाभ्यां पिबन्निव**, “as though drinking him in with His eyes.” He secures its final recollection, its peaceful departure and entrance through the upward nāḍī. By His order the twelve conveying deities honour it and lead it along the bright route. He causes the soul's own genuine nature to become manifest and gives it a likeness to Himself. Revelation declares:
+
+> पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति॥
+
+“Casting off good and evil, stainless, it attains supreme likeness.” [Reading uncertain: a portion of the quotation is normalized.] The image is that of a weary traveller who at last reaches the shade of a tree: his fatigue is relieved, and he is refreshed by coolness and attentions. To refresh travellers, trees cast shade; to attend the soul the Lord appoints the conveying divinities. The expression *Hari-candana*, however, signifies something far more excellent than an ordinary sandal tree. Hari Himself is a sandal tree offering His own shade, and “His shade” may also signify the likeness He communicates to those sheltered by Him.
+
+The Lord does not merely ward off the heat of the three forms of suffering. He is Himself the unrivalled, faultless and inexhaustibly delightful object of enjoyment. The Chāndogya's phrase **सर्वगन्धः सर्वरसः**, “the possessor of every fragrance and every taste,” and the Taittirīya's **रसो वै सः**, “He is blissful essence,” convey the transcendental delight supplied by Him. A further verse likens Vāsudeva to a tree whose shade gives neither chilling cold nor oppressive heat; it asks why foolish people do not seek the shade that extinguishes the burning of hell and every affliction. [Reading uncertain: the quotation's exact metrical wording in the witness is damaged.] Thus the sandal-tree metaphor embraces the Lord's complete protection, the manifestation of the soul's own nature, the divine adornment, the supreme experience of Brahman, and the joy of accepted service. It is in these senses that the concluding word *sukhayati* says “He makes them happy.” Compared with this happiness, every lesser pleasure is likened to the suffering of hell. A verse says, **एते वै निरयास्तात स्थानस्य परमात्मनः** [Reading uncertain], “Compared with the station of the Supreme Self, those places are veritable hells.” To set out positively what that unparalleled joy is, the next adhikāra turns to the complete experience of Brahman.
+
+Thus concludes the Kannada exposition and purport called *Ācārya-hṛdayānveṣiṇī*, composed by Tirunārāyaṇapuram Vijayarāghava Śarman, for the twenty-first adhikāra of the *Śrīmad Rahasyatrayasāra*.
+
+श्रीमते श्रीनिवासमहादेशिकाय नमः॥
+
+Obeisance to Śrī Śrīnivāsa Mahādeśika.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**एकविंश अधिकार — गतिचिन्तनाधिकार**
+
+श्रियै नमः। श्रीनिवासाय नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः॥
+
+श्रीदेवी, श्रीनिवास, श्रीरामानुज तथा श्रीनिगमान्तमहादेशिक को नमस्कार।
+
+श्रीदेशिक के इस अधिकार का आरम्भ करने वाले श्लोक की प्रथम पंक्ति प्रतिलिपि में कुछ स्थानों पर अस्पष्ट है—
+
+> ज्वलन-दिनस-ज्योत्स्नापक्षोत्तरायण-वत्सरा[न्] …  
+> पवन-तपन-प्रालेयांशू[न्] अथाचिरद्युतिम् …  
+> जलधरपतिं देवानधीशं प्रजापतिमागतः …  
+> तरति विरजां … वाचः … परमद्भुतम्॥
+
+[पाठ संदिग्ध : श्लोक के कतिपय अक्षर नष्ट अथवा अस्पष्ट हैं। नीचे दी गयी पदव्याख्या से क्रम और अभिप्राय ज्ञात होते हैं, किन्तु प्रत्येक पाद के सभी अक्षरों का प्रमाणित स्वरूप नहीं।] शरणागत यात्री क्रमशः अग्नि, दिन, शुक्लपक्ष, उत्तरायण, संवत्सर, वायु, सूर्य, चन्द्रमा, विद्युत्, वरुण, इन्द्र और प्रजापति के अभिमानी देवताओं को प्राप्त करता है। वह विरजा नदी को पार करके उस परम आश्चर्यमय, वाणी की पहुँच से परे दिव्य धाम को प्राप्त होता है।
+
+**अवतारिका।** पूर्ववर्ती अधिकार में यह प्रतिपादित हुआ है कि प्रपन्न पुरुष के दिव्य वैकुण्ठ की यात्रा करने की तैयारी के रूप में, देह में रहते हुए ही, कौन-कौन से कार्य सम्पन्न होते हैं। इस अधिकार में बताया जाता है कि स्थूल देह का त्याग करने पर परमपद तक पहुँचने के लिए वह किस मार्ग का अवलम्बन करता है; मार्ग में उसे ले जाने वाले कौन हैं और वे उसका कैसा सत्कार करते हैं। उस मार्ग को *अर्चिरादिमार्ग* तथा *देवयान* कहते हैं। भगवद्गीता में उसका नाम *शुक्लगति* भी है। इस मार्ग पर अग्नि से आरम्भ होने वाले बारह अभिमानी देवता सर्वेश्वर की आज्ञा से आते हैं। ये *आतिवाहिक देवता* कहलाते हैं। प्रपन्न को प्राप्त होने वाले सत्कारों की स्मृति और उसके मार्ग का अनुसन्धान इस अधिकार में प्रतिपादित होने से इसका नाम *गतिचिन्तनाधिकार* है। केवल *सारप्रकाशिका* के व्याख्याकार भारद्वाज श्रीनिवासाचार्य इसे *गतिविशेषाधिकार* कहते हैं। यहाँ उल्लिखित अन्य चार व्याख्याओं—श्रीभाष्य श्रीनिवासाचार्य की *सारदीपिका*, श्रीनृगोपाल महादेशिक की *उत्तर-सारास्वादिनी* [व्याख्याकार का नाम और ग्रन्थनाम अस्पष्ट हैं], श्रीशैल श्रीनिवासाचार्य की *सारविवरण* तथा श्रीपरकाल संयमीन्द्र की *सूत्रप्रकाशिका*—में *गतिचिन्तनाधिकार* नाम ही प्रयुक्त है। [दो व्याख्या-ग्रन्थों की वर्तनी संदिग्ध है।]
+
+**पदार्थ।** *ज्वलन* का अर्थ अग्नि है; *दिनस* का अर्थ दिन; *ज्योत्स्नापक्ष* का अर्थ चाँदनी से युक्त पक्ष, अर्थात् शुक्लपक्ष; *उत्तरायण* सूर्य की उत्तरगति और *वत्सर* संवत्सर है। *पवन* वायु, *तपन* सूर्य तथा *प्रालेयांशु* शीत-किरणों वाला चन्द्रमा है। *क्रमात्* का अर्थ ऊपर कहे हुए क्रम से है। *अचिरद्युति* क्षणमात्र प्रकट होने वाले तेज, अर्थात् विद्युत् को कहता है। *जलधरपति* मेघों के अधिपति वरुण, *देवाधीश* देवताओं के स्वामी इन्द्र और *प्रजापति* ब्रह्मा हैं। *आगतः* का आशय इन देवताओं के द्वारा स्वागत किये जाने वाले यात्री से है। *विरजा* उस नाम की नदी है। *तरति* का अर्थ उसको पार करता है। *ततः परम्* का अर्थ उस नदी के दूसरे तट पर अथवा उसमें स्नान करके उसे पार कर चुकने के पश्चात् है। *अद्भुतम्* का अर्थ परम आश्चर्यमय दिव्य वैकुण्ठ है। *वाचः दूरे*—वाणी से परे। यहाँ ‘है’ इस क्रियापद की अध्याहृति करके अर्थ किया जा सकता है कि उस धाम के माहात्म्य का वर्णन करना वाणी के लिए भी सम्भव नहीं। अथवा *वाचः दूरे*, वाणी की पहुँच से परे, यह विशेषण आश्चर्यस्वरूप परमात्मा का माना जा सकता है और *तरति* क्रिया से ‘प्राप्त करता है’ अर्थ लिया जा सकता है। अभिप्राय यह कि अभिमानी देवताओं के द्वारा मार्ग दिखाये जाने और सम्मानित किये जाने पर वह विरजा पार कर अद्भुत वैकुण्ठ पहुँचता है।
+
+**तात्पर्य।** सुषुम्णा अथवा ऊर्ध्वगामी नाड़ी में प्रवेश करके स्थूल देह का त्याग करने के बाद प्रपन्न को प्राप्त होने वाली अर्चिरादिगति का निरूपण किया जाता है। उस मार्ग के लिए नियत बारह आतिवाहिक देवताओं में प्रत्येक उसका स्वागत करता है, उसका सत्कार करता है, अपनी सीमा तक उसे ले जाता है और आगे के देवता को सौंप देता है। यह मार्ग प्रपन्नों का है; पुनर्जन्म प्राप्त करने वालों का नहीं। दूसरे जीव सर्वेश्वर के सङ्कल्पानुसार शेष सौ नाड़ियों में से किसी एक का आश्रय लेकर धूमादिमार्ग को प्राप्त होते हैं। उसका क्रम छान्दोग्य आदि श्रुतियों में कहा गया है; वह इस प्रसङ्ग का विषय नहीं है।
+
+यह विचार उठता है कि क्या सभी प्रपन्नों का अर्चिरादिरूप मार्ग एक ही है अथवा उसके अनेक भेद हैं। **अर्चिरादिना तत्प्रथितेः** [क्षतिग्रस्त उद्धरण का अनुमानित पुनःस्थापन] इस सूत्र में व्यासमहर्षि ने सिद्धान्त किया है कि ब्रह्मप्राप्ति के अधिकारी समस्त प्रपन्नों का अर्चिरादिरूप राजमार्ग एक ही है। पुराणादि ग्रन्थों में अन्य मार्गों के वर्णन मिल सकते हैं, किन्तु श्रुतियाँ अर्चिरादिमार्ग का ही बोधन करती हैं। इसीलिए सभी प्रपन्नों का मार्ग एक समझना चाहिए।
+
+दूसरी बात समझनी है। क्या ये बारह अभिमानी देवता अपने-अपने स्थान पर खड़े रहकर, किसी नये आये हुए मनुष्य को रास्ता बताने वाले की भाँति, केवल रास्ता दिखाते हैं? ऐसा नहीं। श्रीपति ने इन्हें दिव्य वैकुण्ठयात्रा कराने की आज्ञा दी है। इसलिए ये स्वयं ऐसे प्रपन्न के सम्मुख जाकर उसका आदरपूर्वक स्वागत करते हैं, उसे अपनी सीमा तक पहुँचाते हैं और उसके बाद का देवता वहाँ उसे लेने आता है। **आतिवाहिकास्तल्लिङ्गात्**—‘पाठ में प्राप्त लक्षणों से ज्ञात होता है कि ये आगे ले जाने वाले देवता हैं’—इस सूत्र में यह सिद्ध होता है। *आतिवाहिक* शब्द ही एक स्थान से दूसरे स्थान तक ले जाने का अर्थ प्रकाशित करता है। विद्युत् से सम्बद्ध अमानव मार्गदर्शक के विषय में श्रुति कहती है, **स एनान् ब्रह्म गमयति**—‘वह इन्हें ब्रह्म तक पहुँचाता है।’ इसलिए विद्युत् से सम्बद्ध वही अमानव परमब्रह्म तक ले जाने वाला है। उसके आगे आने वाले वरुण, इन्द्र और प्रजापति उसका सम्मान करने वाले अनुग्राहक तथा सहायक हैं और आतिवाहिकों में गिने जाते हैं।
+
+तीसरी बात इन आतिवाहिक देवताओं का क्रम है—कौन किसके पश्चात् आता है? इनके क्रम को समझाने वाली प्रधान श्रुतियाँ निम्नलिखित हैं।
+
+छान्दोग्य में कहा गया है—
+
+> अथ यद्यस्मिञ्छव्यं कुर्वन्ति यदि च न … अर्चिषमभिसम्भवन्ति । अर्चिषोऽहरह्न आपूर्यमाणपक्षम् … आपूर्यमाणपक्षाद्यान्षण्मासानुदङ्ङादित्य एति … मासेभ्यः संवत्सरम् … आदित्याच्चन्द्रमसं चन्द्रमसो विद्युतम् । तत्पुरुषोऽमानवः । स एनान् ब्रह्म गमयति । एष देवपथो ब्रह्मपथः । एतेन प्रतिपद्यमाना इमं मानवमावर्तं नावर्तन्ते॥
+
+[पाठ संदिग्ध : यहाँ मूल के बिगड़े हुए संस्कृत उद्धरण का आशय सुरक्षित रखते हुए कुछ अंश सामान्य रूप में रखे गये हैं; पूरा प्रमाणित पाठ समझकर न पढ़ें।] ब्रह्मवेत्ता के पुत्र उसके प्रेतकर्म करें अथवा न करें, वह पहले अर्चिस् अर्थात् अग्नि के अभिमानी आतिवाहिक को प्राप्त करता है। वह आकर उसका आदर करता है और उसे आगे ले जाता है। अर्चिस् से दिन के अभिमानी देवता, दिन से शुक्लपक्ष के अभिमानी देवता, वहाँ से उत्तरायण के देवता और फिर संवत्सर के अभिमानी देवता की प्राप्ति होती है। उसके बाद सूर्य, चन्द्रमा और विद्युत् के अभिमानी देवताओं को प्राप्त होता है। विद्युत् से सम्बद्ध *अमानव* कहलाने वाला आतिवाहिक ब्रह्मवेत्ता को मार्ग दिखाकर परमब्रह्म तक पहुँचाता है। यही देवयान अथवा देवपथ है। इसी में प्रत्येक देवता उसे अपनी-अपनी सीमा तक ले जाता है। इस मार्ग पर चलने वाले फिर मनुष्यादि शरीर धारण करके जन्म-मरण के उस चक्र में नहीं आते जो जल उठाने वाले घूमते हुए यन्त्र की भाँति निरन्तर घूमता रहता है। यहाँ बारह में से कुछ की क्रमशः चर्चा की गयी है; शेष का नामोल्लेख नहीं हुआ है।
+
+इसी प्रकार कौषीतकि में कहा है—
+
+> स एतं देवयानं पन्थानमापद्याग्निलोकमागच्छति, स वायुलोकं, स वरुणलोकं, स आदित्यलोकं, स इन्द्रलोकं, स प्रजापतिलोकम्॥
+
+[पाठ संदिग्ध : कन्नड़ लिपि में उद्धृत मूल के आधार पर पाठ सामान्यीकृत है।] ब्रह्मवेत्ता देवयानमार्ग को प्राप्त होकर अग्निलोक, वायुलोक, वरुणलोक, आदित्यलोक, इन्द्रलोक और प्रजापतिलोक से जाता हुआ अन्त में परमब्रह्म का लोक वैकुण्ठ प्राप्त करता है। यहाँ अग्नि कहने के बाद दिन, शुक्लपक्ष और उत्तरायण का उल्लेख नहीं है; केवल वायु, वरुण, सूर्य, इन्द्र और चतुर्मुख ब्रह्मा के लोक कहे गये हैं। जैसे बारह नगरों वाले मार्ग में किसी वर्णनकर्ता ने केवल कुछ नगर गिना दिये हों, उसी प्रकार इस उपनिषद् की बात समझनी चाहिए। इससे पृथक् मार्ग का विधान नहीं होता।
+
+इसी प्रकार बृहदारण्यक में पञ्चाग्निविद्या के प्रसङ्ग में कहा गया है—
+
+> ये चेमेऽरण्ये श्रद्धां सत्यमुपासते तेऽर्चिषमभिसम्भवन्ति … अह्न आपूर्यमाणपक्षम् … षण्मासानुदङ्ङादित्य एति … देवलोकम् … आदित्यं … वैद्युतम् । वैद्युतात्पुरुषोऽमानवः स एत्य ब्रह्मलोकान्गमयति॥
+
+[पाठ संदिग्ध : लुप्त अंशों के स्थान पर तीन बिन्दु हैं; पूरा संस्कृत मूल होने का दावा नहीं।] यहाँ द्युलोक, पर्जन्य, पृथ्वी, पुरुष और स्त्री रूप पाँच अग्नियाँ विवक्षित हैं। श्रद्धा अथवा आहुति, वर्षा, अन्न और रेतस् से सम्बन्धित इन पाँच अग्नियों में जीवात्मा की गति होती है। इनमें उसके अन्तरात्मारूप परमब्रह्म का ज्ञान जिनको है, वे पञ्चाग्निविद्यावेत्ता हैं। और जो वन में रहकर श्रद्धापूर्वक ‘सत्य’ शब्दवाच्य परमात्मा का उपासन करते हैं, वे दूसरे उपासक हैं। दोनों ही अन्त में अर्चिस् के अभिमानी देवता को प्राप्त होते हैं। उससे दिन, शुक्लपक्ष, उत्तरायण, वायुलोक, सूर्य और चन्द्रमा होते हुए वैद्युत अथवा विद्युत् के अमानव मार्गदर्शक से परमब्रह्म को प्राप्त होते हैं। यहाँ भी क्रम के कुछ पद बताये गये हैं और कुछ नहीं।
+
+इस प्रकार विभिन्न श्रुतियों में क्रम के भिन्न-भिन्न अंशों का नामोल्लेख होने से यह निर्धारित करने में अनेक पूर्वपक्ष उठते हैं कि वास्तव में किसके बाद कौन आता है। श्रीभाष्य के चतुर्थ अध्याय के तृतीय पाद में उन सभी पूर्वपक्षों का खण्डन करके निर्णय किया गया है। उसी के अनुसार श्रीनिगमान्तदेशिक इस अधिकार के आरम्भिक श्लोक में ठीक क्रम बताते हैं। श्रीवात्स्यवरददेशिक की *परमार्थस्तुति* का यहाँ उद्धृत श्लोक भी यही क्रम प्रकट करता है। प्रतिलिपि में उस संस्कृत श्लोक के बहुत से अक्षर अस्पष्ट हैं। जो अंश पहचाने जाते हैं उनमें अग्नि, दिन, शुक्लपक्ष, उत्तरायण, संवत्सर, वायु, सूर्य, चन्द्रमा, विद्युत्, वरुण, इन्द्र और धाता का स्पष्ट उल्लेख है। वहाँ विरजा में स्नान करने के बाद नित्यवैकुण्ठ की प्राप्ति, परमब्रह्म का सायुज्य और उसके साथ समान भोग का वर्णन भी है। [पाठ संदिग्ध : श्लोक के सभी अक्षर सुनिश्चित न होने के कारण यहाँ उसका अप्रमाणित सम्पूर्ण पाठ नहीं गढ़ा गया है।] यहाँ उद्धृत अन्य संक्षिप्त श्लोक भी इन्हीं पदों का स्मरण कराता है—
+
+> अर्चिरहः सितपक्षानुदगयनाब्दमरुदर्केन्दून् ।  
+> … वैद्युतवरुणेन्द्रप्रजापतीन् आतिवाहिकान् …॥
+
+[पाठ संदिग्ध : आंशिक उद्धरण।] आशय यह कि अग्नि, दिन, शुक्लपक्ष, उत्तरायण, संवत्सर, वायु, सूर्य, चन्द्रमा, विद्युत्, वरुण, इन्द्र और प्रजापति, ये बारह आतिवाहिक हैं। प्रपन्न स्थूल देह छोड़ते समय भी इन्द्रियों, प्राण और भूतसूक्ष्मों के साथ सूक्ष्म देह से संयुक्त रहता है। प्रश्न यह है कि इस प्रकृतिमय सूक्ष्म देह का त्याग कहाँ होता है। आगे बताया जाता है कि विरजा नदी में अवगाहन करने पर उसका त्याग होता है। तब तक वह जीवात्मा के साथ रहता है।
+
+**अर्चिरादिगति और आतिवाहिकों का निरूपण**
+
+इसके आगे एक दीर्घ तमिळ वाक्य में इस देवयानयात्रा का वर्णन है। *पुऱप्पट्टु* अर्थात् ‘बाहर ले चलकर’ इस पद की व्याख्या से पहले, पिछले अधिकार का अभिप्राय एक दृष्टान्त के द्वारा प्रस्तुत किया जाता है—
+
+> இப்படி மூர்த்தந்ய நாடியிலே பிரவேசிதனான முமுக்ஷுவை, ஸ்தூல சரீரமாகிற பிரஹ்மபுரத்தினின்றும், பிரஹ்மநாடியாகிற தலைவாசலாலே, வத்ஸலனான ஹார்தன், வார்த்தை சொல்லக் கற்கிற முகவச்யனான ராஜகுமாரனை ராஜா எடுத்துக்கொண்டு உலாவினாற்போலே கொண்டு புறப்பட்டு …
+
+[अनुमानित पाठ-संशोधन : तमिळ उद्धरण कन्नड़-लिप्यन्तरण से पुनः तमिळ लिपि में लिखा गया है; कुछ कृदन्तों और ‘मूर्धन्य’ पद का पाठ संदिग्ध है।] ‘इस प्रकार, ऊपर जाने वाली मूर्धन्य नाड़ी में प्रवेश कराये गये मुमुक्षु को हृदय में विराजमान वात्सल्यशील परमेश्वर ब्रह्मपुर कहलाने वाली स्थूल देह से ब्रह्मनाड़ी नामक मुख्य द्वार के द्वारा बाहर ले आते हैं, जैसे कोई राजा, अभी-अभी बोलना सीखते हुए अपने मनोहर मुख वाले छोटे राजकुमार को, जो सभी का मन हर लेता है, स्नेहपूर्वक गोद में उठाकर घुमाता है।’
+
+*इप्पडि* का अर्थ ‘इस प्रकार’ है, अर्थात् पूर्वाधिकार में कहे हुए ढंग से। *मूर्धन्य नाडियिले* का अर्थ हृदयप्रदेश में स्थित उस विशिष्ट ऊपर जाने वाली नाड़ी में है, जो अन्य सौ नाड़ियों से भिन्न है। *प्रवेशितनान* का अर्थ उसमें प्रवेश कराया गया; *मुमुक्षुवै* का अर्थ यहाँ मोक्ष की अभिलाषा वाले प्रपन्न को; और *ब्रह्मपुरत्तिल् निन्ऱुम्* का अर्थ स्थूल देह से, जिसे वेद ब्रह्मपुर कहते हैं। *ब्रह्मनाडियागिऱ तलैवासलाले* का अर्थ ब्रह्मनाड़ी कहलाने वाले प्रधान द्वार से। *वत्सलनान हार्दन्* अर्थात् हृदयगुहा में रहने वाले वे सर्वेश्वर, जिनका इस प्रपन्न के प्रति विशेष वात्सल्य है। आगे आने वाले सभी क्रियापदों का कर्ता यही हार्द परमेश्वर हैं। यह जीव इतने दिनों तक उनसे अलग था, किन्तु अब शरणागति करके लौट आया है। इसलिए अपने वात्सल्य से प्रेरित होकर भगवान् स्वयं अथवा अपने अनुचरों से जिन-जिन उपकारों को सम्पन्न कराते हैं, उन्हीं का प्रतिपादन इन क्रियापदों से होता है।
+
+तमिळ वाक्य में बाहर निकालना, मार्ग प्रकट करना, मार्ग में चलाना, भोगों का अनुभव कराना, आगे भेजना, निकट आकर्षित करना, देना, मिलाना, समीप पहुँचाना, सामने से स्वागत कराना, अलङ्कृत कराना, प्रवेश कराना, निमज्जित कराना, दर्शन कराना, उपयुक्त कार्य सम्पन्न कराना, भीतर ले आना, दिखाना, ग्रहण करना, आसन पर प्रतिष्ठित करना और वहाँ रहने देना—ऐसी दीर्घ क्रियापदावली आती है। [पाठ संदिग्ध : कन्नड़-लिप्यन्तरण में कुछ निकटार्थक क्रियापद अस्पष्ट हैं; जहाँ सम्भव है, आगे उनकी व्याख्या से अर्थ निर्धारित किया गया है।] उन सभी के कर्ता हृदय में अवस्थित भगवान् ही हैं। *वार्त्तै सोल्लक्कर्किऱ* का अर्थ है अभी बोलना सीखने वाला, जो मनोहर बाल-वचन बोल रहा है। *मुखवश्यनान* अर्थात् ऐसा सुन्दर मुख वाला, जिससे राजा तथा अन्य देखने वाले भी वशीभूत हो जायें। *राजा एटुत्तुक्कोण्डु उलाविनाऱ्पोले*—जैसे पिता राजा पुत्र को गोद में लेकर स्नेह से इधर-उधर घुमाये। उसी तरह भगवान् अपने पुनः प्राप्त पुत्ररूप जीव को प्रेम से बाहर लाते हैं।
+
+मूर्धन्य नाड़ी और ब्रह्मनाड़ी को दो भिन्न नाड़ियाँ नहीं मानना चाहिए। इसी एक नाड़ी को ‘मूर्धन्य’ अर्थात् मस्तक की ओर जाने वाली क्यों कहते हैं; स्थूल शरीर को ‘ब्रह्मपुर’ क्यों कहा जाता है; और इस नाड़ी को परमब्रह्म तक ले जाने वाला मुख्य द्वार क्यों माना जा सकता है—इन बातों की यहाँ व्याख्या है। भगवान् के परम भक्त एवं उनके चरणकमलों की शरण लेने वाले जीव को जब पहली बार भगवान् की अपनी पुरी दिव्य वैकुण्ठ जाने का अवसर मिलता है, तो उसका सुवागत करके राजप्रासाद में ले आना युक्तिसङ्गत है। अतः भगवान् को उस नगर के मुख्य द्वार ब्रह्मनाड़ी पर स्थित मानकर यह समझ सकते हैं कि वे अपने आज्ञाकारी आतिवाहिकों को उसे वैकुण्ठ ले जाने का आदेश देते हैं।
+
+दूसरा अभिप्राय भी सम्भव है। भगवान् अभी तक जीव की स्थूल देह के दहरहृदय में विराजमान थे। अब स्थूल शरीर शव होने वाला है; अतः पहले जैसी अवस्था में उसी में निवास करने का प्रयोजन नहीं रहता। वे अपने प्रिय जीव के साथ ही बाहर निकलकर ब्रह्मनाडीरूप मुख्य द्वार को तेजोमय कर देते हैं और जीव को उसमें प्रविष्ट कराते हैं। इसीलिए उसे ‘प्रधान द्वार’ कहा गया हो। अथवा अर्चिरादि-मार्ग को सब प्रपन्नों के लिए एक ही सिद्ध करने वाले सूत्र के अनुसार उस राजमार्ग के प्रवेश के लिए यही एक प्रधान द्वार है, इसलिए ऐसा कहा गया हो। स्थूल शरीर का ‘ब्रह्मपुर’ नाम क्यों लिया गया? क्योंकि दहरविद्या के प्रसङ्ग में श्रुति कहती है—
+
+> अथ यदिदमस्मिन् ब्रह्मपुरे दहरं पुण्डरीकं वेश्म …
+
+‘अब इस ब्रह्मपुर में छोटा कमलाकार निवासस्थान है …।’ उसी श्रुतिप्रयोग से यहाँ ब्रह्मपुर कहा गया है। कोई पूछ सकता है कि अष्टगुण, विभव और ऐश्वर्य से परम महिमाशाली भगवान् इस हीन शरीर में रहने वाले जीव की इतनी स्नेहपूर्ण सेवा क्यों करेंगे। *वत्सल* विशेषण इस शङ्का का निराकरण करता है। बछड़ा मलिन अथवा कीचड़ से भरा हो तब भी गाय का उसमें विशेष स्नेह रहता है। वैसे ही भगवान् शरणागत के दोषों पर दृष्टि न रखकर उससे प्रेम करते हैं। ग्रन्थ में बछड़े के प्रति स्नेहवश गाय के दूध देने का दृष्टान्त आरम्भ होता है—
+
+> यथैव धेनुः स्नेहाद्वत्से वत्सला …
+
+[पाठ संदिग्ध : शेष अक्षर स्पष्ट नहीं हैं।] जिस प्रकार गाय अपने बछड़े के प्रति वात्सल्य से दूध की धारा प्रवाहित करती है, उसी प्रकार सर्वेश्वर अपने पुत्ररूप जीव के प्रति अपार वात्सल्य से आगे वर्णित समस्त उपकारों की वर्षा करते हैं। जैसे गाय दूध की वर्षा करती है, वैसे वे जीव पर अमृत बरसाते हैं।
+
+यह पूर्वारम्भ में प्रयुक्त राजपुत्र के दृष्टान्त का ही पुनः निरूपण है। वहाँ बताया गया था कि राजकुमार उस अवस्था में पिता से बिछुड़ गया था, जब वह बोलना भी नहीं जानता था। अब वही बालक परमगुरु की कृपा के प्रभाव से थोड़ा बोलना सीखकर पिता के पास वापस आया है। पूर्व अवस्था में उसे किसी बात का ज्ञान ही नहीं था; अब गुरुजनों ने धायमाताओं की तरह उसकी देखभाल करके कुछ ज्ञान दिया और दो-चार शब्द सिखा दिये हैं। उस मनोहर बालक को, जो अपने पिता की तरह आठों गुणों से शोभायमान है, देखकर राजा प्रसन्न होता है और उसे उठाकर दुलारता है। इसी प्रकार सर्वेश्वर जीव का स्वयं सत्कार करते हैं, अपने पार्षदों को उसे आदरपूर्वक ले आने की आज्ञा देते हैं और अन्त में उसे अपने राजप्रासाद में ऐसी अवस्था देते हैं जहाँ निरन्तर अखण्ड परमानन्द प्राप्त होता है।
+
+अब वास्तविक अर्चिरादिगति का वर्णन प्रारम्भ होता है। उसके विषय में आळ्वारों की चार दिव्य सूक्तियाँ उद्धृत हैं। पहली में प्रचण्ड किरणों वाले स्थिर सूर्य-मण्डल के ठीक मध्य से जाने की बात है। दूसरी में दसों दिशाओं में प्रकाश फैलाने वाले सूर्य के मण्डल को भेदकर प्रवेश करने की बात है। तीसरी में उग्र सूर्य-मण्डल के बीच से होकर जाने की बात है। चौथी में अन्धकार को दूर करने वाले अग्नितुल्य सूर्य-मण्डल के मध्य से ऊपर उठाकर, उसके पार प्रतिष्ठित करके, पुनरागमन की सीढ़ी हटा देने का वर्णन है। इनके कन्नड़-लिप्यन्तरित तमिळ पाठ में बहुत क्षति है। सुरक्षित पहचाने जाने वाले अंश ये हैं—
+
+> … கடுங்கதிரோன் மண்டலத்தின் நன்னடுவுள் … போய் …  
+> தேரார் … கதிரோன் மண்டலத்தைக் கீண்டு புக்கு …  
+> சண்ட மண்டலத்தினூடு சென்று …  
+> இருள் அகற்றும் எரிகதிரோன் மண்டலத்தின் ஊடு ஏற்றி வைத்து ஏணியை நீக்கி …
+
+[पाठ संदिग्ध : ये सुरक्षित खण्ड तमिळ लिपि में लिखे गये हैं; चार सम्पूर्ण मूल पाशुरों की प्रमाणित पुनर्रचना नहीं हैं।] पहले उद्धरण में *मन्नुम्* का अर्थ बहुत काल तक बने रहने वाला; *कडुम्* का अर्थ तीक्ष्ण; *कदिरोन्* का अर्थ किरणों वाला सूर्य; *मण्डलम्* का अर्थ सूर्य-मण्डल; *नन्नडुवुळ्* का अर्थ उसके ठीक मध्य में; *अन्नदोर्* का अर्थ ऐसा अद्वितीय अथवा श्रेष्ठ; और *पोय्* का अर्थ जाकर है। अभिप्राय है कि अर्चिरादिमार्ग का अनुसरण करने वाला जीव सूर्य-मण्डल को प्राप्त होकर सूर्याभिमानी देवता से सम्मानित होता है और उसके द्वारा दिखाये गये एक द्वार से आगे जाता है। बृहदारण्यक श्रुति का यह कथन भी इसी अर्थ का बोधक है—
+
+> स आदित्यमागच्छति । तस्मै स तत्र विजिहीते यथाम्बरस्य खम् । तेन स ऊर्ध्व आक्रमते॥
+
+[पाठ संदिग्ध : कन्नड़ व्याख्या की सहायता से संस्कृत पाठ सामान्यीकृत है।] ब्रह्मवेत्ता वायुलोक से आदित्यलोक को प्राप्त होता है। सूर्य उसके लिए *अम्बर* कहलाने वाले विशेष वाद्य के छिद्र के समान एक द्वार खोलता है और वह उसके द्वारा ऊपर जाता है। यही पहले तमिळ वचन का तात्पर्य बताया गया है।
+
+दूसरी सूक्ति में *तेर् आर्* से रथ में परिपूर्ण रूप से विराजमान अथवा रथ को भरने वाला, *निक्क* से व्याप्त अथवा परिपूर्ण, *कदिरोन्* से किरणयुक्त सूर्य और *मण्डलत्तैक् कीण्डु पुक्कु* से सूर्य-मण्डल को चीरकर प्रवेश करना कहा गया है। **मण्डलं भित्त्वा**—‘मण्डल को भेदकर’—और **आदित्यं भिनत्ति**—‘वह सूर्य को भेदता है’—ये श्रुतिप्रयोग भी उसी घटना को सूचित करते हैं। भेदन का अभिप्राय सूर्यदेव द्वारा दिखाये हुए छिद्र से होकर जाना है। तीसरे उद्धरण में *चण्ड मण्डलत्तिन्* का अर्थ कठोर अथवा उग्र किरणों वाला सूर्य-मण्डल है, जिसकी इस विशेष मार्ग में प्रपन्नों से भिन्न व्यक्तियों को प्राप्ति नहीं होती। *ऊडु चेन्ऱु* का अर्थ उसके मध्य से होकर जाना है। चौथी सूक्ति कहती है कि भगवान् यात्री को अन्धकार हरने वाले प्रखर सूर्य-मण्डल के मध्य से ऊपर ले जाकर दिव्यवैकुण्ठ तक पहुँचाते हैं, वहाँ स्थापित करते हैं और संसार में लौट आने की मानो ‘सीढ़ी’ निकाल देते हैं। इस प्रकार वहाँ से पुनरावृत्ति नहीं होती।
+
+तमिळ व्याख्या में देवयान, अर्चिरादि, ब्रह्मपथ अथवा शुक्लगति नामों से प्रसिद्ध मार्ग को *वळिप्पडुत्ति*—‘मार्ग प्रकट करके उसमें प्रविष्ट कराते हैं’—ऐसा कहा गया है। आळ्वार के एक पद में देवताओं के साथ जाकर विरजा पार करने तथा जन्मरूप क्रूर कारागार का बन्धन काटने की चर्चा आती है। *अवरोडु* और *चेन्ऱु* से उन मार्गदर्शकों के साथ जाना, *तन् पिऱविगळिन् चिऱै* से जन्मों का कारागार और *अऱुवर्* से उसका बन्धन काटना अभिप्रेत है; यहाँ सूक्ष्म देह का परित्याग भी उसी अभिप्राय में निहित है। प्रस्तुत *तिरुवाय्मोळि* के दस पाशुरों के फल-वचन में नम्माळ्वार् उन श्रीपति की स्तुति करते हैं जिन्होंने देवताओं के आश्रयस्वरूप क्षीरसागर का मन्थन किया। शब्द और अर्थ के माधुर्य से परिपूर्ण ये दस पाशुर आळ्वार की वाचिक कैङ्कर्यरूप सेवा हैं। उनका अभ्यास करने वाले साधक आतिवाहिकों से सत्कार पाकर विरजा पर पहुँचते हैं, जन्मबन्धनरूप सूक्ष्म देह छोड़ते हैं और बन्धनागार से मुक्त होते हैं—व्याख्याकार यही तात्पर्य बतलाते हैं। [पाठ संदिग्ध : फलश्रुति का तमिळ मूल अधिकतर नष्ट है; अतः उसे सम्पूर्ण पद बनाकर प्रस्तुत नहीं किया गया है।]
+
+इसके बाद मार्ग में स्वागत करने वाले देवताओं का क्रम पुनः गिनाया गया है—अर्चिस् अथवा अग्नि, दिन, शुक्लपक्ष (तमिळ प्रतिलिपि में ‘पूर्वपक्ष’), उत्तरायण, संवत्सर, वायु, सूर्य, चन्द्रमा, विद्युत्, तथा विद्युत् से सम्बद्ध अमानव के सहायक वरुण, इन्द्र और प्रजापति। ये ही *वळिनडत्तुम् मुदलिगळ्*, अर्थात् स्वागत करके साथ ले चलने वाले ज्ञानी आतिवाहिक हैं। मुख्य रूप से सर्वेश्वर ही यह यात्रा कराते हैं। वराहपुराण का कथन उद्धृत है—
+
+> अहं स्मरामि मद्भक्तं नयामि परमां गतिम्॥
+
+‘मैं अपने भक्त का स्मरण करता हूँ और उसे परमगति तक पहुँचाता हूँ।’ यहाँ अन्तकाल की अनुकूल भगवत्स्मृति करवाना और परमगति प्रदान करना अभिप्रेत है। इसीलिए *तान् प्रधानमाय् नडत्ति* का अर्थ है कि भगवान् स्वयं प्रधान मार्गदर्शक बनकर चलाते हैं। *अव्वो एल्लैगळिल्* से इन बारह देवताओं की प्रत्येक सीमा अभिप्रेत है। उन सीमाओं में भी भगवान् प्रपन्न को पाञ्चरात्र आदि भगवच्छास्त्रों में विस्तार से वर्णित विविध दिव्य भोगों का अनुभव कराते हैं। इस वाक्य से आतिवाहिकों की संख्या और नाम, प्रत्येक की सीमा तक ससम्मान पहुँचाने का क्रम, विद्युत् के अमानव द्वारा अन्त तक पहुँचाया जाना, अगले तीन देवताओं का सहयोग, मार्ग में सत्कार और भोगों की प्राप्ति, तथा इन सबका प्रधान आयोजक सर्वेश्वर होना—ये सभी बातें प्रतिपादित होती हैं।
+
+मार्ग में होने वाले सत्कार और भोग की पुष्टि करने के लिए व्याख्याकार भगवच्छास्त्रों का यह संस्कृत प्रमाण उद्धृत करते हैं—
+
+> अथैनममरास्तत्र सह दिव्याप्सरोगणैः ।  
+> सोपहाराः प्रहर्षेण प्रत्युद्यन्त्युपागतम् ॥  
+> अर्चिरादिकया गत्या तत्र तत्र कृतसत्कृतिः ।  
+> अतीत्य लोकानभ्येति वैकुण्ठं नीतकल्मषः ॥
+
+[अनुमानित पाठ-संशोधन : कन्नड़ अर्थ के अनुसार कुछ संस्कृत विभक्तियाँ पूर्ण की गयी हैं।] ‘तब वहाँ देवगण दिव्य अप्सराओं के समूहों के साथ, उपहार लेकर, अत्यन्त हर्ष से उस आगन्तुक के स्वागत के लिए सामने आते हैं। अर्चिरादिमार्ग से जाते हुए प्रत्येक स्थान पर सत्कृत होकर, उन लोकों को पार करके तथा समस्त कल्मषों से रहित होकर वह वैकुण्ठ को प्राप्त होता है।’
+
+शाकटायनसंहिता में दिन और शुक्लपक्ष के बीच ‘कौमुदी’ नामक एक अन्य अभिमानी देवता कहा गया है। तथापि यहाँ श्रुति में प्रतिपादित बारह चरणों को ही प्रधान मानकर उनका निरूपण किया गया है। अन्य मार्ग से जाने वाले अप्रपन्नों के लिए भी चन्द्रमा की प्राप्ति का उल्लेख होता है। उनके लिए चन्द्राभिमानी देवता स्वर्ग की ओर जाने का मार्ग दिखाता है; वैकुण्ठ के अर्चिरादिमार्ग पर नहीं चलाता। इस प्रसङ्ग में उद्धृत तैत्तिरीय वचन के अनुसार दक्षिणायन में शरीर छोड़ने वाला प्रपन्न चन्द्रमा से सम्बद्ध सामीप्य पाकर वहाँ कुछ समय विश्राम कर आगे बढ़ता है। सूर्य जिस छिद्र को *अम्बर* नामक वाद्य के छिद्र के समान खोलता है, उसमें प्रवेश करते ही चन्द्रदेव स्वागत करके उसे ले जाते हैं; सत्कार के पश्चात् दुन्दुभि-वद्य के छिद्र के समान दूसरे छिद्र में प्रवेश कराते हैं। तुरन्त विद्युत् के अभिमानी देवता सामने आकर उसे ग्रहण करते हैं। इन्हीं का नाम *अमानव* है। वे प्रपन्न को वरुणलोक, इन्द्रलोक और चतुर्मुख ब्रह्मा के लोक की ओर से परमब्रह्म तक पहुँचाते हैं। इसलिए वरुण, इन्द्र और प्रजापति अपनी-अपनी सीमाओं में सत्कार और मार्गदर्शन करने वाले अनुग्राहक तथा सहायक माने गये हैं; प्रधान अन्तिम मार्गदर्शक नहीं। अन्य श्रुतियों में उस अमानव को *मानस* नाम भी मिला है। कुछ लोग अमानव और मानस को पृथक् मानकर अलग समाधान करते हैं; वह चर्चा इस प्रसङ्ग में आवश्यक नहीं। सर्वेश्वर अनेक ब्रह्माण्डों के ईश्वर हैं, इसलिए प्रत्येक ब्रह्माण्ड में अर्चिरादिगति का मार्ग समझना चाहिए। श्रीदेशिक के *परमपदसोपान* के अर्चिरादिपर्व में ये विषय बहुत विस्तार से सिद्ध किये गये हैं।
+
+**सूक्ष्मशरीर का परित्याग**
+
+इसके आगे सूक्ष्म प्रकृतिजन्य शरीर छोड़ने का विषय आरम्भ होता है। वहाँ उद्धरण है—
+
+> लोकं वैकुण्ठनामानं दिव्यं षाड्गुण्यसंयुतम् ।  
+> अवैष्णवानामप्राप्यं गुणत्रयविवर्जितम् …
+
+[पाठ संदिग्ध : शेष उद्धरण आगे है।] ‘वैकुण्ठ नामक दिव्य लोक, जो षाड्गुण्य से युक्त है, वैष्णवों से भिन्न जनों को अप्राप्य है तथा प्रकृति के तीन गुणों से रहित है …।’ यहाँ *दिव्यम्* का अर्थ अप्राकृत; और *षाड्गुण्यसंयुतम्* का अर्थ ज्ञान, बल, ऐश्वर्य, वीर्य, तेजस् और शक्ति—इन छह गुणों से सम्पन्न है।
+
+इसके बाद उद्धरण में उस दिव्य लोक की विशेषताएँ गिनायी जाती हैं। वहाँ *नित्यसिद्ध* जन रहते हैं, जो सदा भगवत्कैङ्कर्य में लगे रहते हैं और दिन के पाँचों कालों में अपने कर्तव्यों को सम्पन्न करते हैं। सभामण्डप, प्रासाद, उद्यान, उपवन, उतरने की सीढ़ियों वाले कुएँ, सरोवर तथा सुन्दर वृक्षों के समूह वहाँ शोभित हैं। वह *अप्राकृत* है—सुख-दुःख की आवर्तना उत्पन्न करने वाली प्रकृति के सम्बन्ध से रहित तथा शुद्ध आनन्द का आश्रय। देवगण उसकी स्तुति करते हैं। करोड़ों सूर्यों के समान प्रकाशमान होते हुए भी वह स्वतःप्रकाश है। शुद्ध सत्त्व का निरतिशय समुदाय है। यहाँ ‘सत्त्व’ का संकेत अप्राकृत दिव्य द्रव्य की ओर है, साधारण प्रकृति के सत्त्वगुण की ओर नहीं। ‘ऐसी प्रसिद्ध महिमा वाले वैकुण्ठलोक को मैं कब अपने दिव्य नेत्रों से देखूँगा?’ इस प्रश्न में बहुत काल से उसके दर्शन की तीव्र अभिलाषा व्यक्त हुई है।
+
+मूल तमिळ व्याख्या में ऐसे विशिष्ट देश को प्राप्त करना कहा गया है। जीव के साथ यहाँ तक चला आया सूक्ष्म शरीर कर्मफल भोगने के लिए नहीं रखा गया है। ब्रह्मविद्या अथवा न्यासविद्या के कारण उसका सम्बन्ध बना रहा, किन्तु केवल अर्चिरादिमार्ग में गमन करने के प्रयोजन से। जिस प्रकार नदी पार कर लेने वाला व्यक्ति उस नौका को पीछे छोड़ देता है जिससे वह पार आया था, उसी प्रकार भगवान् जीव से उस सूक्ष्म शरीर का परित्याग कराते हैं। भगवान् उसे विरजा तक लाकर नदी पार कराते हैं। इन परस्पर सम्बद्ध वाक्यों में सूक्ष्मशरीरत्याग और विरजातरण, दोनों का बोध है।
+
+विद्युत् से सम्बद्ध अमानव मार्गदर्शक उसे प्रकृतिमण्डल से परे, दिव्यवैकुण्ठ की सीमा तक ले आया है। पूर्वोक्त द्वितीय-जितन्त स्तोत्रों में उस दिव्य लोक की निरतिशय महिमा वर्णित है। प्रकृतिमण्डल और नित्यविभूति के बीच विरजा नदी है। इस स्थूल देहत्याग के बाद भी सूक्ष्म शरीर क्यों बना रहता है—यह प्रश्न उठता है। क्या श्रुति नहीं कहती—
+
+> तस्य पुत्रा दायमुपयन्ति सुहृदः साधुकृत्यां द्विषन्तः पापकृत्याम्॥
+
+‘उसके पुत्र उसकी सम्पत्ति को, मित्र पुण्यकर्मों को और शत्रु पापकर्मों को प्राप्त होते हैं।’ अतः देहत्याग के अवसर पर ही पुण्य-पाप का फल निर्दिष्ट रीति से अन्यत्र चला जाता है। तब इस आत्मा को कर्मफल भोगने की आवश्यकता कहाँ है? यदि कहा जाए कि आतिवाहिकों के सत्कार का अनुभव करने के लिए सूक्ष्म शरीर चाहिए, तो प्रश्न होगा कि उसी सूक्ष्म शरीर से नित्यविभूति में भी भोग क्यों न किया जाए? उत्तर यह है कि वह सूक्ष्म शरीर केवल प्रकृतिमण्डल के भीतर अर्चिरादियात्रा के लिए बना रहता है, कर्मफलभोग के लिए नहीं। प्रकृतिमण्डल पार करके विरजा के निकट पहुँचते ही उसकी उपयोगिता समाप्त हो जाती है।
+
+ग्रन्थ के पदों से यह समझना चाहिए कि विरजा के इस पार ही सूक्ष्म शरीर का परित्याग होता है, उसके बाद नदी पार की जाती है। ‘नदी के दूसरे तट तक पहुँचने के लिए ली हुई नाव को पार पहुँचकर छोड़ देना’ इस दृष्टान्त तथा ‘एक विशेष प्रदेश को प्राप्त करते ही’ इस पद का यही आशय है। कौषीतकि-ब्राह्मण के आधार पर उद्धृत ‘वैकुण्ठ की सीमा पर विरजा नाम की महानदी’ तथा ‘विरजा के समीप पहुँचकर सूक्ष्म शरीर छोड़ता है’ इन वचनों से वह नदी लीलाविभूति और नित्यविभूति की सीमा है। [पाठ संदिग्ध : इन दो वाक्यांशों का शाब्दिक संस्कृत पाठ स्पष्ट नहीं।] नदी पार करने के समय नाव उपयोगी है; नदी पार हो जाने पर नाव की आवश्यकता नहीं। उसी प्रकार यह सूक्ष्म शरीर प्रकृतिमण्डल में यात्रा करने के लिए ही था। अपना प्रयोजन सिद्ध हो जाने पर वह पुनः प्रकृति में मिल जाता है। प्रकृति का अंश होने से उसका अर्थ यह नहीं कि उसका सर्वथा अभाव हो जाता है। श्रुति स्वयं प्रकृति को अजन्मा कहती है—
+
+> अजामेकां लोहितशुक्लकृष्णाम् …
+
+‘एक अजन्मा, लाल, श्वेत और कृष्णवर्णा …।’ जो अजन्मा है उसका पूर्णतः अभाव नहीं होता। व्याख्याकार आगे कहते हैं कि ऐसे प्रमाणों के रहते सभी वस्तुओं का मिथ्यात्व कैसे स्वीकार किया जा सकता है, यह समझ में नहीं आता।
+
+यदि सूक्ष्म शरीर इस पार ही छूट गया, तो शरीररहित आत्मा विरजा को कैसे पार करेगी? कौषीतकि-ब्राह्मण में कहा गया है—
+
+> स आगच्छति विरजां नदीं तां मनसैवात्येति॥
+
+‘वह विरजा नदी तक पहुँचकर उसे केवल मन के द्वारा पार कर जाता है।’ अर्थात् मात्र सङ्कल्प से नदी पार करने की सामर्थ्य उसे प्राप्त होती है। भगवान् स्वयं यह पारगमन कराते हैं; इसी कारण मूल पाठ में विरजा पार कराने की प्रेरणार्थक क्रिया प्रयुक्त है।
+
+विरजा के आगे सर्वेश्वर उसे *अप्राकृत शरीर* प्रदान करते हैं। *परमपदसोपान* के दिव्यदेशप्राप्तिपर्व में वर्णित है कि अमानव उसे मधुर, शीतल तथा सुगन्धित विरजा में अवगाहन कराता है; नदी पार करने से वह पवित्र हो जाता है और मार्गदर्शक का स्पर्श तथा दिव्यदेशप्राप्ति होने पर प्रकृति से भिन्न दिव्य विग्रह पाता है। [पाठ संदिग्ध : मध्यवर्ती तमिळ वाक्य क्षतिग्रस्त है।] यहाँ *सालोक्य*—भगवान् के लोक में निवास—और *सारूप्य*—भगवद्रूप के अनुरूप दिव्य विग्रह—इनका बोध हुआ; सायुज्य का विवेचन आगे होगा। वर्तमान मूल में अमानव के करस्पर्श की पृथक् चर्चा नहीं है; सीधे अप्राकृत, विशुद्ध, दिव्यमङ्गल शरीर का प्रदान कहा गया है। वह सर्वेश्वर के रूप के अनुरूप चार भुजाओं तथा शङ्ख-चक्र से शोभित होता है।
+
+इसके आगे भगवान् के सभामण्डप तक के मार्ग का वर्णन कौषीतकि-ब्राह्मण में है। यात्री *आर* अथवा *आरम्मदीय* नामक सरोवर को और उसके आगे *सोमसवन* नामक अश्वत्थवृक्ष को प्राप्त करता है। [पाठ संदिग्ध : प्रतिलिपि में सरोवर का नाम ‘इरम्मदीय’ जैसा पढ़ा जाता है।] श्रुति में इस सरोवर, सोम से सम्बद्ध अश्वत्थ, अपराजिता पुरी, प्रभु के सभामण्डप और उसके हिरण्मय तेज का उल्लेख आता है; पूरा संस्कृत वाक्य स्पष्ट नहीं है। ये सभी श्रीपति की सभा के मार्ग में मिलते हैं। सरोवर का नाम शीतल आनन्द देने वाला स्थल होने का बोध कराता है। सोम नामक वृक्ष चन्द्रमा के समान अत्यन्त शीतल तथा आह्लादकारी है। आगे श्रुति उस सभा को सर्वेश्वर के दिव्यमङ्गल विग्रह से युक्त तथा बहुत तेजस्वी बताती है। छान्दोग्य में भी ब्रह्मचर्य में स्थित महाभागवत का सर्वेश्वर-भोग की अभिलाषा से इस मार्ग का अनुसरण करना तथा सरोवर-वृक्ष प्राप्त करना कहा गया है। इस प्रसङ्ग में तीन सरोवरों के नाम मिलते हैं—*आर*, *न्य* अथवा *अन्य* [पाठ संदिग्ध], और *आरम्मदीय*। श्रीदेशिक ने इनमें प्रधान तीसरे का नाम कहा और पहले दो को उसी के अन्तर्गत लक्षित किया। किसी समूह में प्रधान का निर्देश करके शेष का उपलक्षण करना भी एक प्रचलित रीति है।
+
+आगे कौषीतकि यात्रारत आत्मा के सत्कार का वर्णन करता है। पुष्पमालाएँ, सुगन्धित लेप, चूर्ण, सुन्दर वस्त्र और आभूषण लिये पाँच सौ दिव्य स्त्रियाँ अथवा अप्सराएँ सामने आती हैं। पाँच-पाँच सौ की नहीं, पाँच भिन्न प्रकार के उपहारों वाली सौ-सौ की पाँच टोलियाँ हैं—सौ मालाएँ लेकर, सौ सुगन्धित अञ्जन अथवा लेप लेकर, सौ गन्धचूर्ण लेकर, सौ वस्त्र लेकर और सौ आभूषण लेकर। [पाठ संदिग्ध : आरम्भ के दो सुगन्ध-द्रव्यों का पारस्परिक भेद प्रतिलिपि में अस्पष्ट है।] ये सभी श्रीपति के सभामण्डप में प्रवेश के योग्य दिव्य वेशभूषा से यात्री को अलङ्कृत करने के लिए आती हैं। श्रुति के कुछ शब्द इस प्रकार हैं—
+
+> तं पञ्चशतान्यप्सरसां प्रतिधावन्ति … शतं मालाहस्ताः, शतमञ्जनहस्ताः, शतं चूर्णहस्ताः, शतं वासोहस्ताः, शतं … । तं ब्रह्मालङ्कारेणालङ्कुर्वन्ति॥
+
+[अनुमानित पाठ-संशोधन : माला, अञ्जन, चूर्ण, वस्त्र और आभूषण के उल्लेख कन्नड़ अर्थ के आधार पर व्यवस्थित हैं; सटीक पाठभेद अनिश्चित है।] ‘पाँच सौ अप्सराएँ उसकी ओर दौड़ती हैं … सौ हाथों में मालाएँ, सौ हाथों में अञ्जन, सौ हाथों में चूर्ण, सौ हाथों में वस्त्र और सौ हाथों में [आभूषण] लिये। वे उसे ब्रह्म के अनुरूप अलङ्कार से अलङ्कृत करती हैं।’ *ब्रह्मालङ्कार* से केवल लौकिक भूषण नहीं, अपितु परमब्रह्म की सभा में प्रवेश के योग्य अलङ्कार समझना चाहिए।
+
+वहाँ उसे भगवद्गन्ध, भगवद्रस और भगवत्तेजस् भी प्राप्त होते हैं। कौषीतकि के कथन के अनुसार एक विशेष स्थान पर पहुँचने पर ब्रह्म की गन्ध उसमें प्रवेश करती है; दूसरे स्थान पर ब्रह्म का रस; और अपराजिता नामक स्थान पर ब्रह्म का तेजस्—
+
+> स आगच्छति … तं ब्रह्मगन्धः प्रविशति । स आगच्छति … तं ब्रह्मरसः प्रविशति । स आगच्छत्यपराजितमायतनं तं ब्रह्मतेजः प्रविशति॥
+
+[पाठ संदिग्ध : प्रथम दो स्थलों के नाम पढ़े नहीं जा रहे हैं।] सर्वेश्वर के सभामण्डप को सुशोभित करने के योग्य दिव्य गन्ध, रस और तेजस्, तीनों उस जीव में प्रवेश करते हैं।
+
+इसके बाद भगवान् की पुरी के गोपुरद्वार पर होने वाले सत्कार का वर्णन है। श्रीनम्माळ्वार् की दिव्यसूक्ति में कहा गया है—
+
+> குடியடியார் இவர் கோவிந்தன் தனக்கு …  
+> முடியுடை வானவர் முறைமுறை எதிர்கொள்ளக்  
+> கொடியணி நெடுமதிள் கோபுரம் குறுகினார் …
+
+[पाठ संदिग्ध : कन्नड़-लिप्यन्तरण में इन खण्डों के अतिरिक्त शब्द स्पष्ट नहीं हैं।] ‘ये तो गोविन्द के कुलपरम्परा से सेवक हैं। मुकुटधारी दिव्यजन एक-एक करके सामने आते हुए उनका स्वागत करते हैं। वे ध्वजाओं से सुसज्जित ऊँची प्राचीरों और गोपुर के निकट पहुँचते हैं।’ *इवर्* से वैकुण्ठ को आये हुए महान् भागवतोत्तम; *गोविन्दन् तनक्कु* से गोविन्द के लिए अथवा गोविन्द के अपने जन अभिप्रेत हैं। गोविन्द शब्द की व्युत्पत्ति व्याख्याकार दो प्रकार से देते हैं—धरती को अपने अधिकार में रखने वाला, अथवा अवतार के समय गौओं का पालन करने वाला। *कुडियडियार्* वे हैं जो अपने कुल की परम्परा से दास हैं। अथवा जिस प्रकार श्रीदेवी उस कुल की अधिष्ठात्री देवी हैं, वैसे ही ये उस कुल के सदा से अपने दास हैं। जब नित्यसूरियों को यह सम्बन्ध ज्ञात होता है तब वे स्तुति और सत्कार करते हैं।
+
+*मुड़ियुडै वानवर्* से अभिषिक्त अथवा मुकुटधारी नित्यसूरि समझने चाहिए। प्रश्न है कि राज्य तो केवल भगवान् का है, फिर ये अभिषिक्त कैसे? कैङ्कर्यरूप साम्राज्य की महिमा को जानकर ‘मैं सब प्रकार की सेवा करूँगा’ ऐसी भावना से सम्पन्न महनीय सेवक होने के कारण इन्हें भी अभिषिक्त कहा जाता है। *मुरै मुरै एदिर्कोळ्ळ* का अर्थ अलग-अलग, एक-एक करके सम्मुख जाकर स्वागत करना है। *कोडियणि* से ध्वजाओं से अलङ्कृत; *नेडुमदिळ् गोपुरम्* से ऊँची प्राचीरों वाला गोपुर; और *कुरुगिनर्* से उसके समीप पहुँचना है। शेष पाद में गोपुर तक ले आने का प्रयोजन प्रकट है—उस निरतिशय लावण्य के स्वामी श्रीपति के वैकुण्ठ में प्रवेश कराना, जो द्वयमन्त्र के उत्तरखण्ड के *श्रीमत्* पद से भी लक्षित हैं। नित्यसूरि द्वार से पहले ही बाहर आकर शुभागमन की कामना करते हैं, जीव द्वारा लीलाविभूति में सम्पन्न भगवत्-भागवत-कैङ्कर्य की प्रशंसा करते हैं, बारी-बारी अपना परिचय देते हैं और गोपुरद्वार तक साथ जाते हैं।
+
+भगवान् आगे इन्द्र और प्रजापति नामक विशिष्ट द्वारपालों को प्राप्त कराते हैं। ये उन पहले के मार्गस्थित देवेन्द्र और चतुर्मुख ब्रह्मा नहीं हैं; यहाँ उनके नाम द्वारपालों की संज्ञाएँ हैं। कौषीतकि के वचन में आता है—
+
+> स आगच्छतीन्द्रप्रजापती द्वारगोपौ …
+
+‘वह इन्द्र और प्रजापति नामक दोनों द्वारपालों तक आता है …।’ [पाठ संदिग्ध : उद्धरण का आगे का अंश क्षतिग्रस्त है।] अतः समान नामों के कारण पीछे के मार्गस्थान को फिर प्राप्त करना नहीं समझना चाहिए।
+
+आळ्वार् का अगला पद इन विशिष्ट राजोपचारों का वर्णन करता है—
+
+> வைகுந்தம் புகுதலும் வாசலில் வானவர்  
+> வைகுந்தன் தமர் எமர் எமது இடம் புகுத …  
+> வைகுந்தத்து அமரரும் முனிவரும் வியந்தனர் …
+
+[पाठ संदिग्ध : स्पष्ट अर्थ वाले अंश ही रखे गये हैं।] वैकुण्ठ में प्रवेश करने के साथ ही द्वारस्थित नित्यसूरि कहते हैं, ‘ये वैकुण्ठनाथ के प्रियजन हैं, इसलिए हमारे भी अपने हैं। हमारे स्थान में प्रवेश करके जिस कैङ्कर्यसम्पत्ति का अनुभव हम करते हैं, उसका तुम भी अनुभव करो।’ गुणों में निष्ठा रखने वाले तथा भगवत्सेवापरायण अमर और मुनिगण यह देखकर प्रसन्न अथवा विस्मित होते हैं कि पृथ्वी पर प्रकृतिबद्ध और इन्द्रियवश रहे जीव अब वैकुण्ठ में आ पहुँचे हैं। उनके मन में सौहार्द का भाव है कि ये भी अब हमारे समान सेवासाम्राज्य के भोक्ता होंगे।
+
+इसके अगले पाशुर में और भी स्वागत बताया गया है। तमिळ के स्पष्ट अंश हैं—
+
+> நிதியவர் … நல்ல வேதியர் … பாதங்கள் கழுவினர் …  
+> நிதியும் … நிறைகுட விளக்கமும் … எதிர்கொண்டனர் …
+
+[पाठ संदिग्ध : पूरा छन्द अत्यन्त क्षतिग्रस्त है।] श्रुतियों में स्तुत, भगवद्गुणगानपरायण तथा भगवदनुभव में अग्रणी नित्यसूरि अपने-अपने स्थान से प्रसन्न होकर आते हैं, पाद्य समर्पित करके अतिथियों के चरण धोते हैं। वे भगवान् के श्रीचरणों को ही शरणागत का प्रधान निधिरूप धन मानते हैं। अनुपम सौन्दर्यवती दिव्य स्त्रियाँ श्रीचूर्ण, पूर्णकुम्भ और दीप लेकर स्वागत करती हैं और भगवच्चरण का चिह्न श्रीशठारि भी सम्मानार्थ उपस्थित किया जाता है। नित्यसूरि भौतिक बन्धन छोड़कर अपने पास आये हुए इन जीवों की प्रशंसा करते हैं। वे ‘हम तो पुरातन मुक्त हैं’ इस प्रकार का अहङ्कार नहीं करते, प्रत्युत नम्रता से अतिथियों के चरण धोते हैं। व्याख्याकार कहते हैं कि आज भी महनीय भागवतों के देवालय में आने पर ऐसे सम्मान होते हैं।
+
+इन तीन दिव्य पदों से भगवान् द्वारा करवाये गये सर्वथा *अप्राकृत* राजोपचार सिद्ध होते हैं। लौकिक राजसम्मान अस्थिर और भययुक्त होते हैं। अनेक बार शासक के भय से किये जाते हैं, प्रेम से नहीं। यहाँ ऐसे भय या प्रतिबन्ध का स्थान नहीं; सब कुछ प्रीतिपूर्वक होता है। और उपहारों के द्रव्य स्वयं त्रिगुणात्मिका प्रकृति से सम्बन्धरहित हैं। इन दोनों अर्थों में इन्हें ‘अप्राकृत’ कहा जाता है। इसके आगे सर्वेश्वर उसे श्रीदेवीसहित परमसुन्दर राजसभा में ले जाते हैं, जहाँ निरुपाधिक, निरतिशय आनन्द विद्यमान है।
+
+अब वसिष्ठ और कराल जनक के संवाद में वसिष्ठ का कथन उद्धृत है—
+
+> अनयाहं वशीभूतः कालमेतन्न बुद्धवान् ।  
+> उच्चमध्यमनीचान्तां तामहं कथमावसे ॥  
+> अपेत्याहमिमां हित्वा संश्रयिष्ये निरामयम् ।  
+> अनेन साम्यं यास्यामि नानयाहमचेतसा ॥  
+> क्षमं मम सहानेन नैकत्वमनया सह॥
+
+[अनुमानित पाठ-संशोधन : कन्नड़ पदव्याख्या के आधार पर क्षतिग्रस्त संस्कृत रूप सामान्यीकृत हैं।] ‘मैं इस प्रकृति के वश में होकर इतने काल तक अज्ञानी रहा। उत्तम, मध्यम अथवा अधम देहों में घूमते हुए इस प्रकृति में कब तक निवास करूँ? इसे छोड़कर दोषरहित परमेश्वर का आश्रय लूँगा। उसी के साथ साम्य प्राप्त करूँगा, इस अचेतन प्रकृति के साथ नहीं। उनके साथ रहना मुझे उचित है; प्रकृति के साथ एकत्व उचित नहीं।’
+
+व्याख्याकार पदार्थ बताते हैं। *अनया* अर्थात् इस प्रकृति के द्वारा; *वशीभूतः* इसके अधिकार में पड़ा हुआ; *एतत्कालम्* अब तक; *न बुद्धवान्*—समझ न पाया, अतः अज्ञान में इतना समय व्यर्थ गया। *उच्च* से देवदेह आदि श्रेष्ठ देह; *मध्यम* से देव और निकृष्ट जीवों के बीच मनुष्यदेह; और *नीच* से पशु, पक्षी, कीट आदि शेष अधम शरीरों का ग्रहण है। *कथम् आवसे*—इन सबमें अपनी वास्तविक स्थिति मानकर कैसे रह सकता हूँ? *इमां हित्वा*—प्रकृति का त्याग करके; *अपेत्य*—उससे दूर होकर; *निरामयम्*—सर्वदोषरहित आनन्दस्वरूप परमेश्वर को; *संश्रयिष्ये*—अच्छी तरह शरण ग्रहण करूँगा। *साम्यं यास्यामि*—‘साम्य प्राप्त करूँगा’, जैसा श्रुति कहती है, **निरञ्जनः परमं साम्यमुपैति**, ‘निर्मल जीव परम साम्य को प्राप्त होता है।’ *न अनया अचेतसा*—इस ज्ञानशून्य जड़ प्रकृति के साथ साम्य नहीं। *क्षमं मम सह अनेन*—परमात्मा के साथ संयुक्त रहना मेरे लिए उचित है; *न एकत्वम् अनया सह*—इस प्रकृति के साथ एकत्व उचित नहीं।
+
+अभिप्राय यह है कि देह को ही आत्मा मानने की भ्रान्ति से मनुष्य ने अनेक जन्म और इतना समय गँवा दिया। अब अपने को शरीर से भिन्न जानकर शरीर की आत्मबुद्धि का त्याग करता और परमेश्वर का ही आश्रय लेता है। मुक्तिदशा में ब्रह्म के साथ साम्य प्राप्त करेगा; अचेतन प्रकृति से एकीभाव कभी उसके स्वरूप के अनुकूल न था। तैत्तिरीय में कही गयी एक अजन्मा त्रिवर्णा प्रकृति का, एक अजन्मा जीव के द्वारा भोग और दूसरे के द्वारा परित्याग, यहाँ स्मरणीय है—
+
+> अजामेकां लोहितशुक्लकृष्णां बह्वीः प्रजाः सृजमानां सरूपाः ।  
+> अजो ह्येको जुषमाणोऽनुशेते जहात्येनां भुक्तभोगामजोऽन्यः॥
+
+‘एक अजन्मा लाल, श्वेत और कृष्णवर्णा अपने स्वरूप के अनुरूप अनेक प्रजाओं को उत्पन्न करती है। एक अजन्मा जीव उसका उपभोग करता हुआ उसके साथ रहता है; दूसरा अजन्मा, भोग का अनुभव कर चुकने पर, उसे छोड़ देता है।’
+
+इसके बाद स्वयं भगवान् के दर्शन की उत्कट अभिलाषा कही गयी है—
+
+> क्रीडन्तं रमया सार्धं लीलाभूमिषु केशवम् ।  
+> मेघश्यामं विशालाक्षं कदा द्रक्ष्यामि चक्षुषा॥
+
+‘मैं अपने नेत्रों से उस मेघश्याम, विशालनेत्र केशव को कब देखूँगा, जो श्रीरमा के साथ लीलास्थलों में विहार करते हैं?’ *रमया सार्धम्*—श्रीलक्ष्मी के साथ; *लीलाभूमिषु*—लीलोद्यानों में; *केशवम्*—ब्रह्मा-रुद्रादि के भी स्वामी भगवान्; *मेघश्यामम्*—वर्षामेघ के समान श्यामवर्ण; *विशालाक्षम्*—विस्तीर्ण, सुन्दर नेत्रों वाले। मेघ के समान रूप से दर्शनमात्र में समस्त सन्ताप दूर करने की सामर्थ्य और विशाल नेत्रों से पूर्ण करुणा सूचित होती है। *चक्षुषा* से यहाँ अप्राकृत दिव्य चक्षु का अर्थ है। ‘कब देखूँगा?’ इस प्रश्न से परिपूर्ण ब्रह्मानुभव की तीव्र अभिलाषा प्रकट होती है। जिस प्रकार भरत का स्वागत करने को आये नागरिक राजकुमार के दर्शन को उत्सुक थे, वैसे ही वैकुण्ठ की ओर जाता प्रपन्न परमात्मदर्शन के लिए उत्कण्ठित है। *महाबाहुम्* यह अगला विशेषण उनके घुटनों तक लम्बे, पुष्ट और मनोहर बाहुओं का बोध कराता है।
+
+उक्त उत्कण्ठा को श्रीरामदर्शन की लालसा का यह श्लोक और स्पष्ट करता है—
+
+> मेघश्यामं महाबाहुं स्थिरसत्त्वं दृढव्रतम् ।  
+> कदा द्रक्ष्यामहे रामं जगतः शोकनाशनम् ॥  
+> दृष्ट एव हि नः शोकमपनेष्यति राघवः ।  
+> तमः सर्वस्य लोकस्य समुद्यन्निव भास्करः॥
+
+‘मेघ के समान श्याम, विशाल बाहुओं वाले, सत्त्व में स्थिर, दृढ़ व्रतधारी और जगत् के शोक का नाश करने वाले श्रीराम का हम कब दर्शन करेंगे? राघव के दर्शनमात्र से हमारा शोक दूर हो जाएगा, जैसे उदित सूर्य समस्त जगत् का अन्धकार मिटा देता है।’ *महाबाहु* का अर्थ दीर्घ, परिपुष्ट तथा सुन्दर बाहुओं वाले हैं। *स्थिरसत्त्वम्* शरणागतों की रक्षा में अचल निश्चय है। *दृढव्रतम्* यह बताता है कि सुग्रीव आदि के विपरीत कथन भी विभीषण जैसे शरणागत को बचाने के व्रत से उन्हें विचलित नहीं कर सकते। *जगतः शोकनाशनम्*—जगत् के सभी शोकों का नाशक। *द्रक्ष्यामहे*—कब दर्शन करेंगे? *दृष्ट एव*—ज्यों ही वे दृष्टिगोचर होंगे, अर्थात् हम उनका आश्रय ग्रहण कर उनके करुणाकटाक्ष के पात्र होंगे, वे हमारा सारा दुःख मिटा देंगे। जिस प्रकार उगता सूर्य समस्त लोक के तम का निवारण करता है, वैसे ही श्रीराम हमारे शोक को दूर करेंगे। इन श्लोकों में केवल रूप के दर्शन की इच्छा नहीं है; दर्शन से उत्पन्न होने वाली भगवत्सेवा भी अभीष्ट है। वैकुण्ठगामी प्रपन्न भी उसी प्रकार परमभोग्य भगवान् के लिए उत्कण्ठित है, जिससे ‘इतने दिनों तक मैं उन्हें देख और अनुभव नहीं पाया’ इस अभाव का सर्वथा अन्त हो जाए।
+
+हृदय में विराजमान सर्वेश्वर अपने प्रिय सेवक को स्वयं अपना स्वरूप दिखाते हैं। आगे तमिळ वाक्य कहता है कि वे आत्मा के स्वरूप का आविर्भाव कराते हैं, उसे अपने चरणकमलों के नीचे स्वीकार करते हैं और समान भोगत्व के लक्षण वाले *सायुज्य* को प्रदान करते हैं। श्रुति कहती है—
+
+> स्वेन रूपेणाभिनिष्पद्यते॥
+
+‘वह अपने वास्तविक स्वरूप में प्रकट होता है।’ भगवान् प्रकृतिसम्बन्ध से तिरोहित जीव के अपने स्वरूप का प्रकाश कराते हैं। उपनिषद् में कहे उसके आठ गुणों का आविर्भाव भी कराते हैं—
+
+> अपहतपाप्मा विजरो विमृत्युर्विशोको विजिघत्सोऽपिपासः सत्यकामः सत्यसङ्कल्पः॥
+
+‘पाप, जरा, मृत्यु, शोक, भूख और प्यास से रहित, सत्यकाम तथा सत्यसङ्कल्प।’ भगवान् उसे ‘अपने चरणारविन्दों के नीचे’ ग्रहण करते हैं। एक व्याख्या में इसका अर्थ है कि वे उसे अपने चरणों का तकिया बना लेते हैं; *सारप्रकाशिका* में अर्थ है कि अपने चरणारविन्द का कैङ्कर्य करने वाला बनाते हैं। दोनों व्याख्याओं का आशय सम्पूर्ण भगवत्सेवा ही है।
+
+यहाँ *सायुज्य* का अर्थ परमात्मा के साथ समान भोग वाला सम्बन्ध है, जीव का अपना पृथक् अस्तित्व नष्ट होना नहीं। परमात्मा से संयुक्त होने पर भी जीवात्माएँ परस्पर पृथक् रहती हैं। नवागत मुक्त को अनादि, अन्तहीन आनन्द का अनुभव करने वाले उसके सजातीय नित्यसूरियों के बीच प्रतिष्ठित किया जाता है। सर्वेश्वर, मुक्त और नित्यसूरि के भगवद्भोग में साम्य होने के कारण मूल में *समानभोगत्वलक्षण-सायुज्य* कहा गया है। **परमं साम्यमुपैति**—‘परम साम्य प्राप्त करता है’—इस श्रुति का यहाँ बोध है। **भोगमात्रसाम्यलिङ्गाच्च** ब्रह्मसूत्र बताता है कि केवल भोग में साम्य है; सृष्टि, स्थिति, जगत् का पालन और प्रलय आदि विशिष्ट ईश्वरीय व्यापारों में साम्य नहीं है। पिता अपने पुत्र को भोजन, वस्त्र तथा गृह आदि सुखों का सहभागी बना दे, पर पिता-पुत्र का भेद बना रहता है। जैसे दूध अपने में मिले जल को अपने गुणों के अनुरूप कर देता है—ऐसी काव्योपमा भी दी गयी है। इसी तरह सर्वेश्वर मुक्त में उसके स्वरूपानुकूल गुण प्रकट करके उसे समान भोग देते हैं, पर अपने विशिष्ट जगदीश्वरत्व का स्थानान्तरण नहीं करते।
+
+इतने दिनों से भटके हुए पुत्र को पिता के समान आनन्द प्राप्त होगा, इसमें सन्देह क्यों? श्रुति कहती है—
+
+> सोऽश्नुते सर्वान्कामान्सह ब्रह्मणा विपश्चिता॥
+
+‘वह सर्वज्ञ ब्रह्म के साथ सभी काम्य पदार्थों का अनुभव करता है।’ परमब्रह्म के कल्याणगुणों का अनुभव जीव ब्रह्म के *साथ* करता है। श्रुति के *सह* पद से भोग करने वाला जीव और ब्रह्म भिन्न-भिन्न हैं, यह स्पष्ट है। अतः यहाँ साम्य को सर्वथा अभेद मानना श्रुतिवाक्य के अनुकूल नहीं। समान भोग के आधार पर स्वरूप में पूर्ण तादात्म्य मानना भी उचित नहीं, न यह मानना उचित है कि किसी मुक्त का आनन्द कम और किसी का अधिक है। **द्वा सुपर्णा सयुजा सखाया**—‘दो पक्षी, साथ-साथ रहने वाले सखा’—इस श्रुति का सायुज्यभाव यहाँ अधिक अनुकूल है। लीलाविभूति में भी हार्द परमात्मा जीव के साथ थे; परमपद में वह संसर्ग पूर्णरूप से प्रकट होता है।
+
+इस लोक में सामान्य जीव का आनन्द सीमित तथा दुःखमिश्रित है। उपासक का आनन्द अपेक्षाकृत अधिक हो सकता है, किन्तु वह भी उसकी स्थिति के अनुरूप परिमित है। वैकुण्ठ में अनिर्वचनीय, निरतिशय एवं अपरिच्छिन्न आनन्द है, जिसका भोग भगवत्साम्य से होता है। यदि सर्वेश्वर के साथ ऐसा साम्य है, तो नित्यसूरियों के साथ साम्य निश्चय ही सिद्ध होता है। इसीलिए ‘अनन्त आनन्द वाले सेवकों के बीच प्रतिष्ठित करके’ यह पद उचित है। उनके साहचर्य से भोग में वैषम्य नहीं होता।
+
+पूर्वोक्त क्रियापदों में सर्वेश्वर द्वारा किये गये उपकारों का वर्णन था। अब उन सबका तात्पर्य समेटकर कहा जाता है कि सभी बाधाओं का निवारण होने, जीव के स्वस्वरूप का आविर्भाव होने और उसके आठ गुणों के प्रकट होने पर जीव की सेवा किसी देश, काल अथवा अवस्था से सीमित नहीं रहती। वह भगवत्सङ्कल्प के अनुरूप सभी अभीष्ट कैङ्कर्यों को अपनी आत्मसत्ता रहने तक करता है, और भगवान् कृपापूर्वक उन्हें स्वीकार करते हैं। पुण्य-पापरूप कर्म उसके प्रतिबन्धक थे; उनके सर्वथा नष्ट होने पर कोई प्रतिबन्ध शेष नहीं रहता। प्रकृति-संसर्ग ने जीव के स्वरूप को ढक रखा था; वह आवरण हट जाने पर मूल शुद्ध स्वरूप प्रकाशित हो जाता है। ज्ञान का सङ्कोच मिटता है। अब अमुक स्थान और समय में ही उसकी स्थिति हो, दूसरे में नहीं—ऐसी सीमा नहीं। इसका अर्थ अपनी मनमानी सेवा करना नहीं, अपितु भगवान् की इच्छा के अनुरूप सेवा करना है। जीव जानता है कि शेषी भगवान् की सेवा करना ही शेष का स्वभाव है, जैसा रामायण में सेवक का कथन है—**अहं सर्वं करिष्यामि**, ‘मैं सब सेवा करूँगा।’ श्रीदेवी की कृपा से वह जानता है कि दिव्यदम्पती को कौन-सी सेवा प्रिय है, उसे सम्पन्न करता है और भगवान् उसे कृपापूर्वक स्वीकारते हैं। वह भगवान् की इच्छा के प्रतिकूल कोई कार्य कभी नहीं करता।
+
+क्या इस आनन्द का कभी अन्त सम्भव है? ‘देश-काल-अवस्था का सङ्कोच न होना’ यह पद उस शङ्का को रोकता है। कोई कल्पना कर सकता है कि मुक्त और भगवान् में कभी विरोध हो जाए तथा भगवान् उसे पुनः संसार में भेज दें। श्रुति और ब्रह्मसूत्र इसका स्पष्ट निराकरण करते हैं—
+
+> न च पुनरावर्तते । न च पुनरावर्तते॥
+
+‘वह फिर नहीं लौटता; वह फिर नहीं लौटता।’ दया, वात्सल्य, सौशील्य आदि समस्त कल्याणगुणों के आगार सर्वेश्वर अपने प्रिय ज्ञानी को अभयदान देकर फिर अपने सत्यसङ्कल्प का त्याग नहीं कर सकते। श्रीभाष्य में यही अभिप्राय कहा गया है। गीता भी कहती है—
+
+> मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।  
+> नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः॥
+
+‘मुझे प्राप्त करके परम सिद्धि को पहुँचे महात्मा, दुःखों के निवास तथा अनित्य लोक में पुनर्जन्म नहीं पाते।’ कर्मबन्धन से सर्वथा मुक्त, ज्ञानसङ्कोचरहित, ब्रह्मानुभव से परिपूर्ण जीव भगवान् के सभी प्रकार के कैङ्कर्य को अपना स्वरूप जानता है। उसे उस दुःखमय और अनित्य संसार में फिर लौटना नहीं पड़ता। इसी को स्पष्ट करने के लिए ‘देश-काल-अवस्था-सङ्कोचरहित’ तथा ‘जब तक आत्मा का स्वरूप बना रहे’ ये दोनों पद कहे गये हैं।
+
+किन्तु अनन्त, गरुड और विष्वक्सेन आदि नित्यसूरि अनादिकाल से सेवामग्न हैं; नवनिर्मुक्त जीव ने उतनी दीर्घ सेवा नहीं की। क्या उसकी कैङ्कर्यसिद्धि में कोई सङ्कोच नहीं होगा? नहीं। शेषभूत जीव का स्वभाव स्वामी की इच्छा के अनुसार सेवा करना है, न कि उस इच्छा के विरुद्ध किसी विशिष्ट सेवा पर अधिकार जताना। ‘स्वामी के मनोरथ के अनुरूप सभी सेवाएँ भगवान् स्वीकारते हैं’ इस कथन से सेवकों के बीच स्पर्धा नहीं रहती। सभी भगवान् को प्रिय सेवाएँ करते हैं और वे दयापूर्वक ग्रहण करते हैं। *श्रीगुणरत्नकोश* में नित्यसूरियों को समवयस्क मित्रों के समान, किसी प्रकार की फूट और दोषगन्ध से सर्वथा रहित बताया गया है। वे कभी प्रकृतिबद्ध नहीं रहे और सदा कैङ्कर्य करते हैं। नया मुक्त भी बिना बाधा अथवा परस्पर वैर के उनकी संगति पाता है।
+
+क्या भगवान् अनादि नित्यसूरियों से अधिक प्रेम और नये मुक्त से कम प्रेम करेंगे? उनमें वैषम्य या नैर्घृण्य नहीं है। श्रीपराशर भट्ट के श्रीस्तव में नित्यसूरि समान आयु वाले मित्रों के समान कहे गये हैं—समान गुणों, दिव्य रूप, आत्मस्वरूप तथा भोग से युक्त, अन्तररहित और दोष की गन्ध से भी सर्वथा मुक्त। वे श्रीरङ्गनाथ और उनकी प्रियतमा श्रीदेवी के चरणसेवक हैं; उनके मन सदा स्नेहपूर्ण तत्परता से भरे हैं। [पाठ संदिग्ध : *श्रीगुणरत्नकोश* का यहाँ दिया गया दीर्घ संस्कृत श्लोक पूर्णतया पठनीय नहीं है, इसलिए अप्रमाणित अक्षरों की पूर्ति नहीं की गयी है।] *गुण* में अष्टगुण; *रूप* में शङ्खचक्रयुक्त दिव्यमङ्गल विग्रह; *स्वरूप* में जीव के ज्ञान, आनन्द तथा परतन्त्रत्व; *भोग* में भगवदनुभव; *सवयस इव* में एक आयु के समान मित्रता; *निर्विशेषाः* में वैषम्य का अभाव; और *नित्यनिर्दोषगन्धाः* में दोष की रंचमात्र गन्ध न होना विवक्षित है। पुरातन नित्यसूरियों से भगवान् की प्रीति होना नवनिर्मुक्त के प्रति प्रीति का अभाव सिद्ध नहीं करता। मुक्तजनों में भी आनन्द का न्यूनाधिक भेद नहीं है।
+
+इन नित्यसूरियों तथा नवनिर्मुक्त के कैङ्कर्य से स्वयं सर्वेश्वर निरतिशय आनन्द को प्राप्त होते हैं। *स्तोत्ररत्न* और श्रीरामानुजकृत *श्रीवैकुण्ठगद्य* में इसी प्रकार के मनोरथ व्यक्त हैं। *ऐकान्तिक*—किसी दूसरे फल की चाह के बिना एकमात्र उसी प्रयोजन में निष्ठावान्; *आत्यन्तिक*—जिसका कभी विराम न हो; *नित्यकिङ्कर*—सदा सेवा में नियुक्त सेवक। भगवान् प्रपन्न से इसलिए अतीव प्रसन्न होते हैं कि वह उन्हीं की इच्छा के अनुसार सेवाएँ करता है। सेवक की सेवा भगवान् को आनन्द देती है और भगवत्सान्निध्य सेवक को उनका निरतिशय आनन्द प्राप्त कराता है। उपनिषद् कहती है—
+
+> रसो वै सः । रसं ह्येवायं लब्ध्वाऽऽनन्दी भवति । को ह्येवान्यात्कः प्राण्यात् यदेष आकाश आनन्दो न स्यात्॥
+
+‘वह निश्चय ही रसस्वरूप है। उस रस को प्राप्त करके यह जीव आनन्दी होता है। यदि हृदयाकाश में वह आनन्दस्वरूप परमात्मा न हो तो कौन श्वास ले और कौन जी सके?’ सर्वेश्वर ही प्रत्येक आनन्द का कारण हैं। सांसारिक सुख हो या आत्मा का अप्राकृत सुख, सब उनकी अधीनता से ही प्राप्त होता है। इसी कारण वे परम प्राप्य हैं।
+
+श्रीयामुनाचार्य *स्तोत्ररत्न* में प्रार्थना करते हैं—
+
+> भवन्तमेवानुचरन्निरन्तरं  
+> प्रशान्तनिःशेषमनोरथान्तरः ।  
+> कदाहमैकान्तिकनित्यकिङ्करः  
+> प्रहर्षयिष्यामि सनाथजीवितः॥
+
+‘हे प्रभो! कब मैं केवल आपकी निरन्तर सेवा करता हुआ, अन्य सब अभिलाषाओं से पूर्णतः शान्त होकर, आपका ऐकान्तिक नित्य सेवक बनकर आपको आनन्दित करूँगा और अपने जीवन को सच्चे स्वामी वाला बना सकूँगा?’ यही अन्यफलरहित कैङ्कर्य, पुरुषार्थ की पराकाष्ठा है। *भवन्तम् एव*—केवल आपको; यदि भगवद्भक्तों की शुश्रूषा की जाती है तो वह भी आप ही की सेवा में आती है। *अनुचरन्*—सेवा करते हुए; *निरन्तरम्*—बिना किसी विराम के। *प्रशान्तनिःशेषमनोरथान्तरः*—आपकी कृपा से अन्य तुच्छ फल की सभी अभिलाषाएँ इतनी शान्त हों कि एक भी शेष न बचे, अब भी नहीं और भविष्य में भी नहीं। *ऐकान्तिकः*—आप ही में अनन्य निष्ठा; *नित्यकिङ्करः*—निरन्तर दास्यसेवा में लगा हुआ। *प्रहर्षयिष्यामि*—आपको प्रसन्न करूँगा। सेवक का प्रधान प्रयोजन अपने स्वामी को प्रसन्न करना है, दूसरा कुछ नहीं। यह भ्रम नहीं रहता कि जीव स्वतन्त्र कर्ता है, अपना स्वामी है अथवा उसका भगवान् से अलग कोई स्वार्थ है। सेवा में आनन्दित होकर वह भगवान् के आनन्द का निमित्त बनता है। *सनाथजीवितः* का भाव है—पहले स्वामी से विमुख जीवन व्यर्थ था, अब अपने वास्तविक नाथ को पाकर जीवन सार्थक हुआ है।
+
+*श्रीवैकुण्ठगद्य* में श्रीरामानुज ने उसी अभिलाषा को अनेक रूपों में व्यक्त किया है। एक वचन में कल्याणगुणों के महान् निधि श्रीमन्नारायण को अपना स्वामी, सच्चा सुहृद् तथा परमगुरु मानकर उनके चरणकमलों की ऐकान्तिक, आत्यन्तिक सेवा का मनोरथ कहा है। दूसरे में—‘कब मैं भगवच्चरणकमलों की परिचर्या करने के योग्य होकर उसी को एकमात्र भोग मानकर वास्तव में उनकी सेवा करूँगा?’—ऐसी प्रार्थना है। तीसरे वचन में—‘ऐसी ऐकान्तिक, आत्यन्तिक परिचर्या के लिए मुझे स्वीकार कीजिए’—इस प्रकार निवेदन है। यहाँ सेवा से पृथक् किसी लौकिक फल की माँग नहीं; सेवा करना ही इच्छित फल है।
+
+**अन्य गतियाँ इस प्रपन्न के विषय की नहीं हैं**
+
+शङ्का हो सकती है कि महाभारत, जयसंहिता तथा ब्रह्मसूत्र के पाञ्चरात्राधिकरण में अर्चिरादिमार्ग से भिन्न अन्य मार्ग अथवा क्रम से मोक्षप्राप्ति का उल्लेख है। उन सबका यहाँ वर्णन क्यों नहीं? उत्तर है कि वे भिन्न योग्यता और भिन्न उपासनाविधि वाले साधकों के विषय में हैं। यहाँ विचार केवल प्रपन्न के लिए उपयुक्त गति का है; दूसरे अधिकारी के लिए वर्णित प्रत्येक मार्ग का विस्तार करना आवश्यक नहीं।
+
+पहले *मधुविद्या* आदि का विचार है, जिसमें वसु आदि देवताओं के लोकों को प्राप्त करके अन्ततः मोक्ष मिलता है। ‘आदि’ पद से पञ्चाग्निविद्या भी ग्रहण होती है। सूर्य के मधुरूप उपासना में उसकी पूर्व, दक्षिण, पश्चिम, उत्तर और ऊर्ध्व दिशाओं के विभाग वसु, रुद्र, आदित्य, मरुत् और साध्य आदि देवसमूहों से सम्बद्ध माने जाते हैं। वे भाग उनके लिए मधुवत् भोग्य हैं। इनकी उपासना का विधान होता है। विवाद यह है कि क्या वसु और आदित्य स्वयं भी इस विद्या के अधिकारी हो सकते हैं। जैमिनि के मतानुसार यदि वे स्वयं अपनी उपासना करें तो उपास्य और उपासक एक होने की शङ्का है; साथ ही ‘ज्योतिषों की ज्योति’ परमब्रह्म ही देवताओं का वास्तविक उपास्य है। व्यास का मत है कि वे भी अधिकारी हो सकते हैं, क्योंकि उपास्य वसु अथवा आदित्य को उनके शरीर के अन्तर्यामी परमब्रह्मरूप में ग्रहण किया जाता है। उपासक को यथाकाल वसुलोक आदि की अवान्तरप्राप्ति होकर आगे मोक्ष सम्भव है। पञ्चाग्निविद्योपासक को भी स्वात्मानुभव का अवान्तर फल मिलता है, जैसे मधुविद्योपासक को वसुलोक आदि का; उसके बाद अन्तिम फल प्राप्त होता है। ये विशिष्ट विद्या और उनकी विशिष्ट गतियाँ हैं; यहाँ प्रतिपादित प्रपन्नमार्ग नहीं। सूर्य को अर्चिरादि का अन्तिम फल मानना भी असङ्गत होगा, क्योंकि उस मार्ग में स्पष्टतः सूर्य-मण्डल भेदकर आगे जाने का विधान है।
+
+शान्तिपर्व का अन्य प्रसङ्ग एक पृथक् क्रम बताता है। युधिष्ठिर को भीष्म के द्वारा उपदिष्ट सांख्ययोगियों की गति में शुद्ध साधक सूर्यकिरण, आकाश, तमस्, रजस्, सत्त्व आदि से क्रमशः जाते हैं और भगवद्व्यूहों से सम्बद्ध गति प्राप्त करते हैं। उद्धृत वाक्य में शुद्ध, प्रभु, प्रकाशमान ‘नारायण’ साधक को परमात्मा तक पहुँचाते हैं। यहाँ व्याख्याकार आगामी विस्तृत व्यूहप्रकरण के आधार पर ‘नारायण’ को सङ्कर्षणरूप तथा ‘परमात्मा’ को वासुदेवरूप में ग्रहण करते हैं। श्रीशेट्टिलूर नरसिंहाचार्य [स्थाननाम संदिग्ध] ने नारायण का अर्थ अनिरुद्धरूप कहा है। दोनों अर्थों में व्यूहावतार का ही विषय है; यहाँ का प्रत्यक्ष विषय नहीं।
+
+महाभारत के दूसरे प्रसङ्ग में जिन सांख्ययोगियों का कर्मरूप ईंधन उपासनाग्नि से भस्म हो गया, जो पुण्य-पाप से रहित हैं और परमक्षेममार्ग पर जा रहे हैं, उनके लिए सूर्य को द्वार कहा गया है। सूर्य का वर्णन ‘ज्वालाओं की माला धारण करने वाला’, ‘महातेजस्वी’ और प्राणियों की स्थिति का हेतु—ऐसा है। आगे उनकी गति आती है—सूर्य से तप्त होकर वे सूक्ष्म परमाणु के समान और दूसरों के लिए अदृश्य हो जाते हैं, अनिरुद्ध को प्राप्त होते हैं, फिर उस अवस्था से मुक्त होकर मनोमय साधन से प्रद्युम्न को, वहाँ से सङ्कर्षण को तथा त्रिगुण से छूटकर अन्त में क्षेत्रज्ञस्वरूप परमात्मा वासुदेव को प्राप्त होते हैं। इसमें नारद को द्विजश्रेष्ठ कहकर सम्बोधन है और संयतेन्द्रिय, नियत, परमैकान्तिक सांख्ययोगी तथा कुछ कर्मयोगनिष्ठ साधकों का वर्णन है। उनके लिए बतलाया गया क्रम वर्तमान प्रपन्न का अनिवार्य मार्ग नहीं है।
+
+एक अन्य वचन इस संसार से श्वेतद्वीप में विश्वरूपधारी हरि को, वहाँ से क्षीरसमुद्रस्थित हरि को, फिर प्रद्युम्न, सङ्कर्षण और अन्ततः सनातन भगवान् को प्राप्त करने का क्रम कहता है। उसमें अभिगमन, उपादान, इज्या, स्वाध्याय और योग—पाँच कालों में भगवदाराधना में निष्ठावान् परमैकान्तिक सिद्धों के लिए इसे दूसरा मार्ग बताया गया है। जयसंहिता आदि में भी ऐसे अधिकारीविशेष के क्रम आते हैं। इसी प्रकार ब्रह्मसूत्र के पाञ्चरात्र सम्बन्धी, *उत्पत्त्यसम्भवाधिकरण* नामक प्रसङ्ग में राम, कृष्ण आदि विभवरूप की उपासना से व्यूह का, व्यूह की उपासना से अत्यन्त सूक्ष्म षाड्गुण्यरूप वासुदेव का क्रमशः अनुभव वर्णित है। यह उन्हीं उपासकों के लिए कही गयी क्रमिक प्राप्ति है; वर्तमान प्रपन्न के अर्चिरादिराजमार्ग का विकल्प नहीं।
+
+इसी प्रकार सत्यलोक आदि ऊँचे लोकों में रहने वालों के *क्रममुक्ति* सम्बन्धी वचन मिलते हैं। पुराण में कहा गया है कि प्रलय आने पर वे ब्रह्मा के साथ परमपद में प्रवेश करते हैं—
+
+> ब्रह्मणा सह ते सर्वे संप्राप्ते प्रतिसंचरे ।  
+> परस्यान्ते कृतात्मानः प्रविशन्ति परं पदम्॥
+
+‘प्रलय आने पर तथा उच्च लोकाधिपति की अवधि पूरी होने पर वे कृतकृत्य जीव ब्रह्मा के साथ परमपद में प्रवेश करते हैं।’ किसी ने इसे इस प्रकार समझा कि किसी को अभी मोक्ष नहीं होता, सबको सत्यलोक में ब्रह्मा की आयु समाप्त होने तक रहना पड़ेगा। इस मत को यहाँ बादरि से सम्बद्ध कहा गया है; बादरायण तथा अन्य आचार्यों ने इसका निराकरण किया है। उद्धरण का विषय वे ही सत्यलोकवासी हैं जिनकी गति का यही विधान है। ‘आदि’ पद में तपोलोक, जहाँ सनकादि के रहने की प्रसिद्धि है, और सान्तानिक लोक, जिसके साथ श्रीराम के साथ सरयू में प्रविष्ट अयोध्यावासियों का प्रसङ्ग जुड़ा है, सम्मिलित हैं। उन-उन लोकों के अधिकारी अपने समय और गति को जानें; वर्तमान चर्चा में उनका विस्तृत निरूपण व्यर्थ है। *स्वतन्त्रप्रपत्ति-निष्ठ* जीव के लिए ऐसे विलम्ब का कोई विधान नहीं। उसके लिए अर्चिरादिगति ही सिद्ध की गयी है।
+
+**शरणागति से पूर्व और उसके पश्चात् गत्यनुसन्धान का प्रयोजन**
+
+यह प्रश्न उठता है कि मोक्षगति का अनुसन्धान करने से क्या प्रयोजन है। स्वतन्त्रप्रपत्तिनिष्ठ के लिए भी क्या प्रतिदिन इसका चिन्तन उसी प्रकार अनिवार्य है, जैसे भक्तियोग को उपाय बनाकर अनुष्ठान करने वाले के लिए होता है? यदि शरणागति से पूर्व यह आवश्यक कहा जाए, तो वह उसके अङ्गों में गिनाया नहीं गया है। यदि शरणागति के पश्चात् आवश्यक कहा जाए, तो ऐसा प्रतीत होगा कि पूर्ण हो चुकी शरणागति में एक और अङ्ग जोड़ दिया गया। अतः उपायानुष्ठान से पहले अथवा पीछे इसका कोई अनिवार्य स्थान कैसे हो सकता है? आचार्य इसका उत्तर यह बताकर देते हैं कि अनिवार्य उपायाङ्ग और दोनों अवस्थाओं में उपकारी वस्तु में भेद है।
+
+भरन्यास कर चुके प्रपन्न के लिए अर्चिरादिगति, मार्ग में होने वाले सत्कार और अन्तिम परमफल का प्रतिदिन अनुसन्धान भक्तियोगनिष्ठ के समान विधिपूर्वक अनिवार्य नहीं है; किन्तु उसका अपना विशेष प्रयोजन है। शरणागति से पहले वह फल की अभिलाषा का अंश होकर उपायानुष्ठान की अधिकारिता में सहायक है। शरणागति के बाद वह जिस फल की प्रार्थना की गयी है, उसके प्रति प्रेम की वृद्धि करता है। इस प्रकार दोनों अवस्थाओं में उपयोगी होते हुए भी वह मोक्ष का कोई दूसरा, स्वतन्त्र उपाय नहीं बनता।
+
+भरन्यास आरम्भ करने वाले में उस उपाय के फल की इच्छा होनी चाहिए; अन्यथा उससे सम्बद्ध अधिकारिता ही सिद्ध नहीं होगी। ‘कौन-सा फल मुझे चाहिए और उसकी प्राप्ति कैसे होगी?’—इस विचार में फल तक पहुँचने वाले मार्ग का विचार भी समाविष्ट रहता है। इसीलिए गत्यनुसन्धान को फलचिन्तन के अन्तर्गत समझना चाहिए, कोई नया, पृथक् विधिरूप कर्म नहीं मानना चाहिए। फलाभिलाषा अधिकारसिद्धि के लिए अपेक्षित है; उस अभिलाषा में मोक्षगति का विचार भी अन्तर्भूत है। इसी अर्थ में शरणागति से पहले उसका अनुसन्धान उपयोगी है।
+
+भरन्यास के बाद बात दूसरी है। वाञ्छित फल के लिए प्रार्थना की जा चुकी है। अब साधक सोचता है कि परमब्रह्म का परिपूर्ण अनुभव उसे किस प्रकार प्राप्त होगा, और उस आने वाले सौभाग्य में उसकी प्रीति बढ़ती है। उपमा यह है कि किसी व्यक्ति का विवाह निश्चित हो जाए तो वह कहता है—आज दस दिन शेष हैं; आज नौ; आज आठ। प्रतिदिन गणना करने या न करने पर भी विवाह अपने निश्चित समय पर होगा; दिनों की गणना स्वयं विवाह का साधन नहीं है। तथापि वह गणना विवाहोत्सव के प्रति आनन्द और उत्कण्ठा बढ़ाती है। उसी प्रकार देहावसान, मार्ग और सत्कार का चिन्तन अपनी स्वतन्त्र शक्ति से मोक्ष उत्पन्न नहीं करता, किन्तु प्रतिज्ञात परमफल के विषय में प्रपन्न की प्रीति बढ़ाता है। स्वभावतः निरुपाधिक भगवच्छेषभूत जीव के लिए अपने परमप्रिय स्वामी को प्राप्त करना अत्यन्त अभिलषित है। उस अभिलाषा की अभिवृद्धि करने वाला अनुसन्धान अपने-आप में प्रयोजनरूप कहा गया है।
+
+क्या सामान्य प्रपन्न को मार्ग की हर सूक्ष्म अवस्था, वहाँ के हर सत्कार और भगवत्सान्निध्य के प्रत्येक भोग का सम्पूर्ण शास्त्रीय ज्ञान आवश्यक है? उत्तर है—नहीं। समष्टिरूप ज्ञान भी पर्याप्त है। इतना जान ले कि भगवान् की कृपा से एक विशिष्ट गति प्राप्त होगी; आतिवाहिक देवता आदरपूर्वक आगे ले जाएँगे; दिव्य अलङ्कार प्राप्त होगा; और अन्त में परिपूर्ण ब्रह्मानुभव होगा। यह सामान्य बोध शरणागति से पहले फलाभिलाषा और अधिकारिता में सहायक तथा शरणागति के बाद उत्सुकता और प्रेमवृद्धि का हेतु है। प्रत्येक अत्यन्त सूक्ष्म विवरण का ज्ञाता होना शरणागति के सफल होने की कोई अलग शर्त नहीं है।
+
+**सीताजी की उत्कण्ठा का दृष्टान्त**
+
+अशोकवन में स्थित सीताजी का उदाहरण दिया गया है। एक श्लोक उनके मन को संकल्परूप अश्वों से युक्त रथ पर आरूढ़ बताता है—
+
+> [पाठ संदिग्ध: मूल प्रति में संस्कृत श्लोक का आरम्भ क्षतिग्रस्त है।] … राजसिंहस्य रामस्य विदितात्मनः ।
+> संकल्पहयसंयुक्तैर्मनोरथैर्यान्तीमिव … ॥
+
+अर्थ—‘वे मानो अपने संकल्परूप घोड़ों से जुते मनोरथों पर चढ़कर अपने चित्त में सब कुछ जानने वाले राजसिंह श्रीराम के सान्निध्य में जा रही थीं।’ रथ मन का है, संकल्प उसके घोड़े हैं। शरीर से वे रावण के सम्मुख हैं, किन्तु मन से निरन्तर राम के पास हैं। ‘मनोरथों’ के बहुवचन का अभिप्राय बार-बार उत्पन्न होने वाली अभिलाषा हो सकता है; अथवा एक ही वस्तु के लिए भी कभी बहुवचन का प्रयोग होता है। ‘श्रीराम का दर्शन कब होगा?’—यह उत्कण्ठा उनके हृदय में बार-बार उठती है। राम में मन का ऐसा अवधान था कि रावण के आने का भी उन्हें ध्यान न हुआ। श्रीशेट्टलूर नरसिंहाचार्य [स्थाननाम संदिग्ध] द्वारा प्रस्तुत अन्य व्याख्या में भी ‘मनोरथों से जाना’ मानसिक रथों द्वारा जाना ही समझाया गया है।
+
+सीताजी हनुमान् से उद्धार की उचित रीति भी बताती हैं—
+
+> बलैस्तु संकुलां कृत्वा लङ्कां परबलार्दनः ।
+> मां नयेद्यदि काकुत्स्थस्तत्तस्य सदृशं भवेत् ॥
+
+‘शत्रुबल के विनाशक काकुत्स्थ श्रीराम अपनी सेना से लङ्का को घेरकर मुझे यहाँ से ले जाएँ, तो वही उनके अनुरूप होगा।’ दुःखद परिस्थिति में रहते हुए भी वे भावी उद्धार के मार्ग और उपाय का चिन्तन करती हैं। स्वामी के आने और उनसे मिलने की तीव्र इच्छा के साथ उनकी प्रीति भी बढ़ती है। इसी प्रकार प्रपन्न अपने को इस देहरूप लङ्का में, बन्धनों से घिरा हुआ समझे। श्रीपति कृपा करके उन बन्धनों का विनाश करेंगे, अर्चिरादि गति उपलब्ध कराएँगे तथा अपनी राजधानी में ले जाएँगे। सीताजी के निरन्तर रामानुसन्धान की भाँति प्रपन्न भी अपने अपेक्षित उद्धार का स्मरण करता रहे।
+
+इसके बाद एक तमिळ दिव्यसूक्ति से सम्पूर्ण गति का संक्षेप कहा जाता है। कन्नड-लिप्यन्तरण में आरम्भ में अग्नि, दिवस, उज्ज्वल पक्ष, उत्तरायण, संवत्सर तथा आगे अन्तराल का वायु, सूर्य, रात्रिपति चन्द्र, विद्युत्, वरुण, इन्द्र और प्रजापति गिनाये गये हैं। [पाठ संदिग्ध: इस लम्बे तमिळ पद्य की प्रतिलिपि इतनी बिगड़ी है कि तमिळ लिपि में उसका अक्षरशः पुनःस्थापन विश्वसनीय नहीं होगा।] व्याख्या का आशय यह है कि ‘मार्ग आरम्भ होना’ इन्द्रियों के सूक्ष्म आधार में लय और ऊर्ध्वनाड़ी से देहत्याग के पश्चात् की स्थिति है। ‘अङ्गि’ अग्नि के अभिमानी देवता हैं; ‘पकल्’ दिवस; प्रकाशमान दिन शुक्लपक्ष हैं; फिर उत्तरायण और संवत्सर आते हैं। ‘बीच का वायु’ संवत्सर और सूर्य के मध्य स्थित है, यद्यपि एक उपनिषद् संवत्सर के तुरन्त पश्चात् सूर्य कहता है। उसके आगे सूर्य, ‘निशापति’ चन्द्र, विद्युत्, वरुण, देवराज इन्द्र और प्रजापति चतुर्मुख ब्रह्मा हैं। प्रत्येक स्थान पर उसके अनुरूप सत्कार एवं भोग पाकर जीव आगे जाता है और अन्त में सबसे विलक्षण श्रीवैकुण्ठ का आरोहण करता है। परमपद की विलक्षण शोभा के लिए श्रीविष्णु के परमधाम की सर्वोच्च दीप्ति वर्णित करने वाले श्रुतिवचनों का स्मरण कराया गया है। यह अन्तिम आरोहण आगे के परिपूर्णब्रह्मानुभवाधिकरण की भी सूचना देता है।
+
+इन श्रुतियों का समन्वय विशेष रूप से किया गया है। छान्दोग्य में ‘संवत्सर से सूर्य’, बृहदारण्यक में ‘देवलोक से सूर्य’ और अन्य पाठ में ‘वायुलोक से सूर्य’ कहा गया है। यहाँ ‘देवलोक’ का अर्थ वायुलोक समझा जा सकता है। व्याससूत्र **वायुमब्दादविशेषविशेषाभ्याम्** [अनुमानपूर्वक पाठस्थापन] के द्वारा उन सबका समन्वय करके संवत्सर के पश्चात् और सूर्य के पूर्व वायु को रखा जाता है। मार्ग में आतिवाहिकों और अप्सराओं के सत्कार, भूषण और आतिथ्य को भी ‘भोग’ कहा गया है; किन्तु वह सर्वोच्च वासुदेव के साक्षात् सान्निध्य में उपलब्ध निरतिशय ब्रह्मानुभव के समान नहीं। इसीलिए परमगन्तव्य के लिए ‘एऴिल्’, पूर्णशोभासम्पन्न—ऐसा पद प्रयुक्त है।
+
+**पुनरावर्तन कराने वाले मार्ग का भेद**
+
+प्रपन्न के देवयान को बताकर आचार्य अप्रपन्न की गति भी स्पष्ट करते हैं। सृष्टि के आरम्भ से असंख्य जन्म बीत गये। यदि किसी पूर्वजन्म में हमने अर्चिरादि मार्ग पूर्ण कर लिया होता तो अब पुनर्जन्म न होता; अतः बार-बार जन्म लेना उन मार्गों से जाने का द्योतक है जिनमें आवर्तन रहता है। देवयान के विपरीत *पितृयाण*, अर्थात् धूमादि मार्ग, है। इसकी गति कुएँ से पानी खींचने वाले घटयन्त्र के समान ऊपर-नीचे चलने वाली है। कर्मफल से स्वर्ग तक आरोहण, उपभोग समाप्त होने पर अवरोहण, फिर आवागमन—यही इसका चक्र है। दुष्कर्म के अनुसार यातनास्थानों में जाने और लौटने का अन्य क्रम भी है। ऐसे अनगिनत उतार-चढ़ाव से जीव अत्यन्त क्लान्त हुआ है।
+
+छान्दोग्य के पितृपथवर्णन में अग्निहोत्र, यज्ञ, तालाब-कुएँ की स्थापना और लोकहितकारी दान आदि करने वाले बताये गये हैं। वे धूम, रात्रि, कृष्णपक्ष और दक्षिणायन के महीनों तक जाते हैं; वे तेजोमार्ग के यात्रियों की भाँति संवत्सराभिमानी देवता को प्राप्त नहीं होते। इसके बाद पितृलोक, आकाश और चन्द्र की प्राप्ति तथा स्वर्गीय फलोपभोग के अनुरूप शरीर का वर्णन है। शेष कर्मफल के अनुसार उनका प्रत्यावर्तन होता है—चन्द्र से आकाश, आकाश से वायु, फिर धूम, कुहरा, मेघ और वर्षा। वर्षा के द्वारा भूतसूक्ष्म पृथ्वी में पहुँचते हैं और धान, गेहूँ, चावल, औषधि, ईख अथवा अन्य अन्नवस्तुओं से सम्बद्ध होते हैं। उनके भोजन के द्वारा पुरुष के रेतस् तथा फिर स्त्री के गर्भ में प्रवेश करके नया स्थूलशरीर प्राप्त करते हैं। कर्मशेष शुभ हो तो ब्राह्मण आदि माननीय मानुषजन्म और अशुभ हो तो श्वान, शूकर आदि अन्य जन्म बताये गये हैं। यह उद्धृत शास्त्रांश का पारम्परिक कर्मफलवर्णन है।
+
+इसीलिए कहा है—
+
+> क्षीणे पुण्ये मर्त्यलोकं विशन्ति॥
+
+‘पुण्य क्षीण होने पर वे मर्त्यलोक में प्रवेश करते हैं।’ इसीलिए पितृपथ के आरोहण-अवरोहण की घटयन्त्र से उपमा दी गयी है। पूर्ववेदान्तव्याख्याओं में भी ऊपर चढ़ने और नीचे उतरने के लिए यही दृष्टान्त मिलता है। जिसने लौकिक अथवा स्वर्गीय सीमित फल के लिए पुण्यकर्म किया हो, उसके लिए यह गति उपयुक्त है। पर प्रपन्न के केवल पुण्यकर्म कर लेने से उसके लिए यह मार्ग अनिवार्य नहीं होता। उसने कर्मों में स्वतन्त्र कर्तृत्व और फलस्वामित्व का त्याग किया है, इसलिए उन कर्मों का फल उसे इसी रीति से बाँधने वाला नहीं है। यह भेद पूर्ववर्ती अपराधपरिहाराधिकरण में स्थापित हो चुका है।
+
+घोर पापकर्म करने वालों के लिए छान्दोग्य में तीसरी गति कही गयी है। कीटादि क्षुद्र जन्म, बार-बार जन्म और मृत्यु तथा भयंकर दुःख उसके अन्तर्गत हैं। उसी प्रसङ्ग में सुवर्णचोरी, मद्यपान, गुरुशय्यागमन और ब्रह्महत्या जैसे पापों के भयंकर फल बताये गये हैं। अन्य शास्त्रस्थलों में नरकगति का भी प्रतिपादन है। ‘निरयपथ में यातायात’ का यही अभिप्राय है। आचार्य इन उद्धृत प्रमाणों के धर्मफल सम्बन्धी भेद को प्रस्तुत कर रहे हैं।
+
+अर्चिरादिगति पहले प्राप्त नहीं हुई, यह हमारे पुनर्जन्म से सिद्ध है। पितृमार्ग से स्वर्ग जाकर और लौटकर हम थके होंगे, जैसे घटयन्त्र की बाल्टी बार-बार ऊपर-नीचे जाती है; अथवा पापों के कारण घोर दुःख भोगकर जन्म लिया होगा। पराशर के उद्धृत श्लोक में पुराने वासनारूपी धूल से आच्छन्न होने का चित्र है—
+
+> अनेकजन्मसाहस्रीं संसारपदवीं व्रजन् ।
+> मोहश्रमं प्रयातोऽसि वासनारेणुकुण्ठितः ॥
+
+[पाठ संदिग्ध: दूसरे चरण का अक्षरपाठ प्रतिलिपि में क्षतिग्रस्त है।] ‘हजारों जन्मों तक संसारमार्ग पर चलते हुए, वासनारूपी धूल से कुण्ठित होकर तुम मोह और परिश्रम से क्लान्त हो गये हो।’ इस दृष्टान्त का विस्तार आरम्भिक उपोद्घात में किया गया था।
+
+कृपासागर श्रीहरि जीव की इस दीर्घ क्लान्ति को जानते हैं। जब हम ‘हम आपके ही हैं’ कहकर शरणागति करते हैं, तब वे आनन्दित होकर अनुग्रहपूर्ण दृष्टि से देखते हैं। रामायण का पद है—**लोचनाभ्यां पिबन्निव**—‘मानो नेत्रों से ही पी रहे हों।’ वे अन्तिम समय का स्मरण, सुखपूर्वक देहत्याग, मूर्धन्यनाड़ी में प्रवेश और अर्चिरादि गति का प्रबन्ध करते हैं। उनकी आज्ञा शिरोधार्य किये हुए बारह आतिवाहिक देवता आदर से ले जाते हैं। वे जीव के यथार्थ स्वरूप को प्रकाशित करते और उसे अपनी समानता प्रदान करते हैं। श्रुति कहती है—
+
+> पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति॥
+
+‘पुण्य और पाप को झाड़कर, निष्कलङ्क होकर, वह परमसाम्य को प्राप्त करता है।’ [उद्धरण का कुछ पाठ अनुमान से सुधारा गया है।] थका हुआ यात्री वृक्ष की छाया में आकर जैसे शीतलता और सत्कार पाता है, वैसे ही दीर्घ संसारयात्रा से क्लान्त जीव को भगवान् दिव्य आतिवाहिकों से सत्कृत कराते हैं। किन्तु *हरिचन्दन* साधारण चन्दनवृक्ष से अधिक अर्थ रखता है। स्वयं श्रीहरि अपने ही छायारूप आश्रय को देने वाले चन्दनवृक्ष हैं; ‘अपनी छाया देना’ का अर्थ अपने आश्रितों को अपने साथ साम्य देना भी है।
+
+भगवान् केवल आध्यात्मिक, आधिभौतिक और आधिदैविक ताप का निवारण ही नहीं करते। वे स्वयं निरवद्य, अनन्त एवं निरतिशय भोग्य हैं। छान्दोग्य का **सर्वगन्धः सर्वरसः**—‘सब सुगन्ध और सभी रसों से सम्पन्न’—तथा तैत्तिरीय का **रसो वै सः**—‘वह रसस्वरूप है’—इसी अतुल्य आनन्द की ओर संकेत करते हैं। एक अन्य पद्य वासुदेव को ऐसे वृक्ष के रूप में कहता है जिसकी छाया न कँपाने वाली शीतलता देती है, न जलाने वाला ताप; वह नरकाग्नि तथा सभी पीड़ाओं को दूर करती है। फिर भी मूढ़ मनुष्य उसका आश्रय क्यों नहीं लेते? [पद्य का शब्दशः पाठ मूल प्रति में अपाठ्य है।] इस चन्दनवृक्षदृष्टान्त में प्रभु की पूर्ण रक्षा, जीव के स्वरूप का आविर्भाव, ब्रह्मालङ्कार, परिपूर्णब्रह्मानुभव तथा सेवा का स्वीकार—सब सम्मिलित हैं। इसीलिए अन्तिम क्रियापद *सुखयति*, ‘सुख देता है’, प्रयुक्त है। इस आनन्द की तुलना में शेष भोग नरकसदृश लगते हैं। एक वचन में **एते वै निरयास्तात स्थानस्य परमात्मनः** [पाठ संदिग्ध]—‘परमात्मा के धाम की अपेक्षा ये सब नरक ही हैं’—ऐसा भाव है। वह अनुपम सुख कैसा है, इसे विस्तार से समझाने के लिए अगला अधिकार परिपूर्ण ब्रह्मानुभव का निरूपण करता है।
+
+इस प्रकार तिरुनारायणपुरम् के विजयाराघवशर्मा द्वारा प्रणीत *आचार्यहृदयान्वेषिणी* नामक कन्नड अर्थ-तात्पर्य सहित *श्रीमद्रहस्यत्रयसार* के इक्कीसवें गतिचिन्तनाधिकार का समापन हुआ।
+
+श्रीमते श्रीनिवासमहादेशिकाय नमः॥
+
+श्रीश्रीनिवासमहादेशिक को नमस्कार।
+</details>
 </details>

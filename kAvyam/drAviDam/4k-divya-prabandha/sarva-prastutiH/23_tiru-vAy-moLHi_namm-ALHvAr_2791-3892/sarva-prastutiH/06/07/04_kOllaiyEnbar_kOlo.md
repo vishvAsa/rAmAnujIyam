@@ -267,4 +267,9 @@ See nampiLLai‘s vyAkyAnam.
 - *iLa mAn sella mEvinaL – kollai enbarkolO, guNam mikkanaL enbarkolO?* – She has made up her mind; what do we achieve by questioning? Only if she heard our good advice while she was here, she will bother about the blame while going there. When she goes, she would only hear the praises and will ignore the blames.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொல்லை யென்பர்கொலோ? குணம் மிக்கனளென்பர் கொலோ? சில்லைவாய்ப் பெண்டுகள் அயற்சேரியுள்ளாரும் எல்லே! செல்வம் மல்கி அவன் கிடந்த திருக்கோளூர்க்கே மெல்லிடை நுடங்க இளமான் செல்ல மேவினளே. Verse. Will [they] say “[it is] wildness [transgression]”? or will [they] say “she is [one] grown exceeding in virtue (guṇa)”? — the loose-tongued women, and those in the neighbouring quarter? — Ah, alas! To Tirukkōḷūr, where wealth abounds [and] he reposes, [my] young doe, [her] soft waist swaying, has set herself to go! Commentary. (கொல்லை) To Tirukkōḷūr — well-abounding (susamṛddha) with lordship (aiśvarya), where he reposes — this [girl], [in her] guilelessness (mugdhā), has gone, [her] soft waist swaying. Will the folk of the world speak [it as] a fault to her, [saying] “she transgressed the bounds (maryādā)”? or will they speak [it] as a great virtue (mahā-guṇa), [saying] “what [a wonder] is the fixation (abhiniveśa) a [single] woman has upon Tirukkōḷūr!”? Is such speaking-of-it-as-a-virtue [even] possible? — what a nature the world has (loka-svabhāva), that sees even a virtue that is another's (para-gata guṇa) as a fault (doṣa)! — [thus] she is displeased — so she says.
+</details>
 </details>

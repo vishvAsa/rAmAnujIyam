@@ -237,4 +237,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thORRadhu poRpE* – poRpu means azhagu (beauty). Since it is said “*pUN punai men mulai*“, she lost the beauty which was acquired by the decoration. My daughter who will give joy to him by making him not think about anyone else due to her beautiful bosoms as said in mUnRAm thiruvandhAdhi 3 “*malarAL thanaththuLLAn*” (one who resides in the bosom of SrI mahAlakshmi who resides in the flower), has now been defeated here.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மாண்பமை கோலத்து எம்மாயக் குறளற்கு, சேண் சுடர்க்குன்றன்ன செஞ்சுடர் மூர்த்திக்கு, காண்பெருந் தோற்றத்து எங்காகுத்த நம்பிக்கு, என் பூண்புனை மென்முலை தோற்றது பொற்பே. Verse. To our wondrous Dwarf (Vāmana) of the excellence-full beauty; to him of the redradiant form like a hill of far[-reaching] radiance; to our Kākutstha (Rāma) Nampi of the great [glorious] aspect to behold — my tender [girl who] adorns [herself] with jewels has lost her comeliness (poṟpu)! Commentary. (மாண்பமை) Vanquished by the beauty of [his] most wondrous (atyāścarya) sacred form — the abode of boundless beauty (niravadhika-saundarya-nivāsabhūta), that steals away the hearts and eyes of all folk — at the moment [he stood, saying] “I will take [but] three feet; give [them]!”; and by the beauty of that moment, [when,] for the sake of measuring [the world], he grew [tall] like a ruby-mountain [with] a lotusthicket blossomed [upon it]; and by the qualities of gracious accessibility, capability, and the rest (sauśīlya-sāmarthyādi-kalyāṇa-guṇa) of the son of Daśaratha, possessed of a divine birth [such] that [it is said,] “Great indeed was the birth of Rāma” (janma rāmasya sumahat) — this [girl], adorned with innumerable divine ornaments (asaṅkhyeya-divyabhūṣaṇālaṅkṛtā), has lost her loveliness (lāvaṇya) — so she says.
+</details>
 </details>

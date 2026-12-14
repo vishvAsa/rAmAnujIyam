@@ -359,4 +359,38 @@ nithyasUris along with their leader sEnai mudhaliyAr, with attachment, carrying 
 लौकिक सुखाललो अणुमात्रं आसक्ति लेनि अनन्य प्रयोजनुलुगा कीर्तिंचबडुतुन्न नित्यसूरुलु, वारि नायकुडैन विश्वक्सेनुडु भक्ति , अनुरागमुलतो, उत्तममैन पुष्पालु, शुद्द जलमु, विशिष्ट धूप दीपालु तीसुकॆळ्ळि आ विशाल तिरुमल दिव्य कॊंडकु समर्पिंचि, नमस्करिंचि परिपूर्णुलैनारु. अटुवंटि तिरुमल, मनकु मोक्षान्नि अनुग्रहिंचि परम साम्यपत्तिनि (ऎनिमिदि गुणाललो भगवानुडिकि समानमुगा) पॊंदेला चेस्तुंदि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Bearing great flowers, water, and radiant lamps, and abiding [there], the celestials together with the king of the celestials bow down and rise up — Tiruvēṅkaṭam, the spacious hill, will grant to us the Release [in which all stand] equal. Commentary. (Sumantu) Must one strive so hard [by one's own means] with the Lord of Tiruvēṅkaṭam to gain this abundance? Just as the Sacred Hill itself, without cause (nirhetuka), gave [itself] to the never-wearying immortals, so, toward us who long for service to the Lord (bhagavat-kaiṅkarya-apekṣa), the supreme goal — without that flaw of withholding the goal from us on the ground of scrutinizing [our] qualities (guṇanirūpaṇa-pūrvaka) — it will grant us all the modes of subordinate service (śeṣa-vṛtti) that it [itself] performs at the holy feet of the Lord of Tiruvēṅkaṭam — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சுமந்துமாமலர் நீர்சுடர்தூபங்கொண்டு*
+அமர்ந்துவானவர் வானவர்கோனொடும்*
+நமன்றெழும் திருவேங்கடம்நங்கட்கு*
+சமன்கொள்வீடுதரும் தடங்குன்றமே.
+
+**IAST-style transliteration**
+
+cumantumāmalar nīrcuṭartūpaṅkoṇṭu*
+amarntuvāṉavar vāṉavarkōṉoṭum*
+namaṉṟeḻum tiruvēṅkaṭamnaṅkaṭku*
+camaṉkoḷvīṭutarum taṭaṅkuṉṟamē.
+
+**English translation of the pāsuram**
+
+Bearing great flowers, water, lamps, and incense, the immortals and their sovereign come devotedly and bow at Tiruvēṅkaṭam. That mighty mountain itself gives us liberation befitting our true nature.
+
+**English translation of the commentary — Avatārikā**
+
+We need not even take refuge directly in the Lord of Tiruvēṅkaṭam in order to obtain the service we desire; the sacred hill itself grants it.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Bearing…”: they carry praiseworthy materials for worship, such as flowers, with reverent eagerness. “The immortals…”: even gods beginning with Indra forget other aims and, like devotees who desire him alone (*paramaikāntins*), devote themselves to service and find fulfillment there. The great hill of Tiruvēṅkaṭam gives us a servitude corresponding to its own state of being the Lord’s possession. Alternatively, “fitting” means suited to the true nature of the individual self.
+</details>
 </details>

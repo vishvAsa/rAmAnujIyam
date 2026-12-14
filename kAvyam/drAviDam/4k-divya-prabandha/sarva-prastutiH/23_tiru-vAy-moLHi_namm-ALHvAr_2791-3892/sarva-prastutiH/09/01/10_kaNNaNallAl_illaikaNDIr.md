@@ -259,4 +259,11 @@ See nampiLLai‘s vyAkyAnam.
 - *maRRu illai* – The means for the goal cannot be without him. You need not put your share in the effort as said in “*samithai pAdhi sAvithri pAdhi*” \[While doing gAyathri japam during AvaNi avittam (yajur upAkarmA) for certain count like 1008, some brahmachAris would recite the manthra 500 times and count 500 offerings of samith (wooden stick offered in fire sacrifice)\]
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கண்ணனல்லா லில்லை கண்டீர் சரணது நிற்க வந்து மண்ணின் பாரம் நீக்குதற்கே வடமதுரைப் பிறந்தான் திண்ணமா நும்முடைமை யுண்டேல் அவனடி சேர்த்துய்ம்மினோ எண்ண வேண்டா நும்மதாதும் அவனன்றி மற்றில்லையே.
+
+Verse. There is, behold, no refuge but Kṛṣṇa. That [truth] standing [firm] — he came and was born in Vaṭamadurai precisely to remove the burden of the earth. Firmly [know it]: if you [think you] have any possession, join it to his feet and be saved! There is no need to deliberate — nothing of yours is [yours] apart from him. Commentary. (கண்ணனல்லால்) Kṛṣṇa came and was born in Śrī Mathurā to establish his protectorship (rakṣakatva) thus — "there is no refuge (śaraṇa) but Kṛṣṇa" — and, removing the burden of the earth (bhū-bhāra-avataraṇa), protected (rakṣā) the world (jagat). Therefore he alone is the protector (rakṣaka). That being so, surrender (samarpaṇa) both the things you [fancy you] own (abhimāna) and yourselves, as [his] dependents (śeṣatvena), at his sacred feet. Both what is claimed as yours and you yourselves are [really] his own alone (śeṣa). Of this there is no doubt (saṃśaya) — so he says.
+</details>
 </details>

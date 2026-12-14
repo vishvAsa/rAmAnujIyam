@@ -302,4 +302,9 @@ On that day when sarvESvara, the great benefactor, caused great festivity for th
 आ रोजुन, गॊप्प महोपकारि अयिन सर्वेश्वरुडु अमृतान्नि चिक्किंचुकॊनि, देवतलकु गॊप्प संबरान्नि कलिगिंचारु. आ शुभ दिनमुन अनेक ध्वनुलु घोषिंचायि – 1. नदुलु विपरीत दिशलो पर्वताल वैपु प्रवहिंचे शब्दं, 2. मंदर पर्वतानिकि चुट्टुकॊनि उन्न वासुकि सर्पमु यॊक्क शरीर रापिडि ध्वनि, 3. मथन समयमुलो गिरगिरा चिलकबडुतुन्न समुद्र ध्वनि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆறுமலைக்கு எதிர்ந்தோடுமொலி, அர வூறு சுலாய் மலை தேய்க்குமொலி, கடல் மாறு சுழன்று அழைக்கின்றவொலி, அப்பன் சாறுபட அமுதங் கொண்ட நான்றே. Verse. The sound of the rivers running back [up] toward the mountain[s]; the sound of the serpent [Vāsuki], winding [and] chafing, grinding the mountain [Mandara]; the sound of the sea, whirling this way and that, calling out [in a roar] — [ah, these arose] on the day my Father, [churning it] so that the juice [came forth] (cāṟu paṭa), took the nectar! Commentary. (ஆறு) At the churning, since the sea [rose] over the mountains, the sound of the rivers running toward the mountain[s]; and the sound (dhvani) of the serpent's body coiling round [and] grinding the mountain; and the roar (ghoṣa) [of the sea], whirling round and round leftward and rightward when the mountain (parvata) was pulled — all these arose on the day my Father, churning so that [the sea grew] sticky [and] its water [became] thick, took the nectar (amṛta) — [thus] he experiences the manner of the churning of the ocean (samudra-mathana-prakriyā) — so he says.
+</details>
 </details>

@@ -389,4 +389,24 @@ Similar to nampiLLai‘s vyAkyAnam.
 - *uraiththu* – When you tell him “this parAngusa nAyagi (jIvAthmA) is born only to serve you eternally”, if he says “I don’t even want the kainkaryam from her”, you return and put an end to my body which cannot bear the separation from him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+My very being was ordained only to be laid, day upon day, beneath the never-fading flower-feet of Nārāyaṇa, seeking [ever] un-sought [unfading] blooms [to offer]. What, then, is this — that I sit apart, steeped in separation, my service undone? O pervading cold wind, tell Him — [then return to] my body. (Nādādha malar) When a cold wind comes to cut her, taking it to have come by the command of our Lord, she addresses it: ‘Was not my very being (svarūpa) fashioned solely to render every kind of service at all times — with endless fragrance, flowers, and every means of worship —
+
+at the feet of Him who is Master of all? Being thus of a nature whose one essence is to be His dependent (śeṣatā), what is this vile plight — that I, parted from Him, sit as one consecrated only to separation, my service undone? Convey this petition to our Lord; and if He remains indifferent (upekṣā), then come again and cut me.’ TRANSLATOR’S NOTE Amid the grief, the deepest doctrinal note of the decad surfaces: the soul’s svarūpa — its very definition — is śeṣatā, existing to serve God. Separation is unbearable not merely as lost pleasure but as a contradiction of the soul’s nature: to be un-serving is to be un-self.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Seeking flowers unattainable to ordinary seekers, one is meant daily to place them at Nārāyaṇa's unfading lotus feet. Instead I remain, separated, in a dwelling condemned by karma. What shall I do? O cold wind that moves to and fro, speak of my body to Him—and end it if He remains indifferent.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the ninth verse she pleads with a cold wind: “Tell Him whether it is fitting that a being belonging entirely to Him should perish in such misery. If, even after being told, He remains indifferent, you must certainly put an end to me.”
+
+**Vyākhyāna:** “Seeking flowers no one can find ...”: This self was made to seek all the freshest flowers, unattainable by anyone in this world, and every day perform service beneath the Lord of all's unfading, flower-like feet. “Dwelling in separation ...”: What is this evil existence, crowned as it were by the suffering of separation, to do? Or what can this self, deprived of good fortune and forced to remain in the most miserable condition of separation, do? Again, “What shall I do with this miserable state of living, fit only to dissolve my relations with kin, while remaining parted from You?” “O wind, moving to and fro ...”: Cold wind roaming between here and there, report my condition to the Lord; if He disregards it, you must tear apart this body of mine, which has not yet dissolved even through separation from Him.
+</details>
 </details>

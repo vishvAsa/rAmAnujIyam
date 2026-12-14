@@ -271,4 +271,9 @@ See nampiLLai‘s vyAkyAnam.
 - *nAdagam seyginRanavE* – For AzhwAr, the activities of such bhAgavathas appear like that of an expert dancer’s dance. nanjIyar and others mercifully explain “as we would glorify emperumAnAr‘s existence, walking, resting etc, and as the king glorified ALavandhAr‘s walk, AzhwAr is glorifying the activities of these bhAgavathas”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இடங்கொள் சமயத்தை யெல்லாம் எடுத்துக் களைவன போலே, தடங்கடல் பள்ளிப் பெருமான் தன்னுடைப் பூதங்களேயாய் கிடந்தும் இருந்தும் எழுந்தும் கீதம் பலபல பாடி, நடந்தும் பறந்தும் குனித்தும் நாடகம் செய்கின்றனவே. Verse. As though [set] to pluck up and cast out all the [false] systems (samaya) that had taken [their] place [in the world] — being the [very] hosts of the Lord who reposes on the vast sea, lying down and sitting and rising up, singing many, many tunes, walking and flying and leaping, they enact a [sacred] drama. Commentary. (இடம் கொள்) As though [set] to pluck up and cast out all the systems outside the Veda (veda-bāhya-samaya), which had overrun all the world — all the world becoming [full of] the [very] hosts of the Lord who reposes on the vast sea; intoxicated (matta) with drinking the nectar of the Lord's boundless auspicious qualities (paramapuruṣa-niravadhika-kalyāṇa-guṇāmṛta-pāna), lying down and sitting and rising up, singing many, many tunes, walking and flying and leaping — they perform such beautiful-to-behold (darśanīya) deeds. Worshipping and worshipping these [devotees], let us stand and shout; come, all of you devotees — so he says.
+</details>
 </details>

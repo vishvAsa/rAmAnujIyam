@@ -251,4 +251,9 @@ See nampiLLai‘s vyAkyAnam.
 - *enRu ninRE* – While some objects are harmful, they are temporary too. Unlike those, these (the eye brows) are constantly tormenting me. They have assumed permanence to torment me; that which is said as “*nithyam nithyA kruthitharam*” (that which is permanent and assumed permanence) is tormenting me.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இன்னுயிர்க் கேழையர் மேல் வளையுமிணை நீலவிற்கொல் ? மன்னிய சீர் மதனன் கருப்புச் சிலை கொல்? மதனன் தன்னுயிர்த் தாதை கண்ணபெருமான் புருவமவையே என்னுயிர் மேலனவாய் அடுகின்றன வென்று நின்றே. Verse. Are they the twin blue bows (nīla-vil) that bend over [taking aim at] the sweet life of us hapless women? Are they the sugar-cane bow (karuppu-cilai) of Madana [Kāma] of abiding glory (maṉṉiya cīr)? — They are the eyebrows (puruvam) of Kaṇṇaṉ the Benefactor, the very life-father (uyir-tātai) of Madana [Kāma himself]: bent [upon] my life, they [ever] slay [me], standing so! Commentary. (இன்னுயிர்க்கு) Are they two bows — bent (namra) and blue (nīla), and having for [their] target (lakṣya) the very life-breath (prāṇa) of the world of women (kāminī-jagat) who long for the sight of the Supreme Person (parama-puruṣa-sandarśanalālasa)? Or [rather], is it the sugar-cane bow (ikṣu-kodaṇḍa), [which is] the abode of beauty (saundarya-niketana) of Madana [Kāma]? None of these [they are]: [they are] the eyebrows of the lotus-eyed one (puṇḍarīka-vilocana) — [he who is] the birth-ground (janma-bhūmi) of Madana, [himself] the quintessence of beauty (saundarya-sāra). These [ever] afflict my life-breaths (prāṇa), at all times — so she says.
+</details>
 </details>

@@ -339,4 +339,32 @@ Those who think that they are living, are like a bubble in the heavy rain which 
 तामु जीविस्तुन्नामनि भाविंचे वारु वर्षंलो ऒक बुडग लांटि वारु. अदि मळ्ली मळ्ली पगिलि नाशनं अवुतुंदि; इदि काकुंडा, नित्यमु जीविंचिन वारु सृष्टि आदि नुंडि इप्पटि वरकु ऎव्वरू लेरु; मीरु नित्यजीवनमु पॊंदटानिकि महासमुद्रमु लांटि शय्यपै शयनिंचि उन्न स्वामिकि भक्तुडिगा मारंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வாழ்ந்தார்கள்வாழ்ந்தது மாமழைமொக்குளின் மாய்ந்துமாய்ந்து, ஆழ்ந்தாரென் றல்லால் அன்று முதலின் றறுதியா, வாழ்ந்தார்கள் வாழ்ந்தே நிற்ப ரென்பதில்லை நிற்குறில், ஆழ்ந்தார் கடல்பள்ளி அண்ணல் அடியவர் ஆமினோ. Verse. The “living” of those who [seemingly] lived is but this: like bubbles in a great rain[-shower], perishing and perishing, they sank [away] — no more than that. It is not [the case] that those who lived of old, [living] from beginning to end, still stand living. If you would [truly] endure, become servants of the Lord who reposes on the deep sea! Commentary. (வாழ்ந்தார்கள்) If it be asked, “Is there then not a single one who gained lordship and [truly] lived?” — the “living” of those who lived was but this: like a rain-bubble (varṣa-budbuda), having lived for the briefest time (atyalpa-kāla), they perished and passed away. We have not seen those who lived of old themselves still standing alive, from the beginning [of their prospering] to the end. Therefore, if you desire eternally-established lordship (nitya-siddha aiśvarya), grasp the eternallyestablished divine lordship (nitya-siddha-divya-aiśvarya) that is service at the feet of the Supreme Person (parama-puruṣa) — who, for the sake of protecting those who resort to him (āśrita-paritrāṇa), came and reposes in the milk-ocean — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வாழ்ந்தார்கள்வாழ்ந்ததுமாமழைமொக்குளின்மாய்ந்துமாய்ந்து
+ஆழ்ந்தாரென்றல்லால் அன்றுமுதலின்றறுதியா
+வாழ்ந்தார்கள்வாழ்ந்தேநிற்ப ரென்பதில்லைநிற்குறில்
+ஆழ்ந்தார்கடற்பள்ளி யண்ணலடியவராமினோ.
+
+**IAST transliteration**
+
+vāḻntārkaḷvāḻntatumāmaḻaimokkuḷiṉmāyntumāyntu
+āḻntāreṉṟallāl aṉṟumutaliṉṟaṟutiyā
+vāḻntārkaḷvāḻntēniṟpa reṉpatillainiṟkuṟil
+āḻntārkaṭaṟpaḷḷi yaṇṇalaṭiyavarāmiṉō.
+
+**Verse translation:** All who were thought to prosper have prospered only to vanish, like bubbles in a mighty rain; from creation until today none has prospered and remained forever. If you wish to endure, become servants of the Lord who reclines in the deep and spacious ocean!
+
+**Commentary — introductory note:** No one has been seen to remain a person of worldly wealth from the beginning of creation to this day.
+
+**Commentary — detailed explanation:** Are there no people who have gained wealth and lived prosperously? There are, but their prosperity has repeatedly perished like bubbles formed in heavy rain; having accumulated sins during that life, they have fallen into lower destinies. “Bubbles in a great downpour” emphasizes how suddenly those bubbles burst. If you desire a human end that does endure, become servants of the Supreme Lord who rests upon the vast and deep Ocean of Milk as the one to whom refuge may be sought.
+</details>
 </details>

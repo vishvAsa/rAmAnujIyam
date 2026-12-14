@@ -481,6 +481,34 @@ Oh cuckoo bird which lives inside a hole in a grove with different types of tree
 पॊन्न, मेडि, अल्लि, तुंग वंटि विविध रकाल चॆट्ल रंध्रमुललो निवसिंचे ओ कोकिला! असंख्याकमैन कल्याण गुणालु कलिगिन भगवानुडु, श्री महालक्ष्मिकि पति, नील माणिक्य वर्णमु कलिगिनवाडु, विलुवैन रत्नालु पॊदिगिन मकुटान्नि धरिंचिनवाडु, अत्यंत बलशालि, नाकु तगिनटुवंटि वाडु, अतडिनि नेनु कोरुकुन्नंदुकु ना कंकणालु ना चेतुल नुंडि जारिपोवडं सरेना?  ऎर्रटि दिव्य अदरमुलुन्न आ भगवानुडु ना दग्गरकु त्वरलो  वच्चेटट्टुगा नीवु आतडि दिव्य नामालनु गट्टि गट्टिगा पलकालि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Because I have loved Him—the Mādhava of enduring great fame, the great jewel-hued One, the princely Lord with a jeweled crown—is there any justice in my bangles slipping away? O cuckoo dwelling amid thickets of punnai, kurukkatti, ñāḻal, and cerunti, remain there and repeatedly call, so that my coral-lipped Lord may quickly come.
+
+**English Translation of the Commentary**
+
+Āṇḍāḷ begins by excluding every possible defect in the beloved. **“Enduring great fame.”** His fame is not episodic praise bestowed by a few. It is grounded in His eternal nature and proclaimed by Veda, smṛti, and the experience of devotees. He is the protector of all beings, the ruler whose power is not borrowed, and the one in whom auspicious qualities exist naturally and without limit. Such a Lord cannot be said to lack the ability to rescue her from separation.
+
+**“Mādhava.”** The commentary reads the name through His inseparable relation with Mā, Śrī. If the compassionate divine Mother is always with Him, how could His response be harsh? Her presence is ordinarily the guarantee that the dependent soul’s weakness will be viewed with tenderness. The name therefore strengthens the question: “With Śrī beside You, how can I be left in this condition?”
+
+**“Great jewel-hued One.”** His body shines like a flawless dark gem. The form is not material limitation; it is divine, beautiful, and wholly suited to enjoyment. The very remembrance of that body produces the physical signs of love in Āṇḍāḷ. **“The prince with the jeweled crown”** adds His sovereignty: the ruler of both realms is not powerless before circumstance.
+
+She then turns the inquiry upon herself: **“Because I loved Him, is it proper that my bangles should fall?”** The loosening of bangles is a classical symptom of emaciation through love-separation. Her arms have grown thin. But the commentary hears a theological protest: loving the Lord should culminate in fulfillment, not destruction. Scripture itself encourages turning exclusively to Him. If that very exclusivity produces apparent abandonment, what becomes of His declared protectorhood?
+
+Her complaint is not apostasy. She does not say, “Therefore I will choose another.” She seeks a way to make the same Lord come sooner. Hence the address to the cuckoo.
+
+The bird dwells among **punnai, kurukkatti, ñāḻal, and cerunti**. The commentator paints the grove as full of shade, fragrance, blossoms, and honey—everything conducive to delight. “My grief has become your opportunity for pleasure,” she implies. The cuckoo’s body and voice thrive in the very spring-world that torments her by reminding her of union.
+
+**“Remain and call repeatedly.”** A single cry may not be enough. The bird is to stay at its post and call again and again until the Lord’s heart is moved. The commentary compares the urgency with the rescue of a distressed elephant: the messenger must call so that the protector comes swiftly, before the sufferer’s strength is exhausted.
+
+**“My coral-lipped One.”** Her demand cannot remain abstract; memory descends to His mouth. His lips are red like coral and are the object of her desired enjoyment. The epithet reveals why mere knowledge of His greatness does not console her. She wants the concrete, visible Lord, with the very mouth that smiles and speaks to His devotees.
+
+---
+</details>
 </details>
 ## ०२ वॆळ्ळैविळिशङ्गिडङ्गैयिऱ् कॊण्ड
 
@@ -761,6 +789,30 @@ Oh cuckoo who enjoys the essence of the champaka flower which drips with honey a
 तेनॆ बिंदुवुलतो कारुतुन्न चंपक पुष्पपु रसान्नि आस्वादिंचि  संतोषंगा रागालु तीसि पाडे ओ कोकिल! अति उत्तममैन शुद्ध भक्तुलनु आकर्षिंचे दिव्य शंखान्नि तन ऎडम हस्तमुलो धरिंचिन तन दिव्य स्वरूपान्नि नाकु व्यक्तं चेयडं लेदु. अंतेकाक, अतडु ना हृदयंलोकि प्रवेशिंचि नन्नु लोपल कुळ्ळि क्रुशिंचिपोयेला चेस्तुन्नाडु. मरिंत बाधनु अनुभविंचमनि प्रतिरोजू नाकु प्राण वायुवुनि प्रसादिंचि नन्नु ब्रतिकि उंचि पोषिस्तुन्नाडु. नन्नु कृशिंप जेसि, दानिनि आतडु विनोदंगा अनुभविस्तुन्नाडु. नीवु ना दग्गर उंडि नातो अर्थंलेनि कबूर्लु चॆप्पि आडुकुने बदुलु, आतडु तिरुवेंगडं नुंडि इक्कडिकि वच्चेटट्लु नीवु कूसि अतन्नि पिलवालि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The stainless One who holds the white, loud conch in His left hand does not show me His form. Entering my heart, He makes me waste away; each day He restores my life only to watch the spectacle of my anguish. O cuckoo, rejoicing as you peck the honey-dripping champak blossoms and sing—sit gently and do not merely warble for sport; call so that my Lord of Vēṅkaṭam will come.
+
+**English Translation of the Commentary**
+
+She identifies Him by the **white sounding conch held in the left hand**. The conch’s whiteness is set against the darkness of His body; its loud proclamation suits the Lord who should make Himself known. Yet, she says, **“the stainless One does not show me His form.”** This is the paradox. His divine body and weapons exist for devotees, and He is free of every defect; why then is the form hidden precisely from one dying to see it?
+
+The commentary explains *vimala* as purity from karma, defect, and selfish limitation. His divine form, ornaments, weapons, and manifestations are for the sake of those who seek Him. Therefore concealment cannot be explained by inability or impurity. It becomes an intentional mode of divine play that heightens desire.
+
+**“He entered my heart.”** If He were merely far away, she might try to forget. Instead He has taken possession of the inner organ. Every recollection comes from the One already present as indwelling beloved. Thus He is simultaneously “absent” to the eyes and unbearably present to consciousness.
+
+**“He makes me waste away, and each day gives life again to watch the dance.”** The commentary vividly explains the cycle. Separation brings her near death; remembrance, hope, or some sign revives her; then continued non-arrival causes the suffering to begin again. The Lord appears to be a spectator of this repeated dying and revival. Such language is the exaggeration of intimate reproach: she knows He is compassionate, but His delay feels like deliberate entertainment at her expense.
+
+The cuckoo, by contrast, **pecks honey-rich champak blossoms and sings in delight**. Its song comes from satiation; hers would come from pain. She therefore says, in effect, “Do not spend your sweet voice merely on your own amusement.”
+
+**“Sit gently and warble no more [for yourself]; call my Vēṅkaṭa Lord.”** Vēṅkaṭam is invoked because the Lord there stands accessible to those who approach. If He has taken a public residence for the world’s sake, He cannot plead remoteness. The cuckoo’s task is to transform song from private pleasure into service by directing it toward His arrival.
+
+---
+</details>
 </details>
 ## ०३ मातलितेर् मुन्बुकोल्
 
@@ -1033,6 +1085,30 @@ Oh cuckoo which lives with your female, listening to the humming from the beetle
 चक्कटि सुवासनलु वॆदजल्लुतुन्न पूतोटलो तुम्मॆदल रागाल मध्य नी जंट पक्षितो (आड पक्षि) जीविस्तुन्न ओ कोकिल! महाद्भुतंगा रावणुडु युद्दमु चेस्तुंडगा, मादलि सारथिगा नडिपिन रथान्नि श्री रामुडु ऎक्कि रावणुडिपै बाणाल वर्षं कुरिपिंचि रावणुडि शिर च्छेदमु चेसिन आ ऎंबॆरुमानुडि राक नाकु कनिपिंचुट लेदु. अंदुवल्ल आ नीलि माणिक्य वर्णुडैन ऎंबॆरुमानुडु इक्कडकु रावालनि नीवु कूसि केकलु वेयालि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+When Mātali took the charioteer’s staff before Him, the wondrous Lord discharged a rain of arrows upon Rāvaṇa so that his chief heads fell severed; yet nowhere do I see that Hero coming. O cuckoo, dwelling with your mate, listening to the lovely humming of spotted bees while fresh fragrance spreads through the flowering grove—call so that my dark jewel will come.
+
+**English Translation of the Commentary**
+
+Āṇḍāḷ turns to Rāma. **Mātali**, Indra’s charioteer, comes to guide the chariot in the decisive battle. The commentator notes that the supreme Lord can accept assistance without becoming dependent in the ordinary sense. His greatness is precisely such that He makes the service of devotees and divine servants meaningful.
+
+**“A rain of arrows upon Rāvaṇa.”** When the protection of Sītā and the destruction of the enemy required action, Rāma did not delay. Arrows fell in torrents; Rāvaṇa’s heads were severed. The heroic *nāyaka* who overcame such a formidable opponent is therefore remembered as a standard of decisive response.
+
+Her implied argument is sharp: “You once crossed the sea and fought a world-shaking war because Your beloved was separated from You. I am now separated from You; why do I see no comparable urgency?” The commentary therefore reads the Rāmāyaṇa recollection as both praise and accusation.
+
+**“I see nowhere the coming of that Hero.”** She searches every direction. The heroism of scripture does not yet translate into visible help for her. Her eyes tire of expectation.
+
+Again the cuckoo’s happy condition is contrasted with hers. Fresh fragrance fills the flowered grove; bees hum the *kāmaram* mode; the bird lives **with its beloved mate**. That last detail gives the cuckoo special responsibility. “You know the sweetness of companionship. You should understand the pain of one deprived of it.”
+
+She calls Kṛṣṇa **“my dark jewel.”** Rāma and Kṛṣṇa are not separate ultimate objects; the avatāras belong to one Lord. The Rāma who destroyed Rāvaṇa is invoked as proof that her dark Kṛṣṇa can and should come.
+
+---
+</details>
 </details>
 ## ०४ ऎन् पुरुहियिनवेल्
 
@@ -1288,6 +1364,30 @@ Oh cuckoo! Bones are melting and the two long, expansive eyes which are like spe
 
 ओ कोकिल! ऎमुकलु करिगिपोतुन्नायि, पॊडुगाटि विशालमैन ई रॆंदु कळ्ळु निद्रनि ऒद्दंटुन्नायि. ऎंतो कालंगा, नेनु आतडि विरह वेदन सागरमुलो मुनिगि उन्नानु, नन्नु श्रीवैकुंठानिकि तीसुकुवॆळ्ळे  विष्णुपोदं (श्रीवैकुंठ नाथुडने नाव) पॊंदलेकपोयानु, इक्कड नेनु क्षोभनि अनुभविस्तुन्नानु. मनकि प्रियमैन वारिकि दूरमैनप्पुडु कलिगे बाध ऎलांटिदो नीकु तॆलियदा? स्वर्ण स्वरूपुडु, गरुड ध्वजमु कलिगिन आ कृष्णुडु इक्कडिकि वच्चेला नीवु कूयालि.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+My bones have melted; for many days my long spear-like eyes have not let their lids meet. I have entered an ocean of sorrow and am tossed about, unable to obtain the boat called “Vaikuṇṭha.” O cuckoo, you too know the sickness of separation from one who is loved. Call the blessed Lord of golden-splendid body who bears the Garuḍa banner, so that He may come.
+
+**English Translation of the Commentary**
+
+**“My bones have melted.”** The suffering has passed beyond surface emaciation. What gives the body structural firmness seems to dissolve. The commentary takes the phrase as an intensification beyond the slipping bangles of the first verse: the whole organism is being consumed by separation.
+
+**“My long spear-like eyes have not closed.”** Sleep requires some temporary withdrawal from the object of waking thought. Her eyes refuse it. They are compared to spears both for shape and for the pain they themselves inflict by continually searching for Him. Day after day the eyelids do not meet.
+
+She says, **“I have entered the ocean of sorrow.”** Ordinary suffering is a pool or river; this has no visible shore. She is tossed without control. The metaphor permits the next phrase: **“I cannot obtain the boat called Vaikuṇṭha.”** Vaikuṇṭha is the state of secure divine presence that would carry her beyond this ocean. The commentator does not reduce the word to death or abstract liberation. It is the Lord’s realm precisely as the place of unbroken experience and service.
+
+The cuckoo is told, **“You know the disease of separation from one beloved.”** Since it lives with its mate, it knows the value of companionship and can imaginatively understand its opposite. Āṇḍāḷ thereby establishes qualification in the messenger: one who has tasted union is expected to pity separation.
+
+The Lord is **“golden-bodied”** and bears the **Garuḍa banner**. The radiant body is the object she wants to see; Garuḍa signifies speed and sovereign rescue. The one who rides the king of birds should not be slow in coming to a distressed devotee. **“Puṇṇiyan”**, the blessed or supremely meritorious One, also suggests that contact with Him is the source of auspiciousness.
+
+Her request is therefore: let the bird whose own species knows swift flight summon the Lord whose banner itself is a divine bird.
+
+---
 </details>
 </details>
 ## ०५ मॆन्नडैयन्नम् परन्दुविळैयाडुम्
@@ -1553,6 +1653,30 @@ SrIvillipuththur has expansive area so that swans, which walk with a slow gait, 
 
 मॆल्लनि नडकतो नडिचे हंसलु विशालमुगा विस्तरिंचि आडुकुनेला विस्तारमैन चोटु श्रीविल्लिपुत्तूर्लो उंदि. पीतल वंटि ना कळ्ळु ऒकदानितो ऒकटि पोराडुतू, श्रीविल्लिपुत्तूर्लो निवासुडै उन्न ऎंबॆरुमानुडि स्वर्ण सुंदरमैन दिव्य चरणालनु दर्शिंचालने कोरिकतो निद्रनि ऒद्दंटुन्नायि. ओ कोकिल! अन्नि लोकालनु कृपतो कॊलिचिन ऎंबॆरुमानुडु इक्कडकु वच्चेटट्लुगा कूयि. नीवु अला चेस्ते, नेनु चक्कर पॊंगलि, पायसं तिनिपिंचि पोषिंचि चूसुकुंटुन्न ना चिलुकतो नी स्नेहंगा चेयिस्तानु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Because of my desire to see the golden feet of Him who dwells in Villiputtūr where soft-stepping swans spread their wings and play, my pair of battling-kayal eyes cannot sleep. O cuckoo, I will make my beautiful parrot, which I raised feeding it sweet rice and milk, your companion. Call the One who measured the worlds, so that He may come.
+
+**English Translation of the Commentary**
+
+The messenger is now offered a reward. First Āṇḍāḷ localizes the Lord: **He dwells in Villiputtūr**, her own sacred town. The presence nearby makes the separation still more paradoxical. The Lord who is visibly resident in the temple may nevertheless remain inaccessible to the private longing of the devotee.
+
+The town is filled with **soft-gaited swans playing with wings spread**. Their paired movement again mirrors the companionship she lacks. All nature seems to possess the union denied to her.
+
+Her desire is specifically to see **His golden feet**. The commentary emphasizes the feet as the refuge and as the locus of service. Sight of the feet is not merely aesthetic; it is the recognition of oneself as belonging beneath them. Her insomnia therefore arises from *kaiṅkarya*-desire as much as from bridal longing.
+
+**“My two kayal-like eyes do not sleep.”** The fish comparison suggests restless movement and beauty. The eyes continue to “fight” or move against one another because both compete to see Him. The commentator treats their sleeplessness as proof that the desired object is not a casual preference but the self’s governing purpose.
+
+She offers the cuckoo **her beautiful parrot**, lovingly raised with sweet rice and milk. The parrot is precious because it has been personally nourished and taught; giving it away would be a real sacrifice. “Do this one service, and I shall give you a companion.” The offer also matches the messenger’s own condition: since the cuckoo enjoys companionship, she promises an additional beloved companion in exchange for restoring hers.
+
+The One to be called is **the World-Measurer**. Vāmana/Trivikrama took the worlds without waiting for them to come to Him. The commentary makes the implicit argument: the foot that expanded to encompass all realms should not remain unavailable to the woman who only wishes to see it.
+
+---
 </details>
 </details>
 ## ०६ ऎद्दिशैयुममरर् पणिन्देत्तुम्
@@ -1832,6 +1956,28 @@ Oh a little cuckoo who is sleeping in a beautiful place inside an orchard which 
 विकसिंचिन पूल तोट लोपल अंदमैन प्रदेशंलो निद्रिस्तुन्न ओ चिन्नि कोकिल!  दिव्य गंधर्वुलु, अप्सरसल अभिवंदनालु आराधनलु नालुगु दिक्कुल नुंडि अंदुकुंटुन्न गॊप्प ख्यातिगलवाडु हृशीकेषुडु (तन भक्तुल इंद्रियालु तन आधीनंलो उंचु कुन्नवाडु). आतडु नाकु दर्शनमिव्वकुंडा नन्नु बाधपॆडुतुन्नाडु, काबट्टि मुत्याल वंटि ना तॆल्लटि दंतालु, ना स्थनमुलु, मॆरिसे ना वर्णमु मॊदलैन ना अंदान्नि नेनु कोल्पोयानु. नेनु जीविंचडानिकि मूलकारकुडैन ऎंबॆरुमानुडिनि नीवु इक्कडकु पिलिस्ते, ना शिरस्सुनि ऎप्पटिकी मी काळ्ल वद्द उंचडं तप्पा मरॊक बदुलुपकारमु नेनॆरुगनु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Because Hṛṣīkeśa, whom the immortals of every direction bow to and praise, torments me, I have lost the beauty of my pearl-like white smile, red mouth, and breasts. O young cuckoo who sleeps in a jewel-like pond amid the blossoming grove, if you can call my Reality so that He comes, I have no recompense to give except my head itself.
+
+**English Translation of the Commentary**
+
+The Lord is called **Hṛṣīkeśa**, Master of the senses. The gods in every direction bow and praise Him. The commentator finds deliberate irony in the next phrase: **“He torments me.”** The ruler of all senses should regulate and protect them, but her eyes, mind, speech, and body are being overwhelmed because of Him. The Master appears to have turned His own subjects against her.
+
+Her **pearl-white smile, red lips, and breasts have lost their beauty**. Separation is not an internal sorrow hidden beneath an unchanged exterior. The body that should be an instrument of service and enjoyment with Him is wasting. The commentary treats these signs as consequences of a love whose object is divine, not as independent sensual preoccupation.
+
+The cuckoo, meanwhile, sleeps peacefully in a **gem-like pool amid clustered flowers**. Āṇḍāḷ cannot sleep at all. She therefore appeals to the bird from the stark inequality of their conditions.
+
+She calls the Lord **“my tattva” — my Reality, my true principle.** The phrase is theologically dense. He is not one desirable object among others but the truth on which her self depends, the ultimate referent of scripture, and the one without whom her existence has no intelligible purpose.
+
+**“If you can call Him, I have no return except my head.”** She has already offered the parrot; now she offers herself. To give the head means complete subordination, the highest bodily sign of service. The commentary reads the escalation as proof that the messenger’s reward finally collapses into *śeṣatva*: everything she has, including herself, is already dedicated to the Lord and can only be placed at the service of whoever helps her reach Him.
+
+---
+</details>
 </details>
 ## ०७ पॊङ्गियपाऱ् कडऱ्
 
@@ -2105,6 +2251,30 @@ Oh beautiful cuckoo! Desirous of joining with emperumAn who is reclining on *thi
 
 ओ अंदमैन कोकिल! उप्पॊंगे तरंगालतो तिरुप्पार्कडलिलो (पाल समुद्रं) शयनिंचि उन्न ऎंपॆरुमानुडिनि चेरालनि कोरिक ना स्थनालनु दृढंगा मार्चि नन्नु भ्रमिंपजेस्तुन्नायि. नीवु ऎला दागि उंटे एमि प्रयोजनं? दिव्य शंखमु, दिव्य चक्रमु, दिव्य गदनि वारि दिव्य हस्तमुललो धरिंचि उन्न ऎंबॆरुमानुडिनि नीवु इक्कडकु रप्पिस्ते, नीवु अति गॊप्प कार्यं चेसिनवाडवौतावु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Because of the desire to embrace Him who reclines upon the surging Milk Ocean, my breasts swell, throb, and rejoice, throwing my life into turmoil. O cuckoo there, why do you hide away? If you call so that He whose hands bear the discus, conch, and radiant mace will come, you will gain very great merit.
+
+**English Translation of the Commentary**
+
+The object is now **the Lord reclining on the Milk Ocean**. The ocean itself surges, but He rests upon Ādiśeṣa in sovereign ease, attending to the protection of the worlds. Āṇḍāḷ contrasts that calm with the turbulence of her own body.
+
+Her longing is frankly for **embrace**. The physical signs—breasts swelling and throbbing—are interpreted by the commentator within the bridal mode of the soul that wants direct conjunction with the divine Bridegroom. The body has become aligned with the soul’s longing; it no longer remains neutral while the mind suffers.
+
+**“My life is made agitated.”** The joy anticipated in union and the pain of its absence coexist. The same breasts “rejoice” at the thought of Him and torment the life because He is not present. Thus the emotion is neither simple pleasure nor simple grief but *viraha* saturated with remembered enjoyment.
+
+She asks the cuckoo, **“Why do you hide?”** A messenger who can help has no right to remain concealed in the foliage, occupied with private pleasure. The bird must emerge into service.
+
+The Lord’s **discus, conch, and radiant mace** are mentioned as signs of protection. These weapons are for removing the enemies of those who belong to Him. Āṇḍāḷ’s enemy is separation itself. If the wielder of those weapons comes, the obstacle is destroyed.
+
+Instead of a material reward she now promises **dharma/merit**: “If you call Him, you will acquire great righteousness.” Helping unite a devotee with the Lord is itself an exalted service. The cuckoo’s voice can become sacred by being used in that work.
+
+---
 </details>
 </details>
 ## ०८ शार्ङ्गम् वळैयवलिक्कूम्
@@ -2391,6 +2561,30 @@ Oh young cuckoo who is pecking tender red leaves with his beak in a mango grove 
 मामिडि तोटलो पंड्लतो निंडि उन्न चॆट्ल लेत ऎर्रटि आकुलनु नी मुक्कुतो पॊडिचि पॆकिलिस्तुन्न ओ युव कोकिल! अत्यंत शक्तिवंतमैन शारंगान्नि तन दिव्य हस्थमुलतो ऎत्तगल ऎंबॆरुमानुडु, प्रेम बाणाल विषयमुलो कूडा गॊप्प निपुणुडु. मेमिद्दरं रहस्यंगा  कलिसि चेसिन प्रमाणमु मा इद्दरिकी बागा तॆलुसु. ऎंतो दूरंलो उन्न आ भगवानुडिनि नीवु पिलवकपोते, नेनु आतडिनि ऎला हिंसिस्तानो नीवे चूस्तावु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The clever One with broad arms who draws Śārṅga until it bends is perfectly suited to me. The compact we made from the time we remained together in our house—He and I alone know it. O little cuckoo pecking tender red shoots in mango groves heavy with honeyed fruit, if you quickly call Tirumāl from there, you shall see what I will do to Him.
+
+**English Translation of the Commentary**
+
+She describes Him first through martial beauty: **broad arms bending Śārṅga**. The bow that none else can command curves beneath His strength. The arms that destroy enemies are also the arms desired for embrace. The commentator repeatedly joins heroism and intimacy in this way.
+
+**“He is suited [to me].”** *Poruttam* is compatibility, match, fitness. She asserts a mutual correspondence grounded not in worldly calculation but in the Lord-soul relation and in the particular bridal mood He has awakened. If such suitability exists, prolonged separation is all the more inexplicable.
+
+The verse then mentions **a private compact known only to the two of them**. The commentary treats this as the secret relation established in the heart—the promises, glances, or inward assurance of belonging that cannot be displayed before outsiders. Precisely because it is secret, the cuckoo cannot judge the entire situation from appearances. It must trust her urgency.
+
+The bird pecks **red tender shoots in mango groves heavy with sweet fruit**. Again its mouth is occupied with enjoyment while hers has become an instrument of pleading.
+
+She says, **“Call Tirumāl quickly; then see what I do to Him.”** The phrase is intentionally ambiguous and playful. Will she reproach Him, quarrel with Him, embrace Him, punish Him for the delay, or become incapable of speech when He appears? The commentary preserves the erotic-devotional indeterminacy. Her threats cannot conceal that the desired “punishment” is reunion.
+
+*Tirumāl* again includes Śrī in the name: the Lord of Tirumagaḷ. The compassionate consort’s presence is another reason He should respond.
+
+---
+</details>
 </details>
 ## ०९ पैङ्गिळिवण्णन् शिरीदरनॆन्बदोर्
 
@@ -2647,6 +2841,28 @@ Oh cuckoo which is living happily in a garden where resplendent beetles are humm
 
 मॆरिसे तुम्मॆदलु रागालु तीस्तुन्न तोटलो संतोषंगा जीविस्तुन्न ओ कोकिल! नेनु चॆप्पेदि जाग्रत्तगा विनुमु. नेनु चिलुकपच्च वर्णमुतो नुन्न तिरुमाल् यॊक्क विचित्रमैन वललो चिक्कुकुन्नानु. नीवु ई तोटलो निवसिंचालनुकुंटे, दिव्य शंख चक्रालु धरिंचिन आ ऎंबॆरुमानुडु इक्कडकु वच्चेला कूयालि लेदा नेनु पोगॊट्टुकुन्न बंगारु कंकणालनु नीवु तिरिगि तीसुकुरावालि.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I am caught in a bond called “the green-parrot-hued Śrīdhara.” O cuckoo dwelling in the grove where brilliantly shining bees hum, take note and hear this: if you wish to continue living in this grove, one of two things must certainly happen—you must call the bearer of conch and discus so that He comes, or bring back my golden bangles.
+
+**English Translation of the Commentary**
+
+Her relation to Him is now named a **bond or snare**. She is caught by **Śrīdhara**, the bearer of Śrī, whose color is compared with the beautiful green of a parrot in this textual image. The commentator does not treat the “bond” as something she wishes to escape. It is the blessed captivity of love; the pain lies only in being bound to an absent beloved.
+
+The name **Śrīdhara** again introduces the mediating Lady. To be caught by the one who bears Śrī should be the safest possible captivity. Hence her suffering becomes another appeal to His compassion.
+
+She now commands the cuckoo to **mark her words carefully**. The tone is judicial: “I am no longer merely requesting. Here are the terms.” The bird’s continued residence in the pleasant grove depends upon compliance.
+
+There are **two alternatives**. First, **call the One with conch and discus so that He comes**. This is the real desire. Second, **bring back my golden bangles**. Since the bangles slipped because of separation-induced emaciation, restoring them would require restoring her health; and that in turn requires His arrival. The commentator therefore observes that the two alternatives ultimately collapse into one. The bird cannot truly return the bangles without bringing the Lord who caused their loss.
+
+Her threat to expel the cuckoo from the grove is the language of one who can no longer tolerate a world in which other beings enjoy themselves while refusing to assist her. Yet even the threat makes service to the Lord the condition of rightful enjoyment: the grove is best used by a bird whose voice calls Him.
+
+---
 </details>
 </details>
 ## १० अन्ऱुलहळन्दानैयुहन्दु अडिमैक्कण्णावन्
@@ -2926,6 +3142,30 @@ During the time when mahAbali was very powerful, I had desired to carry out serv
 
 महाबलि शक्तिवंतंगा नुन्न रोजुल्लो, दयतो अन्नि लोकालनु कॊलिचिन आ भगवानुडिकि सेव चेयालनि नेनु आशिंचानु. आतडु आ आशनि निराश चेसिनंदुन, नेनु क्षीणिंचि उन्नानु. निंडु पुन्नमि चंद्रुडु, चल्लनि पिल्लगालुलु ना लोपल प्रवेशिंचि नन्नु ऎंदुकु हिंसिस्तुन्नायनि आ समयंलो नेनु कारणं तॆलुसुकोलेक पोयानु. ओ कोकिल! नन्नु हिंसिंचकुंडा, ई तोटलो शाश्वतंगा उंडिपो. कानी ई रोजु आ भगवानुडिनि इक्कडकु रप्पिंचक पोते, नेनु ई तोट नुंडि निन्नु तरिमिवेस्तानु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I loved the One who once measured the worlds, desiring service; yet He oppresses me, and I do not understand the manner in which even the breeze and moon unite to torment me. O cuckoo, do not remain forever in this grove and add to my destruction. If today you do not call Nārāyaṇa so that He comes, I shall drive you from this place.
+
+**English Translation of the Commentary**
+
+Āṇḍāḷ explicitly states the motive of her love: **“I delighted in Him for service.”** Her desire is not for an independent pleasure severed from *kaiṅkarya*. She loved the World-Measurer because she belongs to Him and wishes to serve. This line is crucial for the commentary’s *svāpadeśa*: bridal language must be understood through the soul’s essential *śeṣatva*.
+
+Yet **“He oppresses me.”** The protector seems to become the source of pressure. Moreover, the **breeze and moon**—usually cooling and pleasant—join the assault. In love-separation, coolness burns; moonlight sharpens memory; the breeze carries fragrances associated with Him. The entire environment becomes aligned with the absent beloved against her.
+
+**“I do not understand the justice/manner of this.”** She does not deny His righteousness; she confesses inability to reconcile His known nature with her experience. This is a recurrent form of devotional speech: theological certainty remains, but emotional experience protests.
+
+She warns the cuckoo not to **sit happily in the grove while she is being destroyed**. Its song, which once seemed potentially helpful, becomes another painful sound if it does not serve her purpose.
+
+The deadline is now **today**. Earlier she asked for repeated calling; now delay itself is intolerable. And she names Him **Nārāyaṇa**, the name the tradition treats as uniquely expressive of His universal relation, indwelling, and lordship. “Call Nārāyaṇa”—not an accessory, not a substitute, but the One in whom all beings rest and who is the refuge of all.
+
+If the bird refuses, **she will drive it from the grove**. The threat completes the progression from supplication to ultimatum. Exclusive love has made every neutral pleasure impossible.
+
+---
 </details>
 </details>
 ## ११ विण्णुऱनीण्डडि तावियमैन्दनै
@@ -3301,6 +3541,50 @@ ANdAL, the daughter of periyAzhwAr who is the leader of SrIvillipuththUr inhabit
 
 नालुगु वेदालनु रागालतो पठिंचगल सामर्थ्यं उन्न श्रीवैष्णवुलु निवसिंचे श्रीविल्लिपुत्तुर्कि नायकुडैन पॆरियाळ्वार्ल कुमार्तॆ आंडाळ्, चक्राल वंटि कळ्ळु मरियु सुन्नितमैन मनस्सु गलदि. आमॆ , तन दिव्य पादालतो, विश्वमंता व्यापिंचि कॊलवगल गॊप्पतनमु उन्न ऎंबॆरुमानुडिनि आमॆ कोरुकुंदि. आमॆ “ओ नल्लनैन कोकिल! आ भगवानुडिनि नेनु दर्शिंचेला कूसि पिलुवुमु” अनि ऒक कोकिलनि सहायमु अडिगिंदि. ई पदि पाशुरालनु कूर्चिंदि. ऎंबॆरुमानुडिनि गॊप्पगा कीर्तिंचे ई पाशुरालनु सेविंचगलिगिन वारु, खच्चितंगा नित्यमु पाडि ऎंबॆरुमानुडिनि सेविंच गलुगुतारु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The spear-eyed maiden, desiring the youthful Lord whose long foot strode up to the heavens, said, “O black cuckoo, call my ocean-hued One so that I may behold Him.” Those who master this intimate garland of words spoken by Kōtai, daughter of Paṭṭarpirān, king of Putuvai where the four Vedas are sung in proper modes, will say: “namo nārāyaṇāya.”
+
+**English Translation of the Commentary**
+
+The concluding verse summarizes the entire messenger-sequence. Āṇḍāḷ is **the spear-eyed maiden**. Her eyes are both beautiful and wounded by their own inability to see Him. The desired Lord is **the youth whose extended foot reached the heavens**—Trivikrama. His cosmic stride is remembered as proof that no distance can impede Him.
+
+Yet her request is modest in formulation: **“Call Him so that I may see.”** After all the language of embrace, compact, bangles, and anger, the phalaśruti identifies sight itself as the immediate necessity. One true vision of the ocean-colored Lord would restore life.
+
+The cuckoo is **black**, making it visually reminiscent of the dark beloved. This similarity helps explain why she can speak to it so intensely; anything that bears a trace of His color becomes emotionally charged.
+
+She is **Kōtai, daughter of Paṭṭarpirān**, associated with Putuvai where learned reciters render the four Vedas according to proper intonation or melodic mode. The reference situates her Tamil revelation alongside Vedic sound, not against it. The same Lord is the purport of both.
+
+The composition is called an **intimate or fitting garland of words**. The words have been strung like flowers around one purpose: bringing Nārāyaṇa before the devotee’s eyes.
+
+The fruit is striking: those who master these verses will say **“namo nārāyaṇāya.”** The commentary recognizes the connection with the Aṣṭākṣara. *Namaḥ* expresses the negation of independence and the self’s orientation toward the Lord; *Nārāyaṇa* identifies the sole refuge and master. Thus the bird-messenger decad culminates not in dependence on the cuckoo but in the central mantra of exclusive surrender. The external messenger has served its literary purpose; the enduring realization is “I am not for myself; I belong to Nārāyaṇa.”
+
+---
+
+**Concluding Note on the Fifth Tirumoḻi**
+
+The movement of the decad is carefully graded. Āṇḍāḷ first politely requests the cuckoo’s repeated song, then appeals to its experience of companionship, offers her parrot, offers her own head, promises merit, invokes a secret compact, sets a twofold condition, and finally threatens expulsion. Underneath every rhetorical change lies the same unchanging object. The commentator therefore treats the cuckoo neither as a deity nor as an independent means, but as one more thing absorbed into *ananya-bhakti*.
+
+The final Aṣṭākṣara allusion makes the inner sense explicit. The true cure for the devotee’s loss of bangles, sleep, bodily strength, and peace is restoration to the Lord in the knowledge expressed by *namo nārāyaṇāya*: the self renounces independence and exists for Nārāyaṇa. All messenger-poetry in the decad is ordered to that relation.
+
+# Sixth Tirumoḻi — **Vāraṇam Āyiram** (556–566)
+
+**Avatārikā**
+
+The cuckoo has been commanded to call the Lord, but the visible meeting has still not occurred. Āṇḍāḷ’s longing has reached a point at which waking endurance is difficult. The compassionate Lord therefore grants her, in dream, the experience she has been seeking: not a fleeting encounter but a complete wedding sequence, beginning with the bridegroom’s ceremonial arrival and continuing through the rites of marriage and the post-wedding bath.
+
+The commentary treats dream here neither as meaningless fantasy nor as equivalent to final waking attainment. Scripture recognizes dream as a condition in which the Lord can create objects and experiences for the individual soul. For one whose mind is wholly fixed upon Him, a divinely occasioned dream can sustain life until the appointed time of manifest fulfillment. The commentary recalls Sītā’s hope that, if she remained alive, she might at least behold Rāma and Lakṣmaṇa in dream; such an experience, though not the final union, can keep the separated devotee from collapse.
+
+The Lord knows the time fixed by His own resolve. Āṇḍāḷ’s desire cannot tolerate the interval. He therefore supplies, within the dream, every stage she longs for—city decorations, auspicious pots and festoons, fixing of the wedding day, the divine assembly, bridal clothing, protection-thread, reception of the bridegroom, drums and conches, taking the hand, circling the fire, stepping on the stone, offering parched grain, and the ceremonial bath. She awakens and tells her companion what she has seen, reliving it in speech.
+
+The commentator repeatedly emphasizes that the Bridegroom is Nārāyaṇa Himself, full of all qualities and Lord of both realms, yet taking part in human marriage rites without loss of supremacy. The rites do not “make” Him her Lord in an ontological sense; the soul already belongs to Him. They manifest publicly and joyfully the relationship that is eternally true.
+
+---
 </details>
 </details>
 

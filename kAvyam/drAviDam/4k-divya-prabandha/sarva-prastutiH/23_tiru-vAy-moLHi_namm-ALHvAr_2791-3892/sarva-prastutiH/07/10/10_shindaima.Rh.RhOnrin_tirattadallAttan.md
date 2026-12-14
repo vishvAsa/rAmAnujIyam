@@ -271,4 +271,9 @@ When asked “since when do you have this clarity?” AzhwAr says,
 - *thIrththanukku aRRa pin* – Since the day when emperumAn manifested his great enjoyability, eliminated my attachment towards all other aspects and made me exist exclusively for him; from the day he uplifted me; \[before that special mercy of emperumAn fell upon me\] since time immemorial, I was suffering in this material realm.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சிந்தை மற்றொன்றின் திறத்ததல்லாத் தன்மை தேவபிரானறியும் சிந்தையினால் செய்வதானறியாதன மாயங்களொன்றுமில்லை சிந்தையினால் சொல்லினால் செய்கையால் நிலத்தேவர் குழு வணங்கும் சிந்தைமகிழ் திருவாறன்விளையுறை தீர்த்தனுக்கற்ற பின்னே. Verse. The nature [of my] heart (cintai) — [that it] is not [a thing] that pertains to any other [object] — the Benefactor of the gods (Deva-pirāṉ) knows! There is no wonder (māyam) at all not known to him, [nor any] thing to be done by [my] heart [that he knows not] — after I have become [wholly] the ford's [own] (tīrttaṉukku aṟṟa piṉ) — [the ford being he] who dwells in the heart-gladdening Tiruvāṟaṉviḷai, [him] whom, with heart, with word, and with deed, the throng of the earth-gods (nila-tēvar, the Śrīvaiṣṇavas) worship! Commentary. (சிந்தை) [If it be asked,] “By the [common] notoriety (prasiddhi) that the Sacred Land is the goal (prāpya), what [would there be] to do, [were the Lord] to take you [and] ascend [you] to the Sacred Land?” — After [the Lord], removing the sin (pāpa) that was the obstacle (virodhin) to [my] holding that Tiruvāṟaṉviḷai [alone] is the goal, made me [one who] holds that Tiruvāṟaṉviḷai [alone] is the goal — does he not know the manner in which my heart lies bowed low [at the very name] when [one but] says “Tiruvāṟaṉviḷai”? Is he not all-knowing (sarvajña)? — so he says.
+</details>
 </details>

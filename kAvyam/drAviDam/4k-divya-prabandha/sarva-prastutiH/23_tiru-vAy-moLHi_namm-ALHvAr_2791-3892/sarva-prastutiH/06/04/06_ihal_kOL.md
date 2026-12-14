@@ -268,4 +268,9 @@ See nampiLLai‘s vyAkyAnam.
 - *pagal irAp paravap peRREn* – Wordly people have divided the time into day and night, to engage in worldly pleasures; for me who got to enjoy emperumAn’s activities during both day and night, is there the same mental grief of those who enjoy worldly pleasures? parivu \[paribu\] – grief; even if paribu is read as parippu, it has the same meaning.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இகல்கொள் புள்ளைப் பிளந்ததும் இமிலேறுகள் செற்றதுவும் உயர்கொள் சோலைக் குருந்தொசித்ததும் உட்பட மற்றும் பல அகல்கொள் வையமளந்த மாயன் என்னப்பன் தன் மாயங்களே பகலிராப் பரவப் பெற்றேன் எனக்கென்ன மனப்பரிப்பே? Verse. How he split the hostile [demon-]bird [Bakāsura]; how he crushed the humped bulls [the seven]; how he snapped the kuruntu[-tree] of the high grove; and, besides, many more — the wonders (māyaṅkaḷ) of the wondrous one (Māyaṉ), my Father, who measured the wide world — [these] I have been granted to extol day and night. What agitation of mind is there for me? Commentary. (இகல் கொள்) I, who have been granted to extol at all times the divine deeds of the Supreme Person (parama-puruṣa-divya-ceṣṭita) — the destroying of the hostile [demons] impelled by Kaṃsa: the particular hostile bird [Bakāsura], the untameable bull[-demons], the demon in the form of the kunda[-tree], and the rest (kaṃsaprerita-pratikūla-vihaṅga-viśeṣa-durdama-vṛṣa-kunda-rūpāsura-nirasana-prabhṛti) — have become one whose every heart's-wish is attained (avāpta-samasta-manoratha) — so he says.
+</details>
 </details>

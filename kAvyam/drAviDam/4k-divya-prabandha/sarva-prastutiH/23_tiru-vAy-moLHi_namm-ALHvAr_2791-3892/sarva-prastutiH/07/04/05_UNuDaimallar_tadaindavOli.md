@@ -299,4 +299,9 @@ When krishNa who is partial towards his followers, joined his hands and clapped 
 पांडव पक्षपाति अयिन कृष्णुडु वारितो चेतुलु कलिपि महाभारत युद्धान्नि जरपडानिकि चेतुलतो चप्पट्लु कॊट्टिनप्पुडु अनेक द्वनुलु विनिपिंचायि. 1. बलमु शक्तिकि निदर्शनमैन कंडलु पॆरिगिन महा मल्लयोधुलु ऒकरिनॊकरु ढीकॊनि किंद पडिनपुडु वच्चिन ध्वनुलु, 2. वीर सैनिक सैन्यमुलु उन्न राजुल भयमु झंकमुतो वच्चिन ध्वनुलु, 3.  आकाशंलो देवतलु वारि वारि स्थानाललो संबरालु चेसुकुंटुन्न ध्वनुलु विनिपिंचायि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஊணுடை மல்லர் ததர்ந்த வொலி, மன்னர் ஆணுடைச் சேனை நடுங்குமொலி, விண்ணுள் ஏணுடைத் தேவர் வெளிப்பட்டவொலி, யப்பன் காணுடைப் பாரதங் கையறை போழ்தே. Verse. The sound of the strong-fed wrestlers (mallar) being crushed; the sound of the manful armies of the kings trembling; the sound of the mighty gods (dēvar) in the sky breaking forth [in praise] — [ah, these arose] at the moment my Father clapped [his] hand [in challenge] in the Bhārata[-war], fit to be beheld (kāṇ uṭai)! Commentary. (ஊணுடை மல்லர்) So that the sound of the crushing (vidhvaṃsanadhvani) of the wrestlers (mallar) of great strength and prowess (atibala-parākrama), and the great roar (mahā-ghoṣa) born of fear (bhaya-janita) of the kings [with their] armies full of valour, heroism, and the rest (śaurya-vīryādi-paripūrṇa-sainya-sahita), and the roar of the praise (stuti-ghoṣa), each concerning himself (sva-viṣaya), of the renowned Brahmā, Īśāna, and the rest (prathita-brahmeśānādi) [all] rose up — arraying the ranks (aṇi vakuttu) in the great Bhārata-war (mahā-bhārata-yuddha) fit to be beheld (darśanīya), what [a thing was] the way my Father did charioteer-service (sārathya)! — so he says.
+</details>
 </details>

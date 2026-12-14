@@ -413,4 +413,24 @@ Similar to nampiLLai‘s vyAkyAnam.
 - *aruLAyE* – bless me – When she considers herself as sIthA pirAtti, these birds as her messenger and the result they bring is bhagavath vishayam, then she has to speak to these birds respectfully. bhattar was informed “*nambi ERuthiruvudaiyAn dhAsar thirunAttukku nadandhAr*” (nambi ERuthiruvudaiyAn dhAsar left/walked to paramapadham). He was startled and then replied “*avar srIvaishNavargaLudan parimARumpadikku, thirunAttukku ezhundharuLinAr ennavENum kAN*” (for the way he interacted with other srIvaishNavas, you should say ‘he ascended to paramapadham’ in a venerable way) \[srIvaishNavas should speak to other srIvaishNavas with great respect/reverence irrespective of their age, birth, wealth, intelligence etc\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+O generous little heron, seeking prey in the water-filled garden-pond! He who graciously guards and cherishes the seven worlds — can He not be gracious to me too, the karma-laden one? When you see Nārāyaṇa, bring back one word of grace for me, whose eyes
+
+brim over with tears. (Nalki) ‘To our supremely compassionate Lord, who forgives all the offences of all souls, removes all their ills, and lovingly protects them — can He not forgive the wrong I did and mingle with me again?’ Saying this, she begs some herons to go, and to bring back and tell her the word He graciously speaks in reply. TRANSLATOR’S NOTE The argument shifts from self-blame to the Lord’s own character: since His nature is to forgive and protect all, surely this one soul is not the exception. The devotee presses God’s known compassion as, in effect, a claim upon Him.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He graciously protects and sustains all the seven worlds. When you see Nārāyaṇa, will He refuse grace to me alone, burdened with evil deeds? O delicate little waterbird seeking food beside abundant waters, bring a word of grace back to these eyes overflowing with tears.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the fifth verse she asks birds to inform Him that, if He neglects her, His perfection as Nārāyaṇa, the protector of all, would be impaired. She asks them to return and tell her His reply.
+
+**Vyākhyāna:** “World” is implied by “groves” (*poḻil*) and includes all worlds. “To me, the sinner”: Is it only to me, precisely because my sins abound, that He cannot show mercy? “By abundant water ...”: O little waterbird, with a light body capable of reaching wherever you wish, who seeks food in expanding waters and brings it to your companion! “To one whose eyes overflow”: By speaking of the tears in her eyes she declares her condition, to awaken the birds' pity.
+</details>
 </details>

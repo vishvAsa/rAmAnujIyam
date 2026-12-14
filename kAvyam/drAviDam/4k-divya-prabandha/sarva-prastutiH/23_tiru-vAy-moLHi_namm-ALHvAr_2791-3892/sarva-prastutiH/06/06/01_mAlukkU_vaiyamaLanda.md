@@ -261,4 +261,9 @@ See nampiLLai‘s vyAkyAnam.
 - *izhandhadhu sangE* – She lost what he would lose on seeing her beautiful lock.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மாலுக்கு வையமளந்த மணாளற்கு நீலக்கருநிற மேக நியாயற்கு கோலச்செந்தாமரைக் கண்ணற்கு என்கொங்கல ரேலக்குழலி இழந்தது சங்கே. Verse. To Māl, the bridegroom who measured the world; to him who is like the blue-dark cloud; to him of the beautiful red-lotus eyes — my [girl] of the tresses [fragrant] with pollen-laden ēlam [cardamom-flowers] has lost her conch[-bangles]! Commentary. (மாலுக்கு) [The girl,] not being granted to behold him though she cried out “O jewel-hued one, so that even the trees grieve!”, fell into a state of swoon (moha-daśā), and, having lost self and belongings (ātmātmīya), became utterly sunk. Seeing her, the [girl's] mother, overwhelmed by anguish (vyasanābhibhūtā) even more than she, [and] herself vanquished by the Lord's qualities and deeds (guṇa-ceṣṭita), babbles, telling of what her [daughter] has lost. To the tender love toward those who resort to him (āśritavātsalya) of the Lord; and to [his] divine deed, [his] striding of the three worlds for the sake of those who resort to him (āśritārtha-trailokya-vikramaṇa-rūpa-divya-ceṣṭita); and to [his] sacred body, which has the hue and coolness and greatness and beauty of a raincloud (kāḷa-megha), tender (snigdha), most deep-toned (atigambhīra), [the cloud] of the rains; and to [his] sacred eyes, [beautiful] as a lovely lotus-pool [set] in [that] cloud — vanquished [by these], my girl, who has the beauty of tresses [such] as would vanquish even the Lord himself, [him] possessed of this boundless beauty — has lost her conch[- bangles] — so she says.
+</details>
 </details>

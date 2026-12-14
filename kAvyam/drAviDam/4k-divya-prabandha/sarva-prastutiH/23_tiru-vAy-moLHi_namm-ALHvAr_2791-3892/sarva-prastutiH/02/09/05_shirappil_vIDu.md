@@ -274,4 +274,22 @@ See nampiLLai‘s vyAkyAnam.
 - *enRum magizhvEnE* – magizhchchi (joy) and anubhavam (experience) are synonyms; AzhwAr says, “I will experience him”. Thus, through this pAsuram, AzhwAr reveals his own nature. Through “*perumAn*” (lord), he reveals his *SEshathvam* (subservience); through “*maRapponRinRi*” (without forgetting anything), he reveals *gyAthruthvam* (being a sentient); through “*enRum*” (always), he reveals *nithyathvam* (eternal nature); through “*magizhvu*” (joy), he reveals *bhOkthruthvam* (being the enjoyer).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சிறப்பில் வீடு சுவர்க்கம் நரகம், இறப்பி லெய்துக வெய்தற்க, யானும் பிறப்பில் பல்பிறவிப் பெருமானை, மறப்பொன்றின்றி யென்றும் மகிழ்வேனே. Verse. Whether Release most distinguished, or heaven, or hell, come to me in death or come not — as for me, without one lapse of forgetting, may I ever rejoice in the great Lord of many births who [himself] has no [karmic] birth. Commentary. (சிறப்பில்) Whether the body itself be [taken as] the self (ātman), or the “I”-meaning [the individual soul] — which is distinct from the body and has eternally established knowledge as its quality (dehātirikta nitya-siddha-jñāna-guṇa aham-artha) — be [taken as] the self, I have no concern either way. My one prayer is that, without forgetting, I may for ever experience all the divine descents (sarva-divyāvatāra), all the divine deeds, and all the auspicious qualities of the Lord, who, though free of the birth bound up with karma (karma-nibandhana-janma-rahita), yet has the nature of coming and being born in the forms of god, man, and the rest (deva-manuṣyādi-rūpeṇa) for the sake of protecting those who resort to him — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Let excellent liberation, heaven or hell come after death—or let them not come. For my part I shall forever rejoice, without the slightest forgetfulness, in the great Lord who, though beyond birth, takes innumerable births.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Whether the body itself is the self or there is a self distinct from the body, he has no special insistence upon that kind of consideration here. Rather, he longs to experience without omission all the incarnations taken for the sake of those who seek refuge.
+
+**Vyākhyāna:** “Liberation, heaven, hell”: If separation from the present body occurs, let me obtain liberation, whose nature is pure happiness, or heaven or hell—or let me obtain none of these. The intention is: “Shall I deem my aim fulfilled merely by receiving any of these?” No; he is indifferent to such separate results. “The Lord of many births, Himself unborn”: Although He is free of birth determined by karma, the Supreme Lord graciously takes innumerable incarnations through excessive compassion for beings in *saṃsāra*. I must experience Him joyfully without ever forgetting any of them.
+</details>
 </details>

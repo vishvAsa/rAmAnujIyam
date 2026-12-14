@@ -307,4 +307,22 @@ When AzhwAr was asked “How did you know that he united with you like this?” 
 - *pinnum izhai palavE* – I can only experience these – How can I complete explaining about these?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆராவமுதமா யல்லாவியுள் கலந்த, காரார் கருமுகில் போலென்னம்மான் கண்ணனுக்கு, நேராவாய் செம்பவளம் கண் பாதம் கை கமலம், பேரார நீண்முடி நாண் பின்னுமிழை பலவே. Verse. Becoming inexhaustible nectar, he mingled within my [unworthy] soul — my Lord Kaṇṇaṉ, like a dark, water-laden cloud; his matchless lips are red coral; his eyes, feet, and hands are lotus; the long crown, the ornaments, the sacred thread, and the many jewels besides [are his]. Commentary. (ஆராவமுதமாய்) He who possesses peerless beauty (nirupamasaundarya), who is furnished with measureless divine ornaments (aparimita-divyabhūṣaṇa), and who is an object of enjoyment inexhaustible however long one experiences him, mingled within me, who am utterly a mere nothing (atyantam avastubhūta) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He, the inexhaustible nectar, entered and mingled with my lowly soul—my Lord Kṛṣṇa, dark as a rain-filled monsoon cloud. Red coral cannot match His mouth, nor lotus His eyes, feet and hands; He bears a long, lofty crown, sacred thread and many ornaments.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** There is no fitting comparison for the beauty that has arisen in the Lord through union with the Āḻvār.
+
+**Vyākhyāna:** “Inexhaustible nectar entering my soul”: Although He is unsurpassably delightful, He joined even one as utterly lowly as I am. Thus He grew luminous like a dark cloud fully swollen in the rainy season: that Kṛṣṇa is my Master. “Red coral cannot match”: Even red coral is not equal to His mouth; nor is a lotus equal to His eyes, feet and hands. *Iḻai* denotes ornament or jewel; even the comparisons ordinarily used for His ornaments are inadequate.
+</details>
 </details>

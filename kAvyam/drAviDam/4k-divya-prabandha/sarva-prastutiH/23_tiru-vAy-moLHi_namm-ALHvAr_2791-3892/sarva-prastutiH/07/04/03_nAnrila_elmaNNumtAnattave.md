@@ -283,4 +283,9 @@ At the time when earth was submerged in the deluge, emperumAn, the great benefac
 भूमि जल मयमु अयिन समयंलो, महोपकारि अयिन भगवानुडु वराह अवतारान्नि धरिंचि तन कॊरलतो भूमिनि वॆलिकि तीसि तन दंतमुलपैन ऎत्ति उंचुकुन्नारु; एडु द्वीपाल रूपंलो भूमिपै उन्न विविध प्रांतालु जारकुंडा, वाटि वाटि असलु स्थानमुललो स्थापिंचबड्डायि; इंका, एडु प्रधान पर्वतालु, वाटि असलु स्थानमुललो कदलकुंडा पाति उंचारु; इंका, सप्त महासमुद्रालु, वाटि तीरालनु अतिक्रमिंचकुंडा, वाटि असलु स्थानमुललो स्थापिंचबड्डायि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நான்றில ஏழ் மண்ணுந் தானத்தவே, பின்னும் நான்றில ஏழ்மலை தானத்தவே, பின்னும் நான்றில ஏழ் கடல் தானத்தவே, அப்பன் ஊன்றியிடந்தெயிற்றில் கொண்ட நாளே. Verse. The seven earths hung not [awry, but] stayed [each] in [its] place; and the seven mountains hung not [awry, but] stayed [each] in [its] place; and the seven seas hung not [awry, but] stayed [each] in [its] place — [ah, so it was] on the day my Father, driving in [his tusk], dug up [and] took [the earth] upon [his] tusk! Commentary. (நான்றில) When my Father dug up and lifted the earth (bhūmi), [which had] gone to the nether region (rasātala-gatā), with [his] sacred tusk (eyiṟu) — he lifted [it] so that the seven continents (sapta-dvīpa) and the seven family-mountains (sapta-kulaparvata) and the seven seas (sapta-samudra) stayed unmoving (niścala), [each] in its own place (sthāna). What a wonder (āścarya) [is] this — my Father, my Father! — so he says.
+</details>
 </details>

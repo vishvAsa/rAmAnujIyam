@@ -255,4 +255,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thirumUzhikkaLaththArkku – thagavu anRu enRu uraiyIrgaL* – Enough of pampering him and speaking with sugar-coated words; now, you inform him about his nature directly. When asked “If she did that previously”, when her venerable mother said as in thiruvAimozhi 2.4.5 “*ena thavaLa vaNNar thagavugaL*” (In what manner your qualities such as compassion etc exist?), she could not tolerate that and said as in thiruvAimozhi 2.4.6 “*thagavudaiyavanE*” (he is compassionate) and said “Oh! will he give up his mercy?”; she is speaking about that now.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தகவன்றென் றுரையீர்கள் தடம்புனல் வாயிரை தேர்ந்து மிகவின்பம் படமேவும் மென்னடைய வன்னங்காள்! மிகமேனி மெலிவெய்தி மேகலையு மீடழிந்து, என் அகமேனி யொழியாமே திருமூழிக்களத்தார்க்கே. Verse. Say "it is no [act of] fitting grace!", O soft-gaited swans that seek prey in the broad waters and settle [there] to [your] great delight! — [say it] to him of Tirumūḻikkaḷam, before my body grows exceedingly wasted, my girdle (mēkalai) loses its hold, and my inner frame [my very self] perishes! Commentary. (தகவன்றென்று) O soft-gaited swans! You must say, "That you take yourself away is no [act of] fitting grace." When you say [it], you must go and say it before my body grows exceedingly wasted, my girdle loses its hold, and my self (ātman) ends — so she says.
+</details>
 </details>

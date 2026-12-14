@@ -72,3 +72,71 @@ title = "47 विकल्पप्रामाण्यभङ्गवाद�
 इति वत्सकुलजलधिकौस्तुभ नृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणी टीकायां सप्तचत्वारिंशो वादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 47 — Refutation of the Claim That Conceptual Cognition Is Invalid (*Vikalpa-prāmāṇya-bhaṅga-vāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> संसारसागरोत्तारकारणं वारणाचले ।
+> अविकल्पविकल्पाभ्यामध्यक्षितमुपास्महे ॥
+
+“We worship Him on Vāraṇa Hill, the cause of passage beyond the ocean of saṃsāra, apprehended through nonconceptual and conceptual cognitions.”
+
+**The argument to be refuted.** “The conceptual cognition under dispute has an unreal object, because it is conceptual cognition (*vikalpa*), like the conceptual cognition of silver in a mother-of-pearl shell. It is not a cognition of something qualified by a universal and similar attributes.” By this inference the opponent proposes to show that every distinction, being an object of conceptual cognition, is unreal; what remains, by elimination, will supposedly be nonduality. The commentator on the *Śrībhāṣya*, by mentioning conceptual perception as one division of perception, has already nearly refuted this argument. Let us expand the refutation.
+
+First, the subject, reason, example, and related terms of that inference are not established as objects of cognition without conceptual determination (*nirvikalpaka*). Were they so established, they would be incapable of association with the verbal expressions by which you designate them. If you concede that they are established by conceptual cognitions, we ask: **are the very conceptual cognitions which grasp the subject and other constituents of your inference included among what you seek to refute, or do you exclude those and attack only other conceptual cognitions?**
+
+The **first** answer is inconsistent. If the judgment “conceptual cognitions fail to correspond to reality” itself fails to correspond, then those cognitions can after all correspond. The subject and other constituents of your inference would be unestablished, for you have supplied no account of their establishment independent of correspondence with reality. If you say that even an erroneous cognition establishes them, no one could prevent the establishment of qualified things everywhere by the same means. The **second** answer also fails, for the conceptual cognitions which establish your inference would be counterexamples to its universal claim. If you say you have not determined whether those cognitions correspond, that leaves the inference subject to an unresolved possible counterexample. Trying to demonstrate their noncorrespondence from another source only brings back the difficulty just stated.
+
+If every conceptual cognition fails to correspond, how could inferential cognitions, which are also conceptual, be valid instruments of knowledge? You may say they secure reality indirectly, through a succession of connections to their objects. The same defence is available to conceptual cognition generally. If instead you allow that inferences are not valid, why do you offer **this very inference** to establish your desired conclusion? That it is ordinarily admitted by people, or conceded by an adversary, is no rescue. Neither naive people nor careful examiners accept self-destructive arguments of this kind as suitable means for establishing a conclusion.
+
+And how is the *correspondence* of nonconceptual cognition itself grasped? Is it grasped by conceptual cognition or by nonconceptual cognition? If by conceptual cognition, your own thesis entails that the supposed grasp of correspondence is invalid. Otherwise some conceptual cognition has been admitted to be valid, and your thesis is not universal. If by nonconceptual cognition, the latter is not capable of judging its own correspondence in that fashion; if you grant it such a capacity, you have effectively introduced conceptual determination again. Thus your argument destroys the credentials not only of conceptual cognition but also of the nonconceptual cognition that you intended to preserve. The Mādhyamikas would win without effort!
+
+**What exactly do you mean by “noncorrespondence” (*visaṃvāda*)?** Is it (1) absence of another cognition that confirms the first; (2) inability to support successful practical action; (3) occurrence of a later cognition that cancels it; (4) absence of any real object; (5) cognition having a nonexistent object; (6) presentation of one thing in the guise of another; or (7) some other alleged defect?
+
+**Not the first.** It conflicts with cases of cognition you must accept; in others it has consequences you yourself would accept as absurd, and it serves no useful purpose. If you ask, “How can knowledge be settled without confirming cognition?”, ask how the confirming cognition itself is settled. If you say the two confirm each other, that does not establish the reality of the continuous series of perceptions of illusory silver in a shell. You may reply that the series is invalid because its object cannot sustain successful practical activity. That takes us to the second proposal.
+
+**Not the second either.** All practical activity proceeds through conceptual cognitions. Nobody acts on the basis of a perception that contains absolutely no discriminating determination. Nor is it true that action prompted by conceptual cognition fails to succeed. Consider the person who, seeing a jewel's gleam, takes it for the jewel and moves toward it: his course can lead him to the jewel. Likewise, a cognition occasioned by a particular object, though subsequently expressed under an imputed description, can establish a mediated connection with something real. If you say that such practical success ultimately derives from nonconceptual perception alone, you have supplied no deciding ground which would exclude conceptual perception.
+
+If by noncorrespondence you mean **being defeated by later knowledge**, that is the third proposal. It also fails, since there is no established defeating cognition for conceptual cognitions as a class. If you invoke the very inference now being discussed, its authority has not been established. If you say the conceptual cognition is invalid because it arises from an object, that assertion of its cause has not been directly established in the way required, and a merely indirect dependence upon an object is common to other kinds of cognition as well.
+
+**For the same reasons, the fourth proposal fails.** Nor, as the **fifth** requires, have you shown that a qualified object, or the universal that qualifies it, so firmly grasped and not otherwise defeated, is nonexistent. Besides, this proposal would once again abolish inference itself. **The sixth proposal also fails.** Universals and their instances have been established as apprehended in the form of particular objects; there is no proof that cognition must mistakenly present an entirely different object in their place.
+
+Do not say that something which is not verbal in nature appears to conceptual cognition in the form of a word. Not every conceptual cognition is accompanied by words. And where a word does play a role, the word is apprehended as related to a meaning, after the object was already determined as something other than a word. When someone judges “a cow,” he does not judge the thing to be made of the sounds *ga*, *au*, and a final aspiration [the source gives the phonetic constituents], but judges it to be the possessor of *cowhood*, the ground for applying the word *cow*. One object can have many synonymous names, and one homonymous word can denote many objects. Because the words and objects differ in these ways, they cannot simply be apprehended as numerically identical.
+
+Nor can we identify in this case the similarity, close association, or other condition that would produce the suggested superimposition. A visual cognition of blue cannot properly be said to apprehend blue in the nature of an auditory word for blue. Nor are all conceptual cognitions equal. Their patterns of arising and ceasing follow the different operations of mind and the external senses, and it would conflict with these patterns to erase the difference.
+
+Suppose an individual cow is thought of under the word *cow* and under the term *khaṇḍa* [an individual name]. On your account there would be no adequate basis for distinguishing the universal, the particular, and their respective words. You cannot respond that the word for the universal is not superimposed on the individual: the experience is precisely “this is a cow.” But the same considerations would also prevent the word for the individual from being superimposed. Thus a word, while remaining a distinct expressive instrument, makes its own subject known and excludes what is other than it; no superimposition of the word itself has been shown.
+
+**Not the seventh proposal.** No further meaning of noncorrespondence has been exhibited that culminates in a genuine cancellation of cognition; if a new criterion of a different kind were established, it would not in itself refute the possibility at issue. Nor does mere arising from latent impressions make conceptual cognition invalid. That would be difficult to defend for anyone who accepts the validity of memory. What especially characterizes memory is its origination from impressions alone. Even if an act of cognition has aspects of both memory and fresh experience, some aspect might be called memory rather than experience, but this does not by itself make the whole cognition fail to correspond with its object.
+
+Now turn to the reason in the proposed inference: “because it is conceptual cognition.” Does this mean merely **being cognition of something qualified**, or does it mean some special variety of such cognition? Not the first: on our position even the first, so-called nonconceptual perception apprehends something qualified in some respect; therefore the alleged reason occurs outside the class you intend to invalidate. If you include that initial perception within your target, there will be no independent, unqualified nonconceptual perception left, and all perception will be abolished. Not the second: no difference in causal defects or other relevant conditions distinguishes the first sense-born cognition of a qualified object from the later cognition of that qualified object. We have shown that any role of associative mental impressions does not itself constitute a defect.
+
+Consequently, someone who declares all cognitions of qualified objects invalid destroys every form of perception, and the residue he leaves behind will support **emptiness**, not the desired doctrine of nonduality. Moreover, on the opponent's own premises, nonconceptual cognitions of an imagined external object still have unreal objects. By analogy, a proposed nonconceptual cognition whose object is nonduality could likewise be proved to have an unreal object.
+
+Finally:
+
+> विकल्पाविषयत्वं चेत् ब्रह्मणः प्रतिपाद्यते ।
+> श्रोतव्यादिविधीनां स्यादश्रोतव्यत्वमेव ते ॥
+
+“If Brahman is declared incapable of being an object of conceptual cognition, then the injunctions such as ‘It must be heard’ would, for you, amount precisely to ‘It must not be heard.’”
+
+Therefore the claim that even the supposedly qualificationless Brahman is **not** an object of conceptual cognition cannot be sustained.
+
+> ॥ इति शतदूषण्यां विकल्पप्रामाण्यभङ्गवादः सप्तचत्वारिंशः ॥
+
+“Thus ends the forty-seventh debate, refuting the denial of the validity of conceptual cognition.”
+
+**Explanation of the vāda**
+
+The opponent tries to make every judgment involving a distinction unreliable and then infer that only nondifference is real. Deśika asks how that sweeping claim is itself known. Any inference used to discredit conceptual thoughts is itself conceptual; exempting it is arbitrary, while including it destroys the proof. The rest of the chapter methodically explores meanings of “being wrong”: lack of independent confirmation, failure in action, later correction, absence of an object, or confusing a word with its meaning. He rejects each as a blanket condemnation of normal cognition. The decisive result is that an attack against **all** cognition of qualified objects threatens to destroy the very teaching, reading, hearing, and reasoning by which the nondualist wants to communicate Brahman. His position is not that every conceptual judgment must be true; rather, conceptuality **by itself** is not a sufficient ground for invalidity.
+
+---
+
+---
+</details>
+
+</details>

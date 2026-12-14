@@ -325,4 +325,22 @@ See nampiLLai‘s vyAkyAnam.
 - *adiyArgaL kuzhAngaLaiyE* – For such devotee who are won over by such protector, those who are the goal like he himself is, those leaders in (enjoying) bhagavAn‘s qualities, those who are company for *bhOdhayantha:parasparam* (bhagavath gIthA 10.9). In the assembly of such devotees. Like a very hungry person saying “When will I get food?”, AzhwAr is saying with great desire “When will I join those assemblies?”
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+களிப்பும் கவர்வுமற்றுப் பிறப்புப் பிணி மூப்பிறப்பற்று, ஒளிக் கொண்ட சோதியுமா யுடன் கூடுவதென்று கொலோ, துளிக்கின்ற வானிந்நிலம் சுடராழி சங்கேந்தி, அளிக்கின்ற மாயப் பிரானடியார்கள் குழாங்களையே. Verse. With [worldly] elation and craving gone, with birth, disease, old age, and death gone, becoming myself a radiance that has taken on light — when shall I be united with them: the throngs of the servants of the wondrous Benefactor who, bearing the bright discus and the conch, cherishes this dripping sky and this earth? Commentary. (களிப்பும்) The Āḻvār, thus enjoying the nectar that is the Lord's qualities, now longs: “When shall I go into the divine assembly (divya-pariṣad) of the eternally perfected beings (nitya-siddha-puruṣa) whose sole enjoyment is the Lord's qualities (bhagavad-guṇaika-bhoga), and, having cast off every obstacle (nirastasamasta-pratibandhaka), enjoy this nectar together with them?” — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+When shall I abandon delight in sense-objects and attachment to them, be freed from birth, sickness, aging and death, acquire a luminous body and join the congregations of the devotees of the wondrous Benefactor who protects the raining sky and this earth, holding His bright discus and conch?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Longing to find companions with whom he can speak of the Lord's qualities he has experienced, he asks: “When shall all the evils of *saṃsāra* be uprooted, and when shall I enter the groups of the tireless immortals?”
+
+**Vyākhyāna:** “Giving up delight and attachment”: Relinquishing the delight derived from acquiring sensory objects and the clinging associated with those objects, and being altogether rid of birth and the consequent pains. Then we shall possess a body appropriate to experiencing the Lord. “The raining sky and this earth”: He is the wondrous Lord who, bearing His divine weapons, graciously protects both the sky from which rain falls and this earth whose creatures live through that rain.
+</details>
 </details>

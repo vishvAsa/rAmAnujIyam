@@ -67,3 +67,107 @@ title = "28 साक्षित्वभङ्गवादः"
 इति वत्सजलधिकौस्तुभनृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणीटीकायाम् अष्टाविंशः समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 28 — Refutation of the Witnesshood of Featureless Consciousness**
+
+*Sākṣitvabhaṅgavādaḥ, aṣṭāviṃśaḥ*
+
+**Translation**
+
+> चतुर्दशविधस्यापि साक्षिवर्गस्य साक्षिणे ।
+> स्वतस्सर्वविदे तस्मै नमस्सर्वान्तरात्मने ॥
+
+Homage to Him who is the witness even of the class of fourteen kinds of witnesses, who knows everything of Himself, and who is the inner Self of all. [The fourteen categories are not enumerated in this vāda.]
+
+It is further said by our opponents that during the whole course of bondage Brahman remains as the witness of ignorance. For scripture states:
+
+> साक्षी चेता केवलो निर्गुणश्च ।
+
+“He is the witness, the conscious one, the unique one, and the one without qualities.” [Śvetāśvatara Upaniṣad 6.11, in the reading cited in the supplied text.]
+
+Nor, they say, may it be objected that there is no special *witness-perception* distinct from the perception that consists in self-luminosity and the ordinary perception produced by senses. The person who awakes from sleep recalls his own experience: “I slept happily; during all that time I knew nothing.” That remembrance proves his own self to have served as the witness of happiness and ignorance.
+
+**We reply:** First, the illumination of happiness belonging to the very nature of the self is included in self-manifestation; it is not made known through a separate witness-illumination. Happiness dependent upon external objects, on the other hand, cannot be manifest as an experience in the interval of deep sleep. Ignorance during sleep is inferred afterward from the absence of recollection of any objects during that period, just as the length or time of sleep is ascertained.
+
+You do not claim that the particular time of sleeping was also directly grasped by an alleged witness at that very moment. If you do claim so, temporal qualifications must themselves have been apprehended, in which case you would reproduce the distinctions of the waking condition. If they were not apprehended, the later assertion “during **all that time**” would be inexplicable as a direct memory of the alleged undifferentiated witness-consciousness.
+
+We must also determine precisely what “witnesshood” means. Is it (1) being a person who directly apprehends something, (2) being immediate apprehension itself, (3) being the cause of the manifestation of something belonging to ignorance, or (4) something else?
+
+The first alternative is not open to you, since you do not admit that Brahman is a **real knower**. In ordinary language, a witness is an actual observer. Even the knowership you admit as a product of ignorance is assigned to the ego, *ahaṃkāra*. Consequently it is absent in sleep and similar states in which that ego has been dissolved.
+
+The second alternative is contrary to the grammatical teaching:
+
+> साक्षाद्द्रष्टरि संज्ञायाम् ।
+
+“The term is applied, as a designation, to a person who sees directly.” [Pāṇini, Aṣṭādhyāyī 5.2.12 as cited here.]
+
+In the discussion establishing that the self is the referent of “I,” it is also said:
+
+> साक्षित्वं च साक्षाज्ज्ञातृत्वमेव, न ह्यज्ञातुस्साक्षित्वम्, ज्ञातैव हि लोकवेदयोस्साक्षीति व्यपदिश्यते, न ज्ञानमात्रम् ।
+
+“Witnesshood is precisely direct knowership. There is no witnesshood in one who does not know. Both worldly speech and Vedic speech designate the **knower**, not bare knowledge, as the witness.”
+
+The cited grammatical rule is then given to explain why the word *sākṣin* properly applies to the one who directly knows.
+
+Even if you admit witnesshood only in a figurative sense, we ask: does the alleged immediate apprehension apprehend **itself**, or **ignorance**? It cannot apprehend only itself. On that account, it is self-luminous and not directed toward something other than itself; ignorance, whose existence you say depends upon illumination by consciousness, would not be established at all.
+
+It cannot apprehend ignorance either. If Brahman apprehends an ignorance that is itself unreal, it would, on your own view, be unreal like the mental cognition (*vṛtti-jñāna*) directed to unreal objects. Advocates who judge all object-directed knowledge to be unreal describe even cognition whose own nature is not otherwise sublated as false, on the basis of the falsity of its object.
+
+**Opponent:** This immediate apprehension is directed only toward its own nature, but it appears as though directed to ignorance.
+
+**Reply:** Ignorance remains unestablished. A cognition genuinely concerned with one thing does not become a cognition of another through mere error about its subject, because a subsequent awareness of the cognition must apprehend it with its actual object. Even if such an error about cognition occurs, that does not make the first cognition a proof of the second supposed object.
+
+And **to whom** does this purely self-directed apprehension appear as if directed to ignorance? Not to Brahman, since Brahman, considered as absolutely featureless knowledge, cannot know itself as “I am an apprehension of ignorance.” Nor to ignorance, for ignorance cannot know itself as “I appear to be the object of Brahman.” Nor to a third party, since in deep sleep and the other states under discussion you have no third distinct knower manifest apart from the two. Nor can you say “to no one,” because the very expression “it appears” is never used without the counterpart to whom an appearance occurs.
+
+**Opponent:** Witnesshood is itself unreal.
+
+**Reply:** That does not save the position:
+
+> साक्षित्वं यदि मिथ्या स्यात् साक्ष्यन्तरपरिग्रहः ।
+> न चेदाधारभावेऽपि मिथ्यात्वमनुवर्ण्यताम् ॥
+
+“If witnesshood is unreal, another witness must be accepted; if not, then call even the relation of being a substratum unreal.”
+
+[The compact verse turns on the need for a basis for an allegedly false witnessing relation; its precise compressed syntax admits more than one expansion.]
+
+**Opponent:** Throughout bondage Brahman illuminates both ignorance and itself; in liberation it illuminates itself alone. Such is the governing distinction.
+
+**Reply:** At the time of liberation has the illumination of ignorance ceased or not? If it has ceased, the very self, which you identify with that illumination, would have ceased. If it has not ceased, ignorance too would still remain. Even before liberation ignorance was held to exist only insofar as it was illuminated. And if the realization of Brahman's own nature is itself what illuminates ignorance, Brahman and ignorance would have to be identical, since realization of a nature illuminates precisely that nature. If it were directed to something other than that nature, its falsity would follow as in the case of a mental cognition; that consequence has already been explained. Whether one describes falsehood as removal of the object, removal of the knowing nature, or something else, let the opponent choose: the difficulty remains.
+
+Now is Brahman's witnessing of ignorance **identical with Brahman's own nature**, or is it **something other than that nature**? If it is identical, the witnessing of ignorance must be eternal because Brahman's nature is eternal. If it is something different, is it real or unreal? If real, your doctrine is contradicted, because you do not accept any reality apart from Brahman.
+
+If it is unreal, is it identical with ignorance itself, or is it produced by ignorance? It cannot be ignorance itself. If the mere nature of an object were also the witness that establishes it, then a pot and similar objects would continue to be illuminated without interruption for as long as they endured, even where there was a partition or other obstacle to their being seen.
+
+Nor can witnesshood be produced by ignorance. Ignorance, whose very establishment supposedly depends on being witnessed, cannot in turn produce the witnessing that establishes it. Besides, by treating witnesshood as something that has no beginning, your own theory contradicts its proposed production.
+
+This disposes also of the **third** original definition, witnesshood as a cause of the manifestation of ignorance: what is beginningless does not require the sort of antecedent cause now postulated. The **fourth**, indefinite alternative does not help either. Whatever else witnesshood is supposed to be, it must still be either included in Brahman's nature or outside it, and the same difficulties recur.
+
+Therefore witnesshood cannot in any way belong to featureless knowledge alone. The force of scripture's teaching that the Supreme is a **witness** itself requires us to accept that the self has real knowership and the other relevant characteristics.
+
+*Here ends the twenty-eighth discussion, on witnesshood, in the Śatadūṣaṇī of Śrī Veṅkaṭanātha, Vedāntācārya.*
+
+**Explanation of Vāda 28 in straightforward terms**
+
+The opponent says that even when the ordinary ego disappears in deep sleep, **pure consciousness witnesses ignorance**. That claim seems to explain why people later say they slept without knowing anything. Deśika replies that later remembrance or inference about having known nothing does not prove a second, featureless perceiver that directly saw ignorance during sleep. The interval of time, too, is only determined afterward.
+
+Next he asks what the word **witness** means. Usually a witness is someone who knows. If Brahman is literally only objectless consciousness, rather than a knower, calling Brahman a witness appears to change the meaning of the word. The opponent could instead identify witnesshood with a kind of illumination, but then must say **what it illuminates** and **to whom the illumination appears**.
+
+The dilemma continues into liberation. If witnessing ignorance is intrinsic to Brahman, why would it end when ignorance ends? If it is something other than Brahman, strict nonduality is compromised if it is real; if it is unreal and supposedly generated by ignorance, it cannot simultaneously be what first establishes the existence of that ignorance. Deśika therefore reads the scriptural epithet *sākṣin* as evidence for a **real omniscient knower**, not merely a name for featureless consciousness.
+
+This is not a denial that consciousness manifests itself. It is a denial of the additional claim that a separate, beginningless, objectless witness-relation to ignorance can coherently be built upon that self-manifestation and then terminated at liberation.
+
+**Editorial note**
+
+The source's Devanāgarī contains minor typographical irregularities and a condensed metrical objection about unreal witnesshood; those uncertainties are marked rather than silently treated as a verified critical reading.
+
+---
+
+---
+
+---
+</details>
+
+</details>

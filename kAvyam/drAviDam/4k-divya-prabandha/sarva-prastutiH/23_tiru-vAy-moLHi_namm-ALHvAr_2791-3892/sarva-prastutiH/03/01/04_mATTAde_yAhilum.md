@@ -295,4 +295,38 @@ For those souls who have been in ignorance, you have created many philosophies, 
 - *mA gyAlam* – This great world cannot suffer like this! Since they (jIvAthmAs) are bound by their karma, they are unable to meditate upon you; on top of that, you have created these various philosophies which detract them from you; and you are enjoying groups of objects which give unsurpassed pleasure; \[AzhwAr saying with great grief\] if you are not there to help them, they will clearly suffer by engaging in worldly pleasures as said in SrI bhagavath gIthA 2.63 “*budhdhinASAth praNaSyathi*” (gets destroyed, having lost the intelligence).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மாட்டாதே யாகிலுமிம்மலர் தலைமா ஞாலம், நின் மாட்டாய மலர் புரையும் திருவுருவம் மனம் வைக்க மாட்டாத பலசமய மதிகொடுத்தாய், மலர்த்துழாய் மாட்டே நீ மனம் வைத்தாய் மாஞாலம் வருந்தாதே? Verse. Even though [I] cannot [tell you] — to this wide, blossoming, foremost world you gave the mind of the many [rival] sects (samaya), which cannot set the heart upon your sacred form that is like the flower dear to you; while you [yourself] have set your heart on the flowering tuḷasī [alone] — does not this great world [thus] come to grief? Commentary. (மாட்டாதே) “Behold how this world goes to ruin, losing the Lord who is [supremely] enjoyable (bhogya)!” — so [saying], he becomes anguished — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மாட்டாதேயாகிலும் இம்மலர்தலைமாஞாலம் *நின்
+மாட்டாயமலர்புரையும் திருவுருவம்மனம்வைக்க*
+மாட்டாத பலசமயமதிகொடுத்தாய் மலர்த்துழாய்*
+மாட்டேநீமனம்வைத்தாய் மாஞாலம்வருந்தாதே.
+
+**IAST-style transliteration**
+
+māṭṭātēyākilum immalartalaimāñālam *niṉ
+māṭṭāyamalarpuraiyum tiruvuruvammaṉamvaikka*
+māṭṭāta palacamayamatikoṭuttāy malarttuḻāy*
+māṭṭēnīmaṉamvaittāy māñālamvaruntātē.
+
+**English translation of the pāsuram**
+
+Though the beings of this broad, flower-bearing world cannot set their minds upon your lotus-like divine form, you gave them the understanding associated with numerous divergent faiths, which cannot grasp it. You yourself have set your mind on the lovely flower-bearing tulasī! O Lord, let this vast world be free from distress!
+
+**English translation of the commentary — Avatārikā**
+
+Fearing that all conscious beings might entirely lose the Lord, who is so utterly extraordinary and is the hidden object taught by the Upaniṣads, the Āḻvār is moved to speak further of the surpassing beauty of Aḻagar.
+
+**English translation of the commentary — Vyākhyāna**
+
+Beginning “Although they cannot”: all conscious beings, from Brahmā to the tiniest ant, through the ignorance caused by their association with material nature, lack the capacity to contemplate your divine form—an object of supreme praise and unsurpassed enjoyment, like a buried treasure. Over and above this, you brought into operation the mutually incompatible understandings of non-Vedic systems, whose tendency is to destroy true knowledge. “The flower-bearing tulasī”: even your immense divine mind has become deeply attached to the delectable objects beginning with the sacred tulasī. Its delights are powerful enough to draw even your heart away from all else.
+</details>
 </details>

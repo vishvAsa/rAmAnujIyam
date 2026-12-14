@@ -317,4 +317,22 @@ Even if there is a divine abode and if an AthmA has the desire to enter that div
 - *OvAdhE* – There is no rule that one can come in contact with sea/ocean only during special days (month beginning, paurNami (full-moon day) etc) – try to engage in bhagavAn’s qualities always without any distraction. It can also be said as AzhwAr encouraging others to engage in bhagavAn’s qualities continuously since he enjoyed them very much. Just as it is said in periya thirumozhi 6.10.6 “*nAnum sonnEn namarum uraimin*” (as I have recited, let my friends/relatives also recite).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+புலனைந்து மேயும் பொறியைந்து நீக்கி, நலமந்த மில்லதோர் நாடு புகுவீர், அலமந்து வீய வசுரரைச் செற்றான், பலமுந்து சீரில் படிமி னோவாதே. Verse. O you who would enter that Land whose goodness has no end, casting off the five sense-organs that graze upon the five sense-objects! — plunge, without ceasing, into the strength-abounding glory of Him who crushed the asuras so that they perished in distress. Commentary. (புலன்) O you who, freed from the bondage of matter (prakṛti-bandhavinirmukta), would enter that Land whose goodness has no end — plunge without ceasing into the supremely enjoyable (niratiśaya-bhogya) auspicious qualities of the Lord who is thus the Lord of all — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O you who wish to enter the land of endless happiness, escaping the five senses as they seek their five objects! Ceaselessly immerse yourselves in the manifold excellences of Him who destroyed the demons so that they writhed and perished.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** “Abandon the trivial pleasures of the senses and seek the supreme goal of liberation, which consists in unequalled happiness. Take refuge in the Lord.”
+
+**Vyākhyāna:** “The five senses”: Cease to be enslaved by the five organs which incline to the five objects of sense. O seekers who desire entry into the divine land that is an unsurpassably delightful object of experience! “Destroyer of the demons”: The Lord's very nature is to remove entirely the impediments to your taking refuge in Him. Become continually absorbed in His auspicious qualities, which are delightful even during the act of seeking refuge, as much as at the stage when the goal has been attained.
+</details>
 </details>

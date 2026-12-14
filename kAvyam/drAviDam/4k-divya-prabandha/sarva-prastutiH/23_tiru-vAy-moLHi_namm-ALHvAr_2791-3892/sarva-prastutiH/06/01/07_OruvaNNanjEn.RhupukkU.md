@@ -291,4 +291,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thirundhak kaNdE* – To remove all the anguish in seeing my pale complexion \[due to suffering in separation\], you will see the form which remains unchanged in union and separation. It is not just said in SrIvishNu purANam 1.2.1 “*sadhaikarUpa rUpAya*” (one who is having unchanging divine auspicious form) for the sake of saying \[praising\], but you will practically see the form which manifests such quality.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஒருவண்ணஞ் சென்று புக்கு எனக்கொன்றுரை யொண்கிளியே! செருவொண் பூம்பொழில் சூழ் செக்கர் வேலைத் திருவண்வண்டூர் கருவண்ணஞ் செய்யவாய் செய்ய கண் செய்ய கை செய்ய கால் செருவொண் சக்கரஞ்சங்கு அடையாளந் திருந்தக் கண்டே. Verse. Going [and] entering in [past all lures], in some [determined] manner, tell me [back] one [word], O bright parrot (kiḷi)! [In] Tiruvaṇvaṇṭūr, girt with bright, beautiful groves [full of] strife [of bird-song], by the red-glowing shore — beholding well [his] signs (aṭaiyāḷam): the dark hue, the red mouth, the red eyes, the red hands, the red feet, the war-bright discus, [and] the conch — Commentary. (ஒரு வண்ணம்) Not being caught in the supremely charming (atimanohara) beauties of the groves and the lotus-pools of Tiruvaṇvaṇṭūr, [but] going [and] entering in, in some [determined] manner, [and] beholding well him who has as [his] divine marks (divya-cihna) the sacred hue and sacred coral[-mouth] freshened by union with me, and [his] sacred eyes, sacred hands, sacred feet, sacred discus, and sacred conch — tell me [back] one [word], O bright parrot! — so she says.
+</details>
 </details>

@@ -310,4 +310,22 @@ See nampiLLai‘s vyAkyAnam.
 - *empirAn vittu vallan* – sarvEsvaran who is my saviour, who can do whatever he pleases. Is there anything that cannot be done by the omnipotent lord? AzhwAr considers emperumAn‘s omnipresence also is for him only.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கோவிந்தன் குடக்கூத்தன் கோவலனென்றென்றே குனித்து தேவும் தன்னையும் பாடியாடத் திருத்தி, என்னைக் கொண்டென் பாவந்தன்னையும் பாறக்கைத் தெமரேழெழு பிறப்பும், மேவும் தன்மையமாக்கினான் வல்லனெம்பிரான் விட்டுவே. Verse. “Govinda! Lord of the pot-dance! Cowherd!” — so, again and again, dancing [in ecstasy], he set me right that I might sing and dance of both his divinity and himself; and, taking me and scattering away my very sin, he made my people of the seven-timesseven births into ones whose nature it is to cleave [to his feet]. Able is my Benefactor, Viṣṇu! Commentary. (கோவிந்தன்) Having thus entered and abode within me, he set me right so that I extol and delight in his qualities and deeds, and sing and dance of both his supreme lordship (sarveśvaratva) and his own essential nature — which is to be dependent upon those who resort to him (āśrita-parādhīnatva). Having thus taken me to himself, and then removing all the obstacles (pratibandhaka) in me, he did not stop even at that, but made even those connected with me, like me, into ones whose nature it is to be united with his holy feet. “Able, able is my Benefactor; able is my Cowherd; able is my Father; able” — so, again and again, he extols him.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Calling again and again “Govinda! Pot-dancer! Cowherd!” He set me right, so that I might dance in joy, singing of Himself and His divine sovereignty. He took me, tore away my sin and made my kin through seven generations above and below become those who cleave to Him. How capable is our Benefactor Viṣṇu!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** “He made even those connected with me by family succession become like me. What marvelous power one being can possess!”
+
+**Vyākhyāna:** “Govinda, pot-dancer, cowherd”: He reformed my mind so that, repeatedly speaking sacred names expressive of His qualities and deeds, I would dance in overwhelming joy and sing and dance about His majesty and His dependence upon those who seek refuge. “He took me”: He accepted me although I was submerged in *saṃsāra*, then destroyed my sins, difficult for any other means to remove. He made my relatives of seven preceding and seven following generations unable to live apart from Him. Viṣṇu, who pervades the entire world in order to claim me for Himself, is capable of doing whatever He wills.
+</details>
 </details>

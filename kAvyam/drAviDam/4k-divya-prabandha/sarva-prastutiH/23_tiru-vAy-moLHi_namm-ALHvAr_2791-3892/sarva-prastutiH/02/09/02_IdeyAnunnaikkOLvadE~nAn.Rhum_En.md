@@ -327,4 +327,22 @@ When emperumAn said “I will do so”,
 - *kAlak kazhivu seyyEl* – Azhwr says “Don’t delay. My word/request has always been ‘immediately’ “.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஈதே யானுன்னைக் கொள்வ தெஞ்ஞான்றும், என் மைதோய் சோதி மணிவண்ண வெந்தாய், எய்தா நின்கழல் யானெய்த, ஞானக் கை தா காலக்கழிவு செய்யேலே. Verse. This alone is what I would receive of you, for ever, O my Father of jewel-hue, of radiance touched with dark [collyrium]! That I may reach your feet, which [otherwise] cannot be reached — give me the hand of knowledge; make no delay of time. Commentary. (ஈதே) This alone, for ever, is the goal (prāpya) I would receive of you. If it be asked, “Is it not accomplished only through the discipline of devotion (bhakti-yoga)?” [the answer:] that very discipline of devotion, too, you yourself must grant me with all speed — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+This alone is the way I will possess You, always. O Father of dark-jewel, luminous hue that rests my weariness! Give me the helping hand of knowledge so that I may know I have attained Your otherwise unattainable feet. Do not let the time slip away.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Grant it now so that I can be certain that I have obtained this goal.
+
+**Vyākhyāna:** “This alone is how I take You”: Even if I ask many times, the manner in which I desire You remains just this. “Always”: How long does such an intention last? As long as the self exists (*yāvad-ātma-bhāvi*). “My luminous, dark-jewel-hued Father”: How did the sign of my servitude arise? You showed me Your beautiful form which removes weariness, and through that beauty drew me into Your service. “Give the helping hand of knowledge”: Make me know that I have indeed attained Your sacred feet, which are otherwise very difficult to obtain. “Knowledge” may also refer to the discipline of *bhakti-yoga*. Because the granting of knowledge is like extending a hand to one who is drowning, he calls it a hand. “Do not waste time”: Do not merely say, “We shall do it”; let Your granting of this boon already be taking place.
+</details>
 </details>

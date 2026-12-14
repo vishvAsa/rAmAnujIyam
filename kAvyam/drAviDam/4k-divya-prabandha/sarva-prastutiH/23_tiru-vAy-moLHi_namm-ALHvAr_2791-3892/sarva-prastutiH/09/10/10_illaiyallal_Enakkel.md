@@ -273,4 +273,11 @@ lakshmi, who is the best among women and is having lotus as her abode, is eterna
 स्त्रीललो उत्तमुरालु, पद्म निवासि अयिन लक्ष्मि, राति बंडलतो निर्मिचबडिन कोटलतो चुट्टु मुट्टि उन्न तिरुक्कण्णपुरंलो कॊलुवै उन्न भगवानुडि दिव्य वक्ष स्थलमुलो नित्यनिवासि अय्यि उंदि; “तिरुक्कण्णपुरं” अनि ऒक्क सारि पलिकिते चालु दुःखालु ऎप्पटिकी दग्गरकु रावु. ‘आनंदं लेदु’ अने दुःखं नाकु कलुगदु; इक चिंत देनिकि?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இல்லையல்லல் எனக்கேல் இனியென் குறை அல்லிமாதரமரும் திருமார்பினன் கல்லிலேய்ந்த மதிள்சூழ் திருக்கண்ணபுரம் சொல்ல நாளும் துயர் பாடு சாராவே. Verse. There is no distress; for me, then, what lack is there now? He of the sacred chest where the lotus-lady [Śrī] abides — [him at] Tirukkaṇṇapuram, girt by ramparts wrought of stone: [only] utter [that name] — and day by day, [all] weight of sorrow will not come near. Commentary. (இல்லையல்லல்) Having resorted to his sacred feet, I have become one from whom all sorrow is cast off (nirastaakhila-duḥkha). What lack have I now? — [and,] out of excess of delight (prīty-atiśaya), again speaking his own gain (lābha), [he adds:] If you cannot trust (viśvāsa) that "he alone is the protector (rakṣaka)," [then only] utter [the name] "Tirukkaṇṇapuram." Merely
+
+uttering [it], sorrows (duḥkha) will never, on any day, come [to you] — so he says.
+</details>
 </details>

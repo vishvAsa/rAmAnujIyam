@@ -190,4 +190,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction (*Avatārikā*)**
+
+**Fourth Tiruvāymoḻi — “Āṭiyāṭi.”** In the preceding decade the Āḻvār longed to join the congregations of devotees (2.3.10). Because that longing was not fulfilled immediately, the happiness he previously experienced turned into great desolation. By indirect dramatic representation (*anyāpadeśa*) he portrays those close to him reporting his condition to the Lord. The heroine, after union followed by even a moment's separation, is utterly weakened and unable to remain where she lies. She alternates between fainting and awareness and becomes pitiable to all who see her. Remembering how the Lord descended as Rāma, Kṛṣṇa and other manifestations to protect those who sought refuge, she suffers even more because He has not helped her. Her mother explains the condition to Him and prays: “You whose nature is to remove all the hindrances of those who seek You and protect them—come to her and accept her before she perishes.”
+</details>
 </details>

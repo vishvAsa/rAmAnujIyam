@@ -276,4 +276,13 @@ See nampiLLai‘s vyAkyAnam.
 - *Or AyiraththuL ippaththAl – nam aNNal karu mANikkamE – aruLi adik kIzh iruththum* – sarvESvara who is controller of all, who is having attractive physical beauty and qualities, will himself bless and accept at his divine feet. AzhwAr is saying that those who practice this decad, will get the same beneft as he got.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தெருளும் மருளும் மாய்த்துத் தன் திருந்து செம்பொற் கழலடிக்கீழ் அருளியிருத்து மம்மானாம் அயனாஞ் சிவனாம் திருமாலால் அருளப்பட்ட சடகோபன் ஓராயிரத்துளிப்பத்தால்
+
+அருளியடிக் கீழிருத்தும் நம்மண்ணல் கருமாணிக்கமே. Verse. [Him] who, wiping away [both] clarity and delusion, graciously seats [one] beneath his perfect red-gold anklet-feet — the Lord (ammāṉ), who is [also] Aja [Brahmā] and Śiva [as his body] — by [these] ten of the thousand of Caṭakōpaṉ, who was graced by Tirumāl: our Master, the dark ruby, will grace [one] and seat [one] beneath his feet. Commentary. (தெருளும்) Emperumāṉ — the controller (niyantā) of all selves (sarva-ātman), the four-faced [Brahmā], Paśupati [Śiva], and the rest; being the consort of Śrī (śriyaḥ-pati); whose nature it is to remove the obstacles to one's own experience [of him] — knowledge and ignorance of material  objects,  and  the  rest  (prākṛta-viṣaya-jñāna-ajñāna-ādi-svaanubhava-virodhi) — and to join his dependents (sva-āśrita) to his sacred feet: Caṭakōpaṉ, who is a [fit] vessel (pātra) for the grace of that Emperumāṉ, [declares that] these ten of the thousand will [move the Lord to] grace those who master them and seat them beneath his feet — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 8 . 9 திருவாய்மொழி எட்டாம் பத்து Eighth Pattu · Decade 9
+</details>
 </details>

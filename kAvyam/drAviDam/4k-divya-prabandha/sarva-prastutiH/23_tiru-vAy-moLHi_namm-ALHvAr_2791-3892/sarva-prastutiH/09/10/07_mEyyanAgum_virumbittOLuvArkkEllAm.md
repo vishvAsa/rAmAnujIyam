@@ -272,4 +272,11 @@ For those who desirously surrender unto him having him as the goal, he will shin
 अतडिने लक्ष्यंगा चेसुकॊनि इष्टपूर्वकंगा शरणागतुलैन वारिकि, अतडु तन अत्युन्नत स्वरूपान्नि लक्ष्यंगा चूपिस्ताडु. इतर प्रयोजनालनु कोरुतू तननु आश्रयिंचिन वारिकि, वारि आ कोरिकलनु अनुग्रहिंचिन तरुवात वारि यॆडल तननु तानु दाचुकुंटाडु; ई रॆंडु वर्गाल वारिकि तानु, वारि सहज बंधुवुगा, चेपलु ऎगिरि गॆंति आटलाडु चेनुलु उन्न तिरुक्कण्णपुरंलो तेलिकगा चेरुकुनेटट्टु निवासुडै उन्नाडु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மெய்யனாகும் விரும்பித் தொழுவார்க்கெல்லாம் பொய்யனாகும் புறமே தொழுவார்க்கெல்லாம் செய்யில் வாளையுகளும் திருக்கண்ணபுரத்து ஐயன் ஆகத்தணைப்பார்கட்கு அணியனே. Verse. To all who worship [him] with longing, he becomes true; to all who worship [only] outwardly, he becomes false [withholding himself]; the Lord (aiyaṉ) of Tirukkaṇṇapuram, where scabbard-fish leap in the fields — [he] is near (aṇiyaṉ) to those who embrace [him] to [their] bosom.
+
+Commentary. (மெய்யனாகும்) To all who thus worship, seeking no other end (ananya-prayojana), he shows himself as he [truly] is; to all who do not worship seeking no other end, he does not show himself as he is. "[But] for one to make [merely] a single joining of the palms (añjali-mātra) seeking no other end — does he [really] become thus easily accessible (sulabha)?" [If it be asked:] To those who hold that he himself is the [sole] thing to be attained (prāpya), he becomes easily accessible. In this there is no doubt (sandeha) — so he says.
+</details>
 </details>

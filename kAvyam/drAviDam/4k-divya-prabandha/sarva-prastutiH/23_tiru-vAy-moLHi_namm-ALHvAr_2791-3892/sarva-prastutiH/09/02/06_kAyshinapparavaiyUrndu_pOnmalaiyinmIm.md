@@ -274,4 +274,11 @@ See nampiLLai‘s vyAkyAnam.
 - *kAy sina Azhi …* – Did you not take up the greatly angry, divine weapons such as thiruvAzhi (divine chakra) etc to eliminate the dangers of your devotees? The connection with the previous pAsuram is as seen in “*em idar kadivAnE – thirukkaN thAmarai thayanga ninRaruLAy*“.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காய்சினப் பறவையூர்ந்து பொன்மலையின் மீமிசைக் கார்முகில்போல மாசின மாலி மாலிமானென்று அங்கவர் படக் கனன்று முன் நின்ற காய்சின வேந்தே! கதிர்முடியானே! கலிவயல் திருப்புளிங்குடியாய்! காய்சினவாழி சங்கு வாள் வில்தண்டேந்தி எம்மிடர் கடிவானே! Verse. O fierce-wrathed King who, riding the fierce-wrathed bird [Garuḍa] like a dark cloud upon a golden mountain, blazed forth and stood before [them] so that those [demons] of great wrath — Māli, Sumāli, Mālyavat [and their like] — perished! O you of the radiant crown! O you of Tiruppuḷiṅkuṭi of teeming fields! O you who dispel our distress, bearing the fierce-wrathed discus, conch, sword, bow, and mace! Commentary. (காய்சினப் பறவையூர்ந்து) "Are there no obstacles (pratibandhaka) to these longings (manoratha) of yours? Can they be fulfilled at once (sahasā)?" [If it be asked:] Is it not
+
+precisely to remove the obstacles to my longings (manorathapratibandhaka) that [the Lord] bears his divine weapons — conch, discus, mace, [sword], Śārṅga [bow], and the rest (śaṅkha-cakragadā-[asi]-śārṅga-ādi-divya-āyudha)? That being so, just as, riding the fierce-wrathed bird like a dark cloud upon a golden mountain, he destroyed the asuras Māli, Sumāli, Mālyavat, and the rest, so may you yourself remove this obstacle too and accomplish my longing (manoratha)! — so he says.
+</details>
 </details>

@@ -387,4 +387,24 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கண்ணித் தண்ணந் துழாய்முடிக் கமலத்தடம் பெருங் கண்ணனை, புகழ் நண்ணித் தென்குருகூர்ச் சடகோபன் மாறன் சொன்ன, எண்ணில் சோர்விலந்தாதி யாயிரத் துள்ளிவையுமோர் பத்திசையொடும், பண்ணில் பாடவல்லாரவர் கேசவன் தமரே. Verse. The great wide-lotus-eyed one, crowned with the cool, beautiful tuḷasī garland — of the countless, unfaltering thousand antādi verses which Caṭakōpaṉ, Māṟaṉ of southern Kurukūr, uttered, drawing near [his] glory, those who can sing these ten too, with their music, in [proper] melody — they are the folk of Keśava. Commentary. (கண்ணி) For those able to sing, with music and in [proper] melody, this Tiruvāymoḻi, which [the Āḻvār] uttered just as he experienced the Lord's essential nature, form, qualities, and dominion (svarūpa-rūpa-guṇa-vibhūti) as they truly are, there is no other mode of being (ākārāntara) than this: to be “the folk of Keśava” — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · SECOND PAT TU · DECADE 7 2.7 — “Kēśavaṉ tamar” கேசவன் தமர் Expanding the theme that the Lord, out of his intense yearning (abhiniveśa) toward the Āḻvār, drew into his fold even those connected with him, this decade is woven as a garland of the Lord's holy names — Keśava, Nārāyaṇa, Mādhava, Govinda, Viṣṇu, Madhusūdana, Trivikrama, Vāmana, Śrīdhara, Hṛṣīkeśa, Padmanābha, Dāmodara. Through Nārāyaṇa, all connected with the Āḻvār — directly or through a chain of relation — have become sole enjoyers of the Lord.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+These ten of the thousand unfailing *antāti* verses, sung to music by Māraṉ Sadagopan of southern Kurukūr, are in praise of the wide, lotus-eyed Lord crowned with cool tulasī. Those able to sing them with tune and melody are truly Keśava's own people.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Those who lovingly and rightly recollect this decade are accepted by the Lord and become His own.
+
+**Vyākhyāna:** “He whose broad lotus eyes and crown bear cool tulasī”: These images express the new radiance arising in Him from union with the Āḻvār. “Immersed in His praise”: He plunged deeply into the Lord's quality of passionate attachment to him. In these ten among the thousand Tiruvāymoḻi hymns, the Āḻvār's description of how deeply the Lord longed for him suffers no diminution. Those who can sing them with their proper tune and melody have no identity other than that of “the people of Keśava” (*Keśavaṉ tamar*); there is no other form or designation appropriate to them.
+</details>
 </details>

@@ -266,4 +266,11 @@ See nampiLLai‘s vyAkyAnam.
 - *Azhi …* – Oh great benefactor who placed the great universe surrounded by the ocean, in your stomach and protected it from the deluge! AzhwAr is saying “emperumAn is having a form which resembles a cloud which absorbed a huge singular ocean”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சொல்ல மாட்டேன் அடியேனுன் துளங்கு சோதித் திருப்பாதம், எல்லையில் சீரிளஞாயிறிரண்டு போலென்னுள்ளவா!, அல்லல் என்னும் இருள்சேர்தற்குபாயம் என்னே?, ஆழிசூழ் மல்லை ஞால முழுதுண்ட மாநீர்க் கொண்டல் வண்ணனே!. Verse. I cannot tell it — how your shimmering-radiant sacred feet, like two young suns of boundless glory, are [set] within me, your servant! What means is there now for the darkness called "grief" [to return, so wholly is it dispelled]? O cloud-hued one of great waters, who swallowed the whole prosperous world girt by the sea!
+
+Commentary. (சொல்ல மாட்டேன்) O you whose sacred-body hue is like the hue of a rain-cloud (megha) full of all the waters at the time of dissolution (praḷaya-kāla-sakala-salila-paripūrṇa)! Your sacred feet — endowed  with  unsurpassed  radiance  (niratiśaya-dīpti-yukta),  of unsurpassed  splendorous  form  (niratiśaya-tejo-maya),  treasuries  of boundless beauty (niravadhika-saundarya-nidhi) — how they shine within me like two young suns! This cannot even be forgotten — so he says.
+</details>
 </details>

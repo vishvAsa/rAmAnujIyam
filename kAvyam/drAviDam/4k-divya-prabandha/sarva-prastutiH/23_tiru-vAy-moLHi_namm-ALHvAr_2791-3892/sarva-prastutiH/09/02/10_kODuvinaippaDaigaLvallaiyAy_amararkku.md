@@ -281,4 +281,11 @@ See nampiLLai‘s vyAkyAnam.
 - *nI oru nAL kUvudhal varudhal seyyAyE* – You who are greatly enjoyable and are present in thiruppuLingudi, to sustain us, should invite me there or mercifully come here. AzhwAr did not say “varudhal” (you should come) first, since he did not want to disturb his togetherness with pirAttis there. \[Even while giving it as second choice\] Since they would not send him alone towards desirous persons, AzhwAr is calling emperumAn, thinking that they will come together.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொடுவினைப் படைகள் வல்லையாய்! அமரர்க்கிடர் கெட அசுரர்கட்கிடர் செய் கடுவினை நஞ்சே! என்னுடையமுதே! கலிவயல் திருப்புளிங்குடியாய்! வடிவிணையில்லா மலர்மகள் மற்றை நிலமகள் பிடிக்கும் மெல்லடியை கொடுவினையேனும் பிடிக்க நீ யொரு நாள் கூவுதல் வருதல் செய்யாயே. Verse. O you mighty with the cruel-deed weapons! O fierce-working poison to the asuras, working their distress [even] as the distress of the immortals perishes! O my nectar! O you of Tiruppuḷiṅkuṭi of teeming fields! That I too — I of cruel karma — may clasp the tender feet which the flower-lady [Śrī] of matchless beauty and the other,
+
+the earth-lady [Bhūmi], [gently] clasp, one day either call me [there] or come [here]! Commentary. (கொடுவினை) O you who are able to destroy the enemies of your dependents (āśrita-virodhi-nirasana-samartha) and whose nature it is to destroy them (āśrita-virodhi-nirasanasvabhāva); who are to me supremely enjoyable (niratiśaya-bhogya); who have come and are present (sannihita) at Tiruppuḷiṅkuṭi! Your sacred feet — so tender (sukumāra) that even Periya Pirāṭṭiyār [Śrī], of beauty without compare, and Śrī Bhūmi-Pirāṭṭi, of like [beauty], must clasp them with awe (kūci) — that I too, who, knowing their enjoyableness (bhogyatā), have [yet] done the sin (pāpa) fit to lose them, may clasp them — one day either summon me there, or come here! — so he says.
+</details>
 </details>

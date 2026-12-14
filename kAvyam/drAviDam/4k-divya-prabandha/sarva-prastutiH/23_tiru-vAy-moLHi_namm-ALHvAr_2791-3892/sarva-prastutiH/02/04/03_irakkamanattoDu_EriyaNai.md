@@ -314,6 +314,24 @@ See nampiLLai‘s vyAkyAnam.
 - *arakkan ilangai seRRirukkE* – If you don’t have mercy, why did you perform an act which developed her attachment towards you? She became attached to you thinking “Would one who helped his beloved, not help me too?” She misunderstood your act (as if it were your genuine help to a dear one) like someone misunderstanding the marks of a worm to be writing and thus became very agonised.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இரக்க மனத்தோ டெரியணை, அரக்கு மெழுகு மொக்குமிவள், இரக்கமெழீ ரிதற்கென் செய்கேன், அரக்க னிலங்கை செற்றீருக்கே. Verse. With a melting heart, she is like lac and wax set against the fire. You feel no pity — what shall I do for this? O you who crushed the demon's Laṅkā! Commentary. (இரக்க மனத்தோடு) Toward this girl of a sunken mind (avasannamanas), who is being consumed by the fire of separation (virahāgni) like lac and wax against a flame, you do not so much as show grace (kṛpā). What shall I do for this? I am undone! Oh, this cruelty! — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+With her pitiable heart she resembles lac and wax brought near a fire. You who destroyed the demon's Laṅkā, show no pity. What can I do about this?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** She remembers what You did for Sītā, the daughter of King Janaka, and longs for You with consequent suffering; yet You do not pity her. The mother, helpless, asks what she can do.
+
+**Vyākhyāna:** “With her distressed heart”: Her mind is completely overcome and she melts through anguish just as lac and wax melt when brought close to fire. It is precisely the Lord who destroyed Laṅkā that she addresses as capable of helping her now.
+</details>
 </details>
 
 दुगुड तुम्बिद मनस्सिनिन्द कूडिद, बॆङ्कियॊडनॆ सम्बन्धिसिद अरगन्नू मेणवन्नू होलुव इवळ विषयदल्लि करुणॆ इल्लदवरागिद्दीरि\! इदक्कॆ एनु माडलि? राक्षसन लङ्कापट्टणवन्नु नाशपडिसिद निमगे\! 

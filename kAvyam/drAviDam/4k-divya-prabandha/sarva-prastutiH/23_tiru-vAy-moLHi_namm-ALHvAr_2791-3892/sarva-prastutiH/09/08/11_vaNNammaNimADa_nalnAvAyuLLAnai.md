@@ -280,4 +280,11 @@ See nampiLLai‘s vyAkyAnam.
 - *maNam kamazhvar malligaiyE* – Will be fragrant as jasmine. This is highlighted as a representative to indicate that they will attain sAmyApaththi (equivalence) with bhagavAn who is said to be “*sarvagandha:*” (root of all fragrance). It is said that AzhwAr‘s desire is the reason for their attainment of the ultimate goal.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வண்ணம் மணிமாட நல்நாவாயுள்ளானை திண்ணம் மதிள் தென் குருகூர்ச் சடகோபன் பண்ணார் தமிழ் ஆயிரத்திப்பத்தும் வல்லார் மண்ணாண்டு மணங்கமழ்வர் மல்லிகையே. Verse. On him who is within fair Nāvāy of lovely, gem-[studded] mansions — [as sung by] Caṭakōpaṉ of southern Kurukūr of firm ramparts — of the tune-laden Tamil thousand, those who master these ten will rule the earth and be fragrant [as] the jasmine. Commentary. (வண்ணம்)  Those  able  [to  master]  this Tiruvāymoḻi will obtain to enjoy (bhoga) all enjoyments both of this world and of the next (aihika-āmuṣmika-sakala-bhoga) — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 9 . 9 திருவாய்மொழி ஒன்பதாம் பத்து Ninth Pattu · Decade 9
+</details>
 </details>

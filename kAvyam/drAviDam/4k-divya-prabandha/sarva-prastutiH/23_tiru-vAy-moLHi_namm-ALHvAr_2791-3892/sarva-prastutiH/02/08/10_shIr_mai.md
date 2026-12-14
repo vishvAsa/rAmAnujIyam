@@ -285,4 +285,22 @@ See nampiLLai‘s vyAkyAnam.
 - *thani ninRa …* – Not only he stayed as jagachcharIra (having the universe as his body), highlighting his distinct nature, though he remained in paramapadham with a beautiful laden cloud (in rainy season) like dark-hued form, he descended as krishNa to be controlled by me – I enjoyed such emperumAn happily, says AzhwAr.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சீர்மை கொள் வீடு சுவர்க்கம் நரகீறா, ஈர்மை கொள் தேவர் நடுவா மற்றெப் பொருட்கும், வேர் முதலாய் வித்தாய்ப் பரந்து தனிநின்ற, கார்முகில் போல் வண்ணனென் கண்ணனை நான் கண்டேனே. Verse. For the glorious Release [and] heaven at one end and hell at the other, with the tender gods in between, and for every other thing besides, being the root, the first cause, and the seed; spread out yet standing alone — that dark-cloud-hued one, my Kaṇṇaṉ, I have beheld. Commentary. (சீர்மை) “The Lord who is the support (dhāraka), the very life (prāṇabhūta), and the controller (niyantṛ) of all the ends of man beginning with heaven and Release (svargāpavargādy-aśeṣa-puruṣārtha), of the non-ends beginning with hell (narakādy-apuruṣārtha), and of the whole class of souls from the gods down to the immovable things (devādi-sthāvarānta) that experience these; and who possesses the great non-material dominion dissimilar in kind from all else (svetara-samastavisajātīyāprākṛta-mahā-vibhūti) — I have obtained the sight of him” — so, speaking of his own gain (svalābha), he concludes.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I have beheld my Kṛṣṇa, raincloud-dark in hue, who stands uniquely above all yet pervades all: first root and seed of every thing from glorious liberation through heaven and hell, with all the many classes of gods between.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The Āḻvār follows the example of others by declaring his own blessed experience: “I have enjoyed the Lord who possesses both kinds of vast realm,” the eternal and the material domains.
+
+**Vyākhyāna:** “Beginning with glorious liberation”: He is the threefold cause (*trividha-kāraṇa*)—material, instrumental and sustaining—for everything, reaching from *paramapada* to heaven and hell, with the gods endowed with various degrees of prosperity between, and for every other entity. He thus pervades all. “Standing unique”: He is separate from and superior to worldly beings; His colour in the divine realm resembles the rain-bearing cosmic cloud. It is this Kṛṣṇa who personally accepted me and whom I have seen.
+</details>
 </details>

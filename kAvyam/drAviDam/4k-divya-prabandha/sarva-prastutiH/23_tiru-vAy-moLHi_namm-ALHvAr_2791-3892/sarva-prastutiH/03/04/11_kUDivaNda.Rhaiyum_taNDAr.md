@@ -364,4 +364,44 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Him of the hue of the rain-cloud, [wearing] the cool garland where clustering bees hum — of the thousand songs uttered by bounteous Caṭakōpaṉ of Kurukūr of groves blossoming on every side, those who master these ten too shall attain unfailing bliss and be cherished and thronged by the immortals. Commentary. (Kūṭi) Those who master this Tiruvāymoḻi shall obtain service to the Lord (bhagavat-kaiṅkarya) at all times, and shall become the supreme object of enjoyment (parama-bhogya) to the never-wearying immortals — so he says. Āḻvār tiruvaḍigaḷē śaraṇam — refuge at the sacred feet of the Āḻvār. Tirukkurukaippirāṉ Piḷḷāṉ tiruvaḍigaḷē śaraṇam — refuge at the sacred feet of Tirukkurukaippirāṉ Piḷḷāṉ.
+
+TIRUVĀYMOḺI · THIRD PAT TU · DECADE 5 3.5 — “Moymmām pūmpoḻil poykai” Having experienced the Lord's tender love for those who resort to him (āśrita-vātsalya) and his other auspicious qualities, and, through the surpassing love born of that experience, become carried out of his ordinary [material] self (aprakṛtiṅgata), the Āḻvār raves upon those qualities; and he tells both the greatness (māhātmya) of those who — entering town after town and not entering, dancing while worldly folk laugh — leap and reel in ecstasy, and the utter worthlessness (avastutva) of those who do not so melt.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கூடிவண்டறையுந்தண்தார்க்கொண்டல்போல்வண்ணன்தன்னை*
+மாடலர்பொழில் குருகூர்வண்சடகோபன்சொன்ன*
+பாடலோராயித்துள் இவையுமொருபத்தும்வல்லார்*
+வீடிலபோகமெய்தி விரும்புவர் அமரர்மொய்த்தே.
+
+**IAST-style transliteration**
+
+kūṭivaṇṭaṟaiyuntaṇtārkkoṇṭalpōlvaṇṇaṉtaṉṉai*
+māṭalarpoḻil kurukūrvaṇcaṭakōpaṉcoṉṉa*
+pāṭalōrāyittuḷ ivaiyumorupattumvallār*
+vīṭilapōkameyti virumpuvar amararmoyttē.
+
+**English translation of the pāsuram**
+
+On him whose color resembles a raincloud and whose cool garland attracts swarms of humming bees, generous Caṭakōpaṉ of Kurukūr with its spreading groves uttered a thousand songs. Those who master these ten will enjoy imperishable bliss, loved and surrounded by the immortals.
+
+**English translation of the commentary — Avatārikā**
+
+Those who study these ten attain eternal service and are loved by the immortals who are never overcome by ignorance.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The bees assemble…”: he wears a garland so delectable that multitudes of bees gather upon it, and he has the color of a rain-bearing cloud. The implication of this conclusion is that the dominion described in the decade is in harmony with the glory of the garland upon his shoulders and his divine complexion. Some also interpret it as saying that he possesses such a divine body and ever dwells in the supreme abode. Others expound his qualities: opposed to every defect, eternally inseparable from those who have taken refuge in him, naturally removing all their sufferings, and infinitely generous. “Māṭu” means edge or extent; “pāṭal” means song.
+
+*Nanjīyar tiruvaṭikaḷē śaraṇam — The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

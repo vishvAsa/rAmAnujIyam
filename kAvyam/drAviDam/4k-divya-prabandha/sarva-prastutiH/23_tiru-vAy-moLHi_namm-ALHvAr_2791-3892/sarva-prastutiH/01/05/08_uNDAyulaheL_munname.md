@@ -379,4 +379,24 @@ Consuming the soil is for the sustenance of the worlds. Consuming the butter was
 - *marundhO?* – Is that a medicine? No. You are not consuming it as medicine, but you are consuming it since it was touched by cowherd girls who are very dear to you – and you are so mad for your devotees that you cannot sustain yourself without things which are touched by them.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+You ate the seven worlds long ago, then spat them out; and, entering by Your wondrous power, You ate the butter, taking the state of a lowly little human body. Even if some earth had been left over [from swallowing the worlds], was butter-eating a medicine to dissolve that earth, that no least harm might come to men, O Wondrous One? (Undāy) When the Āzhwār, reproaching himself, withdrew from our Lord, He again consoled him by revealing His essential nature — that His one sustenance is union with His devotees (āśrita-saṃśleṣaika-dhārakatva), heedless of their merits and faults. [The Āzhwār says:] ‘You came and were born of the same kind as utterly lowly men, entered the cowherd village, and ate the milkmaids’ butter and ghee — out of the excess of Your fond attachment — so completely that nothing was left for them. Was it, forsooth, that some earth remained undigested from when You once
+
+swallowed and spat out these worlds, and butter-eating was the medicine to dissolve it? Surely not! You did it only because it is Your nature that You cannot sustain Yourself without mingling and dealing with Your devotees.’ TRANSLATOR’S NOTE A charming argument from the butter-theft: the cosmic Lord who once held all the worlds in His belly obviously does not eat from hunger. So why steal butter? The only answer is love — He cannot subsist apart from mingling with His devotees. This is the Lord’s own rebuttal to the Āzhwār’s ‘I disgrace You’: God positively needs the company of the lowly.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+You consumed the seven worlds and then released them; entering by Your wonder among humans, You took a petty human body and ate butter. When the earth, exhausted, had a little soil remaining, was eating ghee a remedy to digest that earth, O wondrous One?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** When the Āḻvār withdraws, the Lord reveals that He Himself cannot live without communion with His devotees, so that He may draw the Āḻvār back. Astonished, the Āḻvār speaks this verse.
+
+**Vyākhyāna:** “You consumed ...”: In former times You placed all these worlds in Your divine stomach, later emitted them, and entered them, incarnating with Your nonmaterial divine form assuming a likeness to the defective, lowly human body. Overcome with desire, You ate butter. “When the earth ...”: If some earth were left over when You had taken the worlds into Your stomach and then sent them out, could butter or clarified butter serve as a medicine to digest that soil so that not even a little would remain for humans? Surely not. The meaning is that He cannot sustain Himself unless He eats what belongs to those who have sought Him. “So that no discolouration comes near” is another interpretation of the phrase “not approach at all.” “O wondrous One” addresses the One who is beyond every conceivable marvel.
+</details>
 </details>

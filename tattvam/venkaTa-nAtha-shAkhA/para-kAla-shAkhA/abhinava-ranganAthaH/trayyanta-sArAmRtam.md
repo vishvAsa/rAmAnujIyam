@@ -6,6 +6,8 @@ proofreader = ["Gemini 4 Hydrogen"]
 text_extraction_tools = ["drive 20261213"]
 +++
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 ## त्रय्यन्तसारामृतम्
 
 ॥ श्री-लक्ष्मीहयवदन-लक्ष्मीनारायणाभ्यां नमः ॥  
@@ -4885,3 +4887,10558 @@ text_extraction_tools = ["drive 20261213"]
 (१५) ... [[??]]  
 अमुद्रिताः ... [[??]]  
 श्रीमद्-वेदान्त-देशिक-विहार-सभा-[[मुद्रासरैर्मुद्रिताः|मुद्राक्षरैर् मुद्रिताः]] ... [[??]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**त्रय्यन्तसारामृतम् — *Trayyanta-sārāmṛtam***
+**Complete English Translation**
+
+**Source:** the uploaded 77-page scan. The translation follows the scan in sequence. Accidental intrusions from the facing page have been ignored. Wherever a reading had to be restored because of clipping, poor print, or scan damage, it is marked **[reading reconstructed]** or **[text uncertain]**.
+
+**Convention for quotations:** every Sanskrit quotation is first given in Devanāgarī and is immediately followed by its English translation.
+
+---
+
+**Scan page 1 — Title page**
+
+> ॥ श्रीलक्ष्मीहयवदनलक्ष्मीनारायणाभ्यां नमः ॥
+>
+> Salutation to Śrī Lakṣmī-Hayavadana and Lakṣmī-Nārāyaṇa.
+
+> श्रीमते रामानुजाय नमः ।
+>
+> Salutation to the venerable Rāmānuja.
+
+> श्रीमते निगमान्तमहादेशिकाय नमः ।
+>
+> Salutation to the venerable Nigamānta Mahādeśika [Vedānta Deśika].
+
+> श्रीब्रह्मतन्त्रस्वतन्त्रपरकालगुरुपरम्परायै नमः ।
+>
+> Salutation to the lineage of teachers of the Brahmatantra Svatantra Parakāla tradition.
+
+This is the fifth jewel among the *Grantharatnamālā* publications graciously issued under the auspices of Śrī Lakṣmī-Hayagrīva-dvyapādukā-sevaka Śrīmad Abhinava Raṅganātha Brahmatantra Parakāla Mahādeśika.
+
+> अनेकोपनिषद्दुग्धाब्धिमन्थनोद्धृतमनुपमम् ।
+>
+> The incomparable [nectar] drawn forth by churning the milk-ocean of the many Upaniṣads.
+
+**त्रय्यन्तसारामृतम् — The Nectar of the Essence of the Vedānta.**
+
+Printed under the seal of the Śrīmad Vedānta Deśika Vihāra Sabhā. Published in the month of Makara, Vilambi year, January 1959. Price: 1–8 [old currency notation].
+
+**Scan page 2 — Repeated title page**
+
+The invocations and publication information of the preceding title page are repeated. The work is again described as the incomparable nectar obtained by churning the milk-ocean of the many Upaniṣads, and as the fifth jewel in the series graciously published under the Parakāla Maṭha pontiff.
+
+**Scan page 3 — Portrait**
+
+The portrait is captioned:
+
+> ॥ श्रीमदभिनवरङ्गनाथब्रह्मतन्त्रपरकालमहादेशिकाः ॥
+>
+> Śrīmad Abhinava Raṅganātha Brahmatantra Parakāla Mahādeśika.
+
+---
+
+**Scan page 4**
+
+After the same invocations to Lakṣmī-Hayavadana, Lakṣmī-Nārāyaṇa, Rāmānuja, and Nigamānta Mahādeśika, the work begins.
+
+**Opening verses**
+
+> व्यासो जैमिनिरप्रतीपवचसावाचार्यशिष्यौ परां
+> मीमांसां निबबन्धतुस्तदनु तां बोधायनाद्या बुधाः ।
+> व्याख्यन् ब्रह्मनयस्य लक्ष्मणमुनिर्भाष्यादि तत्र व्यधात्
+> तत्सर्वं सुहृदीचकार निगमान्तार्योदयन्तामिमे ॥ १ ॥
+>
+> Vyāsa and Jaimini, teacher and disciple whose teaching cannot be gainsaid, composed the two supreme Mīmāṃsās. Thereafter the learned, beginning with Bodhāyana, explained them. Lakṣmaṇa Muni [Rāmānuja], following the doctrine of Brahman, composed the Bhāṣya and the other works on it; and Nigamāntārya [Vedānta Deśika] rendered all of that exceedingly clear and congenial. May these teachers shine forth here. ॥ 1 ॥
+
+> नाथाय यामुनेयं यतिपरिवृढमाम्नायचूडागुरुं तं
+> नत्वाचार्यान्समस्तानपि कलिमथनान् ब्रह्मतन्त्रस्वतन्त्रान् ।
+> वागीशस्य प्रसादाद्गुरुवरमुखतः व्याससूत्रामृताब्धेः
+> रूपं त्रय्यन्तसारामृतमिह विदुषां निःसमास्वादयन्तु ॥ २ ॥
+>
+> Having bowed to Nāthamuni, Yāmunamuni, the foremost of ascetics [Rāmānuja], that teacher who is the crest-jewel of the Vedic tradition [Vedānta Deśika], all the teachers who crushed the evil of the Kali age, and the Brahmatantra Svatantra teachers; by the grace of Vāgīśa and through the mouth of the eminent teacher, may the learned here taste without obstruction this *Trayyanta-sārāmṛta*, the nectar-like form of the ocean of the aphorisms of Vyāsa. ॥ 2 ॥
+
+The Aitareya Upaniṣad says:
+
+> एष पन्था एतत्कर्म एतद्ब्रह्म एतत्सत्यम् ।
+>
+> “This is the path; this is karma; this is Brahman; this is the truth.”
+
+The Sāyaṇīya commentary explains [reading lightly reconstructed from the scan]:
+
+> एषः—अतीतः आगामी चेत्युभयविधोऽपि पन्थाः पुरुषार्थस्य साधनमित्यर्थः । “अग्निमीळे” इत्याद्यतीतसन्निहितग्रन्थेन प्रतिपादितं तदेतत्कर्म; सन्निहितेनारण्यकद्वयेन उपनिषद्रूपेणोत्तरग्रन्थेन प्रतिपादितं यत्तदेतद्ब्रह्म । निरूपितमुभयमपि पुरुषार्थस्य साधनम् । तत्र कर्मशब्देन तद्विषयज्ञानपूर्वकमनुष्ठानं विवक्षितम्; ब्रह्मशब्देन च तद्विषयज्ञानमात्रम् ।
+>
+> “The expression ‘this path’ refers to both kinds—the past [already taught] and that which is to come—and means a means to the human goal. What has been taught in the preceding text beginning with ‘agnim īḷe’ is ‘this karma’; what is taught in the subsequent text, namely the two Āraṇyakas in the form of the Upaniṣad, is ‘this Brahman.’ Both have thus been presented as means to the human goal. By the word ‘karma’ is intended performance preceded by knowledge concerning that karma, while by the word ‘Brahman’ is intended knowledge concerning Brahman alone.”
+
+Thus the meaning is explicit: *karma* is the subject of the earlier portion of the Veda, whereas *Brahman* is the subject of the later portion, the Upaniṣads.
+
+The introduction to Śaṅkara's commentary on the Bṛhadāraṇyaka is then cited. Its purport is that the entire Veda reveals means for obtaining what is desired and avoiding what is undesired where those means cannot be known through perception or inference. Since visible means are already known through perception and inference, scripture is needed particularly for what concerns another birth and an enduring self connected with another body. Accordingly, scripture proceeds because the self has a relation to other births and because special means for desired attainment and avoidance of the undesired in those births must be known.
+
+The cited passage continues to the effect that, when the self as connected with another body is accepted, the karma-kāṇḍa begins in order to reveal the special means for attaining desirable results and avoiding undesirable ones in another body. A person, through acts such as the Agnihotra, accumulates what is called *dharma*, the means to desired results. This is of two kinds: action performed without the relevant higher knowledge, which leads to such fruits as the world of the ancestors, and action performed together with knowledge, which leads to the worlds of the gods and as far as Brahmaloka.
+
+A śruti statement is cited:
+
+> आत्मयाजी श्रेयान् देवयाजी ।
+>
+> “The worshipper of the Self is superior to the worshipper of the gods.”
+
+A Smṛti is also cited [reading reconstructed]:
+
+> द्विविधं कर्म वैदिकम् ...
+>
+> “Vedic karma is of two kinds ...”
+
+The gloss attributed to Ānandagiri explains:
+
+> प्रवृत्तं च निवृत्तं च द्विविधं वैदिकं कर्म । इहामुत्र वा काम्यं प्रवृत्तं कर्म कीर्त्यते । निष्कामं ज्ञानपूर्वं तु निवृत्तमभिधीयते ॥
+>
+> “Vedic karma is of two kinds, *pravṛtta* and *nivṛtta*. Action performed with desire for a result here or hereafter is called *pravṛtta*; action without desire, performed in association with knowledge, is called *nivṛtta*.”
+
+**Scan page 5**
+
+Śaṅkara's Bṛhadāraṇyaka introduction is further cited:
+
+> एवं ब्रह्मादिस्थावरान्ताः स्वाभाविकाविद्यादिदोषवतः धर्माधर्मसाधनकृता संसारगतिः नामरूपकर्माश्रया । स एष बीजाङ्कुरवदविद्याकृतः संसारः आत्मनि क्रियाकारकफलाध्यारोपलक्षणः अनादिरनन्तोऽनर्थ इत्येतस्माद्विरक्तस्याविद्यानिवृत्तये तद्विपरीतब्रह्मविद्याप्रतिपत्त्यर्थोपनिषदारभ्यते ।
+>
+> “Thus, from Brahmā down to the immovable, the course of saṃsāra belongs to beings afflicted by natural ignorance and the like, is produced by the means called dharma and adharma, and rests upon name, form, and action. This saṃsāra, generated by ignorance like the relation of seed and sprout, consists in the superimposition upon the Self of action, agent, and result; it is beginningless, endless, and harmful. For one who has become dispassionate toward it, the Upaniṣad begins in order to remove ignorance through the realization of the opposite of it, namely the knowledge of Brahman.”
+
+From an examination of this commentary it is therefore evident, the author says, that Śaṅkara too accepts that in the Aitareya sentence “this is the path, this is karma, this is Brahman,” karma and Brahman are respectively what is taught by the earlier and later portions of the Veda.
+
+On the final words:
+
+> एतत्सत्यम् ।
+>
+> “This is the truth.”
+
+Sāyaṇa explains:
+
+> अतीतानागतग्रन्थस्थयोः कर्मब्रह्मणोरुभयोः पुरुषार्थहेतुत्वे कुतः काण्डभेदः? इत्याशङ्क्य वैलक्षण्यविषयमदर्शयत् । यदेतदुत्तरकाण्डप्रतिपाद्यं ब्रह्म तदेतत् सत्यम्, अबाध्यम् ।
+>
+> “If both karma, taught in the preceding text, and Brahman, taught in the following text, are causes of the human goal, why is there a division into two sections? Anticipating this question, [the text] indicates their difference: that Brahman which is taught in the latter section is ‘truth,’ that is, it is not sublated.”
+
+The author remarks that the underlying distinction is also accepted by Śaṅkara. When Śaṅkara describes saṃsāra as constituted by the superimposition of action, agent, and result, the result spoken of in the earlier portion—the result of dharma and adharma—is treated as belonging to superimposition, whereas the Upaniṣadic portion is intended to teach knowledge of the Self.
+
+The Aitareya commentary is then invoked in connection with:
+
+> विद्यां चाविद्यां च ...
+>
+> “Knowledge and ignorance ...”
+
+The cited argument says that knowledge and ignorance cannot coexist in exactly the same person and at the same locus, just as knowledge that an object is shell cannot coexist there with the cognition that it is silver. The Kaṭha is cited:
+
+> दूरमेते विपरीते विषूची अविद्या या च विद्या ।
+>
+> “Far apart, opposed, and going in different directions are these two—ignorance and what is known as knowledge.”
+
+Hence, when knowledge is present, ignorance cannot remain. Yet austerity, service to the teacher, and the like are described as means for the arising of knowledge. Karma is consequently spoken of as “ignorance” insofar as it belongs to the sphere prior to the arising of liberating knowledge. Through it one brings forth knowledge; thereafter the desireless seeker crosses death through knowledge of Brahman.
+
+The Śvetāśvatara is cited:
+
+> अत्याश्रमिभ्यः परमं पवित्रं प्रोवाच सम्यगृषिसङ्घजुष्टम् ।
+>
+> “He taught to those beyond the ordinary āśramas that supreme purifier, rightly cherished by the assemblies of seers.”
+
+And the Kaivalya passage:
+
+> न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः ।
+>
+> “Not by action, not by progeny, not by wealth; by renunciation alone some attained immortality.”
+
+The Taittirīya commentary is cited to the effect that liberation is abiding in one's own true nature when the causes of ignorance, desire, and karma have ceased; the Self itself is Brahman, and the cessation of ignorance comes from such knowledge. Therefore the Upaniṣad begins for the sake of Brahma-vidyā. The term *upaniṣad* denotes the knowledge itself because it destroys birth, old age, and related bondage for those devoted to it, or because it leads them to Brahman, or because the supreme good is seated in it.
+
+The author next says that this understanding is not accepted by the ancient Bhartṛprapañca, the interpreter of the Bṛhadāraṇyaka who taught a qualified transformation-non-dualism (*saviśeṣa-brahma-pariṇāmādvaita*). A verse or statement attributed to his side is introduced [partly corrupt in the scan], and Sureśvara's Vārttika is cited as reporting the position. The relevant verses say in substance:
+
+> एवं द्वैतस्य सत्यत्वे कर्मकाण्डस्य मानता । अनन्तपुरुषार्थाप्तिरिष्यते कर्मकाण्डतः ॥
+>
+> “If duality is real in this way, the karma-kāṇḍa retains authority, and attainment of exalted human ends through the karma-kāṇḍa is admitted.”
+
+> यदाहुः कल्पितं द्वैतमद्वैतं परमार्थतः । उत्सीदेत् कर्मकाण्डस्य प्रामाण्यं विषयात् ॥
+>
+> “But if, as they say, duality is imagined and non-duality alone is ultimately real, the authority of the karma-kāṇḍa would collapse with the disappearance of its subject matter.”
+
+> एकदेशस्य चामानत्वे वेदस्याप्यप्रमाणता । सर्वनाशो भवेदेवं ... ॥
+>
+> “If one portion is deprived of validity, the Veda itself would lose authority; in this way everything would be destroyed ...”
+
+> पारमार्थ्यं क्वचिच्छास्त्रे क्वचिच्चाप्यनृतात्मताम् । विदधन्मानतां जह्यात् परस्परविरोधतः ॥
+>
+> “A scripture that makes one portion ultimately real and another portion untrue would lose its authority because of mutual contradiction.”
+
+Thus Bhartṛprapañca accepts the reality of both karma and Brahman. The author groups Bhāskara and Yādavaprakāśa too with qualified transformationist forms of non-dualism at this stage of the discussion.
+
+The Aitareya opening is then cited:
+
+> आत्मा वा इदमेक एवाग्र आसीत् ।
+>
+> “The Self alone was this in the beginning.”
+
+Śaṅkara's commentary is quoted as responding to an objection that, before the manifestation of names and forms, the world was the Self alone; even now, one might object, it is still only that Self. The reply is that there is nevertheless a difference. Before manifestation the world, with names and forms unmanifest, was accessible through the single designation and cognition “Self”; now, after the differentiation of names and forms, it is accessible through many words and cognitions. The analogy is water and foam: before foam is differentiated, there is only the word and cognition “water”; after the differentiation, there are the two designations and cognitions “water” and “foam.” The author observes that this passage itself articulates a line of thought compatible with Bhartṛprapañca's position.
+
+**Scan page 6**
+
+The discussion continues from the water-and-foam analogy. The Aitareya commentary explains that the Self, which is the material cause of the worlds, may still be spoken of as “creating the worlds.” Just as water is the material cause of foam and other modifications while remaining designated as water, the Self, as the material cause of the names and forms of the world, can appropriately be said to create all worlds. The author notes that the same interpretation already discussed is present here as well.
+
+A further illustration compares the Lord's relation to creation to that of an intelligent magician or sovereign who can project and order remarkable appearances without thereby becoming limited by them. Accordingly, objections based on the identity of cause and effect do not arise in the crude form alleged by rival theories. The author insists that the Upaniṣadic doctrine of material causality must be understood in conformity with the teaching of a real Brahman and a real world, not as an unreal vivarta superimposed upon an absolutely featureless substrate. **[Several words in this paragraph are damaged in the scan; the argument has been translated according to the grammatical and doctrinal continuity.]**
+
+The term *upaniṣad* is then discussed from another passage:
+
+> उपनिषदं भो ब्रूहि । उक्ता त उपनिषत् । ब्राह्मीं वाव त उपनिषदमब्रूम ।
+>
+> “Sir, teach me the Upaniṣad.” — “The Upaniṣad has been taught to you; indeed, I have taught you the Upaniṣad concerning Brahman.”
+
+The author relates this to the Taittirīya explanation that *upaniṣad* destroys the afflictions of embodied existence—birth, old age, death, and the like. The expression in the text:
+
+> अपहत्य पाप्मानम् ...
+>
+> “Having cast off evil ...”
+
+shows, he says, that the word is used with the destruction of karmic causes in view. Another text says:
+
+> विद्यया विन्दतेऽमृतम् ।
+>
+> “By knowledge one attains immortality.”
+
+The Aitareya likewise says:
+
+> स एतद्विद्वानस्माच्छरीरभेदादूर्ध्वं उत्क्रम्यामुष्मिन् स्वर्गे लोके सर्वान् कामानाप्त्वाऽमृतः समभवत् समभवत् ।
+>
+> “The knower of this, after the dissolution of this body and rising beyond it, attained all desired objects in that heavenly world and became immortal—became immortal.”
+
+The repetition “became immortal” emphasizes the result. The author's point is that the final liberation intended by the higher teaching is not merely an ordinary heavenly result; the passages have to be read in accordance with the culminating teaching of Brahma-vidyā and divine grace.
+
+The Muṇḍaka conclusion is cited:
+
+> परात्परं पुरुषमुपैति दिव्यम् ।
+>
+> “He reaches the divine Person who is higher than the high.”
+
+and its opening counterpart:
+
+> यथा तदक्षरमधिगम्यते ।
+>
+> “How that Imperishable is to be attained.”
+
+The “Person” (*puruṣa*) here is the supreme Person. A related Bṛhadāraṇyaka passage and its traditional explanation are invoked to show that the word does not mean an impersonal residue. The author likewise recalls the etymological explanation of *puruṣa* as the one who dwells in the “cities” or bodies and, in the supreme application, the transcendent indwelling Person.
+
+The Taittirīya explanation is summarized through two functions of *upaniṣad*: it destroys bondage and it causes the seeker to approach or attain Brahman. These two meanings are said to be established by the Upaniṣadic passages themselves.
+
+The relation of the individual self to a body is karmically caused. A Śvetāśvatara passage is cited [reading reconstructed]:
+
+> प्राणाधिपः संचरति स्वकर्मभिः ... न स्त्री न पुमान् न चैवायं नपुंसकः । यद्यच्छरीरमादत्ते तेन तेन स युज्यते ॥
+>
+> “The lord of the vital functions moves according to his own karmas ... He is neither female nor male nor neuter; whatever body he takes, with that he becomes conjoined.”
+
+The Chāndogya passage is also alluded to:
+
+> येऽह रमणीयचरणाः ... रमणीयां योनिमापद्येरन् ।
+>
+> “Those whose conduct here is pleasant ... enter a pleasant womb.”
+
+Thus bodily embodiment is rooted in karma; the same principle is used to explain the cessation of embodiment when the relevant karma has been exhausted.
+
+**Scan page 7**
+
+The Brahma-sūtra discussion is cited to the effect that “good conduct” and “bad conduct” in the return from the other world mean praiseworthy and blameworthy karma. The Chāndogya then says:
+
+> न ह वै सशरीरस्य सतः प्रियाप्रिययोरपहतिरस्ति; अशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतः ।
+>
+> “For one who remains embodied there is no cessation of the pleasant and unpleasant; but when one is bodiless, the pleasant and unpleasant do not touch him.”
+
+Since embodiment itself is rooted in karma, bodilessness is understood as connected with the exhaustion of the karma that causes embodiment. Likewise:
+
+> एष संप्रसादोऽस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसंपद्य स्वेन रूपेणाभिनिष्पद्यते ।
+>
+> “This serene self, rising up from this body and attaining the supreme Light, becomes manifest in its own form.”
+
+The author says that this liberation too is intelligible as freedom from karma-caused embodiment. The “highest Person” is then read in the already established sense of the supreme Puruṣa.
+
+A further śruti is cited:
+
+> विज्ञानमानन्दं ब्रह्म ... रातिर्दातुः परायणं तिष्ठमानस्य तद्विदः ।
+>
+> “Brahman is knowledge and bliss ... [it is] the supreme goal of the giver and of the knower who abides [in it].”
+
+The author argues that the force of such passages is best preserved when both the reality of karma and the reality of Brahman are admitted.
+
+The Kena conclusion is then cited:
+
+> ब्राह्मीं वाव त उपनिषदमब्रूम । तस्यै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि सत्यमायतनम् ।
+>
+> “I have indeed taught you the Upaniṣad concerning Brahman. Its foundation is austerity, self-control, and karma; the Vedas and all their limbs [are its supports]; truth is its abode.”
+
+Although the direct question concerns Brahma-vidyā, the reply immediately specifies austerity, restraint, and karma as its foundation. The author therefore rejects an interpretation that would strip them of all real connection with knowledge. He notes, however, that the precise relation must be distributed according to fitness: the Vedas and Vedāṅgas illuminate the meanings to be known, while austerity, restraint, karma, and allied disciplines purify and prepare the knower.
+
+An analogy from ritual is supplied: in a single *sūktavāka* several deities may be named, yet the application of the mantra is distributed according to the deity actually connected with the sacrifice. In the same way, items mentioned together in the Kena conclusion are assigned their appropriate functions. Thus they need not all be limbs in exactly the same technical sense, yet their supporting relation to Brahma-vidyā is real.
+
+The Kena passages:
+
+> यद्वाचाऽनभ्युदितं ...
+>
+> “That which speech does not reveal ...”
+
+and
+
+> नाहं मन्ये सुवेदेति ...
+>
+> “I do not think, ‘I know it well’ ...”
+
+are interpreted as denying that Brahman is grasped in the manner of an ordinary object qualified by limited attributes; they do not establish an absolutely qualityless Brahman. Moreover, the result passage:
+
+> अपहत्य पाप्मानमनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति ।
+>
+> “Having cast off evil, he becomes established in the endless, exalted heavenly realm.”
+
+plainly presents a positive result of knowledge.
+
+The author next cites another commentator on:
+
+> तमेतं वेदानुवचनेन ...
+>
+> “Him [the Self] the Brāhmaṇas seek to know through recitation/study of the Veda ...”
+
+The commentary explains that, because the text proceeds together with sacrifice and the other works, “recitation of the Veda” is also mentioned in a context of practices that purify the mind. Actions are causes of purification; persons whose minds have been purified by karma become capable of knowing the Self without obstruction. An Atharvan text is quoted:
+
+> ततस्तु तं पश्यति निष्कलं ध्यायमानः ।
+>
+> “Then, meditating, he beholds Him who is without defect/parts.”
+
+A Smṛti is cited:
+
+> ज्ञानमुत्पद्यते पुंसां क्षयात्पापस्य कर्मणः ।
+>
+> “Knowledge arises in persons when the evil [obstructing it] has been worn away through karma.”
+
+Accordingly, obligatory karma performed without desire for fruit becomes a means to liberation through the production of knowledge. In this manner, the karma-kāṇḍa too possesses unity of purport with the higher teaching. The author notes that the Taittirīya commentary on:
+
+> वेदमनूच्य ...
+>
+> “Having studied/recited the Veda ...”
+
+teaches the same connection.
+
+Finally the author returns to the Aitareya sentence:
+
+> एष पन्था एतत्कर्म एतद्ब्रह्म एतत्सत्यम् ।
+>
+> “This is the path; this is karma; this is Brahman; this is the truth.”
+
+The fourth demonstrative “this,” he argues, gathers together karma and Brahman as the means, in their respective modes, to the human goal. It cannot be restricted to Brahman alone without making the wording strained. In both cases the text has already presented a real relation to the human end. A theory that treats karma as belonging to a lower and ultimately unreal order while Brahman alone is real cannot, in his judgment, preserve the natural force of the passage. The Upaniṣad's opening therefore stands against an interpretation in which the earlier Vedic teaching loses final authority.
+
+**Scan page 8**
+
+**On the varieties of non-dualism and the Bṛhadāraṇyaka formula “where there is, as it were, duality”**
+
+The author turns to rival forms of non-dualism, distinguishing doctrines of duality, dual-non-duality, featureless non-dualism, and qualified non-dualism.
+
+In the transformationist non-dualism attributed to Bhartṛprapañca, the Bṛhadāraṇyaka statement is central:
+
+> यत्र हि द्वैतमिव भवति ...
+>
+> “Where, indeed, there is as it were duality ...”
+
+Sureśvara's Vārttika is cited as expressly treating this śruti as the basis for the position. On that reading, the text teaches a real but dependent plurality related to an underlying unity, rather than the sheer unreality of all plurality.
+
+Śaṅkara's Bhāṣya, by contrast, explains the condition in which name and form are not separately manifested and says:
+
+> न तु परमार्थतः आत्मव्यतिरेकेणास्ति किंचित् ।
+>
+> “In ultimate reality, however, nothing exists apart from the Self.”
+
+From this, the author says, the Advaitin reads the predication in:
+
+> सर्वमात्मैवाभूत् ।
+>
+> “All this became the Self alone.”
+
+as strict identity. The same manner of predication is explained in the traditional exposition of:
+
+> एकमेवाद्वितीयम् ।
+>
+> “One alone, without a second.”
+
+But the Īśāvāsya says:
+
+> यस्मिन् सर्वाणि भूतान्यात्मैवाभूद्विजानतः । तत्र को मोहः कः शोक एकत्वमनुपश्यतः ॥
+>
+> “For the knower in whom all beings have become the Self, what delusion and what sorrow can there be for one who beholds unity?”
+
+The author insists that this must be read together with the immediately preceding teaching:
+
+> यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति । सर्वभूतेषु चात्मानं ततो न विजुगुप्सते ॥
+>
+> “He who sees all beings in the Self and the Self in all beings—thereafter he shrinks away from none.”
+
+This is compared with another śruti [reading reconstructed]:
+
+> सर्वभूताधिवासं च यद्भूतेषु वसत्यपि । सर्वानुग्राहकत्वेन तदस्म्यहं वासुदेवः ।
+>
+> “He who is the indwelling abode of all beings and dwells in all beings, supporting them all—that am I, Vāsudeva.”
+
+The Nārāyaṇa teaching is also invoked:
+
+> व्याप्य नारायणः स्थितः ।
+>
+> “Nārāyaṇa stands pervading [all].”
+
+Thus “becoming the Self” is taken not as the erasure of real distinctions but as unity grounded in universal indwelling, pervasion, and governance.
+
+The Upaniṣad begins:
+
+> ईशावास्यमिदं सर्वम् ...
+>
+> “All this is to be pervaded/inhabited by the Lord ...”
+
+The author takes *vāsa* in the sense of indwelling and covering/pervasion. The word *ātman* is likewise connected with pervasive presence. Even Advaitic authorities, he argues, recognize the etymological connection of *ātman* with pervasion in discussions such as Brahma-sūtra 3.2.36. The Gītā is cited:
+
+> सर्वस्य चाहं हृदि सन्निविष्टः ।
+>
+> “I am seated in the heart of all.”
+
+> ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति ।
+>
+> “The Lord, O Arjuna, abides in the heart-region of all beings.”
+
+> सर्वं समाप्नोषि ततोऽसि सर्वः ।
+>
+> “You pervade all; therefore You are all.”
+
+And the śruti:
+
+> अन्तःप्रविष्टः शास्ता जनानां सर्वात्मा ।
+>
+> “Having entered within, He is the ruler of beings, the Self of all.”
+
+Accordingly, the unity in the Īśāvāsya is the unity of all things in the one Inner Ruler who has entered, pervades, and governs them; it is not an assertion that the distinctions of knower, known, Lord, and world are false.
+
+Śaṅkara's explanation of “seeing all beings in the Self” as seeing nothing apart from the Self is criticized as not matching the full purport of the passage, because the Upaniṣad has begun with the Lord's indwelling and pervasion. The author therefore construes *īśāvāsyam* as simultaneously indicating governance and pervasion.
+
+A passage from the Mokṣadharma is cited:
+
+> छादयामि जगत्सर्वं भूत्वा सूर्यांशुभिः । सर्वभूताधिवासश्च वासुदेवस्ततः स्मृतः ॥
+>
+> “Becoming [manifest] through the rays of the sun, I cover/pervade the whole world; and because I am the indwelling abode of all beings, I am therefore remembered as Vāsudeva.”
+
+The name Vāsudeva is thus explained through His dwelling in all beings and His covering or pervading the universe. The page ends while developing this same interpretation of universal indwelling and pervasion.
+
+**Scan page 9**
+
+The preceding explanation of Vāsudeva as the one who dwells in and pervades all beings is strengthened by further Āgamic and Upaniṣadic passages. The Ahirbudhnya Saṃhitā is cited [some words in the first half of the quotation are faint in the scan]:
+
+> एवं आच्छादिते तेन विश्वं तन्मयमेव तत् ।
+>
+> “When the universe is thus covered/pervaded by Him, it becomes wholly permeated by Him.”
+
+A śruti is cited for universal pervasion:
+
+> सर्वव्यापिनमात्मानम् ...
+>
+> “The Self who pervades all ...”
+
+Another passage gives the familiar examples of oil in sesame and ghee in milk:
+
+> तिलेषु तैलं दधनीव सर्पिरापः स्रोतःस्वरणीषु चाग्निः । एवमात्माऽऽत्मनि गृह्यतेऽसौ ...
+>
+> “As oil is in sesame seeds, as ghee is in curds/milk, as water is in streams, and as fire is in the fire-sticks, so that Self is apprehended within the self.”
+
+A related verse is quoted:
+
+> घृतमिव पयसि निगूढं भूते भूते च वसति विज्ञानम् । सततं मन्थयितव्यं मनसा मन्थानदण्डेन ॥
+>
+> “As ghee lies hidden in milk, so consciousness dwells in every being; it is to be churned out continually by the mind, as with a churning staff.”
+
+The author says that these images illuminate the sense of Vāsudeva's all-pervasiveness. The imagery of fire hidden in the araṇis is similarly used in the Ahirbudhnya tradition. All these analogies, when applied to Vāsudeva, indicate a real presence in and pervasion of the universe.
+
+The Īśāvāsya phrase is then correlated with:
+
+> तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः ।
+>
+> “He is within all this, and He is also outside all this.”
+
+and with:
+
+> अन्तःप्रविष्टः शास्ता जनानां सर्वात्मा ।
+>
+> “Entering within, He is the ruler of beings, the Self of all.”
+
+The purpose of the predication “all beings are the Self” is therefore not absolute identity but the relation of the many to the one indwelling ruler. The Lord's immanence and governance are what make the common predication possible.
+
+The Śvetāśvatara passage is cited:
+
+> ईशोऽस्य जगतो नित्यमेव नान्यो हेतुर्विद्यते ईशनाय ।
+>
+> “He alone is eternally the Lord of this universe; there is no other cause for its governance.”
+
+Since this section has already established the Lord as ruler, the author rejects the claim that the relation between Lord and individual selves, or between pervader and pervaded, is itself merely a product of ignorance.
+
+The Nṛsiṃhottara-tāpanīya is then quoted [reading reconstructed where the scan is damaged]:
+
+> अयमेष आकार आत्मतमायः ... एष ह वै साक्षी एष ईश्वरः ... इदं सर्वं यदयमात्मा ... एष एव अज्ञेयं सर्वव्याप्ततमः ।
+>
+> “This Self, of this form, is the innermost ... He indeed is the witness; He is the Lord ... all this is that Self ... He alone, difficult to comprehend, is the most all-pervading.”
+
+The author interprets *ātman* in accordance with the traditional derivation from “that which reaches/pervades” and “that which takes up/supports.” Thus the term expresses pervasion and support, not the annihilation of distinction. The same Upaniṣad later says in substance that this Self is Brahman, is the inner Self of all, and that all this is contained in Him. Such expressions show that “non-dual” means that nothing stands outside His supporting and governing unity; it does not mean that all plurality is fictitious.
+
+Accordingly, a passage of the form:
+
+> नात्र काचन भिदाऽस्ति ... मृत्योः स मृत्युमाप्नोति य इह नानेव पश्यति ।
+>
+> “There is no [independent] division here ... He goes from death to death who sees here as though there were separateness.”
+
+is interpreted as denying independent, self-subsisting separation, not all real distinction whatsoever. Since pervasion and support have already been established, the denial of difference must be read in a manner consistent with them.
+
+Hence, in:
+
+> यस्मिन् सर्वाणि भूतान्यात्मैवाभूद्विजानतः ।
+>
+> “For the knower in whom all beings became the Self ...”
+
+“oneness” is the oneness described above. The same principle applies to:
+
+> योऽसावसौ पुरुषः सोऽहमस्मि ।
+>
+> “That Person who is there—He am I.”
+
+The author says the common predication is to be understood through the relation of the individual self to the indwelling Lord, not as the numerical identity of jīva and Brahman. This will be discussed further below.
+
+Finally, the Īśāvāsya says:
+
+> याथातथ्यतोऽर्थान् व्यदधाच्छाश्वतीभ्यः समाभ्यः ।
+>
+> “He has ordered things according to their true nature for everlasting years.”
+
+The author takes this as a direct affirmation of the reality of the world. The identity-of-substrate language found elsewhere must therefore be interpreted in a manner consistent with the real relation between cause and effect.
+
+**Scan page 10**
+
+**“According to their true nature” and the reality of created things**
+
+The author examines the expression:
+
+> याथातथ्यतोऽर्थान् व्यदधाच्छाश्वतीभ्यः समाभ्यः ।
+>
+> “He arranged entities according to their true nature for everlasting years.”
+
+The point, he argues, is that the entities ordered by the Supreme are real in accordance with what they are. The compound *yāthātathya* is analyzed as indicating non-deviation from *tathya*, reality or fact. The expression does not merely mean “as they appear in empirical dealings.” The Vedic statement is compared with:
+
+> धाता यथापूर्वमकल्पयत् ।
+>
+> “The Creator fashioned [the world] as before.”
+
+The grammatical discussion insists that *yathā* in this formation expresses conformity to the thing as it really is. Traditional grammatical definitions such as “a word is correct when it denotes its object in conformity with what it is” are invoked. Thus *yāthātathyataḥ* means “without transgressing the real nature of the things.”
+
+If one were to say that the words affirm only empirical (*vyāvahārika*) truth, the expression would cease to perform its natural function, because the very qualification “according to reality” is introduced to exclude falsity or distortion. Nor is it satisfactory to say that the verse merely excludes illusory cognition while leaving the entities themselves ultimately unreal. The text is speaking of the Creator's determination of the actual entities, not of a correction of a perceiver's subjective mistake.
+
+The author also explains the ablative formation and alternative grammatical analyses of *yāthātathyataḥ*. The derivation may be taken either from *yathā tathya* or from a nominal derivative meaning “as the fact is.” In either case the result is conformity to the thing's own real state, not conformity to an illusory appearance.
+
+Vedānta Deśika is cited in substance as saying that the Creator:
+
+> ... न पुनरैन्द्रजालिकवत् केवलं प्रकाशयति ...
+>
+> “... does not merely make things appear like a magician ...”
+
+Rather, He truly establishes and orders them. A magician's manifestation does not produce a real object corresponding to the appearance; the Lord's creation does. Therefore the Vedic wording supports the reality of the effect.
+
+The author then considers another grammatical route: “He apportioned them in accordance with their respective natures,” where the fifth-case sense [ablative relation] expresses accordance or non-deviation. The various possible compounds are examined only to establish the same doctrinal point: the statement presupposes things whose determinate natures are real.
+
+If the effect were merely a false appearance of its cause, there would be no need for scripture to emphasize that the Lord apportioned the entities “according to their true nature.” The statement is meaningful precisely because the effect possesses a nature that is dependent upon, yet genuinely distinct from, the causal Brahman. Thus *yāthātathyataḥ* confirms the truth of the created order.
+
+The author further remarks that causal identity does not entail the disappearance of the effect's reality. A pot is clay in the sense that clay is its material cause; yet the pot as a real mode or state is not thereby a sheer illusion. In the same way, scriptural declarations of Brahman as the material cause are consistent with a real world whose nature is ordered by Him.
+
+**Scan page 11**
+
+The same conclusion is applied back to:
+
+> यत्र त्वस्य सर्वमात्मैवाभूत् ...
+>
+> “But where for him all this has become the Self ...”
+
+This too must be understood in harmony with the Īśāvāsya teaching of the Lord's real pervasion and rule. The continuation in the Bṛhadāraṇyaka asks:
+
+> येनेदं सर्वं विजानाति तं केन विजानीयात्? विज्ञातारमरे केन विजानीयात्?
+>
+> “By that through which one knows all this, by what should one know that? Dear one, by what should one know the knower?”
+
+The author links this with the earlier instruction:
+
+> आत्मा वा अरे द्रष्टव्यः ...
+>
+> “The Self, dear one, is to be seen ...”
+
+and with the teaching that by knowing the Self everything becomes known. The intended Self is the Supreme Self as the inner ruler and support of all.
+
+The Antaryāmi Brāhmaṇa is then cited:
+
+> य एतं काप्य अन्तर्यामिणं ... य इमं च लोकं परं च लोकं सर्वाणि च भूतानि योऽन्तरो यमयति ...
+>
+> “He who knows this Inner Ruler ... who from within governs this world, the other world, and all beings ...”
+
+and the ensuing declaration [reading reconstructed]:
+
+> य एतमन्तर्यामिणं वेद स ब्रह्मवित् स लोकवित् स देववित् स भूतवित् स आत्मवित् स सर्ववित् ।
+>
+> “He who knows this Inner Ruler is a knower of Brahman, a knower of the worlds, a knower of the gods, a knower of beings, a knower of the Self, a knower of all.”
+
+Because knowledge of the Inner Ruler is explicitly said to yield knowledge of all, the same principle governs the Maitreyi dialogue: the Supreme Self is the immediate explanatory cause of knowing everything. The author takes the question “by what should one know the knower?” to mean that no cognition arises independently of the Supreme Self's enabling will and presence.
+
+The term “knower” in the final question should not be reduced to a merely former or provisional knower. The author criticizes the attempt to explain it through “what was previously the knower.” The real knower remains a knower; what is removed in liberation is dependence on limiting conditions, not consciousness itself.
+
+This, he says, is the meaning presupposed by the Vṛttikāra in the well-known formulation:
+
+> सर्वश्चासौ ईशश्च सर्वात्मा ...
+>
+> “He is all, He is the Lord, He is the Self of all ...”
+
+The word “Lord” points back to the Īśāvāsya and its teaching of universal governance. Even Advaita interpreters, he notes, use texts such as:
+
+> ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति ।
+>
+> “The Lord, O Arjuna, stands in the heart-region of all beings.”
+
+and:
+
+> सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च ।
+>
+> “I am seated in the heart of all; from Me come memory, knowledge, and their removal.”
+
+The second passage makes the epistemic dependence of the jīva upon the Supreme especially explicit.
+
+The Gītā also says:
+
+> तत्प्रसादात्परां शान्तिं स्थानं प्राप्स्यसि शाश्वतम् ।
+>
+> “By His grace you shall attain supreme peace and the eternal abode.”
+
+The Brahma-sūtras are invoked to show that the Supreme is qualified by auspicious qualities suited to meditation, including accessibility to devotees, graciousness, lordship, and the like. Meditation on such qualities has a corresponding result: the worshipper attains Brahman qualified by those very attributes, not a featureless entity in which all distinctions disappear.
+
+Thus when scripture describes the meditator as attaining or becoming Brahman, the result must be interpreted through conformity, proximity, enjoyment, and the manifestation of the self's own perfected nature—not numerical identity with the Supreme. The author compares this to sons receiving their father's estate: participation in an inheritance does not make the heirs numerically identical with the father.
+
+A further Brahma-sūtra discussion concerning the “small one” in the heart is cited. The Vedas call the Supreme:
+
+> इन्द्रो राजा जगतो ...
+>
+> “Indra, the king of the world ...”
+
+and:
+
+> एक इद्राजा जगतो बभूव ।
+>
+> “He alone became king of the universe.”
+
+The Bṛhadāraṇyaka likewise speaks of the Self as the overlord and king of all beings. Such passages establish the Supreme as ruler over the jīvas and hence exclude a doctrine in which ruler and ruled are ultimately the same individual reality.
+
+**Scan page 12**
+
+**The Maitreyi dialogue and “where there is duality”**
+
+The author now explicitly argues that the Bṛhadāraṇyaka passage beginning:
+
+> यत्र हि द्वैतमिव भवति ...
+>
+> “Where, indeed, there is as it were duality ...”
+
+teaches a form of real distinction and should not be taken as the final denial of all duality.
+
+First the Ṛgvedic two-birds hymn is recalled:
+
+> द्वा सुपर्णा सयुजा सखाया ...
+>
+> “Two birds, united companions ...”
+
+and the subsequent verses concerning the lord and protector of the universe. These are treated as scriptural foundations for a relation of the individual self to the Supreme that preserves both unity and distinction.
+
+The Vṛttikāra's interpretation of statements such as:
+
+> सर्वं खल्विदं ब्रह्म ।
+>
+> “All this indeed is Brahman.”
+
+> यस्मिन् सर्वाणि भूतान्यात्मैवाभूत् ।
+>
+> “In whom all beings became the Self.”
+
+> अहं ब्रह्मास्मि ।
+>
+> “I am Brahman.”
+
+> तत्त्वमसि ।
+>
+> “That thou art.”
+
+is said to rest on the same kind of common predication: the many are predicated of Brahman because they are inseparably dependent modes, bodies, or controlled entities of Brahman, not because their distinctness is illusory.
+
+The Maitreyi dialogue is then quoted at length. Yājñavalkya compares the liberated condition to a lump of salt dissolved in water:
+
+> स यथा सैन्धवखिल्य उदके प्रास्त उदकमेवानुविलीयेत ... एवमेवायं महद्भूतमनन्तमपारं विज्ञानघन एव एतेभ्यो भूतेभ्यः समुत्थाय तान्येवानुविनश्यति; न प्रेत्य संज्ञास्तीत्यरे ब्रवीमि ।
+>
+> “Just as a lump of salt thrown into water dissolves into the water ... so this great being, infinite and boundless, a mass of consciousness, having arisen from these elements, [no longer remains related to them in the former way]; ‘after death there is no such cognition,’ dear one—this I say.”
+
+Maitreyi responds:
+
+> अत्रैव मा भगवानमूमुहत्, न प्रेत्य संज्ञास्तीति ।
+>
+> “Here indeed the Blessed One has bewildered me by saying, ‘after death there is no cognition.’”
+
+Yājñavalkya replies:
+
+> न वा अरे मोहं ब्रवीमि; अलं वा अरे इदं विज्ञानाय ।
+>
+> “Dear one, I do not speak bewilderment. This is sufficient for understanding.”
+
+The author cites an alternative, non-Advaitic explanation of the salt analogy. Just as waters can become one body without each portion losing its own reality, liberated souls may be united in a common condition under Brahman while retaining their individual selves and graded capacities. A passage from the Hayagrīva Saṃhitā is quoted to this effect [several words are faint; the sense is clear]:
+
+> ... समुद्रजलस्थानीयाः मुक्ताः ... एकत्वभावाः । ... सर्वमेतज्जगच्चैव ... वरुणस्य वशो यद्वदापः एवं वशे हरेः । ... मुक्ताः सदा तारतम्यात् ...
+>
+> “... The liberated selves are like the waters of the ocean ... they possess a condition of unity ... Just as the waters are under Varuṇa's lordship, so all are under Hari's lordship ... the liberated selves continue with gradation ...”
+
+The text emphatically rejects the idea that liberation turns all selves into one undifferentiated consciousness. The self remains a knower and enjoyer, while all are perfectly subject to the Supreme.
+
+The phrase “there is no cognition after death” is therefore not taken to mean annihilation of consciousness. Rather, a particular form of cognition—cognition conditioned by embodied dualistic relations—is denied. The very fact that Maitreyi becomes alarmed and Yājñavalkya says “I do not bewilder you” shows that total loss of consciousness is not intended.
+
+A metrical exposition cited from the *Uttaratripādī Anuvyākhyāna* develops this point. Its argument is: if the text were denying the liberated self's consciousness altogether, it would contradict the immediately following teaching that the self's essential attributes are not cut off. Yājñavalkya's correction of Maitreyi's misunderstanding is meaningful only if the self's consciousness persists.
+
+The page closes with a series of arguments: scripture exists to produce knowledge; direct experience shows the self as consciousness; subject and object are distinct functions; and a doctrine that abolishes the knower destroys the very basis upon which the Upaniṣadic instruction operates.
+
+**Scan page 13**
+
+The metrical argument continues. Scripture elsewhere speaks positively of the liberated person's enjoyment and attainment:
+
+> स ... सर्वान् कामान् ...
+>
+> “He attains/enjoys all desires ...”
+
+and of the liberated self assuming forms in accordance with will. Such texts, the author says, directly support continuing consciousness and agency in liberation. The claim that the liberated person becomes a featureless Brahman and thereby loses all individual awareness is therefore rejected.
+
+A further verse [text partly uncertain] says in substance that the jīva, attaining the supreme Light, regains its own proper nature and, together with the unborn Supreme Person, enjoys the blessed divine condition proclaimed by scripture.
+
+The author then cites a prose gloss explaining:
+
+> न प्रेत्य संज्ञाऽस्ति ।
+>
+> “After death there is no [such] cognition.”
+
+The first issue is what exactly is being negated. The context concerns the state after a particular kind of “death,” namely liberation from embodiment. It does not follow that every form of knowledge is absent. When scripture denies cognition related to the former condition, the negation should be restricted to that cognition unless there is a reason to universalize it.
+
+The gloss appeals to the immediately following statement that the self's essential *dharmas* are not cut off. If those attributes are not destroyed, the negation cannot mean the destruction of the self's essential consciousness. One might object that “non-cutting-off of attributes” refers only to something else, but the sequence of the passage and Maitreyi's own alarm show that knowledge is at issue.
+
+The salt illustration is then explained more carefully. The “mass of consciousness” arises into embodied experience through association with the elements and becomes designated according to the body. When the body dissolves, the embodied mode of cognition ceases. The eternal self does not become nonexistent; rather, it is no longer an object of the former worldly transactions.
+
+Maitreyi hears Yājñavalkya's words as implying “the liberated one does not know” and therefore says that she has been bewildered. Yājñavalkya replies:
+
+> न वा अरेऽहं मोहं ब्रवीमि ।
+>
+> “Dear one, I do not speak bewilderment.”
+
+The gloss explains that he is about to teach the imperishability of the self's true nature. Since the self is of the nature of knowledge, the destruction of knowledge would amount to destruction of the self itself. But scripture does not teach the destruction of the self; if it did, liberation would become simple annihilation. Therefore what ceases is not consciousness but the former conditioned cognition.
+
+The author further points to the following section beginning:
+
+> यत्र हि द्वैतमिव भवति ...
+>
+> “Where there is as it were duality ...”
+
+This text criticizes the idea of ordinary object-directed experience in the liberated state, but it does not say that the liberated person becomes an inert thing like a pot. If the liberated self were completely devoid of knowledge, neither the presence nor the absence of ordinary sense-experience could meaningfully be discussed.
+
+The page ends by introducing the next explanatory move: the subsequent “where there is duality” passage must be read as explaining the transformed mode of cognition in liberation, not as denying the existence of the knowing self.
+
+**Scan page 14**
+
+The commentary on:
+
+> यत्र हि द्वैतमिव भवति ...
+>
+> “Where, indeed, there is as it were duality ...”
+
+now states that the text first describes the range of ordinary cognition—one sees another, smells another, knows another—and then, by the word *iva* (“as it were”), marks the dependence or lack of independence of such duality. The next sentence is:
+
+> यत्र त्वस्य सर्वमात्मैवाभूत् तत्केन कं पश्येत्?
+>
+> “But when for him all has become the Self, by what and whom should he see?”
+
+The question is not intended to establish sheer nonexistence of plurality. Rather, if in liberation there were no independent second principle standing outside the Supreme, ordinary autonomous seeing would not occur. This denies independent experience, not the liberated self's consciousness.
+
+The author repeatedly stresses the word “independent.” When scripture says “another,” the relevant contrast is something standing by itself, outside the Lord's governance. Traditional lexical authorities are cited for the fact that words such as “other” can express separateness, independence, or opposition according to context. Thus:
+
+> अन्यदिव ...
+>
+> “as though another ...”
+
+need not mean that every distinction is false; it can mean “as though independent from the Supreme.”
+
+If the world were absolutely absent in liberation, other scriptures speaking of liberated souls, divine forms, and objects of enjoyment would become unintelligible. The author therefore maintains that “where there is as it were duality” is compatible with real plurality under divine dependence.
+
+He next returns to the Īśāvāsya:
+
+> यस्मिन् सर्वाणि भूतान्यात्मैवाभूद्विजानतः ...
+>
+> “For the knower in whom all beings became the Self ...”
+
+and says that the same Siddhānta interpretation must be adopted in the Bṛhadāraṇyaka. A Pippalāda-śākhā reading or parallel passage is cited [partly uncertain] to the effect that the one Supreme Self is present in all beings; hence the wise person who sees Viṣṇu everywhere has no delusion or sorrow. The repetition of “all” serves to emphasize universal pervasion, not numerical identity of every individual.
+
+Because the Īśāvāsya has already said:
+
+> ईशावास्यमिदं सर्वम् ...
+>
+> “All this is pervaded/inhabited by the Lord ...”
+
+and because other passages describe the Lord as the indwelling abode of all, the natural ellipsis in “all beings became the Self” is: all beings [abide in, depend upon, are ruled by] that Self. The author rejects an interpretation that forces a direct identity merely because the sentence has common predication.
+
+He concludes that the *oneness* mentioned in the passage is fully preserved without abolishing the distinction between the indwelling Supreme and the selves and entities indwelt by Him.
+
+**Scan page 15**
+
+The author continues: there is no compelling grammatical marker that requires the predication in:
+
+> यत्र त्वस्य सर्वमात्मैवाभूत् ...
+>
+> “When for him all has become the Self ...”
+
+to be read as absolute identity. Parallel passages in the Pippalāda tradition show that *oneness* can be expressed when all beings are inseparably related to the Supreme Self.
+
+The same applies to:
+
+> यत्र वा अन्यदिव स्यात् ...
+>
+> “Where there might be, as it were, another ...”
+
+The author cites a traditional verse [reading reconstructed]:
+
+> न ब्रह्मणोऽन्यः कश्चिद्द्रष्टा ... ब्रह्मादिरपि यो द्रष्टा पश्येत्तस्य प्रसादतः ...
+>
+> “There is no seer independent of Brahman ... even Brahmā and the other seers see by His grace ...”
+
+The intended denial is therefore of a second, autonomous seer. The “otherness” rejected by scripture is independence from the Supreme, not all ontological distinction.
+
+The author also invokes passages where qualities and forms of the Supreme are mutually distinct yet not independent substances. When scripture asks:
+
+> तत्केन कं पश्येत्?
+>
+> “By what should one see whom?”
+
+it can therefore deny an independently functioning instrument and an independently existing object without denying the real self, the Lord, or the Lord's auspicious qualities.
+
+A central objection is then raised against the Advaitic reading: if the Bhāṣya says, “apart from the Self there was nothing,” why must the common predication be understood as literal identity? The sentence itself does not force that. Once figurative or relational predication is admitted elsewhere, a rule is needed to decide which one is intended here. The author says no such rule is supplied.
+
+Moreover, if *sarva* (“all”) can denote the totality as dependent upon the Inner Ruler, then:
+
+> यत्र त्वस्य सर्वमात्मैवाभूत् ...
+>
+> “When for him all has become the Self ...”
+
+naturally admits the interpretation already established from the Īśāvāsya and Antaryāmi passages.
+
+The phrase:
+
+> यत्र हि द्वैतमिव भवति ...
+>
+> “Where there is as it were duality ...”
+
+also requires explanation. If the intended meaning were simply “where there appears to be difference,” why use the technical word *dvaita* rather than an ordinary word for “different”? The author proposes that *dvaita* points to a relation of “two-ness” conceived as independent or mutually external realities; *iva* marks that this independence is only apparent because everything is in fact under the Supreme.
+
+He compares the passage with the deep-sleep statement:
+
+> न तु तद्द्वितीयमस्ति ततोऽन्यद्विभक्तं यत्पश्येत् ।
+>
+> “There is no second thing there, separate from him, that he might see.”
+
+In deep sleep the point is not that all other realities cease to exist; rather, there is no second object connected with the senses in the manner required for waking perception. The object exists, but the relevant sense-relation is absent. Accordingly, the Bṛhadāraṇyaka's language can deny a particular mode of manifested dual cognition without denying real entities.
+
+Thus in:
+
+> यत्र हि द्वैतमिव भवति ... तदितर इतरं पश्यति ...
+>
+> “Where there is as it were duality ... one sees another ...”
+
+ordinary cognition of an independently standing “other” is what is at issue. And in:
+
+> यत्र त्वस्य सर्वमात्मैवाभूत् ... तत्केन कं पश्येत्?
+>
+> “But where all has become the Self ... by what should one see whom?”
+
+the denial concerns seeing by an independently operating means. The author notes that this reading also harmonizes with the deep-sleep context recognized by several commentators.
+
+Finally the text:
+
+> नेह नानास्ति किंचन ।
+>
+> “There is no plurality here whatsoever.”
+
+is brought into discussion together with:
+
+> एकधैवानुद्रष्टव्यम् ।
+>
+> “It is to be seen as one alone.”
+
+The author begins arguing that “plurality” there means entities conceived as separated and independent (*vinābhūta*), not entities existing in inseparable dependence upon Brahman. The argument continues on the next page.
+
+**Scan page 16**
+
+The author resumes the discussion of three expressions in the Maitreyi section:
+
+> न प्रेत्य संज्ञास्ति ।
+>
+> “After death there is no [such] cognition.”
+
+> विज्ञानायालम् ।
+>
+> “This is sufficient for knowledge/understanding.”
+
+> अविनाशी वा अरेऽयमात्माऽनुच्छित्तिधर्मा ।
+>
+> “This Self, dear one, is indestructible and possesses attributes that are not cut off.”
+
+Since the same Brāhmaṇa and the surrounding Upaniṣadic context repeatedly speak of realities distinct from the individual self, the word *iva* in:
+
+> यत्र हि द्वैतमिव भवति ।
+>
+> “Where there is, as it were, duality,”
+
+is taken to qualify the supposed independence of the second thing. The second thing is real, but not self-subsistent apart from the Self. In:
+
+> इतर इतरं पश्यति ।
+>
+> “One sees another,”
+
+the “other” is likewise what appears as independently standing. Once all is realized as dependent upon the Self, the subsequent question “by what should one see whom?” denies autonomous means and autonomous objects, not the reality of the selves and objects themselves.
+
+The author then returns to:
+
+> न प्रेत्य संज्ञास्ति ।
+>
+> “After death there is no cognition.”
+
+The absolutive-like relation of “after dying” and the noun *saṃjñā* indicates that the cognition which had existed before death is what is denied afterwards. There is no warrant for converting this into a denial of all consciousness whatsoever. The author's opponent had argued that if knowledge is denied of the liberated person, the knowledge denied must be knowledge produced by that person. The author replies that the context itself determines the relevant cognition: cognition born of the karmically caused conjunction with body and senses.
+
+The prefix *sam-* in *saṃjñā* is explained as pointing to a composite or conditioned cognition arising through the conjunction of elements and bodily instruments. That kind of cognition is absent when the final body falls. By contrast, *vijñāna* in:
+
+> विज्ञानायालम् ।
+>
+> “This is sufficient for knowledge,”
+
+and in the description of the self as a “mass of consciousness” indicates the self's underlying consciousness. The prefixes are therefore not treated as meaningless variants.
+
+The statement:
+
+> अविनाशी वा अरेऽयमात्माऽनुच्छित्तिधर्मा ।
+>
+> “This Self is indestructible and its attributes are not cut off,”
+
+makes the same point explicit. The self's essential consciousness persists. What changes between bondage and liberation is the contraction and expansion of *dharma-bhūta-jñāna*. In bondage it is restricted by karma and the senses; after the exhaustion of karma its full manifestation arises. Thus the denial in “there is no cognition after death” concerns the karmically conditioned cognition belonging to embodiment.
+
+The Mādhyandina reading is cited:
+
+> न वा अहं इमं विजानामि, न प्रेत्य संज्ञास्तीति । ... अविनाशी वा अरेऽयमात्माऽनुच्छित्तिधर्मा, मात्रासंसर्गस्त्वस्य भवति ।
+>
+> “I do not understand this statement, ‘after death there is no cognition’ ... This Self, dear one, is indestructible and has uncut-off attributes; it is only conjunction with the elements/measures that occurs for it.”
+
+A Vārttika is then quoted to the effect that the Self is indestructible in its own nature, while conjunction with the *mātrās*—the elements and sense-conditioned categories—is what changes. Accordingly, “absence of saṃjñā” means absence of cognition dependent on such conjunction, not absence of consciousness itself.
+
+**Scan page 17**
+
+The author considers another interpretation according to which what disappears in liberation is the mental modification (*vṛtti*) called *saṃjñā*. He says that this can be accepted only with proper qualification. Desires and cognitions may be spoken of in two ways: as modifications of the internal organ and as modes or qualities rooted in the conscious self. The mental modifications perish; the self's own conscious capacities do not.
+
+A Kaṭha commentary is cited [reading reconstructed]:
+
+> अन्तःकरणकामानां त्यागः; व्यक्तिश्चिदात्मनां कामानां तु तदा मुक्तौ ...
+>
+> “The desires that are modifications of the internal organ are abandoned; but the conscious self's own capacities are manifested in liberation ...”
+
+A Bṛhadāraṇyaka exposition likewise distinguishes natural, painful, material desire from the perfected desire or will of the liberated self. The same distinction is made for *manas*: there is the material inner organ belonging to bondage and there is the conscious self's natural capacity for volition and cognition.
+
+The author then cites a doctrinal verse to the effect that, just as light and the luminous source are inseparably related without being identical as attribute and substantive, the self remains eternally connected with its own knowledge and powers. In bondage these are obscured by karma; in liberation they become fully manifest.
+
+The Brahma-sūtra discussion of the relation between substantive and quality is invoked:
+
+> गुणाद्वा आलोकवत् ।
+>
+> “Or [the relation is] through a quality, as in the case of light.”
+
+Just as the radiance of a luminous thing can extend beyond the locus without the luminous substance itself becoming spatially identical with the whole field of light, the self's *dharma-bhūta-jñāna* can extend to objects while the self remains atomic in nature. This gives a coherent account of cognition in both bondage and liberation.
+
+Therefore the term *saṃjñā* in:
+
+> न प्रेत्य संज्ञास्ति ।
+>
+> “After death there is no saṃjñā,”
+
+can indeed denote a vṛtti-like, sense-and-mind-conditioned cognition. But that does not imply that all desire and all knowledge cease. Ordinary expressions such as “I possess knowledge” and “I know” already distinguish the self from its knowledge as substantive and attribute.
+
+The author cites further scriptural passages describing the jīva as “light” and affirming that strength, bliss, power, and knowledge are eternally rooted in the self and become manifest through the grace of the Supreme. This, he says, is incompatible with the claim that liberation abolishes the self's qualities.
+
+The page ends by returning to the salt illustration. In both the Mādhyandina and Kāṇva recensions the point of the analogy is not annihilation but attainment of a condition in which the former bodily delimitation is absent. The “great, infinite, boundless mass of consciousness” is reached or manifested when the body-conditioned relation ceases.
+
+**Scan page 18**
+
+The author first discusses the grammatical construction of the salt passage. In the Mādhyandina reading the words:
+
+> महद्भूतमनन्तमपारं विज्ञानघनः ...
+>
+> “the great being, infinite, boundless, a mass of consciousness ...”
+
+are to be connected through common predication. The reading should not be manipulated into a statement that the jīva literally becomes the Supreme in numerical identity. The Kāṇva and Mādhyandina texts must be interpreted consistently.
+
+Śaṅkara too, the author notes, adopts a common-predication construction. But common predication by itself does not establish absolute identity. The same grammatical form occurs in:
+
+> यत्र त्वस्य सर्वमात्मैवाभूत् ।
+>
+> “Where all has become the Self,”
+
+which has already been explained relationally.
+
+Because the jīva is partless while its *dharma-bhūta-jñāna* expands outward, one must distinguish the substantive self from the attribute of knowledge. Liberation is the full expansion of that knowledge after its karmically caused contraction. This is also why the reading “I do not know this” cannot mean “the jīva does not know the Supreme Self at all”; such an interpretation would contradict the entire context.
+
+The author then returns to *dvaita*. He argues that the word cannot simply mean “difference.” The Vārttika is cited:
+
+> द्वैतं द्वीयते ...
+>
+> “Dvaita is that in which a twofold relation is posited ...”
+
+and another explanation:
+
+> द्विधा भावो द्वैतमुच्यते ।
+>
+> “A state of twofoldness is called duality.”
+
+Hence the word refers to a structured twofold relation, not to every conceivable real difference. The author's opponent interprets it as the superimposed twofold appearance of a substratum and an unreal form; the author objects that the text itself supplies no rule forcing that Advaitic construction.
+
+The Advaitin further says that:
+
+> यत्र त्वस्य सर्वमात्मैवाभूत् ।
+>
+> “Where all has become the Self,”
+
+describes the state in which ignorance has disappeared and nothing exists apart from the Self. A gloss explains that at the time of realization all is “the Self characterized by the sublation of difference.” The author asks: why must the common predication be one of sublation? Why should the adjective “all” be treated as a merely superimposed qualification? If the predication itself is grounded in sublation, the sentence risks ceasing to convey a positive truth.
+
+Instead, the Īśāvāsya and the passages on inner rulership determine the meaning. The Upaniṣad:
+
+> एकधैवानुद्रष्टव्यम् ।
+>
+> “It is to be seen as one alone,”
+
+teaches unity of one underlying ruler present through multiple modes; and:
+
+> यत्र हि द्वैतमिव भवति ।
+>
+> “Where there is as it were duality,”
+
+may therefore refer to the same reality considered through two relational aspects. The single underlying reality is Brahman, whose “inner-controllerhood” is what accounts for its unity with the world without obliterating real distinctions.
+
+The page ends by introducing the next passage:
+
+> यद्वैतन्न पश्यति ...
+>
+> “That he does not see there ...”
+
+which is examined in the following pages.
+
+**Scan page 19**
+
+A Bhartṛprapañca-type objection is first reported: just as a single gross object has many mutually distinct attributes, perhaps the Self too is one while possessing many distinct eternal attributes; unity and plurality may therefore coexist. The reply is that the present passage is not primarily teaching a theory of multiple eternal attributes; its immediate purport is the non-destruction of the seer's seeing.
+
+The text under discussion is:
+
+> यद्वैतन्न पश्यति ... न हि द्रष्टुर्दृष्टेर्विपरिलोपो विद्यते, अविनाशित्वात् ।
+>
+> “That he does not see there ... there is no destruction of the seer's seeing, because it is indestructible.”
+
+The author cites old explanatory statements: the seer remains; only a particular cognition fails to arise because there is no suitable object or no operative relation to such an object. Attributes last as long as their substantive does—just as heat belongs to fire. The absence of seeing is therefore due to the absence of a suitable *dṛśya* in the relevant mode, not to annihilation of the knower.
+
+Bhartṛprapañca is quoted as distinguishing the self's enduring capacity for sight from particular acts of seeing. The grammatical agent-noun “seer” indicates a subject to whom the attribute of sight belongs. Likewise, knowledge and the knower are treated as distinct but inseparable dharma and dharmin.
+
+Śaṅkara's alternative is then stated. He distinguishes a worldly, produced seeing—arising through the eye joined with the inner organ—from a “supreme” seeing which is the very nature of the Self. The former arises and perishes; the latter neither arises nor perishes, just as the sun's luminosity belongs to the sun. The author notes that even this explanation admits some form of indestructible seeing.
+
+Śaṅkara's followers sometimes explain:
+
+> न हि द्रष्टुर्दृष्टेर्विपरिलोपो विद्यते ।
+>
+> “There is no destruction of the seer's seeing,”
+
+as though the words referred to pure undifferentiated consciousness rather than an enduring attribute. The author objects that normal grammatical usage of words like “seer,” “cutter,” “goer,” and “illuminator” points to an agent possessing an activity or capacity. “I see” likewise presents seeing as belonging to a subject.
+
+He then emphasizes the text's own explanation: in deep sleep the seer does not see because there is no distinct second object connected in the relevant way with the instruments. The eye and other instruments are withdrawn; this is an instrumental failure, not the destruction of the self or of its fundamental consciousness.
+
+Sureśvara's criticisms of Bhartṛprapañca are then introduced, especially the attempt to establish a perception that grasps sheer Being without difference. The author replies that such a theory has consequences for Vedic authority and cannot simply be imported into the present passage.
+
+**Scan page 20**
+
+The discussion of “mere-Being perception” continues. The author notes that Maṇḍana Miśra and Sureśvara developed sophisticated arguments for a cognition of undifferentiated Being, partly in response to Kumārila's objections. But these epistemological theories do not establish that the Bṛhadāraṇyaka passage intends the unreality of all difference.
+
+Again the crucial statement is:
+
+> न हि द्रष्टुर्दृष्टेर्विपरिलोपो विद्यते ।
+>
+> “There is no destruction of the seer's seeing.”
+
+The author interprets *dṛṣṭi* as the jīva's *dharma-bhūta-jñāna*. Like the sun's light, it can contract or expand without ceasing to exist. The self itself remains unchanging while its knowledge undergoes karmically determined contraction and expansion. “Immutability” therefore belongs to the self, not to an imagined state in which the self has no attributes at all.
+
+The phrase:
+
+> प्राज्ञेनात्मना संपरिष्वक्तः ।
+>
+> “Embraced by the knowing/Supreme Self,”
+
+is interpreted as genuine conjunction of the jīva with the Supreme in deep sleep, not total identity. *Saṃpariṣvaṅga* means an intimate, uninterrupted contact, just as a person embraced by a beloved remains numerically distinct from the beloved. The Brahma-sūtra on the difference between the sleeper and the Supreme is cited in support.
+
+The Ajātaśatru Brāhmaṇa is then quoted:
+
+> एष एतस्मिन् विज्ञानमये पुरुषे ... यथोऽन्तर्हृदय आकाशस्तस्मिन् शेते ।
+>
+> “This [self], having gathered the cognitions of the senses, lies in that space within the heart ...”
+
+and:
+
+> स यथा महाराजो जानपदान् गृहीत्वा स्वे जानपदे यथाकामं परिवर्तेत, एवमेवैष एतत्प्राणान् गृहीत्वा स्वे शरीरे यथाकामं परिवर्तते ।
+>
+> “Just as a great king, taking his subjects with him, moves at will in his own territory, so this one, taking these vital functions, moves at will in his own body.”
+
+These statements describe withdrawal of the senses and contraction of cognition, not dissolution of the senses into their material causes and not annihilation of duality.
+
+The Mādhyandina reading:
+
+> पश्यन्नेव तद् द्रव्यं न पश्यति ...
+>
+> “Though seeing, he does not see that object ...”
+
+is interpreted in the same way: an external object is knowable through sense-contact, and that contact is absent in sleep. Hence “there is no second” means “there is no second object connected with the currently operative senses.”
+
+The text later says:
+
+> अनन्वागतं पुण्येन, अनन्वागतं पापेन ।
+>
+> “Untouched by merit, untouched by demerit.”
+
+This indicates that the sleep-state under discussion is characterized by temporary freedom from the karmic conditions that generate waking object-experience. The following “where there is as it were another” must therefore be read in continuity with that context.
+
+A gloss called *Guru-candrikā* is then cited. It too explains that in deep sleep the gross differentiated objects are not present to cognition, whereas their subtle causal or saṃskāra state remains. Even if one accepts such a subtle state, the author says, it does not prove the unreality of all duality.
+
+**Scan page 21**
+
+The *Guru-candrikā* interpretation is examined further. When the Upaniṣad says:
+
+> न बाह्यं किंचन वेद नान्तरम् ।
+>
+> “He knows nothing external and nothing internal,”
+
+this refers to the absence of ordinary external and internal cognition in deep sleep, not to the nonexistence of all external and internal realities.
+
+The phrase:
+
+> प्राज्ञेनात्मना संपरिष्वक्तः ।
+>
+> “Embraced by the prājña Self,”
+
+is said to concern the jīva. The Ajātaśatru Brāhmaṇa and the Brahma-sūtra discussion of the sleeper resting in Brahman both establish a relation between two—sleeper and Supreme—rather than identity.
+
+Therefore the “absence of a second” in sleep means absence of a second object available through sense-contact. It does not mean the dissolution of all second realities. Nor does the Upaniṣad say that the elements themselves dissolve back into primal matter during each sleep.
+
+The author analyzes:
+
+> ततोऽन्यद्विभक्तं यत्पश्येत् ।
+>
+> “That separate other which he might see.”
+
+The construction need not imply a metaphysical denial of every second thing. In context it points to an object differentiated for perception by eye and other senses. Since those instruments are inactive, such an object is not cognized.
+
+Again:
+
+> अनन्वागतं पुण्येन, अनन्वागतं पापेन ।
+>
+> “Untouched by merit, untouched by demerit,”
+
+shows that the immediate issue is the temporary suspension of karmically generated waking cognition. Before this, the text has described dream and sleep:
+
+> अथ यत्र सुप्तो न कंचन कामं कामयते न कंचन स्वप्नं पश्यति ...
+>
+> “When asleep he desires no desire and sees no dream ...”
+
+and, in the dream section, the self may see apparently threatening or royal experiences. The Upaniṣad itself distinguishes these modes of cognition without declaring the waking world unreal.
+
+Thus the absence of waking perception in deep sleep is caused by the withdrawal of the senses and the karmic conditions supporting their operation. The author rejects the attempt to infer from this a universal doctrine that all objects other than the Self are unreal.
+
+He then turns to the word *prājña*. Traditional grammar derives it from the root *jñā* and associates it with knowing. Therefore *prājña* cannot naturally denote a featureless entity devoid of knowledge. The Māṇḍūkya says:
+
+> यत्र सुप्तो न कंचन कामं कामयते न कंचन स्वप्नं पश्यति तत् सुषुप्तम् । सुषुप्तस्थान एकीभूतः प्रज्ञानघन एवानन्दमयो ह्यानन्दभुक् चेतोमुखः प्राज्ञस्तृतीयः पादः ।
+>
+> “Where, asleep, one desires no desire and sees no dream, that is deep sleep. In the deep-sleep state, unified, a mass of consciousness, consisting of bliss and enjoying bliss, with consciousness as his doorway, the Prājña is the third quarter.”
+
+The page ends by taking up the precise meaning of *prājña*.
+
+**Scan page 22**
+
+The author discusses the explanation of *prājña* in the Māṇḍūkya commentary. One derivation takes it as “the knower of past and future,” another as one whose defining nature is knowledge in a concentrated or potential form. Either way, the word is built from the root of knowing and cannot naturally mean a reality entirely devoid of cognition.
+
+A grammatical objection based on a special *ghañ* formation is rejected. The author surveys Pāṇinian rules and the Mahābhāṣya and argues that the form is not produced in the way required by the opponent. Hence the ordinary knowledge-based derivation remains preferable.
+
+This is confirmed by the next Māṇḍūkya sentence:
+
+> एष सर्वेश्वर एष सर्वज्ञ एषोऽन्तर्याम्येष योनिः सर्वस्य प्रभवाप्ययौ हि भूतानाम् ।
+>
+> “He is the Lord of all, the knower of all, the Inner Ruler; He is the source of all, for from Him are the origin and dissolution of beings.”
+
+The Prājña of the passage is therefore connected with omniscience, lordship, inner rulership, and causality—positive determinations incompatible with a featureless absolute.
+
+The Brahma-sūtra discussion of the *dahara* passage is then quoted. The movement of jīvas into Brahman during sleep is used to identify the “small space” in the heart as Brahman:
+
+> इमाः सर्वाः प्रजा अहरहर्गच्छन्त्य एतं ब्रह्मलोकं न विन्दन्ति ।
+>
+> “All these creatures go day after day to this Brahma-world and do not discover it.”
+
+and:
+
+> सता सोम्य तदा सम्पन्नो भवति ।
+>
+> “Then, dear one, he becomes united with Being.”
+
+Because the jīva goes to Brahman in sleep, the relevant relation is one of approach and conjunction, not metaphysical identity established by the unreality of difference.
+
+The author then considers:
+
+> सलिल एको द्रष्टाऽद्वैतो भवति ।
+>
+> “Like water, the seer becomes one and non-dual.”
+
+Sureśvara is cited as interpreting “one” as exclusion of homogeneous difference and “non-dual” as exclusion of a second. The author objects that deep sleep still contains karmic impressions and that scripture itself establishes the distinction of jīva and Brahman. Therefore neither the exclusion of every homogeneous nor every heterogeneous distinction can be what the passage means.
+
+The word should instead be understood contextually: the seer is without manifestly divided object-relations. “Non-dual” denies the karmically generated divided mode of experience; it does not abolish the jīva's distinction from the Supreme.
+
+The sentence:
+
+> न हि द्रष्टुर्दृष्टेर्विपरिलोपो विद्यते ।
+>
+> “The seer's seeing does not perish,”
+
+again confirms that the jīva's consciousness persists. The author says that the deep-sleep discussion refutes a Nyāya-like view in which knowledge simply disappears because the instruments cease. The instruments cease functioning, but *dharma-bhūta-jñāna* itself remains, though contracted.
+
+**Scan page 23**
+
+The author completes his analysis of:
+
+> सलिल एको द्रष्टाऽद्वैतो भवति ।
+>
+> “The seer becomes one, like water, non-dual.”
+
+The “seer” is the very jīva previously described as embraced by the *prājña* Self. The embrace does not mean identity, for the scriptural analogy of a person embraced by a beloved presupposes two persons. Rather, it denotes extremely intimate contact or non-separation in experience.
+
+The word *salila* points to another śruti:
+
+> यथोदकं शुद्धे शुद्धमासिक्तं तादृगेव भवति ।
+>
+> “As pure water poured into pure water becomes just like it.”
+
+The text says “becomes like that,” not “becomes numerically that very same thing.” The analogy therefore supports similarity and inseparable conjunction rather than the extinction of individuality. In liberation too the jīva, like water poured into pure water, attains unimpeded conjunction with the Supreme while remaining the individual self.
+
+Accordingly *advaita* here means freedom from the divided, karma-generated mode of experience. The earlier phrase:
+
+> ततोऽन्यद्विभक्तं यत्पश्येत् ।
+>
+> “a separate other that he might see,”
+
+has already shown that the denied duality is divided, independently apprehended duality.
+
+The Chāndogya's statement:
+
+> एतं ब्रह्मलोकं न विन्दन्ति ।
+>
+> “They do not discover this Brahma-world,”
+
+is brought in to identify the state reached in sleep. The liberated condition is likewise described through:
+
+> धूत्वा शरीरमकृतं कृतात्मा ब्रह्मलोकमभिसंभवामि ।
+>
+> “Having shaken off the body and become perfected, I attain the Brahma-world.”
+
+and:
+
+> अस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसंपद्य स्वेन रूपेणाभिनिष्पद्यते ।
+>
+> “Rising from this body and attaining the supreme Light, he becomes manifest in his own form.”
+
+The same destination and the same relation of attainment occur in the *dahara-vidyā*. Therefore the Brahman reached in sleep and liberation is an objective Supreme Reality, not the jīva's own featureless identity discovered after an illusion disappears.
+
+The Ajātaśatru Brāhmaṇa again says:
+
+> स वा अयमात्मा सर्वेषां भूतानामधिपतिः सर्वेषां भूतानां राजा ।
+>
+> “This Self is the overlord of all beings, the king of all beings.”
+
+and later explains various manifestations of the Inner Ruler. The king-subject relation is fully compatible with intimacy and dependence, but not with numerical identity.
+
+The author then cites an Advaitic objection to the view that liberation manifests a further cognition or a new bliss. His own response is that the jīva's *dharma-bhūta-jñāna* is already real; in liberation its karmic contraction ceases and its full expansion becomes manifest. This same contraction is observed in sleep. Hence one need not posit a new entity called knowledge or bliss; what is eternal in the jīva becomes unobstructed.
+
+The Chāndogya statement describing the Self as free from evil is read in this way. The qualities first associated with the *dahara* Brahman are then said to become manifest in the liberated jīva by divine grace, and the passage:
+
+> अस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसंपद्य स्वेन रूपेणाभिनिष्पद्यते ।
+>
+> “Rising from this body, attaining the supreme Light, he manifests in his own form,”
+
+shows that liberation is manifestation of the self's true nature, not destruction of the self.
+
+**Scan page 24**
+
+The author now examines an Advaitic explanation of the Chāndogya teaching in which the qualities “free from evil” and so on belong ultimately only to Īśvara, while the jīva acquires them by realizing its identity with Īśvara. Śaṅkara's commentary is cited as criticizing one view in which the jīva is merely an adventitious, upādhi-produced appearance; after the disappearance of doership and enjoyership projected by ignorance, the qualities such as freedom from evil are then said to belong to the supreme state obtained through knowledge.
+
+The author distinguishes this from another Advaitic position, preserved in later subcommentaries, in which a “real jīva” is admitted and then ultimately identified with Brahman. He notes that the Brahmavidyābharaṇa and related works explicitly recognize competing readings here.
+
+The passage:
+
+> एष संप्रसादोऽस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसंपद्य स्वेन रूपेणाभिनिष्पद्यते ।
+>
+> “This serene self, rising from this body, attaining the supreme Light, becomes manifest in its own form,”
+
+is central. The author argues that *paraṃ jyotiḥ* cannot be reduced to the sun or another finite light; it is the Supreme Self. The liberated jīva, having left the body, attains that Supreme Light and becomes manifest in its own purified nature. Thus the sequence is attainment of the Supreme followed by manifestation of the jīva's own nature—not disappearance of the jīva into an undifferentiated consciousness.
+
+An Advaitic explanation found in the Brahmavidyābharaṇa is quoted in substance: the jīva leaves the body, realizes the body-free Self through Vedāntic inquiry, manifests as pure consciousness, and then “attains the supreme Light.” The very ordering of the clauses, the author says, distinguishes the jīva from the attained Supreme.
+
+Appayya Dīkṣita's *Siddhānta-leśa-saṅgraha* is then discussed. One Advaitic theory compares Īśvara to the original face and jīvas to reflections in many mirrors. When one mirror is removed, its particular reflection disappears, while the original face remains and other reflections continue in other mirrors. By analogy, when one jīva's ignorance is destroyed, that particular reflected individuality ceases while Īśvara and the remaining jīvas continue because their respective ignorance remains.
+
+The author notes that this theory allows liberated beings to acquire certain Īśvara-like qualities, but only with limitations. Brahma-sūtra passages are invoked:
+
+> जगद्व्यापारवर्जं प्रकरणादसन्निहितत्वाच्च ।
+>
+> “Except for activity concerning the creation of the world, because of the context and because that [power] is not proximate [to the liberated soul].”
+
+and:
+
+> भोगमात्रसाम्यलिङ्गाच्च ।
+>
+> “And because the mark indicates equality only in enjoyment.”
+
+Thus even according to those texts the liberated soul shares enjoyment and certain powers with the Lord but does not obtain unrestricted sovereignty over creation, maintenance, and dissolution. This difference is decisive for the author's own position.
+
+The page closes with a criticism of the theory that “pure consciousness” common to jīva and Īśvara alone remains. If one says that this undifferentiated consciousness persists only until universal liberation and is not independently established, the theory faces both scriptural and logical difficulties. The argument continues on the next page.
+
+**Scan page 25**
+
+The author cites a commentator on the *Siddhānta-leśa-saṅgraha* who rejects the idea that the reflection-theory just described is the unanimous Advaitic doctrine. Different Advaita lineages accept different models: reflection (*pratibimba*), limitation (*avaccheda*), appearance (*ābhāsa*), and variants of these. The text surveys the positions associated with the Vivaraṇa, Bhāmatī, Pañcapādikā, Saṃkṣepa-śārīraka, and later authors.
+
+The author emphasizes that these models disagree precisely about what the jīva is, what Īśvara is, and what remains after liberation. Therefore one cannot simply treat a particular reflection model as the unchallenged meaning of the Upaniṣads.
+
+Appayya Dīkṣita is cited as attempting to reconcile several Advaitic accounts by saying that even where jīva and Īśvara are ultimately one pure consciousness, the distinction can be spoken of through the manifestation of different limiting adjuncts. The author says that this too fails to preserve the direct scriptural statements of real relation, attainment, grace, and difference.
+
+He then returns to:
+
+> तत्त्वमसि ।
+>
+> “That thou art.”
+
+A grammatical question is raised: why does the text use the neuter pronoun *tat*? One cannot answer merely that *sat* in:
+
+> सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम् ।
+>
+> “Being alone, dear one, was this in the beginning, one only without a second,”
+
+is neuter, because elsewhere the same referent is designated in masculine forms. In:
+
+> तदैक्षत बहु स्याम् ...
+>
+> “It thought, ‘May I become many ...’”
+
+the referent is an intelligent subject. The author therefore seeks a doctrinal reason for the neuter demonstrative beyond bare grammatical agreement.
+
+The answer is developed through the name-and-form passage. The text first speaks of an undifferentiated causal state and then of differentiation into names and forms. “Modification” (*vikāra*) need not mean destruction of the causal substance; it can mean manifestation of a new state, contraction and expansion, or a mode distinct from but inseparably dependent on its substrate.
+
+Therefore the “that” in *tat tvam asi* points to Brahman considered as the causal substantive whose modes include the many effects. The relation in the sentence is the same relation previously established between material cause and effect, not numerical identity that abolishes the distinction between the individual self and the Supreme.
+
+The page closes with the analogy of gold and ornaments: bracelets, crowns, earrings, and other forms differ, but all are gold as effects inseparable from their material cause. The same pattern is applied to the Upaniṣadic identity statements.
+
+**Scan page 26**
+
+The Viṣṇu Purāṇa is cited:
+
+> कटकमुकुटकर्णिकादिभेदैः कनकमभेदमपीष्यते यथैकम् । सुरपशुमनुजादिकल्पनाभिर्हरिरखिलाभिरुदीर्यते तथैकः ॥
+>
+> “Just as one gold is spoken of as non-different through the distinctions of bracelet, crown, earring, and so on, so the one Hari is spoken of through all the designations—god, animal, human, and the rest.”
+
+The author interprets this not as saying that the ornaments are unreal, but that cause and effect are inseparable. Gold is the material cause; the ornaments are real modes. Likewise, Hari is the inner Self and material basis of all beings, so terms denoting gods, humans, animals, and so on can secondarily or relationally terminate in Him.
+
+This becomes the key to:
+
+> तत्त्वमसि श्वेतकेतो ।
+>
+> “That thou art, Śvetaketu.”
+
+The pronoun “thou,” directly denoting Śvetaketu as a jīva, also reaches Hari as the jīva's indwelling Self. The common predication is therefore grounded in the inseparable cause-effect and body-Self relation.
+
+The Chāndogya statement is then quoted:
+
+> सर्वं खल्विदं ब्रह्म तज्जलानिति शान्त उपासीत ।
+>
+> “All this indeed is Brahman. Because it is born from That, dissolves into That, and lives in That, one should meditate calmly.”
+
+The three explanatory elements—origin from Brahman, dissolution into Brahman, and subsistence in Brahman—are themselves given as the reason for the predication “all this is Brahman.” Thus the identity is relational and causal. The author takes this as decisive evidence against absolute identity.
+
+The Vṛttikāra's phrase:
+
+> सर्वं ब्रह्म ... सर्वात्मा ब्रह्मेशः ।
+>
+> “All is Brahman ... Brahman, the Lord, is the Self of all,”
+
+is interpreted in the same way. The word *ātman* indicates the indwelling, supporting, ruling relation.
+
+The Pratardana-vidyā is then brought in. Its conclusion:
+
+> स एष आत्मा ...
+>
+> “This indeed is the Self ...”
+
+uses *ātman* as a regulator of common predication. The Brahma-sūtra discussion of that passage shows, according to the author, that the speaker and the Supreme may be distinguished while the same passage can still use identity-language through inner-selfhood.
+
+A Gītā text again confirms the relation:
+
+> ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति ... तत्प्रसादात्परां शान्तिं स्थानं प्राप्स्यसि शाश्वतम् ।
+>
+> “The Lord abides in the heart of all beings, O Arjuna ... By His grace you shall attain supreme peace and the eternal abode.”
+
+The author emphasizes the paternal and gracious relation between Supreme and jīva. The Ṛgvedic “two birds” hymn is also read in this light: the Lord is the protector/father, the jīva the dependent companion/son.
+
+Finally the Antaryāmi Brāhmaṇa's repeated refrain identifying the inner ruler as the Self confirms that *ātman* in identity statements can mean “inner Self,” not numerical identity.
+
+**Scan page 27**
+
+The author continues the Antaryāmi argument. The repeated formula:
+
+> एष त आत्मान्तर्याम्यमृतः ।
+>
+> “This is your Self, the Inner Ruler, the immortal,”
+
+makes the relation explicit. The controlled entity and the Inner Ruler are distinct, yet the latter is called the former's Self. This is precisely the semantic pattern needed for Upaniṣadic identity-statements.
+
+The text then turns again to the Pratardana-vidyā and related passages in which Indra speaks in the first person. The question is whether first-person predications should be taken as jīva-Brahman numerical identity. The author answers that the speaker can speak from the standpoint of the indwelling Supreme, just as scriptural and Purāṇic texts routinely use body-words to denote the indwelling self.
+
+The Brahma-sūtra principle:
+
+> शास्त्रदृष्ट्या तूपदेशो वामदेववत् ।
+>
+> “The teaching is from the standpoint of scripture, as in the case of Vāmadeva,”
+
+is invoked. Vāmadeva's famous utterances identifying himself with Manu and Sūrya do not mean that the individual Vāmadeva became numerically identical with every being. They are intelligible because the Supreme Self indwelling all is realized as one's own inner Self.
+
+This interpretation also preserves the reality of the many beings named in such passages. The author criticizes Advaitic readings that make all the named entities merely forms projected by ignorance and then use the same verses as proof of universal identity.
+
+The discussion returns to *tat tvam asi*. The causal Brahman, which becomes many by real manifestation of modes while remaining their inner Self, is what the pronoun “that” denotes. “Thou” denotes the jīva together with its indwelling Brahman. The sentence therefore teaches inseparability and dependence, not the erasure of the jīva.
+
+The page also treats the phrase “all this is Brahman” in the same manner: every term can terminate in Brahman because Brahman is the substantive of which all things are modes. The author repeatedly compares this with ordinary statements in which a body-word can be used for the embodied person.
+
+**Scan page 28**
+
+The author develops the body-Self model more explicitly. A thing can be called the “self” of another when it supports, controls, and exists as its inner principle. Conversely, a body-term can denote the indwelling self because the body is inseparably subordinate to that self. This semantic relation is not figurative in the loose sense; it is grounded in a real ontological dependence.
+
+Accordingly, terms such as “god,” “human,” “animal,” “earth,” “water,” and the like can all terminate in Brahman when used in a context where Brahman is being taught as their inner Self and material cause. The author argues that this is the consistent key for interpreting the great identity-statements.
+
+He then contrasts this with Advaita's *lakṣaṇā* theories, which discard mutually incompatible portions of the direct meanings of *tat* and *tvam* and retain an undifferentiated consciousness. Such a procedure, he argues, is unnecessary if the direct meanings are already compatible through the real body-Self relation.
+
+A series of scriptural expressions are cited in which Brahman is said to enter beings, become their Self, support them, and govern them. These statements would be redundant if the jīva were already numerically identical with Brahman in the strictest sense. They are meaningful if Brahman is genuinely distinct as ruler while inseparably present as inner Self.
+
+The author then begins examining the distinction between mind (*manas*), vital force (*prāṇa*), and the individual self, because some Advaitic accounts of deep sleep rely on identifying or collapsing these functions.
+
+**Scan page 29**
+
+The text discusses the Ajātaśatru dialogue. A question is asked about the “person consisting of knowledge” and where he goes in sleep:
+
+> य एष विज्ञानमयः पुरुषः क्व तदाऽभूत्, कुत एतदागात्?
+>
+> “Where was this person consisting of knowledge then, and from where did he come?”
+
+The answer says:
+
+> य एषोऽन्तर्हृदय आकाशस्तस्मिन् शेते ।
+>
+> “He sleeps in the space within the heart.”
+
+The author identifies that “space” with the Supreme Self, in agreement with the *dahara* passages. Thus the jīva, designated as *vijñānamaya puruṣa*, rests in the Supreme during deep sleep.
+
+A rival Advaitic account is then quoted. It treats the ego (*ahaṃkāra*), mind, and vital force as transformations of ignorance and explains deep sleep as their causal dissolution. The author objects that scriptural and smṛti usage carefully distinguishes mind from prāṇa.
+
+He cites the established enumeration of eleven senses, where mind is included among the senses, while prāṇa is treated separately. The Brahma-sūtras likewise distinguish the vital force from the organs:
+
+> न वायुक्रिये पृथगुपदेशात् ।
+>
+> “It is neither mere air nor mere activity, because it is separately taught.”
+
+and passages establishing that prāṇa is not itself an organ in the same sense as the eye and mind. If mind and prāṇa were one entity, this carefully maintained distinction would collapse.
+
+The author therefore concludes that deep sleep should be explained as withdrawal of the operations of the senses and contraction of the jīva's knowledge, not as the total dissolution of the internal organ into an undifferentiated ignorance-substrate.
+
+The page closes by preparing the critique of the *dṛṣṭi-sṛṣṭi* and one-jīva doctrines that make the experienced world dependent upon the cognition of a single individual.
+
+**Scan page 30**
+
+The author now explicitly discusses *eka-jīva-vāda* and *dṛṣṭi-sṛṣṭi-vāda* within Advaita. A Bṛhadāraṇyaka commentary is cited for the striking thesis:
+
+> ब्रह्मैव स्वाविद्यया संसरति, स्वाविद्यया मुच्यते ।
+>
+> “Brahman itself transmigrates through its own ignorance and is liberated through the removal of its own ignorance.”
+
+The author notes that Maṇḍana Miśra, the *Saṃkṣepa-śārīraka*, and later Advaitins discuss a one-jīva model in which the many apparent jīvas are constructions within the experience of one principal jīva. Verses are cited describing ordinary people, more refined knowers, and the highest knower as apprehending progressively less plurality, until only the one underlying principle is held to remain.
+
+Other verses explain how an infinite past and future, liberated and bound beings, and an entire cosmos can be experienced within the cognitive projection of a single jīva, much as a dreamer experiences vast stretches of time and multitudes of persons in a brief dream.
+
+The author summarizes the theory: Brahman, through ignorance, assumes the state of a jīva; the jīva's own ignorance becomes the material and efficient cause of the entire experienced world; differences among bodies generate the illusion of many jīvas; and liberation occurs when that single jīva, through teacher, scripture, hearing, reflection, and contemplation, realizes Brahman.
+
+The *Siddhānta-bindu* and *Advaita-siddhi* are cited for variants of this position. One version distinguishes consciousness conditioned by ignorance as Īśvara, consciousness reflected in ignorance as jīva, and pure consciousness beyond both; another treats only the one-jīva/dṛṣṭi-sṛṣṭi account as the most direct Vedāntic conclusion.
+
+The author then states the obvious difficulty: if the world arises only with the cognition of a single jīva, scriptural causal statements—sacrifice leading to heaven, hearing leading to knowledge, elements producing bodies, and so on—must all be reinterpreted as dream-like rules internal to the projection. Advaitins answer that dream too contains ordered causal relations and that empirical and dream orders differ by degrees of sublation.
+
+The author's purpose is to show that this entire construction is far removed from the straightforward scriptural account of a real Supreme Lord, real jīvas, real karma, and a real world.
+
+**Scan page 31**
+
+The one-jīva discussion continues. Advocates of *dṛṣṭi-sṛṣṭi* appeal to passages such as:
+
+> एक एव अस्मादात्मनः ... लोकाः, वेदाः, सर्वाणि भूतानि ... व्युच्चरन्ति ।
+>
+> “From this Self alone ... the worlds, the Vedas, all beings ... issue forth.”
+
+They interpret the “Self” as the single jīva who, on waking from deep sleep, projects the entire experienced order. They also use:
+
+> न तु तद्द्वितीयमस्ति ततोऽन्यद्विभक्तं यत्पश्येत् ।
+>
+> “There is no second, separate from him, that he might see,”
+
+to argue that in deep sleep the whole phenomenal world is dissolved.
+
+The author answers that the Upaniṣadic context does not require this. Passages about the nāḍīs and the heart describe the route and locus of sleep, not a literal nonexistence of all nāḍīs and all other beings during sleep. The temporal pronouns and questions in the Ajātaśatru dialogue are better read as asking where the jīva was during sleep and from where it returned.
+
+A *Guru-candrikā* gloss is cited: the immediately preceding subject is the jīva, and therefore the pronoun in “from this Self” can naturally refer to that jīva only in a derivative sense—as a jīva inseparably related to Brahman. The causal power properly belongs to Brahman, not to an individual jīva's private ignorance.
+
+The author then quotes the Ajātaśatru text again:
+
+> यत्रैष एतत्सुप्तोऽभूद्य एष विज्ञानमयः पुरुषः, तदा प्राणानां विज्ञानेन विज्ञानमादाय ... तस्मिन् शेते ।
+>
+> “When this person consisting of knowledge had fallen asleep, taking into himself the cognitions of the vital functions ... he lies there.”
+
+The text then specifies the withdrawal of smell, sight, hearing, and mind. This is a description of cessation of sense-operation, not creation and destruction of the whole universe.
+
+The Chāndogya phrase:
+
+> स्वमपीतो भवति ।
+>
+> “He has gone into his own,”
+
+is explained through the jīva's going to its own Supreme source and protector. The “royal prince” analogy, developed immediately afterwards in the work, will be used to make the same point.
+
+Thus the author concludes that *eka-jīva-vāda* is a specialized Advaitic construction tied especially to the *dṛṣṭi-sṛṣṭi* model; it is not the natural meaning of the Upaniṣadic sleep passages.
+
+**Scan page 32**
+
+The discussion of deep sleep is carried further. The author insists that the Upaniṣads do **not** intend either the total dissolution of everything in the jīva or the Advaitic thesis that, for the sleeper, all plurality becomes sheer unreality. The subject that is said to rest is the jīva, while the ultimate resting-place is the Supreme Self. The statements about the nāḍīs, the *purītat*, and Brahman are therefore not three mutually exclusive locations successively occupied by the sleeper; they are compatible descriptions of one state.
+
+The Brahma-sūtra is invoked:
+
+> तदभावो नाडीषु तच्छ्रुतेरात्मनि च ।
+>
+> “In the absence of that [dream], he is in the nāḍīs, because scripture says so, and also in the Self.”
+
+The force of *ca* (“and”) is emphasized. It allows the *purītat* to be taken together with the nāḍīs and the Self. The author compares the situation to lying on a couch in a palace: the couch, the palace, and the person’s contact with the couch are simultaneously true descriptions, not mutually exclusive stages. Hence the interpretation accepted by Madhusūdana, in which these passages are forced into a sequential or mutually exclusive arrangement, is rejected.
+
+The demonstrative in:
+
+> एवमेवैष एतच्छेते ।
+>
+> “Thus indeed this one sleeps in That.”
+
+is taken as referring to the Supreme designated by *ākāśa* in the neighboring sentence:
+
+> य एषोऽन्तर्हृदय आकाशस्तस्मिन् शेते ।
+>
+> “He sleeps in that space which is within the heart.”
+
+Because “space within the heart” is already established as a designation of the Supreme Self, *etat* (“That”) likewise points to Brahman. The subsequent phrase “this person consisting of knowledge” describes the jīva whose activities cease and who rests in that Supreme locus.
+
+The analogy immediately following is also cited:
+
+> स यथा कुमारो वा महाराजो वा महाब्राह्मणो वा अतिशयम आनन्दस्य गत्वा शयीत, एवमेवैष एतच्छेते ।
+>
+> “As a prince, a great king, or a great Brāhmaṇa might lie down after attaining an abundance of delight, so indeed this one sleeps in That.”
+
+The *Laghu-candrikā* is quoted to explain that “That” qualifies the locus of sleep already stated as Brahman. The point of the analogy is not that the sleeper becomes absolutely identical with Brahman but that, after lying down, he obtains an extraordinary experience of repose and happiness through his relation to Brahman.
+
+The author then turns to the passage:
+
+> यथोर्णनाभिस्तन्तुनोच्चरेत्, यथाग्नेः क्षुद्रा विस्फुलिङ्गा व्युच्चरन्ति, एवमेवास्मादात्मनः ... ।
+>
+> “As a spider sends forth its thread, and as tiny sparks issue from fire, so from this Self ... .”
+
+The two illustrations are compared with Muṇḍaka Upaniṣad statements such as:
+
+> यथोर्णनाभिः सृजते गृह्णते च ... तथाक्षरात्सम्भवतीह विश्वम् ।
+>
+> “As the spider sends forth and gathers [its web] ... so from the Imperishable this universe arises here.”
+
+and:
+
+> यथा सुदीप्तात्पावकाद्विस्फुलिङ्गाः सहस्रशः प्रभवन्ते सरूपाः, तथाक्षराद्विविधाः सोम्य भावाः प्रजायन्ते ... ।
+>
+> “As thousands of sparks of like nature arise from a brightly blazing fire, so, dear one, diverse beings are born from the Imperishable ... .”
+
+Here *sarūpāḥ* (“of like nature”) is held to denote similarity, not numerical identity. The “beings” (*bhāvāḥ*) are therefore jīvas similar to the Supreme in their nature as conscious selves, while still remaining distinct. The contrast between the blazing fire and the minute sparks further suggests the Supreme’s unrestricted knowledge and the jīvas’ contracted knowledge. Thus these illustrations support real dependence and similarity, not the one-jīva or illusionist doctrine.
+
+**Scan page 33**
+
+The same reasoning is sharpened. The expression “all these selves issue forth” is taken as teaching the manifestation or emergence of many jīvas whose knowledge is contracted. The spark illustration is meaningful precisely because the source and the sparks differ in magnitude of manifestation while sharing a common luminous character. The Self that is the source is therefore not the individual sleeper but the Supreme Self.
+
+The author stresses the ablative in:
+
+> एवमेवास्मादात्मनः ... ।
+>
+> “Thus, from this Self ... .”
+
+The ablative marks a source. Since the passage explicitly speaks of the many selves as issuing forth, the source must be other than those selves. This agrees, he says, with the Brahma-sūtra reasoning under *anyārthaś ca*, where the fact that the selves are said to emerge from another establishes the Supreme as their causal ground. Therefore the attempt of Madhusūdana and others to make the individual jīva itself the causal source has no scope here.
+
+The text next cites the Kauṣītaki/related recension of the Ajātaśatru episode in an extended form. Bālāki is asked where the person was while asleep and from where he returned. The reply describes the nāḍīs of the heart extending to the *purītat*, the sleeper becoming one in prāṇa, and speech, sight, hearing, and mind being gathered in. On awakening they again spread out like sparks from fire. The passage further compares prāṇa’s presence in the body to a razor placed in its case or fire hidden in a fire-receptacle.
+
+The author’s point is structural: the dialogue contains a series of questions and corresponding answers—where the sleeper lay, what occurred to his faculties, and whence he arose. The passage does not say that the sleeping jīva creates the world. Rather, the awakening of the faculties from their contracted state is compared to sparks issuing from fire.
+
+The sentence:
+
+> तं हैनं वाग् सर्वैर् नामभिः सहाप्येति, चक्षुः सर्वै रूपैः सहाप्येति, श्रोत्रं सर्वैः शब्दैः सहाप्येति, मनः सर्वैर्ध्यानैः सहाप्येति ।
+>
+> “Speech enters into him together with all names; the eye together with all forms; hearing together with all sounds; and mind together with all its thoughts.”
+
+is understood as withdrawal of the operations of the respective faculties and their object-relations. It does not teach the ontological destruction of names, forms, sounds, and all external things.
+
+The subsequent statement that the selves attend upon this Self like subjects upon a king likewise supports a hierarchy between the Supreme ruler and the dependent selves. Thus the entire Ajātaśatru passage coheres with the doctrine of the Supreme as inner ruler and causal ground.
+
+**Scan page 34**
+
+The author now addresses the expression that in deep sleep the jīva “becomes one” in prāṇa. The sequence of the passage shows that the jīva is first said to abide in the nāḍīs and then:
+
+> अथास्मिन् प्राण एवैकधा भवति ।
+>
+> “Then in this prāṇa he becomes onefold.”
+
+The word *ekadhā* does not, according to the author, teach absolute non-difference. It indicates a state in which the differentiated functioning of the faculties has ceased. This agrees with the Bṛhadāraṇyaka statement:
+
+> सलिल एको द्रष्टाऽद्वैतो भवति ।
+>
+> “Like water, the seer becomes one, non-dual.”
+
+Here “non-dual” means free, in that state, from the manifest duality of knower and presently apprehended objects; it does not erase the enduring distinction between jīva and Brahman.
+
+The razor-in-the-case and fire-in-the-receptacle analogies are then revisited. They show something remaining present in a support while its ordinary activity is unmanifest. So too the jīva remains in the Supreme Inner Ruler in sleep. Because knowledge of the Supreme is not then fully manifest, sleep gives only relief from suffering, not liberation. Liberation requires the later full manifestation of knowledge produced through the proper means to mokṣa.
+
+The author connects this with statements describing the Supreme as king and lord of beings and with passages about divine manifestations. The liberated state is marked by removal of sin and full experience of the Lord’s qualities; deep sleep lacks this fullness.
+
+Accordingly, the gathering of speech, sight, hearing, and mind means only cessation of their waking and dream operations. Had scripture intended to teach the dissolution of the whole objective universe, it would have said so plainly. Instead it enumerates the faculties and their activities. The Brahma-sūtra distinction between sleep and dream is said to confirm this interpretation.
+
+The Advaitic effort to deny the reality of the empirical “I” is then criticized. The author recalls the sūtra:
+
+> स एव तु कर्मानुस्मृतिशब्दविधिभ्यः ।
+>
+> “But it is that very same [self], because of action, remembrance, scriptural statement, and injunction.”
+
+The identity of the person before sleep and after waking is established by memory and recognition. If a wholly different self arose after sleep, memory such as “I previously saw this” would be inexplicable. Therefore the continuity of the jīva through waking, dream, and deep sleep is scripturally and experientially established.
+
+**Scan page 35**
+
+The critique of *dṛṣṭi-sṛṣṭi-vāda* and *eka-jīva-vāda* becomes explicit. The Chāndogya statement that all beings go daily to Brahman in sleep but do not recognize it is central:
+
+> यथा हिरण्यनिधिं निहितमक्षेत्रज्ञा उपर्युपरि सञ्चरन्तो न विन्देयुः, एवमेवेमाः सर्वाः प्रजा अहरहर्गच्छन्त्य एतं ब्रह्मलोकं न विन्दन्ति ।
+>
+> “As persons ignorant of the place might pass again and again over a hidden treasure without finding it, so all these creatures go day after day to this Brahma-world and do not find it.”
+
+The plural “all these creatures” and the repeated daily going are held to contradict a doctrine of only one real jīva. The text speaks of many enduring subjects who sleep and wake.
+
+Likewise the scriptural account of recognition after sleep—“whatever they were here, that they become again”—requires numerical continuity of many selves. The sūtra already quoted, *sa eva tu karmānusmṛtiśabdavidhibhyaḥ*, supports precisely this point. A hunter, for example, who existed before sleep awakens as that same hunter; the recognition “this very person whom I knew before” cannot be explained if the body and the multitude of jīvas are recreated only when a single subject perceives them.
+
+The Kaivalya Upaniṣad is cited:
+
+> जाग्रत्स्वप्नसुषुप्त्यादि प्रपञ्चं यत्प्रकाशते ... ।
+>
+> “[The Self] in whom the manifold of waking, dream, deep sleep and the rest becomes manifest ... .”
+
+and the verses describing the jīva as experiencing manifold enjoyments in waking and dream, reaching a state in deep sleep in which all such experience is withdrawn, and again awakening through the force of karma. The author interprets “all dissolved” there as the cessation of the jīva’s then-current cognition and enjoyment, not the literal annihilation of the universe.
+
+The phrase “overcome by darkness” indicates the obscuration or contraction of knowledge. The phrase “he reaches the form of happiness” refers to the jīva’s own intrinsic bliss being unobstructed by active suffering. This is compatible with the remembered judgment:
+
+> सुखमहमस्वाप्सम् ।
+>
+> “I slept happily.”
+
+The same jīva then returns to waking and dream until, by knowledge, he reaches the Supreme. The verse’s mention of the “three cities” or three states therefore does not make the jīva the creator of the cosmos. Its final movement toward the Supreme and the earlier context of abandonment of sin show that mokṣa is attainment of the Supreme by many jīvas, not the awakening of a single cosmic dreamer.
+
+**Scan page 36**
+
+The Kaivalya passage continues with liberation language:
+
+> ध्यात्वा मुनिर्गच्छति भूतयोनिं समस्तसाक्षिं तमसः परस्तात् ।
+>
+> “Meditating, the sage reaches the source of beings, the witness of all, beyond darkness.”
+
+and:
+
+> सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि । सम्पश्यन् ब्रह्म परमं याति नान्येन हेतुना ॥
+>
+> “Seeing the Self abiding in all beings and all beings in the Self, he reaches the Supreme Brahman, by no other means.”
+
+This is correlated with the Gītā’s “I am seated in the heart of all; from Me come memory, knowledge and their removal; by all the Vedas I alone am to be known.” Hence the cited Upaniṣadic material does not teach that the jīva becomes everything immediately after sleep. Rather, the Supreme Inner Ruler, who is the locus of the sleeping jīva, is also the source from which manifestation proceeds after cosmic dissolution.
+
+The author distinguishes two kinds of contraction and expansion. In deep sleep the jīva’s *dharma-bhūta-jñāna* is contracted because the instruments cease to operate; on waking that knowledge expands again. In cosmic dissolution and creation there is an analogous contraction and expansion. The jīva itself does not transform like insentient matter; the change concerns the manifestation of its attribute-knowledge.
+
+The discussion then shifts to the Pratardana-vidyā and the Brahma-sūtra:
+
+> जीवमुख्यप्राणलिङ्गान्नेति चेन्नोपासात्रैविध्यादाश्रितत्वादिह तद्योगात् ।
+>
+> “If it be said that [Brahman is not meant] because of marks of the jīva and the chief prāṇa, [we say] no, because of the threefold mode of meditation and because the passage depends upon that [Brahman] and is appropriate here.”
+
+The author prefers the old *vṛttikāra*’s explanation: the passage prescribes one Brahman-meditation under three aspects—through qualities associated with the jīva, with prāṇa, and with Brahman’s own nature. It is not three independent meditations on Indra, prāṇa, and Brahman.
+
+Appayya Dīkṣita’s alternative is examined. On that view, expressions such as “meditate on me as life and immortality” would require separate subsidiary injunctions to gather the various qualities of Indra and prāṇa. The author objects that this multiplies injunctions and obscures the unitary intention of the section. The sūtra order itself—first establishing prāṇa as Brahman and only afterwards answering the jīva/prāṇa marks—is said to favor the *vṛttikāra*’s reading.
+
+**Scan page 37**
+
+The Pratardana discussion is continued. The sūtra about the “connection with the Self” is used to exclude a featureless Brahman. The speaker in the Upaniṣad is Indra, and the concluding statement “know me as the Self” establishes a relation between Indra and Brahman rather than erasing the distinction through an attributeless identity.
+
+The same interpretive method is applied to the Bṛhadāraṇyaka Inner-Ruler formula:
+
+> स आत्माऽन्तर्याम्यमृतः ।
+>
+> “He is the Self, the Inner Ruler, the immortal.”
+
+and to Chāndogya:
+
+> ऐतदात्म्यमिदं सर्वम् ... तत्त्वमसि ।
+>
+> “All this has That as its Self ... thou art That.”
+
+The author argues that the meaning taught immediately before—everything has Brahman as its Self—is precisely what is gathered up in *tat tvam asi*. Thus the sentence expresses the body-Self relation and inseparable dependence, not bare identity stripped of qualifications.
+
+The page then turns to the equation of *vedana* and *upāsana*. The Bṛhadāraṇyaka injunction is cited:
+
+> आत्मेत्येवोपासीत ।
+>
+> “One should meditate upon [Him] precisely as the Self.”
+
+Śaṅkara’s own Upaniṣadic bhāṣya is quoted as acknowledging that in these contexts *veda* (“knows”) and *upāsīta* (“meditate upon”) function with one purport: knowledge is prescribed as a sustained mental activity. The author uses this admission against an interpretation in which the liberating knowledge is merely a momentary, non-repeated cognition.
+
+The Brahma-sūtra:
+
+> आवृत्तिरसकृदुपदेशात् ।
+>
+> “Repetition [of meditation is required], because scripture teaches it repeatedly.”
+
+is therefore taken literally. The repeated *tat tvam asi* instruction is itself evidence that the saving knowledge has the character of sustained contemplation.
+
+Finally the Chāndogya statement:
+
+> आचार्यवान् पुरुषो वेद, तस्य तावदेव चिरं यावन्न विमोक्ष्येऽथ सम्पत्स्ये ।
+>
+> “The person who has a teacher knows; for him the delay is only so long as he is not released [from the body]; then he attains [the Supreme].”
+
+is introduced to show that the knowledge persists until the exhaustion of the karma responsible for the present body.
+
+**Scan page 38**
+
+The preceding Chāndogya sentence is now made central. Since liberation occurs only when the body-producing *prārabdha* karma is exhausted, the knowledge beginning with instruction by the teacher must continue through that interval. The author therefore rejects the idea that a single flash of attributeless cognition alone is intended.
+
+He correlates this with the injunction to meditate until death and with the Brahma-sūtra teaching that meditation continues up to the time of departure. Accordingly, the sūtra-vṛtti statement that *vedana* is *upāsana* is said to refer especially to the Chāndogya passage “the person who has a teacher knows.” Other scriptural uses of “knowing” in comparable liberation contexts are to be understood in the same contemplative sense.
+
+This makes the *Sad-vidyā* a qualified meditation, not a *nirguṇa-vidyā*. The old Drāmiḍa/vṛttikāra statement is quoted:
+
+> यद्यपि सञ्चिनुते निर्गुणां देवतां गुणगणमनसाऽनुधावितुं, तथाप्यन्तर्गुणामेव देवतां भजते ।
+>
+> “Even if one sets out to contemplate the deity as without qualities, when the mind follows the multitude of qualities one in fact worships the deity as possessed of intrinsic qualities.”
+
+[Reading reconstructed in part from the scan.] The author then reports a verse of Sureśvara’s lineage that tries to construe this as favoring a featureless Absolute. Madhusūdana Sarasvatī is said to explain it similarly, taking “inner quality” as ultimately pointing to the non-dual Self rather than real attributes.
+
+The present author rejects that reading. In the sūtra-vṛtti statement:
+
+> युक्तं तद्गुणकोपासनात् ।
+>
+> “It is proper, because meditation is upon Him together with His qualities.”
+
+*tad* refers to the very deity described by the Chāndogya creation passage. The sequence “Being alone was this in the beginning,” “may I become many,” “that deity deliberated,” and the differentiation of name and form establishes real unity-through-difference: one substantive Brahman remains while becoming manifold through modes and bodies.
+
+Hence “one” and “many” are not two levels of truth in which the many is sheer illusion. The later statement about entering as the jīva and differentiating names and forms presupposes a real transformation of modes—especially contraction and expansion—while Brahman remains the Self of all. The cited Viṣṇu Purāṇa analogy of the one Hari appearing in manifold forms is appealed to in the same sense.
+
+Thus *tat tvam asi* uses the neuter “That” to point back to the causal Brahman already described as becoming many. The *Sad-vidyā* is therefore a meditation on Brahman qualified by the real universe and real sentient selves.
+
+**Scan page 39**
+
+The author now examines the expression “it is only a matter of empirical usage” found in discussions of the Chāndogya clay illustration. He distinguishes his interpretation from the Advaitic thesis that effects are merely illusory appearances.
+
+The Chāndogya says:
+
+> वाचारम्भणं विकारो नामधेयं मृत्तिकेत्येव सत्यम् ।
+>
+> “The modification is an expression grounded in speech, a name; clay alone is the [underlying] real.”
+
+The author rejects the inference that pot and jar are unreal in the sense of silver imagined in nacre. What the passage denies is an independently existing substance separate from clay. The effect is a real condition or configuration of the same material cause. Thus cause and effect are non-different in substance while different in state, form, and use.
+
+He links this with the Brahma-sūtra doctrine of transformation. If the world were wholly non-real, omniscience, scriptural injunction, karmic fruit, and liberation would become inexplicable. The sūtra-vṛtti’s statement that the effect is “empirical” therefore means that practical transactions such as “bring the pot” depend on a real configuration and a corresponding name; it does not mean that the pot is a false hallucination.
+
+A Buddhist distinction between an ultimately real and a merely conventional perception is mentioned to show that the word *saṃvyavahāra* can have different philosophical uses. In the present Vedāntic context the transaction is valid because it rests on an objective transformation of the material substrate.
+
+The differentiation of name and form is again brought in:
+
+> नामरूपे व्याकरवाणि ।
+>
+> “I shall differentiate name and form.”
+
+A difference of names follows a difference of forms. A pot, though nothing other than clay as substance, has a shape enabling water-carrying and therefore rightly receives the name “pot.” Thus the very practical purpose presupposed by the Upaniṣadic example requires a real transformation.
+
+The author concludes that *vācārambhaṇa* is not a technical synonym for “false.” It indicates that the designation of the effect begins with and depends upon speech following the real emergence of a new state. This harmonizes the vṛttikāra, Bhāskara, and the qualified-nondual tradition without accepting the Advaitic *vivarta* reading.
+
+**Scan page 40**
+
+The clay passage is further analyzed grammatically and philosophically. The “production” of a pot means that clay has acquired a pot-state not previously manifest. This does not require a new independent substance to come into being; nor does it reduce the pot to an illusion. The author calls attention to the distinction between substantive continuity and change of state.
+
+Several Brahma-sūtras are invoked in support of real transformation, including the reasoning based on milk becoming curd and the answer to the objection that transformation would compromise Brahman’s partlessness. The scriptural text itself, he argues, is the final ground for accepting Brahman’s extraordinary mode of causal transformation.
+
+The crucial consequence is that sentences such as:
+
+> मृत्तिकेत्येव सत्यम् ।
+>
+> “Clay alone is the real [substrate].”
+
+do not abolish the effect. The *iti* and *eva* delimit the intended point: throughout all transformations, the material substance remains clay. Recognition likewise supports continuity—“this is that same thing”—even when states differ.
+
+The Brahma-sūtra on memory and recognition is again relevant:
+
+> स एव तु कर्मानुस्मृतिशब्दविधिभ्यः ।
+>
+> “But it is that very same [self], because of action, memory, scriptural statement, and injunction.”
+
+The author uses the familiar cognition “I who saw this before now see it again” to establish a numerically continuing subject. If the earlier seer and later rememberer were different, the cognition would instead have to be “another saw it; I remember.”
+
+This same principle is applied against *dṛṣṭi-sṛṣṭi*. If both the cognizing jīva and the world were only momentary or merely projected, Vedic injunction and karmic continuity would lose their basis. Consequently the “empirical” reality acknowledged by the text cannot be reduced to a subjective appearance; it is the real dependent order of Brahman’s modes.
+
+**Scan page 41**
+
+The author now explains the purport of the Upaniṣadic expression **“by this living self”** and argues that, in the whole section beginning with the account of creation, what is intended is a difference of states or transformations and not the production of wholly independent substances. The earlier teaching that the effect is non-different from its cause is therefore to be understood as substantial continuity together with real modal distinction.
+
+The Chāndogya sentence is cited:
+
+> अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणि ।
+>
+> “Entering [them] by means of this living self as Myself, I shall differentiate name and form.”
+
+The word **अनेन** (“by this”) refers back to the individual self which, in its embodied condition, is connected with the body produced from the elements. The Lord’s “entry” is not a spatial movement into something that was entirely external to Him; rather, the Supreme Self, already the inner ruler and Self of all, manifests the individual selves together with their bodies as His modes and differentiates their names and forms. Thus the differentiation presupposes real bodies and real embodied selves; it does not describe a mere illusory superimposition.
+
+The author points out that when a body comes into existence, the individual self is spoken of in relation to that body because it becomes the experiencer of the body’s states. The bodily transformation itself is real, although the self does not thereby become identical with the body. The subsequent differentiation into specific names—deva, man, animal, and so forth—depends on the corresponding real configurations of bodies.
+
+A further objection is considered: if the individual self is already distinct from the body, why should the scripture say that the Lord “enters” by means of the living self? The answer is that the expression is intended to teach the inseparable relation of the Lord, the jīva, and the body. The Lord has the jīva as His body, and the jīva in turn has the material body as its body. Accordingly the Lord can designate the whole embodied complex through the living self, just as a person may be designated through a principal constituent.
+
+The text therefore cannot be used to establish a doctrine in which the world is only an appearance in consciousness. If the body and its differentiated forms were unreal, the very purpose of the statement “I shall differentiate name and form” would disappear. Name follows an objectively differentiated form, and the form follows an actual transformation of matter.
+
+The author then introduces the Bhāṣya’s treatment of the same section. The teaching that one thing becomes known through knowledge of another is possible only because the many effects are real modes of one underlying cause. The clay-pot example is not meant to abolish the pot but to show that knowledge of the material cause gives knowledge of the effects in the qualified sense appropriate to cause and effect.
+
+**Scan page 42**
+
+The discussion turns explicitly to the famous Chāndogya promise that by knowing one thing everything becomes known. The author explains that this promise is fulfilled through the relation between the material cause and its effects, not through the cancellation of the effects as unreal.
+
+The Upaniṣadic statement is cited:
+
+> येनाश्रुतं श्रुतं भवत्यमतं मतमविज्ञातं विज्ञातम् ।
+>
+> “By which what has not been heard becomes heard, what has not been thought becomes thought, and what has not been known becomes known.”
+
+This is followed by the illustrative teaching:
+
+> यथा सोम्यैकेन मृद्पिण्डेन सर्वं मृन्मयं विज्ञातं स्याद् वाचारम्भणं विकारो नामधेयं मृत्तिकेत्येव सत्यम् ।
+>
+> “Just as, dear one, by one lump of clay everything made of clay becomes known: a modification is something whose designation begins with speech; ‘clay’ is the enduring reality.”
+
+The author insists that the expression **वाचारम्भणम्** does not mean that the effect is a mere verbal fiction. Rather, after a real alteration in shape and functional capacity, language begins to employ a new designation. The name “pot” is therefore occasioned by a real pot-form, even though the underlying substance continues to be clay. The two statements—the reality of the cause and the name of the effect—are thus complementary rather than contradictory.
+
+The sameness intended by “clay alone is the reality” is sameness of material substrate. Difference of form and function remains. Hence the knowledge of clay gives a general knowledge of all clay-products as clay, while the specific distinctions among pot, dish, jar, and so forth are known through their respective forms. The Upaniṣadic promise is therefore neither omniscience by magic nor the denial of the world; it is an instruction concerning causal dependence.
+
+A further scriptural sentence is brought in to show that the world of differentiated names and forms is the Lord’s real manifestation and the field of real action. The author remarks that karmic injunctions, prohibitions, results, and the continuity of the individual agent would be impossible if the named forms were merely imagined.
+
+The discussion then returns to the great sentence **तत्त्वमसि**. The identity taught there is not an identity obtained by discarding every distinction between the individual self and Brahman. The word **तत्** denotes Brahman as the cause of the universe; **त्वम्** denotes the individual self which has Brahman as its inner Self. Their unity is therefore the unity of an inseparable body-self relation: the individual is a mode of Brahman and cannot exist independently of Brahman, while Brahman remains the inner ruler.
+
+The author further emphasizes continuity through karma. The one who performs an act is the one who later receives its result. Were the self momentary or merely projected, the connection between act and fruit would collapse. The Upaniṣadic teaching can therefore be reconciled only with a real, enduring jīva and a real world in which that jīva acts.
+
+**Scan page 43**
+
+The author continues the criticism of interpretations that remove real distinction from the Upaniṣadic teaching. The cognition of one thing through another is possible because effects are included in their cause and because the causal substance persists through their transformations. It is not because the effects are absolutely non-existent.
+
+The text again invokes the teaching concerning entry and differentiation:
+
+> अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणि ।
+>
+> “Entering [them] by means of this living self as Myself, I shall differentiate name and form.”
+
+The expression “differentiating name and form” establishes a real manifold. If all plurality were only ignorance, scripture would not attribute the differentiation to the omniscient Lord. Nor can the Lord’s act be explained as merely appearing to an ignorant observer, for the passage itself is part of the causal account and precedes the individual’s later experiences.
+
+The author then discusses the distinction between the body and the indwelling self and between the individual self and the Supreme Self. Scripture may use a single expression for a composite because of the inseparable relation among these members. Thus a statement about the individual may ultimately reach Brahman as the Self of that individual without erasing the individual’s own nature.
+
+The Chāndogya teaching is cited in another form:
+
+> अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणि ।
+>
+> “Having entered through this living self as Myself, I shall make name and form distinct.”
+
+The author explains that the act of “entry” is compatible with Brahman’s omnipresence because what is meant is a new mode of manifestation and control in the produced body, not locomotion. The same manner of speech is found elsewhere when scripture says that the Lord “entered” created beings although He is never absent from them.
+
+He then rejects the view that the Upaniṣadic declarations concerning the one cause are designed to negate all difference through a later sublation. The teaching proceeds in a cumulative manner: first the cause is taught, then the real effects are related to it, then the Lord’s entry and the differentiation of names and forms are stated, and finally the dependence of the individual self upon Brahman is taught through **तत्त्वमसि**. A reading that cancels the intervening teachings would destroy the coherence of the entire section.
+
+The author also appeals to passages describing the Supreme Person as the inner Self of all beings and as the object of worship. Such passages presuppose a real distinction between the worshipper, the act of worship, and the worshipped Lord, while simultaneously teaching their inseparability through Brahman’s indwelling presence.
+
+**Scan page 44**
+
+The discussion now moves to the question of liberation and to whether the distinction between the individual self and the Lord persists there. The author argues that release does not consist in the destruction of the individual’s existence; it consists in the removal of karma, ignorance, sorrow, and limitation and in the full manifestation of the self’s intrinsic knowledge and bliss.
+
+A series of verses is cited to describe the liberated condition. [Some readings in this verse-series are faint in the scan; obvious metrical restorations are marked as reconstructed.]
+
+> अष्टाङ्गयोगेन मोक्षसाधनतां तस्य गतिरात्मनि इति प्रतिपाद्यते ।
+>
+> “The discipline of the eight-limbed yoga is taught as a means to liberation, its culmination being the self [and ultimately the Supreme Self].”
+
+The text then gives a sequence of verses describing yoga and the liberated self:
+
+> हृत्पद्ममध्यस्थितं शाश्वतं दीपवदच्युतम् ।
+>
+> “One should contemplate the eternal, unfailing Lord abiding in the lotus of the heart, like a steady lamp.”
+
+> मण्डले तस्य मध्यस्थमात्मा दीप इवानलः ।
+>
+> “In the center of that sphere the self shines like a lamp or flame.”
+
+> ध्येयं नारायणं देवं दिव्यं च परमं पदम् ।
+>
+> “The deity to be meditated upon is Nārāyaṇa, and His divine supreme abode.”
+
+The author’s purpose in citing these materials is that meditation has a real subject and a real object. The liberated self does not become a non-entity; rather, freed from the karmic body, it beholds and enjoys Brahman. Accordingly, the Upaniṣadic language of becoming Brahman means attaining likeness, intimacy, and inseparability with Brahman, not numerical identity in which the individual disappears.
+
+The distinction between the individual’s essential nature and its adventitious karmic limitations is then emphasized. Bondage belongs to the self through beginningless karma and association with matter; it is not the self’s essence. When karma ceases, the self’s knowledge expands without obstruction. Thus expressions speaking of the self as “infinite” or “all-knowing” in liberation concern the unobstructed manifestation of its attributive consciousness, not its becoming the Supreme Lord.
+
+The author also cites passages to show that the liberated one continues to experience Brahman as the highest object of enjoyment. The existence of knower, knowledge, and known is therefore not abolished in mokṣa; rather, it is perfected and freed from defect.
+
+**Scan page 45**
+
+A substantial verse-passage is now adduced to establish the nature of the liberated self and the permanence of the distinction between the jīva and Brahman. The passage describes the self as atomic in intrinsic size yet capable, through its knowledge, of pervading the body in bondage and of experiencing unhindered knowledge in release.
+
+The sequence begins [several words are partially damaged in the scan; the translation follows the context and meter]:
+
+> अत्यन्तविशदतया भुङ्क्ते वाङ्मयमञ्जसा ।
+> देहे प्रयाति जीवोऽयं भयं योनेरिवोत्थितम् ॥
+>
+> “With complete clarity the self experiences [its objects]; when it departs from the body this living self proceeds on, leaving behind the fear and limitation connected with embodied birth.”
+
+The following verses explain that embodiment and transmigration arise from karma, while release is attained when the obstructing karmic causes are destroyed. The self, once freed, is no longer confined by the defects of the body.
+
+The passage further states in substance that the great elements, the senses, mind, and the subtle constituents of the body belong to the field of prakṛti; they are not the self. The self is the conscious experiencer and controller of its own body under the supreme control of the Lord.
+
+One verse is cited to distinguish the self from the body:
+
+> उर्ध्वमेव स्थितस्तेषां योगिभिः सूक्ष्ममक्षरम् ।
+>
+> “Beyond these [material constituents], the subtle imperishable self is apprehended by yogins.”
+
+Another emphasizes that the self’s consciousness is naturally luminous and is only contracted by karma during bondage. When the contraction is removed, knowledge expands.
+
+The author then cites a long doctrinal sequence, numbered in the source, which teaches the relation of the jīva to the Supreme. In that sequence Brahman is said to be the supreme controller, while individual selves are His dependents. The liberated self does not acquire the Lord’s cosmic functions such as creation, maintenance, and dissolution. It receives freedom from sorrow, unrestricted knowledge appropriate to itself, and enjoyment of Brahman.
+
+Among the cited statements is the principle that only the Lord possesses absolute independence:
+
+> तमेव वेदानुवचनेन ब्राह्मणा विविदिषन्ति ।
+>
+> “It is Him that the Brāhmaṇas desire to know through recitation and study of the Veda.”
+
+The author explains that if liberation were complete identity with Brahman, the distinction repeatedly made by scripture between the seeker and the sought, the worshipper and the worshipped, and the released soul and the Lord would become meaningless. The whole passage instead teaches a relation of eternal dependence culminating in perfect communion.
+
+The page closes by introducing the Upaniṣadic expression **आत्मा वा अरे द्रष्टव्यः** and related passages, which will be used to show that the “Self” to be known ultimately points to the Supreme Self as the inner Self of the individual.
+
+**Scan page 46**
+
+The author takes up the Bṛhadāraṇyaka teaching beginning with the celebrated injunction to know the Self:
+
+> आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः ।
+>
+> “Verily, dear one, the Self is to be seen, heard about, reflected upon, and meditated upon.”
+
+The point is that the word **आत्मा** in such passages cannot simply be assumed to denote the isolated individual self. In the context of the Upaniṣad, the highest object of inquiry is that Self by knowing whom everything becomes known and dear. The Bhāṣya therefore explains that the passage ultimately directs meditation to the Supreme Self, the inner Self of the individual.
+
+A companion sentence is recalled:
+
+> आत्मनस्तु कामाय सर्वं प्रियं भवति ।
+>
+> “Everything becomes dear for the sake of the Self.”
+
+This is not adequately explained if the finite jīva alone is meant, for all finite selves are themselves dependent and subject to limitation. The ultimate ground of all value and love is the Supreme Self in whom every individual is sustained.
+
+The author then connects this with the Antaryāmin-brāhmaṇa. The Lord is described as dwelling within the earth, water, fire, the gods, and individual selves, controlling them from within while remaining distinct from them:
+
+> यः पृथिव्यां तिष्ठन् पृथिव्या अन्तरः ... यस्य पृथिवी शरीरं यः पृथिवीमन्तरो यमयति स आत्मान्तर्याम्यमृतः ।
+>
+> “He who stands within the earth, who is other than the earth, whose body is the earth, and who rules the earth from within—He is your Self, the inner ruler, the immortal.”
+
+The same formula is extended to the individual self. This establishes the characteristic relation: the controlled entity is the body of the Controller. Therefore statements of identity can take place through this body-Self relation without denying the distinction between the dependent and the independent.
+
+The author observes that scriptural usage frequently calls the Supreme Lord the **Self** of another entity because He inwardly supports, rules, and owns it. Thus when a passage commands the knowledge of “the Self,” the contextual markers must decide whether the immediate jīva or the jīva’s Supreme Self is intended. In the passages under discussion the universal result promised from such knowledge shows that the latter is meant.
+
+Several Vedic declarations are cited to the effect that the one Lord is the god of all gods and the ruler of rulers. Their cumulative force is to deny equality of status between the jīva and Īśvara. The jīva can become free, pure, and unobstructed in knowledge; it does not thereby become the cosmic Lord who has all beings as His body.
+
+The page closes with a further objection based on passages that speak of the knower as “becoming Brahman.” The author answers that the verb “becomes” must be read in the light of the numerous texts preserving the distinction between the liberated knower and Brahman. It signifies attainment of Brahman, likeness to Brahman in freedom from evil, and participation in divine qualities, not loss of the individual’s identity.
+
+**Scan page 47**
+
+The argument is continued by drawing together passages on the supreme object of knowledge. The author rejects the proposal that different Upaniṣadic contexts teach mutually incompatible absolutes. Rather, names such as **Brahman**, **Ātman**, **Prāṇa**, **Sat**, and similar terms can, when supported by contextual marks, denote the same Supreme Person through different attributes.
+
+A maxim concerning interpretation is brought in: when a word has both an ordinary meaning and a higher contextual meaning, the opening statement, conclusion, repetition, result, praise, and reasoning of the section determine the intended referent. Thus a term such as “prāṇa” need not always mean the physiological breath.
+
+The text recalls the instruction in which Nārada approaches Sanatkumāra and is gradually led beyond name, speech, mind, intention, meditation, understanding, strength, food, water, fire, ether, memory, hope, and prāṇa to the Infinite. The hierarchy shows that each lower principle is surpassed by a higher one. Hence none of the intermediate entities is the ultimate Brahman merely because a passage temporarily praises it.
+
+The culminating teaching is:
+
+> यो वै भूमा तत्सुखं नाल्पे सुखमस्ति । भूमा एव सुखम् ।
+>
+> “The Infinite indeed is bliss; there is no [ultimate] bliss in what is small. The Infinite alone is bliss.”
+
+And:
+
+> यत्र नान्यत्पश्यति नान्यच्छृणोति नान्यद्विजानाति स भूमा ।
+>
+> “Where one sees no other [as independent], hears no other, and knows no other [as independent], that is the Infinite.”
+
+The author explains that this does not deny the existence of distinct selves and objects. The denial concerns independent, self-subsisting reality apart from Brahman. In realization, the knower sees everything as the body and mode of the one Supreme Brahman and therefore does not apprehend any entity as independent of Him.
+
+The same principle is applied to apparently monistic formulas. They negate separateness and independence, not all differentiation. Otherwise the Upaniṣad’s own continued teaching, the act of instruction, the teacher-student relation, and the promised attainment would all be rendered self-contradictory.
+
+The page also treats the analogy of rivers entering the ocean. The dissolution of names associated with limiting adjuncts does not amount to the destruction of the conscious subjects. The analogy concerns the abandonment of karmically produced distinctions of embodied status. The liberated selves remain knowers and enjoyers of Brahman.
+
+**Scan page 48**
+
+The author now directly examines the phrase “he becomes Brahman” and similar expressions. It is said that these must be interpreted alongside passages that explicitly distinguish the knower from the object known. In ordinary Sanskrit also “to become X” can mean to attain the condition, likeness, possession, or association characterized by X, without numerical identity.
+
+One of the relevant statements is:
+
+> ब्रह्मविद् ब्रह्मैव भवति ।
+>
+> “The knower of Brahman becomes Brahman.”
+
+The sense intended is that the knower attains Brahman and becomes Brahman-like in freedom from sin, sorrow, and limitation. This is confirmed by texts that describe the liberated one as attaining the highest likeness:
+
+> निरञ्जनः परमं साम्यमुपैति ।
+>
+> “Stainless, he attains the supreme likeness.”
+
+If the self literally ceased to be distinct, there could be no meaningful subject to whom purity, attainment, enjoyment, or likeness is predicated.
+
+The author then takes up a grammatical point concerning the sequence of Upaniṣadic sentences. Where one sentence says that the liberated one reaches Brahman and another says that he “becomes Brahman,” the latter explains the quality of the attained state; it cannot cancel the relational structure established by the former.
+
+The Maitreyi dialogue is again important. Yājñavalkya does not teach that love for husband, wife, sons, wealth, gods, worlds, and beings is directed toward an egoistic individual self. Rather, all these are ultimately dear because the Supreme Self is their inner Self and final good. Accordingly, the instruction to hear, reflect upon, and meditate upon the Self culminates in knowledge of the inner ruler.
+
+The author also discusses the word **नेति नेति** (“not this, not this”), anticipating the next section. The double negation does not deny Brahman’s existence or qualities. It denies that Brahman is exhausted by the previously enumerated finite modes and material characteristics. The same Upaniṣad immediately continues with positive descriptions, making nihilistic interpretation impossible.
+
+**Scan page 49**
+
+The topic shifts to **prāṇa** passages and the way contextual marks determine whether the word denotes ordinary vital breath, the individual self, or the Supreme Lord.
+
+The Chāndogya sentence is recalled:
+
+> प्राणो वा आशाया भूयान् ।
+>
+> “Prāṇa is greater than hope.”
+
+In the Nārada-Sanatkumāra dialogue, prāṇa is praised as sustaining life and as the center around which the functions of the embodied being operate. Yet the teaching does not stop there; it proceeds to truth and ultimately to the Infinite. Hence the prāṇa praised at that stage cannot simply be identified with the absolute highest Brahman on the basis of isolated praise.
+
+Other texts, however, use **prāṇa** in a higher sense for Brahman because Brahman is the life of all lives and the support of the vital functions. The author therefore insists on contextual discrimination.
+
+A Vedic sentence is cited:
+
+> सत्यं ज्ञानमनन्तं ब्रह्म ।
+>
+> “Brahman is reality, knowledge, and infinity.”
+
+The text’s purpose is to establish the unique nature of Brahman as free from all limitation. When a term such as prāṇa appears in a section whose opening, conclusion, attributes, and fruits belong only to such Brahman, prāṇa must be understood as a name of Brahman through the attribute of being the universal life-principle.
+
+The author then discusses the relation of the individual soul to prāṇa. The jīva is the conscious subject; the vital breaths are instruments associated with the body. At death the vital functions accompany the departing soul according to scripture, which itself proves their distinction.
+
+A passage is recalled in which the senses dispute their superiority and discover the pre-eminence of prāṇa when their functions cease as prāṇa prepares to depart. The intended teaching is the functional primacy of vital breath within embodied life, not the identity of the breath with the conscious self or the Supreme Lord in every context.
+
+The page closes by returning to the hermeneutic principle that one word may have different referents according to context, and that the highest sense must be established by decisive marks such as unique attributes, promised fruit, and the beginning and end of the section.
+
+**Scan page 50**
+
+The author now treats the Bṛhadāraṇyaka expression **नेति नेति** and rejects the claim that it negates every positive determination of Brahman.
+
+The text reads:
+
+> अथात आदेशो नेति नेति ।
+>
+> “Now, therefore, the instruction is: ‘not this, not this.’”
+
+The negation is directed against the limitation of Brahman to the particular forms, gross or subtle, described immediately before. It says that Brahman is not merely this much, not exhausted by any finite enumeration. It does not mean that Brahman is devoid of all attributes, for the same context proceeds to speak of Brahman as truth of truth, imperishable, ruler, and the inner Self.
+
+The author cites:
+
+> सत्यस्य सत्यम् ।
+>
+> “The Truth of truth.”
+
+The vital powers and individual selves possess derivative reality; Brahman is their underlying and governing reality. Thus **नेति नेति** removes limiting conceptions while preserving and indeed requiring Brahman’s auspicious nature.
+
+He then distinguishes between rejection of material qualities and rejection of all qualities whatsoever. Scripture denies hunger, thirst, grief, delusion, old age, death, and similar defects from Brahman. From this one may not infer the absence of knowledge, bliss, power, sovereignty, compassion, or other perfections. Negation is specific to defects or limitations.
+
+The author notes that the Upaniṣads frequently employ a pair of methods: first they deny inappropriate predicates, then they positively reveal Brahman through distinctive characteristics. A doctrine of utterly qualityless Brahman would render both methods purposeless, since even the cognition “Brahman is qualityless” would itself posit a distinguishing character.
+
+The page returns briefly to “becoming Brahman.” The liberated soul, free from all karmic defects, comes to possess a purity and expansion of knowledge resembling Brahman; hence the language of becoming. But it never acquires the Lord’s unique status as the cause and ruler of all.
+
+**Scan page 51**
+
+The author resumes the interpretation of **तत्त्वमसि** through the Śvetaketu dialogue. Uddālaka’s instruction begins from the question whether Śvetaketu has learned that teaching by which the unheard becomes heard and the unknown known. The entire section is therefore governed by the doctrine of one material and efficient cause whose effects are real dependent modes.
+
+The great sentence is repeatedly uttered:
+
+> स य एषोऽणिमैतदात्म्यमिदं सर्वं तत्सत्यं स आत्मा तत्त्वमसि श्वेतकेतो ।
+>
+> “That subtle [Being]—all this has That as its Self. That is the Real. That is the Self. You are that, O Śvetaketu.”
+
+The author explains the syntax through the body-Self relation. “All this has That as its Self” is itself the interpretive key. The universe, including Śvetaketu, is the body or mode of Sat/Brahman; Brahman is its inner Self. Therefore “you are that” means: you, whose inner Self is Brahman and who exist as a mode of Brahman, are inseparably related to that Brahman. It does not mean that Śvetaketu, as an individual finite self, is the world-cause in every respect.
+
+The author emphasizes the repeated expression **एतदात्म्यमिदं सर्वम्**—“all this has That as its Self.” This makes a relation of dependence explicit and blocks a reading based on pure numerical identity. The demonstrative “that” reaches the Supreme cause taught at the beginning:
+
+> सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम् ।
+>
+> “In the beginning, dear one, this [universe] was Being alone, one without a second.”
+
+“One without a second” means there was no independent second cause or rival principle. It does not deny the causal power, qualities, or later real modes of Brahman.
+
+The famous examples of salt dissolved in water, the tree that lives while pervaded by the living self, and the man led blindfolded away from Gandhāra are taken as illustrations of an existing reality that may not be perceptible to the senses. Their purpose is not to teach the unreality of plurality but the subtle dependence of the individual and world upon the unseen inner Self.
+
+The page further cites the example of the seed of the banyan: the subtle causal principle is unseen yet produces the vast tree. Likewise Sat is not non-being; it is the real, intelligent cause from which the manifold universe issues.
+
+**Scan page 52**
+
+The discussion turns to passages describing death and liberation, especially the statement:
+
+> न तस्य प्राणा उत्क्रामन्ति ब्रह्मैव सन् ब्रह्माप्येति ।
+>
+> “His vital powers do not depart [in the ordinary manner]; being Brahman-like, he attains Brahman.”
+
+The author rejects the reading that the individual self is annihilated or becomes numerically identical with Brahman. The second expression, **ब्रह्माप्येति**—“he attains Brahman”—retains an attainer and an attained. Accordingly **ब्रह्मैव सन्** must describe the state of likeness and freedom from limiting karmic conditions in which that attainment occurs.
+
+Another famous text is cited:
+
+> यदा सर्वे प्रमुच्यन्ते कामा येऽस्य हृदि श्रिताः । अथ मर्त्योऽमृतो भवत्यत्र ब्रह्म समश्नुते ॥
+>
+> “When all the desires lodged in his heart are completely released, then the mortal becomes immortal; here he attains Brahman.”
+
+Again immortality means freedom from death-producing karma and embodiment. It does not mean that the conscious subject disappears. The verse expressly says that the same one who was previously mortal becomes immortal and attains Brahman.
+
+The author then discusses the sense of “departure.” Ordinary bound souls depart from the body accompanied by the subtle body and vital powers. In the case of one who is finally liberated, the karmic process producing another embodiment no longer operates. This is the force of the negation that the prāṇas “do not depart” as they do for one destined to rebirth.
+
+The page also addresses the phrase **अविभागेन दृष्टत्वात्** and similar sūtra-language. Non-separation in the liberated state means complete inseparability and communion with Brahman, not the destruction of the self’s identity. A body is inseparable from its self while remaining distinct as a mode; the same conceptual pattern explains the liberated soul’s dependence.
+
+A grammatical discussion of masculine and neuter forms is used to show that terms for Brahman may shift according to whether the text emphasizes the substantive Brahman or a qualifying expression. Such grammatical variation cannot establish ontological identity of jīva and Brahman.
+
+**Scan page 53**
+
+The author now analyzes expressions concerning the **kalās**, the constituent powers associated with embodied existence, and their “merging” at death or liberation. When scripture says that the kalās go to their respective deities or causes, it is describing the dissolution of the material and instrumental complex, not the destruction of the conscious jīva.
+
+A relevant mantra is recalled:
+
+> गताः कलाः पञ्चदश प्रतिष्ठा देवाश्च सर्वे प्रतिदेवतासु ।
+>
+> “The fifteen constituent powers return to their respective foundations, and the deities [of the faculties] to their corresponding deities.”
+
+The liberated self, by contrast, remains a conscious subject and attains the Supreme Person. The author cites a passage to this effect:
+
+> पुरुषश्चास्य परेऽव्यये सर्वे एकीभवन्ति ।
+>
+> “[The constituent powers] become integrated in the imperishable Supreme, while the person attains that Supreme.”
+
+[The exact wording of this citation is partially obscured in the scan; the translation follows the visible sense.]
+
+The text then returns to the river-ocean analogy. Just as rivers abandon names associated with particular channels when they reach the ocean, the liberated souls abandon names and conditions produced by karma—deva, human, brāhmaṇa, kṣatriya, and so on. The analogy does not require that the conscious entities themselves cease to exist.
+
+The author explicitly distinguishes **name-removal** from **substance-destruction**. The former is repeatedly observed even in ordinary life when an object changes state or social designation while continuing to exist. Therefore scriptural language about loss of name and form can naturally denote the cessation of karmically conditioned designations.
+
+He further argues that the promised experience of Brahman, the liberated self’s knowledge, and scriptural descriptions of movement to the supreme abode all presuppose persistence of the experiencer. If the experiencer were extinguished, no one would remain to receive the fruit announced by scripture.
+
+**Scan page 54**
+
+The author returns to the formula **“becomes Brahman”** and to the claim that it allegedly proves absolute identity. He answers by placing the phrase alongside the wider body of statements concerning attainment, vision, enjoyment, and service of Brahman.
+
+The text is cited:
+
+> ब्रह्म वेद ब्रह्मैव भवति ।
+>
+> “He who knows Brahman becomes Brahman.”
+
+Its sense is governed by the result taught elsewhere—freedom from evil and attainment of the Supreme. The author compares ordinary usages in which one is said to “become” something by acquiring its condition or qualities. Thus the liberated self becomes “Brahman-like,” not the universal cause.
+
+The Taittirīya declaration is invoked:
+
+> ब्रह्मविदाप्नोति परम् ।
+>
+> “The knower of Brahman attains the Supreme.”
+
+The verb **आप्नोति** (“attains”) unmistakably preserves a relation between the knower and the Supreme attained. Since the same Vedic tradition uses both expressions, “becomes Brahman” must be harmonized with “attains the Supreme,” not used to negate it.
+
+The author also cites the creation teaching:
+
+> यतो वा इमानि भूतानि जायन्ते, येन जातानि जीवन्ति, यत्प्रयन्त्यभिसंविशन्ति ।
+>
+> “That from which these beings are born, by which, once born, they live, and into which they enter at departure.”
+
+The Brahman defined as the universal source, sustainer, and final ground possesses functions not attributable to an individual jīva. The liberated soul never becomes the creator of all beings; hence it cannot become Brahman in the sense of identity of nature and office in every respect.
+
+The page then argues that scripture’s negation of difference in certain contexts is a negation of separateness and independence. The whole universe is inseparable from Brahman as His body. When this dependence is fully known, there is no cognition of anything as existing outside Him; yet the internal differentiation of His modes remains real.
+
+**Scan page 55**
+
+The author now integrates the preceding discussion with the doctrine of karma, meditation, and liberation. Scriptural statements regarding the exhaustion of karmas are brought forward:
+
+> क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे ।
+>
+> “His karmas are destroyed when that Supreme, both higher and lower [as their ground], is seen.”
+
+And:
+
+> भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः । क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे ॥
+>
+> “The knot of the heart is broken, all doubts are cut, and his karmas are destroyed when the Supreme is seen.”
+
+Knowledge does not destroy the intrinsic individuality of the knower; it destroys ignorance, doubt, and karmic bondage. This distinction is essential for understanding liberation.
+
+The author then discusses the Upaniṣadic imagery of rivers:
+
+> यथा नद्यः स्यन्दमानाः समुद्रेऽस्तं गच्छन्ति नामरूपे विहाय ।
+>
+> “As flowing rivers reach their end in the ocean, abandoning name and form.”
+
+The abandonment of name and form signifies the cessation of karmically produced distinctions. It does not mean the annihilation of the self, just as the water does not become sheer non-being. Scripture elsewhere explicitly speaks of the liberated person’s attainment and experience of the Supreme.
+
+Meditation is next connected with this liberation. A text describing concentration is cited:
+
+> ध्यायतो विषयान् ... [reading partly obscured]
+>
+> “[For one who meditates with one-pointed concentration ...]”
+
+The doctrinal point is that meditation has continuity: the same self practices, gains knowledge, exhausts karma, dies, and attains the promised fruit. Any theory denying numerical continuity of the self would make the prescribed discipline futile.
+
+The author addresses the division of karma into accumulated, fructifying, and future-producing forms. Knowledge and devotion destroy karmas incompatible with liberation; the already-fructifying body continues until its allotted course is completed, after which no new body arises. This explains how a knower may continue to live after realization without contradicting the declaration that his karmas are destroyed.
+
+The page further states that the manifestation of the self’s qualities in liberation is not the production of new qualities. Knowledge and bliss belong to the self intrinsically but are obscured or contracted by karma. Liberation removes the obstruction. Thus the liberated condition is a revelation of what the self truly is, under the eternal sovereignty of the Supreme Lord.
+
+**Scan page 56**
+
+The author distinguishes **vividiṣā**—the desire to know Brahman—from the final knowledge itself and explains the place of Vedic study, sacrifice, gifts, austerity, and meditation in producing or supporting that desire. These disciplines do not manufacture liberation as an external result; rather, they purify the mind, remove obstacles, and prepare the aspirant for direct knowledge and sustained contemplation of Brahman.
+
+The Bṛhadāraṇyaka passage is cited:
+
+> तमेवं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसानाशकेन ।
+>
+> “The Brāhmaṇas seek to know Him through recitation and study of the Veda, through sacrifice, through giving, through austerity, and through disciplined restraint.”
+
+The object of this desire to know is not the finite jīva taken in isolation, for the context subsequently describes the great unborn Self who dwells in the heart and is the ruler of all.
+
+The text therefore cites:
+
+> स वा एष महानज आत्मा योऽयं विज्ञानमयः प्राणेषु य एषोऽन्तर्हृदय आकाशस्तस्मिन् शेते सर्वस्य वशी सर्वस्येशानः सर्वस्याधिपतिः ।
+>
+> “This indeed is the great unborn Self, this consciousness-filled Self among the vital powers, who lies in the ether within the heart; He is the controller of all, the ruler of all, the overlord of all.”
+
+These predicates—controller of all, ruler of all, overlord of all—belong to the Supreme Self and cannot be transferred to an individual soul. Accordingly, the “Self” to be sought through Vedic study and meditation is the Lord who has the individual self as His body.
+
+The author also appeals to the wording **कतम आत्मा?**—“Which is the Self?”—and the answer identifying the consciousness-filled principle within, but argues that the full contextual description must be retained. The immediate reference to the jīva is completed by the description of its inner ruler. Thus, as elsewhere, the word “self” can ascend from the embodied individual to the Supreme Self who is its Self.
+
+A distinction is then made between knowledge of the jīva’s own nature and knowledge of Brahman. Self-knowledge removes false identification with body and senses; knowledge of Brahman reveals the jīva’s eternal dependence upon the Lord and becomes the basis for the highest meditation. The two are therefore ordered, not mutually exclusive.
+
+The page closes by explaining that the destruction of karmic bondage and the manifestation of the self’s knowledge occur through the grace and realization of the Supreme. Statements such as “the knot of the heart is cut” are not about the disappearance of the self but about the disappearance of ignorance and karma.
+
+**Scan page 57**
+
+The author continues with the relation between knowledge, meditation, and the exhaustion of karma. Liberation is not achieved by mere verbal cognition; scriptural knowledge must become stable, repeated contemplation, supported by a purified life and culminating in the Lord’s grace.
+
+The word **विविदिषा** is analyzed as a desire for direct knowledge. The mere wish “I want to know” is obviously not liberation, and therefore the Vedic acts connected with vividiṣā are auxiliary means that produce fitness for knowledge. The author distinguishes this from **विद्या** in the mature sense—steady contemplation of Brahman characterized by remembrance as continuous as a stream of oil.
+
+The statement is recalled:
+
+> आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः ।
+>
+> “The Self is to be seen, heard about, reflected upon, and meditated upon.”
+
+The sequence itself shows stages: hearing produces correct knowledge of the teaching; reflection removes doubts; sustained meditation removes habitual contrary tendencies and fixes the mind on Brahman.
+
+The author then explains why Vedic ritual remains relevant prior to final realization. Actions performed in the proper spirit contribute to purification and to the destruction or weakening of obstructive karma. Yet no finite action can by itself produce the eternal Brahman as a created result. Brahman is ever existent; the fruit is the removal of obstacles to apprehension and attainment.
+
+The doctrine that the same individual reaps the fruit of his own action is again essential. If the performer at the time of sacrifice and the meditator or enjoyer at the time of fruition were not numerically the same self, Vedic injunctions concerning deferred results would be unintelligible.
+
+The author also addresses the statement **एवं पश्यन्नेतत्कर्म** and similar passages in which knowledge is spoken of together with works. The conjunction does not mean that liberation is a composite product manufactured jointly by knowledge and ritual. Rather, ritual purifies and supports the rise of the knowledge/meditation that is the immediate spiritual means, while the Lord remains the final bestower of liberation.
+
+**Scan page 58**
+
+This page takes up the phrase **तत्त्वमसि** again and argues that neither its syntax nor the broader Upaniṣadic context can support absolute identity between the finite jīva and Brahman.
+
+The author first invokes a traditional discipline of study:
+
+> स्वाध्यायोऽध्येतव्यः ।
+>
+> “One’s Vedic recitation is to be studied.”
+
+The point is hermeneutical: Vedic sentences must be understood within the discipline of the whole revelation, not isolated from passages that describe Brahman as omniscient, all-ruling, free from evil, and the cause of the universe.
+
+The Śvetaketu passage is therefore read together with:
+
+> सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम् ।
+>
+> “Being alone, dear one, was this in the beginning—one without a second.”
+
+and:
+
+> तदैक्षत बहु स्यां प्रजायेयेति ।
+>
+> “It willed: ‘May I become many; may I be born forth.’”
+
+The agent who wills to become many is the omniscient cause. The finite jīva, under bondage, does not possess such universal creative will. Therefore when Śvetaketu is told “you are that,” the intended relation must be one that allows Brahman to remain the universal cause while Śvetaketu remains a dependent mode.
+
+The author notes that the pronouns and demonstratives in the section repeatedly refer back to the causal Sat, and that the recurring phrase **एतदात्म्यमिदं सर्वम्** expressly establishes the world’s possession of that Sat as its Self. Identity-language is therefore mediated by the body-Self relation.
+
+He also considers expressions of mutual pervasion. Brahman is present in the self as inner ruler; the self exists in Brahman as a body or mode. Because of this inseparability, words belonging to one member may, in suitable context, reach the other, just as a word for a body can refer to the embodied person.
+
+The page then turns to the question of **space (ākāśa)** and other terms used for Brahman. A word ordinarily denoting an element can denote Brahman when accompanied by marks such as being the source of all, free from limitation, and the final refuge. Thus lexical meaning is always controlled by context.
+
+**Scan page 59**
+
+The author continues the discussion of words such as **ākāśa**, **name**, and **form**, showing that Upaniṣadic words often have a primary mundane sense and a higher Brahman-denoting sense. The intended sense must be fixed by the attributes stated in the passage.
+
+A key declaration concerning name and form is cited:
+
+> आकाशो ह वै नाम नामरूपयोर्निर्वहिता ते यदन्तरा तद्ब्रह्म तदमृतं स आत्मा ।
+>
+> “That which is called ‘ākāśa’ is the bearer or director of name and form. That which is within them is Brahman; that is the immortal; that is the Self.”
+
+Here **ākāśa** cannot be merely the physical element, because it is said to direct name and form and is identified with the immortal Brahman. Context raises the word to denote the Supreme.
+
+The author draws attention to the phrase **नामरूपयोर्निर्वहिता**—“the one who carries out or administers name and form.” The administrator is distinct from the names and forms administered. This again supports the doctrine of a Supreme Self who manifests and orders real names and forms rather than an impersonal consciousness in which they are merely unreal appearances.
+
+The Bṛhadāraṇyaka statement is also recalled:
+
+> सत्यस्य सत्यम् ।
+>
+> “The Truth of truth.”
+
+The individual selves and vital powers are real in a dependent sense; Brahman is their deeper truth because they exist, act, and endure only through Him.
+
+The page then discusses **अन्तर्यामित्व**. To be the inner ruler is not merely to be spatially inside something. It means to sustain, own, know, and govern an entity from within while remaining its distinct Self. This relation is the metaphysical ground for the Upaniṣadic usage in which the universe is both different from and inseparable from Brahman.
+
+The author also warns against treating every negation in scripture as absolute. Terms such as “not this” reject limiting material conceptions; they do not negate the auspicious attributes positively revealed elsewhere.
+
+**Scan page 60**
+
+The author now emphasizes that scriptural declarations of the Lord’s universality do not obliterate the reality of the many. Rather, they establish that all plurality exists as His body and under His control.
+
+A universal statement is invoked to the effect that Brahman is the Self of all beings. The sense is that no entity is outside His rule or support. All beings are modes of the one Brahman, and therefore a single substantive can be spoken of through its manifold embodied forms.
+
+The text also employs passages such as:
+
+> सर्वं खल्विदं ब्रह्म ।
+>
+> “All this indeed is Brahman.”
+
+This does not mean that each finite object is independently identical with the whole of Brahman. It means that all this is inseparably related to Brahman as His body, supported and pervaded by Him.
+
+The author discusses the Upaniṣadic description of the Lord as having auspicious qualities and as beyond sin. He argues that a doctrine of absolute qualitylessness is inconsistent with the repeated positive teaching of omniscience, truth, knowledge, bliss, lordship, and compassion.
+
+A crucial distinction is introduced between **sāmānādhikaraṇya** (co-reference or apposition) and absolute identity. Two words may refer to one qualified whole while contributing distinct aspects. For example, “blue lotus” has two terms referring to one object while expressing substance and quality. Similarly, “that” and “you” can co-refer to the one Brahman-qualified reality through different modes without erasing the difference between Brahman and jīva.
+
+The page further states that co-reference depends on a genuine relation between the meanings; it is not a license to discard whichever meaning causes difficulty. The proper relation supplied by scripture is the body-Self relation.
+
+Finally, the author returns to liberation: the jīva’s defects are removed and its knowledge expands, but the Lord’s exclusive qualities remain exclusive. Equality in certain experienced qualities does not imply equality in universal sovereignty.
+
+**Scan page 61**
+
+The author develops the doctrine of **sāmānādhikaraṇya** more formally. Co-reference can occur in several ways, and not every case implies the simple identity of the dictionary meanings of the words involved. In qualified predication, distinct semantic contributions converge upon one qualified object. This is the model required for Vedāntic statements in which terms denoting the universe, the individual self, and Brahman occur in apposition.
+
+Thus a statement such as:
+
+> सर्वं खल्विदं ब्रह्म ।
+>
+> “All this indeed is Brahman.”
+
+is interpreted as “all this, having Brahman as its Self, is Brahman’s body and therefore is denotable through Brahman.” The effect is not to turn every finite entity into the whole of Brahman or to dissolve their specific natures.
+
+The author remarks that ordinary language itself supplies parallels: words for a body, a person, a quality, or a qualified bearer may be brought into co-reference because of an inseparable relation. In the Vedāntic case the relation is not accidental but ontological: sentient and insentient entities form the body of Brahman.
+
+A Mahābhārata-style formulation is cited to express the universal bodyhood of all beings:
+
+> अव्यक्तशरीरिणो नित्यं सर्वभूतशरीरिणः ।
+>
+> “He whose body includes the unmanifest, who eternally has all beings as His body.”
+
+[The exact wording in the scan is partly obscured; this translation follows the visible sense.]
+
+The author then turns from semantic analysis to liberation. If the individual self were simply identical with Brahman, scriptural instruction to the jīva would become incoherent: Brahman would be both the ignorant student and the omniscient teacher, both bound and eternally free. The body-Self doctrine avoids these contradictions while preserving the Upaniṣadic declarations of unity.
+
+The page also resumes discussion of works and knowledge. Works done before mature knowledge purify; certain works may continue as prescribed conduct even for a knower, but the fruit of liberation arises through Brahman-realization and divine grace. The author rejects the idea that ritual and knowledge are two coequal productive causes of mokṣa.
+
+**Scan page 62**
+
+The author takes up the Pūrvamīmāṃsā background to Vedic action and asks how Vedānta, while accepting the authority of ritual injunctions, establishes a distinct inquiry into Brahman. The distinction rests on the difference of subject matter and fruit. Dharma-inquiry concerns acts to be performed and their unseen results; Brahman-inquiry concerns an already existent reality whose knowledge culminates in liberation.
+
+The question is framed through the contrast between injunctions such as:
+
+> स्वर्गकामो यजेत ।
+>
+> “One who desires heaven should sacrifice.”
+
+and Upaniṣadic sentences that reveal Brahman rather than command the production of a new object.
+
+The author explains that even where words of injunction occur in Vedānta—“the Self is to be seen,” “is to be meditated upon,” and so forth—the object Brahman is not produced by the act. The injunction governs the aspirant’s mental discipline; the content of Brahman is established by revelatory sentences.
+
+The well-known expression is recalled:
+
+> वेदान्तविज्ञानसुनिश्चितार्थाः ।
+>
+> “Those who have ascertained the meaning through the knowledge of the Vedānta.”
+
+Such knowledge differs from knowledge of a ritual subsidiary because its object is the supreme existent reality and because its result is freedom from saṃsāra.
+
+The author notes that the first Brahma-sūtra’s **अथातो ब्रह्मजिज्ञासा** presupposes prior discrimination of permanent and impermanent fruits and a maturity produced by scripturally ordered life. The word “therefore” points to spiritual eligibility, not to a mechanical causal sequence in which ritual directly produces Brahman-knowledge.
+
+He also rejects the claim that all Vedic sentences are meaningful only insofar as they lead to action. Descriptive sentences are indispensable for specifying agents, deities, materials, and results even within ritual sections. Much more so in the Upaniṣads, sentences whose function is to reveal an already existent Brahman have independent authority.
+
+**Scan page 63**
+
+The author continues the transition from karmakāṇḍa to Brahmavidyā. Ritual inquiry establishes the structure of duty, but it cannot by itself answer the questions “Who is the conscious agent?”, “What is the self distinct from the body?”, and “What is the Supreme Self who governs the agent and the world?” These belong to Vedānta.
+
+A central issue is the meaning of **śarīra** (“body”). The body is defined not merely by a particular material composition but by its dependence upon a conscious self: it is that which is supported, controlled, and used for the purposes of the self. On this broader definition, the universe can properly be called the body of Brahman.
+
+The author distinguishes the ordinary physical body of the jīva from the universal body of the Lord. The physical body is a karmically produced instrument that is born and dies. Brahman’s possession of the universe as body is not karmic, involuntary, or defect-producing; it is eternal sovereignty and control.
+
+A scriptural principle is invoked:
+
+> यस्य आत्मा शरीरम् ।
+>
+> “For whom the self is the body.”
+
+This Antaryāmin language extends bodyhood beyond gross matter and shows that a conscious jīva itself can be the body of the Supreme Self. Therefore the definition of body cannot be restricted to flesh and bone.
+
+The page then takes up objections from ordinary usage. We normally say “my body” and distinguish “I” from it; likewise Brahman is distinct from the universe even though the universe is His body. Bodyhood thus entails distinction together with inseparable dependence.
+
+The author additionally observes that scriptural descriptions of the jīva’s departure, travel, return, and liberation are impossible if the jīva is simply the gross body. Consciousness belongs to the enduring self, while body, senses, and vital functions are instruments.
+
+**Scan page 64**
+
+The body-Self doctrine is refined further. A body is “body” because it exists for the sake of the self, is sustained by it, controlled by it, and forms a mode through which the self can be designated. This definition accommodates gross bodies, subtle bodies, and the entire universe in relation to Brahman.
+
+The author emphasizes that Brahman’s relation to His body is free from every defect associated with embodied jīvas. A finite jīva is affected by karma through its body because its embodiment is karmically imposed. Brahman has no karma and is never constrained by the universe; the universe is completely under His control.
+
+The statement **तत्त्वमसि** is again interpreted through this ontology. Since the jīva is Brahman’s body, a word denoting the jīva can, through the inseparable relation, denote the Brahman qualified by that jīva. The sentence then teaches that the inner Self of the “you” is the very Brahman introduced as the cause of the universe.
+
+The author rejects the objection that this introduces secondary or figurative usage. Body-Self co-reference is a recognized primary mode of reference: when one points to a person through the body, the reference is direct because the body belongs inseparably to the person as an embodied whole.
+
+He next turns to Upaniṣadic descriptions of Brahman as free from faults:
+
+> अपहतपाप्मा विजरो विमृत्युर्विशोको विजिघत्सोऽपिपासः सत्यकामः सत्यसङ्कल्पः ।
+>
+> “Free from evil, free from old age, free from death, free from sorrow, free from hunger, free from thirst, whose desires are true, whose resolves are true.”
+
+This text proves both negative and positive attributes. The first group denies defects; the second affirms real perfections. It therefore directly opposes the claim that all qualities are ultimately unreal.
+
+The author also observes that liberation gives the jīva freedom from the first group of defects and a participation in certain positive excellences, yet not the Lord’s unique universal sovereignty. Similarity does not erase the distinction between original source and dependent participant.
+
+**Scan page 65**
+
+The discussion centers on Brahman’s auspicious qualities and on the proper interpretation of statements that seem to deny qualities. The author argues that words such as **निर्गुण** negate material, painful, or limiting qualities; they do not negate knowledge, bliss, truth, purity, lordship, and other perfections.
+
+This is supported by passages describing the Lord as endowed with unsurpassed qualities and by the repeated teaching of **apahatapāpmatva**—absolute freedom from evil. A being devoid of every quality could not meaningfully be called free from evil, omniscient, true in resolve, or the object of loving meditation.
+
+The Chāndogya list is again central:
+
+> अपहतपाप्मा विजरो विमृत्युर्विशोको विजिघत्सोऽपिपासः सत्यकामः सत्यसङ्कल्पः ।
+>
+> “Free from evil, ageless, deathless, sorrowless, without hunger or thirst, whose desires are true, whose resolve is true.”
+
+The author explains that negative predicates remove only imperfections, whereas **सत्यकाम** and **सत्यसङ्कल्प** affirm positive capacities. The same hermeneutic rule must therefore be applied to terms like “without qualities.”
+
+A passage concerning the supreme ether/abode is invoked:
+
+> परमे व्योमन् ।
+>
+> “In the supreme ether [the highest abode].”
+
+The Lord who is realized there is not an abstract negation but the Supreme Person possessed of bliss and auspicious qualities, eternally enjoyed by the liberated selves.
+
+The page returns to the doctrine that words for the jīva can reach Brahman through the body-Self relation and that words for Brahman can include His modes. This explains both unity-language and difference-language without forcing either set of texts to be figurative or false.
+
+Finally, the author stresses that scriptural interpretation must preserve all passages: those teaching unity, those teaching difference, those describing divine qualities, those prescribing meditation, and those promising attainment. The qualified-nondual body-Self account is presented as the single framework in which all these strands retain their direct force.
+
+**Scan page 66**
+
+The author turns to the Brahma-sūtra discussion of whether Brahman can be affected by the defects of the bodies and places in which He dwells. The conclusion is that no defect accrues to the Supreme merely because He is present in impure or painful bodies. His indwelling is a relation of sovereignty and support, not a karmically imposed embodiment like that of the jīva.
+
+The relevant sūtra is invoked in substance:
+
+> न स्थानतोऽपि परस्योभयलिङ्गं सर्वत्र हि ।
+>
+> “Not even because of [His presence in] places does the Supreme acquire [their defects]; for everywhere [scripture teaches His twofold marks].”
+
+[The scan’s sūtra-text is partly abbreviated in the running prose; the translation gives the standard sense being discussed.]
+
+Just as the sun may be reflected in pure or impure water without itself becoming pure or impure through the reflecting medium, the Lord remains untouched by the defects of the bodies that constitute His modes. The analogy, however, is limited: Brahman’s relation to the world is not merely an unreal reflection; it is real indwelling and control.
+
+The author contrasts the Lord with the embodied jīva. The jīva’s body is determined by karma, and pleasure and pain are experienced through that karmic connection. The Lord’s relation to all bodies is not karmic and produces no bondage. Hence the fact that sentient and insentient entities are His body does not introduce sorrow, ignorance, or impurity into Brahman.
+
+A scriptural description of the Lord as both immanent and transcendent is used: He is within all beings yet remains beyond them, ruling them without being ruled. This is the precise sense in which He is **sarvāntaryāmin**.
+
+The author also recalls the Brahma-sūtra discussion comparing the Lord’s presence to reflected light and to space. The purpose of such analogies is only to remove the imagined defect of contact; they do not reduce the world to illusion.
+
+The page further explains that the words **सर्वं खल्विदं ब्रह्म** and similar universal statements are compatible with this doctrine. Everything is Brahman’s body; therefore Brahman is present everywhere. Yet the defects of each finite mode remain limited to that mode.
+
+**Scan page 67**
+
+The author returns to **name-and-form differentiation** and asks: who performs it? Scripture attributes the act to the Supreme Lord. Therefore the differentiation cannot be an error produced only in the mind of an ignorant individual.
+
+The Chāndogya declaration is again central:
+
+> अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणि ।
+>
+> “Entering through this living self as Myself, I shall differentiate name and form.”
+
+The subject of **व्याकरवाणि**—“I shall differentiate”—is the omniscient causal Brahman introduced earlier. Thus the Lord is both the material ground of the world and its intelligent determiner.
+
+The author connects this with the Brahma-sūtra:
+
+> प्रकृतिश्च प्रतिज्ञादृष्टान्तानुपरोधात् ।
+>
+> “And [Brahman is] the material cause also, because this does not conflict with the promise and the illustration.”
+
+The “promise” is that by knowing one the many become known; the “illustration” is the lump of clay. Both require Brahman to be the material cause, not merely an external maker.
+
+At the same time Brahman does not transform by losing His essential nature. Sentient and insentient entities constitute His modes; their transformations occur within the body that belongs to Him, while He remains in His essential perfection. This is a real **pariṇāma** of His modes, not a destructive alteration of Brahman’s svarūpa.
+
+The author again cites the text concerning ākāśa and name-form:
+
+> आकाशो ह वै नाम नामरूपयोर्निर्वहिता ते यदन्तरा तद्ब्रह्म तदमृतं स आत्मा ।
+>
+> “That called ākāśa is the administrator of name and form; that which is within them is Brahman, the immortal, the Self.”
+
+This shows a conscious administrator of name and form and thus supports an intelligent cause.
+
+The page also explains that knowledge of Brahman includes knowledge of the world in the manner in which knowledge of a qualified whole includes its modes. It does not mean that every detailed empirical fact is automatically presented to a beginner; rather, the ontological truth of all entities as Brahman’s modes becomes known.
+
+**Scan page 68**
+
+The author now treats the denial-texts, especially **नेति नेति**, together with the causal teaching. The aim is to show that negation does not remove Brahman’s causal relation, form of auspicious attributes, or real modes.
+
+A passage from the Bṛhadāraṇyaka is used:
+
+> नेति नेति ।
+>
+> “Not this, not this.”
+
+The repeated negation excludes every attempt to delimit Brahman by one finite description. It does not negate the reality of Brahman or the qualities established by other authoritative sentences.
+
+The author makes a grammatical observation: in a sentence like “not this,” the negation presupposes a subject about which a particular predicate is being denied. It cannot function as a universal eraser destroying the subject itself and every possible predicate.
+
+He then invokes the celebrated description:
+
+> अस्थूलमनण्वह्रस्वमदीर्घमलोहितमस्नेहमच्छायमतमोऽवाय्वनाकाशम् ...
+>
+> “Not gross, not atomic [in the material sense], not short, not long, not red, not viscous, without shadow, without darkness, not air, not physical ether ...”
+
+These predicates deny material characteristics. The same passage proceeds to call the imperishable the seer that is not seen, the hearer that is not heard, and the knower that is not known as an object. Thus consciousness and subjecthood remain positively affirmed.
+
+The author also cites:
+
+> एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठतः ।
+>
+> “Under the governance of this Imperishable, O Gārgī, the sun and moon remain held in their courses.”
+
+Governance is a positive function and presupposes knowledge and power. Hence the “imperishable” is not a blank, qualityless absolute.
+
+The page concludes that negative and positive revelation must be synthesized: Brahman is free from all material limitation and defect while possessing unlimited auspicious attributes.
+
+**Scan page 69**
+
+The discussion of the **Akṣara** passage continues. The author asks whether descriptions such as **अस्थूलम्**, **अनणु**, and so on are merely negations or whether they reveal Brahman positively by excluding limiting categories. He adopts the latter view.
+
+The series is again referred to:
+
+> अस्थूलमनण्वह्रस्वमदीर्घम् ...
+>
+> “Not gross, not material-atomic, not short, not long ...”
+
+The negations remove the characteristics of material bodies, not all intelligible nature. This is confirmed by the same section’s statements that the Imperishable sees, hears, knows, and governs without itself being an object controlled by another.
+
+The author distinguishes two types of negation: **paryudāsa**, where a negative term indirectly establishes an opposite or unrestricted positive sense, and **prasajya-pratiṣedha**, simple denial. Even when a denial is direct, its scope is fixed by the predicate actually negated; it does not extend without warrant to every possible attribute.
+
+The text **अक्षरादपि चोत्तमः** and similar formulations are invoked to distinguish the Supreme Person from lower “imperishable” entities such as primordial matter when context requires. Thus **akṣara** too is context-sensitive.
+
+The author then returns to the phrase **ब्रह्मैव भवति**. Even there, the surrounding passages concerning attaining, seeing, and enjoying Brahman prevent an interpretation of self-annihilation. The liberated jīva becomes Brahman-like through freedom from limiting conditions.
+
+The page ends by connecting this with the doctrine of meditation: the object contemplated must possess a knowable nature and auspicious attributes. A wholly indeterminate absolute could not function as the object of sustained upāsanā taught by scripture.
+
+**Scan page 70**
+
+The author now discusses Vedic passages concerning the apparent plurality of divine names and the unity of the Supreme object of worship. The point is not that all deities are numerically interchangeable in every respect, but that the Supreme Lord—identified in the Vaiṣṇava reading as Nārāyaṇa/Viṣṇu—is the inner Self of the various deities and therefore may be reached by certain names contextually used for them.
+
+A famous Vedic sentence is cited:
+
+> एकं सद् विप्रा बहुधा वदन्ति ।
+>
+> “Reality is one; the sages speak of it in many ways.”
+
+The author reads this through inner rulership: one Supreme Reality is designated through many names because He indwells and governs the deities associated with those names. The sentence does not erase the ontological hierarchy between the Supreme and dependent deities.
+
+Other Vedic passages are adduced to establish Viṣṇu’s supreme station:
+
+> तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः ।
+>
+> “The seers ever behold that supreme station of Viṣṇu.”
+
+and:
+
+> विष्णोर्नु कं वीर्याणि प्रवोचम् ।
+>
+> “I shall proclaim the mighty deeds of Viṣṇu.”
+
+The argument is that when scripture itself identifies a supreme abode and supreme ruler, statements about many divine names should be harmonized through that supremacy rather than flattened into equality of independent ultimate gods.
+
+The author then treats passages in which other deity-names occur in meditations. Depending on context, the immediate deity may be a subordinate object, a body of the Supreme, or a name reaching the inner ruler. The decisive marks are the attributes and fruit stated in the passage.
+
+This is tied to the earlier theory of co-reference: a name of a dependent entity can denote the Supreme qualified by that entity because the dependent is His body. Thus Vedic polyonomy and Vedāntic monotheism are made compatible without denying the reality of the dependent deities.
+
+**Scan page 71**
+
+The author resumes the technical discussion of co-reference and differentiation. Similar grammatical constructions may arise from different semantic relations; therefore grammar alone cannot settle metaphysics without the scriptural teaching of the underlying relation.
+
+Where scripture says that all is Brahman or that the jīva is Brahman, the relation supplied by the Upaniṣads is one of **śarīra-śarīrin**—body and indwelling Self. This relation is sufficient for direct co-reference while preserving difference.
+
+The author warns against a procedure that first assumes absolute identity and then explains away every text of difference as provisional. Such a method is asymmetrical and violates the principle that all authoritative passages must be reconciled. The body-Self theory, he argues, allows both groups to remain direct.
+
+The page also invokes statements such as:
+
+> सर्वं तं परादाद्योऽन्यत्रात्मनः सर्वं वेद ।
+>
+> “Everything abandons him who knows anything as apart from the Self.”
+
+[The wording is partially abbreviated in the scan; the sense is that seeing entities as independent of the Supreme Self is erroneous.]
+
+This does not say that distinctions are unreal; it condemns the cognition of independent separateness. The correct cognition is of distinct modes inseparably belonging to Brahman.
+
+The author further argues that the **jīva’s contraction and expansion of knowledge** are real conditions produced by karma and liberation. Brahman, by contrast, is eternally omniscient. This is another decisive difference that cannot be erased by the great sentences.
+
+Finally, the passage transitions to the opening Brahma-sūtras and the need to determine Brahman as the subject of Vedānta by distinctive marks such as being the origin, sustainer, and end of the universe.
+
+**Scan page 72**
+
+The author discusses the opening Brahma-sūtras and the relation between the self-luminous jīva and Brahman. The jīva is indeed conscious by nature, but its consciousness is finite in manifestation under bondage; therefore self-luminosity alone does not make it the Brahman that is the omniscient cause of the universe.
+
+The first causal definition is recalled:
+
+> जन्माद्यस्य यतः ।
+>
+> “That from which the origin and the rest [sustenance and dissolution] of this [universe proceed].”
+
+The Brahman sought in Vedānta is the being from whom the universe arises, by whom it is sustained, and into whom it returns. These universal causal marks cannot belong to the ordinary individual self.
+
+The author also invokes:
+
+> अथातो ब्रह्मजिज्ञासा ।
+>
+> “Now, therefore, [there is] the inquiry into Brahman.”
+
+The very institution of a separate inquiry into Brahman shows that Brahman is not simply the already familiar empirical ego. The aspirant must learn the Supreme Self distinct from yet inwardly related to the jīva.
+
+The page then discusses meditation. Since liberation is preceded by sustained contemplation, Brahman must be apprehended under definite revelatory attributes. A purely indeterminate object cannot be remembered in a continuous stream or loved as the supreme goal.
+
+The author cites the principle that meditation assumes repeated cognition of one and the same object. Hence continuity of the meditator, definiteness of the object, and real relation between them are all presupposed.
+
+The discussion also distinguishes the liberated jīva’s manifested knowledge from Brahman’s eternal omniscience. The jīva may become free from contraction and enjoy vast knowledge, but universal causal knowledge belongs intrinsically and uniquely to the Lord.
+
+**Scan page 73**
+
+The work reaches its doctrinal conclusion. The author reiterates that the route of the Upaniṣads is neither sheer dualism nor the erasure of all difference, but the teaching of one Brahman qualified by real sentient and insentient modes.
+
+A concluding verse is cited:
+
+> एष पन्थाः ।
+>
+> “This is the path.”
+
+The surrounding verse [partly faint in the scan] praises the path taught by the Veda and by the teachers as leading through knowledge, meditation, and divine grace to the realization of the Supreme Person.
+
+The author summarizes the force of the entire argument: Brahman alone is independent; all selves and matter are real but wholly dependent. The jīva is eternal, conscious, agent and enjoyer under karma, capable of liberation, and forever a mode and servant of the Lord. Matter is real and undergoes transformation. Brahman is the inner Self, material and efficient cause, free from defect, endowed with infinite auspicious qualities, and untouched by the changes of His modes.
+
+The path of liberation therefore consists in true knowledge of these relations, loving meditation on the Supreme, abandonment of contrary identification, performance of duties as auxiliary purification, and final attainment through the Lord’s favor.
+
+The author explicitly rejects any interpretation under which liberation would make the aspirant’s prior effort, devotion, and attainment meaningless by annihilating the very subject who practiced. The liberated one remains and enjoys the Supreme eternally.
+
+A final instruction regarding study is given: the science of Vedānta should be learned through a qualified teacher, with attention to the Bhāṣyas and the traditional line of interpretation, rather than by extracting isolated sentences.
+
+The final prose closes with reverence for the teachers and with the declaration that the preceding reasoning establishes the intended sense of the Upaniṣads and Brahma-sūtras.
+
+**Scan page 74**
+
+The work closes with two benedictory verses. Because several akṣaras in the first two lines of each verse are blurred in the scan, the uncertain readings are explicitly marked rather than silently regularized.
+
+> भाष्ये यस्य निशम्य लक्ष्मणमुनेः कौतूहलाद् भारती  
+> सूत्राणामिदमुत्तमं विवरणं निश्चित्य मानानुगम् ।  
+> वागीशस्य निजप्रियाय निखिलान् वेदान् प्रदातुं क्षमं  
+> मूर्तं स्वेन सदाऽर्चितां समददाद्यस्मै स जीयान्मुनिः ॥  
+>
+> **[Reading partly reconstructed from the scan.]**  
+> Having heard the Bhāṣya of Lakṣmaṇa Muni [Rāmānuja], Bhāratī [Sarasvatī], moved by wonder, recognized it as this unsurpassed exposition of the Sūtras, conforming to valid means of knowledge. To that sage she gave the embodied [deity/form] which she herself had always worshipped, capable of bestowing the entire Veda through Vāgīśa, her beloved. May that sage be ever victorious.
+
+> [वरहयवदनाऽयं ...] व्याससूत्रामृताब्धेः ।  
+> मथनसमुदितास्नायान्तसारामृतेऽस्मिन्  
+> कणमकलयदेतं सन्नतः प्राशमोग्यम् ॥  
+>
+> **[The opening half of this verse is partly illegible; the second half is reconstructed from the visible reading.]**  
+> Having churned the nectar-ocean of Vyāsa's Sūtras, he fashioned this *Kaṇa*—this small portion fit to be savored—within the *Trayyanta-sārāmṛta*, whose substance is the essence that arose from that churning. Bowed down [to the teachers/Lord], he prepared it for the worthy to taste.
+
+The colophon reads:
+
+> इति श्रीलक्ष्मीहयग्रीवदिव्यपादुकासेवक-  
+> श्रीमदभिनवरङ्गनाथब्रह्मतन्त्रपरकालमहादेशिककृतिषु  
+> त्रय्यन्तसारामृते  
+> अष्टमः कणः समाप्तः ॥
+>
+> Thus, among the works of Śrīmad Abhinava Raṅganātha Brahmatantra Parakāla Mahādeśika, servant of the divine sandals of Śrī Lakṣmī-Hayagrīva, the **Eighth Kaṇa** of the *Trayyanta-sārāmṛta* is concluded.
+
+**शुद्धिपत्रम् — Errata**
+
+The remainder of this page, and scan pages 75–76, constitute the printer's **śuddhipatram** (“errata/correction sheet”). Since these are replacement readings rather than continuous prose, the corrected Sanskrit forms are retained rather than artificially translated. Where a form cannot be read with confidence, it is marked **[unclear]**.
+
+| Printed page | Line | Correct reading |
+|---:|---:|---|
+| 2 | 6 | वैलक्षण्यम् |
+| 2 | 12 | [तत्रैकैषणः? — unclear] |
+| 2 | 12 | विद्या |
+| 2 | 22 | काण्डस्य |
+| 2 | 24 | वार्तिके |
+| 3 | 10 | अतोऽयमपि |
+| 3 | 11 | उपनिषदम् |
+| 3 | 11 | [तस्यै तनो? — unclear] |
+| 3 | 15 | ज्येष्ठे |
+| 4 | 20 | इत्याशङ्कितम् |
+| 5 | 25 | ईशावास्यम् |
+| 6 | 16 | अथैषोऽकारः **[reading partly unclear]** |
+| 7 | 1 | एवमुक्तया |
+| 8 | 8 | सर्वविज्ञानहेतुत्वम् |
+| 9 | 2 | मन्त्राविवेश |
+| 9 | 2 | [ततोऽनश्वः? — unclear] |
+| 9 | 10 | भवति |
+| 10 | 8 | श्रोतार्थस्य **[reading partly unclear]** |
+| 10 | 11 | [प्रजज्ञत्… — unclear] |
+| 11 | 3 | द्विकम् |
+| 11 | 17 | [यत्रैवस्य? — unclear] |
+| 11 | 16 | एषोऽहम् |
+| 11 | 17 | मेव च |
+| 12 | 2 | तात्पर्येण |
+| 12 | 7 | [ईक्षणत्वे? — partly unclear] |
+| 12 | 24 | परमार्थविभक्तेन |
+
+**Scan page 75 — Continuation of the errata**
+
+| Printed page | Line | Correct reading |
+|---:|---:|---|
+| 13 | 1 | सर्ववेदन |
+| 13 | 22 | प्रतिबन्धोऽपि |
+| 13 | 14 | [समिदेकीकारे? — unclear] |
+| 13 | 15 | प्रायणापूर्वम् **[partly unclear]** |
+| 14 | 3 | जीवस्वरूप |
+| 14 | 5 | चिन्तामात्र |
+| 14 | 13 | स्वीकारपक्षः |
+| 14 | 24 | बृहदारण्ये |
+| 15 | 24 | बाधायाम् |
+| 16 | 1 | सामानादीनाम् **[reading reconstructed]** |
+| 16 | 3 | धर्मभेदप्रद **[last akṣara unclear]** |
+| 17 | 21 | नतु तद्वितीयम् |
+| 18 | 7 | पृथिव्यप्यु **[partly unclear]** |
+| 19 | 19 | विजातीयसम्बन्ध |
+| 20 | 11 | [स्लोकः/… — unclear] |
+| 21 | 3 | जीवस्वरूप |
+| 21 | 14 | त्रिसूत्रम् |
+| 22 | 14 | अविद्यायाम् |
+| 22 | 15 | अभाववादः |
+| 22 | 27 | श्रुत्यन्तर |
+| 22 | 28 | रूपशब्दप्रयोगेण |
+| 24 | 8 | भुञ्जते |
+| 25 | 2 | वासुदेवम् |
+| 25 | 23 | “किम्?” इति |
+| 27 | 2 | प्राणाध्यकरणम् **[reading partly unclear]** |
+| 27 | 12 | मुक्तावस्था **[partly unclear]** |
+| 28 | 14 | परत्वम् |
+| 28 | 32 | परेषामपि |
+| 29 | 6 | [प्रासाद… — unclear] |
+| 29 | 29 | पदार्थेषु |
+| 31 | 2 | रूपवत् |
+| 31 | 3 | प्रक्रमार्थ्या **[unclear]** |
+| 31 | 32 | यत्कारणमसीति |
+| 33 | 27 | [शेष… — unclear] |
+| 34 | 18 | अनेन [श्वेतकेतुना? — partly unclear] |
+| 35 | 4 | दृष्टम् |
+| 35 | 7 | तद्गुणो |
+| 35 | 20 | शब्दतात्पर्येण |
+| 35 | 22 | ब्रह्मभेदे **[reading reconstructed]** |
+| 36 | 1 | ब्रह्मनिन्दिता **[partly unclear]** |
+| 36 | 4 | परिणाम |
+| 37 | 7 | काणाद |
+| 37 | 13 | वेदान्ताः |
+| 37 | 18 | मिथ्या |
+| 37 | 24 | [कथं… — unclear] |
+| 38 | 11 | प्रतिज्ञावाक्ये |
+| 38 | 15 | मृन्मयमित्यस्य |
+| 39 | 27 | सुधी न कर्म |
+| 40 | 12 | भिनिष्पद्यते |
+| 40 | 5 | बहिर्योक्तो **[partly unclear]** |
+| 40 | 16 | [प्रियेतिति? — unclear] |
+| 40 | 24 | यन्त्रवत् |
+| 40 | 31 | विशेषणानर्थ |
+| 41 | 2 | आहृति |
+| 41 | 3 | “इदमोहः” इति **[printed reading partly unclear]** |
+| 41 | 21 | एकजीवम् |
+| 42 | 19 | नागवीथ्यन्त |
+| 42 | 21 | वाक्यम् |
+| 43 | 1 | [सन्न्यास… — unclear] |
+| 43 | 6 | अध्यायी |
+| 43 | 16 | [कैकेदेव — unclear] |
+| 43 | 19 | विद्यायां “धनवान्” |
+| 44 | 13 | सार्थक्य |
+| 44 | 22 | ईशानाय |
+
+**Scan page 76 — Conclusion of the errata**
+
+| Printed page | Line | Correct reading |
+|---:|---:|---|
+| 44 | 11 | विज्ञानस्य [नाशित? — unclear] |
+| 44 | 20 | नेतीति |
+| 44 | 22 | यदोंकार **[partly unclear]** |
+| 45 | 22 | [सत्राह्मणः? — unclear] |
+| 45 | 22 | नाम्नाऽपि |
+| 46 | 18 | वेद |
+| 47 | 28 | नेतिनेति |
+| 48 | 32 | [प्रांशि-प्रतिपादकवाक्ये? — unclear] |
+| 49 | 9 | [अज्ञाननिवृत्त्यर्थ… — unclear] |
+| 49 | 10 | [उदस्थाः प्राणाः? — unclear] |
+| 51 | 5 | ब्रह्मशब्दभिन्नार्थ |
+| 51 | 5 | [आह्वानं … — partly unclear] |
+| 51 | 5 | मुक्तिश्रुति |
+| 52 | 7 | मुक्तिहेतुत्वम् |
+| 52 | 11 | [उभयावच्छेदु? — unclear] |
+| 53 | 17 | प्राणेषु |
+| 53 | 19 | जाना—तमेव |
+| 53 | 29 | शान्ति |
+| 54 | 4 | पर्यन्तस्वभावि |
+| 54 | 6 | द्वयं विवक्षितम् |
+| 54 | 6 | वेदान्तद्वयम् |
+| 55 | 16 | रूपत्वमेव |
+| 55 | 29 | चितोऽचितिः **[partly unclear]** |
+| 55 | 30 | आत्मभेदमग्र **[partly unclear]** |
+| 55 | 31 | तृतीयाध्यायम् |
+| 56 | 20 | यस्मात्तस्सर्वे **[partly unclear]** |
+| 56 | 27 | मिश्रतम् |
+| 56 | 61 | इदमग्र आसीत् |
+| 57 | 21 | अध्यायोपपवा **[unclear]** |
+| 57 | 29 | नाङ्गीकुर्वन्ति |
+| 60 | 1 | स्तावकत्वासम्भव-सिद्धः **[reading reconstructed]** |
+| 61 | 16 | शारीरशब्दस्य |
+| 61 | 24 | आख्याधिकरणम् **[partly unclear]** |
+| 62 | 1 | अहश्यत्वादि **[unclear]** |
+| 62 | 11 | “ध्यायीत—नहि” **[partly unclear]** |
+| 62 | 16 | नादार्थौ **[partly unclear]** |
+| 63 | 9 | सर्वत्रोपनिषत्सु |
+| 63 | 20 | महानज आत्मा |
+| 63 | 24 | ज्ञानमूल |
+| 65 | 10 | सिद्धान्तेऽपि **[the preceding word is unclear]** |
+
+> शुद्धिपत्रं समाप्तम् ।
+>
+> The errata sheet is concluded.
+
+**Scan page 77 — Publisher's catalogue / back matter**
+
+> श्रीमते रामानुजाय नमः ।
+>
+> Salutation to Śrī Rāmānuja.
+
+The final page is not part of the philosophical treatise; it is a catalogue of printed and unprinted works associated with the same scholarly circle. The wording is reproduced because several book titles are proper names and should not be over-translated.
+
+**मुद्रिताः ग्रन्थाः — Printed works**
+
+> श्रीलक्ष्मीहयग्रीवदिव्यपादुकासेवक श्रीमदभिनवरङ्गनाथब्रह्मतन्त्रपरकालमहादेशिकैः सुगृहीताः मुद्रिताः ग्रन्थाः ।
+>
+> Printed works carefully prepared by Śrīmad Abhinava Raṅganātha Brahmatantra Parakāla Mahādeśika, servant of the divine sandals of Śrī Lakṣmī-Hayagrīva.
+
+1. **भावप्रकाशः** — *Bhāvaprakāśa*. The parenthetical description in the scan states that it is in the form of a commentary/exposition and is adorned with many profound discussions; several words of this description are indistinct.
+2. **भावप्रकाशः — द्वितीयखण्डम्** — *Bhāvaprakāśa*, second section/volume.
+3. **भावप्रकाशः — तृतीयखण्डम्** — *Bhāvaprakāśa*, third section/volume.
+4. **हयशिरोपाख्यानव्याख्यानम्** — Commentary on the *Hayaśiropākhyāna*, accompanied by a stotra whose printed title is partly unclear in the scan.
+5. **श्रीभाष्यव्याख्यानम्** — Commentary on the *Śrībhāṣya*. The long parenthetical notice describes it as a substantial work engaging the teachings of Yāmuna and Rāmānuja and establishing the Viśiṣṭādvaita siddhānta; the name of the commentary and some words in the advertisement are partly illegible.
+6. **[Numbering/title indistinct in the scan.]**
+7. **हयशिरोस्तमालिकास्तुतिः** **[title partly uncertain]** — a Hayagrīva/Hayaśiras stotra.
+8. **पादुकास्तुतिः** — *Pādukā-stuti*, “Hymn to the Sandals.”
+9. **श्रीवरदीनाथादिमूर्तीनां ... माहात्म्यम्** **[middle portion unclear]** — a *māhātmya* concerning sacred forms beginning with Śrī Varadīnātha/Varada.
+
+**अमुद्रिताः ग्रन्थाः — Unprinted works**
+
+1. **विश्वकर्मादिपञ्चषट्सूक्तविवरणम्** **[title partly uncertain]** — an exposition of a group of Vedic sūktas beginning with the Viśvakarman hymn.
+2. **वेदार्थजीवनम्** — *Vedārtha-jīvana* — **अपूर्णम्**, incomplete.
+3. **ईशावास्योपनिषद्भाष्यविवरणम्** — Exposition of the commentary on the *Īśāvāsya Upaniṣad* — marked incomplete in the catalogue.
+4. **[उचितसिद्धि… — title partly illegible]**.
+5. **श्रीनाथ, यामुन, रामानुज, वेदान्तदेशिकानां स्तोत्राणि** — Stotras of Śrī Nātha, Yāmuna, Rāmānuja, and Vedānta Deśika.
+
+A further list on the same page advertises works issued by a Vedānta Deśika scholarly/publishing institution. The institutional name is partly blurred in this copy. The legible titles include:
+
+1. **स्तोत्रमाला (प्रथमभागः)** — *Stotra-mālā*, Part I.
+2. **स्तोत्रमाला (द्वितीयभागः)** — *Stotra-mālā*, Part II.
+3. **[रहस्यत्रयसार… — title partly illegible]**.
+4. **[तत्त्व… — title partly illegible]**.
+5. **[अधिकरण…सरणिः — title partly illegible]**.
+6. **रामानुजमतसार…निरासः** — **अपूर्णम्**, an incomplete work whose full title is partly indistinct.
+7. **विरोधनिरोधः (श्रीभाष्यपादुका)** — *Virodha-nirodha* (*Śrībhāṣya-pādukā*).
+
+**End of the 77-page scan.**
+</details>
+
+<details><summary>मूलम्</summary>
+
+## त्रय्यन्तसारामृतम्
+
+॥ श्री-लक्ष्मीहयवदन-लक्ष्मीनारायणाभ्यां नमः ॥  
+श्रीमते रामानुजाय नमः  
+श्रीमते निगमान्त-महादेशिकाय नमः  
+श्री-ब्रह्मतन्त्र-स्वतन्त्र-परकाल-गुरु-परम्परायै नमः
+
+श्री-लक्ष्मीहयग्रीव-दिव्य-पादुका-सेवक-श्रीमद्-अभिनव-रङ्गनाथ-ब्रह्मतन्त्र-परकाल-महादेशिकानुगृहीत-ग्रन्थरत्न-मालायां प्रकाशितेषु पञ्चमं रत्नम्  
+अनेकोपनिषद्-दुग्धाब्धि-मन्थनोद्धृतम् अनुपमम्
+
+**त्रय्यन्तसारामृतम्**
+
+श्रीमद्-वेदान्तदेशिक-विहारसभा-मुद्राक्षरैर् मुद्रितं सत्  
+विळम्बि-वत्सरे मकर-मासः  
+विजयतेतमाम्
+
+१९५९ -- जनवरि  
+मूल्यम् 1-8
+
+---
+
+ॐ
+
+॥ श्री-लक्ष्मीहयवदन-लक्ष्मीनारायणाभ्यां नमः ॥  
+श्रीमते रामानुजाय नमः  
+श्रीमते निगमान्त-महादेशिकाय नमः  
+श्री-ब्रह्मतन्त्र-स्वतन्त्र-परकाल-गुरु-परम्परायै नमः
+
+श्री-लक्ष्मीहयग्रीव-दिव्य-पादुका-सेवक-श्रीमद्-अभिनव-रङ्गनाथ-ब्रह्मतन्त्र-परकाल-महादेशिकानुगृहीत-ग्रन्थरत्न-मालायां प्रकाशितेषु पञ्चमं रत्नम्  
+अनेकोपनिषद्-दुग्धाब्धि-मन्थनोद्धृतम् अनुपमम्
+
+**त्रय्यन्तसारामृतम्**
+
+श्रीमद्-वेदान्तदेशिक-विहारसभा-मुद्राक्षरैर् मुद्रितं सत्  
+विळम्बि-वत्सरे मकर-मासः  
+विजयतेतमाम्
+
+१९५९ -- जनवरि  
+मूल्यम् 1-8
+
+### मङ्गलाचरणम्
+
+श्री-लक्ष्मीहयवदन-लक्ष्मीनारायणाभ्यां नमः  
+श्रीमते रामानुजाय नमः  
+श्रीमते निगमान्त-महादेशिकाय नमः
+
+**त्रय्यन्तसारामृतम्**
+
+व्यासो [[जैमिनिश्प्रतीप|जैमिनिर् अप्रतीप]]-हृदयाव् आचार्य-शिष्यौ परां  
+मीमांसां निबबन्धतुस् तदनु तां बोधायनाद्या बुधाः ।  
+व्याख्यन् ब्रह्म-नयस्य लक्ष्मण-मुनिः भाष्यादि तत्र व्यधात्  
+तत् सर्वं सुदृढीचकार निगमान्तार्यो दयन्ताम् इमे ॥ १ ॥
+
+[[नाथाय|नाथार्यं]] यामुनेयं [[यतिपरिवृढ मानायचूडागुरुतम्|यतिपरिवृढम् आम्नाय-चूडा-गुरुं तम्]]  
+नत्वाऽऽचार्यान् समग्रान् अपि कलि-मथनान् ब्रह्मतन्त्र-स्वतन्त्रान् ।  
+वागीशस्य प्रसादाद् गुरुवर-मुखतो व्याससूत्रामृताब्धेः  
+प्राप्तं त्रय्यन्तसारामृतम् इह विबुधा नित्यम् आस्वादयन्तु ॥ २ ॥
+
+### कर्म-ब्रह्मणोर् वेदार्थत्वम्
+
+ऐतरेयोपनिषद्-उपक्रमे (२. आ.)
+
+> एष पन्था एतत् कर्म एतद् ब्रह्म एतत् सत्यम्
+
+इति श्रूयते ।  
+अत्र सायणीय-भाष्यम् --
+
+> एषः -- अतीतः आगामी चेत्य् उभय-विधो ऽपि पन्थाः पुरुषार्थस्य साधनम् इत्य् अर्थः ।  
+> "अग्निमीळे" इत्याद्य्-अतीत-सन्निहित-ग्रन्थेन प्रतिपादितं तद् एतत् कर्म ।  
+> सन्निहितेनारण्यक-द्वयेन (उपनिषद्-रूपेण) उत्तर-ग्रन्थेन प्रतिपादितं यत् सगुणं निर्गुणं च तद् एतद् उभयम् अपि पुरुषार्थस्य साधनम् ।  
+> तत्र कर्म-शब्देन तद्-विषय-ज्ञान-पूर्वकम् अनुष्ठानं विवक्षितम् ।  
+> ब्रह्म-शब्देन च तद्-विषय-ज्ञान-मात्रम्
+
+इति ।  
+अत्र वेद-पूर्व-भागार्थः कर्म,  
+उत्तर-भाग-रूपोपनिषद्-अर्थः ब्रह्म,  
+इत्य् अर्थः स्फुटः ॥
+
+उक्तं च बृहदारण्यकावतरण-शङ्कर-भाष्ये --
+
+> सर्वो ऽप्य् अयं वेदः प्रत्यक्षानुमानाभ्याम् अनवगतेष्टानिष्ट-प्राप्ति-परिहारोपाय-प्रकाशन-परः ।  
+> सर्व-पुरुषाणां निसर्गत एव तत्-प्राप्ति-परिहारयोर् इष्टत्वात् ।  
+> दृष्ट-विषये चेष्टानिष्ट-प्राप्ति-परिहारोपाय-ज्ञानस्य प्रत्यक्षानुमानाभ्याम् एव सिद्धत्वान् नागमान्वेषणा ।  
+> न चासति जन्मान्तर-संबन्ध्य्-आत्माऽस्तित्व-विज्ञाने जन्मान्तरेष्टानिष्ट-प्राप्ति-परिहारेच्छा स्यात्,  
+> स्वभाव-वादि-दर्शनात् ।  
+> तस्माज् जन्मान्तर-संबन्ध्य्-आत्माऽस्तित्वे जन्मान्तरेष्टानिष्ट-प्राप्ति-परिहारोपाय-विशेषे च शास्त्रं प्रवर्तते ।
+
+इति,
+
+> सर्वथाऽप्य् अस्त्य् आत्मा देहान्तर-संबन्धीत्य् एवं-प्रतिपत्तुर् देहान्तर-गतेष्टानिष्ट-प्राप्ति-परिहारोपाय-विशेषार्थिनस्  
+> तद्-विशेष-ज्ञापनाय कर्म-काण्डं समारब्धम्
+
+इति,
+
+> ततो मन-आदिभिर् इष्ट-साधनं बाहुल्येनोपचिनोति धर्माख्यम् ।  
+> तद् द्विविधं ज्ञान-पूर्वकं केवलं च ।  
+> तत्र केवलं पितृ-लोकादि-प्राप्ति-फलम् ।  
+> ज्ञान-पूर्वकं देव-लोकादि-ब्रह्म-लोकान्त-प्राप्ति-फलम् ।  
+> तथा च शास्त्रम् -- "आत्म-याजी श्रेयान् न देव-याजी" इत्यादि ।  
+> स्मृतिश् च "द्विविधं कर्म वैदिकम्" इत्याद्या
+
+इति च ।  
+अत्र
+
+> प्रवृत्तं च निवृत्तं च द्विविधं कर्म वैदिकम् ।  
+> इह चामुत्र वा काम्यं प्रवृत्तं कर्म कीर्त्यते ।  
+> निष्कामं ज्ञान-पूर्वं तु निवृत्तम् अभिधीयते ।
+
+इत्य् आनन्दगिरि-टीकायां स्मृतिर् उदाहृता ॥  
+[[P2]]
+
+> एवं ब्रह्माद्याः स्थावरान्ताः स्वाभाविकाविद्यादि-दोषवतः धर्माधर्म-साधन-कृता संसार-गतिः नाम-रूप-कर्माश्रया ।  
+> स एष बीजाङ्कुराव् इव अविद्या-कृत-संसारः आत्मनि क्रिया-कारक-फलाध्यारोप-लक्षणः अनादिर् अनन्तो ऽनर्थ इत्य् एतस्माद् विरक्तस्याविद्या-निवृत्तये  
+> तद्-विपरीत-ब्रह्म-विद्या-प्रतिपत्त्य्-अर्थोपनिषद् आरभ्यते
+
+इति च,  
+एतद्-भाष्य-पर्यालोचनायाम् "एष पन्था एतत् कर्म एतद् ब्रह्म" इत्य् अत्र कर्म-ब्रह्मणोर् वेद-पूर्वोत्तर-भाग-प्रतिपाद्यत्वं शङ्कराचार्याणाम् अप्य् अभिमतम् इति स्फुटं प्रतीयते ॥
+
+"एतत् सत्यम्" इत्य् अत्र सायणीयम् --
+
+> अतीतानागत-ग्रन्थ-स्थयोः कर्म-ब्रह्मणोर् उभयोर् अपि पुरुषार्थ-हेतुत्वं कुतः काण्ड-भेदः ? इत्य् आशङ्क्य  
+> वैलक्षण्यं विषय-भेदाद् इत्य् उच्यते ।  
+> यद् एतद् उत्तर-काण्ड-प्रतिपाद्यं ब्रह्म तद् एतत् सत्यम् अबाध्यम्
+
+इति ।  
+सायणीयोक्तार्थः शङ्कराचार्याणाम् अपि संमतः ।  
+"क्रिया-कारक-फलाध्यारोप-लक्षणः" इत्य् अनेन धर्माधर्मयोः पूर्व-भागोक्तं फलम् अध्यारोप-रूपम् इत्य् उक्तेः ।  
+अत्रैवोत्तरत्र सर्वोपनिषदामात्मैकत्व-ज्ञान-परत्वस्य प्रतिपादयिष्यमाणत्वात् ।  
+ऐतरेयोपनिषद्-भाष्ये -- "विद्यां चाविद्यां च" इति श्रुत्य्-अर्थ-विचारे
+
+> एकस्मिन् पुरुषे एकदैव न सह संबध्येयाताम् इत्य् अर्थः ।  
+> यथा शुक्तिकायां रजत-शुक्तिवाज्ञाने एकस्य पुरुषस्य ।  
+> "दूरम् एते विपरीते विषूची अविद्या या च विद्येति ज्ञाते" इति हि काठके ।  
+> तस्मान् न विद्यायां सत्याम् अविद्या-संभवो ऽस्ति ।  
+> "तपसा ब्रह्म विजिज्ञासस्व" इत्यादि-श्रुतेः ।  
+> तप-आदि विद्योत्पत्ति-साधनं गुरूपासनादि कर्माविद्यात्मकत्वाद् अविद्योच्यते ।  
+> तेन विद्याम् उत्पाद्य मृत्युं कामम् अतितरति ।  
+> ततो निष्कामस्य [[त्यतैषिणः|??]] ब्रह्म-विद्ययाऽमृतत्वम्
+
+इति, एवं पूर्वं शम-दमादीनां चात्म-दर्शन-साधनानाम् [[अन्याश्रमेवनु पित्तः|अन्याश्रमेष्व् अनुष्ठितेः]] ।
+
+> अत्याश्रमिभ्यः परमं पवित्रं प्रोवाच सम्यग् ऋषि-सङ्घ-जुष्टम्
+
+इति च श्वेताश्वतरे विज्ञायते ।
+
+> न कर्मणा न प्रजया धनेन त्यागेनैके ऽमृतत्वम् आनशुः
+
+इति च कैवल्य-श्रुतिः
+
+इत्य् उक्तेः, तैत्तिरीयोपनिषद्-भाष्ये ऽपि --
+
+> तस्माद् अविद्या-काम-कर्मोपादान-हेतु-निवृत्तौ स्वात्मन्य् अवस्थानं मोक्ष इति ।  
+> स्वयं चात्मा ब्रह्म, तद्-विज्ञानाद् अविद्या-निवृत्तिर् इति ।  
+> अतो ब्रह्म-विद्यार्थोपनिषद् आरभ्यते ।  
+> उपनिषद् इति विद्योच्यते तत्-सेविनां गर्भ-जन्म-जरा-निशातनात्, तद्-अवसादनाद् वा ।  
+> ब्रह्मणो वा निगमयितृत्वात्, उपनिषण्णं वाऽस्यां परं श्रेय इति तद्-अर्थत्वाद् ग्रन्थस्योपनिषत्
+
+इत्य् उक्तेश् च ॥
+
+### भर्तृप्रपञ्च-मतालोचनम्
+
+अयम् अर्थः सविशेष-ब्रह्म-परिणामाद्वैतिनः बृहदारण्यक-व्याख्यातुः प्राचीनस्य भर्तृप्रपञ्चस्य न संमतः ।  
+"विशेषाणाम् आविर्भाव-तिरोभाव-रूपता नाम यथा समुद्रे समुद्रोर्मीणाम्" इति तद्-उक्तेः ।
+
+> समुद्रवन् नृत्यति च प्रत्यवस्थं विभुः स्थितः ॥ ७. १५७ ॥  
+> एवं द्वैतस्य सत्यत्वे कर्म-काण्डस्य मानता ।  
+> अनन्त-पुरुषार्थाप्तिर् इष्यते कर्म-काण्डतः ॥ १५८ ॥  
+> यदा तु कल्पितं द्वैतम् अद्वैतं परमार्थतः ।  
+> उच्छिन्नं कर्म-काण्डस्य प्रामाण्यं विषयाद् ऋते ॥ १५९ ॥  
+> एक-देशस्य चामात्वे वेदस्याप्य् अमानता ।  
+> सर्व-नाशो भवेद् एवं सर्वाप्रामाण्य-हेतुतः ॥ १६० ॥  
+> पारमार्थ्यं क्वचिच् छास्त्रं क्वचिच् चाप्य् अनृतात्मताम् ।  
+> विदधन् मानतां जह्यात् परस्पर-विरोधतः ॥ १६१ ॥
+
+इति सुरेश्वराचार्यैर् बृहद्-वार्तिके भर्तृप्रपञ्च-संमतार्थस्य प्रकटी-करणात् ।  
+अतः भर्तृप्रपञ्चः कर्म-ब्रह्मणोर् [[उभयोरसत्यताम्|उभयोः सत्यताम्]] अभिनैति ।  
+एवम् एव भास्करो यादवप्रकाशश् चैत्य् उभौ सविशेष-ब्रह्म-परिणामाद्वैतिनौ सिद्धान्तयतः ॥
+
+"आत्मा वा इदम् एक एवाग्र आसीत्" इत्य् ऐतरेयोपनिषच्-छङ्कर-भाष्ये
+
+> यद् उक्तं नाम-रूप-कर्म-भेद-भिन्नं जगद् आत्मैवैको ऽग्रे जगतः सृष्टेः प्राग् आसीत् ।  
+> किं नेदानीं स एकः ?  
+> न ।  
+> कथं तर्ह्य् आसीद् इत्य् उच्यते ।  
+> यद्य् अपीदानीं स एवैकस् तथाऽप्य् अस्ति विशेषः ।  
+> प्राग् उत्पत्तेर् अव्याकृत-नाम-रूप-भेदम् आत्म-भूतम् आत्मैक-शब्द-प्रत्यय-गोचरं जगद्  
+> इदानीं व्याकृत-नाम-रूप-भेदत्वाद् अनेक-शब्द-प्रत्यय-गोचरम् आत्मैक-शब्द-प्रत्यय-गोचरं चेति विशेषः ।  
+> यथा सलिलात् पृथक् फेन-नाम-रूप-व्याकरणात् प्राक् सलिलैक-शब्द-प्रत्यय-गोचरम् एव फेनम्,  
+> यदा सलिलात् पृथङ् नाम-रूप-भेदेन व्याकृतं भवति,  
+> तदा सलिलं फेनश् चेत्य् अनेक-शब्द-प्रत्यय-भाक् सलिलम् एवेति चैक-शब्द-प्रत्यय-भाक् च फेनं भवति तद्वत्
+
+इत्य् अत्र भर्तृप्रपञ्च-संमतार्थस्यैव शङ्कराचार्यैः प्रतिपादनात् ॥
+
+[[P3]]
+
+[[काना समान|??]]-टीकायाम्
+
+> न [[पानादिः|पाषाणादिः]] [[प्रामादादीन|प्रासादादीन्]] सृजतीति युक्तं,  
+> [[निरुपादानस्म्वामा|निरुपादानस् त्व् आत्मा]] कथं लोकान् सृजतीति ?  
+> नैष दोषः ।  
+> सलिल-फेन-स्थानीय-आत्म-भूत-नाम-रूपे अव्याकृते आत्मैक-शब्द-वाच्यं व्याकृत-फेन-स्थानीयस्य जगतः उपादान-भूते संभवतः ।  
+> तस्माद् आत्म-भूत-नाम-रूपोपादान-भूतः सन् सर्वज्ञो जगन् निर्मिमीत इत्य् अविरुद्धम्
+
+इत्य् अत्रापि पूर्वोक्त एवार्थो ऽभिहितः ।  
+अथ वा
+
+> यथा विज्ञानवान् मायावी निरुपादान आत्मानम् [[मैत्रायलनाकाशेन|एवात्मान्तरेणाकाशेन]] गच्छन्न् इव निर्मिमीते,  
+> तथा सर्वज्ञो देवः सर्व-शक्तिर् महामाय [[जमानामान्तर|आत्मानम् आत्मान्तर]]-जगद्-रूपेण निर्मिमीत इति युक्ततरम् ।
+
+एवं सति कार्य-कारणोभयासद्-वाद्यादि-पक्षाश् च [[न प्रमयनु|??]] निराकृता भवन्ति [[इत्युक्तिगप नवये|??]] ।  
+[[आत्मान्यसामान्यस्य|??]] [[मिथ्यानेन|मिथ्यात्वेन]] [[मायाविसम्मत्ता|मायावि-समता]] [[साधनवत साधनासंभव थमभिवात|??]] ।  
+विवरणोपन्यस्त-मायाऽविद्या-विभाग-वादि-जरद्-अद्वैति-मतम् [[मन्त्रोपघाटेन्सन्यस्यैव|??]] माया-पदार्थीकरणे एतस्यैव युक्तत्वस्य भगवता स्थापनात् ।  
+[[युक्तिरजतप्रान्तः|शुक्ति-रजत-दृष्टान्तः]] श्रुतिषु उपादान-प्रकरणे क्वापि नोक्तः ।  
+[[तं शुत्यतिविपादानं|??]] पर-मते ।  
+अयम् अर्थः न कस्यापि संमतः, अतो ऽयम् अपि न घटते ॥
+
+### उपनिषच्-छब्दार्थ-विचारः
+
+> उपनिषदं भो ब्रूहीति उक्ता त उपनिषद् ब्राह्मीं वाव त उपनिषदम् अब्रूमेति ।  
+> तस्यै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि सत्यम् आयतनम् ॥  
+> यो वा एताम् एवं वेदापहत्य पाप्मानम् अनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति प्रतितिष्ठति
+
+इत्य् अत्र तैत्तिरीय-(शं.)-भाष्योक्त-रीत्या गर्भ-जन्म-जरा-निशातन-मात्रं न विवक्षितम् ।  
+किंतु "अपहत्य पाप्मानम्" इत्य् उक्त्या गर्भादि-हेतु-कर्म-क्षय-हेतुत्वम् [[मंत्रोपनिपच्छन्द|अत्रोपनिषच्-छब्दे]] विवक्षितम् इत्य् अर्थः स्फुटः ।  
+"विद्यया विन्दते ऽमृतम्" इति पूर्वोक्तामृत-हेतुत्वम् "[[अवलाके यये प्रतिनिनि|अनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति]]" इत्य् अत्र विशदीकृतम् ।  
+ऐतरेयोपनिषदि --
+
+> स एवं विद्वान् अस्माच् छरीर-भेदाद् ऊर्ध्वम् उत्क्रम्य [[अमुक|अमुष्मिन् स्वर्गे लोके]] सर्वान् कामान् आप्त्वाऽमृतः समभवत् समभवत् (अ. २. १.)
+
+इति वामदेव-वाक्योक्तो ऽर्थः अनन्तर-खण्डान्ते
+
+> स एतेन [[प्राशनात्मना|प्राज्ञेनात्मना]]ऽस्माल् लोकाद् उत्क्रम्यामुष्मिन् स्वर्गे लोके सर्वान् कामान् आप्याऽमृतः समभवत् समभवत्
+
+इत्य् अभ्यासेनोक्तः ।  
+[[प्राशहतुक मुक्ती|प्राज्ञ-हेतुका मुक्तिः]] स्फुटम् ।  
+तेन ब्रह्म-विद्यायाः परमात्म-प्रसाद-द्वारा मुक्ति-हेतुत्वम् उपनिषच्-छब्दे विवक्षितम् ॥
+
+उपगमयितृत्व-रूपार्थो ऽपि उपनिषच्-छब्दे ब्रह्म-समीप-गमयितृत्व-रूपः उक्त-लोकान्तर एव विवक्षित इत्य् अपि एतेनैव सिध्यति ।  
+मुण्डकोपनिषदि "परात्परं पुरुषम् उपैति दिव्यम्" (३-२-८) इत्य् अत्रोपसंहारे "अथ परा यया तद् अक्षरम् अधिगम्यते" इत्य् उपक्रमोक्त-परा-विद्या-फल-प्राप्तिः प्रतिपादिता ।  
+अत्र पुरुष-शब्दः "स यत् पूर्वो ऽस्मात् सर्वान् पाप्मन औषत्" (बृ. ३. अ.) इति (वि. स. ना. शं. भाष्ये) "वैकुण्ठः पुरुषः" इत्य् अत्र उदाहृत-(बृ. ३. अ.)-श्रुत्या [[कर्मापरः|??]] ।  
+एवं च "विशातनाद् गमयितृत्वाद् उपनिषत्" इति (तै. उ. शं. भाष्ये) उक्तार्थ-द्वयं सिध्यति ।  
+[[नाम (-५-९-२६ )|बृ. ३-९-२६, २८]] [^3_1]
+
+> विज्ञानम् आनन्दं ब्रह्म रातिर् दातुः परायणं तिष्ठमानस्य तद्विदः [^3_2]
+
+प्रयोगेण कर्मणः विद्यायाः फल-हेतुत्वं व्यवहितं [[परसद्वारकम्|प्रसाद-द्वारकम्]],  
+ब्रह्मणस् तु [[कर्महविगाहन|??]] वैचक्षण्यं [[व्रानिहेतुचे|मुक्ति-हेतुत्वं च]] प्रदर्शितम् ।  
+"अव्ययः पुरुषः" इति [[महानामभान|सहस्रनाम-भाष्ये]] पुरुषार्थ-कथनेन पुरुष-शब्दे ऽपि [[कर्मविद्यादिमाच्या|??]] (अथर्वशिरः) इति "बृहत्त्वाद् बृंहणत्वाच् च ब्रह्मेत्य् अभिधीयते" (वि. पु.) इति श्रुति-स्मृत्य्-उक्त-[[गृहण वरूपाप|बृंहण-स्वरूपस्य]] [[कर्मवत्त्वरूपार्थः|??]] उपनिषत्-तात्पर्य-विषय-पुरुषस्य ब्रह्मत्वेनोपनिषच्-छब्दे प्राग्-उक्तार्थ-द्वयम् अपि यथोक्तम् एवेति श्रुत्याऽपि [[निष्यति|निश्चीयते]] ।
+
+[^3_1]: 'चौपनिषदं पु- ... ददावीदिवा' इति ।
+[^3_2]: 'परायणम्' इति पाठः ।
+
+जीवस्य शरीर-संबन्धः [[कर्मत्यर्थः|कर्मायत्तः इत्य् अर्थः]] "प्राणाधिपः सञ्चरति स्वकर्मभिः" इत्य् एतद्-उत्तरं
+
+> नैव स्त्री न पुमान् एष न चैवायं नपुंसकः ।  
+> यद् यच् छरीरम् आदत्ते तेन तेन युज्यते ॥ (श्वे. ५)
+
+इति विवक्षितः ।
+
+> तद्य इह रमणीय-चरणा अभ्याशो ह यत् ते रमणीयां योनिम् आपद्येरन् (छा.)
+
+इत्यादावपि शरीर-संबन्धः कर्म-मूलक इत्य् अर्थः [[व्यनः|व्यक्तः]] ।  
+"सुकृत-दुष्कृते वेति बादरिः" (सू. ३.१.[[P4]]१२) इति सूत्र-शं.-भाष्ये
+
+> तस्माद् रमणीय-चरणाः प्रशस्त-कर्माणः,  
+> कपूय-चरणा निन्दित-कर्माण इति निर्णयः ।
+
+इत्य् उक्त्या
+
+> न ह वै सशरीरस्य सतः प्रियाप्रिययोर् अपहतिर् अस्ति,  
+> अशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतः
+
+इत्य् अत्र शरीर-संबन्धस्य कर्म-मूलकत्वेन अशरीरत्वं कर्म-क्षय-निबन्धनम् एव विवक्षितम् इति निर्णीयते ।
+
+> एष संप्रसादो ऽस्माच् छरीरात् समुत्थाय स्वेन रूपेणाभिनिष्पद्यते
+
+इत्य् अत्र वक्ष्यमाणा मुक्तिर् अपि कर्म-क्षय-निबन्धनैवेत्य् अत एव सिध्यति ।  
+"उत्तमः पुरुषः" इत्य् अत्र पुरुष-शब्दस्य पूर्वोक्त एवार्थः ।  
+अतश् च
+
+> विज्ञानम् आनन्दं ब्रह्म रातिर् दातुः परायणं तिष्ठमानस्य तद्विदः
+
+इति श्रुत्य्-उक्तार्थः कर्म-ब्रह्मणोर् [[उभयोरसत्यत्वाङ्गीकार|उभयोः सत्यत्वाङ्गीकार]] एव युज्यते ।
+
+### केनोपनिषद्-वाक्य-समन्वयः
+
+तलवकारोपनिषदि
+
+> ब्राह्मीं वाव त उपनिषदम् अब्रूम
+
+इत्य् अनन्तरं
+
+> तस्यै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि सत्यम् आयतनम्
+
+इति श्रूयते ।  
+"उपनिषदं भो ब्रूहीति उक्ता त उपनिषत्" इति प्रश्न-प्रतिवचनानन्तरं "तस्यै तपो दमः" इत्याद्य्-उक्त्या ब्रह्म-विद्या-मात्रस्य पूर्वम् उक्ति-तात्पर्येण
+
+> ब्राह्मीं वाव त उपनिषदम् अब्रूम
+
+इत्य् उक्तिः ।  
+पूर्वोक्तोपनिषद्-[[च्छेयानमहकारिमानापेक्षया|??]] प्रश्न इति प्रश्नाभिप्रायं ज्ञात्वा तत्-प्रतिवचनं "तस्यै तपो दमः कर्म" इत्यादि ।  
+यद्यपि "वेदैस् तद्-अङ्गैश् च" तपः-प्रभृतीनां सह-पाठेन वेदानां शिक्षाद्य्-अङ्गानां च साक्षाद् ब्रह्म-विद्या-शेषत्वं तत्-सहकारि-साधनत्वं वा न घटते,  
+तथाऽपि सह-पठितानाम् अपि यथायोग्यं विभज्य विनियोगस् संभवति ।  
+यथा सूक्त-वाकानुमन्त्रण-मन्त्राणां यथा-दैवत-विभागः ॥
+
+
+> अग्निर् इदं हविर् अजुषत अवीवृधत महो ज्यायो ऽकृत,  
+> अग्नीषोमाव् इदं हविर् अजुषेताम् अवीवृधेतां महो ज्यायो ऽक्राताम् (तै. ब्रा. ३-५)
+
+इत्यादिनैव सूक्तानुवाकेन सर्व-त्याग-समाप्तौ देवतानुमन्त्रणं क्रियते ।  
+तत्र यद्य् अप्य् अस्मिन् सूक्त-वाके बह्व्यो देवताः पठ्यन्ते,  
+तथाऽपि यस्मिन् त्यागे या देवता हुता तस्या एव विसर्जने योग्यता-वशाद् अस्य सूक्त-वाकस्य यथा विनियोगः
+
+इति (आ. गिरि.),
+
+> तथा तपो-दम-कर्म-सत्यादीनां ब्रह्म-विद्या-शेषत्वं तत्-सहकारि-साधकत्वं वेति विकल्प्यते ।  
+> वेदानां तद्-अङ्गानां चार्थ-प्रकाशकत्वेन कर्मात्म-ज्ञानोपायत्वम् इत्य् एवं ह्य् अयं विभागो युज्यते --  
+> अर्थ-संबन्धोपपत्ति-सामर्थ्यात् ।
+
+इति शं.-भाष्ये पूर्व-पक्षोक्तार्थ एव युक्तः ।  
+अत्र विद्या सविशेष-विद्यैव ।  
+"यद् वाचाऽनभ्युदितम्" इत्य् अत्र "अभि" इति,  
+"नाहं मन्ये सुवेद" इत्य् अत्र "सु" इति उपसर्गेण च कृत्स्न-धर्मवत्तया ब्रह्म-ज्ञानासंभव-बोधन-मात्रेण च पर-संमत-निर्विशेष-प्रतीतेर् असंभवात् ।  
+"अपहत्य पाप्मानम् अनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति" इत्य् अत्र सगुण-विद्या-फलस्य स्फुटत्वाच् च ॥
+
+उक्तं च परैर् अपि -- "तम् एतं वेदानुवचनेन" इत्य् एतद्-भाष्ये
+
+> यज्ञादि-सहपाठाच् च यज्ञादीन्य् एव कर्माण्य् अनुक्रमिष्यन् वेदानुवचन-शब्दं प्रयुङ्क्ते
+
+इत्य् उपक्रम्य,
+
+> कर्मणां विशुद्धि-हेतुत्वात् ।  
+> कर्मभिस् संस्कृता हि विशुद्धात्मानः शक्नुवन्त्य् आत्मानम् अप्रतिबन्धेन वेदितुम् ।  
+> तथा हि आथर्वणे -- "ततस् तु तं पश्यति निष्कलं ध्यायमानः" इति ।  
+> स्मृतिश् च "ज्ञानम् उत्पद्यते पुंसां क्षयात् पापस्य कर्मणः" इत्यादिः
+
+इति, एवं
+
+> काम्य-वर्जितं नित्यं कर्म-जातं सर्वम् आत्म-ज्ञानोत्पत्ति-द्वारेण मोक्ष-साधनत्वं प्रतिपद्यते ।  
+> एवं कर्म-काण्डानाम् अप्य् एक-वाक्यताऽवगतिः
+
+इति ।  
+"वेदम् अनूच्य" इति तैत्तिरीय-(शं.)-भाष्ये ऽपि इत्थम् एवोक्तम् ।  
+सर्वत्र वेदान्ते -- सगुण-विद्यैव, निर्गुण-विद्यैव नास्तीति वृत्ति-वाक्यकार-सिद्धान्तः निरूपयिष्यते ॥
+
+एवं च "एष पन्था एतत् कर्म एतद् ब्रह्म एतत् सत्यम्" इत्य् अत्र चतुर्थैतच्-छब्दस्य पुरुषार्थ-साधनत्वेन प्रस्तुत-कर्म-ब्रह्मोभयम् अर्थः ।  
+न तु ब्रह्म-मात्रम् ।  
+तथा सति चतुर्थैतच्-छब्दस्यैव वैयर्थ्यं स्यात् ।  
+किंच "एष पन्था एतत् कर्म एतद् ब्रह्म" इत्य् अत्र पुरुषार्थ-साधनत्वं कर्मणीव ब्रह्मण्य् अप्य् अभिहितम् ।  
+कर्मणि पुरुषार्थ-साधनत्वं समान-सत्ताकम् ।  
+ब्रह्मणि निर्विशेषे साधनत्वं विषम-सत्ताकम् इति पूर्व-वाक्यस्यापि निर्विशेष-वादि-मते अस्वारस्यम्,  
+उभयत्रैक-विध-पुरुषार्थ-साधनत्वस्यैव तत्र विवक्षितत्वात् ।  
+"एतत् सत्यम्" इत्य् अत्र पुरुषार्थ-साधनत्वेनैव ब्रह्मणो ऽप्य् उपस्थित्या साधनत्वोपश्लिष्ट-ब्रह्मणो मिथ्यात्वेन "एतत् सत्यम्" इत्य् अस्यापि पर-मते न स्वरसार्थ-सम्भवः ।  
+"प्राज्ञेनात्मना" इत्याद्य्-अन्तिम-वाक्ये ब्रह्मणः मुक्ति-हेतुत्व-प्रतिपादनेन पुरुषार्थ-साधनत्वम् अप्य् उपपादितम् ।  
+अतो निर्विशेष-वादि-मते ऐतरेयोपनिषद्-उपक्रम-वाक्यं विरुध्यत एव ॥
+
+[[P5]]
+
+### "यत्र हि द्वैतमिव" इति श्रुति-विचारः
+
+(बृ. शं.) भाष्योपन्यस्त-परिणामाद्वैत-वादि-भर्तृप्रपञ्च-मते --
+
+> द्वैताद्वैतात्मकं ब्रह्म मैत्रेय्यै वर्णितं किल ।  
+> यत्र हि द्वैतम् इत्य् उक्त्या यत्र त्वस्येति चादरात् ॥ (बृ. उ. ७. ४३०)
+
+इति सुरेश्वर-वार्तिके "यत्र हि द्वैतम् इव भवति" इति श्रुतिः मूलम् इति स्पष्टम् उक्तम् ।  
+इत्थं च द्वैताद्वैत-वादः "यत्र हि द्वैतम् इव भवति" इति श्रुति-मूलकः भर्तृप्रपञ्च-सम्मतः ॥
+
+(शं.) भाष्ये द्वैतावस्थां प्रस्तुत्य
+
+> इयम् अविद्यावद्-अवस्था ।  
+> यत्र वै अस्य ब्रह्मविदः सर्वं नाम-रूपादि आत्मन्य् एव प्रविलापितम्, आत्मैव संवृत्तम्, "यत्र त्वस्य सर्वम् आत्मैवाभूत्"
+
+इत्य् उपक्रम्य
+
+> न तु परमार्थतः आत्म-व्यतिरेकेणास्ति किंचित्
+
+इति श्रुत्य्-अर्थ उक्तः ।  
+"सर्वम् आत्मैवाभूत्" इत्य् अत्र बाधायां सामानाधिकरण्यं विवक्षितम् इति प्रतीयते ।  
+अत्र बाधायां सामानाधिकरण्यम् इति गुरु-चन्द्रिकायाम् "एकम् एवाद्वितीयम्" इति श्रुति-विचारे स्पष्टम् ।
+
+> यस्मिन् सर्वाणि भूतान्य् आत्मैवाभूद् विजानतः ।  
+> तत्र को मोहः कः शोक एकत्वम् अनुपश्यतः ॥
+
+इति ईशावास्योपनिषदि श्रूयते ।  
+"सर्वाणि भूतान्य् आत्मैवाभूत्" (ई.), "सर्वम् आत्मैवाभूत्" इति वाक्य-द्वयम् एकार्थकम् एव युक्तम् ।  
+ईशावास्योपनिषत् शुक्ल-यजुर्वेद-संहितान्तिम-(४०)-अध्याय-रूपा ।  
+बृहदारण्यकोपनिषद् अपि शुक्ल-यजुर्वेद-शतपथ-ब्राह्मणान्तिम-भाग-रूपेति उभयोर् ऐकार्थ्यं युक्तम् ।  
+एवं च "यत्र त्वस्य सर्वम् आत्मैवाभूत्" इत्य् अत्र एकत्वम् एवात्र सिद्धान्ततया विवक्षितम् ॥  
+"यत्र हि द्वैतम् इव भवति" इत्य् अस्य न सिद्धान्त-रूपतेत्य् एव प्रतीयते ।  
+"यस्मिन् सर्वाणि भूतानि" इत्य् एतत्-पूर्वं
+
+> यस् तु सर्वाणि भूतान्य् आत्मन्य् एवानुपश्यति ।  
+> सर्व-भूतेषु चात्मानं न ततो विजुगुप्सते ॥
+
+इति श्रूयते ।  
+इयं च श्रुतिः
+
+> सर्व-भूताधिवासं च यद् भूतेषु वसत्य् अपि ।  
+> सर्वानुग्राहकत्वेन तद् अस्म्य् अहं वासुदेवः ॥ (ब्र. बि. उ.)
+
+इति श्रुति-समानार्थकेति प्रतीयते ।  
+"यद् भूतेषु वसत्य् अपि" इत्य् अत्र "व्याप्य नारायणः स्थितः" (नारा.) इति श्रुत्य्-उक्त-व्याप्ताव् एव पर्यवसानम् ॥
+
+### "ईशावास्यम्" इत्य् आदि-श्रुति-विचारः
+
+"ईशावास्यम्" इत्य् उपनिषद्-उपक्रम-श्रुतिः ।  
+तत्र वस-धात्वर्थो व्याप्तिः ।  
+एवं च पूर्व-श्रुतौ भूत-व्यापकत्व-धारकत्वे विवक्षिते ।  
+"आत्मैवाभूत्" इत्य् अत्र आत्मन्-शब्दः "अत सातत्य-गमने" इति धातोः "सातिभ्यां मनिन्-मनिणौ" इत्य् औणादिक-प्रत्ययान्तः ।  
+"अनेन सर्व-गतत्वम् आयाम-शब्दादिभ्यः" (३.२.३६) इति सूत्रे आयाम-शब्दस्य व्याप्ति-वाचकतायाः परेषाम् अपि संमततया व्याप्ति-निबन्धनम् एव सर्व-गतत्वम् ।  
+"यच् चाप्नोति यद् आदत्ते" इति स्मार्त-निर्वचनानुसारे ऽपि "आप्ल् व्याप्तौ" इति धात्वर्थस्यैव विवक्षितत्वेन आत्मन्-शब्दः व्यापक-चेतनार्थकः ।  
+व्याप्तिश् च नियमनार्था सामानाधिकरण्य-प्रयोजिका इति  
+"सर्वस्य चाहं हृदि सन्निविष्टः", "ईश्वरः सर्व-भूतानाम्" (१५.१५ -- १८.६१), "सर्वं समाप्नोषि ततो ऽसि सर्वः" (११.४०) इत्यादि-गीता-वचनैः,  
+"व्याप्तिर् ऐश्वर्य-गुण-संसूचिका" इत्यादि-विष्णु-पुराण-वचनैश् च सिध्यति ।  
+"अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा" (तै. आ.) इति श्रुतिर् अप्य् अत एव सङ्गच्छते ।  
+एवं च "यस्मिन् सर्वाणि भूतान्य् आत्मैवाभूत्" इत्य् एकत्वम् अन्तः प्रविश्य नियन्तृत्व-रूपान्तर्याम्य्-ऐक्य एव पर्यवसितम् इत्य् एव श्रुति-तात्पर्यं प्रतीयते ।  
+"यस् तु सर्वाणि भूतान्य् आत्मन्य् एव" इति शं.-भाष्ये "आत्मन्य् एवानुपश्यति आत्म-व्यतिरिक्तानि न पश्यतीत्य् अर्थः" इति विवरणं श्रुति-तात्पर्याननुगुणम्,  
+"ईशाऽऽवास्यम्" इत्य् उपक्रमादि-विरोधात् ।  
+"ईशाऽऽवास्यम्" इत्य् अत्र नियमनं व्याप्तिश् चेति द्वयं विवक्षितम् ।  
+तत्र "वस आच्छादने" इति धातौ व्याप्तिर् विवक्षिता ।  
+माधवीय-धातु-वृत्तौ "वसा -- शरीरान्तर्गत-स्नेह-द्रव्यं पचाद्य्-अचि टाप्, तद् धि व्याप्य तिष्ठति" इति "वस आच्छादने" इति धात्वर्थ-निरूपणावसर उक्तेः ॥
+
+एवं
+
+> छादयामि जगत् सर्वं भूत्वा सूर्य इवांशुभिः ।  
+> सर्व-भूताधिवासश् च वासुदेवस् ततः स्मृतः ॥ (शा. प.)
+
+इत्य् अत्र मोक्ष-धर्मे वासु-शब्दार्थ उक्तः ।  
+अत्र "सर्व-भूताधिवासं च" इति ब्रह्मबिन्दूक्तार्थ एव "सर्व-भूताधिवासश् च" इत्य् अत्र,  
+"यद् भूतेषु वसत्य् अपि" इत्य् अत्रोक्तार्थः "छादयामि जगत् सर्वम्" इत्य् अत्र च विवक्षितः ।  
+एवं
+
+> यथा च वह्निनाऽऽविष्टम् इन्धनं तन्मयं भवेत् ।  
+[[P6]]  
+> एवम् आच्छादितं तेन विश्वं तन्मयम् एव तत् ॥  
+> वासु-शब्दार्थ उद्दिष्टः (अ. सं. ५२. अ. ६४)
+
+इत्य् अहिर्बुध्न्य-संहितायाम् उक्तम्,  
+तत्र "सर्व-व्यापिनम् आत्मानम्" (श्वे. १.१६) इति श्रुत्य्-उक्त-सर्व-व्याप्तिः, "क्षीर-सर्पिर् इवार्पितम्" इत्य् अत्र तत्-पूर्वं
+
+> तिलेषु तैलं दधनीव सर्पिर् आपः स्रोतस्सु चारणीषु चाग्निः ।  
+> एवम् आत्माऽऽत्मनि गृह्यते ऽसौ (श्वे. १.१५)
+
+इत्य् अत्र च दृष्टान्त-मुखेन निरूपिता ।
+
+> घृतम् इव पयसि निगूढं भूते भूते च वसति विज्ञानम् ।  
+> सततं मन्थयितव्यं मनसा मन्थान-दण्डेन ॥ (ब्र. बि. उ. ४.२०)
+
+इत्य् अत्र "क्षीर-सर्पिर् इवार्पितम्" इत्य् अर्थ उक्तः ।  
+व्यापकस्य वासुदेवत्वम् अन्ते उक्तम् ।  
+"अरणीषु चाग्निः" इत्य् उक्तार्थः "यथा च वह्निनाऽविष्टम्" इत्य् अहिर्बुध्न्य-संहितायां निरूपितः ।  
+दृष्टान्त-द्वयोक्तार्थस्य वासुदेव एवोभयत्र निरूपणेन "सर्व-व्यापिनम्" इत्य् अत्र श्रुतौ वासु-शब्दार्थ एवं विवक्षितः ।  
+"ईशावास्यम्" इत्य् उक्तार्थः "तद् अन्तरस्य सर्वस्य तद् उ सर्वस्यास्य बाह्यतः" इत्य् अत्र "अन्तर् बहिश् च तत् सर्वम्" इति श्रुत्य्-अन्तरोक्त-दिशा विशदीकृतः ।  
+"अन्तर् बहिश् च व्याप्तिः नियमनार्था" इत्य् अन्तर्यामि-ब्राह्मणे "अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा" इत्य् अत्र "देवस्यैष महिमा तु लोके येनेदं भ्राम्यते ब्रह्म-चक्रम्" (श्वे. ६) इत्य् अत्र च स्पष्टम् ।  
+एवं च "ईशाऽऽवास्यम्", "तद् अन्तरस्य सर्वस्य" इति श्रुति-द्वयानुसारेण "यस्मिन् सर्वाणि भूतान्य् आत्मैवाभूत्" इत्य् अत्र "ईशा" इत्य् अत्रोक्त-नियमनस्य "वास्यम्", "तद् अन्तरस्य सर्वस्य" इत्य् अत्रोक्तान्तर्बहिर्व्याप्तेः प्रतीत्य्-अनुसारेणान्तः प्रविश्य नियन्तुर् एव विवक्षितत्वेन "सर्वाणि भूतानि आत्मा" इति सामानाधिकरण्यं न बाधायां नाप्य् अध्यासे इति निर्णीयते ॥
+
+> य [[यशोऽस्य|एको ऽस्य]] जगतो नित्यम् एव नान्यो हेतुर् विद्यत ईशनाय (श्वे. १७)
+
+इत्य् अत्र "क्षरात्मानाव् ईशते देव एकः" इत्य् उपक्रमोक्तेशितृत्वस्य आविद्यकत्व-निरसनेन पर-ब्रह्मणः अचिज्-जीवयोः ईशेशितव्य-भावस्य व्याप्य-व्यापक-भावस्य च संबन्धस्य मिथ्यात्वस्य परैर् उक्तस्य नावकाशः ॥
+
+नृसिंहोत्तरतापनीये च
+
+> अथैषो ऽकार आप्ततमार्थः आत्मन्य् एव नृसिंहे ब्रह्मणि वर्तते ।  
+> एष ह्य् एवाप्ततमः, एष ह साक्षी, एष ईश्वरः, अतस् सर्व-गतः ।  
+> न हीदं सर्वम् एष एव हि व्याप्ततमः,  
+> इदं सर्वं सद् अयम् आत्मा मायामात्रम्, एष एव [[आने|??]] एव हि व्याप्ततमः (५)
+
+इत्य् उक्तम् ।  
+अत्रात्मन्-शब्दस्य "यच् चाप्नोति" इति स्मार्त-निर्वचन-सिद्धार्थस्य अकारार्थत्वम् अभिधाय,  
+नियन्तृतया सर्व-गतत्वेन तद्-अर्थं विशदीकृत्यात्मनः सर्वस्य चाभेदं प्रतिषिध्य मायामात्रस्य सर्वस्य व्याप्ततमत्वेन आत्मन्-शब्दार्थ-पर्यालोचनया सर्वाभेदो नियन्तृत्व-विशिष्ट-व्यापकत्वेनोपपादित इति स्फुटं प्रतीयते ।  
+उत्तरत्र
+
+> सर्वो ह्य् अयम् आत्मा अयं हि सर्वान्तरः न हि [[सचै|किंचिन्]] निरात्मकम् आत्मैवेदं सर्वम्
+
+इति पूर्वोक्तार्थ एव विशदीकृतः ।  
+तद्-उत्तरत्रापि
+
+> अस्मिन् हि सर्वम्, अयं हि सर्वात्मा, अयं हि सर्वं, नैव अतो ऽद्वयः
+
+इत्य् उक्तम् ।  
+अत्र "यद् आदत्ते" इति स्मृत्य्-अनुसारेण धारणार्थम् आदत्त इत्यात्मन्-शब्द-व्युत्पत्त्या धारक-धार्ययोर् अभेदाभिप्रायेण सर्वाभेदस् सर्वाधारकत्वेन अद्वयत्वं नात्म-व्यतिरिक्त-वस्तु-शून्यत्वेनेत्य् अर्थः स्फुटः ।  
+एतेन
+
+> नात्र काचन भिदाऽस्ति, अत्र भिदाम् इव मन्यमानः शतधा सहस्रधा भिन्नो मृत्योर् मृत्युम् आप्नोति, तद् एतद् अद्वयम्
+
+इत्य् अत्र ब्रह्मानन्द-संमत-भेद-निषेधो न विवक्षितः ।  
+सर्व-व्यापकत्व-धारकत्वाभ्यां प्राक् सर्व-भेदस्योपपादितत्वेन तद्-अविरोधेनात्रापि भेद-निषेधस्य विवक्षितत्वावश्यम्-भावात् ॥
+
+अतश् च "सर्वाणि भूतानि आत्मैवाभूद् विजानतः" इत्य् अत्र (ई. उ.) एकत्वम् [[उक्तादशैवेति|उक्त-दिशैवेति]] सिद्धम् ।  
+एतेन "यो ऽसाव् असौ पुरुषः सो ऽहम् अस्मि" इत्य् उत्तर-वाक्ये ऽपि सामानाधिकरण्यं न जीव-ब्रह्माभेदेन,  
+अपि तु जीवान्तर्याम्य्-अभेदेनैव विवक्षितम् ।  
+अयम् अर्थः उत्तरत्र निरूपयिष्यते ॥
+
+पर-मते "याथातथ्यतो ऽर्थान् व्यदधाच् छाश्वतीभ्यः समाभ्यः" इति जगत्-सत्यत्व-बोधकेशावास्य-श्रुतिर् अपि विरुध्यते ।  
+जगतः सत्यत्वेन उपादानोपादेय-भाव-निबन्धनम् एव सामानाधिकरण्यं सर्वत्रेत्य् अर्थो ऽपि दृढीकृतो भवति ॥
+
+[[P7]]
+
+### "याथातथ्यतो ऽर्थान्" इति श्रुति-विचारः
+
+"याथातथ्यतो ऽर्थान् व्यदधाच् छाश्वतीभ्यः समाभ्यः" इति श्रुत्या परमात्म-सृष्टानां पदार्थानां सत्यत्वं सिध्यति ।  
+अत्र "तथ्यत" इत्य् एवोपपत्तौ याथेत्यस्य वैयर्थ्य-परिहाराय [[वक्तथाभावः|??]] याथातथ्यं विवक्षितम् ।  
+"धाता यथा-पूर्वम् अकल्पयत्" इति श्रुत्य्-अर्थ एवात्र प्रतिपाद्य इति [[पन्द्रिकांत (बु.) अनुपादया|चन्द्रिकायाम् (बृ.) अनुपादेयम्]] ।  
+"योग्यता-वीप्सा-पदार्थानतिवृत्ति-सादृश्यानि यथार्थाः" इति वैयाकरणोक्त्या "याथातथ्यतः" इत्य् अत्र यथा-शब्दः अनतिवृत्ति-परः ।  
+तथ्यम् अनतिक्रम्य यथातथ्यम्, यथातथ्यम् एव याथातथ्यम्, [[प्रज्ञादित्यास्वार्थ अ|प्रज्ञादिभ्यश् च स्वार्थे ऽण्]] ।  
+वस्तुतस् तु यथातथ्य-शब्दात् "तस्येदम्" इत्य् अणि याथातथ्यम् ।  
+याथातथ्यात् याथातथ्यतः, तथ्यानतिवृत्ति-संबन्धिन इत्य् अर्थः ।  
+वा सार्व-विभक्तिकस् तसिः ।  
+तथ्यानतिवृत्ति-संबन्धिनो ऽर्थान् इत्य् अर्थः ।  
+तत्र "तथ्यत" इत्य् उक्तौ दृष्टि-सृष्टि-कार्य-सामान्यस्यापि [[प्रादिकन्न|??]] तद्-व्युदास-संभवे ऽपि [[अवि-बारी हरिसृप्रसङ्गीकारण|??]] अविद्यायाः व्यावहारिक-सत्यत्वाङ्गीकारेण तद्-व्युदासो न भवति ।  
+अतः तथ्यानतिक्रम-रूपार्थ-वाचके "याथातथ्य" इत्य् उक्तम् इति याथातथ्यस्य सार्थक्यम् ।  
+एवम् उक्त्वा प्रकृत्य्-आदीनां सर्वेषां सृष्टानां व्यावहारिकत्वम् एव,  
+[[नाना एव|??]] कालाबाध्यत्वं पारमार्थ्यं [[निविशति|??]] ।  
+अतः तथ्यानतिक्रमस्यापि सत्त्वेन [[भत-द्वयानुपदेोधनाथ|??]] तथ्यत इत्य् अनभिधाय याथातथ्यत इत्य् उक्तम् ।  
+मूल-प्रकृतेः ज्ञानाबाध्यत्व-सिद्धौ कार्याणाम् अपि ज्ञानाबाध्यत्वं सिद्धान्तः ॥  
+द्वितीयार्थे तसि-प्रत्यये तु [[साझा संपाम्|??]] ।  
+"धाता यथा-पूर्वम् अकल्पयत्" इति श्रुत्य्-अर्थस्यात्र [[विद्याधनत्वं|??]] "यथा-पूर्वम् अर्थान् व्यधात्" इत्य् एव श्रुति-क्रमः स्यात्, न तु "याथातथ्यतो ऽर्थान् व्यदधात्" इति ।  
+अतः इयं श्रुतिः [[अर्थानानपारमा व्युदयति|अर्थानाम् अपारमार्थ्यं व्युदस्यति]] ।  
+तद् एतत् सर्वम् अभिव्यक्तम् आचार्य-पादैः --  
+"याथातथ्यतो व्यदधात्, न पुनर् ऐन्द्रजालि[[Taq bad gaaaaínía|??]]" ([[C--41|ई. भा.]]) [[zid|इति]] ॥
+
+
+एतेन [[वस्तु न|??]] प्रत्ययः [[स्वार्थः|स्वार्थे]] वैयर्थ्यात्,  
+किंतु [[मन्दस्य वाकयाद्|??]] भावार्थकः [[पञ्चभ्य- यनसिप|??]] ।  
+तथा च याथातथ्य-भावं प्रतिसन्धाय व्यधाद् इत्य् अर्थः [[पत्रिका (आवा)अनुपादया|चन्द्रिकायाम् अनुपादेया]] ॥  
+[[तथातथाशब्दयोः वादृशताशार्थकत्वस्यैवासिद्धः|यथा-तथा-शब्दयोः यादृश-तादृशार्थकत्वस्यैवासिद्धेः]] ।  
+यथा-तथेत्य् अत्र "प्रकार-वचने थाल्" (पा. सू. ५-३-२३) इति सूत्र-विहित-[[याजयः|थाल्-प्रत्ययः]] प्रकारार्थक इति यथा-तथा-शब्दौ धर्म-परौ ।  
+समभिव्याहृत-पदार्थ-[[मंदनान्यवत्संभवति|??]] ।  
+[[श्रावयवार्थ श्रानाशेत्यत्र|??]] "त्यदादिषु दृशो ऽनालोचने कञ् च" (पा. सू. ३.२.६०)
+
+> कर्म-कर्ताऽयं, तम् इमं पश्यन् जनाः सो ऽयं स एव दृश्यमानस् तम् इवात्मानं पश्यति तादृक्
+
+इति [[हात बसून|??]] महाभाष्यानुसारेण स इव पश्यति ज्ञान-विषयो भवतीति विग्रहेण यादृश-तादृश-शब्दौ [[धर्मिषगविति|धर्मि-परौ इति]] यथा-तथा इत्य् एतत्-समानार्थकत्वं [[वाहाताय्यमन्दरसिद्धमेव|याथातथ्यम् इत्य् अत्र असिद्धम् एव]] ।  
+एवं "[[पानी|??]]" इति पञ्चम्य्-आश्रयणम् अप्य् अस्वरसम् ॥
+
+गुरुचन्द्रिकायाम् --
+
+> [[किन|किं च]] यथा-शब्दस्य योग्यता-वीप्सा-पदार्थानतिवृत्त्य्-अर्थकत्व-संभवात्  
+> त्वन्-मत-रीत्या [[वादा- मेन तथावविक्रमीको 'तीन'|??]] इत्य् अनेनैव सिद्धार्थस्य [[चैव यत्|??]] ।  
+> उपादानतया [[तथा नविनाक्त्या सत्यपादानका सर्वानर्थान् व्यदद्यादित्यर्थ यमन उपादानस्य या जगत्त्वं नतु वस्तुतरसत्य मि निवासर्वाभाद् उन्मादिन्दम मलाशयेनाह|??]] --  
+> न जगत् सत्यम् इति । (अस.) [[नबन्माष|??]]  
+> इत्य् अनेन [[जमीन वार्थान व्यर्शमति वाच्नू|??]] ।  
+> [[गिनित्यमात्रातिनिरासाय|??]] कार्य-तादात्म्याश्रय-हेतुमत्त्वार्थकत्वेन [[तदवयवत्|??]]
+
+इत्य् उक्तिर् अत्रानुपादेया ।  
+कार्य-तादात्म्याश्रयत्वम् अपि "व्यदधात्" इत्य् अत्र यः कर्ता स एव कार्य-तादात्म्याश्रय-हेतुः [[वाशास्यत इत्यत्र विवक्षित इत्यत्र न किनिकम|??]] ।  
+कार्यस्य सङ्कोच-विकासात्मक-परिणाम-[[स्वयविनयानसचाकपरिणामाचयः हनुरल गाथा स्वनिवशित्यात्|??]] ।  
+तस्य तथ्यानतिक्रमः [[बागवायागन एक नतु जनक नायका तुगुकाममाविरोधः श्रुती|??]]
+
+[[P8]]
+
+[[वखितो|??]] भवति ।  
+तथ्यत इत्य् उक्तौ व्यावहारिक-सत्यत्वम् आदायापि तद्-उपपत्तिः स्यात्,  
+अतो याथातथ्यत इत्य् उक्तम् ।  
+तथा-शब्दस्य सत्यार्थकत्वम् इति गुरुचन्द्रिकोक्त-रीत्या [[दरेऽपि|??]] भावार्थक-ष्यञ्-प्रत्ययेन अर्थ-निष्ठ-याथातथ्यम् एव विवक्षितम् ।  
+तथ्यतो ऽर्थान् इत्य् उक्ते कार्य-भूतानां प्रातीतिक-व्युदास-मात्रेण तच्-छब्द-सार्थक्यम् इति स्यात् ।  
+अनतिक्रम-रूपार्थ-विवक्षायां तु कार्य-पदार्थानाम् अभेदेन तथ्यानतिक्रमस्य कदाचित् तथ्यत्वाभावे ऽसिद्ध्या अनतिक्रम-रूपार्थो बाधितो भवेत् ।  
+एवं च कार्य-पदार्थानां साक्षाद् एव ज्ञानाबाध्यत्व-लाभार्थं याथातथ्यत इत्य् अत्र याथेत्यस्य सार्थक्यम् एतत्-पक्षे ऽपि संभवति ॥
+
+### अन्तर्यामि-तत्त्व-विचारः
+
+अतश् च तद्-ऐकार्थ्येन "यत्र त्वस्य सर्वम् आत्मैवाभूत्" (बृ.) इत्य् अत्रापि ईशावास्योक्तार्थः विवक्षितः ।  
+अत एव तद्-उत्तरं "येनेदं सर्वं विजानाति तं केन विजानीयात्, विज्ञातारम् अरे केन विजानीयात्" [[इत्युक्तिरसङ्गच्छते|इत्य् उक्तिः सङ्गच्छते]] ।  
+तत्र "येन" इत्य् एनेन सर्व-भूत-विज्ञान-हेतुत्वम् आत्मनः प्रतिपादितम् ।  
+"आत्मा वा अरे द्रष्टव्यः" इत्य् उपक्रमे "आत्मनो वा अरे दर्शनेन इदं सर्वं विदितम्" (बृ. ४.३.५) इत्य् अत्र आत्म-ज्ञानस्य सर्व-वेदन-हेतुत्वं प्रतिपादितम् ।  
+अन्तर्यामि-ब्राह्मणे च
+
+> वेत्थ नु त्वं काप्य तम् अन्तर्यामिणं य इमं च लोकं परं च लोकं सर्वाणि भूतानि यो ऽन्तरो यमयति (बृ. ५.७.१)
+
+इत्य् अनन्तरं
+
+> यो वै तत् काप्य सूत्रं विद्यात् तं चान्तर्यामिणम् इति स ब्रह्मवित् स लोकवित् स वेदवित् स भूतवित् स आत्मवित् स सर्ववित् (बृ. ५.७.१)
+
+इत्य् अत्रान्तर्याम्य्-आत्म-ज्ञानिनः सर्व-वेदितृत्वोक्त्या,  
+तद्-ऐकरस्येन मैत्रेयी-ब्राह्मणोपक्रमे ऽपि अन्तर्याम्य्-आत्म-ज्ञानस्य सर्व-वेदन-हेतुत्वस्य विवक्षितत्वेन,  
+"येनेदं सर्वं विजानाति" इत्य् उपसंहारे आत्मनः सर्व-वेदन-हेतुत्व-प्रतिपादनेन च,  
+उभयोर् हेतुत्वस्य प्राग्-उक्त-रीत्या विवक्षितत्वेन आत्मनः सङ्कल्प-विशिष्ट-वेषेण अव्यवहित-हेतुत्वं विवक्षितम् इति निश्चीयते ।  
+"तं केन विजानीयात्" इत्य् अत्र परमात्म-सङ्कल्पम् अन्तरा न केनापि ज्ञानं संभवति इति विवक्षितम् ॥  
+"विज्ञातारम् अरे" इत्य् उत्तरत्र विज्ञातृत्व-कथनं भूत-पूर्व-गत्येति (शं.) भाष्ये (१४-२२) उक्तया रीत्या भूत-पूर्व-गत्य्-आश्रयणेन विज्ञातृत्वं न विवक्षितम्,  
+अपि तु तात्त्विक-विज्ञातृत्वम् एव विवक्षितम् इति युक्तम् ।  
+अतश् च "यत्र त्वस्य सर्वम् आत्मैवाभूत्" इत्य् अत्र सिद्धान्ति-सम्मतार्थ एव युक्तः ॥
+
+### सर्वत्र-प्रसिद्ध्य्-अधिकरण-विचारः
+
+तद् एतत् सर्वम् अभिप्रेत्य सर्वत्र-प्रसिद्ध्य्-अधिकरणे "[[सर्ववत्विति सर्वात्मात्रहोश :|सर्वत्रेति सर्वात्मा ब्रह्मेति]]" वृत्तिकाराः प्राहुः ।  
+अत्र "ईशाऽऽवास्यम्" इत्याद्य्-उपनिषत् स्वोक्तार्थे प्रमाणम् इति सूचितम् ।  
+अधिकरणे चात्र "शब्द-विशेषात्" (१.२.५), "स्मृतेश् च" (१.२.६) इति सूत्रयोः जीव-ब्रह्म-भेदो विवक्षित इति परेषाम् अपि (शं.) संमतम् ।  
+"स्मृतेश् च" इत्य् अत्र "ईश्वरः सर्व-भूतानां हृद्-देशे ऽर्जुन तिष्ठति" (गी. १८.६२) इत्यादि-वचनं परैर् अभ्युपन्यस्तम् ।  
+"सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर् ज्ञानम् अपोहनं च" (१५-१५) इति गीता-पञ्चदशोक्तार्थः "ईश्वरः सर्व-भूतानाम्" इत्य् अत्रापि विवक्षितः ।  
+"सर्वस्य चाहं हृदि सन्निविष्टः" इत्य् अत्र परमात्मनः हृदि स्थितेः जीव-ज्ञान-संपादनार्थत्वं स्फुटम् ॥
+
+"ईश्वरः सर्व-भूतानाम्" इत्याद्य्-उत्तरं "तत्-प्रसादात् परां शान्तिं स्थानं प्राप्स्यसि शाश्वतम्" (१८.६२) इति गीतोक्तार्थः "हार्दानुगृहीतः शताधिकया" (४.२.१६) इति सूत्रे ऽभिप्रेतः ।  
+एवं च "विवक्षित-गुणोपपत्तेश् च" (१.२.२) इति सूत्रे सौलभ्योपयुक्त-दया-सौशील्य-वात्सल्यादि-गुणा अपि विवक्षिताः ।  
+अवश्यम् एतद्-गुणानुसन्धान-मूलकाध्यवसायः यस्य तस्य "एतम् इतः प्रेत्याभिसंभविताऽस्मि" इत्य् अत्र अभीत्य्-उपसर्गेण उपासना-विषयातिरिक्त-गुणादि-विशिष्ट-ब्रह्म-प्राप्तिः उपासन-फलं तर-तम-भावानापन्नम् एव संभवतीति बोध्यते ।  
+"यस्य चैतादृशाध्यवसायो नास्ति तस्यैव उपासनायाः तर-तम-भावापन्नं फलम्" इत्य् उत्प्रेक्षा ऽत्र [[काचः|??]] ।  
+पुत्राणां दाय-भागवत् उपासकस्यापीदं फलम् अविशिष्टम् एव ।  
+"अर्भकौकस्त्वात्" (१.२.७) इति सूत्रे अर्भक-पदेन
+
+> इन्द्रो राजा जगतो य ईशे (तै. आ.),  
+> एक इद् राजा जगतो बभूव (हि. सू.),  
+> स वा अयम् आत्मा सर्वेषां भूतानाम् अधिपतिः सर्वेषां भूतानां राजा (बृ. ४.५.१५)
+
+इति श्रुत्य्-उक्त-दिशा परस्य ब्रह्मणो राजत्वेन तत्-कुमारत्वं जीवानां प्रकाशितम् ॥
+
+[[P9]]
+
+### राजकुमार-नयः, वृत्तिकार-सिद्धान्तश् च
+
+ऋक्-संहितायां -- "द्वा सुपर्णा" (१.१६४.२०) इति श्रुत्य्-अनन्तरम्
+
+> इनो विश्वस्य भुवनस्य गोपाः स मा धीरः पाकम् अत्रा विवेश (२१)  
+> तस्येद् आहुः पिप्पलं स्वाद्व् अग्रे तन् नोन् नशद् यः पितरं न वेद (२२)
+
+इति वाक्य-द्वयं राजकुमार-नये मूलम् ।  
+"सर्वं खल्व् इदं ब्रह्म" (छां. ३.१४) इत्य् अत्र सामानाधिकरण्यं यादृशं तादृशम् एव  
+"यस्मिन् सर्वाणि भूतान्य् आत्मैवाभूत्" (ई. ७),  
+"यत्र त्वस्य सर्वम् आत्मैवाभूत्" (बृ. ४.४.१४),  
+"अहं ब्रह्मास्मि" (बृ. ३.४.१०),  
+"तत् त्वम् असि" (छां. ६.८.७)  
+इत्यादावपि सामानाधिकरण्यम् इति वृत्तिकाराणाम् आशयः ।  
+एवं वाक्यकारस्यापि ।  
+अयम् अर्थः निरूपयिष्यते ।  
+"सलिल एको द्रष्टाऽद्वैतो भवति" (छां. ६.३.३२),  
+"सद् एव सोम्येदम् अग्र आसीद् एकम् एवाद्वितीयम्" (छां. ६.२०)  
+इत्यादावपि पर-संमताद्वैतं न विवक्षितम् इत्य् उत्तरत्र निरूपयिष्यते ।  
+एवं च "यत्र हि द्वैतम् इव भवति" (बृ. ४.४.१) इति श्रुतौ स्वरूप-परिणाम-विवर्त-वादि-मत-द्वयं न विवक्षितम्,  
+अपि तु वृत्तिकार-मतम् एवेति सिद्धम् ॥
+
+### मध्व-मत-प्रदर्शनम् (आनन्दतीर्थ-भाष्यम्)
+
+"यत्र हि द्वैतम् इव भवति" इति श्रुतौ द्वैतम् एव सिद्धान्ततया विवक्षितम् इति नवीनाः (आ. ती.) वदन्ति ।  
+"यत्र हि द्वैतम् इव भवति" इत्यतः पूर्वं
+
+> स यथा सैन्धव-खिल्य उदके प्रास्त उदकम् एवानुविलीयेत,  
+> न हास्योद्ग्रहणायेव स्याद् यतो यतस् त्व् आददीत लवणम् एव;  
+> एवं वा अरे इदं महद् भूतम् अनन्तम् अपारं विज्ञान-घन एवैतेभ्यो भूतेभ्यः समुत्थाय तान्य् एवानुविनश्यति,  
+> न प्रेत्य संज्ञाऽस्तीत्य् अरे ब्रवीमीति होवाच याज्ञवल्क्यः । (४.४.१२)  
+> सा होवाच मैत्रेयी अत्रैव मा भगवान् मूमुहन् न प्रेत्य संज्ञाऽस्तीति ।  
+> स होवाच न वा अरे ऽहं मोहं ब्रवीम्य् अलं वा अरे इदं विज्ञानाय । (१३)
+
+इति श्रूयते ।  
+अत्र (आ. ती.) भाष्यम् --
+
+> एवम् एव सैन्धव-खिल्यस्य विलीनस्य समस्ताम्भसां वरुणो ऽपां [[खातोवा|नाथो वा]] समुद्राख्य आश्रयः ।  
+> वरुणवद् [[अर्पा वातवद्वा|अपां नाथवद् वा]]ऽनन्तो ऽपारो भगवान् ।  
+> जीवस् त्व् अयं विज्ञान-घनाख्यां भूत-सम्बाधाज् जातः संश् च लयम् अनुभवन् तम् आप्नोति, समुद्रे प्रास्त-सैन्धव-खिल्यवत् ।  
+> समुद्र-जल-स्थानीया मुक्ता बहवः एक-स्वभावाः ।  
+> बहवो हि जल-परमाणवः, सामुद्रं जलम् एकाश्रयम् ।  
+> "मुक्तानां संज्ञा ऽपि [[अन्यनज्ञायते शास्त्रविना|अज्ञैर् न ज्ञायते]]" इति "न प्रेत्य संज्ञा नास्तीत्य्" उक्त्या,  
+> "अलं वा अरे इदं विज्ञानाय" इत्य् उक्तेः,  
+> "न विजानाति" इत्य् उक्ते प्रतिज्ञा-विरोधः, न च सर्वाज्ञानं पुरुषार्थः ।  
+> इव-शब्दस् तु अस्वातन्त्र्यार्थे, न हि तद्-अधीनं पृथग् इवेत्य् उच्यते ।  
+> तस्माद् अमुक्तैर् न ज्ञायत इति संज्ञा नास्तीत्य् उक्तम् ।  
+>
+> सर्वम् एतज् जगच् चैव निःसृतं तुरगाननात् ।  
+> वरुणस्य वशे यद्वद् आप एवं वशे हरेः ॥  
+> सर्वे बद्धाश् च मुक्ताश् च तारतम्यात्मना स्थिताः ।  
+> यदि मुक्तस्य विज्ञानं गन्धादि-विषये न चेत् ॥  
+> तथैव भगवद्-रूप-स्वरूपे च परस्परम् ।  
+> एवम् अज्ञान-रूपां तां मुक्तिं को नाम वाञ्छति ॥  
+> तस्माद् विष्णोर् वशे सर्वे यथेष्टम् उपभोगिनः ।  
+> मुक्तास् सदा [[तारतम्यन्ति पुन्त्या|तारतम्यं हि यान्त्य् आ]] ब्रह्मणो ऽखिलाः ॥  
+>
+> इति हयग्रीव-संहितायाम् ।
+
+इति चतुर्थे,
+
+> न वा अहम् इमं विजानामीति अज्ञो ऽयम् इमं परमात्मानं जीवो न जानातीत्य् अत्रैव भगवान् मोहान्तं मोहाख्यं नाशम् [[अपिपतत्|??]] प्रापयामास ।  
+> "अतो ऽहं ब्रह्मास्मि" इत्यादिषु अहं-शब्दो ऽहेयत्व-वाचीति सिद्धम् ।  
+> अन्यथा कथम् "अहं विजानाति" इति युज्यते ?  
+> एतावद् विज्ञातुः परमात्मनो विज्ञानादिकम् अत्र ह्य् अमृतत्वं मोक्षः
+
+इति षष्ठे च ॥
+
+उत्क्रान्ति-पादीयानुव्याख्याने --
+
+> संज्ञा नास्तीत्य् अपि ह्य् अस्य [[नामुक्तशयततिहि|नामुक्त-ज्ञायतेति हि]] ।  
+> धर्मानुच्छित्तिम् एवास्य यतो वक्त्य् उत्तर-श्रुतिः ॥  
+> आशङ्क्यास्य ज्ञान-हानिं मैत्रेय्या मोहम् आह माम् ।  
+> भवान् इत्य् उक्तवत्या हि नाहं मोहं वदामि ते ।  
+> इत्य् उक्त्वा याज्ञवल्क्यो हि स्वरूप-नाशम् ऊचिवान् ।  
+> ज्ञान-रूपस्य विज्ञान-नाशस् तन्-नाश एव यत् ।  
+> इति शून्य-मतोच्छित्त्यै पुनर् आनन्द-पूर्वकान् ।  
+> धर्मान् आहाप्य् अनुच्छिन्नान् तान् किं कैर् विनिवारितान् ॥  
+> मात्रा-संसर्गम् अप्य् आह तथा माध्यन्दिन-श्रुतिः ।  
+> आचिक्षेप मतं तच् च [[यस्मिन्नविधया दनम्|??]] ।  
+> घ्राणादि-भोगाभावस्य त्व् अनिष्टत्व-हृदा श्रुतिः ।  
+> येनेदम् अखिलं वेद विज्ञातारं स्वम् एव च ॥  
+> केन तं च विजानीयाद् इत्य् अनिष्टं च सर्वथा ॥  
+> नाखिल-ज्ञापको विष्णुर् अज्ञेयो [[नियमेनाह|नियमेन हि]] ।  
+> तज्-ज्ञानार्थं हि वेदानाम् अखिलानां प्रवर्तनम् ।  
+> प्रत्यक्षम् आत्म-विज्ञानाविरोधानुभवाद् अपि ।  
+> न स्व-विज्ञप्तितायां च विरोधः [[कमनयते|कथम् इष्यते]] ॥  
+> कर्तृ-कर्म-विरोधश् च नित्यानुभव-रोधतः ।  
+> कथम् एवम् [[पग|उपग]][[P10]]च्छेद् विरोधो ऽदृष्ट-बाधनम् ॥  
+> सो ऽश्नुते सर्व-कामांश् च कामान्नी काम-रूप्य् अथ ।  
+> इत्यादि-श्रुतयश् चोक्तम् अर्थम् एव वदन्ति हि ॥  
+> अस्वातन्त्र्याद् इवेत्य् उक्तं न द्वैताभावतः क्वचित् ॥  
+> आत्मैवाभूद् इति ह्य् अस्माद् अविशेष-प्रसङ्गतः ।  
+> अस्वातन्त्र्योपमा भेद-भेदेष्व् इव उदीरिता ।  
+> शब्द-तत्त्वम् इति प्रोक्तं मैत्रेय्य्-उक्तोत्तरं न किम् ।  
+> सुखादि-धर्म-हानौ [[मुक्तः|मुक्तेः]] किं च प्रयोजनम् ।
+
+इति,
+
+> न ब्रह्म-रूपत्वम् अमुष्य देहिनो मुक्ताव् अपि स्यात् [[ममया|समता]] कथंचित् ।  
+> स ब्रह्म-सहितो ऽशेष-भोगान् भुङ्क्ते तथोपेत्य सुखार्णवं तम् ।  
+> यत् तत् परं ज्योतिर् उपेत्य जीवो निज-स्वरूपत्वम् अवाप्य कामान् ।  
+> भुङ्क्ते स देवः पुरुषोत्तमो ऽजः आत्मेति चोक्तो गुण-पूर्ति-हेतोः ।  
+> सेतुः स देवो ऽखिल-मुक्ति-भाजाम् उतामृतस्येष्ट ईशिता यत् ।  
+> इत्यादि-वाक्यैर् भगवद्-वशस् सन् भुङ्क्ते ऽखिलान् मुक्ति-गतो ऽपि भोगान् ॥
+
+इति चोक्तम् ॥
+
+
+अत्र सुधा --
+
+> "न प्रेत्य संज्ञाऽस्तीत्य् अपि" श्रुतिर् अस्य मुक्तस्यामुक्त-ज्ञेयता नास्तीत्य् एव वक्ति, न तु मुक्तो न जानातीति ।  
+> एको हि-शब्दः एवार्थः ।  
+> द्वितीयस् तु स्वोक्तार्थस्य शब्द-शक्त्य्-अनतिक्रमं सूचयति ।  
+> तथा हि ।  
+> प्रेत्य मरणानन्तरं संज्ञा ज्ञानं नास्तीति तावच् छ्रौतो ऽर्थः ।  
+> तत्र प्रकरण-वशात् "प्रेत्य" इत्य् एतेन मरण-विशेष-मोक्षानन्तरम् इति व्याख्येयम् ।  
+> ज्ञानं तु मुक्त-संबन्धि प्रतिषिध्यमानं तत्-कर्तृकम् एवेति कल्पने न नियामकं पश्यामः ।  
+> अतस् तत्-कर्मक एव ज्ञान-प्रतिषेधो विज्ञायते ।  
+> सर्वथाऽज्ञेयतायां च [[या नांचासत्त्वं|??]] प्रसज्यत इत्य् अमुक्त-ज्ञेयता-निषेध इति निरूप्यते ।  
+> अमुक्तानाम् अप्य् अस्मदादीनाम् अपरोक्ष-ज्ञानस्यायं प्रतिषेधः ।  
+> नारदादिभिर् आपरोक्ष्येणास्मदादिभिश् च शास्त्रेण तज्-ज्ञानात् ।  
+> अत एव सं-शब्द-प्रयोग इति ।  
+> ननु साधारणे वाक्ये मुक्त-विषयस्य ज्ञानस्यायं प्रतिषेधो, न तु तत्-कर्तृकस्येति कुतः कल्प्यत इत्य् अत आह -- धर्मेति ।  
+> यतः कारणात् "अयम् आत्माऽनुच्छित्ति-धर्मा" इत्य् उत्तरत्र मुक्तात्मनो धर्मानुच्छित्तिम् एव वक्ति ।  
+> न विद्यत उच्छित्तिर् येषां तथोक्ताः अनुच्छित्तयो धर्मा यस्यासाव् अनुच्छित्ति-धर्मेति ।  
+> [[रस्म देवं व्याख्यातइति|तस्माद् एवं व्याख्यात इति]] ।  
+> स्याद् एतत् ।  
+> "अनुच्छित्ति-धर्मा" इत्य् एतत् संख्यादि-धर्माणाम् अनुच्छित्तिं वक्तीत्य् अपि शक्यते वक्तुम् ।  
+> यद् वा उच्छित्तेर् अभावो ऽनुच्छित्तिः, सा धर्मो यस्यासाव् अनुच्छित्ति-धर्मेति ।  
+> तत् कथम् इत्य् एतन्-नियामकम् इत्याशङ्का-निरासाय आदि-वाक्यं व्याचष्टे -- आशङ्क्येति ।  
+> "विज्ञान-घन एवैतेभ्यो भूतेभ्यः समुत्थाय तान्य् एवानुविनश्यति न प्रेत्य संज्ञाऽस्ति" --  
+> विज्ञान-मूर्तिर् [[ग्यमानादिरपि|??]] चरमे जन्मनि एतेभ्यो भूतेभ्यः समुत्थाय भूतात्मक-शरीरोत्पत्ति-निमित्तं [[मं वो पन्न|संपन्न]]-व्यवहार-विषयो भूत्वा पुनस् तानि भूतान्य् अन्व् एव तन्-नाश-निमित्तम् एव नित्यो ऽपि विनश्यति ।  
+> विनष्ट-व्यवहार-गोचर-विषयो भवति ।  
+> अपवृज्यत इति यावत् ।  
+> ततः प्रेत्य मोक्षानन्तरम् अस्य मुक्तस्य संज्ञा ज्ञानं नास्तीत्य् अविशदं याज्ञवल्क्य-वाक्यं श्रुत्वाऽस्य मुक्तस्य ज्ञान-हानिम् [[आ|आशङ्क्य]] --  
+> "कथम् एतेन वाक्येन मुक्तो न जानातीत्य् उच्यते" इति मत्वा --  
+> मैत्रेय्या "अत्रैव मा भगवान् मोहान्तम् आपीपद्" इति वाक्येन "भवान् मां प्रति यद् आह मुक्तो न जानातीति तन् मोहकम् एव" इत्य् अर्थम् उक्तवत्या चोदित इति शेषः ।  
+> याज्ञवल्क्यः "न वा अरे ऽहं मोहं ब्रवीमि" इत्य् अनेन ज्ञानोपदेशाय प्रवृत्तो ऽहं परम-प्रियायै ते मोहं न वदामीति प्रतिज्ञाम् उक्त्वा,  
+> कथम् इत्य् आशङ्कायाम् "अविनाशी वा अरे ऽयम् आत्मा" इत्य् आत्म-स्वरूपानाशम् ऊचिवान् ॥  
+> यद् वा, आशङ्क्येति चिन्तने ल्यप् ।  
+> याज्ञवल्क्यः मुग्धेन वचसाऽस्या मैत्रेय्या ज्ञान-हानिम् [[आशङ्कयाचित्रानिति|आशङ्क्याचिन्तयद् इति]] योजना ।  
+> तस्यास् तथाऽशङ्का जाता इत्य् अत्र किं मानम् इत्य् अत्रोक्तम् -- "मोहम् आह भवान् इत्य् उक्तवत्या हीति" वचन-लिङ्गेनाशङ्काऽवगम्यत इत्य् अर्थः ।  
+> अयम् अर्थः स्पष्ट एव श्रुताव् इति द्वितीयो हि-शब्दः ।  
+> ज्ञान-विनाश-वचनं मोहकम् इत्य् आक्षिप्ते स्वरूपानाशो ऽसङ्गतः कथम् उक्त इत्य् अत आह -- ज्ञान-स्वरूपस्येति ।  
+> यद् यस्माज् ज्ञान-रूपस् तावद् आत्मा, तस्य च विज्ञान-नाशो नाम तन्-नाश एव ।  
+> न चात्म-नाशो ऽस्ति, तथा सति मुक्तेर् अपुरुषार्थत्व-प्रसङ्गात् ।  
+> अतो न ज्ञान-नाशो ऽस्ति ।  
+> अत एव न मद्-वचनं तद्-अर्थं, किं तु मुक्तानां मुक्त-विषया संज्ञा नास्ति ॥  
+> मुक्तानाम् एव वा [[त्रा वृतिरूपा|स्मृति-रूपा]] संज्ञा नास्तीत्य् आदिर् एव मद्-वचनार्थ इत्य् अभिप्रायवान् स्वरूपानाशम् ऊचिवान् इति संबन्धः ।  
+> इतो ऽपि संज्ञा नास्तीति वाक्यम् उक्तार्थम् एवेत्याह -- आचिक्षेपेति ।  
+> श्रुतिर् इति वक्ष्यति ।  
+> "यत्र हि द्वैतम् इव भवति" इत्यादी उत्तरा श्रुतिर् यस्मिन् मते मुक्तस्य [[वादनं|??]] रूपादि-विषय-भोगो नास्तीत्य् अभ्युपगमस् तन्-मतम् आचिक्षेप निन्दितवतीति ।  
+> ततश् च न तद्-वाक्यं मुक्तस्य ज्ञानाभावं प्रतिपादयति ।  
+> न हि ज्ञान-रहितस्य घट-कल्पस्य विषय-संसर्गो वा तद्-अभाव-निन्दा वोपपद्यते ।  
+> कथम् आचिक्षेपेति चेत् ।  
+> उच्यते --  
+[[P11]]  
+> यत्र यदि द्वैतं भवति तत् तत्रेतर इतरं पश्यतीत्यादिना व्याप्तिम् अभिधाय,  
+> हि-शब्देन तस्याः प्रमितत्वं चोक्त्वा,  
+> यत्र यदि त्व् अस्यात्मनो ऽपेक्षितं सर्वम् आत्मैवाभूत् स्व-व्यतिरिक्तं न स्यात्,  
+> तत् तर्हि केन साधनेन कम् अर्थं पश्येत् ?  
+> न केनापि किंचिद् इत्य् अनिष्ट-प्रसङ्गो ऽभिधीयते ।  
+> एवं तर्हि यदि मुक्तौ द्वैतं न स्यात् तदा रूप-दर्शनादिकं न भवेद् इति तर्कितं भवति ।  
+> तथा च द्वैताभाव-मतम् अनया आक्षिप्तं न विषय-भोगाभाव-मतम् इत्य् अत आह -- घ्राणादीतीति
+
+इति ॥
+
+[[ब्रह्म पर दो यत्रात्मनां ब्रह्मवेद|??]] इत्यादौ "इदं यद् अयम् आत्मा" इत्य् अत्र "यद् अयम् आत्मा", "यत्रायम् आत्मा" --
+
+> अन्यत्र परिज्ञान-दोषे, ते तत्र परिज्ञान-युक्तं भवति,  
+> अन्यथा "अन्यद् आत्मना ब्रह्म वेद" इति स्यात्,  
+> "यदा च स्याद्" इत्य् अर्थे सप्तम्य्-अर्थे प्रथमः
+
+इति सूत्रम् ।  
+इति षष्ठे "यत् तन् न पश्यति" इत्य् अत्र द्रष्टृ-मात्र-निषेधेन तस्यैव सर्व-द्रष्टृत्वम्,  
+अत्र च "यत्र वा अन्यद् इव स्यात्" इत्य् अपि [[सहियते|संगृह्यते]] ।
+
+> तस्माद् यत्र किंचिद् अपि स्वातन्त्र्यम् अन्यस्य भवति तत्रैव भगवतो ऽन्यः पुरुषः भगवतो ऽन्यं पश्यतीत्यादि [[युज्यत देव नास्ति|??]] स्वतः ।  
+> अतो नान्यो ऽन्यं पश्येद् इत्य् अर्थः ।  
+> अन्यद् इति इव-शब्दो ऽल्प-स्वातन्त्र्यार्थे ।  
+> राज्ञः [[थमिव|सम इव]] भृत्य इतिवत् ।  
+> "उपमार्थे तथा लीव-शब्दः प्रयुज्यते" इति शब्द-निर्णये ।  
+> "स्वरूप-भेदे स्वातन्त्र्ये विशेषेण विलक्षणे ।  
+> अन्य-शब्दश् च मुख्येषु प्रयोक्तव्यो मनीषिभिः ॥" इति च ।  
+> "अनन्याः सर्व एवैते योधाः [[कु-नीदपि|??]]" इति प्रयोगाच् च ।  
+> "दश-रात्रैर् भुक्तम् इव न सम्यक् स्वल्प-भोजनात्" इति च ।  
+> यदि जगद् एव न स्यात् तदा कथं मोक्षे ऽप्य् अन्यानि भूतानि मात्रा उपजीवन्तीति युज्यते ?  
+> मोक्ष-प्रकरणं चैतत् (६.३)
+
+इति षष्ठे भाष्यम् ।  
+एवं च "यत्र हि द्वैतम् इव भवति" इत्याद्य् एव सिद्धान्त इति नवीना निरणैषुः ॥
+
+### नवीनानां द्वैत-पक्ष-निरासः
+
+ईशावास्योपनिषदि -- प्राग्-उक्त-दिशा एकत्वस्यैव सिद्धान्ततया सर्वैर् अपि वाच्यतया बृहदारण्यकोपनिषद्य् अपि "यत्र त्वस्य सर्वम् आत्मैवाभूत्" इत्य् एव सिद्धान्त इति युक्तम् अङ्गीकर्तुम् ।
+
+> सर्वान्तर्यामिको विष्णुः सर्व-नाम्नाऽभिधीयते ।  
+> एषो ऽहम् असौ चेति न तु सर्व-स्वरूपतः ॥
+
+इति "मान्त्रवर्णिकम् एव च गीयते" इति सूत्रोदाहृत-प्रमाणानुसारेण "यत्र त्वस्य सर्वम् आत्मैवाभूत्" इत्य् अत्राप्य् अर्थ-सम्भवात् ॥  
+"यस्मिन् सर्वाणि भूतान्य् आत्मैवाभूत्" इत्य् अत्र --
+
+> यस्मिन् सर्वाणि भूतानि तिष्ठन्तीति शेषः,  
+> आत्मैव तत्र सर्व-भूतेष्व् अभूद् अनादितो वर्तत इत्य् अर्थः,  
+> एवम् इति शेषः एव विजानतः
+
+इति (ग. सं.) एवं व्याख्यानम् अपि  
+तिष्ठन्ति, सः, एवम् इति पद-त्रयाध्याहारेण,  
+तत्रेत्यस्य वैयर्थ्यात्,  
+यस्मिंस् तत्रेति सप्तम्यन्त-पद-द्वयम् एकार्थकम् इति प्रतीत्या तद्-विरोधात्,  
+न श्रुति-तात्पर्य-विषयताम् अर्हति ॥
+
+> यस्मिन् परमात्मनि सर्व-भूतानि स परमात्मैव तत्र सर्व-भूतेष्व् अभूत्,  
+> एवं सर्व-भूत-धारकत्वेन परमात्मानं विजानतः को मोहः --  
+> यस्मिन् सर्वाणि भूतानि आत्मा सर्व-भूत-गः ।  
+> एवं सर्वत्र यो विष्णुं पश्येत् तत्र विजानतः ॥  
+> को मोहः कः क्व वा शोकः स विष्णुं सर्वगाद् यतः ।
+
+इति पिप्पलाद-शाखायाम् ।
+
+> पृथग्-अनुवादेन शोक-मोहाभावे ऽपि विजानतश् चावाच्यम् ॥  
+> अभ्यासश् च सर्व-गतस्य तात्पर्य-द्योतनार्थः
+
+इति भाष्ये "यस् तु सर्वाणि भूतानि" इति पूर्वम् उक्तार्थस्यावक्तव्ये ऽपि पूर्वत्र विजानत इत्य् अस्याभावेन ज्ञानिनो ऽपि स एवार्थ इत्य् अत्र विशेष उक्तः ।  
+पुनरुक्तिर् न दोषाय, अभ्यास-रूप-तात्पर्य-लिङ्ग-बोधनार्थत्वात् इत्य् अपि स्फुटम् उक्तम् ॥
+
+तथाऽपि "सर्व-भूताधिवासं च" इति ब्रह्मबिन्दूपनिषद्-उक्त-दिशा एकत्व-हेतु-पराः पूर्वोक्तार्थ-संभवेन  
+"ईशाऽऽवास्यम्", "तद् अन्तरस्य सर्वस्य" इति सर्वान्तर्यामित्व-प्रतिपादनेन अभेद-हेतुत्वेन प्रमाण-सिद्धस्याभिधानेन  
+"यस्मिन् सर्वाणि भूतानि" इत्य् अत्राभेद-विवक्षायाः परित्यागेनानेक-पदाध्याहार-पूर्वकम् अर्थ-वर्णनम् अवर्जनीयम् ।  
+तत्रेत्यस्य सर्व-भूतेषु इत्य् अर्थ-कथनेन अवैयर्थ्यम्,  
+"आत्मैवाभूद् विजानतः -- तत्र" इति क्रम-पर्यालोचनायाम् "आत्मैवाभूत्" इत्य् अत्रैव वाक्य-परिसमाप्तेः,  
+तत्रेत्यस्य उत्तराधीनन्वयस्य स्फुटं प्रतीतेश् च विरोधेन यस्मिंस् तत्रेत्य् अनयोर् एकार्थकत्व-प्रतीति-परित्यागेन च तत्राभूद् इति योजनाऽपि न स्वरसा ॥  
+पिप्पलाद-शाखायाः प्रामाणिकत्वाङ्गीकारे ऽपि तत्रैकत्वं [[नैवामाहतम्|नैव व्याहतम्]] ।  
+तत्रेत्यस्य यच्-छब्द-समानार्थकत्वम् एव स्वरसतः प्रतीयते ।  
+एकत्व-श[[P12]]ब्दस्य चात्र प्रयुक्तस्य विशेषाभावेन वैयर्थ्यम् एव ।  
+तद्-अभावे ऽपि पिप्पलाद-शाखोक्त-दिशा अर्थ-सिद्धेः ।  
+पिप्पलाद-शाखायाम् अन्यार्थस्योक्ताव् अपि अत्राभेद-प्रतिपत्ति-निदान-भूत-हेतोः पूर्वम् उक्त्या एकत्व-शब्द-प्रयोगेण सर्व-भूत-पदार्थस्यात्म-पदार्थस्य च एकत्वम् एवात्र श्रुति-तात्पर्य-विषय इति बोध्यम् ।  
+एवं च "यत्र त्वस्य सर्वम् आत्मैवाभूत्" (बृ.) इत्य् अत्राप्य् एकत्वम् एव सिद्धान्तः ॥
+
+"यत्र वा अन्यद् इव स्यात्" इत्य् अत्र
+
+> नान्यो दृश्यते द्रष्टा यः पश्येत् तद्-अदर्शितम् ।  
+> ब्रह्मादिर् अपि यो द्रष्टा पश्येत् तस्य प्रसादतः ॥  
+> तद् अदृष्टं कुतः पश्येद् अतः को वा विरोधतः ।
+
+इति च यद् अवतारादिकं द्वैतत्वेन न पश्यति,  
+"न तु ततो द्वितीयम्" इत्य् अत्र भाष्ये स्वतन्त्र-निषेध-परतया अर्थ-वर्णनेन खण्डार्थे ऽपि तथैवोक्त्याऽत्रापि तथाऽर्थः संभवति ।  
+तत्र [[भगवद्ष्टादयदित्यर्थबोधकं|??]] न किंचिद् अपि पदम् ।  
+तस्यापि मोक्ष-प्रकरणत्वेन नवीन-संमततया उभयोर् एकार्थकस्यैव युक्तत्वात् ।  
+"यद् द्वैतं न पश्यति" इत्य् अत्र अवतार-गुणादेः परस्परं भिन्नत्वेन ज्ञान-निषेध-परतया अवतार-गुणादेर् धर्मि-भेद-निषेध-परतया भाष्ये द्वैत-तत्त्वेन समाभ्यधिकं न पश्यति,  
+तत् द्वितीयं समाभ्यधिकं वस्तु न तु नैवास्तीति खण्डार्थे च विवरणेन  
+"यत्र हि द्वैतम् इव भवति" इत्य् अस्याप्य् अमुक्त-परतया समाभ्यधिक-ज्ञानं गुणादेः परस्परं भेद-ज्ञानं च अमुक्तस्य प्रतिपाद्यतया  
+"यत्र त्वस्य सर्वम् आत्मैवाभूत्" इत्य् अत्र मुक्ते तन्-निषेधस्य प्रतिपाद्यतया च एक-प्रकरणता-वादि-मते विवक्षा सम्भवत्य् एव ।
+
+> यत्र यदि तु अस्यात्मनो ऽपेक्षितं सर्वम् आत्मैवाभूत् स्व-व्यतिरिक्तं न स्यात्,  
+> तत् तर्हि केन साधनेन कम् अर्थं पश्येत् ?  
+> न केनापि किञ्चिद् इत्य् अनिष्ट-प्रसङ्गो ऽभिधीयते ।  
+> एवं तर्हि यदि मुक्तौ द्वैतं न स्यात् तदा रूप-दर्शनादिकं न भवेद् इति तर्कितं भवति ।  
+> तथा च द्वैताभाव-मतम् अनया क्षिप्तम्
+
+इति सुधायाम्  
+"यत्र यदि मुक्ताव् अस्य ज्ञानिनः सर्व-करणादिकम् आत्मैवाभूत् स्व-व्यतिरेकेण किम् अपि नासीत्" इति खण्डार्थे चोक्तम् ।  
+अत्र "आत्म-व्यतिरेकेण नाभूद्" इति बाधायां सामानाधिकरण्यम् अभ्युपेत्यार्थ एव विवक्षित इति कथं निर्णीयते ?  
+बाधायां सामानाधिकरण्यस्य झटिति तद्-वाक्याद् अप्रतीतेः ।  
+लक्षणाङ्गीकारे नियामकाभावात् ।  
+विद्वद्-रूढि-महा-योगाभ्यां सर्व-शब्दानां परमात्म-वाचकत्व-मते मुक्तस्य ज्ञानित्वेन "यत्र त्वस्य सर्वम्" इत्य् अत्रापि सर्व-शब्दस्य सर्वान्तर्याम्य्-अर्थकत्व-सम्भवेनैतादृश-विवक्षा कथं वार्यते ?  
+"यत्र हि द्वैतम् इव भवति" इति वाक्ये भिन्नम् इवेत्य् अनभिधाय द्वैतम् इवेत्य् उक्तिः किं-निबन्धनेति विवेचनीयम् ॥  
+भिन्नम् इत्य् एनेनैव तादृशार्थस्य विवक्षा-सम्भवात् ।  
+भिन्न-शब्दं परित्यज्य द्वैत-शब्दोपादानेन भिन्नम् इत्य् अर्थो नात्र विवक्षितः ।  
+द्वित्वेन प्रतीतिर् विभक्तयोर् एव ।  
+अविभक्तयोस् तु द्वित्वेन प्रतीतिर् लोके सर्व-साधारण्येन नास्ति ।  
+अतः "द्वैतम् इव" इत्य् अत्र द्वैतं विभक्तं स्वतन्त्रम् इत्य् अर्थः ।  
+इव-शब्दः संभावनायाम् ।  
+सुषुप्ति-प्रकरणे "न तु तद् द्वितीयम् अस्ति ततो ऽन्यद् विभक्तं यत् पश्येत्" इत्य् अत्र "न तु तद् द्वितीयम् अस्ति" इति सुषुप्ति-विषयं वाक्यम् ।  
+तद् इत्यस्य इन्द्रिय-संबन्धवद् इत्य् अर्थः ।  
+इन्द्रिय-संबन्ध-विशिष्ट-द्वितीयाभावः द्वितीय-निष्ठेन्द्रिय-संबन्धाभावे पर्यवस्यति ।  
+ततो ऽन्य-विभक्त-दर्शनं जागर-कालिकं विवक्षितम् ।  
+एवं च "यत्र हि द्वैतम् इव भवति" इति वाक्ये अज्ञो विवक्षितः ।  
+परमार्थ-विभक्तत्वेन स्वतन्त्रत्वेन वस्तुनः ज्ञानम् अज्ञानाम् एवेति "तद् इतर इतरं पश्यति" इत्य् अत्राज्ञ एव विवक्षितः ।  
+"यत्र त्वस्य सर्वम् आत्मैवाभूत्" इत्य् अत्र ज्ञानी ।  
+"तत् केन कं पश्येत्" इत्य् अत्र स्वतन्त्रेण साधनेन स्वतन्त्र-दर्शनस्यैव निषेध इत्य् एव युक्तम् ।  
+तत्र पर-मते वृत्तिकार-मते च सुषुप्ति-प्रकरणाङ्गीकारेण भिन्न एवार्थः ।  
+तत्र सुषुप्ति-प्रकरणम् इत्य् अनुपदम् एव निरूपयिष्यते ।  
+"यत्र हि द्वैतम् इव भवति" इत्य् अत्र "यत्र -- यदा, द्वैतं -- द्वयोर् भावः द्विता तस्येदं द्वैतं भिन्नं वस्तु" (रा. खं.) इत्य् अर्थो वर्णितः ।  
+एवम् अर्थस्य विवक्षितत्वे अन्य-भिन्नादि-शब्दं विहाय द्वैत-शब्द-प्रयोगे बीजं मृग्यम् एव भवेत् ॥
+
+अत्रैव (बृ.) षष्ठे "नेह नानाऽस्ति किंचन" इत्य् अनन्तरम् "एकधैवानुद्रष्टव्यम्" इति श्रूयते ।  
+तत्र "विनञ्भ्यां नानाञौ न सह" ([[पा. सू. ५.२.५|पा. सू. ५.२.२७]]) इति सूत्रोक्त-प्रकारेण असहभूतस्य विनाभूतस्यैव "नेह नाना" इत्य् अत्र निषेधेन  
+"एकधैव" इत्य् अत्रापि अविनाभूत-वस्तुन एव तत्-प्रतिकोटितया विवक्षितत्वेन विनाभूत एव द्वित्वस्य स्फुटं प्रतीत्या  
+"सर्वं परादाद् यो ऽन्यत्रात्मनः सर्वं वेद"
+
+[[P13]]
+
+
+इति पूर्वं मैत्रेयी-ब्राह्मण एव चतुर्थे आत्मनो ऽन्यत्र संवेदन-निन्दया च आत्मनो ऽन्यत्र विद्यमाने द्वित्वस्य स्फुटं प्रतीत्य्-अनुरोधेन च आत्माऽनधीन-सत्ताकं स्वतन्त्रम् एव "यत्र हि द्वैतम् इव भवति" इत्य् अत्र द्वैत-शब्दे विवक्षितम् ।  
+इव-शब्दस् सम्भावनायाम् ॥  
+"इतर इतरं पश्यति" इत्य् अत्रापि आत्माऽनधीन-सत्ताको ऽर्थ एव विवक्षितः ।  
+"यत्र त्वस्य सर्वम् आत्मैवाभूत्" इति सामानाधिकरण्येन सर्वस्यात्माधीन-सत्ताकत्वस्य आत्माऽविनाभूतत्वस्य च पारतन्त्र्य-प्रतिपत्ति-पर्यवसानेन "तत् केन कं पश्येत्" इत्यादौ स्वतन्त्र-दर्शन-साधनादेर् एव निषेधो युक्तः ॥
+
+ईशावास्योपनिषदि "यस् तु सर्वाणि भूतान्य् आत्मन्य् एवानुपश्यति" इत्य् अत्र आत्माऽन्यावृत्तित्वस्य आत्म-वृत्तित्वस्य च सर्व-भूतेषु ज्ञेयत्वोक्त्या भूतेष्व् [[आत्माऽन्यान बीनात्माधीन|आत्माऽनन्याधीनात्माधीन]]-सत्ताकत्वस्यै[[वव|वम्]] उक्तं भवति ।  
+एवं "यत्र हि द्वैतम् इव भवति" इत्य् उक्तार्थाङ्गीकारे वाक्यैकरस्यम् अपि भवति ॥
+
+तत् पुनः "न प्रेत्य संज्ञाऽस्ति" इत्य् अत्र "प्रेत्य" इति ल्यपा तत्-प्रकृत्यर्थस्य संज्ञा-पदार्थस्य च समान-कर्तृकत्वं स्फुटं प्रतीयते ।  
+तेन [[प्रयत|प्रेयत]] एव संज्ञाया निषेधः, न त्व् अन्यस्य ।  
+अयम् अर्थः -- "एतेभ्यो भूतेभ्यः समुत्थाय तान्य् एवानुविनश्यति" इति पूर्व-वाक्यानन्तरं "न प्रेत्य संज्ञाऽस्ति" इत्य् उक्त्या तत्-पूर्वं या संज्ञा यस्य अवर्तत तस्यास् तद्-अनन्तर-वाक्ये मरणानन्तरं निषेधः ।  
+एतेन
+
+> ज्ञानं तु मुक्त-संबन्धि प्रतिषिध्यमानं तत्-कर्तृकम् एवेति कल्पने न नियामकं पश्यामः,  
+> अतस् तत्-कर्मकस्यैव ज्ञानस्यायं प्रतिषेधो विज्ञायते ।  
+> सर्वथा ज्ञेयानां चासत्त्वं प्रसज्यत इत्य् अमुक्त-ज्ञेयता-निषेध इति कल्प्यते ॥  
+> अमुक्तानाम् अप्य् अस्मदादीनाम् अपरोक्ष-ज्ञानस्यायं प्रतिषेधः, नारदादिभिर् आपरोक्ष्येणास्मदादिभिश् च शास्त्रेण तज्-ज्ञानात् ।  
+> अत एव सं-शब्द-प्रयोगः
+
+इति सुधोक्तिर् निरवकाशा ॥  
+"सम् इत्य् एकी-करणे" इति निरुक्त्य्-अनुसारेण भूत-सङ्घाते एकी-कृत्य यज् ज्ञानं कर्म-निबन्धनं तत् प्रयाणात् पूर्वं बद्धस्यावर्तते,  
+मुक्ति-पूर्व-कालिक-चरम-देह-वियोग-काले [[सकलसर्वसम्मतत्वेन|??]] एकी-कृत्य ज्ञानं तन् नास्तीति तात्पर्येण संज्ञेत्य् अत्र सम्-इत्य्-उपसर्ग-प्रयोगः,  
+"विज्ञानायालम्" इत्य् अत्र मुक्तौ पूर्ण-विकसित-ज्ञानम् इदानीं नास्तीति तात्पर्यं "वि", "अलम्" इति पद-द्वयेन सूचयिष्यते ॥
+
+षष्ठे च "अविनाशी वा अरे ऽयम् आत्माऽनुच्छित्ति-धर्मा" इत्य् अत्र तद्-अर्थ एव विशदीक्रियते ।  
+अत्र "विज्ञानायालम्" इत्य् अत्र "वि" इत्य् उपसर्गः, "संज्ञे"त्य् अत्र "सम्" इत्य् उपसर्गः ।  
+उपसर्ग-भेदेनार्थ-भेदः विवक्षितः ।  
+"वि" इत्य् अत्र विशेषः मुक्तौ ज्ञान-साम्यादि-श्रुतेः सर्वज्ञत्व-श्रुतेश् च यावद्-अर्थ-विषयकत्वम्,  
+बन्ध-दशायां ज्ञानं न तादृशम् ॥  
+मुक्ताव् अपूर्व-ज्ञानोदये वक्ष्यमाणानुच्छित्ति-धर्मत्वम् अपि न संभवति ।  
+अतो बद्ध-दशायाम् अपि "अलम्" इत्य् अनेन तद्-ज्ञान-स्वरूप-योग्यत्व-कथनेन ज्ञानस्य धर्मिणस् सर्वदा सत्त्वम् एव ।  
+यावद्-अर्थ-संबन्ध-योग्यत्वे ऽपि तद्-ज्ञानस्य कर्मणा यावद्-अर्थ-संबन्ध-प्रतिबन्धे ऽपि तद्-योग्यत्वं वर्तत इति "विज्ञानायालम्" इत्य् अत्र विवक्षितम् ।  
+कर्म-क्षयानन्तरम् एव तस्याभिव्यक्तिः ।  
+एवं च "न प्रेत्य संज्ञाऽस्ति" इत्य् अत्र कर्म-मूलक-दोष-संबन्ध-निवृत्तिर् एव विवक्षिता ।  
+बद्धस्य कर्म-मूलक-भूत-सम्बन्धाद् भ्रमः, ज्ञान-पूर्ण-विकाशश् च नेदानीम् इत्य् उक्तं भवति ॥
+
+षष्ठे (माध्यन्दिन-पाठे) --
+
+> न वा अहम् इमं विजानामि न प्रेत्य संज्ञाऽस्तीति ।  
+> स होवाच याज्ञवल्क्यः -- न वा अरे ऽहं मोहं ब्रवीमि, अविनाशी वा अरे ऽयम् आत्माऽनुच्छित्ति-धर्मा मात्राऽसंसर्गस् त्व् अस्य भवति
+
+इति श्रूयते ।
+
+> अविनाशी स्वरूपेण [[पुरुषेया-तुनाशिता|??]] ।  
+> मात्राणां साधिकाराणां भूतादीनाम् असंज्ञिता ॥
+
+इति [[लोकवार्तिके|श्लोक-वार्तिके]] भट्ट-पादैर् एतद्-अर्थ उक्तः ।  
+"मात्राऽसंसर्ग" इत्य् एव पाठः (शं. सू.) भाष्ये परैर् अप्य् अयं पाठ आदृतः ।  
+मात्रादिभिर् असंसर्गः -- अत्र मात्रा-शब्दार्थः भूत-शब्दार्थश् चैक एव ।  
+असंज्ञितेत्य् अत्र तद्-विषयक-ज्ञानाभाव एव विवक्षितः ।  
+"अनुच्छित्ति-धर्मा" इत्य् अत्र ज्ञान-नित्यत्व-प्रतिपादनेन "सम्" इत्य् अस्य एकी-कारार्थकतया आत्मनः भूतेन्द्रियैर् एकी-कृत्य ज्ञान-विरह एव "असंज्ञिता" इत्य् अत्र विवक्षित इत्याशयः स्फुटः ।  
+प्रयाण-दशायां मात्रादिभिर् असंसर्गेण मात्राभिस् संसर्ग-निबन्धना या संज्ञा [[शरीरायाचेवयज्ञानं|??]] तद्-विरह एव विवक्षित इति प्रतीयते ।  
+वार्तिक-व्याख्याकारः [[मुनरितमिश्रश्व|सुचरित-मिश्रश् च]] आत्म-धर्म-ज्ञानस्य नित्यत्वं भट्ट-संमतम् इति निरूपयति ।  
+तत्र पार्थसारथ्य्-उक्त-दोष-पर्यालो[[P14]]चनं भाव-प्रकाशे द्वितीय-सम्पुटे अवसेयम् ॥
+
+सुधायां -- "मुक्तानाम् एव वृत्ति-रूपा संज्ञा नास्तीत्यादिर् एव" इत्य् अर्थान्तरोक्तिर् अप्य् अनुपादेया ।  
+कामादयो द्विविधाः, अन्तःकरण-परिणाम-भूताः स्वरूप-भूताश् च, इति तत्र मुक्ताव् अन्तःकरण-परिणाम-भूतानाम् एव नाशः,  
+न तु जीव-स्वरूप-भूतानाम् ।  
+उक्तं च काठक-भाष्ये (आ. ती.) --
+
+> अन्तःकरण-कामानां त्यागो व्यक्तिश् चिद्-आत्मनाम् ।  
+> कामानां तदा मुक्तो मृतिं नैवाभियास्यति ॥
+
+इति ।  
+बृहद्-भाष्ये ऽपि --
+
+> यावद् विमुच्यते पुरुषस् तावत् कामा हृदि स्थिताः ।  
+> चित्तान् मात्राद् विमुक्तस्य स्युः कामास् तद्-गताः कुतः ।  
+> स्वरूप-भूत-चित्तेन कामाद्यास् तु सुखात्मकाः ।  
+> दुःखात्मकाः प्राकृता वा मुक्तानां न कथंचन ॥
+
+इति [[ब्रह्मत इति|ब्रह्म-तर्के इति]] ॥  
+मनश् च द्विविधं मतम् --
+
+> चेतनं च जडं चेति चक्षुराद्यं तथैव च ।  
+> चेतनं [[विन्द्रव-त्म|??]] स्वरूपात् नापरं स्मृतम् ।  
+> मुक्तानां चेतनं त्व् एव बद्धानां तूभयं तथा ।  
+> स्वरूपेणापि संयोगः स्वरूपस्यैव युज्यते ।  
+> यथा [[रक्षस्य|रवेः स्व]]-संयोगः तत्-प्रकाशेन नित्यदा ।  
+> त्रयस्य च प्रकाशस्य न भेदः कश्चिद् इष्यते ॥  
+> एवं विमुक्त-जीवानां स्वरूपैः स्व-गुणैर् अपि ।  
+> स्व-क्रियाभिस् [[तत्रैवनयं नित्यं स्वावयवै|??]] ।  
+> भेदाभेदस् तु बद्धानां गुणैः स्वैः कर्मभिस् तथा ॥
+
+इति सूत्र-भाष्ये,
+
+> मर्त्या देहं परित्यज्य चिति-मात्रात्म-देहिनः ।  
+> चिति-मात्रेन्द्रियैश् चित्तैः प्रविष्टा विष्णुम् अव्ययम् ।  
+> तद्-अङ्गानुगृहीतैश् च [[स्व. रेन|??]] प्रवर्तनम् ।  
+> कुर्वन्ति भुञ्जते भोगान् [[नदन्तबीहिरेवया|??]] ॥
+
+इति च ॥
+
+एवं सिद्धान्तानुसारेण "न प्रेत्य संज्ञाऽस्ति" इत्य् अत्र मुक्तस्यान्तःकरण-वृत्ति-रूप-ज्ञान-विरहः विवक्षित इति सुधाकाराणाम् आशयः प्रतीयते ।  
+अत्र कामादीनाम् अन्तःकरण-धर्मत्वाङ्गीकारः "कामः सङ्कल्पः एतत् सर्वम् एव", "कामा ये ऽस्य हृदि स्थिताः", "कामः सङ्कल्पः" इत्यतः पूर्वं "मनसैव पश्यति मनसा शृणोति" इति श्रुति-वशाद् अभ्युपगन्तव्य एवेति आशयः प्रतीयते ।  
+इति वाक्य-द्वयाद् "एतत् सर्वं मनः" इति श्रुतिर् अपि पूर्वोक्तार्थम् एवाभिप्रेति,  
+न तु कामादीनाम् अन्तःकरण-परिणामत्वम् ।  
+एतच् च निरूपितं भाव-प्रकाशे द्वितीय-संपुटे ।  
+"गुणाद् वाऽऽलोकवत्" (ब्र. सू. २.३.२६) इति सूत्रे यथा आलोकस्य प्रकाश-गुणेन व्याप्तिः ज्योति-रूपेणाव्याप्तिः,  
+एवं चिद्-गुणेन व्याप्तिः जीव-रूपेणाव्याप्तिर् इति वा,  
+स्कान्दे च --
+
+> असम्यक् सम्यग् इति च व्यवस्था-भेदतः सुराः ।  
+> व्याप्य-व्याप्ति-युतास् त्व् अन्ये चिद्-गुणेनैव नान्यथा ॥  
+> चिद्-गुणस्य स्वरूपत्वात् तद्-व्याप्तिर् इति युज्यते ।  
+> शक्ति-योगात् सुराणां तु विविधा च व्यवस्थितिः ॥
+
+इति भाष्योक्त्या चिद्-गुणेनैव जीवस्य विषय-सम्बन्धोपपत्तौ बद्ध-मुक्तयोः एक-रीत्यैव कामाद्य्-अङ्गीकारो युक्तः ।  
+"संज्ञा" इत्य् अत्र सम्-इत्य्-उपसर्गेण वृत्ति-रूप-ज्ञान-विवक्षाऽपि नैव निर्णेतुं शक्या ।  
+[[कार भिकरण|कामादेर् अन्तःकरण]]-परिणामत्वाङ्गीकारे स्वामित्व-कर्तृत्वयोः जानातीत्यादौ प्रतीतिर् नवीनैर् उच्यते ।  
+एवं चाहं ज्ञानवान्, अहं जानामि, अहं ज्ञानाश्रयः इत्यादौ क्वापि स्वामित्वातिरिक्त-ज्ञानाश्रयत्व-प्रतीतिः अनुभव-सिद्धा न स्यात् ।  
+अतः "न प्रेत्य संज्ञाऽस्ति" इत्य् अत्र [[विवचितः|विवक्षितः]] ।  
+न्यायामृताद्य्-उदाहृत-श्रुतिभिर् अपि इत्थम् एवार्थो युक्तः ।  
+अत एव
+
+> अल्प-तेजस् तत्राल्पं जीव-रूपं हि सुप्तौ ।  
+> तथैव सुमहत् तेजः करोति भगवान् महत् ॥
+
+इति बृहद्-भाष्ये तेजो-महत्त्वा-प्रतिपादनं,  
+"पुंस्त्वादिवत्" इति सूत्रे
+
+> बलम् आनन्दम् ओजश् च [[सहाज्ञानम्|सह ज्ञानम्]] अनाकुलम् ।  
+> स्वरूपाण्य् एव जीवस्य व्यज्यन्ते परमाद् विभोः ॥
+
+इति गौपवन-श्रुतिश् च बन्ध-दशायां विद्यमानस्यैव मुक्ताव् अभिव्यक्ति-प्रतिपादनं च सङ्गच्छते ।  
+अतो ऽपि कामादीनाम् अन्तःकरण-धर्मत्वाभ्युपगमः निरवकाशः ॥
+
+### "स यथा सैन्धव-खिल्यः" इत्य् आदि-श्रुति-विमर्शः
+
+एवं -- "स यथा सैन्धव-खिल्यः" इति वाक्ये सैन्धव-खिल्यस्योदक-विलय उक्तः ।  
+सर्वत्र लवण-रसश् च प्रतिपादितः ।  
+दार्ष्टान्तिको ऽर्थः "एवं वा अरे इदं महद् भूतम् अनन्तम् अपारं विज्ञान-घन एव" इत्यादिनोक्तः ।  
+"अनन्तो ऽपारो भगवान् जीव एव विज्ञान-घनाख्यो भूत-सम्बन्धाज् जातः सन् तल्-लयम् अनुभवन् तम् आप्नोति" इति (आ. ती.) भाष्ये,  
+"इदं महद् भूतम् अनन्तम् अपारं पूर्वोक्ताश्रयं हरिं प्राप्नोति" (रा. ती. खं.) इति खण्डार्थे चोक्तो ऽर्थः नो विवक्षितः,  
+प्राप्त्य्-अनुभव-बोधक-शब्दस्याभावात् ।
+
+> स यथा सैन्धव-घनो ऽनन्तरो ऽबाह्यः कृत्स्नो रस-घन एव स्यात् एवं वा अरे इदं महद् भूतम् अनन्तम् अपारम्
+
+इति माध्यन्दिन-पाठे,  
+("एवं वा अरे अयम् आत्मानन्तरो ऽबाह्यः" इति काण्व-पाठे)
+
+> कृत्स्नः प्रज्ञान-घन एवैतेभ्यो भूतेभ्यः समुत्थाय
+
+इत्यादि[[P15]]र् एक एव पाठः ।  
+अत्र पाठ-द्वये ऽपि सैन्धव-घन-दृष्टान्त-दार्ष्टान्तिकत्वं प्रज्ञान-घन-जीवस्य ।  
+"महद् भूतम् अनन्तम् अपारम्" इति माध्यन्दिन-पाठे "महद् भूतम्" इत्यादि-वाक्यस्य चतुर्थे षष्ठे च सत्त्वेन षष्ठे "महद् भूतम्" इत्यादेः प्रथमान्तत्वम् एवास्थेयम् ।  
+षष्ठे प्रज्ञान-घन-जीवाभेद एव विवक्षित इति सर्वैर् अप्य् अङ्गीकरणीयतया तद्-अनुरोधेन चतुर्थे ऽपि माध्यन्दिन-पाठे विज्ञान-घन-जीवाभेदः विवक्षित इति निश्चयस्यावश्यकतया काण्व-पाठे ऽपि "महद् भूतम्" इत्याद्य्-उक्तार्थस्य विज्ञान-घन-पदार्थाभेद एव विवक्षित इति युक्तम् आश्रयितुम् ॥
+
+अत एव शङ्कराचार्यैः सामानाधिकरण्येनान्वय एवादृतः ।  
+तथैव भगवताऽपि ।  
+सामानाधिकरण्यं तु "यत्र त्वस्य सर्वम् आत्मैवाभूत्" इत्य् उक्त-रीत्यैव ।  
+अत्र जीवस्य निरवयवत्वेन अनन्तरो ऽबाह्य इत्य् अभिधानम् ।  
+धर्म-भूत-ज्ञानस्य बहिः प्रसार-योग्यत्वेन धर्म-धर्मिणोर् उभयोर् अपि ज्ञान-रूपत्वं विवक्षितम् इति चतुर्थे ऽपि तद्-ऐकार्थ्येन तथैवार्थ इति प्रतीयते ।  
+एवं चोत्पत्ति-विनाशाव् अपि ज्ञान-सङ्कोच-विकास-निबन्धनौ,  
+मुक्तिश् च ज्ञान-पूर्ण-विकास-रूपेत्य् अपि सिध्यति ।  
+षष्ठे "न वा अहम् इमं विजानामि" इत्य् एव पाठस् सर्व-संमतः,  
+"अहम् इमं विजानाति" इति पाठस् तु न कस्यचित् संमतः ।  
+अतो ऽहम् इत्य् अस्मच्-छब्द-रूपम् एव,  
+"अहेयम् इमं परमात्मानं जीवो ऽपि न जानाति" इत्य् अर्थो ऽपि निरवकाशः ।  
+एवं च "यत्र हि द्वैतम् इव भवति" इत्य् एतत्-पूर्व-वाक्येषु नवीन-सम्मतार्थस्यायोगेन,  
+एकत्वस्यैव ईशावास्ये सिद्धान्ततायाः आवश्यकत्वेन तद्-ऐकार्थ्यम् एव "यत्र त्वस्य सर्वम् आत्मैवाभूत्" इत्य् अस्य युक्तम् इति अद्वैत-मत-प्रतिकोटितया "यत्र हि द्वैतम् इव भवति" इत्य् अस्यैव सिद्धान्तत्वं नवीन-संमतं श्रुतौ न विवक्षितम् इति सिद्धम् ॥
+
+### "यत्र हि द्वैतम् इव" इत्य् आदि-शङ्कर-भाष्य-विमर्शः
+
+"यत्र हि द्वैतम् इव" इत्य् एतद्-भाष्ये (शं.) द्वैत-शब्दस्य भिन्नार्थकत्वे प्रमाणं नास्ति ।  
+"द्वीतं द्विधैतम् एकं सत् तद्-भावो द्वैतम् उच्यते" (बृ. वा. ४५७) इति वार्तिकोक्त-रीत्या रूप-द्वय-विशिष्टं द्वैत-शब्दार्थः ।  
+एवं च "भिन्नम् इव भवति" इति शब्दतः नैव लभ्यते ।  
+"[[ति द्वीतमित्याहुः|??]] तद्-भावो द्वैतम् उच्यते" (बृ. वा. १७०७) इति, "न विद्यते द्विधा यत्र [[द्वैतम्|अद्वैतम्]]" इत्य् अक्षरार्थः ।  
+"इति सिद्धान्त-बिन्दु-विवरणे (न्या. र.) द्विधा-भावः प्रकार-द्वय-सत्ता सद्-रूपाधिष्ठान-संसर्गस्य घटादि-रूपारोपस्य च सन् घट इत्यादि-भ्रम-सिद्धस्य च सत्ता यत्र शुद्धे ब्रह्मणि न विद्यते तद् अद्वैतम्" (चं.) इत्य् उक्तिस् तु नादर्तव्या ।  
+द्वैत-शब्दे ऽधिष्ठान-संसर्गारोप्यैतद्-उभय-विवक्षायां नियामकाभावात् ।  
+"यत्र त्वस्य सर्वम् आत्मैवाभूत्" इति विद्याऽवस्था ।  
+"यत्र तु ब्रह्म-विद्यया अविद्या-नाशम् उपगमिता, तत्र आत्म-व्यतिरेकेणान्यस्य अभावः" इति (शं.) भाष्यम् ।  
+"यत्र तत्त्व-दर्शन-सम-काले सर्वाभेदोपलक्षितात्मैवाभूत्" इत्यादिः गुरु-चन्द्रिका ॥  
+इदम् उभयं श्रुतौ विवक्षितम् इति कथं निर्णीयते ?  
+श्रुतौ तु सर्व-पदार्थस्यात्मनश् चाभेदः प्रतिपाद्यते न त्व् [[आ स्मान्यनिषेधः|अत्रान्य-निषेधः]] ।  
+अत्र उपलक्षितस्यैव विवक्षेति कथं वा निर्णयः ?  
+अथवा "सर्वम् आत्मा" इति बाधायां सामानाधिकरण्यं, तथा च "सर्वाभावोपलक्षितात्मा यत्राभूत्" इति गुरु-चन्द्रिकोक्तिर् अपि ।  
+बाधायां सामानाधिकरण्याभ्युपगमे ऽपि सर्वाभाव-विशिष्टस्य ततः प्रतीत्या तस्य विशिष्टस्य मिथ्यात्वेन तद्-वाक्यस्य प्रमापकत्वम् एव न स्यात् ।  
+ईशावास्यानुरोधेन एतत्-पूर्वोत्तर-वाक्यानुरोधेन चार्थः प्राग् एव वर्णितः ।  
+"एकधैवानुद्रष्टव्यम्" इति श्रुत्या एक-रूपवत्त्वस्य प्रतिपादनेन तद्-अनुरोधेन "यत्र हि द्वैतम् इव भवति" इत्य् अत्र रूप-द्वय-वैशिष्ट्य-विवक्षा श्रुताव् अभ्युपगन्तव्या ।  
+एक-रूपं हि प्रपञ्चे ब्रह्मात्मकत्व एव पर्यवस्यति ।  
+ब्रह्मात्मकस्य च ब्रह्मान्तर्यामिकत्वम् एवेति श्रुत्यादिभिः सिध्यति ॥
+
+षष्ठे
+
+> यद् वै तन् न पश्यति, पश्यन् (द्रष्टव्यं मा. पा.) तन् न पश्यति,  
+> न हि द्रष्टुर् दृष्टेर् विपरिलोपो विद्यते ऽविनाशित्वात्,  
+> न तु तद् द्वितीयम् अस्ति ततो ऽन्यद् विभक्तं यत् पश्येत्
+
+इत्य् उपक्रम्य "न जिघ्रति, न रसयते, न वदति, न शृणोति, न मनुते, न स्पृशति, न विजानाति" इत्यादि-वाक्यानन्तरं "यत्र वा अन्यद् इव स्याद् अन्यो ऽन्यत् पश्येद् -- अन्यो ऽन्यद् विजानीयात्" इत्य् अन्तं श्रूयते ।  
+(यत्र वा इत्यादि मा. पाठे न दृश्यते)  
+अथ (शं.) भाष्ये -- "अत्र केचिद् व्याचक्षते । ह्य् आत्म-वस्तुनः स्वत एवैकत्वं नानात्वं च । यथा [[गोमी|गो-]]
+
+[[P16]]
+
+
+द्रव्यतयैकत्वम् ।  
+सास्नादीनां धर्माणां परस्परतो भेदः ।  
+यथा स्थूलेष्व् एवम् एकत्वं नानात्वम्,  
+तथा निरवयवेष्व् अमूर्तेषु वस्तुष्व् एकत्वं नानात्वं चानुमेयम्, सर्वत्राव्यभिचार-दर्शनात्,  
+आत्मनो ऽपि तद्-वद् एव दृष्ट्य्-आदीनां परस्परं नानात्वम् आत्मना चैकत्वम् इति ।  
+न । अन्य-परत्वात् ।  
+न हि दृष्ट्य्-आदि-धर्म-भेद-प्रदर्शन-परम् इदं वाक्यं "यद् वै तन् न पश्यति" इत्यादि इत्य् उपक्रम्य "तत्-तद्-इन्द्रिय-जन्य-वृत्त्य्-अभिव्यक्त-चैतन्य-ज्योतिः अविनाशी" इत्य् अत्रैव वाक्य-तात्पर्यम् ।  
+न च निरवयवे ऽप्य् अनेकात्मता शक्यते कल्पयितुम्, दृष्टान्ताभावात्,  
+तस्मान् न निरवयवस्यानेक-धर्मवत्त्वे दृष्टान्तो ऽस्ति
+
+इति चोक्तम् ।  
+वार्तिक-व्याख्याने च --
+
+> "पश्यन्न् एवायं तस्मिन् काले भवति" इति,  
+> "न चास्य विशेष-ज्ञानं प्रादुर् अस्तीति द्रष्टाऽयं पुरुषो दृष्टि-क्रियाभिर् अभिव्यक्तस्य रूपस्य बुद्ध्योपहृतस्य विज्ञातेत्य् उक्तेर् इत्य् अर्थः" इति ।  
+> "तत्रापि बुद्धि-प्रत्ययस्य घटादेश् च ग्राह्य-ग्राहक-भावेन संबन्धात् क्रियान्तर-निवृत्तौ द्रष्टैव इति । तज्-ज्ञान-संवेदनयोर् आत्मा कर्तेत्य् अर्थः" इति,  
+> "यावद्-गुणि-भाविनो हि गुणा यावद् अग्निस् तावद् औष्ण्यम्" इति,  
+> "यावद् द्रष्टा तावद् दृष्टिर् इत्य् अविपरिलोपः",  
+> "नित्यो हि द्रष्टा" इति,  
+> "न हास्य विनष्टुं शीलं विद्यते" इति,  
+> "येन ह्य् अस्य अन्येन द्वितीयेन नाश आशङ्क्येत न तद् अस्ति तेनाविभक्तत्वात् तस्येति" इति,  
+> "न च तेन विना तस्य विनाशो ऽस्तीति" इति,  
+> "अविनाशित्वाद् इत्य् अस्य नित्यस्य द्रष्टुर् नित्यो गुणो दृष्टिर् अवस्थितैवास्ते" इति,  
+> "भिन्नाभिन्नात्मकं ब्रह्मैव जगद् इति द्रष्टव्या सत्त्वम् एतेन ततो ऽन्यद् इति व्याख्यातम् इत्य् अर्थः" इति,  
+> "तृजन्तेन कर्तृत्वम् एवाचष्टे" इति,  
+> "दृष्टिर् इति भावः क्रिया-समाप्त्य्-अर्थः फलाश्रितो निर्दिश्यते" इति,  
+> "तद् एतत् प्रकाशनं च ज्ञान-कर्तृत्वं चेति धर्म-द्वयं प्रत्येकम् उपदिश्यते"
+
+इति च भर्तृप्रपञ्च-वाक्यान्य् उदाहृतानि ।  
+एतन्-मते द्रष्ट्रात्मनो गुण-भूत-दृष्टेर् नित्यत्वम् एवात्र विवक्षितम् ।  
+द्रष्टुर् इत्य् अत्र प्रत्ययस्य षष्ठ्याश् च सार्थक्यम् ।  
+द्रष्टृ-योग्य-द्रष्टव्य-पदार्थाभाव एव दर्शनाभावे मूलं, न त्व् आत्म-व्यतिरिक्त-वस्त्व्-अभावः ॥
+
+शङ्कराचार्यास् तु --
+
+> दृष्टिर् इति द्विविधा भवति लौकिकी पारमार्थिकी चेति ।  
+> तत्र लौकिकी चक्षुः-संयुक्तान्तःकरण-वृत्तिः, सा क्रियत इति जायते विनश्यति च ।  
+> या त्व् आत्मनो दृष्टिः अग्न्य्-उष्ण-प्रकाशादिवत् सा च द्रष्टुः स्वरूपत्वान् न जायते न विनश्यति च ।  
+> "न हि द्रष्टुर् दृष्टेः" इति च प्रदेशान्तर-वाक्येनैवम् एक-वाक्यतोपपन्ना भवति,  
+> तथा च "येन चक्षूंषि पश्यति येन श्रोत्रम् इदं श्रुतम्" इति श्रुत्य्-अन्तरेणैक-वाक्यतोपपन्ना ॥  
+> न्यायाच् च एवम् एव ह्य् आत्मनो नित्यत्वम् उपपद्यते विक्रियाभावे ।  
+> विक्रियावच् च नित्यम् इति च विप्रतिषिद्धम् ॥  
+> "एतद् एव नाम अविनाशि कूटस्थम्" --  
+> "न दृष्टेर् द्रष्टारम्" इत्य् अत्राक्षराण्य् अन्यथा व्याचक्षते केचित् ।  
+> "न दृष्टेर् द्रष्टा, दृष्टेः कर्तारं दृष्टि-भेदम् अकृत्वा दृष्टि-मात्रस्य कर्तारं न पश्येर् इति" इति च वदन्ति ।  
+> अत्रापि यथाऽऽदित्यादीनां प्रकाशयितृत्वं नित्येनैव स्वाभाविकेन [[क्रियमाणेन|अक्रियमाणेन]] प्रकाशेन, तद् एव च प्रकाशयितृत्वं मुख्यम् ।  
+> प्रकाशयितृत्वान्तरानुपपत्तेः ।  
+> तस्मान् न द्रष्टुर् दृष्टिर् विपरिलुप्यत इति न विप्रतिषेध-गन्धो ऽप्य् अस्ति ।  
+> नन्व् अनित्य-क्रिया-कर्तृ-विषय एव तृच्-प्रत्ययान्तस्य शब्दस्य प्रयोगो दृष्टः, यथा छेत्ता भेत्ता गन्तेति, तथा द्रष्टेत्य् अत्रापीति चेन् न;  
+> प्रकाशयितेति दृष्टत्वात्
+
+इति,
+
+> "पश्यामीत्य् अनुभव-दर्शनान् नेति" चेन् न; करण-व्यापार-विशेषापेक्षत्वात् ।  
+> [[अविपरितस्वभावव|अविपरिलुप्त-स्वभावैव]] आत्मनो दृष्टिः ।  
+> अतस् तयाऽविपरिलुप्तया दृष्ट्या पश्यन्न् एव भवति सुषुप्ते ।  
+> कथं तर्हि न पश्यतीति ?  
+> उच्यते -- न तु तद् अस्ति -- किं तत् ? द्वितीयं विषय-भूतम् ।  
+> किं-विशिष्टम् ?  
+> ततः द्रष्टुर् अन्यत्, अन्यत्वेन विभक्तं यत् पश्येत् ।  
+> द्रष्टुर् हि परिच्छिन्नस्य विशेष-दर्शनाय करणम् अन्यत्वेन व्यपदिश्यते ।  
+> अयं तु स्वेन सर्वात्मना संपरिष्वक्तः, तेन न पृथक्त्वेन व्यवस्थितानि करणानि विषयाश् च ।  
+> करणादि-कृतं हि तत्, नात्म-कृतम्
+
+इति चाचक्षते ।  
+अत्र भर्तृप्रपञ्च-मते -- "आत्मनः कूटस्थ-नित्यत्वं न संभवति" इति दूषणं स्फुटम् ।  
+अत्र सुरेश्वर-वार्तिके --
+
+> भेद-ग्राहि न नो मानं कृत्स्ने ऽपि जगतीक्ष्यते ।  
+> वस्तु-स्वरूपम् उज्झित्वा मेयं नास्त्य् अपरं मितेः ॥ (६. अ. ३. वा.)
+
+> भेद-ग्राहि न नो मानं वैदिकं लौकिकं च यत् ।  
+> अविचारित-संसिद्धिस् तस्माद् भेदो ऽवसीयताम् ॥ (७. अ. १. वा.)
+
+इति भर्तृप्रपञ्च-मते दूषणम् अभिधाय [[अज्ञाते सा व्यसाचनसम्बन्ध|अज्ञाते साध्य-साधन-सम्बन्धे]] कर्मतः कर्म-काण्डस्य मानत्वम् उक्तम् ॥  
+सन्-मात्र-ग्राहि-प्रत्यक्षं च सुरेश्वराचार्यैः स्तुतम् ।  
+भट्ट-पाद-[[P17]]वार्तिके -- सन्-मात्र-ग्राहि-प्रत्यक्ष-पक्षः भेदाभेद-पक्षाभ्युपगम-पूर्वकं साधितः ।  
+मण्डन-मिश्रेण ब्रह्म-सिद्धौ तर्क-काण्डे भट्ट-पादोक्त-दूषण-परिहार-पूर्वकं सन्-मात्र-ग्राहि प्रत्यक्षं साधितम् ।  
+तद्-अनुसारेणैव सुरेश्वराचार्या अपि निरूपयन्ति ।
+
+> बाह्यार्थापह्नवे द्वैतम् एको ऽर्थस्य परीक्षणात् ।  
+> प्रमाण-संश्रयश् चैकस् तत्रास्तां यः प्रमेयतः ॥
+
+इति बौद्ध-पक्षे श्लोक-वार्तिकोक्त-युक्तिर् एव "भेद-ग्राहि न नो मानम्" इत्य् अत्र सुरेश्वराचार्यैः प्रदर्शिता ।  
+साध्य-साधन-भावस्य सांवृतत्वेन "न सत्य-द्वय-कल्पने"ति भट्ट-पादैर् बौद्ध-मते यद् उक्तं तत् वेदाप्रामाण्य-पर्यवसान-कर एव व्यावहारिक-पारमार्थिक-विभाग इति भर्तृप्रपञ्चेन स्पष्टी-कृतम् इति तद्-दूषणानिस्तारः ।  
+"न हि द्रष्टुर् दृष्टेर् विपरिलोपः" इत्यादौ जीवात्म-गुण-भूत-दृष्टेर् एव अविपरिलोपः श्रुतौ विवक्षितः ।  
+प्रकाशयितेत्यादावपि प्रत्ययार्थ-बाधेन प्रकाश-स्वरूपत्व-प्रतिपत्तिर् न कस्यापि दार्शनिकस्य सम्मता ।  
+सूर्यस्य प्रकाश इव आत्मनो दृष्टिः ।  
+दृष्टिश् चात्म-धर्म-भूत-ज्ञान-प्रसर एव ।  
+सूर्य-प्रकाशादेः सङ्कोच-विकास-सत्त्वे ऽपि यथा वा अविपरिलोपः, तद्-वद् धर्म-भूत-ज्ञानस्यापि ।  
+वि, परि, इत्य् उपसर्गाभ्याम् अयम् अर्थ-विशेषः सूच्यते --  
+प्रकाश-सङ्कोच-विकास-सत्त्वे ऽपि सूर्यः यथा स्थिरः, तद्-वद् आत्मनो धर्म-भूत-ज्ञानस्य परिणामि-नित्यत्वे ऽपि आत्मा कूटस्थ-नित्यः ।  
+स्वरूप-सङ्कोच-विकासात्मक-परिणाम-शून्यत्वम् एव कूटस्थ-नित्यत्वं, न तु निर्धर्मकत्वम् ।  
+लोके दृष्टान्ती-भूत-तथा-विध-वस्तुनो ऽभावात् ।  
+"प्राज्ञेनात्मना संपरिष्वक्तः" इत्य् अत्र जीवस्य परमात्मना संपरिष्वङ्ग एवोक्तः, न त्व् एकी-भावः ।  
+संपरिष्वङ्गश् च नीरन्ध्र-संश्लेष-विशेषः ।  
+दृष्टान्ते ऽपि प्रियया संपरिष्वङ्गः एतादृश एव, न त्व् एकी-करणम् ।  
+"सुषुप्त्य्-उत्क्रान्त्योर् भेदेन" (१.३.४३) इति सूत्रयन् व्यासो ऽपि सुषुप्तौ जीव-परयोर् भेदम् एवाह ।  
+परैर् अपि एतत्-सूत्र-भाष्ये इयं श्रुतिर् उपात्ता ॥  
+अतः भेदः परैर् अप्य् अङ्गीकरणीय एव ।  
+अजातशत्रु-ब्राह्मणान्ते (४.१) --
+
+> स होवाचाजातशत्रुः -- यत्रैष एतत् सुप्तो ऽभूद् य एष विज्ञान-मयः पुरुषस् तद् एषां प्राणानां विज्ञानेन विज्ञानम् आदाय य एषो ऽन्तर्-हृदय आकाशस् तस्मिञ् छेते (४. बृ. १७)  
+> स यथा महा-राजो जानपदान् गृहीत्वा स्वे जनपदे यथा-कामं परिवर्तते, एवम् एवैष एतत् प्राणान् गृहीत्वा स्वे शरीरे यथा-कामं परिवर्तते (१८)
+
+इत्य् उभयत्र इन्द्रियाणां स्व-प्रकृतौ लयो नोक्तः,  
+किंतु धर्म-भूत-ज्ञान-सङ्कोच एव ।  
+अतः एकी-भावस्य प्रसक्तिर् एव नास्ति ।  
+अत्र करण-व्यापारोपरमः स्फुटः, परैर् अपि करण-व्यापारोपरमो ऽङ्गीक्रियते ॥
+
+"यद् वै तन् न पश्यति" इत्य् अत्र "पश्यन् वै तद् द्रष्टव्यं न पश्यति" इति माध्यन्दिन-पाठः ।  
+द्रष्टुं योग्यता च बहिर्-विषयाणाम् इन्द्रिय-सम्बद्धत्व एव ।  
+तच् च करण-व्यापार-विरहेण नास्ति,  
+अतः "तत्" इति सर्वत्र इन्द्रिय-व्यापार-सम्बद्ध-बोधकम् एव ।  
+एवं च "न तु तद् द्वितीयम् अस्ति" इत्य् अत्र इन्द्रिय-व्यापार-सम्बद्ध-द्वितीय-विरह एव द्वितीये इन्द्रिय-व्यापार-संबन्ध-विरह-रूप-विशेषण-विरह-पर्यवसितः विवक्षितः ।  
+"ततो ऽन्यद् विभक्तं यत् पश्येत्" इत्य् अत्र तच्-छब्दः परमात्म-परः ।  
+जागरादि-दशायां परमात्म-विभक्तत्वेन स्वतन्त्रत्व-रूपेण द्वितीयस्य ज्ञानम् ।  
+तत्र कर्मैव मूलम् ।  
+तथा सुषुप्ताव् अनुभव-प्रयोजकी-भूत-कर्मणो विरहः "अनन्वागतं पुण्येन, अनन्वागतं पापेन" इति पूर्व-श्रुतौ व्यक्तः ।  
+एवं च "यत्र वा अन्यद् इव स्यात्" इत्य् उत्तर-वाक्ये ऽपि पूर्व-वाक्यानुसारेणान्यस्यैव विभक्तस्य संभाविततया विभक्तान्य-दर्शनम् एव विवक्षितम् ।  
+अतः नात्रापि आत्म-व्यतिरिक्त-मिथ्यात्वस्य प्रसक्तिः ॥
+
+### गुरु-चन्द्रिका-मत-पर्यालोचनम्
+
+अत्र गुरु-चन्द्रिकायाम् --
+
+> "न बाह्यं किंचन वेद नान्तरम्" इति यद् उक्तं तन् न दृष्टि-लोपात्, किंतु दृश्य-लयाद् इत्य् [[अदुस-दृष्टिरूप|अतो ऽलुप्त-दृष्टि-रूप]] आत्मेत्याह -- "यद् वै तन् न पश्यति" इत्यादि ।  
+> तत् तदा सुषुप्तौ "यन् न पश्यति" इत्याद्य् उक्तं तत् पश्यन्न् एव न पश्यतीत्यादि-रूपं, "प्राज्ञेनात्मना संपरिष्वक्त" इत्यादिनोक्तो लयो दृश्य-मात्रस्येत्याशयेनाह -- "न तु तद् द्वितीयम् अस्ति" इत्यादि ।  
+> ततो द्रष्टुर् अन्यद् विलक्षणं जडं द्वितीयं विभक्तं स्थूलं यन् नास्ति यद् येन चक्षुरादिना यद् रूपादिकं च पश्येत्, किं त्व् अविभक्तं संस्कार-रूपं सर्वम् अस्तीति शेषः ।  
+> अत एव "सुषुप्ति-काले सकल-विलीने", "स्वम् अपीतो भवति" इत्यादि-श्रुत्य्-अन्तराणि ।  
+> तथा च संस्कार-रूपेण द्वैतावस्थानस्य लयस्य ब्रह्मण्य् उक्तत्वात्,  
+> संस्कारस्य चोपादान एव स्वीकाराद्,  
+> उपादानत्वस्य च ब्रह्मण्य् अपरिणामिनि परिणाम्य्-अविद्योपरागेण वाच्यत्वाद्,  
+> द्वयोर् उपादानोपादेयत्व-निर्वाहक-तादात्म्यस्य कल्पितत्वाद्,  
+> विनिगमकाभावेन द्वैत-सामान्यस्य कल्पितत्व-सिद्धिर् इति भावः ।  
+> "यत्र वा अन्यद् इव [[P18]] स्यात्" इत्यादि ।  
+> अन्यद् इवावभासत्वरूपान्यत्व-युक्तम् अन्यत्, अत एव स्वप्ने "घ्नन्तीव" इत्य् उक्त्वा "अविद्यया मन्यते" इत्य् अनेनाविद्यकत्वेनाभासत्वम् उपपादितम् ।  
+> लोके ऽपि सद्-द्वितीय-चन्द्रः प्रसिद्धो ऽस्ति यस्य सादृश्यं बुध्येत,  
+> तस्माद् उक्त-श्रुति-सन्दर्भो द्वैत-मिथ्यात्व-परः
+
+इत्य् उक्तम् ॥  
+"प्राज्ञेनात्मना संपरिष्वक्तः" इत्य् अत्र जीवस्यैव संपरिष्वङ्ग उक्तः ।  
+उदाहृताजातशत्रु-ब्राह्मण-वाक्ये करण-व्यापारोपरम-मात्र-कथन-पूर्वकं जीवस्य परमात्मनि शयनम् उक्तम् ॥  
+"तद्-अभावो नाडीषु तच्-छ्रुतेर् आत्मनि च" (ब्र. सू. ३.२.७) इति सूत्रे ऽपि स एवार्थः स्फुटः ।  
+"प्राज्ञेनात्मना संपरिष्वक्तः" इत्य् अत्र जीव-परयोर् भेदः विवक्षित इति "सुषुप्त्य्-उत्क्रान्त्योर् भेदेन" इति सूत्रे स्पष्टम् ।  
+एवं च आत्म-भिन्न-मिथ्यात्वस्य वा दृश्य-सामान्य-लयस्य वा [[कथव|कथापि]] नास्ति,  
+द्वितीय-सामान्य-लयः नात्र विवक्षितः,  
+किंतु द्वितीय-सामान्यस्य इन्द्रिय-सम्बन्ध-विरहेण इन्द्रिय-संबद्ध-द्वितीय-विरह एव ।  
+सुषुप्तौ "पृथिव्य् अप्सु प्रलीयते" इत्याद्य्-उक्त-दिशा भूतानां स्व-प्रकृतौ लयः क्वापि नोक्तः ॥
+
+"ततो ऽन्यद् विभक्तं यत् पश्येत्" इत्य् अत्र यच्-छब्दः एक एवेति "येन चक्षुरादिना यद् रूपादिकं पश्येत्" इत्य् अर्थ-द्वय-बोधक-शब्द-द्वयं नास्ति ।  
+"न तु", "अस्ति" इति पद-द्वय-समभिव्याहारे "न तु तद् द्वितीयम् अस्ति" वाक्य-मात्राद् एव बोधो व्युत्पत्ति-सिद्धः ।  
+"अविभक्तम् अस्ति" इति वाक्य-शेष-कल्पनम् अपि अनुचितम् एव ।  
+"न तु तद् द्वितीयम् अस्ति" इत्य् अत्र तच्-छब्दस्य सत्त्वेन तस्य इन्द्रिय-संबद्धार्थकतया द्वितीय-सामान्य-विरह-विवक्षाया असम्भवात् ।  
+एतेन दृश्य-सामान्य-मिथ्यात्वं नात्र विवक्षितम् ।  
+"न बाह्यं किंचन वेद नान्तरम्" इत्य् अनन्तरं शोक-मूल-भूत-जाग्रत्-स्वप्न-कालिक-दर्शन-सामान्य-हेतु-भूत-पुण्य-पापयोः सुषुप्तौ विरहः "अनन्वागतं पुण्येन अनन्वागतं पापेन" इत्य् अत्र प्रतिपादितः ।  
+इत्य् अत्र कर्म-विगमोक्त्या "यत्र वा अन्यद् इव स्यात्" इत्य् अत्रापि दर्शन-विषय-विभक्त-सम्भावना सूच्यते ।  
+अतः जाग्रत्-स्वप्न-कालिक-पदार्थ-सामान्य-दर्शन-विरहस्य इन्द्रिय-संबन्ध-विरह-निबन्धनस्यैव "न तु" इत्यादौ विवक्षा युक्ता ।  
+सुषुप्ति-प्रकरणात् पूर्वं स्वप्न-प्रकरणे -- "अथ यत्र सुप्तः न कञ्चन कामं कामयते न कञ्चन स्वप्नं पश्यति" (मा. पाठ) इत्य् एतद्-वाक्यात् पूर्वं
+
+> यत्रैनं घ्नन्तीव जिनन्तीव हस्तीव विच्छादयति गर्तम् इव पतति यद् एव जाग्रद् भयं पश्यति तद् अत्राविद्यया मन्यते,  
+> अथ यत्र देव इव राजेवाहम् एवेदं सर्वो ऽस्मीति मन्यते सो ऽस्य परमो लोकः
+
+इति वाक्ये जाग्रद्-भय-पर्यन्तं जाग्रत्-काले यत् सत्यं तत् स्वप्न-काले ऽविद्यया मन्यते,  
+एवं देव-राज-साम्यं सर्वात्म-भावं चाविद्यया मन्यत इत्य् उक्तम् ।  
+तेनैव जाग्रत्-कालिक-भय-पर्यन्तस्य सत्यत्वं सूचितं भवति ।  
+अनन्तरं "न बाह्यं किंचन वेद नान्तरम्" इति वाक्यम् ।  
+अत्र बाह्यान्तर-ज्ञान-सामान्याभाव एव विवक्षितः ।  
+सामान्याभाव एव "यद् वै तन् न पश्यति" इत्यादौ विशदीक्रियते ।  
+एवम् उपनिषत्-तात्पर्ये स्फुटं प्रतिपन्ने "यद् वै तन् न पश्यति" इत्यादौ कतिपय-पदार्थ-दर्शन-मूलत्वेन स्वप्न-प्रकरणे प्रस्तुताविद्या-मूलकत्वोक्तिर् अनुपादेया ।  
+स्वप्ने क्वचिद् अविद्यया श्रुताव् उक्ति-मात्रेण सङ्कोचेनात्रार्थ-वर्णनस्यानुचितत्वात् ॥
+
+### प्राज्ञ-शब्दार्थ-पर्यालोचनम्
+
+एवं च जाग्रत्-स्वप्नयोर् विभक्त-दर्शनेनैव शोक इति कर्म-मूलक-विभक्त-दर्शन-विरहः "ततो ऽन्यद् विभक्तं यत् पश्येत्" इति श्रुतौ विवक्षितः ।  
+संस्कारस्य पर-मते आत्माऽन्यस्य सत्त्वाङ्गीकारेण आत्मान्य-सामान्यस्य मिथ्यात्वं कथम् ?  
+संस्कारोपादेयत्वस्य सिद्धि-मात्रेण तस्यैव स्थूलात्मना परिणामे जगतस् सत्यत्वं संभवत्य् एव ।  
+"प्राज्ञेनात्मना संपरिष्वक्तः" इत्य् अत्र प्राज्ञ-शब्दः -- "प्रज्ञादिभ्यश् च" (पा. सू. ५.४.३८) इति सूत्रेण [[स्वार्थिकाणि|स्वार्थिके ऽणि]] निष्पन्नः ।  
+"प्राज्ञ" इत्य् अत्र "इगुपध-ज्ञा-प्री-किरः कः" (३.१.१३५) इति सूत्रानन्तरम् "आतश् चोपसर्गे" (१३६) इति सूत्रेण कर्तरि क-प्रत्ययः ।  
+माधवीय-धातु-वृत्ताव् अप्य् इत्थम् एवोक्तम् -- "धीरो मनीषी ज्ञः प्राज्ञः" इत्य् अमरः ।  
+एवं च प्राज्ञ-शब्दस्य प्रकृष्ट-ज्ञानवान् अर्थः,  
+अतः निर्विशेषस्य नात्रोपस्थिति-संभवः ॥
+
+माण्डूक्योपनिषद्य् अपि --
+
+> यत्र सुप्तो न कञ्चन कामं कामयते न कञ्चन स्वप्नं पश्यति तत् सुषुप्तम् ।  
+> सुषुप्त-स्थान एकी-भूतः प्रज्ञान-घन एवानन्दमयो ह्य् आनन्द-भुक् चेतो-मुखः प्राज्ञस् तृतीयः पादः ॥ (मा. २.५)
+
+इत्य् अत्र प्राज्ञ-शब्द एव प्रयुक्तः ।  
+अत्र (शं.)
+
+
+[[सन्दर्भों|सन्दर्भो]] द्वैत-ब्राह्मण-वाक्ये  
+सू. ३.२.७)  
+गोर् भेदेन' इति च विवक्षितः  
+इत्याद्य् उक्त...[[??]]  
+...त्य्-अर्थ-द्वय-बोधक-[[युत्पत्तिसिद्धः|व्युत्पत्ति-सिद्धः]] ।  
+[[सत्वेन|सत्त्वेन]] तस्य  
+॥ विवक्षितम् ।  
+मन्यद् इव स्यात् शोक-मूल-भूत-जाग्र-...  
+यत्र प्रतिपादितः ।  
+॥ विवक्षा युक्ता ।  
+(मा. पाठः) इत्य् एतद् अत्राविद्यया मन्यते  
+...य-पर्यन्तं जाग्रत्-काले  
+[[तनैव|तेनैव]] जाग्रत्-कालिक-...  
+॥ बाह्यान्तर-ज्ञान-सामा-...  
+...र-[[तात्पयें|तात्पर्ये]] स्फुटं प्रतिपन्ने या ।  
+स्वप्ने [[कचिदवि-|क्वचिद् अवि-]]...  
+। "यत् पश्येत्" इति श्रुतौ [१] संस्कारोपादेयत्वस्य  
+इत्य् अत्र [[प्राशशब्द:|प्राज्ञ-शब्दः]]---  
+"[[बज्ञाप्रीतिरः|इगुपधज्ञाप्रीकिरः]] कः" (३.१.[[??]] ...म् एवोक्तम् 'धीरो मनीषी...  
+...भवः ॥  
+॥ "सुषुप्त-स्थान एकीभूतः" एव प्रयुक्तः ।  
+अत्र (शं.)
+
+[[P19]]
+*'[[प्राश|प्राज्ञ]]' इत्यत्र [[नघञर्थेक|न घञर्थे कः]] (सि. सि. अं.) 'सलिल एक' इत्यत्र बृ.-वार्तिकोक्तार्थः, तत्-पर्यालोचनम्*
+
+भाष्ये —
+
+> [[भूतभविष्यज्ज्ञातृत्यं|भूत-भविष्यज्-ज्ञातृत्वं]] सर्व-विषय-ज्ञातृत्वम् अस्यैवेति प्राज्ञः ।  
+> [[मुषुप्तोहि|सुषुप्तो हि]] [[भूतपूर्वगल्या|भूत-पूर्व-गत्या]] प्राज्ञ उच्यते ।  
+> अथवा प्रज्ञप्ति-मात्रम् अस्यैवासाधारणं रूपम् इति [[प्राशः|प्राज्ञः]] ।  
+> इतरयोर् विशिष्टम् अपि विज्ञानम् अस्ति सो ऽयं प्राज्ञस् तृतीयः पादः
+
+इत्य् अत्र भूत-पूर्व-गत्याश्रयणम् अगतिक-गतिः ।  
+सुषुप्तौ जीवस्य ज्ञानाभावं परमात्मनः सर्व-विषयक-[[ज्ञानवत्वं|ज्ञानवत्त्वं]] च बोधयितुं "[[प्राज्ञनात्मनान्तरम्|प्राज्ञेनात्मना - नान्तरम्]]" इति श्रुतिः प्रवृत्ता ।  
+प्रज्ञप्ति-मात्रम् एवास्य स्वरूपम् इत्य् अर्थाङ्गीकारे प्राज्ञ-शब्द-व्युत्पत्ति-विरोधः । (सि. सि. अं.)  
+[[घञर्थक|घञर्थे क-]]विधानस्य तु नात्र प्रवृत्तिः ।  
+वार्तिक-द्वयेन कतिपय-धातुभ्य एव तस्य प्रवृत्तेर् महा-भाष्ये [[स्फुटवात्|स्फुटत्वात्]] ॥
+
+"[[ग्रहवृनिश्विगमश्व|ग्रह-वृ-दृ-निश्चि-गमश् च]]" (३.३.५८) इति सूत्र-[[महाभाप्ये|महा-भाष्ये]] "घञर्थे क-विधानं [[स्थान्नापा|स्था-स्ना-पा-]]व्यधि-नियुध्यर्थम्" इत्य् उक्तेः,  
+[[ज्ञाघातोः|ज्ञा-धातोः]] कस्य भावे असम्भवात्,  
+"[[स्थास्ता|स्था-स्ना]] इत्य् उदाहरण-मात्रं बोध्यम्" इति नागेशोक्तेः (श.शे.),  
+[[अस्योदाहरणमात्रः|अस्योदाहरण-मात्रत्वे]] प्रमाणं तु "द्विर्वचन-प्रकरणे [[कृत्रादीनाम्|कृञादीनाम्]]" इति [[वार्तिकमेवति|वार्तिकम् एवेति]] भैरवमिश्र-व्याख्यान एवाशय उक्तः ।
+
+> द्विर्वचन-प्रकरणे कृञादीनां के उपसङ्ख्यानं कर्तव्यं ननं चिक्किदं चक्रमम्
+
+(६.१.१२) इति महा-भाष्ये [[एतावन्मात्रोक्तया|एतावन्-मात्रोक्त्या]] कृञादौ [[ज्ञाघातोः|ज्ञा-धातुर्]] अपि नैव परिगणित इति,  
+[[ज्ञाघातोः|ज्ञा-धातोर्]] भावे क-प्रत्ययस्य [[कथचिद्यसम्भवात्|कथञ्चिद् अप्य् असम्भवात्]] ।  
+अतः सविशेषम् एव ब्रह्म [[प्राशशब्दार्थः|प्राज्ञ-शब्दार्थः]], न तु निर्विशेषम् ॥
+
+अत एव [[माण्डूक्योपनिपद अनन्तर|माण्डूक्योपनिषद्य् अनन्तरम्]] —
+
+> एष सर्वेश्वर [[एपसर्वज्ञ|एष सर्वज्ञ]] [[एपोऽन्तर्याभ्येपयोनि|एषो ऽन्तर्याम्य् एष योनिस्]] सर्वस्य प्रभवाप्ययौ हि भूतानाम्
+
+इति श्रुतिस् सङ्गच्छते ।  
+अत्र प्राज्ञस्यान्तर्यामित्वं स्फुटम् ॥
+
+## दहराधिकरणे गति-शब्दाभ्याम् इति सूत्र-विचारः
+
+> गति-शब्दाभ्यां तथा हि [[दृष्टेलि|दृष्टेर् लिङ्गं]] च
+
+इति सूत्र (शं.) भाष्ये —
+
+> इतश् च परमेश्वर एव दहरः यस्माद् दहर-वाक्य-शेषे परमेश्वरस्यैव [[प्रतिपादको|प्रतिपादकौ]] गति-शब्दौ भवतः "इमाः सर्वाः प्रजा [[अहरह|अहरहर्]] गच्छन्त्यः एतं ब्रह्म-लोकं [[नर्विन्दन्ति|न विन्दन्ति]]" इति । (छां.)  
+> तत्र प्रकृतं दहरं ब्रह्म-लोक-शब्देनाभिधाय तद्-विषया गतिः प्रजा-शब्द-वाच्यानां जीवानाम् अभिधीयमाना दहरस्य ब्रह्मतां गमयति ।  
+> तथा ह्य् [[अहरह|अहरहर्]] जीवानां सुषुप्तावस्थायां ब्रह्म-विषयं गमनं दृष्टं [[श्रुत्यन्तर|श्रुत्यन्तरे]] "सता सोम्य तदा सम्पन्नो भवति" इत्य् एवम्-आदौ
+
+इति ।  
+अतो ब्रह्मानन्दोत्प्रेक्षित-योजनया [[द्वैतमिध्यात्वं|द्वैत-मिथ्यात्वं]] नात्र [[विवचितमिति|विवक्षितम् इति]] सिद्धम् ॥
+
+## "सलिल एको द्रष्टा ऽद्वैतो भवति" इति श्रुत्यर्थ-विचारः
+
+### बृहदारण्यक-वार्तिकोक्तार्थ-निरासः
+
+एतद्-अनन्तरं "सलिल एको द्रष्टा ऽद्वैतो भवति" ([[वृ.|बृ.]] ६.३.३२) इत्य् अत्र —
+
+> सजातीय-निषेधो वा ह्य् एक-शब्देन भण्यते ।  
+> [[सलिलोत्तत्या|सलिलोक्त्या]] [[विजातीसंबन्धोहि|विजातीय-संबन्धो हि]] निवारितः ॥ [[१८०|१८०१]] ॥  
+> एक-शब्दो न संख्यार्थः संख्येयासम्भवाद् इह ।  
+> अद्वितीयार्थतैवातो [[द्वितीयार्थनिषेघतः|द्वितीयार्थ-निषेधतः]] ॥ १८०२ ॥  
+> सद्-एवेत्य्-आदिना चास्य तथा सत्य् अविरुद्धता ।
+>
+> [[यहि|यत्र हि]] द्वैतम् इत्य् उक्तेः यत्र त्व् अस्येति चरणात् ।  
+> स्वतः पूर्णात्मकं [[ज्योतिद्रष्टेत्यभिधीयते|ज्योतिर् द्रष्टेत्य् अभिधीयते]] ॥ १८०५ ॥  
+> यस्माद् एवम् अतो ऽद्वैतो ऽविद्या-तत्-कार्य-लङ्घनात् ।  
+> न [[ह्यविद्याऽदिविरहे|ह्य् अविद्यादि-विरहे]] द्वैत-धीर् उपपद्यते ॥
+
+इति वार्तिके सुरेश्वरोक्तार्थो न विवक्षितः ।  
+[[सुपुप्तावविद्यायाः|सुषुप्ताव् अविद्यायाः]] संस्कार-रूपायाः [[सत्वाङ्गीकारेण|सत्त्वाङ्गीकारेण]]  
+[[जीवग्रहाभेदस्य|जीव-ब्रह्म-भेदस्य]] श्रुति-सूत्र-[[सिद्धनया|सिद्धतया]] च  
+सजातीय-विजातीय-निषेधस्यात्रासम्भवात् ।
+
+अत्र (शं.) [[भाध्ये|भाष्ये]] "द्रष्टा [[हरधि|ह्य् अवि]]परिलुप्त-[[बात :|??]]" इति विवरणस्य विरोधेन  
+"अद्रष्टा" इति पद-च्छेदः [[नम्रयते|न मृष्यते]] ।  
+"न हि [[द्रटेर्विपरिलोपः|द्रष्टेर् विपरिलोपः]]" इत्य्-आदौ वार्तिक एव  
+तृच्-प्रत्ययस्य [[कत्रेर्थकत्वानङ्गी कारेण|कर्त्र्-अर्थकत्वानङ्गीकारेण]] [[दृष्टस्वरूपं|दृष्टि-स्वरूपं]] निर्विशेषम् एव विवक्षितम् इति साधनेन  
+तद्-विरोधेनात्रापि प्रकरणानुरोधेन द्रष्टेति [[पद छेट|पद-च्छेद]] एव युक्तः, [[नव्वद्रष्टेति|न त्व् अद्रष्टेति]] —  
+द्रष्टेत्य् अस्यार्थस्य "[[दृष्टेरविपरितत्वात्|दृष्टेर् अविपरिलुप्तत्वात्]]" इति [[अङ्कराचार्यैरेव|शङ्कराचार्यैर् एव]] सूचनात् ।
+
+"[[प्राज्ञनात्मना|प्राज्ञेनात्मना]] संपरिष्वक्तः - नान्तरम्" इति श्रुतौ नैयायिक-मत इव सुषुप्तौ जीव-धर्म-भूत-ज्ञान-विरह एव विवक्षित इति भ्रम-वारणाय  
+"[[यद्वैतन्नपयति|यद् वै तन् न पश्यति]]" इति श्रुत्य्-उपक्रमः ।  
+तत्र इन्द्रिय-सम्बन्ध-विरह-निबन्धन इन्द्रिय-संबद्ध-वस्तु-विरहस्य प्रतिपादनेन  
+[[सुषुप्ती|सुषुप्तौ]] धर्म-भूत-ज्ञान-[[सङ्काचेनेन्द्रियसम्बन्धाभावात्|सङ्कोचेनेन्द्रिय-सम्बन्धाभावात्]] ज्ञान-विरहः,  
+धर्म-भूत-ज्ञानस्य तु अनाश एव इत्य् उक्त्या [[नैयायिकमत|नैयायिक-मतं]] निरस्तं भवति ।  
+तेन "[[प्रजिनामना|प्राज्ञेनात्मना]] - नान्तरम्" इति श्रुत्यर्थ-निर्णयः सिद्धः ॥
+
+अतश् च —
+
+> न हि [[द्रष्टृष्टेविपरिोपी|द्रष्टुर् दृष्टेर् विपरिलोपो]] विद्यते
+
+इत्य् अस्य जीव-परत्वम् एव ।
+
+> यो ऽयं विज्ञान-मयः प्राणेषु [[हृद्यन्तज्र्ज्योति: पु ' रुपः|हृद्य् अन्तर्-ज्योतिः पुरुषः]]
+
+इति स्वप्न-प्रकरण-वाक्यस्य जीव-परतायाः परेषाम् अपि संभवतया  
+तत्र विज्ञान-मय-शब्दोक्तार्थस्य एतेन विशदी-करणम् अपि
+
+[[P20]]
+*'सलिल एक' इत्यत्र सिद्धान्ति-संमतार्थः '[[अपरतुवादिन:|अपरे तु वादिनः]]' शं. भा. 'येऽप्याचक्षीत' शं. उ. भा. इति वृत्तिकार-मतम्*
+
+[[सिद्धयति|सिध्यति]] ।
+
+### सिद्धान्ति-संमतार्थः
+
+"सलिल एको द्रष्टा ऽद्वैतो भवति" इत्य् अत्र  
+पूर्वम् अविपरिलुप्त-दृष्टिमान् यः द्रष्टा जीव उक्तः स एव द्रष्टृ-शब्दार्थः ।  
+"[[प्राज्ञनात्मना|प्राज्ञेनात्मना]] संपरिष्वक्तः" इत्य् अत्र तस्य प्राज्ञ-संपरिष्वङ्ग उक्तः ।  
+संपरिष्वङ्गो नैक्यम् ।  
+उदाहृत-श्रुति-सूत्र-[[त्राधितत्वात्|बाधितत्वात्]] ।  
+"प्रियया स्त्रिया संपरिष्वक्तः" इत्य्-उक्त-दृष्टान्ते ऽसंभवाच् च ।  
+किंतु पुरीतद्-अवच्छेदेन गाढ-संश्लेष एव ।
+
+"सलिल एको द्रष्टा" इत्य् अत्र सलिल-शब्देन —
+
+> यथोदकं [[शुद्ध|शुद्धे]] [[आसिक्त|शुद्धम् आसिक्तं]] तादृग् एव भवति
+
+इति [[श्रुत्यन्तैरकायै|श्रुत्यन्तरैकार्थ्यं]] सूचितम् ।  
+शुद्ध-जलेन संसृष्ट-जलस्य न संसृष्ट-जलेनैक्यम्, अपि त्व् अविभाग एव ।  
+अयम् अर्थस् तद् एव भवतीत्य् अनुक्त्वा "तादृग् एव भवति" इति [[श्रुतावुक्तया|श्रुताव् उक्त्या]] [[व्यखितः|व्यञ्जितः]] ।  
+एवं च सलिल-स्थानापन्न-परमात्मनि सिक्त-जलवत् नीरन्ध्र-संश्लेष-विशिष्ट-जीवस्यात्र विवक्षा सिद्धा ।  
+अद्वैत-शब्दस्य रूप-द्वय-विशिष्टत्वाभाव एव वार्तिकोक्त-रीत्या ऽर्थः ।  
+विभक्त-वस्तुन्य् एव द्वित्व-प्रतीतिः, न त्व् अविभक्त-वस्तुनि ।
+
+> ततो ऽन्यद् विभक्तं यत् पश्येत्
+
+इत्य् अत्र कर्म-मूलक-विभक्त-वस्तु-दर्शन-निषेधेन  
+अद्वैत-शब्दो ऽपि जीवे कर्म-मूलक-विभक्तत्व-ज्ञान-विरह-बोधनाय प्रयुक्तः ।  
+अविना-भूत-वस्तुन्य् एकत्वं यादृशं [[तादृशेकत्ववैशिष्टयमेव|तादृशैकत्व-वैशिष्ट्यम् एव]] एक-शब्दार्थः ॥
+
+छान्दोग्ये —
+
+> [[एतंत्रद्दालोकं|एतं ब्रह्म-लोकं]] न विन्दन्ति
+
+इत्य् उक्त्या ऽत्रापि सलिल-शब्दार्थो ब्रह्म-लोक-पदार्थ एवेत्य् अभिप्रेत्य —
+
+> [[एषत्रहालोस्स म्राडितिहोवाच|एष ब्रह्म-लोकस् सम्राड् इति होवाच]]
+
+इत्य् उक्तम् ।  
+मुक्ति-कालिकावस्थायाः "यथोदकं शुद्धे शुद्धम्" इति श्रुत्या बोधनेन,
+
+> धूत्वा शरीरम् अकृतं कृतात्मा ब्रह्म-लोकम् अभिसंभवानि
+
+इति ब्रह्म-लोकस्य प्राप्यत्व-कथनेन, उभयोर् एकत्व-बोधनेन  
+"एषा ऽस्य परमा गतिः" इत्य् उत्तर-वाक्यम् अपि सङ्गच्छते ।
+
+दहर-विद्यायां गत्य्-अभिधान-पूर्वकं —
+
+> अस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसंपद्य
+
+इति फल-कथनेनात्राप्य् उत्तरत्र  
+"न तस्य प्राणा उत्क्रामन्ति", "ब्रह्मैव सन् ब्रह्माप्येति" इत्य् अत्र मुक्त-प्राप्यत्वम् अप्य् उक्तम् ।  
+"एष ब्रह्म-लोक-सम्राट्" इत्य् अनेन राजत्वम् उक्तम् ।
+
+दहर-विद्यायां —
+
+> यदिदम् अस्मिन् ब्रह्म-पुरे दहरं पुण्डरीकं वेश्म
+
+इत्य् अनेन ब्रह्मणो राजत्वम् अपि सूचितम् ।  
+अत्राप्य् अजात-शत्रु-ब्राह्मणान्ते सुषुप्तिं प्रस्तुत्य —
+
+> यथा ऽग्नेः [[क्षुद्राविष्फुलिङ्गा|क्षुद्रा विस्फुलिङ्गा]] व्युच्चरन्ति एवम् एतस्माद् आत्मनः
+
+इत्य्-आदिना [[सुषुप्तयाधारस्य|सुषुप्त्य्-आधारस्य]] ब्रह्मणः स्रष्टृत्वम् अभिधाय —
+
+> स वा अयम् आत्मा सर्वेषां भूतानाम् अधिपतिस् सर्वेषां भूतानां राजा
+
+इति तस्य राजत्वम् अप्य् उक्तम् ।  
+अत्र वाक्ये पूर्वं [[व्युचरणकर्तृत्वेनोक्तानां|व्युच्चरण-कर्तृत्वेनोक्तानां]] सर्वेषाम् अर्थानां परमात्म-संबन्ध-प्रतिपादनेन [[वाक्यद्वयैकार्थ्य|वाक्य-द्वयैकार्थ्यं]] स्पष्टम् ॥
+
+तद्-उत्तरं —
+
+> इन्द्रो मायाभिः पुरु-रूप ईयते युक्ता ह्य् अस्य हरयश् शता दश
+
+इत्य् अत्र तस्यैव राज्ञो ऽन्तर्याम्याद्य्-अवताराः प्रदर्शिताः ।  
+अनन्तरं "तद् एतद् [[ब्रहा|ब्रह्म]] सर्वानुभूः" इत्य् अत्र [[सर्वानुभवःफलमपि|सर्वानुभवः फलम् अपि]] दर्शितम् ।  
+राज-कुमारस्य [[पितुराज्ञस्संसर्गदशायां|पितू राज्ञस् संसर्ग-दशायां]] पितृ-विज्ञानाभावे ऽपि दुःख-विरह-मात्रं सुषुप्तौ,  
+पितृ-ज्ञानानन्तरम् उपाय-विशेषेण स्थल-विशेषे पितृ-समीप-गमनानन्तरम् एव  
+राज-तुल्य-सुख-[[विशेपप्राप्तिरित्येतदर्थत्रोधनायैव|विशेष-प्राप्तिर् इत्य् एतद्-अर्थ-बोधनायैव]] सुषुप्ति-प्रकरणे  
+"[[एपब्रह्मला कस्सम्राट्|एष ब्रह्म-लोकस् सम्राट्]]" इत्य् अनन्तर-ग्रन्थारम्भः ॥
+
+### "ब्रह्मैव सन् ब्रह्माप्येति" इति श्रुति-तात्पर्यम्
+
+"ब्रह्मैव सन् ब्रह्माप्येति" इत्य् एतच्-छङ्कर-भाष्ये —
+
+> ये ऽप्याचक्षते विज्ञानान्तरम् आनन्दान्तरं वा अभिव्यज्यत इति
+
+इति यन् मतं दूषितं तद् एव श्रुतौ विवक्षितम् ।  
+[[जीवनिं|जीव-निष्ठं]] यत् धर्म-भूत-ज्ञानं तद् एव परिणाम-विशेषापन्नम् आनन्दान्तरं  
+कर्म-सामान्य-क्षयानन्तरं धर्म-भूत-ज्ञानस्य सङ्कोच-सामान्य-निवृत्त्या [[पूर्णविकास रूपाभिव्यक्तिमुक्तौ|पूर्ण-विकास-रूपाभिव्यक्तिर् मुक्तौ]] ।  
+धर्म-भूत-ज्ञानस्य सङ्कोच-विकासौ सुषुप्ति-प्रकरण एवावगतौ ।  
+अतो गति-द्वारा ब्रह्म-प्राप्तिर् युक्ता ।  
+छान्दोग्ये — "एष आत्मा ऽपहत-पाप्मा" इत्य् अत्र  
+दहराकाश-सम्बन्धि-[[खेनोक्तानामपहतपाप्मत्वादीनां|त्वेनोक्तानाम् अपहत-पाप्मत्वादीनां]]  
+"य आत्मा ऽपहत-पाप्मा" इत्य्-आदिना [[जीवसंबन्धि वमभिधाय|जीव-संबन्धित्वम् अभिधाय]] —
+
+> अस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसंपद्य स्वेन रूपेणाभिनिष्पद्यते
+
+इत्य् अत्र [[मुक्तो|मुक्तौ]] आविर्भाव-कथनेनाप्य् अयम् अर्थः श्रुति-तात्पर्य-विषय इति [[सिद्धयति|सिध्यति]] ॥
+
+## दहराधिकरण-भाष्ये वृत्तिकार-मत-पर्यालोचनम्
+
+दहराधिकरण-शङ्कर-भाष्ये —
+
+> अपरे तु वादिनः पारमार्थिकम् एव [[जव रूपमिति|जैवं रूपम् इति]] मन्यन्ते ऽस्मदीयाश् च केचित्
+
+इत्य् उक्तम् ।
+
+> मतान्तरम् आह — "अपरे तु वादिनः" इति ।  
+> यदि न जीवः कर्ता भोक्ता च वस्तुतो भवेत् ततस् तद्-आश्रयाः कर्म-विधय उपरुध्येरन् ।  
+> सूत्र-कार-वचनं च "नासम्भवात्" इति कुप्येत ।  
+> तत् खलु ब्रह्मणो गुणानां जीवे ऽसम्भवम् आह —  
+> न चाभेदे ब्रह्मणो जीवानां [[ब्रह्म गुणानामसम्भवो|ब्रह्म-गुणानाम् असम्भवो]] जीवेष्व् इति तेषाम् अभिप्रायः
+
+इति भामती ।
+
+कल्पतराव् अप्य् अत्र —
+
+> अस्य चौपाधिको जीवो ऽवच्छिन्ने च[^20_1] नाप[[P21]]हत-पाप्मत्वादि-संभव इति मतम् ।  
+> [[पारमार्थिकजे। वब्रह्मविभागमाह|पारमार्थिक-जीव-ब्रह्म-विभागम् आह]] — "मतान्तरम्" इति
+
+इत्य् उक्तम् ।
+
+[^20_1]: [[प्रतिचित्रस्य|प्रतिबिम्बस्य]] जीवस्य [[बिंबेश्वरैक्येनापहतपाप्मत्वादीति|बिम्बेश्वरैक्येनापहत-पाप्मत्वादीति]] (ब्र.वि.आ., सि.ले.सं.)
+
+[[शङ्करभाध्ये|शङ्कर-भाष्ये]] — "केचित् तु" इत्य्-आदिना  
+[[आचार्यदेशीयानां औपाधिकजीवानामहतपाप्मत्वादिजैव रूपपक्षदूषणावसर|आचार्य-देशीयानाम् औपाधिक-जीवानाम् अपहत-पाप्मत्वादि-जैव-रूप-पक्ष-दूषणावसरे]]  
+अविद्या-प्रत्युपस्थापित-कर्तृत्व-भोक्तृत्वाद्य्-[[अपारमार्थिकजेवरूपविलयनेनापहतपाप्मत्वादि|अपारमार्थिक-जैव-रूप-विलयनेनापहत-पाप्मत्वादि]]-पारमेश्वर-स्वरूपस्य  
+विद्यया लाभस्य [[कथनानन्तर|कथनानन्तरम्]] "अपरे तु" इत्य्-आदि-ग्रन्थः ।  
+अतः पूर्व-मतम् औपाधिक-जीव-वादि-मतम् ।  
+"अपरे तु वादिनः" इत्य् उक्तं मतान्तरं तु पारमार्थिक-जीव-ब्रह्म-भेद-वादि-मतम् इति कल्पतरौ व्यवस्थापितम् ॥
+
+ब्रह्म-विद्याऽऽभरणे ऽपि —
+
+> अयं तु पक्षो न कुत्रापि प्रत्यग्-अभिन्नं वस्तु [[प्रतिपाद्यतइति|प्रतिपाद्यत इति]] भेद इति
+
+[[इत्यु तम्|इत्य् उक्तम्]] ।  
+अत्र "एक एव परमेश्वरः कूटस्थ-नित्यः" इत्य्-आदिना —
+
+> प्रतिपाद्यं तु शास्त्रार्थम् आत्मैकत्वम् एव दर्शयति शास्त्र-दृष्ट्या तूपदेशो वामदेववत्
+
+इत्य्-आदिना इत्य् अन्तेन (शं.) भाष्ये दूषणम् उक्तम् ।  
+"ये ऽप्याचक्षीत" (शं. उ. भा.) इत्य् उक्तः, "अपरे तु वादिनः" (शं. सू. भा.) इत्य् उक्तश् च पक्षो वृत्तिकार-पक्ष एव ॥
+
+### ब्रह्म-विद्याऽऽभरणोक्त-जीव-ब्रह्माभेद-पक्ष-निरूपणम्
+
+जीव-ब्रह्माभेद-बोधन-परं यद्य् एतद्-वाक्यं तर्ह्य् [[अपक्रमे|उपक्रमे]] अपहत-पाप्मत्वादि-गुण-कीर्तनं [[व्यर्थस्यादित्यत|व्यर्थं स्याद् इत्य् अत]] आह —  
+"यत् परं ज्योतिर् [[उपसपत्तव्यमिति|उपसंपत्तव्यम्]]" इति ।  
+अयं भावः — "परं ज्योतिर् उपसंपद्य" इत्य् अत्र  
+ज्योतिः-पदं नादित्यादि-ज्योतिः-परम् इति "ज्योतिर्-दर्शनात्" इति वक्ष्यते ।  
+[[ततश्व|ततश् च]] ज्योतिः-पदेन परमात्मैवोपक्रम-गतस् तत्र गृह्यते ।  
+तेन मुक्ति-काले जीवस्य यावत्-सर्व-मुक्त्य्-अपहत-पाप्मत्वादिना [[ब्राह्मण|ब्राह्मेण]] रूपेणावस्थानं  
+तद्-अनन्तरं सर्व-मुक्तौ निर्विशेष-चिद्-आत्मना अवस्थानम् [[इत्यथ|इत्य् अर्थो]] लभ्यते ।  
+अत इह मुक्त-प्राप्यं ज्योतिर् [[अपहतपाप्यत्वादिरूप-|अपहत-पाप्मत्वादि-रूपम्]] इति द्योतयितुम्  
+अपहत-पाप्मत्वादि-रूपेण परमात्मोपक्रमे दर्शित इति न तस्य व्यर्थता-शङ्का ।  
+अयं [[चाथ|चार्थो]] "[[ब्राह्मण|ब्राह्मेण]] जैमिनिर् उपन्यासादिभ्यः" इत्य्-आदि-[[त्रिसूत्रया|त्रिसूत्र्या]] स्पष्टो भविष्यति चतुर्थे' इति ।
+
+"श्रुति-कृतं विवेक-ज्ञानम्" इत्य्-आदिना "एष संप्रसादः" इति वाक्यम् [[इव्थं|इत्थं]] व्याख्यातं भवति —
+
+> एष संप्रसादो जीवः [[अस्माच्छरीत्समुत्थाय|अस्माच् छरीरात् समुत्थाय]] शरीराद् विमुक्तम् आत्मानं ज्ञात्वा [[वेदान्तविचारण|वेदान्त-विचारेण]] स्वेन रूपेणाभिनिष्पद्यते,  
+> स्वेन विशुद्ध-चिन्मात्रात्मना ऽभिव्यक्तो भवति,  
+> तादृक्-स्वरूप-गोचर-साक्षात्कारवान् भवति,  
+> तद्-अनन्तरं परं ज्योतिर् उपसंपद्यते
+
+इति च ब्रह्म-विद्याऽऽभरणे उक्तम् ॥
+
+
+## यावत्-सर्व-मुक्ति-पक्षे सिद्धान्त-लेश-संग्रह-न्याय-रक्षामणि-पर्यालोचनम्
+
+अयम् अर्थः अप्पय-दीक्षितैः सिद्धान्त-लेश-संग्रहे साधितः ।  
+[[प्रतित्रिंत्रः|प्रतिबिम्बः]] जीवः [[चिंचस्थानीयः|बिम्ब-स्थानीयः]] ईश्वरः उभयानुस्यूतं चैतन्यम् इति पक्षे तु मुक्तस्य यावत्-सर्व-मुक्ति [[सर्वज्ञन्ध|सर्वज्ञत्व]]-सर्वकर्तृत्व-सर्वेश्वरत्व-सत्य-कामत्वादि-गुण-परमेश्वर-भावापत्तिर् इष्यते ।  
+यथा [[अनकेषु|अनेकेषु]] [[दर्पणे|दर्पणेषु]] एकस्य [[मुख्यस्य|मुखस्य]] [[प्रतित्रिंचेसति|प्रतिबिम्बे सति]] एक-दर्पणापनये तत्-प्रतिबिम्बो [[त्रिभावेनावतिष्ठते|बिम्ब-भावेनावतिष्ठते]],  
+न तु मुख-मात्र-रूपेण,  
+तदानीम् अपि दर्पणान्तर-सन्निधान-प्रयुक्तस्य [[मुखे चित्र वस्थानपायात्|मुखे बिम्बावस्थानपायात्]],  
+तथैकस्य ब्रह्म-चैतन्यस्य [[अने केघृणधिषु|अनेकेषूपाधिषु]] [[प्रतिबिंबेसले|प्रतिबिम्बे सति]] [[कस्मिन्प्रतिनिम्बे|कस्मिन् प्रतिबिम्बे]] विद्योदये तेन तद्-उपाधि-[[विलय|विलये]] [[तत्प्रतिवित्रस्य विबभावेनावस्थावश्यंभावात्|तत्-प्रतिबिम्बस्य बिम्ब-भावेनावस्थानावश्यंभावात्]] ।  
+न च मुक्तस्याविद्याभावात् [[स्त्यक मन्त्रादिगुण विशिष्ट|सत्य-कामत्वादि-गुण-विशिष्ट]]-सर्वेश्वरत्वानुपपत्तिः,  
+तद्-अविद्याभावे ऽपि [[बद्धपुरुषान्तर विद्याभावात्|बद्ध-पुरुषान्तराविद्या-भावात्]] ।  
+न [[हीश्वर से शितृत्व सल कामगुणवैशिष्ट्यं|हीश्वरस्येशितृत्व-सत्य-काम-गुण-वैशिष्ट्यं]] च स्वाविद्या-कृतं, तस्य निरञ्जनत्वात्,  
+किंतु बद्ध-पुरुषाविद्या-कृतम् एव तत् सर्वम् एष्टव्यम् ।
+
+न च "[[यथाऋतु स्मिल के|यथा-क्रतुर् अस्मिंल् लोके]] पुरुषो भवति तथेतः प्रेत्य भवति" "तं यथा [[यथोपासत|यथोपासते]]" इत्य्-आदिषु श्रुतिषु सगुणोपासकानाम् अपीश्वर-सायुज्य-श्रवणात् [[मुक्तेरसगुणविद्याप.ला- विशेषापत्तिः|मुक्तेः सगुण-विद्या-फलाविशेषापत्तिः]],  
+सगुणोपासकानाम् अखण्ड-साक्षात्काराभावात् [[नात्रिद्यानिवृत्तिः|नाविद्या-निवृत्तिः]],  
+न वा तन्-मूलाहङ्कारादेर् [[विल्य|विलयः]],  
+आवरणानिवृत्तेः नाखण्डानन्द-स्फुरणम् ॥
+
+"[[जगद्व्याराश्वर्ज|जगद्-व्यापार-वर्जं]] [[प्रकरणादन्निहितत्वाच्च|प्रकरणाद् असन्निहितत्वाच् च]]" "[[भोगमात्रसाम्यलिङ्गाश्च|भोग-मात्र-साम्य-लिङ्गाच् च]]" इत्य्-आदि-सूत्रोक्त-न्यायेन तेषां परमेश्वरेण भोग-साम्ये ऽपि,  
+सङ्कल्प-मात्रात् स्व-[[भोगोपयुक्तार्द व्य|भोगोपयुक्त-दिव्य]]-देहेन्द्रिय-वनितादि-सृष्टि-सामर्थ्ये ऽपि,  
+सकल-जगत्-सृष्टि-[[हारादि स्वात- व्यलक्षण न निरवग्रहैश्वर्य|संहारादि-स्वातन्त्र्य-लक्षणं न निरवग्रहैश्वर्यम्]],  
+मुक्तानां तु [[निःसन्धिवन्धमीश्वरभावं|निःसन्धि-बन्धम् ईश्वर-भावं]] प्राप्तानां तत् सर्वम् एवेति महतो विशेषस्य सद्भावात्  
+"अयम् एव पक्षः श्रुति-सूत्राद्य्-अनुगुणः" इत्याद्य् उक्तम् ॥
+
+### न्याय-रक्षामण्य्-उक्तं पक्षान्तरम्
+
+[[न्यायरक्षामणैौत्|न्याय-रक्षामणौ तु]] पक्षान्तरम् उक्तम् —
+
+> तस्य [[शुद्धचैतन्याभावापत्यभ्युपगमेऽपि|शुद्ध-चैतन्य-भेदाभिव्यक्त्य्-अभ्युपगमे ऽपि]] उपपद्यत एव, शुद्ध-चैतन्यस्य जीवेश्वरानुस्यूत-चैतन्य-सामान्यात्मना ऽवस्थानात् ।  
+> [[शुद्धचैतन्यहि|शुद्ध-चैतन्यं हि]] यावत्-सर्व-मुक्ति जीवेश्वरानुस्यूत-चैतन्य-सामान्यात्मनावतिष्ठते, न तु तृतीय-[[के।|को]][[P22]]टितया पृथग् अवतिष्ठते ।  
+> न हि शुद्ध-मुखं [[चित्रप्रतिबिंत्रानुस्यूतमुखसामान्यात्मनाविना|बिम्ब-प्रतिबिम्बानुस्यूत-मुख-सामान्यात्मना विना]] पृथग् अवतिष्ठमानं दृश्यते ।  
+> अत एव [[साक्षा स्कृतब्रह्मणां|साक्षात्कृत-ब्रह्मणां]] यावत्-सर्व-मुक्ति सर्वात्मतापत्तिर् अस्तीति वामदेवस्य मनु-सूर्यादि-भाव-प्रतिपत्तिः श्रूयते ।  
+> शुकस्य च सर्व-भूतमयत्वापत्तिः स्मर्यते ।  
+> एवं च मुक्तस्य सार्वभौमादि-मानुषात्मना [[इन्द्रादिलेोकपालामना|इन्द्रादि-लोक-पालात्मना]] दहरोपासनादि-फलानुभवितृ-पुरुषात्मना च [[जक्षणादिक|जक्षणादिकं]] सर्व-लोक-[[कामावातिमत्त्वं|कामावाप्तिमत्त्वं]] ब्रह्म-लोक-समाहित-सत्य-कामानुभवितृत्वं च व्यपदेष्टुं शक्यम् इति जक्षणादि-श्रवणम् अप्य् उपपद्यते
+
+इति ॥
+
+*उक्तार्थाघटनम् (सि.ले.सं.व्या.) शुद्ध-चैतन्याभेदाभिव्यक्तिः ([[(व्या. र. म )|न्या. र. म.]]) इति पक्षो ऽपि न घटते*
+
+### अच्युतकृष्णानन्द-तीर्थ-कृत-पर्यालोचनम्
+
+सिद्धान्त-लेश-संग्रह-व्याख्याने [[मूलोतपक्षाः|मूलोक्त-पक्षो]] [[यावत्सर्वमुक्तिवित्रैक्यरूपः|यावत्-सर्व-मुक्ति-बिम्बैक्य-रूपः]] श्रुति-सूत्र-भाष्याद्य्-अननुगुण इति अच्युतकृष्णानन्द-तीर्थेनोक्तम् ।  
+अत्र [[चित्रप्रतित्रियोरैक्यपक्षः|बिम्ब-प्रतिबिम्बयोर् ऐक्य-पक्षः]] [[पञ्चपादिकाविरणाकारमात्रसम्मतः|पञ्चपादिका-विवरणकार-मात्र-सम्मतः]] ।  
+न तु वार्तिक-(बृ.)-संक्षेपशारीरक-भामती-काराणां संमतः ।  
+(प. पा.) विवरणकार-सम्मत-प्रतिबिम्ब-पक्षे तद्-उक्त-दूषण-निरास-पूर्वकं श्रुति-सूत्र-विरोधेन [[प्रतिबिंबायोग नुपपाद्य|प्रतिबिम्बायोगम् उपपाद्य]],  
+[[अवच्छेदपत्रे|अवच्छेद-पक्षे]] वाचस्पति-संमत-[[शुन्यानुगुण्येण|श्रुत्य्-आनुगुण्येण]] युक्तत्वम् अभिधाय,  
+वार्तिक-कार-[[सम्भतप्रतिबिंबासत्यत्वं|सम्मत-प्रतिबिम्बासत्यत्वं]] परिष्कुर्वतां (पञ्चदश्यां) विद्यारण्य-यतीनां मतम् अनुसृत्य  
+[[प्रतिचिंत्रसत्यत्व चित्रप्रतिविम्वयं|प्रतिबिम्ब-सत्यत्व-बिम्ब-प्रतिबिम्बैक्यं]] पञ्चपादिकाकार-संमतं [[दृष्यताम् द्वैतादिकृतं क्षमते|??]] [[सयुक्तिक|सयुक्तिकं]] निरूप्य  
+[[विप्रतिविम्वैक्यपक्षस्यान्ते|बिम्ब-प्रतिबिम्बैक्य-पक्षस्यान्ते]] [[(सि.सि.ले.सं)|(सि. ले. सं.)]] [[श्रुतिसूत्राद्यानुगुप्यकथनं|श्रुति-सूत्राद्य्-आनुगुण्य-कथनम्]] अप्पय्य-दीक्षितानां विदुषां विस्मयम् एवावहति ।
+
+अच्युतकृष्णानन्द-तीर्थेन —
+
+> "आभास एव च" इति सूत्र-भाष्यं (शं.) [[भोकापत्ति|भोक्त्रापत्ति]]-सूत्र-भाष्यवत् मतान्तरम् इत्य् एवाभ्युपगन्तव्यम् ।  
+> तत्र प्रतिबिम्ब-पक्षे उपपत्तेर् अकथनात्, "अम्बुवद् अग्रहणात् तु न तथात्वम्" इति सूत्र-भाष्ये प्रतिबिम्ब-पक्षे सूत्र-कृतः विवक्षितानां दोषाणां निराकरणस्य [[सूत्रान्तर|सूत्रान्तरे]] क्वाप्य् अकथनात्
+
+इति [[(सि.सि.ले. अं)|(सि. ले. सं.)]] व्याख्याने निरूपितम् ॥
+
+अविद्यायां [[त्रिभूतईश्वरः|बिम्ब-भूत ईश्वरः]] प्रतिबिम्ब-भूतो जीवः इति (पं. पा.) विवरणकार-मत-मात्रस्य निर्दुष्टत्व-वर्णनम् अनुचितम् ।  
+स्वरूपतः प्रतिबिम्बम् असत्यम् एवेति [[आमा- सवादः|आभास-वादः]] वार्तिक-कार-सम्मतः,  
+अविद्या-प्रतिबिम्ब ईश्वरः अन्तःकरण-प्रतिबिम्बो जीव इति तच्-छिष्य-[[सङ्क्षेपशारीक कार|सङ्क्षेप-शारीरक-कार]]-सर्वज्ञात्म-मुनि-मते,  
+अवच्छेद-पक्ष-वादि-वाचस्पति-मते ऽपि श्रुति-सूत्राद्य्-आनुगुण्य-वर्णनम् एव युक्तम् इत्य् अभिप्रेत्य  
+"तस्य [[शुद्धचैतन्या भेदाभिव्यक्तयभ्युप- गमेsपि|शुद्ध-चैतन्याभेदाभिव्यक्त्य्-अभ्युपगमे ऽपि]]" इत्याद्यपि न्याय-रक्षामणाव् अप्पय्य-दीक्षितैर् उक्तम् ॥
+
+## "तत् त्वम् असि" इति सामानाधिकरण्य-वाक्य-तात्पर्य-निर्णयः
+
+अयम् अपि पक्षो न घटते ॥  
+निर्गुण-विद्यात्वेन पर-संमत-प्रतर्दन-विद्यायाम् अपि "तं माम् आयुरमृतम् इत्य् उपास्व" इत्य् अत्र [[उपासाचैविध्यं|उपासा-त्रैविध्यं]] विवक्षितं,  
+तद् एव [[श्रन्याद्यनुगुणम्|श्रुत्याद्य्-अनुगुणम्]] इति वृत्तिकार-सिद्धान्तस्य स्थापयिष्यमाणत्वात् ।
+
+"तत् त्वम् असि" इत्य् अत्र तद् इति नपुंसक-निर्देशः कुत इति विवेचनीयम् ॥  
+"सद् एव" इत्य् अत्र नपुंसक-लिङ्ग-मात्राभिप्रायो न घटते, तथा चेत् "सद् असि" इत्य् एव श्रुतेः प्रवृत्तिः स्यात् ।  
+"[[उतमादेश|उत तम् आदेशम्]]" इत्य् अत्र तच्-छन्दः पुल्लिङ्ग एव निर्दिष्टः ।  
+तद्-उत्तरं "तद् ऐक्षत" इत्य् अत्रैव नपुंसक-लिङ्गेन निर्देशः ।  
+अत्र नपुंसक-लिङ्गेन निर्देश-बीजं तु "सद् एव सोम्येदम् अग्र आसीद् एकम् एव" इत्य् अत्र "एकम् एवासीत्" इति योजनैव विवक्षिता,  
+"आत्मा वा इदम् एक एवासीत्" इति श्रुत्यन्तरानुगुणा च ।
+
+> तत्-प्रतिकोटि-भूतं बहुत्वम् एव "तद् ऐक्षत" इत्य् अत्र विवक्षितम्
+
+इति ।  
+एतद्-विशदीकरणम् — "सेयं [[देवनैक्षत|देवतैक्षत]] - [[नामरूये|नाम-रूपे]] व्याकरवाणि" इत्य् अत्र  
+"सा" इत्य् अनेन "[[तमादेशमप्राश्यः|तम् आदेशम् अप्राक्ष्यः]]" इत्य् उपक्रम-वाक्योक्तार्थः,  
+"इयम्" इत्य् अनेन "सद् एव" "तद् ऐक्षत" इति वाक्योक्तार्थश् च परामृश्यते ॥
+
+### परिणाम्य्-उपादानाभेद-निरूपणम्
+
+एतेन नाम-रूप-व्याकरण-[[श्रुत्यन्तपर्यालोचनायां|श्रुत्य्-अन्त-पर्यालोचनायां]]  
+"येनाश्रुतं श्रुतं भवति" इत्य्-आदाव् उपक्रमे दृष्टान्ते यो ऽयम् अभेदः प्रदर्शितः,  
+तत्र किञ्चिद्-विशेषेण "[[संदेव|सद् एव]]" "[[तक्षत|तद् ऐक्षत]] बहु स्याम्" इति वाक्य-द्वये दार्शन्तिके अभेदः श्रुताव् अभिप्रेतः ।  
+अयम् अर्थो "विकारो नामधेयम्" इत्य् अत्र विकार-शब्द-स्थाने "नाम-रूपे" इत्य् अत्र नाम-शब्द-प्रयोगेण सूच्यते ।  
+विकारः स्वरूप-सङ्कोच-[[विकासा- स्मकपरिणामः|विकासात्मक-परिणामः]],  
+[[रूपतूक्तपरिणामः|रूपं त्व् उक्त-परिणामः]] तद्-भिन्न-धर्म-रूप-परिणामो ऽपि भवति ।  
+तेन तद्-भिन्नान्तर्यामित्व-परिणामेन [[दान्तिकेऽविभक्त-|दार्शन्तिके ऽविभक्त]]-नाम-रूपत्व-विभक्त-नाम-रूपत्वाभ्याम् एकत्व-बहुत्व-विवक्षा निर्धारिता भवति ।  
+एवं च "तद् ऐक्षत बहु स्याम्" [[इत्यच बह्नभेदो|इत्य् अत्र ब्रह्माभेदो]] यादृश उपक्रमे [[विवश्चितः|विवक्षितः]] तादृश एव "तत् त्वम् असि" इत्य् अत्र विवक्षित इत्य् [[अभिप्रत्यैव|अभिप्रेत्यैव]] तद् इति नपुंसक-लिङ्ग-निर्देशः ।  
+अतश् च परिणाम्य्-उपादानाभेद एवोपादेये विवक्षितः ।
+
+> [[कटकम कुटकर्णिकादिभेदैः|कटक-मुकुट-कर्णिकादि-भेदैः]] [[कनकममेदमपीष्यते|कनकम् अभेदम् अपीष्यते]] यथैकम् ।  
+> [[सुरपशु-|सुर-पशु-]][[P23]]मनुजादि-कल्पनाभिः हरिर् अखिलाभिर् उदीर्यते तथैकः ॥
+
+(वि. पु. ७.३.१५)
+
+*वि. पु. अभेद-श्रुतिषु परिणाम्य्-ऐक्यम् "सर्वात्मा" इति वृत्त्या आत्मत्वेन सामानाधिकरण्यम्*
+
+इत्य् अत्र विष्णु-पुराणे पराशरेण श्रुति-[[प्रपादानोपादेय|??-उपादानोपादेय]]-भाव-निबन्धन एव समानाधिकरण-वाक्येष्व् अभेदः ।  
+सुर-पशु-मनुजादि-शब्दा अपि हरि-वाचका इति [[श्रुतिता यर्यनिष्कर्षणेन|श्रुति-तात्पर्य-निष्कर्षणेन]]  
+"तत् त्वम् असि श्वेतकेतो" इत्य् अत्र श्वेतकेतु-मनुज-बोधक-[[युष्मच्छन्दोऽपि|युष्मच्-छब्दो ऽपि]] हरि-बोधक इति,  
+"तद् ऐक्षत" इत्य् अत्र यद् उपादानोपादेय-भाव-निबन्धनं सामानाधिकरण्यं तद् एवात्र विवक्षितम् इति [[निर्धारित|निर्धारितं]] भवति ।
+
+> [[सर्वम्यस्विदब्रह्म जलानिति|सर्वं खल्व् इदं ब्रह्म तज्जलान् इति]] शान्त उपासीत
+
+इति श्रुतिर् एवात्र मूलम् ।  
+सर्वं खल्व् इदं ब्रह्मेत्य् अर्थे [[तजत्वादीनि|तज्जत्वादीनि]] हेतु-भूतानीति इति-शब्देन बोध्यते ।  
+तज्जत्वं तद्-उपादेयत्वं, तल्लत्वं च साक्षाद्-उपादेयता-बोधकं,  
+[[तदन्त्वं|तद्-अनत्वं]] स्थिति-द्वैविध्येन बहिर्-भूत-माता-पित्रादि-कृत-[[पोपणादिस्थित्या|पोषणादि-स्थित्या]] उपादेयताया अबोधने ऽपि  
+[[अन्त- यमिकृतसत्ताऽनुवृत्तिलक्षणात्मकस्थित्या|अन्तर्यामि-कृत-सत्ताऽनुवृत्ति-लक्षणात्मक-स्थित्या]] उपादेयत्वं बोध्यत एव ।  
+एवं च त्रयाणाम् [[अभेद नियामकत्वोतिर्युक्ता|अभेद-नियामकत्वोक्तिर् युक्ता]] ॥
+
+### "सर्वात्मा ब्रह्मेशः" इति वृत्तिकार-वचन-विचारः
+
+एतेन सर्वत्र समानाधिकरण-वाक्येष्व् एषैव रीतिः श्रुतौ विवक्षितेति निश्चीयते ।  
+एतत्-तात्पर्येणैव "[[सर्वेखल्विति|सर्वं खल्व् इति]] सर्वात्मा [[ब्रह्मश:|ब्रह्मेशः]]" इति वृत्तिकाराः प्राहुः ।  
+अत्र "सर्वात्मा" इत्य् अत्र [[आत्मनशब्दप्रयोगस्यायमाशयः|आत्मन्-शब्द-प्रयोगस्यायम् आशयः]] ।  
+सर्वत्र-प्रसिद्ध्य्-अधिकरणाव्यवहित-पूर्वाधिकरणे प्रतर्दन-विद्या-वाक्ये  
+"तं माम् आयुरमृतम् इत्य् उपास्व" इत्य् [[उपक्रमोत्तादे नियामक|उपक्रमोक्तादेर् नियामकं]]  
+"[[सह|स म]] आत्मेति विद्यात्" इत्य् उपसंहार-गतम् आत्मत्वम् ।  
+"न वक्तुर् आत्मोपदेशाद् इति चेद् अध्यात्म-संबन्ध-भूमा [[भूमायस्मिन्|ह्य् अस्मिन्]]" इति सूत्रे  
+"वक्तुर् उपदेशात्" इत्य् [[अनभि- घाय|अनभिधाय]] "[[वनतुरात्मोपदेशादिति|वक्तुर् आत्मोपदेशात्]]" इति वदता सूत्र-कृता  
+"[[समआत्मेतिविद्यात्|स म आत्मेति विद्यात्]]" इत्य् अत्र आत्मन्-शब्दः "मृद्-आत्मको घटः" इत्य्-आदिवद् अभिन्न-परः,  
+इत्थं च वक्तैव सोपाधिको निरुपाधिकश् च [[पूर्वपक्ष|पूर्व-पक्षे]] विवक्षितः ।  
+"[[अध्यात्मसम्वन्धभूमाह्यस्मिन्|अध्यात्म-संबन्ध-भूमा ह्य् अस्मिन्]]" इत्य् अत्र सिद्धान्ते [[संबन्धभूनि|संबन्ध-भूम्नि]] "[[सम|स म]] आत्मेती"त्य् अत्रत्यः संबन्धो ऽपि विवक्षितः,  
+संबन्ध-भूम्ना सोपाधिक-निरुपाधिकयोर् उभयोर् व्युदासः ।
+
+तद्-वद् एव शाण्डिल्य-विद्यायां "[[सर्वखल्वि|सर्वं खल्व्]]" इत्य्-आदौ "[[एपमआत्मा|एष म आत्मा]]" इति त्रि-वारम् अभ्यस्त-वाक्य-निर्देशेन  
+आत्मत्वम् एव सामानाधिकरण्य-नियामकम् इति स्फुटं प्रतीयते ।  
+एवं [[चाभेदानिर्देशमात्रेण|चाभेद-निर्देश-मात्रेण]] भेदो नास्तीति न भ्रमितव्यम् ।  
+"शब्द-विशेषात्" इति सूत्रे "[[एषमआत्मा|एष म आत्मा]]" इत्य् अत्र भेदस्यैव सूत्र-कृतो विवक्षितत्वात् ।  
+किंतु आत्मत्वेनैवाभेदः ।
+
+तद्-अनन्तरं "स्मृतेश् च" इति सूत्रे "ईश्वरस् सर्व-भूतानां - स्थानं प्राप्स्यसि शाश्वतम्" इति गीता-स्मृतिर् एव विवक्षिता ।  
+स्मृतौ चास्यां [[हृद्दे। स्थिते:|हृद्-देश-स्थितेः]] दया-मूलकत्वं विवक्षितम् ।  
+मैत्रायणीय-ब्रह्म-बिन्द्वादिषु चायम् अर्थः स्फुटः ।  
+"[[अर्भकौकस्वात्|अर्भकौकस्त्वात्]]" इति सूत्रे "अलीकत्वाद्" इत्य्-आदि-[[निर्देश|निर्देशं]] विहाय "[[अर्भकौ कस्त्वादिति|अर्भकौकस्त्वाद्]]" इति निर्देशः  
+"पोतः पाको ऽ[[अर्मको|र्भको]] डिम्भः" इति कोशानुसारेण [[अर्मिकस्य|अर्भकस्य]] स्व-पुत्रस्य [[यदाकः|यद् ओकः]] स्थानं तद् एव ओको यस्य स अर्भकौकाः तस्य भाव इत्य् अर्थान्तर-बोधनार्थः ।  
+"[[द्वासुपर्णां द्वा सुपर्णा|द्वा सुपर्णा]]" इति [[ऋक्सहिताश्रुत्युत्तरश्रुतौ|ऋक्-संहिता-श्रुत्य्-उत्तर-श्रुतौ]] परस्य पितृत्वं जीवस्य पुत्रत्वं च स्पष्टम् उक्तम् ।  
+अतश् च श्रुति-मूल एवायम् अर्थः ।  
+अयं चार्थो "हार्दानुगृहीत" इत्य् अत्रापि सूत्र-कृता स्फुटीकरिष्यते ।  
+एवं च "ईश्वरस् सर्व-भूतानाम्" इति गीता-स्मृतौ पुत्रे दया-मूलकम् एव मुक्ति-पर्यन्तं फलम् इत्य् अर्थो विवक्षितः ।
+
+एवं "सर्वात्मा ब्रह्मेशः" इति निर्देशे ऽन्यद् अपि मूलम् ।  
+अन्तर्यामि-ब्राह्मणे "एष त [[आमाऽन्तर्याम्यमृतः|आत्मा ऽन्तर्याम्य् अमृतः]]" (२२ वारं) "स त अन्तर्याम्य् अमृतः" (२४ वारं, मा. बृ. ५.७) इति बहुधा ऽभ्यस्त-वाक्येष्व् अन्तर्यामिणि यद् आत्मत्वम् उक्तं तद् एव सामानाधिकरण्य-नियामकम् इति ।  
+एतेन पर-ब्रह्मणि अन्तर्यामित्व-[[धर्माङ्गीकार|धर्माङ्गीकारे]] [[कूटस्थस्त्वविरोधइति|कूटस्थत्व-विरोध इति]] शङ्काया अपि नावकाशः ।  
+प्रति-पर्यायम् अमृत-शब्द-प्रयोगेण अन्तर्यामित्वं न [[घ- मिनित्यत्वभञ्जकं|धर्मि-नित्यत्व-भञ्जकं]], किंतु स्वरूप-सङ्कोच-विकासात्मक-परिणाम एवेति निश्चीयते ।  
+अयम् अर्थो "भेदाद् इति चेन् न प्रत्येकम् अतद्वचनात्" (३.२.१२) इति सूत्रे "[[अन्तयाम्यमृत|अन्तर्याम्य् अमृत]]" इति प्रति-पर्यायम् अमृतत्वोक्त्या साधितः ॥
+
+एवं "[[सन्मूलास्सोम्ये मास्सर्वा:|सन्-मूलास् सोम्येमास् सर्वाः]]" इत्य्-आद्य्-अनन्तरं पठितस्य "ऐतदात्म्यम्" इत्य्-आदेर् [[नवकृत्वोऽम्यासेन|नवकृत्वो ऽभ्यासेन]]  
+"ऐतदात्म्यम् इदम्" इत्य् अत्रोक्तार्थस्य "तत् त्वम् असि" इत्य् अत्र विशेषत उपसंहारस्य विवक्षितत्वेनात्राप्य् उपादेयत्व-निबन्धनैतदात्मकत्वम् एव "तत् त्वम् असि" इत्य् अत्र सामानाधिकरण्ये निमित्तम् इत्य् अपि  
+"सर्वात्मा [[ब्रह्मश:|ब्रह्मेशः]]" इत्य् अत्रात्मन्-शब्देन सूचितम् ।  
+एतेन सृष्टि-वाक्यानाम् एव उपनिषत्सु प्राधान्यं, सामानाधिकरण्य-वाक्यानां त्व् अप्राधान्यम् इत्य् अपि सिद्धम् ।  
+एवं "अहं ब्रह्मास्मि" इत्य् अत्र
+
+[[P24]]
+*"अहं ब्रह्मास्मि" इत्यत्र "तद् आत्मानम्" इत्य् उक्तात्मत्वम् एव बीजम् "य आत्मा ऽपहत-पाप्मा" इत्यत्र तं. वा. सगुणात्मैव विवक्षितः*
+
+
+सामानाधिकरण्यम् अप्य् आत्मत्व-निबन्धनम् एवेति बोधनाय वृत्ताव् आत्मन्-शब्दः ।  
+"[[तद्भेदं तव्याकृतमासीत्तन्नामरूपाभ्यां व्याकि|तद् धेदं तर्ह्य् अव्याकृतम् आसीत् तन् नाम-रूपाभ्यां व्याक्रियत]]"  
+"स एष इह प्रविष्ट आ नखाग्रेभ्यः" इत्य् अत्र नाम-रूप-व्याकरण-काले प्रवेशो ऽभिहितः ।  
+एतेन सद्-विद्या-वाक्योक्तार्थो ऽत्रापि विवक्षितः ।  
+"[[सयोत एकैकमुपास्ते नवेद अकृत्स्लोष आत्मेत्येवोपासीत|स यो ऽत एकैकम् उपास्ते न स वेद अकृत्स्नो ह्य् एष आत्मेत्य् एवोपासीत]]" इत्य् अनन्तरं  
+"[[तदात्मानमेवावेद ब्रह्मास्मिइति|तद् आत्मानम् एवावेदहं ब्रह्मास्मीति]]" इति बृ. ३.४.१० वाक्यम् ।  
+एतद्-वाक्ये [[आत्मनशब्दः|आत्मन्-शब्दः]] "यच् चाप्नोति" इति स्मृत्य्-अनुसारेण अन्तः प्रविश्य नियन्तृ-परः ।  
+आत्म-शब्दस्यान्तः प्रविश्य नियन्तृ-परत्वेन तन्-निबन्धनम् एव सामानाधिकरण्यम् ।  
+अत एव वामदेवस्य इतर-[[ब्रहाविदां|ब्रह्म-विदां]] च ऐतरेयोपनिषदि उत्क्रान्ति-पूर्वकं लोकान्तरे [[मुक्तत्यभिधानं|मुक्त्य्-अभिधानं]] सङ्गच्छते ।
+
+एवं कौषीतकि-ब्राह्मणे "यथा क्षुरः क्षुर-धाने निहितः" इत्य्-आदि —
+
+> एवम् एवैष प्राज्ञ आत्मा इदं शरीरम् अनुप्रविष्टस् तम् एतम् आत्मानम् एत आत्मानो ऽन्ववस्यन्ति यथा श्रेष्ठिनं स्वाः,  
+> तद् यथा श्रेष्ठी स्वैर् भुङ्क्ते यथा वा श्रेष्ठिनं स्वा [[भुञ्जने|भुञ्जते]]  
+> एवम् एवैष प्राज्ञ आत्मा एतैर् [[आत्माभिर्भु|आत्मभिर् भुङ्क्ते]]
+
+इत्य् अन्ते पितृ-पुत्रयोर् अनुभवस्य मुक्तौ प्रतिपादनेन उक्त-दिशा "अहं ब्रह्मास्मि" इत्य् अत्र सामानाधिकरण्यम् ।  
+"अहं मनुर् अभवं सूर्यश् च" इति वामदेव-वाक्ये ऽपि एतन्-निबन्धनम् एव सामानाधिकरण्यम् ।  
+आत्म-शब्द-घटित-शास्त्राभिप्रायकम् एव "शास्त्र-दृष्ट्या तूपदेशो वामदेववत्" (१.१.३१) इति सूत्रम् ।  
+एवं च प्रतर्दन-विद्यायां प्राण-धर्मेण प्रज्ञा-धर्मेण स्व-धर्मेण च [[उपासाचैविध्यमेव|उपासा-त्रैविध्यम् एव]] "उपासा-त्रैविध्यात्" इत्य् अत्र सूत्रे विवक्षितम् इत्य् अपि [[सिद्धयति|सिध्यति]] ।  
+अतश् च उपनिषत्सु सर्वत्र समानाधिकरण-वाक्येषु सृष्टि-सम-कालिकान्तर्यामित्व-निबन्धनम् एव सामानाधिकरण्यम् [[उपादानोपादेयभावानेव धनमेव|उपादानोपादेय-भाव-निबन्धनम् एव]] पर्यवस्यति ।  
+अतश् च महा-वाक्येषु पर-संमतार्थो न विवक्षितः ।
+
+वाक्य-कारो ऽपि —
+
+> आत्मेत्य् एव गृह्णीयात् सर्वस्य [[तनिष्पत्तेः|तन्-निष्पत्तेः]]
+
+इति वाक्ये "सर्वं खल्व् इदं ब्रह्म [[तजलानिति|तज्जलान् इति]]" [[शाण्डिल्यवावयमेव|शाण्डिल्य-वाक्यम् एव]] मूलम् इत्य् अभिप्रेत्योक्त-दिशा आत्मत्व-निबन्धनम् एव सर्वत्र सामानाधिकरण्यम् इति स्थापयति ।  
+तेन वृत्तिकार-सिद्धान्त एव वाक्य-कार-संमत इति सिद्धम् ।  
+अतश् च "अपहत-पाप्मा" इत्य्-आदौ पर-सम्मतार्थो वृत्ति-वाक्य-कारयोर् अप्य् असम्मत इति सिद्धम् ॥
+
+## व्याकरणाधिकरणे तन्त्र-वार्तिक-काशिकादि-प्रमाणम्
+
+अत एव व्याकरणाधिकरणे [[तन्त्रवार्तिक|तन्त्र-वार्तिके]] "य आत्मा ऽपहत-पाप्मा" इत्य्-आद्य् उपक्रम्य  
+"ब्रह्म-लोकम् अभिसम्पद्यते न च पुनर् आवर्तते" इत्य् अपुनरावृत्त्य्-आत्मक-परमात्म-[[प्राप्तयवस्थाफलवचनम्|प्राप्त्य्-अवस्था-फल-वचनम्]]  
+इत्य्-अन्त-ग्रन्थे उपक्रमोपसंहार-पर्यालोचनायां श्रुतिषु निर्गुण-विद्या नैव विवक्षिता,  
+किंतु सर्वत्र सगुण-विद्यैवेति भट्टपाद-सिद्धान्तस् सङ्गच्छते ।  
+अत्र "[[परमात्मप्रासयवस्था|परमात्म-प्राप्त्य्-अवस्था]]" इत्य् अनेन —
+
+> अवस्थान्तर-भाव्ये तत्-फलं मम शुभाशुभम् ।  
+> इति [[ज्ञात्वाऽनुतिष्ठ॑श्व|ज्ञात्वा ऽनुतिष्ठंश् च]]
+
+इत्य् आत्म-वादे आत्मनि [[नानाऽवस्था ङ्गीकारेऽपि|नानाऽवस्थाङ्गीकारे ऽपि]] कूटस्थत्व-भङ्गो नेत्य् उपपादन-पूर्वकं  
+सकल-लोकानुभव-सिद्ध-[[प्रवृच्युपपादनेन|प्रवृत्त्य्-उपपादनेन]] तद्-रीत्या मोक्षार्थ-प्रवृत्तिः अपहत-पाप्मत्वादि-गुण-विशिष्टात्म-स्वरूपस्य श्रुति-सिद्धस्याङ्गीकार एवोपपद्यत इति बोधितम् ।  
+अत्र "तरति शोकम् आत्म-वित्" इति भूम-विद्या-वाक्योपादानेन तत्रैवान्ते "[[सर्वेहपश्यः|सर्वं ह पश्यः]] पश्यति" इति मुक्ति-काले सर्व-साक्षात्कारो ऽपि सूचितः ।  
+अयम् अर्थः प्रत्यक्ष-सूत्रे —
+
+> अतीते ऽनागते [[चायें|चार्थे]] सूक्ष्मे व्यवहिते ऽपि च ।  
+> प्रत्यक्षं योगिनाम् इष्टं कैश्चिन् मुक्तात्मनाम् अपि ॥
+
+इति वार्तिके स्पष्टः ।  
+अत्र "केचिद् वेदान्तिनः" इति सुचरित-मिश्र-व्याख्यायां काशिकायां व्यक्तम् ।  
+एवं काशिकायां "न [[विशातुर्विज्ञातेर्विपरिलोपो|विज्ञातुर् विज्ञातेर् विपरिलोपो]] विद्यते" इति श्रुतिम् [[उदाहृत्यान्मधर्मज्ञानस्य|उदाहृत्यात्म-धर्म-ज्ञानस्य]] नित्यत्वं भट्टपाद-सम्मतम् इति स्थापितम् ।  
+अतः "ये ऽप्याचक्षीत" इत्य् उपनिषद्-भाष्ये (शं.) "अपरे तु" इति (शं.) भाष्ये च यो ऽयं वृत्तिकार-सिद्धान्तो दूषणार्थम् अनूदितः स एव श्रुति-तात्पर्य-विषय इति सिद्धम् ॥  
+अतश् च वृत्तिकार-मते "सलिल एको द्रष्टा" इत्य्-आदेः प्राग्-उक्तार्थे न [[किंचिद्वाधकम्|किंचिद् बाधकम्]] ॥
+
+## माण्डूक्य-ब्रह्म-बिन्द्व्-आदिषु नादार्थ-विचारः
+
+माण्डूक्योपनिषदि "शान्तं शिवम् अद्वैतं [[चतुर्थ|चतुर्थं]] मन्यन्ते" इति नादार्थ-वाक्ये प्रणव-घटकाकारोकार-मकारार्थानां नादार्थस्य चाभेदः विवक्षितः ।  
+[[ब्रह्मविन्दूपनिषदि|ब्रह्म-बिन्दूपनिषदि]] "स्वरेण [[संघयेद्योगम्|संधयेद् योगम्]]" "अप्रमेयम् अनाद्य्-अन्तं ज्ञात्वा च परमं शिवम्" इत्य् उपक्रमस्य —
+
+> सर्व-भूताधिवासं च यद् भूतेषु वसत्य् अपि ।  
+> सर्वानुग्राहकत्वेन तद् [[अस्म्यहं|अस्म्य् अहं]] वासुदेवः
+
+इत्य् उपसंहारस्य च तात्पर्य-परिशीलने वासुदेवस्य नादार्थत्वं स्फुटम् ॥
+
+> स एष शाश्वतो देवः सर्व-गुह्य-मयश् [[श्शिषः|शिवः]] ।  
+> [[वामुदेवइति|वासुदेव इति]] ज्ञेयो यन् मां पृच्छसि भारत
+
+[[P25]]
+*(स्वाप्यय-सम्पत्त्योर् इत्यत्र संपत्तिर् नव्य-मत-रीत्या न मुक्तिः, किंतु उत्क्रान्तिकालिकी संपत्तिः)*
+
+(४४.१२) इति भीष्म-पर्वणि एतद्-उपनिषद्-उपबृंहणम् ।
+
+मोक्ष-धर्मे —
+
+> अव्यक्तं पुरुषे ब्रह्म-निष्क्रिये संग्रलीयते ।  
+> नास्ति तस्मात् परतरः पुरुषाद् वै सनातनात् ॥  
+> [[नित्यहि|नित्यं हि]] नास्ति जगति भूतं स्थावर-जङ्गमम् ।  
+> [[ऋतमेकं|ऋते तम् एकं]] पुरुषं [[वामुदेवं|वासुदेवं]] सनातनम् ॥
+
+इत्य् उपक्रम्य —
+
+> यो वासुदेवो भगवान् क्षेत्रज्ञो निर्गुणात्मकः ।  
+> ज्ञेयस् स एव राजेन्द्र [[जीवरसङ्कर्षणः|जीवः सङ्कर्षणः]] प्रभुः ॥ (ना. आ. ६.३९)  
+> सङ्कर्षणाच् च प्रद्युम्नो मनो-भूतस् स उच्यते ।  
+> प्रद्युम्नाद् अनिरुद्धस् तु सो ऽहंकारस् स ईश्वरः ॥ ४० ॥
+
+[[इत्याद्यतौ|इत्य्-आदौ]] [[वामुदेवादीना- मैक्यं|वासुदेवादीनाम् ऐक्यं]] स्पष्टम् ।  
+अत्र वासुदेवादीनां चतुर्णां [[प्रणवार्थत्यादिकं|प्रणवार्थत्वादि]] [[हयशिरोरत्नभूषणतद्दीधित्यांरसम्यनिरूपितम्|हयशिरो-रत्न-भूषण-तद्-दीधित्यां सम्यङ् निरूपितम्]] ।  
+[[एवंत्र|एवं च]] "शान्तं शिवम् अद्वैतं चतुर्थं [[मन्यन्त|मन्यन्ते]]" इति वाक्यस्य यथोक्त एवार्थः ।  
+"सलिल एको द्रष्टा" इति सुषुप्ति-प्रकरण-वाक्यस्यापि [[पूर्वो तएवाथः|पूर्वोक्त एवार्थः]] ॥
+
+## "स्वाप्यय-सम्पत्त्योः" इति सूत्रे सुषुप्ति-मुक्ति-विवेकः
+
+"[[स्वाप्ययसम्पत्योरन्यतररापेक्षमाविष्कृनहि|स्वाप्यय-सम्पत्त्योर् अन्यतरापेक्षम् आविष्कृतं हि]]" इत्य् अत्र "पिता ऽपिता भवति" इत्य् अस्य मुक्त-विषयकत्वं [[नवीनमध्ये|नवीन-मते]] उक्तम् ॥
+
+> [[तनाष्टियं|तन्-निष्ठो ऽयं]] जीवः [[सुप्ता|सुप्तो]] मुक्तो ऽथवा भवेत् ।  
+> [[विष्णोरूपंहि|विष्णोर् रूपं हि]] यन् नित्यम् अभयं पाप-वर्जितम् ॥ १ ॥  
+> [[आतकामं|आप्त-कामं]] च पूर्णत्वाद् आत्म-कामं [[मुखत्वतः|सुखत्वतः]] ।  
+> शोक-विना-सु-रमणाच् छोकान्तरम् इतीरितम् ॥ २ ॥  
+> [[तेनाश्लिष्टरस्वपुत्राणां|तेनाश्लिष्टस्य पुत्राणां]] दायादानां न वै पिता ।  
+> तेषां दुःखाद् अदुःखित्वान् न माता लोक-मान्य् अपि ॥ ३ ॥  
+> [[अलोकमानान्नां|अलोकानां न]] लोकः, देवो ऽपि स्वाधिकारतः ।  
+> [[वर्षायुत्थितत्वा-|??]] एव [[देवदेवमान्यपि|अदेवो देव-मान्य् अपि]] ॥ ४ ॥  
+> [[अवदमानान्नी|अवेद-मानानां न]] वेदः, पापी पाप-फलाप्ययात् ।  
+> अपापः, श्रमणश् चापि [[यविधनत्समुत्थितः|??]] ॥ ५ ॥  
+> [[अय निम्तापसश्चैवमनिष्टं|?? तापसश् चैवम् अनिष्टं]] पुण्यम् अप्य् अमुम् ।  
+> [[नान्येत्येवविधो|नान्वेत्य् एवं-विधो]] मुक्तो विष्णोस् संप्राप्ति-मात्रतः ॥
+
+इत्य् [[उपनिषद्भाये|उपनिषद्-भाष्ये]] श्रुत्य्-अर्थ उक्तः ॥
+
+"[[प्राज्ञेनात्मना संपरिवक्ता नवाह्य किंचन बंद नान्तरम्|प्राज्ञेनात्मना संपरिष्वक्तो न बाह्यं किंचन वेद नान्तरम्]]" इत्य् अतः पूर्वं "[[हितानामनाइय:|हिता नाम नाड्यः]]" इत्य्-आदिना नाडी-संबन्धस्य पूर्वं [[प्रस्तुतया|प्रस्तुततया]],  
+पूर्वं स्वप्न-सुषुप्तयोर् एव निरूपणेन अनन्तरम् अप्य् उत्तर-वाक्येषु नाड्यादि-संबन्धस्य [[वश्यमाणतया|वक्ष्यमाणतया]] च,  
+"[[नचाह्य|न बाह्यं]] किंचन वेद नान्तरम्" इत्य् अस्य सुषुप्ति-प्रकरणतायाः नवीनानाम् अपि संमतत्वेन,  
+"[[मुसकान्त्योभदेन|सुषुप्त्य्-उत्क्रान्त्योर् भेदेन]]" इति सूत्रे "प्राज्ञेनात्मना संपरिष्वक्तः" इत्य्-आदेः [[सुषुप्तिप्रकरण वस्य|सुषुप्ति-प्रकरणत्वस्य]] सूत्र-कृत्-सम्मततया,  
+मुक्ति-प्रकरणता-नियामकस्य कस्याप्य् अभावेन मुक्ति-प्रकरणता न घटते ।
+
+"[[नत्राह्यं|न बाह्यं]] - न्तरम्" इति ज्ञानाभावस्य [[पूर्वमुक्तया|पूर्वम् उक्ततया]],  
+तत्-प्रयोजक-कर्म-विरहस्यैव "अनन्वागतं पुण्येन अनन्वागतं पापेन" इत्य् अत्र विवक्षिततया,  
+"तीर्णो हि तदा [[सर्वाच्छोकान्|सर्वाञ् छोकान्]]" इत्य् अनन्तर-वाक्ये [[शोकप्रयोजककभाव रहस्यांक्तेः|शोक-प्रयोजक-कर्म-विरहस्योक्तेः]],  
+[[शोकमृलकर्मणां|शोक-मूल-कर्मणां]] [[सुतौ|सुषुप्तौ]] विरहस्य [[सिद्धया|सिद्ध्या]] च  
+सुषुप्तौ न कर्म-सामान्य-विरहः, किंतु धर्म-भूत-ज्ञान-शोक-मूल-भूत-कर्म-विरहो विवक्षितः ।  
+अत्र "न पिता न माता" इत्य्-आदि-क्रमं विहाय "पिता ऽपिता भवति" इत्य् उक्त्या  
+[[पित्रादस्मुषुप्त पुरुप समीपस्थत्वऽपि|पित्रादेः सुषुप्त-पुरुष-समीपस्थत्वे ऽपि]] [[मुप्तपुरुषस्य|सुप्त-पुरुषस्य]] तज्-ज्ञानाभावेन  
+सुषुप्तौ [[पित्रादने|पित्रादेर् न]] लयः, किंतु सुप्त-पुरुष-ज्ञान-विषयत्वाभाव एवेति बोधनायैव  
+"वसन्त-काले [[संप्राप्त|संप्राप्ते]] काकः काकः पिकः पिकः" [[वाक्यछायया|वाक्य-च्छायया]] प्रवृत्तिः ॥
+
+"[[सुषुप्तयुत्कान्त्योर्भेदेन|सुषुप्त्य्-उत्क्रान्त्योर् भेदेन]]" इति सूत्रानुसारेण "[[स्वाप्ययसम्पत्योः|स्वाप्यय-सम्पत्त्योः]]" इति सूत्रे [[उत्क्रान्तिकालिक संपत्तिरव|उत्क्रान्ति-कालिका संपत्तिर् एव]] विवक्षिता ।  
+सूत्रे स्वाप्यय-शब्देन [[ईक्षत्यधिकरण|ईक्षत्य्-अधिकरणे]] "स्वाप्ययात्" इति सूत्र-विवक्षितस्य "स्वम् अपीतो भवति" (छां. ६.८.१) इति वाक्यस्य विषयतायाः प्रतीत्या,  
+"स्वम् अपीतो भवति" (छां. ६.८.१) इति वाक्योत्तरं तस्मिन्न् एव [[खण्ड|खण्डे]] "[[वामनसि संपर्यंत|वाङ् मनसि सम्पद्यते]]" इत्य्-आदि-वाक्यस्य सत्त्वेन,  
+तद्-अनन्तरम् एव "तत् त्वम् असि" इति वाक्यं वर्तत इति  
+"तत् त्वम् असि" [[इस|इत्य् अत्र]] [[जीवब्रहाणोः|जीव-ब्रह्मणोः]] न पर-संमताभेदो विवक्षितः ।  
+[[मुतत्युत्कान्त्योर्भेदस्य|सुषुप्त्य्-उत्क्रान्त्योर् भेदस्य]] बृहदारण्यक-श्रुतौ स्थापनाद् इत्य् अभिप्रायस्य "[[सप्तयुक्तान्योर्भेदन|सुषुप्त्य्-उत्क्रान्त्योर् भेदेन]]" इत्य् अत्र विवक्षितत्वेन  
+तद्-अनुसारेण "अस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसंपद्य स्वेन [[रूपेणाभिनिप्पयते|रूपेणाभिनिष्पद्यते]]" इति वाक्ये ऽपि न [[परसंगतार्थो|पर-संमतार्थो]] विवक्षित इति,  
+तद्-वाक्यार्थ-निरूपण-पर-चतुर्थ-प्रथम-पादानन्तरम् "[[अस्माच्छरीरा समुन्याव|अस्माच् छरीरात् समुत्थाय]]" इत्य् अत्र उत्क्रान्तिर् एव विवक्षितेति [[निर्ण-- वार्थ|निर्णयार्थं]] चतुर्थ-द्वितीय-पादे  
+"[[वानसि दर्शनाच्छन्दाच्च|वाङ् मनसि दर्शनाच् छब्दाच् च]]" इत्य्-[[आदी|आदौ]] सद्-विद्या-घटकस्य [[वाकानां|वाक्यानां]] "[[संपर्यंत|सम्पद्यते]] तेजः परस्यां देवतायाम्" इत्य्-अन्त-वाक्यस्यैवोत्क्रान्ति-पादे सूत्र-कृद्-विवक्षितत्वेन  
+तद्-वाक्य-प्रतिपाद्य-[[सम्पत्रंथ|सम्पत्त्य्-अर्थ]] "[[स्वाप्यसम्पत्यो:|स्वाप्यय-सम्पत्त्योः]]" इति संपत्ति-शब्द-[[P26]]तात्पर्य-विषयतायाः,  
+संपत्ति-शब्दे मुक्तेः सूत्र-कृद्-अनभिप्रेतत्वस्य च निर्धारण-सम्भवात् ।  
+एवं च अत्र "पिता ऽपिता" इत्य्-आदेः मुक्ति-प्रकरणत्वं निरवकाशम् ।
+
+*[[सुमो सर्वयोक्तिः|सुषुप्तौ सर्व-लयोक्तिः]] अहमर्थानात्मत्व-साधनाय । मनः-प्राणयोर् एक-द्रव्यत्वं परोक्तं न युक्तम्*
+
+"एष ब्रह्म-लोकस् सम्राट्" इत्य्-आद्य् उपनिषद्-वाक्यस्य प्रवृत्त्यादिकं पूर्वम् एव निरूपितम् ।  
+अत्र संपत्ति-शब्दे निर्विशेष-ज्ञान-फल-भूत-परम-मुक्ति-रूप-कैवल्यं विवक्षितम् इति (शं.) [[भाष्येोक्तार्थोऽपि|भाष्योक्तार्थो ऽपि]] उक्त-हेतोर् एव सूत्र-कारस्य नाभिमतः ।  
+उपासन-साध्यावान्तर-मुक्तिः निर्विशेष-ज्ञान-फल-भूत-परम-मुक्तिश् चेति मुक्ति-द्वैविध्यस्य श्रुति-सूत्राद्य्-अनभिमतत्वम् अनुपदम् एव [[निरूपयि ध्यते|निरूपयिष्यते]] ।  
+एवं —
+
+> यदि सत्यं भवेद् विश्वं [[सुषुप्त ॥ घुपलभ्यताम्|सुषुप्तौ ह्य् उपलभ्यताम्]] ।  
+> यन् नोपलभ्यते किंचिद् अतो [[ऽसरस्वमवन्मृषा|ऽसत् स्वप्नवन् मृषा]] ॥
+
+(विवेकचूडामणि २३६) इत्य् [[उक्तिरपे|उक्तिर् अपि]] निरवकाशा ॥  
+सुषुप्ताव् इन्द्रियाणां विषय-सम्बन्धाभावेन विषयोपलब्ध्य्-अभावस्य "न तु तद् द्वितीयम् अस्ति" इत्य्-[[आदी|आदौ]] विवक्षितत्वस्य [[पूर्वपादनात्|पूर्वोपपादनात्]] ॥
+
+एतेन "[[अन्यार्थतु|अन्यार्थं तु]] जैमिनिः प्रश्न-व्याख्यानाभ्याम् अपि चैवम् एके" (१.४.१८) इति सूत्र-(शं.)-भाष्ये —
+
+> सुषुप्ति-काले च परेण ब्रह्मणा जीव एकतां गच्छति ।  
+> परस्माच् च ब्रह्मणः प्राणादिकं जगज् जायत इति वेदान्त-मर्यादा ।  
+> तस्माद् यत्रास्य जीवस्य निस्संबोधता [[स्वच्छता रूपरस्वापः|स्वच्छता-रूपः स्वापः]] उपाधि-जनित-विशेष-विज्ञान-रहितं स्वरूपं [[यतस्तद्वेशरूपमागमनं|यतस् तद्-आवेश-रूपम् आगमनं]] सो ऽत्र परमात्मा वेदितव्यतया श्रावित इति गम्यते ।  
+> अपि चैवम् एके शाखिनो वाजसनेयिनो ऽस्मिन्न् एव बालाक्य्-अजात-शत्रु-संवादे [[स्पष्ट|स्पष्टं]] विज्ञान-मय-शब्देन [[जीवमात्रायतद्-व्यतिरिक्त|जीवम् आमन्त्र्य तद्-व्यतिरिक्तं]] परमात्मानम् आमनन्ति — "य एष विज्ञान-मयः पुरुषः [[कैम तदाऽभू- कुएतदागात्|क्वैष तदा ऽभूत् कुत एतद् आगात्]]" (बृ. २.१.१६) इति [[प्रने|प्रश्ने]],  
+> प्रतिवचने ऽपि "य एषो ऽन्तर्-हृदय आकाशस् तस्मिंश् छेते" इत्य् आकाश-शब्दश् च परमात्मनि प्रयुक्तः "दहरो ऽस्मिन्न् अन्तर आकाशः" (छा. ८.१.१) इत्य् अत्र ।  
+> "सर्व एत [[आम्मानो|आत्मानो]] व्युच्चरन्ति" [[इतिवोपाधिमतामात्मनामन्यते|इतीहोपाधिमताम् आत्मनां]] [[म्युच्चरणमामनन्तः|व्युच्चरणम् आमनन्तः]] परमात्मानम् एव कारणत्वेनामनन्तीति गम्यते
+
+इत्य् उक्तिर् अपि निरवकाशा ।
+
+### पञ्चपादिका-विवरणे अहङ्कार-प्राण-मनो-विवेकः
+
+अध्यास-भाष्य-पञ्चपादिकायाम् अहङ्कारं प्रस्तुत्य —
+
+> स च सुषुप्ते [[समुत्खातनिखिलपरिणायामविद्यायां|समुत्खात-निखिल-परिणामायाम् अविद्यायां]] कुतस्त्यः ?  
+> स च परिणाम-विशेषः [[अनिदेचिदात्मनः|अनिदं-चिद्-आत्मनो]] [[बुद्धया|बुद्ध्या]] निष्कृष्य वेदान्त-वादिभिर् अन्तःकरणं मनः बुद्धिः अहं-प्रत्यय इति च विज्ञान-शक्ति-विशेषम् आश्रित्य व्यपदिश्यते ।  
+> [[परिस्पन्दशत्तया|परिस्पन्द-शक्त्या]] च प्राण इति ।  
+> तेनान्तःकरणोपराग-[[निमित्त|निमित्तं]] मिथ्यैवाहङ्कर्तृत्वम् आत्मनः स्फटिक-मणेर् इवोपधान-निमित्तो लोहितिमा
+
+इत्य् [[अत्राहमर्थान्मन्व|अत्राहमर्थात्मत्व]]-निरासायायं प्रयत्न इति [[ष्टम्|स्पष्टम्]] ॥
+
+अत्र विवरणम् —
+
+> [[सन्त्र सुषुप्तइति|स च सुषुप्त इति]] ।  
+> अज्ञान-कार्य-लिङ्ग-शरीर-[[प्रविलयहि|प्रविलयो हि]] सुषुप्तिर् इत्य् अर्थः ।  
+> ननु सति प्राणे [[क्रियाss- मनि|क्रियात्मनि]] कथम् अहङ्कारस्य क्रिया-शक्तेः प्रविलयः [[१|?]]  
+> उच्यते — नाहङ्कार-मात्रत्वं प्राणस्योच्यते,  
+> किंतु प्राणस्य [[पृथक्सतः|पृथक् सतः]] पञ्चधा-व्यापार-हेतोर् अहङ्कारस्य क्रिया-शक्तिर् अस्तीत्य् एतावद् उच्यते;  
+> मनो-ऽधीनता-दर्शनात् प्राण-वृत्तेर् इति प्राण-लक्षण-[[क्रियार्थशतयंशंवा|क्रिया-शक्त्य्-अंशं वा]] विहाय विज्ञान-शक्त्य्-अंशस्य लयः कल्प्यताम्;  
+> सांशत्वाद् अन्तःकरणस्य, स्वप्नादिवद् दृष्टि-सृष्टिम् आश्रित्य वा [[सुषुप्तपुरुषष्ट्यभिप्रायेति|सुषुप्त-पुरुष-दृष्ट्य्-अभिप्रायेति]] सर्वस्य तत्र लयो दर्शितः ।  
+> सुषुप्त-प्राण-शरीरादि-दर्शनस्य [[पुरुषान्तस्य|पुरुषान्तरस्य]] विभ्रमत्वाद् इति
+
+इति ।
+
+अत्र मनः-प्राणयोर् एक-द्रव्यत्वेन व्यवहारो लोके [[कापि|क्वापि]] नास्ति ।  
+न च तत्र [[श्रुत्यादिक|श्रुत्यादिकं]] प्रमाणम् ।  
+[[स्मृतौयेकादशेन्द्रियाणीति|स्मृतौ ह्य् एकादशेन्द्रियाणीति]] मनो ऽपीन्द्रियत्वेन श्रोत्रादिवत् संगृह्यते;  
+प्राणस्य त्व् इन्द्रियत्वं [[श्रुती स्मृतीवा प्रसिद्धमस्ति|श्रुतौ स्मृतौ वाप्रसिद्धम् अस्ति]] ।  
+व्यपदेश-भेदश् चायं [[तत्त्वमेदपक्ष|तत्त्व-भेद-पक्षे]] उपपद्यते ।  
+[[तस्वैकत्वे|तत्त्वैकत्वे]] [[सएवैकरसन्प्राण- न्द्रियव्यपदेशं|स एवैकः सन् प्राणेन्द्रिय-व्यपदेशं]] लभते न लभते चेति विप्रतिषिद्धम् ।  
+"[[तस्मात्तच्चान्तरभूतामुख्यादितरे|तस्मात् तत्त्वान्तर-भूता मुख्याद् इतरे]]" इति (२.४.१७) शं. भाष्ये प्राण-मनसोर् [[नैकतत्वरूपता|नैक-तत्त्व-रूपता]], अपितु [[भिन्नतत्वरूपता|भिन्न-तत्त्व-रूपता]] इत्य् अर्थः स्फुटः ।  
+"चक्षुरादिवत् तु [[तत्सहशिष्टयादिभ्यः|तत्-सह-शिष्ट्यादिभ्यः]]", "[[अकरणत्वाच्चनदो पस्तथाहि|अकरणत्वाच् च न दोषस् तथा हि]] दर्शयति", "पञ्च-वृत्तिर् मनो [[वयपदिश्यते|व्यपदिश्यते]]" इति सूत्र-त्रये ऽपि प्राणस्याकरणत्वं मनसः करणत्वं च स्पष्टम् ॥[^26_1]
+
+[^26_1]: "[[रूपालोचनादिभिवृत्तिभिः|रूपालोचनादिभिर् वृत्तिभिः]] यथा-स्वं चक्षुरादीनां जीवं प्रति करण-भावो भवति । अपि च एकादशैव कार्य-जातानि रूपालोचनादीनि परिगणितानि यद्-अर्थम् एकादश प्राणाः संगृहीताः । न तु द्वादशम् अपरं [[कार्यजातभधिगम्यते|कार्य-जातम् अधिगम्यते]] यद्-अर्थम् अयं द्वादशः प्राणः प्रतिज्ञायेतेति । अत उत्तरं पठति '[[अकरणावाच्च नदोषस्तथाहि|अकरणत्वाच् च न दोषस् तथा हि]] दर्शयति' (२.४.११) न तावद् विषया-विशेष...[[??]]
+
+[[P27]]
+*एक-जीव-वादः मुख्य-वेदान्त-पक्षः, अत्रैव [[दृष्टिष्टिः|दृष्टि-सृष्टिः]] (सि. सि. बि. अ. सि.)*
+
+
+...[[न्तरप्रसङ्गो|न्तराप्रसङ्गो]] दोषः, [[अकरणत्वप्राणस्य|अकरणत्वात् प्राणस्य]] । न हि चक्षुरादिवत् प्राणस्य विषय-परिच्छेदेन [[कारणत्वमभ्युपगम्यते|करणत्वम् अभ्युपगम्यते]]' (शं. भा.) इत्य् अत्रापि [[प्राणस्याकरणावं|प्राणस्याकरणत्वं]] मनसः करणत्वं च स्पष्टम् ।  
+"दशेमे पुरुषे प्राणा [[आत्मैकाश|आत्मैकादश]]" (बृ. ५.९.४), "तम् उत्क्रामन्तं प्राणो ऽनूत्क्रामति, प्राणम् अनूत्क्रामन्तं सर्वे प्राणा अनूत्क्रामन्ति" इत्य्-आदि-श्रुतयः अस्मिन्न् अर्थे प्रमाणम् ।  
+एवं च सृष्टि-दृष्टि-पक्षे अहङ्कारस्यैवोपाधिकत्वं नैवोपपादयितुं शक्यम् इति दृष्टि-सृष्टि-पक्ष एवाङ्गीकरणीयः ॥
+
+## एक-जीव-वाद-दृष्टि-सृष्टि-वादयोः पर्यालोचनम्
+
+"ब्रह्मैव स्वाविद्यया संसरति स्वाविद्यया मुच्यते" (बृ. उ. शं. भा.) इति [[बृहदारण्यकभाध्योक्त|बृहदारण्यक-भाष्योक्त]] एक-जीव-वाद-पक्षो ऽयं भवेत् ।  
+इष्ट-सिद्धौ [[पत्र आदो|तत्र आदौ]] एक-जीव-वादे ब्रह्म-सिद्धौ मण्डन-मिश्रोक्त-दोष-निराकरण-पूर्वकम् एक-जीव-वादः स्थापितः ।
+
+संक्षेप-शारीरके ऽपि —
+
+> [[कृष्णमध्यमपक्वधियां|कृपण-मध्यम-पक्व-धियां]] नृणां मति-विलास-विधा-त्रितयं क्रमात् ।  
+> [[परिणतिर्ब्रहुजीवतमस्विता|परिणतिर् बहु-जीव-तमस्विता]] परम-पुंसि तमः-परिकल्पना ॥ (३. अ. २४०)  
+> कृपण-धीः परिणामम् [[उदीक्षने|उदीक्षते]] [[क्षपिन|क्षपित]]-कल्मष-धीस् तु विवर्तताम् ।  
+> स्थिर-मतिः पुरुषः पुनर् ईक्षते व्यपगत-द्वितयं परमं पदम् ॥ (२.८९)  
+> पुरुष-भेद-वशाद् द्विविधा भवेत् क्षपित-कल्मष-धीर् [[अवि|अपि]] मध्यमा ।  
+> जगद् अनेक-मुमुक्षुकम् ईक्षते पुरुष एकतरो न तथेतरः ॥ (९०)
+
+इत्य् अत्राप्य् एक-जीव-वादः स्फुटः ॥
+
+> [[मुक्तामुक्ती|मुक्तामुक्तौ]] [[विद्वदशौ|विद्वद्-अज्ञौ]] त्वद्-अन्यौ आकाशादि-क्ष्मावसानं च विश्वम् ।  
+> स्वाविद्योत्थ-स्वान्त-निष्पादनं तद् विज्ञातव्यं मा [[ग्रही रन्यथैतत्|ग्रहीर् अन्यथैतत्]] ॥ २.१२८ ॥  
+> कालो ऽतीतो ऽनादिर् एष्यन्न् अनन्तो मुक्तामुक्तौ तत्र पूर्वं तथोर्ध्वम् ।  
+> तस्माद् एतद् दुर्धरं [[शङ्कसेचेत्|शङ्कसे चेत्]] मा शङ्किष्ठाः स्वप्न-दृष्टान्त-दृष्टेः ॥ २९ ॥  
+> सुप्तो जन्तुस् स्वल्प-मात्रे ऽपि काले कोटीः पश्येद् वृत्त-संवत्सराणाम् ।  
+> पश्येत् कोटीर् एवम् आगामिनां च जाग्रत्-काले [[योजयत्सर्वमेतत्|योजयेत् सर्वम् एतत्]] ॥ ३० ॥  
+> कालो ऽनादिस् तत्र मुक्तः शुकादिः कालो ऽनन्तो मोक्ष्यते तत्र चान्यः ।  
+> इत्य् एवं ते बन्ध-मोक्ष-व्यवस्था-[[अस्यादापरात्मप्रबोधात्|संसिद्धिः स्याद् आ परात्म-प्रबोधात्]] ॥  
+> तस्माद् [[रहाविद्यया|ब्रह्माविद्यया]] जीव-भावं प्राप्यासित्वा तावके तु स्वरूपे ।  
+> [[त्वश्चितेन|त्वच्-चित्तेन]] स्पन्दितं जीव-जातम् आकाशादि-क्ष्मावसानं च पश्येत् ॥  
+> स्वीयाविद्या-कल्पिताचार्य-वेद-न्यायादिभ्यो जायते तस्य विद्या ।  
+> विद्या-जन्म-ध्वस्त-मोहस्य तस्य स्वीये रूपे ऽवस्थितिस् स्व-प्रकाशे ॥ ६३ ॥
+
+इत्य्-आदिषु दृष्टि-सृष्टिः ।  
+एक-जीव-वाद-पक्षे [[चन्धमोक्षादिव्यवस्था|बन्ध-मोक्षादि-व्यवस्था]] [[स्वामिकपदार्थसमान|स्वाप्निक-पदार्थ-समान]]-योग-क्षेमैव, शुकादि-[[मुक्त त्वव्यपदेशोऽपि|मुक्तत्व-व्यपदेशो ऽपि]] तादृश एवेति स्पष्टम् ।  
+अत्र च अद्वैत-सिद्धौ दृष्टि-सृष्ट्य्-उपपत्त्य्-अनन्तरं "स च द्रष्टा एक एव तन्-नानात्वे मानाभावात्" इत्य्-आद्य् उक्तम् ॥
+
+### सिद्धान्त-बिन्द्व्-अद्वैत-सिद्धि-वचनानि
+
+सिद्धान्त-बिन्दौ च —
+
+> अज्ञानोपहितं [[विश्वचैतन्यमीश्वरः|बिम्ब-चैतन्यम् ईश्वरः]], अज्ञान-प्रतिबिम्ब-चैतन्यं जीव इति वा,  
+> [[अज्ञानानुपहितं शुद्ध- चैतन्यनीश्वरः|अज्ञानानुपहितं शुद्ध-चैतन्यम् ईश्वरः]], [[अज्ञानानुपहितं|अज्ञानोपहितं]] जीव इति वा मुख्यो वेदान्त-सिद्धान्तः एक-जीव-वादाख्यः ।  
+> इमम् एव दृष्टि-सृष्टि-वादम् आचक्षते ।  
+> अस्मिंश् च पक्षे जीवः स्वाज्ञान-वशात् जगद्-उपादानं निमित्तं च, दृश्यं [[सर्वे|सर्वं]] प्रातीतिकम् ।  
+> देह-भेदाच् च जीव-भेद-भ्रान्तिः ।  
+> एकस्यैव च [[स्वकलित|स्व-कल्पित]]-गुरु-शास्त्राद्य्-उपबृंहित-[[श्रवणमननादिद । यदा मसाक्षात्कारेसति|श्रवण-मननादि-दाढर्याद् आत्म-साक्षात्कारे सति]] मोक्षः ।  
+> शुकादीनां च मोक्ष-[[श्रवणत्वर्थवादः|श्रवणं त्व् अर्थ-वादः]] ।  
+> महा-वाक्ये च तत्-पदम् अनन्त-सत्यादि-पदवद् अज्ञानानुपहित-चैतन्यस्य लक्षणयोपस्थापकम् इत्य्-आद्या [[अत्रान्तरशे दास्स्वयमूहनीया|अत्रान्तर-भेदास् स्वयम् ऊहनीयाः]]
+
+इत्य् उक्तम् ।
+
+अद्वैत-सिद्धौ च "केयं दृष्टि-सृष्टिः ?" इत्य् उपक्रम्य —
+
+> [[दोषप्रयुक्तत्वनिबन्धनस्य ज्ञातिकसत्वस्याज्ञातसन्याभावस्य|दोष-प्रयुक्तत्व-निबन्धनस्य ज्ञातैक-सत्त्वस्याज्ञात-सत्त्वाभावस्य]] वा  
+> [[प्रतिपन्नो राधिदृष्टिजन्यज्ञातैकसत्वस्यवा|प्रतिपन्नोपाधि-दृष्टि-जन्य-ज्ञातैक-सत्त्वस्य वा]]  
+> [[द्रष्टृन्तरावेद्यत्वे|द्रष्ट्र्-अन्तरावेद्यत्वे]] सति [[ज्ञतिकसत्वस्य|ज्ञातैक-सत्त्वस्य]] वा विवक्षितत्वात्
+
+इति,
+
+> नन्व् एवं [[प्रतीतिमात्रश रीस्वेन|प्रतीति-मात्र-शरीरत्वेन]] नियत-कारणाजन्यत्वे श्रुतिषु स्वर्गाद्य्-अर्थं ज्योतिष्टोमादि-विधेः, ब्रह्म-साक्षात्कारार्थे श्रवणादि-विधेः, [[आकाशादेवरियादिह- तुवस्य|आकाशादेर् वाय्वादि-हेतुत्वस्य]] चोक्तिर् अयुक्तेति चेन् न, स्वाप्न-कार्य-कारण-भाव-बोधक-वाक्यवद् उपपत्तेः ।  
+> न चैवं वेदान्त-वाक्यस्य [[तन्मीमांसायश्च|तन्-मीमांसायाश् च]] स्वप्न-वाक्य-तन्-मीमांसा-तुल्यताऽऽपत्तिः, [[विषयवाधाव धाभ्यां|विषय-बाधाबाधाभ्यां]] विशेषोपपत्तेः
+
+इति,[^27_1]
+
+[[P28]]
+*सृष्टौ "एवम् एवास्माद् आत्मनः" इति श्रुतिर् मूलम्, "न तु तद् द्वितीयम्" इति सुषुप्ताव् [[आन्मान्यस्य|आत्माऽन्यस्य]] मिथ्यात्वं, जीव एव स्रष्टा*
+
+> प्रतिकर्म-व्यवस्थायाः संप्रयोगादि-[[हेतुप्रयजन्यत्वरूपाध्यासतटस्थलक्षणस्य|हेतु-जन्यत्व-रूपाध्यास-तटस्थ-लक्षणस्य]] च मन्दाधिकारि-विषयत्वात्
+
+"वृत्त्य्-उपहित-चैतन्यम् एव दृष्टि-शब्दार्थः । वृत्ताव् अपि वृत्तिर् एव स्व-स्वरूपा चैतन्योपाधिर् इति नानवस्था" ।
+
+[^27_1]: अत्र गुरु-चन्द्रिका च — ("दृष्टि-सृष्टि-पक्षे [[पुरु- पान्तरीयसुखादि नशायते|पुरुषान्तरीय-सुखादि न ज्ञायते]], किंतु [[पुरुषान्तरीय चेन|पुरुषान्तर-विषयत्वेन]] स्वस्मिन्न् एव [[कप्यत इतिभावः|कल्प्यत इति भावः]] । सृष्टि-विषये [[सृज्यमानएव या दृष्टि:सा- अनाग्रन्यत्र नत्वनादौ स्वीक्रियते|सृज्यमाने एव या दृष्टिः सात्र ?? न त्व् अनादौ स्वीक्रियते]] । अनादौ मिथ्यात्वं [[दृश्य वादिनैव|दृश्यत्व-वादिना एव]] न तु दृष्टि-सृष्ट्येति भावः । ‘[[विपयत्राधति|विषय-बाधेति]]’ यत् तु स्वप्न-[[विशेषे वाघाभावोऽप्यनुपपन्नइति तन|विषये बाधाभावो ऽप्य् अनुपपन्न इति तन् न]], [[दीपप्रयुक्त वाप्रयुक्तत्वाभ्यां बाधात्राघयोरुपपत्तेः|दोष-प्रयुक्तत्वाप्रयुक्तत्वाभ्यां बाधाबाधयोर् उपपत्तेः]] । ‘अन्यथा अहम् एवेदं सर्वो ऽस्मीति’ [[शु-युक्तस्वतत्वविद्याया|श्रुति-युक्त-तत्त्व-विद्याया]] अपि [[वाघापत्तेः|बाधापत्तेः]] । उक्तं [[शावरमाप्ये|शाबर-भाष्ये]] — ‘यस्य च दुष्टं करणं यच् च मिथ्येति प्रत्ययस् तद् भ्रान्तिः’ इति ॥")
+
+दृष्टि-सृष्टौ च —
+
+> एवम् एवास्माद् आत्मनः सर्वे [[प्रागास्सर्वे|प्राणास् सर्वे]] लोकास् सर्वे वेदाः सर्वाणि भूतानि सर्व एत आत्मानो व्युच्चरन्ति
+
+इति श्रुतिः सुप्तोत्थित-जीवात् [[प्राणादिसृष्टि|प्राणादि-सृष्टिं]] प्रतिपादयन्ती प्रमाणम् ।
+
+> न च सुषुप्तौ प्राणादि-पञ्चकस्य [[सत्वात्किमर्थं|सत्त्वात् किम्-अर्थं]] पुनः सृष्टिर् इति वाच्यम्, "न तु तद् द्वितीयम् अस्ति ततो ऽन्यद् विभक्तं यत् पश्येत्" इत्य्-आदिना सुषुप्तौ सकल-कार्य-प्रपञ्च-लय-श्रवणात् ।  
+> न च सुषुप्तौ "[[हितानामनाज्यइति|हिता नाम नाड्यः]]" इति [[नाडीसत्यप्रतिपादक-|नाडी-सत्त्व-प्रतिपादक]]-वाक्य-विरोधः, केन प्रमाणेन सुषुप्तौ भवतीत्य् अपेक्षायां "[[हितानामना ज्यो हृदया पुरीततमभिप्रतिष्ठन्ते|हिता नाम नाड्यो हृदयात् पुरीततम् अभिप्रतिष्ठन्ते]], ताभिः प्रत्यवसृप्य पुरीतति शेते" इत्य्-आदिना [[सुषुप्तयत्र हितकाले|??]] क्रमोक्तये [[नाडीसत्वं|नाडी-सत्त्वं]] प्रतिपाद्यते, न तु सुषुप्ति-काले ऽपि, वाक्यान्तर-विरोधात्; प्राक्-[[सत्व|सत्त्व]]-मात्रेण च क्रमाभिधान-पर्याप्तेः ।  
+> ननु "यत्रैष सुप्तो ऽभूत्" इति [[यच्छन्देन|यच्-छब्देन]] सुप्ताधारत्वेनोक्तस्य ब्रह्मण एव "अस्माद् आत्मनः" इत्य् अनेन परामर्शात् [[तत्कर्तृव|तत्-कर्तृका]] प्राणादि-सृष्टिः, न तु सुप्तोत्थित-जीव-कर्तृका ।  
+> अन्यथा [[अमचूर्णनाभ्यादेः|अग्न्य्-ऊर्णनाभ्यादेः]] [[तन्तुविस्फुलिङ्गादिज ननोक्तिः|तन्तु-विस्फुलिङ्गादि-जननोक्तिः]] अत्रापि वाक्ये सर्व-लोक-[[सृष्टयुक्तिश्चालीकार्था|सृष्ट्य्-उक्तिश् चालीकार्था]] स्यात् ।  
+> न हि दृष्टि-सृष्टि-पक्षे [[अभ्यूर्णनाभ्यादं स्तन्त्वादिजनकत्वं|अग्न्य्-ऊर्णनाभ्यादेस् तन्त्व्-आदि-जनकत्वं]] [[सर्व- लोकसृष्टिऽस्तीतिचित्|सर्व-लोक-सृष्टिर् वास्तीति चेन्]] न; यत्रेत्य् अस्य काल-परत्वेन यच्-छब्देन ब्रह्मणो निर्देशाभावात् ।  
+> [[नत्र|न च]] यत्रेत्य् अस्य ब्रह्म-रूपाधिकरण-परत्वे काल-परत्वे चेत्य् अत्र विनिगमना-विरहः; अनन्तर-वाक्ये "[[चैषतदाऽभूत्|क्वैष तदा ऽभूत्]]" इत्य् अत्र क्व तदेति पद-द्वयोपादानस्यैव [[विनिगमक- स्वात्|विनिगमकत्वात्]],  
+> [[यत्रत्यनेन|यत्रेत्य् अनेन]] देश-निर्देशे [[केति दशप्रश्नानुपपत्तेः|क्वेति देश-प्रश्नानुपपत्तेः]] ।  
+> [[कालनिर्देशे|अकाल-निर्देशे]] च तदेति प्रति-निर्देशानुपपत्तेः ।  
+> भाष्य-कारादिभिश् च स्थूलाधिकारिणं प्रति तथा व्याख्यानात् ।  
+> ऊर्णनाभ्यादेस् तन्त्व्-आदि-जन्मोक्तिस् तु [[ौकिक|लौकिक]]-भ्रम-सिद्ध-कार्य-कारण-भाव-प्रसिद्धिम् अनुरुध्य,  
+> सर्व-लोकादि-सृष्टिश् च तत-तद्-दृष्टि-व्यक्तिम् अभिप्रेत्य "यदा यत् पश्यति तत्-सम-कालं तत् सृजति" इत्य् अत्र तात्पर्यात् ।  
+> न चाविद्या-सहकृत-जीव-कारणकत्वे जगद्-वैचित्र्यानुपपत्तिः, जगद्-उपादानस्याज्ञानस्य विचित्र-शक्तिकत्वात् ।  
+> [[उपपत्त्यन्तरचात्र|उपपत्त्य्-अन्तरं चात्र]] सिद्धान्त-बिन्दु-कल्पलतिकादाव् अस्माभिर् अभिहितम्
+
+इति ॥
+
+"एवम् एवैष एतच् छेते" इत्य् अत्र गु. चं. —
+
+> ननु तथा ऽप्य् आकाश-शब्दितं ब्रह्मैवैतद् "अस्माद् आत्मनः" इत्य् अत्रोक्तम् इति चेन् न,  
+> व्यवहित-पूर्व-वाक्ये जीवस्यैव प्राधान्येनोक्तत्वेन तत्-पद-बोध्यत्वौचित्यात्,  
+> "पुर-त्रये क्रीडति यस् तु जीवः ततस् तु जातं सकलं विचित्रम्" इत्य्-आदि-श्रुत्यन्तराच् च ।  
+> तत्र यतः क्रीडति भुङ्क्ते अतः कारणाद् द्रष्टुर् एवोपादानत्वाद् इति ज्ञापयितुं "क्रीडति" इत्य्-अन्तम् ।  
+> अत एव "तस्माद् वा [[एतस्मादत्मन|एतस्माद् आत्मनः]]" इत्य्-[[आदों|आदौ]] "एतस्माद् आत्मन" इति सार्थकं, ब्रह्माभिन्न-जीव-कारणत्व-परत्वात् ।  
+> अत एव च वाक्यान्तरे ब्रह्म-हेतुत्वोक्तिर् ब्रह्माभिन्न-जीव-परा ।  
+> [[उपपच्यन्तरमिति|उपपत्त्य्-अन्तरम् इति]] ।  
+> अज्ञायमानता-दशायां पृथिव्यादाव् [[अनन्दसंयोगादिकमि- न्द्रियक्रियायोगादिकं|अनन्त-संयोगादिकम् इन्द्रिय-क्रिया-योगादिकं]] तस्य प्रत्यक्ष-हेतुत्वं [[प्रातीति कव्यावहारियोः मिथोव्य । वृत्तरूपेणान्यत्र|प्रातीतिक-व्यावहारिकयोर् मिथो-व्यावृत्त-रूपेणान्यत्र]] हेतुत्वादिकं च न कल्प्यते,  
+> ज्ञान-हेतुत्व-[[स्यले|स्थले]] विषयस्यैव हेतुत्वं जन्य-[[ज्ञानाकल्यनंचेति|ज्ञानाकल्पनं चेति]] लाघवम् ॥  
+> "घटं पश्यामि" इत्य्-आदि-प्रत्यये च घटाभिन्न-[[चक्षुषादिर्विषयो|चक्षुषादि-विषयो]] घटादाव् एव [[चक्षुषत्वादिधर्मस्वीकारादित्यादिरूपमिति|चाक्षुषत्वादि-धर्म-स्वीकाराद् इत्य्-आदि-रूपम् इति]] शेषः
+
+इति, एवं च एक-जीव-वादो दृष्टि-सृष्टिश्च [[कस्मिन्नेव पक्षेइति|अस्मिन्न् एव पक्षे इति]] सिद्धम् ;
+
+### बृहदारण्यक-सुषुप्ति-श्रुत्य्-अर्थ-विवेकः
+
+अत्र —
+
+> [[यत्रै एतत्सुप्तोऽभूद्यत्र|यत्रैष एतत् सुप्तो ऽभूद् य एष]] विज्ञान-मयः पुरुषस् तद् एषां प्राणानां विज्ञानेन विज्ञानम् आदाय य एषो ऽन्तर्-हृदय आकाशस् [[तस्मिच्छेते|तस्मिञ् छेते]] तानि यदा गृह्णाति [[अर्थातत्पुरुषस्स्वपितिनाम|अथ हैतत् पुरुषस् स्वपिति नाम]] तद् गृहीत एव प्राणो भवति गृहीता वाक् गृहीतं चक्षुर् गृहीतं श्रोत्रं गृहीतं मनः
+
+इति (बृ. ४.१.१७) श्रुताव् इन्द्रिय-व्यापारोपरम एव सुषुप्तिर् इति [[सष्ट|स्पष्टं]] [[प्रतीयत|प्रतीयते]] ।  
+इन्द्रिय-व्यापारोपरम-कालिक-परमात्माप्ययो वा स्वाप-पदार्थः ।  
+छान्दोग्ये "स्वम् अपीतो भवति" इत्य् अत्र स्व-शब्दः स्वीय-परः । तेन स्वीयत्वं स्वपितृत्वेन ।  
+अनुपदम् एव राज-कुमार-न्याय उत्तर-श्रुति-तात्पर्य-विषय इति [[निरूपयिष्यत|निरूपयिष्यते]] ।  
+प्राणानाम् इति सामान्येन प्रथमत [[उ. कः|उक्तिः]], अनन्तरं विशिष्येन्द्रिय-विशेष-ग्रहणोक्त्या [[विशदीकृता|विशदी-कृता]] ।  
+"गृहीत एव प्राणः" इत्य् अत्र प्राण-शब्दः प्राणेन्द्रिय-पर इति [[रेषामपि समतम्|परेषाम् अपि संमतम्]] ।  
+अत्र सर्व-लयस्य प्रसक्तिर् एव नास्ति ।  
+"न तु [[तदद्वितीयमस्ति|तद् द्वितीयम् अस्ति]]" इत्य् अत्रापि तच्-छब्दस्य [[इन्द्रियसंचद्धार्थक|इन्द्रिय-संबद्धार्थक]]-[[P29]]त्वेन सुषुप्तौ [[सर्वल्यः|सर्व-लयः]] [[सर्वमिध्यात्वचेत्युभयं|सर्व-मिथ्यात्वं चेत्य् उभयं]] न विवक्षितम् इति प्राग् एव निरूपितम् ।
+
+*सुषुप्तौ न सर्व-लयः [[नात्मान्यमिध्यात्वं|नात्माऽन्य-मिथ्यात्वं]] न वा जीवस्य स्रष्टृत्वं, किंतु परस्यैव*
+
+तेन "[[हितानामनाड्यः|हिता नाम नाड्यः]]" इत्य्-आद्य् उत्तर-श्रुतौ नाडी-[[पुरीतश्यनयोः|पुरीतच्-छयनयोः]] क्रमिकत्व-प्रतिपादने ऽपि परमात्मनि शयनस्य पुरीतच्-छयनानन्तर-कालिकत्वं नैव प्रतिपादितम् ।  
+अतः पुरीतच्-छयनं परमात्मनि [[शयनचैककालिकमेव|शयनं चैक-कालिकम् एव]] ।  
+अयम् अर्थः "तद्-अभावो नाडीषु तच्-छ्रुतेर् आत्मनि च" (ब्र. सू. ३.२.७.१) इति सूत्रे विवक्षितः ।  
+"नाडीषु" इति पूर्वम् अभिधाय "आत्मनि च" इत्य् अनन्तर-वाक्ये च-शब्देन पुरीतत्-समुच्चयः ।  
+अनया [[वचोभतया|वचो-भङ्ग्या]] उभयोर् एक-कालिकत्वेन परमात्मनि लय-दशायां [[पुरीतत:|पुरीततो]] ब्रह्मान्यस्य [[सत्यावश्यकत्वेन|सत्त्वावश्यकत्वेन]]  
+मधुसूदन-संमत-क्रम-समुच्चयासम्भवेन [[प्रा दिखापर्यङ्कवत्|प्रासाद-खट्वा-पर्यङ्कवत्]] त्रयाणाम् एक-काले [[संबम्धः|संबन्धः]],  
+पर्यङ्क-स्थानापन्न-ब्रह्मणि शयन-दशायां प्रासाद-स्थानापन्न-नाडी-संबन्धस्य विगमासम्भवात् ।  
+एवं च [[मधुसूदनायुक्त क्रपसमुच्चयपरत्वं|मधुसूदनोक्त-क्रम-समुच्चय-परत्वं]] नास्याः श्रुतेः ।  
+अतश् च [[आत्माऽन्यमिथ्याव|आत्माऽन्य-मिथ्यात्वम्]] अस्यां सुषुप्ति-[[प्रकरणनौ|प्रकरण-श्रुतौ]] न [[विवचितमिति|विवक्षितम् इति]] [[सिद्धयति|सिध्यति]] ।
+
+"एवम् एवैष एतच् छेते" इत्य् अत्र तच्-छन्द आकाश-शब्दार्थ-परमात्म-परः ।  
+पूर्वं "[[यपोऽन्तर्हृदय|य एषो ऽन्तर्-हृदय]] आकाशस् तस्मिंश् छेते" इत्य् अत्र प्रयुक्तस्य "[[शेत|शेते]]" इत्य् [[अस्यान्त्रापि|अस्यात्रापि]] प्रयोगेण परमात्मनि [[दायनमेव|शयनम् एव]] [[नाडीपुरीतक्रमेणात्र|नाडी-पुरीतत्-क्रमेणात्र]] विवक्षितम् इति प्रतीतेः [[स्फुटनया|स्फुटतया]] [[एतदित्यध्याकाशपरमेव|एतद् इत्य् अप्य् आकाश-परम् एव]] ॥
+
+एवं "[[यत्रै एत सुप्तोऽभूत|यत्रैष एतत् सुप्तो ऽभूत्]]" इत्य् उपक्रमे ऽपि एतच्-छन्दो मध्य-वाक्य-घटकाकाश-शब्दार्थ-परमात्म-पर एव,  
+"आकाशस् [[त स्मिच्छेते|तस्मिञ् छेते]] - अथ [[हैतत्पुरुषत्स्वपिति|हैतत् पुरुषस् स्वपिति]] नाम" इति मध्य-वाक्यानुसारात् ।  
+"य एष विज्ञान-मयः" इत्य्-आदिना [[करणव्यापा- परमपूर्वकत्वं|करण-व्यापारोपरम-पूर्वकत्वं]] परमात्मनि शयनस्य प्रतिपाद्यते ।  
+अतश् च [[वाक्यत्रयैकरस्यम्|वाक्य-त्रयैकरस्यम्]] ।  
+"पुरीतति [[शेत|शेते]]" इत्य् अनन्तरं —
+
+> स यथा [[कुमारोया|कुमारो वा]] ([[महराजो|महाराजो]] वा) [[महाब्राह्मणेो|महा-ब्राह्मणो]] [[वाऽतिनीमानन्दस्य|वा ऽतिघ्नीम् आनन्दस्य]] गत्वा शयीतैवम् एवैष एतच् छेते
+
+इति श्रूयते ।
+
+अत्र लघु-चन्द्रिका —
+
+> "[[एनदिनि|एतद् इति]]" ।  
+> पूर्व-वाक्योक्त-[[ब्रह्मा धारका र्थकं|ब्रह्माधारकार्थकं]] शयन-क्रिया-विशेषणम् ।  
+> कीदृशं शयनम् ? तत्राह — "यथेत्यादि शयीतेत्यन्तम्" ।  
+> "गत्वा [[शयीतति'|शयीतेति]]", शयित्वा गच्छेद् इत्य् अर्थः "मुखं व्यादाय स्वपिती"त्य्-आदिवत्;  
+> अन्यथा शयनोत्तरम् एवानन्द-[[प्राप्तर्यथाश्रुता- सङ्गतेः|प्राप्तेर् यथा-श्रुतासङ्गतेः]] ।  
+> तथा च यथा कुमारादिः शयित्वा ऽऽनन्दातिशयं गच्छति एवं विज्ञान-मयस्य शयित्वा [[ऽऽनन्दातिशयरुपब्रह्म-|ऽऽनन्दातिशय-रूप-ब्रह्म]]-प्राप्ति-रूपं शयनम् इत्य् अस्मिन्न् अर्थे [[दृष्टान्तदाष्टन्तिकवाक्ययोः|दृष्टान्त-दार्ष्टान्तिक-वाक्ययोः]] पर्यवसानम्
+
+इति ॥
+
+
+## मुण्डक-बृहदारण्यकाभ्यां जीव-पर-भेद-निरूपणम्
+
+अत्र "एतद्" इत्य् अस्य [[ब्रह्माघारकार्थकत्वे|ब्रह्माधारकार्थकत्वे]], "[[यत्रैप एतत्सुतोऽभूत्|यत्रैष एतत् सुप्तो ऽभूत्]]" इत्य् उपक्रमे ऽपि ब्रह्माधारकार्थकत्वम् एवोचितम् ।  
+"एतत्" इत्य् अत्र सप्तम्याः "सुपां सुलुक्" इति लुकि पूर्वोक्तार्थः सिद्धः ।  
+यत्रेत्य् अस्य काल-परत्वम् एव ।  
+एवम् अपि "एतद्" इत्य् अस्योक्तार्थकतया उत्तर-वाक्य-द्वयानुसारेण परमात्मनि शयनाधिकरणस्यैव व्युच्चरणावधित्वेन पर-ब्रह्मण एव कारणत्वं न तु [[जीवसे त्यर्थस्य|जीवस्येत्य् अर्थस्य]] [[सिद्धया|सिद्ध्या]] मधुसूदनादि-संमतार्थो नात्र विवक्षितः ।
+
+"स यथोर्णनाभिः [[तन्तुनोश्चरेत्|तन्तुनोच्चरेत्]] यथा ऽग्नेः क्षुद्रा विस्फुलिङ्गा व्युच्चरन्ति - एवम् एवास्माद् आत्मनः" इत्य् अनन्तर-वाक्ये दृष्टान्त-द्वयानन्तरम् "अस्माद् आत्मनः" इत्य्-आदिना प्राणादीनां सर्वेषाम् आत्मनां व्युच्चरणं प्रतिपाद्यते ।  
+अत्र दृष्टान्त-द्वयं मुण्डकोपनिषदि —
+
+> यथोर्णनाभिस् सृजते गृह्णते च तथा ऽक्षरात् सम्भवतीह विश्वम् ॥ (मु. १.१.७)  
+> तद् एतत् सत्यं यथा सुदीप्तात् पावकाद् विस्फुलिङ्गास् सहस्रशः प्रभवन्ते सरूपाः ।  
+> तथा ऽक्षराद् विविधास् सोम्य भावाः प्रजायन्ते तत्र चैवापि यन्ति ॥
+
+इति श्रुति-द्वये स्पष्टम् ।  
+अत्र "अथ परा यया तद् अक्षरम् अधिगम्यते" इत्य् [[उपक्रमांतमक्षर यास्त्यं|उपक्रमोक्तम् अक्षर-वाच्यं]] परं ब्रह्म तद् एव जगद्-उपादानं विवक्षितम् ।  
+अत्र "सरूपाः भावाः" [[मृत्युक्तया|इत्य् उक्त्या]] अवयव-समुदायस्यैवावयवत्वेन [[विश्रष्टावयवस्य|विभ्रष्टावयवस्य]] [[तिरस- दायस्य|??]] च सारूप्यम् एव ।  
+तद्-वद् एव भाव-शब्दार्थ-जीवानां परमात्म-सारूप्यम् एव नैक्यम् इति [[प्रतीयत|प्रतीयते]] ।  
+"[[भाषा: जीः|भावाः - जीवाः]]" इति [[sa:|शं.]] [[(शं. ड)|(शं. उ.)]] भाष्ये ऽप्य् उक्तम् ।  
+"[[भावस्तत्तास्वभावाभिप्रायचेष्टाऽऽ मजन्मसु|भावः सत्ता-स्वभावाभिप्राय-चेष्टाऽऽत्म-जन्मसु]]" इत्य् अमर-मेदिनी-कोशयोः ।  
+"[[ब्रियालीहापार्थेषु|क्रिया-लीला-पदार्थेषु]] बुध-जन्तु-विभूतिषु" इति मेदिन्यां विशेषेण च भाव-शब्दार्थ उक्तः ।  
+भाव-शब्दस्यात्म-[[वाचवा|वाचकतया]] "भावाः - जीवाः" इति व्याख्यानं युक्तम् ॥
+
+अत्र "सुदीप्तात्" इत्य् अनेन परमात्मनो ऽसङ्कुचित-ज्ञानवत्त्व-सूचनेन पावक-[[विष्फुलि- । तच्छन्दस्य इन्द्रियसंबद्धार्थयोः|विस्फुलिङ्गयोः]] प्रकाशाधिक्य-सङ्कोचानुरोधेन च जीवानां सङ्कुचित-ज्ञानवत्त्वं च [[वियक्षितमिति|विवक्षितम् इति]] प्रतीयते ।  
+अत्र "[[सर्वं|सर्व]] एत आत्मानो
+
+[[P30]]
+*अद्वैत-सिद्धि-[[चन्द्रिको|चन्द्रिकोक्त]]-[[दृष्टिमृष्टि|दृष्टि-सृष्टि]]-पक्षादि-साधन-पर्यालोचनम्*
+
+व्युच्चरन्ति" (मा. पाठे) [[इत्युक्तत्या|इत्य् उक्त्वा]] जीवात्मनां सङ्कुचित-[[ज्ञानवच्वं|ज्ञानवत्त्वं]] "[[यथाऽमेः|यथा ऽग्नेः]] क्षुद्रा विस्फुलिङ्गाः" इति दृष्टान्तानुसारेण प्रतीयते ।  
+[[आत्मनूशब्दस्य|आत्मन्-शब्दस्य]] "यच् चायं सन्ततः" इत्य् अनभिधाय "यच् चास्य सन्ततो भावः" इति स्मार्त-निर्वचनोक्त्या  
+"न [[वि- शातुर्विज्ञातेर्विपरिलोपो|विज्ञातुर् विज्ञातेर् विपरिलोपो]] विद्यते" इति [[श्रुत्यन्तरेवयार्थ्येन|श्रुत्य्-अन्तरैकार्थ्येन]]  
+व्याप्ति-योग्य-धर्म-भूत-[[ज्ञानवटकल्या|ज्ञानवत्त्वतया]] [[अत्रा मनूशब्द|अत्रात्मन्-शब्द]]-प्रयोगेणापि उक्तार्थो दृढ-कृतः ॥
+
+शयन-कर्तुर् "अस्माद् आत्मन" इत्य् अत्र अपादानत्वस्य नैव विवक्षा संभवति ।  
+यस्य शयन-कर्तृत्वं तस्य [[व्युच्चरणकर्तृ- स्वस्यैव|व्युच्चरण-कर्तृत्वस्यैव]] प्रतिपादनात् ।  
+अतश् च "एवम् एवास्माद् आत्मनः" इत्य् अत्र [[शयनाधिकरण चैव|शयनाधिकरणस्यैव]] विवक्षा, न तु शयन-कर्तुर् इति निश्चीयते ।  
+"सर्व एत आत्मानो व्युच्चरन्ति" इति जीव-सामान्यस्य व्युच्चरण-कर्तृत्व-प्रतिपादनेन "अस्माद् आत्मन" इत्य् अत्र आत्मन्-शब्दः आकाश-शब्दार्थ-भूत-परमात्म-पर एव ।  
+अत एव "[[अन्यार्थेतु|अन्यार्थं तु]]" इति सूत्र (शं.) भाष्ये —
+
+> "सर्व एत आत्मानो व्युच्चरन्ति" [[इतिवोपाधिमता- मान्मनामन्यतोव्युच्च रणमामनन्तः|इतीहोपाधिमताम् आत्मनाम् अन्यतो व्युच्चरणम् आमनन्तः]] परमात्मानम् एव कारणत्वेनामनन्तीति गम्यते
+
+[[इ युक्तिस्सङ्गच्छते|इत्य् उक्तिस् सङ्गच्छते]] ।  
+एवं चात्र मधुसूदन-ब्रह्मानन्दयोर् जीवस्य कारणत्व-प्रत्याशा निरवकाशा ॥
+
+"ऊर्णनाभ्यादेस् [[तत्वादिजन्मोक्तिस्तु|तन्त्व्-आदि-जन्मोक्तिस् तु]] लौकिक-भ्रम-सिद्ध-कार्य-कारण-भाव-प्रसिद्धिम् अनुरुध्य" इति (अ. सि.) उक्तिर् अप्य् अनुपादेया ।  
+परिणाम्य्-उपादानत्व-तात्पर्यकत्वात् तद्-वाक्यस्य ।  
+"[[यथाऽमः|यथा ऽग्नेः]] क्षुद्रा विस्फुलिङ्गाः" इति दृष्टान्तस् तु पर-जीवयोः [[संकुचि- तासंकुचितप्रकाशवत्वेनैक्यं|सङ्कुचितासङ्कुचित-प्रकाशवत्त्वेनैक्यं]] न संभवति ।  
+असङ्कुचित-प्रकाशवत एव "[[प्रशेिनात्मना|प्राज्ञेनात्मना]]" [[इत्याचकरस्यन|इत्य्-आदि-प्रकरणस्थेन]] पूर्व-[[वाक्य|वाक्ये]] शयनाधिकरणत्वेन विवक्षिततया असङ्कुचित-प्रकाशवत एव व्युच्चरणावधित्वं, न तु सङ्कुचित-प्रकाशवतो जीवस्य व्युच्चरणावधित्वम् इति बोधनाय ।  
+अतो दृष्टान्त-द्वयम् अपि दृष्टि-सृष्ट्यादि-विवक्षा-प्रतिबन्धकम् एव ॥
+
+## कौषीतकी-बृहदारण्यकयोर् एकार्थ्यम्
+
+"[[अन्यार्थेतु|अन्यार्थं तु]]" (१.४.१८) इति सूत्रे प्रश्न-प्रतिवचनाभ्यां कौषीतकी-ब्राह्मणस्य जीवातिरिक्त-ब्रह्म-परत्वं विवक्षितम् इति स्फुटम् ।  
+[[तदनुसारण|तद्-अनुसारेण]] "अपि चैवम् एके" इत्य् अत्र विवक्षित-वाजसनेयक-वाक्यस्यापि उक्तार्थ-परत्वम् एव ।
+
+> [[एतद्वालाकेपु- रूपोऽशयिष्ट|क्वैष एतद् बालाके पुरुषो ऽशयिष्ट]], [[क्वत्रा एतदभूत्|क्वैष तदा ऽभूत्]], कुत एतद् आगाद् इति तद् उ ह बालाकिर् न विजज्ञौ (४.१८)  
+> [[तहोवान्वाजातशत्रुर्यत्र एतद्बला पुरुषो शयिष्ट|तं होवाचाजात-शत्रुर् यत्रैष एतद् बालाके पुरुषो ऽशयिष्ट]] [[यत्रैतदभूद्य एतदागाद्धितानाम|यत्रैतद् अभूद् यत एतद् आगाद् धिता नाम]] हृदयस्य नाड्यो हृदयात् पुरीततम् अभिप्रतन्वन्ति तासु तदा भवति यदा सुप्तः स्वप्नं न कञ्चन पश्यत्य् अथास्मिन् प्राण एवैकधा भवति तद् एनं वाक् सर्वैर् नामभिस् सहाप्येति [[चक्षुरसर्वैरूपैस्सहाप्यति|चक्षुस् सर्वैर् रूपैस् सहाप्येति]] [[श्रोत्र सशब्देस्स- हृाप्येति|श्रोत्रं सर्वैश् शब्दैस् सहाप्येति]] मनः [[सर्वैर्थ्यांनैःसहान्यति|सर्वैर् ध्यानैस् सहाप्येति]] स यदा प्रतिबुध्यते [[यथाऽग्भर्व्वतो|यथा ऽग्नेर् ज्वलतो]] विस्फुलिङ्गा विप्रतिष्ठेरन् एवम् एवैतस्माद् आत्मनः प्राणा यथाऽऽयतनं विप्रतिष्ठन्ते प्राणेभ्यो देवा देवेभ्यो लोकास् तद् यथा क्षुरः क्षुर-धाने निहितः स्याद् विश्वम्भरो वा विश्वम्भर-कुलाये [[एवमं|एवम् एवैष]] प्राज्ञ [[आत्मेद|आत्मेदं]] शरीरम् अनुप्रविष्ट आ लोमभ्य आ नखेभ्यः । (१९)  
+> तम् एतम् आत्मानम् एत आत्मानो ऽन्ववस्यन्ति यथा [[श्रष्टनं|श्रेष्ठिनं]] स्वास् तद् यथा [[श्रेष्ठ स्वर्भुङ्गे|श्रेष्ठी स्वैर् भुङ्क्ते]] यथा वा [[श्रेष्ठिन स्वाभुञ्जन्ते|श्रेष्ठिनं स्वा भुञ्जन्ते]] एवम् एवैष प्राज्ञ आत्मैतैर् आत्मभिर् भुङ्क्ते ।  
+> यथा श्रेष्ठी स्वैर् एवं वैतम् [[आत्मन-|आत्मानम्]] आत्मनो ऽन्ववस्यति यथा श्रेष्ठिनं स्वाः ।  
+> स [[यावद्धवा|यावद् ध वा]] इन्द्रम् एतम् आत्मानं न विजज्ञौ तावद् एनम् असुरा [[अभिभूवुः|अभिबभूवुः]] ।  
+> स यदा [[विजज्ञाथ हन्वाऽसुरान्विजित्य|विजज्ञाव् अथ हत्वा ऽसुरान् विजित्य]] सर्वेषां भूतानां [[श्रष्ट्यं|श्रैष्ठ्यं]] स्वाराज्यम् आधिपत्यं पर्येति [[तथो एवैवंविद्वान्सर्वान्पाप्मनोऽपहत्य|तथो एवैवं-विद्वान् सर्वान् पाप्मनो ऽपहत्य]] सर्वेषां [[भूनानां|भूतानां]] [[श्रख्यं|श्रैष्ठ्यं]] [[स्वाराज्यमाधित्यं|स्वाराज्यम् आधिपत्यं]] पर्येति [[वेद|य एवं]] वेद (२०)
+
+इति श्रुति-क्रमः ॥
+
+अत्र "[[कैप एतद्बालाक|क्वैष एतद् बालाके]]" इत्य्-आदिना वाक्य-त्रयेण शयन-भवनयोर् अधिकरणम्, अपादानम्, उत्थान-समये आगमानापादानं च पृष्टम् ।  
+प्रतिवचने [[इथमर्थमजानतो|इत्थम् अर्थम् अजानतो]] बालाकेर् बोधनार्थं —
+
+> "[[यत्रैप एतद्वाला के|यत्रैष एतद् बालाके]] पुरुषो ऽशयिष्ट, यत्रैतद् अभूद् यत एतद् आगात्, हिता नाम हृदयस्य [[नाड्या|नाड्यो]] हृदयात् पुरीततम् अभिप्रतन्वन्ति तासु तदा भवति यदा सुप्तः स्वप्नं न कञ्चन पश्यत्य् अथास्मिन् प्राण एवैकधा भवति तद् एनं वाक् सर्वैर् नामभिस् सहाप्येति" इत्य्-आदौ,  
+> "स यदा प्रतिबुध्यते [[यथाऽमः|यथा ऽग्नेः]] क्षुद्रा विस्फुलिङ्गा विप्रतिष्ठेरन् एवम् एवैतस्माद् आत्मनः प्राणा यथाऽऽयतनं विप्रतिष्ठन्ते" इत्य्-आदौ
+
+वाक्य-समुदाये प्रश्न-त्रयस्य प्रतिवचन-त्रयम् ।  
+अत्र "हिता नाम नाड्यस् तासु तदा
+
+[[P31]]
+*कौषीतकी-बृहदारण्यकैकार्थ्यं, सुषुप्ताव् अहमर्थ-नाशे अनुस्मृत्याद्य्-अनुपपत्तिः*
+
+सुप्तो भवति यदा सुप्तस् स्वप्नं न कञ्चन पश्यत्य् अथास्मिन् [[प्राणवैकधा|प्राण एवैकधा]] भवति" इति वाक्ये अथेत्य् अनेन एकधा-भावात् पूर्वम् एव नाडी-स्थितिः [[प्रतीयत|प्रतीयते]] ।  
+यद्यपि नाडीनां वेदितव्य-[[पुरुषरूयत्वं|पुरुष-रूपत्वं]] नास्ति, [[अथापि|तथापि]] प्रतिवचन-द्वयम् एव वेदितव्य-पुरुष-विषयकम् ॥
+
+"[[स्वमव्याख्यानाम्याम्|प्रश्न-व्याख्यानाभ्याम्]]" इति द्विवचनेनाप्य् अयम् अर्थस् सूच्यते ॥
+
+छान्दोग्ये [[–'स्वामिकज्ञान|स्वाप्निक-ज्ञान]]-विरहानन्तरं [[बृहदारण्यकं|बृहदारण्यके]] कस्यापि पदार्थस्य ज्ञानाभावानन्तरं च नाडी-संबन्ध-प्रतिपादनं सुषुप्ताव् अपि नाडी-संबन्ध-बोधनार्थम् इति न विरोधः ।  
+"अतः प्रबोधो ऽस्मात्" इति सूत्रे ब्रह्मण एव साक्षात् सुषुप्ति-स्थानत्वेन तत एव जीवानां [[प्रबोधकथनेपि|प्रबोध-कथने ऽपि]] प्रासाद-खट्वा-पर्यङ्क-न्यायेन त्रयाणाम् अपि सुषुप्त्य्-अधिकरणत्वं संभवतीति "तद्-अभावो नाडीषु तच्-छ्रुतेर् आत्मनि च" इत्य् अस्य न विरोधः ॥  
+"अथास्मिन् प्राण एवैकधा भवति" इत्य् अत्र "प्राण एव भवति" इत्य् अनभिधाय "प्राण एवैकधा भवति" इत्य् उक्ते [[एकवैवेत्यस्य|एकधेत्य् अस्य]] वैयर्थ्यान्यथानुपपत्त्या पर-संमताद्वैतं न विवक्षितम् ।  
+बृहदारण्यके ऽपि "[[सलिलए के।|सलिल एको]] द्रष्टा ऽद्वैतो भवति" इत्य् अत्राद्वैत-शब्द-प्रयोगेण रूप-द्वय-विशिष्टत्वाभाव-[[प्रतिशेधनेने करूपविशिष्टत्वसूचनमंत्र|प्रतिषेधेनैक-रूप-विशिष्टत्व-सूचनम् अत्र]] "एकधा" इति शब्द-प्रयोगानुगुणम् ॥
+
+उत्तरत्र "स यदा प्रतिबुध्यते यथा ऽग्नेः क्षुद्रा विस्फुलिङ्गाः" इत्य्-[[आदी|आदौ]] [[बृहदारण्यघटक|बृहदारण्यक-घटक]]-बहु-शब्द-प्रयोगेण [[बृहदारण्य कै कार्थ्य|बृहदारण्यकैकार्थ्यं]] व्यक्तम् ।  
+"प्राज्ञ आत्मा" "तम् एतम् आत्मानम् एते आत्मानो ऽन्ववस्यन्ति" इति वाक्येन "[[प्राशनामना|प्राज्ञेनात्मना]] संपरिष्वक्तः" इत्य् अत्रोक्त-संपरिष्वङ्ग एव एकधा-भावः ।
+
+> तद् यथा क्षुरः क्षुर-धाने ऽवहितः, [[विश्वभरोचा|विश्वम्भरो वा]] विश्वम्भर-कुलाये, एवम् एवैष [[प्राज्ञओ- स्माइदं शरीरमात्मानमनुप्रविष्टः|प्राज्ञ आत्मेदं शरीरम् अनुप्रविष्ट]] [[आर्यमभ्यः|आ लोमभ्य]] आ नखेभ्यः
+
+इति वाक्ये तत्रैव (बृ.) प्रकरणान्तरे एतद्-दृष्टान्त-[[द्वयस्त्र|द्वयस्य]] "[[आलो मम्य|आ लोमभ्य]] आ नखेभ्यः" प्रवेशस्य विशदी-करणेन अन्तर्याम्य् एव जीव-सुषुप्ति-स्थानम् इत्य् अर्थो निर्णीतः ।  
+तेन [[सुषुमेरा दयामूलकत्व|सुषुप्तेर् दया-मूलकत्वं]] [[सिद्धयति|सिध्यति]] ।  
+सुषुप्तौ परमात्म-ज्ञानाभावेन दुःखाभाव-मात्रम् ।  
+प्रबोधानन्तरं मोक्षोपायानुष्ठानेन मुक्तौ पूर्ण-विकासः सर्वानुभवो ऽत्र परमात्म-ज्ञानाभाव-कथनेन सूचितः ।
+
+बृहदारण्यके "एवम् एतस्माद् आत्मनस् सर्वे प्राणाः" इत्य् उक्तात्मनः "स वा अयम् आत्मा सर्वेषां भूतानाम् अधिपतिस् सर्वेषां भूतानां राजा" इत्य् अत्र राजत्वम् अभिधाय,  
+तत्रैव पूर्वोक्तानां सर्वेषां प्राणादीनां [[समर्पितत्वोत्तत्यनन्तरं|समर्पितत्वोक्त्य्-अनन्तरं]] "इन्द्रो मायाभिः पुरु-रूप ईयते [[युक्तास्य|युक्ता ह्य् अस्य]] हरयश् शता दश" इत्य् अत्रान्तर्याम्याद्य्-अवतारान् अभिधाय,  
+"तद् एतद् ब्रह्म सर्वानुभूः" इत्य् उक्तौ अवतार-रहस्य-[[शाने|ज्ञाने]] [[सौलम्यसौशील्यदयाऽऽदिगुणानां|सौलभ्य-सौशील्य-दयाऽऽदि-गुणानां]] निश्चयेन सर्वानुभवो य उक्तः,  
+स मुक्तौ "तद् यथा [[श्रेष्ठी- र्भुङ्क्ते|श्रेष्ठी स्वैर् भुङ्क्ते]]" इत्य्-आदौ पितुः पुत्रस्य चोभयोर् अनुभव-कथन-पूर्वकम् अन्ते सर्व-पापापहति-पूर्वकं [[श्रेष्ठ्यादिकथनेन|श्रैष्ठ्यादि-कथनेन]] विशदी-कृतः ॥
+
+## "स एव तु कर्मानुस्मृति-शब्द-विधिभ्यः" इति सूत्रे दृष्टि-सृष्टि-निरासः
+
+एवं च "तद् एनं [[बाक्सर्वैर्नामभिस्सहाप्येति|वाक् सर्वैर् नामभिस् सहाप्येति]]" इत्य्-[[आदी|आदौ]] इन्द्रिय-सम्बद्ध-तत्-तद्-इन्द्रिय-विषयाणाम् एव [[यो|लयो]] विवक्षितः, न तु वस्तु-सामान्यस्य,  
+जाग्रत्-स्वप्न-कालिक-पदार्थ-ज्ञान-विरहस्यैव सर्वत्र प्रतिपादनेन तद्-उपयोगस्यैतावतैव सिद्धेः ।  
+यदि एतद्-अर्थ-विवक्षा श्रुतौ नाभविष्यत् तदा स्पष्टम् एव श्रुतिर् वस्तु-सामान्य-लयं [[प्रत्यपादिध्यत|प्रत्यपादिष्यत]] ।  
+न च तथा प्रतिपादयति ।  
+"[[सुषुप्त यु· क्रान्त्यो- र्भेदेन|सुषुप्त्य्-उत्क्रान्त्योर् भेदेन]]" इति सूत्रयतो [[व्यासस्यायमेत्राशय|व्यासस्यायम् एवाशय]] इति स्पष्टं निर्मत्सराणां विदुषाम् ।
+
+अहमर्थानात्मत्व-साधनम् अन्तरा पर-संमताद्वैतस्यासिद्ध्या अहमर्थानात्मत्व-साधन-प्रयत्नः परेषाम् ।  
+अत एव भामत्याम् — "अहमर्थे [[पूतिकूश्माण्डीकृते|पूतिकूष्माण्डीकृते]] ऐक्योपदेशोपपत्तिः [[स्सम्भवतीत्युक्तिरसङ्गच्छते|सम्भवती"त्य् उक्तिः सङ्गच्छते]] ।  
+[[अहमार्थानात्मत्वसाधनं|अहमर्थानात्मत्व-साधनं]] सूत्र-कृतो न विवक्षितम् इति "स एव तु कर्मानुस्मृति-शब्द-विधिभ्यः" इति सूत्रेणापि [[सिद्धयति|सिध्यति]] ।
+
+> यावद् एकोपाधि-गता [[अन्धानुवृत्तिः|बन्धानुवृत्तिः]] तावद् [[एकजीवव्यहारः|एक-जीव-व्यवहारः]] ।  
+> उपाध्यान्तर-गतायां तु [[बन्धानुवृत्ती|बन्धानुवृत्तौ]] जीवान्तर-व्यवहारः ।  
+> स एवायम् उपाधिः स्वाप-प्रबोधयोर् बीजाङ्कुर-न्यायेनेत्य् अतः स एव [[कीवः|जीवः]] प्रतिबुध्यत इति युक्तम्
+
+इति "स एव तु - विधिभ्यः" इति [[सूत्रं|सूत्र]]-(शं.)-भाष्यम् ।
+
+> पूर्वस्मिन् दिने सुषुप्तेः पूर्वं विद्यमानाद् बीजाद् उत्पन्नस्याङ्कुरस्य सुषुप्त्य्-अवस्थायां बीज-रूपेण परिणामानन्तरम् अङ्कुरान्तरोत्पादे अङ्कुरयोर् द्वयोर् यादृशो ऽभेद-व्यपदेशः, [[लूनपुनर्जात कुरकेशयोश्च|लून-पुनर्-जाताङ्कुर-केशयोश् च]] यादृशः, तादृश एवाभेद-व्यपदेशो गौण एव भवति ॥
+
+एवं च —
+
+> इतश् च स एवोत्तिष्ठति, [[यत्करणमतीते|यत् कारणम् अतीते]] ऽहन्य् अहम् अदो ऽद्राक्षम् इति पूर्वानुभूतस्य पश्चात् स्मरणम् अन्यस्योत्थानेनोप[[P32]]पद्यते ।  
+> न ह्य् अन्यद् दृष्टम् अन्यो ऽनुस्मर्तुम् अर्हति ।  
+> सो ऽहम् अस्मीति चात्मानुस्मरणम् आत्मान्तरोत्थाने [[नात्रकल्पते|नावकल्पते]]
+
+*दृष्टि-सृष्टि-पक्षे "[[तरह व्याघ्रोत्रा|त इह व्याघ्रो वा]]" इत्य्-आद्य्-अनुपपत्तिः, "[[पुत्र्य|पुर-त्रये]] क्रीडति" इति (कै. उ.) न पर-सम्मतार्थो युक्तः*
+
+इति (शं.) [[भाध्योक्ता-|भाष्योक्तार्थः]] सर्वो ऽमुख्य एव भवेत् ।  
+[[एवमुख्यार्थस्सूत्रकृतो|एवम् अमुख्यार्थः सूत्र-कृतो]] न विवक्षितः ।  
+इदं सूत्रं दृष्टि-सृष्टि-पक्षं विघटयति ।
+
+> तद् यथा [[हिरण्यनिधि|हिरण्य-निधिं]] निहितम् अक्षेत्रज्ञा उपर्य्-उपरि सञ्चरन्तो न विन्देयुः एवम् एवेमास् सर्वाः प्रजा अहरहर् गच्छन्त्यः एतं ब्रह्म-लोकं न विन्दन्ति
+
+"सति संपद्य न विदुर् असति संपद्यामहे इति" इत्य् अत्र सुषुप्ति-कालावच्छिन्नानां बहूनां जीवानां प्रतिपादनेन एक-जीव-वादः [[ऐतछतिविरुद्धः|एतच्-छ्रुति-विरुद्धः]] ।
+
+> "अहरहर् गच्छन्त्यः एतं ब्रह्म-लोकं न विन्दन्ति" इत्य् अत्र गमन-वेदन-विरहयोः समान-कालिकत्व-प्रतीत्या "मुखं व्यादाय स्वपिति" इत्य्-आदिवत् पूर्व-कालाविवक्षया "संपद्य" इति निर्देशः ।  
+> "सति संपन्नाः" इत्य् अनभिधाय "सति संपत्स्यामहे" [[इत्युक्तत्या|इत्य् उक्त्या]] अयम् अर्थस् सूच्यते ।  
+> अत्र वेत्तृत्वाभावस् तु स्मर्तृत्वाभाव-रूपो मनो-ऽवच्छिन्नता-काल एव साक्षिणस् तद्-उक्तिः
+
+इति लघु-चन्द्रिकोक्तिः ।  
+विदि-धातु-समभिव्याहृत-नञो वेदन-सामान्याभाव-[[त्रेोषकत्वस्य|बोधकत्वस्य]] व्युत्पत्ति-सिद्धतया,  
+तद्-विरोधेन स्मरण-मूल-ज्ञान-विरहम् [[अन मिधाय|अनभिधाय]],  
+स्मरणाभाव-तात्पर्येण विदि-धात्व्-अर्थ-[[सङ्काचस्यायोगेन|सङ्कोचस्यायोगेन]],  
+सुषुप्ति-कालाभिप्रायेण प्रवृत्तायाः [[श्रुतः|श्रुतेर्]] जागर-कालाभिप्रायकत्व-[[कल्पनस्यासन- तत्वेन|कल्पनस्यासङ्गतत्वेन]] चाभिनिवेश-मूलैव ॥
+
+"[[तह व्य. घोवा-|त इह व्याघ्रो वा]] - यद् यद् [[भवन्ति|भवति]] तदा भवन्ति" — "स एव तु - शब्द-विधिभ्यः" इति सूत्रस्थ-शब्द-शब्द-विवक्षित-श्रुतौ सुषुप्तेः पूर्वं प्रबोधे ये ये [[स्वशाता|स्व-ज्ञाता]] अन्य-ज्ञाता वा व्याघ्रादयो ऽभवन्, सुषुप्त्य्-उत्तरं [[तेंत|ते ते]] भवन्तीत्य् अर्थेन  
+मरणोत्तर-जन्म-काले ऽनुभव-[[पथम- न्वारुदन|पथम् अन्वारुहन्]] "यो ऽयं व्याघ्रः पूर्वम् इदानीम् अपि स एवे"ति प्रत्यभिज्ञा-प्रत्ययेन सुषुप्तौ देहादेर् लयस्य [[दृष्टिसृष्टेश्वासम्भवो|दृष्टि-सृष्टेश् चासम्भवो]] बोध्यते ।  
+अत्र "यद् यद् भवति तदा भवन्ति" इति सामान्य-निर्देशस्य तच्-छब्दे वीप्सा-विरहस्य च पर्यालोचनायां बहु-पुरुष-प्रत्यभिज्ञा-विषय एक एवेति विवक्षितम् इति प्रतीयते ।  
+सुषुप्ति-काले [[तद्देद्रष्टां|तद्-देह-द्रष्टॄणां]] पार्श्व-स्थानां प्रत्यभिज्ञा-विषयस् [[तन्प्रत्यभिज्ञाविषयश्चकएव|तत्-प्रत्यभिज्ञा-विषयश् चैक एव]] ।  
+सुषुप्ति-काले [[तद्देहोच्छ्वासादिदर्शनस्य|तद्-देहोच्छ्वासादि-दर्शनस्य]] भ्रमत्व-कल्पनस्यायुक्ततया देहादेः स्व-कारणे लय-कल्पनासम्भवात् ।  
+"यो ऽयं त्वया ज्ञातस् त एव मया ज्ञात" इति प्रत्यभिज्ञा-विरोधेन दृष्टि-भेदेन सृष्टि-भेद-कल्पनस्यानुचितत्वात्,  
+[[प्रतिभारुकालातिरिक्तकाल|प्रतिभास-कालातिरिक्त-काले]] [[अर्थसच्चा- नभ्युपगमे|अर्थ-सत्त्वानभ्युपगमे]] [[सुतेन|सुप्तेन]] सुषुप्ति-काले ज्ञातस्यासत्त्वेन पार्श्व-स्थेन सुषुप्ति-काले ऽपि ज्ञातेनैक्यासम्भवात् ॥
+
+
+## कैवल्योपनिषदि सृष्टि-प्रळयादि-विचारः
+
+कैवल्योपनिषदि —
+
+> [[स्त्रयन्नपानादिविचित्रभोगः|स्त्र्य्-अन्न-पानादि-विचित्र-भोगः]] स एव जाग्रत् परितृप्तिम् एति ।  
+> स्वप्ने ऽपि [[जीवरसुखदुःखभोक्ता|जीवस् सुख-दुःख-भोक्ता]] [[स्वम:- यया|स्व-मायया]] कल्पित-विश्व-लोके ॥  
+> सुषुप्ति-काले [[सकले विलीन|सकले विलीने]] तमो-ऽभिभूतस् सुख-रूपम् एति ।  
+> पुनश् च जन्मान्तर-कर्म-भोगात् स एव जीवस् स्वपिति प्रबुद्धः ॥  
+> पुर-त्रये क्रीडति यश् च जीवस् ततस् तु जातं सकलं विचित्रम् ॥  
+> आधारम् आनन्दम् [[अरूण्डबोधं|अखण्ड-बोधं]] [[यस्मिन्ल्यं|यस्मिन् लयं]] याति पुर-त्रयं च ॥ (१२.१३.१४)
+
+इति श्रूयते ।  
+अत्र सुषुप्ति-काल इत्यतः पूर्व-भोग-प्रतिपादनेन "सुषुप्ति-काले [[सकल बि- लीने|सकले विलीने]]" इत्य् अत्र जाग्रत्-स्वप्न-कालिक-भोग-लय एव विवक्षितः ।  
+प्राग्-उदाहृत-श्रुतिषु जाग्रत्-स्वप्न-कालिक-ज्ञान-लयः प्रतिपादितः ।  
+तत एव भोग-लयो ऽपि [[सिद्धयति|सिध्यति]] ।  
+अत्र "तमो-ऽभिभूत" इत्य् अनेन ज्ञान-भोग-विरहस् तमो-ऽभिभव-निबन्धन इत्य् उक्तं भवति ।  
+"सुखम् अहम् अस्वाप्सम्" इति परामर्शे अहमर्थ-[[मुत्रस्यैव|??]] प्रतीतेः,  
+"सुख-रूपम् एति" इति जीव-स्वरूप-सुखम् अनुभवतीत्य् अर्थकम् ।  
+अत एव "चिन्मात्रो ऽहं सदाशिवः" इति वक्ष्यमाणम् उपपद्यते ।
+
+"पुनश् च जन्मान्तर-कर्म-योगात् स एव जीवः स्वपिति प्रबुद्धः । पुर-त्रये क्रीडति यश् च जीवः" इत्य् अन्तम् एक-वाक्यम् ।  
+"ततस् तु जातं विचित्रम्" इत्य्-आदिकम् एक-वाक्यम् ।  
+सुषुप्तौ जीवाधार-[[भूत|भूतं]] यत् पुर-त्रयं तद्, "[[यस्मिलय|यस्मिन् लयं]] याति पुर-त्रयं च" इति च-शब्देन [[सर्वविश्वच|सर्व-विश्वं च]] यत्र लयं याति ततस् सकलं विचित्रं जगज् जातम् इत्य् अन्वयः ।  
+अतो ऽत्र परमात्मन एव सृष्टि-लयादि-हेतुत्वं प्रतिपिपादयिषितम् इति प्रतीयते ।
+
+अत्र पूर्वं "[[यथाचिरात्सर्वपापं|यथा ऽचिरात् सर्व-पापं]] व्यपोह्य परात् परं पुरुषं याति विद्वान्" इत्य् उपक्रमः —
+
+> न कर्मणा न [[यजया|प्रजया]] धनेन त्यागेनैके ऽमृतत्वम् आनशुः ।  
+> तं ब्रह्म-लोके तु परान्त-काले परामृतास् परिमुच्यन्ति सर्वे
+
+इत्य् अनन्तरं श्रूयते ।  
+अत्र सर्व-पापहति-पूर्वकं परमात्म-प्राप्तिर् एव मोक्षः ।  
+स च बहूनां जीवानां न त्व् एकस्य ।  
+सो ऽपि "परामृतात्" इत्य् अनेन परमात्म-हेतुक इत्य् अर्थः ॥
+
+[[P33]]
+*सुषुप्त्य्-अनन्तरं सृष्ट्य्-उक्तिर् अन्यार्था, प्रतर्दन-विद्यायाम् उपासन-विधौ न को ऽपि दोषः*
+
+तद्-उत्तरं —
+
+> ध्यात्वा मुनिर् गच्छति - समस्त-साक्षिं तमसः परस्तात् ॥ (कै. उ. १.७)  
+> सर्व-भूत-स्थम् आत्मानं सर्व-भूतानि चात्मनि ।  
+> संपश्यन् ब्रह्म परमं याति नान्येन हेतुना ॥ (१०)
+
+इत्य् उक्तार्थः —
+
+> वेदैर् अनेकैर् अहम् एव वेद्यो वेदान्त-कृद् वेद-विद् [[एवच्चाहम्|एव चाहम्]] ॥  
+> एवं विदित्वा परमात्म-रूपं गुहा-शयं निष्कलम् अद्वितीयम् ।  
+> समस्त-साक्षिं सद्-असद्-विहीनं प्रयाति शुद्धं परमात्म-रूपम् ॥ (२२)
+
+इत्य् उत्तरत्र विशदी-कृतः ।  
+अत्र —
+
+> सर्वस्य चाहं हृदि सन्निविष्टो मत्तस् स्मृतिर् [[नान्यमपोहनं|ज्ञानम् अपोहनं]] च ।  
+> वेदैश् च सर्वैर् अहम् एव वेद्यः
+
+इत्य्-आदि-गीता-वचनान्य् उपबृंहणानि ।  
+अतः परोदाहृत-श्रुतयः सुषुप्त्य्-अनन्तरं प्रबोधे जीवस्य सर्व-स्रष्टृत्वं न प्रतिपादयन्तीति सिद्धम् ।
+
+अन्तर्यामिणि सुषुप्तौ लयस्य प्रतिपादनेन, अन्तर्यामित्वस्य प्रळयानन्तर-सृष्टि-सम-कालिकत्वेन सुषुप्ति-प्रबोध-काल-व्यतिरिक्त-कालिक-प्रळय-सृष्टि-हेतु-[[भूतान्तर्याभ्यभेदन|भूतान्तर्याम्य्-अभेदेन]] कैवल्योपनिषदि सृष्टि-प्रतिपादनं सङ्गतम् ।  
+बृहदारण्यके "व्युच्चरन्ती"त्य् एवोक्तम् । तावन्-मात्रेण सृष्टिर् अपि नैव [[सिद्धयति|सिध्यति]] ।  
+इत्थम् उक्तिस् तु सुषुप्ति-कालानन्तर-प्रबोधस्य प्रळयानन्तर-कालिक-सृष्टेः [[करूप्यत्रोधनतात्पर्येण|ऐकरूप्य-बोधन-तात्पर्येण]] ।  
+सुषुप्तौ करण-व्यापार-विरहस्य श्रुति-सिद्धतया ज्ञान-सङ्कोचः प्रबोधे ज्ञान-विकासश् च यथा, तथैव प्रळय-सृष्ट्योर् ज्ञान-सङ्कोच-विकासौ ।  
+एवं च जीवस्य ज्ञान-(धर्म-भूत)-[[सोच|सङ्कोच]]-विकास-निबन्धनैव सृष्टि-कर्मता, न त्व् अचेतनवत् स्वरूप-परिणामेन ।  
+अयम् अर्थः "[[यथा सुदीसत्याव- कात्|यथा सुदीप्तात् पावकात्]]" (मु.) "यथा ऽग्नेः" ([[वृ|बृ.]]) इति श्रुति-द्वयैकरस्येन श्रुति-तात्पर्य-विषय इति निर्मत्सराणां विदुषां स्फुटम् ॥
+
+## "अन्यार्थं तु जैमिनिः" इति सूत्रे न्याय-रक्षामणि-मत-पर्यालोचनम्
+
+"[[अन्यार्थे|अन्यार्थं]] तु जैमिनिः" इति सूत्रे अन्य-पदं जीवान्य-पर-ब्रह्म-परम्, तद्-बोधनार्थम् इत्य् अर्थः ।  
+"[[सुषुप्तयुत्क्रान्त्यभिदेन|सुषुप्त्य्-उत्क्रान्त्योर् भेदेन]]" "[[तद- मावो|तद्-अभावो]] नाडीषु तच्-छ्रुतेर् आत्मनि च" इत्य्-आदि-सूत्रानुसारेण व्यासस्येत्थम् एवाशयः ।  
+"जीव-मुख्य-प्राण-लिङ्गात्" इति पूर्व-सूत्रे "जीव-मुख्य-प्राण-लिङ्गान् नेति चेन् नोपासा-त्रैविध्यात्" इत्य्-आदीन्द्र-प्राणाधिकरण-सूत्रोक्तं व्याख्यानं विवक्षितम् इति परेषाम् अपि संमतम् ।  
+तत्रोपासा-त्रैविध्याद् इत्य् अत्र "त्रैविध्य-प्रसङ्गाद्" इत्य् अर्थः प्रथमं [[परै (शं. मा ) रुक्तः|परैः (शं. भा.) उक्तः]] ।  
+अनन्तरम् — "अथवा 'उपासा-त्रैविध्यात्' त्रि-विधम् इह ब्रह्मोपासनं विवक्षितम्, प्राण-धर्मेण प्रज्ञा-धर्मेण स्व-धर्मेण च" इति वृत्तिकार-सम्मतार्थो ऽभिहितः ।  
+अयम् एवार्थो युक्तः सूत्र-कृद्-अभिप्रेतश् च, उपासा-त्रैविध्य-प्रसङ्गाद् इत्य् अर्थ-वर्णनस्य सूत्र-कृद्-अनभिमतत्वस्य स्फुटत्वात् ॥
+
+यद्य् अप्य् अस्मिन् पक्षे [[न्यायरक्षामणी|न्याय-रक्षामणौ]] —
+
+> [[नेहोपासाश्रयं|नेहोपासा-त्रयं]] विधीयते ।  
+> [[किंस्त्वेकमेवोपासनं|किं त्व् एकम् एवोपासनं]] ब्रह्मणो [[रुपत्रयविशेषितं|रूप-त्रय-विशेषितं]] "तं माम् आयुरमृतम् इत्य् उपास्व" इत्य् अनेन विधीयते ।  
+> तत्र "माम्" इति जीव-विशिष्टतोक्ता, "आयुर्" इति प्राण-विशिष्टता, "अमृतम्" इति स्व-रूपम् उक्तम् इति ।  
+> तावता इन्द्र-मुख्य-प्राण-विशिष्ट-ब्रह्मोपासना-लाभे ऽपि, इन्द्रस्य "तं माम्" इति विशेषणेन पूर्वोक्त-त्वाष्ट्र-हननादि-गुणकत्व-[[लामेऽपि|लाभे ऽपि]], वक्तृत्व-घ्रातृत्व-रूप-[[वच्च|??]]-श्रोतृत्वादि-गुणकत्वस्य वक्ष्यमाणस्यालाभात् ।  
+> प्राणस्यायुष्ट्व-गुणकत्व-लाभे ऽपि इन्द्रिय-[[नि- श्रेयसहेतुत्वशरीरोत्थापकत्वादिगुणकत्वस्य|निःश्रेयस-हेतुत्व-शरीरोत्थापकत्वादि-गुणकत्वस्य]] वक्ष्यमाणस्यालाभाच् च ।  
+> तत्-तद्-गुण-विशिष्टेन्द्र-प्राण-विशेषित-ब्रह्मोपासन-सिद्धये "वक्तारं विद्याद्" इत्य्-आदिषु "एतद् एवोक्थम् उपासीत" इत्य् अत्र च विध्य्-अन्तराणां स्वीकर्तव्यत्वेन वाक्य-भेदादि-[[दोषान तिलङ्घनात्|दोषानतिलङ्घनात्]] ।  
+> [[नवानिहोत्रवाक्येन|न वाग्निहोत्र-वाक्येन]] दध्यादि-वाक्यानाम् इव "[[तमामायुरमृत|तं माम् आयुरमृतम्]]" इति वाक्येन "[[एतदेचोक्थम्|एतद् एवोक्थम्]]" इत्य्-आदि-वाक्यानां गुण-विधायकतया वाक्यैकवाक्यत्वेन एक-वाक्यता-[[निर्वाहोऽस्थितिवाच्यम्|निर्वाहो ऽस्तीति वाच्यम्]];  
+> तथा ऽपि ब्रह्म-स्वरूपोपासन-विधेः "तं माम् आयुरमृतम्" इत्य्-आदाव् अलाभेन "[[समव्यात्मेति|स म आत्मेति]] विद्यात्" इत्य् अत्रैव तद्-विधेस् स्वीकर्तव्यत्वात् ।  
+> न हि "अमृतम्" इत्य् अनेन [[तल्लामः|तल्-लाभः]], "प्राणो वा आयुः प्राण एवामृतम्" इत्य् अनेन वाक्य-शेषेणायुष्यस्यैव अमृतत्वस्यापि प्राण-विशेषणी-करणात् ।  
+> तस्माद् एक-वाक्यताऽनुरोधात् [[शेयापरमेवेदं|ज्ञेय-परम् एवेदं]] प्रकरणं न जीव-मुख्य-प्राणोपासना-विधि-गर्भं, [[तत्तद्वणविशिष्टजीव|तत्-तद्-गुण-विशिष्ट-जीव]]-मुख्य-प्राण-विशेषित-ब्रह्मोपासन-[[विधिगमे|विधि-गर्भं]] वा
+
+इत्य् अप्पय्य-दीक्षितैर् उक्तम् ॥
+
+तथा ऽपीन्द्र-प्राणाधिकरणे सूत्र-त्रयानन्तरं "जीव-मुख्य-प्राण-लिङ्गात्" इति सूत्रम् ।  
+एवं सूत्र-क्रम-ज्ञानवताम् इदं दूषणम् अभिनिवेश-मूलकम् इति स्पष्टं भवति ।  
+"प्राणस् तथाऽनुगमात्" इति प्रथम-सूत्रे पर-ब्रह्मासाधारणैर् [[धर्मः|धर्मैर्]] उपक्रम-प्रभृत्य्-उपसंहार-पर्यन्त-वाक्य-[[प्रतिपायैः|प्रतिपाद्यैर्]] जीवे ऽघटमानैः परं ब्रह्मैवात्र प्रतिपिपादयिषितम् इति निरूपितम् ।  
+अत्र तथेति निर्देशेन थाट्-प्रत्ययस्य प्रकार-वाचि[[P34]]तया निर्विशेष-विवक्षा न संभवतीति सूचितम् ।
+
+*"अध्यात्म-सम्बन्ध-भूमा" इति निर्विशेष-व्युदासः, "आत्मेत्य् एवोपासीत" इत्य् अत्रोपासन-विधिः*
+
+अनन्तरं "न [[वक्तुरास्मोपदेशादितिचेदध्यात्म|वक्तुर् आत्मोपदेशाद् इति चेद् अध्यात्म]]-सम्बन्ध-भूमा ह्य् अस्मिन्" इति सूत्रम् ।  
+"वक्तुर् आत्मोपदेशात्" इत्य् अत्र वक्तृ-शब्देन आत्म-शब्देन च "[[समआत्मा|स म आत्मा]]" इत्य् [[अन्तिभवाक्यमत्र|अन्तिम-वाक्यम्]] अत्र विवक्षितम् इति प्रतीयते ।  
+वक्ता उच्चारयिता अहमर्थ इति लोके प्रमितम् ।  
+अत्र पूर्व-पक्षे आत्मन्-शब्दो मृद्-आत्मको घट इतिवत् स्वरूप-परः ।  
+इत्थं च "आत्मा" इत्य् अत्र "माम् एव विजानीहि तं माम् आयुरमृतम् इत्य् उपास्व" इत्य् उपक्रमे वक्ता य इन्द्रः स एव प्रतिपिपादयिषित इति पूर्व-पक्षिण आशयः ।  
+अत्र वक्तुर् इन्द्रस्य रूप-द्वयं सोपाधिकं निरुपाधिकं च ।  
+सिद्धान्त-पर्यालोचनायां सोपाधिकस्य निरुपाधिकस्य चात्र श्रुति-तात्पर्य-[[विषयतया|विषयता]] नास्तीति प्रतीयते ।  
+अत्र [[संबन्धत्रहुत्वं|संबन्ध-बहुत्वं]] सिद्धान्ते पूर्व-पक्षि-संमतेन्द्र-[[व्यावर्तक वेनोक्तम्|व्यावर्तकत्वेनोक्तम्]] ।  
+सम्बन्ध-बहुत्व-कथनेन "[[समआत्मेति|स म आत्मेति]] विद्यात्" इति वाक्ये ऽपि इन्द्र-सम्बन्ध्य् एव विवक्षितो न त्व् इन्द्र इत्याशयो निर्मत्सराणां स्फुटं प्रतीयते ।  
+एतेन सोपाधिकस्य निरुपाधिकस्य च व्युदासः ॥
+
+एवं "[[समआत्मा|स म आत्मा]]" इत्य् अत्र सिद्धान्त-[[प्रक्रियाया|प्रक्रिया या]] सैव "[[सतआत्माऽन्तर्याम्यमृतः|स त आत्मा ऽन्तर्याम्य् अमृतः]]" "एष त आत्मा" इति बहुधा ऽभ्यस्तान्तर्यामि-ब्राह्मण-वाक्येष्व् अपि योजनीयेति स्फुटम् ।  
+इदं च वाक्य-द्वयं "तत् त्वम् असि" इति वाक्य-सम-शीलतया उभय-व्यपदेशाधिकरणे [[उपदेशसहस्रयां|उपदेश-साहस्र्यां]] च शङ्कराचार्यैर् उदाहृतम् ।  
+"ऐतदात्म्यम् इदं सर्वम्" [[इनि|इति]] [[पूर्ववाक्योकार्थ|पूर्व-वाक्योक्तार्थ]] एव "[[तत्वमसि|तत् त्वम् असि]]" इत्य् अत्र उपसंहृत इति विवक्षितम् इत्य् अनेनैव निर्णीतं भवति ।  
+"[[शास्त्रदृष्टया|शास्त्र-दृष्ट्या]] तु" इत्य् अनन्तर-सूत्रे "तद् आत्मानम् एवावेत्" इति आत्म-शब्द-घटित-शास्त्रम् एव विवक्षितम् ।  
+एवम् एतत्-सूत्रानन्तरं "जीव-मुख्य-प्राण-लिङ्गान् नेति चेन् नोपासा-त्रैविध्यात्" इति सूत्र-विन्यासेन "आत्मेत्य् एवोपासीत" "आत्मानम् एव लोकम् उपासीत" इत्य् उपासना-प्रकरणस्थम् एव तद्-वाक्यं विवक्षितम् इत्य् अपि सूच्यते ।  
+"न स वेद [[अकृ- लोह्येष|अकृत्स्नो ह्य् एष]] आत्मेत्य् एवोपासीत" (बृ. ३.४.७) इत्य् अत्र वेदनम् उपासन-रूपम् एव ।  
+अयम् अर्थो "वेदनम् उपासनं स्यात् तद्-विषये श्रवणात्" इति वाक्य-कारेण निर्णीतः ॥
+
+उक्तं च शङ्कराचार्यैर् अप्य् उपनिषद्-भाष्ये (बृ.) पूर्व-पक्षे —
+
+> अपूर्व-विधिस् स्यात् ज्ञानोपासनयोर् एकत्वे सति [[अप्राप्त वात्|अप्राप्तत्वात्]] ।  
+> "न स वेद" इति विज्ञानं प्रस्तुत्य "आत्मेत्य् एवोपासीत" इत्य् अभिधानात् [[वेदोपासानशब्दयोरेकार्थताऽवगम्यते|वेदोपासन-शब्दयोर् एकार्थता ऽवगम्यते]] ।  
+> "[[अनेन होतत्सर्वं|अनेन ह्य् एतत् सर्वं]] वेद" "आत्मानम् [[एवावैत्|एवावेत्]]" इत्य्-आदि-श्रुतिभ्यश् च विज्ञानम् उपासनं, तस्य चाप्राप्तत्वाद् विध्य्-अर्हत्वम् ।  
+> [[नन्व स्वरूपान्वाख्याने|न च स्वरूपान्वाख्याने]] पुरुष-प्रवृत्तिर् उपपद्यते, तस्माद् अपूर्व-विधिर् एवायं, कर्म-विधि-[[सामान्याश्च|सामान्याच् च]] ।  
+> "यथा यजेत जुहुयात्" इत्य्-आदयः कर्म-विधयः । न तैर् अस्य "[[आत्मेत्येवापासीत|आत्मेत्य् एवोपासीत]]" "आत्मा वा ऽरे द्रष्टव्यः" इत्य्-आद्यात्मोपासन-विधेर् विशेषो ऽवगम्यते ।  
+> मानस-क्रियात्वाच् च विज्ञानस्य ।  
+> यथा "यस्यै देवतायै हविर् गृहीतं स्यात् तां मनसा ध्यायेद् वषट्-करिष्यन्" इत्य्-आद्या मानसी क्रिया विधीयते, तथा "[[आत्मेयेवो- पासीत|आत्मेत्य् एवोपासीत]]" "मन्तव्यो निदिध्यासितव्यः" इत्य्-आद्या क्रियैव विधीयते ज्ञानात्मिका ।  
+> तथा अवोचाम [[वेदोपासन शब्द येोरे- कार्थत्वमिति|वेदोपासन-शब्दयोर् एकार्थत्वम् इति]]
+
+इति ।  
+अनन्तरम् अपि "विज्ञाय प्रज्ञां कुर्वीत" इत्य्-[[आदी|आदौ]] "[[अपरतु|अपरे तु]] वर्णयन्ति" इत्य्-आदिना नियम-विधि-पक्षो ऽपि तत्र निरूपितः ॥
+
+## "आवृत्तिर् असकृद् उपदेशात्" इति सूत्रे सद्-विद्यायाम् उपासना-रूपत्व-निर्णयः
+
+"आवृत्तिर् असकृद् उपदेशात्" इति सूत्रे शङ्कराचार्यैः "तत् त्वम् असि" इति नवकृत्वः आवृत्तिर् विवक्षिता ।  
+[[सद्विधायामा- वृत्तिः|सद्-विद्यायाम् आवृत्तिर्]] मन्दाधिकारि-विषयैवेति [[विद्युपास्योर्व्यतिकरेणोपक्रमोपसंहारदर्शनमपि|विद्य्-उपास्योर् व्यतिकरेणोपक्रमोपसंहार-दर्शनम् अपि]] वेदनस्योपासन-रूपता-गमकम् इति चार्थो निरूपितः ।  
+एवं च [[विद्युपास्तिप्रयोगः|विद्य्-उपास्ति-प्रयोगो]] यत्र यत्र तत्र तत्र वेदनम् उपासनम् इत्य् एव ततस् [[सिद्धयति|सिध्यति]] ।  
+इत्थं च "आत्मेत्य् एवोपासीत" इति तत्-प्रकरणे ऽपि वेदनम् उपासनम् इत्य् एव स्वीकार्यं तैर् अपि ।  
+सूत्रे सद्-विद्यायाम् आवृत्तिर् विवक्षितेति निरूपयतां परेषाम् अनावृत्त-ज्ञान-निर्धारण-पर-सूत्रान्तर-विरहे ऽपि एतत्-सूत्रार्थस्य मन्दाधिकारि-विषयत्व-कथनं कथं घटते ?
+
+किं च "आचार्यवान् [[पुषो|पुरुषो]] वेद तस्य तावद् एव चिरं यावन् न विमोक्ष्ये अथ संपत्स्ये" ([[घा.६.|छां. ६.]]१४.२) इति वाक्यं "तत् त्वम् असि" इत्यतः पूर्वं श्रूयते ।  
+अत्रैव विदि-धातुः प्रयुक्तः ।  
+सद्-विद्यायां "तस्य तावद् एव चिरम्" इत्य् अत्र प्रारब्ध-कर्मानुभव-पर्यन्तं मोक्षस्य [[विलंगः|विलम्बः]] परैर् अप्य् अङ्गीक्रियते ।  
+एवं
+
+[[P35]]
+*सद्-विद्या उपासनम् एव, "अन्तर्गुणा" (सं. शा.) इति श्लोक-व्याख्याऽनुवादः, तत्-पर्यालोचनं च*
+
+"आचार्यवान् पुरुषो वेद" इत्य् अत्रोक्तं वेदनं प्रारब्ध-कर्म-क्षय-कालिकं [[मुक्ति हेतुरित्यर्थ:|मुक्ति-हेतुर् इत्य् अर्थः]] अकामेनापि स्वीकरणीयः ।  
+विद्याया उपक्रमस् तदैवेति न शपथः कर्तुं शक्यत इत्य् उपक्रमः पूर्वं सर्वैर् अप्य् एषितव्यः ।  
+एवं-स्थिते विद्योपक्रमानन्तरं प्रारब्ध-कर्म-[[क्षयात्पूर्वे|क्षयात् पूर्वं]] विद्या-विच्छेदक-साधकं न किंचित् पश्यामः ।  
+अतश् चोपक्रम-प्रभृति प्रारब्ध-कर्म-क्षय-पर्यन्तम् अनुवृत्ता विद्यैव मोक्ष-हेतुर् इत्य् अत्र विवक्षितम् ।  
+"[[प्रायणान्तमोङ्कारमभिध्यायीत|प्रयाणान्तम् ओङ्कारम् अभिध्यायीत]]" "[[आप्रयाणात्तत्रापिहि दृष्टत्|आ प्रयाणात् तत्रापि हि दृष्टम्]]" इति श्रुति-सूत्रयोस् तद्-विद्या-विषयत्वम् अपि नैव वारयितुं शक्यम् ।  
+अतश् च सद्-विद्या ऽप्य् [[उपासन रूपवति|उपासन-रूपेति]] "आचार्यवान् पुरुषो वेद" इति सन्दर्भे श्रुत्याशयः स्वरसतया प्रतीयते ।
+
+"वेदनम् उपासनं स्यात् तद्-विषये श्रवणाद्" इति वाक्ये "आचार्यवान् पुरुषो वेद" इति छान्दोग्य-वाक्यम् एव विवक्षितम् ।  
+इतर-श्रुति-वाक्यान्य् अपि अनेन न्यायेन उपासना-तात्पर्येण प्रवृत्तानीति वाक्य-काराशयः ।  
+"सद्-विद्या सगुण-विद्यैव न तु निर्गुण-विद्या" इति "[[युक्तं तद्गणकोपासनात्|युक्तं तद्-गुणकोपासनात्]]" इति वाक्ये वाक्य-कारः स्थापयति ।  
+अस्य च द्रमिड-भाष्यं —
+
+> यद्यपि [[सच्चित्तः|सचित्तो]] न [[निर्मुनदैवतं|निर्भुक्त-दैवतं]] गुण-गणं मनसा ऽनुधावेत् तथा ऽप्य् अन्तर्-गुणाम् एव देवतां भजते
+
+इति ॥
+
+
+## "अन्तर्गुणा" इति संक्षेपशारीरक-श्लोक-व्याख्या-पर्यालोचनम्
+
+अत्र सुरेश्वर-शिष्याः सर्वज्ञात्म-मुनयः —
+
+> अन्तर्-गुणा भगवती पर-देवतेति  
+> प्रत्यग्-गुणेति भगवान् अपि भाष्य-कारः ।  
+> आह स्म यत् तद् इह निर्गुण-वस्तु-वादे  
+> सङ्गच्छते न तु [[पुनस्तगुणात्मवादे|पुनस् सगुणात्म-वादे]] ॥
+
+इति वदन्ति । (सं. शा. ३.२२१)  
+[[श्लोकखायं|श्लोकश् चायं]] मधुसूदन-सरस्वतीभिः सावतरणम् एव व्याख्यातः —
+
+> ब्रह्मनन्दि-रचित-वाक्यानां सूत्र-रूपाणां भाष्य-कर्ता द्रमिडाचार्यो ऽप्य् अद्वय-ब्रह्मणः प्रत्यग्-अभेदो वाक्य-काराभिप्रेत इति कथयति स्म ।  
+> ततो व्यवसीयते ब्रह्मनन्दिनो विकार-वादो ऽनभिमत इत्याह — अन्तर्-गुणेति ।  
+> प्रत्यग्-गुणेति । गुण-शब्दः स्वरूप-परः, अन्या देवता पराग्-रूपाः, पर-देवता तु प्रत्यग्-आत्म-रूपा [[अपरोक्षचिदेकर साइत्यर्थः|अपरोक्ष-चिद्-एक-रसेत्य् अर्थः]] ।  
+> निर्गुण-वस्तु-वादे — विकारादि-समस्त-विशेष-रहितं परमार्थतः [[आत्मवस्विति|आत्म-वस्त्व् इति]] मते
+
+इति ।
+
+अयम् अर्थो वाक्य-द्रमिड-भाष्ययोर् न विवक्षितः ।  
+वाक्ये "[[तडु- णकोपासनात्|तद्-गुणकोपासनात्]]" इत्य् अत्र [[तच्छन्दतात्पर्ये|तच्-छब्द-तात्पर्यं]] भाष्य-कृता प्रकाशितम् ।  
+"अन्तर्-गुणाम् एव देवतां भजते" इत्य् अत्र दैवत-शब्दं विहाय देवता-शब्द-प्रयोगः "सेयं देवता" इति श्रुति-तात्पर्येण ।  
+तत्र "सा" इत्य् अनेन "तम् आदेशम् अप्राक्ष्यः" [[इत्यश्रादेशशब्दार्थः|इत्य् अत्रादेश-शब्दार्थः]] परामृश्यते ।  
+"इयम्" इत्य् अनेन "तद् ऐक्षत बहु स्यां प्रजायेय" इति पूर्व-वाक्ये तच्-छब्दार्थः ।  
+"बहु स्याम्" इति वाक्यं "सद् एव [[सोम्पे- दमग्र|सोम्येदम्]] अग्र आसीद् एकम् एव" इत्य् अत्र "एकम् एवे"त्य् एतत्-प्रतिकोटि-भूतम् ।  
+उभयत्रास्-धातुः ।  
+तत्र पूर्व-कालिकी प्रळयावस्था आसीद् इति, सृष्टि-कालिकी अनन्तरावस्था स्याम् इति, एकत्व-बहुत्वयोः कोटि-प्रतिकोटि-भावः ।  
+"तम् आदेशम् अप्राक्ष्यः" इति वाक्ये ऽप्य् अभेदः प्रतिपादितः ।  
+अत्र सर्वत्र [[धयैक्यमवस्थाभेद|द्रव्यैक्यम् अवस्था-भेद]] इति श्रुति-तात्पर्यं निर्णीयते ।
+
+"सेयं देवतैक्षत" इत्य् अत्र श्रुतौ [[देवता शब्दत्पर्येण|देवता-शब्द-तात्पर्येण]] देवता-शब्द-प्रयोगेण  
+तत्र "इयम्" इत्य् अनेन "बहु स्याम्" इति बहु-भवनम् ईक्षित्रीत्य् अर्थ-बोधनेन बहु-भेदोपपादनार्थं "सेयं देवते"त्य्-आदि वाक्यं प्रवृत्तम् इति निर्णीयते ।  
+तेन [[स्वपर्यन्तानामरूपव्याकरणं|स्व-पर्यन्त-नाम-रूप-व्याकरणं]] [[सिद्धयति|सिध्यति]] ।  
+"विकारो नामधेयम्" इति पूर्व-वाक्योक्त-[[विकारशन्दं|विकार-शब्दं]] विहाय रूप-शब्द-प्रयोगेण सङ्कोच-विकासात्मकः परिणामस् [[तदतिरिक्तपरिणाम|तद्-अतिरिक्त-परिणामश् च]] संगृहीतः ।  
+मृदः घट-शरावाद्य्-आत्मना परिणामस् [[तर्विवक्षिता|तत्र विवक्षितः]] ।  
+ब्रह्मणस् तत्-तद्-अन्तर्यामित्वात्मक-परिणाम इति ब्रह्मणो रूप-व्याकरणं (स्व-पर्यन्तं), तेन घट-शरावादि-शब्दानां स्व-पर्यन्त-नामत्वम् ।  
+"[[हरि रखिलाभिरुदीर्यते|हरिर् अखिलाभिर् उदीर्यते]] तथैकः" इति [[२३. पु.|वि. पु.]] उदाहृत-विष्णु-पुराण-वचनेन पराशरो ऽपीमम् अर्थम् अभिप्रैति ।
+
+"तत् त्वम् असि" इत्य् अत्र तद् इति [[नपुंसकालेानिर्देशेन|नपुंसक-लिङ्ग-निर्देशेन]] "तद् ऐक्षत" इत्य् अत्र बहु-भेदवद् अभेदो विवक्षित इति सूच्यते ।  
+"असी"त्य् अनेनापि "बहु स्याम्" इत्य् अत्रोक्त-रीतिर् एव विवक्षितेति सूचितम् ।  
+एवं च सद्-विद्यायां सृष्टि-नाम-रूप-व्याकरणौपयिक-गुणानां विवक्षितत्वेन अभेदस्याप्य् एतेनैव निर्वाहात् सद्-विद्या [[सगुणावद्यैव|सगुण-विद्यैव]] ।  
+[[यद्यापे|यद्यपि]] "[[सश्चित्त|सचित्त]]" इति वृत्ति-वाक्यं च वेदार्थ-संग्रहे विवृतम् ।  
+एवम् अर्थाङ्गीकार एव "परिणामस् तु [[स्या - द्दध्यादिवत्|स्याद् दध्यादिवत्]]" इति भास्कर-भाष्योदाहृत-वाक्य-कार-वचनं सङ्गच्छते ॥
+
+## ब्रह्मनन्दि-वाक्यस्य विवर्त-परत्व-खण्डनम्
+
+यद्यपि —
+
+> इयं चोपादान-परिणामादि-भाषा न विकाराभिप्रायेण, अपितु यथा सर्पस्योपादानं रज्जुः एवं ब्रह्म जगद्-उपादानं द्रष्टव्यं, न खलु नित्यस्य निष्कलस्य ब्रह्मणः सर्वात्मना एक-देशेन वा परिणामः संभवति
+
+इत्य् एतद्-भामती-विवरणे कल्प[[P36]]तरौ —
+
+> "[[भास्कर स्विह|भास्करस् त्व् इह]] बभ्राम, योनिर् इति परिणामाद् इति च सूत्र-निर्देशात् छान्दोग्य-वाक्य-कारेण [[ब्रह्मानन्दिना|ब्रह्मनन्दिना]] 'परिणामस् तु स्यात्' इत्य् [[अभिधानाश्च|अभिधानाच् च]] परिणाम-वादो वृद्ध-सम्मत इति तं प्रतिबोधयति '[[इयंवेति|इयं चेति]]' ।  
+> ब्रह्मनन्दिना हि 'नासतो निष्पाद्यत्वात्' 'प्रवृत्त्यानर्थक्यं तु [[सच्वाविशेषात्|सत्त्वाविशेषात्]]' इति सद्-असत्-पक्ष-प्रतिक्षेपेण पूर्व-पक्षम् आदर्श्य 'न संव्यवहार-मात्रत्वात्' इत्य् अनिर्वचनीयता सिद्धान्तिता ।  
+> अतः 'परिणामस् तु' इति मिथ्या-परिणामाभिप्रायं, [[सूत्रत्वेतदभिप्रायमेवेत्यर्थः|सूत्रं त्व् एतद्-अभिप्रायम् एवेत्य् अर्थः]]"
+
+इत्य् उक्तम् ॥
+
+*भा., क. त., छां. वाक्य-कृतः "उपादानत्वं न परिणामेन, किंतु विवर्तेन" इत्य् उक्तेः पर्यालोचनम्*
+
+तथा ऽपि "वाचाऽऽरम्भणम्" इति श्रुत्य्-अर्थ-निर्णयार्थम् उदाहृत-वाक्य-प्रवृत्तिर् इति निर्णीयते ।  
+"नासतो निष्पाद्यत्वात्" इत्य् अत्र असतः शश-विषाणादेर् उत्पत्त्य्-अभावाद् असत उत्पत्तिर् न संभवतीत्य् अर्थः ।  
+एतेन जगतस् तुच्छत्वम् अपाकृतम् ।
+
+"प्रवृत्त्यानर्थक्यं तु सत्त्वाविशेषात्" इत्य् अत्र कार्य-[[सत्वे|सत्त्वे]] कारण-सत्त्व-गताबाध्यत्व-(पारमार्थिकत्व)-रूप-विशेषाभावात् [[प्रवृत्थानर्थक्यम्|प्रवृत्त्यानर्थक्यम्]] ।  
+न हि जगतो ऽपारमार्थिकत्वे तद्-अर्थ-निर्माणे [[सर्वशस्य|सर्वज्ञस्य]], जीवानां पूर्व-काण्डोक्त-कर्मानुष्ठाने उत्तर-काण्डोक्त-मोक्ष-साधने च [[प्रवृत्ते|प्रवृत्तौ]] साफल्यं संभवति ।  
+प्रत्यक्षस्य सन्-मात्र-ग्राहित्वे ब्रह्म-व्यतिरिक्तस्य शुक्ति-रूप्य-तुल्यत्वेन शुक्ति-रूप्याहरण-तुल्यत्वाद् अस्या अपि [[प्रवृ तेरिति|प्रवृत्तेर् इति]] विवक्षितम् ।  
+परिणाम-वादे कार्य-कारणयोस् सर्वदा सत्त्वाविशेषात् कार्य-करणे [[प्रवृत्तिवैपल्यात्|प्रवृत्ति-वैफल्यात्]] इति चार्थ-द्वय-तात्पर्येणैव "सत्त्वात्" इत्य् [[अनभिघाय|अनभिधाय]] "सत्त्वाविशेषात्" इत्य् उक्तम् ।  
+एतेन जगतः शुक्ति-रूप्य-तुल्यत्व-प्रतिक्षेप-पूर्वकं परिणाम-वादे ऽपि प्रवृत्त्यानर्थक्यम् उक्तं भवति ।
+
+"न संव्यवहार-मात्रत्वात्" इत्य् अस्य न पूर्वोक्त-दोषो, ऽबाध्य-[[व्यवहारमात्रत्यादित्यर्थः|व्यवहार-मात्रत्वाद् इत्य् अर्थः]] ।  
+अत [[एक|एव]] "[[समित्यस्य|सम्]]" इत्य् अस्य सार्थक्यम् ।
+
+> इन्द्रियैर् उपलब्धं यत् तत् तत्त्वेन प्रदर्श्यते ।  
+> जातास् [[तत्वविदो|तत्त्व-विदो]] बालास् तत्त्व-ज्ञानेन [[फिफलम्|किं फलम्]] ॥  
+> उपाय-भूतं व्यवहार-सत्यम् उपेय-भूतं परमार्थ-सत्यम् ।
+
+इति बौद्ध-मत-कटाक्षेण जैनैः "मुख्यं सांव्यवहारिकं चे"ति [[प्रत्यक्षदविध्य-|प्रत्यक्ष-द्वैविध्य]]-कथनावसरे इन्द्रिय-जन्य-[[ज्ञान|ज्ञानं]] सांव्यवहारिक-पदेन निर्दिष्टम् ।  
+"समीचीनो ऽबाधितः प्रवृत्ति-निवृत्ति-लक्षणो व्यवहारः संव्यवहारः, स प्रयोजनम् अस्येति तद्-अर्थः" (प्र. क. मा. ६२) प्रभाचन्द्रेणोक्तः ।
+
+तद्-वत् "सम्" इत्य् अस्यार्थः — "[[असंव्यवहारमात्रत्वात्|न संव्यवहार-मात्रत्वात्]]" इत्य् अनेन कार्यस्य पूर्वं [[सत्वेऽपि|सत्त्वे ऽपि]] सृष्ट्य्-अर्थे प्रवृत्तिर् उपपद्यते ।  
+घट-शब्द-प्रयोग-जलाहरण-[[प्रवृत्यर्थं|प्रवृत्त्य्-अर्थं]] कुलालस्य घट-निर्माण-प्रवृत्तिवद् इत्य् उक्तं भवति ।  
+"नाम-रूपे व्याकरवाणि" इत्य् अत्र नाम-भेदो रूप-भेद-निबन्धन इत्य् अर्थस्य प्रतीत्या "वाचाऽऽरम्भणं विकारो नामधेयम्" इत्य् अत्रापि तस्यैव विवक्षितत्वेन रूप-भेदस्य प्रवृत्त्य्-अर्थताया अपि तत्राभिप्रेतत्वात् ।  
+"सम्" इत्य् अनेन जगतो [[व्याव- हारिक सत्यत्वाङ्गीकारेऽपि|व्यावहारिक-सत्यत्वाङ्गीकारे ऽपि]] ब्रह्मणस् "तद् ऐक्षत बहु स्यां प्रजायेय" इत्य्-आदि-श्रुति-सिद्ध-जगत्-सृष्ट्य्-अर्थ-[[प्रवृत्यनुपपत्तिः|प्रवृत्त्य्-अनुपपत्तिः]] ।  
+तथा सति दीर्घ-भ्रम-संपादनार्थैव [[प्रवृत्तिस्स्यात्|प्रवृत्तिस् स्यात्]] ।  
+"तद्-अनन्यत्व"-सूत्रात् परं "[[लोकवस्तु|लोकवत् तु]] लीला-कैवल्यम्" इति सूत्र-प्रणेतुर् व्यासस्य ब्रह्मणो जगत्-[[सृ- ष्टयर्थे|सृष्ट्य्-अर्थे]] प्रवृत्तिर् [[अत्राधितैवाभिमतेति|अबाधितैवाभिमतेति]] प्रतीयते ।  
+एवं च "वाचाऽऽरम्भणं विकारो नामधेयम्" इत्य्-आदि-छान्दोग्ये मिथ्यात्वं न विवक्षितम् इति तात्पर्येणैव "न संव्यवहार-मात्रत्वात्" इति वाक्यं प्रवृत्तम् इति सिद्धम् ॥
+
+### "वाचाऽऽरम्भणम्" इति श्रुतेर् आरम्भणाधिकरण-दिशाऽर्थः
+
+एवं वाक्य-तात्पर्यम् अभिसन्धाय —
+
+> आरभ्यते आलभ्यते स्पृश्यते इत्यारम्भणं, "कृत्य-ल्युटो बहुलम्" इति कर्मणि ल्युट् ।  
+> वाचा वाक्-पूर्वकेण व्यवहारेण हेतुनेत्य् अर्थः ।  
+> "घटेनोदकम् आहर" इत्य्-आदि-वाक्-पूर्वकोदकाहरणादि-व्यवहारः ।  
+> तस्य व्यवहारस्य सिद्धये तेनैव [[मृहूव्येण|मृद्-द्रव्येण]] [[पृथुबुभोदरत्वादिलक्षणो|पृथु-बुध्नोदरत्वादि-लक्षणो]] विकारः संस्थान-विशेषः, तत्-प्रयुक्तं [[प्व|च]] घट इत्य्-आदि नामधेयं स्पृश्यते ।  
+> उदकाहरणादि-विशेष-सिद्ध्य्-अर्थं [[मृद्द्द्द्रव्यमेव|मृद्-द्रव्यम् एव]] संस्थानान्तर-नामधेयान्तर-भाग् भवति
+
+इत्य् [[आरम्भणाधिकरण|आरम्भणाधिकरणे]] भगवता वक्ष्यते ।  
+(अत्र [[चन्द्रिको कदूषणानामलग्नकत्वं|चन्द्रिकोक्त-दूषणानाम् अलग्नकत्वं]] गूढार्थ-संग्रहे स्फुटम्)
+
+"वाचाऽऽरम्भणम्" इत्य् अस्य वाग्-आलम्बनम् इत्य् अर्थः परैर् उक्तः ।  
+सिद्धान्ते पर-मते च र-लयोर् अभेदस्याङ्गीकारे ऽपि भकारस्य णकारस्य च पर-मते ऽस्वारस्यम्; [[अथापि|तथापि]] मिथ्यार्थकत्वं नैव स्फुटम् ।  
+"सैव [[तदवस्य- स्यचोत्पत्तिः|तद्-अवस्थस्य चोत्पत्तिः]]" इति भाष्य-वाक्ये "वाचाऽऽरंभणम्" इत्य् अस्यान्यो ऽप्य् अर्थो ऽभिप्रेतः ।  
+आरंभणम् इत्य् अत्र भावे ल्युट्, आरंभणम् उत्पत्तिः, विकार इत्य् अत्रान्वेति, विकाराभिन्ना उत्पत्तिर् इत्य् अर्थः ।  
+घटादेः पूर्वं [[सत्वे|सत्त्वे]] "इदानीं घट उत्पद्यते, घटस्योत्पत्तिः" इति पूर्वं कुतो न व्यवहार इति शङ्का-वारणम् अनेन कृतं भवति ।  
+विकारांशे असत्-कार्यवाद इष्टः, द्रव्यांशे ऽसत्-कार्यवादस्यानभ्युपगमे
+
+[[P37]]
+*वाक्य-कृतः सं. शा. उक्त-रीत्या निर्गुणात्म-वादो नेष्टः, किंतु सगुणात्म-वाद एव*
+
+ऽपि अवस्थांशे ऽसत्-कार्यवादस्याभ्युपगमात् ।  
+अवस्थांशे ऽपि सत्-कार्यवादः, अभिव्यक्ति-निबन्धन एव व्यवहार इति वदतां [[सामथानां|सांख्यानां]] मतम् अभिव्यक्ति-पदार्थ-शोधनेन उत्तरत्र दूषयिष्यते ।  
+अतश् च विकार-रूपा उत्पत्तिः, घट-शरावादि-नामधेयं चोदकाहरणादि-व्यवहार-सिद्ध्य्-अर्थम् इति एतद्-वाक्यार्थः पर्यवसितः ।  
+एतेन "घट उत्पद्यत" इत्य् अत्र घट आद्य-क्षण-संबन्धि-विकाराश्रय इत्य् अर्थः पर्यवस्यतीति बोधितम् ।  
+अयम् अर्थः [[सर्वार्थसिद्धयादाववसेयः|सर्वार्थ-सिद्ध्यादाव् अवसेयः]] ।  
+अतश् च "परिणामस् तु [[स्यादध्यादिवत्|स्याद् दध्यादिवत्]]" इति भास्करोदाहृत-वाक्यस्य, "न संव्यवहार-मात्रत्वात्" इति वाक्यस्य [[संक्षेपशारिरककल्पतरुदाहृतस्य|संक्षेप-शारीरक-कल्पतरूदाहृतस्य]],  
+"आत्मेत्य् एव तु गृह्णीयात् सर्वस्य तन्-निष्पत्तेः" "युक्तं तद्-गुणकोपासनात्" इत्य्-आदीनां भगवद्-यामुन-मुनि-सूक्ति-सिद्ध-श्रीवत्साङ्कादि-भाष्योदाहृत-वाक्यानां च [[सामरस्य|सामरस्यं]] सिद्धम् ॥
+
+### संक्षेपशारीरक-भामत्य्-आदि-वचनानां निरवकाशत्वम्
+
+एतेन —
+
+> आत्रेय-वाक्यम् अपि [[संव्यवहारमा|संव्यवहार-मात्रं]] कार्यं समस्तम् इति नः कथयाम्बभूव ।  
+> सत्-कार्यवाद-विषयो न हि दोष-राशिर् माया-मये भवितुम् उत्सहते विरोधात् ॥ (सं. शा. ३.२१७)  
+> काणाद-दर्शन-समाश्रय-दोष-राशिर् दूरान् निरस्त इह संव्यवहार-मात्रे ।  
+> वेदान्त-भूमि-कुशलो मुनिर् [[अत्रिवंश्यतेनाह|अत्रि-वंश्यस् तेनाह]] कार्यम् इह संव्यवहार-मात्रम् ॥ २१८ ॥  
+> [[पूर्व|पूर्वं]] विकारम् उपवर्ण्य [[शनैरशनैस्तद्दृष्टिं|शनैः शनैस् तद्-दृष्टिं]] [[विसृज्यानिकटं|विसृज्य निकटं]] परिगृह्य तस्मात् ।  
+> [[सर्वे|सर्वं]] विकारम् अथ संव्यवहार-मात्रम् अद्वैतम् एव परिरक्ष्यति वाक्य-कारः ॥ २२० ॥
+
+इति संक्षेप-शारीरक-वचनानि निरवकाशानि ।
+
+"संव्यवहार-मात्रत्वात्" इत्य् अत्र "सम्" इति शब्देन —
+
+> न च मृदः शरावादयो भिद्यन्ते न चाभिन्ना न वा भिन्नाभिन्नाः किंच्व् अनिर्वचनीया एव ।  
+> यथाऽऽह श्रुतिः "मृत्तिकेत्य् एव सत्यम्" इति ।  
+> तस्माद् [[अद्वैतापक्रमात्|अद्वैतोपक्रमात्]] उपसंहाराच् च सर्व एव [[वदान्ताः|वेदान्ताः]] ऐकान्तिकाद्वैत-परास् सन्तः साक्षाद् एव क्वचिद् अद्वैतम् आहुः, क्वचिद् द्वैत-निषेधेन, [[कचिह्मोपादनत्वेन|क्वचिद् ब्रह्मोपादानत्वेन]] जगतः, एतावता ऽपि तावद् भेदो निषिद्धो भवति ।  
+> न तूपादानत्व-मात्रेण विकार-ग्रह [[आस्थयइति|आस्थेय]]
+
+इति भामत्य्-उक्तिर् अपि निरवकाशा ॥
+
+अत्र "परिणामस् तु स्याद् दध्यादिवत्" इति वाक्ये क्षीरस्य दधि-भावेन परिणामवद् ब्रह्मणः परिणाम इति स्फुटम् ।  
+अयम् अर्थः "[[उपसंहारदर्शनानेतिचेन्न|उपसंहार-दर्शनान् नेति चेन् न]] क्षीरवद् धि" इति सूत्रे विवक्षितः ।  
+"तद्-अनन्यत्वम्" इति सूत्रे पर-संमतार्थस्य विवक्षितत्वे "[[उपसंहारदर्शन । दिति|उपसंहार-दर्शनाद्]]" इति सूत्रम् असङ्गतम् एव स्यात् ।  
+तद्-अनन्तरं "कृत्स्न-प्रसक्तिर् निरवयवत्व-शब्द-कोपो वा" इति परिणाम-वादे पूर्व-पक्षे, "श्रुतेस् तु शब्द-मूलत्वात्" इति परिणाम-वाद एव समाधानम् उक्तम् ।  
+पर-संमतार्थ-विवक्षणे मिथ्यात्व-तात्पर्यक-शब्द एव प्रयुज्येत ।  
+[[निध्यापरिणामबोधकः|मिथ्या-परिणाम-बोधको]] न को ऽपि शब्दः सूत्रे, येन पूर्व-सूत्रोक्तस्य मिथ्यात्वं स्यात् ।  
+श्रुतिश् चान्तर्यामित्व-रूप-परिणामाभिप्रायेति [[प्रागव|प्राग् एव]] वाक्य-कार-वाक्यैर् निर्धारितम् ।  
+अत एव "आत्मनि चैवं [[विचित्राश्वाह|विचित्राश् च हि]]" इति सूत्रे विचित्र-शक्ति-प्रतिपादनं च स्वरसतस् [[सच्छते|सङ्गच्छते]] ।  
+एतेन "न च नित्यस्य निष्कळस्य" इति पूर्वोक्त-भामत्याक्षेपः सूत्र-कारैर् एव परिहृतः ॥
+
+### "संव्यवहार-मात्रत्वात्" इत्य् अस्य सत्य-प्रत्यभिज्ञा-परत्वम्
+
+"संव्यवहार-मात्रत्वात्" इत्य् अत्र "इदं घट-शरावादिकं [[पूर्वाह्न|पूर्वाह्णे]] मृत्तिकैवासीत्" इति प्रत्यक्ष-मूलक-व्यवहारस्याबाधितत्वम् अप्य् अर्थः ।  
+अयम् एवार्थो "मृत्तिकेत्य् एव सत्यम्" इत्य् अत्र विवक्षितः ।  
+अत एव इतीत्य् अस्य सार्थक्यं, सत्य-शब्द-तात्पर्यम् एव "सम्" इत्य् अत्र विवक्षितम् ।  
+क्षणिकत्व-निरासार्थं प्रत्यभिज्ञायाः प्रामाण्यं सर्वैर् अप्य् अङ्गीकर्तव्यम् ।  
+"[[अनुस्मृतेश्व|अनुस्मृतेश् च]]" (ब्र. सू. २.२.२५) इति सूत्रे प्रत्यभिज्ञा-प्रमाणेन उपलब्धुर् [[नित्यचं|नित्यत्वं]] साधितं परैर् अपि —
+
+> [[कथाहम दोऽद्राक्षमिदं|कथम् अहम् अदो ऽद्राक्षम् इदं]] पश्यामि इति च पूर्वोत्तर-दर्शिन्य् एकस्मिन्न् असति प्रत्ययस् स्यात् ।  
+> अपि च दर्शन-स्मरणयोः कर्तर्य् एकस्मिन् प्रत्यक्षः [[प्रत्यभिशाप्रत्ययः|प्रत्यभिज्ञा-प्रत्ययः]] सर्वस्य लोकस्य प्रसिद्धः "अहम् अदो [[द्राक्षमिदं|ऽद्राक्षम् इदं]] पश्यामि" इति;  
+> यदि हि तयोर् भिन्नः कर्ता स्यात् ततो ऽहं स्मराम्य् अद्राक्षीद् अन्य इति प्रतीयात्, न त्व् एवं [[प्रत्येतिकश्चित्|प्रत्येति कश्चित्]]
+
+इति ॥
+
+"[[6 सवतु|स एव तु]] कर्मानुस्मृति-शब्द-विधिभ्यः" इति सूत्रे ऽप्य् अनुस्मृत्या ऐक्यं साधितम् ।  
+"[[तरह व्याघ्रोवा|त इह व्याघ्रो वा]]" इति श्रुतिः सूत्र-घटक-शब्द-शब्दे विवक्षितेति परेषाम् अपि संमतम् ।  
+अत्र [[पस्संमतार्थो|पर-संमतार्थो]] न घटत इति पूर्वम् एव निरूपितम् ।  
+"[[नसंव्यवहारमात्र- त्यात्|न संव्यवहार-मात्रत्वात्]]" इत्य् अत्र "सम्" इत्य् अनेन मुख्यत्वस्य विवक्षिततया [[नायं व्यवहारो मुख्यः|नायं व्यवहारो ऽमुख्यः]] ।  
+अहमर्थानात्मत्व-वादि-पर-मते जीवस्य [[अवि- चकत्वेन|अविद्यकत्वेन]] मिथ्यात्वात्,  
+सृष्टि-दृष्टि-पक्षे ऽनादि-व्यतिरिक्त-विषये दृष्टि-सृष्टि-पक्षे च जीवे व्यावहारिक-[[सत्वाखीकारेऽपि|सत्त्वाङ्गीकारे ऽपि]]  
+प्रातीतिक-व्यावहारिक-[[सत्वयोरविशेषेणत्राध्यनिष्टत्वेन|सत्त्वयोर् अविशेषेण बाध्य-निष्ठत्वेन]] वैदिक-कर्मसु प्रवृत्तेर् आनर्थक्यम् एव इति "[[प्रवृत्स्यानर्थक्यंतु|प्रवृत्त्यानर्थक्यं तु]] सत्त्वाविशेषात्" इति
+
+[[P38]]
+*सद्-विद्यायाम् उपक्रम-प्रभृति परिणाम्य्-अभेद एव विवक्षितः, "अनेन जीवेन" इत्य् अत्र "अनेन" इत्य् अस्य तात्पर्यम्*
+
+
+## सद्-विद्यायां परिणाम-निरूपणम्
+
+पूर्व-पक्षे "न संव्यवहार-मात्रत्वात्" इत्यत्र [[अवाध्य|अबाध्य]]-मृद्-अभेद-प्रत्यभिज्ञा-प्रत्यक्ष-व्यवहारस्य विवक्षितत्वेन  
+"मृत्तिकेत्य् [[एष|एव]]" इति श्रुतौ प्राग्-उदाहृत-सूत्रयोश् च विवक्षितत्व-बोधनेन  
+अहम्-अर्थात्मत्व-वादि-मतम् एव प्रतिष्ठापितं भवति ।  
+अत्र "वाचाऽऽरम्भणं विकारः" इत्यत्र विकार-शब्द-प्रयोगेण  
+दृष्टान्ते मृद्-आदाव् [[अचे ने|अचेतने]] [[सोचविकासात्मकः|सङ्कोच-विकासात्मकः]] परिणामः,  
+[[दाष्टन्तिके|दार्ष्टान्तिके]]
+
+> सद् एव सोम्येदम् अग्र आसीद् एकम् एव
+
+इत्य्-उक्तार्थ-प्रतिकोटि-भूतार्थस्य "बहु स्याम्" इत्य् [[अत्रोकस्य|अत्रोक्तस्य]] विशदीकरणार्थं प्रवृत्ते  
+"अनेन जीवेनात्मनाऽनुप्रविश्य नाम-रूपे" इत्यत्र [[रूग्|रूप]]-शब्द-प्रयोगेण  
+स्वरूप-[[सोचविकासात्मक परिणाम|सङ्कोच-विकासात्मक-परिणाम]]-भिन्न-धर्म-परिणामस्यापि तत्र विवक्षितत्वेन  
+जीवे परे च स्वरूप-[[स। च|सङ्कोच]]-विकासात्मक-परिणामो नास्तीति सूच्यते ॥
+
+सुषुप्ति-प्रकरणे धर्म-भूत-ज्ञानस्य [[सङ्कोचत्रिका सवत्त्वेन|सङ्कोच-विकासवत्त्वेन]] परिणामि-नित्यत्वे ऽपि  
+अहम्-अर्थ-सगुणात्मनः स्वरूप-सङ्कोच-विकास-शून्यत्वेन नित्यत्वम् एव प्रतिपादितम् इति  
+वृत्तिकार-पक्ष एव वाक्य-कृताऽनुसृतो भवति ।  
+[[अतश्वाचेतने|अतश् चाचेतने]] [[प्रत्यभिशा|प्रत्यभिज्ञा]]-प्रत्यक्षं [[स्वरू- सो विकास|स्वरूप-सङ्कोच-विकास]]-सत्वे ऽप्य् अनुभवानुरोधाद् [[व्यक्तयैक्य|व्यक्त्य्-ऐक्य]]-विषयकम् ।  
+जीवे तु स्वरूप-सङ्कोच-विकासम् अन्तरा ऐक्य-विषयकम् इति  
+[[प्रत्यभिशा|प्रत्यभिज्ञा]]-प्रत्यक्षस्य ततो ऽपि मुख्यत्वं सम्पन्नम् ।  
+श्रुतौ च "येनाश्रुतं श्रुतं भवति"
+
+> यथा सोम्यैकेन [[मृत्पिण्डन|मृत्-पिण्डेन]] [[सर्वमृण्मयं|सर्वं मृण्मयं]] विज्ञातं स्यात्
+
+इत्य् एक-विज्ञानेन सर्व-विज्ञान-प्रतिज्ञा-[[वक्ये|वाक्ये]] [[अमेद|अभेद]] एव विवक्षितः ।  
+अवस्था-भेदे ऽपि [[धन्यक्य|द्रव्यैक्य]]-[[प्रत्यभिशा|प्रत्यभिज्ञा]]-प्रत्यक्ष-सिद्धेति "मृत्तिकेत्य् एव सत्यम्" इति [[वाक्यतात्पर्य|वाक्य-तात्पर्यं]] सिद्धम् ।  
+एतेन "[[पूर्व|पूर्वं]] विकारम् उपवर्ण्य" इत्य् उदाहृत-[[सप|??]][[शारिरको- तिरापे|शारीरकोक्तिर् अपि]] न श्रुति-तात्पर्यानुगुणा ।  
+श्रुतौ वाचाऽऽ[[रंमण|रम्भण]]-शब्दस्य मिथ्या-बोधकत्वाभावात्  
+"मृत्तिकेत्य् एवे"त्य् अत्रेति-शब्देन मृन्मयस्याभेदावगाहि-[[प्रत्यक्षस्यैत्र|प्रत्यक्षस्यैव]] विवक्षितत्वात् ।  
+इति-शब्द-सार्थक्याय "मृत्तिकेत्य् एव गृह्यमाणं सद्-रूपम् एव सत्यम्" इति ब्रह्मानन्दोक्तिर् अप्य् अभिनिवेश-मूलैव,  
+[[पूर्व|पूर्वं]] सतः अनुपस्थितत्वात् ।  
+सद्-रूपम् इत्यादेर् अध्याहारस्यानुचितत्वात् ।  
+मृन्मयम् इत्य् अत्र तत्र सत्वेन मयड्-अर्थ-विकारस्यैव विकार-शब्देन बोधनेन  
+"मृण्मयं मृत्तिका" इति शब्द-द्वय-पर्यालोचने  
+मृण्मये मृद्-अभेदावगाहि-प्रतीतिर् एवात्र [[विव- क्षितेति|विवक्षितेति]] स्वरसतः प्रतीयते ।  
+[[दान्तिके|दार्ष्टान्तिके]] च
+
+> सद् एव सोम्येदम् अग्र आसीद् एकम् एव
+
+इत्य् अभेदावगाहिनी प्रतीतिः प्रळय-कालावगाहिनी,  
+तद्वत् "मृत्तिकेत्य् एव" "इदं घट-शरावादिकं पूर्वाह्णे मृत्तिकेवासीत्" इत्य् [[अत्रव|अत्रैव]] पूर्व-कालावगाहिनी प्रतीतिर् एव [[विव- चिता|विवक्षिता]],  
+उत्तर-कालावगाहिनी प्रतीतिस् तु "बहु स्यां प्रजायेय" इति ।  
+तद्-उपपादनं तु
+
+> अनेन जीवेनानुप्रविश्य नाम-रूपे व्याकरवाणि
+
+इति ।  
+तत्र चानेनेत्य् अनेन
+
+> तेषां [[खत्वेषां|खल्व् एषां]] भूतानां त्रीण्य् एव बीजानि भवन्ति आण्डजं जीवजम् उद्भिज्जम्
+
+इति [[पूर्वोक|पूर्वोक्त]]-वाक्यार्थ एव परामृश्यते —  
+`"अनेन जीवेने"ति स्व-बुद्धि-स्थं [[पूर्वसृष्टयनुभूतं|पूर्व-सृष्ट्य्-अनुभूतं]] प्राण-धारिणम् आत्मानम् एव स्मरन्त्य् आह` इति ।  
+`"तेषां खल्व् एषाम्" इत्य् अत्र तेषां जीवाविष्टानां सर्वेषां पक्ष्य्-आदीनां भूतानाम् एषाम् इति प्रत्यक्ष-निर्देशात्, न तु तेजः-प्रभृतीनाम्` इति (शं. उ.) भाष्यम् ॥
+
+अत्रानन्दगिरि-विवरणम् --
+
+> महा-भूतानाम् अचेतनानां [[ब्रह्मकार्य तोक्ता|ब्रह्म-कार्यतोक्ता]] ।  
+> संप्रति जीवाविष्टानां भौतिकानाम् अपि परंपरया ब्रह्म-कार्यतैवेति वक्तुं तान्य् अनुवदति - "तेषाम्" इति ।  
+> पूर्वाध्याये येषां गत्य्-आगती दर्शिते, तृतीयं च स्थानम् उक्तं, तानि तच्-छब्देन परामृश्यन्ते
+
+इत्यादि इति ।  
+अत्र पूर्वाध्याये पञ्चाग्नि-विद्या, तत्र धूमादि-मार्गे गत्य्-आगती प्रतिपादिते ।  
+अत्र पूर्व-वाक्ये पञ्चाग्नि-[[विद्योकार्थ|विद्योक्तार्थ]] एव विवक्षित इति स्फुटम् ।
+
+> पञ्चम्याम् आहुताव् आपः पुरुष-वचसो भवन्ति
+
+इत्य् अत्र पुरुष-शब्द-वाच्यत्वं भूतानां शरीर-जीव-सम्बन्ध-द्वारकम् इति स्फुटम् ।  
+तेन भूत-वाचि-शब्दस्य जीव-वाचित्वं बोधितम् ।  
+एवं च "अनेन [[जीवन|जीवेन]]" इत्य् अत्र शरीर-संबद्ध-जीव एव विवक्षितः ।  
+अत्र "प्रविश्य" इत्य् अनभिधाय अनुप्रविश्येत्य् उक्त्या  
+[[आग्मन्|आत्मन्]]-शब्देन सर्व-व्यापकत्वेन प्रतिपन्नस्य [[परस्म|परस्य]] परिमित-जीव-प्रवेश-[[निबन्धन|निबन्धनः]] प्रवेश इत्य् अर्थः प्रतीयते ।  
+[[आत्मन|आत्मन्]]-शब्दस्य सर्व-व्यापक-वाचितया जीव-व्यापकस्य परस्य शरीर-प्रवेश-प्रतिपादनेन जीवस्य शरीर-सम्बन्धेन
+
+> नैव स्त्री न पुमांश् चैव न चैव च नपुंसकः ।  
+> यद्-यच् छरीरम् आदत्ते तेन तेन संयुज्यते ॥
+
+इति श्रुत्य्-अन्तरानुसारेण स्त्री-पुरुषादि-[[शन्द|शब्द]]-वाच्यत्ववत् परस्यापि  
+"अन्तः-प्रविष्टश् शास्ता जनानाम्" इति श्रुत्य्-अनुसारेण जीव-शरीरकत्वस्यापि प्रतीत्या  
+अचेतन-वाचि-शब्दानाम् अचिच्-छरीरक-जीव-शरीरक-परमात्म-पर्यन्तत्व-प्रतीतिः  
+"अनेन [[P39]] जीवेनात्मना" इत्य् अत्र [[सिद्धयति|सिद्ध्यति]] ।  
+एतद्-अभिप्रायेणैव सूत्र-कारः
+
+> संज्ञा-मूर्ति-[[क्लप्तिस्|क्लृप्तिस्]] तु त्रिवृत्-कुर्वत उपदेशात्
+
+इत्य् असूत्रयत् ।  
+अत्र संज्ञा-मूर्ति-[[क्लप्ति|क्लृप्ति]]-शब्दस्य नाम-रूप-व्याकरणार्थकत्वं परेषाम् अपि संमतम् ।  
+अत्र नाम-रूप-शब्द-द्वयं विहाय संज्ञा-मूर्ति-शब्द-द्वय-प्रयोगः किम्-अर्थ इति विवेचनीयम् ।  
+अत्र मूर्ति-शब्दस्य रूपम् इत्य् अर्थः, संज्ञेत्य् अस्य नामेत्य् अर्थ इति सर्वैर् अप्य् एषितव्यम् ।  
+अत्र रूपं यदा शरीरं भवति तदैव तद्-वाचि-शब्दः अबाधितार्थ-बोधको भवतीति स्फुटं प्रतीयते ।  
+शब्दे [[सभ्यत्तत्वमबाधितार्थबोधकत्व-|सम्यक्त्वम् अबाधितार्थ-बोधकत्वम्]] एव ।  
+रूपस्य भगवच्-छरीरत्वेन तत्र प्रवेशस्य "हन्त" इत्य् अनेन हर्षानुकम्पा-बोधकेन स्वार्थत्व-[[परार्थत्वयो|परार्थत्वयोर्]] बोधनेन सृष्टि-वाक्यानां साफल्य-[[सिद्धया|सिद्ध्या]]  
+आध्यासिकार्थ-परत्वासंभवेन रूपस्य मिथ्यात्वाभावेन तद्-वाचि-शब्दस्याबाधितार्थ-बोधकत्वं संभवति, न त्व् अन्यथेति श्रुति-[[तात्पर्य|तात्पर्यं]] सिद्धम् ।  
+अतः श्रुतेर् उक्तार्थ एव [[तात्पर्य|तात्पर्यं]] व्यास-सम्मतम् ।  
+एवं [[पश्चाभिविद्येोक्तार्थानुसारेण|पञ्चाग्नि-विद्योक्तार्थानुसारेण]] उक्त-सद्-विद्या-वाक्यस्यार्थम् अभिप्रेत्यैव सूत्र-कृता  
+"भाक्तं वाऽनात्म-वित्वात् तथा हि दर्शयति" इति सूत्रे  
+[[पञ्चभि|पञ्चाग्नि]]-विद्या-निष्ठस्य सद्-विद्या-निष्ठस्य वात्म-वित्त्वं प्रतिपादितम् ।  
+सद्-विद्यायाम् [[उ कान्ति|उत्क्रान्ति]]-निरूपणेन सद्-विद्यायाः प्राग् एवोपासन-[[रूपत्वानिर्घारिणेन|रूपत्व-निर्धारणेन]] च
+
+> तद् य इत्थं विदुः ये चेमे अरण्ये श्रद्धा तप इत्य् उपासते
+
+इत्य्-[[उक्ताद्वितीय कोट्यन्त भूतत्वस्य|उक्त-द्वितीय-कोट्य्-अन्तर्भूतत्वस्य]] आवश्यकतया उभयोर् अप्य् आत्म-वित्त्वं श्रुत्य्-अभिप्रेतम् इति स्फुटं निर्मत्सराणाम् ॥
+
+## सद्-विद्या-निष्ठस्याप्य् उत्क्रान्त्य्-अर्चिर्-आदि-गती
+
+यद्यपि
+
+> [[अभ्येतु|अन्ये तु]] मूर्धन्य-नाड्या उत्क्रम्यादित्यादि-[[द्वारण|द्वारेण]] सद् गच्छतीत्य् आहुः ।  
+> तदसत् ।  
+> देश-काल-निमित्त-फलाभिसंन्धानेन गमन-दर्शनात् न हि सद्-आत्मैक-दर्शिनः सत्याभिसंन्धस्य देश-काल-निमित्त-फलानृताभिसंधिर् उपपद्यते, विरोधात् ।  
+> [[अविद्य|अविद्या]]-काम-कर्मणां च गमन-निमित्तानां [[सद्विशान हुताशनविलष्टत्वात्|सद्-विज्ञान-हुताशन-विप्लुष्टत्वात्]] गमनानुपपत्तिर् एव  
+> "पर्याप्त-कामस्य कृतात्मनस् तु इहैव सर्वे [[प्रषिलीयन्ति|प्रविलीयन्ति]] कामाः" इत्याद्य् आथर्वणे नदी-समुद्र-[[हृष्टान्त|दृष्टान्त]]-श्रुतेः
+
+इति (६.१५) खण्ड-शङ्कर-भाष्ये उक्तम् ॥
+
+तथाऽपि नायम् [[अर्थ|अर्थः]] श्रुति-तात्पर्य-विषयः ।  
+अष्टम-खण्डे "तत्त्वम् असि" इति वाक्योपक्रमः ।  
+तत्र प्रथमं सुषुप्तिम्, अन्ते [[उत्का- न्तिचाभिषाय|उत्क्रान्तिं चाभिधाय]], अनन्तरम् "ऐतद्-आत्म्यम् इदं सर्वम्" इत्याद्य् उक्तम् ।  
+एवम् उक्त्या [[मुषुप्तयुत्क्रान्त्योर्|सुषुप्त्य्-उत्क्रान्त्योर्]] भेदस्य श्रुति-सिद्धतया तत्र (परमात्म-)सद्-आत्मैकत्वं न विवक्षितम् इति प्रतीयते ।
+
+> यथा सोम्य पुरुषं गन्धारेभ्यो ऽभिनद्धाक्षम् आनीय तं ततो ऽति-जने विसृजेत् स यथा तत्र प्राङ् वोदङ् [[काऽघराङ्वा|वाऽधराङ् वा]] [[प्रत्यवा|प्रत्यङ् वा]] प्रध्मायीताभिनद्ध आनीतो ऽभिनद्धाक्ष उत्सृष्टः ।  
+> तस्य यथाऽभिनहनं प्रमुच्य प्रब्रूयाद् [[एतदिशं|एतां दिशं]] गन्धारा एतां [[त्रजेति|व्रजेति]] स [[ग्रामाद्रामं|ग्रामाद् ग्रामं]] पृच्छन् पण्डितो [[मेघावी|मेधावी]] गन्धारान् एवोपसंपद्येतैवम् एवेहाचार्यवान् पुरुषो वेद तस्य तावद् एव चिरं यावन् न विमोक्ष्ये ऽथ सम्पत्स्ये इति स एषो ऽणिमैतद्-आत्म्यम् इदं सर्वम्
+
+इत्यादिः (छा. ६.१४) पूर्व-खण्डः ।  
+अत्र (शं.) भाष्यम् - "येन कर्मणा शरीरम् [[आररुषं|आरब्धं]] तस्योपभोगेन क्षयाद् देह-बाधो यावद् इत्य् अर्थः । अथ तदैव सत् सम्पद्यते" इति पूर्ववत् ।  
+"न हि देह-मोक्षस्य सत्-[[सम्पपत्तेश्|सम्पत्तेश्]] च काल-भेदो ऽस्ति, येनाथ-शब्दः आनन्तर्यार्थः स्यात्" इति ॥  
+"[[वानसि|वाङ् मनसि]] सम्पद्यते" इत्य् अनन्तर-खण्डे उत्क्रान्ति-वाक्येनाथ-शब्दस्यानन्तर्यार्थ एव [[तात्पर्य|तात्पर्यं]] प्रदर्शितं भवति ।  
+प्रथमं सप्तम-खण्डे [[सुषुतिम्|सुषुप्तिम्]] उपक्रम्य उत्क्रान्ति-कथनानन्तरं "तत्त्वम् असि" इति वाक्यं प्रवृत्तम् ॥  
+नवम-दशम-खण्डयोश् च [[सुषुसिकाले|सुषुप्ति-काले]] जीवानां सति संपत्तिः सत आगमनं च प्रतिपादितम् ।  
+तेन सुषुप्ति-काले ऽपि सत्-सम्पत्तौ तज्-ज्ञानं जीवस्य नास्तीति तत्र स्फुटम् उक्त्या  
+सुषुप्ति-काले सत्-[[संपत्त:|संपत्तेः]] "अथ संपत्स्ये" इत्य् अत्र मुक्ति-कालिक-संपत्तेश् च विशेष-कथनार्थे चतुर्दश-पञ्चदश-खण्डयोः प्रवृत्तिः ।  
+[[मुषुप्तौ|सुषुप्तौ]] कर्म-सामान्य-क्षयः, मुक्तौ कर्म-सामान्य-क्षय इत्य् एको विशेषः ।  
+"आचार्यवान् पुरुषो वेद" इत्य् अत्रोक्त-वेदन-मूलक-सर्व-कर्म-क्षयः,  
+सुषुप्तौ कर्म-क्षय-सत्-सम्पत्त्योः सत्वे ऽपि [[सती-|सति]] ज्ञानाभावेन दुःखाभाव-मात्रम् ।  
+सतः आचार्याधीन-ज्ञान-विशेषेण कर्म-सामान्य-[[चयः|क्षयः]], [[अनन्तरसु क्रान्त्यादि|अनन्तरम् उत्क्रान्त्य्-आदि]]-द्वारा सत्-संपत्तिः [[स्वरूपावि- भवश्|स्वरूपाविर्भावश्]] च ।  
+[[अत्रायशब्दार्थानन्तर्य|अत्राथ-शब्दार्थानन्तर्यम्]] उत्क्रान्ति-निरूपणेन प्रदर्शितम् ।  
+[[पञ्चामि|पञ्चाग्नि]]-विद्यायां शरीर-संबन्धस्य कर्म-[[मूलकन्वं|मूलकत्वं]],  
+ब्राह्मणादि-शब्दानां कर्म-मूलक-ब्राह्मणादि-शरीर-संबद्ध-जीव-परत्वम्,  
+इष्टापूर्तादि-कर्म-कारिणां धूमादि-मार्गः पुनरावृत्तिः,  
+विद्या-निष्ठानाम् अर्चिर्-आदि-मार्गः अपुनरावृत्तिः,  
+एतन्-मार्ग-द्वय-सम्बन्ध-हीनानां तु क्षुद्रत्वादीत्यादि-निरूपणेन  
+कर्म-मूलक-ब्राह्मणादि-शरीर-संबन्धवतां विद्या-[[P40]]निष्ठानाम् अर्चिर्-आदि-गत्य्-अभावो न घटत [[इतीत्यर्थस्य|इत्य् अर्थस्य]] [[सिद्धया|सिद्ध्या]]  
+[[पञ्चाभिवियोक्त|पञ्चाग्नि-विद्योक्त]]-विद्या-द्वयान्यतर-व्यतिरिक्त-पर-संमत-निर्विशेष-विद्या [[प्रामाणिक्येव|अप्रामाणिक्य् एव]] ।  
+ब्राह्मणादि-शब्दानाम् आध्यासिकार्थ-बोधकत्वं यत् पर-सम्मतं तद् अप्य् अप्रामाणिकम् एव ।  
+अत एव "अनुज्ञा-परिहारौ देह-संबन्धाज् ज्योतिर्-आदिवत्" इत्यादि-सूत्राणि सङ्गच्छन्ते ।  
+अतः उत्क्रान्त्य्-अनन्तरं सद्-विद्या-निष्ठस्यार्चिर्-आदि-गतिर् अप्य् एषितव्या ।  
+अत एव
+
+> एष [[सम्प्रसादेो|सम्प्रसादो]] ऽस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसंपद्य स्वेन रूपेणाभिनिष्पद्यते
+
+इति श्रुतिर् उपपद्यते ।  
+शरीरात् [[स- मुस्थान|समुत्थानं]] सम्यग्-उत्थानं [[सधियोक्कोकान्ति|सद्-विद्योक्तोत्क्रान्ति]]-मात्रेण न भवति ।  
+धूमादि-मार्ग-निष्ठानाम् अप्य् [[उत्क्रान्तेस्वच्चेन|उत्क्रान्तेः सत्त्वेन]] पर-ज्योतिषः [[उपसंप- तेरभावात्|उपसंपत्तेर् अभावात्]] ।  
+अतः दहर-विद्योक्त-गति-द्वारकम् अपि ।  
+एवं पर-ज्योतिषः उपसंपत्तौ स्वरूपाविर्भावः मुक्ताव् इति "अथ [[संपत्स्य|संपत्स्ये]]" इति श्रुत्य्-अर्थः "अस्माच् छरीरात् समुत्थाय" इति वाक्येन विशदीकृतो भवति ।  
+एतेन मुक्ति-कालिक-सत्-सम्पत्तौ सौषुप्तिक-सत्-[[संपत्यपेक्षया|सम्पत्त्य्-अपेक्षया]] विशेषः स्पष्टीकृतः ।  
+सूत्र-कारश् च तृतीये प्रथमे पादे [[पञ्चानिविद्याधिप्रय|पञ्चाग्नि-विद्याभिप्राय]]-निरूपणेन धूमादि-मार्ग-संपादक-[[क- स्वप्रवृत्तिं|कर्मस्व् अप्रवृत्तिं]],  
+द्वितीय-पादे पर-ब्रह्मणो महिम-प्रतिपादनेन [[तत्प्राप्तयर्थरुचि|तत्-प्राप्त्य्-अर्थ-रुचिं]],  
+तृतीये तत्-प्राप्ति-साधन-ज्ञान-विशेषं,  
+चतुर्थे तद्-अङ्ग-कलापं,  
+चतुर्थे प्रथम-पादे पर-ज्योतिषः उपसंपत्तेः प्रतिपिपादयिषया कर्म-क्षयं,  
+"तस्य तावद् एव चिरं यावन् न विमोक्ष्ये अथ संपत्स्ये" इति सद्-विद्योक्ति-संपत्ति-रूपत्वं,  
+"अस्माच् छरीरात् समुत्थाय" "अथ" इत्य् एतयोर् अर्थम् अभिप्रेत्य द्वितीय-तृतीय-पादयोः उत्क्रान्ति-गती,  
+"अथ [[संपत्स्य|संपत्स्ये]]" इति श्रुत्य्-उक्त-संपत्ति-विशदीकरणम् अभिप्रेत्य "अस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसंपद्य स्वेन रूपेणा[[निध्प- द्यते|भिनिष्पद्यते]]" इति श्रुत्य्-उक्त-सत्-सम्पत्ति-स्वरूपाविर्भावौ प्रक्रम्य  
+[[पञ्चाग्मि|पञ्चाग्नि]]-विद्याद्य्-उक्तार्चिर्-आदि-द्वारकापुनर्-आवृत्तिम् उपसंजहार ।  
+एवं सूत्र-[[तात्प-|तात्पर्य]]-परिशीलने पर-संमत-निर्विशेषादि-कल्पनं निरवकाशम् ॥
+
+## धूमाद्य्-अर्चिर्-आदि-मार्गयोर् आवृत्त्य्-अनावृत्ती
+
+छान्दोग्ये [[पञ्चाश|पञ्चाग्नि]]-विद्यायां धूमादि-मार्गे (५. अ.) "अथैतम् एवाध्वानं [[पुनर्विर्तन्त|पुनर् निवर्तन्त]]" इति
+
+> अथैतयोः पथोर् न कतरेण [[च|चन]] तानीमानि क्षुद्राण्य् असकृद्-आवृत्तीनि भूतानि भवन्ति जायस्व [[प्रियस्वेति|म्रियस्वे]]ति
+
+इत्य् उभयत्रावृत्तिर् उक्ता ।  
+अर्चिर्-आदि-मार्गे "[[तत्पुरुषो- इमानवः|तत् पुरुषो ऽमानवः]], स एनान् ब्रह्म गमयति" ।  
+"एष देव-यानः पन्था" इति चोक्तम् ।  
+पूर्वाध्याये (उपकोसल-विद्यायां)
+
+> तत् पुरुषो ऽमानवस् स एनान् ब्रह्म गमयति एष देव-प[[थेो|थो]] ब्रह्म-पथः एतेन [[प्रतिपाद्यमाना|प्रतिपद्यमाना]] [[इममानवमावते|इमं मानवम् आवर्तम्]] नावर्तन्ते नावर्तन्ते
+
+इत्य् उक्तम् ।  
+बृहदारण्यके च (८. अ. २. १६) तत्रैव विद्यायाम् आवृत्ति-कथनावसरे "अथैतम् [[अवाकाशम्|एवाकाशम्]] अभिप्रपद्यन्ते"
+
+> [[योषाऽनौ|योषाग्नौ]] जायन्ते लोकान् प्रत्युत्थायिनः त एवम् एवानु[[परिवर्तते|परिवर्तन्ते]] अथ य एतौ पन्थानौ न विदुः ते कीटाः पतङ्गा यद् इदं दन्दशूकम्
+
+इत्य् अत्रावृत्ति-प्रकार उक्तः,  
+अर्चिर्-आदि-मार्गे
+
+> तत् पुरुषो [[मानसत्य|मानस एत्य]] [[ब्रह्मलोकन्|ब्रह्म-लोकान्]] गमयति तेषु ब्रह्म-लोकेषु पराः परावतो वसन्ति तेषां न पुनर्-आवृत्तिः (१५)
+
+इत्य् अपुनर्-आवृत्ति-प्रकार उक्तः ।  
+अत्र धूमादि-मार्गे यो ऽयम् आवृत्ति-प्रकारः सः अर्चिर्-आदि-मार्गे नास्तीति ब्रह्म-लोक-गमनानन्तरं पुनर्-आवृत्त्य्-अभावः स्फुटः ।  
+अत्र [[पञ्चामि|पञ्चाग्नि]]-विद्यायाम् उपकोसल-विद्यायां च छान्दोग्ये अमानवस्य ब्रह्म-गमयितृत्वम् उक्तम् ।  
+उपकोसल-विद्यायां "[[इममानवमा- पर्ते|इमं मानवम् आवर्तम्]] नावर्तन्त" इति च ।  
+अत्र (शं.) भाष्यम् -
+
+> आवर्तन्ते ऽस्मिन् जनन-मरण-प्रबन्ध-चक्रारूढाः [[घटीयन्वरपुनः|घटी-यन्त्र-वत् पुनः]] पुनर् इत्य् आवर्तः
+
+इत्य् उक्तम् ।  
+पञ्चाग्नि-विद्यायां मानव-स्त्री-पुरुष-सम्बन्धेन जननादेर् [[उक्तत्या|उक्ततया]] घटी-यन्त्र-तुल्य एव धूमादि-मार्गः ।  
+अमानवो यदा ब्रह्म [[ब्रह्म- यति|गमयति]] तदा मानवावर्तस्य संबन्धो न भवतीति तात्पर्येण अमानव-मानव-शब्दौ प्रयुक्तौ ।  
+"इमम्" इत्य् अनेन [[पञ्चानि|पञ्चाग्नि]]-विद्यायाम् आवृत्ति-कथनानन्तरं "तस्माज् जुगुप्सेत" इति वक्ष्यमाण-जुगुप्सा-विषयत्वं बुद्धि-स्थं परामृश्यते ।  
+तेन धूमादि-मार्गे जुगुप्सितत्वेन आवृत्तिः श्रुतौ या उक्ता साऽर्चिर्-आदि-मार्गे नास्तीति प्रतिपादनेन  
+धूमादि-मार्ग-संपादक-कर्मस्व् अप्रवृत्ति-पूर्वकम् अर्चिर्-आदि-मार्ग-संपादकोपासने प्रवृत्तिः पुरुषस्येति श्रुति-सूत्र-कृत्-[[तात्पर्य|तात्पर्यं]] प्रतीयते ।  
+अत एव "देव-पथः, देव-यानः, अमानवः" इत्यादि-शब्दा अपि सङ्गच्छन्ते ।  
+तेषां "न पुनर्-आवृत्तिः" इत्य् एव बृहदारण्यके शाखा-द्वये पाठः ।  
+अत्र परे बृहदारण्यके अस्मिन् संसारे न पुनर्-आगमनम् इहेति शाखान्तर-पाठात् इह आवृत्ति-ग्रहण-मात्रेति "श्वो-भूते पौर्णमासीम्" इति यद्वत् ।  
+न ।  
+"इहे"ति [[विषणानर्थ- क्यात्|विशेषणानर्थक्यात्]] ।  
+यदि हि नावर्तन्त एव, इह ग्रहणम् अनर्थकम् एव स्यात् "श्वो-भूते पौर्णमास्याः" इत्य् अत्र पौर्णमास्याः श्वो-भूतत्वम् [[अमुक्तं|??]]
+
+
+[[P41]] न ज्ञायत इति युक्तं विशेषितुं, न तस्माद् अस्मात् कल्पाद् ऊर्ध्वम् आवृत्तिर् गम्यत इति वदन्ति" (शं. उ. भा.) ।  
+अत्र अन्यत्र च धूमादि-मार्गे यादृशी आवृत्तिः तादृशी आवृत्तिर् नास्तीति स्फुटं प्रतीयते ।  
+इहेत्य् अस्य तत्-कल्पावसानार्थकत्वं कथम् ?  
+[[सप्तभ्यास्|सप्तम्यास्]] त्रल् इत्य् अस्यापवादः [[इदंमोहइति|इदमो ह इति]] ।  
+अतः देश-विशेष एव इहेत्य् अनेन प्रतिपाद्यते ।  
+काल-विशेषस्य विवक्षितत्वे "अधुना इदानीं च" इति सूत्र-[[द्वय ' नुसारेणैव|द्वयानुसारेणैव]] प्रयोगः कार्यः स्यात् ।  
+अतः इहेत्य् अस्य स्वाभीप्सितार्थ-साधकत्व-कथनं निरवकाशम् ।  
+इहेत्य् अस्य धूमादि-मार्गे पुनर्-आवृत्त्या प्राप्य-देशे इत्य् अर्थः ।  
+एतेन "गतागतं काम-कामा लभन्ते" इत्य्-उक्त-दिशा  
+आत्म-व्यतिरिक्त-फल-कामनावतां जुगुप्सितत्वेन निन्द्यता-बोधनेन  
+धूमादि-[[मार्गानन्दया|मार्ग-निन्दया]] तन्-मार्ग-संपादक-कर्मसु अप्रवृत्ति-पूर्वक-वैराग्येण  
+ब्रह्म-प्राप्ति-कामनया प्रवृत्तिस् सम्यक् सम्पादिता भवति ॥
+
+## याज्ञवल्क्य-स्मृति-दिशा योग-मार्ग-निरूपणम्
+
+याज्ञवल्क्यश् च [[वृहदारण्यकोपनिषदि|बृहद्-आरण्यकोपनिषदि]] -  
+अष्टाङ्ग-योगस्यैव मोक्ष-साधनत्वं तच् च गति-द्वारकम् इति प्रतिपादयति ।  
+तथा हि प्रा[[...|??]]-काण्डे
+
+> द्वासप्तति-सहस्राणि हृदयाद् अभिनिस्सृताः ।  
+> हिताहिता [[हितानामनाढ्यः|नाम नाड्यः]] तासां मध्ये शशि-प्रभम् ॥ १०८ ॥  
+> मण्डलं तस्य मध्य-स्थ आत्मा दीप इवाचलः ।  
+> स ज्ञेयस् तं विदित्वेह पुनर् आजायते न तु ॥ १०९ ॥  
+> ज्ञेयं चारण्यकम् अहं यद् आदित्याद् अवाप्तवान् ।  
+> योग-शास्त्रं च मत्-प्रोक्तं ज्ञेयं योगम् अभीप्सता ॥ ११० ॥  
+> अनन्य-विषयं कृत्वा मनो-बुद्धि-स्मृतीन्द्रियम् ।  
+> ध्येय आत्मा स्थितो यो ऽसौ हृदये दीपवत् प्रभुः ॥ १११ ॥
+
+इति ।  
+अत्र शुक्ल-यजुर्-वेदस्य प्रथमम् आदित्य-मुखेन लाभः [[याश- वल्क्यस्यैव|याज्ञवल्क्यस्यैव]],  
+स एव योग-शास्त्रं प्रणिनायेति तद्-उक्त-रीत्या योग एव मोक्ष-साधनी-भूतः बृहद्-आरण्यके विवक्षितः ।  
+अत्र ध्यान-मात्रोक्ताव् अपि "ध्यान-योगेन संदृश्यः सूक्ष्म [[आमाऽऽत्मनि|आत्माऽऽत्मनि]] स्थितः" (६४) इत्यत्र ध्यानानन्तर-[[कालिक|कालिकः]] समाधिर् अभिहितः ।  
+अत्र मिताक्षरा --
+
+> "ध्यान-योगेन" इति ।  
+> "योगश् चित्त-वृत्ति-निरोधः" तत्र "प्रत्ययैकतानता ध्यानम्" (यो. सू. ३.२)  
+> तस्या एव बाह्य-विषयत्वोपरमः ।  
+> ध्यान-योगेन निदिध्यासनापर-पर्यायेन सूक्ष्मः शरीर-प्राणादि-व्यतिरिक्तः क्षेत्र-ज्ञ आत्मा आत्मनि ब्रह्मण्य् अवस्थित इत्य् एवं तत्-त्वं-पदयोर् [[अमेदं|अभेदं]] सम्यक् पश्येद् अपरोक्षी-कुर्यात् ।  
+> अत एव श्रुतौ "आत्मा वा अरे द्रष्टव्यः" इति साक्षात्कार-रूपं दर्शनम् अनूद्य  
+> तत्-साधनत्वेन "श्रोतव्यो मन्तव्यो निदिध्यासितव्यः" इति श्रवण-मनन-निदिध्यासनानि विहितानि
+
+इति ।  
+अत्र जीव-ब्रह्मणोर् अभेद-बोधक-शब्दः को ऽपि नास्ति,  
+किंतु "सूक्ष्म आत्माऽऽत्मनि स्थितः" इत्यत्र "एवम् अयम् अन्तर्-आत्मन् पुरुषः" इति शतपथ-[[ब्रा- हाणोक्त|ब्राह्मणोक्त]]-दिशा भेद एव स्फुटं प्रतिपादितः ।  
+"शब्द-विशेषात्" इति सूत्रं चैतादृश-स्थले भेद-[[तात्पर्य|तात्पर्यं]] निर्धारयति ।  
+अत्र सूक्ष्मः दुर्विज्ञेयः आत्मा परमात्मा आत्मनि जीवात्मनि स्थितः इत्य् अर्थः ।
+
+> एको वशी निष्क्रियाणां बहूनाम् एकं [[जीव|बीजं]] बहुधा यः करोति ।  
+> तम् आत्म-स्थं ये ऽनुपश्यन्ति धीराः - नेतरेषाम्
+
+इति ([[वे.|श्वे.]] ६) निर्गुण-श्रुति-समनन्तर-श्रुतौ एतद्-आनुपूर्वीक-कठ-[[श्रुती|श्रुतौ]] "अङ्गुष्ठ-मात्रः पुरुषो मध्य आत्मनि तिष्ठति" इति कठ-श्रुत्य्-आदौ च उक्तार्थ एवात्र विवक्षितः ।  
+अनन्तरं
+
+> निस्सरन्ति यथा [[लोहपिण्डा- तप्ताः|लोह-पिण्डात् तप्ताः]] स्फुलिङ्गकाः ।  
+> सकाशाद् आत्मनस् तद्वद् आत्मानः प्रभवन्ति हि ॥ (६७)
+
+इत्यत्र [[लोहपिण्डगतामथविभक्तानां|लोह-पिण्ड-गताग्न्य्-अविभक्तानां]] अग्नाव् अविभागेन स्थितानां स्फुलिङ्गानाम् उत्पत्तिवत्  
+पूर्ण-ज्ञान-विकासवत्-परमात्मनः अल्प-ज्ञान-विकासवतां जीवात्मनाम् उत्पत्तिर् इत्य् अर्थ उक्तः ।  
+अनन्तरं
+
+> निमित्तम् अक्षरः कर्ता बोद्धा ब्रह्म-गुणी वशी ।  
+> अजश् शरीर-ग्रहणात् स जात इति कीर्त्यते ॥
+
+इत्यत्र धर्म-भूत-[[तशान|ज्ञान]]-विकासस्य शरीर-संबन्ध-निबन्धनतया  
+तत्-संबन्धेन कर्तुः भोक्तुः ब्रह्म-गुणवतः वशिनः सर्व-कार्येषु निमित्त-भूतस्य जीवस्य जनि-व्यवहारः भाक्त इत्य् उक्तम् ॥
+
+## याज्ञवल्क्य-वचनेषु जीव-ब्रह्म-भेदः सगुण-विद्या च
+
+अत्र जीव-ब्रह्माभेदो विवक्षित इति न भ्रमितव्यम् ॥  
+[[ब्रहा|ब्रह्म]]-शब्दस्य नपुंसक-लिङ्गतया इतरेषां पुल्-लिङ्गत्वेन तथा-[[तात्पर्या सम्भवात्|तात्पर्यासंभवात्]] गुणी इत्य् अस्य पर-मत-[[त्राधकत्वात्|बाधकत्वात्]] ।  
+ब्रह्म-समान-[[गुणवचं|गुणवत्त्वं]] "एष आत्माऽपहत-पाप्मा", "य आत्माऽपहत-पाप्मा" इति दहर-[[प्रजापविद्ययोर्|प्रजापति-विद्ययोर्]] अवसेयम् ।  
+"कामादीतरत्र तत्र चायतनादिभ्यः" इति सूत्रं
+
+> स वा एष महान् अज आत्मा यो ऽयं विज्ञान-मयः प्राणेषु, य एषो ऽन्तर्-हृदय आकाशस् [[तस्मिंश्छेते|तस्मिञ् छेते]] सर्वस्य वशी (बृ. ४.४.२२)
+
+इत्यादि-[[वाक्य|वाक्ये]]
+
+> अथ यद् इदम् अस्मिन् [[P42]] ब्रह्म-पुरे दहरं पुण्डरीकं वेश्म दहरो ऽस्मिन्न् अन्तर आकाशः
+
+> एष आत्माऽपहत-पाप्मा विजरः - सत्य-कामस् सत्य-सङ्कल्पः
+
+इत्यादौ च एकैव विद्येति सिद्धान्तयति ।  
+अयम् अर्थः परेषाम् अपि (शं. भा.) संमतः ।  
+छान्दोग्ये दहर-विद्या सगुण-विद्या, [[वृहदा- रण्यके|बृहद्-आरण्यके]] निर्गुण-विद्या, निर्गुण-विद्या-स्तुत्य्-अर्थे [[गुगोपसंहार|गुणोपसंहार]] इति परे वदन्ति ।  
+परैर् या या निर्गुण-विद्येत्य् उच्यते तत्र सर्वत्रापि बाधक-[[सच्चे|सत्त्वे]] "नेति नेति" इत्य् अनन्तर-वाक्य-पर्यालोचनायां निर्गुण-विद्यैव अप्रामाणिकी ।  
+सूत्र-काराशयस् तु बृहद्-आरण्यके सगुण-विद्येत्य् एव ।  
+उपनिषदि निर्गुण-विद्या नैव संमतेति [[सिद्धयति|सिद्ध्यति]] ।  
+अयम् अर्थः निरूपयिष्यते ।  
+एक-विद्यात्व-[[सिद्धे|सिद्धेर्]] अपहत-पाप्मत्वादिकम् अपि वशित्वादि-वितति-रूपम् इति [[तदापे|तद् अपि]] बृहद्-आरण्यके विवक्षितम् ।  
+एतद्-अभिप्रायेणैव [[वश|वशी]] इत्य् उक्तम् ॥
+
+> अन्त्य-पक्षि-स्थावरतां मनो-वाक्-काय-कर्म-जैः ।  
+> दोषैः प्रयाति जीवो ऽयं भवं योनि-शतेषु च ॥ ([[३१|१३१]])  
+> अनन्ताश् च यथा भावाः शरीरेषु शरीरिणाम् ।  
+> रूपाण्य् अपि तथैवेह सर्व-योनिषु देहिनाम् ॥  
+> विपाकः कर्मणां प्रेत्य [[कंपांचिदिह|केषाञ्चिद् इह]] जायते ।  
+> इह वाऽमुत्र वैकेषां भावस् तत्र प्रयोजनम् ॥ (१३३)  
+> रजसा तमसा चैव समाविष्टो भ्रमन्न् इह ।  
+> भावैर् अनिष्टैस् संयुक्तः संसारं प्रतिपद्यते ॥ (१४०)  
+> महा-भूतानि सत्यानि यथाऽऽत्माऽपि तथैव हि ।  
+> को ऽन्यथैकेन नेत्रेण दृष्टम् अन्यो ऽपि पश्यति ॥
+
+महा-भूतानां सत्यत्वं, कर्म-मूलक-शरीर-संबन्ध-रूप-जनिमतः जीवस्यापि सत्यत्वम् उक्तम् ।  
+अनन्तरम् "आचार्योपासनं वेद-[[शास्त्रा- र्येषु|शास्त्रार्थेषु]] विवेकिता । तत्-कर्मणाम् अनुष्ठानम्" इत्यादिना "नी-रजस्तमता सत्त्व-शुद्धिर् निस्पृहता शमः" इत्य् अन्तेनोपायान् [[अभिषाय|अभिधाय]]  
+"एतैर् उपायैस् संशुद्धः स हि योग्याम् अमृतो भवेत् ॥ (१५९)" इति योग-[[निस्यामृतत्वम्|निष्ठयामृतत्वम्]] उक्त्वा
+
+> अनन्ता रश्मयस् तस्य दीपवद् [[यस्थितो|यः स्थितो]] हृदि ।  
+> सितासिताः कनीलाः कपिलाः [[पीतलेोहिताः|पीत-लोहिताः]] ॥ (१६६)  
+> ऊर्ध्वम् एकः स्थितस् तेषां यो भित्वा सूर्य-मण्डलम् ।  
+> ब्रह्म-लोकम् अतिक्रम्य तेन याति पराङ् गतिम् ॥ (१६७)  
+> यद् अस्यान्यद् रश्मि-शतम् ऊर्ध्वम् एव व्यवस्थितम् ।  
+> तेन देव-शरीराणि [[सामानि|सधामानि]] प्रपद्यते ॥ (१६८)  
+> ये नैक-रूपाश् चाधस्ताद् रश्मयो ऽस्य मृदु-प्रभाः ।  
+> इह कर्मोपभोगाय तैस् तु संसरते ऽवशः ॥ (१६९)  
+> पितृ-यानो ऽज-वीथ्याश् च [[यद्गस्त्यस्य|यद् अगस्त्यस्य]] चान्तरम् ।  
+> तेनाग्नि-होत्रिणो यान्ति स्वर्ग-कामा दिवं प्रति ॥ (१८४)  
+> ये तु दान-परास् सम्यग् अष्टाभिश्च गुणैर् युताः ।  
+> ते ऽपि तेनैव मार्गेण सत्य-व्रत-परायणाः ॥ (१८५)  
+> तत्राष्टाशीति-साहस्रा मुनयो गृह-मेधिनः ।  
+> पुनर्-आवर्तिनो बीजं भूता धर्म-प्रवर्तकाः ॥ (१८६)  
+> सप्तर्षि-[[वागवीथ्यन्तर्|नाग-वीथ्य्-अन्तर्]] देव-लोकं समाश्रिताः ।  
+> तावन्त एव मुनयः सर्वारम्भ-विवर्जिताः ॥ (१८७)  
+> तपसा ब्रह्मचर्येण सङ्ग-त्यागेन [[मेघया|मेधया]] ।  
+> तत्र गत्वाऽवतिष्ठन्ते यावद् आभूत-संप्लवम् ॥ (१८८)  
+> यतो वेदाः पुराणानि विद्योपनिषदस् तथा ।  
+> श्लोकास् सूत्राणि भाष्याणि यच् च किञ्चन [[वाड्ययम्|वाङ्मयम्]] ॥ (१८९)  
+> वेदानुवचनं यज्ञो [[ब्रह्मचर्ये|ब्रह्मचर्यं]] तपो दमः ।  
+> श्रद्धोपवासः स्वातन्त्र्यम् आत्मनो ज्ञान-हेतवः ॥ (१९०)  
+> स ह्य् आश्रमैर् विजिज्ञास्यः समस्तैर् एवम् एव तु ।  
+> द्रष्टव्यस् त्व् अथ मन्तव्यः श्रोतव्यश् च द्विजातिभिः ॥ (१९१)  
+> य एनम् एवं विन्दन्ति ये चारण्यकम् आश्रिताः ।  
+> उपासते द्विजास् सत्यं श्रद्धया परया युताः ॥ (१९२)  
+> क्रमात् ते संभवन्त्य् अर्चिर् अहश् शुक्लं तथोत्तरम् ।  
+> अयनं देव-लोकं च सवितारं [[सर्वेद्युतम्|स-वैद्युतम्]] ॥ ([[१९१३|१९३]])  
+> ततस् तान् पुरुषो ऽभ्येत्य मानसो ब्रह्म-लौकिकान् ।  
+> करोति पुनर्-आवृत्तिस् तेषाम् इह न विद्यते ॥ (१९४)  
+> यज्ञेन तपसा दानैर् ये तु स्वर्ग-जितो नराः ।  
+> धूमं निशां कृष्ण-पक्षं दक्षिणायनम् एव च ॥ (१९५)  
+> पितृ-लोकं चन्द्रमसं वायु-वृष्टिं जल-महीम् ।  
+> क्रमात् ते संभवन्तीह पुनर् एव व्रजन्ति च ॥ (१९६)  
+> एतद् [[येो|यो]] न विजानाति मार्ग-द्वितयम् आत्मनः ।  
+> दन्दशूकः पतङ्गो वा भवेत् कीटो ऽथवा कृमिः ॥ (१९७)  
+> न्यायागत-धनस् तत्त्व-ज्ञान-निष्ठो ऽतिथि-प्रियः ।  
+> श्राद्ध-कृत् सत्य-वादी च गृहस्थो ऽपि विमुच्यते ॥ (२०५)
+
+इत्यत्र [[पञ्चांग्निविद्योक्ता|पञ्चाग्नि-विद्योक्ता]] गतिः [[मैत्रेयीब्राह्मणेोक्त|मैत्रेयी-ब्राह्मणोक्त]]-विद्यावतः  
+"तम् एतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति" इति वाक्य-प्रतिपाद्य-विद्यावतो ऽपीति स्पष्टम् उक्तम् ॥
+
+"शान्तो दान्त उपरत" इत्यत्र उपरत-शब्दः (शं. उ. भा.) उक्त-दिशा न सन्न्यासि-पर इति च [[याज्ञवल्क्याशयस्फुटः|याज्ञवल्क्याशयः स्फुटः]] ।  
+अत्र "स वा [[एक महान|एष महान्]] आत्मा" इत्य् अनन्तरं "तम् एतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति" इत्यादि-वाक्यम् ।  
+एतत्-प्र[[P43]]करणस्य सन्न्यासस्याधिकारिक-निर्विशेष-विद्या-परत्वस्याभाव-बोधन-मुखेन  
+"स वा एष महान् अज आत्मा" इत्यत्र सगुण-विद्यैव विवक्षितेति सूचनेन  
+"कामादी"त्यादि-सूत्रे (शं.) [[भाष्येोक्तार्थः|भाष्योक्तार्थः]] न घटत इति याज्ञवल्क्याशयः ।  
+"[[द्रष्टव्यस्वथ|द्रष्टव्यस् त्व् अथ]] मन्तव्य" इत्यत्र "आत्मा वा अरे द्रष्टव्यश् श्रोतव्यो मन्तव्यो निदिध्यासितव्य" इति श्रुतिः  
+"ध्यान-योगेन संदृश्यः" इत्य् उपक्रमानुसारेण विवक्षितेति प्रतीयते ।  
+एतद्-[[अनन्तर|अनन्तरं]] [[पञ्चाद्मि|पञ्चाग्नि]]-विद्या-प्रतिपाद्योपासनस्याभिधानेन  
+"आत्मेत्य् एवोपासीत", "आत्मानम् एव लोकम् उपासीत" इति तृतीये उपासनस्य शब्दतो ऽभिधानेन  
+"आत्मा वारे द्रष्टव्यः - निदिध्यासितव्यः" इति चतुर्थ-षष्ठ-गत-मैत्रेयी-ब्राह्मण-वाक्ये ऽपि उपासनात्मकम् एव ज्ञानं विवक्षितम् इति सूचनेन  
+बृहद्-आरण्यक-[[चतुरध्वायी|चतुरध्यायी]] उपासन-परैवेति [[याज्ञवल्क्यन|याज्ञवल्क्येन]] निर्धारितं भवति ।
+
+> ऊर्ध्वम् एकः स्थितस् तेषां यो भित्वा सूर्य-मण्डलम् ।  
+> ब्रह्म-लोकम् अतिक्रम्य तेन याति परां गतिम् ॥
+
+इत्य् [[उक्तया|उक्त्या]] कठ-छान्दोग्ययोः "तयोर्ध्वम् आयन्न् अमृतत्वम् एति" इत्य् अत्रोक्त-रीत्या  
+सविशेष-विद्ययोः चतुर्-मुख-लोकातिक्रमण-पूर्वकं प्रकृति-मण्डला[[पर्य|??]]मृतत्वं फलम् इति निर्धारितम् ॥  
+"सप्तर्षि-नाग-वीथ्य्-अन्तर् [[देवलाकं|देव-लोकं]] समाश्रिताः" इत्यादिना मूर्धन्य-नाडी-व्यतिरिक्तोर्ध्व-[[ना ज्या|नाड्या]]  
+"मासेभ्यो देव-लोक[[मिनि|म्" इति]] बृहद्-आरण्यक-[[पञ्चाभिविद्योत|पञ्चाग्नि-विद्योक्त]]-दिशा  
+[[देवलेोकं|देव-लोकं]] गतानाम् आभूत-[[संप्रवस्थान|संप्लव-स्थान]]-प्रतिपादनेन  
+[[पञ्चाद्मि|पञ्चाग्नि]]-विद्यायाम् अर्चिर्-आदि-गतौ "ब्रह्म-लोकान् गमयति" इत्यत्र पर-ब्रह्म-लोक एव विवक्षितः,  
+चतुर्-मुख-लोको न विवक्षित इति श्रुत्याशयः [[याज्ञवल्क्यन|याज्ञवल्क्येन]] प्रकटी-कृतो [[भवत|भवति]] ॥
+
+एतेन "न तत्र दक्षिणा यन्ति नाविद्वांसस् तपस्विनः" इत्यत्र सगुण-विद्या-निष्ठ-भिन्ना एव विवक्षिता इत्य् अपि बोधितम् ।  
+एतेन "[[तयइत्थं|तद् य इत्थं]] विदुः" इति छान्दोग्य-भाष्ये (शं.) "आभूत-संप्लवं स्थानम् अमृतत्वं हि भाष्यते" इत्य् उक्तम् अमृतत्वम् अर्चिर्-आदि-गति-फलं विवक्षितम् ॥  
+"आत्म-याजी श्रेयान् न देव-याजी" इत्यत्र अर्चिर्-आदि-मार्ग-गन्तैव विवक्षित [[इतिश्च|इति च]] परोक्तिर् निरवकाशा ॥  
+"आत्म-याजी" इति (बृ. शं. भा.) उदाहृत-श्रुतिः देव-लोक-गतापेक्षया आत्म-याजिनः श्रेयस्त्वं वदति,  
+न तु "यो देवानां नाम-धा एक एव" (वि. क. सू.),
+
+> तद् यद् इदम् आहुर् अमुं [[यजामुयजत्यैकैकं|यजामुं यजेत्य् एकैकं]] देवम्, एतस्यैव सा विसृष्टिः, एष ह्य् एव सर्वे देवाः (बृ. ३.४.६)
+
+इत्य् अत्रोक्त-[[कउ|??]]-देव-भूत-पर-ब्रह्म-रूप-याज्य्-अपेक्षया ।  
+"एष [[उव|ह्य् एव]] सर्वे देवा" इत्यत्र [[एतच्छन्दस्य|एतच्-छब्दस्य]] "आत्मैवेदम् अग्र आसीत्" इति पूर्वे (३.४.१)  
+"आत्मेत्य् एवोपासीत" (३.४.७)  
+"ब्रह्म वा इदम् अग्र आसीत्, तद् आत्मानम् [[एवावत्|एवावेत्]]" (३.४.१०)  
+इत्य् उभयत्र ब्रह्मात्म-शब्द-प्रतिपाद्य इत्य् अर्थः ।  
+अत एव छान्दोग्ये उपकोसल-विद्यायां -
+
+> एष देव-पथो [[सपनान्|स एनान्]] ब्रह्म गमयति एष देव-पथो ब्रह्म-पथः (४.१५.६)
+
+इत्यत्र ब्रह्म-पथ-शब्द-प्रयोगेणापि [[पूर्वोक्तार्थी|पूर्वोक्तार्थो]] दृढी-कृतः ।  
+"एनान् ब्रह्म गमयति" इत्यत्र [[परब्रह्मणाएव|पर-ब्रह्मण एव]] विवक्षितत्वेन पर-ब्रह्म-प्रापक-पन्था एव ब्रह्म-पथ इत्यत्र विवक्षितः ।  
+एवं श्रुति-तात्पर्यम् अनुसृत्यैव "भाक्तं वाऽनात्म-वित्वात् तथा हि दर्शयति" इत्यत्र पञ्चाग्नि-निष्ठस्यात्म-[[विच्वं|वित्त्वं]] सूत्र-कारः प्रतिपादयति ।  
+पञ्चाग्नि-विद्या-निष्ठस्यात्म-वित्त्वं भगवता सम्यक् साधितम् ।  
+(श्री-भाष्ये) सर्व-व्यापकत्वे ऽपि प्रकृति-मण्डलाद् ऊर्ध्व-देशावच्छेदेनैव ।  
+मुक्ति-[[साघन|साधन]]-सकल-विद्या-निष्ठानाम् उत्क्रान्त्य्-अर्चिर्-आदि-गति-द्वारैव ब्रह्म-प्राप्तिर् इति श्रुति-[[तात्पर्य|तात्पर्यं]] याज्ञवल्क्येन निर्धारितं भवति ।  
+सद्-विद्या-निष्ठस्यापि
+
+> तस्य तावद् एव चिरं यावन् न विमोक्ष्ये अथ संपत्स्ये
+
+इत्यत्र अथेत्य् अनेन द्वि-वारम् उत्क्रान्ति-प्रतिपादनेन च
+
+> अस्माच् छरीरात् समुत्थाय परं [[ज्योतिरूपसम्पद्य|ज्योतिर् उपसम्पद्य]] स्वेन रूपेणाभिनिष्पद्यते
+
+इत्यत्र [[निधारयिष्यमाण|निर्धारयिष्यमाण]]-संपत्तिर् एव, नान्य-विधा ।  
+"शरीरात् समुत्थाय" इत्यत्र उत्थानं धूमादि-मार्गानुयायिनाम् अपि वर्तत इति तद्-व्यावृत्तये "सम्" इत्य् उक्तम् ।  
+अनावृत्ति-पर्यन्तत्वम् एव "सम्" इत्य् अत्र विवक्षितम् ।  
+एवं श्रुति-[[तात्पर्य|तात्पर्यं]] "भोगेन [[वितरे|त्व् इतरे]] क्षपयित्वाऽथ संपत्स्यते", "[[संपद्याविर्भावरस्वेन|संपद्याविर्भावः स्वेन]] शब्दात्", "[[अनावृत्तिशब्दात्|अनावृत्तिः शब्दात्]]" इति सूत्र-त्रयेण सूत्र-कृता सूचितम् ॥
+
+
+## ब्रह्म-विद्-आप्नोतीत्यादि-श्रुतीनां परमात्म-प्राप्ति-परत्वम्
+
+एतेन
+
+> "ब्रह्म-विद् आप्नोति परम्" इत्यादिषु तु सत्य् अप्य् [[आप्नोतर्|आप्नोतेर्]] गत्य्-अर्थत्वे वर्णितेन न्यायेन देशान्तर-[[प्राप्तयसंभवात्|प्राप्त्य्-असंभवात्]] ।  
+> स्वरूप-प्रतिपत्तिर् एवेयम् अविद्याऽध्यारोपित-नाम-रूप-प्रविलयापेक्षयाऽभिधीयते "ब्रह्मैव सन् ब्रह्माप्येति" इत्यादिवद् इति द्रष्टव्यम्
+
+(शं. ४.३.१३) इत्य् उक्तिर् निरवकाशा ।  
+"आप्नोति", "[[अप्यति|अप्येति]]" इत्य् अनयोर् [[गेण । र्थकत्वकल्पन स्यान्याय्यत्वात्|गौणार्थकत्व-कल्पनस्यान्याय्यत्वात्]] ।  
+"पर्याप्त-कामस्य कृतात्मनस् तु" (मु.) इति [[श्रुतिरापे|श्रुतिर् अपि]] न बाधिका ।  
+"[[यो काम|यो ऽकाम]] - आत्म-कामः" इत्य् उक्त्या उत्क्रमणादि-फल-कामनायाः आत्म-कामनान्तर्भूतत्वात् ।
+
+[[P44]] "ब्रह्म-विद् आप्नोति" इत्य् अनन्तरं "तद् एषाभ्युक्ता । सत्यं ज्ञानम्" इत्यादौ
+
+> सो [[ऽश्नते|ऽश्नुते]] सर्वान् कामान् सह ब्रह्मणा विपश्चिता
+
+इत्य् उपक्रमे उक्तार्थस्य
+
+> अस्माल् [[लोकान्प्रेत्य|लोकात् प्रेत्य]] -- एतम् आनन्द-मयम् आत्मानम् उपसंक्रम्य इमान् लोकान् कामान्नी काम-रूप्य् अनुसञ्चरन्
+
+इत्य् उपसंहारे विशदीकरणेन उपक्रमोपसंहारयोर् [[ऐकार्थेन|ऐकार्थ्येन]] प्राग्-उक्त-दिशा आत्म-काम एवायम् इत्य् अर्थः प्रतिपादितः ।  
+"[[मान्त्रवार्णिकम्|मान्त्रवर्णिकम्]] एव च गीयते" इति सूत्रे व्यासो ऽप्य् उपक्रमोपसंहार[[येोरैकार्थ्यम्|योर् ऐकार्थ्यम्]] आवेदयति ।  
+अत्र "गीयत" इत्य् अत्र "एतत् साम गायन्न् आस्ते" इत्य् उपसंहारोक्त-गानम् एव विवक्षितम् इति स्फुटम् ॥
+
+एवं नदी-समुद्र-[[हृष्टान्तोक्तिरापे|दृष्टान्तोक्तिर् अपि]] न [[वाधिका|बाधिका]] ।
+
+> यथा [[नद्यरस्यन्दमानात्समुद्रे|नद्यस् स्यन्दमानाः समुद्रे]] ऽस्तं गच्छन्ति नाम-रूपे विहाय ।  
+> तथा [[विद्वा- नामरूपाद्|विद्वान् नाम-रूपाद्]] विमुक्तः परात् परं पुरुषम् [[उपति|उपैति]] दिव्यम्
+
+इत्य् आथर्वणे नदी-समुद्र-दृष्टान्तोक्त्य्-अनन्तरं "परात् परं पुरुषम् उपैति दिव्यम्" इत्य् उक्तौ देश-विशेषावच्छेदेन प्राप्तिर् एव फलं विवक्षितम् इति स्फुटं प्रतीयते ।  
+"दिव्यम्" इत्य् अस्य प्रकृति-मण्डलाद् ऊर्ध्व-देश-विशेष-सम्बन्धिनम् इत्य् अर्थः ।
+
+## अपर-ब्रह्म-विषय-गति-पक्ष-निरासः (ब्र. सू. ४.३.१४)
+
+यद्यपि परैः प्रतिषिद्ध-सर्व-विशेषत्वाद् [[द्वहाण:|ब्रह्मणः]]  
+"निष्कलं निष्क्रियं शान्तं निरवद्यं निरञ्जनम्" (बृ. श्व. ६.९),  
+"अस्थूलम् [[अनण्वड्डस्वम्|अनण्व् अह्रस्वम्]] अदीर्घम्" (बृ. ५.८.८),  
+"स बाह्याभ्यन्तरो ह्य् अजः" (मु. २.१.२),  
+"स वा एष महान् अज आत्मा[[ऽजराऽमरोऽमृतो.|ऽजरो ऽमरो ऽमृतो]] ऽभयो ब्रह्म" (बृ. ६.४.२५),  
+"स [[एप|एष]] नेति नेत्यात्मा" इत्यादि-[[स्मृति|श्रुति]]-विशेषेभ्यः  
+न देश-काला[[विशेष|दि-विशेष]]-योगः परमात्मनि कल्पयितुं शक्यते ।  
+[[उत्पच्यादि|उत्पत्त्यादि]]-श्रुतीनाम् अप्य् अनन्यार्थत्वम् इति चेत् ?  
+न, तासाम् एकत्व-प्रतिपादन-परत्वाद् विशेष-निराकरण-श्रुतीनां निराकाङ्क्षार्थत्वात् ।  
+नैवम् [[उत्पच्यादि|उत्पत्त्यादि]]-श्रुतीनां निराकाङ्क्षार्थ-प्रतिपादन-सामर्थ्यम् अस्ति ।  
+प्रत्यक्षं तु तासाम् अन्यार्थत्वं समनुगम्यते ।  
+तथा हि - "तत्रैतच् [[छु|छुङ्गं]] समुत्पतितं सौम्य विजानीहि नेदम् अमूलं भविष्यति" (छा. ६.८.३) इत्य् उपन्यस्य  
+उदर्के सत एवैकस्य जगन्-मूलस्य [[विशेयत्वं|विज्ञेयत्वं]] दर्शयति
+
+> यतो वा इमानि भूतानि जायन्ते, येन जातानि जीवन्ति, यत् प्रयन्त्य् [[आ सांवंशान्ति|अभिसंविशन्ति]]
+
+इति च ।  
+एवम् [[उत्पत्यादि|उत्पत्त्यादि]]-श्रुतीनाम् एकात्म्यावबोधन-परत्वाद् नानेक-शक्ति-[[योगेो|योगो]] ब्रह्मणः ।  
+अतश् च गन्तव्यत्वानुपपत्तिः ।  
+"न तस्य प्राणा उत्क्रामन्ति", "ब्रह्मैव सन् ब्रह्माप्येति" (बृ. ६.४.६) इति च गतिं निवारयति ।  
+[[शास्त्रच|शास्त्रं च]] "यत्र हि द्वैतम् इव भवति तद् इतर इतरं पश्यति" इत्यादिना  
+अप्रबुद्ध-विषये प्रत्यक्षादि-व्यवहारम् उक्त्वा  
+पुनः प्रबुद्ध-विषये "यत्र त्व् अस्य सर्वम् आत्मैवाभूत्" इति तद्-अभावं दर्शयति ।  
+तद् एवं पर-ब्रह्म-[[विचौ|विधौ]] गन्तव्यादि-विज्ञान[[स्यात्राधितत्वात्|स्य बाधितत्वात्]] न कथञ्चन गतिर् उपपादयितुं शक्या ।  
+किं-विषयाः पुनर् गति-श्रुतय इति ?  
+उच्यते - "सगुण-विद्या-विषया [[भविष्यतीति|भविष्यन्तीति]]" इत्यादि, "तस्माद् अपर-ब्रह्म-विषया गतिः" ।
+
+> किं द्वे ब्रह्मणी परम् अपरं चेति ? [[त्राढंद्वे|बाढं द्वे]] — "एतद् वै सत्य-काम परं चापरं च ब्रह्म [[यर्दाकार|यद् ओङ्कार]]" इत्यादि-दर्शनात्
+
+(४.३.१४) इत्य् उक्तम् ॥
+
+तथाऽपि नायम् अर्थः श्रुतौ विवक्षितः ।  
+"य [[ईशेोऽस्य|ईशे ऽस्य]] जगतो नित्यम् एव नान्यो हेतुर् विद्यत [[र्हशनाय|ईशनाय]]"  
+इत्य् अत्रेशन[[स्याविद्यायहेतुकत्वम्|स्याविद्याऽहेतुकत्वम्]] उपपाद्य  
+"निष्कलम्" इत्यादि-श्रुतौ "[[निश्वद्यम्|निरवद्यम्]]" इत्य् अविद्या-संबन्धो ऽपि व्युदस्तः ।  
+"किं कारणं ब्रह्म, कुतः स्म जाता" (श्वे. उ.) [[इत्युनिदुपक्रमेण|इत्य् उपनिषद्-उपक्रमेण]]
+
+> यस्य देवे परा भक्तिर् यथा देवे तथा गुरौ ।  
+> तस्यैते कथिता ह्य् अर्थाः प्रकाशन्ते महात्मनः ॥
+
+इत्य् उपसंहारेण च कारण-वाक्यानां राज-कुमार-नय-तात्पर्यकत्वेन  
+पितरि पुत्रस्येव जगत्-पितरि पर-ब्रह्मणि तद्-भक्त्या  
+"[[सोऽभुते|सो ऽश्नुते]] सर्वान् कामान् सह ब्रह्मणा विपश्चिता" इत्य् अत्रोक्त-निखिल-गुण-विभूत्यादि-विशिष्ट-ब्रह्मानुभव-रूप-यावद्-अर्थ-प्रकाशः प्रतिपाद्यत इति  
+सविशेषम् एव तत्रोपनिषदि विवक्षितम् ॥  
+"अस्थूलम्" इत्यादौ बहुव्रीहिम् अङ्गी-कृत्य  
+स्थूल-शून्याद्य्-अर्थकत्वस्य [[अद्वैतरनरक्षणे|अद्वैत-रत्न-रक्षणे]] मधुसूदन-सरस्वत्य्-उक्तत्वे ऽपि  
+उपनिषद्-भाष्ये शङ्कराचार्यैः स्थूलाभिन्नम् इत्याद्य्-अर्थस्यैव प्रतिपादनेन  
+स्वरूप-परिणाम-रूप-गन्धादि-शून्यम् एव सविशेषं तत्र प्रतिपाद्यं न तु निर्विशेषम् ।  
+अत एव
+
+> एतस्य वा अक्षरस्य [[प्रशासन|प्रशासने]] गार्गि सूर्या-चन्द्रमसौ विधृतौ तिष्ठतः
+
+इत्यादि "य एतद् अक्षरं गार्गि विदित्वाऽस्माल् लोकात् [[प्रति|प्रैति]] स ब्राह्मणः" (बृ. उ.) इत्य् अन्तेन [[सर्विशेष|सविशेष]]-प्रतिपादनं सङ्गच्छते ।  
+अत्राक्षर-वेदितुः "[[भस्माल्लो- कानैति|अस्माल् लोकात् प्रैति]]" इत्यत्र लोकान्तर-प्राप्ति-प्रतीत्या  
+"स ब्राह्मण" इत्यत्र "ब्रह्म अणति" इति व्युत्पत्त्या ब्रह्म-जीवनं लोकान्तरे एवेति प्रतीयते ।  
+तत्-पूर्वे
+
+> यो वा एतद् अक्षरं [[गायविदित्वाऽस्मिलोके|गार्ग्य् अविदित्वाऽस्मिंल् लोके]] यजते जुहोति तपस् तप्यते बहूनि वर्ष-सहस्राण्य् अन्तवद् एवास्य तद् भ[[P45]]वति ।  
+> यो वा एतद् अक्षरं गार्ग्य् अविदित्वाऽस्माल् [[लोकाप्रति|लोकात् प्रैति]] स कृपणः (बृ. ५.८.१०)
+
+इति वाक्यं काण्व-पाठीयम् ।  
+"अन्तवान् [[एवासा|एवासौ]] स लोको भवति" इति माध्यन्दिन-पाठः ।  
+एतद्-वाक्य-[[पयालोचनायाम्|पर्यालोचनायाम्]] अक्षर-वेदितुः अस्माल् लोकात् प्रयतः अनन्त-लोकावाप्तिः फलम् इति सूच्यते ।  
+"[[सचाह्याभ्यन्तरोह्यजः|स बाह्याभ्यन्तरो ह्य् अजः]]" इत्य् एतत्-पूर्वे "दिव्यो ह्य् अमूर्तः पुरुषः" इत्यत्र दिव्यत्व-[[आविशेषणेन|विशेषणेन]]  
+"परात् परं पुरुषम् उपैति दिव्यम्" इत्यत्र प्राप्यो यः पुरुषः स एव विवक्षितः ।  
+पुरुष-शब्दस्य जीव-सर्व-पाप-दाहकः, जगत्-कारण-भूतः, सर्व-शरीरी, सर्व-फल-दायीत्य् अर्थः प्राग् एव [[प्रतिपादिताः|प्रतिपादितः]] ॥  
+"स वा एष महान् अज आत्मा" (बृ. ६.४.२५) इत्यादि-श्रुतिः  
+"स वा एष महान् अज आत्मा यो ऽयं विज्ञान-मयः प्राणेषु" (६.४.२२) [[इत्यायुक्त|इत्याद्य्-उक्त]]-सविशेष-ब्रह्म-वेदितुः फल-वाक्यम् ।  
+अत्र सविशेष-विद्यैव विवक्षितेति याज्ञवल्क्येन निर्धारितम् इति पूर्वम् एवोक्तम् ॥
+
+## बृहद्-आरण्यके "नेति नेती"त्य्-आदि-वाक्यानां सविशेष-परत्वम्
+
+षष्ठे [[द्वितीयब्राह्मणान्त|द्वितीय-ब्राह्मणान्ते]] "[[नेतितेति|नेति नेति]]" इत्य् अनन्तरम् "[[अभयवै|अभयं वै]] जनक [[प्राप्तोसीति|प्राप्तो ऽसीति]] होवाच याज्ञवल्क्यः" इत्य् उक्त्या  
+[[चतुर्थ- ब्राह्मणान्त|चतुर्थ-ब्राह्मणान्ते]] "अभयं ब्रह्म, अभयं ह वै ब्रह्म भवति य एवं वेद" इत्यत्र भू-धातुः [[प्राप्तयर्थकएव|प्राप्त्य्-अर्थक एव]] ।  
+तत्-पूर्वे
+
+> विपापो विरजो विचिकित्सो ब्राह्मणो भवति । एष ब्रह्म-लोकस् सम्राट्, एनं प्रापितो ऽसीति होवाच याज्ञवल्क्यः
+
+इत्यत्र ब्रह्म-प्राप्तिर् एव पूर्वम् अभिहिता ।  
+अतो "ब्रह्म भवति" इत्यत्र ब्रह्म-प्राप्तिर् एव विवक्षिता ।  
+अत्र "ब्राह्मणो भवती"त्य् अत्र ब्रह्म अणति इति ब्राह्मणः — ब्रह्म-प्राप्ति-कालिकम् एव ब्राह्मण्यम् ।  
+एतेन गार्गि-ब्राह्मणे "अस्माल् लोकात् [[प्रति|प्रैति]] [[ब्रह्माण:|ब्राह्मणः]]" इत्यत्र ब्रह्म-प्राप्ति-कालिकम् एव ब्राह्मण्यं विवक्षितम् ।  
+अत्र (शं.) भाष्ये "[[सत्रा एपमहानज|स वा एष महान् अज]] आत्माभयो ब्रह्म" इत्य् अस्य व्याख्याने
+
+> [[अभत्र|अभय]] आत्मा एवं गुण-विशिष्टः किम् [[असोब्रा|असौ? ब्रह्म]] परिवृढं निरतिशयं महद् इत्य् अर्थः ।  
+> अभयं ब्रह्म प्रसिद्धम् एतल् लोके "अभयं वै ब्रह्मे"ति ।  
+> तस्माद् युक्तम् एवं गुण-विशिष्ट आत्मा ब्रह्मेति
+
+इत्य् उक्तम् ॥  
+एतेन बृह-धात्व्-अर्थ-निरतिशय-महत्त्वं गुण-भूयिष्ठत्वम् अन्तरा न घटत इत्य् उक्तं भवति ।  
+इमम् अर्थम् अनुसृत्यैव (पं. पा.) विवरणे "गुण-भूयिष्ठं दोष-शून्यं च महान्तं कथयन्ति" इत्य् उक्तिः ।
+
+> महद् भूतम् अनन्तम् [[अपार|अपारं]] विज्ञान-घन एवैतेभ्यो भूतेभ्यस् समुत्थाय तान्य् एवानुविनश्यति
+
+इति प्राग्-उदाहृत-वाक्ये सामानाधिकरण्येनान्वयः मत-द्वये ऽपि तुल्यः ॥
+
+प्रतर्दन-विद्यायाम् - "त्रि-शीर्षाणं [[स्वाष्ट्रम्|त्वाष्ट्रम्]] अहनम्" इत्य् अत्रोक्त-त्वाष्ट्र-हन्तृत्वस्य यथा विशेषणे ऽन्वयः तथाऽत्रापि एतद्-वाक्यार्थः ।  
+तत्र चोपासा-त्रैविध्यं विशेषण-त्रय-निबन्धनं सूत्र-कृतः विवक्षितम् इति प्राग् एव निरूपितम् ।  
+अतः "महद् भूतम् अनन्तम्" [[इत्यादी|इत्यादौ]] सामानाधिकरण्यस्य नानुपपत्तिः ।  
+"अभयं वै जनक प्राप्तो ऽसि" इति वाक्यं "नेति नेति" इति वाक्यानन्तरम् ।  
+"अभयं वै ब्रह्म भवति" इति वाक्यात् [[पूर्व|पूर्वं]] "नेति नेती"ति वाक्यम् इति "नेति नेती"ति वाक्य-द्वयम् उत्तर-वाक्यार्थानुगुणम् एव [[ने य|ज्ञेयम्]] ।  
+एतद्-उत्तरं मैत्रेयी-ब्राह्मणे "नेति नेती"ति वाक्यं वर्तते ।  
+मैत्रेयी-ब्राह्मणस्य सविशेष-विद्या-[[परलं|परत्वं]] याज्ञवल्क्य-संमतम् इति पूर्वम् [[एवा- क्तम्|एवोक्तम्]] ।  
+मैत्रेयी-ब्राह्मणे "नेति नेती"त्य् अनन्तरं "विज्ञातारम् [[अरकेन|अरे केन]] विजानीयात्" इति वाक्य-सत्त्वेनापि तद्-ब्राह्मणस्य सविशेष-परत्वम् एव ।  
+अतः षष्ठे "नेति नेती"ति वाक्य-त्रयस्य न [[सविशेप|सविशेष]]-बाधकत्वम् ।  
+चतुर्थे [[मूर्तीमूर्त|मूर्तामूर्त]]-ब्राह्मणे
+
+> अथात [[आदेशों|आदेशो]] नेति नेति न ह्य् एतस्माद् इति नेत्य् अन्यत् परम् अस्ति । अथ नाम-धेयं सत्यस्य सत्यम् इति प्राणा वै सत्यं तेषाम् एष सत्यम्
+
+इति श्रूयते ।  
+"प्राणा वै" इत्यादि-वाक्यम् अजातशत्रु-ब्राह्मणान्ते
+
+> स यथाऽग्नेः [[क्षुद्राविष्फुलिङ्गा|क्षुद्रा विस्फुलिङ्गा]] व्युच्चरन्ति एवम् एतस्माद् आत्मनः
+
+इत्यादि-वाक्यानन्तरं "तस्योपनिषत् सत्यस्य सत्यम्" इत्य् अतः परम् अपि श्रूयते ।  
+"तस्योपनिषत्" इत्य् अत्राभिधायक-[[शब्दे .|शब्दो]] विवक्षित इति (शं.) भाष्ये व्यक्तम् ।  
+एतद्-वाक्य-विशदीकरणं [[मूर्तीमूर्त|मूर्तामूर्त]]-ब्राह्मणम् इति [[परेषामापे|परेषाम् अपि]] संमतम् ।  
+"अथात आदेशो [[नैतिनेति|नेति नेति]]" इत्यत्र "[[द्वेबाव|द्वे वाव]] ब्रह्मणो रूपे" इत्यत्र या रूपेयत्ता प्रकृता [[तस्यादव|तस्या एव]] निषेध इति "प्रकृतैतावत्त्वं हि प्रतिषेधति" इत्यत्र सूत्र-कृतैव स्थापयिष्यते ।  
+रूप-सामान्य-[[नि घस्य|निषेधस्य]] विवक्षितत्वे नाम्नोश् च निषेधेन "अथ नाम-धेयं" "तस्योपनिषद्" इत्य् अस्य रूप-[[प्रतिषेधति|प्रतिषेध]] इत्यादिक्रमं विहाय "प्रकृतैतावत्त्वं हि प्रतिषेधति" इति [[निर्देशस्यन्वासाङ्गत्यम्|निर्देशस्यासङ्गत्यम्]] ।  
+लक्ष्य-निर्विशेष-परत्वम् अस्य वाक्यस्य नैव घटते ।  
+"[[प्राणाव|प्राणा वै]] सत्यं तेषाम् एष सत्यम्" इत्यत्र प्राण-शब्दः जीव-परः ।  
+"तस्योपनिषत्" "अथ नाम-धेयम्" इत्यत्र [[शतया|श्रुत्या]] बाधक-शब्दस्य विवक्षितत्वेन
+
+> [[P46]] [[सत्याह्वं|??]] प्राणास् सत्यास् तदात्मनः ।  
+> क्षेत्र-ज्ञस् तद्-[[उपाधित्वासत्य|उपाधित्वात् सत्य]] इत्य् अभिधीयते ॥ (बृ. ४.३.२४४)
+
+इति वार्तिकम् ।  
+"[[चाभवत्|सच्च त्यच्चाभवत्]]" इति श्रुत्य्-अन्तर-[[प्रसिद्धि|प्रसिद्धिम्]] उक्ते ऽर्थे द्योतयति हि-शब्दः" इत्य् आनन्दगिरि-विवरणम् ॥
+
+"सच्च त्यच्चाभवत्" इत्य् एतद्-उत्तरं "[[विज्ञानंश्वाविज्ञानं|विज्ञानं चाविज्ञानं]] च [[सत्यचानृतंच|सत्यं चानृतं च]] सत्यम् अभवत्" इत्य् अत्राचिज्-जीवयोर् उभयोस् सत्यत्वं स्पष्टम् उक्तम् ।  
+छान्दोग्ये "प्राणो वा आशाया भूयान्" (छा. [[१.१५|७.१५]]) इत्याद्य्-अनन्तरम् "[[एषतुवा अभिवदति|एष तु वा अतिवदति]] यस् सत्येनातिवदति" इत्यादि-वाक्येन "यत्र नान्यत् पश्यति स भूमा" इति वाक्ये भूम-शब्दस्य परमात्म-परत्वं निर्धारितम् ।  
+तत्र प्राण-शब्दः जीव-परः ।
+
+## प्रजापति-विद्यायां प्राण-संप्रसाद-शब्दानां जीव-परत्वम्
+
+प्रजापति-विद्यायाम् "एष संप्रसादो ऽस्माच् छरीरात् समुत्थाय" (छा. [[७.१२|८.१२]]) [[इत्यादी|इत्यादौ]]  
+"स यथा प्रयोग्य आचरणे युक्तः एवम् एवाऽस्मिञ् छरीरे प्राणो युक्तः" (छा. [[३|८.१२.३]]) इत्यत्र प्राण-शब्दः जीव-परः ।  
+एतत्-तात्पर्येणैव "भूमा संप्रसादाद् अध्य् उपदेशात्" इत्यत्र संप्रसाद-शब्दस् सूत्र-कृता प्रयुक्तः ।  
+"अस्माच् छरीरात् समुत्थाय" इत्य् उपक्रमे "अस्मिञ् छरीरे प्राणो युक्तः" इत्य् उपसंहारे च शरीर-संबन्ध-वियोगस्य शरीर-संबन्धस्य च प्रतिपादनात्  
+शरीर-संयुक्तस्यैव मुक्तेः [[पूर्व|पूर्वं]] शरीर-वियोगस्याभिप्रेतत्व-निश्चयेन प्राण-शब्दो जीव-पर इति सूत्र-कृद्-आशयः ।  
+तद्-अनन्तर-वाक्ये "अथ [[येोवेदेदं|यो वेदेदं]] जिघ्राणीति स आत्मा गन्धाय घ्राणम्" इत्यादि श्रूयते ।  
+तत्रात्मन्-शब्दः "यच् चास्य सन्ततो भाव" इति निर्वचनानुसारेण व्याप्ति-[[योग्य धर्मभूतज्ञानवजीवपरः|योग्य-धर्म-भूत-ज्ञानवज्-जीव-परः]] ।  
+"गन्धाय घ्राणम्" [[इत्य- वेन्द्रियाणां|इत्य् अत्रेन्द्रियाणां]] धर्म-भूत-ज्ञान-विषय-सम्बन्ध-सम्पादनम् एव [[कार्ये|कार्यं]],  
+न तु नैयायिक-मतवद् आगन्तुक-ज्ञानोत्पादकत्वम् इत्य् अर्थो विवक्षितः ।  
+प्रजापति-विद्योपक्रमे "य आत्माऽपहत-पाप्मा" इत्य् अत्रात्मन्-शब्द उक्तार्थक एव ।  
+अत एव सत्य-काम-सत्य-सङ्कल्प-पर्यन्तस्योपक्रमोक्त-पारमार्थिक-जैव-रूपस्य  
+"एष संप्रसादो ऽस्माच् छरीरात् -- अभिनिष्पद्यते" [[इत्यन्त्राभिनिष्पत्तिकथनं|इत्य् अत्राभिनिष्पत्ति-कथनं]] सङ्गच्छते ।  
+"स्वेन रूपेणे"ति सामान्यत उक्त्या उपक्रमे आत्मन्-शब्द-विवक्षितस्य  
+"अथ यो वेदेदं [[जिम्राणीति|जिघ्राणीति]]" इत्य् उत्तर-श्रुतौ स्फुटं प्रतिपादितस्य धर्म-भूत-ज्ञानस्याप्य् अभिव्यक्तिर् विवक्षितेति प्रतीयते ॥
+
+
+## भूम-विद्यायां प्राण-सत्य-शब्दयोर् जीव-परत्वम्
+
+एतेन उपक्रमे [[आत्मन|आत्मन्]]-शब्दः,  
+"[[एक|एष]] संप्रसाद" इत्यत्र संप्रसाद-[[शन्द:|शब्दः]],  
+"[[अस्मिन्शरीरे|अस्मिञ् छरीरे]] प्राणो युक्त" इत्यत्र प्राण-शब्दः,  
+"[[अथयोद|अथ यो वेदेदं]] - स आत्मा" इत्य् अत्रात्मन्-शब्दश् चैकार्थकः ।  
+"[[अस्मिन्न्प्राणो|अस्मिन् प्राणो]] युक्तः" इत्य् अपरिशुद्ध-जीवस्य शरीर-युक्तस्य प्राण-शब्देन प्रतिपादने ऽपि  
+"एष तु वा अतिवदति यस् सत्ये[[न । तिवदति|नातिवदति]]" इति प्राणापेक्षया भूम्नः उत्कर्ष-प्रतिपादन-वाक्ये सत्य-शब्द-प्रयोगेण  
+सत्य-शब्दस्य दहर-विद्यायां "एष संप्रसादो ऽस्माच् छरीरात् समुत्थाय" इति वाक्यानन्तरं
+
+> तस्य ह वा एतस्य ब्रह्मणो नाम सत्यम् इति ।  
+> तानि ह वा एतानि त्रीण्य् अक्षराणि [[सत् वियम्|सत्-ति-यम्]] इति ।  
+> तद् यत् सत् तद् अमृतम्, अथ यत् ति तन् [[मयै|मर्त्यम्]], अथ यद् [[यतेनोभौ|यं तेनोभौ]] यच्छति
+
+इति सत्य-शब्द-निर्वचने ऽमृत-शब्द-प्रयोगेण  
+परिशुद्ध-जीव-नियामकत्वम् अपि उपसम्पत्तव्य-ब्रह्मणो वर्तत इति बोधनेन  
+भूम-विद्यायां प्राण-शब्दः परिशुद्ध-जीव-परः ।  
+"को [[ह्यत्रान्यात्|ह्य् एवान्यात्]] कः प्राण्यात्" इत्यत्र पृथक् प्रकर्षेणाननस्योक्त्या मुक्त-जीवो ऽपि प्राण-शब्द-तात्पर्य-विषय इति निश्चीयते ।  
+तद् एतत् सर्वम् अभिप्रेत्याह वृत्तिकारः —
+
+> [[भूमावेवेति|भूमा एवेति]] — भूमा ब्रह्म, नामादि-परम्परया आत्मनः ऊर्ध्वम् अस्योपदेशात्
+
+इति ।  
+अत्र ब्रह्मात्मन्-शब्द-द्वय-प्रयोगेण सूत्रे संप्रसाद-शब्द-[[ता पर्यविपयीभूतः|तात्पर्य-विषयी-भूतः]] प्राग्-उदाहृत-श्रुत्य्-अनुसारेण प्राण-शब्दार्थ आत्मा इत्य् अर्थो व्यञ्जितः ।  
+"सत् ति यम्" इति छान्दोग्य-श्रुत्य्-अनुसारेण  
+"[[सञ्चत्यच्चाभवत्|सच्च त्यच्चाभवत्]], [[स यचानृतंव|सत्यं चानृतं च]] सत्यम् अभवत्" इति तैत्तरीय-वाक्ये सत्-[[सत्यशब्द यो|सत्य-शब्दयोर्]] जीव-परत्वम् ।  
+तत्र "सो ऽकामयत [[बहुम्यां|बहु स्यां]] प्रजायेय" इत्य् उत्पत्ति-प्रतिपादनानन्तरम्  
+उपादानोपादेययोर् अभेदः "परिणामात्" इति सूत्रे सूत्र-कृतो विवक्षितः ।  
+इदं च वाक्यं परैर् अपि तत्-सूत्र-भाष्ये (शं.) उदाहृतम् ॥  
+अतः सत्य-शब्दः तत्-तच्-छरीर-संयुक्त-जीव-पर एव ।  
+भूम-विद्यायाम् "आत्मतः प्राण" इति वाक्ये प्राण-शब्दो ऽप्य् उक्तार्थक एव ।  
+एवं चाजातशत्रु-ब्राह्मणान्ते
+
+> यथाऽ[[ग्मेः|ग्नेः]] क्षुद्रा [[विष्फुलिङ्गा|विस्फुलिङ्गा]] व्युच्चरन्ति एवम् एतस्माद् आत्मनः सर्वे प्राणाः
+
+इत्याद्य्-अनन्तरं "प्राणा वै सत्यं तेषाम् एष सत्यम्" इत्यत्र प्राण-शब्दो ऽपि जीव-[[षरः|परः]] ॥
+
+एतत्-[[पूर्व|पूर्वं]] "तद् एषां प्राणानां विज्ञानेन विज्ञानम् आदाय" इत्यादौ  
+धर्म-भूत-ज्ञानस्य करण-व्यापार-विरहेण इन्द्रिय-द्वारक-[[P47]]विषय-सम्बन्ध-विरहस्य प्रतिपादनेन जीवानां ज्ञान-सङ्कोचो बोधितः ।  
+अनन्तरं [[प्रत्रोधे|प्रबोधे]] व्युच्चरण-काले धर्म-भूत-ज्ञानस्य इन्द्रिय-द्वारक-विषय-सम्बन्धस्यानुभवेनैव प्रतीतिः संभवति ।  
+एवं च आत्मनः सत्य-शब्देनाभिधानेन स्वरूप-परिणाम-शून्यत्वम्,  
+उक्त-दिशा [[सङ्को वविकासवज्ज्ञानयज्जीवपरत्वं|सङ्कोच-विकासवज्-ज्ञानवज्-जीव-परत्वं]] प्राण-शब्दस्य प्रतीयत इति  
+"प्राणा वै सत्यम्" इत्यत्र जीवानां स्वरूप-परिणाम-शून्यत्वेन सत्यत्वं,  
+"तेषाम् एष सत्यम्" इत्यत्र जीवानां स्वरूप-परिणाम-शून्यत्वे ऽपि धर्म-भूत-ज्ञानस्य सङ्कोच-विकासवत्वेन  
+परमात्मनः धर्म-भूत-ज्ञान-सङ्कोच-विकास-विरहेण  
+कदाचिद् अपि सङ्कोच-शून्य-धर्म-भूत-ज्ञानवतः परमात्मनः तेभ्यो ऽपि नित्यत्वं विवक्षितम् इत्य् अर्थः निर्मत्सराणां स्फुटं प्रतीयते ।
+
+## "अथात आदेशो नेति नेती"ति श्रुतेर् नात्मान्य-सामान्य-निषेध-परत्वम्
+
+"अथात आदेशो नेति नेति" इत्यत्र नात्मान्य-सामान्य-निषेधः विवक्षितः,  
+"[[द्वेवा|द्वे वाव]] ब्रह्मणो रूपे" इत्याद्य्-उपक्रम-वैफल्याद् इत्यादि पूर्वम् एवोक्तम् ।  
+सूत्रे प्रकृत-शब्दाभावे ऽपि इयत्ता-निषेधस् [[सिद्धयतीति|सिद्ध्यतीति]]  
+प्रकृत-शब्दः रूपाणां ब्रह्म-संबन्धित्वेन प्रमाणान्तर-[[आ प्रज्ञातानां|अप्रज्ञातानां]] [[पूर्व|पूर्वं]] ब्रह्म-सम्बन्धित्व-प्रतिपादनेन प्रतिषेधासंभव-बोधनार्थः ।  
+निषेधार्थम् अनुवाद इति न घटते ।  
+अनन्तरं नामादि-संबन्धस्य श्रुतौ प्रतिपादनात् ।  
+एतेन निर्गुण-श्रुत्या निषेधार्थे पूर्वम् अनूदितानां गुणानां निषेध [[इत्याशा- ऽपि|इत्य् आशाऽपि]] निरस्ता ।  
+निषेधानन्तरम् अपि बहु-गुण-सम्बन्ध-प्रतिपादनेन तथोक्त्य्-असम्भवाद् इति सूचितम् ॥
+
+"प्राणा वै सत्यं तेषाम् एष सत्यम्" इत्यत्र जीवापेक्षया परस्योत्कर्ष एवोक्तः ।  
+"तेषाम् एष" इत्यत्र "[[एत्र|एष]]" इति पुल्-लिङ्ग-निर्देशः किम्-अर्थ इति विचारणीयम् ।  
+पूर्वे निर्दिष्ट-ब्रह्म-शब्दस्य सत्य-शब्दस्य च नपुंसक-लिङ्गत्वेन नपुंसक-निर्देश एवोचितः ।  
+एवं स्थिते "एष" इति पुल्-लिङ्ग-निर्देशः  
+पूर्वं "तस्य ह [[वैतस्य|वा एतस्य]] पुरुषस्य रूपम्" इत्यादिना तृतीय-पुरुष-रूप-कथनावसरे पुरुष-शब्दस्य पुल्-[[लि सत्वेन|लिङ्गत्वेन]] तत्-तात्पर्यकः ।  
+"तस्य [[द्वैतस्य|ह वा एतस्य]] पुरुषस्ये"त्यत्र "[[देवाव|द्वे वाव]] ब्रह्मणो रूपे" इत्यत्र च ब्रह्मणः पुरुषस्य चैक्यं प्रतिपादितम् ।  
+एवं निर्देशेन "[[तत्वौपनिषदं|तं त्व् औपनिषदं]] पुरुषं"
+
+> विज्ञानम् आनन्दं ब्रह्म रातिर् दातुः परायणं तिष्ठमानस्य तद्-विदः
+
+इति पञ्चमे वक्ष्यमाणार्थस् सूचितः ।  
+"तस्योपनिषत् सत्यस्य सत्यम्" इत्य् अजातशत्रु-[[त्राह्मणान्त|ब्राह्मणान्त]]-वाक्ये "सत्यस्य सत्यम्" इत्य् अस्यैवोपनिषत्त्वम् उक्तम् ।  
+अत्र "तेषाम् एष सत्यम्" इत्यत्र ब्रह्माभिन्न-पुरुषस्य सत्यत्वोक्त्या  
+[[ब्रह्माभिन|ब्रह्माभिन्न]]-पुरुष-प्रतिपादकत्वं "सत्यस्य सत्यम्" इत्य् उपनिषदः उक्तं भवति ।  
+[[पुरु-|पुरुष]]-शब्दस्य च "स यत् [[पूर्वेऽस्मात्|पूर्वो ऽस्मात्]] सर्वस्मात् सर्वान् [[पाम्पन|पाप्मन]] औषत्" इति तृतीये  
+"स वा अयं पुरुषः सर्वासु पूर्षु पुरिशयः" इति [[चतुर्थातच|चतुर्थे च]] निर्वचनम् ।  
+निर्वचन-द्वय-लब्धार्थ एव पञ्चमे "[[तत्वौपनिषदं|तं त्व् औपनिषदं]] पुरुषम्" इत्यत्र विवक्षितः ।  
+पुरुष-शब्दार्थ-विरोधेन अत्र आत्मान्य-निषेधो न विवक्षित इत्य् अप्य् एतेन सूचितम् ।  
+एवं "विज्ञानम् आनन्दं ब्रह्म रातिर् दातुः परायणं तिष्ठमानस्य तद्-विदः" इत्यत्र  
+ब्रह्मणः कर्म-विद्या-फल-दातृत्व-प्रतिपादन-विरोधेनापि नात्रात्मान्य-निषेधो विवक्षितः ।  
+किंतु रूपेयत्ताया एव निषेधः ।  
+अनन्तरं ब्रह्मणि बहु-गुण-प्रतिपादनाद् इति "प्रकृतैतावत्त्वं हि प्रतिषेधति ततो ब्रवीति भूयः" इति सूत्रे श्रुति-[[तात्पर्य|तात्पर्यं]] व्यास एव निर्धारयति ।  
+अत्र पर-मत-पर्यालोचनं गूढार्थ-संग्रहे द्रष्टव्यम् ॥
+
+पञ्चमे "स एष नेति नेति" इति श्रुतेर् अनन्तरं "तं त्व् औपनिषदं [[पुरुष|पुरुषं]] पृच्छामि" इति श्रुति-विन्यासेन  
+[[चतुर्थेपीत्थमेवा यविवक्षितइति|चतुर्थे ऽपीत्थम् एवायं विवक्षित इति]] निर्णीयते ।  
+षष्ठे "नेति नेती"त्य् अनन्तरम् "अभयं वै जनक [[प्राप्तोसि|प्राप्तो ऽसि]]" (बृ. २) इति,  
+चतुर्थे "नेति नेती"त्य् अनन्तरम् "एष [[ब्रहा|ब्रह्म]]-लोकः सम्राट् एनं [[प्रापितोसीति|प्रापितो ऽसीति]], अभयं वै ब्रह्म भवति" इत्यत्र  
+"विज्ञानम् आनन्दं ब्रह्म-परायणम्" इति पञ्चम-वाक्योक्त-परायण-शब्दार्थ एवाभिहितः ।  
+"नेति नेती"त्य् अनन्तरं ब्रह्मणः [[सविशेषम्व|सविशेषत्व]]-प्रतिपादनेन "नेति नेती"त्यत्र नात्मान्य-सामान्य-निषेधः ।  
+"[[नतिनेतीति|नेति नेती]]"ति शरीर-व्यतिरिक्तात्म-परम् इति [[शत्ररादयः|शङ्करादयः]] ।  
+असङ्गत्वं न संबन्ध-सामान्य-शून्यत्वम् ।  
+अनन्तरं धर्म-संबन्ध-प्रतिपादन-विरोधात् ।  
+किंतु
+
+> ध्यायतो विषयान् पुंसः [[समस्तेपूपजायते|सङ्गस् तेषूपजायते]] ।  
+> सङ्गात् सञ्जायते कामः कामात् क्रोधो [[भिजायते|ऽभिजायते]] ॥
+
+इति [[गीतोक-|गीतोक्त]]-दिशा विषयानुभव-जन्य-काम-क्रोधादि-हेतु-भूत-कर्म-मूलक-सङ्ग-शून्यत्वम् इति  
+"[[नेतिनेतिीत्यादि|नेति नेती]]"त्यादि-श्रुतिः आत्मान्य-मिथ्यात्वं नैव [[साध- वितुम्|साधयितुम्]] अलम् ।  
+अत्र परोदाहृत-श्रुतिषु विशेष-प्रतिषेधः न विवक्षित इति सिद्धम् ।
+
+## "तत् त्वम् असि श्वेतकेतो" इत्यत्र द्रमिड-भाष्यकार-संमतार्थः
+
+"स यथाऽ[[मेः|ग्नेः]] क्षुद्रा [[विष्फुलिङ्गा|विस्फुलिङ्गा]] व्युच्चरन्ति" इत्य् अजातशत्रु-[[ब्राहाणान्तवानय|ब्राह्मणान्त-वाक्य]]-(शं.)-भाष्ये  
+"अत्र संप्रदाय-विदो वदन्ति" इत्यादिना उत्पत्ति-श्रुतीनां राज-कुमार-नय-परत्वं प्र[[P48]]दर्शितम् ।  
+"अत्र संप्रदायः द्रमिडाचार्य-संप्रदाय" इत्य् [[आनन्दागोरी|आनन्दगिरि]]-टीकायां व्यक्तम् ।  
+सृष्टेर् धर्म-भूत-ज्ञान-विकासार्थत्वेन दया-मूलकत्वं प्राग् एवोपपादितम् ।  
+अत्र व्युच्चरण-कर्तृत्वेनोक्तानां सर्वेषां मधु-[[ब्राहाणे|ब्राह्मणे]]  
+"स वा अयम् आत्मा सर्वेषां भूतानाम् अधिपतिस् सर्वेषां भूतानां राजा" इत्यादि "सर्व एत आत्मानः समर्पिताः" इत्य्-अन्त-वाक्ये  
+पूर्वोक्तात्मनः राजत्व-कथन-पूर्वकं जीवानां [[समर्पितत्वात्तत्या|समर्पितत्वोक्त्या]] राज-कुमार-नयः [[जीवब्रहा|जीव-ब्रह्म]]-भेद एव सङ्गच्छत इति स्फुटम् ।  
+तद्-उत्तरम्
+
+> इन्द्रो मायाभिः पुरु-रूप ईयते युक्ता [[यस्य|ह्य् अस्य]] हरयश् शता दश
+
+इत्यादौ "अयम् आत्मा ब्रह्म सर्वानुभूः" इत्य्-अन्त-वाक्ये सर्वानुभवः फलं च प्रदर्शितम् ।  
+इदं च फलं "तद् यथा श्रेष्ठी" इत्यादि-प्राग्-उदाहृत-कौषीतकि-वाक्ये राज-कुमारयोर् इव जीव-परयोर् उभयोर् अपि अनुभवः फलम् इति निर्णीतम् ।  
+"यतो वा" इत्यादि-श्रुतौ "यत् प्रयन्त्य् अभिसंविशन्ति" इत्यत्र प्राप्ति-फल-कथनेन सृष्टि-वाक्यानां मुक्ति-वाक्यानां च [[सामरस्य|सामरस्यं]] प्रदर्शनेन सृष्टि-वाक्यानाम् एव प्राधान्यं,  
+पर-सम्मताखण्डार्थ-वाक्यानां सृष्टि-वाक्य-बोधितोपादानोपादेय-भाव-निबन्धनाद्वैत-परत्वं सूचितम् इत्य्  
+[[उत्पत्यादि|उत्पत्त्यादि]]-श्रुतीनां परोक्त-दिशाऽन्यार्थत्वं न कथञ्चिद् अपि संभवति । (विस्तरस् त्व् अन्यत्र) ॥
+
+एवं च कर्म-मूलक-शरीर-संबन्धेन ज्ञान-[[ङ्कोचादिना|सङ्कोचादिना]] सृष्टि-कर्म-भूतस्य जीवस्य राज-कुमार-स्थानापन्नस्य  
+विभूति-द्वय-महाराजस्य पितुः शासनानुरोधेन  
+उपासन-रूप-प्रायश्चित्तेन सर्व-कर्म-क्षये अप्राकृतान्तरङ्ग-देशावच्छेदेन प्राप्ति-समान-भोगादिकं --  
+"अस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसंपद्य" इत्यादि-श्रुति-विवक्षितं निष्कण्टकम् ।  
+अत्र सृष्टि-वाक्य-पर्यालोचनायाम् उपादान-भूतस्य सतः  
+"उत तम् आदेशम् [[अप्राध्य|अप्राक्ष्यः]]" इत्यत्र राजत्वेन बोधितस्य [[विशेयत्वं|विज्ञेयत्वं]] विज्ञानेनैव कुमारस्य प्राप्ति-फल-निर्धारणेन  
+"सन्-मूलम् अन्विच्छ", "[[सभ्मूलास्सोम्येमास्सर्वाः|सन्-मूलास् सोम्येमास् सर्वाः]] प्रजाः" इति सद्-विद्या-वाक्य-तात्पर्यम् अपि [[मुस्थम्|मुख्यम्]] ।  
+एतत्-तात्पर्यकम् एव --
+
+> यद्यपि सच्चित्तो न [[निर्भुग्दैवतं|निर्भुग्न-दैवतं]] गुण-गणं मनसानुधावेत् तथाऽप्य् अन्तर्-गुणाम् एव देवतां भजते
+
+इति द्रमिड-भाष्यम् ।  
+अत्र दहर-विद्या-सद्-विद्ययोर् विकल्पः विवक्षितः ।  
+दहर-विद्यायां "तस्मिन् यद् अन्तस् तद् अन्वेष्टव्यम्", "अस्मिन् [[कामात्समाहिताः|कामाः समाहिताः]]", "तद् य इहात्मानम् अनुविद्य [[ब्रज- न्त्येतांश्च|व्रजन्त्य् एतांश् च]] सत्यान् कामान्" इत्यत्र  
+कामना-विषयी-भूता गुणाः [[दैवतान्|दैवतात्]] पृथक्-कृत्योपास्यतयाऽभिहिताः ।  
+अयम् अर्थः "तस्मिन् यद् अन्तर् इति काम-व्यपदेशः" इति वाक्ये स्पष्टः ।  
+सद्-विद्यायां तु नैवं धर्मिणः पृथक्-कृत्य गुणा विहिताः,  
+किंतु "उत तम् आदेशम् अप्राक्ष्यः", "तद् ऐक्षत बहु स्याम्", "सेयं देवतैक्षत - व्याकरवाणि" इत्यादौ तत्-तद्-गुण-विशिष्ट एव धर्मी प्रतिपादितः  
+इत्य् [[अन्त- गुणा|अन्तर्-गुणा]] देवता धर्मि-बोधक-शब्द-भिन्न-शब्द-प्रतिपाद्य-धर्माणाम् अत्राकथनेन धर्मि-बोधक-शब्द-बोध्य-गुणवत्त्वेन देवतायाः अन्तर्-[[गुण- स्वम्|गुणत्वम्]] ।  
+[[अतश्वोभयोरसगुणविद्यान्वेन|अतश् चोभयोः सगुण-विद्यात्वेन]] निर्गुण-विद्याया एवाभावाद् उभयोर् विद्ययोर् विकल्प इत्य् अर्थः ॥
+
+अत्र दैवत-शब्दं विहाय स्त्री-लिङ्ग-देवता-शब्द-प्रयोगः "[[सेयदेवतैक्षत|सेयं देवतैक्षत]]" इति श्रुत्य्-अभिप्रायकः ।  
+तत्र "सा" इत्य् अनेन "उत तम् आदेशम्" इत्य् अत्रोक्तार्थः परामृश्यते, "इयम्" इत्य् अनेन "तद् ऐक्षत बहु स्याम्" इत्य् अत्रोक्तार्थः ।  
+एतेन नाम-रूप-व्याकरण-श्रुतिः "उत तम् आदेशम् [[अप्राक्ष्य|अप्राक्ष्यः]]" इत्यादौ दृष्टान्तोक्ताभेदवत्  
+"बहु स्यां प्रजायेय" इति [[दान्तिकोक्ता भेद|दार्ष्टान्तिकोक्ताभेद]]-साधनार्थम् इत्य् अर्थस् सूच्यते ।  
+"तत् त्वम् असि" इत्यत्र "तद्" इति नपुंसक-लिङ्ग-[[निर्देशन|निर्देशेन]] "तद् ऐक्षत [[बहुम्|बहु स्याम्]]" इत्यत्र यथाऽभेदः तथैवाभेदो विवक्षित इति सूच्यते ।  
+"श्वेतकेतो" इति नव-कृत्वो [[ऽम्योसन|ऽभ्यासेन]] पित्रा स्वावयव-सम्बद्ध-शरीरे जीवस्य कर्म-मूलकतया प्रवेशे तन्-निबन्धन-नाम-करणं श्वेतकेतुर् इति कृतम् ।  
+इमम् अर्थं [[श्वेतकेतुजानाति|श्वेतकेतुर् जानाति]] ।  
+"अनेन जीवेने"त्यत्र अनेनेत्य् अस्य प्राग्-उपदर्शित-तात्पर्यानुरोधेन  
+परमात्मनः जीव-शरीर-प्रवेशेन श्वेतकेतु-बोधक-शब्दः परमात्म-नामैव भवति इत्य् अप्य् [[अर्थ|अर्थं]] [[श्वेतकेतुर्शातुं|श्वेतकेतुर् ज्ञातुं]] शक्नोति ।  
+पितुः [[शरीरावयानां|शरीरावयवानां]] श्वेतकेतु-शरीरावयवत्वे ऽपि पितुः श्वेतकेतोश् च नाभेद-व्यवहारः ।  
+परमात्मनश् च जीव-ज्ञान-विकासाद्य्-अर्थ-जीव-शरीर-प्रवेश-कालिक-प्रवेशस्योभयोः पितृ-पुत्र-भावस्य च प्राग्-उदाहृत-श्रुति-व्यक्ततया  
+उद्दालकस्य पितृत्व-वैलक्षण्यं परमात्मनो महाराजस्य पितुर् अत्र बोधितं भवति ।  
+एतद्-बोधनार्थम् एव "तत् त्वम् असि श्वेतकेतो" इति [[श्वेतकेतुन्दघटित|श्वेतकेतु-शब्द-घटित]]-"तत् त्वम् असि" इति वाक्यस्य नव-कृत्वः अभ्यासः ।  
+[[अत- श्रामेदवाक्यानां|अतश् चाभेद-वाक्यानां]] परिणाम-निबन्धनोपादानोपादेय-भाव-निर्वाह्यार्थकत्वेनाप्राधान्यम् ।  
+सृष्टि-वाक्यानां प्रतिपादक-वाक्यैककण्ठ्येन प्राधान्यम् इत्य् अर्थः द्रमिडाचार्य-संमत इति सिद्धम् ॥ [[P49]]
+
+
+## "न तस्य प्राणा उत्क्रामन्ती"ति श्रुति-तात्पर्य-निरूपणम्
+
+"न तस्य प्राणा उत्क्रामन्ति, ब्रह्मैव सन् ब्रह्माप्येति" (४.४.६) इत्य् अपि [[गर्ति|गतिं]] न निवारयति ।  
+एतद्-अनन्तरं "यदा सर्वे प्रमुच्यन्ते" -- "अत्र [[ब्रह्मसमश्रुते|ब्रह्म समश्नुते]]" इति श्रुतिः ।  
+तद्-उत्तरं "तद् एते [[लोका|श्लोका]] भवन्ति" —
+
+> अणुः पन्था विततः पुराणो [[मांसृष्टोऽ- नुवित्तो|मां स्पृष्टो ऽनुवित्तो]] मयैव ।  
+> तेन धीरा अपि यन्ति ब्रह्म-विदः [[स्वर्गलोक मितऊर्ध्व|स्वर्गं लोकम् इत ऊर्ध्वं]] विमुक्ताः ॥ (४.४.८)
+
+इति [[श्रयते|श्रूयते]] ।  
+अत्र "ब्रह्मैव सन् ब्रह्माप्येति" इत्य् अत्र अप्येतीत्य् अस्यार्थः  
+"तेन धीरा अपि यन्ति [[ब्रह्मावेद|ब्रह्म-विद]]" इत्य् अत्र विशदी-कृतः ।  
+अत्र "इत ऊर्ध्वं विमुक्ता" इति शब्द-प्रयोगेणात्र च परम-मुक्तिर् विवक्षिता ।  
+"अत्र [[ब्रह्मसमभूते|ब्रह्म समश्नुते]]" इति तूपासन-कालिक-ब्रह्मानुभव-परम् ।  
+समाध्य्-अवस्था-[[ताप- र्येण|तात्पर्येण]] अत्र "[[ब्रह्मसमभूते|ब्रह्म समश्नुते]]" इत्य् उक्तम् ।  
+कठोपनिषद्य् अपि "यदा सर्वे प्रमुच्यन्ते -- अत्र [[ब्रह्मसमश्रुते|ब्रह्म समश्नुते]]" इति श्रुतिर् वर्तते ।  
+साऽपि श्रुतिस् समाध्य्-अवस्था-परैव ।  
+अत एव "विद्याम् एतां योग-विधिं च कृत्स्नम्", "ब्रह्म-प्राप्तो विरजो ऽभूद् विमुक्तः" इति श्रुतिः,  
+"शतं चैका च -- तयोर्ध्वम् आयन्" इति श्रुतिश् च सङ्गच्छते ।  
+मूर्धन्य-नाड्या गत्य्-अनन्तरं ब्रह्म-प्राप्तिः,  
+योग-काले "अत्र [[ब्रह्मसमभूते|ब्रह्म समश्नुते]]" इत्य्-उक्त-फलम् इति विभागः ।  
+"तद् यथा अहिर् निर्व्वयनी" इत्यत्र शरीरस्य [[तादृश्यस्था|तादृश्य् अवस्था]] स्पष्टम् उक्ता ।  
+"न तस्य प्राणा उत्क्रामन्ति" इत्य् अस्यार्थः [[पूर्व|पूर्वे]] पञ्चमे
+
+> यत्रायं म्रियते [[उदास्मात्प्राणाउक्रामन्ति|उद् अस्मात् प्राणा उत्क्रामन्ति]] [[अहोनेति|आहो नेति]] ? नेति होवाच याज्ञवल्क्यः, अत्रैव समवलीयन्ते, स [[उ छ्वयति|उच्छ्वयति]], आध्मायति, [[आध्यातोऽमृतश्शेते|आध्मातो मृतश् शेते]] (बृ. ५.२.११)
+
+इत्यत्र "अस्मात् प्राणा [[नोक्रामन्ति|नोत्क्रामन्ति]]" इति प्रश्न-प्रतिवचनेन  
+"न तस्य प्राणाः" इत्यत्र षष्ठ्याः संबन्ध-सामान्यार्थकतया [[पञ्चभ्यर्थ:|पञ्चम्य्-अर्थः]] तेन संगृहीत इति  
+[[जीवान्प्राणानां|जीवात् प्राणानां]] [[नोक्रमणं|नोत्क्रमणं]] किंतु जीवस्य गति-काले कार्य-विशेषार्थं जीव एव लय इति तात्पर्यं वर्णितम् ॥  
+"स [[उछ्रवयति|उच्छ्वयति]]" इत्यत्र शरीरस्यैव विवक्षा मत-द्वये ऽपि [[समा-|समाना]] ।  
+जीवस्याणोश् शरीराद् उत्क्रमणं भवत्य् एवेति तदात्वे प्राणानाम् उत्क्रमणं नापेक्षितम् इति तात्पर्येण प्रश्नः ।  
+सूक्ष्म-शरीरस्य प्रकृति-मण्डल-पर्यन्तानुवृत्तेः प्रमाण-सिद्धतया प्राणानां [[नोक्रमणम्|नोत्क्रमणम्]] इत्य् उत्तरम् ॥
+
+## प्रश्न-मुण्डक-स्थ-कलाविलय-श्रुत्योर् अर्थ-विशेषः
+
+"नेति होवाच [[याशल्क्यः|याज्ञवल्क्यः]]" इति (शं. उ.) भाष्ये —
+
+> तथा च [[श्रुत्यन्तर|श्रुत्य्-अन्तरं]] कला-शब्द-वाच्यानां प्राणानां परस्मिन्न् आत्मनि प्रळयं दर्शयति —  
+> "एवम् एवास्य परिद्रष्टुर् [[इमाषोडशकलाः|इमाः षोडश कलाः]] पुरुषायणाः पुरुषं प्राप्यास्तं गच्छन्ति" इति (प्र. उ.) परेणात्मनाऽविभागं गच्छन्तीति दर्शितम्
+
+इति ।  
+"तानि परे, तथा ह्य् आह" इति सूत्र-भाष्ये (शं.) —
+
+> "ननु गताः कलाः पञ्च-दश प्रतिष्ठाः" (मु. ३.२.७) इति विद्वद्-विषयैवापरा श्रुतिः परस्माद् आत्मनो ऽन्यत्रापि कलानां प्रलयम् आह स्म ।  
+> न, सा खलु व्यवहारापेक्षा — पार्थिवाद्याः कलाः [[पृथिव्यादीरेव|पृथिव्यादीर् एव]] स्व-[[प्रकृतीरपि यन्ति|प्रकृतीर् अपियन्ति]] इति ।  
+> इतरा तु विद्वत्-प्रतिपत्त्य्-अपेक्षा — [[कृत्स्नेकलाजातं|कृत्स्नं कला-जातं]] पर-ब्रह्म-विदो ब्रह्मैव संपद्यते इति ।  
+> तस्माद् अदोषः
+
+इति ॥
+
+एवम् "अविभागो वचनात्" इति सूत्र-(शं.)-भाष्ये ऽपि —
+
+> तथा हि कला-प्रलयम् [[उक्तत्वा|उक्त्वा]] वदति —  
+> "[[भिद्यते|भिद्येते]] तासां नाम-रूपे, पुरुष इत्य् एवं [[प्रोच्यत|प्रोच्यते]], स एषो [[ऽकलेऽमृतो|ऽकलो ऽमृतो]] भवति" (प्र. ६.५) इति ।  
+> अविद्या-निमित्तानां च कलानां न विद्या-निमित्ते प्रळये सावशेषत्वोपपत्तिः, तस्माद् अविभाग एव इति
+
+इति च ।  
+अयम् अर्थः कथं घटते ?  
+"[[भिते|भिद्येते]] तासां नाम-रूपे, पुरुष इत्य् एवं प्रोच्यते" इत्याद्य्-[[उक्तत्या|उक्त्या]] निरवशेष-[[लयसिद्धयति|लयः सिद्ध्यति]] इति  
+निमित्तापाये नैमित्तिकस्या[[न्यपाय|प्य् अपाय]] इति विद्यया अविद्यायां नष्टायाम् अविद्या-कार्य-[[लय: निरवशेषष्वेति|लयो निरवशेष एवेति]] भामत्यादि-व्याख्यास्व् आशयः प्रदर्शितः ।  
+अत्र "तासां नाम-रूपे भिद्येते" इत्य् उक्त्या तन्-नाम-रूप-भेद-मात्रं प्रतिपाद्य  
+"समुद्र इत्य् एवं" "पुरुष इत्य् एवं प्रोच्यते" इति नामान्तर-सम्बन्धस्य प्रतिपादनेन  
+नाम-भेदस्य [[निश्वशेषत्वाभावे सिद्ध|निरवशेषत्वाभावे सिद्धे]] रूप-भेदस्यापि निरवशेषत्वाभावः [[सिद्धयति|सिद्ध्यति]] ।  
+"पुरुष इत्य् एवं प्रोच्यत" इत्य् अनेन पर-संमत-लक्ष्य-निर्विशेषस्य नात्र विवक्षेति स्फुटं प्रतीयते ।  
+पुरुष-पदार्थ एव "स एष अकल" इत्यत्र विवक्षित इति परेषां सिद्धान्तः ।  
+सिद्धान्ते [[अस्यांश्रुतौ|अस्यां श्रुतौ]] "एवम् एवास्य परिद्रष्टुः" इत्यत्र विवक्षितो जीवः, तस्य पुरुष-प्राप्तिः ।  
+मुण्डक-श्रुत्य्-उक्त-दिशा मुक्ति-काल एव ।  
+मुण्डक-श्रुतौ स्व-प्रकृतौ लयानन्तरं परमात्मनि लयः यो ऽयं विवक्षितः स एवात्रापि विवक्षितः ।  
+इत्थं च जीवस्य कलानां स्व-प्रकृतौ लयानन्तरं परमात्मनि लयः ।  
+"तानि परे, तथा ह्य् आह" इति सूत्रे पर-शब्द-प्रयोगेण  
+छान्दोग्यो[[त्कान्ति|त्क्रान्ति]]-वाक्यस्यैव "[[वाड्यसि|वाङ् मनसि]] दर्शनात्" इत्यत्र सूत्र-कृतो विवक्षितत्वस्य परेषाम् अपि संमततया  
+"तेजः परस्यां देवतायाम्" इति तद्-उत्तर-वाक्यम् एव पर-शब्द-घटितम् एतत्-सूत्रे विषय-वाक्यत्वेन सूत्र-कृतो ऽभि[[P50]]प्रेतम् इति स्फुटम् ।  
+परैस् तु "तेजः परस्यां देवतायाम्" इति वाक्यं "[[तदापीतः|तदापीतेः]]" इति सूत्र-विषय-वाक्यतया उपात्तम् ।  
+तत्र विषय-वाक्यता-ज्ञापकं सूत्रे न किंचिद् अपि पदं पश्यामः ।  
+अतः "तानि परे" इति सूत्रे एवेदं विषय-वाक्यम् ।  
+"तेजः परस्यां देवतायाम्" इत्यत्र देवता-शब्द-प्रयोगेण "सेयं देवतैक्षत" इत्यत्र या प्रस्तुता देवता सैव "परस्यां देवतायाम्" इत्यत्र विवक्षितेति श्रुति-[[तात्पर्य|तात्पर्यं]] स्फुटम् ।  
+अतश् च "तेजः परस्यां देवतायाम्" इत्य् अत्रान्तर्यामिण्य् एव संपत्तिर् [[वित्रक्षिता|विवक्षिता]] ।  
+"एवम् एवास्य परिद्रष्टुः" इति प्रश्न-श्रुतौ [[कल्ानाम्|कलानाम्]] एव नाम-रूप-भेद-पूर्वकं पुरुष-प्राप्तिर् उक्ता ।  
+तत्र पुरुषः अन्तर्याम्य् एव ।  
+जीवे लयाङ्गीकारे ऽपि कलानां स्थूल-देह-वियोगानन्तरं जीवान्तर्यामिणि तासां लयस्य नानुपपत्तिः ।  
+अतश् च कलानां स्थूल-देहाद् उत्क्रान्त्य्-अङ्गीकारे ऽपि जीव-शरीरक-परमात्माविभागे जीवाविभागो ऽपि [[सिद्धयति|सिद्ध्यति]] इति  
+प्राणानां [[जीवा दुःकान्ति|जीवाद् उत्क्रान्ति]]-निषेधाङ्गीकारे नेयं श्रुतिर् [[वाधिका|बाधिका]] भवति ॥
+
+[[मुण्डव|मुण्डक]]-श्रुतौ -- मुक्त-त्यक्त-कलानां स्व-प्रकृतौ लय-पूर्वकं परमात्मनि लयः प्रतिपिपादयिषितः ।  
+प्राकृत-प्रलये प्रकृतेः जीवस्य च [[परमात्माने|परमात्मनि]] लयस्य —
+
+> प्रकृतिर् या मयाऽऽख्याता व्यक्ताव्यक्त-स्वरूपिणी ।  
+> पुरुषश् चाप्य् उभावेतौ लीयेते परमात्मनि ॥ (वि. पु. ६)
+
+इत्यत्र पराशरेण लयस्य स्पष्टम् उक्त्या "[[विज्ञानमयश्चत्मा|विज्ञान-मयश् चात्मा]]" इत्य् अपि तत्रोपपद्यते ।  
+तत्र "विद्वान् नाम-रूपाद् विमुक्तः" इत्यत्र विदुष एव नाम-रूप-[[विनिमकस्योक्त्या|विनिर्मोकस्योक्त्या]],  
+"तस्य तावद् एव चिरं यावन् न विमोक्ष्ये ऽथ संपत्स्ये" इत्यत्र सूक्ष्म-शरीर-वासना-मोक्षानन्तरम् एव संपत्तेर् अभिधानेन,  
+"अथ [[संपत्स्य|संपत्स्ये]]" इत्यत्र "परं ज्योतिर् उपसंपद्य" इति पर-ज्योतिषः शरीरात् सम्यग्-उत्थानानन्तरं  
+(शरीरात् सूक्ष्म-शरीर-[[वेिगम|विगम]]-पर्यन्तोत्थानानन्तरम्) [[उपसंत्तव्यत्वोक्त्या|उपसंपत्तव्यत्वोक्त्या]]  
+"परात् परं पुरुषम् उपैति दिव्यम्" इति प्रकृति-मण्डलाद् ऊर्ध्व-देशावच्छेदेन पर-वासुदेवस्य प्राप्यत्व-तात्पर्येण श्रुतिः प्रवृत्ता ।  
+[[प्रभोपनिषदितु|प्रश्नोपनिषदि तु]] पुरुष-शब्दार्थः जीवान्तर्यामी ।  
+तत्रैव स्थूल-देहाद् उत्क्रान्ति-काले कलानाम् अविभाग-रूपो लयो विवक्षितः ।  
+जीव-द्वारक एव परमात्मनि कलाविभाग इति तात्पर्येण "स एषो ऽकल" इत्यत्र पुरुषस्याकलत्वम् उक्तम् ।  
+उपासकस्य चरम-शरीर-वियोगानन्तरं कलानां गति-काले ऽविभागेन स्थित्य्-अङ्गीकारे न विरोधः ।  
+प्राणादीनां कलानां देहाद् उत्क्रान्तिः जीवाद् [[नोक्रान्तिः|नोत्क्रान्तिः]] इत्य् अर्थे न किञ्चिद् [[वाधकम्|बाधकम्]] ।  
+"गताः कला" इति श्रुतौ स्व-प्रकृतौ लयस्य परेषाम् अपि संमततया मुक्त-त्यक्त-कलानां स्व-प्रकृतौ लयः प्राकृत-प्रलय-काल एव ।  
+[[तदात्वेश्व|तदात्वे च]] "परे ऽव्यये सर्व एकीभवन्ती"त्य् अर्थो युक्तः ।  
+"गताः कलाः" (मु. [[२.७|३.२.७]]) इत्यतः पूर्वे
+
+> वेदान्त-विज्ञान-सुनिश्चितार्थाः [[स्तम्भ्यास|सन्न्यास]]-योगाद् यतयश् शुद्ध-सत्त्वाः ।  
+> ते ब्रह्म-लोकं तु परान्त-काले परामृतात् परिमुच्यन्ति सर्वे
+
+इति श्रुतौ मुक्तेः प्रतिपादनेन ([[शु.प्र|श्रु. प्र.]]) मुक्त-त्यक्त-कला-विषयत्वं "गताः कलाः" इति श्रुतेस् स्वरसतः प्रतीयते ।  
+अत्र "ब्रह्म-लोकेषु" इति वे. दी. पाठे "ब्रह्म-लोकान् गमयति" (बृ.) इत्यत्र (श्री. भा.) उक्त-दिशा अप्राकृत-लोक-सत्त्वेन तत्-प्राप्तेः पूर्वे उक्तार्थे नानुपपत्तिः ।
+
+> अथ यद् अतः परो दिवो ज्योतिर् दीप्यते ... अनूत्तमेषूत्तमेषु लोकेषु (छा. [[४|३.१३.७]])
+
+इत्य्-[[उक्तलेोकाः|उक्त-लोकाः]] "ब्रह्म-लोकान् गमयति" इत्यत्र विवक्षिता इति सिद्धान्ते  
+"ब्रह्म-लोकेषु" इत्य् अत्रापि तेषां लोकानां विवक्षिततया प्रकृति-मण्डल-समाप्ति-काल एव  
+मुक्त-जीवाद् विभक्तानां कलानां स्व-प्रकृतौ लयः प्राकृत-लय एव ।  
+[[प्रकृतेरापे|प्रकृतेर् अपि]] परमात्मनि लयेन "परे ऽव्यये सर्व एकीभवन्ति" इत्य् अर्थः सुसङ्गत एव ॥
+
+प्रश्नोपनिषदि तु मुक्त-त्यक्त-कलानां स्व-प्रकृतौ लयो नास्तीत्य् अप्रतिपादनेन एतच्-छ्रुत्य्-अनुरोधेनैवार्थः ।  
+"गताः कलाः" इत्य् अनन्तरं
+
+> यथा [[नथरस्यन्दमानात्समुद्रे|नद्यस् स्यन्दमानाः समुद्रे]] ऽस्तं गच्छन्ति नाम-रूपे विहाय ।  
+> तथा विद्वान् नाम-रूपाद् विमुक्तः परात् परं पुरुषम् उपैति दिव्यम्
+
+इति श्रुतौ "विद्वान् नाम-रूपाद् विमुक्त" इत्यत्र पर-संमत-निर्विशेष-ज्ञानेन अविद्या-तत्-कार्य-निवृत्ति-विवक्षया  
+आत्माऽन्यस्य ज्ञान-निवर्त्य-रूप-[[मिध्यात्व|मिथ्यात्व]]-सिद्धिः नाभिप्रेता ।  
+दृष्टान्ते पूर्व-कालिक-नाम-रूप-[[आविनिर्मोक|विनिर्मोक]] एवापेक्षितः ।  
+[[प्रभोपनिषदि|प्रश्नोपनिषदि]] समुद्र-पुरुष-नाम्नोः दृष्टान्त-[[दान्तिकयोः|दार्ष्टान्तिकयोः]] प्रतिपादनेन  
+नाम-रूप-सामान्य-[[विनिर्मोका विषक्षायाः|विनिर्मोकाविवक्षाया]] [[निश्वयसम्भवात्|निश्चय-सम्भवात्]] ।  
+"परात् परम्" इत्यत्र "इतस् त्व् अन्यां प्रकृतिं विद्धि मे पराम्", "मत्तः परतरं नान्यत् किञ्चिद् अस्ति" इत्यादि-गीतानुसारेण  
+"अक्षरात् परतः परः" इत्यत्र परतो ऽक्षरात् [[पञ्चत्रिंशकात्|पञ्च-विंशकात्]] परत्वस्य प्राग्-अभिप्रेतस्य विवक्षानुसारेण च  
+नाम-रूपाद् विमुक्तात् परस्य वासुदेवस्य प्राप्तिर् एव विव[[P51]]क्षिता ।  
+"अथ परा यया तद् अक्षरम् अधिगम्यते" इत्य् [[उपक्रम|उपक्रमे]] प्राप्तिर् उक्ता ।  
+"परया त्व् अक्षर-प्राप्तिः" इति पराशरः पर-विद्या-सामान्यस्य प्राप्तिर् एव फलम् इति निर्धारयति ।  
+उपसंहारे ऽपि नाम-रूप-[[विनिमकानन्तर|विनिर्मोकानन्तरं]] प्राप्तिर् अत्र प्रतिपाद्यते ।  
+एतद्-अनुसारेण "स यो [[त्परमं|ह वै तत् परमं]] ब्रह्म वेद ब्रह्मैव भवति" इति तद्-उत्त[[रतैा|रत्रापि "ब्रह्मैव]] भवती"त्य् अत्र प्राप्तिर् एव विवक्षितेति प्रतीयते ॥
+
+## "ब्रह्मैव सन्", "ब्रह्मैव भवति" इति श्रुति-द्वये न पर-संमतो ऽर्थः
+
+"[[ब्रह्मव|ब्रह्मैव]] भवति" इत्यत्र सामानाधिकरण्यम् एव विवक्षितम् इत्याग्रहे ऽपि  
+"परमं ब्रह्म वेद" इत्यत्र परम-शब्द-निर्देशेन, अथ "तद् एव भवती"त्य् अनुक्त्या च  
+[[पूर्वब्रह्मशब्दाभिन्नार्थकः|पूर्व-ब्रह्म-शब्दाद् भिन्नार्थकः]] ब्रह्म-शब्द इति निश्चीयते ।  
+ब्रह्म-शब्दयोर् उभयोर् एकार्थकत्वे "तद् एव भवती"त्य् एव निर्देशस् स्यात् ।  
+ब्रह्म-शब्दः जीवार्थक इति नवीन-मते "जीव एव भवती"ति वा "स एव भवती"त्यादि-क्रमेण निर्देश एव स्यात् ।  
+"जीव एव भवती"त्य् उक्त्या ब्रह्म-वेदितुः फल-विशेषः न को ऽपि प्रदर्शितस् स्यात् ।  
+[[पूर्व|पूर्वं]] परम-शब्द-निर्देशेनात्र तद्-अभावेन ब्रह्म-शब्दः यौगिकः बृहत्त्व-विशिष्टार्थकः ।  
+बृहत्त्वं च
+
+> तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति
+
+इति पूर्व-श्रुतौ "विद्वान्" इत्य् अस्य वैयर्थ्यान्यथाऽनुपपत्त्या [[प्रभोपनिषदि|प्रश्नोपनिषदि]] "सर्व-ज्ञो भवति" [[इत्युक्तत्या|इत्य् उक्त्या]] च सर्व-विषयक-ज्ञानवत्त्वेन साम्यं विवक्षितम् इति [[निश्वयेन|निश्चयेन]]  
+"ब्रह्मैव भवति" इत्य् अत्र [[आकार|??]] बृहत्त्वं सर्व-विषयक-ज्ञानवत्त्वेन प्राग्-उक्त-दिशा अपहत-पाप्मत्वादि-गुणाष्ट[[कवच्वेन|कवत्त्वेन]] च श्रुतौ विवक्षितम् इत्य् एव युक्तम् ॥
+
+अत एव "परं [[ज्योतिरूपसम्पद्य|ज्योतिर् उपसम्पद्य]] स्वेन रूपेणाभिनिष्पद्यते" (छां.) इति धर्म-भूत-ज्ञानापहत-पाप्मत्वादि-गुणाष्टकाविर्भाव-पर-श्रुतिः सामञ्जस्येनोपपद्यते ।  
+"ब्रह्मैव [[सम्ब्रह्माप्येति|सन् ब्रह्माप्येति]]" इति (बृ.) श्रुतौ च "ब्रह्मैव सन् तद् [[अप्यति|अप्येति]]" इत्य् अनुक्त्या ब्रह्म-शब्द-द्वयम् एकार्थकं नात्र विवक्षितम् ।  
+किंतु भिन्नार्थकम् एव ।  
+"ब्रह्मैव सन्" इत्यत्र "ब्रह्मैव भवति" इति श्रुताव् अभिप्रेत एवार्थो ऽत्र विवक्षितः ।  
+"ब्रह्माप्येती"त्य् अर्थस् तद्-अनन्तर-श्रुति-गणे विस्तृतः ।  
+"यदा सर्वे प्रमुच्यन्ते -- अत्र [[ब्रह्मसमभुते|ब्रह्म समश्नुते]]" इत्यत्र "विगतेच्छा-भय-क्रोधो यस् सदा मुक्त एव सः" इति गीतोक्त-दिशा समाधि-कालिकानुभव एव विवक्षितः ।  
+न तु कर्म-क्षयानन्तर-कालिकानुभवः,  
+"तद् यथा अहिर् [[निवयनी|निर्व्लयनी]]" इत्यत्र कर्म-क्षयानन्तर-कालिक-शरीर-स्थित्य्-अभिधान-पूर्वकम्
+
+> अणुः पन्था विततः पुराणः -- तेन धीरा अपि यन्ति ब्रह्म-विदस् स्वर्गं लोकम् इत ऊर्ध्वं विमुक्ताः (बृ. [[चतुर्थत्रा|चतुर्थ-ब्रा.]])
+
+इत्य् अत्रार्चिर्-आदि-मार्गेण कर्मानुभव-[[लेोकादूर्ध्वं|लोकाद् ऊर्ध्वं]] लोक-गणम् अपियन्तीत्य् उक्त्या "ब्रह्माप्येती"त्य् अत्र अप्यय-पदार्थः विशदी-कृतः ॥
+
+पूर्वे "यदा सर्वे प्रमुच्यन्ते" इत्यत्र काम-विमोक एवोक्तः ।  
+अत्र "विमुक्ता" [[इत्यसङ्काचेन|इत्य् असङ्कोचेन]] प्रतिपादनेन कर्म-सामान्य-विमोक्ष एव विवक्षित इति श्रुति-[[तात्पर्य|तात्पर्यं]] स्फुटम् ।  
+अतश् च ब्रह्म-प्राप्तिर् एव विद्यायाः प्रधान-भूतं फलम् ।  
+अयम् अर्थः पूर्वोदाहृत-बृहद्-आरण्यक-श्रुताव् अपि प्रतिपाद्यतया विवक्षित इति प्राग् एव निरूपितम् ।  
+एवं च सर्व-श्रुतिषु ब्रह्म-प्राप्तेर् एव विद्या-फलत्वेन प्रतिपादनात्  
+"[[आनन्दाद्धयेव|आनन्दाद् ध्य् एव]], आनन्दं प्रयन्त्य् अभिसंविशन्ति" इत्य् अत्र (तै.) "ब्रह्म-विद् आप्नोति परम्" [[इत्युक्तनाप्रातेर्|इत्य्-उक्त-तत्-प्राप्तेर्]] अभिधानेन  
+सृष्टि-वाक्यानां मुक्ति-वाक्यानां च राज-कुमार-न्यायेन सामरस्यं [[द्रमिडाचाय|द्रमिडाचार्य]]-संमतम् एव युक्तम् इति सुस्थम् ।  
+विशेष-प्रतिषेध-श्रुतीनां न पराभिप्रेतार्थकत्वम् इति [[प्रानिरूपितम्|प्राङ् निरूपितम्]] ।  
+[[विस्तरस्वन्यत्र|विस्तरस् त्व् अन्यत्र]] ।  
+"एतद् वै सत्य-काम परं चापरं च ब्रह्म" इति सोपाधिक-निरुपाधिक-ब्रह्म-द्वयं नैव विवक्षितम् इति भाव-प्रकाशे तृतीय-संपुटे [[सभ्यनिरूपितम्|सम्यङ् निरूपितम्]] ॥  
+"यत्र हि द्वैतम् इव भवति" इति श्रुतौ आत्माऽन्य-[[मिध्यात्वं|मिथ्यात्वं]] विवक्षितम् इति परोक्तार्थः नैव घटत इति पूर्वम् एवोक्तम् ।  
+अतः शं. [[भाग्योक्तार्थः|भाष्योक्तार्थः]] नैव घटत इति सिद्धम् ।  
+अतः आत्माऽन्य-सामान्यस्य मिथ्यात्वस्य श्रुति-सिद्धत्वाभावेन  
+सविशेषस्यैवोपनिषत्-[[ता पर्य|तात्पर्य]]-विषयता,  
+सविशेष-ध्यानस्यैव अर्चिर्-आदि-मार्गेण "देव-पथो ब्रह्म-पथः" इत्य् उक्तेन सर्वेषाम् आश्रमिणां मुक्तिर् इति सिद्धम् ॥
+
+
+## बृहद्-आरण्यक-शङ्कर-भाष्ये मनु-वचनस्य प्रतिकूलता
+
+एवं च बृहद्-आरण्यक-(शं.)-भाष्ये -
+
+> ज्ञान-पूर्वकं देव-लोकादि-ब्रह्म-लोकान्त-प्राप्ति-फलम् । तथा च शास्त्रम् - "आत्म-याजी श्रेयान् न देव-याजी" इत्यादि । स्मृतिश् च - "द्वि-विधं कर्म वैदिकम्" इत्याद्या
+
+इत्य् अत्र उपनिषत्-प्रतिपाद्य-देव-यान-मार्ग-प्राप्य-फल-पर्यन्तार्थस्य कर्म-काण्ड-फलान्तर्भावोक्तिर् न घटते ।  
+"आत्म-याजी [[श्रेयानदेवयाजी|श्रेयान् न देव-याजी]]" इति श्रुतेर् याज्ञवल्क्येनैवार्थ-निर्धारणं [[P52]] कृतम् इति [[पराभिप्रतोऽर्थः|पराभिप्रेतो ऽर्थः]] न विवक्षित इति पूर्वम् एवोक्तम् ।  
+एवं मनुनाऽपि नित्य-कर्म-निष्ठस्य आत्म-याजित्वम् एव स्फुटम् उक्तम् --
+
+> प्रवृत्तं च निवृत्तं च द्वि-विधं कर्म वैदिकम् ।  
+> इह वाऽ[[मुश्र|मुत्र]] वा काम्यं प्रवृत्तं कर्म कीर्त्यते ॥  
+> निष्कामं ज्ञान-[[पूर्वतु|पूर्वं तु]] निवृत्तम् उपदिश्यते । (म. स्मृ. १२.८९)  
+> प्रवृत्तं कर्म संसेव्य देवानाम् एति साम्यताम् ।  
+> निवृत्तं सेवमानस् तु भूतान्य् अत्येति पञ्च वै ॥ (१२.९०)
+
+इत्यत्र निवृत्त-कर्म-निष्ठस्य "पञ्च तन्मात्राणि भूत-शब्देनोच्यन्ते, तेषां यत् समुदयनं तच् छरीरम्" इत्य्-उक्त-पञ्च-भूतात्मक-शरीरात्ययः सूक्ष्म-शरीरात्यय-पर्यन्तः मोक्ष एव विवक्षितः ।
+
+> सर्व-भूतेषु चात्मानं सर्व-भूतानि चात्मनि ।  
+> [[समपश्यन्नात्मयाजी|समं पश्यन्न् आत्म-याजी]] [[स्वराज्य- मधिगच्छति|स्वाराज्यम् अधिगच्छति]]
+
+इति तद्-अनन्तर-श्लोके तस्यात्म-याजित्वम् उक्तम् ।  
+तद्-उत्तरं
+
+> तपो विद्या च विप्रस्य निश्श्रेयस-करं परम् ।  
+> तपसा कल्मषं हन्ति विद्ययाऽमृतम् [[अश्रुते|अश्नुते]] ॥ (१२.[[१४०|१०४]])
+
+इत्यत्र तपसः विद्योत्पत्ति-प्रतिबन्धक-निवर्तकत्वेन तपश्-शब्द-विवक्षित-कर्मणां सन्निपत्योपकारकत्वं विद्याया एव मुक्ति-हेतुकत्वम् ।
+
+> [[प्रशाखितारं|प्रशासितारं]] सर्वेषाम् अणीयांसम् अणीयसाम् ।  
+> रुक्माभं स्वप्न-धी-गम्यं विद्यात् तु पुरुषं परम् ॥ (१२२)  
+> एवं यस् [[सर्वभूतेच|सर्व-भूतेषु]] पश्यत्य् आत्मानम् आत्मना ।  
+> स सर्व-समताम् एत्य ब्रह्माभ्येति परं पदम् ॥
+
+इत्यत्र प्रशासितृ-पुरुष-ज्ञानस्यैव ब्रह्म-प्राप्ति-रूपं फलं प्रतिपादितम् ।  
+अत्र मुक्ति-साधनं दर्शनं ध्यान-योग-साध्यं समाधि-रूपम् इति
+
+> उच्चावचेषु भूतेषु दुर्ज्ञेयम् अकृतात्मभिः ।  
+> ध्यान-योगेन संपश्येद् गतिम् अस्यान्तरात्मनः ॥ (६.७३)  
+> प्रियेषु स्वेषु सुकृतम् अप्रियेषु च दुष्कृतम् ।  
+> विसृज्य ध्यान-योगेन ब्रह्माभ्येति सनातनम् ॥ (७९)
+
+इत्यत्र समाधि-पर्यन्त-ध्यान-योगस्यैव ब्रह्म-प्राप्ति-फलकत्वोक्त्या सिद्धम् ।  
+इदं च ध्यानं "तस्य तावद् एव चिरम्" इति [[भुतौ|श्रुतौ]] विवक्षितम् इति प्राग् एवाभिहितम् ।  
+अतश् च तत्-तद्-आश्रम-विहित-कर्मणां चरम-शरीर-वियोग-पूर्व-भावि-ध्यान-प्रतिबन्धक-पाप-निवृत्त्य्-अर्थम् अनुष्ठेयतया  
+निवृत्त-कर्मणां तादृश-[[विद्याङ्ग- वेन|विद्याङ्गत्वेन]] तन्-निष्ठस्यात्म-याजित्वम् एवेति सिद्धम् ।  
+अतश् च (१. पु.) उदाहृतं "प्रवृत्तं च" इति मनु-वचनं परेषां प्रतिकूलम् एव ॥
+
+## कर्म-ब्रह्म-मीमांसयोर् एक-शास्त्रत्वम्, उपासनात्मक-विद्यायाश् च सगुण-परत्वम्
+
+एवं च ध्यान-योग-साध्यार्चिर्-आदि-गति-द्वारक-फलस्य उपनिषद्-अर्थत्वम् एव ।  
+औपनिषद-पुरुष-ज्ञानं च ध्यान-रूपम् एव ।  
+अत एव प्रवृत्त-कर्मणाम् आवृत्तानावृत्त-कर्म-विधि-स्वरूप-निरूपणेनानित्य-फलत्वं,  
+"तम् एतं वेदानुवचनेन -- अनाशकेन" (बृ.) इत्य्-अत्रोक्त-निष्काम-कर्मणां निवृत्त-कर्म-रूपाणां [[अतिद्वारा|??-द्वारा]] नित्य-फल-साधनत्वम् इति सिद्धम् ।  
+तद् एतत् सर्वम् अभिप्रेत्य "अथातो ब्रह्म-जिज्ञासा" इति प्रथम-सूत्रस्य  
+"वृत्तात् कर्माधिगमाद् अनन्तरं ब्रह्म-विविदिषा" इत्य् [[अर्थे|अर्थं]] निरधारयन् प्राचीना वृत्ति-काराः ।  
+अत्र कर्म-ब्रह्म-शब्दाभ्याम् "एष पन्था एतत् कर्म [[एतब्रह्म|एतद् ब्रह्म]] एतत् सत्यम्" इति श्रुतिः प्रत्यभिज्ञापिता भवति ।  
+श्रुतौ पूर्वोत्तर-वेद-भागार्थयोर् अभिधानेन उत्तर-भागार्थ-विचार-प्रतिज्ञायां पूर्व-भागार्थ-[[विचारानन्तर्ये|विचारानन्तर्यं]] [[स्वरतः|स्वरसतः]] प्रतीयते ।  
+पूर्व-भागार्थ-विचार-प्रतिज्ञा-सूत्रे - "अथातो धर्म-जिज्ञासा" इत्यत्र प्रयुक्त-धर्म-शब्दं विहाय कर्म-शब्द-प्रयोगः [[एतच्छुति|एतच्-छ्रुति]]-प्रत्यभिज्ञानार्थ एव ।  
+श्रुतौ चास्यां कर्म-ब्रह्मणोर् उभयोस् सत्यत्वम् इति वृत्ति-काराशयः पूर्वम् एव निरूपितः ।  
+[[उमयोस्तत्यत्वम्|उभयोस् सत्यत्वम्]] एक-विध-प्रमा-विषयत्वम् ।  
+तेन कर्म-काण्डस्य व्यावहारिक-प्रामाण्यं ब्रह्म-काण्डस्य पारमार्थिक-प्रामाण्यम् इति परोक्तार्थः अस्यां [[म्रुतौ|श्रुतौ]] न विवक्षितः ।  
+ब्रह्म-काण्ड-रूपोपनिषद्य् अपि सगुण-ब्रह्म-विद्यानां [[बहीनाम्|बह्वीनाम्]] अभिधानेन सगुण-ब्रह्म-विद्यायाः धर्मत्वस्यैव पर-संमतत्वेन तद्-भागस्यापि व्यावहारिक-[[प्रामा- व्यम्|प्रामाण्यम्]] एवेति  
+कर्माविशिष्ट-सगुण-विद्यायाः उपनिषद्-[[उक्त्यसामञ्जस्य|उक्त्य्-असामञ्जस्यं]] पर-मते ऽवर्जनीयम् ।  
+क्रम-मुक्ति-विवक्षया [[उपपत्तिरापे|उपपत्तिर् अपि]] न संभवति, निर्गुणस्य श्रुतिष्व् अविवक्षितत्वेन निर्गुण-विद्याया एवाभावेन क्रम-मुक्ति-विवक्षाया एवासम्भवात् ।  
+निषेध-प्रकरण-पठितानां गुणानां निषेधार्थम् अनुवादः,  
+उपासन-प्रकरण-पठितानां चोपासनार्थत्वं,  
+निर्गुण-विद्या-प्रकरण-पठितानां च निर्गुण-विद्या-स्तुत्य्-अर्थत्वम् इति परे वदन्ति ।  
+तत्र निषेधोक्तेः पूर्वम् उक्तानां गुणानां परोक्तार्थस्य संभावितत्वे ऽपि  
+निषेधानन्तरं बहूनां गुणानां प्रतिपादनेन तत एव सगुणे श्रुतेस् [[तात्पर्य|तात्पर्यं]] [[सिद्धयति|सिद्ध्यति]] ।  
+सद्-विद्याया उपासन-रूपत्वं पूर्वम् एव साधितम् ॥  
+"तद् आत्मानम् एवावेद् अहं ब्रह्मास्मि" इत्य् अत्रापि "आत्मेत्य् एवोपासीत", "आत्मानम् एव लोकम् उपासीत" इति शब्दत एवोपासनम् अभिहितम् ।  
+एतेन उपासन-व्यतिरिक्त-पर-सम्मत-ज्ञानस्यैव मोक्ष-साधनत्वम् अनुचितम् इति ज्ञायते ।  
+अतः द्वितीय-पक्षस्यापि नैवावसरः ।  
+गुणान् विहाय क्वापि विद्यायां [[P53]] ब्रह्मणः अप्रतिपादनेन सर्वत्र सगुण-ब्रह्मण एव विद्या-विषयत्व-[[सिद्धे|सिद्धेस्]] तृतीय-प्रकारो ऽपि न घटते ।  
+निर्गुण-विद्या-[[सिद्धयनन्तरं|सिद्ध्य्-अनन्तरं]] [[कचिनिर्गुणविद्यायां|क्वचिन् निर्गुण-विद्यायां]] गुणाभिधानस्य स्तुत्य्-अर्थत्वोक्तिः संभाविता स्यान् नाम, निर्गुण-[[विधैवासिद्धेति|विद्यैवासिद्धेति]] तृतीय-प्रकारस् सर्वथा न घटते ॥
+
+## "विविदिषा" इत्यस्य "स वा एष महान् अज आत्मा" इत्यस्य च तात्पर्य-निरूपणम्
+
+शाण्डिल्य-विद्यायाम् - "एतम् इतः प्रेत्याभिसंभवितास्मि" [[इत्यादी|इत्यादौ]] "अभि", "सम्" इत्य् उपसर्गाभ्याम्  
+उपासनस्य तर-तम-[[भावापत्न|भावापन्न]]-फलस्य उपासन-फलानन्तर-क्रम-मुक्ति-रूप-फलस्य च व्यवच्छेदो विवक्षित इति पूर्वम् एव विदितम् ।  
+अतः [[क्रममुक्ते नवसरः|क्रम-मुक्तेर् नावसरः]] ।  
+अयम् अर्थः "ब्रह्म-विविदिषा" इत्यत्र विविदिषा-पदेन सूचितः ।  
+"तम् एतं वेदानुवचनेन - विविदिषन्ति" इति श्रुत्य्-अभिप्रायेण विविदिषा-शब्दः प्रयुक्तः ।  
+इयं च श्रुतिः
+
+> स वा एष महान् अज आत्मा यो ऽयं विज्ञान-मयः प्राणेषु, य एषो ऽन्तर्-हृदय आकाशस् [[तस्मिंश्छेते|तस्मिञ् छेते]] सर्वस्य वशी सर्वस्येशानः सर्वस्याधिपतिः स न साधुना कर्मणा भूयान् नो एवासाधुना कनीयान् एष सर्वेश्वरः एष भूताधिपतिर् एष भूत-पालः एष सेतुर् विधरण एषां लोकानाम् असंभेदाय (बृ. ६.४.२२)
+
+इत्य् एतद्-अनन्तरं [[पटिता|पठिता]] ।  
+अत्र "तम् एतम्" इत्यत्र [[तच्छन्देन|तच्-छब्देन]] "स वा एष महान्" इत्य्-उक्तार्थः, एतच्-छब्देन "एष सर्वेश्वर" इत्याद्य्-उक्तार्थश् च [[परामृश्यत|परामृश्यते]] ।  
+"य एषो ऽन्तर्-हृदय आकाशस् [[तस्मिंश्छेते|तस्मिञ् छेते]]" (बृ. ४.१.१७) इत्य् अजातशत्रु-ब्राह्मणान्त-सुषुप्ति-प्रकरण-वाक्यम् ।  
+"कतम आत्मा" इति "यो ऽयं विज्ञान-मय आत्मा - पुरुषः" इति षष्ठे (२. ब्रा.) स्वप्न-प्रकरणे वाक्यम् ।  
+अनन्तरं षष्ठे सुषुप्ति-प्रकरणे
+
+> [[प्राश- नात्मना|प्राज्ञेनात्मना]] संपरिष्वक्तो न [[वाह्यं|बाह्यं]] किंचन वेद नान्तरम् (३.२१)
+
+इत्यत्र सुषुप्तौ जीव-ब्रह्मणोर् भेदः प्रतिपादितः ।  
+"आत्मा" इति "यो ऽयं विज्ञान-मयः प्राणेषु" इत्यत्र जीव एव विवक्षित इति परेषाम् अपि संमतम् ।  
+जीवस्य सुषुप्तौ [[ब्रहामे- दस्य|ब्रह्म-भेदस्य]] [[पूर्व|पूर्वं]] प्रतिपादनेन "य एषो ऽन्तर्-हृदय आकाशस् [[तस्मिंश्छेते|तस्मिञ् छेते]]" इत्य् अजातशत्रु-[[ब्रह्मणान्ते|ब्राह्मणान्ते]] जीवस्य सुषुप्तौ परमात्मनि शयन-प्रतिपादनेन तत्रापि भेद एव विवक्षित इति  
+षष्ठे चतुर्थ-ब्राह्मणे "स वा एष महान् अज आत्मा" इत्यादौ "य एषो ऽन्तर्-हृदय आकाशस् [[तस्मिंश्छेते|तस्मिञ् छेते]]" इति सुषुप्ति-वाक्य-[[सछाय|सच्छाय]]-वाक्ये ऽपि जीव-ब्रह्मणोर् भेद एव विवक्षित इति निश्चीयते ।  
+"यो ऽयं विज्ञान-मयः [[प्राणषु|प्राणेषु]]" -- "कतम आत्मा" इति वाक्ये प्रतिपादितः,  
+"य एषो ऽन्तर्-हृदय आकाशस् [[तस्मिंश्छेते|तस्मिञ् छेते]]" -- "स वा एष महान् अज आत्मा" इत्य् अन्वयः ॥
+
+एतेन "यस्मिन् पञ्च पञ्च-जना तम् एव मन्य आत्मानम्" इत्य् उपक्रम्य "नेह नानाऽस्ति किंचन", "एकधैवानुद्रष्टव्यम्" इत्यत्र  
+आत्मासह-भूत-वस्तु-निषेधेन प्रपञ्चे आत्माविनाभाव-रूपैक-धर्म-पुरस्कारेणैव वेदनम् अभिधाय  
+अनन्तरं "विरजः पर आकाशाद् अज आत्मा [[महान्नुवः|महान् ध्रुवः]]" इति यो ऽयम् अज आत्मा (परमात्मा) उक्तः  
+स एव "स वा एष महान् अज आत्मा" इति श्रुतौ प्रतिपादित इति प्रतीयते ।  
+अनन्तरं "सर्वस्य वशी सर्वस्येशानः" इत्य् अनेन प्राक् चतुर्थे सुषुप्तौ प्रतिपादित-जीव-शयनाधिकरणाकाश-शब्दार्थे एव राजत्वं प्रतिपादितं, तद् अपि बोधितम् ।  
+"अज" इत्य् अनेन परमात्मनः जन्माभाव-प्रतिपादनेन शयन-कर्तुः जनिः पूर्वोदाहृत-श्रुति-सिद्धा [[सून्यते|सूच्यते]] ।  
+सुषुप्ति-प्रकरणे जीवस्य धर्म-भूत-ज्ञान-सङ्कोचः परमात्मनः [[तद्विरहश्व|तद्-विरहश् च]] प्रतिपादित इति ज्ञान-सङ्कोच-निबन्धनैव जनिः ।  
+स्वरूप-परिणामाभावे ऽपि विज्ञान-सङ्कोच-सत्वेन जीवापेक्षया परमात्मनः सदा पूर्ण-ज्ञान-विकासवतः  
+"प्राणा वै सत्यं तेषाम् एष सत्यम्" इति पूर्वे श्रुत्य्-उक्त-विशेषः "अज आत्मा [[महाभुवः|महान् ध्रुवः]]" इत्यत्र ध्रुव-शब्दे विवक्षितः ।  
+"स न साधुना कर्मणा" इत्यत्र परमात्मनः कर्म-संबन्ध-विरह-प्रतिपादनेन जीवस्य जनिः कर्म-संबन्ध-निबन्धना सूचिता ।  
+कर्म-मूलक-देह-[[सम्बन्धिन्येव|सम्बन्धिन्य् एव]] ब्राह्मणादि-शब्दा इति पञ्चाग्नि-विद्यायां वक्ष्यमाणार्थः "ब्राह्मणा विविदिषन्ति" इत्यत्र [[विवचितः|विवक्षितः]] ।  
+सुषुप्तौ परमात्मनि ये शेरते स्म त एव "ब्राह्मणा विविदिषन्ति" इत्यत्र विवक्षिता इति सर्वैर् अप्य् एषितव्यम् ।  
+"द्वा सुपर्णा" इति श्रुतौ जीवस्य कर्म-संबन्धः, अन्तर्यामि-परमात्मनः कर्म-संबन्ध-विरहश् च प्रतिपादितः ।  
+अनन्तरं परस्य पितृत्वं जीवस्य पुत्रत्वं च ऋक्-संहिता-श्रुताव् एव सूचितम् ।  
+"[[सुषुप्तयुत्क्रान्त्योर्|सुषुप्त्य्-उत्क्रान्त्योर्]] भेदेन" इति सूत्रे सुषुप्ताव् [[इवो का न्तावपि|इवोत्क्रान्ताव् अपि]] "[[प्राज्ञनात्मनाऽन्वारूढउत्सर्जन्|प्राज्ञेनात्मनाऽन्वारूढ उत्सर्जन्]] याति" इति श्रुत्या जीव-ब्रह्म-भेदः प्रतिपाद्यत इति सूत्र-कार एव निर्धारयति ।
+
+[[P54]] सृष्टि-सम-कालिकान्तर्यामित्वं दया-मूलकं प्रमाणात् [[सिद्धयतीति|सिद्ध्यतीति]] पूर्वम् एव निरूपितम् ।  
+"हार्दानुगृहीतश् शताधिकया" इति सूत्र-कारो ऽप्य् उत्क्रान्ति-काले जीवे परमात्मानुग्रहं स्पष्टम् आह ।  
+सृष्टि-वाक्यानि राज-कुमार-नय-बोधन-पराणीत्य् अपि प्राग् एव निरूपितम् ।  
+"हार्दानुगृहीतः" इति सूत्र-तात्पर्यम् अभिसंधायैव
+
+> दहर-कुहरे देवस् तिष्ठन् निषद्वर-दीर्घिका-  
+> निपतित-निजापत्यादित्साऽवतीर्ण-[[पितृऋ- मात्|पितृ-क्रमात्]] ।  
+> [[धमनिमिहनस्तस्मिन्काल|धमनिम् इह नस् तस्मिन् काले]] स एव शताधिकाम्  
+> अकृतक-पुर-प्रस्थानार्थे प्रवेशयति प्रभुः
+
+(र. त्र. सा. [[निर्या|निर्या.]]) इत्याचार्य-पादाः प्राहुः ।  
+एतेन सृष्टि-वाक्यानां धर्म-भूत-ज्ञान-विकास-परंपरा मुक्ति-साधन-ज्ञान-विकास-द्वारा [[मुक्तिपर्यन्तन्तमा|मुक्ति-पर्यन्तता]] सूचितं भवति ।  
+"विविदिषा" इत्यत्र "विज्ञाय [[प्रशांकुर्वीत|प्रज्ञां कुर्वीत]]" इत्य्-उक्त-[[वेवनद्वयं|वेदन-द्वयं]] न विवक्षितम् ।  
+तत्र "विज्ञाय" इत्यत्र वाक्य-जन्य-ज्ञानं विचार-मूलकं यत्, तत्र यज्ञादि-कर्म विचार-द्वारा हेतुः ।  
+"प्रज्ञां कुर्वीत" इत्यत्र यत् ध्यान-रूपं ज्ञानं, तत्र यज्ञादि-कर्मणाम् अनुष्ठान-द्वारा हेतुत्वम् ।  
+अत एव "वृत्तात् कर्माधिगमात्" इत्यत्र एतद्-अर्थ-संग्रहार्थम् अधिगम-शब्दः प्रयुक्तः ।  
+अधिगमः प्राप्तिः, सा च विचारानुष्ठान-[[रूग|रूप]]-उभय-विध-वेदन-हेतुर् इति श्रुतौ विवक्षितम् ।  
+"जन्माद्य् अस्य यतः", "अनावृत्तिश् शब्दात्" इति सूत्रयन् [[व्यासाऽपि|व्यासो ऽपि]] सृष्टि-वाक्यानां ब्रह्म-प्राप्ति-रूप-मुक्ति-फल-तात्पर्यकत्वम् आवेदयति ।  
+"स एनान् ब्रह्म गमयति" इत्य् अनन्तरम् "एतेन प्रतिपद्यमाना इमं मानवम् [[आवर्त|आवर्तं]] नावर्तन्ते" (छां. ४.१५.६) इत्यत्र
+
+> धूत्वा शरीरम् अकृतं कृतात्मा ब्रह्म-लोकम् अभिसंभवामि (८.१३), ब्रह्म-लोकम् अभिसंपद्यते न च पुनर् आवर्तते (८.१५)
+
+इत्यत्र च [[ब्रह्मप्राप्तयनन्तरमेवानाषृत्तिश्|ब्रह्म-प्राप्त्य्-अनन्तरम् एवानावृत्तिश्]] श्रूयते ।  
+कारण-भूतः वासुदेव [[एवान्यमी|एवान्तर्यामी]], स एव देश-विशेषावच्छेदेन प्राप्य इति  
+[[सुषुप्तयाधारस्यैवान्तर्यामिणः|सुषुप्त्य्-आधारस्यैवान्तर्यामिणः]] देश-विशेषावच्छेदेन "एष ब्रह्म-लोकः सम्राट्, एनं [[प्रापितोसि|प्रापितो ऽसि]]" इति  
+"स वा एष [[महान|महान्]] आत्मा", "अभयं वै ब्रह्म भवति" (बृ. ६.४) इति ब्राह्मणान्ते ब्रह्म-प्राप्ति-प्रतिपादनम् अत एव सङ्गच्छते ।  
+कर्म-संबन्धवतां जीवानां पाप-कर्म-क्षय-तारतम्येन प्रथमं वेदान्त-वाक्य-जन्यं ज्ञानम्,  
+अनन्तरं ध्यान-रूपं मोक्ष-साधनं ज्ञानं,  
+ब्रह्म-प्राप्ति-रूपं ब्रह्मानुभव-रूप-मुक्त-ज्ञानं च संपाद्यत इति  
+कर्म-मूलक-देह-सम्बन्ध-रूप-जनिमतां पुत्राणां जीवानां फल-परम्पराऽवसेया ॥
+
+
+## कर्म-ब्रह्म-जिज्ञासयोर् ऐक-शास्त्र्यम्, गार्हस्थ्ये ऽपि ब्रह्म-विद्योपदेशश् च
+
+अत्र "एष पन्था एतत् कर्म" इत्यत्र कर्म-ब्रह्मणोर् उभयोः फल-हेतुत्व-प्रतिपादने ऽपि  
+"विज्ञानम् आनन्दं ब्रह्म रातिर् दातुः परायणं तिष्ठमानस्य तद्-विदः" इत्यत्र कर्म-विद्या-फल-हेतुत्वं ब्रह्मणः प्रतिपादितम् ।  
+तेनाव्यवहितोपायत्वं सङ्कल्प-विशिष्ट-वेषेण ब्रह्मणः,  
+कर्म-ब्रह्म-विद्ययोः सङ्कल्प-द्वारा [[व्यवहितेोपायत्वम्|व्यवहितोपायत्वम्]] इति विशेषो बोधितः ।  
+एतेन वृत्ति-कार-मते फल-[[जिशास्य|जिज्ञास्य]]-भेदः यो दोषः (शं.) भाष्ये उक्तः तस्य नावसरः ।  
+कर्म-विधि-भेदेन फल-भेदस्यादोषत्वात् ।  
+पूर्व-काण्डे कर्म-विधीनां यत् फलम् उक्तं तद् आवृत्तानावृत्त-कर्म-विधि-विचारेणापि अनित्यम् इति [[निश्वयेऽपि|निश्चये ऽपि]]  
+"तम् एतं वेदानुवचनेन" इत्यादि-विनियोग-विधि-पर्यालोचने उक्त-कर्मणाम् अङ्गि-द्वारा नित्यम् अपि फलं संभवतीति  
+सकाम-निष्काम-विधि-परिशीलने फल-भेदो नैव दोषाय ।  
+भूतस्याभव्यस्य ब्रह्मणः उपनिषदि जिज्ञास्यत्वे ऽपि  
+"विद्ययाऽमृतम् अश्नुते", "अथ परा यया तद् अक्षरम् अधिगम्यते" इत्यादिभिः ब्रह्म-विद्यायाः मुक्ति-[[??]]  
+"शान्तो दान्त उपरत" इत्यत्र बाह्य-साधनत्वेन तद्-अङ्ग-भव्य-धर्मापेक्षा वर्तत एवेति  
+जिज्ञास्य-भेदो ऽपि नैव दोषम् आवहति ।  
+विषयोपरतिः सन्न्यासश् चेति उपरति-द्वैविध्यम् अभिधाय  
+"मोक्षाधिकारी सन्न्यासी गृहस्थः किल कर्मणि" इति [[सन्नयासिन|सन्न्यासिन]] एव वेदान्त-श्रवणे ब्रह्म-विद्यायां चाधिकार इत्य् उक्तिर् अप्य् अनुपादेया ।  
+जनकं प्रति याज्ञवल्क्योपदेश एव "तम् एतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति" इति वाक्यम् ।  
+जनको याज्ञवल्क्यश् चेत्य् उभाव् अपि नैव [[सन्नयासिनौ|सन्न्यासिनौ]] ।  
+एवं सद्-विद्यायाम् उद्दालकः पिता श्वेतकेतुः पुत्रश् चेत्य् उभाव् अपि नैव [[सन्नवासिनौ|सन्न्यासिनौ]] ।  
+अत्र ब्रह्म-विद्यायाः पर-मते कथं संभवः ?  
+"गृहस्थो ऽपि विमुच्यते" इति याज्ञवल्क्योक्तिर् अप्य् अत एव सङ्गच्छते ।  
+जनकादीनाम् [[एतजन्मनि|एतज्-जन्मनि]] [[सन्नवासाभावेऽपि|सन्न्यासाभावे ऽपि]] प्राग्-जन्मनि [[सन्नयास|सन्न्यास]]-कल्पनया [[सन्नयासस्य|सन्न्यासस्य]] श्रवण-पूर्वत्वम् उपपद्यत इति ([[सि.सि.ले.सं|सि. ले. सं.]]) अप्पय्य-दीक्षितोक्तिर् न घटते ।  
+जनकं प्रति याज्ञवल्क्योपदेशात् पूर्वम् एव सन्न्यासः तेन कल्पनीयः, तदानीं क उपदेष्टा इति विवेचनीयम् ।  
+[[उपदेष्ट्रन्तरस्याप्रामाणिकतया|उपदेष्ट्य्-अन्तरस्याप्रामाणिकतया]] गार्हस्थ्य एव गुरुणा उपदेशः ।  
+एवं सद्-विद्यायाम् अपि इति ॥
+
+[[P55]]
+
+> स्वाध्याय-धर्म-पठितं निज-वेद-शाखा-वेदान्त-भूमि-गतम् आदर-पालितं च ।  
+> [[सन्नयासिना|सन्न्यासिना]] [[परशा|पर-दृशा]] गुरुणोपदिष्टं साक्षान् महा-वचनम् एव विमुक्ति-हेतुः ॥ (सं. शा. १.३.२९५)  
+> यतो महा-वाक्यत एव पुत्रो [[विजिशिवानस्य|विजिज्ञिवान् अस्य]] पितुस् सकाशात् ।  
+> इति श्रुतं तेन स एव वेदस् तथा च [[सैवोपनिषञ्च|सैवोपनिषच् च]] सिद्धा ॥ (३०२)
+
+इति सर्वज्ञात्म-मुनिना गौरवितं "तत् त्वम् असि" इति [[वाक्य मेत्र|वाक्यम् एव]] गृहस्थेन पित्रा पुत्रस्योपदिष्टम् इति  
+[[श्रुतिविरुद्वेयं|श्रुति-विरुद्धेयं]] तेषां परिपाटीति प्रतीयते ।  
+एवं गृहस्थानां ब्रह्म-विचारे श्रुति-सिद्धे ऽपि [[सन्नयासिन|सन्न्यासिन]] एवाधिकारं वदद्भिः परैर्  
+धर्म-जिज्ञासायाः प्राग् अप्य् अधीत-वेदान्तस्य ब्रह्म-[[जिज्ञासेोपपत्तिर्|जिज्ञासोपपत्तिर्]] इति वृत्ति-कार-सिद्धान्त-दूषणं न घटते ।  
+[[जन्मनैत्र|जन्मनैव]] विरक्तानाम् अपि प्राग्-जन्मनि धर्मानुष्ठानेन चित्त-शुद्धेः परेषाम् अपि संमततया  
+तदैव ब्रह्म-विचारारम्भ-संभवेन धर्म-जिज्ञासायाः पूर्व-वृत्तत्वे बाधकाभावात् ।
+
+> उपनिषद् इति वेद इत्य् अपीदं समभिवदन्ति महा-वचो महान्तः । (३.२९७)  
+> सर्वत्रैव महा-गिराम् [[उपनिषच्छन्दो|उपनिषच्-छब्दो]] भवेद् वाचकः  
+> वेदश् चायम् अतो ऽन्यद् अस्य निकटं तेनात्र वेदादि-गीः ॥ (सं. शा. ३.२९९)
+
+इति क्वापि वेदान्तेषु महा-वाक्य-मात्र-प्राशस्त्यस्याप्रतीतस्य निरूपणम् अपि  
+"[[तत्वोपनिषदं|तं त्व् औपनिषदं]] पुरुषम्" इति श्रुति-विरुद्धत्वाद् अनुपादेयम् ।  
+पुरुष-शब्दस्य "स यत् पूर्वो ऽस्मात् सर्वस्मात् सर्वान् पाप्मन औषत्", "स वा अयं सर्वासु पूर्षु पुरिशयः" इति बृहद्-आरण्यक एव निर्वचन-त्रय-सत्त्वेन  
+निर्वचन-त्रय-वाक्यानां सहस्र-नाम-भाष्ये शङ्कराचार्यैर् उपादानेन च  
+सर्व-जगत्-कारणं सर्वान्तर्यामी सर्व-शरीरी सर्व-पाप-दाहकः यः  
+तस्यैवोपनिषत्-तात्पर्य-विषयत्वस्य "[[तत्वौपनिषदं|तं त्व् औपनिषदं]] पुरुषम्" इत्यत्र विवक्षिततया  
+पर-मते [[तद्विशेघस्यापरिहार्यत्वात्|तद्-विरोधस्यापरिहार्यत्वात्]] ॥
+
+"तत् त्वम् असि" इत्यत्र "तद्" इति नपुंसक-लिङ्ग-निर्देशेन श्वेतकेतु-शब्दोपादानेन च  
+एतद्-उभय-तात्पर्यस्य प्राग्-उपपादित-रीत्या निर्वचन-सिद्धार्थस्य तात्पर्य-विषयतायाः दृढी-करणाच् च ।  
+"तद्" इति नपुंसक-लिङ्ग-निर्देशेन "तद् ऐक्षत बहु स्याम्" इत्यत्र [[बाहभेदो|ब्रह्माभेदो]] यादृशः  
+तादृशस्यैव "तत् त्वम् असि" इत्यत्र विवक्षितत्वस्य स्फुटतया  
+"तद् ऐक्षत" इत्यत्रोक्तस्यार्थस्य "ऐतद्-आत्म्यम्" इत्यत्र विशदीकरणेन  
+"तत् त्वम् असि" [[इत्यस्येोपसंहाररूत्वम्|इत्य् अस्योपसंहार-रूपत्वम्]] एव नापूर्वत्वम् इति निर्णीयते ॥  
+किंच "तत् त्वम् असि" इत्यत्र "तत्" तस्मात् कारणात् सर्वस्यैतद्-आत्मकत्वात्,  
+सर्वान्तः-पाती "त्वम् असि" सत्ताश्रयः, परमात्माऽत्मकत्वेनैव जीवस्यापि सत्ता न त्व् अन्यथा इत्य् अर्थस् संभवति ।  
+एवं "असि" इति मध्यम-पुरुषेणैव "त्वम्" इत्य् अर्थस्य लाभेन  
+"तत्त्वं परमार्थ-भूतो ऽसि" सर्वस्यैव तद्-आत्मकत्वं पूर्वम् [[अभि घाय|अभिधाय]]  
+सर्वान्तः-पातिनः [[श्वेतकेतोरा|श्वेतकेतोः]] परमार्थत्वं संभवतीति - अन्यथा-सिद्धि-द्वयम् अप्य् अत्र बोध्यम् ॥
+
+एवं "अस्"-धात्व्-अर्थ-सत्तायाः प्रमा-विषयत्व-तद्-योग्यता-रूपतायाः वैयाकरण-[[प्राभाकरंसमतत्वस्य|प्राभाकर-संमतत्वस्य]] [[संक्षेपशरिरकए वे क्त्या|संक्षेप-शारीरक एवोक्त्या]]  
+"अस्"-धातोः स्वरूप-परत्वं संक्षेप-शारीरकोक्तम् (१.४९३), "असि"-पदेनैक्यं (त. उ. २०) इति परोक्तं च कथं घटते ।  
+शुद्धस्य वेदान्त-जन्य-वृत्ति-विषयत्वस्य विवरणादाव् अङ्गी-कारेण  
+"घटो नीलो भवति" इत्यत्र [[व्युत्पत्तिवादायुक्तंदिशा|व्युत्पत्ति-वादाद्य्-उक्त-दिशा]] वृत्ति-विषयत्व-रूप-धर्म-प्रकारक-बोधस् सम्भवत्य् एवेति  
+पर-संमताखण्डार्थत्वानङ्गी-कारे ऽपि न क्षतिः ।  
+पद-त्रयस्य पर-मते शुद्ध-चिद्-बोधकत्वेन वाक्यस्य ज्ञातार्थ-बोधकत्वम् एव, न त्व् अपूर्वार्थ-बोधकत्वम् इति  
+अपूर्वत्व-रूप-तात्पर्य-ग्राहक-लिङ्गासंभवश् च ।  
+निर्धर्मक-निस्संसर्गक-बोधस्य कस्यापि दार्शनिकस्यासम्मतत्वेन  
+षड्-विध-तात्पर्य-लिङ्गानां शश-विषाण-तुल्य-पर-संमतार्थासाधकत्वम् एव ।  
+"अज्ञातो घट" इति प्रतीतिः घटस्य सर्वथा ज्ञान-विरह-काले न कस्यचित् संमता ।  
+तेन वार्तिक-पञ्च-पादिका-विवरणाद्य्-उक्त-दिशा न शुद्ध-चित् [[सिद्धयति|सिद्ध्यति]] ।  
+स्व-प्रकाशत्व-लक्षणे स्व-सजातीयान्याधीन-प्रकाश-विरहस्य [[द्वैित सिद्ध्यादाव्|अद्वैत-सिद्ध्यादाव्]] अभिधानेन  
+वृत्ति-काल एव प्रकाश इति [[वृत्यैव|वृत्त्यैव]] तन्-निर्वाहस् संभवति ।  
+[[वृर्त्ति|वृत्तिं]] विना "चिद् अस्ती"ति व्यवहारः (च) न कस्यचित् संमतः ।  
+शुद्धे स्व-प्रकाशत्व-ज्ञानत्वादयो ऽपि नाङ्गीक्रियन्ते ।  
+अतः "स्व-प्रकाशतयाऽपि शुद्ध-चित्-सिद्धिः" इत्यादिकं गूढार्थ-संग्रहे द्रष्टव्यम् ॥
+
+## "अहं ब्रह्मास्मी"त्यत्र पूर्व-वाक्यानुगुण्येन सिद्धान्तार्थ-निरूपणम्
+
+एवं "तद् आत्मानम् [[एवावद्|एवावेद्]] अहं ब्रह्मास्मि" इति श्रुतौ पर-संमतार्थो न विवक्षितः ।  
+तथा हि इदं च वाक्यम् "[[आत्मैदमग्र|आत्मैवेदम् अग्र]] आसीत् [[पुरुषवेधः|पुरुष-विधः]]" इत्यादि (बृ.) [[तृतीयाचतुर्थ|तृतीय-चतुर्थ]]-ब्राह्मण-गतम् ।  
+तत्र
+
+> आत्मैवेदम् अग्र आसीत् पुरुष-विधः, सो ऽनुवीक्ष्य [[नाम्यदात्मनो|नान्यद् आत्मनो]] [[P56]] ऽपश्यत्, सो ऽहम् अस्मीत्य् [[अप्र|अग्रे]] व्याहरत्, ततो ऽहं-नामाभवत् -- स यत् पूर्वो ऽस्मात् सर्वस्मात् सर्वान् [[पाम्पन|पाप्मन]] औषत् तस्मात् पुरुषः
+
+इत्य् उपक्रम-वाक्यम् ।  
+अत्र "आत्मैवेदम् अग्र आसीत्" इत्य् अत्रात्मनः सर्वस्मात् पूर्व-काल-[[सवं|सत्त्वम्]]  
+"स यत् पूर्वो ऽस्माद्" इति पुरुष-शब्द-निर्वचने पुरुष-शब्दार्थतयाऽभिहितम् इति स्फुटं प्रतीयते ।  
+इदं च "सद् एव सोम्येदम् अग्र आसीत्" इत्यादिवत् प्रळय-वाक्यम् ।  
+"सो ऽहम् अस्मीत्य् अग्रे व्याहरत् ततो ऽहं-नामाभवत्" इत्यत्र "अहम्" इति हिरण्य-गर्भ-नाम ।  
+भृगु-भरद्वाज-संवाद-[[ह्यशिर|हयशिर]]-उपाख्यानादिष्व् अयम् अर्थस् स्फुटः ।  
+अहं-नामत्व-साधनं
+
+> [[तद्भेदं|तद् धेदं]] तर्ह्य् अव्याकृतम् आसीत्, तन् नाम-रूपाभ्यां व्याक्रियत असौ नामायम् इदं-रूप इति ... स एष प्रविष्ट आ नखाग्रेभ्यः, यथा क्षुरः क्षुर-धाने निहितस् स्यात्, विश्वंभरो वा विश्वंभर-कुलाये, तं न पश्यन्ति
+
+इत्य् अनेन क्रियते ।  
+अत्र "[[तद्वेदं तयामासीत्|तद् धेदं तर्ह्य् अव्याकृतम् आसीत्]]" [[इर्ति|इति]] प्रलय-वाक्यम् ।  
+"तन् नाम-रूपाभ्यां व्याक्रियत" इति नाम-रूप-व्याकरणं प्रक्रम्य -  
+"असौ नामायम् इदं-रूपः" इत्यत्र "[[सब|स एष]] इह प्रविष्ट" इति हेतुतया प्रयुक्तम् ।  
+इदं च वाक्यं कौषीतकी-ब्राह्मणे ऽपि प्राग्-उदाहृत-वाक्येष्व् अन्तर्भूतम् ।  
+[[ततश्रात्मनः|ततश् चात्मनः]] शरीरान्तः-प्रवेश-निबन्धनं तत्-तन्-नाम-रूप-[[भात्तत्वम्|भाक्त्वम्]] इत्य् एतेन सिद्धम् ।  
+"[[तद्वेदं तव्या- कृतमासी|तद् धेदं तर्ह्य् अव्याकृतम् आसी]]"द् इति वाक्यानुसारेण "आत्मैवेदम् अग्र आसीत् पुरुष-विधः" इत्य् अत्रापि अव्याकृतावस्थैव विवक्षिता ।  
+"सो ऽनुवीक्ष्य नान्यद् अपश्यत्" इत्यत्र व्याकृत-दर्शन-विरह एव विवक्षितः ।  
+आत्मन्-शब्दस्य व्यापक-चेतनार्थकत्वेन "घटाद् अन्यं न पश्यती"त्यादौ घटत्व-घट-रूपादि-दर्शन-निषेध-विरहवत्  
+व्याप्य-वस्तुनः अव्याकृतस्य आत्म-शब्द-प्रवृत्ति-निमित्तान्तः-पातिनः दर्शन-निषेधो ऽपि नैव विवक्षितः ।  
+तद्-उत्तरं "द्वितीयाद् वै भयं भवति" इत्यादेर् अर्थः अन्यत्र (गूढार्थ-सङ्ग्रह. ह. शि. र. दी.) द्रष्टव्यः ।  
+"स एष इह प्रविष्ट आ [[नखाप्रेम्य:|नखाग्रेभ्यः]]" इति वाक्येन  
+"स वा अयं सर्वासु पूर्षु पुरिशयः" इति चतुर्थ-[[त्रक्ष्यमाण|वक्ष्यमाण]]-निर्वचनानुसा[[र्यर्थो|र्य् अर्थो]] ऽपि सूचितः ।  
+[[आत्मनु|आत्मन्]]-शब्दस्य सर्व-व्यापकार्थकतया व्याप्तिर् एव प्रवेशः, स च नियमनार्थः ।  
+"यद्-यच् छरीरम् आदत्ते तेन तेन स युज्यते" इति (श्वे.) जीव-[[प्रकरणोकादेशा|प्रकरणोक्त-दिशा]] जीवेषु कृपयाऽन्तर्-नियमनार्थतया सर्व-शरीराण्य् आदत्त इत्य् अपि निर्वचनम् ।  
+"अद भक्षणे" इति धातुना "सर्वान् [[पाम्मन|पाप्मन]] औषत्" इत्य्-उक्तार्थो ऽपि [[आत्मन|आत्मन्]]-शब्दे संभवत्य् एव ॥
+
+एतेन आत्मनः पुरुष-विधत्वं सुस्थम् ॥
+
+> तद् आहुः -- "ब्रह्म-विद्यया [[सर्वे|सर्वं]] भविष्यन्तो मनुष्या मन्यन्ते, [[किमुतत्|किम् उ तद्]] [[ब्रह्मावैत्|ब्रह्मावेद्]] यस्मात् सर्वम् अभवद्" इति ।  
+> "ब्रह्म वा इदम् अग्र आसीत्, तद् आत्मानम् एवावेद् 'अहं ब्रह्मास्मि' इति, तस्मात् तत् सर्वम् अभवत्" इत्यादि वाक्यम् । (१०)
+
+तत्-पूर्वे "स एष इह प्रविष्ट" इत्य् अनन्तरं
+
+> स [[योऽन|यो ऽत]] एकैकम् उपास्ते न स वेद, [[अकृत्स्नोोषोऽत|अकृत्स्नो ह्य् एषो ऽत]] एकैकेन भवति । [[आरमेत्येवोपासीत|आत्मेत्य् एवोपासीत]], अत्र [[सर्वकं भवंति|ह्य् एते सर्व एकं भवन्ति]], तद् एतत् पदनीयम् अस्य सर्वस्य यद् अयम् आत्मा, अनेन ह्य् एतत् [[सर्ववेद|सर्वं वेद]]
+
+इति वाक्यम् ।  
+परमात्मनः सृष्टौ सर्वत्र प्रवेशेन विशिष्टस्यैवोपास्यता, न तु विशेषण-विशेष्ययोः पृथक् ।  
+विशिष्ट एव सर्व-पदार्थानाम् ऐक्यं, न तु स्वरूपैक्यम् ।  
+जडाभेदस्यात्मनि बाधितत्वात् इत्यादिकं स्फुटम् ।  
+अनन्तरं विशिष्टस्यैव प्रियत्वम् उपपादितम् ।  
+तद् अनु "तद् आहुर् [[ब्रह्मविद्याया|ब्रह्म-विद्यया]]" इत्यादि-वाक्यम् ।  
+अत्र "मनुष्या" इत्य् अनेन मनुष्य-शरीर-संयुक्ता जीवा एव विवक्षिताः ।  
+परमात्मनस् सर्व-शरीर-संयोगः पूर्वम् अभिहितः ।  
+मनुष्य-शरीर-संयोगेन मनुष्य-शब्द-वाच्यत्ववत् सर्व-शरीर-संयोगेन सर्व-शब्द-वाच्यत्वम् अपि परमात्मनस् सूचितं भवति ।  
+"किम् उ तद् ब्रह्मावेत्" इति [[प्रश्न|प्रश्ने]] सर्व-भाव-हेतु-भूतं ज्ञानं किं सर्वान्तर्यामित्व-ज्ञानम् आहोस्विद् अन्य-धर्म-प्रकारक-[[शान मित्य- प्रेतम्|ज्ञानम् इत्य् अभिप्रेतम्]] ?  
+"ब्रह्म वा इदम् अग्र आसीत्" इति वाक्यम् "आत्मैवेदम् अग्र आसीत्", "[[तद्भेदं|तद् धेदं]] तर्ह्य् अव्याकृतम् आसीत्" इति पूर्व-वाक्य-द्वयं स्मारयति ।  
+तेन तद्-अनन्तरं "स एष इह प्रविष्ट" इत्याद्य्-अनन्तरम् आत्मन्-शब्दार्थ-विवरणेन "आत्मेत्य् एवोपासीत" इति [[वाक्या- थोडापे|वाक्यार्थो ऽपि]] स्मारितो भवति ।  
+"तद् आत्मानम् [[एवावेदब्रह्मास्मि|एवावेद् अहं ब्रह्मास्मि]]" इत्य् अत्रात्मानं सर्वम् अन्तः प्रविश्य नियन्तारम् अवेद् इत्य् अर्थः ।  
+तेन सर्व-भाव-हेतुः सर्वान्तर्यामित्व-ज्ञानम् एवेति प्रतिवचनार्थः निर्मत्सराणां स्फुटः ॥
+
+एवम् अर्थस्य अविवक्षितत्वे "ब्रह्म वा [[इदमआसीत्|इदम् अग्र आसीत्]]" इत्य् अस्य "आत्मानम्" इत्य् अस्य च वैयर्थ्यम् एव स्यात् ।  
+अनन्तरं
+
+> स यो देवानां प्रत्यबुध्यत स एव तद् अभवत्, तथा ऋषीणां, तथा मनुष्याणां, [[तद्वैतत्पश्यन्|तद् धैतत् पश्यन्]] ऋषिर् वाम-देवः प्रतिपेदे -- "अहं मनुर् अभवं [[P57]] सूर्यश् च" इति । तद् इदम् अप्य् [[अतर्हि|एतर्हि]] य एवं वेदाहं ब्रह्मास्मीति स इदं [[सर्वेभवति|सर्वं भवति]] । तस्य ह न देवाश् च नाभूत्या ईशते, आत्मा ह्य् एषां स भवति । अथ यो ऽन्यां देवताम् उपास्ते "अन्यो ऽसाव् अन्यो ऽहम् अस्मी"ति न स वेद
+
+इत्यादि श्रूयते ।  
+[[पूर्व|पूर्वं]] सर्व-भाव-हेतुत्वं ब्रह्मणः अन्तर्यामित्वेन प्रतिपाद्य देवादीनाम् उत्तरत्र सर्व-भावाभिधाने देवानामपि सर्व-भाव-हेतु-भूतम् अन्तर्याम्य्-ऐक्य-ज्ञानम् एव ।  
+अन्तर्याम्य्-ऐक्यम् एव "प्रत्यबुध्यते"त्य् अत्र विवक्षितम् ।  
+"स एव सर्वम् अभवत्" इत्यत्र तद्-अन्तर्यामिणः सर्वान्तर्याम्य्-ऐक्यम् एव विवक्षितम् ।  
+देव-मनुष्यादि-शब्दानां शरीर-संयुक्तात्म-परतायाः निश्चयेन  
+जीववत् परमात्मनो ऽपि प्रवेशेन स्व-वाचि-शब्दो ऽपि परमात्म-पर्यन्त इति [[निश्वयस्|निश्चयस्]] सम्भवत्य् एव ।  
+पर-मते [[अचिजीवयोर्|अचिज्-जीवयोर्]] अभेद-वैलक्षण्येन [[सर्वामेदो|सर्वाभेदो]] न घटते ॥
+
+## ऐतरेयोपनिषदि वाम-देव-वचनस्य सविशेष-परत्वम्
+
+[[ऐतरेयोपनिपदि|ऐतरेयोपनिषदि]] –
+
+> तद् उक्तम् ऋषिणा -- "[[गर्मेनु|गर्भे नु]] सन्न् अन्व् एषाम् अवेदम् अहं देवानां जनिमानि विश्वा" इत्यादि-संहिता-मन्त्रम् अभिधाय गर्भ एवैतच् छयानो वाम-देव एवम् उवाच -- स एवं-विद्वान् अस्माच् छरीर-[[मेदाद्|भेदाद्]] ऊर्ध्व उत्क्रम्य अमुष्मिन् स्वर्गे लोके सर्वान् कामान् [[आवा|आप्त्वा]] [[अमृतस्वमभवत्समभवत्|अमृतस् समभवत्]]
+
+इत्य् उक्तम् ।  
+अत्र वाम-देवस्य सकल-देव-जन्म-[[शान|ज्ञान]]-कथनेन परमात्मनः सकल-प्रपञ्च-[[ष्टत्व|स्रष्टृत्व]]-ज्ञानं वर्तते ।  
+एवं स्रष्टृत्व-सम-कालिकान्तर्यामित्व-निश्चयः वर्तत इति प्रतीयते ।  
+मुक्ति-फल-वाक्य-पर्यालोचनायाम् अपि वाम-देवः न निर्विशेष-ज्ञानवान् ।  
+वाम-देवस्य सर्व-द्रष्टृत्व-ज्ञानस्योदाहृत-श्रुति-सिद्धत्वेन सृष्टि-सम-कालिकान्तर्यामित्व-ज्ञानेनैव "[[अहमनुरभवम्|अहं मनुर् अभवम्]]" इत्यादि-वाक्य-प्रवृत्तिः ।  
+अत्र सर्व-पदानाम् अन्तर्यामि-परत्वेन सामानाधिकरण्यम् ।  
+[[मन्वन्तर्तामिणः|मन्व्-अन्तर्यामिणः]] सूर्यान्तर्यामिणश् च न भेदः [[व्यक्तयैक्यात्|व्यक्त्य्-ऐक्यात्]] ।  
+"नीलो घट" इत्यादौ सर्वत्र विशेषण-विशेष्य-भावे सामानाधिकरण्ये विशेष्यैक्यम् एव प्रयोजकम् इत्य् अत्रापि समानम् ॥
+
+
+> [[ब्रह्मवा|ब्रह्म वा]] इदम् अग्र आसीत्
+
+इति वाक्यस्योपक्रमे सत्त्वेन  
+
+> [[तद्वेदं|तद्धेदं]] तर्ह्य् अव्याकृतम् आसीत् तन् नाम-रूपाभ्यां व्याक्रियत
+
+इति प्राग्-उक्तार्थस्यात्रापि विवक्षितत्वेन  
+
+> [[सर्वेस्खल्विदं|सर्वं खल्विदं]] ब्रह्म [[तजलान्|तज्जलान्]]
+
+इति शाण्डिल्य-विद्योक्त-दिशा उपादानोपादेय-भाव-निबन्धन एवाभेद-व्यपदेशः ।  
+स च [[सृष्टिसमकालिकान्तयामित्वमादायैवोपपादनीयः|सृष्टि-समकालिकान्तर्यामित्वम् आदायैवोपपादनीयः]]  
+इति  
+
+> स एष इह प्रविष्ट आनखाग्रेभ्यः
+
+इत्यादि-वाक्य-पर्यालोचनेन निर्णीयते ।  
+
+> तत् सृष्ट्वा तद् एवानुप्राविशत् ।  
+> तद् अनुप्रविश्य सच् च [[त्यश्चाभवत्|त्यच् चाभवत्]] (तै. उ.)
+
+इति श्रुत्य्-अन्तरादिष्व् अप्य् अयम् अर्थः स्फुटः ।  
+[[परसम्मताखण्ड ॥ र्थसामानाधिकरण्यंतु|पर-सम्मताखण्डार्थ-सामानाधिकरण्यं तु]] न कस्यचिद् दार्शनिकस्य संगतम् ।  
+निस्संसर्गक-[[नि धर्म कबोधस्य|निर्धर्मक-बोधस्य]] केनापि दार्शनिकेनानङ्गीकारात् ।  
+"गुणवादस् तु" इति सूत्रे जैमिनिना गुण-वादेनैवार्थ-वादानाम् अबाधितार्थ-बोधकत्वोपपादनेन  
+"[[वेद|वेदे]] क्वापि नारोपः, वेदस्य बाधितार्थ-बोधकत्वेनाप्रामाण्य-प्रसङ्गात्"  
+इति जैमिनि-सिद्धान्तो भट्ट-पादैर् निर्धारितः ।  
+अध्यारोपाभावे ऽपवादस्य [[प्रस तिरेव|प्रसक्तिर् एव]] नास्ति ।  
+एतेन "[[अध्यारोपवादाभ्यां|अध्यारोपापवादाभ्यां]] [[निष्प्रपञ्च|निष्प्रपञ्चं]] [[प्रपञ्चयते|प्रपञ्च्यते]]" इति वेद-प्रामाण्य-वादी न को ऽप्य् अङ्गीकरोतीति सिद्धम् ।  
+"प्रयोग-चोदनाभावाद् अर्थैकत्वम् अविभागात्" इति शिष्यः जैमिनिः [[अविभागेना थैकत्वं|अविभागेनार्थैकत्वं]] साधयति ।  
+"अविभागेन दृष्टत्वात्" इति सूत्रे गुरुर् व्यासो ऽपि जीव-ब्रह्मणोर् अविभागम् आह — अविभागश् चाभेद-व्यपदेश-हेतुः ।  
+एवं च [[जातिगुणयोर्व्वक्तिगुणिनोश्च|जाति-गुणयोर् व्यक्ति-गुणिनोश्]] च यथा अविभागः  
+तद्वत् जीव-परमात्मनोर् अविभागः  
+इति स्फुटं [[व्यासतात्पर्य|व्यास-तात्पर्यं]] प्रतीयते ।  
+विस्तरो गूढार्थ-संग्रहादाव् अवसेयः ।  
+गुण-गुणिनोर् व्यतिरेक एवेति  
+
+> व्यतिरेको [[गन्धवन्तथाहि|गन्धवत् तथा हि]] दर्शयति
+
+इति सूत्रे स्पष्टं व्यास एव प्रतिपादयति ।  
+अविभागश् च नैक्यं, किंतु विभागाभावः ।  
+[[तंत्र|तत्र]] झटिति भेद-प्रतीतिर् नैव संभवति ।  
+अथापि भेदो नास्ति इति न भ्रमितव्यम् ।  
+"प्रकृति-पुरुष-तत्-संयोगाः" इति साङ्ख्य-मतं शङ्कराचार्यैर् अप्य् अनूदितम् ।  
+साङ्ख्य-मते प्रकृति-पुरुष-संयोगाभ्युपगम-मात्रेण अभेदो नैव, भेद एव ।  
+सामान्य-गुणाङ्गीकारे ऽपि विशेष-गुणानङ्गीकार-मात्रेण असङ्ग-श्रुतेर् उपपत्तिः [[साङ्ख्यघडध्याय|साङ्ख्य-षडध्याय]]-सूत्र-भाष्ये ऽपि विज्ञान-भिक्षुणा ऽङ्गीकृता ।  
+नैयायिकाश् च विभु-द्वय-संयोग-वादिनः [[विभुद्वयामेदं|विभु-द्वयाभेदं]] नैव वदन्ति ।  
+
+> अप्राप्तयोस् तु या प्राप्तिः सैव संयोग ईरितः
+
+इति नियमम् अपि ते [[नाङ्गीकन्ति|नाङ्गीकुर्वन्ति]] ।  
+नित्य-संयोग-स्थले ऽप्य् अविभागो वर्तत एव ।  
+जाति-व्यक्त्योः [[गुणगुणिनोश्वाविभागेन|गुण-गुणिनोश् चाविभागेन]] गुणिनः [[व्यक्तेश्व|व्यक्तेश् च]] [[जातिगुणवाचिशब्दजोध्यत्यवत्|जाति-गुण-वाचि-शब्द-बोध्यत्ववत्]] [[जीवत्राचिशब्दबोध्यत्वं|जीव-वाचि-शब्द-बोध्यत्वं]],  
+परमात्मनि गुणस्य गुणि-पारतन्त्र्यवत् जीवस्य परमात्म-पारतन्त्र्यम् ॥[[P58]]
+
+## अखण्डार्थ-सामानाधिकरण्य-निरासः विशेषणोपलक्षण-विचारश् च
+
+एतेन तद्भूताधिकरण-[[विशेषणविशेष्यमावे|विशेषण-विशेष्य-भावे]] सामानाधिकरण्यं यद् एकम् एव सर्वत्र [[समानाधिकरणवाक्येध्विति|समानाधिकरण-वाक्येष्व् इति]] तस्य गौणत्वम्,  
+[[अखण्डायें|अखण्डार्थे]] सामानाधिकरण्यम् एव मुख्यम् इति च  
+पञ्च-पादिकाद्य्-उक्तिः निरवकाशा ।  
+पर-सम्मताखण्डार्थ-सामानाधिकरण्यस्य [[शशविषणायमानत्वात्|शश-विषाणायमानत्वात्]] ।  
+उपलक्षणस्यापि प्रकारतया भानम् इति नैयायिकादिभिः सर्वैर् अप्य् अङ्गीकृतम् ।  
+[[स्वान्वयिन्यप्यन्वयित्व|स्वान्वयिन्य् अप्य् अन्वयित्वं]] विशेषणत्वम् ।  
+स्वान्वयि-मात्रान्वयि[[वे|त्वे]] उपलक्षणत्वम् इति भिदा ।  
+[[विशेपणोपलक्षणाभिम्नोपाधिर्न|विशेषणोपलक्षणाभिन्नोपाधिर् न]] कस्यचित् संमतः ।  
+[[विशेषणोपल- क्षणयोत्रोंघे|विशेषणोपलक्षणयोर् बोधे]] [[प्रकार वंतु|प्रकारत्वं तु]] सर्व-संमतम् ।  
+स्वान्वयिन्य् अनन्वयित्व-मात्रेण उपलक्षणस्य विशेषणापेक्षया वैलक्षण्ये सिद्धे  
+ऽप्रकारत्व-घटितोपलक्षणत्वस्य प्रतिपादनं चन्द्रिकायां ब्रह्मानन्द-सरस्वतीनाम् अभिनिवेश-मूलकम् एव ।  
+अतश् च जैमिनि-व्यासयोः उभयोर् अपि विशेषण-विशेष्य-भावे सामानाधिकरण्यम् एकम् एव संमतम् इति [[गूढार्थसंग्रहादी|गूढार्थ-संग्रहादौ]] विस्तरः ॥
+
+## वृत्ति-वाक्य-द्वय-तात्पर्यं शारीरक-शब्दार्थश् च
+
+अयम् अर्थः "[[सर्वेखल्विदं|सर्वं खल्विदं]] [[ब्रहा|ब्रह्म]]" इत्य् अत्र "सर्वात्मा [[ब्रहोश :|ब्रह्मेशः]]" इति वृत्ति-वाक्येन सूचितः ।  
+पर-मते [[सामानाधिकरण्य- मुमप्रभृति|सामानाधिकरण्यम् उपक्रम-प्रभृति]] उपसंहार-पर्यन्तं नैक-विधं,  
+[[वृत्तिकारमनेतु|वृत्तिकार-मते तु]] एक-विधम् इति स्वारस्यम् ऊह्यम् ॥  
+"[[तंत्रौपनिषदं|तं त्वौपनिषदं]] पुरुषम्" इत्यादि-श्रुति-तात्पर्येण [[वेदपूर्वोत्तरभागार्थयोत्सङ्गतत्वं|वेद-पूर्वोत्तर-भागार्थयोः सङ्गतत्वं]],  
+तेन विचार-द्वयस्य एक-प्रबन्धत्व-रूपैक-[[शास्त्रयमपि|शास्त्रत्वम् अपि]] सिद्ध्यतीति वृत्तिकारः [[स्वष्टमाह|स्पष्टम् आह]] —  
+
+> संहितम् एतच् छारीरकं जैमिनीयेन षोडश-लक्षणेनेति [[शास्त्रकत्वसिद्धिः|शास्त्रैकत्व-सिद्धिः]]
+
+इति ।  
+इति ब्रह्म-मीमांसायाः शारीरक-मीमांसात्वेन व्यवहारः शङ्कराचार्याणां वृत्तिकारानुयायिनां च संमतः ।  
+अत्र शारीरक-शब्देन ब्रह्म-मीमांसा-शास्त्रं निर्दिष्टम् ।  
+[[शारीरश *दस्य|शारीर-शब्दस्य]] एक-शरीर-संबन्धेन सङ्कुचितार्थः जीवः,  
+सर्व-शरीर-संबन्धेनासङ्कुचितार्थः परमात्मा  
+
+> [[अशरीरशरीरेषु|अशरीरः शरीरेषु]] सर्वेषु निवसत्य् असौ ।  
+> वसन्न् अपि शरीरेषु [[नखलिप्यति|न च लिप्यति]] कर्मभिः ॥ (भा.मो.२०.३)  
+> यथा ज्ञानं तु वक्ष्यामि पुरुषे हि सनातनम् ।  
+> तस्यैकत्वं [[महत्व|महत्त्वं]] हि स चैकः पुरुषः स्मृतः ॥ (२०.८)
+
+इत्यादौ मोक्ष-धर्मे [[ब्रहारुद्रसंवादे|ब्रह्मा-रुद्र-संवादे]] पुरुष-सूक्तार्थ-निरूपणावसरे सर्व-शरीर-संबन्धित्वेन परमात्मनः पुरुषत्वाभिधानात् ।  
+अयम् अर्थः हयशिरो-रत्न-भूषण-दीधित्योः स्फुटः ॥
+
+## कर्म-ब्रह्म-विचारयोः पौर्वापर्यं प्रतिबन्धक-निवृत्तिश् च
+
+एतेन "[[तस्थौपनिषदं|तं त्वौपनिषदं]] पुरुषम्" इत्याद्य्-उत्तरं  
+
+> [[विज्ञानमानन्दब्रह्म|विज्ञानम् आनन्दं ब्रह्म]] रातिर् दातुः परायणं तिष्ठमानस्य तद्विदः
+
+[[इत्यत्रो. पनिषदपुरुषस्यैव|इत्य् अत्रौपनिषद-पुरुषस्यैव]] कर्म-ब्रह्म-विद्या-फल-दातृत्व-प्रतिपादनेन उभयोर् वेद-पूर्वोत्तर-भागार्थयोः [[स्सङ्गततत्त्वमपि|सङ्गतत्वम् अपि]] सूचितम् ।  
+"[[तमेतंव- दानुवचनेन|तम् एतं वेदानुवचनेन]]" इति श्रुत्या यज्ञादि-कर्मणां पूर्व-काण्डोक्त-फलातिरिक्त-फलं शङ्कराचार्यादीनाम् अपि संमतम् ।  
+निष्काम-कर्मणां विनियोग-विधि-भेदेन [[उत्तरकाण्डोक्तब्रह्मध्यानाङ्गावेन|उत्तर-काण्डोक्त-ब्रह्म-ध्यानाङ्ग-भावेन]] [[सङ्गतम्वं|सङ्गतत्वं]],  
+तेन [[तद्विचारयोरा|तद्-विचारयोः]] क्रमानुसारेण नियत-पौर्वापर्यम् अपि सिद्ध्यति ।  
+पूर्व-काण्डोक्त-विध्य्-अनुसारि-फलानाम् आवृत्तानावृत्त-कर्म-विधि-स्वरूप-निरूपणेन अनित्यत्व-निर्णयेन ब्रह्म-विचार-प्रवृत्तौ धर्म-विचार-प्रवृत्ति-काले यत् प्रतिबन्धकम् आसीत् तस्य निवृत्तिः सम्पन्ना ॥  
+प्रतिबन्धकं च "[[अक्षय्य|अक्षय्यं]] [[हवे|ह वै]] चातुर्मास्य-याजिनः सुकृतं भवति", "'अपाम सोमम्" इत्यादि-श्रुतिभिः साङ्गाध्ययन-काले [[नित्यफल्साघनत्वप्रतीतिरेव|नित्य-फल-साधनत्व-प्रतीतिर् एव]] ।  
+"[[दुर्गपथस्तत्कवयो|दुर्गं पथस् तत् कवयो]] वदन्ति" इत्यादिभिर् ब्रह्म-विचारादेः दुष्करत्व-ज्ञानेन कर्मणां सुकरत्वेन  
+सुकर-दुष्करयोर् एक-फल-साधनत्व-ज्ञान-दशायां सुकरे फल-साधनत्व-ज्ञानं दुष्करे प्रवृत्तिं प्रति प्रतिबन्धकम् इति सर्व-संमतम् ।  
+साङ्गाध्ययनानन्तरं ब्रह्म-विचारे प्रतिबन्धकम् इदं यद् अवर्तत  
+तादृश-प्रतिबन्धकापनोदकत्वेन कर्म-विचारस्य ब्रह्म-विचार-हेतुत्वम् ।  
+"हानार्थं कर्मणां ज्ञानम्" इत्य् अयम् एवार्थः प्राचीनैः संगृह्यते ।  
+साङ्गाध्ययनानन्तरं यज्ञाद्य्-अङ्गक-[[ब्रहा|ब्रह्म]]-ध्यानस्य मुक्ति-फल-साधनत्वम् आपाततः प्रतिपन्नम् ।  
+तद्-अर्थापात-प्रतीतिर् इदानीम् अपि वर्तते ।  
+एतदर्थे कर्मणां ज्ञानम् अपेक्षितम् ।  
+"[[उपादानाथै|उपादानार्थं]] कर्मणां ज्ञातव्यता" इत्य् एतद्-अर्थः [[प्राचीन रुच्येत|प्राचीनैर् उच्यते]] ।  
+ब्रह्मणः आनन्द-रूपत्वेन ब्रह्मानुभव-रूप-[[ब्रह्मप्राप्तेपे|ब्रह्म-प्राप्तेर् एव]] फलत्वम् ।  
+एवं च कर्म-विशेष्यकाल्पास्थिर-[[फल व|फलत्व]]-निर्णय-विशिष्ट-साङ्ग-ब्रह्म-ध्यान-विशेष्यकानन्त-स्थिरानन्द-रूप-[[त्र हा-|ब्रह्म]]-प्राप्ति-साधनत्व-प्रकारकापात-प्रतीतिः ब्रह्म-विचारोपक्रमे संपन्ना ।  
+संभावित-प्रामाण्यापात-प्रतीतिर् एव प्रवर्तिका ।  
+अत्र "वृत्तात् कर्माधिगमाद् अनन्तरं ब्रह्म-विविदिषा" इति वृत्ति-वाक्ये विविदिषा-पदेन जिज्ञासा-पदस्य यौगिकत्व-सूचनेन  
+कर्माधिगमाद् अनन्तरम् इत्य् अनेन च प्रति-कोट्य्-अर्थः सूचितः ।  
+जिज्ञासा-शब्दस्य [[यौगिक वे|यौगिकत्वे]] सन्नन्त-धातु-समभिव्याहारे सन्-प्रकृत्य्-अर्थ-कर्मणः [[सन्प्रक-|सन्-प्रकृ]][[P59]]त्य्-अर्थस्य च समर्थ-कर्मत्वस्य महाभाष्ये (३.१.७)  
+
+> अथेह ग्रामं गन्तुम् इच्छतीति कस्य किं कर्म ?
+
+इत्य् उपक्रम्य  
+
+> एवं तर्हि [[गमेग्रमः|गमेर् ग्रामः]] कर्म, इषेर् उभे कर्मणी
+
+इति निर्धारणेन ब्रह्म-ज्ञानस्य ब्रह्मणश् चेच्छा-विषयत्वं प्रतिपन्नम् ।  
+तत्र ब्रह्मणः आनन्द-रूपतयेच्छा-विषयतयैव तज्-ज्ञानस्येच्छा-विषयत्वं,  
+विषयानुकूल्य-निबन्धनत्वाद् ज्ञानानुकूल्यस्य ॥
+
+## प्रथम-सूत्र-पद-सूचितः प्राभाकर-पूर्वपक्षः
+
+एतेन [[पूर्वपक्षरसूचितः|पूर्वपक्षः सूचितः]] ।  
+"कार्यस्यैव सुख-रूपत्वेन प्रथमतः अनन्यार्थत्वं,  
+[[साध्यविवृद्धया|साध्य-विवृद्ध्या]] स्वर्गः,  
+वेदान्तेष्व् अपि विधिर् वर्तत एव,  
+अतः वेदान्त-वाक्यानाम् अपि कार्य-परत्वम् एव ।  
+कर्म-कर्त्र्-अतिरिक्तस्य आनन्द-रूपस्य ब्रह्मणः वेदान्त-वाक्यैर् असाधनासंभवेन ब्रह्मणः फलत्वम् अपि न संभवति ।  
+वेदान्त-वाक्यानि कर्म-कर्तृ-स्तावकतया अर्थवाद-रूपाणि"  
+इति कर्म-विचारानन्तरं [[ब्रदा|ब्रह्म]]-विचारो ऽसङ्गतः,  
+वेदान्त-विचारस्य कर्म-विचारान्तर्गत[[वात|त्वात्]] ॥  
+सिद्धपर-वाक्यानां [[ग्रामाण्यसम्भावनाऽपि|प्रामाण्य-सम्भावना ऽपि]] न घटते ।  
+सिद्धे व्युत्पत्तेर् असंभवात् इति प्राभाकर-शङ्का ।  
+अयम् अर्थः प्रकरण-पञ्चिकायां [[ऋजुविमायांच|ऋजुविमलायां]] च व्यक्तम् उक्तः ॥
+
+> चोदनेति क्रियायाः [[प्रवर्तक|प्रवर्तकं]] वचनम् आहुः
+
+इत्यादि (शा) भाष्य-विवरण-[[वृहत्यां|बृहत्यां]]  
+
+> कार्ये ऽर्थे वेदस्य प्रामाण्यं दर्शयति "[[तलक्षणोऽर्थो|तल्लक्षणो ऽर्थो]] धर्म" इति वदन्
+
+इत्य् उक्तम् ।  
+अत्र ऋजुविमलायां  
+
+> अस्यार्थः — चोदना-लक्षण-सूत्रेण चोदना-लक्षणः कार्य-रूप [[एवाथों|एवार्थो]] न सिद्ध-रूप इति प्रतिज्ञातम् ।  
+> तद् अनेन भाष्येण व्याख्यायते ।  
+> धर्म-शब्दश् च वेदार्थ-मात्र-परः
+
+इत्य् उक्त्वा अनन्तरम् —  
+
+> अत्रापरे [[ऽपरिपक्क|ऽपरिपक्व]]-विद्यावलेपोद्रेक-तिरस्कृत-विवेकाः परिचोदयन्ति — कथं पुनः कार्य-रूपो वेदार्थः [[१|?]]  
+> यावता वेदान्तानां सिद्ध एवार्थः "विज्ञानम् आनन्दं ब्रह्म" इति प्रतीयते
+
+इत्यादिना पूर्वपक्षं प्रापय्य  
+
+> तद् एतद् बालिश-भाषितं [[चालेप्येवादरणीयतां|बालेष्व् एवाऽऽदरणीयतां]] लभते,  
+> न हि वृद्ध-व्यवहारम् अन्तरेण [[व्युत्पत्तिस्तम्भवति|व्युत्पत्तिः सम्भवति]]
+
+इत्यादिना पूर्वपक्षो दूषितः ।  
+प्रकरण-पञ्चिकायाम् अपि —  
+
+> ननु सिद्धो ऽपि [[ब्रह्मा रमको|ब्रह्मात्मको]] वेदान्तानाम् अर्थः प्रतीयते ।  
+> उच्यते — [[व्युत्पत्त्यपेक्षशब्द:|व्युत्पत्त्य्-अपेक्षः शब्दः]] अर्थम् अवबोधयति ।  
+> व्युत्पत्तिश् च वृद्ध-व्यवहारे
+
+इति ।  
+अपि च सिद्धार्थ-परत्वे ऽपि शब्दस्य न वेदान्तानां परमानन्दादि-रूपत्वे ब्रह्मणः प्रामाण्यम् अवकल्पते  
+इति अभिन्नात्म-तत्त्व-प्रतिपादनम् अपि प्रमाणान्तर-विरुद्धम् एवेत्य् उक्तं तत्त्वालोके इति  
+
+> अतः प्रत्यक्षादि-विरोधात् आम्नाये [[गोणी|गौणी]] [[लाक्षणिकीचा|लाक्षणिकी वा]] वृत्तिर् आस्थेया ।  
+> [[तत्रानन्दक्षु- तयः|तत्रानन्द-श्रुतयः]] स्वाभाविक-दुःखाभाव-परतया वर्णनीयाः
+
+इति मण्डनादि-मत-पर्यालोचन-पूर्वकं  
+
+> [[अतएवोऽपि|अत एवैषो ऽपि]] माहायानिक-पक्षानुप्रवेशिनां ब्रह्म-वादिनां व्यामोह एव
+
+इति चोक्तम् ॥
+
+## प्रथम-सूत्रेण प्राभाकर-पूर्वपक्ष-निरासः
+
+"[[शेषत्वान्पुरुषार्थवादी|शेषत्वात् पुरुषार्थवादो]] यथाऽन्येष्व् इति जैमिनिः" (ब्र. सू. ३.),  
+"[[धर्मजैमिनिरतएव|धर्मं जैमिनिर् अत एव]]" (ब्र. सू. ३.२)  
+इति पूर्वपक्ष-सूत्र-द्वय-पर्यालोचनायां ब्रह्म-विचारस्य कर्म-विचारान्तः-पातित्वं स्फुटं प्रतीयते ।  
+
+> [[एपन्था|एष पन्था]] एतत् कर्म [[एतद्रहा|एतद् ब्रह्म]]
+
+इति श्रुति-पर्यालोचने वेद-पूर्वोत्तर-भागयोः कर्म-ब्रह्म-प्रतिपादकत्वं स्फुटं प्रतीयते ।  
+तेन च कर्म-ब्रह्म-विचारयोः पार्थक्यम् अपि सूच्यते ।  
+कर्मणः साध्यत्वं ब्रह्मणः सिद्धत्वं सुगमम् ।  
+वृत्तौ "[[पोष्टशलक्षणन|षोडश-लक्षणेन]]" इत्य् अनेन देवता-विचारस्य कर्म-विचारान्तः-पातित्वं बोधितम् ।  
+तेन सिद्धे व्युत्पत्तिः [[जैमिनिसूत्रः|जैमिनि-सूत्रैः]] नैव सिद्धा ।  
+अतः भूत-[[ब्रहाजिज्ञासा|ब्रह्म-जिज्ञासा]] सिद्धे व्युत्पत्ति-समर्थनानन्तरम् एवेति सिद्ध-व्युत्पत्ति-समर्थनेन सिद्ध-ब्रह्म-विचारः वेदान्त-वाक्य-विचार-नामा प्रथम-सूत्र एव प्रतिपिपादयिषितः ।  
+अत्र सूत्र-घटक-पद-त्रय-तात्पर्य-पर्यालोचनया पूर्वपक्षोक्त-युक्तयो निराकर्तव्याः ।  
+ब्रह्मण आनन्द-रूपत्व-प्रतिपादक-श्रुतिः  
+
+> विज्ञानम् आनन्दं ब्रह्म रातिर् दातुः परायणं तिष्ठमानस्य तद्विदः
+
+इति ।  
+एतत्-पूर्वं "[[तत्वौपनिषदं|तं त्वौपनिषदं]] पुरुषम्" इति ।  
+तत्र पुरुष-पद-निर्वचन-पर्यालोचनायां जीवातिरिक्तस्यैव पुरुष-पदार्थत्वं, तस्यैवानन्द-रूपत्वं च विवक्षितम् ।  
+औपनिषद-पुरुष एव ब्रह्म इति "संहितम् एतच् छारीरकम्" इत्य् अत्र शारीरक-शब्देन वृत्तौ सूचितम् ।  
+उपवर्षो ऽपि "आत्माऽस्तित्वं शारीरके वक्ष्यामः" इति वदन् वेदान्त-वाक्य-विचारं शारीरक-पदेन व्यपदिशति ।  
+औपनिषद-पुरुषस्य ब्रह्म-विद्या-फल-हेतुत्वस्यात्र प्रतिपादनेन कर्मणाम् अपूर्व-द्वारा फल-हेतुत्वं वेदान्त-वाक्यानां [[कर्मकर्तृस्तावकंचे- स्युभयमपि|कर्म-कर्तृ-स्तावकत्वं चेत्य् उभयम् अपि]] न युक्तम् इति सिद्ध्यति ।  
+इदं चार्थ-द्वयं फलाधिकरणे पुरुषार्थाधिकरणे च सूत्रकार एव विशदयति ॥
+
+## प्रथम-सूत्र-तात्पर्य-संग्रहः
+
+एवं च ब्रह्मणः आनन्द-रूपत्वेन "[[अधिकोपदेशात्त|अधिकोपदेशात् तु]]" (३-४-८-) इत्यादि-सूत्रोक्त-दिशा जीवातिरिक्त-ब्रह्मण [[P60]] एवोपनिषत्-तात्पर्य-विषयत्वेन,  
+तस्यानन्द-रूपत्वेन फलत्व-संभवेन,  
+उपनिषदां [[कर्मकर्तृस्त । वकत्वसम्भवात्|कर्म-कर्तृ-स्तावकत्वासम्भवात्]],  
+सिद्धे व्युत्पत्तेः प्रथम-सूत्रे [[सिद्धया|सिद्ध्या]],  
+उत्तरत्र इतरार्थस्य विशदीकरणेन च उक्तं [[सर्वे|सर्वं]] सिद्ध्यति ।  
+कर्म-विचारानन्तरं कर्म-विशेष्यकाल्पास्थिर-फलत्व-निर्णय-कालिक-कर्माङ्गक-[[ब्रहाध्यान|ब्रह्म-ध्यान]]-विशेष्यकानन्त-स्थिरानन्द-रूप-ब्रह्म-फल-साधनत्व-प्रकारक-सम्भावित-प्रामाण्यापात-प्रतीत्या  
+वेदान्त-वाक्य-विचार-रूप-ब्रह्म-विचारस्य कर्म-विचारानन्तर-कालीन-कर्तव्यत्वं प्रथम-सूत्रेण निर्धारितं भवति ।  
+सूत्रे अथेति  
+
+> एष पन्था एतत् कर्म एतद् ब्रह्म
+
+इति श्रुत्य्-अनुरोधेन [[कर्मविचारानन्तर्यर्थकम्|कर्म-विचारानन्तर्यार्थकम्]] ।  
+अत इत्य् अत्रेतच्-छब्देन बुद्धिस्थ-परामर्शिना बुद्धिस्थः सर्वो ऽप्य् अर्थः परामृश्यते ।  
+कर्म-विचारोपक्रमे साङ्ग-[[ब्रहाज्ञान|ब्रह्म-ज्ञान]]-विशेष्यक-संभावित-प्रामाण्यानन्त-स्थिर-फल-साधनत्व-प्रकारकापात-प्रतीतिर् [[यां|या]] अवर्तत  
+कर्म-विचारानन्तरम् आवृत्तानावृत्त-कर्म-विधि-स्वरूप-निरूपणेन कर्म-विशेष्यकाल्पास्थिर-फल-साधनत्व-निर्णयः यः सम्पन्नः  
+तद्-उभयम् अत इत्य् अत्र एतच्-छब्देन परामृश्यते ।  
+अतः [[प्रागुको|प्रागुक्तो]] विशिष्ट-हेतुः अत इत्य् अत्र विवक्षितः ।  
+"ब्रह्म-जिज्ञासा" इत्य् अत्र जिज्ञासा-शब्दस्य यौगिकत्वेन ब्रह्मणः इच्छा-विषयत्व-रूपं यत् फलत्वं तद् बोधितम् इति पद-त्रये [[पूर्वपक्षेोक्तयुक्ति|पूर्वपक्षोक्त-युक्ति]]-निरसनम् अभिप्रेतम् ।  
+तत्र प्राधान्यम् अतः-शब्द-विवक्षित-सिद्ध-व्युत्पत्ति-समर्थन-हेतोर् एव प्रथम-व्युत्पत्तिर् व्यवहारत एवेत्य् [[अभ्युपगभ्यते|अभ्युपगम्यते]],  
+तथाऽप्य् अन्वित एव व्युत्पत्तिः,  
+न कार्यान्विते, कार्यस्यैव दुर्निरूपत्वात् इत्य् अर्थो ऽपि विवक्षितः ॥
+
+
+## द्वितीय-तृतीय-चतुर्थ-सूत्राणां शारीरक-शब्दस्य च तात्पर्यम्
+
+सिद्ध-पर-शब्द-सामान्यस्य प्रथम-सूत्रे व्युत्पत्ति-सिद्धौ ब्रह्म-शब्द-व्युत्पत्तिर् न संभवतीति शङ्का-निरासाय "[[जन्याद्यस्य|जन्माद्य् अस्य]] यतः" इति द्वितीयं सूत्रम् ।  
+जगत्-कारणत्वेन ब्रह्म-शब्दार्थ-निर्णये कारणत्वं परिणामित्व-रूपं न संभवति,  
+अपितु निमित्त-कारणत्वम् एव, तच् चानुमानेन सुगमम् ।  
+अनुमानेनेश्वर-निश्चयानन्तरम् एव तद्-उक्तागम-प्रामाण्यम् इति "तत्-प्रामाण्यम् आप्त-प्रामाण्यात्" इति गौतमो ऽपि निर्धारयति ।  
+एवं च  
+
+> अर्थे ऽनुपलब्धे तत् प्रमाणं बादरायणस्यानपेक्षत्वात्
+
+इति बादरायण-सिद्धान्तो न [[घटइति|घटत इति]] शङ्का-निरासाय तृतीयं सूत्रम् ।  
+तृतीय-सूत्रेण जगत्-कारणत्वस्य गौतम-संमतायाः अनुमानतः सिद्धेर् निरसन-मुखेन ब्रह्म-शब्द-व्युत्पत्ति-समर्थनानन्तरं  
+प्रथम-सूत्रे अतः-शब्द-विवक्षितार्थस्य [[निश्वयस्सम्पन्नइति|निश्चयः सम्पन्न इति]] "ब्रह्म-जिज्ञासा" इति ब्रह्मणः फलत्वं चतुर्थ-सूत्रेण समर्थ्यते ।  
+परिणामि-कारणत्वाम्भवः प्रकृत्य्-अधिकरणे आरम्भणाधिकरणे च [[निरखिष्यते|निरसिष्यते]] ।  
+पुरुषार्थाधिकरण-फलाधिकरणयोः अवशिष्टांश-निरसन-पूर्वकं ब्रह्म-विचारस्य कर्म-विचारात् पार्थक्यं साधयिष्यते ।  
+अतश् च सिद्धे व्युत्पत्ति-समर्थन-मुखेन ब्रह्म-विचारस्य कर्म-विचारानन्तर-काल-कर्तव्यत्वं प्रथम-सूत्रे विवक्षितम् ।  
+
+> [[तस्वोपनिषदं|तं त्वौपनिषदं]] पुरुषं विज्ञानम् आनन्दं ब्रह्म रातिर् दातुः परायणं तिष्ठमानस्य तद्विदः
+
+इत्य् अत्रौपनिषद-पुरुषस्य ब्रह्मणः कर्म-ब्रह्म-विद्या-फल-हेतुत्व-प्रतिपादनेन पूर्वोत्तर-काण्ड-प्रतिपाद्ययोः कर्म-ब्रह्मणोः परस्पर-सङ्गतत्वं विषयतः फलतश् [[चाविशेघः|चाविशेषः]] ।  
+सृष्टि-वाक्यानां मुक्ति-वाक्यानां च सामरस्यं,  
+सृष्टि-कालिक-सर्वान्तर्यामित्वेनैवा[[भेदावा- वाक्यानामुपपत्त्या|भेद-वाक्यानाम् उपपत्त्या]] अप्राधान्यम्,  
+एवम् अङ्गीकार एव शास्त्र-फलस्य मोक्षस्योपपत्तिः इत्यादिकं सिद्धम् ।  
+सर्वम् इदं  
+
+> संहितम् एतच् छारीरकं जैमिनीयेन षोडश-लक्षणेन इति [[शास्त्रकत्वसिद्धिरिति|शास्त्रैकत्व-सिद्धिर् इति]]
+
+वृत्ति-वाक्ये विवक्षितम् ।  
+शारीरक इत्य् अत्र औपनिषद-पुरुष एव शारीरः ।  
+पुरुष-शब्द-निर्वचन-त्रये असङ्कुचितार्थस्यैवाभिधानेन शारीर-शब्दे ऽपि [[सर्वशरीसंबन्ध्येव|सर्व-शरीर-संबन्ध्य् एव]] विवक्षितः, न त्व् एक-शरीर-संबन्धी ।  
+शारीरम् अधिकृत्य प्रवृत्तं शास्त्रं शारीरकम् ।  
+यद्यपि "अधिकृत्य कृते ग्रन्थे" इति सूत्र-शेखरे "[[शारीरकभिति|शारीरकम् इति]] जीवम् इत्य् अर्थः ।  
+शरीर-शब्दात् '[[नस्येदमिन्यणि|तस्येदम् इत्य् अणि]]' [[स्वार्थेक :|स्वार्थे कः]]" इत्य् उक्तम् ।  
+तथाऽपि असङ्कुचितार्थस्यैव ग्राह्यतया एक-शरीर-संबन्धी न विवक्षितः ।  
+यद्यपि "अधिकृत्य कृते ग्रन्थे" इति सूत्रेण छ-प्रत्यय-विधानेन शारीरकीयम् इत्य् एव वक्तव्यम् ।  
+तथाऽपि एतन्-महाभाष्ये — "[[लुत्राख्यायिकाभ्यो|लुब् आख्यायिकाभ्यो]] बहुलम्" —  
+
+> आख्यायिकाभ्यो बहुलं लुब् वक्तव्यः वासवदत्ता [[सुमनोहरा|सुमनोत्तरा]]
+
+इत्य् [[उक्तया|उक्त्या]] आख्यायिका-शब्दस्य शास्त्रोपलक्षणतया छ-प्रत्ययस्य लुपि [[शरीरकमिति|शारीरकम् इति]] [[सिद्धयतीत्याशयः|सिद्ध्यतीत्य् आशयः]] ।  
+"आत्मा[[ऽस्तित्वे|ऽस्तित्वं]] शारीरके वक्ष्यामः" इत्य् उपवर्ष-वाक्यं परैर् अप्य् उदाहृतम् ।  
+एतेन वृत्तिकारयोर् उभयोरपि शारीरक-शब्दस्योक्तार्थ-परत्वम् एवाभिप्रेतम् इति सिद्धम् ॥
+
+## पञ्चपादिका-भामत्य्-उक्त-शारीरक-शब्दार्थ-निरासः
+
+एतेन "शरीरम् एव शरीरकं, तत्र निवासी शारीरको जीवात्मा, तस्य त्वं-पदाभिधेयस्य तत्-पदाभिधेय-परमात्म-रूपता-[[P61]]मीमांसा या सा [[तथेोक्ता|तथोक्ता]]" इति भामती-विवरणम् अनुपादेयम् ॥  
+"शारीरके वक्ष्यामः" इति उपवर्ष-वाक्ये शारीरक-शब्दस्य शास्त्र एव प्रयोगेण तत्रेत्थम् अर्थ-कल्पनाया असंभवात् ।  
+"त्वं-पदाभिधेयस्य तत्-पदाभिधेय-परमात्म-रूपता-मीमांसा" इत्य् अस्याप्य् औत्प्रेक्षिकत्वात्  
+"[[तस्वोपनिषदं|तं त्वौपनिषदं]] पुरुषम्" इति [[श्रुतिविरोधाच|श्रुति-विरोधाच् च]] ॥
+
+एतेन  
+
+> शरीरम् एव शरीरकम्, शरीरके भवः शारीरको जीवः ।  
+> तम् अधिकृत्य कृतो ग्रन्थः शारीरकः ।  
+> तद् इह वेदान्तानां जीवस्य तत्त्वम् अधिकृत्य प्रवृत्तानां ब्रह्म-रूपतायां पर्यवसानम् इति [[कयितुं|कथयितुं]] प्रणीतानां [[शारीग्वं|शारीरत्वं]] [[जीवतच्चधिकृत्य|जीव-तत्त्वाधिकृत्य]]-कृतत्वम् अस्तीति [[शारीग्याभिधानम्|शारीरकाभिधानम्]]
+
+इति पञ्चपादिकोक्तिर् अप्य् अनुपादेयैव ।  
+[[आनन्दयाधिकरणश्री भायसूती|आनन्दमयाधिकरण-श्रीभाष्य-सूक्तौ]] "परं ब्रह्म" इति निर्देशः,  
+"एतद् वै सत्यकाम परं चापरं च ब्रह्म" इत्य् उक्तं परं [[ब्रहा|ब्रह्म]]  
+
+> परं पुरुषम् अभिध्यायीत, परात्परं पुरिशयं पुरुषम् ईक्षते (प्र)
+
+इति [[श्रुत्युक्त्त|श्रुत्य्-उक्त]]-परम-पुरुष-रूपम् एवेति स्फुटं प्रतीत्या सर्व-शरीरिण एव पर-ब्रह्मत्व-बोधनार्थः ॥
+
+एतेन "तत् त्वम् असि" इति समानाधिकरण-वाक्ये [[अन्तर्याभ्येव|अन्तर्याम्य् एव]] विवक्षित इति पर-सम्मत-वाक्यार्थो ऽपि न श्रुत्याद्य्-अनुगुण इत्य् अपि बोधितम् ।  
+सर्व-शरीरित्वं सर्वान्तर्यामित्वेनैव ।  
+सृष्टि-समकाल एव [[सृज्यवस्वनुप्रवेशात्|सृज्य-वस्त्व्-अनुप्रवेशात्]] ।  
+अनुप्रवेशश् च दया-मूलक इति मैत्रायणीय-[[ब्रह्मचिन्द्रादिश्रुतिगीतादिसिद्धिः|ब्रह्म-बिन्द्वादि-श्रुति-गीतादि-सिद्धिः]] ।  
+"हार्दानुगृहीतश् शताधिकया" इति सूत्रम् ।  
+तेन च मुक्तिर् अपि [[दयालेति|दया-मूलेति]] सिद्ध्यति ।  
+एवम् अङ्गीकारे सृष्टि-वाक्यानां मुक्ति-वाक्यानां "तत् त्वम् असि" इत्यादि-वाक्यानां च [[अर्थनिर्णयरस 2- वतीति|अर्थ-निर्णयः सम्भवतीति]]  
+शारीरकस्य वेदान्त-विचार-रूपत्वम् अपि घटत इत्य् अत्रैव  
+"वेदान्त-वाक्य-विचार-रूप-शारीरक-मीमांसायाम् अधिकरोति" इति वाक्येन स्फुटीकरिष्यते ।  
+पर-मते महा-वाक्यानाम् एव [[ताविकप्रामाण्यं|तात्त्विक-प्रामाण्यं]], तद्-इतर-वाक्यानां तु व्यावहारिक-प्रामाण्यम् इति कल्पनया कर्म-ब्रह्मणोर् एक-विध-प्रमा-विषयत्वासम्भवेन  
+
+> एष पन्था एतत् कर्म [[एतद्रह्म|एतद् ब्रह्म]] एतत् सत्यम्
+
+इति श्रुति-विरोधः "वृत्तात् [[कर्माधिमात्|कर्माधिगमात्]]" इति वृत्ति-वाक्ये विवक्षितः दुष्परिहर एव स्यात् ।  
+शारीर-शब्दस्य जीव-परत्व-वादि-पर-पक्षाङ्गीकारे ऽपि शारीरक-शब्दस्यैव जीव-परत्वेन (१.२.३, १.२.२०) [[सूत्रयेाः|सूत्रयोः]] प्रयोगात्  
+"अनुकम्पायाम्" (पा. सू. ५.३.७६) इति क-प्रत्ययः संभवति ।  
+प्राग्-उक्त-दिशा परमात्माऽनुकम्पित-[[जीव थैव|जीवस्यैव]] विवक्षणेन अन्तर्यामि-परतन्त्रता जीवस्या [[येत|??]] [[स्सिद्धयतीति|सिद्ध्यतीति]] न परेष्टार्थ-साधनं संभवति ॥
+
+शारीरकम् इति व्यवहार-निर्वाहो ऽपि तन्-मते न संभवति ।  
+ब्रह्म-सूत्राणाम् आख्यायिकत्वं नाङ्गीक्रियत इति "अधिकृत्य कृते ग्रन्थे" इति विहित-प्रत्ययस्य लोपो न संभवतीत्य् आग्रहे ऽपि  
+"शारीरं कायति प्रतिपादयतीति शारीरकम्" ।  
+"कै शब्दे" इति धातु-सत्त्वात् इति शारीरक-शब्दस्य शास्त्र-परत्वम् [[अप्रकम्ध्यम्|अप्रकम्प्यम्]] ।  
+एवं च शारीरक-मीमांसेत्यादौ एतद्-अनुरोधेनैव कर्मधारयो वा कर्म-मीमांसा ब्रह्म-मीमांसेत्यादिवत् शारीरकस्य मीमांसेति [[तत्पुरुषीवाऽऽस्थेयः|तत्पुरुषो वाऽऽस्थेयः]] ।  
+अतश् च आनन्दमयाधिकरण-वक्ष्यमाणार्थस्य न को ऽपि [[विशेध|विरोध]] इति सिद्धम् ॥
+
+## अदृश्यत्वादि-गुणक-सूत्रेण सगुण-ब्रह्म-निर्णयः
+
+> वृत्तात् कर्माधिगमाद् अनन्तरं ब्रह्म-विविदिषा
+
+> संहितम् एतच् छारीरकं जैमिनीयेन षोडश-लक्षणेनेति [[शास्त्रैव त्वसिद्धिः|शास्त्रैकत्व-सिद्धिः]]
+
+इति [[वृत्तिवाक्ययेोरेकत्र|वृत्ति-वाक्ययोर् एकत्र]] ब्रह्म-शब्दस्य अन्यत्र शारीरक-शब्दस्य च निर्देशेन [[ब्रहाण|ब्रह्मण]] एव सर्व-शरीरि-पुरुषस्य सूत्र-कृत्-तात्पर्य-विषयत्वं  
+"[[तत्वौपनिषदं|तं त्वौपनिषदं]] पुरुषं", "विज्ञानम् आनन्दं ब्रह्म",  
+
+> येनाक्षरं पुरुषं वेद सत्यं प्रोवाच तां तत्त्वतो ब्रह्म-विद्याम्
+
+इत्यादि-श्रुत्यानुगुण्यं च सूचितम् ।  
+तेन निर्गुणात्म-वादः सूत्र-कृतो न संमतः, किंतु सगुणात्म-वाद एवेति सिद्ध्यति ।  
+तथा हि — "अदृश्यत्वादि-गुणको धर्मोक्तेः" इति सूत्रे  
+
+> येनाक्षरं पुरुषं वेद सत्यं प्रोवाच तां तत्त्वतो ब्रह्म-विद्याम्
+
+इति श्रुत्य्-अर्थः सूत्र-कृता निर्धारितः ।  
+अत्र "अदृश्यत्वादि" इत्य् अत्रादि-पदेन "[[यत्तददेश्यम्|यत् तद् अद्रेश्यम्]]" इति वाक्ये भूत-योनित्व-पर्यन्त-गुणा विवक्षिता इति सर्वैर् [[अप्येषितव्यम्|अप्य् एषितव्यम्]] ।  
+तत्र अपाणिपाद-पर्यन्त-धर्माः अभाव-रूपाः गुणाः,  
+नित्यत्व-विभुत्व-सर्वगतत्व-सुसूक्ष्मत्व-रूपाः [[गुणाभा वरूपाः|गुणा भाव-रूपाः]] ।  
+अत्र (शं) भाष्यम् —  
+
+> अद्रेश्यम् अदृश्यं सर्वेषां बुद्धीन्द्रियाणाम् अगम्यम् इत्य् एतत् ।  
+> दृशेः बहिः-प्रसरस्य पञ्चेन्द्रिय-द्वारकत्वात् अग्राह्यत्वं कर्मेन्द्रियाविषयम् इति यावत्
+
+इति ।  
+अत्र धर्मि-वाचक-पद-[[समभिव्याहृतनमा|समभिव्याहृत-नञा]] [[अन्योन्याभावदोष|अन्योन्याभाव-बोध]] एव [[P62]] झटिति संप्रतिपन्नः ।  
+एतत्-तात्पर्येणैव "अस्थूलम् [[मन ण्वहस्वदीर्घम्|म् अनण्व् अह्रस्वम् अदीर्घम्]]" इत्य् अत्र नञः [[अन्योन्याभाववोधकत्वमेव|अन्योन्याभाव-बोधकत्वम् एव]] शङ्कराचार्यैर् [[अती- कृतम्|अङ्गीकृतम्]] ।  
+एतेन "न विद्यते स्थूलं यत्र" इत्य् अद्वैत-रत्न-रक्षणे मधुसूदन-सरस्वती-विवरणं व्युत्पत्ति-विरुद्धम् इति सूचितम् ।  
+"[[अद्रे- *यम्|अद्रेश्यम्]]" इत्य् अनेन सन्-मात्र-ग्राहि-प्रत्यक्षता-वादि-मतं निरस्तम् ।  
+
+> नित्यम् अविनाशि [[विभं|विभुं]] विविधं ब्रह्मादि-[[स्थावरन्तभावेन|स्थावरान्त-भावेन]] भवतीति विभुं सर्वगतं व्यापकम् आकाशवत् तद् अव्ययम् ।  
+> न हि अनङ्गस्य स्वाङ्गापचय-लक्षणो व्ययः सम्भवति शरीरस्येव ।  
+> नापि कोशापचय-लक्षणो [[व्ययस्मम्भवति|व्ययः सम्भवति]] राज्ञ इव ।  
+> भूत-योनिं भूतानां कारणम्
+
+इति अयम् अर्थः सर्वेषाम् अपि संमतः ॥  
+
+अत्र श्रुतौ सर्वगत-शब्दस्य "अनेन सर्वगतत्वम् आयाम-शब्दादिभ्यः" इति सूत्र एव [[व्यापकचचनत्वं|व्यापक-वचनत्वं]] वक्ष्यति ।  
+तत्-सूत्र-शङ्कर-भाष्ये — "[[आयामगन्दादिभ्यः|आयाम-शब्दादिभ्यः]] व्याप्ति-वचन-शब्दादिभ्यः" इति ।  
+इत्थम् एव एतेषाम् अविशेषेण गुणत्व-कथनेन "व्याप्य-व्यापकता मिथ्या" (अपरोक्षानुभूतिः) इत्य् अस्य नावकाशः ।  
+[[अदेश्यमित्यायुक्ताभावरूपधर्माणां|अद्रेश्यम् इत्य् आद्य्-उक्ताभाव-रूप-धर्माणां]] नित्यत्वादीनां च विरोध एव नास्तीति [[सूचिनम्|सूचितम्]] ।  
+तत्-तद्-अभावयोर् हि परस्परं विरोधः, न अत्र तथा ।  
+[[अद्रश्यत्वादिगुणकस्यैवाक्षरस्य|अदृश्यत्वादि-गुणकस्यैवाक्षरस्य]] "[[द्यभ्वाद्यायतनम्|द्युभ्वाद्य्-आयतनम्]]" इत्य् अत्र [[शुभ्वाद्यायतनत्वं|द्युभ्वाद्य्-आयतनत्वं]] "[[मुक्तोपसृध्यव्यपदेशाच्च|मुक्तोपसृप्य-व्यपदेशाच् च]]" इत्य् अत्र मुक्तोपसृप्यत्वं च वक्ष्यते ।  
+अत्र [[वाद्यायतनत्वादिकथनेन|द्युभ्वाद्य्-आयतनत्वादि-कथनेन]]  
+
+> यस्मिन् द्यौः पृथिवी चान्तरिक्षम्  
+> ओम् इत्य् आत्मानं ध्यायथ  
+> तद्-विज्ञानेन परिपश्यन्ति धीराः आनन्द-रूपम् अमृतं यद् [[विभगति|विभाति]]  
+> अथ परा यया तद् अक्षरम् अधिगम्यते  
+> [[तथावि- t अथ परायया द्वान्नामरूपाद्विमुक्तः|तथा विद्वान् नाम-रूपाद् विमुक्तः]] परात्परं पुरुषम् उपैति दिव्यम्
+
+इति श्रुतीनाम् उपक्रमतश् च [[काय|??]] [[निर्धारित|निर्धारितं]] भवति ।  
+"परिपश्यन्ति" इत्य् अत्र "भूत-योनिं परिपश्यन्ति धीराः" इत्य् उपक्रमस्य वाक्यम् ।  
+अत्र पर-विद्या ध्यान-रूपा, समाधिर् विवक्षितः ।  
+पर-विद्यायाः समाधि-पर्यवसितायाः पुरुष-ब्रह्म-पदार्थ-प्राप्ति-हेतुत्वं,  
+प्राप्यस्य ब्रह्मत्वं पुरुषत्वं चेत्यादि [[निर्धारित|निर्धारितं]] भवति ।  
+[[एवमर्थाङ्गकारएव|एवम् अर्थाङ्गीकार एव]] "[[तत्वौपनिषदं|तं त्वौपनिषदं]] पुरुषम्" "विज्ञानम् आनन्दं ब्रह्म रातिर् दातुः परायणम्" इति [[श्रुत्यैकरस्यं|श्रुत्य्-ऐकरस्यं]],  
+[[पुरुषपदा- श्व नादार्थों|??]] वासुदेव एव ।  
+अयम् अर्थः (ह. शि. र. [[दीधितो|दीधितौ]]) [[सम्यनिर्धारितः|सम्यङ् निर्धारितः]] ।  
+अत्र पर-विद्या-सामान्यस्य पुरुष-प्राप्ति-हेतुत्वं प्रथम-सूत्र-घटक-ब्रह्म-शब्दार्थस्य पुरुष-शब्दार्थस्य च [[श्रुतिध्वभेदप्रतिपादनेन|श्रुतिष्व् अभेद-प्रतिपादनेन]] ब्रह्म-प्राप्ति-हेतुत्व-रूपम् एव भवति ।  
+पुरुष-पदस्य जगत्-कारणार्थकत्वेन "ब्रह्म-विद् आप्नोति परम्",  
+"[[आनन्दाद्धयेव खल,|आनन्दाद् ध्य् एव खलु]] आनन्दं प्रयन्त्य् अभिसंविशन्ति"  
+इत्य् अत्र जगत्-कारणस्य प्राप्यत्व-कथनेन तच्-छ्रुत्य्-अर्थो ऽपि दृढीकृतः ॥
+
+## मुक्तोपसृप्यत्वम् उभय-लिङ्ग-सूत्रार्थश् च
+
+छान्दोग्ये दहर-विद्यायाम् — "[[अस्माच्छरीरा|अस्माच् छरीरात्]] समुत्थाय परं ज्योतिर् उपसंपद्य" इत्य् अनन्तरं "तस्य ह वा एतस्य ब्रह्मणो नाम सत्यम्" इति,  
+प्रजापति-विद्यायां च "परं ज्योतिर् [[उपसंय|उपसंपद्य]] [[सेन|स्वेन]] रूपेणाभिनिष्पद्यते स उत्तमः पुरुषः" इति च वाक्य-द्वये  
+[[ब्रह्मपुरु- प्रशन्दयोरेकार्थकत्वं|ब्रह्म-पुरुष-शब्दयोर् एकार्थकत्वं]]  
+सत्य-शब्द-निर्वचनानुसारेण "स उत्तमः पुरुषः" इत्य् अत्र पुरुषस्य उपसम्पत्तव्यत्वं च विवक्षितं  
+"परात्परं पुरुषम् उपैति दिव्यम्" इति [[श्रुत्यककण्य्यात्|श्रुत्य्-ऐककण्ठ्यात्]] ।  
+"भोगेन त्व् इतरे क्षपयित्वाऽथ संपद्यते" इत्य् अत्र "तस्य तावद् एव चिरं यावन् न विमोक्ष्ये अथ [[संघ से|संपत्स्ये]]" इति श्रुतेः,  
+"संपद्याविर्भावः" इत्य् अत्र "अस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसंपद्य" इति [[श्रुते.|श्रुतेर्]] विवक्षितत्वस्य परेषाम् अपि संमतत्वेन [[संद्विद्यायामपि|सद्-विद्यायाम् अपि]] उपसंपत्तिर् एव विवक्षिता ।  
+"परात्परं पुरुषम् उपैति" "परं ज्योतिर् उपसंपद्य" इत्य् अत्र [[घातुद्रयमेकार्थकमेव|धातु-द्वयम् एकार्थकम् एव]] ।  
+"[[इण्मती, पटलगती|इण् गतौ, पद्लृ गतौ]]" इति धातु-भेदः, [[नन्वर्थभेदः|न त्व् अर्थ-भेदः]] ।  
+अतश् च मुक्तोपसृप्यत्वं सर्व-विद्यासु विवक्षितम् ॥  
+ब्रह्म-शब्दश् च प्राग्-उदाहृत (४५. पु) (शं) [[भाप्यायनुसारेण|भाष्यानुसारेण]] निर्दोषत्व-गुणवत्त्वाभ्यां निरवग्रह-महद्-वाचकः ।  
+प्रथम-सूत्रे विवक्षितो ऽर्थः "न स्थानतो ऽपि [[परस्योभयलिङ्ग|परस्योभय-लिङ्गं]] सर्वत्र हि" इत्य् अनेन निर्धारितः ।  
+अत्र पर-शब्दः "परात् तु तच्-छ्रुतेः" इति सूत्रोक्त-पर-शब्द-समानार्थकः ।  
+तत्र पर-शब्दस्यान्तर्यामि-परत्वं परेषाम् अपि संमतम् ॥  
+"स्थानादि-व्यपदेशाच् च" इति सूत्रे स्थान-शब्दवत् अत्र स्थान-शब्द-निर्देशेन स्थान-संबन्धितया ब्रह्मणः दोषाणां प्रसक्तिः ।  
+अपिर् विरोध-सूचकः ।  
+अत्र "न स्थानतो ऽपि परस्य" [[इत्यनन्नरमुभयलिङ्गमिति|इत्य् अनन्तरम् उभय-लिङ्गम् इति]] निर्देशेनोभय-लिङ्गस्य न निषेधः ।  
+यद्य् उभय-लिङ्गम् एव निषेध्यतया सूत्र-कृतो विवक्षितम् [[अभ- त्रिष्यत्|अभविष्यत्]] तदा "स्थानतो ऽपि परस्य" इत्य् अनन्तरं नञो निर्देशः अवर्तिष्यत ।  
+एतद्-अधिकरणात् पूर्वं जीव-दोष-निरूपण-[[परत्वंमधि करणानां|परत्वम् अधिकरणानां]] परेषाम् अपि संमतम् ॥[[P63]]
+
+
+एवं च [[पूर्व|पूर्वं]] जीव-दोषाणां बुद्धिस्थतया जीवस्य शरीर-संबन्धवत् परमात्मनः शरीर-संबन्धेन दोषाणां प्रसक्तिः,  
+प्राक् कर्म-सम्बन्ध-तदभावाभ्यां जीव-परमात्मनोर् वैलक्षण्येन परमात्मनि [[दोषसंबन्धः|दोष-संबन्धः]] न घटत इत्य् उपपादितम् ।  
+जगत्-कारणत्वेनैव ब्रह्म-पदार्थ-निर्णयः "जन्माद्य् अस्य यतः" इत्य् अत्र सूत्र-कृता कृतः ।  
+"ब्रह्म-विद् आप्नोति" इत्य् अत्र प्राप्यत्वेनोक्त-ब्रह्मण एव "यतो वा" इति वाक्ये लक्षणम् अभिहितम् ।  
+सृष्टि-समकालं तस्यैवान्तर्यामित्वं प्राग् उक्तम् ।  
+प्राप्य-ब्रह्मणः आनन्द-रूपस्यान्तर्याम्य्-अभेदात् सर्वेषां जनानां हेयतया जुगुप्सित-शरीर-संबन्धस्य स्वेच्छा-कृतत्वे ऽप्य् [[अपुरुषार्थवेन|अपुरुषार्थत्वेन]] तदभिन्नानन्द-रूप-ब्रह्मणः प्राप्यत्वं कथम् इति पूर्व-पक्षिण आशयः ।  
+[[प्राप्यतृष्णाजननयियोभयलिङ्गनिरूपणमिति|प्राप्य-तृष्णा-जननायोभय-लिङ्ग-निरूपणम् इति]] सिद्धान्तः ।  
+एवं च, नञः परस्येत्य् उत्तरं निवेशाभावेन दोषाणां पूर्वाधिकरणेषु बुद्धिस्थतया [[तेपां|तेषां]] नञा निषेधः सम्भवतीति तात्पर्येण निषेध्य-वाचकस्य पदस्य सूत्रे ऽप्रयोगे ऽपि न क्षतिः ।  
+उभय-लिङ्गम् इत्य् अत्र लिङ्ग-शब्दः ज्ञापके [[प्रसिद्धया|प्रसिद्ध्या]] ज्ञापक-परः ।  
+ब्रह्म-पदार्थः निरवग्रह-महत्त्वं, [[तज्ज्ञापकत्व|तज्-ज्ञापकत्वं]] [[निर्दोष- स्वगुणभूयस्त्वयोः|निर्दोषत्व-गुण-भूयस्त्वयोः]] प्राग्-उक्त-दिशेति परैर् अप्य् अकामेनापि स्वीकर्तव्यम् ।  
+सर्वत्रोपनिषत्सु हि — यतः उभय-लिङ्गम् — अतः परस्य स्थानतो ऽपि न दोषाः इति [[सूत्रतात्पर्यविपयीभूतार्थः|सूत्र-तात्पर्य-विषयीभूतार्थः]] ।  
+पर-मते पर-शब्दस्य [[स्वसंमतार्थनियामक|स्व-संमतार्थ-नियामकं]] न किंचित् ।  
+उभय-लिङ्गम् इत्य् अत्र लिङ्ग-शब्द-निर्देशस्य वैफल्यम् ॥  
+धर्मादि-शब्द-प्रयोगेणैव पर-संमतार्थोपपत्तेः [[उभवङ्गिमित्यस्य|उभय-लिङ्गम् इत्य् अस्य]] पर-संमतार्थे न गमकम् ।  
+पूर्व-सूत्रेषु निर्विशेष-[[वोधक|बोधक]]-शब्दस्यानन्यथा-सिद्धस्य निर्विशेष-स्थापनस्य चाभावात् ।  
+"न स्थानतो ऽपि" इत्य् अनेनैव पूर्व-बुद्धिस्थ-दोषैर् एव [[वाक्यपरिसमाप्तया|वाक्य-परिसमाप्त्या]] नञः उभय-लिङ्ग-पद-[[समभिव्याहारामावेऽपि|समभिव्याहाराभावे ऽपि]]  
+सविशेषत्व-निर्विशेषत्वोभय-लिङ्ग-निषेध-परत्वम् [[ई- स्प्रेक्षिकमेव|औत्प्रेक्षिकम् एव]] ।  
+तथाऽपि निर्विशेषत्वम् एवात्र विवक्षितम् इत्य् अत्र न [[किंचिनियामकं|किंचिन् नियामकं]] पश्यामः ।  
+"[[सर्वत्राहि|सर्वत्र हि]]" इत्य् एतावन्-मात्रस्य हेतुत्वे प्रतिपाद्याविशेष-बोधक-शब्दाभावे [[परसंभतार्थविशेषस्यात्र|पर-संमतार्थ-विशेषस्यात्र]] विवक्षितत्वे गमकाभावे अत्र पर-संमतार्थासिद्धिश्च ॥
+
+सूत्रे "[[सर्वत्राहे|सर्वत्र हि]]" इत्य् अत्र  
+
+> अपहत-पाप्मा विजरः ... सत्य-कामः सत्य-सङ्कल्पः (छ)  
+> [[यत्तदेद्रश्यमग्राह्यम्|यत् तद् अद्रेश्यम् अग्राह्यम्]] नित्यं विभुं [[सर्वगत|सर्व-गतं]] सुसूक्ष्मं यद् भूत-योनिम् (मु)  
+> ज्ञः काल-कालो गुणी सर्व-विद्यः  
+> [[कर्माध्यक्ष|कर्माध्यक्षः]] सर्व-भूताधिवासः साक्षी [[साक्षीचता|चेता]] केवलो निर्गुणश् च  
+> [[यशो ऽस्य|य ईशे अस्य]] जगतो नित्यम् एव  
+> ज्ञः काल-कालो गुणी सर्व-विद्यः  
+> निष्कलं निष्क्रियं शान्तं निरवद्यं निरञ्जनम्  
+> अमृतस्य परं सेतुम् (श्वे)  
+> प्राण एव प्रज्ञात्मा आनन्दो ऽजरो [[मृतः|ऽमृतः]] [[सनसाधुना|स न साधुना]] कर्मणा [[भूयान्नी|भूयान् नो]] एवासाधुना कनीयान् [[एप|एष]] लोक-पाल [[एप्रलोकाधिपति:|एष लोकाधिपतिः]] [[एप्रसर्वेश्वरः|एष सर्वेश्वरः]] (ऋ. [[कौपी|कौषी]])  
+> [[सवा एप महान|स वा एष महान्]] आत्मा सर्वस्य वशी सर्वस्येशानः स न साधुना कर्मणा भूयान् नो एवासाधुना कनीयान् ... एष सर्वेश्वरः एष [[भूताधिपतिभूतपालः|भूताधिपतिर् भूत-पालः]]  
+> [[सवा एपमहानज|स वा एष महान् अज]] [[अन्नादो|ऽन्नादो]] वसु-दानः [[सवा|स वा]] एष महान् अज आत्माऽजरोऽमृतः ([[वृ.|बृ.]] ४.४)
+
+इत्यादि-सर्व-वेदान्त-[[श्रुनयो|श्रुतयो]] विवक्षिताः ।  
+स्थान-संबन्ध-निबन्धन-[[दे। पशून्यत्वं|दोष-शून्यत्वं]] गुण-भूयिष्ठत्वं चात्र [[स्फुट|स्फुटं]] प्रतिपादितम् ।  
+ब्रह्म-शब्दः उपनिषत्सु सर्वत्र वर्तते [[ब्रहाशब्दार्थनिरवग्रहमहत्वज्ञापकं|ब्रह्म-शब्दार्थ-निरवग्रह-महत्त्व-ज्ञापकं]] [[दोषवृत्यत्वं|दोष-शून्यत्वं]] [[गुणभूयिष्ठव|गुण-भूयिष्ठत्वं]] च ।  
+एतद्-अप्रतिपादने ब्रह्म-परत्वम् एवोपनिषदां न स्यात् ॥
+
+## भेदाद् इति चेद् इत्याद्य्-अधिकरण-तात्पर्यम्
+
+"भेदाद् इति चेन् न प्रत्येकम् अतद्वचनात्" इत्य् अत्रायं शङ्कितुर् आशयः ।  
+[[शरीरमेदेन|शरीर-भेदेन]] जीवस्य यथा [[ज्ञानमुखसङ्कोचविकासौ|ज्ञान-सुख-सङ्कोच-विकासौ]] पूर्व-शरीर-नाशानन्तरं शरीरान्तर-संबन्धे [[विलक्षणा|विलक्षणौ]]  
+तद्वत् परमात्मनो ऽपि सृष्टि-प्रळययोः पृथिव्याद्य्-एकैक-शरीर-स्थान-नाशानन्तरं स्थानान्तर-सम्बन्धे वैलक्षण्यम् अवर्जनीयम् ।  
+अकर्म-वश्यत्वेनानुपपत्ति-परिहारे ऽपि आगमापायि-स्थान-सम्बन्धाभ्युपगमेन परिणामि-नित्यतैव स्यात्, न तु कूटस्थ-नित्यता ।  
+जीव-स्वरूप-परिणामाभावे ऽपि धर्म-भूत-ज्ञान-सङ्कोच-विकास[[यो सद्भावन|योः सद्भावेन]] परमात्मनि तयोरप्य् अभावेनातिशयितं [[कूटस्यनित्यत्वं|कूटस्थ-नित्यत्वं]] सिद्धान्ति-संमतं [[व्याहन्यत|व्याहन्यते]] ।  
+अतः अन्तर्यामित्व-धर्म एव ब्रह्मणि नाङ्गीकरणीय इति ।  
+प्रत्येकम् अतद्वचनेन भेदाद् यो दोषः स नास्तीति सूत्रार्थः ।  
+दोषश् च [[चतनत्वेन|चेतनत्वेन]] मृतत्व-रूप एव दोषः ।  
+प्रत्येकं [[मूतत्वाभाववच- न अभ्यासेन|मृतत्वाभाव-वचनाभ्यासेन]] तत्र तात्पर्यातिशयेन आगमापायि-स्थान-सम्बन्धः न मृतत्वम् आपादयति ।  
+"देवो मृतः, मनुष्यो मृतः" इति व्यवहारवत् अन्तर्यामी मृत इति नैव व्यवहारः ।  
+तत्र धर्म-भूत-[[ज्ञानमुखसङ्कोचविकासयोः|ज्ञान-सुख-सङ्कोच-विकासयोः]] शरीर-वियोगवत् सद्भावेन [[जीव|जीवे]] तथा [[P64]] व्यवहारः ।  
+स्थानानां संबन्धस्य च [[ब्रह्मभेदविरहेण|ब्रह्माभेद-विरहेण]] ब्रह्म-भिन्नत्वेन तेषाम् आगमापायित्वे ऽपि ब्रह्मणः [[नाशापादानासंभवात्|नाशापादनासंभवात्]] "अतद्वचनात्" इत्य् अत्र पूर्व-पक्ष्य्-आपादित-दोषाभाव-वचनात् इत्य् अर्थः ।  
+सर्वत्र पूर्व-पक्षिणा यो ऽयम् अर्थः साध्यते [[तदभावबोधता- स्पर्येण|तद्-अभाव-बोध-तात्पर्येण]] शब्द-प्रयोगः सङ्गत एव ।  
+"द्वा सुपर्णा" इति श्रुतौ कर्म-वश्यत्व-तदभावाभ्यां जीव-पर-वैलक्षण्याभिधानेन जीव-शरीर-संबन्धस्य [[ज्ञानसुखराङ्कोचस्य|ज्ञान-सुख-सङ्कोचस्य]] च कारणं वर्तते,  
+परमात्मनि तु नैतादृशं कारणम् इति प्रतिपादितं भवति ॥
+
+नाम-रूप-व्याकरण-श्रुतिः परमात्म-नाम-रूप-व्याकरण-परेति अस्मत्-सिद्धान्तः कथं घटते ?  
+तत्र जीवस्य नाम-रूप-सम्बन्धः कर्म-मूलकः, परमात्मनि कर्माभावात् परमात्म-पर्यन्तता नाम-रूप-व्याकरण-श्रुतेर् न घटते ।  
+[[नामरूपव्याकरणश्रुतः|नाम-रूप-व्याकरण-श्रुतेः]] परमात्म-पर्यन्तत्वा[[भात्रे|भावे]] तच्-छ्रुत्यैवाभेदोपपादनं सिद्धान्ति-सम्मतं न स्यात् इति शङ्कायाम् "अरूपवद् एव हि तत्-प्रधानत्वात्" इति सूत्रम् ।  
+नाम-रूपयोर् मध्ये रूप-सम्बन्धेनैव [[नामाऽपि|नामापि]] सिद्ध्यतीति रूप-शब्देनैव निर्देशः ।  
+जीव-नाम-रूप-व्याकरण-दशायां परमात्मनः नाम-रूप-सम्बन्ध-सत्त्वेन परमात्म-पर्यन्तता [[नामरुपयो:|नाम-रूपयोः]] सिद्ध्यति ।  
+जीवस्य शरीर-विगम-दशायाम् अपि अन्तर्यामित्वं भगवतो वर्तत एव,  
+देवादि-शरीर-विगमेन नाम-रूपाद् विमुक्तता-दशायाम् अपि परमात्मनः अन्तर्यामित्वं वर्तत एवेत्य् अरूपम् इत्य् अनुक्तिः ।  
+बद्ध-जीवस्य देवादि-[[नामरूपांवेगमदशायामरूपत्वं|नाम-रूप-विगम-दशायाम् अरूपत्वं]], तत्-तुल्यत्वं परमात्मनः ।  
+जीवस्यावस्था-[[भेदन|भेदेन]] धर्म-भूत-ज्ञान-सुख-सङ्कोच-[[सत्त्व sपि|सत्त्वे ऽपि]] नाम-रूप-विगमानन्तरं ज्ञान-सुख-सङ्कोचाभावः [[साभ्यश्रुत्या|साम्य-श्रुत्या]] ॥  
+परमात्मनस् तु जीवस्य शरीरे सत्तायाम् अपि अरूप-तुल्यत्वम् एव, न त्व् अरूपत्वम् ।  
+अन्तर्यामित्वस्यावस्था-[[मेदेऽध्यन पायात्|भेदे ऽप्य् अनपायात्]] इति सर्वदा अभेद-[[पायकत्वेन|??]] परमात्म-नाम-रूपयोः नाम-रूप-[[व्याकर- श्रुतेः|व्याकरण-श्रुतेः]] स्व-पर्यन्त-नाम-रूप-व्याकरण-परत्वे न काप्य् अनुपपत्तिः ।  
+
+> [[आकाशोहदे|आकाशो ह वै]] नाम-रूपयोर् [[निवहिता|निर्वोढा]] ते यद् अन्तरा
+
+इति श्रुतिर् अत्र विषय-वाक्यम् ।  
+अत्र [[नामरूपनिर्वोदृत्वं|नाम-रूप-निर्वोढृत्वं]] परस्य स्पष्टम् उक्तम् ।  
+[[नामरूपनिवदृत्वेनैव|नाम-रूप-निर्वोढृत्वेनैव]] प्राधान्यं सूत्र-कृतो विवक्षितम् ॥
+
+"अत एव चोपमा सूर्यकादिवत्" इति सूत्रे आदि-पदेन चन्द्र-प्रतिबिम्बस्य न ग्रहणम्, उभयोः प्रतिबिम्बयोर् विशेषाभावात् ।  
+अत एव "[[वृद्धिहासभात्तत्वमन्तर्भाव । दुभयसामञ्जस्यात्|वृद्धि-ह्रास-भाक्त्वम् अन्तर्भावाद् उभय-सामञ्जस्यात्]]" इति सूत्रे [[उयभसामाज्जयादित्यस्य|उभय-सामञ्जस्याद् इत्य् अस्य]] सार्थक्यम् ।  
+उभयोः [[प्रतिबिंत्र- रूपत्वे|प्रतिबिम्ब-रूपत्वे]] विशेषाभावेन वैयर्थ्यात् ।  
+सिद्धान्ते तु "[[आकाशमेकहि|आकाशम् एकं हि]] यथा" इति याज्ञवल्क्य-स्मृतौ आकाश-सूर्य-[[प्रतिर्विजयोरुभयो-|प्रतिबिम्बयोर् उभयो]]र् अभिधानेन उभयोर् विशेष-सद्भावेन उभय-सामञ्जस्याद् इत्य् अस्य सार्थक्यम् ।  
+सूत्रे "अन्तर्भावात्" इत्य् अनेन "न स्थानत" इति सूत्रोक्त-स्थानतः इत्य् उक्तार्थस्य प्रत्यभिज्ञापनेन नेत्य् [[अनुषङ्गणार्थ:|अनुषञ्जनार्थः]] ।  
+यद्वा मास्त्व् अनुषङ्गः, अन्तर्भावाद् इत्य् अत्र पञ्चम्याः [[ज्ञानज्ञाप्य स्वमर्थः|ज्ञान-ज्ञाप्यत्वम् अर्थः]] ।  
+अन्तर्भाव-ज्ञानेन [[वृद्धिहासभाक्तत्वज्ञानं|वृद्धि-ह्रास-भाक्त्व-ज्ञानं]] ज्ञानस्य भ्रमात्मकत्वे ऽपि पञ्चम्या नानुपपत्तिः ।  
+भ्रम-प्रमा-विशेषम् अन्तरा उभय-साधारण्येन ज्ञान-ज्ञाप्यत्वस्यैव पञ्चम्य्-[[अर्थ वात्|अर्थत्वात्]] ।  
+एतेन पूर्वत्र [[वृद्धिहखाभात्त्वरूपदोपएव|वृद्धि-ह्रास-भाक्त्व-रूप-दोष एव]] विवक्षित इति सूत्र-कृतैव व्यञ्जितम् ।
+
+तद्-अनन्तरं — "प्रकृतैतावत्त्वं हि प्रतिषेधति ततो ब्रवीति च भूयः" इति सूत्रे प्रकृत-पदं पूर्वं [[प्रमाणान्तरापारज्ञातस्य|प्रमाणान्तरापरिज्ञातस्य]] [[श्रुतायपूर्वतया|श्रुताव् अपूर्वतया]] प्रतिपादनेन निषेधासम्भव-बाधनार्थम् ।  
+प्रकृतस्यैतावत्त्वं पूर्व-वाक्ये [[यत्प्रतीत|यत् प्रतीतं]] तस्यैव निषेधः ।  
+अत्र कर्मधारय-समासाङ्गीकारे प्रकृत-शब्दस्य वैयर्थ्यम् एव स्यात् ।  
+[[परमतं|पर-मते]] प्रकृत-शब्दस्य वैयर्थ्यवत् एतावद् इत्य् अस्यापि [[वैयर्थ्य|वैयर्थ्यं]],  
+परिमाण-वाचक-शब्द-प्रयोगस्य प्रयोजनाभावः ।  
+रूपाणि प्रतिषेधतीत्य् [[एतावतंत्र|एतावतात्र]] पर-मतोपपत्तेः ।  
+पर-मत-रीत्या भूयश्-शब्दस्य पुनर् इत्य् अर्थकत्वे द्विः प्रतिषेधतीत्य् एवम् एवोपपत्तौ भूयः-शब्दस्य प्रयोजनाभावात् ।  
+[[सिद्धान्तंतु|सिद्धान्ते तु]] भूय इत्य् अस्य [[ब्रह्नर्थकत्वेन|बह्व्-अर्थकत्वेन]] वाक्यस्य [[सार्थैंक्यम्|सार्थक्यं]], तत इत्य् अस्यापि सार्थक्यम् ।  
+निषेधानन्तरं निषेध-प्रतियोगिनः कथने निषेधस्य न प्राबल्यम् ॥
+
+[[अयमर्थ|अयम् अर्थः]] सर्वो ऽपि  
+
+> द्वे वाव ब्रह्मणो रूपे [[मूर्तचामूर्ते|मूर्तं चामूर्तं]] च  
+> ...  
+> अथात आदेशो नेति नेति  
+> अथ नामधेयं सत्यस्य सत्यं [[तेषामेपसत्यम्|तेषाम् एष सत्यम्]]
+
+इत्य्-अन्त-श्रुति-वाक्ये विवक्षितः ॥  
+"[[द्ववाव|द्वे वाव]] ब्रह्मणो रूपे" "तस्य ह वै तस्य पुरुषस्य रूपम्" इत्य् अत्र रूपाणां प्रकृतत्वं रूपाणां [[ब्रह्मसंबन्धित्व|ब्रह्म-संबन्धित्वं]] प्रमाणान्तरापरिज्ञातम् ॥  
+प्रमाणान्तरापरिज्ञातस्य निषेधार्थम् अनुवाद इति न घटते, अपूर्व-विधि-संभवात् ।  
+एतत्-परिमाणम् अस्यैतावत्, [[एतावता|एतावतो]] भावः एतावत्त्वम् ।  
+"द्वे वाव ब्रह्मणो रूपे" इत्य् अत्र [[द्विरा-|द्वि-श]][[P65]]ब्देन संख्या-वाचिनोपक्रमेण रूप-गत-द्वित्त्वादेर् एव "नेति नेति" इत्य् अत्र निषेधः, न तु रूपाणाम् ।  
+एवम् अनङ्गीकारे "द्वे" इत्य् अस्य वैयर्थ्यम् एव स्यात् ॥
+
+## प्रकृतैतावत्त्व-सूत्रे जर्तिल-यवाग्व्-अधिकरण-न्याय-विचारः
+
+जर्तिल-यवाग्व्-अधिकरण-न्यायेन रूपान्तराणां ब्रह्म-सम्बन्धस्य [[अपरिज्ञातत्वेऽपेि|अपरिज्ञातत्वे ऽपि]] न विधिः —  
+
+> जर्तिल-यवाग्वा वा [[जुहुया-|जुहुयाद्]] गवीधुक-यवाग्वा वा  
+> न ग्राम्यान् पशून् हिनस्ति नारण्यान्  
+> अथो खल्ब् आहुर् अनाहुतिर् वै जर्तिलाश् च गवीधुकाश् च  
+> पयसाऽग्निहोत्रं जुहुयात्
+
+इत्य् अत्र जर्तिल-गवीधुक-वाक्ययोर् न विधिः, अपितु पयो-विधि-स्तुत्य्-अर्थत्वम् एवेत्य् अङ्गीकृतम् ।  
+तद्वत् "द्वे वाव [[ब्रह्मणेोरूपे|ब्रह्मणो रूपे]]" [[इर्ति|इति]] नेति-नेति-निषेध-शेष-भूतम् एवेति शङ्कायाम् आह — "ततो ब्रवीति च भूयः" इति ।  
+निषेधानन्तरं "द्वे वाव [[ब्रह्मणेोरूपे|ब्रह्मणो रूपे]]" इत्य् अत्र विध्य्-अनुगुण-[[बद्धर्थप्रतिपादनात्|बह्व्-अर्थ-प्रतिपादनात्]] न जर्तिल-यवागू-वाक्य-साम्यम् अस्य ।  
+तत्र पयो-विधिः परः, तस्यैव च प्राबल्यम् ॥  
+जर्तिल-गवीधुक-[[यवागूविद्ध्यङ्गीकारः|यवागू-विध्य्-अङ्गीकारः]] पयो-विध्य्-आनुगुण्याभावान् न घटते ।  
+अत्र तु "द्वे वाव ब्रह्मणो रूपे" इत्य् अत्र [[रूपयेोः|रूपयोः]] ब्रह्म-सम्बन्धित्वेन विधानं,  
+तच् च "अथ नामधेयं सत्यस्य सत्यं प्राणा वै सत्यं तेषाम् एष सत्यम्" इत्य् अनेन [[श्रर्थप्रतिपादनेन|?? अर्थ-प्रतिपादनेन]] [[तदानुगुष्यं|तद्-आनुगुण्यं]] पूर्व-विधेर इति  
+"नेति नेति" इत्य् अत्र रूप-सामान्य-निषेधो न विवक्षितः ।  
+"[[देवाव ब्रह्मण|द्वे वाव ब्रह्मणो]]" इत्य् अत्र ब्रह्म-शब्दः निरवग्रह-महत्-परः ।  
+"नो तस्माद् इति नेत्य् अन्यत् परम् अस्ति" इति वाक्ये "इति ने"त्य् एतस्माद् अन्यस्य उत्कृष्टस्य निषेधेन व्यतिरेक-मुखेन निरवग्रह-महत्त्वं दृढीकृतम् ।  
+"अथ नामधेयं सत्यस्य सत्यम्" इत्य् अत्र गुणवत्त्वेन जीवावधिकोत्कर्षः अन्वय-मुखेन प्रदर्शितः एवं [[नामाऽपि|नामापि]] ।  
+[[पूर्वे|पूर्वं]] रूप-सामान्य-निषेधे "नेति नेति" इति द्विरुक्त्या नाम्नो ऽपि निषेधस्यावर्जनीयतया "अथ नामधेयम्" इत्य् अस्यासङ्गतिः ।  
+"तस्योपनिषत् सत्यस्य सत्यम्" इत्य् अजातशत्रु-ब्राह्मणान्ते सृष्टि-कारणत्व-प्रतिपादनानन्तरं वर्तते, [[तत्रोकार्थ :|तत्रोक्तार्थः]] एतद्-वाक्येन दृढीकृत इति वाच्यम् ।  
+"प्राणा वै सत्यं तेषाम् एष सत्यम्" इत्य् अत्र एष इति पुलिङ्ग-निर्देशेन पुरुष-शब्द-निर्वचन-सिद्धार्थः सर्वे ऽपि विवक्षिताः ।  
+अतश् च बहूनां विशेषाणाम् अत्र प्रतिपादनेन "नेति नेति" इत्य् अत्र न रूप-सामान्य-निषेधः, किंतु रूपेयत्ता-निषेध एव ।  
+निषेधात् पूर्वम् उक्तार्थ-विशदीकरण-रूपत्वाद् अस्य वाक्यस्य ।  
+अत्र प्रतिपाद्यार्थानाम् अपि प्रमाणान्तराप्रतिपन्नतया तात्पर्यावश्यकत्वेन  
+
+> न चेद् अन्यं प्रकल्पयेत् [[प्रक्लप्सावर्थवाद स्यादानर्थक्यात्परसामर्थ्याच्च|प्रक्लृप्ताव् अर्थवादः स्याद् आनर्थक्यात् पर-सामर्थ्याच् च]] (जै. सू. १०.८.७)
+
+इत्य् अत्र जर्तिल-यवाग्व्-अधिकरणे पर-भूत-[[पय|पयो]]-विधि-सामर्थ्यात् पूर्व-वाक्यस्य विधायकत्वं न संभवति, किंतु अर्थवादत्वम् एवेति तद्-अधिकरण-नयस्य नैवात्रावसरः ।  
+अत्र ब्रह्म-संबन्धितया रूपाणां [[पूर्वेप्रतिपादनेनोत्तरत्रापि|पूर्वं प्रतिपादनेनोत्तरत्रापि]] ब्रह्मणि बहूनाम् अर्थानां प्रतिपादनेन गुण-भूयिष्ठत्वेन ब्रह्म-पदार्थ-निरवग्रह-महत्त्व-दृढीकरणेन तन्-न्यायस्यात्राप्रसक्तेः ॥
+
+## अक्षरम् अम्बरान्त-धृतेर् इत्याद्य्-अधिकरण-तात्पर्यम्
+
+एतेन "अरूपवद् एव हि तत्-प्रधानत्वात्" इत्य् अत्रापि पर-संमतार्थो न युक्त इति सिद्ध्यति ।  
+अत्र परैः विषय-वाक्यतयोपात्तं "अस्थूलम् अनणु" इत्यादि-वाक्यम् (बृ. ५.८.८) तद् एव "[[अक्षरमम्बरान्तघृतेः|अक्षरम् अम्बरान्त-धृतेः]]" (१.३.१०) इत्य् अत्रापि विषय-वाक्यतया स्वीकृतम् ।  
+अत्र धारणेनाक्षर-शब्दार्थ-निर्णयः कृतः, तेनाक्षर-शब्दार्थः [[स्तविशेषएवेति|सविशेष एवेति]] सिद्ध्यति ।  
+"सा च प्रशासनात्" (१.३.११) [[इत्युत्तरसूत्रेोक्तं|इत्य् उत्तर-सूत्रोक्तं]] "एतस्य वा अक्षरस्य प्रशासने गार्गि" इति श्रुति-प्रतिपाद्यं प्रशासनम् अपि सविशेष-गतम् एव ।  
+"अन्य-भाव-व्यावृत्तेश् च" (१.३.१२) इत्य् अत्रापि पर-संमत-निर्विशेष-विवक्षा न सिद्ध्यति ।  
+अत्र (शं) भाष्यम् —  
+
+> एतद् उक्तं भवति ।  
+> यद् अन्यद् ब्रह्मणो ऽक्षर-[[शन्द|शब्द]]-वाच्यम् इहाशङ्क्यते [[तद्भावादिदमम्बरान्तविधारणमक्षरं|तद्-भावाद् इदम् अम्बरान्त-विधारणम् अक्षरं]] व्यावर्तयति श्रुतिः —  
+> "तद् वा एतद् अक्षरं गार्ग्य् अदृष्टं [[द्रष्टृश्रुतं|द्रष्ट्र् अश्रुतं]] [[श्रोत्रमतं|श्रोत्र् अमतं]] [[मन्त्रविशार्तविज्ञातृ|मन्त्र् अविज्ञातं विज्ञातृ]]" ([[पृ.|बृ.]] ५.८.११) इति ।  
+> तत्रादृष्टत्वादि-व्यपदेशः प्रधानस्यापि संभवति ।  
+> द्रष्टृत्वादि-व्यपदेशस् तु न संभवत्य् अचेतनत्वात् ।  
+> तथा "नान्यद् अतो ऽस्ति द्रष्टृ नान्यद् अतो ऽस्ति श्रोतृ नान्यद् अतो ऽस्ति मन्तृ नान्यद् अतो ऽस्ति विज्ञातृ" इत्यात्म-भेद-प्रतिषेधात् न शारीरस्याप्य् उपाधिमतो ऽक्षर-शब्द-वाच्यत्वम् ॥  
+> "अचक्षुष्कम् [[अभोत्रमवागमन:|अश्रोत्रम् अवाग् अमनः]]" इति [[घोपाधिमत्ताप्रतिषेधात्|चोपाधिमत्ता-प्रतिषेधात्]] ।  
+> न हि निरुपाधिकश् शारीरो नाम भवति ।  
+> तस्मात् परम् एव ब्रह्माक्षरम् इति निश्चयः
+
+इति ॥
+
+अत्र "अदृष्टो द्रष्टा" इत्य् अन्वयः, "नान्यद् अतो ऽस्ति द्रष्टा" इति व्यतिरेकः ।  
+अत्र पर-संमते निर्विशेषे परे ब्रह्मणि दृष्टि-[[P66]]
+
+
+कर्तृत्व-रूपं द्रष्टृत्वं कथम् ?  
+"द्रष्टा" इत्य् अत्र प्रत्ययार्थः न विवक्षित इत्य् अत्र स्वेच्छैव कारणम् ।  
+"नान्यद् अतो ऽस्ति [[द्रष्टृा|द्रष्टृ]]" इति व्यतिरेक-वाक्ये अत इत्य् अत्रैतच्-छब्देन "अदृष्टो द्रष्टा" इति पूर्व-वाक्योक्त-द्रष्टुः [[परामर्शन|परामर्शेन]] दृष्टि-कर्तृ-व्यतिरिक्तस्यैव द्रष्टुर् निषेधः, न तु निर्विशेष-भिन्नस्य इति पर-मते ऽपीदं वाक्यं कथं घटते ?  
+सूत्रे "अन्य-व्यावृत्तेश् च" इत्य् अनभिधाय "अन्य-भाव-[[व्यावृत्तेश्व|व्यावृत्तेश् च]]" इत्य् उक्तिः "नान्यद् अतो ऽस्ति द्रष्टृ" इत्यादौ द्रष्ट्रादि-शब्द-तात्पर्येण ।  
+"भावो विद्वान् अथावुकः" इत्यादि-कोशेन भाव-शब्दः ज्ञान-कर्तृ-परः ।  
+[[ज्ञानसामान्ककर्तुः|ज्ञान-सामान्य-कर्तुः]] निषेधस्याभिधानेन द्रष्टृ-श्रोत्रादि-शब्दार्थाः सर्वे ऽपि संगृहीताः ।  
+पूर्व-प्रशासितृत्व-धारकत्वाभिधान-पूर्वकम् अन्वय-वाक्ये द्रष्टृत्व-प्रतिपादनेन द्रष्टृ-शब्दः स्वतन्त्र-दृष्टि-कर्तृ-पर इति प्रतीयते ।  
+एवं च "नान्यद् अतो ऽस्ति द्रष्टृ" इति [[यति रेकवाक्यमपि|व्यतिरेक-वाक्यम् अपि]]  
+
+> अपि वा यद्य् अपूर्वत्वाद् इतरद् अधिकार्थे ज्यौतिष्टोमिकाद् विधेः तद्-वाचकं समानं स्यात् (जै. सू. ७.१.१६)
+
+इति सूत्रोक्त-न्यायेन सदृशान्य-निषेध-परत्वानभ्युपगमे ऽपि स्वतन्त्र-दृष्टि-कर्तृ-निषेध-परम् एव ।  
+अतः परमात्म-परतन्त्र-दृष्टि-कर्तुः [[जीव स्वाभ्युपगमपक्षे|जीवस्याभ्युपगम-पक्षे]] नेदं वाक्यं बाधकं भवितुम् अर्हति ।  
+अत्र "अस्थूलम्" इत्यादि-वाक्ये निषेधानन्तरं प्रशासितृत्व-धारकत्व-द्रष्टृत्वादीनां भाव-धर्माणां प्रतिपादनेन नेदं वाक्यं परस्यारूपतां प्रतिपादयितुम् अलम् ।  
+एवं तत्-सूत्रोदाहृताः अन्या अपि श्रुतयः न पराभीष्टं साधयितुम् अलम् इति गूढार्थ-संग्रहादाव् द्रष्टव्यम् ॥
+
+## संक्षेपशारीरकादि-मत-निरासः
+
+एतेन संक्षेप-शारीरके — जर्तिल-यवाग्व्-अधिकरण-न्यायेनोदाहरणं, तद्-विवरणे "अरूपवद् एव हि" इत्यादि-सूत्रोपादानं च वृत्तिकार-सिद्धान्तं न क्षोभयितुम् अलम् ।  
+"ततो ब्रवीति च भूयः" इति सूत्र-खण्डेनैव जर्तिल-यवाग्व्-अधिकरण-[[सामरस्य|सामरस्यं]] व्यासेनैव [[निर्घारितमिति|निर्धारितम् इति]] [[पूर्वमेवापपादनात्|पूर्वम् एवोपपादनात्]] ।  
+"अरूपवद् एव" इति सूत्रे "आकाशो ह वै नाम-रूपयोर् [[निर्वहता|निर्वोढा]] ते यद् अन्तरा [[तहा|तद् ब्रह्म]]" (छा) इति श्रुतेः परैर् अप्य् उपादानेन  
+तत्र रूप-संबन्ध-विरहवत् नाम-संबन्ध-विरहस्याप्य् अभिधानेन  
+"ततो ब्रवीति च [[भूय|भूयः]]" इति सूत्र-खण्डे "अथ नामधेयं सत्यस्य सत्यम्" इत्यादि-श्रुतेर् विवक्षितत्वेन  
+तद्-विरोधेन परोक्तार्थस्यात्रासम्भवात् ।  
+एवं तत्रैव माया-मयत्वोक्तिः माया-शब्दस्य पर-संमतार्थकत्वं न संभवतीति गूढार्थ-संग्रहे निरूपणेन निरवकाशा ।  
+पुराणेषु मय-माया-निर्मित-वस्तूनां ज्ञान-बाध्यत्वं त्रैकालिक-निषेध-प्रतियोगित्वं च न क्वापि प्रतिपादितम् ।  
+"अस्थूलम् अनणु" इत्यादौ "[[प्रकृतै- तावत्वंहि|प्रकृतैतावत्त्वं हि]] प्रतिषेधति" इति सूत्रोक्त-दिशा आत्माऽन्य-मिथ्यात्वं न संभवतीत्य् अभिप्रेत्यैव  
+सर्वत्रैव निषेध-स्थले एतत्-सूत्रोक्त-न्याय एव निर्णायक इति भगवताऽभिसंहितं वेदार्थ-संग्रहे ॥
+
+कौषीतकी-ब्राह्मणे —  
+
+> स एष प्रज्ञात्माऽऽनन्दो [[ऽजराऽमृतः|ऽजरो ऽमृतः]], [[सनसाधुना|स न साधुना]] कर्मणा [[भूयानो|भूयान् नो]] एवासाधुना कनीयान् [[एपलो- कपालः|एष लोक-पालः]]
+
+इत्यादि-कथनेन तत्र "ततो ब्रवीति [[न्च भूय|च भूयः]]" इति न्यायेन सविशेष-परत्व-सिद्धौ  
+बृहदारण्यके "सर्वस्य वशी सर्वस्येशानः" इत्यादेः पूर्वम् अभिधाने ऽपि [[सविशेषपरस्वमेव|सविशेष-परत्वम् एव]] ।  
+अत्र "अजरो ऽमृतो ऽभयो ब्रह्म" इत्यादेः सविशेष-परत्वे [[बाघका \- भावात्|बाधकाभावात्]] ।  
+अनन्तरम् "अभयं हि वै ब्रह्म भवति" इत्य् अस्या[[चाधकत्वं|बाधकत्वं]] प्राग् एवोपपादितम् ॥
+
+एतेन —  
+
+> अभयं हि वै ब्रह्म भवति इति ।  
+> एष सर्वस्या उपनिषदः संक्षिप्तो ऽर्थ उक्तः ।  
+> एतस्यैवार्थस्य सम्यक्-प्रबोधाय उत्पत्ति-स्थिति-प्रलयादि-कल्पना क्रिया-कारक-[[फलाध्यारे पिकल्पनाचात्मनि|फलाध्यारोप-कल्पना चात्मनि]] कृता ।  
+> यद्-अवबोधनेन च "नेति नेति" इत्य् अध्यारोपित-विशेषापनोदनेन पुनस् तत्त्वम् आवेदितम्
+
+इत्यादि (शं) भाष्योक्तिर् निरवकाशा ।  
+एवम् अर्थाङ्गीकारे "एष पन्था" इति श्रुति-विरोधस्य प्राग् एवावेदनात् ।  
+भट्ट-पादैः अध्यारोपापवादाङ्गीकारे वेदाप्रामाण्य-प्रसङ्गस्य निर्विशेषस्य शश-विषाण-तुल्यतायाश् च व्यक्तम् अभिधानात् ।  
+परैर् एव द्रमिडाचार्य-संमत-राज-कुमार-संप्रदायस्यात्रैव पूर्वम् अभिधानेन  
+"मृल्-लोह-[[विष्फुलिङ्गाद्यै:|विस्फुलिङ्गाद्यैः]]" इत्यादि गौडपाद-सम्प्रदायार्थस्य तद्-विरुद्धत्वेनानुपादेय[[त्वाश्च|त्वाच् च]] ।  
+[[सुष्टिवाक्यानां|सृष्टि-वाक्यानां]] राज-कुमार-नय-[[बाघन मुखेन|बोधन-मुखेन]] ब्रह्म-प्राप्ति-रूप-मुक्ति-वाक्यैकरस्येन परोक्तार्थस्य [[तिष्व- विवक्षितत्वस्य|श्रुतिष्व् अविवक्षितत्वस्य]] "मुक्तोपसृप्य-व्यपदेशाच् च" इत्य् अत्र सूत्र-कृता निर्धारणात् ।  
+[[ब्रह्मप्रातेर्गतिद्वारकतायाः|ब्रह्म-प्राप्तेर् गति-द्वारकतायाः]] फलाध्याये स्पष्टम् आवेदनात् ।  
+देवयान-मार्ग-प्राप्य-फलस्य परैर् [[एतदुपनि पदवतरणे|एतद्-उपनिषद्-अवतरणे]] कर्म-फलत्वोक्तेः याज्ञवल्क्यादिभिर् निराकरणस्य पूर्वम् एवोपपादनाच् च ।
+
+## वेद-भाष्य-तात्पर्यं विष्णु-परत्वम् उत्तर-काण्डार्थश् च
+
+अत एव [[P67]] ऋग्वेद-भाष्योपक्रमे सायणीये उदाहृते  
+
+> [[इन्द्रमित्रं|इन्द्रं मित्रं]] वरुणम् अग्निम् आहुर् अथो [[दिव्यस्ससुपण|दिव्यः स सुपर्णो]] गरुत्मान् ।  
+> एकं सद् विप्रा बहुधा वदन्त्य् अग्निं यमं मातरिश्वानम् आहुः ॥ (ऋ. सं. [[१.१३४,. १६६|१.१६४.४६]])
+
+इति,  
+
+> तद् यद् इदम् आहुर् [[अमुंयजा मुंयजेत्येकैकं|अमुं यजामुं यजेत्य् एकैकं]] [[देव|देवं]] एतस्यैव सा विसृष्टिर् [[एषउह्येव|एष उ ह्य् एव]] सर्वे देवाः (बृ. उ. १.४.६)
+
+इति च श्रुति-द्वये "यो देवानां नाम-धा एक एव" इति ऋग्-यजुर्वेद-विश्वकर्म-सूक्त-श्रुती च एक एव देव इति स्फुटम् ।  
+अत्र "एकं सद् विप्रा बहुधा वदन्ति" इति श्रुतिः "अस्य वामस्य" इति सूक्तस्था ।  
+
+> अस्य वामस्य सूक्तं तु जपेच् चान्यत्र वा जले ।  
+> ब्रह्म-हत्यादिकं दग्ध्वा विष्णु-लोकं च गच्छति ॥
+
+इति ऋग्-विधाने शौनकेनास्य सूक्तस्य विनियोग उक्तः ।  
+[[सूक्तेश्चात्र|सूक्ते चात्र]] "विष्णोस् तिष्ठन्ति" (३६) इत्य् अत्र विष्णु-शब्द एव शौनकस्यैवं विनियोगोक्तौ मूलम् ॥  
+अथर्व-शिखोपनिषदि — "चतुष्पाद् इदम् अक्षरम्" इत्य् उपक्रम्य  
+
+> द्वितीया [[विद्यमती|विद्युमती]] कृष्णा विष्णु-दैवत्या  
+> [[साने|सा च]] चतुर्थ्य् अर्ध-मात्रा विद्युमती सर्व-वर्णा पुरुष-दैवत्या
+
+इति पाद-द्वये "विद्युमती" इति शब्द-प्रयोगेण प्रणव-घटक-[[कारनादार्थयाः|उकार-नादार्थयोः]] ऐक्य-बोधनेन विष्णुः नादार्थ-पुरुषश् च एकैव [[देततेति|देवतेति]] प्रतीयते ।  
+नादार्थश् च ब्रह्म-बिन्दूपनिषदि — "स्वरेण सन्धयेद् योगम्" इत्य् उपक्रम्य "वासुदेव" इत्य् उपसंहारेण वासुदेव इति सिद्ध्यति ।  
+"सो ऽध्वनः पारम् आप्नोति तद् विष्णोः परमं पदम्" इति कठोपनिषद्-भाष्ये (शं)  
+
+> तद् विष्णोः व्यापन-शीलस्य ब्रह्मणः परमात्मनो वासुदेवाख्यस्य परमं प्रकृष्टं स्थानम्
+
+इत्य् अत्र वासुदेवः विष्णुर् इति स्फुटम् ॥  
+"पुरुषान् न परं किंचित्", "अव्यक्तात् तु परः पुरुषः" इत्य् अत्र पुरुष-पदार्थो ऽपि वासुदेव एव ।  
+वासुदेव-प्राप्तिश् च देवयान-मार्गेणैव [[श्रुती|श्रुतौ]] विवक्षिता ॥  
+अत एव "वेद-पूर्वोत्तर-काण्डयोः क्रमेण धर्म-ब्रह्मणी [[विषय :|विषयः]]" इति ऋग्वेद-भाष्ये  
+
+> अपुनरावृत्ति-लक्षणस्यात्यन्तिक-पुरुषार्थस्य तत्रासिद्धेः  
+> अत उत्तर-काण्डस् तद्-दर्शको द्रष्टव्यः ।  
+> आत्यन्तिक-पुरुषार्थश् च द्वि-विधः सद्यो-मुक्तिः क्रम-मुक्तिश् चेति ।  
+> वर्तमान-देह-पातानन्तरम् एव सिद्ध्यति सद्यो-मुक्तिः ।  
+> उत्तर-मार्गेण गत्वा ब्रह्म-लोके चिरं भोगान् अनुभूय तत्रोत्पन्न-[[शा- नस्य|ज्ञानस्य]] ब्रह्म-लोकावसाने सिद्ध्यति क्रम-मुक्तिः ।  
+> तस्माद् उत्तर-काण्डे ब्रह्मोपदेशो ब्रह्म-[[पारित श्वेत्युभयं|प्राप्तिश् चेत्य् उभयं]] प्रतिपाद्यते ।
+
+इति ॥  
+यजुर्वेद-भाष्ये च "देवयान-मार्ग-फलस्योत्तर-काण्डार्थत्व"-उक्तिः सङ्गच्छते ।  
+क्रम-मुक्ति-पक्षः याज्ञवल्क्येनैव निरस्त इति पूर्वम् एवोपपादितम् ।  
+सर्वत्रोपासनस्यैव मोक्ष-साधनत्वं श्रुतिषु [[विवचितं|विवक्षितं]],  
+[[तदतिरिशानस्य|तद्-अतिरिक्त-ज्ञानस्य]] मोक्ष-साधनत्वं च नाभिप्रेतम् इति श्रुति-स्मृति-सूत्राद्य्-अनुरोधेन पूर्वम् एव निरूपितम् ।  
+उपासना-फलं च प्रकृति-मण्डलाद् ऊर्ध्वम् अविकृत-देशावच्छेदेनेति "अथ यद् अतः परो दिवो ज्योतिर् दीप्यते" इत्यादि-श्रुतौ विवक्षितम् इति वृत्तिकाराशयः  
+समन्वयाधिकरण-शङ्कर-भाष्य-भामती-पञ्चपादिका-विवरण-विवरण-प्रमेय-[[संग्रहादा|संग्रहादौ]] व्यक्तः ॥
+
+## परिणामाद्वैतिनां वृत्तिकाराणां सामानाधिकरण्य-सिद्धान्तः
+
+अत एव  
+
+> सर्वस्यानित्यत्वे सावयवत्वेन सर्वतः सिद्धे ।  
+> वैकुण्ठादिषु नित्यत्व-मति-भ्रम एव मूढ-बुद्धीनाम् ॥ (स. वे. सि. सा. सं.)
+
+इत्य् अत्र शङ्कराचार्यैः वृत्तिकार-सिद्धान्त-दूषणं सङ्गच्छते ।  
+एतत्-पर्यालोचनं तु [[उत्तरकाणे|उत्तर-काण्डे]] भविष्यति ।  
+परिणामाद्वैतिनः वृत्तिकारा इति सर्व-संमतम् ।  
+तच् चाद्वैतं सविशेषाद्वैतम् एव, न निर्विशेषाद्वैतम् इति च ।  
+तत्र परिणामाद्वैतिभिर् भर्तृप्रपञ्चादिभिः निर्विशेषाद्वैतं बौद्धोक्त-युक्त्य्-अवलम्बनेन वेदाप्रामाण्यापादकम् इत्य् उक्तम् इति विवर्ताद्वैत-ग्रन्थेषु तन्-मतानुवाद-दशायाम् एव व्यक्तम् ।  
+पूर्व-मीमांसका अपि इत्थम् एवाभिप्रयन्तीति पूर्व-मीमांसा-ग्रन्थेषु स्फुटम् ।  
+अयम् अर्थः वेदार्थ-संजीवने [[सम्यङ्गिरूपयिष्यते|सम्यङ् निरूपयिष्यते]] ।  
+तत्र द्वैताद्वैत-वादः भर्तृप्रपञ्चादि-संमतः ।  
+अतः केचन वृत्तिकाराः द्वैताद्वैत-वादिनो ऽप्य् आसन्न् इति प्रतीयते ।  
+अन्ये च वृत्तिकाराः सविशेषाद्वैतिनः द्वैताद्वैत-वादम् अनभ्युपगच्छन्तः परिणामाद्वैतम् एवाङ्गीकुर्वन्ति ।  
+प्राग्-उदाहृत-दहराधिकरण (शं) [[भाध्ये|भाष्ये]] पारमार्थिक-जीव-ब्रह्म-भेद-वादः प्राचीन-वृत्तिकार-संमतः स्फुटम् उक्तः ।  
+एतन्-मते समानाधिकरण-वाक्येषु अविभाग-निबन्धन एवाभेद-व्यपदेशः ।  
+न्याय-सुधायाम् आकृत्य्-अधिकरणे भेदाभेदाभ्युपगमेन गुण-गुणिनोर् अभेदस्यापि सत्त्वात् सामानाधिकरण्योपपत्तिः प्रतिपादिता ।  
+अत्र चाविभाग-शब्द एव मूलम् ।  
+भट्ट-पाद-मण्डनाभ्याम् अविभाग-निबन्धनम् अद्वैतम् इत्य् अर्थः सिद्धान्त-पूर्व-पक्षयोः प्रतिपादित इति भाव-प्रकाशे गूढार्थ-संग्रहे च निरूपितम् ।  
+तत्र भट्ट-पादैः भेदाभेदाभ्युपगमे ऽपि प्रभाकरादिभिः स नाभ्युपगम्यते ।  
+जाति-व्यक्ति-[[P68]]गुण-गुणि-स्थले पारतन्त्र्यम् एव संबन्धं जरत्-प्राभाकरा अभ्युपगच्छन्तीति पञ्चपादिका-विवरणे स्पष्टम् ।  
+इदं च [[जन्प्राभाकरमत- मिति|जरत्-प्राभाकर-मतम् इति]] विवरण-प्रमेय-संग्रहे ऽभिहितम् ।  
+पारतन्त्र्यस्य संबन्धत्वस्य प्राचीन-[[समतत्वएव|संमतत्व एव]] "पारतन्त्र्यं न संबन्ध" इति जैनेन प्रभाचन्द्रेण पारतन्त्र्यस्य संबन्धत्व-निराकरणं सङ्गच्छते, न त्व् अन्यथा ।  
+नैयायिकादिभिर् अपि जाति-व्यक्ति-स्थले अयुत-सिद्धिर् अभ्युपगम्यते, अयुत-सिद्ध-संबन्धः समवाय इति च ।  
+इमं च समवायं नव्य-प्राभाकराः अङ्गीकुर्वन्ति ।  
+वेदान्ति-मते समवायानभ्युपगमेन अविभाग-स्थले संयोग-संबन्ध-सत्त्वे ऽपि पारतन्त्र्यम् अभ्युपगम्यते ।  
+"एवं धर्मान् पृथक् पश्यन्" (कठ), "ततो ऽन्यद् विभक्तं यत् पश्येत्" (बृ. ६.३.२३) इति श्रुति-पर्यालोचनेन गुण-गुण्यादि-स्थल इव परमात्मनः [[अचिजीवयोश्वाविभागः|अचिज्-जीवयोश् चाविभागः]] [[अपृथ- सिद्धिरिति|अपृथक्-सिद्धिर् इति]] व्यपदेश्यः सम्बन्धः ।  
+सिद्धान्ते व्याप्ति-प्रतिपादक-श्रुतयः सर्वा अप्य् एतत्-सम्बन्ध-परा एव ।  
+अन्तर्यामिणः [[तत्तद्वत्व- नुप्रवेशेन|तत्-तद्-वस्त्व्-अनुप्रवेशेन]] तत्-तद्-वस्तूनां चायम् एव संबन्धः ।  
+एवं जीव-तच्-छरीरयोर् अपि ।  
+गुण-वाचि-शब्दवत् देवादि-शब्दवद् [[अचिज्जीवका|अचिद्-जीव-वाचका]] अपि शब्दाः परमात्म-बोधका इति सर्वत्र सामानाधिकरण्यम् उपपद्यते ॥
+
+एवं च पर-ब्रह्मणः जीवानाम् अचितश् च समानाधिकरण-वाक्येषु अन्तर्यामित्व-परिणाम-निबन्धनम् एव सामानाधिकरण्यम् इति अन्य-वृत्तिकाराणां परिणामाद्वैतम् एव सिद्धान्तः ।  
+[[अचिजीवयोरविशेषेणान्तर्यामित्वेन|अचिज्-जीवयोर्]] अविशेषेणान्तर्यामित्वेन सामानाधिकरण्यम् अपि तद्-उभय-बोधक-वाक्येष्व् एक-रूपम् एव ।  
+न तु पर-मतवत् अध्यारोप-स्थले प्रातीतिक-तादात्म्यं,  
+विशेष्य-विशेषण-भाव-[[स्यले|स्थले]] [[व्याकहारिकतादात्म्यं|व्यावहारिक-तादात्म्यं]],  
+अखण्डार्थ-स्थले न कस्यापि प्रकारता नापि संबन्धतेति प्रक्रिया वृत्तिकाराणाम् असंमता ।  
+विशेष्य-विशेषण-भावे सामानाधिकरण्येनैकेनैव सर्वत्रोपपत्तिर् इति वृत्तिकार-सिद्धान्तः ।  
+बोधायनस्य वृत्तिकृत्त्वं गूढार्थ-संग्रहे प्रपश्चितं, तत्रैव द्रष्टव्यम् ।  
+परोदाहृत-स्व-मत-स्थापक-वाक्यानाम् इव एतद्-वृत्तिकार-वाक्यानाम् अपि श्रुति-सूत्रादि-तात्पर्य-विषय-बोधकत्वेन प्रामाण्यं न प्रत्याख्यातुम् अलम् ॥
+
+सर्वत्र एक-विध-सामानाधिकरण्यम् [[अभ्युपेत्यव|अभ्युपेत्यैव]] वृत्तिकाराः "[[सर्वेखल्विति|सर्वं खल्व्]]" इति "सर्वात्मा ब्रह्मेशः" इति प्राहुः, [[एतत्ता- त्पर्ये|एतत्-तात्पर्यं]] च प्राग् एव विशदीकृतम् ।  
+अत्र ईशे सार्वात्म्य-प्रतिपादनेन ईश-व्यतिरिक्तः पर-संमतः सर्वात्मा श्रुतिषु नैव विवक्षित इति सूचितम् ।  
+
+> क्षरात्मानावीशते देव एकः  
+> एको देवः  
+> यो ब्रह्माणं विदधाति ... तं ह देवम् आत्म-बुद्धि-प्रसादम्  
+> यस्य देवे परा भक्तिः (श्वे)
+
+इत्यादि-श्रुतयः विवक्षिताः ।  
+एतेन [[पूर्वे|पूर्वं]] यः एक-देवः ऋग्-यजुर्-वाक्ययोर् [[अमिहितः|अभिहितः]] (निरूपितः)  
+तस्याविद्याद्य्-अहेतुक-नित्य-प्रधान-जीवेशितृत्वेन राजत्वेन राज-कुमार-नयेन जीवानां पुत्राणां सृष्टि-वाक्य-प्रतिपन्नानां गति-द्वारा नित्य-पितृ-प्राप्ति-फलं संभवतीति [[द्रमिडाचायं|द्रमिडाचार्य]]-संप्रदायो ऽपि वृत्तिकार-सिद्धान्तानुगुण इति सिद्धम् ।  
+शठकोप-मुनिना नाथ-मुनेः योग-काले उपदेशो ऽपि वृत्ति-छान्दोग्य-वाक्य-द्रमिड-भाष्यकारादि-संप्रदाय-सिद्धार्थस्यैवेति संप्रदाय-सिद्धाव् आचार्य-पादैर् उक्तम् ।  
+अतः जन्माद्य्-अधिकरणे जगत्-कारणत्वेनैव ब्रह्मत्व-निर्णयेन सृष्टि-वाक्यानां मुक्ति-वाक्यैकरस्येन प्राधान्येन समानाधिकरण-वाक्यानां "परिणामात्" इति सूत्रोक्त-दिशा परिणामाद्वैत-परतयाऽप्राधान्येन च प्राक् वृत्ति-वाक्य-द्वय-निर्णीत एवार्थः "अथातो ब्रह्म-जिज्ञासा" इत्य् अत्र सूत्र-कृतो विवक्षित इति सिद्धम् ॥
+
+## अखण्डार्थ-सामानाधिकरण्य-मत-समीक्षा
+
+परे तु जीव-ब्रह्म-भेदेन पूर्व-पक्षं प्रापय्य "अहं ब्रह्मास्मि" इत्य् अखण्डार्थ-सामानाधिकरण्य-सिद्धान्त एव सूत्र-कृद्-अभिमतः ।  
+ब्रह्म-शब्दश् च निर्विशेष-पर एव,  
+समन्वयाधिकरणे च [[षड्विघतात्पर्यलिङ्गपित|षड्विध-तात्पर्य-लिङ्गोपेत]]-समानाधिकरण-वाक्यानां निर्विशेषाखण्डार्थ-बोधकत्व-निर्णयः ।  
+तद्भूताधिकरणे उक्तं विशेष्य-विशेषण-भावे सामानाधिकरण्यं गौणं, मुख्य-सामानाधिकरण्यार्थम् एव "अथातो ब्रह्म-जिज्ञासा" इति प्रतिज्ञा ॥  
+उक्तं च पञ्चपादिकायाम् —  
+
+> इह पुनः "तत् तु समन्वयात्" इति विशेषण-विशेष्यात्मकं गौणम् अपि सामानाधिकरण्यं विहाय एकस्मिन्न् अपि निरंशे "तत् त्वम् असि" इति समन्वयो मुख्यः प्रदर्शितः
+
+इति ।  
+उक्तं च शङ्कराचार्यैः समन्वयाधिकरण-भाष्ये —  
+
+> ब्रह्मात्मैक्यावगतिस् [[त्वप्रतिज्ञातेति|त्व् अत्र प्रतिज्ञातेति]] तद्-अर्थो युक्तश् शास्त्रारम्भः "अथातो ब्रह्म-जिज्ञासा" इति ।  
+> "तस्माद् [[अहत्रास्मि|अहं ब्रह्मास्मि]]" इत्य् एतद्-अवसाना एव सर्वे [[विघयस्सर्वाणिचेतराणि|विधयः सर्वाणि चेतरानि]] प्रमाणानि ।  
+> न हि अहेयानुपादेया[[द्वैतान्मावगतौ|द्वैतात्मावगतौ]] निवि
+
+
+[[P69]][[घयाण्यप्रमातृकानि|षयाण्य् अप्रमातृकानि]] च प्रमाणानि भवितुम् अर्हन्तीति" इति वदन्ति ।  
+"अथातो धर्म-जिज्ञासा", "अथातो ब्रह्म-जिज्ञासा" इति [[प्रतिशाद्वयं|प्रतिज्ञा-द्वयं]] "एष पन्था" इति श्रुत्य्-अनुगुणम् इति पूर्वम् एवोक्तम् ।  
+"अथातो धर्म-जिज्ञासा" इत्य् अत्र ब्रह्मणः अप्रतिज्ञातत्वं वृत्तिकाराणाम् अपि संमतम् ।  
+प्राचीनैः अनेक-पक्ष-कथनावसरे तद्-उक्तिः, तेषाम् अपि तत्र [[ननैर्भर्यम्|न नैर्भर्यम्]] ।  
+ब्रह्मात्मैक्यावगति-प्रतिज्ञा "अथातो ब्रह्म-जिज्ञासा" इत्य् अत्र न संभवति, शब्दतः तादृशार्थस्यालाभात् ।  
+ब्रह्म-शब्दस्य परोपदर्शितार्थाङ्गीकारे ब्रह्मात्मैक्यस्य ततो [[बोघो|बोधो]] न संभवति ।  
+अनन्तत्वम् अपि सगुणे ब्रह्मण्य् एवोपपद्यत इति गूढार्थ-संग्रहे (१. सं, १५. क. पु) निरूपितम् ।  
+"तत् त्वम् असि", "अहं ब्रह्मास्मि" इति [[वाक्यद्वयतात्पर्य|वाक्य-द्वय-तात्पर्यं]] परिणामाद्वैत-पक्ष एव युक्तम् इति प्राग् एव निरूपितम् ।  
+विशेष्य-विशेषण-भावे सामानाधिकरण्यस्य गौणत्वं तु [[गूडार्थसंग्रहएव|गूढार्थ-संग्रह एव]] पर्यालोचितम् ।  
+अतः सविशेष-जीव-भिन्न-ब्रह्म-परिणामाद्वैति-वृत्तिकार-संमतार्थ एव "अथातो ब्रह्म-जिज्ञासा" इत्य् अत्र विवक्षितः ॥
+
+## प्रथम-सूत्रे नवीन-मत-पर्यालोचनम्
+
+नवीनास् तु —  
+
+> विषयादेर् अभावात् ब्रह्म-विचारः न कर्तव्यः, जीव-भिन्न-ब्रह्मणो ऽभावात्, ब्रह्मणः जीवाभिन्नत्वे जीवस्य अहम् इति स्व-प्रकाशतया भानेन सन्देहाभावात्
+
+इति पूर्व-पक्षः ।  
+अयं च पूर्व-पक्षः ब्रह्म-शब्द-व्यावर्त्य इति न्याय-विवरण-प्रक्रिया ।  
+
+> [[जिशास्यं|जिज्ञास्यं]] ब्रह्म-शब्देन [[गुणपूर्यभिधायिना|गुण-पूर्त्य्-अभिधायिना]] ।  
+> अपूर्णत्वेनानुभूतात् जीवाद् भिन्नं प्रतीयते ॥ (चन्द्रिका)
+
+इति सिद्धान्तः इति वदन्ति ।  
+अत्राहम् इति स्व-प्रकाशत्वं [[परैनङ्गिीक्रियते|परैर् नाङ्गीक्रियते]], पर-मते अहम्-अर्थस्यात्मत्वाभावात् ।  
+शुद्ध-चित एव स्व-प्रकाशत्वं, तस्य ब्रह्म-पद-लक्ष्यत्वम् एव ।  
+अतः अद्वैत-मत-रीत्या जीव-ब्रह्माभेद-व्यावर्तनाय ब्रह्म-शब्दः उक्त-दिशा [[नं|न]] घटते ।  
+ब्रह्म-शब्दः सगुण-परः, न निर्गुण-पर इत्य् एतावन्-मात्रं सिद्ध्यति ।  
+सगुणे [[अवान्तरतात्पये|अवान्तर-तात्पर्यं]] परैर् अप्य् अङ्गीक्रियते — सगुणे जीव-भेदः, निर्गुणे एव परमतात्पर्यम् इति च ॥
+
+उक्त-दिशा निर्विशेष-वादि-मत-[[व्यावृत्त्यम्युपगमेऽपि|व्यावृत्त्य्-अभ्युपगमे ऽपि]] विजातीय-स्वगत-भेदाभ्युपगन्तृ-[[परिणाम द्वैतिमतव्यावृत्तिर्न|परिणामाद्वैति-मत-व्यावृत्तिर् न]] संभवति, परिणामाद्वैति-मते गुण-पूर्तेः परमात्मन्य् अङ्गीकारात् ।  
+अन्तःकरणावच्छेदेन गुणानाम् [[अभिव्यक्तत्यनङ्गीकारेण|अभिव्यक्त्य्-अनङ्गीकारेण]] [[जीवत्रह्माभेदेऽपि|जीव-ब्रह्माभेदे ऽपि]] सविशेष-परिणामाद्वैति-मतं नानुपपन्नम् ॥
+
+एवं पूर्व-पक्ष-वर्णनापेक्षया "कार्यता च [[काचित्यात्|काचित् स्यात्]]" इत्य् [[अनुव्याख्यानादी|अनुव्याख्यानादौ]] सिद्धे [[व्युत्पस्यादेः|व्युत्पत्त्यादेः]] अतः-शब्दार्थ[[त्वेनोकत्वात्|त्वेनोक्तत्वात्]] [[तद्वयाव|??]] पूर्व-पक्षे कार्ये व्युत्पत्तिर् उक्तेति चन्द्रिकायाम् अप्य् अभिधानात् सिद्धे व्युत्पत्ति-समर्थनार्थं प्रथम-सूत्रम् इत्य् एव युक्तम् ॥
+
+एवं नवीनैः "तथाऽन्य-प्रतिषेधात्" इति सूत्र-भाष्ये —  
+
+> ध्यान-काले यत् चित्ते प्रदृश्यते तद् एव ब्रह्म-रूपम्, अतः कथम् [[अव्यक्ततेति \! भत|अव्यक्ततेति ? अत]] आह — "तथाऽन्य-प्रतिषेधात्" ।  
+> यथा जीवानन्दादेर् अन्यत् ब्रह्म तथोपासा-कृताद् अपि ।  
+> "यन् मनसा न मनुते येनाहुर् मनो मतम् ।  
+> तद् एव ब्रह्म त्वं विद्धि नेदं यद् इदम् उपासते ॥" (केन. १. खं. ५)  
+> इति प्रतिषेधात् ।  
+> "पश्यन्ति परमं [[ब्रझ|ब्रह्म]] चित्ते यत् प्रतिबिम्बितम् ।  
+> ब्रह्मैव प्रतिबिम्बे यद् अतस् तेषां फल-प्रदम् ॥  
+> तद्-उपासनं च भवति प्रतिमोपासनं यथा ।  
+> दृश्यते वापरोक्ष्येण ज्ञानेनैव परं पदम् ॥  
+> उपासना [[त्वा परोक्ष्यं,|त्व् आपरोक्ष्यं]] गमयेत् तत्-प्रसादतः"  
+> इति [[ब्रह्मतर्फे|ब्रह्म-तर्के]]
+
+इति वदन्ति ॥  
+अत्र सुधा —  
+
+> ध्यान-प्रतीतस्याब्रह्मत्वाद् इति ।  
+> उपासा-गतस्य दुर्लक्षणत्वादिना कारणेन ब्रह्मणस् [[त्रतो|ततो]] वैलक्षण्यात् ।  
+> निर्दोष-दोषिणोर् ब्रह्मोपासा-कृतयोर् ऐक्यानुपपत्तेर् एव हि "यन् मनसा" इति श्रुतिः तस्य [[बहुत्वं|ब्रह्मत्वं]] [[प्रतिषेघतीति|प्रतिषेधतीति]] भावः
+
+इति ॥
+
+अत्र ब्रह्मणः नो[[पासकृतत्वं|पासा-कृतत्वं]], किन्तूपासना-विषयत्वम् एव ।  
+[[श्रुतिब्रूपासनस्य|श्रुतिषूपासनस्य]] ब्रह्म-भिन्न-[[प्रतिविम्वविषयकतायाः|प्रतिबिम्ब-विषयकतायाः]] क्वाप्य् अप्रतिपादनात् ।  
+तलवकार-भाष्ये —  
+
+> यं [[सम्यनैव|सम्यङ् नैव]] जानाति [[का|??]] निरवशेषतः
+
+इत्य् उपक्रम्य,  
+
+> नातिवेद्यो न चावेद्यस् तस्मात् स परमेश्वरः ।  
+> [[नंद जीवश्वरूपं|नेदं जीव-स्वरूपं]] तद् ब्रह्म-विष्ण्वाख्यम् अव्ययम् ॥  
+> किंतु यत् ते [[समीपस्थमासते|समीपस्थम् आस्ते]] विनियामकम् ।  
+> तद् एव ब्रह्म त्वं विद्धि विष्ण्वाख्यं परम् अव्ययम्
+
+इत्य् अत्र "यन् मनसा न मनुते" इति श्रुत्य्-अर्थः उक्तः ।  
+एतेन इयं श्रुतिः ब्रह्मणः उपास्यत्वं न प्रति[[P70]][[बघतीति|बध्नातीति]] स्पष्टम् ।  
+ब्रह्मणः [[साकल्येनाशेयत्वपरा|साकल्येनाज्ञेयत्व-परा]] "यस्यामतम्" इत्यादि-श्रुतिः ।  
+
+> नाहं मन्ये सुवेदेति [[तो|नो]] न वेदेति वेद च ।  
+> [[या नस्तद्वेद|यो नस् तद् वेद]] तद् वेद नो न वेदेति वेद च ॥
+
+इति श्रुतौ "सु"-शब्द-साकल्यस्य विवक्षितत्वेन अज्ञेयत्व-ज्ञेयत्वयोर् उभयोर् [[नि- घेघेन|निषेधेन]] ब्रह्मणः साकल्येनाज्ञेयत्व-[[??]]त्वयोः स्फुटं प्रतीतेर् इति तलवकार-भाष्ये स्फुटं श्रुति-तात्पर्यस्य प्रतिपादनाच् च  
+तलवकार-[[भाष्योकार्थ|भाष्योक्तार्थ]] एव युक्तः, न तु "तथाऽन्य-प्रतिषेधात्" इति सूत्र-भाष्योक्तः ।  
+उपासनस्य तरतम-भावापन्नं फलम् इति तु राज-कुमार-नय-संप्रदाय-वादिनां [[द्रमिंडाचार्याणां|द्रमिडाचार्याणां]] श्रुत्यादि-तात्पर्य-विरुद्धत्वेनासम्मतम् इति प्राग् एव निरूपितम् ।  
+अतः ब्रह्मणः फलत्वं सर्वेषाम् उपासकानाम् अविशिष्टम् एवेति "अथातो ब्रह्म-जिज्ञासा" इत्य् अत्र ब्रह्मणः [[अविशिष्टफलवमेव|अविशिष्ट-फलत्वम् एव]] विवक्षितम् ।  
+एवं च प्राग्-उक्त-वृत्तिकार-सिद्धान्ते न [[कश्विदोषः|कश्चिद् दोषः]] ॥
+
+## "एष पन्थाः" इति श्रुति-तात्पर्यं गुरु-शिष्ययोर् अविरोधश् च
+
+"एष पन्थाः" इत्यादि-श्रुतेः भाष्ये आनन्द-तीर्थैर् इत्थम् अर्थः उक्तः —  
+
+> एष एव सदा पन्था भगवान् पुरुषोत्तमः ।  
+> नित्यं स्व-प्राप्ति-हेतुत्वात् कर्तृत्वात् [[कर्ममात्रतः|कर्म नामतः]] ॥  
+> [[ब्रह्मष|ब्रह्म च]] गुण-पूर्णत्वात् सत्यं साधु-स्वभावतः ॥
+
+इति ।  
+अत्र रत्न-माला —  
+
+> जीव-व्यतिरिक्तेश्वराभावात् तस्य चाहम् इति नित्य-सिद्धत्वात् न जिज्ञास्यत्वम् इत्य् अतो जीवस्य जिज्ञास्यत्व-व्यावर्तकं लक्षणम् उक्तम् "एतद् ब्रह्म एतत् सत्यम्" इति ।  
+> [[तद्वयाचष्टे|तद् व्याचष्टे]] "ब्रह्मेति" ।  
+> जिज्ञास्यं खलु निर्दोषम् अनन्त-गुणं विवक्षितम् ।  
+> न तस्य सदोषाल्प-गुण-[[जीवामेदो|जीवाभेदो]] वक्तुं युक्त इति भावः
+
+इति ॥
+
+"एष पन्थाः" इति ऐतरेयोपनिषद्-उपक्रम-श्रुतिः ।  
+[[वेदपूर्वभाग|वेद-पूर्व-भागे]] कर्मणां निरूपणं सर्व-संप्रतिपन्नम् ।  
+एवम् उत्तर-भागे ब्रह्म-निरूपणम् अपि सर्व-वेदान्ति-सम्मतम् ।  
+अत्र पूर्व-भागार्थान्तः-पातित्वं ब्रह्मण इति पूर्व-मीमांसकाः ।  
+तेन उपनिषद्-भागः अर्थवाद-रूपः ।  
+महा-वाक्यानाम् एव उपनिषत्सु प्राधान्येन तेषाम् एव साक्षात् ब्रह्म-तात्पर्यकत्वेनोपनिषत्त्वं, तद्-इतर-भागस्य सर्वस्याप्य् अर्थवादत्वम् एवेति विवर्ताद्वैतिनः ।  
+एतन्-मत-द्वये ऽपि भाग-द्वयस्य प्रामाण्यम् एक-रूपं न भवति ।  
+कर्म-ब्रह्मणोः परस्पर-[[सात- त्यमपि|साङ्गत्यम् अपि]] उभये नाङ्गीकुर्वन्ति  
+इति उपनिषद्-उपक्रमे भाग-द्वयस्यैक-विधं प्रामाण्यं, [[नाथवादन्वं|नार्थवादत्वं]], कर्म-ब्रह्मणोर् [[उभयोत्सङ्गतत्वंचेति|उभयोः सङ्गतत्वं चेति]] निरूपणार्थम् "एष पन्थाः" इति वाक्यं प्रवृत्तम् ।  
+एवम् अङ्गीकार एव उभयोर् एक-विध-प्रमा-विषयत्वम् "एतत् सत्यम्" इत्य् अत्र विवक्षितं सङ्गच्छते ।  
+एतद्-वाक्यस्य ब्रह्म-मात्र-परत्वे कर्म-शब्दस्य प्रसिद्धार्थ-परित्यागः ।  
+उक्त-दिशा अर्थानाम् अवश्यम् उपनिषद्-उपक्रमे [[ऽवयोधनस्यावश्यकस्य|ऽवबोधनस्यावश्यकस्य]] परित्यागः ।  
+[[एतदुपनिषत्खण्डायें|एतद्-उपनिषत्-खण्डार्थे]] अनिरुद्ध-वासुदेवादि-परत्वेन [[विवरणेश्च|विवरणे च]] नियामकाभावः ।  
+ब्रह्म-मात्रस्यात्र [[विवक्षितत्व|विवक्षितत्वे]] "एष पन्थाः कर्म ब्रह्म सत्यम्" इति [[निर्देशेनैवोपपत्ती|निर्देशेनैवोपपत्तौ]] शब्द-त्रय-वैफल्यं [[वत्यादिकमूह्यम्|चेत्यादिकम् ऊह्यम्]] ॥
+
+एतेन श्रुतिम् इमाम् अवलम्ब्य ब्रह्म-विचार-पर-प्रथम-सूत्रे कर्म-विचारानन्तर्यम् [[अथशब्दार्थे|अथ-शब्दार्थं]] वेदोत्तर-भाग-पर-सूत्र-घटकत्वेन अथ-शब्द-व्युत्पत्ति-सिद्धं परित्यज्य साधन-संपत्त्य्-आनन्तर्यार्थकत्वं, तद्-अनुसारण [[अतरशब्दस्य|अतः-शब्दस्य]] अर्थ-कल्पनं चानुपादेयम् ।  
+अतः एतच्-छ्रुत्य्-अवलम्बनेन प्राग्-उक्त-दिशा "वृत्तात् कर्माधिगमाद् अनन्तरं [[ब्रहविविदिषा|ब्रह्म-विविदिषा]]" इति वृत्तिकारोक्तार्थ एव युक्तः ॥
+
+अथ-शब्दस्यायं व्युत्पत्ति-सिद्धार्थ इति "संहितम् एतच् छारीरकं जैमिनीयेन [[षोडशलक्षणेनीत|षोडश-लक्षणेनेति]]" वृत्तिकृता निरूपितम् ।  
+अत्र "जैमिनीयेन" इत्य् अत्र जैमिनेः व्यास-शिष्यत्वेन प्रसिद्धिर् अभिप्रेता ।  
+शिष्यस्या[[प्रधनार्थोपदेष्टृत्वं|प्रधानार्थोपदेष्टृत्वं]] आचार्यस्य [[प्रधानार्थो \- पदेष्ट्रत्वं|प्रधानार्थोपदेष्टृत्वं]] च उपकोसल-विद्यायां व्यक्तम् ।  
+अतस् तद्-अनुसारेण कर्म-विचार-शास्त्रं जैमिनिना, ब्रह्म-विचार-शास्त्रं [[व्यासन|व्यासेन]] च रचितम् ।  
+[[जैमिनिव्यासयेाः|जैमिनि-व्यासयोः]] शिष्याचार्ययोः परस्पर-विरुद्धार्थाभिप्राय-कल्पनं तु न युक्तम् ।  
+लोके जनानां त्रि-वर्गे रुचि-बाहुल्येन स्व-शक्त्या झटिति फल-साधने प्रवृत्तेर् [[अनुमवसिद्धत्वाच्च|अनुभव-सिद्धत्वाच् च]] वेदार्थ-श्रद्धा-संपादनाय स्व-शक्त्यैव वेदोक्त-कर्मभिः फलं संपत्स्यत इत्य् एतावन्-मात्रं जैमिनिना कर्म-मीमांसायां निरूपितम् ।  
+अनया [[विघया|विधया]] जनानां वेदार्थ-श्रद्धा-[[संपत्यनन्तरं|संपत्त्य्-अनन्तरं]] आचार्येण महद्-अनुग्रहेण सर्व-साधन-फल-सिद्धिः एवं नित्यं निरतिशय-फल-[[सिद्धिश्वत्यादिबोधनार्थे|सिद्धिश् चेत्यादि-बोधनार्थं]] निरतिशय-महद्-वस्तु-रूप-ब्रह्म-निरूपण-पर-ब्रह्म-मीमांसा-शास्त्रं विरचितम् इति तत्त्वम् ॥[[P71]]
+
+## उपसंहारः
+
+भाष्यं यस्य निशम्य लक्ष्मण-मुनेः कौतूहलाद् भारती  
+सूत्राणाम् इदम् उत्तमं विवरणं निश्चित्य मानानुगम् ।  
+वागीशस्य निज-प्रियाय निखिलान् वेदान् प्रदातुः शुभां  
+[[मूर्ति स्वन|मूर्तिं स्वेन]] सदाऽर्चितां [[समददाग्रस्मै|समददाद् यस्मै]] स जीयान् मुनिः ॥
+
+वर-हय-वदनो ऽयं चालयन् दारुमय्या  
+सदृशम् अबलयेमं व्यास-सूत्रामृता[[न्धेः|ब्धेः]] ।  
+मथन-समुदिताम्नायान्त-सारामृते [[प्रयं|ऽग्र्यं]]  
+कणम् अकलयद् एतं सन्-मनः-प्राश-भोग्यम् ॥
+
+इति श्री-लक्ष्मी-हयग्रीव-दिव्य-पादुका-सेवक-श्रीमद्-अभिनव-रङ्गनाथ-ब्रह्मतन्त्र-परकाल-महादेशिक-कृतिषु  
+त्रय्यन्त-सारामृते  
+आदिमः कणः समाप्तः ॥
+
+## शुद्धिपत्रम्
+
+पु | प | शु  
+---|---|---  
+२ | ६ | वैलक्षण्यम्  
+८ | १२ | त्यक्तैषणः  
+९ | २ | सर्व-विज्ञान-हेतुत्वम् [[मत्राविवेश|अत्राविवेश]]  
+२२ | २ | काण्डस्य  
+२४ | ३ | वार्तिके  
+१० | १० | भवति स्वोक्तार्थस्य  
+१० | [[??]] | अतो ऽयम् अपि  
+११ | [[??]] | प्रसज्यत  
+११ | [[??]] | उपनिषदम्  
+११ | ३ | तस्यै तपो  
+११ | १७ | यत्रत्वस्य  
+१५ | [[??]] | ज्येये  
+१६ | [[??]] | एषो ऽहम्  
+३० | [[??]] | इत्याद्य्-अन्तिम  
+१७ | [[??]] | मेव च  
+२५ | ५ | ईशावास्यम्  
+१२ | २ | तात्पर्येण  
+६ | १६ | अथैषो अकार  
+३१ | [[??]] | र्थकत्वस्यैव  
+९ | [[??]] | एवम् उक्त्या  
+२४ | [[??]] | परमात्म-विभक्तत्वेन  
+
+पु | प | शु | पु | प | शु  
+---|---|---|---|---|---  
+१३ | १ | सर्व-वेदन | ३२ | [[??]] | यत् कारणम् [[अतीले|अतीत्य]]  
+२२ | [[??]] | प्रतिबन्धे ऽपि | ३३ | २७ | [[शेयब्रह्मपुर|ज्ञेय-ब्रह्म-पुर]]  
+१३ | [[??]] | समित्य् एकीकारे | ३४ | १८ | अनेन तत् सर्वम्  
+१५ | [[??]] | प्रायणात् पूर्वम् | ३५ | ४ | [[??]]  
+१४ | ३ | जीव-स्वरूप | [[??]] | [[??]] | [[??]]  
+५ | [[??]] | चिन्ता-मात्र | २० | [[??]] | दृष्टं [[तद्रुणको|तद्-गुणको]] शब्द-तात्पर्येण  
+१३ | [[??]] | ङ्गीकार-पक्षः | २२ | [[??]] | भेदो  
+२४ | [[??]] | बृहद्-भाष्ये | ३६ | १ | ब्रह्मनन्दिना  
+४ | [[??]] | परिणामा | १५ | २४ | बाधायाम्  
+१६ | १ | सास्नादीनाम् | ३० | ९ | काणाद  
+३ | [[??]] | धर्म-भेद-प्रद | १३ | [[??]] | वेदान्ताः  
+१७ | २१ | [[??]] | [[??]] | [[??]] | [[??]]  
+१८ | ९ | न तु तद् द्वितीयं पृथिव्य्-अप्सु | १८ | [[??]] | मिथ्या  
+२४ | [[??]] | [[कथंाह|कथम् आह]] | १९ | १९ | [[विजातीसंबन्ध|विजातीय-संबन्ध]]  
+३८ | ११ | प्रतिज्ञा-वाक्ये | २० | ११ | सलोकः  
+१५ | [[??]] | मृन्मयम् इत्य् अस्य | २१ | ३ | जैव-रूप  
+३९ | २७ | सुषुप्तौ न कर्म | १४ | [[??]] | त्रिसूत्र्या  
+४० | १२ | भिनिष्पद्यते | २२ | ४ | अविद्यायाम्  
+५ | [[??]] | सद्-विद्योक्तो | १५ | [[??]] | आभास-वादः  
+१६ | [[??]] | म्रियस्वेति | २७ | [[??]] | श्रुत्य्-अन्तर  
+२४ | [[??]] | यन्त्रवत् | २८ | [[??]] | रूप-शब्द-प्रयोगेण  
+३१ | [[??]] | विशेषणानर्थ | २४ | ८ | भुञ्जन्ते  
+४१ | २ | आवृत्ति | २५ | २ | वासुदेवम्  
+३ | [[??]] | "इदमोहः" इति | २३ | [[??]] | पिकः" इति  
+२१ | [[??]] | एक-बीजम् | ३७ | २ | प्राणस्याकरणत्वम्  
+४२ | १९ | नाग-वीथ्य्-अन्त | १२ | [[??]] | मुक्तामुक्ती  
+२१ | [[??]] | वाडायम् | २८ | १४ | परत्वम्  
+४३ | १ | संन्यास्याधिका | ३२ | [[??]] | परेषाम् अपि  
+६ | [[??]] | अध्यायी | २९ | ६ | प्रासाद-खट्वा  
+१६ | [[??]] | कैक-देव | २९ | [[??]] | पदार्थेषु  
+१९ | [[??]] | विद्यायां "स एनान् | ३१ | २ | रूपत्वम्  
+४४ | १३ | सार्थक्य | प्रश्न-व्याख्या | २२ | ईशनाय[[P72]]
+
+पु | प | शु | पु | प | शु  
+---|---|---|---|---|---  
+१० | [[??]] | विज्ञानस्य बाधित | ५५ | १६ | रूपत्वम् एव  
+२० | [[??]] | न्तीति | २९ | [[??]] | चितो ऽसिद्धिः  
+२२ | [[??]] | यद् ओङ्कार | ४५ | [[??]] | स-ब्राह्मणः  
+[[??]] | [[??]] | नाम्नाऽपि | ५६ | ३० | आत्मैवेदम् अग्र  
+३१ | [[??]] | तृतीयाध्याय | २० | [[??]] | यस्मात् तत् सर्व  
+४६ | १८ | विद् | [[??]] | [[??]] | भिप्रेतम्  
+४७ | २८ | नेति नेति | ६१ | [[??]] | इदम् अग्र आसीत्  
+३२ | [[??]] | प्राप्ति-प्रतिपादक-वाक्यै | ५७ | २१ | अध्यारोपापवा  
+४९ | [[??]] | अहिनियना | २९ | [[??]] | नाङ्गीकुर्वन्ति  
+[[??]] | [[??]] | उदस्मात् प्राणा | ६० | १ | स्तावकत्वासम्भ-  
+५१ | ५ | ब्रह्म-शब्द-भिन्नार्थ | ६१ | ११ | सिद्धः  
+[[??]] | [[??]] | आहान वयनी | १६ | [[??]] | शारीर-शब्दस्य  
+[[??]] | [[??]] | मुक्तिश् चेति | २४ | [[??]] | आख्यायिकात्वम्  
+५२ | [[??]] | [[मुक्तिहेतुन्नम्|मुक्ति-हेतुत्वम्]] | ६२ | ९ | अदृश्यत्वादि  
+५२ | ११ | उच्चावचेषु | ११ | [[??]] | ध्यायीत — तद्वि  
+५३ | १७ | प्राण-पु | १६ | [[??]] | नादार्थो  
+१९ | [[??]] | जाना — तमव | ६३ | ९ | सर्वत्रोपनिषत्सु  
+२९ | [[??]] | पन्ति | २० | [[??]] | महान् अज आत्मा  
+५४ | [[??]] | पर्यन्तत्वम् आप | २४ | [[??]] | ज्ञान-सुख  
+६ | [[??]] | द्वयं विवक्षितम् | ६५ | १० | [[??]]  
+६ | [[??]] | वेदन-द्वयम् | [[??]] | [[??]] | सिद्धार्थाः सर्वे ऽपि  
+
+शुद्धिपत्रं समाप्तम् ॥[[P73]]
+
+## ग्रन्थ-विवरणम्
+
+इति ... [[??]]  
+(क) श्रीमद्-अभिनव-रङ्गनाथ-ब्रह्मतन्त्र-परकाल-... [[??]]  
+(१२) (कॉलिज डेट) ... [[??]]  
+(३) पार ... विहारमा ... [[??]]  
+(१) महि ... [[??]]  
+(११) ... [[??]]  
+(२) ... [[??]]  
+(१५) ... [[??]]  
+अमुद्रिताः ... [[??]]  
+श्रीमद्-वेदान्त-देशिक-विहार-सभा-[[मुद्रासरैर्मुद्रिताः|मुद्राक्षरैर् मुद्रिताः]] ... [[??]]
+</details>
+
+<details><summary>GPT 5.6 Sol. (हिन्दी)</summary>
+
+**त्रय्यन्तसारामृतम्**
+**सम्पूर्ण हिन्दी अनुवाद**
+
+**आधार:** उपयोगकर्ता द्वारा दिया गया 77-पृष्ठीय स्कैन। अनुवाद स्कैन के वास्तविक क्रम में है। जहाँ सामने वाले/बाएँ पृष्ठ का भाग गलती से दाएँ पृष्ठ के स्कैन में आ गया है, उसे वर्तमान पृष्ठ का पाठ नहीं माना गया है। जहाँ मुद्रण, कटाव या स्कैन-दोष के कारण पाठ का पुनर्निर्माण आवश्यक हुआ है, वहाँ **[पाठ पुनर्निर्मित]** अथवा **[पाठ संदिग्ध]** लिखा गया है।
+
+**उद्धरण-नियम:** प्रत्येक संस्कृत उद्धरण पहले देवनागरी में दिया गया है और उसके तुरन्त बाद हिन्दी अनुवाद है।
+
+---
+
+**स्कैन पृष्ठ 1 — शीर्षक-पृष्ठ**
+
+> ॥ श्रीलक्ष्मीहयवदनलक्ष्मीनारायणाभ्यां नमः ॥
+>
+> श्री लक्ष्मी-हयवदन और लक्ष्मी-नारायण को नमस्कार।
+
+> श्रीमते रामानुजाय नमः ।
+>
+> श्रीमान् रामानुज को नमस्कार।
+
+> श्रीमते निगमान्तमहादेशिकाय नमः ।
+>
+> श्रीमान् निगमान्त महादेशिक [वेदान्तदेशिक] को नमस्कार।
+
+> श्रीब्रह्मतन्त्रस्वतन्त्रपरकालगुरुपरम्परायै नमः ।
+>
+> ब्रह्मतन्त्र-स्वतन्त्र परकाल गुरु-परम्परा को नमस्कार।
+
+यह श्री लक्ष्मी-हयग्रीव-दिव्यपादुका-सेवक श्रीमद् अभिनव रंगनाथ ब्रह्मतन्त्र परकाल महादेशिक की अनुग्रहपूर्वक प्रकाशित *ग्रन्थरत्नमाला* का पाँचवाँ रत्न है।
+
+> अनेकोपनिषद्दुग्धाब्धिमन्थनोद्धृतमनुपमम् ।
+>
+> अनेक उपनिषदों रूपी दुग्ध-सागर के मन्थन से निकाला गया अनुपम [अमृत]।
+
+**त्रय्यन्तसारामृतम् — वेदान्त के सार का अमृत।**
+
+श्रीमद् वेदान्तदेशिक-विहार-सभा की मुद्रा से मुद्रित। विलम्बि वर्ष के मकर-मास में, जनवरी 1959। मूल्य: 1–8 [पुरानी मुद्रा-पद्धति]।
+
+**स्कैन पृष्ठ 2 — पुनरावृत्त शीर्षक-पृष्ठ**
+
+पूर्व पृष्ठ के मंगलाचरण तथा प्रकाशन-विवरण यहाँ पुनः दिये गये हैं। ग्रन्थ को फिर से “अनेक उपनिषदों रूपी दुग्ध-सागर के मन्थन से निकला अनुपम अमृत” कहा गया है और परकाल-मठाधीश के अनुग्रह से प्रकाशित ग्रन्थरत्नमाला का पाँचवाँ रत्न बताया गया है।
+
+**स्कैन पृष्ठ 3 — चित्र**
+
+चित्र के नीचे लिखा है:
+
+> ॥ श्रीमदभिनवरङ्गनाथब्रह्मतन्त्रपरकालमहादेशिकाः ॥
+>
+> श्रीमद् अभिनव रंगनाथ ब्रह्मतन्त्र परकाल महादेशिक।
+
+---
+
+**स्कैन पृष्ठ 4**
+
+लक्ष्मी-हयवदन, लक्ष्मी-नारायण, रामानुज तथा निगमान्त महादेशिक के मंगलाचरण के बाद ग्रन्थ आरम्भ होता है।
+
+**आरम्भिक श्लोक**
+
+> व्यासो जैमिनिरप्रतीपवचसावाचार्यशिष्यौ परां
+> मीमांसां निबबन्धतुस्तदनु तां बोधायनाद्या बुधाः ।
+> व्याख्यन् ब्रह्मनयस्य लक्ष्मणमुनिर्भाष्यादि तत्र व्यधात्
+> तत्सर्वं सुहृदीचकार निगमान्तार्योदयन्तामिमे ॥ १ ॥
+>
+> व्यास और जैमिनि—जिनकी वाणी का प्रतिवाद करना कठिन है और जो आचार्य तथा शिष्य हैं—उन्होंने दो परम मीमांसाओं का सूत्रबन्ध किया। उनके पश्चात् बोधायन आदि विद्वानों ने उनका व्याख्यान किया। ब्रह्मनय का अनुसरण करते हुए लक्ष्मणमुनि [रामानुज] ने उस पर भाष्य आदि रचे और निगमान्तार्य [वेदान्तदेशिक] ने उस समस्त को सुबोध एवं सुहृद्य बनाया। ये आचार्य यहाँ प्रकाशित हों। ॥ 1 ॥
+
+> नाथाय यामुनेयं यतिपरिवृढमाम्नायचूडागुरुं तं
+> नत्वाचार्यान्समस्तानपि कलिमथनान् ब्रह्मतन्त्रस्वतन्त्रान् ।
+> वागीशस्य प्रसादाद्गुरुवरमुखतः व्याससूत्रामृताब्धेः
+> रूपं त्रय्यन्तसारामृतमिह विदुषां निःसमास्वादयन्तु ॥ २ ॥
+>
+> नाथमुनि, यामुनमुनि, यतियों के श्रेष्ठ [रामानुज], आम्नाय के चूड़ामणि गुरु [वेदान्तदेशिक], कलियुग के दोषों को मथ डालने वाले समस्त आचार्यों और ब्रह्मतन्त्र-स्वतन्त्र आचार्यों को प्रणाम करके; वागीश की कृपा और श्रेष्ठ गुरु के मुख से प्राप्त होकर, विद्वान् यहाँ व्याससूत्र रूपी अमृत-सागर के स्वरूप, इस *त्रय्यन्तसारामृत* का निरवरोध आस्वादन करें। ॥ 2 ॥
+
+ऐतरेयोपनिषद् में कहा गया है:
+
+> एष पन्था एतत्कर्म एतद्ब्रह्म एतत्सत्यम् ।
+>
+> “यह मार्ग है; यह कर्म है; यह ब्रह्म है; यही सत्य है।”
+
+सायणीय भाष्य [स्कैन के आधार पर हल्का पुनर्निर्माण] कहता है:
+
+> एषः—अतीतः आगामी चेत्युभयविधोऽपि पन्थाः पुरुषार्थस्य साधनमित्यर्थः । “अग्निमीळे” इत्याद्यतीतसन्निहितग्रन्थेन प्रतिपादितं तदेतत्कर्म; सन्निहितेनारण्यकद्वयेन उपनिषद्रूपेणोत्तरग्रन्थेन प्रतिपादितं यत्तदेतद्ब्रह्म । निरूपितमुभयमपि पुरुषार्थस्य साधनम् । तत्र कर्मशब्देन तद्विषयज्ञानपूर्वकमनुष्ठानं विवक्षितम्; ब्रह्मशब्देन च तद्विषयज्ञानमात्रम् ।
+>
+> “‘यह मार्ग’—इससे भूत और आगामी दोनों प्रकार का मार्ग अभिप्रेत है, अर्थात् पुरुषार्थ का साधन। ‘अग्निमीळे’ आदि से आरम्भ होने वाले पूर्ववर्ती ग्रन्थ में जो प्रतिपादित है, वह ‘यह कर्म’ है; और आगे के, उपनिषद्-रूप दो आरण्यकों में जो प्रतिपादित है, वह ‘यह ब्रह्म’ है। इस प्रकार दोनों को पुरुषार्थ का साधन निरूपित किया गया है। ‘कर्म’ शब्द से कर्म-विषयक ज्ञानपूर्वक किया जाने वाला अनुष्ठान अभिप्रेत है और ‘ब्रह्म’ शब्द से ब्रह्म-विषयक ज्ञानमात्र।”
+
+अतः अर्थ स्पष्ट है: वेद के पूर्वभाग का विषय कर्म है और उत्तरभाग, अर्थात् उपनिषदों का विषय ब्रह्म है।
+
+इसके बाद बृहदारण्यक-शाङ्करभाष्य की भूमिका उद्धृत होती है। उसका आशय यह है कि सम्पूर्ण वेद उन इष्ट वस्तुओं की प्राप्ति तथा अनिष्ट के परिहार के उपाय बताता है जिन्हें प्रत्यक्ष और अनुमान से नहीं जाना जा सकता। लौकिक उपाय प्रत्यक्ष-अनुमान से जाने जा सकते हैं; अतः शास्त्र की विशेष आवश्यकता परलोक, जन्मान्तर तथा दूसरे शरीर से सम्बन्ध रखने वाले स्थायी आत्मा के विषय में है। इसलिए जन्मान्तर-सम्बन्धी आत्मा तथा वहाँ इष्ट-प्राप्ति और अनिष्ट-परिहार के विशेष उपायों को बताने के लिए शास्त्र प्रवृत्त होता है।
+
+उद्धृत भाष्य आगे कहता है कि देहान्तर-सम्बन्धी आत्मा मान लेने पर कर्मकाण्ड उन विशेष उपायों को बताने के लिए आरम्भ होता है जिनसे अन्य जन्म में इष्ट प्राप्त हो और अनिष्ट टले। अग्निहोत्र आदि के द्वारा मनुष्य ‘धर्म’ नामक इष्ट-साधन संचित करता है। यह दो प्रकार का है: उच्चतर ज्ञान के बिना किया गया कर्म, जिसका फल पितृलोक आदि है; और ज्ञानपूर्वक किया गया कर्म, जिसका फल देवलोक से लेकर ब्रह्मलोक तक की प्राप्ति है।
+
+श्रुति का वचन है:
+
+> आत्मयाजी श्रेयान् देवयाजी ।
+>
+> “आत्मा का यजन करने वाला देवताओं का यजन करने वाले से श्रेष्ठ है।”
+
+एक स्मृति भी उद्धृत है [पाठ पुनर्निर्मित]:
+
+> द्विविधं कर्म वैदिकम् ...
+>
+> “वैदिक कर्म दो प्रकार का है ...”
+
+आनन्दगिरि-टीका में कहा गया है:
+
+> प्रवृत्तं च निवृत्तं च द्विविधं वैदिकं कर्म । इहामुत्र वा काम्यं प्रवृत्तं कर्म कीर्त्यते । निष्कामं ज्ञानपूर्वं तु निवृत्तमभिधीयते ॥
+>
+> “वैदिक कर्म दो प्रकार का है—प्रवृत्त और निवृत्त। इस लोक अथवा परलोक के फल की इच्छा से किया गया कर्म ‘प्रवृत्त’ कहलाता है; निष्काम और ज्ञानपूर्वक किया गया कर्म ‘निवृत्त’ कहा जाता है।”
+
+**स्कैन पृष्ठ 5**
+
+बृहदारण्यक-शाङ्करभाष्य से आगे उद्धरण दिया गया है:
+
+> एवं ब्रह्मादिस्थावरान्ताः स्वाभाविकाविद्यादिदोषवतः धर्माधर्मसाधनकृता संसारगतिः नामरूपकर्माश्रया । स एष बीजाङ्कुरवदविद्याकृतः संसारः आत्मनि क्रियाकारकफलाध्यारोपलक्षणः अनादिरनन्तोऽनर्थ इत्येतस्माद्विरक्तस्याविद्यानिवृत्तये तद्विपरीतब्रह्मविद्याप्रतिपत्त्यर्थोपनिषदारभ्यते ।
+>
+> “इस प्रकार ब्रह्मा से लेकर स्थावर पर्यन्त, स्वाभाविक अविद्या आदि दोषों से युक्त जीवों की संसार-गति धर्म-अधर्मरूपी साधनों से उत्पन्न और नाम, रूप तथा कर्म पर आश्रित है। बीज-अंकुर के समान अविद्या से उत्पन्न यह संसार आत्मा में क्रिया, कर्ता और फल के अध्यारोप-रूप है, अनादि-अनन्त और अनर्थस्वरूप है। इससे विरक्त पुरुष की अविद्या-निवृत्ति के लिए उसके विपरीत ब्रह्मविद्या की प्राप्ति कराने हेतु उपनिषद् आरम्भ होती है।”
+
+लेखक कहता है कि इस भाष्य के परीक्षण से स्पष्ट होता है कि शङ्कर भी ऐतरेय के “यह मार्ग है, यह कर्म है, यह ब्रह्म है” वाक्य में कर्म और ब्रह्म को क्रमशः वेद के पूर्वभाग और उत्तरभाग का प्रतिपाद्य मानते हैं।
+
+अन्तिम पद पर:
+
+> एतत्सत्यम् ।
+>
+> “यही सत्य है।”
+
+सायण कहते हैं:
+
+> अतीतानागतग्रन्थस्थयोः कर्मब्रह्मणोरुभयोः पुरुषार्थहेतुत्वे कुतः काण्डभेदः? इत्याशङ्क्य वैलक्षण्यविषयमदर्शयत् । यदेतदुत्तरकाण्डप्रतिपाद्यं ब्रह्म तदेतत् सत्यम्, अबाध्यम् ।
+>
+> “यदि पूर्वग्रन्थस्थ कर्म और उत्तरग्रन्थस्थ ब्रह्म—दोनों ही पुरुषार्थ के हेतु हैं तो काण्डभेद क्यों है? इस शंका पर उनका भेद बताया गया: उत्तरकाण्ड में प्रतिपादित ब्रह्म ही यहाँ ‘सत्य’, अर्थात् अबाधित है।”
+
+लेखक कहता है कि मूल भेद शङ्कराचार्य के यहाँ भी स्वीकार किया गया है। जब संसार को क्रिया, कर्ता और फल के अध्यारोप-रूप कहा जाता है, तब पूर्वभाग में धर्म-अधर्म से कहा गया फल अध्यारोप के क्षेत्र में रखा जाता है, जबकि उपनिषद् आत्मज्ञान का प्रतिपादन करती है।
+
+ऐतरेयभाष्य के प्रसङ्ग में उद्धरण आता है:
+
+> विद्यां चाविद्यां च ...
+>
+> “विद्या और अविद्या ...”
+
+तर्क यह है कि एक ही पुरुष में एक ही अधिकरण पर विद्या और अविद्या साथ नहीं रह सकतीं, जैसे शुक्ति का यथार्थ ज्ञान होने पर उसी में रजत-बुद्धि नहीं रह सकती। कठश्रुति कहती है:
+
+> दूरमेते विपरीते विषूची अविद्या या च विद्या ।
+>
+> “ये दोनों बहुत दूर, परस्पर विपरीत और भिन्न दिशाओं में जाने वाली हैं—अविद्या और जिसे विद्या कहते हैं।”
+
+अतः विद्या होने पर अविद्या नहीं रह सकती। फिर भी तप, गुरु-उपासना आदि को विद्या-उत्पत्ति के साधन कहा जाता है। कर्म को ‘अविद्या’ उस अर्थ में कहा जाता है कि वह मोक्षद ज्ञान के उदय से पूर्व की अवस्था से सम्बन्धित है। उसी के द्वारा ज्ञान उत्पन्न करके निष्काम साधक ब्रह्मविद्या से मृत्यु को पार करता है।
+
+श्वेताश्वतर का वचन उद्धृत है:
+
+> अत्याश्रमिभ्यः परमं पवित्रं प्रोवाच सम्यगृषिसङ्घजुष्टम् ।
+>
+> “उन्होंने आश्रम-सीमाओं से परे साधकों को वह परम पवित्र तत्त्व उपदिष्ट किया जिसे ऋषिसंघ ने यथार्थ रूप से सेवन किया है।”
+
+कैवल्यश्रुति कहती है:
+
+> न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः ।
+>
+> “न कर्म से, न सन्तान से, न धन से; केवल त्याग से कुछ जन अमृतत्व को प्राप्त हुए।”
+
+तैत्तिरीयभाष्य के अनुसार अविद्या, काम और कर्म रूप कारणों की निवृत्ति पर अपने स्वभाव में स्थित होना ही मोक्ष है; आत्मा स्वयं ब्रह्म है और ऐसी विद्या से अविद्या मिटती है। अतः उपनिषद् ब्रह्मविद्या के लिए आरम्भ होती है। ‘उपनिषद्’ शब्द विद्या का वाचक है क्योंकि वह उसके सेवकों के जन्म-जरा आदि बन्धनों को नष्ट करती है, अथवा उन्हें ब्रह्म के समीप ले जाती है, अथवा उसमें परम श्रेय स्थित है।
+
+अब लेखक कहता है कि बृहदारण्यक के प्राचीन व्याख्याकार भर्तृप्रपञ्च—जो सविशेष-ब्रह्म-परिणामाद्वैत के प्रतिपादक माने जाते हैं—इस अर्थ से सहमत नहीं हैं। सुरेश्वराचार्य के वार्तिक में उनके मत का उल्लेख करते हुए कुछ पद्य उद्धृत हैं। उनका आशय यह है:
+
+> एवं द्वैतस्य सत्यत्वे कर्मकाण्डस्य मानता । अनन्तपुरुषार्थाप्तिरिष्यते कर्मकाण्डतः ॥
+>
+> “यदि इस प्रकार द्वैत सत्य है तो कर्मकाण्ड की प्रमाणता बनी रहती है और कर्मकाण्ड से उच्च पुरुषार्थों की प्राप्ति स्वीकार की जा सकती है।”
+
+> यदाहुः कल्पितं द्वैतमद्वैतं परमार्थतः । उत्सीदेत् कर्मकाण्डस्य प्रामाण्यं विषयात् ॥
+>
+> “यदि कहा जाए कि द्वैत कल्पित है और अद्वैत ही परमार्थ है, तो विषय के लोप से कर्मकाण्ड की प्रमाणता नष्ट हो जाएगी।”
+
+> एकदेशस्य चामानत्वे वेदस्याप्यप्रमाणता । सर्वनाशो भवेदेवं ... ॥
+>
+> “यदि वेद का एक भाग अप्रमाण ठहराया गया, तो वेद की ही प्रमाणता नष्ट होगी; इस प्रकार सर्वनाश हो जाएगा ...”
+
+> पारमार्थ्यं क्वचिच्छास्त्रे क्वचिच्चाप्यनृतात्मताम् । विदधन्मानतां जह्यात् परस्परविरोधतः ॥
+>
+> “जो शास्त्र कहीं परमार्थता और कहीं असत्यता स्थापित करे, वह परस्पर-विरोध के कारण अपनी प्रमाणता खो देगा।”
+
+इसलिए भर्तृप्रपञ्च कर्म और ब्रह्म दोनों की सत्यता स्वीकार करते हैं। इस प्रसङ्ग में लेखक भास्कर और यादवप्रकाश को भी सविशेष-परिणामात्मक अद्वैत के अन्तर्गत रखता है।
+
+ऐतरेय का प्रारम्भिक वचन है:
+
+> आत्मा वा इदमेक एवाग्र आसीत् ।
+>
+> “सृष्टि से पहले यह केवल आत्मा ही था।”
+
+शाङ्करभाष्य में यह आपत्ति उठती है कि यदि नाम-रूप-व्याकरण से पहले जगत् आत्मा ही था, तो अब भी वह वही आत्मा क्यों न माना जाए? उत्तर दिया जाता है कि भेद है। पहले अव्याकृत नाम-रूप वाला जगत् केवल ‘आत्मा’ इस एक शब्द और एक प्रत्यय से ग्रहण होता था; अब नाम-रूप के व्याकरण के कारण अनेक शब्दों और प्रत्ययों का विषय है। उपमा जल और फेन की है: फेन के पृथक् होने से पूर्व ‘जल’ ही एक शब्द-प्रत्यय था; फेन के प्रकट होने पर ‘जल’ और ‘फेन’ दो नाम-रूप दिखाई देते हैं। लेखक टिप्पणी करता है कि यह भाष्यांश स्वयं भर्तृप्रपञ्च के विचार से साम्य रखने वाली दिशा प्रदर्शित करता है।
+
+**स्कैन पृष्ठ 6**
+
+जल-फेन की उपमा का विचार आगे चलता है। ऐतरेयभाष्य में कहा गया है कि लोकों का उपादान-कारण होने पर भी आत्मा के विषय में “उसने लोकों की सृष्टि की” कहना उचित है। जैसे जल फेन आदि का उपादान-कारण है और फिर भी ‘जल’ ही कहलाता है, वैसे ही नाम-रूपात्मक जगत् का उपादानभूत आत्मा समस्त लोकों को रचता है। लेखक कहता है कि यहाँ भी वही पूर्वोक्त अर्थ स्वीकार किया गया है।
+
+आगे एक बुद्धिमान मायावी अथवा सर्वशक्तिमान अधिपति की उपमा से ईश्वर की जगत्-सृष्टि समझाई जाती है: वह आश्चर्यजनक रूपों को प्रकट और नियोजित कर सकता है, पर उनसे सीमित नहीं हो जाता। अतः कारण-कार्य-अभेद पर आधारित वे स्थूल आपत्तियाँ नहीं उठतीं जो प्रतिपक्षी सिद्धान्त प्रस्तुत करते हैं। लेखक का आग्रह है कि उपनिषदों में ब्रह्म का उपादान-कारणत्व वास्तविक ब्रह्म और वास्तविक जगत् के अनुरूप समझा जाए, न कि किसी सर्वथा निर्विशेष अधिष्ठान पर मिथ्या-विवर्त के रूप में। **[इस अनुच्छेद में स्कैन के कुछ शब्द क्षतिग्रस्त हैं; अर्थ व्याकरणिक और दार्शनिक क्रम के अनुसार दिया गया है।]**
+
+फिर ‘उपनिषद्’ शब्द पर वचन है:
+
+> उपनिषदं भो ब्रूहि । उक्ता त उपनिषत् । ब्राह्मीं वाव त उपनिषदमब्रूम ।
+>
+> “भगवन्, मुझे उपनिषद् बताइये।” — “तुम्हें उपनिषद् कही जा चुकी; वास्तव में मैंने तुम्हें ब्रह्म-विषयक उपनिषद् कही है।”
+
+तैत्तिरीय-व्याख्या से इसका सम्बन्ध बताया जाता है कि ‘उपनिषद्’ देहधारी अवस्था के क्लेश—जन्म, जरा, मृत्यु आदि—का विनाश करती है। पाठ में:
+
+> अपहत्य पाप्मानम् ...
+>
+> “पाप को दूर करके ...”
+
+इससे कर्मजन्य कारणों की निवृत्ति भी अभिप्रेत है। एक अन्य वचन है:
+
+> विद्यया विन्दतेऽमृतम् ।
+>
+> “विद्या से अमृतत्व प्राप्त होता है।”
+
+ऐतरेय में भी कहा है:
+
+> स एतद्विद्वानस्माच्छरीरभेदादूर्ध्वं उत्क्रम्यामुष्मिन् स्वर्गे लोके सर्वान् कामानाप्त्वाऽमृतः समभवत् समभवत् ।
+>
+> “इसका ज्ञाता इस शरीर के भेद के बाद ऊपर उठकर उस स्वर्गलोक में सभी काम्य वस्तुओं को प्राप्त कर अमृत हो गया—अमृत हो गया।”
+
+“अमृत हो गया” की पुनरुक्ति फल पर बल देती है। लेखक का आशय है कि उच्चतर ब्रह्मविद्या का अन्तिम मोक्ष केवल सामान्य स्वर्ग-फल नहीं है; इन वाक्यों को ब्रह्मविद्या और परमेश्वर-प्रसाद की चरम शिक्षा के अनुरूप समझना होगा।
+
+मुण्डकोपनिषद् का उपसंहार है:
+
+> परात्परं पुरुषमुपैति दिव्यम् ।
+>
+> “वह पर से भी पर दिव्य पुरुष को प्राप्त होता है।”
+
+और उसके आरम्भ का लक्ष्य है:
+
+> यथा तदक्षरमधिगम्यते ।
+>
+> “उस अक्षर को किस प्रकार प्राप्त किया जाता है।”
+
+यहाँ ‘पुरुष’ परमपुरुष है, कोई निरपेक्ष निर्गुण अवशेष नहीं। बृहदारण्यक और परम्परागत व्याख्या से भी ‘पुरुष’ शब्द का देह-रूपी पुरों में स्थित चेतन तथा सर्वोच्च प्रयोग में परम अन्तर्यामी पुरुष होना बताया जाता है।
+
+तैत्तिरीय व्याख्या के अनुसार ‘उपनिषद्’ के दो कार्य हैं: बन्धन का नाश करना और साधक को ब्रह्म के समीप/ब्रह्म-प्राप्ति तक ले जाना। लेखक कहता है कि दोनों अर्थ स्वयं उपनिषद्-वाक्यों से सिद्ध हैं।
+
+जीव का शरीर-संबन्ध कर्ममूलक है। श्वेताश्वतर का वचन [पाठ पुनर्निर्मित] है:
+
+> प्राणाधिपः संचरति स्वकर्मभिः ... न स्त्री न पुमान् न चैवायं नपुंसकः । यद्यच्छरीरमादत्ते तेन तेन स युज्यते ॥
+>
+> “प्राणों का अधिपति अपने कर्मों के अनुसार गमन करता है ... वह न स्त्री है, न पुरुष, न नपुंसक; जो-जो शरीर वह ग्रहण करता है, उसी-उसी से संयुक्त हो जाता है।”
+
+छान्दोग्य का वचन भी संकेतित है:
+
+> येऽह रमणीयचरणाः ... रमणीयां योनिमापद्येरन् ।
+>
+> “जो यहाँ रमणीय आचरण वाले हैं ... वे रमणीय योनि को प्राप्त हों।”
+
+अतः देह-सम्बन्ध कर्ममूलक है; और इसी सिद्धान्त से कर्मक्षय पर देहबन्धन की निवृत्ति समझी जाती है।
+
+**स्कैन पृष्ठ 7**
+
+ब्रह्मसूत्र-भाष्य के प्रसङ्ग से कहा गया है कि ‘रमणीयचरण’ और ‘कपूयचरण’ का अर्थ प्रशस्त और निन्दित कर्म है। छान्दोग्य कहता है:
+
+> न ह वै सशरीरस्य सतः प्रियाप्रिययोरपहतिरस्ति; अशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतः ।
+>
+> “जब तक जीव शरीरयुक्त है तब तक प्रिय-अप्रिय की निवृत्ति नहीं होती; किन्तु अशरीर होने पर प्रिय-अप्रिय उसे स्पर्श नहीं करते।”
+
+क्योंकि शरीर-सम्बन्ध कर्ममूलक है, इसलिए अशरीरता उस कर्म के क्षय से सम्बन्धित है जो शरीर का कारण है। इसी प्रकार:
+
+> एष संप्रसादोऽस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसंपद्य स्वेन रूपेणाभिनिष्पद्यते ।
+>
+> “यह सम्प्रसाद इस शरीर से उठकर परम ज्योति को प्राप्त होता है और अपने ही स्वरूप में अभिव्यक्त होता है।”
+
+यह मुक्ति भी कर्मजनित देहबन्धन से निवृत्ति के रूप में समझी जाती है। ‘उत्तम पुरुष’ का अर्थ वही परमपुरुष है।
+
+एक और श्रुति उद्धृत है:
+
+> विज्ञानमानन्दं ब्रह्म ... रातिर्दातुः परायणं तिष्ठमानस्य तद्विदः ।
+>
+> “ब्रह्म विज्ञान और आनन्द है ... वह दाता और उसमें स्थित ज्ञाता का परम आश्रय है।”
+
+लेखक का तर्क है कि ऐसे वाक्यों का स्वाभाविक अर्थ तभी सुरक्षित रहता है जब कर्म और ब्रह्म दोनों की वास्तविकता स्वीकार की जाए।
+
+केनोपनिषद् के अन्त में कहा है:
+
+> ब्राह्मीं वाव त उपनिषदमब्रूम । तस्यै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि सत्यमायतनम् ।
+>
+> “मैंने तुम्हें ब्रह्म-विषयक उपनिषद् कही है। उसकी प्रतिष्ठा तप, दम और कर्म हैं; वेद और उनके सभी अङ्ग [उसके आधार हैं]; सत्य उसका आयतन है।”
+
+यद्यपि सीधा प्रश्न ब्रह्मविद्या के विषय में है, उत्तर तुरन्त तप, दम और कर्म को उसकी प्रतिष्ठा बताता है। अतः लेखक ऐसा अर्थ अस्वीकार करता है जिसमें उनका ज्ञान से कोई वास्तविक सम्बन्ध न बचे। हाँ, उनका कार्य योग्यता के अनुसार विभक्त है: वेद-वेदाङ्ग ज्ञेय अर्थ का प्रकाश करते हैं, जबकि तप, दम, कर्म आदि अन्तःकरण को शुद्ध और ज्ञाता को योग्य बनाते हैं।
+
+कर्मकाण्ड से उपमा दी जाती है: एक सूक्तवाक में अनेक देवताओं के नाम हो सकते हैं, पर विनियोग उस याग में वास्तव में सम्बद्ध देवता के अनुसार होता है। उसी प्रकार केनोपनिषद्-अन्त में साथ पढ़े गये पदों का प्रयोजन यथायोग्य बाँटना चाहिए। सभी को एक ही तकनीकी अर्थ में ‘अङ्ग’ मानना आवश्यक नहीं, फिर भी ब्रह्मविद्या से उनका सहकारी सम्बन्ध वास्तविक है।
+
+केन के वचन हैं:
+
+> यद्वाचाऽनभ्युदितं ...
+>
+> “जिसे वाणी अभिव्यक्त नहीं करती ...”
+
+और:
+
+> नाहं मन्ये सुवेदेति ...
+>
+> “मैं ऐसा नहीं मानता कि ‘मैं उसे भली प्रकार जानता हूँ’ ...”
+
+लेखक के अनुसार इनका अर्थ यह है कि ब्रह्म किसी सीमित गुणयुक्त सामान्य विषय की तरह ग्रहण नहीं होता; इनसे सर्वथा निर्विशेष ब्रह्म सिद्ध नहीं होता। फिर फलवाक्य है:
+
+> अपहत्य पाप्मानमनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति ।
+>
+> “पाप को दूर कर वह अनन्त, श्रेष्ठ स्वर्गलोक में प्रतिष्ठित होता है।”
+
+यह ज्ञान का सकारात्मक फल स्पष्ट करता है।
+
+फिर उद्धरण है:
+
+> तमेतं वेदानुवचनेन ...
+>
+> “इस आत्मा को ब्राह्मण वेदानुवचन/वेदाध्ययन द्वारा जानना चाहते हैं ...”
+
+व्याख्या कहती है कि यज्ञ आदि के साथ पाठ होने से वेदानुवचन भी चित्तशुद्धि-साधनों के प्रसङ्ग में है। कर्म विशुद्धि का कारण हैं; कर्म से शुद्ध अन्तःकरण वाले पुरुष बिना अवरोध आत्मा को जान सकने योग्य होते हैं। आथर्वण वचन है:
+
+> ततस्तु तं पश्यति निष्कलं ध्यायमानः ।
+>
+> “तब ध्यान करता हुआ वह निष्कल [दोषरहित/अविभक्त] तत्त्व को देखता है।”
+
+स्मृति कहती है:
+
+> ज्ञानमुत्पद्यते पुंसां क्षयात्पापस्य कर्मणः ।
+>
+> “कर्म से पापक्षय होने पर पुरुषों में ज्ञान उत्पन्न होता है।”
+
+इसलिए फलत्यागपूर्वक किया गया नित्यकर्म ज्ञानोत्पत्ति के द्वार से मोक्षसाधन बनता है। इस प्रकार कर्मकाण्ड भी उच्चतर उपदेश के साथ एकवाक्यता रखता है। तैत्तिरीयभाष्य में:
+
+> वेदमनूच्य ...
+>
+> “वेद का अध्ययन करके ...”
+
+पर भी यही सम्बन्ध बताया गया है।
+
+लेखक पुनः ऐतरेयवाक्य पर लौटता है:
+
+> एष पन्था एतत्कर्म एतद्ब्रह्म एतत्सत्यम् ।
+>
+> “यह मार्ग है; यह कर्म है; यह ब्रह्म है; यही सत्य है।”
+
+चौथा ‘एतत्’ कर्म और ब्रह्म दोनों को उनके-अपने प्रकार से पुरुषार्थ-साधन के रूप में ग्रहण करता है। उसे केवल ब्रह्म तक सीमित करने पर वाक्य का विन्यास अस्वाभाविक हो जाएगा। पहले ही कर्म और ब्रह्म दोनों का पुरुषार्थ से वास्तविक सम्बन्ध कहा गया है। जो मत कर्म को निम्न और अन्ततः मिथ्या सत्ता में रखता है, लेखक के अनुसार वह इस वाक्य का सहज अर्थ नहीं बचा सकता। इसलिए उपनिषद् का उपक्रम ऐसा अर्थ स्वीकार नहीं करता जिसमें पूर्ववेद की प्रमाणता अन्ततः नष्ट हो जाए।
+
+**स्कैन पृष्ठ 8**
+
+**अद्वैत के भेद और “यत्र हि द्वैतमिव भवति” का विचार**
+
+लेखक अब द्वैत, द्वैताद्वैत, निर्विशेषाद्वैत और सविशेषाद्वैत आदि मतों का भेद करता है।
+
+भर्तृप्रपञ्च से सम्बद्ध परिणामाद्वैत में बृहदारण्यक का वचन प्रधान है:
+
+> यत्र हि द्वैतमिव भवति ...
+>
+> “जहाँ मानो द्वैत होता है ...”
+
+सुरेश्वरवार्तिक भी इस श्रुति को उस मत का मूल बताता है। उस व्याख्या में आश्रित भेद के साथ वास्तविक अनेकता मानी जाती है, न कि सम्पूर्ण अनेकता की सर्वथा मिथ्यात्वता।
+
+शाङ्करभाष्य नाम-रूप के अप्रकट होने की अवस्था का वर्णन करके कहता है:
+
+> न तु परमार्थतः आत्मव्यतिरेकेणास्ति किंचित् ।
+>
+> “परमार्थतः आत्मा से पृथक् कुछ भी नहीं है।”
+
+लेखक कहता है कि इसी से अद्वैती:
+
+> सर्वमात्मैवाभूत् ।
+>
+> “सब आत्मा ही हो गया।”
+
+में कठोर तादात्म्य पढ़ता है। इसी प्रकार:
+
+> एकमेवाद्वितीयम् ।
+>
+> “एकमेव, अद्वितीय।”
+
+का अर्थ भी किया जाता है। किन्तु ईशावास्योपनिषद् कहती है:
+
+> यस्मिन् सर्वाणि भूतान्यात्मैवाभूद्विजानतः । तत्र को मोहः कः शोक एकत्वमनुपश्यतः ॥
+>
+> “जिस ज्ञानी के लिए सब भूत आत्मा हो गये, उस एकत्वदर्शी को मोह कहाँ, शोक कहाँ?”
+
+इसे उससे पूर्व के वचन के साथ पढ़ना चाहिए:
+
+> यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति । सर्वभूतेषु चात्मानं ततो न विजुगुप्सते ॥
+>
+> “जो सभी भूतों को आत्मा में और आत्मा को सभी भूतों में देखता है, वह किसी से घृणा नहीं करता।”
+
+एक अन्य श्रुति [पाठ पुनर्निर्मित] से तुलना है:
+
+> सर्वभूताधिवासं च यद्भूतेषु वसत्यपि । सर्वानुग्राहकत्वेन तदस्म्यहं वासुदेवः ।
+>
+> “जो सभी भूतों का अधिवास है, सभी भूतों में रहता है और सबको धारण करता है—वही मैं वासुदेव हूँ।”
+
+नारायण-वचन है:
+
+> व्याप्य नारायणः स्थितः ।
+>
+> “नारायण सबको व्याप्त करके स्थित हैं।”
+
+अतः “आत्मा हो जाना” वास्तविक भेदों का विनाश नहीं, बल्कि सर्वव्यापक अन्तर्यामित्व, व्याप्ति और नियमन पर आधारित एकत्व है।
+
+उपनिषद् आरम्भ करती है:
+
+> ईशावास्यमिदं सर्वम् ...
+>
+> “यह सब ईश्वर से आवासित/आच्छादित है ...”
+
+लेखक *वास* धातु में निवास, आवरण और व्याप्ति का अर्थ ग्रहण करता है। *आत्मन्* शब्द को भी व्यापकता से जोड़ा जाता है। ब्रह्मसूत्र 3.2.36 आदि चर्चाओं में अद्वैताचार्यों द्वारा भी आत्मशब्द और व्याप्ति का सम्बन्ध स्वीकार किया गया है। गीता के वचन हैं:
+
+> सर्वस्य चाहं हृदि सन्निविष्टः ।
+>
+> “मैं सबके हृदय में स्थित हूँ।”
+
+> ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति ।
+>
+> “हे अर्जुन, ईश्वर सभी भूतों के हृदय-प्रदेश में स्थित हैं।”
+
+> सर्वं समाप्नोषि ततोऽसि सर्वः ।
+>
+> “तुम सबको व्याप्त करते हो, इसलिए तुम सर्व हो।”
+
+श्रुति भी कहती है:
+
+> अन्तःप्रविष्टः शास्ता जनानां सर्वात्मा ।
+>
+> “भीतर प्रविष्ट होकर वह जनों का शासक और सर्वात्मा है।”
+
+इसलिए ईशावास्य का एकत्व उस एक अन्तर्यामी में सबका एकत्व है जो भीतर प्रविष्ट होकर सबको व्याप्त और नियन्त्रित करता है; यह ज्ञाता, ज्ञेय, ईश्वर और जगत् के भेदों को मिथ्या बताने वाला वचन नहीं है।
+
+शाङ्करभाष्य में “सब भूतों को आत्मा में देखना” का अर्थ “आत्मा से पृथक् कुछ न देखना” करने पर लेखक आपत्ति करता है, क्योंकि उपनिषद् का आरम्भ ही ईश्वर की व्याप्ति और अधिवास से हुआ है। इसलिए *ईशावास्यम्* में नियमन और व्याप्ति दोनों अभिप्रेत हैं।
+
+मोक्षधर्म का वचन है:
+
+> छादयामि जगत्सर्वं भूत्वा सूर्यांशुभिः । सर्वभूताधिवासश्च वासुदेवस्ततः स्मृतः ॥
+>
+> “सूर्य-किरणों के रूप में होकर मैं सम्पूर्ण जगत् को आच्छादित/व्याप्त करता हूँ; और सभी भूतों का अधिवास होने से मैं वासुदेव कहलाता हूँ।”
+
+इस प्रकार वासुदेव नाम का अर्थ सब भूतों में निवास और सम्पूर्ण जगत् की व्याप्ति से बताया गया है। पृष्ठ इसी सर्वव्यापक अन्तर्यामित्व की व्याख्या को आगे बढ़ाते हुए समाप्त होता है।
+
+**स्कैन पृष्ठ 9**
+
+वासुदेव को सभी भूतों में निवास करने वाला और सबको व्याप्त करने वाला बताने की पूर्वोक्त व्याख्या को आगे आगमिक और उपनिषदिक वचनों से पुष्ट किया जाता है। अहिर्बुध्न्यसंहिता से उद्धरण है [प्रथम भाग के कुछ अक्षर धुँधले हैं]:
+
+> एवं आच्छादिते तेन विश्वं तन्मयमेव तत् ।
+>
+> “उससे इस प्रकार आच्छादित/व्याप्त होने पर विश्व पूर्णतः उसी से व्याप्त हो जाता है।”
+
+सर्वव्यापकता के लिए श्रुति है:
+
+> सर्वव्यापिनमात्मानम् ...
+>
+> “उस सर्वव्यापी आत्मा को ...”
+
+फिर तिल में तेल और दूध/दधि में घृत की प्रसिद्ध उपमा आती है:
+
+> तिलेषु तैलं दधनीव सर्पिरापः स्रोतःस्वरणीषु चाग्निः । एवमात्माऽऽत्मनि गृह्यतेऽसौ ...
+>
+> “जैसे तिलों में तेल, दधि/दूध में घृत, धाराओं में जल और अरणियों में अग्नि है, वैसे वह आत्मा आत्मा के भीतर ग्रहण किया जाता है।”
+
+एक सम्बद्ध पद्य है:
+
+> घृतमिव पयसि निगूढं भूते भूते च वसति विज्ञानम् । सततं मन्थयितव्यं मनसा मन्थानदण्डेन ॥
+>
+> “जैसे दूध में घृत छिपा रहता है, वैसे प्रत्येक भूत में विज्ञान निवास करता है; मनरूपी मन्थन-दण्ड से उसे निरन्तर मथा जाना चाहिए।”
+
+लेखक कहता है कि ये दृष्टान्त वासुदेव की सर्वव्याप्ति को स्पष्ट करते हैं। अरणियों में छिपी अग्नि का दृष्टान्त भी अहिर्बुध्न्य-परम्परा में इसी भाव से प्रयुक्त होता है। जब ये सभी उपमाएँ वासुदेव पर लागू की जाती हैं, तो वे विश्व के भीतर उनकी वास्तविक उपस्थिति और व्याप्ति बताती हैं।
+
+ईशावास्य के अर्थ को इस वचन से जोड़ा जाता है:
+
+> तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः ।
+>
+> “वह इस सबके भीतर है और इस सबके बाहर भी है।”
+
+और:
+
+> अन्तःप्रविष्टः शास्ता जनानां सर्वात्मा ।
+>
+> “भीतर प्रविष्ट होकर वह जनों का शासक और सर्वात्मा है।”
+
+अतः “सभी भूत आत्मा हैं” का समानाधिकरण पूर्ण संख्यात्मक अभेद नहीं, बल्कि अनेक वस्तुओं का एक अन्तर्यामी नियन्ता के साथ सम्बन्ध है। ईश्वर की अन्तर्व्याप्ति और नियन्तृत्व ही इस प्रकार के समानाधिकरण का आधार हैं।
+
+श्वेताश्वतर से उद्धरण है:
+
+> ईशोऽस्य जगतो नित्यमेव नान्यो हेतुर्विद्यते ईशनाय ।
+>
+> “इस जगत् का वही नित्य ईश्वर है; इसके शासन का कोई दूसरा कारण नहीं है।”
+
+जब ईश्वर को जगत् का वास्तविक नियन्ता सिद्ध किया जा चुका है, तब ईश्वर-जीव अथवा व्यापक-व्याप्य का सम्बन्ध स्वयं अविद्यामात्र है—इस मत के लिए स्थान नहीं बचता।
+
+नृसिंहोत्तरतापनीय से [क्षत पाठ का पुनर्निर्माण]:
+
+> अयमेष आकार आत्मतमायः ... एष ह वै साक्षी एष ईश्वरः ... इदं सर्वं यदयमात्मा ... एष एव अज्ञेयं सर्वव्याप्ततमः ।
+>
+> “यह आत्मा, इस स्वरूप वाला, अन्तरतम है ... यही साक्षी है, यही ईश्वर है ... यह सब वही आत्मा है ... वही दुर्ज्ञेय और सर्वाधिक सर्वव्यापी है।”
+
+लेखक *आत्मन्* शब्द को परम्परागत “जो प्राप्त/व्याप्त करता है” और “जो ग्रहण/धारण करता है” जैसी व्युत्पत्तियों के अनुसार लेता है। इसलिए आत्मशब्द व्याप्ति और धारण बताता है, न कि सभी भेदों का लोप। उसी उपनिषद् में आगे आत्मा को ब्रह्म, सर्वान्तरात्मा और समस्त का आधार कहा गया है। अतः ‘अद्वय’ का अर्थ है कि उसके धारण और नियमन से बाहर कुछ स्वतन्त्र नहीं है; यह नहीं कि सारी अनेकता कल्पना है।
+
+इसी कारण इस प्रकार के वचन:
+
+> नात्र काचन भिदाऽस्ति ... मृत्योः स मृत्युमाप्नोति य इह नानेव पश्यति ।
+>
+> “यहाँ कोई [स्वतन्त्र] भेद नहीं है ... जो यहाँ मानो पृथक्-पृथक् सत्ता देखता है वह मृत्यु से मृत्यु को जाता है।”
+
+सभी वास्तविक भेदों का निषेध नहीं करते, बल्कि स्वतन्त्र, स्वाधीन पृथक्त्व का निषेध करते हैं। जब व्याप्ति और धारण पहले ही सिद्ध हैं, तो भेदनिषेध को उसी के अनुकूल पढ़ना चाहिए।
+
+अतः:
+
+> यस्मिन् सर्वाणि भूतान्यात्मैवाभूद्विजानतः ।
+>
+> “जिस ज्ञानी के लिए सभी भूत आत्मा हो गये ...”
+
+में वही पूर्वोक्त एकत्व अभिप्रेत है। इसी सिद्धान्त से:
+
+> योऽसावसौ पुरुषः सोऽहमस्मि ।
+>
+> “वह जो वहाँ पुरुष है—वह मैं हूँ।”
+
+का समानाधिकरण भी जीव और अन्तर्यामी के सम्बन्ध से समझना चाहिए, जीव और ब्रह्म की संख्यात्मक एकता से नहीं। लेखक कहता है कि इसका विस्तार आगे होगा।
+
+अन्त में ईशावास्य का वचन है:
+
+> याथातथ्यतोऽर्थान् व्यदधाच्छाश्वतीभ्यः समाभ्यः ।
+>
+> “उसने पदार्थों को उनके यथार्थ स्वरूप के अनुसार सनातन काल के लिए व्यवस्थित किया।”
+
+लेखक इसे जगत् की सत्यता का प्रत्यक्ष प्रतिपादन मानता है। अतः जहाँ कारण-कार्य का समानाधिकरण है, वहाँ भी उसका अर्थ वास्तविक कारण-कार्य-सम्बन्ध के अनुकूल होना चाहिए।
+
+**स्कैन पृष्ठ 10**
+
+**“याथातथ्यतः” और सृष्ट पदार्थों की सत्यता**
+
+लेखक इस वचन का विश्लेषण करता है:
+
+> याथातथ्यतोऽर्थान् व्यदधाच्छाश्वतीभ्यः समाभ्यः ।
+>
+> “उसने पदार्थों को उनके यथार्थ स्वरूप के अनुसार सनातन काल के लिए व्यवस्थित किया।”
+
+उसके अनुसार परमेश्वर जिन पदार्थों को व्यवस्थित करते हैं, वे जैसे वास्तव में हैं वैसे ही सत्य हैं। *याथातथ्य* का अर्थ *तथ्य*—वास्तविकता—से विचलित न होना है। इसे केवल “व्यवहार में जैसा दिखाई देता है” कहना पर्याप्त नहीं। इसकी तुलना इस श्रुति से है:
+
+> धाता यथापूर्वमकल्पयत् ।
+>
+> “धाता ने पूर्ववत् सृष्टि की।”
+
+व्याकरण की चर्चा में कहा जाता है कि यहाँ *यथा* वस्तु के वास्तविक स्वरूप के अनुरूपता बताता है। परम्परागत व्याकरण-वचन—कि यथार्थ शब्द वह है जो वस्तु को उसके स्वरूप के अनुरूप बताता है—भी उद्धृत किये जाते हैं। इसलिए *याथातथ्यतः* का अर्थ है “वस्तुओं के वास्तविक स्वरूप का अतिक्रमण किये बिना।”
+
+यदि कहा जाए कि यह केवल व्यावहारिक सत्यता बताता है, तो “याथातथ्यतः” की स्वाभाविक शक्ति नष्ट हो जाती है, क्योंकि यह विशेषण मिथ्यात्व या विपर्यास को हटाने के लिए ही आया है। यह कहना भी पर्याप्त नहीं कि वचन केवल भ्रान्त ज्ञान को हटाता है पर वस्तुओं को अन्ततः मिथ्या रहने देता है; प्रसङ्ग स्रष्टा द्वारा वास्तविक पदार्थों के विन्यास का है, किसी ज्ञाता की निजी भ्रान्ति के संशोधन का नहीं।
+
+लेखक *याथातथ्यतः* की विभक्ति और समास के वैकल्पिक व्याकरण-पक्षों का भी विचार करता है। चाहे इसे *यथा तथ्यम्* के अर्थ से लें या ‘तथ्य के अनुसार’ बने भाववाचक रूप से, निष्कर्ष वही है—वस्तु के अपने वास्तविक स्वरूप के अनुसार व्यवस्था।
+
+वेदान्तदेशिक का आशय उद्धृत है:
+
+> ... न पुनरैन्द्रजालिकवत् केवलं प्रकाशयति ...
+>
+> “... वह किसी इन्द्रजालिक की तरह केवल दिखाता मात्र नहीं ...”
+
+परमेश्वर वास्तव में पदार्थों को स्थापित और व्यवस्थित करते हैं। जादूगर की प्रतीति के अनुरूप वास्तविक वस्तु नहीं होती; ईश्वर की सृष्टि में होती है। इसलिए श्रुति कार्य-जगत् की सत्यता का समर्थन करती है।
+
+एक अन्य व्याकरण-पक्ष में अर्थ है—“उसने पदार्थों को उनके-उनके वास्तविक स्वरूप के अनुसार विभक्त और व्यवस्थित किया।” पञ्चमी सम्बन्ध या अनतिक्रम को सूचित करती है। विभिन्न समास-व्युत्पत्तियों की चर्चा का दार्शनिक लक्ष्य यही है कि वचन उन पदार्थों को मान कर चलता है जिनका निश्चित स्वरूप वास्तविक है।
+
+यदि कार्य कारण का केवल मिथ्या आभास होता, तो शास्त्र को यह कहने की आवश्यकता न होती कि प्रभु ने उन्हें “उनके यथार्थ स्वरूप के अनुसार” व्यवस्थित किया। यह कथन तभी सार्थक है जब कार्य कारण-ब्रह्म पर आश्रित होते हुए भी एक वास्तविक अवस्था/प्रकार रखता हो।
+
+लेखक आगे कहता है कि कारणात्मक अभेद कार्य की सत्यता मिटाता नहीं। घट मिट्टी का है क्योंकि मिट्टी उसका उपादान है; किन्तु घटरूप वास्तविक अवस्था इसलिए भ्रम नहीं हो जाती। इसी प्रकार ब्रह्म को उपादानकारण कहने वाली श्रुतियाँ उस वास्तविक जगत् से संगत हैं जिसकी प्रकृति उसी प्रभु द्वारा नियत है।
+
+**स्कैन पृष्ठ 11**
+
+यही निष्कर्ष पुनः इस वचन पर लागू होता है:
+
+> यत्र त्वस्य सर्वमात्मैवाभूत् ...
+>
+> “जहाँ उसके लिए सब आत्मा ही हो गया ...”
+
+इसे ईशावास्य में प्रतिपादित ईश्वर की वास्तविक व्याप्ति और नियन्तृत्व के अनुरूप समझना होगा। बृहदारण्यक में आगे प्रश्न है:
+
+> येनेदं सर्वं विजानाति तं केन विजानीयात्? विज्ञातारमरे केन विजानीयात्?
+>
+> “जिससे यह सब जाना जाता है, उसे किससे जाना जाए? हे प्रिये, ज्ञाता को किससे जाना जाए?”
+
+इसे पूर्व कथन से जोड़ा जाता है:
+
+> आत्मा वा अरे द्रष्टव्यः ...
+>
+> “हे प्रिये, आत्मा को देखना चाहिए ...”
+
+और उस शिक्षा से कि आत्मा को जान लेने पर सब जाना जाता है। यहाँ अभिप्रेत आत्मा समस्त का अन्तर्यामी और आधार परमात्मा है।
+
+अन्तर्यामि-ब्राह्मण से उद्धरण है:
+
+> य एतं काप्य अन्तर्यामिणं ... य इमं च लोकं परं च लोकं सर्वाणि च भूतानि योऽन्तरो यमयति ...
+>
+> “जो इस अन्तर्यामी को जानता है ... जो भीतर से इस लोक, परलोक और सभी भूतों का नियमन करता है ...”
+
+और आगे [पाठ पुनर्निर्मित]:
+
+> य एतमन्तर्यामिणं वेद स ब्रह्मवित् स लोकवित् स देववित् स भूतवित् स आत्मवित् स सर्ववित् ।
+>
+> “जो इस अन्तर्यामी को जानता है वह ब्रह्मज्ञ, लोकज्ञ, देवज्ञ, भूतज्ञ, आत्मज्ञ और सर्वज्ञ है।”
+
+जब अन्तर्यामी का ज्ञान सर्वज्ञान का कारण स्पष्टतः कहा गया है, तब मैत्रेयी-संवाद में भी यही सिद्धान्त चलता है: परमात्मा ही सर्वज्ञान का निकटतम आधार है। “ज्ञाता को किससे जाना जाए?” का अर्थ यह है कि परमात्मा की अन्तर्व्याप्ति और सङ्कल्प के बिना कोई ज्ञान स्वतन्त्र रूप से उत्पन्न नहीं होता।
+
+अन्तिम प्रश्न में ‘ज्ञाता’ को केवल “पूर्व में ज्ञाता था” ऐसे भूतपूर्व अर्थ में लेना उचित नहीं। मुक्त जीव वास्तविक ज्ञाता ही रहता है; जो दूर होता है वह उपाधिबद्ध निर्भरता है, चेतना स्वयं नहीं।
+
+लेखक इसे वृत्तिकार के प्रसिद्ध भाव से जोड़ता है:
+
+> सर्वश्चासौ ईशश्च सर्वात्मा ...
+>
+> “वह सर्व है, ईश है और सर्वात्मा है ...”
+
+‘ईश’ शब्द ईशावास्य की सार्वभौम शासन-शिक्षा की ओर संकेत करता है। यहाँ तक कि अद्वैत-व्याख्याकार भी गीता के वचन उपयोग करते हैं:
+
+> ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति ।
+>
+> “हे अर्जुन, ईश्वर सभी भूतों के हृदय-प्रदेश में स्थित हैं।”
+
+और:
+
+> सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च ।
+>
+> “मैं सबके हृदय में स्थित हूँ; मुझसे स्मृति, ज्ञान और उनका अपोहन होता है।”
+
+दूसरा वचन जीव के ज्ञान की परमात्मा पर निर्भरता को विशेष रूप से स्पष्ट करता है।
+
+गीता कहती है:
+
+> तत्प्रसादात्परां शान्तिं स्थानं प्राप्स्यसि शाश्वतम् ।
+>
+> “उसकी कृपा से तुम परम शान्ति और शाश्वत स्थान को प्राप्त करोगे।”
+
+ब्रह्मसूत्रों का आश्रय लेकर लेखक कहता है कि उपास्य ब्रह्म सौलभ्य, सौशील्य, ईश्वरत्व आदि कल्याणगुणों से विशिष्ट है। उन गुणों का अनुसंधान करने वाली उपासना का फल भी तदनुरूप है—उपासक उसी गुणविशिष्ट ब्रह्म को प्राप्त करता है, न कि ऐसा निर्विशेष तत्त्व जिसमें सभी भेद मिट जाएँ।
+
+इसलिए जहाँ शास्त्र उपासक के ‘ब्रह्मभाव’ या ब्रह्मप्राप्ति की बात करता है, वहाँ उसका अर्थ समानता, सामीप्य, भोग-साम्य और आत्मस्वरूप की पूर्ण अभिव्यक्ति के अनुसार है, परमात्मा के साथ संख्यात्मक अभेद नहीं। लेखक पुत्रों के पितृधन में भाग लेने की उपमा देता है: उत्तराधिकार में भाग मिलने से पुत्र पिता नहीं बन जाते।
+
+हृदयस्थ ‘अर्भक’ सम्बन्धी ब्रह्मसूत्र-चर्चा में श्रुतियाँ परमात्मा को राजा कहती हैं:
+
+> इन्द्रो राजा जगतो ...
+>
+> “इन्द्र, जगत् का राजा ...”
+
+और:
+
+> एक इद्राजा जगतो बभूव ।
+>
+> “वही एक जगत् का राजा हुआ।”
+
+बृहदारण्यक भी आत्मा को भूतों का अधिपति और राजा कहता है। इससे जीवों पर परमेश्वर का वास्तविक नियमन सिद्ध होता है और नियन्ता-नियम्य को अन्ततः एक ही व्यक्ति मानने वाला अर्थ असंगत हो जाता है।
+
+**स्कैन पृष्ठ 12**
+
+**मैत्रेयी-संवाद और “यत्र हि द्वैतमिव भवति”**
+
+लेखक अब विशेष रूप से प्रतिपादित करता है कि बृहदारण्यक का:
+
+> यत्र हि द्वैतमिव भवति ...
+>
+> “जहाँ मानो द्वैत होता है ...”
+
+वाक्य सभी द्वैत का अन्तिम निषेध नहीं, बल्कि वास्तविक भेद के एक आश्रित रूप को बताता है।
+
+पहले ऋग्वेद का दो पक्षियों वाला मन्त्र स्मरण किया जाता है:
+
+> द्वा सुपर्णा सयुजा सखाया ...
+>
+> “दो सुपर्ण, साथ रहने वाले सखा ...”
+
+और उसके बाद जगत् के रक्षक प्रभु से सम्बन्धित मन्त्र। लेखक इन्हें जीव और परमात्मा के ऐसे सम्बन्ध का आधार मानता है जिसमें एकता और भेद दोनों सुरक्षित रहते हैं।
+
+वृत्तिकार के अनुसार निम्न वाक्यों का समानाधिकरण भी इसी प्रकार समझना चाहिए:
+
+> सर्वं खल्विदं ब्रह्म ।
+>
+> “यह सब निश्चय ही ब्रह्म है।”
+
+> यस्मिन् सर्वाणि भूतान्यात्मैवाभूत् ।
+>
+> “जिसमें सभी भूत आत्मा हो गये।”
+
+> अहं ब्रह्मास्मि ।
+>
+> “मैं ब्रह्म हूँ।”
+
+> तत्त्वमसि ।
+>
+> “तू वही है।”
+
+अर्थ यह है कि सभी वस्तुएँ ब्रह्म पर अविनाभाव से आश्रित उसके प्रकार, शरीर या नियम्य हैं; यह नहीं कि उनके वास्तविक भेद मिथ्या हैं।
+
+फिर मैत्रेयी-संवाद का विस्तृत उद्धरण है। याज्ञवल्क्य मुक्ति-अवस्था की उपमा जल में घुले लवण-पिण्ड से देते हैं:
+
+> स यथा सैन्धवखिल्य उदके प्रास्त उदकमेवानुविलीयेत ... एवमेवायं महद्भूतमनन्तमपारं विज्ञानघन एव एतेभ्यो भूतेभ्यः समुत्थाय तान्येवानुविनश्यति; न प्रेत्य संज्ञास्तीत्यरे ब्रवीमि ।
+>
+> “जैसे लवण का खण्ड जल में डालने पर जल में ही विलीन हो जाता है ... वैसे यह महान्, अनन्त, अपार, विज्ञानघन आत्मा इन भूतों से उठकर [पूर्ववत् उनसे सम्बन्धित नहीं रहता]; हे प्रिये, मैं कहता हूँ कि मृत्यु के बाद ऐसी संज्ञा नहीं रहती।”
+
+मैत्रेयी कहती हैं:
+
+> अत्रैव मा भगवानमूमुहत्, न प्रेत्य संज्ञास्तीति ।
+>
+> “यहीं भगवान् ने मुझे मोह में डाल दिया, जब कहा कि मृत्यु के बाद संज्ञा नहीं रहती।”
+
+याज्ञवल्क्य उत्तर देते हैं:
+
+> न वा अरे मोहं ब्रवीमि; अलं वा अरे इदं विज्ञानाय ।
+>
+> “हे प्रिये, मैं मोह की बात नहीं कह रहा; यह समझने के लिए पर्याप्त है।”
+
+लेखक लवणोपमा की एक गैर-अद्वैत व्याख्या उद्धृत करता है। जैसे अनेक जलांश एक जलराशि हो सकते हैं और फिर भी अपने अस्तित्व का पूर्ण लोप नहीं करते, वैसे मुक्त जीव ब्रह्म की अधीनता में एक समान मुक्तावस्था पा सकते हैं किन्तु व्यक्तिगत सत्ता और तारतम्य रखते हैं। हयग्रीवसंहिता से [कुछ शब्द अस्पष्ट]:
+
+> ... समुद्रजलस्थानीयाः मुक्ताः ... एकत्वभावाः । ... सर्वमेतज्जगच्चैव ... वरुणस्य वशो यद्वदापः एवं वशे हरेः । ... मुक्ताः सदा तारतम्यात् ...
+>
+> “... मुक्तजन समुद्र के जल के समान हैं ... एकत्व की अवस्था वाले ... जैसे जल वरुण के वश में हैं, वैसे सब हरि के वश में हैं ... मुक्तों में भी तारतम्य रहता है ...”
+
+इससे सभी मुक्तों का एक अविशिष्ट चेतना-पिण्ड हो जाना अस्वीकार होता है। जीव ज्ञाता और भोक्ता रहता है, यद्यपि पूर्णतः परमात्मा के अधीन है।
+
+अतः “मृत्यु के बाद संज्ञा नहीं” का अर्थ चेतना का नाश नहीं, बल्कि शरीरबद्ध द्वैत-सम्बन्धी एक विशेष प्रकार की संज्ञा का निषेध है। मैत्रेयी का चकित होना और याज्ञवल्क्य का “मैं मोह नहीं कहता” कहना ही बताता है कि पूर्ण अज्ञान अभिप्रेत नहीं।
+
+*उत्तरत्रिपादी-अनुव्याख्यान* से उद्धृत छन्दोबद्ध व्याख्या भी यही तर्क करती है: यदि मुक्त जीव का ज्ञान ही नष्ट हो जाता, तो उसके बाद आत्मधर्मों के अनच्छेद की शिक्षा से विरोध होता। याज्ञवल्क्य का मैत्रेयी की भ्रान्ति हटाना तभी सार्थक है जब आत्मा की चेतना बनी रहती है।
+
+पृष्ठ के अन्त में अनेक तर्क आते हैं: शास्त्र ज्ञानोत्पत्ति के लिए है; आत्मा का चेतनत्व प्रत्यक्ष है; कर्ता-कर्म आदि का वास्तविक भेद अनुभव में सिद्ध है; और ज्ञाता को ही नष्ट मानने वाला सिद्धान्त उपनिषद्-उपदेश की आधारभूमि को नष्ट कर देता है।
+
+**स्कैन पृष्ठ 13**
+
+छन्दोबद्ध तर्क आगे चलता है। अन्य श्रुतियाँ मुक्त पुरुष के सकारात्मक भोग और प्राप्ति की बात करती हैं:
+
+> स ... सर्वान् कामान् ...
+>
+> “वह सभी कामों/काम्य वस्तुओं को प्राप्त और भोगता है ...”
+
+तथा मुक्त जीव के इच्छानुसार रूपधारण का वर्णन करती हैं। लेखक के अनुसार इससे मुक्ति में ज्ञान और अनुभूति बने रहना सिद्ध है।
+
+एक अन्य पद्य [पाठ आंशिक रूप से संदिग्ध] का आशय है कि जीव परम ज्योति को प्राप्त कर अपना निज स्वरूप पाता है और अज पुरुषोत्तम के साथ शास्त्रवर्णित दिव्य आनन्द का अनुभव करता है।
+
+फिर गद्य-व्याख्या में:
+
+> न प्रेत्य संज्ञाऽस्ति ।
+>
+> “मृत्यु के बाद संज्ञा नहीं रहती।”
+
+का विश्लेषण होता है। पहले यह निश्चय करना आवश्यक है कि किस संज्ञा का निषेध है। प्रसङ्ग विशेष प्रकार की ‘मृत्यु’, अर्थात् देहबन्धन से मोक्ष, का है। इसलिए हर प्रकार के ज्ञान के अभाव का निष्कर्ष स्वतः नहीं निकलता। शास्त्र पूर्वावस्था-सम्बन्धी ज्ञान का निषेध करे तो बिना किसी विशेष प्रमाण के उसे सर्वज्ञान-निषेध नहीं किया जा सकता।
+
+इसके तुरन्त बाद आत्मा के धर्मों के अनच्छेद की बात आती है। यदि आत्मधर्मों का नाश नहीं होता तो आत्मा की स्वाभाविक चेतना का नाश अभिप्रेत नहीं हो सकता। कोई कहे कि ‘अनच्छेद’ किसी अन्य धर्म का है, पर वाक्यक्रम और मैत्रेयी की शंका स्पष्टतः ज्ञान के विषय में हैं।
+
+लवण-दृष्टान्त का सूक्ष्म अर्थ यह है कि विज्ञानघन आत्मा भूतों से सम्बन्धित होकर देहाधीन व्यवहार में प्रवेश करता है और शरीर के अनुसार नाम-व्यवहार प्राप्त करता है। शरीर के नष्ट होने पर वही देहबद्ध ज्ञान-व्यवहार समाप्त होता है। नित्य आत्मा असत् नहीं होता; केवल पूर्व संसार-व्यवहार का विषय नहीं रहता।
+
+मैत्रेयी याज्ञवल्क्य की बात को “मुक्त जीव नहीं जानता” इस अर्थ में समझती हैं और इसलिए कहती हैं कि मैं मोह में पड़ गई। याज्ञवल्क्य कहते हैं:
+
+> न वा अरेऽहं मोहं ब्रवीमि ।
+>
+> “हे प्रिये, मैं मोह की बात नहीं कहता।”
+
+व्याख्या के अनुसार वे अब आत्मस्वरूप की अविनाशिता सिखाने वाले हैं। आत्मा ज्ञानस्वरूप है; ज्ञान का पूर्ण नाश आत्मनाश ही हो जाएगा। शास्त्र आत्मनाश नहीं सिखाता, अन्यथा मोक्ष उच्छेदमात्र हो जाएगा। अतः नष्ट होती है पूर्व उपाधिबद्ध संज्ञा, चेतना नहीं।
+
+फिर:
+
+> यत्र हि द्वैतमिव भवति ...
+>
+> “जहाँ मानो द्वैत होता है ...”
+
+से आरम्भ होने वाला अंश आता है। वह मुक्तावस्था में सामान्य विषय-भोग का अभाव बताता है, पर जीव को घटवत् अचेतन नहीं बनाता। यदि मुक्त आत्मा पूर्णतः ज्ञानशून्य होता, तो सामान्य इन्द्रिय-अनुभव की उपस्थिति या अनुपस्थिति पर विचार ही निरर्थक होता।
+
+अतः आगे का “यत्र हि द्वैतम्” अंश मुक्ति में ज्ञान की परिवर्तित रीति को स्पष्ट करता है, ज्ञाता के अस्तित्व का निषेध नहीं।
+
+**स्कैन पृष्ठ 14**
+
+> यत्र हि द्वैतमिव भवति ...
+>
+> “जहाँ मानो द्वैत होता है ...”
+
+की व्याख्या में पहले सामान्य अनुभव का क्षेत्र बताया जाता है—एक दूसरे को देखता, सूँघता, जानता है। *इव* शब्द उस द्वैत की अस्वातन्त्र्यावस्था सूचित करता है। आगे वचन है:
+
+> यत्र त्वस्य सर्वमात्मैवाभूत् तत्केन कं पश्येत्?
+>
+> “पर जहाँ उसके लिए सब आत्मा ही हो गया, वहाँ किस साधन से किसको देखे?”
+
+यह प्रश्न सर्वथा अनेकता-अभाव सिद्ध करने के लिए नहीं है। मुक्ति में परमात्मा से बाहर कोई स्वतन्त्र दूसरा तत्त्व नहीं होने से सामान्य स्वातन्त्र्यपूर्वक दर्शन नहीं होता। निषेध स्वाधीन अनुभव का है, चेतना का नहीं।
+
+लेखक ‘स्वातन्त्र्य’ पर विशेष बल देता है। “अन्य” का अर्थ प्रसङ्गानुसार पृथक्, स्वतन्त्र या विरोधी भी हो सकता है। अतः:
+
+> अन्यदिव ...
+>
+> “मानो कोई अन्य ...”
+
+का अर्थ यह नहीं कि हर भेद मिथ्या है; अर्थ यह हो सकता है कि वस्तु “मानो परमात्मा से स्वतन्त्र” है।
+
+यदि मुक्ति में जगत् पूर्णतः असत् हो जाए तो मुक्तों, दिव्य रूपों और मुक्तभोग से सम्बन्धित अन्य श्रुतियाँ असंगत होंगी। इसलिए “यत्र हि द्वैतमिव” ईश्वराधीन वास्तविक अनेकता से संगत है।
+
+फिर ईशावास्य का वचन है:
+
+> यस्मिन् सर्वाणि भूतान्यात्मैवाभूद्विजानतः ...
+>
+> “जिस ज्ञानी के लिए सभी भूत आत्मा हो गये ...”
+
+लेखक कहता है कि बृहदारण्यक में भी वही सिद्धान्तार्थ लेना चाहिए। पिप्पलाद-शाखा के समान्तर पाठ [कुछ अंश संदिग्ध] में परमात्मा का सभी भूतों में स्थित होना और सर्वत्र विष्णु-दर्शन से मोह-शोक का अभाव कहा गया है। “सर्व” की पुनरुक्ति सर्वव्याप्ति पर बल देती है, संख्यात्मक अभेद पर नहीं।
+
+क्योंकि ईशावास्य पहले कह चुका है:
+
+> ईशावास्यमिदं सर्वम् ...
+>
+> “यह सब ईश्वर से व्याप्त/आवासित है ...”
+
+और अन्य श्रुतियाँ उसे सर्वभूताधिवास कहती हैं, इसलिए “सब भूत आत्मा हो गये” का स्वाभाविक अध्याहार है—सब भूत उस आत्मा में स्थित, उस पर आश्रित, और उसके द्वारा नियन्त्रित हैं। केवल समानाधिकरण के कारण प्रत्यक्ष अभेद ठूँसना उचित नहीं।
+
+इस प्रकार ‘एकत्व’ पूरी तरह सुरक्षित रहता है, जबकि अन्तर्यामी परमात्मा और उसके द्वारा अन्तर्व्याप्त जीव-जगत् का वास्तविक भेद बना रहता है।
+
+**स्कैन पृष्ठ 15**
+
+लेखक आगे कहता है कि:
+
+> यत्र त्वस्य सर्वमात्मैवाभूत् ...
+>
+> “जहाँ उसके लिए सब आत्मा ही हो गया ...”
+
+के समानाधिकरण को पूर्ण संख्यात्मक अभेद मानने वाला कोई अनिवार्य व्याकरणिक संकेत नहीं है। पिप्पलाद-परम्परा के समान्तर वचन दिखाते हैं कि जब सभी भूत परमात्मा से अविनाभाव सम्बन्ध रखते हैं तब भी ‘एकत्व’ कहा जा सकता है।
+
+इसी प्रकार:
+
+> यत्र वा अन्यदिव स्यात् ...
+>
+> “जहाँ मानो कोई अन्य हो ...”
+
+पर परम्परागत पद्य [पाठ पुनर्निर्मित] का भाव है:
+
+> न ब्रह्मणोऽन्यः कश्चिद्द्रष्टा ... ब्रह्मादिरपि यो द्रष्टा पश्येत्तस्य प्रसादतः ...
+>
+> “ब्रह्म से स्वतन्त्र कोई द्रष्टा नहीं ... ब्रह्मा आदि जो भी द्रष्टा हैं, वे उसी की कृपा से देखते हैं ...”
+
+अतः निषेध दूसरे स्वतन्त्र द्रष्टा का है, हर वास्तविक भेद का नहीं।
+
+लेखक उन वचनों का भी आश्रय लेता है जहाँ परमात्मा के गुण और रूप परस्पर भिन्न हैं पर स्वतन्त्र द्रव्य नहीं। इसलिए:
+
+> तत्केन कं पश्येत्?
+>
+> “किससे किसको देखे?”
+
+में स्वतन्त्र साधन और स्वतन्त्र विषय का निषेध हो सकता है, आत्मा, ईश्वर और ईश्वरगुणों की वास्तविकता का नहीं।
+
+अद्वैत-पाठ पर मुख्य आपत्ति यह है कि यदि भाष्य कहता है “आत्मा से पृथक् कुछ न था,” तो इससे समानाधिकरण को प्रत्यक्ष तादात्म्य ही क्यों मानें? वाक्य स्वयं ऐसा बाध्य नहीं करता। जब अन्यत्र सम्बन्धात्मक समानाधिकरण स्वीकार है, तो यहाँ तादात्म्य चुनने के लिए विशेष नियम चाहिए; लेखक कहता है कि ऐसा नियम नहीं दिया गया।
+
+यदि *सर्व* का अर्थ अन्तर्यामी पर आश्रित समस्त वस्तु-समुदाय हो सकता है, तो:
+
+> यत्र त्वस्य सर्वमात्मैवाभूत् ...
+>
+> “जहाँ उसके लिए सब आत्मा ही हो गया ...”
+
+का अर्थ ईशावास्य और अन्तर्यामि-ब्राह्मण से सिद्ध सम्बन्ध के अनुसार सहज बनता है।
+
+> यत्र हि द्वैतमिव भवति ...
+>
+> “जहाँ मानो द्वैत होता है ...”
+
+में *द्वैत* शब्द के चयन का भी अर्थ चाहिए। यदि केवल ‘भिन्नता दिखाई देती है’ कहना होता तो सामान्य ‘भिन्न’ शब्द पर्याप्त था। लेखक के अनुसार *द्वैत* यहाँ दो ऐसी सत्ताओं की धारणा की ओर संकेत करता है जो मानो परस्पर स्वतन्त्र हों; *इव* बताता है कि ऐसा स्वातन्त्र्य वस्तुतः नहीं, क्योंकि सब परमात्मा के अधीन है।
+
+इसे सुषुप्ति-वचन से तुलना की जाती है:
+
+> न तु तद्द्वितीयमस्ति ततोऽन्यद्विभक्तं यत्पश्येत् ।
+>
+> “वहाँ उससे पृथक् ऐसा दूसरा नहीं है जिसे वह देखे।”
+
+सुषुप्ति में अन्य वस्तुएँ असत् नहीं हो जातीं; केवल जाग्रत-दर्शन के लिए अपेक्षित इन्द्रिय-सम्बन्ध नहीं रहता। वस्तु रहती है, सम्बन्ध अनुपस्थित होता है। उसी प्रकार बृहदारण्यक एक विशेष प्रकार के प्रकट द्वैतज्ञान का निषेध कर सकता है, वास्तविक वस्तुओं का नहीं।
+
+इसलिए:
+
+> यत्र हि द्वैतमिव भवति ... तदितर इतरं पश्यति ...
+>
+> “जहाँ मानो द्वैत होता है ... एक दूसरे को देखता है ...”
+
+में स्वतन्त्र ‘अन्य’ के सामान्य अनुभव का प्रसङ्ग है। और:
+
+> यत्र त्वस्य सर्वमात्मैवाभूत् ... तत्केन कं पश्येत्?
+>
+> “जहाँ सब आत्मा ही हो गया ... किससे किसको देखे?”
+
+में स्वतन्त्र साधन द्वारा स्वतन्त्र दर्शन का निषेध है। लेखक कहता है कि यह अर्थ उन भाष्यकारों से भी संगत है जो यहाँ सुषुप्ति-प्रकरण मानते हैं।
+
+अन्त में:
+
+> नेह नानास्ति किंचन ।
+>
+> “यहाँ किंचित् भी नानात्व नहीं है।”
+
+को:
+
+> एकधैवानुद्रष्टव्यम् ।
+>
+> “इसे एकरूप से ही देखना चाहिए।”
+
+के साथ लिया जाता है। लेखक तर्क आरम्भ करता है कि ‘नानात्व’ से आशय पृथक् और स्वतन्त्र (*विनाभूत*) वस्तुओं का है, न कि ब्रह्म से अविनाभाव सम्बन्ध में स्थित वास्तविक वस्तुओं का। आगे यही चर्चा जारी रहती है।
+
+**स्कैन पृष्ठ 16**
+
+लेखक मैत्रेयी-प्रकरण के तीन वचनों पर पुनः विचार करता है:
+
+> न प्रेत्य संज्ञास्ति ।
+>
+> “मृत्यु के बाद ऐसी संज्ञा नहीं रहती।”
+
+> विज्ञानायालम् ।
+>
+> “यह जानने/समझने के लिए पर्याप्त है।”
+
+> अविनाशी वा अरेऽयमात्माऽनुच्छित्तिधर्मा ।
+>
+> “हे प्रिये, यह आत्मा अविनाशी है और इसके धर्मों का उच्छेद नहीं होता।”
+
+उसी ब्राह्मण और आसपास के उपनिषद्-प्रसङ्ग में जीव से भिन्न वास्तविकताओं का बार-बार उल्लेख होने से:
+
+> यत्र हि द्वैतमिव भवति ।
+>
+> “जहाँ मानो द्वैत होता है,”
+
+में *इव* दूसरे तत्त्व के कथित स्वातन्त्र्य को विशेषित करता है। दूसरा तत्त्व वास्तविक है, पर आत्मा से पृथक् स्वतन्त्र सत्ता नहीं। इसी प्रकार:
+
+> इतर इतरं पश्यति ।
+>
+> “एक दूसरे को देखता है,”
+
+में ‘अन्य’ का अर्थ स्वतन्त्र दिखाई देने वाला है। जब सबका आत्माधीन होना जाना जाता है, तब “किससे किसको देखे?” स्वतन्त्र साधन और स्वतन्त्र विषय का निषेध करता है, स्वयं जीव और वस्तुओं का नहीं।
+
+फिर:
+
+> न प्रेत्य संज्ञास्ति ।
+>
+> “मृत्यु के बाद संज्ञा नहीं रहती।”
+
+में मृत्यु के पहले जो संज्ञा थी, उसी का बाद में निषेध है। इससे सर्वथा चेतनानाश सिद्ध नहीं होता। प्रसङ्ग उस ज्ञान का है जो कर्मजनित शरीर और इन्द्रियों के संयोग से उत्पन्न होता है।
+
+*संज्ञा* का *सम्-* उपसर्ग भूत, शरीर और करणों के संयोग से उत्पन्न संयुक्त/उपाधिबद्ध ज्ञान की ओर संकेत करता है। चरम शरीर के पतन पर वह ज्ञान नहीं रहता। दूसरी ओर:
+
+> विज्ञानायालम् ।
+>
+> “यह विज्ञान के लिए पर्याप्त है,”
+
+और ‘विज्ञानघन’ आत्मा का वर्णन मूल चेतना की अविनाशिता बताता है।
+
+> अविनाशी वा अरेऽयमात्माऽनुच्छित्तिधर्मा ।
+>
+> “यह आत्मा अविनाशी और अनुछिन्न धर्मों वाला है,”
+
+यह बात स्पष्ट कर देता है। आत्मा की चेतना रहती है; बन्ध और मोक्ष में धर्मभूतज्ञान के संकोच-विकास का भेद है। बन्ध में कर्म और इन्द्रियों से उसका संकोच है; कर्मक्षय पर पूर्ण विकास होता है।
+
+माध्यन्दिन-पाठ में है:
+
+> न वा अहं इमं विजानामि, न प्रेत्य संज्ञास्तीति । ... अविनाशी वा अरेऽयमात्माऽनुच्छित्तिधर्मा, मात्रासंसर्गस्त्वस्य भवति ।
+>
+> “मैं यह बात नहीं समझता कि मृत्यु के बाद संज्ञा नहीं रहती ... यह आत्मा अविनाशी और अनुछिन्न धर्मों वाला है; उसके लिए केवल मात्राओं/तत्त्वों का संसर्ग होता है।”
+
+वार्तिक भी यही बताता है कि आत्मा स्वरूपतः अविनाशी है, बदलता है केवल मात्राओं से संसर्ग। अतः ‘संज्ञा-अभाव’ संसर्गाधीन ज्ञान का अभाव है, चेतना का नहीं।
+
+**स्कैन पृष्ठ 17**
+
+एक अन्य व्याख्या में कहा जाता है कि मुक्ति में *संज्ञा* नामक अन्तःकरण-वृत्ति समाप्त होती है। लेखक कहता है कि उचित भेद के साथ यह स्वीकार्य है। काम और ज्ञान दो प्रकार से कहे जा सकते हैं—अन्तःकरण-परिणाम के रूप में और चेतन आत्मा की स्वाभाविक शक्ति/गुण के रूप में। मानसिक वृत्तियाँ नष्ट होती हैं; आत्मा की चेतन क्षमताएँ नहीं।
+
+कठ-व्याख्या [पाठ पुनर्निर्मित] का भाव है:
+
+> अन्तःकरणकामानां त्यागः; व्यक्तिश्चिदात्मनां कामानां तु तदा मुक्तौ ...
+>
+> “अन्तःकरणरूप कामों का त्याग होता है; चेतन आत्मा की स्वाभाविक इच्छाशक्ति मुक्ति में प्रकट होती है ...”
+
+बृहदारण्यक-व्याख्या भी दुःखरूप प्राकृत काम और मुक्त का सिद्ध, दोषरहित सङ्कल्प अलग करती है। मन के सम्बन्ध में भी बन्धावस्था का जड़ अन्तःकरण और आत्मा की स्वाभाविक सङ्कल्प-ज्ञानशक्ति अलग है।
+
+धर्मि-धर्म सम्बन्ध के लिए ब्रह्मसूत्र का उदाहरण है:
+
+> गुणाद्वा आलोकवत् ।
+>
+> “अथवा गुण के कारण, प्रकाश के समान।”
+
+जैसे प्रकाश अपने आश्रय से बाहर फैल सकता है पर प्रकाशाश्रय स्वयं पूरे प्रकाश-क्षेत्र में द्रव्यतः नहीं फैलता, वैसे आत्मा अणु होते हुए धर्मभूतज्ञान से विषयों को व्याप्त करता है। इससे बन्ध और मोक्ष दोनों में ज्ञान सम्भव है।
+
+अतः:
+
+> न प्रेत्य संज्ञास्ति ।
+>
+> “मृत्यु के बाद संज्ञा नहीं,”
+
+में इन्द्रिय-मन-आश्रित वृत्तिज्ञान का अभाव हो सकता है, सर्वज्ञान का नहीं। “मैं ज्ञानवान् हूँ”, “मैं जानता हूँ” जैसी सामान्य प्रतीति भी आत्मा और ज्ञान के धर्मि-धर्म भेद को प्रकट करती है।
+
+अन्य श्रुतियाँ जीव को तेजोमय बताती हैं और बल, आनन्द, ओज, ज्ञान आदि को आत्मा में नित्य स्थित, पर मुक्ति में प्रकट होने वाला बताती हैं। इससे मुक्तावस्था में आत्मगुणों का अभाव असंगत सिद्ध होता है।
+
+अन्त में सैन्धव-दृष्टान्त पर लौटकर कहा जाता है कि माध्यन्दिन और काण्व दोनों पाठों में अर्थ उच्छेद नहीं, शरीरगत परिसीमा का अभाव है। “महद्भूत, अनन्त, अपार, विज्ञानघन” अवस्था देहाधीन सम्बन्ध समाप्त होने पर प्राप्त/प्रकट होती है।
+
+**स्कैन पृष्ठ 18**
+
+लेखक सैन्धव-प्रकरण की व्याकरणिक रचना पर विचार करता है। माध्यन्दिन-पाठ में:
+
+> महद्भूतमनन्तमपारं विज्ञानघनः ...
+>
+> “महान्, अनन्त, अपार, विज्ञानघन ...”
+
+समानाधिकरण से जुड़ते हैं। इससे जीव और परमात्मा का संख्यात्मक अभेद सिद्ध नहीं होता। काण्व और माध्यन्दिन दोनों पाठों का समन्वित अर्थ लेना चाहिए।
+
+शङ्कराचार्य भी समानाधिकरण स्वीकार करते हैं, पर समानाधिकरण अपने-आप तादात्म्य सिद्ध नहीं करता। यही व्याकरण:
+
+> यत्र त्वस्य सर्वमात्मैवाभूत् ।
+>
+> “जहाँ सब आत्मा ही हो गया,”
+
+में भी है, जिसका सम्बन्धात्मक अर्थ पहले सिद्ध किया गया है।
+
+जीव निरवयव है किन्तु धर्मभूतज्ञान का बाह्य प्रसार होता है; इसलिए धर्मी और ज्ञानधर्म का भेद आवश्यक है। मुक्ति में कर्मजनित ज्ञानसंकोच समाप्त होकर उसका पूर्ण विकास होता है। इसलिए “मैं इसे नहीं जानता” का अर्थ यह नहीं हो सकता कि मुक्त जीव परमात्मा को ही नहीं जानता।
+
+अब *द्वैत* शब्द की चर्चा है। वह मात्र ‘भिन्न’ का पर्याय नहीं। वार्तिक का भाव है:
+
+> द्वैतं द्वीयते ...
+>
+> “जहाँ दोपन का व्यवहार होता है उसे द्वैत कहते हैं ...”
+
+और:
+
+> द्विधा भावो द्वैतमुच्यते ।
+>
+> “द्विधा अवस्था को द्वैत कहा जाता है।”
+
+अतः यह संरचित द्वित्व बताता है। प्रतिपक्ष इसे अधिष्ठान और आरोपित रूप की दोहरी प्रतीति मानता है; लेखक कहता है कि श्रुति ऐसा अद्वैतार्थ बाध्य नहीं करती।
+
+प्रतिपक्ष:
+
+> यत्र त्वस्य सर्वमात्मैवाभूत् ।
+>
+> “जहाँ सब आत्मा ही हो गया,”
+
+को अविद्यानाशोत्तर अवस्था मानता है। लेखक पूछता है—समानाधिकरण को बाध-समानाधिकरण ही क्यों माना जाए? ‘सर्व’ को मिथ्या उपलक्षण मानने का नियामक क्या है? यदि वाक्य का सकारात्मक विषय ही मिथ्या कर दिया जाए, तो उसकी प्रमाणबोधकता संकट में पड़ती है।
+
+ईशावास्य और अन्तर्यामि-वाक्य अर्थ का नियमन करते हैं।
+
+> एकधैवानुद्रष्टव्यम् ।
+>
+> “एकरूप से ही देखना चाहिए,”
+
+अनेक आश्रित प्रकारों में स्थित एक नियन्ता का एकत्व बताता है। और:
+
+> यत्र हि द्वैतमिव भवति ।
+>
+> “जहाँ मानो द्वैत होता है,”
+
+एक ब्रह्म के दो सम्बन्धात्मक रूपों/पक्षों की ओर संकेत कर सकता है। एकत्व का आधार ब्रह्म का अन्तर्यामित्व है।
+
+पृष्ठ के अन्त में:
+
+> यद्वैतन्न पश्यति ...
+>
+> “कि वह वहाँ नहीं देखता ...”
+
+की चर्चा आरम्भ होती है।
+
+**स्कैन पृष्ठ 19**
+
+भर्तृप्रपञ्च-पक्ष की सम्भावना पहले रखी जाती है: जैसे एक स्थूल वस्तु में अनेक परस्पर भिन्न धर्म रहते हैं, वैसे एक आत्मा में भी अनेक नित्य धर्म हो सकते हैं; एकत्व और नानात्व साथ रह सकते हैं। उत्तर यह है कि वर्तमान वाक्य का मुख्य प्रयोजन अनेक नित्य धर्मों का सिद्धान्त देना नहीं, द्रष्टा की दृष्टि के अनाश को बताना है।
+
+मुख्य वचन है:
+
+> यद्वैतन्न पश्यति ... न हि द्रष्टुर्दृष्टेर्विपरिलोपो विद्यते, अविनाशित्वात् ।
+>
+> “वह वहाँ नहीं देखता ... क्योंकि द्रष्टा की दृष्टि का विनाश नहीं होता; वह अविनाशी है।”
+
+पुरानी व्याख्याओं के अनुसार द्रष्टा रहता है; केवल विशिष्ट ज्ञान नहीं उठता क्योंकि उपयुक्त दृश्य या दृश्य-सम्बन्ध उपस्थित नहीं। जैसे अग्नि रहने तक उष्णता रहती है, वैसे धर्म धर्मी के साथ रहता है। दर्शन-अभाव का मूल दृश्ययोग्यता का अभाव है, आत्मनाश नहीं।
+
+भर्तृप्रपञ्च आत्मा की नित्य दर्शन-शक्ति और विशेष दर्शनक्रिया में भेद करते हैं। ‘द्रष्टा’ कर्तृवाचक शब्द है—जिसमें दृष्टि धर्म है। इसी प्रकार ज्ञाता और ज्ञान धर्मि-धर्म रूप से भिन्न पर अविनाभाव हैं।
+
+शङ्कर की भिन्न व्याख्या भी बताई जाती है। लौकिकी दृष्टि—चक्षु और अन्तःकरण से उत्पन्न—जन्मती और नष्ट होती है; पर आत्मा की पारमार्थिकी दृष्टि उसके स्वरूपवत् अविनाशी है, जैसे सूर्य का प्रकाश। लेखक कहता है कि इससे भी किसी प्रकार की अविनाशी दृष्टि स्वीकार होती ही है।
+
+> न हि द्रष्टुर्दृष्टेर्विपरिलोपो विद्यते ।
+>
+> “द्रष्टा की दृष्टि का विनाश नहीं,”
+
+को शुद्ध निर्विशेष चैतन्य मानने पर लेखक व्याकरणिक आपत्ति करता है। ‘द्रष्टा’, ‘छेत्ता’, ‘गन्ता’, ‘प्रकाशयिता’ आदि कर्तृशब्द कर्ता और उसकी क्रिया/शक्ति का भेद सूचित करते हैं। “मैं देखता हूँ” का अनुभव भी यही दर्शाता है।
+
+फिर श्रुति स्वयं कहती है कि सुषुप्ति में द्रष्टा इसलिए नहीं देखता कि उससे भिन्न, इन्द्रियों से जुड़ा कोई दूसरा दृश्य उस समय उपलब्ध नहीं। करण उपरत हैं; यह करणगत अभाव है, आत्मा या मूल चेतना का विनाश नहीं।
+
+अन्त में सुरेश्वर द्वारा भर्तृप्रपञ्च पर किये गये ‘सन्मात्रग्राही प्रत्यक्ष’ आदि आक्षेप सामने आते हैं। लेखक कहता है कि ऐसे व्यापक ज्ञानमीमांसक सिद्धान्त को इस श्रुति पर अनिवार्य नहीं थोपा जा सकता।
+
+**स्कैन पृष्ठ 20**
+
+‘सन्मात्रग्राही प्रत्यक्ष’ की चर्चा आगे बढ़ती है। मण्डनमिश्र और सुरेश्वर ने कुमारिल आदि की आपत्तियों के उत्तर में निर्विशेष सत्ता-ग्रहण का सिद्धान्त विकसित किया, पर उससे यह सिद्ध नहीं होता कि बृहदारण्यक यहाँ सभी भेदों को मिथ्या कहता है।
+
+फिर मुख्य वचन:
+
+> न हि द्रष्टुर्दृष्टेर्विपरिलोपो विद्यते ।
+>
+> “द्रष्टा की दृष्टि का विनाश नहीं होता।”
+
+लेखक *दृष्टि* को जीव का धर्मभूतज्ञान मानता है। सूर्यप्रकाश की तरह उसका संकोच-विकास हो सकता है पर उसका अस्तित्व नष्ट नहीं होता। आत्मा स्वयं स्थिर है, ज्ञान कर्मानुसार संकुचित-विकसित होता है। आत्मा का कूटस्थत्व इसलिए धर्मशून्यता नहीं।
+
+> प्राज्ञेनात्मना संपरिष्वक्तः ।
+>
+> “प्राज्ञ आत्मा द्वारा आलिङ्गित,”
+
+में जीव और परमात्मा का वास्तविक निकट संसर्ग है, तादात्म्य नहीं। प्रिय के आलिङ्गन की उपमा में दो व्यक्ति मानने पड़ते हैं। ब्रह्मसूत्र भी सुषुप्त जीव और परमात्मा का भेद स्थापित करता है।
+
+अजातशत्रु-ब्राह्मण से उद्धरण है:
+
+> एष एतस्मिन् विज्ञानमये पुरुषे ... यथोऽन्तर्हृदय आकाशस्तस्मिन् शेते ।
+>
+> “यह जीव इन्द्रियविज्ञानों को समेटकर हृदयाकाश में शयन करता है ...”
+
+और:
+
+> स यथा महाराजो जानपदान् गृहीत्वा स्वे जानपदे यथाकामं परिवर्तेत, एवमेवैष एतत्प्राणान् गृहीत्वा स्वे शरीरे यथाकामं परिवर्तते ।
+>
+> “जैसे महाराज प्रजाजनों को साथ लेकर अपने प्रदेश में इच्छानुसार विचरता है, वैसे यह प्राणों को लेकर अपने शरीर में इच्छानुसार विचरता है।”
+
+यह इन्द्रिय-उपरम और ज्ञान-संकोच बताता है, न इन्द्रियों का कारण में सर्वथा लय और न द्वैत का नाश।
+
+माध्यन्दिन-पाठ है:
+
+> पश्यन्नेव तद् द्रव्यं न पश्यति ...
+>
+> “देखता हुआ भी उस वस्तु को नहीं देखता ...”
+
+बाह्य वस्तु इन्द्रिय-संबन्ध से जानी जाती है; सुषुप्ति में वही सम्बन्ध नहीं। इसलिए “दूसरा नहीं” का अर्थ “उस समय इन्द्रिय-व्यापार से जुड़ा दूसरा विषय नहीं” है।
+
+फिर:
+
+> अनन्वागतं पुण्येन, अनन्वागतं पापेन ।
+>
+> “पुण्य से अस्पृष्ट, पाप से अस्पृष्ट।”
+
+इससे स्पष्ट है कि सुषुप्ति में जाग्रत-विषयज्ञान उत्पन्न करने वाली कर्मगत स्थिति अस्थायी रूप से अप्रभावी है। आगे “यत्र वा अन्यदिव स्यात्” को इसी क्रम में पढ़ना चाहिए।
+
+*गुरुचन्द्रिका* भी कहती है कि सुषुप्ति में स्थूल विभक्त पदार्थ ज्ञान में उपस्थित नहीं, यद्यपि उनके सूक्ष्म संस्कार/कारणरूप बने रह सकते हैं। इससे सर्वद्वैत-मिथ्यात्व सिद्ध नहीं होता।
+
+**स्कैन पृष्ठ 21**
+
+*गुरुचन्द्रिका* के अर्थ का आगे परीक्षण है। जब श्रुति कहती है:
+
+> न बाह्यं किंचन वेद नान्तरम् ।
+>
+> “वह न बाह्य कुछ जानता है, न आन्तरिक,”
+
+तो इसका अर्थ सुषुप्ति में सामान्य बाह्य-आन्तरिक ज्ञान का अभाव है, बाह्य-आन्तरिक सत्ताओं का नाश नहीं।
+
+> प्राज्ञेनात्मना संपरिष्वक्तः ।
+>
+> “प्राज्ञ आत्मा द्वारा आलिङ्गित,”
+
+जीव के विषय में है। अजातशत्रु-ब्राह्मण और ब्रह्मसूत्र दोनों सुषुप्त जीव का ब्रह्म में शयन कहते हैं; इससे शयिता और आश्रय का सम्बन्ध सिद्ध है, अभेद नहीं।
+
+अतः ‘दूसरे का अभाव’ इन्द्रियसंबद्ध दूसरे विषय का अभाव है। हर दूसरी सत्ता का लय नहीं; प्रत्येक सुषुप्ति में पंचभूत प्रकृति में विलीन नहीं होते।
+
+> ततोऽन्यद्विभक्तं यत्पश्येत् ।
+>
+> “उससे पृथक् वह दूसरा जिसे वह देखे,”
+
+का अर्थ भी चक्षु आदि से विभक्त रूप में उपलब्ध दृश्य है। करण निष्क्रिय होने से वह ज्ञात नहीं होता।
+
+फिर:
+
+> अनन्वागतं पुण्येन, अनन्वागतं पापेन ।
+>
+> “पुण्य से अस्पृष्ट, पाप से अस्पृष्ट,”
+
+जाग्रत-विषयज्ञान के कर्मकारण के अस्थायी उपरम को बताता है। इससे पहले स्वप्न-सुषुप्ति का वचन है:
+
+> अथ यत्र सुप्तो न कंचन कामं कामयते न कंचन स्वप्नं पश्यति ...
+>
+> “जब सुप्त पुरुष कोई कामना नहीं करता और कोई स्वप्न नहीं देखता ...”
+
+उपनिषद् इन अवस्थाओं के ज्ञानभेद को स्वयं बताती है, जाग्रत-जगत् को मिथ्या घोषित नहीं करती।
+
+अतः सुषुप्ति में जाग्रत-दर्शन का अभाव इन्द्रियों और कर्मजन्य संचालन के उपरम से है। इससे आत्मेतर वस्तुओं की मिथ्यात्वता निकालना अनुचित है।
+
+अब *प्राज्ञ* शब्द का व्युत्पत्तिविचार आता है। यह *ज्ञा* धातु से है, अतः ज्ञानरहित निर्विशेष सत्ता इसका स्वाभाविक अर्थ नहीं हो सकती। माण्डूक्य कहती है:
+
+> यत्र सुप्तो न कंचन कामं कामयते न कंचन स्वप्नं पश्यति तत् सुषुप्तम् । सुषुप्तस्थान एकीभूतः प्रज्ञानघन एवानन्दमयो ह्यानन्दभुक् चेतोमुखः प्राज्ञस्तृतीयः पादः ।
+>
+> “जहाँ सुप्त पुरुष कोई कामना नहीं करता और कोई स्वप्न नहीं देखता, वह सुषुप्ति है। सुषुप्ति-स्थान में एकीभूत, प्रज्ञानघन, आनन्दमय, आनन्दभुक्, चेतोमुख प्राज्ञ तीसरा पाद है।”
+
+पृष्ठ के अन्त में *प्राज्ञ* के यथार्थ अर्थ की चर्चा आगे बढ़ती है।
+
+**स्कैन पृष्ठ 22**
+
+माण्डूक्य-भाष्य में *प्राज्ञ* की व्याख्या की जाती है। एक अर्थ—भूत-भविष्य का ज्ञाता; दूसरा—ज्ञान उसकी विशिष्ट प्रकृति है। दोनों में *ज्ञा* धातु और ज्ञानार्थ ही केन्द्र में है। इसे पूर्णतः ज्ञानरहित निर्विशेष सत्ता कहना स्वाभाविक नहीं।
+
+विशेष *घञ्* प्रत्यय से निर्विशेषार्थ सिद्ध करने की व्याकरणिक युक्ति का लेखक खण्डन करता है। पाणिनीय सूत्र, महाभाष्य और उदाहरणों की समीक्षा कर वह कहता है कि प्रतिपक्ष की अपेक्षित व्युत्पत्ति सिद्ध नहीं होती; अतः ज्ञानपरक व्युत्पत्ति ही उपयुक्त है।
+
+इसके बाद माण्डूक्य स्वयं कहती है:
+
+> एष सर्वेश्वर एष सर्वज्ञ एषोऽन्तर्याम्येष योनिः सर्वस्य प्रभवाप्ययौ हि भूतानाम् ।
+>
+> “वही सर्वेश्वर, सर्वज्ञ, अन्तर्यामी और सबकी योनि है; भूतों का प्रभव और अप्यय उसी से है।”
+
+अतः यहाँ प्राज्ञ सर्वज्ञता, ईश्वरत्व, अन्तर्यामित्व और कारणत्व से विशिष्ट है, निर्विशेष नहीं।
+
+दहराधिकरण की चर्चा में जीवों की प्रतिदिन ब्रह्म-गति से दहराकाश का ब्रह्मत्व सिद्ध किया जाता है:
+
+> इमाः सर्वाः प्रजा अहरहर्गच्छन्त्य एतं ब्रह्मलोकं न विन्दन्ति ।
+>
+> “ये सभी प्रजाएँ प्रतिदिन इस ब्रह्मलोक को जाती हैं, पर इसे जान नहीं पातीं।”
+
+और:
+
+> सता सोम्य तदा सम्पन्नो भवति ।
+>
+> “हे सोम्य, तब वह सत् से सम्पन्न/संयुक्त होता है।”
+
+सुषुप्ति में जीव ब्रह्म को ‘जाता’ है, इसलिए सम्बन्ध प्राप्ति और संसर्ग का है, मिथ्याभेद-निवृत्ति से तादात्म्य का नहीं।
+
+फिर:
+
+> सलिल एको द्रष्टाऽद्वैतो भवति ।
+>
+> “जल के समान द्रष्टा एक और अद्वैत हो जाता है।”
+
+सुरेश्वर ‘एक’ से सजातीयभेद और ‘अद्वैत’ से द्वितीय का निषेध लेते हैं। लेखक आपत्ति करता है कि सुषुप्ति में कर्मसंस्कार बने रहते हैं और श्रुति जीव-ब्रह्मभेद भी सिद्ध करती है। अतः समस्त सजातीय-विजातीय भेद का निषेध यहाँ सम्भव नहीं।
+
+सन्दर्भानुसार अर्थ यह है कि द्रष्टा प्रकट विभक्त विषय-सम्बन्धों से रहित है। ‘अद्वैत’ कर्मजनित विभक्त अनुभव का निषेध करता है, जीव-परमात्मा भेद का नहीं।
+
+> न हि द्रष्टुर्दृष्टेर्विपरिलोपो विद्यते ।
+>
+> “द्रष्टा की दृष्टि का विनाश नहीं होता,”
+
+जीव-चेतना की स्थिरता की पुष्टि करता है। सुषुप्ति में करणों का व्यापार रुकता है, पर धर्मभूतज्ञान नष्ट नहीं, केवल संकुचित रहता है।
+
+**स्कैन पृष्ठ 23**
+
+अब:
+
+> सलिल एको द्रष्टाऽद्वैतो भवति ।
+>
+> “द्रष्टा जल के समान एक और अद्वैत होता है,”
+
+का निष्कर्ष दिया जाता है। ‘द्रष्टा’ वही जीव है जिसे पहले प्राज्ञ आत्मा से आलिङ्गित कहा गया है। आलिङ्गन तादात्म्य नहीं, क्योंकि प्रिय के आलिङ्गन की उपमा में दो व्यक्ति अनिवार्य हैं; यहाँ अत्यन्त निकट संसर्ग अभिप्रेत है।
+
+*सलिल* शब्द इस श्रुति की ओर संकेत करता है:
+
+> यथोदकं शुद्धे शुद्धमासिक्तं तादृगेव भवति ।
+>
+> “जैसे शुद्ध जल शुद्ध जल में डाला जाए तो वैसा ही हो जाता है।”
+
+श्रुति “वही वस्तु हो जाता है” नहीं, “वैसा हो जाता है” कहती है। अतः उपमा साम्य और अविभक्त-संसर्ग बताती है, व्यक्तित्व-नाश नहीं। मुक्ति में भी जीव शुद्ध जल के समान परमात्मा से अबाध संसर्ग प्राप्त करता है, पर जीव ही रहता है।
+
+इसलिए *अद्वैत* का अर्थ कर्मजनित विभक्त अनुभव का अभाव है। पहले ही कहा गया:
+
+> ततोऽन्यद्विभक्तं यत्पश्येत् ।
+>
+> “उससे पृथक् वह दूसरा जिसे वह देखे,”
+
+अर्थात् निषेध विभक्त, स्वतन्त्र-गृहीत द्वैत का है।
+
+छान्दोग्य कहती है:
+
+> एतं ब्रह्मलोकं न विन्दन्ति ।
+>
+> “वे इस ब्रह्मलोक को नहीं पहचानते,”
+
+और मुक्तावस्था के लिए:
+
+> धूत्वा शरीरमकृतं कृतात्मा ब्रह्मलोकमभिसंभवामि ।
+>
+> “शरीर को झाड़कर, कृतात्मा होकर, मैं ब्रह्मलोक को प्राप्त होता हूँ।”
+
+तथा:
+
+> अस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसंपद्य स्वेन रूपेणाभिनिष्पद्यते ।
+>
+> “इस शरीर से उठकर परम ज्योति को प्राप्त कर अपने स्वरूप में अभिव्यक्त होता है।”
+
+दहरविद्या में भी यही प्राप्ति कही गई है। अतः सुषुप्ति और मोक्ष में प्राप्त ब्रह्म एक वस्तुगत परम वास्तविकता है, जीव का ही मिथ्याभेद हटने पर बचा हुआ स्वरूप नहीं।
+
+अजातशत्रु-ब्राह्मण कहता है:
+
+> स वा अयमात्मा सर्वेषां भूतानामधिपतिः सर्वेषां भूतानां राजा ।
+>
+> “यह आत्मा सभी भूतों का अधिपति और राजा है।”
+
+आगे उसी के अन्तर्यामी रूपों का वर्णन है। राजा-प्रजा सम्बन्ध निकटता और आश्रय से संगत है, संख्यात्मक तादात्म्य से नहीं।
+
+अद्वैत-पक्ष की आपत्ति—कि मुक्ति में कोई नया ज्ञान या नया आनन्द प्रकट मानना उचित नहीं—के उत्तर में लेखक कहता है कि जीव का धर्मभूतज्ञान पहले से वास्तविक है। मुक्ति में कर्मजनित संकोच हटता है और पूर्ण विकास प्रकट होता है। सुषुप्ति में भी यही संकोच देखा जाता है। अतः नई सत्ता बनाने की आवश्यकता नहीं।
+
+छान्दोग्य का ‘अपहतपाप्मा’ आत्मा इसी प्रकार समझना चाहिए। दहर-ब्रह्म के गुण मुक्त जीव में कृपापूर्वक प्रकट होते हैं और:
+
+> अस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसंपद्य स्वेन रूपेणाभिनिष्पद्यते ।
+>
+> “शरीर से उठकर परम ज्योति को प्राप्त हो वह अपने स्वरूप में प्रकट होता है,”
+
+सिद्ध करता है कि मोक्ष आत्मस्वरूप की अभिव्यक्ति है, आत्मनाश नहीं।
+
+**स्कैन पृष्ठ 24**
+
+अब लेखक उस अद्वैत-व्याख्या का परीक्षण करता है जिसमें ‘अपहतपाप्मत्व’ आदि गुण अन्ततः केवल ईश्वर के माने जाते हैं और जीव ईश्वराभेदज्ञान से उन्हें प्राप्त करता है। शाङ्करभाष्य में एक मत का खण्डन है जहाँ जीव उपाधिजन्य आभास है; अविद्याजनित कर्तृत्व-भोक्तृत्व मिटने पर ईश्वरस्वरूप के अपहतपाप्मत्व आदि गुण ज्ञान से उपलब्ध कहे जाते हैं।
+
+लेखक इसे उस दूसरे अद्वैत-पक्ष से अलग करता है जिसमें किसी अर्थ में ‘पारमार्थिक जीव’ स्वीकार कर अन्ततः ब्रह्म से अभेद किया जाता है। ब्रह्मविद्याभरण और अन्य उपव्याख्याएँ इन भिन्न मतों को स्पष्टतः पहचानती हैं।
+
+मुख्य श्रुति है:
+
+> एष संप्रसादोऽस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसंपद्य स्वेन रूपेणाभिनिष्पद्यते ।
+>
+> “यह सम्प्रसाद इस शरीर से उठकर परम ज्योति को प्राप्त होता है और अपने स्वरूप में अभिव्यक्त होता है।”
+
+लेखक के अनुसार *परं ज्योतिः* सूर्यादि सीमित ज्योति नहीं, परमात्मा है। मुक्त जीव शरीर छोड़कर उस परम ज्योति को प्राप्त करता और अपने शुद्ध स्वरूप में प्रकट होता है। क्रम स्पष्ट है—पहले परमात्मा की प्राप्ति, फिर जीव के निजस्वरूप की अभिव्यक्ति; न कि जीव का निर्विशेष चेतना में लोप।
+
+ब्रह्मविद्याभरण में अद्वैतार्थ यह दिया जाता है कि जीव वेदान्तविचार से शरीररहित आत्मस्वरूप को जानकर शुद्ध विज्ञानमात्र रूप में प्रकट होता, फिर परमज्योति को प्राप्त करता है। लेखक कहता है कि स्वयं यह क्रम भी जीव और प्राप्तव्य परमात्मा का भेद दिखाता है।
+
+अप्पय्यदीक्षित के *सिद्धान्तलेशसंग्रह* में प्रतिबिम्बवाद आता है: ईश्वर मूल मुख, जीव अनेक दर्पणों के प्रतिबिम्ब। एक दर्पण हटे तो उसका प्रतिबिम्ब मिटेगा, मूल मुख और अन्य प्रतिबिम्ब बने रहेंगे। इसी प्रकार एक जीव की अविद्या नष्ट होने पर उसका प्रतिबिम्ब-जीवभाव मिटेगा, पर अन्य जीव और ईश्वर अन्य अविद्याओं के कारण बने रहेंगे।
+
+लेखक बताता है कि इस मत में मुक्त को कुछ ईश्वरसदृश गुण मिलते हैं, पर सीमा सहित। ब्रह्मसूत्र हैं:
+
+> जगद्व्यापारवर्जं प्रकरणादसन्निहितत्वाच्च ।
+>
+> “जगत्-सृष्टि आदि व्यापार को छोड़कर, प्रकरण और असन्निधि के कारण।”
+
+और:
+
+> भोगमात्रसाम्यलिङ्गाच्च ।
+>
+> “और क्योंकि लिङ्ग केवल भोग-साम्य बताता है।”
+
+अतः मुक्त जीव ईश्वर के साथ भोग और कुछ शक्तियों में साम्य पा सकता है, पर जगत्-सृष्टि-स्थिति-लय का निरपेक्ष स्वातन्त्र्य नहीं। लेखक के सिद्धान्त में यह भेद निर्णायक है।
+
+अन्त में वह उस मत की आलोचना आरम्भ करता है जिसमें जीव और ईश्वर में अनुगत ‘शुद्ध चैतन्यसामान्य’ ही अन्ततः रहता है। यदि वह भी सर्वमुक्ति तक ही मान्य हो, तो श्रुति और तर्क दोनों की कठिनाइयाँ उठती हैं।
+
+**स्कैन पृष्ठ 25**
+
+*सिद्धान्तलेशसंग्रह* के व्याख्याकार को उद्धृत कर लेखक बताता है कि प्रतिबिम्बवाद अद्वैत की एकमात्र सर्वमान्य व्याख्या नहीं। विभिन्न अद्वैत-परम्पराएँ प्रतिबिम्ब, अवच्छेद, आभास और उनके मिश्र रूप मानती हैं। विवरण, भामती, पञ्चपादिका, संक्षेपशारीरक और उत्तरवर्ती आचार्यों के मत अलग हैं।
+
+यही मतभेद जीव क्या है, ईश्वर क्या है और मोक्ष में क्या बचता है—इन प्रश्नों पर है। अतः किसी एक प्रतिबिम्ब-मॉडल को उपनिषदों का निर्विवाद अर्थ नहीं माना जा सकता।
+
+अप्पय्यदीक्षित विभिन्न पक्षों को इस प्रकार समन्वित करना चाहते हैं कि जीव-ईश्वर एक शुद्ध चेतना होते हुए भी भिन्न उपाधियों की अभिव्यक्ति से भेदित कही जा सके। लेखक के अनुसार इससे श्रुति के प्रत्यक्ष प्राप्ति, कृपा, नियमन और भेदवाक्य सुरक्षित नहीं रहते।
+
+फिर:
+
+> तत्त्वमसि ।
+>
+> “तू वही है।”
+
+पर प्रश्न है—*तत्* नपुंसकलिङ्ग में क्यों? केवल यह कहना पर्याप्त नहीं कि:
+
+> सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम् ।
+>
+> “हे सोम्य, आरम्भ में यह केवल सत् था, एकमेव अद्वितीय,”
+
+में *सत्* नपुंसक है, क्योंकि आगे वही चेतन कर्ता रूप में आता है:
+
+> तदैक्षत बहु स्याम् ...
+>
+> “उसने विचार किया—मैं बहुत होऊँ ...”
+
+इसलिए नपुंसक *तत्* के पीछे कारण-कार्य विषयक गहरा अर्थ है।
+
+नाम-रूप-व्याकरण वचन में पहले अविभक्त कारणावस्था और फिर नामरूप-विभाग आता है। *विकार* का अर्थ कारणद्रव्य का नाश नहीं; वह अवस्था-प्रकाश, संकोच-विकास या आश्रय से अविनाभूत नया प्रकार हो सकता है।
+
+अतः *तत्त्वमसि* का ‘तत्’ ब्रह्म को उस कारण-धर्मि रूप में सूचित करता है जिसके प्रकार अनेक कार्य हैं। समानाधिकरण उपादान-उपादेय सम्बन्ध के कारण है, जीव-परमात्मा भेद मिटाने वाले संख्यात्मक तादात्म्य के कारण नहीं।
+
+अन्त में सुवर्ण और आभूषण की उपमा है: कटक, मुकुट, कुण्डल आदि रूप भिन्न हैं, पर उपादानस्वर्ण से अभिन्न आश्रित रूप हैं। यही ढाँचा महावाक्यों पर लगाया जाता है।
+
+**स्कैन पृष्ठ 26**
+
+विष्णुपुराण से उद्धरण है:
+
+> कटकमुकुटकर्णिकादिभेदैः कनकमभेदमपीष्यते यथैकम् । सुरपशुमनुजादिकल्पनाभिर्हरिरखिलाभिरुदीर्यते तथैकः ॥
+>
+> “जैसे कटक, मुकुट, कुण्डल आदि भेदों में एक ही स्वर्ण अभिन्न कहा जाता है, वैसे देव, पशु, मनुष्य आदि सभी कल्पनाओं/नामों से एक ही हरि कहा जाता है।”
+
+लेखक इसे आभूषण-मिथ्यात्व नहीं मानता। स्वर्ण उपादान है, आभूषण वास्तविक प्रकार। उसी प्रकार हरि सबका अन्तरात्मा और उपादानाधार है; इसलिए देव, मनुष्य, पशु आदि शब्द सम्बन्धवश अन्ततः हरि तक पहुँच सकते हैं।
+
+यही कुंजी है:
+
+> तत्त्वमसि श्वेतकेतो ।
+>
+> “हे श्वेतकेतु, तू वही है।”
+
+‘त्वम्’ सीधे जीव श्वेतकेतु को बताता है, किन्तु उसी जीव के अन्तर्यामी हरि तक भी तात्पर्य पहुँचता है। समानाधिकरण उपादान-उपादेय और शरीर-आत्मा सम्बन्ध से है।
+
+छान्दोग्य का वचन:
+
+> सर्वं खल्विदं ब्रह्म तज्जलानिति शान्त उपासीत ।
+>
+> “यह सब निश्चय ही ब्रह्म है; उससे उत्पन्न, उसमें लीन और उसमें स्थित होने के कारण शान्त होकर उपासना करे।”
+
+उत्पत्ति, लय और स्थिति स्वयं “सब ब्रह्म है” के हेतु हैं। अतः अभेद कारणात्मक और सम्बन्धात्मक है।
+
+वृत्तिकार का भाव:
+
+> सर्वं ब्रह्म ... सर्वात्मा ब्रह्मेशः ।
+>
+> “सब ब्रह्म है ... ईश ब्रह्म सर्वात्मा है,”
+
+भी इसी अर्थ में है। *आत्मन्* अन्तर्यामी, धारक, नियन्ता का सम्बन्ध बताता है।
+
+प्रतर्दनविद्या में उपसंहार:
+
+> स एष आत्मा ...
+>
+> “यही आत्मा है ...”
+
+और ब्रह्मसूत्र-व्याख्या दिखाती है कि वक्ता और परमात्मा भिन्न होते हुए भी अन्तरात्मभाव से अभेदभाषा सम्भव है।
+
+गीता फिर कहती है:
+
+> ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति ... तत्प्रसादात्परां शान्तिं स्थानं प्राप्स्यसि शाश्वतम् ।
+>
+> “ईश्वर सभी भूतों के हृदय में स्थित हैं ... उनकी कृपा से परम शान्ति और शाश्वत स्थान प्राप्त होगा।”
+
+यह पिता-पुत्रवत् कृपा और आश्रितता का सम्बन्ध है। ऋग्वेद का द्वा-सुपर्ण मन्त्र भी इसी प्रकार पढ़ा जाता है।
+
+अन्तर्यामि-ब्राह्मण की पुनरुक्ति:
+
+> एष त आत्मान्तर्याम्यमृतः ।
+>
+> “यही तुम्हारा आत्मा, अन्तर्यामी, अमृत है,”
+
+सिद्ध करती है कि ‘आत्मा’ का प्रयोग नियन्ता-नियम्य भेद रहते हुए भी होता है।
+
+**स्कैन पृष्ठ 27**
+
+अन्तर्यामि-ब्राह्मण का यही वाक्य बार-बार आता है:
+
+> एष त आत्मान्तर्याम्यमृतः ।
+>
+> “यही तुम्हारा आत्मा, अन्तर्यामी, अमृत है।”
+
+नियम्य और अन्तर्यामी भिन्न हैं, फिर भी अन्तर्यामी को उसका आत्मा कहा गया है। महावाक्यों की समानाधिकरण-भाषा के लिए यही प्रतिमान पर्याप्त है।
+
+प्रतर्दनविद्या और इन्द्र के प्रथमपुरुष वचनों की चर्चा में प्रश्न उठता है—क्या “मैं” कहने से जीव-ब्रह्म का संख्यात्मक अभेद सिद्ध होता है? लेखक कहता है कि वक्ता अन्तर्यामी परमात्मा की दृष्टि से बोल सकता है; शास्त्र में शरीरवाचक शब्द का अन्तर्यामी आत्मा तक जाना सामान्य है।
+
+ब्रह्मसूत्र-सिद्धान्त है:
+
+> शास्त्रदृष्ट्या तूपदेशो वामदेववत् ।
+>
+> “उपदेश शास्त्रदृष्टि से है, वामदेव के समान।”
+
+वामदेव का स्वयं को मनु, सूर्य आदि कहना यह नहीं कि व्यक्ति वामदेव संख्यात्मक रूप से सभी बन गये। सर्वान्तर्यामी परमात्मा को अपने अन्तरात्मा रूप में जानने से ऐसा वचन सम्भव है।
+
+यह अर्थ नामित अनेक सत्ताओं की वास्तविकता बचाता है। अद्वैत में उन्हें अविद्याकृत रूप मानकर उसी पद्य से सर्वाभेद सिद्ध करना लेखक को असंगत लगता है।
+
+*तत्त्वमसि* पर लौटकर कहा जाता है कि कारण-ब्रह्म वास्तविक प्रकारों से बहु होकर भी उनका अन्तरात्मा है। ‘तत्’ उसी ब्रह्म को, ‘त्वम्’ जीव सहित अन्तर्यामी ब्रह्म को सूचित करता है। वाक्य अविनाभाव-परतन्त्रता बताता है, जीव-विलोप नहीं।
+
+**स्कैन पृष्ठ 28**
+
+अब शरीर-आत्मभाव को और स्पष्ट किया जाता है। जो किसी को धारण, नियंत्रित और भीतर से संचालित करे वह उसके लिए ‘आत्मा’ कहलाता है; शरीरवाचक शब्द भी अविनाभाव से अन्तर्यामी आत्मा को सूचित कर सकता है। यह केवल ढीला रूपक नहीं, वास्तविक परतन्त्र सम्बन्ध है।
+
+इसलिए देव, मनुष्य, पशु, पृथ्वी, जल आदि शब्द भी ब्रह्म के अन्तरात्मा और उपादान होने के प्रसङ्ग में ब्रह्मपर्यन्त तात्पर्य पा सकते हैं। महावाक्यों की यह एकरूप कुंजी है।
+
+लेखक अद्वैत की *लक्षणा* की आलोचना करता है जिसमें ‘तत्’ और ‘त्वम्’ के विरोधी अर्थांश छोड़कर केवल निर्विशेष चैतन्य रखा जाता है। यदि प्रत्यक्ष अर्थ शरीर-आत्मभाव से पहले ही संगत हैं, तो ऐसी भागत्यागलक्षणा अनावश्यक है।
+
+अनेक श्रुतियों में ब्रह्म का प्रवेश, अन्तरात्मभाव, धारण और नियमन कहा गया है। यदि जीव पहले से कठोर अर्थ में वही ब्रह्म होता, तो ये वचन अनर्थक होते। वे तभी सार्थक हैं जब नियन्ता परमात्मा भिन्न होते हुए भी अन्तर्यामी रूप से अविनाभाव उपस्थित हो।
+
+पृष्ठ के अन्त में मन, प्राण और जीव के भेद की चर्चा आरम्भ होती है, क्योंकि कुछ अद्वैत सुषुप्ति-व्याख्याएँ इन कार्यों को अविद्या में विलीन मानती हैं।
+
+**स्कैन पृष्ठ 29**
+
+अजातशत्रु-संवाद का प्रश्न है:
+
+> य एष विज्ञानमयः पुरुषः क्व तदाऽभूत्, कुत एतदागात्?
+>
+> “यह विज्ञानमय पुरुष तब कहाँ था और कहाँ से आया?”
+
+उत्तर है:
+
+> य एषोऽन्तर्हृदय आकाशस्तस्मिन् शेते ।
+>
+> “वह हृदय के भीतर के आकाश में शयन करता है।”
+
+लेखक उस आकाश को दहरविद्या के अनुसार परमात्मा मानता है। अतः विज्ञानमय जीव सुषुप्ति में परमात्मा में विश्राम करता है।
+
+अद्वैत-पक्ष अहंकार, मन और प्राण को अविद्यापरिणाम बताकर सुषुप्ति में कारणलय मानता है। लेखक आपत्ति करता है कि श्रुति-स्मृति मन और प्राण को स्पष्टतः अलग रखती हैं।
+
+एकादश इन्द्रियों में मन गिना जाता है, प्राण अलग। ब्रह्मसूत्र भी प्राण को इन्द्रिय से भिन्न बताता है:
+
+> न वायुक्रिये पृथगुपदेशात् ।
+>
+> “प्राण केवल वायु या क्रिया नहीं, क्योंकि उसका पृथक् उपदेश है।”
+
+अन्य सूत्रों में भी प्राण को करण नहीं और मन को करण माना गया है। यदि मन-प्राण एक होते, तो यह पूरा भेद असंगत हो जाता।
+
+इसलिए सुषुप्ति में उचित अर्थ है—इन्द्रियव्यापार का उपरम और जीवज्ञान का संकोच; न कि अन्तःकरण का निर्विशेष अविद्या में सर्वथा लय।
+
+अब लेखक दृष्टिसृष्टि और एकजीववाद की आलोचना की ओर बढ़ता है।
+
+**स्कैन पृष्ठ 30**
+
+अद्वैत का एकजीववाद और दृष्टिसृष्टिवाद स्पष्ट रूप से सामने आता है। बृहदारण्यक-व्याख्या का कथन है:
+
+> ब्रह्मैव स्वाविद्यया संसरति, स्वाविद्यया मुच्यते ।
+>
+> “ब्रह्म ही अपनी अविद्या से संसार करता और अपनी अविद्या के नाश से मुक्त होता है।”
+
+मण्डनमिश्र, *संक्षेपशारीरक* और उत्तरवर्ती अद्वैती ऐसे एकजीव-पक्षों की चर्चा करते हैं जहाँ अनेक जीव एक मुख्य जीव के अनुभव में कल्पित हैं। उद्धृत श्लोक सामान्य, मध्यम और उच्च अधिकारी की दृष्टि में क्रमशः अधिक सूक्ष्म एकत्व बताते हैं।
+
+अन्य पद्य कहते हैं कि अनन्त भूत-भविष्य, बद्ध-मुक्त जीव और विशाल जगत् एक जीव की चेतना में स्वप्नवत् प्रक्षिप्त हो सकते हैं—जैसे थोड़े स्वप्नकाल में असंख्य वर्ष और व्यक्ति अनुभव होते हैं।
+
+मत का सार: ब्रह्म अविद्या से जीवभाव ग्रहण करता है; उसी जीव की अविद्या दृश्य जगत् का उपादान और निमित्त बनती है; देहभेद से अनेक जीवों की भ्रान्ति उत्पन्न होती है; गुरु-शास्त्र-श्रवण-मनन-निदिध्यासन से उसी एक जीव को ब्रह्मसाक्षात्कार और मोक्ष होता है।
+
+*सिद्धान्तबिन्दु* और *अद्वैतसिद्धि* इसके विभिन्न रूप बताते हैं—अविद्योपहित चेतना ईश्वर, प्रतिबिम्बित चेतना जीव, अनुपहित शुद्ध चेतना परमार्थ; अथवा एकजीव-दृष्टिसृष्टि को मुख्य वेदान्तसिद्धान्त मानना।
+
+कठिनाई यह है कि यदि एक जीव की दृष्टि से ही जगत् बनता है, तो यज्ञ से स्वर्ग, श्रवण से ज्ञान, भूतों से शरीर आदि शास्त्रीय कारण-सम्बन्ध भी स्वप्न के आन्तरिक नियम बन जाते हैं। अद्वैती उत्तर देता है कि स्वप्न में भी कारणक्रम दिखता है और व्यवहार-स्वप्न में बाधा के भेद हैं।
+
+लेखक का उद्देश्य दिखाना है कि यह जटिल निर्माण शास्त्र के सहज वास्तविक ईश्वर, जीव, कर्म और जगत्-वर्णन से बहुत दूर है।
+
+**स्कैन पृष्ठ 31**
+
+दृष्टिसृष्टि-पक्ष इस प्रकार के वचनों का आश्रय लेता है:
+
+> एक एव अस्मादात्मनः ... लोकाः, वेदाः, सर्वाणि भूतानि ... व्युच्चरन्ति ।
+>
+> “इस एक आत्मा से ... लोक, वेद और सभी भूत निकलते हैं।”
+
+इसे वे सुषुप्ति से उठते एक जीव द्वारा जगत्-प्रक्षेप मानते हैं। साथ ही:
+
+> न तु तद्द्वितीयमस्ति ततोऽन्यद्विभक्तं यत्पश्येत् ।
+>
+> “वहाँ उससे पृथक् कोई दूसरा नहीं जिसे वह देखे,”
+
+से सुषुप्ति में सम्पूर्ण प्रपञ्च-लय सिद्ध करते हैं।
+
+लेखक उत्तर देता है कि नाड़ियों और हृदय के वचन सुषुप्ति की गति और स्थान बताते हैं; वे यह नहीं कहते कि सुषुप्ति में नाड़ियाँ और अन्य सभी जीव असत् हो जाते हैं। अजातशत्रु-संवाद के कालवाचक शब्दों का सहज अर्थ है—जीव कहाँ गया और कहाँ से लौटा।
+
+*गुरुचन्द्रिका* में भी तत्काल पूर्व विषय जीव है। “इस आत्मा से” का जीवपर प्रयोग तभी सम्भव है जब जीव को ब्रह्म से अविनाभाव मानें; वास्तविक कारणशक्ति ब्रह्म की है, जीव की निजी अविद्या की नहीं।
+
+अजातशत्रु-वचन फिर उद्धृत है:
+
+> यत्रैष एतत्सुप्तोऽभूद्य एष विज्ञानमयः पुरुषः, तदा प्राणानां विज्ञानेन विज्ञानमादाय ... तस्मिन् शेते ।
+>
+> “जब यह विज्ञानमय पुरुष सोया, तब प्राणों के विज्ञान को समेटकर ... वहाँ शयन करता है।”
+
+आगे घ्राण, चक्षु, श्रोत्र और मन के व्यापार-उपरम का विशेष वर्णन है। यह इन्द्रियक्रिया की निवृत्ति है, सम्पूर्ण विश्व की सृष्टि-लय नहीं।
+
+छान्दोग्य का:
+
+> स्वमपीतो भवति ।
+>
+> “वह अपने में गया होता है,”
+
+जीव का अपने परम स्रोत और रक्षक परमात्मा में जाना बताता है। आगे आने वाला राजकुमार-दृष्टान्त इसी तात्पर्य को स्पष्ट करेगा।
+
+अतः एकजीववाद विशेष दृष्टिसृष्टि-आधारित अद्वैतकल्पना है; यह सुषुप्ति-वाक्यों का सहज उपनिषदिक अर्थ नहीं।
+
+**स्कैन पृष्ठ 32**
+
+सुषुप्ति की चर्चा आगे बढ़ती है। लेखक का आग्रह है कि उपनिषदों का आशय न तो यह है कि समस्त वस्तुएँ जीव में पूर्णतः लीन होकर अस्तित्वहीन हो जाती हैं, और न यह कि सोने वाले जीव के लिए सारी भिन्नता केवल मिथ्या है। सोने वाला जीव है, पर उसकी परम शय्या परमात्मा है। अतः नाड़ियों, *पुरीतत्* और ब्रह्म के विषय में आए कथन तीन परस्पर-विरोधी स्थान नहीं, बल्कि एक ही अवस्था के संगत वर्णन हैं।
+
+ब्रह्मसूत्र उद्धृत है:
+
+> तदभावो नाडीषु तच्छ्रुतेरात्मनि च ।
+>
+> “उस [स्वप्न] के अभाव में वह नाड़ियों में होता है—ऐसा श्रुति-वचन होने से—और आत्मा में भी।”
+
+यहाँ *च* (“और”) विशेष महत्त्व रखता है। इससे पुरीतत्, नाड़ियाँ और आत्मा को एक साथ ग्रहण किया जा सकता है। लेखक इसे राजप्रासाद में पर्यङ्क पर सोने से तुलना करता है—व्यक्ति एक ही समय पर्यङ्क पर भी है और राजप्रासाद में भी। इसलिए इन्हें क्रमशः या परस्पर-विरोधी अवस्थाएँ मानना आवश्यक नहीं। मधुसूदन द्वारा स्वीकृत ऐसा क्रमिक अर्थ अस्वीकार किया जाता है।
+
+श्रुति कहती है:
+
+> एवमेवैष एतच्छेते ।
+>
+> “इसी प्रकार यह उस ‘तत्’ में सोता है।”
+
+यहाँ *एतत्* समीपवर्ती वाक्य के *आकाश* को सूचित करता है:
+
+> य एषोऽन्तर्हृदय आकाशस्तस्मिन् शेते ।
+>
+> “हृदय के भीतर जो यह आकाश है, उसमें वह सोता है।”
+
+हृदयस्थ आकाश पहले ही परमात्मवाचक सिद्ध किया गया है। अतः “यह विज्ञानमय पुरुष” जीव है, जिसका करण-व्यापार सुषुप्ति में रुक जाता है और जो परमात्मा में विश्राम करता है।
+
+इसके बाद का दृष्टान्त भी दिया जाता है:
+
+> स यथा कुमारो वा महाराजो वा महाब्राह्मणो वा अतिशयम आनन्दस्य गत्वा शयीत, एवमेवैष एतच्छेते ।
+>
+> “जैसे कोई कुमार, महाराज या महान् ब्राह्मण अत्यधिक आनन्द को प्राप्त होकर शयन करे, उसी प्रकार यह उस ‘तत्’ में सोता है।”
+
+*लघुचन्द्रिका* के अनुसार “तत्” पूर्वोक्त ब्रह्मरूप शयनाधार का विशेषण है। दृष्टान्त का तात्पर्य जीव का ब्रह्म में निरपेक्ष तादात्म्य नहीं, बल्कि ब्रह्म-संबन्ध से असाधारण विश्रान्ति और आनन्द की प्राप्ति है।
+
+फिर यह वचन आता है:
+
+> यथोर्णनाभिस्तन्तुनोच्चरेत्, यथाग्नेः क्षुद्रा विस्फुलिङ्गा व्युच्चरन्ति, एवमेवास्मादात्मनः ... ।
+>
+> “जैसे मकड़ी से तन्तु निकलता है, और जैसे अग्नि से छोटे-छोटे स्फुलिङ्ग निकलते हैं, वैसे ही इस आत्मा से ... ।”
+
+इसे मुण्डकोपनिषद् के वचनों से मिलाया जाता है:
+
+> यथोर्णनाभिः सृजते गृह्णते च ... तथाक्षरात्सम्भवतीह विश्वम् ।
+>
+> “जैसे मकड़ी जाल को निकालती और पुनः समेटती है ... वैसे ही इस जगत् की उत्पत्ति अक्षर से होती है।”
+
+और:
+
+> यथा सुदीप्तात्पावकाद्विस्फुलिङ्गाः सहस्रशः प्रभवन्ते सरूपाः, तथाक्षराद्विविधाः सोम्य भावाः प्रजायन्ते ... ।
+>
+> “जैसे प्रज्वलित अग्नि से सहस्रों उसी प्रकार के स्फुलिङ्ग निकलते हैं, वैसे ही, हे सोम्य, अक्षर से विविध जीव उत्पन्न होते हैं ... ।”
+
+*सरूपाः* का अर्थ यहाँ समान-स्वभाव है, संख्यात्मक अभेद नहीं। जीव चेतनस्वरूप होने से परमात्मा से साम्य रखते हैं, पर उनसे भिन्न रहते हैं। प्रज्वलित अग्नि और छोटे स्फुलिङ्गों का भेद परमात्मा के असङ्कुचित ज्ञान और जीव के सङ्कुचित धर्मभूतज्ञान को भी सूचित करता है। अतः ये दृष्टान्त एकजीववाद नहीं, वास्तविक आश्रितता और साम्य सिद्ध करते हैं।
+
+**स्कैन पृष्ठ 33**
+
+इसी तर्क को और स्पष्ट किया जाता है। “ये सब आत्माएँ निकलती हैं” ऐसा कथन अनेक जीवों का निर्देश करता है, जिनका धर्मभूतज्ञान सङ्कुचित है। स्फुलिङ्ग-दृष्टान्त तभी सार्थक है जब मूल अग्नि और स्फुलिङ्गों में प्रकाशस्वरूप साम्य होते हुए भी अभिव्यक्ति की मात्रा में भेद हो। अतः स्रोत व्यक्तिगत सोता हुआ जीव नहीं, परमात्मा है।
+
+विशेषतः अपादान-विभक्ति पर बल है:
+
+> एवमेवास्मादात्मनः ... ।
+>
+> “इसी प्रकार इस आत्मा से ... ।”
+
+जब अनेक आत्माओं के उससे निकलने का कथन है, तो वह “आत्मा” उनसे भिन्न कारणरूप परमात्मा होना चाहिए। *अन्यार्थश्च* आदि सूत्रों का भी यही आशय बताया जाता है—जीव अन्य से व्युच्चरण करते हैं, इसलिए वह “अन्य” परमात्मा है। मधुसूदनादि द्वारा जीव को ही कारण मानने का यहाँ अवकाश नहीं।
+
+इसके बाद अजातशत्रु-प्रसंग का विस्तृत पाठ उद्धृत है। बालाकि से पूछा जाता है कि सोया हुआ पुरुष कहाँ था और कहाँ से लौटा। उत्तर में हृदय की नाड़ियों, पुरीतत्, प्राण में एकभाव, और वाणी, चक्षु, श्रोत्र तथा मन के उपसंहार का वर्णन है। जागने पर वे पुनः अग्नि से निकलते स्फुलिङ्गों की भाँति प्रवृत्त होते हैं। प्राण के शरीर में स्थित होने की तुलना म्यान में रखे क्षुर और पात्र में स्थित अग्नि से भी की गई है।
+
+लेखक का मुख्य बिन्दु है कि प्रश्नों और उत्तरों की श्रृंखला शयन-स्थान, करणों के उपसंहार और पुनरुत्थान का वर्णन करती है; कहीं भी यह नहीं कहा कि व्यक्तिगत जीव संसार की सृष्टि करता है।
+
+श्रुति कहती है:
+
+> तं हैनं वाग् सर्वैर् नामभिः सहाप्येति, चक्षुः सर्वै रूपैः सहाप्येति, श्रोत्रं सर्वैः शब्दैः सहाप्येति, मनः सर्वैर्ध्यानैः सहाप्येति ।
+>
+> “वाणी सब नामों सहित उसमें प्रवेश करती है, चक्षु सब रूपों सहित, श्रोत्र सब शब्दों सहित, और मन सब धारणाओं सहित उसमें प्रवेश करता है।”
+
+इसका अर्थ इन्द्रियों के व्यापार और उनके विषय-संबन्ध का उपशम है, न कि नाम, रूप, शब्द और बाह्य जगत् का वास्तविक नाश। आगे आत्माओं के उस आत्मा की सेवा करने की तुलना प्रजाओं के राजा की सेवा से है; इससे परम नियन्ता और आश्रित जीवों का भेद सिद्ध होता है।
+
+**स्कैन पृष्ठ 34**
+
+अब “प्राण में एकधा होना” समझाया जाता है:
+
+> अथास्मिन् प्राण एवैकधा भवति ।
+>
+> “तब इस प्राण में वह एकधा हो जाता है।”
+
+*एकधा* का अर्थ निरपेक्ष अद्वैत नहीं, बल्कि भिन्न-भिन्न करण-व्यापारों का उस समय शान्त होना है। इसे बृहदारण्यक के वचन से जोड़ा जाता है:
+
+> सलिल एको द्रष्टाऽद्वैतो भवति ।
+>
+> “जल के समान वह द्रष्टा एक, अद्वैत हो जाता है।”
+
+यहाँ अद्वैत का अर्थ उस अवस्था में ज्ञाता और तत्काल अनुभूत विषयों की प्रकट द्वैतता का अभाव है; जीव और ब्रह्म की नित्य भिन्नता का निषेध नहीं।
+
+क्षुर-म्यान और अग्नि-पात्र के दृष्टान्त बताते हैं कि कोई सत्ता अपने आश्रय में रहते हुए भी कार्यरहित हो सकती है। इसी प्रकार जीव अन्तर्यामी परमात्मा में स्थित रहता है। परमात्मज्ञान की पूर्ण अभिव्यक्ति न होने से सुषुप्ति केवल दुःखाभाव देती है, मोक्ष नहीं। मोक्ष में ज्ञान का पूर्ण विकास और भगवान् के गुणों का अनुभव होता है।
+
+वाणी, चक्षु, श्रोत्र और मन के उपसंहार का तात्पर्य उनके जाग्रत-स्वप्न व्यापार का अभाव है। यदि श्रुति का आशय समस्त वस्तुओं का प्रलय होता, तो वह सीधे ऐसा कहती; पर वह विशेषतः करणों की क्रिया का ही वर्णन करती है।
+
+फिर सूत्र उद्धृत है:
+
+> स एव तु कर्मानुस्मृतिशब्दविधिभ्यः ।
+>
+> “वह वही [जीव] है—कर्म, अनुस्मृति, श्रुति-वचन और विधि के कारण।”
+
+सोने से पहले और जागने के बाद वही जीव है। “मैंने पहले यह देखा था” जैसी स्मृति तभी सम्भव है। यदि नया जीव उत्पन्न होता, तो स्मृति और प्रत्यभिज्ञा असम्भव होती। अतः जाग्रत, स्वप्न और सुषुप्ति में जीव की निरन्तरता सिद्ध है।
+
+**स्कैन पृष्ठ 35**
+
+यहाँ *दृष्टिसृष्टिवाद* और *एकजीववाद* पर प्रत्यक्ष आक्षेप है। छान्दोग्य का वचन उद्धृत है:
+
+> यथा हिरण्यनिधिं निहितमक्षेत्रज्ञा उपर्युपरि सञ्चरन्तो न विन्देयुः, एवमेवेमाः सर्वाः प्रजा अहरहर्गच्छन्त्य एतं ब्रह्मलोकं न विन्दन्ति ।
+>
+> “जैसे स्थान को न जानने वाले लोग छिपे हुए सुवर्ण-निधि के ऊपर बार-बार चलते हुए भी उसे न पाएँ, वैसे ही ये सब प्रजाएँ प्रतिदिन इस ब्रह्मलोक में जाती हैं, किन्तु उसे नहीं जानतीं।”
+
+“सर्वाः प्रजाः” और प्रतिदिन जाने का बहुवचन एकमात्र वास्तविक जीव की धारणा से मेल नहीं खाता। श्रुति अनेक स्थायी जीवों को सोते-जागते बताती है।
+
+उसी प्रकार सोकर उठने पर “जो यहाँ थे, वही फिर होते हैं” जैसी शिक्षा अनेक जीवों की संख्यात्मक निरन्तरता चाहती है। *स एव तु कर्मानुस्मृतिशब्दविधिभ्यः* इसी बात को पुष्ट करता है। जो व्याध पहले था, वही जागने पर भी है। यदि शरीर और अन्य जीव केवल एक द्रष्टा की दृष्टि से पुनः निर्मित होते, तो ऐसी प्रत्यभिज्ञा का अर्थ नहीं बनता।
+
+कैवल्योपनिषद् से जाग्रत, स्वप्न, सुषुप्ति और जीव के विविध भोगों का वर्णन दिया गया है। सुषुप्ति में “सब विलीन” होने का अर्थ वर्तमान ज्ञान-भोगों का उपशम है, जगत् का वास्तविक नाश नहीं।
+
+“तमोऽभिभूत” ज्ञान के आवरण या सङ्कोच को सूचित करता है। “सुखरूपमेति” का अर्थ जीव का अपने स्वाभाविक सुख में स्थित होना है। इसलिए स्मृति:
+
+> सुखमहमस्वाप्सम् ।
+>
+> “मैं सुख से सोया था।”
+
+संगत होती है। वही जीव कर्मवश पुनः जाग्रत और स्वप्न में प्रवेश करता है और ज्ञान द्वारा अन्ततः परमात्मा को प्राप्त करता है। “पुरत्रय” का वर्णन उसे जगत्कर्ता नहीं बनाता। प्रसंग के अन्त में पापनाश और परमात्मप्राप्ति होने से स्पष्ट है कि मोक्ष अनेक जीवों की परमात्मप्राप्ति है, एक विश्वस्वप्नद्रष्टा का जागना नहीं।
+
+**स्कैन पृष्ठ 36**
+
+कैवल्योपनिषद् आगे कहती है:
+
+> ध्यात्वा मुनिर्गच्छति भूतयोनिं समस्तसाक्षिं तमसः परस्तात् ।
+>
+> “ध्यान करके मुनि समस्त भूतों की योनि, सबके साक्षी, तमस् से परे उस परम को प्राप्त होता है।”
+
+और:
+
+> सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि । सम्पश्यन् ब्रह्म परमं याति नान्येन हेतुना ॥
+>
+> “सब भूतों में स्थित आत्मा और आत्मा में सब भूतों को देखते हुए वह परम ब्रह्म को प्राप्त होता है; अन्य किसी उपाय से नहीं।”
+
+इसे गीता के “मैं सबके हृदय में स्थित हूँ; मुझसे स्मृति, ज्ञान और अपोहन होते हैं; सब वेदों से मैं ही वेद्य हूँ” से जोड़ा गया है। इसलिए इन श्रुतियों से यह सिद्ध नहीं कि जीव सुषुप्ति से उठते ही सर्वस्व हो जाता है। अन्तर्यामी परमात्मा ही सुषुप्त जीव का आश्रय और महाप्रलय के पश्चात् सृष्टि का कारण है।
+
+लेखक दो प्रकार के सङ्कोच-विकास अलग करता है। सुषुप्ति में करण-व्यापार रुकने से जीव का धर्मभूतज्ञान सङ्कुचित होता है; जागने पर वह फिर विकसित होता है। प्रलय-सृष्टि में भी अनुरूप सङ्कोच-विकास है। जीव स्वयं अचेतन पदार्थ की तरह स्वरूपपरिणामी नहीं होता; परिवर्तन उसके धर्मभूतज्ञान की अभिव्यक्ति में है।
+
+इसके बाद प्रतर्दनविद्या से सम्बन्धित सूत्र आता है:
+
+> जीवमुख्यप्राणलिङ्गान्नेति चेन्नोपासात्रैविध्यादाश्रितत्वादिह तद्योगात् ।
+>
+> “यदि कहा जाए कि जीव और मुख्यप्राण के लक्षण होने से यहाँ ब्रह्म नहीं है, तो नहीं—क्योंकि उपासना त्रिविध है और वह ब्रह्म पर आश्रित है तथा यहाँ वही संगत है।”
+
+लेखक वृत्तिकार का अर्थ स्वीकारता है—एक ही ब्रह्मोपासना तीन पक्षों से की जाती है: जीव-संबन्धी गुण, प्राण-संबन्धी गुण, और ब्रह्म का स्वधर्म। यह इन्द्र, प्राण और ब्रह्म की तीन स्वतंत्र उपासनाएँ नहीं।
+
+अप्पय्य दीक्षित का वैकल्पिक मत लिया गया है, किन्तु लेखक के अनुसार उससे बहुत-सी अलग-अलग विधियाँ माननी पड़ती हैं। सूत्रक्रम स्वयं पहले प्राण को ब्रह्म सिद्ध करता है और फिर जीव-प्राणलिङ्ग की आपत्ति का उत्तर देता है; इसलिए वृत्तिकार का एकीकृत अर्थ अधिक संगत है।
+
+**स्कैन पृष्ठ 37**
+
+प्रतर्दनविद्या की चर्चा जारी रहती है। “अध्यात्म-संबन्ध” वाला सूत्र निर्गुण, सम्बन्धरहित ब्रह्मार्थ को अस्वीकार करने के लिए लिया गया है। वक्ता इन्द्र है; “मुझे आत्मा के रूप में जानो” का अर्थ इन्द्र और ब्रह्म का सम्बन्ध है, न कि सभी विशेषणों का निरसन।
+
+इसी पद्धति से अन्तर्यामी-वाक्य:
+
+> स आत्माऽन्तर्याम्यमृतः ।
+>
+> “वह आत्मा है, अन्तर्यामी है, अमृत है।”
+
+और छान्दोग्य का:
+
+> ऐतदात्म्यमिदं सर्वम् ... तत्त्वमसि ।
+>
+> “यह समस्त उसी को आत्मा रूप में धारण किए है ... तू वही है।”
+
+व्याख्यायित होते हैं। लेखक कहता है कि “सर्वं ऐतदात्म्यम्” में जो शरीर-आत्मभाव पहले कहा गया है, वही *तत्त्वमसि* में संक्षेपित है। अतः यह निरुपाधिक तादात्म्य नहीं।
+
+फिर *वेदन* और *उपासना* की एकार्थता पर चर्चा है। बृहदारण्यक कहती है:
+
+> आत्मेत्येवोपासीत ।
+>
+> “उसे ठीक आत्मा के रूप में उपासना करनी चाहिए।”
+
+लेखक शङ्कर के उपनिषद्भाष्य को भी उद्धृत करता है, जहाँ ऐसे प्रसंगों में *वेद* और *उपासीत* का समान तात्पर्य माना गया है—ज्ञान एक निरन्तर मानसिक साधना है। इससे क्षणमात्र की एक अद्वैतबुद्धि को ही मोक्षकारण मानना उचित नहीं।
+
+सूत्र:
+
+> आवृत्तिरसकृदुपदेशात् ।
+>
+> “आवृत्ति आवश्यक है, क्योंकि बार-बार उपदेश किया गया है।”
+
+इसी बात को स्थापित करता है। *तत्त्वमसि* की पुनरावृत्ति स्वयं निरन्तर चिन्तन का संकेत है।
+
+अन्त में छान्दोग्य का वचन:
+
+> आचार्यवान् पुरुषो वेद, तस्य तावदेव चिरं यावन्न विमोक्ष्येऽथ सम्पत्स्ये ।
+>
+> “जिस पुरुष को आचार्य प्राप्त है, वह जानता है; उसके लिए केवल उतनी ही देर है जितनी देह से विमुक्त होने तक; उसके बाद वह सम्पत्ति प्राप्त करता है।”
+
+यह दर्शाता है कि ज्ञान वर्तमान शरीर-कारक प्रारब्ध के क्षय तक निरन्तर रहता है।
+
+**स्कैन पृष्ठ 38**
+
+उक्त छान्दोग्य-वाक्य पर और बल दिया गया है। जब मोक्ष देहकारक प्रारब्ध के क्षय के बाद होता है, तब आचार्योपदेश से प्रारम्भ ज्ञान उस समय तक बने रहना चाहिए। अतः केवल एक क्षणिक निर्विशेषज्ञान श्रुति का आशय नहीं।
+
+मरणपर्यन्त ध्यान की विधि और “प्रयाण तक” उपासना के सूत्र से भी यही सिद्ध होता है। इसलिए वृत्तिकार का “वेदन ही उपासना है” विशेषतः “आचार्यवान् पुरुषो वेद” के लिए उपयुक्त है। समान मोक्षप्रकरणों में “जानना” भी इसी ध्यानात्मक अर्थ में लिया जाना चाहिए।
+
+इससे सद्विद्या सगुणविद्या सिद्ध होती है, निर्गुणविद्या नहीं। द्रामिड/वृत्तिकार का कथन उद्धृत है:
+
+> यद्यपि सञ्चिनुते निर्गुणां देवतां गुणगणमनसाऽनुधावितुं, तथाप्यन्तर्गुणामेव देवतां भजते ।
+>
+> “यद्यपि कोई देवता को निर्गुण मानकर चिन्तन आरम्भ करे, मन जब उसके गुणसमूह का अनुसरण करता है, तब वास्तव में वह अन्तर्निहित गुणों से सम्पन्न देवता की ही उपासना करता है।”
+
+[यह पाठ स्कैन से आंशिक रूप से पुनर्निर्मित है।] सुरेश्वर-परम्परा और मधुसूदन द्वारा इसे निर्विशेषवाद के पक्ष में लेने का उल्लेख है, पर लेखक उस अर्थ को अस्वीकार करता है।
+
+वृत्ति का वचन:
+
+> युक्तं तद्गुणकोपासनात् ।
+>
+> “यह युक्त है, क्योंकि उसकी उपासना उसके गुणों सहित की जाती है।”
+
+यहाँ “तत्” वही देवता है जिसे छान्दोग्य के सृष्टिवाक्य में बताया गया है—“सत् अकेला था”, “मैं अनेक होऊँ”, “उस देवता ने ईक्षण किया”, और फिर नाम-रूप का व्याकरण। एक ब्रह्म अपने वास्तविक प्रकारों और शरीरों द्वारा अनेक रूप से प्रकट होता है।
+
+अतः “एक” और “बहु” दो सत्यस्तर नहीं, जिनमें बहु मिथ्या हो। जीव और जगत् वास्तविक हैं, ब्रह्म उनके अन्तर्यामी आत्मा हैं। विष्णुपुराण में एक हरि के अनेक रूपों में प्रकट होने का दृष्टान्त भी इसी अर्थ में लिया गया है। *तत्त्वमसि* का “तत्” उसी कारणब्रह्म को स्मरण कराता है, जो पहले “बहुस्याम्” कहकर जगत्-जीव-विशिष्ट रूप से वर्णित है।
+
+**स्कैन पृष्ठ 39**
+
+अब छान्दोग्य के मृत्तिका-दृष्टान्त में “व्यवहारमात्र” आदि पदों का विवेचन है। लेखक अद्वैत के इस निष्कर्ष को अस्वीकार करता है कि कार्य केवल भ्रान्ति है।
+
+श्रुति कहती है:
+
+> वाचारम्भणं विकारो नामधेयं मृत्तिकेत्येव सत्यम् ।
+>
+> “विकार वाणी से आरम्भ होने वाला नाम है; मृत्तिका ही उसका वास्तविक आधार है।”
+
+इसका अर्थ यह नहीं कि घट शुक्तिरजत की भाँति मिथ्या है। निषेध केवल इतना है कि घट मृत्तिका से पृथक् स्वतंत्र द्रव्य नहीं। वही मृत्तिका वास्तविक अवस्था-विशेष, आकार और उपयोग ग्रहण करती है। कारण और कार्य द्रव्यतः अभिन्न, अवस्था और रूप से भिन्न हैं।
+
+यदि जगत् पूर्णतः मिथ्या हो, तो सर्वज्ञता, वेदविधि, कर्मफल और मोक्ष सभी असंगत हो जाएँ। अतः वृत्ति का “संव्यवहार” पद वस्तुनिष्ठ विन्यास पर आधारित व्यवहार को सूचित करता है—“घट लाओ” तभी सार्थक है जब वास्तव में जलधारणयोग्य घटाकार उत्पन्न हो।
+
+फिर कहा गया है:
+
+> नामरूपे व्याकरवाणि ।
+>
+> “मैं नाम और रूप का व्याकरण करूँगा।”
+
+नामभेद रूपभेद पर आधारित है। मृत्तिका ही घटरूप धारण करती है, और उस नये वास्तविक विन्यास के कारण “घट” नाम और जलाहरण-व्यवहार उचित है। इसलिए *वाचारम्भण* “मिथ्या” का पारिभाषिक पर्याय नहीं है।
+
+**स्कैन पृष्ठ 40**
+
+मृत्तिका-दृष्टान्त का व्याकरणिक और दार्शनिक विवेचन आगे चलता है। “घट उत्पन्न हुआ” का अर्थ है कि मृत्तिका ने घटावस्था ग्रहण की, जो पहले उस रूप में प्रकट नहीं थी। नया स्वतंत्र द्रव्य उत्पन्न नहीं होता, किन्तु वास्तविक अवस्था-परिवर्तन होता है।
+
+क्षीर से दधि की उत्पत्ति आदि ब्रह्मसूत्रों द्वारा परिणामवाद का समर्थन किया जाता है। ब्रह्म निरवयव होने की आपत्ति का उत्तर स्वयं श्रुति-प्रमाण से दिया गया है; ब्रह्म की अद्भुत कारणशक्ति को साधारण पदार्थों के नियमों से सीमित नहीं किया जा सकता।
+
+अतः:
+
+> मृत्तिकेत्येव सत्यम् ।
+>
+> “मृत्तिका ही वास्तविक आधार है।”
+
+का अर्थ कार्य का अभाव नहीं। *इति* और *एव* यह बताते हैं कि विविध अवस्थाओं में भी मूल द्रव्य मृत्तिका ही रहता है। प्रत्यभिज्ञा भी द्रव्यनिरन्तरता सिद्ध करती है।
+
+फिर सूत्र स्मरण कराया गया है:
+
+> स एव तु कर्मानुस्मृतिशब्दविधिभ्यः ।
+>
+> “वह वही [जीव] है—कर्म, स्मृति, श्रुति-वचन और विधि से।”
+
+“जिसने पहले देखा था, वही मैं अब देख रहा हूँ” ऐसी स्मृति एक ही कर्ता की निरन्तरता सिद्ध करती है। यदि पहले का द्रष्टा दूसरा होता, तो अनुभव “दूसरे ने देखा था, मैं स्मरण करता हूँ” होना चाहिए था।
+
+इसी सिद्धान्त से दृष्टिसृष्टिवाद की आलोचना की जाती है। यदि जीव और जगत् केवल क्षणिक/प्रक्षिप्त हों, तो वेदविधि और कर्मफल की निरन्तरता असम्भव होगी। अतः यहाँ स्वीकारित व्यवहारिकता केवल व्यक्तिनिष्ठ आभास नहीं, ब्रह्माश्रित वास्तविक व्यवस्था है।
+
+**स्कैन पृष्ठ 41**
+
+अब लेखक उपनिषद् के **“इस जीवात्मा के द्वारा”** इस वाक्यांश का तात्पर्य स्पष्ट करते हैं और यह सिद्ध करते हैं कि सृष्टि-वर्णन के आरम्भ से लेकर पूरे प्रकरण में वस्तुतः अवस्थाभेद अथवा परिणामभेद ही विवक्षित है, सर्वथा स्वतन्त्र नयी वस्तुओं की उत्पत्ति नहीं। अतः कार्य का कारण से अभेद इस अर्थ में है कि मूल द्रव्य का सातत्य बना रहता है, जबकि उसकी अवस्थाएँ और रूप वास्तविक रूप से भिन्न होते हैं।
+
+छान्दोग्य का वाक्य उद्धृत है:
+
+> अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणि ।
+>
+> “इस जीवात्मा के द्वारा, अपने ही स्वरूप से उनमें प्रवेश करके, मैं नाम और रूप का विभाग करूँगा।”
+
+यहाँ **अनेन** (“इस”) शब्द उस जीव की ओर संकेत करता है जो देहधारण की अवस्था में पंचभौतिक शरीर से सम्बद्ध है। भगवान् का “प्रवेश” किसी स्थान से चलकर ऐसी वस्तु में जाना नहीं है जो उनसे सर्वथा बाहर हो; बल्कि सर्वान्तर्यामी परमात्मा, जो पहले से ही सबका आत्मा और नियन्ता है, जीवों तथा उनके शरीरों को अपने प्रकार/शरीररूप में प्रकट करके उनके नाम और रूपों का विभाग करता है। इसलिए यह विभाग वास्तविक देहों और वास्तविक देहधारी जीवों को मानता है; यह केवल भ्रान्त अध्यास का वर्णन नहीं है।
+
+लेखक कहते हैं कि जब कोई शरीर उत्पन्न होता है, तब जीव को उस शरीर के सम्बन्ध से संबोधित किया जाता है, क्योंकि वही उस शरीर की अवस्थाओं का भोक्ता बनता है। शरीर में होने वाला परिणाम वास्तविक है, यद्यपि जीव शरीर के साथ तादात्म्यस्वरूप नहीं हो जाता। देव, मनुष्य, पशु आदि भिन्न-भिन्न नाम भी उन्हीं वास्तविक देह-रूपों के कारण प्राप्त होते हैं।
+
+एक आपत्ति उठती है: यदि जीव शरीर से पृथक् है, तो श्रुति यह क्यों कहती है कि भगवान् “जीव के द्वारा” प्रवेश करते हैं? उत्तर यह है कि इस वचन का प्रयोजन भगवान्, जीव और शरीर के अविनाभाव-सम्बन्ध को सिखाना है। भगवान् के लिए जीव शरीररूप है, और जीव के लिए भौतिक देह शरीररूप है। इसलिए प्रधान अवयव के द्वारा पूरे संयुक्त तत्त्व का निर्देश करना सम्भव है।
+
+अतः इस वाक्य को ऐसे मत के समर्थन में नहीं लिया जा सकता जिसमें जगत् केवल चेतना में प्रकट आभास हो। यदि शरीर और उनके नाम-रूप अवास्तविक होते, तो “मैं नाम और रूप का विभाग करूँगा” इस वचन का प्रयोजन ही नष्ट हो जाता। नाम वस्तुनिष्ठ रूपभेद का अनुसरण करता है और रूप पदार्थ के वास्तविक परिणाम का।
+
+इसके बाद लेखक इसी प्रसंग पर भाष्यकार की व्याख्या ग्रहण करते हैं। एक वस्तु के ज्ञान से दूसरी वस्तु ज्ञात होने की प्रतिज्ञा तभी सिद्ध होती है जब अनेक कार्य वास्तव में एक कारण के रूपान्तर हों। मिट्टी और घट का दृष्टान्त घट का निरसन करने के लिए नहीं है, बल्कि यह दिखाने के लिए है कि उपादान कारण को जान लेने से उसके कार्यों का, कारण-कार्य सम्बन्ध के अनुरूप, ज्ञान प्राप्त होता है।
+
+**स्कैन पृष्ठ 42**
+
+अब चर्चा विशेष रूप से छान्दोग्य की उस प्रसिद्ध प्रतिज्ञा पर आती है कि एक को जान लेने से सब कुछ जाना जाता है। लेखक स्पष्ट करते हैं कि यह प्रतिज्ञा उपादान कारण और उसके कार्यों के सम्बन्ध से सिद्ध होती है, न कि कार्यों को मिथ्या ठहराकर।
+
+उपनिषद् का वाक्य है:
+
+> येनाश्रुतं श्रुतं भवत्यमतं मतमविज्ञातं विज्ञातम् ।
+>
+> “जिसके द्वारा जो नहीं सुना गया है वह सुना हुआ हो जाता है, जो नहीं सोचा गया है वह सोचा हुआ हो जाता है और जो नहीं जाना गया है वह जाना हुआ हो जाता है।”
+
+फिर उदाहरण दिया जाता है:
+
+> यथा सोम्यैकेन मृद्पिण्डेन सर्वं मृन्मयं विज्ञातं स्याद् वाचारम्भणं विकारो नामधेयं मृत्तिकेत्येव सत्यम् ।
+>
+> “हे सोम्य, जिस प्रकार मिट्टी के एक ढेले को जान लेने से मिट्टी से बनी हर वस्तु जानी जाती है—विकार का नामकरण वाणी से आरम्भ होता है; ‘मिट्टी’ ही स्थायी वास्तविकता है।”
+
+लेखक दृढ़तापूर्वक कहते हैं कि **वाचारम्भणम्** का अर्थ यह नहीं कि कार्य केवल शब्द-कल्पना है। वास्तविक आकार-परिवर्तन और नयी कार्यक्षमता उत्पन्न होने के बाद भाषा नया नाम देती है। ‘घट’ नाम इसलिए आता है कि वास्तव में घटाकार उत्पन्न हुआ है, यद्यपि आधारभूत द्रव्य मिट्टी ही है। अतः कारण की वास्तविकता और कार्य के नाम का कथन परस्पर विरोधी नहीं, परस्पर पूरक हैं।
+
+“मिट्टी ही सत्य है” में अभिप्रेत एकत्व उपादान-द्रव्य का एकत्व है। रूप और प्रयोजन का भेद बना रहता है। इसीलिए मिट्टी को जानने से सभी मृन्मय वस्तुओं का सामान्य ज्ञान मिलता है, किन्तु घट, पात्र, कलश आदि की विशिष्टता उनके अपने रूपों से जानी जाती है। उपनिषद् की प्रतिज्ञा न तो किसी जादुई सर्वज्ञता की घोषणा है और न जगत्-निषेध; वह कारणाधीनता का उपदेश है।
+
+लेखक आगे कहते हैं कि नाम-रूप से विभक्त जगत् भगवान् की वास्तविक अभिव्यक्ति और कर्म का वास्तविक क्षेत्र है। यदि नाम-रूप केवल कल्पना होते, तो विधि, निषेध, कर्मफल और कर्ता-जीव की निरन्तरता सब असम्भव हो जाते।
+
+फिर **तत्त्वमसि** की चर्चा की जाती है। यहाँ सिखाया गया अभेद जीव और ब्रह्म के सभी भेदों को हटाकर प्राप्त संख्यात्मक एकता नहीं है। **तत्** जगत्कारण ब्रह्म को बताता है और **त्वम्** उस जीव को, जिसका अन्तरात्मा ब्रह्म है। अतः एकता शरीर-आत्मा के अविनाभाव-सम्बन्ध की है: जीव ब्रह्म का प्रकार है और ब्रह्म से पृथक् स्वतंत्र अस्तित्व नहीं रखता, जबकि ब्रह्म उसका अन्तर्यामी नियन्ता रहता है।
+
+लेखक कर्म-सातत्य पर भी बल देते हैं। जो कर्म करता है वही आगे उसका फल भोगता है। यदि आत्मा क्षणिक या केवल कल्पित होती, तो कर्म और फल का सम्बन्ध टूट जाता। इसलिए उपनिषद् की शिक्षा केवल वास्तविक, नित्य जीव और वास्तविक कर्म-जगत् को मानने पर ही संगत बैठती है।
+
+**स्कैन पृष्ठ 43**
+
+लेखक उन व्याख्याओं का खण्डन जारी रखते हैं जो उपनिषद् की शिक्षा से वास्तविक भेद को निकाल देती हैं। एक वस्तु के ज्ञान से दूसरी वस्तु का ज्ञान इसलिए सम्भव है कि कार्य अपने कारण में आश्रित हैं और कारण-द्रव्य उनके परिणामों में बना रहता है; इसलिए नहीं कि कार्य सर्वथा असत् हैं।
+
+फिर वही प्रवेश और नामरूप-विभाग का वचन लिया जाता है:
+
+> अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणि ।
+>
+> “इस जीवात्मा के द्वारा अपने रूप से प्रवेश करके मैं नाम और रूप का विभाग करूँगा।”
+
+“नाम और रूप का विभाग” एक वास्तविक बहुलता सिद्ध करता है। यदि समस्त भेद केवल अविद्या होता, तो सर्वज्ञ भगवान् को नामरूप-विभाग का कर्ता कहना अनुचित हो जाता। यह भी नहीं कहा जा सकता कि यह विभाग केवल अज्ञानी जीव को ऐसा प्रतीत होता है, क्योंकि यह कथन सृष्टि-प्रकरण का अंग है और जीव के बाद के अनुभवों से पहले कहा गया है।
+
+फिर शरीर और अन्तर्यामी जीव, तथा जीव और परमात्मा के भेद का विवेचन है। अविनाभाव-सम्बन्ध के कारण श्रुति कभी पूरे संयुक्त तत्त्व के लिए किसी एक अवयव का शब्द प्रयोग कर सकती है। इसलिए जीव के विषय में कहा गया वचन अन्ततः उसके अन्तरात्मा ब्रह्म तक पहुँच सकता है, बिना जीव की अपनी सत्ता और स्वरूप को नष्ट किए।
+
+प्रवेश का अर्थ सर्वव्यापक ब्रह्म का स्थानान्तर नहीं, बल्कि उत्पन्न देह में विशेष प्रकार से प्रकट नियमन और अन्तर्वास है। इसी अर्थ में अन्यत्र भी श्रुति भगवान् के “प्रवेश” की बात करती है, यद्यपि वह किसी समय उनसे रहित नहीं थी।
+
+लेखक उस मत को भी अस्वीकार करते हैं कि एक कारण की शिक्षा का उद्देश्य बाद में समस्त भेद का बाध करना है। प्रकरण की क्रमबद्धता इसके विपरीत है: पहले कारण का उपदेश, फिर वास्तविक कार्यों का उससे सम्बन्ध, फिर भगवान् का प्रवेश और नामरूप-विभाग, और अन्त में जीव का ब्रह्माधीनत्व **तत्त्वमसि** द्वारा। बीच के सभी उपदेशों को अन्त में निरस्त मान लेने से पूरे प्रकरण की संगति टूट जाती है।
+
+सर्वभूतान्तरात्मा परमपुरुष के उपास्य रूप का भी उल्लेख है। उपासक, उपासना और उपास्य भगवान् का वास्तविक भेद स्वीकार किए बिना ऐसी श्रुतियाँ अर्थहीन हो जाएँगी; साथ ही उनकी अविनाभावता भगवान् के अन्तर्यामी-भाव से सिद्ध रहती है।
+
+**स्कैन पृष्ठ 44**
+
+अब चर्चा मोक्ष और इस प्रश्न पर आती है कि मुक्तावस्था में जीव और भगवान् का भेद रहता है या नहीं। लेखक का सिद्धान्त है कि मुक्ति जीव की सत्ता का विनाश नहीं है; वह कर्म, अविद्या, दुःख और सीमाबद्धता की निवृत्ति तथा आत्मस्वरूप के ज्ञान और आनन्द की पूर्ण अभिव्यक्ति है।
+
+मुक्तावस्था बताने के लिए योग-संबन्धी अनेक वचन उद्धृत हैं। [इस पद्यसमूह में कुछ अक्षर धुँधले हैं; जहाँ आवश्यक है वहाँ प्रसंगानुसार पाठ ग्रहण किया गया है।]
+
+> अष्टाङ्गयोगेन मोक्षसाधनतां तस्य गतिरात्मनि इति प्रतिपाद्यते ।
+>
+> “अष्टाङ्गयोग को मोक्ष का साधन बताया जाता है; उसकी चरम गति आत्मा और अन्ततः परमात्मा में है।”
+
+> हृत्पद्ममध्यस्थितं शाश्वतं दीपवदच्युतम् ।
+>
+> “हृदय-कमल के मध्य स्थित उस शाश्वत अच्युत का स्थिर दीपक के समान ध्यान करे।”
+
+> मण्डले तस्य मध्यस्थमात्मा दीप इवानलः ।
+>
+> “उस मण्डल के मध्य आत्मा दीपक अथवा अग्नि-ज्योति के समान स्थित है।”
+
+> ध्येयं नारायणं देवं दिव्यं च परमं पदम् ।
+>
+> “ध्यान करने योग्य देव नारायण हैं और उनका दिव्य परम पद है।”
+
+इन उद्धरणों से उद्देश्य यह सिद्ध करना है कि ध्यान का वास्तविक कर्ता और वास्तविक विषय होता है। मुक्त जीव लुप्त नहीं होता; कर्म-देह से मुक्त होकर वह ब्रह्म का दर्शन और आनन्द करता है। इसलिए ‘ब्रह्म हो जाना’ का अर्थ भगवान् से साम्य, अत्यन्त निकटता और अविनाभाव प्राप्त करना है, न कि ऐसी संख्यात्मक एकता जिसमें जीव का अस्तित्व समाप्त हो जाए।
+
+जीव के स्वाभाविक स्वरूप और कर्मजन्य सीमाओं में भेद बताया जाता है। बन्धन अनादि कर्म और प्रकृति-संबन्ध से है, आत्मा के नित्य स्वरूप से नहीं। कर्म नष्ट होने पर आत्मा का ज्ञान अवरोधरहित रूप से फैलता है। अतः मुक्त जीव को कभी ‘अनन्त’ या ‘सर्वज्ञ’ कहे जाने का तात्पर्य उसके धर्मभूतज्ञान की निर्बाध अभिव्यक्ति है, परमेश्वर हो जाना नहीं।
+
+मुक्त जीव भगवान् को परम भोक्तव्य और उपास्य रूप में अनुभव करता है। अतः ज्ञाता, ज्ञान और ज्ञेय का भेद मोक्ष में समाप्त नहीं होता; वह दोषरहित और पूर्ण हो जाता है।
+
+**स्कैन पृष्ठ 45**
+
+अब मुक्त जीव की प्रकृति तथा जीव-ब्रह्म के शाश्वत भेद को सिद्ध करने के लिए एक लम्बा पद्य-समूह उद्धृत है। इसमें जीव को स्वरूपतः अणु बताया गया है, किन्तु उसके ज्ञान को ऐसा माना गया है जो बन्धन में शरीर को व्यापता है और मोक्ष में बिना अवरोध के विस्तृत होता है।
+
+आरम्भिक पद्य [कुछ शब्द धुँधले हैं, अतः छन्द और प्रसंग के अनुसार पाठ ग्रहण किया गया है]:
+
+> अत्यन्तविशदतया भुङ्क्ते वाङ्मयमञ्जसा ।
+> देहे प्रयाति जीवोऽयं भयं योनेरिवोत्थितम् ॥
+>
+> “पूर्ण स्पष्टता से यह जीव अनुभव करता है; देह से प्रस्थान करते समय वह देहजन्म से जुड़े भय और बन्धन को पीछे छोड़कर आगे जाता है।”
+
+इसके बाद कहा गया है कि देहधारण और संसार कर्म से होते हैं तथा जब कर्मरूप अवरोध नष्ट होता है तब जीव मुक्त हो जाता है। मुक्त होने पर वह शरीरजन्य दोषों से बँधा नहीं रहता।
+
+महाभूत, इन्द्रियाँ, मन और सूक्ष्म शरीर के अन्य अवयव प्रकृति के क्षेत्र में आते हैं; वे आत्मा नहीं हैं। आत्मा सचेतन भोक्ता है और अपने शरीर का अधिष्ठाता है, यद्यपि स्वयं परमेश्वर के सर्वोच्च नियन्त्रण में रहता है।
+
+एक पद्य आत्मा को शरीर से भिन्न बताता है:
+
+> उर्ध्वमेव स्थितस्तेषां योगिभिः सूक्ष्ममक्षरम् ।
+>
+> “इन भौतिक अवयवों से परे सूक्ष्म, अविनाशी आत्मा योगियों द्वारा जानी जाती है।”
+
+आगे कहा गया है कि आत्मा का ज्ञान स्वभावतः प्रकाशमान है, पर बन्धन में कर्म से उसका संकोच होता है। कर्मावरण हटते ही ज्ञान का विस्तार होता है।
+
+दीर्घ doctrinal पद्यावली में परमात्मा को सर्वोच्च नियन्ता और जीवों को उनके आश्रित के रूप में बताया गया है। मुक्त जीव को सृष्टि, स्थिति और संहार जैसे भगवान् के जगन्नियमन-कर्म नहीं मिलते। उसे दुःखनिवृत्ति, अपने स्वरूप के अनुरूप निर्बाध ज्ञान और भगवान् का आनन्द प्राप्त होता है।
+
+इस संदर्भ में श्रुति-वचन है:
+
+> तमेव वेदानुवचनेन ब्राह्मणा विविदिषन्ति ।
+>
+> “उसी परमात्मा को ब्राह्मण वेदाध्ययन और वेदानुवचन के द्वारा जानने की इच्छा करते हैं।”
+
+लेखक कहते हैं कि यदि मोक्ष में जीव का ब्रह्म में पूर्ण लय होकर संख्यात्मक अभेद हो जाता, तो श्रुति में बार-बार आने वाला साधक-साध्य, उपासक-उपास्य और मुक्तजीव-भगवान् का भेद व्यर्थ हो जाता। पूरा प्रसंग शाश्वत आश्रितत्व और उसकी चरम परिणति—भगवत्साम्य और परमसंसर्ग—को सिखाता है।
+
+पृष्ठ के अन्त में **आत्मा वा अरे द्रष्टव्यः** आदि उपनिषद्-वचनों की भूमिका आती है; आगे उनसे यह दिखाया जाएगा कि ‘आत्मा’ का परमार्थतः लक्ष्य जीव के अन्तरात्मा परमात्मा तक पहुँचता है।
+
+**स्कैन पृष्ठ 46**
+
+अब लेखक बृहदारण्यक के प्रसिद्ध आत्मविद्या-वाक्य को लेते हैं:
+
+> आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः ।
+>
+> “हे प्रिये, आत्मा का दर्शन किया जाना चाहिए, उसके विषय में श्रवण करना चाहिए, मनन करना चाहिए और उसका निदिध्यासन करना चाहिए।”
+
+ऐसे प्रसंगों में **आत्मा** शब्द को बिना प्रसंग-विचार के केवल पृथक् जीवात्मा का वाचक मान लेना उचित नहीं। उपनिषद् का सर्वोच्च विषय वह आत्मा है जिसके ज्ञान से सब कुछ ज्ञात होता है और जिसके कारण सब प्रिय है। अतः भाष्यकार इसे अन्ततः जीव के अन्तरात्मा परमात्मा के ध्यान की दिशा में ले जाते हैं।
+
+साथ का वचन है:
+
+> आत्मनस्तु कामाय सर्वं प्रियं भवति ।
+>
+> “सब कुछ आत्मा के ही लिए प्रिय होता है।”
+
+यदि यहाँ केवल सीमित जीव समझा जाए तो यह पूर्णतः सिद्ध नहीं होता, क्योंकि सभी सीमित जीव स्वयं आश्रित और सीमाबद्ध हैं। सब प्रियता और मूल्य का अन्तिम आधार परमात्मा है, जिसमें सभी जीव स्थित और आश्रित हैं।
+
+इसे अन्तर्यामि-ब्राह्मण से जोड़ा जाता है। भगवान् पृथ्वी, जल, अग्नि, देवताओं और जीवों के भीतर स्थित होकर उनसे भिन्न रहते हुए भीतर से उनका शासन करते हैं:
+
+> यः पृथिव्यां तिष्ठन् पृथिव्या अन्तरः ... यस्य पृथिवी शरीरं यः पृथिवीमन्तरो यमयति स आत्मान्तर्याम्यमृतः ।
+>
+> “जो पृथ्वी में स्थित है, पृथ्वी से भिन्न है, जिसके लिए पृथ्वी शरीर है और जो पृथ्वी को भीतर से नियन्त्रित करता है—वही तुम्हारा आत्मा, अन्तर्यामी और अमृत है।”
+
+यही विधान जीव के विषय में भी आता है। इससे शरीर-आत्मा सम्बन्ध सिद्ध होता है: नियन्त्रित वस्तु नियन्ता का शरीर है। इस कारण आश्रित और स्वतन्त्र का भेद बनाए रखते हुए भी अभेद-वाक्य सम्भव होते हैं।
+
+श्रुति में परमेश्वर को किसी वस्तु का ‘आत्मा’ इसलिए कहा जाता है कि वह भीतर से उसे धारण, नियन्त्रित और स्वामित्वपूर्वक व्याप्त करता है। अतः जहाँ ‘आत्मा’ के ज्ञान का आदेश है वहाँ प्रसंग यह निर्धारित करेगा कि तत्काल जीव विवक्षित है अथवा उसका परम अन्तरात्मा। यहाँ सार्वभौम फल का वचन परमात्मा को ही लक्ष्य करता है।
+
+वेद के अनेक वचन एक परमेश्वर को देवों का देव और शासकों का शासक बताते हैं। उनका संयुक्त तात्पर्य जीव और ईश्वर की समान सत्ता का निषेध है। जीव मुक्त, निर्मल और ज्ञान में अवरोधरहित हो सकता है, पर वह वह जगन्नियन्ता नहीं बनता जिसके लिए सब भूत शरीररूप हैं।
+
+‘ब्रह्म हो जाना’ जैसे वचनों की आपत्ति पर लेखक कहते हैं कि ‘भवति’ को उन अनेक वचनों के साथ पढ़ना होगा जो मुक्त ज्ञाता और ब्रह्म का भेद बनाए रखते हैं। अर्थ है—ब्रह्मप्राप्ति, पापरहितता में ब्रह्म-साम्य और दिव्य गुणों में सहभागिता; जीव की व्यक्तिगत सत्ता का लोप नहीं।
+
+**स्कैन पृष्ठ 47**
+
+अब सर्वोच्च ज्ञेय के विषय में विभिन्न श्रुतियों को एकत्र किया जाता है। लेखक इस मत को अस्वीकार करते हैं कि अलग-अलग उपनिषद् अलग-अलग अन्तिम तत्त्व सिखाते हैं। **ब्रह्मन्**, **आत्मा**, **प्राण**, **सत्** आदि शब्द प्रसंग-सूचकों के आधार पर विभिन्न धर्मों के द्वारा उसी परमपुरुष को सूचित कर सकते हैं।
+
+व्याख्या का सिद्धान्त यह है कि किसी शब्द का लौकिक अर्थ और उच्चतर प्रसंगगत अर्थ दोनों सम्भव हों तो उपक्रम, उपसंहार, अभ्यास, फल, अर्थवाद और युक्ति से उसका अभिप्रेत अर्थ निश्चित होगा। अतः ‘प्राण’ हर स्थान पर केवल सांस नहीं है।
+
+नारद-सनत्कुमार संवाद का स्मरण है, जहाँ नाम, वाक्, मन, संकल्प, ध्यान, विज्ञान, बल, अन्न, जल, तेज, आकाश, स्मृति, आशा और प्राण से क्रमशः ऊपर उठाकर अन्ततः ‘भूमा’ अर्थात् अनन्त की शिक्षा दी जाती है। इससे स्पष्ट है कि बीच में प्रशंसित कोई भी निम्न तत्त्व केवल प्रशंसा के कारण परम ब्रह्म नहीं हो जाता।
+
+परम उपदेश है:
+
+> यो वै भूमा तत्सुखं नाल्पे सुखमस्ति । भूमा एव सुखम् ।
+>
+> “जो भूमा अर्थात् अनन्त है वही सुख है; अल्प में वास्तविक परम सुख नहीं। भूमा ही सुख है।”
+
+और:
+
+> यत्र नान्यत्पश्यति नान्यच्छृणोति नान्यद्विजानाति स भूमा ।
+>
+> “जहाँ किसी अन्य को स्वतंत्र सत्ता के रूप में न देखा, न सुना और न जाना जाता है, वही भूमा है।”
+
+लेखक के अनुसार यह जीवों और वस्तुओं की वास्तविक भिन्नता का निषेध नहीं। निषेध उनकी ब्रह्म से पृथक् स्वतन्त्र सत्ता का है। ब्रह्मज्ञान में ज्ञाता सब कुछ एक ब्रह्म का शरीर और प्रकार मानता है, अतः किसी को भी उससे स्वतंत्र नहीं देखता।
+
+इसी प्रकार के अन्य अद्वैत-प्रतीत वचनों में पृथक्त्व और स्वातन्त्र्य का निषेध है, भेदमात्र का नहीं। अन्यथा उपनिषद् का उपदेश, गुरु-शिष्य सम्बन्ध और प्राप्तव्य फल सब आत्मविरोधी हो जाएँगे।
+
+नदियों के समुद्र में मिल जाने के दृष्टान्त का भी यही अर्थ है। कर्मजन्य देहावस्था से जुड़े नाम छोड़ दिए जाते हैं, चेतन जीवों का विनाश नहीं होता। मुक्त जीव ब्रह्म का ज्ञाता और भोक्ता बना रहता है।
+
+**स्कैन पृष्ठ 48**
+
+अब **“ब्रह्म हो जाता है”** जैसे वचनों पर सीधी चर्चा है। इन्हें उन श्रुतियों के साथ पढ़ना चाहिए जो ज्ञाता और ज्ञेय का स्पष्ट भेद करती हैं। संस्कृत व्यवहार में भी किसी वस्तु ‘हो जाना’ उसकी दशा, साम्य या सम्बन्ध प्राप्त करना हो सकता है, बिना संख्यात्मक तादात्म्य के।
+
+> ब्रह्मविद् ब्रह्मैव भवति ।
+>
+> “ब्रह्म का ज्ञाता ब्रह्मरूप हो जाता है।”
+
+अर्थ है कि वह ब्रह्म को प्राप्त होकर पाप, दुःख और सीमाबद्धता से मुक्त ब्रह्मसदृश अवस्था प्राप्त करता है। इसकी पुष्टि है:
+
+> निरञ्जनः परमं साम्यमुपैति ।
+>
+> “निर्मल होकर वह परम साम्य को प्राप्त करता है।”
+
+यदि जीव का पृथक् अस्तित्व ही नष्ट हो जाए तो शुद्धि, प्राप्ति, भोग और साम्य किसके लिए कहा जाएगा?
+
+वाक्यक्रम की व्याकरणिक चर्चा भी है। जब एक वाक्य कहता है कि ज्ञाता ब्रह्म को प्राप्त होता है और दूसरा कहता है कि वह ब्रह्म ‘हो जाता है’, तो दूसरा प्राप्त अवस्था की विशेषता बताता है; पहले वाक्य की ज्ञाता-प्राप्य रचना का बाध नहीं करता।
+
+मैत्रेयी संवाद भी पुनः लिया गया है। पति, पत्नी, पुत्र, धन, देव, लोक आदि अन्ततः परमात्मा के कारण प्रिय हैं, क्योंकि वही उनका अन्तरात्मा और परम पुरुषार्थ है। इसीलिए आत्मा का श्रवण, मनन और निदिध्यासन अन्ततः अन्तर्यामी परमात्मा के ज्ञान में परिणत होता है।
+
+**नेति नेति** की भूमिका भी आती है। यह ब्रह्म के अस्तित्व या गुणों का निषेध नहीं, बल्कि पहले गिनाए सीमित स्थूल-सूक्ष्म रूपों से ब्रह्म को पूर्णतः सीमित मानने का निषेध है। यही उपनिषद् तुरन्त सकारात्मक विशेषणों से ब्रह्म का वर्णन करता है, इसलिए नास्तिवादी अर्थ असम्भव है।
+
+**स्कैन पृष्ठ 49**
+
+अब **प्राण** शब्द के विभिन्न प्रयोगों की चर्चा है। प्रसंग ही बताएगा कि वह सांस-वायु, जीव या परमेश्वर में से किसका वाचक है।
+
+छान्दोग्य में कहा गया है:
+
+> प्राणो वा आशाया भूयान् ।
+>
+> “प्राण आशा से भी महान है।”
+
+नारद-सनत्कुमार संवाद में प्राण को जीवन-धारण और शरीरगत क्रियाओं का केन्द्र बताकर प्रशंसित किया जाता है, पर उपदेश वहाँ समाप्त नहीं होता; सत्य और भूमा तक आगे जाता है। अतः उस स्तर की प्रशंसा मात्र से प्राण परम ब्रह्म नहीं हो जाता।
+
+दूसरी श्रुतियों में **प्राण** ब्रह्म का नाम हो सकता है, क्योंकि ब्रह्म सभी प्राणों का प्राण और जीवन का आधार है। इसलिए प्रसंगानुसार भेद आवश्यक है।
+
+> सत्यं ज्ञानमनन्तं ब्रह्म ।
+>
+> “ब्रह्म सत्य, ज्ञान और अनन्त है।”
+
+जहाँ किसी प्राण-वाचक शब्द के साथ ऐसे लक्षण, फल और उपक्रम-उपसंहार जुड़े हों जो केवल ब्रह्म को सम्भव हैं, वहाँ ‘प्राण’ परम ब्रह्म का नाम माना जाएगा।
+
+जीव और प्राण का भेद भी स्पष्ट किया जाता है। जीव चेतन भोक्ता है, प्राण देहगत उपकरण है। मृत्यु में प्राण जीव के साथ जाते हैं—यह स्वयं उनके पारस्परिक भेद का प्रमाण है।
+
+इन्द्रियों और प्राण के विवाद वाले प्रसंग में प्राण के जाने पर सभी इन्द्रिय-क्रियाओं का रुकना उसकी देहगत प्रधानता बताता है; इससे यह सिद्ध नहीं कि हर प्रसंग में प्राण ही जीव या परमेश्वर है।
+
+अन्ततः वही व्याख्या-सिद्धान्त दोहराया गया है कि एक ही शब्द विभिन्न प्रसंगों में अलग वाच्य रख सकता है; विशिष्ट धर्म, फल और उपक्रम-उपसंहार निर्णायक होंगे।
+
+**स्कैन पृष्ठ 50**
+
+अब बृहदारण्यक के **नेति नेति** का विवेचन है। लेखक उस व्याख्या का खण्डन करते हैं जिसमें इसे ब्रह्म के सभी सकारात्मक धर्मों का निषेध माना जाता है।
+
+> अथात आदेशो नेति नेति ।
+>
+> “अब इसका निर्देश है—‘यह नहीं, यह नहीं।’”
+
+यह निषेध ठीक पूर्ववर्णित सीमित स्थूल और सूक्ष्म रूपों तक ब्रह्म को बाँधने का निषेध है। अर्थ है कि ब्रह्म केवल इतना ही नहीं है, किसी सीमित सूची में समाप्त नहीं होता। उसी प्रसंग में उसे सत्य का सत्य, अविनाशी, नियन्ता और अन्तरात्मा कहा गया है; अतः सर्वगुणशून्यता अभिप्रेत नहीं।
+
+> सत्यस्य सत्यम् ।
+>
+> “सत्य का सत्य।”
+
+प्राण और जीव आश्रित सत्य हैं; ब्रह्म उनका आधारभूत और नियामक सत्य है। **नेति नेति** सीमित धारणाओं को हटाता है और ब्रह्म के कल्याणगुणों का निषेध नहीं करता।
+
+श्रुति ब्रह्म से भूख, प्यास, शोक, मोह, जरा, मृत्यु आदि दोषों को नकारती है। इससे ज्ञान, आनन्द, शक्ति, ऐश्वर्य, करुणा आदि पूर्णताओं का भी निषेध नहीं किया जा सकता। निषेध दोषों और सीमाओं का है।
+
+उपनिषदों की पद्धति दोहरी है—अनुचित धर्मों का निषेध और विशिष्ट दिव्य धर्मों का सकारात्मक उपदेश। यदि ब्रह्म सर्वथा निर्विशेष हो तो दोनों ही विधियाँ निरर्थक हो जाएँगी; “ब्रह्म निर्विशेष है” यह ज्ञान भी स्वयं एक विशेषता आरोपित करेगा।
+
+‘ब्रह्म हो जाना’ की भाषा भी इसी प्रकार पापमुक्त, ज्ञान-विस्तृत ब्रह्मसाम्य की है; जगत्कारणत्व और सर्वनियन्तृत्व जैसे केवल ईश्वरगत धर्म जीव को नहीं मिलते।
+
+**स्कैन पृष्ठ 51**
+
+अब **तत्त्वमसि** की व्याख्या श्वेतकेतु-प्रकरण से पुनः की जाती है। उद्दालक की शिक्षा उस प्रश्न से प्रारम्भ होती है कि क्या श्वेतकेतु ने वह उपदेश जाना है जिसके द्वारा अश्रुत श्रुत और अज्ञात ज्ञात हो जाता है। अतः पूरा प्रकरण एक ऐसे उपादान और निमित्त कारण के सिद्धान्त से संचालित है जिसके कार्य वास्तविक आश्रित प्रकार हैं।
+
+बार-बार यह महान वाक्य आता है:
+
+> स य एषोऽणिमैतदात्म्यमिदं सर्वं तत्सत्यं स आत्मा तत्त्वमसि श्वेतकेतो ।
+>
+> “वह जो यह सूक्ष्म तत्त्व है—यह सब उसी को आत्मा रूप में रखता है। वही सत्य है, वही आत्मा है; हे श्वेतकेतु, तुम वही हो।”
+
+यहाँ **एतदात्म्यमिदं सर्वम्**—“यह सब उसी को आत्मा रूप में रखता है”—पूरे वाक्य की कुंजी है। जगत् और श्वेतकेतु सहित सब सत्-ब्रह्म का शरीर/प्रकार है और ब्रह्म उसका अन्तरात्मा। इसलिए “तुम वही हो” का अर्थ है: तुम ब्रह्म को अपने अन्तरात्मा के रूप में धारण करते हुए उसके अविनाभाव प्रकार हो। इसका अर्थ यह नहीं कि सीमित जीव श्वेतकेतु हर प्रकार से जगत्कारण ब्रह्म है।
+
+प्रकरण का आरम्भिक वचन है:
+
+> सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम् ।
+>
+> “हे सोम्य, आरम्भ में यह जगत् सत् ही था—एकमेव, अद्वितीय।”
+
+‘अद्वितीय’ का अर्थ है कि कोई दूसरा स्वतन्त्र कारण या प्रतिद्वन्द्वी तत्त्व नहीं था; यह ब्रह्म के गुणों, कारणशक्ति या उसके वास्तविक प्रकारों का निषेध नहीं है।
+
+लवण-जल, जीव से व्याप्त वृक्ष, गान्धार से आँख बाँधकर ले जाए गए व्यक्ति और वटबीज के उदाहरण अप्रत्यक्ष लेकिन वास्तविक कारण और अन्तरात्मा को समझाने के लिए हैं। वे बहुलता की मिथ्यात्व-सिद्धि नहीं करते।
+
+**स्कैन पृष्ठ 52**
+
+अब मृत्यु और मुक्ति से सम्बन्धित वचन लिया गया है:
+
+> न तस्य प्राणा उत्क्रामन्ति ब्रह्मैव सन् ब्रह्माप्येति ।
+>
+> “उसके प्राण सामान्य रीति से उत्क्रमण नहीं करते; ब्रह्मसदृश होकर वह ब्रह्म को प्राप्त होता है।”
+
+यदि जीव नष्ट होकर संख्यात्मक रूप से ब्रह्म हो जाता, तो **ब्रह्माप्येति**—“ब्रह्म को प्राप्त होता है”—में प्राप्तकर्ता और प्राप्य का भेद असम्भव हो जाता। इसलिए **ब्रह्मैव सन्** मुक्त अवस्था का ब्रह्मसाम्य बताता है।
+
+> यदा सर्वे प्रमुच्यन्ते कामा येऽस्य हृदि श्रिताः । अथ मर्त्योऽमृतो भवत्यत्र ब्रह्म समश्नुते ॥
+>
+> “जब उसके हृदय में स्थित सभी कामनाएँ पूर्णतः छूट जाती हैं, तब यह मर्त्य अमृत हो जाता है और यहीं ब्रह्म को प्राप्त करता है।”
+
+अमृतत्व का अर्थ मृत्युजनक कर्म और पुनर्देहधारण से मुक्ति है, आत्मा का विनाश नहीं। वही जो पहले मर्त्य था, अमृत होकर ब्रह्म को प्राप्त करता है।
+
+बद्ध जीव मृत्यु में सूक्ष्म शरीर और प्राणों के साथ निकलता है। अन्तिम मुक्त पुरुष के लिए पुनर्जन्म कराने वाला कर्मचक्र समाप्त है; इसी अर्थ में उसके प्राण सामान्य पुनर्जन्मगत तरीके से ‘नहीं निकलते’।
+
+**अविभागेन दृष्टत्वात्** आदि सूत्र-वचनों में अविभाग पूर्ण अविनाभाव और परम संसर्ग है, जीव-स्वरूप का विनाश नहीं। शरीर आत्मा से अविभक्त होते हुए भी उसका भिन्न प्रकार है; इसी प्रकार मुक्त जीव ब्रह्म पर पूर्ण आश्रित रहता है।
+
+**स्कैन पृष्ठ 53**
+
+अब देहगत **कलाओं**—विभिन्न अवयव, शक्तियाँ और इन्द्रिय-तत्त्व—के लय का विवेचन है। श्रुति जब कहती है कि कलाएँ अपनी-अपनी देवता या कारण में लौटती हैं, तो इससे पदार्थगत और उपकरणगत समूह का विसर्जन अभिप्रेत है, चेतन जीव का विनाश नहीं।
+
+> गताः कलाः पञ्चदश प्रतिष्ठा देवाश्च सर्वे प्रतिदेवतासु ।
+>
+> “पन्द्रह कलाएँ अपने-अपने आधार में चली जाती हैं और इन्द्रिय-देवता अपनी-अपनी देवताओं में लौटते हैं।”
+
+मुक्त आत्मा चेतन ज्ञाता के रूप में रहती और परमपुरुष को प्राप्त होती है।
+
+नदी-समुद्र दृष्टान्त पुनः लिया जाता है। नदियाँ समुद्र में जाकर अपने विशिष्ट प्रवाह-नाम छोड़ती हैं; उसी प्रकार मुक्त जीव देव, मनुष्य, ब्राह्मण, क्षत्रिय आदि कर्मजन्य नामावस्थाओं को छोड़ता है। चेतन सत्ता का नाश अभिप्रेत नहीं।
+
+लेखक स्पष्ट भेद करते हैं—**नाम का लोप** और **वस्तु का लोप** एक नहीं। साधारण जीवन में भी अवस्था बदलने पर नाम बदल जाता है और वस्तु बनी रहती है। अतः श्रुति के “नामरूप-विहाय” का स्वाभाविक अर्थ कर्माधीन उपाधियों का अन्त है।
+
+ब्रह्मानुभव, मुक्त जीव का ज्ञान और परमधाम-प्राप्ति के सभी वचन किसी स्थायी अनुभवकर्ता को मानते हैं। यदि अनुभवकर्ता ही नष्ट हो जाए, तो श्रुति-प्रतिज्ञात फल का भोक्ता कोई न बचे।
+
+**स्कैन पृष्ठ 54**
+
+फिर **“ब्रह्म हो जाता है”** वाक्य की व्याख्या है। इसे ब्रह्मप्राप्ति, दर्शन, आनन्द और सेवा से जुड़े व्यापक श्रुति-सन्दर्भ में पढ़ना चाहिए।
+
+> ब्रह्म वेद ब्रह्मैव भवति ।
+>
+> “जो ब्रह्म को जानता है वह ब्रह्मरूप हो जाता है।”
+
+अर्थ है—पापरहित और दुःखरहित ब्रह्मसदृश स्थिति। सामान्य व्यवहार में भी कोई व्यक्ति किसी दशा या गुण को प्राप्त करके “वह हो गया” कहा जाता है।
+
+> ब्रह्मविदाप्नोति परम् ।
+>
+> “ब्रह्मज्ञानी परम को प्राप्त करता है।”
+
+**आप्नोति** स्पष्ट रूप से ज्ञाता और प्राप्त परम का सम्बन्ध बनाए रखता है। इसलिए “ब्रह्म हो जाता है” को “परम को प्राप्त करता है” के साथ सामंजस्यपूर्वक लेना होगा, उसके निषेध के रूप में नहीं।
+
+सृष्टि-वचन भी उद्धृत है:
+
+> यतो वा इमानि भूतानि जायन्ते, येन जातानि जीवन्ति, यत्प्रयन्त्यभिसंविशन्ति ।
+>
+> “जिससे ये भूत उत्पन्न होते हैं, जिससे उत्पन्न होकर जीवित रहते हैं और जिसमें अन्ततः प्रवेश करते हैं।”
+
+सृष्टि, स्थिति और लय का सार्वभौम कारण होना ब्रह्म का विशिष्ट धर्म है; मुक्त जीव कभी सभी जीवों का स्रष्टा नहीं बनता। अतः हर दृष्टि से समानता या पूर्ण तादात्म्य सम्भव नहीं।
+
+कुछ श्रुतियों का भेदनिषेध पृथक्त्व और स्वातन्त्र्य का निषेध है। जगत् ब्रह्म का शरीर होने से उससे अविभक्त है। जब यह निर्भरता पूर्णतः जानी जाती है, तब ब्रह्म से बाहर स्वतन्त्र किसी वस्तु का ज्ञान नहीं रहता, किन्तु ब्रह्म के प्रकारों का आन्तरिक भेद वास्तविक बना रहता है।
+
+**स्कैन पृष्ठ 55**
+
+अब कर्म, ध्यान और मोक्ष का समन्वय किया जाता है। कर्मक्षय सम्बन्धी श्रुति है:
+
+> भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः । क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे ॥
+>
+> “हृदय की गाँठ टूटती है, सभी संशय कटते हैं और उस परावर परमात्मा के दर्शन होने पर उसके कर्म क्षीण होते हैं।”
+
+ज्ञान ज्ञाता की व्यक्तिगत सत्ता को नष्ट नहीं करता; अविद्या, संशय और कर्मबन्ध को नष्ट करता है। यही मुक्ति की मूल भिन्नता है।
+
+नदी-दृष्टान्त है:
+
+> यथा नद्यः स्यन्दमानाः समुद्रेऽस्तं गच्छन्ति नामरूपे विहाय ।
+>
+> “जिस प्रकार बहती नदियाँ नाम और रूप छोड़कर समुद्र को प्राप्त होती हैं।”
+
+नाम-रूप का त्याग कर्मजन्य भेदों का अन्त है, आत्मा का अभाव नहीं। जल असत् नहीं हो जाता; उसी प्रकार श्रुति मुक्त पुरुष की परमप्राप्ति और अनुभव का वर्णन करती रहती है।
+
+ध्यान और उसकी निरन्तरता पर बल दिया गया है। वही जीव साधना करता, ज्ञान प्राप्त करता, कर्मक्षय पाता, शरीर छोड़ता और प्रतिज्ञात फल प्राप्त करता है। यदि आत्मा का संख्यात्मक सातत्य न हो तो साधना-विधान व्यर्थ हो जाए।
+
+कर्म को संचित, प्रारब्ध और आगे उत्पन्न होने वाले रूपों में समझाया जाता है। ज्ञान और भगवदुपासना मुक्ति-विरोधी कर्मों को नष्ट करती हैं; प्रारब्ध देह अपनी नियत अवधि तक चलती है, फिर नया शरीर उत्पन्न नहीं होता। इस प्रकार ज्ञानी का ज्ञानोत्तर जीवित रहना और कर्मक्षय-वचन परस्पर विरोधी नहीं।
+
+मुक्तावस्था में ज्ञान और आनन्द नये उत्पन्न गुण नहीं हैं। वे आत्मा में स्वभावतः हैं, पर कर्म से आवृत/संकीर्ण हैं। मुक्ति केवल अवरोध हटाती है। अतः मुक्त आत्मा का स्वरूप प्रकाशित होता है, पर वह सदा परमेश्वर की सार्वभौम प्रभुता के अधीन ही रहता है।
+
+**स्कैन पृष्ठ 56**
+
+लेखक **विविदिषा**—ब्रह्म को जानने की इच्छा—और अन्तिम ब्रह्मज्ञान में भेद करते हैं। वेदाध्ययन, यज्ञ, दान, तप और संयम इस इच्छा और योग्यता को उत्पन्न या पोषित करते हैं। ये साधन ब्रह्म या मोक्ष को किसी बाहरी उत्पाद की तरह उत्पन्न नहीं करते; वे चित्तशुद्धि, अवरोध-निवृत्ति और स्थिर ब्रह्मचिन्तन की योग्यता प्रदान करते हैं।
+
+बृहदारण्यक वचन है:
+
+> तमेवं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसानाशकेन ।
+>
+> “ब्राह्मण उसे वेदाध्ययन और वेदानुवचन, यज्ञ, दान, तप तथा संयम के द्वारा जानने की इच्छा करते हैं।”
+
+यहाँ ज्ञेय केवल सीमित जीव नहीं है, क्योंकि आगे प्रसंग उसी महान् अज आत्मा का वर्णन करता है जो सबका शासक है।
+
+> स वा एष महानज आत्मा योऽयं विज्ञानमयः प्राणेषु य एषोऽन्तर्हृदय आकाशस्तस्मिन् शेते सर्वस्य वशी सर्वस्येशानः सर्वस्याधिपतिः ।
+>
+> “वही यह महान् अज आत्मा है, प्राणों में विज्ञानमय आत्मा, जो हृदय के भीतर आकाश में स्थित है; वह सबका वशी, सबका ईशान और सबका अधिपति है।”
+
+“सबका वशी”, “सबका ईशान”, “सबका अधिपति”—ये धर्म परमात्मा के हैं, सीमित जीव के नहीं। अतः वेदाध्ययन और ध्यान से जानने योग्य ‘आत्मा’ वह परमेश्वर है जिसका शरीर जीव है।
+
+**कतम आत्मा?**—“कौन-सा आत्मा?”—जैसे प्रश्न के उत्तर में विज्ञानमय अन्तरस्थ तत्त्व का उल्लेख है, पर लेखक कहते हैं कि पूरे प्रसंग का वर्णन लेना चाहिए। आरम्भ में जीव की ओर संकेत अन्ततः उसके अन्तर्यामी परमात्मा तक जाता है।
+
+जीवस्वरूपज्ञान और ब्रह्मज्ञान में भी क्रम बताया गया है। देह-इन्द्रिय से भिन्न आत्मस्वरूप का ज्ञान मिथ्या देहाभिमान को हटाता है; ब्रह्मज्ञान जीव के नित्य परतन्त्रत्व और परमात्माश्रय को प्रकट करता है तथा परमोपासना का आधार बनता है।
+
+**स्कैन पृष्ठ 57**
+
+अब ज्ञान, ध्यान और कर्मक्षय का सम्बन्ध स्पष्ट किया जाता है। मात्र शब्दज्ञान मोक्ष नहीं है; श्रुतिजन्य ज्ञान को स्थिर, पुनः-पुनः होने वाले ध्यान में परिणत होना चाहिए, जिसे शुद्ध जीवन और भगवान् की कृपा सहारा देती है।
+
+**विविदिषा** का अर्थ प्रत्यक्ष ज्ञान की इच्छा है। “मैं जानना चाहता हूँ” यह इच्छा स्वयं मोक्ष नहीं, इसलिए उससे जुड़े वैदिक कर्म ज्ञानयोग्यता के सहायकरूप साधन हैं। परिपक्व **विद्या** तेलधारा के समान अखण्ड स्मृति-रूप ब्रह्मचिन्तन है।
+
+> आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः ।
+>
+> “आत्मा का दर्शन करना चाहिए, उसके विषय में श्रवण, मनन और निदिध्यासन करना चाहिए।”
+
+इस क्रम में श्रवण सही तत्त्वज्ञान देता है, मनन संशय हटाता है और निदिध्यासन विपरीत संस्कारों को क्षीण करके मन को ब्रह्म में स्थिर करता है।
+
+वैदिक कर्म अंतिम ज्ञान से पहले चित्तशुद्धि और कर्मावरण-क्षय में सहायक हैं। कोई सीमित कर्म नित्य ब्रह्म को उत्पादित नहीं कर सकता; ब्रह्म सदा सिद्ध है। फल केवल ज्ञान और प्राप्ति में बाधक अवरोधों की निवृत्ति है।
+
+कर्मफल के लिए उसी जीव की संख्यात्मक निरन्तरता अनिवार्य है जिसने कर्म किया था। यदि यज्ञ करने वाला, ध्यान करने वाला और फल भोगने वाला अलग-अलग आत्माएँ हों, तो दूरस्थ कर्मफल सम्बन्धी वैदिक विधियाँ असंगत हो जाएँगी।
+
+ज्ञान और कर्म का समुच्चय भी इस अर्थ में नहीं कि दोनों मिलकर मोक्ष को उत्पादित करते हैं। कर्म शुद्धि और योग्यता देता है, ज्ञान-ध्यान तत्काल आध्यात्मिक साधन है और अन्ततः भगवान् ही मोक्षदाता हैं।
+
+**स्कैन पृष्ठ 58**
+
+यहाँ फिर **तत्त्वमसि** की चर्चा है और उसके व्याकरण एवं प्रसंग से जीव-ब्रह्म की पूर्ण संख्यात्मक एकता का निषेध किया जाता है।
+
+> स्वाध्यायोऽध्येतव्यः ।
+>
+> “स्वाध्याय का अध्ययन किया जाना चाहिए।”
+
+अर्थ यह कि वेदवाक्य पूरे वेद-प्रसंग के अनुशासन में समझे जाएँ, उन वचनों से काटकर नहीं जिनमें ब्रह्म को सर्वज्ञ, सर्वनियन्ता, पापरहित और जगत्कारण कहा गया है।
+
+श्वेतकेतु-प्रकरण को इन वचनों के साथ पढ़ा जाता है:
+
+> सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम् ।
+>
+> “हे सोम्य, प्रारम्भ में यह सब सत् ही था—एकमेव, अद्वितीय।”
+
+और:
+
+> तदैक्षत बहु स्यां प्रजायेयेति ।
+>
+> “उसने संकल्प किया—मैं अनेक होऊँ, उत्पन्न होऊँ।”
+
+जो सर्वजगत् के अनेकत्व का संकल्प करता है वह सर्वज्ञ कारण है। बन्धनग्रस्त सीमित जीव में ऐसा सार्वभौम सृजन-संकल्प नहीं। अतः “तुम वही हो” का अर्थ ऐसा सम्बन्ध होना चाहिए जिसमें ब्रह्म जगत्कारण बना रहे और श्वेतकेतु उसका परतन्त्र प्रकार।
+
+**एतदात्म्यमिदं सर्वम्**—“यह सब उसी को आत्मा रूप में रखता है”—शरीर-आत्मा सम्बन्ध को स्पष्ट करता है। ब्रह्म जीव के भीतर अन्तर्यामी है और जीव ब्रह्म में उसके शरीर/प्रकार के रूप में स्थित है। इसी अविनाभाव के कारण एक पद दूसरे तक पहुँच सकता है।
+
+आकाश आदि शब्द भी प्रसंग से ब्रह्मवाचक हो सकते हैं। जहाँ सर्वकारणत्व, अपरिमितत्व और अंतिम आश्रय जैसे लक्षण हों, वहाँ लौकिक अर्थ से ऊपर उठकर परमात्मा अभिप्रेत होता है।
+
+**स्कैन पृष्ठ 59**
+
+अब **आकाश**, **नाम** और **रूप** जैसे शब्दों के सामान्य तथा ब्रह्मवाचक प्रयोग का विवेचन है। वाच्यार्थ का निर्णय उस प्रसंग में बताए धर्मों से होगा।
+
+> आकाशो ह वै नाम नामरूपयोर्निर्वहिता ते यदन्तरा तद्ब्रह्म तदमृतं स आत्मा ।
+>
+> “जिसे आकाश कहा जाता है, वह नाम और रूप का निर्वाहक है। जो उनके भीतर है वही ब्रह्म है, वही अमृत है, वही आत्मा है।”
+
+यहाँ **आकाश** केवल भौतिक तत्त्व नहीं हो सकता, क्योंकि उसे नामरूप का नियामक और अमृत ब्रह्म कहा गया है।
+
+**नामरूपयोर्निर्वहिता**—“नाम और रूपों का निर्वाहक”—इससे नियामक और नियन्त्रित नामरूप का भेद सिद्ध होता है। यह वास्तविक नामरूपों को प्रकट और व्यवस्थित करने वाले परमात्मा का सिद्धान्त है, न कि ऐसे निराकार चैतन्य का जिसमें वे केवल मिथ्या आभास हों।
+
+> सत्यस्य सत्यम् ।
+>
+> “सत्य का सत्य।”
+
+जीव और प्राण आश्रित सत्य हैं; ब्रह्म उनका अधिक मूल सत्य है क्योंकि उन्हीं से वे अस्तित्व और क्रिया प्राप्त करते हैं।
+
+**अन्तर्यामित्व** का अर्थ मात्र किसी वस्तु के भीतर स्थान लेना नहीं, बल्कि उसे भीतर से धारण, जानना, स्वामित्वपूर्वक रखना और नियन्त्रित करना है। इससे जगत् ब्रह्म से भिन्न भी है और अविभक्त भी।
+
+शास्त्रीय निषेधों को सर्वनिषेध नहीं मानना चाहिए। “यह नहीं” जैसे वचन सीमित भौतिक कल्पनाओं का निषेध करते हैं, ब्रह्म के सकारात्मक कल्याणगुणों का नहीं।
+
+**स्कैन पृष्ठ 60**
+
+भगवान् की सर्वात्मकता का अर्थ अनेक वस्तुओं की वास्तविकता मिटाना नहीं, बल्कि यह सिद्ध करना है कि सब उनका शरीर और उनके अधीन है।
+
+> सर्वं खल्विदं ब्रह्म ।
+>
+> “यह सब निश्चय ही ब्रह्म है।”
+
+इसका अर्थ प्रत्येक सीमित वस्तु का स्वयं पूर्ण ब्रह्म होना नहीं, बल्कि सबका ब्रह्म से शरीर-आत्मा सम्बन्ध में अविनाभाव है।
+
+भगवान् को पापरहित तथा अनन्त कल्याणगुणसम्पन्न बताया गया है। सर्वथा निर्गुण ब्रह्म की धारणा सर्वज्ञता, सत्य, ज्ञान, आनन्द, ऐश्वर्य, करुणा आदि श्रुति-वचनों के विरुद्ध है।
+
+यहाँ **सामानाधिकरण्य** का विशेष विवेचन है। दो शब्द एक ही विशिष्ट वस्तु के लिए प्रयुक्त होते हुए अलग-अलग पक्ष बता सकते हैं; जैसे “नीला कमल” में दोनों शब्द एक ही कमल को बताते हैं, पर एक गुण और दूसरा द्रव्य को। इसी प्रकार “तत्” और “त्वम्” एक ब्रह्म-विशिष्ट समग्र वास्तविकता में सहवर्ती होकर भी ब्रह्म और जीव का भेद नष्ट नहीं करते।
+
+सामानाधिकरण्य का अर्थ कठिन पद का अर्थ त्याग देना नहीं। दोनों अर्थों के बीच वास्तविक सम्बन्ध चाहिए; शास्त्र में वह सम्बन्ध शरीर-आत्मा का है।
+
+मोक्ष में जीव के दोष नष्ट और ज्ञान विस्तृत होता है, पर परमेश्वर के विशिष्ट धर्म—सर्वकारणत्व, सर्वनियन्तृत्व आदि—उसी में रहते हैं। कुछ अनुभवगत गुणों में साम्य सार्वभौम ऐश्वर्य की समानता नहीं है।
+
+**स्कैन पृष्ठ 61**
+
+लेखक अब **सामानाधिकरण्य** का औपचारिक विवेचन करते हैं। दो शब्द एक ही विशेषित वस्तु पर लागू हों तो इसका अर्थ यह नहीं कि दोनों शब्दों के पृथक् वाच्यार्थों में सरल संख्यात्मक अभेद है। एक ही विशिष्ट वस्तु में भिन्न अर्थ-पक्ष संगठित होकर एकवस्तु-वृत्ति कर सकते हैं। वेदान्त के जीव-जगत्-ब्रह्म सम्बन्धी वाक्यों में यही प्रकार अपेक्षित है।
+
+> सर्वं खल्विदं ब्रह्म ।
+>
+> “यह सब निश्चय ही ब्रह्म है।”
+
+अर्थ है—यह सब ब्रह्म को आत्मा रूप में रखता है, ब्रह्म का शरीर है और इसलिए ब्रह्म-संबन्ध से ब्रह्मशब्द द्वारा अभिधेय हो सकता है। इससे प्रत्येक सीमित वस्तु पूरे ब्रह्म में बदल नहीं जाती और न उसकी स्वाभाविक विशेषता नष्ट होती है।
+
+साधारण भाषा में भी शरीर, व्यक्ति, गुण और गुणी के शब्द अविनाभाव सम्बन्ध के कारण एकवस्तु-वृत्ति करते हैं। वेदान्त में यह सम्बन्ध आकस्मिक नहीं बल्कि तात्त्विक है: चित् और अचित् ब्रह्म का शरीर हैं।
+
+सर्वभूत-शरीरत्व बताने वाला वचन [पाठ आंशिक रूप से अस्पष्ट] उद्धृत है:
+
+> अव्यक्तशरीरिणो नित्यं सर्वभूतशरीरिणः ।
+>
+> “जिसके लिए अव्यक्त भी शरीर है और जो नित्य सभी भूतों को अपने शरीर रूप में रखता है।”
+
+यदि जीव सीधा-सीधा ब्रह्म ही होता, तो शास्त्रोपदेश में वही ब्रह्म अज्ञानी शिष्य और सर्वज्ञ गुरु, बद्ध और नित्यमुक्त दोनों बन जाता। शरीर-आत्मा सिद्धान्त इस विरोध को दूर करता है और अभेद-वाक्यों को भी बचाता है।
+
+ज्ञान और कर्म की चर्चा में कहा गया है कि परिपक्व ज्ञान से पहले कर्म चित्तशुद्धिकारक हैं। ज्ञानी के लिए भी कुछ कर्म आचाररूप जारी रह सकते हैं, किन्तु मोक्ष ब्रह्मसाक्षात्कार और भगवत्कृपा से है; कर्म और ज्ञान दो समान उत्पादक कारण नहीं।
+
+**स्कैन पृष्ठ 62**
+
+अब पूर्वमीमांसा के कर्मविचार और वेदान्त के ब्रह्मविचार का भेद समझाया जाता है। धर्मजिज्ञासा कर्तव्य कर्म और उनके अदृष्ट फल का विषय है; ब्रह्मजिज्ञासा पहले से विद्यमान परम तत्त्व का ज्ञान है जिसका परिणाम संसारनिवृत्ति है।
+
+कर्मवाक्य का प्रकार है:
+
+> स्वर्गकामो यजेत ।
+>
+> “स्वर्ग की इच्छा वाला यज्ञ करे।”
+
+इसके विपरीत उपनिषद् ब्रह्म को उत्पन्न करने का आदेश नहीं देते, बल्कि उसे प्रकट करते हैं। “आत्मा को देखना चाहिए”, “ध्यान करना चाहिए” जैसे विधिरूप वाक्यों में भी ब्रह्म उस क्रिया से उत्पादित नहीं होता; विधि साधक की मानसिक साधना को निर्देशित करती है।
+
+> वेदान्तविज्ञानसुनिश्चितार्थाः ।
+>
+> “जो वेदान्त-विज्ञान के द्वारा अर्थ को निश्चयपूर्वक जान चुके हैं।”
+
+यह ज्ञान कर्माङ्गज्ञान से भिन्न है, क्योंकि इसका विषय परम सिद्ध ब्रह्म और फल संसारमुक्ति है।
+
+**अथातो ब्रह्मजिज्ञासा** में ‘अतः’ स्थायी-अस्थायी फल का विवेक और शास्त्रोक्त जीवन से उत्पन्न योग्यता की ओर संकेत करता है; इसका अर्थ यह नहीं कि कर्म यांत्रिक रूप से ब्रह्मज्ञान का उत्पादन करता है।
+
+“सभी वेदवाक्य केवल कर्म के लिए ही अर्थवान हैं” इस पूर्वमीमांसक दावे का भी खण्डन है। स्वयं कर्मकाण्ड में कर्ता, देवता, द्रव्य और फल बताने वाले वर्णनात्मक वाक्य आवश्यक हैं। उपनिषद् में तो पहले से विद्यमान ब्रह्म को प्रकट करने वाले वाक्यों की स्वतन्त्र प्रमाणता और भी स्पष्ट है।
+
+**स्कैन पृष्ठ 63**
+
+कर्मकाण्ड से ब्रह्मविद्या की ओर संक्रमण जारी है। कर्मविचार कर्तव्य की रचना बताता है, पर “चेतन कर्ता कौन है?”, “वह देह से कैसे भिन्न है?” और “जीव तथा जगत् का परम नियन्ता कौन है?”—ये प्रश्न वेदान्त के हैं।
+
+मुख्य विषय **शरीर** की परिभाषा है। शरीर केवल किसी विशेष पदार्थसमूह का नाम नहीं; वह वह तत्त्व है जो चेतन आत्मा पर आश्रित, उससे धृत, उसके द्वारा नियन्त्रित और उसके प्रयोजन के लिए प्रयुक्त होता है। इस व्यापक परिभाषा से पूरा जगत् ब्रह्म का शरीर कहलाता है।
+
+जीव का स्थूल शरीर कर्मजन्य उपकरण है और जन्म-मरण पाता है। भगवान् का जगत् को शरीररूप रखना कर्मजन्य, बाध्य या दोषकारक नहीं; वह नित्य स्वामित्व और पूर्ण नियन्त्रण है।
+
+> यस्य आत्मा शरीरम् ।
+>
+> “जिसके लिए आत्मा ही शरीर है।”
+
+अन्तर्यामी-श्रुति स्वयं चेतन जीव को भी परमात्मा का शरीर कहती है, इसलिए शरीर की परिभाषा मांस-पेशी तक सीमित नहीं हो सकती।
+
+हम सामान्यतः “मेरा शरीर” कहते हैं और अपने को उससे भिन्न जानते हैं; इसी प्रकार ब्रह्म जगत् से भिन्न होकर भी जगत् को शरीर रूप में रखता है। शरीरत्व का अर्थ है भेद के साथ पूर्ण आश्रित अविनाभाव।
+
+जीव का देहत्याग, गति, पुनरागमन और मोक्ष—इन सभी श्रुतियों से भी स्पष्ट है कि जीव स्थूल शरीर मात्र नहीं। चेतना नित्य जीव में है; शरीर, इन्द्रियाँ और प्राण उसके उपकरण हैं।
+
+**स्कैन पृष्ठ 64**
+
+शरीर-आत्मा सिद्धान्त को और सूक्ष्म किया जाता है। कोई वस्तु आत्मा के लिए विद्यमान, उससे धृत, उसके नियन्त्रण में और उसके द्वारा अभिधेय समग्र का प्रकार होने से ‘शरीर’ कहलाती है। यह परिभाषा स्थूल देह, सूक्ष्म देह और ब्रह्म के सम्बन्ध में पूरे जगत् पर लागू होती है।
+
+ब्रह्म का अपने शरीर-जगत् से सम्बन्ध जीव की देहबद्धता जैसे दोषों से सर्वथा मुक्त है। जीव कर्म के कारण देह से दुःख पाता है; ब्रह्म कर्मरहित और जगत् द्वारा कभी बाधित नहीं। जगत् सदा उसके पूर्ण नियन्त्रण में है।
+
+**तत्त्वमसि** इसी आधार पर समझाया जाता है। जीव ब्रह्म का शरीर होने से जीववाचक शब्द उसके अन्तर्यामी ब्रह्म तक पहुँच सकता है। अतः “त्वम्” का अन्तरात्मा वही ब्रह्म है जिसे प्रकरणारम्भ में जगत्कारण बताया गया है।
+
+यह गौण या रूपक प्रयोग नहीं। शरीर के द्वारा व्यक्ति का सीधा निर्देश सामान्य भाषा में भी प्रमुख प्रयोग है, क्योंकि शरीर-व्यक्ति अविनाभाव समग्र है।
+
+ब्रह्म के गुणों का स्पष्ट वचन है:
+
+> अपहतपाप्मा विजरो विमृत्युर्विशोको विजिघत्सोऽपिपासः सत्यकामः सत्यसङ्कल्पः ।
+>
+> “पापरहित, जरारहित, मृत्युरहित, शोकरहित, भूख और प्यास से रहित, सत्यकाम और सत्यसंकल्प।”
+
+इसमें पहले दोषों का निषेध और बाद में सकारात्मक पूर्णताओं का विधान है। इसलिए “अन्ततः सभी गुण मिथ्या हैं” ऐसा निष्कर्ष सीधे श्रुति के विपरीत है।
+
+मोक्ष में जीव भी प्रथम प्रकार के दोषों से मुक्त होकर कुछ सकारात्मक पूर्णताओं में सहभागिता पाता है, पर भगवान् का विशिष्ट सार्वभौम ऐश्वर्य उसे नहीं मिलता। साम्य स्रोत और आश्रित सहभागिता के भेद को मिटाता नहीं।
+
+**स्कैन पृष्ठ 65**
+
+अब ब्रह्म के कल्याणगुणों और तथाकथित ‘निर्गुण’ वचनों की चर्चा है। **निर्गुण** का अर्थ प्रकृतिजन्य, दुःखद, सीमित या दोषरूप गुणों से रहित होना है; ज्ञान, आनन्द, सत्य, शुद्धि, ऐश्वर्य आदि सभी पूर्णताओं से रहित होना नहीं।
+
+छान्दोग्य का वचन फिर निर्णायक है:
+
+> अपहतपाप्मा विजरो विमृत्युर्विशोको विजिघत्सोऽपिपासः सत्यकामः सत्यसङ्कल्पः ।
+>
+> “पापरहित, अजर, अमृत, अशोक, अभूख, अपिपास, सत्यकाम और सत्यसंकल्प।”
+
+नकारात्मक पद केवल दोष हटाते हैं; **सत्यकाम** और **सत्यसंकल्प** वास्तविक सकारात्मक शक्तियाँ सिद्ध करते हैं। इसलिए ‘गुणरहित’ जैसे शब्दों पर भी यही नियम लागू होगा।
+
+> परमे व्योमन् ।
+>
+> “परम व्योम में।”
+
+परम व्योम में प्राप्त भगवान् कोई निराकार शून्य नहीं, बल्कि आनन्द और अनन्त कल्याणगुणसम्पन्न परमपुरुष हैं, जिनका मुक्त जीव नित्य अनुभव करता है।
+
+जीववाचक शब्द शरीर-आत्मा सम्बन्ध से ब्रह्म तक और ब्रह्मवाचक शब्द उसके प्रकारों को समाविष्ट कर सकते हैं। इससे अभेद और भेद दोनों श्रुतियाँ अपने सीधे अर्थ में सुरक्षित रहती हैं।
+
+अन्त में लेखक कहते हैं कि व्याख्या को सभी वचनों को बचाना चाहिए—अभेद, भेद, दिव्यगुण, उपासना और ब्रह्मप्राप्ति। विशिष्टाद्वैत का शरीर-आत्मा सिद्धान्त इन्हें एक संगत ढाँचे में ग्रहण करता है।
+
+**स्कैन पृष्ठ 66**
+
+अब ब्रह्मसूत्र के उस विचार की चर्चा है कि विभिन्न शुद्ध-अशुद्ध शरीरों और स्थानों में अन्तर्यामी रूप से उपस्थित रहने पर भी परमात्मा उनके दोषों से स्पृष्ट नहीं होता। उसका देह-सम्बन्ध जीव की तरह कर्मजन्य बन्धन नहीं, बल्कि स्वामित्व, धारण और नियन्त्रण का सम्बन्ध है।
+
+संबद्ध सूत्र का भाव है:
+
+> न स्थानतोऽपि परस्योभयलिङ्गं सर्वत्र हि ।
+>
+> “स्थानविशेष के कारण भी परमात्मा में वहाँ के दोष नहीं आते; श्रुति सर्वत्र उसके विशिष्ट लक्षणों को बताती है।”
+
+[चलते पाठ में सूत्र संक्षिप्त रूप में है; यहाँ उसी पर चर्चा होने वाला मानक अर्थ दिया गया है।]
+
+जैसे सूर्य शुद्ध या मलिन जल में प्रतिबिम्बित होकर स्वयं शुद्ध या मलिन नहीं बनता, वैसे भगवान् अपने शरीररूप जीव-जगत् के दोषों से दूषित नहीं होते। किन्तु यह दृष्टान्त सीमित है—ब्रह्म-जगत् सम्बन्ध केवल मिथ्या प्रतिबिम्ब नहीं, वास्तविक अन्तर्यामी-सम्बन्ध है।
+
+जीव का शरीर कर्म से मिलता है और उसी के माध्यम से सुख-दुःख भोगता है। भगवान् का सर्वशरीर-सम्बन्ध कर्मजन्य नहीं और बन्धन उत्पन्न नहीं करता। इसलिए चित्-अचित् को भगवान् का शरीर मानने से अज्ञान, दुःख या अशुद्धि ब्रह्म में नहीं आती।
+
+भगवान् सबके भीतर और सबके पार है, सबको नियन्त्रित करता है पर किसी से नियन्त्रित नहीं। यही **सर्वान्तर्यामित्व** है।
+
+**सर्वं खल्विदं ब्रह्म** जैसे वचन इसी सिद्धान्त से संगत हैं: सब ब्रह्म का शरीर होने से ब्रह्म सर्वत्र उपस्थित है; सीमित अवयवों के दोष उन अवयवों तक ही रहते हैं।
+
+**स्कैन पृष्ठ 67**
+
+अब फिर **नामरूप-विभाग** की चर्चा है। प्रश्न है कि नाम और रूप का विभाग कौन करता है? श्रुति इसे परमेश्वर का कार्य बताती है; इसलिए यह केवल अज्ञानी जीव की मानसिक भ्रान्ति नहीं हो सकती।
+
+> अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणि ।
+>
+> “इस जीव के द्वारा अपने रूप से प्रवेश करके मैं नाम और रूप का विभाग करूँगा।”
+
+**व्याकरवाणि** का कर्ता वही सर्वज्ञ कारण-ब्रह्म है जिसे प्रकरण के आरम्भ में बताया गया था। अतः वह जगत् का उपादान आधार भी है और बुद्धिमान् नियन्ता भी।
+
+ब्रह्मसूत्र है:
+
+> प्रकृतिश्च प्रतिज्ञादृष्टान्तानुपरोधात् ।
+>
+> “और ब्रह्म उपादान कारण भी है, क्योंकि प्रतिज्ञा और दृष्टान्त तभी बाधित नहीं होते।”
+
+प्रतिज्ञा—एक को जानकर अनेक का ज्ञान—और मिट्टी के ढेले का दृष्टान्त, दोनों ब्रह्म के उपादान कारण होने की अपेक्षा करते हैं।
+
+पर ब्रह्म अपने स्वरूप को खोकर विकृत नहीं होता। चित् और अचित् उसके प्रकार हैं; परिणाम उसके शरीररूप प्रकारों में होता है, ब्रह्मस्वरूप की पूर्णता बनी रहती है। यह प्रकारों का वास्तविक परिणाम है, ब्रह्म के स्वरूप का विनाशकारी परिवर्तन नहीं।
+
+> आकाशो ह वै नाम नामरूपयोर्निर्वहिता ते यदन्तरा तद्ब्रह्म तदमृतं स आत्मा ।
+>
+> “आकाश नामक वह तत्त्व नाम और रूपों का निर्वाहक है; जो उनके भीतर है वही ब्रह्म, वही अमृत, वही आत्मा है।”
+
+यह सचेतन नियामक कारण सिद्ध करता है।
+
+ब्रह्मज्ञान में जगत् का ज्ञान इस अर्थ में सम्मिलित है कि समस्त वस्तुएँ ब्रह्म के प्रकार और शरीर हैं। इससे हर लौकिक विवरण तत्काल ज्ञात हो जाना अभिप्रेत नहीं; उनके तात्त्विक आश्रय का ज्ञान अभिप्रेत है।
+
+**स्कैन पृष्ठ 68**
+
+अब **नेति नेति** आदि निषेधवचनों को कारणवाद के साथ समन्वित किया जाता है। निषेध से ब्रह्म का कारणत्व, कल्याणगुण या वास्तविक प्रकार नष्ट नहीं होते।
+
+> नेति नेति ।
+>
+> “यह नहीं, यह नहीं।”
+
+दोहरा निषेध ब्रह्म को किसी एक सीमित भौतिक वर्णन में बाँधने का निषेध है। यह ब्रह्म की सत्ता या अन्य प्रमाणित गुणों का निषेध नहीं।
+
+व्याकरण की दृष्टि से भी “यह नहीं” किसी विषय में एक विशेष धर्म को नकारता है; वह विषय और सम्भव सभी धर्मों को एक साथ मिटा नहीं सकता।
+
+प्रसिद्ध अक्षर-वर्णन है:
+
+> अस्थूलमनण्वह्रस्वमदीर्घमलोहितमस्नेहमच्छायमतमोऽवाय्वनाकाशम् ...
+>
+> “न स्थूल, न भौतिक अणु, न छोटा, न लम्बा, न लाल, न स्निग्ध, न छायायुक्त, न अन्धकार, न वायु, न भौतिक आकाश ...”
+
+ये भौतिक धर्मों का निषेध हैं। उसी प्रसंग में अक्षर को अदृष्ट द्रष्टा, अश्रुत श्रोता और अविज्ञात ज्ञाता कहा जाता है; चेतनता सकारात्मक रूप से सिद्ध रहती है।
+
+> एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठतः ।
+>
+> “हे गार्गि, इसी अक्षर के शासन में सूर्य और चन्द्रमा अपने-अपने स्थान पर धारण किए हुए हैं।”
+
+शासन ज्ञान और शक्ति का सकारात्मक धर्म है। अतः अक्षर कोई सर्वथा निर्विशेष सत्ता नहीं।
+
+निष्कर्ष यह है कि निषेधात्मक और सकारात्मक दोनों श्रुतियों का समन्वय करना चाहिए: ब्रह्म सभी भौतिक सीमाओं और दोषों से रहित है, साथ ही अनन्त कल्याणगुणों से युक्त है।
+
+**स्कैन पृष्ठ 69**
+
+**अक्षर**-प्रकरण जारी है। **अस्थूलम्**, **अनणु** आदि पद क्या मात्र शून्य निषेध हैं या सीमित श्रेणियों को हटाकर ब्रह्म का सकारात्मक अपरिमित स्वरूप दिखाते हैं? लेखक दूसरा अर्थ स्वीकार करते हैं।
+
+> अस्थूलमनण्वह्रस्वमदीर्घम् ...
+>
+> “न स्थूल, न भौतिक-अणु, न छोटा, न लम्बा ...”
+
+ये पदार्थगत देहधर्म हटाते हैं, सभी ज्ञेय धर्म नहीं। उसी प्रसंग में अक्षर के देखने, सुनने, जानने और शासन करने की बात है।
+
+लेखक **पर्युदास** और **प्रसज्यप्रतिषेध** जैसे निषेधभेदों की चर्चा करते हैं। प्रत्यक्ष निषेध भी केवल उसी धर्म तक सीमित है जिसे नकारा गया है; बिना प्रमाण उसे सभी सम्भव धर्मों पर फैलाया नहीं जा सकता।
+
+**अक्षरादपि चोत्तमः** जैसे वचन प्रसंगानुसार परमपुरुष को निम्न ‘अक्षर’—जैसे मूल प्रकृति—से अलग करते हैं। अतः **अक्षर** शब्द भी प्रसंगनिर्णीत है।
+
+**ब्रह्मैव भवति** का अर्थ भी दर्शन, प्राप्ति और आनन्द के अन्य वचनों से निर्धारित होगा; जीव का विनाश नहीं, कर्मसीमा से मुक्त ब्रह्मसाम्य है।
+
+उपासना के लिए ज्ञेय और गुणसम्पन्न विषय आवश्यक है। पूर्णतः अनिर्देश्य और निर्विशेष सत्ता निरन्तर ध्यान का विषय नहीं बन सकती।
+
+**स्कैन पृष्ठ 70**
+
+अब विभिन्न देवतावाचक वैदिक नामों और एक परम उपास्य के सम्बन्ध का विवेचन है। लेखक का उद्देश्य यह नहीं कि सभी देवता हर दृष्टि से एक ही स्वतंत्र सत्ता हैं; बल्कि यह कि परमेश्वर—वैष्णव व्याख्या में नारायण/विष्णु—उन सबका अन्तरात्मा होने से उनके नामों द्वारा भी प्रसंगानुसार अभिधेय हो सकता है।
+
+> एकं सद् विप्रा बहुधा वदन्ति ।
+>
+> “सत्य एक है; ऋषि उसे अनेक नामों से कहते हैं।”
+
+इसे अन्तर्यामित्व से समझाया गया है। विभिन्न देवताओं के नाम एक परम तत्त्व तक पहुँच सकते हैं क्योंकि वही उन्हें भीतर से धारण और नियन्त्रित करता है। इससे आश्रित देवताओं और परमेश्वर का तात्त्विक स्तर समान नहीं हो जाता।
+
+विष्णु के परम पद के वचन उद्धृत हैं:
+
+> तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः ।
+>
+> “ऋषिजन विष्णु के उस परम पद को सदा देखते हैं।”
+
+> विष्णोर्नु कं वीर्याणि प्रवोचम् ।
+>
+> “अब मैं विष्णु के महान् वीर्यों का वर्णन करूँगा।”
+
+जहाँ अन्य देवताओं के नाम उपासनाओं में आते हैं वहाँ प्रसंग देखना होगा: कभी वे अधीन उपास्य, कभी परमात्मा के शरीर, और कभी उनके अन्तर्यामी परमेश्वर तक पहुँचाने वाले नाम होते हैं। विशिष्ट गुण और फल ही निर्णय करेंगे।
+
+इसे सामानाधिकरण्य से जोड़ा गया है: आश्रित देवता ब्रह्म का शरीर होने से उसका नाम ब्रह्म-विशिष्ट उस देवता तक पहुँच सकता है। इस प्रकार वैदिक अनेकनामता और एक परमेश्वरवाद का समन्वय किया जाता है।
+
+**स्कैन पृष्ठ 71**
+
+अब फिर सामानाधिकरण्य और भेद की तकनीकी चर्चा है। समान व्याकरणिक रचना अलग तात्त्विक सम्बन्धों से बन सकती है; अतः केवल व्याकरण से दार्शनिक अभेद सिद्ध नहीं होता। सम्बन्ध शास्त्र से जाना जाएगा।
+
+“सब ब्रह्म है” या “जीव ब्रह्म है” जैसे वचनों में शास्त्र स्वयं **शरीर-शरीरी** सम्बन्ध देता है। यह सम्बन्ध सीधा सामानाधिकरण्य सम्भव करता है और भेद भी सुरक्षित रखता है।
+
+लेखक उस पद्धति का विरोध करते हैं जिसमें पहले पूर्ण अभेद मानकर भेदवचनों को गौण कहा जाता है। सभी प्रमाणवचनों का समन्वय आवश्यक है। शरीर-आत्मा सिद्धान्त अभेद और भेद दोनों को प्रत्यक्ष अर्थ देता है।
+
+एक श्रुति का भाव है:
+
+> सर्वं तं परादाद्योऽन्यत्रात्मनः सर्वं वेद ।
+>
+> “जो किसी वस्तु को आत्मा से पृथक् स्वतंत्र रूप में जानता है, सब कुछ उससे दूर हो जाता है।”
+
+इसका अर्थ भेद की मिथ्यात्व नहीं, स्वतंत्र पृथक्त्व का दोष है। सही ज्ञान भिन्न प्रकारों को ब्रह्म के अविनाभाव शरीररूप में जानता है।
+
+जीव के ज्ञान का संकोच और विस्तार कर्म तथा मोक्ष के वास्तविक परिणाम हैं; ब्रह्म सदा सर्वज्ञ है। यह निर्णायक भेद महावाक्यों से मिटाया नहीं जा सकता।
+
+अन्त में ब्रह्मसूत्र के आरम्भ की ओर प्रवेश है—वेदान्त का विषय वही ब्रह्म है जो जगत् की उत्पत्ति, स्थिति और लय का कारण है।
+
+**स्कैन पृष्ठ 72**
+
+अब प्रारम्भिक ब्रह्मसूत्रों और स्वप्रकाश जीव तथा ब्रह्म के भेद का विवेचन है। जीव स्वभावतः चेतन है, पर बन्धन में उसका धर्मभूतज्ञान सीमित प्रकट होता है; इसलिए स्वप्रकाशता मात्र से वह सर्वज्ञ जगत्कारण ब्रह्म नहीं बन जाता।
+
+> जन्माद्यस्य यतः ।
+>
+> “जिससे इस जगत् की उत्पत्ति, स्थिति और लय आदि होते हैं।”
+
+वेदान्त का ब्रह्म वह है जिससे जगत् उत्पन्न, धृत और लीन होता है। ये सार्वभौम कारणधर्म सामान्य जीव में नहीं।
+
+> अथातो ब्रह्मजिज्ञासा ।
+>
+> “अब, अतः, ब्रह्म की जिज्ञासा।”
+
+ब्रह्म के लिए पृथक् जिज्ञासा का विधान ही दिखाता है कि ब्रह्म सामान्य परिचित अहं नहीं। साधक को जीव से भिन्न किन्तु अन्तर्यामी परमात्मा का ज्ञान प्राप्त करना है।
+
+उपासना निरन्तर एक ही ज्ञेय का पुनः-पुनः स्मरण है; इसलिए उसका विषय स्पष्ट श्रुतिगुणों से युक्त होना चाहिए। पूर्णतः अनिर्धारित सत्ता न प्रेम की परम वस्तु बन सकती है न तेलधारा-समान स्मरण की।
+
+मुक्त जीव का ज्ञान अत्यन्त विस्तृत हो सकता है, किन्तु ब्रह्म की नित्य सर्वज्ञता और सार्वभौम कारणज्ञान उसके विशिष्ट धर्म हैं।
+
+**स्कैन पृष्ठ 73**
+
+ग्रन्थ अब सिद्धान्त-समापन पर पहुँचता है। उपनिषदों का मार्ग न निरपेक्ष द्वैत है न सभी भेद का लोप; वह वास्तविक चित् और अचित् प्रकारों से विशिष्ट एक ब्रह्म का उपदेश है।
+
+समापन में कहा गया है:
+
+> एष पन्थाः ।
+>
+> “यही मार्ग है।”
+
+आसपास का पद्य [कुछ अंश धुँधले] वेद और आचार्यों द्वारा सिखाए ज्ञान, ध्यान और भगवत्कृपा के मार्ग को परमपुरुष की प्राप्ति का साधन बताता है।
+
+पूरा निष्कर्ष इस प्रकार है: ब्रह्म ही स्वतंत्र है; जीव और प्रकृति वास्तविक किन्तु पूर्णतः परतन्त्र हैं। जीव नित्य चेतन, कर्माधीन कर्ता-भोक्ता, मोक्षयोग्य और सदा भगवान् का प्रकार एवं शेष है। प्रकृति वास्तविक है और परिणाम ग्रहण करती है। ब्रह्म अन्तर्यामी, उपादान और निमित्त कारण, सर्वदोषरहित और अनन्त कल्याणगुणसम्पन्न है; अपने प्रकारों के परिवर्तन से स्वयं दोषग्रस्त नहीं होता।
+
+मोक्षमार्ग इन सम्बन्धों का यथार्थ ज्ञान, परमात्मा की प्रेमपूर्ण उपासना, विपरीत देहाभिमान का त्याग, सहायक रूप से कर्तव्यपालन और अन्ततः भगवत्कृपा से परमप्राप्ति है।
+
+यदि मुक्ति में साधक का अस्तित्व ही नष्ट हो जाए तो उसकी पूर्व साधना, भक्ति और प्राप्ति सब निरर्थक हो जाएँगी। इसलिए मुक्त जीव रहता और नित्य परमात्मा का आनन्द करता है।
+
+अन्त में वेदान्त को योग्य आचार्य से, भाष्यों और परम्परागत व्याख्या के साथ पढ़ने का निर्देश है; अलग-अलग वाक्य काटकर अर्थ नहीं लेना चाहिए।
+
+**स्कैन पृष्ठ 74**
+
+ग्रन्थ के अन्त में दो मङ्गल/प्रशस्ति-पद्य हैं। इन पद्यों की कुछ अक्षर-पंक्तियाँ धुँधली हैं; जहाँ पाठ निश्चित नहीं है वहाँ उसे चुपचाप बदलने के बजाय स्पष्ट रूप से चिह्नित किया गया है।
+
+> भाष्ये यस्य निशम्य लक्ष्मणमुनेः कौतूहलाद् भारती  
+> सूत्राणामिदमुत्तमं विवरणं निश्चित्य मानानुगम् ।  
+> वागीशस्य निजप्रियाय निखिलान् वेदान् प्रदातुं क्षमं  
+> मूर्तं स्वेन सदाऽर्चितां समददाद्यस्मै स जीयान्मुनिः ॥  
+>
+> **[पाठ आंशिक रूप से पुनर्निर्मित है।]**  
+> लक्ष्मणमुनि [श्रीरामानुज] का भाष्य सुनकर भारती [सरस्वती] आश्चर्य से भर उठीं और उन्होंने निश्चय किया कि यह सूत्रों का उत्कृष्टतम, प्रमाणों के अनुकूल विवरण है। उन्होंने उस मुनि को वह मूर्त स्वरूप प्रदान किया जिसकी वे स्वयं सदा आराधना करती थीं और जो उनके प्रिय वागीश के द्वारा समस्त वेदों को प्रदान करने में समर्थ है। वह मुनि विजयी रहें।
+
+> [वरहयवदनाऽयं ...] व्याससूत्रामृताब्धेः ।  
+> मथनसमुदितास्नायान्तसारामृतेऽस्मिन्  
+> कणमकलयदेतं सन्नतः प्राशमोग्यम् ॥  
+>
+> **[इस पद्य का आरम्भिक अर्ध अत्यन्त अस्पष्ट है; उत्तरार्ध दृश्य पाठ के आधार पर पुनर्निर्मित है।]**  
+> व्याससूत्ररूपी अमृत-सागर का मन्थन करके, उस मन्थन से निकले सार को धारण करने वाले इस *त्रय्यन्तसारामृत* में उन्होंने यह *कण*—सज्जनों द्वारा आस्वाद्य एक अंश—रचा।
+
+ग्रन्थ-समाप्ति का कोलोफ़ोन:
+
+> इति श्रीलक्ष्मीहयग्रीवदिव्यपादुकासेवक-  
+> श्रीमदभिनवरङ्गनाथब्रह्मतन्त्रपरकालमहादेशिककृतिषु  
+> त्रय्यन्तसारामृते  
+> अष्टमः कणः समाप्तः ॥
+>
+> इस प्रकार श्रीलक्ष्मीहयग्रीव की दिव्य पादुकाओं के सेवक श्रीमदभिनवरङ्गनाथ ब्रह्मतन्त्र परकाल महादेशिक की कृतियों में *त्रय्यन्तसारामृत* का **अष्टम कण** समाप्त हुआ।
+
+**शुद्धिपत्रम्**
+
+इस पृष्ठ का शेष भाग तथा स्कैन पृष्ठ 75–76 मुद्रण-संशोधन की सूची है। ये सतत गद्य नहीं, बल्कि जिन स्थानों पर पाठ सुधारना है वहाँ के **शुद्ध पाठ** हैं; अतः इन्हें कृत्रिम रूप से हिन्दी में बदलने के बजाय संस्कृत में ही सुरक्षित रखा गया है। जहाँ पाठ निश्चित रूप से पढ़ा नहीं जा सकता वहाँ **[अस्पष्ट]** अंकित है।
+
+| मुद्रित पृष्ठ | पंक्ति | शुद्ध पाठ |
+|---:|---:|---|
+| 2 | 6 | वैलक्षण्यम् |
+| 2 | 12 | [तत्रैकैषणः? — अस्पष्ट] |
+| 2 | 12 | विद्या |
+| 2 | 22 | काण्डस्य |
+| 2 | 24 | वार्तिके |
+| 3 | 10 | अतोऽयमपि |
+| 3 | 11 | उपनिषदम् |
+| 3 | 11 | [तस्यै तनो? — अस्पष्ट] |
+| 3 | 15 | ज्येष्ठे |
+| 4 | 20 | इत्याशङ्कितम् |
+| 5 | 25 | ईशावास्यम् |
+| 6 | 16 | अथैषोऽकारः **[आंशिक अस्पष्ट]** |
+| 7 | 1 | एवमुक्तया |
+| 8 | 8 | सर्वविज्ञानहेतुत्वम् |
+| 9 | 2 | मन्त्राविवेश |
+| 9 | 2 | [ततोऽनश्वः? — अस्पष्ट] |
+| 9 | 10 | भवति |
+| 10 | 8 | श्रोतार्थस्य **[आंशिक अस्पष्ट]** |
+| 10 | 11 | [प्रजज्ञत्… — अस्पष्ट] |
+| 11 | 3 | द्विकम् |
+| 11 | 17 | [यत्रैवस्य? — अस्पष्ट] |
+| 11 | 16 | एषोऽहम् |
+| 11 | 17 | मेव च |
+| 12 | 2 | तात्पर्येण |
+| 12 | 7 | [ईक्षणत्वे? — आंशिक अस्पष्ट] |
+| 12 | 24 | परमार्थविभक्तेन |
+
+**स्कैन पृष्ठ 75 — शुद्धिपत्र का क्रम**
+
+| मुद्रित पृष्ठ | पंक्ति | शुद्ध पाठ |
+|---:|---:|---|
+| 13 | 1 | सर्ववेदन |
+| 13 | 22 | प्रतिबन्धोऽपि |
+| 13 | 14 | [समिदेकीकारे? — अस्पष्ट] |
+| 13 | 15 | प्रायणापूर्वम् **[आंशिक अस्पष्ट]** |
+| 14 | 3 | जीवस्वरूप |
+| 14 | 5 | चिन्तामात्र |
+| 14 | 13 | स्वीकारपक्षः |
+| 14 | 24 | बृहदारण्ये |
+| 15 | 24 | बाधायाम् |
+| 16 | 1 | सामानादीनाम् **[पुनर्निर्मित पाठ]** |
+| 16 | 3 | धर्मभेदप्रद **[अन्तिम अक्षर अस्पष्ट]** |
+| 17 | 21 | नतु तद्वितीयम् |
+| 18 | 7 | पृथिव्यप्यु **[आंशिक अस्पष्ट]** |
+| 19 | 19 | विजातीयसम्बन्ध |
+| 20 | 11 | [स्लोकः/… — अस्पष्ट] |
+| 21 | 3 | जीवस्वरूप |
+| 21 | 14 | त्रिसूत्रम् |
+| 22 | 14 | अविद्यायाम् |
+| 22 | 15 | अभाववादः |
+| 22 | 27 | श्रुत्यन्तर |
+| 22 | 28 | रूपशब्दप्रयोगेण |
+| 24 | 8 | भुञ्जते |
+| 25 | 2 | वासुदेवम् |
+| 25 | 23 | “किम्?” इति |
+| 27 | 2 | प्राणाध्यकरणम् **[आंशिक अस्पष्ट]** |
+| 27 | 12 | मुक्तावस्था **[आंशिक अस्पष्ट]** |
+| 28 | 14 | परत्वम् |
+| 28 | 32 | परेषामपि |
+| 29 | 6 | [प्रासाद… — अस्पष्ट] |
+| 29 | 29 | पदार्थेषु |
+| 31 | 2 | रूपवत् |
+| 31 | 3 | प्रक्रमार्थ्या **[अस्पष्ट]** |
+| 31 | 32 | यत्कारणमसीति |
+| 33 | 27 | [शेष… — अस्पष्ट] |
+| 34 | 18 | अनेन [श्वेतकेतुना? — आंशिक अस्पष्ट] |
+| 35 | 4 | दृष्टम् |
+| 35 | 7 | तद्गुणो |
+| 35 | 20 | शब्दतात्पर्येण |
+| 35 | 22 | ब्रह्मभेदे **[पुनर्निर्मित पाठ]** |
+| 36 | 1 | ब्रह्मनिन्दिता **[आंशिक अस्पष्ट]** |
+| 36 | 4 | परिणाम |
+| 37 | 7 | काणाद |
+| 37 | 13 | वेदान्ताः |
+| 37 | 18 | मिथ्या |
+| 37 | 24 | [कथं… — अस्पष्ट] |
+| 38 | 11 | प्रतिज्ञावाक्ये |
+| 38 | 15 | मृन्मयमित्यस्य |
+| 39 | 27 | सुधी न कर्म |
+| 40 | 12 | भिनिष्पद्यते |
+| 40 | 5 | बहिर्योक्तो **[आंशिक अस्पष्ट]** |
+| 40 | 16 | [प्रियेतिति? — अस्पष्ट] |
+| 40 | 24 | यन्त्रवत् |
+| 40 | 31 | विशेषणानर्थ |
+| 41 | 2 | आहृति |
+| 41 | 3 | “इदमोहः” इति **[मुद्रित पाठ आंशिक अस्पष्ट]** |
+| 41 | 21 | एकजीवम् |
+| 42 | 19 | नागवीथ्यन्त |
+| 42 | 21 | वाक्यम् |
+| 43 | 1 | [सन्न्यास… — अस्पष्ट] |
+| 43 | 6 | अध्यायी |
+| 43 | 16 | [कैकेदेव — अस्पष्ट] |
+| 43 | 19 | विद्यायां “धनवान्” |
+| 44 | 13 | सार्थक्य |
+| 44 | 22 | ईशानाय |
+
+**स्कैन पृष्ठ 76 — शुद्धिपत्र का समापन**
+
+| मुद्रित पृष्ठ | पंक्ति | शुद्ध पाठ |
+|---:|---:|---|
+| 44 | 11 | विज्ञानस्य [नाशित? — अस्पष्ट] |
+| 44 | 20 | नेतीति |
+| 44 | 22 | यदोंकार **[आंशिक अस्पष्ट]** |
+| 45 | 22 | [सत्राह्मणः? — अस्पष्ट] |
+| 45 | 22 | नाम्नाऽपि |
+| 46 | 18 | वेद |
+| 47 | 28 | नेतिनेति |
+| 48 | 32 | [प्रांशि-प्रतिपादकवाक्ये? — अस्पष्ट] |
+| 49 | 9 | [अज्ञाननिवृत्त्यर्थ… — अस्पष्ट] |
+| 49 | 10 | [उदस्थाः प्राणाः? — अस्पष्ट] |
+| 51 | 5 | ब्रह्मशब्दभिन्नार्थ |
+| 51 | 5 | [आह्वानं … — आंशिक अस्पष्ट] |
+| 51 | 5 | मुक्तिश्रुति |
+| 52 | 7 | मुक्तिहेतुत्वम् |
+| 52 | 11 | [उभयावच्छेदु? — अस्पष्ट] |
+| 53 | 17 | प्राणेषु |
+| 53 | 19 | जाना—तमेव |
+| 53 | 29 | शान्ति |
+| 54 | 4 | पर्यन्तस्वभावि |
+| 54 | 6 | द्वयं विवक्षितम् |
+| 54 | 6 | वेदान्तद्वयम् |
+| 55 | 16 | रूपत्वमेव |
+| 55 | 29 | चितोऽचितिः **[आंशिक अस्पष्ट]** |
+| 55 | 30 | आत्मभेदमग्र **[आंशिक अस्पष्ट]** |
+| 55 | 31 | तृतीयाध्यायम् |
+| 56 | 20 | यस्मात्तस्सर्वे **[आंशिक अस्पष्ट]** |
+| 56 | 27 | मिश्रतम् |
+| 56 | 61 | इदमग्र आसीत् |
+| 57 | 21 | अध्यायोपपवा **[अस्पष्ट]** |
+| 57 | 29 | नाङ्गीकुर्वन्ति |
+| 60 | 1 | स्तावकत्वासम्भव-सिद्धः **[पुनर्निर्मित पाठ]** |
+| 61 | 16 | शारीरशब्दस्य |
+| 61 | 24 | आख्याधिकरणम् **[आंशिक अस्पष्ट]** |
+| 62 | 1 | अहश्यत्वादि **[अस्पष्ट]** |
+| 62 | 11 | “ध्यायीत—नहि” **[आंशिक अस्पष्ट]** |
+| 62 | 16 | नादार्थौ **[आंशिक अस्पष्ट]** |
+| 63 | 9 | सर्वत्रोपनिषत्सु |
+| 63 | 20 | महानज आत्मा |
+| 63 | 24 | ज्ञानमूल |
+| 65 | 10 | सिद्धान्तेऽपि **[इसके पहले का शब्द अस्पष्ट]** |
+
+> शुद्धिपत्रं समाप्तम् ।
+>
+> शुद्धिपत्र समाप्त हुआ।
+
+**स्कैन पृष्ठ 77 — प्रकाशकीय सूची / पश्चभाग**
+
+> श्रीमते रामानुजाय नमः ।
+>
+> श्रीरामानुज को नमस्कार।
+
+अन्तिम पृष्ठ दार्शनिक ग्रन्थ का भाग नहीं, बल्कि उसी विद्वत्-परम्परा से सम्बद्ध मुद्रित तथा अमुद्रित ग्रन्थों की सूची है। ग्रन्थनामों को यथासम्भव मूल रूप में रखा गया है, क्योंकि उन्हें अनावश्यक रूप से “अनुवाद” करना उचित नहीं होगा।
+
+**मुद्रिताः ग्रन्थाः — मुद्रित ग्रन्थ**
+
+> श्रीलक्ष्मीहयग्रीवदिव्यपादुकासेवक श्रीमदभिनवरङ्गनाथब्रह्मतन्त्रपरकालमहादेशिकैः सुगृहीताः मुद्रिताः ग्रन्थाः ।
+>
+> श्रीलक्ष्मीहयग्रीव की दिव्य पादुकाओं के सेवक श्रीमदभिनवरङ्गनाथ ब्रह्मतन्त्र परकाल महादेशिक द्वारा परिश्रमपूर्वक तैयार किए गए मुद्रित ग्रन्थ।
+
+1. **भावप्रकाशः** — *भावप्रकाश*। कोष्ठक में दी गई सूचना इसे किसी व्याख्या/विवरण के रूप में तथा अनेक गम्भीर विचारों से सुशोभित बताती है; कुछ शब्द धुँधले हैं।
+2. **भावप्रकाशः — द्वितीयखण्डम्** — *भावप्रकाश*, द्वितीय खण्ड।
+3. **भावप्रकाशः — तृतीयखण्डम्** — *भावप्रकाश*, तृतीय खण्ड।
+4. **हयशिरोपाख्यानव्याख्यानम्** — *हयशिरोपाख्यान* की व्याख्या; इसके साथ जिस स्तोत्र का नाम दिया गया है उसका कुछ भाग अस्पष्ट है।
+5. **श्रीभाष्यव्याख्यानम्** — *श्रीभाष्य* की व्याख्या। दीर्घ प्रकाशकीय टिप्पणी इसे यामुन और रामानुज के सिद्धान्तों का परिचय कराते हुए विशिष्टाद्वैत-सिद्धान्त को प्रतिष्ठित करने वाला महत्त्वपूर्ण ग्रन्थ बताती है; व्याख्या का विशिष्ट नाम और कुछ अक्षर अस्पष्ट हैं।
+6. **[क्रमाङ्क/शीर्षक अस्पष्ट]**।
+7. **हयशिरोस्तमालिकास्तुतिः** **[शीर्षक आंशिक अनिश्चित]** — हयग्रीव/हयशिरस् सम्बन्धी स्तुति।
+8. **पादुकास्तुतिः** — पादुका-स्तुति।
+9. **श्रीवरदीनाथादिमूर्तीनां ... माहात्म्यम्** **[मध्यांश अस्पष्ट]** — श्रीवरदीनाथ/वरद आदि मूर्तियों का माहात्म्य।
+
+**अमुद्रिताः ग्रन्थाः — अमुद्रित ग्रन्थ**
+
+1. **विश्वकर्मादिपञ्चषट्सूक्तविवरणम्** **[शीर्षक आंशिक अनिश्चित]** — विश्वकर्मादि वैदिक सूक्तों का विवरण।
+2. **वेदार्थजीवनम्** — *वेदार्थजीवन* — **अपूर्णम्**, अपूर्ण।
+3. **ईशावास्योपनिषद्भाष्यविवरणम्** — *ईशावास्योपनिषद्* के भाष्य का विवरण — सूची में अपूर्ण चिह्नित।
+4. **[उचितसिद्धि… — शीर्षक का भाग अस्पष्ट]**।
+5. **श्रीनाथ, यामुन, रामानुज, वेदान्तदेशिकानां स्तोत्राणि** — श्रीनाथ, यामुन, रामानुज और वेदान्तदेशिक के स्तोत्र।
+
+उसी पृष्ठ पर वेदान्तदेशिक-सम्बद्ध एक विद्वत्/प्रकाशन संस्था द्वारा प्रकाशित ग्रन्थों की दूसरी सूची है। संस्था का पूरा नाम इस प्रति में थोड़ा धुँधला है। स्पष्ट रूप से पढ़े जाने वाले शीर्षक हैं:
+
+1. **स्तोत्रमाला (प्रथमभागः)** — *स्तोत्रमाला*, प्रथम भाग।
+2. **स्तोत्रमाला (द्वितीयभागः)** — *स्तोत्रमाला*, द्वितीय भाग।
+3. **[रहस्यत्रयसार… — शीर्षक आंशिक अस्पष्ट]**।
+4. **[तत्त्व… — शीर्षक आंशिक अस्पष्ट]**।
+5. **[अधिकरण…सरणिः — शीर्षक आंशिक अस्पष्ट]**।
+6. **रामानुजमतसार…निरासः** — **अपूर्णम्**, पूर्ण शीर्षक कुछ अस्पष्ट; ग्रन्थ अपूर्ण है।
+7. **विरोधनिरोधः (श्रीभाष्यपादुका)** — *विरोधनिरोध* (*श्रीभाष्यपादुका*)।
+
+**77-पृष्ठीय स्कैन समाप्त।**
+</details>
+</details>

@@ -112,3 +112,66 @@ title = "43 निवर्तकानुपपत्तिवादः"
 वत्सकुलजलधिकौस्तुभ नृसिंहगुरुसुतेन सिम्हदेवे न कृतायां शतदूषणी टीकायां त्रिचत्वारिंशोवादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 43 — The Incoherence of the Alleged Knowledge that Removes Ignorance (*Nivartakānupapattivādaḥ*)**
+
+**Expanded translation from the Sanskrit**
+
+> अनन्यानां पुंसामनवधिकभक्तिस्थितिजुषामविद्याध्वंसे यच्चरणवरिवस्यापरिणतेः ।
+> तदेकं सत्संवित्सुखमवधिदूरीकृतगुणं हताशेषावद्यं हयवदनमीडीमहि महः ॥
+
+We praise that incomparable Horse-faced splendour, whose being, consciousness, and bliss are real and whose qualities are beyond all limit, from whom every fault is removed. For persons devoted solely to Him, ignorance is destroyed by service at His feet brought to maturity through unbounded devotion.
+
+**The established account of liberation.** Those who submit to valid means of knowledge understand that a person's internal organ is purified through *karmayoga* and *jñānayoga*; the person performs daily and occasional observances appropriate to his standing and avoids prohibited acts. Continual prescribed worship, meditation, and ritual service mature into loving, unsurpassed, sustained *nididhyāsana*. The earlier and later merits and demerits that would pass to friends and enemies are excluded in the manner taught by scripture. Once the karma already yielding its result has run its course, connection with gross and subtle non-conscious matter ends. By the grace of the Supreme Person worshipped in that way there is complete removal of ignorance, also spoken of as omniscience in the relevant sense. The opponents, instead, say that knowledge of strict nonduality alone removes the ignorance attached to Brahman. What is this knowledge?
+
+Is it distinct from the knowledge constituting Brahman's own nature, identical with it, both different and identical, neither, or something whose manner is unknowable?
+
+**A distinct knowledge: without or with an object?** If distinct, is the liberating knowledge objectless or object-directed? If objectless, it is not knowledge in the usual sense; the opponent himself accepts that a mental modification of the form of knowledge has an object. If it has an object, is that object Brahman in Himself, Brahman as qualified by ignorance, something other than Brahman, the unreality of such a thing, or something else again?
+
+If pure Brahman is its object, such knowledge cannot remove illusion merely by presenting what Brahman's own intrinsic self-revelation already presents. The opponent compares the shell-silver illusion: apprehension of “this” remains compatible with the error, but knowledge “this is mother-of-pearl” removes it. This is no analogy. The two cognitions do not present their object in precisely the same way. The apprehension “this” grasps a more general appearance that both silver and mother-of-pearl may share; the correction presents the features **distinguishing mother-of-pearl from silver**. Otherwise the correcting cognition would not correct. If the new Brahman-cognition likewise presents an additional real differentiating feature, the opponent admits a Brahman possessing real qualities. If the feature is unreal, that cognition is itself an error and cannot be the final correction.
+
+Nor does one error remove another as an ultimate correction. An example in which a false perception dispels another false perception leaves the alleged dispeller itself subject to correction and fails to establish the complete cessation of illusion. To seek an additional correction at each stage generates regress. To let the first error cancel itself or its own object also contradicts the nature of such cognition.
+
+**The appeal to recognition.** Perhaps perception of pure Brahman and later *ahaṃ brahmāsmi* recognition have distinct functions, like the first cognition “that person” and the later recognition “this is that same Devadatta.” But the later recognition **adds a determinate relation** between the former and the present presentation. It is not simply a second cognition with exactly the same content. Without this difference, there would not even be a distinction between first acquaintance and recognition. If an analogous additional content is admitted in Brahman-knowledge, the same real/unreal dilemma appears. Mere difference between a continuing luminosity and a mental modification is insufficient to establish why one corrects error and the other does not; if the difference itself is the effective corrector, the world would be treated like a real pot broken by a hammer rather than an error corrected by understanding.
+
+If Brahman qualified by ignorance is the object, the knowledge is comparable to the supposed witness-cognition that accommodates the very error, and should assist rather than remove it. If the appearance of ignorance before the witness already counted as adequate correction, the original illusion would never have arisen. If the new cognition has only something other than Brahman as its object, it remains within the alleged sphere of illusion. A cognition of shell-silver does not remove the illusion of shell-silver merely by being another cognition within that same mistaken presentation.
+
+**Could the object be the unreality of the world?** Such unreality cannot be established in the intended sense without knowing the true nature of the substratum. Nor can the theory evade the question by merely naming the world “unreal.” Does the correcting knowledge present the **unreality of the world** as unreal, as real, or without determining either? If its own object—the world's unreality—is unreal, then the alleged proof that the world is unreal is itself defeated, and the world's reality seems restored, as when an apparent report of a father's death in a dream is recognized as false. Here Deśika states the dilemma in a verse:
+
+> मिथ्यात्वस्य च मिथ्यात्वे मिथ्यात्वं बाधितं भवेत् सत्यत्वे स्थापितं भवेत् ॥
+
+“If unreality itself is unreal, the claim of unreality is sublated and reality is established.” [The transmitted verse is syntactically compressed; the translation follows its immediate argumentative context.]
+
+The example of a barren woman's son and his death does not solve this: neither of these nonexistent items is the real subject of the claim, nor has the falsity of their nonexistence been established. If the unreality of the world is presented as **real**, then something different from Brahman has been made ultimately real, and nonduality is lost. If it is presented indeterminately, that too is unstable: knowledge of difference from Brahman supplied with a purported proof of unreality would determine it as unreal; without that proof, one would not grasp the unreality at all. Mere absence of determination does not furnish a new correcting object. Other candidate objects fall to the same distinction between real and imagined.
+
+**Is the correcting knowledge itself real?** A cognition separate from Brahman must be either true or false. If false, it is one more element of the imagined world, and cannot serve as its definitive destroyer. If the opponent says its special appearance is the corrective feature, that feature too is either real, introducing a second reality, or imaginary, requiring further correction indefinitely. The comparison with a proof or means of knowledge that establishes its own reliability does not help; the supporting feature of a means of knowledge establishes the class under consideration, whereas to make the world-destroying character itself destroyable destroys the very basis of the alleged universal cancellation.
+
+**Which cognition removes the illusion?** Is the relevant cognition the one that has **already occurred** from hearing nondualistic teaching, or some future cognition? If it is the present hearing, the entire world should disappear immediately for everyone who has heard and grasped that teaching—or, under an uncompromising doctrine of one self, for all persons at once. Continuing appearance after sublation has been criticized elsewhere. If it is a future cognition, does it have the same content as the earlier one? If the content is the same, the earlier cognition should already be adequate; if the earlier one is inadequate, the later identical one is also inadequate. If the content differs, a new feature must be admitted; no novel real attribute of Brahman is possible in the opponent's view, and the alleged new unreal feature returns to the previous difficulty. Difference merely in the organ or instrument causing the cognition does not assist, since both earlier and later cognitions are acknowledged to arise from scriptural statements.
+
+One unwanted result is that the Upaniṣads become unnecessary. If an inference establishing nonduality can have exactly the content and conventional authority attributed to the nondualistic scriptural sentence, and nothing over and above that is taught by scripture, the inference would suffice. If inferential knowledge cannot destroy the world, the corresponding scriptural knowledge cannot do so either. On this theory, passages describing meditation and worship are merely sources of limited results that perpetuate bondage; yet no indispensably distinct nondualistic scriptural content has been demonstrated. The arguments for the special status of Vedic instruction and for restrictions on who studies particular Vedāntic texts thus lose their rationale. The reply that scripture awakens inquiry in those distracted by habits of duality is inadequate, since Sāṅkhyas, Buddhists, and others can also be moved by suffering to examine reality.
+
+**If the liberating knowledge is identical with Brahman.** Brahman is eternal, so if His own essence dispels every appearance, no world-appearance would ever have arisen. The opponent may compare one stick which can both help make a pot and later destroy it. But the stick acts through different combinations of circumstances: it does not destroy the pot while participating as an instrument in the very production of that pot. If Brahman first supports error and subsequently destroys it only when a new mental modification arises, that modification—not Brahman's eternal essence—must be doing the distinguishing work. The claim that Brahman waits for the illusion itself as the condition for ending that illusion would mean that each appearance should cease as soon as it appears; an indefinitely enduring beginningless appearance could never be accounted for. Pure Brahman favourable to superimposition but impure Brahman the remover of superimposition is an inversion of the desired doctrine.
+
+If some new internal-organ modification is made a necessary accessory, the same earlier contradiction returns: the different, acquired modification becomes the effective remover, in conflict with the claim that removal is identical with Brahman's essence. The third option, knowledge both distinct and identical with Brahman, entails either a second real item or an unreal Brahman by its alleged unreal aspect; it also faces the difficulty of making one cognition both eternal and newly arisen. A fourth option, neither identical nor different, does not escape the conflicting implications of these same categories merely by avoiding their names.
+
+A fifth unknowable option is empty of explanatory value. If no such cognition can ever enter the sphere of awareness, what is the point of arguing for it and locating a scriptural means to it? If it can be apprehended, it must enter the preceding intelligible alternatives.
+
+**Does the correcting knowledge end?** Finally, does the liberating cognition itself cease, or remain? If it ceases, that newly occurring cessation is another fact not identical with Brahman, so ignorance again threatens to persist. If it remains as something distinct from Brahman, the same difficulty arises through an enduring second element. To say the cessation of the correcting cognition itself undergoes another cessation launches an endless series. Thus, whatever is proposed as the remover of ignorance either preserves the ignorance in its own character or in its own removal, rather than conclusively ending it.
+
+> इति शतदूषण्यां निवर्तकानुपपतिवादः त्रिचत्वारिंशः ॥४३॥
+
+Thus ends the forty-third debate, on the incoherence of the alleged remover of ignorance.
+
+**Explanation in simpler terms**
+
+To remove an error you need a **correcting cognition** with content that explains why the old cognition was wrong. Deśika argues that an entirely featureless Brahman, supposedly evident to itself already, cannot be freshly revealed by a second cognition with **exactly the same content** and thereby make the world disappear. If the second cognition includes an additional truth, the opponent must explain that additional truth's status. If it is false, it cannot be the final correction; if true and distinct, strict nonduality is compromised. Deśika then extends the question to *when* the cognition acts and *whether it endures*.
+
+---
+
+---
+</details>
+
+</details>

@@ -12826,4 +12826,2877 @@ Este último **pensamiento**, Sāttvika Parityāga **está ausente**).
 त्यागमिल्लामैयाल्.  
 परिगरविबागादिगारम् मुऱ्ऱुम्.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Section Eleven: The Requisites of Prapatti (*Parikara-vibhāga-adhikāra*)**
+
+Salutations to Śrī Rāmānuja. Salutations to Śrī Nigamānta Mahādeśika.
+
+**Mūlam**
+
+“This much, of this character ...” **[Opening words of the section's summary verse.]**
+
+**Sāraprakāśikā**
+
+Having explained the nature of the qualified person, the author now proceeds to explain the nature of the means that person is to perform. Scripture says in substance: “There is no act in the world or in the Veda like this, whose very performance depends on His grace.” Since an act cannot be produced without some contributing factors, and since *bharanyāsa* has been described as independent of every other major means, a mistaken suspicion of absolute independence could arise. In order to remove that suspicion the author first divides and explains its requisites. **[Text cut in transcript.]**
+
+**Mūlam**
+
+“This particular group, five in number and of the character to be explained, must necessarily occur once in the ocean of divine compassion ...” **[Verse reconstructed from the commentary.]**
+
+**Sāraprakāśikā**
+
+The syntax is: when, in Bhagavān - the ocean of compassion and the indwelling ruler of the whole universe - there is the resolve to destroy saṃsāra, this particular set of requisites belonging to prapatti in the form of *bharanyāsa*, five in number and possessing the character about to be explained, is prescribed by the mouths of śruti and other authoritative sources, and it must necessarily occur once.
+
+“This much” means five in number. “Of this character” means useful in the ways about to be stated. “This” refers to the resolve to act favorably and the other requisites. One might say that these attitudes should arise naturally, because hostility toward one's protector is intrinsically inappropriate, and therefore they need not be limbs of the means. The answer is that they are explicitly enjoined as necessary and must therefore be treated as limbs. Hence the text says they “must necessarily occur.” “The ocean of divine compassion” describes the Lord in whom they find their object. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“The ocean of divine compassion” means the unfailing abode of compassion, like an ocean that can never dry up. The word “divine” indicates complete freedom from decrease or exhaustion. **[Text cut in transcript.]**
+
+**Mūlam**
+
+“In Bhagavān, who pervades the entire universe as its inner ruler and is intent upon bringing about the destruction of worldly bondage, this special set of requisites belonging to prapatti in the form of *bharanyāsa* is enjoined by śruti and the other authorities.” [26]
+
+**Sāraprakāśikā**
+
+The principal reason that makes the means to mokṣa possible has been stated. “Who makes the whole universe inwardly ruled by Himself” points to the relations of universal lordship and the like, which are causes of His compassion, and to Śrīpati's concern for the protection of the jīva. The word “Bhagavān” indicates His possession of the auspicious qualities required for protection - knowledge, power, strength, lordship, vigor, splendor, and the rest - together with absolute freedom from every defect, in accordance with the definition: “Knowledge, power, strength, lordship, vigor, and splendor in their entirety are denoted by the word *Bhagavat*, together with freedom from all evil qualities.”
+
+These descriptions make it reasonable that mere *bharanyāsa* can remove bondage. One may object: the jīva is as totally dependent upon Bhagavān as a body is upon its self. Just as a person washes impurity from his own body, should Bhagavān not necessarily act to liberate the jīva without requiring any surrender from the jīva? If so, reflection on the requisites would be pointless. The answer is that even in removing impurity from a body, activity belonging to the embodied self and movements belonging to that very body are present. Moreover, scripture and Pāñcarātra expressly enjoin acts such as “Having no other refuge, with purified hands I take refuge in You,” “He is to be approached without negligence,” and “the resolve to act favorably.” In order also to avoid the unacceptable result that everyone would automatically be liberated, *bharanyāsa* with its limbs must be performed. Hence the words “intent upon the destruction of worldly bondage.” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The three descriptions of the Lord summarize the qualities that make Him uniquely fit to be the refuge. The word “Bhagavān” determines the particular Deity. “Prapatti whose body is *bharanyāsa*” means the vidyā called prapatti whose principal act is placing one's burden upon Him. “A special set of requisites” uses the singular collectively for the set appropriate to a means performed once. “By the mouths of śruti” includes passages such as “Desiring liberation, I take refuge” and the relevant Saṃhitās of the Bhagavad-śāstra. “Enjoined” means taught. The expression “this much” then gives their number. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The requisites of this vidyā are five: resolve to act favorably, avoidance of what is unfavorable, *kārpaṇya* or helplessness, great confidence, and choosing Him as protector. **[The source list uses mixed terminology; normalized from the commentary.]**
+
+**Sāraprakāśikā**
+
+The author now explains in detail, together with their grounds and functions, the group of requisites summarized in the verse. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“This much” means exactly five. “Of this character” means possessing the form established by the authoritative statement beginning “The resolve to act favorably ...” “Once” means that, since the scriptural meaning is accomplished by a single performance and there is no exception here, the whole set is to be performed only once along with the principal surrender. The words “must necessarily occur” exclude the idea that one or another of these requisites may merely happen contingently. [26]
+
+The text now expands the briefly stated group. An objection is possible: if the authoritative verse says, “Resolve to act favorably, avoidance of the unfavorable, confidence that He will protect, choosing Him as protector, self-surrender, and helplessness - the act of refuge is sixfold,” then why are only five limbs being counted? The explanation begins next. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Here the statement, “Resolve to act favorably, rejection of what is unfavorable, confidence that He will protect, choosing Him as protector, self-surrender, and helplessness - thus refuge is sixfold,” is to be understood in the same way as the expression “the eight-limbed yoga”: the number counts the principal act together with its limbs. Of these six, one is the principal rather than a limb. This is established independently by the verse: “Nyāsa, which is another name for *nikṣepa*, is joined with five limbs; it is also called saṃnyāsa, tyāga, and śaraṇāgati.” **[Reconstructed from the quoted sources.]**
+
+**Sāraprakāśikā**
+
+One might infer from the expression “refuge is sixfold” that the resolve to act favorably and the other items jointly constitute the cause in the same way that several co-operating ritual factors do. But just as bhakti can conventionally be called “eightfold” because it is joined to eight limbs, the sixfold description of refuge can likewise be conventional. Moreover, authoritative statements such as “Prapatti has no dependence upon any other means” show that the five attitudes cannot all be independent co-causes alongside surrender itself. The rule “that which is fruitless by itself but stands near something fruit-bearing is its limb” establishes their subsidiary status; and, independently of that inference, the explicit statement “Nyāsa is joined with five limbs” settles the matter. Therefore the description as sixfold includes the principal together with the five limbs.
+
+A further objection arises because some Saṃhitās also prescribe surrender of the fruit and abandonment of independent agency. The answer depends on the fact that the present discussion concerns the *bharanyāsa* performed for mokṣa, whose structure is fixed by its own context. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The doubt is removed by explaining the intended force of the sixfold statement. The number is fulfilled by counting the principal together with the subsidiaries, just as in the analogous case. If one asks which among the six is the principal, the next statement answers: self-deposit or *nikṣepa* is the principal, and the other five are its limbs. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The verse “Nyāsa, synonymous with nikṣepa, is joined with five limbs; it is called saṃnyāsa, tyāga, and śaraṇāgati” establishes this without dependence on inference. In this context another authority says: “This is my eternal accomplishment ... having directed it toward the Supreme Person, I have no other accomplishment apart from this.” **[Quoted passage partially damaged.]**
+
+**Sāraprakāśikā**
+
+The fivefold number applies both to surrender for liberation and, in its relevant context, to surrender for other fruits, because the authoritative verse is understood primarily with reference to the *bharanyāsa* for mokṣa and because the five basic limbs are common. The quoted statement beginning “This is my eternal accomplishment” is introduced to clarify the status of additional acts mentioned in particular Saṃhitās.
+
+One may object that another text says, “Self-deposit is superior and is the means to mokṣa,” which might suggest that self-deposit is absent in surrender performed for other fruits and thus cannot be uniformly the principal. The next discussion resolves this by distinguishing the principal intention and the application of specific ancillary relinquishments. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The conclusion that self-deposit is the principal and the others its limbs is supported by many explicit statements; where numerous texts and an unambiguous statement converge, that direct wording governs. One further difficulty remains: Ahirbudhnya and related texts sometimes include surrender of the fruit itself as an additional limb. If this is accepted, how is the fivefold number preserved? If it is rejected, how are those texts to be honored? The answer begins with the present context: where the self is deposited for mokṣa, the five-limbed structure has its own established scope, while fruit-relinquishment is interpreted according to the purpose of the particular surrender. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The Ahirbudhnya teaching, “This limb is declared excellent; desire for the fruit is opposed to it,” establishes a further relinquishment concerning the fruit in its own context. In surrender for mokṣa, however, self-deposit is fixed as the principal act. Since relinquishment of attachment to fruits and of the sense of independent agency occurs also in karma-yoga and the other disciplines, the relevant contemplation accompanies the mumukṣu's surrender without increasing the fixed number of its five limbs. **[Reconstructed from the mixed transcript.]**
+
+**Sāraprakāśikā**
+
+The reason is that authorities define self-deposit as “placing the burden of oneself and what belongs to oneself,” and state, “Here the placing of the burden of protection is the same for seekers of every fruit.” It is precisely this *bharanyāsa* that is said to be “nyāsa, another name for nikṣepa, joined with five limbs.” Hence the five limbs can be maintained.
+
+“In this context” means once the scriptural statement of the five limbs has been established. The expression “this much” in the summary verse is thereby explained. The author now explains “of this character,” showing for each limb both its basis and the way in which it assists surrender. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The apparent conflict with texts teaching relinquishment of fruit is removed as follows. “Relinquishment of the fruit” means abandoning the possessive notion that the principal fruit is for one's own independent sake. “Relinquishment of attachment” means abandoning the idea that one's activity exists for oneself rather than as service to the Lord. “Relinquishment of agency” means abandoning independent authorship even in one's own activity. The five limbs are obtained from the general nature of prapatti; fruit-relinquishment and the other forms of renunciation arise from the broader character of nivṛtti-dharma and therefore do not constitute additional limbs of prapatti. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Among the five requisites, the basis of the resolve to act favorably and of rejection of the unfavorable is the knowledge of one's absolute existence-for-another (*pārārthya*) in relation to Śrīpati, the Lord of all śeṣas. Because one exists for Him, one must act in accordance with what He loves and refrain from what He dislikes. **[Reconstructed from context.]**
+
+**Sāraprakāśikā**
+
+The nature of the two limbs is settled by authoritative teachings such as: “Toward all beings one should act favorably, and one should likewise avoid what is unfavorable; all moving and unmoving beings are the body of Bhagavān, therefore their welfare is to be regarded as mine.” Their basis is the prior knowledge that one exists wholly for Bhagavān. The injunctions “śruti and smṛti are My command” show that acting favorably consists in performing what is prescribed, while avoidance of the unfavorable consists in refraining from what is prohibited. The resolve to do the one and the resolve to abandon the other are therefore rooted in knowledge of one's total subservience to Him.
+
+This also embodies the balanced disposition taught for one who must distinguish the means from dangers to the means. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Fruit, cause, and the factor that prevents the opposite are here distinguished. The knowledge of one's *pārārthya* is the basis from which the two limbs arise. One knows the Supreme, for whom all moving and unmoving beings are the body, and knows oneself as existing for His sake. His excellence is therefore one's own supreme purpose. Thinking, “How could I, who know both Him and myself in this manner, act against His pleasure?” the mumukṣu resolves to act favorably toward all beings and to withdraw from what is unfavorable. Thus the two limbs arise; and with them the danger consisting of failure to perform what is commanded or performance of what is prohibited is removed. **[Text cut in transcript.]**
+
+**Mūlam**
+
+By these two, danger is removed, according to the statement, “By favorable and unfavorable conduct one advances or falls from the means.” The “danger” here is transgression of the Lord's command. Even apart from any immediate worldly gain or loss, one who is a śeṣa must follow what pleases the śeṣin, and the excellence that thereby accrues to Him is no deficiency for the devotee. Thus knowledge of *pārārthya* is the basis of the two resolves.
+
+Now, with regard to *kārpaṇya*: could this limb have several forms? Kārpaṇya is sometimes described as poverty or destitution, sometimes as recognition of one's *akiñcanya* and other incapacities, and elsewhere as abandonment of pride. **[Question reconstructed from the damaged transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The “danger” is violation of the Lord's command. Because avoidance of all forbidden action is just as dear to Bhagavān as avoidance of a personal offense against Him, these two limbs remove the immediate danger of performing what is prohibited or omitting what is enjoined.
+
+The text now turns to *kārpaṇya*, its nature, and its use. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Kārpaṇya may consist in contemplating the previously described *akiñcanya*, *ananyagati*, and related helplessness; in the humility and absence of pride that arise from such contemplation; or in a pitiable disposition - bowing, entreaty, and the like - that evokes compassion in the refuge. In any of these forms it serves to stir the compassion of the One sought as refuge. **[Reconstructed from commentaries.]**
+
+**Sāraprakāśikā**
+
+The author explains both the nature of kārpaṇya and its usefulness. “The rest” in “akiñcanya and the rest” includes *ananyagati* and recognition of one's faults. In accordance with such teachings as, “Considering the wretched condition of the self and My qualities, the one who knows Me as his sole means and takes refuge in Me is released,” kārpaṇya may be the contemplation of one's lack of another means and similar helplessness.
+
+According to the statement, “Renunciation of pride in birth, learning, conduct, capacity for action, entitlement, place, time, and qualities is called destitution (*dainya*), or kārpaṇya,” it can instead mean the humility born from recognizing one's lack of resources. Or, by the derivation “the conduct of a pitiable person is kārpaṇya,” it may mean prostration, supplication, and other acts that awaken compassion. On any of these three interpretations, the practical result is the removal, at the very time of surrender, of attachment to another means that would obstruct prapatti.
+
+Even when the object of surrender is a person of high qualities, mere abandonment of pride is seen to be effective; and when the object is the omniscient Bhagavān, contemplation of one's *akiñcanya* and faults cannot be superfluous. Thus all three interpretations can be treated as forms of the same limb. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Kārpaṇya is the humility caused by contemplating *akiñcanya* and related incapacity, accompanied by the sorrow born from eagerness to attain Brahman quickly, as taught by “Brahman is the object to be attained.” **[Text cut in transcript.]**
+
+**Mūlam**
+
+Scripture says, “By kārpaṇya too, the other means are here made to cease.” Thus this limb continues to be useful in preventing renewed reliance on another means.
+
+Great confidence (*mahāviśvāsa*) is the firm conviction expressed in the statement, “By confidence that He will protect, the desired means is accepted.” It is required so that the act of surrender may be performed without hesitation and without seeking repeated reinforcement. **[Reconstructed from the damaged text.]**
+
+**Sāraprakāśikā**
+
+One might object that if *akiñcanya* itself means absence of another means, and kārpaṇya is contemplation of that absence, then the statement “through kārpaṇya the other means cease” appears circular: kārpaṇya presupposes the absence of other means and then supposedly produces that same absence. There is no circularity. Before *bharanyāsa*, the actual inability to perform another adequate means establishes *akiñcanya*. Contemplation of that fact constitutes kārpaṇya. At the very time of surrender, that contemplation prevents renewed resort to another means and strengthens the compassion of the Lord. After surrender, even if some capacity for another discipline arises, kārpaṇya prevents one from taking it up as an independent means. Thus it both supports the act and preserves its exclusive character.
+
+Great confidence is defined by the traditional teaching: because of the Lord's easy accessibility, eternal compassion, and the relation of ruler and ruled existing from the beginning, the firm cognition, “He will indeed protect me; there is no contrary outcome,” is *viśvāsa*, and it destroys every sin. Such confidence enables one to accept an upāya that does not require repeated performance. “Acceptance” here means taking that upāya as one's actual means.
+
+The metaphor in the Tamil wording refers to soldiers who do not require a second supporting force behind them once the decisive protector has been accepted. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Kārpaṇya applies both to worldly subsidiary means and to karma-yoga and the other disciplines when they are regarded as independent means to mokṣa. Great confidence is next defined and its function shown. “He will protect” means the unwavering determination that Bhagavān, taking the place of every other means, will certainly bring about the desired attainment. This confidence enables the act to proceed without repeated supporting measures. **[Text cut in transcript.]**
+
+**Mūlam**
+
+After surrender, this same confidence is the basis of freedom from burden (*nirbharatā*). **[Reconstructed from the short line.]**
+
+**Sāraprakāśikā**
+
+The absence of an additional supporting force means absence of repetition. Thus the Lord, in order to avoid partiality and cruelty, causes the incapable person to perform *bharanyāsa* once and does not afterward require either another means or a repetition of the same means.
+
+Having explained how confidence helps before surrender, the author next gives its use afterward: it supports the state of *nairbharya*, freedom from burden. This means the absence of anxious deliberation such as, “What further means must I now perform for mokṣa?”
+
+The next limb, choosing the Lord as protector, is supported by teachings such as: “Though compassionate and visibly powerful, a master does not protect embodied beings when not requested”; “The Lord of the universe, though omniscient and ever compassionate, waits for the request for protection because He permits the course of saṃsāra”; and “Choosing Him as protector is communicating one's own intention.” Hence choosing Him as protector makes the fruit attained through *bharanyāsa* assume the character of a consciously received human goal rather than an unsolicited event. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The phrase “without another supporting force” removes five kinds of doubt that could obstruct surrender, such as: “How can so grave a sinner as I obtain so great a fruit, by nyāsa alone, without delay, as did Śuka?” Great confidence removes these doubts and makes the act possible. After the placing of the burden, it also establishes freedom from even the slightest self-directed effort for one's own protection.
+
+Having explained the necessity of the first four limbs, the author now turns to choosing the Lord as protector. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Because mokṣa, unlike things naturally fitting one's present embodied condition, is not something that comes to one automatically, and because one desires that this highest human end be bestowed, choosing Him as protector (*goptṛtva-varaṇa*) is required here.
+
+**Sāraprakāśikā**
+
+The author thus explains why *goptṛtva-varaṇa* is needed. One may object: if, in surrender for mokṣa, this limb makes the fruit into a desired human end, then it seems to amount to desire for the fruit and would conflict with the prescribed relinquishment of the fruit. But the traditional definition is, “The thought, ‘Be my protector,’ is called choosing Him as protector.” Its form is the communication, verbally or mentally, “You become my protector.” Protection itself is not identical with egoistic desire for enjoyment. Even in relation to inert things such as grain, and to sentient qualities such as firmness, “protection” can simply mean preservation from destruction; therefore asking for protection is distinct from claiming the final fruit as one's independent possession.
+
+Nor does the fact that a bhakta also prays for protection prove that this is a limb of bhakti; there is no authority making it so. In prapatti, however, the relevant authorities explicitly include the petition, “You alone become my means.” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The author states both the form and the function of choosing Him as protector. The highest end cannot arise in the manner of an event simply appropriate to one's present embodied nature; it must be bestowed by the Lord, and therefore one explicitly chooses Him for protection. **[Text cut in transcript.]**
+
+**Mūlam**
+
+If He were to grant even something objectively excellent without the person desiring it as the proper end, it would not thereby become that person's *puruṣārtha*. This is why scripture says, “He does not protect one who does not ask,” and, “Choosing Him as protector means communicating one's own intention.”
+
+**Sāraprakāśikā**
+
+The final fruit of *bharanyāsa* necessarily includes removal of every obstacle; through that removal, the desired end becomes established. Just as washing impurity from a wife or adorning her is primarily a result that increases the husband's pleasure, and just as the adornment of a servant principally displays the master's excellence even when requested by the servant, so too the result of *bharanyāsa* is, in its principal character, Bhagavān's own kainkarya performed by the jīva after all evils have been removed.
+
+Therefore the mumukṣu's surrender of the fruit is coherent. At the time of surrender he is not to think, as one might in a sacrifice, “May I become happy through the resulting Bhagavad-kainkarya; for that purpose I place the burden of obtaining it on Bhagavān.” Such appropriation would conflict with the teaching that desire for the fruit is opposed to surrender. Rather, he should contemplate: “My nature, continuance, and activity depend upon Bhagavān; the burden of protecting me belongs to Bhagavān; and even the result of protection - Bhagavad-kainkarya - belongs to Bhagavān.”
+
+Within this contemplation the five limbs remain intact. Goptṛtva-varaṇa is a prayer for the protection that removes all karmic obstacles to attainment of the particular place where unlimited kainkarya is performed; by rendering that obstacle-removal consciously welcome, it establishes the final kainkarya as a human end without turning it into an independently possessed fruit.
+
+Thus there is no conflict with the form of fruit-relinquishment taught in the Ahirbudhnya tradition. **[Text cut at page break.]**
+
+**Sāraprakāśikā**
+
+The statement “This is my eternal accomplishment” and the teaching, “For the one protected by Him, absence of ownership in the fruit extends finally to dedication to Keśava,” indicate that fruit-relinquishment belongs within the larger meaning of surrender itself as dedication of the self and its fruit. Likewise, abandonment of independent agency and of acting for one's own sake accompanies karma-yoga and the other disciplines generally. Therefore, for the prapatti of both the mumukṣu and one seeking a lesser fruit, only the five specific limbs discussed here function as the distinctive auxiliaries. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Thus all these five are useful at the time of surrender and are inseparably connected with it. **[Reconstructed from the short, damaged line.]**
+
+**Sāraprakāśikā**
+
+Since the resolve to act favorably and the other requisites assist *bharanyāsa* when it is performed, the text now establishes that they invariably accompany it. One may question this because, in some scriptural narratives of refuge, these limbs are not separately recited. The Rāmāyaṇa itself supplies the answer. **[Text cut in transcript.]**
+
+**Mūlam**
+
+These five can be seen as limbs of self-deposit in the episode where Trijaṭā, of sāttvika nature, instructs the rākṣasīs to take Śrī as their refuge. The words “Enough of your cruel speech” express rejection of the unfavorable. The request, “Let us appeal to Vaidehī,” expresses the resolve toward what is favorable and choosing her protection. **[Reconstructed from the Rāmāyaṇa passage.]**
+
+**Sāraprakāśikā**
+
+One may object that in the stories of the crow, the pigeon, and others who sought refuge, the five limbs are not explicitly stated, and certain teachers have spoken of some of them as naturally expected after surrender rather than as formal limbs. The answer is that such statements concern the conduct that continues after surrender, not a denial of their presence at the moment of surrender itself. In the Rāmāyaṇa, by contrast, their conjunction with the act is displayed clearly in the episode of Trijaṭā and the rākṣasīs. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+How can the invariable conjunction of the limbs be maintained when the narrative of Trijaṭā, Vibhīṣaṇa, and similar examples does not name each item separately? The text answers by drawing out the limbs from the actions and words of the narratives themselves. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Because the injunction “Enough of your cruel words” leaves no room for speech hostile to the refuge, it teaches rejection of what is unfavorable. The words “A terrible danger from Rāghava has arisen for the rākṣasas” describe a condition from which there is no other escape; this reveals *akiñcanya*, and through the contemplation of that condition the loss of pride and the other forms of *kārpaṇya* arise.
+
+The words “She alone is sufficient to protect the rākṣasīs from the great danger” express confidence that she will protect. Hanumān later repeats the same judgment: “She is capable of protecting this host of rākṣasīs even from Rāghava,” showing the greatness of that confidence. And “Let us petition Vaidehī; this indeed seems good to me” expresses choosing her as protector. **[Quoted lines reconstructed from the mixed transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The “state without another escape” is the condition of helplessness. “Having calmed his anger” refers to Śrī's power to pacify even the Lord's wrath. The verbs “let us appeal” and “let us petition” include a request for protection; thus *goptṛtva-varaṇa* is present. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Self-deposit, the principal for which these five are limbs, is indicated by the prostration in the statement, “Maithilī, daughter of Janaka, becomes gracious through prostration,” because that prostration is specially described as the cause of her favor. Thus the formula “nyāsa joined with five limbs” is complete in this example.
+
+**Mūlam**
+
+When those rākṣasīs did not reject the instruction given in this way and accepted it to the extent they were able, Śrī, moved by her own compassion, declared, “I shall indeed be your refuge.” Qualified teachers have explained that this verse extends all the way to the fruit, as in the praise: “O Mother Maithilī! Protecting the rākṣasīs from the son of the Wind and then bringing them into the fellowship of Rāma ...” **[Final quoted verse damaged.]**
+
+**Sāraprakāśikā**
+
+“Capable of the utterance of refuge” means capable of approaching and requesting protection in the relevant manner. In the narrative, the rākṣasīs are first in need of protection from Rāma and then stand close enough to Sītā to bow down and appeal to her. Hence their words and action can count as the meaningful expression of refuge.
+
+One should not argue that the mere statement “Let us petition Vaidehī” proves that Sītā herself performed the surrender on their behalf; if so, the later absence of the prescribed conduct by the rākṣasīs would become inexplicable. Rather, as in other narratives where a poet reports that someone “went to him as refuge,” the narrative summarizes the actual attitude and action of the seeker. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The declaration “I shall be your refuge” is not an irrelevant emotional statement. Because the preceding words describe their not rejecting the offered instruction, it reflects the accepted procedure of refuge and the compassionate response to it. **[Text cut in transcript.]**
+
+**Mūlam**
+
+In the Trijaṭā episode, her surrender on behalf of the others and their association with her caused the Lord and Śrī to look upon them as “ours.” In the same way, the four rākṣasas who came together with Vibhīṣaṇa were included within his upāya through their relation to him. **[Reconstructed from context.]**
+
+**Sāraprakāśikā**
+
+Since the rākṣasīs themselves are not separately described as performing a complete *bharanyāsa*, and since the four companions of Vibhīṣaṇa likewise are not separately shown to have undertaken the means, their protection would seem causeless and would therefore raise the problem of partiality. The answer is that some narratives of surrender display protection extending through relation to the prapanna. Trijaṭā's accepted intercession and Vibhīṣaṇa's surrender can encompass those associated with them. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The point is explicitly that the others are included in the surrender through their relation to the person who performs it. This is illustrated by the surrender of Vibhīṣaṇa and his companions. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The same five limbs are also visible in the separate episode of the grant of fearlessness to Vibhīṣaṇa. While still in Rāvaṇa's assembly he gave beneficial counsel: “Let Sītā be returned to the son of Daśaratha; having delivered the goddess Sītā to Rāma, let us live here free from sorrow.” This manifests the resolve to act favorably. When that wholesome counsel, like milk offered to one disordered by bile, became a cause of irritation to Rāvaṇa and Vibhīṣaṇa was denounced as a disgrace to his lineage, he concluded that he could no longer act favorably toward Rāvaṇa in that setting. **[Reconstructed from transcript.]**
+
+**Sāraprakāśikā**
+
+The author now shows the presence of the limbs in another refuge narrative, the episode of Vibhīṣaṇa's grant of fearlessness. The beneficial counsel manifests favorable resolve, and what follows displays rejection of the unfavorable. **[Text cut in transcript.]**
+
+**Mūlam**
+
+He therefore resolved that he could not remain tied either to Rāvaṇa or to the kingdom and possessions connected with him. In accordance with his own words, “Abandoning sons and wife, and leaving behind friends and wealth,” he departed without attachment. This shows the resolve to reject the unfavorable.
+
+By describing Rāvaṇa as wicked and enumerating his faults, and later by declaring, “I am the younger brother of Rāvaṇa, and he has insulted me; I have come to you, the refuge of all beings, for refuge,” Vibhīṣaṇa expresses *kārpaṇya*, the helpless and humbled state.
+
+His fearless approach and his direction that the message “to Rāghava, the great soul, refuge of all the worlds” be conveyed show his great confidence. **[Reconstructed from transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+In the display of *kārpaṇya*, “after the communication” refers to the stage following his departure from Rāvaṇa. The verses before and after “I am Rāvaṇa's younger brother” show both distress and helplessness; therefore a compassion-evoking humble disposition must have been present in that intermediate state. His fearless approach demonstrates the next limb, great confidence. **[Text cut in transcript.]**
+
+**Mūlam**
+
+His being called “Vibhīṣaṇa, greatly wise” indicates the cause of that confidence: *mahāviśvāsa* is intended by the qualifier “great” joined to wisdom. The declaration “I have gone to Rāghava as refuge” expresses choosing Him as protector.
+
+**Sāraprakāśikā**
+
+The text explains the limb through its cause. Correct knowledge is the cause of confidence; extraordinary knowledge concerning the Lord's compassion, vātsalya, accessibility, and complete capacity to protect produces extraordinary confidence. Since “confidence” itself is a special state of cognition, the phrase “greatly wise” can properly point to a great form of that cognition. Hence the qualifier “great” attached to *prājña* is intended to convey the excellence of the confidence.
+
+The statement “I have gone to Rāghava as refuge” expresses *goptṛtva-varaṇa* as included within the broader choosing of the Lord as the upāya; it is a prayer that He exercise His independent protecting power. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The description “greatly wise” indicates the cause of *mahāviśvāsa*, while the words “refuge of all the worlds” express its object. In “I have gone to Rāghava as refuge,” the word *śaraṇa* denotes the means, and the verb of going denotes the inner act of choosing it. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Thus *goptṛtva-varaṇa* is expressed. And the broader choosing of the Lord as the means is directly manifested by the command, “Quickly announce me to Him - Vibhīṣaṇa ...” **[Quotation continues beyond the page.]**
+
+**Sāraprakāśikā**
+
+The request for protection is one part of the larger prayer that the Lord Himself become the means without dependence on anything else. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Here choosing the upāya means choosing the Lord as the independent protector. The expression “I have gone for refuge” places the refuge in the position of all other means. Such placement is not complete without the principal act of self-deposit, which extends to freedom from the burden of self-protection. Therefore self-deposit is implied here as well. Nor is it merely implied: the following command, “Quickly announce me - Vibhīṣaṇa ...,” contains an explicit act of self-presentation. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The words “Vibhīṣaṇa has come and stands here” express self-deposit preceded by the utterance of one's condition and request. In this context, the word *nivedana* cannot mean merely conveying information, for such bare notification would be purposeless. **[Reconstructed from the source.]**
+
+**Sāraprakāśikā**
+
+Since the whole episode concerns taking refuge, merely informing Rāma that Vibhīṣaṇa has arrived would serve no purpose. In ritual usage as well, verbs such as *nivedayet* can denote handing over or offering, not mere notification. Therefore the word here indicates presentation and surrender of oneself. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The same five requisites may be recognized, in brief or at length, in other scriptural episodes of prapatti and even in an ordinary worldly act of entrusting a burden. When a person has some object that he cannot protect and entrusts it to someone who can, he first becomes well disposed toward that protector and avoids conduct hostile to him; he becomes convinced that the protector both can and will safeguard it; he acknowledges his own inability to protect it, petitions, “You must protect this,” and hands the thing over. Thereafter, freed from the burden and fear, he can lie down with his hand upon his chest and sleep. This is something we actually observe. **[Reconstructed from the mixed Tamil-Sanskrit transcript.]**
+
+**Sāraprakāśikā**
+
+Since the Rāmāyaṇa itself displays the limbs of surrender, their necessary connection is established. The same pattern can be seen in the crow, the pigeon, and other refuge narratives. Those accounts sometimes show the structure briefly; ordinary worldly entrustment shows it at greater length.
+
+The narrative in which someone, despite searching everywhere, finds no other protector expresses *akiñcanya*. Awareness of that inability is kārpaṇya. “He went to him as refuge” includes the principal prayer for independent protection and the limb of choosing him as protector. Recognition that the very one approached had previously been capable of punishment or of granting results implies the abandonment of hostile intent and the presence of great confidence. Thus even where all the limbs are not verbally enumerated, they can be discerned in condensed form.
+
+The worldly example then spells them out. Informing the protector, “I cannot protect it,” presupposes knowledge of one's inability and therefore indicates kārpaṇya. After entrusting the object, the one who has placed the burden can rest without anxiety, demonstrating the state described by the traditional formula: “Contemplation that the protector alone is responsible, extending to freedom from burden; relinquishment of ownership over protection and its result; and offering the burden of the protected self.” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The example shows not merely that the limbs usually occur, but why they belong to the act itself. The discussion next turns to the mantra that expresses the act and its limbs. **[Text cut in transcript.]**
+
+**Mūlam**
+
+All this structure is expressed by the Dvaya-mantra, which reveals what is to be done. The meanings appropriate to these several limbs are then shown through question and answer so that the doubts obstructing confidence may be removed. **[Reconstructed from the damaged line.]**
+
+**Sāraprakāśikā**
+
+We indeed see the person who has entrusted a burden lying down in freedom from anxiety. Having thus established the invariable connection of the limbs, the author now shows that the mantra of *bharanyāsa* itself teaches the actions to be performed, and he explains how the doubts that obstruct confidence are removed.
+
+The relevant doubts include: “Will He really accept one burdened with offenses?” “Will He grant so extraordinary a fruit?” “Can it be given for such a small act?” “Will it be given without delay?” “Will He disregard differences of worthiness?” Their causes are the multitude of obstacles, the astonishing greatness of the goal, the fact that the means is performed only once, the immediacy of the promised result, and one's own lowliness. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The mantra expresses the performance of *bharanyāsa* with its requisites even by those burdened with offenses. A doubt might arise: “The Supreme Person, being omniscient and just, surely ought not to be approached by such offenders.” The reply is that precisely the Lord who possesses omniscience and the other seemingly intimidating qualities also possesses five countervailing aspects beginning with the mediating role of Śrī. When an offender learns these from the mouth of the teacher, approach becomes both possible and easy. The author therefore begins by showing the words that express these five reassuring aspects. **[Text cut in transcript.]**
+
+**Mūlam**
+
+One might reason: He is omniscient and omnipotent; He gives fruits in accordance with karma; He is complete and has no need of anyone's service; unlike a petty deity He does not act merely on impulse; and I am exceedingly low. **[Opening of a fivefold doubt reconstructed from the source.]**
+
+**Sāraprakāśikā**
+
+“Omniscient and omnipotent” can generate the fear that, knowing all one's endless offenses and possessing the power to punish them, He may not grant so extraordinary a mokṣa. “Giver of fruits according to karma” can produce the fear that He will not grant liberation before delivering the fruits of innumerable offenses. “Independent of every service” can suggest that, being completely fulfilled, He has no reason to regard a tiny act of *bharanyāsa*. The remaining expressions similarly give rise to doubts concerning speed and worthiness. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The author states the five doubts that must be contemplated and removed. **[Text cut in transcript.]**
+
+**Mūlam**
+
+How, then, can He forgive innumerable offenses, grant an immeasurable fruit to one who possesses endless obstructions to attainment, give it in return for so slight an act, give it without delay, and give it without inspecting differences of merit? These doubts are removed, in the measure appropriate to each, by five aspects useful both for His being the means and for His being the goal: the relation to the *puruṣakāra* Śrī, His fundamental relationship to the soul, His auspicious qualities, His protecting activity, and the fact that the devotee's attainment is itself His own gain. **[Reconstructed from transcript and commentary.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Without delay” means with no postponement. “Without inspecting rank” means without calculating relative excellence or inferiority. The five aspects are: the conscious mediatrix who reconciles the offender; the unconditional master-servant relationship; qualities such as accessibility, graciousness, generosity, and compassion; His manifold activity for the protection of His own; and the fact that granting the fruit to those who belong to Him is for His own purpose. **[Text cut in transcript.]**
+
+**Mūlam**
+
+These five aspects are contained with particular clarity in the words **Śrīmat** and **Nārāyaṇa**. Therefore, when surrendering to the Lord designated by these words, one should contemplate the resolve to act favorably and the rejection of what is unfavorable. Thus the Lord qualified in this manner is one's Master. **[Reconstructed from source.]**
+
+**Sāraprakāśikā**
+
+The five aspects are useful for establishing His role as the means. The term **Śrīmat** makes the mediating relation explicit. Since one who has previously committed offenses requires the *puruṣakāra*, favorable disposition toward Śrī and avoidance of conduct displeasing to her are naturally required; otherwise the very function of mediation would not arise.
+
+In **Nārāyaṇa**, the genitive relation conveyed by the compound indicates the general relation between Lord and owned being, especially the master-servant relation. One who knows that His mastery is what gives excellence to the self naturally acts in what pleases Him and abstains from what He forbids. The compound also implies His inward rulership. Since scripture and smṛti are His command, obedience to what is enjoined and withdrawal from what is forbidden follow. Because such action and withdrawal arise through prior resolve, the two limbs are grounded in the relational meaning of the word *Nārāyaṇa*.
+
+The Mūla-mantra and the Carama-śloka contain corresponding expressions for favorable resolve and avoidance of the unfavorable, according to context. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The expressions that reveal this qualified Lord thereby also reveal, by propriety, the intention to follow what He approves and to withdraw from what He disapproves. The five aspects themselves have the following distinctive features. **[Reconstructed from the short line.]**
+
+**Sāraprakāśikā**
+
+The word indicating a group is to be connected separately with each of the five aspects. The author now states the special characteristic proper to each. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+For an offender who seeks removal of the obstacles to attainment, the very propriety of seeking refuge in this Lord entails resolve to conform to His pleasure and to withdraw from His displeasure. The text now explains the distinctive properties of the five reassuring aspects. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Their five distinctive properties are: the mediating Śrī cannot be rejected; the underlying relationship with the Lord cannot be abolished; His protecting capacity is unconditional; He need not wait for the contribution of an independent assistant; and the attainment of even the lowest among those who belong to Him is His own attainment. **[Reconstructed from the list.]**
+
+**Sāraprakāśikā**
+
+“Cannot be rejected” means that even Bhagavān does not oppose the mediation of Lakṣmī, who is supremely dear to Him. “Cannot be abolished” means that even if the jīva is serving another deity, its more fundamental status as belonging to Bhagavān never ceases. “Not dependent on an assistant” means that the Lord has no need to await some independently effective collaborator; because everything is under His control, whenever He wills an act He can simultaneously bring about whatever co-operating conditions it requires. “The attainment of the lowly is His own attainment” means that because even the most insignificant jīvas are His śeṣas, any excellence attained by them terminates in His own excellence, just as the excellence of subjects becomes praise of the king. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The same five points are stated concisely: non-rejectability of Śrī's mediation, indestructibility of the relation, absence of dependence on another cause, and the Lord's treating the attainment of even insignificant dependents as His own. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Through these five, the five doubts disappear. Although He is omniscient and knows every offense, because the *puruṣakāra* cannot be rejected He forgives all the faults that would obstruct an offender belonging to His inner household and becomes approachable, standing as though unaware of them. **[Reconstructed from source.]**
+
+**Sāraprakāśikā**
+
+The author now illustrates, with ordinary analogies, how these five features remove the five doubts already mentioned. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Although He ordinarily gives fruits in accordance with karma, prapatti supplies a legitimate occasion, and His unconditional mastery together with the indestructible relationship allows Him to give, as though it were an inheritance arising from that relation, the limitless attainment that is naturally ours through dependence upon Him. Though He has every desire fulfilled and depends on no service, He can accept a tiny act of surrender because His own compassion and other qualities make even the slight action of the devotee a great service to Him, just as a generous noble person values a small gesture of a good man. **[Reconstructed from damaged text.]**
+
+**Sāraprakāśikā**
+
+The phrase “this person's slight action” means the very small act performed by the surrenderer. The point is not that Bhagavān needs it, but that His compassion and gracious qualities allow Him to regard it as supremely valuable and to respond to it. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+If the Supreme Self were incomplete and dependent upon assistance, one might imagine that when the jīva surrenders its self He could respond only by an equivalent exchange. But He is completely fulfilled and needs nothing. Therefore His response must be explained by the force of His compassion and other auspicious qualities. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Moved by regard for the surrenderer, He acts gratefully on his behalf. Although He may ordinarily grant the fruits of other paths only after delay, by His generosity and other qualities and by His own will, which requires no independent auxiliary, He grants the sought fruit at the very time requested, as He did for the crow, Vibhīṣaṇa, and others. **[Reconstructed from the mixed transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+A doubt remains: unlike petty deities, the Supreme Lord may ordinarily delay fruits in accordance with law. How then can He grant the desired fruit precisely at the requested time? The answer is the force of His special activity - His sovereign resolve joined with generosity and independent of every other co-operating cause.
+
+Another doubt concerns disproportion: how can the unsurpassed Lord grant an immense fruit to one extremely low? Where a giver is poor or dependent, he must consider the magnitude of the gift, the worthiness of the recipient, and other comparative factors. But when the giving serves the giver's own purpose and flows from unlimited lordship, such calculations do not bind him. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Because He is unequalled, independent, and possessed of sovereign qualities, He acts for the sake of the dependent who belongs to Him as for His own purpose. Therefore He does not inspect rank. Just as a cow gives milk to its calf, or even a bird nourishes its young, without measuring comparative worth, He grants the fruit to the one who has become His own.
+
+Thus the doubts that arise according to ordinary worldly reasoning are answered by corresponding worldly analogies; and, when prapatti is then understood according to śāstra as the prescribed means, nothing is lacking. **[Reconstructed from the damaged passage.]**
+
+**Sāraprakāśikā**
+
+The example of the child means “as in the case of one's own child.” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+When giving to another for that other's sake, considerations of higher and lower worth may enter. But when one gives because the recipient is one's own and the gift serves one's own purpose, there is no need for such comparison. The author applies this worldly explanation to the present case and concludes that, once the śāstra establishing prapatti as the unobstructed means to the desired fruit is accepted, these doubts have no force. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Yet the great confidence required for this qualified understanding of the Lord's five aspects arises only in one who has clearly learned them through the special grace and instruction of a true ācārya. **[Reconstructed from source.]**
+
+**Sāraprakāśikā**
+
+One might argue that if worldly reasoning itself can answer the doubts, then the mediating role of Śrī and the other doctrinal features could be learned from the world and the mantra's teaching of them would be unnecessary. Worldly experience can indeed show in general that mediation, relationship, and similar factors may be useful. But their precise forms, distinctive attributes, and the exact obstacles they remove cannot be known without mantra, śāstra, and the instruction of a good ācārya. Without such instruction the great confidence described above does not arise.
+
+The “special glance of a true ācārya” includes both the primordial teacher's grace and the grace of the human ācārya produced through it, as expressed by the saying, “By the single glance of the teacher, or by the two together, one obtains the desired good.” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The intent of “according to śāstra” is that prapatti is established by unobstructed scriptural teaching as a means capable of producing the desired result through mokṣa. When great confidence rests on that authority, there is no room for doubts generated merely by speculation about the bare nature of things.
+
+By stressing how difficult such great confidence is to obtain, the author also preserves the fact that prapatti, though easy in performance, is not trivial; like bhakti it is a rare means to a rare fruit. The phrase “qualified by these distinctive aspects” refers to non-rejectability and the other special properties already explained. **[Text cut in transcript.]**
+
+**Mūlam**
+
+For example, a person may know himself to be filled with deeds that make him unfit to approach the Lord, and may contemplate as virtually unattainable the extraordinary fruit that is to be reached. **[Reconstructed from the damaged line.]**
+
+**Sāraprakāśikā**
+
+The author illustrates why the precise instruction concerning one's own nature and the Lord's nature is necessary for producing confidence. “Unattainable” means apparently impossible to reach; the reference to the mind's instability indicates a natural tendency to shrink back from embracing so great a promise. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The same idea is expanded to establish just how rare great confidence is. The several considerations are mentioned so that one may see why, in a person lacking that confidence, doubts necessarily arise. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The means prescribed for such a person requires no bodily hardship, expenditure of wealth, or long passage of time. It is an extremely light act: a single utterance, made once, preceded by comprehension of the relevant group of meanings. Yet it promises that this very person, burdened with faults, will obtain that immeasurably great fruit at the time he himself has chosen. For one who feels, “I am unfit for this like a dog for the sacrificial cake,” and knows also the faults connected with himself, it is exceedingly difficult for great confidence in such a promise to arise. **[Reconstructed from the mixed transcript.]**
+
+**Sāraprakāśikā**
+
+The difficulty concerns a person who has not become the object of the compassionate glance of Bhagavān and the Bhāgavatas. The enormous disparity between the ease of the act and the greatness of the promised result makes the arising of *mahāviśvāsa* seem almost impossible without special grace. The author therefore recalls a saying of Embār. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Embār accordingly said, “What was already like carrying sesame seed by measure has become like carrying oil by measure.” **[Idiomatic rendering: the point is that what seemed difficult has become even harder because the essential condition of great confidence is so rare.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The saying compares two extremely difficult tasks. Bhakti, difficult like offering twelve droṇas of sesame, is replaced by prapatti, apparently easier in performance; yet because prapatti requires the extraordinarily rare limb of great confidence, it can be like the still harder task of offering twelve droṇas of oil. Thus its practical attainment is not commonplace. **[Reconstructed from the commentary.]**
+
+**Mūlam**
+
+In this matter, however, one must understand the Lord's nature as well as one's own. **[Opening phrase reconstructed.]**
+
+**Sāraprakāśikā**
+
+One may object that, if the jīva clearly understands his own nature and that of the Supreme, he might withdraw from surrender altogether: just as a dog is unfit for a sacrificial cake, he may judge himself unfit even to approach the lotus feet of the Supreme Person. Conversely, without knowledge of the Lord's supremacy, wholehearted exclusive refuge in those feet would seem impossible. This appears to be a dilemma.
+
+The answer is that scripture itself teaches both sides. Statements such as “The wicked and deluded do not take refuge in Me” and “Then they know Him as the truly existent” reveal that even when the Lord's reality is acknowledged, karmic obstruction can make approach difficult. But the one who also knows His accessibility, gracious condescension, and similar qualities does not turn away. He resembles the humble florist who, seeing the gracious Lords unexpectedly enter his house, said, “The two supreme Lords, embodiments of grace, have come to my home; blessed am I - I shall worship them.” Knowledge of supremacy joined with knowledge of accessibility makes approach possible and produces the conviction that one is fulfilled by refuge. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+If no one could possess the necessary confidence, the śāstra of prapatti would become practically unauthoritative through non-performance. The text therefore cites authoritative testimony showing that suitable qualified persons do in fact arise. **[Text cut in transcript.]**
+
+**Mūlam**
+
+One who knows only the Lord's overwhelming greatness and withdraws is called a *narādhama*, a person who has gained human birth but wastes it. By contrast, even one of very low standing, like the simple cowherd women, who knows His accessibility and therefore approaches the One possessed of these gracious qualities, is the true believer. **[Reconstructed from the Tamil-Sanskrit wording.]**
+
+**Sāraprakāśikā**
+
+The phrase “having been born and yet lost” recalls the teaching “He exists,” but refers to one who, though attaining the human condition in which knowledge is possible, wastes it by withdrawal. The one who approaches “that One of good qualities” approaches the Lord of limitless bliss who is said to be beyond speech, because knowledge of His accessibility removes the distance created by His supremacy. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+One who looks only at transcendence and therefore fails to surrender is practically ruined despite human birth; one who also knows His accessibility is qualified and, by possessing great confidence, is the genuine *paramāstika*. **[Text cut in transcript.]**
+
+**Mūlam**
+
+This is the purport of the verse taught by Appuḷḷār. Thus, from knowledge of the *puruṣakāra* and the other reassuring aspects, great confidence arises. Its greatness, its essential form, and *kārpaṇya* are to be contemplated in the relevant elements of the verb “I take refuge” and its verbal components. **[Reconstructed from the grammatical discussion.]**
+
+**Sāraprakāśikā**
+
+The reference is to the verse of Appuḷḷār just explained. Persons who, through maturing merit and the Lord's glance, receive correct instruction from a good ācārya regarding their own nature and the Lord's nature can indeed approach Bhagavān with great confidence supported by devotion to the teacher.
+
+The text now points out where the mantra expresses both confidence and kārpaṇya. In the verbal form used for “I take refuge,” the prefix conveys the greatness or intensity, the verbal root conveys the essential confidence involved in resorting, and the first-person ending points to the helpless, *akiñcana* agent who says, “I am an abode of offenses and have no other course.” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The person so qualified is a *paramāstika* precisely because he possesses great confidence. Thus the existence of even a rare person whose merit has ripened enough to produce *mahāviśvāsa* prevents the śāstra from becoming practically void.
+
+The text then identifies where the mantra invites contemplation of the greatness of confidence and of kārpaṇya: intensity in the prefix, the substance of confidence in the root, and kārpaṇya in the first-person ending. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The first-person form is explained traditionally as referring to the one described as “having no other refuge.” In this context, the word that denotes firm determination of the upāya includes within it the choosing of Him as protector. **[Reconstructed from source.]**
+
+**Sāraprakāśikā**
+
+The first person denotes the *akiñcana* qualified person; the traditional interpretation “one who has no other refuge” is therefore appropriate. The word *śaraṇa* itself carries the sense of choosing protection, and the author next explains how the expression that establishes the Lord as one's means also includes *goptṛtva-varaṇa*. **[Text cut in transcript.]**
+
+**Mūlam**
+
+This is in accordance with the declarations: “I am an abode of offenses, I possess nothing, and I have no other course. Let the prayerful conviction arise in me: ‘You alone become my means.’ Let this śaraṇāgati be applied to this Lord”; and, “The word *śaraṇa* may be used in many senses, but in the present context it is employed solely in the sense of the upāya.” Thus the expression establishes the Lord in the place of every other means. **[Quoted wording normalized from the corrupt transcript.]**
+
+**Sāraprakāśikā**
+
+One might ask how the verbal expression joined to *śaraṇa* can denote the firm ascertainment of Bhagavān as the means rather than merely His being a protector. The cited authorities explicitly establish the upāya-sense of *śaraṇa*. There is also a doctrinal reason. If, after prapatti, the prapanna were to undertake another means for liberation, that would conflict with the independence of the mokṣa that is the fruit of prapatti. Since lesser fruits sought later must, if at all, be enjoyed before mokṣa, lifelong non-reliance on another means to mokṣa is necessary. The verbal expression therefore conveys the firm placement of Bhagavān Himself in the position of the means. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The “conviction” here is the confident cognition, “You alone are my means.” Its content is that Bhagavān is my protector independent of every other means. Because protection is included in that conviction, choosing Him as protector is included in it by the force of the authorities. The text next supplies the evidence for the necessity and precise form of this ascertainment. **[Text cut in transcript.]**
+
+**Mūlam**
+
+It is not enough merely to know the universal truth that the Lord of all is the protector taught by all śāstras. For the person whose burden has been accepted, He must be deliberately placed in the position occupied by every other means; this preserves the state of having no other upāya thereafter. Hence a specific determination of His upāya-status is intended here. **[Reconstructed from source.]**
+
+**Sāraprakāśikā**
+
+If the verbal expression joined to *śaraṇa* denotes firm determination of the Lord as the means, how does it also teach the limb of choosing Him as protector? The answer is that this determination concerns *bharanyāsa* together with its limbs; hence the protecting function included in the very act of becoming the means brings *goptṛtva-varaṇa* within it. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Because “upāya” can refer to both sentient and insentient instruments, whereas choosing a protector pertains only to a conscious agent, it must also be intended here. This accords with the teachings, “Confidence that He will protect, and choosing Him as protector,” and, “Though the Lord of the universe is omniscient and always compassionate, because He permits the stream of saṃsāra He waits for the request for protection.” **[Reconstructed from quoted authorities.]**
+
+**Sāraprakāśikā**
+
+Since the present topic is the complete *bharanyāsa*, and since the generic notion of an upāya is common even to insentient means, the particular upāya contemplated here is the Supreme Conscious Being. His protecting function consists in deliberate action to remove obstruction. Therefore, through both suitability and explicit injunction, the prayerful choosing of Him as protector must be contemplated here as well. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Just as Bhagavān's upāya-status for the *akiñcana* becomes fully established through the prayer that places Him in that position, so too His protecting role becomes practically operative through the prescribed act of choosing Him as protector. The word *śaraṇa* by itself supplies the general notion; the verbal construction and the prescribed resolve supply the particular relation. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Since a single use of the word *śaraṇa* cannot independently denote two separate meanings at once, the special ascertainment of Bhagavān as the upāya belonging uniquely to this qualified person is conveyed by the verbal expression in this context. **[Reconstructed from source.]**
+
+**Sāraprakāśikā**
+
+A single word, uttered once, cannot be forced to carry two independent operations without warrant. Therefore the special ascertainment of upāya-status is attributed to the verbal construction in which *śaraṇa* occurs. Its distinctiveness lies in this: one who possesses *akiñcanya* qualified by *ananyagati* must deliberately determine Bhagavān alone as the means; one who does not possess that special qualification is not required to make precisely this ascertainment.
+
+One might object that *bharanyāsa* is said to grant every desired fruit, so even a person seeking a lesser fruit might place Bhagavān in the position of another means. But the special necessity described here pertains to the person for whom no other adequate means exists. In surrender for a lesser fruit, the act may function without establishing the lifelong exclusion of all other means in the same manner. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The “special” limb belongs specifically to the present case and is conveyed by the verbal construction, not by forcing the noun *śaraṇa* to operate twice. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Choosing Him as protector, however, is common to every person who performs surrender for any fruit. **[Short line reconstructed.]**
+
+**Sāraprakāśikā**
+
+In surrender for goals other than mokṣa, there is no necessary requirement that Bhagavān be regarded as the exclusive means in the same lifelong manner. Such surrender may be undertaken when another means is unavailable for that particular result, but it need not prohibit all later resort to another appropriate means for a distinct result. For mokṣa, however, another liberating means after prapatti would contradict the very act, because the first *bharanyāsa* already establishes liberation and a second equivalent means would be redundant and contrary to the scriptural command that this surrender is performed once.
+
+Thus determination of Bhagavān as the exclusive upāya is a distinctive necessity for the *akiñcana* mumukṣu, whereas choosing Him as protector is a limb common to surrender undertaken for every kind of fruit. **[The lengthy argument concerning later rites and lesser fruits is translated in substance without omitting its doctrinal distinctions; several sentences in the transcript are corrupt.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Common to every qualified person” includes both the *sakiñcana* and the *akiñcana*. Even where a special prayer explicitly placing Bhagavān in the position of all other means is not required, the scripturally prescribed choosing of Him as protector remains necessary. **[Text cut in transcript.]**
+
+**Mūlam**
+
+“The devotees taught us the doubt and its answer, the way in which we are to choose the Supreme who becomes our support when we have renounced every other support ...” **[Beginning of a Tamil summary verse; reconstructed from commentaries.]**
+
+**Sāraprakāśikā**
+
+Having obtained this division of the requisites through his teacher's grace, the author gathers them into a Tamil verse so that Śrī Vaiṣṇavas may contemplate them. The word *aiyam* denotes doubt, as in Tamil usages meaning “do not doubt” and “there is no doubt.” Here it points to the doubt associated with the difficult and obstacle-filled path of bhakti. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The author summarizes the section: “My teachers instructed me concerning the requisites that are limbs of independent prapatti.” *Aiyam* may denote difficulty and the uncertainty regarding the fruit dependent upon such difficulty. **[Text cut in transcript.]**
+
+**Mūlam**
+
+“... when there is no other means, having abandoned the other discipline, we choose as the means the Supreme who alone becomes our support; apart from the relation He Himself established, we do not treat as equal to Him those others who merely appear to be lords; without the fault of begging them, ‘Remove the suffering of repeated birth,’ the devotees have shown us the proper way of choosing Him.” **[Tamil verse reconstructed from the detailed gloss.]**
+
+**Sāraprakāśikā**
+
+The verse gathers several limbs by suggestive words. “There being no means” points to the inability to pursue karma-yoga and the rest. “Having abandoned” the demanding path of bhakti indicates kārpaṇya born of contemplation of the absence of another upāya. “The Supreme who becomes our support” indicates the Lord as protector in the presence of great confidence, for “as great as one's confidence, so great is its accomplishment.” “The manner in which we choose Him” expresses the prayer, “You alone become my means,” and thereby the principal surrender together with *goptṛtva-varaṇa*.
+
+The verse then specifies the manner of this choice. “Apart from the relation He established” refers to the body-soul and other eternal relations belonging uniquely to Bhagavān. “Those others who stand as though equal” are Brahmā, Rudra, and other deities whom the uninstructed may speak of as independent lords. To approach them with the request “Remove the suffering born of repeated births” would be a fault and an act contrary to exclusive dependence. Abstaining from it therefore expresses rejection of the unfavorable. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Without resources” indicates *akiñcanya*. “Apart from the relation” means even where no comparable relation exists with the others. The deities who are spoken of as though equal to the Lord lack His unique śeṣin-status. “Remove the suffering of birth” is the improper request that must not be made to them. Thus, when one is detached from saṃsāra, confident that “You alone are my means,” and chooses the Supreme who is the only true support, the verse describes the proper mode of placing the burden. **[Text cut in transcript.]**
+
+**Mūlam**
+
+“... without fault.” [18]
+
+**Sāraprakāśikā**
+
+All selves are naturally servants of the Supreme Self, as taught by “All selves are by nature servants of the Supreme Self.” Since this śeṣatva is the essential nature of everyone, the principal fruit itself is the service that manifests it. “Without the fault of begging them to remove the suffering of repeated births” modifies the act of instruction: the teachers taught this mode so that one would not fall into the prohibited conduct of seeking liberation from others. It includes both failure to perform what is commanded and performance of what is forbidden. [18]
+
+The author next states that the limbs, following the principal, are also performed once. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The verse contains all the limbs: absence of another means conveys kārpaṇya; “having abandoned” and “support” convey confidence; “the manner of choosing” includes the prayer that makes Him the upāya and the choice of Him as protector; and “without fault” gathers both rejection of the unfavorable and resolve toward the favorable. [18]
+
+The author next clarifies the statement “this much” and summarizes the use of the limbs. **[Text cut in transcript.]**
+
+**Mūlam**
+
+This nyāsa-yoga is well known from the Lord's commands as having five or six limbs and as being performed once. Through the first two limbs there is withdrawal from danger. **[Verse reconstructed from commentary.]**
+
+**Sāraprakāśikā**
+
+Some authorities include relinquishment of the fruit as an aspect internal to the surrender for mokṣa, in accordance with statements such as “This is my eternal attainment” and “For one protected by Him, ownership in the fruit is abandoned, culminating in dedication to Keśava.” On that mode of counting, the form associated with the mumukṣu can be described as six-limbed; in other applications the five distinctive limbs remain. This explains the expression “five or six limbed.”
+
+“The Lord's commands” refers to śruti, smṛti, Pāñcarātra, and related authorities establishing both these limbs and the fact that the act is to be performed once. Statements such as “This is uttered once,” “The meaning of the śāstra is accomplished once,” and “Having placed his duty upon Me, he is one whose task is done” support the single performance. Since the limbs follow the principal act, they too occur once.
+
+“Through the two, withdrawal from danger” refers to resolve toward the favorable and abandonment of the unfavorable; these remove the danger consisting in omission of what ought to be done and performance of what ought not to be done. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The nyāsa-yoga can be called five-limbed where the additional relinquishment follows from the general structure of nivṛtti-dharma, and six-limbed where that sāttvika relinquishment is explicitly included. The authoritative sources establish the requisites and their performance once. “Through the two” refers determinatively to the favorable resolve and rejection of the unfavorable; “danger” is the twofold fault of failing to do what is commanded and doing what is forbidden. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Of the requisites, one teaches withdrawal from every other means; another establishes firmness of mind regarding one's own entrusted burden; another creates the desire for the result that the Protector is to accomplish; and, in this surrender together with its requisites, knowledge of reality produces the cognition of complete dependence and of acting wholly for Him. [27] **[Verse reconstructed from the commentaries.]**
+
+**Sāraprakāśikā**
+
+The statement “through kārpaṇya the other means are made to cease” is summarized by “one teaches absence of another means.” The statement “through confidence, the desired means is accepted” is summarized by “one gives firmness to the heart.” “Choosing Him as protector means communicating one's own intention” is summarized by “another produces desire concerning what is to be accomplished by Him.”
+
+The words “in this surrender together with its requisites, knowledge of reality produces cognition of dependence and the rest” refer to scriptural teachings of divine inward rulership and control: “He who, dwelling within the self, rules the self”; “the self is His body”; “He causes to perform action the one whom He wishes to raise”; “the Lord dwells in the heart of all beings, causing them to turn as though mounted on a machine”; “know these five causes of all action”; and “I give that buddhi-yoga by which they come to Me.” By such knowledge one abandons the sense that one's action is independently one's own and understands one's entire activity as dependent upon Him and directed to His purpose. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“One” is kārpaṇya, through which resort to another means ceases. “One” is great confidence, through which the mind becomes firm concerning the act of depositing one's burden and its fruit, the five doubts having been cast aside. “Another” is choosing Him as protector; through it arises the willing acceptance of the fruit to be accomplished by the protector. These are the uses of the limbs common to the positive form of the discipline.
+
+The uncommon element belonging to the nivṛtti-character of surrender is next indicated: in the complete practice, knowledge of truth - knowledge of oneself and the Supreme as they really are - produces the cognition “I am wholly dependent upon Him and exist for Him.” [27]
+
+**Mūlam**
+
+“... the cognition of such dependence.” [27]
+
+Thus ends the Eleventh Section in the *Śrīmad Rahasya Traya Sāra* of Śrī Veṅkaṭanātha, the Lion among Poets and Dialecticians and independent master of every discipline.
+
+Salutations to Śrī Nigamānta Mahādeśika.
+
+**Sāraprakāśikā**
+
+The word “and the rest” includes cognition that one's action and its result exist for His purpose. [28]
+
+**Sāraprakāśikāsaṅgraha**
+
+Compassion-stirring kārpaṇya, explained earlier, is also to be supplied here. The operation of great confidence is to give firmness of mind at the very arising of prapatti. For the traditional teaching says that the strong conviction “Because of His accessibility, eternal compassion, and the relation of Lord and ruled, He will certainly protect me” is confidence and destroys all evil. It is therefore useful precisely because it makes possible the acceptance of a means that does not require repeated performance. Thus the conjunction of absence of another means and firmness of heart is fully coherent at the moment of *bharanyāsa*. [27]
+
+Knowledge of reality means knowledge of the true nature of self and Lord. The sāttvika relinquishment described above is generated by that knowledge. [27]
+
+---
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**XI. Parikara-vibhāgādhikāra — The Chapter on the Classification of the Auxiliaries of Prapatti**
+
+**Śrīyai namaḥ. Śrīnivāsāya namaḥ. Śrīmate Rāmānujāya namaḥ. Śrīmate Nigamānta-mahādeśikāya namaḥ.**
+
+> **[Restored Sanskrit mūlam from the damaged print]**  
+> इयानित्थंभूतः … दयादीनाम्भोधौ जगदखिलमन्तर्यामयति ।  
+> भवध्वंसोद्युक्ते भगवति भरन्यासवपुषः ।  
+> श्रियः पतेरादिष्टः परिकरविशेषः श्रुतिमुखैः ॥
+>
+> **Translation:** When the Lord, the ocean of such qualities as compassion, pervades the whole universe as its Inner Controller and is intent upon destroying saṃsāra, the particular auxiliaries belonging to *bhara-nyāsa*—the act of entrusting the burden—have been taught concerning the Lord of Śrī through the Veda and the other authoritative sources.
+
+In the preceding chapter, while explaining that the special qualifications for one who performs prapatti are *ākiñcanya*—the realization that one possesses no adequate means of one’s own—and *ananyagati-tva*—having no other refuge—it was said that one who enters the discipline of *nyāsa-vidyā* must understand these special qualifications and the other matters beginning with them. Since the expression “beginning with” was used, the auxiliaries (*parikaras*) too are included. Those auxiliaries are now explained.
+
+If one considers the *carama-śloka*, it says simply:
+
+> **Sanskrit mūlam**  
+> मामेकं शरणं व्रज ।
+>
+> **Translation:** Take refuge in Me alone.
+
+Nothing else appears there to be demanded as a prerequisite for surrender. Likewise, another authoritative statement says, in a damaged reading of the present copy:
+
+> **[Restored reading] Sanskrit mūlam**  
+> न हि तत्करणे लोके वेदेन किञ्चिदीरितम् ।  
+> इतिकर्तव्यतासाध्ये … अनुग्रहेऽर्थिते ॥
+>
+> **Translation:** In this world the Veda has not prescribed some other act as indispensable for accomplishing it; when the sought-for divine favor is to be obtained, it is not something achieved through a further elaborate procedure.
+
+Hence an objection may arise: if prapatti is so independent, why should it have auxiliaries at all? The reply is that it does have a definite set of limbs, that these are necessary at the moment of its performance, and that there is no contradiction between this fact and its being independent of every other saving discipline. First, therefore, the entire purport of this chapter is gathered into the introductory verse: what these auxiliaries are, what their nature is, and on what scriptural authority they rest.
+
+The Lord is an ocean of compassion. Because He is the inner Self of the entire universe, He pervades and governs all beings. He is endowed in fullness with knowledge, power, strength, sovereignty, vigor, splendor, and all other auspicious qualities, and He is wholly opposed to every defect. When such a Lord, the Consort of Śrī, is intent on destroying the bondage of beings, there is taught a particular group of auxiliaries belonging to prapatti, whose very body is *bhara-nyāsa*, the depositing of the burden of protection. These auxiliaries are only so many; they have this specific nature; they are to be present necessarily when prapatti is performed; and this is taught by the Veda, the Bhagavad-śāstra, and other authorities.
+
+The word “taught” is significant. These limbs are not inventions of the commentator; they are received from scripture. Thus the Śvetāśvatara passage teaches surrender:
+
+> **Sanskrit mūlam**  
+> मुमुक्षुर्वै शरणमहं प्रपद्ये ।
+>
+> **Translation:** Desiring liberation, I take refuge in Him.
+
+The expression “special auxiliaries” also shows that these are not simply the same auxiliaries that belong to the path of bhakti-yoga. Scripture teaches both their number and their character. Some authorities speak of five limbs, while another well-known statement speaks of sixfold surrender. There is no contradiction between these two reckonings, because in the sixfold enumeration *ātma-nikṣepa*—the actual placing of oneself in the Lord’s keeping—is the principal act (*aṅgin*), while the remaining five are its limbs (*aṅgas*). Therefore it is equally correct to say that nyāsa has five limbs or that surrender is sixfold when the principal act is counted together with its five auxiliaries.
+
+This is why prapatti is described as having *bhara-nyāsa* for its very body. The principal substance of the rite is self-deposit, or the placing of the burden upon the Lord. The Lakṣmī-tantra states:
+
+> **Sanskrit mūlam**  
+> निक्षेपापरपर्यायो न्यासः पञ्चाङ्गसंयुतः ।  
+> संन्यासस्त्याग इत्युक्तः शरणागतिरित्यपि ॥
+>
+> **Translation:** Nyāsa, another name for *nikṣepa* or self-deposit, is accompanied by five limbs. It is also called *saṃnyāsa*, *tyāga*, and *śaraṇāgati*.
+
+*Bhara-nyāsa* means placing the burden of protecting what is to be protected upon its true Master. When the burden is laid upon Him, the very object to be protected is, as it were, laid at His sacred feet. The term therefore indicates both the principal act and the limbs which serve it. The Lakṣmī-tantra and other scriptures also explain what these auxiliaries are, what their proper forms are, and how each assists the act of surrender.
+
+The *carama-śloka* says only “Take refuge in Me alone.” Why, then, must these auxiliaries be present? The answer is that they are not independent saving means added alongside prapatti; rather, they are indispensable constituents of the one act of prapatti. They are to be present at the time of its performance. Prapatti itself is performed only once.
+
+There must also be some occasion, some scripturally acceptable pretext (*vyāja*), for the Lord’s bestowal of grace upon a sinful being. All conditioned beings are beginninglessly implicated in fault. The self belongs entirely to the Lord, yet the bound soul appropriates it as “mine” and thereby commits, as it were, the theft of the self. If such a thief merely says, “Forgive me,” should release necessarily follow? In an ordinary kingdom, a thief who steals the king’s treasure does not become free merely by falling at the king’s feet and promising service. The Supreme King, however, differs from worldly rulers in decisive ways, and the text therefore gives special descriptions of Him.
+
+First, He is an unfathomable ocean of compassion. An ordinary sea can be dried by excessive heat, but this ocean of mercy cannot be exhausted even by the heat of innumerable offenses once the sinner has truly sought refuge. His compassion is not fickle.
+
+Secondly, He is the Inner Controller of the entire universe. Dwelling within us as our very Self, He Himself creates opportunities for even a small act that can become the beginning of our restoration. As it is said of Rāma, He is pleased even by a single small service. Through His gracious glance, through contact with sāttvika persons, through the gift of knowledge, through the obtaining of an ācārya, and through the performance of the proper means, He Himself prepares the soul for return. A worldly king cannot do this for the offender.
+
+Thirdly, because He is the universal Inner Controller, He is positively intent upon the destruction of saṃsāra. He desires to release the soul from the prison into which the beginningless stream of karma has brought it. For this reason He grants body and senses, reveals the true śāstra, provides teachers, and waits for the day on which the soul will turn toward Him. As soon as it does so, He is ready to release it. A worldly king, by contrast, is usually intent upon putting the criminal into prison.
+
+Therefore there need be no doubt that even a person burdened by great sin will be protected on truly seeking Him. He is the ocean of compassion, the Inner Controller of all, intent upon destroying bondage, and the possessor of the auspicious qualities conveyed by the word *Bhagavān*. The traditional derivation enumerates knowledge, power, strength, sovereignty, vigor, and splendor as especially belonging to Him. One who possesses these qualities will certainly be pleased by the once-for-all entrustment of the burden, remove our bondage, and bring us to bliss. Hence the surrenderer must possess complete confidence that He will indeed protect.
+
+At this point one may object again: since the jīva is itself the Lord’s body and is entirely dependent upon Him, if defects arise in that body should not the indwelling Lord Himself remove them? Why must the jīva perform *bhara-nyāsa*, and why discuss auxiliaries at all? The answer is that the jīva has been endowed with agency in the limited, dependent sense sanctioned by scripture. Therefore it must, in obedience to śāstra, perform self-surrender, become purified of the relevant faults, and attain the divine abode. Scripture accordingly teaches that *ātma-nikṣepa*, accompanied by the five limbs beginning with great faith, is to be performed once and leads to unsurpassed bliss.
+
+**The auxiliaries of prapatti**
+
+The statement that prapatti does not depend upon anything else means that it requires no other independent saving means. It does **not** mean that its own constituent limbs are absent. Just as the many forms of meditation taught under bhakti-yoga are still Brahma-vidyās with their own accessories, prapatti too is a Brahma-vidyā, called *nyāsa-vidyā*, and accordingly has its own accessories. Since it is called a *vidyā*, it is fundamentally a form of knowledge or determinate cognition.
+
+The five auxiliaries are: (1) the resolve to act favorably to the Lord, (2) the renunciation of what is unfavorable to Him, (3) *kārpaṇya*, humble recognition of one’s helplessness, (4) *mahā-viśvāsa*, great and complete confidence that He will protect, and (5) *goptṛtva-varaṇa*, consciously choosing or requesting Him as one’s Protector.
+
+The familiar sixfold formulation is:
+
+> **Sanskrit mūlam**  
+> आनुकूल्यस्य सङ्कल्पः प्रातिकूल्यस्य वर्जनम् ।  
+> रक्षिष्यतीति विश्वासो गोप्तृत्ववरणं तथा ।  
+> आत्मनिक्षेपकार्पण्ये षड्विधा शरणागतिः ॥
+>
+> **Translation:** The resolve to do what is favorable, the abandonment of what is unfavorable, confidence that He will protect, the choosing of Him as Protector, self-deposit, and helpless humility—these constitute the sixfold form of surrender.
+
+Here *ātma-nikṣepa* is the principal act; the other five are limbs. The usage is like the expression “eight-limbed yoga”: samādhi is the principal culmination and the remaining disciplines are its limbs, yet the whole complex is called eight-limbed. Thus the sixfold statement and the Lakṣmī-tantra’s statement that nyāsa is accompanied by five limbs agree perfectly. The latter singles out *ātma-nikṣepa* as the principal act and calls the other five its limbs. Therefore neither statement conflicts with the other.
+
+The same Lakṣmī-tantra verse also shows that the names *nyāsa*, *saṃnyāsa*, *tyāga*, and *śaraṇāgati* properly designate the principal self-deposit. They cannot, in the strict sense, be used merely for one of the subordinate limbs such as the favorable resolve.
+
+Another passage of the Ahirbudhnya-saṃhitā speaks of renouncing attachment to a lower fruit:
+
+> **[Restored Sanskrit mūlam; the scan is damaged]**  
+> परं पुरुषमुद्दिश्य … मम शाश्वती संसिद्धिरितोऽन्यथा ।  
+> इत्यङ्गमुदितं श्रेष्ठं फलेप्सा तद्विरोधिनी ॥
+>
+> **Translation:** Having the Supreme Person as one’s sole aim, one should hold that this alone is one’s everlasting fulfillment and that no different result is one’s true attainment. This is taught as an excellent constituent; craving for a separate fruit is contrary to it.
+
+Thus, when surrender is performed to the Lord of Śrī for liberation, attachment to worldly enjoyments, heaven, isolated self-enjoyment, or even liberation conceived as one’s private possession is to be abandoned. The surrenderer seeks mokṣa as service pleasing to the Lord, not as an egoistic acquisition. Vibhīṣaṇa’s conduct is cited as an example: when he sought refuge, he abandoned Laṅkā, relatives, friends, and wealth, and did not put forward a rival worldly claim as the fruit of his surrender.
+
+This renunciation of fruit is not an additional seventh limb alongside the six. Rather, it belongs within the principal *ātma-nikṣepa* itself, because self-deposit for mokṣa is necessarily incompatible with possessive craving for some separate reward. The word “limb” in that passage is therefore to be understood as an important constituent or feature, not as a numerical addition that would contradict the sixfold enumeration.
+
+Moreover, this attitude of relinquishing ownership of fruit is not peculiar to prapatti. A seeker of liberation is to cultivate it in all obligatory and occasional duties, including daily worship and the prescribed rites. This is the well-known sāttvika renunciation. Three forms of relinquishment are involved: abandoning attachment to the fruit; abandoning the notion that the act and its result belong to oneself; and abandoning independent doership by recognizing the Lord as the inner source who enables and completes the act. One should also cease regarding the ritual act itself as an independently sufficient means to the final good.
+
+The Gītā teaches these attitudes repeatedly:
+
+> **Sanskrit mūlam**  
+> तदर्थं कर्म कौन्तेय मुक्तसङ्गः समाचर ।
+>
+> **Translation:** O Kaunteya, perform action for His sake, free from attachment.
+
+> **Sanskrit mūlam**  
+> योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।
+>
+> **Translation:** Established in yoga, perform your actions, O Dhanañjaya, abandoning attachment.
+
+> **Sanskrit mūlam**  
+> तस्मादसक्तः सततं कार्यं कर्म समाचर ।
+>
+> **Translation:** Therefore, unattached, always perform the action that ought to be done.
+
+> **Sanskrit mūlam**  
+> प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः ।  
+> अहङ्कारविमूढात्मा कर्ताहमिति मन्यते ॥
+>
+> **Translation:** Actions are in every way performed by the guṇas of prakṛti; one whose self is deluded by ego thinks, “I am the doer.”
+
+> **Sanskrit mūlam**  
+> कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।
+>
+> **Translation:** Your entitlement is to action alone, never to its fruits.
+
+With this, the introductory statement that the auxiliaries are “only so many” has been explained. The text now proceeds to explain the expression “of such a nature”—that is, the defining character and purpose of each limb.
+
+**The necessity and purpose of the five limbs**
+
+The first two are the resolve to act favorably and the abandonment of what is unfavorable. Their basis is the knowledge that one is wholly for the sake of the Lord of Śrī, the universal Śeṣin. Even in ordinary life, a person who seeks a desired end from another must act in a way agreeable to the one upon whom he depends. Here the metaphysical ground is deeper: the soul knows, “I am the Lord’s śeṣa, existing for His purpose.” Therefore it determines to act according to His will. By such conduct the Lord is pleased and grants the desired good.
+
+The Lord’s will is known from scripture. What śāstra commands is to be undertaken as favorable; what it prohibits is to be avoided as unfavorable. The Gītā therefore says:
+
+> **Sanskrit mūlam**  
+> तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ ।
+>
+> **Translation:** Therefore śāstra is your authority in determining what is to be done and what is not to be done.
+
+The purpose is not that the perfect Lord gains some benefit from our action. Being complete in Himself, He lacks nothing. Rather, the benefit is that He is pleased by the proper conduct of the one who belongs to Him. As a father rejoices in the good conduct of his son, so the Father of the universe is delighted when His dependents live according to His will. Thus the resolve is made “for the pleasure of Bhagavān.”
+
+Through these two limbs the devotee also avoids the danger born of transgressing divine command. Favorable conduct and the abandonment of unfavorable conduct prevent the Lord’s displeasure arising from omission of what must be done and commission of what must not be done.
+
+The Ahirbudhnya tradition accordingly teaches:
+
+> **[Restored Sanskrit mūlam from the damaged print]**  
+> अन्तःस्थितोऽहं सर्वेषां भावानामिति निश्चयात् ।  
+> सर्वभूतेषु मदनुकूल्यं समाचरेत् ॥  
+> … प्रातिकूल्यं च सर्वत्र परिवर्जयेत् ।  
+> चराचराणि सर्वाणि भूतानि भगवद्वपुः ॥  
+> अतस्तदानुकूल्यं मे कार्यमित्येव निश्चयः ॥
+>
+> **Translation:** Knowing that I dwell within all beings, one should act favorably toward Me in all beings and should everywhere abandon what is contrary to Me. All moving and unmoving beings are the body of Bhagavān; therefore one should firmly determine, “I must act favorably toward them as belonging to Him.”
+
+And:
+
+> **Sanskrit mūlam**  
+> श्रुतिस्मृतिर्ममैवाज्ञा यस्तामुल्लङ्घ्य वर्तते ।  
+> आज्ञाच्छेदी मम द्रोही मद्भक्तोऽपि न वैष्णवः ॥
+>
+> **Translation:** Śruti and Smṛti are indeed My command. One who conducts himself by transgressing them is a breaker of My command and hostile to Me; even if he calls himself My devotee, he is not truly a Vaiṣṇava.
+
+At the moment of *bhara-nyāsa*, these two limbs are present as a firm resolve. Afterward their continuing function is to keep the surrendered person from renewed offense: one is to live out the resolve that was made at surrender.
+
+**Kārpaṇya**
+
+What is *kārpaṇya*? It may be understood first as the active recollection of the states already described under eligibility for prapatti—especially *ākiñcanya*, one’s utter lack of any adequate saving means of one’s own, and *ananyagati-tva*, one’s having no other refuge. It may also be understood as the humble, destitute disposition born from those realizations, a disposition that awakens the Lord’s compassion. In either case it allows the innate compassion of the Refuge to manifest freely.
+
+The Lakṣmī-tantra says:
+
+> **[Restored Sanskrit mūlam]**  
+> कार्पण्येनाप्युपायानां विनिवृत्तिरिहेरिता ।
+>
+> **Translation:** Through helpless humility, too, the turning away from all other means is taught here.
+
+This is useful precisely for maintaining exclusive dependence upon the Lord, without admixture of some rival means. One reflects on one’s present miserable condition, on one’s inability to rescue oneself, and on the Lord’s qualities—compassion, parental tenderness, accessibility, gracious condescension, and the rest. From this reflection arises the knowledge that He alone is the principal saving means; with this understanding one undertakes surrender and is released from saṃsāra.
+
+A second explanation of *kārpaṇya* is the loss of self-conceit that naturally arises from the contemplation of *ākiñcanya*. A traditional definition, though damaged in this copy, gives the sense as follows:
+
+> **[Restored Sanskrit mūlam]**  
+> त्यागो गर्वस्य कार्पण्यं श्रुतशीलादिजन्मनः ।  
+> अल्पसामग्र्यसंपत्तेः कर्मणामधिकारस्य चासिद्धेः देशकालगुणक्षयात् ।  
+> उपायानामनैविध्यात् अपायबहुलास्तथा ।  
+> अतिगर्वहानिस्तद्दैन्यं कार्पण्यमुच्यते ॥
+>
+> **Translation:** Kārpaṇya is the abandonment of pride arising from learning, conduct, birth, and the like. Because the requisite materials are insufficient, because one lacks capacity for the prescribed works, because qualifications fail through defects of place, time, and circumstance, because adequate independent means are unavailable while dangers are many—there arises the destruction of pride and a condition of humble destitution; this is called kārpaṇya.
+
+A third explanation is that kārpaṇya consists in bodily and verbal expressions of helplessness intended to awaken compassion. Thus scripture and itihāsa describe one standing with folded hands, fallen at the Lord’s feet, or crying aloud in distress. Vibhīṣaṇa is described as seeking refuge with folded hands and falling at Rāma’s feet. Draupadī’s cry is remembered in the celebrated verse:
+
+> **Sanskrit mūlam**  
+> गोविन्देति यदाक्रन्दत् कृष्णा मां दूरवासिनम् ।  
+> ऋणं प्रवृद्धमिव मे हृदयान्नापसर्पति ॥
+>
+> **Translation:** When Kṛṣṇā [Draupadī] cried out “Govinda!” to Me while I was far away, that cry has never departed from My heart; it remains like a debt that has grown with interest.
+
+Thus *kārpaṇya* may be understood in any of these mutually compatible ways: as the recollection of ākiñcanya and ananyagati-tva; as the destruction of pride produced by that recollection; or as an outward expression of humble helplessness.
+
+Its purpose at the time of prapatti is to let the Lord’s already-existing compassion flow toward the surrenderer without obstruction. The Lord does not newly acquire compassion; He is eternally compassionate. Rather, kārpaṇya turns, as it were, a current of that limitless mercy toward the soul. This is why the text speaks of the “manifestation” or “upwelling” of compassion. Kārpaṇya also rejects reliance on other means.
+
+After prapatti has been performed, kārpaṇya remains useful in another way. Since the surrenderer regards himself as one whose task has been accomplished by the Lord, he does not again take up other saving disciplines as though liberation still depended upon his own independent effort. Kārpaṇya safeguards that post-surrender state. Even in ordinary life we see that one who humbly acknowledges one’s want before a generous giver obtains what pride would obstruct; so too the spiritually destitute soul obtains the Lord’s grace.
+
+**Mahā-viśvāsa — great confidence**
+
+The fourth limb is *mahā-viśvāsa*. Its nature is complete confidence: “He will surely protect me.” A traditional statement gives the sense:
+
+> **[Restored Sanskrit mūlam]**  
+> रक्षिष्यतीति विश्वासादभीष्टोपायकल्पनम् ।
+>
+> **Translation:** From the confidence “He will protect,” one accepts Him as the means to the desired end.
+
+At the time of surrender this means firm certainty that the Lord of Śrī Himself will stand as the saving means for one’s desired attainment. Without such certainty prapatti cannot become established, for “one who is full of doubt is ruined.” Such complete conviction is therefore called *mahā-viśvāsa*.
+
+The Lakṣmī-tantra further teaches that this great confidence is indispensable for the successful performance of surrender and afterward supports the settled state of the surrendered person. The sense is that he no longer carries the burden of self-protection upon himself; having placed that entire burden on the Lord, he lives with the conviction that the Lord will never fail to protect. If one still wonders whether He will protect or not, surrender has not yet reached its proper firmness. In that case one must correct the deficiency and perform the act with true confidence, not repeatedly multiply prapatti out of mere anxiety.
+
+After surrender, the fruit of this confidence is a kind of spiritual fearlessness: “The burden is no longer mine; I am not independently responsible for securing the result.” This does not produce negligence in ordinary duty; it removes the anxiety that liberation depends upon one’s own autonomous effort.
+
+**Goptṛtva-varaṇa — choosing the Lord as Protector**
+
+One may now ask: if the favorable resolve, avoidance of the unfavorable, kārpaṇya, and full confidence are already present, why is there a further limb called *goptṛtva-varaṇa*, the request or choice of the Lord as Protector? And does such a request not conflict with the previously taught renunciation of attachment to fruit?
+
+The answer begins by distinguishing inferior, nature-incongruent goals from the true goal consonant with the soul’s nature. Wealth, heaven, and other limited enjoyments are not fully suited to the self’s essential nature of knowledge, purity, and dependence on the Lord. Liberation, by contrast, is *apavarga*—release from prakṛti and the attainment of the condition proper to the self. When that liberation becomes the person’s chosen puruṣārtha, it is fitting that the person explicitly seek it from the Lord. If the Lord granted some good that had never been sought, He would certainly remain gracious; yet in the relation of a supplicant and the Giver of the puruṣārtha, there is a special fitness in the soul’s making known its desire.
+
+The point is not that the omniscient Lord needs information. He already knows the soul’s heart. Rather, the request manifests the devotee’s own dependence and gives the Lord the occasion to grant precisely the sought-for good as the answer to surrender. This is why the śāstras speak of choosing Him as Protector.
+
+A worldly master may protect his own servant without being asked; an owner may care for his property of his own accord. The Supreme Lord, being omniscient and omnipotent, is even more capable of doing so. Yet śāstra still prescribes the request because liberation is to become the soul’s consciously chosen puruṣārtha. The soul must turn away from lower ends and say, in effect: “You alone are my Protector; grant me the release that culminates in Your service.”
+
+The commentator explains that if liberation were never desired by the soul, the Lord’s simply forcing it upon the soul would not exhibit the relation of “giver of the desired puruṣārtha” in the same way. He allows the jīva’s desire, formed according to its karmic and spiritual maturity, to become explicit, and then graciously fulfills it. This preserves the meaningfulness of prayer without implying ignorance or want in God.
+
+The Viṣṇu-purāṇa illustrates a related principle: even when a wish-granting tree is capable of giving something magnificent, one who asks for a trivial covering receives the trivial thing because the littleness lies in the petitioner’s own desire. So too the Lord, while capable of granting the highest good, gives beings the results for which they qualify and which they seek. Thus one who truly longs for release must make that aspiration explicit.
+
+An authoritative statement says in substance:
+
+> **[Restored Sanskrit mūlam]**  
+> सर्वज्ञेनापि स्वतः … याच्ञाविज्ञापनादिभिः ।  
+> तत्तदिष्टप्रदित्सात्मा प्रीतिस्तेन प्रसाध्यते ॥
+>
+> **Translation:** Though He is omniscient in Himself, through prayer, petition, and the like the devotee’s relation to Him is expressed; desiring to bestow the particular wished-for good, the Lord’s gracious pleasure is thereby engaged.
+
+Therefore *goptṛtva-varaṇa* is necessary as a mode of making the Lord’s protection one’s consciously accepted refuge. Some commentators say that its special purpose is to make the fruit produced by *bhara-nyāsa* explicitly one’s puruṣārtha. The present exposition notes the differing explanations but accepts that there is no conflict between asking for protection and renouncing selfish attachment to a fruit. To pray “Be my Protector” does not mean “Give me an independently possessed pleasure for my ego.” It means: “Let the natural state of my soul—freedom from bondage and service to You—be realized through Your protection.”
+
+The final fruit of *bhara-nyāsa* is service to the Lord of Śrī. The removal of all defects and of the association with prakṛti is valuable precisely because it makes uninterrupted divine service possible. Just as cleansing the body benefits the embodied person, and just as adorning beloved family members can give joy to the head of the household, the purification and flourishing of the Lord’s dependent self gives delight to the Lord whose possession it is. Thus the attainment sought in surrender is not an egoistic acquisition but *kaiṅkarya*.
+
+For this reason the surrenderer may resolve: “Because my natural and proper service to Bhagavān will become possible, and because that service is my true fulfillment, I perform *bhara-nyāsa* in Him.” Such a resolve does not contradict the teaching that selfish craving for a separate fruit is contrary to surrender.
+
+The Lakṣmī-tantra accordingly defines choosing the Protector in a general form rather than restricting it to one lower desire. The meaning is that the soul makes known its intention to be protected by Him. This request is applicable to all legitimate ends in their respective contexts, but for the mumukṣu its proper culmination is liberation and service.
+
+Having explained each limb and its purpose, the text now insists that **all five must be present together at the time of self-surrender**. They are not optional alternatives. Each performs a distinct function: favorable resolve and abandonment of the unfavorable avert the danger of divine displeasure; kārpaṇya removes competing means and manifests compassion; great confidence makes the act of surrender firm; choosing the Lord as Protector explicitly directs oneself to His saving guardianship. Therefore the five are inseparable natural constituents of *ātma-nikṣepa*.
+
+The Lakṣmī-tantra phrase “nyāsa accompanied by five limbs” is accordingly interpreted to mean that these five are inseparable from the principal self-deposit. The point is not that one may choose any one of them. Their conjunction is required.
+
+**Trijaṭā’s instruction as an illustration of all the limbs**
+
+To show this concretely, the text turns to the *Rāmāyaṇa*, the great śāstra of surrender, and especially to Trijaṭā’s instruction to the rākṣasī women in the Aśoka grove. Since Trijaṭā, the daughter of the sāttvika Vibhīṣaṇa, was herself of sāttvika disposition, she understood the path of refuge. After seeing in a dream the destruction of Rāvaṇa and the rākṣasas, the victory of Rāma, Vibhīṣaṇa’s kingship over Laṅkā, and Sītā’s reunion with Rāma, she admonished the women who had been frightening and tormenting Sītā.
+
+First she said:
+
+> **Sanskrit mūlam**  
+> तदलं क्रूरवाक्यैर्वः …
+>
+> **Translation:** Enough of these cruel words of yours.
+
+This expresses *prātikūlya-varjana*, abandonment of conduct contrary to the one in whom refuge is sought.
+
+She then said:
+
+> **[Restored Sanskrit mūlam]**  
+> सान्त्वमेवाभिधीयताम् ।
+>
+> **Translation:** Let only gentle, conciliatory words now be spoken.
+
+This indicates *ānukūlya-saṅkalpa*. Although the verse explicitly mentions speech, ordinary truthful speech arises from the corresponding intention of the mind. As the śruti says in substance, “What one resolves in mind, that one speaks; what one speaks, that one performs.” Hence the favorable intention is implicitly present. In a sincere person mind, speech, and action agree; divergence among the three is the mark of duplicity.
+
+Trijaṭā further tells them that terrible danger from Rāghava has come upon the rākṣasas. Their recognition that they have no power to escape this danger and no other refuge indicates *ākiñcanya*; from the recollection of that helpless condition arises the humility and loss of pride that constitute *kārpaṇya*.
+
+Next comes the basis of great confidence:
+
+> **Sanskrit mūlam**  
+> प्रणिपातप्रसन्ना हि मैथिली जनकात्मजा ।
+>
+> **Translation:** The Maithilī, the daughter of Janaka, is indeed pleased by prostration and surrender.
+
+And:
+
+> **[Restored Sanskrit mūlam]**  
+> अलमेषा परित्रातुं राक्षस्यो महतो भयात् ।
+>
+> **Translation:** This Lady is fully capable of saving you, O rākṣasīs, from the great danger.
+
+Hanumān later recounts the same sense:
+
+> **[Restored Sanskrit mūlam]**  
+> अलमेषा परित्रातुं राघवाद्राक्षसीगणम् ।
+>
+> **Translation:** She is capable of protecting the band of rākṣasī women even from Rāghava’s wrath.
+
+The “great danger” is the punishment that must follow from Rāma, the righteous chastiser of the wicked. Yet Sītā, whose very disposition is graciousness, can by her exceptional tenderness turn aside even that wrath. Hence there is full confidence in her ability to protect. This episode also illustrates the Śrī Vaiṣṇava teaching that Śrī has both mediating (*puruṣakāra*) and salvific relevance in relation to the Lord.
+
+The women are then urged to request her protection:
+
+> **[Restored Sanskrit mūlam]**  
+> अभियाचाम वैदेहीम् एतद्धि मम रोचते ।  
+> भर्त्सितामपि याचध्वं राक्षस्यः किं विवक्षया ॥
+>
+> **Translation:** Let us earnestly supplicate Vaidehī; this indeed is what seems best to me. Though you have previously threatened her, still ask her, O rākṣasīs—what else is there to deliberate about?
+
+This is *goptṛtva-varaṇa*: the actual seeking of her protection. The passage is especially powerful because it says they should ask even though they have already offended her severely. Thus the teacher does not first demand that the disciple have a spotless previous record; what matters is the presence of the required limbs at the time of surrender.
+
+Sītā’s later conduct confirms the principle. When Hanumān, after Rāvaṇa’s death, wished to kill the rākṣasī women who had tormented her, she replied:
+
+> **Sanskrit mūlam**  
+> पापानां वा शुभानां वा वधार्हाणां प्लवङ्गम ।  
+> कार्यं करुणमार्येण न कश्चिन्नापराध्यति ॥
+>
+> **Translation:** O monkey-hero, whether toward the sinful or the good, even toward those who deserve punishment, a noble person should show compassion; there is no one who has never committed an offense.
+
+Thus Trijaṭā could rightly possess complete confidence that Sītā would protect even offenders who sincerely sought her refuge.
+
+Finally, the principal *ātma-nikṣepa* itself is indicated by the expression “pleased by *praṇipāta*.” The literal prostration is the bodily expression of a deeper self-surrender. This is the same reality called *nyāsa*, *bhara-nyāsa*, and *ātma-nikṣepa*, and it is conveyed by the *namaḥ* of the sacred mantra. The Mahābhārata likewise describes Draupadī and the others bowing to Janārdana as an act of taking refuge.
+
+Accordingly, all five auxiliaries together with the principal act are present, either expressly or by implication, in Trijaṭā’s teaching. This confirms the śāstric principle that nyāsa is accompanied by five limbs.
+
+The episode also shows why surrender is to be learned from a teacher. Trijaṭā teaches it to the rākṣasī women. The principal requirement in the disciple is the presence of the surrendering dispositions; prior fault does not disqualify one when genuine refuge is sought, for the Lord has promised release from all sins.
+
+Further, a teacher may include others within an act of surrender undertaken on their behalf, provided the relevant opposition is absent. Trijaṭā herself performs and teaches the sāttvika orientation; the other women are protected insofar as they cease the hostile conduct and come under the shelter she indicates. The text proceeds to explain this representative or ācārya-mediated aspect more fully in the subsequent discussion.
+
+Sītā, because of the unsurpassed tenderness she bears toward those who seek her, forgives their offenses and loves them as a cow loves its calf. The expression “affectionate even toward enemies” is meant in precisely this sense. Thus, after accepting the refuge taught through Trijaṭā, Sītā graciously assures the rākṣasī women:
+
+> **[Restored Sanskrit mūlam]**  
+> ततः सा ह्रीमती बाला भर्तुर्विजयहर्षिता ।  
+> अवोचत् … भवामि शरणं हि वः ॥
+>
+> **Translation:** Then that modest young Lady, rejoicing in her husband’s victory, said … “I shall indeed be your refuge.”
+
+The sense is that, pleased by the prospect of Rāma’s victory and accepting the disposition of surrender already expressed through Trijaṭā, she casts her merciful glance upon the women and promises to become their protector. The wording in the *Rāmāyaṇa* is distributed across the narrative rather than repeated identically in one place; the commentator notes that poets often avoid exact repetition by narrating an event in one location and reporting it again elsewhere in summary form.
+
+One might hesitate: Sītā is a woman in captivity, naturally modest and apparently powerless; can she truly say that she is the refuge of the rākṣasī women? The tradition answers that no such doubt is justified. Śrī is not merely an intercessor incapable of protection; she too has saving significance inseparably connected with the Lord. Śrī Parāśara Bhaṭṭar expresses this forcefully in a verse whose sense is:
+
+> **[Restored Sanskrit mūlam; cited from a stotra of Parāśara Bhaṭṭar]**  
+> मातर्मैथिलि … त्वयि तथैव … अपराधाः ।  
+> त्वया रक्षन्त्या पवनसुततो … रामस्य गोष्ठी कृता लघुतरा ॥
+>
+> **Translation:** O Mother Maithilī! By your protecting even those rākṣasī women whose offenses against you were still fresh, from the wrath of the son of the Wind, you displayed such surpassing mercy that the assembly of Rāma itself appeared less extraordinary by comparison.
+
+The contrast is then explained. Rāma protected the crow-demon after some punishment and he protected Vibhīṣaṇa after public deliberation in the assembly. Sītā, by contrast, protected the very women who had just been tormenting her, although they had not individually performed a fully articulated surrender and although Hanumān had asked permission to kill them. By Trijaṭā’s surrender and by their cessation of hostility, they came under her compassion. Hence her merciful greatness is extolled.
+
+The closing prayer in the cited stotra asks that the same spontaneous forbearance which bore with great offenses make us happy and secure. The point is not to diminish Rāma but to praise the special form in which Śrī’s compassionate mediation appears.
+
+**Inclusion of dependents in another’s surrender**
+
+The text now states an important rule: those specifically included within a person’s surrender may also become beneficiaries of that surrender. Thus, in Trijaṭā’s act of entrusting herself and her own people, the rākṣasī women associated with her by birth and mutual connection were included when she regarded them as “our own.” Because she taught them to cease hostility and they complied at that time, her surrender for herself and for them became a ground for their safety. Their escape from Hanumān’s intended punishment and from fear of Rāma is taken as the fruit.
+
+This does **not** mean that merely being remotely related to some holy person automatically grants liberation. The act must be an *ātma-ātmīya-bhara-samarpaṇa*—an entrustment of oneself together with those who are consciously treated as one’s dependents or one’s own. The commentator’s wording suggests a concrete relation such as bodily kinship, household dependence, or the guru-disciple relation, accompanied by intentional inclusion.
+
+Some may argue that since great teachers of the past performed surrender for the Śrī Vaiṣṇava community, later persons need never themselves surrender. The text rejects this conclusion. If one were to reason that way, one could equally say that because Nāthamuni, Yāmunācārya, or Rāmānuja performed holy acts, all later personal practice is unnecessary. The fruit of one person’s act does not simply migrate indiscriminately to every later person. A disciple can benefit from an ācārya’s surrender where the disciple is intentionally included and where the disciple does not stand in contradiction to the ācārya’s instruction. Because there can be uncertainty about whether a remote ancestor actually included us in this manner, the safe and discriminating course is to approach surrender through one’s own teacher.
+
+The episode of Vibhīṣaṇa supplies another illustration. The four rākṣasas who came with him were included in the refuge he sought. His surrender became operative for them because they abandoned Rāvaṇa together with him, followed him, and placed their dependence upon him as their leader and teacher.
+
+Before leaving Laṅkā, Vibhīṣaṇa repeatedly advised Rāvaṇa to abandon what was opposed to the Lord. Among his words were:
+
+> **Sanskrit mūlam**  
+> प्रदीयतां दाशरथाय मैथिली ।
+>
+> **Translation:** Let Maithilī be given back to the son of Daśaratha.
+
+And in another passage he urged that Sītā be restored to Rāma so that Laṅkā might live free of grief. These counsels display *ānukūlya-saṅkalpa*: even toward his sinful brother he sought the course that would be favorable to the Lord and truly beneficial to Rāvaṇa.
+
+Vibhīṣaṇa also explicitly identified the forms of conduct that were destroying his brother:
+
+> **[Restored Sanskrit mūlam]**  
+> परस्वानां च हरणं परदाराभिमर्शनम् ।  
+> सुहृदामतिशङ्का च त्रयो दोषाः क्षयावहाः ॥  
+> महर्षीणां वधो घोरो देवतानां च विग्रहः ।  
+> अभिमानश्च कोपश्च वैरित्वं प्रतिकूलता ॥
+>
+> **Translation:** Seizing another’s property, violating another’s wife, and excessive suspicion of friends—these three faults bring ruin. The terrible slaughter of great seers, hostility toward the gods, pride, anger, enmity, and opposition to what is good—these are destructive faults.
+
+Thus Vibhīṣaṇa’s favorable resolve was not sentimental indulgence. He first tried strenuously to save Rāvaṇa by counsel. But when Rāvaṇa, driven by karma and rajas, rejected beneficial advice as though wholesome milk were bitter medicine, publicly insulted him and dismissed him from the assembly, continued association became itself contrary to dharma.
+
+Rāvaṇa rebuked him harshly and in substance said that any other person who spoke so would already have been killed, and he cursed him as a disgrace to the family. After such contempt, Vibhīṣaṇa concluded that further instruction would serve no purpose and that neither his own stay in Laṅkā nor attachment to property, wife, children, servants, or wealth there could be maintained consistently with surrender. Hence he resolved to abandon all that was opposed to the Lord.
+
+The source cites Vibhīṣaṇa’s own declarations of renunciation:
+
+> **[Restored Sanskrit mūlam]**  
+> त्यक्त्वा पुत्रांश्च दारांश्च …
+>
+> **Translation:** Having abandoned sons and wife …
+
+and:
+
+> **[Restored Sanskrit mūlam]**  
+> परित्यक्ताः मया लङ्का मित्राणि च धनानि च ।
+>
+> **Translation:** Laṅkā, friends, and wealth have been abandoned by me.
+
+This does not teach irresponsibility toward family. The commentator’s point is that when those ties become inseparably bound to active opposition to the Lord, attachment to them cannot override the duty of surrender. Vibhīṣaṇa had first exhausted the duty of fraternal counsel; only after being rejected did he depart.
+
+His four companions likewise abandoned their previous side and followed him. The *Rāmāyaṇa* says:
+
+> **[Restored Sanskrit mūlam]**  
+> स तु रामस्य धर्मात्मा निपपात विभीषणः ।  
+> पादयोः शरणान्वेषी चतुर्भिः सह राक्षसैः ॥
+>
+> **Translation:** That righteous Vibhīṣaṇa fell at Rāma’s feet, seeking refuge, together with four rākṣasas.
+
+Their remaining with him in this act shows why they are regarded as included in his surrender.
+
+**The five limbs in Vibhīṣaṇa’s surrender**
+
+The well-known episode in which Rāma grants refuge to Vibhīṣaṇa contains the same limbs found in Trijaṭā’s instruction. Rāma finally declares:
+
+> **Sanskrit mūlam**  
+> सकृदेव प्रपन्नाय तवास्मीति च याचते ।  
+> अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ॥
+>
+> **Translation:** To one who has sought refuge even once and entreats, “I am yours,” I grant fearlessness from all beings. This is My vow.
+
+The commentator now shows the limbs one by one.
+
+**Ānukūlya-saṅkalpa.** Even while Rāvaṇa was fixed in hostile conduct, Vibhīṣaṇa repeatedly urged the course favorable to Rāma: restore Sītā, live in peace, abandon the destructive policy. That effort itself shows a favorable resolve. If he was compassionate and well-disposed even toward a sinner opposed to Bhagavān, it follows all the more that he was favorable toward other beings.
+
+A general definition is recalled: *ānukūlya* is benevolent conduct toward all beings. Such universal goodwill flows from the awareness that all beings belong to the Lord.
+
+**Prātikūlya-varjana.** When Rāvaṇa rejected every wholesome counsel, abused him, and remained committed to offense, Vibhīṣaṇa renounced the hostile side itself. He abandoned Laṅkā, its wealth, associates, and attachments rather than remain complicit in what opposed the Lord. This is the practical form of abandoning the unfavorable.
+
+**Kārpaṇya.** Vibhīṣaṇa approaches with the recognition that he has nowhere else to go. He identifies himself plainly:
+
+> **Sanskrit mūlam**  
+> रावणो नाम दुर्वृत्तो राक्षसो राक्षसेश्वरः ।  
+> तस्याहमनुजो भ्राता विभीषण इति श्रुतः ॥
+>
+> **Translation:** There is the wicked rākṣasa Rāvaṇa, lord of the rākṣasas. I am known as Vibhīṣaṇa, his younger brother.
+
+And after reaching Rāma he says in substance:
+
+> **[Restored Sanskrit mūlam]**  
+> अनुजो रावणस्याहं तेन चास्म्यवमानितः ।  
+> भवन्तं सर्वभूतानां शरण्यं शरणं गतः ॥
+>
+> **Translation:** I am Rāvaṇa’s younger brother and have been dishonored by him. I have come for refuge to you, who are the refuge of all beings.
+
+By stating his association with Rāvaṇa, his rejection by him, and his lack of any other support, Vibhīṣaṇa manifests both ananyagati-tva and the humble loss of pride that constitutes kārpaṇya. The tradition further notes his urgency, his anguished voice, and his cry for swift presentation to Rāma as additional marks of that helplessness.
+
+**Mahā-viśvāsa.** He comes without fear because he knows Rāma to be the refuge of all worlds:
+
+> **[Restored Sanskrit mūlam]**  
+> सर्वलोकशरण्याय राघवाय महात्मने ।
+>
+> **Translation:** To Rāghava, the great-souled refuge of all the worlds …
+
+The *Rāmāyaṇa* also calls him *mahāprājña*, greatly wise. His exceptional discernment is itself the reason for his confidence: knowing Rāma’s vow, Rāma’s lineage, and Rāma’s greatness, he has no doubt that genuine refuge will be accepted. He therefore comes rapidly and directly to the place where Rāma and Lakṣmaṇa are present.
+
+The text continues from here to identify the remaining limb, *goptṛtva-varaṇa*, and the principal self-deposit in the same episode.
+
+**Goptṛtva-varaṇa and Ātma-nikṣepa in Vibhīṣaṇa's Surrender**
+
+The expression denoting the choosing of the means (*upāya-varaṇa*) itself also implies *goptṛtva-varaṇa*, the deliberate choosing of the Lord as protector. Vibhīṣaṇa says:
+
+> **Sanskrit mūlam**  
+> सर्वलोकशरण्याय राघवाय महात्मने ।  
+> निवेदयत मां क्षिप्रं विभीषणमुपस्थितम् ॥
+>
+> **Translation:** Present me quickly—Vibhīṣaṇa, who has come here—to the great-souled Rāghava, the refuge of all the worlds.
+
+Although the request “be my protector” is not separately stated in direct words, it is already contained in the choosing of refuge. When the text says that Vibhīṣaṇa “went to Rāghava as refuge,” the choosing of the protector is included in that very act. *Śaraṇa* and *goptṛ* function here with the same practical import: when one approaches the one who is capable of protecting all and deliberately chooses him as the sole means, that very act necessarily turns into a request for protection. One who has abandoned every alternative means and places the burden of his protection upon Śriyahpati thereby chooses Him as protector. Thus *goptṛtva-varaṇa* is not something different from the taking of Him as the means.
+
+The same episode also teaches the principal act, *ātma-nikṣepa*, self-deposit. The words *nivēdayata māṃ kṣipram*—“present me quickly”—do more than ask that information about Vibhīṣaṇa be conveyed. Vibhīṣaṇa asks Hanumān and the others, who stand between him and Rāma, to place him at Rāma’s feet. He approaches without treating Rāma as an enemy, with the great confidence that Rāma is his protector and friend, and asks the mediators to effect his offering.
+
+The Lakṣmī-tantra defines this terminology:
+
+> **Sanskrit mūlam**  
+> निक्षेपापरपर्यायो न्यासः पञ्चाङ्गसंयुतः ।  
+> संन्यासस्त्याग इत्युक्तः शरणागतिरित्यपि ॥
+>
+> **Translation:** *Nyāsa*, another name for *nikṣepa* (depositing oneself), is accompanied by five limbs. It is also called *saṃnyāsa*, *tyāga*, and *śaraṇāgati*.
+
+Accordingly, when Vibhīṣaṇa says that he has “gone to Rāghava as refuge,” *ātma-nikṣepa* is already suggested. It is shown in a second way by *nivēdayata māṃ kṣipram*: “Offer me quickly to that Rāma.” The dative sense—“for Rāma”—shows that this self exists for Him, is His possession, and is offered to Him together with the burden of its protection.
+
+The commentary compares this with the sacrificial formula whose reading in the scan is partly damaged:
+
+> **[Reading partly restored from the scan] Sanskrit mūlam**  
+> वसुरण्यो विभूरसि …
+>
+> **Translation:** You are the all-pervading Lord …
+
+The point is the mode of an offering: the self is not merely reported to God but is placed at His disposal. The use of mediators is also appropriate. Entrusting the burden of the self through those who are intimate servants of the Lord is an easy and scripturally approved mode; hence the sage uses the word *nivēdayata*.
+
+Could *nivēdayata* mean only “inform Him that I am here”? The commentary rejects that as too weak for the context. Mere information would not explain why the request occurs within a surrender episode, nor why Vibhīṣaṇa places such urgency and trust in the intermediaries. It must be fruitful for him as an act of surrender. Moreover, he did not arrive secretly. He came visibly and spoke loudly enough for Rāma and Lakṣmaṇa themselves to hear. Thus mere notification would be redundant.
+
+The scriptural usage of *nivedana* also supports the stronger meaning of self-offering:
+
+> **Sanskrit mūlam**  
+> सख्यमात्मनिवेदनम् ।
+>
+> **Translation:** Friendship and the offering of oneself.
+
+and:
+
+> **[Restored Sanskrit mūlam]**  
+> किङ्करोऽस्मीति चात्मानं देवायैव निवेदयेत् ॥
+>
+> **Translation:** One should offer oneself to the Lord with the thought, “I am Your servant.”
+
+The Ācārya is said to have explained these matters extensively in the *Abhaya-pradāna-sāra*.
+
+Thus, in the surrender episodes of Trijaṭā and Vibhīṣaṇa, the five limbs and the principal act are all demonstrable. The text now says that the same structure can also be seen in ordinary worldly deposits.
+
+**A Worldly Deposit as an Illustration of the Limbs of Prapatti**
+
+Suppose a person possesses a valuable object that he is unable to protect. Fearing that someone may steal it, he deposits it with a person capable of guarding it. Even in this ordinary act, the structure of surrender can be seen, sometimes explicitly and sometimes implicitly.
+
+First, the depositor has a favorable intention toward the protector; this illustrates *ānukūlya-saṅkalpa*. He abandons an attitude contrary to that protector; this illustrates *prātikūlya-varjana*. He believes, “If I ask him, he is able to protect this and he will protect it”; this illustrates *mahā-viśvāsa*. He recognizes, “I myself am unable to protect it”; this is *kārpaṇya*. He requests, “You must protect it”; this is *goptṛtva-varaṇa*. He then actually places the object in the protector’s possession; this is analogous to *ātma-nikṣepa*.
+
+After depositing it, he no longer regards the burden of guarding it as his own. He gives up fear, lies down with his hand upon his chest, and sleeps in confidence. This shows the freedom from burden, freedom from fear, and the sense of having done what had to be done that follow a completed surrender.
+
+The commentary cites the *Nyāsa-daśaka* at this point. **[The exact quoted words are too damaged in this scan for a responsible restoration, so they are not silently reconstructed here.]**
+
+Therefore, even the common act of depositing property shows the five limbs together with the principal deposit. Since the Dvaya-mantra is the mantra of surrender, these same constituents are to be contemplated within it as well.
+
+**How the Limbs Are Contemplated in the Dvaya-mantra**
+
+The Dvaya reveals the inner meaning of the surrender that is being performed. The text therefore asks how these limbs are to be contemplated in that mantra. Before identifying the specific words, it states five doubts that can obstruct *mahā-viśvāsa*, great confidence.
+
+The five doubts are these:
+
+1. The Lord is omniscient and omnipotent. Since He knows all the countless offenses of the soul and possesses the power to punish them, how can He become accessible to such an offender?
+2. He gives results according to karma. How can He give an immeasurable result such as mokṣa to one burdened with innumerable offenses?
+3. He is completely fulfilled and needs no benefit from anyone. How could such a Lord be brought to grant an immense result merely by the very small act of prapatti?
+4. Unlike lesser deities, who may rashly grant boons very quickly, the Supreme Lord acts with perfect discernment. How then can He grant mokṣa immediately, without delay, simply because surrender has been performed?
+5. He has neither equal nor superior, and His greatness is immeasurable. How can such an exalted Lord disregard gradations among creatures and bestow the supreme result upon lowly and limited beings?
+
+The fourth doubt is illustrated by Brahmā, Rudra, Indra, and others, who have sometimes granted boons rapidly to persons lacking discrimination, such as destructive asuras, thereby bringing trouble upon the world and upon themselves. The Supreme Lord does not act through such lack of discrimination. Hence one may wonder whether He can truly promise immediate liberation to one who has performed surrender.
+
+The fifth doubt arises from the Upaniṣadic declaration:
+
+> **Sanskrit mūlam**  
+> न तत्समश्चाभ्यधिकश्च दृश्यते ।
+>
+> **Translation:** No one equal to Him, nor greater than Him, is seen.
+
+If He is so infinitely superior, how can He bestow His supreme state upon finite and lowly souls without examining their relative rank?
+
+These five doubts are removed by understanding five corresponding excellences connected with the Lord: the special *puruṣakāra*, the special relationship, the special qualities, the special divine activity, and the special purpose. These are useful both for understanding Him as the means and as the goal.
+
+**The Five Excellences That Remove the Five Doubts**
+
+**1. Puruṣakāra-viśeṣa — the special mediatrix**
+
+The special *puruṣakāra* is Śrī Mahālakṣmī. *Puruṣakāra* means the person who brings the one seeking refuge into union with the one who is sought as refuge. Because of her incomparable dearness to the Lord, her nature made entirely of grace, and her absence of punitive disposition toward those who seek refuge, she is especially suited to the Lord’s role as saving means. Her bliss, beauty, and other excellences also belong to the fullness of the final experience of Him.
+
+The commentary recalls a statement of Śrī Parāśara Bhaṭṭar:
+
+> **[Quoted fragment; scan incomplete] Sanskrit mūlam**  
+> नेतृत्वं नित्ययोगम् …
+>
+> **Translation:** [Her] mediating leadership and eternal union …
+
+Here *netṛtva* points to her *puruṣakāra* function, while the eternal union of Śrī and Nārāyaṇa grounds that function in the word *Śrīmat*.
+
+**2. Sambandha-viśeṣa — the special relationship**
+
+The special relationship is the Lord’s relation of mastership toward the soul. Because the surrendered soul is His dependent servant, it belongs to the Master to guide it by the proper path and bring it to a good end. This makes the relationship useful to His status as the saving means. In the state of attainment, the service rendered by the servant is itself pleasing to the Master; therefore the same relationship is also relevant to Him as the goal.
+
+This is contained in the word *Nārāyaṇa*: He is the ground and indwelling support of the aggregate denoted by *nara*, and those beings belong to Him.
+
+**3. Guṇa-viśeṣa — the special qualities**
+
+The qualities useful to Him as the means include lordship, condescension (*sauśīlya*), tender affection (*vātsalya*), accessibility (*saulabhya*), and the like. The qualities useful to Him as the goal include beauty, grace, charm, and other qualities that make His experience supremely delightful.
+
+The commentary quotes:
+
+> **Sanskrit mūlam**  
+> चन्द्रकान्ताननं राममतिव प्रियदर्शनम् ।  
+> रूपौदार्यगुणैः पुंसां दृष्टिचित्तापहारिणम् ॥
+>
+> **Translation:** Rāma, whose face is lovely like the moon and who is exceedingly delightful to behold, steals the eyes and hearts of people by His beauty, generosity, and virtues.
+
+Śrī Parāśara Bhaṭṭar is also cited as describing Him as possessed of unsurpassed qualities.
+
+**4. Vyāpāra-viśeṣa — the special divine activity**
+
+The Lord’s special activity is His unfailing resolve. The Rāmāyaṇa declares:
+
+> **Sanskrit mūlam**  
+> मित्रभावेन सम्प्राप्तं न त्यजेयं कथंचन ।
+>
+> **Translation:** I shall never abandon one who has approached Me in the attitude of friendship.
+
+and:
+
+> **Sanskrit mūlam**  
+> सकृदेव प्रपन्नाय तवास्मीति च याचते ।  
+> अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ॥
+>
+> **Translation:** To one who has sought refuge even once and asks, “I am Yours,” I grant fearlessness from all beings. This is My vow.
+
+Alternatively, His activity may be understood more broadly as His giving bodies and faculties, illuminating beings by scripture, and arranging all that enables them to turn toward Him. The Ācārya nevertheless emphasizes the divine resolve as the decisive point here.
+
+**5. Prayojana-viśeṣa — the special purpose**
+
+The Lord regards the fulfillment of the wishes of those who seek Him as His own principal purpose. This is useful to understanding Him as the means. In the attained state, the devotee’s service is itself His delight; therefore He is also the one for whose purpose the liberated soul exists.
+
+These five—puruṣakāra, relationship, qualities, activity, and purpose—are all contained, in compressed form, in the words *Śrīmat* and *Nārāyaṇa* of the Dvaya.
+
+**Ānukūlya and Prātikūlya in “Śrīman Nārāyaṇa”**
+
+The word *Śrīmat* brings to mind the Lord together with Śrī, whose mediating role is required by one who seeks release from the divine displeasure produced by beginningless offenses. If such a person had no resolve to act favorably toward the Lord and no resolve to abandon what displeases Him, the appeal to Śrī’s mediation would itself be incoherent. Thus *ānukūlya-saṅkalpa* and *prātikūlya-varjana* are implied by *Śrīmat*.
+
+The word *Nārāyaṇa* reveals the Lord as the inner ruler and absolute Master of all. Once the soul knows itself as His possession, it is fitting that it resolve to behave according to what pleases Him and cease from what He does not approve. Hence the same two limbs are also implied by *Nārāyaṇa*. They are not stated by a separate explicit word, but they arise from the meaning of these names.
+
+The text now explains the particular feature belonging to each of the five factors and how each feature removes one of the five doubts.
+
+**The special force of Lakṣmī’s puruṣakāra**
+
+The special feature of the *puruṣakāra* is that the Lord cannot reject her intercession. Because of the unsurpassed love between Śrī and the Lord, her words cannot be disregarded. The commentary invokes the idea celebrated by Bhaṭṭar: even when the soul is a very great offender, the Mother intercedes so that punishment is withheld and the offense is forgiven. **[A Sanskrit sentence from this citation is damaged in the scan; its exact wording is not silently reconstructed.]**
+
+**The special force of the relationship**
+
+The second feature is that the Lord cannot simply cast away what belongs to Him. Even if the soul turns elsewhere and thereby becomes fit for divine displeasure, it remains His possession and an inseparable attribute of Him in the body–indweller relationship.
+
+Lakṣmaṇa says:
+
+> **Sanskrit mūlam**  
+> न च सीता त्वया हीना न चाहमपि राघव ।  
+> मुहूर्तमपि जीवावो जलान्मत्स्याविवोद्धृतौ ॥
+>
+> **Translation:** O Rāghava, neither Sītā without You nor I without You can live even for a moment, any more than fish drawn out of water.
+
+The master–servant relationship therefore does not cease. Although the Lord normally gives results according to karma, He can take the surrender as the occasion and, as a compassionate father gives the son his hereditary share, grant the immeasurable result that belongs to one who is His.
+
+**The special force of His unconditional qualities**
+
+The third feature is the unconditional character of His compassion and allied qualities. Because those qualities are not dependent upon receiving a benefit from the soul, the small act of surrender can become the occasion for His granting the immense result of mokṣa. His generosity, accessibility, gracious condescension, and tender affection make the surrendered act appear to Him as a great service, though in itself it is very small.
+
+**The special force of His independent resolve**
+
+The fourth feature is that His saving resolve needs no external assistant. Once the true resolve has arisen, no obstacle can defeat it. If anything stands in the way, He can overcome it. Hence His granting the desired result does not require the kind of rashness seen in lesser deities; it rests upon omnipotent and infallible sovereignty.
+
+**The special force of His making the devotee’s good His own**
+
+The fifth feature is that He treats the welfare of those who seek Him as His own purpose. He therefore does not measure their caste, family, greatness, deficiency, or other gradations before granting the supreme result. Their attainment is, as it were, His own attainment.
+
+**How the Five Doubts Are Removed One by One**
+
+**First doubt: “He knows my offenses and has power to punish me”**
+
+Because of Śrī’s irresistible mediation, the omniscient and omnipotent Lord becomes approachable even to one with innumerable offenses. In the case of those who have taken refuge, He behaves as though He does not know the offenses that would otherwise obstruct approach.
+
+The commentary recalls the divine quality expressed in such statements as:
+
+> **Sanskrit mūlam**  
+> न स्मरत्यपकाराणां शतमप्यात्मवत्तया ।  
+> कथंचिदुपकारेण कृतेनैकेन तुष्यति ॥
+>
+> **Translation:** He does not remember even a hundred offenses, because He regards the person as His own; but He becomes pleased by even one service somehow performed.
+
+Thus the very omniscience that knows the offense also knows that the person has become a devotee through surrender; the very omnipotence that could punish can remove the offenses. Joined with Śrī, the Lord accepts the one whom she has undertaken to reconcile.
+
+**Second doubt: “He gives only according to karma; how can He grant an immeasurable result?”**
+
+It is true that the Lord generally distributes results in accordance with karma. But in the case of a surrendered soul, prapatti becomes the accepted occasion for another operation of His grace. Previous hostile karmas are destroyed and later karmas no longer adhere in the same way. Above all, the eternal relationship of Master and servant has never ceased. As a compassionate father gives to his son the share that belongs to him, the Lord can grant the immeasurable fruit of mokṣa.
+
+The commentary repeatedly stresses that prapatti is only a *vyāja*, an accepted pretext or occasion. Just as in worldly life even a grave offender may be pardoned when he falls before the ruler and begs forgiveness, the tiny act is not proportionate payment for the immense result; it is the graciously accepted occasion for the Lord’s own saving action.
+
+**Third doubt: “The fulfilled Lord needs nothing; how can a tiny act move Him?”**
+
+The Lord is indeed one in whom every desire is already fulfilled. He needs no benefit from another. Yet precisely because He is a gracious sovereign, He allows Himself to be won by even the smallest loving act and treats it as though it were a great service rendered to Him. He then, in gratitude, grants the devotee’s desired good.
+
+The Bhagavad-gītā says:
+
+> **Sanskrit mūlam**  
+> पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति ।  
+> तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः ॥
+>
+> **Translation:** Whoever offers Me with devotion a leaf, a flower, a fruit, or water—that devotional offering of the pure-hearted person I accept.
+
+Sudāmā’s small handful of flattened rice likewise bound the Lord through love. The Lord even calls His devotees “generous”:
+
+> **Sanskrit mūlam**  
+> उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम् ।
+>
+> **Translation:** All these are indeed noble; but the knower is My very self—such is My judgment.
+
+The tradition also recalls Kṛṣṇa’s remembrance of Draupadī’s cry:
+
+> **[Restored Sanskrit mūlam]**  
+> गोविन्देति यदाक्रन्दत् कृष्णा मां दूरवासिनम् ।  
+> ऋणं प्रवृद्धमिव मे हृदयान्नापसर्पति ॥
+>
+> **Translation:** When Kṛṣṇā cried “Govinda!” to Me while I was far away, that debt, grown great, does not depart from My heart.
+
+He regards the devotee’s small act as a debt upon Himself.
+
+The same gratitude is shown in Rāma’s recollection of Bharata:
+
+> **[Restored Sanskrit mūlam from the damaged scan]**  
+> मां निवर्तयितुं योऽसौ चित्रकूटमुपागतः ।  
+> शिरसा याचितो यस्य वचनं न कृतं मया ॥
+>
+> **Translation:** He who came to Citrakūṭa to turn Me back pleaded with Me with bowed head, yet I did not carry out his request.
+
+Rāma remembers Bharata’s surrender with pain and a sense of obligation. In this way the Lord, though needing nothing, becomes “bound” by the slight act of one who has taken refuge.
+
+Vibhīṣaṇa too approached before Rāma had even crossed the ocean. After the war, when Rāvaṇa and the chief rākṣasas had been destroyed, the Rāmāyaṇa says:
+
+> **[Restored Sanskrit mūlam]**  
+> अभिषिच्य च लङ्कायां राक्षसेन्द्रं विभीषणम् ।  
+> कृतकृत्यस्तदा रामो विज्वरः प्रमुमोद ह ॥
+>
+> **Translation:** Having installed Vibhīṣaṇa in Laṅkā as lord of the rākṣasas, Rāma then considered His task accomplished; freed from anxiety, He rejoiced greatly.
+
+The Lord thus treats fulfillment of the surrendered devotee’s wish as the completion of His own task.
+
+**Fourth doubt: “He is not rash like lesser deities; how can He give the result quickly?”**
+
+The Supreme Lord does not grant boons through the undiscriminating haste sometimes seen in lesser deities. In practices such as sacrifice, worship, and prolonged yoga, He allows the result to arise in accordance with the discipline and the exhaustion of relevant karma. But the case of a person who has no other refuge and performs prapatti with *mahā-viśvāsa* and *kārpaṇya* is different. In such a case His own resolve is that the desired result shall be given at the proper time—if immediate visible relief is sought, then immediately; if mokṣa is sought, then at the end of the present body. Thus the quickness follows from His resolve, not from lack of discrimination.
+
+The commentary cites the crow and Vibhīṣaṇa as illustrations. Their request was answered as soon as the Lord accepted their surrender. In Vibhīṣaṇa’s case, even before the ocean had been crossed, before the war had begun, and before Rāvaṇa had been killed, Rāma ordered his royal consecration:
+
+> **[Restored Sanskrit mūlam from the scan]**  
+> समुद्राज्जलमानय ।  
+> तेन चेमं महाप्राज्ञमभिषिञ्च विभीषणम् ।  
+> राजानं रक्षसां क्षिप्रं प्रसन्ने मयि मानद ॥
+>
+> **Translation:** Bring water from the ocean. With it consecrate this greatly wise Vibhīṣaṇa quickly as king of the rākṣasas, now that I am pleased with him.
+
+The word “quickly” is significant: once the Lord’s resolve has been formed, it requires no auxiliary cause and cannot be frustrated.
+
+**Fifth doubt: “How can the incomparable Lord ignore gradation among lowly souls?”**
+
+Precisely because the Lord is independent and possessed of compassion, tender affection, and the other saving qualities, He makes the desired good of those who seek Him His own purpose. He therefore does not withhold His grace merely because they are infinitely lower than He.
+
+Two worldly illustrations are given. At the close of Rāma’s incarnation, when He entered the Sarayū, the people of Kosala and even animals and birds who followed Him were led, without discriminating among them by worldly rank, to the blessed realm called Sāntānika. Likewise, a prosperous father may give milk to a pet parrot along with his own son: the great difference of status between son and bird does not prevent his affection from providing enjoyment to both. In the same way the Lord can bestow the desired good without first measuring the relative dignity of the recipient.
+
+Thus each of the five doubts has an answer corresponding to a special excellence of the Lord.
+
+**The Conclusion of the Five Doubts**
+
+These doubts arose from ordinary modes of reasoning: how an omniscient judge behaves toward offenders, how recompense normally follows action, how benefits are exchanged, how rapidly results are granted, and how superior and inferior beings are treated. Therefore the commentary has answered them through familiar illustrations—members of the inner household, hereditary shares, a noble sovereign moved by a small token, the crow and Vibhīṣaṇa, the people of Kosala, and even the pet parrot.
+
+Once those obstacles are removed, scripture is decisive. Scripture declares prapatti to be capable of accomplishing the desired end; therefore no deficiency is to be imagined in it. The Lord’s vow toward the surrendered is unfailing.
+
+The knowledge of the five excellences—puruṣakāra, relationship, qualities, divine activity, and purpose—removes the five hindrances to *mahā-viśvāsa*. Yet even correct conceptual knowledge does not automatically produce living great faith. A further cause is necessary.
+
+**Why Mahā-viśvāsa Is Difficult Without the Grace of a True Ācārya**
+
+Even one who has learned these five excellences does not easily acquire *mahā-viśvāsa* unless that understanding has been clarified by the special glance of a true Ācārya. Bare information may remain ineffective. It must become a formative *saṃskāra* within the mind.
+
+That *saṃskāra* arises through the grace of the Sadācārya, especially through his teaching. His grace does two things: it gives the instruction itself, and it gives the discrimination by which one lives in accordance with that instruction. When knowledge is thus transformed by the Ācārya’s favor, the limb called *mahā-viśvāsa* arises. Without such formation, even knowledge of the relevant doctrines may fail to produce the necessary disposition.
+
+The author therefore speaks deliberately of the “special glance of the Sadācārya.” The text proceeds from here to illustrate the extraordinary efficacy of that Ācārya-kṛpā.
+
+**The special efficacy of the Ācārya’s glance**
+
+The text illustrates why the mere possession of correct doctrines is not enough. The grace-filled sight of a genuine Ācārya can accomplish for the disciple what even the exalted sight of the gods cannot.
+
+**Sanskrit mūlam [partially restored from the damaged print]:**
+
+> एकया गुरोर्दृष्ट्या द्वाभ्यां वापि लभेत यत् ।  
+> न तत् त्रिभिरष्टाभिः सहस्रेणापि कस्यचित् ॥
+
+[**Textual note:** The old type is damaged; the Kannada gloss makes the sense certain: what is obtained through one or two gracious glances of the guru is not obtained through the three eyes of Rudra, the eight eyes of four-faced Brahmā, or even the thousand eyes of Indra.]
+
+**Translation:** What a disciple may obtain through a single glance—or two glances—of the guru is not obtained for anyone through three eyes, eight eyes, or even a thousand eyes.
+
+The point is not a numerical comparison for its own sake. To produce the limb of surrender called *mahā-viśvāsa*, two things are required: knowledge of the Lord’s saving excellences—puruṣakāra, relationship, qualities, activity, and purpose—and the formative grace of the true Ācārya. Without these, even a person who accepts scripture may fail to acquire the great confidence needed for prapatti.
+
+**Why great faith seems almost impossible**
+
+The commentary now restates the five difficulties from the aspirant’s own side. A soul who has turned away from Īśvara through beginningless karma may be utterly unqualified for karma-yoga, jñāna-yoga, and bhakti-yoga. He may have accumulated grave offences through innumerable births. Nevertheless he desires a fruit so exalted that Brahmā, Rudra, Indra, and others have not easily attained it: eternal service in the Lord’s supreme abode.
+
+Āḷavandār is cited as expressing the apparent absurdity of such a hope. The printed verse is badly damaged, but the commentary explains it in detail: the speaker is impure, devoid of worthiness, lacking the disciplines by which the great yogins strive, and yet he desires the state of the Lord’s eternal attendants—a dignity almost impossible even for Brahmā, Rudra, Sanaka, and others to contemplate fully. To one looking only at personal qualification, the desire appears as incongruous as a dog aspiring to a sacrificial *puroḍāśa*.
+
+The extraordinary feature of prapatti is precisely that its performance does not demand bodily exhaustion, expenditure of wealth, or long stretches of time. It may be accomplished by a single act of surrender, or in those authorized modes by a single utterance accompanied by the proper comprehensive understanding. Yet the fruit is immeasurably great and can be granted at the time desired by the surrendered soul. The contrast between the smallness of the act and the greatness of the result itself becomes a source of doubt for a mind not stabilized by *mahā-viśvāsa*.
+
+The traditional teachers illustrate this by a humorous comparison. A servant is ordered to carry a load of sesame. Finding that load burdensome, he asks for something “easier,” only to be ordered to carry an even heavier load. Likewise one might flee from the arduous path of bhakti because it is difficult, only to discover that the supposedly light path of prapatti requires the extremely difficult inner disposition of unshakable great faith. The comparison does not deny that prapatti is objectively the lighter means; it says that the rise of true *mahā-viśvāsa* is itself rare.
+
+When this great faith does arise, however, the five earlier doubts no longer obstruct surrender: the Lord’s knowledge of one’s offences, the disproportion between one’s past and the infinite fruit, the slightness of the act of prapatti, the speed with which the fruit is promised, and the immense disparity between the lowly soul and the Supreme Lord. The Lord does not inspect caste, family, sex, worldly qualities, occupations, place, time, or similar distinctions as conditions restricting this means.
+
+**Sanskrit mūlam [standard form corresponding to the printed citation]:**
+
+> न जातिभेदं न कुलं न लिङ्गं  
+> न गुणक्रियाः ।  
+> न देशकालावस्थादीन्  
+> अयं योगो ह्यपेक्षते ॥
+
+[**Textual note:** The printed line is corrupt in several places. The commentary explicitly glosses the sense: this means of prapatti does not depend upon distinction of caste, high or low family, male or female sex, excellence or inferiority of qualities and conduct, or distinctions of place, time, and condition.]
+
+**Translation:** This discipline does not depend on distinctions of birth, lineage, sex, qualities or activity, nor upon distinctions of place, time, or condition.
+
+The cited authorities therefore emphasize the paradox from which faith must emerge: the aspirant may be immeasurably deficient, the desired fruit immeasurably high, the act of surrender extremely light, and the Lord’s promise immeasurably generous. Those who have not become recipients of divine and Ācārya grace are shaken by this disparity; those who have received that grace become capable of *mahā-viśvāsa*.
+
+**Knowing transcendence but failing to approach**
+
+The commentary then gives a striking warning. Knowledge of the Lord’s supreme transcendence (*paratva*) can itself become spiritually fruitless if it is not joined to knowledge of His accessibility (*saulabhya*). A person may think: “The Lord is infinitely exalted; how could one as low and sinful as I approach Him?” If, because of that thought, he remains distant, his very theological knowledge has failed to produce surrender.
+
+The cowherd women are offered as the contrary example. They knew the Lord’s accessible sweetness and approached Him without the paralyzing hesitation that comes from abstract contemplation of majesty alone. The true knower is therefore not one who merely declares the Lord supreme but one who, knowing that the Supreme has made Himself approachable, actually seeks Him.
+
+The *Bhagavad-gītā* is brought in to classify those who fail to do so:
+
+**Sanskrit mūlam — *Bhagavad-gītā* 7.15:**
+
+> न मां दुष्कृतिनो मूढाः प्रपद्यन्ते नराधमाः ।  
+> माययापहृतज्ञाना आसुरं भावमाश्रिताः ॥
+
+**Translation:** The evil-doers do not take refuge in Me: the deluded, the lowest among men, those whose knowledge has been carried away by māyā, and those who have embraced the demonic disposition.
+
+The commentary explains the progression. The *mūḍha* is absorbed in material enjoyment through inverted understanding. The *narādhama* possesses some ordinary awareness of the Lord yet, through the force of demerit, refuses to seek Him. Those whose knowledge is stolen by māyā use distorted reasoning even against knowledge of the Lord’s nature and sovereignty. Those with the demonic disposition may know His nature and greatness and nevertheless hate Him. The last are lowest of all.
+
+Thus a person who knows something of the Lord and yet refuses to approach is, in one respect, worse than one who simply does not know. Knowledge that does not culminate in reliance has failed in its proper function.
+
+The author summarizes the contrast in a kārikā:
+
+**Sanskrit mūlam [restored from the Kannada explanation]:**
+
+> पारम्यं ज्ञाय नोपगच्छेन्नराधमः ।  
+> सौलभ्यवेदी भजते कश्चित् स परमास्तिकः ॥
+
+**Translation:** One who knows His supremacy yet does not approach Him becomes a lowest man; but one who knows His accessibility and worships Him is the true supreme believer.
+
+**Where mahā-viśvāsa, kārpaṇya, and goptṛtva-varaṇa are contemplated in the Dvaya**
+
+The text now turns from the causes of the limbs of surrender to their location within the Dvaya-mantra itself. The great faith born from knowledge of Śrī’s puruṣakāra and of the Lord’s saving qualities, the humility called *kārpaṇya*, and the petition that He become one’s protector are all to be contemplated in the first half of the Dvaya.
+
+The author distributes these meanings across the phrase **śaraṇaṃ prapadye**. The greatness of one’s faith is indicated by the force of the prefix **pra-**: the soul does not merely turn toward Him casually but takes Him as refuge in an intensified, decisive manner. The very notion of *śaraṇa* joined to the act of *prapatti* reveals the form of that trust. The first-person ending in **prapadye** brings the self before the Lord and therefore carries the consciousness, “I am one who has no other refuge, I am laden with offences, I am destitute of any independent means.” That is the inner disposition of *kārpaṇya*.
+
+The commentator recalls the *Ahirbudhnya-saṃhitā* declaration:
+
+> अहमस्म्यपराधानामालयोऽकिञ्चनोऽगतिः ।
+
+**Translation:** I am an abode of offences; I possess nothing [as a saving means] and have no other refuge.
+
+Thus the “I” who says *prapadye* is not a self-confident agent boasting of a spiritual accomplishment. It is precisely the person who recognizes personal helplessness and exclusive dependence. The author notes that this explanation is not an innovation of his own: the great teachers, above all Rāmānuja in the *Śaraṇāgati-gadya*, similarly qualify the “I” of surrender as one who has no other refuge.
+
+**Goptṛtva-varaṇa is implicit in choosing Him as the means**
+
+A further question arises. The phrase **śaraṇaṃ prapadye** clearly declares resort to the Lord as the means. But where is the distinct limb called *goptṛtva-varaṇa*—the deliberate choosing or requesting of Him as protector?
+
+The answer is that the latter is implicit in the former. If I say, with great confidence, “I take You as my saving means,” then the wish “You must protect me” is already contained in that determination. The request need not always be separately uttered as an independent sentence. Whenever *śaraṇa* is understood as the saving means, the petition for the saving act naturally follows.
+
+The Vibhīṣaṇa episode is recalled again. His words identifying himself as one who has come to Rāma and the subsequent declarations about his kingdom, life, and happiness being dependent upon Rāma show that resort and request for protection are inseparable in actual surrender.
+
+**The Ahirbudhnya definition of śaraṇāgati**
+
+The *Ahirbudhnya-saṃhitā* is cited to make the point explicit.
+
+**Sanskrit mūlam — *Ahirbudhnya-saṃhitā* 37 [as cited]:**
+
+> अहमस्म्यपराधानामालयोऽकिञ्चनोऽगतिः ।  
+> त्वमेवोपायभूतो मे भवेति प्रार्थनामतिः ।  
+> शरणागतिरित्युक्ता सा देवेऽस्मिन् प्रयुज्यताम् ॥
+
+**Translation:** “I am an abode of offences; I possess nothing and have no other refuge. May You alone become the means for me”—the mental prayer of this kind is called śaraṇāgati. Let that be directed toward this Lord.
+
+The commentary stresses the wording “You alone become the means for me.” The surrendered person is incapable of the difficult alternative discipline of prolonged meditation. Therefore he does not say, “Grant me the power to save myself through that arduous path.” Rather he asks the Lord Himself to occupy the place of the saving means.
+
+The same section of the *Ahirbudhnya-saṃhitā* explains that the word **śaraṇa** may in different contexts denote a dwelling, a protector, or a means. In the present context the primary intention is **upāya**, the saving means. This is important because the Dvaya is not merely saying, “I go to a person who happens to protect.” It is saying, “I take Him Himself as my saving means.”
+
+**Why the upāya-sense is primary**
+
+The surrendered soul has already transferred the burden of self-protection. After *bhara-nyāsa*, no independent saving discipline remains to be performed for the purpose of securing liberation. If the word *śaraṇa* were taken merely in the generic sense “protector,” it would not adequately express this decisive displacement of other upāyas. The *upāya*-sense therefore best preserves the doctrinal force of the Dvaya.
+
+At the same time, *goptṛtva-varaṇa* is not lost. “Upāya” by itself can denote an instrument that is conscious or unconscious. But the upāya here is the Supreme Person. Since He is conscious, omniscient, compassionate, and capable of intentional protection, taking Him as one’s saving means necessarily implies the prayer that He perform the act of protection.
+
+This is why the scriptures define the two dispositions side by side:
+
+**Sanskrit mūlam [as cited]:**
+
+> रक्षिष्यतीति विश्वासो गोप्तृत्ववरणं तथा ।
+
+**Translation:** “He will protect me”—this is trust; and likewise there is the choosing of Him as protector.
+
+The commentary adds another maxim:
+
+**Sanskrit mūlam [partially restored from the printed citation]:**
+
+> सर्वज्ञोऽपि हि ... सदा कारुणिकोऽपि ...  
+> संसारतन्त्रवाहित्वाद् रक्षापेक्षां प्रतीक्षते ॥
+
+[**Textual note:** Several words are damaged in the print; the Kannada gloss gives the meaning unambiguously.]
+
+**Translation:** Even though He is omniscient and eternally compassionate, because He conducts the order of saṃsāra He awaits the creature’s request for protection.
+
+The Lord already knows the heart, and His compassion does not need to be awakened. Yet He does not erase the meaningful order of embodied existence by giving everyone whatever they have not asked for. Beings approach Him with different desires according to their karmic dispositions. Therefore the explicit orientation “Protect me; grant me mokṣa” has a role.
+
+The commentary illustrates this with Aditi. Even when Kṛṣṇa, comparable to a wish-fulfilling tree, stood before her, she asked according to the particular desire in her mind, not for mokṣa. The fault is not in the Lord’s capacity but in the limited request of the supplicant.
+
+**Sanskrit mūlam [restored from the cited verse]:**
+
+> समाच्छादनप्राया वाञ्छा कल्पद्रुमादपि ।  
+> ... यदपुण्यानां सोऽपराधः स्वदोषजः ॥
+
+[**Textual note:** The printed verse is too corrupt for a secure full reconstruction. The commentary’s meaning is: even before a wish-fulfilling tree an unfortunate person may ask merely for clothing; the limitation belongs to the petitioner, not to the giver.]
+
+If the Lord, merely because He is compassionate, granted mokṣa indiscriminately to everyone without regard to what they seek or whether they have turned toward Him, the entire field of worldly experience would collapse and the Lord would appear partial toward those who had not made the relevant saving turn. Hence *goptṛtva-varaṇa*—the explicit will to be protected by Him—is meaningful and necessary as a limb of surrender.
+
+Thus, in **śaraṇaṃ prapadye**, the word *śaraṇa* primarily teaches the Lord as the saving upāya; from that very sense, because the upāya is a conscious Lord, the petition “be my protector” follows implicitly. *Mahā-viśvāsa* and *goptṛtva-varaṇa* therefore arise together rather than competing with one another.
+
+**One expression, two connected meanings**
+
+The author now resolves a linguistic question. One occurrence of the word *śaraṇa* cannot, by direct denotation, simultaneously express two independent primary meanings. Therefore in the present adhikāra the meaning most distinctive of the independent prapanna—namely, firm ascertainment that the Lord Himself is the upāya—is taken as the direct verbal meaning. The choosing of Him as protector, which is common to all persons who seek protection, is understood by implication from that direct meaning.
+
+Thus the mantra does not overload one word with two unrelated significations. *Śaraṇa* directly presents Him as the saving means; once that means is a conscious Lord, *goptṛtva-varaṇa* follows naturally and necessarily as the intention, “May this Lord, whom I have taken as my means, protect me.”
+
+**Summary verse on the Ācārya’s instruction**
+
+The next Tamil verse gathers the foregoing teaching. The Ācāryas, moved by causeless love for us, taught both the One who must be resorted to and the manner in which the burden of protection is to be placed upon Him. They prevented us from turning to other deities who, being finite souls like ourselves, are incapable of removing beginningless saṃsāra and granting the final goal.
+
+**Tamil mūlam [restored from the printed verse; some syllables remain uncertain]:**
+
+> பரனை வரிக்கும் வகை ...  
+> ... உபாயமில்லாத் துருவில் துணையாம் பிறனை ...  
+> உருவு இத்தனை இன்றி ஒத்தார் என நின்றும் பிறர் ...  
+> பிறவித்துயர் கெழு நீக்க இறைக்கும் பிள்ளையரே ॥
+
+[**Textual note:** The scan is heavily degraded. The Kannada commentary securely gives the verse’s doctrinal content; only the clearly recoverable Tamil portions are retained rather than fabricating an exact full pāṭha.]
+
+**Translation:** Our teachers, moved by love, instructed us how to choose the Supreme as our refuge and how, when no other means remains, He alone becomes our support. They also prevented us from going to other finite beings, comparable to ourselves, and begging them to remove the sorrows of repeated birth.
+
+The commentary identifies the limbs embedded in the verse. “No other means” indicates *ākiñcanya*. “He becomes the support” indicates *mahā-viśvāsa*. The plea that He protect indicates *goptṛtva-varaṇa*. Refusal to petition Brahmā, Rudra, Indra, and others for the removal of saṃsāra exhibits *prātikūlya-varjana*; by implication, the resolve to act only in the Lord’s favor is *ānukūlya-saṅkalpa*. Thus all principal accessories of surrender are present.
+
+The same verse also reconfirms the earlier doctrine of the supremacy of the Lord. Brahmā, Rudra, and the others are finite beings like ourselves in the essential sense; however exalted their offices, they lack the power independently to bestow mokṣa. Śrīman Nārāyaṇa alone is the supreme deity, related to us by the principal relations such as body–indwelling self, protector–protected, and master–servant. The relation of inseparable union with Śrī is unique to Him among those beings and further marks Him as the supreme refuge.
+
+**What each limb of prapatti accomplishes**
+
+The author now returns to the opening statement of the adhikāra and systematically explains the function of each accessory.
+
+**Sanskrit mūlam [restored from the concluding kārikā of this section]:**
+
+> प्रख्यातः पञ्चषाङ्गः सकृदिति भगवच्छासनैर् एष योगः ।  
+> तत्र द्वाभ्यामपायाद् विरतिरनितरोपायता चैकेन बोध्या ।  
+> एकेन स्वान्तदार्ढ्यं निजभरविषयेऽन्येन तत्साध्यतेच्छा ।  
+> तत्त्वज्ञानप्रयुक्ता त्विह सहपरिकरे तदधीन्यादिबुद्धिः ॥
+
+[**Textual note:** A few compounds are blurred in the print. The Kannada commentary explicitly supplies the sense used in the translation below.]
+
+**Translation:** This discipline is well known from the Lord’s scriptures as possessing five—or, in another reckoning, six—limbs and as being performed once. Of these, by two comes withdrawal from danger; by one is known the absence of any other means; by one comes firmness of heart regarding the burden placed [upon the Lord]; by another arises the wish that the intended result be accomplished by Him. And in this surrender together with its accessories, the awareness of dependence on Him and the related dispositions arise from knowledge of reality.
+
+The commentary explains the verse in detail.
+
+The two limbs **ānukūlya-saṅkalpa** and **prātikūlya-varjana** remove the danger caused by transgressing the Lord’s command. The principal danger is divine displeasure brought about by acting contrary to His will.
+
+**Kārpaṇya** teaches *anitaropāyatā*—the recognition that no other independent saving means is available to oneself. It is the inner abandonment of pride in one’s own capacity.
+
+**Mahā-viśvāsa** produces steadiness of mind concerning the burden placed upon the Lord. The prapanna no longer wavers toward other deities or other supposed means, wondering whether the result will truly come.
+
+**Goptṛtva-varaṇa** is the desire that the intended result of the surrender be brought about specifically by Him. It is not merely a vague wish for good fortune but the conscious petition that the chosen Lord carry the entrusted burden to completion.
+
+Beyond these five, the mumukṣu must also possess the right understanding that one’s agency is dependent upon the Lord, that one belongs to Him as His śeṣa, and that the result itself is ultimately for Him. This knowledge arises from correct knowledge of reality as taught by scripture.
+
+**Why some texts speak of five limbs and others of six**
+
+There is no contradiction between the two enumerations. The five-limb account treats *ātma-nikṣepa* as the principal act (*aṅgin*) and the other five as its accessories. In another reckoning the principal act is counted together with the accessories, producing six. In yet another practical discussion, the renunciation of attachment to fruit and of independent doership is made explicit for the mumukṣu. That renunciation is not a rival seventh act; it is the right mode in which the surrender and all nivṛtti-dharmas are to be performed.
+
+The commentary contrasts *pravṛtti-dharma*, which aims at worldly or heavenly enjoyment and leads again into return, with *nivṛtti-dharma*, whose orientation is liberation and non-return. Vyāsa is cited for the distinction.
+
+**Sanskrit mūlam [as cited]:**
+
+> प्रवृत्तिः पुनरावृत्तिर्निवृत्तिः परमागतिः ।
+
+**Translation:** Pravṛtti leads to return; nivṛtti leads to the supreme destination.
+
+If surrender were performed merely for worldly goods while preserving attachment to their fruits, it would function like a pravṛtti-oriented act. For the mumukṣu, surrender is accompanied by renunciation of attachment to the fruit and renunciation of independent doership; it is thereby a nivṛtti-dharma ordered to the highest good.
+
+The *Bhagavad-gītā* is invoked for the dependence of agency and the Lord’s gift of the understanding that leads to Him:
+
+> **Sanskrit mūlam — *Bhagavad-gītā* 18.14 [alluded to]:**  
+> अधिष्ठानं तथा कर्ता करणं च पृथग्विधम् ।  
+> विविधाश्च पृथक्चेष्टा दैवं चैवात्र पञ्चमम् ॥
+
+and
+
+> **Sanskrit mūlam — *Bhagavad-gītā* 10.10:**  
+> तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम् ।  
+> ददामि बुद्धियोगं तं येन मामुपयान्ति ते ॥
+
+**Translation:** To those who are constantly united with Me and worship Me with love, I give that discipline of understanding by which they come to Me.
+
+Even Rāma, while calming Lakṣmaṇa’s anger concerning Kaikeyī, points beyond merely human agency and says that the event must be understood in relation to divine ordering. Thus the wise prapanna does not imagine himself to be an autonomous controller of the act or its result.
+
+**Prapatti is performed once**
+
+A major distinction from bhakti-yoga is then emphasized. Meditation is repeated again and again up to the end of life. Independent prapatti, by contrast, is to be performed once as the decisive act of entrusting the burden.
+
+The commentary cites several authorities for *sakṛt-kṛtyatā*—the once-for-all character of this surrender—and then the famous vow of Rāma:
+
+**Sanskrit mūlam — *Rāmāyaṇa*, Yuddha-kāṇḍa:**
+
+> सकृदेव प्रपन्नाय तवास्मीति च याचते ।  
+> अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ॥
+
+**Translation:** To one who has sought refuge only once and who begs, saying “I am Yours,” I grant fearlessness from all beings. This is My vow.
+
+The once-performed character is therefore not a private doctrine invented by later teachers; it is famous in the Lord’s own śāstra and in the accounts of the great ṛṣis. Prapatti is not merely a substitute bath, auxiliary rite, or provisional option subordinate to a “real” upāsanā. It is itself a great, scripturally taught means.
+
+**The specific fruit of each limb**
+
+The two limbs of conformity and avoidance free the prapanna from fresh danger caused by deliberate transgression. Kārpaṇya destroys confidence in rival independent means. Mahā-viśvāsa prevents mental oscillation after the burden has been deposited: the soul no longer turns toward other deities or practices out of uncertainty. Goptṛtva-varaṇa fixes the intended result upon the Lord alone as the one who must accomplish it.
+
+The commentary closes this portion by remarking that the principal forms of conduct opposed to the very identity of the prapanna include resort to other deities and improper conduct toward the Lord’s devotees. These matters will be treated more fully in the succeeding discussions.
+
+**The limbs remain useful after the act, but do not become later limbs**
+
+The text next distinguishes between being an **aṅga of the act at the time of surrender** and continuing to be spiritually useful afterward. All the accessories must be present when *bhara-nyāsa* is performed, because only a surrender furnished with its proper accessories is complete and fruitful. They do not later become newly repeated limbs of the act. Nevertheless, their effects continue to benefit the prapanna.
+
+Thus *kārpaṇya*, though an accessory at the moment of surrender, later matures into the humility that attracts the Lord’s compassion. *Mahā-viśvāsa*, though an accessory at the moment of surrender, later stabilizes the mind and prevents renewed dependence upon rival means. *Goptṛtva-varaṇa* continues as the settled wish that the entrusted result be accomplished by Him alone. Their later usefulness therefore does not imply that the once-performed prapatti must be repeated.
+
+**Dependence of agency and result upon the Lord**
+
+The discussion now turns to the special knowledge accompanying the mumukṣu’s surrender: one’s agency is dependent upon the Lord, one belongs to Him, and the fruit itself belongs to Him. Scripture repeatedly teaches this dependence.
+
+**Sanskrit mūlam — *Bṛhadāraṇyaka Upaniṣad* [alluded to in the printed citations]:**
+
+> य आत्मनि तिष्ठन् ... य आत्मानमन्तरो यमयति ... एष त आत्मान्तर्याम्यमृतः ।
+
+**Translation:** He who abides within the self, who from within governs the self—He is your Self, the Inner Controller, the Immortal.
+
+The source also recalls the teaching that the individual self is the body of the Supreme Self and that the Lord causes a person to perform acts that lead him upward when He wills to raise him.
+
+**Sanskrit mūlam — *Bhagavad-gītā* 18.61:**
+
+> ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति ।  
+> भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया ॥
+
+**Translation:** The Lord dwells in the heart of all beings, O Arjuna, causing all beings to revolve, as though mounted upon a machine, by His māyā.
+
+The commentary immediately guards against fatalism. The Lord is the inner ruler, but the embodied soul’s own effort and intention still have a real place. Hence scripture can meaningfully command and prohibit. The Lord’s governance does not erase the moral structure of action; rather, He sustains the capacities by which the soul acts and dispenses results in accordance with the soul’s effort and karma.
+
+**Sanskrit mūlam — *Bhagavad-gītā* 15.15:**
+
+> सर्वस्य चाहं हृदि सन्निविष्टो  
+> मत्तः स्मृतिर्ज्ञानमपोहनं च ।
+
+**Translation:** I am seated in the heart of all; from Me arise memory, knowledge, and their loss.
+
+**Sanskrit mūlam — *Bhagavad-gītā* 10.8:**
+
+> अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते ।
+
+**Translation:** I am the source of everything; from Me everything proceeds.
+
+The five factors of action are then quoted:
+
+**Sanskrit mūlam — *Bhagavad-gītā* 18.14–15:**
+
+> अधिष्ठानं तथा कर्ता करणं च पृथग्विधम् ।  
+> विविधाश्च पृथक्चेष्टा दैवं चैवात्र पञ्चमम् ॥  
+> शरीरवाङ्मनोभिर्यत् कर्म प्रारभते नरः ।  
+> न्याय्यं वा विपरीतं वा पञ्चैते तस्य हेतवः ॥
+
+**Translation:** The seat, the agent, the various instruments, the diverse distinct activities, and the divine factor as the fifth—these are the causes of whatever act a person undertakes through body, speech, and mind, whether right or contrary.
+
+Bādarāyaṇa is then invoked for the principle that the Lord’s causing of action operates with reference to the soul’s own effort, as shown by scriptural injunctions and prohibitions. Thus divine dependence and human responsibility are not mutually destructive.
+
+From this body of teaching the prapanna forms the right attitude: “My agency is not independent; it is dependent upon Him. The result too is His. This act is performed for Him.” Therefore surrender is accompanied by renunciation of independent doership and of attachment to the fruit.
+
+The particle used in the concluding kārikā marks the distinction between the ordinary five accessories and this broader tātvik attitude. The five are specific accessories of the surrender-act; the renunciation of independent agency and fruit-ownership is common to all nivṛtti-oriented duties of the mumukṣu.
+
+**Colophon of the eleventh adhikāra**
+
+Thus ends the Kannada *Ācārya-hṛdayānveṣiṇī* exposition by Tirunārāyaṇapuram Vijayārāghava Śarma on the **Parikara-vibhāgādhikāra**, the eleventh adhikāra of the *Śrīmad Rahasya-traya-sāra*.
+
+> श्रीमते श्रीनिवासमहादेशिकाय नमः ।
+
+**Translation:** Reverence to Śrīnivāsa Mahādeśika.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**११. परिकर-विभाग-अधिकार — प्रपत्ति के सहायक अङ्गों का विभाग**
+
+**श्रियै नमः। श्रीनिवासाय नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः।**
+
+> **[क्षतिग्रस्त मुद्रण से पुनर्निर्मित संस्कृत मूल]**  
+> इयानित्थंभूतः … दयादीनाम्भोधौ जगदखिलमन्तर्यामयति ।  
+> भवध्वंसोद्युक्ते भगवति भरन्यासवपुषः ।  
+> श्रियः पतेरादिष्टः परिकरविशेषः श्रुतिमुखैः ॥
+>
+> **अनुवाद:** जब दया आदि कल्याणगुणों के दिव्य समुद्र भगवान् समस्त जगत् में अन्तर्यामी रूप से व्याप्त होकर संसार-बन्धन के विनाश के लिए उद्यत होते हैं, तब श्रीपति के विषय में, भरन्यासरूप प्रपत्ति के विशेष परिकर श्रुति आदि प्रमाणों द्वारा उपदिष्ट होते हैं।
+
+पिछले अधिकार में, प्रपत्ति के अधिकारी के विशेष धर्मों को बताते समय यह कहा गया था कि वे आकिञ्चन्य—अपने पास स्वतन्त्र तथा पर्याप्त उपाय का सर्वथा अभाव जानना—और अनन्यगतित्व—अन्य किसी आश्रय का न होना—आदि हैं। वहाँ “आदि” कहने से परिकर भी गृहीत होते हैं। अब उन्हीं परिकरों का निरूपण किया जाता है।
+
+चरमश्लोक का विचार करने पर वहाँ केवल इतना कहा गया है—
+
+> **संस्कृत मूल**  
+> मामेकं शरणं व्रज ।
+>
+> **अनुवाद:** केवल मेरी शरण में आओ।
+
+इससे ऐसा प्रतीत होता है कि शरणागति को किसी अन्य साधन की अपेक्षा नहीं है। इसी प्रकार एक अन्य प्रमाण का इस प्रति में क्षतिग्रस्त पाठ है—
+
+> **[पुनर्निर्मित पाठ] संस्कृत मूल**  
+> न हि तत्करणे लोके वेदेन किञ्चिदीरितम् ।  
+> इतिकर्तव्यतासाध्ये … अनुग्रहेऽर्थिते ॥
+>
+> **अनुवाद:** उसके सम्पादन के लिए वेद ने जगत् में किसी पृथक् अनिवार्य कर्म का विधान नहीं किया है; माँगे गये भगवदनुग्रह की सिद्धि किसी अतिरिक्त जटिल कर्तव्य-समूह पर अवलम्बित नहीं है।
+
+अतः शंका हो सकती है—जब प्रपत्ति इतनी स्वतन्त्र है, तब उसके परिकर कैसे हो सकते हैं? उत्तर यह है कि उसके अपने निश्चित अङ्ग अवश्य हैं; वे प्रपत्ति-अनुष्ठान के क्षण में अनिवार्य हैं; पर वे प्रपत्ति से पृथक् कोई स्वतन्त्र मोक्षोपाय नहीं हैं। इस अधिकार के आरम्भिक श्लोक में पहले संक्षेप से यही बताया गया है कि वे परिकर कौन हैं, उनका स्वरूप क्या है, और उनका प्रमाण क्या है।
+
+भगवान् दया के दिव्य समुद्र हैं। समस्त जगत् के अन्तरात्मा होने के कारण वे सबको व्याप्त कर सबका नियमन करते हैं। वे ज्ञान, शक्ति, बल, ऐश्वर्य, वीर्य, तेज आदि समस्त कल्याणगुणों से पूर्ण और समस्त हेयगुणों से रहित हैं। ऐसे श्रीपति जब जीवों के संसार-बन्धन का विनाश करने को उद्यत होते हैं, तब भरन्यास को अपना शरीर मानने वाली प्रपत्ति के विशेष अङ्ग—आनुकूल्यसङ्कल्प आदि—श्रुति, भगवच्छास्त्र आदि प्रमाणों से उपदिष्ट होते हैं। वे इतने ही हैं, उनका स्वरूप ऐसा ही है, वे प्रपत्ति के समय आवश्यक हैं, और प्रपत्ति एक ही बार की जाती है।
+
+“उपदिष्ट” शब्द विशेष अर्थ रखता है। ये अङ्ग आचार्य की निजी कल्पना नहीं हैं; वे शास्त्र से प्राप्त हैं। श्वेताश्वतरश्रुति में शरणागति इस प्रकार कही गयी है—
+
+> **संस्कृत मूल**  
+> मुमुक्षुर्वै शरणमहं प्रपद्ये ।
+>
+> **अनुवाद:** मोक्ष की इच्छा रखने वाला मैं उसी की शरण ग्रहण करता हूँ।
+
+“परिकर-विशेष” कहने से यह भी सूचित हुआ कि ये भक्ति-मार्ग के परिकरों के समान नहीं, अपितु प्रपत्ति के विशिष्ट अङ्ग हैं। कहीं पाँच अङ्गों का निर्देश है, तो कहीं शरणागति को षड्विध कहा गया है। इनमें विरोध नहीं है। छह की गणना में आत्मनिक्षेप—अपने को भगवान् के अधीन रख देना—प्रधान अङ्गी है और शेष पाँच उसके अङ्ग हैं। इसलिए “न्यास पाँच अङ्गों से युक्त है” कहना भी ठीक है और अङ्गी को मिलाकर “शरणागति षड्विध है” कहना भी ठीक है।
+
+इसीलिए प्रपत्ति को *भरन्यासवपुः* कहा जाता है—उसका प्रधान शरीर ही रक्षा-भार का न्यास है। लक्ष्मीतन्त्र कहता है—
+
+> **संस्कृत मूल**  
+> निक्षेपापरपर्यायो न्यासः पञ्चाङ्गसंयुतः ।  
+> संन्यासस्त्याग इत्युक्तः शरणागतिरित्यपि ॥
+>
+> **अनुवाद:** निक्षेप का ही दूसरा पर्याय न्यास है; वह पाँच अङ्गों से संयुक्त है। उसे संन्यास, त्याग और शरणागति भी कहा गया है।
+
+*भरन्यास* का अर्थ है—रक्षणीय वस्तु के रक्षण का भार उसके वास्तविक स्वामी पर रख देना। जब रक्षा-भार उन्हें सौंपा जाता है, तब रक्षणीय आत्मा भी उनके पवित्र चरणों में रखी जाती है। इसलिए यह पद प्रधान आत्मनिक्षेप और उसके सहायक अङ्ग—दोनों की ओर संकेत करता है। लक्ष्मीतन्त्र आदि प्रमाण यह भी बताते हैं कि वे अङ्ग कौन-कौन से हैं, उनका स्वरूप क्या है और वे कैसे उपयोगी हैं।
+
+चरमश्लोक केवल “मामेकं शरणं व्रज” कहता है; फिर अङ्गों की आवश्यकता क्यों? क्योंकि ये कोई दूसरा स्वतन्त्र उपाय नहीं, प्रपत्ति के स्वयं के अवयव हैं। वे प्रपत्ति के समय उपस्थित रहने चाहिए। और स्वयं प्रपत्ति एक ही बार की जाती है।
+
+भगवान् के अनुग्रह के लिए कोई शास्त्रसम्मत निमित्त अथवा व्याज भी होना चाहिए। अनादिकाल से बद्ध जीव दोषों में फँसा है। आत्मा वास्तव में सर्वेश्वर की है, पर जीव उसे “मेरी” मानकर आत्मापहार करता है। यदि कोई चोर राजा की सम्पत्ति चुराकर केवल चरणों में गिर पड़े और कहे—“अब मैं सेवा करूँगा, मुझे छोड़ दो”—तो लौकिक राजा तुरन्त छोड़ नहीं देता। तो क्या प्रपत्ति भी ऐसी ही नहीं? उत्तर है—नहीं। परमराजा लौकिक राजा से अनेक प्रकार से भिन्न हैं।
+
+पहला भेद यह है कि वे दया का अथाह समुद्र हैं। साधारण समुद्र तीव्र ताप से सूख सकता है, पर उनकी कृपारूप समुद्रता आश्रित के अनन्त अपराधों से भी क्षीण नहीं होती। शरणागत हो जाने पर जीव के पापों की गर्मी भी उनकी करुणा को चंचल नहीं कर सकती।
+
+दूसरा भेद यह है कि वे समस्त जगत् के अन्तर्यामी हैं। हमारे आत्मा रूप होकर हृदय में स्थित वे स्वयं किसी छोटे-से छोटे सुकृत के लिए अवसर उत्पन्न करते हैं। श्रीराम के विषय में कहा गया है कि वे एक छोटे-से उपकार से भी प्रसन्न हो जाते हैं। कृपादृष्टि, सात्त्विक पुरुषों का संसर्ग, ज्ञानप्रदान, सदाचार्य की प्राप्ति और उपायानुष्ठान—इन सबकी व्यवस्था वही करते हैं। लौकिक राजा अपराधी के लिए ऐसा नहीं कर सकता।
+
+तीसरा भेद यह है कि वे संसार-विनाश के लिए उद्यत हैं। अनादि कर्मप्रवाह से उत्पन्न प्रकृतिबन्ध रूप कारागार से जीव को छुड़ाना ही उनका अभिप्राय है। इसलिए वे शरीर-इन्द्रियाँ देते हैं, सत्यशास्त्र देते हैं, गुरु देते हैं, और प्रतीक्षा करते हैं कि जीव कब उनकी ओर मुड़े। जैसे ही वह आश्रय ग्रहण करता है, वे उसे मुक्त करने को तत्पर होते हैं। लौकिक राजा चोर को पकड़कर कारागार में डालना चाहता है; परमराजा जीव को संसार-कारागार से निकालना चाहते हैं।
+
+अतः शरणागत जीव कितना भी पापी क्यों न रहा हो, भगवान् उसकी रक्षा करेंगे या नहीं—इस विषय में तनिक भी सन्देह नहीं होना चाहिए। वे दयासागर हैं, सर्वान्तर्यामी हैं, भवबन्धन के नाश के लिए उद्यत हैं, और “भगवान्” शब्द से सूचित ज्ञान, शक्ति, बल, ऐश्वर्य, वीर्य और तेज आदि गुणों से पूर्ण हैं। ऐसे भगवान् भरन्यास से अवश्य प्रसन्न होकर बन्धन काटेंगे और आनन्द देंगे। इसलिए प्रपन्न में पूर्ण विश्वास होना चाहिए—“वे मेरी रक्षा करेंगे ही।”
+
+फिर शंका हो सकती है—यदि जीव भगवान् का शरीर है और पूर्णतया उनके अधीन है, तो शरीर में दोष होने पर शरीरि भगवान् स्वयं उन्हें क्यों न हटाएँ? जीव को भरन्यास क्यों करना चाहिए? परिकरों की चर्चा क्यों? उत्तर यह है कि शास्त्र ने जीव को परतन्त्र कर्तृत्व भी दिया है। इसलिए वह शास्त्रानुसार आत्मभरन्यास करे, दोषों से शुद्ध हो और दिव्यपद को प्राप्त करे। श्रुति और भगवच्छास्त्र इसलिए उपदेश करते हैं कि महाविश्वास आदि पाँच अङ्गों से संयुक्त आत्मनिक्षेप एक बार किया जाए; उससे निरतिशय आनन्द प्राप्त होता है।
+
+**प्रपत्ति के परिकर**
+
+“प्रपत्ति को किसी अन्य वस्तु की अपेक्षा नहीं” का अर्थ यह है कि उसे किसी अन्य स्वतन्त्र मोक्षोपाय की आवश्यकता नहीं। इसका अर्थ यह नहीं कि उसके अपने अङ्ग ही नहीं हैं। जैसे भक्ति-योग की अनेक ब्रह्मविद्याओं के अपने परिकर होते हैं, वैसे ही प्रपत्ति भी *न्यासविद्या* नामक ब्रह्मविद्या है और उसके भी अपने परिकर हैं। “विद्या” कहने से यह ज्ञानविशेषरूप भी सिद्ध होती है।
+
+पाँच परिकर हैं—(१) भगवान् के अनुकूल आचरण का सङ्कल्प, (२) उनके प्रतिकूल का परित्याग, (३) कार्पण्य अर्थात् अपनी असहायता और साधनहीनता का विनम्र बोध, (४) महाविश्वास—भगवान् अवश्य रक्षा करेंगे यह पूर्ण विश्वास, और (५) गोप्तृत्ववरण—भगवान् को अपना रक्षक चुनना और उनसे रक्षा की प्रार्थना करना।
+
+षड्विध शरणागति का प्रसिद्ध प्रमाण है—
+
+> **संस्कृत मूल**  
+> आनुकूल्यस्य सङ्कल्पः प्रातिकूल्यस्य वर्जनम् ।  
+> रक्षिष्यतीति विश्वासो गोप्तृत्ववरणं तथा ।  
+> आत्मनिक्षेपकार्पण्ये षड्विधा शरणागतिः ॥
+>
+> **अनुवाद:** अनुकूलता का सङ्कल्प, प्रतिकूलता का त्याग, “वे रक्षा करेंगे” ऐसा विश्वास, उन्हें रक्षक रूप में ग्रहण करना, आत्मनिक्षेप और कार्पण्य—इनसे शरणागति षड्विध कही जाती है।
+
+यहाँ आत्मनिक्षेप अङ्गी है और शेष पाँच उसके अङ्ग हैं। ठीक उसी प्रकार जैसे “अष्टाङ्गयोग” में समाधि प्रधान है, शेष सात उसके अङ्ग हैं, फिर भी सम्पूर्ण योग को अष्टाङ्ग कहा जाता है। अतः अहिर्बुध्न्यसंहिता का षड्विध कथन और लक्ष्मीतन्त्र का “पञ्चाङ्गसंयुत” कथन परस्पर विरुद्ध नहीं हैं।
+
+लक्ष्मीतन्त्र का उक्त श्लोक यह भी सिद्ध करता है कि न्यास, संन्यास, त्याग और शरणागति—ये मुख्यतः आत्मनिक्षेप के नाम हैं; केवल आनुकूल्यसङ्कल्प जैसे किसी गौण अङ्ग को अकेले “शरणागति” कहना मुख्य प्रयोग नहीं है।
+
+अहिर्बुध्न्यसंहिता के एक अन्य स्थान में फलत्याग का भी उपदेश है—
+
+> **[क्षतिग्रस्त पाठ से पुनर्निर्मित संस्कृत मूल]**  
+> परं पुरुषमुद्दिश्य … मम शाश्वती संसिद्धिरितोऽन्यथा ।  
+> इत्यङ्गमुदितं श्रेष्ठं फलेप्सा तद्विरोधिनी ॥
+>
+> **अनुवाद:** परमपुरुष को ही लक्ष्य करके यह निश्चय हो कि यही मेरी शाश्वत सिद्धि है और इससे भिन्न कोई फल मेरा वास्तविक पुरुषार्थ नहीं। इसे श्रेष्ठ अङ्ग कहा गया है; पृथक् फल की इच्छा इसके विरोध में है।
+
+अतः श्रीपति में मोक्षार्थ शरणागति करते समय ऐहिक भोग, स्वर्ग, कैवल्य अथवा मोक्ष को भी अहंकारपूर्वक “मेरा निजी फल” मानने की ममता छोड़नी चाहिए। मोक्ष भगवान् की प्रसन्नता और उनकी सेवा के लिए चाहा जाता है। विभीषण इसका उदाहरण हैं; शरणागति करते समय उन्होंने लङ्का, मित्र, बन्धु और धनादि को छोड़ दिया और कोई अलग लौकिक फल सामने नहीं रखा।
+
+यह फलत्याग कोई सातवाँ अङ्ग नहीं है। वह आत्मनिक्षेपरूप अङ्गी में ही अन्तर्भूत है; क्योंकि मोक्ष के लिए आत्मनिक्षेप किसी पृथक् स्वार्थफल की कामना से संगत नहीं हो सकता। अहिर्बुध्न्य में “अङ्ग” शब्द यहाँ एक मुख्य पक्ष अथवा आवश्यक भाव के अर्थ में है, न कि संख्या बढ़ाने वाले अलग अङ्ग के अर्थ में।
+
+यह फलममता-त्याग केवल प्रपत्ति में नहीं, मुमुक्षु के समस्त नित्य-नैमित्तिक कर्मों में भी अपेक्षित है। इसे सात्त्विक त्याग कहा जाता है। इसमें फलत्याग, कर्म और फल पर “मेरा” होने की ममता का त्याग, और स्वतन्त्र कर्तृत्वाभिमान का त्याग—ये भाव सम्मिलित हैं। साथ ही कर्म को स्वयं परम स्वतंत्र मोक्षोपाय न मानना भी आवश्यक है।
+
+गीता में ये भाव अनेक स्थलों पर कहे गये हैं—
+
+> **संस्कृत मूल**  
+> तदर्थं कर्म कौन्तेय मुक्तसङ्गः समाचर ।
+>
+> **अनुवाद:** हे कौन्तेय! उसके लिए, आसक्ति छोड़कर कर्म करो।
+
+> **संस्कृत मूल**  
+> योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।
+>
+> **अनुवाद:** हे धनञ्जय! योग में स्थित होकर सङ्ग का त्याग करके कर्म करो।
+
+> **संस्कृत मूल**  
+> तस्मादसक्तः सततं कार्यं कर्म समाचर ।
+>
+> **अनुवाद:** इसलिए आसक्तिरहित होकर सदा कर्तव्य कर्म करो।
+
+> **संस्कृत मूल**  
+> प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः ।  
+> अहङ्कारविमूढात्मा कर्ताहमिति मन्यते ॥
+>
+> **अनुवाद:** सब कर्म प्रकृति के गुणों द्वारा किये जाते हैं; अहङ्कार से मोहित मनुष्य “मैं कर्ता हूँ” ऐसा मानता है।
+
+> **संस्कृत मूल**  
+> कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।
+>
+> **अनुवाद:** तुम्हारा अधिकार कर्म में ही है, फल में कभी नहीं।
+
+इस प्रकार प्रस्तावना में आये “इतने ही” परिकरों का निरूपण हुआ। अब “ऐसे स्वरूप वाले” पद का विस्तार किया जाता है, अर्थात् प्रत्येक अङ्ग का स्वरूप और प्रयोजन बताया जाता है।
+
+**पाँच अङ्गों का स्वरूप और प्रयोजन**
+
+पहले दो हैं—आनुकूल्यसङ्कल्प और प्रातिकूल्यवर्जन। इनका मूल कारण यह ज्ञान है कि जीव सर्वशेषी श्रीपति के लिए ही है। लौकिक व्यवहार में भी जब कोई किसी पुरुषार्थ के लिए किसी को आश्रय करता है, तो उसे आश्रयदाता के अभिमत के अनुसार चलना पड़ता है। यहाँ इससे भी गहरा तत्त्वज्ञान है—“मैं भगवान् का शेष हूँ, उन्हीं के प्रयोजन के लिए हूँ।” इसलिए उनकी इच्छा के अनुसार चलने का सङ्कल्प किया जाता है। तभी वे प्रसन्न होकर अभिलषित फल देते हैं।
+
+भगवान् की इच्छा का ज्ञान शास्त्र से होता है। शास्त्रविहित कर्म अनुकूल हैं और निषिद्ध कर्म प्रतिकूल। इसलिए गीता कहती है—
+
+> **संस्कृत मूल**  
+> तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ ।
+>
+> **अनुवाद:** क्या करना है और क्या नहीं करना है—इस निर्णय में शास्त्र ही तुम्हारा प्रमाण है।
+
+भगवान् को हमारे कर्म से कोई अपूर्णता दूर नहीं करनी; वे पूर्णकाम हैं। प्रयोजन यह है कि अपने शेषभूत जीव का शास्त्रसम्मत आचरण उन्हें प्रिय होता है। जैसे पुत्र के उत्तम आचरण से पिता प्रसन्न होता है, वैसे ही जगत्पिता अपने आश्रित जीवों के अभिमतानुवर्तन से प्रसन्न होते हैं। इसलिए सङ्कल्प “भगवत्प्रीत्यर्थम्” किया जाता है।
+
+इन दोनों अङ्गों से आज्ञालङ्घनजन्य भगवन्निग्रह का अपाय भी दूर होता है। जो करना चाहिए उसका न करना और जो नहीं करना चाहिए उसका करना—इन दोनों दोषों से बचाव होता है।
+
+अहिर्बुध्न्यपरम्परा में कहा गया है—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> अन्तःस्थितोऽहं सर्वेषां भावानामिति निश्चयात् ।  
+> सर्वभूतेषु मदनुकूल्यं समाचरेत् ॥  
+> … प्रातिकूल्यं च सर्वत्र परिवर्जयेत् ।  
+> चराचराणि सर्वाणि भूतानि भगवद्वपुः ॥  
+> अतस्तदानुकूल्यं मे कार्यमित्येव निश्चयः ॥
+>
+> **अनुवाद:** यह निश्चय करके कि मैं सबके भीतर स्थित हूँ, मनुष्य सभी प्राणियों में मेरे प्रति अनुकूल आचरण करे और सर्वत्र प्रतिकूलता छोड़ दे। समस्त चराचर भूत भगवान् का शरीर हैं; इसलिए “इनके प्रति अनुकूलता ही मेरे लिए कर्तव्य है” ऐसा निश्चय करे।
+
+और—
+
+> **संस्कृत मूल**  
+> श्रुतिस्मृतिर्ममैवाज्ञा यस्तामुल्लङ्घ्य वर्तते ।  
+> आज्ञाच्छेदी मम द्रोही मद्भक्तोऽपि न वैष्णवः ॥
+>
+> **अनुवाद:** श्रुति और स्मृति मेरी ही आज्ञा हैं। जो उनका उल्लङ्घन करके चलता है, वह मेरी आज्ञा का भङ्ग करने वाला और मेरा द्रोही है; वह स्वयं को मेरा भक्त कहे तो भी वास्तविक वैष्णव नहीं है।
+
+भरन्यास के समय ये दोनों दृढ़ सङ्कल्परूप से उपस्थित रहते हैं। उसके बाद उनका प्रयोजन उस सङ्कल्प को व्यवहार में निभाना और नये अपराधों से बचना है।
+
+**कार्पण्य**
+
+कार्पण्य क्या है? एक अर्थ में यह प्रपत्तियोग्यता के अधिकार में बताये गये आकिञ्चन्य, अनन्यगतित्व आदि का सतत अनुसन्धन है। दूसरे अर्थ में उन्हीं से उत्पन्न अपनी दीन, असहाय दशा का अनुभव है, जो भगवान् की कृपा को प्रकट होने का अवसर देता है। दोनों ही अर्थों में यह शरण्य की सहज करुणा के विकास का कारण बनता है।
+
+लक्ष्मीतन्त्र कहता है—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> कार्पण्येनाप्युपायानां विनिवृत्तिरिहेरिता ।
+>
+> **अनुवाद:** कार्पण्य से भी अन्य उपायों से निवृत्ति यहाँ उपदिष्ट है।
+
+इसलिए कार्पण्य अनन्योपायत्व की रक्षा करता है। जीव अपनी वर्तमान दुर्दशा, अपनी असामर्थ्य और भगवान् के दया, वात्सल्य, सौलभ्य, सौशील्य आदि कल्याणगुणों का विचार करता है। तब उसमें यह ज्ञान उदय होता है कि मुख्य उपाय वही भगवान् हैं; इसी ज्ञान से वह शरणागति करता है और संसार से मुक्त होता है।
+
+कार्पण्य का दूसरा अर्थ है—आकिञ्चन्य के अनुसन्धन से उत्पन्न गर्व का नाश। इस प्रति में क्षतिग्रस्त एक परिभाषा का आशय इस प्रकार है—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> त्यागो गर्वस्य कार्पण्यं श्रुतशीलादिजन्मनः ।  
+> अल्पसामग्र्यसंपत्तेः कर्मणामधिकारस्य चासिद्धेः देशकालगुणक्षयात् ।  
+> उपायानामनैविध्यात् अपायबहुलास्तथा ।  
+> अतिगर्वहानिस्तद्दैन्यं कार्पण्यमुच्यते ॥
+>
+> **अनुवाद:** वेदाध्ययन, सदाचार, श्रेष्ठ जन्म आदि से उत्पन्न गर्व का त्याग कार्पण्य है। आवश्यक सामग्री का अभाव, कर्मानुष्ठान की असमर्थता, देश-कालादि की न्यूनता से अधिकार की असिद्धि, स्वतन्त्र उपायों की अनुपलब्धता और अनेक अपाय—इनका विचार करके जो गर्वहानि और दीनभाव उत्पन्न होता है, वही कार्पण्य कहलाता है।
+
+तीसरे अर्थ में, अपनी दीनता को शरीर और वाणी से प्रकट करना भी कार्पण्य है, जिससे भगवान् की करुणा का प्रवाह जाग्रत हो। शास्त्र कहीं बद्धाञ्जलि दीन अवस्था, कहीं चरणों में गिरना और कहीं विपत्ति में ऊँचे स्वर से पुकारना दिखाता है। विभीषण ने हाथ जोड़कर श्रीराम के चरणों में शरण माँगी। द्रौपदी के आक्रन्द के विषय में प्रसिद्ध वचन है—
+
+> **संस्कृत मूल**  
+> गोविन्देति यदाक्रन्दत् कृष्णा मां दूरवासिनम् ।  
+> ऋणं प्रवृद्धमिव मे हृदयान्नापसर्पति ॥
+>
+> **अनुवाद:** जब दूर रहते हुए मुझे कृष्णा द्रौपदी ने “गोविन्द!” कहकर पुकारा, उसका वह आक्रन्द मेरे हृदय से कभी नहीं हटता; बढ़ते हुए ऋण के समान वह मेरे ऊपर बना हुआ है।
+
+अतः कार्पण्य के ये तीन परस्पर संगत अर्थ लिये जा सकते हैं—आकिञ्चन्य और अनन्यगतित्व का अनुसन्धन; उस अनुसन्धन से गर्व का नाश; अथवा दीनता का बाह्य प्रकाशन।
+
+प्रपत्ति-क्षण में इसका प्रयोजन यह है कि भगवान् की नित्यसिद्ध करुणा बिना अवरोध शरणागत की ओर प्रवाहित हो। भगवान् में करुणा नयी उत्पन्न नहीं होती; वह सदा है। कार्पण्य उस कृपाप्रवाह को जीव की ओर मोड़ता है। इसी कारण “करुणा का उत्कम्भन” अथवा प्रकट होना कहा गया है। यह अन्य उपायों के आश्रय को भी दूर करता है।
+
+प्रपत्ति के बाद भी कार्पण्य उपयोगी है। तब प्रपन्न स्वयं को कृतकृत्य जानकर नये स्वतन्त्र मोक्षोपायों का आश्रय नहीं लेता। इस प्रकार कार्पण्य उत्तरकालीन निष्ठा की रक्षा करता है। लौकिक व्यवहार में भी दानी के सामने अपनी आवश्यकता विनम्रता से प्रकट करने वाला फल प्राप्त करता है; अहंकार बाधक होता है।
+
+**महाविश्वास**
+
+चौथा अङ्ग महाविश्वास है। उसका स्वरूप है—“वे मेरी रक्षा अवश्य करेंगे” ऐसा पूर्ण विश्वास। परम्परागत वचन का आशय है—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> रक्षिष्यतीति विश्वासादभीष्टोपायकल्पनम् ।
+>
+> **अनुवाद:** “वे रक्षा करेंगे” इस विश्वास से भगवान् को अपने अभीष्ट का उपाय स्वीकार किया जाता है।
+
+शरणागति के समय इसका अर्थ है—श्रीपति स्वयं मेरे इच्छित मोक्ष की सिद्धि के उपाय बनकर खड़े होंगे, इसमें तनिक भी सन्देह न रहना। ऐसे निश्चय के बिना प्रपत्ति सिद्ध नहीं होती, क्योंकि “संशयात्मा विनश्यति।” इसी पूर्ण निश्चय को महाविश्वास कहते हैं।
+
+लक्ष्मीतन्त्र बताता है कि यह विश्वास प्रपत्ति-अनुष्ठान की सिद्धि के लिए आवश्यक है और अनुष्ठान के बाद प्रपन्न की निश्चिन्त निष्ठा का आधार बनता है। जिसने अपना रक्षणभार सर्वेश्वर पर रख दिया, वह दृढ़तया जानता है कि वे रक्षा किये बिना नहीं रहेंगे। यदि अभी भी “रक्षा करेंगे या नहीं?” ऐसा सन्देह है, तो प्रपत्ति अपने यथार्थ दृढ़रूप में नहीं पहुँची। उस दोष को दूर करके विश्वासपूर्वक शरणागति करनी चाहिए; भयवश बार-बार नयी प्रपत्ति करते रहना अभिप्रेत नहीं है।
+
+प्रपत्ति के बाद महाविश्वास का फल आध्यात्मिक निर्भारता है—“रक्षाभार अब मेरा नहीं; मोक्ष को अपने स्वतन्त्र प्रयास से सिद्ध करना मेरी जिम्मेदारी नहीं।” इसका अर्थ नित्यकर्तव्यों की उपेक्षा नहीं, बल्कि मोक्षफल को अपने पुरुषकार पर निर्भर मानने की चिन्ता का त्याग है।
+
+**गोप्तृत्ववरण**
+
+अब शंका होती है—आनुकूल्यसङ्कल्प, प्रातिकूल्यवर्जन, कार्पण्य और महाविश्वास सब होने पर गोप्तृत्ववरण अलग अङ्ग क्यों? और जब पहले फलसङ्गत्याग कहा गया, तब “मुझे बचाइए” ऐसी रक्षाप्रार्थना कहीं फलाकाङ्क्षा तो नहीं?
+
+समाधान यह है कि तुच्छ, आत्मस्वरूप के प्रतिकूल पुरुषार्थों और वास्तविक आत्मस्वरूपानुकूल पुरुषार्थ में भेद है। ऐश्वर्य, स्वर्गादि सीमित भोग आत्मा की ज्ञान, निर्मलता और भगवत्पारतन्त्र्यरूप प्रकृति के अनुरूप नहीं। मोक्ष *अपवर्ग* है—प्रकृतिसम्बन्ध से निवृत्ति और आत्मा की यथार्थ दशा की प्राप्ति। जब वही जीव का पुरुषार्थ बनता है, तब उसे भगवान् से प्रार्थित करना उचित है।
+
+भगवान् सर्वज्ञ हैं; उन्हें हमारे मन की सूचना देने की आवश्यकता नहीं। प्रार्थना का प्रयोजन यह है कि जीव अपनी परतन्त्रता स्पष्ट करे और भगवान् को सचेतन रूप से अपना रक्षक चुने। तभी भगवत्प्रदान “इच्छित पुरुषार्थ” के दान के रूप में प्रकट होता है।
+
+लौकिक स्वामी अपने प्रिय दास की रक्षा बिना माँगे भी कर सकता है; स्वामी अपनी सम्पत्ति का पालन स्वभाव से करता है। सर्वज्ञ-सर्वशक्त भगवान् इससे कहीं अधिक समर्थ हैं। फिर भी शास्त्र रक्षाप्रार्थना बताता है क्योंकि मुमुक्षु को निम्न फलों से हटकर मोक्ष को ही सचेतन पुरुषार्थ बनाना चाहिए और कहना चाहिए—“आप ही मेरे रक्षक हैं; मुझे वह मोक्ष दीजिए जिसका अन्त आपकी सेवा है।”
+
+यदि जीव मोक्ष को कभी चाहे ही नहीं, तो उस पर बलपूर्वक मोक्ष आरोपित करना “प्रार्थित पुरुषार्थ के दाता” की सम्बन्ध-व्यवस्था को व्यक्त नहीं करेगा। भगवान् जीव की कर्मपरिपक्वता और आध्यात्मिक परिपाक के अनुरूप उसकी इच्छा को स्पष्ट होने देते हैं, और फिर उसे पूर्ण करते हैं। इससे प्रार्थना सार्थक रहती है; भगवान् में अज्ञान का दोष नहीं आता।
+
+विष्णुपुराण के उदाहरण का आशय है कि कल्पवृक्ष महान् वस्तु देने में समर्थ होते हुए भी यदि कोई केवल लज्जा ढकने भर का कपड़ा माँगे तो उसकी छोटी माँग उसके अपने अल्पाभिलाष को दिखाती है। भगवान् सर्वोच्च फल देने में समर्थ हैं, फिर भी जीव जिस फल को चाहता और जिसके योग्य होता है, उसी के अनुरूप फल देते हैं। इसलिए मोक्षाकाङ्क्षी को अपनी वास्तविक अभिलाषा प्रकट करनी चाहिए।
+
+एक प्रमाण का अर्थ इस प्रकार है—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> सर्वज्ञेनापि स्वतः … याच्ञाविज्ञापनादिभिः ।  
+> तत्तदिष्टप्रदित्सात्मा प्रीतिस्तेन प्रसाध्यते ॥
+>
+> **अनुवाद:** यद्यपि भगवान् स्वभावतः सर्वज्ञ हैं, तथापि प्रार्थना, निवेदन आदि से भक्त की आश्रितता व्यक्त होती है; और उस-उस अभिलषित फल को देने की उनकी कृपालु प्रवृत्ति इस प्रकार प्रकट होती है।
+
+इसलिए गोप्तृत्ववरण भगवान् को अपना रक्षक सचेतन रूप से स्वीकार करना है। कुछ व्याख्याताओं के अनुसार इसका विशेष प्रयोजन भरन्यासफल को स्पष्ट पुरुषार्थ बनाना है। यहाँ यह भी बताया गया है कि “रक्षा कीजिए” कहना फलममता का दोष नहीं है। इसका अर्थ यह नहीं कि “मुझे अहंकारपूर्वक निजी सुख दीजिए,” बल्कि—“मेरे आत्मस्वरूपानुकूल बन्धनमुक्ति और आपकी सेवा आपकी रक्षा से सिद्ध हो”—यह भाव है।
+
+भरन्यास का अन्तिम फल श्रीपति की कैङ्कर्यप्राप्ति है। सर्वदोषनिवृत्ति और प्रकृतिसम्बन्ध का नाश इसलिए मूल्यवान है कि उनसे अखण्ड भगवत्सेवा सम्भव होती है। जैसे शरीर की शुद्धि शरीरि के लिए हितकारी है और प्रियजन की शोभा गृहस्वामी को आनन्द देती है, वैसे ही भगवान् के शेषभूत जीव की शुद्धि और पूर्णता स्वयं शेषी भगवान् की प्रसन्नता है। अतः मोक्ष अहंकार की निजी सम्पत्ति नहीं, कैङ्कर्य है।
+
+इसलिए प्रपन्न का सङ्कल्प हो सकता है—“भगवान् की स्वाभाविक सेवा मेरी वास्तविक सिद्धि है; उसे प्राप्त करने के लिए मैं भरन्यास करता हूँ।” यह फलसङ्गत्याग के विपरीत नहीं।
+
+लक्ष्मीतन्त्र गोप्तृत्ववरण को सामान्य रूप में कहता है—जीव भगवान् को अपना रक्षक चुनकर अपना अभिप्राय निवेदित करे। अन्य वैध पुरुषार्थों में यह सामान्य नियम हो सकता है; मुमुक्षु के लिए इसकी परम परिणति मोक्ष और कैङ्कर्य है।
+
+इन अङ्गों का स्वरूप और प्रयोजन बताकर ग्रन्थ अब स्पष्ट करता है कि **आत्मनिक्षेप के समय पाँचों अङ्ग एक साथ आवश्यक हैं।** ये विकल्प नहीं हैं। आनुकूल्यसङ्कल्प और प्रातिकूल्यवर्जन भगवन्निग्रह के अपाय को दूर करते हैं; कार्पण्य अन्योपाय का आश्रय हटाकर करुणा के प्रवाह को प्रकट करता है; महाविश्वास अनुष्ठान को दृढ़ करता है; गोप्तृत्ववरण रक्षण को भगवान् पर सचेतन रूप से सौंपता है। अतः पाँचों आत्मनिक्षेप के अविनाभूत स्वभाव हैं।
+
+लक्ष्मीतन्त्र का “न्यासः पञ्चाङ्गसंयुतः” भी इसी अर्थ में है—न्यास इन पाँचों से अविच्छिन्न है; इनमें से कोई एक चुन लेना पर्याप्त नहीं।
+
+**त्रिजटा के उपदेश में सभी अङ्गों का उदाहरण**
+
+इस सिद्धान्त को प्रत्यक्ष उदाहरण से दिखाने के लिए ग्रन्थ शरणागति-शास्त्रस्वरूप *रामायण* के अशोकवन-प्रसङ्ग को लेता है। सात्त्विक विभीषण की पुत्री त्रिजटा स्वयं सात्त्विक प्रकृति की थी। उसने स्वप्न में रावणादि राक्षसों का नाश, श्रीराम की विजय, विभीषण का लङ्काराज्य और श्रीराम-सीता का पुनर्मिलन देखा। तब उसने सीता को कठोर वचनों से भय दिखा रही राक्षसियों को समझाया।
+
+पहले उसने कहा—
+
+> **संस्कृत मूल**  
+> तदलं क्रूरवाक्यैर्वः …
+>
+> **अनुवाद:** अब तुम लोगों के इन क्रूर वचनों का पर्याप्त अन्त हो।
+
+यह प्रातिकूल्यवर्जन है।
+
+फिर कहा—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> सान्त्वमेवाभिधीयताम् ।
+>
+> **अनुवाद:** अब केवल शान्त, प्रिय और सांत्वनापूर्ण वचन ही कहे जाएँ।
+
+यह आनुकूल्यसङ्कल्प को सूचित करता है। यद्यपि प्रत्यक्षतः वाणी की बात है, सच्चे मनुष्य की वाणी मन के सङ्कल्प से निकलती है। श्रुत्यार्थ है—मनुष्य जो मन में सङ्कल्प करता है, वही वाणी से कहता और कर्म से करता है। महात्मा के मन, वचन और कर्म एक होते हैं; छल करने वाले में ही वे अलग-अलग होते हैं।
+
+त्रिजटा आगे बताती है कि राघव से राक्षसों पर महान् भय उपस्थित है। उस भय से बचने का अपना कोई उपाय और अन्य गति न रहना आकिञ्चन्य है; उस अवस्था के अनुसन्धन से गर्वहानि और दैन्यरूप कार्पण्य प्रकट होता है।
+
+फिर महाविश्वास का आधार आता है—
+
+> **संस्कृत मूल**  
+> प्रणिपातप्रसन्ना हि मैथिली जनकात्मजा ।
+>
+> **अनुवाद:** मिथिलाकुमारी जनकनन्दिनी सीता प्रणिपात से वास्तव में प्रसन्न होती हैं।
+
+और—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> अलमेषा परित्रातुं राक्षस्यो महतो भयात् ।
+>
+> **अनुवाद:** हे राक्षसियो! यह देवी तुम्हें महान् भय से बचाने में पूर्ण समर्थ हैं।
+
+हनुमान् भी आगे यही अर्थ कहते हैं—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> अलमेषा परित्रातुं राघवाद्राक्षसीगणम् ।
+>
+> **अनुवाद:** यह देवी राघव के क्रोध से भी राक्षसी-समूह की रक्षा कर सकती हैं।
+
+यह “महान् भय” दुष्टों के निग्रह में संकल्पित धर्मशास्ता श्रीराम का दण्ड है। पर सीता अनुग्रहमयी हैं और अपने अतिशय वात्सल्य से पति के क्रोध को भी शान्त करा सकती हैं। अतः उनकी रक्षणशक्ति पर पूर्ण विश्वास उचित है। इस प्रसङ्ग से श्रीवैष्णव सिद्धान्त में श्रीदेवी के पुरुषकार और उपायरूप महत्त्व का भी संकेत मिलता है।
+
+फिर राक्षसियों से उनकी शरण माँगने को कहा गया—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> अभियाचाम वैदेहीम् एतद्धि मम रोचते ।  
+> भर्त्सितामपि याचध्वं राक्षस्यः किं विवक्षया ॥
+>
+> **अनुवाद:** आओ, हम वैदेही से भली प्रकार अभय माँगें; मुझे यही उचित प्रतीत होता है। यद्यपि तुमने पहले उन्हें धमकाया है, फिर भी उनसे याचना करो, हे राक्षसियो—अब और क्या विचार करना है?
+
+यही गोप्तृत्ववरण है—प्रत्यक्ष रक्षाप्रार्थना। “भर्त्सितामपि” विशेष रूप से दिखाता है कि पहले गंभीर अपराध हुआ हो तो भी वास्तविक शरणागति पर संरक्षण सम्भव है। गुरु पहले यह नहीं माँगता कि शिष्य का इतिहास सर्वथा निर्दोष हो; शरणागति के समय आवश्यक भावों की उपस्थिति प्रधान है।
+
+रावणवध के बाद भी यही सिद्धान्त सीता के आचरण से पुष्ट होता है। जब हनुमान् उन्हें सताने वाली राक्षसियों को मारना चाहते थे, सीता ने कहा—
+
+> **संस्कृत मूल**  
+> पापानां वा शुभानां वा वधार्हाणां प्लवङ्गम ।  
+> कार्यं करुणमार्येण न कश्चिन्नापराध्यति ॥
+>
+> **अनुवाद:** हे प्लवङ्गम! पापी हो या शुभाचारी, दण्ड के योग्य ही क्यों न हो, आर्य पुरुष को उस पर भी करुणा करनी चाहिए; कोई ऐसा नहीं जो कभी अपराध न करता हो।
+
+अतः त्रिजटा का यह विश्वास युक्त था कि सीता सच्ची शरण लेने वाले अपराधियों को भी बचाएँगी।
+
+अन्त में “प्रणिपातप्रसन्ना” पद प्रधान आत्मनिक्षेप को भी सूचित करता है। बाह्य दण्डवत्-प्रणिपात भीतर की आत्मसमर्पणवृत्ति का शरीर है। यही न्यास, भरन्यास और आत्मनिक्षेप कहलाता है और पवित्र मन्त्र के “नमः” पद से बोधित होता है। महाभारत में भी द्रौपदी तथा अन्य जनार्दन को नमस्कार करके शरण ग्रहण करते दिखाये गये हैं।
+
+इस प्रकार त्रिजटा के उपदेश में पाँचों अङ्ग और प्रधान अङ्गी—प्रत्यक्ष या तात्पर्य से—सभी प्राप्त होते हैं। इससे “न्यासः पञ्चाङ्गसंयुतः” का शास्त्रार्थ पूर्ण रूप से सिद्ध होता है।
+
+यह प्रसङ्ग यह भी दिखाता है कि शरणागति गुरु से सीखी जानी चाहिए। त्रिजटा राक्षसियों को उसका उपदेश करती है। शिष्य में कार्पण्य, महाविश्वास आदि भाव मुख्य हैं; पूर्वदोष अपने-आप में निर्णायक अयोग्यता नहीं, क्योंकि भगवान् ने समस्त पापों से मोचन का वचन दिया है।
+
+आगे यह भी समझाया जाता है कि आचार्य किसी आश्रित को अपने शरणागति-अनुष्ठान में सम्मिलित कर सकता है, यदि स्पष्ट प्रतिकूलता न हो। त्रिजटा स्वयं सात्त्विक शरणभाव रखती है; अन्य राक्षसियाँ जब प्रतिकूलता छोड़कर उसके बताये आश्रय में आती हैं तो वे भी संरक्षण में सम्मिलित होती हैं। इस आचार्यनिष्ठा और प्रतिनिधि-शरणागति का अधिक विस्तार आगे किया जाता है।
+
+सीता में अपने आश्रितों के प्रति अतिशय वात्सल्य है—वात्सल्य वह गुण है जिसमें दोषों को भुलाकर आश्रित से वैसे प्रेम किया जाता है जैसे गाय अपने बछड़े से करती है। इसी अर्थ में “शत्रुओं पर भी वात्सल्यमयी” जैसा वर्णन उचित है। त्रिजटा द्वारा उपदिष्ट शरणभाव को स्वीकार करके सीता राक्षसियों को आश्वासन देती हैं—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> ततः सा ह्रीमती बाला भर्तुर्विजयहर्षिता ।  
+> अवोचत् … भवामि शरणं हि वः ॥
+>
+> **अनुवाद:** तब पति की विजय से हर्षित वह लज्जाशील युवती बोली—“… मैं ही तुम लोगों की शरण बनूँगी।”
+
+तात्पर्य यह है कि श्रीराम की विजय का समाचार पाकर प्रसन्न सीता, त्रिजटा द्वारा व्यक्त शरणभाव को स्वीकार करके, राक्षसियों पर कृपादृष्टि करती हैं और उन्हें अभय देती हैं। रामायण में यह आशय कथा के विभिन्न स्थानों में वितरित रूप से प्रकट होता है; कवि पुनरुक्ति से बचने के लिए एक घटना को कहीं विस्तार से और कहीं स्मरणरूप में कहता है।
+
+किसी को शंका हो सकती है—सीता तो पराधीन दशा में रहने वाली स्त्री हैं; वे स्वयं राक्षसियों की “शरण” कैसे बन सकती हैं? परम्परा कहती है कि यह शंका उचित नहीं। श्री केवल पुरुषकार करने वाली ऐसी मध्यस्थ नहीं हैं जिनमें रक्षा-सामर्थ्य न हो; भगवान् से अविच्छिन्न सम्बन्ध में उनका स्वयं भी उपायरूप महत्त्व है। श्री पराशरभट्ट ने एक स्तोत्र में इसी महिमा का वर्णन किया है—
+
+> **[क्षतिग्रस्त पाठ से पुनर्निर्मित संस्कृत मूल]**  
+> मातर्मैथिलि … त्वयि तथैव … अपराधाः ।  
+> त्वया रक्षन्त्या पवनसुततो … रामस्य गोष्ठी कृता लघुतरा ॥
+>
+> **अनुवाद:** हे माता मैथिलि! तुम्हारे प्रति अभी-अभी अपराध कर रही राक्षसियों को भी पवनपुत्र के क्रोध से बचाकर तुमने ऐसी करुणा प्रकट की कि उसकी तुलना में राम की सभा की महिमा भी मानो छोटी प्रतीत हुई।
+
+व्याख्या यह है कि श्रीराम ने काकासुर को दण्ड का अंश देकर बचाया और विभीषण को सभा में विचार के बाद स्वीकार किया। सीता ने उन राक्षसियों को बचाया जो उसी समय तक उन्हें सताती रही थीं, जबकि प्रत्येक ने अलग से पूर्ण विधि से शरणागति भी नहीं की थी और हनुमान् उन्हें मारने की आज्ञा माँग चुके थे। त्रिजटा की शरणागति और राक्षसियों द्वारा तत्काल प्रतिकूलता छोड़ना उनकी रक्षा के लिए पर्याप्त निमित्त बना। यहाँ सीता की विशेष करुणा की स्तुति है; श्रीराम का अवमूल्यन अभिप्रेत नहीं।
+
+**किसी अन्य की शरणागति में आश्रितों का अन्तर्भाव**
+
+अब एक महत्त्वपूर्ण नियम कहा जाता है—जो लोग किसी व्यक्ति की शरणागति में सचेतन रूप से उसके “अपने” या आश्रित मानकर सम्मिलित किये गये हों, वे भी उस शरणागति के फल के भागी हो सकते हैं। त्रिजटा ने अपने साथ सम्बन्धित राक्षसियों को “हमारे लोग” मानकर, उनके लिए भी शरण माँगी। उसने पहले उन्हें प्रतिकूल आचरण छोड़ने को कहा; उन्होंने तत्काल उसका अनुसरण किया। इस प्रकार उसकी अपने और अपने जनों के लिए की गयी भरसमर्पणा उनके रक्षण का निमित्त बनी। हनुमान् के दण्ड और श्रीराम के भय से बचना उसी का फल माना गया है।
+
+इसका अर्थ यह नहीं कि किसी दूर के पवित्र पूर्वज से सम्बन्ध मात्र से मोक्ष स्वतः हो जाता है। यहाँ *आत्मात्मीय-भरसमर्पण* है—स्वयं के साथ उन व्यक्तियों का भार भी भगवान् को सौंपना जिन्हें समर्पक सचेतन रूप से अपना आश्रित मानता है। व्याख्या से देहसम्बन्ध, गृहसम्बन्ध या गुरु-शिष्यसम्बन्ध जैसे प्रत्यक्ष सम्बन्ध का संकेत मिलता है।
+
+कुछ लोग कह सकते हैं कि पूर्वाचार्यों ने सम्पूर्ण श्रीवैष्णव समाज के लिए शरणागति कर दी है, अतः बाद के लोगों को कुछ करने की आवश्यकता नहीं। ग्रन्थ इस निष्कर्ष को स्वीकार नहीं करता। यदि ऐसा हो, तो नाथमुनि, यामुनाचार्य या रामानुज के अन्य पुण्यकर्मों के कारण भी हमारे व्यक्तिगत आचरण अनावश्यक मानने पड़ेंगे। एक व्यक्ति का कर्मफल बिना सीमा सब बाद के लोगों में नहीं फैलता। शिष्य आचार्य की शरणागति से तभी फल पा सकता है जब वह उसमें अभिप्रेत रूप से सम्मिलित हो और आचार्य की आज्ञा का विरोध न करे। दूर के पूर्वज ने हमें इस प्रकार सम्मिलित किया था या नहीं—इसमें सन्देह हो सकता है; इसलिए गुरु के द्वारा अपने लिए प्रपत्ति कराना अधिक विवेकपूर्ण मार्ग है।
+
+विभीषण का प्रसङ्ग दूसरा उदाहरण है। उसके साथ आये चार राक्षस उसके द्वारा की गयी शरणागति में अन्तर्भूत हुए। उन्होंने रावणपक्ष छोड़कर विभीषण का अनुसरण किया और उसे अपने नेता तथा आचार्यरूप आश्रय बनाया; इसलिए उसकी शरणागति उनके लिए भी उपायरूप हुई।
+
+लङ्का छोड़ने से पहले विभीषण ने रावण को बार-बार भगवान् के प्रतिकूल कर्म छोड़ने का उपदेश दिया। उसने कहा—
+
+> **संस्कृत मूल**  
+> प्रदीयतां दाशरथाय मैथिली ।
+>
+> **अनुवाद:** मैथिली को दशरथपुत्र श्रीराम को लौटा दिया जाए।
+
+और अन्यत्र सीता को श्रीराम को समर्पित करके शोकमुक्त होकर लङ्का में सुख से रहने का उपदेश दिया। यह आनुकूल्यसङ्कल्प है—वह पापी भाई के प्रति भी वास्तविक हित चाहता है, क्योंकि भगवान् के अनुकूल मार्ग ही उसका हित है।
+
+विभीषण ने रावण के विनाशकारी दोषों को भी स्पष्ट कहा—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> परस्वानां च हरणं परदाराभिमर्शनम् ।  
+> सुहृदामतिशङ्का च त्रयो दोषाः क्षयावहाः ॥  
+> महर्षीणां वधो घोरो देवतानां च विग्रहः ।  
+> अभिमानश्च कोपश्च वैरित्वं प्रतिकूलता ॥
+>
+> **अनुवाद:** परधनहरण, परस्त्रीग्रहण और मित्रों पर अत्यधिक सन्देह—ये तीन विनाशकारी दोष हैं। महर्षियों का घोर वध, देवताओं से वैर, अभिमान, क्रोध, शत्रुता और शुभ के प्रतिकूल चलना—ये सब नाश के कारण हैं।
+
+इससे स्पष्ट है कि विभीषण की अनुकूलता अन्धानुराग नहीं थी। उसने भाई को बचाने के लिए बहुत समझाया। पर जब रजोगुण और कर्मवश रावण ने हितवचन को रोगी की भाँति कड़वा मानकर अस्वीकार किया, सार्वजनिक रूप से विभीषण का अपमान किया और सभा से निकाल दिया, तब उसके साथ रहना स्वयं धर्मविरोधी हो गया।
+
+रावण ने उसे कठोर वचन कहे, यह तक कहा कि कोई दूसरा ऐसा बोलता तो उसी क्षण मारा जाता, और उसे कुलकलङ्क कहा। तब विभीषण ने निश्चय किया कि आगे उपदेश निष्फल है; अब लङ्का, धन, परिवार, सेवक आदि के प्रति आसक्ति शरणागति के अनुकूल नहीं। उसने प्रतिकूल पक्ष का त्याग किया।
+
+उसके अपने वचन उद्धृत हैं—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> त्यक्त्वा पुत्रांश्च दारांश्च …
+>
+> **अनुवाद:** पुत्रों और पत्नी को छोड़कर …
+
+और—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> परित्यक्ताः मया लङ्का मित्राणि च धनानि च ।
+>
+> **अनुवाद:** मैंने लङ्का, मित्र और धन सब छोड़ दिये हैं।
+
+यह परिवार-कर्तव्य का निषेध नहीं। भाव यह है कि जब कोई सम्बन्ध सीधे भगवद्विरोध में बाँध रहा हो, तब वह शरणागति से ऊपर नहीं हो सकता। विभीषण ने भ्रातृधर्म के अनुसार हितोपदेश का पूरा प्रयत्न पहले किया; अस्वीकार और अपमान के बाद ही वह निकला।
+
+उसके चार साथी भी उसी के साथ रावणपक्ष छोड़कर चले। रामायण कहता है—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> स तु रामस्य धर्मात्मा निपपात विभीषणः ।  
+> पादयोः शरणान्वेषी चतुर्भिः सह राक्षसैः ॥
+>
+> **अनुवाद:** धर्मात्मा विभीषण चार राक्षसों सहित श्रीराम के चरणों में गिरा, शरण की खोज करता हुआ।
+
+यही साथ रहना सिद्ध करता है कि वे उसकी शरणागति में सम्मिलित माने गये।
+
+**विभीषण-शरणागति में पाँचों अङ्ग**
+
+श्रीराम द्वारा विभीषण को अभय देने के प्रसिद्ध प्रसङ्ग में वही अङ्ग दिखाई देते हैं जो त्रिजटा के प्रसङ्ग में थे। अन्त में श्रीराम घोषणा करते हैं—
+
+> **संस्कृत मूल**  
+> सकृदेव प्रपन्नाय तवास्मीति च याचते ।  
+> अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ॥
+>
+> **अनुवाद:** जो एक बार भी मेरी शरण आकर “मैं आपका हूँ” कहता है, उसे मैं समस्त प्राणियों से अभय देता हूँ; यह मेरा व्रत है।
+
+अब क्रम से अङ्ग दिखाये जाते हैं।
+
+**आनुकूल्यसङ्कल्प।** रावण प्रतिकूलता में स्थिर होते हुए भी विभीषण ने बार-बार भगवान् के अनुकूल मार्ग का उपदेश दिया—सीता लौटा दो, शान्तिपूर्वक रहो, विनाशकारी नीति छोड़ो। यह अनुकूल सङ्कल्प है। जो भगवद्द्वेषी रावण के प्रति भी हितचिन्तक है, उसके अन्य जीवों के प्रति अनुकूल होने में तो और भी सन्देह नहीं।
+
+सामान्य परिभाषा स्मरण की जाती है कि आनुकूल्य सब भूतों के प्रति हितकारी वृत्ति है; यह इस ज्ञान से उत्पन्न होती है कि सब भगवान् के हैं।
+
+**प्रातिकूल्यवर्जन।** जब रावण ने हितोपदेश अस्वीकार करके अपमान किया और भगवद्विरोध पर अड़ा रहा, तब विभीषण ने प्रतिकूल पक्ष को ही त्याग दिया। उसने लङ्का, सम्पत्ति, सम्बन्ध और आसक्ति सब छोड़े; यही प्रातिकूल्यवर्जन का वास्तविक व्यवहार है।
+
+**कार्पण्य।** विभीषण स्वयं कहता है—
+
+> **संस्कृत मूल**  
+> रावणो नाम दुर्वृत्तो राक्षसो राक्षसेश्वरः ।  
+> तस्याहमनुजो भ्राता विभीषण इति श्रुतः ॥
+>
+> **अनुवाद:** रावण नामक दुराचारी राक्षस, राक्षसों का राजा है। मैं उसका छोटा भाई विभीषण कहलाता हूँ।
+
+और श्रीराम के सामने—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> अनुजो रावणस्याहं तेन चास्म्यवमानितः ।  
+> भवन्तं सर्वभूतानां शरण्यं शरणं गतः ॥
+>
+> **अनुवाद:** मैं रावण का छोटा भाई हूँ और उसी से अपमानित हुआ हूँ। अब समस्त भूतों के शरण्य आपके पास शरण लेने आया हूँ।
+
+रावण से अपना सम्बन्ध, उसके द्वारा तिरस्कार और अन्य गति का अभाव—इन सबके कथन में अनन्यगतित्व, गर्वहानि और दीनभावरूप कार्पण्य प्रकट है। उसकी शीघ्रता, व्याकुल वाणी और तुरन्त श्रीराम के सामने पहुँचाने की प्रार्थना भी उसी दैन्य के चिह्न माने गये हैं।
+
+**महाविश्वास।** वह निर्भय होकर इसलिए आता है क्योंकि श्रीराम को “सर्वलोकशरण्य” जानता है—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> सर्वलोकशरण्याय राघवाय महात्मने ।
+>
+> **अनुवाद:** महात्मा राघव, जो समस्त लोकों के शरण्य हैं …
+
+रामायण उसे *महाप्राज्ञ* कहता है। यह महाप्रज्ञता महाविश्वास का कारण है। वह रघुवंश की शरणागतरक्षा, श्रीराम का व्रत और उनकी महत्ता जानता है; इसलिए उसे तनिक सन्देह नहीं कि सच्ची शरण स्वीकार की जाएगी। इसी विश्वास से वह शीघ्र उसी स्थान पर पहुँचा जहाँ राम और लक्ष्मण थे।
+
+आगे इसी प्रसङ्ग में गोप्तृत्ववरण और प्रधान आत्मनिक्षेप भी दिखाये जाते हैं।
+
+**विभीषण-शरणागति में गोप्तृत्ववरण और आत्मनिक्षेप**
+
+उपाय का वरण करनेवाला पद ही *गोप्तृत्ववरण*—भगवान् को अपना रक्षक चुनना—भी सूचित करता है। विभीषण कहता है—
+
+> **संस्कृत मूल**  
+> सर्वलोकशरण्याय राघवाय महात्मने ।  
+> निवेदयत मां क्षिप्रं विभीषणमुपस्थितम् ॥
+>
+> **अनुवाद:** समस्त लोकों के शरण्य महात्मा राघव के सम्मुख मुझ उपस्थित विभीषण को शीघ्र निवेदित कीजिए।
+
+“आप मेरे रक्षक बनें” ऐसा पृथक् वाक्य प्रत्यक्ष रूप से न होने पर भी वह भाव उपायवरण में ही अन्तर्भूत है। जब कहा जाता है कि विभीषण “राघव को शरण मानकर उनके पास गया”, तभी गोप्तृत्ववरण भी सिद्ध हो जाता है। यहाँ *शरण* और *गोप्ता* व्यवहारतः एक ही दिशा में ले जाते हैं। जो सर्वरक्षक के पास जाकर उन्हीं को एकमात्र उपाय मानता है, उसकी वह गति स्वयं रक्षण-प्रार्थना बन जाती है। अन्य उपायों को छोड़कर श्रीपतिपर रक्षाभार रखना ही उन्हें गोप्ता मानना है; अतः गोप्तृत्ववरण उपायवरण से भिन्न कोई स्वतंत्र वस्तु नहीं।
+
+इसी प्रसङ्ग में प्रधान अङ्गी *आत्मनिक्षेप* भी दिखाया गया है। *निवेदयत मां क्षिप्रम्*—“मुझे शीघ्र निवेदित कीजिए”—का अर्थ केवल इतना नहीं कि मेरे आगमन की सूचना दे दीजिए। विभीषण हनुमान् आदि मध्यस्थों से कहता है कि वे उसे श्रीराम के चरणों में समर्पित करें। वह श्रीराम को शत्रु न मानकर, उन्हें मित्र और सर्वथा रक्षक जानकर, महाविश्वासपूर्वक उनके अभिमुख उपस्थित हुआ है और मध्यस्थों से अपने समर्पण की व्यवस्था चाहता है।
+
+लक्ष्मीतन्त्र इस पारिभाषिक अर्थ को स्पष्ट करता है—
+
+> **संस्कृत मूल**  
+> निक्षेपापरपर्यायो न्यासः पञ्चाङ्गसंयुतः ।  
+> संन्यासस्त्याग इत्युक्तः शरणागतिरित्यपि ॥
+>
+> **अनुवाद:** *न्यास*, जो *निक्षेप* का ही दूसरा नाम है, पाँच अङ्गों से युक्त होता है। उसे *संन्यास*, *त्याग* और *शरणागति* भी कहा जाता है।
+
+अतः “राघव को शरण गया” कहने से आत्मनिक्षेप पहले ही व्यञ्जित है। फिर *निवेदयत मां क्षिप्रम्* से वही बात दूसरी रीति से दिखाई जाती है—“मुझे उस श्रीराम के लिए समर्पित कीजिए।” चतुर्थी-विभक्ति का भाव यह है कि यह आत्मा उन्हीं के लिए है, उन्हीं की सम्पत्ति है, और अपने रक्षाभार सहित उन्हीं में रखी जाती है।
+
+व्याख्या यहाँ एक वैदिक मन्त्रांश से तुलना करती है, जिसका पाठ इस प्रति में कुछ विकृत है—
+
+> **[पाठ आंशिक रूप से पुनर्निर्मित] संस्कृत मूल**  
+> वसुरण्यो विभूरसि …
+>
+> **अनुवाद:** आप सर्वव्यापी प्रभु हैं …
+
+तात्पर्य यह है कि यहाँ केवल सूचना नहीं, समर्पण है। भगवान् के अन्तरङ्ग सेवकों के माध्यम से अपना भार सौंपना सुकर और शास्त्रसम्मत है; इसलिए ऋषि ने *निवेदयत* पद का प्रयोग किया है।
+
+क्या *निवेदयत* का अर्थ केवल “उन्हें बता दीजिए कि मैं आया हूँ” हो सकता है? व्याख्या इसे प्रसङ्ग के लिए अपर्याप्त मानती है। केवल सूचना देने से यह नहीं समझ आता कि यह वाक्य शरणागति-प्रकरण में क्यों है, न ही विभीषण की तीव्रता और मध्यस्थों में विश्वास का अर्थ स्पष्ट होता है। और वह छिपकर नहीं आया था; सबके सामने आया तथा ऊँचे स्वर से बोला, जिससे राम और लक्ष्मण भी सुन सकते थे। अतः केवल सूचना देना अनावश्यक होता।
+
+*निवेदन* का आत्मसमर्पणार्थक प्रयोग अन्य प्रमाणों में भी मिलता है—
+
+> **संस्कृत मूल**  
+> सख्यमात्मनिवेदनम् ।
+>
+> **अनुवाद:** सख्य और आत्मनिवेदन।
+
+और—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> किङ्करोऽस्मीति चात्मानं देवायैव निवेदयेत् ॥
+>
+> **अनुवाद:** “मैं आपका सेवक हूँ”—इस भाव से अपने आत्मा को भगवान् को ही निवेदित करे।
+
+कहा गया है कि आचार्य ने *अभयप्रदानसार* में इन अर्थों का विस्तृत निरूपण किया है।
+
+इस प्रकार त्रिजटा और विभीषण के शरणागति-प्रसङ्गों में पाँचों अङ्ग तथा प्रधान अङ्गी दोनों स्पष्ट होते हैं। अब यही रचना लौकिक निक्षेप में भी दिखाई जाती है।
+
+**लौकिक निक्षेप में प्रपत्ति के अङ्गों का दृष्टान्त**
+
+मान लीजिए किसी व्यक्ति के पास कोई अत्यन्त मूल्यवान वस्तु है जिसे वह स्वयं सुरक्षित नहीं रख सकता। चोरी का भय होने से वह उसे किसी ऐसे समर्थ व्यक्ति के पास रख देता है जो उसकी रक्षा कर सके। इस साधारण व्यवहार में भी शरणागति की सारी रचना देखी जा सकती है, कहीं स्पष्ट और कहीं अन्तर्निहित रूप में।
+
+पहले निक्षेपकर्ता उस रक्षक के प्रति अनुकूल भाव रखता है—यह *आनुकूल्यसङ्कल्प* है। वह उसके प्रतिकूल आचरण को छोड़ता है—यह *प्रातिकूल्यवर्जन* है। वह विश्वास करता है—“यदि मैं प्रार्थना करूँगा तो यह इसकी रक्षा कर सकता है और करेगा”—यह *महाविश्वास* है। वह जानता है—“मैं स्वयं इसकी रक्षा करने में असमर्थ हूँ”—यह *कार्पण्य* है। फिर कहता है—“आप इसकी रक्षा कीजिए”—यह *गोप्तृत्ववरण* है। तत्पश्चात् वह वस्तु वास्तव में उसके पास रख देता है—यह आत्मनिक्षेप के तुल्य निक्षेप है।
+
+वस्तु रख देने के बाद वह उसकी रक्षा का भार अपने ऊपर नहीं मानता। भय छोड़कर, छाती पर हाथ रखकर निश्चिन्त सो जाता है। इससे समर्पण के पश्चात् उत्पन्न *निर्भरत्व*, *निर्भयत्व* और “जो करना था कर लिया” ऐसी *कृतकृत्यता* दिखाई जाती है।
+
+यहाँ व्याख्या *न्यासदशक* का प्रमाण देती है। **[इस प्रति में उद्धृत पद इतने विकृत हैं कि उनका विश्वसनीय पुनर्निर्माण सम्भव नहीं; इसलिए उन्हें अनुमान से नहीं जोड़ा गया है।]**
+
+अतः लौकिक निक्षेप में भी पाँचों अङ्ग और प्रधान निक्षेप साथ दिखाई देते हैं। द्वयमन्त्र शरणागति का मन्त्र है, इसलिए यही अङ्गाङ्गी उसमें भी अनुसन्धेय हैं।
+
+**द्वयमन्त्र में अङ्गों का अनुसन्धान**
+
+द्वय उस शरणागति के आन्तरिक अर्थ को प्रकाशित करता है जिसका अनुष्ठान किया जा रहा है। इसलिए प्रश्न उठता है कि इन अङ्गों को द्वय में किस प्रकार सोचना चाहिए। उससे पहले पाँच ऐसी शङ्काएँ कही जाती हैं जो *महाविश्वास* में बाधक हो सकती हैं।
+
+पाँच शङ्काएँ ये हैं—
+
+1. भगवान् सर्वज्ञ और सर्वशक्तिमान् हैं। वे जीव के असंख्य अपराध जानते हैं और दण्ड देने में समर्थ हैं; फिर ऐसा अपराधी उनके निकट कैसे पहुँच सकता है?
+2. वे कर्मानुसार फल देते हैं। अनन्त अपराधों से युक्त जीव को वे मोक्ष जैसा अपरिमित फल कैसे दे सकते हैं?
+3. वे पूर्णकाम हैं, किसी से कोई उपकार अपेक्षित नहीं। फिर इतनी छोटी-सी प्रपत्ति से इतना महान् फल कैसे दे देंगे?
+4. क्षुद्र देवताओं की तरह वे बिना विचार शीघ्र वर देनेवाले नहीं हैं। फिर केवल शरणागति होते ही, बिना विलम्ब, मोक्ष कैसे देंगे?
+5. उनका न कोई सम है न उनसे श्रेष्ठ; उनकी महिमा अपरिमेय है। फिर वे जीवों के ऊँच-नीच का विचार किये बिना अत्यल्प जीवों को परम फल कैसे दे देंगे?
+
+चौथी शङ्का को ब्रह्मा, रुद्र, इन्द्र आदि के उदाहरण से समझाया गया है। उन्होंने कभी-कभी अविवेकी असुरों को शीघ्र वर देकर लोक और अपने लिए भी संकट उत्पन्न किया। परमेश्वर ऐसा अविवेक नहीं करते; इसलिए प्रश्न उठता है कि शरणागति मात्र से वे त्वरित मोक्ष देंगे या नहीं।
+
+पाँचवीं शङ्का के लिए श्रुति है—
+
+> **संस्कृत मूल**  
+> न तत्समश्चाभ्यधिकश्च दृश्यते ।
+>
+> **अनुवाद:** न उनका कोई सम दिखाई देता है, न उनसे अधिक।
+
+यदि वे इतने महान् हैं, तो वे अल्प जीवों की तारतम्य-भेदरहित रीति से परम पद कैसे देंगे?
+
+इन पाँच शङ्काओं का निरसन भगवान् से सम्बद्ध पाँच विशेषताओं के ज्ञान से होता है—विशिष्ट पुरुषकार, विशिष्ट सम्बन्ध, विशिष्ट गुण, विशिष्ट व्यापार और विशिष्ट प्रयोजन। ये भगवान् के उपायत्व और उपेयत्व दोनों को समझने में सहायक हैं।
+
+**पाँच विशेषताएँ जो पाँच शङ्काओं को दूर करती हैं**
+
+**१. पुरुषकारविशेष — श्रीमहालक्ष्मी**
+
+विशिष्ट *पुरुषकार* श्रीमहालक्ष्मी हैं। पुरुषकार का अर्थ है—शरण चाहनेवाले को शरण्य से मिलानेवाली मध्यस्थ सत्ता। भगवान् पर उनके अद्वितीय वल्लभत्व, पूर्ण अनुग्रहस्वभाव और शरणागत के प्रति निग्रहाभाव के कारण वे भगवान् के उपायत्व के लिए अत्यन्त उपयुक्त हैं। उनका आनन्द, सौन्दर्य आदि उपेयदशा में भगवान् के पूर्ण अनुभव का भी अङ्ग है।
+
+व्याख्या श्रीपराशरभट्ट के एक वचनांश को स्मरण करती है—
+
+> **[उद्धृत अंश; प्रति अपूर्ण] संस्कृत मूल**  
+> नेतृत्वं नित्ययोगम् …
+>
+> **अनुवाद:** [उनका] नेतृत्वरूप पुरुषकार और नित्ययोग …
+
+यहाँ *नेतृत्व* पुरुषकार को तथा नित्ययोग श्री और नारायण के अविच्छिन्न सम्बन्ध को सूचित करता है; यही *श्रीमत्* पद में गर्भित है।
+
+**२. सम्बन्धविशेष**
+
+विशिष्ट सम्बन्ध भगवान् का जीव पर स्वामित्व है। शरणागत जीव उनका परतन्त्र दास है; इसलिए उसे उचित मार्ग दिखाकर शुभ गति तक पहुँचाना कल्याणगुणाकर स्वामी का कार्य है। यह सम्बन्ध भगवान् के उपायत्व के लिए उपयुक्त है। प्राप्यदशा में दास का कैङ्कर्य स्वामी को प्रिय है, इसलिए वही सम्बन्ध उपेयत्व में भी सार्थक है।
+
+यह अर्थ *नारायण* पद में है—*नर* पदवाच्य चेतनसमूह के वे आधार और अन्तर्यामी हैं; सब उनके हैं।
+
+**३. गुणविशेष**
+
+उपायत्व के लिए उपयोगी गुणों में स्वामित्व, सौशील्य, वात्सल्य, सौलभ्य आदि आते हैं। उपेयत्व में सौन्दर्य, लावण्य, माधुर्य आदि वे गुण हैं जिनसे उनका अनुभव निरतिशय आनन्ददायक बनता है।
+
+व्याख्या उद्धृत करती है—
+
+> **संस्कृत मूल**  
+> चन्द्रकान्ताननं राममतिव प्रियदर्शनम् ।  
+> रूपौदार्यगुणैः पुंसां दृष्टिचित्तापहारिणम् ॥
+>
+> **अनुवाद:** चन्द्रवत् रमणीय मुखवाले, अत्यन्त प्रियदर्शन श्रीराम अपने रूप, औदार्य और गुणों से मनुष्यों की दृष्टि और चित्त को हर लेते हैं।
+
+श्रीपराशरभट्ट भी भगवान् को निरतिशय गुणसम्पन्न बताते हैं।
+
+**४. व्यापारविशेष**
+
+भगवान् का विशिष्ट व्यापार उनका अमोघ सङ्कल्प है। रामायण में है—
+
+> **संस्कृत मूल**  
+> मित्रभावेन सम्प्राप्तं न त्यजेयं कथंचन ।
+>
+> **अनुवाद:** जो मित्रभाव से मेरे पास आया है, उसे मैं किसी प्रकार नहीं त्यागूँगा।
+
+और—
+
+> **संस्कृत मूल**  
+> सकृदेव प्रपन्नाय तवास्मीति च याचते ।  
+> अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ॥
+>
+> **अनुवाद:** जो एक बार भी शरण आकर “मैं आपका हूँ” कहता है, उसे मैं समस्त भूतों से अभय देता हूँ; यह मेरा व्रत है।
+
+व्यापार का व्यापक अर्थ शरीर-इन्द्रिय देना, शास्त्ररूप दीप प्रदान करना और जीव को अपनी ओर प्रवृत्त करने के साधन जुटाना भी हो सकता है; किन्तु यहाँ निर्णायक बिन्दु उनका सत्य और अमोघ सङ्कल्प है।
+
+**५. प्रयोजनविशेष**
+
+शरणागत का अभिष्ट पूरा करना भगवान् अपना ही प्रधान प्रयोजन मानते हैं। इस कारण यह उनके उपायत्व के लिए उपयुक्त है। प्राप्यदशा में जीव का कैङ्कर्य भगवान् के लिए ही होता है; अतः वहाँ भी वे प्रयोजनरूप हैं।
+
+ये पाँचों—पुरुषकार, सम्बन्ध, गुण, व्यापार और प्रयोजन—द्वय के *श्रीमत्* और *नारायण* पदों में संक्षेप से निहित हैं।
+
+**“श्रीमन् नारायण” में आनुकूल्य और प्रातिकूल्यवर्जन**
+
+*श्रीमत्* पद भगवान् को श्री के सहित स्मरण कराता है। अनादि अपराधों से उत्पन्न भगवन्निग्रह की निवृत्ति चाहनेवाला जब लोकमाता श्री का आश्रय लेता है और उनके पुरुषकार की अपेक्षा करता है, तब उसके भीतर भगवान् के अनुकूल चलने का सङ्कल्प और भगवान् को अप्रिय का त्याग आवश्यक ही है। अन्यथा श्री के पुरुषकार की प्रार्थना ही असङ्गत हो जाएगी। अतः *आनुकूल्यसङ्कल्प* और *प्रातिकूल्यवर्जन* *श्रीमत्* पद से अर्थतः सिद्ध होते हैं।
+
+*नारायण* पद भगवान् को सर्वान्तर्यामी और सर्वस्वामी बताता है। जब जीव स्वयं को उनका द्रव्य जानता है, तब उनके अभिमत के अनुसार चलना और अनभिमत से निवृत्त होना ही उचित है। इसलिए वही दोनों अङ्ग *नारायण* पद से भी अर्थतः सिद्ध होते हैं। वे किसी पृथक् शब्द से नहीं कहे गये, किन्तु पदों के अर्थ में निहित हैं।
+
+अब पाँचों तत्त्वों के विशेष और उनसे पाँच शङ्काओं की निवृत्ति बतायी जाती है।
+
+**श्री के पुरुषकार की विशेष शक्ति**
+
+पुरुषकार का विशेष यह है कि भगवान् श्री की प्रार्थना को ठुकरा नहीं सकते। उनके प्रति श्री का अनुत्तर वल्लभत्व ऐसा है कि उनके वचन की अवहेलना नहीं होती। भट्टार की स्तुति का आशय है कि जीव महापराधी हो तो भी लोकमाता दण्ड न देने की प्रार्थना करके उसके अपराध क्षमा करा देती हैं। **[यहाँ उद्धृत संस्कृत वाक्य प्रति में बहुत विकृत है; उसका अनुमान से पाठ नहीं बनाया गया है।]**
+
+**सम्बन्ध की विशेष शक्ति**
+
+दूसरी विशेषता यह है कि भगवान् अपनी वस्तु को पूर्णतः त्याग नहीं सकते। जीव यदि अन्य आश्रयों की ओर जाकर भगवन्निग्रह का पात्र बना भी हो, तब भी वह उनका *स्व* है और शरीर-शरीरीभाव से उनका अपृथक्सिद्ध विशेषण है।
+
+लक्ष्मण कहते हैं—
+
+> **संस्कृत मूल**  
+> न च सीता त्वया हीना न चाहमपि राघव ।  
+> मुहूर्तमपि जीवावो जलान्मत्स्याविवोद्धृतौ ॥
+>
+> **अनुवाद:** हे राघव, न सीता आपके बिना और न मैं आपके बिना एक मुहूर्त भी जीवित रह सकते हैं, जैसे जल से निकाली मछलियाँ नहीं रह सकतीं।
+
+स्वामी-दास सम्बन्ध कभी नष्ट नहीं होता। अतः भगवान् सामान्यतः कर्मानुसार फल देते हुए भी प्रपत्ति को व्याज बनाकर, दयालु पिता की तरह पुत्र को दायभाग देने की रीति से, निरतिशय फल दे सकते हैं।
+
+**निरुपाधिक गुणों की विशेष शक्ति**
+
+तीसरी विशेषता भगवान् की निरुपाधिक करुणा और उससे सम्बद्ध गुण हैं। ये जीव से कोई प्रतिफल माँगते नहीं। इसलिए प्रपत्ति जैसा अल्प व्यापार भी मोक्ष जैसे महाफल का अवसर बन सकता है। औदार्य, सौलभ्य, सौशील्य, वात्सल्य आदि के कारण वे उस अल्प कर्म को भी अपने ऊपर महान् उपकार मान लेते हैं।
+
+**स्वतन्त्र सङ्कल्प की विशेष शक्ति**
+
+चौथी विशेषता यह है कि उनके रक्षण-सङ्कल्प को किसी अन्य सहायक की आवश्यकता नहीं। सत्यसङ्कल्प उत्पन्न हो जाने पर कोई बाधा उसे रोक नहीं सकती। यदि कोई विरोधी कारण सामने आये तो भगवान् उसे हटाने में समर्थ हैं। अतः उनकी शीघ्र फलदानशीलता क्षुद्र देवताओं के अविवेक जैसी नहीं; वह सर्वशक्तिमान्, अमोघ स्वातन्त्र्य का फल है।
+
+**आश्रित के प्रयोजन को अपना मानना**
+
+पाँचवीं विशेषता यह है कि भगवान् आश्रित का प्रयोजन ही अपना प्रयोजन मानते हैं। इसलिए वे शरणागत का कुल, गुण, महत्त्व या अल्पता देखकर परमफल नहीं रोकते। उसका सिद्ध होना मानो भगवान् का अपना कार्य सिद्ध होना है।
+
+**पाँचों शङ्काओं की क्रमशः निवृत्ति**
+
+**प्रथम शङ्का — “वे मेरे अपराध जानते हैं और दण्ड देने में समर्थ हैं”**
+
+श्री का अप्रतिहत पुरुषकार होने से सर्वज्ञ और सर्वशक्तिमान् भगवान् असंख्य अपराधोंवाले शरणागत के लिए भी अभिगम्य होते हैं। शरणागत के प्रसङ्ग में वे उन अपराधों को ऐसे ग्रहण नहीं करते जैसे वे अभिगमन में बाधक हों।
+
+व्याख्या स्मरण करती है—
+
+> **संस्कृत मूल**  
+> न स्मरत्यपकाराणां शतमप्यात्मवत्तया ।  
+> कथंचिदुपकारेण कृतेनैकेन तुष्यति ॥
+>
+> **अनुवाद:** वह अपनेपन के कारण सौ अपराध भी स्मरण नहीं करता, पर किसी प्रकार किया गया एक उपकार भी उसे प्रसन्न कर देता है।
+
+जो सर्वज्ञता अपराध जानती है, वही यह भी जानती है कि यह जीव अब शरणागत है। जो सर्वशक्ति दण्ड दे सकती है, वही अपराधों को नष्ट भी कर सकती है। श्री-सहित भगवान् उस जीव को स्वीकारते हैं जिसके लिए श्री पुरुषकार करती हैं।
+
+**दूसरी शङ्का — “वे कर्मानुसार फल देते हैं; फिर अपरिमित फल कैसे?”**
+
+सामान्यतः भगवान् कर्मानुसार फल देते हैं, यह सत्य है। किन्तु शरणागत के लिए प्रपत्ति उनकी कृपा के एक नए संचालन का स्वीकार्य अवसर बनती है। पूर्वविरोधी कर्म नष्ट होते हैं और उत्तरकर्म पूर्ववत् बन्धक नहीं रहते। सबसे महत्त्वपूर्ण बात यह कि स्वामी-दास सम्बन्ध कभी टूटा ही नहीं। दयालु पिता पुत्र को उसके दायभाग की तरह निरतिशय मोक्षफल दे सकता है।
+
+व्याख्या बार-बार कहती है कि प्रपत्ति केवल *व्याज* है—भगवान् द्वारा स्वीकार किया गया अवसर। जैसे संसार में बड़ा अपराधी भी राजा के चरणों में गिरकर क्षमा माँगने पर क्षमित हो सकता है, वैसे ही यह अल्प कर्म महान् फल की कीमत नहीं, भगवान् की कृपा को कार्य करने का निमित्त है।
+
+**तीसरी शङ्का — “पूर्णकाम भगवान् को किसी से कुछ नहीं चाहिए; अल्प प्रपत्ति उन्हें कैसे वश करेगी?”**
+
+भगवान् पूर्णकाम हैं, उन्हें किसी से कोई उपकार नहीं चाहिए। फिर भी वे सुजनसार्वभौम की भाँति अत्यल्प प्रेमचिह्न से प्रसन्न हो जाते हैं और उसे अपने ऊपर बड़ा उपकार मानते हैं; कृतज्ञ होकर आश्रित का अभिष्ट पूरा करते हैं।
+
+भगवद्गीता कहती है—
+
+> **संस्कृत मूल**  
+> पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति ।  
+> तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः ॥
+>
+> **अनुवाद:** जो मुझे भक्तिपूर्वक पत्र, पुष्प, फल अथवा जल अर्पित करता है, उस शुद्धचित्त भक्त का प्रेमोपहार मैं ग्रहण करता हूँ।
+
+कुचेल का थोड़ा-सा पृथुक भी भगवान् को प्रेम से बाँध गया। भगवान् भक्तों को स्वयं “उदार” कहते हैं—
+
+> **संस्कृत मूल**  
+> उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम् ।
+>
+> **अनुवाद:** ये सब उदार हैं; पर ज्ञानी तो मेरे मत में मेरा आत्मा ही है।
+
+द्रौपदी की पुकार का स्मरण भी इसी भाव का उदाहरण है—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> गोविन्देति यदाक्रन्दत् कृष्णा मां दूरवासिनम् ।  
+> ऋणं प्रवृद्धमिव मे हृदयान्नापसर्पति ॥
+>
+> **अनुवाद:** जब कृष्णा ने दूर स्थित मुझे “गोविन्द!” कहकर पुकारा, वह बढ़ा हुआ ऋण मेरे हृदय से उतरता ही नहीं।
+
+भगवान् भक्त के अल्प व्यापार को अपने ऊपर ऋण मान लेते हैं।
+
+भरत के विषय में श्रीराम की स्मृति भी यही कृतज्ञता दिखाती है—
+
+> **[क्षतिग्रस्त पाठ से पुनर्निर्मित संस्कृत मूल]**  
+> मां निवर्तयितुं योऽसौ चित्रकूटमुपागतः ।  
+> शिरसा याचितो यस्य वचनं न कृतं मया ॥
+>
+> **अनुवाद:** जो मुझे लौटाने के लिए चित्रकूट आया, उसने सिर झुकाकर मुझसे प्रार्थना की, पर मैं उसका वचन पूरा न कर सका।
+
+श्रीराम भरत की शरणागति का स्मरण ऋण और दुःख के साथ करते हैं। इस प्रकार पूर्णकाम भगवान् भी शरणागत के अल्प कर्म से अपने को बँधा मानते हैं।
+
+विभीषण समुद्र लाँघे जाने से पहले ही आ गया था। युद्ध के पश्चात् रावणादि राक्षसों के नाश के बाद रामायण कहता है—
+
+> **[पुनर्निर्मित संस्कृत मूल]**  
+> अभिषिच्य च लङ्कायां राक्षसेन्द्रं विभीषणम् ।  
+> कृतकृत्यस्तदा रामो विज्वरः प्रमुमोद ह ॥
+>
+> **अनुवाद:** लङ्का में विभीषण का राक्षसेन्द्र के रूप में अभिषेक करके श्रीराम ने अपना कार्य पूर्ण माना, चिन्तारहित हुए और अत्यन्त प्रसन्न हुए।
+
+अर्थात् शरणागत का अभिष्ट पूरा करना भगवान् अपने कार्य की सिद्धि मानते हैं।
+
+**चौथी शङ्का — “वे क्षुद्र देवताओं की तरह अविवेकी शीघ्रफलदाता नहीं; फिर शीघ्र मोक्ष कैसे?”**
+
+परमेश्वर यजन, उपासन, दीर्घ योग आदि साधनों में फल को साधन के विधान और कर्मक्षय के अनुसार क्रम से देते हैं। पर अनन्यशरण प्रपन्न, जो महाविश्वास और कार्पण्य से शरणागत हुआ है, उसके लिए भगवान् का स्वयं सङ्कल्प भिन्न है—यदि तत्काल लौकिक रक्षण अपेक्षित हो तो तत्काल, और यदि मोक्ष अपेक्षित हो तो इस शरीर के अवसान पर उसे देना। अतः यहाँ शीघ्रता अविवेक से नहीं, सत्यसङ्कल्प से है।
+
+काकासुर और विभीषण इसके दृष्टान्त हैं। भगवान् ने शरण स्वीकारते ही उनका अभिष्ट सिद्ध किया। विभीषण के प्रसङ्ग में तो समुद्र पार होने से पहले, युद्ध आरम्भ होने से पहले और रावण मारे जाने से पहले ही श्रीराम ने अभिषेक का आदेश दिया—
+
+> **[प्रति से पुनर्निर्मित संस्कृत मूल]**  
+> समुद्राज्जलमानय ।  
+> तेन चेमं महाप्राज्ञमभिषिञ्च विभीषणम् ।  
+> राजानं रक्षसां क्षिप्रं प्रसन्ने मयि मानद ॥
+>
+> **अनुवाद:** समुद्र से जल लाओ। उससे इस महाप्राज्ञ विभीषण को शीघ्र राक्षसों का राजा अभिषिक्त करो; अब मैं इस पर प्रसन्न हूँ।
+
+“शीघ्रम्” का प्रयोग यह दिखाता है कि भगवान् का सङ्कल्प किसी अन्य सहकारी कारण की प्रतीक्षा नहीं करता और अप्रतिहत है।
+
+**पाँचवीं शङ्का — “अनुपम भगवान् अत्यल्प जीवों को समान परमफल कैसे दें?”**
+
+भगवान् स्वतन्त्र हैं तथा करुणा, वात्सल्य आदि से सम्पन्न हैं। वे आश्रित का अभिष्ट ही अपना प्रयोजन मानते हैं। इसलिए आश्रित के कुल, गुण, सामर्थ्य, महत्त्व या अल्पता का तारतम्य देखकर परमफल को रोकते नहीं।
+
+दो लौकिक-सदृश उदाहरण दिये जाते हैं। श्रीरामावतार की समाप्ति पर जब वे सरयू में प्रविष्ट हुए, तब कोसल के मनुष्य ही नहीं, उनके पीछे आये पशु-पक्षी तक, बिना सांसारिक श्रेणीभेद के, सान्तानिक लोक को प्राप्त कराये गये। दूसरा उदाहरण—समृद्ध पिता अपने पुत्र को दूध देता है और साथ ही मनोरञ्जन के लिए पाले हुए तोते को भी दूध देता है; पुत्र और पक्षी की पदवी में असमानता होने पर भी स्नेह दोनों को भोग देता है। वैसे ही भगवान् पात्र की अपनी से तुलना किये बिना उसके अभिष्ट को दे सकते हैं।
+
+इस प्रकार पाँचों शङ्काओं का समाधान भगवान् की पाँच विशेषताओं से हो जाता है।
+
+**पाँच शङ्काओं का उपसंहार**
+
+ये शङ्काएँ लौकिक न्यायों से उत्पन्न हुई थीं—अपराधी के प्रति न्यायाधीश का व्यवहार, कर्म और फल का अनुपात, उपकार-प्रतिउपकार, फलदान की शीघ्रता, और उच्च-नीच का भेद। इसलिए व्याख्या भी परिचित उदाहरणों से उत्तर देती है—अन्तःपुरजन, दायभाग, अल्प उपहार से प्रसन्न सुजन-सार्वभौम, काकासुर-विभीषण, कोसलजन और पालतू तोता।
+
+इन बाधाओं को हटाने के बाद शास्त्र ही निर्णायक प्रमाण है। शास्त्र प्रपत्ति को अभिष्टसाधक बताता है, इसलिए उसमें किसी न्यूनता की कल्पना नहीं करनी चाहिए। शरणागत के विषय में भगवान् का सङ्कल्प अमोघ है।
+
+पुरुषकार, सम्बन्ध, गुण, व्यापार और प्रयोजन—इन पाँच विशेषताओं का ज्ञान महाविश्वास की पाँच बाधाओं को हटाता है। फिर भी केवल बौद्धिक ज्ञान से जीवित, स्थिर महाविश्वास स्वतः नहीं उत्पन्न होता; एक और कारण अपेक्षित है।
+
+**सदाचार्यकृपा के बिना महाविश्वास की दुरलभता**
+
+इन पाँच विशेषताओं को जान लेनेवाला भी तब तक सहज रूप से *महाविश्वास* नहीं पाता जब तक उसका ज्ञान सदाचार्य के विशेष कटाक्ष से निर्मल और संस्कारित न हो। केवल सूचना या सिद्धान्त-ज्ञान कार्यकारी नहीं होता; उसे मन में संस्कार बनना चाहिए।
+
+यह संस्कार सदाचार्यकृपा से उत्पन्न होता है, विशेषतः उनके उपदेश से। उनकी कृपा दो कार्य करती है—उपदेश देती है और उसी उपदेश के अनुकूल चलने का विवेक भी उत्पन्न करती है। जब ज्ञान आचार्य-अनुग्रह से इस प्रकार रूपान्तरित होता है, तभी शरणागति का अङ्ग *महाविश्वास* जन्म लेता है। उस संस्कार के बिना सिद्धान्तज्ञान होते हुए भी आवश्यक प्रवृत्ति न हो सकती है।
+
+इसीलिए ग्रन्थकार “सदाचार्यकटाक्षविशेष” कहते हैं। आगे वे आचार्यकृपा की इसी अनोखी अमोघता का उदाहरण देते हैं।
+
+**आचार्य-कटाक्ष की विशेष अमोघता**
+
+अब यह दिखाया जाता है कि केवल सिद्धान्त का ठीक ज्ञान पर्याप्त नहीं है। सदाचार्य का कृपापूर्ण कटाक्ष शिष्य के लिए वह कर सकता है जो उच्च देवताओं की दृष्टि भी नहीं कर सकती।
+
+**संस्कृत मूल [क्षतिग्रस्त मुद्रण से आंशिक पुनर्निर्माण]:**
+
+> एकया गुरोर्दृष्ट्या द्वाभ्यां वापि लभेत यत् ।  
+> न तत् त्रिभिरष्टाभिः सहस्रेणापि कस्यचित् ॥
+
+[**पाठ-सूचना:** पुराना मुद्रण क्षतिग्रस्त है। कन्नड व्याख्या से अर्थ निश्चयपूर्वक स्पष्ट है—गुरु की एक अथवा दो कृपादृष्टियों से जो फल मिलता है, वह रुद्र के तीन नेत्रों, चतुर्मुख ब्रह्मा के आठ नेत्रों अथवा इन्द्र के सहस्र नेत्रों से भी नहीं मिलता।]
+
+**हिन्दी अनुवाद:** गुरु की एक दृष्टि अथवा दो दृष्टियों से शिष्य जो प्राप्त कर सकता है, वह किसी को तीन, आठ अथवा सहस्र नेत्रों की दृष्टि से भी प्राप्त नहीं होता।
+
+यह केवल नेत्र-संख्या की तुलना नहीं है। शरणागति के महाविश्वास-अङ्ग के लिए दो बातें आवश्यक हैं—पुरुषकार, सम्बन्ध, गुण, व्यापार और प्रयोजनरूप भगवान् की रक्षक-महिमा का ज्ञान, और सदाचार्य की संस्कारदायिनी कृपा। इनके बिना शास्त्र को माननेवाला व्यक्ति भी प्रपत्ति के लिए आवश्यक दृढ़ महाविश्वास प्राप्त न कर सके।
+
+**महाविश्वास इतना दुरलभ क्यों प्रतीत होता है**
+
+अब साधक की दृष्टि से पाँच कठिनाइयों को फिर से दृढ़ किया जाता है। अनादि कर्म से ईश्वर-विमुख जीव कर्मयोग, ज्ञानयोग और भक्तियोग के लिए सर्वथा अयोग्य हो सकता है। असंख्य जन्मों से महान् अपराध संचित हो सकते हैं। फिर भी वह ऐसा फल चाहता है जिसे ब्रह्मा, रुद्र, इन्द्र आदि भी सरलता से नहीं पा सके—परमधाम में नित्य कैङ्कर्य।
+
+आळवन्दार की एक सूक्ति इसी असंगति को व्यक्त करती है। मुद्रित श्लोक बहुत क्षतिग्रस्त है, किन्तु टीका उसका अर्थ स्पष्ट करती है—वक्ता अशुद्ध है, योग्यताओं से रहित है, महान् योगियों के मार्ग का अधिकारी नहीं है, फिर भी वह नित्यमुक्तों के कैङ्कर्य-पद की इच्छा करता है, जिसे ब्रह्मा, रुद्र, सनकादि भी पूर्णतया चिन्तन नहीं कर सकते। अपनी पात्रता मात्र को देखकर यह इच्छा वैसी ही हास्यास्पद जान पड़ती है जैसे कुत्ते का यज्ञीय पुरोडाश की अभिलाषा करना।
+
+प्रपत्ति की अद्भुतता यही है कि उसके अनुष्ठान के लिए शरीरक्लेश, धनव्यय अथवा दीर्घ काल अपेक्षित नहीं। एक बार का भरसमर्पण, अथवा अधिकृत विधि में सम्यक् समष्टिज्ञानयुक्त एक उच्चारण भी पर्याप्त हो सकता है। फिर भी फल अपरिमित है और प्रपन्न के अपेक्षित समय में दिया जा सकता है। लघु क्रिया और महान् फल का यही अत्यधिक अन्तर असंस्कारित मन में शङ्का उत्पन्न करता है।
+
+पूर्वाचार्य एक विनोदी दृष्टान्त देते हैं। किसी सेवक से तिलों का एक बोझ उठाने को कहा गया। उसे कठिन मानकर उसने हल्का काम माँगा, तो उससे भी अधिक भारी बोझ दे दिया गया। इसी प्रकार भक्तियोग को कठिन जानकर कोई सरल प्रपत्ति की ओर आए, पर यहाँ अचल महाविश्वास का उत्पन्न होना स्वयं अत्यन्त दुरलभ है। इससे प्रपत्ति की वस्तुतः लघुता नकारित नहीं होती; केवल यह कहा जाता है कि उसका आवश्यक आन्तरिक विश्वास साधारण नहीं है।
+
+महाविश्वास उत्पन्न हो जाने पर पहले कही पाँच शङ्काएँ बाधक नहीं रहतीं—भगवान् का हमारे अपराधों को जानना, हमारे अतीत और अनन्त फल का अनुपात, प्रपत्ति-कर्म की लघुता, फल की शीघ्रता और जीव तथा परमेश्वर के बीच अपरिमेय अन्तर। इस उपाय में जाति, कुल, स्त्री-पुरुषभेद, सांसारिक गुण-कर्म, देश, काल अथवा अवस्था जैसी सीमाएँ निर्णायक नहीं हैं।
+
+**संस्कृत मूल [मुद्रित प्रमाण के आशय के अनुसार]:**
+
+> न जातिभेदं न कुलं न लिङ्गं  
+> न गुणक्रियाः ।  
+> न देशकालावस्थादीन्  
+> अयं योगो ह्यपेक्षते ॥
+
+[**पाठ-सूचना:** मुद्रित पंक्ति कई स्थानों पर दूषित है। कन्नड व्याख्या स्पष्ट रूप से कहती है कि प्रपत्ति जातिभेद, उच्च-नीच कुल, स्त्री-पुरुषभेद, गुण-कर्म की उत्कृष्टता-निकृष्टता अथवा देश-काल-अवस्था के भेद पर निर्भर नहीं।]
+
+**हिन्दी अनुवाद:** यह साधन जाति, कुल, लिङ्ग, गुण-कर्म अथवा देश-काल-अवस्था के भेद की अपेक्षा नहीं करता।
+
+अतः विरोधाभास यही है—साधक अत्यन्त हीन हो सकता है, इच्छित फल अनन्त उच्च, शरणागति अत्यन्त लघु क्रिया, और भगवान् का वचन अपरिमित उदार। जिन्हें भगवत्-कटाक्ष और आचार्य-कृपा नहीं मिली, वे इसी असमानता से विचलित होते हैं; जिन्हें मिली, उनमें महाविश्वास उत्पन्न होता है।
+
+**परत्व जानकर भी समीप न जाना**
+
+इसके बाद एक गम्भीर चेतावनी दी जाती है। भगवान् का *परत्व* जानना भी निष्फल हो सकता है यदि उसके साथ उनका *सौलभ्य* न जाना जाए। कोई सोच सकता है—“भगवान् इतने महान् हैं; मैं जैसा पापी और हीन उन्हें कैसे प्राप्त कर सकता हूँ?” यदि इस विचार से वह दूर ही रहे तो उसका सिद्धान्तज्ञान शरणागति तक नहीं पहुँचा।
+
+गोपिकाएँ इसके विपरीत उदाहरण हैं। उन्होंने भगवान् के सौलभ्य को जाना और उनकी परममहिमा से भयभीत होकर दूर नहीं रहीं। इसलिए सच्चा ज्ञानी केवल यह कहनेवाला नहीं कि भगवान् सर्वोच्च हैं, बल्कि वह है जो यह भी जानता है कि वही सर्वोच्च भगवान् स्वयं को आश्रित के लिए सुलभ बनाते हैं और फिर उनकी शरण ग्रहण करता है।
+
+*भगवद्गीता* ऐसे न आनेवालों का वर्गीकरण करती है—
+
+**संस्कृत मूल — *भगवद्गीता* ७.१५:**
+
+> न मां दुष्कृतिनो मूढाः प्रपद्यन्ते नराधमाः ।  
+> माययापहृतज्ञाना आसुरं भावमाश्रिताः ॥
+
+**हिन्दी अनुवाद:** दुष्कर्मी मेरी शरण नहीं लेते—मूढ़, मनुष्यों में अधम, जिनका ज्ञान माया द्वारा हर लिया गया है, और आसुरी भाव को ग्रहण करनेवाले।
+
+टीका क्रमशः अर्थ बताती है। मूढ़ विपरीतज्ञान से प्रकृतिभोग में आसक्त रहता है। नराधम भगवान् के विषय में कुछ सामान्य ज्ञान रखता है, फिर भी दुष्कर्मवश उनकी शरण नहीं लेता। मायया अपहृतज्ञान अपनी कुतर्कशक्ति से भगवान् के स्वरूप और ऐश्वर्य के ज्ञान को भी विकृत करता है। आसुरभाव वाला उनके स्वरूप-महिमा को जानकर भी द्वेष करता है। अन्तिम प्रकार सबसे निकृष्ट है।
+
+इसलिए कुछ जानकर भी न शरण जाना, केवल न जानने से भी एक अर्थ में अधिक दोषपूर्ण है। जो ज्ञान आश्रय तक न पहुँचाए, उसने अपना प्रयोजन पूरा नहीं किया।
+
+ग्रन्थकार इसे कारिका में संक्षेपित करते हैं—
+
+**संस्कृत मूल [कन्नड व्याख्या से पुनर्निर्मित]:**
+
+> पारम्यं ज्ञाय नोपगच्छेन्नराधमः ।  
+> सौलभ्यवेदी भजते कश्चित् स परमास्तिकः ॥
+
+**हिन्दी अनुवाद:** जो भगवान् का परत्व जानकर भी उनके समीप नहीं जाता वह नराधम है; जो उनके सौलभ्य को जानकर उनका भजन करता है वही परम आस्तिक है।
+
+**द्वय में महाविश्वास, कार्पण्य और गोप्तृत्ववरण का अनुसन्धान कहाँ किया जाए**
+
+अब ग्रन्थकार शरणागति के अङ्गों के कारणों से आगे बढ़कर यह बताते हैं कि द्वयमन्त्र में उनका अनुसन्धान कहाँ करना चाहिए। श्री के पुरुषकार और भगवान् के रक्षक-गुणों के ज्ञान से उत्पन्न महाविश्वास, *कार्पण्य*, और भगवान् को रक्षकरूप में चुनने की प्रार्थना—ये सभी द्वय के पूर्वखण्ड में निहित हैं।
+
+इन अर्थों को **शरणं प्रपद्ये** पदों में बाँटा गया है। विश्वास की महानता **प्र-** उपसर्ग से व्यक्त होती है—साधक भगवान् की ओर साधारणतः नहीं, बल्कि निश्चयपूर्वक और उत्कट रूप से आश्रय करता है। *शरण* से संयुक्त *प्रपत्ति* स्वयं विश्वास के स्वरूप को दिखाती है। **प्रपद्ये** का उत्तमपुरुष-रूप साधक को भगवान् के सामने खड़ा करता है—“मैं अनन्यशरण हूँ; अपराधों से भरा हूँ; मेरे पास अपना कोई स्वतन्त्र उपाय नहीं।” यही *कार्पण्य* का आन्तरिक भाव है।
+
+टीका *अहिर्बुध्न्य-संहिता* का वचन स्मरण कराती है—
+
+> अहमस्म्यपराधानामालयोऽकिञ्चनोऽगतिः ।
+
+**हिन्दी अनुवाद:** मैं अपराधों का आश्रय हूँ; मेरे पास कोई स्वतन्त्र साधन नहीं और कोई दूसरी गति नहीं।
+
+अतः “प्रपद्ये” कहनेवाला “मैं” आत्मविश्वासी कर्ता नहीं, बल्कि अपनी असहायता और पूर्ण परतन्त्रता को पहचाननेवाला जीव है। यह व्याख्या ग्रन्थकार की नवीन कल्पना नहीं; महान् आचार्य, विशेषतः श्रीरामानुज *शरणागतिगद्य* में, समर्पण करनेवाले “अहं” को इसी प्रकार अनन्यशरण मानते हैं।
+
+**भगवान् को उपाय मानना ही गोप्तृत्ववरण को भी समाहित करता है**
+
+अब प्रश्न उठता है—**शरणं प्रपद्ये** से भगवान् को उपाय मानना स्पष्ट है; पर पृथक् अङ्ग *गोप्तृत्ववरण*, अर्थात् “आप मेरे रक्षक बनें” ऐसा वरण, कहाँ है?
+
+उत्तर है—वह उसी में अन्तर्भूत है। जब मैं महाविश्वास से कहता हूँ, “मैं आपको अपने रक्षण का उपाय मानकर ग्रहण करता हूँ,” तब “आप मुझे रक्षित करें” यह इच्छा उसी निश्चय में निहित है। हर बार उसे पृथक् वाक्य में बोलना आवश्यक नहीं। जहाँ *शरण* का अर्थ रक्षक-उपाय है, वहाँ रक्षण-प्रार्थना स्वाभाविक रूप से उससे निकलती है।
+
+विभीषण-प्रसङ्ग पुनः स्मरण कराया जाता है। “मैं राम की शरण में आया हूँ” और आगे राज्य, जीवन, सुख आदि को राम पर निर्भर बतानेवाले वचनों से सिद्ध होता है कि आश्रय और रक्षण-याचना व्यवहारतः अलग नहीं हैं।
+
+**अहिर्बुध्न्य-संहिता में शरणागति की परिभाषा**
+
+**संस्कृत मूल — *अहिर्बुध्न्य-संहिता* ३७ [उद्धृत पाठ]:**
+
+> अहमस्म्यपराधानामालयोऽकिञ्चनोऽगतिः ।  
+> त्वमेवोपायभूतो मे भवेति प्रार्थनामतिः ।  
+> शरणागतिरित्युक्ता सा देवेऽस्मिन् प्रयुज्यताम् ॥
+
+**हिन्दी अनुवाद:** “मैं अपराधों का आश्रय हूँ; मैं आकिञ्चन हूँ और मेरी कोई दूसरी गति नहीं। आप ही मेरे लिए उपाय बनें”—इस प्रकार की प्रार्थनामयी बुद्धि को शरणागति कहा गया है। इसे इसी भगवान् में प्रयुक्त किया जाए।
+
+टीका “आप ही मेरे उपाय बनें” पर विशेष बल देती है। प्रपन्न दीर्घ और कठिन उपासना-पथ का अधिकारी नहीं। इसलिए वह यह नहीं कहता—“मुझे शक्ति दें ताकि मैं स्वयं कठिन साधन करके अपने को बचाऊँ।” वह भगवान् से ही कहता है कि वे स्वयं उपाय का स्थान ग्रहण करें।
+
+उसी संहिता में बताया गया है कि **शरण** शब्द भिन्न प्रसङ्गों में निवास, रक्षक अथवा उपाय के अर्थ में प्रयुक्त हो सकता है। यहाँ मुख्य अर्थ **उपाय** है। द्वय केवल यह नहीं कहता कि “मैं ऐसे व्यक्ति के पास जाता हूँ जो रक्षक है”; बल्कि “मैं स्वयं उन्हीं को अपने रक्षण का उपाय स्वीकार करता हूँ।” यही मुख्य तात्पर्य है।
+
+**उपाय-अर्थ ही मुख्य क्यों है**
+
+भरन्यास कर चुका जीव अपने रक्षण का भार भगवान् पर रख चुका है। उसके बाद मुक्ति के लिए कोई दूसरा स्वतन्त्र साधन बाकी नहीं रहता। यदि *शरण* को केवल सामान्य “रक्षक” अर्थ में लें, तो अन्य उपायों के त्याग का यह निर्णायक सिद्धान्त पर्याप्त रूप से व्यक्त न होगा। इसलिए यहाँ *उपाय*-अर्थ श्रेष्ठ है।
+
+किन्तु इससे *गोप्तृत्ववरण* नष्ट नहीं होता। “उपाय” शब्द चेतन अथवा अचेतन साधन दोनों के लिए हो सकता है; पर यहाँ उपाय स्वयं सर्वज्ञ, करुणामय, संकल्पशील परमपुरुष हैं। इसलिए उन्हें उपाय मानना स्वाभाविक रूप से यह भी कहता है—“आप ही रक्षण का कार्य करें।”
+
+इसीलिए शास्त्र दोनों भावों को साथ रखता है—
+
+**संस्कृत मूल:**
+
+> रक्षिष्यतीति विश्वासो गोप्तृत्ववरणं तथा ।
+
+**हिन्दी अनुवाद:** “वे मुझे अवश्य रक्षित करेंगे”—यह विश्वास है; और इसी के साथ उन्हें रक्षक के रूप में वरण करना है।
+
+एक और वचन उद्धृत है—
+
+**संस्कृत मूल [मुद्रित पाठ से आंशिक पुनर्निर्माण]:**
+
+> सर्वज्ञोऽपि हि ... सदा कारुणिकोऽपि ...  
+> संसारतन्त्रवाहित्वाद् रक्षापेक्षां प्रतीक्षते ॥
+
+[**पाठ-सूचना:** बीच के कुछ शब्द अत्यन्त दूषित हैं; कन्नड टीका अर्थ स्पष्ट करती है।]
+
+**हिन्दी अनुवाद:** यद्यपि वे सर्वज्ञ हैं और सदा करुणामय हैं, फिर भी संसार-व्यवस्था का वहन करने के कारण वे जीव की “मुझे रक्षित करें” ऐसी अपेक्षा की प्रतीक्षा करते हैं।
+
+भगवान् हृदय जानते हैं और उनकी करुणा को जगाने की आवश्यकता नहीं। फिर भी वे देहधारी जगत् की सार्थक व्यवस्था मिटाकर, बिना इच्छा और बिना आश्रय, सबको एक ही फल नहीं दे देते। जीव अपने कर्मानुसार भिन्न इच्छाएँ लेकर आते हैं। इसलिए “मुझे रक्षित करें; मुझे मोक्ष दें” ऐसा स्पष्ट अभिमुख भाव आवश्यक है।
+
+अदिति का उदाहरण दिया गया है। स्वयं कृष्ण कल्पवृक्ष के समान सामने होने पर भी उसने अपने मन की सीमित इच्छा के अनुसार माँगा, मोक्ष नहीं। दोष भगवान् की शक्ति में नहीं, याचक की इच्छा में है।
+
+**संस्कृत मूल [अत्यन्त क्षतिग्रस्त उद्धरण से आंशिक पुनर्निर्माण]:**
+
+> समाच्छादनप्राया वाञ्छा कल्पद्रुमादपि ...
+
+[**पाठ-सूचना:** पूरा श्लोक विश्वसनीय रूप से पुनर्निर्मित नहीं किया जा सकता। टीका का स्पष्ट तात्पर्य है—कल्पवृक्ष के सामने भी दुर्भाग्यशाली व्यक्ति केवल वस्त्र माँग सकता है; सीमा दाता में नहीं, माँगनेवाले में है।]
+
+यदि भगवान् केवल करुणा के कारण, जीव की इच्छा अथवा शरणागति की परवाह किये बिना सबको मोक्ष दे दें, तो संसार-व्यवस्था ही समाप्त हो जाए और योग्य-अयोग्य का व्यवहार अर्थहीन हो। इसलिए *गोप्तृत्ववरण*—भगवान् से रक्षण माँगना—शरणागति का सार्थक अङ्ग है।
+
+इस प्रकार **शरणं प्रपद्ये** में *शरण* मुख्यतः भगवान् को उपाय बताता है; और चूँकि वह उपाय चेतन परमेश्वर हैं, उसी अर्थ से “मेरे रक्षक बनें” यह प्रार्थना भी अर्थतः सिद्ध होती है। महाविश्वास और गोप्तृत्ववरण परस्पर विरोधी नहीं, बल्कि साथ-साथ उदित होते हैं।
+
+**एक ही शब्द में दो परस्पर सम्बद्ध अर्थ**
+
+अब भाषिक शङ्का का समाधान किया जाता है। *शरण* शब्द का एक ही प्रयोग दो स्वतन्त्र मुख्य अर्थों को प्रत्यक्ष अभिधा से एक साथ व्यक्त नहीं कर सकता। इसलिए यहाँ स्वतन्त्र प्रपन्न के लिए जो भाव विशेष और मुख्य है—भगवान् स्वयं उपाय हैं ऐसा दृढ़ अध्यवसाय—उसे शब्द का प्रत्यक्ष अर्थ माना गया है। उन्हें रक्षक के रूप में चुनना, जो प्रत्येक रक्षणार्थी के लिए सामान्य है, उसी प्रत्यक्ष अर्थ से अर्थतः निष्पन्न होता है।
+
+अतः मन्त्र एक ही शब्द में दो असम्बद्ध अर्थ नहीं ठूँसता। *शरण* प्रत्यक्षतः भगवान् को उपाय बताता है; और जब वही उपाय चेतन परमेश्वर हैं, तब “यही मुझे रक्षित करें” ऐसा *गोप्तृत्ववरण* स्वाभाविक रूप से उससे निकलता है।
+
+**आचार्योपदेश का तमिल सार-वचन**
+
+अगले तमिल पाशुर में पहले कही शिक्षा का सार है। हमारे प्रति निरपेक्ष प्रेम से प्रेरित आचार्यों ने यह सिखाया कि किस परमपुरुष का आश्रय लेना चाहिए और अपने रक्षण का भार उन पर कैसे रखना चाहिए। उन्होंने हमें ब्रह्मा, रुद्र, इन्द्र आदि सीमित जीवों के पास जाकर अनादि संसार-दुःख हटाने की याचना करने से रोका।
+
+**तमिल मूल [क्षतिग्रस्त मुद्रण से सुरक्षित अंश]:**
+
+> பரனை வரிக்கும் வகை ...  
+> ... உபாயமில்லாத் துருவில் துணையாம் பிறனை ...  
+> உருவு இத்தனை இன்றி ஒத்தார் என நின்றும் பிறர் ...  
+> பிறவித்துயர் கெழு நீக்க இறைக்கும் பிள்ளையரே ॥
+
+[**पाठ-सूचना:** स्कैन बहुत क्षतिग्रस्त है। कन्नड टीका से सम्पूर्ण दार्शनिक आशय निश्चित है; अनिश्चित तमिल अक्षरों को मन से पूरा नहीं किया गया।]
+
+**हिन्दी अनुवाद:** हमारे आचार्यों ने प्रेमपूर्वक हमें सिखाया कि परम पुरुष को किस प्रकार शरण चुनना है और जब कोई दूसरा उपाय न रहे तो वही हमारा सहायक कैसे बनता है। उन्होंने हमें अपने समान सीमित अन्य जीवों के पास जाकर जन्म-दुःख दूर करने की याचना करने से भी रोका।
+
+टीका इस पाशुर में शरणागति के अङ्ग दिखाती है। “कोई दूसरा उपाय नहीं” आकिञ्चन्य है; “वही सहायक बनता है” महाविश्वास है; रक्षण की याचना गोप्तृत्ववरण है; ब्रह्मा-रुद्रादि के पास संसार-दुःख निवारण के लिए न जाना प्रातिकूल्यवर्जन है, और उसी से अनुकूल आचरण का सङ्कल्प भी सिद्ध होता है।
+
+यह पाशुर पूर्ववर्ती परदेवता-पारमार्थ्य-विचार को भी पुनः स्थापित करता है। ब्रह्मा, रुद्र आदि तत्त्वतः हमारे समान परतन्त्र जीव हैं; उच्च पदों पर होने पर भी स्वतन्त्र मोक्षदाता नहीं। श्रीमन्नारायण ही परमदेव हैं और शरीर-शरीरी, रक्षक-रक्ष्य, शेष-शेषी आदि मुख्य सम्बन्धों से हमसे जुड़े हैं। श्री के साथ अविनाभाव-सम्बन्ध भी उन्हीं की विशिष्टता है।
+
+**प्रपत्ति के प्रत्येक अङ्ग का प्रयोजन**
+
+अब प्रारम्भिक वचन का विस्तार करके प्रत्येक अङ्ग का फल बताया जाता है।
+
+**संस्कृत मूल [इस विभाग की समापन-कारिका से पुनर्निर्मित]:**
+
+> प्रख्यातः पञ्चषाङ्गः सकृदिति भगवच्छासनैर् एष योगः ।  
+> तत्र द्वाभ्यामपायाद् विरतिरनितरोपायता चैकेन बोध्या ।  
+> एकेन स्वान्तदार्ढ्यं निजभरविषयेऽन्येन तत्साध्यतेच्छा ।  
+> तत्त्वज्ञानप्रयुक्ता त्विह सहपरिकरे तदधीन्यादिबुद्धिः ॥
+
+[**पाठ-सूचना:** कुछ समास मुद्रण में धुँधले हैं; नीचे दिया अर्थ कन्नड व्याख्या द्वारा स्पष्ट किया गया है।]
+
+**हिन्दी अनुवाद:** भगवान् के शास्त्रों में यह साधन पाँच अथवा अन्य गणना में छह अङ्गों वाला और एक बार किया जानेवाला प्रसिद्ध है। उनमें दो अङ्गों से अपाय से निवृत्ति होती है; एक से दूसरे उपाय का अभाव जाना जाता है; एक से समर्पित भार के विषय में मन की दृढ़ता होती है; दूसरे से यह इच्छा उत्पन्न होती है कि वही भगवान् उस फल को सिद्ध करें। और इन परिकरों सहित इस प्रपत्ति में कर्तृत्वादि की भगवान्-अधीनता की बुद्धि तत्त्वज्ञान से उत्पन्न होती है।
+
+**आनुकूल्यसङ्कल्प** और **प्रातिकूल्यवर्जन** भगवान् की आज्ञा के उल्लङ्घन से उत्पन्न निग्रह-रूप अपाय से बचाते हैं।
+
+**कार्पण्य** *अनितरोपायता* का ज्ञान कराता है—मेरे पास अन्य कोई स्वतन्त्र मोक्षोपाय नहीं। इससे अपनी सामर्थ्य पर अहंकार समाप्त होता है।
+
+**महाविश्वास** समर्पित रक्षण-भार के विषय में मन को अचल करता है। प्रपन्न अब संशयवश अन्य देवताओं अथवा अन्य उपायों की ओर नहीं भागता।
+
+**गोप्तृत्ववरण** यह इच्छा है कि समर्पण का अभिष्ट फल भगवान् स्वयं सिद्ध करें। यह अस्पष्ट शुभकामना नहीं, बल्कि चुने हुए रक्षक से भार-सिद्धि की सचेत प्रार्थना है।
+
+इन पाँच के साथ मुमुक्षु को यह तत्त्वबुद्धि भी होनी चाहिए कि उसका कर्तृत्व भगवान्-अधीन है, वह भगवान् का शेष है, और फल भी अन्ततः भगवान् के लिए है। यह बुद्धि शास्त्रजन्य तत्त्वज्ञान से आती है।
+
+**पाँच अङ्ग और छह अङ्ग—दोनों कथन कैसे सही हैं**
+
+दोनों गणनाओं में विरोध नहीं। पाँच-अङ्ग परम्परा में *आत्मनिक्षेप* मुख्य अङ्गी है और अन्य पाँच उसके अङ्ग। दूसरी गणना में अङ्गी को भी साथ गिनने से छह होते हैं। मुमुक्षु के व्यवहार में फलासक्ति और स्वतन्त्र कर्तृत्व के त्याग को भी स्पष्ट किया जाता है; वह कोई पृथक् सातवाँ प्रतिस्पर्धी कर्म नहीं, बल्कि प्रपत्ति तथा सभी निवृत्तिधर्मों के अनुष्ठान की उचित मनोवृत्ति है।
+
+टीका *प्रवृत्तिधर्म* और *निवृत्तिधर्म* का भेद बताती है। प्रवृत्ति लौकिक अथवा स्वर्गीय भोग की ओर ले जाकर पुनरावृत्ति का कारण बनती है; निवृत्ति मोक्ष और अपुनरावृत्ति की ओर ले जाती है।
+
+**संस्कृत मूल [उद्धृत]:**
+
+> प्रवृत्तिः पुनरावृत्तिर्निवृत्तिः परमागतिः ।
+
+**हिन्दी अनुवाद:** प्रवृत्ति पुनरागमन का कारण है; निवृत्ति परमगति की ओर ले जाती है।
+
+यदि शरणागति संसारिक फल की आसक्ति से की जाए तो वह प्रवृत्तिमुखी बन सकती है। मुमुक्षु के लिए उसमें फलासक्ति तथा स्वतन्त्र कर्तृत्व का त्याग आवश्यक है; इस प्रकार वह परमपुरुषार्थ की ओर उन्मुख निवृत्तिधर्म बनती है।
+
+कर्तृत्व की अधीनता और भगवान् द्वारा मुक्ति-साधक बुद्धि देने के लिए गीता स्मरण की जाती है—
+
+> **संस्कृत मूल — *भगवद्गीता* १८.१४:**  
+> अधिष्ठानं तथा कर्ता करणं च पृथग्विधम् ।  
+> विविधाश्च पृथक्चेष्टा दैवं चैवात्र पञ्चमम् ॥
+
+और
+
+> **संस्कृत मूल — *भगवद्गीता* १०.१०:**  
+> तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम् ।  
+> ददामि बुद्धियोगं तं येन मामुपयान्ति ते ॥
+
+**हिन्दी अनुवाद:** जो प्रेमपूर्वक निरन्तर मेरा भजन करते हैं, उन्हें मैं वह बुद्धियोग देता हूँ जिससे वे मुझे प्राप्त होते हैं।
+
+लक्ष्मण के क्रोध को शान्त करते हुए श्रीराम भी कैकेयी-प्रसङ्ग को केवल मनुष्य-कृत कर्म न मानकर दैवाधीन व्यवस्था की ओर संकेत करते हैं। इसलिए ज्ञानी प्रपन्न अपने कर्तृत्व अथवा फल को स्वतन्त्र नहीं मानता।
+
+**प्रपत्ति एक ही बार की जाती है**
+
+भक्तियोग से इसका बड़ा भेद बताया जाता है। ध्यानरूप उपासना जीवनपर्यन्त बार-बार की जाती है। स्वतन्त्र प्रपत्ति निर्णायक भारसमर्पण होने से एक बार की जाती है।
+
+सकृत्कृत्यता के अनेक प्रमाण देकर श्रीराम का प्रसिद्ध व्रत उद्धृत होता है—
+
+**संस्कृत मूल — *रामायण*, युद्धकाण्ड:**
+
+> सकृदेव प्रपन्नाय तवास्मीति च याचते ।  
+> अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ॥
+
+**हिन्दी अनुवाद:** जो केवल एक बार मेरी शरण आकर “मैं आपका हूँ” ऐसा याचना करता है, उसे मैं सभी प्राणियों से अभय देता हूँ। यह मेरा व्रत है।
+
+अतः प्रपत्ति का एकबारगी स्वरूप किसी उत्तरकालीन आचार्य की निजी कल्पना नहीं; भगवान् के वचन और महर्षियों के ग्रन्थों में प्रसिद्ध है। यह किसी स्नान का विकल्प, गौण अनुष्ठान अथवा “वास्तविक” उपासना का अस्थायी प्रतिस्थापन नहीं, बल्कि स्वयं शास्त्रप्रसिद्ध महान् उपाय है।
+
+**अङ्गों के विशिष्ट फल**
+
+आनुकूल्यसङ्कल्प और प्रातिकूल्यवर्जन जानबूझकर की जानेवाली आज्ञालङ्घनजन्य नयी विपत्ति को रोकते हैं। कार्पण्य अन्य स्वतन्त्र उपायों के भरोसे को नष्ट करता है। महाविश्वास भरन्यास के बाद मन को डगमगाने नहीं देता और संशयवश अन्य देवताओं अथवा साधनों की ओर जाने से रोकता है। गोप्तृत्ववरण अभिष्ट फल की सिद्धि को भगवान् पर ही निश्चित करता है।
+
+इस भाग के अन्त में टीका संकेत करती है कि प्रपन्नस्वरूप के मुख्य विरोधियों में अन्यदेवताश्रय और भगवद्भक्तों के प्रति अनुचित आचरण विशेष महत्त्व रखते हैं। आगे इनके विषय में अधिक विस्तार होगा।
+
+**अङ्गों की उत्तरकालीन उपयोगिता, पर वे नये अङ्ग नहीं बनते**
+
+अब यह भेद समझाया जाता है कि कोई भाव **प्रपत्तिकाल में अङ्ग** हो सकता है और वही भाव बाद में भी आध्यात्मिक रूप से उपयोगी रह सकता है। भरन्यास करते समय सभी परिकरों का उपस्थित होना आवश्यक है, क्योंकि साङ्ग प्रपत्ति ही पूर्ण और फलदायिनी है। पर वे बाद में फिर से किये जानेवाले नये अङ्ग नहीं बन जाते।
+
+कार्पण्य बाद में दैन्यरूप होकर भगवान् की करुणा को आकृष्ट करता है। महाविश्वास बाद में चित्त को स्थिर रखता है और अन्य उपायों की ओर पुनः झुकाव रोकता है। गोप्तृत्ववरण बाद में भी यह निश्चय रखता है कि समर्पित फल उन्हीं से सिद्ध होना है। इनकी उत्तरकालीन उपयोगिता प्रपत्ति की पुनरावृत्ति नहीं बनाती।
+
+**कर्तृत्व और फल की भगवान्-अधीनता**
+
+अब मुमुक्षु की प्रपत्ति के साथ रहनेवाली विशिष्ट तत्त्वबुद्धि पर विचार है—मेरा कर्तृत्व भगवान्-अधीन है, मैं उनका शेष हूँ, और फल भी उन्हीं का है। शास्त्र बार-बार यह परतन्त्रता सिखाता है।
+
+**संस्कृत मूल — *बृहदारण्यक उपनिषद्* के अन्तर्हित वचन:**
+
+> य आत्मनि तिष्ठन् ... य आत्मानमन्तरो यमयति ... एष त आत्मान्तर्याम्यमृतः ।
+
+**हिन्दी अनुवाद:** जो आत्मा के भीतर स्थित है, भीतर से आत्मा को नियन्त्रित करता है—वही तुम्हारा आत्मा, अन्तर्यामी और अमृत है।
+
+इसी परम्परा में जीव को परमात्मा का शरीर कहा जाता है और यह भी कहा जाता है कि जिसे ऊपर उठाना चाहते हैं उससे भगवान् साधुकर्म करवाते हैं।
+
+**संस्कृत मूल — *भगवद्गीता* १८.६१:**
+
+> ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति ।  
+> भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया ॥
+
+**हिन्दी अनुवाद:** हे अर्जुन, ईश्वर सभी प्राणियों के हृदय में स्थित हैं और माया से मानो यन्त्र पर चढ़े हुए सब प्राणियों को घुमाते हैं।
+
+टीका तुरन्त नियतिवाद का निषेध करती है। भगवान् अन्तर्यामी हैं, पर जीव का अपना प्रयत्न और अभिप्राय भी वास्तविक है; तभी शास्त्रीय विधि-निषेध सार्थक हैं। भगवान् जीव की शक्ति और क्रिया को सम्भव करते हैं, पर नैतिक व्यवस्था नष्ट नहीं करते।
+
+**संस्कृत मूल — *भगवद्गीता* १५.१५:**
+
+> सर्वस्य चाहं हृदि सन्निविष्टो  
+> मत्तः स्मृतिर्ज्ञानमपोहनं च ।
+
+**हिन्दी अनुवाद:** मैं सबके हृदय में स्थित हूँ; मुझसे स्मृति, ज्ञान और उनका अपोहन होता है।
+
+**संस्कृत मूल — *भगवद्गीता* १०.८:**
+
+> अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते ।
+
+**हिन्दी अनुवाद:** मैं सबका उद्गम हूँ; मुझसे सब कुछ प्रवर्तित होता है।
+
+कर्म के पाँच कारण भी उद्धृत हैं—
+
+**संस्कृत मूल — *भगवद्गीता* १८.१४–१५:**
+
+> अधिष्ठानं तथा कर्ता करणं च पृथग्विधम् ।  
+> विविधाश्च पृथक्चेष्टा दैवं चैवात्र पञ्चमम् ॥  
+> शरीरवाङ्मनोभिर्यत् कर्म प्रारभते नरः ।  
+> न्याय्यं वा विपरीतं वा पञ्चैते तस्य हेतवः ॥
+
+**हिन्दी अनुवाद:** अधिष्ठान, कर्ता, विविध करण, भिन्न-भिन्न चेष्टाएँ और पाँचवाँ दैव—शरीर, वाणी और मन से मनुष्य जो भी कर्म आरम्भ करता है, उचित हो अथवा विपरीत, ये पाँच उसके कारण हैं।
+
+बादरायण का सिद्धान्त भी स्मरण किया जाता है कि भगवान् की प्रेरणा जीव के प्रयत्न की अपेक्षा रखते हुए ही कार्य करती है; तभी शास्त्र की आज्ञाएँ और निषेध अर्थवान् रहते हैं।
+
+इन प्रमाणों से प्रपन्न की बुद्धि बनती है—“मेरा कर्तृत्व स्वतन्त्र नहीं; भगवान्-अधीन है। फल भी उनका है। यह कर्म भी उनके लिए है।” इसलिए प्रपत्ति स्वतन्त्र कर्तृत्व और फल-ममता के त्याग के साथ की जाती है।
+
+कारिका में प्रयुक्त विशेष अव्यय पाँच सामान्य परिकरों और इस व्यापक तत्त्वबुद्धि का भेद दिखाता है। पाँच अङ्ग विशेषतः प्रपत्ति-अनुष्ठान के अङ्ग हैं; स्वतन्त्र कर्तृत्व और फल-ममता का त्याग मुमुक्षु के सभी निवृत्तिधर्मों में सामान्य है।
+
+**एकादश अधिकार का उपसंहार**
+
+इस प्रकार तिरुनारायणपुरम् विजयाराघवशर्मकृत कन्नड **आचार्यहृदयान्वेषिणी** में *श्रीमद्रहस्यत्रयसार* के एकादश **परिकरविभागाधिकार** का समापन होता है।
+
+> श्रीमते श्रीनिवासमहादेशिकाय नमः ।
+
+**हिन्दी अनुवाद:** श्रीनिवास महादेशिक को नमस्कार।
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+११. अङ्गविभागाधिकारः (प्रपत्ति के अंगों का वर्गीकरण)
+
+भगवान् के प्रति प्रपत्ति, जो भरन्यास—अर्थात् अपनी रक्षा के दायित्व का भगवान् को समर्पण—के स्वरूप वाली है, वेदों जैसे शास्त्रों में कुछ विशिष्ट अंगों से युक्त रूप में विहित है। ये अंग एक विशिष्ट स्वरूप एवं परिमाण वाले हैं और उन भगवान् के प्रति अनिवार्य रूप से केवल एक बार ही सम्पादित किए जाते हैं, जो करुणा के दिव्य सागर हैं, जो सम्पूर्ण विश्व का उसके भीतर से नियमन करते हैं, और जो पहले से ही संसार के विनाश के लिए उद्यत हैं।
+
+प्रपत्ति के अंग (सहायक)
+
+इस विद्या (न्यासविद्या अथवा प्रपत्ति) के अंग (सहायक) ये हैं—(1) इसके पश्चात् जो कुछ भगवान् को अनुकूल हो, उसे करने का संकल्प अथवा इच्छा (आनुकूल्यसंकल्प); (2) जो कुछ उन्हें अप्रिय हो, उसका त्याग (प्रातिकूल्यवर्जन); (3) असहायता (कार्पण्य); (4) परम विश्वास (महाविश्वास); तथा (5) उनकी रक्षा की याचना अथवा प्रार्थना (गोप्तृत्ववरण)।
+
+कभी-कभी कहा जाता है कि शरणागति छह प्रकार की है—(1) जो कुछ भगवान् को प्रिय हो, उसे करने का संकल्प (आनुकूल्यसंकल्प); (2) जो कुछ उन्हें अप्रिय हो, उसका त्याग (प्रातिकूल्यवर्जन); (3) यह विश्वास कि वे रक्षा करेंगे (महाविश्वास); (4) उनकी रक्षा की याचना (गोप्तृत्ववरण); (5) आत्मा का समर्पण (आत्मनिक्षेप); तथा (6) असहायता का भाव (कार्पण्य)।
+
+इस तथा अन्य वचनों में इसे छह-अंगों वाला इसलिए कहा गया है कि अंगी—अर्थात् प्रपत्ति अथवा आत्मसमर्पण—को भी उसके अंगों (सहायकों) में सम्मिलित कर लिया गया है, ठीक वैसे ही जैसे 'अष्टांगयोग' शब्द में। अष्टांगयोग वस्तुतः ध्यानयोग है, जो यम, नियम, आसन, प्राणायाम, प्रत्याहार, ध्यान, धारणा तथा समाधि से युक्त कहा जाता है, जहाँ समाधि—जो अंगी है—को उसके अंगों में सम्मिलित कर लिया गया है।
+
+इनमें से एक अंगी है और अन्य अंग हैं—यह इस श्लोक से स्पष्ट है—
+
+'न्यास अथवा आत्मसमर्पण, जिसका पर्याय शब्द "निक्षेप" है, पाँच अंगों वाला है और सन्न्यास, त्याग तथा शरणागति भी कहलाता है।'
+
+अहिर्बुध्न्यसंहिता से एक अतिरिक्त अंग
+
+अहिर्बुध्न्यसंहिता में कहा गया है—
+
+'मैं भगवान् के प्रति जो आत्म-समर्पण (प्रपत्ति) करता हूँ, वही मेरे लिए नित्य फल-सिद्धि है। मैं इससे भिन्न कोई अन्य फल नहीं चाहता।'
+
+आत्म-समर्पण से भिन्न किसी अन्य फल की अभिलाषा का यह अभाव मुख्य अंग माना जाता है। फल की अभिलाषा इसके विरुद्ध है।
+
+यह अन्य अंग, अर्थात् किसी परवर्ती परिणाम अथवा फल की अभिलाषा का अभाव, मोक्ष के लिए किए जाने वाले आत्म-समर्पण में आवश्यक है, किन्तु प्रपत्ति के प्रत्येक रूप में नहीं। फल अथवा परिणाम के प्रति समस्त आसक्ति का, तथा अपने कर्तृत्व की धारणा का त्याग, कर्मयोग जैसे समस्त निवृत्ति-रूपों में समान है। मोक्ष की अभिलाषा रखने वाले व्यक्ति को, समस्त अंगों-सहित भगवान् के प्रति अपने आत्म-समर्पण के समय, यह विचार धारण करना चाहिए।
+
+मुख्य अंगों की व्याख्या
+
+इन अंगों में, आनुकूल्यसंकल्प तथा प्रातिकूल्यवर्जन की अनिवार्य शर्त यह ज्ञान है कि व्यक्ति केवल लक्ष्मीपति के लिए ही विद्यमान है—जिनके लिए समस्त वस्तुएँ एवं प्राणी विद्यमान हैं—और अतएव उसे, कर्म तथा अकर्म दोनों के द्वारा, वह करना चाहिए जो उन्हें प्रिय हो। इससे यह निष्कर्ष निकलता है कि जो प्रिय हो उसे करने के संकल्प तथा जो अप्रिय हो उसके त्याग द्वारा, मनुष्य भगवान् की आज्ञा के उल्लंघन से बचता है।
+
+कार्पण्य अथवा असहायता, पूर्व अध्याय में वर्णित अपने आकिञ्चन्य तथा अनन्यगतित्व जैसे अन्य धर्मों का ध्यान है, अथवा उससे उत्पन्न होने वाला गर्व-रहित भाव है। ये दीनता अथवा असहायता का भाव उत्पन्न करते हैं, जो रक्षक (शरण्य) की करुणा को बढ़ाता है और इस ज्ञान को पुष्ट करने में उपयोगी है कि कोई अन्य उपाय नहीं है। कहा गया है—'कार्पण्य किसी अन्य उपाय की खोज से विरति है।'
+
+इस विश्वास से कि वे रक्षा करेंगे, अभिलषित उपाय का सम्पादन उत्पन्न होता है। परम विश्वास अथवा महाविश्वास समस्त सन्देहों से रहित प्रपत्ति के सम्पादन के लिए आवश्यक है और आगे चलकर समस्त चिन्ता अथवा उद्वेग से मुक्ति की ओर ले जाता है।
+
+यद्यपि मोक्ष हमारे स्वरूप का उपयुक्त लक्ष्य है, तथापि जब उसे अभिलषित साध्य (पुरुषार्थ) के रूप में चाहा जाता है, तब उसे अन्य अभिलषित वस्तुओं की भाँति माँगना पड़ता है। रक्षा की प्रार्थना आवश्यक है, क्योंकि मोक्ष केवल उसी को दिया जाएगा जो उसे माँगता है। कोई भी उत्तम वस्तु बिना माँगे कभी नहीं दी जाती। अतएव जब तक मोक्ष माँगा न जाए, तब तक वह पुरुषार्थ नहीं होगा।
+
+कहा गया है—'जब रक्षा माँगी न जाए, तब वह नहीं दी जाती', तथा 'याचना अथवा भगवान् को रक्षक के रूप में चाहना, अपने मन को उन पर प्रकट करना है।'
+
+चूँकि ये पाँचों प्रपत्ति के सम्पादन के समय उपयोगी हैं, अतएव वे आत्मा के समर्पण (आत्मनिक्षेप) के लिए आवश्यक हैं।
+</details>
 </details>

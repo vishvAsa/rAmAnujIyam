@@ -260,4 +260,9 @@ See nampiLLai‘s vyAkyAnam.
 ulagam (world) indicates “the elders and the learned persons” who live there.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வன் சரண் சுரர்க்காய் அசுரர்க்கு வெங்கூற்றமுமாய் தன் சரண் நிழற்கீழ் உலகம் வைத்தும் வையாதும் தென் சரண் திசைக்குத் திருவிண்ணகர் சேர்ந்த பிரான் என் சரணென் கண்ணன் என்னையாளுடை என்னப்பனே! Verse. Being a strong refuge to the [good] gods (surar), and a fierce [death-god] Yama to the asuras; [now] setting the world beneath the shade of his [protecting] feet, and [now] not setting [it there]; being a refuge to the southern quarter — the Benefactor who abides at Tiruviṇṇakar is my refuge, my Kaṇṇaṉ, my Father who possesses [and rules] me! Commentary. (வன் சரண்) The Lord — whose nature it is to remove all the sins that are obstacles to attaining his holy feet (sva-caraṇa-prāpti-virodhi-samasta-pāpa), and to set those who resort to him (āśrita) beneath the shade of his holy feet; and who, [not] letting the enemies of those who resort to him (āśrita-virodhi) reach his holy feet, is to them a most terrifying death (atibhayaṅkara-mṛtyu-bhūta) — has entered and abides at Tiruviṇṇakar as a place of refuge (pukal-iṭam) for the southern quarter; and, being my goal (prāpya), being my [very] sight (dṛṣṭi), possessing me and taking [from me] allservice-in-subordination (sarva-śeṣa-vṛtti), has become my Master (svāmin) — so he says.
+</details>
 </details>

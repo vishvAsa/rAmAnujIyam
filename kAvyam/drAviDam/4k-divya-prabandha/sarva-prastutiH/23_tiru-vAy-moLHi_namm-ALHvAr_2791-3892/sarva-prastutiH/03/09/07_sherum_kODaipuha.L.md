@@ -295,4 +295,38 @@ When asked what would you not do?, AzhwAr says,
 - *pachchaip pasum poygaL pEsavE* – Speak falsehoods which have no trace of truth.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The Benefactor of fitting glory, of boundless bounty, who possesses the one thousand names [and more] — save him, I cannot [praise] any other; I cannot, of some [petty] shrub of a man on earth, speak raw, rank lies, [saying] “your hand is like the rain[-cloud], your firm shoulders are like the great mountain.” Commentary. (Sērum) Save the Lord — who possesses innumerable auspicious qualities, boundless generosity and the rest (niravadhikaudāryādy-asaṃkhyeya-kalyāṇaguṇa), fitting [to himself alone], the consort of Śrī (śriyaḥ-pati) — I cannot, of these men and the like on earth, [worthless] as a straw (tṛṇa-kalpa), speak raw, rank lies, [saying] “your hand is like the rain, your firm shoulders are like the great mountain.” [Thus] he speaks of his own gain (svalābha) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சேருங்கொடைபுகழ் எல்லையிலானை* ஓராயிரம்
+பேருமுடையபிரானையல்லால் மற்றுயான்கிலேன்*
+மாரியனையகை மால்வரையொக்கும்திண்தோளென்று*
+பாரிலோர்பற்றையைப் பச்சைப்பசும்பொய்கள்பேசவே.
+
+**IAST-style transliteration**
+
+cēruṅkoṭaipukaḻ ellaiyilāṉai* ōrāyiram
+pērumuṭaiyapirāṉaiyallāl maṟṟuyāṉkilēṉ*
+māriyaṉaiyakai mālvaraiyokkumtiṇtōḷeṉṟu*
+pārilōrpaṟṟaiyaip paccaippacumpoykaḷpēcavē.
+
+**English translation of the pāsuram**
+
+I can speak of none but the beneficent Lord whose fame for generous giving knows no bound, whose thousand names signify his great qualities. How could I utter sheer, fresh lies about some worthless fellow on earth, saying, “His giving hand is like rain; his stout shoulders are like a mountain”?
+
+**English translation of the commentary — Avatārikā**
+
+The Āḻvār rejoices in his freedom from the ability to compose praise for anyone other than the Lord.
+
+**English translation of the commentary — Vyākhyāna**
+
+“His boundless fame”: whenever he gives, he thinks even this gift has benefited himself. Such extraordinary generosity makes his renown without limit. His innumerable divine names rightly signify his qualities, deeds, and other excellences, all of them proper subjects for poetry. “His hand is like rain…”: to praise a petty creature no better than a blade of grass upon the earth, asserting falsely that his hand equals a raincloud in generosity and his shoulders equal a mountain in strength, is to utter unalloyed falsehood. “A worthless fellow on earth” may also mean a greedy person without respectable family connections.
+</details>
 </details>

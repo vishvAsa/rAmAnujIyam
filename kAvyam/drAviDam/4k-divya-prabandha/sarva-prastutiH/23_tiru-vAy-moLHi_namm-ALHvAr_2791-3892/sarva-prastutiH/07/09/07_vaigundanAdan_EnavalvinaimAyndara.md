@@ -241,4 +241,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ennAL sindhiththu ArvanO* – His favour is so great; there is not enough time to show the gratitude; what will I do? After leaving this body, as one will be immersed in experiencing emperumAn, there will not be enough time to show the gratitude; the time we are here, there is not enough time; his favour is great; what will I do?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வைகுந்தநாதன் என் வல்வினை மாய்ந்தறச் செய்குந்தன் தன்னை என்னாக்கி யென்னால் தன்னை வைகுந்தனாகப் புகழ வண் தீங்கவி செய்குந்தன் தன்னை எந்நாள் சிந்தித்தார்வனோ ! Verse. The Lord of Vaikuṇṭha, who works [it] that my strong karma is wiped out and destroyed — the Kunda-[flower-pure] one (kuntaṉ) — making [it] mine (eṉṉākki), and, through me, [so] that [I] extol himself as the Vaikuṇṭha-Lord (Vaikuntaṉ), making rich, sweet poems — the Kunda-one: on what day, contemplating [him], [shall] I be sated (ārvaṉō)? Commentary. (வைகுந்தநாதன்) Being the Lord of Śrī Vaikuṇṭha (śrī-vaikuṇṭha-nātha), and [yet] removing all my strong karmas (val-viṉai), and therefore having the sacred name Kunda (kuntaṉ), [the pure one]; and making me pure (tūyaṉ) like himself, and, through me, making rich, sweet poems [so] that [I] extol himself as the Vaikuṇṭha-Lord — the Kunda-one: even were [I] to experience [him for] all the reality of time (kāla-tattva), would I [ever] be sated? — so he says.
+</details>
 </details>

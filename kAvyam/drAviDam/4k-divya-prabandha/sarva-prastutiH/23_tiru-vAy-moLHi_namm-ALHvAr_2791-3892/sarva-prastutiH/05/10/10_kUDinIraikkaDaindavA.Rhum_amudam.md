@@ -264,4 +264,9 @@ See nampiLLai‘s vyAkyAnam.
 - *urukki uNdiduginRa nin thannai* – You who melted me to become fluid and finished me. I became weakened thinking about your auspicious qualities, wondering “why is the purushOththama (best among men) doing like this?”. You should tell me a good means to sustain myself and enjoy you. When emperumAn asks “Can I sustain you?”, AzhwAr responds – Have you not let AdhiSEshan (parambhOgi – great snake, great enjoyer) sustain and enjoy you? Similarly, you should mercifully let me also sustain and enjoy you.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கூடி நீரைக் கடைந்தவாறும் அமுதம் தேவர் உண்ண, அசுரரை வீடும் வண்ணங்களே செய்து போன வித்தகமும், ஊடு புக்கெனதாவியை யுருக்கி யுண்டிடுகின்ற, நின் தன்னை நாடும் வண்ணம் சொல்லாய் நச்சு நாகணையானே. Verse. The manner in which, joining [with the asuras], you churned the [ocean-]water; and the cunning (vittakam) whereby, [so] that the gods might drink the nectar (amṛtam), you did in such wise that the asuras were destroyed, and [then] went [your way] — [these,] entering within, melt my soul (āvi) and consume [it]: tell [me] the manner of seeking you! O you of the venom-serpent-couch (nañcu nāga-aṇai)! Commentary. (கூடி நீரை) The manner in which, joining and standing with the asuras, you graciously churned the sea; and the marvel (vismaya) whereby, [so] that the gods might enjoy the nectar (amṛta) that was its fruit (phala), you, taking on a [beautiful] form [as Mohinī], went [your way] in such wise that the asuras were destroyed (vīṭu) — [these,] entering within, melt and consume my soul (ātman). As Tiruvaṉantāḻvāṉ (Ādiśeṣa) makes eternal union (nitya-saṃśleṣa) with you, so you must tell [me] a device whereby I too may hold [on] fully (pūrṇa) and, standing, experience (anubhava) you — so he says.
+</details>
 </details>

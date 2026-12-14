@@ -284,4 +284,11 @@ See nampiLLai‘s vyAkyAnam.
 - *thiruchchiRRARu adhanuL kaNdEnE* – As one’s fear removed inside the place where such fear existed, there is an abode which makes us feel fearless within this samsAram (material realm) – I got to see emperumAn there.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எனக்கு நல்லரணை யெனதாருயிரை இமையவர் தந்தைதாய் தன்னைத் தனக்குங் தன்தன்மை யறிவரியானைத் தடங்கடற் பள்ளியம்மானை மனக்கொள் சீர்மூவாயிரவர் வண்சிவனுமயனுந் தானுமொப்பார் வாழ் கனக்கொள் திண்மாடத் திருச்செங்குன்றூரில் திருச்சிற்றாறதனுட் கண்டேனே. Verse. My good fortress; my dear life; the father and mother of the celestials; He whose own nature is hard to know even for himself; the Lord who reclines on the vast sea — Him I beheld within Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr, of massive firm mansions, where dwell the glorious three thousand [brahmins], each the equal of bountiful Śiva, of Aja [Brahmā], and of [Viṣṇu] himself. Commentary. (எனக்கு நல்லரணை) My eternal protector (nityarakṣaka); my life (prāṇa); the father (pitā) and mother (mātā) of the immortals that know no languor; whose own greatness and nature are hard to fathom even for himself (svenāpi duravabodha-sva-mahima-svabhāva); who reclines on the ocean of milk (kṣīra-arṇava-śāyin) — that Emperumāṉ I beheld within Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr: a place inhabited (adhyāsyamāna) by innumerable folk numbering three thousand, endowed with all captivating auspicious qualities (sakala-manohara-kalyāṇa-guṇaviśiṣṭa), each severally capable — like Brahmā, Viṣṇu, and Rudra — of the world's creation, maintenance, and dissolution (jagaj-janma-sthiti-saṃhāra-
+
+samartha), and wrought with exceedingly firm mansions (dṛḍhataraprāsāda-parikarmita) — so he says.
+</details>
 </details>

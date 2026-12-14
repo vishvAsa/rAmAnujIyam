@@ -272,4 +272,11 @@ See nampiLLai‘s vyAkyAnam.
 - *ippaththum viyandhu mElai vaigundhaththu iruththum* – This decad would think “It is amazing that in this samsAram (materialistic world) there is someone who recites this decad” and will place that person in the supreme abode, SrIvaikuNtam. It will place such person in the supreme abode where one need not go through the suffering as in previous decad “*mAyakkUththA*” and will grant eternal experience to such person.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சோலைத் திருக்கடித்தானத்து உறை திரு மாலை மதிள்குருகூர்ச் சடகோபன் சொல் பாலோடமுதன்ன ஆயிரத்திப்பத்தும் மேலை வைகுந்தத்து இருத்தும் வியந்தே. Verse. On Tirumāl who dwells in grove-girt Tirukkaṭittāṉam, these ten among the thousand words of Caṭakōpaṉ of walled Kurukūr — words like milk and nectar — will, marvellously, seat [one] in the highest Vaikuṇṭha. Commentary. (சோலை) When Tirumāl, who dwells in grove-girt Tirukkaṭittāṉam, is the theme of the poem (pratipādya), and Caṭakōpaṉ of walled Kurukūr sings that poem — how [wondrous] these turn out to be! Those who master these, Emperumāṉ cannot bear to be parted from for even a single moment (kṣaṇa), so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 8 . 7 திருவாய்மொழி எட்டாம் பத்து Eighth Pattu · Decade 7
+</details>
 </details>

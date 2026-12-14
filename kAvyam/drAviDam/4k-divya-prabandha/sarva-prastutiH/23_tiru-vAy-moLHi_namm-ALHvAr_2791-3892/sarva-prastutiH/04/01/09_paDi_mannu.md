@@ -374,4 +374,32 @@ Even if they attained the svarga which is having very enjoyable settlements and 
 ऎन्नो त्यागालु चेसि,  नित्यमु अलंकरिंचुकुने तम आभरणालु, आस्तुलु दानमुचेसि, कष्थपडि इंद्रिय नियंत्रणलु चेसि, कठोर तपस्सुलु चेसि स्वर्गानिकि वेळ्ळिना, अक्कड उन्नप्पुडु भगवानुडिनि शरणु वेडुकोकपोते, वाळ्ळु आ स्वर्ग जीवितान्नि कोल्पोतारु; शाश्वत फलितान्नि पॊंदडानिकि, पॆरिय तिरुवडि गरुडनु तन ध्वजलो नित्यमु उंचुकुने सर्वेश्वरुनि दिव्य पादालनु चेरुकोवडानिकि मीरु प्रयत्निंचालि. “पडि मन्नु” अनगा शरीरानिकि बागा सरिपोये आभरणालनु सूचिस्तुंदि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+படிமன்னு பல்கலன் பற்றோடறுத்து ஐம்புலன் வென்று, செடிமன்னு காயம் செற்றார்களு மாங்கவனை யில்லார், குடிமன்னு மின்சுவர்க்க மெய்தியு மீள்வர்கள் மீள்வில்லை, கொடிமன்னு புள்ளுடை அண்ணல் கழல்கள் குறுகுமினோ. Verse. Even those who, cutting off attachment to the many worldly ornaments [pleasures] together with [their] hold [on them], conquering the five senses, and destroying the [sin-]thicket-ridden body — yet those who lack Him [there], even having reached the sweet heaven where one dwells [as in an established home], will [in the end] return; [for the] no-return [state], draw near the feet of the Lord who bears the bird[-banner] (Garuḍa)! Commentary. (படிமன்னு) If this worldly lordship (aihika aiśvarya) is thus petty and impermanent, what if one grasped heavenly lordship (svargādy-aiśvarya) as [one's] goal? — Even for those who, out of desire for heavenly lordship, conquered the senses (indriya) — this preceded by renouncing attachment to worldly objects (aihika-viṣayasaṅga-parityāga-pūrvaka) — and cast off the body that obstructs the attainment of heaven (svarga-prāpti-virodhi-śarīra): even for them, if they do not resort to the Lord, that heavenly lordship is not accomplished; and even if accomplished by resorting to him, it is impermanent (asthira). Therefore, forsaking this lordship — tainted with many faults: pettiness, impermanence, abundant suffering, being a cause of calamity, and the rest  (alpatva-asthiratva-bahula-duḥkhatva-anartha-hetutvādy-aneka-doṣa-dūṣita)  — grasp as [your] supreme goal the very feet of the Lord, who, though he might [sooner] forsake the great bird (Garuḍa), never, in any state, on any day, forsakes those who have resorted to him (svāśrita) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+படிமன்னுபல்கலன் பற்றோடறுத்துஐம்புலன்வென்று
+செடிமன்னுகாயம்செற்றார்களும் ஆங்கவனையில்லார்
+குடிமன்னுமின்சுவர்க்கமெய்தியும் மீள்வர்கள் மீள்வில்லை
+கொடிமன்னுபுள்ளுடை அண்ணல்கழல்கள்குறுகுமினோ.
+
+**IAST transliteration**
+
+paṭimaṉṉupalkalaṉ paṟṟōṭaṟuttuaimpulaṉveṉṟu
+ceṭimaṉṉukāyamceṟṟārkaḷum āṅkavaṉaiyillār
+kuṭimaṉṉumiṉcuvarkkameytiyum mīḷvarkaḷ mīḷvillai
+koṭimaṉṉupuḷḷuṭai aṇṇalkaḻalkaḷkuṟukumiṉō.
+
+**Verse translation:** Some relinquish earth and rich ornaments, sever attachment, conquer the five senses, and wear away their bodies through austerity; yet even if they attain the great heaven, they return and it does not last. Approach the ankleted feet of the Lord who has the divine bird upon his banner!
+
+**Commentary — introductory note:** It is not only kingdoms and other enjoyments of this world that fail to last; even heavenly pleasures obtained through severe bodily austerities are impermanent.
+
+**Commentary — detailed explanation:** Some renounce land and ornaments long possessed, with even their desire for them, conquer the five senses, and mortify the body so long in austerity that it becomes wasted and overgrown. Yet without reference to the Lord they cannot obtain heaven; even though heaven lasts longer than earthly kingdoms, those who attain it lose it. Therefore seek the feet of the Supreme Lord, who receives those who take refuge in him as intimately his own, just as he receives Garuḍa, the great divine bird who distinguishes him. Alternatively, the statement means that even austerities directed toward attainment of heaven, rather than toward the Lord, cannot produce anything enduring.
+</details>
 </details>

@@ -141,4 +141,11 @@ AzhwAr prays to emperumAn “Kindly eradicate this body which is a hindrance to 
 “पावनमैन नी पवित्र कैंकर्यंलो विरोधमय्ये ई शरीरान्नि तॊलगिंचु” अनि भगवंतुडिनि नम्माळ्वार् प्रार्थिस्तुन्नारु. “नी ई शरीरंतो  कैंकार्यान्नि स्वीकरिंचडानिकि नेनु उत्तर तिरुमल (तिरुवेंगडं) लो वेंचेसि उन्नानु, इक्कडिकि वच्चि परमानंदान्नि पॊंदु” अनि भगवान् स्पंदिचगा आळ्वार् संतोषिंचि तनकु नित्य कैंकार्यान्नि प्रसादिंचमनि वेडुकुंटुन्नारु.
 </details>
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+In the third Tiruvāymoḻi, the Āḻvār begged the Lord to remove material nature, which obstructs his enjoyment of him. The Lord, known through the Vedas, makes himself visible standing on Tirumalai, saying in effect: “Material embodiment does not obstruct your association with me. It serves it. Is it not because of my eagerness to accept service from you even in this embodied condition that I remain here?” Seeing this, the Āḻvār is overjoyed and undertakes to render every kind of service at his divine feet.
+</details>
 </details>

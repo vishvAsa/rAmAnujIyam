@@ -169,3 +169,86 @@ title = "15 दृश्यत्वानुमाननिरासवाद�
 वत्सकुलजलधिकौस्तुभ नृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणी पञ्चदशो वादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 15 — Refutation of the Inference from Knowability to Unreality**
+
+*Dṛśyatvānumānanirāsavādaḥ pañcadaśaḥ*
+
+**Translation**
+
+> अबाधादध्यक्षप्रभृतिमितिवर्गेष्ववधृतं शरीरं यस्येदं जगदखिलमन्तर्यमयितुः ।
+> स मे तर्कैरेतैर्निजविभवलुण्टाकमथनैः प्रसीदत्वासीदन्निगमशतसीमा हयमुखः ॥
+
+May the horse-faced Lord, who is the inner ruler of this entire world, whose body the world is, established without contradiction by perception and the other means of knowledge, and who stands at the summit of hundreds of Vedic sayings, be gracious through these arguments that destroy those who would plunder His glory.
+
+The Śrībhāṣya has remarked that on the opponent's account even bare Brahman becomes an object of knowledge, and thereby subject to the supposed consequences of insentience, destruction, and other defects. That response suggests the failure of the inference from *dṛśyatva*, knowability or appearing as an object, to unreality. Elsewhere, using the opponent's own premise, it says “Brahman is unreal, because it is known,” and in the discussion of Sāṅkhya it notes the contradictory acceptance of knowability and sublatability. Let us now analyze the inference “The disputed world is false, because it is perceived or known, like silver imagined in a shell.”
+
+What exactly does “false” mean? Does it mean (1) absolute nonexistence, (2) being the object of a cognition that presents something otherwise than it is, (3) being neither real nor unreal, (4) being the counterpositive of a negation in the very substratum in which it is apprehended, (5) being apprehended where one's absolute nonexistence is present, (6) being distinct from the real Brahman, or (7) something else? The first meaning contradicts the appearance of the alleged object and also the opponent's own doctrine of experienced, illusory manifestation. The second likewise fails, and in some versions proves too little: a real shell is what is misapprehended as silver, and any entity may be falsely imagined somewhere or in some respect. If mere liability to superimposition established its unreality, everything would qualify.
+
+The third meaning, “neither real nor unreal,” is not an agreed and established property from which an inference can begin. Its purported establishment by presumption (*arthāpatti*) will be examined separately. The fourth meaning leads to a dilemma. Is the property of being sublatable itself sublated or not? If it is sublated, then all you have established is possession of a sublatable qualification, which does not contradict the world's own reality. If it is not sublated, is that unsub­latable property identical with Brahman or something else? If identical with Brahman, you have assigned a real Brahman-related character to the world, which we need not reject. If different, the property itself becomes an independent real object of knowledge, so your reason “being knowable” applies to something you nevertheless insist is not sublated; the inference is inconclusive. To evade this by saying the inference has not yet established that object's knowability either renders the argument incapable of proving it or concedes a known counterexample once it does. If you simply deny that the reason occurs in the unsub­latable property, you prevent the very cognition through which you were to know it. An undifferentiated property common to sublated and nonsublated cases proves no exclusively sublated status.
+
+The fifth meaning, appearing in a locus of one's absolute absence, is not established by the perceptions that affirm the world, and the scriptural denials are to be interpreted in their proper contexts. An inference cannot produce the required negation against every ordinary perception without simultaneously undermining the perceptual foundation of inference itself. If what is established through a defective means may nevertheless count as ultimately true, the opponent's opponent could by a similarly defective assertion simply deny the inference. The sixth meaning—difference from real Brahman—proves only something we ourselves affirm: the world is other than Brahman in the relevant way while depending upon Him. Even if one shows a real distinction from Brahman, why should distinction from one real thing imply unreality? One pot differs from another without ceasing to exist.
+
+If it is alleged that Brahman alone has already been established to be real, and hence everything distinct from it must be unreal, this merely assumes the proposition the inference was meant to prove. If the exclusive reality of Brahman is established by scripture, the purported independent inference has become redundant and must still face the correct interpretation of scripture. For a person who does not accept scripture, an inference dependent on its conclusion is no argument; for one who does accept it, the scriptural issue must be settled directly. If reality in general is known from perception, then the world itself is real by that means. A merely verbal claim of a uniquely real Brahman cannot turn difference from Brahman into an inferential mark of unreality. The same objections meet the attempted formulation “absence of reality.” The seventh meaning must either be something recognizable from ordinary cases of error or an unestablished new property. In the former case its attribution to the world is contradicted by perception; in the latter case it cannot serve as a shared object of inference. Should a further nonobjectionable quality be proved instead, it would not conflict with the world as we understand it.
+
+Perception itself establishes the world's practical, coherent reality. Where other means such as presumption and absence-cognition are separately accepted, they likewise support it: coherent conduct implies an appropriately real object, and the failure of the supposed signs of illusion undermines the unreality-inference. To say no general account of reality is available also fails. Whether the opponent defines it as a universal called existence, a thing's own nature, positivity, the mere status of being established by a valid means, or something else, he cannot consistently deny the reality of the objects of reliable cognition. We take *sattva*, reality, to be **the status of being validly established**, corresponding to the Śrībhāṣya's statement “व्यवहारयोग्यता सत्त्वम्” (“Reality is fitness for coherent practical dealings”). This does not make something real by arbitrary mere assertion; its validity must survive testing against the appropriate means of knowledge.
+
+The proposed inference cannot invalidate all those means at once, just as an inference asserting that fire is not hot is defeated by the apprehension of heat. If the opponent demands proof of any reality before allowing a contradictory inference to be defeated, his inference equally needs an established difference between being true and being false. To maintain that even the reality of Brahman is not obtained through ordinary validity would destroy the meaningful distinction between real Brahman and an unreal world. If Brahman is said to be independently real because uncaused, the inference would at most show that the world is an effect, not that effects are false. If independently real means self-luminous, the world may lack that feature without being unreal; a lit object is not nonexistent because it is not a light source. If bare “is” can be affirmed without requiring a further independent property called existence, the world's being can likewise be affirmed through the valid means that establish it. To reject reality absolutely is to fall into nihilism, whereas to allow it wherever cognition is valid is to allow the reality of a plurality of things.
+
+We do recognize falsity in ordinary cases. A genuinely existing shell may be apprehended as silver at a place where silver is absent, and in that particular description the cognition is false. A property's absolute absence from a given locus provides a coherent ordinary use of “not existing there.” None of this establishes a wholly new ontological level in which all reliably perceived entities are neither existent nor nonexistent.
+
+There is also a self-defeating feature in the claim that the world cannot stand philosophical analysis, or is “indescribable.” Does the proponent establish that doctrine or not? If established, is it done by a valid or invalid proof? An invalid proof establishes nothing; if valid, it belongs to the very world of differentiating proof and proposition the doctrine declares false. If the apparent validity of a fallacious proof is allowed to be decisive, all conflicting philosophies could be established by their fallacies. Appealing to conventional usage while excluding its dependence on coherence and non-contradiction is selective; allowing the full usage rescues the ordinary world. Nor does an additional and more intricate inference defeat perceptual knowledge merely because it comes later: the presumption that later always overrides earlier would permit arbitrarily constructed skeptical systems to overrule all experience. An invalid argument does not gain power simply by being made later.
+
+What, moreover, does *dṛśyatva* itself mean: (1) visibility to the eye, (2) being an object of perception, (3) being an object of any cognition, (4) being distinct from consciousness, or (5) something else? The first and second fail to cover the entire alleged world, and the second cannot be rescued by a restriction introduced simply to exclude Brahman. The third is inconclusive because Brahman also is an object of inquiry and knowledge, as proclaimed by:
+
+> आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः ।
+> ब्रह्म वेद ब्रह्मैव भवति ।
+> अथातो ब्रह्मजिज्ञासा ।
+
+“The self must be seen, heard, reflected upon, and contemplated”; “He who knows Brahman becomes Brahman”; “Now, therefore, inquiry into Brahman.” If knowing Brahman is required for liberation, how is Brahman utterly unknowable? If the opponent says Brahman is known only empirically, the world's alleged knowability may equally be empirical; there is no non-arbitrary reason to make the same attribute prove unreality only in the world. If Brahman were inaccessible even to empirical knowledge, liberation through knowledge of Brahman would be impossible.
+
+Nor can the opponent avoid the problem by saying that the word “Brahman” conveys an utterly unknowable referent. Either it conveys nothing, in which case it is useless; it conveys something other than Brahman, in which case it proves nothing about Brahman; or it conveys Brahman, in which case Brahman is an object of knowledge. Secondary indication (*lakṣaṇā*) would still make the indicated entity an object of verbal cognition, and we already rejected the use of secondary signification without a coherent primary meaning. Even passages such as:
+
+> यतो वाचो निवर्तन्ते ।
+
+“From which words return,” must refer in some way to Brahman in order to assert the limitation of speech. Speaking only of Brahman qualified by a fictitious adjunct would not entitle one to negate every possible cognition of unconditioned Brahman. The argument from utter ineffability thus defeats its own use of words.
+
+The fourth possible meaning, being distinct from cognition, fails because the opponent does not accept a *real* distinction between the world and consciousness and because even Brahman can be distinguished conceptually from a cognitive presentation. If the distinction is merely empirical or apparent, the reason again applies to Brahman in the same manner. Terms such as “the pot exists” and “the cloth exists” themselves present existence as a characterization of particular objects; the analogy with Brahman does not establish the world's falsity. Therefore no interpretation of knowability furnishes the desired invariable connection with unreality.
+
+**Explanation of Vāda 15**
+
+This chapter analyzes one of the classic Advaitin inferences: **“The world is unreal because it is knowable or appears as an object, like illusory silver.”** Deśika refuses to accept either key term without clarification. He tests **seven possible senses of falsity** and **five possible senses of knowability**. Some forms make the inference trivial; others use an unproved conception of “neither real nor unreal”; still others make Brahman itself a counterexample. A central difficulty is that the Upaniṣads explicitly make Brahman the subject of knowing, hearing, contemplation, and inquiry. If “being known” invariably implied unreality, Brahman would be unreal too. Deśika also explains why calling ordinary objects real because they are **validly established and capable of coherent dealings** is not equivalent to saying any imagined object is real. Mistaken silver is absent from the shell, but the perceptible shell is not thereby abolished. The wider point is logical: a proposed inferential sign must occur in the subjects it is used to prove something about, must be absent from real counterexamples, and must not secretly assume the very conclusion to be shown.
+
+**Supplementary source collation: what are “being seen” and “being unreal”?**
+
+The often-cited proposed inference is “the world is unreal because it is knowable or seen, like the silver falsely seen in a shell.” Deśika does not merely disagree with its conclusion; he asks for a defensible definition of **both** the property inferred (*mithyātva*) and the reason (*dṛśyatva*). The Sanskrit tests whether unreality means sheer non-being, being the content of a mistaken cognition, something neither existent nor nonexistent, being negated where first presented, appearing in the same locus as one's own total absence, being distinct from true Brahman, or some further feature. These do not have the same implications and cannot simply be substituted for one another.
+
+**Sheer non-being** cannot be experienced in the manner of the pot or cloth ordinarily perceived. **Mistaken cognition** cannot establish universal falsity, since what is correctly perceived as a shell may later be confused with silver, yet that does not make the shell itself unreal. **Neither being nor non-being** is precisely the alleged special status that the opponent has yet to prove. If “being sublatable” means being the content of a correcting judgment, the opponent must distinguish the real **sublation** of an error from a falsely imputed universal sublation. If the property of sublatability is itself real, and is known, then the reason “being known” occurs in something real, undermining the general inference; if unreal, it cannot securely ground the desired result.
+
+The claim that a pot is unreal because it is **not present everywhere and always** is answered by distinguishing genuinely different places and times from the very locus at which it is apprehended. A thing can be absent in one place and real in another. Even an object's perishing is distinct from realizing that an imagined object never existed where it appeared.
+
+When *dṛśyatva* is examined, does it mean **visibility to eyes**, **any perception**, **objecthood for any knowledge**, or **difference from consciousness**? Each produces a different difficulty. If it means ordinary ocular visibility, many things in the admitted world are outside its range. If it means objecthood for knowledge, scripture itself speaks of **knowing Brahman**:
+
+> आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः
+
+“The self, dear one, should be seen, heard, reflected upon, and steadily contemplated.”
+
+And:
+
+> ब्रह्म वेद ब्रह्मैव भवति
+
+“One who knows Brahman becomes Brahman.”
+
+So the alleged mark of unreality applies to the very Brahman the opponent wishes to protect. Calling only the world's knowability *ultimately real* and Brahman's knowability *transactional* deprives the inference of a uniform reason, since on the opponent's account the world itself has only transactional knowability. On the other hand, denying even the capacity of scriptural words to present Brahman would undercut the use of those very words in the argument.
+
+The source therefore closes by appealing to the authority of **nondefective experience** and the difference between actual sublation and mere postulated sublation. The world's alleged unreality cannot be established by an inference whose indispensable terms are either inapplicable, equally applicable to Brahman, or themselves the very things whose truth is disputed.
+
+---
+
+---
+</details>
+
+</details>

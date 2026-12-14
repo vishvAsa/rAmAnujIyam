@@ -418,4 +418,24 @@ Note: To understand the mood of AzhwArs towards other dhEvathAs, the following a
 - part 2 – <http://ponnadi.blogspot.com/2013/02/dhivya-prabhandha-pramanya-samarthanam-2.html>
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+O Wondrous One! When many immortals and sages — thinking of You, melting and dissolving within — worship You, bearing woven garlands, water, sandal-paste, and incense; [You] who are the seed of all things conceived, undecaying from Your primal [state], You of the will-fashioning knowledge — shall Your greatness ever gather a stain? (Ninaindhu) ‘[You might say:] the services you render toward Me are only an honour to you, not a disgrace to Me. How, then, are they a disgrace?’ [He replies:] O Wondrous One! Even when many exalted by birth, quality, conduct, and knowledge — Brahmā, Īśāna, and the rest — and many yogins beginning with Sanaka, worship You with
+
+auspicious means and supreme devotion; and even when You perform the creation, protection, and dissolution of all the worlds — does Your greatness, endowed with divine resolve and every never-fading auspicious quality, grow the less? [It does not.] Then need it be said that if I, base in every respect, render You service, it is a disgrace to You? Therefore even the service I have [already] rendered was utterly unfit; and to serve henceforth is unfit too. Therefore I will not serve You — and so he withdraws. TRANSLATOR’S NOTE The self-reproach turns into an argument: worship adds nothing to God (even the greatest beings’ devotion leaves His fullness untouched), so it cannot be for His benefit; and a base worshipper can only detract. The reasoning is subtly mistaken — it forgets that the Lord wants the devotee for the devotee’s sake and for love — which is exactly the error the Lord’s sīla will correct in the verses that follow.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O wondrous Lord, if the many immortals and sages, thinking upon You, grow weak and melt within, and reverently offer garlands, water, sandal paste, and incense in worship, could Your greatness become stained—the greatness of Your knowledge and will, by which all things contemplated come into being without the original cause itself perishing?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the second verse he says, “Who am I to pronounce myself unfit? Rather it is Brahmā, Rudra, and the others whose hearts melt through love who are fit to speak of unworthiness.”
+
+**Vyākhyāna:** “Thinking and weakening ...”: Through remembering Your qualities they become utterly powerless, inwardly melted. “Garlands, water ...”: The garland has been strung with attentive devotion. “For all things contemplated ...”: At the time of dissolution all beings are regarded as distressed by the loss of bodies and instruments useful for pursuing human ends. You are the cause of all those entities; when You bring forth Your effects, Your primordial causal state is not destroyed. Such is the knowledge constituted by Your resolve (*saṅkalpa*). Could the glory of that knowledge lose its splendour, O One of marvellously distinctive nature?
+</details>
 </details>

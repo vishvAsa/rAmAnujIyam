@@ -89,3 +89,118 @@ title = "09 कथानधिकारवादः"
 ॥वत्सकुलजलधिकौस्तुभनृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणीटीकायां नवमो वादस्समाप्तः॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 9 — The Denial of Eligibility to Debate**
+
+*Kathānadhikāravādaḥ, navamaḥ*
+
+**Translation**
+
+**Invocation**
+
+> हयग्रीवसुधासिन्धुहर्षहेषारवोर्मयः ।
+> जयन्ति वादवेलान्तक्षिप्तबाह्यकुदृष्टयः ॥
+
+Victorious are the waves of the joyous neighing from the ocean of nectar that is Hayagrīva; they cast wrong-minded outsiders beyond the shore of the sea of debate.
+
+The author of the *Śrībhāṣya*, after extensively reporting the erroneous position and then instructing his students in the passage beginning “This, then ...” and ending that the position “is not to be respected by those who understand the actual operation of all the means of knowledge, such as perception, assisted by reasoning,” intends the following: **the disguised Buddhists, just like the Buddhists openly so named, have no legitimate standing in debate.**
+
+In the *Vedārthasaṅgraha* he also states this openly. People who maintain universal emptiness, and those who maintain the falsity of everything except Brahman, do not accept the ultimate validity of the instruments of knowledge by which their own doctrines are to be established. Competent scholars have therefore demonstrated that they are not qualified to engage in formal debate. The supporting verse is:
+
+> अधिकारोऽनुपायत्वान्न वादे शून्यवादिनः ।
+
+“The proponent of emptiness has no entitlement to debate, because he lacks an appropriate means [of proof].” [Cited from Kumārila's *Ślokavārttika*, *Nirālambanavāda*, verse 125, according to the supplied source.]
+
+This is the intended point:
+
+> यदि प्रपञ्चमिथ्यात्ववादी वादाधिकारिताम् ।
+> भजेन्माध्यमिकस्यापि भवेत् वादाधिकारिता ॥
+
+“If a person who asserts that the world is false is entitled to debate, the Mādhyamika too will have entitlement to debate.”
+
+> तथाच ब्रह्मतत्त्वं ते निर्गुणं निष्प्रमाणकम् ।
+> कथं मध्यमबौद्धस्य विवादैर्नापलप्यते ॥
+
+“Then how will the Mādhyamika Buddhist's arguments not overthrow your attribute-free Brahman, which lacks a supporting means of knowledge?”
+
+We shall establish this at greater length.
+
+**Why must disputants accept the reality of their proofs?**
+
+One contention of the opponent has already been refuted; nevertheless let us consider it closely. **For what reason must both disputants acknowledge the real existence of the means of knowledge and the other elements of disputation?** Is it (1) because debate cannot otherwise proceed and this proceeding is necessarily accompanied by such acknowledgement; (2) because that acknowledgement causes the debate to proceed; (3) because common worldly dealings establish it; or (4) because otherwise the fruits and rules of a debate would be unintelligibly extended beyond their rightful limits?
+
+The first answer fails, say those whom we are examining, because the founding teachers who deny reality, and their followers, visibly undertake debate without acknowledging the kind of existence demanded of them. Otherwise what need would there be for your efforts to refute those teachers?
+
+You may specify that what necessarily requires acknowledgement is not just any verbal activity but activity competent to establish or refute a thesis. That restriction does not help. Fitness to establish or refute rests on possessing the characteristics of a valid statement, as opposed to a semblance of one. A statement can fail even when its author acknowledges the existence of the means of knowledge; everyone grants that a fallacious proof cannot accomplish the stated task merely because its proponent is a realist. By contrast you have not established that our statement is only a semblance. If you call it fallacious merely because we do not acknowledge real existence, we may reverse your charge and call **your** statements fallacious on account of your acknowledgement of existence. Inferences that are unestablished or contradictory are agreed to be fallacious even among those who do acknowledge existence.
+
+**Objection:** Unless the existence of valid knowledge and the disputational process is acknowledged, the very subject—the alleged activity of debate—has not been established. How could you then prove that it is a semblance? How could you determine the conditions for objections and replies, defects and the things defective, by appealing to the characteristics of sound and fallacious speech? The establishment and refutation of every claim depends upon a means of knowledge.
+
+**Reply on the opponent's behalf:** Mere common recognition (*prasiddhi*) provides means of knowledge and the necessary operation of debate without a separate metaphysical acknowledgement of their existence. A writer who establishes the desired conclusion has said:
+
+> सत्यं प्रसिद्धिरस्ति, अत एव व्यवहरामः; किंतु नास्या मूलं पश्यामः ।
+
+“Indeed there is common recognition, and for that very reason we conduct our dealings; but we do not see any [ultimate] foundation for it.”
+
+As you, having affirmed the reality of means of knowledge, employ expressions such as “This is a means of knowledge; that is only its semblance,” let everyone who conducts ordinary business likewise engage in debate while remaining neutral on the question of the ultimate existence of such means.
+
+If you do not agree, let us even remain in the position you attribute to us—denying the existence of those means. Your accusations of an unestablished locus and the like will nevertheless not properly be addressed to us. An objection of that technical kind is directed to someone already participating in a debate, not to a person simply eating or walking about. The debate must have been undertaken under some rules.
+
+Now there are several possible sets of rules. If both disputants affirm existence, your particular objection has no occasion. If both affirm nonexistence, the alleged defect applies to you as much as to your opponent. If one asserts existence and the other nonexistence, and you then pronounce the latter defeated solely on that ground, the same move can produce endless further disputes about the rules, for the accepted rules of debate must depend on what the two participants agree to. Otherwise each person could enforce his whim: an opponent could invent a technical defect and announce victory merely by uttering its name, dissolving every settled distinction between victory and defeat. If one party wishes to affirm the existence of the instruments of knowledge, he alone is constrained by that affirmation.
+
+Alternatively, suppose both parties initially agree to rules of discourse while suspending judgement concerning ultimate existence, and you afterwards condemn this very suspension. You have yourself transgressed the agreement. Hence the proposed objection cannot yet establish the necessary acknowledgement of reality.
+
+You may say: “We do not actually enter debate with the nihilistic wrangler and then announce his defeat; we merely tell our pupils that he lacks the right to debate.” That too fails, says this opponent. If you tell pupils that Cārvākas, Buddhists, and Māyāvādins possess this defect, it must count as a recognized ground of defeat. Such a ground cannot condemn him independently of whether he has entered debate; nor is a formal defeat possible without debate itself.
+
+**The second ground: alleged causal necessity**
+
+The second explanation fails as well, because Mādhyamikas and others are seen conducting debate without a metaphysical acknowledgement of the existence of its instruments. You may reply that because instruments of knowledge cause successful activity they must exist; and because they exist they must be acknowledged, since the unreal cannot be accepted as real.
+
+But the validity of this very proposition can be established only in a debate already proceeding under some agreed discipline. Accordingly debate has begun **before** the demanded acknowledgement of existence. Nor can you reply that its agreed discipline already presupposes that acknowledgement. What is required for determining truth and defeat is a mutually accepted set of operational rules, fit for both sides, and no more.
+
+There need be no hidden concession about ultimate existence even if the parties stipulate: “Arguments must be offered using recognized proofs and reasoning; one shall disclose, in turn, an admitted ground of defeat such as withdrawal of the original proposition; when such a defect is demonstrated, the person subject to it shall be said to have lost; when no such defect is demonstrated and one side is incapable of showing its opponent defeated, the appropriate outcome shall be described according to that failure; and a thesis recognized as sound shall be called true.” These are **rules for how expressions are to be used**. They do not in themselves establish the ultimate existence of the processes under discussion.
+
+Nor should this convention be called a causal antecedent that itself requires a previous debate to be described. That reply could equally be raised against your attempt to prove that accepting existence is the causal antecedent of debate. The convention is already known in ordinary life as useful for learning the truth and deciding success; it is naturally adopted by the two disputants without a prior philosophical investigation into its ultimate basis.
+
+One must not conclude that such an agreement makes debate, its object, and its outcome baseless. Its conventional correctness belongs to a beginningless transmitted pattern of common usage and instruction, consistent with worldly experience and with the distinctions between what can and cannot be established. Neither should the **ultimate existence** of means of knowledge simply be accepted at will. Once the rules of operation, which have their own practical purpose, can explain disputation and its results, a further thesis concerning the metaphysical reality of the instruments becomes idle unless separately proved.
+
+**The third and fourth grounds**
+
+The third claim is that worldly conduct itself obliges the disputants to acknowledge such existence. But what sort of conduct is meant? If it means the conduct of qualified thinkers who use valid means, their position cannot be determined prior to the inquiry: the point of inquiry is precisely to decide what is sound. Hence one must return to rules already agreed upon. If it means the unexamined dealings of ordinary people, accepting them at face value would also require you to admit such notions as “the body itself is the self.”
+
+You may say that these false notions are later abandoned because they are contradicted by better knowledge. But then, by the same argument, your own preliminary acknowledgement of the ultimate reality of means of knowledge should be abandoned wherever the arguments of our position defeat it. If you say you retain it because no defeater has been shown, common usage is no longer your proof: the question has shifted to whether a defeater is present, and that issue again requires an agreed discipline of inquiry.
+
+The fourth reason also fails. I, who decline to take a position on the ultimate existence or nonexistence of proofs, follow the same operational discipline as you, who affirm their existence. If that discipline yields uncontrolled or arbitrary outcomes in my case, it yields the same outcomes in yours. In eating, walking, and other ordinary activities, Mādhyamikas and similar thinkers, despite refusing to affirm ultimate existence, are still capable of following conditions governing what occurs next; so likewise in dispute.
+
+**The objection that the rules already speak of what exists**
+
+**Objection:** The very making of an agreement about the conduct of disputation entails acknowledgement of existence. A transaction is an activity, and activity produces something. To produce is to bring a thing that was not yet existing into existence. In saying that one should make use of proofs and arguments, the agreement explicitly assigns the instruments of knowledge the status of **means**. That is a particular sort of causality; causality involves existence at an antecedent moment. Similarly the agreement says that the existence of a defect makes the proponent defeated, and that the existence of the indispensable constituents of proof, such as a universal concomitance, makes the thesis true. Thus an agreement about debating already explicitly presupposes the existence of the activities, their instruments, the proofs, the defects, and their subordinate elements. How can debate begin without such acknowledgement?
+
+**Reply on the opponent's behalf:** Even these further claims—namely that the rules necessarily imply existence—have to be established **within a debate already underway**. Consequently the difficulty previously stated cannot be overcome: you cannot prove the necessary metaphysical presupposition without first participating in precisely the activity whose presupposition you are trying to establish.
+
+The present examination of the opponent's position ends here. In Deśika's setting these exchanges articulate the attempted defence of debate on merely conventional terms, against his school's charge that an opponent who denies the ultimate validity of his own means of proof cannot establish his thesis.
+
+*Here ends the ninth discussion, on ineligibility to debate, in the Śatadūṣaṇī of Śrī Veṅkaṭanātha, Vedāntācārya.*
+
+**Explanation of Vāda 9 in straightforward terms**
+
+A philosopher may argue that ordinary speech, perception, and inference function successfully even though they are not **ultimately** real. Deśika's objection is that a claim to establish the truth of one's doctrine seems to require proofs that are genuinely reliable. If one declares all such proof activity illusory, how does one prove even that declaration? He treats certain Buddhist schools and Advaita as sharing this difficulty, while not identifying every part of their philosophies.
+
+The debate is more subtle than the simple charge “you deny logic, therefore you may not debate.” The opposing position in this chapter answers that the parties can agree on practical **rules of discussion** without committing themselves to the absolute existence of the objects discussed. People who deny ultimate existence still eat, walk, and argue. The opponent explores four possible grounds for requiring metaphysical existence—necessity, causality, common usage, and avoidance of absurd consequences—and argues that none forces a separate realist commitment *before* disputation begins. The final objection replies that even the practical agreement speaks of proofs, causes, defects and truth, and therefore relies on some notion of existence. The response is that making this objection already enters the very debate at issue.
+
+The underlying philosophical question is therefore **whether conventionally functioning reasons can vindicate a thesis about ultimate reality**. It is important to keep the roles straight: several of the extended arguments in this vāda are presented in defence of the opponent's entitlement to debate, not as declarations of Deśika's own ultimate position. Reading every sentence as the author's direct endorsement would reverse the structure of the chapter.
+
+**Editorial note**
+
+The source contains minor spacing and inflectional corruption, and the *Ślokavārttika* reference is reproduced as cited in the uploaded transcript. Quotations are given in their supplied Devanāgarī reading followed by English. This chapter is translated from the source's sequence of stated alternatives and replies; the explanation is separate editorial material.
+
+---
+
+---
+
+---
+</details>
+
+</details>

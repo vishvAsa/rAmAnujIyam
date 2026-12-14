@@ -273,4 +273,38 @@ See nampiLLai‘s vyAkyAnam.
 - *engu eydhak kUvuvanE* – Would a mosquito’s call be heard in brahmA’s assembly? How I am going to make you come by my crying out?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மேவு துன்ப வினைகளை விடுத்துமிலேன், ஓவுத லின்றி உன்கழல் வணங்கிற்றிலேன், பாவுதொல் சீர்க்கண்ணா, என் பரஞ்சுடரே, கூவுகின்றேன் காண்பான் எங்கெய்தக் கூவுவனே? Verse. The clinging, sorrow-[bringing] karmas — I have not let them go; ceaselessly I have not [even] bowed to your feet. O Kaṇṇaṉ of pervading, ancient glory, O my Supreme Radiance! — I cry out to behold you; but to what end do I cry, that I might attain you? Commentary. (மேவு) I do nothing at all — neither the discipline of works (karma-yoga), nor of devotion (bhakti-yoga), nor of knowledge (jñāna-yoga). Yet, doing nothing, I keep crying out, “I must behold you” — you who are replete (paripūrṇa) with innumerable auspicious qualities of the divine Self — gracious accessibility, tender parental love, compassion, and the rest (sauśīlya-vātsalya-kāruṇyādy-asaṃkhyeya-divyātma-guṇa) — and with innumerable auspicious qualities of the divine form — unsurpassed radiance, beauty, fragrance, and the rest. To what end does this crying avail for beholding you? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மேவுதுன்பவினைகளை விடுத்துமிலேன்*
+ஓவுதலின்றி உன்கழல்வணங்கிற்றிலேன்*
+பாவுதொல்சீர்க்கண்ணா! என்பரஞ்சுடரே!*
+கூவுகின்றேன்காண்பான் எங்கெய்தக்கூவுவனே.
+
+**IAST-style transliteration**
+
+mēvutuṉpaviṉaikaḷai viṭuttumilēṉ*
+ōvutaliṉṟi uṉkaḻalvaṇaṅkiṟṟilēṉ*
+pāvutolcīrkkaṇṇā! eṉparañcuṭarē!*
+kūvukiṉṟēṉkāṇpāṉ eṅkeytakkūvuvaṉē.
+
+**English translation of the pāsuram**
+
+I have not abandoned the painful karmas to which I cling; I have not unceasingly worshiped your ankleted feet. O Kṛṣṇa of ancient and far-spread glory, O my supreme Light, I call out to see you! Where will my calling ever reach its goal?
+
+**English translation of the commentary — Avatārikā**
+
+“Not one appropriate means of reaching you is found in me, yet I call out longing to see you. Where can such a cry bear fruit?”
+
+**English translation of the commentary — Vyākhyāna**
+
+I have not contrived, by any means at all, to rid myself of the obstacles that have accompanied me since beginningless time and cause suffering by obstructing my attainment of you. Nor have I managed constantly to take refuge at your divine feet. “Kṛṣṇa of ancient glory”: you have made me see your beauty, adorned with auspicious qualities famous everywhere; having seen it, I cry out for you.
+</details>
 </details>

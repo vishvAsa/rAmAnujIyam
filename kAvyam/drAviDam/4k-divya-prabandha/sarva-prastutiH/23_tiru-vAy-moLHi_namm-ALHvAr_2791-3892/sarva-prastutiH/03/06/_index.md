@@ -180,4 +180,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+In the sixth Tiruvāymoḻi, the Āḻvār sees why conscious beings remain indifferent and unresponsive to the Lord, although he is pleased by their service: they lack knowledge of his divine qualities. He therefore revisits the lordship, easy accessibility, and other excellences he has experienced from the first Tiruvāymoḻi onward, describing the summit of the Lord’s accessibility (*saulabhya*) through his *arcāvatāra*, his consecrated presence. It is an accessibility equal to the supremacy proclaimed in the first decade, and as intimate as the accessibility described in “Pattudai aḍiyavar.” He urges all to take refuge in him. In what way does the *arcāvatāra* exceed even that earlier description of accessibility? The divine presence is available for enjoyment at every time. Whatever material his devotee chooses as the Lord’s worshipful form, the Lord becomes especially fond of it. Feeding, speaking, sitting, reclining, and every other kind of action and repose are placed wholly under the devotees’ control so that all may experience him. Śrī’s Lord possesses these and similar qualities naturally, not through any external cause or constraint.
+</details>
 </details>

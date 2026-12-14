@@ -2,6 +2,61 @@
 title = "+१५ तिरुवन्दादि-३ पेयाऴ्वार् २२८२ २३८१"
 
 +++
+<details><summary>उत्तमूर् वीरराघवाचार्यः - अवतारिका (GPT 6 Sol.)</summary>
+
+# Mūnṟām Tiruvandādi — English Translation of Uttamūr Vīrarāghavācārya’s Vyākhyāna
+
+Prabandha-rakṣā | Tamil–Sanskrit Maṇipravāḷa commentary | Peyāḻvār’s Third Tiruvandādi
+
+Editorial note: The existing English translation is retained in substance and wording. Original Tamil verses and transliterations are restored from the supplied transcript. The previous English translation and its glosses are reorganized under the requested headings. Apparent transcription damage in quoted Sanskrit is not silently corrected.
+
+**Invocation**
+
+Srih.
+
+Refuge at the sacred feet of the Alvars, Emperumanar, and Desika.
+
+**Commentary on the Taniyan**
+
+**Initial Sanskrit Benediction**
+
+**English Translation**
+
+We contemplate a certain supreme Radiance: it protects the excellent Vedic path handed down through the glorious lineage of Ramanuja. At the sight of that cloud, radiant like lightning, the great sage whose name is Mahat danced like a peacock.
+
+**Introduction**
+
+The author of the Moonram Thiruvandhadhi, the third divine composition in the Iyarpa, is Peyalvar. The Sanskrit expression Mahadahvaya refers to him by the Sanskrit name Mahan, “the Great One.” In Sanskrit he is designated by this name, while in Tamil Sri Vishnucittalvar is called Periyalvar, “the Great Alvar”; this usage shows that there is a distinctive greatness in both. Peyalvar lost awareness of himself and danced, as though possessed, immersed in divine experience. Periyalvar too forgot himself and, seeking nothing for himself, immediately began his mangalasasanam for the Lord.
+
+Unlike the two preceding Alvars, Peyalvar did not have to make an effort to light a lamp in order to see the Lord; he saw Him effortlessly. Periyalvar likewise saw the Lord appear in the sky upon Garuda when the king was taken in procession on the elephant through Madurai. In his very first pasuram Peyalvar rejoices on seeing Piratti, the Lord, the color of His divine body, the discus, and the conch; Periyalvar too does similarly in his first two verses.
+
+Among the twelve Alvars, Peyalvar is said to have been the acharya of Tirumazhisai Alvar. Periyalvar was the guru of Andal. If we consider that Nammalvar was the acharya of Madhurakavi Alvar, he too is indeed a “great Alvar.” And when the other Alvars are regarded as limbs of Nammalvar, who can dispute his greatness? The common feature here is that these are acharyas of those who became Alvars by plunging deeply into the Lord. Nammalvar, the acharya of Madhurakavi - who became an Alvar by plunging into the conviction that the acharya alone is everything - is therefore given a special distinction. Peyalvar's life has already been summarized at the beginning of the Iyarpa. The taniyan composed concerning him by Tirukkurugai Kavalappan is as follows.
+
+**Tamil Taniyan of Tirukkurugai Kāvalappan**
+
+**English Translation**
+
+O mind, rejoice and speak only of the feet of that glorious Peyalvar, who entered the lofty-mansioned Tirukkovalur to behold the rain-cloud-dark Lord, examined what he saw, and uttered the hundred-verse andhadhi beginning, “I saw Sri.”
+
+**English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+O mind! - my mind. Rich in excellence - filled with auspicious qualities. Lofty mansions - buildings with upper stories. Tirukkovalur, within it - in a narrow passage in Tirukkovalur. Rain-laden dark cloud - the One like a dark blue cloud spread across the rainy season. Having entered to see and examined - he saw, plunged into the experience, and carefully considered it. “I saw Sri” - beginning with the words Tirukkanden. He uttered - he graciously composed the hundred-verse andhadhi. The glorious one - Peyalvar, full of auspicious qualities. Only his feet - only his sacred feet. Rejoicing - with delight. Speak - keep speaking of them.
+
+**Explanatory Commentary**
+
+“Rich in excellence.” Because rain-bearing dark clouds continually pour down there, Tirukkovalur flourishes with every kind of prosperity. “The rain-laden dark cloud”: this expression is composed with such later phrases in mind as “the One whose color is that of a great dark cloud, whose color is the water of the dark ocean” (pasuram 9). “Having entered to see” means “having entered for seeing, and then, upon seeing, becoming absorbed in what was seen.” “Examined”: having directly seen everything that is taught in the Vedas, he investigated and selected from it what should be taught to us. Grammatically this is a negative-verbal participial form used in this sense.
+
+Subham - auspicious conclusion of the taniyan commentary.
+
+**Mūnṟām Tiruvandādi**
+
+Refuge at the sacred feet of the Alvars, Emperumanar, and Desika.
+
+Poygai Alvar, in Vaiyam Tagaliya, taught knowledge extending through reflection (manana). Bhutattalvar, in Anbe Tagaliya, taught devotion called meditation, which takes the form of direct vision. Peyalvar now begins from the perfect immediate realization called parajnana, which arises after that, and graciously composes the hundred-verse andhadhi beginning “I saw Sri.”
+</details>
+
 <details><summary>राजगोपालन् (En) - अवतारिका</summary>
 
 श्री पेयाऴ्वार् अरुळिच्चॆय्त मूऩ्ऱाम् तिरुवन्ताति
@@ -448,6 +503,64 @@ kaNdEn – I had the fortune to worship
 We shall take up the 2^(nd) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Today, in my ocean-hued Lord, I saw Sri; I saw His golden body; I saw the splendid color beautiful as the radiant sun. I saw the golden discus rising fiercely for battle; I saw the spiraled conch in His hand.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+My - belonging to me. In the ocean-hued One - in my Lord whose complexion is like the sea. Today - on this very day. I saw Sri - I was granted the sight of Periya Piratti. Golden body - His divine body of golden hue; I saw it. Radiant - shining. Sun-like beautiful color - the lovely hue resembling the sun; I saw it. Rising for battle - springing forth for combat. Golden discus - the beautiful Sudarsana; I saw it. In the hand, the spiraled conch - the right-turning sacred conch; I saw it.
+
+**Explanatory Commentary**
+
+Until now the Lord, ocean-colored, had granted a vision in a general, undifferentiated form, so that the individual features of His divine body could not clearly be identified. Since He is ocean-hued, He possesses the nature of the ocean as well: deep and impossible for the mind to fathom. But the fortune that has come to me today is exceedingly great. As the fruit of the merits I had accumulated and because Poygai Alvar and Bhutattalvar joined me, I have now been able properly to behold and rejoice in my Father.
+
+I saw Periya Piratti on His divine chest - she who functions as purushakara (mediatrix), as the means, and as the goal. Through her conjunction with Him, His body, naturally the color of the sea, became golden. The Vedic description “golden-hued” applies to her; because she herself is golden, the radiance of her body spreads everywhere and makes His body too appear golden.
+
+On seeing this, the statement in the Antaraditya-vidya concerning the Lord's color comes to mind: the Person seen within the sun is golden - golden-bearded, golden-haired, golden from the nails upward. Perhaps He is described there as golden for precisely this reason. The color of refined gold can in some ways resemble the peacock-feather-dark, cloud-blue hue of the Lord's body. Yet because the Upanishadic passage explicitly says even hair and nails are golden, it is more fitting here to understand that this golden appearance comes from Piratti's golden radiance. Consistently with this, the discus and conch too appear golden.
+
+The discus is recognized as such because, for battle, it springs outward from His hand. The conch is recognized by its spiral. Their forms differ, and these characteristic conditions make each object identifiable. After receiving the conjunction of Sri, who can make everything take on her own hue, could this ocean-hued Lord remain unaffected by her condition? The Alvar marvels that the greatness of Sri is greatness indeed. In the final pasuram too he will speak of Sri's supremacy.
+
+The phrase “golden body” by itself would have sufficed; the additional reference to the shining sun is meant to recall the Antaraditya-vidya statement and to indicate that not only the skin but even hair and nails appear golden. In “golden discus,” the adjective “golden” may also be carried over to the conch, just as “hand” in “conch-in-hand” can be understood with the discus too. If the conch is taken as appearing naturally white, however, “golden” need not be extended to it.
+
+Unlike the discus, which leaves the hand to perform battle, the conch is thought of as always shining in the hand; hence the expression specifically says “I saw the hand” in connection with it. The compound can also be divided as “conch - palm.” Angai can mean the inner palm; or am-kai, “beautiful hand.” It may also allude to the conch shining in the right hand. For the Lord of Tirukkovalur, the discus is seen in the left divine hand and the conch in the right. Sri Desika has said in effect: “O King of Gopapura! By reversing their usual placement in Your hands, You visibly display the discus's hostility toward demons and the conch's favor toward those who have sought refuge.”
+
+“Today”: because this is the day marked by the attainment of the supreme vision, he treats that very day as the auspicious day and says not merely “now” but “today.”
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+हिरण्यवर्णां हरिणीम्  
+
+**English Meaning**
+
+Golden-hued and shining.
+
+**Quotation 2 — Original**
+
+य एषोऽन्तरादित्ये हिरण्मयः पुरुषो दृश्यते हिरण्यश्मश्रुः हिरण्यकेश आप्रणखात् सर्व एव सुवर्णः  
+
+**English Meaning**
+
+The golden Person seen within the sun has golden beard and golden hair; He is wholly golden down to His fingernails.
+
+**Quotation 3 — Original**
+
+चक्रस्य दैत्यदनुजादिषु वामभावं शंखस्यचाश्रितजनेष्वपि दक्षीणत्वम् । व्यक्तं प्रदर्शयसि गोपपुराधिराज व्यत्यस्य नूनमनयोः करसंप्रयोगम् ॥  
+
+**English Meaning**
+
+O king of Gopapura, by exchanging the positions of the discus and conch in Your hands, You visibly display the leftward disposition of the discus toward the demons and the favorable rightward disposition of the conch toward those who have sought refuge.
+</details>
 </details>
 
 ## ००२ इन्ऱे कविल्
@@ -613,6 +726,40 @@ aRuththEn – severed (so that they do not follow)
 
 We will take up the 3^(rd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+O Tirumal, whom Sri chose upon the mountain-like chest adorned with gold, where the lovely tulasi rests! My mind has lovingly beheld You. Today itself I saw and took hold of Your feet; I have cut off all births that might arise again.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Then - at the churning of the ocean. Sri - Periya Piratti. Gold-adorned mountain-like chest - the vast divine chest on which golden ornaments shine. Lovely tulasi - the beautiful sacred tulasi. Having seen and chosen - having looked and taken Him for herself. O Tirumal! - O Lord, Consort of Sri. My mind - my own mind. You - You who granted this vision. With love, beholding - lovingly seeing and serving You. I, today itself - on this very day. Your feet I saw - I saw them and grasped them. I - Your servant who has seen them. All seven births - every future birth that might rise again. I cut off - I severed and ended them.
+
+**Explanatory Commentary**
+
+“Seven births” may be interpreted with ezhu in the sense “rising births.” Even if taken numerically as seven births, it signifies all births collectively. “Touched by gold”: because so much gold is present there, Piratti, who herself is golden, too had to be there. The phrase may also evoke the golden azhagu tree and Lakshmi.
+
+“Whom Sri saw and chose”: when she rose from the ocean, “while all the gods looked on, she went to the chest of Hari.” Leaving all the immortals while they watched, she joined the Lord's chest and cast her gracious glance upon everyone. He is Tirumal because Sri accepted Him. He churned the ocean out of intense longing for her, and she accepted Him. Even if one says she arose from the ocean to bless Indra and then joined His chest, He was already Tirumal before that manifestation of hers, for He is eternally the One on whose chest Alar- mel-mangai dwells, declaring, “I will never depart.”
+
+Maru means to attach oneself with affection; the expected participial form “having lovingly joined” is understood in an abbreviated form. The verbal form “having taken” is also understood as an elliptical participle, “in order to take/embrace.”
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+पश्यतां सर्वदेवानां ययौ वक्षस्थलं हरेः:  
+
+**English Meaning**
+
+Before the eyes of all the gods, she went to the chest of Hari.
 </details>
 </details>
 
@@ -862,6 +1009,26 @@ uLLAn – he is living in my heart
 **thIrkkum marundhu** – he is the medicine for crossing over this hell which is impossible to cross (otherwise). It is emperumAn’s characteristic to be the *vaidhya* (physician). Just as one says that such and such person is dark complexioned \[his characteristic\]. Isn’t our mind the reason for such an entity to enter our mind! Has it not been mentioned in SrI bhagavath gIthA 6-5 “*Athmaiva AthmanO bandhu: Athmaivai ripurAthmana:*” (mind is AthmA’s friend; mind is AthmA’s enemy)! He is inside the mind to remove the impending hell. He entered the mind to sever the connection with samsAram.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+He is within the mind; He is within the waters of the vast ocean; He is within the breasts - the heart - of the flower-born Lady; He wears cool tulasi on His chest. Ocean-dark, He angrily destroys hostile enemies and rejoices. He is the medicine that removes the hells that would otherwise come upon us.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+In anger - with wrath. So that enemies perish - that hostile ones may be destroyed. Destroying and rejoicing - killing them and taking joy in protecting His own. Color of the gathered ocean - having the complexion of the deep, still sea. In the great ocean's waters - dwelling in the flood of the vast ocean. The flower-Lady - Alar-mel-mangai. Within her breasts/heart - having His mind fixed there. Cool tulasi - fresh sacred tulasi. On His chest - wearing it on His divine chest. The hell that comes - the hells destined to arrive. Medicine that removes them - the remedy that destroys them. Within the mind - He abides firmly in my mind.
+
+It is also possible to construe: “Being within my mind, He Himself is the medicine.”
+
+**Explanatory Commentary**
+
+The previous verse said that the Alvar's mind lovingly joined Him and that the Alvar saw Him outwardly. Here it is said that, beyond all other abodes, He dwells permanently in the Alvar's own mind. Alternatively, the previous verse said, “I saw His feet; I cut off birth.” This verse expands on the misery inherent in those births and on the Lord's being the already- established means (siddhopaya) that removes them.
+</details>
 </details>
 ## ००४ मरुन्दुम् पॊरुळुम् अमुदमुम् ताऩे
 
@@ -1018,6 +1185,28 @@ We can also consider **uNdu** as referring to medicine, **umizhndhu** as wealth 
 We shall take up the 5^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+His feet alone are the medicine, the treasure, and the nectar - the feet of that red-eyed, loving Lord who, perfectly fitting each deed, swallowed and emitted the worlds, and who once stood before Mahabali, received the gift-water, and measured the worlds in three strides.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Himself perfected - He who Himself acts so as to set others right. Red eyes - eyes like red lotuses. Mal - One deeply attached to those who seek Him. There, fittingly - perfectly suited to each respective act. The worlds He swallowed - held all worlds safely within His stomach at dissolution. Emitted - brought them forth at creation. Then - in the time of Mahabali. Standing - standing before him as a petitioner. Receiving water - accepting the water that confirmed the gift. By three steps - with three strides. He measured the worlds. His feet - those divine feet themselves. Medicine - the means removing evil. Treasure/object - the desired attainment and its means. Nectar - the supreme enjoyment beyond it.
+
+**Explanatory Commentary**
+
+The word “Himself” may be joined with the final “feet”: “His feet themselves.” “Medicine” teaches that as medicine drives away disease, He drives away what is undesirable. “Treasure” indicates His being the means for obtaining what is desired. “Nectar” indicates the fruit obtained through that means.
+
+Alternatively, “treasure” may mean the experience of Him, “nectar” the overflowing service (kainkarya) arising from that experience, and “medicine” the discipline of upasana or prapatti. All three have His feet as their object. He measured with three steps; perhaps for that reason the verse teaches the threefold nature: medicine, treasure, and nectar.
+
+“Swallowed and emitted” highlights His extraordinary quality of receiving His own property back through the ritual water of a gift, as though it belonged to another. In the variant reading “emitted too,” the particle “too” makes this point even clearer. The final word “feet” can also carry the sense “Master,” the one to whom we belong.
+</details>
 </details>
 ## ००५ अडि वण्णम् तामरै अऩ्ऱु उलगम् तायोऩ्
 
@@ -1144,6 +1333,28 @@ Ar Azhi koNdARku azhagu – the beauty of such emperumAn holding the beautiful d
 
 We shall take up the 6^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Is not beauty truly His - the One who bears the glorious discus? For when He measured the worlds, were not His feet lotus-colored? Was not His bodily hue the color of the waters of the sea surrounding the earth? Was not the color and brilliance of His crown like the single radiant disc of the sun?
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Beauty - the very meaning of beauty. To the One who bears the full-beautied discus - it belongs to Him alone. Then, in the Trivikrama incarnation: the color of the feet - was it not that of the red lotus? The color of the body - was it not the hue of the waters of the earth-encircling ocean? The color of the crown - was it not that of the incomparable circular orb of the sun? Its light too - was it not of that same radiant kind?
+
+**Explanatory Commentary**
+
+Since the Lord of Tirukkovalur is Trivikrama, the Alvar is especially absorbed in that incarnation. What wonder is there that He was beautiful when He went as a small brahmacarin? The astonishing thing is that the vast form He assumed when measuring the worlds was also of extraordinary beauty. For one who has been captivated by that, it becomes evident that the bearer of the discus is always supremely beautiful.
+
+The foot that spread over the whole world still looked like a lotus. When one beheld the enormous divine body, it seemed as though one were beholding the sea that surrounds the entire earth. The crown that rose into the upper worlds seemed like a thousand-rayed sun blazing all at once. In the Trivikrama incarnation, an ocean-like body and a sun-like crown are particularly fitting. If the word “beauty” is to apply to anyone, it applies to Him. With water and the sun both present, what more would a lotus need for its excellence?
+
+The reading “the sea surrounding the earth” is better and more established than “the Milk Ocean.” The repeated word “color” signifies not only hue but nature; thus coolness, sheen, and other qualities are also implied. “The single-disc sun” may be interpreted as the sun traveling in a chariot with one wheel, as in the phrase “the full-rayed sun whose chariot has a single wheel” in the Siriya Tirumadal. Here, however, “orb” is also a fitting sense. The refrain “is it not?” is to be supplied with each clause just as in the preceding pasuram.
 </details>
 </details>
 ## ००६ अऴहन्ऱे याऴॆयाऱ्
@@ -1312,6 +1523,26 @@ azhagu anRE – is it not beauty personified!
 **gangai nIr kAnRa kazhal azhaganRE** – are the divine feet only responsible for creating an abundance of gangA water? Were they not beautiful! The divine feet are not only sacred; they are sweet too! AzhwAr says that they are not meant for exhibiting an amazing activity or for manifesting their greatness. Are they not meant for exhibiting beauty!
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Was not the ocean-water hue itself beautiful for the discus-bearing Lord? Was not His passing beyond the cosmic shell beautiful? Was not the foot beautiful that, after He received water in His palm, rose for the lotus-born Brahma to wash and poured forth the waters of the Ganga?
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+For the bearer of the discus - for the Lord who holds Sudarsana. Ocean-water nature - the hue and qualities of the sea; was it not beautiful? Passing beyond the cosmic egg - going beyond the Brahmanda; was it not beautiful? Receiving water in the palm - accepting Mahabali's gift-water. The lotus-born one - Brahma. To wash the foot - when Brahma offered water to His divine foot. Ganga-water poured forth - the divine foot that caused the celestial Ganga to appear; was it not beautiful?
+
+**Explanatory Commentary**
+
+In the Trivikrama incarnation, the Lord's crown and the nail of His divine foot are said to have pierced the shell of the universe and entered the aggregate waters beyond it; hence “passing beyond the cosmic shell.” Mahabali poured the ceremonial water into His hand. The divine foot immediately rose so high that Brahma could offer padya to it. Piercing the cosmic shell and setting the great Ganga flowing were both fitting consequences of the growth of His divine body and therefore beautiful. The Ganga gained the capacity to purify; bestowing that upon her was another beauty of the Lord.
+
+“Ocean-water hue”: the Ganga emerging from that cosmic water is itself another beauty. “To wash the foot” may be read simply as “to wash the divine foot.” The use of the ordinary word “leg/foot” may suggest that Brahma attempted to pour water even over the upper portion of the foot.
+</details>
 </details>
 
 ## ००७ कऴल् तॊऴदुम्
@@ -1478,6 +1709,28 @@ vA – you also agree and come
 
 We shall take up the 8^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Come, O mind! Let us worship the feet of the wealthy Lord who rides Garuda, who measured the earth bounded by the waters of dark seas; who, even in the supreme realm, cannot be measured or conceived in beauty; who is utterly unlike every other thing and difficult to approach.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+O mind! - my mind. Dark sea, water-boundary - the oceans form the boundary of the earth. The world - the whole terrestrial sphere. Measured - He measured it. Bird as vehicle - Garuda is His mount. Wealthy Lord - Sri-man, the One with Sri. There, in Paramapada - even in the supreme realm. Beauty - in beauty and all such qualities. Impossible to measure and think - incapable of being limited by thought. From every object - from every entity whatsoever. Far - utterly distinct. Difficult to approach - hard to attain. His feet - those divine feet. Let us worship. Come.
+
+**Explanatory Commentary**
+
+“World” means the earth; “bounded by the waters of the dark sea” is an epithet indicating the whole earth. A variant reads “measured beauty,” and angu may also function merely as a metrical particle.
+
+“Far from every object” means that He is supremely different from all sentient and insentient beings - sakala-itara-vilaksana, distinguished from everything else. Nothing can be His equal. “Difficult to approach”: even when He incarnated as Trivikrama and mingled with every object and every sentient being, He remained in His essential nature difficult to comprehend and approach.
+
+“Let us worship”: though the self is what truly worships, worship cannot proceed without the help of the mind; therefore the Alvar includes the mind as his companion. A variant reads simply “having measured.”
 </details>
 </details>
 
@@ -1647,6 +1900,24 @@ kANga – let them see and enjoy
 We shall take up the 9^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+O good mind, come! Let us lovingly praise many names such as “Narayana!” and worship with our beautiful hands. Let our eyes behold Krishna alone - He who swallowed the earth- world and brought it forth again, and who wears cool tulasi where bees hum.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+O good mind - mind endowed with goodness. Come - join me. We together, lovingly - let both of us place our affection in Him. “Narayana” - and other such divine names. Many names - His numerous sacred names. Praise - call them out and extol them. With beautiful hands - with our hands. Let us worship. Our eyes - our very eyes. The earth-world - the terrestrial world. Swallowed - placed safely in His stomach at dissolution. Emitted - created and brought it forth again. Where bees hum - resounding with bees. Cool tulasi - the fresh sacred basil He wears. Krishna alone - Krishna and no other; let them see Him.
+
+**Explanatory Commentary**
+
+The Alvar teaches that the organs of knowledge, the organs of action, and the mind common to them must all become absorbed in Him. Among the organs of action, speech is engaged by “praising many names,” the hands by “worship with the hands,” and the mind by “O good mind.” The word “hum” implies sound and thus hearing; “cool” engages the tactile sense; “eyes” explicitly engages sight. Smell, taste, and the remaining senses are also included by implication. Because the sacred tulasi is mentioned, all the senses used in experiencing it are thereby included.
+</details>
 </details>
 
 ## ००९ कण्णुङ्कमलङ्कमलमोकैत्तलमुम्, मण्णळन्द
@@ -1815,6 +2086,26 @@ avaiyE – are also like that lotus flower
 **thEsu** – total beauty. Refers to samudhAya SObhai – beauty taken for the entire divine form instead of speaking about individual divine parts.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+His eyes are lotuses; His palms are lotuses indeed; the feet that measured the earth and His other beautiful limbs are the same. If one seeks comparisons for the radiant Lord's body, He is the color of a great dark cloud, the water of the black ocean, and the exalted great blue gem.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+If one counts the comparisons: His eyes - red lotus flowers. His palms - red lotuses indeed. The feet that measured the earth, and the rest - they too are those same lotuses. If one seeks comparisons for the body: Radiance - He is made of light. Great dark cloud-colored. Dark-ocean-water colored. Exalted great gem-colored - the hue of a great blue sapphire.
+
+**Explanatory Commentary**
+
+He glances graciously with His divine eyes, gives fearlessness with His hand, calls us, and joins us to His divine feet; therefore the Alvar becomes especially absorbed in these limbs. A cloud relieves heat and rains everywhere without discrimination between high and low. The ocean is deep, vast, and inexhaustible. A gem is easy to keep close, even tied in the edge of one's garment, while being precious and auspicious. These therefore become apt comparisons for His body.
+
+The phrase “if one counts” can also be construed with the latter part: the radiance - the worth - of the gem-colored Lord cannot be counted. The commentary has intentionally taken the word so that it can connect with both what precedes and what follows.
+</details>
 </details>
 
 ## ०१० तेशुन्तिऱऴम् तिरुवुमुरुवमुम्,
@@ -1961,6 +2252,28 @@ nalam purindhu nangu senRu adaiyum – will come on their own, with desire
 
 **nalam purindhu senRadaiyum nangu** – it will come in some way or the other, even if it had to crawl. All that is required for him (chEthana, sentient entity) is to recite the divine names of emperumAn. All these (benefits mentioned above) will come on their own. Just as he cannot sustain himself without reciting the divine names, these cannot sustain themselves without reaching him. Benefits which are mentioned in SrIvishNu purANam 1-9-131 “*sa SlAgyas sa guNI dhanya: sa: kuleena: sa budhdhimAn*” (he is apt to be praised, he has auspicious qualities, he is fortunate, he is from a high clan and is knowledgeable) and as mentioned in SrIvishNu purANam 1-9-125 “*SarIrArOgyam aiSvaryam aripaksha kshayas sukham*” (health, wealth, destruction of enemies and comfort) – all these will come on their own.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+If truth be spoken: by reciting the names of the One who bears the great right-spiraling conch, splendor, strength, prosperity, beauty of form, birth in a faultless lineage, and all other good things will themselves come, desiring our welfare, and abide with us well.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+If one speaks - if one states the truth. Right-turning - spiraled toward the right. Great conch - the mighty Pancajanya. The One who bears it. By reciting His names: splendor - brahmic radiance; strength - valor; Sri - prosperity; form - bodily beauty; faultless lineage-birth - birth in a noble family free from defect; the rest - whatever else is needed. Desiring welfare - wishing to confer well-being. Well - fully and properly. They come and reach us - they arrive and remain.
+
+**Explanatory Commentary**
+
+“If one speaks” may be joined with “recite the name”: even merely speaking the intention that His names should be recited begins to yield benefit. The ordered list “splendor, strength, prosperity” may also indicate the distinct excellences traditionally associated with the three twice-born classes.
+
+The Lord's conch, which is itself sound made manifest, is enough to grant the power both to speak and to recite His names. “Birth in a faultless lineage” means birth in a family suited for learning Veda, Vedanta, Purana, and the like; it can also mean birth among servants who do not perish through confusion about who the supreme deity is.
+
+“Desiring welfare”: splendor and the other attainments can be used for both good actions and, in some cases, contrary ones. Here they come of themselves for our welfare and in such a way as to conduce to righteous action and joy. The Prasna Upanishad teaches that one who meditates even on a single measure of the Pranava obtains benefits conducive to welfare in this very life; that teaching is recalled here. Since “faultless lineage-birth” is included, though the lineage into which one is presently born cannot be changed, one may be born later in a great lineage. “The rest” includes knowledge, dispassion, devotion, and similar excellences.
 </details>
 </details>
 
@@ -2120,6 +2433,28 @@ nuN aRivinAn – not known (by those who try through their efforts to know him)
 We shall take up the 12^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+He is the inner meaning of the four Vedas recited correctly. His body is like honey- surpassing, swelling ocean waves and like rushing mountain-cascade water. He dwells in the Milk Ocean with its conch-filled waves, reclines on the serpent, and abides in the ocean of scriptures expounded through repeated study by Manu and the sages. He is accessible only to subtle understanding.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Well recited - recited without corruption. Within the four Vedas - He is their essential purport. Honey put to shame - surpassing honey in sweetness. Swelling waves - like a rising ocean. Waterfall-water - like a mountain torrent pouring downward. Of that nature - such is His body. Milk Ocean - the ocean whose waves bear conches. Serpent couch - reclining on Adisesha. Those who study and explain repeatedly - Manu and other sages who elaborate the teaching. Ocean of their texts - He is found within the vast sea of sastra. Subtle knowledge - He is the object only of extremely refined understanding.
+
+**Explanatory Commentary**
+
+The Lord reclines upon Adisesha in the Milk Ocean. His divine body is supremely enjoyable, putting even honey to defeat; like a swelling ocean it rises higher and higher in excellence; and like a mountain torrent it rushes down from above toward those below so that they may experience it. He is described in manifold ways in the many branches of the four Vedas, recited without loss of accent, syllable, or auxiliary discipline.
+
+Therefore one must search for Him in the vast bodies of scripture composed by sages such as Manu, Vyasa, Valmiki, and Parasara, who saw, investigated, and expounded the Vedas. How then can He be easily known? He is the object of subtle understanding alone.
+
+The phrase may also be divided as “I am in His subtle knowledge”: I exist in subtle knowledge concerning Him, or within His extremely subtle divine intention. It can further mean, “I am one who possesses subtle understanding concerning Him.” Naravu means liquor or honey; irital means to disappear or be defeated. “Ocean/cascade” can be understood as a compressed compound: the wave is like a waterfall.
+</details>
 </details>
 
 ## ०१२ अऱॆवॆन्नुन्ताळ् कॊऴुवि
@@ -2274,6 +2609,30 @@ Alternative explanation:
 We shall take up the 13^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Fasten the bolt called firm understanding; shut the strong door called restraint, confining the five senses within themselves. Ever recite the Vedas well and determine their meaning well. Those who do so will daily behold the modes of the Lord whose hue is that of the green, resounding sea.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Understanding - mental determination (adhyavasaya). Bolt - the bar that secures the door. Fasten it. The five senses - all five sensory faculties. Restraint within themselves - holding them back within their proper bounds. Strong door - a firm closure. Shut it. The Vedas, always - constantly. Reciting well - studying them correctly. Those who understand well - those who determine their meaning properly. Green/resounding ocean- hued Lord - the Lord of the nature of the sea. His modes - His ways and forms. Daily - every day. They see - they experience Him truly.
+
+**Explanatory Commentary**
+
+Yoga is the means for seeing the Lord, and for that purpose the senses must be controlled. The senses do not submit easily; their objects seize and drag them outward. Therefore firmness of mind is necessary. By determined intelligence one must bring the mind under control, and through it prevent the senses from running toward external objects; then one should practice yoga.
+
+Before beginning, while practicing, and afterward, one must continue reciting the Veda. Those who enter yoga after first understanding its teaching, and who repeatedly examine the Veda as they proceed, gradually gain clarity about the meaning of its words. A distinction appears between what has already been understood and what still remains to be understood. If one enters more and more deeply into each word and repeatedly comprehends it, everything can eventually be seen.
+
+“Fasten the bolt”: attach the bar or lock so that the shut door cannot reopen. “Restraint within themselves”: keep the senses from roaming like cattle and confine each within its own sphere. Alternatively, “within themselves” may mean fixing them in the essential nature of the individual self, as yogins do.
+
+The expression describing the ocean admits several grammatical analyses: pai can mean greenness; the word for “ocean” may have undergone sandhi; or pai may mean green and ku sound, yielding “the ocean possessing greenness and sound,” as reflected in the gloss. Comparing the Lord's body to the roaring sea is traditional. Ku can also mean earth, obstruction, or sound in other contexts.
+</details>
 </details>
 
 ## ०१३ पडिवट्टत्तामरै पण्डुलहम्
@@ -2413,6 +2772,28 @@ aNdam pOy nINdadhE – did they not grow until the walls of the universe! How am
 
 We shall take up the 14^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Long ago He accepted the world through gift-water and, to measure the lotus-round earth with His round lotus-foot, expanded. The round crown of that Lord of vast body cut through the sky, passed beyond the cosmic egg, and extended into the outer waters.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Long ago - once in the past. The world - all the worlds. Receiving gift-water - accepting them through the ritual water of donation. Lotus-round earth - the earth shaped like the disk of a lotus. With the round foot - His divine foot, correspondingly round. To measure it - for the act of measurement. He grew. Vast body - having an enormous divine form. The Lord who stood firm. His round crown - the circular divine diadem. Through the sky - cutting through the intermediate heavens. Beyond the cosmic egg - passing the Brahmanda. It extended - reaching into the waters outside the cosmic shell.
+
+**Explanatory Commentary**
+
+He went as a small brahmacarin and begged three feet of land. When He sought to measure the whole earth with a single foot, His small body and proportionately small crown stretched upward and expanded. No matter how much opposition Namuci and others offered, He remained fixed upon measuring. When His foot rose to measure all the upper worlds with the second stride, His crown went beyond the cosmic shell and stood in the waters outside it.
+
+No inhabitant of any single world could see this enormous form in its entirety. If even one manifestation is so vast, how could all His modes ever be seen with the physical eye? Thus inward yogic vision is the fitting method.
+
+The word “extended” may be joined with “vast body” rather than only with “crown.” If one asks whether “the already extended crown extended again” is redundant, the intent is that the crown, already lofty enough to signify His status as Lord of both realms, extended still further at that moment. Grammatically the attachment of “extended” to “vast body” is as natural as other familiar Tamil constructions in which an adjective is carried across a phrase.
 </details>
 </details>
 
@@ -2573,6 +2954,28 @@ If he is to be known only through vEdhas, will it not be difficult to see him fo
 We will take up the 15^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Bow to the feet of Him who is known through the fourfold Veda, who dwells at Venkata, and whose feet are touched by the crowns of the dwellers of heaven. Then, abandoning the embrace of women's shoulders, make the mind circle around Tirumal and place it in scripture: what was difficult before becomes easy.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Four-part Veda - Rg, Yajus, Sama, and Atharva. Known through the Vedas. The One at Venkata. Whose feet are touched by the crowns of the eternals. Bow to those feet - take refuge in them. Women's shoulders - sensual attachment. Let go of their embrace. Toward Mal - toward Tirumal. Let the mind circle - become continuously engaged in Him. Toward scripture - fix the mind on sastra. Then this becomes easy - the yogic discipline described above becomes light and manageable.
+
+**Explanatory Commentary**
+
+Arjuna said to Krishna: “The mind is restless, turbulent, strong, and obstinate; I think controlling it is as difficult as controlling the wind.” Krishna replied: “It is restrained by practice and dispassion.” That is, one must meditate, examine the Lord's qualities, investigate the defects in sensual objects such as the attraction to women, and thereby increase dispassion toward them.
+
+Yet even such practice and dispassion are obtained only by resorting to His feet, as in the teaching: “Those who take refuge in Me alone cross over this Maya.” Thus an auxiliary act of surrender (anga-prapatti) can bring about all the needed disciplines. Earlier teachers explained: if the incapable are going to lose the goal, this verse teaches a means they need not lose. It does not mean that one may remain wholly inactive.
+
+For suzhippa, “so that the mind becomes attached and circulates there” is better than merely “because it has attached.” The verse contrasts the embrace of women with the apparently harder task of studying extensive scripture: once that higher state is gained, turning the mind toward Mal becomes easy. In “toward Mal” and “toward scripture,” pal functions as a locative particle. “Four parts” can also evoke the four human aims - dharma, artha, kama, and moksha - as fruits associated with scriptural teaching.
+</details>
 </details>
 
 ## ०१५ पणिन्दुयर्न्द पाव
@@ -2725,6 +3128,28 @@ kidakkum – reclined
 We shall take up the 16^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Far away, the Lord reclines on the couch that is Ananta, adorned by the jewels of his bowed hoods while the waves of the ocean rise and crash. That very Lord has come and lies upon the couch within the mind of me, His servant.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+There, far away. Ocean waves - waves rising after having lain low. They crash. Bowed hoods - the hoods of Adisesha bent in reverence. Their jewels - the gems upon them. Adorned by them - made splendid. Ananta as couch - the bed that is Adisesha. The Lord reclining there. I, His servant - I who have sought Him. The couch of my mind - the bed formed by my inner consciousness. He has come and lies there - conquered by my surrender, He came and reclines in me.
+
+**Explanatory Commentary**
+
+“The couch within the mind” can be understood as the bed of thought floating in the ocean of the mind. In the Milk Ocean countless waves continually rise. Even while they surge and beat upon him, Ananta - Adisesha, endowed with immeasurable qualities - remains wholly absorbed in the Lord, his hood-jewels shining and dispelling darkness, and serves as the Lord's couch.
+
+In the ocean of my mind too many waves constantly rise, and when they strike, my attention cannot remain steady upon Him. Yet because I have become His servant, He has shown compassion to me, who took refuge, left that serpent-couch, and came to the couch within my own mind. He came, remained there for a while, and then lay down permanently.
+
+Where is the place that properly deserves Him, and where has He chosen to stay! Such is His affection for those who seek refuge. A person lacking any bed might search for a place that has one. But He leaves the excellent place and magnificent couch that lovingly serve Him and comes to lie in a place possessing nothing. This resembles Rama leaving Ayodhya, entering the forest and approaching the hermitages, saying, “I desire a dwelling-place.” The word formation “adorned-there” is a contracted grammatical form.
+</details>
 </details>
 
 ## ०१६ वन्दुदैत्त वॆण्दिरैहळ्
@@ -2863,6 +3288,28 @@ endhai – my lord
 
 We will take up the 17^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+My Father, the One whose glorious chest is the unique abode of the Lady who dwells upon the many-petalled lotus, went and became the Lord of Tiruvallikkeni. There the white waves come and strike the shore, casting up red coral and white pearls that become lovely lamps announcing the evening twilight.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Lotus with petals - the many-petalled lotus. The one Lady dwelling on it - the incomparable Piratti. United - firmly joined. Glorious chest - His divine chest full of auspicious qualities, her proper abode. He went - to the shore of the dark sea. White waves - pale-crested waves. Coming and striking - beating upon the shore. Red coral with white pearls - cast up together. Evening - twilight. Lamps revealing it - beautiful lights marking the dusk. Tiruvallikkeni - the divine place so adorned. He who dwells there is my Father/ Master.
+
+**Explanatory Commentary**
+
+Piratti manifested in a lotus in the Milk Ocean and, while all the immortals watched, declared “I will never leave” and settled on His chest. Together with that incomparable Lady, He went to Tiruvallikkeni for the protection of those who seek Him. Tiruvallikkeni appeared even more splendid than the Milk Ocean lit by the gems on Ananta's hoods.
+
+The dark sea's waves rise white against the sky. The corals they scatter everywhere make the shore look like twilight. The pearls shining among them resemble lamps lit at dusk. Against the faintly whitish red of evening, the pearls gleam like brilliant electric lights. The Lord who came to such Tiruvallikkeni has likewise taken up residence in my mind.
+
+Alternatively, “white waves of the alli-tank” may be intended. Some say the red coral became red lamps and the white pearls pale lamps.
 </details>
 </details>
 
@@ -3032,6 +3479,26 @@ Or, if the text is
 We will take up the 18^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+The day on which one says, “The red-eyed Mal is our Mal, the One infatuated with us,” is a true day - whether past or yet to come; every such day is auspicious. O my mouth, become the undying servant solely of my Father's pair of feet and praise them without forgetfulness.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+My mouth - my faculty of speech. My Father/Master. Only His paired feet. Undying - never ceasing. Become their servant - enter permanent servitude. Without forgetting - not forgetting even for a day. Praise. Red-eyed Mal - the Lord with reddened divine eyes. Our Mal - the One overwhelmed with love for us. The day one realizes or says this. Past day - any day already gone. Future day - any day yet to come. Every day - all such days. Becomes a real day - an auspicious and meaningful day.
+
+**Explanatory Commentary**
+
+His eyes are reddened by His overwhelming attachment to us, and He continually casts His glance upon us. The mouth should go on praising such a Lord. There is no distinction that some days are suitable for praise and others are not. Every day on which the red-eyed Lord is spoken of is a good day.
+
+Because His attachment is so intense that one should regret every past day that went by without speaking of Him, there is no reason to wait for a special day in the future; not one coming day should be omitted. Some connect “undying forever” with “my Father,” yielding the sense that the Master is eternal.
+</details>
 </details>
 
 ## ०१८ वाय् मॊऴिन्दु
@@ -3184,6 +3651,26 @@ nI aruL – you should grace
 We will take up the 19^(th) pAsuram next.**
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+O great Mal! Becoming Vamana, You asked Mahabali with Your own mouth for three feet of land and then measured and took the worlds. Grant me grace so that, becoming the servant solely of Your pair of feet that leapt and never diminished, I may remain fearless through all births.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Becoming Vamana - first taking the dwarf form. To Mahabali. Speaking with the mouth - asking him directly. Three feet of earth - land measured by three strides. Having measured and taken - accepting the worlds. O great Mal - One of immense attachment to those who seek You. Your feet that leapt - expanded throughout the universe. Undiminished - never shrinking from high or low. Only to that pair of feet. Through seven/all births. Becoming a servant. To remain unafraid - to possess fearless existence. You grant grace.
+
+**Explanatory Commentary**
+
+Perhaps the alliterative pattern is intentionally relaxed in this pasuram to reflect the Lord's extraordinary speech to Mahabali. Otherwise a variant such as “those feet that crossed” may underlie the text. Because the sounds y and v belong to the same phonetic class, one may also regard the alliteration as intact.
+
+“Speaking with the mouth” recalls the childlike words, “Mahabali, give Me three steps,” or can refer to His prior promise to Indra and the gods. “Undiminished” means that His feet did not contract out of reluctance to touch anyone, without discrimination between high and low in the world.
+</details>
 </details>
 
 ## ०१९ अरुळादॊळियुमे यालिलैमेल्
@@ -3332,6 +3819,30 @@ mun aruLAdhu ozhiyumE – will he not shower grace ahead?
 
 We will take up the 20^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Would He ever fail to show grace? At the earlier dissolution He lay upon a banyan leaf as an infant who seemed to know nothing. How much more will He hasten first to those whose minds are free of darkness, who offer proper red flowers solely at His red feet, fold their hands, and stand eager to be foremost in His service!
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Then - at an intermediate cosmic dissolution. Upon a banyan leaf. As an unknowing infant - appearing like a baby unaware of anything. He lay there. Would He fail to show grace? - surely He will not. Without darkness - free of ignorance. With such a mind. Only to His beautiful feet. Proper red flowers - fitting blossoms. Offering them. Joining the hands - making anjali. Standing foremost - eagerly pressing forward, “I shall be first.” Before them - He grants grace first.
+
+**Explanatory Commentary**
+
+At dissolution He abandoned distinctions such as good and bad, human and animal, and lay upon a banyan leaf in order to preserve all living beings within His divine stomach. Would that reclining infant then torment those who have sinned? He incarnated as a baby precisely as one who does not even “see” sin. Thus, without distinction between believer and unbeliever and the like, He is by nature the protector of all sentient beings.
+
+Yet to those who actively seek Him, use mind, speech, and body in His worship, and come forward ahead of others - and among servants, to those who are foremost in service - He grants the highest grace first, allowing them to experience Him in moksha. To others too He grants grace step by step, allowing them to exhaust the results of merit and sin and gradually draw near to Him. Therefore I pray, “Grant that I may become Your servant and remain without fear”: may He bestow that grace already now.
+
+Another interpretation does not make “before those who stand” a separate clause. It joins “before” with “then”: “in the earlier dissolution.” On this reading: would He fail to grace those who stand in worship? If He granted the final grace equally to everyone immediately, the realm of play (lila-vibhuti) would disappear; therefore He grants the special fruit to those who worship. Hence He will grant it to us too.
+
+“Before those who stand” can also mean that He already showed grace at dissolution even before aspirants began their upasana. Or, in the presence of worshippers such as Markandeya, He protected all beings in the dissolution and thereby manifested His tender affection.
 </details>
 </details>
 
@@ -3489,6 +4000,30 @@ ennE – how amazing is this!
 We will take up the 21^(st) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+You once swallowed the worlds and brought them forth. Was it then some greater feat for You afterward to measure and take that very world in two strides? What is this, O Tirumal, O red- eyed Tall One, our Lord? You Yourself tell us the meaning of this!
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Before - at dissolution. Swallowed - placed the worlds safely in Your stomach. Brought them forth - manifested them again. That same world. By two feet - with the two effective strides of Trivikrama. Afterward measuring and taking it. Was that something greater? What is this? O Tirumal - Consort of Sri. O red-eyed Tall One - O Trivikrama. Our Lord - Master of us, beginning with Poygai and the others. About this matter, You speak - You Yourself must explain.
+
+**Explanatory Commentary**
+
+If You had protected some beings in dissolution and different beings in the Mahabali episode, there would be no question. But You incarnated as Trivikrama in the very same world that You had swallowed and emitted. What special protection was added now by the touch of Your divine body?
+
+Moreover, there is no great wonder in Your measuring with an immense form, by Your feet, the world that You had once swallowed as a single morsel through the tiny throat of a baby. Thus one might think the form of the banyan-leaf infant greater than the Trivikrama form. Yet, O Tall One who are Lord of the three of us, it is not fitting for this servant to belittle this form of Yours. You must have had a purpose in measuring the very world You had previously swallowed and emitted. What was it?
+
+Perhaps, though You protected beings in Your stomach during dissolution, the beings themselves had no conscious thought, “We have been inside the Lord's stomach and now have come forth.” Moreover, there are doctrinal disputes concerning the condition of embodied beings at dissolution, and Your superiority over Brahma and Rudra could not then be directly known. Perhaps You therefore considered the former act insufficient and manifested this incarnation again in order to make Your supremacy evident.
+
+Further, the touch of the divine feet is more appropriate to servants than the touch of the stomach. Perhaps You thought that only by the touch of Your feet could they truly be saved. Such is the line along which the purport of the pasuram may be examined. “Was it one great thing?” can be taken as a question or, alternatively, as an emphatic statement, “It was one single great thing indeed.”
+</details>
 </details>
 
 ## ०२१ पेशुवार् ऎव्वळवु
@@ -3642,6 +4177,28 @@ pEsuvAr evvaLavu pEsuvar avvaLavE – to the extent to which those who speak abo
 
 We will take up the 22^(nd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+However much those who speak may speak - is the form of Krishna, who wears the fragrant flowering tulasi garland, bears the radiant discus, the conch and Sarnga bow, and slew the loudly roaring Dantavakra, limited to just that much?
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Fragrant flowers - many sweet-smelling blossoms. Tulasi-garlanded - He wears a garland of sacred tulasi. Possessor of radiance - of great brilliance. Bearer of the discus. Possessor of the conch - Sri Pancajanya. Possessor of Sarnga - the divine bow. Loudly roaring - making a mighty noise. Vakra - Dantavakra. He slew him - Krishna destroyed him. His form - His essential nature and qualities. Those capable of speaking: however much they speak, is it only that much?
+
+**Explanatory Commentary**
+
+The Lord's divine body, ornaments, weapons, and deeds - each single one is impossible to describe to completion. Even if someone like thousand-hooded Adisesha were to speak, that would still be only a portion. No one is capable of expressing the whole. This is a conclusion accepted by all.
+
+If the expression “only that much” is taken literally as “it has that very measure,” the intent may be that every conceivable measure is contained within His immeasurable form, just as a hundred is contained within a thousand: all finite measures exist within the immeasurable. If the phrase is understood interrogatively, “is it only that much?” the intended meaning becomes explicit.
+
+Aravam means sound; rava is the Sanskrit word. Dantavakra, king of Karusa and a maternal relative of Krishna, came to avenge the killing of Sisupala and others. He spoke arrogantly, laughed loudly, and was destroyed by Krishna's mace. This is described clearly in the Bhagavata (10.78). Thus “He who slew Vakra” also implies His bearing the mace Kaumodaki. His sword Nandaka too should be included among the weapons under consideration.
 </details>
 </details>
 
@@ -3802,6 +4359,28 @@ virumbu – have desire
 We will take up the 23^(rd) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+O mind, desire to see in truth and perfectly the Lord whose form the dwellers of heaven behold every day, bowing their beautiful crowned heads and scattering fragrant flowers. Melt inwardly with rectitude and long to see Him exactly as He is.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+O mind! - my mind. The dwellers of heaven - the nityasuris. Beautiful crowns - crowns full of splendor. Bending them - lowering them in reverence. Daily. Fragrant flowers - blossoms full of perfume. Scattering them - offering them in worship. The One whose form they see. With rectitude - according to the scripturally ordained way. Melting within - the heart softened by devotion. Perfectly. In truth - exactly as He really is. To see - to obtain direct realization. Desire - cultivate that longing.
+
+**Explanatory Commentary**
+
+Because He cannot be completely described however much one speaks, seeing Him is better. Therefore conduct yourself in the way suited for such vision, and desire to see Him fully, in His real nature. It is not true that no one can see Him: the nityasuris see Him eternally.
+
+How do they see? They bow so deeply that their beautiful crowns reach His divine feet, and they scatter supremely fragrant flowers in worship. You too should act similarly and behold Him. Having seen Him, continue to bow and worship as the natural overflow of joy. Without rectitude and inward melting, one cannot see Him perfectly or in truth. When the heart melts through devotion, truth can be seen.
+
+“Through rectitude” means harmony among mind, speech, and body, and performance of one's own duties according to sastra. It includes prayers such as the Upanishadic request: “Gather together the beneficial rays; withdraw the obstructing rays. Let me behold that auspicious form of Yours.” Such disciplined prayer and conduct constitute this “rectitude.”
+</details>
 </details>
 
 ## ०२३ विरुम्बि विण्मण्णळन्द
@@ -3954,6 +4533,28 @@ Such emperumAn’s …..
 We will move on to the 24^(th) pAsuram.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+As the beautiful-winged male and female bees enter the flower-tubes and hum while the wild tulasi blooms, the mind searches only the beautiful golden feet of Him who wears that tulasi garland - feet that, out of love for His servants, measured heaven and earth - and it comes to be madly in love with them.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Beautiful-winged bees - male and female bees together. Entering the tube of the blossom - going within the flower. Humming. Wild tulasi - sacred basil growing richly. Blooming - putting forth flowers. The One wearing its garland. Golden and beautiful feet. Out of love - affectionate toward His servants. Measured heaven and earth - the upper and lower worlds. Only those feet. Searching/examining - investigating them deeply. Becoming Mal - becoming overwhelmed with love. The mind goes there.
+
+**Explanatory Commentary**
+
+Some divide the phrase differently and interpret it as “in the beautiful garland,” taking the word usually understood as “bee” as part of the garland-expression. Others reverse which word denotes male and female bees. The gloss follows the interpretation of the earlier teachers.
+
+The Lord wears garlands made of excellent tulasi leaves all over His body. Through the touch of His divine form, the tulasi leaves themselves seem to bud even after becoming a garland. The buds then grow into large flowers, suitable for male and female bees to enter their tubes together, drink honey, and hum.
+
+The mind goes to investigate the divine feet that measured the worlds and becomes intensely infatuated with them. One occurrence of tuzhai is a noun, “tulasi”; another is connected with the verb “to search, stir, investigate.” A variant reading “strong-winged” in place of “beautiful-winged” also yields an attractive sense.
+</details>
 </details>
 
 ## ०२४ वरुङ्गा लिरुनिलनुम्
@@ -4092,6 +4693,28 @@ Thus, the one who has both vibhUthis, such emperumAn’s ….
 
 Let us move on to the 25^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+O deep mind, day after day worship and follow only the encircling feet of Him who has become the vast earth, the immense sky, air, dense fire, water, and all their forms whenever they arise; He bears the fitting, radiant, incomparable discus.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+O ocean-deep mind! Whenever they arise/come: the vast earth, great sky, air, dense fire, water - all these forms. He became them - He whose body is the whole universe. Fitting - perfectly suited to Him. Radiant discus - the flaming Sudarsana. The incomparable One bearing it. His surrounding feet - the feet ready to encompass and protect us. Every day. Worship and follow - bow and remain continuously attached.
+
+**Explanatory Commentary**
+
+“Whenever it comes” can mean “in the future.” Though “every day” by itself would seem enough, the added phrase tells the mind: you should have worshipped Him on all the past days too, but do not now grieve uselessly over what is done; at least in every coming day, do not omit worship even once.
+
+One may object: my mind continually runs toward all the objects of the world; how can I remember Him every day? The answer is the list “earth, sky, air, fire, water.” Whenever a thought of any object in the universe made from the five elements arises, let the simultaneous thought arise that He is the inner Self of that very object. Then it becomes possible to worship Him always.
+
+When, however, you withdraw from perceiving things as separate and enter meditation, think of Him specifically with His radiant discus and divine body; hence the phrase concerning the weapon. One should not take “when He comes” to mean, “Worship only when He comes to you; do not exert yourself to seek Him,” for verse 19 already taught His grace toward those who press forward first. If the phrase means “when creation manifests,” it joins with “He became”: at creation He became, as inner Self, these entities.
 </details>
 </details>
 
@@ -4254,6 +4877,30 @@ pazhudhu uNdE – will there be any fault?
 We will take up the 26^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+O mind, can there be any fault in worshipping with special devotion the One who swallowed the whole world surrounded by pure waters, whose mouth then ate the butter churned by the thick-haired cowherdess Yasoda, who destroyed the seven great bulls, and who is distant even from the gods?
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Pure waters - the ocean surrounding the world. The entire world - all worlds. He swallowed it. The thick-haired cowherdess - Yasoda. The butter she produced - He ate it. The mouth that did so. Seven great bulls - the mighty bulls. He destroyed them. Distant even from the gods - transcendent even to celestial beings. Worshipping Him specially - seeing His deeds as extraordinary. Can there be fault? - surely none.
+
+**Explanatory Commentary**
+
+The Lord did not eat the butter churned with difficulty by the cowherdess out of hunger like us, who are controlled by the results of merit and sin. Nor did He unlawfully kill the bulls. All these are wondrous divine sports undertaken because He descended for the protection of those who sought Him.
+
+For One who swallowed the entire ocean-surrounded world, what amount is a little butter if hunger were the reason? For One who performs the dissolution of all moving and unmoving beings, what significance is the killing of seven bulls? At the beginning of creation He already showed His power to accomplish the impossible by appearing as the infant on the banyan leaf. Therefore understand the deeds of His incarnations too as divine.
+
+He Himself says in the Gita: “One who knows My birth and action as divine in truth, having abandoned the body, is not born again, but comes to Me, O Arjuna.” To ignore His intention and judge His descent into samsara and His standing among us as though He were merely like us would itself be sin. If one says, “Then let us meditate only on His state in
+
+Paramapada,” the answer is that He is “distant even from the gods.” How could we experience Him there in our present condition? Precisely for our sake He performs these accessible incarnations. That is the point.
+</details>
 </details>
 ## ०२६ शिऱन्दवॆन् शिन्दैयुम्
 
@@ -4406,6 +5053,30 @@ Who does like this?
 We will take up the 27^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+The cool-tulasi-wearing Lord never abandons my excellent mind or the red-eyed serpent Adisesha. The places in which He has chosen to dwell are also the long city of Kanci, rich in auspicious qualities, Venkata, Tiruvehka, and Velukkai.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Excellent - exalted. My mind. Red-eyed serpent - Adisesha. He does not leave them. The cool-tulasi-wearing Lord. His established dwelling places: the long Kanci, full of auspicious qualities; Venkata; Vehka - Yathoktakari's shrine; Velukkai-padi - the place of Kamasika Narasimha.
+
+**Explanatory Commentary**
+
+“Excellent” may qualify both the mind and the serpent; “full of excellence” qualifies Kanci and the sacred places beginning with it. The particle in “the places where He dwelt too” recalls the vibhava incarnations spoken of in the previous pasuram.
+
+If the Lord who never leaves my mind or Adisesha is said to be everywhere, the sense is that wherever He lies upon Adisesha I keep Him continuously in thought; thus my mind, like Adisesha, has become an abode common to Him everywhere.
+
+Earlier commentaries offer three principal constructions. First: He dwells in my mind, upon Adisesha, and in Kanci; He does not leave Venkata and the other places. Second: He dwells in Kanci and the other places, and He never leaves my mind and the red-eyed serpent. Third: as He does not abandon Adisesha, He does not abandon my mind - He cherishes these two specially, while in the other places He merely resides without the same special possessiveness.
+
+Another interpretation takes every place from “my mind” through Velukkai as a place from which the cool-tulasi-bearing Lord does not depart. The gloss has stated the sense obtained by the most straightforward word-order. Velukkai: vel is desire; ukkai/ugai can mean rising or sitting up; Velukkai corresponds to Kamasika, “the One seated by His own desire.” Padi means settlement or town.
+</details>
 </details>
 
 ## ०२७ आरे तुयरुऴन्दार्
@@ -4540,6 +5211,54 @@ thunbu uRRAr ANdaiyAr – where are those who experienced sorrow (like that)?
 
 We will take up the 28^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Who has ever suffered sorrow - where are those people? - after daily resorting to the Lord who directly churned the dark ocean thick with clouds, who is the Cause of the universe, and who reclines upon the serpent-bed in the waters?
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Those immersed in misery - those fallen into sins that cause suffering. Dark ocean full of clouds - the dark Milk Ocean. He Himself churned it directly - for nectar. The Cause - cause of the universe. In the waters - in the ocean. Upon the couch - Adisesha. Reclining there. Daily, without ceasing once known, resort to Him. Who then suffers? Where is such a person?
+
+**Explanatory Commentary**
+
+The teaching is that no matter how sinful a person may be, once he truly resorts to the Lord he does not remain in misery. The traditional declarations say in effect: “He who removes the afflictions of becoming protects even the killer of mother and father”; “even one born in degraded births, if once he reaches the Feet...”; “in whatever family born, wherever dwelling...” The point is the breadth of His protection.
+
+The expression “where are they?” emphatically means that no example can be produced of one who has truly resorted to Him and yet remains abandoned to sorrow.
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+तं मातापितृहन्तारमपिपाति भवार्तिहा  
+
+**English Meaning**
+
+The remover of the sorrows of worldly existence even protects one who has killed father or mother.
+
+**Quotation 2 — Original**
+
+कुयानिष्वपि संजातो यःसकृच्चरणंगता  
+
+**English Meaning**
+
+Even one born in lowly circumstances, if he comes to the divine feet even once ... [the quotation is incomplete or corrupt in the transcription].
+
+**Quotation 3 — Original**
+
+यस्मिन् कस्मिन् कुलेजाताः यत्रकुत्रनिवासिता  
+
+**English Meaning**
+
+In whatever family they are born and wherever they dwell ... [the quotation is a fragment].
 </details>
 </details>
 
@@ -4699,6 +5418,26 @@ ammanE – how amazing!
 
 We will take up the 29^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Once, reclining upon the serpent-couch, He acted for the sake of the five Pandavas: He drove the chariot, bore their burden, and destroyed their enemies. O mind, cling to the feet of that Lord who accepted all such service for His devotees.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Having reached the serpent-couch - the Lord who ordinarily reclines upon Adisesha. For the five - for the five Pandavas. Then - in the Mahabharata war. He took upon Himself service for them - acting as their charioteer and protector. His feet - those sacred feet are to be sought and held.
+
+**Explanatory Commentary**
+
+The greatness intended is that the supreme Lord, whose natural seat is the serpent-couch in the Milk Ocean and who is served by the eternals, willingly accepted a subordinate role for the five Pandavas. He became Arjuna's charioteer, endured the dust and strain of battle, placed their purposes upon Himself, and made their victory His own undertaking. Such condescension proves the safety of taking refuge at His feet.
+
+The verse is therefore another illustration of His saulabhya and sausilya: transcendence does not prevent Him from entering the most intimate and apparently lowly service for His devotees.
 </details>
 </details>
 
@@ -4862,6 +5601,26 @@ mulai koduththAL – fed him her bosom
 We will take up 30^(th) pAsuram, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Take up and praise the great Lord who drank the demoness Putana's milk, who performed His many wondrous deeds, and who grants Himself to those who lovingly recite His names. Let the mind hold fast to Him and not let go.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+The demoness's milk He drank - Putana's poisoned breast. The great Lord - Krishna. Take Him up in speech - celebrate and recite Him. His deeds - the many divine acts. Hold Him in the mind - do not let the remembrance loosen.
+
+**Explanatory Commentary**
+
+The Lord who drank Putana's breast did not merely survive poison; He accepted the semblance of maternal service and granted even that hostile woman an extraordinary result. Therefore there is every reason for a devotee to keep His deeds in constant recollection. The more one speaks of Him, the more the mind is drawn into Him.
+
+This verse continues the movement from outward praise to inward possession: His accessibility in Krishna's childhood becomes the basis for firm mental attachment.
+</details>
 </details>
 
 ## ०३० शेर्न्द तिरुमाल्
@@ -5019,6 +5778,26 @@ iRai pAdi – capitals (places where he has taken residence)
 We will take up the 31^(st) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+The places to which Tirumal has joined Himself - the ocean, Kudandai, Venkata, the sacred city of Vehka, and the serpent Adisesha - are royal capitals of the Lord who wears the generous, beautiful tulasi garland.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+The sea - the Milk Ocean. Kudandai - Tirukkudandai. Venkata - Tiruvengadam. Vehka - Tiruvehka. The sacred city - Tiruppadagam and related divine abodes are included by context. Ananta - Adisesha. These - these and such places. For the Lord with the beautiful tulasi garland - for the supreme Master. Royal capitals - chief cities of His sovereignty.
+
+**Explanatory Commentary**
+
+The expression may be taken in several syntactic ways: “These, where Tirumal has joined Himself, are capitals of the Lord with the beautiful tulasi garland”; or “these are royal residences of Tirumal, the Lord wearing the tulasi garland.” The construction given in the gloss avoids unnecessary difficulty.
+
+Sri's association with Him in the ocean is well known, and by extension the same inseparable conjunction may be understood in all the sacred sites. The places are also given in the order of postures - reclining place, standing place, seated place - reflecting the modes in which He manifests in the temples. Irai means Lord or sovereign; iraipadi thus means royal city or capital.
+</details>
 </details>
 
 ## ०४१ इवैयवन् कोयिल्
@@ -5172,6 +5951,30 @@ Who has such a person as a part of his divine form?
 We will take up the 32^(nd) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+These are His temples. He became the lion-form in order to split Hiranya's body; He reclines upon the serpent whose ears are not separately visible; He is within the four Vedas; He possesses as a part Rudra, the Lord of the excellent bull; and He is in the Milk Ocean.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+These - the sacred places just named. His temples - His divine residences. Hiranya's body/ chest - He intended to split it. Becoming a lion-form - Narasimha. The serpent whose ears are not seen - Adisesha, on whom He reclines. Within the four Vedas - known and taught through them. The One who has as a part the Lord of the excellent bull - Rudra stands within His rule and body. He is in the Milk Ocean.
+
+**Explanatory Commentary**
+
+The verb “to cut/split” in the phrase concerning Hiranya indicates His intention: He assumed the lion-form with the purpose of rending Hiranya's body, even though the actual rending followed the assumption of the form.
+
+“Serpent whose ears are not seen” may also be analyzed differently: “He is in the body of the serpent whose ear is indistinguishable,” because snakes use the eye in a function likened to hearing. The reading “the One associated with the serpent” preserves the alliterative beauty. One may ask why the absence of visible ears is mentioned, since it is common to snakes. The marvel is that even Adisesha, with a thousand heads, has no separately formed ear on even one head. Or the word “naga” has several meanings, such as elephant; the epithet clarifies that the intended being is a serpent.
+
+There is also a deliberate wonder: Narasimha has a body simultaneously man and lion, while His couch Adisesha has a sensory constitution in which the organ conventionally called eye serves the function of ear. He is not confined even to visible form; He is present in word and action too.
+
+“Within the four Vedas” can imply His presence in Brahma, who recites the four Vedas, and thus His being the cause of creation. “In the Milk Ocean” presents Him as the cause of preservation. “Having Rudra as a part” indicates His indwelling presence in the Rudra- function of dissolution. Naravu may be read as honey and, by association, the sweet Ganga, or as “excellent,” qualifying Rudra's bull. To interpret it as intoxicating liquor would introduce needless censure. Some construe “the part of the bull-lord” as His own right side being the abode of Rudra; but in a context listing the things that are the Lord's abodes, it is more fitting to say that Rudra is contained within Him than that He is contained in Rudra.
+</details>
 </details>
 
 ## ०३२ पाऱ् कडलुम्
@@ -5318,6 +6121,26 @@ Who is this?
 
 We will move on to the 33^(rd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+The cowherd Krishna who broke the kurundu tree took as His abodes the Milk Ocean, Venkata, the serpent, the cool supreme sky, the ocean of scripture, and the minds of those who dwell upon the lotus with its subtle threads.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+The cowherd boy - Krishna. Who broke the kurundu tree. Milk Ocean. Venkata. The serpent - Adisesha. Cool sky - Paramapada, free of all heat and sorrow. Ocean of texts - the sea of sastra. Lotus with subtle threads - the fine-fibered lotus. Those dwelling upon it - by context Sri upon the lotus, Brahma upon the navel-lotus, and the yogic heart-lotus. Their minds - He takes them too. As His abode - as His temple.
+
+**Explanatory Commentary**
+
+“Cool sky” means the realm without the heat of samsara, Paramapada whose nature is supreme bliss. Earlier teachers interpret “the lotus of subtle text” as the heart-lotus called the pundarika in subtle scriptures. Some instead take it literally as an external lotus with fine fibers. Though the flower itself does not show threads in the same way, the lotus stalk is well known to contain fibers; thus “those dwelling on the flower above the fine-threaded stalk” may refer to the Lotus-Lady.
+
+Similarly Brahma, who arises and dwells on the lotus from the Lord's navel, can also be included. The central point is that the very Krishna of apparently simple pastoral deeds is the One whose abodes range from the supreme realm and Milk Ocean to scripture and the devotee's innermost heart.
 </details>
 </details>
 
@@ -5490,6 +6313,26 @@ IndhAy – you offered
 We will take up the 34^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Truly, You are the One who once became a baby upon a banyan leaf and gently swallowed all the worlds. O Mal, when the gods were oppressed, You churned the great ocean with Mandara and gave the heavenly nectar to those who dwell above.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Truly. Once long ago. On a banyan leaf. Becoming an infant. Gently - without harming what was swallowed. All the worlds. You swallowed them. O Mal - O Lord of overwhelming love. Then, under demonic oppression. The great ocean. With Mount Mandara. Churning it. The excellent nectar. To the dwellers above - the gods. You gave it.
+
+**Explanatory Commentary**
+
+“Infant” can also suggest “protector,” for He is the One who protects. “Gently” indicates that when He placed the worlds within His stomach He did so softly, causing them no distress. “Truly” prevents the thought that His appearance as an infant was only seeming and that He did not really lie upon the tiny banyan leaf.
+
+“The dwellers above” means the gods dwelling in heaven. It may also suggest that, bewildered by the oppression of the asuras and not knowing what to do, they stood suspended and helpless until He intervened. “O Mal” indicates His supreme status, His passionate attachment to those who seek Him, and His assumption of the Mohini form out of that very concern when distributing the nectar.
+</details>
 </details>
 
 ## ०३४ अन्ऱिव्वुलहम् अळन्द
@@ -5644,6 +6487,30 @@ kAN – keep meditating
 
 We will move on to the 35^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+O mind, behold Him who first slew Kamsa; who, in the Vamana incarnation, stood and grew and measured this world; and who, perhaps from the weariness of that act, sat at Velukkai and later reclined in the long city of Vehka - the One of imperishable auspicious qualities.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+O mind! Previously, in Krishna's incarnation, He slew Kamsa. Then, in Vamana's incarnation, standing and expanding, He measured this world. Was it from that weariness? At Velukkai He sat. In the long city, Vehka, He later reclined. The One of undecaying auspicious qualities. See Him directly.
+
+**Explanatory Commentary**
+
+Krishna slew Kamsa effortlessly, so there is no reason to attribute fatigue to that. The fatigue must instead have come from going as Vamana, expanding into Trivikrama, and placing His foot everywhere without leaving any world unmeasured. Perhaps that is why He first sat at Velukkai and then lay down at Tiruvehka. There seems no other reason for such postures.
+
+Some object: can weariness from an act performed at one remote time explain reclining at another? Can fatigue incurred by one manifestation be relieved by the lying down of another? And how can the One of imperishable qualities have fatigue at all? The Alvar's experience is precisely, “To me it appears that this alone is the cause.”
+
+The “long city” is best taken as Vehka because verse 26 grouped Vehka with Velukkai and “long Kanci.” Since “long Kanci” there can denote the larger city distinct from these shrines, “long city” here may refer to Vehka as the face or entrance of the smaller Kanci. Or “long” may simply describe the elongated urban form experienced by the speaker.
+
+“Imperishable qualities” can mean qualities that never perish; or the two expressions can be separated: “free of all defect” (akhila-heya-pratyanika) and “treasure of auspicious qualities.” The word “weariness” occurs similarly in Tiruvaymoli 8.3.5 and in Tirumazhisai Alvar's Tirucchanda Viruttam: “Did the feet that walked become sore? Is that why You lie in Kudandai? Rise and tell me, long live, O Kesava!” Some read a dialectal form meaning weariness. A variant “today” for the second “then” is also conceivable.
 </details>
 </details>
 
@@ -5807,6 +6674,30 @@ pAdi thozhudum – will worship, singing
 We will take up the 36^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+My eyes long, “Let us see, let us see!” the golden body of Him whose broad chest bears radiant ornaments. We, meanwhile, sing His deeds in melody; as bees hum in the hanging garlands, we sing the red-golden feet of the garlanded Lord and worship with our hands.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Radiant rays shine - ornaments glitter with light. He whose broad chest bears them. Golden body. My eyes desire, “See! See!” We - we ourselves. In melody - according to musical mode. Singing His deeds. Bees hum - singing with a music-like quality as they move among the garlands. The garlanded Lord. Red-golden feet. Singing them. With the hands we worship.
+
+**Explanatory Commentary**
+
+The ornaments include the Kaustubha gem, necklaces, and the like. “Golden body” should recall this Alvar's very first statement: “I saw Sri; I saw the golden body.” When the chest is described, Sri dwelling upon it is also remembered.
+
+Because the word “sing” occurs twice, one can attach the first to the bees: “bees whose work is to sing in musical mode.” Pan means musical mode and can also mean liquor; here it may suggest flower-honey, so that the bees sing while roaming in the work of drinking it. As in the later phrase “bees hum so that music itself is subdued” (55), the bees can be understood as singing with the character of formal music.
+
+Since the bees moving on the Lord's bodily garlands can even be imagined as nityasuris, their songs may be thought to celebrate the Lord's deeds. “Red-golden anklet/foot”: kazhal primarily means divine foot; if taken as the heroic anklet worn in valor, it can mean an ornament of reddish gold, with songs devoted to it.
+
+The first lines show the agitation and longing of the organs of knowledge, especially the eyes. The final lines show the activity of the organs of action, speech and hands. The desire explicitly attributed to the eyes must be understood as present equally in speech and hands.
+</details>
 </details>
 
 ## ०३६ कैयकनलाऴि कार्
@@ -5964,6 +6855,28 @@ All these are
 We will move on to the 37^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+For that wondrous Lord who measured the cool-ocean-surrounded earth with His foot, the weapons in His hands became beautiful and vast: the flame-casting discus, the white conch born from the dark ocean, the fierce mace, the powerful Sarnga bow, and the sword of blazing light; the ocean itself became His couch.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Cool-water world - the earth surrounded by the cool ocean. Measured with His foot - in one stride. That wondrous Lord. In His hands: fire-like discus, white conch from the dark ocean, fierce/hot mace, terrible Sarnga bow, sword of fierce radiance - all became beautiful weapons suited to Him. The ocean - itself became a vast couch.
+
+**Explanatory Commentary**
+
+When the Lord grew as Trivikrama to measure the world, by His wondrous will (maya, here His divine volition) the five weapons in His hands grew along with His body, retaining their own characteristics and becoming proportionate and beautiful. Nammalvar too says, “the discus rose, the conch rose, the bow rose” (Tiruvaymoli 7.4.1), which accords with this experience.
+
+Could the ocean become large enough to serve as the couch of Trivikrama? If the Lord wills, why should that alone fail to expand? Or the Alvar may be imagining that, after the exertion of growing and measuring the worlds, the Lord reclines in the Milk Ocean to relieve His fatigue, just as verse 34 imagined the posture at Vehka as rest after the measuring of the worlds.
+
+The sentence can also be construed, “For the wondrous One who has the ocean as His couch and measured the world, His weapons are beautiful weapons.” In that construction, only the beauty of the weapons is the predicate.
+</details>
 </details>
 
 ## ०३७ अवऱ् कडिमै
@@ -6105,6 +7018,26 @@ agaththAn puRaththAn – is present both within and outside (of me)
 
 **agaththAn puRaththAn** – emperumAn, who has a divine chest which is sweet and appropriate for periya pirAtti, remains within and outside of AzhwAr and is overjoyed that he has got something which he couldn’t ever get. Is it not such emperumAn who has such ornaments, greatness and the affection of pirAtti, who has come with desire, inside and outside of AzhwAr! AzhwAr is very joyous that emperumAn has such affection for him.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+I have become the servant of Him who is within and without, who dwells in the waters of the salty dark ocean, and whose divine chest shines with the flower-Lady of coral-red lips, many gemmed ornaments, and many necklaces.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Reddish coral mouth - Piratti's lips like coral. The flower-Lady - Periya Piratti. Many jewel ornaments. Many necklaces. They shine on His chest. In the salty dark ocean's water He dwells. He is without - in external things. He is within - within the self. To Him - to that Lord. I entered servitude.
+
+**Explanatory Commentary**
+
+His essential nature is not visible outwardly any more than inwardly. One might say His divine form can be seen; yet in the dark waters of the ocean His dark-colored body is itself hard to distinguish. But Piratti, whose complexion provides contrast, the Kaustubha and other gems, and the many necklaces shine distinctly on that chest, making it perceptible.
+
+For one who has obtained the fortune to behold such a form, the only fitting conclusion is: I have become the servant of that very One.
 </details>
 </details>
 
@@ -6307,6 +7240,26 @@ thanakku thAnE uvaman – is a simile for himself (since nothing else can be com
 We will move on to the 39^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+He alone is His own comparison. Since every form is His own body, He Himself is the ascetic form of the Seven Sages and the stars; He Himself is blazing fire, the great mountains, the eight directions, and the two lights, sun and moon, within the cosmic egg. Such is the Lord.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Every form/entity - all things whatsoever. His own form - because all are His body. Within the universe: the forms of austerity - the Seven Sages who embody tapas; the stars - He Himself. Blazing fire. Great mountains. The eight directions - all entities there. The two lights - sun and moon. He Himself is all these. The Lord. He alone is comparable to Himself - there is no other true simile.
+
+**Explanatory Commentary**
+
+Cause and effect, aggregate and individual - every entity is His body. Words that denote the body also denote the self abiding within it; this is evident in words such as “god” and “human,” which denote an embodied individual. Therefore scriptural statements can say that the Seven Sages, stars, and other things “are Vishnu,” as in “the lights are Vishnu; the worlds are Vishnu.”
+
+No other being is the inner Self of everything in this manner. Consequently He alone can be His own comparison. He has no equal; that no one is above Him follows without needing to be separately stated. The phrase “the Lord who became these” also shows that the identity language used here does not conflict with His lordship: these entities are His body, while He remains their sovereign Self.
+</details>
 </details>
 
 ## ०३९ इऴैयाय् निलनाहि
@@ -6454,6 +7407,26 @@ uLLaththinuLLE uLan – is residing inside my heart.
 
 We will take up the 40^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Remaining the Lord, He became the earth and Himself became all eight directions; He became the Veda and the objects taught by the Veda; He became the supreme sky. As the Lord of Venkata, whose lofty height reaches the crescent and whose rushing waterfalls resound, He exists within the innermost heart.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Remaining the Lord. Becoming earth. Himself becoming all eight directions. Becoming the Veda. Becoming the Veda's objects - everything taught in it. Becoming the supreme sky - the non-material realm. Reaching the crescent moon - the mountain rises to the lunar sphere. Flowing waterfalls - mountain cascades. Resounding waters. The Lord at Venkata. Within the inner heart. He exists.
+
+**Explanatory Commentary**
+
+After speaking of Paramapada as “the sky” and then immediately of the Lord at Venkata, the verse suggests the transcendent quality of the Venkata mountain itself. “Reaching the crescent” means its height seems to extend into the lunar sphere; thus the mountain is extraordinarily lofty.
+
+Because rain falls regularly and springs abound, water descends the mountain continually. The roar of those waterfalls can be heard from a great distance - an experience still familiar. “He exists within the inner heart” means that the same divine form beheld at Tiruvengadam is also present within the heart.
 </details>
 </details>
 
@@ -6639,6 +7612,26 @@ uLan kaNdAy – you can see that he resides permanently
 We will proceed to the 41^(st) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+He exists, know this, O good mind - the Supreme Person exists. He exists always; He exists in the hearts of those who think of Him. He is the Lord of Venkata whose peaks rise so high that the sky seems compressed and whose waterfalls swell, and He is the Master who measured the earth so completely that the world seemed to disappear beneath His foot.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+O good mind! The Supreme Person exists - know it. Always He exists. In the hearts of those who think of Him, He exists. Venkata: its peaks rise so that the sky seems diminished; its waterfalls surge. The Lord there. He measured the earth so wholly that it seemed hidden beneath Him. That Master exists in the meditating heart.
+
+**Explanatory Commentary**
+
+Do not think: perhaps the Lord does not exist; perhaps there is no single Supreme One because different rulers govern at different times; perhaps even if such a One exists He is inaccessible; perhaps there is no sign that He possesses supreme compassion toward creatures. Because you are a “good mind,” such doubts should not arise in you.
+
+The first portions of this pasuram closely resemble Poygai Alvar's 99th verse; the earlier commentary may be consulted for a fuller treatment. The waterfalls descending from Venkata, which seems to cover the entire sky, resemble the Ganga descending from the divine foot of the Master who measured the whole earth.
+</details>
 </details>
 
 ## ०४१ मन्नु मणिमुडि
@@ -6798,6 +7791,38 @@ minnai udai Agak koNdu ulagu aLandhAn – measured the worlds, wearing lightning
 We will move on to the 42^(nd) pAsuram.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+The Lord whose enduring, jewel-studded crown rose upward beyond the cosmic sphere, while His feet spread through the eight directions and encompassed all the groves of the earth - He who, with lightning as though it were His garment, once measured the worlds - later protected the cattle with a mountain itself as His umbrella.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+mannum maṇi-muḍi - His firm, enduring crown adorned with jewels; nīṇḍu aṇḍam pōy - grew upward and passed beyond the Brahmāṇḍa; eṇ-dicaiyum tunnu pozhil anaittum - while His feet extended through the eight directions and all the flourishing regions of the earth; sūzh-kaḍalē - even to the ocean surrounding the earth; minnai uḍaiyāga koṇḍu - taking the lightning as though it were His yellow garment; anru ulagu aḷandān - He who then measured the worlds; kunram kuḍaiyāga - taking Govardhana Mountain as an umbrella; ā-kātta kō - became the Lord who protected the cattle.
+
+**Explanatory Commentary**
+
+The sense may be taken as: the very One who measured the worlds later became the protector of the cows. The references to the eight directions and to the whole earth may also be distributed respectively to the upper and lower regions that His vast form pervaded. When the Trivikrama form rose above the cloud-region, the flashing lightning around the clouds appeared like the bright yellow garment encircling His immense waist.
+
+Śrī Vedānta Deśika expresses the same wonder in the Dehalīśa-stuti: as Trivikrama grew, the stars that were first above His head became, successively, a pearl canopy, a necklace, a girdle and ornaments at His feet. What had been immeasurably high became lower and lower in relation to His continuously expanding divine body. The pāsuram delights in the contrast: He who filled the cosmos with that vast form later bent down in pastoral simplicity and held up a hill merely to shelter His cows and cowherds.
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+भक्तप्रिय त्वयि तथा परेवर्तमाने मुक्तावितान वततिस्तव पूर्वमासीत् । हारावळिः परमथो रशनाकलापः तारागणस्तदनु मौक्तिक नूपुरश्रीः ॥  
+
+**English Meaning**
+
+Beloved of devotees, as You spread Yourself out thus, first You had rows of pearls for an upper ornament; subsequently they appeared as a necklace and a girdle, the stars then appearing with the splendor of anklets. [Reading uncertain.]
+</details>
 </details>
 
 ## ०४२ कोवलनायानिरैहळ् मेय्
@@ -6944,6 +7969,28 @@ theri – (Oh heart) know it.
 
 We will take up the 43^(rd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+As a cowherd He guarded the herds and played the flute; as the mighty Kṛṣṇa He tore open the mouth of the horse-demon. Then, assuming the blazing form of a lion, He tore Hiraṇya apart with the nails that could be plainly seen. Know the nature of His anger!
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+kōvalan āy - becoming a cowherd; ā-niraigaḷ kāttu - protecting the herds of cows; kuzhal ūdi - playing the flute; mā-valan āy - becoming the mighty, powerful One; kīṇḍa maṇi- vaṇṇan - the gem-hued Lord who tore apart the horse-demon Keśin; ēri/ari uruvam āgi - assuming a fiery, or lion-like, form; iraṇiyanadu āgam - Hiraṇyakaśipu's body and chest; teriyum ugirāl kīṇḍān - He tore it open with His manifest, visible nails; sinam - behold or understand His wrath.
+
+**Explanatory Commentary**
+
+Ordinarily there is no reason for the Supreme Lord to become angry on His own account, since no one can truly injure or diminish Him. His wrath arises because of love for those who have taken refuge in Him. Thus Keśin was destroyed in the horse-form, yet the Lord's lovely gem-like complexion remained unaltered. In the Narasiṃha incarnation His anger became still more intense, because Prahlāda, His devotee, had been persecuted. The wrath directed at Hiraṇya is therefore an anger born from love for the devotee.
+
+Even that anger is not a defect. When it destroys an enemy it also brings that being's accumulated wrongdoing to an end. Hence the Āḻvār can delight not merely in the Lord's beauty and auspicious qualities but even in His wrath. The reading may be eri-uruvam, 'a
+
+blazing form,' or ari-uruvam, 'the form of a lion.' The final word sinam can be connected in more than one grammatical way, but in every case the intention is to marvel at that wrath which exists only for the protection of the dependent soul.
 </details>
 </details>
 
@@ -7098,6 +8145,56 @@ ulagu uLLadhu – all the worlds are existing
 We will take up the 44^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+He broke down the hard tusks of the furious, rutting elephant. He who contains within Himself as His own possession this fertile earth, and whose broad chest bears great necklaces - within but one portion of that immeasurable expanse exists the whole world.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+sinam-ā mada-kaḷiṟṟin - of the enraged elephant in rut; tiṇ-maruppai sāyttu - breaking its hard tusks; punam ēya bhūmi - this earth filled with lands and fields; tanam āga - as His own property; pēr-agalattu uḷ oḍukkum - containing or compressing it within His vast interior or heart; pēr-āram mārbanār - He whose broad chest is adorned with great necklaces; ōr agalattu uḷḷadu ulagu - the whole world exists within a single part, expanse, or resolve of Him.
+
+**Explanatory Commentary**
+
+The elephant is Kuvalayāpīḍa, maddened with rut and sent against Kṛṣṇa. The Lord shattered its powerful tusks with ease. The earth is called His wealth because it truly belongs to Him. 'Containing it within His broadness' may refer to His swallowing and preserving all worlds within His stomach at dissolution. Periyavāccān Piḷḷai explains it as His holding the world within His heart; the intention is substantially the same, for His interior is the place in which all beings are preserved by His will.
+
+One might object that it is strange to call the stomach of the infant who swallowed the universe 'great.' The word can be handled in several ways. It may point to the astonishing fact that the apparently tiny child contains the immense world. Or the world may be understood as represented upon His broad chest in the Śrīvatsa and the divine ornaments and weapons. One may also remember the great foot with which He covered the earth as Trivikrama.
+
+The statement that the world exists in only one part of Him agrees with scriptural teaching that the manifest universe stands by only an infinitesimal portion of His power. Āḷavandār likewise teaches that, without even a glance or resolve from Him, the worlds could not continue to exist for an instant. Thus agal may signify His vast heart or divine resolve: all existence is sustained merely by one intention of the Lord.
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+भूषणास्त्र स्वरूपस्थंयधैतदविलंजगत्  
+
+**English Meaning**
+
+The entire universe exists in relation to Him as ornaments, weapons, and bodily manifestations. [Reading uncertain.]
+
+**Quotation 2 — Original**
+
+यस्यायुतायुतांशांशे विश्वशक्तिरियंस्थिता  
+
+**English Meaning**
+
+The power of this universe rests in but an infinitesimal fraction of His power.
+
+**Quotation 3 — Original**
+
+नावेक्षसे यदिततो भुवनान्यमूनि नालंप्रभो भवितुमेवकुतः प्रवृत्तिः  
+
+**English Meaning**
+
+If You did not look upon these worlds, O Lord, they would be incapable of enduring; how then could their activity even begin? [Quoted fragment; text uncertain.]
+</details>
 </details>
 
 ## ०४४ उलहमु मूऴियु
@@ -7243,6 +8340,26 @@ pUriththu puri – desire wholeheartedly.
 
 We will take up the 45^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+He is the world, the cosmic dissolution, the ocean, the radiant sun with its manifold colors, and the red fire. O my heart! Overflow with joy and desire only the pair of feet of Him whose fresh-golden crown spreads forth innumerable rays.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+ulagamum - the world in its state of manifestation; ūzhiyum - the state of dissolution; āzhiyum - the ocean, especially the single mass of waters at dissolution; oṇ-kēzh alar- kadirum - the radiant sun whose rays display many colors; sem-tīyum - the red fire; āvān - He becomes, pervades, or is the inner ruler of all these; pala-kadirgaḷ pārtta - spreading many rays; paim-pon muḍiyān - He whose crown is of fresh, glowing gold; aḍi-iṇaikkē - to His pair of divine feet alone; pūrittu - with fullness of joy; en neñjē, puri - O my heart, desire and serve them.
+
+**Explanatory Commentary**
+
+The 'world' indicates the condition of creation, while the reference to dissolution and the ocean points to the state in which all becomes one mass of water. The sun contains and reveals many colors in its rays; fire is naturally red. His jeweled crown shines like a concentration of many suns.
+
+The Lord is the cause, support and sovereign of both His manifestations, the nitya-vibhūti and the līlā-vibhūti. Therefore the purpose of creation is not that the soul should merely continue passing through creation and dissolution. The true fruit of being created is to reach His feet. The Āḻvār accordingly commands his own heart to direct its entire desire there, overflowing with joy.
 </details>
 </details>
 
@@ -7439,6 +8556,28 @@ There is another way to interpret the meaning:
 We will take up the 46^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+A rutting elephant, after delighting with its great mate and then separating from her, wanders in anger and strikes the mountain, scattering pearls from its broad white tusks. That very Veṅkaṭa is the mountain of Him who once, as the Boar, raised the earth upon His tusk.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+purindu mada-vēzham - a rutting elephant that has enjoyed union; mā-p-piḍiyōdu ūḍi - after a lovers' quarrel with its great female; tirindu sinattāl porudu - wandering about and butting the mountain in anger; virinda-sīr veṇ-kōṭṭu - from its splendid, broad white tusks; muttu udhirkkum - pearls are scattered; Veṅkaṭamē - that is Veṅkaṭa itself; mēl oru nāḷ - formerly, on one occasion; maṇ kōṭṭuk koṇḍān malai - the mountain of the Lord who lifted the earth with His tusk as Varāha.
+
+**Explanatory Commentary**
+
+There is no need to travel elsewhere to seek Him: Veṅkaṭa itself is His mountain. The poetic scene depicts a male elephant in rut, separated after a quarrel from its mate, striking the mountain in frustration and shedding the pearl-like substances associated with its tusks.
+
+The mountain is also connected with Ādi-Varāha. Having raised Bhūdevī from the cosmic waters, the Lord desired to remain with her for the protection of beings, and Veṅkaṭa is celebrated as the mountain brought for that purpose.
+
+The first half can also be read spiritually. The Lord first permits beings to taste the objects they desire - artha and kāma - and then, through experience and His grace, causes detachment to arise. The elephant's casting away its pearls can suggest the renunciation of accumulated wealth. Thus this mountain of the Lord removes karma by leading the soul away from attachment and toward Him.
+</details>
 </details>
 
 ## ०४६ मलै मुहडु
@@ -7596,6 +8735,28 @@ Who is the entity who churned the ocean such that the water from the waves hit a
 
 We will take up the 47^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Placing the mountain-peak upon His own back, winding Vāsuki around it, and Himself grasping the summit with one hand, He churned the ocean so violently that water from the crests of the waves flew to the limits of the cosmic sphere. Such is the beneficent Lord who stood there as the very supporting mass.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+malai mugaḍu mēl vaittu - placing Mount Mandara upon the peak of His own back when He became the Tortoise; Vāsukiyai suṟṟi - winding the serpent Vāsuki around it as the churning-rope; talai-mugaḍu tān oru kai paṟṟi - Himself grasping and pressing down the summit of the mountain with one hand; alai-mugaṭṭu nīr - the water at the crests of the waves; aṇḍam pōy teṟippa - splashing as far as the boundary of the cosmic egg; anru kaḍal kaḍaindān - He Himself churned the Milk Ocean then; piṇḍam āy ninra pirān - the beneficent Lord who stood unmoving as the supporting substance or mass.
+
+**Explanatory Commentary**
+
+The verb 'churned' may itself be made into a substantive: 'the One who churned is our benefactor.' Another explanation of malai-mugaḍu is simply 'the mountain having a peak.' As Kūrma He entered the waters and bore Mandara on His back. At the same time, in His own divine form above the mountain, He pressed it down from the sky so that it would not leap upward.
+
+The gods and demons churned, yet the nectar did not appear. Then the Lord Himself took hold of both sides of Vāsuki and churned with such speed that droplets from the waves were flung to the edge of the universe. If He labors so greatly even for people who approach Him seeking the relatively small reward of worldly sovereignty, who can doubt the eagerness with which He acts for one who seeks the liberation that He Himself most desires to bestow?
+
+The phrase piṇḍam āy ninra may picture Him standing motionless in astonishment when the gods came begging for so small a goal: 'Have they really set their hearts on such a petty human end?' Or it may show His compassion: 'Ah! Can those who have sought Me still suffer?' Since a lump of clay is the material cause of pots and other forms, some also explain piṇḍa here as 'material cause': He is the underlying cause and support of everything.
 </details>
 </details>
 
@@ -7755,6 +8916,26 @@ kINdAyum nI – was it not you alone who destroyed this also!
 We will move on to the 48^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+O Lord who stood receiving the water of gift! O vast Lord who grew and traversed all the worlds! O red-eyed One! O crown-bearer adorned with holy tulasī, who once tore open the mouth of the horse-demon! You are also the One who has torn apart the very road leading us to hell.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+nīr ēṟṟu ninra perumāṇē - O Master who stood joyfully after receiving Mahābali's water of donation; ulagu ellām senra perumāṇē - O Lord whose body grew until His feet traversed all worlds; sem-kaṇṇā - O red-eyed One; anru turaga-vāy kīṇḍa - who in the Kṛṣṇa incarnation tore open the mouth of the horse Keśin; tuzhāy muḍiyāy - O One whose crown is decked with sacred tulasī; naṅgaḷ naraga-vāy kīṇḍāyum nī - You are also the One who has cut away the entrance and path by which we would have gone to hell.
+
+**Explanatory Commentary**
+
+Though immeasurably great in sovereignty and form, He went as a tiny brahmacārin and begged. Once He had received the gift-water and His desired purpose was secured, He stood joyfully and expanded, removing the obstructions raised by Namuci and others. Thus the tiny supplicant became manifest as the immeasurable Lord.
+
+In the Kṛṣṇa incarnation He placed His hand inside Keśin's mouth, expanded only that arm, and tore the demon apart. He did it while standing so effortlessly that not even a single tulasī blossom fell from the garland on His crown. When we remember the One for whom such acts are effortless, even the route by which our sins would carry us to hell is cut away. The Āḻvār's sense is: how can I adequately speak of Your greatness?
+</details>
 </details>
 
 ## ०४८ नीयन्ऱे नीरेऱ्ऱु
@@ -7897,6 +9078,28 @@ porudhAy nI anRE – was it not you who waged the war!
 
 We will take up the 49^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Was it not You who received the gift-water and measured the worlds with Your feet? Was it not You who stood tending the herds? Was it not You who split the hard mouth of the horse, passed between the two great maruda trees, and fought in the war of gods and demons, destroying the enemies?
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+nīr ēṟṟu ulagam aḍi aḷandāy nī anrē - were You not the One who received Mahābali's gift- water and measured the worlds in two strides? ninru nirai mēyttāy nī anrē - were You not the One who remained in the forest until the cows returned, tending the herds? mā uram- vāy piḷandu - tearing open the strong mouth of the horse-demon; mā-marudin ūḍu pōy - passing between the two great maruda trees; devāsuram porudāy seṟṟu - fighting in the war of gods and demons and destroying the demonic host.
+
+**Explanatory Commentary**
+
+Going to Mahābali as a beggar could superficially appear a lowly act, but the majesty of measuring all worlds erased that appearance. Likewise, standing in the forest until dusk merely to graze cattle is a humble occupation; yet when one remembers it, the heart swells at His sauśīlya, His willingness to mingle with the lowly.
+
+He nurtured creatures of the animal class, yet He also split the mouth of a hostile horse. He went between trees, which stand even below animals in the ordinary hierarchy. Why? To destroy the demon present there and also to rescue the two Yakṣas Nalakūbara and Maṇigrīva who had become those trees. Thus one action had the double fruit of suppressing the hostile and protecting those fit for grace.
+
+Beyond these earthly acts He participated in the great battle between devas and asuras, destroying the latter and protecting the former. Everywhere His love is toward the divine, refuge-seeking side and His opposition toward what harms it. The unusual expression may imply that after destroying enemies He continues to fight whenever protection requires it. Another interpretation takes 'deva-asura battle' as Kṛṣṇa's conflict involving Narakāsura: after destroying Naraka and others He went to the celestial realm and, in connection with the pārijāta tree, even fought the devas. In every case the governing principle is His devotion to those who depend on Him.
 </details>
 </details>
 
@@ -8067,6 +9270,26 @@ peRRadhuvum (nI anRE) – was it not you who obtained that!
 We will move on to the 50^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+What You destroyed was Hiraṇya, who would never come near You; what You went and peacefully received was the whole great earth from Bali. O One who, for Nappinnai, stood before the seven fully grown, charging bulls and destroyed their strength! O bearer of the great conch whose spirals turn to the right! Consider how You act toward each.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Pinnai-kku āy - becoming subject to love for Nappinnai; muṟṟal muri ēṟṟin mun ninru - standing firmly before the seven full-grown bulls whose horns curved forward in attack; moymbu ozhittāy - destroying their strength; mūri suri ēṟu saṅgināy - O bearer of the great conch with its right-turning spiral; sūzhndu - considering each circumstance; seṟṟaduvum - the one You destroyed; sērā Iraṇiyanai - was Hiraṇya, utterly incapable of joining You; senru ēṟṟu peṟṟaduvum - whereas what You went to, received the water for, and peacefully obtained; mā-nilam - was the whole great earth from Mahābali.
+
+**Explanatory Commentary**
+
+Hiraṇya claimed the whole world as his own and would not become submissive in any way. Mahābali, by contrast, responded when the Lord stretched out His hand, trusted śāstra, and with detachment gave away that very world, thereby fulfilling his life. Both were asuras; yet one man's sin expressed itself in one way and the other's merit in another. The Lord's treatment therefore differs according to the inner disposition of the person before Him.
+
+He had taken birth as a cowherd to protect all cows, yet seven bulls stood opposing Him. If Nappinnai had not been the goal, He might even have left those animals alone. Everything He does is ultimately for one who has sought Him. 'For Nappinnai - O bearer of the conch': she knew of His victory through the sound of His conch. The blast sounded after He subdued the bulls became, as it were, the festive music announcing their marriage.
+</details>
 </details>
 
 ## ०५० शूऱ्न्द तुऴायलङ्गल्
@@ -8216,6 +9439,28 @@ konRAn – he killed
 
 We will take up the 51^(st) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+That Lord, crowned with shining gems and encircled by a garland of cool tulasī, that wondrous Lover of beautiful blue complexion - though He was far away, He came to a broad mountain with descending waterfalls and killed the huge crocodile living in the deep, crystal- clear spring.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+sūzhnda tuzhāy alangal - a tulasī garland surrounding His crown; sōdi maṇi muḍi - a crown made of radiant jewels; māl - the Lord intensely attached to His dependents; aṇi-nīla vaṇṇattu avan - that far-distant Lord of beautiful blue color; tāzhnda aruvi taḍa-varai-vāy - at a vast mountain where waterfalls descend; āzhnda maṇi-nīr sunai - in a deep spring of jewel-clear water; vaḷarnda mā-mudalai - the great crocodile living and growing there; konrān - He killed it.
+
+**Explanatory Commentary**
+
+The demonstrative 'that One' emphasizes how far away He was. When the episode of Gajendra occurred, Hari came from a distant abode. The word māl explains the cause of His speed: overwhelming affection for one who has sought Him.
+
+Gajendra, foremost among devotees, had gone with his herd to enjoy the waters of a mountain pond. Seeing lotuses there, he wished to pluck one and offer it to the Lord. A mighty crocodile seized him. He struggled for a long time, found his own strength useless, abandoned self-reliance and cried out to the primordial Lord. The Supreme Being, seated far away in a jeweled crown and fragrant tulasī, was overcome by love for His dependent, rushed to the spot, killed the crocodile and rescued the elephant.
+
+Did He abandon him because of the distance? Did He neglect him because he was 'only an animal'? No. Only after coming and saving that devotee did His blue divine body seem truly adorned by its own beauty. Protection of the dependent is itself His finest ornament.
 </details>
 </details>
 
@@ -8369,6 +9614,28 @@ kAttuvAn kaNdIr – will show the way, see that.
 We will take up the 52^(nd) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+He alone protected the herds with the peerless mountain; He alone felled the beautiful maruda trees. Behold: He alone shows His devotees the great city in which there is no agitation - He who shot His arrows and burned the city of Laṅkā.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+avanē - the same One who rescued the elephant; oru varaiyāl ā-niraigaḷ kāttān - protected the cows with the incomparable Govardhana Mountain; avanē aṇi-marudam sāyttān - the same One felled the beautiful twin maruda trees; avanē kalaṅgā perunagaram kāṭṭuvān - He alone shows and grants the great, untroubled city, the supreme abode; eydu Ilaṅgā- puram erittān - He who discharged arrows and burned Laṅkā is that same Lord.
+
+**Explanatory Commentary**
+
+Each occurrence of 'He alone' may be connected with one of the deeds described in the preceding verse. The next pāsuram will dwell more fully on Rāma, so the reference to Laṅkā prepares the transition. Mention of the maruda trees also recalls the seven sāla trees pierced by Rāma.
+
+When Vasudeva returned after being released by Varuṇa, Kṛṣṇa showed the cowherds a transcendent, agitation-free divine realm. When He went to recover the sons of a brāhmaṇa, He showed that supreme realm to Arjuna and others as well. Rāma, for His part, granted that destination to Jatāyu and others. More fundamentally, both Rāma and Kṛṣṇa promised liberation to those who took refuge: 'I shall free you from all sins,' and 'I grant fearlessness to all beings.'
+
+The Lord who had descended to one Ayodhyā came in order to show the soul the other, eternal 'Ayodhyā,' the supreme city where there is no distress. For that purpose He had first to destroy the city of the rākṣasas. Hence the burning of Laṅkā and the granting of the supreme abode are presented as acts of the same protector.
+</details>
 </details>
 
 ## ०५२ ऎय् दान्
@@ -8511,6 +9778,30 @@ nilam kaik koNdAn – he captured earth
 
 We will take up the 53^(rd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+As Rāma He shot through the seven great trees. For the ornamented Lady He shot that beautiful deer. And all that shooting was ultimately so that the king of southern Laṅkā might fall. He is the same One who earlier went in dwarf-form and, striving through every obstacle, took the earth into His hand.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+mun - earlier, when Mahābali was performing sacrifice; kuṟaḷ uru āy senru - going there in the form of the dwarf Vāmana; muyandru nilam kai-koṇḍān - overcoming hindrances and taking possession of the worlds; Irāman āy - later incarnating as the son of Daśaratha; mā- maram ēzhum eydān - shooting through the seven great sāla trees; ēndu izhaikkāy - for Sītā, adorned with ornaments; am mān-maṟiyai eydān - shooting the beautiful deer, Mārīca in disguise; eydaduvum - all that shooting; ten-Ilaṅgai-k-kōn vīzha - was ultimately for the fall of Rāvaṇa, king of splendid southern Laṅkā.
+
+**Explanatory Commentary**
+
+The particle in 'the seven trees' can imply that the same arrow also pierced the mountain and the subterranean regions. Sugrīva doubted whether Rāma was capable of killing Vāli, and so Rāma pierced the seven sāla trees to establish his confidence. Later Sītā was captivated by the golden deer; to satisfy her request Rāma pursued and shot Mārīca.
+
+If one asks why all these events were allowed to unfold, they converge upon the destruction of the unworthy Rāvaṇa, who had become ruler of the magnificent city of Laṅkā. Thus the destruction of Laṅkā is the central work; the earlier acts arose along the way as the Lord descended into that undertaking.
+
+The repeated 'shot' in the first two lines is naturally derived from the same verb 'to shoot'; there is no need to force the second occurrence into another verbal root. Ēndu-izhai means 'she who wears raised or splendid ornaments,' and context identifies her as Sītā. Perhaps the Lord accepted her wish for the golden deer's skin because such a seat would itself become an ornament suited to the ornamented Lady.
+
+The closing reference to Vāmana indicates that the One who displayed the skill of His hand by taking the worlds from Bali later became the prince of the solar dynasty and displayed that same divine competence with the bow.
 </details>
 </details>
 
@@ -8670,6 +9961,30 @@ muyanRu thozhu – make an effort and worship
 
 We will move on to the 54^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+O my heart, exert yourself and worship the feet of Him who, upon a banyan leaf belonging to a tree standing in the vast flood-ocean, remained as the wondrous infant in the single deluge that swallowed all the goodness of the earth - the Lord wearing a cool, gently swaying garland.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+neñjē - O my mind; mūri nīr vēlai - the ocean of immense waters, namely the deluge; iyandra āla-marattu ilaiyin mēl - upon a leaf of a banyan tree that stood there; payinru - dwelling there as though accustomed to that bed; angu ōr maṇ-nalam koḷ veḷḷattu - in that incomparable flood which had swallowed the earth and its wealth; māya-k-kuzhavi āy - becoming a wondrous infant; taṇ alangal mālai-yān - the Lord wearing a cool, moving garland; tāḷ - His divine feet; muyandru tozhu - exert yourself greatly and keep worshipping them.
+
+**Explanatory Commentary**
+
+Vēlai commonly means the ocean; the expression 'abundant waters' specifies the ocean of dissolution. Marattāl ilai is to be connected as 'the leaf of the banyan tree.' It is also possible to imagine that several trees were miraculously preserved and that He reclined on the leaf of one particular banyan.
+
+When the earth had dissolved and only water remained, one should not picture an ordinary tree rooted in solid ground. The tree itself stood in the midst of the cosmic waters, and the child lay upon its leaf; thus He may equally be said to have reclined upon the flood. It is as though He first practiced lying upon a leaf in preparation for lying upon the waters themselves.
+
+Poigai Āḻvār had asked: 'Was that banyan in the waters of the ocean, in heaven, or on earth? O You who lifted the grove-covered mountain, tell me!' The upper part of a tree is always 'in the sky'; its lower part was once rooted in earth, but after the flood swallowed the earth it too was in the waters. This pāsuram may be intended as an answer to that playful question.
+
+The garland is described as cool and moving. The infant who had swallowed the worlds may be imagined as still moving gently, since no ordinary food could fill that cosmic stomach, and the garland moves with Him. Alternatively, 'one who holds the welfare of the earth' can qualify the child: though He swallowed the world, He did so only because its safety was present in His divine intention.
 </details>
 </details>
 
@@ -8856,6 +10171,52 @@ peridhu – will be flooding
 We will take up the 55^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+With His feet He kicked the cart, thrust down the elephant, and passed between the unbreakable twin maruda trees; as the Boar He did not turn back but tore up the broad earth with His tusk. To Him whose chest is beloved of the peerless Lady, His love for the body of the Earth-Lady is exceedingly great.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+tāḷāl sagaḍam udaittu - with His divine foot kicking and destroying the cart-demon Śakaṭāsura; pagaḍu undi - thrusting down the elephant Kuvalayāpīḍa; kīḷā marudu iḍai pōy - passing between the two great maruda trees that could not ordinarily be split; kēzhal āy - becoming the divine Boar; mīḷādu - without turning back before any obstruction; maṇ agalam kīṇḍu - tearing up and raising the broad earth upon His tusk; ōr mādu uganda mārvaṟku - for Him whose chest is specially cherished by the unique Great Goddess; peṇ agalam kādal peridu - His love for the broad form of the Earth-Goddess is very great.
+
+**Explanatory Commentary**
+
+The verse contains several participles without an immediately explicit finite verb, so kīṇḍu can be understood as an elliptical form: 'having torn up the earth, He remains so.' It may then connect with the Great Goddess who especially delights in His chest. Another construction makes 'the one who thrust down' a substantive and gathers all the deeds into a description of the Lord whose chest Lakṣmī loves. Yet another takes ōr verbally, 'to discern': having raised the earth, He manifested His exceptional love for that Lady.
+
+Where the text says 'the Lady who loves His chest,' the most fitting reference is to Periya Pirāṭṭi, Śrī Mahālakṣmī, rather than Bhūdevī, because the chest is specifically her eternal residence: 'before all the gods who watched, she went to Hari's chest'; 'O One whose chest is
+
+the abode of the Lady on the flower.' The following 'woman' can then refer to Bhūdevī, so the verse contrasts His eternal union with Śrī and His extraordinary love for the Earth whom He rescued.
+
+The word translated 'unbreakable' can alternatively be treated verbally, 'going between the trees and splitting them,' though the principal marvel in the narrative is precisely that the child entered the narrow space between them. The order of the participles need not represent chronological order; the intention is simply that one and the same Lord performed all these astonishing deeds.
+
+Some take peṇ agalam in the sense of a woman's waist or body. The final theological point is especially sweet: if, even while the Great Goddess eternally occupies His chest, He displays such intense love toward another divine consort, then how immeasurable must be His love for us, who are recipients of that Mother's intercession and grace.
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+पश्यतां सर्वदेवानां ययौ वक्षःस्थलं हरे:  
+
+**English Meaning**
+
+Before all the gods, she went to the chest of Hari.
+
+**Quotation 2 — Original**
+
+महावराहः स्फुटपद्मलोचनः  
+
+**English Meaning**
+
+The great Boar possesses clearly blossoming lotus-like eyes.
+</details>
 </details>
 
 ## ०५५ पॆरिय वरैमार्
@@ -8990,6 +10351,28 @@ pAN odunga vaNdu aRaiyum pangayamE kAttum – lotus flower, in which beetles rem
 
 We will take up the 56^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Upon His vast mountain-like chest the great necklaces lie like lightning within a dark cloud. When He appears, the color revealed by His long, expansive eyes is that of the lotus in which bees hum until other music seems subdued.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+periya varai-mārbil - upon His great, mountain-like chest; pēr-āram pūṇḍu - wearing long and splendid necklaces; kariya mugil iḍai min pōl - like lightning within a dark raincloud; teriyum kāl - when He becomes visible, or when He moves; pāṇ oḍunga vaṇḍu aṟaiyum paṅgayamē - the lotus in which bees hum so sweetly that other music is humbled; maṟṟu avan tan nīḷ-neḍum-kaṇ kāṭṭum niṟam - that is the color shown by His very long, broad divine eyes.
+
+**Explanatory Commentary**
+
+The description recalls the Varāha incarnation, of whom scripture says, 'the great Boar with clearly blossoming lotus-eyes.' The eye-beauty that is never absent from Him even in that form now overwhelms the Āḻvār.
+
+The phrase about wearing the necklace may be joined grammatically with what follows. The common reading teriyum kāl means 'when He manifests or is seen'; another reading tiriyum kāl, 'when He moves,' is also attractive, because jewels flash most brilliantly as the body moves. The white or gleaming necklaces upon the dark-blue chest appear exactly like lightning streaking across a raincloud.
+
+The humming bees inside a red lotus may be compared to the dark pupils within His reddish eyes. More deeply, when He casts His glance, grace spreads from those eyes and welcomes the dependent soul with speech sweeter than music. Thus, if one is fortunate enough to behold the lightning-like necklaces on that cloud-dark chest, the red-lotus eyes themselves disclose His mercy.
 </details>
 </details>
 
@@ -9163,6 +10546,40 @@ What is the reason for her being unable to praise emperumAn?
 We will take up the 57^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Is His hue white? Is it red? Is it fresh green? Is it black? Even if one asks so and tries to determine it, who can state the splendor of the Lord of the Lady born from the flower? Even the goddess of speech cannot fully declare it.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+The Āḻvār asks successively whether the Lord's divine color should be called white, red, green, or black. malar-magaḷ maṇāḷan is the Bridegroom of the lotus-born Śrī. His tējas, radiance and true complexion, cannot be fixed by ordinary description; even the Lady of speech, Sarasvatī, cannot exhaust it.
+
+**Explanatory Commentary**
+
+Scripture and tradition speak of different colors in different ages and manifestations: white, red, green or dark. The raincloud-dark hue is especially famous, yet the Lord's manifestations cannot be confined to one color. One may say that the golden lightning of Śrī upon His chest makes the cloud-dark body appear in a particular way, but Hayagrīva and other forms are explicitly white. One may distinguish the dark Paravāsudeva from differently colored vyūhas and incarnations, but even this does not exhaust the mystery.
+
+Nānmuḍan Tiruvandādi likewise celebrates four colors. Śrī Vedānta Deśika, in the Yatirāja- saptati, speaks playfully of the 'final color' known through the tradition of the great teachers. Yet all such statements point to a reality whose splendor exceeds verbal classification.
+
+The Vedas themselves are the highest verbal authority, and Sarasvatī personifies speech and learning, but even she cannot finish describing Him. If those endowed with such knowledge cannot decisively say 'His color is only this,' how could ordinary people do so? One must reach the company of the nityasūris and see Him directly; even then His inexhaustible beauty will forever supply new experience.
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+अन्त्यं वर्णं प्रथयति विभोरादिमव्यूहभेदे  
+
+**English Meaning**
+
+It manifests the Lord’s last-mentioned color in the primal differentiation of His divine forms. [Quotation is fragmentary.]
+</details>
 </details>
 
 ## ०५७ पॊलिन्दिरुण्ड कार्
@@ -9311,6 +10728,26 @@ theLi kaNdAy – (Oh heart!) be clear on this.
 
 We will take up the 58^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+He is dark like a raincloud, with the Lady on His chest shining like lightning; He is borne by splendid Garuḍa. O mind, through true knowledge you have already seen those dark divine feet. Therefore become clear and certain!
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+kār-vaṇṇan - the Lord of dark raincloud hue; min pōl tiru mārbu - on whose chest Śrī shines like lightning; aṇi-puḷ ūrdiyān - He whose beautiful vehicle is Garuḍa; neñjē - O my mind; mai-vaṇṇa aḍi - His dark, lovely feet; aṟivu koṇḍu kaṇḍāy - you have seen them through knowledge; teḷi - therefore become settled and free from doubt.
+
+**Explanatory Commentary**
+
+After considering many possible colors, the Āḻvār returns with special affection to the black or raincloud hue. In the present age, and especially in the Rāma and Kṛṣṇa manifestations, this dark beauty is distinctive of Viṣṇu and dear to the devotees. The golden Goddess on His chest is like lightning flashing in the midst of the cloud.
+
+The mind is directly addressed because it has already received the knowledge by which this form is apprehended. It is better to understand the verse as: 'You have already seen Him; therefore be certain,' rather than treating 'you saw' as a merely metrical expression. The Āḻvār tells the mind not to wander among competing descriptions now that it has gained direct inward certainty of the Lord's distinctive form.
 </details>
 </details>
 
@@ -9478,6 +10915,26 @@ vAzhvu – the place of residence
 We will consider the 59^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+On Veṅkaṭa, a female monkey, seeing the polished brilliance before her, lovingly tells the male monkey, 'Bring me that shining white moon!' Such is the mountain of Him who, by His cleverness, obtained the earth from Bali.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+The clear, polished surfaces and waters of Veṅkaṭa reflect the moon. A she-monkey, delighting in what she sees, asks her mate to fetch the brilliant white orb for her. Vāmana, the Lord of this mountain, likewise approached Mahābali and by supreme intelligence asked for and obtained the worlds.
+
+**Explanatory Commentary**
+
+Monkeys are naturally attracted to bright and polished objects. Here the female sees the moon - whether directly because the mountain rises astonishingly high or reflected in a mirror-like rock or clear pool - and asks her beloved to bring it. Periyavāccān Piḷḷai's explanation suggests that from the height of Veṅkaṭa the moon appears unusually close, even beyond the aspect normally marked by its spots.
+
+The male monkey, eager to end any lovers' quarrel and satisfy her desire, is imagined ready to attempt the impossible. This charming scene also prepares the final comparison. Vāmana obtained the earth not through brute force but through intelligence: He chose the right request, the right form and the right moment, and by the simple request for three steps recovered everything. Thus the Lord of clever divine strategy resides on a mountain whose natural life itself seems full of loving play.
+</details>
 </details>
 
 ## ०५९ वाऴुम् वहैय
@@ -9625,6 +11082,38 @@ vAzhum vagai aRindhEn – I learnt the way to sustain myself
 
 We will take up the 60^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+I have learned the way to live, for I have attained the feet of our Lord: the red-eyed, loving Māl, of the color of the great dark jewel, whose chest is encircled by Śrī and upon whom garlands lie like waterfalls descending the face of a long black mountain.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+mai pōl neḍu-varai-vāy tāzhum aruvi pōl tār kiḍappa - garlands or pearl necklaces lie upon His dark chest like waterfalls descending a tall black mountain; sūzhum tiru - Śrī embraces and surrounds Him; mā-maṇi-vaṇṇan - He is of the color of a great blue-black jewel; sem-kaṇ māl - the red-eyed Lord full of love for His dependents; engaḷ perumān aḍi sēra peṟṟu - having been blessed to reach our Lord's feet; vāzhum vagai aṟindēn - I have learned the true way to live and be saved.
+
+**Explanatory Commentary**
+
+The image gathers four colors at once: the white garlands or pearl necklaces, the golden Śrī, the red eyes, and the black or sapphire divine body. At Veṅkaṭa His very feet, together with the gesture of His hand, teach the soul the path of surrender. Reaching those feet, the Āḻvār says, is how he came to know what 'living' truly means.
+
+A Sanskrit poet in the Śiśupāla-vadha imagines that if two streams of the celestial Gaṅgā were to descend visibly through the sky, they might resemble pearl necklaces lying upon Kṛṣṇa's dark chest. That comparison is elaborate and dependent on an impossible celestial scene. The Āḻvār's image is simpler and more immediate: a black mountain with two white waterfalls. The naturalness of the comparison itself heightens the beauty.
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+उभे यदिव्योम्निपृथक् पतेतामाकाशगंगापयसा प्रवाहौ । तेनोपमीयेत तमालनीलमामुक्ताल तमस्यवक्षः ॥  
+
+**English Meaning**
+
+If two streams of the celestial Gaṅgā fell separately from the sky, they might resemble the dark tamāla-hued chest adorned with a pearl garland. [Transcription uncertain.]
 </details>
 </details>
 
@@ -9802,6 +11291,28 @@ then
 We will take up the 61^(st) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+He guarded the cattle; He passed between the twin maruda trees; He drank the breast of Pūtanā; He kicked the cart; taking the calf as a throwing-stick He hurled it at the wood-apple tree - and afterward, with delight, He placed the victorious conch at His mouth and sounded it.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+The verse rapidly enumerates Kṛṣṇa's deeds: ā-nirai kāttu - protecting the herds; marudu iḍai pōy - passing between the twin arjuna trees; Pūtanai mulai uṇḍu - sucking the poisoned breast and life of Pūtanā; sagaḍam udaittu - kicking and destroying Śakaṭāsura; kanrai kuṟundāga koṇḍu - taking the calf-demon as a missile; viḷa-marattil eṟindu - hurling it into the wood-apple tree and destroying the demons there; venri-saṅgai vāy vaittu ūdinān - later placing the victorious Pāñcajanya at His lips and joyfully sounding it.
+
+**Explanatory Commentary**
+
+From the time He descended into Gokula, Kṛṣṇa protected the cattle and repeatedly removed the demons sent against Him. The feats are arranged as a cascade of childhood acts, each displaying effortless protection. Eventually the same Lord undertook the great work of the Mahābhārata war in order to relieve the burden of the earth.
+
+When Arjuna trembled at the prospect of fighting and feared that battle would bring adharma, he surrendered to Kṛṣṇa as disciple. The Lord then taught the Bhagavad Gītā, placed Arjuna firmly in his duty, and sounded Pāñcajanya as the war began, rejoicing that the purpose for which He had descended would be fulfilled. The One who destroyed every danger surrounding the cowherd settlement is the same One who destroys every obstruction for those who perform prapatti.
+
+The nouns and verbal expressions of the first portion can be paired in sequence with the later participles, but the dominant point is unity: all these seemingly different acts belong to one protector whose delight lies in removing the enemies of His dependents.
+</details>
 </details>
 
 ## ०६१ पण्डॆल्लाम् वेङ्गडम्
@@ -9965,6 +11476,30 @@ All these divine abodes…..
 We will move on to pAsuram 62 next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+From time immemorial Veṅkaṭa, the Milk Ocean and Vaikuṇṭha have been accepted as abodes by Him who dwells there. In the same way, flower-rich Kaḍigai, with its long groves where swarms of bees abound, and the divine Viṇṇagaram are temples of that ever-youthful Prince.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+paṇḍu ellām - from beginningless time; Veṅkaṭam - Tiruveṅkaṭa; pāl-kaḍal - the Ocean of Milk; Vaikuṇṭham koṇḍu - regarding Vaikuṇṭha as His abode; aṅgu uṟaivāṟku - for Him who eternally dwells there; vaṇḍu vaḷam kiḷarum - where bees flourish in abundance; nīḷ- sōlai - in extensive groves; vaṇ-pū Kaḍigai - beautiful Kaḍigācalam rich in flowers; iḷam- kumaran tan Viṇṇagaram - and the Viṇṇagaram of the youthful Lord; kōyil pōl - are likewise His temples and residences.
+
+**Explanatory Commentary**
+
+The identification of Veṅkaṭa with Vaikuṇṭha is found elsewhere too: 'The cool Tiruveṅkaṭa itself is the Vaikuṇṭha of Tirumāl.' One construction is: for Him who has eternally made Vaikuṇṭha His temple, Veṅkaṭa, the Milk Ocean, Kaḍigai and Viṇṇagaram are also temples. Another says: these places have always been His temples, and now my own heart has become such a temple as well.
+
+Vaikuṇṭha, the Milk Ocean and Veṅkaṭa are grouped because they have repeatedly been celebrated together. The Milk Ocean is the proximate divine station below Vaikuṇṭha, and Veṅkaṭa, being a mountain connected in tradition with the supreme realm itself, belongs naturally in the same sequence. Kaḍigai and Viṇṇagaram are then added as further places in which His accessibility shines.
+
+Kōyil may also be taken in its special Śrīvaiṣṇava sense of Śrīraṅgam: just as He loves Śrīraṅgam, the Lord who dwells in Veṅkaṭa, the Milk Ocean and Vaikuṇṭha also takes Kaḍigai and Viṇṇagaram as His chosen residences. Or one may poetically say that Kaḍigai itself, filled with flowers, groves and the music of bees, becomes the heavenly city for the ever-youthful Lord. The purpose of the many possible grammatical connections is not to rank one divine place against another but to teach that all these divya-deśas are worthy of worship.
+
+Kaḍigai is Kaḍigācalam, present-day Śolingapuram. The expression 'young Prince' adds another charm: leaving aside the thought of ancient, solemn divine forms, the devotee is drawn especially to the fresh, youthful Lord who has made this delightful new residence His own.
+</details>
 </details>
 
 ## ०६२ विण्णहरम् वॆह्
@@ -10108,6 +11643,26 @@ thAzhvu – are the places of residence where emperumAn stays with modesty
 
 **thAzhvu** – these are the places where he has taken residence will total happiness that he is fortunate to help his followers all the time instead of coming down once in a while through his incarnations and helping his followers once and disappearing. These are the divine abodes where he remains as a humble entity always, instead of having to incarnate every time when his followers request him.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Viṇṇagaram, Vehkā, Veṅkaṭa with its broad waters and waves, the great terraced city of Vēḷukkai, lovely Kuḍandai on this earth, honey-filled Śrīraṅgam and beautiful Tirukkōṭṭiyūr - these are manifestations of the condescension of Him who held out His own palm and received the water of gift.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Viṇṇagaram - the divya-deśa Tiruvinnagaram; Vehkā - Tiruvehkā; viri-tirai-nīr Veṅkaṭam - Veṅkaṭa with its broad streams, springs and waves of water; maṇ-nagaram mā-māḍa Vēḷukkai - Tiruvēḷukkai, a great city on earth with lofty mansions; maṇṇagatta ten- Kuḍandai - beautiful Tirukkuḍandai situated on earth; tēn-ār Tiruvaraṅgam - Śrīraṅgam filled with honey; ten-Kōṭṭi - beautiful Tirukkōṭṭiyūr; tan kuḍaṅgai nīr ēṟṟān tāzhvu - all display the humility and sauśīlya of the Lord who received Mahābali's donation-water in His own cupped palm.
+
+**Explanatory Commentary**
+
+The palm into which the water was poured belongs to the Lord who is the universal Master and owner of everything. Yet He suppressed all consciousness of that supremacy, stretched out His hand as though He lacked something, begged for what was already His, and accepted it as a gift. What words can adequately describe such sauśīlya, the noble quality by which the highest freely mixes with the lowly, and His loving possessiveness toward beings and places that are truly His own?
+
+It is therefore no wonder that the same Lord remains in all these divya-deśas, accessible to everyone and enduring everything from His devotees. His descent into temples is a continuation of Vāmana's humility: the One who owns all things chooses to stand, sit or recline where His people can approach Him.
 </details>
 </details>
 
@@ -10263,6 +11818,34 @@ Al – how amazing is this!
 
 We will take up the 64^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+On Tirumalai, where clustered waterfalls pour all around, my Lord appears in wondrous harmony with both sets of signs: hanging matted locks and a lofty crown, a shining axe and the discus, a serpent encircling Him and a golden waist-cord - two kinds of appearance seeming to have become one. Ah, what accessibility!
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+sūzhum tiraṇḍu aruvi pāyum Tirumalai-mēl - upon Tiruveṅkaṭa, around which massed waterfalls descend; endaikku - to my Father and Lord, Tirumāl; tāzh-saḍaiyum - hanging matted hair; nīḷ-muḍiyum - His lofty divine crown; oṇ-mazhuvum - a shining axe; cakkaramum - the divine discus; sūzh-aravam - a serpent ornament encircling the arm or body; pon-nāṇum - a golden waist-cord; iraṇḍu uruvum onrāy isaindu tōnrum - the signs of two forms appear harmoniously together in a single manifestation; āl! - what a wonder, what saulabhya!
+
+**Explanatory Commentary**
+
+The Lord on Veṅkaṭa is in truth the celebrated Śrīnivāsa, Tirumāl Himself, worshipped by Śiva, Subrahmaṇya and other deities who perform austerities at the many sacred waters of the mountain. Yet the Supreme Lord desires that even people devoted to other deities should somehow come near Him. If, by seeing a few outward signs, they initially think, 'This must be the quickly propitiated Śiva,' let them at least approach; in time they may understand the truth and attain good. Out of such overflowing compassion He is willing to display a few marks familiar from other divine forms and to grant the sought result quickly.
+
+The Supreme Lord can assume any form He wills. Rukmiṇī can, when He wills, appear in a form corresponding to Sītā, while a finite being cannot simply become whatever divine manifestation it chooses. Viṣṇu, being the Lord of all, can take every form; Śiva does not
+
+thereby become the Supreme Viṣṇu. Did Rāma not wear matted locks? Did Paraśurāma not bear an axe? The Ṣoḍaśāyudha-stotra celebrates Viṣṇu as possessing many weapons. Nārāyaṇa, who reclines upon the serpent, can obviously also bear a serpent as an ornament. Even ordinary women wear serpent-shaped ornaments. None of these signs can overturn His identity.
+
+Thus the Lord of all adopts familiar signs in order to draw all people toward Himself. The torrents flowing from Veṅkaṭa seem almost to proclaim the flood of His compassion. The verse does not teach an Ardhanārīśvara-like composite in which half of one deity and half of another are physically joined. Nor is this a separate 'Hari-Hara' jīva-form, and there is certainly no reason to identify the Lord as Subrahmaṇya. Even if someone addresses Him as 'Svāmin, protect me,' thinking of another god, the word svāmin truly belongs to the owner of all, and Tirumāl may accept the prayer on that true meaning.
+
+Śrī Vedānta Deśika makes this point in the Dayā-śataka: when one says 'O Lord, protect me!' under the influence of Your compassion, Śrīnivāsa accepts the word in its highest meaning and casts His protecting glance. The Upaniṣadic teaching likewise establishes Him as the foremost object intended by such words.
+
+There is said to be a slightly extended line or mark behind the head of the Veṅkaṭa image, below the crown; imagination may call that 'hanging matted hair.' There is no real place for an axe in the icon, and the serpent ornament is not uniquely Śaiva. The Āḻvār was granted a vision in which these features served to proclaim, not uncertainty, but universal refuge: 'Know that I am the One to whom everyone may come.' Āḻvārs elsewhere similarly perceive one temple-form through the features of another. Tiruppāṇ Āḻvār calls the Lord of Śrīraṅgam the Lord of fragrant-groved Veṅkaṭa and speaks of conch and discus even where the iconographic posture differs. Kṛṣṇa Himself could enter Brahmā's world and occupy Brahmā's place; appearing with Śaiva-looking features is no difficulty for the omnipotent Lord. A variant reading has 'not becoming one,' which can be taken to emphasize the same point: the outward features appear together without merging the identities of different deities.
 </details>
 </details>
 
@@ -10431,6 +12014,32 @@ AzhwAr feels fearful due to his affection for emperumAn since he is present in a
 We will take up the 65^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Was it perhaps from the exhaustion of joining the serpent, mountain and ocean, arranging them so that nectar might arise, and churning until His own body swayed with effort, that in Kāñci He reclined at Vehkā, then sat, and then stood in other places there?
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+isainda aravamum - Vāsuki, fitted as the churning rope; veṟpum - Mount Mandara; kaḍalum - the Milk Ocean; pasaindu - lovingly or skillfully joining them together; aṅgu amudu paḍuppa - making nectar arise in the ocean after gods and demons had become helpless; asaindu kaḍainda - churning so vigorously that His whole divine body and arms moved; varuttamō - was it due to that fatigue? Kacci Vehkāvil kiḍandu - that He reclined at Tiruvehkā in Kāñcipuram; aṅgu irundu ninradum - and elsewhere in that Kāñci region sat and stood in other divine postures.
+
+**Explanatory Commentary**
+
+The adjective 'fitted' may especially qualify Vāsuki, because a conscious serpent had to consent to serve as the rope, unlike the mountain and ocean. Or it may qualify all three, emphasizing how perfectly the Lord matched serpent, mountain and sea for the work.
+
+Pasaindu can mean that He did this out of loving concern for those who had sought Him. It can also mean 'joining together': the gods and demons, lacking power, could not properly arrange ocean, mountain and rope, so He fitted each to the other and took over the work Himself.
+
+The Āḻvār playfully imagines the bodily sequence after such effort. Exhausted from churning with violent movement, He first lay down. After some rest He slowly sat up. When strength returned He stood. Before He can again move freely, perhaps He needs still more time! Thus the reclining, seated and standing temple-forms become one continuous bodily history of the same Lord.
+
+At Tiruvehkā He is specifically reclining. The sitting and standing forms may therefore refer to other Kāñci divya-deśas: Tiruppāḍagam, where He sits, and Tiruvūragam, where He stands, in agreement with Tirumazhisai Āḻvār's words, 'My Father stood in Ūragam, sat in Pāḍagam, and formerly reclined upon the couch at Vehkā.' The expression 'there' can also include all places wherever He has assumed such postures.
+
+Since the surrounding pāsurams repeatedly praise Veṅkaṭa, another interpretation sees the standing posture as the Lord on Tirumalai: after lying at Vehkā to recover from the churning, He rose, sat for a while, and finally stood at Veṅkaṭa. No separate location for the intermediate sitting need be insisted upon; the poet is imagining all these forms as one continuous divine body. The theological point is that the many temple manifestations and incarnations are manifestations of one Supreme Person.
+</details>
 </details>
 
 ## ०६५ अङ्गऱ् किडरिन्ऱि
@@ -10591,6 +12200,42 @@ osiththAn – broke
 We will take up the 66^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+At twilight, so that no suffering might touch Prahlāda, He swelled forth in the form of a lion and tore Hiraṇya's body apart until it perished. That very Lord, later enraged, broke the tusks from the body of the black elephant.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+aṅgaṟku - for Prahlāda, who was as an intimate limb, or the son born from Hiraṇya's body; iḍar inri - so that suffering should not occur; anti-p-pozhudattu - at the evening twilight; ari-uruvam āy - taking the form of a lion; poṅgi - swelling forth in power; maṅga - so that Hiraṇya might perish; Iraṇiyanadu āgattai piḷanda - tearing Hiraṇyakaśipu's body and chest into two; ammān avanē - that very Master; kāyndu - becoming angry; kari-uruvam - the body of the elephant Kuvalayāpīḍa; kombu osittān - broke off its tusks.
+
+**Explanatory Commentary**
+
+Aṅgam means a bodily limb, and aṅgan can mean one who has arisen from another's body; thus some take the phrase as 'for Hiraṇya's own son Prahlāda.' The irony is powerful: Hiraṇya attempted to injure the child who was born from his own body, and the Lord could not endure it, so He destroyed the father. Better still, Prahlāda may be called the Lord's own aṅga, His intimate part and beloved dependent. A variant reading is reported, though its sense is less clear.
+
+Strictly speaking, Prahlāda never experienced the torments as torments. The Purāṇic statement says that, absorbed in remembrance of Acyuta, he did not even know his own body. One who had forgotten bodily consciousness in the bliss of the Lord's experience could hardly feel ordinary pain. Thus 'so that there be no suffering' means that the hostile efforts intended to produce suffering were not allowed to achieve their purpose.
+
+There is also a compassionate secondary possibility: the Lord destroyed Hiraṇya so that the sins generated by persecuting His intimate devotee would not continue to grow for Hiraṇya and his followers, bringing still worse future pain. In this way even punitive destruction is ultimately governed by the Lord's saving concern.
+
+The same One who became the lion to tear Hiraṇya later destroyed the elephant Kuvalayāpīḍa. It is fitting that ari, the Lion, should overthrow kari, the elephant. Kṛṣṇa and Narasiṃha are not different protectors but the same Supreme Lord manifesting the needed form.
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+न विवेदात्मनो गात्रं तर्तस्मृत्याह्यादसंस्थितः  
+
+**English Meaning**
+
+He did not perceive his own body ... [The quotation is fragmentary and the transcription uncertain.]
+</details>
 </details>
 
 ## ०६६ काय्न्द तिरुळै
@@ -10746,6 +12391,28 @@ adhu kEdu iRudhi – reaching there itself became cause for their lowliness and 
 
 We will move on to the 67^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+As the great jewels fitted upon the serpent's hoods flashed rays that dispelled the darkness, and fierce hot breaths were released in anger, the mighty Madhu and Kaiṭabha too felt their bellies melt and perished. Such evil conduct is itself ruin; for those who act so, their end is there, at the Lord.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+kāyndu - becoming angry; iruḷai māṟṟi - removing darkness; kadir ilagu mā-maṇigaḷ ēynda paṇa-kadir-mēl - upon the radiance from the great gems set in Ādiśeṣa's hoods; vev- uyirppa - as hot breaths were breathed forth; vāynda Madhu-Kaiṭabarum - even the powerful or boon-endowed demons Madhu and Kaiṭabha; vayiṟu urugi - their insides melting; māṇḍār - died; adu kēḍu - such hostile wrongdoing is itself disaster; avarkku āṅgu iṟudi - for those who do such things, their final destruction comes there, through the Lord.
+
+**Explanatory Commentary**
+
+After the Āḻvār's experience of the lion-faced Narasiṃha comes delight in the horse-faced Hayagrīva, another manifestation of the same Lord. The traditional account is this. The Lord taught the Vedas to Brahmā, born from His navel-lotus. Madhu and Kaiṭabha, beings arising through the conditions of rajas and tamas, stole the four Vedas after they had assumed manifest form, hid them in one part of the cosmic ocean, and concealed themselves elsewhere. Brahmā, like an accountant whose entire ledger has been lost, lamented: 'My very eyes and wealth are gone!' and prayed to the Lord.
+
+The Lord manifested as Hayagrīva, entered the ocean and recovered the Vedas for Brahmā. He then reclined upon the wondrous Ādiśeṣa. Madhu and Kaiṭabha, discovering that the Vedas were missing from their hiding place, searched until they found the horse-faced Lord reclining on the serpent-bed and rushed to fight Him. He destroyed them as though in play.
+
+The 'hot breath' may be taken as the Lord's own breath in wrath or as Ādiśeṣa's. The final line is not redundant. It universalizes the narrative: whoever imitates Madhu and Kaiṭabha by setting himself against the Lord's order and stealing what belongs to divine knowledge makes his own ruin certain. At Mādhava there is an end to such hostility.
 </details>
 </details>
 
@@ -10903,6 +12570,26 @@ malarum kuviyum – it \[the lotus\] will blossom and shrivel
 
 We will take up the 68^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+The radiant flower of the lofty lotus rising from Māl's divine navel opens and closes there, as though it looks upon the discus in His hand and thinks, 'This is the sun,' and upon the white conch and thinks, 'This is the moon shining in the sky.'
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Māl undi-vāy - at the divine navel of Tirumāl; ōngu kamalattin oṇ-pōdu - the beautiful blossom on the tall lotus-stalk; ām kai tigiri - the discus in the hand suited to it; suḍar enrum - regarding it as the sun; veṇ-saṅgam - the white Pāñcajanya; vānil pagarum madi enrum - regarding it as the moon shining in the heavens; pārttu - looking at them thus; āṅgu malarum, kuviyum - thereupon it opens and closes.
+
+**Explanatory Commentary**
+
+The navel-lotus is the seat of Brahmā. The Āḻvār imagines it closing during Brahmā's night and opening during his day, then invents a poetic cause. In the ordinary world the lotus is described as the beloved of the sun and the water-lily as the beloved of the moon. A wife's face blossoms on seeing her husband. Here there is no ordinary sun or moon acting on the Lord's navel-lotus, so the flower itself mistakes His brilliant discus for the sun and His white conch for the moon and responds accordingly.
+
+The particles can also be treated merely as metrical. 'Opening and closing' may symbolize creation and dissolution. Alternatively, even if in literal theology the divine lotus remains in one condition, the poet is free to imagine its opening and closing and then imaginatively assign these causes. On that reading one could even picture it as eternally half-open and half- closed, caught between the 'sun' of the discus and the 'moon' of the conch. The whole verse is a graceful utprekṣā, a poetic fancy arising from direct delight in the Lord's iconography.
 </details>
 </details>
 
@@ -11067,6 +12754,26 @@ veRpu – divine hill
 We will take up the 69^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+A male monkey, looking into the water of a mountain spring and seeing its reflection, thinks it is another male monkey approaching the dark kaḷā fruit; it moves to drive him away and stretches out its hand for the fruit. That is Veṅkaṭa, the mountain of Him who once hurled a calf at the wood-apple fruit.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+mēl-nāḷ - on a former day; viḷaṅganikku - for the wood-apple fruit; kanru eṟindān - Kṛṣṇa hurled the calf-demon Vatsāsura against the wood-apple tree; veṟpu - His mountain; sunai- nīr pārtta kaḍuvan - a male monkey looking into the spring-water; nizhal kaṇḍu - seeing its own reflection; ōr kaḍuvan ena - thinking it another male monkey; pērttu - trying to drive it away; pērndu - itself moving; kārtta kaḷaṅganikku kai nīṭṭum - stretching its hand toward the dark kaḷā fruit; Veṅkaṭamē - such a place is Veṅkaṭa.
+
+**Explanatory Commentary**
+
+Viḷaṅgani is the fruit of the wood-apple tree; kaḷaṅgani is the fruit of the kaḷā shrub. The water in the mountain spring is so perfectly clear that the monkey sees its own reflection and mistakes it for a rival approaching the same fruit. It tries to chase the rival away, moves itself, and then reaches toward the fruit that appears either really on the bank or as another reflection in the water.
+
+The clarity needed for such confusion itself praises the purity of Veṅkaṭa's waters. The final joke links the monkey to Kṛṣṇa: perhaps, knowing that the Lord of this mountain once showed special interest in a wood-apple tree by hurling the calf-demon at it, the monkey too has become eager for mountain fruits!
+</details>
 </details>
 
 ## ०६९ वॆऱ् पॆन्ऱु
@@ -11227,6 +12934,32 @@ Alternatively, considering that the pAsurams before and the pAsurams after this 
 
 We will proceed to the 70^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Those overwhelmed by His beauty sing, 'Veṅkaṭa is the divine mountain'; upon their dark hair they wear His incomparable tulasī as though it were the very sign of marital fidelity. Every day they have set their hearts on it, they enter in thought the vast Milk Ocean in order to bathe where Māl, whose long arms destroyed the wrestlers, reclines.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Veṅkaṭam veṟpu enru pāḍum - they sing of Tiruveṅkaṭa as the divine mountain; viyan- tuzhāy - the extraordinary sacred tulasī; karuṅ-kuzhal-mēl kaṟpu enru sūḍum - wearing it on dark hair as the emblem of chastity and exclusive fidelity; mal ponra nīṇḍa tōḷ Māl - Māl with long arms who destroyed the wrestlers; kiḍanda nīḷ-kaḍal - the vast Milk Ocean where He reclines; nīr āḍuvān - in order to bathe; pūṇḍa nāḷ ellām pugum - on every day to which their desire is joined, they enter or set out toward it.
+
+**Explanatory Commentary**
+
+Because the verse speaks of chastity and dark hair, some commentators understand a woman as the grammatical subject and explain the pāsuram in the manner of other devotional poems in which the Āḻvār adopts the state of the heroine, or a mother speaks about her love-stricken daughter. Yet the first three Āḻvārs rarely use that dramatic convention explicitly. Others therefore take the verse as direct instruction to people generally: 'Sing of the mountain, wear the tulasī, bathe in the Milk Ocean.' That construction requires some grammatical adjustment.
+
+The most natural theological reading is broader. Scripture says, strī-prāyam itarat jagat - in relation to the Supreme Puruṣa, all the rest of the universe is, as it were, feminine. Every conscious soul who becomes absorbed in the beauty of the Lord can regard Him as the divine Bridegroom and itself as the bride who is to enter His household. Thus 'devotees' in general are the subject. Any person who beholds the beauty that 'steals the eyes and minds of men' becomes like the gopīs in love.
+
+Such a devotee sings of Veṅkaṭa - one may remember Deśika's line, 'the mountain that shows us the pair of Kṛṣṇa's feet.' The tulasī formerly worn by the Lord is cherished and worn by His servants. Because contact with His divine body gives it unmatched fragrance and sanctity, delighting in what He has delighted in becomes the sign of exclusive fidelity, like a wife's chastity toward her husband.
+
+When the devotee thinks of a place for bathing, only the Milk Ocean where He reclines comes to mind. Inwardly she thinks: if I could only lie beside Him in the Milk Ocean, then at dawn I could immediately bathe there. Thus the mind enters that divine ocean even while the body remains here.
+
+'He who destroyed the wrestlers' can recall not only Cāṇūra and others in Kṛṣṇa's incarnation but also Madhu and Kaiṭabha who approached while He reclined in the single ocean at dissolution. Pūṇḍa means 'joined, undertaken, embraced.' Some additionally connect it with the sun's chariot being yoked to its horses at the beginning of each day: every dawn becomes a new departure toward Him.
 </details>
 </details>
 
@@ -11391,6 +13124,50 @@ kaNdu vaNangum – will worship him.
 We will take up the 71^(st) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+The elephant descends, cleans its mouth with the rut-fluid flowing into it, washes its feet with the torrent of ichor falling like a waterfall, then takes in its trunk blossomed flowers overflowing with intoxicating honey. Thus it beholds and worships the victorious Lord of Veṅkaṭa alone.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+kaḷiṟu - an elephant on Tirumalai; kīzh tāzhndu - lowering its head; pugu madattāl vāy pūsi - cleansing its mouth with rut-fluid that flows downward into it; aruvi ugu madattāl kāl kazhuvi - washing its feet with the abundant ichor flowing like a waterfall; migum mada-t-tēn viṇḍa malar - blossoming flowers heavy with rich, intoxicating honey; kaiyāl koṇḍu - taking them with its trunk, its 'hand'; viṟal Veṅkaṭavanaiyē - the victorious Lord of Veṅkaṭa alone; kaṇḍu vaṇaṅgum - it sees, offers worship and bows to Him.
+
+**Explanatory Commentary**
+
+Periyāḻvār speaks of an elephant from which the three streams of rut-fluid flow. Tradition locates these at the head or temples and lower bodily regions. The Āḻvār turns the animal's natural condition into a complete ritual. The fluid flowing from above cleanses its mouth; what pours down in torrents cleanses its forelegs and the remaining flow the other legs. Having thus 'purified' itself, it plucks a lotus or other honey-filled flower with its trunk and proceeds to worship the Lord.
+
+One can more simply say that, by entering a pond to pluck the lotus, the elephant has already bathed well. But the verse imaginatively describes the rules followed before temple-entry: one should cleanse the feet and perform ācamana before entering the sanctuary. Since an elephant has no ritual water-vessel, the poet fancifully makes its own rut-fluid serve the purpose. This is poetic imagination, not zoological ritual instruction.
+
+The phrase 'the Lord of victorious Veṅkaṭa alone' shows the elephant's pāramai-kāntya, exclusive orientation toward the one Supreme refuge who can grant every result up to mokṣa. If even animals on the mountain are moved to worship Śrīnivāsa with such discipline, what can be said of the Lord's victory in educating and attracting beings?
+
+Śrī Vedānta Deśika likewise describes Veṅkaṭa as the place of victory. In the Dayā-śataka he imagines Śārṅgin, wearied by the apparently unconquerable mass of our sins, ascending Vṛṣādri as His chosen battlefield, armed with the armor of compassion. The mountain is therefore a 'place of victory' because compassion defeats the karmas that no other force can overcome.
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+सम्यगाचारयुक्ताम्. श्रितजनबाहुमान्यां श्रेयसीं वेंकटाद्रौ श्रियमुपचिनु नित्यं श्रीनिवासं त्वमेव  
+
+**English Meaning**
+
+Always seek Śrīnivāsa, together with auspicious Śrī, upon Veṅkaṭa, in accordance with proper conduct. [Quoted fragment; reading uncertain.]
+
+**Quotation 2 — Original**
+
+करुणे दिरितेषु मामकेषु प्रतिकारान्तरदुर्जयेषु खिन्नः । कवचायितया त्वयैव शार्ङ्गी विजयस्थानमुपाश्रीतो वृषाद्रिम् ॥  
+
+**English Meaning**
+
+O Compassion! Worn down by my sins, which are difficult to overcome by any other remedy, Śārṅgin has taken refuge on Vṛṣādri, the place of victory, with you alone as his protective armor.
+</details>
 </details>
 
 ## ०७१ कळिऱु मुहिल्
@@ -11551,6 +13328,26 @@ kunRu – thirumalai (divine hill)
 We will take up the 72^(nd) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+An elephant, raising its trunk, runs and strikes at a cloud. Then a yāḷi, with a hand that breaks the elephant's gleaming tusks, rushes upon it; the elephant bellows and falls. Having killed it, the beast stands and roars again. Such is Tiruveṅkaṭa, the mountain of Him who once seized the young calf and hurled it away.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+mēl nāḷ - formerly, in the Kṛṣṇa incarnation; kuzha-k-kanru - the young calf-form of Vatsāsura; koṇḍu eṟindān - Kṛṣṇa took it in His hand and hurled it at the wood-apple tree; kunru - the mountain belonging to that Lord; kaḷiṟu - an elephant; ōḍi kai eduttu mugil kutta - runs forward, raises its trunk and strikes a cloud; yāḷi - the fabulous lion-like beast; oḷiṟu maruppu osi kai - with a paw or power that breaks the shining tusks; piḷiṟi vizha konru - kills the elephant so that it bellows and falls; ninru adirum - then stands and resounds with another roar; Tiruveṅkaṭamē - such is Tiruveṅkaṭa.
+
+**Explanatory Commentary**
+
+The cloud, like Tirumāl Himself, removes the heat of those who come beneath it. The rutting elephant, however, forgets that its trunk is naturally suited to salute and worship the Lord and instead runs to strike the cloud that resembles the cloud-hued Lord. At once the yāḷi, as though unable to endure hostility toward something resembling Him, rushes forward, breaks the elephant's tusks and kills it. It then stands roaring, proclaiming that Veṅkaṭa is a place where the enemies of those who seek refuge are conquered.
+
+The mountain rises into the cloud-region itself. It is therefore a fitting residence for Kṛṣṇa, who killed hostile beings that approached in deceptive animal forms. Nature on the mountain is poetically made to reenact His protective work: what opposes the Lord-like cloud is itself subdued.
+</details>
 </details>
 
 ## ०७२ कुन्ऱॆ नाय
@@ -11695,6 +13492,28 @@ mElai iLam kumarar kOmAn idam – is the place belonging to the head of eternall
 
 We will take up the 73^(rd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+The hill-women of Veṅkaṭa, whose arms are circled with beautiful bangles, climb and play among the lovely bamboo growing on the mountain. By moving it they seem to overcome the obstruction and release the moon, so that it shines victorious. Veṅkaṭa is the abode of the Lord of the eternally youthful celestials above.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+mēlai iḷam-kumarar - the nityasūris of the supreme realm, eternally between youth and fresh adolescence; kōmān - their sovereign Lord; iḍam - His permanent residence; kunru onrināy - the mountain on which they dwell or which stands uniquely; kōl-vaḷai-k-kai kuṟa- magaḷir - mountain women whose hands bear beautiful rounded bangles; senru viḷaiyāḍum tīṅ-kazhai - the lovely bamboo among which they go and play; pōy venru - by moving or overcoming the obstruction; viḷaṅgu madi - the shining moon; kōḷ viḍukkum - is released from seizure or impediment; Veṅkaṭamē - that place is Veṅkaṭa.
+
+**Explanatory Commentary**
+
+Several playful pictures are possible. When the moon is seized by Rāhu, the mountain-women may be imagined as striking Rāhu with the bamboo they use in play, freeing the moon and restoring its light. Or, while the women climb and sway the bamboo, its high tip reaches Rāhu and 'defeats' him, so that the moon emerges bright.
+
+Another image is that the moon, moving through the sky, comes so close to the high mountain that the dense bamboo thickets obstruct its path. The women, seeing it caught, push the bamboo aside and clear a way for it. Or the moon itself enters the grove to illuminate the women's play, dispelling darkness, but then cannot find a path onward until they move the bamboo and release it.
+
+Every reading emphasizes the impossible height of Veṅkaṭa: what belongs to the lunar sphere is treated as though it moves among the mountain's plants and people. The Lord whose permanent celestial abode is above has made this earthly mountain equally His own.
 </details>
 </details>
 
@@ -11847,6 +13666,30 @@ nA thannAl uLLa nalam – the benefit of having mouth
 
 We will move on to the 74^(th) pAsuram.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+The good our tongue can gain is simply this: to speak only of the sounding feet of Him who, as the lover of the pot-dance, stands permanently on north-facing Veṅkaṭa - He who guides the sun's chariot, yoked with seven, around left and right.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+nā tannāl uḷḷa nalam - the true good obtainable through our tongue; ēzh pūṇḍa iravi-t-tēr - the chariot of the sun yoked with seven horses; iḍam-valam ōṭṭi - driving it around on either side, or in its circumambulation; vaḍa-muga Veṅkaṭattu mannum - dwelling firmly at Veṅkaṭa, the northern boundary or north-facing holy place; kuḍam nayanda kūttan āy ninrān - He who delighted in the dance with pots and stood as Kṛṣṇa the dancer; kurai- kazhalē kūruvadē - the only good is to speak of His resonant ankleted feet.
+
+**Explanatory Commentary**
+
+Purāṇic cosmology says that the sun's one-wheeled chariot is yoked in a special way: the horses are on one side of the yoke while the side nearer Meru is connected by a wind-rope with Dhruva as support. Hence 'left and right' need not mean that horses are literally tied on both sides. It can modify 'driving': the chariot circles around Meru, traversing either side in its ordained course.
+
+The 'seven' horses are interpreted in the Viṣṇu Purāṇa as the seven Vedic metres - Gāyatrī, Bṛhatī, Uṣṇik, Jagatī, Triṣṭubh, Anuṣṭubh and Paṅkti. Some say that one horse is contemplated in seven metrical aspects. The word for 'driver' may be a substantive, 'He who drives.' It may also suggest that the sun himself comes daily to Veṅkaṭa, worships the Lord, receives His command and only then continues his journey.
+
+Kṛṣṇa's pot-dance provides a charming parallel to the sevenfold solar image. Traditional descriptions speak of Him balancing seven pots - three upon the head, one upon each shoulder and two in the hands. The Lord who can dance while controlling seven pots is well suited to be the cosmic charioteer of the sevenfold solar team. He is also Pārthasārathi, the unsurpassed master of chariot-driving.
+
+Veṅkaṭa is called 'north-facing' because it is the northern boundary of classical Tamil country; alternatively, as the Lord of Śrīraṅgam faces south, the Veṅkaṭa Lord may be poetically said to face north. In either case the image suggests that the arcā form stands to protect all regions. Therefore the highest use of the tongue is not merely solar praise but praise of the Lord who is the inner ruler of the sun and who stands openly on Veṅkaṭa.
 </details>
 </details>
 
@@ -12010,6 +13853,28 @@ nalamE validhu kol – it appears that this affection is very strong
 We will take up the 75^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Which is stronger - fear, or love? The cruel demoness came to feed poison and fell dead, stretched and rolling upon the ground. Yet Yaśodā approached the child who had drunk that fierce breast, lifted Him away from the corpse, and placed her own breast at His mouth to feed Him. Surely love alone is stronger.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+nañju ūṭṭu van-pēy - the cruel demoness Pūtanā who intended to feed poison; nilamē puraṇḍu pōy vīzha - fell dead upon the earth and lay sprawling there; salamē tān - she had acted through deceit; vem-koṅgai uṇḍānai - the child who drank the fierce, poisoned breast; mīṭṭu - Yaśodā took Him away from the corpse; āycci - the cowherdess Yaśodā; ūṭṭuvān - in order to nurse Him; sārndu - approaching closely; tan koṅgai vāy vaittāḷ - she put her own breast to His coral-like mouth; nalamē validu kol - it appears that love and goodness are stronger than everything else.
+
+**Explanatory Commentary**
+
+Pūtanā deliberately placed her poisoned breast in Kṛṣṇa's mouth intending to kill Him. Kṛṣṇa behaved like an infant drinking milk, but in fact drank out her very life until her enormous body crashed upon the earth. Yaśodā saw her little child still lying upon that terrifying corpse. Without stopping to fear what might happen to herself, regarding only His welfare, she rushed near despite others who might have restrained her, lifted Him and nursed Him from her own breast.
+
+That is a quality worthy of wonder. If one asks whether fear or love is stronger, this scene proves love stronger. Even in ordinary life, people overcome fear when driven by intense passion; how much more in a mother's vātsalya! When the choice seems to be between one's own life and love for one's child, Yaśodā's love outweighs life itself.
+
+The Āḻvār's instruction is therefore universal: whatever else may be lost, cultivate love for the Lord. Among all qualities and practices, loving attachment to Him is supreme.
+</details>
 </details>
 
 ## ०७५ शार्न्दहडु तेय्
@@ -12154,6 +14019,26 @@ veRpu – mountain
 
 We will take up the 76^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+The splendid moon moves so close that the underside of its body rubs against the broad tips of Veṅkaṭa's peaks. A furious tiger comes near and stares at the beautiful hare marked upon the moon, unable to seize it. That Tirumalai is the fragrant hill of the Cowherd, where wild vēṅgai trees perfume the pasture-land.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+sārndu - coming close; taḍāviya kōṭṭucci-vāy - at the broad tips of the mountain peaks; agaḍu tēyppa - so that the underside or belly is rubbed; ūrndu iyaṅgum vaṇ-madi - the extraordinary moon moving slowly along; oṇ-muyalai - the beautiful hare-like mark in the moon; sina-vēṅgai - an angry tiger; sērndu pārkkum - approaches and keeps looking at it; Tirumalaiyē - that mountain is Tiruveṅkaṭa; āyan - Kṛṣṇa the cowherd; punam-vēṅgai nāṟum poruppu - the hill scented by wild vēṅgai trees where He tended the cows.
+
+**Explanatory Commentary**
+
+Veṅkaṭa rises so high into the moon's path that, as the moon travels, its very belly seems to scrape against the sharp summit. The tiger on the mountain sees the hare-mark traditionally associated with the moon and, treating it like an ordinary hare, tries to seize it. Unable to reach it, the tiger can only stand glaring in frustration and anger.
+
+This extraordinary Veṅkaṭa resembles Govardhana, the hill where Kṛṣṇa, while grazing the cattle, sought out fragrant shade among the dense forest trees. It may even be understood as surpassing Govardhana in height and glory. The natural scenes of Veṅkaṭa continually remind the Āḻvār of the cowherd Lord's earlier mountain-play.
 </details>
 </details>
 
@@ -12324,6 +14209,26 @@ ahkAvE – won’t they shrink? (implies that they will run away)
 We will take up the 77^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+You need not stand amid mountains, bathe repeatedly in cold waters, or remain surrounded by five fires. If, with true flowers, you worship with folded hands the Lord who has lovingly made Vehkā His home, then the terrible karmas, recognizing His greatness, will surely shrink and depart.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+poruppu iḍaiyē ninrum - standing amid harsh mountain places; punal kuḷittum - bathing repeatedly, including the three ritual baths of the day; aindu neruppu iḍaiyē niṟkavum - standing in the middle of four fires with the sun overhead as the fifth; nīr vēṇḍā - you need not do these austerities; viruppu uḍaiya Vehkāvē sērndānai - the Lord who has chosen the beloved divya-deśa Tiruvehkā; mey-malar tūy - offering genuine, scripturally proper flowers; kai tozhudāl - if one worships with joined hands; tī-vinaigaḷ - evil karmas; āyndu - recognizing or experiencing His supremacy; aḵḵāvē - will they not diminish and disappear?
+
+**Explanatory Commentary**
+
+Why undertake severe austerities - enduring cold, heat and wind on mountains, observing thrice-daily immersion, standing in cold water in winter, in rain during the rainy season, and in summer between four fires while the sun beats down as the fifth? The Lord has made Himself present in arcā form in divya-deśas loved even by the nityasūris.
+
+Go to one such place, Tiruvehkā. Even if the mind is not yet capable of uninterrupted contemplation, one can offer pure flowers and bow. Then, as the saints say, sins already committed and those waiting to arise become like dust in fire. The accessibility of the arcā form renders self-torment unnecessary as an independent means; humble worship of Him is both easier and more fruitful.
+</details>
 </details>
 
 ## ०७७ आय्न्द वरुमऱैयोन्
@@ -12468,6 +14373,26 @@ Arndha araN – faultless means
 
 We will take up the 78^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+The Four-faced One, master of the rare Vedas whose meanings have been carefully examined, held upon his excellent lap a blessed little child. That child counted, 'three and seven,' with His foot, indicating the ten flower-like heads of the sword-bearing rākṣasa. The full-blown lotus of that foot is our impregnable fortress.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+āynda aru-maṟaiyōn - Brahmā, master of the difficult Vedas whose meanings are carefully investigated; Nānmugattōn nal-kuṟaṅgil - on the excellent lap of the four-faced Brahmā; vāynda kuzhavi āy - appearing as a fortunate child, with divine knowledge and powers intact; vāḷ arakkan - the sword-bearing rākṣasa Rāvaṇa; ēynda muḍi-p-pōdu - his ten fitting, flower-like heads; mūnru ēzhu enru eṇṇinān - the Lord counted them as 'three and seven,' making ten, with His foot; ārnda aḍi-p-pōdu - His full, blossomed lotus-foot; naṅgaṭku araṇ - is our complete fortress and refuge.
+
+**Explanatory Commentary**
+
+The same episode was discussed at length in the commentary on the First Tiruvandādi, pāsuram 45. The Lord appeared as a small child seated on Brahmā's lap and, when Rāvaṇa came and bowed, indicated and counted the rākṣasa's heads with His foot. One reason He could enact such a revelation in Brahmā's presence is that Brahmā had thoroughly studied the difficult Vedas and was therefore fit to recognize the divine significance.
+
+The phrase 'fitting flower-like heads' can also be read as 'crowns fitted with appropriate flowers.' Whatever the precise poetic image, the point is that the little foot which playfully counted the heads that would later be struck down is itself the fortress that protects us from every danger.
 </details>
 </details>
 
@@ -12626,6 +14551,28 @@ Odhu – recite his divine names.
 
 We will move on to the 79^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+The wielder of the discus in His right hand, the mighty One who destroyed the life and strength of Mura, is always our fortress. Once He has become our refuge, do not ask in fear, 'What path remains? What state will I reach? What birth may come?' Instead, understand the wondrous Lord Himself as the means and keep reciting that saving truth.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+āzhi-valavan - He who bears the discus in His right hand; Muran nāḷ-valam suzhinda moymban - the mighty Kṛṣṇa who destroyed the lifespan and strength of Mura; enrum namakku araṇ ām - at all times, even when we fall into sin, He is the independent protector of us who possess no other means; saraṇ ām ēl - once He has become the refuge; gati ēdu? nilai ēdu? piṟappu ēdu? - do not anxiously ask what destination, state or future birth may remain; ennādē - without such fear; māyanaiyē ōrttu - discerning the wondrous Lord Himself; gati ōdu - know and recite Him as the saving means.
+
+**Explanatory Commentary**
+
+He is always present with discus in hand and is always ready to protect. Did He not go to rescue Indra and the captive princesses oppressed by Narakāsura and destroy Mura, Naraka and their forces? Once one has taken such a Lord as refuge, one should not lose confidence and begin searching again for another independent means.
+
+This does not mean that one can simply do nothing at all and expect salvation without surrender. The statement concerns those who are akiñcana, recognizing their inability to accomplish liberation by their own independent spiritual effort, and who have actually performed prapatti. For such people the Lord can protect without requiring the long and difficult bhakti-yoga as an additional means. Therefore, after surrendering to Him and making Him one's refuge, one must not install some other practice as a second saving means, as though His protection were inadequate.
+
+Instead one should remain free of anxiety, maintain mahā-viśvāsa, and remember that He alone is the upāya. The traditional instruction is that the Dvaya-mantra should be recited always together with contemplation of its meaning. Such remembrance and service are not rival means added after prapatti; they are the natural life of the surrendered soul.
 </details>
 </details>
 
@@ -12786,6 +14733,28 @@ pErkkalAm – one can get rid of
 We will move on to the 80^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+For those whose minds have become discriminating, who restrain the five senses, examine how they should be used and redirect them into His service, all the many births can be removed. Let them remain steadily absorbed in Māl alone - He whose fragrant dark tulasī covers Him, whose body is like a swelling ocean, and whose broad chest is filled with rows of necklaces.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+kārtta virai-ār naṟum-tuzhāy - the dark, specially fragrant sacred tulasī; vīṅgu ōda mēni - His divine body like a swelling, surging ocean; nirai-āram mārbanaiyē - Him whose chest bears rows upon rows of necklaces; ninru - remaining firm and uninterrupted; ōrtta manattar āy - having a mind capable of meditation and discrimination; aindu aḍakki - restraining the five senses so that they do not wander after worldly objects; ārāyndu - examining their proper employment; pērttāl - turning them toward the Lord's service; piṟappu ēzhum pērkkal ām - one can remove all births and attain liberation.
+
+**Explanatory Commentary**
+
+If a person possesses the qualifications for bhakti-yoga, he may proceed through that discipline. 'Redirecting' the senses means not merely suppressing them but using them in their true function as instruments of service: 'O tongue, praise Keśava; O pair of hands, worship Acyuta; O two ears, listen to His stories.' Tamil hymns similarly call each organ to the Lord - let the mouth speak His overflowing fame and the hands offer fitting flowers.
+
+The description 'dark and fragrant' points especially to Kṛṣṇa-tulasī, while 'fragrant tulasī' more generally indicates the plant's natural perfume and the state in which it is freshly offered. Since the following phrase speaks of the Lord's chest covered in rows of necklaces, the intention may be to recall the tradition that cool tulasī adorns not only His chest but His shoulders, crown and feet - His entire divine body.
+
+Thus disciplined meditation does not turn away from the senses as though they were evil in themselves. It restrains their independent wandering and redirects sight, hearing, speech, touch and action into śeṣa-vṛtti, the service proper to one who belongs to Him. For one capable of sustained bhakti, this can bring the long succession of births to an end.
+</details>
 </details>
 
 ## ०८० निन्ऱॆदियाय निरैमणित्तेर्
@@ -12945,6 +14914,28 @@ muyalum – will attempt
 
 We will move on to the 81^(st) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Bāṇa stood as an enemy with his jewel-filled chariot; through Śiva's favor he had a thousand arms joined to him. The Lord cut them away in one continuous assault, conquered the hosts and shone victorious. Our mind of itself strives to draw near only the red feet of that Lord who reclines on the serpent and bears the vast, sharp, resounding discus.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+ninru edir āya - Bāṇa, standing as a devotee of Śiva, came to oppose Kṛṣṇa; nirai-maṇi-t- tēr Vāṇan - Bāṇāsura with his great chariot set with rows of jewels; onriya īr-aiññūru tōḷ - the thousand arms that had become attached to him by Śiva's favor; uḍan tuṇiya - the Lord cut them off in rapid succession at one time; venru - conquering Bāṇa's armies and the forces including Śiva who came to his aid; ilaṅgum - shining victorious; ār-paḍu vān-nēmi - the great, sharp and resounding divine discus; aravaṇaiyān - the Lord whose bed is Ādiśeṣa; sē-aḍikkē nēr-paḍuvān - in order to come straight near His red feet alone; neñju tān muyalum - the mind itself begins to strive.
+
+**Explanatory Commentary**
+
+When the mind truly knows the Lord as supreme over all deities and as the One who disciplines opposition, it naturally strives to reach Him alone. Bāṇa's thousand arms had been granted and protected through Śiva's favor; yet when that favor led him to stand in direct opposition to Kṛṣṇa, those very arms were lost. Association with another deity, when turned into rivalry against the Supreme, becomes the cause of humiliation rather than safety.
+
+The verse says that a thousand arms were cut, although the narrative often says that four were left. Since only four remained, speaking roundly of 'a thousand' being severed is natural. One may alternatively speculate that Bāṇa had one thousand and four in all and lost a full thousand, leaving four. The numerical detail is secondary to the theological warning.
+
+Both the bhakti-yogin and the prapanna should remain free from a relation to other deities that compromises exclusive dependence on Nārāyaṇa. Once the heart sees the Lord's supremacy and protective power, it does not require external compulsion: it runs by itself toward the red lotus-feet of the serpent-reclining discus-bearer.
 </details>
 </details>
 
@@ -13113,6 +15104,28 @@ OrAdhu niRpadhu en kolO – why is keeping quiet without thinking?
 We will move on to the 82^(nd) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+O my mind! Even though He is difficult to hold in thought, establish yourself firmly and speak of Him. For when once you begin to think of the Lord, He stands within the heart and does not depart. Why then should awareness stand apart without making Him its object?
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+en neñjamē - O my mind; neñjāl ninaippu ariyan ēlum - even though the Lord is not easily brought under control by meditation; nilai peṟṟu - gain steadiness; pēsāy - speak and sing of Him; ninaikkum kāl - when one begins meditation, or even thinks of Him once; neñjattu pērādu niṟkum perumāṉai - the Supreme Lord who then stands in the heart without moving away; uṇarvu ōrādu niṟpadu en kol - why should consciousness or meditation fail to take Him as its object and remain turned elsewhere?
+
+**Explanatory Commentary**
+
+He may initially be difficult to meditate upon. The Gītā therefore gives a graded instruction: if one cannot at once maintain direct meditation, one should engage in actions devoted to Him. Hymning, praising, hearing and speaking about Him belong to such preparatory divine activity. By entering steadfastly into praise, the mind gradually becomes capable of meditation. Once He has taken His stand in the heart, if we then leave Him and turn elsewhere, that is our own failure. Verbal praise is therefore a genuine aid to bhakti.
+
+Another interpretation connects the verse to the preceding declaration that the mind itself strives toward Him. Seeing the Lord's immeasurable greatness, the Āḻvār then feels, 'What have we really understood? Our knowledge is not even a hoof-print compared with the ocean.' He again commands his mind to remain fixed on the Lord. Yet the mind still trembles before the task, and the second half laments that instability.
+
+A practical reading results: when the mind will not remain steady in yoga, pass the time by speaking about Him; when it becomes steady, continue thinking of Him. If uṇarvu means meditation, ōrādu means 'not making Him its object.' In some texts a word for cognition can denote the organ that cognizes, so uṇarvu could even stand for the mind. Or, since the self is by nature consciousness and possesses knowledge as an attribute, the word may refer to the conscious self itself. A fuller discussion belongs with the expression elsewhere, 'the awareness that looks only upon the one Lord of the lotus-Lady.'
+</details>
 </details>
 
 ## ०८२ उणरिलुणर्वरियनुळ्ळम् पुहुन्दु,
@@ -13271,6 +15284,28 @@ kANdum – will be able to see?
 
 Let us take up the 83^(rd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+When one tries to know Him through the scriptures, He is difficult to comprehend. Even when He has entered the heart and is joined to us there, He is difficult to see - this is the truth. Then how shall we now draw near and behold the Sovereign who wears cool tulasī clusters joined together, heavy with honey and humming bees?
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+uṇaril uṇarvu ariyan - when one seeks to know Him by śāstra and reasoning, He is difficult to grasp; uḷḷam pugundu puṇarilum - even when He enters the heart and remains united there; kāṇbu ariyan - He is difficult to see; uṇmai - this is true; iṇar aṇaiya - flower- clusters joined to one another; koṅgu aṇaindu vaṇḍu aṟaiyum - filled with honey around which bees hum; taṇ-tuzhāy kōmānai - the Lord who wears cool sacred tulasī; eṅgu aṇaindu kāṇḍum ini - in what way, then, shall we approach close enough to see Him?
+
+**Explanatory Commentary**
+
+Mind and Veda both reach a limit before Him. Out of grace He Himself enters us with His divine form and stands within, making knowledge possible; even so, actual vision remains difficult. Yet desire does not disappear. The bees sit drinking the honey in His tulasī garland, humming and moving the clusters as they wander. Seeing that image in mind, the devotee
+
+longs: 'When will we come near enough to behold Him so?' But if inward vision is itself difficult, how much more difficult is it to approach Him outwardly and see Him with the physical eyes? This is an application of the kaimutika-nyāya: if the lesser or nearer thing is impossible, the still greater is certainly more so.
+
+Therefore acts such as seeing, approaching and direct worship are not easily accomplished merely by our own power. Verbal praise, available even before full yogic vision, is especially fitting. The phrase 'flower-clusters coming into contact' can also be joined with 'approach': may we come so close that the flower-clusters upon His divine body press against our own limbs. The question 'where/how shall we do this?' intensifies the inference that such intimacy cannot be produced by our independent effort.
 </details>
 </details>
 
@@ -13436,6 +15471,28 @@ uLLaththin uLLE uLan – is dwelling firmly inside my heart (not knowing other p
 Let us take up the 84^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+People may say, 'From now on that sweet Lord is elusive and wondrous'; after His visible incarnation has passed He may indeed be difficult to see. Yet the Lord of the broad feet who, by His clever dwarf-disguise, took the earth and strode beyond heaven - that sweet One is now and forever present inside the heart.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+kaḷḷattāl - through the deceptive or clever form of Vāmana, asking for 'three feet' without revealing the cosmic expansion to come; maṇ koṇḍu - receiving the earth He had requested; viṇ kaḍanda - growing beyond the upper worlds; paiṅ-kazhalān - the Lord of broad, beautiful feet; avan ini māyan ena uraippar ēlum - people may say that, after the manifest incarnation, He has become hidden and elusive; ini avan kāṇbu ariyan ēlum - He may now be hard to see with the eyes; ini avan uḷḷattin uḷḷē uḷan - nevertheless He remains within the heart.
+
+**Explanatory Commentary**
+
+One should not say that He is absolutely impossible to see. In the vibhava incarnations He has been openly visible. In the Trivikrama incarnation He took a vast form that spread everywhere and could be seen by all. But when a particular visible manifestation is withdrawn, that same accessibility is no longer available in the same way.
+
+Kṛṣṇa was extraordinarily easy for the gopīs to see and touch while He lived among them. After He left for Mathurā, however, He became 'the elusive one' whom they could no longer physically see. Yet He never once left their hearts. Kṛṣṇa Himself explained this when they later met Him at Syamantapañcaka during the solar eclipse at Kurukṣetra. Physical separation does not equal inward absence.
+
+Thus the stable truth is His presence in the heart. There He remains 'sweet' even when the eyes cannot recover the former outward manifestation. The devotee should therefore hold firmly to the inner presence rather than despair over the disappearance of a historical form.
+</details>
 </details>
 
 ## ०८४ उळनाय नान्
@@ -13588,6 +15645,56 @@ kavi ugappar – they will merely praise him through hymns and feel happy.
 
 We will take up the 85^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Even those who discern the One who is the inner meaning of the four Vedas and realize Him as present within their own hearts through yoga - whoever truly sees that wondrous Lord, the gracious One with long lotus-eyes, will delight in poetry and hymns of praise.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+uḷan āya - He who exists as the indwelling ruler of all; nāl-maṟaiyin uṭporuḷai - the supreme inner meaning and highest object of the four Vedas; uḷḷattu uḷan āga tērndu uṇarvar ēlum - even if yogins discern and realize Him as the indwelling manifestation in their hearts; uḷan āya - He who is the ever-present, established means of welfare; vaṇ- tāmarai neḍum-kaṇ - generous, long eyes shaped like lotus petals; māyavanai - the wondrous Lord; yāvarē kaṇḍār - whoever has truly had vision of Him; kavi ugappar - such people will delight in hymnic poetry.
+
+**Explanatory Commentary**
+
+The Lord is the inner controller of all beings. Therefore Vedic passages that outwardly speak of Agni, Vāyu and other deities ultimately refer, at their deepest level, to the Supreme One dwelling within those deities. He is also puruṣārtha itself, the final object to be attained. The Veda's true 'meaning' is thus He who is spoken of and He who is sought.
+
+He dwells inwardly in all as antaryāmin and manifests in the heart for contemplation. Yet even to see Him there requires His grace. He looks continuously with His long eyes upon those who love Him, but because He is wondrous He does not submit to easy visual capture. The Upaniṣads describe the golden Person within the sun and His lotus-like eyes; they also say that the Ṛc and Sāman are His aspects and that those who sing to stringed instruments ultimately sing Him. Yogins who have seen even such inward forms do not therefore abandon hymns; they cherish praise all the more.
+
+The pāsuram should not be interpreted as insulting all claimed seers: 'Everyone who says he has seen Him is lying - who has ever seen Him?' That is not the intent. To imagine that one has exhausted His total nature would certainly be mistaken, but partial vision according to one's capacity is possible, and at times He grants direct appearance. The interrogative 'whoever' must be read carefully: all who truly receive such vision delight in praising Him because experience makes speech about Him more, not less, necessary.
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+य एष हिरण्मयः पुरुषो दृश्यते हिरण्यश्मश्रुः  
+
+**English Meaning**
+
+The golden Person is seen, with a golden beard.
+
+**Quotation 2 — Original**
+
+यथा कप्यासं पुण्डरीकमेवमक्षिणी  
+
+**English Meaning**
+
+His two eyes are like lotuses blossomed by the sun.
+
+**Quotation 3 — Original**
+
+तस्यऋक् सामचगष्णौ, यइमेवीणायां धनसनयो गायन्ति, एनमेव त गायन्ति  
+
+**English Meaning**
+
+The Ṛk and Sāman belong to Him; those who sing here sing of Him alone. [Several Vedic words are damaged in the transcription.]
 </details>
 </details>
 
@@ -13750,6 +15857,40 @@ pinnaikkAy ERu uyirai attAn ezhil poliyumE – will it mean that the beauty of e
 We will move on to the 86^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Let all the people of the earth join together, their ears filled with hearing of Him, their eyes fixed upon His excellent feet, their hands joined, and their mouths composing poems. Let them praise and describe Him. Even then the splendor of Kṛṣṇa, who for Nappinnai destroyed the lives and strength of the bulls, will only shine forth the more; it will never be exhausted by speech.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+puviyinār - all the people on earth; seviyin ār kēḷviyar āy - with their ears full of scriptural hearing and stories concerning the Lord; kaṇ ār kazhal pōy - their eyes going to and resting upon His quality-filled divine feet; kai punaindu - joining their hands in reverence; kaviyinār - becoming poets; sērndār - all gathering together; pōṟṟi uraikka - performing maṅgalāśāsana and speaking praise; Pinnai-k-kāy - for the sake of Nappinnai; ēṟu uyir aṭṭān - Kṛṣṇa who subdued the bulls and destroyed their hostile life-force; ezhil - His beauty and radiance; poliyumē - will only increase and shine yet more, never being contained.
+
+**Explanatory Commentary**
+
+Imagine every living being in the Brahmāṇḍa hearing the Lord's greatness well through the Veda, receiving divine sight like Arjuna and beholding His universal form, bowing before His feet from every direction as Arjuna did, receiving abundant grace, and then gathering to compose poetry. Even such an assembly could not fully state the reality of a single deed such as the subduing of the seven bulls.
+
+The more they speak, the more new excellences of that one act become visible. Nor can the beauty of the divine form He displayed while performing it ever be completely described. Thus one must not think that because perfect meditation is difficult, perfect verbal description is easy. Speech too meets infinity.
+
+The phrase can alternatively be read interrogatively: 'Would His beauty ever be fully brought to expression by their speech?' The answer is no. The grammatical form translated 'having gone' is an elliptical participle: the eyes are imagined as having gone and remained at His feet.
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+नम: पुरस्तादथ पृष्ठतस्ते  
+
+**English Meaning**
+
+Homage to You from the front, and homage from behind.
+</details>
 </details>
 
 ## ०८६ ऎऴिल् कॊण्ड
@@ -13902,6 +16043,30 @@ nedumAl niRam pOla kalandhu kAttum – it will aptly display the divine complexi
 We will take up the 87^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+A water-filled cloud spreads a beautiful lightning-banner over itself, takes up swift motion as its work, roars by its own power and appears in brilliant splendor. When it fills the black rainy sky, that cloud can show something resembling the hue of the immensely loving Lord - but only a resemblance.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+ezhil koṇḍa min-k-koḍi eduttu - raising over itself lightning of exceptional radiance like a banner; vēgat tozhil koṇḍu - taking swift motion as its activity; tān muzhaṅgi - thundering loudly of itself; tōnrum ezhil koṇḍa nīr-mēgam - the splendid water-bearing cloud that appears in this way; kār-vānam kalandu - spreading throughout the dark rainy-season sky; anna neḍu-Māl niṟam pōla - like the hue of the great Māl described in the preceding pāsuram, especially Kṛṣṇa in His passion for Nappinnai; kāṭṭum - it can only display an approximation.
+
+**Explanatory Commentary**
+
+To compare Kṛṣṇa's beauty as He eagerly subdued the seven bulls for Nappinnai with an ordinary dark cloud would be inadequate. The cloud must be imagined in its fullest magnificence: brilliant lightning spreading everywhere like a banner; tremendous speed; thunder produced not merely by collision with another cloud but seemingly from its own depths; a body heavy with abundant water; and its presence extending across the entire dark monsoon sky. Only then does it begin to serve as a simile for Kṛṣṇa, whose own light spread forth, who rushed to the contest, who seemed to multiply into forms suited to the seven bulls and who displayed a majestic roar and power.
+
+Even then the cloud shows only something like His color. It does not reproduce the color completely, and it cannot begin to reproduce His other auspicious qualities. The lightning can correspond to all the reddish lotus-like limbs and features shining upon His dark body.
+
+The black sky itself contributes to the image. A cloud by itself cannot fully suggest His hue; when spread over the dark heavens it acquires the depth needed for the comparison. The wording deliberately reverses the ordinary hierarchy of simile and object: rather than saying 'the Lord is like the cloud,' the cloud is said to show something like the Lord's color, because superiority belongs only to Him.
+
+Earlier teachers construe the syntax in more than one way. One reading treats the rainy sky as the field in which the water-cloud with lightning and thunder appears and resembles the Lord. Another takes 'rainy sky' itself as the total spectacle of cloud, lightning and thunder corresponding to Him. The word 'such' refers especially to the extraordinary state described in the preceding pāsuram - His expansion and exertion for Nappinnai - not merely to the cloud just named.
+</details>
 </details>
 
 ## ०८७ कलन्दु मणियिमैक्कूम्
@@ -14045,6 +16210,28 @@ andhi vAn adhu kAttum – sky, in evening time, shows.
 
 We will move on to the 88^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+O Kṛṣṇa! Your body, naturally blossoming like an emerald and radiant with auspicious excellence, wears cool tulasī clusters in which bees hum. When the red Kaustubha gem joins it and flashes, the evening sky makes us think of that divine body.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+Kaṇṇā! - O Kṛṣṇa; malarndu maradagamē kāṭṭum - Your body, spreading its natural radiance, resembles a blossoming emerald; nalam tigazhum - shining with auspicious qualities; kondin-vāy vaṇḍu aṟaiyum taṇ-tuzhāy kōmān - O Lord with cool tulasī clusters filled with humming bees; maṇi kalandu imaikkum nin mēni - Your body in which the Kaustubha gem joins and flashes; anti-vān adu kāṭṭum - the sky at twilight provides a faint visual suggestion of it.
+
+**Explanatory Commentary**
+
+The Kaustubha is here understood as a jewel casting red, padmarāga-like light. Because that red brilliance lies upon the dark-green or blue body, the appearance resembles the preceding image of lightning upon a dark cloud, and it also resembles the mingled colors of the evening sky.
+
+Without the red gem, His body naturally - and through the fresh tulasī mixed with dark bees - appears like a living, blossoming emerald. With the Kaustubha's crimson light it becomes like sunset. Thus a second kind of cloud-simile complements the first.
+
+Some take 'flashing' as an adjective of 'Kṛṣṇa,' but syntactically it fits the body adorned by the gem more naturally. On that construction 'shows' joins with the body's auspicious radiance. Another analysis reads: 'O Kṛṣṇa with the shining gem! The emerald shows Your body; the evening sky shows You, the Lord whose excellence shines.' That requires treating a third-person form as a near vocative. If a reading equivalent to 'O Lord!' is available, it removes the difficulty. The verse is not concerned to settle one grammatical arrangement at the expense of the visual experience: emerald green, red jewel, cool tulasī and humming bees all combine into a beauty for which evening itself is only a reminder.
 </details>
 </details>
 
@@ -14195,6 +16382,34 @@ An alternative meaning for *adhu nanRu idhu thIdhu enRy aiyappadAdhE* has been g
 
 We will take up the 89^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Do not remain doubtful after discerning, 'That prescribed way is favorable; this contrary conduct is harmful.' With great faith worship the beautiful golden feet of the Lord whose chest bears cool tulasī in which honey rests - feet that stand as the common refuge of Brahmā, Rudra and ourselves. Then all karmas, having already been rendered powerless at the moment of surrender, will finally fall away completely.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+adu nanru, idu tīdu enru - discerning that what śāstra enjoins and what is favorable to Him is good, while what opposes it is harmful; aiyappaḍādē - without doubt about His protection, with mahā-viśvāsa; madu ninra taṇ-tuzhāy mārban - the Lord whose chest bears cool tulasī in which honey has settled; podu ninra - standing equally available as refuge to Brahmā, Rudra, the powerless soul and all others; pon-am-kazhalē tozhumin - perform surrender to His beautiful golden feet alone; muzhu vinaigaḷ - all karmas, both merit and demerit and all that obstructs the goal; munnam muḍindu - having already lost their binding power at the time of prapatti; kazhalum - they depart completely when the body is finally left.
+
+**Explanatory Commentary**
+
+One should not flatten the first line into 'Do not doubt whether each thing is good or bad,' because the text explicitly distinguishes 'that' and 'this,' one as good and one as evil. A natural meaning is: know that reaching the Lord's feet alone is good and everything that turns away from them is harmful. The doubt to be removed is not a vague intellectual uncertainty but uncertainty about whether Tirumāl truly protects.
+
+Some interpret the line as: do not doubt whether bhakti alone is good and prapatti somehow fails to qualify as a means. More generally, clarify that the Lord's feet alone are the highest good; worldly sovereignty and isolated self-enjoyment are inferior. Do not even wonder whether the positions of Brahmā or Rudra might be permanent. The tulasī-bearing Lord's feet are both prāpya, what is to be attained, and prāpaka, the saving means. They are common and accessible to Brahmā, Rudra, us, even to asuras. Those feet are real gold; all other supposed wealth is ordinary metal and earth.
+
+The prapatti interpretation is especially coherent because the pāsuram implicitly contains the limbs of surrender. 'That is good' indicates ānukūlya-saṅkalpa, the resolve to do what pleases Him; 'this is harmful' indicates prātikūlya-varjana, rejection of what opposes Him. 'Do not doubt' states mahā-viśvāsa, great confidence. His feet standing as a refuge common even to powerless people indicates kārpaṇya, awareness of one's inability. His lordship and natural relation to us imply that He Himself comes forward to protect. Thus the other constituents of surrender are also contained by implication.
+
+'Worship the feet alone' means: grasp those protecting feet themselves as the upāya. The Lord is the eternally established means, the siddhopāya; when we perform the act of surrender, we are not manufacturing a new power but formally entrusting our burden to Him and accepting Him in the place occupied by a performed means. Think: 'He has accepted my burden.' At the same time, those very feet are the upeya, the delightful goal to be enjoyed and served. The one object is both means and end.
+
+'All karmas' includes not only sins that obstruct the operation of an upāya but also karmas that obstruct attainment of the final goal. It includes merit as well as sin when either binds the soul to saṃsāra. Even within prārabdha, whatever portion is not required for the remaining life of the prapanna is deprived of force, just as accumulated sañcita karma is removed.
+
+The word 'beforehand' is important. A practitioner of bhakti-yoga awaits the completion of that long discipline and the final remembrance; karmic exhaustion is correspondingly delayed. For the one who has truly performed prapatti, the saving act is complete at once. The remaining karma waits only until the ordained end of the present body. When the soul departs and its relation to those who were dear or hostile in this life is finally severed, the residual karmas fall away and no longer accompany it.
 </details>
 </details>
 
@@ -14356,6 +16571,30 @@ We could rearrange the verse in this way – *mudindha pozhudhil thInguzhal vAy 
 We will take up the 90^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+When the mountain hunters have reached the stage at which their vigorous occupations are finished, they sow fine millet in the furrows where wild boars, digging for roots, have ploughed the soil. Even bamboo that had been cut down rises again and grows until it seems to split the sky. Such is Veṅkaṭa, the mountain of Him who once set the sweet flute to His lips.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+mēl oru nāḷ - formerly, in Kṛṣṇa's incarnation; tīm-kuzhal vāy vaittān - He placed the sweet flute at His divine lips and played; silambu - His mountain; muḍinda pozhudil - when the active period of the hunters' lives has come to an end, or when they find an available season; kuṟavāṇar - the mountain hunters; ēnam paḍindu uzhu - where boars have descended and dug the ground while seeking roots, effectively ploughing it; sāl - the loosened furrows; paim-tiṉaigaḷ vitta - they sow excellent millet seeds; taḍindu ezhunda vēyṅ-kazhai - bamboo which had been cut or had its roots severed yet springs up again; pōy viṇ tiṟakkum - grows so high that it seems to open the sky; Veṅkaṭamē - such is Veṅkaṭa.
+
+**Explanatory Commentary**
+
+Near Govardhana, Kṛṣṇa's flute brought gopīs, cows, animals, trees, creepers, Gandharvas and all beings under His spell. At the end of the Gītā He taught that before life ends one should take refuge in Him. The same saving teaching is now embodied in the arcā form at Veṅkaṭa; therefore this mountain belongs to that flute-playing Kṛṣṇa.
+
+'Muḍinda time' may mean old age. Hunters who spent their youth in strong activities such as hunting can no longer perform them when age advances, so they turn to sowing millet. They lack the strength to prepare the earth themselves, but wild boars searching for edible roots have dug everywhere. Their rooting has loosened the soil as effectively as repeated ploughing, making it ready for seed. The boars also sever and knock down bamboo roots, so the hunters assume that bamboo will not grow there again and sow their grain.
+
+Yet the fertility of Tirumalai is such that even the cut bamboo rises again and grows to the sky. Another reading takes 'when the time is finished' simply as the season when hunters, occupied by many other tasks, finally get an opportunity to sow, taking advantage of the boars' accidental cultivation.
+
+There is a further devotional fancy. Even when hunters and boars act for their own benefit and damage the bamboo, it cannot truly be destroyed because it belongs to Veṅkaṭa. The Lord of Veṅkaṭa is the flute-player, and the flute itself is born from the bamboo family and has touched His divine body. Therefore harm to its kin comes to an end. So too, those who are connected with people who have taken refuge in the Lord receive protection; hostile outsiders cannot finally overcome what has acquired relation to Him.
+</details>
 </details>
 
 ## ०९० शिलम्बुम् शॆऱिकऴलुम्
@@ -14513,6 +16752,26 @@ en kol – how big is it! \[it appears that it is only small\]
 
 We will move on to the 91^(st) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+One red divine foot, bathed by the celestial Gaṅgā, rose beyond the cosmic sphere while its anklet and close-fitting heroic ornament sounded above. His shoulders spread and resounded through all eight directions as though even that space were insufficient. If so, what could the mere earth have been for the other foot with which the tulasī-adorned Māl measured it?
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+viṇ-āṟu alambiya sē-aḍi - the red divine foot washed by the celestial Gaṅgā; silambum seṟi-kazhalum senru isaippa - its anklet and close-fitting heroic leg-ornament ascending and sounding; aṇḍam pōy - passing beyond the Brahmāṇḍa; iḍam pōdādu - as though even that space were not enough; pulambiya tōḷ eṇ-disaiyum sūzha - His expansive, resounding shoulders extending through and surrounding all eight directions; vaṇ-tuzhāy Māl - Tirumāl wearing beautiful tulasī; aḷanda maṇ - the earth measured by the other foot; en kol - what could it possibly amount to in comparison?
+
+**Explanatory Commentary**
+
+The syntax must be arranged according to sense. Trivikrama measured the earth with one foot and the upper worlds with the other. Look at the foot that rose upward: it grew until it pierced the cosmic shell, water from beyond poured through and became the celestial Gaṅgā, and even the cosmic sphere appeared insufficient. His shoulders, expanding with the same immeasurable body, crowded the eight directions.
+
+If one divine foot needed such limitless space, how could the comparatively small earth have been enough room for the matching other foot? The question itself magnifies the wonder of the world-measuring form. The reader may recall Poigai Āḻvār's earlier pāsuram beginning, 'placing one foot to the measure of the earth'; this verse develops the same astonishment through the scale of the upward stride.
 </details>
 </details>
 
@@ -14714,6 +16973,30 @@ kattuNdu irundhAn – remained tied (instead of trying a way to get out of it)
 We will move on to the 92^(nd) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+He ate the earth, and He drank the demoness's breast, yet was still unsatisfied. Then He swallowed butter. The cowherdess, angered by this, tied Him with a rope made of many knots. The Supreme Lord Himself accepted the binding around His stomach and stayed still - that insatiable Child with the wondrous belly!
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+vayiṟṟinōḍu āṟṟā magan - the child who, possessing that divine stomach, could never remain satisfied; maṇ uṇḍum - though He had swallowed the entire earth at dissolution; pēycci mulai uṇḍum - though He had drunk the poisoned breast of Pūtanā; āṟṟādāy - still not becoming satisfied; veṇṇey vizhuṅga - He swallowed the butter that had been painfully
+
+churned and gathered; vegundu āycci - the cowherdess Yaśodā became angry; kaṇṇi-k- kayiṟṟināl kaṭṭa - when she tied Him with a rope formed by joining many knotted pieces; tān kaṭṭuṇḍu - He Himself, without ceasing to be the Supreme Lord, accepted the binding; irundān - and remained without moving.
+
+**Explanatory Commentary**
+
+One might suppose that an enormous stomach naturally requires enormous food. Yet when the Lord became a tiny infant with an apparently tiny belly, the same insatiable wonder remained: He swallowed the whole world and still appeared hungry. Though Yaśodā's milk should have been enough for any child, He eagerly drank Pūtanā's milk as well. Even that did not suffice, so He stole and consumed the butter throughout the cowherd settlement.
+
+Yaśodā became angry and tried to bind Him. No single rope was long enough to go around His belly, and she had to join many pieces; hence the rope was full of knots. During the attempt to bind Him, and later when He broke the twin trees, flashes of His divine lordship were still present. Yet in between He allowed Himself to be tied and remained motionless like an ordinary naughty child. At that moment His saulabhya and sauśīlya, qualities seemingly opposite to transcendent supremacy, shone in extraordinary fullness.
+
+Why did He cry when bound? The Āḻvār playfully answers: because He is the child who cannot be content where His stomach is concerned. 'If they restrain me like this, how can I continue filling it?' Thus, just as His divine foot proved large enough to contain and measure all things, His tiny child's belly is also an incomprehensible locus into which everything can enter.
+</details>
 </details>
 
 ## ०९२ महनॊरुवऱ् कल्लाद
@@ -14869,6 +17152,44 @@ ninai – think of
 
 We will take up the 93^(rd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+O my mind, meditate with completeness upon the feet of Kṛṣṇa: the wondrous Lord of the great divine body who is by nature no man's karmically born son, yet freely becomes a son; He cut off the arms of Bāṇa, who had imprisoned Aniruddha, the beloved son of His own son.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+oruvar-kku magan allāda - He who is not compelled to be the son of anyone; mā-mēni - possessing a great, transcendent, non-material divine body; māyan - the wondrous Lord; magan ām avan - who nevertheless appears as another's son through His own will; magan tan kādal maganai - Aniruddha, the beloved son of His son Pradyumna; siṟai seynda Vāṇan - Bāṇāsura who imprisoned him; tōḷ seṟṟān - Kṛṣṇa who cut off Bāṇa's arms; kazhalē - His divine feet alone; niṟai seydu - taking them as complete and sufficient; en neñjē, ninai - O my mind, meditate upon them.
+
+**Explanatory Commentary**
+
+Because the preceding verse called Him 'a son' and showed Him bound by His mother, one must not think that He is therefore a karmically limited child incapable of releasing our bonds. He has no karma that forces Him to become anyone's son. He possesses an aprākṛta, transcendent divine body, and yet, as scripture says, He makes His own creatures into His fathers and mothers and takes birth among them.
+
+He is born by His own resolve. Consequently He may manifest in any lineage or species according to His will, without the loss of His knowledge, power or divine nature. Even in an incarnation His body remains the 'great body,' a fit and auspicious object of meditation.
+
+Through this divine wonder He could be Devakī's son and at the same time cause Himself to be known and loved as Yaśodā's son. In the ultimate sense He is not a karmically generated son of either.
+
+There can therefore be no doubt that He can free us from bondage. Not only did He, while taking the role of a son, remove the bonds and troubles of His earthly father; He later released His own grandson Aniruddha from Bāṇa's prison. In doing so He humiliated even the forces led by Rudra who came to aid Bāṇa, cut off the thousand arms Bāṇa had received through Rudra's grace, and finally brought Rudra himself to seek terms from Him. He is the sovereign of all gods.
+
+When one remembers that such a Lord became voluntarily subject to a devotee's love and freely allowed Himself to be tied, one's own bondage loosens. The tradition therefore marvels at 'Mukunda bound by those two [mortar-ropes/parents],' for the One who accepted a bond out of love is precisely the One who destroys the bonds of saṃsāra.
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+बद्धंतदाभ्यवयतां मुकुन्दम्  
+
+**English Meaning**
+
+Mukunda was bound ... [The quotation is an isolated and uncertain fragment.]
 </details>
 </details>
 
@@ -15046,6 +17367,26 @@ uLLaththu vai – keep him inside.
 
 We will move on to the 94^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Who in this world can clearly understand, by thought alone, the mystery of Tirumāl - He who grew vast as Trivikrama, yet at the roaring cosmic flood gathered all worlds within Himself and, as a unique parentless infant, slept softly upon the banyan leaf so as not to disturb the worlds within? O my heart, carefully bring that Lord and keep Him within your experience.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+nīṇḍa Tirumāl - Tirumāl who grew vast as Trivikrama; kanaittu ulavu veḷḷattu - in the roaring, spreading waters of dissolution; ōr piḷḷai āy - becoming an incomparable infant with no human mother or father; anaittu ulagamum uḷ oḍukki - containing every world within His divine stomach; āl-mēl - upon the banyan leaf; meḷḷat tuyinrānai - sleeping gently so that the worlds swallowed within Him would not be disturbed; ninaithtu ulagil teḷivār ār? - who in this material world can think through and fully understand Him? neñjē - O my heart; uyttu - bring Him carefully, without disturbing that gently sleeping form; uḷḷattē vai - keep Him inside the heart in continual experience.
+
+**Explanatory Commentary**
+
+As Vāmana He first appeared tiny and then grew until He claimed all worlds as His own. At dissolution He performed the reverse wonder: becoming a minute infant whom no ordinary person would imagine capable of anything cosmic, He contained all worlds within Himself and protected them. He reduced His apparent form without allowing the world's own forms to be destroyed. Who can fully comprehend the nature and qualities involved in such acts?
+
+The Āḻvār therefore turns to his own mind: 'At least you become clear and help me. Keep thinking of Him.' The phrase 'bring Him' continues the tender imagination of the sleeping child. Bring Him gently, as though one must not wake or jostle the infant who carries the universe within, and establish that form permanently in inward experience.
 </details>
 </details>
 
@@ -15297,6 +17638,42 @@ The sequence in which the pAsuram should be considered is: *pugundhu uyththu vai
 We will move on to the 95^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+I lit the radiant lamp called concentrated realization, brought Him into its light, sought Him alone and caught Him in my net. Then the wondrous Lord entered my heart so as never to perish or depart: gently He first stood, then sat, and finally reclined there forever.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+uyttu - bringing the gently sleeping Lord into the field of awareness; uṇarvu ennum oḷi-koḷ viḷakku - the shining lamp called realization or meditation having the form of direct vision; ēṟṟi vaittu - lighting and establishing it, as the preceding Āḻvārs had lit their lamps; avanai nāḍi - seeking Him alone as the object to be attained; valaippaḍuttēn - I caught Him in my net; māyan - the wondrous Lord; en neñjattu - within my heart; ponrāmai pugundu - entering so as never to perish or leave; mettenavē ninrān - gently He first stood; irundān - then sat; kiḍandān - and finally reclined there, no longer going away.
+
+**Explanatory Commentary**
+
+One may wonder why Peyāḻvār now orders his mind to make an effort. Among the first three Āḻvārs, Poigai Āḻvār lit the cosmic lamp with the world as lamp, ocean as ghee and sun as flame; Bhūtattāḻvār lit the inner lamp with love as the lamp, longing as ghee and the melting mind as wick. Peyāḻvār famously began, 'I saw Śrī; I saw the golden body,' seemingly through the Lord's causeless grace without such prior effort. This verse shows that he too can describe his realization through the metaphor of lighting a lamp.
+
+The Lord brings about progressive stages of knowledge corresponding to the love and spiritual maturation of His creatures. The Āḻvār therefore says: I lit the lamp of knowledge of Him, saw Him, and by continued attention caused Him first to stand, then to sit, then finally to recline permanently within me. Each posture suggests increasing intimacy and permanence.
+
+There is another beautiful construction. Vaittavanai may be taken as one word: 'the One who Himself placed the lamp.' Through some merit from former births unknown even to me - or more fundamentally through His own uncaused compassion - the wondrous Lord Himself lit within me the radiant lamp called realization. Seeing what He had done, I sought Him again, brought Him near and caught Him in my net. Therefore He entered permanently and reclined in my heart.
+
+This 'lamp of awareness' is not static. It grows brighter day by day and will reach its complete expansion only in mokṣa. The present vision is already real, but liberation is the full flowering of the light.
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+हृदयेनोद्वहन्हरिम्  
+
+**English Meaning**
+
+Bearing Hari in his heart.
+</details>
 </details>
 
 ## ०९५ पुहुन्दिलङ्गु मन्दि
@@ -15455,6 +17832,40 @@ vandhiththu vAyAra vAzhththu – bow the head and praise him fully.
 We will take up the 96^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+At the entering of twilight He shone forth as the Lion, emerging from the pillar, and tore apart the body of Hiraṇya who had despised Him; with His nails He shredded it so that blood and limbs scattered everywhere. O my heart, bow to and perform maṅgalāśāsana only to the divine feet of that Tirumāl.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+pugundu - having already pervaded everywhere so that His devotee's statement would be true; anti-p-pozhudattu ilaṅgum - when twilight arrived, shining forth from the pillar; ari āy - becoming Narasiṃha; ariyāy igazhnda Iraṇiyanadu āgam - the chest/body of Hiraṇyakaśipu who, as an enemy, continually despised Him; sugirndu - scratching, plucking and tearing with His nails; eṅgum sinda piḷanda - rending him so that blood and pieces scattered in all directions; Tirumāl tiruvaḍiyē - the feet of the Lord of Śrī alone; en neñjamē, vandittu vāzhthu - O my heart, bow and bless them with loving maṅgalāśāsana.
+
+**Explanatory Commentary**
+
+When Hiraṇya raged at his son for saying, 'He is everywhere,' the Lord made the devotee's statement true. He was already present everywhere and, at the proper twilight, burst out of the pillar in the lion-man form. Prahlāda did not even have to ask for Hiraṇya's destruction. The Lord Himself took the initiative and tore apart the persecutor.
+
+If the Supreme Lord thus comes forward on His own to protect devotees, why should the surrendered soul keep asking Him anxiously for its own safety? Our proper activity toward Him is maṅgalāśāsana - lovingly wishing and proclaiming His welfare and glory - while He assumes responsibility for protecting us in the fitting way. A prapanna need not repeatedly petition for a protection already entrusted to Him.
+
+One should recall Śrī Vedānta Deśika's verse beginning, 'For the protection of the devotee, the child of the dānava...' Another interpretation joins 'entering and shining' with twilight itself: because Hiraṇya's boon prevented his death by day or by night, twilight 'entered and shone' as the exact interval in which his destruction became possible. The title Tirumāl also reminds us that the will and compassion of Śrī are inseparable from the Narasiṃha manifestation.
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+भक्तस्य दानवशिशोः परिपालनाय ..  
+
+**English Meaning**
+
+For the protection of the young asura who was His devotee ...
+</details>
 </details>
 
 ## ०९६ वाऴ् त्तिय
@@ -15611,6 +18022,28 @@ thazhumbu AmE – (those divine feet) have got scarred.
 We will take up the 97^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+The celestial nityasūris praise Him with their mouths and repeatedly lower their jewel- studded crowns to bow. Would not such constant contact produce calluses upon those feet? For the feet of the Bridegroom of the maiden dwelling upon the radiant, deep-rooted lotus are themselves flowers of the softest lotus.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+kēzhtha aḍi tāmaraimalar-mēl maṅgai - the youthful Goddess who dwells upon the radiant lotus whose base is rooted in deep water; maṇāḷan - her divine Bridegroom; aḍi tāmara-yām alar - His feet are themselves lotus-flowers; vāṉōr - the nityasūris; vāzhthiya vāyar āy - with mouths continually uttering praise; maṇi-maguḍam tāzhthi - lowering their gem-studded crowns until they touch Him; vaṇaṅga - bowing again and again; tazhumbu āmē - would not the tender feet develop marks or calluses from such contact?
+
+**Explanatory Commentary**
+
+Śrī herself dwells eternally upon a red lotus that grows luminous from deep water, yet she is even softer and more delicate than that lotus. What then can be said of the softness of the divine body of the Lord suited to be her beloved?
+
+His feet are beautiful lotus-blossoms of extreme tenderness. They appear as though they might wilt merely from being praised by the mouths of the nityasūris. If those same celestial devotees repeatedly bow so that their hard, jeweled crowns touch the feet, how could marks not arise? The Āḻvār affectionately imagines even worship itself as capable of hurting such softness.
+
+This makes the Narasiṃha episode still more astonishing. A Lord with feet and body so delicate forgot His own softness, took the lion-form and tore apart the hard body of Hiraṇya for the sake of His dependent. Who could measure His partiality toward those who seek Him? If Hiraṇya failed to bow to the One whom the nityasūris endlessly worship, the loss is Hiraṇya's, not the Lord's. Our task is to follow the path shown by those eternal servants and bow with the same loving devotion.
+</details>
 </details>
 
 ## ०९७ अलरॆडुत्त वुन्दिया
@@ -15758,6 +18191,26 @@ With that amazing entity…..
 
 We will take up the 98^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+He bears from His navel the lotus He caused to arise; His great divine body is like a radiant blossom, and He is the Lord of wondrous power. Can Indra of flower-like hue, Brahmā seated on the great lotus, Rudra of long matted locks, or any such deities comprehend even the smallest fraction of Him?
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+alar edutta undiyān - He whose navel brings forth and bears the lotus; āṅgu ezhil āya malar edutta mā-mēni - He whose splendid great body is comparable to a radiant flower; māyan - the wondrous Lord; alar edutta vaṇṇattān - Indra, understood here by context as possessing a certain flower-like color; mā-malarān - Brahmā who dwells in the great lotus; vār-saḍaiyān - Rudra with long matted hair; enru ivargaṭku - for such beings; imai - even a very little; eṇṇattān āmō - can He become an object fully grasped by their thought?
+
+**Explanatory Commentary**
+
+The radiant flower used as a comparison for the Lord's body may be taken as the dark kāyā blossom, fitting His celebrated complexion. The expression 'one of the hue associated with a flower' is identified with Indra because of the sequence and context; a traditional explanation associates him with a particular floral color.
+
+The particle in the line is merely metrical. Imai means 'even slightly, even for an instant or tiny measure.' The final verbal expression has the force 'can they investigate and comprehend?' The point is emphatic: Brahmā, Rudra and Indra are themselves cosmic deities of enormous knowledge and power, but in relation to the Supreme Lord they cannot measure even the smallest portion of His nature.
 </details>
 </details>
 
@@ -15918,6 +18371,28 @@ naman sUzh naragaththu naNugAmal kAppAn – he will protect us from entering hel
 We will take up the 99^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+The Lord who tore open the mouth of the horse-demon Keśin will take us under His protection and keep us from ever approaching the hells governed by Yama - Yama whose domain extends beneath the snow-wrapped mountain, the vast heavens and the all-pervading wind, shining everywhere without obstruction.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+turagattai vāy piḷandān - Kṛṣṇa who thrust His hand into the mouth of Keśin, the horse- demon, and split it open; toṭṭu - beginning to take charge of us, or having seized the horse with His hand; imam sūzh malaiyum - the Himalaya wrapped in snow; iru visumbum - the vast sky or heavenly regions; kāṟṟum - the wind and intermediate space; amam aṟa sūzhndu viḷaṅgi tōnrum - pervading and manifesting without disease, hindrance or deficiency; Naman sūzh naragattu - the hell-realms over which Yama has jurisdiction; nammai naṇugāmal kāppān - He will protect us, His servants, so that we never approach them.
+
+**Explanatory Commentary**
+
+The references to mountain, sky and wind may indicate the wide reach of Yama's authority over embodied beings wherever they live; yet the Lord can keep His dependents from Yama's hells. Even if we cannot easily attain direct experience of the Lord of the nityasūris, whom even the gods fail to comprehend, remembering one protecting deed such as the killing of Keśin is enough to establish confidence in His power to save.
+
+Another interpretation takes the first two lines as adjectives of the horse-demon: a horse whose bulk rivaled the Himalaya, whose height seemed to challenge the sky and whose speed surpassed the wind. On this reading the Lord split a being of impossible scale, making His effortless protection still more striking. The phrase about surrounding may then mean 'overwhelming, afflicting or eclipsing' those comparisons, while 'shining completely' indicates Keśin's terrifying prominence.
+
+The final toṭṭu may also mean simply 'touching or seizing with His hand' - Kṛṣṇa killed Keśin without a weapon, merely by inserting and expanding His arm. Either reading supports the same conclusion: the One who can destroy such danger by touch can certainly prevent His servants from falling under Yama's punitive jurisdiction.
+</details>
 </details>
 
 ## ०९९ तॊट्ट पडैयॆट्टुम्
@@ -16071,6 +18546,76 @@ thAL mudhalE nangatkuch chArvu – divine feet alone are our refuge
 
 We will move on to the last pAsuram of this thiruvandhAdhi, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Each of the eight weapons He has taken in His hands is unconquered; such is His victory. He is the Lord of Aṭṭabuyakaram. Long ago, when the powerful crocodile hid in the pool, He aimed precisely and cast the discus so that it died. The root of those divine feet alone is the refuge for us, burdened though we are with great sin.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+toṭṭa paḍai eṭṭum - the eight weapons held in His divine hands; tōlāda - not one of them ever suffers defeat; venriyān - He is ever victorious; Aṭṭabuyakarattān - the Lord enshrined at Aṣṭabhuja/Aṭṭabuyakaram, the place of the eight arms; aññānru - on that former day; kuṭṭattu - in the pond; kōḷ mudalai - the powerful crocodile; tuñja - so that it might die; kuṟittu eṟinda - He aimed at its hidden position and cast; cakkarattān - the bearer of the divine discus; tāḷ-mudalē - the very base/root of His feet; naṅgaṭku cārvu - is the place of refuge for us, great sinners though we are.
+
+**Explanatory Commentary**
+
+A warrior may lose one weapon and still win by another. In the case of the eight-armed Lord, however, every one of the weapons is independently victorious at all times. Śrī Vedānta Deśika especially associates this Lord with the rescue of Gajendra. The opening of his hymn says in substance: 'O You who hurried to protect Gajendra! Drawn away by sense-objects as
+
+he was by crocodiles, I take refuge in the eight-armed Lord whose knowledge, compassion and power are limitless.' The closing verse marvels that the urgency to save one who surrendered seemed to double His arms: 'with arms doubled by haste to protect the refugee.'
+
+The familiar five weapons are discus, conch, bow, mace and sword. A lotus is also counted as a weapon in certain ritual enumerations of divine powers. Tirumaṅgai Āḻvār's description supplies the remaining arrow and shield, giving eight in all. Other Sanskrit descriptions similarly enumerate discus, arrow, sword, protective gesture or shield, conch, bow and Kaumodakī. The present 'eight weapons' therefore refers to those especially manifested in this form, not to an absolute limit: the Ṣoḍaśāyudha-stotra and incarnations such as Balarāma and Paraśurāma show that the Lord possesses many more divine weapons as circumstances require.
+
+The divya-deśa itself is named after Him: Aṭṭabuyakaram, the abode of the Eight-Armed One. Deśika addresses Him as 'Lord of Aṣṭabhuja.' The Tamil karam can mean house or abode, making the place-name 'the abode of the eight arms'; it may also be connected with action, 'He who acts through eight arms.'
+
+In the Gajendra episode the crocodile was beneath the water, but the discus did not need visual uncertainty resolved. The Lord precisely marked its hidden location and sent the weapon so that the crocodile 'slept,' that is, died. Some lexicographers note that 'sleep' can poetically mean death. A protector who is victorious even without weapons, as against Keśin and Hiraṇya, becomes still more reassuring when He stands visibly with eight invincible weapons. Therefore His feet are our sure refuge.
+
+**Sanskrit Quotations Preserved from the Source**
+
+The original quotations and their transliterations are supplied here alongside the preserved English commentary. Where the transcript is damaged or quotes only a fragment, uncertainty is identified rather than silently repaired.
+
+**Quotation 1 — Original**
+
+गजेन्द्ररक्षा त्वरितं भवन्तं ग्राहैरिवाहं विषयैर्विकृष्टः । अपारविज्ञानदयानुभावमाप्त सदामष्टभुजं प्रपद्ये ॥  
+
+**English Meaning**
+
+I surrender to the Eight-Armed One whose immeasurable knowledge and compassion are manifest: as You hastened to protect Gajendra, so I, dragged away by sense-objects as by crocodiles, take refuge in You.
+
+**Quotation 2 — Original**
+
+शरणागतसंत्राण त्वराद्विगुण बाहुना  
+
+**English Meaning**
+
+His arms doubled through haste to protect those who had surrendered.
+
+**Quotation 3 — Original**
+
+आबिभ्राणोरथाङ्गं शरमसिमभयं शंखचापौ सखेटौ हस्तेः कौमोदकीमपि  
+
+**English Meaning**
+
+He bears the discus, arrow, sword, protective gesture, conch, bow, shield, and Kaumodakī mace.
+
+**Quotation 4 — Original**
+
+शोडशायुध  
+
+**English Meaning**
+
+The hymn of sixteen weapons.
+
+**Quotation 5 — Original**
+
+अष्टभुजास्पतेश  
+
+**English Meaning**
+
+O Lord of Aṣṭabhuja!
 </details>
 </details>
 
@@ -16879,6 +19424,52 @@ See nampiLLai‘s vyAkyAnam.
 - *kaRangiya chakkarak kaiyavanukku* – kaRangugai – spinning; one who is having the divine disc in his hands, which is always spinning due to the eagerness to destroy the enemies; not only he is a saviour, his entourage is also eager to protect. Whoever he has in his hands, will be eager to protect. Even SrI pAnchajanyAzhwAn (divine conch) prays to emperumAn “When a hurdle comes about, please blow me and eliminate the hurdle”.
 - *en piRangu irum kUndhal* – My daughter has nicely rounded and length hair. Also explained as her having very lengthy hair. irumai – greatness; here the greatness is due to the length. piRangudhal – abundance. kUndhal – hair. aimbAl, kUndhal, kuzhal are all synonyms for hair. One who defeats the opponent with her hair, has lost her pride. pIdu – greatness. She lost the greatness which she brings about to him as said in SrI rAmAyaNam AraNya kANdam 37.18 “*yasyasA janakAthmajA – apramEyam hi thaththEja:*” (One cannot measure the greatness of the one who is married to the daughter of SrI janaka).
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 6 Sol.)</summary>
+
+**3. English Translation of the Pāsuram**
+
+Śrī is our refuge always. She is embraced of His own accord by the discus-bearing Nārāyaṇa whose mountain-like chest gives life to garlands of cool tulasī. She shines like lightning abiding in a sky filled with dark raincloud; her generous, long eyes are lotuses, and she dwells upon the lotus in which honey rests. That Great Goddess is our eternal refuge.
+
+**4. English Translation of the Commentary**
+
+**Word-by-word Gloss**
+
+cakkarattān - Nārāyaṇa who bears the divine discus; taṇ-tuzhāy tār vāzh - upon whose body the garlands of cool tulasī themselves gain life and flourishing fragrance; varai- mārban - He of the mountain-like chest; tān muyaṅgum - by whom she is spontaneously embraced and held in union; kār-ārnda vāṉ amarum min - like lightning that abides steadily in a sky or cloud-mass filled with darkness; imaikkum - flashing and revealing itself; vaṇ-tāmarai neḍum-kaṇ - she whose generous, long eyes resemble lotus petals; tēn amarum pū-mēl - she who dwells upon the honey-filled lotus; Tiru - the Great Goddess Śrī; namakku enrum cārvu - for us who know the truth, she is refuge at all times.
+
+**Explanatory Commentary**
+
+Poigai Āḻvār began the First Tiruvandādi with the feet of the Lord who bears the blazing discus and ended by commanding the mind to keep the wondrous Lord wearing cool tulasī within. The present conclusion recalls that entire teaching through the phrase, 'the discus- bearer whose mountain-like chest is alive with cool tulasī garlands.' It also gathers up the Second Tiruvandādi, whose closing likewise spoke of the Lord adorned with exceptional tulasī. Thus the three Tiruvandādis are internally linked.
+
+'Śrī is refuge always.' One should remember Periyavāccān Piḷḷai's golden saying: 'In danger, the Lord of all is our protector; even in that danger and at all times, our invariable support is Periya Pirāṭṭi.' The word 'always' is appropriate because she functions as puruṣakāra, compassionate mediatrix; as inseparably connected with the upāya, the saving Lord; and as upeya, part of the divine couple whom the liberated soul eternally serves and enjoys.
+
+'Whom He embraces.' She declares, 'I will not be separated even for an instant,' and dwells eternally on His chest. He, for His part, continually embraces her so that she will never be imagined as departing and because His own glory shines through union with her. The image therefore expresses equal and mutual love, not a one-sided attachment.
+
+Some explain the image as lightning in the sky containing a cloud: kār is the cloud and vāṉ the surrounding sky. The padavurai has deliberately rendered it more directly in line with the Vedic image: the Goddess united with His body is 'like a streak of lightning established in the midst of a dark-blue raincloud.' One can also imagine the luminous lightning spreading beyond the cloud into the surrounding sky while still belonging to the cloud's radiance. These are poetic refinements of the same inseparable union.
+
+Vaṇ-tāmarai. The word vaṇ can indicate not merely beauty but Śrī's extraordinary generosity. The Śrī-sūkta praises her as lotus-petalled and long-eyed. The word refuge is deliberately predicated of Śrī herself. If the verse merely said that 'the chest in which Śrī dwells is the refuge,' some might wrongly isolate the Lord from her and treat Him alone as refuge. Instead the text states explicitly that the Śrī whom He embraces is refuge. Dharma- śāstra itself teaches special honor toward the mother, even beyond the father. More deeply, one cannot properly approach the Lord without the compassionate mediation of the Mother; therefore she stands before, during and after the act of refuge.
+
+The reference to the discus recalls the preceding pāsuram: the same discus was aimed so that the crocodile died. Thus He is the upāya, the saving power. The cool tulasī and mountain-like chest show Him as upeya, supremely delightful to experience; by contact with His divine body the tulasī itself seems to flourish and acquire new fragrance. The image of Śrī as lightning upon His cloud-dark form points to her puruṣakāra, making Him accessible through compassion.
+
+Her generous long lotus-eyes also show her own saving function. The word vaṇ, 'bountiful,' makes this explicit. A celebrated verse attributed in this tradition to Bhaṭṭar explains the generosity of Śrī: she may grant sovereignty, the imperishable state or even the supreme abode to someone who merely bears an añjali, and yet afterward she is ashamed, thinking, 'I have done nothing worthy for him.' The poet asks her: what kind of generosity is this, that even after granting everything you are embarrassed that the gift was too small?
+
+'The Śrī upon the honey-filled flower' reveals her as upeya, an object of eternal delight and service. The honey and lotus are themselves images of sweetness. One may also hear a second relation: she who sits upon the honeyed lotus shines upon the Lord's chest, and the Lord Himself is the honeyed flower of enjoyment. In either reading the words convey bhogyatva, the quality of being supremely enjoyable.
+
+The final image also explains the opening pāsuram. There the Āḻvār exclaimed, 'I saw Śrī; I saw the golden body.' Though the Lord is naturally cloud-dark, the golden radiance of Śrī upon His chest made His form shine golden. Here, 'she flashes like lightning abiding in the clouded sky' makes explicit the visual theology underlying that first vision.
+
+Śrī stands in relation to the Lord much as Praṇava stands before and pervades Vedic teaching. Therefore the prabandham began with Tiru - 'I saw Śrī; I saw the golden body' - and ends again with Tiru, 'Śrī whom the mountain-chested Lord embraces is our refuge.' The beginning and conclusion enclose the whole work in the inseparability of the divine couple.
+
+In this way Peyāḻvār, beginning from the vision of the united Goddess and Lord, has clarified all the following themes: the Lord Himself is both remedy and fruit; the incomparable beauty of His incarnations; the auspicious splendor of Kṛṣṇa's divine body; the worldly excellence that can accrue even through singing His names; the subtle knowledge that is the higher fruit of those blessings; the disciplines by which one seeks to know the One who is difficult to know; His lordship and parental tenderness; the special excellence of the incarnations; the wonder of the arcā manifestations; and the need above all to see, sing and rejoice in Him.
+
+He has further taught that the One manifest both within and without is the supreme object to be attained; that He is accessible, beneficent to devas and asuras alike, and supremely compassionate; that He manifests many colors; that He is the cause and protector even of Brahmā and the other gods; that He stands on Tiruveṅkaṭa in a form worshipped even by animals; that moon, sun and all cosmic powers serve Him; that seekers of liberation are to meditate upon Him; that He removes the dangers of those who take refuge; that though unborn He freely takes birth; that at dissolution He assumes the astonishing form of the great infant; that Brahmā, Rudra, Indra and others bow before Him; that with or without weapons He protects His dependents; and finally that, together with Śrī who is fully worthy of Him, He is both the means and the end for us.
+
+**Sanskrit Śloka Cited in the Commentary on Pāsuram 100 (Tamil-script Transcript)**
+
+**English Translation**
+
+She distributes worldly sovereignty, the imperishable state, or the supreme abode to someone who merely joins his hands in reverence; yet afterward she feels she has done nothing worthy. Tell me, what is this incomparable generosity that still makes You feel ashamed?
 </details>
 </details>
 

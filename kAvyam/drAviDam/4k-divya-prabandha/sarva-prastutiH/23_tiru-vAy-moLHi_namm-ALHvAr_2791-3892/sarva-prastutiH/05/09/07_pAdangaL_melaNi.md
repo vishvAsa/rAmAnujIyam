@@ -258,4 +258,9 @@ When asked “Was this only heard in history?”, parAnguSa nAyaki replies,
 - *nam pirAn* – emperumAn who rescued me who was consumed by the deluge of samsAram and brought me up to this stage.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பாதங்கள் மேலணி பூந்தொழக் கூடுங்கொல் பாவை நல்லீர், ஓதநெடுந்தடத்துள் உயர்தாமரை செங்கழுநீர், மாதர்கள் வாண்முகமும் கண்ணுமேந்தும் திருவல்லவாழ், நாதனிஞ் ஞாலமுண்ட நம்பிரான் தன்னை நாடொறுமே? Verse. O good [women] fair [as] painted dolls! Will it come to pass that, day by day, we worship — placing flowers upon [his] feet as an adornment — the Lord (nātha) of Tiruvallavāḻ, where, in the wave-[filled] long pools, the tall lotus and the red water-lily hold up [blooms like] the radiant faces and eyes of women; our Benefactor who swallowed this world? Commentary. (பாதங்கள்) Since [her friends] do not forbid (niṣedha) her heart's wish (manoratha), she, rejoicing, addresses [them]. The lotus-blooms and red-water-lily blooms grown in the pools vast as the sea are such as to equal the beautiful faces and eyes of women. Will we be able, day by day, ever (nitya), to deck with flowers and worship the feet of him — the Lord (nātha) of Tiruvallavāḻ, who, at the [time of] dissolution (praḷaya), set all the world within his belly and preserved [it], and, not [stopping] at that, was the great Benefactor (upakāraka) to those who resort to him? — so she says.
+</details>
 </details>

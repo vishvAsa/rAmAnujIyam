@@ -1033,4 +1033,13 @@ emperumAn, who is greater than all, is bestowing his mercy in a matchless manner
 सर्वोन्नतुडैन भगवानुडु  साटिलेनि रीतिलो, “भक्तुलारा! ना दिव्य चरणाल क्रिंद चेरंडि, अनन्यसादनुलु मरियु अनन्य प्रयोजनुलै नित्यानंदान्नि पॊंदंडि” अनि ऎंतो कृपनु अनुग्रहिस्तुन्नारु; सुसंपन्नमैन नीटि वनरुलतो अलराडे आळ्वार्तिरुनगरिकि स्वामि अयिन नम्माळ्वर्लु, तानु पाडिन वॆय्यि पाशुरमुललो,  तन कोरिकलन्निटिनी नॆरवेर्चमनि कोरुतू आ तिरुमलवासुडि गुरिंचि ई पदि पासुरमुललो पाडारु; ई पाशुरमुलनु वाटि अर्धालतो सहा अनुसंधानमु चेसिनवारु, “परमव्योम” अने पदान्नि सूचिस्तू अनंतमैन परमपदमुनु पॊंदि परमानंदान्नि अनुभविस्तारु अनि चॆप्पबडिंदि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அடிக்கீழமர்ந்து புகுந்து அடியீர்! வாழ்மினென்றென் றருள்கொடுக்கும் படிக்கேழில்லாப் பெருமானைப் பழனக் குருகூர்ச் சடகோபன் முடிப்பான் சொன்ன ஆயிரத்துத் திருவேங்கடத்துக்கிவை பத்தும் பிடித்தார் பிடித்தார் வீற்றிருந்து பெரிய வானுள் நிலாவுவரே. Verse. “Resting [and] entering beneath [my] feet, O servants, live [in bliss]!” — [so saying,] over and over, [he] gives [his] grace: the Benefactor whose nature [and glory] has no equal (paṭikku-ēḻ illā) — of the thousand that Caṭakōpaṉ of field-[girt] Kurukūr uttered, [that his separation-anguish might] end (muṭippāṉ); these ten upon Tiruveṅkaṭam — those who have grasped [them], those who have grasped [them], enthroned [in glory], shall abide radiant in the great sky [the Sacred Land]! Commentary. (அடிக்கீழமர்ந்து) Those who have resorted to, [and those] who have resorted to those who have resorted to (āśrayitta), this Tiruvāymoḻi — which told the abundance (samṛddhi) [that is] on the sacred hill, so as to reach and win [the end at the feet of] Tiruveṅkaṭamuṭaiyāṉ, [he] of peerless (nirupama) tender love toward those who resort to him (āśrita-vātsalya), who stands [ever] giving the wealth of service (kaiṅkaryasampat) to those who, [being] of sole delight in service (kaiṅkaryaika-rati), have taken refuge (śaraṇa) at his holy feet: [these reciters], anointed (abhiṣikta) in the imperial sovereignty of subordination to the Lord (bhagavac-cheṣatva-sāmrājya) in the Sacred Land, shall be granted to abide, rendering all-service (sarva-śeṣa-vṛtti) at all times — so he says.
+
+ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+B O O K F O U R T E E N · B H A G A VA D -V I ṢA YA M The Seventh Pattu
+</details>
 </details>

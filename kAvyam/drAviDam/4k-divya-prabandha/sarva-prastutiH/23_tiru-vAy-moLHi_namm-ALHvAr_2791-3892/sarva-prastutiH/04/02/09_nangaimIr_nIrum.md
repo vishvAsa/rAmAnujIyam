@@ -289,4 +289,32 @@ For how long is this going on?
 - *en seygEn* – Should I make her complete what she started to tell? Or should I see her sthrIthvam (femininity) and withdraw from calling out?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நங்கைமீர் நீரும் ஓர் பெண் பெற்று நல்கினீர், எங்ஙனே சொல்லுகேன் யான் பெற்ற ஏழையை, சங்கென்னும் சக்கர மென்னும் துழாயென்னும், இங்ஙனே சொல்லும் இராப்பகல் என் செய்கேன் ?. Verse. O ladies, you too have borne and reared a girl [and know a mother's heart]. How shall I tell of the [love-sick] simple girl I have borne? “The conch!” she says; “the discus!” she says; “the tuḷasī!” she says — thus she speaks, night and day. What am I to do? Commentary. (நங்கைமீர்) “O ladies! Your daughters too — any who, longing for the Lord and not obtaining him, became utterly sunk (atyantam avasannā) — are there any who came to such a pass? What, then, has befallen this [girl]?” — Longing to behold that beauty [of the Lord] as he bears the sacred discus and the sacred conch, and longing to obtain, each in its own [proper] state (tat-tad-daśā), the sacred tuḷasī on the feet of him who is possessed of innumerable divine descents — the Fish, the Tortoise, the Boar, and the rest (matsya-kūrma-varāhādy-asaṅkhyeya-divyāvatāra-viśiṣṭa) — possessed of divine sport (divya-krīḍā-viśiṣṭa), and Lord of Śrīvaikuṇṭha (śrī-vaikuṇṭhanātha): beginning to speak [of all this] but unable to say it to the end, she cries out night and day, “the conch!”, “the discus!”, “the tuḷasī!” What am I to do? — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நங்கைமீர் நீரும் ஓர்பெண்பெற்றுநல்கினீர்
+எங்ஙனேசொல்லுகேன் யான்பெற்றஏழையைச்
+சங்கென்னும்சக்கரமென்னும் துழாயென்னும்
+இங்ஙனேசொல்லும் இராப்பகல்என்செய்கேன்?
+
+**IAST transliteration**
+
+naṅkaimīr nīrum ōrpeṇpeṟṟunalkiṉīr
+eṅṅaṉēcollukēṉ yāṉpeṟṟaēḻaiyaic
+caṅkeṉṉumcakkarameṉṉum tuḻāyeṉṉum
+iṅṅaṉēcollum irāppakaleṉceykēṉ?
+
+**Verse translation:** “Ladies, you too have borne daughters and cared for them. How can I describe the helpless daughter whom I bore? She says ‘conch,’ says ‘discus,’ says ‘tulasī’—and repeats these words day and night. What shall I do?”
+
+**Commentary — introductory note:** She begins to say that she wishes to behold his divine weapons, but is overcome before she can complete her words.
+
+**Commentary — detailed explanation:** “Cared for” means brought up and nurtured. “Helpless girl” means one whose mind is restless for something unattainable.
+</details>
 </details>

@@ -380,4 +380,46 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Him who is hard for the eyes to behold, yet exceedingly easy to the [meditating] mind, the Lord of the celestials who shows grace to all souls in the earth-[girt] world — [in] the melody-laden thousand words of Caṭakōpaṉ, king of Kurukai, lord of the Vaḻuti land of melody-laden groves — by these ten of that [thousand], you shall come to be devotees (bhakta); practise them! Commentary. (Kaṇkaḷ) Those able [to recite] this Tiruvāymoḻi concerning the Lord — who, being of the nature to show grace to men and the rest who resort to him (svāśrita) even as he shows grace to the never-wearying immortals, is exceedingly easy to my [meditating] mind, yet hard for my eyes to behold — shall become Vaiṣṇavas. Utter this! — so he says.
+
+Āḻvār tiruvaḍigaḷē śaraṇam — refuge at the sacred feet of the Āḻvār. Tirukkurukaippirāṉ Piḷḷāṉ tiruvaḍigaḷē śaraṇam — refuge at the sacred feet of Tirukkurukaippirāṉ Piḷḷāṉ.
+
+TIRUVĀYMOḺI · THIRD PAT TU · DECADE 7 3.7 — “Payilum cuḍaroḷi mūrti” Through the boundless love born of experiencing the Lord's great quality of utter accessibility, the Āḻvār comes to have as his sole enjoyment the servitude to the devotees (bhāgavata-śeṣatva) that is the very summit of subordination to the Lord (bhagavaccheṣatva-kāṣṭhā); and he declares this servitude to the devotees to be his own goal (prāpya). Whoever loves the Lord — of whatever birth or estate, even the lowest, even one fit for hell — is his master; and he is the servant of the servants of their servants, down an unbroken chain.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கண்கள்காண்டற்கரியனாய்க் கருத்துக்குநன்றுமெளியனாய்*
+மண்கொள்ஞாலத்துயிர்க்கெல்லாம் அருள்செய்யும்வானவரீசனை*
+பண்கொள்சோலைவழுதிநாடன் குருகைக்கோன்சடகோபன்சொல்*
+பண்கொளாயிரத்திப்பத்தால் பத்தராகக்கூடும்பயிலுமினே.
+
+**IAST-style transliteration**
+
+kaṇkaḷkāṇṭaṟkariyaṉāyk karuttukkunaṉṟumeḷiyaṉāy*
+maṇkoḷñālattuyirkkellām aruḷceyyumvāṉavarīcaṉai*
+paṇkoḷcōlaivaḻutināṭaṉ kurukaikkōṉcaṭakōpaṉcol*
+paṇkoḷāyirattippattāl pattarākakkūṭumpayilumiṉē.
+
+**English translation of the pāsuram**
+
+He is difficult for eyes to behold, yet exceedingly easy for the heart to apprehend; the Lord of the immortals extends mercy to every soul in the earthly world. Study these ten of the thousand melodious songs uttered by Caṭakōpaṉ, lord of Kurukūr in the Pāṇḍya land of musical groves, and certainly become his devotees.
+
+**English translation of the commentary — Avatārikā**
+
+Those who study this decade will without fail become faultless devotees. Therefore, learn and practice these verses.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Hard for the eyes to see, very easy for the mind”: he is hard to behold physically but most accessible within the heart; this distinction explains both union and separation. “The lord of the immortals who favors every soul on earth”: his *saulabhya* reaches its fulfillment in the *arcāvatāra*, where he is readily accessible to all those in saṃsāra just as he is to the immortals who never forget him. “Groves of music”: the groves sound with the humming of bees.
+
+*Nanjīyar tiruvaṭikaḷē śaraṇam — The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

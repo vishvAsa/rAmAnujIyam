@@ -228,4 +228,9 @@ See nampiLLai‘s vyAkyAnam.
 - *punam …* – Reaching the greatly enjoyable emperumAn. Due to wearing the garland made of thiruththuzhAy which grew on its own land, he has no match. One who has this thuLasi garland on his shoulder, is hailed as sarvAdhika (the greatest of all). Once during thirumuLaich chARRu (ankurArpaNam which marks the commencement of a major uthsavam), nanjIyar  mercifully recited this pAsuram. Since he had the previous day’s celebration, *kaiyAr chakkaram* (*AzhwAr thirunAL* – sEnai mudhaliyAr puRappAdu to check the streets) fresh in his mind, he mercifully said “To be *‘punamEviya pUndhaN thuzhAy alangal inam Edhum ilAn*‘ is because he was mercifully seen in yesterday’s puRappAdu” \[here nanjIyar sees and enjoys emperumAn through sEnai mudhaliyAr\]. *adaivadhu sollinEn – idhu sOrEl kaNdAy* – is the kriyA (active instruction); also, when asked “what are you saying to not lose?” – here AzhwAr saying “*inam Edhum ilAnai adaivadhu*” can be considered as the kriyA.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மனமே! உன்னை வல்வினையேன் இரந்து கனமே சொல்லினேன் இது சோரேல் கண்டாய் புனமேவிய பூந்தண்துழாயலங்கல் இனமேதுமிலானை யடைவதுமே. Verse. O mind! I of cruel karma have entreated you and spoken [these] weighty [words] — do not let this slip, mark you: [the matter] of reaching him who has no equal at all, [him] of the cool, flowery tuḻasī garland that thrives in the field! Commentary. (மனமே) Do not let him slip, mark you, O heart — [him] who is supremely enjoyable (parama-bhogya) and has none to match him! I remain your servant [begging you] — so he again entreats his heart.
+</details>
 </details>

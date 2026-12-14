@@ -340,4 +340,22 @@ See nampiLLai‘s vyAkyAnam.
 - *Uzhi thORUzhiyE* – She is saying “you are suffering kalpa after kalpa continuously” \[kalpa is a day of brahmA where 1000 four-yuga cycles occur\]. It is also explained as suffering which leads to perishing of the body.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கடலும் மலையும் விசும்பும் துழாயெம்போல், சுடர் கொளிராப்பகல் துஞ்சாயால் தண்வாடாய், அடல்கொள் படையாழி அம்மானைக் காண்பான் நீ, உடலம் நோயுற்றாயோ வூழிதோறூழியே. Verse. O cool breeze! Like me, searching the sea and the mountain and the sky, through the bright nights and days you do not sleep. To behold the Lord who bears the mighty discus-weapon, have not you too — age upon age — fallen sick in your very body? Commentary. (கடலும்) Like me, crying “Where are you, my Lord?”, searching sea and mountain and sky, you do not sleep by night or by day. O cool breeze — because you too longed to behold the Lord's holy discus and his hand and did not obtain the sight, have not you fallen sick in your very body through the whole expanse of time (kāla-tattva)? — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O cool wind! Like us, you range through sea, mountain and sky. Throughout the blazing nights and days you do not sleep. Seeking to behold the Lord who holds the mighty discus as a weapon, have you been afflicted by a bodily wasting disease through age after age?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Seeing the moving wind, she asks whether, like herself, it has suffered through longing to see Kṛṣṇa's hand and divine discus.
+
+**Vyākhyāna:** “Sea, mountain and sky”: You search in the ocean, in the mountains and in heaven, leaving no place unvisited, and wander unable to live apart from the Lord, just as we do. “Blazing night and day”: because of the anguish of separation, both night and day feel like molten fire; alternatively, the expression refers to night and day as governed by moon and sun. “You do not sleep”: there is no rest for you. “The Lord of the battle-ready discus”: His divine discus, when He took it up on the battlefield of the Bhārata war, was enough to make the entire enemy host bite the dust. Have you taken on a sickness that extends through long ages and ends only with the body, because you long to see that Supreme Lord?
+</details>
 </details>

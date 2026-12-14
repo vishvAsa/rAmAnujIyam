@@ -269,4 +269,9 @@ See nampiLLai‘s vyAkyAnam.
 - *yAvarkkum* … – Even for the greatest of the greats, there is no stronger refuge than those divine feet. All saviours other than emperumAn, will drown along with the bound soul; other than emperumAn’s divine feet, there is no stronger refuge. Only those who take shelter of his divine feet, will survive.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பரஞ்சுடர் உடம்பாய் அழுக்குப் பதித்த உடம்பாய் கரந்தும் தோன்றியும் நின்றும் கைதவங்கள் செய்தும் விண்ணோர் சிரங்களால் வணங்கும் திருவிண்ணகர் சேர்ந்த பிரான் வரங்கொள் பாதமல்லால் இல்லை யாவர்க்கும் வன்சரணே. Verse. Being [himself] the body of supreme radiance, and [being the inner Self of] the body imprinted with filth [the material body]; [now] hidden, [now] manifest, [now] standing [present], and [now] working [his] tricks [of concealment] — save the boongranting feet of the Benefactor who abides at Tiruviṇṇakar, where the celestials worship with [their] heads, there is no strong refuge (val-caraṇ) for any [soul]! Commentary. (பரஞ்சுடர்) [The Lord] — of a divine form of boundless radiance (niravadhika-tejomaya-divya-rūpa); [being] the body-Self of the whole world, [that world being] the seat of every shunnable thing (samasta-heyāspada-sarva-jagac-charīra); [yet himself] free of every shunnable thing (samasta-heya-rahita); hard to know (dur-vijñeya); who takes birth for the sake of those who resort to him (āśritārtham) and unites with them, and works [his] tricks (kaitava) [of concealment] toward the hostile (pratikūla) — [there is,] save the holy feet of the Benefactor who abides at Tiruviṇṇakar, worshipped by the celestials with [their] heads, no self-protector (ātma-rakṣaka) for any [soul] — so he says.
+</details>
 </details>

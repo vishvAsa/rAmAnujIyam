@@ -304,4 +304,32 @@ Previously, the attainable goal is explained. Further, the nature of such goal, 
 - *ennadhu Avi mEladhE* – Such distinguished divine form of yours is all over my existence. The divine form that is enjoyed by nithyasUris is now sustained by my existence! As said in “*kaliyar sORRin mEl manam*” (hungry person’s mind is all over food). AzhwAr‘s nature is as said in thaiththirIya upanishath bhrugu valli “*aham annam aham annam aham annam*” (I am the food \[for bhagavAn\] – repeated three times for emphasis).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+குரைகழல்கள் நீட்டி மண் கொண்ட கோல வாமனா, குரைகழல் கை கூப்புவார்கள் கூட நின்ற மாயனே, விரைகொள் பூவும் நீரும் கொண்டேத்த மாட்டேனேலும், உன் உரைகொள் சோதித் திருவுருவம் என்னதாவி மேலதே. Verse. O beautiful Vāmana who, stretching out your resounding-anklet feet, took the earth! O wondrous one who stood [ever ready] to be joined with those who fold their hands to your resounding-anklet feet! Though I cannot worship [you] with fragrant flowers and water — yet your renowned, radiant sacred form rests upon my very soul. Commentary. (குரைகழல்கள்) Though I render no [outward] service — taking the utterly cool, meritorious, fragrant flowers, water, and the rest (atiśītala-puṇya-gandhapuṣpa-toyādi) at your feet — you who descended (avatīrṇa) for the sake of protecting the folk who bow [to you] (praṇata-jana-paritrāṇa), of most wondrous divine deeds (atyadbhuta-divya-ceṣṭita),  attainable  through  devotion  alone  (bhakty-ekasamadhigamya); and even though, when I do render some service, they are not [needed] as enjoyments for you — yet to you, of a divine form radiant and immeasurable by speech and mind (vāṅ-manasā-paricchedya-tejomaya-divya-rūpa), my very existence of self (ātma-sattā) has become both support (dhāraka) and object of enjoyment (bhogya) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+குரைகழல்கள்நீட்டி மண்கொண்டகோலவாமனா!
+குரைகழல்கைகூப்புவார்கள் கூடநின்றமாயனே!
+விரைகொள்பூவும்நீரும்கொண்டு ஏத்தமாட்டேனேலும் உன்
+உரைகொள்சோதித்திருவுருவம் என்னதாவிமேலதே.
+
+**IAST transliteration**
+
+kuraikaḻalkaḷnīṭṭi maṇkoṇṭakōlavāmaṉā!
+kuraikaḻalkaikūppuvārkaḷ kūṭaniṉṟamāyaṉē!
+viraikoḷpūvumnīrumkoṇṭu ēttamāṭṭēṉēlum uṉ
+uraikoḷcōtittiruvuruvam eṉṉatāvimēlatē.
+
+**Verse translation:** O beautiful Vāmana, who extended your ringing ankleted feet and took the earth! O wondrous Lord who stands alongside those who fold their hands at those feet! Though I cannot praise you with fragrant flowers and water, the unspeakably luminous beauty of your divine form rests upon my soul itself.
+
+**Commentary — introductory note:** He marvels that even without love and actions corresponding to love, his very existence has become a cause for the Lord's continued life. What extraordinary affection!
+
+**Commentary — detailed explanation:** “Ringing feet” means great feet, or feet that ring aloud. You are a wonder who stands within reach even of those who have displayed the slightest inclination toward you. Although I cannot perform service with worthy offerings of fragrant flowers and water, my very existence as a self has become sustenance for your divine form, made of radiance beyond anything speech can describe. How astonishing this is!
+</details>
 </details>

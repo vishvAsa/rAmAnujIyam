@@ -323,4 +323,24 @@ See nampiLLai‘s vyAkyAnam.
 - *edhu Edhu …* – The qualification to serve him is not to ask “What is his duty? What is my duty?” One cannot say “Only nithyasUris can serve him; what can I do?” It is also explained as instead of assuming that we cannot engage in certain kainkaryams, desiring to serve him in all manners is the qualification to serve him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+To Him of the cool, honey-dripping tulasī, the First Cause of the ancient Vedas — not asking ‘what [qualification is needed]? what is my fitness to serve?’: that very [not-asking] is the way to serve. (Madhuvār) ‘Even granting that service to the Lord is easy — He is the flawless One expounded by the whole Veda, possessed of a flawless essential nature, form, qualities, and glory; are we then fit (arha) to serve Him?’ To this: fitness to serve consists precisely in not looking to one’s own unfitness. Why? Because He is not of a nature to cast off, as ‘inferior,’ by reason of birth, quality, or conduct, those who desire to serve Him, he says.
+
+TRANSLATOR’S NOTE A pointed inversion: the only ‘qualification’ for divine service is to stop auditing one’s qualifications. Preoccupation with one’s own unworthiness is itself the disqualifier; trust in the Lord’s impartial welcome is the entry.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+For Him whose cool basil drips with honey, the primordial Lord proclaimed by the ancient Veda, do not say, “What particular service can I perform?” Whatever service comes to hand—perform that as service.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The second verse teaches that no restriction of eligibility (*adhikāri-niyama*) applies to approaching and serving Him.
+
+**Vyākhyāna:** “The fragrant honeyed basil ...”: His sacred basil shows His lordship, and drips honey through contact with His divine hair. He is the One established by the unauthored Veda. “Do not ask what service ...”: Do not think, “How could I, unfit as I am, serve One so distinguished?” Being qualified for service means being ready to perform every kind of it, without distinction between service within the inner quarters (*antaraṅga-vṛtti*) and service outside them (*bahiraṅga-vṛtti*).
+</details>
 </details>

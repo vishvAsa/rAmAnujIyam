@@ -239,4 +239,9 @@ See nampiLLai‘s vyAkyAnam.
 - *pugazhum pugazh* – Other than this great quality of standing in me, I will not consider any other glory as worthy. I will not even consider his elimination of my attachment towards my senses as something worthy \[in comparison to being inside me\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திகழுந் தன் திருவருள் செய்து உலகத்தார் புகழும் புகழ் தானது காட்டித் தந்து என்னுள் திகழும் மணிக்குன்றமொன்றே ஒத்து நின்றான் புகழும் புகழ் மற்றெனக்குமோர் பொருளே. Verse. Doing his shining sacred grace, and showing and giving me that very glory which the people of the world praise, he stood within me, resembling a single shining gem-mountain. Is any other praised glory [now] a [real] thing to me? Commentary. (திகழும்) Was it only that he abode within me for all the world to know? He also abode — abides — such that all the world praises this very glory. [Reflecting] on his own eminence (utkarṣa) and my lowliness (nikarṣa), and fearing (bhaya), "lest I go away and leave that [glory behind]," he showed me his beauty and subdued me (vaśī-karaṇa) so that I could not leave him. Save that glory, I count no other glory of his as [real] glory, so he says.
+</details>
 </details>

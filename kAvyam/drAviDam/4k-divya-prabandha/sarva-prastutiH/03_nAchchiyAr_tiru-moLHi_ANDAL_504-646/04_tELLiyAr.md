@@ -436,6 +436,32 @@ Oh circle! The most supreme among all, who is worshipped as their lord by *nithy
 ओ वलयमा! स्पष्टमैन ज्ञानं कलिगिन नित्युलु (श्रीवैकुंठपु नित्य वासुलु) मरियु मुक्तलु (संसारं नुंडि श्रीवैकुंठानिकि चेरुकुन्नवारु) प्रभुवुगा आराधिंचबडे अत्योन्नतमैन भगवानुडु, तिरुमालिरुंजोलैलो वासमुन्न आ  कृपासमुद्रुडु श्रीरंगंलो शयनिंचि उन्नाडु. अटुवंटि भगवानुडु ऒकवेळ तन दिव्य पाद सेव चेयमनि नन्नु अडगालनि आतडु भाविस्ते, नीवु अदि दानिनि जरिगेला चेयि (सरिग्गा गुंड्रंगा वच्चेटट्टु).
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The God whom many clear-sighted devotees worship with joined hands, the generous Bridegroom of Tirumāliruñcōlai—if He will accept me so that I may press His feet where He reclines, then, O kūṭal, come together and give the sign of union.
+
+**English Translation of the Commentary**
+
+**“Many who are clear.”** The commentary understands these as those endowed with discernment concerning *tattva*, *hita*, and *puruṣārtha*—the nature of reality, the means, and the supreme goal. Their clarity is not merely intellectual. Knowing Him as the sole Lord and goal, they bend their heads and worship. The word “many” can mean innumerable worshippers; it may also indicate the many qualified persons, in both the eternal realm and here, whose understanding is purified by śāstra and right practice.
+
+**“Whom they worship with their hands.”** The commentator dwells again on *añjali*. One may prostrate with the whole body, but even joining the hands once has scriptural praise. The gesture neither diminishes previous merit nor waits upon elaborate materials. It is the visible act by which the body acknowledges dependence. The eternally liberated serve Him without interruption, and devotees here reproduce that orientation through worship.
+
+He is called **“the God”**, not one among several comparable gods. He is the supreme deity to whom the clarified intellect arrives. Yet His supremacy does not make Him remote. Hence the next phrase, **“the generous One, the Bridegroom of Tirumāliruñcōlai.”** His generosity reaches its limit in giving Himself. The Veda’s language of self-gift and the Tamil revelation’s declarations that He belongs to His devotees are invoked to show that true *audārya* is not merely the distribution of external gifts; He makes His own person available.
+
+Why specify Tirumāliruñcōlai? Sacred places are manifestations of His accessibility. The Lord who belongs to the unbounded transcendent realm willingly chooses a hill where people of every social station can see, worship, and serve Him. The commentary recalls Periyāḻvār’s fondness for the place and takes the title “Bridegroom” literally in Āṇḍāḷ’s meditation: she imagines the resident Lord standing in the form of the bridegroom meant for her.
+
+**“At the place where He reclines, to press His feet.”** The desired union is expressed as service. She does not merely ask to enjoy His beauty; she seeks the position of those who stand near His couch and minister to His feet. The commentary connects the wording with the great reclining Lord at Śrīraṅgam as well: for the tradition, the place of His divine sleep immediately suggests the intimate service rendered at His feet.
+
+The wording “if He will accept” makes her dependence explicit. She cannot simply enter that service by force. His acceptance must precede the fulfilled act of *kaiṅkarya*. Her love therefore asks the omen: **“If He will take me, then join, O kūṭal.”** The apparent condition does not indicate doubt about His nature; it dramatizes her uncertainty about when His manifest favor will arrive.
+
+The commentator adds that *kūṭal* is the name of the little divinatory procedure itself. One interpretation imagines a circle or set of marks that must close evenly; another simply hears the ordinary meaning “joining.” Āṇḍāḷ exploits both senses. The omen is commanded to “join” because she wants Him to join with her.
+
+---
+</details>
 </details>
 ## ०२ काट्टिल् वेङ्गडम्
 
@@ -679,6 +705,32 @@ Oh circle! If emperumAn who is residing with joy, permanently at thirumAlirunjOl
 ओ वलयमा! महारण्यमु मध्यन उन्न तिरुमलिरुंजोलैलो नित्य निवासुडै उन्न भगवानुडु, महा नगरं मध्यन तिरुक्कण्णपुरंलो उन्नवाडु, वामनुडिगा अवतारमॆत्तिन आतडु ना दग्गरकु परिगॆत्तुकुंटू वच्चि, ना चेयि पट्टुकुनि नन्नु तनतो तीसुकॆळ्ळेटट्टुगा, पूर्ति वलयमुला कलिसिपोयि अदि जरिगेला चेयुमु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He who joyfully dwells, without weariness, at forested Vēṅkaṭam and in the city of Kaṇṇapuram—the Vāmana—if He comes running, seizes my hand, and joins me to Himself, then, O kūṭal, come together.
+
+**English Translation of the Commentary**
+
+She now enumerates places where the Lord has voluntarily made Himself available. **“Forested Vēṅkaṭam.”** The sacred hill is not presented as a polished royal city but as a mountain landscape. This heightens His *saulabhya*: the Lord of all worlds accepts a site frequented by forest-dwellers, hunters, animals, and ordinary pilgrims. He does not wait for celestial surroundings before allowing Himself to be approached.
+
+**“Kaṇṇapuram city.”** The city and the forest together encompass contrasting habitats. He is equally at home in each. The commentary reads the sequence as a declaration that no environment is too low or too ordinary for Him when it serves His devotees.
+
+**“Dwelling joyfully without weariness.”** His residence in these places is not an imposed austerity. He does not think, “I have descended from the supreme abode; how long must I endure this?” He delights in accessibility. The Lord’s happiness lies in allowing those below to reach Him. Therefore the phrase removes any suspicion that His earthly presence is reluctant or temporary in spirit.
+
+He is then called **“Vāmana.”** The dwarf avatāra is the classical manifestation of the Lord’s willingness to become small for the sake of His purpose. He who measures the universes first presents Himself as a young mendicant, asks for three paces of land, and makes Himself dependent upon another’s gift. Āṇḍāḷ chooses precisely this name while asking Him to approach her: the infinite who once became diminutive can surely bend Himself toward one girl’s longing.
+
+**“If He comes running.”** The commentator emphasizes the adverbial force. She does not want a slow, majestic approach. Separation has made delay intolerable; He must run. This is also appropriate to His nature as protector: when the devotee’s distress reaches its limit, His movement should be swifter than hers.
+
+**“Seizing my hand.”** The hand-grasp has nuptial resonance. In marriage the bridegroom takes the bride’s hand; in protection the stronger person grasps and leads the dependent one. Both meanings converge. She asks not merely for a distant vision but for irreversible personal acceptance.
+
+**“Join me with Himself.”** The commentary stresses that she does not ask to be joined to some benefit He gives. He Himself is the goal. The *kūṭal* is therefore told to give a favorable sign only if the Lord intends this direct conjunction.
+
+---
+</details>
 </details>
 ## ०३ पूमहन् पुहऴ्
 
@@ -902,6 +954,30 @@ Oh circle! He is the supreme entity apt to be praised by brahmA, who was born in
 ओ वलयमा! भगवानुडि दिव्य नाभी कमलमुलो नुंडि जन्मिंचिन ब्रह्म चेत स्तुतिंच तगिनवाडु, नित्य सूरुलचे आराधिंच तगिनवाडु आतडु. आतडु दिव्य प्रकाशवंतमैन नुदिरु कलिगिन उन्न देवकी पिराट्टि सुपुत्रुडु. आतडु अनेकानेक शुभ गुणालु उन्न श्री वसुदेवुनि दिव्य कुमारुडु. अंतटि  कृष्णुडु ना वद्दकु वच्चेटट्टु, नीवु पूर्ति वलयमुगा कलिसि, अदि जरिगेला चेयुमु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The beloved of the daughter of Earth, praised by the gods; the great son of Devakī whose bright forehead is beautifully adorned; the noble son of greatly glorious Vasudeva—if that princely son comes, O kūṭal, come together.
+
+**English Translation of the Commentary**
+
+The verse identifies Kṛṣṇa through a chain of relationships. The Lord may be known through metaphysical predicates, but Āṇḍāḷ takes greater delight in the names that bind Him to persons. **He is beloved of Bhūmi**, praised by the gods, **son of Devakī**, and **son of Vasudeva**. Each relation shows the independent Lord freely making Himself relational.
+
+The reference to **Bhūmi’s daughter** recalls the Lord as the consort of Bhūdevī and, by implication, the inseparable association of the divine consorts in His salvific action. The gods praise Him because He is their source and protector; yet the same praised Lord accepts birth within a human family.
+
+**“Devakī of the beautiful, radiant forehead.”** Her beauty and blessedness are celebrated because she bore Him. The commentary remembers the wonder perceived at His birth: the one whom the Vedas seek appears before His parents. Devakī’s motherhood is not a diminution of His supremacy but a triumph of His *sauśīlya*.
+
+**“The greatly glorious Vasudeva’s noble son.”** Vasudeva’s glory lies above all in this relationship. The sonship also confirms the historic, embodied intimacy of the avatāra. The Lord who has no compelled birth accepts a lineage so that human beings can name Him, approach Him, love Him, and recount His childhood.
+
+Āṇḍāḷ calls Him a **princely or excellent son** (*kōmakan*). The word carries royal and youthful beauty. Her divination is therefore not addressed to an abstract absolute. She waits for the very Kṛṣṇa whose face, parents, and family relation are remembered.
+
+The refrain is shorter and therefore more urgent: **“If He comes, join, O kūṭal.”** The entire apparatus of the omen is reduced to one desired event—His arrival.
+
+---
+</details>
 </details>
 ## ०४ आय् च्चि
 
@@ -1110,6 +1186,28 @@ Oh circle! He jumped from the *kadamba* (Indian oakwood) tree which is tall and 
 
 ओ वलयमा! पुष्पालतो निंडि उन्न पॊडवैन कदंब (सिंधूर वृक्षं) वृक्षमुपै नुंडि क्रिंदकि ऒक्क दूकु दूकिन आतडि पादालु यमुन नीटिलोकि कूरुकुपोयायि. अक्कड उन्न गॊल्ल अम्मायिलु मरियु अब्बायिलंदरू भयपडिपोयारु. आतडु नाट्य निपुणुडु. महा भाग्यवंतुडैन कालिय सर्पमु तलपै नृत्यं चेशाडु (भगवानुडि दिव्य पादालु अतनि तलपै पॆट्टिनंदुन). अटुवंटि कृष्णुडु ना वद्दकु वच्चेला, नीवु पूर्ण गुंड्रंगा कलिसि अदि जरिगेला चेयुमु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+While the cowherd women and the cowherd men were afraid, He climbed the tall flowering kadamba tree, leapt into the pool, and danced upon the fitting hoods of Kāliya. If that Dancer comes, O kūṭal, come together.
+
+**English Translation of the Commentary**
+
+This is the Kāliya episode recalled already in the previous tirumoḻi, but now it serves as an omen of His willingness to remove obstacles. **The cowherd women and men trembled.** Their fear shows both the apparent danger and the depth of their love. Though they had witnessed extraordinary deeds, the sight of the tender Kṛṣṇa entering a poisonous pool overwhelmed them.
+
+**“He climbed the tall flowering kadamba and leapt.”** The commentary notes His fearless initiative. No one pushed Him. The one apparently in need of protection becomes the protector of all. The blossoming tree, His ascent, and the leap create the visual transition from playful boyhood to cosmic mastery.
+
+**“He danced upon Kāliya.”** What would crush another becomes His dance-floor. The serpent’s many hoods provide the surface on which the Lord displays grace and rhythm. The devotee therefore learns that the most threatening obstruction can be transformed under His feet.
+
+Why invoke this while asking for union? Āṇḍāḷ’s separation is itself like poison. The obstacles between her and Him seem many-headed. The One who subdued Kāliya must likewise tread down whatever prevents their conjunction. Hence she calls Him simply **“the Dancer.”** The deed is condensed into a personal title: may that same agile Lord come to her.
+
+The commentary also remarks upon the extraordinary tenderness of divine play. Those who loved Him suffered fear while He delighted in the deed. Similarly, Āṇḍāḷ suffers while He seems to delay. The difference in perspective does not mean lack of love on His side; His *līlā* ultimately protects and fulfills.
+
+---
 </details>
 </details>
 
@@ -1321,6 +1419,26 @@ kaNNan kicked and killed *kuvalayApIdam*, \[the royal elephant of kamsan\] which
 
 चक्कगा अलंकरिंचि उन्न कुवलयापीडं (कंसुडि राज एनुगु) एनुगुनि कृष्णुडु वधिंचाडु. अलांटि कृष्णुडु, पॆद्द पॆद्द भवनालतो अंतःपुरमुलतो चुट्टु मुट्टि उन्न ई मधुरा नगरंलो मा वीधिकि वॆदुकुतू वच्चि मातो कलिसि, अंदरू मम्मल्नि चूसे विधंगा मातो चेरालि, नीवु ऒक पूर्ति वृत्तंगा रूपुदिद्दुकॊनि, अदि जरिगेला चेयुमु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Seeking Mathurā, the city surrounded by lofty mansions, He came into the middle of its fair street and struck down the great rutting elephant with its frontal ornament. If that One will join me, O kūṭal, come together.
+
+**English Translation of the Commentary**
+
+The scene moves from the cowherd country to **Mathurā with its mansions**. Kṛṣṇa enters the hostile city openly. Kaṃsa has prepared obstacles, but the Lord does not slip in secretly; He proceeds through the public street as the rightful master.
+
+The **great rutting elephant** is Kuvalayāpīḍa, stationed to kill Him. The commentary emphasizes the disproportion between the youthful Kṛṣṇa and the massive maddened animal. What looks invincible from the worldly standpoint is effortlessly overcome by the Lord.
+
+The verb translated “struck” or “kicked” conveys contemptuous ease. He does not need an elaborate campaign. His body, which enchants the gopīs through softness, is simultaneously irresistible power. This union of tenderness and omnipotence is crucial to Āṇḍāḷ’s hope: if He can remove Kaṃsa’s engineered barriers, He can remove the barrier of separation.
+
+She therefore asks simply, **“If He will join [me].”** The *kūṭal* is not asked to produce the union; it merely reflects her yearning for the One whose own action destroys opposition. The effective cause must still be Him.
+
+---
 </details>
 </details>
 ## ०६ अऱ्ऱवन् मरुदमुऱियनडै
@@ -1548,6 +1666,26 @@ Oh circle! He had been here only for me; he had taken baby steps such that the *
 ओ वलयमा! आतडु ना कोसं मात्रमे इक्कड उन्नाडु; मरुद वृक्षमुलु (राक्षसुलु इद्दरु वासमुन्न यमलार्जुन वृक्षालु) चीलि कूलि पडिपोये विधंगा आ कृष्णुडु चिन्नि चिन्नि अडुगुलु वेशाडु; आतडु माय चेसि कंसुडिनि वधिंचाडु. दिव्य प्रकाशंतो निंडि उन्न मथुरा नगरानिकि राजु अयिन आ कृष्णुडु ना वद्दकु रावालि, नीवु ऒक पूर्ति वृत्तंगा रूपुदिद्दुकॊनि, अदि जरिगेला चेयुमु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He who, having learned to walk, broke the strong twin maruta trees; He who by His own stratagem destroyed Kaṃsa; the victorious Lord of shining Mathurā—if He comes, O kūṭal, come together.
+
+**English Translation of the Commentary**
+
+The pāsuram compresses infancy and royal victory. **“Having learned to walk.”** As a toddler Kṛṣṇa appears weak, yet while bound to the mortar He drags it between the two arjuna trees and uproots them. The commentary sees in this the characteristic wonder of the avatāra: the Lord carefully maintains the appearance appropriate to each age while sovereign power flashes through it.
+
+The trees are called **strong**, precisely so that their fall cannot be explained by ordinary childhood force. The event also liberates the beings associated with them, showing that His destructive acts are often protective and salvific beneath the surface.
+
+**“He destroyed Kaṃsa by stratagem.”** Kaṃsa was himself defined by deception and murderous planning, but his schemes are turned back upon him. The Lord allows the tyrant’s arrangements—the elephant, wrestlers, arena—to become stages of his own defeat. The word “stratagem” therefore belongs supremely to Kṛṣṇa, whose wisdom makes hostile intelligence self-defeating.
+
+He becomes **“the victorious Lord of radiant Mathurā.”** The city that was under Kaṃsa’s fear is restored to its proper ruler. Āṇḍāḷ thinks: One who secured an entire city can surely secure the one desired union. Her call to *kūṭal* is therefore backed by recollection of His victorious competence.
+
+---
+</details>
 </details>
 ## ०७ अन्ऱिन्नादन शॆय्
 
@@ -1768,6 +1906,26 @@ Oh circle! SiSupAla had been induging in evil acts in earlier times; the twin *m
 ओ वलयमा! कृष्णुडि कालानिकि मुंदु शिशुपालुडि दुर्मार्गालकि अंतुलेदु; मरुद वृक्षालु निटारुगा निलबडे उन्नायि; आ सप्त वृषभालु (ऎद्दुलु) युद्धानिकि सिद्धंगा उन्नायि; बकासुर राक्षसुडु कॊंग रूपंलो वच्चाडु; ऎदुरु लेनि बलमुतो कंसुडु उन्नाडु. अंदरि मुंदू कृष्णुडु वीरंदरिनी मट्टु बॆट्टाडु. अलांटि कृष्णुडु ना वद्दकु रावालि, नीवु ऒक पूर्ति वृत्तंगा रूपुदिद्दुकॊनि, अदि जरिगेला चेयुमु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Śiśupāla who did hateful deeds, the tall standing maruta trees, the bull, the bird, and the victorious spear-like mighty Kaṃsa—all fell, slain by Him in former times. If that One comes, O kūṭal, come together.
+
+**English Translation of the Commentary**
+
+Here she gathers a catalogue of opposition. **Śiśupāla**, who repeatedly insulted the Lord; the **twin trees**; the **bull-demon**; the **bird-demon**; and **Kaṃsa** all represent different forms of hostility. Their powers, bodies, and strategies differ, but the result is one: none can stand against Him.
+
+The commentary reads the list not as a celebration of violence but as evidence of the Lord’s unfailing removal of impediments to His devotees and His purposes. Śiśupāla’s long history of abuse is tolerated to its appointed limit; the demons who enter animal forms are overcome; Kaṃsa’s political power collapses. Divine patience and divine decisiveness both appear.
+
+The epithet applied to Kaṃsa conveys formidable martial power. This magnifies the Lord’s victory. The more impressive the obstacle, the clearer the supremacy of the One who defeats it.
+
+Āṇḍāḷ’s implicit argument is transparent: “My separation is also an enemy. If You destroyed all of these, why leave this one alive?” She therefore calls for the favorable omen of His approach.
+
+---
+</details>
 </details>
 
 ## ०८ आवलन् पुडैयार्
@@ -1980,6 +2138,28 @@ Oh circle! He will not engage with anything other than the hearts of those who h
 
 ओ वलयमा! तन पट्ल प्रेम, आसक्ति उन्नवारि मनस्सुललो तप्पा इतरुलपै आतडु आसक्ति चूपडु. आतडु सुगंध पूरितमैन द्वारका रक्षकुडु. लेग दूडलतो आडुकुने गोपालुडु (गो रक्षकुडु). अलांटि आ कृष्णुडु ना वद्दकु रावालि, नीवु ऒक पूर्ति वृत्तंगा रूपुदिद्दुकॊनि, अदि जरिगेला चेयुमु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He does not dwell except in the hearts of those who possess yearning love; He is the guardian of fragrant-surrounded Dvārakā; He is the cowherd who plays while grazing the calves. If that Cowherd comes, O kūṭal, come together.
+
+**English Translation of the Commentary**
+
+This verse states directly what qualifies a dwelling place for Him: **the heart of one who has eager love**. External grandeur does not compel His presence. He chooses the mind saturated with affection. The negative expression—“He will not dwell except”—marks the special intimacy He grants to loving devotees.
+
+The commentary does not mean that the omnipresent Lord is literally absent from other hearts as inner ruler. Rather, manifested, delighted residence—His presence as the consciously enjoyed beloved—belongs to the heart turned wholly toward Him. Āṇḍāḷ therefore takes her own consuming longing as a reason for hope.
+
+At the same time He is **“guardian of Dvārakā.”** The ruler who protects a great city is the same person who becomes a **cowherd grazing calves**. Majesty and pastoral simplicity are deliberately juxtaposed. The Lord is not trapped in one social rank or mode of manifestation. He can protect a royal capital and wander behind young cattle.
+
+**“Playing while grazing calves.”** The apparently humble task reveals *sauśīlya*. He does not merely supervise from above; He joins the life of the cowherds and turns daily labor into *līlā*. For Āṇḍāḷ this is especially attractive: if He once made Himself accessible to cowherd girls, her own love is not presumptuous.
+
+The refrain calls Him **Gopāla** in effect: “If that cowherd comes.” The universal Lord is desired precisely in the accessible form in which intimacy is possible.
+
+---
 </details>
 </details>
 
@@ -2221,6 +2401,26 @@ Oh circle! He had mercifully gone to the plalce where mahAbali was carrying out 
 ओ वलयमा! आतडु महाबलि यज्ञमु निर्वहिस्तुन्न चोटिकि दयतो दिव्याभरण अलंकारमुतो वामनुडिगा वॆळ्लाडु. त्रिविक्रमुडिगा तन प्रति अडुगुतो पै लोकालनु क्रिंदि लोकालनि कॊलिचाडु. आ त्रिविक्रमुडु ना वद्दकु रावालि, नीवु ऒक पूर्ति वृत्तंगा रूपुदिद्दुकॊनि, अदि जरिगेला चेयुमु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Taking the beautiful form of a dwarf, He once went to Mahābali’s great sacrifice and with one foot took the cosmic sphere and the earth. If that One comes, O kūṭal, come together.
+
+**English Translation of the Commentary**
+
+Again Vāmana becomes the proof of divine accessibility. **“Taking a beautiful dwarf-form.”** The form is assumed, not imposed by karma. Its smallness is therefore a deliberate manifestation of the infinite Lord’s freedom. He becomes a young brahmacārin whose beauty wins the assembly before His cosmic nature is displayed.
+
+**“He went to Mahābali’s great sacrifice.”** The Supreme goes as a petitioner to the door of a subordinate ruler. The commentator takes this as one of the clearest illustrations of *sauśīlya* and *saulabhya*: He can ask, wait, and receive, though all property is already His.
+
+When the gift is granted, **one foot encompasses earth and the cosmic regions.** The apparently little body becomes immeasurable. The juxtaposition proves that neither His diminutive appearance nor His dependence was real limitation. The Lord who begs three paces owns the universe He measures.
+
+For Āṇḍāḷ, the story has a personal edge. He once came of His own accord to obtain what belonged to Him. She too belongs to Him. “Will He not come and take possession of me?” Hence the favorable *kūṭal* would only announce the repetition, in another mode, of His Vāmana-nature.
+
+---
+</details>
 </details>
 ## १० पऴहुनान् मऱैयिन्
 
@@ -2430,6 +2630,28 @@ Oh circle! He \[emperumAn\] is the inner meaning of the four timeless vEdhas. He
 
 ओ वलयमा! अमरमैन नालुगु वेदालकु अंतर्गत परमार्थमु आतडु (भगवान्). दुःख सागरमुलो मुनिगि उन्न गजेंद्रुडिपै तन करुणनु कुरिपिंचि रक्षिंचाडु. अंदरिनी आकर्षिंचे सौंदर्यमुगल आतडु, गॊल्ल भामल लेत हृदयाललो वासमुन्नाडु. अटुवंटि आ कृष्णुडु ना वद्दकु रावालि, नीवु ऒक पूर्ति वृत्तंगा रूपुदिद्दुकॊनि, अदि जरिगेला चेयुमु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He is the meaning of the well-practiced four Vedas; He granted deliverance so that the rut-dripping elephant might be saved; He is our Beautiful One, the youthful Lord dwelling in the minds of ornamented cowherd women. If He comes, O kūṭal, come together.
+
+**English Translation of the Commentary**
+
+The Lord sought in village love is first identified as **“the meaning of the four Vedas.”** He is not merely mentioned somewhere in scripture; He is their purport. The well-studied Vedas, rightly interpreted, culminate in knowledge of Him—His nature, lordship, qualities, and relation to the self.
+
+The verse next recalls **Gajendra**. The elephant, oppressed by the crocodile and exhausted after long struggle, finally appealed to the Supreme. The Lord’s rapid response is paradigmatic for the commentator: when self-effort is exhausted and refuge becomes exclusive, He does not remain distant. He grants protection so that the elephant may live in the true sense—freed and restored to Him.
+
+Āṇḍāḷ calls Him **“our Beautiful One.”** The Vedic absolute and Gajendra’s savior are *our* object of vision and enjoyment. Beauty is itself a divine quality that captures the mind and makes exclusive devotion inevitable.
+
+Finally He is **“the youthful One in the minds of the adorned cowherd women.”** This brings the verse back from Veda and Purāṇic rescue to the gopīs. He chooses their minds as His playground. Their ornaments may decorate their bodies, but He is the ornament of their consciousness.
+
+The commentary sees a complete theology in the sequence: scripture establishes who He is; Gajendra shows what He does for the helpless; the gopīs show how intimately He gives Himself. On all three grounds Āṇḍāḷ has reason to expect union.
+
+---
 </details>
 </details>
 ## ११ ऊडल् कूडल्
@@ -2686,6 +2908,52 @@ The cowherd girls have been engaging for a long time in *Udal*, love-quarrel (wi
 
 ऎंतो कालंगा आ गॊल्ल भामलु प्रेम तगादालु (भगवानुनितो), विरह वेदनलु, ऊडल् नि अनुभविस्तू आतनितो एकमौतू उन्नारु. वारु तगदालु पॆट्टुकुंटू आपै मळ्ळी कलिसिपोतू आनंदंगा कालमु गडिपारु. अंदमैन शिरोजालु उन्न आंडाळ्, पूर्ण  गॊप्पतनान्नि कलिगि उन्न अटुवंटि गोप बालिकल ‘कूडल्’ गुरिंचि वर्णिस्तू ई पदि पाशुरालनु कूर्चिंदि. ई पाशुरमुलनु पठिंचगल सामर्थ्यं उन्नवारिकि भगवानुडि नुंडि दूरमैय्ये बाधलु, वाटि नुंडि कलिगे पापालु उंडवु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The cowherd women of enduring and complete fame knew lovers’ quarrel, reunion, understanding, and embrace. Concerning their kūṭal, curly-haired Kōtai has spoken these ten songs. For those who are able to master them there is no sin.
+
+**English Translation of the Commentary**
+
+The phalaśruti names the emotional sequence openly: **quarrel, joining, recognition or understanding, and union.** These are not random fluctuations. In the gopīs’ God-centered love, even *ūṭal*—the affectionate quarrel of lovers—serves to intensify renewed communion. The commentary treats their emotions as exceptional because the object is the Lord and because no rival desire remains.
+
+They are **“cowherd women of enduring, complete fame.”** Their greatness does not rest on birth, learning, or worldly achievement. They are famous because their minds cannot be separated from Kṛṣṇa. Their apparently ordinary village emotions have therefore become objects of meditation for generations of devotees.
+
+**“Their kūṭal.”** The omen of joining is finally traced back to them. Āṇḍāḷ speaks in their mode, reproducing their desire to know whether Kṛṣṇa will come. This is part of her *gopikānukāra*, her devotional assimilation to the cowherd women whose experience she regards as the highest paradigm of intimate God-love.
+
+She identifies herself as **“Kōtai of curly hair.”** The bodily epithet is characteristic of the tender poetic register and also places the inspired speaker within the same feminine world she has evoked.
+
+Although the transmitted numbering of this tirumoḻi includes the concluding verse after ten love-divination stanzas, the verse itself calls the composition **“ten songs,”** using the conventional designation of a decad. The commentary follows the received sequence without making the numerical idiom into a doctrinal problem.
+
+**“For those who master them there is no sin.”** The fruit is purification. Why can songs of romantic divination remove sin? Because their true content is the Lord and exclusive desire for Him. Recitation joined to understanding brings the mind into contact with the divine qualities, avatāras, sacred places, and the devotees’ *ananya-bhakti*. Sin, which obstructs such Godwardness, cannot remain where that remembrance becomes steady.
+
+The commentary thus closes by returning from the external sign to the real means and goal. The inert *kūṭal* has no independent power. Its theological purpose was to display Āṇḍāḷ’s inability to think of anything except union with Him. The fruit belongs to those who absorb that orientation through her words.
+
+---
+
+**Concluding Note on the Fourth Tirumoḻi**
+
+Across these pāsurams Āṇḍāḷ names the Lord of Tirumāliruñcōlai, Vēṅkaṭam, Kaṇṇapuram, Mathurā, Dvārakā, the Kāliya dance, Vāmana’s cosmic stride, Gajendra’s rescue, and Kṛṣṇa’s life among the cowherds. The commentary repeatedly refuses to fragment these into separate objects. All are manifestations of one Śrīyaḥpati. Her *kūṭal* is therefore a meditation upon the consistency of His nature: the One who gives Himself to clear-sighted devotees, rushes to protect the helpless, becomes small for His devotees, and dwells in loving hearts must also be capable of ending her separation.
+
+The divination ends where Śrīvaiṣṇava theology begins: not in confidence in an omen, but in exclusive orientation toward the Lord whose *sauśīlya*, *saulabhya*, *audārya*, beauty, and protectorhood have been demonstrated throughout sacred history.
+
+# Fifth Tirumoḻi — **Maṉṉu Perumpukaḻ / The Cuckoo Decad** (545–555)
+
+**Avatārikā**
+
+The favorable *kūṭal* of the preceding tirumoḻi has not yet ripened into visible union. Āṇḍāḷ therefore turns from divination to a living messenger. Her condition is now compared with those heroines of sacred narrative who, unable to reach the Lord directly, speak to birds and other creatures. She sees a cuckoo dwelling happily in groves filled with blossoms, fragrance, honey, and its mate. The contrast is painful: the bird possesses companionship and a pleasant dwelling while she has been deprived of the One for whom she lives.
+
+The commentary first establishes why her grief cannot be blamed on any deficiency in the Lord. He possesses **“enduring great fame”**: scriptural revelation declares His unsurpassed power, knowledge, lordship, strength, and protective capacity. He is Mādhava, inseparably united with Śrī; He is the jewel-hued One and the prince whose jeweled crown signifies sovereignty over both *vibhūtis*. Nor can the failure be attributed to some lack in her desire: she has chosen and loved Him alone. The mystery, therefore, is precisely this—how can the omnipotent, compassionate Lord allow one who has no other support to remain separated?
+
+Her speech to the cuckoo is not worship of another deity. As in the *kūṭal* decad, every creature becomes part of her single God-centered purpose. She does not ask the bird for liberation, protection, or an independent boon. She asks it to call Him. The cuckoo is therefore a *dūta*, a messenger. Its sweet voice, its ability to move through the groves, and its companionship with its mate make it an apt intermediary for a woman who cannot travel to Him herself.
+
+The commentary repeatedly notices the imbalance between the bird’s ease and her suffering. It can peck at flowers, drink sweetness, sing with its mate, and sleep peacefully. She, by contrast, cannot sleep; her bones seem to melt; her long eyes do not close; the breeze and moon become enemies; her ornaments loosen. She therefore alternates between praise, bribery, promise, command, threat, and ultimatum. These changing tones are not instability of devotion. They are the intensification of *anurāga* toward one object.
+
+---
 </details>
 </details>
 

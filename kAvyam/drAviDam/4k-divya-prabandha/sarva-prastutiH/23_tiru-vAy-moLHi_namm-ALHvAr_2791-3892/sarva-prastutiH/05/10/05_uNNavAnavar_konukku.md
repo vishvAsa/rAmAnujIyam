@@ -284,4 +284,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ninRE* – It is not that it melts sometimes and becomes steady other times, it is constantly melting.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உண்ண வானவர்கோனுக் காயர் ஒருப்படுத்த அடிசிலுண்டதும், வண்ணமால் வரையை யெடுத்து மழை காத்ததும், மண்ணை முன் படைத்துண்டுமிழ்ந்து கடந்திடந்து மணந்த மாயங்கள், எண்ணுந்தோறு மென்னெஞ்செரிவாய் மெழுகொக்கும் நின்றே. Verse. How you ate the cooked food (aṭicil) that the cowherds had made ready for the king of the celestials (Indra) to eat; and how, lifting up the great many-hued hill [Govardhana], you warded off the rain; and the wonders (māyaṅkaḷ) whereby you of old created the earth, and swallowed [it], and spewed [it] forth, and strode [across it], and clove [up it], and wedded [it] — as often as I reckon [them], my heart is like wax at the mouth of the fire! Commentary. (உண்ண) How you ate the cooked food that the cowherds had made ready for Indra to eat; and how, when Indra, wrathful (kruddha), rained down, [you,] lifting up the great many-hued (nānā-varṇa) hill, warded off the rain; and how you did the creating of the world and the rest (jagat-sṛṣṭy-ādi) — as often as I contemplate (anusandhāna) these wonders (āścarya) you graciously wrought, my mind (manas), like wax entered into the fire, does not [merely] perish once [and be done], but stands [and] melts [without end] — so he says.
+</details>
 </details>

@@ -2,6 +2,59 @@
 title = "+२१ सिरिय तिरुमडल् तिरुमङ्गैयाऴ्वार् २६७३-२७१२"
 
 +++
+<details><summary>उत्तमूर् वीरराघवाचार्यः - अवतारिका (GPT 5.6 Sol.)</summary>
+
+# Siriya Tirumaḍal with *Prabandha Rakṣā*
+
+**Complete English Translation of Uttamūr T. Vīrarāghavācārya's Commentary**
+
+**Śrī:**  
+**May we take refuge at the sacred feet of Tirumaṅgai Āḻvār.**  
+**May the sacred feet of the Āḻvārs, Emperumānār, and Deśika be our refuge.**
+
+> Editorial note: This translation follows the transcript in its original sequence. The *Siriya Tirumaḍal* is one continuous poem, but the transcript divides Uttamūr's commentary into forty numbered units; those divisions are retained here. Repeated headers, isolated page numbers, and obvious transcript noise are omitted. Unmistakable OCR/transcription errors are repaired cautiously and noted where materially relevant.
+
+# Avatārikai -- Introduction
+
+In the *Tiruvēḻukūṟṟirukkai*, this Āḻvār prayed:
+
+**Original:** நின்னடியிணை பணிவன் வருமிடரகல மாற்றோ வினையே  
+**IAST:** *niṉ aṭiyiṇai paṇivaṉ varum iṭar akala māṟṟō viṉaiyē*  
+**Translation:** “I shall bow to Your pair of feet; remove my karma so that the afflictions that are to come may depart.”
+
+If liberation (*mokṣa*) were merely the cessation of sorrow, one may ask whether that sorrow is past, present, or future; in the *Adhikaraṇa Sārāvali* all three alternatives are raised as objections and shown to be unsuitable. Therefore mere cessation of sorrow is not liberation; rather, liberation is the removal of the karmas that are the causes of sorrow. That meaning may be understood in the words “remove my karma so that the afflictions that are to come may depart.”
+
+Yet, since at the very time of performing *śaraṇāgati* the removal of all sins had already been sought, the sorrow meant here during the remainder of embodied life may be understood in accordance with the statement *nirayo yas tvayā vinā* -- “that which is without You is hell” -- namely, the absence of union (*saṃśleṣa*) with the Lord. Even when he prayed for the removal of the karmas that cause such sorrow, separation (*viraha*) from the Lord continued to move about, as it were, in Āḻvār's experience. Therefore, standing in the disposition of the heroine (*nāyikā-bhāva*), and unable to endure separation, he resolved that by some means or other he must reach Him.
+
+Those nearby, understanding that Āḻvār now imagines himself as a cowherd woman, assume the role of her companions and say: “My lady! Crores of cowherd girls like you are repeatedly left by Him. One woman named Cintayantī remained within her room, meditated upon Him, and joined Him in Paramapada. After He left Nandagokula for Mathurā, He never again returned to Vṛndāvana. What He said, in effect, was this: ‘Through love I caused attachment to Me to arise in you. That attachment will never perish. Since it has now become the cause of liberation, why should you make further effort to obtain Me here?’ Therefore you should be satisfied that, through the union you once had with Him, the attainment of His Vaikuṇṭha has become assured.
+
+“Moreover, unlike the elders of some other cowherd girls, your mother is in every way favorable to you. Remain dependent upon the elders, just as Nācciyār regained composure and said:
+
+**Original:** நல்ல என் தோழி! நாகணைமிசை நம்பரர் செல்வர் பெரியர். சிறுமானிடவர் நாம் செய்வதென். வில்லிபுதுவை விட்டுச்சித்தர் தங்கள் தேவரை வல்ல பரிசு வருவிப்பரேல் அதுகாண்டுமே  
+**IAST:** *nalla eṉ tōḻi! nākaṇai-misai namparar celvar periyar; ciṟu māṉiṭavar nām ceyvatu eṉ? villiputuvai viṭṭucittar taṅkaḷ tēvarai valla paricu varuvipparēl atu kāṇṭumē.*  
+**Translation:** “My good friend! The Lord who reclines upon the serpent couch is wealthy and exalted. What can we, insignificant human beings, do? If Viṭṭucittar of Villiputtūr can somehow cause his Lord to come, then we shall see Him.”
+
+Thus they advise her to rely on her elders.
+
+Parakāla Nāyaki, however, who in the preceding prabandham had spoken of the goal of liberation with expressions such as “You are the four beginning with *dharma*,” now, under the weight of intense love, comes forward speaking as though liberation itself were nonexistent. She insists that she must obtain union with Him here in this very world. Since simply waiting upon her mother is of no benefit in securing that union, she declares in this *maḍal* prabandham that, improper though the act may be, she will not refrain from taking up the *maḍal*.
+
+“Riding the maḍal” (*maḍal-ūrutal*, *maḍal-eṭukkai*) is described in the commentary on the *Tiruvāymoḻi* decad beginning *māsaṟu cōti* (5.3). In its ninth pāsuram Āḻvār expands upon it:
+
+**Original:** ஆணையென் தோழி! உலகு தோறலர் தூற்றி ஆம் கோணைகள் செய்து குதிரியாய் மடலூர்துமே  
+**IAST:** *āṇai eṉ tōḻi! ulaku tōṟu alar tūṟṟi, ām kōṇaikaḷ ceytu, kutiriyāy maṭal ūrṭumē.*  
+**Translation:** “I swear it, my friend! In every place of the world I shall spread scandal, do whatever wayward acts are needed, become an uncontrollable woman, and ride the maḍal.”
+
+Here *kutiri* means “a woman who submits to no one.” When a lover or beloved is unable to bear separation, he or she draws the absent beloved as a picture, stares at it without taking the eyes away, gives up food and sleep, allows no moisture to nourish the body, lets the hair hang loose, marks or colors the body with the palmyra strip called the *maḍal*, goes everywhere publicly blaming the beloved, and proclaims all the sufferings that have occurred. This is the practice called riding the *maḍal*.
+
+In the two *Tirumaḍal* works Āḻvār himself examines at length whether this practice is proper or improper and states his conclusion. In both works he argues that, for those who dwell on this earth ruled by Bhūmi Pirāṭṭi -- who is as though love for the Lord itself has taken embodied form -- love (*kāma*) is the chief human goal (*puruṣārtha*), and liberation is something to be rejected in the rhetoric of the heroine. Even if such a liberation exists, he makes clear that love is the superior goal. He explains how this love arose in him, how his mother and others first appeared to seek remedies for it and then withdrew, and how, since he must now obtain Him through his own effort and has understood that the other means will not yield the desired result, he has resolved that taking up the *maḍal* is fitting.
+
+At the outset he intends to say that the goals to be sought by those who live on earth are only three, and among them love is the greatest. To make this point he first portrays the earth herself as a jewel among women, furnished with all the marks of a woman in love with the Lord, and gives her suitable epithets. Though the prabandham is a single poem, the commentary explains it in separate portions; the divisions of the lines are to be understood from the printed mūlam.
+
+---
+
+# Commentary Units
+</details>
+
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 vayalAli maNavALan with thAyAr

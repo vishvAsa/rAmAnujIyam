@@ -310,4 +310,38 @@ How long will you desire for them?
 - *nammai aLikkum pirAkkaL* – The lords who uplift us. sarvESvaran would keep us inside him \[in subtle form\] some times \[during deluge\] and also would keep us in samsAram as said in perumAL thirumozhi 5.1 “*tharu thuyaram thadAyEl*” (not removing the sufferings which were given by you); the nature of SrIvaishNavas is such that, when associating with them, we would think that “even samsAram (material realm) is a fine place to be”. AzhwAr himself said in thiruvAimozhi 8.10.3 “… *naRumAvirai nAL malar adik kIzh pugudhaluRumO*” (When SrIvaishNavas are present here, would it be apt for me to reach the very fragrant fresh lotus feet of vAmanan emperumAn?).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The Lord of the [truly] great ones; the Father who, that the immortals' hardship might cease, on that day fed them the rare nectar — those, behold, who babble [in ecstasy] of those able to babble of his greatness are the benefactors who cherish us in the life to come and in this life. Commentary. (Perumakkaḷ) Those, behold, who babble of those able to babble of the greatness of him — who is Lord (īśvara) even of all the gods, Brahmā, Īśāna, and the rest, and who was their protector (rakṣaka) through the giving of the nectar and the like (amṛta-pradānādi) — those are the masters who protect us at all times — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பெருமக்களுள்ளவர் தம்பெருமானை* அமரர்கட்கு
+அருமையொழிய அன்று ஆரமுதூட்டிய அப்பனை*
+பெருமைபிதற்றவல்லாரைப் பிதற்றுமவர்கண்டீர்*
+வருமையும் இம்மையும் நம்மையளிக்கும்பிராக்களே.
+
+**IAST-style transliteration**
+
+perumakkaḷuḷḷavar tamperumāṉai* amararkaṭku
+arumaiyoḻiya aṉṟu āramutūṭṭiya appaṉai*
+perumaipitaṟṟavallāraip pitaṟṟumavarkaṇṭīr*
+varumaiyum immaiyum nammaiyaḷikkumpirākkaḷē.
+
+**English translation of the pāsuram**
+
+He, the father and Lord of those great ones, removed the immortals’ want and once fed them their desired nectar. Those who speak of the greatness of people capable of passionately recounting that Lord’s excellence are the beneficent masters who protect us here and hereafter.
+
+**English translation of the commentary — Avatārikā**
+
+People overcome by remembering how the Lord fulfills the wishes even of those seeking other benefits, and who speak about those who recount his goodness, are our protecting masters in this world and beyond.
+
+**English translation of the commentary — Vyākhyāna**
+
+He is the sovereign of the undeluded immortals, who exist eternally through their acceptance of service to him. He is also the supreme relative who gave Indra and other gods the nectar of unsurpassed enjoyment, removing their poverty. Persons captivated by this immense favor speak of him in an unrestrained manner. Those who cherish and speak of such speakers are our lords.
+</details>
 </details>

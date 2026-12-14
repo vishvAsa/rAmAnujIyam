@@ -339,4 +339,22 @@ See nampiLLai‘s vyAkyAnam.
 - *ini* – Even if the past is gone, at least in future she wants to be united with emperumAn. It is also explained that – AzhwAr is feeling for the time lost with emperumAn until now. srI rAmAyaNam yudhdha kANdam 5.5 is quoted here: “*na mE dhukkam priyA dhUrE*” – I am not grieving for my dear (sIthA) being far away; if I took up a journey, I can easily reach her; “*na mE dhukkam hruthEthi vA*” – I am not grieving that this separation was caused by a rAkshasa, by cutting off his head, that grief will be eliminated; “*EthadhEvAnusOchAmi*”  – this is my only grief; “*vayOsyA hyathivarththathE*” – \[that is,\] I can never bring back the lost time. So, AzhwAr‘s state of separation from emperumAn is like srI rAma‘s separation from sIthA pirAtti.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வேவாரா வேட்கை நோய் மெல்லாவி யுள்ளுலர்த்த, ஓவாதிராப்பக லுன்பாலே வீழ்த்தொழிந்தாய், மாவாய் பிளந்து மருதிடைபோய் மண்ணளந்த, மூவா முதல்வா இனியெம்மைச் சோரேலே. Verse. O ageless primal Lord who split the horse-demon's mouth, passed between the maruta trees, and measured out the earth! The affliction of desire, unquenchable, dries up my tender inner life; ceaselessly, night and day, you have cast me down at your side. Now do not let me slip away. Commentary. (வேவாரா) Though my tender inner life — which is unburnable (adāhya) — should come to its end, still, without ceasing, by your qualities and sportive deeds (guṇa-ceṣṭita) you have made the affliction of desire burn me, so that ceaselessly, night and day, I lie fallen at your side. Henceforth you must not let this servant slip away — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O undecaying Primeval One, who split the horse-demon's mouth, went between the twin trees, and measured the earth! The unquenched fever of longing dries our tender souls within. Day and night without pause You have cast us helplessly upon Yourself. Do not abandon us hereafter!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The Lord now joins the heroine and relieves all her distress. Addressing Him directly, she prays that He never leave her again.
+
+**Vyākhyāna:** “The fever of longing”: Not suffering that assails one for a few days and then ceases, but the pain of separation that increases and oppresses ever more fiercely; it torments even the self, which has no material weight. Day and night You showed me Your qualities, acts and other excellences, drew me wholly to Yourself, and then left me. “Who split the horse's mouth”: You destroyed Keśī, passed between the twin *yamala-arjuna* trees and graciously measured the worlds, thereby removing the peril that Mahābali had brought upon Indra. As though You had done nothing, You returned again to the protection of the world. Just so, You removed my hindrance, came to unite with me in my utter desolation and restored me to life. Do not leave me again.
+</details>
 </details>

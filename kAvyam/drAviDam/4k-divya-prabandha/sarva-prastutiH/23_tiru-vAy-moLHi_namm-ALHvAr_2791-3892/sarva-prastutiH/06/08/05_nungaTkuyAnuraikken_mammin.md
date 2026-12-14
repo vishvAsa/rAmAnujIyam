@@ -293,4 +293,9 @@ See nampiLLai‘s vyAkyAnam.
 - *idhuvO thakkavARu enminE* – Wherever he is, you words should be the same. Does it fit your mercy to steal the heart of others and keep yours as well? If we say that he does not have AnruSamsyam (mercy), that means he himself does not exist. As \[his\] compassion which is part of such mercy is not seen by us in us, tell him that he does not have that. For the one who is boasting of his compassion, there is nothing more damaging than this; so tell him this only.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நுங்கட்கு யானுரைக்கேன் வம்மின் யான் வளர்த்த கிளிகாள்! வெங்கட் புள்ளூர்ந்து வந்து வினையேனை நெஞ்சங் கவர்ந்த செங்கண் கருமுகிலைச் செய்ய வாய்ச் செழுங்கற்பகத்தை எங்குச்சென்றாகிலுங் கண்டு இதுவோ தக்கவாறு? என்மினே. Verse. I will tell [it] to you — come, O parrots that I reared! Riding the fierce-eyed bird [Garuḍa], [he] came, and stole away the heart of me, the ill-fated one — the dark cloud of red eyes, the rich wish-tree (kaṟpaka) of the red mouth: wherever [he be], go [and] behold [him], and say [to him]: “Is this your fitting way?” Commentary. (நுங்கட்கு) [He] came, mounted upon Periya Tiruvaṭi (Garuḍa) — [Garuḍa] by whose cruel gaze the hostile folk are burnt [as by] the fire of dissolution (krūrāvalokana-kālānala-dagdha-pratikūla-jana) — and united with me; and, at the time of [his] parting, by [his] utterly-cool, reviving-of-the-dead divine glances (atiśītaḷa, mṛtasañjīvana, divya-kaṭākṣa), by [his] utterly sweet (atimadhura) coaxing words, by the beauty of [his] sacred body, and by the embrace (pariṣvaṅga) that is the giving of [his very] self (ātma-dāna-rūpa), robbed away all my faculties, mind and the rest (manaḥ- prabhṛti-sakala-karaṇa), and went [his way]. Him, having gone [even] to the Sacred Land, behold, and say: “Is THIS your fitting way?” — [So] she speaks to the parrots she reared — so she says.
+</details>
 </details>

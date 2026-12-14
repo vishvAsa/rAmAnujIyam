@@ -274,4 +274,38 @@ See nampiLLai‘s vyAkyAnam.
 - *en kaNgaLE* – My eyes desired to worship him and to see him. Like SrI bharathAzhwAn praised iLaiya perumAL (lakshmaNa) for following SrI rAma, and himself desired for lakshmaNa’s activities too.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Worshipping and worshipping you to the full with [my] hands, day after day, without ceasing even for a moment's span — O Supreme who repose, mounting the hooded serpent! — my eyes long to behold you [and take you in], truly [to their fill]. Commentary. (Kaikaḷ-āra) O Supreme who repose mounting the hooded serpent! — my eyes, worshipping you to the full with [my] hands at all times, without ceasing even for a single moment (kṣaṇa-mātra), long to behold you truly [and take you in] — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கைகளாலாரத் தொழுதுதொழுது உன்னை*
+வைகலும்மாத்திரைப்போதும் ஓர்வீடின்றி*
+பைகொள்பாம்பேறி உறைபரனே!* உன்னை
+மெய்கொள்ளக்காண விரும்பும் என்கண்களே.
+
+**IAST-style transliteration**
+
+kaikaḷālārat toḻututoḻutu uṉṉai*
+vaikalummāttiraippōtum ōrvīṭiṉṟi*
+paikoḷpāmpēṟi uṟaiparaṉē!* uṉṉai
+meykoḷḷakkāṇa virumpum eṉkaṇkaḷē.
+
+**English translation of the pāsuram**
+
+“O supreme One resting upon the hooded serpent!” My eyes wish to see you bodily and truly, while my hands go on worshiping you fully, again and again, without interruption even for the duration of a moment, every day.
+
+**English translation of the commentary — Avatārikā**
+
+The eyes say, “We want both the service performed by the hands and the vision that is our own proper activity.”
+
+**English translation of the commentary — Vyākhyāna**
+
+“Worship with the hands”: the hands must salute you to the point of satisfying their thirst, repeatedly and forever, without stopping even for an instant. “Upon the expanded-hooded serpent”: you are glorious through resting upon Śrī Ananta, whose hoods have opened from the pleasure of contact with you. The eyes long to see you in reality, not merely in the manner of a mental image or apparition.
+</details>
 </details>

@@ -283,4 +283,38 @@ See nampiLLai‘s vyAkyAnam.
 - *maRRu oruvar kavi ERkumE* – After being like this, can I praise anyone other than bhagavAn? Also explained as – Am I fit to being the poet who praise others? Another explanation – Will I engage in hearing the praises of other poets?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Having become the poet of him who — resolving “even if [it take] going on and on [birth after birth], I will [at last] behold and end their taking birth” — intently, again and again, created the world, [so that souls might] cast off this body which drives [them] on and on through many days [of transmigration] — henceforth, for ever and ever, shall the poetry of any other one befit me? Commentary. (Niṉṟu) Having become the poet of the supremely compassionate one (parama-kāruṇika) — who, resolving “Knowing us at some time or other, [these souls] must, casting off this body which [now] causes these souls to enter this transmigration (saṃsāra) that drives [them] on for many days, be brought out of transmigration,” and, attentive (avahita) to that end, created the world — for me, shall the poetry of any other one henceforth be fit [to compose]? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நின்றுநின்றுபலநாளுய்க்கும் இத்வுடல்நீங்கிப்போய்*
+சென்றுசென்றாகிலுங்கண்டு சன்மங்கழிப்பானெண்ணி*
+ஒன்றியொன்றிஉலகம்படைத்தான் கவியாயினேற்கு*
+என்றுமென்றும்இனி மற்றொருவர்கவியேற்குமே?
+
+**IAST-style transliteration**
+
+niṉṟuniṉṟupalanāḷuykkum itvuṭalnīṅkippōy*
+ceṉṟuceṉṟākiluṅkaṇṭu caṉmaṅkaḻippāṉeṇṇi*
+oṉṟiyoṉṟiulakampaṭaittāṉ kaviyāyiṉēṟku*
+eṉṟumeṉṟumiṉi maṟṟoruvarkaviyēṟkumē?
+
+**English translation of the pāsuram**
+
+He created the world in earnest, intending that its souls should, even after long days of waiting, cast off this body and be rid of birth by eventually beholding him. I am a poet of that Lord; how can I ever again be a poet of anyone else?
+
+**English translation of the commentary — Avatārikā**
+
+Since I am a poet who belongs to the sovereign Lord, writing hymns in praise of others would be unfitting for me.
+
+**English translation of the commentary — Vyākhyāna**
+
+This explains the verse as a whole: he created the worlds with resolute intent that souls, even should the process take very long, might cast aside bodies that torment the self and escape further birth. As a poet belonging to him, I cannot fittingly praise any other for as long as time endures. “Eventually to see” may alternatively mean “even if it is only after a very long period, to behold the Lord himself.”
+</details>
 </details>

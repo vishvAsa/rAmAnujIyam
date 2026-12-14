@@ -263,4 +263,9 @@ When asked “But, can you not find a place where it (smile) is not present?”,
 - *onRum* … – She is saying “I started searching ‘if there is any place where I can escape and be saved’; but I am not seeing any such place”; alternatively, she is saying “I can only see the previously explained beauty causing harm, but not finding any place to escape”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என்று நின்றே திகழும் செய்ய வீன்சுடர் வெண்மின்னுக்கொல்? அன்றி யென்னாவியடும் அணிமுத்தங்கொலோ? அறியேன் குன்றமெடுத்த பிரான் முறுவல் எனதாவியடும் ஒன்றுமறிகின்றிலேன் அன்னைமீர்! எனக்குய்விடமே. Verse. Is it white lightning (veṇ-miṉṉu) that ever stands and shines, giving forth a red radiance? Or is it a row of beautiful pearls (aṇi-muttam) that slays my soul? I know not. The smile (muṟuval) of the Benefactor who lifted the hill slays my soul! I know not one [place], O mothers, of refuge (uyviṭam) for me! Commentary. (என்று நின்றே) Is it a white lightning, giving forth a red radiance, ever standing and shining, not vanishing [once it has] appeared? Or [rather], is it a beautiful row of pearls that [ever] pains (nōvu paṭuttal) my soul (ātman)? I know not. The smile (muṟuval)  of  Kṛṣṇa  —  [he  who,]  having  wrought  the  lifting  of  Govardhana (govardhanoddharaṇa), is of a gracious nature toward those who resort to him (āśritarpakkal anugraha-śīla) — [ever] harries my life-breath (prāṇa). O mothers! I know not one [place] where [I might] escape the harrying that has come through his sacred beauty (tiruaḻaku) and be revived (ujjīvana) — so she says.
+</details>
 </details>

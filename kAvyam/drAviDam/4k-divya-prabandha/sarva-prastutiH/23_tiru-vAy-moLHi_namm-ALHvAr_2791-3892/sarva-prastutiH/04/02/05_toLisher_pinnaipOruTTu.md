@@ -267,4 +267,32 @@ See nampiLLai‘s vyAkyAnam.
 - *endhan mAdhar* – My daughter. Is my daughter as strong as he (krishNa) who took birth \[in a prison cell\], broke the shackles and escaped from there, fought and killed pUthanA, SakatAsura, yamaLArjuna et al, having scarred feet as said in mudhal thiruvanthAdhi 21 “*thazhumbu irundha thAL sakatam sAdi*” (having a scar in the feet due to kicking the SakatAsura)? She is like a tender deer, who has a slender waist which will break simply if touched.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தோளிசேர் பின்னை பொருட்டெருதேழ் தழீ இக் கோளியார் கோவலனார் குடக் கூத்தனார், தாளிணை மேலணி தண்ணந்துழாயென்றே நாளுநாள், நைகின்றதால் என் தன் மாதரே. Verse. “The cool, beautiful tuḷasī that adorns the paired feet of the Cowherd, the potdancer, the mighty one who embraced [conquered] the seven bulls for the sake of Piṉṉai (Nappiṉṉai) of [lovely] shoulders!” — only this, day after day, my [darling] woman[- child] pines away. Commentary. (தோளிசேர்) Day after day my woman[-child] pines for the cool, beautiful tuḷasī worn upon the paired feet of the Lord of bounteous Dvārakā — who, to wed Nappiṉṉai Pirāṭṭi (who, by the beauty of her divine limbs, was the equal (sadṛśī) of the Lord of bounteous Dvārakā himself, [a Lord] surpassing [all] by the beauty of his sacred shoulders), embraced [and subdued] the seven bulls, and, for the enriching of the eyes of those who resort to him (āśrita-jana-nayana-samṛddhy-artha), danced the pot-dance — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தோளிசேர்பின்னைபொருட்டு எருதேழ்தழீஇக்
+கோளியார் கோவலனார் குடக்கூத்தனார்
+தாளிணைமேலணி தண்ணந்துழாயென்றே
+நாளுநாள் நைகின்றதால் என்தன்மாதரே.
+
+**IAST transliteration**
+
+tōḷicērpiṉṉaiporuṭṭu erutēḻtaḻīik
+kōḷiyār kōvalaṉār kuṭakkūttaṉār
+tāḷiṇaimēlaṇi taṇṇantuḻāyeṉṟē
+nāḷunāḷ naikiṉṟatāl eṉtaṉmātarē.
+
+**Verse translation:** “The cool tulasī adorning the two feet of the noble cowherd, the dancer with pots, who for the sake of lovely-shouldered Nappiṉṉai embraced and subdued the seven bulls!” So my own daughter wastes away day after day, O women!
+
+**Commentary — introductory note:** The mother says her daughter longs for the tulasī upon the feet of Kṛṣṇa, who subdued the seven bulls to win Nappiṉṉai Pirāṭṭi.
+
+**Commentary — detailed explanation:** For Nappiṉṉai—his equal in character, age, and established virtues, yet possessed of a distinct excellence in the beauty of her shoulders—he embraced and subdued the seven bulls. He and his companions were noble and proud in a manner befitting them. “Day after day” means every day without interruption.
+</details>
 </details>

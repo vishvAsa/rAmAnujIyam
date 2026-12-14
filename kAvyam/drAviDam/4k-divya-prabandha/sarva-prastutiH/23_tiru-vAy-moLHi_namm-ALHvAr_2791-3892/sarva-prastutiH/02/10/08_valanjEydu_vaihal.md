@@ -331,4 +331,22 @@ thirumalai is the abode of the temple of amazing lord krishNa who does favourabl
 भक्त प्रियुडु, अद्भुतमैन आकर्षण उन्न कृष्णुडि आलयमु ई तिरुमललो उंदि; अटुवंटि ई तिरुमल परमपद निवासुलैन नित्यसूरुलचे प्रियाति प्रियंगा सेविंचबडुतुंदि. आत्म तन शक्तिनंता ई तिरुमल चुट्टू प्रदक्षिणलु चेसि ई भगवानुडिकि दग्गर कावडंलो उपयोगिंचालि कानी लौकिक व्यवहाराललो आ शक्तिनि व्यर्धं कानीयकूडदु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வலம்செய்து வைகல் வலங்கழியாதே, வலம்செய்யும் ஆய மாயவன் கோயில், வலம்செய்யும் வானோர் மாலிருஞ்சோலை, வலம்செய்து நாளும் மருவுதல் வழக்கே. Verse. Doing service, not wasting away your strength day by day — the temple of the wondrous Cowherd (Māyavaṉ) who [himself] does mighty deeds, Māliruñcōlai which the heaven-dwellers circumambulate: to circumambulate and cleave to it daily is the [right] way. Commentary. (வலம் செய்து) Not wasting your precious strength (bala) by expending it (viniyoga) on despicable objects (heya-viṣaya): daily to circumambulate and cleave to Tirumāliruñcōlai — where both the Lord, who is wondrous (āścarya-bhūta) and accessible to those who resort to him (āśrita-sulabha), and the never-wearying immortals circumambulate and experience [him] — this is the [right] way — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Do not waste the merit you have gained in daily pursuits. The customary way is to circle and approach Māliruñcōlai every day—the hill the celestials circumambulate, the temple of the wondrous Cowherd who Himself goes round it.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** To go to Tirumalai and circumambulate it continually is the proper rule of life.
+
+**Vyākhyāna:** “Without wasting what you have gained”: Having acquired good strength or meritorious results, do not dissipate them through attachment to mean sensory objects. “The wondrous Cowherd who circumambulates”: Even Kṛṣṇa Himself, that marvelous Lord, circumambulates Tirumalai together with us. The term for “circumambulating” may also carry the sense of giving strength or benefits. “The celestials go round it”: The tireless immortals themselves join the Lord in going around His mountain. Therefore visiting and circumambulating daily is the fitting practice.
+</details>
 </details>

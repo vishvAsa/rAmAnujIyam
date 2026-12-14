@@ -239,4 +239,9 @@ See nampiLLai‘s vyAkyAnam.
 - *avvAy anRi* – Other than this place. Other than this smiling form. In SrI rAmAyaNam AraNya kANdam 63.12, first the nature of sIthAp pirAtti is said as “*kAnthasmithA*” (one who has a gentle smile) and was then said as “*jAthahAsA*” (smiling) to differentiate the change in her state after becoming joyful at that time.  I don’t know about any other mercy of his. Implies, AzhwAr is satisfied with this and does not need anything else.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+செவ்வாயுந்தி வெண்பல் சுடர்க்குழை தம்மோடு எவ்வாய்ச் சுடரும் தம்மில் முன்வளாய்க் கொள்ளச் செவ்வாய் முறுவலோடு எனதுள்ளத்திருந்த அவ்வாயன்றி யானறியேன் மற்றருளே. Verse. With his red mouth, navel, white teeth, and radiant ear-ornaments, gathering up before [me] all radiances into themselves — he who abode within my heart with the smile on his red mouth: save that [his attachment], I know no other grace. Commentary. (செவ்வாயுந்தி) This [verse] further elaborates that very attachment (abhiniveśa). Out of the boundless love (niravadhika-prīti) born of the union in which he united with me, gathering up and holding back the beauty of his sacred coral [lips] and all the boundless radiance (niravadhikatejas) residing in his other divine limbs and divine ornaments (divyaavayava-divya-bhūṣaṇa), so that before me the flood of light from his sacred face (tiru-mukha) overflowed and issued forth — save that quality of attachment (abhiniveśa-guṇa) with which he abode within my heart, smiling on his red mouth, I count no other quality as a [real] quality, so he says.
+</details>
 </details>

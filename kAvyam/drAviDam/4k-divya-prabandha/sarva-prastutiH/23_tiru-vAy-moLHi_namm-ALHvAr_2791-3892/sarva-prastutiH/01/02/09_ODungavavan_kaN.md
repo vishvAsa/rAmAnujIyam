@@ -378,4 +378,22 @@ As one gives up everything unto the master (bhagavAn), avidhyA (ignorance) etc a
 भगवानुडिकि शरणागति चेसिन तरुवात अज्ञानमु तॊलगि आत्म  ज्ञानं विकसिस्तुंदि.  आ तरुवात, ताननु तानु भगवानुडिकि समर्पिंचुकॊनि ई शरीरमु विडिचिन तरुवात नित्य कैंकार्यान्नि प्रसादिंचमनि वेडुकोवच्चु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+When [these instruments] subside in Him, all [obstacles] subside as well; thereafter, await only the moment when the body itself is cast off. (Oduṅga) When the instruments are thus made to subside in Him, all the obstacles to service of the Lord (bhagavat-kaiṅkarya) depart. Then wait only until this body — which is [the final obstacle] — falls away; that alone is the delay that remains, he says. TRANSLATOR’S NOTE Once the faculties are fixed on God, the inner impediments dissolve; only the outer impediment, the present body, remains — and it will drop of itself in due time. The devotee’s work is essentially done; what is left is patient waiting.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Once you become absorbed in Him, everything else will fall away. Consider only the moment when the body itself falls away.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The ninth verse declares that by resorting to the Lord, all karmas obstructing the attainment of God will perish; only the end of the present body remains to delay realization.
+
+**Vyākhyāna:** “When you become absorbed ...”: Upon resorting to Him, all contractions resulting from ignorance and the other impediments disappear. “Body” (*ākkai*) is the designation for the embodied physical form.
+</details>
 </details>

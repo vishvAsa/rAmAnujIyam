@@ -320,4 +320,24 @@ In 8th pAsuram, AzhwAr says “*vazhininRa valvinai mALviththu*” – once surr
 - mAdhavanAr – Only if pirAtti is advising him by being nearby, he will remove the sins. pirAtti says “On one side, there is birth and on the other side, there is death. In between there are diseases. How can you see his (the one who surrenders) mistakes? If you have to cite the mistakes and ignore him (to suffer in this samsAram), you have to give up on every one. Forgive him” and emperumAn says “forgiven” to satisfy her.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Mādhava of comely form, who raised the slaying bird upon His banner — [with Śrī] He will drive away your evil karmas in the snapping of a finger. (Kaḍivār) He grants it standing together with the Lady, even as He gave [Himself] to Garuḍa (Periya Tiruvaḍi); and the obstacles to it, too, He removes in a single instant
+
+(kṣaṇa), he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+In a measure no longer than an instant, Mādhava, whose very nature is beautiful and who lifts Garuḍa, the fierce, striking bird, as His flag, removes all evil deeds.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The tenth verse says that the Lord comes with Periya Pirāṭṭi and removes impediments here and now.
+
+**Vyākhyāna:** “He removes evil deeds”: It is His nature to eliminate obstructing karma. “In the measure of a word”: In a single instant. “He bears as His banner the fierce bird”: It is His nature to lift Garuḍa, the great divine bird who destroys enemies in protecting devotees, as His emblem. Another interpretation is that just as He took Garuḍa into His service, He similarly takes into His care people who seek Him today. “Mādhava” identifies Him as the Consort of Śrī.
+</details>
 </details>

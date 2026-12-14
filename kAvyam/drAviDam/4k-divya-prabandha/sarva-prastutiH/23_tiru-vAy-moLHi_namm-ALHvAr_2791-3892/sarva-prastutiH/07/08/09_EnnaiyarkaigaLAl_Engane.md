@@ -239,4 +239,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ulappu illai nuNukkangaLE* – There is no end for your greatness. As said in “*aNIyAmsam* *aNIyasAm*” (one who is very subtle), AthmAs have pervaded achith (insentient objects) everywhere, and emperumAn is pervading both AthmAs and achith, in a subtle manner.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என்ன வியற்கைகளால் எங்ஙனே நின்றிட்டாய் என் கண்ணா! துன்னு கரசரணம் முதலாக எல்லா வுறுப்பும் உன்னு சுவை யொளி ஊறொலி நாற்றம் முற்றும் நீயே உன்னை யுணர வுறில் உலப்பில்லை நுணுக்கங்களே. Verse. By what [manner of] natural-workings, [and] in what manner, do you [thus] stand, O my Kaṇṇaṉ! — being [the disposer of] all the members, hand [and] foot and the rest, closely-set [in the body]; being [the disposer of] all — taste, form [light], touch, sound, smell, [as] one contemplates [them]! If one set [oneself] to know you, there is no end (ulappillai) to [your] subtleties (nuṇukkam)! Commentary. (என்ன வியற்கைகள்) Possessed of what [manner of] natures, and in what aspect (ākāra), do you stand? O Kṛṣṇa, [so] accessible (bhavya) to me — if one set [oneself] to contemplate (anusandhāna) you, [who are] the disposer of all the members (avayava), the closely-set hand [and] foot and the rest (kara-caraṇa), and of all these — taste, form, touch, sound, smell (rasa, rūpa, sparśa, śabda, gandha) — there is no end to your [wondrous] distinctiveness (vailakṣaṇya) — so he says.
+</details>
 </details>

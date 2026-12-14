@@ -376,4 +376,24 @@ Similar to nampiLLai‘s vyAkyAnam.
 - *ini unadhu vAyalagil innadisil vaippArai nAdAyE* – Even if he comes now, the lost lustre and colour will not be back. You go and seek out your caretaker now. periya thirumalai nambi had a small archchA vigraham (idol) of krishNa named “veNNeykkAdum piLLai” (one who dances for butter) in his thiruvArAdhanam. In his last moments, he asked to remove the screen in front of the thiruvArAdhana perumAL and said to the emperumAn “*sAyalodu maNimAmai thaLarndhEn nAn, ini unadhu vAyalagil innadisil vaippArai nAdAyE”* (My time is up here, you have to find someone who will worship you in this world).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Are you not [the one to be] my messenger to Nedumāl, O little myna? When I said, ‘tell my sickness,’ you sat there and told it not. My grace and lovely golden hue have faded; I have wasted away. Now seek out [for yourself] those who will set sweet food in your beak.
+
+(Nīyalaiyē) Looking at the myna, which has itself grown languid at the sight of her languishing, she says: ‘When I bade you tell my sickness to Him whose very nature it is to belong to me, you sat there and did not tell — was it not you? My life is at its end. Go now, and seek out another protector for yourself, [since I can keep you no longer].’ TRANSLATOR’S NOTE A heartbreaking practical detail: the heroine, sure she is dying, releases the pet bird she has raised to find another keeper. Under the allegory, it marks the soul’s felt nearness to extinction in God’s absence — the very extremity that (in the next decad) moves the Lord to relent.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Are you not the one, little talking bird, to whom I said, “Go as my messenger to the great Lord and speak of my illness,” and yet you remained silent? I have lost my lovely manner and jewel-like complexion. Now find someone else who will place sweet cooked food in your mouth.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the eighth verse she relates to a small speaking bird the great despair that has overtaken her in separation from God.
+
+**Vyākhyāna:** “Are you not ...”: Are you not the very bird who today grew distressed at seeing my exhaustion? I commanded you to be my messenger to the Lord, who cannot bear the sorrow of those who seek Him and is deeply concerned for them, and to declare the severe pain of my separation. Yet, with the self-indulgence of a pampered child, you would not speak. “My beauty and complexion ...”: I have lost both my bodily grace and fair complexion. Now seek someone else who knows your nature and will rear and feed you; I am finished.
+</details>
 </details>
