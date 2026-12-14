@@ -274,4 +274,11 @@ See nampiLLai‘s vyAkyAnam.
 - *nURE sonna Or Ayiram …* – Just as gifts are given in separate packages, AzhwAr sang these pAsurams in hundreds. Just as we see kANdam, parvam etc in mahAbhAratham, SrI rAmAyaNam etc, AzhwAr composed this prabandham in hundreds to facilitate easy memorising/understanding for the readers. This decad will cause pain in the hearts of nithyasUris \[This is to say that their hearts will be captured by this decad – as being captured is painful in worldly aspects, similar narration is done by AzhwAr\]; alternative explanation – this will bestow the lord of nithyasUris.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆறா மதயானை யடர்த்தவன் தன்னை சேறார் வயல் தென்குருகூர்ச் சடகோபன் நூறே சொன்ன ஓராயிரத்துள் இப்பத்தும் ஏறே தரும் வானவர் தம் இன்னுயிர்க்கே. Verse.  On  him  who  crushed  the  unabating  rut-elephant [Kuvalayāpīḍa] — [as sung by] Caṭakōpaṉ of southern Kurukūr of muddy fields — of the thousand uttered in hundreds [i.e. decades], these ten too will grant [him who is] the very lord of the dear life of the celestials. Commentary. (ஆறா மதயானை) These ten too, [sung] on him who — just as he destroyed the hostile foes (pratikūla-nirasana) — removed all my sorrow (duḥkha), will grant [him who is] the very lord of the dear life of the celestials — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 9 . 5 திருவாய்மொழி ஒன்பதாம் பத்து Ninth Pattu · Decade 5
+</details>
 </details>

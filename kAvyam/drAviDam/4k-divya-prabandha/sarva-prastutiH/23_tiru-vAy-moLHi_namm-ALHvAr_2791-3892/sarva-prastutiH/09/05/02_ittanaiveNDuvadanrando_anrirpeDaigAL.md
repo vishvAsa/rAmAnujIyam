@@ -245,4 +245,9 @@ They ask “What did we do?” parAnguSa nAyaki says,
 - *aththanaiyum ini …* – She is saying “Now, they should not be like this! Due to their focus, I am ending up with his thoughts only!” As my life is in his hands, why should I hold on to your feet for my protection?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இத்தனை வேண்டுவதன்றந்தோ! அன்றிற்பேடைகாள்! எத்தனை நீரும் நுஞ்சேவலும் கரைந்தேங்குதிர் வித்தகன் கோவிந்தன் மெய்யல்லனொருவர்க்கும் அத்தனையாம் இனியென்னுயிர் அவன் கையதே. Verse. [All] this is not needed — alas! — O hen-curlews (aṉṟil)! How much do you and your mates cry and yearn? The clever one, Govinda, is not true to anyone — that is [just how] he is. Now my life is [already] in his hand [to end]. Commentary. (இத்தனை) O hen-curlews! You and your mates cry and yearn; [but] "for those who would call and hand over my life, all this is not needed" — [she says]. And when [the birds reply,] "He whose very sustenance (dhāraka) is his union with you — must you speak such cruelty of him, [merely] because he parts from you for a single moment (kṣaṇa)? Surely he will come of himself" — [she says:] He [only] seems like one of loving nature (praṇaya-svabhāva) — that is all, mark you. He is not truly affectionate (sneha) to anyone. That being so, is there any [real] thing [called] "his coming"? Now my life is [as good as] ended — so she says.
+</details>
 </details>

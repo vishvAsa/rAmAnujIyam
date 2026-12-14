@@ -313,4 +313,38 @@ See nampiLLai‘s vyAkyAnam.
 - *uLan AgavE* – emperumAn is said to sustain others by his arrival as said in SrI rAmAyaNam ayOdhyA kANdam 59.3 “… *ASayA yadhivA rAma: …*” (sumanthra says – hoping that SrI rAma will return, I stayed with guha for many days) – when such emperumAn sustains himself by hearing my pAsurams, will I sing any one else? Like it is said in thaiththiriya upanishath “*asannEva*” (similar to achith) – when a samsAri AthmA (bound soul) does not reach bhagavAn, it is as good as achith (insentient), emperumAn considers himself to be non-existing when he is not with me – thus he arrived here \[to accept me\]. What will happen to him who descended here to make me sing his praises, if I go and praise some one else? That being the case, it is apt for you to be like me.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Though it be an offence to say it, [yet] I will say it; hear me! I will not give the sweet poetry on my tongue to any [other] one — so long as there abides my Elephant [Lord], my Father, my Master, at Tiruvēṅkaṭam where the bees hum “teṉṉā, teṉā.” Commentary. (Soṉṉāl) Though it be a fault to say so, I will say it; hear me: in this Godaverse world I have been granted a nature (prakṛti) unfit to compose poetry upon any but the Lord — so long as there abides my Elephant-Lord, my Father, my Master, at Tiruvēṅkaṭam where the bees hum. Thus he speaks of his own gain (svalābha) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சொன்னால்விரோதமிது ஆகிலும் சொல்லுவன்கேண்மினோ*
+என்னாவிலின்கவி யானொருவர்க்குங்கொடுக்கிலேன்*
+தென்னாதெனாவென்று வண்டுமுரல்திருவேங்கடத்து*
+என்னானைஎன்னப்பன் எம்பெருமான்உளனாகவே.
+
+**IAST-style transliteration**
+
+coṉṉālvirōtamitu ākilum colluvaṉkēṇmiṉō*
+eṉṉāviliṉkavi yāṉoruvarkkuṅkoṭukkilēṉ*
+teṉṉāteṉāveṉṟu vaṇṭumuraltiruvēṅkaṭattu*
+eṉṉāṉaieṉṉappaṉ emperumāṉuḷaṉākavē.
+
+**English translation of the pāsuram**
+
+Though what I say may offend you, I shall speak—listen! I will never give the sweet poetry of my tongue to another, for my own Lord, my father, my Master, dwells on Tiruvēṅkaṭam where bees hum “tennā, tenā” in delight.
+
+**English translation of the commentary — Avatārikā**
+
+Intending to give beneficial instruction to those praising others, the Āḻvār first states his own conviction to produce in them an inclination toward what is good.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Though it may offend”: the beneficial instruction I speak may be intolerable to you who pursue other benefits; nevertheless I cannot endure the ruin that awaits you, so I will not be silent. Another understanding is that merely prohibiting praise of others is not enough: moved by a jealous desire that your beautiful poems, properly suited to the Lord, belong to him alone, I speak. “Listen”: even if you will not put my instruction into practice, at least you must hear it. “I shall give none…”: the poems I produce are supremely delightful and worthy of the Lord alone; I cannot offer them to another. “Tiruvēṅkaṭam…”: he stands upon the supremely delightful sacred hill as the ever-new subject of my poetry, doing me an immense favor. As my master he prevents me from misdirecting poetry to an unworthy recipient, and he has come and waits to be celebrated through my songs.
+</details>
 </details>

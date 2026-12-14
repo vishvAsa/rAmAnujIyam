@@ -302,4 +302,22 @@ Like thiruvadi (hanumAn) who always meditates upon srI rAma’s acts of valour.
   - Approach srI rAma (who is the son of dhasaratha chakravarthy) and remove the ocean of samsAram (here nAL is explained as time in samsAram \[material realm\]).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+He who cut off the heads and shoulders of the king of ocean-girt Laṅkā — bow His feet upon your heads, and so cross over the ocean of [wearisome] days. (Nīļkaḍal) Bowing, with no bashfulness at all, with your very heads to the feet of our Lord — supremely gracious, whose one enjoyment is the destruction of His devotees’ foes — pass your time [in this world], he says. TRANSLATOR’S NOTE The slaying of Rāvaṇa is invoked not for its martial glory but as proof of the Lord’s one delight: removing whatever stands between Himself and His devotees. To such a protector one may bow without fear or shame.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He cut off the heads and arms of the king of Laṅkā, encircled by the vast ocean. Place His sacred feet upon your heads in worship, and pass across the ocean of days.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The seventh verse says: If, for you who are worshipping Him, each day stretches like an ocean because of your desire to behold Him, making time difficult to pass, spend it contemplating Rāma's heroic deeds and bowing with your heads at His feet. Another explanation is: Seek the son of Daśaratha, whose nature is to destroy the enemies of devotees, and become free of sorrow.
+
+**Vyākhyāna:** [The transcript places the following transitional note under “Vyākhyāna” after the seventh verse, but it describes the eighth verse.] In the eighth verse he says that the Lord removes all impediments from those who worship without seeking any other result, and bestows the imperishable treasure of service.
+</details>
 </details>

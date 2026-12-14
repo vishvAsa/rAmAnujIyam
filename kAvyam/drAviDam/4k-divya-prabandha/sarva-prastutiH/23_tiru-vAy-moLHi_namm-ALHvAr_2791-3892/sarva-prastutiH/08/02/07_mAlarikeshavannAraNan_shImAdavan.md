@@ -309,4 +309,9 @@ Still they continued to advice her and hence she says
 - *ungaLOdu …* – I have no relationship with all of you and hence you need not advice me.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மாலரி கேசவன் நாரணன் சீமாதவன் கோவிந்தன் வைகுந்தனென்றென்று ஓலமிடவென்னைப் பண்ணிவிட்டிட்டு ஒன்றும் உருவுஞ்சுவடுங்காட்டான் ஏலமலர்க்குழலன்னைமீர்காள்! என்னுடைத்தோழியர்காள்! என்செய்கேன் காலம் பல சென்றுங் காண்பதாணை உங்களோ டெங்க ளிடை யில்லையே. Verse. "Māl! Ari! Keśava! Nārāyaṇa! Śrī-Mādhava! Govinda! Vaikuṇṭha!" — thus, thus, he set me crying aloud, and then abandoned me, showing neither form nor trace. O mothers with fragrant flower-decked tresses! O my friends! What shall I do? Though many an age pass, I swear I will yet behold him. Between you and me — [if you oppose me] — there is no more bond. Commentary. (மாலரி) "Is there anyone who would long for him, who, though thus cried out to, does not show himself?" [If it be asked:] Having set me crying aloud — "[He is] loving to his dependents (āśrita-vatsala); remover of his dependents' distress (āśritārti-hara); of the nature to destroy his dependents' enemies; all-powerful (sarva-śakti); the treasury of every auspicious quality (samasta-kalyāṇa-guṇa-nidhi); the consort of Śrī (śriyaḥ- pati); of supreme graciousness (parama-śīla); dweller in Śrī Vaikuṇṭha" — he abandoned me and shows neither form nor trace. O mothers with fragrant flower-decked tresses! O my friends! What shall I do? This affliction (vyasana) is not to be borne. Though many an age pass, by your very oath I will not desist until I behold him. If you set yourselves in opposition to this, there is no more kinship with you either — so she says.
+</details>
 </details>

@@ -6766,3 +6766,1914 @@ or tastes and aptitudes and prakṛti sambandha or association with matter.
 भविता = आगप्पोगिऱाऩ्.
 </details>
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+We recite words of reverence to our teachers and to their teachers. And there, as the first and foremost, we choose as our refuge the divine Couple, the Lord and Lady of the worlds.
+
+**Sāraprakāśikā**
+
+Salutations to the great teacher Śrīnivāsācārya, devoted to Śrī Varadarāja.
+
+I bow to the lotus-seated beloved of the Lord of Hastigiri. By the mere glance of her sidelong eyes, every prosperity increases for human beings. [1]
+
+**Sāraprakāśikāsaṅgraha**
+
+Salutations to Śrī Parakāla Saṃyamīndra Mahādeśika.
+
+I worship the teacher Śrīnivāsa, another Śrīśailapūrṇa, foremost among those who know the truth concerning the meanings of the Śrībhāṣya and the sacred mysteries. [1]
+
+**Sāraprakāśikā**
+
+I bow to Hari, whose abode is Śrīraṅga and who bears the celebrated name Varavara; his dwelling-place in this world serves to reveal him to people such as myself.
+
+I worship the faultless Śrī Śrīnivāsa, who obtained spiritual standing through the compassion of Śrī Rāghava Saṃyamīndra, who again entrusted the protection of his own self to the boons granted by the illustrious Kauśika Deśikendra, and who received the twofold Vedānta from the great teacher Śrīvāsa Vidyānidhi, born in the Vādhūla lineage. [3]
+
+Some wise men regard him as Kesara-bhūṣaṇa; some as Nāthamuni; some, on account of his host of virtues, as Yāmuna Deśika; some as Rāmānuja; and others indeed regard him as Śrī Veṅkaṭanātha Sūri. I worship Śrī Śrīnivāsa, the full moon risen from the ocean of the Bhāradvāja lineage. [4]
+
+**Sāraprakāśikāsaṅgraha**
+
+In determination of truth he is Vyāsa; in destroying sin, Nārāyaṇa; in devotion, Śrī Śuka; in explaining all the śāstras, Śeṣa; in conduct, the supreme Vasiṣṭha; in gracious accessibility, the charioteer of Arjuna; and in protecting those who seek refuge, the Lord of the Raghu line. I worship Śrī Śrīnivāsa of Ghanagiri, the ornament of the Śrīśaila lineage. [2]
+
+Salutations to the teacher who is an embodiment of the bell of the great master of Yatīndra's doctrine, whose excellent sayings are as dear to the words of the author of the Bhāṣya as a skilled handmaid is to her mistress. [3]
+
+**Sāraprakāśikā**
+
+Through service to Śrīnivāsācārya, the moon of the ocean of the Bhāradvāja lineage, the meaning of the *Rahasya Traya Sāra* is now elucidated by his son.
+
+Nārāyaṇa, the Lord of Śrī, the Supreme Person, the master to whom all beings belong as dependents, is wholly characterized by auspicious attributes that are the absolute opposite of every defect. He saw that the bound souls, although by their very nature fit to render their own *kainkarya* just like the eternal associates, had been rendered helpless by the beginningless stream of karma and an endless succession of sufferings. He saw also that they were driven toward means pursued for inferior and recent goals belonging to this world and the next. Overcome by boundless compassion, he desired that, when the supreme goal and the means to it were made known, they should attain that goal by performing the means. Accordingly, through forms such as Haṃsa, Matsya, Hayagrīva, and Nara-Nārāyaṇa, he promulgated the śāstras of his own upāsanā. For those incapable of that, he himself promulgated the śāstra of *prapatti* through the Gītācārya, Śaṭhakopa, Nātha, Yāmuna, Yativara, and others. Perceiving that even this was extremely profound and difficult for persons of modest intellect to penetrate, he himself descended in the form of the illustrious Vedāntācārya, the independent master of every discipline and one endowed with a wondrous excellence surpassing the entire world, in accordance with the declaration: “Whatever being possesses glory, beauty, or power, understand that to have arisen from but a portion of my splendor.” Thus he made the essence of all the śāstras available to everyone without distinction, including women and Śūdras ... **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+May the chief of ascetics, whose lotus-hand bears the seal of exposition and who delights the mind of Śrīnivāsa through the principal meaning of the three mysteries, protect me.
+
+I bow to Vakulābharaṇa, the seer of the Tamil Veda, the first teacher of the knowledge called “Vyāsa,” concerning the meaning of the three mantras. [5]
+
+I seek refuge in Śrī, who increases the Lord of Vṛṣagiri's qualities of being the means and the like by her function of joining the means and the goal. [6]
+
+I worship Śrīnivāsa, who is the sole import of the three sacred mysteries, who accepts the burden of helpless seekers of mokṣa and protects them. [7]
+
+**[Text corrupt and cut in transcript.]** The passage praises the refuge in the teachers of the twofold Vedānta as producing comprehensive knowledge and removing alien superimpositions born of merely verbal and ornamental learning.
+
+**Sāraprakāśikā**
+
+Desiring to explain the three mysteries, in accordance with all the authorities divided into Sanskrit and Tamil sources, in order to make known the exact nature of *bharanyāsa*—the surrender of one's burden—which is the means to the supreme human goal, the author begins with an auspicious invocation so that the work may be completed without obstacle. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Even if I am able to express it only in a middling style, I resort to that incomparable śāstra capable of bringing liberation, whose essence consists of the jewel-like mantra, the *Anurādhā* teaching, and the culmination of the Gītā. **[Reconstructed from context: the transmitted wording of this verse is partially corrupt.]**
+
+I, the ascetic Parakāla of that lineage, shall summarize the *Sāraprakāśikā* composed by Ghanagiri Appaḷācārya.
+
+**Sāraprakāśikā**
+
+For the instruction of disciples, the author places in verse an auspicious act in the form of salutation to the teachers, received from śruti, smṛti, and established practice. Thus the verse begins, “To the teachers ...” The expression *namovākam* means “a statement of reverence,” and *adhīmahe* means “we repeatedly recite or study it.” Because the auspicious act is itself an observance and because the present tense indicates that it has been performed repeatedly, the first-person plural form *adhīmahe* is used. Alternatively, if the reading is *adhīmahi*, it refers to an observance actually performed by oneself. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Only those matters in this work which differ from what is manifestly stated in the avatāra and from meanings already explicit are to be explained here; therefore this undertaking has a definite purpose.
+
+For the uplift of all the worlds, the author first proceeds to teach the Brahma-vidyā called *nyāsa* through an exposition of the three mysteries— **[Text cut at page break in transcript.]**
+
+**Sāraprakāśikā**
+
+Since the auspicious invocation is included in the work for the instruction of disciples, and since a usage such as “How shall we study the hundred branches under the foremost Lord of Raṅga?” admits no other satisfactory explanation, the form itself establishes the first-person plural optative that expresses what ought to be done. Because many obstacles are feared, the sense is that repeated salutation should be performed in order to remove them. In *vṛṇīmahi*, “we choose,” the understood completion is “as our refuge.” Thus the subject matter of the whole work is also indicated.
+
+The first half of the opening verse indicates the contents of the sections on the lineage of teachers, the essence, the duties of the disciple, and eligibility. The word *vṛṇīmahi* summarizes the sections on the division of the requisites and on *prapadana* together with its ancillary elements. The expression “the first two,” because it refers to the cause of the universe, indicates the sections that teach the five topics, the three realities of sentient being, insentient being, and Īśvara, and the true supremacy of the highest Deity. The word “Couple” indicates ... **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+After approaching the lineage of teachers, he approaches the supreme Teacher, the Lord of Śrī: “To the teachers ...” Here *namovākam* means the utterance “namaḥ—reverence.” **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+The expression also indicates the subject of the section on examining the already-established means. The words “the Lords of the worlds” indicate the subject of the section establishing the principal distinctive doctrine. By “we recite words of reverence,” the liberated are described as standing with folded hands, delighted, uttering only “namaḥ.” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The word *adhīmahi* shows that this recitation too is governed by a rule. Among the assembly of teachers, “the first two” means the primordial pair. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Poigai Muni, Bhūtattār, Pey Āḻvār, and the cool ...
+
+**Sāraprakāśikā**
+
+Because it accords with scriptural statements such as “This is the characteristic of one who dwells in Śvetadvīpa,” and because it teaches the dependent function called *kainkarya*, the verse indicates the subject of the sections beginning with the culmination of the human goal. In its latter half it comprehensively indicates the sections on the Mūla-mantra, the Dvaya, and the Carama-śloka.
+
+Although Vedāntācārya composed the original treatise with an abundance of Tamil, this Sanskrit exposition is made for single-minded devotees who do not know that language and who desire a clear ascertainment of the meaning of the śāstra of *prapatti*. Thus it should be understood that the author of this exposition renders *kainkarya* to the devotees. Since he intends to explain the three mysteries in harmony with Tamil authorities, he salutes their speakers while remembering the benefit received from them. By saying, as it were, “Having studied with their meanings the compositions of the Divine Sages, I clearly determined for myself the purport of those extremely profound portions of the Vedānta,” he indicates that the meanings to be stated rest on firm scriptural authority, are accepted by the great, and belong to the established tradition. Hence the passage beginning with “Poigai ...” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+We choose as refuge the two Lords, who are themselves teachers and to whom all belong as dependents.
+
+Then he salutes all ten Divine Sages whose respective compositions clarified difficult meanings of the śruti and thereby produced in him the comprehensive knowledge required to clarify the meaning of the three mysteries. Beginning with “Poigai ...” and ending with “Āḻvār,” they are named in order. **[Text cut in transcript.]**
+
+**Mūlam**
+
+... the Lord of Kurukūr, to which the Tāmraparṇī comes; Viṣṇucitta ...
+
+**Sāraprakāśikā**
+
+The syntax continues directly. *Poigai* denotes the sage of the pond, the Divine Sage known as Poigai Āḻvār. *Bhūtattār* means the sage known as Bhūtattāḻvār. *Pey Āḻvār* is the Tamil name of the Divine Sage known as Mahadāhvaya. *Taṇ* means “cool.” *Porunal* is the Tamil name of the river Tāmraparṇī. *Varum* means “coming”; *kurukai* is Kurukūr; *īśan* means “lord.” Thus the meaning is: Śaṭhakopa is the lord of Kurukūr, toward which the cool Tāmraparṇī flows. By describing the cool Tāmraparṇī as approaching him, the verse suggests the extraordinary tenderness of Śaṭhakopa toward Bhagavān and the devotees. *Viṣṇucittan* means Viṣṇucitta, namely Śrī Bhaṭṭanātha. *Tuyya* means “pure”; *Kulaśekharan* means Kulaśekhara. His purity is understood from the episode in which, when ministers claimed that Vaiṣṇavas had taken a necklace, he showed through his own conduct that they had not— **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The sages of the pond, Bhūta, Mahadāhvaya, and the others are indicated. *Porunal* means Tāmraparṇī; *taṇ* means cool. She flows toward Kurukūr, whose lord is Śaṭhakopa. *Tuyya* means pure, and *Kulaśekharan* means Kulaśekhara. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The pure Kulaśekhara; our Lord Pāṇa; Toṇḍaraḍippodi; and the light that came to Tirumaḻisai ...
+
+**Sāraprakāśikā**
+
+His purity is known from the purity of mind by which he put his own hand into the pot occupied by a serpent. *Nam* means “our.” *Pāṇa-nāthan* refers to the master called Tiruppāṇ Āḻvār, also known as Yogivāhana. *Toṇḍar* means devotees; *aḍi*, feet; *poḍi*, dust—thus “the dust of the feet of devotees.” *Maḻisai* is the town called Tirumaḻisai, the city of Mahīsāra. *Vanda* means “came,” that is, “was incarnated there.” *Sōdi* means “light,” referring to the sage Bhaktisāra, for Śrīman Nārāyaṇa ... **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+*Nam* means “our”; *Pāṇa-nāthan* means our Lord Pāṇa. *Toṇḍaraḍippodi* means “dust of the devotees' feet.” *Maḻisai* is the village— **[Text cut in transcript.]**
+
+**Mūlam**
+
+... so that the Veda may shine throughout the whole world, bearing sword and spear—the Lord of Maṅgai; these ...
+
+**Sāraprakāśikā**
+
+Because he demonstrates the indwelling presence in all things, he is denoted by the word “light.” *Vaiyam* means “earth,” and *ellām* means “all”; thus “everywhere on earth.” *Maṟai* means the Vedas; *viḷaṅga* means “so that they may shine forth.” *Vāḷ* means sword; *vēl* means spear; *ēndum* means “bearing,” thus “bearing both.” Alternatively, *vāḷ* may mean “shining,” and *vēl* “weapon,” giving the sense “one who bears a shining weapon,” that is, a sword. *Maṅgai* is the name of the city of the Divine Sage Parakāla, known as Tirumaṅgai Āḻvār. *Maṅgaiyar* means the inhabitants of that city; *kōn* means their lord and ruler. Thus Parakāla is described as a sword-bearing protector who, for the sake of causing the Veda to flourish throughout the earth, suppresses what is non-Vedic. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The “light that appeared” is Bhaktisāra. *Vaiyam* means the earth; *maṟai*, the Veda; *viḷaṅgukai*, its increase and flourishing; *vāḷ*, sword; *vēl*, spear. Thus he is the protector bearing sword and spear so that the Veda may flourish on earth. *Maṅgai* refers to that city. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Joyfully singing these beautiful garlands of Tamil, we study them so as to understand clearly, and thereby the portions of the Veda that were unclear become clear to us.
+
+**Sāraprakāśikā**
+
+*Eṉṟu* means “thus”; *ivarkaḷ*, “by these”; *makiḻndu*, “with delight”; *pāḍum*, “sung”; *seyya*, “straightforward and beautiful”; *tamiḻ*, “Tamil”; *mālaigaḷ*, “garlands.” The Tamil compositions of the Divine Sages are called garlands because they are supremely delightful. *Nām* means “we”; *teḷiya*, “so as to become clear”; *ōdi*, “having studied”—that is, having learned the divine compositions from the ācāryas up to the point of understanding their meanings. *Teḷiyāda* means “not understood”; *maṟai nilaṅgaḷ*, the portions of the Vedānta; *teḷigiṉṟōmē*, “we understand clearly.” In other words, we determine the purport of the Vedāntic passages whose meanings are extremely profound and difficult to know. [2]
+
+**Sāraprakāśikāsaṅgraha**
+
+*Kōn* means “leader.” *Makiḻndu* indicates an overflow of experience. *Seyya* means endowed with rectitude and beauty. *Maṟai nilaṅgaḷ* means the portions of the Veda; *teḷigiṉṟōmē* means “we have discerned and understood them.” [1]
+
+**Mūlam**
+
+In delight ...
+
+**Sāraprakāśikā**
+
+Having thus stated the benefit produced by contemplating the compositions of the ten Divine Sages, who are characterized by eager thirst for Bhagavān, he now wishes to say that the fruit of contemplating the composition of the Divine Sage Madhurakavi—characterized by eager thirst for the devotee—is the understanding that every kind of attainable good is found solely at the lotus-feet of one's own ācārya. He therefore begins with “in delight ...” The syntax follows the text directly. *Inbattil* refers to the sweetness spoken of in the first verse of the composition of Madhurakavi. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+To teach that the path of Madhurakavi, who sets in motion firm ācārya-centered commitment in the form of longing, is itself the path of the good, he gathers together the ten meanings to be contemplated in relation to the ācārya, corresponding to the meanings of Madhurakavi's ten verses. He begins with “in delight ...”
+
+**Mūlam**
+
+... in bowing down; in the acceptable attainment; in the many relationships that must never be despised; in the removal of attachment ...
+
+**Sāraprakāśikā**
+
+“In delight” concerns the sweetness expressed by “nectar wells up.” “In bowing down” concerns the serviceability expressed in the second verse, “I chose his golden feet.” “In the acceptable attainment”: *isaiyum* means approval and *pēṟu* means the goal; this concerns the supreme goal prayed for in the third verse, “to behold the sacred form.” “In the many relationships that must never be despised”: *ikaḻāda* means never to be abandoned; *pal*, many; *uṟavu*, relationship; and *il* has the force of the locative. It concerns the fourth verse, which declares the ācārya to be every kind of relationship that can never be given up, beginning with “as mother.” “In the removal of attachment”: *irāgam* means attachment and *māṟṟudal* its removal. This concerns the removal of attachment spoken of in the fifth verse, “I placed my trust.” *Taṉ* means “his own ...” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“In delight” concerns the enjoyability taught by the first verse, “... nectar.” “In bowing down” concerns the refuge-worthiness taught by the second verse, “I chose his golden feet.” “In the acceptable attainment” concerns the attainability expressed in the third verse, “the good that I, the servant, obtained.” “In the many relationships that must never be despised” concerns the perpetual and manifold relationship expressed in the fourth verse, “as mother.” “In removing attachment” concerns the removal of attachment to all other objects taught in the fifth verse beginning “I trusted ...” **[Text cut in transcript.]**
+
+**Mūlam**
+
+In his taking hold; in the removal of karma; in the exaltation of compassion; in making the truth understood; in transforming one into his own nature ...
+
+**Sāraprakāśikā**
+
+It means “done by himself.” “In taking hold” concerns conjunction with the disciple. In the sixth verse, the statement “he bestowed grace” means that he himself accepts the one who has sought him; in other words, solely by his own grace he produces in all of them intense devotion toward himself. “In the removal of karma”: *vinai* means sin or karma, *vilakkil* its removal. It concerns the seventh verse, “he removed my karma and bestowed grace.” “In the exaltation of compassion”: *tagavu* means compassion, *ōkkam* elevation or abundance. This concerns the eighth verse, “See how exceedingly great his grace is,” which declares his boundless compassion. “In making the truth understood”: *tattuvattai* means the truth, that is, the true nature of sentient beings, insentient reality, Īśvara, and the rest; *uṇarttugai* means making known. This concerns the ninth verse, “He placed within my heart the subtle meaning of the Veda,” which teaches his revelation of the true meaning of all the Veda. “In transforming one into his own nature”: *taṉmai* means nature and *ākkil* means causing or producing. This concerns the tenth verse ... **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“In taking hold” concerns his producing attachment toward himself, as taught in the sixth verse, “he gave grace so that I might praise his fame.” “In the removal of karma” concerns his removing the obstacles to the goal, as taught in the seventh verse, “he removed my karma and bestowed grace.” “In the exaltation of compassion” concerns his unequalled and unsurpassed compassion, taught in the eighth verse, “See, his grace is greater than anything in this world.” “In making the truth understood” concerns his role as teacher of the truth of the Vedāntic meaning, as taught in the ninth verse, “singing so that the subtle meaning of the Veda might remain.” “In transforming one into his own nature” concerns the tenth verse, “correcting me well and taking me into service ...” **[Text cut in transcript.]**
+
+**Mūlam**
+
+Though Māyan, who incarnates solely for his devotees, stands before us ...
+
+**Sāraprakāśikā**
+
+The words “correcting and taking into service” concern the establishment of similarity of form that produces the devotee's excellence. *Aṉbarkkē* means “for the devotees alone”—for the *bhāgavatas*. The tenfold goals described beginning with “in delight” are brought about for those who have sought refuge in him. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The tenth verse teaches that he causes the true nature of the disciple to become manifest through “he will take me into service.” “Though Māyan, who incarnates solely for his devotees, stands before us”: the cowherd, Kṛṣṇa, incarnated to teach the meanings stated in the decad, yet even while he is present, “taking only the feet of him who rendered the difficult Vedas into Tamil ...” **[Text cut in transcript.]**
+
+**Mūlam**
+
+Taking only the feet of him who rendered the difficult Vedas into Tamil, the faultless Madhurakavi shows forth the ancient path ...
+
+**Sāraprakāśikā**
+
+*Avadarikkum* means “incarnating”; *āyan* means Kṛṣṇa; *niṟka* means “though he remains.” Thus: even though Kṛṣṇa himself is present. *Aru* means difficult, whose meanings are hard to know; *maṟaigaḷ* means the Vedas. *Tamiḻ seytān* means Śaṭhakopa, who made them Tamil. *Tāḷē* means his feet alone, and *koṇḍu* means taking them as one's sole resort—taking them as the source of the tenfold benefits already described. He then states the easy means to these earlier goals, likewise taught by them. *Tuṉbu aṟṟa* means free from defect, namely free from faults that obstruct the arising of devotion toward the devotee. *Madhurakavi* refers to Madhurakavi. *Tōṉṟa* means “so as to appear clearly”; *kāṭṭum*, “shown.” Through his composition he showed us, so that it would become clear to us too, that the tenfold benefit already described is found precisely at the lotus-feet of our own ācārya. *Tol-vaḻiyē* ... **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Having made the difficult-to-understand Vedic revelation into Tamil, he resolved these meanings precisely in relation to the feet of the great sage. “Faultless ...” **[Text cut in transcript.]**
+
+**Mūlam**
+
+That ancient path—the good paths—belongs only to those endowed with firm confidence. [1]
+
+**Sāraprakāśikā**
+
+*Vaḻi* means path—the path beginninglessly handed down. *Nal-vaḻigaḷ* means excellent paths. *Tuṇivārkaṭkē* means “only for those who possess firm confidence.” Since it has come down through the succession of instructions from the earlier ācāryas, the ācārya-centered commitment in the form of *prapatti* practiced by the ancient teachers is itself the excellent path for those endowed with great faith. This is supported by authorities such as: “The servants of Acyuta may wonder whether accomplishment will occur or not; but there is no such doubt in the case of those wholly devoted to the service of his devotees.” [2]
+
+Having established that contemplation of the lineage of teachers, practiced by the author himself, is a necessary duty whenever one examines or contemplates the three mysteries that teach the five matters, he first says that possessing an ācārya is the cause of the attainment of the supreme human goal for everyone. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The ancient path displayed by Madhurakavi—who was faultless because he did not rest in commitment merely to the “first Person,” that is, Bhagavān alone—is the path of the good and belongs to those endowed with great faith.
+
+Objection: If Bhagavān himself grants mokṣa, why does a seeker of mokṣa need teachers? And what authority establishes approaching a teacher? **[Text cut in transcript.]**
+
+**Mūlam**
+
+Even the most sinful Kṣatrabandhu and the meritorious Puṇḍarīka attained liberation through possessing an ācārya. Therefore one should possess an ācārya.
+
+**Sāraprakāśikā**
+
+From “the most sinful Kṣatrabandhu ...” up to the words “they decisively established,” the intention is that only when a teacher has been established should the Supreme beyond him be contemplated. It is a rule that everyone must learn the meaning of the spiritual śāstra only from an ācārya. This is established by śruti statements such as, “One should approach together with a teacher,” and “Knowledge learned from an ācārya attains its highest excellence.” Because the original treatise is meant for all eligible persons, the author does not explicitly quote the śruti, but he also cites smṛti, whose instruction is permitted by statements such as “he should teach the four varṇas.” “They decisively established” means that this was settled beyond doubt. Objection: if having an ācārya is the cause of mokṣa, then merely having a teacher ... **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+To show that approaching a teacher is appropriate, he says, “Even the most sinful ...” The expression “it has been taught” indicates that śruti statements such as “A person who has an ācārya knows” and “for the sake of knowing that ...” are to be understood as expanded through the example of the sinful Kṣatrabandhu and others. “They decisively established” means “they determined.” Let the necessity of an ācārya be granted; nevertheless, what aspect of him is to be known? **[Text cut in transcript.]**
+
+**Mūlam**
+
+Thus they decisively established that possession of an ācārya is the cause of mokṣa for everyone.
+
+It has been taught that a seeker of mokṣa should contemplate the lineage of ācāryas all the way up to Bhagavān.
+
+**Sāraprakāśikā**
+
+How is the lineage to be contemplated? The author says, “For the seeker of mokṣa ...” The intended śruti is: “The lineage of ācāryas is to be known; from teacher to teacher this knowledge reaches Bhagavān.” The point is as follows. The succession of teachers of the spiritual śāstra is itself the ācārya-lineage, for it is said, “He who teaches it together with its divisions and mysteries is called an ācārya.” Therefore Śaṭhāri, Nātha, Yāmuna, Yativara, and others are arranged and contemplated in the lineage of teachers. In cases such as Brahmā, Vasiṣṭha, Parāśara, Vyāsa, and Śuka there is a special continuity through both birth and knowledge; where that is absent, the succession of instructors alone is to be contemplated. Thus it is said: “Should Prahlāda be rejected by the wise because he was the son of Hiraṇya? Or should Virocana be accepted because he was Prahlāda's son?” Therefore, in whatever way it has occurred, the succession of spiritual instructors is what is to be contemplated. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+What is the authority? He says, “For the seeker of mokṣa ...” The intended śruti is, “The lineage of ācāryas is to be known; this knowledge reaches Bhagavān through that succession.” This is the sense of “it has been taught.”
+
+**Mūlam**
+
+**[Text corrupt in transcript.]** “... this teacher, complete in every way ...”
+
+**Sāraprakāśikā**
+
+Objection: Bhagavān is the object taught by the teacher, but does not appear to be himself an instructor. How, then, can the lineage of teachers terminate in him? Anticipating this, the author shows that although he is the one taught, he is also the primordial teacher, and introduces a scriptural proof beginning, “This one, complete in every way ...” **[Reconstructed from context; source line is badly corrupt.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Beginning from “to the teachers,” the question arises: how can Bhagavān possess the primary status of teacher? The answer is that the word *guru* denotes one who removes the darkness of ignorance. **[Text corrupt and cut in transcript.]**
+
+**Mūlam**
+
+“... as teacher, father, and guru,” and, “Nārāyaṇa is also my guru, the guru of all the worlds ...”
+
+**Sāraprakāśikāsaṅgraha**
+
+By what various modes is this teacherhood found in Bhagavān? To state them, the passage first establishes his primordial teacherhood through the explanatory śruti, “He who in the beginning created Brahmā and gave the Vedas to him ...” and through statements such as “Nārāyaṇa is my guru.” **[Reconstructed from context; transcript heavily corrupt.]**
+
+**Mūlam**
+
+And as the texts declare, “You alone are my kinsman and you alone are my guru,” and “You are the guru and the goal of the worlds,” the Supreme Lord is the supreme ācārya of all worlds. In the beginning he gave the Vedas; when they were stolen he recovered them; through Brahmā he caused the śāstras to be promulgated; through Brahmā's sons such as Sanatkumāra he caused the path of renunciation to be taught, in accordance with statements such as “those who came by themselves adopted the dharma of renunciation”; and through Nārada, Parāśara, Śuka, Śaunaka, and others he maintained the spiritual tradition so that it would not be broken. **[Reconstructed from context; several OCR fragments and numerals removed.]**
+
+**Sāraprakāśikā**
+
+Could the word *guru* as applied to Bhagavān be merely figurative, expressing only venerability? No. The author points out that the very basis for the application of the word *guru* is present in him, as established by definitions such as, “The syllable *gu* is darkness and the syllable *ru* is its remover.” From the words “in the beginning, to Brahmā ...” onward, his teacherhood is established because he continuously maintains the tradition. Even when the tradition is interrupted—for example through Gautama's curse—his teacherhood is shown by his restoring the śāstra through one who restores it. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Knowledge that comes of itself” means knowledge of higher and lower truth gained in this very birth, without personal effort, solely through a special grace of Bhagavān. The statement “Nārāyaṇa is my guru” is cited from the Medinī tradition. **[Text corrupt and cut in transcript.]**
+
+**Mūlam**
+
+It is said: “Know Kṛṣṇa Dvaipāyana Vyāsa to be Lord Nārāyaṇa himself. Who else on earth, O Maitreya, could have composed the Mahābhārata?” And again, “On hearing the praise of that great seer, Bhīṣma spoke with folded hands.” Thus, entering into Vyāsa and others, he caused the Mahābhārata and related teachings to be promulgated. Through Nara and Nārāyaṇa he himself stood forth and revealed teachings. He caused the teachings he himself had graciously given to be propagated through men of superior knowledge. And as it is said, “Nārāyaṇa himself is the speaker of the entire Pañcarātra,” he himself first revealed the Bhagavat-śāstra ... **[Reconstructed from context; the latter part is cut and heavily corrupt.]**
+
+**Sāraprakāśikā**
+
+Regarding “Know Kṛṣṇa Dvaipāyana ...”: just as Vyāsa, in passages beginning with references to Jaimini and others, presents the agreement of his own disciples, whose authority he himself had established, with what he taught, so too the Gītācārya says that Bhīṣma and others, whom he regards as superior in knowledge, teach precisely the same meaning. Although this may seem to be self-praise, it remains a statement of fact. The author therefore says, “the teachings he himself graciously gave.” Bhagavān is also an ācārya because he is the speaker of the sacred Pañcarātra, which teaches with extraordinary clarity the realities, the means, and the human goal. The words “of the entire Pañcarātra” indicate this. When that teaching was interrupted, he again promulgated it in the form of Saṅkarṣaṇa. The following quotation concerning Brāhmaṇas and others indicates this further. By forms such as Parāṅkuśa he also summarized and revealed the meanings of the Veda in Tamil for all eligible persons. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“He caused them to teach”: having his own meanings voiced by those authorities, he thereby caused it to be known that this alone was the authoritative teaching. He made the meaning manifest and brought it to light. **[Text cut in transcript.]**
+
+**Mūlam**
+
+“... to be worshiped and served by Vaiśyas, Śūdras, and those possessing the prescribed qualifications, while each remains constantly engaged in his own duties”; “having adopted the Sātvata rule, the teaching sung by Saṅkarṣaṇa at the end of Dvāpara and at the beginning of Kali”; and “in Kali the Lord enters those beings who have previously arisen and through them accomplishes whatever Acyuta intends.” In this way, at the proper occasions, he assumed fresh forms such as Parakāla, as though undertaking another series of ten avatāras. Like clouds that take up salty water and pour it down as sweet water, those teachers presented in suitable and accessible form what the śāstras required. In this way he caused the teaching to proceed ... **[Reconstructed from context; transcript badly corrupt.]**
+
+**Sāraprakāśikā**
+
+By the words beginning “among those born previously,” the author indicates that Bhagavān's teacherhood is also established by his gathering together and illuminating the teaching. “Like pouring down” means like rain. When the good path revealed in these various ways is obstructed by heretics, he incarnates as the appropriate ācārya and reveals the truth and the means. Thus his teacherhood is also shown by the words “in this way he caused it to be promulgated.” Since he is the very ground that makes the teacherhood of all others possible, his own status as guru is unconditional. **[Text cut in transcript.]**
+
+**Mūlam**
+
+So that the revealed teaching may not be obstructed by open or concealed heretics, as it is said, “Nārāyaṇa himself, assuming a mortal body, raises up those sunk in the world, out of compassion, with the śāstra in his hand,” and as the Tamil says, “the Lord clad in yellow came as the primordial guru,” he incarnated in many forms for this purpose. **[Reconstructed from context.]**
+
+**Sāraprakāśikā**
+
+“The Lord clad in yellow” means Nārāyaṇa, the benefactor of all, wearing the yellow garment. “Becoming the primordial guru” means becoming the teacher of Brahmā. “He bestowed grace” means that he showed mercy. Texts such as “The Lord, making for himself a mortal body ...” refer to Śaṭhakopa, Nātha, and the other members of our lineage of teachers, who engaged in rescuing those submerged in saṃsāra. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“The Lord clad in yellow” is the all-beneficent one who wears the yellow garment; “becoming the primordial guru” means acting as the ācārya of the Four-faced Brahmā. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Reflecting on this, the great sage said: “In the Kali age many will become wholly devoted to Nārāyaṇa, especially in the Tamil land, where flow the Tāmraparṇī, the Kṛtamālā, the Payasvinī, the greatly blessed Kāverī, and the great western river.” In this lineage of teachers came Nāthamuni, son of Īśvaramuni. He graciously composed śāstra and Purāṇic works. From him onward, beginning with the line associated with Śrī Madhurakavi ... **[Text corrupt and cut in transcript.]**
+
+**Sāraprakāśikā**
+
+The phrase means, “reflecting upon this”—that is, taking this divine glance of grace into account. Having spoken of those who are to be contemplated, the author now enumerates them by their individual names. The passage extends up to the instruction “one should know them.” **[Text corrupt in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The designation “teacher” is only the apparent designation; in truth it is Bhagavān himself who has descended in those forms. “Reflecting upon this ...” The śruti's expression “lineage of ācāryas” applies both to a lineage of physical sons and to a lineage of sons through knowledge. Accordingly the author indicates both in succession. **[Text corrupt and cut in transcript.]**
+
+**Mūlam**
+
+... The works graciously composed by him are nine: the *Śrībhāṣya*, *Vedāntadīpa*, *Vedāntasāra*, *Vedārthasaṅgraha*, *Śrīgītābhāṣya*, the Short Gadyam, the Great Gadyam, the *Śrīvaikuṇṭha Gadyam*, and the *Nitya*. One should know the elders who studied at his feet, each according to his own line of tradition. **[Reconstructed from context; the opening portion of this passage is continued from the previous page and contains OCR corruption.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The point is this: they too are to be known as included in the succession indicated by the scriptural expression “this one, then this one, and so on.” To indicate this, the author refers to the composer of the Bhāṣya. “They heard” means “they heard that this was its meaning.” In order both to know the tradition and to remove the mistaken idea that those works were written by someone else, one should contemplate the works composed by each teacher. Thus the lineage of ācāryas is to be known. **[Text cut in transcript.]**
+
+**Mūlam**
+
+“They have said: ‘A wise man should make his guru known, but should carefully conceal the mantra. Through failure to reveal the guru and through revealing the mantra, prosperity and life are diminished.’” Thus, one person's failing to make the guru known and another person's making the mantra public ... **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+The duty of making the guru known is established because a fault is stated for failing to do so. Moreover, only one endowed with the qualities described in passages such as “one established in the good tradition” is truly a guru. In śruti also, beginning with “Brahman first arose among the gods,” and continuing with the account that Brahmā taught Atharvan, his eldest son, and Atharvan transmitted the Brahma-vidyā through Aṅgiras, Bharadvāja, Satyavāha, and so on, the lineage of teachers is explicitly stated in order to show that the teaching being given is traditional. Hence, by an argument from the stronger case, the śruti “the lineage of ācāryas is to be known” implies a fault in failing to contemplate that lineage. With this intention the author cites, “A wise man should make his guru known ...” Objection: if the guru ... **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Thus one must both make the guru known, which indicates devotion to the guru, and conceal the mantra, which indicates proper reverence for it. Doing the opposite brings misfortune. To establish this with authority, the author cites the verse beginning “The guru ...” The word “prosperity” (*sampad*) means the wealth of experience of Bhagavān preceded by clarity of knowledge. This usage is supported by śruti passages in which the Ṛg, Sāman, and Yajus are associated with divine prosperity and immortality. The word “life” (*āyus*) refers to the soul's continued existence in its proper state ... **[Text cut in transcript.]**
+
+**Mūlam**
+
+It is precisely because of the strength of devotion that, in relation to Bhagavān and in relation to the guru, the desired meaning becomes manifest to one endowed with such devotion. This is taught by the Kaṭha, Jābāla, and other śrutis. **[Reconstructed from heavily corrupt transcript.]**
+
+**Sāraprakāśikā**
+
+An objection is raised: if the statement “the lineage of ācāryas is to be known” is intended as an injunction to contemplate the lineage, no explicit qualification of the person entitled to perform it is heard, and therefore the injunction seems impossible. The answer is that, as with a daily injunction, the avoidance of a fault is itself a purpose; moreover, other statements clearly describe the eligible person in connection with the meaning taught here. Thus the injunction is coherent. With this intention the author begins, “In relation to Bhagavān ...” and cites authorities defining the eligible person. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+A person's own steadfastness, preceded by contemplation of *śeṣatva*, which is the ground of proper conduct, is here intended. Concerning the guru, the author explains the śruti “One should worship the ācārya like God” through the words beginning “In relation to Bhagavān ...” and through the statement, “For one who has supreme devotion to God, and the same devotion to the guru ...” **[Text cut in transcript.]**
+
+**Mūlam**
+
+The episode of Sañjaya and others is well known. For those who are not like this, such a meaning does not arise. **[Reconstructed from corrupt transcript.]**
+
+**Sāraprakāśikā**
+
+The intended Kaṭha-śruti is: “For that great soul who has supreme devotion to God and the same devotion to the guru, these meanings that have been taught become manifest.” The words “in relation to Bhagavān” refer to this. The Jābāla-śruti says, “Knowledge learned from an ācārya attains its highest excellence.” “Highest excellence” means the most excellent condition. Another included śruti says, “A person who has an ācārya knows.” The episode of Sañjaya is to be seen in passages such as: “By the grace of Vyāsa I heard this supreme secret, directly from Kṛṣṇa, the Lord of Yoga, as he himself spoke.” Thus, in “one who has supreme devotion to God,” the word “supreme” culminates in contemplation and proclamation of the lineage of teachers. This agrees in meaning with “the lineage of ācāryas is to be known,” and its purpose is thereby established, so the injunction is coherent.
+
+Objection: it is generally accepted that differences in the degree of hearing and study cause differences in knowledge. How, then, can excellence of knowledge be said to result from devotion to the guru? The author answers with the passage beginning, “For those who are not like this ...”
+
+**Sāraprakāśikāsaṅgraha**
+
+The Kaṭha-śruti is: “For him these meanings that have been taught become manifest.” The Jābāla-śruti is: “A person who has an ācārya knows.”
+
+**Mūlam**
+
+It is to be understood from the measure of their devotion to the teachers. **[Reconstructed from damaged Tamil.]**
+
+**Sāraprakāśikā**
+
+“For those who are not like this” means for those who do not possess such devotion. The point is as follows. Even when hearing and other external factors are equal, in one person knowledge of truth is dull, while in another it is much greater. The cause of this difference can only be a difference in devotion to the guru. To posit some other cause would entail abandoning what is heard in śruti and imagining what is not heard. Therefore it is reasonable that extraordinary guru-bhakti produces extraordinary knowledge.
+
+Objection: the earlier verse that teaches a fault appears to prescribe concealment of the mantra. But this seems inappropriate, because scripture states that an ācārya becomes a non-ācārya if he withholds what he has learned. Thus there is a fault in not teaching the mantra. The answer follows.
+
+**Mūlam**
+
+It is well known from the histories such as that of Raikva that there is no prohibition against preserving the profound spiritual teachings even from disciples who possess very great virtues, unless the proper conditions for instruction are fulfilled. What has been received is to be taught according to qualification. **[Reconstructed from severely corrupt transcript.]**
+
+**Sāraprakāśikā**
+
+The author refers to the episode beginning, “Jānaśruti Pautrāyaṇa was endowed with faith, gave much, and supplied much food,” and to the śruti that follows in that section. He also has in mind smṛtis such as: “A knower of Brahman should die together with his knowledge rather than give it to one unfit, even in a terrible emergency,” and statements meaning, “Let one who is free from self-interest speak out of compassion to a worthy recipient.” Otherwise such passages would become purposeless.
+
+Furthermore, indiscriminate instruction to a disciple may disturb the teacher's own steadfastness, according to the maxim “the sin of the disciple reaches the guru.” The author illustrates this through a traditional episode, beginning with the words “the acquired virtue ...” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+From these authorities it follows that the comprehensive knowledge useful as the fruit of guru-bhakti is transmitted in accordance with the recipient's qualification. **[Text corrupt and cut in transcript.]**
+
+**Mūlam**
+
+Because it is said, “The disciple's sin reaches the guru,” one must consider how the ācārya's steadfastness might be disturbed. An example is the sage who, through such circumstances, even forgot the Brahma-vidyā and then had to have it restored through his disciple, the divine Nārada, by the Lord himself. **[Reconstructed from heavily corrupt transcript.]**
+
+**Sāraprakāśikā**
+
+This is supported by authorities such as: “According to the conclusion of Sāṅkhya and Yoga, the Pañcarātra was proclaimed. Arising from the mouth of Nārāyaṇa, it was again heard by Nārada. In the abode of Brahmā, dear one, according to what he had seen and heard ... and Rudra again told it to his own goddess from the mouth of Brahmā.” Therefore the smṛti that teaches a fault in not instructing concerns a total failure to teach even a qualified recipient. “He should cause it to be understood” means “he should act according to the divine command.” Objection: the earlier statement seems to teach that non-revelation of the guru causes loss of prosperity and revelation of the mantra causes loss of life, whereas the work explains these in terms of guru-bhakti ... **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The relevant “steadfastness” is the great determination directed toward the vidyā and its secret object. The episode in which instruction was given and subsequently restored is told in the *Bṛhannāradīya*. “He should cause it to be understood” means that he should possess the intention to make it known to a qualified person. **[Reconstructed from context; transcript corrupt.]**
+
+**Mūlam**
+
+Thus, with respect to the two expressions “non-revelation” and “revelation,” the words “prosperity and life are diminished” are illustrated in accordance with the well-known order established by the authorities. Though each of the two acts may appear to have two results, there is no contradiction between the statements. **[Reconstructed from corrupt transcript.]**
+
+**Sāraprakāśikā**
+
+The objection was that it is incoherent to explain the result here as absence of knowledge. The author answers beginning, “Thus, by non-revelation ...” The point is this. The word “prosperity” denotes the wealth of experience of Bhagavān preceded by clarity of knowledge. The word “life” denotes contemplation of *śeṣatva*, characterized by continuance in one's true mode of existence. This is supported by the Gītā's words, “Fearlessness, purity of being, steadfastness in the yoga of knowledge ... these belong to one born to the divine wealth,” and by the śruti, “If one knows that Brahman exists, he is regarded as truly existing.” The intended meanings of these two words are made clear in the section on the disciple's duties. Thus there is no contradiction between the smṛti verse and the statement in the original work. Moreover, both ultimately depend on knowledge of Bhagavān: existence itself is knowledge of Bhagavān, and diminution of the “life” characterized by continuance in that existence is likewise diminution of knowledge. Hence it is appropriate that absence of knowledge is the result of the absence of guru-bhakti. Therefore, when contemplating the mysteries and when teaching them, one should always make the guru known and conceal the mantra in every respect. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“One should remain in that manner.” “Thus” refers to the explanation just given. Non-revelation of the guru means failing to make his qualities and history known to disciples and others. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Therefore, even while making known the overflowing greatness of the rahasya and its lineage, one should preserve the majesty of the sacred secret, which is like a jewel hidden in a treasure-house, and should not disclose certain matters merely to display the qualities of a disciple. **[Reconstructed from corrupt transcript.]**
+
+**Sāraprakāśikā**
+
+The author says that the secret is to be protected in this way, beginning with “Therefore ...” *Sēmikkavum* means “to preserve or conceal.” Objection: if the guru is to be made known ... **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Failure to make the guru known is one fault; revealing the mantra means teaching it to those who lack eligibility. The appropriateness of publicly honoring the guru while keeping the mantra secret is supported by authority. Statements beginning “He who knows this ...” establish the revealing of the guru; statements concerning what must be kept private establish concealment of the mantra. **[Text cut in transcript.]**
+
+**Mūlam**
+
+It is especially well established. **[Text severely corrupt in transcript.]**
+
+**Sāraprakāśikā**
+
+The śruti “as toward God, so toward the guru” uses the word *guru* first of one's immediate teacher and, by extension, of the entire lineage. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Authorities such as “life, wealth, and nine other things are to be concealed” establish concealment of the mantra. Failure to reveal the guru diminishes prosperity; improper revelation of the mantra diminishes life. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Here the word *guru* is also an indicator of the higher teachers in the lineage. In a general sense, the word *mantra* also stands for the meaning of the mantra and the other related rahasyas. **[Reconstructed from OCR corruption.]**
+
+**Sāraprakāśikā**
+
+An objection asks how this usage can be identical in purport with the injunction to contemplate the lineage of gurus. The author answers, “Here ...” From the etymology “*gu* is darkness and *ru* its remover,” the word *guru* is established as denoting one who removes ignorance. Since knowledge is inseparably connected with both a knower and an object, the absence of such knowledge—ignorance—is likewise delimited by those same factors. If what is intended is the removal of the disciple's own ignorance, the term naturally includes his immediate guru. If, without restricting the specific qualification, what is intended is removal of ignorance concerning any relevant object, then the higher teachers are also appropriately denoted by the word *guru*. In passing, the author likewise states that “mantra” functions by indication to include related matters: “the word mantra also ...”
+
+**Sāraprakāśikāsaṅgraha**
+
+The verse merely states, in order, loss of prosperity upon failure to reveal the guru and loss of life upon revealing the mantra. Even if in some interpretation both results are connected with each act, there is no contradiction. “Excellence” means abundance. “Steadfastness” means great faith in one's mantra and in the reality taught by it. “Certain things” is an indicative expression. The word *guru* indicates the higher gurus as well. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Whenever these mysteries are contemplated, contemplation of the ācārya-lineage is obtained by the force of injunction. Moreover, contemplation of these ācāryas serves as an expiation for prohibited conversation, in accordance with the rule, “Having conversed with a sinner, one should mentally recite ...” **[Reconstructed from corrupt transcript.]**
+
+**Sāraprakāśikā**
+
+The author concludes the matter under discussion with the words, “Whenever these rahasyas ...” Having established a specific injunction to contemplate the guru-lineage, he adds that even in its absence the act is established by a general rule, beginning, “the contemplation of these ācāryas ...”
+
+**Sāraprakāśikāsaṅgraha**
+
+To prevent the objection that there would otherwise be no fault, he explains that elsewhere these persons can be denoted by the word *guru* in a general sense. By “the force of injunction,” the intended authority is the Kaṭha-śruti prescribing mental recollection of the ācārya. He also removes the objection that the act would be purposeless. The phrase “having conversed ...” is the remainder of Gautama's rule whose first part forbids conversation with mlecchas, the impure, and the irreligious. Thus the contemplation purifies the mental defect arising in both speaker and hearer and restores clarity in understanding the truth. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Taking refuge in the one who gave and protected my very life, I proceed in order, bowing to the full succession of his teachers.
+
+**Sāraprakāśikā**
+
+Having thus contemplated the benefit conferred by the Divine Sages included in the lineage, the author now demonstrates through a Tamil verse, by describing his own practice, that even the words of the great teachers should begin with salutation to the guru-lineage before the worship of Bhagavān. “He who gave my life”: *eṉ* means “I,” whose very existence has been obtained through knowledge of my *śeṣatva*. “He who gave and protected my life” means my own teacher, the supreme benefactor who taught me the Supreme Self, my inner Self and the very life of my life, in the manner taught by scripture. “Taking refuge” means accepting him as refuge with the thought “salutations to our teachers.” “I proceed” means in due order. “The line of their teachers” means the succession of higher teachers. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Since knowledge itself is the fruit of this practice, the author indicates its fruitful character and himself performs toward his own teacher, through a verse, the contemplation previously stated as obligatory. Although one might say simply “this teacher, then this one,” the general words “he who gave my life” are used so that the entire line of teachers contemplated by the practitioner may be included. The teachers such as Śrīvādihamsāmbuda are thereby contemplated. “Those who gave” means protectors, in accordance with the śruti that the teacher “gives birth through knowledge.” **[Text cut in transcript.]**
+
+**Mūlam**
+
+Then, by grace, the generous one who came to Perumpūdūr; Periya Nambi; Āḷavandār; Maṇakkāl Nambi; Uyyakkoṇḍār, who taught him the good path; Nāthamuni; Śaṭhakopa; and the Lord of the Hosts ...
+
+**Sāraprakāśikā**
+
+“Bowing” means naming each and offering salutation. “Then” means next in the succession. “By grace, the generous one who came to Perumpūdūr” refers to the supremely generous Rāmānuja, who descended at Bhūtapurī out of causeless compassion to uplift those in saṃsāra. His generosity lies especially in teaching to everyone the Dvaya-mantra, which uniquely reveals the human goals and which had been guarded with utmost secrecy by his own teachers. Periya Nambi is Mahāpūrṇa, his teacher. Āḷavandār is Yāmunācārya. Maṇakkāl Nambi is Śrī Rāmamiśra, Yāmuna's teacher. Uyyakkoṇḍār, who taught him the good path, is Śrī Puṇḍarīkākṣa. Nāthamuni is his teacher, Nāthamuni. Śaṭhakopa is Nammāḻvār. Senai Nāthan is Viśvaksena, the commander of the divine hosts. “The sweet divine Lady ...” means Lakṣmī, supremely delightful. **[Text cut at page break in transcript.]**
+
+**Mūlam**
+
+Placing before me the divine Lady, sweeter than nectar, and all these teachers, I attain the sacred feet of our Lord.
+
+**Sāraprakāśikā**
+
+“The delightful Lakṣmī” means the supremely enjoyable Śrī. By describing her as the beloved of Nārāyaṇa, the passage indicates that she removes the notion of him merely as the punishing Lord—“there is no one who never commits an offense”—and establishes his fitness to be sought as refuge. “Placing these before me” means making all of them *puruṣakāra*, mediators and recommenders. “I attain the sacred feet of our Lord” means: I take refuge at the lotus-feet of Śrīpati, my master. [3]
+
+Thus the scriptural statement, “The lineage of ācāryas is to be known; through each teacher it reaches Bhagavān,” and sayings such as “The guru alone is the supreme goal,” harmonize with the teaching that contemplation of the guru-lineage must precede contemplation of the meaning of the three mysteries. Likewise: “For one who has supreme devotion to God and the same devotion to the guru, these meanings become manifest ...” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“He who gave my life” implies that before receiving the vidyā one lacked true spiritual existence, whereas through the vidyā one obtained true existence. “The generous one” means supremely liberal. “The divine Lady of nectar” means Śrī, more delightful even than nectar.
+
+**Sāraprakāśikā**
+
+**Mūlam cited in the commentary:** “May my teachers, whose hearts are established in the distinct vidyā constituted by *prapadana*, whose pure intentions and faith have matured through study of the compositions of Śaṭharipu, Śuka, Vyāsa, Prācetasa, and others, and whose wealth is compassion, bestow excellent understanding upon me at every step.”
+
+The śruti says that “these meanings become manifest to the great soul.” The author therefore states that knowledge of truth is the fruit, with the verse beginning “in the vidyā consisting of prapadana.” The syntactic sense is: “May those compassionate teachers, whose minds are firmly established in this special vidyā of *prapadana* and whose pure intentions and faith have matured through the works of Śaṭharipu, Śuka, Vyāsa, Prācetasa, and others, continually bestow excellent understanding upon me here.” “At every step” means at every stage and every moment. “In the vidyā consisting of prapadana” means in the special discipline whose form is surrender. “Established minds” means those firmly convinced that this alone is to be done.
+
+The phrase beginning with Śaṭharipu refers to works in which this very means to the supreme human goal is taught. In the Tamil Upaniṣad and elsewhere, Śrī Śaṭhāri says in effect, “For the attainment of the supreme goal, I adopt only your feet as the already accomplished means.” Likewise there are verses such as: “He who has taken refuge in Nārāyaṇa, the refuge and teacher of the world, is no servant and no debtor to gods, seers, beings, relatives, or ancestors”; “Mādhava alone is father and mother of all the worlds; go to him as refuge, O best of men”; “To one who has once taken refuge and says ‘I am yours,’ I grant fearlessness from all beings—this is my vow”; “Many births have passed uselessly for you; in one among them, resolve and seek refuge in Viṣṇu, the God bearing the bow”; and “Those who have taken refuge in the Supreme do not go to hell.”
+
+Through study in the presence of a true ācārya of the *Bhāgavata*, *Mahābhārata*, *Śrīmad Rāmāyaṇa*, *Viṣṇudharma*, and other compositions of Śuka, Vyāsa, Vālmīki, Śaunaka, and others, the teachers acquire mature faith. Their intention is pure, free from the defects that cause error in knowledge—confusion, negligence, deception, and the like—because they have attained the pure disposition spoken of in the statement, “Do not serve illusion, O noble one, nor practice dharma in vain; attain pure intention toward Janārdana through the śāstra.”
+
+Such teachers should grant to me, who have undertaken this determination of the doctrine concerning the vidyā called *prapadana*, its eligible person, and its distinctive result, the excellent knowledge that enables a disputed matter to be decisively determined.
+
+Objection: if the teachers are wealthy, it is reasonable to request compassion from them; but if they are poor or without compassion, it is not. Hence the author says, “whose wealth is compassion.” Another objection: it seems inappropriate to ask wisdom from those whose special attribute is compassion, just as it would be inappropriate to ask for something from those who rule worlds unrelated to that thing. This is not so. Compassion is the wish to remove another's suffering without regard to one's own interest, and is itself a special condition of knowledge. Since unconditional desire to remove another's suffering is impossible without complete insight, and since these teachers are already described as firmly established in the vidyā and possessed of the power of knowledge, it is entirely proper to request from them wisdom characterized by compassion. This accords with the teaching concerning the qualities of a teacher: “With minds conquered by dispassion, having conquered the Lord through prapatti, conquered solely by compassion—such are the teachers who instruct.”
+
+Because it is said, “He who gathers dharma is the ācārya; one should never injure him, for by knowledge he gives that superior birth,” the guru-lineage too is a lineage of progenitors. Just as the word “inheritance” is used for wealth coming down from father and grandfather, the word “inheritance” is applied to the wisdom received through the lineage. Śrī Śaṭhāri, Śuka, Vyāsa, and Vālmīki are particularly mentioned because they teach *bharanyāsa* repeatedly in many places. Thus, although the author cannot repay the wealth of knowledge received from his teachers, by embodying it in a written work he wishes others also, when they contemplate this verse, to contemplate their own teachers and thereby obtain knowledge of truth. This is why he says “may they bestow.” **[Text cut in transcript.]**
+
+**Mūlam**
+
+May Nātha and the other teachers be sweet to me here, for the destruction of the agitation caused by the arrows of Manmatha.
+
+**Sāraprakāśikā**
+
+This too is to be understood as composed for the purpose of contemplating one's gurus. Since contemplation of the guru is itself the mental recitation of a meritorious person spoken of in “one should mentally recite the righteous,” it is established as obligatory. Passages such as “for one who has supreme devotion to God,” “a person who has an ācārya knows,” “the lineage of ācāryas is to be known,” “through each teacher it reaches Bhagavān,” and “a wise man should reveal his guru but carefully conceal the mantra” establish that guru-bhakti is a duty. The author therefore, under the guise of showing his own prayer, teaches that everyone should pray for such devotion: “May these ...”
+
+The syntax is: “May these teachers beginning with Nātha, whose various deeds are worthy of praise in the culmination of the Veda, who are pervasive like the divine river of compassion of the refuge-worthy divine Couple, and who dwell far away from the paths of rivalry, disturbance, and deceit, be sweet to me here, so that the agitation produced by Manmatha's arrows may be removed.” “May they be sweet” means may they become supremely delightful, the objects of the devotion described in “that is called devotion.” “These” refers to the teachers included in the lineage called “my teachers” in the previous verse.
+
+If, in the *Guruparamparāsāra*, the Tamil verse beginning “he who gave my life” explicitly names the lineage from the author of the Bhāṣya up to Bhagavān, then “these” can be understood to refer generally to the teachers from one's immediate teacher up to the author of the Bhāṣya. Or it may simply refer forward to Nātha and the others who are about to be described.
+
+Objection: how could devotion to the guru arise in you when your mind is perfumed by worldly sense-impressions? The answer is “for the destruction ...” The teachers are such that, by the previously described process, the frenzy produced by Manmatha's arrows is removed. *Unmātha* means violent agitation. Devotion to Bhagavān, the abode of all auspicious qualities and free from every defect, naturally remains unbroken in those whose discrimination is sound. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Apōḍha” means “for one from whom the torment of Manmatha's arrows has gone.” “At the culmination of the Veda” refers to the Upaniṣads and related authorities. **[Text corrupt and cut in transcript.]**
+
+**Mūlam**
+
+May the various deeds of those teachers, worthy of rejoicing at the culmination of the Veda, be sweet here; they are refuge-worthy and trustworthy, and the divine river of the Couple's compassion pervades them.
+
+**Sāraprakāśikāsaṅgraha**
+
+“Worthy of rejoicing” means praiseworthy. “Here” means at the beginning of this exposition of the distinctive doctrine and of the meaning of the mantra; may they become objects of meditation accompanied by delight. “Trustworthy” means worthy of confidence. Their compassion is of the same kind as the divine compassion found even toward persons like myself. **[Text cut in transcript.]**
+
+**Mūlam**
+
+They are pervaded by that divine river of compassion; the teachers stand far away from the paths of rivalry, doctrinal disruption, and deceit. [1]
+
+**Sāraprakāśikā**
+
+They are compared to a river because compassion flows even toward the unqualified, in accordance with statements such as, “Whether he be Vibhīṣaṇa, Sugrīva, or even Rāvaṇa himself.” Just as the Gaṅgā flows without distinction over high and low places, their compassion is unrestricted. Thus, in accordance with teachings such as, “One does not attain Brahman by Vedic study, austerity, or renunciation without approaching a guru,” disciples who properly seek an ācārya become objects of the unlimited compassion of Bhagavān; otherwise they do not. Since when the pervading cause is absent the pervaded effect must also be absent, it follows by the stronger case that those who bring about Bhagavān's compassion are themselves its objects.
+
+“Rivalry” means conflict and the wish to overcome another. “Doctrinal disruption” means atheistic or nihilistic deviation. “Deceit” means fraud. Their “path” means the region in which these move; “far away from that path” means that the teachers stand at a great distance from rivalry, nihilism, and deceit. Just as travelers situated far from a road are never struck by carts, men, oxen, and the like moving along it, so these teachers and those connected with them are never touched by such faults. Thus all who are devoted to the gurus should be free from desire and similar defects.
+
+The earlier teachers have greatly benefited us by defeating powerful opponents through unshakable demonstrations of authority and by refuting the opponents' works through compositions of their own. Since even in ordinary life contemplation of great benefactors is supremely delightful, contemplation of this most delightful lineage of teachers should itself be prayed for. With this intention the author continues. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+They are causes of the diffusion of divine compassion. “Rivalry” is the pride that says, “Even though my claim has been refuted, I will still establish it.” “Doctrinal disruption” is delusion. “The path of deceit” is the way of deceivers. “Far away” means opposed in nature to all of these. “Teachers” means those capable of bringing both the protected and the protector to maturity in their relation. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Delighting in the throne of the heart, the neighing waves of Hayagrīva's voice resound; these teachers possess many virtues ...
+
+**Sāraprakāśikā**
+
+The sense is: the teachers are characterized by words whose sound is like the wave-roar of Hayagrīva's neighing, which scatters opponents; the wind-swollen victory banners fixed upon the mansions of the directions blow away the cotton-clusters of opposing doctrines, thereby making the true path visible. Their contemplation is supremely delightful. The reason is now explained.
+
+The heart, described by scripture as “resembling a lotus bud and turned downward,” is itself the lion-throne. Hayagrīva delights in that throne. Scriptural authorities say, “Know the heart to be the great abode of the universe; in the midst of the flame within it the Supreme Self is established,” and “The Lord dwells in the heart of all beings.” Therefore Bhagavān is present in the hearts of all; but in the ācāryas his special indwelling is manifest. Since that indwelling Lord is himself Hayagrīva, the sayings of the individual ācāryas are in truth the neighing of Hayagrīva. Their words are like the roar of ocean-waves: just as such a roar drowns other sounds, so, because these are the words of Bhagavān, they cannot be shaken by the arguments of opponents and instead cast down the opponents' pride. “The neighing itself is the wave-roar.” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+What use is a prayer and praise of teachers if they are incapable of establishing one's own doctrine and refuting others? To answer, the author says, “delighting in the heart ...” Their words gladden the hearts of the good. They possess the many virtues belonging to the established good tradition. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Those of many virtues—by the swelling wind of the victory banners bound upon the mansions of the directions, the masses of cotton-like opposing doctrines are blown away ...
+
+**Sāraprakāśikā**
+
+The opponents are “struck down” by them, like the statement “struck by Rāma's hand and arrow.” Thus the teachers are described as having debated with eloquent but poorly informed opponents, defeated them, and prevailed. Their own compositions then refute rival doctrines. This is expressed through the imagery of the mansions of the directions. The mansions are the ten directions; upon them are fastened victory banners. By the great force of the wind produced by those banners, the heaps of rival doctrines, compared to clusters of cotton, are blown away and cease to exist. Consequently the true path becomes manifest. Even persons dwelling at the ends of the directions, when they see the works composed by our teachers, can recognize both the true path and the nature of the doctrines refuted in them. Thus the teachers' works are like victory banners announcing both their triumph and the path of truth. In this way the victorious row of teachers ... **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The teachers possess the qualities described in statements such as “obstructing the darkness of ignorance,” and they possess affection and compassion. “Swelling” means expansion. In this image the disciples are to be understood as the victory banners and the activity of their speech as the wind filling those banners. “Blowing away” means the destruction of rival doctrines; through it the true path becomes manifest. **[Text cut in transcript.]**
+
+**Mūlam**
+
+... the cotton-clusters of masses of doctrine disappear and the true path becomes manifest. [3]
+
+Those materialists who destroy the straight path of the Vedic scriptures ...
+
+**Sāraprakāśikā**
+
+“Supremely delightful” is the sense, and thus the earlier prayer that the gurus “be sweet” is justified. [4]
+
+Having contemplated the lineage of gurus, the author now speaks of Rāmānuja, the chief among them, who defeated opponents, refuted rival works through his own writings, and benefited us. Because we have become faultless and devoted to Bhagavān and the devotees through close familiarity with the *Bhāṣya*, *Dīpa*, and other works that are embodiments of his words, he says in the Tamil passage beginning “the straight path of the Vedic scripture ...” One should read the passage continuously through the words “we have a mind adorned with excellence.” “Āraṇa-nūl” means the Vedic scripture, that is, the Upaniṣads. “Path” means the way. “Straightness” means rectitude—the straight path taught by the Upaniṣads. “Those who destroy it” are the *haitukas*, the mere reasoners and materialists who obstruct the true path. **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+The passage from the previous line up to “we are the servants of Āḷavandār” follows the syntax of the original. The remaining words mean, “we shall no longer study the wrong way.” “Having come a long way” means after traversing the succession of countless births referred to in the statement “a very great succession of births.” “Today” means now. “By the working of destiny” means through a particular maturation of circumstances, ultimately through a special resolve of Bhagavān. “Remembrance joined together” means endowed with a recollection suitable for liberation. In accordance with statements such as, “He alone is to be inquired into by those afflicted by the three kinds of suffering and desirous of immortality,” we have become fit to reflect, after recognizing the affliction of the threefold suffering, on the realities and means conducive to mokṣa. “We” means we who possess knowledge that we belong to Bhagavān as his *śeṣa*. “Again having come ...” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+We who are intent upon establishing the proper relation do not brood over the defects of our former cruel condition, for those defects have now been destroyed. We have heard also the accounts contained in the great works. **[Text cut in transcript.]**
+
+**Mūlam**
+
+So that, united with bodies born of karma, we may not fall and wander again, he came to rule and protect us. Conquering, he bestowed grace, and his excellence shone forth. We are the servants of Āḷavandār; henceforth we shall not follow the wrong path.
+
+**Sāraprakāśikā**
+
+“Having come” means coming back from former estrangement, no longer being inclined again toward worldly objects. “Henceforth”; *vinai* means sin, *uḍambu* the body, *oṉṟi* obtaining or joining it, *viḻundu* falling, *uḻalādē* not wandering. Thus: henceforth, may we not again acquire a body produced by sin, fall into the pit of saṃsāra, and suffer as before. “To rule” means to accept us as objects to be protected and to employ us according to his will. “Came” indicates that he came for the very purpose signified by his name, so that all might know it. “Conquering” refers to his defeat of the opponent known as Ākkiyāḻvān. “Grace” means compassion, and “bestowed grace” means that he showed compassion toward us. “Excellence” means virtue; “his excellence shone” means that his virtues became manifest. “We are the servants of Āḷavandār.” “We shall not study” means we shall no longer study the wrong and unjust doctrines. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The author says that we do not study false works. After long wandering, through an apparently accidental sequence of circumstances and a special grace that brought us a worthy object of experience, we obtained the wealth of knowledge. The words concerning karma and bodily birth mean that, though beginningless ignorance had given us repeated births, we shall no longer fall into saṃsāra through renewed attachment to the body. “Āḷavandār” means the one who came in order to protect us. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Like a victorious right-spiraling conch sounded for the good and loving servants ...
+
+**Sāraprakāśikā**
+
+The remainder means: having obtained servitude to Yāmunācārya, we shall not become people whose minds seize the many rival systems found in works produced by misguided thinkers. Thus the incomparable greatness of Nāthamuni, who illumines all the meanings of the rahasyas, is described. The sentence beginning “like the victorious right-spiraling conch” is to be connected through the later words “we shall rise after bowing.” The remaining clause is to be construed with “who is their equal?” “Kāḷam” denotes a loud victory-call; “valampuri” is the right-spiraling conch, the auspicious conch of victory. “Like” expresses comparison. “Loving servants” means good servants endowed with proper devotion. The fame of the ācārya resounds like the victorious conch of those servants. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Having come and conquered, he bestowed grace” refers to the famous victory of Śrī Yāmunācārya, in which his compassion extended even to the royal household. We, his servants, do not study works that generate the disputes of “I” and “mine.” Then the author declares that through Nāthamuni's yogic concentration and revival of the tradition we became unequalled upon earth. The right-spiraling conch is an apt image for the fame of Bhagavān's auspicious qualities and of his devotees, because that fame is like the divine conch of Bhagavān. **[Text cut in transcript.]**
+
+**Mūlam**
+
+He generously gave the measure and mode, and bestowed the sweet music of the Tamil Veda. Nāthamuni set alight the ascetic path that should be embraced with zeal. Let us bow each day to the feet of that Nāthamuni and rise renewed.
+
+**Sāraprakāśikā**
+
+“Measure” means the system of tāḷa, which he taught. “Tamil Veda” means the Divya Prabandham. “Music” means the different modes of singing; “gave the sweet music” means he taught the especially delightful form of divine singing. “Generous” means supremely liberal. “To blaze forth” indicates eager adoption. “The ascetic path” means the path of bhakti, to be embraced with great care by seekers of mokṣa and produced by karma-yoga consisting of austerity, pilgrimage, worship of God, and similar practices, a path set in motion by the work called *Yogarahasya*. “Nāthamuni” means that sage Nātha. “His feet alone”—the feet are the sole refuge. “Every day” means daily. “Bowing, we shall rise” means we shall become increasingly uplifted; we shall truly live.
+
+**Sāraprakāśikāsaṅgraha**
+
+He was generous in giving to his disciples such as Śrī Rāmamiśra the knowledge of divine music in the form of tāḷa and musical discipline, and in providing the most delightful singing associated with the Tamil Veda. Thus the feet of Nāthamuni alone are the foundation upon which we, whose spiritual life grows ever stronger, stand. Who upon the fourfold earth could equal us? In this way the auspicious opening appropriate to an exposition of the meaning of the three mysteries consists of praise of the guru, approach to the guru, and contemplation of the lineage. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Who is equal to us in the fourfold earth?
+
+Thus ends the composition of Śrī Veṅkaṭanātha, the lion among poets and logicians and master of every discipline. Salutations to Śrīpati Nigamānta Mahādeśika.
+
+**Sāraprakāśikāsaṅgraha**
+
+**[A short colophon in the transcript is partially corrupt.]** Thus, in the *Sāraprakāśikāsaṅgraha* composed by Śrī Parakāla Yati, the *Guruparamparāsāra* is complete.
+
+Salutations to Śrī.
+
+Salutations to the divine jeweled sandals of Śrī Raṅganātha.
+
+Salutations to Śrī Rāmānuja.
+
+Salutations to Śrī Nigamānta Mahādeśika.
+
+May Śrīmān Veṅkaṭanāthārya, the lion among poets and logicians and the supreme Vedāntācārya, ever dwell in my heart.
+
+**Mūlam**
+
+The faultless lineage of teachers, renowned from Bhagavān downward ...
+
+**Sāraprakāśikā**
+
+Thus, intending to explain the three mysteries, Vedāntācārya first presented salutation to the gurus. Now, at the beginning of the exposition of their meanings, in order to indicate that what he is about to say belongs to an established tradition, he again contemplates the lineage of teachers. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Now, in accordance with the introductory connection, in order to begin the śāstra called *Śrī Rahasya Traya Sāra*, the following questions arise: What kind of being is the individual self? What kind of being is Bhagavān? What is the relation between Bhagavān and the self? What kind of place does Bhagavān inhabit? What is the goal to be attained by this self, and through what means is it attained? **[Text cut in transcript.]**
+
+**Mūlam**
+
+I bow to the faultless succession of ācāryas, renowned from Bhagavān downward; by their grace the essence of the three mysteries becomes sweet to my mind. [4]
+
+**Sāraprakāśikā**
+
+The author has already established that contemplation of the guru-lineage is necessary. Now, in order to set forth the special equipment required for reflection on the secret meaning hinted at in statements beginning “the person who is born ...,” and out of extraordinary devotion to his teachers, he again contemplates the lineage in brief. Under the guise of that contemplation he declares that what he intends to teach belongs to the established tradition: “from Bhagavān downward ...” [4] Even teachers born in distinguished ācārya families who benefit others by instruction and similar gifts are to be saluted. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The introductory questions continue: What causes the soul's wandering in saṃsāra? How does it escape? What causes the desire for escape? Who are those who bring about deliverance? After liberation, with whom does the liberated soul possess the sovereignty of *kainkarya*, and how? From what does that fitness for such sovereignty arise? By what illustration is the relation between guru and disciple as deliverer and delivered explained? What is the proper sequence? To answer such questions with scriptural proofs and reasoning, the author begins the introductory section of the śāstra. Again approaching the line of gurus from Bhagavān downward, he proceeds to the topics of karma and Brahman. **[Text cut in transcript.]**
+
+**Mūlam**
+
+In the śāstra whose two divisions concern karma and Brahman, from where and through whom are its teachings received? I bow to those servants of the Lord of Hastigiri who cleanse his streets. [5]
+
+**Sāraprakāśikā**
+
+He salutes them in the expression “whose two divisions are karma and Brahman.” Since the separate parts of the śāstra each teach their own distinctive subject, the śāstra is described as consisting of karma and Brahman. There is also a variant reading, “taking refuge in ...” [5] Having thus contemplated the guru-lineage, he proceeds to contemplation of the three mysteries. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The expression “whose nature consists of karma and Brahman” is used along with salutation to his own teacher, Vādihamsāmbudācārya, in order to indicate the subject and other preliminaries of the śāstra. **[Text cut in transcript.]**
+
+**Mūlam**
+
+May the husband of the lotus-seated Lady accept and rule us as his refuge-worthy possession; having reached his pair of feet, our compassionate teachers gave those very feet also to us ...
+
+**Sāraprakāśikā**
+
+Having entered upon contemplation of the three mysteries, the author indicates that Bhagavān's compassion is the principal cause of such contemplation. He therefore says, “May he rule us as his refuge ...” The syntax is: “May the husband of the lotus-born Lady accept us as possessions to be protected and rule us; our compassionate teachers, having themselves reached the pair of his feet, gave those very feet to us; they strove to recite the three mysteries so that the increasing darkness within us might be dispelled; may their purport delight us daily; here a singular destiny has now come to us.” “May he rule” means may he employ us as he wills. “As refuge-worthy” means as something that must be protected. “Us” means us. “The lotus-born Lady” is Lakṣmī; “her husband” is Śrīman Nārāyaṇa. Thus: may Śrīman Nārāyaṇa take us as objects to be protected and protect us. “Pair” refers to his two feet; “having reached” means having attained them. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Before summarizing the meanings of the sections in verse, the author praises the compassion of the ācāryas, which is the operative cause for determining the meaning of the three mysteries, and through it the compassion of Bhagavān. “May he rule us ...” “Us” means me and those like me. “Accepting us as objects fit to be protected” indicates the resultant relation of dependence. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Those compassionate ones gave them to us. They earnestly taught the three mysteries so that the thickening darkness might be dispelled. May their inner meaning delight us daily; here a unique good fortune has come to us.
+
+**Sāraprakāśikā**
+
+The sense is: having placed the burden of protecting their own selves upon the lotus-feet of Bhagavān, they also instructed us that those very lotus-feet are the means. “To us too” means also to us. “Those” means those very lotus-feet of Bhagavān. “Gave” means they were givers, teaching to us too that Bhagavān's feet alone are the means. “Possessing” has the force of the possessive suffix. “Compassionate ones” means those endowed with mercy. “Increasing darkness” means forms of ignorance growing stronger. “So that they might be dispelled” means so that they may be destroyed. “Striving” means applying themselves with determination. “Taught” means studied and then taught. “Of the three” means of the three sacred mysteries. “Inner meaning” means the intended purport. “Daily” means every day; the understood action is “contemplating.” “May we delight” means may we be pleased. “Here” means precisely here, on the ground of knowledge of reality. “For us” means for us beginningless wanderers in saṃsāra. “One” means unique, without a second. “Destiny” means a providential fortune or blessing. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The Lord accepts the soul in the condition of exclusive *śeṣatva*, belonging to no one else. The compassionate teachers, having surrendered themselves at the feet of the husband of Padmālayā, presented those same feet to us as both the means and the object to be experienced. The subsequent words explain their instruction. **[Text cut in transcript.]**
+
+**Mūlam**
+
+... has now come to us. [7]
+
+**Sāraprakāśikā**
+
+“Has come” means “has become fully mature.” The sense is that, although our minds have been carried away throughout beginningless saṃsāra by sound and other sense-objects, now by a special grace of Bhagavān we have obtained a true ācārya and therefore experience extraordinary delight through constant contemplation of the three mysteries. [7]
+
+Authorities say: “This self is free from sin, old age, death, sorrow, hunger, and thirst; its desires and intentions are true.” “The self is neither god, mortal, animal, nor immobile being; it consists of knowledge and bliss and is the *śeṣa* of the Supreme Self.” “All selves are naturally servants of the Supreme Self.” “Lord Hari bears the self of this universe, flawless like an ornament, in the form of the Kaustubha jewel.” From such authorities it is known that the selves possess freedom from sin and the other qualities, consist of knowledge and bliss, and are eternally dependent upon Bhagavān. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The sense is that, even in the dense Kali age, Bhagavān's compassion has somehow borne fruit: teachers endowed with special compassion, who destroy the ever-growing ignorance and bewilderment in us, have instructed us in the essence of the three mysteries. Therefore we may explain the five matters together with their mutual relations and contemplate them at all times. [7]
+
+**Mūlam**
+
+Like the finest jewel of Śauri, the individual self is eternally dear to him ...
+
+**Sāraprakāśikā**
+
+An objection arises. If the selves are known to be eternal servants, dear to Bhagavān, and fit by nature for his service, then nothing concerning their nature, means, or goal would remain to be known or attained; in that case why should the three mysteries, which teach the nature of the self, the means, and the goal, require explanation? The answer is that, though the selves possess the described nature, beginningless karma causes association with prakṛti and thereby absence of knowledge of their true nature, means, and goal. Through Bhagavān's grace they obtain a true ācārya and knowledge; through the consequent performance of the means, bondage is removed and the supreme goal is attained. This is explained in the verse beginning “Like the finest jewel ...”
+
+The syntax is: “Though the individual self is eternally dear to Śauri like the finest jewel, because its understanding is defiled it does not obtain the sovereignty of *kainkarya*. Through a particular maturation of providence, it is looked upon by him at the proper time; obtaining knowledge first from the assembly of teachers, it recovers and protects its own true self.” “Defiled understanding” is a causal qualifier: because the intellect is defiled. “At the proper time” refers to the time described in the statement, “The person whom Madhusūdana looks upon at birth is to be known as sāttvika; he is one who thinks of mokṣa.” “Knowledge originating from the assembly of teachers” means knowledge whose first arising occurs from that assembly. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+This verse summarizes the subject of the eligibility section. Like a jewel belonging to Śrīpati, the self is by nature fit eternally to please him. Yet because of beginningless ignorance—its state as an embodied soul—it lacks correct illumination concerning reality and the means, and therefore does not obtain its own sovereign state of *kainkarya*. “By a change in providence” means by a special act of the Lord concealed under an apparently accidental cause; at the right time Śrīpati makes the soul the object of his special glance. “The assembly of teachers” means the line of teachers beginning with Lakṣmī, the primordial teacher, and continuing onward. **[Text cut in transcript.]**
+
+**Mūlam**
+
+... its defiled understanding not obtaining the sovereignty of service; through a change in destiny, at that time looked upon by him, it obtains the knowledge first imparted by the assembly of teachers ...
+
+**Sāraprakāśikā**
+
+The complete sense is: the self, though ever dear to Śauri like the Kaustubha jewel, has its omniscience contracted by the beginningless stream of karma and therefore fails to obtain the *śeṣa-vṛtti*, the service that is itself the joy of participation in the Lord's sovereignty. When, through the maturation of some apparently accidental good deed and at a time not known in advance, Bhagavān casts his glance upon it, the soul resorts to an ācārya established in the true tradition and obtains the first clear knowledge from the assembly of gurus. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Not obtaining” means failing to obtain the sovereignty that is its own special form of dependent service. “Through providence” means through a special act of the Lord concealed under apparently accidental causes. At the proper time the soul becomes the object of a special glance of the husband of Śrī. It then approaches the succession of gurus who have directly realized Bhagavān's nature and other truths. Alternatively, it approaches the guru-assembly beginning with Lakṣmī, the primordial teacher. **[Text cut in transcript.]**
+
+**Mūlam**
+
+... and, having attained it, protects what is its own. [7]
+
+**Sāraprakāśikā**
+
+“Having attained its own self” means knowing the self as qualified by modes such as *śeṣatva* and being exclusively for the Lord's enjoyment; “protects” means protects it through performance of the means. The first quarter of the verse expresses the meaning of the first statement beginning “the Lord of Śrī ...” The expression “defiled understanding” conveys the meaning of statements such as, “Asleep through beginningless māyā, wandering for many thousands of births along the path of saṃsāra, the soul becomes exhausted through delusion, its understanding dulled by the dust of impressions.” “Not obtaining the sovereignty of service” conveys the absence of correct illumination concerning reality, means, and goal. The third quarter summarizes the teaching: “The Lord's benevolence, accidental merit, a certain degree of turning toward Viṣṇu, and hundreds of conversations with sāttvikas—these are causes of obtaining an ācārya.” The fourth quarter conveys the meaning of the statement beginning “he then approached the teacher.” Thus each part of this verse is a summary of the corresponding section. [7]
+
+Objection: Bhagavān is by nature a friend, supremely compassionate, the Lord of all, and omnipotent. If he is ever awake and attentive, how can the soul's bondage have continued for so long? The author answers by explaining bondage with an illustration in a major passage, and then explains the manner of release with the same illustration.
+
+**Sāraprakāśikāsaṅgraha**
+
+Having obtained its own sovereign state of service, the soul preserves it so that it may never again be interrupted. This is the sense of the verse. **[Text cut in transcript.]**
+
+**Mūlam**
+
+In relation to the Lord of Śrī, the individual self stands like the Kaustubha jewel, like a son, like a disciple, like a servant, like one to be commanded, and in many such modes ...
+
+**Sāraprakāśikā**
+
+To explain bondage, he first states the essential relation between the self and Īśvara. The qualifying expressions concerning the individual self show that it is naturally fit for experience of the Supreme Self. Authorities to be contemplated include: “The son who does not know the father who begot and ordained him”; “A father becomes truly a father through his son”; “I am your disciple”; “I am your servant, O Lord of the world”; statements concerning possession of wife, son, and other dependents; “the servant is one to be commanded in matters of his master's welfare”; “the self is neither a god, mortal, animal, nor immobile being; it consists of knowledge and bliss and is the *śeṣa* of the Supreme Self”; “the syllable *ma* denotes that relation”; and “all selves are naturally servants of the Supreme Self.” The human goal naturally belonging to such a self is ... **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The relation intended is the relation to Bhagavān in forms such as sonship and *śeṣatva*. The eligible person is the seeker of mokṣa who desires to know all the distinctive doctrinal meanings through the mantra. The words indicating “one's own” and “not obtaining” point to this. The author now explains the meaning gathered by the learned through the passage beginning “the Lord of Śrī ...” By saying that the individual self is dear to Bhagavān like the Kaustubha and by mentioning sonship and the like, the relation is stated. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The individual self, who stands in these relations, has as his appointed *śeṣin* the one who is “Lord of the immortals who never forget” and “possessed of unsurpassed and ever-increasing excellence.”
+
+**Sāraprakāśikā**
+
+“He who is appointed for this self” means the master who naturally belongs to him. “Lord of the immortals who never forget” means the ruler of the eternal associates, in whom there is not even the scent of forgetfulness. “Possessed of excellence beyond all height” means endowed with ever-increasing bliss and auspicious qualities that put all lesser excellences to shame. **[Text cut in transcript.]**
+
+**Mūlam**
+
+He is delightful to us and to the Lady upon the flower; he is the Lord of the people of this world and of those who dwell in heaven ...
+
+**Sāraprakāśikā**
+
+“Possessed of unsurpassed excellence” means endowed with ever-rising bliss that overwhelms every lesser superiority. “Delightful to us and to the Lady upon the flower”: he loves without distinction both us, who are exceedingly low, and Lakṣmī, who is exceedingly exalted, endowed with a body of extraordinary delicacy like the mature fragrance of the lotus and filled with auspicious qualities such as tenderness and beauty. “Lord of the people of this world and of those in heaven” means that, just as he is utterly distinct from those dwelling in the realm of play, so he is also utterly distinct from those dwelling in the eternal realm. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The earlier words answered the question “What kind of being is the individual self?” The passage ending with “the Lord of all” answers “What kind of being is Bhagavān?” The juxtaposition of the two statements answers “What relation exists between them?” He is the unconditional *śeṣin*, the master without any limiting condition. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The Lord of all—“In the supreme world of Vaikuṇṭha the Lord of the universe dwells together with Śrī,” and, as the Tamil declares, “The radiant Lady, the divine Śrī, and you remain together”—thus he dwells with the Great Lady in the clear sky, in the great unshaken city ...
+
+**Sāraprakāśikā**
+
+He is a master utterly distinct from all others. The author now specifies the special place in which Bhagavān is experienced, beginning with the statement concerning Vaikuṇṭha. “The radiant Lady” means Lakṣmī whose shining ornaments are never separated from her. “Together with the Great Lady” means together with Lakṣmī. This is to be connected with the later verb “dwells.” “In the clear sky” means in the supreme ether composed of pure *sattva*. “In the great unshaken city” means in the great city utterly beyond any possibility of disturbance. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+This answers the question concerning the nature of the place. It is the divine ether composed of pure *sattva*. The śruti says, “Above the heavenly world, hidden in the cave, that which shines is entered by the ascetics.” This is expanded by statements identifying Ayodhyā and the supreme city as the heavenly realm. **[Text cut in transcript.]**
+
+**Mūlam**
+
+As it is said, “the city known as Ayodhyā shines, situated beyond heaven,” he dwells in that great city free from disturbance, in the great jeweled hall described by statements concerning its thousand pillars, upon a special couch spoken of in the Kauṣītaki Brāhmaṇa. As the Tamil says, “When he goes it becomes his umbrella; when he sits it becomes his throne,” and in many similar ways, Ādiśeṣa assumes every form of service appropriate to every place, time, and condition. Bearing the sacred name Ananta, which itself signifies that *śeṣatva*, he serves as the divine mattress. There Bhagavān lives as the youthful prince of the heavenly realm, desiring with a compassionate heart that all selves should experience him and become fulfilled. **[Reconstructed from OCR corruption.]**
+
+**Sāraprakāśikā**
+
+The śruti means, “In the strong and mighty structure of a thousand pillars, there the God of gods dwells.” The Kauṣītaki passage says that the knower approaches the radiant couch of Brahman. “When he goes it becomes an umbrella; when he sits it becomes a lion-throne.” Thus the divine couch is Ādiśeṣa himself. “As the youthful prince of heaven” means as one possessed of perpetual youth and princely sovereignty. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The śruti states that the supreme abode is situated beyond prakṛti: the blissful heavenly realm which ascetics enter. “In the great unshaken city” means the great city immune to disturbance. Statements such as “in the structure of a thousand pillars ... where the God of gods dwells” are intended by the reference to the thousand pillars. Since the Kauṣītaki Brāhmaṇa explicitly hears of a special couch in the words “the knower ascends by the foot,” the text rightly speaks of a distinctive couch. The expressions beginning “when he goes ...” answer the two questions: what is the self's goal and with whom does it perform *kainkarya*? “The youthful prince of heaven” means the prince of the supreme abode, in accordance with statements such as “young, a youth, the sovereign of Brahma-world, the king of kings.” **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+In accordance with such statements, Bhagavān is king of the eternal associates, endowed with youth and freshness. “The life he lives” means his sovereign existence as Īśvara. The expression “with a heart for all selves” means that, in accordance with statements such as “he is the refuge and friend of all” and “the friend of all beings,” he remains compassionate, desiring that all selves experience him and become fulfilled. This very condition is made the cause of the following. The individual self too is by nature fit to render the master's *kainkarya* together with the eternal associates, who eternally experience such a Lord and possess boundless, indestructible bliss. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Together with those servants of supreme bliss, the soul too is by nature qualified for the master's service. Yet, being asleep through beginningless māyā, “wandering for many thousands of births along the path of saṃsāra, exhausted by delusion,” it falls into the waste of prakṛti and runs through birth after birth ...
+
+**Sāraprakāśikā**
+
+The individual self is thus an heir to the Lord's service by nature. “Through beginningless māyā ...” means that, bound by beginningless ignorance, though naturally entitled to that experience, it falls into the desolation of prakṛti and repeatedly takes birth. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Having been born as a portion dependent upon him, it remains so. Yet through beginningless māyā it loses correct apprehension of its nature. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Being born again and again, leaping about here and there without stability, and becoming covered in impurity, it loses its radiance and stands without knowledge of reality and the means. **[Reconstructed from corrupt transcript.]**
+
+**Sāraprakāśikā**
+
+“Born through many births” means, in accordance with “be born and die” and “those desiring objects go and return,” that it repeatedly takes birth while rushing along. “Leaping about here and there” means that, though moving everywhere, it finds no stable resting place. “Having become covered with impurity” means that, when the individual self is dulled by the filth of sin, it remains devoid of knowledge of reality, the means, and the goal. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+This explains the cause of its wandering in saṃsāra. “In the abyss” means in a bottomless pit. “Leaping about without stability” means not knowing the proper manner either of staying or of moving. The author now uses an illustration to explain the sequence by which such wandering arises and by which release occurs. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Suppose a king goes from his inner palace to the hunt. Before news of what has happened can reach the palace, a prince loses his way while absorbed in play ...
+
+**Sāraprakāśikā**
+
+The earlier description of the soul as bound by beginningless ignorance is now illustrated. “Absorbed in play” suggests, by analogy with the individual self, the Lord's freedom in divine play. “Before the news could be known” indicates the soul's loss of awareness before it recognizes its own state. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+To explain the sequence of wandering and the deliverer and the delivered, the author begins the illustration of the king. The prince becomes lost among a small settlement of hunters. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Before he can be recovered, the prince who has lost the path becomes a child in the hands of those who pick him up and grows in some hunter hamlet. He superimposes upon himself qualities such as hunterhood that do not truly belong to him. It is like the saying: “My father and the bird's father are one; I was brought by sages, while he was brought by cow-eaters. I listen to the words of sages, while he listens to the words of cow-eaters. You yourself see directly that defects and virtues arise from association.” Thus, in the hunter settlement ...
+
+**Sāraprakāśikā**
+
+The prince's condition indicates the individual soul's helplessness under beginningless ignorance. “A child in the hands of those who picked him up” indicates dependence upon other deities. “In some hunter hamlet” means in some contemptible settlement, showing the impropriety of saṃsāra. The comparison also indicates that social designations such as Brāhmaṇa and the rest, when taken as the self's identity, are adjuncts of karma. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Like a parrot in a hunter village, he repeats only the verses they have trained him to repeat. Their food and livelihood become his food and livelihood, as though he were one of those born among them. He gives no thought to the food, conduct, sacraments, and other ways proper to his true birth; instead, the contemptible things of the hunters become his own. **[Reconstructed from mixed Tamil-Sanskrit OCR.]**
+
+**Sāraprakāśikā**
+
+The comparison to the parrot indicates the soul's intellect becoming fixed upon adventitious identities. “What they trained him to repeat” indicates the degraded character of ordinary worldly enjoyments. “Without tasting what is new and proper to him” indicates the absence of connection with the goal appropriate to the self—culminating in *bhāgavata-kainkarya*—and with the means to it. The reference to royal enjoyments further suggests the contrast with his true inheritance. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+He abandons what is appropriate to his royal birth and, because of the superimposed identification with hunterhood, becomes habituated to what belongs to that condition. **[Text cut in transcript.]**
+
+**Mūlam**
+
+He obtains and loses petty gains, experiencing joy and sorrow accordingly. Though some sages may know that he is truly a prince, he remains in a condition in which they cannot readily approach him. Established in this confusion, he has no fitness for conduct proper to his true rank and stands obstructed. **[Reconstructed from corrupt transcript.]**
+
+**Sāraprakāśikā**
+
+The gain and loss of small enjoyments indicate the acquisition of joy and sorrow through gain and loss. The description of him as a prince suggests that instruction concerning his true status is difficult while he remains unprepared. “Established in this confusion” indicates that, even looking toward the endless future, no means of escape is visible to him so long as the delusion continues. **[Text cut in transcript.]**
+
+**Mūlam**
+
+In the same way, the individual self, through bodily self-identification and similar errors, gives up its own form and assumes another. One should not say that there is no basis for expecting such a condition. Because the self superimposes the condition of the hunter—the body and its adjuncts—upon itself, the grave sins it performs render it unfit for the birth and status proper to it. The illustration applies here in this way. “Being obstructed” means losing what properly belongs to oneself. The word “and so on” includes identification of bodily relations as one's own. “Giving up one's own form” means projecting one's intrinsic status as conscious self onto the body and things related to it. One then mistakenly treats some bodily relations, acquired by birth, as though they were intrinsic relations of the self. “Taking another form” means superimposing upon oneself the independence that truly belongs to another—namely Bhagavān. Alternatively, “giving up one's own form” means forgetting one's intrinsic nature itself, while “taking another form” means assuming a false identity. **[Reconstructed from heavily corrupt passage.]**
+
+**Sāraprakāśikā**
+
+... producing in him the ability for proper understanding. “Establishing him” means placing him firmly in that understanding. The author then states the fruit of conversation with sāttvikas, which, through freedom from hatred and other conditions, produces turning toward Bhagavān: “for this self ...” “Having made him disgusted” means causing objects worthy of disgust to appear as such; “having urged him” means setting him in motion. “Having made known the astonishing condition of the self” means revealing its distinctness from the body and its wondrous true state. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Having made him disgusted” means causing worldly objects to become objects of revulsion. “Having urged him” means impelling him toward the proper path. “The astonishing condition of the self” means its nature distinct from the body. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Instead of remaining like those who consume and live only for the body, he is made to possess the distinctions that arise in one endowed with extraordinary illumination. He is established so that the distinction between what must be rejected and what must be accepted becomes clear. At that point his inherited relation of servitude and certain forms of eligibility become manifest. **[Reconstructed from badly corrupt transcript.]**
+
+**Sāraprakāśikā**
+
+“Not in the manner of those who live for the body” means without the mode of enjoyment appropriate to one who takes the body as the self. The sense is that dispassion toward worldly sovereignty and isolated self-enjoyment is produced. “One possessing extraordinary illumination” means one endowed with knowledge of the highest object to be known, Brahman, and capable of discriminative understanding. “Having established him” means after fixing him in that knowledge. The author then states the factors leading to acquisition of an ācārya and removal of bondage: “his inherited servitude ...” The “servitude belonging to him from the beginning” means the ancient relation to Bhagavān and being made the object of Bhagavān's gracious glance. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The soul's natural form is distinct from the body. “Those who consume the body” refers to materialists. “Those endowed with distinction of light” are discriminating believers. “Servitude” means the soul's ancient relation of dependence. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Seeing directly both his qualification and the measure of his preparedness, the supremely compassionate Lord—and likewise teachers who are foremost in compassion—cause an encounter, in accordance with the teaching: “The Lord's benevolence, accidental merit, freedom from aversion and turning toward Viṣṇu, and conversation with sāttvikas: these six are causes.” Thus some teacher meets him, makes him understand his true birth and identity ...
+
+**Sāraprakāśikā**
+
+“Qualification” means such features as reverence and desire to hear on the part of both teacher and hearer, together with absence of disqualifying faults. “Measure” means subtlety of intellect and the degree of readiness. “Seeing directly” indicates the examination prescribed in texts that speak of observing the student for a period such as a year. The phrase “supremely compassionate” describes the immediate fruit of compassion, namely the impulse to instruct. “Having met him” means arriving as though by chance; this indicates that the ācārya seeks no separate worldly advantage from the disciple. Objection: if the ācārya is righteous, and the word *dharma* means only a means to the highest good, then teacherhood would be compromised if he pursued some other purpose; yet if he has no purpose at all, why would he act? **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The old and beginningless relation is first recognized. “Measure” means the despondency and readiness arising from eligibility. “Seeing directly” means perceiving the disciple's fitness for protection. **[Text cut in transcript.]**
+
+**Mūlam**
+
+He clarifies the higher goals and truths and, by an appropriate mode of instruction, produces in both sides a longing for union like that between the lost prince and the king. He teaches the soul, in accordance with declarations such as, “The self is neither god, mortal, animal, nor immobile being; it is of the nature of knowledge and bliss and is the *śeṣa* of the Supreme Self,” and “All selves are naturally servants of the Supreme Self.” He reveals also the Lord who rules without fail both the earth encircled by the swelling ocean and the celestial world.
+
+**Sāraprakāśikā**
+
+The objection is answered as follows. Since the word *dharma* denotes a means to the highest good, the ācārya cannot act for a separate selfish end; but neither is his action purposeless. Just as the intimates of a king restore the lost prince to the king in order to gladden the supreme master, so the teacher acts for the delight of the supreme *śeṣin*. “The earth encircled by the swelling ocean and the celestial world” indicates the entirety of the world of play and the supreme world. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The ācārya employs all these factors as auxiliaries. “Having encountered” means having obtained a student fit for instruction. “Swelling” means overflowing; “ocean” is the surrounding sea; the “earth encircled by it” is this world, and the “celestial world” is the supreme ether. “Without abandoning anything” means universally. **[Text cut in transcript.]**
+
+**Mūlam**
+
+He reveals Śrīpati Nārāyaṇa, who, as the sovereign bearing the righteous scepter, rules without abandoning anything. He reveals the beginningless bond between soul and Lord and the means of attaining him. The resulting attainment is such that the Lord rejoices in the soul's service just as he rejoices in ruling the golden world and the whole earth.
+
+**Sāraprakāśikā**
+
+“The celestial world” means Śrī Vaikuṇṭha. “Without abandoning anything” means leaving no one outside. “Ruling” means protecting and governing. “Bearing the righteous scepter” means the Lord who exercises just sovereignty. “The bond” means the relation existing from birth itself—indeed the natural body-self relation between the universe and Bhagavān. “Revealing” means making it known. The author now discloses the intention behind describing the teacher as righteous: “the attainment that comes to this disciple ...” The teachers strive so that the disciple may obtain the Lord. “He rejoices in ruling the golden world and the whole earth” means that, just as Īśvara delights in administering the eternal and the play-worlds, so he delights in the recovered soul's service. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Ruling completely” means bringing all under his own lordship. “Striving” means exerting oneself. “The attainment obtained by this disciple” means precisely acquisition of the supreme goal. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Rejoicing in that sovereignty, the teachers are like a cow that, merely out of tenderness for the calf she has just borne, pours out milk. In the same way, wishing that the disciple's ignorance, doubt, and error should be completely removed, they pour forth, without excess or deficiency, the verses and statements needed for instruction.
+
+**Sāraprakāśikā**
+
+The word “teachers” is repeated to show that true teacherhood belongs only to those whose sole purpose is the spiritual life of the disciple. “For that reason alone” means from compassion alone, without any separate motive. The comparison is with a cow that pours forth milk for the calf just born, moved only by tenderness. “So that they may be removed” refers to ignorance, doubt, and error. “Without excess or deficiency” means neither more nor less than what is needed. This explicitly corresponds to the earlier illustration. Just as the prince develops longing to reunite with the king through the instruction of the king's attendants, so through the ācārya's instruction the disciple develops longing for Bhagavān and, having performed the means, obtains him. “Through verses and statements” means through sentences of scripture and tradition. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The sole result sought by the teachers is that the disciple attain the goal. “The golden world” and the earth indicate the two domains, eternal and play. “Rejoicing” means being pleased. “Without excess or deficiency” means without unnecessary expansion and without omitting what is required. “Through the verses that pour forth” means through teachings flowing solely from compassion. **[Text cut in transcript.]**
+
+**Mūlam**
+
+In accordance with teachings beginning “what is sentient, insentient, and Īśvara,” they make known the essential natures and characteristics of Īśvara and the selves, the means, the goals, the relations among these, and their obstacles. These are the matters that a seeker must know.
+
+**Sāraprakāśikā**
+
+The “relation” is the connection among the various realities and the means. The sense is that seekers of mokṣa must learn these matters from the guru. Objection: because these subjects are many and the works teaching them numerous, how can a person of limited effort acquire all the required knowledge? The answer follows. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Because the sayings of the teachers flow only from compassion, because their questions and answers agree with authoritative proof, and because illustrations make the intended meanings easy to grasp, this introductory section properly begins the teaching that generates clarity concerning all the matters mentioned. **[Text cut in transcript.]**
+
+**Mūlam**
+
+All these matters are gathered in the small body of words called the three mysteries, by extracting the essence of the distinctive doctrines.
+
+**Sāraprakāśikā**
+
+“All these matters” means all the realities just enumerated. “By extracting the essence of the distinctive doctrines” means by specially presenting those meanings that are the essential doctrinal conclusions of each system.
+
+We are like the Kaustubha jewel, supremely dear to Bhagavān, and like the eternal associates are naturally fit for eternal *kainkarya*. Yet, through the cycle of beginningless ignorance, karma, latent impressions, distorted taste, association with prakṛti, and their ceaseless succession, we have fallen for so long and suffered. Our ācāryas have now shown us compassion. The author states this in the Tamil verse beginning “like a splendid jewel ...” The first word “together” is used in the sense of association. “Together with Śrī” means that the Kaustubha jewel appeared together with Lakṣmī at the churning of the ocean. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+If one asks why this śāstra must be begun in order to know these matters, the answer is: all these matters are extracted as the essential meanings of the distinctive doctrines, and the manner in which each is taught by words of the three mysteries is shown in the respective sections. This is intended by the phrase “through the essence of the distinctive doctrine.” Since knowledge of the self and release from saṃsāra have the compassion of the guru as their root, the author praises that compassion now that its time of fruition has arrived, and summarizes the subject of the section in a Tamil verse. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Like a splendid jewel, we become the beloved dwelling-place in the heart of Tirumāl; we obtain the state in which his flower-like feet adorn our heads. The cruel karma that came with us from the womb ...
+
+**Sāraprakāśikā**
+
+“Splendid jewel” means the praiseworthy jewel, the Kaustubha. “Like” indicates comparison. *Māl* means intense love; *Tirumāl* means the Lord who is deeply attached to Lakṣmī. “Heart” means his heart; “dwelling-place” means a place in which he abides with affection. “Flower” means the lotus; “feet” are his feet; “to wear” means to bear them upon the head. “Mode” means the condition; “we obtain” means we have obtained it. Thus we possess knowledge of our natural *śeṣatva*, by which our heads are adorned with Bhagavān's lotus-feet. “Together with the womb” means karma that accompanied us from the womb, accumulated through an endless succession of births. “Karma” means sin; “cruel karma” means intensely painful sin. “In the river ...” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+As the Kaustubha jewel, which arose together with Śrī, rests upon the chest of the Lord who is intensely attached to Lakṣmī, so we too have obtained the form in which our heads are adorned by his extraordinarily delicate lotus-like feet, becoming a dwelling-place of affection for him. “Together with the womb” means the cruel karma obtained beginninglessly together with embodied birth. **[Text cut in transcript.]**
+
+**Mūlam**
+
+... so that we may not fall into the river of that cruel karma and be carried along by its current, those who know the five matters together with their subtle relations have come forward to bestow grace upon us. [8]
+
+**Sāraprakāśikā**
+
+“River” means a stream. “Falling into it and flowing along” means moving entirely with its current. The sense is: may we no longer obtain bodies that initiate further sin through the successive sins of the past. “Together with the subtle relation” means together with the difficult-to-understand *śeṣa-śeṣin* relation. “Five” means the five matters. “Those who know” means those who understand them. “Grace” means compassion. “To do” means to show it. “They have come forward” means they have become prepared to do so. [8]
+
+Objection: Īśvara's compassion is equal toward all, for he is called “the friend of all beings.” Beginningless accumulated karma likewise belongs to all. How, then, can one person attain mokṣa earlier through the Lord's glance and another later? What accounts for the unequal maturation? Further, why does one person's desire to attain the Lord tolerate delay while another's does not? **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The teachers have approached so that we may no longer fall into the beginningless current of birth and death. Knowing the five matters together with their relations, they are ready to show compassion to us. [8] The objection concerns how unequal results can arise when beginningless karmas are said to be common in structure. **[Text cut in transcript.]**
+
+**Mūlam**
+
+In the wheel consisting of karma, ignorance, and the like, a beginningless and variegated stream exists for each individual person ...
+
+**Sāraprakāśikā**
+
+Although the general material of beginningless karma is similar, the karmas that mature as causes of graded worldly sovereignty, heaven, and other results ripen for one earlier and for another later. One may, because of a special good deed, desire a higher fruit; another may desire a lower fruit because the good deed is mixed with a special evil deed. Such distinctions must be admitted by everyone on the strength of the observable variety of results. Likewise, in accordance with the Lord's statement, “I am equal toward all beings; none is hateful or dear to me. But those who worship me with devotion dwell in me, and I in them,” the Lord's compassion is equal in itself, yet the special circumstances under which it can first operate arise through the maturation of diverse karma. Thus only a particular person, only at a particular time, and only through a particular means may obtain liberation, sovereignty, or another result. With this intention the author says, “in the wheel of karma and ignorance ...”
+
+The syntax is: because in this world the wheel of karma and ignorance flows beginninglessly and in a different form for every person, a diversity of maturation at different times is accepted by every school; therefore a particular discerning person, seized by the compassion of the primordial guru when that compassion obtains its own opportunity through such maturation, can indeed become a repository even of the wealth culminating in liberation and divine sovereignty. “For each person” means that the stream producing varied pleasure and pain is beginningless and differs from one soul to another. The wheel consists of ignorance, karma, latent impressions, taste, association with prakṛti, and related factors. **[Text cut in transcript.]**
+
+**Mūlam**
+
+At those respective times the maturation is diverse; this is established in all systems. Therefore, when compassion obtains its own opportunity ...
+
+**Sāraprakāśikā**
+
+“At the respective times” means at the various moments. “Diverse” means of many kinds. “Maturation” means the arising then and there of the corresponding result. It is accepted by all schools. The word “indeed” indicates that everyone can observe this unequal maturation. “Through that obtained opportunity” means through the ripening that gives compassion an opening. “The compassion of the first guru, Bhagavān ...” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The word “and so on” after karma and ignorance includes latent impressions, distorted tastes, and the other factors. Since karma, ignorance, and so on flow beginninglessly and variously for each individual, “here,” in this world, at the respective times when karma turns toward producing its fruit, there arises a distinct maturation—an opportunity brought to maturity by Bhagavān's compassion. This is what believers and established teachers must say. Therefore Bhagavān's compassion, as the compassion of the first guru, acts when it obtains such an opportunity. **[Text cut in transcript.]**
+
+**Mūlam**
+
+A certain person, grasped by the compassion of the first guru, becomes even a repository of the wealth culminating in liberation. Thus ...
+
+Thus ends the composition of Śrī Vedāntācārya, the lion among poets and logicians and master of every discipline. Salutations to Śrī Nigamānta Mahādeśika.
+
+**Sāraprakāśikā**
+
+“Grasped” means made the object of compassion. “A discerning person” means one who discriminates the nature of the self, the nature of the Supreme, the nature of the means, the nature of the goal, and the nature of the obstacles. “In this way” means by the same principle as graded attainments of lesser or greater sovereignty. In harmony with śruti statements such as, “The self-existent pierced the senses outward; therefore one looks outward and not within. A certain wise one, desiring immortality, turned his sight inward and saw the inner self,” such a person becomes a repository of the wealth culminating in liberation, including discrimination, despondency toward saṃsāra, and the other dispositions.
+
+By the principle that every sentence carries an implied restriction, the author means: because ignorance, karma, latent impressions, distorted taste, and association with prakṛti proceed in different ways for different people, the desire for liberation arises in one earlier and in another later. This is why he says that maturation occurs “at the respective times.” The difference between one whose longing tolerates delay and one whose longing cannot tolerate it is likewise explained by the word “diverse.” “Established in all systems” indicates the accepted analogy. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Being made the object” means becoming the object of the Lord's compassion. “At some time” means when an apparently accidental cause turns toward producing its fruit. “A repository of the wealth culminating in liberation” means the abode of discrimination, despondency, and the other dispositions leading through to the liberated condition. “Even a discerning person” means that even one possessed of discrimination becomes so only through this process. Since this specific accidental cause is not present in everyone at once, the text says “a certain person.” Thus the earlier objection has no force.
+
+Salutations to Śrī.
+
+Salutations to Śrī Rāmānuja.
+
+Salutations to Śrī Nigamānta Mahādeśika.
+</details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+**The Introductory Chapter (*Upodghātādhikāra*)**
+
+> May the venerable Veṅkaṭanātha, the lion among poets and dialecticians, the foremost Vedāntācārya, ever dwell in my heart.
+
+> **Root verse:** “I bow to the renowned and faultless succession of Ācāryas extending from Bhagavān downward, by whose grace this essence of the Three Mysteries dwells in my mind.”
+
+This chapter is called the *Upodghātādhikāra*, the Introductory Chapter, because it subtly indicates what a person who desires liberation (*mumukṣu*) is to understand in this work.
+
+In order that the unsurpassed work which the author is about to compose may begin and reach completion without obstruction, and especially in order to show that worship of the line of teachers is indispensable at the commencement of every undertaking, he first offers obeisance to the entire circle of Ācāryas, beginning with the primordial teacher, the Supreme Person, and extending down to his own Ācārya.
+
+There are two accepted ways of recollecting the guru-paramparā. One may offer obeisance beginning with the Supreme Person and proceed down to one’s own Ācārya; alternatively, one may begin with one’s own Ācārya and proceed upward as far as the universal Teacher. The first mode is established in the maṭhas of our tradition. During a textual *kālākṣepa* or at the time of instruction from an Ācārya, the second order is ordinarily followed.
+
+Therefore, following scriptural authority, he gives the benedictory verse beginning with **“bhagavattaḥ”**, which is an act of worship of the line of gurus.
+
+**Meaning.** **Prathitām** means “renowned through auspicious qualities.” **Anaghām** means “faultless, free from defects.” **Ācārya-santatim** means the succession or community of Ācāryas: one’s immediate beneficent teacher, his teacher, that teacher’s teacher, and so on in order. **Ā bhagavattaḥ** means “up to the Lord Himself,” the Supreme Ruler who is entirely opposed to all defects and is full of auspicious qualities. **Vande** means “I offer my obeisance.”
+
+The intention in bowing together to Bhagavān and to the Ācāryas, who are Bhagavatas, is that the grace of the Bhagavata is in no way inferior to the grace of Bhagavān. Just as the Lord is “renowned” because He possesses auspicious qualities and “faultless” because He is free from all undesirable qualities, so too our Ācāryas, being full of auspicious qualities and free of undesirable qualities and defects, are in that respect comparable to Bhagavān.
+
+He next explains the fruit obtained from this obeisance. **Yat-prasādāt**: by the grace of the guru-paramparā beginning with the well-known Supreme Self and extending to one’s own Ācārya. **Mama**: “my.” **Manasi**: “in the mind.” **Rahasyatrayasya**: “of the Three Mysteries,” namely the Mūlamantra, Dvayamantra, and Caramaśloka. **Ayam**: “this,” namely the work that he is about to compose. **Sāraḥ**: the work that reveals their essence. **Vasati**: “dwells.” The sense is that, through the power of the grace of Lord Hayagrīva whom he worships and of the Ācāryas, this work called *Rahasyatrayasāra*, which reveals the profound intentions concealed in the Three Mysteries, has taken firm residence in his mind.
+
+By praising his lineage of teachers in a spirit of gratitude, knowledge arose in him. Along with it another fruit was obtained: the very capacity to compose this *Śrīmad Rahasyatrayasāra* was likewise obtained only through worship of the guru-line.
+
+The expression **“rahasyatrayasya sāro ’yam”** also indicates the fourfold preliminary nexus of the work. Its **subject** is the exposition of the profound meanings of the Three Mysteries; the **qualified student** is one who desires to know them; the **purpose** is liberation attained through properly understanding them; and the relation between the work and its subject is thereby implied.
+
+In **“sāro ’yam”**, the demonstrative **ayam**, “this,” indicates that the author’s work possesses exceptional excellence and substantiality and displays all the secret meanings as clearly as a mirror. Its beginning itself depends on the gracious influence of the guru-line extending from the primordial Teacher down to his own Ācārya.
+
+The *Rahasyatrayasāra* has four parts and thirty-two chapters. In the first part, consisting of twenty-two chapters, are established the matters that a *mumukṣu* must understand concerning the Three Mysteries. In the second part, consisting of four chapters, objections that may arise against what has been stated are refuted and those conclusions are stabilized. In the third part, through three chapters, the inner sequence and the savour of meaning of the Three Mysteries are established. In the fourth part, the traditional duties of teacher and disciple are taught, and the work is brought to completion.
+
+This opening verse suggests all four portions. The word **vasati**, “dwells firmly,” suggests the intent of the first two portions; **rahasyatrayasya sāro ’yam** suggests the third; and **yat-prasādāt** suggests the fourth.
+
+The principal purport of the verse is this: in all daily and occasional observances, at the beginning and conclusion of textual instruction, and in auspicious undertakings such as the composition of a work, worship of the guru-line is indispensable. Through that worship alone knowledge expands in the soul and the undertaking that has been begun reaches unobstructed completion. The author also indicates that the knowledge of the *Śrīmad Rahasyatrayasāra* that he is now commencing remains steady in his mind only because of devotion to the guru-paramparā.
+
+> “I bow to those two servants: the one who, in the śāstra concerning karma and Brahman, drove away the disputants who kept asking ‘How? How?’; and the one who cleansed the streets of the Lord of Hastigiri.”
+
+Having bowed to the succession of Ācāryas, he performs an auspicious invocation for the successful completion of the work.
+
+**Introduction.** In the preceding verse he bowed to the entire guru-line. In the first half of this verse he bows to his beneficent teacher Kiḍāmbi Appuḷḷār, who instructed him through *kālākṣepa* in the *Śrībhāṣya* and related works. In the second half he bows to Tiruppaṇikeyvār, who taught him the *Tiruvāymoḻi* and other esoteric teachings.
+
+**Meaning.** **Karma-brahmātmake śāstre**: in the two bodies of śāstra, the Pūrva-mīmāṃsā dealing with the inquiry into dharma and composed by Jaimini, and the Uttara-mīmāṃsā dealing with inquiry into Brahman and promulgated by Bādarāyaṇa. **Kautaskuta-nivartakau**: one who refuted false dialecticians such as Jains and Buddhists who keep saying “kutaḥ? kutaḥ?—how so? how so?”, namely his teacher Kiḍāmbi Appuḷḷār. **Hastigirīśasya**: of Lord Varadarāja, the Lord of Hastigiri. **Vīthī-śodhaka-kiṅkarau**: the servant Tiruppaṇikeyvār, who performed the service of cleansing the streets. **Vande**: “I bow.”
+
+**Purport.** Because the Pūrva-mīmāṃsā discusses karma and the Uttara-mīmāṃsā discusses Parabrahman, the phrase **“karma-brahmātmake śāstre”** is used. Appuḷḷār’s own hymn begins with words to the effect, “the śāstra whose abundant fruits arise from the examination of karma and Brahman.” Thus the first half of this verse too is to be understood as praise of Kiḍāmbi Appuḷḷār.
+
+**[Restored reading]** The transcript of the next genealogical passage is damaged, but the sense is recoverable from the surrounding account. Kiḍāmbi Appuḷḷār, also known as Śrī Rāmānujācārya, was related to Swāmi Deśika on his mother’s side and was also his teacher in the *Śrībhāṣya* and allied texts. The account traces Appuḷḷār’s lineage through the Kiḍāmbi family connected with the *Śrībhāṣya-siṃhāsanādhipatis*. An earlier Kiḍāmbi Ācārya, instructed by Tirukkoṭṭiyūr Nambi and known by the name Praṇatārtihara, performed kitchen service for Bhagavad Rāmānuja, cooking and offering food. His descendants included Rāmānujappiḷḷai and Śrīraṅgarāja. From this line was born the learned Rāmānujappiḷḷai who came to be known as Kiḍāmbi Appuḷḷār. His sister Toṭṭārammā married Anantasūri and, by the grace of Lord Śrīnivāsa, became the mother of Nigamānta Deśika.
+
+Appuḷḷār received the full course of instruction in the *Śrībhāṣya* and related works in the presence of Śrī Varadācārya, also known as Naḍādūr Ammāḷ. Naḍādūr Ammāḷ was a great scholar descended from the line of the *Śrībhāṣya-siṃhāsanādhipatis* and had received the full doctrinal instruction through his own teachers. He became highly renowned through works such as *Tattvasāra*.
+
+Among those who received instruction from Naḍādūr Ammāḷ was the great Śrī Sudarśanācārya. He wrote down the teachings of his teachers so that the profound meanings taught by the author of the *Śrībhāṣya* would not disappear. When he showed the work to his teacher, the teacher was greatly pleased, carefully examined it, and instructed that it be circulated under the title *Śrutaprakāśikā*. That *Śrutaprakāśikā*, preserved by Śrī Nigamānta Deśika, is the magnificent commentary on the *Śrībhāṣya*.
+
+What was the greatness of his teacher Kiḍāmbi Appuḷḷār? The phrase **kautaskuta-nivartaka** means that he defeated proponents of false doctrines who engaged in perverse logic and bad argument and established the sound siddhānta. Logic that neglects the primacy of scripture and gives excessive authority only to perception and inference, thereby setting up a false doctrine, is *kutarka*. Such disputants were refuted by the power of the *Śrībhāṣya*.
+
+A true reasoning, by contrast, accepts Veda and śāstra as authoritative and interprets them consistently, without conflict between earlier and later passages. Appuḷḷār uprooted the contrary forms of false reasoning. To such a teacher he bows.
+
+Who is the other person to whom he bows? The Supreme Nārāyaṇa Himself revealed in the Pāñcarātra and other scriptures the path by which He is to be attained. Yet many people did not know this path of *prapatti* or its greatness. The Ācāryas therefore became “cleaners of the road”: they made the path of surrender shine clearly, or demonstrated its purity by themselves living in accordance with it.
+
+Nammāḻvār performed this supreme service by revealing the greatness of *prapatti* or surrender through many hymns, including those beginning with **“agalakillēn”**. Tiruppaṇikeyvār, the great soul who grasped the profound meanings of the *Tiruvāymoḻi* and mercifully taught them to the author, is accordingly described as a “cleaner of the street.” While at Kāñcīpuram, during the festivals of Lord Varadarāja, he used to remove rubbish and debris from the streets so that the processional route would remain pure.
+
+The image is also doctrinal. Just as clearing one side of a street of rubbish is an easy and natural act, so too for such Ācāryas the removal of alien doctrines, comparable to rubbish, is effortless. Or it may mean that, when the Lord proceeds in festival procession, they purify the road through the auspicious sound of the *Divya Prabandham* and similar services. Thus it becomes clear that Tiruppaṇikeyvār was the beneficent teacher who instructed him in the *Tiruvāymoḻi* and certain other secret teachings.
+
+If the verse is addressed specifically to Kiḍāmbi Appuḷḷār and Tiruppaṇikeyvār, why is the dual or plural expression used broadly? It may be understood as an honorific plural, as in expressions such as “to the gurus and to the guru.” Or it may imply that, besides these particular teachers, there were many other benefactors who rendered similar service.
+
+Every author has the duty to make the four *anubandha-catuṣṭaya* clear at the beginning of a work: (1) subject matter, (2) purpose, (3) relation, and (4) qualified student. Having indicated these through the preceding verse, the author now marvels that, endowed with such unsurpassed purposes, the essence of these Mysteries, which removes ignorance and grants unsurpassed bliss, is something he is constantly able to contemplate only through the grace of supremely compassionate Ācāryas. What greater dawning of fortune could there be?
+
+> **Tamil summary verse — translated:** “The Lord whose eyes are lotuses accepted us as a fit object of refuge. Our compassionate Ācāryas themselves sought His pair of feet as the means and generously showed that same pair of feet to us also. They taught the inner meaning of the Three Mysteries so that the deep darkness might cease. By contemplating them every day, what an incomparable fortune has come to us here itself!”
+
+**Meaning.** The lotus-eyed Nārāyaṇa, the beloved of Śrī Mahālakṣmī who dwells on the lotus, accepted us—who have no other refuge—as objects worthy of protection. Our Ācāryas themselves embraced His pair of feet as the means by performing surrender. This indicates the purpose of the teaching. Out of generosity they showed us also that the feet of the Lord of Śrī alone are the means. They are compassionate teachers.
+
+The “deep darkness” consists of ignorance of the true nature of Parabrahman and the individual self, the delusion that the body is the self, the delusion of independence, and similar forms of ignorance that have grown strong. The Ācāryas carefully taught the inner import of the Three Mysteries—the Mūlamantra, Dvaya, and Caramaśloka—so that this darkness might disappear. These are the subject treated in the work. We contemplate them every day and rejoice here itself, in this world of prakṛti filled with obstacles such as desire, anger, jealousy, and countless impediments to the rise of true knowledge. For us, who have wandered in saṃsāra through thousands of births, such a unique fortune has approached without any adequate cause on our side.
+
+The purport is that our Ācāryas themselves believed that taking refuge in the pair of feet of the Lord of Śrī is the supreme means and undertook *prapatti*. Established in the path they had themselves followed, they taught it to us too with supreme generosity and enabled us to practice it. In this way they easily removed the darkness of ignorance caused by karmas accumulated through countless births and made us fulfilled. Compared with such a benefit, what merit of ours could possibly be called merit? This is the author’s wonder.
+
+The **subject** established in this teaching is the essential meaning of the Three Mysteries, which removes the ignorance concerning the true nature of the individual self and the Supreme Self, the identification of the body with the self, the delusion of independence, and other forms of darkness, and which gives sound knowledge of the way to attain Śrīman Nārāyaṇa.
+
+The **qualified person** is the bound soul who has wandered from beginningless time in saṃsāra, misused the body and senses granted by the Lord’s grace, become deeply helpless, and through some extraordinary good fortune obtains a true teacher, acquires knowledge through him, and develops the desire to attain the Lord through the effective means of *prapatti*.
+
+The **purpose** is that such a *mumukṣu*, aided by a true teacher, gains knowledge; the darkness of ignorance is removed; he grasps the essential meanings of the Three Mysteries; he performs surrender at the Lord’s pair of feet; and he ultimately obtains unsurpassed bliss.
+
+Swāmi Nigamānta Deśika commonly indicates the purport of each chapter first through a Sanskrit verse, then explains it fully in Tamil, and finally gathers the established meaning again in a Tamil verse and a Sanskrit verse before concluding the chapter.
+
+The Sanskrit verse beginning with a comparison to a jewel indicates the substance of the teaching just given. A doubt may arise: liberation is declared to be the purpose, but the soul has fallen into beginningless saṃsāra, is bound by innumerable karmas, wanders blinded by three kinds of ignorance, and is dependent. How can such a being free himself from bondage and attain liberation? If liberation is so difficult to obtain, what is the use of composing such a work? To remove such doubts, the author teaches through the illustration of a prince that even one submerged in this ocean of sorrow may, at some time, be easily taken hold of and rescued by the Lord.
+
+> **[Restored reading of the Sanskrit verse from context]:** “Though the individual self is like a splendid jewel, ever dear to Śauri, because of its impure understanding it does not recognize the sovereignty of service. At some time, owing to the maturation of a particular good deed, it is beheld by Him, reaches the succession of teachers, recovers its own true nature, and attains that sovereignty.”
+
+**Meaning.** The individual self is like an exquisite jewel in relation to Śrīman Nārāyaṇa. It shines through qualities such as consciousness, bliss, purity, and dependence, just as a flawless, radiant jewel is beautiful. It is always dear to the Lord, as a precious jewel is dear to its owner. Yet, because of an impure understanding born from the ripening of beginningless bad karma, it does not recognize or attain the “sovereignty of service,” the supreme experience of rendering *kaimkarya* to the Lord.
+
+**[Restored reading]** The second half of the verse teaches that at some point, owing to the particular maturation of merit, the soul is looked upon by Śauri—Śrī Kṛṣṇa, born in the lineage of Śūra—and reaches the succession of true teachers. Through the grace of that lineage it obtains the first knowledge that leads toward realization of Parabrahman, recovers its own natural state characterized by knowledge, bliss, and purity, and finally attains the kingdom of service to the Lord.
+
+**Purport.** The individual self is by nature one whose knowledge is capable of expansion, whose bliss is profound, who is devoid of base qualities, and who is exceedingly pure. Hence the comparison with a precious gem: a jewel is flawless, radiant, beautiful in colour, and fit to adorn a sovereign. In the same way the individual self, compared with the Kaustubha, is exceedingly dear to the Lord. Scripture therefore says in substance that the conscious self is a mode belonging to the Supreme Self.
+
+The declarations of Śrī Kṛṣṇa such as **“the Pāṇḍavas are My very life”**, and the words of Śrī Rāma expressing that if something should happen to His devotee He could not remain indifferent, illustrate how dear the soul and the devotee are to the Lord. Likewise Rāma longs for reunion with Bharata and Śatrughna: “When shall I meet the great-souled Bharata and the heroic Śatrughna?” Bharata was exceedingly dear to Him.
+
+The words of such devotees too are sweet to the Lord, described as delightful, nectar-like, and gladdening to the mind. In that purified state the soul recognizes itself as belonging wholly to the Lord. Hence the spirit expressed in service such as, “I shall do everything for You, whether You remain awake or asleep.” Such a servant, understanding his own status as *śeṣa*, rightly seeks the sovereignty of *kaimkarya*.
+
+Yet, although the soul possesses so exalted a nature, it fails to know its own greatness because its understanding has become impure.
+
+> **[Restored reading]:** “Having wandered through many thousands of births along the road of saṃsāra, this soul, its awareness obstructed by the dust of latent impressions, has gone into the weariness of delusion.”
+
+Thus, having passed through thousands upon thousands of births, fallen into the net of saṃsāra, bound by karmic impressions, and suffering contraction of knowledge, the soul has forgotten its pure nature and therefore does not recognize the glory of the sovereignty of service.
+
+If it continues to suffer ever greater afflictions in this way, what is to become of it? Is there no way out? The latter half of the verse answers this. Taking some particular merit of the soul as a pretext, the Lord looks upon it with His divine glance at the time of birth and causes it to reach the presence of a true guru.
+
+Since the Lord has no real dependence on an external cause, He merely takes some deed of merit as a pretext and, out of His own compassion, casts His glance upon the soul at birth. Through the influence of that glance, association and conversation with sāttvika persons become available; from that, the soul reaches a true teacher; through the teacher’s compassion it acquires knowledge; and through that knowledge it reaches liberation.
+
+Six causes are traditionally stated for the attainment of a true Ācārya:
+
+> “The Lord’s loving concern, an accidental good deed, Viṣṇu’s gracious glance, absence of hostility, turning toward Him, and conversation with sāttvika persons—these six are causes of obtaining an Ācārya.”
+
+By thus obtaining an Ācārya the soul’s impure understanding disappears; its former spotless knowledge of its own nature arises; it undertakes the appropriate means; and it ultimately obtains the royal fortune of service at the lotus feet of the Lord and unsurpassed bliss.
+
+The expression **“having reached what is learned at the feet of the guru”** also makes clear that, ordinarily, a bound soul cannot obtain liberation without reaching a teacher and acquiring knowledge. The proud thought, “I shall obtain knowledge of truth and means by myself,” is not correct. Knowledge not connected with proper instruction from a guru can easily turn into error and lead one down an unsuitable path. The expression therefore emphasizes the indispensability of the teacher.
+
+The text now begins to establish, by illustration, the natural constitution of the individual self and of the Supreme Self. It had said that the individual soul is “ever dear” to the Supreme Lord. How this is so is now explained. If the soul fully understood the natural relationship between itself and the Supreme Self and stood in its own pure state, the corresponding experience would arise naturally; this is now shown in detail.
+
+**The Soul’s Natural Relation to the Supreme Lord**
+
+The naturally established *śeṣin*, or Master to whom the individual self belongs, is the Lord of all. The expression means that, for this individual self, the fitting and intrinsic Master is none other than Sarveśvara, the Lord who is the consort of Śrī. To Him the individual soul is dear in the manner in which the Kaustubha jewel is dear.
+
+The reason is that Kaustubha is traditionally regarded as the presiding emblem of the individual selves. Just as that jewel is beloved to the Lord and therefore fit to rest upon His chest, so too the conscious selves represented by it are dear to Him. Accordingly, the scriptures describe the individual self in relation to the Lord by such expressions as **son** or **young son**, **beloved**, **servant**, **one who exists as His remainder or dependent (*śeṣabhūta*)**, and **one whose very nature is servitude (*dāsabhūta*)**.
+
+> **[Restored reading of a damaged list of scriptural proofs]:** The transcript preserves several citations only fragmentarily. Their intended force, as explained by the commentary, is that the self is the Lord’s child, His beloved servant, His dependent possession, and is by nature the servant of the Supreme Self. One clearly recoverable conclusion is: **“All selves are by their very nature servants of the Supreme Self.”**
+
+The Tamil wording can also be construed in two ways. The expression corresponding to “for this one” may mean “for this individual self”; or, if the words are divided differently, the term “this one” may be supplied as the grammatical subject of the following expression. The gloss **vaḷutta** means “matured,” “fully developed,” or “excellent.”
+
+The text then asks: for such an individual self, pure through consciousness, bliss, and freedom from impurity, who is the Lord fitting to be its Master? He is the One who is untouched even by the scent of ignorance; the sovereign of the immortal *nityasūris*; the One above whom there is none higher; the immeasurable ocean of auspicious qualities such as limitless bliss; the One who is dear both to us, who have now become low through the ripening of evil karma, and to Śrī Mahālakṣmī, the lotus-dwelling Lady complete in a uniquely divine form, beauty, tenderness, and all excellence. He is the Lord both of those who dwell on earth and those who dwell in the divine realm—in other words, the Master of both the *līlā-vibhūti* and the *nitya-vibhūti*. Thus the relation of Master and dependent is established between Sarveśvara and the individual self. Just as Śrī is infinitely dear to Him, so too this conscious self is dear to Him.
+
+The Gītā statement **“such a one is dear to Me”** is pertinent here. The same idea is expressed through descriptions of the Supreme Person dwelling in Vaikuṇṭha together with Śrī. Although the Lord pervades this entire universe, His *līlā-vibhūti*, in His eternal realm He is manifest in a divine and auspicious form, as He is in His incarnations, and gives direct divine experience to the eternally liberated and ever-free ones who are exceedingly dear to Him.
+
+Śrī is described as the exquisitely beautiful Lady adorned with bracelets and other ornaments, the one whom Vālmīki praises as endowed with every auspicious mark and as the highest limit of perfection among women. The Lord stands together with that foremost Queen, Śrī Mahālakṣmī, in the pure and radiant Vaikuṇṭha. There rajas and tamas never have any scope, knowledge is fully expanded, and the very environment promotes the unobstructed manifestation of knowledge.
+
+That celebrated city, Divine Vaikuṇṭha, is spoken of by names such as **Ayodhyā** and **Aparājitā**. “Ayodhyā” signifies that there is no possibility whatever of obstruction to the experience of Bhagavān; “Aparājitā” signifies that it cannot be conquered. The Upaniṣads themselves speak of this city. There is no blemish or interruption either in the bliss experienced there or in service to the Lord.
+
+The scriptures also describe it as containing splendid jeweled halls with a thousand pillars. The Upaniṣadic passage speaking of **“the supreme heaven hidden in the cavity, which the seers enter”** is understood as an exposition of that Vaikuṇṭha which is altogether distinct from material nature and is the abode of unsurpassed bliss. Other śruti passages speak of **“the city of the gods, Ayodhyā, the golden city, Brahman, the supreme heaven.”** The Kauṣītaki tradition too is cited as describing a thousand-pillared hall in which Śrīman Nārāyaṇa is served in Śrī Vaikuṇṭha.
+
+Śrīraṅgam is called *Bhū-Vaikuṇṭha*, Vaikuṇṭha on earth. As an illustration of the state that the surrendered soul reaches after leaving the body and attaining the Supreme Abode, the tradition speaks of the divine couch described in the Kauṣītaki Brāhmaṇa. Ādiśeṣa serves in whatever form is needed: **when the Lord goes, he becomes an umbrella; when He sits, a throne; when He reclines, a couch.** Thus he remains wholly intent upon service.
+
+A cited verse explains the same principle: as appropriate to the Lord’s bodily needs, the servant becomes His dwelling, bed, seat, sandals, garment, pillow, protection from rain and sun, and so forth. Thus Ādiśeṣa takes whatever form is required so that the Lord may not be troubled by heat, rain, or any inconvenience. To represent this kind of service, during the *Tiruvadhyayanotsava* a thousand-pillared hall was constructed for the Lord’s festival service. Some of those pillars had already become dilapidated and fallen by the time of this commentary.
+
+The footnotes identify supporting passages from the *Tiruvandādi*, Āḷavandār’s *Stotra*, and the Kauṣītaki Brāhmaṇa. **[Restored reading]** The damaged Kauṣītaki citation refers to the soul’s approach to the divine couch in Brahman’s realm and to the many forms of service connected with it.
+
+The defining character of *śeṣatva* is precisely this: at every place, at every time, in every manner appropriate to the Lord, and through every form of body required, the servant exists for His service. Hence the divine serpent Ananta—whose very name signifies endlessness—is the paradigmatic *śeṣa*. In Paramapada he is, as it were, foremost among the Lord’s servants, and he ceaselessly performs the forms of service just described.
+
+At the same time, he desires that all selves should become fulfilled by obtaining the unsurpassed joy that he himself enjoys. This agrees with the scriptural proclamation that the Lord is **“the friend of all beings” (*suhṛdaṃ sarvabhūtānām*)**. Because the Lord is supremely compassionate, He is dear to all and is their protector. The *nityasūris* possess unfailing, endless, supreme bliss and live as servants engaged in eternal service; the individual self too, by its intrinsic constitution, is qualified for the same service to Sarveśvara.
+
+**How Beginningless Ignorance Obscures This Nature**
+
+Although the soul’s fitness for the Lord’s service is its natural inheritance, like hereditary wealth received from one’s father, beginningless ignorance causes contraction of its knowledge. Thus it wanders through countless births in saṃsāra.
+
+> **[Restored reading]:** “Having travelled through many thousands of births along the course of saṃsāra, this soul, dulled by the dust of latent impressions, reaches the exhaustion of delusion.”
+
+The word *māyā* in this context may be understood as *prakṛti*, in accordance with the scriptural distinction between “prakṛti as māyā” and the Supreme Lord as the wielder of māyā. Once the soul becomes associated, by the Lord’s will, with the *līlā-vibhūti*, its connection with karma and matter brings about the covering of its knowledge.
+
+Another explanation is also given. Even during cosmic dissolution, when the soul lies absorbed in the Lord together with its connection to subtle matter—as indicated by passages saying that the imperishable becomes merged and darkness becomes one in the Deity—then, when creation begins and the soul becomes manifest again, the accumulated impressions of countless former births still stain its knowledge. A variant reading of the cited Purāṇic verse is also noted in the source.
+
+Thus, like one who has fallen into a ruined pit called *prakṛti*, the soul runs about within it again and again, or goes around helplessly like something turned by a machine. It takes innumerable births and, like a creature trapped amid a forest fire, finds no place where it may stand in lasting safety. Covered with impurity and afflicted by attachment, pleasure, and pain, it suffers contraction of its naturally self-luminous *dharmabhūtajñāna*. Consequently it lacks correct knowledge of **tattva**—the true nature of the individual self and the Supreme Self—and of **hita**—the means that must be adopted in order that the individual self may attain the *puruṣārtha* appropriate to its true nature.
+
+The Tamil gloss explains that **pāḻilē** means a great pit or hollow; **taṭṭittāvattu** conveys running about without reaching the final goal and without obtaining rest; and **aḻukkadaindu** means becoming stained or polluted, hence becoming subject to pleasure and pain through passion and similar defects. The phrase concerning “light” refers to the contraction of the self-luminous attributive consciousness (*dharmabhūtajñāna*).
+
+**The Illustration of the Prince Raised Among Hunters**
+
+How can a soul whose real nature is consciousness, bliss, and purity come to such a miserable condition? The text explains this through the illustration beginning, “A certain king…,” comparing the soul with a royal prince raised among hunters.
+
+A king once went into the forest for hunting together with the members of his inner household. While he was absorbed in the pleasures of the forest, his young prince, still too small even to speak properly, lost the road. Someone picked up the wandering child, and he came to be raised in some hunter settlement or hut. Growing there, the child superimposed upon himself the hunter-status and other social identities that did not belong to him by birth.
+
+To show how such a superimposition can arise merely through association, another traditional story is introduced. Two parrots were born from the same parents. One was raised in a hunter’s house and the other in the hermitage of sages. When a traveller came near the tree before the hunter’s dwelling, the parrot raised there cried out in the hunter’s speech that the man should be seized and killed, because he might possess valuables. Frightened, the traveller fled and later stopped beneath a tree near the hermitage. The parrot there, seeing a guest, called for him to be welcomed with *arghya*, water for the feet, and fruits.
+
+The traveller marvelled and asked how two birds who looked like brothers could differ so completely in conduct. The parrot replied:
+
+> **[Restored reading of the verse]:** “Our mother is one and our father is one. I was taken by the sages, while the other was taken by hunters. I hear the speech of sages; he hears the speech of hunters. You have directly seen the result: faults and virtues arise from association.”
+
+So too the prince raised among hunters comes to speak the language they have taught him. The food, enjoyments, and habits of those born in that community become his own food, pleasures, and habits. He never experiences the enjoyments and conduct proper to a royal prince, nor the daily disciplines such as *sandhyāvandana*, nor rites and training such as *upanayana*, Vedic education, and the study of archery. Instead he pursues things wholly contrary to royal life and positively contemptible. He rejoices and grieves merely according to gains and losses connected with those low objects.
+
+Even if there are a few intelligent people, equal to him by true birth, who have come to know the circumstances of his origin through subtle discernment, he remains in such a condition that he cannot approach them. Thus, deluded by the hunter identity that has been imposed upon him, he may pass his entire life. If this continues, he will have no means even in a later life to acquire the qualifications necessary for royal enjoyments.
+
+The spiritual meaning is the same. Through identification of the body with the self and through the delusion that it is independent, the individual soul forgets its natural mode of existence as the Lord’s *śeṣa*. It superimposes the nature of the body upon itself and remains bound by that false identification.
+
+The great Ācāryas deliberately make the prince-illustration very rich in significance. The king’s going to hunt indicates the Supreme Brahman’s relation to the *līlā-vibhūti* and the creation connected with it. The statement that the king goes “with the inner household” indicates that the Lord performs creation in inseparable union with Lakṣmī. It also suggests the truth that the Lord never exists in lonely isolation: the conscious selves and non-conscious reality exist as His modes or body, while He remains their indwelling Self. This is the perspective of Viśiṣṭādvaita.
+
+The prince’s being lost before he could even speak signifies that the soul, though exceedingly dear to the Lord in the relation of a child, and though intrinsically pure through consciousness, bliss, and freedom from impurity, has through karma wandered from the royal palace, as it were—from its fitness for the divine Vaikuṇṭha—and fallen into saṃsāra, assuming relations as god, human, animal, and so on.
+
+The expression **“having lost the road”** shows that the soul, caught in the operations of the senses, accumulates evil karmas and becomes removed from the path of attaining the Lord. Thus it falls into a miserable state other than the attainment of the Lord’s service.
+
+The phrase **“a child in the hands of whoever picked him up”** indicates the soul’s helpless movement according to the karmas it has generated and its subjection to ignorance and related forces. It also suggests unśāstric conduct such as abandoning the Supreme Lord and worshipping other deities as independent ends.
+
+The prince’s growing in “some hut” signifies that, instead of attaining the exalted Supreme Abode fitting to its nature, the soul has acquired a very low station within worldly saṃsāra. The statement that he “assumed hunterhood and other castes that were not his” indicates that embodiment through connection with *prakṛti* is not an intrinsic property of the individual self. The condition of being born in one body after another is an acquired misery, not the self’s essential nature.
+
+The story of the parrots further shows that when, through the Lord’s compassion, the soul obtains the precious and instrumentally powerful human body, it should seek noble association. Through contact with excellent devotees it should increase *sattva* and overcome rajas and tamas, and by their grace obtain instruction in true scripture. If instead it associates with the wicked, their faults are superimposed upon it; it becomes subject to the senses and sinks still further into the delusion that the body is the self and that the self is independent.
+
+The words describing the hunter-taught language and the absence of proper rites show that the soul ought to practice what is favorable to its marvellous true nature and abandon what is opposed to it. Yet, driven by karma, it acts in exactly the contrary way and becomes attached to contemptible objects that obstruct attainment of the Lord.
+
+In that state it cannot distinguish what is genuinely beneficial from what is harmful. It has no love even for liberation, the supreme human end, or for the Lord’s service. The phrase about being engrossed in objects contrary to royal enjoyment makes this clear. Great compassionate knowers of Brahman adorn this very world and teach that the soul is intrinsically pure but has reached its present degradation only through the power of karma; nevertheless, the deluded soul may not even raise its eyes toward them or seek the benefit of approaching them.
+
+Some righteous persons, however, can recognize the prince’s true birth from his royal bodily marks. Seeing one who should have lived in a noble condition reduced to such degradation, they are moved by sorrow. Even if the boy does not ask them for help, they themselves, out of concern for another’s welfare, seize some suitable opportunity and contrive a means to bring him back.
+
+In the same way, after showing how the soul can become subject both to the Lord’s favor and to His corrective discipline, the text now explains—again through the prince—how the soul can shed that degraded condition, obtain a true teacher, develop taste for worthy objects, receive sound instruction, once more become an object of the Lord’s grace, understand its own true nature and the nature of the Supreme, attain unsurpassed bliss, and become established in divine service. This also reveals the greatness of conversation with *sāttvika* persons.
+
+The righteous men who recognize the prince first remove the falsely superimposed identity of hunterhood. They perform visible acts of purification, such as bathing and other bodily rites, and also the deeper, non-visible sacraments and disciplines appropriate to his true station—*upanayana*, the wearing of sacred marks, Vedic study, *samāvartana*, and so forth. They then make him fit for the royal enjoyments that he ought later to experience and teach him the means by which such fitness is acquired.
+
+They instruct him in the generosity, courage, strength, and other qualities proper to a kṣatriya, and in the Vedic duties appropriate to his order. They do not merely preach these duties; by practicing them themselves, they make the instruction take root in his mind. They condemn the low objects enjoyed by hunters and others stained by many faults, and give him discriminative knowledge capable of selecting the higher human ends and enjoyments appropriate to kings.
+
+So too compassionate devotees who regard the welfare of others as their own purpose, and who generously desire that souls should be uplifted, approach the individual self in the role of father, friend, or benefactor. They quickly teach the truth about it.
+
+> **[Restored reading]:** “The self is not a god, not a man, not an animal, and not a tree. The differences of bodily form arise from karmic wombs.”
+
+As Jaḍabharata instructed King Rahūgaṇa, the conscious self is subtler than the body and utterly distinct from the bodily forms. It is characterized by consciousness, bliss, purity, and other intrinsic qualities. “Tree” is glossed as *pādapa*, that which drinks water through its foot or root. The phrase “different from the form” means different from the body; “recognizing this state” means being made to know the true condition of the self through instruction.
+
+Having established that distinction, the teacher connects the soul with the *puruṣārthas* and means fitting to it. He gives it the appropriate method, establishes qualities and conduct befitting one who no longer thinks “the body itself is the self,” produces the expansion of knowledge, and makes it capable of distinguishing **heya**, what is to be rejected, from **upādeya**, what is to be accepted. Everything belonging merely to bodily identification is low and therefore rejectable; what belongs to the true self and its relation to the Lord is to be embraced.
+
+**How a True Ācārya Is Obtained**
+
+The compassionate guides connect the soul with the status that truly belongs to it, with the *puruṣārthas* appropriate to its nature, and with the means by which those ends are attained. They cause the rise of the clear understanding that the self exists as something distinct from the body, unlike those who think that nothing exists apart from the body and that the body itself is the self. They establish in the disciple the virtues and right conduct fitting for one who possesses such expanded knowledge. They also give him the discrimination by which he can decide what must be rejected as *heya* and what should properly be accepted as *upādeya*.
+
+Having thus brought him to the right path, the text next explains when and how the attainment of a true Ācārya occurs. The Lord sees the soul’s disposition toward Him, His own natural and spontaneous compassion toward the soul, whatever inclination has arisen in the soul through prior good, its absence of hatred, its emerging *sāttvika* intelligence, and other qualifications. Seeing these, the supremely compassionate Supreme Person Himself causes compassionate teachers to approach the soul.
+
+> **[Restored reading of the verse]:**  
+> *īśvarasya ca sauhārdaṃ yadṛcchā-sukṛtaṃ tathā |*  
+> *viṣṇoḥ kaṭākṣo ’dveṣaś cābhimukhyaṃ ca sāttvikaiḥ |*  
+> *saṃbhāṣaṇaṃ ṣaḍ etāni ācārya-prāpti-hetavaḥ ||*
+>
+> “The Lord’s loving concern; an incidental good deed; Viṣṇu’s gracious glance; absence of aversion; turning toward Him; and conversation with *sāttvika* persons—these six are causes for the attainment of an Ācārya.”
+
+**The Lord’s loving concern** is His affection toward conscious selves. **Incidental merit** means merit that arises almost accidentally or as a secondary consequence—for example, a person who did not intend to circumambulate the Lord may follow a cow that happens to go around the temple and thereby make a circumambulation himself. **Viṣṇu’s glance** is the merciful glance described in the saying, **“The person whom Madhusūdana beholds at the time of birth…”** **Absence of aversion** is freedom from hostility toward Viṣṇu. **Turning toward Him** is the beginning of favorable orientation toward the Lord. **Conversation with *sāttvikas*** is association and speech with persons of pure disposition. These six become causes of the attainment of an Ācārya.
+
+Accordingly, the teacher may appear to have been met “by chance,” but in truth the Ācārya, exceedingly compassionate and generous, has been impelled by the most compassionate Supreme Lord. Because he approaches and instructs without seeking any return, he is a benefactor of the highest order.
+
+**The Minister Who Reunites the Lost Prince with the King**
+
+The illustration continues. Some royal attendants or ministers encounter the lost prince. They reveal to him the circumstances of his birth, tell him that he is the son of the great king, and describe the exceedingly desirable status of a crown prince and the many excellent things that belong to such a station. They also explain what is beneficial and favorable for attaining them. By a suitable method they cause a longing to arise in the king to be reunited with his son and in the prince to be reunited with his father. In this way a mutual desire for union grows on both sides.
+
+The spiritual counterpart is the Ācārya. The phrase “he reveals his birth” indicates the teaching that the individual self is intrinsically pure and naturally a *śeṣa* of the Lord. The “dearest things” indicate the unsurpassed bliss and the sovereignty of divine service obtained in the state of liberation. The “beneficial means” indicate *bhakti*, *prapatti*, resort to Bhagavatas, and the other means that lead to those ends.
+
+The scriptures declare:
+
+> **[Restored reading]:** “This self is not a god, not a human being, not an animal, nor even a stationary being. The self is of the nature of knowledge and bliss and is indeed a *śeṣa* of the Supreme Self.”
+>
+> **[Restored reading]:** “All selves are, by their very nature, servants of the Supreme Self.”
+
+Thus the soul is not intrinsically deva, man, animal, or plant. It is a conscious entity whose nature is knowledge and bliss and whose intrinsic mode of being is service to the Supreme Self.
+
+The Lord is the sovereign of both the earth encircled by the oceans—the *līlā-vibhūti*—and the supreme, eternal realm called the *nitya-vibhūti*. He rules both without abandoning even the least part of either. The Ācārya teaches clearly the natural *śeṣa-śeṣi* relation between that Nārāyaṇa, the beloved of Lakṣmī and ruler of both realms, and the individual self. He then causes the disciple to become deeply engaged in the means of attaining the Supreme Person: *bhakti*, *prapatti*, the declaration **“I am Yours” (*tavāham*)**, and resort to the Bhagavatas.
+
+There is a benefit on both sides. The Lord’s “benefit” is the delight that His servant has rendered service and has thereby been uplifted; the servant’s benefit is the joy of knowing that his service has caused delight in the Lord. Thus their union is mutually desired, and the service of the *śeṣa* brings a special excellence or delight to the *śeṣin*.
+
+The Ācāryas regard precisely this benefit to the Lord and the soul as their own benefit. They are therefore supremely compassionate and large-hearted: the Lord’s delight and the uplift of souls are, for them, the highest purpose.
+
+Nammāḻvār uses a similar mode of speech when addressing birds as messengers: if they go and tell the Lord of his distress, they will, as it were, gain sovereignty over both the golden world of Paramapada and the whole earth. Such a statement does not mean that the birds literally become independent rulers; rather, because their service brings delight to the Lord and benefit to the devotee, both divine realms become, in a devotional sense, theirs.
+
+The same principle appears in Vālmīki’s account of Sītā sending the jewel through Hanumān. The teacher’s heart toward the disciple is like the udder of a cow that spontaneously lets down milk when it sees its dearly loved newborn calf. A cited comparison says in effect: **“As a cow’s heart melts and its milk flows for the calf that is very dear to it, so does my heart melt.”** In exactly this way the hearts of Ācāryas overflow with love for their disciples.
+
+Because of this compassion, the teacher seeks to remove the disciple’s ignorance, doubt, and wrong understanding. He should not teach with needless prolixity that tires and confuses, nor with such extreme brevity that ignorance, doubt, and error cannot be removed. He should state exactly what must be known, neither excessively nor deficiently.
+
+Āḷavandār’s compact verse, and verses of that type, are models for such teaching because they gather the matters a disciple must understand. The text therefore sets out those matters in detail.
+
+> **[Restored reading of the cited verse]:**  
+> *yaś cid-acid-īśvara-tat-svabhāva-bhogāpavarga-tad-upāya-gatīr udāraḥ |*  
+> *saṃdarśayan niramimīta purāṇa-ratnaṃ tasmai namo muni-varāya parāśarāya ||*
+>
+> “Salutations to the foremost sage Parāśara, who, out of generosity, composed the jewel among Purāṇas while showing the conscious, the non-conscious, and the Lord; their natures; enjoyment and liberation; the means to them; and their respective courses.”
+
+The points contained in this summary are as follows.
+
+The **essential nature of Īśvara** includes: being the Lord of Śrī; being the cause of the universe; being the one on whom the existence, continuance, and regulation of all things depend; truth; knowledge; absolute opposition to every defect; and being the inexhaustible abode of auspicious qualities.
+
+The **natural qualities of Īśvara** include spontaneous compassion, *vātsalya* or tender affection, *sauśīlya* or gracious condescension, *saulabhya* or easy accessibility, and similar excellences.
+
+The **essential nature of the individual self** includes consciousness, bliss, purity, atomicity, and being a *śeṣa* of the Supreme Self.
+
+The **natural modes of the individual self** include agency that is dependent upon the Supreme, being a knower, and being an experiencer.
+
+Scripture teaches nine principal relations between the Supreme Self and the individual self:
+
+1. father and son;
+2. protector and protected;
+3. *śeṣin* and *śeṣa*;
+4. husband and wife;
+5. knower and object known;
+6. owner and property;
+7. support and supported;
+8. indwelling Self and body;
+9. enjoyer and object of enjoyment.
+
+The essential character of **acit**, non-conscious reality, includes insentience, being an object rather than a knowing subject, and being manifestable or knowable; its characteristic mode is transformation.
+
+The teacher must also explain the enjoyments associated with the material world and heaven, the state of liberation, the means by which these are attained, and the paths by which the soul goes to the corresponding destinations. He must teach what is to be abandoned and what is to be accepted, the obstacles to attainment, and the factors favorable to it.
+
+The need for an Ācārya remains even though these matters are taught in śruti, smṛti, the Brahma-sūtras, the Purāṇas, and the hymns of the Āḻvārs. The scriptures are vast, subtle, and difficult; passages can seem mutually opposed; and a person of limited intelligence can easily become confused. A teacher therefore gathers their intention and presents the essence in a coherent form.
+
+Why should he teach not only what is to be embraced but also what must be rejected and what obstructs attainment? Because, unless one knows what is opposed to the goal and why it must be abandoned, one cannot fully grasp the greatness of the means and ends that ought to be embraced. Knowledge of the *heya* therefore sharpens knowledge of the *upādeya*.
+
+A further question may arise: if attainment of an Ācārya is indispensable, what need is there for the present book? The answer is that the work itself gathers in one place everything that an Ācārya must teach a *mumukṣu*. It collects the distinctive essence of our doctrine—what is called **pratitantra-sāroddhāraṇa**, the extraction of the teachings specifically characteristic of our own siddhānta. The teacher’s task is then to expand and explain these collected points according to the capacity of the disciple.
+
+Thus all the matters that a seeker of liberation must know are brought together here. The work contains the conclusions of the Three Mysteries, which are the very essence among all Brahmavidyās, as well as all the topics that teachers ought to convey to their disciples and that disciples ought to learn from their teachers. Therefore, just as an Ācārya is indispensable, this treatise too is indispensable. To say that the material is “collected” here implies that the responsibility for detailed exposition and oral explanation remains with the teacher.
+
+**A Related Prince Illustration in the Śrībhāṣya**
+
+The Ācāryas derive this illustration of the lost prince from the *Samanvayādhikaraṇa* discussion in the *Śrībhāṣya*, though the two forms of the illustration differ in detail because they serve different immediate purposes.
+
+Suppose a prince, while still a child, leaves his father the king’s palace and loses the proper road. Not knowing who his father is, he is raised by a learned brāhmaṇa. He spends sixteen years in study, becomes accomplished in Veda and śāstra, and acquires many auspicious qualities. Then a true teacher tells him: “Your father is the ruler of this entire kingdom. He is endowed with majesty, generosity, tenderness, graciousness, heroism, strength, prowess, and many other qualities, and he lives in a magnificent city longing to see his lost son.”
+
+On hearing this, the prince is filled with longing for his father. Meanwhile the king, learning that his son is alive, healthy, beautiful, and accomplished in all branches of learning, feels as though every cherished desire has been fulfilled and begins efforts to bring him home. The prince likewise strives to reach his father, and in the end the two are reunited.
+
+So too the individual self has fallen into the current of beginningless karma, lost the right way, and forgotten even that there is a universal Father who bestows supreme bliss. Eventually, when the appropriate karma ripens and merit becomes effective, it obtains an Ācārya, lives under the guru’s discipline, and learns from him that there exists one Parabrahman, Lord of all worlds, endowed with majesty, generosity, *vātsalya*, *sauśīlya*, valor, prowess, and countless other auspicious qualities suited to the protection of those who seek refuge. It learns, in accordance with the Upaniṣadic teaching of the two birds dwelling together, that this Supreme dwells in the very “city of Brahman” that is its own body. Then, desiring to attain that Parabrahman and the unsurpassed bliss belonging to Him, the soul undertakes the required contemplation and means.
+
+The basic subject of the illustration is therefore the same, but here, because of the present context, the added details about hunter-association, false caste-identification, and recovery through compassionate guides are emphasized.
+
+**Tamil Summary of the Prince Illustration**
+
+> **Tamil summary verse — translated:** “Like the splendid jewel that came together with Śrī, we too are fit to dwell in the heart of Tirumāl and to wear His lotus feet upon our head. So that we may not fall and be swept away in the river of cruel karma that has come with us through birth after birth, the knowing Ācāryas, who possess the subtle meaning, have become fitted to bestow their grace.”
+
+**Meaning.** **Tiru** means Śrī Mahālakṣmī. **“Came together”** refers to the time of the churning of the Milk Ocean, when the splendid jewel Kaustubha arose together with Lakṣmī. **“Like the splendid jewel”** means: just as that excellent jewel came forth pure and radiant and became an ornament of the Lord’s chest, so is the conscious self intrinsically pure and luminous. **Tirumāl** is the Lord who bears Lakṣmī upon Himself. His **heart** or chest is a fitting abode for us as well; the scriptures themselves teach this relation.
+
+His **lotus feet** are the feet of that Lord, flawless and lotus-like. **“To wear them”** means to bear them upon the head in reverence and to attain them as our refuge and goal. **“We who are fit to attain”** indicates that the individual selves possess by nature the eligibility for such a status.
+
+**“Together with the womb”** signifies that beginning with birth—and in truth through thousands of births—the soul has carried with it the stream of fierce evil karma. The “river” is that torrent of bad karma. The prayer is that we should not fall into it and be swept away.
+
+The Ācāryas who know the **subtle meaning** know especially the delicate doctrinal truth of the relation between the individual self and Sarveśvara: the relation of *śeṣa* and *śeṣin*, or equivalently the relation of body and indwelling Self. They also know the full purport of the five matters to be known (*artha-pañcaka*). Such wise teachers are appropriately situated to show grace—that is, to give instruction. A variant reading would yield the sense, “Have not we ourselves become fit for such grace?”
+
+The purport of the verse is the same as that of the Sanskrit comparison with a jewel. Śrī Mahālakṣmī arose during the churning of the ocean, was worshipped by the gods, and took the Lord’s chest as Her abode, becoming infinitely dear to Him. Kaustubha arose in the same event, pure, radiant, and worthy to ornament that same chest. Hence the individual self, of which the Kaustubha is emblematic, is likewise naturally pure, conscious, radiant, and exceedingly dear to the Lord of the worlds.
+
+Śrī Mahālakṣmī and the individual soul are both *śeṣas* of the Lord and therefore both are dear to Him. Both remain inseparably connected with Him. Vālmīki expresses the force of such dependence in a passage whose sense is: **[Restored reading] “Neither Sītā without Rāghava nor I without Him could remain even for a moment, just as fish cannot remain without water.”**
+
+The words **“came together with Śrī”** also suggest the extraordinary fortune of the individual soul in receiving the proximity and favor of Śrī Mahālakṣmī, the Mother of the world and the foremost Queen. Her compassion toward the soul is unique.
+
+Earlier, when the Sanskrit verse used the name Śauri, it was not intended to speak of the Lord as isolated from Lakṣmī. It meant Nārāyaṇa together with Śrī. The present expression makes that explicit. Because the Lord is the Lord of Śrī, Her roles of **puruṣakāra**—merciful intercession—and of connection with the means are indicated by the word **Śrīmat** in the first half of the Dvaya-mantra. In the state of attainment, too, because She remains eternally with Him and is jointly attained, She possesses the character of the goal (*upeyatva*).
+
+For the same reason Nammāḻvār teaches that when the name Nārāyaṇa is uttered it should be contemplated together with His relation to Śrī, as **Mādhava**, the Lord of Lakṣmī. **[Restored sense of the cited Tamil verse]:** one who is able to contemplate the Dvaya and invoke the Lord as Mādhava, understanding Nārāyaṇa as the Lord qualified by Śrī, becomes purified: past sins perish, future sins do not adhere, and he reaches Śrīman Nārāyaṇa.
+
+Why does Lakṣmī possess such greatness? Because Her intimacy with the Lord is unsurpassed. Whatever He does, He acts with awareness of Her intention. A traditional verse states in substance that the Lord, dependent on the expression and intention of His beloved, performs all acts accordingly. If He becomes disposed to punish a soul in proportion to its offenses, She intercedes: **“What is this? Who in this world is without fault?”** In this way She pacifies Him and brings protection to the offender.
+
+The phrase **“a fitting dwelling”** teaches that such a pure soul deserves a pure abode. This is not merely the author’s own opinion; the wording also signals that scripture supports it.
+
+How, then, did such a pure self reach its present misery? While the soul remains in the *līlā-vibhūti*, association with non-conscious matter gives rise to embodiment and to the connection with senses and organs. The limited, dependent freedom bestowed by the Lord is misused; karmic relations arise; and the soul passes through innumerable births, becoming caught in the stream of evil karma. This is what the verse indicates by speaking of the cruel river of karma carried from birth.
+
+What prevents it from being swept onward indefinitely? The arising of great good fortune in the form of the attainment of an Ācārya. Such a teacher must be a knower of the subtle meaning of scripture. Our Ācāryas, in particular, have grasped the subtle doctrine of the body-self relation between the conscious self and the Supreme, a depth not understood in the same way by rival schools. The expression **“those who know together with the subtle meaning”** also indicates those who have understood the distinctive essence of our *pratitantra*, as well as the full purport of the *artha-pañcaka*.
+
+Instruction from such an Ācārya is therefore the principal means of recovery; without it there is no comparable way forward. Through that teaching we come to know the path for attaining the lotus feet of the great teacher and, through him, the lotus feet of the Lord. The phrase “we who are fit to wear the lotus feet” also teaches that, by our essential constitution, we do possess eligibility for that exalted state. When that attainment is realized, it yields precisely the result earlier called **“the sovereignty of servitude” (*kiṅkaratvādhi-rājya*)**.
+
+The concluding phrase, “they have become fitted,” teaches that such great Ācāryas are indeed qualified to become instructors of such a disciple and to shower this grace upon him.
+
+**The Beginningless Wheel of Karma and the Lord’s Grace**
+
+The text now takes up a further set of doubts. In creation the Lord makes one thing sweet, like a ripe fruit or sugarcane, and another bitter, like bitter gourd or neem. One person is born a king and another poor; one healthy and another sick; one fortunate and another miserable. Does this not attribute partiality and cruelty to the Lord? Again, if the soul has wandered through innumerable births and has become overwhelmed by karma, how can it ever obtain a good destiny? If the answer is that the Lord’s grace will save it, why does that grace not bring liberation to everyone at the same time?
+
+To answer such questions, the following verse is given.
+
+> **[Restored reading from the damaged transcript]:** “In this world, for each individual self, there flows from beginningless time the wondrous and varied wheel of karma, ignorance, and the rest. At the appropriate times manifold results arise from it. When, at last, an opening is obtained, one is grasped by the grace of the First Teacher; and someday some discerning person may indeed become the possessor of wealth extending up to liberation itself.”
+
+**Meaning.** **In this world**, that is, in the *līlā-vibhūti*, **for each person** there exists a **beginningless and wonderfully varied stream**. It is called the **wheel of karma, ignorance, and so on**. **Karma** is of two kinds, merit and demerit. **Avidyā**, ignorance, arises from contraction of knowledge and appears in three principal forms. The word **“and so on”** includes latent impressions (*vāsanā*), conscious inclination (*ruci*), and connection with *prakṛti*. At the respective times, these produce diverse maturations and karmic results. The fact that actions produce corresponding results is accepted in every philosophical system.
+
+When a suitable opening is obtained, the soul is **grasped by the grace of the First Teacher**, the primordial Guru Śrīman Nārāyaṇa. Through some occasion such as a slight good deed, the Lord’s gracious glance, association and conversation with *sāttvikas*, and the attainment of an Ācārya, some rare person becomes **vipaścit**, discerning and knowledgeable. **Someday** means that the precise time cannot be fixed; it may be only after a very long period. Such a person becomes the possessor of a treasure whose extent reaches all the way to the sovereignty of liberation—beyond which no greater wealth exists. The word **api**, “even,” indicates that even this supremely difficult state is certainly attainable through divine grace. Ordinary worldly prosperity can visibly be obtained; beyond that, even the unsurpassed wealth of liberation may be gained.
+
+The verse therefore gathers up the teaching already given. Beginningless karma, ignorance, and latent impressions stain the soul’s excellent nature, contract its knowledge, and repeatedly bring it to heaven, hell, and other states, making liberation seem impossible. Yet at some time, because of some slight merit, the ocean of compassion looks upon it, gives it *sāttvika* association and the approach of a true teacher, and ultimately leads it to liberation.
+
+As long as the soul remains in the *līlā-vibhūti*, five factors follow it like parts of a revolving wheel: (1) connection with *prakṛti*, (2) karma, (3) ignorance, (4) latent impression, and (5) inclination. Connection with *prakṛti* does not cease in this realm. Even in dissolution and again in creation the relation with non-conscious matter persists in subtle form. Wherever that connection exists, karma accompanies it. Thus matter and karma are beginninglessly associated with the bound soul.
+
+Karma is of two principal kinds: merit and demerit. Both are obstacles to liberation. Demerit repeatedly casts the soul into saṃsāra. Merit gives heavenly and similar enjoyments, but when it is exhausted the soul must return to the mortal world, as scripture says: **“When their merit is exhausted, they enter the mortal world.”** Hence both merit and demerit must ultimately be transcended through the paths of *bhakti* or *prapatti*, in accordance with the teaching that one who has shaken off both merit and demerit reaches the supreme state.
+
+The third factor that follows the soul is **avidyā**. It is ignorance resulting from the contraction of consciousness. How does such ignorance arise? Moved by His intrinsic compassion, the Lord wills that the conscious beings should attain a better condition. Seeing them during dissolution devoid of differentiated bodies, He grants them again the union of **body and instruments**—body, senses, and the rest—so that they may act and progress. Along with this He gives them a dependent form of freedom that operates under His sovereignty.
+
+The soul misuses that dependent freedom and its senses. Through this misuse its knowledge becomes contracted, and through the delusions of body-identification and independence it enters again and again into saṃsāra and takes one birth after another.
+
+The ignorance generated by this contraction is threefold.
+
+1. **Ajñāna** — absence of knowledge. It is simply the lack of cognition, whether true cognition or erroneous cognition.
+2. **Anyathā-jñāna** — knowing a real thing as possessing a property other than the one it actually has. Examples are seeing a white conch as yellow, regarding the real universe as unreal, or imagining oneself to possess absolute independence when one does not.
+3. **Viparīta-jñāna** — taking one substantive thing to be another. Examples are mistaking a rope for a snake, a mirage for water, the body for the self, or the individual self for Īśvara.
+
+Karma and ignorance then generate **vāsanā**, the residual impression that obstructs right conduct and draws the person, without his noticing it clearly, back toward activities opposed to his welfare. Scripture says that knowledge is covered by ignorance and beings are thereby deluded.
+
+What, then, is the difference between **vāsanā** and **ruci**? When a person repeatedly engages in harmful activity without deliberate reflection, the residual disposition produced by that repetition is called *vāsanā*. A conscious, deliberate taste that then impels repeated engagement is called *ruci*. Thus matter-association, karma, ignorance, vāsanā, and ruci continually generate and reinforce one another like the parts of a wheel. Hence the expression **“the wheel of karma, ignorance, and the rest.”**
+
+Their stream is described as beginningless and **varied**. A stream of water ordinarily runs from a higher place toward a lower place, but the streams of karma have astonishingly diverse directions. Some carry a being upward toward exalted celestial worlds; some bring repeated birth in this world; some carry it downward toward hell and other painful regions. Because these streams operate distinctly in each individual, they generate different results for different selves. The phrase **“for each person”** thereby also rejects the doctrine that all individual selves are really one and the same single self.
+
+The Supreme Lord creates conditions precisely in accordance with the karma of each soul. Therefore neither partiality nor cruelty attaches to Him. The differences by which one is wealthy and another poor, one a king and another destitute, one healthy and another diseased, one happy and another miserable, arise because beginningless karmic differences require correspondingly varied results. The Lord provides a creation fitted to those results.
+
+When a conscious being has performed an action, it must experience the appropriate fruit. After one karmic result has been experienced, another may begin to operate. Karma that has already begun to give its result is called **prārabdha**. Its result may finish within this birth or may continue into later births. Karma accumulated and stored from the past is called **sañcita**. Karma newly acquired for future fruition is called **āgāmi**. Exceptionally intense acts may give their result immediately. Thus there is no rule that every result must appear at once when an act is completed; rather, the diverse fruits arise at the respective appropriate times.
+
+A traditional statement describes how repeated wrong action strengthens evil and repeated good action strengthens merit. Thus karmas yield many kinds of fruit according as they are good or bad.
+
+A doubt remains: if the obstructive store of merit and demerit is so powerful, can the soul ever obtain the highest good? The reply is that all schools acknowledge some relation between action and result. Even a Cārvāka, who accepts perception alone as authoritative, must acknowledge at least an immediately perceived causal result—for example, that when a finger is cut with a knife, the finger is wounded. He may reject a post-mortem fruit, but he cannot reject every relation between action and consequence.
+
+Therefore, at some time, a soul may certainly perform a good deed. That deed can become the occasion for its turning toward the higher path. If this were denied altogether, the various philosophical systems themselves would have no coherent place for anything they call liberation.
+
+Their conceptions of liberation differ greatly. The Jain regards liberation in terms of freedom from the material encumbrance that binds the self and an ascent beyond the worldly condition. Some Buddhist positions identify bondage with mistaken cognition and liberation with the cessation of that cognition or with realization of the emptiness of things. The Naiyāyika describes liberation as the complete cessation of pleasure and pain. The Pāśupata seeks likeness to Paśupati through the discipline taught in his āgama. The Sāṅkhya holds that liberating knowledge is discrimination of the self from the world-producing *prakṛti*. The Bhāṭṭas and Prābhākaras connect Vedic action with an *apūrva* that ultimately leads to the state they call release. The Māyāvādin says that the apparently bound self, covered by māyā, becomes free when knowledge arising from the great statements removes that māyā. The Bhāskarīya substitutes a real limiting adjunct for māyā and regards liberation as the destruction of that adjunct through knowledge. The follower of Yādavaprakāśa treats the disappearance of the cognition of difference between self and Supreme as liberation.
+
+The point is not that these accounts are equally true, but that virtually every system accepts some state called liberation and therefore must leave room for some process by which a bound being reaches it.
+
+Another objection follows. The Lord Himself says that He is **“the friend of all beings.”** Should He not then protect, all at once, the devoted and the indifferent, the meritorious and the sinful alike? Since He is free from partiality and says, **“I am equal toward all beings,”** why does He wait?
+
+He waits only for some tiny opening that He can take as a pretext. As soon as some slight good occurs, He becomes eager to rescue the soul. He brings about *sāttvika* conversation, attainment of an Ācārya, and adoption of the effective means. This is the sense of the phrase indicating **an opening for being seized by the grace of the First Guru**. The First Guru is Śrīman Nārāyaṇa Himself, and the soul becomes the object of His gracious glance.
+
+This grace is extraordinary and is a natural attribute of the Lord. Because of it, even one who is fit to be punished can be protected. The tradition says in substance that He guarded even an offender who deserved chastisement. With Dayā as His companion, Mukunda strives by some means to rescue such a soul. If compassion were absent, His other auspicious qualities would in practice become fruitless with respect to the bound being; Dayā is what brings those qualities into saving operation.
+
+The treasure of compassion first looks upon the soul at birth. Therefore it is said: **“The person whom Madhusūdana beholds at the time of birth…”** From that glance comes an increase of *sattva*; through that, conversation with *sāttvika* persons; through that, attainment of a true Ācārya. When such an Ācārya is obtained, the soul receives scripturally grounded knowledge through instruction and becomes a **vipaścit**, one who discriminates rightly.
+
+Freed from delusions such as identifying the body with the self and imagining the self to be independent, that discerning person understands and performs the means of attaining the Lord. He then reaches the sovereignty of divine service, which is his true wealth, and becomes a participant in unsurpassed bliss. This is why the verse speaks of a **treasure whose extent reaches liberation and its sovereignty**.
+
+The word “up to” indicates that all kinds of prosperity, from this-worldly goods up to the wealth of liberation, can be obtained; the word **api**, “even,” stresses that liberation is extremely difficult but is nevertheless attained only through the compassion of the ocean of mercy. There is no doubt about its possibility.
+
+Yet not everyone attains this incomparable fortune. Only here and there does a rare person turn in the required way and become the object of divine grace. Hence the verse says **“someone” (*kaścit*)**. The Gītā likewise says:
+
+> *manuṣyāṇāṃ sahasreṣu kaścid yatati siddhaye |*  
+> *yatatām api siddhānāṃ kaścin māṃ vetti tattvataḥ ||*
+>
+> “Among thousands of human beings, some rare person strives for perfection; and among those who strive and become perfected, some rare person knows Me in truth.”
+
+The expression *kaścit* may also be taken to indicate that eligibility for attaining the Lord is not restricted to a single social class; a qualified seeker can arise among all. The word **“someday” (*kadācit*)** indicates both that the attainment may come only after a very long period—as in the Gītā’s **“at the end of many births”**—and that the exact moment cannot be predetermined.
+
+This verse contains many layers of meaning; hence the commentary has treated it at length. Its central purport is simple. The individual self is trapped in the revolving mass of karma, ignorance, and the rest, and repeatedly undergoes pleasure, pain, and birth in various worlds. Yet, because all agree that actions can bear corresponding fruit, at some point there can arise some slight good deed. Taking that good deed as a pretext, the impartial Lord looks upon the soul with His divine glance at birth, produces association and conversation with pure persons, brings it to the feet of a guru, gives knowledge and the adoption of the effective means, and finally bestows the wealth of liberation.
+
+**Śrīmate Nigamānta Mahādeśikāya namaḥ.**
+
+Thus ends the Kannada commentary called **Hṛdayānveṣiṇī**, composed by Tirunārāyaṇapuram Vijayarāghava Śarma, on the first chapter, **Upodghātādhikāra**.
+
+---
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**उपोद्घाताधिकार**
+
+> पूज्य वेङ्कटनाथ, जो कवियों और तार्किकों में सिंह तथा वेदान्ताचार्यों में श्रेष्ठ हैं, वे सदा मेरे हृदय में विराजमान रहें।
+
+> **मूल श्लोक का अर्थ:** “मैं भगवान् से आरम्भ होकर नीचे तक चली आने वाली, सुप्रसिद्ध और निष्पाप आचार्य-परम्परा को प्रणाम करता हूँ, जिसकी कृपा से रहस्यत्रय का यह सार मेरे मन में निवास करता है।”
+
+इस अधिकार को *उपोद्घाताधिकार* कहा गया है, क्योंकि इसमें सूक्ष्म रूप से यह बताया गया है कि मोक्ष की इच्छा रखने वाले *मुमुक्षु* को इस ग्रन्थ में क्या जानना चाहिए।
+
+लेखक जिस अनुपम ग्रन्थ की रचना आरम्भ करने जा रहे हैं, वह आरम्भ होकर निर्विघ्न रूप से पूर्ण हो, और विशेषतः यह दिखाने के लिए कि प्रत्येक कार्य के आरम्भ में गुरु-परम्परा का भजन अनिवार्य है, वे सर्वप्रथम आदिगुरु परमपुरुष से लेकर अपने स्वाचार्य तक सम्पूर्ण आचार्य-मण्डल को प्रणाम करते हैं।
+
+गुरु-परम्परा के अनुसंधान के दो स्वीकृत क्रम हैं। एक क्रम में परमपुरुष से आरम्भ करके अपने स्वाचार्य तक प्रणाम किया जाता है; दूसरे क्रम में अपने स्वाचार्य से आरम्भ करके ऊपर लोकगुरु तक प्रणाम किया जाता है। पहला क्रम हमारी सम्प्रदायगत मठ-परम्पराओं में प्रतिष्ठित है। ग्रन्थ-कालक्षेप अथवा आचार्योपदेश के समय सामान्यतः दूसरा क्रम प्रचलित है।
+
+अतः शास्त्र-प्रमाण का अनुसरण करते हुए वे **“भगवत्तः”** से आरम्भ होने वाला मंगलश्लोक प्रदान करते हैं, जो गुरु-परम्परा के भजन का रूप है।
+
+**अर्थ।** **प्रथिताम्** का अर्थ है “कल्याणगुणों के कारण प्रसिद्ध।” **अनघाम्** का अर्थ है “दोषरहित, निर्दुष्ट।” **आचार्य-सन्ततिम्** का अर्थ है आचार्यों की परम्परा अथवा समुदाय—अपने प्रत्यक्ष उपकारी आचार्य, उनके आचार्य, उनके भी आचार्य, और इस प्रकार क्रमशः ऊपर की परम्परा। **आ भगवत्तः** का अर्थ है “स्वयं भगवान् तक”—उस सर्वेश्वर तक जो समस्त हेयगुणों से सर्वथा रहित और कल्याणगुणों से परिपूर्ण हैं। **वन्दे** का अर्थ है “मैं प्रणाम करता हूँ।”
+
+भगवान् और भागवत-स्वरूप आचार्यों को एक साथ प्रणाम करने का अभिप्राय यह है कि भागवत-कृपा भगवान् की कृपा से किसी प्रकार न्यून नहीं है। जिस प्रकार भगवान् कल्याणगुणसम्पन्न होने से “प्रथित” और समस्त हेयगुणों से रहित होने से “अनघ” हैं, उसी प्रकार हमारे आचार्य भी कल्याणगुणों से परिपूर्ण तथा हेयगुणों और दोषों से रहित होने के कारण इस दृष्टि से भगवान् के सदृश हैं।
+
+इसके बाद वे इस प्रणाम से प्राप्त होने वाले फल को बताते हैं। **यत्प्रसादात्**—उस गुरु-परम्परा की कृपा से, जो सुप्रसिद्ध परमात्मा से आरम्भ होकर अपने स्वाचार्य तक आती है। **मम**—“मेरे।” **मनसि**—“मन में।” **रहस्यत्रयस्य**—“तीन रहस्यों का,” अर्थात् मूलमन्त्र, द्वयमन्त्र और चरमश्लोक का। **अयम्**—“यह,” अर्थात् वह ग्रन्थ जिसे वे आगे रचने वाले हैं। **सारः**—उनका सार प्रकट करने वाला ग्रन्थ। **वसति**—“निवास करता है।” अभिप्राय यह है कि जिन भगवान् हयग्रीव की वे उपासना करते हैं और आचार्यों की कृपाशक्ति से, तीन रहस्यों में निहित गूढ़ अभिप्रायों को प्रकट करने वाला यह *रहस्यत्रयसार* नामक ग्रन्थ उनके मन में दृढ़तापूर्वक प्रतिष्ठित हुआ है।
+
+कृतज्ञता-भाव से अपनी गुरु-परम्परा की स्तुति करने पर उनमें ज्ञान का उदय हुआ। इसके साथ एक और फल मिला—इस *श्रीमद्रहस्यत्रयसार* की रचना करने की सामर्थ्य भी गुरु-परम्परा के भजन से ही प्राप्त हुई।
+
+**“रहस्यत्रयस्य सारोऽयम्”** यह पद-समूह ग्रन्थ के चतुर्विध अनुबन्ध को भी सूचित करता है। इसका **विषय** रहस्यत्रय के गूढ़ अर्थों का प्रतिपादन है; **अधिकारी** वह है जो इन्हें जानना चाहता है; **प्रयोजन** इनका यथार्थ ज्ञान प्राप्त करके मोक्ष की प्राप्ति है; और ग्रन्थ तथा उसके विषय के बीच का सम्बन्ध भी इसी से सूचित होता है।
+
+**“सारोऽयम्”** में **अयम्**, “यह,” यह सूचित करता है कि लेखक का यह ग्रन्थ असाधारण उत्कर्ष और सारवत्ता से युक्त है और समस्त रहस्यार्थों को दर्पण के समान स्पष्ट कर देता है। इसका आरम्भ भी आदिगुरु से अपने स्वाचार्य तक चली आने वाली गुरु-परम्परा की कृपाशक्ति पर ही आश्रित है।
+
+*रहस्यत्रयसार* में चार भाग और बत्तीस अधिकार हैं। प्रथम भाग के बाईस अधिकारों में यह प्रतिपादित है कि मुमुक्षु को रहस्यत्रय के विषय में कौन-कौन सी बातें जाननी चाहिए। दूसरे भाग के चार अधिकारों में पूर्वकथित विषयों पर उठने वाली आपत्तियों का निरसन कर सिद्धान्तों को स्थिर किया गया है। तीसरे भाग के तीन अधिकारों में रहस्यत्रय की अन्तरंग क्रम-रचना और अर्थ-सारस्य का प्रतिपादन है। चौथे भाग में सम्प्रदायानुसार आचार्य और शिष्य के कर्तव्यों का उपदेश करके ग्रन्थ का समापन किया जाता है।
+
+यह आरम्भिक श्लोक इन चारों भागों को सूचित करता है। **वसति**, अर्थात् “दृढ़तापूर्वक निवास करता है,” पहले दो भागों के अभिप्राय का संकेत करता है; **रहस्यत्रयस्य सारोऽयम्** तीसरे भाग का; और **यत्प्रसादात्** चौथे भाग का संकेत करता है।
+
+इस श्लोक का प्रधान तात्पर्य यह है कि सभी नित्य और नैमित्तिक अनुष्ठानों में, ग्रन्थ-कालक्षेप के आरम्भ और उपसंहार में, और ग्रन्थ-रचना जैसे शुभ कार्यों में गुरु-परम्परा का भजन अनिवार्य है। उसी भजन से जीव में ज्ञान का विकास होता है और आरम्भ किया हुआ कर्म निर्विघ्न पूर्णता को प्राप्त होता है। लेखक यह भी सूचित करते हैं कि जिस *श्रीमद्रहस्यत्रयसार* का वे अब आरम्भ कर रहे हैं, उसका ज्ञान उनके मन में गुरु-परम्परा के प्रति भक्ति के कारण ही दृढ़ है।
+
+> “मैं उन दो सेवकों को प्रणाम करता हूँ—एक वह, जिसने कर्म और ब्रह्म से सम्बन्धित शास्त्र में ‘कैसे? कैसे?’ कहकर कुतर्क करने वाले वादियों को दूर किया; और दूसरा वह, जिसने हस्तिगिरि के स्वामी की वीथियों को शुद्ध किया।”
+
+आचार्य-परम्परा को प्रणाम करने के पश्चात् वे ग्रन्थ की सफल पूर्णता के लिए मंगलाचरण करते हैं।
+
+**अवतारिका।** पिछले श्लोक में उन्होंने समस्त गुरु-परम्परा को प्रणाम किया। इस श्लोक के पूर्वार्ध में वे अपने उपकारी आचार्य किडाम्बि अप्पुळ्ळार को प्रणाम करते हैं, जिन्होंने उन्हें *श्रीभाष्य* तथा सम्बन्धित ग्रन्थों का कालक्षेप कराया। उत्तरार्ध में वे तिरुप्पणिकेय्वार को प्रणाम करते हैं, जिन्होंने उन्हें *तिरुवाय्मोऴि* तथा अन्य रहस्योपदेश प्रदान किए।
+
+**अर्थ।** **कर्मब्रह्मात्मके शास्त्रे**—दो प्रकार के शास्त्रों में: धर्म-जिज्ञासा से सम्बन्धित जैमिनि-कृत पूर्वमीमांसा और ब्रह्म-जिज्ञासा से सम्बन्धित बादरायण-प्रणीत उत्तरमीमांसा में। **कौतस्कुत-निवर्तकौ**—“कुतः? कुतः?—यह कैसे? यह कैसे?” कहकर कुतर्क करने वाले जैन-बौद्धादि मिथ्यावादियों का निरसन करने वाले, अर्थात् उनके आचार्य किडाम्बि अप्पुळ्ळार। **हस्तिगिरीशस्य**—हस्तिगिरि के स्वामी भगवान् वरदराज के। **वीथी-शोधक-किङ्करौ**—वीथियों की शुद्धि का कैङ्कर्य करने वाले सेवक तिरुप्पणिकेय्वार। **वन्दे**—“मैं प्रणाम करता हूँ।”
+
+**तात्पर्य।** पूर्वमीमांसा में कर्म का और उत्तरमीमांसा में परब्रह्म का विचार होने से **“कर्मब्रह्मात्मके शास्त्रे”** कहा गया है। अप्पुळ्ळार की स्तुति भी ऐसे शब्दों से आरम्भ होती है जिनका अर्थ है—“वह शास्त्र जिसके विपुल फल कर्म और ब्रह्म के विचार से उत्पन्न होते हैं।” अतः इस श्लोक का पूर्वार्ध भी किडाम्बि अप्पुळ्ळार की स्तुति ही समझना चाहिए।
+
+**[पुनर्निर्मित पाठ]** अगला वंशावली-वर्णन प्रतिलेख में भ्रष्ट है, किन्तु आसपास के विवरण से उसका अभिप्राय पुनः स्थापित किया जा सकता है। किडाम्बि अप्पुळ्ळार, जिन्हें श्रीरामानुजाचार्य भी कहा जाता था, स्वामी देशिक के मातृपक्षीय सम्बन्धी थे और *श्रीभाष्य* तथा सम्बन्धित ग्रन्थों के उनके आचार्य भी थे। यह विवरण अप्पुळ्ळार की वंशपरम्परा को *श्रीभाष्य-सिंहासनाधिपति* परम्परा से सम्बद्ध किडाम्बि कुल के माध्यम से प्रस्तुत करता है। पूर्वकाल के एक किडाम्बि आचार्य, जिन्होंने तिरुक्कोट्टियूर नम्बि से उपदेश प्राप्त किया और जो प्रणतार्तिहर नाम से प्रसिद्ध थे, भगवान् रामानुज के लिए महानस-कैङ्कर्य करते थे—भोजन पकाकर अर्पित करते थे। उनके वंशजों में रामानुजप्पिळ्ळै और श्रीरङ्गराज हुए। इसी वंश में विद्वान् रामानुजप्पिळ्ळै उत्पन्न हुए, जो आगे किडाम्बि अप्पुळ्ळार के नाम से प्रसिद्ध हुए। उनकी बहन तोट्टारम्मा का विवाह अनन्तसूरि से हुआ और भगवान् श्रीनिवास की कृपा से वे निगमान्त देशिक की माता बनीं।
+
+अप्पुळ्ळार ने *श्रीभाष्य* तथा उससे सम्बद्ध ग्रन्थों का पूर्ण अध्ययन श्रीवरदाचार्य, जिन्हें नडादूर अम्माळ भी कहा जाता है, के सन्निधि में किया। नडादूर अम्माळ *श्रीभाष्य-सिंहासनाधिपतियों* की परम्परा में उत्पन्न महान् विद्वान् थे और अपने आचार्यों से सम्पूर्ण सिद्धान्तोपदेश प्राप्त कर चुके थे। *तत्त्वसार* आदि ग्रन्थों के कारण वे अत्यन्त प्रसिद्ध हुए।
+
+नडादूर अम्माळ से उपदेश प्राप्त करने वालों में महान् श्रीसुदर्शनाचार्य भी थे। उन्होंने अपने आचार्यों की शिक्षाओं को लिखित रूप दिया, जिससे *श्रीभाष्यकार* द्वारा उपदिष्ट गूढ़ अर्थ नष्ट न हो जाएँ। जब उन्होंने यह ग्रन्थ अपने आचार्य को दिखाया, तो आचार्य अत्यन्त प्रसन्न हुए, उसका ध्यानपूर्वक परीक्षण किया और उसे *श्रुतप्रकाशिका* नाम से प्रचारित करने की आज्ञा दी। श्रीनिगमान्त देशिक द्वारा सुरक्षित रखी गई यह *श्रुतप्रकाशिका* *श्रीभाष्य* पर लिखी गई अद्भुत व्याख्या है।
+
+उनके आचार्य किडाम्बि अप्पुळ्ळार की महिमा क्या थी? **कौतस्कुत-निवर्तक** पद का अर्थ है कि उन्होंने कुतर्क और दूषित वाद करने वाले मिथ्यादर्शन-प्रवर्तकों को पराजित करके यथार्थ सिद्धान्त की स्थापना की। जो तर्क शास्त्र की प्रधानता की उपेक्षा करके केवल प्रत्यक्ष और अनुमान को अत्यधिक अधिकार देता है और उससे मिथ्यासिद्धान्त स्थापित करता है, वह *कुतर्क* है। ऐसे वादियों का उन्होंने *श्रीभाष्य* की शक्ति से निरसन किया।
+
+इसके विपरीत सत्य तर्क वेद और शास्त्र को प्रमाण मानता है तथा पूर्व और उत्तर वाक्यों में विरोध उत्पन्न किए बिना उनका समन्वित अर्थ करता है। अप्पुळ्ळार ने विपरीत प्रकार के कुतर्कों को मूल से हटाया। ऐसे आचार्य को वे प्रणाम करते हैं।
+
+वे दूसरे किस व्यक्ति को प्रणाम करते हैं? स्वयं परम नारायण ने पाञ्चरात्र आदि शास्त्रों में अपने प्राप्ति-मार्ग को प्रकट किया। फिर भी अनेक लोग *प्रपत्ति* के इस मार्ग और उसके माहात्म्य को नहीं जानते थे। इसलिए आचार्य “मार्ग-शोधक” बने—उन्होंने शरणागति के मार्ग को स्पष्ट रूप से प्रकाशित किया, अथवा स्वयं उस पर आचरण करके उसकी निर्मलता का प्रमाण दिया।
+
+नम्माळ्वार ने **“अगलकिल्लेन”** से आरम्भ होने वाले अनेक पाशुरों सहित अनेक पदों द्वारा *प्रपत्ति* अथवा शरणागति का माहात्म्य प्रकट करके यह परम उपकार किया। *तिरुवाय्मोऴि* के गूढ़ अर्थों को ग्रहण कर लेखक को कृपापूर्वक उपदिष्ट करने वाले महात्मा तिरुप्पणिकेय्वार को इसी कारण “वीथि-शोधक” कहा गया है। काञ्चीपुरम् में भगवान् वरदराज के उत्सव के समय वे शोभायात्रा की वीथियों से कूड़ा-कचरा और अवरोध हटा देते थे, जिससे मार्ग शुद्ध बना रहे।
+
+यह उपमा सिद्धान्तगत भी है। जैसे किसी वीथि से कूड़ा हटाना सहज और स्वाभाविक कार्य है, वैसे ही ऐसे आचार्यों के लिए परमतों को—जो कचरे के समान हैं—दूर करना अत्यन्त सहज है। अथवा इसका अर्थ यह हो सकता है कि जब भगवान् उत्सवयात्रा में निकलते हैं, तब वे *दिव्यप्रबन्ध* के मंगल-ध्वनि आदि सेवाओं से मार्ग को पवित्र करते हैं। इससे स्पष्ट होता है कि तिरुप्पणिकेय्वार वही उपकारी आचार्य थे जिन्होंने लेखक को *तिरुवाय्मोऴि* और कुछ अन्य रहस्योपदेश प्रदान किए।
+
+यदि श्लोक विशेषतः किडाम्बि अप्पुळ्ळार और तिरुप्पणिकेय्वार को सम्बोधित है, तो उसमें द्विवचन अथवा व्यापक बहुवचन-रूप क्यों है? इसे आदरसूचक बहुवचन माना जा सकता है, जैसे “गुरुभ्यः” आदि प्रयोगों में। अथवा इसका अर्थ यह हो सकता है कि इन विशिष्ट आचार्यों के अतिरिक्त भी ऐसे अनेक उपकारी थे जिन्होंने समान प्रकार का उपकार किया।
+
+प्रत्येक ग्रन्थकार का कर्तव्य है कि वह ग्रन्थारम्भ में चार *अनुबन्ध-चतुष्टय* स्पष्ट करे: (1) विषय, (2) प्रयोजन, (3) सम्बन्ध, और (4) अधिकारी। पूर्व श्लोक के द्वारा इनका संकेत करने के बाद लेखक अब आश्चर्य प्रकट करते हैं कि अज्ञान का निवारण करके निरतिशय आनन्द देने वाले इन रहस्यों के सार का वे सतत अनुसंधान केवल परमदयालु आचार्यों की कृपा से कर पा रहे हैं। इससे बड़ी भाग्योदय की बात और क्या हो सकती है?
+
+> **तमिल सार-पाशुर का अनुवाद:** “कमल-नेत्र भगवान् ने हमें शरण योग्य वस्तु के रूप में स्वीकार किया। हमारे दयालु आचार्यों ने स्वयं उनके युगल चरणों को उपाय के रूप में ग्रहण किया और उदारतापूर्वक उन्हीं चरणों को हमारे लिए भी उपाय बतलाया। उन्होंने रहस्यत्रय का अन्तरंग अर्थ इस प्रकार उपदिष्ट किया कि गहरा अन्धकार मिट जाए। प्रतिदिन उनका अनुसंधान करते हुए—यहाँ इसी लोक में—हम पर कैसी अनुपम भाग्य-संपत्ति आई है!”
+
+**अर्थ।** कमल में निवास करने वाली श्रीमहालक्ष्मी के प्रिय, कमल-नेत्र नारायण ने हम ऐसे लोगों को—जिनका कोई अन्य आश्रय नहीं—रक्षण के योग्य मानकर स्वीकार किया। हमारे आचार्यों ने स्वयं शरणागति करके उनके युगल चरणों को उपाय रूप में ग्रहण किया। इससे इस उपदेश का प्रयोजन सूचित होता है। अपनी उदारता से उन्होंने हमें भी दिखाया कि केवल श्रीपति के चरण ही उपाय हैं। वे ऐसे करुणाशील आचार्य हैं।
+
+“गहन अन्धकार” से अभिप्राय परब्रह्म और जीवात्मा के यथार्थ स्वरूप का अज्ञान, शरीर को आत्मा मानने की भ्रान्ति, स्वतन्त्रता की भ्रान्ति और ऐसे ही प्रबल हो चुके अन्य अज्ञानरूप अन्धकारों से है। आचार्यों ने मूलमन्त्र, द्वय और चरमश्लोक—इन तीन रहस्यों का अन्तरंग तात्पर्य सावधानीपूर्वक उपदिष्ट किया, जिससे यह अन्धकार नष्ट हो। यही इस ग्रन्थ का विषय है। हम प्रतिदिन इनका अनुसंधान करते और यहीं, इस प्रकृति-मण्डल में—जो काम, क्रोध, ईर्ष्या तथा यथार्थ ज्ञान के उदय में बाधा देने वाले असंख्य विघ्नों से भरा है—आनन्दित होते हैं। असंख्य जन्मों से संसार में भटकते हुए हमारे लिए ऐसी अद्वितीय भाग्य-संपत्ति बिना हमारे किसी पर्याप्त कारण के स्वयं निकट आ पहुँची है।
+
+तात्पर्य यह है कि हमारे आचार्यों ने स्वयं श्रीपति के युगल चरणों की शरण को परमोपाय मानकर *प्रपत्ति* का अनुष्ठान किया। स्वयं जिस मार्ग पर चले, उसी में स्थित रहकर उन्होंने परम उदारता से हमें भी उसका उपदेश दिया और उसका अनुष्ठान करने योग्य बनाया। इस प्रकार असंख्य जन्मों में संचित कर्मों से उत्पन्न अज्ञानान्धकार को उन्होंने सहजता से दूर कर हमें कृतार्थ किया। ऐसे उपकार की तुलना में हमारा कौन-सा पुण्य वास्तव में पुण्य कहे जाने योग्य है? यही लेखक का आश्चर्य है।
+
+इस उपदेश में स्थापित **विषय** रहस्यत्रय का सारभूत अर्थ है, जो जीवात्मा और परमात्मा के यथार्थ स्वरूप के विषय में अज्ञान, शरीरात्म-बुद्धि, स्वतन्त्रता की भ्रान्ति और ऐसे अन्य अन्धकारों को दूर करता है तथा श्रीमन्नारायण की प्राप्ति के मार्ग का यथार्थ ज्ञान देता है।
+
+**अधिकारी** वह बद्धजीव है जो अनादिकाल से संसार में भटक रहा है, भगवान् की कृपा से प्राप्त शरीर और इन्द्रियों का दुरुपयोग कर चुका है, अत्यन्त दीनता को प्राप्त हुआ है, और किसी असाधारण भाग्य से सद्गुरु को प्राप्त कर उनसे ज्ञान पाता है तथा *प्रपत्ति* नामक सिद्धोपाय के द्वारा भगवान् को प्राप्त करने की इच्छा करता है।
+
+**प्रयोजन** यह है कि ऐसा मुमुक्षु सद्गुरु की सहायता से ज्ञान प्राप्त करे; अज्ञान का अन्धकार दूर हो; रहस्यत्रय के सारभूत अर्थों को ग्रहण करे; भगवान् के युगल चरणों में शरणागति करे; और अन्ततः निरतिशय आनन्द को प्राप्त हो।
+
+स्वामी निगमान्त देशिक प्रत्येक अधिकार का तात्पर्य सामान्यतः पहले एक संस्कृत श्लोक से सूचित करते हैं, फिर तमिल में उसका विस्तारपूर्वक प्रतिपादन करते हैं, और अन्त में स्थापित अर्थ को पुनः एक तमिल पाशुर तथा एक संस्कृत श्लोक में संक्षेप रूप से एकत्र कर अधिकार का समापन करते हैं।
+
+रत्न की उपमा से आरम्भ होने वाला संस्कृत श्लोक अभी उपदिष्ट विषय का सार बताता है। यहाँ एक शंका हो सकती है: मोक्ष को प्रयोजन कहा गया है, किन्तु जीव अनादि संसार में गिरा हुआ है, असंख्य कर्मों से बँधा है, तीन प्रकार के अज्ञान से अन्ध होकर भटकता है और परतन्त्र है। ऐसा जीव अपने बन्धन से मुक्त होकर मोक्ष कैसे प्राप्त कर सकता है? यदि मोक्ष इतना कठिन है, तो ऐसे ग्रन्थ की रचना का प्रयोजन क्या है? इन शंकाओं को दूर करने के लिए लेखक राजकुमार के दृष्टान्त से यह सिखाते हैं कि दुःखसागर में डूबा हुआ जीव भी किसी समय भगवान् द्वारा सहजता से पकड़कर उद्धृत किया जा सकता है।
+
+> **[प्रसंग से पुनर्निर्मित संस्कृत श्लोक का अर्थ]:** “यद्यपि जीवात्मा सुन्दर रत्न के समान है और शौरि को सदा प्रिय है, फिर भी मलिन बुद्धि के कारण वह कैङ्कर्य-साम्राज्य को नहीं पहचानता। किसी समय किसी विशेष सुकृत के परिपाक से भगवान् की दृष्टि उस पर पड़ती है; वह गुरु-परम्परा को प्राप्त करता है; अपने वास्तविक स्वरूप को पुनः प्राप्त करता है; और उस साम्राज्य को पाता है।”
+
+**अर्थ।** श्रीमन्नारायण के सम्बन्ध में जीवात्मा अनुपम रत्न के समान है। जैसे निर्दोष, प्रकाशमान रत्न सुन्दर होता है, वैसे ही जीव ज्ञान, आनन्द, निर्मलता और परतन्त्रता आदि गुणों से प्रकाशित होता है। जिस प्रकार मूल्यवान् रत्न अपने स्वामी को प्रिय होता है, वैसे ही जीव भगवान् को सदा प्रिय है। फिर भी अनादि दुष्कर्म के परिपाक से उत्पन्न मलिन बुद्धि के कारण वह भगवान् के प्रति *कैङ्कर्य* करने के परम अनुभव-रूप “कैङ्कर्य-साम्राज्य” को न पहचानता है, न प्राप्त करता है।
+
+**[पुनर्निर्मित पाठ]** श्लोक का उत्तरार्ध बताता है कि किसी समय विशेष पुण्य के परिपाक से शौरि—अर्थात् शूर के वंश में उत्पन्न श्रीकृष्ण—उस जीव पर दृष्टिपात करते हैं और वह सद्गुरु-परम्परा को प्राप्त होता है। उस परम्परा की कृपा से उसे परब्रह्म-साक्षात्कार की ओर ले जाने वाला प्रथम ज्ञान प्राप्त होता है, ज्ञान, आनन्द और निर्मलता से युक्त अपना स्वाभाविक स्वरूप पुनः प्रकट होता है, और अन्ततः वह भगवान् के कैङ्कर्य-साम्राज्य को प्राप्त करता है।
+
+**तात्पर्य।** जीवात्मा स्वभावतः ऐसा है जिसका ज्ञान विकास-योग्य है, जिसका आनन्द गम्भीर है, जो नीच गुणों से रहित और अत्यन्त निर्मल है। इसी कारण उसकी तुलना मूल्यवान् मणि से की गई है: रत्न निर्दोष, दीप्तिमान, सुन्दर वर्ण वाला और राजपुरुष को अलंकृत करने योग्य होता है। उसी प्रकार कौस्तुभ के सदृश जीवात्मा भगवान् को अत्यन्त प्रिय है। इसीलिए शास्त्र का सार यह है कि चेतन जीव परमात्मा का अविभाज्य प्रकार अथवा विशेषण है।
+
+श्रीकृष्ण के **“पाण्डव मेरे प्राण हैं”** जैसे वचन और श्रीराम के वे वचन जिनमें वे कहते हैं कि उनके भक्त पर कुछ आपत्ति आने पर वे उदासीन नहीं रह सकते, यह दिखाते हैं कि जीव और भक्त भगवान् को कितने प्रिय हैं। इसी प्रकार राम भरत और शत्रुघ्न से पुनर्मिलन की लालसा करते हैं—“मैं उस महात्मा भरत और वीर शत्रुघ्न से कब मिलूँगा?” भरत उन्हें अत्यन्त प्रिय थे।
+
+ऐसे भक्तों के वचन भी भगवान् को अत्यन्त मधुर लगते हैं—वे रमणीय, अमृततुल्य और मन को प्रसन्न करने वाले कहे गए हैं। ऐसी शुद्ध अवस्था में जीव अपने को सर्वथा भगवान् का मानता है। इसलिए कैङ्कर्य की भावना इस प्रकार व्यक्त होती है—“आप जाग रहे हों या सो रहे हों, मैं आपके लिए सब कुछ करूँगा।” ऐसा सेवक अपने *शेषत्व* को जानकर यथार्थ रूप से कैङ्कर्य-साम्राज्य की आकांक्षा करता है।
+
+किन्तु इतना उच्च स्वरूप होते हुए भी जीव अपनी महिमा को नहीं पहचानता, क्योंकि उसकी बुद्धि मलिन हो चुकी है।
+
+> **[पुनर्निर्मित पाठ]:** “संसार के मार्ग पर अनेक सहस्र जन्मों तक भटककर, वासनारूप धूलि से जिसका ज्ञान आच्छादित हो गया है, ऐसा यह जीव मोहजनित श्रम को प्राप्त हुआ है।”
+
+इस प्रकार सहस्रों-सहस्र जन्म बिताकर, संसार-जाल में गिरकर, कर्मवासनाओं से बँधकर और ज्ञान-संकोच को प्राप्त होकर जीव अपने शुद्ध स्वरूप को भूल गया है; इसीलिए वह कैङ्कर्य-साम्राज्य की महिमा को नहीं पहचानता।
+
+यदि वह इसी प्रकार बढ़ते हुए क्लेशों को भोगता रहे, तो उसका क्या परिणाम होगा? क्या उसके लिए कोई गति नहीं है? श्लोक का उत्तरार्ध इसका समाधान देता है। जीव के किसी विशेष सुकृत को निमित्त बनाकर भगवान् उसके जन्म के समय अपनी दिव्य दृष्टि से उसे देखते हैं और उसे सद्गुरु की सन्निधि तक पहुँचा देते हैं।
+
+वास्तव में भगवान् किसी बाह्य कारण पर निर्भर नहीं हैं; वे केवल किसी पुण्यकर्म को निमित्त बनाते हैं और अपनी स्वाभाविक करुणा से जन्मकाल में जीव पर कृपादृष्टि डालते हैं। उस दृष्टि के प्रभाव से सात्त्विक व्यक्तियों का संग और उनसे संवाद मिलता है; उससे जीव सद्गुरु तक पहुँचता है; गुरु की करुणा से ज्ञान प्राप्त करता है; और उस ज्ञान के द्वारा मोक्ष को प्राप्त होता है।
+
+सदाचार्य की प्राप्ति के परम्परागत रूप से छह कारण बताए जाते हैं:
+
+> “भगवान् का सौहार्द, अकस्मात् हुआ कोई सुकृत, विष्णु की कृपादृष्टि, द्वेष का अभाव, भगवान् की ओर अभिमुख होना, और सात्त्विक जनों से सम्भाषण—ये छह आचार्य-प्राप्ति के कारण हैं।”
+
+इस प्रकार आचार्य की प्राप्ति से जीव की मलिन बुद्धि दूर होती है; अपने स्वरूप का पूर्वनिर्मल ज्ञान प्रकट होता है; वह उपयुक्त उपाय का अनुष्ठान करता है; और अन्ततः भगवान् के चरणारविन्द में कैङ्कर्य-साम्राज्य तथा निरतिशय आनन्द को प्राप्त करता है।
+
+**“गुरु के चरणों में प्राप्त ज्ञान को पाकर”**—यह अभिव्यक्ति यह भी स्पष्ट करती है कि सामान्यतः बद्धजीव गुरु को प्राप्त करके उनसे ज्ञान ग्रहण किए बिना मोक्ष नहीं प्राप्त कर सकता। “मैं स्वयं ही तत्त्व और उपाय का ज्ञान प्राप्त कर लूँगा”—ऐसा अभिमान उचित नहीं है। सम्यक् गुरूपदेश से असम्बद्ध ज्ञान सहज ही भ्रान्ति में बदल सकता है और अनुचित मार्ग पर ले जा सकता है। अतः यह पद गुरु की अनिवार्यता पर बल देता है।
+
+अब ग्रन्थ दृष्टान्त द्वारा जीवात्मा और परमात्मा के स्वाभाविक स्वरूप का प्रतिपादन आरम्भ करता है। पहले कहा गया कि जीवात्मा परमेश्वर को “सदा प्रिय” है। यह कैसे है, अब समझाया जाता है। यदि जीव अपने और परमात्मा के बीच के स्वाभाविक सम्बन्ध को पूर्णतः जानकर अपने शुद्ध स्वरूप में स्थित हो जाए, तो उससे अनुरूप अनुभव स्वाभाविक रूप से प्रकट होगा; इसे अब विस्तार से दिखाया जाता है।
+
+**जीव का परमेश्वर से स्वाभाविक सम्बन्ध**
+
+जीवात्मा का स्वभावसिद्ध *शेषी*—अर्थात् वह स्वामी जिसके लिए जीव अस्तित्व रखता है—सर्वेश्वर ही हैं। इसका अर्थ है कि इस जीव के लिए उपयुक्त और स्वाभाविक स्वामी कोई अन्य नहीं, अपितु श्री के पति सर्वेश्वर हैं। जैसे कौस्तुभ-मणि भगवान् को प्रिय है, वैसे ही जीव उन्हें प्रिय है।
+
+इसका कारण यह है कि परम्परा में कौस्तुभ को जीवात्माओं का अभिमानी-देवता अथवा प्रतीक माना गया है। जैसे वह मणि भगवान् को प्रिय होने के कारण उनके वक्षःस्थल पर विराजने योग्य है, वैसे ही उससे प्रतिनिधित्व किए गए चेतन जीव भी उन्हें प्रिय हैं। अतः शास्त्र जीव को भगवान् के सम्बन्ध में **पुत्र** अथवा **कुमार**, **प्रिय**, **सेवक**, **उनके शेष या परतन्त्र के रूप में स्थित (*शेषभूत*)**, और **जिसका स्वभाव ही दासत्व है (*दासभूत*)**—इन पदों से वर्णित करते हैं।
+
+> **[शास्त्रीय प्रमाणों की क्षतिग्रस्त सूची का पुनर्निर्मित पाठ]:** प्रतिलेख में कई उद्धरण केवल खण्डित रूप में सुरक्षित हैं। टीका के अनुसार उनका अभिप्राय यह है कि जीव भगवान् का पुत्र, उनका प्रिय सेवक, उनका परतन्त्र स्वत्व है और स्वभावतः परमात्मा का दास है। एक स्पष्ट रूप से पुनः प्राप्त होने वाला निष्कर्ष है: **“समस्त जीव स्वभावतः परमात्मा के दास हैं।”**
+
+तमिल पदों का व्याकरण भी दो प्रकार से किया जा सकता है। “इसके लिए” के अनुरूप अभिव्यक्ति का अर्थ “इस जीवात्मा के लिए” हो सकता है; अथवा पद-विभाग भिन्न करने पर “यह” शब्द आगे आने वाले वाक्यांश का कर्ता माना जा सकता है। **वळुत्त** की व्याख्या “परिपक्व,” “पूर्ण विकसित,” अथवा “उत्कृष्ट” के अर्थ में की गई है।
+
+इसके बाद ग्रन्थ प्रश्न करता है: ज्ञान, आनन्द और अमलत्व से शुद्ध ऐसे जीवात्मा का उचित स्वामी कौन है? वे ऐसे हैं जिन्हें अज्ञान की गन्ध तक स्पर्श नहीं करती; वे अमर *नित्यसूरियों* के अधिपति हैं; उनसे ऊँचा कोई नहीं है; वे अनन्त आनन्द आदि कल्याणगुणों के अपरिमित महासागर हैं; और वे हम जैसे उन जीवों को भी प्रिय हैं जो दुष्कर्म के परिपाक से अभी अधम दशा में हैं, तथा कमल में निवास करने वाली श्रीमहालक्ष्मी को भी—जो अद्वितीय दिव्यमङ्गल-विग्रह, सौन्दर्य, सौकुमार्य और समस्त उत्कृष्टताओं से पूर्ण हैं। वे पृथ्वी पर रहने वालों और दिव्य धाम में रहने वालों—दोनों के स्वामी हैं; अर्थात् वे *लीला-विभूति* और *नित्य-विभूति* दोनों के अधिपति हैं। इस प्रकार सर्वेश्वर और जीवात्मा के बीच स्वामी-परतन्त्र का सम्बन्ध स्थापित होता है। जैसे श्री उन्हें अनन्त रूप से प्रिय हैं, वैसे ही यह चेतन जीव भी उन्हें प्रिय है।
+
+गीता का **“ऐसा व्यक्ति मुझे प्रिय है”** वाला वचन यहाँ उपयुक्त है। यही भाव श्री के साथ वैकुण्ठ में विराजमान परमपुरुष के वर्णनों में भी व्यक्त होता है। यद्यपि भगवान् अपनी *लीला-विभूति* रूप इस सम्पूर्ण जगत् में व्याप्त हैं, तथापि अपने नित्यधाम में वे अवतारों के समान दिव्य और मङ्गलमय रूप में प्रकट रहते हैं और अपने अत्यन्त प्रिय नित्यमुक्तों तथा नित्यसूरियों को प्रत्यक्ष दिव्यानुभव प्रदान करते हैं।
+
+श्री का वर्णन अत्यन्त सुन्दरी, कङ्कण आदि आभूषणों से अलंकृत देवी के रूप में किया गया है, जिन्हें वाल्मीकि समस्त शुभलक्षणों से सम्पन्न और स्त्रियों में परम उत्कृष्टता की सीमा कहते हैं। भगवान् उस परम महिषी श्रीमहालक्ष्मी के साथ शुद्ध और प्रकाशमय वैकुण्ठ में विराजते हैं। वहाँ रजस् और तमस् को कोई अवकाश नहीं है, ज्ञान पूर्ण रूप से विकसित रहता है, और वहाँ का वातावरण ही ज्ञान के निर्विघ्न प्रकाश को सहायक है।
+
+उस सुप्रसिद्ध दिव्य वैकुण्ठ-नगरी को **अयोध्या** और **अपराजिता** आदि नामों से कहा गया है। “अयोध्या” का अभिप्राय है कि वहाँ भगवदनुभव में किसी प्रकार के विघ्न की सम्भावना नहीं है; “अपराजिता” का अर्थ है कि उसे जीता नहीं जा सकता। उपनिषद् स्वयं इस नगरी का वर्णन करते हैं। वहाँ न तो आनन्द में कोई दोष या विच्छेद है और न भगवान् के कैङ्कर्य में।
+
+शास्त्र वहाँ सहस्र स्तम्भों वाले दीप्तिमान् रत्नमय मण्डपों का भी वर्णन करते हैं। **“गुहा में निहित उस परम व्योम को, जिसमें ऋषिगण प्रवेश करते हैं”**—इस उपनिषद्वाक्य को उस वैकुण्ठ का निरूपण माना जाता है जो प्रकृति से सर्वथा भिन्न और निरतिशय आनन्द का धाम है। अन्य श्रुति-वाक्य **“देवताओं की नगरी अयोध्या, सुवर्णमयी पुरी, ब्रह्म, परम व्योम”** की चर्चा करते हैं। कौषीतकि-परम्परा का भी प्रमाण दिया जाता है कि श्रीवैकुण्ठ में सहस्र-स्तम्भ-मण्डप में श्रीमन्नारायण की सेवा होती है।
+
+श्रीरङ्गम् को *भू-वैकुण्ठ*, अर्थात् पृथ्वी पर वैकुण्ठ, कहा जाता है। शरीर त्यागकर परमपद प्राप्त करने वाले प्रपन्न की स्थिति को दिखाने के लिए परम्परा कौषीतकि ब्राह्मण में वर्णित दिव्य पर्यङ्क का उल्लेख करती है। आदिशेष आवश्यकता के अनुसार हर प्रकार का रूप धारण करके सेवा करते हैं: **भगवान् चलते हैं तो छत्र बनते हैं; बैठते हैं तो सिंहासन; शयन करते हैं तो शय्या।** इस प्रकार वे सर्वथा कैङ्कर्यपरायण रहते हैं।
+
+एक उद्धृत श्लोक भी यही सिद्धान्त समझाता है: भगवान् के शरीर की आवश्यकता के अनुसार सेवक उनका निवास, शय्या, आसन, पादुका, वस्त्र, उपधान, वर्षा और धूप से रक्षक आदि बन जाता है। इस प्रकार आदिशेष वह प्रत्येक रूप धारण करते हैं जिससे भगवान् को ताप, वर्षा या अन्य किसी असुविधा का स्पर्श न हो। ऐसे कैङ्कर्य का प्रतिनिधित्व करने के लिए *तिरुवध्ययनोत्सव* में भगवान् की उत्सव-सेवा हेतु सहस्र-स्तम्भ-मण्डप निर्मित किया गया था। इस टीका के समय तक उसके कुछ स्तम्भ जीर्ण होकर गिर भी चुके थे।
+
+पादटिप्पणियों में *तिरुवन्दादि*, आळवन्दार के *स्तोत्र* और कौषीतकि ब्राह्मण से सहायक प्रमाण बताए गए हैं। **[पुनर्निर्मित पाठ]** क्षतिग्रस्त कौषीतकि-उद्धरण ब्रह्मलोक में जीव के दिव्य पर्यङ्क तक पहुँचने और उससे सम्बद्ध अनेक कैङ्कर्य-रूपों की ओर संकेत करता है।
+
+*शेषत्व* का लक्षण ठीक यही है: प्रत्येक देश में, प्रत्येक काल में, भगवान् के अनुकूल प्रत्येक प्रकार से, और अपेक्षित प्रत्येक शरीर-रूप के माध्यम से सेवक उनके कैङ्कर्य के लिए अस्तित्व रखे। इसी कारण अनन्त नामक दिव्य सर्प—जिनका नाम ही अनन्तता सूचित करता है—*शेष* का आदर्श रूप हैं। परमपद में वे भगवान् के सेवकों में अग्रगण्य के समान हैं और ऊपर वर्णित सभी कैङ्कर्य निरन्तर करते हैं।
+
+साथ ही वे चाहते हैं कि सभी जीव उस निरतिशय आनन्द को प्राप्त करके कृतार्थ हों जिसे वे स्वयं अनुभव करते हैं। यह उस शास्त्रीय उद्घोषणा के अनुरूप है कि भगवान् **“समस्त भूतों के सुहृद्” (*सुहृदं सर्वभूतानाम्*)** हैं। भगवान् परमकरुणामय होने के कारण सबके प्रिय और सबके रक्षक हैं। *नित्यसूरि* अविनाशी, अनन्त, परम आनन्द को धारण कर नित्यसेवा में लगे दासों के रूप में रहते हैं; जीवात्मा भी अपने आन्तरिक स्वरूप से उसी सर्वेश्वर-कैङ्कर्य के योग्य है।
+
+**अनादि अज्ञान इस स्वरूप को कैसे आच्छादित करता है**
+
+भगवान् के कैङ्कर्य की योग्यता जीव की स्वाभाविक पैतृक सम्पत्ति के समान होते हुए भी अनादि अज्ञान उसके ज्ञान को संकुचित कर देता है। इस प्रकार वह संसार में असंख्य जन्मों तक घूमता रहता है।
+
+> **[पुनर्निर्मित पाठ]:** “संसार की धारा में अनेक सहस्र जन्मों तक विचरण करके, वासनारूप धूलि से मन्द हुआ यह जीव मोहजन्य श्रान्ति को प्राप्त होता है।”
+
+इस प्रसंग में *माया* शब्द को *प्रकृति* के अर्थ में लिया जा सकता है, उस शास्त्रीय भेद के अनुसार जिसमें प्रकृति को माया और परमेश्वर को मायाधीश कहा गया है। भगवान् की इच्छा से जब जीव *लीला-विभूति* से सम्बद्ध होता है, तब कर्म और प्रकृति का सम्बन्ध उसके ज्ञान को आच्छादित कर देता है।
+
+एक अन्य व्याख्या भी दी गई है। महाप्रलय के समय भी जीव सूक्ष्म प्रकृति से अपने सम्बन्ध सहित भगवान् में लीन रहता है—जैसा उन वाक्यों से सूचित है जिनमें अक्षर के लीन होने और तमस् के देव में एकीभूत होने की बात है। फिर सृष्टि के आरम्भ में जीव पुनः प्रकट होता है, किन्तु पूर्व के असंख्य जन्मों में संचित संस्कार उसके ज्ञान को अब भी मलिन करते रहते हैं। स्रोत में उद्धृत पुराण-वाक्य का एक पाठान्तर भी उल्लिखित है।
+
+इस प्रकार *प्रकृति* नामक जीर्ण गड्ढे में गिरे हुए व्यक्ति के समान जीव उसके भीतर बार-बार दौड़ता है, अथवा यन्त्र से घुमाई जाने वाली वस्तु की तरह असहाय चक्राकार घूमता रहता है। वह अनगिनत जन्म धारण करता है और दावानल के बीच फँसे प्राणी की तरह कहीं स्थायी सुरक्षा नहीं पाता। मल से आच्छादित, राग, सुख और दुःख से पीड़ित होकर वह अपने स्वभावतः स्वयंप्रकाश *धर्मभूतज्ञान* के संकोच को प्राप्त होता है। फलतः उसे **तत्त्व**—जीव और परमात्मा का वास्तविक स्वरूप—और **हित**—अपने वास्तविक स्वरूपानुकूल *पुरुषार्थ* प्राप्त करने के लिए ग्रहण किए जाने वाले उपाय—का सम्यक् ज्ञान नहीं रहता।
+
+तमिल व्याख्या बताती है कि **पाऴिले** का अर्थ बड़ा गड्ढा या गर्त है; **तट्टित्तावत्तु** का भाव है अन्तिम पुरुषार्थ तक न पहुँचकर, विश्राम पाए बिना इधर-उधर दौड़ना; और **अऴुक्कडैन्दु** का अर्थ है मलिन या दूषित होना, अतः रागादि दोषों से सुख-दुःख के अधीन होना। “प्रकाश” से सम्बन्धित वाक्यांश स्वयम्प्रकाशक धर्मभूतज्ञान के संकोच की ओर संकेत करता है।
+
+**व्याधों के बीच पले राजकुमार का दृष्टान्त**
+
+जिस जीव का वास्तविक स्वरूप ज्ञान, आनन्द और निर्मलता है, वह ऐसी दुरवस्था को कैसे प्राप्त हो सकता है? ग्रन्थ “एक राजा...” से आरम्भ होने वाले दृष्टान्त द्वारा यह समझाता है, जिसमें जीव की तुलना व्याधों के बीच पले राजपुत्र से की गई है।
+
+एक राजा अपने अन्तःपुर के लोगों के साथ आखेट के लिए वन में गया। वन-विहार में मग्न रहते समय उसका छोटा राजकुमार, जो ठीक से बोलना भी नहीं सीख पाया था, मार्ग भूल गया। किसी ने उस भटकते बालक को उठा लिया और वह किसी व्याध-बस्ती अथवा कुटिया में पाला गया। वहाँ बढ़ते हुए उसने अपने ऊपर व्याधत्व तथा अन्य ऐसी सामाजिक पहचानें आरोपित कर लीं जो जन्मतः उसकी नहीं थीं।
+
+केवल संग से ऐसा अध्यारोप कैसे उत्पन्न होता है, इसे दिखाने के लिए एक और प्राचीन कथा कही जाती है। एक ही माता-पिता से दो तोते उत्पन्न हुए। एक व्याध के घर में पला और दूसरा ऋषियों के आश्रम में। जब एक यात्री व्याध के घर के सामने वाले वृक्ष के निकट पहुँचा, तो वहाँ पले तोते ने व्याधों की भाषा में पुकारा कि इस व्यक्ति को पकड़कर मार डालो, क्योंकि उसके पास धन हो सकता है। भयभीत यात्री भाग गया और बाद में ऋषि-आश्रम के पास एक वृक्ष के नीचे रुका। वहाँ के तोते ने अतिथि को देखकर *अर्घ्य*, पाद्यजल और फल देकर उसका स्वागत करने को कहा।
+
+यात्री ने आश्चर्य से पूछा कि रूप से भाई प्रतीत होने वाले दो पक्षियों के आचरण में इतना अन्तर कैसे है। तब तोते ने उत्तर दिया:
+
+> **[श्लोक का पुनर्निर्मित पाठ-अर्थ]:** “हमारी माता एक है और पिता भी एक है। मुझे ऋषियों ने ले जाकर पाला, जबकि दूसरे को व्याधों ने। मैं ऋषियों के वचन सुनता हूँ, वह व्याधों की बातें सुनता है। आपने प्रत्यक्ष परिणाम देख लिया—दोष और गुण संग से उत्पन्न होते हैं।”
+
+इसी प्रकार व्याधों के बीच पला राजकुमार उनकी सिखाई भाषा बोलने लगता है। उस समुदाय में जन्मे लोगों के भोजन, भोग और व्यवहार ही उसके भोजन, भोग और व्यवहार बन जाते हैं। वह कभी राजकुमार के योग्य भोग और आचार का अनुभव नहीं करता; न संध्यावन्दन जैसे नित्य अनुशासन, न *उपनयन*, वेदाध्ययन और धनुर्वेद-अभ्यास जैसी संस्कारात्मक शिक्षा पाता है। इसके विपरीत वह राजजीवन के सर्वथा विरुद्ध और अत्यन्त निन्दनीय वस्तुओं के पीछे चलता है। उन्हीं तुच्छ वस्तुओं की प्राप्ति या हानि के अनुसार वह हर्ष और शोक करता है।
+
+यदि उसके वास्तविक जन्म के समान स्तर वाले कुछ बुद्धिमान् लोग सूक्ष्म विवेक से उसके जन्म की परिस्थिति जान भी लें, तब भी वह ऐसी अवस्था में रहता है कि उनसे मिलने तक नहीं जाता। इस प्रकार अपने ऊपर आरोपित व्याध-परिचय से मोहित होकर वह पूरा जीवन व्यतीत कर सकता है। यदि यह अवस्था बनी रहे, तो अगले जीवन में भी राजोचित भोगों की योग्यता प्राप्त करने का साधन उसे नहीं मिलेगा।
+
+आध्यात्मिक अर्थ भी यही है। शरीर को आत्मा मानने और स्वयं को स्वतन्त्र समझने की भ्रान्ति से जीव भगवान् के *शेष* के रूप में अपने स्वाभाविक अस्तित्व को भूल जाता है। वह शरीर के धर्मों को अपने ऊपर आरोपित करता है और उसी मिथ्या-परिचय से बँधा रहता है।
+
+महान् आचार्य जानबूझकर राजकुमार-दृष्टान्त को अत्यन्त अर्थसमृद्ध बनाते हैं। राजा का आखेट के लिए जाना परमब्रह्म का *लीला-विभूति* और उससे सम्बद्ध सृष्टि के साथ सम्बन्ध सूचित करता है। राजा का “अन्तःपुर के साथ” जाना बताता है कि भगवान् लक्ष्मी के अविभाज्य साहचर्य में सृष्टि करते हैं। यह सत्य भी सूचित होता है कि भगवान् कभी निर्जन पृथकता में नहीं रहते: चेतन जीव और अचेतन तत्त्व उनके प्रकार अथवा शरीर के रूप में विद्यमान हैं और वे उनके अन्तर्यामी आत्मा हैं। यही विशिष्टाद्वैत का दृष्टिकोण है।
+
+राजकुमार का बोलना सीखने से पहले ही खो जाना सूचित करता है कि जीव, यद्यपि पुत्र-संबन्ध से भगवान् को अत्यन्त प्रिय और ज्ञान, आनन्द एवं अमलत्व के कारण स्वभावतः शुद्ध है, फिर भी कर्म के कारण मानो राजमहल—अर्थात् दिव्य वैकुण्ठ की अपनी योग्यता—से भटककर संसार में गिर गया है और देव, मनुष्य, पशु आदि अनेक देह-संबन्ध ग्रहण करता है।
+
+**“मार्ग खो बैठा”** यह वाक्य बताता है कि जीव इन्द्रियों की गतिविधियों में फँसकर दुष्कर्म संचित करता है और भगवान्-प्राप्ति के मार्ग से दूर हो जाता है। इस प्रकार वह भगवत्कैङ्कर्य-प्राप्ति से भिन्न एक दयनीय दशा में गिरता है।
+
+**“जिसने उठा लिया, उसके हाथों में पड़ा बालक”**—यह वाक्य जीव की अपने उत्पन्न कर्मों के अनुसार असहाय गति तथा अज्ञानादि शक्तियों की अधीनता सूचित करता है। यह अशास्त्रीय आचरण का भी संकेत देता है—जैसे परमेश्वर को छोड़कर अन्य देवताओं को स्वतन्त्र परमलक्ष्य मानकर उनकी उपासना करना।
+
+राजकुमार का “किसी कुटिया” में पलना सूचित करता है कि अपने स्वरूप के अनुकूल उच्च परमपद प्राप्त करने के स्थान पर जीव संसार में अत्यन्त निम्न स्थिति को प्राप्त हुआ है। यह कथन कि उसने “अपने न होने वाले व्याधत्व आदि जातिभावों को ग्रहण किया” दर्शाता है कि *प्रकृति* से सम्बन्ध के कारण देहधारण जीवात्मा का स्वाभाविक धर्म नहीं है। एक देह के बाद दूसरी देह में जन्म लेना अर्जित दुःख है, आत्मा का मूलस्वरूप नहीं।
+
+तोतों की कथा आगे यह दिखाती है कि भगवान् की करुणा से जब जीव अत्यन्त मूल्यवान् और साधन-समर्थ मानव-शरीर प्राप्त करे, तब उसे सत्संग खोजना चाहिए। श्रेष्ठ भागवतों के संग से *सत्त्व* बढ़ाकर रजस् और तमस् पर विजय प्राप्त करनी चाहिए और उनकी कृपा से यथार्थ शास्त्र का उपदेश ग्रहण करना चाहिए। यदि इसके विपरीत दुष्टों का संग हो, तो उनके दोष उस पर आरोपित हो जाते हैं; वह इन्द्रियों का दास बनता है और शरीरात्म-बुद्धि तथा स्वतन्त्रात्म-बुद्धि की भ्रान्ति में और अधिक डूब जाता है।
+
+व्याधों से सीखी भाषा और उचित संस्कारों की अनुपस्थिति का वर्णन यह बताता है कि जीव को अपने अद्भुत वास्तविक स्वरूप के अनुकूल आचरण करना चाहिए और उसके प्रतिकूल वस्तुओं को छोड़ देना चाहिए। किन्तु कर्म से प्रेरित होकर वह ठीक विपरीत करता है और उन निन्दनीय विषयों में आसक्त हो जाता है जो भगवत्प्राप्ति में बाधक हैं।
+
+उस अवस्था में वह यह भेद नहीं कर पाता कि वास्तव में हितकर क्या है और अहितकर क्या। उसे परमपुरुषार्थ मोक्ष अथवा भगवत्कैङ्कर्य से भी प्रेम नहीं रहता। राजोचित भोगों के प्रतिकूल तुच्छ विषयों में मग्न होने वाला वाक्य यही स्पष्ट करता है। महान् करुणामय ब्रह्मवेत्ता इसी लोक को सुशोभित करते हुए यह सिखाते हैं कि जीव स्वभावतः शुद्ध है और कर्मबल से ही वर्तमान पतितावस्था को पहुँचा है; फिर भी मोहित जीव उनकी ओर दृष्टि उठाकर उनसे मिलने का लाभ लेने तक का प्रयत्न नहीं करता।
+
+किन्तु कुछ धर्मनिष्ठ पुरुष राजकुमार के राजचिह्नों से उसका वास्तविक जन्म पहचान लेते हैं। जो व्यक्ति उच्च दशा में जीने योग्य था, उसे ऐसी दुर्दशा में देखकर वे दुःखी होते हैं। बालक उनसे सहायता न भी माँगे, तो भी परहित-चिन्ता से वे स्वयं उचित अवसर खोजकर उसे वापस पहुँचाने का उपाय करते हैं।
+
+इसी प्रकार, पहले यह दिखाने के बाद कि जीव भगवान् के अनुग्रह और उनकी सुधारात्मक निग्रह-दृष्टि—दोनों का विषय कैसे बनता है, ग्रन्थ पुनः राजकुमार-दृष्टान्त के माध्यम से बताता है कि जीव इस अधम दशा को कैसे त्याग सकता है, सद्गुरु को कैसे प्राप्त करता है, श्रेष्ठ विषयों में रुचि कैसे उत्पन्न होती है, सम्यक् उपदेश कैसे मिलता है, वह पुनः भगवत्कृपा का पात्र कैसे बनता है, अपना और परमात्मा का वास्तविक स्वरूप कैसे जानता है, निरतिशय आनन्द को कैसे प्राप्त करता है और दिव्य कैङ्कर्य में कैसे प्रतिष्ठित होता है। इससे सात्त्विक जनों के साथ सम्भाषण की महिमा भी प्रकट होती है।
+
+राजकुमार को पहचानने वाले धर्मनिष्ठ पुरुष पहले उस पर मिथ्या आरोपित व्याध-परिचय हटाते हैं। वे स्नान आदि प्रत्यक्ष शारीरिक शुद्धिकर्म कराते हैं और उसकी वास्तविक स्थिति के योग्य अधिक गम्भीर, अदृश्य संस्कार और अनुशासन भी सम्पन्न कराते हैं—*उपनयन*, पवित्र चिह्नों का धारण, वेदाध्ययन, *समावर्तन* आदि। फिर उसे भविष्य में प्राप्त होने वाले राजोचित भोगों के योग्य बनाते हैं और वह योग्यता किस उपाय से प्राप्त होती है, यह सिखाते हैं।
+
+वे उसे क्षत्रिय के योग्य दानशीलता, साहस, बल आदि गुणों और वर्णानुकूल वैदिक कर्तव्यों का उपदेश देते हैं। केवल उपदेश ही नहीं करते; स्वयं उनका आचरण करके उन शिक्षाओं को उसके मन में दृढ़ करते हैं। अनेक दोषों से युक्त व्याधादि द्वारा भोगे जाने वाले निम्न विषयों की निन्दा करते हैं और उसे ऐसा विवेक प्रदान करते हैं जिससे वह उच्च पुरुषार्थों और राजोचित भोगों का चयन कर सके।
+
+इसी प्रकार वे दयालु भागवत, जो परहित को ही अपना प्रयोजन मानते हैं और उदार हृदय से जीवों के उत्थान की इच्छा रखते हैं, पिता, मित्र अथवा उपकारी के रूप में जीव के निकट आते हैं और शीघ्र ही उसे उसके बारे में सत्य सिखाते हैं।
+
+> **[पुनर्निर्मित पाठ]:** “आत्मा न देव है, न मनुष्य, न पशु और न वृक्ष। देह-रूप के ये भेद कर्मजन्य योनियों से उत्पन्न होते हैं।”
+
+जैसे जडभरत ने राजा रहूगण को उपदेश दिया, चेतन आत्मा शरीर से सूक्ष्मतर और समस्त शारीरिक रूपों से सर्वथा भिन्न है। उसका स्वरूप ज्ञान, आनन्द, निर्मलता और अन्य स्वाभाविक गुणों से युक्त है। “वृक्ष” की व्याख्या *पादप*—अर्थात् जो पाद अथवा मूल से जल पीता है—के रूप में की गई है। “रूप से भिन्न” का अर्थ है शरीर से भिन्न; “इस स्थिति को पहचानना” का अर्थ है उपदेश से आत्मा की वास्तविक दशा का ज्ञान कराया जाना।
+
+इस भेद को स्थापित करने के बाद आचार्य जीव को उसके अनुकूल *पुरुषार्थों* और साधनों से जोड़ते हैं। उचित उपाय बताते हैं, ऐसे व्यक्ति के योग्य गुण और आचार स्थापित करते हैं जो अब “शरीर ही आत्मा है” नहीं मानता, ज्ञान का विकास करते हैं और उसे **हेय**—जिसे त्यागना है—और **उपादेय**—जिसे ग्रहण करना है—का विवेक करने योग्य बनाते हैं। जो कुछ केवल देहाभिमान से सम्बन्धित है वह निम्न है, अतः त्याज्य है; जो वास्तविक आत्मस्वरूप और भगवान् से उसके सम्बन्ध से जुड़ा है, वह ग्रहणीय है।
+
+**सदाचार्य की प्राप्ति कैसे होती है**
+
+करुणामय मार्गदर्शक जीव को उसकी वास्तविक स्थिति, उसके स्वरूपानुकूल *पुरुषार्थों* और उन पुरुषार्थों की प्राप्ति के साधनों से जोड़ते हैं। वे उसमें यह स्पष्ट ज्ञान उत्पन्न करते हैं कि आत्मा शरीर से भिन्न सत्ता है—उन लोगों के विपरीत जो शरीर से अलग किसी आत्मा को मानते ही नहीं और शरीर को ही आत्मा कहते हैं। वे शिष्य में उस विकसित ज्ञान के अनुरूप सद्गुण और सम्यक् आचार प्रतिष्ठित करते हैं। वे उसे ऐसा विवेक भी देते हैं जिससे वह निर्णय कर सके कि क्या **हेय** है और क्या उचित रूप से **उपादेय** है।
+
+इस प्रकार उसे सम्यक् मार्ग पर स्थापित करने के बाद ग्रन्थ बताता है कि सदाचार्य की प्राप्ति कब और कैसे होती है। भगवान् जीव की अपनी ओर अभिमुख प्रवृत्ति को, जीव के प्रति अपनी स्वाभाविक और स्वतःस्फूर्त करुणा को, पूर्वसुकृत से जीव में उत्पन्न रुचि को, उसके द्वेषाभाव को, उभरती हुई सात्त्विक बुद्धि तथा अन्य योग्यताओं को देखते हैं। इन्हें देखकर परमकरुणामय परमपुरुष स्वयं दयालु आचार्यों को उस जीव के पास पहुँचाते हैं।
+
+> **[श्लोक का पुनर्निर्मित पाठ]:**  
+> *īśvarasya ca sauhārdaṃ yadṛcchā-sukṛtaṃ tathā |*  
+> *viṣṇoḥ kaṭākṣo ’dveṣaś cābhimukhyaṃ ca sāttvikaiḥ |*  
+> *saṃbhāṣaṇaṃ ṣaḍ etāni ācārya-prāpti-hetavaḥ ||*
+>
+> “ईश्वर का सौहार्द; यदृच्छया हुआ सुकृत; विष्णु की कृपादृष्टि; द्वेष का अभाव; उनकी ओर अभिमुखता; और सात्त्विक जनों से सम्भाषण—ये छह आचार्य-प्राप्ति के हेतु हैं।”
+
+**ईश्वर का सौहार्द** चेतन जीवों के प्रति उनका प्रेम है। **यदृच्छा-सुकृत** वह पुण्य है जो मानो आकस्मिक अथवा किसी गौण परिणाम के रूप में उत्पन्न हो—जैसे कोई व्यक्ति भगवान् की प्रदक्षिणा करने का अभिप्राय न रखता हो, किन्तु मन्दिर की परिक्रमा करती गाय के पीछे-पीछे चलकर स्वयं भी प्रदक्षिणा कर ले। **विष्णु का कटाक्ष** वह कृपादृष्टि है जो **“जिस पुरुष को जन्म के समय मधुसूदन देखते हैं...”** जैसे वचन में वर्णित है। **अद्वेष** विष्णु के प्रति वैरभाव का अभाव है। **अभिमुखता** भगवान् की ओर अनुकूल प्रवृत्ति का आरम्भ है। **सात्त्विकों से सम्भाषण** शुद्ध प्रकृति वाले लोगों का संग और उनसे वार्ता है। ये छह आचार्य-प्राप्ति के कारण बनते हैं।
+
+इसलिए आचार्य से मिलना बाहर से “संयोगवश” प्रतीत हो सकता है, किन्तु वास्तव में अत्यन्त करुणामय और उदार आचार्य परमकरुणामय परमेश्वर द्वारा प्रेरित होकर आते हैं। वे किसी प्रतिफल की इच्छा किए बिना समीप आकर उपदेश देते हैं, इसलिए वे सर्वोच्च कोटि के उपकारी हैं।
+
+**खोए हुए राजकुमार को राजा से मिलाने वाला मन्त्री**
+
+दृष्टान्त आगे चलता है। कुछ राजपुरुष अथवा मन्त्री खोए हुए राजकुमार को पाते हैं। वे उसके जन्म की परिस्थिति बताते हैं, कहते हैं कि वह महान् राजा का पुत्र है, और युवराज-पद की अत्यन्त वाञ्छनीय स्थिति तथा उससे जुड़े अनेक श्रेष्ठ उपभोगों का वर्णन करते हैं। वे उन वस्तुओं की प्राप्ति के लिए हितकर और अनुकूल उपाय भी बताते हैं। उचित रीति से वे राजा में पुत्र से पुनर्मिलन की इच्छा और राजकुमार में पिता से मिलने की इच्छा उत्पन्न करते हैं। इस प्रकार दोनों पक्षों में परस्पर मिलन की आकांक्षा बढ़ती है।
+
+इसका आध्यात्मिक प्रतिरूप आचार्य हैं। “उसका जन्म बताना” जीव को यह सिखाना है कि वह स्वभावतः शुद्ध और भगवान् का *शेष* है। “प्रियतम वस्तुएँ” मोक्षावस्था में प्राप्त निरतिशय आनन्द और दिव्य कैङ्कर्य-साम्राज्य को सूचित करती हैं। “हितकर उपाय” *भक्ति*, *प्रपत्ति*, भगवत्सम्बन्धी **“मैं आपका हूँ” (*तवाऽहम्*)** की घोषणा, भागवताश्रय तथा उन लक्ष्यों तक पहुँचाने वाले अन्य साधनों को सूचित करते हैं।
+
+शास्त्र कहते हैं:
+
+> **[पुनर्निर्मित पाठ]:** “यह आत्मा न देव है, न मनुष्य, न पशु और न स्थावर। आत्मा ज्ञान और आनन्दस्वरूप है तथा वास्तव में परमात्मा का *शेष* है।”
+>
+> **[पुनर्निर्मित पाठ]:** “समस्त जीव स्वभावतः परमात्मा के दास हैं।”
+
+अतः आत्मा स्वभावतः देव, मनुष्य, पशु या वनस्पति नहीं है। वह चेतन सत्ता है, जिसका स्वरूप ज्ञान और आनन्द है और जिसका मूल अस्तित्व परमात्मा की सेवा है।
+
+भगवान् समुद्रों से घिरी पृथ्वी—अर्थात् *लीला-विभूति*—और परम, नित्य धाम—अर्थात् *नित्य-विभूति*—दोनों के सार्वभौम अधिपति हैं। वे दोनों में से किसी के अणुमात्र भाग का भी परित्याग किए बिना दोनों का शासन करते हैं। आचार्य लक्ष्मीप्रिय और दोनों विभूतियों के अधिपति उस नारायण तथा जीव के बीच स्वाभाविक *शेष-शेषी* सम्बन्ध को स्पष्ट रूप से सिखाते हैं। फिर वे शिष्य को परमपुरुष की प्राप्ति के उपायों—*भक्ति*, *प्रपत्ति*, **“मैं आपका हूँ” (*तवाऽहम्*)** की घोषणा और भागवताश्रय—में दृढ़ लगाते हैं।
+
+दोनों पक्षों का लाभ है। भगवान् का “लाभ” यह आनन्द है कि उनके सेवक ने सेवा की और उसके द्वारा उसका उत्थान हुआ; सेवक का लाभ यह आनन्द है कि उसकी सेवा से भगवान् प्रसन्न हुए। इस प्रकार दोनों ही मिलन की इच्छा करते हैं, और *शेष* का कैङ्कर्य *शेषी* में एक विशेष प्रसन्नता और उत्कर्ष उत्पन्न करता है।
+
+आचार्य भगवान् और जीव के इसी हित को अपना हित मानते हैं। इसलिए वे परमकरुणामय और उदारहृदय हैं—भगवान् की प्रसन्नता और जीवों का उद्धार ही उनके लिए सर्वोच्च प्रयोजन है।
+
+नम्माळ्वार पक्षियों को दूत बनाकर सम्बोधित करते समय इसी प्रकार की भाषा का प्रयोग करते हैं: यदि वे जाकर भगवान् को उनके दुःख का समाचार दें, तो मानो परमपद का सुवर्णलोक और सारी पृथ्वी—दोनों पर उनका अधिकार हो जाएगा। इसका अर्थ यह नहीं कि पक्षी वास्तव में स्वतन्त्र शासक बन जाएँगे; अपितु उनकी सेवा भगवान् को प्रसन्न और भक्त को उपकृत करती है, इसलिए भक्ति-दृष्टि से दोनों दिव्य विभूतियाँ मानो उनकी हो जाती हैं।
+
+यही सिद्धान्त वाल्मीकि के उस प्रसंग में भी दिखाई देता है जहाँ सीता हनुमान् के माध्यम से मणि भेजती हैं। शिष्य के प्रति आचार्य का हृदय उस गाय के थन के समान है जिससे अपने अत्यन्त प्रिय नवजात बछड़े को देखते ही स्वतः दूध उतर आता है। एक उद्धृत उपमा का भाव है: **“जैसे अत्यन्त प्रिय बछड़े के लिए गाय का हृदय द्रवित होकर दूध बहाता है, वैसे ही मेरा हृदय पिघलता है।”** इसी प्रकार आचार्यों के हृदय अपने शिष्यों के लिए प्रेम से उमड़ते हैं।
+
+इसी करुणा के कारण आचार्य शिष्य का अज्ञान, संशय और विपरीतज्ञान हटाना चाहते हैं। उन्हें इतनी अनावश्यक विस्तारयुक्त शिक्षा नहीं देनी चाहिए कि शिष्य थककर भ्रमित हो जाए; न इतनी अत्यधिक संक्षिप्त कि अज्ञान, संशय और भ्रान्ति मिट ही न सकें। जो जानना आवश्यक है, उतना ही ठीक प्रकार से कहना चाहिए—न अधिक, न न्यून।
+
+आळवन्दार का संक्षिप्त श्लोक और उसके सदृश पद्य इस प्रकार के उपदेश के आदर्श हैं, क्योंकि वे शिष्य के जानने योग्य विषयों को एकत्र कर देते हैं। अतः ग्रन्थ उन विषयों को विस्तार से प्रस्तुत करता है।
+
+> **[उद्धृत श्लोक का पुनर्निर्मित पाठ]:**  
+> *yaś cid-acid-īśvara-tat-svabhāva-bhogāpavarga-tad-upāya-gatīr udāraḥ |*  
+> *saṃdarśayan niramimīta purāṇa-ratnaṃ tasmai namo muni-varāya parāśarāya ||*
+>
+> “उन श्रेष्ठ मुनि पराशर को नमस्कार, जिन्होंने उदारतापूर्वक पुराणरत्न की रचना करते हुए चित्, अचित् और ईश्वर; उनके स्वरूप; भोग और अपवर्ग; उनके उपाय; तथा उनकी-उनकी गतियों का प्रतिपादन किया।”
+
+इस सार में निम्न विषय समाहित हैं।
+
+**ईश्वर का आवश्यक स्वरूप**—श्रीपति होना; जगत्कारण होना; समस्त वस्तुओं की सत्ता, स्थिति और नियमन का आधार होना; सत्यस्वरूप होना; ज्ञानस्वरूप होना; प्रत्येक दोष से सर्वथा विपरीत होना; और अनन्त कल्याणगुणों का अक्षय आश्रय होना।
+
+**ईश्वर के स्वाभाविक गुण**—स्वतःस्फूर्त करुणा, *वात्सल्य* अथवा कोमल स्नेह, *सौशील्य* अथवा महान् होकर भी नीचतम के साथ सहज व्यवहार, *सौलभ्य* अथवा सहज उपलब्धता, और ऐसे अन्य कल्याणगुण।
+
+**जीवात्मा का आवश्यक स्वरूप**—ज्ञान, आनन्द, अमलत्व, अणुत्व और परमात्मा का *शेष* होना।
+
+**जीवात्मा के स्वाभाविक धर्म**—परमात्मा पर निर्भर कर्तृत्व, ज्ञातृत्व और भोक्तृत्व।
+
+शास्त्र परमात्मा और जीवात्मा के बीच नौ प्रधान सम्बन्धों का उपदेश करते हैं:
+
+1. पिता और पुत्र;
+2. रक्षक और रक्षित;
+3. *शेषी* और *शेष*;
+4. पति और पत्नी;
+5. ज्ञाता और ज्ञेय;
+6. स्वामी और स्वत्व;
+7. आधार और आधेय;
+8. अन्तर्यामी आत्मा और शरीर;
+9. भोक्ता और भोग्य।
+
+**अचित्**, अर्थात् अचेतन तत्त्व, का मूल स्वरूप जडता, ज्ञाता न होकर ज्ञेय-वस्तु होना, और प्रकाशित अथवा ज्ञात होने योग्य होना है; उसका विशेष धर्म परिवर्तन अथवा परिणाम है।
+
+आचार्य को भौतिक लोक और स्वर्ग से सम्बन्धित भोगों, मोक्षावस्था, उन सबकी प्राप्ति के उपायों और उन-उन गन्तव्यों तक जीव के जाने वाले मार्गों का भी उपदेश करना चाहिए। कौन-सी वस्तु त्याज्य है, कौन-सी ग्राह्य, प्राप्ति में क्या बाधाएँ हैं और क्या अनुकूल कारण—यह सब समझाना आवश्यक है।
+
+यद्यपि ये विषय श्रुति, स्मृति, ब्रह्मसूत्र, पुराण और आळ्वारों के स्तोत्रों में सिखाए गए हैं, फिर भी आचार्य की आवश्यकता बनी रहती है। शास्त्र विशाल, सूक्ष्म और कठिन हैं; अनेक वाक्य परस्पर विरोधी प्रतीत हो सकते हैं; सीमित बुद्धि वाला व्यक्ति सहज भ्रमित हो सकता है। इसलिए आचार्य उनके अभिप्राय को एकत्र कर सुसंगत रूप में सार प्रस्तुत करते हैं।
+
+केवल ग्रहणीय विषय ही नहीं, त्याज्य और बाधक विषय भी क्यों सिखाए जाएँ? क्योंकि लक्ष्य के विरोधी तत्त्व और उसके त्याग का कारण जाने बिना ग्रहणीय उपाय और पुरुषार्थ की महिमा पूर्ण रूप से समझी नहीं जा सकती। इसीलिए **हेय** का ज्ञान **उपादेय** के ज्ञान को तीक्ष्ण करता है।
+
+एक और प्रश्न उठ सकता है: यदि आचार्य की प्राप्ति अनिवार्य है, तो इस ग्रन्थ की आवश्यकता क्या है? उत्तर यह है कि यह ग्रन्थ एक ही स्थान पर वह सब संकलित करता है जिसे आचार्य को मुमुक्षु को सिखाना चाहिए। यह हमारे सिद्धान्त का विशिष्ट सार एकत्र करता है—जिसे **प्रतितन्त्र-सारोद्धारण**, अर्थात् अपने सिद्धान्त के विशेष उपदेशों का निष्कर्षण, कहा जाता है। फिर आचार्य का कार्य है कि शिष्य की क्षमता के अनुसार इन संकलित विषयों का विस्तारपूर्वक निरूपण और व्याख्या करें।
+
+इस प्रकार मुमुक्षु के जानने योग्य समस्त विषय यहाँ एकत्र किए गए हैं। इस ग्रन्थ में समस्त ब्रह्मविद्याओं के सारभूत रहस्यत्रय के सिद्धान्त तथा वे सभी विषय हैं जिन्हें आचार्य को शिष्य को सिखाना और शिष्य को आचार्य से सीखना चाहिए। अतः जिस प्रकार आचार्य अनिवार्य हैं, उसी प्रकार यह ग्रन्थ भी अनिवार्य है। यहाँ सामग्री का “संग्रह” किया गया है—इसका अर्थ है कि विस्तृत प्रतिपादन और मौखिक व्याख्या का दायित्व आचार्य के पास ही रहता है।
+
+**श्रीभाष्य में सम्बद्ध राजकुमार-दृष्टान्त**
+
+आचार्य इस खोए हुए राजकुमार के दृष्टान्त को *श्रीभाष्य* के *समन्वयाधिकरण* की चर्चा से ग्रहण करते हैं, यद्यपि दोनों स्थानों पर दृष्टान्त के विवरण कुछ भिन्न हैं क्योंकि तत्काल प्रयोजन भिन्न है।
+
+मान लें कि एक राजकुमार बाल्यावस्था में अपने पिता राजा के महल से निकलकर उचित मार्ग खो देता है। उसे यह भी ज्ञात नहीं रहता कि उसका पिता कौन है। एक विद्वान् ब्राह्मण उसका पालन करता है। वह सोलह वर्ष तक अध्ययन करता है, वेद और शास्त्र में निपुण होता है और अनेक कल्याणगुण अर्जित करता है। तब एक सदाचार्य उससे कहते हैं: “तुम्हारे पिता इस पूरे राज्य के अधिपति हैं। वे ऐश्वर्य, उदारता, वात्सल्य, सौशील्य, वीर्य, बल, पराक्रम और अनेक अन्य गुणों से सम्पन्न हैं तथा एक महानगरी में रहकर अपने खोए पुत्र को देखने के लिए व्याकुल हैं।”
+
+यह सुनकर राजकुमार के मन में पिता से मिलने की तीव्र लालसा उत्पन्न होती है। उधर राजा को जब पता चलता है कि उसका पुत्र जीवित, स्वस्थ, सुन्दर और समस्त विद्याओं में निपुण है, तो उसे ऐसा अनुभव होता है जैसे उसकी सभी अभिलाषाएँ पूर्ण हो गई हों; वह पुत्र को वापस लाने का प्रयत्न आरम्भ करता है। राजकुमार भी पिता तक पहुँचने का प्रयास करता है और अन्ततः दोनों का पुनर्मिलन हो जाता है।
+
+इसी प्रकार जीव अनादि कर्मधारा में गिरा हुआ है, उचित मार्ग खो चुका है और यह तक भूल गया है कि समस्त जगत् का एक पिता है जो परम आनन्द प्रदान करता है। अन्ततः उपयुक्त कर्म का परिपाक और पुण्य का उदय होने पर वह आचार्य को प्राप्त करता है, गुरु-अनुशासन में रहता है और उनसे जानता है कि एक परब्रह्म है—समस्त लोकों का स्वामी—जो शरणागतों की रक्षा के योग्य ऐश्वर्य, उदारता, *वात्सल्य*, *सौशील्य*, वीर्य, पराक्रम और असंख्य कल्याणगुणों से सम्पन्न है। वह दो पक्षियों के साथ-साथ रहने वाली उपनिषद्-शिक्षा के अनुसार यह भी जानता है कि वह परमात्मा उसी “ब्रह्मपुरी” अर्थात् उसके अपने शरीर में अन्तर्यामी रूप से स्थित है। तब उस परब्रह्म और उनके निरतिशय आनन्द की प्राप्ति की इच्छा करके जीव आवश्यक ध्यान और उपाय का अनुष्ठान करता है।
+
+अतः दृष्टान्त का मूल विषय दोनों स्थानों पर समान है; किन्तु वर्तमान प्रसंग के कारण यहाँ व्याध-संग, मिथ्या जाति-अभिमान और करुणामय मार्गदर्शकों द्वारा पुनरुद्धार जैसे अतिरिक्त विवरणों पर विशेष बल दिया गया है।
+
+**राजकुमार-दृष्टान्त का तमिल सार**
+
+> **तमिल सार-पाशुर का अनुवाद:** “श्री के साथ प्रकट हुई उज्ज्वल मणि के समान हम भी तिरुमाल के वक्षःस्थल में निवास करने और उनके कमल-चरणों को अपने मस्तक पर धारण करने के योग्य हैं। जन्म-जन्मान्तर से हमारे साथ चली आ रही क्रूर कर्म-नदी में गिरकर बह न जाएँ—इसके लिए सूक्ष्मार्थ के ज्ञाता आचार्य हम पर कृपा करने को उद्यत हुए हैं।”
+
+**अर्थ।** **तिरु** का अर्थ श्रीमहालक्ष्मी है। **“साथ प्रकट हुई”** से क्षीरसागर-मन्थन का समय अभिप्रेत है, जब श्रीलक्ष्मी के साथ उज्ज्वल कौस्तुभ-मणि भी प्रकट हुई। **“उज्ज्वल मणि के समान”** का अर्थ है: जिस प्रकार वह श्रेष्ठ मणि शुद्ध और प्रकाशमान् होकर प्रकट हुई और भगवान् के वक्षःस्थल का आभूषण बनी, उसी प्रकार चेतन जीव भी स्वभावतः शुद्ध और प्रकाशस्वरूप है। **तिरुमाल** वे भगवान् हैं जो श्री को अपने ऊपर धारण करते हैं। उनका **हृदय** अथवा वक्षःस्थल हमारे लिए भी उपयुक्त निवास है; शास्त्र स्वयं इस सम्बन्ध का उपदेश देते हैं।
+
+उनके **कमल-चरण** उन निर्दोष, कमल-सदृश भगवान् के चरण हैं। **“उन्हें धारण करना”** का अर्थ श्रद्धापूर्वक उन्हें मस्तक पर धारण करना और उन्हें अपने आश्रय एवं लक्ष्य के रूप में प्राप्त करना है। **“हम जो प्राप्ति के योग्य हैं”** यह बताता है कि जीवों में स्वभावतः ऐसी स्थिति की योग्यता है।
+
+**“गर्भ के साथ”** से तात्पर्य है कि जन्म से आरम्भ होकर—और वास्तव में सहस्रों जन्मों से—जीव अपने साथ प्रबल पापकर्म की धारा लिए चलता आया है। “नदी” उसी दुष्कर्म-प्रवाह का प्रतीक है। प्रार्थना यह है कि हम उसमें गिरकर बह न जाएँ।
+
+**सूक्ष्मार्थ** जानने वाले आचार्य विशेषतः जीव और सर्वेश्वर के सम्बन्ध के उस सूक्ष्म सिद्धान्त को जानते हैं जो *शेष-शेषी* सम्बन्ध है अथवा समानार्थी रूप से शरीर-अन्तर्यामी सम्बन्ध है। वे जानने योग्य पाँच तत्त्वों—*अर्थपञ्चक*—का सम्पूर्ण तात्पर्य भी जानते हैं। ऐसे ज्ञानी आचार्य कृपा दिखाने—अर्थात् उपदेश देने—के लिए योग्य स्थिति में हैं। एक पाठान्तर से अर्थ हो सकता है: “क्या हम स्वयं ऐसी कृपा पाने के योग्य नहीं हुए?”
+
+इस पाशुर का तात्पर्य उसी संस्कृत रत्नोपमा के समान है। श्रीमहालक्ष्मी समुद्रमन्थन से प्रकट हुईं, देवताओं द्वारा पूजित हुईं, भगवान् के वक्षःस्थल को अपना निवास बनाया और उन्हें अनन्त रूप से प्रिय हुईं। उसी घटना में कौस्तुभ भी शुद्ध, प्रकाशमान् और उसी वक्षःस्थल को अलंकृत करने योग्य रूप में प्रकट हुआ। अतः जिस जीवात्मा का प्रतीक कौस्तुभ है, वह भी स्वभावतः शुद्ध, चेतन, प्रकाशमान् और जगदीश्वर को अत्यन्त प्रिय है।
+
+श्रीमहालक्ष्मी और जीवात्मा—दोनों भगवान् के *शेष* हैं और इसीलिए दोनों उन्हें प्रिय हैं। दोनों उनसे अविच्छिन्न रूप से सम्बद्ध रहते हैं। वाल्मीकि ऐसे परतन्त्र सम्बन्ध की शक्ति को एक वचन में प्रकट करते हैं, जिसका भाव है: **[पुनर्निर्मित पाठ] “राघव के बिना सीता और उनके बिना मैं क्षणमात्र भी नहीं रह सकते, जैसे जल के बिना मछली नहीं रह सकती।”**
+
+**“श्री के साथ प्रकट हुई”** यह वाक्य जीवात्मा के उस असाधारण सौभाग्य को भी सूचित करता है जिससे उसे जगन्माता और परममहिषी श्रीमहालक्ष्मी की सन्निधि और अनुग्रह प्राप्त होता है। जीव के प्रति उनकी करुणा अद्वितीय है।
+
+पूर्व संस्कृत श्लोक में **शौरि** नाम प्रयुक्त होने पर भगवान् को लक्ष्मी से पृथक् अभिप्रेत नहीं किया गया था। वहाँ अर्थ श्रीसमेत नारायण ही था। वर्तमान अभिव्यक्ति इसे स्पष्ट कर देती है। भगवान् श्रीपति हैं; इसीलिए द्वयमन्त्र के प्रथम भाग में **श्रीमत्** पद द्वारा उनका **पुरुषकार**—करुणामय मध्यस्थता—और उपाय से उनका सम्बन्ध सूचित होता है। प्राप्ति की अवस्था में भी, क्योंकि वे भगवान् के साथ नित्य संयुक्त रहती हैं और भगवान् के साथ ही प्राप्त होती हैं, उनमें लक्ष्यरूपता (*उपेयत्व*) भी है।
+
+इसी कारण नम्माळ्वार सिखाते हैं कि **नारायण** नाम का उच्चारण करते समय भगवान् को श्रीसम्बन्ध सहित **माधव**, अर्थात् लक्ष्मीपति, रूप में चिन्तन करना चाहिए। **[उद्धृत तमिल पाशुर का पुनर्निर्मित भाव]:** जो व्यक्ति द्वय का अनुसंधान कर सकता है और नारायण को श्रीविशिष्ट परमेश्वर समझते हुए माधव नाम से उनका आवाहन करता है, वह शुद्ध हो जाता है—पूर्व पाप नष्ट होते हैं, भावी पाप नहीं चिपकते, और वह श्रीमन्नारायण को प्राप्त होता है।
+
+लक्ष्मी में ऐसी महिमा क्यों है? क्योंकि भगवान् के साथ उनकी अन्तरंगता अतुलनीय है। भगवान् जो कुछ करते हैं, उनकी इच्छा का ध्यान रखकर करते हैं। एक परम्परागत श्लोक का भाव है कि भगवान् अपनी प्रिया की मुखाभिव्यक्ति और अभिप्राय के अधीन होकर उसी के अनुरूप आचरण करते हैं। यदि वे जीव के अपराधानुसार उसे दण्ड देने की ओर प्रवृत्त हों, तो वे मध्यस्थ होकर कहती हैं: **“यह क्या? इस संसार में कौन दोषरहित है?”** इस प्रकार वे उन्हें प्रसन्न करती हैं और अपराधी को संरक्षण दिलाती हैं।
+
+**“योग्य निवास”** यह पद सिखाता है कि ऐसा शुद्ध जीव शुद्ध धाम का अधिकारी है। यह केवल लेखक का निजी मत नहीं है; उक्त भाषा यह भी सूचित करती है कि शास्त्र उसका समर्थन करता है।
+
+तो फिर ऐसा शुद्ध आत्मा वर्तमान दुर्दशा तक कैसे पहुँचा? *लीला-विभूति* में रहते समय अचेतन प्रकृति से सम्बन्ध के कारण देहधारण तथा इन्द्रिय-करणों का सम्बन्ध उत्पन्न होता है। भगवान् द्वारा प्रदान की गई सीमित, परतन्त्र स्वतन्त्रता का दुरुपयोग होता है; कर्म-संबन्ध उत्पन्न होते हैं; और जीव अनगिनत जन्मों से गुजरता हुआ पापकर्म की धारा में फँस जाता है। पाशुर में जन्म से साथ चली आती क्रूर कर्म-नदी का उल्लेख इसी को सूचित करता है।
+
+उसे अनन्तकाल तक बहते रहने से क्या रोकता है? आचार्य-प्राप्ति रूप महान् सौभाग्य का उदय। ऐसा आचार्य शास्त्र के सूक्ष्मार्थ का ज्ञाता होना चाहिए। विशेषतः हमारे आचार्यों ने चेतन आत्मा और परमात्मा के बीच शरीर-आत्म-सम्बन्ध के उस सूक्ष्म सिद्धान्त को ग्रहण किया है जिसकी ऐसी गहराई अन्य मतों में नहीं समझी गई। **“सूक्ष्मार्थ सहित जानने वाले”** यह वाक्य हमारे *प्रतितन्त्र* के विशिष्ट सार तथा *अर्थपञ्चक* के सम्पूर्ण तात्पर्य को समझने वाले आचार्यों को भी सूचित करता है।
+
+अतः ऐसे आचार्य का उपदेश ही पुनरुद्धार का मुख्य साधन है; उसकी तुलना में कोई अन्य मार्ग नहीं। उस शिक्षा से हम महान् आचार्य के चरणकमलों की प्राप्ति का मार्ग जानते हैं और उनके द्वारा भगवान् के चरणकमलों तक पहुँचते हैं। **“हम जो कमल-चरणों को धारण करने के योग्य हैं”** यह भी सिखाता है कि अपने वास्तविक स्वरूप से हम उस महान् स्थिति के अधिकारी हैं। उस प्राप्ति का फल वही है जिसे पहले **“कैङ्कर्य-साम्राज्य” (*किङ्करत्वाधिराज्य*)** कहा गया था।
+
+अन्तिम वाक्य, **“वे योग्य हुए हैं”**, यह सिखाता है कि ऐसे महान् आचार्य वास्तव में ऐसे शिष्य के उपदेशक बनने और उस पर यह कृपा बरसाने के सर्वथा अधिकारी हैं।
+
+**अनादि कर्मचक्र और भगवान् की कृपा**
+
+अब ग्रन्थ कुछ और शंकाओं को ग्रहण करता है। सृष्टि में भगवान् किसी वस्तु को पके फल या ईख के समान मधुर और दूसरी को करेला या नीम के समान कड़वा बनाते हैं। कोई राजा जन्म लेता है, कोई दरिद्र; कोई स्वस्थ, कोई रोगी; कोई भाग्यवान्, कोई दुःखी। क्या इससे भगवान् पर पक्षपात और निर्दयता का दोष नहीं आता? फिर, यदि जीव असंख्य जन्मों से भटकता हुआ कर्म से अभिभूत हो चुका है, तो शुभ गति कैसे पाएगा? और यदि उत्तर है कि भगवत्कृपा उसे बचाएगी, तो वही कृपा सबको एक ही समय मोक्ष क्यों नहीं देती?
+
+इन प्रश्नों के उत्तर में निम्न श्लोक दिया जाता है।
+
+> **[भ्रष्ट प्रतिलेख से पुनर्निर्मित अर्थ]:** “इस संसार में प्रत्येक जीव के लिए अनादिकाल से कर्म, अविद्या आदि का आश्चर्यपूर्ण और विविध चक्र बहता आया है। उपयुक्त समयों पर उससे अनेक प्रकार के फल उत्पन्न होते हैं। अन्ततः जब कोई अवकाश प्राप्त होता है, तो आदिगुरु की कृपा उसे पकड़ लेती है; और किसी दिन कोई विरला विवेकी पुरुष मोक्ष-साम्राज्य तक फैली सम्पत्ति का अधिकारी हो सकता है।”
+
+**अर्थ।** **इस लोक में**, अर्थात् *लीला-विभूति* में, **प्रत्येक जीव** के लिए एक **अनादि और आश्चर्यजनक रूप से विविध प्रवाह** है। उसे **कर्म, अविद्या आदि का चक्र** कहा जाता है। **कर्म** दो प्रकार का है—पुण्य और पाप। **अविद्या** ज्ञान-संकोच से उत्पन्न होती है और उसके तीन मुख्य रूप हैं। **“आदि”** शब्द में वासना, सचेत रुचि और *प्रकृति* से सम्बन्ध समाहित हैं। अपने-अपने समय पर ये विविध परिपाक और कर्मफल उत्पन्न करते हैं। कर्म के अनुरूप फल उत्पन्न होता है—यह सिद्धान्त सभी दर्शनों में किसी न किसी रूप में स्वीकार किया गया है।
+
+जब उपयुक्त अवकाश मिलता है, जीव **आदिगुरु की कृपा द्वारा ग्रहण किया जाता है**—वह आदिगुरु स्वयं श्रीमन्नारायण हैं। किसी लघु सुकृत, भगवत्कटाक्ष, सात्त्विकों के संग और सम्भाषण, तथा आचार्य-प्राप्ति जैसे निमित्तों से कोई विरल व्यक्ति **विपश्चित्**, अर्थात् विवेकी और ज्ञानी, बनता है। **“किसी दिन”** का अर्थ है कि समय निश्चित नहीं किया जा सकता; बहुत दीर्घ अवधि के बाद भी यह हो सकता है। ऐसा व्यक्ति उस निधि का स्वामी बनता है जिसका विस्तार मोक्ष-साम्राज्य तक है—जिससे बड़ी कोई सम्पदा नहीं। **अपि**, “यहाँ तक कि,” यह दर्शाता है कि अत्यन्त दुर्लभ यह अवस्था भी दिव्यकृपा से निश्चित रूप से प्राप्त हो सकती है। साधारण सांसारिक ऐश्वर्य तो प्रत्यक्ष रूप से प्राप्त हो सकता है; उससे आगे मोक्षरूप अनुपम धन भी मिल सकता है।
+
+अतः यह श्लोक पूर्वोक्त शिक्षा को संक्षेप में समेटता है। अनादि कर्म, अविद्या और वासनाएँ जीव के उत्कृष्ट स्वरूप को मलिन करती हैं, उसके ज्ञान का संकोच करती हैं और बार-बार उसे स्वर्ग, नरक तथा अन्य अवस्थाओं में ले जाती हैं, जिससे मोक्ष असम्भव प्रतीत होता है। फिर भी किसी समय किसी अल्प सुकृत को निमित्त बनाकर करुणासागर भगवान् उस पर दृष्टिपात करते हैं, सात्त्विक संग और सदाचार्य की प्राप्ति कराते हैं और अन्ततः मोक्ष तक पहुँचाते हैं।
+
+जब तक जीव *लीला-विभूति* में है, पाँच तत्त्व घूमते हुए चक्र के अंगों की तरह उसके साथ बने रहते हैं: (1) *प्रकृति* से सम्बन्ध, (2) कर्म, (3) अविद्या, (4) वासना, और (5) रुचि। इस लोक में प्रकृति-संबन्ध समाप्त नहीं होता। प्रलय में और पुनः सृष्टि में भी अचेतन पदार्थ के साथ सम्बन्ध सूक्ष्म रूप में बना रहता है। जहाँ यह सम्बन्ध है, वहाँ कर्म भी साथ रहता है। इस प्रकार प्रकृति और कर्म बद्धजीव के साथ अनादि सम्बन्ध रखते हैं।
+
+कर्म दो प्रधान प्रकार का है—पुण्य और पाप। दोनों मोक्ष के अवरोध हैं। पाप जीव को बार-बार संसार में फेंकता है। पुण्य स्वर्गादि भोग देता है, किन्तु उसके क्षीण होने पर जीव को फिर मर्त्यलोक लौटना पड़ता है, जैसा शास्त्र कहता है: **“पुण्य क्षीण होने पर वे मर्त्यलोक में प्रवेश करते हैं।”** अतः उस शिक्षा के अनुसार कि पुण्य और पाप दोनों को झाड़कर जीव परमपद प्राप्त करता है, अन्ततः दोनों को *भक्ति* अथवा *प्रपत्ति* के मार्ग से अतिक्रमित करना होता है।
+
+जीव के साथ चलने वाला तीसरा तत्त्व **अविद्या** है। यह चेतना के संकोच से उत्पन्न अज्ञान है। ऐसा अज्ञान कैसे उत्पन्न होता है? अपनी स्वाभाविक करुणा से प्रेरित भगवान् चाहते हैं कि चेतन जीव बेहतर अवस्था को प्राप्त हों। प्रलय में उन्हें भिन्न-भिन्न शरीरों से रहित देखकर वे उन्हें पुनः **शरीर और करणों**—देह, इन्द्रियाँ आदि—का सम्बन्ध प्रदान करते हैं, जिससे वे कर्म कर प्रगति कर सकें। इसके साथ वे उन्हें अपनी सार्वभौमिक सत्ता के अधीन काम करने वाली परतन्त्र स्वतन्त्रता भी देते हैं।
+
+जीव उस परतन्त्र स्वतन्त्रता और अपनी इन्द्रियों का दुरुपयोग करता है। इस दुरुपयोग से उसका ज्ञान संकुचित होता है; शरीरात्म-बुद्धि और स्वतन्त्रता की भ्रान्ति से वह पुनः-पुनः संसार में प्रवेश कर एक के बाद एक जन्म धारण करता है।
+
+इस ज्ञान-संकोच से उत्पन्न अज्ञान तीन प्रकार का है।
+
+1. **अज्ञान** — ज्ञान का अभाव। यह केवल किसी विषय की प्रतीति का न होना है, चाहे वह यथार्थ ज्ञान हो अथवा विपरीत ज्ञान।
+2. **अन्यथाज्ञान** — किसी वास्तविक वस्तु को उसके वास्तविक धर्म से भिन्न धर्मयुक्त जानना। जैसे श्वेत शङ्ख को पीला देखना, वास्तविक जगत् को मिथ्या मानना, अथवा स्वयं को पूर्ण स्वतन्त्र समझना जबकि ऐसा नहीं है।
+3. **विपरीतज्ञान** — एक द्रव्य को दूसरा द्रव्य मान लेना। जैसे रस्सी को साँप समझना, मरीचिका को जल समझना, शरीर को आत्मा समझना, अथवा जीवात्मा को ईश्वर समझना।
+
+कर्म और अज्ञान फिर **वासना** उत्पन्न करते हैं—वह अवशिष्ट संस्कार जो सम्यक् आचरण में बाधा डालता है और व्यक्ति को, बिना स्पष्ट रूप से जाने, फिर अपने अहितकारी कर्मों की ओर खींच लेता है। शास्त्र कहता है कि ज्ञान अज्ञान से ढका हुआ है और जीव उससे मोहित होते हैं।
+
+तो **वासना** और **रुचि** में क्या अन्तर है? जब व्यक्ति बिना विचार के बार-बार हानिकारक कर्म करता है, तब उस पुनरावृत्ति से उत्पन्न अवशिष्ट प्रवृत्ति *वासना* कहलाती है। फिर जो सचेत, विचारपूर्वक उत्पन्न स्वाद उसे पुनः उसी कर्म में लगाता है, वह *रुचि* कहलाता है। इस प्रकार प्रकृति-संबन्ध, कर्म, अज्ञान, वासना और रुचि चक्र के अंगों की तरह परस्पर एक-दूसरे को निरन्तर उत्पन्न और पुष्ट करते रहते हैं। इसलिए **“कर्म, अविद्या आदि का चक्र”** कहा गया है।
+
+इनका प्रवाह अनादि और **विविध** कहा गया है। सामान्य जलधारा ऊपर से नीचे बहती है, किन्तु कर्मधाराएँ आश्चर्यजनक रूप से अनेक दिशाओं में जाती हैं। कुछ जीव को ऊपर उच्च देव-लोकों में ले जाती हैं; कुछ इसी जगत् में पुनर्जन्म कराती हैं; कुछ नीचे नरकादि दुःखमय लोकों में ले जाती हैं। प्रत्येक जीव में ये धाराएँ पृथक्-पृथक् काम करती हैं, इसलिए भिन्न जीवों को भिन्न फल मिलते हैं। **“प्रत्येक व्यक्ति के लिए”** यह पद उस सिद्धान्त का भी खण्डन करता है कि सभी जीव वास्तव में एक ही एकात्मा हैं।
+
+परमेश्वर प्रत्येक जीव के कर्म के ठीक अनुरूप परिस्थितियों की रचना करते हैं। इसलिए उन पर न पक्षपात का दोष आता है, न क्रूरता का। एक धनी और दूसरा निर्धन, एक राजा और दूसरा दरिद्र, एक स्वस्थ और दूसरा रोगी, एक सुखी और दूसरा दुःखी—ये भेद अनादि कर्मभेद के कारण उत्पन्न होते हैं और उनके अनुरूप भिन्न-भिन्न फल अपेक्षित होते हैं। भगवान् उसी के अनुसार सृष्टि की व्यवस्था करते हैं।
+
+चेतन जीव ने जो कर्म किया है, उसका उचित फल उसे भोगना ही होता है। एक कर्मफल के समाप्त होने पर दूसरा फल देना आरम्भ कर सकता है। जो कर्म फल देना प्रारम्भ कर चुका है वह **प्रारब्ध** कहलाता है। उसका फल इसी जन्म में समाप्त हो सकता है या आगे के जन्मों तक चल सकता है। पूर्वकाल से संचित कर्म **सञ्चित** कहलाता है। भविष्यफल के लिए नया अर्जित कर्म **आगामि** कहलाता है। अत्यन्त प्रबल कर्म कभी तत्काल फल दे सकते हैं। अतः ऐसा कोई नियम नहीं कि कर्म समाप्त होते ही उसका प्रत्येक फल उसी क्षण प्रकट हो; विविध फल अपने-अपने उचित समय पर उत्पन्न होते हैं।
+
+एक परम्परागत वचन बताता है कि बार-बार दुष्कर्म करने से पाप की शक्ति और बार-बार सुकर्म करने से पुण्य की शक्ति बढ़ती है। इस प्रकार शुभ और अशुभ कर्म अनेक प्रकार के फल उत्पन्न करते हैं।
+
+फिर भी एक शंका रहती है: यदि पुण्य-पाप का अवरोधक भण्डार इतना प्रबल है, तो जीव परमकल्याण कैसे प्राप्त करेगा? उत्तर यह है कि सभी दर्शन किसी न किसी रूप में कर्म और फल का सम्बन्ध स्वीकार करते हैं। केवल प्रत्यक्ष को प्रमाण मानने वाला चार्वाक भी कम-से-कम तत्काल दिखाई देने वाला कारण-फल सम्बन्ध स्वीकार करने को बाध्य है—जैसे छुरी से अँगुली काटने पर अँगुली घायल होती है। वह मृत्यु के बाद के फल का निषेध कर सकता है, किन्तु कर्म और परिणाम के प्रत्येक सम्बन्ध का निषेध नहीं कर सकता।
+
+अतः किसी समय जीव कोई सुकृत अवश्य कर सकता है। वही कर्म उच्च मार्ग की ओर मुड़ने का निमित्त बन सकता है। यदि इसे सर्वथा अस्वीकार कर दिया जाए, तो विविध दर्शनों में जिस किसी अवस्था को मोक्ष कहा जाता है, उसके लिए कोई सुसंगत साधन-क्रम ही नहीं बचेगा।
+
+उनकी मोक्ष-कल्पनाएँ बहुत भिन्न हैं। जैन मत आत्मा को बाँधने वाले भौतिक आवरण से मुक्त होकर सांसारिक दशा से ऊपर उठने को मोक्ष मानता है। कुछ बौद्ध मत बन्धन को मिथ्याज्ञान और मुक्ति को उस ज्ञान की निवृत्ति अथवा वस्तुओं की शून्यता की अनुभूति से सम्बद्ध करते हैं। नैयायिक मोक्ष को सुख-दुःख की पूर्ण निवृत्ति कहते हैं। पाशुपत अपने आगम में बताए अनुशासन द्वारा पशुपति-साम्य चाहता है। सांख्य के अनुसार प्रकृति से आत्मा का विवेक ही मुक्तिदायक ज्ञान है। भाट्ट और प्राभाकर मीमांसक वैदिक कर्म को *अपूर्व* से जोड़ते हैं, जो अन्ततः उनके अनुसार मुक्ति की अवस्था तक ले जाता है। मायावादी कहता है कि मायया आच्छादित प्रतीत होने वाला बद्ध आत्मा महावाक्यजन्य ज्ञान से उस माया के नष्ट होने पर मुक्त हो जाता है। भास्कर मत माया के स्थान पर वास्तविक उपाधि मानकर ज्ञान से उसके नाश को मोक्ष मानता है। यादवप्रकाश के अनुयायी जीव और परम के भेदबोध के निवृत्त होने को मोक्ष मानते हैं।
+
+अभिप्राय यह नहीं कि ये सब वर्णन समान रूप से सत्य हैं, बल्कि यह कि लगभग प्रत्येक दर्शन “मोक्ष” नामक किसी अवस्था को स्वीकार करता है और इसलिए किसी बन्धित जीव के उस अवस्था तक पहुँचने की प्रक्रिया के लिए स्थान देना पड़ता है।
+
+अब दूसरी आपत्ति आती है। भगवान् स्वयं कहते हैं कि वे **“समस्त भूतों के सुहृद्”** हैं। तो क्या उन्हें भक्त और उदासीन, पुण्यवान् और पापी—सबकी एक साथ रक्षा नहीं करनी चाहिए? जब वे पक्षपातरहित हैं और कहते हैं **“मैं सब भूतों में समान हूँ”**, तो वे प्रतीक्षा क्यों करते हैं?
+
+वे केवल एक छोटे-से अवसर की प्रतीक्षा करते हैं जिसे निमित्त बनाया जा सके। जैसे ही कोई अल्प सुकृत होता है, वे जीव के उद्धार के लिए उत्सुक हो जाते हैं। वे सात्त्विक सम्भाषण, आचार्य-प्राप्ति और सिद्धोपाय का ग्रहण कराते हैं। यही **आदिगुरु की कृपा द्वारा ग्रहण किए जाने का अवकाश** मिलने का अर्थ है। आदिगुरु स्वयं श्रीमन्नारायण हैं और जीव उनके कृपाकटाक्ष का विषय बनता है।
+
+यह कृपा असाधारण है और भगवान् का स्वाभाविक गुण है। इसी के कारण दण्ड के योग्य व्यक्ति भी रक्षित हो सकता है। परम्परा का भाव है कि उन्होंने दण्डयोग्य अपराधी की भी रक्षा की। दया को अपनी सहचारिणी बनाकर मुकुन्द किसी न किसी उपाय से ऐसे जीव को बचाने का प्रयत्न करते हैं। यदि दया न हो, तो भगवान् के अन्य कल्याणगुण बद्धजीव के सम्बन्ध में व्यवहारतः निष्फल हो जाएँ; दया ही उन गुणों को उद्धारकारी कार्य में प्रवृत्त करती है।
+
+करुणानिधि भगवान् सर्वप्रथम जीव पर जन्म के समय दृष्टि डालते हैं। इसलिए कहा गया है: **“जिस पुरुष को जन्म के समय मधुसूदन देखते हैं...”** उस कटाक्ष से *सत्त्व* की वृद्धि होती है; उससे सात्त्विकों से सम्भाषण; उससे सदाचार्य की प्राप्ति। सदाचार्य मिलने पर जीव उपदेश द्वारा शास्त्राधारित ज्ञान प्राप्त करता है और **विपश्चित्**, अर्थात् यथार्थ विवेकी, बनता है।
+
+शरीरात्म-बुद्धि और आत्मस्वातन्त्र्य जैसी भ्रान्तियों से मुक्त होकर वह विवेकी पुरुष भगवान्-प्राप्ति का उपाय समझता और उसका अनुष्ठान करता है। फिर वह दिव्य कैङ्कर्य-साम्राज्य—अपनी वास्तविक सम्पदा—को प्राप्त करता है और निरतिशय आनन्द का भागी बनता है। इसी कारण श्लोक **“मोक्ष और उसके साम्राज्य तक फैली निधि”** की बात करता है।
+
+“तक” शब्द यह सूचित करता है कि इहलौकिक वस्तुओं से लेकर मोक्ष-संपत्ति तक सभी प्रकार की समृद्धि प्राप्त हो सकती है; **अपि**, “यहाँ तक कि,” इस बात पर बल देता है कि मोक्ष अत्यन्त दुर्लभ होते हुए भी करुणासागर की कृपा से ही प्राप्त होता है। उसकी सम्भावना में कोई संदेह नहीं।
+
+किन्तु यह अनुपम भाग्य सबको नहीं मिलता। कहीं-कहीं कोई विरल व्यक्ति ही अपेक्षित ढंग से अभिमुख होकर दिव्यकृपा का पात्र बनता है। इसीलिए श्लोक **“कोई एक” (*कश्चित्*)** कहता है। गीता भी कहती है:
+
+> *manuṣyāṇāṃ sahasreṣu kaścid yatati siddhaye |*  
+> *yatatām api siddhānāṃ kaścin māṃ vetti tattvataḥ ||*
+>
+> “सहस्रों मनुष्यों में कोई विरल व्यक्ति सिद्धि के लिए प्रयत्न करता है; और प्रयत्नशील सिद्ध पुरुषों में कोई विरल व्यक्ति मुझे तत्त्वतः जानता है।”
+
+*कश्चित्* यह भी सूचित कर सकता है कि भगवान्-प्राप्ति की योग्यता किसी एक सामाजिक वर्ग तक सीमित नहीं है; सभी में योग्य साधक उत्पन्न हो सकता है। **“किसी समय” (*कदाचित्*)** यह बताता है कि प्राप्ति बहुत दीर्घकाल के बाद हो सकती है—जैसे गीता का **“बहूनां जन्मनामन्ते”**—और उसका निश्चित क्षण पूर्व से निर्धारित नहीं किया जा सकता।
+
+इस श्लोक में अर्थ की अनेक परतें हैं, इसलिए टीका ने इसका दीर्घ विवेचन किया है। उसका मूल तात्पर्य सरल है। जीव कर्म, अविद्या आदि के घूमते चक्र में फँसकर अनेक लोकों में सुख, दुःख और जन्म को बार-बार भोगता है। फिर भी, क्योंकि सभी मानते हैं कि कर्म अनुरूप फल दे सकता है, किसी समय कोई लघु सुकृत उत्पन्न हो सकता है। उस सुकृत को निमित्त बनाकर निष्पक्ष भगवान् जन्मसमय में जीव पर दिव्यकटाक्ष करते हैं, शुद्ध जनों का संग और सम्भाषण कराते हैं, उसे गुरुचरण तक लाते हैं, ज्ञान और सिद्धोपाय का ग्रहण कराते हैं और अन्त में मोक्ष-संपत्ति प्रदान करते हैं।
+
+**श्रीमते निगमान्तमहादेशिकाय नमः।**
+
+इस प्रकार तिरुनारायणपुरम् विजय राघव शर्मा द्वारा रचित **हृदयान्वेषिणी** नामक कन्नड़ व्याख्या का प्रथम अधिकार, **उपोद्घाताधिकार**, समाप्त होता है।
+
+---
+</details>
+
+</details>

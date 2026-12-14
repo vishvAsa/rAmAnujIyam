@@ -275,4 +275,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ninRurugiginREnE … nenjidar thIrpAr ini Ar* – Separation from distinguished emperumAn, having melted, the entity (suffering in separation) will neither be finished nor be able to sustain itself. The desire to see the beloved person who is separated, once more, will not let the person in separation die, and since the beloved person is not seen at once, that loss will not let the person live.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வெஞ்சுடரில் தானடுமால் வீங்கிருளின் நுண்துளியாய், அஞ்சுடர வெய்யோன் அணிநெடுந்தேர் தோன்றாதால், செஞ்சுடர்த் தாமரைக்கண் செல்வனும் வாரானால், நெஞ்சிடர் தீர்ப்பாரினி யார்? நின்றுருகுகின்றேனே. Verse. It scorches [me] worse than fierce fire-rays — [this night] of a fine mist of swelling darkness. The beautiful, tall chariot of the fair-rayed hot one (the sun) appears not. The Lord (celvaṉ) of the red-radiant lotus-eyes comes not. Who now shall cure the heart's affliction? Standing [here], I melt [away]! Commentary. (வெஞ்சுடரில்) It scorches [me] worse than fierce fire-rays — [this night] of a fine mist of swelling darkness. The beautiful, tall chariot of the fair-rayed hot one (the sun) does not appear. The Lord of the red-radiant lotus-eyes does not come. Who now shall cure the heart's affliction? Not being granted to perish, I stand [here] the whole span of time (kāla-tattva) and melt [away] — so she says.
+</details>
 </details>

@@ -366,4 +366,32 @@ Seventh pAsuram. AzhwAr explains the temporary nature of food, beverages and sim
 धनवंतुलु तम स्वभावानिकि सरितूगे रुचिकरमैन, प्रपंच प्रख्यातिगांचिन आरु रकाल रुचुलु उन्न आहारान्नि तिन्न तरुवात, आनंदंगा तृप्तिपडिन तरुवात कूडा, वड्डिंचे युवतुलनु, मॊहमाटंतो कादनलेक, अति कष्टंतो वॆळ्ळि मळ्ळी आरगिस्तारु; कानी तम संपदनु कोल्पोयिन तरुवात, वारु “माकु भोजनमु पॆट्टंडि” अनि अडुगुतू आ युवतुल दग्गरके वॆळ्लि वाळ्ळ द्वारालनु तट्टुतारु; अंदुकनि, दिव्य तेजोमय स्वरूपुडु, अति सुंदरुडैन सर्वेश्वरुनि गुणालनु आनंदिंचंडि, तिरु तुलसितो अलंकरिंचबडिन किरीटान्नि धरिंचिन आ स्वामि अनंतमैन आनंदान्नि कलिगिंचेवाडु, सर्वकारकुडु कूडा.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆமின் சுவையவை ஆறோடடிசிலுண் டார்ந்தபின், தூமென் மொழிமட வாரிரக்கப் பின்னும் துற்றுவார், ஈமின் எமக்கொரு துற் றென்றிடறுவ ராதலின், கோமின் துழாய்முடி ஆதியஞ்சோதி குணங்களே. Verse. Having eaten and been sated with rice[-feasts] of the six [savoury] flavours, then, when women of pure, soft speech beg them, they will stuff themselves yet again — yet those same men, [fallen,] will [one day] stumble about [begging], “Give me one morsel!” Therefore, gather up [take for yourselves] the qualities of the primal beautiful Radiance (ādi-jyoti) of the tuḷasī-crown! Commentary. (ஆமின் சுவை) The relishes of the objects of food, drink, and the like (anna-pānādi-viṣaya-rasa) too are utterly impermanent (atyantam asthira) and utterly base (atikṣudra). Therefore, gather up [take for yourselves] the qualities (guṇa) of the primal beautiful Radiance of the tuḷasī-crown — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஆமின்சுவையவை யாறோடடிசிலுண்டார்ந்தபின்
+தூமென்மொழிமடவார் இரக்கப்பின்னுந்துற்றுவார்
+ஈமினெமக்கொருதுற்றென்று இடறுவராதலின்
+கோமின்துழாய்முடி யாதியஞ்சோதிகுணங்களே.
+
+**IAST transliteration**
+
+āmiṉcuvaiyavai yāṟōṭaṭiciluṇṭārntapiṉ
+tūmeṉmoḻimaṭavār irakkappiṉṉuntuṟṟuvār
+īmiṉemakkorutuṟṟeṉṟu iṭaṟuvarātaliṉ
+kōmiṉtuḻāymuṭi yātiyañcōtikuṇaṅkaḷē.
+
+**Verse translation:** Having eaten their fill of rice prepared with the six flavors, they ate again when sweet-speaking women pleaded; afterward they stumble from door to door, saying, “Give us just one morsel!” Therefore celebrate the auspicious qualities of the Primal Radiance whose crown bears fragrant tulasī!
+
+**Commentary — introductory note:** The pleasures of food, drink, and similar enjoyments are transient.
+
+**Commentary — detailed explanation:** Some people eat respectfully served rice made delicious with all six flavors until they are replete. When women whose gentle words are impossible to resist invite them, they cannot refuse and eat still more. Yet later these same people come to the door of those women and go about stumbling and pleading, “All of you together, please give me a single mouthful.” Because the pleasures of sense objects are impermanent, contemplate the auspicious qualities of him who is the cause of the world, who possesses boundless beauty and is adorned with sacred tulasī.
+</details>
 </details>

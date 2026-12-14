@@ -290,4 +290,24 @@ Another explanation:
 - *Odham pOl kiLar vEdha nIranE* – While speaking about his glories such as these, one should depend on vEdham which speaks about his nIrmai (Arjavam) just like a fierce ocean with rising tides \[i.e., vEdham establishing the glories most clearly and loudly\]. nIrmai – Arjavam – honesty/sincerity.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The Lord, whose foot laid claim to the earth, my Master —
+
+He whom the Vedas [proclaim], surging up like the ocean-tide. (Nādhan) When one comes to speak of this boundless fond infatuation with His devotees (āśrita-vyāmoha) of Him who, for my sake, performed countless divine descents — must not the Vedas themselves, whose office it is to speak of Him, speak surging up as the ocean-flood surges? he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+My Master is the Lord whose feet took possession of the world. His nature is disclosed by the Vedas, swelling and surging like the ocean.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the tenth verse he says that the Lord's nature is knowable through the Veda alone (*vedaika-samadhigamya*).
+
+**Vyākhyāna:** “The Lord ...”: Though Master of all, He took me into His service by showing the form of Trivikrama. “Surging like the ocean ...”: His nature is expounded by the Vedas, which swell like waves when contemplating His auspicious attributes.
+</details>
 </details>

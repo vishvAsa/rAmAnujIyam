@@ -236,4 +236,11 @@ When asked “While the result is guaranteed, why the anxiety?” AzhwAr says,
 - *madappinnai maNALA* – Oh beloved consort of nappinnaip pirAtti who not only has phyiscal beauty but also internal qualities which will immerse you in her! Just as a son who went to a different town, while returning to the home town, as the home town gets closer, will think about the mother, AzhwAr too thinks about the pirAttis individually and together, as the prApya dhESam (the apt destination) gets closer.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நாளேலறியேன் எனக்குள்ளன நானும் மீளாவடிமைப் பணி செய்யப் புகுந்தேன் நீளார் மலர்ச் சோலைகள் சூழ் திருநாவாய் வாளேய் தடங்கண் மடப்பின்னை மணாளா! Verse. The day I know not; [but,] with all that is mine, I too have entered upon doing the service of never-returning servitude (mīḷā aṭimai). O bridegroom of gentle Piṉṉai [Nīḷā] of broad eyes [bright] as a sword — [O Lord] of Tirunāvāy, girt by tall, flower-filled groves! Commentary. (நாளேலறியேன்) I have entered upon doing the service of never-returning servitude to you — [you] who are enjoyed
+
+(bhogya) by Nappiṉṉai Pirāṭṭi, endowed with qualities of boundless beauty (niravadhika-saundarya-guṇa-viśiṣṭa). The day of [my actual] doing service — I do not know [when it is] — so he says.
+</details>
 </details>

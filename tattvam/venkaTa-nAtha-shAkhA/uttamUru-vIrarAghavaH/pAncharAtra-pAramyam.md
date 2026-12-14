@@ -308,6 +308,11 @@ French Institute
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**उपोद्घातः — Introduction** May Vaikuṇṭhanātha, extending his left foot, which destroys the sins of those who seek refuge in him, bending his right foot and resting the corresponding arm upon his knee, placing his other arm upon the coils of the serpent, and bearing in his two rear hands the conch and discus that subdue adversaries, adorned with the Goddess and ornaments, bring welfare to the worlds.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -341,6 +346,11 @@ Opening Verses The opening invocatory verse reads: Exposition of the Supreme Ved
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Salutations to you, Narasiṃha, the glorious Lord of Elephant Hill, whose broad chest bears the musk mark from the breast of Śrī Lakṣmī.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -371,6 +381,11 @@ who, having created the Creator, taught him the whole body of the Vedas, and him
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Those devoted to the service of the divine Sanskrit language are well aware of the considerable efforts of the Government of India to foster Sanskrit by publishing valuable unpublished treatises. In keeping with this undertaking, the authorities of the Central Sanskrit Vidyapeetha at Tirupati are publishing the excellent treatise entitled *Śrīpañcarātrapāramyam*, one of the 108 works composed by the venerable Uttamūr Vīrarāghavācārya, who had mastered the principles of all the śāstras. We are exceedingly pleased to offer it to those desirous of knowing the principles of the Āgamas.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -400,6 +415,11 @@ who directly spoke the essence of that Veda through the Pāñcarātra, delightin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The learning, eminence in scholarship, clear and capable understanding, and incomparable skill of the renowned Vīrarāghavācārya are no secret to those who examine his writings.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -430,6 +450,11 @@ whose glory was firmly established by the illustrious Yāmuna the yogin, by Lak�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Every branch of Sanskrit literature fell within this great scholar's field of investigation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -460,6 +485,11 @@ by the teachers of Vedānta, and the rest._<sup>[3]</sup> 1 Our present concern 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+He composed many works on Nyāya, Mīmāṃsā, Vedānta, and other disciplines. Among them, the present treatise on Pañcarātra, which elaborates the meaning of the Vedas, is especially deserving of regard.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -489,6 +519,11 @@ by the teachers of Vedānta, and the rest._<sup>[3]</sup> 1 Our present concern 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Although its main purpose is to clarify the true nature of subjects concealed within the Pañcarātra, it also examines, where relevant, the doctrines of other systems of philosophy. For the convenience of discerning students, the subjects treated in this work are collected
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -519,6 +554,11 @@ in the Tretā by offering sacrifices, in the Dvāpara by ritual worship
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and set out below.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -551,6 +591,11 @@ in the Tretā by offering sacrifices, in the Dvāpara by ritual worship
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Authority of the Pañcarātra** It is well known among the learned that the Pañcarātra proceeded from the lotus-mouth of the supremely compassionate Lord himself and is therefore supremely authoritative. Its principal subject is a detailed account of the worship and related observances of Śrīman Nārāyaṇa, Lord of Śrī, preceded by the description of his extraordinary greatness. The procedures for establishing images and the methods of worshipping them, which are not learnt from the Dharmaśāstras, the epics, or the Purāṇas, are expounded properly and fully in the Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -580,6 +625,11 @@ The worship of images of the gods in those images is well-known in dharmaśāstr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Kumārila Bhaṭṭa, the foremost among those Mīmāṃsakas who do not admit that deities such as Agni possess bodies, lists the Pañcarātra among unauthoritative Smṛtis while considering Smṛtis contrary to Śruti. Indeed, how could Kumārila, who even denies the distinctive bodily forms of Agni and other deities proclaimed in the Śrutis, accept the image-forms taught by the Pañcarātra? But those versed in the end of the Veda, who recognize that the forms and bodies of the gods are accepted in the *Devatādhikaraṇa* of the Brahmamīmāṃsā, do not accept Kumārila's position.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -609,6 +659,11 @@ The Inadmissibility of the Modern Mīmāṃsaka's Claim When Kumārila, in his P
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Those who understand the *Pañcarātrādhikaraṇa* know plainly that Śrī Śaṅkara Bhagavatpāda did not reject the Pañcarātra in its entirety in his commentary on the Sūtras.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -638,6 +693,11 @@ His innermost intention, however, is known only to himself.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+He shows great regard for its principal teaching of reality and for its procedures of worship of Vāsudeva, such as *abhigamana*, *upādāna*, and *ijyā*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -667,6 +727,11 @@ Vyāsa and Others' Acceptance of Deity Forms Given this situation,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pañcarātra follows the Vedas in many of its doctrines; accordingly, Śaṅkara's intention cannot be seen as rejecting it outright.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -696,6 +761,11 @@ without first understanding his position,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+He accepts its lack of authority where it teaches the birth of the individual soul, contrary to Śruti, but its authority in other matters.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -726,6 +796,11 @@ those who, based on his superficial assertions,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The author of the *Bhāmatī* has the same intention.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -756,6 +831,11 @@ argue for the invalidity of the Pāñcarātra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The author of the *Kalpataru*, however, holds that the offending passages should be understood figuratively, rather than declared unauthoritative. Thus neither Śaṅkara's commentary nor the *Bhāmatī* and *Kalpataru* endorses the blanket invalidity of the Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -785,6 +865,11 @@ argue for the invalidity of the Pāñcarātra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The reasoning of Śaṅkarācārya, who carefully points out the suspicion of Vedic contradiction, may be summarized thus. Śruti teaches the eternality of the soul through the statement: “It is never born and never dies.” Similarly, the Sūtras deny the soul's origination: “Not the self, because of Scripture; and because its eternality is known from them.” The Pañcarātra, on the other hand, teaches that Saṅkarṣaṇa, identified with the individual soul, is born from the Supreme Self called Vāsudeva, and is therefore contrary to Śruti.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -814,6 +899,11 @@ argue for the invalidity of the Pāñcarātra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If Saṅkarṣaṇa, the soul, were indeed produced from Brahman called Vāsudeva, the consequences would be that the soul is an effect, is impermanent, dissolves back into its cause, Brahman, and is ineligible for liberation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -843,6 +933,11 @@ who in the Brahmasūtras establishes the embodied form of deities. Therefore, to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Further, the Pañcarātra doctrine that Pradyumna, the mind, arises from the soul called Saṅkarṣaṇa contradicts ordinary experience, since nowhere do we see an instrument arise from its agent. If, to avoid these objections, Saṅkarṣaṇa and the others are taken not as the individual soul and
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -872,6 +967,11 @@ This is why Udayana says in the Nyāyakusumāñjali: 'The Mīmāṃsaka is to be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+so forth but solely as forms of the Lord, the contradiction of Śruti concerning the soul's birth and the contradiction of experience concerning the production of an agent's instrument disappear. Yet there would then be four Lords, Vāsudeva and the others, leading to a plurality of supreme deities and contradicting the Pañcarātra's own teaching that Lord Vāsudeva alone is the ultimate reality.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -901,6 +1001,11 @@ This is why Udayana says in the Nyāyakusumāñjali: 'The Mīmāṃsaka is to be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Moreover, the Pañcarātra says: “Having failed to obtain the highest good in the four Vedas, Śāṇḍilya studied this śāstra.” This appears to disparage the Vedas.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -930,6 +1035,11 @@ Furthermore, if the Mīmāṃsaka wishes to show the invalidity of the Pāśupat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+These are the two or three objections advanced by Śaṅkarācārya.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -959,6 +1069,11 @@ No Mīmāṃsaka, in any text or in any part thereof, has ever demonstrated a co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Yāmunācārya refutes these criticisms of Śaṅkara. His intention is as follows.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -988,6 +1103,11 @@ But of what use, it may be asked, is all this scrutiny of the words of the comme
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Words such as “soul” in the passage that appears to speak of the soul's origin do not designate the soul alone. They designate the Lord, who has a distinctive divine form and presides over the soul. The passage means only that the Lord manifests himself in the four *vyūha* forms called Vāsudeva, Saṅkarṣaṇa, Pradyumna, and Aniruddha; it does not mean that individual souls originate. Consequently there is no occasion for the consequences of being an effect, impermanence, dissolution into the cause, or exclusion from liberation. The objection that an agent cannot produce its own instrument applies equally to the doctrine of Śruti. For Scripture teaches that from Brahman, who rests in his own greatness without the whole collection of instruments, arise all the instruments, beginning with breath and mind: “From him arise the vital breath, mind, and all the sense-organs.” Thus, if the objection that an instrument cannot arise from an agent invalidated the Pañcarātra, the same objection would wrongly render Śruti unauthoritative. Nor can the charge of a plurality of Lords stand when Saṅkarṣaṇa and the others are recognized as the deities presiding over the soul and related principles. The Pañcarātra declares that Vāsudeva alone is the supreme reality; Saṅkarṣaṇa and the others are counted as different forms assumed by that same Vāsudeva in his sport. There is
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1017,6 +1137,11 @@ and the Pāñcarātra to be invalid in the second section of the second pāda [o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+therefore no room for polytheism or any supposed invalidity based on it. Nor is the charge that the Pañcarātra lacks authority because it disparages the Vedas sound. By the interpretive principle *na nindā* (“this is not censure”), the purpose of the passage is not to criticize the Vedas but to praise the Pañcarātra under discussion.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1047,6 +1172,11 @@ One cannot determine by reasoning alone whether observances produce or fail to p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+After thus refuting,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1077,6 +1207,11 @@ Furthermore, in that part he does not say that the procedures set forth by those
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+with reasons, the invalidity imputed by Śaṅkarācārya, Yāmunācārya establishes that the Pañcarātra is supremely authoritative. Śrī Rāmānujācārya repeats Yāmunācārya's position in the *Śrībhāṣya*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1106,6 +1241,11 @@ Furthermore, in that part he does not say that the procedures set forth by those
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Since the Pañcarātra says that Nārāyaṇa alone is both the efficient and material cause of the universe, it is not unauthoritative in its teaching of reality.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1135,6 +1275,11 @@ As in the Buddhist and other systems, the conflict that lies in the Pāśupata b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Śaṅkarācārya further establishes its authority with respect to practice. Although Smṛtis can differ among themselves in matters of procedure, and although the Pañcarātra's fivefold daily observances beginning with *abhigamana* differ from those of other Smṛtis, they are not contrary to the Veda and therefore are to be accepted like other Smṛtis.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1164,6 +1309,11 @@ but then, in the Pāñcarātra-adhikaraṇa, recognizing its distinctiveness fro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Śaṅkara himself began his discussion by showing how closely the Pañcarātra agrees with Śruti on many matters. His intention is thus that it should not be condemned like the Pāśupata system.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1193,6 +1343,11 @@ while displaying its invincibility on metaphysical issues to his own satisfactio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The authority and superiority of the Pañcarātra were much praised by Bādarāyaṇa, the author of the Sūtras, in the Mahābhārata.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1222,6 +1377,11 @@ And although the Lord’s worship through the fivefold-daily procedure of “app
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+There it is greatly commended as highly authoritative, not contrary to the Veda, the source of Smṛtis such as Manu's, equal to the Upaniṣads, studied by eminent seers, and practiced by outstanding Bhāgavatas such as Uparicara Vasu.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1251,6 +1411,11 @@ Even though the Pañcarātra's fivefold daily liturgical procedure (abhigamana a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+How, then, could the author of the Mahābhārata, having proclaimed its authority there, deny it in the *Śārīraka Sūtras*?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1280,6 +1445,11 @@ Hence, if some Mīmāṃsaka were to strive to establish invalidity in the ritua
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Sūtrakāra too must have accepted the Pañcarātra's authority.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1309,6 +1479,11 @@ This is clear from Śaṅkara’s own _Bhāṣya_ . In what respect, then, might
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Vedānta Deśika's words in the *Śrīpañcarātrarakṣā* support this: “Vyāsa and others, who directly realized the true nature of all the meanings of the Vedas, established in works such as the Mahābhārata the universal authority of the Lord's śāstra.” **The Pañcarātra's basis in Śruti** The Pañcarātra Saṃhitās state
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1342,6 +1517,11 @@ The Method of Śaṅkara's Description of Invalidity Then in which domain is the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+that this śāstra is rooted in Śruti, as in: “This śāstra has Śruti as its basis and is authoritative like the Kalpasūtras.” They likewise declare that the Pañcarātra amplifies the meaning of the Vedas:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1373,6 +1553,11 @@ The Method of Śaṅkara's Description of Invalidity Then in which domain is the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“I shall teach the auspicious nectar called Pañcarātra, the entire essence of the meaning of the Vedas and dear to me. Listen.” In the *Nyāyapariśuddhi*, Vedānta Deśika holds that the assertion “rooted in Śruti” may mean either that the Pañcarātra is based on the Upaniṣads or that it is based on the Ekāyana Śruti. The Saṃhitās identify as its source the Ekāyana Śruti, the original Veda which existed before the division into Ṛg and the other Vedas.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1402,6 +1587,11 @@ Other texts such as the Bhāgavata-dharmaśāstra, Vaikhanasa, and Viṣṇudhar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+They explain that *mūlaveda* means the Veda of Vāsudeva, the root and source of the world, and *Ekāyana* signifies the one path to liberation. “Revered sir, I have studied the Ṛgveda, the Yajurveda, the Sāmaveda, the Atharvaveda as the fourth, and history and Purāṇa as the fifth Veda,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1431,6 +1621,11 @@ The Extreme Favorableness of the Śaṅkara Commentary Thus, in Śaṅkara's vie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+the Veda of the Vedas, the ancestral lore, calculation, divination, knowledge of treasures, dialectic, Ekāyana ...” Śaṅkara explains “Ekāyana” here as a science of conduct.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1460,6 +1655,11 @@ Therefore, the birth of the soul as described therein is to be understood as sec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Sudarśanācārya objects that this interpretation contradicts the established usage of the name. The *Śrutaprakāśikā* argues that the separate mention of Ekāyana alongside the Ṛgveda and others indicates its eminence, according to the analogy of “a Brahmin and a renunciant.” Sudarśanācārya offers this reasoning for its Vedic status:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1489,6 +1689,11 @@ those statements are not erroneous according to the prior-view argument.'51 Sinc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The words of Śruti themselves are elaborated in the epics and Purāṇas. It cannot be denied that the passages of the Ekāyana branch elaborated in the epics and Purāṇas belong to Śruti.” Yāmunācārya states in the *Āgamaprāmāṇya*
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1519,6 +1724,11 @@ it is to be regarded as authoritative through its Vedic basis. As for the Pañca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+that the uncreated character of the Ekāyana Veda was established in the *Kāśmīrāgamaprāmāṇya*. In his *Spandapradīpikā*, Utpalācārya quotes the following Pañcarātra Śruti: “As one ascends a mansion by a staircase or crosses a river on a boat, so the Lord, the teacher, is to be known through śāstra.” He also cites a Pañcarātra Upaniṣad:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1550,6 +1760,11 @@ For the opponent ( _pūrvapakṣin_ ), taking that [literal] meaning, strives by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The knower
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1580,6 +1795,11 @@ The Meaning of the Kalpataru's Statement The meaning of the Kalpataru's statemen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and the knowable, the speaker and what is spoken, the enjoyer and what is enjoyed.” Investigators take these passages cited by Utpalācārya as referring to the Veda called Ekāyana. Neither passage can now be found in the extant Saṃhitās such as the Jayākhya. Modern scholars accordingly consider it possible that even in the tenth century CE, when Utpalācārya lived, the Pañcarātra Āgama circulated as Śruti, and that this was the same teaching which earlier authorities called Ekāyana.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1611,6 +1831,11 @@ and since to accept that meaning would entail the fault of ascribing _error_ to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Explanations of the term “Pañcarātra”** Several explanations are found for the name Pañcarātra, also known as Bhāgavata, Sāttvata, Ekāyana, and Bhagavacchāstra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1640,6 +1865,11 @@ In the case of the Sāṃkhya and others, the refutation lies in their non-confl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Nārada Pañcarātra explains it as “the śāstra containing five kinds of *rātra*, that is, knowledge.” The Mahābhārata says that the four systems called Veda, Āraṇyaka, Sāṅkhya, and Yoga function as mutually supporting constituents within this śāstra, and that its collection of five kinds of knowledge gives it the name Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1669,6 +1899,11 @@ The Kalpataru author, however, takes the position that since that meaning of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pauṣkara Saṃhitā calls it the system in which the five śāstras Veda,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1698,6 +1933,11 @@ accepting it would entail the fault of the Omniscient Lord being deluded
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Vedānta, Purāṇa, Sāṅkhya, and Yoga are contained.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1727,6 +1967,11 @@ This is the great difference. And the intention of the _Kalpataru_ , which descr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pādma, Aniruddha, and Viśvāmitra Saṃhitās say it contains five other systems, Sāṅkhya, Yoga, Vaiśeṣika, Nyāya, and Mīmāṃsā.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1756,6 +2001,11 @@ Furthermore, the manner of reasoning by which the [Śaṅkara] _Bhāṣya_ sets 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Śrīpraśna Saṃhitā interprets *rātri* as ignorance and *pañca* as its destruction, so that Pañcarātra is the śāstra that destroys ignorance.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1785,6 +2035,11 @@ This is the Kalpataru's intent as clearly explained in the Parimala.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Mārkaṇḍeya Saṃhitā calls it the scripture of one and a half crores of verses learned by Brahmā from Keśava over five nights. The Īśvara Saṃhitā says it was taught by the Lord of the universe in five days and nights to five eminent sages
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1814,6 +2069,11 @@ It was precisely with this intent in mind that the Blessed Yāmunācārya, in hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—Śāṇḍilya, Aupagāyana, Mauñjyāyana, Kauśika, and Bhāradvāja —regarded as portions of the Lord's five weapons. The Viśvāmitra Saṃhitā gives another derivation: the senses and their objects, the elements and their properties, are designated by *pañca*; the verbal root *rā* means “to take”; humans are “takers” of these five sets, and the scripture protecting them is called Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1843,6 +2103,11 @@ anticipating how the conflict [with the Vedas] described in the bhāṣya regard
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+On examining these opinions, one must conclude that, with the passage of time and the interruption of the Pañcarātra tradition, able-minded authors may have set forth different etymologies of the name in the Saṃhitās. **The fourfold division of the Pañcarātra** The Pañcarātra, concerned with instructing persons who have understood the truth to worship the Lord alone, is fourfold: *Āgamasiddhānta*, *Mantrasiddhānta*, *Tantrasiddhānta*, and *Tantrāntarasiddhānta*. These divisions are known both as *siddhāntas* and by the designation *Pañcarātra*. The Pādma Saṃhitā explains that the name “siddhānta” is used because, after becoming accomplished in systems such as Mīmāṃsā, wise people finally resort to Pañcarātra. Those who study the definitions of these four divisions see clearly that Pañcarātra is the śāstra teaching the worship of Vāsudeva, Saṅkarṣaṇa, Pradyumna, and Aniruddha, collectively or separately, or of the other manifestations beginning with Keśava, either accompanied by Śrī and the other divine consorts or without them. **Pañcarātra texts** There are numerous texts within Pañcarātra's four siddhāntas.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1872,6 +2137,11 @@ taking the form of a postulation of quality and quality-possessor: for it says b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In his English study *Introduction to the Pāñcarātra and Ahirbudhnya Saṃhitā*, Schrader lists 210 Pañcarātra Saṃhitās. V. Krishnamacharya, in his introduction to the *Lakṣmītantra*, mentions 225 texts. Dr. U. Śaṅkara Bhaṭṭa, while observing that determining the number is difficult, enumerates 248 Saṃhitās in his research work *A Comparative Study of the Viśvāmitra Saṃhitā*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1903,6 +2173,11 @@ taking the form of a postulation of quality and quality-possessor: for it says b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Yet only a few among these many Saṃhitās have been printed; many remain on palm leaves or in handwritten manuscripts. Daniel Smith lists the following Pañcarātra Saṃhitās printed up to his time: Agastya Saṃhitā; Aniruddha Saṃhitā; Ahirbudhnya Saṃhitā; Īśvara Saṃhitā; Kapiñjala Saṃhitā; Kāśyapa Saṃhitā; Jayākhya Saṃhitā; Jñānāmṛtasāra Saṃhitā; Nāradīya Saṃhitā; Parama Saṃhitā; Paramapuruṣa Saṃhitā; Parāśara Saṃhitā; Pādma Saṃhitā; Pārameśvara Saṃhitā;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1933,6 +2208,11 @@ Moreover, it was demonstrated in the Āgamaprāmāṇya itself that it is possib
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Puruṣottama Saṃhitā; Pauṣkara Saṃhitā; Bṛhadbrahma Saṃhitā; Bhāradvāja Saṃhitā; Mārkaṇḍeya Saṃhitā; Lakṣmītantra; Viśvāmitra Saṃhitā; Viṣṇutilaka Saṃhitā; Viṣṇu Saṃhitā; Viṣvaksena Saṃhitā; Śāṇḍilya Saṃhitā; Śeṣa Saṃhitā; Śrīpraśna Saṃhitā; Sanatkumāra Saṃhitā; Sāttvata Saṃhitā; and Hayaśīrṣa Saṃhitā. Of the foregoing, thirteen Saṃhitās, distinguished by bold type in the original printed list, had been critically edited and published.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1965,6 +2245,11 @@ unwarranted; for whiteness, being non-different from the white [pot] and non-dif
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Dr. Rao Prasad Chaudhary additionally published a critical edition of the *Bhārgavatantra*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -1994,6 +2279,11 @@ unwarranted; for whiteness, being non-different from the white [pot] and non-dif
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The remaining printed Saṃhitās still need editions prepared according to scholarly critical methods. Publishing the Pañcarātra Saṃhitās would help people of our time better understand the religious convictions of ancient Indians. **Divisions within Pañcarātra Saṃhitās** The subjects within the Pañcarātra Saṃhitās are divided into four: *Jñānapāda*, *Yogapāda*, *Kriyāpāda*, and *Caryāpāda*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2023,6 +2313,11 @@ A causal relation [between two things] is possible only when there is some speci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Jñānapāda discusses the nature of the Supreme Brahman, the individual soul, the creation of the universe and other topics, including liberation. The Yogapāda considers the limbs of yoga, such as restraint and observances.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2052,6 +2347,11 @@ Moreover, since all of creation from Brahmā down to a blade of grass belongs to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Kriyāpāda describes the construction of shrines, the fashioning of divine images, and the methods of consecration. The Caryāpāda explains worship of the Lord, festivals, maṇḍala rites, bathing ceremonies, expiations, and related practices. **The Jñānapāda of the Pañcarātra** The Pañcarātra Āgama describes the Supreme Brahman in both *nirguṇa* and *saguṇa* terms.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2081,6 +2381,11 @@ And no theistic non-dualist would dare say that even those avatāras are not acc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+He is called beginningless, middleless and endless, free from increase and decrease, unfailing, incomparable, light, eternally content, imperishable, formless, and of the nature of being, consciousness and bliss
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2110,6 +2415,11 @@ If it is said that avatārahood is due to the assumption of a peculiar physical 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—these are descriptions in the nirguṇa mode.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2139,6 +2449,11 @@ O Breath, are Indra by your radiance; you are Rudra the protector; you range in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+He is also likened to pure crystal, all-pervading, identified with Oṃ, an object of meditation, radiant, named Vāsudeva, two-armed, one-faced, and of a form assumed through divine māyā —these express the saguṇa mode.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2197,6 +2512,11 @@ Moreover, in the Pāñcarātra texts, the difference among Saṃkarṣaṇa and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pādma Saṃhitā states:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2256,6 +2576,11 @@ Seeing this, the logicians and the dualists, when they behold such nondualistic 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Without beginning,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2288,6 +2613,11 @@ Seeing this, the logicians and the dualists, when they behold such nondualistic 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+middle, or end; without growth or diminution; imperishable; possessing every form and yet without form; beyond darkness and imperishable.” It then declares “From that eternal one he appeared” and “he is to be known as Vāsudeva,” thus speaking of Vāsudeva's origination. But it cannot literally mean the origination of the Supreme, who is eternally experienced by the nityasūris, as indicated by “the wise behold him always.” The statement must therefore be understood in accordance with the tradition that even eternal beings and realities exist through the Lord's eternal will. It may be objected that the Pañcarātra too teaches the attributeless Brahman accepted by Śaṅkara, because Śruti says “nirguṇa” and “niṣkala,” and that this alone should be meditated upon. No: “nirguṇa” is explained as absence of undesirable qualities —sattva, rajas, and tamas —and “niṣkala” as absence of parts. The object of worship is therefore Viṣṇu, the repository of auspicious attributes. Nor may one say that the causal passages, such as: “Dear one, in the beginning this was Being alone, one without a second,” refer to a Brahman free of internal, same-kind, and different-kind distinctions, thereby proving that only a wholly undifferentiated Brahman is the cause and, by “the cause should be meditated upon,” the object of worship. For the passage “Being alone” has been interpreted as Brahman endowed with every auspicious quality and as both the material and efficient cause.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2319,6 +2649,11 @@ And how would the entire project of establishing qualities in Brahman and citing
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Moreover, it teaches that the universe of conscious and unconscious entities now appearing in gross form existed at dissolution as Brahman having subtle conscious and unconscious entities for his body. How could a doctrine of absolute undifferentiation find support here? The Pañcarātra Āgama teaches the *para*, *vyūha*, *vibhava*, *hārda* (inner-controller) and *arcā* forms. It declares that the one supreme form of the Supreme Brahman exists in five modes: Para,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2350,6 +2685,11 @@ And how would the entire project of establishing qualities in Brahman and citing
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Vyūha, Vibhava, Antaryāmin, and Arcā.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2381,6 +2721,11 @@ And how would the entire project of establishing qualities in Brahman and citing
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+*Para* denotes the form reigning in glorious Vaikuṇṭha, replete with the six excellences and served by Ananta, Garuḍa, Viṣvaksena, and others. The four forms assumed by the Lord for the creation and other activities of the universe —Vāsudeva, Saṅkarṣaṇa, Pradyumna, and Aniruddha —are called the *vyūhas*. The six excellences are manifest, unmanifest, or especially brilliant in different respects in these four supreme forms. Vāsudeva possesses the six in equal measure; Saṅkarṣaṇa shines especially with knowledge and strength; Pradyumna with sovereignty and vigor; and Aniruddha with power and splendor. From each of these vyūhas proceed three forms, making twelve deities beginning with Keśava, called the *vyūhāntaras*. The thirty-eight deities beginning with Padmanābha are called *vibhavas*. They descend into this world on particular occasions to protect the virtuous. The form present in the hearts of worshippers, appearing of the size of a thumb, is the *Antaryāmin*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2410,6 +2755,11 @@ It is for this very reason that the blessed Bādarāyaṇa would never establish
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+An image of stone or other material, after proper consecration, is entered by the Supreme Brahman in the form of his nonmaterial divine body and worshipped by devotees; this is called *Arcā*. These five modes are described in the Pañcarātra Saṃhitās.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2439,6 +2789,11 @@ _उस महात्मा के गृह में पञ्चकाल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Texts such as the *Lakṣmītantra* also fully describe the corresponding manifestations of Lakṣmī, just as they describe those of Lord Nārāyaṇa. The six meanings of the word *Śrī* are explained there. The Pañcarātra teaches that the eternal realm, the place of liberation, consists of pure sattva and is distinct from material prakṛti.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2468,6 +2823,11 @@ But observe that even in matters where there is not even a whiff of the possibil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Lord's auspicious divine body is made of that same substance. It is also described as consisting of knowledge and bliss. In ordinary language, however, “knowledge” denotes an act having an object; this is its primary meaning. As the application of “knowledge” to the self is figurative, so too is the description of the eternal realm as knowledge itself. The Saṃhitās teach that Lord Nārāyaṇa is the material cause of the universe.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2497,6 +2857,11 @@ From then on the king was renowned as “Uparicara”; and year by year, for Ind
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Bādarāyaṇa also establishes Brahman's material causality in the Sūtra: “And he is the material cause, since otherwise the proposition and the examples would be contradicted.” From prakṛti arise the principles beginning with *mahat*;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2526,6 +2891,11 @@ She, the “fish-scented” Satyavatī, taken to wife by the supreme sage Parā�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+from these comes the cosmic egg, from the egg Prajāpati, and from Prajāpati the world of moving and unmoving beings. Some passages say that all subtle elements arise directly from ego, while others insert intermediary stages. This does not create a contradiction, because their common intention can be determined, just as the apparently different statements of Śruti are harmonized.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2555,6 +2925,11 @@ She, the “fish-scented” Satyavatī, taken to wife by the supreme sage Parā�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Śrutaprakāśikācārya and Vedānta Deśika explain this at length. The *Lakṣmītantra* explicitly identifies the three stages of prakṛti as *avyakta*, *akṣara*, and another [the state called *tamas*]. The basis for this sequence is the *Subāla Upaniṣad*: “The unmanifest dissolves into the imperishable, the imperishable into darkness, and darkness becomes one with the supreme Deity.” Some appeal to the statement of the Pādma Saṃhitā: “They become myself alone; there is no difference there,” and claim identity between the liberated soul and Brahman. Does this not mean that the difference disappears and Advaita enters the system? No, because the liberated soul and Brahman, whose difference is beginningless, cannot become numerically identical.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2584,6 +2959,11 @@ The genuine view that difference between quality and qualified is intended in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+This agrees with the remaining half of the verse: “As I move freely, so do the liberated embodied selves”; and with Śruti passages such as “He becomes one, he becomes three” and “Moving according to his will, assuming whatever form he desires.” The Pādma Saṃhitā, after describing the material world, describes above it the several realms of Aniruddha, Pradyumna,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2613,6 +2993,11 @@ The genuine view that difference between quality and qualified is intended in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Saṅkarṣaṇa, and Vyūha Vāsudeva, each successively higher; above them it describes the abode of supreme Vāsudeva, seated upon Śeṣa's coils with Śrī and Bhū and attended by the commander of the hosts and others.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2642,6 +3027,11 @@ Then the Lord, becoming manifest, accepted the oblation. But Bṛhaspati grew an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Arrival there is called supreme liberation. This establishes the existence of numerous nonmaterial realms. Liberation is the highest goal of all souls and is attained by yoga. This yoga is of two kinds, *jñānayoga* and *karmayoga*, but in the view of Viśiṣṭādvaitins liberation is attained by yoga of which action is an auxiliary.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2671,6 +3061,11 @@ This is because only the origination of the mind as such is indicated there, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Advaitins say that contemplation of the identity of the individual soul and Brahman expressed in “I am Brahman” is the means to liberation, and that identity itself is liberation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2700,6 +3095,11 @@ that logical inconsistency regarding the origination of the mind from the ego-pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+This should be answered as follows.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2729,6 +3129,11 @@ that logical inconsistency regarding the origination of the mind from the ego-pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+According to the *Śrībhāṣya*, the contemplation in question involves the relation between body and self. Śruti texts such as “whose body is the self” support precisely this body
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2759,6 +3164,11 @@ The guru- disciple (hetu-hetumad) relationship between ego and mind is not found
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+–indweller relation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2789,6 +3199,11 @@ The term 'ahaṃkāra' is popularly understood to mean 'pride' (garva), and it i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+An objection is raised that the Pañcarātra's instruction “Having become divine, worship the Divine” teaches identity and supports Advaita.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2818,6 +3233,11 @@ The Lakṣmī-tantra also describes the usage of the words 'jīva,' 'buddhi,' an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+This is incorrect: its purpose too is to expound the body –self relationship.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2847,6 +3267,11 @@ _मेरे द्वारा “सात्त्वत” नाम से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+During *bhūtaśuddhi*, the practitioner dissolves the series of principles from earth through prakṛti, unites the individual soul with the lotus feet of the Lord, creates a new body different from the former one, bathes it with sacred water arising from those lotus feet, and visualizes himself as the servant of the Lord. This is what “Having become divine, worship the Divine” means. It does not assert the identity of the individual soul and the Lord. An important point must be observed. In the world, means of valid knowledge, such as the eye, reveal things in precisely the manner in which they exist.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2876,6 +3301,11 @@ _मेरे द्वारा “सात्त्वत” नाम से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Complete cognition of a substratum and its attribute embraces both together. When someone sees a Brahmin dressed in white, Brahminhood, whiteness, and other class properties and qualities appear as qualifications of that Brahmin. The eye therefore apprehends a substance qualified by class and qualities. Likewise “Brahmin” denotes an entity qualified by a class and other properties.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2905,6 +3335,11 @@ _मेरे द्वारा “सात्त्वत” नाम से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Just as class and individual, quality and bearer of quality, stand in a relation of substrate and attribute, so must body and soul. In ordinary speech, as in “Deva has become young,” the divine name designates the individual soul qualified by characteristics of the body.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2934,6 +3369,11 @@ and heard it.<sup>[92]</sup> _Here dharma, wealth, and pleasure [are treated], a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Likewise in “I am Brahman,” the supreme Brahman is understood as the self of the individual designated by “I.” Thus the relation of body and self between individual soul and Brahman is established.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2963,6 +3403,11 @@ When the Pāñcarātra elaborates on this, how could it not be a scripture to be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Although this qualified perception cannot be had by ordinary sense perception, it can arise through yogic perception. **The Yogapāda of the Pañcarātra** The Pañcarātra Āgama teaches the preeminence of yoga and calls it the culmination of the daily observances.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -2992,6 +3437,11 @@ Thus, although there is equality of qualities between the transcendent Vāsudeva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Gītā too teaches that, upon leaving the body, when speech and the other senses have ceased functioning, one attains the state that one remembers with the mind. Such yoga takes the form of knowledge, and ritual actions are its auxiliaries. But one might cite: “Remembering the act performed earlier, Mādhava himself leads to the supreme abode even one who is unable to remember him at the end.” Since the Lord himself leads us, how can yoga consisting of knowledge be the means to liberation? This verse concerns those who have surrendered and are incapable of yoga. The conclusion is that a person capable of yoga attains liberation by its practice.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3021,6 +3471,11 @@ there is a distinctive differentiation between them based on the special embodim
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Nor should one object that Vaikhānasas, according to their Āgama, attain the Lord through action consisting of his worship alone, and therefore yoga cannot be necessary.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3050,6 +3505,11 @@ Among the fourfold vyūha as well, the fourfold distinction [among Saṃkarṣa�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Such statements also concern people incapable of yoga. Hence there is no difficulty.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3079,6 +3539,11 @@ Pradyumna, and Aniruddha] is shown through differences in the manifestation
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Marīci, invoking the Vaikhānasa Sūtra beginning “All Vedic observances ...,” declares that worship of Viṣṇu accomplishes all observances, yet also teaches eight-limbed yoga.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3109,6 +3574,11 @@ and non-manifestation of certain qualities and differences in activity, and diff
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+From this it follows
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3139,6 +3609,11 @@ further distinctions. Thus, [P.11] the Pāñcarātra texts that proclaim the exc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+that liberation is not gained without yoga [in the context of this argument]. **Worship through images** Vedānta Deśika considers the *arcā* form, among the five forms of the Lord —Para, Vyūha, Vibhava, Antaryāmin, and Arcā —to be the most accessible to everyone and to grant the devotee's desired accomplishment swiftly. A person learned in the Āgamas establishes the divine presence in images made of stone and other substances through the prescribed consecratory practice. Āgama specialists teach that properly consecrated images, worshipped in temples according to scripturally approved procedures, grant devotees the objects they desire.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3168,6 +3643,11 @@ And again, in the “ear-born” birth, Nārāyaṇa, having said — _Receive f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Some doubt how the Lord can be present in stone images. The Āgama texts respond: although air is everywhere, it becomes perceptible through the movement of a fan; likewise the omnipresent Lord, invoked according to the prescribed method, manifests in an image by assuming its form.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3197,6 +3677,11 @@ As cited there: 'O Lord, I have studied the Vedas together with their full suppl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Āgama adherents say that the worship of the Supreme Brahman in images fashioned and consecrated according to Āgamic prescriptions is approved by Śruti. They take the Ṛgvedic passage: [Textually uncertain:] “Offer worship to mighty, heroic Viṣṇu ...
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3226,6 +3711,11 @@ Yet in all these combined, I see nowhere, without doubt, the path to the supreme
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+the protector ...”; they understand this statement as prescribing worship in embodied form and therefore conclude that worshipping the Lord in images accords with the Veda. The Pañcarātra Saṃhitās extensively describe image worship, established in a tradition without a known beginning. **The Kriyāpāda of the Pañcarātra** The Kriyāpāda teaches how to build a temple of the Lord and consecrate in it an image of Viṣṇu possessing the required characteristics. Its topics include choosing an ācārya devoted to the five daily observances, of pure conduct, worthy of the designation Bhāgavata and qualified to consecrate a temple and image; testing the land suitable for construction; ploughing the ground; depositing the foundation offerings; erecting the temple; producing the image; and performing the consecration. The word *pratiṣṭhā* means establishing Hari's presence in the image in a special and complete manner. This special presence comprises union with his auspicious divine body, completeness of the limbs and subsidiary limbs, and so forth. The Saṃhitās specifically prescribe bathing, adorning, and decorating an image in which this presence has been established.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3255,6 +3745,11 @@ Rather, the meaning is this: even from devout and ongoing study of the Vedas and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**The Caryāpāda of the Pañcarātra** The Caryāpāda, concerned with temple worship, examines festivals, bathing ceremonies, and expiations.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3284,6 +3779,11 @@ On the contrary, it shows the exaltation of the Vedas, since through the help of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It includes Vaiṣṇava initiation, the fivefold daily duties, daily festivals, rites with fire, maṇḍala sacrifices, occasional worship, repairs and restoration, and related matters. An uninitiated person must not perform the worship of an image.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3313,6 +3813,11 @@ _This Śukla-Yajus branch is called “the first”; it is also called “the ro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Although there are various types of maṇḍalas, the texts prescribe constructing and worshipping a *cakrābja maṇḍala* and receiving initiation through it.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3342,6 +3847,11 @@ _गर्भाधान से आरम्भ होने वाले स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Texts such as the Pauṣkara declare that temple worship should be performed only by initiated twice-born persons engaged in Vedic study. The various rites of the five sacraments are described fully in connection with *cakrābja-maṇḍala* initiation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3371,6 +3881,11 @@ and go.” By the power of yoga he then expelled [the Veda] from his mouth in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The five duties, performed at their respective times —*abhigamana*, *upādāna*, *ijyā*, *svādhyāya*, and *yoga*
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3400,6 +3915,11 @@ It was done in opposition to the Brahmins who were devoted to actual animal sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—are described in detail. Worship is twofold, mental sacrifice and external sacrifice.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3429,6 +3949,11 @@ Since, then, Yājñavalkya, [formerly] a student of the Taittirīya, obtained a 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Caryāpāda describes at length worship of the Lord at the four sites of pot, maṇḍala, fire, and image; the annual grand festival at a fixed time in Viṣṇu temples;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3458,6 +3983,11 @@ how was a distinct branch taught by the Sun? Surely because that branch is a por
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+bathing ceremonies on occasions such as lunar eclipses; and particular expiations for faults arising from events such as damage to the Lord's temple. Thus Pañcarātra may be said to concern the science of reality, the practice of yoga, temple construction, fashioning and consecration of images, worship of the Lord, and the conduct of major festivals. In the present *Śrīpañcarātrapāramyam*, a critical work by the distinguished Uttamūr Vīrarāghavācārya on the greatness of the Pañcarātra
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3487,6 +4017,11 @@ The better interpretation of Vedic injunctions like 'He who desires heaven shoul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—whose subject is the nature of the Supreme Brahman, whose object is Viṣṇu's worship, and whose sole ultimate fruit is liberation
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3520,6 +4055,11 @@ and set aside at another, and so is “staled” ( _yāta-yāma_ ). And there is
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—he carefully examines the establishment of the Pañcarātra's authority after refuting doubts concerning it, its basis in Śruti, the meaning of its name, its fourfold division into Āgamasiddhānta and the rest, the classification of the Saṃhitās according to these divisions, distinctions between the three Vedas and the Pañcarātra, the Pañcarātra's spiritual teachings, yoga, surrender as a means, image worship, the fivefold daily observances, and other subjects.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3551,6 +4091,11 @@ that its Īśāvāsya Upaniṣad stands within the Saṃhitā portion itself, wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The source texts of many of the numerous authoritative passages cited in this work have been identified in the notes. The sources of a smaller number could not be located;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3580,6 +4125,11 @@ that its Īśāvāsya Upaniṣad stands within the Saṃhitā portion itself, wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+these are indicated by the note *ākaro mṛgyaḥ* (“source to be sought”).
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3609,6 +4159,11 @@ That even the Vaikhānasa, who follows the Taittirīya and the rest,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Life of the author** We wish to present a brief account of the life of Śrī Vīrarāghavācārya, who bore honorific titles such as *Abhinava Deśika*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3638,6 +4193,11 @@ After stating 'thus many kinds,'78 he says 'Knowledge-sacrifice is superior to m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The well-known agrahāra of Uttamūr is situated in the Chengalpattu district of present-day Tamil Nadu. The Śrīvatsa
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3667,6 +4227,11 @@ In the eleventh [book] of the Śrī-Bhāgavata, Śrīkṛṣṇa, questioned by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+–Tirumalai –Nallān –Cakravarti family has lived there from ancient times.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3696,6 +4261,11 @@ _जो अभीष्ट फल किसी अन्य उपाय से 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In that family, by the grace of the Lord, Vīrarāghavācārya was born to Śrīnivāsarāghava Cakravarti Svāmi under the star Svātī in the month of Makara in the year Durmukhi, on January 26, 1897.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3725,6 +4295,11 @@ For the distressed (ārta) and others, devotion to God continues after obtaining
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+He studied literary poetry under his father, campū literature and drama under Śrīnivāsa Deśika, Nyāya under Svacchanda Svāmi, Pūrva Mīmāṃsā under Cinna Svāmi Śāstri, and Uttara Mīmāṃsā under Koliyālam Svāmi, gaining remarkable expertise in each.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3754,6 +4329,11 @@ For the distressed (ārta) and others, devotion to God continues after obtaining
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Even as a student, he participated in assemblies of scholars at the sacred site of Tiruchanur and elsewhere, displayed his widely admired learning, and won the regard of scholars generally.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3785,6 +4365,11 @@ In short, that the Pāñcarātra is a resource even for the Vaikhānasas, in the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+After acquiring celebrated clarity of understanding through study of Nyāya, Mīmāṃsā, Vedānta, and other disciplines with eminent teachers, he was appointed a teacher at the school in Tiruvaiyāru. There he wrote the *Vaiśeṣikadarśanavimarśa* and *Mīmāṃsāsudhāsvāda*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3814,6 +4399,11 @@ was shown by the revered Deśika. The Lord’s mantras — the eight-syllabled a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Although earnestly invited to take a teaching position at Calcutta University, he declined to live there for fear that his customary religious conduct would suffer.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3843,6 +4433,11 @@ The prior-view holds that only Śaṅkarācāryas describe the invalidity of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+However, after repeated invitations by distinguished merchants resident in the holy place of Puṣkara in Rajasthan, he agreed to deliver discourses there. Because he repeatedly suffered from fever and other illnesses, he returned to his home village.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3872,6 +4467,11 @@ _सांख्य, योग, पाशुपत और पाञ्चरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+At scholarly meetings in Calcutta, Mysore, and elsewhere, learned people who witnessed the breadth of his expertise gave him enthusiastic praise.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3901,6 +4501,11 @@ _सांख्य, योग, पाशुपत और पाञ्चरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Hearing of his great reputation, the authorities of Śrī Veṅkaṭeśvara Oriental College at Tirupati invited him to become its principal. All were astonished by his exceptional administrative ability.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3932,6 +4537,11 @@ Perhaps some might object: 'Very well, let the Pañcarātra be authoritative —
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+While teaching advanced texts in every discipline himself, he performed the principal's duties at other times and discharged them to general acclaim.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3963,6 +4573,11 @@ Perhaps some might object: 'Very well, let the Pañcarātra be authoritative —
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Yet, being unable to bear the expenditure of so much time on worldly administrative work, this treasury of good conduct voluntarily resigned the principalship and became a professor at the same college, teaching hundreds of students.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -3992,6 +4607,11 @@ Perhaps some might object: 'Very well, let the Pañcarātra be authoritative —
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+There his extraordinary learning and profound scholarship led people to regard him respectfully as a teacher not merely of students but even of professors.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4023,6 +4643,11 @@ In the Nāradīya-saṃhitā: _The sacraments beginning with impregnation, [perf
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+His prominent students included Dr. N. S. Rāmānujatātācārya, later vice-chancellor of the Rashtriya Sanskrit Vidyapeetha at Tirupati, Paṇḍit K. Śaṭhagopācārya, Paṇḍit Villivalam Nārāyaṇācārya, Paṇḍit V.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4052,6 +4677,11 @@ In the Nāradīya-saṃhitā: _The sacraments beginning with impregnation, [perf
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Śrīvatsāṅkācārya, Paṇḍit T. A. Kṛṣṇamācārya, Paṇḍit Śrīdharācārya, and Paṇḍit Aniruddhācārya. After retiring from Śrī Veṅkaṭeśvara Oriental College at Tirupati, this eminent scholar accepted an invitation from residents of Madras and commenced a series of lectures and related activities there. The great number of pupils produced by this exceptionally learned man, like his many books on diverse sciences, gives pleasure to thoughtful scholars. He composed and published 108 works in Sanskrit on Nyāya, Vaiśeṣika, Sāṅkhya, Yoga, Mīmāṃsā, Vedānta, poetry, hymns, Drāviḍa Vedānta, Vaikhānasa Āgama, Pañcarātra Āgama, and related fields. Some are critical studies, some commentaries, and some independent treatises. Among them are: *Mīmāṃsāsudhāsvāda* (commentary on *Nyāyaprakāśa*); *Vaiśeṣikavimarśa*; *Prācyapratīcyadarśanavimarśa*; *Nyāsādhikārasarvasva*; *Nyāsatattva*; *Vaiśeṣikarasāyana* (commentary on Vaiśeṣika philosophy); *Sukhapraveśinī* (commentary on *Tarkasaṃgraha*); *Kusumāñjalivistara* (commentary on *Nyāyakusumāñjali*);
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4082,6 +4712,11 @@ They engaged him in protecting the kingdom of Urvarā and other rice-producing r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+*Paramārthaprakāśikā* (critique of *Advaitāmoda*); *Sārārtharatnaprabhā* (commentary on *Adhikaraṇasārāvalī*);
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4112,6 +4747,11 @@ They engaged him in protecting the kingdom of Urvarā and other rice-producing r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+*Alabhyālābha* (commentary on *Sarvārthasiddhi*); *Sarvasākṣātkāra* (commentary on *Saṅkalpasūryodaya*); *Nānārthadarśinī* (commentary on *Subhāṣitanīvī*); notes on *Yādavābhyudaya*;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4143,6 +4783,11 @@ Learning through his mediation whose side the gods were on, he spoke in favor of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+*Pādukāsahasraṭīkā* or *Pādukāparicaryā*; *Haṃsasandeśasañjīvana*; *Sūkṣmārthaṭīkā* (commentary on *Seśvaramīmāṃsā*); *Satpathasañcāra* (commentary on *Mīmāṃsāpādukā*);
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4172,6 +4817,11 @@ netherworld;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+*Mīmāṃsāprameyasaṃgraha*; *Gūḍhārthaprakāśikā* (commentary on *Siddhitraya*); *Vaikhānasavijaya*; *Mādhvaprameyapariśīlana*; notes on *Tattvaṭīkā*, *Śatadūṣaṇī*, *Gītābhāṣyatātparyacandrikā*, and *Nyāyasiddhāñjana*; *Gītāpāṭhavimarśa*; commentary on *Prapannapārijāta*;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4201,6 +4851,11 @@ but gradually,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+*Bhāṣyārthadarpaṇa* (commentary on *Śrībhāṣya*); the poem *Śrīveṅkaṭeśakalyāṇacarita*; commentary on *Dayāśataka*;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4230,6 +4885,11 @@ by the Lord's grace, he rose
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+*Pūrṇatvavicāra*; *Paramārthabhūṣaṇa* (critique of *Advaitaśatabhūṣaṇī*); *Śrīpañcarātrapāramya*; *Rahasyatrayasārasaṃgraha*; and commentaries on the ten Upaniṣad Bhāṣyas, among others.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4259,6 +4919,11 @@ again.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Fifty-two works written by this outstanding scholar in Tamil are also available in print. Recognizing Śrī Vīrarāghavācārya's mastery across numerous subjects, President of India Dr.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4288,6 +4953,11 @@ All of this clearly reveals
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Rajendra Prasad honored him with an award. Vīrarāghavācārya was the first recipient of this presidential honor.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4317,6 +4987,11 @@ that Vasu son of Pūru was devoted to the dharma of the three Vedas and devotion
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Having observed his learning in many śāstras, quick intelligence, remarkable clarity in exposition, and composition of numerous outstanding scholarly works, various institutions honored him with titles.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4346,6 +5021,11 @@ He gradually became a practitioner of the pañcakāla [worship]:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Koliyālam Jagadguru bestowed *Ubhayamīmāṃsāvallabha*; the Śrī Deśika Sabhā, *Pūrvottaramīmāṃsāvallabha*; the head of Parakāla Maṭha, *Paṇḍitamārtaṇḍa*;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4375,6 +5055,11 @@ for the scripture._<sup>[111]</sup> For though the very existence of the pair, m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+the assembly at the Śrī Rāmānuja Dayāpātra festival in Kāñcī, *Deśikadarśanadhuraṃdhara*; the Śrī Vedānta Deśika Sampradāya Sudhāsvādinī Sabhā of Tirupati, *Abhinava Deśika*; the Sanskrit Council of Ayodhyā, *Tarkārṇava*; the Sanskrit Council of Uttar Pradesh, *Paṇḍitaratna*; and the head of Rāghavendra Maṭha at Mantrālaya, *Paṇḍitabhūṣaṇa*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4404,6 +5089,11 @@ that great- souled one, the God's devotees, and ate first.'86
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Vīrarāghavācārya, who bestowed literary jewels in virtually every śāstra and seemed an embodiment of the goddess of speech, passed away in 1984, leaving his fame behind. **Expression of gratitude** We express our grateful thanks to Dr. N. S.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4433,6 +5123,11 @@ Thus he was a practitioner of the five-time liturgical practice described in the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Rāmānujatātācārya, former principal of the Central Sanskrit Vidyapeetha at Tirupati and presently vice-chancellor of the Rashtriya Sanskrit Vidyapeetha, for entrusting the editing of this excellent work *Śrīpañcarātrapāramyam*, composed by Uttamūr Vīrarāghavācārya, exponent of Ubhaya Vedānta, to me, and for permitting its publication in the institution's series; to Dr. R. Mahadevan, principal of the Central Sanskrit Vidyapeetha; and to the authorities of the Rashtriya Sanskrit Sansthan, Delhi, for authorizing its printing. We offer many respectful salutations to Dr. V. Varadacharya, professor at the French Institute of Pondicherry, a scholar who has devoted great effort to the Āgamas, who possesses learning in both Eastern and Western traditions, and who has authored works on Nyāya, Vedānta, and other subjects, for kindly writing the English foreword to this book. We sincerely thank Paṇḍit V. R. Veṅkaṭadīkṣita and our good friend the learned M. L. Narasiṃhamūrti for assisting in the search for source texts.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4462,6 +5157,11 @@ For the revered Deśika himself said, in the _Nyāya-pariśuddhi_ , when discuss
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Our heartfelt thanks go to the management of Udayaravi Printers in Mysore for carefully printing the work and to Keerthi Printers in Tirupati for properly printing the Sanskrit and English introductory portions.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4493,6 +5193,11 @@ These sages Ekata and others later became the originators of the Pañcarātra. I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+We offer our salutations to Paṇḍit N. S. Veṅkaṭanāthācārya, retired professor of the Oriental Research Institute in Mysore, for correcting the proofs.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4522,6 +5227,11 @@ Thus, on reflection, the Pāñcarātra has authority in _both_ ways: because it 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+May this treatise entitled *Śrīpañcarātrapāramyam*, by the grace of Lord Śrīnivāsa, bring joy to those desirous of knowing the truths of the Āgamas.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4551,6 +5261,11 @@ Aniruddha) or the Vaikhanasa designations (Puruṣa, Satya, Acyuta, Aniruddha). 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Central Sanskrit Vidyapeetha, Tirupati August 3, 1990
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -4580,6 +5295,11 @@ Aniruddha) or the Vaikhanasa designations (Puruṣa, Satya, Acyuta, Aniruddha). 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+— Lakṣmīnarasiṃha Bhaṭṭa - --
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5508,6 +6228,11 @@ And in the Śaṅkara commentary on the Viṣṇu- Sahasranāma, a verse from th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Śrīpañcarātrapāramyam — The Excellence of the Śrī Pañcarātra** **Śrīḥ.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5541,6 +6266,11 @@ And in the Śaṅkara commentary on the Viṣṇu- Sahasranāma, a verse from th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Salutations to the Supreme Brahman, Śrīnivāsa, accompanied by Śrī Padmāvatī.** I worship the Lord of Śrī, who has five forms, the cause of the world and the bridge across it, whose ultimate Vedic meaning is unfolded by the Pañcarātra. (1) May he triumph upon Vṛṣagiri, who, though worshipped there according to the Vaikhānasa, is the lotus worshipped by the Pañcarātra: omniscient, omnipotent, boundlessly compassionate, pledged to protect all; he created Brahmā and taught him the Vedas, assumed an approachable form, and personally taught their essence in the Pañcarātra to please sages such as Sanaka. (2) May this Śrī Pañcarātra Āgama flourish!
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5576,6 +6306,11 @@ Having understood that it is Hari who is the ultimate goal, one should worship H
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Its teachings have been respectfully received in the temples and homes accepted by people of various Vaiṣṇava traditions, especially in the Drāviḍa and southern regions;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5610,6 +6345,11 @@ Having understood that it is Hari who is the ultimate goal, one should worship H
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+its greatness was established by the revered Yāmuna, Rāmānuja, Vedānta Deśika, and others. (3) **The beginningless continuity of the Śrī Pañcarātra** Our present concern is the general subject of Pañcarātra. Like the Vedas, the Pañcarātra scriptures are today considered innumerable and impossible to learn completely in both wording and meaning. The clamor of people denying their authority is much less noticeable now than in ancient times. “What one obtains by meditation in Kṛta,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5640,6 +6380,11 @@ Its meaning: the Lord creates the Progenitor (Brahmā) and begins the creation i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+by sacrifices in Tretā, and by worship in Dvāpara is obtained in Kali by singing Keśava's names.” Though even the mere chanting of the names of Viṣṇu,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5670,6 +6415,11 @@ and, hunting through the Pāśupata Āgamas for statements that suggest _his_ ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+worshipped by all the gods, has special efficacy in Kali, Vyāsa expressly declares that at every transition between Dvāpara and Kali the Lord promulgates the Śrī Pañcarātra for the good of the world, desiring to make his image worship known and confer great fruits.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5699,6 +6449,11 @@ Thus the Pāñcarātra, as being the teaching of this Lord who is the ultimate s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+We shall show that this worship of the Lord is itself the dharma of the Kṛta age.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5728,6 +6483,11 @@ The Oneness of the Gītā and the Pāñcarātra The teacher of the Gītā, after
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Image worship of deities is well known from Dharmaśāstras and the Rāmāyaṇa and other epics and Purāṇas, but those works do not fully detail how images are consecrated and worshipped.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5757,6 +6517,11 @@ This is the intent: that, taking the Pāśupata Āgama and accepting either Rudr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pañcarātra sets out these matters and, like a helmsman rescuing people confused about their duties from the sea into which they have fallen, brings them to the farther shore. No one who wishes to cross should be hostile to it. **Why a later Mīmāṃsaka's statement should not be accepted** In Pūrva Mīmāṃsā, when Kumārila lists Smṛtis contrary to Śruti as lacking authority, he includes the Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5790,6 +6555,11 @@ And if you are incapable even of practice, then dedicate yourself to doing My wo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Those Mīmāṃsakas who recognize the Lord should not follow this inherited judgment uncritically. For Kumārila does not acknowledge even the distinct embodied forms of Agni, Vāyu, Indra, and other deities explicitly proclaimed by the Vedas, saying openly: “Deities possess neither bodies, nor the receiving of oblations, nor simultaneous presence at rites, nor pleasure, nor the giving of results.” How could someone who, unwilling to undertake the labor of reconciling apparently mutually opposed statements of *arthavāda* with the underlying reality, denies even the gods' primary embodied forms, place confidence in their forms as images? In fact, because he understood Mīmāṃsā to exclude belief in divinity, he was forced, even unwillingly, to declare the Pañcarātras invalid. He himself knows his inward intention.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5822,6 +6592,11 @@ authority, as stated by him, become established — and his non-establishment [i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Vyāsa and others acknowledge the bodies of the deities** Those who reject image worship because they trust this superficial statement without understanding its purpose should abandon the claim:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5856,6 +6631,11 @@ Going by the logic of the Ṛgvedic context and the praise of Śaunaka and other
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+otherwise they oppose Vedavyāsa, who establishes divine embodiment in the *Devatādhikaraṇa* of the Śārīraka Sūtras.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5885,6 +6665,11 @@ Going by the logic of the Ṛgvedic context and the praise of Śaunaka and other
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Denying the authority of Pañcarātra or Pāśupata while standing within an atheistic Mīmāṃsā that rejects divine forms is misplaced.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5914,6 +6699,11 @@ so of the Pāśupata;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Hence Udayana says: “The Mīmāṃsaka must be pleased
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5943,6 +6733,11 @@ Therefore this verse is specifically about the image (mūrti). Thus, what is int
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—and made afraid.” The Smṛtis, epics, and Purāṇas describe the bodies, complexions, ornaments, and weapons of Gāyatrī, Gaṇeśa, Kumāra, the guardians of the directions, planets, stars, and other gods.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -5972,6 +6767,11 @@ This meaning is to be accepted from the testimonies of other Smṛtis as well. T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Among the three principal divine forms, Viṣṇu and Śiva have special prominence; the Pañcarātra and Pāśupata arose as extensive teachings of their respective worship.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6001,6 +6801,11 @@ There, in the tenth chapter, when the Lord is worshipped with tearful eyes by Br
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+They cannot simply be rejected in their entirety. Anyone seeking to demonstrate their invalidity according to Mīmāṃsā must show an actual contradiction with the Veda;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6030,6 +6835,11 @@ What is there proclaimed is only this: the full authority of the Pāñcarātra, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+without such a contradiction they remain authoritative like the Smṛtis of Manu and others.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6059,6 +6869,11 @@ Then, in the Vaivasvata manvantara, King Ikṣvāku, desiring Vāsudeva, worship
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+No Mīmāṃsaka has demonstrated a particular Vedic contradiction within Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6090,6 +6905,11 @@ not toward the [rightly] persuaded.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Vyāsa did not accept the invalidity of Pañcarātra** It may be said: “Why debate the statements of Pūrva Mīmāṃsā commentators?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6119,6 +6939,11 @@ Taking up the vessel of oblation with his head, he dutifully poured an offering 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Vyāsa Bādarāyaṇa himself declares Pāśupata and Pañcarātra invalid in the second section of the second chapter.” We answer as follows.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6148,6 +6973,11 @@ Eating the remnant of that oblation, wishing the best for himself, meditating on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Pūrva Mīmāṃsā determines authority with reference to the actions prescribed by a given text, whereas the Śārīraka examines doctrine concerning reality.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6177,6 +7007,11 @@ and the very creation of the world would be only for the relishing of the flavou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Throughout its *Tarkapāda*, beginning with Sāṅkhya and the other systems, it demonstrates their unsoundness on matters of reality.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6206,6 +7041,11 @@ in our commentary on the Saccaritrārakṣā (composed by Vedānta Deśika), we 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It does not investigate whether the ritual practices of Buddhists and others, although different from Vedic practice, are appropriate.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6235,6 +7075,11 @@ _प्रबोधचन्द्रोदय_ देखने वालों 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Nor does it generally declare that each system's entire ritual procedure must be rejected because of Vedic contradiction.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6264,6 +7109,11 @@ Further, the Pārameśvara-saṃhitā shows in its tenth chapter
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The intention there is to refute philosophies based on reasoning where their reasoning is defective;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6293,6 +7143,11 @@ that this temple was worshipped by all the solar-dynasty kings down to Śrī Rā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+reasoning alone cannot determine whether an observance will or will not give a particular fruit.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6322,6 +7177,11 @@ Thus, recognizing
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+That depends upon the authority of the scripture enjoining it.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6351,6 +7211,11 @@ that this karma-yoga in the form of deity-worship,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The invalidity of Buddhist and similar writings, composed by people subject to various faults, and of their Veda-opposed practices properly falls under Pūrva Mīmāṃsā.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6380,6 +7245,11 @@ as taught by the Lord himself,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In the Pāśupata case, the intended objection is that Paśupati is considered only an efficient cause, contrary to the Veda, although this is not expressly declared.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6409,6 +7279,11 @@ has come down through tradition,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Instead the Sūtras reveal difficulties in an inferentially established deity, for the Pāśupatas infer Paśupati as the efficient cause.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6438,6 +7313,11 @@ Kṛṣṇa sings in the Gītā:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The discrepancies in Pāśupata observances, like those of Buddhists,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6467,6 +7347,11 @@ Kṛṣṇa sings in the Gītā:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+had already been addressed in Pūrva Mīmāṃsā;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6498,6 +7383,11 @@ Vivasvat told it to Manu;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+hence the Sūtras leave them aside. That commentaries bring those practices together and criticize them is a separate matter. **Śaṅkara's favorable treatment** It is for this reason that Śaṅkara's Sūtra commentary considers complete invalidity down to the Pāśupata section but, upon reaching the Pañcarātra section, treats it differently. Wishing to establish invalidity, he nevertheless acknowledges its difference from previous non-Vedāntic systems and the strength of its doctrine of reality, and restricts his criticism to a small portion.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6527,6 +7417,11 @@ Manu declared it to Ikṣvāku.'155 And in the Mahābhārata, recalling the Pañ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+There can be no invalidity regarding reality in a scripture which, in harmony with the Veda, declares Nārāyaṇa alone to be both efficient and material cause.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6556,6 +7451,11 @@ performing works for my sake too, you will attain perfection.<sup>[128]</sup> Th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Nor is there invalidity regarding practice: although the Pañcarātra's fivefold *abhigamana*-based observances differ from other Smṛti procedures, Smṛtis regularly differ from one another; they remain acceptable because they do not contradict the Veda.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6585,6 +7485,11 @@ What evidence is there that the mantras seen by great sages and taught by them h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Thus Śaṅkara's commentary makes clear that a Mīmāṃsaka who seeks to reject Pañcarātra practices, as he might other systems down to Pāśupata, would labor in vain.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6614,6 +7519,11 @@ For the doubting person there is no this world, no other world, and no happiness
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Śaṅkara's manner of stating the supposed invalidity** In what respect, then, would it be invalid?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6645,6 +7555,11 @@ Who would say that Vedavyāsa, who himself upholds the validity of the Pāñcar�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pañcarātra expounds knowledge, yoga, consecration, and worship. In the last three there is no incorrect doctrine.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6674,6 +7589,11 @@ Therefore the Ekāyana-based teaching, as stated in those texts, is also to be a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Had it taught worship without consecration, that portion might have lacked authority.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6703,6 +7623,11 @@ Since, by the citation of the Ṛg-veda and the praises of Śaunaka and the rest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Ordinary people sometimes suppose that regarding an image as divine is only a deliberately adopted conception, not that the deity truly resides there. Such is not the view of people versed in the scriptures.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6732,6 +7657,11 @@ Nārāyaṇa-instructed, the Goddess Sarasvatī then entered all those sages for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Udayanācārya too establishes the actual presence of the deity in the *Nyāyakusumāñjali*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6761,6 +7691,11 @@ and the four Manus.'163 In the Bhūma-vidyā, alongside the Ṛgveda and the oth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Non-Pañcarātra texts, including Bhāgavata, Dharmaśāstra, Vaikhānasa, and Viṣṇudharma works,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6790,6 +7725,11 @@ and the four Manus.'163 In the Bhūma-vidyā, alongside the Ṛgveda and the oth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+forbid worship without consecration; no objection can
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6819,6 +7759,11 @@ and the four Manus.'163 In the Bhūma-vidyā, alongside the Ṛgveda and the oth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+therefore be raised against a scripture explaining its procedure. Later we shall show how appropriate and appealing its teachings on these subjects are. Accordingly Śaṅkara, leaving these topics aside, first explains that the Sūtra intends to reject only the portions teaching that the soul is produced and that the mind arises from the soul, because these contradict reasoning.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6848,6 +7793,11 @@ hence the verse concerns the image. So it is the intimate, single-hearted servic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+He then considers the alternative that the allegedly productive passages have another meaning and says that the third Sūtra finds a difficulty even on this interpretation. He takes the fourth as indicating a further logical contradiction in the Pañcarātra's statements about attributes and their bearers. **The especially favorable implication of Śaṅkara's interpretation** Śaṅkara thus regards most of the Pañcarātra scriptures as authoritative, with only a small part invalid
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6881,6 +7831,11 @@ That this very sequence, shown in the twelfth chapter [of the Gītā], is stated
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—a difference from other non-Vedāntic systems. The *Kalpataru*, commenting on the *Bhāmatī*, goes farther: because the sayings of the all-ruling Lord cannot be invalid, the disputed statements must be interpreted otherwise, so that Bādarāyaṇa accepts their authority too. It states: “Pañcarātra is a deliberate composition; Śruti is the Lord's exhalation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6912,6 +7867,11 @@ That this very sequence, shown in the twelfth chapter [of the Gītā], is stated
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Therefore the asserted origination of the soul in it must be understood figuratively.” It then says that the passage is figurative in a matter where authoritative knowledge already rules out the literal meaning; it is not erroneous, for the reason given by the objector.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6941,6 +7901,11 @@ That this very sequence, shown in the twelfth chapter [of the Gītā], is stated
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+[ब्र. सू 2. 2. 42 कल्पतरुः] The Viṣṇu Smṛti is a Smṛti whose authority is traced to the Vedas.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -6971,6 +7936,11 @@ the famous [triad].'191 These three, spoken directly from the Lord's own mouth, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Pañcarātra, on the other hand, arises from the Lord's direct knowledge and might be authoritative without depending directly on the Vedas. Nevertheless, since the Lord's omniscience and such direct knowledge must themselves be understood through the Veda, its authority too is ultimately understood from a Vedic basis. The *Parimala* clarifies that the *Kalpataru* therefore resolves the birth-of-the-soul passage by taking a figurative sense fully consistent with the Veda, not by pronouncing the passage invalid.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7003,6 +7973,11 @@ declare it to your devoted and loving [servant], O Lord of the lords of the univ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Meaning of the Kalpataru passage** By “not erroneous, because of the reason given by the objector,” the *Kalpataru* means that Pañcarātra does not teach an error about the soul's production in the manner imputed by the opponent.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7032,6 +8007,11 @@ In the Pāñcarātra itself a threefold rule is stated: “Vedic, tantric, and a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The opponent accepts that interpretation and tries to use the passage against the Veda,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7061,6 +8041,11 @@ In the Pāñcarātra itself a threefold rule is stated: “Vedic, tantric, and a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+as opponents do throughout the *Tarkapāda*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7090,6 +8075,11 @@ although this word is also used for the Vedic texts, it particularly designates 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The defender shows the intended interpretation is logically impossible and therefore that the passage cannot contradict the Veda. Where Sāṅkhya and other teachings lack authority, their apparent contradiction is dismissed, as in the commentary. But according to the *Kalpataru*, the supposed meaning of the Pañcarātra saying is itself untenable; attributing it to the omniscient Lord would make him erroneous, so its figurative sense must be adopted. No contradiction arises. The opposing argument is weak because it is logically unsound; the conclusion of noncontradiction arises by provisionally supposing that the saying literally declares the production of the soul. Yāmunācārya has this in mind when, discussing how the commentary could seem to speak of an invalid portion of Pañcarātra, he explains: “The contradiction is resolved by a hypothetical assumption.” One hypothetically accepts the meaning imputed by the opponent and thereby concedes its invalidity. Once it is recognized that this is merely hypothetical, no invalidity remains. The *Āgamaprāmāṇya* also explains at length that the Sūtra can be interpreted without even making such a hypothetical assumption. **Connection with the purpose of the section** One might object that, if the Sūtra section establishes Pañcarātra's authority, it would not fit the purpose of the chapter, which is to establish the invalidity of non-Vedāntic systems. Not so.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7121,6 +8111,11 @@ The Vedas are called āgama because they come through tradition by being studied
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The chapter aims to show that other systems do not contradict Vedānta. Sāṅkhya and the others fail as contradictory accounts because their meanings are unreasonable; Pañcarātra does not contradict Vedānta because its actual meaning is compatible. This is the difference. The figurative interpretation proposed in the *Kalpataru* can be understood in this way. Neither Śaṅkara's commentary nor its later interpretations, then, accept that Pañcarātra is invalid in the same manner as Sāṅkhya and other systems. **Weaknesses in the objections advanced by Śaṅkara** The mode of refutation presented in Śaṅkara's commentary is in many respects so weak that readers will surely feel these objections are unsatisfactory.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7152,6 +8147,11 @@ The Vedas are called āgama because they come through tradition by being studied
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+For example, after admitting that Saṅkarṣaṇa and the others are not respectively the soul, mind, and so on but are all divine Vāsudeva forms, possessing knowledge, sovereignty, and other excellences, the commentary objects:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7183,6 +8183,11 @@ The Vedas are called āgama because they come through tradition by being studied
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“If all are equally Lords, why should one arise from another? Cause and effect presuppose some difference,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7214,6 +8219,11 @@ Hence their authority holds [only] in that which is the supreme aim of each scri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+but there is no hierarchy among their knowledge and other excellences.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7246,6 +8256,11 @@ for it is precisely to this end that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+And since the entire universe from Brahmā down to a blade of grass is his manifestation, why single out these forms as vyūhas?” Yet how,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7285,6 +8300,11 @@ for it is precisely to this end that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+on such reasoning, could the commentator acknowledge the avatāras of Rāma, Kṛṣṇa, and others? One cannot say that their avatāra status is due merely to assuming a distinctive body, for the vyūhas have their own distinctive bodies. The Pañcarātra explicitly teaches differences in the manifestation or nonmanifestation of knowledge and other excellences and in the functions of creation, preservation, and dissolution. Why, then, should the vyūhas lack any distinction between cause and effect?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7327,6 +8347,11 @@ for it is precisely to this end that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Those who deny a difference between divine avatāras and ordinary souls from Brahmā down to grass should explain why the commentary on the Viṣṇusahasranāma interprets:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7364,6 +8389,11 @@ for it is precisely to this end that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Examination of the objection concerning difference and non-difference** The Sūtra “and because of contradiction” is taken as exposing a contradiction in describing knowledge and sovereignty as attributes and the divine Vāsudeva forms themselves as the attributes' bearers or as knowledge itself. What is the actual objection?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7393,6 +8423,11 @@ Devala, I did not teach it to anyone for a long time. This tantra, due to the mu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Is it that attributes cannot be spoken of separately because the attribute and its bearer are identical?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7422,6 +8457,11 @@ This supreme Pañcarātra is called the Yoga-tantra. It was created by the Supre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Or that they must be really different and consequently cannot be declared identical? The first will not do.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7451,6 +8491,11 @@ Those wise ones who know this tantra in its entirety never have any doubt on any
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If the difference of attribute and bearer is denied and attributes are known solely through qualified beings, why do Sūtras speak of the suitability of the intended attributes and of the entity characterized by invisibility and other qualities?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7480,6 +8525,11 @@ This tantra consists of a hundred thousand chapters dealing with creation and di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Why is there an independent section on the collection of divine attributes?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7509,6 +8559,11 @@ _जो_ वाक _और_ निषद् _में स्थित हैं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+How is Brahman everywhere proved to possess attributes, and why do scriptures offer additional proofs of those attributes?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7538,6 +8593,11 @@ _जो_ वाक _और_ निषद् _में स्थित हैं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If real difference is accepted and identity is rejected, how can the same tradition refute the logicians at the end of the section beginning “Because they have not been accepted, there is no need to consider them further,” objecting to the logicians' division of substance, quality, motion, universality, particularity, and inherence as distinct categories rather than recognizing the qualified reality? Commentators say that we speak of “the cloth is white,” not “the cloth's white,” although “the cloth's whiteness” is intelligible.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7567,6 +8627,11 @@ _जो_ वाक _और_ निषद् _में स्थित हैं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+But the lexicon recognizes two senses of *śukla*, one signifying the quality and the other the qualified person or thing. How, then, can the expression “the cloth's white” be rejected categorically? The *Aruṇādhikaraṇa* accepts expressions of this sort.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7596,6 +8661,11 @@ In the Pārameśvara: 'The āgama known as Pañcarātra is divided fourfold.'229
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Moreover, if substance and quality were simply identical, saying “the pot's whiteness” would also become impossible: the genitive could not denote a relation where pot and whiteness are identical. How, in the Advaitin's own system, are being, consciousness, and bliss represented as different characteristics of Brahman while being absolutely identical with it? By precisely the same device of assumed distinctions, the Pañcarātra's descriptions of knowledge and other divine excellences as attributes and as qualified forms may be explained.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7625,6 +8695,11 @@ its sole fruit, as the form of worship of Saccid-Brahman Vāsudeva, and so on.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Those holding difference-cum-nondifference, including Mīmāṃsakas and Bhāskara's Advaitins, already welcome both identity and distinction between attribute and bearer and would never consider this an adequate refutation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7654,6 +8729,11 @@ Since it corresponds directly to a section of the Ekāyana Veda as revealed by V
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Figurative expressions of identity** It is especially inappropriate to take such statements and employ them to refute a teaching when one is deeply versed in the Vedas. Even in cases lacking any plausible literal identity, Śruti freely speaks as if distinct things are identical.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7683,6 +8763,11 @@ The emergence of other siddhāntas was explained thus:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Examples include: “Food indeed is the vital breaths.” “The letter A is all speech.” “All this is truly the syllable Oṃ.” “All this is indeed Gāyatrī.” “O breath, through your splendor you are Indra; as protector you are Rudra. You move in the atmosphere; you are the sun, lord of lights.” “All this is under the control of the life-breath.” Because Scripture repeatedly employs expressions of complete identity on the basis of some relation between quite different realities, logicians and dualists do not find passages such as “You are that” or “All this is indeed Brahman” astonishing, for figurative expression is natural to the style of Śruti.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7712,6 +8797,11 @@ It is said there, in the tenth chapter, that Brahmā, commanded to create, fille
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Where there is actual scope for uncertainty between difference and identity, as with qualities and their bearers, no one should imagine that Pañcarātra becomes invalid merely by using both modes of expression. Its settled position on the distinction between attribute and bearer can be found elsewhere. Saṅkarṣaṇa and the others are understood as divine forms alone.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7741,6 +8831,11 @@ other siddhāntas emerged, each for a different class of practitioners.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Calling them “soul,” “mind,” and “ego” refers to their presiding over these principles, as in Vedic passages where Earth is said to speak.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7770,6 +8865,11 @@ The second
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+No origination of the soul or production of mind from the soul is taught: rather, Saṅkarṣaṇa, the presiding deity of souls, manifests from Vāsudeva, and Pradyumna, presiding over mind, from Saṅkarṣaṇa. The Sūtrakāra does not explicitly mention the alleged Pañcarātra teaching that ego arises from mind; he objects only that “the instrument cannot arise from the agent.” According to Śruti, mind itself arises from ego, like the other senses. Yet the supposed relation between ego and mind is not a matter that independent reasoning could settle in the way this *Tarkapāda* addresses.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7801,6 +8901,11 @@ Worship him, seated within the shrine, by the scripture called _Mahopaniṣad_ ,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+On ordinary reasoning, the production of ego from mind is possible, for *ahaṅkāra* ordinarily signifies pride, and pride clearly arises from mind. This is another matter.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7830,6 +8935,11 @@ Worship him, seated within the shrine, by the scripture called _Mahopaniṣad_ ,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Lakṣmītantra* explains the words soul, mind, and ego applied to the vyūhas: “These three ancient deities, Saṅkarṣaṇa and the rest, are called the soul, understanding, and ego. They are not material deities; rather, their nature is pure consciousness. They are described under those names because each performs the corresponding function of the
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7859,6 +8969,11 @@ In the mantra-siddhānta, the four-fold worship of the vyūhas in their waking (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+radiant primordial Vyūha, Vāsudeva.” The Mahābhārata's Śāntiparvan similarly intends that soul and mind denote the presiding divinities when, after describing Saṅkarṣaṇa's birth from the form of Vāsudeva, it says: “He is called Saṅkarṣaṇa; he too produced Pradyumna. From Pradyumna arose I, Aniruddha; thus my manifestation recurs again and again.” They are thus presented as avatāras of the Lord. We have shown this in the *Paramārthabhūṣaṇa*. In describing pure creation the *Ahirbudhnya Saṃhitā* says of the vyūhas: “Faultless, free from evil, without blemish, eternal.” It then says: “Lord Vāsudeva, possessing every power, divides himself by himself through his desire to create ...” Having differentiated their individual attributes and functions, it describes Saṅkarṣaṇa, Pradyumna, and Aniruddha: “They administer the teaching of Scripture, the practice of its meaning, and the fruition to be attained thereby.” It then names the twelve subordinate vyūhas beginning with Keśava and the thirty-nine *vibhavas* beginning with Padmanābha, and expressly refers for details to the *Sāttvata Saṃhitā*, spoken by the Lord himself:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7892,6 +9007,11 @@ In the mantra-siddhānta, the four-fold worship of the vyūhas in their waking (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“O great sage, their origin, activities, weapons, forms, appearance, and locations are all described in the Sāttvata teaching.” Every day in the twilight worship we offer *tarpaṇa* to Keśava and the others.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7925,6 +9045,11 @@ The Fourfold Vyūha in its Four Aspects In the Sārāsvādinī commentary on the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If the Pañcarātra tells us who these Keśava forms are, how can it fail to be useful to us all? Though Vyūha Vāsudeva shares equal excellences with Para Vāsudeva, he possesses distinctive features in assuming a separate divine body and directing himself toward cosmic action. The three other vyūhas differ in the manifestation of particular excellences and their functions. The fourfold differentiation also corresponds to the waking, dreaming, deep-sleep, and fourth states and involves distinctive arrangements of ornaments and weapons. Pañcarātra texts thus expressly teach the distinctions between successive manifestations; to reject them on imagined grounds of sameness would not constitute an adequate refutation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7954,6 +9079,11 @@ Above and below it are four locations: the waking (jāgrat), dreaming (svapna), 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The objections concerning avatāras or the division between qualities and their possessors are excessively crude. Another objection says that Pañcarātra is invalid because it censures the Vedas, on the ground that Śāṇḍilya learned it after failing to obtain the highest good through the four Vedas.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -7983,6 +9113,11 @@ In the suṣupti-location forms, even weapons are present only as outlines; the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Yāmunācārya has replied fully in the *Āgamaprāmāṇya*, and the *Śrībhāṣya* repeats his answer. Śaṅkara's wording speaks of failing to obtain the supreme good; the *Āgamaprāmāṇya* of failing to obtain the purpose of human life; and the *Śrībhāṣya* of failing to achieve a settled conclusion in the Vedas and their limbs. The word “settled conclusion” also occurs in the *Viṣṇutilaka*: “They studied all the Vedas with their accessories, without doubt, but finding no definite conclusion, took refuge in you alone.” Even if the *Śrībhāṣya* speaks of “the highest good,” failure to obtain it means failure to determine it conclusively. Thus another passage says: “O Lord, I have studied the Vedas in full, together with their limbs and subsidiary limbs; I have studied those branches, including dialectic. Yet nowhere among them do I see without doubt the path to the highest good through which perfection will come.” This certainly does not mean that people who know the Vedas dismiss their study as worthless.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8013,6 +9148,11 @@ In the suṣupti-location forms, even weapons are present only as outlines; the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It means that, despite reverent study, they have not obtained a decisive grasp of all their purport without doubt.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8044,6 +9184,11 @@ Rājasa, Tāmasa, and Pauruṣa The classification of the available saṃhitā t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+A person reading only a portion of one Upaniṣad may think he has determined its meaning, whereas someone studying all the Vedas may encounter multiple apparently conflicting statements and consequently have even greater doubts.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8075,6 +9220,11 @@ What is the proof for the Veda-hood of the Gāyatrī mantra seen by Viśvāmitra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Lord's śāstra is adopted to remove precisely those doubts; far from criticizing the Vedas, it shows that the Vedic meaning is determined through the Pañcarātra given by the very Lord who is their source.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8106,6 +9256,11 @@ Now, since it is found in the introductions to the Ṛg-veda commentary and else
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Uparicara Vasu performed a sacrifice using a flour-made animal
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8138,6 +9293,11 @@ For otherwise: _The ignorant, the faithless, and the doubting-souled perish; not
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+because he had learned from the procedure of the exclusively devoted inhabitants of Śvetadvīpa, as presented by Vyāsa, that this was the Vedic meaning of the animal rite. He performed it in opposition to those Brahmins who delighted in the slaughter of animals contrary to it.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8171,6 +9331,11 @@ since they do not contain false teachings, they are cited as authoritative in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+As he said:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8205,6 +9370,11 @@ Here the words sāttvika, rājasa, and tāmasa are to be understood as indicatin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“O king,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8238,6 +9408,11 @@ Here the words sāttvika, rājasa, and tāmasa are to be understood as indicatin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+this is the conclusion I have determined in the Vedas: one should not desire a dharma consisting of violence; the sages have taught this.” And all Dharmaśāstras proclaim: “Nonviolence is the highest dharma.” Vedic passages that appear to prescribe animal killing must be interpreted in accordance with this. Wherever possible, the meaning of statements such as “Let one desiring heaven sacrifice” should be implemented by using flour animals rather than accepting violent sacrifice. Where violence is explicitly prescribed, it results in harm to those qualified for the three Vedas.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8270,6 +9445,11 @@ The Metaphysical Content of the Pāñcarātra The opening verse of the section o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Chāndogya* says: “Then austerity, gifts, straightforwardness, nonviolence, and truthfulness
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8302,6 +9482,11 @@ The Metaphysical Content of the Pāñcarātra The opening verse of the section o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—these are its sacrificial fees.” In its representation of the fivefold knowledge as a sacrifice, nonviolence and the other qualities are thus regarded as its fees, indicating that the sacrifice is incomplete without them.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8335,6 +9520,11 @@ The Metaphysical Content of the Pāñcarātra The opening verse of the section o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Just as an injunction that food, drink, and clothing are the sacrificial fees means that the sacrifice is incomplete without them, this passage favors sacrifice performed nonviolently. Hence Lord Kṛṣṇa, when discussing sacrifices characteristic of the Tretā age in the Gītā, says: “Thus many kinds of sacrifices are spread out in the mouth of Brahman.” Although he describes numerous sacrifices, he presents none whose nature is violence.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8367,6 +9557,11 @@ while the āgamas are primarily concerned with describing the vyūha, their subj
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+He proceeds to say:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8396,6 +9591,11 @@ and hārda forms
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Better than a sacrifice consisting of material offerings is the sacrifice of knowledge,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8425,6 +9625,11 @@ _परमसंहिता_ आदि में है। _[द्विती
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+O scorcher of foes.” He commends the nonviolent over the violent and describes the former kinds alone. There is no doubt that all four classes of devotees mentioned in: “Four kinds of people worship me,” may practice Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8454,6 +9659,11 @@ Even though the vyūha forms of Vāsudeva can be a secondary sense, the particul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The distressed and other seekers continue their worship of the Lord even after obtaining the desired results, until they attain the Lord himself, so their performance of Pañcarātra observances is especially fitting. The *Viṣṇutilaka* speaks of apparent disagreement between those devoted to the three Vedas and the Pañcarātras: “The followers of the three Vedas and of Pañcarātra are opposed to one another.” After explaining the circumstances of such opposition separately, it establishes the Pañcarātra's authority in their reconciliation. Its authority is thus evident to adherents of three major philosophical schools. The opponent claims Śaṅkara himself rejected it, but we have already shown his actual position and that the authors of the *Bhāmatī*, *Kalpataru*, and *Parimala*, following him, establish its authority. **The position of other schools and the universal usefulness of Pañcarātra** Even those who suppose that the individual self ultimately becomes identical with Brahman merely cultivate that conception while embodied; they do not directly perceive such identity. They too may worship the Lord, although for them worship is undertaken to develop the conception of identity. Hence the saying: “Those who worship my own image, remember me, and recite my qualities incur no sin.” Another verse cited as Pañcarātra says: “Until liberation there is difference between the soul and the Supreme; for the liberated there is no difference, since the cause of difference is absent.” The author of the *Bhāmatī* quotes it as supporting identity.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8487,6 +9697,11 @@ Even though the vyūha forms of Vāsudeva can be a secondary sense, the particul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Parimala*, when explaining the *Kalpataru*, says that if the quoted passages teach not the origination of the soul but its identity with Brahman,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8520,6 +9735,11 @@ the six Vedic auxiliaries, the two subsidiary disciplines of Mīmāṃsā and Ny
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+the latter too contradicts Śruti and must be interpreted figuratively. Thus these authors apparently take soul
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8549,6 +9769,11 @@ and to stand against it, [claiming] its invalidity, is nothing but the hidden ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+–Brahman identity to be a Pañcarātra doctrine. Alternatively, the *Bhāmatī* quotes the “until liberation” verse, but there is no evidence that it is actually found in the Pañcarātra. Accordingly Vedānta Deśika did not quote it when citing the opponent's sayings in the *Paramatabhaṅga*. Such statements should not be honored by learned devotees of Hari who follow the ancient nondualistic tradition. We have thus explained the position of Śaṅkara's Advaita. The high regard for Pañcarātra evident in Yādavaprakāśa, an Advaitin who held the world real and whose appeal to the Mahopaniṣad and other authorities suggests acknowledgment of Nārāyaṇa's supremacy, can be inferred from Vedānta Deśika's *Tātparyacandrikā*. In commenting on the statement: “Such a birth is indeed especially hard to obtain
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8578,6 +9803,11 @@ Yoga as the teaching of Hiraṇyagarbha in its suppression-yoga and karma-yoga f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+in this world,” it cites Yādavaprakāśa's description of successive levels attained at death by yogins.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8607,6 +9837,11 @@ here too: 'Sāṃkhya, Yoga, Vedas, Pāñcarātra, and Pāśupata
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+One who dies after the lowest accomplishment is born in Śvetadvīpa or gains residence in the Lord's world.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8637,6 +9872,11 @@ And the statement that this Ekāyana is the root of all the Vedas stands as some
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+With greater attainment he becomes a companion of Viṣṇu; above that a chief among his attendants;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8667,6 +9907,11 @@ which is primarily devoted to worship, is understood as directing toward metaphy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+above that a gatekeeper; higher still a servant who massages the divine limbs;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8700,6 +9945,11 @@ who worship without knowing the supreme Lord, the nature of individual souls, an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+then a minister possessing independent lordly powers; and with full success in yoga, the liberated soul obtains communion with the Lord and supreme divine power.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8735,6 +9985,11 @@ who worship without knowing the supreme Lord, the nature of individual souls, an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Such, he says,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8766,6 +10021,11 @@ This is why even the Vaikhanasas include both knowledge
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+is the order taught in Vaiṣṇava yoga scriptures. Bhāskara's Advaitins too appear to be Vaiṣṇavas bearing triple staffs, as understood from commentaries on Manu such as Kullūka Bhaṭṭa's.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8795,6 +10055,11 @@ In due course, observing that those very people engaged in the threefold [Veda] 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+But why dwell on little-known views? Dvaitins visibly regard Pañcarātra as especially authoritative, and, instead of merely carrying the Sudarśana and Pāñcajanya symbols, establish the practice of bearing the five heated weapon marks. What further debate about its authority is needed when three schools accept it? The same may be observed in other systems.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8824,6 +10089,11 @@ PART TWO: THE METAPHYSICS OF THE PĀÑCARĀTRA The Pādma-Saṃhitā's Metaphysi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Some may say: “Let Pañcarātra be authoritative, but its qualified practitioners are other people;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8853,6 +10123,11 @@ PART TWO: THE METAPHYSICS OF THE PĀÑCARĀTRA The Pādma-Saṃhitā's Metaphysi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+it offers us nothing.” We reply by adducing the Mahābhārata. The Mahābhārata is foremost in accepting its unshakeable authority, and it follows that Bādarāyaṇa cannot have intended to establish its invalidity.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8886,6 +10161,11 @@ describing the Lord with 'holding two hands and one face'273 and so on, then nam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Thus Viśiṣṭādvaitins interpret the *Utpattiasaṃbhavādhikaraṇa* as refuting the supposed invalidity of Pañcarātra, and Dvaitins take it as refuting a Śākta doctrine.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8921,6 +10201,11 @@ After stating that a second Vāsudeva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In the Ādiparvan the story is told of Uparicara Vasu, son of the Paurava family, a king devoted to dharma and hunting. After laying down his weapons to perform austerities, Indra and the other gods, seeing that he could become Indra through penance, persuaded him to desist and bestowed on him a crystal aerial chariot fit for the gods, a protective Vaijayantī garland, and a Vaiṣṇava staff protecting the virtuous. He was made guardian of the fertile kingdom of Cedi and became known as Uparicara;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8953,6 +10238,11 @@ After stating that a second Vāsudeva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+he performed an annual Indra-banner festival.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -8983,6 +10273,11 @@ Saying “I am the same toward all beings; none is hateful to me, nor dear,”<s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+When his wife Girikā had completed her purificatory bath
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9012,6 +10307,11 @@ Whether one speaks of non-dualism of efficient
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and awaited him, he went to the forest on his ancestors' instruction to hunt.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9041,6 +10341,11 @@ and material cause (nimitta-upādāna-advaita),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Thinking of his beautiful wife, he emitted seed and dispatched it to her through a hawk, so that it would not be wasted.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9070,6 +10375,11 @@ or non-dualism of a specific entity characterized as such a cause
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Falling into water, it was swallowed by a fish and produced a boy and a girl. When the extraordinary children were brought before the king he accepted the boy and gave the girl to a fisherman. This girl, Matsyagandhā, became Satyavatī and, through the sage Parāśara, gave birth to Kṛṣṇa Dvaipāyana Vyāsa.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9099,6 +10409,11 @@ or non-dualism of a specific entity characterized as such a cause
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Vyāsa later describes this honored Uparicara Vasu, his own maternal grandfather, in another book.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9129,6 +10444,11 @@ _Whatever rites are performed by those whose minds have gone to the [Lord] alone
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+When Brahmins who favored sacrifices using flour animals disputed with gods greedy for animal flesh, Vasu was asked to mediate. He asked which was the gods' side and answered accordingly, whereupon Brahmin sages cursed him to fall because he had spoken against scripture. From his elevated position he entered the netherworld and, through the Lord's grace, gradually rose again. These accounts show that Vasu followed the rites of the three Vedas and worshipped all the gods. Later he became devoted to the five daily periods: “In that great man's house Brahmins familiar with the five observances, devotees of the Lord, ate first.” Following the Pañcarātra's fivefold observances and offering the flour-animal sacrifice, Vasu brought forward Bṛhaspati as priest and made an oblation to the Lord.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9160,6 +10480,11 @@ The term 'nirguna' recalls the Sāṃkhya doctrine of the three guṇas (sattva,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Lord appeared and accepted it, but Bṛhaspati became angry: “Why is this Viṣṇu not visible to me? You have prohibited the animal and made one of flour.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9193,6 +10518,11 @@ As the Gītā makes clear — 'The actions are performed by the guṇas of prak�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+You see the Lord always; why should I not see him?” Vasu replied soothingly: “Animal slaughter is prohibited by the mantras of the Yajurveda and other Vedas. I do not prohibit those given to violence; as one exclusively devoted, I shall see Hari.” Then the officiating sages Ekata, Dvita, Trita, and others said that they were mind-born sons of Brahmā. Through a thousand years of austerity they had become motionless like logs near the northern side of Mount Meru, by the Ocean of Milk, when a disembodied voice directed them north to Śvetadvīpa. There they saw white-clad or luminous exclusively devoted persons, wholly intent on mental repetition, hands folded, reciting “Victory to you, lotus-eyed Lord,” and familiar with the five daily periods.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9227,6 +10557,11 @@ As the Gītā makes clear — 'The actions are performed by the guṇas of prak�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+A voice told them:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9259,6 +10594,11 @@ As the Gītā makes clear — 'The actions are performed by the guṇas of prak�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Return as you came. You cannot now see the Lord there.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9292,6 +10632,11 @@ The analogy given above also confirms this: 'Just as this entire [world] is perv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In the Tretā age of the Vaivasvata Manvantara you shall become helpers.” These sages said that even through austerities and oblations to gods and ancestors they had not seen the Lord; how then could Bṛhaspati insist that he must see him? This establishes the similarity between the five-period observances of Vasu and of the inhabitants of Śvetadvīpa, their acceptability even to followers of Vedic observance such as Bṛhaspati, and the fact that those devoted to the five periods also perform Vedic sacrifices properly. Ekata and the others subsequently became promulgators of Pañcarātra. In the Vaiṣṇava Dharmaśāstra section of the Aśvamedhikaparvan, Yudhiṣṭhira asks the Lord: “How are you to be worshipped? What forms do you possess?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9342,6 +10687,11 @@ As many beasts would serve one man, so does each single man serve the gods. When
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+What do the Vaikhānasas teach, and what do the Pañcarātrikas teach?” He answers
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9391,6 +10741,11 @@ As many beasts would serve one man, so does each single man serve the gods. When
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+that he may be worshipped through Vedic mantras such as the eight- and twelve-syllabled ones, or under the Pañcarātra names Vāsudeva, Saṅkarṣaṇa, Pradyumna, and Aniruddha, or under the Vaikhānasa names Puruṣa, Satya, Acyuta, and Aniruddha.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9425,6 +10780,11 @@ Thus the specific qualified form of cause-effect relationship (viśiṣṭa-rūp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The forms do not differ;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9457,6 +10817,11 @@ They are born again through him; they do not dissolve anywhere. He who holds the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+only their names differ.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9487,6 +10852,11 @@ Even so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+He states the nature of true devotees: “Those who worship no other deity, love my devotees, and take refuge in me alone are called my devotees.” The text further describes the requisite conduct.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9517,6 +10887,11 @@ Rāmānuja, following the Upaniṣads, established that atomicity (aṇutva) is 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Consistent with the four Vedas, in the Kṛta age on the great mountain Meru, the unsurpassed dharma of the world was uttered through seven mouths.” “This great Upaniṣad, consistent with the four Vedas and with the conclusions of Sāṅkhya and Yoga, is called Pañcarātra. Arising from Nārāyaṇa's mouth, it was proclaimed again by Nārada in Brahmā's abode exactly as he saw and heard it, dear one.” “Here dharma, wealth, pleasure, and then liberation are expounded.” “From this Svāyambhuva Manu himself will proclaim the rules of dharma; and when Uśanas and Bṛhaspati are born, they too will proclaim śāstra ...” Every word of these verses deserves attention. As the *Śrutaprakāśikā* establishes, the Mahābhārata carefully distinguishes places, times, promulgators, speakers, hearers, textual traditions, the dharma taught, its practitioners, fruits, and the deity giving those fruits, and thereby establishes Pañcarātra's authority with great respect. Again the Mahābhārata's Śāntiparvan, chapter 336, begins: “Indeed Lord Hari is pleased with all exclusively devoted worshippers, and himself reverently accepts the worship they offer by the prescribed method.” It relates that in Brahmā's mental birth the exclusive dharma was obtained through the Vaikhānasas by way of Pheṇapa, and in the birth from the eyes by the Vālakhilyas through Soma and Rudra;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9547,6 +10922,11 @@ Thus this passage [confirms] that which was established by the Brahmasūtras as 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and in his birth from speech it was obtained by Suparṇa Ṛṣi and others. When Brahmā was born from hearing, Nārāyaṇa instructed him: “Receive from me the dharma known as Sāttvata, and establish by it the created Kṛta age in due order.” “From then the Sāttvata dharma pervaded the worlds and endured.” In the Svārociṣa Manvantara it was studied by Sanatkumāra and others.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9577,6 +10957,11 @@ Thus this passage [confirms] that which was established by the Brahmasūtras as 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In Brahmā's birth from an egg this dharma spread through Barhiṣad, and in his birth from the lotus it was studied by Brahmā, Dakṣa, his descendants,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9606,6 +10991,11 @@ Thus this passage [confirms] that which was established by the Brahmasūtras as 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Vivasvat, Manu, Ikṣvāku, and others. Thus Sāttvata dharma is described as open to all. The eighth verse says that the Lord himself sang the Gītā when Arjuna was dejected, and thereby declares the agreement of the two teachings. Other passages say: “He should be worshipped and served by Brahmins, Kṣatriyas, Vaiśyas, and Śūdras possessing the prescribed qualifications and remaining engaged in their proper duties.” “At the end of the Dvāpara age and the beginning of Kali, what was taught by Saṅkarṣaṇa according to the Sāttvata procedure ...” “A householder, student, forest-dweller, or renunciant wishing to attain perfection —which deity should he worship?” These passages show that Pañcarātra worship, resplendent with its fivefold daily observances, is applicable to every varṇa and āśrama, to be adopted by all while properly performing the duties enjoined by their own Vedic branches and Sūtras. The Vaikhānasa path is likewise Vedic and concerned with exclusive devotion, but there is no clear indication that it should be practiced by Vaiṣṇavas outside the great tradition following Vikhana's Sūtra. The Mahābhārata does not hold it forth as a universal practice, whereas Pañcarātra is acclaimed as the “unsurpassed dharma of the world.” Hence non-Vaikhānasa devotees may honor that path without undertaking its procedures themselves.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9635,6 +11025,11 @@ The analysis of the Pādma's description of the three types of liberation — th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Pañcarātra texts also expressly allow people beyond those born in its particular lineages to practice its rites.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9667,6 +11062,11 @@ they are free from affliction. This alone is stated in the Vedāntas as the supr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pādma says: “Brahmins consecrated by that primordial Ekāyana Veda, which teaches the true Brahman, are qualified for the primary procedure;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9699,6 +11099,11 @@ This alone is the supreme goal among all goals of supreme liberation.'336 Sāyuj
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+other classes beginning with Brahmins become qualified through initiation in the prescribed order.” This means
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9728,6 +11133,11 @@ equality in enjoyment alone, not equality in the experiencing subject.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+that practitioners of the four Pañcarātra siddhāntas grounded in the Ekāyana branch, who have received their natal
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9757,6 +11167,11 @@ There is no contradiction between sāyujya and kaiṃkarya.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and subsequent sacraments according to that tradition, may worship the Lord in temples.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9786,6 +11201,11 @@ The Existence of Multiple Transcendent
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Those studying other branches of the Vedic tree and receiving the rites of conception and so forth according to their Sūtras likewise become eligible for that worship on receiving Pañcarātra initiation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -9815,6 +11235,11 @@ and Cosmic Realms From the Pādma-saṃhitā:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If their connection with Pañcarātra were improper, the text would not permit it. The *Viṣṇutilaka* says: “Of all initiations, the one called the five sacraments is said to be best; it alone delights Hari. Branding, the sacred mark, the name, the mantra, and, fifth, worship: this fivefold initiation pleases the God of gods. One initiated through it may perform the rites everywhere.” Brahmā taught this to Agastya. One may readily say that the Pañcarātra text *Viṣṇutilaka* is the source of much contemporary Śrīvaiṣṇava practice across its traditions.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11033,6 +12458,11 @@ this five-time practice is said to apply to 'both classes of eligible practition
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Its acceptance by Yājñavalkya** In the Vaikhānasa work of Atri it is said:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11064,6 +12494,11 @@ this five-time practice is said to apply to 'both classes of eligible practition
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“In times of emergency, Yājñavalkya and others successively accepted Tantric rites mixed with mantras belonging to Ekāyana.” Praising the Pañcarātra as accepted even by Yājñavalkya and others who had their own Vedic affiliations indicates that Vaikhānasas too approve other people's eligibility for Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11093,6 +12528,11 @@ The Role of Temple Worship Among the kaiṃkaryas, some are of the form of ājñ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+This mention of Yājñavalkya invites further consideration.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11122,6 +12562,11 @@ Those who have taken up anujñā-kaiṃkarya should perform it fully, with all i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The hereditary priests presently officiating in Pañcarātra temples often study the Śukla Yajurveda and follow the Kātyāyana Sūtra;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11151,6 +12596,11 @@ Pradyumna, and Aniruddha:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+the promulgator of their branch is Yājñavalkya.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11182,6 +12632,11 @@ This is the teaching in the āgama-prāmāṇya of the Blessed Yāmunācārya:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The introduction to the Adyar edition of the *Lakṣmītantra* quotes verses from Nāgeśa's *Kāṇvaśākhāmahimasaṃgraha*: “This branch of the White Yajurveda is called the first, the original branch, and also Ekāyanī.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11214,6 +12669,11 @@ even for those engaged in the optional kaiṃkarya of temple worship, the lack o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It is known as the Yajus not grown stale, and as the sole means to liberation, among various other names. The reasons for those names, each well-founded, are explained at length in its eulogies.” Yājñavalkya's life is familiar from the Viṣṇupurāṇa and other texts. He learned the Veda under Vaiśampāyana and was deeply devoted to his teacher, yet because he slighted his fellow students, his teacher ordered him to relinquish what he had learned and go away. Through yogic power he brought the Veda forth from his mouth in the form of flesh and bones, worshipped the sun, and asked for a Vedic portion unknown to his teacher. He received the unstale Śukla Yajurveda. His fellow students took the form of partridge birds and swallowed the Veda he had disgorged; hence the name Taittirīya. Thus Yājñavalkya, originally a Taittirīya student, received another Yajurvedic branch from the sun. How was the sun able to teach another branch? Surely because it was a portion of Ekāyana, the original Veda, which was accessible to all. The sun also regarded Yājñavalkya as one who would continue to follow the Kātyāyana Sūtra. The name “unstale” suggests the connection with Ekāyana: being the teaching of exclusive devotion to the Lord and available to all, even after many births and long delays, Ekāyana never grows stale. Vedic portions concerned with other deities are accepted at one time and disregarded at another and thus are “stale” in this special sense. A distinguishing feature of the White Yajurveda is that its Īśāvāsya Upaniṣad occurs within the Saṃhitā portion belonging to the ritual part.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11246,6 +12706,11 @@ rightly gathering it together, like butter from the ocean,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Such a Brahman-centered Upaniṣadic passage is not found in that position in other Vedas;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11279,6 +12744,11 @@ it was revealed by this Brahman, the presiding deity of knowledge,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+this supports the claim
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11310,6 +12780,11 @@ give both enjoyment and liberation, are the śāstras.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+that Śukla Yajurveda belongs to Ekāyana. The latter teaches actions precisely as worship of the Supreme Brahman, and that is the purpose of the Upaniṣad as well. Therefore all persons, like Yājñavalkya and others, are qualified for the Pañcarātra's worship of the Lord. In the *Vaikhānasavijaya* we have also shown from Vaikhānasa texts that its devotion to the Lord, though following the Taittirīya and other traditions, depends upon the original Veda from which those branches proceed. **Universal applicability shown by the Śrī Bhāgavata** When Uddhava questions Śrī Kṛṣṇa in the eleventh book of the Śrī Bhāgavata, Kṛṣṇa explains both Vaikhānasa and Pañcarātra procedures, dividing worship into Vedic, Tantric, and mixed: “Vedic, Tantric, and mixed.” In discussing the worship of properly consecrated images he says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11339,6 +12814,11 @@ After teaching these, the divine śāstras [follow].'431 The Pāñcarātra's exc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“By both Veda and Tantra, for attaining both [purposes] through worship of me.” This shows that even persons who follow Vedic practice may fittingly adopt the necessary parts of Tantric practice.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11368,6 +12848,11 @@ After teaching these, the divine śāstras [follow].'431 The Pāñcarātra's exc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Vaikhānasas too may draw upon it** Indeed Vedānta Deśika shows that even Vaikhānasas can draw upon Pañcarātra in matters such as mantras and ritual manuals. The Pañcarātra texts explain fully the derivation, accomplishment, and application of the eight-syllabled and other mantras of the Lord, including Vedic mantras adopted by Vaikhānasas. The *Ahirbudhnya Saṃhitā* describes the gross, supreme, and subtle meanings of the mantras. Likewise, although Smṛtis such as those of Yājñavalkya prescribe worship and obeisance to images,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11397,6 +12882,11 @@ applicable to all four varṇas and āśramas, found in full in the Viṣṇutil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+one must turn to the Vaikhānasa and Pañcarātra together for full instructions concerning the fashioning, consecration, and worship of images, since elsewhere these matters are incomplete or treated as already known.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11427,6 +12917,11 @@ Bhāradvāja-saṃhitā, and other texts of the today's Śrī-Vaiṣṇava tradi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In the same way, the Vaikhānasa may depend on Pañcarātra for matters of mantra, *nyāsa*, repetition, and practice.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11457,6 +12952,11 @@ establishing the dharma for the welfare of all people in village and city temple
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The maxim says: “A wise man should gather the essence from many great scriptures, as a bee gathers it from flowers.” Therefore it is right to take whatever is needed from various sources.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11486,6 +12986,11 @@ Or it may be said to be a showing of the future divisions.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Although Vaikhānasas ordinarily do not accept Pañcarātra's five-sacrament initiation for themselves, Kṛṣṇa says at Dvārakā: “Those lacking the marks shall not enter until my arrival.” The requirement of the conch and discus marks indicates common applicability across Vedic and Tantric worship and across the social classes.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11515,6 +13020,11 @@ The Author's Concluding Verses From the Lord's own mouth,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Vaikhānasas, however, suppose that their own different marks suffice even without heated conch and discus marks. The Nāradīya Saṃhitā says: “Those whose ancestral line has performed the sacraments beginning with conception according to its own Sūtra, or according to the Pañcarātra path ...” Such persons, continuing their inherited observances, may worship the Lord; universal applicability is explicit. The Pārameśvara and other Saṃhitās enjoin daily acts such as twilight worship according to one's own Sūtra before prescribing worship of the Lord. The Pañcarātra is therefore useful for every purpose. Indeed the Pārameśvara expressly states that the Lord taught the three jewel Saṃhitās to mixed practitioners —including Śāṇḍilya, who studied the three Vedas
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11544,6 +13054,11 @@ Pañcarātra texts numbering more than a million were uttered in ancient times;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—because practicing the pure worship prescribed by the Āgamasiddhānta was difficult. How, then, can one doubt its general applicability?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11574,6 +13089,11 @@ Seeing the decline of strength and knowledge, they were condensed into summaries
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If Vaikhānasas wish voluntarily to worship according to procedures common to all in Pañcarātra,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11604,6 +13124,11 @@ Even among these, whatever is available today has been made accessible to schola
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+or are asked by devotees to serve in a temple consecrated according to Pañcarātra, it is especially fitting for them to receive the fivefold initiation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11635,6 +13160,11 @@ Who today has the capacity to fully know the knowledge-power [contained] in thos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Nothing in this impairs their worship at home by the Vaikhānasa path. What is reasonably forbidden in Pañcarātra temples is worship performed by an uninitiated Vaikhānasa according to the Vaikhānasa path.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11669,6 +13199,11 @@ May those saṃhitās be received with reverence by the pure sacrificers
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In any event, their reliance on Pañcarātra for mantras and similar matters remains apparent, for both Vaikhānasa and Pañcarātra scriptures were formerly innumerable while only a few are now available, making it difficult to determine every mantra from the extant Vaikhānasa texts alone. Vaikhānasas also accept *prapatti*, as is evident from their Vedānta writings. The words “surrender” and “taking refuge” are generally known, but the specific procedure must be determined from Pañcarātra. Scripture is not unnecessary even for obvious distinctions: “Concerning the two terms ‘this is merit’ and ‘this is sin,’ people even down to a Caṇḍāla have little need of instruction.” Yet, though one may know that merit and demerit exist, the precise acts constituting each cannot be known without scripture. Likewise, even if surrender is understood generally, its definition can be learned from Bharata Muni's statement: “Prapatti or surrender is the prayer, accompanied by great confidence, that he alone be the means to one's desired end, which cannot be accomplished by any other means.” The actual performance of surrender together with its auxiliary factors is nevertheless difficult to understand without Pañcarātra. In the appropriate respects, therefore, Pañcarātra is a resource for everyone.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11701,6 +13236,11 @@ May those saṃhitās be received with reverence by the pure sacrificers
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**How Pañcarātra differs from Pāśupata and related teachings** It may be objected that, on this reasoning, one who wishes to worship Paśupati must equally honor Pāśupata. Certainly
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11734,6 +13274,11 @@ And by the word “of the whole” one should not establish that even each singl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—why should anyone be hostile to that? Vedānta Deśika says in the *Nyāyapariśuddhi*, while discussing Sāṅkhya and the other disciplines among the fourteen traditional fields of learning: “Sāṅkhya, Yoga, Pāśupata, and Pañcarātra too are different divisions of Dharmaśāstra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11763,6 +13308,11 @@ The elaboration of the goddesses, the eternal attendants, the teachers, those wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Sāṅkhya teaches the yoga of knowledge, whose object is contemplation of the self in its purified state. Yoga teaches the discipline of action culminating in samādhi. Pāśupata instructs in worship of Paśupati by those who have not yet fully understood [the supreme truth].
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11792,6 +13342,11 @@ The description of the forms and worlds of other deities; The analysis of the qu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Pañcarātra teaches exclusive worship of the Lord by those who have understood it. These systems sometimes depend on one another. If they conflict, greater or
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11821,6 +13376,11 @@ The making of clay, wood, and metal images; the design of the mūrti; The constr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+lesser authority is determined by agreement with the Veda; any part contradictory to the Veda is rejected.” [न्या. प. p. 287, 8] How, then, does Bādarāyaṇa refute Sāṅkhya and the others in the Brahmasūtras? As stated already, he refutes those parts founded upon reasoning that contradict the Veda. Pañcarātra is distinctive because it does not attempt, as Pāśupata does with the Lord's existence, to establish doctrine merely through reasoning. It chiefly determines Vedic meaning; and as it is said to come from the mouth of the Lord, who is devoid of ignorance, error, and incapacity, there is no basis for suspecting the impossibility of its divine authorship.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11851,6 +13411,11 @@ The purification of all mantras, Vedic and non-Vedic, and the clarification of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Hence the whole original Pañcarātra is authoritative.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11882,6 +13447,11 @@ The purification of all mantras, Vedic and non-Vedic, and the clarification of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Its authority on two grounds** On examination, Pañcarātra is authoritative on two grounds: it arises directly from the compassion of the omniscient Lord, and it agrees with the Vedas. Vyāsa himself clearly describes the former in the Mahābhārata. He raises the question: “Sāṅkhya, Yoga, Pañcarātra, the Vedas, and Pāśupata
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11914,6 +13484,11 @@ The wondrous design of kuṃḍas, mudrās, and maṇḍalas; The description of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—do these all have one foundation, sage, or are their foundations separate?” Sāṅkhya, Yoga, and Pāśupata are taught respectively by Kapila, Hiraṇyagarbha, and Paśupati. The Veda is uncreated; its teacher is the great sage Apāntaratapas, a portion of the Lord, free from possible error and negligence, and there is no dispute over the Veda's sequence of syllables and accents. But the whole Pañcarātra was authored and spoken by Nārāyaṇa himself.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11945,6 +13520,11 @@ The wondrous design of kuṃḍas, mudrās, and maṇḍalas; The description of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The superiority is therefore determined by differences in the composers and teachers. How did Apāntaratapas obtain the Veda?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11969,6 +13549,11 @@ The wondrous design of kuṃḍas, mudrās, and maṇḍalas; The description of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Scripture says: “I, desiring liberation, take refuge in that God who first created Brahmā, imparted the Vedas to him, and illumines understanding concerning the self.” Apāntaratapas might have become proficient in teaching through the grace of four-faced Brahmā, who had received all the Vedas from his creator, the Lord; alternatively, the Lord himself in the form of Apāntaratapas may have taught them directly.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -11993,6 +13578,11 @@ Observing the scarcity of the qualified for this Kṛta-age dharma in another ag
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Meaning of the Śvetāśvatara passage** A related point deserves notice. The verse beginning “He who created Brahmā” comes from the *Śvetāśvatara Upaniṣad*. It indicates that the Lord began creation with Brahmā in order to disseminate the Veda; the Veda is disseminated to illuminate understanding of the self; its fruit is the desire for liberation and the undertaking of means to obtain it; and that means is surrender or *prapatti*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12017,6 +13607,11 @@ _At the beginning of the Tretā age, for the accomplishment of enjoyment and lib
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Thus the Supreme Person may be likened to a cultivator whose creation exists to nourish the crop of surrender on earth. This implies that he also promulgates Pañcarātra to elaborate the nature of surrender, its constituents, and subsidiary practices. It is authoritative because it is composed by that same Supreme Person.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12041,6 +13636,11 @@ _At the beginning of the Tretā age, for the accomplishment of enjoyment and lib
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Sāṅkhya and the other systems lack a composer of this unsurpassed kind, so teachings in them that contradict it are not acceptable.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12065,6 +13665,11 @@ yet that was accepted, for the viewing of the aforesaid sacrifices._ _A doubt ab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Veda is unquestionably authoritative, and the saying: “A Smṛti contrary to Manu's meaning is not praised,” indicates that even the statements of other sages may not be trusted where they conflict with Manu.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12089,6 +13694,11 @@ you should now dispel it._ The blessed Lord said: _True is this, O greatly wise,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+How much more clearly should the words of the omniscient sovereign Lord prevail over statements in Sāṅkhya and Pāśupata? What of teachings in Pañcarātra not expressly found in the Veda? The answer is already provided by Śaṅkara's own commentary. In the first part of the *Śāstrayonitvādhikaraṇa*, to establish the Lord's omniscience, Śaṅkara observes that we infer the learning underlying an author's work and that the author actually possesses much more knowledge than his work reveals, because no one can set down everything he knows.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12115,6 +13725,11 @@ you should now dispel it._ The blessed Lord said: _True is this, O greatly wise,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Consequently the maker of the Veda must know numerous truths that the Veda itself does not convey. In this way, according to Śaṅkara's reasoning, the Lord who governs all compassionately discloses through Pañcarātra truths directly known to him, not stated in the Vedas, and devised for the good of all according to changing circumstances. Their authority is therefore established. Some accordingly say that if Śruti and Pañcarātra appeared to conflict on acts, the choice would resemble an option between two Śruti procedures, rather than an automatic overruling of Pañcarātra by the Veda. In fact no actual contradiction is found. Thus its authority arises from its omniscient source. **The suspicion that the Lord deceives** A further objection arises. Although omniscience excludes ignorance, negligence, and incapacity, it does not necessarily exclude deliberate deception.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12143,6 +13758,11 @@ you should now dispel it._ The blessed Lord said: _True is this, O greatly wise,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Nor can we say that ordinary clever people deceive while the Lord never does, for scriptures admit that he incarnates as the Buddha and in other forms and deludes many people. A statement instructs: “O mighty-armed Rudra, have delusive scriptures made; I shall cause delusion, which will delude people.” If he deludes through another agent, he can surely delude directly.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12174,6 +13794,11 @@ you should now dispel it._ The blessed Lord said: _True is this, O greatly wise,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The objection therefore claims that, just as the Śaiva Āgamas were composed and propagated by Rudra at his command, he himself composed and propagated Pañcarātra to mislead. The Kūrma Purāṇa says: “Kāpāla, Pañcarātra, Yāmala, Vāma, Ārhata, and such other teachings exist for the purpose of delusion.” But the same text says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12205,6 +13830,11 @@ And the use of mantras referring to other deities in marriage and the like is co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Previously I created the auspicious Pāśupata teaching, more secret than the secret, subtle, the essence of the Vedas, for liberation.” “This Pāśupata yoga is always to be practiced by desireless persons covered in sacred ash who desire liberation, as Śruti says.” Yet the Kūrma elsewhere says: “The Vāma, Pāśupata,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12229,6 +13859,11 @@ The elaboration of the mantra-doctrine through Saṃkarṣaṇa, Pradyumna, Anir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Soma, Lāṅgula, and Bhairava teachings, and other similar systems, are said to be outside the Veda and not to be practiced.” Thus an authoritative Pāśupata and a delusive Pāśupata may be distinguished. Similarly, the *Vāyusaṃhitā* distinguishes Śaiva Āgamas agreeing with Śruti from non-Vedic ones such as the Kāmika. The objector, however, alleges that no such distinction exists in Pañcarātra, so that every Pañcarātra text must be intended to deceive. Another saying claims: “Rudra, urged by Mādhava, made delusive scriptures; Keśava too made them at Śiva's urging.” The objection also cites a story of a Vaiṣṇava called Sāttvata, or Aṃśu, who followed Nārada's instructions and promulgated a scripture accepted by persons of mixed descent, later known under his name as the Sāttvata, in which women, Śūdras, and servants were granted religious eligibility.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12253,6 +13888,11 @@ And in the Āgama-doctrine too: _Where the fourfold-Self is worshipped as [the t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Refutation of the accusation of deception** This objection evidently draws upon Appayya Dīkṣita's *Śivārkamaṇidīpikā*, a commentary on the Śrīkaṇṭha Bhāṣya.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12277,6 +13917,11 @@ And in the Āgama-doctrine too: _Where the fourfold-Self is worshipped as [the t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Both favorable and condemnatory statements concerning Pañcarātra and Pāśupata are available in various works. Some texts predict that, in Kali, Śiva devotees hostile to Viṣṇu, cursed by Gautama, and Viṣṇu devotees hostile to Śiva, cursed by Dadhīci for actions connected with the destruction of Dakṣa's sacrifice, would appear. Contemporary Vaiṣṇavas, though they do not worship Śiva, cannot on that basis be said to hate him. Hundreds of statements praising Śiva, written by leading authorities of the tradition, disprove such an accusation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12305,6 +13950,11 @@ And in the Āgama-doctrine too: _Where the fourfold-Self is worshipped as [the t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If contemporary Śaivas likewise can be shown not to hate Viṣṇu, one should be pleased that Kali has not produced such division among them. If instead there is a deliberate concealment of Viṣṇu's Vedic greatness, Vaiṣṇavas who do not deny Śiva's Vedic greatness are not guilty of a corresponding offense.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12331,6 +13981,11 @@ And in the Āgama-doctrine too: _Where the fourfold-Self is worshipped as [the t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The presence in Pañcarātra of some separate provision for worship by women, Śūdras, Sāttvatas, and persons of mixed descent does not make it unsuitable for Brahmins and others. By the same reasoning, because these classes may practice truth, nonstealing, and nonviolence, Brahmins would be expected to practice falsehood and theft! The Gītā's proper principle is: “For, taking refuge in me, O Pārtha, even those of disfavored birth —women, Vaiśyas and Śūdras —attain the highest state; how much more so virtuous Brahmins and devoted royal sages.” In the Pādma, when discussing the consecrating ācārya, eligibility is denied to certain persons including renunciants, Kṣatriyas, Vaiśyas, and persons of irregular descent.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12358,6 +14013,11 @@ And the elaboration of this is in the Lakṣmī-tantra.”<sup>[235]</sup> Of su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Vārāha states: “Pañcarātra is prescribed for Brahmins, Kṣatriyas, and Vaiśyas;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12387,6 +14047,11 @@ The mantra’s being indicated first, relative to the āgama, is because of the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+it should not even reach the ears of Śūdras and others.” Thus these statements must be reconciled by distinguishing their respective subjects and circumstances.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12417,6 +14082,11 @@ By the manner stated in the Pārameśvara (19.530), through the delineation of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Permission for Śūdras and others to worship unconsecrated images does not necessarily fulfill the formal worship obligations of Brahmins and others. We have already quoted the Mahābhārata as establishing the eligibility of Brahmins.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12441,6 +14111,11 @@ By the manner stated in the Pārameśvara (19.530), through the delineation of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Purāṇic statements conflicting with widely accepted, unquestionably ancient Mahābhārata passages must either be rejected as suspected interpolations or understood in another sense.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12465,6 +14140,11 @@ _Go, all you sages, as you came, from here soon;_<sup>[238]</sup> [though] by a 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Some later Pañcarātra compositions may indeed have arisen in successive ages,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12490,6 +14170,11 @@ that Lord can be seen… O brahmins, when the Vaivasvata period, the Tretā age,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+just as Śaiva Āgamas are divided into Vedic and non-Vedic groups, and may contain much that should be set aside because it conflicts with the earlier tradition.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12515,6 +14200,11 @@ arrives again,<sup>[239]</sup> you shall become helpers for the accomplishing of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+That does not invalidate the ancient Pañcarātra. We shall later describe a “tāmasa Pañcarātra” and principles for distinguishing authoritative and unauthoritative passages. As for the claim that Viṣṇu himself composed delusive teachings under Śiva's direction, it means at most that he aided Rudra in his task of bewildering certain people. Presenting a universal Pañcarātra as intended only for a few lowly groups would itself strengthen attachment to Rudra and
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12539,6 +14229,11 @@ that these sages [would give their] help in the revealing of the mantra-and-othe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+therefore fit the purpose of such deceptive statements. Devout people ought not discard Pañcarātra on the strength of these claims.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -12564,6 +14259,11 @@ thus, and there [naming] “the Sātvata, the Pauṣkara, the Jayākhya, and so 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Otherwise, hearing the Vedas disparaged by the Lord's Buddha manifestation would make Vedic people discard the Vedas themselves. All the purported refutations of Pañcarātra collapse in the same way.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13517,6 +15217,11 @@ and divine sages can hold by their being mantra-accomplished and by their attain
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Examination of Dīkṣita's statements** A little more should be said concerning Śrīkaṇṭha's commentary. Its treatment of the *Paśupatyadhikaraṇa* begins as if the section rejects the Pāśupata, which would naturally suit Śrīkaṇṭha's theological position.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13541,6 +15246,11 @@ The reference of the portion formerly called
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It therefore concludes instead that what is rejected is Hiraṇyagarbha's Yoga tradition insofar as it teaches that the Lord is merely the efficient cause.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13565,6 +15275,11 @@ The reference of the portion formerly called
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The later explanation distinguishes an authoritative Pāśupata from a nonauthoritative version,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13589,6 +15304,11 @@ As the scripture has the self-manifest and other division, so the shrines too ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+comprising Vāmācāra with lack of purity and the Lāṅgula, Kāpālika, Kālāmukha, and other fierce non-Vedic systems.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13613,6 +15333,11 @@ _स्थूल और सूक्ष्म विभाग से [पाँ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It grants the latter some validity for their own non-Vedic practitioners. But consider the matter.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13637,6 +15362,11 @@ From the scripture’s being thus referred to by name, the knowledge of its supe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pāśupata view that prakṛti is the material cause and the Lord only the efficient cause is familiar from Śaṅkara's commentary and elsewhere.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13661,6 +15391,11 @@ It is for just this reason that, if [a shrine] made in accordance with an inferi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The later Śrīkaṇṭha Bhāṣya seeks to establish Śiva's supremacy as Vedic and, since the Vedānta passages undeniably teach a single entity as both material and efficient cause, wishes to identify Paśupati with that cause.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13685,6 +15420,11 @@ hence the several arrangements are to be preserved as they were begun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It searches Pāśupata texts for statements teaching material causality and seeks either to reject their contradictory passages or interpret them differently.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13709,6 +15449,11 @@ hence the several arrangements are to be preserved as they were begun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+We should instead attend to the actual Sūtra wording. The Sūtra:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13733,6 +15478,11 @@ And in the sāttvika-rājasa-tāmasa division too, when considered, since the en
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“[The doctrine] of the Lord [cannot be accepted] because of its inconsistency,” rejects what is stated concerning Paśupati in the Pāśupata Āgamas.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13757,6 +15507,11 @@ the exchange of worshippers is seen to be unfitting. In the shrines
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If the only efficient causality taught there is rejected, does that mean the Lord must additionally be the material cause, or does it mean that even the attribution of universal efficient causality to Paśupati is untenable? This must be examined.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13781,6 +15536,11 @@ the exchange of worshippers is seen to be unfitting. In the shrines
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If Vedānta truly established Rudra's supreme status to the exclusion of Viṣṇu, an explanation granting Rudra both causes might follow.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13805,6 +15565,11 @@ the exchange of worshippers is seen to be unfitting. In the shrines
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+But if the supremacy of Nārāyaṇa is accepted, as it is by Śaṅkara, Yādava, the Dvaitins, and other Vaiṣṇavas on extensive grounds, Rudra —described as Nārāyaṇa's grandson and appearing in the course of individual creation after the cosmic creation cannot be the universal efficient cause at all.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13829,6 +15594,11 @@ Of the statements teaching that the abandoning of the inferior worship-sequence 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Accordingly the Sūtra is intended to reject even the Pāśupata claim of efficient causality, and any Pāśupata assertion of his material causality would likewise contradict the Vedānta.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13853,6 +15623,11 @@ Of the statements teaching that the abandoning of the inferior worship-sequence 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Neither a doctrine of Rudra as solely efficient cause nor as both efficient and material cause can be used to invalidate the Vedānta. Both versions are inconsistent. The attempt to establish the Lord exclusively through reasoning does not succeed, as Śaṅkara has shown. No Vaiṣṇava proves Viṣṇu's existence or supremacy merely through reasoning, nor does Pañcarātra give reason priority over revelation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13877,6 +15652,11 @@ Of the statements teaching that the abandoning of the inferior worship-sequence 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Its entire authority is said to arise from its author, Viṣṇu, whose omniscience and freedom from defect are established by the Veda.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13901,6 +15681,11 @@ it was shown in the Śrī-Pāñcarātra-rakṣā to be devoted to [the sense tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Lord's deception is observed in relation to demonic opponents, not to those who seek refuge.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13925,6 +15710,11 @@ where by force of time the inferior manner, without the superior,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If Nārada, Śāṇḍilya, Ekata, Dvita, Brahmā, and others were deceived by him, then by the same logic the Gītā was preached only to deceive Arjuna into fighting, the Veda was first taught to deceive, Vedic students and ascetics are mere hypocrites, and creation itself exists only for the enjoyment of deception.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13949,6 +15739,11 @@ has come down long-standing, there too, by abandoning it, the grasping of the su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+A thoughtful scholar cannot accept this absurd conclusion.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13974,6 +15769,11 @@ and that, from a gradation of qualified persons,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+So far as Pāśupata displaces Viṣṇu's supremacy and makes Paśupati supreme, it contradicts the Veda and lacks authority
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -13999,6 +15799,11 @@ even where worship is done otherwise by the inferior [person], worship by the su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—a position familiar to those learned in Dvaita, Advaita, Viśiṣṭādvaita, and to impartial Vedic scholars. The later Śrīkaṇṭha Bhāṣya cannot, however elaborate its explanations, establish otherwise. This criticism does not express hatred of Śiva.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14023,6 +15828,11 @@ Here, the fourfoldness being stated by the division into Vedic, śrauta, and mix
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Pañcarātra itself, a teaching of exclusive devotion, prescribes the installation of Śiva, Gaṇeśa, Skanda, Durgā,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14047,6 +15857,11 @@ These names are occasioned by the rootśruti, the śruti proceeding from the div
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Brahmā, and other deities in villages and other places, with the appointment of their appropriate worshippers. The greatness of Pañcarātra, already known from the Mahābhārata, thus stands: being an outpouring of the Supreme Person's compassion, it is wholly authoritative. Just as its authority follows from its flawless author, it is also established by its Vedic basis.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14071,6 +15886,11 @@ These names are occasioned by the rootśruti, the śruti proceeding from the div
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Maitreya and others, though having studied the Veda with its accessories, sought Parāśara and other sages to acquire clarity of meaning through the epics and Purāṇas, hearing such statements as: “The universe arose from Viṣṇu and abides in him alone.” In the same way earlier seekers, despite extensive study of all the Vedas and their auxiliaries, were unable to determine clearly how to serve and worship the Lord in a way conducive to meditation on him.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14095,6 +15915,11 @@ and the division “Vedic-śrauta” is [made] by the twofoldness of the un-obta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+They approached the great teachers, and Pañcarātra was revealed. Its appearance is thus readily explained. **Agreement of the Gītā and Pañcarātra** The teacher of the Gītā, after prescribing bhakti-yoga, says: “If you cannot steadily fix your mind on me, then seek to obtain me through the yoga of repeated practice, Dhanañjaya. If you cannot even practice, be devoted to works for me.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14120,6 +15945,11 @@ and the division “Vedic-śrauta” is [made] by the twofoldness of the un-obta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+By performing actions for my sake, you shall attain perfection.” The Lord first prescribes sustained recollection
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14145,6 +15975,11 @@ and the division “Vedic-śrauta” is [made] by the twofoldness of the un-obta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and familiarity with the object of devotion as conducive to bhakti-yoga, and then prescribes worship of the divine auspicious form to strengthen that familiarity. Rāmānuja's commentary explains “be devoted to my works” as: “Perform with great affection my works
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14169,6 +16004,11 @@ In the _Vaikhānasa-vijaya_ we said thus: “Among the four, one is rooted in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—constructing temples and gardens, setting up lamps, sweeping, sprinkling, plastering, bringing flowers, conducting worship, reciting my names, circumambulating, praising, and bowing.” [भ.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14193,6 +16033,11 @@ at the time of teaching, [there is a division into] two among the doctrines [āg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+गी. 12. 10 रा. भा] The works of Vedic recitation, sacrifice, gift, austerity, and the like, mentioned elsewhere as parts of karma-yoga, belong to the following verse: “Then, self-controlled, renounce the fruits of every action.” They are not meant specifically by the preceding instruction.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14218,6 +16063,11 @@ _उस पद को प्राप्त करके तत्त्वज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Lord's special affection for the *arcā* manifestation is supported by the Ṛgveda and by Śaunaka and other sages.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14243,6 +16093,11 @@ _उस पद को प्राप्त करके तत्त्वज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+He therefore begins his account of types of karma-yoga with deity worship: “Some yogins worship through the divine sacrifice.” Elsewhere he says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14267,6 +16122,11 @@ _उस पद को प्राप्त करके तत्त्वज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Worshippers of the gods go to the gods.” In this discussion encompassing both embodied and unembodied divine worship, he calls attention to the unusual excellence of worship offered to his own image. Unlike the terrible animal offerings and sacrifices presented to other deities, such as the episode of Jaḍabharata in the Bhāgavata, worship of his image is gentle: “Whoever offers me with devotion a leaf, flower, fruit, or water —I accept that devotional gift from one of purified self.” One could not replace the prescribed cooked offerings and cakes of a Vedic sacrifice with leaves and flowers; this verse is therefore concerned with image worship and the Lord's intimate service by those exclusively devoted to him. The *Tātparyacandrikā* confirms this from parallel Smṛti passages following the same sequence as Gītā chapter twelve: “If you cannot place your mind there, continually practice yoga day and night, intent on the repeated discipline. If you are incapable of that, be constantly devoted to the great Lord's kriyā-yoga as taught by Brahmā.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14291,6 +16151,11 @@ this is by consideration of the entitlement to the āgama-named doctrine,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Yoga is the principal cause of liberation, O lord of the descendants of Diti, and kriyā-yoga is its supreme auxiliary.” The word *kriyā-yoga* is well known in Pañcarātra for temple building, consecration, worship of ācāryas, and related services.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14316,6 +16181,11 @@ which is qualified for by the desireless persons inclined to the Kṛta-age dhar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In the Śrī Bhāgavata Uddhava petitions Kṛṣṇa: “Lord, explain kriyā-yoga —the worship of you by which Sāttvatas worship you in their various ways, O foremost Sāttvata. Sages such as Nārada, Vyāsa, and Bṛhaspati repeatedly declare this the highest good for people. It issued from your lotus-mouth; the unborn Brahmā taught it to his sons headed by Bhṛgu, and Lord Bhava taught it to the Goddess.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14342,6 +16212,11 @@ which is qualified for by the desireless persons inclined to the Kṛta-age dhar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It is approved for all classes and stages of life; I consider it the highest good even for women and Śūdras, O giver of honor. Lotus-eyed Lord of the lords of the universe, explain to your attached devotee this means of release from bondage to action.” Someone takes the statement: “In the absence of Vedic mantras, or by those prescribed in Pañcarātra,” to mean that Pañcarātra is intended only for mixed communities ineligible to study the Veda.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14373,6 +16248,11 @@ which is qualified for by the desireless persons inclined to the Kṛta-age dhar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+But this position requires changing the grammatical force both of “in the absence” and of the particle
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14401,6 +16281,11 @@ which is qualified for by the desireless persons inclined to the Kṛta-age dhar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“or.” Pañcarātra itself speaks of three procedures: “Vedic, Tantric, and Vedic-Tantric.” Of these, Vedic mantras are the first option for persons entitled to use them, while mantras taught only in Pañcarātra are employed when those are unavailable. That is the plain meaning.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14425,6 +16310,11 @@ which is qualified for by the desireless persons inclined to the Kṛta-age dhar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Some ask what need there is of Pañcarātra when Śaunaka, Bodhāyana, and other authors teach image consecration. But if a person's own Sūtra does not give the required procedures, why adopt an incomplete account from another source when Pañcarātra teachers are available who prescribe them clearly? Those who accept incomplete accounts must in any event resort to Pañcarātra on the maxim “what is left unsaid should be supplied from another source.” As one beggar does not ask another beggar for alms, so one should adopt directly the procedures revealed by the Lord and honored by Vyāsa and other sages. In spite of the open teaching that Vaikhānasa or Pañcarātra worship and their benefits are available to all eligible classes, someone has presumed to limit both to mixed groups, especially Sāttvatas, by introducing a statement: “The Lord of Kamalā spoke the Pañcarātra, Bhāgavata, and Vaikhānasa Tantras for those who had fallen from the Veda.” Such a bold expression of hostility toward Viṣṇu worship is hardly tolerable. The real meaning of *Sāttvata* can readily be learned from the *Āgamaprāmāṇya*, the Bhāgavata, and the commentary on *Saccaritrarakṣā*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14451,6 +16341,11 @@ There, the āgama-form division is the topic of the first verse, since there is 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Devotees of Vaikhānasa, Pañcarātra, and Pāśupata have sometimes condemned one another out of attachment to their own systems. Some followers of a formless, exclusively Vedic worship regard image worshippers as inferior and indirectly encourage such attacks.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14478,6 +16373,11 @@ _जैसे मैं क्रीड़ा करता हूँ, वैस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+All such conflicting statements should be disregarded, and each teaching accepted in its proper domain. The Mahābhārata says: “Sāṅkhya, Yoga, Pañcarātra, the Vedas, and Pāśupata are authoritative within their respective spheres; they should not be destroyed by arguments.” Still it says: “Know, royal sage, that these teachings indeed represent different opinions.” Their validity thus lies in
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14504,6 +16404,11 @@ _In the higher knowledges the mention of the soul, [derived] from etymology and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+what is their main aim
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14531,6 +16436,11 @@ _In the higher knowledges the mention of the soul, [derived] from etymology and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and does not conflict with the others. One need not infer that the Veda and Pañcarātra teach mutually opposed doctrines, for it is precisely to prevent this that the Mahābhārata distinguishes: “He is called Apāntaratapas, the teacher of the Veda,” from: “Nārāyaṇa himself is the speaker of the entire Pañcarātra.” The word “teacher” for the Veda means that the transmitter did not compose its content.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14559,6 +16469,11 @@ That its inclusion in the daily and occasional [rites] is no fault was stated be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The intention of the Veda must
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14585,6 +16500,11 @@ That its inclusion in the daily and occasional [rites] is no fault was stated be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+therefore be that of the Lord himself, who is also the personal author of Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14610,6 +16530,11 @@ That its inclusion in the daily and occasional [rites] is no fault was stated be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+No real disagreement between them is possible. Their agreement with Sāṅkhya and Yoga may also be understood, but this does not imply an agreement of Pañcarātra with every form of Pāśupata.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14637,6 +16562,11 @@ That its inclusion in the daily and occasional [rites] is no fault was stated be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Vyāsa says: “This great Upaniṣad is consistent with the four Vedas and the conclusions of Sāṅkhya and Yoga, and is called Pañcarātra.” He mentions their agreement, not a corresponding Pāśupata agreement, since knowledge of the soul, yoga, the supreme reality, liberation, and related subjects are served by Pañcarātra, and Pāśupata has no necessary contribution there.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14664,6 +16594,11 @@ That its inclusion in the daily and occasional [rites] is no fault was stated be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Further, Sāṅkhya and Yoga lack practices opposed to the Veda, whereas some forms of Pāśupata possess them.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14691,6 +16626,11 @@ In the obtained Pāñcarātra works, [as regards] shrine-construction, consecrat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Thus: “Sāṅkhya, Yoga, the Veda, and the Āraṇyaka are mutually supporting constituents; together they are called Pañcarātra.” Another passage says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14719,6 +16659,11 @@ Thus, from the understanding of the connection of works referring to the Lord-qu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“O best of kings,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14749,6 +16694,11 @@ Thus, from the understanding of the connection of works referring to the Lord-qu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+the Lord Nārāyaṇa is seen
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14778,6 +16728,11 @@ _Having cooked the forest-[produce], worshipped the Lord of gods, and offered it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+as the culmination of all these disciplines, according to scripture and sound reasoning.” If this Nārāyaṇa-centered conclusion can be established within Pāśupata, it too need not be abandoned.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14804,6 +16759,11 @@ In the Lakṣmī-tantra, in some Andhra-script printed copies, [it is stated tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Śaṅkara, commenting on the Viṣṇusahasranāma, quotes a statement of Rudra during the Kailāsa episode of the Harivaṃśa: “Brahmins, always recite Oṃ and meditate upon Keśava.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14831,6 +16791,11 @@ In the Lakṣmī-tantra, in some Andhra-script printed copies, [it is stated tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+He is always to be worshipped; I am a means to the remembrance of Hari.” Thus worship of Rudra may be an aid to remembrance of Hari, but the seeker of liberation should recognize Hari as its basis and ultimately worship him.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14865,6 +16830,11 @@ The worship-for-another is to be done by those born in the lineages of Kāśyapa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Rudra's teaching of the liberating Rāma-mantra in Vārāṇasī is well known.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14898,6 +16868,11 @@ divine shrines grasped by that [tradition], of Śrī-Vaiṣṇavas who are conse
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Accordingly,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14924,6 +16899,11 @@ But let this be. These statements, [while] saying that not all are entitled in t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+when undertaken without narrow attachment and with a desire to know reality, worship of Rudra, as in the cases of Ghaṇṭākarṇa, Mārkaṇḍeya, and others, serves to obtain the means of devotion to Viṣṇu; even Śiva's devotees should ultimately worship Viṣṇu. Thus Advaitin paramahaṃsas remember Nārāyaṇa continuously, as readers of the *Prabodhacandrodaya* may understand. Vyāsa therefore praises Pāśupata in its place but gives especially extensive praise to Pañcarātra, having considered its superiority. The special reverence for exclusive worship of the Lord is why the Gītā, in enumerating the forms of karma-yoga, begins with deity worship, before sacrifice, breath-control, sense-restraint, Vedic recitation, teaching, and other acts. Although every action may be offered to the Lord according to “Whatever you do, whatever you eat,” the distinctive term “divine sacrifice” is used with image worship in mind.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14949,6 +16929,11 @@ in fact make known that in the worship-for-oneself the Pāñcarātrika worship-m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Pañcarātra is the scripture that explains such worship in detail.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14973,6 +16958,11 @@ This very [point] is the difference between the Vaikhānasa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**The superiority of image worship** The *Pārameśvara Saṃhitā* says that Pañcarātra, especially the Pauṣkara, was revealed for this very purpose.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -14997,6 +16987,11 @@ and the Pāñcarātra: that there too, by Atri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In its tenth chapter Brahmā, instructed to create, prays with folded hands and tears of joy, and the Lord says: “Receive the Veda known by the name Sāttvata.” The Lord further announces that he will appear in a self-manifest divine form reclining upon Ananta.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -15021,6 +17016,11 @@ and the Pāñcarātra: that there too, by Atri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Brahmā is to worship him in a shrine by the teaching called the great Upaniṣad, which will be known as the Pauṣkara because it was taught to him, the lotus-born.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -15045,6 +17045,11 @@ the Ātreya, the Kāśyapīya, the Mārīca, and likewise the Bhārgava_<sup>[25
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Later, during the Vaivasvata Manvantara, King Ikṣvāku seeks Vāsudeva, worships Brahmā, and receives instructions concerning a shrine from heaven and worship of Vāsudeva reclining on Ananta in the company of Brahmins who know the five daily periods, with sacrifices of several sorts. Vedānta Deśika, in the *Saccaritrarakṣā*, recognizes this same Pañcarātra worship in the Ayodhyākāṇḍa's description of Rāma's daily practice: “When the priest had departed, Rāma bathed, composed his mind, and approached Nārāyaṇa together with his large-eyed wife.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -15069,6 +17074,11 @@ the Ātreya, the Kāśyapīya, the Mārīca, and likewise the Bhārgava_<sup>[25
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Taking upon his head a vessel of oblation according to the rule, he offered ghee to the great Deity in the blazing fire. He partook of the remnant of the offering, prayed for what he desired, and meditated on Lord Nārāyaṇa upon a well-spread seat of kuśa.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -15093,6 +17103,11 @@ the Ātreya, the Kāśyapīya, the Mārīca, and likewise the Bhārgava_<sup>[25
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Restrained in speech and with a steady mind, the prince lay down beside Sītā in the splendid sanctuary of Viṣṇu.” In our notes we observed that the phrase “great Deity” in the Rāmāyaṇa shows the antiquity of the Tamil designation *Periya Perumāḷ* for Śrī Raṅganātha. The Pārameśvara also says that he was worshipped by the kings of the solar line down to
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -15120,6 +17135,11 @@ the Ātreya, the Kāśyapīya, the Mārīca, and likewise the Bhārgava_<sup>[25
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Rāma. Kṛṣṇa, recalling that the karma-yoga of worship was taught by the Lord and handed down through tradition, says in the Gītā:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -15147,6 +17167,11 @@ Among the fourfold-divided [doctrines], the sacraments from impregnation to the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“I taught this imperishable yoga to Vivasvān; Vivasvān taught it to Manu, and Manu told Ikṣvāku.” The Mahābhārata likewise says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -15171,6 +17196,11 @@ Among the fourfold-divided [doctrines], the sacraments from impregnation to the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“From this Svāyambhuva Manu will proclaim the dharmas.” Whether through Pañcarātra's five daily periods or through another procedure, all daily observances should be performed as worship of the Lord; the sages too accept this.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -15195,6 +17225,11 @@ since in the obtained works there is only the obtaining, in greater or lesser me
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“By worshipping him through his own work, a person attains perfection,” says the teacher of the Gītā.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -15219,6 +17254,11 @@ The several non-common dharmas, to be taught with reference to persons devoted t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Parāśara likewise says: “By a person observing the duties of varṇa and āśrama, the Supreme Person Viṣṇu is worshipped; there is no other path useful here.” All Dharmaśāstra supports Pañcarātra insofar as it enjoins regular and occasional duties subordinated to the daily worship of the God of gods.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -15243,6 +17283,11 @@ And that the supreme attainment [comes] by a special worship, by the manifestati
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Accordingly it is grounded in all the Vedas; and because it particularly teaches exclusive service of the Lord,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -15270,6 +17315,11 @@ Now the object of knowledge [taught by] the Pāñcarātra is examined: _Whom the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+it names Ekāyana,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -15299,6 +17349,11 @@ whom the Āgamas [call] “array”;_ _whom the Purāṇa-statements and the ima
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+another Veda,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -15326,6 +17381,11 @@ _तीव्र भक्ति वाले वे तपस्वी, जो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+as its distinctive source.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16055,6 +18115,11 @@ Merely from seeing such words as “quality-less” ( _nirguṇa_ ) and “part-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**The Ekāyana Veda** One may ask for proof that a Veda named Ekāyana exists. But what proves that the unprecedented White Yajurveda taught by Yājñavalkya is a Veda?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16083,6 +18148,11 @@ What need of more? By the Ahirbudhnya itself: _And how is that which is quality-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+What validates Vedas found by the sages through austerity, as stated: “By the grace of the self-existent Lord, the great sages through austerity recovered the Vedas, with the histories, which had vanished at the end of an age”? What establishes that the Gāyatrī mantra seen by Viśvāmitra is Vedic? Perhaps it will be said that ancient scholars investigated doubtful cases and settled them, as is recorded in introductions to Ṛgvedic commentaries, and that unmotivated doubt about what is universally studied is improper.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16109,6 +18179,11 @@ What need of more? By the Ahirbudhnya itself: _And how is that which is quality-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Otherwise the Gītā's warning applies: “The ignorant, faithless, doubting person perishes. There is neither this world nor the next nor happiness for one given to doubt.” The same reasoning applies to Ekāyana, which is accepted by the great authorities and recognized in the Mahābhārata. All Pañcarātra Saṃhitās agree in describing themselves as founded on the Ekāyana branch.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16133,6 +18208,11 @@ What need of more? By the Ahirbudhnya itself: _And how is that which is quality-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+How could anyone accept the authority of Pañcarātra, as Vyāsa did,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16157,6 +18237,11 @@ And from the later statement: _These five, power and the rest, are declared the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+yet deny authority to its testimony on this point?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16183,6 +18268,11 @@ And from the later statement: _These five, power and the rest, are declared the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Nārāyaṇīya section of the Śāntiparvan relates:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16210,6 +18300,11 @@ So too the word “part-less” means only the absence of [material] parts in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The seven sages known as the Citraśikhaṇḍins were Marīci, Atri, Aṅgiras, Pulastya, Pulaha, Kratu, and the mighty Vasiṣṭha. They are the seven primordial beings, with Svāyambhuva as eighth.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16235,6 +18330,11 @@ But if the matter be pressed to the end: since at the time of creation Brahman i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Through them the world is upheld, and from them the śāstra proceeded.” “Then the goddess Sarasvatī,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16262,6 +18362,11 @@ and at the time of dissolution qualified by the nescience filled with the manifo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+instructed by Nārāyaṇa,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16290,6 +18395,11 @@ their various works, [karmic] traces, and the rest that will serve the future cr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+entered all those sages, desiring the world's welfare.” These sages are praised in the Gītā:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16316,6 +18426,11 @@ _सर्वव्यापक भगवान् का तीसरा [र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The seven great sages of old, and likewise the four Manus.” The Ekāyana is also enumerated with the Ṛgveda and others in the *Bhūmavidyā* of the Chāndogya.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16342,6 +18457,11 @@ and so glosses of “Being alone, my dear, was this in the beginning, one only, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It is praised as: “This great [teaching] is the root of the great tree of the Vedas.” The Mahābhārata uses terms such
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16374,6 +18494,11 @@ That [attribute-less-ness] could be spoken of only in [the state of] liberation,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+as *vāka* and *niṣad* that refer to Ekāyana: “Him who is [taught] in the vākas, anuvākas, niṣads, and Upaniṣads ...” The *Śrīpañcarātrarakṣā* states that King Bhoja,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16408,6 +18533,11 @@ and even that is hard to establish on the doctrine of a multiplicity of souls, s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Baladeva Ācārya,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16435,6 +18565,11 @@ and even that is hard to establish on the doctrine of a multiplicity of souls, s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and others discuss this branch, citing the verse:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16459,6 +18594,11 @@ and even that is hard to establish on the doctrine of a multiplicity of souls, s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“I take refuge in that Person who established the Vedic tree with its many roots and branches, served by groups of twice-born seekers desiring diverse fruits, and divided into the several transmitted recensions of ancient revelation.” Yāmunācārya notes in the *Āgamaprāmāṇya*
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16483,6 +18623,11 @@ _अष्टाङ्गयोग में सिद्ध, हृदयया
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+that the uncreated character of the Ekāyana branch was established in the *Kāśmīrāgamaprāmāṇya*, and therefore he need not repeat it.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16507,6 +18652,11 @@ _स्वर्ण, रजत आदि से विष्णु की सु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Some say that this *Kāśmīrāgamaprāmāṇya* was written by King Bhoja.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16531,6 +18681,11 @@ Here, the Parama-saṃhitā statement adduced as authority by the author of the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+One may ask whether the work actually bore that title or whether the expression simply means a defense of Āgama authority made in Kashmir or by a Kashmiri.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16555,6 +18710,11 @@ for the beginninglessness of the soul can serve as authority also for [the Lord�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Since Yāmuna, while writing his own *Āgamaprāmāṇya*, names an earlier work with the qualifier “Kashmir,” this latter understanding seems possible.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16579,6 +18739,11 @@ _Unconscious, existing for another, eternal, ever-changing, three-qualitied, the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If “Kashmir” qualifies “Āgama,” the work would defend the Āgamas prevalent in that region and establish Ekāyana as part of that undertaking. Let the matter rest. To claim that Ekāyana,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16603,6 +18768,11 @@ _Unconscious, existing for another, eternal, ever-changing, three-qualitied, the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+reverently cited as authoritative by all the Pañcarātra Saṃhitās, is wholly invalid is in truth only a concealed attack upon Viṣṇu's supremacy.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16627,6 +18797,11 @@ _Unconscious, existing for another, eternal, ever-changing, three-qualitied, the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The very meaning of “Ekāyana” is reflected in the Puruṣasūkta: “Knowing him thus one becomes immortal here;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16651,6 +18826,11 @@ This same is ascertained from the illustration above: _As sound abides, pervadin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+there is no other path for attaining [the goal].” The elements *ayana* and *Nārāyaṇa* evoke the one path centered upon Nārāyaṇa, and this exclusive orientation is necessary for all.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16675,6 +18855,11 @@ _अहिर्बुध्न्य_ आदि संहिताओं मे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Those who consider the matter carefully should also accept Ekāyana's status as the source of the Vedas.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16699,6 +18884,11 @@ _अहिर्बुध्न्य_ आदि संहिताओं मे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+For the Lord, moved with compassion upon seeing creatures bereft of discriminative knowledge, undertakes creation to enable them to reach the supreme bliss of his abode. Liberation cannot be attained without exclusive devotion to him.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16723,6 +18913,11 @@ thus, the order of creation was delineated just as in the Śrī-Viṣṇu-purā�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+As the “He who created Brahmā” mantra teaches, wishing initially to create beings like Sanaka, he first taught the means of exclusive devotion. Later, seeing that people were led astray in many ways by their accumulated merit and sin and their particular desires, and that the gods themselves sought entitlement to worship, he introduced in the other Vedas rites that were still his worship but were expressed through the names of Indra and other deities. He permitted rites ostensibly addressed to other deities. The first path is Ekāyana; the second is found among the branching Vedas. Gradually, observing that those engaged in the three Vedas wished to give up inferior human ends and devotion to other gods undertaken for petty benefits, he taught the true meaning through the Vedānta: Nārāyaṇa, the inner ruler of all, is the highest referent of scriptural words, and Brahmins seek to know him through Vedic recitation, sacrifice, charity, and austerity. Thus the Gītā instructs: “Renouncing all actions in me, with consciousness directed to the self,” and to act attentively without selfish expectation or possessiveness. Those who begin with words seeming to denote other deities must make the additional intellectual effort of penetrating to Nārāyaṇa as their inner ruler. Better, in accordance with the maxim: “It is better not to touch mud from afar than to have to wash it off,” to pursue worship using names such as Viṣṇu, Vāsudeva, Nārāyaṇa, Keśava, and Mādhava, which directly indicate the Lord. The pure worshippers of Śvetadvīpa, who follow Ekāyana, exemplify such exclusive devotion. The Mahābhārata therefore explains the Lord's special affection for them.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16745,6 +18940,11 @@ There, by the word “forms,” the being-the-bodyof-Nārāyaṇa of Nature and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In the Gītā he first says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16773,6 +18973,11 @@ In the Ahirbudhnya-saṃhitā too, in the chapter on the material creation (7), 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“I am equal toward all beings; none is hateful or dear to me,” but continues: “Those who worship me with devotion dwell in me, and I dwell in them.” Again he says: “Four kinds [of persons] worship me,” and praises all of them: “All these are noble,” yet distinguishes the knower:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16804,6 +19009,11 @@ And it is stated, by Ahirbudhnya Śaṅkara in his own saṃhitā, in the course
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“But the knower is, in my view, my very self.” All rites of those who are not exclusively devoted ultimately reach the feet of the God of gods by the principle: “Every salutation to any deity reaches Keśava.” But the Mahābhārata adds of the exclusively devoted: “The Lord himself accepts upon his head all the actions performed by those whose minds are fixed exclusively upon him.” So great is his regard for them that he reverently accepts their actions. When people have become dispassionate toward everything, discerned the pure individual self, and undertaken repeated meditation upon the Supreme Self, the Lord's instructions for their worship naturally concern pure worship, since the forms they worship are his own avatāra forms.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16835,6 +19045,11 @@ _तुम “श्री” हो —शरण चाहने वालो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Therefore the Ekāyana, which teaches worship of Vāsudeva and his vyūhas and vibhavas,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16861,6 +19076,11 @@ and hence it is easily grasped that what all the Pāñcarātra means to proclaim
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+is especially dear to him.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16887,6 +19107,11 @@ _उनका आश्रय लेकर मैं स्वयं आश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+For those unable to follow it,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16915,6 +19140,11 @@ _उनका आश्रय लेकर मैं स्वयं आश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+the Vedas prescribe mixed worship, so that they too may ultimately be raised up.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16943,6 +19173,11 @@ _And “Nature” [is Brahman], because of the non-contradiction of the proposit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Thus he says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16969,6 +19204,11 @@ _And “Nature” [is Brahman], because of the non-contradiction of the proposit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Those devoted to no other deity and dear to my devotees,” and:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -16995,6 +19235,11 @@ In some places the origination of all the subtle-elements ( _tanmātra_ ) is sta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Those who have sought refuge in me alone are exceedingly dear to me.” Yet this does not mean that all should abandon obligatory Vedic rites originally expressed in terms of deities over whom the Lord presides, and instead undertake only pure worship. Participation of those deities in daily and occasional rites is not a fault when the rites are not done for individual rewards but because omission would be blameworthy. Even if the other deities, like Brahmins invited to a rite, are pleased incidentally when we do not intend them as the ultimate recipients, there is no reason for hostility.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17022,6 +19267,11 @@ So the slight discrepancy here and there in the order of creation is to be remov
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Optional rites for desired fruits should not be performed, least of all for other deities. Scripture accordingly says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17050,6 +19300,11 @@ Taking up the statement “eight Natures, sixteen modifications,”<sup>[302]</s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“When evil omens,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17076,6 +19331,11 @@ It is said in the Ahirbudhnya-saṃhitā (8): _Thus a higher and lower reckoning
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+fear, sin, or adverse planetary conditions arise, one should perform pacification through worship of Viṣṇu and his devotees, not otherwise.” “At the beginning of undertakings, to ensure their success and remove obstacles, one should worship Viṣvaksena together with his retinue.” Just as one who is utterly free of desire nevertheless avoids proximity to tempting sense-objects as far as possible, those exclusively devoted should avoid unnecessary closeness to other deities, since such proximity may produce obstacles. The *Bṛhadāraṇyaka* says, concerning one ignorant of Brahman, that he is like an animal belonging to the gods. Just as many animals benefit a man, so men benefit the gods; even the removal of one animal is unwelcome, much more so of many. Hence the gods do not welcome people's knowledge of Brahman. Another Smṛti says: “The gods become adversaries of people devoted to Govinda, the Supreme Self, fearing that worldly existence will diminish.” Uparicara Vasu himself fell when he favored the gods; how much more might others?
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17100,6 +19360,11 @@ the gods, and likewise the Vedas declare._<sup>[303]</sup> And there, with the i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Accordingly Ekāyana, which teaches exclusive worship of Vāsudeva without seeking other deities, is primary and foundational. Its adherents alone are described: “Those established in the vāk and niṣad teachings and purified by the corresponding sacraments are the pure Bhāgavatas who worship Vāsudeva alone.” Pañcarātra is thus wholly authoritative because it is an overflow of the omniscient Supreme Person's compassion,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17124,6 +19389,11 @@ and though there are many statements concerning the reality of time, the eternal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+agrees with all Vedas, and depends upon the primordial Veda called Ekāyana. A few later portions lacking authority are to be set aside; this will be treated when the divisions of Pañcarātra are examined. **Other names for Pañcarātra** We now consider the meaning of *Pañcarātra*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17151,6 +19421,11 @@ In the Pādma: _The realities of the Supreme Self are fifty-one; the forms…_<s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It has other names
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17180,6 +19455,11 @@ The Lakṣmī-tantra, however, reckons: _The [five] elements by the division int
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+as well.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17206,6 +19486,11 @@ division into knowledge and action,_<sup>[308]</sup> and Nature, and the product
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+As we observed in our introduction to the *Śrīpañcarātrarakṣā*, the scripture is variously called *Bhagavacchāstra*, *Tantra*, *Siddhānta*, and *Āgama*. The well-known name “Pañcarātra” is not transparent in meaning, and the Tantra works themselves have advanced numerous speculative interpretations.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17230,6 +19515,11 @@ goodness, passion, darkness, and time, and destiny, and Power, and the Person, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Its name *Bhagavacchāstra*, the Lord's teaching, is appropriate because the Lord is described both as the transmitter of the Vedas and as the personal author of Pañcarātra: “He who transmits the Vedas and himself speaks the Pañcarātra,” and:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17254,6 +19544,11 @@ goodness, passion, darkness, and time, and destiny, and Power, and the Person, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Nārāyaṇa himself is the speaker of the whole Pañcarātra.” The *Viṣṇutantra* has Viṣṇu say:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17280,6 +19575,11 @@ as twenty-nine by the division into cause and effect.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“O lotus-born,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17309,6 +19609,11 @@ So too, in the matter of time and the rest, [it is] to be understood as fitting.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+my Pañcarātra Tantras number one thousand
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17338,6 +19643,11 @@ The “supreme ether” is the eternal domain; its elaboration is in the seventh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and eight,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17364,6 +19674,11 @@ In the _Para-mata-bhaṅga_ , in the section on demolishing the objection [of co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and one hundred and eight,” and proceeds to list 108 names:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17388,6 +19703,11 @@ the revered Deśika’s feet showed the Lord-teaching statements cited by Yādav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“These are the names of the Pañcarātra Tantras, one hundred and eight, as handed down in the Āgama.” Among numerous Pañcarātra and Siddhānta works, one group of nine “jewels” is given under the Mantrasiddhānta, beginning: “The nine jewels are renowned among the paths of Mantrasiddhānta.” The nine include the Pādma, Viṣṇutantra, Kapiñjala,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17415,6 +19735,11 @@ beginning “Air is enveloped by ether,” and indicating ether, mind, ego, inte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Brahmasaṃhitā, Mārkaṇḍeya, Śrīdhara Saṃhitā, Parama Saṃhitā, Bhāradvāja (or Parāśara), and Nārāyaṇa Tantra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17444,6 +19769,11 @@ beginning “Air is enveloped by ether,” and indicating ether, mind, ego, inte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In the Caryāpāda of the Pādma, five jewels are mentioned: “The Pādma, Sanatkumāra, Parama Saṃhitā, Padmodbhava, and Māhendra ...” The Sanatkumāra, Viṣvaksena, Sātyaki Tantra, Ahirbudhnya, and other Saṃhitās are extensively quoted in the *Prapannapārijāta* of Śrīvātsya Varadācārya and in works concerning protection of *nyāsa*, just as the *Parama Saṃhitā* is quoted in the Pañcarātra section of the *Śrībhāṣya*. Numerous other works appear in treatises concerning different forms of protection. Nevertheless the Jayākhya says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17472,6 +19802,11 @@ beginning “Air is enveloped by ether,” and indicating ether, mind, ego, inte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The Sāttvata,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17506,6 +19841,11 @@ beginning “Air is enveloped by ether,” and indicating ether, mind, ego, inte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Pauṣkara, and Jayākhya Tantras are known as the three jewels.” All the ācāryas regard these three in particular as the chief jewel-triad directly spoken by the Lord. Other texts explain them.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17541,6 +19881,11 @@ beginning “Air is enveloped by ether,” and indicating ether, mind, ego, inte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Though not every text can be said literally to issue directly from the Lord's mouth, all receive that designation because they are explanations of his teaching. All clearly have the character of *Bhagavacchāstra* by teaching divine worship, although Vaikhānasa is also a scripture of the Lord in that respect. Their name *Tantra* is explained in the *Viṣṇutantra*: “The path by which one regularly worships me is called Tantra because it protects (*trāyate*) that worshipper from saṃsāra. It bestows abundant knowledge concerning my consecration and related practices and also protects; therefore it is called Tantra.” The name *Siddhānta* is explained through the observation that Pañcarātra has the two names Siddhānta and Pañcarātra. The Pauṣkara says: “Thus know that the two names, Siddhānta and Pañcarātra, are always common to the various Āgamas, O Pauṣkara.” It adds, in a reading that is uncertain: “Those who have become perfected through crores of births find their final resting place here.” The Pādma says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17567,6 +19912,11 @@ The semen gathered at the root of the male seed, and the blood gathered at the r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Those whose minds have found their object in sciences such as Mīmāṃsā become qualified for this at the end; therefore it is named Siddhānta.” The Pārameśvara says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17594,6 +19944,11 @@ in the seventh month, the manifestation of the soul [i.e., consciousness]; in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Because those perfected through crores of births come to the end of birth here, this is rightly known as Siddhānta.” Accordingly, the Pauṣkara should perhaps be read as
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17623,6 +19978,11 @@ in the seventh month, the manifestation of the soul [i.e., consciousness]; in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“they find their final standing here”;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17652,6 +20012,11 @@ Studying the very statement adduced by Yādavaprakāśa and cited in the _Para-m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+the term *anta* suggests final settlement.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17679,6 +20044,11 @@ they are again born of that very [Lord], and are never dissolved [into him]; bea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Nyāya Sūtra itself defines a siddhānta as a settled position accepted by a system or its authoritative subject. [न्या. द. 1. 1. 26] A variant in the Pauṣkara reads “Here is the end of their birth.” [पौ.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17706,6 +20076,11 @@ they are again born of that very [Lord], and are never dissolved [into him]; bea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+38. 305d] *Āgama* is the special name of one among the four Pañcarātra siddhāntas, yet the whole tradition also bears the designation. The Vedas themselves are called Āgama; a term may equally be used more narrowly for a particular group of Tantras. Since Vedic knowledge is obtained by transmission through successive generations, it “comes down,” giving the name Āgama.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17734,6 +20109,11 @@ for otherwise, on the acceptance of two [natural] measures, the [soul’s] chang
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Tantra definition is: “Creation, dissolution, worship of deities, the means for all purposes, preliminary mantra observances, the performance of the six rites, and the four kinds of meditation-yoga: the wise recognize as an Āgama what possesses these seven characteristics.” Some give a particular explanation: the Āgamasiddhānta was transmitted down family lines among the pure worshippers of Brahman-Vāsudeva, qualified for the primary rite; as the foremost siddhānta and the dharma that stood alone in the Kṛta age, it bears this name. In grammar an added group of letters is called an *āgama*, and Pañcarātra may be so described because it stands between Śruti and Smṛti.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17764,6 +20144,11 @@ so in the Ahirbudhnya too. Thus, since the difference of soul and Supreme Self e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Its authorship by the omniscient Lord means that, although it is not uncreated like the Veda, there is no need to posit a difference of truth-value from it. The designation *āgama* is used even for the writings of Rudra, Buddha, and others, because they come through other speakers; their authority or lack of it must be judged case by case. Similarly one must understand *Sāttvata* and related designations. The *Āgamaprāmāṇya* explains that *santaḥ* are knowers of truth, *sattvān* refers to the Lord, and the teaching belonging to him is called Sāttvata. [आ. प्रा. p. 71] **Meaning of the name Pañcarātra** Let us now examine the name *Pañcarātra*. It is said that the Śatapatha Brāhmaṇa contains the statement: “He perceived this five-night sacrificial undertaking called Puruṣamedha and performed it.” The mere occurrence of the word does not decide our question. Just as there are sacrificial rites lasting two, three, or four nights, a rite lasting five nights need not give the Saṃhitā its name. If one can establish, as we showed in the *Vaikhānasavijaya* concerning similarities between the Vaikhānasa worship procedures and Vedic sacrificial rites, that Pañcarātra consecration and worship have a special likeness to this five-night sacrifice, the name might be justified by analogy.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17797,6 +20182,11 @@ so in the Ahirbudhnya too. Thus, since the difference of soul and Supreme Self e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The matter requires examining the sacrifice itself.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17828,6 +20218,11 @@ For on Śaṅkara’s view the identity of soul and Brahman is held to obtain _a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+At least the sacrifice has a connection with Nārāyaṇa, as shown by the complete Śruti passage: “Nārāyaṇa, the Person, desired: ‘May I surpass all beings; may I become all this.’ He perceived this Puruṣamedha, a five-night sacrifice, and performed it.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17855,6 +20250,11 @@ For on Śaṅkara’s view the identity of soul and Brahman is held to obtain _a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Having sacrificed through it,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17882,6 +20282,11 @@ For on Śaṅkara’s view the identity of soul and Brahman is held to obtain _a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+he surpassed all beings and became all this.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17910,6 +20315,11 @@ For on Śaṅkara’s view the identity of soul and Brahman is held to obtain _a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Whoever, knowing thus, performs Puruṣamedha or knows it
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17937,6 +20347,11 @@ For on Śaṅkara’s view the identity of soul and Brahman is held to obtain _a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+in this way surpasses all beings and becomes all this.” This is surely praise of meditation: as in the Bṛhadāraṇyaka's description of people who meditate in order to realize Brahman as the self of all, Nārāyaṇa is said, for the sake of encouraging the sacrificer, to have attained this condition by performing the five-night Puruṣamedha. Its fruit is *sarvabhāva*, being all, or surpassing everything;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17962,6 +20377,11 @@ For otherwise the “as…so” [comparison] would fail of both its illustration
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+that could mean liberation or a comparable result.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -17990,6 +20410,11 @@ and its subject.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+At any rate, because such a fruit is described for this rite and not for the two-night and other sacrifices, it may indicate that the Pañcarātra Āgamas, concerned with sacrifice to the Lord and preceded by detachment from other things, similarly grant liberation. Other possible explanations depend upon a study of the actual five-night rite. The explanations given in the texts themselves are as follows. The Viṣṇu Saṃhitā, Parama Saṃhitā, and others call the scripture Pañcarātra because it is luminous knowledge destroying ignorance associated with the five objects, such as sound, which correspond to the five elements. The Pādma says: “Even five other great scriptures become nightlike beside it; therefore this name is current in the world.” This may mean that the five other scriptures do not reveal the intended truth fully. Since other traditions count six or more schools, the “five” should probably refer to five generally accepted bodies of knowledge, excluding forbidden systems. Following the story that Śāṇḍilya studied Pañcarātra because he could find no settled conclusion in the Vedas with their limbs, and the Parama Saṃhitā's account of Vedic study, one can plausibly identify the five as the four Vedas plus the dependent literature
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18018,6 +20443,11 @@ And thus, equally with the śruti “as the rivers [flow into the sea]”<sup>[3
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—epics, Purāṇas, and related interpretations, all included under the fifth Veda.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18042,6 +20472,11 @@ And thus, equally with the śruti “as the rivers [flow into the sea]”<sup>[3
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Though great, these do not describe the practical truth as clearly as Pañcarātra; without such clarity, people fail to understand the distinct character of devotion to the Lord and do not become resolute seekers of liberation. Knowing ultimate reality, the means, and other matters from those scriptures is likened to seeing objects by night, but the Pañcarātra's account is like seeing at midday. This is praise, not an actual condemnation of the Veda. The Parama Saṃhitā even praises itself above other Pañcarātra texts when it says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18067,6 +20502,11 @@ And thus, equally with the śruti “as the rivers [flow into the sea]”<sup>[3
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“I do not see the highest benefit in any single Āgama.” Such praise is governed by the *na-hi-nindā* interpretive principle.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18092,6 +20532,11 @@ And thus, equally with the śruti “as the rivers [flow into the sea]”<sup>[3
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Śrībhāṣya* quotes this Parama Saṃhitā passage precisely so thoughtful readers may see that the text intends neither to disparage Pañcarātra nor the Vedas.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18116,6 +20561,11 @@ And [it is] a matter of experience that when the Ganges and other streams of var
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Because *rātra* in ordinary usage can designate a day and night, just as *ahaḥ* does in expressions for two- and three-day rites, another explanation takes Pañcarātra to be a teaching received by five persons over five days.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18140,6 +20590,11 @@ And [it is] a matter of experience that when the Ganges and other streams of var
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Īśvara Saṃhitā says: “The five yogins
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18164,6 +20619,11 @@ Even so, one thing remains to be delineated.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—Śāṇḍilya, Aupagāyana, Mauñjāyana, Kauśika, and Bhāradvāja
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18188,6 +20648,11 @@ In the Pādma itself a threefold liberation is stated:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—are portions of the five divine weapons.” “Because the Lord of the world instructed each of the five individually for a day and a night ...” Hence it is called Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18221,6 +20686,11 @@ _By difference, by non-difference, and by [a] mixed [way], O four-faced one,_<su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+[ई 21.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18258,6 +20728,11 @@ In [the way of] difference it is marked by servitude: as here in the worlds embo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+533b] The same text also gives another account of the transmission: “Formerly,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18282,6 +20757,11 @@ him whose contemplation is fixed on oneness, of the form “I am He”;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+on the summit of Totādri, the great sage Śāṇḍilya received directly from Saṅkarṣaṇa the Veda called Ekāyana, at the end of Dvāpara and the beginning of Kali. He then properly taught that Veda to Sumantu, Jaimini, Bhṛgu, Aupagāyana, and Mauñjāyana.” This account concerns the Veda, whereas the previous one concerns the Tantra; the distinction should be observed. Another explanation calls the text Pañcarātra because it divides the entire day and night into five periods of duty, using *rātra* to embrace the parts of a day and night.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18306,6 +20786,11 @@ for such a one there is the attainment of oneness — the liberation of soul and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The ordinary division into morning, forenoon, midday, afternoon, and evening concerns the day alone; the name may emphasize that the night too is included and that the yoga performed at night is especially important.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18330,6 +20815,11 @@ for such a one there is the attainment of oneness — the liberation of soul and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Ācāryas observing the account of five duties at five times may hold this to be the meaning, but the mere presence of such a division does not prove the word was originally intended so. One might likewise divide the night into twilight, the earlier-night discipline, sleep, the later-night discipline, and the Brahmamuhūrta for purposes of yoga [the transmitted enumeration is not entirely regular]. The Nārada Pañcarātra explains: “*Rātra* signifies knowledge, and knowledge is regarded as fivefold; therefore the wise call this Pañcarātra.” Earlier we saw that it dispels ignorance concerning the five objects.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18354,6 +20844,11 @@ The attainment of that oneness, by the contemplation of oneness with him whom on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It might also be called Pañcarātra because it produces knowledge of the five divine forms —Para, Vyūha, Vibhava, Hārda, and Arcā. The syllable *rā* can also signify wealth, and the five divine forms are wealth to be preserved and established. As the Pādma divides the text into Jñāna, Yoga, Kriyā, and Caryā pādas, and the Pārameśvara into kāṇḍas, the Nārada Pañcarātra uses the term *rātra* to mark divisions. The Sanatkumāra Saṃhitā likewise has sections called Brahmarātra and Indrarātra. In such cases *rātrīyante*, “becoming nightlike,” cannot be the intended sense.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18379,6 +20874,11 @@ The attainment of that oneness, by the contemplation of oneness with him whom on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Ahirbudhnya Saṃhitā* tells how,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18404,6 +20904,11 @@ And there must be, in truth, a single form [of the matter]. Liberation is just t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+when the ancient extensive doctrine proclaimed by Saṅkarṣaṇa had disappeared and the whole world was confused, the Lord's Sudarśana, acting through his sovereign will, considered restoring the teaching.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18428,6 +20933,11 @@ Hence this body of statements is not devoted to the reality of a threefold liber
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+From Hari's speech, Apāntaratapas named Vācāyana manifested the Vedas,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18452,6 +20962,11 @@ The followers of those several doctrines would speak of liberation in those seve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Kapila Sāṅkhya, Hiraṇyagarbha Yoga, and Paśupati Pāśupata.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18478,6 +20993,11 @@ in the second, of the “he becomes Brahman itself” ending;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Viṣṇu then extracted the essence of the true Āgama and composed: “The Tantra called Pañcarātra, describing the natures of Para, Vyūha, Vibhava,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18506,6 +21026,11 @@ in the third, of the word “union.” Thus the mere existence of three doctrine
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and the rest,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18532,6 +21057,11 @@ in the third, of the word “union.” Thus the mere existence of three doctrine
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and having liberation as its sole fruit.” On this account even the older true Āgama called Ekāyana needed the Pañcarātra Tantra to elucidate its meaning;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18557,6 +21087,11 @@ in the third, of the word “union.” Thus the mere existence of three doctrine
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+without that exposition the Veda, Sāṅkhya, Yoga, Pāśupata, and Ekāyana remain, comparatively speaking, like night. One might therefore take the five to designate those systems. Alternatively one can understand the name as knowledge of the Lord's five forms, which make its teaching especially clear. Whichever meaning is chosen, the best derivation is the one most fully explaining the Pañcarātra's special excellence compared with other means of knowledge. Besides the five daily periods and five forms, Pañcarātra also teaches five types of material: the four specific siddhāntas called Āgama,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18582,6 +21117,11 @@ Before this delineation of liberation, the return [to transmigration] of those w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Mantra, Tantra, and Tantrāntara, and the initiated worship appropriate even to those devoted to the three Vedas.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -18606,6 +21146,11 @@ Before this delineation of liberation, the return [to transmigration] of those w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Hence it can also be called the source of fivefold knowledge.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19264,6 +21809,11 @@ And this four-array, being fourfold, was already shown by way of the delineation
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**The immeasurable number of Āgamas** The total number of Āgamas is unknown.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19288,6 +21838,11 @@ _The third [is] that named “manifestation,” the imperishable world-temple;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Vaikhānasa Āgamas likewise no longer exist in the extent in which Marīci and others originally received them. Observing that practitioners' lives and health had diminished, those sages transmitted selections of the essence.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19312,6 +21867,11 @@ behold it as of the form of Viṣṇu, the agent of various acts._<sup>[348]</su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+This is evident from the account of textual divisions at the end of the *Vimānārcanākalpa*. Most Pañcarātra texts begin by stating that a particular teacher selects from an immeasurable body of teaching heard from the Lord and instructs students appropriately for their age.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19337,6 +21897,11 @@ behold it as of the form of Viṣṇu, the agent of various acts._<sup>[348]</su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In the *Parama Saṃhitā*, Mārkaṇḍeya says: “O Devala, I obtained this Tantra in a former Manvantara, but for a long time taught it to no one. Because of the great number of its books, many ascetics learned only one part, and thus the Tantra became divided in the world, its partial versions often lacking complete purpose, lacking essence, and contradicting one another.” He continues: “This is called Pañcarātra, the supreme Tantra of yoga, composed by the Supreme Person himself, O ascetic.” “Those thoughtful people who know this Tantra in its entirety entertain no doubt concerning the paths of merit.” “This contains a hundred thousand chapters, including creation
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19363,6 +21928,11 @@ It is for just this that in the Vaikhānasa, in the manual of shrine-worship: �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and dissolution.” “But, Devala, it is not possible to hear the whole Tantra.”
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19388,6 +21958,11 @@ _इसके बाद उठकर अगले प्रहर में भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Devala, I shall extract the essence of the mantras and teach it to you.”
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19452,6 +22027,11 @@ There [are] four Viṣṇu-worlds — Āmoda, Pramoda, Saṃmoda, and Vaikuṇ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In this account Sanaka is said to have taught Mārkaṇḍeya in Śvetadvīpa. The Pārameśvara says that Śāṇḍilya taught Sanaka, and adds: “Long ago upon this best of mountains, that great one received directly from the divine, unmanifest, unfailing Lord called Acyuta ...” “Having first heard the scripture called Rahasyāmnāya, with its sequence of divine mantras and liberation as its sole fruit, he was urged again by the Lord seeking the good of the world and heard in full the scripture giving enjoyment as well as liberation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19483,6 +22063,11 @@ There [are] four Viṣṇu-worlds — Āmoda, Pramoda, Saṃmoda, and Vaikuṇ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Lord himself taught it in the anuṣṭubh meter
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19519,6 +22104,11 @@ There [are] four Viṣṇu-worlds — Āmoda, Pramoda, Saṃmoda, and Vaikuṇ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—the Sāttvata, Pauṣkara, Jayākhya, and others.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19556,6 +22146,11 @@ This is to be borne in mind. And these four worlds belong to Aniruddha and the r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The great Śāṇḍilya knew all of it.” “In the original Kṛta age, qualified people continually practice the primordial Bhāgavata dharma.”
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19589,6 +22184,11 @@ This is to be borne in mind. And these four worlds belong to Aniruddha and the r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“When it disappears, having been withdrawn into Vāsudeva, the Lord himself manifests it again for a qualified recipient.” The teaching is described as specially conveying the essence of Pauṣkara: “Containing the essence, explaining especially the Pauṣkara meaning, in agreement with the original Veda, expressed in anuṣṭubh verse and a hundred thousand textual units, for knowledge of practice in all its aspects.” It then says that the teacher will extract the essence and explain the scripture.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19618,6 +22218,11 @@ This is to be borne in mind. And these four worlds belong to Aniruddha and the r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+[पौ. 39.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19648,6 +22253,11 @@ _The destroyer of the darkness of all worlds is called the Sun-gate;_<sup>[355]<
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+18ab] [पौ 39.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19677,6 +22287,11 @@ their whole bodies burnt by the Sun, invisible anywhere to anyone, and become at
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+33cd, 34] The Pārameśvara, chapter nineteen, further describes the primordial teaching:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19703,6 +22318,11 @@ then, become mind, they enter Pradyumna; and freed from Pradyumna, [they enter] 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“This primordial scripture reveals the installation and other matters concerning the eternally manifested vyūha.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19728,6 +22348,11 @@ then, freed of the three qualities, they [enter] the Supreme Self directly, they
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It is uncreated, concerns the worship of the true Brahman called Vāsudeva, and belongs to qualified twice-born persons whose hearts are established in it. It is called the Brahmopaniṣad, contains divine mantras and rites, grants discrimination, and bestows liberation without desire for other rewards. It concerns the eternal form of the Lord called Vāsudeva,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19755,6 +22380,11 @@ know the field-knower, in truth, to be Vāsudeva, the abode of all;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+an ocean of the six excellences.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19782,6 +22412,11 @@ their minds composed, restrained, their senses controlled, having come to the st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Know that this Āgamasiddhānta has the nature of Śruti; it is the dharma of the Kṛta age, deemed supreme among all dharmas.” The text then traces the elaboration of Pañcarātra from the Āgamasiddhānta through the vyūhas Saṅkarṣaṇa, Pradyumna, and Aniruddha, through Vāgīśvara and other deities including Rudra, Āditya, and Indra, and through divine sages such as Nārada. It distinguishes the Mantra, Tantra, and Tantrāntara traditions.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19808,6 +22443,11 @@ their minds composed, restrained, their senses controlled, having come to the st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pauṣkara, chapter thirty-nine, begins to enumerate the Āgamas and their classifications by size and title. Assuming chiefly the anuṣṭubh meter, it calls certain shorter works *ardhapāda*, texts twice that length *mūla*, one and a half times the latter *uddhāra*, texts of 250 verses *uttara*, twice those *bṛhaduttara*, works of 1,500 verses *kalpa*, and so forth. Longer works up to twelve thousand verses are called Saṃhitās, thereafter *kalā*, *skandha*, *tantra*, and other names. It says that innumerable texts have issued from the Supreme Lord over time, beginning with: “The Pārameśvara Āgama is the first among all Āgamas.” It describes the subsequent dissemination by Saṅkarṣaṇa,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19837,6 +22477,11 @@ For, having shown their station above the orb of the Sun, [the text,] by “then
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Pradyumna, and Aniruddha, and by Vāgīśvara: “From Vāgīśvara, the perfected beings extracted and properly collected it as butter is taken from the ocean,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19864,6 +22509,11 @@ And thus the worlds of Pradyumna and Aniruddha, who preside over mind and ego, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and it was revealed to the mighty Brahmā, presiding over knowledge.” The tradition continues through Brahmā to Rudra, Āditya, Indra, and others; through Nārada and other sages; and through sages living throughout the three worlds, in numerous regions and communities. This explains why the number is incalculable.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19888,6 +22538,11 @@ And since these have effects of the form of destruction, creation, and maintenan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+How could the Pauṣkara, supposedly spoken by the Lord, describe an indefinite number of future subdivisions? The answer is that the Lord taught scriptures in greater or lesser detail on various occasions.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19912,6 +22567,11 @@ dream, and deep sleep, and their bearing the [corresponding] names “Viśva,”
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The dharma promulgated in Kṛta may have disappeared and been restored thousands of times; it is renewed at every succession of four ages. A later Pauṣkara therefore may relate earlier events, or describe future subdivisions. Another question is whether the present Pauṣkara issued directly as a book from the Lord's mouth or is a summary composed by another person. One possibility is that, as Vyāsa arranged Kṛṣṇa's Gītā teaching into verses, someone similarly arranged the teaching of the Pauṣkara.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19936,6 +22596,11 @@ dream, and deep sleep, and their bearing the [corresponding] names “Viśva,”
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Then the identity of that arranger would need to be determined.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19960,6 +22625,11 @@ in the Upaniṣad’s description of the soul’s state in deep sleep, the word 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Even if the Lord is said to have taught in anuṣṭubh, who composed the verses introducing speakers such as “Pauṣkara said,” and those of chapter nine saying “The sages said” and “Pauṣkara replied”? They cannot all have been literally spoken by the Lord in that form. Just as the Mahābhārata remains Vyāsa's work despite speeches beginning “Vaiśampāyana said,” and the Rāmāyaṇa is Vālmīki's work including the frame narrative, and Smṛtis of Manu
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -19984,6 +22654,11 @@ _धर्मों के लोप से बचने के लिए, क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and others include introductory material, the whole is designated by its primary author.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20008,6 +22683,11 @@ As for the gods Brahmā and the rest, stationed in their own several worlds,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Or all is said to be the Lord's teaching because the Pauṣkara, Sāttvata, and Jayākhya faithfully present its substance, not because every extant syllable has to have issued from his mouth.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20032,6 +22712,11 @@ there is a positing of a station even on the peak of Meru, so too for these,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Mahābhārata itself declares: “Nārāyaṇa himself is the speaker of the entire Pañcarātra.” The word “entire” need not mean that each letter was literally uttered by him;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20056,6 +22741,11 @@ engaged in the effects [proper to] Nature, there is a station even in Nature
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+it may mean that all its doctrinal divisions and the subjects of knowledge, yoga, action, and conduct were taught or approved by him and subsequently explained in various forms. Thus even if extant Saṃhitās such as the Pauṣkara are literary compositions of later great teachers, they are not thereby invalid, just as Vyāsa's verses of the Gītā are not invalid.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20080,6 +22770,11 @@ engaged in the effects [proper to] Nature, there is a station even in Nature
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In chapter thirty-six of the Pauṣkara, Pauṣkara asks the Lord about holy places established through his presence, and the Lord enumerates hundreds and describes the merits of residence at each.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20104,6 +22799,11 @@ In the Śrī-Viṣṇucittīya gloss on the Śrī-Viṣṇu-purāṇa, making th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+For example: “Lord Vāsudeva is eternally present at the holy place Puṣkara under the name Puṇḍarīkākṣa.”
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20129,6 +22829,11 @@ it was declared that in the very Satya-world there is a material Vaikuṇṭha o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“In the place of
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20154,6 +22859,11 @@ And in the Pādma-saṃhitā: _North of the Brahmā-world the wise know the Vi�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+that name, in the form of the Boar ...” “In the holy place Utpalāvartaka, the imperishable Lord is known as Śauri.”
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20178,6 +22888,11 @@ the interval between the two worlds is said to measure a lakh of leagues;_<sup>[
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Upon the summit of Harita mountain he abides in one place as Devadeveśa, the giver of boons to all.” At the end it says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20202,6 +22917,11 @@ there Śiva himself abides.<sup>[358]</sup> Having stated [thus] the Viṣṇu- 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“If over time the manifested forms become submerged or disappear, their divine presence nevertheless remains there eternally as power.” All this must be accepted as grounded in the creator Lord's direct knowledge of the conditions of past, present, and future. Yāmunācārya discusses in the *Āgamaprāmāṇya* Pañcarātra's authority, its exclusive concern with worship of the Lord, the absence of the defect of being a temple servant (*devalaka*) among its worshippers, the fact that food offered to the Lord does not become impure leftovers, the permissibility of performing ancestral rites with food first offered to Viṣvaksena, and the proper interpretation of statements concerning the fault of *nirmālya*. Vedānta Deśika treats in detail in the *Śrīpañcarātrarakṣā* and elsewhere the distinctions accepted by Yāmuna among the siddhāntas, the need to avoid mixing them, the Vaikhānasas' reliance on Pañcarātra in matters of mantras and procedures, the general eligibility of practitioners following any Sūtra to adopt Pañcarātra, the special sacraments from conception onward intended only for its own designated initiates, and the general usefulness of its prescriptions for temple construction, consecration, and worship. **The fourfold division of Pañcarātra** Pañcarātra teaches four siddhāntas: Āgama, Mantra, Tantra, and Tantrāntara.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20226,6 +22946,11 @@ _Having crossed upward a crore of leagues, standing in front, is the all-Self Lo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pārameśvara begins its discussion: “The Āgama called Pañcarātra is divided into four distinct types.” The first, Āgamasiddhānta, is praised as uncreated, the Brahmopaniṣad, possessing divine mantras and rites, having liberation as its sole fruit, and consisting in worship of Vāsudeva as the true Brahman.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20251,6 +22976,11 @@ _Having crossed upward a crore of leagues, standing in front, is the all-Self Lo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Since the Ekāyana portion itself has that nature and was revealed by Vāsudeva, the designation Āgama is especially appropriate. Because qualified persons capable of this Kṛta-age dharma became scarce in later ages, the other siddhāntas appeared: “At the beginning of the Tretā age, for the attainment of enjoyment and liberation ...” “From that Āgamasiddhānta proceeded [the
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20278,6 +23008,11 @@ Just after this, having described the shell of the [world-]egg, the sevenfold en
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+teaching] divided in many ways.” **Why mixed worship is not necessarily a fault** The Pauṣkara addresses the objection
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20306,6 +23041,11 @@ Just after this, having described the shell of the [world-]egg, the sevenfold en
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+that mixed worship has been repeatedly forbidden
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20342,6 +23082,11 @@ is held [to exist]. In the Lakṣmī-tantra, having delineated the four-array, i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+yet is prescribed in certain earlier rites.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20379,6 +23124,11 @@ And the image ( _arcā_ ), even the worldly one, of those whose selves are fille
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Pauṣkara asks:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20406,6 +23156,11 @@ As of the Keśava and other forms, so of the Lakṣmī-forms descended in their 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Lord, mixed worship has repeatedly been prohibited, yet it appears to have been accepted in the previously described sacrifices. Please now remove my doubt about this.” The Lord replies: “You have spoken truly, intelligent one.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20430,6 +23185,11 @@ And in the Pādma, on the occasion of delineating colour (rite-foot, 14): _In th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+But when other rites arise, no fault accrues to the qualified practitioner, for they are all subordinate to Acyuta. Since the other gods depend upon him, worship offered to them is no fault —just as a faithful wife may honor her husband's brothers and servants, whether in his presence or absence.” “But those following worldly religion, who lack the right understanding of distinctions and fail to recognize the Lord's special status, and constantly worship a mixture of deities under the pressure of their desires, fall into a blameworthy condition.” Thus worship of other gods as dependents of the Lord, with him as the ultimate recipient, is not wrong, as honoring a husband's family is not infidelity. Their pleasure is not excluded by the Pauṣkara. The *Rahasyatrayasāra* has the reading “the husband's servants” rather than “the brothers and servants.” If the Āgamasiddhāntin must never seek their satisfaction, one must examine what pure worship actually involves.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20454,6 +23214,11 @@ And in the Pādma, on the occasion of delineating colour (rite-foot, 14): _In th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The three jewel texts expressly prescribe invoking the groups of deities during the construction of a village temple, its halls, gateway towers, the sacred discus, and the stages through consecration. Since such worship is occasional and dependent upon building the temple, it creates no fault. Similarly, Vedic marriage rites use mantras directed to other deities even when performed without desire for personal fruits. It follows from the Pauṣkara that those who, with a notion of equality, worship different gods as independent recipients fall short of qualification for the three-Veda practice.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20481,6 +23246,11 @@ Nārāyaṇa is dark-hued; Mādhava of crystal radiance<sup>[365]</sup> 75 The T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Marks that distinguish the divisions** The Pārameśvara describes Mantrasiddhānta as elaborated by Saṅkarṣaṇa, Pradyumna, Aniruddha, Vāgīśvara, many gods, and divine sages. Āgamasiddhānta itself worships the four divine manifestations:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20507,6 +23277,11 @@ Here the particular colours of Brahmā, Śiva, the Vasus, Rudras, Ādityas, Apsa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“That in which the fourfold manifestation is worshipped as an obligation by Brahmins bearing its hereditary designations is Āgama.” Mantrasiddhānta, however, particularly develops the fourfold differentiation of the vyūhas according to waking, dream, deep sleep, and the fourth state. Hence the Pauṣkara introduces it as accompanied by various vyūhas. **The waking and other fourfold states of the vyūhas** The *Sārāsvādinī* commentary on the *Rahasyatrayasāra* explains that a special form of the Lord called Viśākhayūpa exists in the supreme heaven. At its successive levels are four regions called waking, dream, deep sleep, and the fourth state. In each region the four images Vāsudeva and the other vyūhas shine in the east and other directions, like the four branches of a Viśākhayūpa. The forms in the waking region carry out creation and other cosmic activities and possess distinct white and other colors, weapons, and accessories. In the higher dream region, the forms have only the desire to perform cosmic functions; this is the causal state of the lower images. Their colors are subdued, and they lack flags and other accessories. In the deep-sleep region, weapons exist only as outlines, the desire for activity is not displayed, and, except in the Vāsudeva form, there is no distinct division into hands and feet. In the higher fourth state, which is causal to the others, none of the four forms displays divisions of limbs. They simply abide without activity, possessing the six divine excellences. The designation waking and so forth is applied by analogy with the states of worshipping persons. The *Lakṣmītantra* discusses the matter more fully.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20534,6 +23309,11 @@ Here the particular colours of Brahmā, Śiva, the Vasus, Rudras, Ādityas, Apsa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+[द्र.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20562,6 +23342,11 @@ Not so is there universality for the heart-dweller. For although, by the stateme
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+रहस्यत्रयसार-तत्त्वत्रयाधिकार-सारास्वादिनी-p.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20593,6 +23378,11 @@ Not so is there universality for the heart-dweller. For although, by the stateme
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+276] Mantrasiddhānta, as taught by Saṅkarṣaṇa and others down to the divine sages, describes appropriate worship of these fourfold divisions, the subordinate vyūhas beginning with Keśava,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20624,6 +23414,11 @@ heart-dwelling form is not open to their vision. Hence, contemplating some one f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and the vibhava manifestations.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20654,6 +23449,11 @@ heart-dwelling form is not open to their vision. Hence, contemplating some one f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pādma,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20675,6 +23475,11 @@ And Lakṣmī’s descent too, duly and by rule, is proclaimed not only in the L
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+however, describes Mantrasiddhānta as emphasizing worship of a single divine form and Āgamasiddhānta as worship of the four.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20694,6 +23499,11 @@ In the _Prapanna-pārijāta_ , the Pāñcarātra statements shown by the venerab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It mentions Mantra before Āgama because the Pādma itself follows Mantrasiddhānta, and because that form is especially valued for granting both enjoyment and liberation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20713,6 +23523,11 @@ In the _Prapanna-pārijāta_ , the Pāñcarātra statements shown by the venerab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pārameśvara describes Mantrasiddhānta through the fourfold differentiated vyūhas, the twelve forms beginning with Keśava, the manifestations beginning with Padmanābha, their consorts and retinues, and the mantras, maṇḍalas, mudrās, fire-pits, and associated procedures:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20732,6 +23547,11 @@ In the _Prapanna-pārijāta_ , the Pāñcarātra statements shown by the venerab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The characteristics of mantras, maṇḍalas, mudrās, fire-pits, and the rest.” This may account for the name Mantrasiddhānta.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20751,6 +23571,11 @@ In the _Prapanna-pārijāta_ , the Pāñcarātra statements shown by the venerab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Tantra describes the worship of a principal deity without fully distinguishing the Para, Vyūha, and other forms.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20771,6 +23596,11 @@ In the _Prapanna-pārijāta_ , the Pāñcarātra statements shown by the venerab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Tantrāntara elaborates worship of Narasiṃha, Varāha, Haṃsa, Hayagrīva, and other special manifestations.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20795,6 +23625,11 @@ In the _Prapanna-pārijāta_ , the Pāñcarātra statements shown by the venerab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pārameśvara adds: “The renunciation even of actions is taught in that Āgama.” Thus Āgamasiddhānta's qualified persons renounce optional works for desired fruits; since such persons are rare, the other siddhāntas were promulgated.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20817,6 +23652,11 @@ you ripen (_ śrīṇāsi _) us with every quality, for the doing of [our eterna
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Mahābhārata's voice to Ekata, Dvita, and Trita, who went to Śvetadvīpa, can be understood as looking toward their later assistance in disseminating the siddhāntas for mixed practitioners: “Return as you came, sages. In time, those who attain exclusive devotion may indeed see the Lord ...” “When the Tretā age comes in the Vaivasvata Manvantara, Brahmins, you will aid the gods in accomplishing their task.” After the statement that the primordial Āgamasiddhānta has liberation as its sole fruit, another text is described as granting both enjoyment and liberation, including the three jewels: “The Sāttvata, Pauṣkara, Jayākhya, and others.” Because these three jewel works are treated as foundational and at the same time associated with the other siddhāntas, one might suppose the pure Āgamasiddhānta tradition of the Kṛta age is now lost. But this does not mean that each of the three jewels belongs to exactly one siddhānta.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20839,6 +23679,11 @@ I lie within all beings; I sport in [the hearts of] the doers of merit; ever pra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pārameśvara closely follows the Pauṣkara both in expression and argument, yet when it describes ancestral rites it expressly borrows the Sāttvata procedure: “Then one should arrange the rites for the ancestors. This procedure was omitted by the God of gods when teaching the Pauṣkara to the lotus-born; I now explain it according to the rule stated in the Sāttvata, best of Brahmins.” If an adherent of a single siddhānta were forbidden to combine directions from the Sāttvata and Pauṣkara, this example would be inexplicable. The Pārameśvara similarly accepts instructions from the Jayākhya in other places. Thus the Saṃhitās do not divide neatly by siddhānta. Rather, appropriate distinctions of practice should be determined through the living tradition and its established procedures of consecration and worship. **Classification of Saṃhitās by siddhānta** A more explicit arrangement occurs in later works. The *Śrīpañcarātrarakṣā* quotes the Kālottara: “The Āgama called Pañcarātra, divided in many ways, is declared fourfold: first Āgamasiddhānta, next the one named Mantra, then Tantra and Tantrāntara.” It then places selected Saṃhitās in the four groups, beginning with names such as Nāradīya, Audhya (or Acyuta), Agni, and Kāśyapa, mentioning some as representative of unlisted titles. This shows that there were Saṃhitās following the original Āgamasiddhānta even before the revelation of the Pauṣkara and others. One must study these works to understand what genuinely unmixed worship in that siddhānta entails. In the Pārameśvara's chapter on divine and other sacred places, Sanaka asks Śāṇḍilya: “I wish to hear the true division of the scriptures into divine and other kinds.” Śāṇḍilya answers that what Vāsudeva himself spoke is divine, as is the same teaching transmitted by Brahmā, Rudra, and others. A teaching composed by gods such as Brahmā and Rudra or by sages is called a seer's teaching, and may be subdivided as *sāttvika*, *rājasa*, and *tāmasa*. A work produced solely by humans is *pauruṣa*: “What is made only by human beings is human composition.” Being a merely human construction, it may be invalid in some respects.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20858,6 +23703,11 @@ abandon the offence of the form of reckoning any diminution in Lakṣmī, and, h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pārameśvara describes the divine teaching as giving the four levels of the vyūhas from the fourth state to waking, four forms of mantras called seed, mass, word, and designation, and instructions for worshipping all deities in the main image while performing bathing and similar acts, when unsuitable there, in another image.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20878,6 +23728,11 @@ self-manifest by its mere existence, and the knowledge-nature of selves [consist
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Sāttvika teaching communicates these matters for general understanding.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20898,6 +23753,11 @@ self-manifest by its mere existence, and the knowledge-nature of selves [consist
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Rājasa teaching gives preference to the *karmārcā* over the principal image and describes daily worship as well as measures and characteristics of images of Brahmā, Rudra, and other gods. Tāmasa teaching chiefly concerns the independent establishment and worship of Brahmā, Rudra, Durgā, and others, without their subordination to the Lord.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20917,6 +23777,11 @@ self-manifest by its mere existence, and the knowledge-nature of selves [consist
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Human compositions contain ostentatious, irrelevant, and meaningless verbal elaborations.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20936,6 +23801,11 @@ self-manifest by its mere existence, and the knowledge-nature of selves [consist
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Kūrma's warning: “Kāpāla, Pañcarātra, Yāmala, Vāma, Ārhata, and similar teachings exist to delude,” must therefore be understood as referring, in its specific context, to the tāmasa Pañcarātra which centers independent worship of Rudra and other deities. Their existence and established worship are not denied, but those practices depart from the Lord's intention when he revealed Pañcarātra and suit practitioners of tāmasa disposition; they may be set aside. Human compositions can have some valid portions yet be invalid where they teach impossible things.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20956,6 +23826,11 @@ when the purpose exists, the authority, like [any] other, is a shower of the mer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Does this concede that some Pañcarātra passages are invalid? So be it. We have answered the objection concerning the authority of the Pañcarātra actually taught by the Lord. We cannot guarantee that everyone who uses the title Pañcarātra speaks nothing but authoritative truth.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -20981,6 +23856,11 @@ such a meaning alone is its primary [sense]; and the use of the word “knowledg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Such passages are not truly Pañcarātra, any more than interpolations in the Vedas, epics, or Purāṇas belong genuinely to those scriptures. What deserves the name Pañcarātra is the body of statements that dispels the night of other scriptures by communicating truth without contradiction —not empty speech asserting falsehood.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21010,6 +23890,11 @@ such a meaning alone is its primary [sense]; and the use of the word “knowledg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Enumeration of sāttvika and other Saṃhitās** The Pārameśvara makes a corresponding enumeration of texts: “Know that the Sāttvata, Pauṣkara, Jayākhya, and like scriptures are divine. The Īśvara Saṃhitā, Bhāradvāja Saṃhitā, Saumantavī, the work called Pārameśvara, the Vaihāyasī Saṃhitā, the teaching of the Citraśikhaṇḍins, the Jayottara, and the like are rightly known as sāttvika, speeches of sages. The Sanatkumāra Tantra, Padmodbhava, Śātātapa, Tejodraviṇa, Māyāvaibhavika, and similar works are rājasa.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21035,6 +23920,11 @@ such a meaning alone is its primary [sense]; and the use of the word “knowledg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Pañcapraśna,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21059,6 +23949,11 @@ such a meaning alone is its primary [sense]; and the use of the word “knowledg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Śukapraśna, Tattvasāgara, and others are especially tāmasa. Human compositions are known by the characteristics already explained.” The Sanatkumāra and Tattvasāgara Saṃhitās, though classified under rājasa and tāmasa, are nevertheless quoted as authoritative in works of the tradition where they do not teach contradictory doctrines. The *Śrīpañcarātrarakṣā* explains that *sāttvika*, *rājasa*, and *tāmasa* indicate relative degrees of excellence, as the terms are also applied to the Nāgara, Drāviḍa, and Vesara types of temple architecture, and indicate differences in qualified practitioners.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21084,6 +23979,11 @@ such a meaning alone is its primary [sense]; and the use of the word “knowledg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pārameśvara's mention of other Saṃhitās makes it later than those works. The Pādma lists 108 Tantras, including the Śrīpraśna and Viśvāmitra, and therefore was composed after them; yet Vedānta Deśika and other honored early authorities cite it, so its existence before their time is undeniable. If stronger evidence is found, one may suspect interpolation in particular parts of the Pādma or another text. Suspicion without cause is inadmissible, for then trust in every text would collapse. The Pādma does not offer this sāttvika and other classification. The *Śrīpañcarātrarakṣā* also quotes alternative titles from the Pārameśvara: “The fourfold distinction is also called self-manifest and so forth. The earlier Āgamasiddhānta is self-manifest; Mantrasiddhānta is declared divine; Tantra is called the teaching of perfected beings, and Tantrāntara that of sages.” The original Ekāyana is called self-manifest because it is uncreated. The Pauṣkara and other texts taught by the Lord are divine.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21110,6 +24010,11 @@ such a meaning alone is its primary [sense]; and the use of the word “knowledg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Tantra and Tantrāntara are termed *saiddha* and *ārṣa* because their promulgators are lower-ranked qualified beings; gods and divine seers who reveal Tantra are *siddhas* through mantra-perfection and the eight powers, while Tantrāntara is spoken by sages.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21132,6 +24037,11 @@ such a meaning alone is its primary [sense]; and the use of the word “knowledg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The earlier designation “spoken by a sage” is similarly suitable. Temples and sacred places are divided as self-manifest, divine, perfected, of sages, and human, just as scriptures are classified.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21151,6 +24061,11 @@ And though the eternal domain has knowledge-hood, it has not knowledge- _as-a-qu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pārameśvara discusses this in chapter nine. The different titles signify relative excellence. Thus one should preserve a temple's original established procedure and not indiscriminately mix teachings, lest the community quarrel when someone replaces an established lower-ranked method with a higher-ranked one.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21170,6 +24085,11 @@ In the Upaniṣads, in the countless causal statements, only the impure material
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Because the sāttvika and other categories also concern exclusive versus nonexclusive worshippers, priests likewise should not be casually exchanged.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21191,6 +24111,11 @@ But the order of the material creation of the great principle and the rest is mu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Kālottara allows worship in a self-manifest shrine by various approved methods:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21213,6 +24138,11 @@ In the Supreme Self, [some,] describing the distinction of the form of his havin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Best of Brahmins, in a self-manifest shrine one may worship the Lord through Vedic, Tantric, Śrauta, or mixed means.” Thus, where changing circumstances have caused a less excellent method to remain in use for a long time, adopting a superior method may still be justified. A more qualified person may fittingly worship by a higher procedure where another follows a lower one.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21233,6 +24163,11 @@ In the Supreme Self, [some,] describing the distinction of the form of his havin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+What is the distinction between “Śrauta” and “Vedic” in this fourfold list? The *Śrīpañcarātrarakṣā* takes the names to indicate respectively original Śruti, the tradition of divine mantras, currently transmitted Śruti, and their combination. The Mantrasiddhānta was already called divine. Vedic and Śrauta may distinguish the lost original Śruti from still-studied portions of Śruti. Thus if, because practitioners of Ekāyana are scarce, someone worships in a self-manifest temple solely by a three-Veda procedure such as that taught by Śaunaka or Bodhāyana, this too may be acceptable.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21252,6 +24187,11 @@ In the Supreme Self, [some,] describing the distinction of the form of his havin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+There is no ground for excluding every non-Vaikhānasa Vedic method.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21272,6 +24212,11 @@ In the Supreme Self, [some,] describing the distinction of the form of his havin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+As we argued in the *Vaikhānasavijaya*, among the four systems one is rooted in the Veda studied by hereditary transmission,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21292,6 +24237,11 @@ As in the Viṣṇu-purāṇa, “The Lord Time is beginningless; no end of it e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and two may be distinguished by whether their Veda came directly from the Lord and other primal speakers or from subsidiary Śruti; the Tantric and mixed procedures supply the further distinction. [वै. वि. पृ.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21311,6 +24261,11 @@ the three-quality [Nature] is [yet] another portion.”<sup>[388]</sup> Thus the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+21] Such classifications should be understood in relation to the original Āgamasiddhānta suitable for desireless people of the Kṛta age.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21333,6 +24288,11 @@ and the being-both-efficientand-material-cause, toward the world, of that same [
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The four-faced Brahmā,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21355,6 +24315,11 @@ and the being-both-efficientand-material-cause, toward the world, of that same [
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+busy creating the universe, cannot simply be equated with Sanaka even if he desires liberation. The Pādma places Mantra before Āgama because of the greater practical relevance of a teaching that gives both enjoyment and liberation in the present age, not because it rejects Āgama's generally recognized superiority.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21374,6 +24339,11 @@ knowledge of the realities, a second, the yoga-foot, was made.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Distinction between the three Vedas and Pañcarātra** One may object that Pañcarātra does not employ exclusively the Lord's names and itself prescribes invocations of and offerings to other deities. How then is it superior to the way of the three Vedas? The difference is that practitioners of the three-Veda path may offer oblations to specified gods and ancestors even while knowing the Lord as their inner ruler.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21393,6 +24363,11 @@ There, having stated the general definition
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+But Pañcarātra enjoins those practices upon worshippers who are like the Upaniṣadic seekers, so the actions are done with the inner ruler himself as the intended ultimate recipient.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21412,6 +24387,11 @@ There, having stated the general definition
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Consider the distinction between rites done solely for the named deity and rites addressed through that deity to the inner ruler. In knowledge conducive to liberation, meditation may likewise employ a mantra mentioning Indra and others while directing the meditation to the Supreme Self.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21431,6 +24411,11 @@ and having divided it in two by the division into the discipline of knowledge
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pañcarātra distinguishes: “Where Lord Viṣṇu is designated by distinctive names such as Sat, Brahman, and Vāsudeva, that is called pure.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21450,6 +24435,11 @@ and the discipline of action, and having explained
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Where the Supreme Person is spoken of by nondistinctive words, including those of other deities, it is called mixed.” The first verse applies to Āgamasiddhānta, in which other gods do not enter even as qualifying descriptions.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21469,6 +24459,11 @@ that the binding of the mind first upon the desired,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If the names of other gods are explained by their etymology or by yogic derivation as denoting the Supreme directly, according to the principle of direct applicability without contradiction, they too name the Supreme, generally or specifically, and the worship remains pure.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21491,6 +24486,11 @@ to-be-meditated object [is the discipline of knowledge],
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Nyāyasiddhāñjana* states: “In meditations upon the Supreme, words referring to the individual self are understood as referring to the Supreme through their etymology and related considerations;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21516,6 +24516,11 @@ while the binding of the mind upon the enjoined works [is] the discipline of act
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+where the distinctive indications cannot otherwise be accounted for, they refer to him as qualified by that self.” This applies to meditations serving liberation.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21537,6 +24542,11 @@ while the binding of the mind upon the enjoined works [is] the discipline of act
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Therefore the exclusively devoted should admit involvement with other deities only
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21558,6 +24568,11 @@ And since the necessity of the two kinds is [thus] stated, it is established tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+where unavoidable, as taught by the Upaniṣadic system also reflected in Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21579,6 +24594,11 @@ Here some [hold] an equal primacy, from the absence of distinction; others prefe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Their presence in daily and occasional rites is not wrong.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21600,6 +24620,11 @@ But the Viśiṣṭādvaitins [hold] that liberation is accomplished by a yoga t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Even when the other deities' forms are not visible, performing actions with their names may mean the Lord who is their inner ruler, with the deity mentioned only incidentally.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21621,6 +24646,11 @@ Above [in the yoga-foot] the [eight limbs] — restraint, observance, posture, b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+For example, when twilight worship is performed near a temple pond,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21641,6 +24671,11 @@ Above [in the yoga-foot] the [eight limbs] — restraint, observance, posture, b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+the offering of water intended for the Lord who dwells within the sun is made facing the temple.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21661,6 +24696,11 @@ As for what is stated at the end, in [the state of] absorption: _“I myself am 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The sun functions only
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21683,6 +24723,11 @@ As for what is stated at the end, in [the state of] absorption: _“I myself am 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+as an incidental designation of the ultimate recipient.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21704,6 +24749,11 @@ As for what is stated at the end, in [the state of] absorption: _“I myself am 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Likewise the instruction to obtain a beautiful image of Viṣṇu, and to worship, salute, and sacrifice before it, permits considering that image as the recipient of one's whole devotional activity. When an actual image of another deity has been invoked and food is offered to it in a temple, however, that deity may be pleased as the immediate beneficiary.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21723,6 +24773,11 @@ Surrender and the Five-Times Worship Pāñcarātra-Pāramyam perimposed, liberat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+This resembles feeding a cow, distributing *bhūtabali* to creatures, giving food to crows, or feeding invited Brahmins.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21742,6 +24797,11 @@ producing a body of pure goodness and entering it, bathing [it] with the divine 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Such subordinate satisfaction does not break exclusive devotion to the Lord.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21762,6 +24822,11 @@ producing a body of pure goodness and entering it, bathing [it] with the divine 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Among available Pañcarātra texts it is difficult to find an account of temple construction, consecration, and worship without any connection with other deities at all.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21782,6 +24847,11 @@ producing a body of pure goodness and entering it, bathing [it] with the divine 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Applicability to all persons following the Vedic way** As other deities may be included subordinately within the rites of Mantra and the other siddhāntas, we infer that followers of the three-Veda path may also undertake Pañcarātra worship, and this is confirmed by many textual statements discussed earlier.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21801,6 +24871,11 @@ producing a body of pure goodness and entering it, bathing [it] with the divine 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Viṣṇutilaka* seems particularly concerned with procedures appropriate to those practitioners. Whereas other Pañcarātra texts prescribe a special rite of satisfying fire after worship,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21821,6 +24896,11 @@ Nor, for one who has attained identity, is there a worshipped-and-worshipper rel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+the *Viṣṇutilaka*, having in view followers of the Vedas, prescribes the *Vaiśvadeva*:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21843,6 +24923,11 @@ Hence what is to be intended is a “being a body” of the form of having a pur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Having cooked the food, worshipped the Lord of gods, and made the offering, complete all that belongs to the Vaiśvadeva, lotus-seated one.” Thus permission to act according to one's own Sūtra or according to Pañcarātra further establishes the latter's general applicability.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21864,6 +24949,11 @@ Or else, “having become the god” means “having become one whose inner cont
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Bhāradvāja Saṃhitā and others also have provisions suitable for those who follow the three Vedas.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21885,6 +24975,11 @@ Or else, “having become the god” means “having become one whose inner cont
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Some Andhra-script copies of the *Lakṣmītantra* contain verses restricting public temple worship to particular hereditary groups:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21908,6 +25003,11 @@ Or else, “having become the god” means “having become one whose inner cont
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Those versed in the Kāṇva
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21929,6 +25029,11 @@ concerned only with the distinction, of the form of inseparable-establishment ( 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and Mādhyandina [branches], devoted to Pañcarātra and following the ritual Sūtra taught by Kātyāyana,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21948,6 +25053,11 @@ concerned only with the distinction, of the form of inseparable-establishment ( 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and the descendants of eminent sages such as Kāśyapa, Gautama, Bhṛgu, Āśvalāyana, and Aṅgiras, are qualified for worship of Hari performed on others' behalf.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21967,6 +25077,11 @@ concerned only with the distinction, of the form of inseparable-establishment ( 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Others are not qualified for that worship. Such public worship should be performed by the descendants of those sages; if other Bhāgavatas perform it through confusion,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -21986,6 +25101,11 @@ Even at times other than meditation they say, “[I am] not the body, not the vi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+harm will arise for the king and the kingdom.” These passages express preference for those who inherit an established temple-worship tradition
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -22005,6 +25125,11 @@ When two [things], a substrate and a superstrate, are grasped, the grasping of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and indicate that Śrīvaiṣṇavas who have received only the five sacraments for liberation, without the special cakrābja initiation prescribed for temple worship,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -22024,6 +25149,11 @@ But an instrument [of knowledge] that grasps [only] the mere superstrate, or the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+may not serve as priests in certain great temples.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -22043,6 +25173,11 @@ But an instrument [of knowledge] that grasps [only] the mere superstrate, or the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It is also said that the hereditary priests accompanied the Lord's image in its descent from Satyaloka,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -22062,6 +25197,11 @@ as smell by the nose, taste by the tongue, since these have no capacity to grasp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+hence their special prominence. Let that question rest. These very verses, by restricting not all worship but public worship for others, show that other devotees remain eligible to worship the Lord for themselves according to Pañcarātra. All may thus consecrate and worship forms under the appropriate divine and other methods without mixing incompatible procedures. **Differences within Vaikhānasa are not similarly prohibited** Here lies a distinction between Vaikhānasa and Pañcarātra. Atri describes Vaikhānasa procedure as fourfold: “Twice-born ones, the Vaikhānasa procedure is fourfold:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -22081,6 +25221,11 @@ or as the eye, though it grasps the thing qualified by colour, does not grasp sm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Ātreya, Kāśyapa, Mārīca, and Bhārgava.” But he also says: “The source of all four is the same Sūtra,” and: “Therefore no fault arises from their mutual combination, for their basis is one.” Pañcarātra, by contrast, forbids indiscriminate mixing of Āgama, Mantra, Tantra, and Tantrāntara siddhāntas.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -22100,6 +25245,11 @@ or as the eye, though it grasps the thing qualified by colour, does not grasp sm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+As the scriptures are classed as self-manifest and so on, temples too may be self-manifest, divine,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -22122,6 +25272,11 @@ So too the word “brahmin” and the like, denoting a qualified object experien
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+perfected, established by sages, or human. The Pārameśvara's ninth chapter describes their worship schedules and other rules, including temples established by Brahmins, Kṣatriyas, Vaiśyas, Śūdras, and others.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -22144,6 +25299,11 @@ hence the word-authority too grasps the qualified. As between class and individu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Shared use of the extant Saṃhitās** Within the four siddhāntas, the sacraments from conception to funeral rites and certain other distinct practices are prescribed specifically for their respective adherents, differing from the three-Veda tradition. This is clear from the earlier discussion of Nāradīya and related passages.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -22158,6 +25318,11 @@ hence the word-authority too grasps the qualified. As between class and individu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Yet what exactly these sacramental procedures and special practices are can be determined only through substantial investigation, for the available texts mostly contain, in varying detail, the common ceremonies of preparing land, constructing and consecrating temples, and worshipping the Lord.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -22177,6 +25342,11 @@ perception,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Distinctive practices may have been taught for persons of particular traditions and find no scope in these general texts.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -22196,6 +25366,11 @@ the self not being perceptible.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Where knowledge and yoga are taught, their content often applies to all. It likewise remains to be determined which particular worship leads successively through vibhava and vyūha forms to the Supreme.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -22215,6 +25390,11 @@ But even
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Thus, for the most part, the Pañcarātra books available today are applicable to practitioners following the three Vedas generally.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23183,6 +26363,11 @@ And it is said in the Lakṣmītantra, “renouncing [any other] means and its o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**An Examination of the Spiritual Teaching of Pañcarātra (*Pañcarātrādhyātma-vimarśaḥ*)** Let us now investigate the doctrines established by Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23206,6 +26391,11 @@ And it is said in the Lakṣmītantra, “renouncing [any other] means and its o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“I bow to him who has five bodies and is accompanied by Lakṣmī in five corresponding forms: whom the Vedas, solely concerned with him, call the Supreme; whom the Āgamas call the Vyūha; whom the Purāṇic words call the Vibhava; whom the treatises call Arcā; and whom those wholly occupied in disciplines such as yoga contemplate as the Hārda, visible in the heart.” As expressed in this verse of mine, while the Āgamas are especially concerned with describing the vyūhas, they also teach the Para, Vyūha, Vibhava, Hārda, and Arcā forms.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23225,6 +26415,11 @@ And it is said in the Lakṣmītantra, “renouncing [any other] means and its o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+More especially their purpose is the establishment and worship of divine images of every kind. This is well known. The *Śrībhāṣya*, in its Pañcarātra section, mentions only Para, Vyūha, and Vibhava. This may be because those same forms become manifest as Arcā in response to the prayers of their worshippers and are present
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23244,6 +26439,11 @@ How many are its limbs? Of how many kinds is it? Is it to be done repeatedly, or
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+as Hārda during meditation. Or Arcā and Hārda are separately enumerated, though contained under Vibhava, in the manner of speaking separately of a cow and a bull.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23263,6 +26463,11 @@ Is it for the sake of liberation alone, or for other ends as well? Is the entitl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Etymologically, *vyūha* may signify a form differentiated out of Para-Vāsudeva, though in certain works, such as the *Lakṣmītantra*, that is a technical designation for Saṅkarṣaṇa and the other manifestations rather than Para-Vāsudeva.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23282,6 +26487,11 @@ Does it, done by oneself, bestow the fruit, or [even when] done by another? What
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The designation *vibhava*, applied to the forms assumed as fish, tortoise, man, and so forth, resembling the Lord's own manifestations in the world, is explained in the account of his thousand names.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23321,6 +26531,11 @@ If it bestows the fruit only at the time [that is] required [i.e., death], how [
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Lakṣmītantra* says
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23345,6 +26560,11 @@ If it bestows the fruit only at the time [that is] required [i.e., death], how [
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+that these vibhavas arise from the fourfold vyūha called Viśākhayūpa and dwell in the abode named Viśākhā; the *Sātvata Saṃhitā* treats this at greater length. **The meaning of Pañcarātra according to the Ahirbudhnya Saṃhitā** The chapter of the *Ahirbudhnya Saṃhitā* describing the arrangement of verbal testimony begins by dividing the scriptures thus:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23366,6 +26586,11 @@ If it bestows the fruit only at the time [that is] required [i.e., death], how [
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The three Vedas, Sāṅkhya, the discipline of Yoga, Pāśupata, and Sātvata —such is its form ...” Within the first category it enumerates the four Vedas, the six limbs such as Kalpa, the two auxiliary disciplines comprising the elaboration of Mīmāṃsā and Nyāya, Itihāsa and Purāṇa, and the supplementary Vedas of architecture, archery, music, and medicine, together with the sciences of livelihood and statecraft or punishment. It then describes Sāṅkhya as concerned, in general, with the two spheres of primordial and derived principles, and as elaborated into a Tantra of sixty divisions. The discipline of yoga taught by Hiraṇyagarbha is divided into the yoga of restraint and the yoga of action. The Pāśupata teaching propounded by Paśupati has eight divisions: Lord, bound soul, fetter, pure conduct, mixed conduct, deity, initiation, and union. Pañcarātra itself comprises ten divisions or subjects: the Lord, action, knowledge, time, required duties, specific rites, restraint, the authorized way, and liberation, as well as the connected distinctions of its Saṃhitās. [The compound naming the ten subjects has been separated according to its context.] The work says that these five fundamental disciplines manifest in every age and thus gives one tenfold classification of Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23385,6 +26610,11 @@ If it bestows the fruit only at the time [that is] required [i.e., death], how [
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Here Pāśupata should be understood as the worship of the Lord who indwells Paśupati.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23404,6 +26634,11 @@ even though not desiring the branding-sacrament ( _tāpa_ ), would [still] obtai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Other Āgamas teaching Rudra's supremacy should be set aside. In this sense Pañcarātra protects the truths taught by a fivefold group of scriptures
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23423,6 +26658,11 @@ and by the strength of a special statement, they would not have the fault of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—Sāṅkhya, Yoga, Sātvata, Ekāyana, and Pāśupata —and this too may explain its name. The statement of the *Mahābhārata* is consequently appropriate: “Sāṅkhya, Yoga, Pañcarātra, the Vedas, and Pāśupata are mutually supporting limbs;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23445,6 +26685,11 @@ and by the strength of a special statement, they would not have the fault of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+this is called Pañcarātra.” This is one possible division.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23469,6 +26714,11 @@ forehead-mark, name, and mantra sacraments are to be performed [only] in the ord
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Why an account of reality is necessary** Although Pañcarātra is principally concerned with the practice of worshipping the manifest image, it must teach the nature of reality in order to make such worship intelligible.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23497,6 +26747,11 @@ forehead-mark, name, and mantra sacraments are to be performed [only] in the ord
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Otherwise worshippers, ignorant that Śrīpati alone is the Supreme Deity worthy of worship, may, when directed to worship deities, regard other deities as his equals rather than as his servants. The warning is stated in these cited words: “Those who do not discern the Lord's distinctive position ...
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23520,6 +26775,11 @@ forehead-mark, name, and mantra sacraments are to be performed [only] in the ord
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+when directed to the worship of deities ... become mixed worshippers and stand in the condition of falling away.” [The quotation is transmitted here in separated, incomplete phrases.] For this reason the Vaikhānasas too make knowledge as well as ritual action the subject of their works; which subject comes first is a matter of the respective authors' intention.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23541,6 +26801,11 @@ forehead-mark, name, and mantra sacraments are to be performed [only] in the ord
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+So here the *Pārameśvara* says: “This has been divided into two, the section on knowledge and the section on ritual action.” The Pādma and certain other Saṃhitās instead make the general division into four pādas: knowledge, yoga, ritual construction and consecration, and conduct. For knowledge itself is understood in two senses.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23562,6 +26827,11 @@ Hence such statements as “no other path exists for the going,”<sup>[416]</su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Muṇḍaka Upaniṣad* says: “The knowers of Brahman declare that two kinds of knowledge are to be known, the higher and the lower.” The *Viṣṇu Purāṇa*, explaining this, says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23582,6 +26852,11 @@ Hence such statements as “no other path exists for the going,”<sup>[416]</su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Knowledge is spoken of as twofold: arising from authoritative teaching and arising from discernment.” Thus one kind of knowledge is the hearing and understanding of the scripture, and another is the knowledge of the nature of yoga. Since an image and a place of worship must be prepared for the required worship, a separate Kriyāpāda treats the procedures beginning with examination and preparation of the ground and culminating in consecration.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23601,6 +26876,11 @@ Hence such statements as “no other path exists for the going,”<sup>[416]</su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+A further pāda treats Caryā, the practice of worship itself.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23620,6 +26900,11 @@ Hence such statements as “no other path exists for the going,”<sup>[416]</su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Religious action without knowledge would be pointless. Therefore Manu too begins his Dharmaśāstra by teaching that the Lord, who is worshipped through the arrangement of dharmas, is the source of everything:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23644,6 +26929,11 @@ For those who perform the daily observance by the manner of the 87 The Path: Sur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“This existed as darkness ...” A concise investigation of these four divisions encompasses the full subject matter of Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23674,6 +26964,11 @@ And still less, in worldly works, is a Vedic character brought about. But in the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**The teaching of the Pādma Saṃhitā** First we explain the knowledge of reality arising from Pañcarātra. The Pādma says: “Without beginning, middle, or end;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23695,6 +26990,11 @@ Pāñcarātra manner, is dependent on the instruction given by the wise, it is f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+without increase or decrease, imperishable; possessed of all forms yet without a prescribed material form; beyond darkness and immutable.” It then says: “He appeared from that eternal one,” describes him as: “Two-armed and one-faced,” and names him: “He is to be known as Vāsudeva.” Next it states: “Then from Vāsudeva another, called Vāsudeva, was born.” From these expressions one might suppose that Para-Vāsudeva also originated at some point. That cannot be correct.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23714,6 +27014,11 @@ And this performance is chain-bound. Since every performance is preceded by the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It is possible to speak of the vyūhas becoming manifest in each cycle of material creation because they perform the functions of creation, preservation, and dissolution, and because they preside over collective mind, ego, and related principles arising at that time. But the Supreme is eternally contemplated by the *nityasūris*. The scriptures say: “The seers always behold him,” and: “The seers perpetually behold that highest station of Viṣṇu.” It is therefore impossible for the Supreme, who is eternally the object of their vision, to have a temporal beginning.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23733,6 +27038,11 @@ then, having done the things to be done at that time, of the form of the first d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pādma statement is to be understood through the received teaching that even eternal things exist by the Lord's eternal will. The form of Para-Vāsudeva, though beginningless, thus depends eternally upon the divine will, just as the Supreme's own nature is eternally self-subsisting through that will.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23752,6 +27062,11 @@ Resolving “by the action named ‘procuring’ I shall worship,” and having 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+This also explains the *Viṣṇutilaka*, which first describes the Supreme as:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23771,6 +27086,11 @@ Thus, from the doing of the concluding of one and the beginning of another witho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The unmanifest, imperishable Brahman ... the supreme reality without material shape,” and: “He exists pervading everywhere,” but later describes a manifestation: “Through its cause it was a compact mass of consciousness, with the radiance of crystal,” “Two-armed, holding the discus, supreme,” and: “Crown, necklace, armlets ...” It calls this splendor Vāsudeva and says: “Four came forth from him.” This too only appears to suggest that Para-Vāsudeva was produced.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23790,6 +27110,11 @@ this manual has its chain-bound character. In which division which [acts] are pl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Pārameśvara* clearly says: “The divine essential nature and the qualities such as knowledge are eternal ... the form surpassing the supreme is also eternal, the one called Vāsudeva. From him, for purposes such as creation ...
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23812,6 +27137,11 @@ this manual has its chain-bound character. In which division which [acts] are pl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+the vyūhas [are manifested].” The *Pauṣkara* says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23836,6 +27166,11 @@ and that is remembered as “approach.”<sup>[419]</sup> Thus bathing, twilight
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“O Pauṣkara,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23912,6 +27247,11 @@ Then, having made the offering-up of the “approach,” [and] having resolved t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+to one whose heart is attached to that eternally established form and to devotion to him, he becomes present.” The correct reading here is **सक्तिः** (*saktiḥ*, attachment), not **सत्ते** (*satte*), as found in the indicated printed reading. [Reading corrected as explicitly directed by the author.] **What Śaṅkara's interpretation establishes** Śaṅkara's commentary, in its Pañcarātra section, explicitly states that just as in Vedānta, Pañcarātra teaches Nārāyaṇa
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23931,6 +27271,11 @@ Then, having made the offering-up of the “approach,” [and] having resolved t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+as both the efficient and the material cause of the universe, and hence cannot be discredited on this point. It does not declare a harmony based upon the impersonal nirguṇa Brahman in both traditions or an identity of individual soul and Brahman in both.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23950,6 +27295,11 @@ and other works for the sake of [inner] calm, restraint, and the like, and the c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The concordance is based on the supremacy of Nārāyaṇa as cause. What is established is either the nonduality of efficient and material causation in him, or the nonduality of the qualified reality possessing such causal capacity together with omniscience, omnipotence, and so forth. It is not the nonduality of an attributeless reality or the identity of the individual and Brahman.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23973,6 +27323,11 @@ And since, by “whatever you do, whatever you eat,”<sup>[421]</sup> even worl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**The significance of “without qualities” and similar expressions** The mere presence of the words *nirguṇa* and *niṣkala* does not prove that Pañcarātra accepts Śaṅkara's conception of a qualityless Brahman.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -23997,6 +27352,11 @@ Having made the offering-up of the “procuring,” [and] having resolved the �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Scriptural statements such as: “The Atharvaśiras knows the Person as nirguṇa and as described by Sāṅkhya; without parts, without action, tranquil, faultless, and unstained,” must be construed in the same way in the Veda and the Āgama. Here the very mention of Sāṅkhya suggests that the qualities denied are those of material nature. Anyone who repeatedly reads the *Gītā* will recognize that its references to the qualities of prakṛti and to their absence in the conscious self concern sattva, rajas, and tamas: “Actions are performed by the guṇas of prakṛti ...”;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24049,6 +27409,11 @@ In that much is the fulfilment of the “sacrifice.” This it states: _Then, by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The guṇas operate among the guṇas ...”;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24073,6 +27438,11 @@ In that much is the fulfilment of the “sacrifice.” This it states: _Then, by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Without [material] guṇas, yet the experiencer of guṇas ...” Ahirbudhnya himself raises the question: “How is that which is devoid of qualities said to possess six qualities? Listen, sinless Nārada, while I explain the six qualities.” The Supreme is without material guṇas because the three guṇas of prakṛti are absent in him, and because he lacks the modifications produced by their domination in bound souls. His six intrinsic qualities, beginning with knowledge and power, differ from the attributes of contingent things that depend upon their possessors. These will be established below, where each of the six qualities is explained.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24095,6 +27465,11 @@ In that much is the fulfilment of the “sacrifice.” This it states: _Then, by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+For example: “Though he is the material cause, he undergoes no modification; this quality is called *vīrya*, another name for imperishability.” It is as if the Saṃhitā states the *Śrībhāṣya* author's own doctrine in advance.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24115,6 +27490,11 @@ In that much is the fulfilment of the “sacrifice.” This it states: _Then, by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“These five qualities beginning with power are declared to belong to knowledge.” This does not mean that, in the case of knowledge, a quality and its possessor are literally identical.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24134,6 +27514,11 @@ In that much is the fulfilment of the “sacrifice.” This it states: _Then, by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Its point is that words such as *śakti* and *bala* do not denote the underlying substantive in the way the word *jñāna* sometimes does.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24153,6 +27538,11 @@ Viṣvaksena and the rest of the retinue, and one’s own dependents and the res
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Similarly, *niṣkala* means only that the essential nature of the Supreme has no parts, unlike his forms such as Vāsudeva, which are described as having limbs.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24172,6 +27562,11 @@ Viṣvaksena and the rest of the retinue, and one’s own dependents and the res
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Consequently no argument for the desired impersonalism can be drawn from it. Even on Śaṅkara's analysis, Brahman in creation is connected with the differentiated world, and at dissolution with ignorance containing the latent, varied karmic impressions of souls that will produce the next world.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24191,6 +27586,11 @@ The 89 The Path: Surrender and the Five-Times Worship Pāñcarātra-Pāramyam �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Thus Brahman is not free of every qualification in either condition. Neither in Bhāskara's nondualism nor in Śaṅkara's is such absolute absence of difference consistently found during creation and dissolution. Hence causal passages like: “Dear one, Being alone was this in the beginning,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24210,6 +27610,11 @@ And the “after-sacrifice” is one’s own eating, of the form of the offering
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+one only, without a second,” cannot properly be taken to teach an entirely undifferentiated entity.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24230,6 +27635,11 @@ That this eight-limbed worship, when one’s own eating is to be dispensed with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Such a condition might be claimed only for liberation attained after knowledge,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24250,6 +27660,11 @@ That this eight-limbed worship, when one’s own eating is to be dispensed with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+yet even then it is difficult to maintain if many distinct individual selves are admitted, for the ignorance affecting some individuals cannot be present everywhere. That state of liberation, as Śaṅkara envisages it, is neither taught nor relevant to Pañcarātra, a scripture setting forth the worship of the Lord. Its agreement with Vedānta was therefore stated in respect of qualified Brahman.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24269,6 +27684,11 @@ Thus the sacrifice is eight-limbed, at the sacrifice-time.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The qualifying relation required to make Nārāyaṇa the material cause is precisely his possession of sentient and insentient beings as his modes or body;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24291,6 +27711,11 @@ Another special [mode], too, [is found] in some place: worship by the procedure 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Pañcarātra does not even touch upon a doctrine of qualification by illusion (*māyā*) in the alternative sense.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24318,6 +27743,11 @@ The composers of the dharma-scriptures too include the worship of the deity, lik
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**The three realities (*tattvatraya*)** Although Śaṅkara's concluding words are already enough to put this beyond doubt, let us cite some Pañcarātra texts so that the conviction will be firmer. The verse of the *Parama Saṃhitā* quoted by the *Śrībhāṣya* in support of the individual self's beginninglessness also demonstrates the reality of insentient nature as a qualification of Brahman: “Inanimate, existing for the sake of another, eternal, continually changing, consisting of the three guṇas, and the field of embodied agents
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24342,6 +27772,11 @@ In some place, however, on the pretext of expounding the use of the Puruṣa-sū
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—this is declared the nature of prakṛti. Its relation with the individual person is of the nature of pervasion.” The statement that the individual person pervades prakṛti does not mean that each soul is spatially all-pervasive. Rather, throughout prakṛti there is, everywhere, a relation to one individual soul or another. The later illustration confirms this: “Just as sound stands pervading all this space, so the Supreme Self stands pervading the unmanifest.” The words **परम्** and **आत्मा** should be divided separately here, as the author observes.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24365,6 +27800,11 @@ Even where the lapse of dharma is avoided by performance in the manner stated in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In the continuation the self is called *viṣayin*, the experiencer of objects, on account of experiencing them. When asked how creation comes about from these realities, the text says it happens at the command of Brahman: “Only by the direction of the Supreme Person ...
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24387,6 +27827,11 @@ Even where the lapse of dharma is avoided by performance in the manner stated in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+does insentient prakṛti bring forth its effects; not otherwise.” The text proceeds to describe in part the origination of *mahat* and the later principles from prakṛti. The *Viśvāmitra Saṃhitā*, like the Pādma, begins:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24408,6 +27853,11 @@ Thus, having laid down the five-times procedure, it is said, “the fivefold div
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Nārāyaṇa has two forms: the person and prakṛti.” It then explains cosmic creation in a fashion consistent with the *Viṣṇu Purāṇa* and Viśiṣṭādvaita. In calling the person and prakṛti his *forms*, it also teaches that they constitute the body of Nārāyaṇa. Thus an effect-cause relationship of Brahman qualified by the conscious and unconscious is established. The *Ahirbudhnya Saṃhitā*, too, in its seventh chapter on material creation, proceeds by admitting the three realities —Viṣṇu, prakṛti, and puruṣa. Sometimes the material causality of the Lord is expressly stated and sometimes only implied. When Ahirbudhnya-Śaṅkara explains the various names of the Lord, including *Paramātman*, he says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24428,6 +27878,11 @@ Thus, having laid down the five-times procedure, it is said, “the fivefold div
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“He is called *Sama*, because he is alike in being the material cause of all.” With this very statement in mind, Śaṅkara of the Vedāntic commentary acknowledged that Pañcarātra, just like the Upaniṣads, proclaims Nārāyaṇa to be the material cause.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24447,6 +27902,11 @@ In the five-times procedure, where there is at times an excess of the body of ac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The account of the word *sama* makes it clear that wherever something, sentient or insentient, is called the material cause of a particular aggregate or individual entity, the Supreme is the material cause there also, without exception, by being the inner self of all. Thus the cause-effect relation of qualified Brahman taught by Viśiṣṭādvaita is the doctrine intended by all Pañcarātra.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24466,6 +27926,11 @@ hence at the time of the extension of the deity- and ancestor-sacrifice and the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+This same relation is the divine quality called *śakti* among the six qualities; his being the material cause of all prakṛti is his power, as will be further explained.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24486,6 +27951,11 @@ Nor should it be doubted that action is of use as a remover of sin that obstruct
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Even the author of the Vedānta Sūtras employs the term *prakṛti*, familiar in Pañcarātra: “And [Brahman is] the material cause,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24513,6 +27983,11 @@ for, since surrender is effective by [the presence of] the great trust at the _e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+because otherwise the promise and the examples would be contradicted.” It would be necessary to search for a place in the Upaniṣads where the word *prakṛti* itself is applied to the Supreme. **Variations in the accounts of creation** Some texts make all subtle elements arise directly from ahaṅkāra;
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24540,6 +28015,11 @@ for, since surrender is effective by [the presence of] the great trust at the _e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+others put particular elements in between.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24560,6 +28040,11 @@ and because, surrender having taken the place of devotion _toward the Lord_ ,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Such slight differences in accounts of creation should be reconciled by determining their common purport, just as interpreters reconcile Vedic passages that appear to state differing sequences. Taking up the statement: “Eight are the primordial principles and sixteen the modifications,” the author of the *Śrutaprakāśikā*,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24579,6 +28064,11 @@ in the absence of its taking that [same] place [in every respect],
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+in his commentary on the *Subāla Upaniṣad*, and Śrī Vedānta Deśika, in the *Tattvamuktākalāpa* and *Sarvārthasiddhi*, establish the underlying unity of these explanations.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24598,6 +28088,11 @@ the obtaining of a limb of the form of action,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pañcarātra texts must be read likewise.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24619,6 +28114,11 @@ by an extension based on the authority [only]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Ahirbudhnya Saṃhitā*, chapter eight, says:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24644,6 +28144,11 @@ for [its] place-taking [in that one respect], is hard to maintain.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Thus the sages, perfected beings, gods, and Vedas describe a greater or smaller number of principles and their primordial nature.” In the same work, with reference to Lakṣmī's causal role, it is said:
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24671,6 +28176,11 @@ It is for just this that it is said in the Lakṣmī-tantra: _For the non-lapse 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The Supreme Self, the highest God, is one, radiant with six qualities ...
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24696,6 +28206,11 @@ It is for just this that it is said in the Lakṣmī-tantra: _For the non-lapse 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In this way Viṣṇu's beloved, his splendor, is his Power, embodied in the six qualities. Although one, she is worshipped by knowers of truth under various names. When by her own resolve she engages in creation ...” And further: “That Power of the Sustainer of the world, called inseparably united, is Lakṣmī. She is twofold, distinguished as Action and Manifestation. The resolve called Action bears the name Sudarśana; Manifestation has the form of the world and comprises time, the unmanifest, and the individual person.” Thus Lakṣmī's *bhūti* includes time, prakṛti, and puruṣa. The Pañcarātra texts also describe the nonmaterial, pure creation associated with the vyūhas and vibhavas. When the Upaniṣads explain the Supreme as cause of the world, they generally enumerate the twenty-four principles of prakṛti, the twenty-fifth —the individual person —and the twenty-sixth
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24722,6 +28237,11 @@ It is for just this that it is said in the Lakṣmī-tantra: _For the non-lapse 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—the Supreme. Although there are many statements about time, the eternal realm, and related principles, one passage does not necessarily enumerate all of them. The Pādma begins: “Forty, ten, and one principles, the forms of the Supreme Self ...” and gives an enumeration separating Brahmā, Śiva, Saṅkarṣaṇa, and other forms. The *Lakṣmītantra* offers this list: “The elements, ten when divided into gross and subtle; the ten senses distinguished by knowledge and action; the three inner faculties; prakṛti, evolution, māyā, sattva, rajas, tamas; time, necessity, power, the person, the supreme heaven, and the Lord
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24746,6 +28266,11 @@ It is for just this that it is said in the Lakṣmī-tantra: _For the non-lapse 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—these are the principles taught by the Sātvatas.” Here, down to the word *nabhas*, the single principle of prakṛti is counted as twenty-nine in terms of its causes and effects. The same interpretive method is to be followed for time and other principles. The *paramaṃ nabhaḥ*, “supreme heaven,” is the eternal divine realm (*nityavibhūti*). This is explained in the seventh chapter.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24769,6 +28294,11 @@ Since it nourishes the experience, at every moment, of the Lord’s divine auspi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In the section of the *Paramatabhaṅga* refuting alleged contradictions within the Lord's scripture, Śrī Deśika gives passages from the Lord's scripture cited by Yādavaprakāśa. Beginning with “air is enveloped by space,” these describe space, mind, ego, intellect, the fundamental principle, and the unmanifest as successively pervading and containing one another. They continue: “The unmanifest is pervaded by tamas, and that tamas by rajas; rajas is pervaded by the quality sattva, and sattva in turn by time. Time is enveloped by necessity, which in turn is surrounded by power; all of this is encompassed by the person, within and without.” These words somewhat resemble the *Lakṣmītantra*. The causes are arranged differently from those of the Śruti.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24800,6 +28330,11 @@ Since it nourishes the experience, at every moment, of the Lord’s divine auspi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The passage should therefore be understood as indicating extremely subtle differences among the states of primordial nature as it prepares to manifest, rather than as teaching an incompatible chain of causes. The *Subāla Upaniṣad* says: “The unmanifest dissolves into the imperishable; the imperishable dissolves into darkness; darkness becomes one with the Supreme God.” These are three states called *avyakta*, *akṣara*, and *tamas*, of the same prakṛti before the emergence of *mahat*.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24829,6 +28364,11 @@ Since it nourishes the experience, at every moment, of the Lord’s divine auspi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Similarly,
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24852,6 +28392,11 @@ Since it nourishes the experience, at every moment, of the Lord’s divine auspi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+still more preliminary stages can be posited to account for the numerous expressions. Just as in the ten months of development in the womb the embryo passes through distinct states day by day, so prakṛti may pass through many stages before the formation of mahat, because it undergoes continual change between equilibrium and disequilibrium. **The Vaikhānasa account of embryonic development** The *Vimānārcanakalpa* of the Vaikhānasa tradition gives this elaborate account of bodily development.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24871,6 +28416,11 @@ today, according to what is obtained, the wise have brought [some] to light._ _A
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Food is said to become three kinds of products: urine, excrement, and reproductive substances
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24890,6 +28440,11 @@ Who are able to know their knowledge-capacity as it [truly] is?_ _By the pure wo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—semen in men and blood in women. The pervasive power of māyā is present in semen and blood as butter is latent in milk.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24909,6 +28464,11 @@ Who are able to know their knowledge-capacity as it [truly] is?_ _By the pure wo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Semen, accumulated from the man's generative source, and blood, accumulated from the woman's, are carried by vital air through destiny into the uterus at the time of union.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24928,6 +28488,11 @@ let there be some [such], and others beyond them, [namely] those of use to the m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+After one night the embryo is termed *kalila*; after two, *budbuda*; after three, *māṃsala*; after four, *peśala*; after five, *ghana*; after six, *vyūha*; after seven, *baddha*; after eight, *sukumāra*; after nine, *yāvana*; after ten, *vayasa*. After half a month it is egg-shaped, after one month body-shaped; after two months the regions of head and arms develop, after three months the belly and waist, after four the hands and feet, after five the bones. In the seventh month the individual self becomes manifest; in the eighth it appropriates the body as “I”; in the ninth it moves; and afterward it is born.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24947,6 +28512,11 @@ let there be some [such], and others beyond them, [namely] those of use to the m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Sinews, marrow, and bones are described as originating from semen, while skin, blood, and flesh arise from the female reproductive blood. The account continues with the transformations of the six bodily coverings.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24972,6 +28542,11 @@ in the discrimination of the merit and defect of elemental and material things;_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+[This is a historical scriptural account, not a modern embryological claim.] **The reality of the individual self** We have established that the Supreme is qualified by insentient prakṛti. His qualification by the individual self is similarly established, for it has already been shown that the self, like prakṛti, forms his body. A statement cited from Yādavaprakāśa in the *Paramatabhaṅga* says: “Attaining that station, the knowers of truth are released from good and evil.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -24997,6 +28572,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+They are of the size of a minute dust particle and adorned with millions of rays. They are again manifest through him and are never dissolved anywhere. Resplendent, bearing my form, one reaches *sāyujya*.” From this the liberated individual selves are understood to be of atomic size. The author of the *Śrībhāṣya*, following the Upaniṣads, likewise holds that atomicity is the self's natural measure. The Śruti declaration: “And he becomes fit for infinity,” speaks of the infinity produced by the extension of the self's attributive consciousness (*dharmabhūtajñāna*). Otherwise the acceptance of two incompatible bodily dimensions would destroy the self's changelessness. The passage therefore supports the Vedānta Sūtras as understood to assign the individual self and the Lord their respective sizes
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -25022,6 +28602,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—atomicity and all-pervasiveness.
+</details>
+
 
 <details><summary>GPT 5.6 Sol.</summary>
 
@@ -25045,6 +28630,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Ahirbudhnya Saṃhitā* similarly says:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25059,6 +28649,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“There enjoyments are filled with bliss, and the worlds are characterized by bliss. The gods behold forever that lotus-eyed Person ... Those [liberated beings] measure as minute dust motes and are adorned with millions of rays.” It is therefore clear that the individual and the Supreme remain distinct even in liberation.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25073,6 +28668,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Paramatabhaṅga* has already explained why the contention that Pañcarātra endorses their numerical identity in liberation is impossible. It also says that one must not accept the claims of some followers of exclusive devotion who derive either strict identity or difference-cum-identity from Pañcarātra and support them by Vedic texts. Such claims conflict with the explanations of those very passages given by Upendra, Hastigiri, Baladevācārya, Varadarāja Paṇḍita, and other authorities.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25090,6 +28690,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+While interpreting the sūtra: “Auḍulomi holds that it is so because the self will depart [and attain that condition],” the *Bhāmatī* says, apparently attributing to Pañcarātra a doctrine that the liberated individual is identical with Brahman: “Until liberation the difference between the individual and the Supreme is admitted, but for the liberated there is no difference, because the cause of difference is absent.” This attribution must rest upon a failure to examine the actual meaning of the Pañcarātra works.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25109,6 +28714,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If this were their teaching,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25125,6 +28735,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Śaṅkara's commentary ought to have listed it among the faults it alleges in the Pañcarātra section.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25140,6 +28755,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Moreover, Śaṅkara's own position is that individual self and Brahman are always one, not that they become one only at liberation.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25164,6 +28784,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Viṣṇu Purāṇa* rejects such absolute identification: “The union of Supreme Self and individual self is regarded as the highest truth.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25192,6 +28817,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+[But] this is false [if taken as identity], for a distinct entity cannot become the substance of another.” The passage makes sense only if union is distinguished from numerical identity. **Understanding the Pādma passage about identity** The Pādma first describes the differences between the individual self in bondage and in freedom.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25208,6 +28838,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Brahmā then asks: “What difference remains between the liberated self and you, O Supreme Person?” The Lord answers:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25224,6 +28859,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“They become I myself; there is no difference there.” This should not be taken to teach identity of substance, for entities distinct from beginningless time cannot become one entity.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25240,6 +28880,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The second half of the same verse makes the intended meaning plain: “Just as I move freely, so do the liberated embodied selves.” As the Lord moves wherever he wishes by assuming forms at will, so too do the liberated. This is supported by the statements: “He becomes one, he becomes three,” “Moving about, taking whatever food and whatever form he desires,” and: “He enjoys free movement throughout all the worlds.” If the subject and the comparison were literally one entity, the distinction between the exemplified and the example in “just as ... so” would collapse.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25256,6 +28901,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pādma also uses examples resembling the river illustration cited in Śaṅkara's commentary: “Just as rivers ...” The Pādma says:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25273,6 +28923,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Streams of rain, falling separately from a cloud in the sky, become united upon the earth; so do yogins in Brahman.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25289,6 +28944,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The waters of rivers and of the ocean have their differing forms,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25303,6 +28963,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+yet water entering the ocean is not distinguished from ocean-water. Likewise, O four-faced one, liberated selves dwell in the Supreme Brahman in close union, as in sharing his world.” The first example compares the union of liberated selves with Brahman to that of drops of water with the earth on which they fall.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25317,6 +28982,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The difference between drops and earth remains; so also the difference between selves and Brahman. The second example likens their union to water entering water already in the ocean.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25331,6 +29001,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+What occurs is inseparable conjunction, not identity of the individual things as substances.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25345,6 +29020,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Otherwise incompatible spatial magnitudes would have to be attributed to the souls.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25359,6 +29039,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Accordingly, the *Kaṭha Upaniṣad* says: “As pure water poured into pure water becomes like it.” It teaches similarity of the receiving and poured water, not the absolute annihilation of the distinction between them.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25373,6 +29058,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+When colored waters of different rivers mingle with salt water, their visible names and forms may cease to be distinguishable and they may acquire salinity. Experience does not show that they have thereby become the same substance in the metaphysical sense.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25387,6 +29077,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Pañcarātra describes even the eternally faultless nityasūris, whose knowledge and bliss are never contracted, as the Lord's attendants. To claim that it later teaches literal absorption of souls into the Supreme when they enter his abode would be an extraordinary assertion.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25433,6 +29128,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Examination of three kinds of liberation** One point remains to be examined.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25448,6 +29148,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pādma speaks of three kinds of liberation:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25464,6 +29169,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“O four-faced one, liberation is declared to be threefold: through difference, through nondifference, and through a mixture.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25480,6 +29190,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In the first, liberation is characterized by service. As men here attend upon an embodied lord, so those released selves, dwelling near the Supreme Self in his world Vaikuṇṭha, remain his devoted servants, always dependent upon his grace. Liberation by nondifference is complete unity of supreme and individual self: one who contemplates his own self as one with the Supreme, thinking ‘I am he,’ attains unity of individual and supreme. In the mixed doctrine, one first stands in difference and pleases the Supreme God through worship and other practices. Then, concentrated and composed, with continuous knowledge and thought fixed on the Supreme Self, one attains unity; this liberation is said to have the character of *sāyujya*.” The sense of these verses is that one liberation consists of eternal delight in service alone;
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25496,6 +29211,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+a second is an attainment of identity grounded in the thought “I am Brahman”;
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25514,6 +29234,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+a third, of mixed character, is to gain service first and then, after pleasing the Lord, unity through contemplation.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25533,6 +29258,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+But this cannot be reconciled literally with the Śruti teaching that meditation of the kind “I am Brahman” produces *sāyujya* understood as supreme similarity, nor with the sūtras used to establish the meaning of Śruti:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25552,6 +29282,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“But they approach
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25569,6 +29304,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and teach him as the Self,” and: “Because the indication is of equality in enjoyment alone.” If the believer in difference attains difference, the believer in nondifference attains absolute identity, and one who believes in both successively attains that combination, the question whether the realities are ultimately distinct or identical remains unanswered.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25583,6 +29323,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Yet reality must be one way or the other; liberation is the attainment of one's true nature as it actually stands. These verses therefore cannot be teaching three mutually contradictory ontological states of liberation. Observe the word *siddhānta* in: “But in the doctrine of mixed form ...” It indicates that there are three doctrines in circulation. According to one, service alone is liberation; according to another, absolute identity; according to the third, service followed by identity. Adherents express the goal in accordance with their doctrine. In the first the designation *sālokya*, residence in the same world, seems fitting; in the second, “he becomes Brahman”; in the third, *sāyujya*. Thus the text may merely note the existence of three doctrines, without endorsing all three. If accepting all three kinds of liberation were itself its preferred doctrine, it would in fact be a fourth doctrinal position. The probable intention is this: there are eminent sages who teach difference-and-nondifference, as the sūtras say:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25597,6 +29342,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Āśmarathya [takes the indication as arising] from the fulfillment of the promise,” and: “Auḍulomi says [it is so] because the departing self will have this condition.” Since those sages too accept Viṣṇu's supremacy, Pañcarātra does not simply dismiss their schools. But which is its own view?
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25611,6 +29361,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Before discussing the three positions, the Pādma says that beings who attain the extraordinary powers beginning with minuteness are still subject to return.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25625,6 +29380,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It then concludes with the following verse embracing both that fruit and liberation:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25640,6 +29400,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The difficult-to-obtain sovereignty consisting in the eight powers, beginning with minuteness, or liberation consisting in the attainment of supreme bliss
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25655,6 +29420,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—whichever a person desires, devotion to the Supreme Self produces both.” The reading **मुक्तिः** in the final portion under discussion should be corrected to **भक्तिः**, because otherwise the construction makes no sense, and because the preceding passage begins with “a man endowed with devotion.” [Reading emended in accordance with the author's explicit instruction.] Liberation consists in attaining the highest bliss, equal in extent to that of the Lord, in conformity with: “He attains supreme likeness,” and:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25669,6 +29439,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Because equality of enjoyment alone is indicated.” Speaking of supreme bliss alone also suggests that liberated souls do not obtain the Lord's government of the world.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25683,6 +29458,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Therefore the Pādma accepts a lasting distinction between self
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25698,6 +29478,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and Brahman. The contemplation “I am Brahman” is to be interpreted in the Viśiṣṭādvaita manner described above.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25713,6 +29498,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+*Sāyujya* signifies being appropriately joined in a common condition, that is, equality of qualities, or equality of enjoyment.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25727,6 +29517,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It establishes the sameness of what is enjoyed, not the identity of those who enjoy. There is no contradiction between sāyujya and service.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25741,6 +29536,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Parama Saṃhitā* (30.94) accordingly says: “Those ascetics of intense devotion who attain sāyujya become eternal servants, free from affliction.” “This very highest Vaiṣṇava abode is spoken of in the Vedāntas,” and: “This is the highest of destinations, the accomplishment of the supreme goal.” Someone who hears the Māṇḍūkya Upaniṣad say:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25755,6 +29555,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Peaceful, auspicious, without a second,” and then claims the passage means that Śiva is the sole deity would be making the same sort of mistake.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25769,6 +29574,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In that passage *śiva*, a neuter adjective meaning auspicious, cannot be a masculine designation for Rudra, nor need *advaita* have the interpretation favored by another school.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25789,6 +29599,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+One must consider the context. As this teaching earlier discusses the vyūha forms
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25812,6 +29627,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+that manifest
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25831,6 +29651,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and withdraw,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25847,6 +29672,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and since even a single form of the fourfold vyūha may have numerous modes, the description of the eternal Para-Vāsudeva as nondual may mean that his Supreme form is without another equal independent form.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25861,6 +29691,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The statement of identity between liberated selves and the Supreme must be read with comparable contextual care. Likewise the identity of Rāma and Sugrīva and the sūtra:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -25875,6 +29710,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Because scripture sees them as inseparable,” must be interpreted as appropriate to their contexts.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26036,6 +29876,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**The existence of many nonmaterial worlds** Accordingly, after describing the material worlds the Pādma begins:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26051,6 +29896,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Beyond the great darkness are worlds extending many yojanas.” It describes, in ascending order, distinct, beautiful worlds of Aniruddha, Pradyumna, Saṅkarṣaṇa, and Vyūha-Vāsudeva, each extending for millions of yojanas. It then describes the world of the beginningless Para-Vāsudeva, with Śrī and Bhū, surrounded by Viṣvaksena and others, seated upon Śeṣa, attended by liberated beings and perfected ones who know the five daily duties. Arrival there is called supreme liberation.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26065,6 +29915,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Bṛhadāraṇyaka* also refers to several worlds of Brahman reached by the path beginning with light:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26079,6 +29934,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The mental person of lightning comes and conducts them to the worlds of Brahman; in those worlds of Brahman dwell beings who are higher and associated with the Supreme.” The term *parāvantaḥ* can mean those who are subject to the Supreme (*paravantaḥ*), or *parāḥ* can mean far away and *parāvantaḥ* those far removed from the place of return.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26094,6 +29954,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+A reading *parāvataḥ* also may qualify Brahmaloka as distant. Liberated souls may wander at will in the worlds of the vyūhas. Even the *Śrībhāṣya* says: “It cannot be said that the Supreme Brahman's own extraordinary, nonmaterial worlds, fashioned by his will, are altogether nonexistent.” After enumerating the consorts, ornaments, weapons, Garuḍa, and other matters in its Jñānakāṇḍa, the *Pārameśvara* says: “The forms of these are of different kinds, eternal
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26132,6 +29997,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and noneternal.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26151,6 +30021,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The abode of omnipresent Vāsudeva is eternal, beyond the beyond; those of the other vyūha forms and the vibhavas are likewise described, with the particular extent of each.” The characterization of those worlds as free from impurity points to their immaterial nature.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26165,6 +30040,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Brahmā, Viṣṇu, and Rudra** One should likewise reject the view that the occasional statement that there is no difference among Brahmā, Viṣṇu, and Rudra means that all three are equal in every respect.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26179,6 +30059,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Such a reading would require Pañcarātra to prescribe the construction, consecration, and worship of Brahmā's and Rudra's images in precisely the way it does for Viṣṇu.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26193,6 +30078,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It would make Pāśupata and Pañcarātra a single Āgama.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26207,6 +30097,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Rather, the equality spoken of relates only to the respective cosmic functions: Brahmā's relation to creatures as creator, Viṣṇu's as protector, and Rudra's as destroyer.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26221,6 +30116,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The respect due to them in the performance of those functions can be equal,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26235,6 +30135,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+but this does not erase their essential difference. The *Viṣṇutilaka* relates that Brahmā, produced by the Lord, created the half-female Lord Śiva, who then produced innumerable creatures.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26249,6 +30154,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+When the weight of these beings became unbearable, the Lord caused hunger to grow in Rudra's stomach. Tormented by it, Rudra devoured everything. Wondering why he had such immense hunger, he was ordered by the Lord: “Because you have the capacity to destroy, become Hara.” The *Parama Saṃhitā* says at greater length: “Among them three prominent persons, renowned throughout the worlds, are called Brahmā, Īśa, and Viṣṇu. Even among these Viṣṇu is distinguished because he acts through purity, protects the worlds, and is concerned with liberation.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26264,6 +30174,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Because he is the cause of all good, he is the Supreme Person.” The phrase “three forms”
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26279,6 +30194,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—Brahmā, Viṣṇu, and Rudra —arose because Vāsudeva himself manifests as Viṣṇu without being a different individual self, and the designation “form” was then extended by comparison to Brahmā and Rudra. Though there are individual souls in Brahmā and Rudra, the Lord becomes especially manifest in them in order to accomplish universal creation and dissolution.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26294,6 +30214,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The designation “form” can therefore be accepted in the sense of their being divinely directed and indwelt.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26310,6 +30235,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Viṣṇu Purāṇa* says: “Rudra, whose inner self is Saṅkarṣaṇa, emerges and consumes the three worlds.” Concerning Brahmā, it says: “Then, O Prajāpati, I shall create by entering you.” Thus Brahmā and Rudra, the presided-over beings, are material in nature, while the vyūhas Saṅkarṣaṇa and the others are directly the Lord himself. The fourfold vyūha has already been presented through the image called Viśākhayūpa. Consequently the fourfold divine self has its abode in Vaikuṇṭha. Since the cosmic egg and Brahmā arise from Padmanābha, himself an aspect of the last vyūha Aniruddha, the subsequent vibhavas may be located within the material world, but the earlier vyūhas properly belong to the supreme abode.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26327,6 +30257,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Lakṣmītantra* accordingly says: “Behold Viṣṇu's third manifestation, called Vibhava, the imperishable dwelling in the universe, assuming many shapes and performing many acts.” Thus it is especially the vibhavas who have the universe as their abode. The four vyūhas within Viśākhayūpa may each preside over a distinct world. The Vaikhānasa *Vimānārcanakalpa* says: “From the Supreme Self there came a golden sphere. Above all the spheres contained within it is a Vaiṣṇava sphere that is eternal, inconceivable, unseen even by the gods, and experienced by persons whose nature is eternally pure and liberated. Within it there are four worlds of Viṣṇu —Āmoda, Pramoda, Saṃmoda, and Vaikuṇṭha —one above another in that order. In that celestial dwelling the Supreme Self, by his own will, together with his consorts, ornaments, and weapons, resides as Viṣṇu in Āmoda, Mahāviṣṇu in Pramoda, Sadāviṣṇu in Saṃmoda, and the all-pervading Nārāyaṇa in Vaikuṇṭha.” If “golden sphere” here denotes the material cosmic egg, the worlds described above it, being characterized as eternal, inconceivable, and so forth, are clearly distinct from it.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26361,6 +30296,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Alternatively,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26378,6 +30318,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+since material creation is subsequently narrated separately, “golden sphere” may denote the nonmaterial sphere of the Upaniṣadic passage:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26393,6 +30338,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“In the supreme golden sheath is Brahman, without stain and without parts.” If so, many other spheres may exist below the four worlds within it.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26407,6 +30357,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The statement that such an eternal sphere “came forth” would not mean that it began in time, but that even what is eternal cannot exist apart from the Lord's will.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26421,6 +30376,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+This is consistent with expressions such as: “The existence of all things in the universe is solely through your will,” and: “What is eternal is established through the eternal will.” These four worlds belong to Aniruddha and the other vyūhas; the names Viśva and so forth also refer to them. The *Mahābhārata* elsewhere mentions them by names such as Puruṣa, Satya, and Acyuta.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26435,6 +30395,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Interpreting the traditions together, Śrīvātsya Varadācārya composed a verse that I quoted in the *Vaikhānasavijaya*: “I worship the Lord of Vaikuṇṭha:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26449,6 +30414,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Saṅkarṣaṇa, Pradyumna, and Aniruddha in the worlds Āmoda, Pramoda, and Saṃmoda, performing dissolution, creation, and preservation, characterized respectively by paired distinctions among the six principal qualities beginning with knowledge; and Vāsudeva, presiding over the vyūhas.” The *Śrībhāṣya*, in its Pañcarātra section,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26466,6 +30436,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+describes a graduated liberation:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26483,6 +30458,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“They say that through worship of the vibhavas one attains the vyūha;
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26497,6 +30477,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+through worship of the vyūhas one attains the Supreme Brahman, the subtle one called Vāsudeva.” This progression may refer to distinct nonmaterial divine worlds. **The vyūhas may also have locations in the material world** On the other hand,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26511,6 +30496,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+the *Mahābhārata* says: “The destroyer of the darkness of all worlds is called the gateway of the sun, garlanded with flames, of great splendor, sustaining this world. Those whose limbs have been burned by the sun, unseen by anyone and reduced to atomic subtlety, enter that deity. Released from it, they enter Aniruddha's body; becoming of the nature of mind, they then enter Pradyumna. Being released from Pradyumna, they enter Saṅkarṣaṇa, the individual-life principle, O best of Brahmins; those following Sāṅkhya and Yoga are with them. Then, freed from the three guṇas, they enter directly the Supreme Self, the knower of the field, whose nature is free of material qualities. Know Vāsudeva as the dwelling of all and as the knower of the field in truth. Those of collected mind, disciplined and with restrained senses, who have attained exclusive devotion, enter Vāsudeva.” This passage,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26543,6 +30533,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+cited in the *Rahasya-traya-sāra* concerning a particular route, suggests that Saṅkarṣaṇa and the others also possess material-world abodes. It places them above the sun's sphere, but indicates that souls remain under the influence of the three guṇas until progressing toward Vāsudeva, since only then are they described as freed from the three guṇas.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26557,6 +30552,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Furthermore, people devoted to Sāṅkhya and Yoga, seeking *kaivalya*, are said to dwell there along with the others. The *Viṣṇu Purāṇa* says of those seeking satisfaction in their own self: “The immortal station of yogins who take satisfaction in their own self.” This is interpreted as a world distinct from the supreme abode. Since Saṅkarṣaṇa presides over the individual self, it is appropriate that those attaining kaivalya may reach his world. The worlds of Pradyumna and Aniruddha, presiding over mind and ego, would accordingly be lower. As Aniruddha is said to dwell in the Ocean of Milk, similar worldly abodes for the other two may be expected. There is nothing impossible in fourfold divine manifestations possessing worldly abodes just as Viṣṇu, though Supreme, has one among the three cosmic deities. They also oversee dissolution, creation, and preservation, and the individual self's waking, dream, and deep-sleep conditions, being respectively known as Viśva, Taijasa, and Prājña.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26572,6 +30572,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Māṇḍūkya* commentary illustrates this.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26587,6 +30592,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Because Saṅkarṣaṇa presides over deep sleep and bears the designation Prājña, the Upaniṣad uses that term when it says: “Embraced by the knowing Self,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26606,6 +30616,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+he knows nothing external or internal.” Just as divinities with their own particular worlds may also be situated on the summit of Meru,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26630,6 +30645,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+these vyūhas engaged in operations upon prakṛti may possess additional locations within it. In his commentary on the *Viṣṇu Purāṇa*, Viṣṇucitta cites the *Vāyu Purāṇa* to say that Viṣṇu's Vaikuṇṭha and Śiva's Kailāsa, located in Satyaloka, are also material worlds. **A world of Nārāyaṇa as well** The *Pādma Saṃhitā* says: “The wise know Viṣṇuloka to lie north of Brahmaloka, and the distance between them is said to be a hundred thousand yojanas.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26654,6 +30674,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+At the same distance toward the south,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26670,6 +30695,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+O four-faced one, is Śivaloka, where Śiva himself dwells.” After describing these worlds of Viṣṇu and Śiva, it mentions five worlds of the Lord: “Passing upward by a crore of yojanas, the all-souled Lord stands before us; three crores higher dwells the imperishable Lord in the form of Nivṛtti. At a corresponding distance stands Hari, the universal Self who sustains the world ... The Puruṣātman is situated ahead at a measure of four crores; two crores higher is the Lord Parameṣṭhin, with the fivefold station of Viṣṇu.” [The cited verses are discontinuous in the transcript.] These are the worlds of the five divine forms represented by the five Upaniṣadic mantras and the fivefold divine powers. Perhaps some or all are also vyūha worlds. The text then describes the coverings of the cosmic egg, its seven enclosures, the innumerability of cosmic eggs, and Nārāyaṇa's pervasion within and without all of them. Beyond the darkness it also describes four worlds of the vyūhas:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26686,6 +30716,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Beyond the great darkness there are four worlds, vast in extent, each presided over by one of four vyūhas.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26702,6 +30737,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+I shall describe them in succession: Aniruddha is the first; thereafter Pradyumna, Saṅkarṣaṇa, and then Vāsudeva called the Vyūha, O lotus-seated one.” “And there are in succession the worlds of the beginningless Vāsudeva and [another], and near them also the world of Nārāyaṇa.” And:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26718,6 +30758,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Outside them is the world where the unborn Lord, beginningless and named Vāsudeva, abides in a resplendent jeweled pavilion.” Thus a particular world of Nārāyaṇa too is admitted.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26734,6 +30779,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**The Vibhava, Arcā, and Hārda forms** Having treated the fourfold vyūha, the *Lakṣmītantra* says: “The Lord's Vibhava has innumerable forms beginning with Padmanābha; the extension of Aniruddha is set forth in the Sātvata. Even the worldly Arcā image, for those whose minds are devoted to the Lord, becomes a form possessing the six qualities through the installation of mantras and their presiding deities. In these forms of mine, ending with Arcā, the states beginning with the fourth are to be understood; such is the pure method.” Though not expressly named here, the subordinate vyūhas such as Keśava and the indwelling Hārda form must also be included within pure creation. The *Lakṣmītantra* gives the names of corresponding forms of Lakṣmī, descending in the same sequence as Keśava and the others.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26751,6 +30801,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The colors, arms, ornaments, and weapons of those forms are described in many texts.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26767,6 +30822,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Pādma, in its Kriyāpāda, chapter fourteen, says: “In Kṛta Vāsudeva, the Supreme Person, is white; in Tretā reddish; in Dvāpara yellow; and in Kali dark as a raincloud.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26781,6 +30841,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Saṅkarṣaṇa is red, Pradyumna shines like gold, and Aniruddha is dark in all four ages beginning with Kṛta. Keśava is golden in appearance and has the form of Arjuna; Nārāyaṇa is dark, and Mādhava shines like crystal.” Thus a difference in color according to the age is specified only for the form of Vāsudeva.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26795,6 +30860,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The same chapter gives distinctive colors for Brahmā, Śiva, Vasus, Rudras, Ādityas, Apsarases, and others. Since Arcā is the appearance in images of the Para, Vyūha, and Vibhava forms, the *Śrībhāṣya* enumerates those three in its Pañcarātra section. As another text puts it: “He comes into the image and abides there with a form corresponding to the image.” The Sātvata also states that, through the placement of mantras and their governing divinities, the Lord's sixfold-qualified form becomes manifest as Arcā.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26810,6 +30880,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Hārda is the divine auspicious body specially manifest in the heart of each individual. One can actually see its configuration only when, through the art of yoga, the petals of the heart-lotus are opened and that person meditates upon it.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26826,6 +30901,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Accordingly:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26841,6 +30921,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Yogins perfected in eight-limbed yoga and devoted to inward worship have authority in respect of the one who dwells in the heart.” The Hārda manifestation is thus directly visible only to an appropriately qualified individual;
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26855,6 +30940,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+because it is not equally accessible to all, it is not normally emphasized in general rules of image worship. Śaunaka in the *Viṣṇudharma* (chapter 103) says: “Having made a beautiful image of Viṣṇu,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26869,6 +30959,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+with a gracious face and eyes, pleasing to oneself, of gold, silver, or similar material ...” After making and consecrating such a form according to one's preference: “One should worship it, bow to it, offer sacrifice to it, and contemplate it. Freed from faults, one enters that very form embodying Brahman.” This indicates that the Para, Vyūha, and Vibhava forms, as present in images, may all be worshipped, sacrificed to, and meditated upon.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26883,6 +30978,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Hārda is not common to all in this manner. It is true that another statement gives a threefold division: “It is of three kinds: mental worship, worship by oblation in fire, and worship of the image.” All worshippers may therefore perform *hṛdyāga*, inward worship. Yet they do not all directly perceive the Hārda manifestation. They mentally conceive one of the Lord's forms appropriate to the occasion and imagine its worship. Only a yogin who realizes the indwelling form through yogic power can worship that Hārda form as directly perceived. Although the Hārda and Arcā forms and the vibhavas may appear in material worlds, the vyūhas' residence in the supreme realm is unshaken, even when they also have material locations. Para-Vāsudeva resides only in the supreme abode. With this in mind the *Taittirīya Upaniṣad* says:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26897,6 +30997,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The knower of Brahman attains the Supreme.” A knower who meditates upon Brahman through any of his forms ultimately reaches the Supreme Vāsudeva in liberation. The same Upaniṣad elaborates: “Whoever knows [Brahman] situated in the cave within the supreme heaven enjoys [the fulfillment].” **The nature of Śrī** As the Lord has five forms, Lakṣmī too has five corresponding forms and appropriate residences. Her manifestation along with each divine form is emphatically declared not only in the *Lakṣmītantra* but also in the Ahirbudhnya and other Saṃhitās. Passages quoted by Śrīvātsya Varadācārya in the *Prapannapārijāta* are especially pleasing. Parāśara, like Vyāsa, held Pañcarātra in special regard and composed books amplifying the Ekāyana teaching, as the *Śrutaprakāśikā* explains. Before interpreting the divine name Vāsudeva, component of the twelve-syllable mantra praised by Pañcarātra, he says: “What comparison is there between reaching heaven, which entails return, and the repetition of ‘Vāsudeva,’ the unsurpassed seed of liberation?”
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26917,6 +31022,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+That eminent seer also teaches Śrī's greatness:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26939,6 +31049,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“She makes her own form correspond to Viṣṇu's body.” The six meanings of the word *Śrī* are famous in the tradition's scriptures.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26976,6 +31091,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+I condensed them into this verse:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -26994,6 +31114,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“You are Śrī: sought as refuge by those who desire shelter; hearing their cries of distress, you promptly take your place between the arms of the conch-bearing Lord.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27010,6 +31135,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+You cause him to hear them; you remove all sin, and through every auspicious quality you nurture us so that we may be his servants.” The *Lakṣmītantra* gives additional subtle meanings, based on the vowels and consonants composing the word Śrī:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27026,6 +31156,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“I am one who resorts to [the Lord] and one to whom refuge is sought.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27043,6 +31178,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+I destroy the affliction of the good; I listen to compassionate speech and nourish the universe with my qualities.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27060,6 +31200,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+I dwell within all beings and delight in those whose deeds are meritorious. The gods always praise me, and I am also the body belonging to Viṣṇu.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27077,6 +31222,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Those versed in the Vedas
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27097,6 +31247,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and Vedānta, who know the proper connection of qualities, observe these qualities in me and therefore call me Śrī.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27123,6 +31278,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Such am I, eternal, assuming every form, beginningless.” The Saṃhitās expressly and extensively teach that Lakṣmī is not merely a goal of attainment but also a means to attainment and is all-pervasive.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27145,6 +31305,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Persons
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27161,6 +31326,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+who seek scriptural authority, fearing the arrogance of forcing preconceived philosophical theories upon every passage, should abandon interpretations that lower her status and accept the eminence actually taught. They will flourish through the gracious glances of the divine couple. Detailed consideration of passages in the *Lakṣmītantra*
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27175,6 +31345,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and similar works teaching equality of Śrī and Nārāyaṇa in all respects is found elsewhere.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27190,6 +31365,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**The nature of the eternal realm as knowledge and bliss (*Nitya-vibhūter jñānānanda-rūpatā*)** This eternal realm
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27206,6 +31386,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+(*nitya-vibhūti*), the place of final liberation, consists of pure *sattva*.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27222,6 +31407,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Consequently it is distinct from material nature (*prakṛti*).
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27237,6 +31427,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The doctrine taught by Pañcarātra and similar authorities also holds it to be distinct because its nature is knowledge and bliss.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27253,6 +31448,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In the *Rahasyāmnāya*,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27269,6 +31469,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+following the question, “Is the Lord's manifestation of the nature of activity?” [cited in Nyāyasiddhāñjana, section on Nityavibhūti], the answer is given:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27283,6 +31488,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Whatever is the nature of the Lord, that is also her nature.” [न्यायसिद्धाञ्जने नित्यविभूतिपरिच्छेदात् उद्धृतम् ।] Thus the Lord's divine and auspicious form, no less than his essential nature, is understood to consist of knowledge and bliss.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27297,6 +31507,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+One may also learn that it possesses the six qualities. Yet because knowledge, power, and the other qualities belong properly to a conscious being, attribution of the six qualities to an unconscious body presents a difficulty. Accordingly, possession of the six qualities in the divine form is understood as the manifestation through it of the six qualities inherent in the Supreme Self. Its nature as knowledge and bliss, however, can be taken just as stated, there being no contradiction. By the same reasoning, if a part of the eternal realm —namely the divine form —has that nature, the eternal realm as a whole may have it too. Indeed scripture expressly says: “*Sattva*, marked by qualities such as goodness, makes its own existence manifest.” It likewise speaks of: “Worlds consisting of knowledge and bliss.” The expression “making its own existence manifest” explains what it means to possess the nature of knowledge.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27311,6 +31526,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Knowledge is called knowledge because it shines forth through its very existence; selves are called knowledge by virtue of being self-luminous.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27325,6 +31545,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The supreme realm is called knowledge in precisely this way. Someone may object: If so, why does it not manifest itself to us, independently of scripture? But why does the knowledge belonging to one self not appear to another?
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27340,6 +31565,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Why does each self shine forth to itself, yet not to another?
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27355,6 +31585,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Likewise the supreme realm may manifest itself to those who dwell there and not to others.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27371,6 +31606,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Another objection arises: Because the *dharma-bhūta-jñāna*, or attributive knowledge, of its inhabitants is fully expanded and permanently so, the perpetual manifestation of the supreme realm can be accounted for by their knowledge.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27389,6 +31629,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Why also say the realm is knowledge by nature? We reply that a valid source of knowledge does not operate only to achieve a practical purpose;
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27406,6 +31651,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+it discloses reality, whether or not an additional purpose is served. If scripture teaches that the realm is of the nature of knowledge, how could we deny that fact? There is, however, a clarification.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27421,6 +31671,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In ordinary usage, the word “knowledge” denotes knowing some object by some subject, as conveyed by expressions such as “he knows this thing.” That is the primary sense of the word.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27435,6 +31690,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Applied to the selves, “knowledge” is figurative, on account of their self-luminosity, as is made clear in the commentary on the *Ātmasiddhi* and similar works.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27449,6 +31709,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It must likewise be figurative when used of the supreme realm, since one cannot readily say that it is the act whereby a knowing subject knows an object.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27463,6 +31728,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Just as attributive knowledge becomes manifest of itself to the self in which it inheres, and every self manifests itself to itself, so the supreme realm constantly appears to those persons who are present in and connected with it. This is the intended force of “making its own existence manifest.” Material nature
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27477,6 +31747,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and its products are inert because they do not appear in this unvarying manner to those connected with them.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27491,6 +31766,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+We may inquire whether the perpetual manifestation of the supreme realm depends upon the expanded attributive knowledge of its inhabitants or upon its own nature, or on both.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27505,6 +31785,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Either one of these possibilities may be accepted, provided that the figurative application of “knowledge” in the sense of perpetual manifestation to those dwelling there remains intact.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27527,6 +31812,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+But an objection might then be raised: Material time, nature, and its products also appear continually to liberated souls; why are they not likewise described as consisting of knowledge and bliss?
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27551,6 +31841,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+To distinguish the nonmaterial realm from these, it is reasonable to accept that self-manifestation is part of its own nature.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27565,6 +31860,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Or the distinction may, with some difficulty, be made by using “manifest to every person who sees it at all times” as the figurative meaning.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27579,6 +31879,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+But then the difficulty of assigning several figurative meanings to one and the same expression cannot be avoided. Since this self-manifesting supreme realm is always experienced as favorable, it is also of the nature of bliss.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27596,6 +31901,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+No one there is ignorant of it or apprehends it as undesirable; thus its character as knowledge and bliss is beyond dispute. When Śrī Kṛṣṇa brought his father Nandagopa back from Varuṇa's abode, he showed this world to the cowherds, whose knowledge was contracted and who wished to see Vaikuṇṭha, as the *Śrī Bhāgavata* relates. The self-luminosity of the supreme realm is relevant to that episode.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27617,6 +31927,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In the same manner, one may reason, wherever appropriate, about those who have entered the supreme realm but whose eight qualities have not yet fully manifested, their progressive attainment through the vyūha worlds, and their efforts toward the supreme likeness and bliss dependent on him. Accordingly we read: “Those who examine reality call knowledge the first quality; it is described both as the essential nature of Brahman and as a quality.” And:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27642,6 +31957,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“For the self consists of knowledge and bliss and is subordinate to the Supreme Self.” As in passages concerning every self, so in the statement that the worlds consist of knowledge
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27665,6 +31985,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and bliss,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27681,6 +32006,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+the teachers of old properly understood the term with a consistent meaning. This does not turn the eternal realm into an individual conscious subject, for it does not become manifest to itself. Agency and conscious engagement, which are the practical fruits of self-manifesting knowledge, belong only to a conscious being. Though the eternal realm is described as knowledge, it does not follow that it possesses knowledge as an attribute. Enough on this matter. **The reality of time (*Kāla-tattvam*)** The supreme realm has thus been described as consisting of pure *sattva*. In the countless Upaniṣadic statements about the cause of the world, it is the creation of impure material things that is mainly spoken of, while this pure creation is passed over. Statements such as: “Although unborn, he takes birth in many ways”;
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27715,6 +32045,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The wise know his source,” touch upon the pure creation constituted by divine descents, but they do not explain it fully. Its detailed account must
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27729,6 +32064,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+therefore be sought in Pañcarātra, and we have summarized it here. The sequence of creation from material nature through *mahat* and the remaining principles follows Vedānta for the most part.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27743,6 +32083,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The fourteen worlds and the particulars within them do likewise; further discussion is unnecessary. In describing the special character of the Supreme Self —that the nature, continued existence, and activity of all three kinds of conscious and unconscious entities are dependent upon him
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27757,6 +32102,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—our tradition recognizes three kinds of selves: bound, liberated, and eternally free. Those who take the same threefold classification to apply naturally to unconscious substances count time as a distinct third entity, in addition to material nature and the eternal realm already described.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27771,6 +32121,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+They do not accept the view of some adherents that time is not a product of material nature.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27785,6 +32140,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Even if time is called material, one cannot explain the statement “In the beginning there was one alone” by saying that time was nonexistent before its
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27799,6 +32159,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+production. Moreover, even though changes dependent upon time are not accepted in the eternal realm, distinctions such as past, future, and present are inescapable in speaking about it.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27813,6 +32178,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If time were merely a material product, it could not apply there.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27827,6 +32197,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Accordingly, the *Parama Saṃhitā* says: “Time, marked by measure, is born from the *taijasa* principle;
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27841,6 +32216,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+from time arise the directions, beginning with the east, established in sequence.” This passage must be understood differently from the assertion that time itself comes into existence as a product of *rājasa ahaṃkāra*, the egoity characterized by *rajas*. If time were produced only then, the earlier production of *mahat* and the other principles could not depend upon time. Instead, the statement refers to the prominence of activity in the *rajas* quality: when the distinctions beginning with the *rājasa* principle commence, abundant activity becomes manifest. It is in keeping with the logicians' account, in which the ordering of activities is the occasion for our use of time. Time, pervading both realms
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27855,6 +32235,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—the material and the eternal —is an independent substance according to our tradition. The *Viṣṇu Purāṇa* declares: “Revered time is beginningless; twice-born one, no end of it is known.” Similarly, in the *Lakṣmītantra*, Śakra asks:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27869,6 +32254,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“The unconscious principle has been said to be constituted by the three qualities; what is this other entity called time?” Śrī answers:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27883,6 +32273,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Time is one division of the unconscious, and the three-quality nature is another.” Thus Pañcarātra teaches the three realities —conscious selves, unconscious entities, and the Lord
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -27897,6 +32292,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—together with the supreme lordship of Śrīman Nārāyaṇa and his status as the undivided efficient and material cause of the universe qualified by conscious and unconscious entities.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28459,6 +32859,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**The supreme means (*Parama-hitam*)** Next we consider the means to the highest good. After imparting knowledge of reality in the Jñānapāda, the *Pādma* and other Saṃhitās place the Yogapāda second. They first define yoga generally as the steady fixation of the mind without distraction among sense objects and divide it into *jñānayoga* and *karmayoga*.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28475,6 +32880,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The former fixes the mind upon the highest object to be contemplated, while the latter fixes the mind upon ordained action.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28489,6 +32899,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+They then state: “He whose mind is established in the twofold yoga of the kind just described readily attains the supreme good called liberation.” Since both are said to be necessary, it is not intended
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28503,6 +32918,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+that liberation be brought about by either one alone, with the other regarded as merely optional or secondary.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28517,6 +32937,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Some therefore regard both as equally principal. Because worship of the *arcā* is so important in Pañcarātra and Vaikhānasa, others favor the primacy of the ritual component.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28531,6 +32956,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Viśiṣṭādvaitins, finding no authority for contradicting the teaching of the Upaniṣads, hold that liberation is attained by contemplative yoga with ritual action as its auxiliary.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28545,6 +32975,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The eight limbs of yoga —restraint, observance, posture, regulation of breath, withdrawal of senses, concentration, meditation, and samādhi
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28559,6 +32994,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—are explained in detail later in the Saṃhitās. Anatomical accounts of the bodily organs, breath regulation, and purification of the channels of breath receive even fuller treatment here than in general yoga scriptures.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28577,6 +33017,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**The meaning of “I am Brahman”
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28593,6 +33038,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+(*Ahaṃ brahmāsmīty etad-arthaḥ*)** At the end, while discussing samādhi, the text says: “Engaged in contemplation, ‘I myself am that supreme Brahman,’ he becomes immovable and steady, and no longer perceives external objects.” The contemplation here of an identity between the individual self and Brahman is to be understood, as the *Śrībhāṣya* explains, in terms of the relation between body and self.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28607,6 +33057,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If the individual and Brahman remain distinct, merely superimposing an imaginary identity cannot effect liberation. This must
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28621,6 +33076,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+therefore be knowledge of the real relation.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28635,6 +33095,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Not only here, but also in the portion on worship, Pañcarātra says: “Having become divine, one should worship the Divine.” In the purification of the elements
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28649,6 +33114,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+(*bhūtaśuddhi*), the worshipper mentally dissolves the body and its constituents, joins the self to the lotus feet of the Lord, creates a pure *sāttvika* body, enters that body, bathes it with the sacred water flowing from the Lord's lotus feet, and contemplates the body as marked by servitude to him.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28663,6 +33133,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In that setting, how could “having become divine” teach an absolute identity with the Lord contrary to both the preceding and following steps?
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28677,6 +33152,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+One does not literally become the Lord through this procedure.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28693,6 +33173,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Just as before purification, so afterward, the distinction remains: in what sense, then, has the body changed?
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28709,6 +33194,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Nor can someone who has become absolutely one with the Lord continue to stand in the relation of worshipper and worshipped, a relation containing difference. The intended meaning is
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28723,6 +33213,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+therefore the attainment of a purified body suitable for worship of the Lord. Alternatively, “having become divine” means becoming one whose indwelling ruler is God: one whose essential nature, existence, and activity depend on the Divine.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28737,6 +33232,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It means worshipping with the contemplation of *sāttvika-tyāga*: “The Lord himself, through me who belong to him, causes this action to be performed for himself and for his own pleasure.” Thus contemplation of “I am Brahman” should concern that relation of inseparable dependence (*apṛthaksiddhi*) and distinction established by the Brahmasūtras:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28752,6 +33252,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Because [it is] seen without separation.” Scripture itself prohibits another kind of contemplation:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28767,6 +33272,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Whoever worships a deity thinking ‘He is one and I am another’ does not know.” Those established in truth, who do not wish even for a moment to think of themselves as independent, could hardly tolerate contemplation of absolute separation.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28784,6 +33294,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Even outside meditation they declare: “Not the body, not the vital breaths ...” **The propriety of cognition of a qualified whole (*Viśiṣṭa-grahaṇa-pravṛtty-aucityam*)** The underlying point is this.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28803,6 +33318,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+A valid means of cognition has the nature of revealing an object as it actually exists.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28817,6 +33337,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+To know both a supporting substance and what depends upon it completely is to apprehend both along with their relation of support and supported.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28831,6 +33356,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+When a means of cognition grasps only the supported feature or only its support, it has grasped just one, as smell grasps an odor and taste a flavor without the capacity to grasp the substance itself.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28845,6 +33375,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Even eyesight, though capable of perceiving an object qualified by color, does not apprehend its smell, which does not fall within its scope. But a source of knowledge capable of grasping both grasps them together with their relation, as vision grasps “a Brahmin wearing white,” a substance qualified by class, quality, and activity
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28859,6 +33394,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—Brahminhood, whiteness, and speaking. In the same way the term “Brahmin,” denoting a specifically qualified object directly experienced,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28873,6 +33413,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+signifies a bearer of properties qualified by its class and the rest. Thus verbal knowledge too grasps a qualified whole.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28887,6 +33432,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Just as there is a relation of support and supported between universal and individual, quality and qualified, and activity and actor, so there is such a relation between body and self. Ordinary perception does not apprehend both together, because the self is not available to sensory perception.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28901,6 +33451,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+But even when sensory perception cannot do so, perception arising from yoga and perception at liberation can apprehend both; they therefore grasp the qualified whole.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28915,6 +33470,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If a means of knowledge is fit to apprehend both, its grasping only one is implausible.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28929,6 +33489,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Thus the seeker who longs for perception of the individual self and the Supreme Self at liberation, as two apprehended in their qualified relationship, learns from Vedic speech —which likewise conveys things in their qualified nature —and practices through yoga to experience them accordingly.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28943,6 +33508,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+This is the contemplation intended by “I am Brahman.” Those who can know all things through yoga would likewise apprehend the Supreme Self as qualified by all things and subsequently see him so.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28960,6 +33530,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Why action cannot be the principal means (*Karmaṇo'ṅgitvāyogaḥ*)** The second discipline, *karmayoga*, is not explained in this Yogapāda.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28975,6 +33550,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Presumably readers are to understand it as what the Caryāpāda will describe. Even if the latter teaches that one attains liberation by worshipping the Lord for the whole of one's life, such worship cannot be taken to mean ritual conduct alone, but must be combined with samādhi.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -28989,6 +33569,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Some Vedāntins regard worship and meditation as equal primary causes.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29003,6 +33588,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Yet numerous scriptural statements establish liberation through knowledge alone and exclude an alternative way: “No other path to the goal is known.” Thus neither ritual action apart from knowledge nor its equal combination with knowledge can constitute an independent means.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29017,6 +33607,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The phrase in the *Śvetāśvatara* might be said to follow: “By knowing him alone one crosses beyond death.” In that case the denial of any other path might merely reject any perfected means other than the Supreme Person known through contemplation. Even so, because the passage explicitly says “by knowing,” it teaches that liberation depends on the Supreme Person *as the object of knowledge* and not on some other factor; it thus excludes both another independent means apart from God and another practice set up as an equal means.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29031,6 +33626,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The Puruṣasūkta similarly says: “Knowing him thus, one becomes immortal here; there is no other path.” Accordingly there can be no conjunction of equal principals. Nor can knowledge be reduced to an auxiliary of ritual action.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29046,6 +33646,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If ritual action is said to be the principal, we must ask: Which action?
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29061,6 +33666,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If it is obligatory and occasional sacrifices, giving, austerity, and the like, those are enjoined as auxiliaries to the desire to know Brahman, as in: “Brahmins seek to know him through Vedic recitation, sacrifice, giving, and austerity not accompanied by excess.” To make these the principal and knowledge their auxiliary conflicts with that text.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29075,6 +33685,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Furthermore, if knowledge is an auxiliary, we must explain what service it performs for the supposedly principal ritual action.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29089,6 +33704,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+It cannot be likened to the knowledge included in *karmayoga*, since that knowledge is discrimination between body and self and the like;
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29103,6 +33723,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+it facilitates detachment and the dedication of action to the Lord, not meditation itself. It cannot therefore explain how meditative knowledge assists ritual action.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29117,6 +33742,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+To invoke an unseen effect would introduce an unnecessary complication.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29131,6 +33761,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+By contrast, since sacrifice and other actions are auxiliaries to the production of *bhakti*, not by an immediate material effect but through their mediating efficacy, this is consistent with rejecting Bhāskara's and similar positions.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29145,6 +33780,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Hence it is said: “By austerity one destroys impurity; by knowledge one attains immortality.” Should service consisting of establishing temples, worship of the teacher, and other acts be held to be the principal means?
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29159,6 +33799,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+No, because one must still explain why contemplation, which can be principal, should be neglected. In the *Gītā*, the Lord says: “If you are incapable even of sustained practice, be intent on action for my sake.” And: “If you cannot do even this ...
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29173,6 +33818,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+then relinquish the fruits of all actions.” One may debate whether such actions directly accomplish the final goal or do so by preparing one to practice the principal means. The second position alone is acceptable, so as not to conflict with “There is no other path.” Worship of the installed image, like sacrificial rites and giving, is performed for the Lord's pleasure and helps bring about the clarity of mind required for yoga by removing sin. Where meditation has already arisen, worship may also be included in *bhajana*, as the overflow of loving experience of the Lord, just like singing his names or bowing down.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29187,6 +33837,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+This is stated in the *Gītābhāṣya* on: “Fix your mind on me, be my devotee, worship me.” Experience shows that worship generally promotes repeated contemplative practice and the like, rather than being an end to which meditation is merely an auxiliary.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29201,6 +33856,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Ritual action can assist meditation through its unseen power to purify, whereas no corresponding observed route makes meditation subordinate to ritual. Therefore worship is the auxiliary, and contemplative yoga is the principal. This is the preferable understanding, and it establishes Pañcarātra's agreement with Vedānta. **The primacy of yoga in Pañcarātra (*Yoga-prādhānye Pañcarātram*)** It is precisely with yoga's primacy in mind that the account of five-period duties places yoga at their head. The *Gītā* teaches that at life's end, when speech and the other senses become inactive and only the mind operates, a person attains whatever state the mind then remembers: “Whatever state a person remembers when leaving the body at the end, that very state he reaches, son of Kuntī, having always been absorbed in it.” It is the mental cognition, rather than outward activity, which comes last.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29215,6 +33875,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Since the fruit accords with that cognition, it is right to regard contemplation as principal and actions as auxiliary.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29263,6 +33928,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Accordingly we should not take the following statement to mean that conduct by itself leads one to Viṣṇu's abode: “One who steadily follows this mode of conduct, freed from defect, abandons the body and attains that supreme abode of Viṣṇu.” This too concerns a way of life that includes contemplation of the Lord, in accordance with: “Remember me, and fight.” Its purport is to bring about a final cognition having the Lord as its object.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29281,6 +33951,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+One might object by citing: “Even if [the devotee] cannot remember at the end, Mādhava himself remembers what has previously been done and personally leads him to the supreme abode.” Does this not show that Mādhava takes us there by remembering us himself?
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29299,6 +33974,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The verse refers to one who has surrendered (*prapanna*) but cannot undertake yoga. Even for such a person, the Lord's grace produces a final awareness of him without effort, as expressed in: “Fully awakened by my own compassion alone, he beholds me alone.” Thus the conclusion remains consonant with the *Gītā*'s “whatever state he remembers.” Those unable to perform yoga but established in surrender and devoted to the five duties may, at the fifth period prescribed for yoga, deposit the individual self in Brahman according to their ability. This is another matter and does not diminish the primacy of yoga proper as performed by the person fully qualified for it. The Vaikhānasas consider the lifelong course of worshipping the Lord to lead to his attainment. That may be intended as a substitute prescription for persons incapable of meditation-yoga. Indeed Mārīci, in the *Vimānārcanākalpa*, cites the Vaikhānasa Sūtra: “All Vedic observances, austerities, and sacrifices are forms of the rite of worship of Viṣṇu.” He describes all those observances as worship of Viṣṇu (page 89),
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29315,6 +33995,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+then teaches eight-limbed yoga (page 100), and finally explains the yogic relinquishing of life, beginning with: “Having restrained all the gates [of the senses] ...” The text also says:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29329,6 +34014,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Being unable to meditate constantly in this way, one should invoke and worship [the Lord] in images and the like under the several names of the five forms, whether in one's home or in a temple.” Pañcarātra, however, has elaborated *prapatti* as a means within its discussion of yoga.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29343,6 +34033,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Since surrender alone can secure liberation without dependence upon another means, lifelong worship of the Lord, performed while observing the middle course, becomes service (*kaiṅkarya*) intended solely to please the Lord, rather than an independently efficacious means to liberation.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29357,6 +34052,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The *Lakṣmītantra* states: “Abandoning both the use and the rejection of [other] means,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29371,6 +34071,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+he maintains the middle course.” Although there is disagreement about the Vaikhānasas' receiving initiation in the form of the five sacraments, there is no such disagreement about surrender, which is well known in Śruti, Smṛti, the epics, and the Purāṇas. Those not qualified for yoga should consider their inability to perform uninterrupted, faultless, and complete worship throughout their lives and
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29385,6 +34090,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+therefore adopt surrender. Their worship and other actions should accordingly be service that is itself an expression of the desired end. Otherwise there would be a conflict with the declaration: “Wise one, by supreme devotion or by surrender I am attainable; I am not attainable otherwise by those who desire service to me.” This forbids any means to liberation other than *bhakti* and any means other than *prapatti*. In the *Vaikhānasavijaya*, we too have set forth the view that the Vaikhānasas accept surrender.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29399,6 +34109,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Surrender as a means (*Prapatter upāyatvam*)** What precisely is *prapatti*? How many auxiliary factors does it have, and how many kinds of it are there? Should it be performed repeatedly or just once?
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29415,6 +34130,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Is it principal or secondary?
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29431,6 +34151,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Does it, like *bhakti*, remove only accumulated karma, or also karma already bearing fruit? Is it for liberation alone or other ends too? Are only members of the three twice-born classes qualified for it, or everyone? Does it produce its result only when performed by oneself, or also when performed by another on one's behalf? Which mantras pertain to it? May one already qualified for the principal means practice surrender, or not? If it grants its fruit only at the desired time, how are sins committed subsequently removed? Must the duties of one's class and stage of life be maintained, or not? Such questions are discussed at great length in Pañcarātra works, notably the *Lakṣmītantra*, the *Ahirbudhnya Saṃhitā*, and the *Bhāradvāja Saṃhitā*, as is well known from the works of the Viśiṣṭādvaita tradition. **Meaning of a statement in the Pādma (*Pādma-vacanārthaḥ*)** At the beginning of the Kriyāpāda of the *Pādma* a question is asked: “Be pleased to teach that direct means by which ignorant people and devotees who desire a goal may obtain liberation or other fruits, such as heaven.” It might be argued that the worship taught in response is itself a means to liberation and other ends. But we must ask: Does it produce the result directly, like bathing by mantra for one unable to bathe in water?
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29445,6 +34170,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Or does it prepare the worshipper for another means, as the *Gītā* says: “If you are incapable even of repeated contemplation, be intent on work for my sake.” And: “If you are incapable even of this ... then relinquish the fruit of every action.” **[Reading note: At this point the supplied Sanskrit and the GitHub transcript both pass abruptly from the Gītā citation to a discussion of mantra-saṃskāra and subsidiary prapatti; a connecting portion appears defective. The following translates the legible transmitted wording without supplying an imagined missing argument.]** [The transmitted wording refers to] abandoning the role of the mantra in subsidiary surrender and accepting it instead as intended for independent surrender. Accordingly Vaikhānasas, though not accepting the branding (*tāpa*) sacrament, may still receive the mantra sacrament needed for surrender.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29462,6 +34192,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+On the strength of a specific prescription,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29487,6 +34222,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+they cannot be charged with the defect of being incomplete Bhāgavatas. It is said: “Some do not require a fixed order for the first four rites.” Because the four sacraments of *tāpa*, *puṇḍra*, *nāma*, and *mantra* need not necessarily follow their order of enumeration, the mantra sacrament can be undertaken whether *tāpa* is performed or not. But if it is objected that the fifth sacrament, worship (*yāga*), must follow all four, that rule concerns Pañcarātra worship, not necessarily Vaikhānasa worship.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29511,6 +34251,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Suppose one says that, in the same way, persons unable to perform *jñānayoga* who nevertheless seek liberation by following the path of lifelong image worship may make surrender merely an auxiliary to worship.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29525,6 +34270,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+If there is compelling evidence that worship, practiced from beginning to end without yoga, is directly a means of liberation, we cannot deny it.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29539,6 +34289,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Yet the statement: “Wise one, through highest devotion
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29553,6 +34308,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+or through surrender I am attainable, and not otherwise by those who desire to serve me,” rules out a third means.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29567,6 +34327,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Why, one should ask, was such a declaration needed, when liberation is already established by scriptural injunctions concerning *bhakti* and *prapatti*?
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29581,6 +34346,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+When scripture says that a certain rite leads to heaven, there is generally no need for it also to state
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29595,6 +34365,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+that one cannot attain heaven otherwise, since the absence of another stated procedure already settles that point.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29609,6 +34384,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Consequently expressions such as: “There is no other path to the goal,” and: “He is not attainable otherwise,” have a special purpose. Numerous passages speak of dying in Kāśī, residing in a holy place, realizing one's relation to the Supreme Person, uttering the divine name, reciting mantras, reading sacred works,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29628,6 +34408,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+or worshipping the Lord as ways to liberation.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29645,6 +34430,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Those actions become causes of liberation only when supported by either *bhakti* or *prapatti*, not by their own independent power. The statements denying any other path make clear that those passages teach means which operate through an intermediary.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29659,6 +34449,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+For this reason the texts explain in detail the obligations and situation of the surrendered person. In these and similar Pañcarātra books it is expressly stated that both followers of the Ekāyana and followers of the three Vedas are qualified for initiation and the worship of the Lord.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29871,6 +34666,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**The five-period procedure (*Pañca-kāla-prakriyā*)** Alongside initiation by the five sacraments, Pañcarātra —which gives special importance to worship of the fivefold form of the Lord —teaches the daily discipline of the five periods. For those who carry out their daily duties merely according to Dharmaśāstra, the pattern of action is scattered. It does not necessarily embody the one-pointed determination praised in the *Gītā*: “In this matter, son of Kuru, the resolve is single-pointed.” An action is usually imagined to be directed toward whatever perceptible or imperceptible reward is individually desired from it.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29887,6 +34687,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Much less is the character of Vedic worship imparted to ordinary worldly acts. By teaching the five-period discipline, however, Pañcarātra turns every act into a form of worship of the Lord. Even someone who knows scriptural doctrine cannot constantly maintain the requisite contemplation unless also taught a concrete method of carrying out the actions.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29903,6 +34708,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+King Janaka's practice is described as follows: “Self, kingdom, wealth, spouse, and vehicles:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29917,6 +34727,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+he always regarded all these as belonging to the Lord.” Such contemplation properly depends upon instruction received in the manner of Pañcarātra from a knowledgeable teacher.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29931,6 +34746,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The day and night are divided into five periods: *abhigamana*, *upādāna*, *ijyā*, *svādhyāya*, and *yoga*.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29945,6 +34765,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Every activity is to be performed by suitably incorporating it into one or another of those divisions. The performance is like a continuous chain.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29959,6 +34784,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Each activity begins with resolve (*saṅkalpa*) and dedication or abandonment of self-ownership (*sāttvika-tyāga*).
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29973,6 +34803,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+First one resolves: “Through the act named *abhigamana* I shall worship Lord Vāsudeva,” with the awareness, “The Lord himself causes the act called *abhigamana* to be performed.” After completing the duties allotted to the first period of the day and night, one ends by thinking, “The Lord himself has caused this act of *abhigamana* to be completed.” Next one resolves, “Through the act named *upādāna* I shall worship him,” performs *sāttvika-tyāga*, and undertakes the duties of *upādāna*. Because the close of one activity and the beginning of another proceed without a break, the practice is called chainlike. **The five practices beginning with Abhigamana (*Abhigamanādi-pañcakam*)** The *Pārameśvara Saṃhitā* specifies what duties fall into each period: “Brahmin, beginning with the Brahmamuhūrta in the early part of the day, one should approach the source of the universe through recitation, meditation, worship, and hymns, performed with action, speech, and thought. This is called *abhigamana*.” Bathing, worship at the junctions of the day (*sandhyopāsana*), recitation, fire offerings, and worship of the Lord are therefore duties of the *abhigamana* period.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -29987,6 +34822,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+After offering the *sāttvika-tyāga* appropriate to *abhigamana*, one resolves to perform *upādāna* and gathers the materials needed for the Lord's worship. The text says: “Then, rising, one should collect flowers, fruits, and the like, which make the worship of the Lord possible during the next period. That time assigned to the task is called *upādāna*.” Besides collecting external materials,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30001,6 +34841,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+this includes collecting internal means such as tranquility and self-restraint, by studying, teaching, or reciting Vedānta and other works; it also includes cooking and preparing offerings.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30020,6 +34865,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Since the *Gītā* declares: “Whatever you do, whatever you eat ...,” even worldly activities are subordinate to worship.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30040,6 +34890,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+All necessary ordinary actions should therefore be fitted into *upādāna* and *svādhyāya* as appropriate. After completing the *sāttvika-tyāga* for *upādāna*, one resolves upon *ijyā* and undertakes midday bathing, recitation, worship of the Lord, Vaiśvadeva, service to Bhāgavatas, ancestral rites, libations, and eating.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30059,6 +34914,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Eating, too,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30076,6 +34936,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+belongs to *ijyā* inasmuch as it is *anuyāga*, as will be explained. This completes *ijyā*. The text states: “Then the practitioner should worship the Supreme Lord by an eight-limbed *yoga* for one period, Brahmin; that is known as the time of *ijyā*.”
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30095,6 +34960,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Here the reading *yogena* (“by yoga”) is incorrect and ought to be *yāgena* (“by worship/sacrifice”). The familiar association of the expression “eight-limbed” with yoga evidently led to that reading.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30115,6 +34985,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**[Textual correction explicitly proposed by the author.]** **Worship, like yoga, has eight limbs (*Yogasyeva yāgasyāpy aṣṭāṅgatvam*)** The eight-limbed character of the worship under discussion is brought forward here in the form of a question and its answer. The eight limbs of yoga are well known: restraint, observances, posture, breath regulation, withdrawal of the senses, concentration, meditation, and samādhi.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30129,6 +35004,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The eight parts of worship are taught thus:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30144,6 +35024,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“From inward mental worship up to the offering of oneself is the first and great limb of worship, called *abhigamana*.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30159,6 +35044,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+O Nārada, sage, know as the second limb, named *bhoga*, all worship by external offerings such as water for respectful reception, flowers, and other enjoyments.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30173,6 +35063,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Worship involving curds mixed with honey and clarified butter and the [prescribed] *paśu* offering is the third limb; the fourth is worship through food. The distribution, in the manner already taught, of what has been offered is called *saṃpradāna*, the fifth limb. The sixth is gratification through fire; the seventh is the ancestral offering; and the eighth is the subsequent offering called oblation into the fire of the vital breaths.” **[Reading note: *paśunā*, ‘with a sacrificial animal,’ is retained as transmitted;
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30192,6 +35087,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+the context does not warrant silently replacing the word.]** Accordingly the worship carried out during *ijyā* has these eight divisions:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30213,6 +35113,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+*abhigamana*,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30229,6 +35134,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+*bhoga*, presentation of *madhuparka*, offering of food, *saṃpradāna*, offerings to fire, ancestral rites, and *anuyāga*.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30243,6 +35153,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The first extends from inner worship through self-dedication. The second, called *bhoga*, begins with external worship and comprises all the acts associated with the *mantrāsana*, the various seats or occasions for bathing and ornamenting the deity, continuing through hymns and offering flowers.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30257,6 +35172,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The third is the presentation of *madhuparka*.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30271,6 +35191,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+*Saṃpradāna* is the distribution of the offerings to guests, Bhāgavatas, Viṣvaksena and other members of the Lord's retinue, and one's own dependents and attendants.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30285,6 +35210,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The gratification of fire means offering oblations into it. The ancestral rite comprises the *śrāddha* and related acts.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30299,6 +35229,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+*Anuyāga* is one's own meal, performed as an offering into the fire of the vital breaths, and therefore as worship of the indwelling Lord.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30313,6 +35248,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Śrī Vedānta Deśika explains in the *Rakṣā* treatise that, when one must refrain from eating because of a fast or similar reason, the eight-limbed worship remains as seven-limbed.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30327,6 +35267,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Thus worship during *ijyā* is eightfold. **Procedure of the six seats
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30345,6 +35290,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+(*Ṣaḍāsana-prakriyā*)** Another special feature of worship in some passages is the procedure of the six seats.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30359,6 +35309,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Authors of Dharmaśāstra include the worship of the Lord among their prescriptions, just as they prescribe the *sandhyā* observances,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30373,6 +35328,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+yet they do not describe the procedure distinctly.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30387,6 +35347,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In some places, when showing the application of the *Puruṣasūkta* to worship of the Lord, they teach worship consisting of sixteen acts of service.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30401,6 +35366,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Such a presentation gives invocation, bathing, adornment, worship, and the offering of food, but Pañcarātra alone makes the sequence explicit by arranging six seats: the *mantrāsana* (seat for mantra worship), *snānāsana* (bathing), *alaṅkārāsana* (adorning), *bhojyāsana* (food offering), a second *mantrāsana*, and *paryaṅkāsana* (reclining). It also defines the offerings at each seat under such categories as formal or ceremonial offerings, offerings involving contact, those meant for consumption, and those offered for sight. Thus it clarifies the entire order of actions.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30415,6 +35385,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Performing worship according to Dharmaśāstra may prevent omission of religious duty, but a person who undertakes worship with devotion may not feel inwardly satisfied unless its procedure is sufficiently distinct. After this comes the period of *svādhyāya*. “Best of sages, know that part of the day that includes listening, reflection, exposition, and recitation as the period called *svādhyāya*.” After this the text states:
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30431,6 +35406,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“When the end of the day arrives, having worshipped, one should practice yoga,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30449,6 +35429,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and again at the end of the night,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30465,6 +35450,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+with a period of rest intervening.” This prescribes two times of meditation-yoga, one before sleep and the other after it.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30479,6 +35469,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In considering whether evening *sandhyā*, service to the Lord, eating, and other acts belong to *svādhyāya* or *yoga*, the former is preferable, since scriptural storytelling, instruction, and reflection may continue even after the evening meal.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30493,6 +35488,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Having prescribed the five-period discipline, the text says: “The division into five periods applies to both classes of qualified persons.”
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30507,6 +35507,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Therefore this initiation-based five-period practice is common to those who follow Pañcarātra exclusively and those versed in the three Vedas. We showed at the beginning that the *Mahābhārata* teaches the same.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30522,6 +35527,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+A simple fivefold division of time does not entail abandoning the duties of Śruti and Smṛti.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30537,6 +35547,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Just as the *Pārameśvara* (chapter nine) gives several patterns of worship, including one of twelve occasions, according to place without invalidating the five-period division, so the eightfold and other divisions devised by Dakṣa and others, or the division of the day into morning, forenoon, and other parts, do not cause religious duty to be lost. If the acts assigned to one of the five periods take longer on a particular occasion, one may arrange the work of the other periods so that enough time is available for the required task. When offerings to gods or ancestors are extensive, other, less necessary activities should therefore be shortened.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30551,6 +35566,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+In that way no moment of a surrendered person's time is fruitless. **The need for daily duties on the part of one who has surrendered (*Prapannasya nitya-karmāvaśyakatā*)** Unlike the case of someone practicing *bhaktiyoga*, the surrendered person's performance of daily duties is not an auxiliary limb of surrender. Because action is said to remove sin, as in: “Through righteousness one removes sin,” it helps generate devotion by removing sin-caused *rajas* and *tamas* and increasing *sattva*.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30567,6 +35587,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+No further surrender remains to be generated in this manner.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30585,6 +35610,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Nor is it necessary to suppose that daily duties are useful to remove sins which might obstruct the uninterrupted continuation of unwavering faith (*mahāviśvāsa*) until death.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30599,6 +35629,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Even if confidence weakens at an intermediate time, surrender remains effective when there is great trust at the end; therefore unbroken confidence throughout is not required.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30613,6 +35648,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Some who abandon daily rites are nevertheless seen to maintain unwavering confidence.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30627,6 +35667,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Further, the injunction: “They desire to know [Brahman] through sacrifice and gifts ...,” makes these duties auxiliaries to *bhakti*, but does not enjoin them in the same way as auxiliaries to surrender.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30641,6 +35686,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+There is also the statement, “Surrender is not dependent upon another in respect of any material articles.” Since the Lord himself takes the position occupied by *bhakti* as a means, whereas surrender does not simply replace *bhakti*
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30655,6 +35705,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+as a like-for-like ritual practice, it is hard to claim that the subsidiary rites belonging to the former are transferred to the latter by a principle of substitution.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30669,6 +35724,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Accordingly the *Lakṣmītantra* teaches: “For the maintenance of religious duties, the preservation of the family, and the pleasure of myself and of Viṣṇu, the God of gods who bears the Śārṅga bow, the wise should not transgress Vedic conduct even in their thoughts.” Neglect of obligatory acts must be avoided because failure to perform them incurs sin; as a subsequent sin it may produce various sufferings and displease the divine couple. Surrender removes the displeasure the divine couple have concerning a conscious being's performance of what should not be done and omission of what should be done, and produces their pleasure instead. It is through that divine favor that the person's liberation follows.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30683,6 +35743,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Temple worship as a permitted service (*Ālayārādhanasyānujñā-rūpatvam*)** Service to the Lord is divided into what is commanded and what is permitted.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30697,6 +35762,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Because worship of the Lord in a temple is supremely delightful, some enter upon it from a desire to perform great service. Once one has undertaken this permitted service, it must be carried out as fully as one's ability allows; its neglect can then produce an offense. All its principal and subsidiary operations must
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30712,6 +35782,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+therefore be performed.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30727,6 +35802,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Various acts of worship directed to other deities, insofar as they are indispensable parts of this temple rite,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30742,6 +35822,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+may accordingly be performed without hesitation.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30760,6 +35845,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Un-surrendered people who have received the five sacraments are similarly entitled to undertake works for bodily sustenance and the maintenance of a household without desire for their fruits; they face the same possibility of contact with worship of other deities. Occasional attachment to other fruits or to other deities, resulting from the character of material nature, must in either case be recognized and removed whenever it arises. Even when such permitted service is undertaken, there is no trace of the fault of being a *devalaka* (one who serves as a priest for improper motives), as Śrī Yāmunamuni explains at length in the *Āgamaprāmāṇya*. Temple worship is not merely free from fault; because it constantly nourishes experience of the Lord's divine auspicious form and differs from other livelihoods, it is also a cause of blessing. “For one who beholds Puruṣottama from the pedestal to the crown of his head, grave sins soon perish
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30779,6 +35869,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—to say nothing of lesser transgressions.” Thus undesired things are removed, and desired good is attained as well. **Conclusion of the whole treatise (*Asya sarva-granthasyopasaṃhāraḥ*)** The authority of Pañcarātra has therefore been established by the express declarations of the *Mahābhārata*, the *Bhāgavata*, and other works.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30793,6 +35888,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Only a few Saṃhitās belonging to the Āgamasiddhānta teach the particular mantras specifically reserved for adherents of that tradition, as stated in the *Śrīmad Rahasyatrayasāra*. Furthermore, the *Pārameśvara* declares: “For the benefit of those who, having abandoned the supreme dharma, have adopted a mixed dharma, who nonetheless desire that supreme abode and have acquired faith and devotion; to bestow grace upon the classes of people and render them fit;
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30807,6 +35907,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and to accomplish the desired results of all persons, he taught the Sātvata and other scriptures that grant enjoyment and liberation, and afterwards the divine scriptures.” It is therefore settled that the Pauṣkara and other Saṃhitās are directed to the benefit of worshippers whose practice is mixed.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30821,6 +35926,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+The parts of Pañcarātra dealing with surrender, the five sacraments, the five periods, consecration and worship in houses and temples, and other subjects accessible to those versed in the three Vedas who perform mixed worship, greatly exceed the special duties prescribed only for members of the four distinct siddhāntas
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30835,6 +35945,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+—Āgama and the rest. In acts from preparation of the ground through consecration; in regular worship, numerous festivals, rites of expiation, and other procedures; and almost at every step, we encounter the invocation and worship of deities of higher and lower standing within the respective rites. The eligibility of Brahmins, Kṣatriyas, and others is expressly affirmed.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30849,6 +35964,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Pañcarātra ought thus to be respected by everyone. The complete procedures of present-day Śrīvaiṣṇava practice are found in the *Viṣṇutilaka*, *Bhāradvāja Saṃhitā*, and similar texts. Further, Pañcarātra establishes the religious discipline of temples in villages and cities
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30865,6 +35985,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+for the well-being, security, and prosperity of all inhabitants.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30882,6 +36007,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Its excellence should therefore be acknowledged by all.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30901,6 +36031,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+**Concluding verses (*Grantha-nigamanam*)** “Words called Pañcarātra formerly issued from the mouth of the Lord, amounting to crores and lakhs of textual units.” “Observing a decline in power, knowledge, and other capacities, they were abridged. Of these, wise people have now published as much as could be recovered.” “Wonderful utterances are found in the form of Saṃhitās and other works. Who is capable of knowing their full significance and power?” “Some Saṃhitās may indeed be cherished by pure worshippers, wise men established in the Āgamasiddhānta, comparable to the exclusive devotees on Śvetadvīpa,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30918,6 +36053,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+who are exceedingly rare today.” “Others are suited to worshippers of the mixed tradition,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30935,6 +36075,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+absorbed in worship of the Lord of Śrī.” “Promulgated by [works or teachers such as] the Lakṣmī,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30952,6 +36097,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Pauṣkara, Śāṇḍilya, and Nārada traditions, their collected teaching grants all the fruits of enjoyment and liberation.” “It examines the distinction between conscious and unconscious realities, the question of liberation, the realities of Śrī and Viṣṇu, the narration of divine manifestations, and the complete clarification of the Para, Vyūha, and other forms.” **[Reading note: The transmitted verse has a compressed or defective construction around *na muktau*; its context calls for an enumeration of the subjects treated, and the translation follows that construction.]** “It elaborates upon the divine consorts, the eternally free, the teachers, those who have attained liberation, the pure attendants, and others.” “It describes the forms of other deities and their worlds, and discriminates the merits and defects of elemental and material things.” “It deals with building villages and cities, the arts and crafts, and the order of worship at vessels, sacrificial ground-altars, fires, and images.” “It treats the creation of clay, wooden, and metal images, their iconographic preparation, and the construction of sanctuaries, halls, enclosure walls, flagstaffs, and gateways.” “It examines Vedic and non-Vedic mantras and the meanings they express, and teaches the path of consecration, with every principal and subsidiary rite, for obtaining the Lord's manifested presence.” “It expounds methods of cooking, especially preparations of rice, vegetables, and cakes, and practices for Brahmins, Kṣatriyas, and Vaiśyas who are well versed in the Veda and related learning.” “It shows women, Śūdras, and others forms of worship suited to them and teaches the design of many wonderful varieties of fire-pit, ritual gesture,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30970,6 +36120,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and maṇḍala.” “It teaches the whole wealth of beneficial means, beginning with initiation
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -30986,6 +36141,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and surrender, safeguards exclusive devotion, and expounds the limbs of yoga.” “It explains liberation
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -31002,6 +36162,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and lordly attainments through surrender as well as devotion, and celebrates the various observances,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -31018,6 +36183,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+including the daily, Brahmotsava, and Pavitrotsava festivals.” “It maintains the ordering of classes and life-stages
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -31034,6 +36204,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and the purity of dwellings, and teaches a way of service intended to benefit all beings.”
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -31050,6 +36225,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Being greatly engaged in prescribing departure from false paths, Pañcarātra, the teaching of the supreme seers,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -31066,6 +36246,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+attains the highest excellence.” “More accessible than transcendent Vāsudeva, whose feet are served by the eternal ones alone,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -31082,6 +36267,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+this glorious Lord, in the fullness of his majesty, shines here at Vṛṣācala
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -31099,6 +36289,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and elsewhere,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -31116,6 +36311,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+easily seen by human beings even while attended by the entire multitude of eternal ones
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -31132,6 +36332,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+and divine seers.” “Thus the meritorious Śrī Vīrarāghava, of the Vātsya lineage, known as Abhinava Deśika,
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -31148,6 +36353,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+composed the *Pañcarātra-pāramya* with the intention of greatly pleasing the learned.”
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -31164,6 +36374,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+“Thus the *Śrīpañcarātrapāramyam* is complete.” “Oṃ.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
@@ -31180,6 +36395,11 @@ the making of images of clay, wood, and metal, and in the fashioning of the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>GPT 6 Sol.</summary>
+
+Salutations to the Blessed Lord Vāsudeva.”
+</details>
+
 
 <details><summary>मूलम्</summary>
 

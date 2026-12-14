@@ -241,4 +241,9 @@ See nampiLLai‘s vyAkyAnam.
 - *en vaigundha nAdhanE* – emperumAn thought “as we have the eternal unshakeable paramapadham as the residence, I should make AzhwAr sing thousand pAsurams which remain eternal like vEdham without perishing ever”. He thought that the greatness acquired by being the object of these poems is at par with having paramapadham as residence.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இன்கவி பாடும் பரமகவிகளால் தன்கவி தான் தன்னைப் பாடுவியாது, இன்று நன்குவந்து என்னுடனாக்கி என்னால் தன்னை வன்கவி பாடும் என் வைகுந்த நாதனே. Verse. [He who,] not making himself be sung [with] his [own] poem by the supreme poets (parama-kavi) who sing sweet poems, [but,] coming graciously (naṉku) today, making [me] one with him (eṉṉuṭaṉākki), and through me singing coarse poems (vaṉ-kavi) of himself — my Lord of Vaikuṇṭha (Vaikuṇṭha-nātha)! Commentary. (இன்கவி) Though there be for him supreme poets (parama-kavi) who sing sweet poems, [yet,] not making himself be sung [in] poem by them, [but,] coming graciously (naṉku) today [and] entering within me, and singing poems that are contained neither within the Vedas nor within himself [that is, beyond even his own compass] — my Lord of Vaikuṇṭha: when [shall] I forget [him]? — so he says.
+</details>
 </details>

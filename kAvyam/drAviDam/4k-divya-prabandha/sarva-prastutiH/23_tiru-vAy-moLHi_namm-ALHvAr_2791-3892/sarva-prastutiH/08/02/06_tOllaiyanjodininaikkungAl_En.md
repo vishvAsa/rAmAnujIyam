@@ -288,4 +288,11 @@ Is it because of my being a helpless girl that it is difficult to speak about hi
 - *mA malark kaN vaLarginRa mAl* – I am not seeing the apt lord’s blossomed lotus like flower, blossoming towards me. Implying, his eyes have not given their special glance towards her. Implying that emperumAn is present to hear our cries.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தொல்லையஞ்சோதி நினைக்குங்கால் என் சொல்லளவன்று இமையோர் தமக்கும் எல்லையிலாதன கூழ்ப்புச் செய்யு மத்திறம் நிற்க எம்மாமை கொண்டான் அல்லிமலர்த் தண்துழாயுந்தாரான் ஆர்க்கிடுகோ வினிப்பூசல்? சொல்லீர் வல்லிவளவயல் சூழ்குடந்தை மாமலர்க்கண் வளர்கின்றமாலே. Verse. When one thinks upon that ancient, beautiful radiance, it is beyond my telling; even for the celestials (imaiyōr) it works endless bewilderment (kūḻppu). That aside — he has taken my golden complexion (māmai), and yet does not grant me the cool tuḻasī garland of many-petalled blossoms [from his feet]. Against whom now shall I raise my clamour? Tell me — against Māl, who sleeps with his great flower-eyes at Kuṭantai, girt by lush fields rich with creepers! Commentary. (தொல்லையஞ்சோதி) "Is he not hard to attain?" [If it be asked:] Is his rarity within the measure of my telling? Is he not the One whose essential nature and qualities (svarūpa-svabhāva) not even the gods beginning with Brahmā can know? That aside — having entered Tirukkuṭantai for the very purpose of graciously making me his own (viṣayī- karaṇa), and having carried off my whole all (sarvasva), he yet does not grant me even the cool tuḻasī of many-petalled blossoms from his sacred
+
+feet. Apart from him who has done me such wrong (anyāya), against whom else shall we raise our cry? Tell me! — so she says.
+</details>
 </details>

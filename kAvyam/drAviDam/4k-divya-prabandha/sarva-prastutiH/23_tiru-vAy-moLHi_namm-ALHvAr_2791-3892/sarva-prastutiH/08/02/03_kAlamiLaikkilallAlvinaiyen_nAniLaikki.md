@@ -276,4 +276,11 @@ Now, she is saying that his beauty will not let us act as we please.
 - *eththanai kAlamum kUdach chenRu* – Having pursued him for too long, to unite with him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காலமிளைக்கிலல்லால் வினையேன் நான் இளைக்கின்றிலன் கண்டுகொண்மின்
+
+ஞாலம் அறியப் பழிசுமந்தேன் நன்னுதலீர்! இனி நாணித்தானென் ? நீலமலர் நெடுஞ்சோதிசூழ்ந்த நீண்டமுகில்வண்ணன் கண்ணன் கொண்ட கோல வளையொடு மாமை கொள்வான் எத்தனை காலமுங் கூடச் சென்றே. Verse. Unless Time itself grow weary, I the sinner shall not grow weary — mark this! I have borne blame for all the world to see, O fair-browed ones! What is there now left to be ashamed of? To win back the fine bangles and the golden complexion (māmai) that Kṛṣṇa took — he of the hue of a long cloud wreathed in the tall radiance of the blue blossom — I will go after him, however long the time, and win them. Commentary. (காலமிளைக்கில்) "After long suffering, having longed for him and not obtained him and lost what was yours, still without winning them back — if you toil now, will you ever gain them? Better, then, to cease toiling to recover them?" [If it be asked:] I, resolved (udyuktā) to win back the fine bangles and the complexion (māmai) carried off by Kṛṣṇa — whose sacred form resembles a great cloud encircled by boundless blue radiance (niravadhika-nīla-jyotiḥ) — will win them, however long the time I must go after him. Unless this whole reality of Time (kāla-tattva) come to an end, I will not desist until I have taken them. Mark this! "You, who ought to be hard to attain even for him were he to long for you — have you no shame that blame should come upon you for longing after him?" [If it be asked:] "I have borne blame for all the world to see. O fair-browed ones! What is there now to be ashamed of?" — so she says.
+</details>
 </details>

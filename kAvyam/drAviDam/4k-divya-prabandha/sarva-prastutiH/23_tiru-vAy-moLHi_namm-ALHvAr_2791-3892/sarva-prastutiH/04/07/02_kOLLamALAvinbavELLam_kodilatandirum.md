@@ -309,4 +309,32 @@ When emperumAn says “I have already given myself to you; when others are calli
 - *kaN kANa vandhu IyAy* – Just the experience in mind is not sufficient; you have to physically appear in front of me. It can also be read as “*IgiRilai*” which means “you are not appearing in front of me” and this goes along well with “*seyvinaiyO peridhAl*” (my sins are huge). Another explanation – Please come and give.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொள்ள மாளா இன்பவெள்ளம் கோதில தந்திடும், என் வள்ளலேயோ! வையங் கொண்ட வாமனாவோ! என்றென்று, நள்ளிராவும் நன்பகலும் நானிருந் தோலமிட்டால், கள்ள மாயா! உன்னை யென் கண் காண வந்தீயாயே. Verse. “O my generous one who grants, flawless, a flood of bliss that fails not [however much] one takes! O Vāmana who took the world!” — [crying] thus, again and again, in the dead of night and the fair day, though I sit and raise an outcry — O cunning wondrous one (Māyā)! — you [still] come not to grant that my eyes may behold you. Commentary. (கொள்ள மாளா) O my supremely generous one (paramodāra) who granted me the great flood of boundless bliss (niravadhikānanda-mahaugha), born of experiencing your qualities (tvad-guṇānubhava-janita), which brings freedom from thirst for all else (sakaletara-vaitṛṣṇyāvaha) [and is] preceded by dispassion toward other objects (itara-viṣaya-vairāgya-pūrvaka)! O you who are tender to those who resort to you (āśrita-vatsala), and who accomplish what those who resort to you desire, even [at the cost of] altering your own essential nature marked by [pure] givingness (dātṛtvalakṣaṇa-svarūpa)! — [crying] thus, again and again, though I sit and cry aloud all the beautiful time [which] ought [to have been spent] in union with you (tvat-saṃśleṣa): O you who withhold yourself from my eyes! — come quickly and grant that my eyes behold you — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கொள்ளமாளாஇன்பவெள்ளம் கோதிலதந்திடும் என்
+வள்ளலேயோ! வையங்கொண்டவாமனாவோ! என்றென்று
+நள்ளிராவும்நன்பகலும் நானிருந்தோலமிட்டால்
+கள்ளமாயா! உன்னை என்கண்காணவந்து ஈயாயே.
+
+**IAST transliteration**
+
+koḷḷamāḷāiṉpaveḷḷam kōtilatantiṭum eṉ
+vaḷḷalēyō! vaiyaṅkoṇṭavāmaṉāvō! eṉṟeṉṟu
+naḷḷirāvumnaṉpakalum nāṉiruntōlamiṭṭāl
+kaḷḷamāyā! uṉṉai eṉkaṇkāṇavantu īyāyē.
+
+**Verse translation:** O my generous Lord who grants an unstinting flood of bliss too great to contain! O Vāmana who claimed the earth! Through deep nights and broad daylight I remain crying out, but you, wondrous deceiver, do not come and give yourself for my eyes to behold.
+
+**Commentary — introductory note:** The Āḻvār recalls the favors the Lord has given and laments that such a benefactor does not come, even when he is worn out by calling to behold him.
+
+**Commentary — detailed explanation:** You granted an inexhaustible, unsurpassed bliss which grows greater as it is enjoyed, produces ever-increasing thirst for you, and gives dispassion toward all else. Your own gain consists in giving me that bliss! To help those who seek you, you relinquished your royal station and even took the form of a petitioner. The good hours that should have been passed in union with you I now pass in affliction, crying out. “Midnight and broad day” may also mean all the empty time of separation from you; midnight means the middle of the night. “Wondrous deceiver” means one who remains hidden from my sight. You do not come before my eyes and bestow yourself upon me. Another interpretation makes it a direct supplication: “Come before my eyes and give yourself to me!”
+</details>
 </details>

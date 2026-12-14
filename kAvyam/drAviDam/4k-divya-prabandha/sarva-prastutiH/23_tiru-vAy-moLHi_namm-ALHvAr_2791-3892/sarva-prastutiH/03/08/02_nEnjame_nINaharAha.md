@@ -284,4 +284,38 @@ See nampiLLai‘s vyAkyAnam.
 - *eppOdhum* – Like a hungry person will say “food! food!” \[AzhwAr is saying this always\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. “O you my refuge (taṉcaṉ) who took my heart to be your spacious city and dwelt [there]! O poison (nañcaṉ) [death] to the lord of cool Laṅkā, whom you destroyed! O deceiver (vañcaṉ) who became the dwarf to seize the world!” — so my speech says, at all times. Commentary. (Neñcamē) My speech cries out at all times: “O you who are able to destroy the enemies of what those who resort to you desire (āśrita-samīhita-virodhinirasana-samartha), and who know the means to accomplish what they desire (tatsamīhita-nirvartana-upāya-jña)! Even as you showed the grace that my heart should think of you, so show the grace that I too may think of you” — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நெஞ்சமேநீள்நகராக இருந்த என்
+தஞ்சனேஎ!* தண்ணிலங்கைக்கு இறையைச் செற்ற
+நஞ்சனேஎ!* ஞாலங்கொள்வான்குறளாகிய
+வஞ்சனேஎ!* என்னும் எப்போதும் என்வாசகமே.
+
+**IAST-style transliteration**
+
+neñcamēnīḷnakarāka irunta eṉ
+tañcaṉēe!* taṇṇilaṅkaikku iṟaiyaic ceṟṟa
+nañcaṉēe!* ñālaṅkoḷvāṉkuṟaḷākiya
+vañcaṉēe!* eṉṉum eppōtum eṉvācakamē.
+
+**English translation of the pāsuram**
+
+“O my refuge, who made my heart your vast dwelling city! O death to the lord of cool Laṅkā! O cunning One who became a dwarf in order to seize the world!”—such are the utterances that forever come from my mouth.
+
+**English translation of the commentary — Avatārikā**
+
+As the traditional saying goes, “The mind comes first, speech follows” (*manaḥ pūrvo vāg uttaraḥ*), the Āḻvār describes the restless longing of the faculty of speech that follows the mind.
+
+**English translation of the commentary — Vyākhyāna**
+
+“O refuge dwelling in the city of my heart”: you have treated the heart as an immeasurably broad city and dwelt there as my friend in danger. The emphatic “heart itself” indicates that speech desires to undertake even the mind’s activity; it also illustrates the desire of every sense for all the activities of the others. This is to be understood throughout the decade. “The slayer of the lord of Laṅkā”: you are capable of removing the enemies of your devotees and know the means to accomplish whatever they seek.
+</details>
 </details>

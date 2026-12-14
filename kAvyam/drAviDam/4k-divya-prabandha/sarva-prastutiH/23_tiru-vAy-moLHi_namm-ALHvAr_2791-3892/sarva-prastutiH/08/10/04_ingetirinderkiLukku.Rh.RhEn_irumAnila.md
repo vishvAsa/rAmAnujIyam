@@ -323,4 +323,9 @@ emperumAn, my lord, is having beautiful, coral-like, reddish, divine lips which 
 ना स्वामि अयिन भगवानुडु तन अंदमैन पगडमु लांटि ऎर्रटि दिव्य अदरमुलतो प्रळय समयमुलो ई विशाल विश्वान्नि म्रिंगि आपद तॊलगिन तरुवात मरळ तनलो नुंडि बयटकु तीसि ई विश्वान्नि स्थापिस्ताडु. अटुवंटि भगवानुडिकि ऎर्रटि कमलमु वंटि अंदमैन दिव्य नेत्रालु उंटायि; ई प्रपंचंलो संचरिस्तुन्न नाकु, अतडि गुण गणालनु वाक्कुतो कीर्तिंचमनि अनुग्रहिंचि,  दिव्य आकर्षण कलिगि उन्न अतडि स्वरूपमुतो ना इंद्रियालनु कट्टिवेसि, ना हृदयंलो स्थिरपरचि, अतडि गॊप्पतनानिकि सरिपोले दिव्य पुष्पालनु ना चेतुल्लो उंचिते तप्पेमुंदि?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இங்கே திரிந்தேற் கிழுக்குற்றென்? இருமாநிலம் முன்னுண்டுமிழ்ந்த செங்கோலத்த பவளவாய்ச் செந்தாமரைக்க ணென்னம்மான் பொங்கேழ் புகழ்கள் வாயவாய்ப் புலன்கொள் வடிவென் மனத்ததாய் அங்கேய் மலர்கள் கையவாய் வழிபட்டோட அருளிலே. Verse. What loss is there for me if I roam here [rather than depart to the [heavenly] realm]? — if only, by his grace, his surging sevenfold glories be upon my mouth, his sense-captivating form be within my mind, and fitting blossoms be in my hands, that I may worship and hasten [to him] — my Lord of the red-coral mouth and the beautiful red[-hued] red-lotus eyes, who of old swallowed and gave forth the vast great earth! Commentary. (இங்கே) "For the experience of the Lord (bhagavadanubhava), which nourishes (vardhaka) the human end that is service to the devotees (bhāgavata-kaiṅkarya-rūpa-puruṣārtha), to be obtained in full (sampūrṇa), must one not go up to Śrī Vaikuṇṭha?" [If it be asked:] If that form is obtainable here, what harm (cheda) [is there] if I abide here? — so he says.
+</details>
 </details>

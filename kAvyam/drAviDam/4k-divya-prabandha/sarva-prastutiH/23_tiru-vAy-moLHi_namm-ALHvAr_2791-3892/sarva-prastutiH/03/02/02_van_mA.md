@@ -304,4 +304,38 @@ In such births,
 - *niRpadhu engyAnRu kolO* – Let it be this day \[ennAL (which day) is considered as innAL (this day)\] . As said in SrI rAmAyaNam ayOdhyA kANdam 24.37 “*apIdhAnIm sa kAla: syAth*” (kausalyA tells SrI rAma – let the day when I see you be this day). Alternatively, it is considered as a question – “which day will I firmly stay at your lotus feet?”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வன்மா வையம் அளந்த எம் வாமனா, நின் பன்மா மாயப் பல்பிறவியில் படிகின்ற யான், தொன்மா வல்வினைத் தொடர்களை முதலரிந்து, நின்மாதாள் சேர்ந்து நிற்ப தெஞ்ஞான்று கொலோ? Verse. O our Vāmana who measured the mighty, vast earth! I who sink in the many, great, wondrous births ordained by you — when will it be that, cutting off at the root the chains of ancient, great, strong karma, I shall reach and stand at your great feet [never to part]? Commentary. (வன்மா) When, with the instrument you had given, I fell yet again into the ocean of transmigration, you entered here [as Vāmana] in order to lift me up. Yet again, in a manner as though beyond your reach, I go and sink within that ocean. When will it be that, cutting off at the root my beginningless, mighty succession of sins (anādisiddha mahā-bala pāpa-paramparā) — the cause of my sinking in this ocean — I shall reach your boundlessly enjoyable (niravadhika-bhogya) feet and stand, never again to part from them? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வன்மாவையமளந்த எம்வாமனா!* நின்
+பன்மாமாயப் பல்பிறவியில் படிகின்றயான்*
+தொன்மாவல்வினைத் தொடர்களைமுதலரிந்து*
+நின்மாதாள் சேர்ந்து நிற்பதுஎஞ்ஞான்றுகொலோ*.
+
+**IAST-style transliteration**
+
+vaṉmāvaiyamaḷanta emvāmaṉā!* niṉ
+paṉmāmāyap palpiṟaviyil paṭikiṉṟayāṉ*
+toṉmāvalviṉait toṭarkaḷaimutalarintu*
+niṉmātāḷ cērntu niṟpatueññāṉṟukolō*.
+
+**English translation of the pāsuram**
+
+O our Vāmana, who measured the mighty, great earth! I am immersed in the many vast, strange births brought about by your inscrutable māyā. When shall I cut off at their root the ancient and formidable bonds of evil deeds, reach your magnificent feet, and stand established there?
+
+**English translation of the commentary — Avatārikā**
+
+“Your divine feet rested without distinction on the heads of all creatures on land and in water; I missed even those feet. When will I now attain them?” He cries out.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The great, powerful earth”: Śrī Vāmana, you measured the immense earth for the purpose of rescuing me from saṃsāra; merely seeing your beauty was sufficient to captivate anyone. Through attachment to material nature, divided into sattva and other qualities and so difficult to overcome, I sink into many forms of birth such as god and human. “The ancient bonds…”: when will you first cut off the chains of sins so old and powerful that they seem beyond even the Lord’s power to cut? When will I arrive at your supremely venerable feet and become securely established there?
+</details>
 </details>

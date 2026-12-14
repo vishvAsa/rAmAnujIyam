@@ -162,4 +162,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 12
 - pAsuram 13
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction (*Avatārikā*)**
+
+**Seventh Tiruvāymoḻi — “Keśavaṉ tamar.”** The Lord's extraordinary attachment to the Āḻvār has overflowed beyond him and reached even those related to him across generations. Seeing this, the Āḻvār delights, recognizing it as the greatness of the Lord's special acceptance of him. He recollects the Lord's qualities and deeds that brought about this acceptance, and enjoys Him by pronouncing the sacred names that express them. This decade in the transcript consists of twelve principal verses and a thirteenth concluding verse.
+</details>
 </details>

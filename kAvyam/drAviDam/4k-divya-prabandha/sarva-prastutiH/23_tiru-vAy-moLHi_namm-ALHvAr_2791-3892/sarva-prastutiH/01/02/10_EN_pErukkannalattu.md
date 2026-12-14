@@ -424,4 +424,24 @@ nArAyaNan is the owner of infinite jIvAthmAs and has auspicious qualities such a
 अनंत कोटि जीवात्मलकि अधिपति नारायणुडु, शुद्द मंगळ गुणालु कलिगि उन्न आनंद स्वरूपुडु. अतडिकि लॆक्कलेनन्नि मंगळ गुणालु उन्नायि. नारायण अनि पिलुवबडे आ स्वामि पाद पद्माल यंदु शरणागति चेयंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The countless [selves], of that [pure] goodness; the radiant Reality without end; Nārāyaṇa of bounteous glory — reach His firm feet. (Eṇperukku) ‘Who, then, is this Lord who has been declared the one worthy of resort for all?’ He is Nārāyaṇa, who possesses the innumerable selves — whose nature is knowledge and bliss — and the eternally-established auspicious qualities. Take refuge at His feet, whose very nature is to protect, and never once to forsake, those who
+
+resort to Him, he says. TRANSLATOR’S NOTE The decad names its subject at last: Nārāyaṇa — the very name meaning ‘the resting-place (ayana) of all beings (nāra)’. His “firm feet” (tiṇ kazhal) are firm precisely in this: they never let go of the one who has grasped them.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Seek the steadfast feet of Nārāyaṇa, whose generous fame endures, the limitless, luminous Reality, whose excellent attributes exceed all calculation.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the tenth verse he sets forth, together with its meaning, the sacred *Tirumantra* and thereby enjoins taking refuge in the Lord until the body falls away.
+
+**Vyākhyāna:** Nārāyaṇa is the One who possesses as His own every self—selves that are innumerable, possessed of such attributes as knowledge, eternal and distinct in essential nature—and who Himself possesses eternally established auspicious qualities. Seek His sacred feet, whose intrinsic nature is to protect those who resort to them and never abandon them.
+</details>
 </details>

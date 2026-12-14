@@ -322,4 +322,38 @@ Why did rudhra come with weapons to fight krishNa who should be worshipped by pe
 - *paRRi yAn iRaiyEnum idarilanE* – After holding on to him, I don’t even have a little bit of sorrow \[unlike anirudhdha who had a little bit of sorrow for being imprisoned for a few days\]; Since, anirudhdha is his grandson, he was imprisoned for few days; since I took shelter of him saying “*adiyEn*” (dhAsan – servitor), I don’t even have to go through such suffering.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. “We will guard Bāṇa unharmed” — [saying so] on that day he came with his army and stood against [Kṛṣṇa]: he who destroyed the three cities (Rudra), and [his] son, and moreover Agni — [all these], their war undone; the wondrous one who urged on the bird of warring wings (Garuḍa); the Cowherd; the wielder (hari) of the golden discus; Acyuta — holding fast to him, I have not even a moment's distress. Commentary. (Parivinṟi) Holding fast to the wondrous one (āścarya-bhūta) — who urged on the great bird (Garuḍa) of sacred wings that destroy asuras and rākṣasas (asurarakṣo-vināśaka), so that Rudra, puffed up with the boundless pride of valour born of his burning of Tripura (tripura-dahana-janita-niravadhika-śaurya-garvādhirūḍha), who had vowed “We will guard Bāṇa so that not a trace of harm befall him” and came with his army and stood against [Kṛṣṇa], and [Rudra's] son [Skanda], mightier still, and moreover Agni of great strength and valour, were [all] undone in the battle; and who, by the beauty of his discus and hand as he whirled the sacred discus to shear off Bāṇa's shoulders, is the ravisher of the minds and eyes of all people (sakala-jana-mano-nayanahārin); whose nature is eternal union with those who resort to him (nitya-saṃśleṣasvabhāva); and who is endowed with unsurpassed gracious accessibility (niratiśayasauśīlya) — I have not even a moment's distress — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பரிவின்றிவாணனைக்காத்துமென்று அன்றுபடையொடும்வந்தெதிர்ந்த*
+திரிபுரஞ்செற்றவனும்மகனும் பின்னும்அங்கியும்போர்தொலைய*
+பொருசிறைப்புள்ளைக்கடாவியமாயனை ஆயனைப்பொற்சக்கரத்து
+அரியினை* அச்சுதனைப்பற்றி யான்இறையேனும்இடரிலனே.
+
+**IAST-style transliteration**
+
+pariviṉṟivāṇaṉaikkāttumeṉṟu aṉṟupaṭaiyoṭumvantetirnta*
+tiripurañceṟṟavaṉummakaṉum piṉṉumaṅkiyumpōrtolaiya*
+poruciṟaippuḷḷaikkaṭāviyamāyaṉai āyaṉaippoṟcakkarattu
+ariyiṉai* accutaṉaippaṟṟi yāṉiṟaiyēṉumiṭarilaṉē.
+
+**English translation of the pāsuram**
+
+Rudra, who once burned the three cities, his son, and Agni came with armies to defend Bāṇa, but the wondrous cowherd Lord set Garuḍa’s fighting wings in motion and ended their battle. I have taken refuge in the unconquerable Lord with the beautiful golden discus, Acyuta, and have not even the least distress.
+
+**English translation of the commentary — Avatārikā**
+
+By taking refuge in the Lord who demonstrated that other deities cannot protect their dependents from danger, I have become one from whom all suffering has been uprooted.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Without distress” means without being troubled. “Army” is the meaning of *paṭai*. “He who burned Tripura” is Rudra, proud of the exploit of destroying the three cities. “His son” is Subrahmaṇya; “Aṅgi” means Agni, fire. “When the battle ended”: he drove the great bird Garuḍa in a wondrous manner, whose wings fought so that the enemy lost their power. The cowherd Lord bears the divine discus, beautiful to behold, and is therefore unconquerable to enemies; his nature is such that no weakness comes upon those who seek refuge at his feet. By holding fast to him I am without anguish.
+</details>
 </details>

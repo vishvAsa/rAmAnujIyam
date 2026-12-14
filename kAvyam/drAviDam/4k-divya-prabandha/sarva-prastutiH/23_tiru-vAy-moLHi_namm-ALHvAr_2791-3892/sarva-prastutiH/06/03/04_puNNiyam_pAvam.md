@@ -263,4 +263,9 @@ Alternatively,
 - *kaithavamE* – all that are kruthaka (this world which is recreated during partial deluge), are created due to his causeless pursuit.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+புண்ணியம் பாவம் புணர்ச்சி பிரிவென்றிவையாய் எண்ணமாய் மறப்பாய் உண்மையாய் இன்மையாய் அல்லனாய் திண்ணமாடங்கள் சூழ் திருவிண்ணகர் சேர்ந்த பிரான் கண்ணனின்னருளே கண்டுகொண்மின்கள் கைதவமே. Verse. Being these — merit, sin, union, separation; being remembrance [and] forgetting, being and non-being, [and] not-[that] — the Benefactor, Kaṇṇaṉ, who abides at Tiruviṇṇakar girt with firm mansions: behold [his] sweet grace [and] the trick[-play whereby he conceals himself]! Commentary. (புண்ணியம்) [The Lord] — pervading (vyāpta) as the inner controller of all further things: merit and sin and their fruits, the union with and separation from a desired object, remembrance and forgetting, being and non-being, and the rest (puṇya-pāpa-tatphala-bhūtābhimata-viṣaya-saṃśleṣa-viśleṣa-smaraṇa-vismaraṇa-bhāvābhāvādi-sakalapadārthāntaryāmitayā), and [yet] untouched by the faults belonging to them (tad-gatadoṣair asaṃspṛṣṭa) — by the grace (kṛpā) of the Benefactor who abides at Tiruviṇṇakar girt with firm mansions, this truth [may be] directly perceived (pratyakṣa): that all things — the instruments [of sense] and the body and the rest, the means to every human end (sakala-puruṣārtha-sādhana-bhūta-karaṇa-kaḷebara-prabhṛti-sarva-padārtha) — are [his] creation (sṛṣṭa) — so he says.
+</details>
 </details>

@@ -364,4 +364,22 @@ See nampiLLai‘s vyAkyAnam.
 - *empirAn* – one who helps me
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+He stands within my eye; and by [my] love, when I worship, He comes even at [my very] thought — what more could I now want? — my Benefactor, who spreads Himself out as earth, and water, and fire, and the good wind, and sky. (Kaṇṇuḷḷē niṛkum) Our Lord, Sovereign of the whole universe, by His ardour (abhiveśa) has become an object of enjoyment (bhogya) to all my faculties beginning with my eyes, surpassing even my own longing. Is there anything left now for us to want? he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He abides within my eyes because of love, and comes even when one merely thinks of Him. What more do we need? Our Lord spreads as earth, water, fire, the life-giving wind, and sky.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the second verse the Āḻvār is overcome by the Lord's quality of being supremely accessible both to those who love Him without measure and to those who merely count Him as one who exists.
+
+**Vyākhyāna:** “What more could we want?”: Since things are thus, there is no deficiency left for us. “Earth, water ...”: For the sake of protecting those who seek refuge, He expands in all modes of beings, from earth and the other created elements to every effect arising from them. Alternatively, this signifies that He is the Lord of all. The description “good wind” refers to its capacity to sustain life.
+</details>
 </details>

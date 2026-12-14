@@ -287,4 +287,38 @@ See nampiLLai‘s vyAkyAnam.
 - *uLLam …* – Having placed bhagavAn in the heart in this manner as an ananyaprayOjanar (one who is exclusively focussed on bhagavAn), the heart melts, unable to stand still; dance with that melted heart, giving up 1) superiority complex which is a result pride which makes one think “Is it fit for us to show our emotions when we hear about bhagavAn?”, 2) shyness of thinking “How can we show our emotions in public?” and 3) foolishness of thinking “Should we not control our emotions in all situations and not show them in front of others?”, and praise him in a disorderly manner. AzhwAr says “this is the true goal”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The Cause who is [both] the deed and the fruit of the deed; the sacred-sapphirehued one; red-eyed Māl; the Benefactor of the gods — setting him within a singlepointed mind, your heart melting, rise up and dance, and, casting aside [both] your dignity and your shame, rave [of him], your folly gone. Commentary. (Karumamum) Praise the Lord — who is the controller (niyantṛ) of the deeds of merit and demerit (puṇya-pāpa-karma) and of their fruits; the cause of the whole  world;  of  a  divine  form  like  a  sapphire  of  unsurpassed  brilliance (niratiśayaujjvalya-nīla-ratna-sadṛśa-divya-rūpa); lotus-petal-eyed (padma-patrekṣaṇa); served by the boundless supreme sages, Śeṣa (Ādiśeṣa), Garuḍa the serpent-eater, and the rest (śeṣa-śeṣāśanādy-aparimita-parama-sūri) — with a mind having no other purpose (ananya-prayojana-manaska), endowed with supreme devotion (niratiśayabhakti), rid of the faults of egoism and the rest (nirastāhaṅkārādi-doṣa), and free of attachment to objects other than the Lord (bhagavad-vyatirikta-viṣaya-saṅga-rahita) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கருமமும்கருமபலனுமாகிய காரணன்தன்னை*
+திருமணிவண்ணனைச் செங்கண்மாலினைத்தேவபிரானை*
+ஒருமைமனத்தினுள்வைத்து உள்ளங்குழைந்தெழுந்தாடி*
+பெருமையும் நாணும்தவிர்ந்து பிதற்றுமின்பேதைமைதீர்ந்தே.
+
+**IAST-style transliteration**
+
+karumamumkarumapalaṉumākiya kāraṇaṉtaṉṉai*
+tirumaṇivaṇṇaṉaic ceṅkaṇmāliṉaittēvapirāṉai*
+orumaimaṉattiṉuḷvaittu uḷḷaṅkuḻainteḻuntāṭi*
+perumaiyum nāṇumtavirntu pitaṟṟumiṉpētaimaitīrntē.
+
+**English translation of the pāsuram**
+
+Cast off the folly of indifference! Fix in your undivided mind the cause of all, who is both action and its fruit—the gem-hued Lord, red-eyed Māl, master of the gods. Let your hearts dissolve, rise up and dance, and abandon pride and shame as you sing his praise!
+
+**English translation of the commentary — Avatārikā**
+
+Let all of you give up the great ignorance of remaining unchanged on hearing his divine qualities. Remember them, be transported with joy, cast off worldly pride and bashfulness, and praise him.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Action and the fruit of action”: he is the controller of acts of merit and sin and their fruits, and the cause of the whole universe. Through the beauty of his form and eyes he has taken me into servitude just as he took the undeluded immortals. “With undivided mind”: become persons desiring no end other than him, hold him within the heart, melt inwardly, leap up and dance.
+</details>
 </details>

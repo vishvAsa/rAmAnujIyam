@@ -290,4 +290,32 @@ See nampiLLai‘s vyAkyAnam.
 - *kIzhmaiyE* – This is very lowly/insulting. This insult would not stop at you but would also harm the reputation of your descendants.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வேதம் வல்லார்களைக் கொண்டு விண்ணோர் பெருமான் திருப் பாதம் பணிந்து, இவள் நோயிது தீர்த்துக் கொள்ளாது போய் ஏதம் பறைந்தல்ல செய்து கள்ளூடு கலாய்த்தூய், கீத முழவிட்டு நீர் அணங்காடுதல் கீழ்மையே. Verse. Instead of, through those learned in the Veda, bowing to the sacred feet of the Lord of the sky-dwellers and [so] curing this disease of hers — that you [should] go, uttering baneful, wrong [words], doing [what is] not [to be done], brawling amid liquor and scattering [it], striking up song and drum, and dance the deity-dance — this is [sheer] baseness (kīḻmai)! Commentary. (வேதம்) Instead of resorting to the Śrīvaiṣṇavas — [that is,] resorting to the Lord, taking the Śrīvaiṣṇavas as [your] mediators (puruṣakāra) — and [so] curing this disease of hers: that you should go, saying unspeakable things (avācya), doing things not to be done (akṛtya), brawling amid liquor and scattering [it], striking up song and drum, and dance the deity-dance — this is exceedingly base — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வேதம்வல்லார்களைக்கொண்டு விண்ணோர்பெருமான்திருப்
+பாதம்பணிந்து இவள்நோயிது தீர்த்துக்கொள்ளாதுபோய்
+ஏதம்பறைந்துஅல்லசெய்து கள்ளூடுகலாய்த்தூய்க்
+கீதமுழவிட்டு நீரணங்காடுதல்கீழ்மையே.
+
+**IAST transliteration**
+
+vētamvallārkaḷaikkoṇṭu viṇṇōrperumāṉtirup
+pātampaṇintu ivaḷnōyitu tīrttukkoḷḷātupōy
+ētampaṟaintuallaceytu kaḷḷūṭukalāyttūyk
+kītamuḻaviṭṭu nīraṇaṅkāṭutalkīḻmaiyē.
+
+**Verse translation:** Rather than bringing those who know the Vedas to worship the divine feet of the Lord of heaven and cure her illness, you speak offensive words, perform wrongful acts, mix and scatter liquor, beat drums, sing songs, and dance in possession. This is degradation!
+
+**Commentary — introductory note:** Instead of seeking refuge at the feet of the Supreme Lord with Śrīvaiṣṇavas as mediators (*puruṣakāra*), taking refuge in petty deities only brings disgrace upon the mothers.
+
+**Commentary — detailed explanation:** You speak things that ought never to be spoken, do things that are improper, mix and throw objectionable substances, set instruments sounding to unworthy songs, and dance under the pretext of divine possession. Such behavior exposes you to blame.
+</details>
 </details>

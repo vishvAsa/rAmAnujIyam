@@ -299,4 +299,24 @@ Does it make sense to say that bhagavAn who is sarvAdhikan (greater than all) de
 - *en mey* – my body – this shows that emperumAn is showing great interest in AzhwAr but AzhwAr is shying away from him. AzhwAr is saying – that which I reject as “*azhukkudambu*” (dirty body – thiruviruththam 1) is desired greatly by him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+He who day upon day ate the butter, His hand in it, mingling no falsehood, mingled Himself with my very body. (Vaigalum) He who stretched out His hand up to His broad,  garland-decked  shoulders  and  gulped  the never-enough butter, came with that very sacred body still smeared with butter; and He united with this body of mine — not out of some calculated purpose (kārya-buddhi), for
+
+the sake of preserving His quality of guilelessness (ānṛśaṃsya), but because He is of a nature that cannot sustain Himself except by uniting with me, he says. TRANSLATOR’S NOTE ‘Mingling no falsehood’ is the verse’s image of ārjava: the Lord’s union with the soul is utterly guileless, done from love and inner need, not from any ulterior design — the same directness with which the child Kṛṣṇa plunged His hand into the butter.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Every day He scooped up butter with both hands and ate it; likewise He, with no falsehood, mingled with my own true body.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the fifth verse, while beginning to sing the Lord's attributes, the Āḻvār speaks of how eagerly the Lord has attached Himself to him.
+
+**Vyākhyāna:** “Each day ...”: He repeatedly went about stealing butter, and through the intensity of His eagerness and childish simplicity swallowed it with both hands. “Without falsehood ...”: In just the same manner, making me His sole sustenance, He entered into union even with my body.
+</details>
 </details>

@@ -447,4 +447,40 @@ nammAzhwAr, the leader of AzhwArthirunagari ,which has gardens having abundance 
 विरपूसिन पूल तोटलु पुष्कलंगा उन्न आळ्वार्तिरुनगरिकि नायकुडैन नम्माळ्वारु, कृष्णुडि दिव्य पादालकु चेसे रहस्य सेवगा सीर् मरियु तॊडै उन्न ई वॆय्यि पासुरमुलनु पाडारु, अवि आत्म उद्धरणकि एकैक साधनमुलनि नॊक्कि चॆप्पारु. ई वॆय्यि पाशुरमुललो ई पदिगमुनु नेर्चुकॊनि ऎवरैते पठिस्तारो, वारिकि प्रापंचिक ऐश्वर्यमु मरियु आनंदंलो मुनिगि उन्नामन्न दुःखमु निर्मूलिंचबडुतुंदि. भगवत्भक्तिकि दारितीसे आत्मोद्धारणलो पाल्गॊंटारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அஃதே உய்யப் புகுமாறென்று கண்ணன் கழல்கள்மேல், கொய்பூம் பொழில்சூழ் குருகூர்ச்சடகோபன் குற்றேவல், செய்கோலத் தாயிரம் சீர்த்தொடைப் பாடல் இவை பத்தும், அஃகாமற் கற்பவர் ஆழ்துயர் போயுய்யற் பாலரே. Verse. “That alone is the way to enter salvation” — [so declaring,] upon the feet of Kaṇṇaṉ, [these are] the humble services (kuṟṟēval) of Caṭakōpaṉ of Kurukūr girt with flower-plucking groves; of the beautifully-wrought thousand of glory-strung song, those who learn these ten without letting anything slip are fit to have their deep sorrow depart and to be saved. Commentary. (அஃதே) Those who learn without fail this Tiruvāymoḻi, which the Āḻvār sang of the Lord for his own salvation (sva-ujjīvana), shall, becoming ones from whom all suffering is removed (nirasta-akhila-duḥkha), gain the great sweetness of service to the Lord (bhagavat-kaiṅkarya-mahā-rasa) — so he says. ஆழ்வார் திருவடிகளே ஶரணம்
+
+திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · FOURTH PAT TU · DECADE 2 4.2 — “Pālanāy” பாலனாய் ஏழுலகுண்டு Having longed to unite with, and to serve alongside, the Lord who is the supreme goal (parama-prāpya-bhūta), and not obtaining it, the Āḻvār, out of boundless grief (niravadhika-vyasana), speaks of his own raving through the mode of allegory (anyāpadeśa) — in the voice of the heroine's mother, who tells how her daughter pines for the sacred tuḷasī worn upon the feet of the Lord in each of his forms and deeds, and cries: “What am I to do?”
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அஃதேஉய்யப்புகுமாறென்று கண்ணன்கழல்கள்மேல்
+கொய்பூம்பொழில்சூழ் குருகூர்ச்சடகோபன்குற்றேவல்
+செய்கோலத்தாயிரம் சீர்த்தொடைப்பாடலிவைபத்தும்
+அஃகாமல்கற்பவர் ஆழ்துயர்போய்உய்யற்பாலரே.
+
+**IAST transliteration**
+
+aḥtēuyyappukumāṟeṉṟu kaṇṇaṉkaḻalkaḷmēl
+koypūmpoḻilcūḻ kurukūrccaṭakōpaṉkuṟṟēval
+ceykōlattāyiram cīrttoṭaippāṭalivaipattum
+aḥkāmalkaṟpavar āḻtuyarpōyuyyaṟpālarē.
+
+**Verse translation:** Knowing that this alone is the way to salvation, Caṭakōpaṉ of Kurukūr, surrounded by blossoming groves, composed a thousand graceful service-songs upon Kṛṣṇa’s ankleted feet. Those who learn these ten without diminution will cast off profound sorrow and become fit for liberation.
+
+**Commentary — introductory note:** Those who learn this decade will turn away from lesser human ends such as worldly and heavenly sovereignty, finding their sole delight in service to the Lord.
+
+**Commentary — detailed explanation:** “This alone is the means of salvation”: the Lord’s sacred feet alone are the way to genuine deliverance. The ten hymns in this distinguished thousand, offered at his feet, are woven together out of his auspicious qualities. “Without diminution” means without failing or falling short in learning them.
+
+*நஞ்சீயர் திருவடிகளே ஶரணம் — Nanjīyar tiruvaṭikaḷē śaraṇam: The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

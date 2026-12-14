@@ -346,4 +346,9 @@ First Explanation**
 - *kaNNanE* – Are you \[as krishNa\] not the one who gave good advice \[as part of gIthA charama SlOkam\] to the one who considered “bhakthi is not upAyam”?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என் கொள்வனுன்னை விட்டென்னும் வாசகங்கள் சொல்லியும், வன்கள்வனேன் மனத்தை வலித்துக் கண்ண நீர் கரந்து, நின்கண் நெருங்க வைத்தே எனதாவியை நீக்ககில்லேன், என்கண் மலினமறுத் தென்னைக் கூவி யருளாய் கண்ணனே. Verse. Even while uttering the words “What shall I take, forsaking you?”, I, a hardened deceiver, cannot — [try as I may] to force my heart, to hide [away] the tears — set my soul thronging close upon you [and hold it steady]. Remove the defilement in me and call me [to you] graciously, O Kaṇṇaṉ! Commentary. (என் கொள்வன்) Though I have the longing to attain you (tvat-prāptyapekṣā), yet, since by the contemplation of your qualities (tvad-guṇānusandhāna) all my faculties — mind, eye, and the rest — become slackened (śithila-manaś-cakṣur-ādisarva-karaṇa), I am not able (kṣama) to hold them steady and make them incline toward you alone (tvad-eka-pravaṇa). Therefore, you yourself, by your boundless grace (niravadhika-kṛpā), have now made me one all of whose faculties are averse to every object other than you (tvad-itara-sakala-viṣaya-vimukha-sarva-karaṇa), one whose sole sustainer is you (tvad-eka-dhāraka), one unable to bear separation from you (tvadviśleṣāsahiṣṇu). Now, removing this obstacle (pratibandhaka) too, draw me graciously to your holy feet — so he says.
+</details>
 </details>

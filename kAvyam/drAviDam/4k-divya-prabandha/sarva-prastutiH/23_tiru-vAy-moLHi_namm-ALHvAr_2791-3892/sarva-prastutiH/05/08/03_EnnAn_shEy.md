@@ -354,4 +354,9 @@ What activity shall I do \[to protect myself\]! Who \[else\] is the protector! W
 नन्नु नेनु रक्षिंचुकोवडानिकि नेनेमि चेयालि! इंकॆवरु नाकु रक्षकुडु? नीवु नन्नु एमि चेयालनुकुंटुन्नावु? ना कोरिकलु नॆरवेर्चमनि निन्नु तप्पा मरॆवरिनी प्रार्थिंचनु. दृढमैन कोटतो चुट्टुमुट्टि उन्न तिरुक्कुडंदैलो दयतो विश्रमिस्तुन्न ओ भगवानुडा! ऎन्नि रोजुलैना सरे, नेनु विमुक्तुडिनि अय्ये समयं वरकु, मी दासुडनैन नेनु नी दिव्य पादालनु पट्टुकॊनि उंडेला चूडुमु. ‘अरु’ अनगा अणु स्वरूपमुलो उन्न आत्मनि सूचिस्तुंदि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என்நான் செய்கேன்? யாரே களைகண்? என்னை யென்செய்கின்றாய்? உன்னால் அல்லால் யாவராலும் ஒன்றும் குறை வேண்டேன், கன்னார் மதிள்சூழ் குடந்தைக் கிடந்தாய்!, அடியேன் அருவாணாள், சென்னா ளெந்நாள், அந்நாளுன தாள் பிடித்தே செலக்காணே. Verse. What shall I do? Who [else] is [my] recourse (kaḷaikaṇ)? What are you [minded] to do with me? By none but you do I desire anything [of my] want [supplied]. O you who lie in Kuṭantai girt with stone-firm ramparts! The rare [remaining] days of me, your servant — whatever day [and] on whatever day [they run] — grant that on that [very] day I may pass [them] holding fast to your feet! Commentary. (என் நான் செய்கேன்) There is no [saving] act [possible] by me; save you, there is no other refuge (gati) for me. [It is] not that I look to gain your holy feet by my own effort (yatna). And [even] to gain your holy feet by any means other than your grace (kṛpā) — [that] I do not [want]. Therefore, so long as this self (ātman) exists, graciously ensure that [it] not be parted from your holy feet — so he says.
+</details>
 </details>

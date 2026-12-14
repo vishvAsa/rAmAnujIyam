@@ -120,3 +120,135 @@ title = "26 अहमर्थात्मत्वसमर्थनवाद�
 ॥इति वत्सकुलजलधिकौस्तुभ नृसिंह गुरुसुतेन सिंहदेवेन कृतायां शतदूषणीटीकायां षड्विंशः समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 26 — Establishment That the Referent of “I” Is the Self**
+
+**Translation**
+
+> अहंत्वेदंत्वाभ्यां स्वपरविदितांश्चेतनगणानहङ्कारादीनप्यचिदुपधिभेदाननहमः । अहन्ता यस्यैका कबलयति वैशिष्ट्यविभवान्ममास्मिन्विश्राम्यत्वहमिति मतिर्विश्ववपुषि ॥
+>
+> The many conscious selves are known as “I” to themselves and “this” to others, while ego-principle and other insentient adjuncts are not the “I.” May my sense of “I” find its rest in Him whose supreme “I”-nature, through the fullness of His lordship and qualifications, embraces the entire universe as His body. [The compact verse is translated contextually.]
+
+The opponent argues: “The referent of the ‘I’-notion (*ahamartha*) is not the self, because it does not continue in deep sleep and liberation. If it continued in liberation, ignorance and other defects would persist. Hence consciousness alone is the self. The sense ‘I,’ although applied to what is not an external object, is an unqualified illusion concerning consciousness. Agency and the like are illusions conditioned by adjuncts, like the appearance of redness in a crystal.”
+
+We reply first concerning deep sleep. If the “I”-referent does not persist through sleep, recollection and recognition after awakening become unintelligible. One “I” cannot simply remember what was experienced by another “I,” for this would make the restrictions of personal memory disappear. It may be said that if the “I” persists during sleep, it must then be manifest. But no universal rule says that whatever exists must be apprehended at every moment. If evidence for its persistence is demanded, the recognition by the same “I” before and after sleep establishes a continuing subject through the intermediate period, just as the recollection “I slept” establishes one's relation to a time during which active waking cognition was absent. Without that enduring “I,” there would also be no locus in which the impressions underlying subsequent recognition could persist.
+
+Could bare consciousness or ignorance, rather than the knowing self, preserve these impressions? Neither has independently been established as the persistent bearer required. Knowledge and ignorance without a knower would be no better fitted to bear impressions than a pot. Pure consciousness, defined as utterly unchangeable and without attributes, cannot serve as the bearer of differing mental traces; ignorance, if it bears the traces and explains recollection, is assigned the functional role of a knower. Another person's impressions do not ordinarily produce my memories. Appealing to a causal series where one condition produces another would revive the difficulties of the Buddhist doctrine of momentariness. Calling the successive states fictitiously identical does not improve the account, for the true identity of the remembering subject has still not been supplied.
+
+What evidence, indeed, establishes the opponent's consciousness or ignorance during dreamless sleep? The familiar recollection upon awakening:
+
+> सुखमहमस्वाप्सम् ।
+>
+> “I slept happily.”
+
+This presents the very “I” qualified by the previous sleep and happiness. If the opponent says that the present “I” merely serves to indicate an earlier experience of happiness and ignorance, we ask why the present knowledge of happiness and the present recollection of the time cannot equally indicate the same earlier “I.” If an earlier consciousness is postulated from the recollection, the earlier knower can be postulated by the same means. If the recollection “I knew nothing during that time” is opposed to awareness of the “I,” it equally opposes any alleged manifest cognition of happiness or ignorance during that period, unless one distinguishes conscious disclosure of an external object from the self's own continued existence.
+
+Further, what exactly is negated in “I did not know myself”? The existence of the “I,” the cognition of the “I,” or cognition altogether? It cannot be the first: nobody remembers “During that time I did not exist.” Rather one remembers that, though existing, one lacked some mode of apprehension. If it negates knowing one's own cognition, the opponent also loses the remembered consciousness that he claims was present. If only outward object-cognition is denied, the same restriction can be adopted for our account of the continuing “I.” The appeal to scripture concerning sleep does not change this. One Upaniṣadic statement says:
+
+> नाह खल्वयमेवं संप्रत्यात्मानं जानात्ययमहमस्मीति नो एवेमानि भूतानि विनाशमेवापीतो भवति ।
+>
+> “At that time he does not know himself in the form ‘I am this,’ nor does he know these beings; he has entered as though into destruction.” [Chāndogya Upaniṣad 8.11.2; contextual rendering of the source's quotation.]
+
+But another scripture similarly says:
+
+> प्राज्ञेनात्मा संपरिष्वक्तो न बाह्यं किंचन वेद नान्तरम् ।
+>
+> “Embraced by the conscious Self, he knows nothing external and nothing internal.” [Bṛhadāraṇyaka Upaniṣad; reference as in the source.]
+
+If the first passage were taken to deny even the continuing subject, the second would equally deny the opponent's alleged manifest witnessing of ignorance and pleasure. The statements are properly applied to the absence of the waking subject's differentiated knowledge of objects. As with recalling that an elephant was absent in the morning, the absence of some cognition can be established later without requiring an actually displayed, separate cognition of its absence during sleep. If a continuing locus must be admitted, the recollection “I did not know” naturally points to the “I” as the bearer of that lack. “It was I who was asleep, yet I did not exist during sleep” is self-contradictory. Thus the referent of “I” cannot be denied in sleep.
+
+Its continuation in liberation has already been demonstrated through revelation. To say that persistence of the “I” implies persistence of ignorance is mistaken. By the same argument persistence of consciousness itself would imply persistence of ignorance. Correct apprehension of one's true nature does not produce ignorance; it dispels it. If the “I” were wholly annihilated at liberation, scripture would have no eligible aspirant. No rational person undertakes a deliberate discipline whose promised benefit is simply his own destruction. If the opponent says that the ego mistakenly supposes itself identical with consciousness and so seeks liberation, then, if it correctly understood the proposal, it would understand that the “I” is to be eliminated. That would make liberation resemble the decapitation of someone desiring a crown, not attainment of a human goal.
+
+Even if one argues that the ego is so afflicted by the three kinds of suffering that it would willingly accept its extinction, this makes knowledge of Brahman, which scripture praises as conquering death, itself a direct cause of death. Revelation teaches:
+
+> तमेवं विद्वानमृत इह भवति ।
+>
+> “Knowing Him thus, one becomes immortal here.” [Puruṣasūkta]
+
+> तमेव विदित्वाऽतिमृत्युमेति ।
+>
+> “Knowing Him alone, one passes beyond death.” [Śvetāśvatara Upaniṣad 3.8]
+
+> ब्रह्मैव भवति ।
+>
+> “He becomes Brahman.” [Muṇḍaka Upaniṣad 3.2.3]
+
+> सर्वं ह पश्यः पश्यति ।
+>
+> “The seer indeed sees everything.” [Chāndogya Upaniṣad 7.26.2; the source has a slightly damaged wording.]
+
+A liberation that abolishes the beneficiary cannot coherently reconcile these promises of knowledge, immortality, and vision. Nor can featureless knowledge itself become the aspirant, since, without genuine knowership or the ability to reflect and desire, it cannot hear, inquire, or pursue a means to liberation. Being eternally liberated already, it lacks any reason to undertake such practices. To say that ignorance makes it imagine itself a sufferer invokes the superimposition arguments already rejected. And a knowing “I” is not likely to pursue its own annihilation out of compassion for an utterly separate consciousness.
+
+There is another problem. If the referent of “I” is not the self, why is identifying oneself with the body called a **body–self confusion**? On the opponent's account the familiar mistake “I am this body” would be a confusion between body and ego, not body and self. To rescue the ordinary description by alleging a further identification between ego and consciousness, the opponent would first have to establish that other confusion. But the consciousness he posits as pure, while the “I” is experienced as knower and agent, does not supply that alleged identity. Then the entire critique of bodily self-identification would become irrelevant to the supposedly true self. Materialists are refuted for treating the corporeal, insentient body as the subject denoted by “I,” not for thinking that the body is pure, objectless consciousness.
+
+Moreover the difference between the inward self and outward objects is first apparent precisely through the contrast between “I” and “this.” Even the opponent's commentary contrasts the domains of the “you”-notion and “I”-notion. The opponent says that the referent of “I” contains two aspects: a witnessing consciousness that is inward, and an external ego-form that is illuminated by consciousness, as shell and imagined silver form distinguishable elements of an error. But this is imagined rather than observed. If a distinct inward component can be inserted into every experience of “I,” why may one not similarly insert an inward component into every experience of “this,” and thereby call pots and bodies selves? An observer may designate another person as “this person” while that person says “I,” but this is the same real person apprehended in distinct relations, not a division of the person's essence into one real and one illusory part. The use of “this” in expressions such as “This is I” can characterize the person in a specified manner without making the sense of self foreign to that person. Relational terms like father and son also designate real persons without making them unreal; the self has other established characteristics, such as being a conscious existent, quite apart from its relations.
+
+A further objection relies on the word *ahaṃkāra*. Since the “I”-referent is associated with the ego-maker, and the Gītā includes the ego-principle among the constituents of the field:
+
+> महाभूतान्यहंकारो बुद्धिरव्यक्तमेव च ।
+>
+> “The great elements, ego-principle, intellect, and the unmanifest ...” [Bhagavadgītā 13; numbering as in source.]
+
+it is said that the “I” is an insentient thing, not the self. Moreover scripture enjoins becoming “without ego.” This confuses several meanings of a word. If the identity of the word *buddhi* proved identity of every intelligence with the material principle *buddhi*, even the opponent's beloved consciousness would have to be classed as an insentient field-component. But *buddhi* may name a material organ functioning as the instrument of determination; similarly *ahaṃkāra* can designate the insentient principle implicated in the misidentification “I am this body,” as distinct from the real self referred to by “I.” The grammatical sense of producing a false identification explains the word's usage.
+
+The scriptural instruction to be *nirahaṃkāra*—without egoism—rejects pride and arrogant self-appropriation, which lead one to despise others. It does not command the annihilation of the conscious self or even the mere occurrence of the “I”-notion. Indeed someone attempting to abandon the thought “I” would still have to mean “I abandon it.” Nor would the loss of ordinary conscious activity in sleep or fainting count as an act of voluntarily relinquishing the self. Other scriptural passages positively employ the form of “I”:
+
+> अथातोऽहंकारदेशः ।
+>
+> “Now, therefore, the teaching concerning the ‘I.’” [Chāndogya Upaniṣad; source reference]
+
+> अहमेवाधस्तादहमुपरिष्टात् ।
+>
+> “I indeed am below; I am above.” [Chāndogya Upaniṣad 7.25.1]
+
+> त्वं वा अहमस्मि भगवो देवते अहं वै त्वमसि भगवो देवते तद्योऽहं सोऽसौ योऽसौ सोऽहम् ।
+>
+> “You indeed are I, O venerable Deity, and I indeed am You, O venerable Deity. Thus, what is I is He, and what is He is I.” [Quoted in the source with an attribution to a Jābāla text; the statement is interpreted through its proper qualifying relationship, not as abolition of every distinction.]
+
+The unretracted coordination of words denoting self and Supreme Self in the teaching “Thou art That” must likewise be interpreted without suppressing the true personal subject. It is thus established that the referent of the “I”-notion, possessing real and non-superimposed knowership, **is the self**.
+
+Thus concludes the twenty-sixth debate.
+
+**Explanation of Vāda 26**
+
+Here the issue moves from knowledge as an attribute to **the identity of the person who says “I.”** The Advaita opponent argues that the empirical ego disappears in dreamless sleep and must disappear in liberation, so it cannot be the true self. Deśika distinguishes the **enduring self** from the changing activity of egoistic identification. After sleep, one says “I slept,” not “someone else slept.” That continuity presupposes a persisting knower and bearer of memory. Further, liberation must benefit the person who undertakes the quest: the scriptures describe it as immortality and freedom from death, not the absolute destruction of the aspirant. Finally, the same Sanskrit word *ahaṃkāra* is used for the material ego-principle, the conceited habit of self-importance, and acts of false identification; none of those usages proves that the legitimate “I” is an insentient or disposable fiction. **Selfhood is real; pride and mistaking the body for the self are errors.** The chapter thereby protects personal continuity and a meaningful notion of liberation.
+
+**Supplementary source collation: the abiding “I” and the genuinely knowing self**
+
+The opponent begins by arguing that the referent of **“I”** (*ahamartha*) cannot be the true self: the “I” supposedly fails to persist in deep sleep and liberation, whereas consciousness alone endures. The sense of “I” is therefore described as a superimposition on consciousness, and agency is treated as an additional superimposition. Deśika's first reply is an argument from **recognition across sleep**. If the individual who existed before sleep did not continue during sleep, the individual waking afterward could not truthfully recollect, “I slept.” One individual's experience does not become a different individual's memory. The fact that the sleeping “I” does not then appear in an explicit reflective judgment is not proof that the underlying self has ceased to exist. Continuity is known from recollection before and after, just as we recognize an intervening period of time without directly apprehending every moment of it.
+
+He adds that the opponent cannot replace this abiding subject by a bare awareness or an indescribable ignorance as the seat of the memory traces without establishing that either proposed seat persists through sleep in the required way. Moreover, if liberation must destroy the very subject that seeks it, the means to liberation would effect the seeker’s annihilation, not the fulfilment of the seeker's aspiration. Deśika compares this to someone who desires a kingdom being offered decapitation as its reward. The promise of knowing Brahman as a means to overcome death would become paradoxically a prescription for the knower's extinction.
+
+> तमेवं विद्वानमृत इह भवति
+
+“Knowing Him thus, one becomes immortal here.”
+
+> तमेव विदित्वाऽतिमृत्युमेति
+
+“Knowing Him alone, one passes beyond death.”
+
+> ब्रह्मैव भवति
+
+“One becomes Brahman.”
+
+He reads these promises as incompatible with the destruction of the knowing subject. Nor can a wholly actionless, desireless consciousness, regarded as eternally free in itself, be the agent qualified to undertake hearing, reflection, and disciplines for liberation: it would have neither a wish to be free nor capacity for inquiry. To say that a falsely imagined individual undertakes the practice for the benefit of a separate, unaffected consciousness raises the question of why one entity should seek its own injury for another's sake.
+
+Deśika then presses the language of **body–self confusion**. If the “I”-referent were not the self at all, mistaking the body for “I” should be described as mistaking the body for an ego-construct—not as mistaking the body for the self. The everyday distinction between *asmad* (“I/we,” first-person) and *yuṣmad* (“you,” addressed or other) already marks the inwardly present subject. Efforts to divide a cognition of “I” into one real self-revealing component and another merely imagined egological component demand independent evidence; simply assigning them two names does not establish such components.
+
+The final objection identifies the *ahaṃkāra* mentioned among the constituents of the *kṣetra* (field) in the *Bhagavadgītā* and invokes injunctions to become “without ego.” Deśika replies that these usages must be **distinguished**: *ahaṃkāra* can designate an internal instrument or the possessive pride that claims superiority, while the mere apprehension “I” identifies the subject and is not, for that reason, a defect to be annihilated. The latter survives even an attempt to renounce one's pride. He cites scriptural passages in which first-person discourse itself describes the highest realization:
+
+> अहमेवाधस्तादहमुपरिष्टात्
+
+“I alone am below; I am above.”
+
+The conclusion, therefore, is not that one must cling to pride, bodily identity, or possessiveness. It is that **a real, enduring self is correctly referred to by “I” and genuinely knows**, while pride and bodily confusion are removable adjuncts or errors. The source's closing formula states that the *ahamartha*, endowed with non-superimposed knowership, is itself the self.
+
+---
+
+---
+</details>
+
+</details>

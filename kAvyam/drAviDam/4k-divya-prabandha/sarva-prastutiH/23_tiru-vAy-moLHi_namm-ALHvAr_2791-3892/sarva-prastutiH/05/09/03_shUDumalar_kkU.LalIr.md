@@ -259,4 +259,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kazhal kANdum kol nichchalumE* – If he is eternally residing here, we too can attain the same result \[right here in thiruvallavAzh\] which is attained in paramapadham where he is eternally residing. There too, the result is explained as in vishNu sUktham “*sadhA paSyanthi*” (always seeing him).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சூடும் மலர்க்குழலீர்! துயராட்டியேனை மெலிய, பாடு நல் வேதவொலி பரவைத்திரை போல் முழங்க, மாடுயர்ந் தோமப்புகை கமழும் தண் திருவல்லவாழ் நீடுறைகின்ற பிரான் கழல் காண்டுங்கொல் நிச்சலுமே? Verse. O [you] of flower[-decked] tresses [worn as] adornment! As I — the woman driven by sorrow — waste away, [while] the good, chanted Veda-sound resounds like the waves of the sea, and the homa-smoke rising high on [every] side wafts [its fragrance] — when [shall it be] that we behold, day by day, the feet of the Benefactor who dwells long in cool Tiruvallavāḻ? Commentary. (சூடுமலர்) Your [very] presence (sannidhi) — decked [as you are, feigning] composure (tarippu), [saying] “if we suffer, she will suffer the more” — [even this] torments me. So that I, [already] suffering of old, waste away — [while] the Sāma- Veda strains (sāma-veda-dhvani) that are chanted resound like waves upon the sea, and the homa-smoke rising high in the sacrifices (yāga) on [every] side gives forth its fragrance — when [shall it be] that we are able to behold the feet of the great Benefactor, who abides ever (nitya) in supremely enjoyable (niratiśaya-bhogya) Tiruvallavāḻ, so that even those who come latest [of all] may experience [them]? — so she says.
+</details>
 </details>

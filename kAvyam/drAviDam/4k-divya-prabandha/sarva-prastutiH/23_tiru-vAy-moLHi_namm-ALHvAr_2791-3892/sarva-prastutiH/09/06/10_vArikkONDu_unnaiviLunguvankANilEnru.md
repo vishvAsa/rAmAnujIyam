@@ -238,4 +238,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kadiyanE* – He will be quick to enjoy. When both try to enjoy each other, he will not leave any opportunity for the other person.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வாரிக் கொண்டு உன்னை விழுங்குவன் காணிலென்று ஆர்வுற்ற வென்னை யொழிய என்னில் முன்னம் பாரித்துத் தான் என்னை முற்றப் பருகினான் காரொக்கும் காட்கரையப்பன் கடியனே. Verse. While I, having grown eager [thinking], "If I but see you, I will scoop you up and swallow you!" — before I [could], he first made ready and drank me up wholly. The cloud-resembling Father of Kāṭkarai is a fierce one (kaḍiyaṉ)! Commentary. (வாரிக் கொண்டு) "Why do you keep giving yourself to be enjoyed (bhoga) by him, rather than yourself enjoying him?" [If it be asked:] While I was longing (manoratha), "If I see you, I will scoop you up and swallow you!", he — before [I could], so that I could not enjoy him — first made ready and enjoyed (bhoga) me to my ending. Just as a water-laden (salila-garbha) cloud (megha) rains down to its [own] full measure, heedless of the extent of the crop (sasya) that is to grow by it, must he, heedless of my littleness, act toward me thus, beyond all measure (atimātra)? — so he says.
+</details>
 </details>

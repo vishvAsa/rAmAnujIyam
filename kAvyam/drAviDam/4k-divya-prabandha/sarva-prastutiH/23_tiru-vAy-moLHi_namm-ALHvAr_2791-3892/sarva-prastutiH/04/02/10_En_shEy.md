@@ -287,4 +287,32 @@ See nampiLLai‘s vyAkyAnam.
 - *men mulai* – Due to the separation from her beloved, she is decorating her breast with golden ornaments \[to be seen by him\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என்செய்கேன் என்னுடைப் பேதை யென் கோமளம், என்சொல்லும் என்வசமு மல்லள் நங்கைமீர், மின்செய்பூண் மார்பினன் கண்ணன் கழல்துழாய், பொன்செய்பூண் மென்முலைக் கென்று மெலியுமே. Verse. What am I to do? My simple one, my tender [darling] — she is neither in [command of] her words nor in my keeping, O ladies. “The tuḷasī on the feet of Kaṇṇaṉ, he of the lightning-wrought jewelled breast — [give it] for my soft breasts [decked] with gold-wrought ornaments!” — [saying] this, she wastes away. Commentary. (என் செய்கேன்) My daughter — devoid of all discernment (vivekarahitā) and unable to bear the anguish of separation (viraha-vyasanāsahiṣṇu) — is neither in [command of] her words nor in my keeping. O ladies! For the sacred tuḷasī on the feet of the Lord of bounteous Dvārakā — whose breast-region is adorned with divine ornaments of unsurpassed brilliance, the pearl-necklace and the rest (niratiśayaujjvalyamauktika-hārādi-divya-bhūṣaṇa-bhūṣita-vakṣaḥsthala) — for her own soft breasts, adorned with auspicious ornaments [worn] for the sake of union with him (tatsaṃśleṣārtha), she wastes away. What am I to do? — thus she raves.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+என்செய்கேன் என்னுடைப்பேதை என்கோமளம்
+என்சொல்லும் என்வசமுமல்லள் நங்கைமீர்
+மின்செய்பூண்மார்பினன் கண்ணன்கழல்துழாய்
+பொன்செய்பூண்மென்முலைக்கென்று மெலியுமே.
+
+**IAST transliteration**
+
+eṉceykēṉ eṉṉuṭaippētai eṉkōmaḷam
+eṉcollum eṉvacamumallaḷ naṅkaimīr
+miṉceypūṇmārpiṉaṉ kaṇṇaṉkaḻaltuḻāy
+poṉceypūṇmeṉmulaikkeṉṟu meliyumē.
+
+**Verse translation:** “What shall I do? My child, my tender girl, cannot be governed by my words or my will, O ladies! For the tulasī of Kṛṣṇa's feet, he whose jeweled ornaments flash upon his chest, she grows ever thinner, her soft breasts wearing golden adornments.”
+
+**Commentary — introductory note:** Others say, “Is your daughter not subject to you? Advise her for her good.” The mother replies that the girl disregards her words and suffers ever more severely from longing for the Lord.
+
+**Commentary — detailed explanation:** “What shall I do?”: my daughter lacks the discernment needed to receive beneficial instruction and the strength to endure suffering. She was never, from the outset, someone who would follow my commands. She begins to say that she wants the tulasī at the feet of Kṛṣṇa, whose chest carries sparkling ornaments such as the Kaustubha jewel, to adorn her breasts now withered and discolored through separation; but she cannot finish saying it and wastes away. How can I help her? Alternatively, “golden ornament” may mean an ornament literally made of gold.
+</details>
 </details>

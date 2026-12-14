@@ -292,4 +292,38 @@ Though emperumAn has beauty and auspicious qualities, is there not a right time 
 - *unnai* … – Your beauty and qualities does not let me leave you; you cannot avoid by saying “the time is not right”. This being the case, tell me, when will I see you? As promised for bharathAzhwAn and arrived after 14 years as said in SrI rAmAyaNam yudhdha kANdam 127.1 “*pUrNE chathurdhaSE varshE panchamyAm…*” (after completing 14 full years SrI rAma, elder brother of SrI lakshmaNa arrived at bharadhwAja maharishi’s ASramam on a panchami day and worshipped the maharishi) – tell me that “You will see me on this particular day”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. O [very] Beauty! O collyrium-blue sapphire that has lotus-eyes! O [gracious] Character (sīlam) that stands rending my soul! O Time [itself, encompassing all that passes and all that is yet to pass]! — on what day shall I behold and take you [as mine]? Commentary. (Kōlamē) When [the Āḻvār] said, “O [very] Beauty! O collyrium-blue [sapphire] that has lotus-eyes! O you who, being thus, without regard to my lowliness (nikarṣa), bewilder me by [your] boundless gracious accessibility (niravadhika-sauśīlya) — [you] who took my heart to be your spacious city and dwelt [there]! On what day shall I behold you?” — the Lord graciously replied that beholding would be possible only when the time appointed for beholding should come. [Whereupon the Āḻvār answers:] “But is not that time at your own disposal? That being so, if you were to say, ‘We shall make this very time the time appointed for beholding,’ is it beyond your power to do it?” — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கோலமே! தாமரைக்கண்ணது ஓரஞ்சன
+நீலமே!* நின்றுஎனதாவியை ஈர்கின்ற
+சீலமே!* சென்றுசெல்லாதன முன்னிலாம்
+காலமே!* உன்னை எந்நாள்கண்டுகொள்வனே?
+
+**IAST-style transliteration**
+
+kōlamē! tāmaraikkaṇṇatu ōrañcaṉa
+nīlamē!* niṉṟueṉatāviyai īrkiṉṟa
+cīlamē!* ceṉṟucellātaṉa muṉṉilām
+kālamē!* uṉṉai ennāḷkaṇṭukoḷvaṉē?
+
+**English translation of the pāsuram**
+
+O very form of beauty! O lotus-eyed, deep collyrium-blue One! O gracious character that draws my life away! O time itself, encompassing all that has gone, is present, and has yet to come! On what day shall I see you?
+
+**English translation of the commentary — Avatārikā**
+
+If someone says the right time must come before the Lord grants what is desired, time itself is under his control. Must I then lose him entirely?
+
+**English translation of the commentary — Vyākhyāna**
+
+“Form of beauty”: you are as though beauty itself had assumed a body. “Lotus eyes and dark hue”: you have lovely eyes and a striking, refreshing blue form that looks as though blue itself had taken shape. “The nature that draws my life”: you possess gracious conduct that binds me so powerfully I cannot forget you, though you might absent yourself for a long time. This is the *śīla*, gracious accessibility, spoken of in “Ceyya tāmarai kaṇṇan” (3.6). “Time, past, future and present”: the entire threefold course of time operates according to your will.
+</details>
 </details>

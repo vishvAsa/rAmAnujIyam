@@ -301,4 +301,32 @@ emperumAn asks “So, what shall I do for you?”,
 - *adiyEnai maRukkElE* – Can you enjoy even those who are exclusively engaged in service for you, in your leelAs (sports)?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வாங்குநீர் மலருலகில் நிற்பனவும் திரிவனவும், ஆங்குயிர்கள் பிறப்பிறப்புப் பிணிமூப்பால் தகர்ப்புண்ணும், ஈங்கிதன் மேல் வெந்நரகம் இவையென்ன உலகியற்கை? வாங்கெனை நீ மணிவண்ணா! அடியேனை மறுக்கேலே. Verse. In the flowering world [girt by] the drawing[-tide] waters, the standing [plants] and the moving [creatures] — there the souls (uyir) are crushed by birth and death, disease and old age; and here, on top of this, the fierce hell — what [kind of] worldly ways are these? Draw me [out], O jewel-hued! Torment not me, your servant! Commentary. (வாங்கும்) Instead of the suffering of separation from you (tvad-viśleṣaduḥkha) [merely], from this world where these souls (ātman) dwell — [souls] afflicted with the sufferings of birth, old age, death, mental and bodily disease, and the rest (janma-jarā-maraṇa-adhi-vyādhy-ādi-duḥkha) — do not make me, your servant, [continue to] be tormented; quickly, draw me [out] — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வாங்குநீர்மலருலகில் நிற்பனவும்திரிவனவும்
+ஆங்குயிர்கள்பிறப்பிறப்புப் பிணிமூப்பால்தகர்ப்புண்ணும்
+ஈங்கிதன்மேல்வெந்நரகம் இவையென்னவுலகியற்கை?
+வாங்கெனைநீமணிவண்ணா! அடியேனைமறுக்கேலே.
+
+**IAST transliteration**
+
+vāṅkunīrmalarulakil niṟpaṉavumtirivaṉavum
+āṅkuyirkaḷpiṟappiṟappup piṇimūppāltakarppuṇṇum
+īṅkitaṉmēlvennarakam ivaiyeṉṉavulakiyaṟkai?
+vāṅkeṉainīmaṇivaṇṇā! aṭiyēṉaimaṟukkēlē.
+
+**Verse translation:** In this world blossoming amidst waters, both immobile and moving lives are crushed by birth, death, disease, and old age; beyond that lie the terrible hells. What is this way of the world? O jewel-colored Lord, take me! Do not reject your servant!
+
+**Commentary — introductory note:** Do not leave me in this world of souls afflicted by birth, aging, and other sufferings, nor make me dwell on its condition. Take me away.
+
+**Commentary — detailed explanation:** The world was born from waters into which all their products are withdrawn at dissolution. All conscious beings embodied in immobile and mobile forms are oppressed by old age, death, and the rest. When their bodies are lost in this world, terrible hellish states await some of them. What kind of worldly way is this? Draw me to your sacred feet so that I may enjoy your praiseworthy beauty. “The world flowering from enclosing waters” may alternatively describe the globe with bent or surrounding water and flowers on its surface; the phrase may also be construed with the following “draw me in.”
+</details>
 </details>

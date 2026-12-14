@@ -405,4 +405,38 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திருவடியை நாரணனைக் கேசவனைப் பரஞ்சுடரை, திருவடி சேர்வது கருதிச் செழுங்குருகூர்ச் சடகோபன், திருவடி மேலுரைத்த தமிழ் ஆயிரத்து ளிப்பத்தும், திருவடியே அடைவிக்கும் திருவடி சேர்ந்தொன்றுமினே. Verse. Tiruvaḍi [the Lord, Śrī's consort]; Nārāyaṇa; Keśava; the Supreme Radiance — thinking to reach [his] holy feet, of the Tamil [songs] that Caṭakōpaṉ of rich Kurukūr uttered upon [his] holy feet, of the thousand, these ten too — the holy feet [themselves] shall bring [reciters] to [his] holy feet: [so] reach [them] and be joined [to them]! Commentary. (திருவடியை) This Tiruvāymoḻi — which extolled the Lord out of the excess of the love born of beholding him (prīty-atiśaya) — will itself bring those able [to recite] it to the Lord's holy feet. Go and join his holy feet, [merging into them] like a divine line (divya-rekhā) — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · FOURTH PAT TU · DECADE 10 4.10 — “Oṉṟuṉ tēvum” ஒன்றும் தேவும் உலகும் உயிரும் Since the Lord did not grant his prayer to perish, and living among the worldly is now unavoidable, the Āḻvār resolves to dwell with them by making them Vaiṣṇavas. Establishing Nārāyaṇa's supreme lordship (sarveśvaratva) — that He alone is the cause and inner Self of every deity, Brahmā, Rudra, and Indra; the support of all; knowable through the whole Veda; and utterly accessible — he turns to those inclined toward other deities (devatāntara) and exhorts them, verse by verse, to forsake all lesser gods and resort to the primal Benefactor enshrined at Tirukkurukūr.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+திருவடியைநாரணனைக் கேசவனைப்பரஞ்சுடரைத்
+திருவடிசேர்வதுகருதிச் செழுங்குருகூர்ச்சடகோபன்
+திருவடிமேலுரைத்ததமிழ் ஆயிரத்துளிப்பத்தும்
+திருவடியேயடைவிக்கும் திருவடிசேர்ந்தொன்றுமினே.
+
+**IAST transliteration**
+
+tiruvaṭiyaināraṇaṉaik kēcavaṉaipparañcuṭarait
+tiruvaṭicērvatukarutic ceḻuṅkurukūrccaṭakōpaṉ
+tiruvaṭimēluraittatamiḻ āyirattuḷippattum
+tiruvaṭiyēyaṭaivikkum tiruvaṭicērntoṉṟumiṉē.
+
+**Verse translation:** To attain the sacred feet of Nārāyaṇa, Keśava, the Supreme Radiance, Caṭakōpaṉ of flourishing Kurukūr sang these ten Tamil verses among his thousand upon those feet. These ten will themselves bring the learner to the divine feet: gather to those feet and be saved!
+
+**Commentary — concluding note:** This very decade will conduct those who learn it to the Lord's feet. Therefore learn it and approach those feet for deliverance.
+
+**Commentary — detailed explanation:** He is Lord and Master of all, full of tenderness (*vātsalya*), and in incarnation destroys the enemies of those who take refuge, including the demon Keśin. In his incarnations he possesses a brilliance even more radiant than that of his supreme station. Seeking his feet, the Āḻvār of prosperous Kurukūr sang these hymns. His city is “prosperous” because the Lord has removed his distress.
+
+*நஞ்சீயர் திருவடிகளே ஶரணம் — Nanjīyar tiruvaṭikaḷē śaraṇam: The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

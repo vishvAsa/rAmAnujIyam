@@ -144,4 +144,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction (*Avatārikā*)**
+
+**Sixth Tiruvāymoḻi — “Vaikuṇṭhā.”** Through the union described above, the Lord of Vaikuṇṭha has become exceedingly fulfilled and glad. He is anxious, wondering, “What can I give this Āḻvār? What can I do for him? He will never let Me go!” Observing with amazement the Lord's dependence upon him (*pāratantrya*), parental tenderness (*vātsalya*) and the other qualities revealed in this anxiety, the Āḻvār tells Him of his own determination never to let go, and thereby reassures and establishes Him in confidence.
+</details>
 </details>

@@ -347,4 +347,22 @@ See nampiLLai‘s vyAkyAnam.
 - *un meyn nIrmai thORRAyE* – you lost your beauty! You, who mercifully help remove darkness of the world, have lost your shine yourself.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நைவாய எம்மேபோல் நாண்மதியே நீயிந்நாள், மைவான் இருளகற்றாய் மாழாந்து தேம்புதியால், ஐவாய் அரவணை மேலாழிப் பெருமானார், மெய்வாசகம் கேட்டுன் மெய்ந்நீர்மை தோற்றாயே. Verse. O young moon, wasting away like me! This day you do not dispel the dense black darkness; you grow faint and wane. Have not you too, hearing the true word of the great Lord who holds the discus and reclines upon the five-hooded serpent, come to lose your own true brightness? Commentary. (நைவாய) O young moon! This day you do not dispel the mighty darkness; you dim and wane away. Like me, who was myself nothing but wasting, have not you too — hearing the words the Lord graciously spoke, “O simple one, I shall never part from you,” and “This is my vow” (एतद्व्रतं मम), and “Do not grieve” (मा शुचः), and trusting that word, thinking “He who lives in intimacy with the divine beings beginning with Tiruvaṉantāḻvāṉ (Ādiśeṣa) speaks nothing but truth” — been caught fast by it? — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O moon once full! Like us who waste away, today you cannot dispel the black darkness from the sky, but droop and diminish. Have you heard the solemn words of the Lord of the discus reclining on the five-mouthed serpent and lost your own true beauty?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Addressing the moon, diminished to a mere fraction of its former phases, she asks whether it has trusted a word of the Lord that has proved untrue, and thereby suffered as she has.
+
+**Vyākhyāna:** O moon formerly full, you are now reduced, like us wasting through the misery of separation. You cannot remove from the heavens the darkness black as collyrium; your radiance is dimmed and you shrink. “Black celestial darkness” may also mean exceedingly dense darkness. “He who reclines on the five-mouthed serpent”: The Lord keeps company with divine Ananta, who possesses five mouths with which to speak many things, and with the divine discus that helped make daytime appear as night during the killing of Jayadratha. He is so great that even these attendants come to utter words that appear false on His behalf. You considered His lofty assertion “This is My vow” (एतद् व्रतं मम; *etad vrataṃ mama*) to be true, and thus lost the lovely brightness of your body. The charge of falsehood belongs to the grief-stricken heroine's speech, not a doctrinal denial of the Lord's truthfulness.
+</details>
 </details>

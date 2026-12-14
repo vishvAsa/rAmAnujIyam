@@ -369,4 +369,24 @@ The reason for his enjoying attitude is highlighted:
 - *ennudaich chUzhaluLAnE* – emperumAn who is inseparable from periya pirAttiyAr as explained in thiruvAimozhi 6.10.10 “*agalagillEn iRaiyum*” (I will not leave emperumAn even for a moment – thAyAr’s words), approached me as if it is a great benefit for him to be in my vicinity. As explained in srI rAmAyaNam kishkinthA kANdam 4.21 “*yasya prasAdhE sathatham prasIdhEyurimA: prajA: \| sa rAmO vAnarEndhrasya prasAdhamabhikAnkshathE \|\|*” (That srI rAma whose blessings which keep the residents of ayOdhyA with pure-heart, was looking for sugrIva’s blessings out of his pure-heart) and srI rAmAyaNam kishkinthA kANdam 4.18 “… *lOkanAtha: purA bhUthvA sugrIvam nAthamichchthi*” (though he is the ancient master of all of universe, he desires to have sugrIva as his master), such great emperumAn would not want to let go of me and constantly stays in my vicinity.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+These, and those, and these-between; these ones, and those, and those-between; all things and all beings — becoming them within
+
+Himself, and making them, He guards them; the sole First among them, my Master, Kṛṣṇa the Benefactor, my nectar, the savoury One, the Bridegroom of Śrī — He is here, within my precincts. (Ivaiyum avaiyum) Thus he says our Lord has united with me. He whose sport (līlā) is the arising, flourishing, and dissolution of the entire universe, all wrought by His own resolve (saṅkalpa), and who is the Self (ātman) of the whole universe, came and entered into my precincts, to win me over, out of His ardent longing (abhiveśa) to unite with me, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+These and those, nearby and far away, these persons and those persons—every thing and every being—He holds within Himself, creates, and protects. The unique first cause within all, our Master Kṛṣṇa, my sweet nectar, is the Consort of Śrī and stands close beside me, surrounding me.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the first verse he rejoices that Kṛṣṇa, who causes the world's creation and other processes and supports all as their indwelling Self, who is Consort of Śrī, supreme enjoyer, the Āḻvār's delight and Master, now dwells all around him to grant him the relish of union.
+
+**Vyākhyāna:** “These and those” comprises all sentient and insentient things. “Holding within Himself, creating and protecting”: He withdraws them at dissolution, creates them again through His mercy, and also protects them.
+</details>
 </details>

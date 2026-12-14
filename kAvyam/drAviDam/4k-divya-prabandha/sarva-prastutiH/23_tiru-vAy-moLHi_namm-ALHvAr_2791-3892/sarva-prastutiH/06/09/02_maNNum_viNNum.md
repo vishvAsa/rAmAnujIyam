@@ -262,4 +262,9 @@ See nampiLLai‘s vyAkyAnam.
 - *gyAlaththUdE nadavAyE* – Should you walk in front of mahAbali who manifested his magnanimity instead of enjoying your beautiful walk? Could you not walk in front of me who sustains only by your internal and external beauty of your walk?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மண்ணும் விண்ணும் மகிழக் குறளாய் வலங்காட்டி மண்ணும் விண்ணுங்கொண்ட மாய அம்மானே! நண்ணி யுனை நான் கண்டுகந்து கூத்தாட நண்ணியொரு நாள் ஞாலத்தூடே நடவாயே. Verse. So that earth and heaven rejoice, becoming the Dwarf, showing [your] might (valam), you took earth and heaven — O wondrous Lord (māya ammāṉ)! So that I, drawing near, beholding you, delighting, may dance [in joy] — draw near, one day, and walk through the world! Commentary. (மண்ணும்) Was it not that both the souls within this cosmic-egg and the divine persons in the Sacred Land might be gladdened (prīta) — [that] you, having come and been born as Śrī Vāmana, vanquished (jaya) Mahābali by the strength (bala) that is your boundless beauty (niravadhika-saundarya), and took the worlds? Therefore, for their salvation (ujjīvanārtha), so that I, touching you with my limbs (gātra) wasted by the fire of grief (śokāgni-karśita), and beholding your beauty and your gait with [my] eye, and delighting, may dance [in joy] through that excess of love (prīty-atiśaya) — come, one day, and walk through the world — so he says.
+</details>
 </details>

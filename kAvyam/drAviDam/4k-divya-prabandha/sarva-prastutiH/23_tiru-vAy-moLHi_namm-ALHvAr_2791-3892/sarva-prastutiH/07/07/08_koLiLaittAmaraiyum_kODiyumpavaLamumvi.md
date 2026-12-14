@@ -254,4 +254,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kodiyEn uyir koLginRadhE* – It is so tragic that I have performed sin to make me lose my life when I should get it \[by seeing his beauty\]. The radiant sphere of light which is decorated, is stealing the life out of me who is having the sin which makes me perish while I should be living.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கோளிழைத் தாமரையும் கொடியும் பவளமும் வில்லும் கோளிழைத் தண்முத்தமும் தளிருங் குளிர் வான்பிறையும் கோளிழையாவுடைய கொழுஞ்சோதி வட்டங்கொல்? கண்ணன் கோளிழை வாண்முகமாய்க் கொடியேனுயிர் கொள்கின்றதே. Verse. The lotus (tāmarai) that has [its own] radiance for [its] jewel (kōḷ-iḻai), and the vine, and coral, and the bow, and the cool pearl that has [its beauty for its] jewel, and the sprout, and the cool great crescent — is it a rich radiance-orb (koḻun-cōti-vaṭṭam) that has [its own] radiance for [its] jewel? [No —] it is Kaṇṇaṉ's [face], becoming a bright face that has [its own] radiance for [its] jewel, [that] takes the life of me, the cruel one! Commentary. (கோளிழைத் தாமரையும்) The lotus that has its own radiance for [its] ornament (ābharaṇa), and the vine, and coral, and the bow, and the cool pearl that has [its] beauty for [its] ornament, and the sprout, and the cool, great crescent — is it an orb of radiance (jyotir-maṇḍala) that has its own beauty for its ornament? [No —] Kaṇṇaṉ's lovely sacred face — [the face] that has its own radiance for its ornament — taking on the name [of these things], harries my life-breath (prāṇa), [I who am] possessed of the sin (pāpa) fit for suffering thus — so she says.
+</details>
 </details>

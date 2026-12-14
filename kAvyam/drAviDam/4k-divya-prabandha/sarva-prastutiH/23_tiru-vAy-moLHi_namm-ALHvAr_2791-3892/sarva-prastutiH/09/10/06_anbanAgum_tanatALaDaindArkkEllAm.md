@@ -281,4 +281,9 @@ emperumAn being with ultimate vAthsalyam for those who surrendered unto his divi
 ऎर्रटि बंगारपु वर्णमुतो उन्न ‘हिरण्य’ राक्षसुडि देहान्नि सुनायासमुगा चील्चिन भगवानुडु, तन दिव्य पादालकु शरणागति चेसिनवारि पट्ल गॊप्प वात्सल्यमुतो, मेलिमि बंगारमुतो कट्टबड्ड कोटलतो चुट्टुमुट्टबडिन उन्न तिरुक्कण्णपुरंलो ऎंतो प्रीतितो निवासुडै उन्नाडु. भगवानुडे मन अंतिम लक्ष्यंगा भाविंचेवारिकि, नित्यमू अतडु वारिनि तन अंतिम लक्ष्यंगा भाविस्तारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அன்பனாகும் தன தாளடைந்தார்க்கெலாம், செம்பொனாகத் தவுணனுடல் கீண்டவன், நன்பொனேய்ந்த மதிள் சூழ் திருக் கண்ணபுரத் தன்பன், நாளும் தன் மெய்யர்க்கு மெய்யனே. Verse. To all who reach his feet, he becomes [their] loving one; he who tore open the body of the demon [Hiraṇya], whose body was [ruddy] as pure gold; the loving one of Tirukkaṇṇapuram, girt by ramparts wrought with fine gold; day by day, he is true (meyyaṉ) to those who are true to him. Commentary. (அன்பனாகும்) Toward those who thus bear toward his sacred feet a love that seeks no other end (ananyaprayojana-sneha), he too, forever, bears a love that seeks no other end, and himself removes [even] the obstacles to the experience of himself (sva-anubhava-virodhi) — so he says.
+</details>
 </details>

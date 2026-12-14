@@ -302,4 +302,38 @@ See nampiLLai‘s vyAkyAnam.
 - *emmai ALudai nAdharE* – Only in the case of bhagavAn, he needs to enslave us by manifesting his beauty, qualities etc; but in case of bhAgavathas, they are our lords unconditionally. \[Do we at least not need permission of bhagavAn to become a servitor of his devotees?\] As we are owned by him \[which means we are also owned by his devotees\], one need not get the permission of bhagavAn to become servant of his devotees, oneself need not also be consciously be aware of becoming a servitor. All of these will happen naturally. This is already explained in periyAzhwAr thirumozhi 4.4.10 “*endhammai viRkavum peRuvArgaLE*” (the devotes can even sell me as a commodity).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The ruling Supreme, Kaṇṇaṉ, the Benefactor of the discus; my Lord of purejewel hue, possessed of four shoulders — those, behold, who fold their hands and bow low to him are, day after day, through every recurring birth, the masters who hold me [as theirs]. Commentary. (Āḷum) Those, behold, who fold their hands and bow to the Lord — who, from the milk-ocean, for the sake of protecting those who resort to him (āśritaparitrāṇa), descended in the house of Vasudeva (vasudeva-gṛhe avatīrṇa), possessed of his own peculiar form marked by four-armedness and the divine weapons — conch, discus, mace, Śārṅga bow, and the rest (caturbhujatva-śaṅkha-cakra-gadā-śārṅgādidivyāyudha-svāsādhāraṇākāra-viśiṣṭa) — and being the adversary of all that is to be shunned (samasta-heya-pratyanīka): those are our masters (svāmin) for ever — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஆளும்பரமனைக்கண்ணனை ஆழிப்பிரான்தன்னை*
+தோளும் ஓர்நான்குடைத் தூமணிவண்ணன் எம்மான் தன்னை*
+தாளும் தடக்கையும் கூப்பிப் பணியுமவர்கண்டீர்*
+நாளும்பிறப்பிடைதோறு எம்மையாளுடைநாதரே.
+
+**IAST-style transliteration**
+
+āḷumparamaṉaikkaṇṇaṉai āḻippirāṉtaṉṉai*
+tōḷum ōrnāṉkuṭait tūmaṇivaṇṇaṉ emmāṉ taṉṉai*
+tāḷum taṭakkaiyum kūppip paṇiyumavarkaṇṭīr*
+nāḷumpiṟappiṭaitōṟu emmaiyāḷuṭainātarē.
+
+**English translation of the pāsuram**
+
+Kṛṣṇa, the supreme Ruler, our gem-hued Lord of the discus and four divine shoulders: those who bow to him with folded hands and at his feet are my rightful masters every day in each of my births.
+
+**English translation of the commentary — Avatārikā**
+
+Śrīvaiṣṇavas who have been captivated by the beauty of the Lord’s divine limbs are my masters.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Kṛṣṇa, the ruling supreme One”: he is Kṛṣṇa, the master entitled to govern all. “The Lord of the discus”: by revealing the beauty of his hand holding the divine discus he gives life to those favorably disposed toward him. His extraordinary four shoulders spread like branches of a wish-fulfilling tree, and his cool complexion resembles a flawless blue sapphire; through this beauty he took me as his servant. “His feet and broad hands”: they worship him with limbs that seem to offer themselves as the very instruments and possessions of worship. Through every birth, and every day within it, such persons are masters entitled to receive my service.
+</details>
 </details>

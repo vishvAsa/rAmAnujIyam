@@ -323,4 +323,38 @@ See nampiLLai‘s vyAkyAnam.
 - *kANbadhu* … – When will my eyes meet \[see\] his lotus feet? Until now, the eyes have been refused its food \[of enjoying his lotus feet\], when will this refusal stop? When will those eyes which long for that vision get that?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The sea-hued Kaṇṇaṉ, the dark-sapphire of the sky-dwellers, my very life; the Supreme Radiance who lay upon the couch of the hooded serpent; the Benefactor who of old, in the fierce battle, became [charioteer] for the Five so that the hundred [Kauravas] and the onrushing armies perished, and drove the chariot that day — when, oh when, shall my eyes behold his resounding anklet[-clad] feet? Commentary. (Kaṭalvaṇṇaṉ) When, oh when, shall my faculties (karaṇa) behold the holy feet of the Lord — of immeasurable greatness (aparicchedya-māhātmya); an object of enjoyment (bhogya) to the never-wearying immortals; who, though reclining on the serpent-couch (nāga-paryaṅka-śāyin), descended in the house of Vasudeva (vasudevagṛhe avatīrṇa); who is my life (prāṇa); and who, that Duryodhana and the rest might perish with their armies, stood as charioteer (sārathye sthita) for the sake of the Pāṇḍavas? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கடல்வண்ணன்கண்ணன் விண்ணவர்கருமாணிக்கம் எனதாருயிர்*
+படவரவினணைக்கிடந்த பரஞ்சுடர்பண்டுநூற்றுவர்*
+அடவரும்படைமங்க ஐவர்கட்காகிவெஞ்சமத்து* அன்றுதேர்
+கடவியபெருமான் கனைகழல்காண்பது என்றுகொல்கண்களே.
+
+**IAST-style transliteration**
+
+kaṭalvaṇṇaṉkaṇṇaṉ viṇṇavarkarumāṇikkam eṉatāruyir*
+paṭavaraviṉaṇaikkiṭanta parañcuṭarpaṇṭunūṟṟuvar*
+aṭavarumpaṭaimaṅka aivarkaṭkākiveñcamattu* aṉṟutēr
+kaṭaviyaperumāṉ kaṉaikaḻalkāṇpatu eṉṟukolkaṇkaḷē.
+
+**English translation of the pāsuram**
+
+Kṛṣṇa, ocean-hued and the dark sapphire of the immortals, my very life, the supreme Light reclining on the serpent couch—he was the Lord who once drove the chariot in dreadful battle for the five, destroying the hundred with their armies. When will these eyes behold his resounding ankleted feet?
+
+**English translation of the commentary — Avatārikā**
+
+Having taught the utmost degree of easy accessibility, the Āḻvār is absorbed in remembrance of Kṛṣṇa’s deeds. He asks when he may see the supremely enjoyable feet of the one who took up the charioteer’s position in the sacred chariot.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Ocean-hued Kṛṣṇa”: in order to come and be enjoyable to me just as he is enjoyable to the immortals, he rests splendidly in the Milk Ocean upon Śrī Ananta, whose hoods blossom through contact with him. “The hundred of old”: when the hundred Kauravas advanced with their long-oppressive armies against the Pāṇḍavas, he drove the chariot in their battle so that they might be destroyed. “Kanai” means sounding; it can also mean thickly clustered. Why speak both of “long ago” and “that day”? One describes the past occurrence; the other voices the grief that he failed to receive the Lord’s help in person on that very day.
+</details>
 </details>

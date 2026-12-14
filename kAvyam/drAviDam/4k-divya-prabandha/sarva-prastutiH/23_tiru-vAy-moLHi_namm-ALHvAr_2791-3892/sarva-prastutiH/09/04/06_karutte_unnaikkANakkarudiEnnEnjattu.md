@@ -242,4 +242,9 @@ See nampiLLai‘s vyAkyAnam.
 - *unnai …* – My agitated heart joyfully enjoyed you who arrived quickly. The purpose for adjectives such as “*dhEvargatkellAm viruththA*“, “*viLangum sudarchchOdhi uyaraththoruththA*” is to explain that my heart became pleased after you let it enjoy you just as the leader of the superior ones in paramapadham you let them enjoy you.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கருத்தே! உன்னைக் காணக் கருதி என்னெஞ்சத்து இருத்தாக விருத்தினேன் தேவர்கட்கெல்லாம் விருத்தா! விளங்குஞ் சுடர்ச்சோதி யுயரத் தொருத்தா! உன்னையுள்ளு மென்னுள்ள முகந்தே. Verse. O [my very] thought! Longing to see you, I have seated you as a [permanent] seat within my heart. O you who are the Elder of all the gods! O peerless One in the height of shining radiant light! — my heart, delighting, dwells [ever] upon you. Commentary. (கருத்தே) When I thus desired (icchā) to see you, my heart delights and enjoys (bhoga) you — you who came and entered my heart just as you are in the sacred Realm — so he says.
+</details>
 </details>

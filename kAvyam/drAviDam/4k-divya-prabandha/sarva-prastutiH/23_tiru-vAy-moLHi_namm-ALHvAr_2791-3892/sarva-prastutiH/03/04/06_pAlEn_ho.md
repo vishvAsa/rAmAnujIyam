@@ -313,4 +313,38 @@ See nampiLLai‘s vyAkyAnam.
 - *vAnavar AdhiyaiyE* – What can I say about emperumAn who is the cause for existence etc of brahmA et al, who considers me as the cause for his existence etc?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Shall I call him milk? Shall I call him the fruit of the four Vedas? Shall I call him the book of the law of [right] doctrine (samaya-nīti-nūl)? Shall I call him the subtle heard [Veda] set to music? Shall I call him the choicest, highest among these? Shall I call him the surpassing fruit of [good] deeds? Shall I call him Kaṇṇaṉ? Shall I call him Māl? Shall I call him the Wondrous One (Māyaṉ)? — the source (ādi) of the celestials. Commentary. (Pāleṉkō) Shall I say “milk”? Shall I say he is the one established, as the supreme human end (parama-puruṣārtha), by all the Vedas and by the aphorisms of the Brahma-sūtra (brahma-sūtra-pada), which are reasoned (hetumat) and which determine the meaning of all the Vedas (sarva-vedārtha-nirṇāyaka)? Shall I say, by his enjoyability, that he is the subtle heard [Veda] set to music? Shall I say he is the object of enjoyment surpassing all the enjoyable things named here? Shall I say he is the fruit of all merit (sakala-puṇya-phala)? Shall I say he is accessible to those who resort to him (āśritasulabha)? Shall I say he is tenderly loving to those who resort to him (āśrita-vatsala)? Shall I say he is the wondrous One (āścarya-bhūta)? How shall I speak of the source of the celestials? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பாலென்கோ? நான்குவேதப்பயனென்கோ? *சமயநீதி
+நூலென்கோ? நுடங்குகேள்வியிசையென்கோ? *இவற்றுள்நல்ல
+மேலென்கோ? வினையின்மிக்கபயனென்கோ? *கண்ணனென்கோ?
+மாலென்கோ?மாயனென்கோ? வானவராதியையே.
+
+**IAST-style transliteration**
+
+pāleṉkō? nāṉkuvētappayaṉeṉkō? *camayanīti
+nūleṉkō? nuṭaṅkukēḷviyicaiyeṉkō? *ivaṟṟuḷnalla
+mēleṉkō? viṉaiyiṉmikkapayaṉeṉkō? *kaṇṇaṉeṉkō?
+māleṉkō?māyaṉeṉkō? vāṉavarātiyaiyē.
+
+**English translation of the pāsuram**
+
+Shall I call him milk, the fruit of the four Vedas, the treatises that set out the duties of the religious traditions, or the enchanting music heard by the ear? Shall I call him what is best among them, the extraordinary fruit of action, Kṛṣṇa, Māl, the wondrous one, or the origin of the gods?
+
+**English translation of the commentary — Avatārikā**
+
+He speaks of the Lord as possessing the whole mass of words, prose and song, beginning with the Vedas, as his dominion.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The fruit of the four Vedas”: shall I call him all four Vedas, the essence of the entire class of means of knowledge? “Treatises on religious duty”: shall I call him the scriptures that supplement and elaborate the Vedic religious tradition? “Delightful music”: shall I call him music which captivates a person on merely hearing it? “The best among them”: shall I call him one far surpassing these in supremely pleasurable nature? “The extraordinary fruit of action”: shall I call him a fruit exceeding by far the effort invested in acquiring it? “Gods” means Brahmā and the others.
+</details>
 </details>

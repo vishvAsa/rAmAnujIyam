@@ -373,4 +373,32 @@ emperumAn, the great benefactor who is the cause of all, is having the nature wh
 सर्वकारकुडु सर्वोपकारि अयिन ऎंबॆरुमान्, वेदाल्नि धिक्करिंचि तिरस्करिंचे आ आरु तत्वशास्त्राल यॊक्क समिष्टि समूहाल कुदृष्थुलकु, तन विषयालनु चूसि ग्रहिंचडं कष्टकरंगा चेसे स्वभावमु उंदि. मीरु उद्धरिंपबडालनुकुंटे, आकर्षणीयमैन नीटि वनरुलतो व्यापिंचि उन्न  आळ्वार्तिरुनगरिलो स्थिर निवासमुन्न भगवानुडिनि मी आंतरिक ज्ञानंलो उंचुकोंडि, मी बाटनु सुलभकरं चेसुकोंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+விளம்பும் ஆறு சமயமும் அவையாகியும் மற்றும் தன்பால், அளந்து காண்டற் கரியனாகிய ஆதிப்பிரானமரும், வளங்கொள் தண்பணை சூழ்ந்தழகாய திருக்குருகூரதனை, உளங்கொள் ஞானத்து வைம்மி னும்மை உய்யக்கொண்டு போகுறிலே. Verse. Being the six [disputing] systems that [men] declare, and yet [being besides] hard to fathom and behold in himself — the primal Benefactor [there] abides. Beautiful Tirukkurukūr, girt with rich, cool water-meadows — set [it] in the knowledge that your heart holds, if you would have [him] take you up and save you! Commentary. (விளம்பும்) Forsaking the petty deities (kṣudra-daiva), resort to the Sacred City where the Supreme Person is enthroned — [he] whose essential nature, form, qualities, and glory (svarūpa-rūpa-guṇa-vibhūti) cannot be refuted (dur-apahnava) by any of the ill-reasonings (dus-tarka) of the Veda-outsiders, the false-seers (kudṛṣṭi), and the rest (veda-bāhya-kudṛṣṭi-prabhṛti-samasta-dus-tarka) — if you would be saved (ujjīvi) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+விளம்பும்ஆறுசமயமும் அவையாகியும்மற்றும்தன்பால்
+அளந்துகாண்டற்கரியனாகிய ஆதிப்பிரானமரும்
+வளங்கொள்தண்பணைசூழ்ந்தழகாய திருக்குருகூரதனை
+உளங்கொள்ஞானத்துவைம்மின் உம்மைஉய்யக்கொண்டுபோகுறிலே.
+
+**IAST transliteration**
+
+viḷampumāṟucamayamum avaiyākiyummaṟṟumtaṉpāl
+aḷantukāṇṭaṟkariyaṉākiya ātippirāṉamarum
+vaḷaṅkoḷtaṇpaṇaicūḻntaḻakāya tirukkurukūrataṉai
+uḷaṅkoḷñāṉattuvaimmiṉ ummaiuyyakkoṇṭupōkuṟilē.
+
+**Verse translation:** The six systems of doctrine and the many other assertions cannot comprehend or measure that Primal Lord. If you would save yourselves, fix inward knowledge upon beautiful Kurukūr, surrounded by rich, cool water-fields, where he eternally dwells.
+
+**Commentary — introductory note:** Seek refuge in the sacred city where the Lord lives, whose sovereignty cannot be disproved by the faulty arguments of non-Vedic schools or misleading interpreters of the Veda, if you wish to escape the world.
+
+**Commentary — detailed explanation:** The six external systems, devoid of genuine substance and sustained only by verbal devices, as well as the other erroneous interpreters resembling them, cannot shake the Supreme Lord in his nature, divine form, attributes, and dominions. He dwells eternally in the exceedingly lovely city with plentiful cool waters and rich fields. Make this city the object of mental contemplation, if you truly desire to rescue yourselves.
+</details>
 </details>

@@ -349,4 +349,38 @@ See nampiLLai‘s vyAkyAnam.
 - *avan Agum nIL kadal vaNNanE* – sarvESvara who has unlimited greatness, would accept that with great desire as his divine form. Unable to spell out like rishis who said “… *prathimAsvaprabudhdhAnAm*” (for the ignorant, he appears in deity form), AzhwAr says “*avan ivan*” (that bhagavAn is in this deity form). mudhaliyANdAn used to say “Do not think that these dhiyva dhESams/kshEthrams are wealth of paramapadhanAthan; instead you think that paramapadham is the wealth of [archAvathAra emperumAn](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html)“. This is explained in SrI bhagavath gIthA 4.11 “*yE yathA mAm prapadhyanthE*” (whichever individuals pray to me to assume any forms, I will present to them in such forms to be pursued by them), thaiththirya nArAyaNa upanishath “*manasAbhikluptha:*” (even one can worship through their mind), SrI vishNu purANam 5.17 “*smrutham sankalpanAmayam*” (vishNu who is considered based on one’s desires/will) and SrI vishNu dharmam “*suvarNa rajathAdhibhi:*” (one can worship the deity of vishNu in gold, silver etc in the manner that pleases oneself). Even his asAdhAraNa vigraham (his divine distinguished form in paramapadham) is worshipped by us due to “his accepting it as his form”; similarly, even his archA (deity) forms, if he accepts them, there is nothing limiting us from worshipping them. Primarily, his acceptance of a divine form is for the purpose of his devotees as said in jithanthE sthOthram 5 “*bhakthAnAm*” (Your everything (nature, form, ornaments etc) is for your devotees). It shines well where it can have full impact (in material realm, in deity form). Hence, he is nIL kadal vaNNan (one who is of the vast ocean-like nature).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Being father and mother, [our] refuge, and himself [besides], yet [himself] not [merely] those; the first even among the three who are the head of the unfailing immortal race — O you who are in the sea-[girt] world, do not, in fear, cavil, “Is it that one, or this one?” Whomsoever one conceives him to be by the heart, that the long-seahued one [readily] becomes. Commentary. (Taṉcamākiya) “We did not obtain his help at the time when the Lord made his sacred descent and dwelt supremely accessible (sarva-sulabha); and your abiding now enthroned in Vaikuṇṭha is beyond our reach (agocara). How, then, are we to resort to him?” — To resort to him is to make him gracious [toward us] and [so] resort to the Lord who is the object of meditation (dhyeya) even for Brahmā, Rudra, and Indra, and their cause (kāraṇa-bhūta); chief of the never-wearying immortals; protector of those who resort to him in all states (sarvāvasthā); and who is father, mother, himself, and all else besides. “If we conceive some form for him, is that [truly] his form? Is not his form rather whatever form he has as he abides enthroned in Śrīvaikuṇṭha?” — O you who are in the world, do not in fear so doubt (saṃśaya). Whatever you conceive to be his form, that very [form] he graciously takes as his divine form (divya-rūpa) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தஞ்சமாகியதந்தைதாயொடு தானுமாய் அவையல்லனாய்*
+எஞ்சலிலமரர்குலமுதல் மூவர்தம்முள்ளுமாதியை*
+அஞ்சிநீருலகத்துள்ளீர்கள் அவனிவனென்றுகூழேன்மின்*
+நெஞ்சினால்நினைப்பான்யவன் அவனாகும்நீள்கடல்வண்ணனே.
+
+**IAST-style transliteration**
+
+tañcamākiyatantaitāyoṭu tāṉumāy avaiyallaṉāy*
+eñcalilamararkulamutal mūvartammuḷḷumātiyai*
+añcinīrulakattuḷḷīrkaḷ avaṉivaṉeṉṟukūḻēṉmiṉ*
+neñciṉālniṉaippāṉyavaṉ avaṉākumnīḷkaṭalvaṇṇaṉē.
+
+**English translation of the pāsuram**
+
+He is the refuge that is father, mother, and our very self, and yet surpasses all these. He is the beginning within the three and the first source of the countless immortals. O people of the water-encircled world, do not anxiously dispute, “Is he this one or that?” The ocean-hued Lord becomes whatever sacred form one lovingly holds in mind for his worship.
+
+**English translation of the commentary — Avatārikā**
+
+Some may say: “We cannot see the Lord dwelling in Śrī Vaikuṇṭha, and we missed the period when his incarnations were accessible to all. How can we see and take refuge in him?” The reply is to worship him in whatever form he graciously accepts: because of his supreme accessibility to those who seek him, he cherishes that worshipful form just as much as his transcendental divine body.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The father and mother who give refuge”: his care is like that of a father and mother who would give their own lives to preserve their children. He also has the love that an individual self has for itself. Even these examples cannot measure his boundless love. He is the sustaining cause of the host of immortals who cannot bear to be apart from mutual enjoyment of God; he dwells as controller in the hearts of Brahmā and Rudra. Alternatively, he is the primordial One even among the three. “People of the world, do not be afraid”: do not doubt, saying, “He has a supramundane divine form, but the image he has accepted here for our sight cannot be that same Lord and therefore cannot be approached.” Whatever form you lovingly regard as his own, he values it as fully as his own divine form. Another interpretation goes further: do not think the place where he has graciously manifested himself merely a possession of the ocean-hued Lord; regard instead even the abode of the ocean-hued Lord as belonging to, and serving, the place where he graciously manifests himself.
+</details>
 </details>

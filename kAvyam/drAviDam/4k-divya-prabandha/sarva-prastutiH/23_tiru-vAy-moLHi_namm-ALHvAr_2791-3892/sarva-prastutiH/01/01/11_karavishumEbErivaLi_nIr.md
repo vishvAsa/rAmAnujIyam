@@ -669,4 +669,28 @@ These 10 pAsurams (which are mercifully spoken and which are most enriching/comp
 पंच भूताललो (आकाशमु, वायु, अग्नि, जलं, भूमि) वाटि गुणाललो (शब्दं, शक्ति, सीतोष्णमुलु, सहनं) निवासमुन्न भगवान् यॊक्क पाद पद्माल यंदु नम्माळ्वर् ई पदि पाशुरालनु समर्पिस्तुन्नारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+‘Upon hidden sky, fire, wind, water, earth, He who stands as their eminence, power, strength, grace, and forbearance’ —
+
+at the feet of that Supreme One, Kuṛugūr Śaṭhakōpan’s words: these ten of the well-ordered thousand — they are release (vīḍu). · phala-śruti · (Karavisumbu) This decad expounds the Lord who is possessed of the two-fold glory (ubhaya-vibhūti) — the retinue of sport (līlōpakaraṇa, this world) and the retinue of enjoyment (bhogōpakaraṇa, the eternal realm). By fitness (aucitya) it expounds His feet. Beholding the beauty of this decad’s words, the beauty of its arrangement, the excellence of its meaning, the beauty of its melody, the character of these unions as steeped in matchless love (niraticāya-prema-garbhatva), and the way these are songs wholly without falsehood — the Āzhwār, out of his own deep absorption, declares them ‘a thousand’: for such songs, of measureless auspiciousness, sung so that the Tamil singers of melody and the devotees may extol them, must, he feels, extend to that full count for the sake of our Lord.
+
+TRANSLATOR’S NOTE The  closing  verse  names  Nāmmāẓhwār  (“Kuṛugūr Śaṭhakōpan”) and calls the whole work “a thousand [decads-worth]”  —  the  Thiruvāimozhi’s  traditional self-designation  as  Āyiram,  “the  Thousand.”  The ubhaya-vibhūti doctrine — God’s two “wealths,” the sportive material cosmos and the blissful eternal Vaikuṇṭha — frames the entire decad. “They are release” (vīḍu): mastering these verses is itself liberative. Śrī: The sacred feet of the Āzhwār are our refuge. The sacred feet of Thirukurugai Pirān Piḷḷān are our refuge.
+
+Thiruvāimozhi 1.2 — “Vīḍumin Muṛṛavum” Cast off all: the teaching of renunciation and self-surrender Having (in the previous decad) established such supremacy, the Āzhwār now graciously teaches: ‘Let all beings perform surrender (prapatti) to Him and be uplifted.’
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+These ten, in the ordered thousand sung by Śaṭhakōpan of Kurukūr concerning the feet of the Supreme One, who possesses the sky, fire, wind, water, and earth and stands as glory, strength, power, mercy, and forbearance, are themselves liberation.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In conclusion, the Āḻvār says that he directly perceived, through the vision of knowledge granted by the Lord's favour, the Lord of all, Nārāyaṇa, the Consort of Śrī. He is the abode of all auspicious qualities, the limitless ocean of compassion, and possesses a divine form worthy of Himself. His essential nature consists of knowledge and bliss, entirely unlike sentient and insentient things, since He is the opposite of every defect and the repository of all excellence. All natures, continuance, and activities of sentient and insentient things depend upon Him, and He has the entire world as His body, wholly subordinate to Him. The Veda reveals Him unanswerably; He is beyond even Rudra and the others called supreme in the Veda. He cannot be shaken by nihilists who deny both knowledge and its object. He can enter and pervade even every atom in a form more minute than the minute. Through the overflowing joy born from such experience, these ten verses arose of themselves, proclaiming His transcendent supremacy, and were offered as service to His feet. They possess elegance of verbal arrangement and abundant fullness of meaning.
+
+**Vyākhyāna:** “The sky ...”: To the sacred feet of the Lord of all, who is higher than everything because He possesses all five elements in their own natures and, by implication, all their effects, the eternal domain and other things. Another interpretation of “hidden sky” is that sky is concealed by its clarity compared with other elements; it may also emphasize its firmness. “In ordered fullness” refers to abundance of meaning and beauty of expression. As in the definition “A metrical composition has feet, syllables, stringed music, and rhythm” (पादबद्धोऽक्षरसमस्तन्त्रीलयसमन्वितः; *pādabaddho 'kṣara-samastantrī-laya-samanvitaḥ*), others explain that words, meaning, music, rhythm, and *antāti* arrangement are all properly ordered. Others explain that these ten, among the thousand spoken concerning the Supreme One's feet, are a bestower of liberation (*mokṣa-prada*).
+</details>
 </details>

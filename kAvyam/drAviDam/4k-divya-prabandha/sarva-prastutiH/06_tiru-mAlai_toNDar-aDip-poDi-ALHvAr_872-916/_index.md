@@ -2,6 +2,763 @@
 title = "+०६ तिरुमालै तॊण्डरडिप्पॊडि-आऴ्वार् ८७२-९१६"
 
 +++
+<details><summary>उत्तमूर् वीरराघवाचार्यः - अवतारिका (GPT 5.6 Sol.)</summary>
+
+# Tirumālai Vyākhyāna - Complete English Translation
+
+**Śrī U. Ve. Vātsya Cakravarti Uttamūr T. Vīrarāghavācārya**  
+**Prabandha Rakṣai - Tirumālai Vyākhyānam**
+
+Śrīmate Raṅgarāmānuja Mahādeśikāya namaḥ.  
+At the sacred feet of the Āḻvārs, Emberumānār, and Deśika.  
+At the sacred feet of Toṇḍaraḍippoḍi Āḻvār.
+
+**Garland of the Subjects of the Tirumālai Pāsurams**
+
+The sequence of subjects in the pāsurams of *Tirumālai* is as follows:
+
+1. The power of the Divine Name removes hell.
+2. Its sweetness is such that even mokṣa is not desired in comparison.
+3. Even so, one does not desire another birth here.
+4. The manner in which the Divine Name removes rebirth.
+5. The misery inherent in petty sensual pleasure.
+6. That there is a self distinct from and superior to the body.
+7. Rejection of Buddhist, Jaina, and similar doctrines.
+8. That restraining and destroying those who stand outside the Veda can itself be a duty.
+9. That other deities are not to be worshipped.
+10. That they are not to be worshipped even while regarding them as servants subordinate to Tirumāl.
+11. That the power of the Divine Name can be known by those who received Tirumāl's gracious glance while still in the womb.
+12. The benefit that comes even to the inhabitants of hell when they hear the Divine Name.
+13. That the very name "Araṅgam," the abode of the arcā form, is sufficient.
+14. That those who do not recognize this should not be honored.
+15. The boundless grace of the beautiful Lord of Araṅgam.
+16. Though the Āḻvār himself is wicked, the Lord is true to him.
+17. Though he has no virtues, the Lord grants him His vision.
+18. The eyes behold Him and melt the heart.
+19. The whole body melts away.
+20. He cannot remain without experiencing Him.
+21. He cannot remain merely thinking of Him mentally without seeing Him.
+22. He cannot remain merely speaking about Him.
+23. He cannot forget Him.
+24. He lacks love commensurate with the Lord's greatness.
+25. He possesses none of the disciplines such as karma-yoga.
+26. He has not engaged even in acts of service to Bhagavān.
+27. He does not possess even the condition of the squirrels.
+28. The gracious nature of the Lord, who does not investigate his lowliness.
+29. There is no means available to him by which to worship the Lord.
+30. He is not free from faults.
+31. He has abandoned association with those devoted to dharma, artha, and kāma.
+32. Because he lacks knowledge, he possesses ākiñcanya - the consciousness of having no means of his own.
+33. He lacks truthfulness, brahmacarya, and the like.
+34. He even deceives the Inner Ruler.
+35. He is one who has no other refuge.
+36. He has abandoned kāma as a puruṣārtha.
+37. He grieves because he has not obtained the means to mokṣa.
+38. He attains clarity after understanding that the Lord delights in the "idle ones" who live wholly dependent upon Him.
+39. The greatness of the Lord's servants.
+40. That the devotees will not suffer.
+41. Even when engaged in a lowly occupation, the remnant of food from a Bhāgavata possesses supreme greatness.
+42. Even the great must worship a Bhāgavata born in a lowly family.
+43. A Bhāgavata must not be reviled.
+44. Even animals and the like receive the grace of the Supreme Person.
+45. Offering everything to Emberumān.
+
+*Śubham.*
+
+---
+
+# 0.1 Avatārikā - Introductory Commentary
+
+Śrī.  
+At the sacred feet of the Āḻvārs, Emberumānār, and Deśika; at the sacred feet of Toṇḍaraḍippoḍi Āḻvār.
+
+The *Tirumālai*, graciously revealed by Śrī Toṇḍaraḍippoḍi Āḻvār, who was blessed with faultless knowledge and devotion, together with the *Prabandha Rakṣai* commentary composed by Śrī U. Ve. Uttamūr Vātsya Satcakravarti T. Vīrarāghavācārya, disciple at the feet of Śrīraṅgarāmānuja Mahādeśika, "Śrī Kōḻiyāḷam Svāmi," the Śrīmat Paramahaṃsa Parivrājakācārya and Ubhaya Vedāntācārya.
+
+**Sanskrit Invocation**
+
+**Original**
+
+श्रीरङ्गलक्ष्मणमुनीन्द्र ! गुणैकधामन् ! स्वामिन! गरूत्तम! दयस्व तथा यथेयम् ।  
+भक्ते प्रसीदति मयि स्फुरदर्थमाला भक्ताङ्घ्रिरेणुकृतिसत्कृतिसूक्तिमाला ॥
+
+**IAST Transliteration**
+
+śrīraṅgalakṣmaṇamunīndra! guṇaikadhāman! svāmin! garūttama! dayasva tathā yatheyam |  
+bhakte prasīdati mayi sphuradarthamālā bhaktāṅghrireṇukṛtisatkṛtisūktimālā ||
+
+**English Translation**
+
+O Śrī Raṅgalakṣmaṇa Munīndra, sole abode of virtues! O Master, most exalted Guru! Show such compassion that, when you become gracious toward me, your devotee, this garland of illuminating meanings - this auspicious garland of good utterances honoring the composition of the Dust at the Devotees' Feet - may shine forth in me.
+
+**Avatārikā**
+
+Among the works of the *Mudal Āyiram*, the divine prabandha called *Tirumālai* is placed sixth, after *Tirucchanda Viruttam*. Both this and the *Tiruppaḷḷiyeḻucci* that follows it were graciously revealed by Toṇḍaraḍippoḍi Āḻvār. From the taniyan of his *Tiruppaḷḷiyeḻucci* it is understood that this Āḻvār appeared at the sacred place called Tirumaṇḍaṅguḍi. His personal name is said to have been Vipranārāyaṇa; "Toṇḍaraḍippoḍi" is a title. "Vipranārāyaṇa" may be understood as Nārāyaṇa who appeared as a *vipra*.
+
+The celebrated status of true *vipratva* is described in the saying, "Knowing Viṣṇu who has traversed all, knowing Vāsudeva, the knower of reality, the vipra, attains true viprahood." In other words, only the Brāhmaṇa who knows Tirumāl - the all-pervading Lord who, by the incarnation in which He measured the worlds, made Himself known as the God even of Brahmā and Rudra, and who shines in Śrī Vaikuṇṭha, called Paramapada, in the form of Para-Vāsudeva - deserves the name *vipra*. This greatness of viprahood was fully present in the Āḻvār.
+
+Further, Śrī Deśika, when teaching the doctrine of a renewed or "new" Daśāvatāra, cites the sense: "In Kali, the Lord Acyuta enters beings who have already been born, each in their respective places, and accomplishes what He intends." In accord with this, Śrī Nārāyaṇa newly entered and manifested through this great person. Thus the name "Vipranārāyaṇa" obtains a profound and fitting significance.
+
+Yet it is clear from the concluding pāsurams of both his prabandhas that the name by which he was actually famous was not Vipranārāyaṇa but "Toṇḍaraḍippoḍi." He himself says, "the words of ancient-famed Toṇḍaraḍippoḍi, servant of the sacred tulasī," and, "the servant called Toṇḍaraḍippoḍi, whose shoulders shine with garlands of tulasī and the flower basket." Kulacēkara Āḻvār also longed to roll in the dust of the devotees' feet: "If we could obtain the chance to dance where Toṇḍaraḍippoḍi dances, singing and crying 'Araṅgā! O!', what need would there remain for the desire to plunge and bathe in the waters of Gaṅgā?" Because this Āḻvār delighted in eternal service at the sacred feet of the devotees, that very service became his name. Since he consistently accepted this name as that which identified his very nature, it seems that, while bringing baskets of tulasī for Periya Perumāḷ and conducting the Lord's worship in the company of His servants, he caused himself to be known precisely as Toṇḍaraḍippoḍi.
+
+The elders relate another form of his divine history: that he belonged to a Brāhmaṇa lineage wearing the front tuft, was thoroughly learned in the Vedas and Vedāṅgas, married at the proper time, lived as a householder, partook of ordinary sensual happiness within the limits of dharma, and spent his youth in this way; then, as the fruit of the rare and excellent service he continually rendered to Aḻagiya Maṇavāḷan, he attained great vairāgya. Through him, Emberumān then caused these two prabandhas to appear as a guide by which the world might be saved.
+
+Some, however, narrate an *aitihya* concerning him in a different way. They say that while he was firmly established in brahmacarya and performing flower-garden service for Namperumāḷ, a beautiful courtesan named Devadevī deliberately assumed the appearance of a renunciant in order to corrupt him, bowed at his feet, and engaged in service in his flower garden. One rainy day, they say, she had to remain in his āśrama, whereupon he fell under the spell of her deception. After a long period, she supposedly obeyed her mother and abandoned him because he was poor, while he continued to wait at her house seeking admission. Then, it is said, Namperumāḷ, wishing to fulfill his desire, appeared in the guise of his servant, took a golden vessel from His own temple, and delivered it to the courtesan saying that the Āḻvār had sent it. Enticed by the wealth, she resumed relations with him. Eventually he was imprisoned under the accusation that he had stolen the temple's golden vessel; afterward Namperumāḷ revealed the truth and ordered his release, and from that day onward he regained clarity, returned to his former service, and lived as one supremely pure.
+
+Many great persons reject this story. They say that it was uselessly fabricated on the theory that, just as sages such as Viśvāmitra were deluded when Indra and others sent celestial women to break their severe austerities and nevertheless ultimately became greatly exalted, there may likewise have been such cases among the Āḻvārs; or that the story was fashioned to display the power of prapatti to the world. In the present age, they say, such a story functions only to damage both society and the peerless Vaiṣṇava tradition. Was this Āḻvār living in an uninhabited wilderness like Ṛṣyaśṛṅga? Would a man firmly established in brahmacarya keep a young female courtesan beside him day and night in Emberumān's flower garden? Even if he were personally pure, would the town have remained silent when he came twice daily for service, leaving him in the position of a man who drinks milk beneath a palmyra tree and thereby invites suspicion? Even if he had boldly tolerated such appearances, would the other servants have agreed to let him continue the kainkarya? And are we really to believe that all the sacred labor required in the garden was being performed by one young courtesan? They argue that all of this is nothing but invented narrative.
+
+Modern researchers who hesitate to accept, exactly as older works describe them, the manifold excellences and chronological accounts of the Āḻvārs' incarnations likewise have no reason to accept unsupported stories of this kind. For those who hold that it is reasonable to stand only on what can be known from the Āḻvārs' own pāsurams, there is no basis for believing such an *aitihya*. Just as one should not use incorrect words merely in order to establish a text as *ārṣa*, so too one should not excessively attribute and celebrate lust, anger, and similar faults in the supremely trustworthy Āḻvārs merely in order to illustrate the power of relation to Bhagavān. Nor do we find any place in this Āḻvār's pāsurams that supports the alleged narrative.
+
+One pāsuram says, "When I had become a gambler, a thief, and had joined rogues, I sank into the net called the fish-like eyes of women." Even if this is taken as referring to gambling and theft in their commonly understood senses, every embodied person, through connection with prakṛti, naturally encounters varying degrees of deception, minor acts of concealment, youthful behavior that resembles the conduct of the reckless, and the snare of desire for one's proper beloved. The verse can therefore speak in a general way of such worldly tendencies. For those endowed with the abundance of knowledge of reality and vairāgya, even slight degrees of them are to be rejected.
+
+Yāmunācārya says, in effect, "There is no act in this world, committed thousands of times, that I have not done," and describes himself as "one without restraint, petty, fickle-minded, the very birthplace of envy, ungrateful, ill-disposed, subject to passion, and bent on deceit." Are we therefore to classify Yāmunācārya as foremost among actual wrongdoers? The Upaniṣadic injunction is: "Whatever conduct of ours is good, that alone should be followed, not the other." We are to examine and adopt from the teacher precisely those good forms of conduct worthy of practice. When even genuine faults, were there any, would not be something to publicize, it is utterly improper to imagine and announce faults that are not found in great souls such as the Āḻvārs. This is the view of the learned. It is therefore proper not to include this *aitihya* in the Āḻvār's history.
+
+Both divine prabandhas graciously revealed by this Āḻvār concern Lord Raṅganātha. Among the Āḻvārs, he alone speaks, with respect to arcā forms, exclusively of Araṅgan. Having personally fashioned garlands of tulasī and offered them to Araṅgan, he similarly offered this garland of words, the *Tirumālai*.
+
+In this work he teaches the fruit of singing the Divine Name and declares that, because such singing is itself the supreme enjoyment, no other puruṣārtha can equal it. He teaches: "The sacred name of Tirumāl itself is purifying and grants the supreme goal. Without being confused by Cārvāka, Buddhist, Jaina, and similar doctrines, or by other systems that distort the meaning of the Veda, one must understand that Tirumāl - who assumes the incarnations of Rāma, Kṛṣṇa, Raṅganātha, and so on - alone is the Supreme Deity, and one must sing His Divine Name."
+
+He further teaches that this practice removes association with those hostile to Bhagavān and fully engages mind, speech, and body in the matter of Bhagavān. He speaks of his inability, like Kṣatrabandhu, to obtain by the discipline of *parabhakti* the Lord who lies beyond mind and speech; he declares himself lower even than such sentient beings as women and Śūdras; and he says that he lacks even the auxiliary qualifications needed for parabhakti. Possessing *ākiñcanya* and *ananyagativatva* - having no means and no other refuge - he prays that the Lord cast a special gracious glance upon him and make him one of the "idle ones who live at the threshold," wholly dependent upon Him. Through this he reveals that he has come to the condition of performing prapatti through such practices as singing the Divine Name.
+
+Having thus become *kṛtakṛtya*, one who has accomplished what must be accomplished, he explains that while living here and continuing in service, kainkarya to the Lord's servants is greater still. He declares that those who are not devotees of Bhagavān deserve to be disregarded even if they have mastered all the Vedas, whereas a devotee born in a lowly family is to be worshipped like Perumāḷ Himself. Thus, in keeping with his very name Toṇḍaraḍippoḍi, he reveals his own spiritual condition.
+
+In this way the *Tirumālai* rejects systems outside Vaiṣṇavism and brings to light the greatness of Viṣṇu and the Vaiṣṇavas. Hence the old saying remains current: "One who does not know *Tirumālai* does not know Tirumāl [the Lord]." The work establishes that Tirumāl alone is the Supreme Deity, that prapatti alone is the supreme means, and that continual practices such as nāma-saṅkīrtana are both beneficial means and delightful enjoyment.
+
+Perhaps because of this distinction, Periyavāccān Piḷḷai composed an extensive commentary on this divine prabandha, closely examining every syllable and explaining its meanings with clarity. Following that beautiful commentary, wishing also to state certain special points, and in accordance with the heart of Śrī Deśika, the present commentary is written in a very concise and simple style. Attend closely to the condensed running explanation and relish the flavor of every word.
+
+*Śubham.*
+
+---
+
+# 0.2 Tirumālai Bhūmikā
+
+Śrī.  
+Śrīmate Rāmānujāya namaḥ.  
+Śrīmate Nigamānta Mahādeśikāya namaḥ.
+
+*Tirumālai*, graciously revealed by Śrī Toṇḍaraḍippoḍi Āḻvār, with the vyākhyāna of Śrī U. Ve. Vātsya Cakravarti Uttamūr T. Vīrarāghavācārya.
+
+**Bhūmikā to Tirumālai**, by Paiyampāḍi Ceṭṭalūr Śrī U. Ve. Śrīvatsāṅgācārya, retired Principal, Madras Sanskrit College, Mylapore, Chennai.
+
+It is well known both in the Tamil-speaking world and throughout Bhārata that the Śrīvaiṣṇavas have, over many long ages, praised the gracious utterances of the Āḻvārs - those blessed with knowledge and devotion free from delusion - lived according to them, written commentaries upon them, cherished them, and preserved them. Śrī Svāmi Deśika, who proclaimed their greatness by calling the Āḻvārs' compositions the "rhythm-filled Tamil Veda," revealed them as possessing a special excellence even beyond the Sanskrit Vedas. He himself proudly identified himself as "the Vedānta Guru born at Tūppul, knower of the Tamil Veda."
+
+When the first three Āḻvārs came to Tirukkōvalūr to worship Ayanār, they happened to spend a night on the bank of the South Pennai river, in Mṛkaṇḍu's hermitage, on the bright Ekādaśī of the month of Kārttikai. The wondrous Lord who joined the gathering appeared there, making true the statement of the Maharṣi:
+
+**Sanskrit Verse**
+
+**Original**
+
+तुलसीकाननं यत्र यत्र पद्मवनानि च ।  
+वैष्णवानां यः संघः तत्र सन्निहितो हरिः ॥
+
+**IAST Transliteration**
+
+tulasīkānanaṃ yatra yatra padmavanāni ca |  
+vaiṣṇavānāṃ yaḥ saṅghaḥ tatra sannihito hariḥ ||
+
+**English Translation**
+
+Wherever there is a grove of sacred tulasī, wherever there are lotus-filled waters, and wherever a company of Vaiṣṇavas gathers, there Hari is present.
+
+Besides the three of them, someone else was pressing into that narrow place. "Who is He?" To discover this, Poigai Āḻvār, who appeared in sacred Kāñcī, lit a sacred lamp - a marvelous lamp!
+
+**Poigai Āḻvār's Verse**
+
+**Original**
+
+வையம் தகளியா வார் கடலே நெய்யாக  
+வெய்ய கதிரோன் விளக்காக - செய்ய  
+சுடராழியான் அடிக்கே சூட்டினேன் சொன்மாலை  
+இடராழி நீங்குகவே என்று.
+
+**IAST Transliteration**
+
+vaiyam takaḷiyā vār kaṭalē neyyāka  
+veyya katirōṉ viḷakkāka - ceyya  
+cuṭarāḻiyāṉ aṭikkē cūṭṭiṉēṉ coṉmālai  
+iṭarāḻi nīṅkukavē eṉṟu.
+
+**English Translation**
+
+Making the world the lamp, the vast ocean its ghee, and the blazing sun its flame, I offered a garland of words at the feet of Him who bears the radiant discus, so that the ocean of affliction might depart.
+
+In the *Kiṃjyotis Brāhmaṇa*, the sun is first named as that which gives light, but in the end the Supreme Self, the self-luminous One, is revealed. In that same manner Poigai Āḻvār lit a lamp of truth. External darkness was removed. But was that enough? Should not inner darkness also be removed? To dispel that, Bhūtat Āḻvār, who appeared at Tirukkaḍalmallai, lit another lamp:
+
+**Bhūtat Āḻvār's Verse**
+
+**Original**
+
+அன்பே தகளியா ஆர்வமே நெய்யாக  
+இன்புருகு சிந்தை இடுதிரியா - நன்புருகி  
+ஞானச் சுடர்விளக்கேற்றினேன் நாரணற்கு  
+ஞானத் தமிழ்புரிந்த ஞான்.
+
+**IAST Transliteration**
+
+aṉpē takaḷiyā ārvamē neyyāka  
+iṉpuruku cintai iṭutiriyā - naṉpuruki  
+ñāṉac cuṭarviḷakkēṟṟiṉēṉ nāraṇaṟku  
+ñāṉat tamiḻpurinta ñāṉ.
+
+**English Translation**
+
+Making love itself the lamp, ardent longing its ghee, and the mind that melts in bliss its wick, I, who have poured forth Tamil filled with knowledge, melted in goodness and lit the radiant lamp of knowledge for Nārāyaṇa.
+
+Poigai Āḻvār's sacred lamp had no wick explicitly mentioned; this Āḻvār supplies the wick. Poigai said "to Him of the radiant discus." As Śrī Śrutaprakāśikācārya says, *bahir-antas-tamaś-chedi jyotir vande sudarśanam* - "I bow to Sudarśana, the light that cuts away darkness both outside and within" - the phrase denotes the Lord who bears the radiant divine discus in His hand. Only the qualifier is stated, yet the qualified entity is understood, in accordance with the grammarians' principle, *viśeṣaṇamātranirdeśo viśeṣyapratipattau*: the mere statement of a distinctive qualifier can convey the qualified subject. This is a qualifier that fits no one else.
+
+Bhūtat Āḻvār, however, directly says "for Nārāyaṇa." The Tamil-loving Āḻvār thus names Tirunārāyaṇa Himself, who shines in the sacred Aṣṭākṣara and whose unique proper name is taken first in the Śrī Viṣṇu Gāyatrī. Once these two great ones had lit their two lamps, it became clear who had pressed among them. "I saw Him!" declared Pēy Āḻvār, who appeared in Mylapore.
+
+**Pēy Āḻvār's Verse**
+
+**Original**
+
+திருக்கண்டேன் பொன்மேனி கண்டேன், திகழும்  
+அருக்கன் அணிநிறமும் கண்டேன் - செருக்கிளரும்  
+பொன்னாழி கண்டேன் புரிசங்கம் கைகண்டேன்  
+என்னாழிவண்ணன் பால் இன்று.
+
+**IAST Transliteration**
+
+tirukkaṇṭēṉ poṉmēṉi kaṇṭēṉ, tikaḻum  
+arukkaṉ aṇiniṟamum kaṇṭēṉ - cerukkiḷarum  
+poṉṉāḻi kaṇṭēṉ puricaṅkam kaikaṇṭēṉ  
+eṉṉāḻivaṇṇaṉ pāl iṉṟu.
+
+**English Translation**
+
+I beheld Śrī; I beheld the golden body; I beheld its splendid hue like the radiant sun. I beheld the proud golden discus and the curved conch in His hand - today, in my Lord of ocean-dark hue.
+
+Thus all three beheld Him and rejoiced that day. Even today He grants His vision at Tirukkōvalūr. The first Lord graciously to listen to Tamil pāsurams and bestow favor upon them was Tirukkōvalūr Trivikrama Svāmi. Śrī Svāmi Deśika describes the way these three worshipped the Lord in the *Dehaḷīśa Stuti*:
+
+**Dehaḷīśa Stuti Verse**
+
+**Original**
+
+दीपेन केनचिदशीतरुचा निशीथे स्नेहोपपत्रपरिशुद्धगुणान्वितेन ।  
+दह्रावकाशनिबिडं ददृशुर्भवन्तं स्वाध्याययोगनयनाः शुचयः कवीन्द्राः ॥
+
+**IAST Transliteration**
+
+dīpena kenacid aśītarucā niśīthe snehopapattrapariśuddhaguṇānvitena |  
+dahrāvakāśanibiḍaṃ dadṛśur bhavantaṃ svādhyāyayoganayanāḥ śucayaḥ kavīndrāḥ ||
+
+**English Translation**
+
+At midnight, by a certain lamp whose radiance was not cool, furnished with the pure qualities of love as its fuel and wick, those pure sovereign poets, whose eyes were Vedic recitation and yoga, beheld You densely filling the small space.
+
+Beginning with these first Āḻvārs, the gracious Tamil revelations that have continued in the tradition possess many excellent commentaries, rich in meaning, composed by our predecessors. Our own Ācārya, Śrī Uttamūr Vātsya Satcakravarti Śrī Vīrarāghavārya Mahādeśika, likewise wrote commentaries upon them. Throughout his life he devoted himself to establishing the Śrī Viśiṣṭādvaita Siddhānta, labored in many ways for the sampradāya, trained numerous scholars, wrote extensive commentaries on many works, and delivered discourses. He adorned such titles as *Tarkārṇava*, *Paṇḍitaratna*, *Pūrvottara-Mīmāṃsā-Pradīpa*, *Ubhaya-Mīmāṃsā-Vallabha*, and *Abhinava-Deśika*. A great scholar, he authored nearly three hundred works, praised by all.
+
+It is well known that he published commentaries on the Āḻvārs' compositions under the title *Prabandha Rakṣai*. From that series, the *Tirumālai* and *Tiruppaḷḷiyeḻucci* of Śrī Toṇḍaraḍippoḍi Āḻvār, belonging to the *Mudal Āyiram*, are now being printed again. About fifty years ago these were printed in a Maṇipravāḷa style using Grantha characters. Because knowledge of Grantha script has become scarce in the present age, instead of reproducing them exactly in that script, we have printed the Sanskrit words in Devanāgarī. We have not altered even a single letter of the commentary itself. Although many have commented upon *Tirumālai*, this stands foremost among authoritative commentaries agreeable to the heart of Śrī Svāmi Deśika. Those who study it can see how, throughout the work, the author draws upon the doctrines of Śrī Bhagavad Rāmānuja, especially the *Gītā Bhāṣya*, *Śrībhāṣya*, and other Śrīsūktis, to bring out the meanings.
+
+Many different stories concerning Śrī Toṇḍaraḍippoḍi circulate in the world. Their general outline is that he was first a great devotee, then for a short period fell into bad conduct, and later, by Emberumān's grace, reformed and attained a distinguished place in the Śrīvaiṣṇava world. This story is entirely fictitious. Even today, however learned, talented, or intellectually capable a person may be, society examines his private life before granting him honor. In an age resembling Kṛtayuga, when serious misconduct was almost unknown, if the faults attributed to this Āḻvār had truly existed, the elders and learned people of that time would never have dared to accept him as one of the foremost Āḻvārs. The great elders instruct that such tales were fabricated out of hostility toward him by malicious persons who hated Śrīvaiṣṇavism.
+
+Why, in particular, were such accusations made against him? Because he criticized other religions somewhat more severely than many others. Similar stories were fabricated and circulated about all those who strongly criticized rival systems. Did they not likewise cast a great slander upon Tirumaṅgai Mannan? The historical account is that Tirumaṅgai Āḻvār defeated the Buddhists in debate at Nāgappaṭṭinam and thereby won the golden image of the Buddha that stood in their vihāra; with it he constructed jeweled halls and ramparts at Śrīraṅgam. He did not steal it. Śrī Parāśara Bhaṭṭar himself refers to the matter in this very way in *Śrīraṅgarājastava* 1.36:
+
+**Śrīraṅgarājastava 1.36**
+
+**Original**
+
+जितबाह्यजिनादिमणिप्रतिमा अपि वैदिकयन् इव रङ्गपुरे ।  
+मणिमण्टपवप्रगणान् विदधे परकालकवि:, प्रणमेसहि तान् ॥
+
+**IAST Transliteration**
+
+jitabāhyajinādimaṇipratimā api vaidikayan iva raṅgapure |  
+maṇimaṇṭapavapraghaṇān vidadhe parakālakaviḥ, praṇamema hi tān ||
+
+**English Translation**
+
+The poet Parakāla, having conquered the jewel-images of the Jinas and other outsiders, as though making them Vedic, fashioned from them the jeweled halls and ramparts in the city of Raṅga. Let us indeed bow to those works.
+
+One should look carefully at the word *jita* - "conquered." Even when the matter is stated this clearly, expressions such as "Tirumaṅgai Āḻvār's kainkarya" being described as "Did I steal like Tirumaṅgai Āḻvār and perform service to the sacred rampart?" circulate only because the truth is unknown. Those who adhere to authoritative sources do not accept them.
+
+When an Āḻvār says of himself, "I wander according to the body You gave me that day," or "You covered me outside, wrapping me so as to conceal the wound," we do not therefore suppose that Nammāḻvār possessed an ordinary outward-looking vision. How could one who said, "eating that, it grows there," have outward-directed perception like ours? Rather, he speaks so as to reveal the Upaniṣadic teaching: *parāñci khāni vyatṛṇat svayambhūḥ tasmāt parāṅ paśyati nāntarātman* - "The Self-born turned the senses outward; therefore one sees outward and not the inner Self." Because he is "Māraṉ who made the Veda into Tamil," he sings while preserving the inner meaning of the Veda.
+
+In the same way, this Āḻvār naturally begins, "placing the senses under guard." Does that imply that until then he had never guarded his senses? Likewise, "when I had become a gambler and thief and joined rogues, when I sank in the net of women's fish-like eyes" is intended to speak of the general condition of worldly existence. His statements such as "I, the lowly one, have not a single excellence" belong to the discipline of *naicyānusandhāna*, contemplation of one's utter lowliness. They are not to be taken as historical confessions that those events literally occurred.
+
+Such special devotion arose toward this *Tirumālai* that a proverb itself came into existence: "One who does not know *Tirumālai* does not know Tirumāl." Tirumaṅgai Āḻvār is said to have held such affection for Toṇḍaraḍippoḍi and for the flower and tulasī gardens he maintained that, when the construction of the rampart threatened to cut across them, leaving half within and half outside, Tirumaṅgai allowed the wall on that side alone to deviate from the architecturally straight line so that the garden could remain within the enclosure. That wall was accordingly called "Aḍaiyavaḷaintān" - "he who curved around to include [it]" - and Toṇḍaraḍippoḍi's service was enabled to continue.
+
+Likewise, in the verse, "If we could obtain the chance to dance where Toṇḍaraḍippoḍi dances, singing and calling 'Araṅgā! O!'" (*Perumāḷ Tirumoḻi* 2.2), it is said that Śrī Kulacēkara Perumāḷ had this very Āḻvār in his heart. Thus this supreme Bhāgavata received the distinction of being explicitly mentioned by another Āḻvār in his own divine composition, comparable to Śrī Viṣṇucitta's mention of Celvanampi: "Like the wealthy one, Abhimānatunga, lord of beautiful Kōṭṭiyūr, in whom there is no crooked conduct, O Tirumāl, I too am Your servant from of old" (*Periyāḻvār Tirumoḻi* 1.1.11).
+
+**Toṇḍaraḍippoḍi Āḻvār and Śrī Svāmi Deśika**
+
+It is appropriate now to show a few of the places that come to mind in which Śrī Svāmi Deśika cites and explains this *Tirumālai* in his *rahasya* works.
+
+**1. In the Caramaśloka Adhikāra of Śrī Rahasyatrayasāra**
+
+When explaining the word *mokṣayiṣyāmi* - "I shall liberate you" - Śrī Deśika reveals the Lord's intention in this way: "Do not grieve over anything any longer. Contemplate, 'We roam triumphantly over the very heads of Yama's servants' (*Tirumālai* 1); 'For us there is nothing here of the tormenting hell or weakened Yama' (*Tiruvāymoḻi* 5.2.1); and 'Can Yama count the offenses of one who has broken and passed beyond his claim?' (*Tirucchanda Viruttam* 116). Being satisfied that subjection to Yama and the like no longer exists and that the sovereignty of kainkarya is entering one's possession, remain like one waiting for a welcome and beloved guest, thinking, 'My mind has a single longing - to see the great Vaikuṇṭha' (*Tiruvāymoḻi* 9.3.7). Such is the intention of the Refuge-giver."
+
+It is noteworthy that *Tirumālai* is cited before all the others. In the expression "like one waiting for a welcome guest," the Ācārya has in mind the verse from *Itihāsa-samuccaya* 6.37, which he himself cites in the *Sva-niṣṭhābhijñāna Adhikāra*:
+
+**Original**
+
+प्रायेणाकृतकृत्यत्वाद् मृत्योरुद्विजते जनः ।  
+कृतकृत्याः प्रतीक्षन्ते मृत्युं प्रियमिवातिथिम् ॥
+
+**IAST Transliteration**
+
+prāyeṇākṛtakṛtyatvād mṛtyor udvijate janaḥ |  
+kṛtakṛtyāḥ pratīkṣante mṛtyuṃ priyam ivātithim ||
+
+**English Translation**
+
+Ordinary people tremble before death because they have not done what must be done; those who have fulfilled what must be fulfilled await death like a beloved guest.
+
+The condensed meaning is that one who has performed śaraṇāgati should remain free of burden and anxiety.
+
+**2. In the Prasādana Parvan of Śrī Paramapada Sopāna**
+
+Śrī Deśika cites both the first and twelfth pāsurams together when explaining that prapannas neither suffer at the hands of Yama's servants nor dwell in Yama's world, hell. He says: "That one accepted by Bhagavān is not subject to Yama and the like may be known from texts such as *parihara madhusūdana-prapannān* - 'Keep away from those who have taken refuge in Madhusūdana' (*Viṣṇu Purāṇa* 3.7.14); *devaṃ śārṅgadharaṃ viṣṇum* (*Vāmana Purāṇa* 99.43); 'For us there is nothing here of the tormenting hell or weakened Yama'; 'Can Yama count the offenses of one who has broken and passed beyond his claim?'; 'We roam triumphantly over the very heads of Yama's servants' (*Tirumālai* 1); and 'Hell itself becomes heaven for those who possess the Names of the Lord' (*Tirumālai* 12)." Observe that he brings in yet another pāsuram from *Tirumālai* here.
+
+**3. In the Adhikārivibhāga Adhikāra**
+
+The Āḻvār reveals that, because of his immersion in the arcā incarnation, he prefers remaining here, performing service to Tiruv-araṅgan, and tasting that nectar. Śrī Deśika explains that prapatti is open to all qualified persons, accomplishes every desired end, is easy, is performed once, acts swiftly, cannot be obstructed, and - like the binding of the Brahmāstra - does not tolerate the application of another independent means for the same fruit. For one who has adopted prapatti in accordance with his eligibility, there is no separate obstacle to full experience. Therefore, from the very moment of prapatti, such statements as "What deficiency is there for me who wander here?" (*Tiruvāymoḻi* 8.10.4), "Apart from this taste, even if I went and obtained the delight of ruling Indra's world, I would not desire it" (*Tirumālai* 2), "Why abandon the fine hare and pursue the crow?" (*Siriya Tirumaḍal* 3-4), and the Rāmāyaṇa declaration, "O king, my supreme love is permanently established in you; O hero, my devotion is fixed, and my disposition does not go elsewhere," express an intention to remain in this very body and experience kainkarya.
+
+That intention arises from one's own approval of the association with the arcā form and the like. Accordingly, the body is retained by the Lord until the end fixed for it, conditioned by place, time, and embodied nature. Kainkarya here is the first emergence of the fruit, while mokṣa culminating in perfectly complete kainkarya is the full fruit.
+
+When Śrī Rāma asked Hanumān, "Will you come with Me to Śrī Vaikuṇṭha?" Hanumān is understood to have answered that he preferred to remain here, continually uttering Rāma's sacred names and meditating upon His divine form. In the same way, the Āḻvār reveals in this pāsuram that he prefers to remain here performing tulasī-garland service to Tiruv-araṅgan.
+
+Śrī Kūrattāḻvān says in *Atimānuṣastava* 32:
+
+**Original**
+
+ननु बभूविथ राघवत्वे यस्तावकं चरितम् अन्वहम् अन्वभुङ्ग ।  
+सोऽत्रैव हन्त ! हनुमान् परमां विमुक्तिं बुद्धयाऽवधूय चरितं तव सेवतेऽसौ ॥
+
+**IAST Transliteration**
+
+nanu babhūvitha rāghavatve yas tāvakaṃ caritam anvaham anvabhuṅga |  
+so'traiva hanta hanumān paramāṃ vimuktiṃ buddhyāvadhūya caritaṃ tava sevate'sau ||
+
+**English Translation**
+
+Indeed, when You became Rāghava, Hanumān continually tasted Your deeds day after day. Ah! Even now he remains here, deliberately setting aside the highest liberation and serving Your story.
+
+We too have explained this at length while commenting on that verse. Śrī Parāśara Bhaṭṭar similarly says in *Śrīraṅgarājastava* 1.57:
+
+**Original**
+
+हनुभूषविभीषणयोः स्याम् यतमाविह मोक्षम् उपेक्ष्य ।  
+रघुनायकनिष्क्रयभूतं भुवि रङ्गधनं रमयेते ॥
+
+**IAST Transliteration**
+
+hanubhūṣavibhīṣaṇayoḥ syāṃ yatamāv iha mokṣam upekṣya |  
+raghunāyakaniṣkrayabhūtaṃ bhuvi raṅgadhanaṃ ramayete ||
+
+**English Translation**
+
+May I become one of Hanumān and Vibhīṣaṇa, who, setting aside mokṣa here, delight in the treasure of Raṅga on earth, the recompense left by the Lord of the Raghus.
+
+In the pāsuram, the phrase "ruling Indra's world" refers to Śrī Vaikuṇṭha of Emberumān Himself, the possessor of supreme sovereignty and the ultimate referent of the word *Indra*. The name *Indirā* belongs to Periya Pirāṭṭiyār, and Śrī Sudarśana Sūri, the Śrutaprakāśikācārya, cites the Upaniṣadic statement *tam id indraṃ santam indra ity ācakṣate* to explain that the word ultimately indicates Emberumān. This should be remembered here.
+
+Śrī Bhaṭṭar, in the *Śrīraṅganātha Stotra*, can indeed use "Indra's world" in the sense of heaven:
+
+**Original**
+
+न जातु पीतामृतमबर्च्छिदानां नाकौकमां न्नदनवाटिकासु ।  
+रङ्गेश्वर! त्वत्पुरम् आश्रितानां रथ्याशुनाम् अन्यतमो भवेयम् ॥
+
+**IAST Transliteration**
+
+na jātu pītāmṛtam abarcchidānāṃ nākaukasaṃ nandana-vāṭikāsu |  
+raṅgeśvara! tvatpuram āśritānāṃ rathyāśunām anyatamo bhaveyam ||
+
+**English Translation**
+
+O Lord of Raṅga! May I never become one of the heaven-dwellers who drink nectar in the groves of Nandana; rather, may I become even one among the street-dogs that have taken refuge in Your city.
+
+Yet in this pāsuram the intended sense is Śrī Vaikuṇṭha. A fuller discussion may be seen in our commentary on the *Śrīraṅgarājastava*.
+
+The meaning of the line "Apart from this taste, even if I were to go and obtain the delight of ruling Indra's world, I would not want it, O Lord who dwells in the great city of Araṅgam!" is established by an *a fortiori* reasoning in *Pādukāsahasram* 979:
+
+**Original**
+
+समाश्रितानां मणिपादुके! त्वं विपश्चितां विष्णुपदेऽप्यनास्था ।  
+कथं पुनस्ते कृतिनो भजेरन् वासादरं वासवराजधान्याम् ॥
+
+**IAST Transliteration**
+
+samāśritānāṃ maṇipāduke! tvaṃ vipaścitāṃ viṣṇupade'py anāsthā |  
+kathaṃ punas te kṛtino bhajeran vāsādaraṃ vāsavarājadhānyām ||
+
+**English Translation**
+
+O jeweled Pādukā! The wise who have taken refuge in you have no attachment even to Viṣṇu's supreme abode; how then could those blessed ones develop any desire to dwell in Indra's capital?
+
+This should be savored. If Toṇḍaraḍippoḍi has no interest even in Śrī Vaikuṇṭha when it would mean losing the service of Śrīraṅganātha here, how could he possibly turn his attention toward the comparatively useless world of the ordinary Indra?
+
+**4. In the Virakti Parvan of Śrī Paramapada Sopāna**
+
+When teaching detachment by explaining the defects in longevity, health, and worldly prosperity - none of which can produce true fulfillment - Śrī Deśika says that the aggregate of one's own and others' bodies, which serves both as the enjoyer's field of enjoyment and as the instruments of enjoyment, is seen by the discerning as deserving a judgment opposite to "good": it is filled with extreme suffering, utterly contemptible, and possesses a life "flickering like lightning." He supports this with many authorities: the *Garbhopaniṣad* statement that the body is made of seven constituents, bears three impurities, and arises from semen and blood; Manu's image of it as a structure whose posts are bones and which is bound together by sinews; the *Viṣṇu Purāṇa* description of flesh, blood, pus, excrement, and urine; Bhagavad Gītā 9.33, "this impermanent and joyless world"; statements that the earth, possessions, and human life perish; the comparison of human life to a plantain trunk; warnings that death draws ever nearer and stands over one's head; the daily impurity of urine and feces; and the Āḻvārs' descriptions, "building a wall with flesh," "this vile body," "this wound-filled body," and "the bodies in which enduring souls dwell are as unstable as lightning." Among these authorities he also cites *Tirumālai* 3, "The span declared by the Vedic text is one hundred years." Thus he explicitly adduces the third pāsuram of *Tirumālai* while establishing this teaching.
+
+**5. The fourth pāsuram in the Prabhāvarakṣā Adhikāra**
+
+The fourth pāsuram of *Tirumālai* is taken up and explained in many places. In the *Prabhāvarakṣā Adhikāra*, Śrī Deśika explains that even a person whose *mahāviśvāsa* - the great confidence that Emberumān will never abandon me, who have surrendered - is somewhat deficient will be reassured by the Refuge-giver, brought to firm confidence, and ultimately protected.
+
+He says: "Even a *prapannābhāsa* of weak confidence will ultimately be protected by Sarveśvara. How? In accordance with statements such as, 'He by whom the two syllables *Hari* have been uttered even once has girded himself for the journey to mokṣa' (*Śrī Viṣṇudharma* 70.84; *Haryaṣṭaka* 1); the verses of Śrī Yāmunācārya beginning *tvad-aṅghrim uddiśya* and *udīrṇa-saṃsāra*; and the *Tirumālai* statement beginning 'Standing amidst the accumulated, powerful karmas...' (4), the Lord will bring the means to completion within the proper time allotted to him and will protect him. Śrī Śāṇḍilya Bhagavān therefore tells Devala: 'A long succession of births has gone uselessly for you. Taking one birth among them into consideration, now seek refuge.'"
+
+Kṣatrabandhu, though born a prince, was banished from the kingdom by his father because of his evil deeds. He wandered in the forest like a primitive tribesman, eating whatever came to hand, even human flesh. By the power of the sacred name "Śrī Govinda," taught to him by a Maharṣi - perhaps Nārada - he came to understand his condition. The *Śrī Viṣṇudharma*, chapter 97, relates that in a subsequent birth he remembered his former life, performed śaraṇāgati, and attained mokṣa. The Āḻvār refers to this in the pāsuram. Those who study both works will see that the whole *Tirumālai* is in close accord with the *Śrī Viṣṇudharma*. That work contains the Mudgala episode, the glory of the Divine Name, and many related teachings.
+
+Here one should contemplate Śrī Deśika's *Tātparyacandrikā* statement on Gītā 9.31: *yathā ca pāpiṣṭhaḥ kṣatrabandhur bhagavannāmaprabhāvād anantarajanmani jātiṃ smaran tīvrānirvedo bhagavantaṃ śaraṇam upagamya vyamucyata* - "Just as the exceedingly sinful Kṣatrabandhu, through the power of Bhagavān's Name, remembered his previous birth in the next life, attained intense remorse, took refuge in Bhagavān, and was liberated."
+
+**6. Nāma-saṅkīrtana does not license continuing offenses**
+
+In the same *Prabhāvarakṣā Adhikāra*, Śrī Deśika explains that one who goes on continuously committing offenses against Bhagavān, Bhāgavatas, and Ācāryas cannot expect to be set right merely by singing Bhagavān's names. He first states that, so long as their inner state is not known, those who outwardly assume a Bhāgavata appearance while lacking inner affection - like a tiger leaping while covered in a cowhide - are to be treated according to their name and visible form, just as Uparicara and others treated certain persons until their asuric nature became manifest. He then cites several Purāṇic authorities and the *Tirumālai* verse:
+
+> "Standing amidst the massed, powerful karmas, by the Name of three syllables, Kṣatrabandhu that very day found the supreme destination. Even after obtaining our mad Lord of Araṅgam, who shows compassion to those who have become His servants to this extent..." (*Tirumālai* 4)
+
+Such statements mean that, provided there is no hatred of Bhagavān, His nāma-saṅkīrtana is supremely purifying even if: (1) one's āstikya is weak; (2) like a child, one does not know the meaning; (3) there is no deliberate intention, as in an involuntary utterance; (4) the Name is uttered in a conventional designation, in jest, or with some other intention; (5) another desired fruit is also connected with the utterance; or (6) other faults are present. They do **not** mean that a person may deliberately revile Bhagavān and, by singing His Name in the course of that reviling, have the sin removed. Reviling Bhagavān is itself enumerated among grave offenses. This is how the statement "however it is uttered, it yields delight" (*Tiruvāymoḻi* 7.9.11) must be understood without contradiction to śāstra. Since *Tirumālai* repeatedly proclaims the greatness of nāma-saṅkīrtana, this clarification is especially necessary.
+
+**7. In the Mūlamantra Adhikāra**
+
+When explaining the word *Nārāyaṇa*, Śrī Deśika again cites this pāsuram: "For this Lord, the nature expressed by *suhṛdaṃ sarvabhūtānām* - 'the friend of all beings' (Gītā 5.29) - is intrinsic and natural. A different attitude arises only because of the limiting condition created by the sentient being's transgression of His command. Even that changes through the slightest pretext. Hence they said, 'our mad Lord of Araṅgam who pities those who have become servants to this extent' (*Tirumālai* 4)."
+
+Two questions might be raised: How can One who is naturally compassionate form the intention to punish a wrongdoer? Would that not diminish His quality of mercy? And can the immeasurable faults committed from beginningless time really be removed by so slight a pretext as performing śaraṇāgati? Observe how Śrī Toṇḍaraḍippoḍi's revelation is used to answer both questions.
+
+**8. In Śrī Tattvatraya Cuḷakam**
+
+At the end of the explanation of Īśvara, Śrī Deśika says: "Here one should also contemplate the division of His body into cit and acit. If acts such as self-surrender are performed with this clarity, there is no cause for later regret. Even if they were performed without such clarity, the supremely compassionate 'our Lord of Araṅgam who pities those who have become servants to this extent' (*Tirumālai* 4) will, without delay, grant the hand of knowledge and bring the person to completion with this very clarity."
+
+Discrimination among the three realities is needed by the one who has surrendered; indeed it is placed foremost in the *Arthapañcaka*. Yet even if that clarity was absent at first, Emberumān Himself will arrange for knowledge to arise and, because the person has surrendered, will complete the means without allowing another birth and grant mokṣa. Śrī Deśika explains this by drawing upon *Tirumālai*.
+
+**9. In the Sva-niṣṭhābhijñāna Adhikāra**
+
+When Śrī Deśika gives the signs by which a surrendered person may know whether he is firmly established in the means, he incorporates the sense of the fourth *Tirumālai* pāsuram into a long sentence. One sign is the firm understanding that neither oneself nor anyone other than Sarveśvara is one's refuge. Another is that, even on seeing causes of fear extending as far as death, one remains in the disposition taught by the verse:
+
+**Original**
+
+प्रायेणाकृतकृत्यत्वाद् मृत्योरुद्विजते जनः ।  
+कृतकृत्याः प्रतीक्षन्ते मृत्युं प्रियमिवातिथिम् ॥
+
+**IAST Transliteration**
+
+prāyeṇākṛtakṛtyatvād mṛtyor udvijate janaḥ |  
+kṛtakṛtyāḥ pratīkṣante mṛtyuṃ priyam ivātithim ||
+
+**English Translation**
+
+People generally tremble before death because they have not done what must be done; those who have fulfilled what must be fulfilled await death as they would a beloved guest.
+
+That is, because ordinary people have failed to perform such essential acts as śaraṇāgati, they fear Yama. The surrendered, by contrast, wait without anxiety, as though asking, "When will Yama come?" like people awaiting a welcome guest. If a person is free of the anxious lament, "What is going to happen to me after this body?" and is content because the desired goal is assured, he may know that he has stability in the means. In the word "free from lamenting," those deeply grounded in the Āḻvārs' revelations will recognize the *Tirumālai* phrase "melting and wasting away merely for the sake of the body" (4).
+
+**10. Knowing firmness in the puruṣārtha**
+
+In the same Adhikāra, when explaining how one can know whether there is firmness regarding the puruṣārtha, Śrī Deśika cites:
+
+**Original**
+
+उत्पत्ति-स्थिति-नाशानां स्थितौ चिन्ता कुतस्तव? ।  
+यथोत्पत्तिः यथा नाशः, स्थितिः तद्वद् भविष्यति ॥
+
+**IAST Transliteration**
+
+utpatti-sthiti-nāśānāṃ sthitau cintā kutas tava? |  
+yathotpattiḥ yathā nāśaḥ, sthitis tadvad bhaviṣyati ||
+
+**English Translation**
+
+Of birth, continued existence, and destruction, why should you worry about continued existence alone? Just as birth and destruction take place, so too continued existence will occur in its appointed manner.
+
+Neither you nor anything else came into being after consulting you, nor will they perish after consulting you. However long and in whatever condition each thing is to remain, it will proceed without your autonomous effort according to Emberumān's saṅkalpa.
+
+He then cites the *Śāntiparvan* (339.15):
+
+**Original**
+
+आसीनं श्रीः कञ्चिद् उपतिष्ठति । कर्मी कर्मानुसृत्यापि न प्राश्यम् अधिगच्छति ॥
+
+**IAST Transliteration**
+
+āsīnaṃ śrīḥ kañcid upatiṣṭhati | karmī karmānusṛtyāpi na prāśyam adhigacchati ||
+
+**English Translation**
+
+Prosperity may of itself approach one who sits doing nothing; another, though laboring according to his work, may fail even to obtain food to eat.
+
+On one side, Lakṣmī may voluntarily come to a person who does no work at all. On the other, a man may labor all day and yet, as the proverb says, "the unlucky face gets no work; even if work comes, the wage does not." Bound by the force of his own karma, he may fail even to obtain enough to fill his stomach.
+
+Therefore, regarding bodily maintenance and similar matters carried out by Īśvara in dependence upon the particular prārabdha karma, one should be free of anxious "melting." Even if one worries, nothing will happen except according to Īśvara's intention. If, maintaining this awareness, one remains free from elation and grief, develops relish for kainkarya - the supreme attainable end appropriate to one's true nature - and displays urgency for its attainment, one may know that one has firmness in the immeasurable supreme puruṣārtha.
+
+In the middle of this long statement Śrī Deśika has the same pāsuram in mind, and thereby effectively comments also on the *Tirumālai* 5 passage: "While eating and lying down, melting and wasting away merely for the body, they despise the food of servants who, becoming the servants of Him whose chest bears the cool tulasī garland, sing, dance, undertake service, and drink that nectar."
+
+**11. In Paramatabhaṅga**
+
+In the *Samudāya-doṣa Adhikāra* of *Paramatabhaṅga*, Śrī Deśika cites *Tirumālai* 8 in the middle of a long sentence. After concluding that "heterodox systems are like regions of darkness at the junction illuminated by the sun of the Veda," an objection arises: Is it proper to speak this way? Are we to cling to one Vedic religion and reject every other system? Did not the Vedic Maharṣis themselves command people to preserve the established customs of various communities and instruct kings to punish those who violate them? If so, should not all religious systems be accepted as established by authority?
+
+Śrī Deśika answers that the Maharṣis' injunctions to preserve customary rules do not concern *pāṣaṇḍa* religions that reject Vedic authority. They concern particular arrangements established by Vedic people in conformity with dharma, much as guild or institutional regulations may be fixed for the protection of abundant dharma. This distinction is well known in the Dharmaśāstras. Otherwise one would contradict passages such as Manu 4.30:
+
+**Original**
+
+पाषण्डिनो विकर्मस्थान् बैडालव्रतिकान् शठान् ।  
+हैतुकान् बकवृत्तीन् च वाङ्मात्रेणापि नार्चयेत् ॥
+
+**IAST Transliteration**
+
+pāṣaṇḍino vikarmasthān baiḍālavratikān śaṭhān |  
+haitukān bakavṛttīṃś ca vāṅmātreṇāpi nārcayet ||
+
+**English Translation**
+
+One should not honor even verbally those who reject Vedic authority, those established in forbidden conduct, hypocrites who assume a religious appearance, the obstinate and deceitful, rationalists who demand a reason against every injunction, or those whose conduct resembles that of a heron.
+
+The commentary explains these types: those who refuse to accept the Vedas as authority; those who abandon their proper dharmas and adopt others' duties as superior; those who assume an outwardly religious disguise like a cat wearing rudrākṣa beads; stubborn persons who refuse to relinquish a wrong view even after repeated instruction; persons who become confused by asking of every injunction "Why must this be done?"; and those like a heron that lets small fish pass while waiting to seize a large one, abandoning lesser wrongs only to commit greater harms. One should not even flatter such people with empty polite words such as "Are you well?"
+
+Yājñavalkya Smṛti 1.130 similarly says to avoid the ostentatious, the rationalistic disputant, hypocrites, pāṣaṇḍins, and those of heron-like conduct; a *dambhin* is one who performs religious acts for public praise. *Viṣṇu Purāṇa* 3.18.105 says, "Even through conversation with them, men go to hell" - referring to persons who adopt religious disguises such as matted locks or plucked heads. These authorities would be contradicted if all such systems were equally authoritative. Śrī Deśika then cites *Tirumālai* 8, "the hateful Jains, the shaven-headed ones, and the ill-fated Śākyas."
+
+In that pāsuram Śrī Toṇḍaraḍippoḍi says, in essence: "If they speak intolerable things against You, it becomes itself a disease; if they come within my reach as a target, and if it is possible, cutting off their heads right there is the proper act, O Lord of the great city of Araṅgam!" Because the Āḻvār expressed his inner conviction rather sharply, the external and distorted schools could not bear it, and malicious slanders about deeds he never committed were fabricated against him. In truth he was expressing the śāstric principle *yathāśakti nigṛhṇīyād devatā-guru-nindakān* - "One should restrain, to the extent of one's legitimate power, those who revile the Deity and the Guru." This is precisely why he qualifies his statement with "if they come within my reach" and "if it is possible."
+
+**12. In Śrī Tattvamātṛkā - on the liberated**
+
+In a very long passage explaining the liberated souls, Śrī Deśika says that the *muktas* are those who, by the Lord's grace - "the Lord who comes into the midst and takes us up for salvation" - become "endowed with Śrī while still in the womb" (*Tirumālai* 11), and receive liberation from the One who "sets the abode right." Though the *Tirumālai* pāsuram is not quoted there in full, it is clearly in his mind. He teaches that only one who receives the *jāyamāna-kaṭākṣa*, the gracious glance of Śrī Viṣṇu at the time of birth, is enabled to attain mokṣa in that very birth; by contrast, if the person is dominated by the glance and influence of other deities, saṃsāra continues, as implied by the Āḻvār's warning about a life that ends in ruin. Compare the pāsuram: "O you who, even in the womb, lacked the fortune to say 'the great temple, the walled Tiruv-araṅgam' - you are merely wasting your time!"
+
+**13. The gracious glance received in the womb**
+
+The Āḻvār describes the great danger that befalls those who lack this fortune in the womb. The Ācārya, in the *Paradevatā-pāramārthya Adhikāra*, explains the benefit received by those who possess it. The supreme Bhāgavata Prahlāda Āḻvān naturally developed devotion to Emberumān while still in the womb by hearing the instruction that Śrī Nārada Bhagavān gave to his mother Kayādhu. Hence Prahlāda is called in the sampradāya *garbha-śrīmān*, "one endowed with Śrī in the womb."
+
+Śrī Deśika cites the *Śāntiparvan* (358.73, 77):
+
+**Original**
+
+जायमानं हि पुरुषं यं पश्येन्मधुसूदनः ।  
+सात्त्विकः स तु विज्ञेयः स वै मोक्षार्थचिन्तकः ॥
+
+पश्यत्येनं जायमानं ब्रह्मा रुद्रोऽथवा पुनः ।  
+रजसा तमसा चास्य मानसं समभिप्लुतम् ॥
+
+**IAST Transliteration**
+
+jāyamānaṃ hi puruṣaṃ yaṃ paśyen madhusūdanaḥ |  
+sāttvikaḥ sa tu vijñeyaḥ sa vai mokṣārthacintakaḥ ||
+
+paśyaty enaṃ jāyamānaṃ brahmā rudro'thavā punaḥ |  
+rajasā tamasā cāsya mānasaṃ samabhiplutam ||
+
+**English Translation**
+
+The person whom Madhusūdana beholds at birth should be known as sāttvika; he is one who thinks upon the goal of mokṣa. But if Brahmā or Rudra beholds him at birth, his mind becomes overwhelmed by rajas and tamas.
+
+Thus those blessed in the womb receive the glance of Madhusūdana, which subdues rajas and tamas, and become seekers of mokṣa; those dominated by the glance of Brahmā or Rudra remain subject to rajas and tamas. All this clearly has the Āḻvār's pāsuram in view.
+
+**14. Kārpaṇya as an aṅga of śaraṇāgati**
+
+Kārpaṇya is one of the five aṅgas of śaraṇāgati. In the *Parikara-vibhāga Adhikāra*, the Ācārya explains it in three ways: (1) contemplation of the previously described *ākiñcanya* and related conditions; (2) the disappearance of pride that results from such contemplation; and (3) a pitiable disposition capable of evoking compassion. It serves to awaken the compassion of the Refuge-giver and, as the *Lakṣmī Tantra* 17.77 says, "through kārpaṇya the cessation of reliance upon other means is taught here"; therefore it also supports one's continued *ananyopāyatā*, dependence upon no other means.
+
+When explaining this again in the *Uttarakṛtya Adhikāra*, Śrī Deśika cites *Tirumālai* 25. Even if, through the special grace of the Refuge-giver, stages of the fruit such as direct realization arise for a person, as they did for Nammāḻvār, Nāthamuni, and others, he should still determine, "I know nothing of good or evil" and "Even if I know these things, I cannot remove these obstacles by myself." He must not allow the ākiñcanya appropriate to his dependent nature, continued existence, and activity to be destroyed. He should follow declarations such as *aham asmy aparādhānām ālayo'kiñcano'gatiḥ* - "I am the abode of offenses, possessed of nothing, with no other way" (*Ahirbudhnya Saṃhitā* 37.30) - and the Āḻvārs' statements: "I have performed no vow; I have no subtle knowledge"; "What can I do?"; "Remove my suffering - or even if You do not remove it, I have no other protector"; "I, Your servant, have no other refuge"; "I know no supporting branch for my life except You"; "following behind the cows"; "bathing and tending the three fires" (*Tirumālai* 25); "among the four classes"; "poor and alien"; "I have no other hold"; and "if You do not ward off the suffering You have given." The same trace of kārpaṇya appears in Yāmunācārya's *na dharmaniṣṭho'smi* - "I am not established in dharma."
+
+From this it becomes clear that even though Śrī Toṇḍaraḍippoḍi Āḻvār duly performed the Agnihotra and all the other obligatory rites incumbent upon a Brāhmaṇa, he spoke as he did in order to reveal his ākiñcanya, ananyagativatva, the pitiable state that evokes compassion, and the loss of pride that follows from them.
+
+**15. The same point in the Prabhāva-vyavasthā Adhikāra**
+
+Śrī Deśika states the same principle in another way: "Statements such as Yāmunācārya's 'I am not established in dharma' and *Tirumālai* 25, 'I have concealed the distinguished Brāhmaṇa state that bathes and tends the three fires,' say only that there is no capacity for karma-yoga and the other independent disciplines. They do **not** say that one should abandon observance of Bhagavān's commands to the best of one's ability."
+
+**16. The same point in the Caramaśloka Adhikāra**
+
+Śrī Deśika explains still further: If one were to hold that "the renunciation of the very forms of the dharmas called karma-yoga, jñāna-yoga, and bhakti-yoga is itself an aṅga of prapatti," then prapatti could no longer be open to all. For only a person actually capable of performing those dharmas could be commanded to renounce them. Such a view contradicts the well-attested aṅga called kārpaṇya and the sampradāya doctrine of eligibility precisely for the *akiñcana*, established in statements such as "I, Your servant, have no refuge," "among the classes," "bathing and tending the three..." (*Tirumālai* 25), and "I am not established in dharma." Because Śrī Deśika expressly invokes the sampradāya as authority here, the intention of the earlier Ācāryas is also established to be the same.
+
+**17. Bhāgavata-apacāra and *Tirumālai* 37**
+
+Our siddhānta holds that prapannas must conduct themselves with unwavering love toward the Lord's true devotees, just as they bear boundless love toward Emberumān Himself. Offense toward Bhāgavatas is far more terrible than offense toward Bhagavān. This is explained in many sampradāya works. After showing from authoritative texts that the true Śrīvaiṣṇava is one who bows and seeks forgiveness even when a Bhāgavata criticizes him, whether with cause or without cause, though he himself has committed no fault, Śrī Deśika cites a Śrīsūkti of Toṇḍaraḍippoḍi in the *Aparādha-parihāra Adhikāra*.
+
+He first gives a verse from *Itihāsa-samuccaya* 30.100:
+
+**Original**
+
+घ्नन्तं शपन्तं परुषं वदन्तं यो ब्राह्मणं न प्रणमेद् यथाऽहम् ।  
+स पापकृद् ब्रह्मदवाग्निदग्धो वध्यश्च दण्ड्यश्च न चास्मदीयः ॥
+
+**IAST Transliteration**
+
+ghnantaṃ śapantaṃ paruṣaṃ vadantaṃ yo brāhmaṇaṃ na praṇamed yathā'ham |  
+sa pāpakṛd brahmadavāgnidagdho vadhyaś ca daṇḍyaś ca na cāsmadīyaḥ ||
+
+**English Translation**
+
+Even if a Brāhmaṇa strikes him, curses him, or speaks harshly to him, one should bow to that Brāhmaṇa as I bowed to Bhṛgu. One who does not is a sinner, burned by the forest-fire of offense against a Brāhmaṇa; he deserves punishment and is not one of Mine.
+
+Śrī Deśika explains that such a person becomes excluded from Bhagavān's affectionate regard. Though outwardly of Śrīvaiṣṇava nature, he loses the intimate Bhāgavata-servitude that constitutes his very identity and loses the natural qualities of śama, dama, and the like. This very loss is his "slaying" and "punishment." Toṇḍaraḍippoḍi Āḻvār, who relished Bhāgavata-servitude as the definition of his own nature, reveals the horror of exclusion from Bhagavān's affection in the words, "They will not say, 'Alas, this poor fellow is our boy!' Ah, how cruel!" (*Tirumālai* 37).
+
+The expression *brahma-davāgni-dagdhaḥ*, "burned by the forest-fire of offense against a Brāhmaṇa," is also the source for Śrī Deśika's frequent description of a person repeatedly guilty of offense against a knower of Brahman as being "like a burned cloth," and for the *dagdha-paṭavat* imagery found in the *Śrībhāṣya* and elsewhere. Because the name "Toṇḍaraḍippoḍi" is meaningful in the fullest sense, Śrī Deśika says that "Bhāgavata-servitude was relished by him as the very definition of his identity."
+
+**18. The same pāsuram in the Siddhopāya-śodhana Adhikāra**
+
+Śrī Deśika explains that in matters of siddhānta and sampradāya established by the śāstras, one should not engage in empty obstinacy like the *haitukas*; association with such disputants is itself to be avoided. Conversation with them can make a person, as Gītā 7.15 says, one whose knowledge has been stolen by māyā - it can "make him see and lose his understanding" - and remove him from all four classes whom Īśvara calls "My devotees." It can reduce him to the condition expressed in *Tirumālai* 37, where the Lord's people will not even say, "He is our poor boy," and place him among the group excluded from Bhagavān's affection described by *na māṃ duṣkṛtino mūḍhāḥ prapadyante* (Gītā 7.15).
+
+**19. *Tirumālai* 38 - "abandoning the superior-seeming objects"**
+
+Śrī Deśika cites and explains this pāsuram in many places. In the *Rahasya Navanīta*, he says that the duty of the qualified person is, in accordance with "abandoning the superior-seeming object" (*Tirumālai* 38), to become endowed with discrimination and the other necessary qualities and, according to the teaching of the verse beginning "the herds of bulls," to submit a petition to the eternal-dharma Lord who is the refuge of all worlds.
+
+The pāsuram is:
+
+> "Abandoning the apparently superior object, deeply realizing the truth, understanding the proper manner, restraining the five senses within, shaving the head down to the root, You seem to delight in the idle ones who live at Your threshold, O Lord of Araṅgam surrounded by encircling waters!" (*Tirumālai* 38)
+
+The expressions "realizing" and "understanding" reveal discrimination regarding what is to be accepted; "abandoning" and "shaving the head" reveal knowledge of what must be relinquished; "restraining the five senses within" reveals the manner in which a prapanna should live; and "the idle ones who live at Your threshold" reveals the prapannas who, having performed śaraṇāgati as the final means, live thereafter precisely through it. In the expression *svāmi-svīkṛta-yad-bharo'yam alasaḥ* in the discussion of complete prapatti, the word *alasaḥ*, "idle," explains this very *cōmbar* of the pāsuram.
+
+Similarly, in the *Niryāṇa Adhikāra*, Śrī Deśika says: "The qualified person who has obtained this niṣṭhā will, in accordance with 'You delight in the idle ones who live at Your threshold' (*Tirumālai* 38), remain at all times exceedingly dear to Sarveśvara, the Lord of Śrī."
+
+**20. The meaning of *kāmbaṟa* in *Tirumālai* 38**
+
+If one wants the explanation of the word *kāmbaṟa*, one should study the *Kṛtakṛtya Adhikāra*. Śrī Deśika explains: Because Sarveśvara, accepted as the already-existing means in the injunction "Take refuge in Me alone" (Gītā 18.66), makes the resolve to grant the fruit in "I shall liberate you from all sins," the surrendered person should look upon this trustworthy, capable Lord who has become the means and be free from doubt and fear concerning the attainment of the fruit. He should look upon the other puruṣārthas he has abandoned "to the very end," the alternative means he has abandoned *kāmbaṟa* - utterly, so that they can never sprout again - and the supreme puruṣārtha he is about to obtain as effortlessly as a destitute person finds a great hidden treasure, and should remain delighted at heart.
+
+If the hair on one's head is merely shaved, it grows again. But where baldness has destroyed it at the root, it does not sprout again. In the same way alternative means must be abandoned with *apunarudaya*, no future resurgence. Like the Brahmāstra, prapatti requires no assistance from another independent means. This is the intended purport of *parityajya* in Gītā 18.66.
+
+**21. The "idle ones at the threshold" and the creatures of Ayodhyā**
+
+In *Abhayapradāna Sāra*, while expanding the purport of śaraṇāgati, the question arises: How did Rāma protect even all the moving and nonmoving beings living in Ayodhyā? Śrī Deśika answers by citing the sense of *Varadarājastava* 69:
+
+**Original**
+
+tvām āmananti kavayaḥ karuṇāmṛtābdhe! jñānakriyābhajanalabhyam, alabhyam anyaiḥ |  
+eteṣu kena varadottarakosalasthāḥ pūrvaṃ sadūrvam abhajanta hi jantavas tvām ||
+
+**English Translation**
+
+O Varada, ocean of the nectar of compassion! The poets declare You attainable through knowledge, action, and devotion and unattainable by other means. By which of these did the creatures dwelling formerly in Uttara Kosala - down even to the blades of grass - worship You?
+
+He also recalls Nammāḻvār's statement that in auspicious Ayodhyā every moving and unmoving being, without exception from grass and tiny ants onward, was brought to the good destination in Brahmā's world. These creatures had no eligibility even to discuss a deliberate spiritual means. Their mere residence within the Lord's domain became a sufficient connection for His later protection. This accords with the petition of the sages of Daṇḍakāraṇya to Rāma (*Araṇyakāṇḍa* 1.20):
+
+**Original**
+
+ते वयं भवता रक्ष्या भवद्विषयवासिनः ।  
+नगरस्थो वनस्थो वा त्वं नो राजा जनेश्वर ॥
+
+**IAST Transliteration**
+
+te vayaṃ bhavatā rakṣyā bhavadviṣayavāsinaḥ |  
+nagarastho vanastho vā tvaṃ no rājā janeśvara ||
+
+**English Translation**
+
+We, dwelling within Your domain, are to be protected by You. Whether we live in town or forest, You are our king and protector, O Lord of men.
+
+By destroying the Rākṣasas hostile to those sages and protecting the sages, Rāma shows that, when protection is sought on the basis of belonging to His domain and being an object of His affection, no separate autonomous means is needed; it is enough that one's helpless dependence and lack of another refuge be manifest. According to the interpretation attributed to Tirukkaṇṇamaṅgai Āṇḍān, this reveals the sense of "You delight in the idle ones who live at Your threshold" (*Tirumālai* 38).
+
+Some among our predecessors seem also to have included the grass, ants, and other creatures of Ayodhyā within the phrase "the idle ones who live at the threshold." Since Śrī Deśika speaks of residence in the Lord's domain itself becoming a connection for a mode of later protection, this may be understood as a state prior to deliberate śaraṇāgati. That is also indicated by his description of them as creatures with no eligibility even to enter discussion of the means. Therefore the sampradāya teaches that, when Nammāḻvār says Rāma "led them to the good state in the land obtained by four-faced Brahmā," the Lord first conveyed these beings to the Sāntānika world, a region belonging to Brahmā's creation, established for them there a connection with the saving means, and only thereafter granted mokṣa.
+
+Kulacēkara's statement that Rāma "on that day raised the moving and unmoving to Vaikuṇṭha" is also compatible by the *adūra-viprakarṣa-nyāya*: because from that intermediate state they subsequently reached Śrī Vaikuṇṭha, the nearer and farther stages may be spoken of together. Śrī Deśika's intention is confirmed by the *Pādukāsahasram* verse saying that, after worshipping the Lord for fourteen years, the residents of Uttara Kosala attained the Sāntānika world, difficult even for Sanandana and the other sages to penetrate. Compare also *Sundarabāhu Stava* 125, where the Lord of Vṛṣaśaila is said to have led them to eternal Sāntānika worlds endowed with a glory culminating in sāyujya; see our commentary there for details.
+
+Tirukkaṇṇamaṅgai Āṇḍān was one of Śrīman Nāthamuni's disciples. This passage of *Abhayapradāna Sāra* suggests that he composed a work concerning the sampradāya.
+
+**22. Deliberate sins after śaraṇāgati and *Tirumālai* 40**
+
+Some appear to have misunderstood *sarvapāpebhyaḥ* in Gītā 18.66 to mean that deliberate sins committed after śaraṇāgati will not adhere and will produce no result. This does not accord with the *Śrībhāṣya* and related works. Śrī Rāmānuja cites the Vedic statement *nāvirato duścaritān nāśānto nāsamāhitaḥ* and accepts *uttarāgha-aśleṣa* - non-adhesion of sins arising after the saving means - only with regard to *prāmādika* sins, wrongs arising unintentionally through inadvertence.
+
+In enthusiasm to glorify śaraṇāgati, some began to argue: "Whatever sins may occur afterward are removed by this prior śaraṇāgati itself. That is precisely why the Lord said *sarvapāpebhyaḥ*. There is no need to restrict the word *sarva*." As authority they cited *Tirumālai* 40:
+
+> "O You whose chest bears Śrī! If they keep You shining in their minds and become persons whose minds cling to You, then even if they have accumulated karma by killing and burning all the living beings of the earth so that they tremble, they will not experience the fruit of that terrible karma, O Lord of the great city of Araṅgam!"
+
+We fully accept the greatness of śaraṇāgati. Nevertheless, the claim that even deliberate great offenses can be erased merely by a śaraṇāgati performed earlier is contrary both to authoritative texts and to the conduct of the learned. Therefore Śrī Deśika says in *Virodha-parihāra*, statement 95, that the phrase "they will not experience the fruit of the terrible karma" in the pāsuram beginning "O You whose chest bears Śrī" must be understood according to the rule taught by the authorities: complete removal of the fruit in the case of sins committed before prapatti; non-adhesion in the case of inadvertent sins afterward; and, in the case of deliberate post-prapatti sin, removal of the fruit through the appropriate course beginning with prāyaścitta. The verse is to be understood within that authoritative framework.
+
+**23. The greatness of the surrendered and *Tirumālai* 41**
+
+The greatness of śaraṇāgati and of the surrendered person is taught in many ways in authoritative sources. These statements must be understood in a straight manner compatible with both pramāṇa and sampradāya. Exaggerations such as "Whatever a surrendered person does is good; even when he acts wickedly, no consequence ever comes to him" may sound attractive, but they are not true. To establish the proper bounds of such claims, Śrī Deśika cites *Tirumālai* 41 in the *Prabhāva-vyavasthā Adhikāra*:
+
+> "If one says, 'O heavenly Lord whom even the dwellers in heaven cannot know!' or 'O One whose head bears the honey-dripping tulasī garland!' - then, even if such persons perform deficient acts and even cause others to perform deficient acts, if they give the remnant of the food they have eaten, is it not purifying?" (*Tirumālai* 41)
+
+The *Vihagendra Saṃhitā* says:
+
+**Original**
+
+नारायणैकनिष्ठस्य या या वृत्तिस्तदर्चनम् । यो यो जल्पः स स जपः, तद् ध्यानं यन्निरीक्षणम् ॥  
+तत्पादाम्बु अतुलं तीर्थम्, तदुच्छिष्टं सुपावनम् । तदुक्तिमात्रं मन्त्राग्र्यं तत्स्पृष्टम् अखिलं शुचि ॥
+
+**IAST Transliteration**
+
+nārāyaṇaikaniṣṭhasya yā yā vṛttis tad arcanam | yo yo jalpaḥ sa sa japaḥ, tad dhyānaṃ yan nirīkṣaṇam ||  
+tatpādāmbv atulaṃ tīrthaṃ, taducchiṣṭaṃ supāvanam | taduktimātraṃ mantrāgryaṃ tatspṛṣṭam akhilaṃ śuci ||
+
+**English Translation**
+
+For one whose steadfast devotion is to Nārāyaṇa alone, every activity is His worship; every utterance is japa; whatever he sees is meditation upon Him. The water associated with his feet is incomparable sacred water; what remains after his eating is exceedingly purifying; his very utterance is the foremost mantra; everything touched by him is pure.
+
+When explaining this passage in its proper sense, Śrī Deśika dwells at length on *taducchiṣṭaṃ supāvanam*, "the remainder of his food is greatly purifying," and says: "Therefore, the statement 'If they give the remnant of the meal they have eaten, is it not purifying?' (*Tirumālai* 41) concerns the Guru in the first instance. Even if taken more generally, it means only that those devoted to singing Bhagavān's names, even when their conduct is deficient because of defects of place, time, and circumstance, or even when they cause deficient acts, nevertheless give something purifying if they give the *śeṣa* remaining from the food they have partaken. If the word *śeṣa* is understood as the portion remaining in the serving vessel, as in the śrāddha exchange 'What is to be done with the remaining food?' - 'Let it be eaten together with those dear to you' - there is no conflict. The word *ucchiṣṭa* itself is used in śruti and other texts for a remainder of food that remains in the cooking or serving vessel after a portion has been taken."
+
+The natural sense of *śeṣa* is the portion remaining in the vessel in which the food was prepared or served. "The remnant of the meal" in this pāsuram intends the same. In the śrāddha injunction *sarvaṃ saśeṣam aśnīyāt* - "one should eat each item leaving a little remainder" - the remainder left on the leaf is also included, depending on the ritual context. The learned interpret such passages in accordance with place and context without violating the boundaries of śāstra. No one ordinarily eats another's saliva-contaminated remainder, nor would a proper person offer such a thing to others.
+
+Viṣvaksena too is a *śeṣāśana*, one who partakes of what remains after the Lord's offering, as Periyāḻvār says, "wearing Your yellow garment which You wore and discarded, and eating what remained in the vessel"; this does not mean that Viṣvaksena literally eats from the very same saliva-contaminated plate used by the Lord. If he did, after Viṣvaksena ate from that same vessel it could not again be used for Emberumān. Moreover, the pāsuram's intended meaning itself is different.
+
+Śrī Deśika renders the pāsuram into Sanskrit in *Tātparyacandrikā* 17.10:
+
+**Original**
+
+दिव्यैरवेद्यविभवेति यदि ब्रुवन्ति माध्वीमनोज्ञतुलसीक यदीति चाहुः ।  
+ऊनक्रिया अपि परानपि कारयन्तो भुक्ताधिकं ददति चेन्ननु तत् पवित्रम् ॥
+
+**IAST Transliteration**
+
+divyair avedyavibhaveti yadi bruvanti mādhvīmanojñatulasīka yadīti cāhuḥ |  
+ūnakriyā api parān api kārayanto bhuktādhikaṃ dadati cen nanu tat pavitram ||
+
+**English Translation**
+
+If they say, "O One whose glory is unknown even to the celestials!" and if they say, "O One adorned with delightful tulasī dripping honey!" then, although deficient in some observances and even causing others to perform deficient acts, if they give what remains after their meal, is that not indeed purifying?
+
+For the detailed explanation one should see our Ācārya's *Prabandha Rakṣai*. The Śrī Pāñcarātra Saṃhitās distinguish classes of Bhāgavatas designated by terms such as *ūna*, *hīna*, *parisrasta*, *naṣṭa*, and *dagdha*, indicating different kinds or degrees of ritual deficiency, and teach that if such persons possess connection with a true Ācārya and steadfastness in the saving means of śaraṇāgati, they can attain the good destination. The expressions "doing deficient acts" and "causing deficient acts" in the pāsuram refer to this matter.
+
+From the context and from the Āḻvār's own words it is also clear that Śrī Toṇḍaraḍippoḍi speaks in praise of Divine-Name recitation. The five *saṃskāras* of a Śrīvaiṣṇava are traditionally taught as *tāpa, puṇḍra, nāma, mantra,* and *yāga*: receiving the sacred emblems; learning and wearing the prescribed tirumaṇ-kāppu marks with their divine names; receiving a servant-name; receiving mantra-upadeśa, including the sacred Aṣṭākṣara; and learning the proper method of tiruvārādhana. Pāñcarātra texts use technical words such as *ūna, hīna, parisrasta, naṣṭa,* and *dagdha* for persons deficient in one or another of these. Details are to be found in the relevant works.
+
+I have thus set out the places that came to my memory in which Śrī Svāmi Deśika cites this *Tirumālai* and explains it in his *rahasya* works. There may be many more. Fearing excessive length, I stop here. A commentary does not consist only in writing a continuous explanation of every pāsuram in order. Appropriately selecting and illuminating pāsurams at important doctrinal points is also a kind of commentary. In the same way, Śrībhāṣyakāra did not write a continuous word-by-word commentary on every Upaniṣad, yet because he repeatedly cites and explains Upaniṣadic sentences at the relevant places, his treatment is rightly regarded as commentary upon them.
+
+In *Tirumālai* 27 the Āḻvār says, "Like the guileless squirrel which, while the monkeys pushed the mountain, bathed, rolled itself, ran, and reached the wave-filled waters as refuge." The famous episode of the squirrel is not found in the received *Śrīmad Rāmāyaṇa*. It may be reconciled through a difference of kalpa or by reference to another Purāṇa. But there is a subtle point here worth noting. The Veda, it is said, places the squirrel within a class related to monkeys. Except for powdery food such as rice flour scattered on a kolam, the squirrel typically takes food with its forepaws. A Śruti says, *trayo hastadānāḥ puruṣo hastī markaṭaḥ* - "Three kinds take food by the hand: man, elephant, and monkey." The squirrel, like a monkey, is a branch-dwelling animal. *Anila* means wind, and *Anilakumāra* is one of Hanumān's names. The squirrel's cry also resembles that of a monkey. Though its bodily shape resembles a rat, it may thus be regarded as belonging to the monkey type. When Hanumān says in the *Sundarakāṇḍa*, in effect, "taking by the hand, taking by the mouth, this forest-dwelling mendicant...", he refers to the habits of his own kind. Hence the Āḻvār's description is fitting. Further, by saying that the squirrels "bathed, rolled, ran, and reached the wave-filled waters," the Āḻvār also indicates the traditional association of even squirrels with entering the sea during the bridge-building service.
+
+The line "There is no purity in my mind" (*Tirumālai* 30) follows the sense of Śaunaka Bhagavān's utterance *mano me puṇḍarīkākṣa viṣayān eva dhāvati* - "O Lotus-eyed One, my mind runs only toward sense-objects." "There is not one sweet word in my mouth" similarly incorporates the sense of *vāṇī mama hṛṣīkeśa mithyāpāruṣyadūṣitā* - "O Hṛṣīkeśa, my speech is defiled by falsehood and harshness." The line about looking with anger and hostility and perishing in ruin similarly evokes *śarīraṃ mama deveśa vyādhibhiḥ paripūritam* - "O Lord of the gods, my body is filled with diseases."
+
+There are many more such matters in *Tirumālai* and *Tiruppaḷḷiyeḻucci*. I pray that the foremost Bhāgavatas study our Ācārya's *Prabandha Rakṣai*, behold the many sweet, rare, and profound meanings there, and attain spiritual benefit.
+
+*Śubham.*
+
+---
+# 0.3 Taniyan Vyākhyānam
+
+Śrīmate Raṅgarāmānuja Mahādeśikāya namaḥ.  
+At the sacred feet of the Āḻvārs, Emberumānār, and Deśika; at the sacred feet of Toṇḍaraḍippoḍi Āḻvār.
+
+This taniyan concerning the divine prabandha and Śrī Toṇḍaraḍippoḍi Āḻvār was graciously composed by Tiruv-araṅga Perumāḷ Araiyar.
+
+**Taniyan**
+
+**English Translation of the Taniyan**
+
+O mind, desire nothing else. Always speak of our lord Toṇḍaraḍippoḍi, glorious for singing *Tirumālai*, who has attained submissive connection beneath the pair of ankleted feet of the Lord of walled Araṅgam, He who once herded the calves.
+
+**English Translation of the Commentary**
+
+**"O mind"** - O my mind, as far as you are concerned.  
+**"Nothing else"** - not even the slightest other thing.  
+**"Do not desire"** - it is not fit to be desired.  
+**"The Lord of walled Araṅgam"** - the Lord of Śrīraṅgam, surrounded by seven ramparts.  
+**"Who herded the herds of calves"** - who followed the groups of calves so that they might graze.  
+**"The pair of ankleted feet"** - His two divine feet.  
+**"Having attained beneath"** - having entered into a relationship of submissive dependence beneath them.  
+**"Tirumālai"** - the divine prabandha named *Tirumālai*.  
+**"Glorious for singing"** - possessing the excellences acquired through singing it.  
+**"Toṇḍaraḍippoḍi"** - Toṇḍaraḍippoḍi Āḻvār.  
+**"Our lord"** - our master.  
+**"Always speak"** - make praising him itself the course of your life.
+
+There is no need to enter other religions or worship other deities. It is enough to hold fast to *Tirumālai*. Take refuge in the form of Kṛṣṇa who wandered through the forest with calves, protecting not only the lowly cowherds but even the animal young that they tended. Do not say that He disappeared at the end of that incarnation. He Himself lies in repose in walled Araṅgam. He has taken residence there, encircled by seven prākāras so that no danger could ever seem to approach Him.
+
+When those red-lotus divine feet are worshipped, experiences such as "the single foot that struck and shattered the strong cart" come directly before one's awareness; one can likewise experience how those feet became tender, wearied, and reddened while roaming to herd the calves. Here one should remember Periyāḻvār's pāsuram (3.3.2):
+
+> "O Madhusūdana of enduring glory, O Keśava, dwelling in southern Araṅgam on the Kāverī, surrounded by beautiful groves and mighty virgin ramparts! I, the sinful one, desiring Your welfare, sent You out at a tender age to herd the young calves and made You endure hardship. There is no woman harder-hearted than I. My little one, give me a kiss!"
+
+Because Araṅgan, possessed of the excellence of extending grace even to such tiny animals, stands directly present before us, the Āḻvār taught through the divine prabandha called *Tirumālai* that it is enough to bow to Him and utter the name "Araṅgam." For us, however, it is enough even to speak of the Āḻvār who taught this. Why? Because his very sacred name is Toṇḍaraḍippoḍi - "dust of the devotees' feet." At the end of *Tirumālai* he himself teaches that one should have an even more special regard for Emberumān's servants than for Emberumān Himself.
+
+Accordingly, in the spirit of the statement *mama madbhakta-bhakteṣu prītir abhyadhikā bhavet* - "May My love be greater toward the devotees of My devotees" - becoming a servant of Toṇḍaraḍippoḍi is itself especially praiseworthy. Our mind should therefore remain always fixed upon him. Speaking of Araṅgan may then occur as subordinate to that devotion. This is the principal sense of "desire nothing else."
+
+The plural form *Araṅgar* indicates the many majesties of the Lord who possesses such immense *saulabhya*, easy accessibility. It is therefore fitting that Araṅgam should be surrounded by seven walls: saulabhya attains its full excellence only when joined to *paratva*, supreme greatness. Alternatively, though He is so accessible, when we contemplate Toṇḍaraḍippoḍi Āḻvār even that Lord appears to us as the remote Supreme. Thus it may be said that leaving Him aside and seeking refuge in the Āḻvār is the better course.
+
+Because the metrical linkage in the third line is somewhat difficult, one may investigate whether the original reading could have been a form such as *toṇḍar poḍiy-emperumāṉai*, *toṇḍaraḍiy-emperumāṉai*, *toṇḍaraḍittūḷ-emperumāṉai*, or *toṇḍaraḍippoḍi-perumāṉai*.
+
+A question may arise: after vocatively addressing the "mind," is it proper to command "speak"? Should not the faculty of speech itself be addressed if speaking is commanded? The answer is that even speaking with the mouth requires the mind; without the mind no action is carried out. Since the power of the Divine Name is a central subject of *Tirumālai*, the reading "speak" is also especially fitting. Otherwise one might investigate whether a reading meaning "cherish" was intended. Yet this Āḻvār himself says elsewhere, "Is there anything one can adequately speak? O foolish heart, you tell me!" thereby connecting the heart or mind with speech. Hence "speak" is entirely appropriate.
+
+The taniyan thus accords with the śāstric injunction *guror nāma sadā japet* - "one should always repeat the sacred name of the Ācārya."
+
+*Śubham.*
+
+---
+
+# Tirumālai - Pāsuram-by-Pāsuram Vyākhyāna
+</details>
+
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 SrIranganAthan
@@ -301,6 +1058,65 @@ Now we can consider the meaning of the same phrase (*kAvalil pulanai vaiththu*) 
 We shall see the remaining portion of this pAsuram in the next part.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār first graciously declares the power of Emberumān's sacred Name as he himself has experienced it.
+
+**English Translation of the Pāsuram**
+
+Keeping the senses under guard, leaping across Kali, we roam about planting the standard of victory upon the very heads of Yama's servants. O First Cause, who swallowed the three worlds and brought them forth again! O You who dwell in the great city of Araṅgam! Behold the exultant attainment that has come from learning Your sacred Names.
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** the power of the Divine Name removes hell.
+
+**"The three worlds"** - all three worlds. **"Having swallowed"** - having placed them within His divine stomach and protected them at the time of pralaya. **"Having brought them forth"** - having manifested them at the beginning of creation. **"O First One!"** - therefore, O Cause of all! **"The great city of Araṅgam"** - the great city called Śrīraṅgam. **"You who dwell there!"** - You who have graciously taken residence there. **"Under guard"** - under protection. **"Having placed the senses"** - having kept the indriyas under restraint. **"Kali"** - all the sins that arose through failure to guard them. **"Leaping across"** - springing beyond them so as to stand completely on the farther side. **"Yama's servants"** - those who belong to Yama. **"Upon their very heads"** - upon their heads themselves. **"Planting the nāval"** - planting a banner of victory. **"We roam"** - we walk about freely. **"Your Name"** - Your divine Names. **"Having learned"** - through practicing them. **"Possession of āvalippu"** - the attainment of the desired fruit, or the ardor and triumphant exhilaration thereby produced. **"Behold"** - graciously look upon it.
+
+The Vedic statement *kāraṇaṃ tu dhyeyaḥ* teaches that the Supreme Reality which is the cause of the universe is to be meditated upon. Smṛti says:
+
+> *dhyāyan kṛte, yajan yajñais tretāyāṃ, dvāpare 'rcayan |  
+> yad āpnoti tad āpnoti kalau saṅkīrtya keśavam ||*
+
+What is attained in Kṛtayuga by meditation upon that causal Reality, superior even to Brahmā and Rudra, what is attained in Tretā by worship through sacrifices, and in Dvāpara by arcana, is attained in Kali by singing the sacred Name of Keśava. As beasts scatter in terror before a lion, all sins withdraw from one who performs Divine-Name saṅkīrtana.
+
+That sacred Name includes the name **Araṅgan**, no less than the Lord's other thousand Names. For the very First Cause who once lay upon the waters of dissolution, swallowed the three worlds and later emitted them again, is now lying here in the great city of Araṅgam. Hence, when the Names are sung, the sense of the following verse applies:
+
+> *ramādayita! raṅgabhūramaṇa! kṛṣṇa! viṣṇo! hare! trivikrama! janārdana! triyuga! nātha! nārāyaṇa!  
+> itīva śubhadāni yaḥ paṭhati nāmadheyāni te, na tasya yamavaśyatā; narakapātabhītiḥ kutaḥ?*
+
+"O Beloved of Ramā! O Lover of the land of Raṅga! O Kṛṣṇa! O Viṣṇu! O Hari! O Trivikrama! O Janārdana! O Lord present through the three yugas! O Master! O Nārāyaṇa! Whoever recites Your auspicious Names such as these is not subject to Yama. How, then, could he have any fear of falling into hell?"
+
+One must not infer from this that a person may wander however he pleases without submitting to śāstra. Divine-Name saṅkīrtana itself gradually gives us the strength to keep all the senses under guard. Therefore fresh sins cease to arise, while all the Kali - the mass of former sins - is destroyed together with its latent impressions. When there are no such sins, what can Yama's servants do to us?
+
+If we attempt to remove sins by numerous other forms of prāyaścitta, Yama's servants may point out shortcomings in one expiation after another; a dispute and contest may arise, and in the end they may defeat us. But if the final expiation is the utterance of Nārāyaṇa's Name, we can conquer them, plant the *nāval* upon their very heads, and roam freely. "Planting the nāval" means planting a branch of the jambu tree and crying, "Nāvalo! Nāval!" The idea is: "In this earth called Jambūdvīpa after the jambu tree, there is no one who can defeat us." Here, planting it upon their heads means placing our feet upon their heads. And placing the feet upon their heads means that the very beings who had come to punish us instead fall at our feet, while even those who stand above them bow before us. Recall the Vedic statement *sarve 'smai devā balim āvahanti* - "all the gods bring offerings to him." Those who have learned the Name can therefore roam anywhere without fear.
+
+The fact that these otherwise uncontrollable senses have come under control is itself the sign that "hell is no longer ours; we have crossed all of Kali." Why should there not arise ardor for learning Names that confer so much good? In due course the utterance of those Names itself becomes exceedingly delectable. The following pāsurams make clear how sweet the utterance of the Name is.
+
+**"Keeping the senses under guard."** One meaning is: by nāma-saṅkīrtana we acquire the strength to restrain the senses. Another is that the senses become fixed upon Hṛṣīkeśa, the guardian and ruler of them all, as in the injunction *jihve kīrtaya keśavam* - "O tongue, praise Keśava." Some explain it instead as "placing the senses without any guard": even if the senses had roamed as they pleased, nāma-saṅkīrtana protects us from entering hell. On that interpretation the line proclaims the Name's power in an even more sweeping fashion.
+
+**"Kali."** Kali is the heap of sin; it is also the Kali age. For one who utters Govinda's Name, even the Kali age becomes like Kṛtayuga:
+
+> *kalau kṛtayugaṃ tasya kalis tasya kṛte yuge |  
+> yasya cetasi govindo hṛdaye yasya nācyutaḥ ||*
+
+"For him in whose mind Govinda dwells, Kali is Kṛtayuga; for him in whose heart Acyuta is absent, even Kṛtayuga is Kali." Compare the Āḻvār's expression, "Kali too will perish." The emphatic "that Kali" means the very Kali that had been the cause of his pains of saṃsāra and of his inability to approach Bhagavān.
+
+**"Leaping across."** He rises and jumps completely beyond it, without even brushing against it, casting it off together with its vāsanā. He appears like a Nityasūri whom Kali has never touched, so that one might say, "This is a man of Kṛtayuga." Or the sense may be: having crossed Kali, he becomes bold enough to leap up, plant the victory emblem, and roam.
+
+**"We roam."** *Uḻitarutal* means wandering about. Since roaming requires ample space, the plural "Yama's servants" is appropriate: he ranges over the heads of their whole multitude.
+
+**"O First Cause who swallowed and emitted the three worlds!"** What comparison is there between Yama's servants, whose business is to destroy us in the midst of creation, and Viṣṇu, who during pralaya itself protects us from destruction by keeping us within His stomach and then manifests us again at the proper time?
+
+**"Having learned Your Name."** We did not obtain this by directly realizing You or by visibly worshipping You. We obtained it merely by learning Your Name.
+
+**"Āvalippu."** The word may denote eager desire, the obtaining of what was desired, or triumphant swelling and exultation. It can be understood as *ā + valippu*: amazement, strength, fullness, boldness. This also prepares the "longing" (*āval*) spoken of in the following pāsurams. Some construe it instrumentally - "because we possess this āvalippu, we roam" - and take *kaṇḍāy* merely as a conventional filler. The older commentary more naturally treats *kaṇḍāy* as the finite verb, "behold!"
+
+Finally, the greatness of the Name **Araṅgam** itself is suggested. The kṣetra possesses innate sanctity; the Kāverī is praised as purer even than the Gaṅgā; and Periya Perumāḷ, the arcā worshipped by Brahmā, abides there. Therefore even the utterance of the city's name is sufficient to conquer Yama.
+
+---
+</details>
 </details>
 
 ## ०२ पच्चैमामलैपोल् मेनि
@@ -472,6 +1288,61 @@ While mountain was taken as a simile for emperumAn’s thirumEni, it can at best
 
 We shall enjoy the remaining portion of this pAsuram in the next part.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+One may object: Hari's Name alone is declared the medicine for saṃsāra and the unique refuge in Kali - *harer nāmaiva nāmaiva nāmaiva bhavabheṣajam; kalau nāsty eva nāsty eva nāsty eva gatir anyathā* - and again, *sakṛd uccaritaṃ yena harir ity akṣaradvayam, baddhaḥ parikaras tena mokṣāya gamanaṃ prati*: "He by whom the two syllables 'Ha-ri' have been uttered even once has thereby girded himself for the journey to liberation." If nāma-saṅkīrtana is capable of bestowing all desirable ends, up to the supreme state, why did the previous pāsuram rejoice merely in the removal of the undesirable fate of hell? The Āḻvār answers: because he is absorbed in the flavor of speaking of the Lord's essential nature, form, qualities, and manifestations, he has no regard for any other desired end. He therefore mentioned merely the removal of hell insofar as hell would obstruct the enjoyment of nāma-saṅkīrtana. He now reveals how intense his desire to learn and utter the Names has become.
+
+**English Translation of the Pāsuram**
+
+O You whose body is like a great green mountain, whose mouth is coral-red and whose eyes are crimson lotuses! O Acyuta! O Bull among the immortals! O tender shoot of the cowherds! Apart from the sweetness of saying these words, even if I were to go and obtain the sweetness of ruling Indra's world, I would not desire it, O You who dwell in the great city of Araṅgam!
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** the sweetness of the Divine Name is such that even mokṣa is not desired in preference to it.
+
+**"A great green mountain"** - a lofty mountain of refreshing green hue. **"A body like it"** - His divine body resembles such a mountain. **"Coral mouth"** - divine lips of coral color. **"Red-lotus eyes"** - eyes red like fresh lotuses. **"Acyuta!"** - O unfailing One! **"Bull among the immortals"** - O Leader of the Nityasūris! **"Of the cowherds"** - of the pastoral people. **"Tender shoot"** - their beloved young child. **"Saying"** - the taste obtained by uttering such descriptions and Names. **"This sweetness"** - this direct experience of rasa. **"Apart from"** - leaving it behind. **"Going"** - going to Paramapada. **"Indra's world"** - Your Śrī Vaikuṇṭha, You being the Supreme Sovereign. **"The sweetness of ruling it"** - the bliss obtained through that sovereignty. **"Even if I were to obtain it"** - even if it were granted to me. **"I do not desire it."** **"O You who dwell in the great city of Araṅgam!"**
+
+"You ask why I did not describe my ardor as a longing to go to Paramapada and experience You there. O Araṅga! Even if You were to place me in a position of ruling Paramapada like Yourself, the joy arising from that would not equal the sweetness of uttering Your Names. How then could I desire to leave for Paramapada?"
+
+It is true that the Name possesses this sweetness because You, the Bearer of the Name, are supremely delectable in Your essential nature, Your divine form, Your auspicious qualities, Your sovereignty over the two vibhūtis, and the greatness of Your avatāras. Yet the unmixed, distinctive savor of this present utterance, without another kind of experience intermingled with it, would not be obtained there in precisely this form.
+
+Those who attain mokṣa do not in fact receive independent lordship over Paramapada. The Āḻvār speaks hypothetically - "even if I were to receive it" - to show that even such an imagined attainment would not surpass this sweetness. The concessive particle in "even if" makes that clear. Or the expression may be understood along the lines of such statements as "those who daily sing shall rule the vast heaven" and "He will grant liberation and make one a unique lord of His three worlds." There is no inferiority of bliss between the ruling Lord and the liberated ones who rest at His feet; equality in enjoyment (*bhoga-sāmya*) is accepted by both scripture and reasoning.
+
+An objection may arise. If Paramapada were intended, why did the Āḻvār say "Indra's world" in the third person rather than, while directly addressing the Lord, saying "Your world"? Perhaps ordinary Svarga, the realm of Devendra, is meant. Those who go there generally do not possess the relish of the Lord's nāma-saṅkīrtana, so rejecting that realm would be intelligible. In Paramapada, by contrast, there is full experience and full yearning for Him, so the taste associated with the Name is not lost. Further, if he rejects heaven and wishes instead to remain here for nāma-saṅkīrtana, the next pāsuram says that he does not desire another birth. If he rejects Paramapada too, where can he remain? Those who do not reach Paramapada must be born again. Again, in pāsuram 4 he speaks approvingly of attaining the *parāṅgati*, the supreme goal. Can he truly say that he does not want it? If one says that he desires to go to Paramapada for service but rejects only its "rulership," the statement might seem empty, since no one is offering him the Lord's uniquely divine sovereignty. Thus, one may argue that the straightforward meaning is simply: having rejoiced that he escaped hell, he now says that he does not desire the privilege of heaven.
+
+The answer is as follows. If ordinary Indra's heaven alone were intended, why single it out when the worlds of Śiva and Brahmā above it too are undesirable? Even though Paramapada is in truth desired, when the Āḻvār wishes to extol the distinctive excellence of nāma-saṅkīrtana performed in this world, it is perfectly proper to say, "I do not want even that Paramapada," without any intention of disparaging it. In another place the present experience is praised over mokṣa with the comparison, "Would one abandon a fine hare and run after a crow?" That cannot mean that mokṣa is intrinsically unwanted. Rather, the rare sweetness of attaining divine experience in this world, a place full of obstacles, is emphasized over the unobstructed experience there - "that is crow's meat; this is hare's meat." Such praise serves two purposes: it draws prapannas who might otherwise say, "The future experience there will be enough," into present experience of Emberumān; and it enables those who are rushing intensely toward mokṣa to endure remaining here until the body falls of its own accord.
+
+To show that those absorbed in nāma-saṅkīrtana are necessarily absorbed also in the Named Lord, His form, qualities, and manifestations, the Āḻvār does not merely use familiar proper Names such as Nārāyaṇa. He begins with vivid descriptions: "body like a great green mountain," and so forth. The later pāsurams saying "I do not desire birth" show that, though he is absorbed in this present sweetness, he does indeed possess authentic taste for liberation.
+
+Why then "Indra's world" rather than "Your world"? The term may itself denote the Supreme Lord, the one of unsurpassed sovereignty. The sense can be expanded as: "Even if I were to receive the delight of ruling You and Your worlds as a single sovereign above whom no further ruler could be spoken of, I would not desire that instead of this." Speaking of Him in the third person does not contradict the scripturally established fact that the Araṅgan directly addressed here is that very supreme *Indra*. Kṛṣṇa too says of Himself in the third person, "The Lord dwells in the heart of all beings," and then, "Take refuge in Him alone." *Indra* can likewise function as a designation of Emberumān.
+
+Śrī Deśika's *Śrīmad Rahasyatrayasāra*, in the *Adhikārivibhāga Adhikāra*, makes this sense clear. For one who, according to his qualification, has directly adopted prapatti, there is no other obstruction to full experience. Beginning from the very moment of prapatti, statements such as "What defect is there for me who wander here?", "Apart from this sweetness, even if I were to go and attain the sweetness of ruling Indra's world, I do not desire it," "Would one abandon the fine hare and follow a crow?", and the Rāmāyaṇa statement
+
+> *sneho me paramo rājan tvayi nityaṃ pratiṣṭhitaḥ |  
+> bhaktiś ca niyatā vīra bhāvo nānyatra gacchati ||*
+
+express an intention to remain in this very body and enjoy service. That intention arises from the prapanna's own delight in association with the arcā-avatāra. The body, therefore, remains with his consent only until the end appointed by its nature. The kainkarya obtainable here is limited by place, time, and bodily nature and is the first emergence of the fruit; mokṣa, culminating in unrestricted and complete kainkarya, is the full fruit.
+
+The pāsuram is also directly opposed to doctrines of a formless, attributeless ultimate. Following Tirumazhisai Āḻvār's prayer, "Let Your Name and Your form mingle together and be spoken without interruption," Toṇḍaraḍippoḍi wishes to utter the Name while contemplating everything connected with the Lord. He therefore becomes absorbed first of all in the divine body of the One dwelling in Araṅgam: **"like a great green mountain."** Even seeing one green tree relieves heat; how much more would the sight of an enormous mountain entirely covered in fresh green remove every burning affliction? Or *mā* may indicate great value: it is as though this were a mountain of precious emerald. Or again: suppose a mountain possessed the beauty, lustre, youth, and tenderness that belong uniquely to a divine body and not to mountains - His body would be like such a mountain.
+
+The Āḻvār next becomes absorbed in the red limbs that form a striking contrast to the green complexion. The mouth, which seems to call "Come!", and the eyes, which cast cooling glances even upon those who cannot understand that call, are mentioned especially.
+
+**"Acyuta!"** He neither falls from His own greatness nor lets those who have taken refuge in Him slip away. There is no *paratva* beyond being Lord of the Nityasūris, and no *saulabhya* beyond being the tender darling of the cowherds. The beauty of their conjunction is conveyed by "Bull among the immortals" and "tender shoot of the cowherds."
+
+**"Tender shoot."** Kṛṣṇa left the cowherds for Mathurā in youth, so the expression naturally evokes the childhood in which He lived among them. Alternatively, if a tree is harmed anywhere, the first and quickest sign of distress appears in its tender shoot. Likewise, if any danger befell the cowherds, its pain would become visible in Kṛṣṇa's divine face even before it showed in theirs.
+
+**"The sweetness of saying."** It could grammatically be understood as "the sweetness of thinking thus," but since the preceding and following pāsurams concern the Divine Name, the more fitting explanation is "the sweetness of saying these words" - the taste gained from actual utterance.
+
+**"Apart from."** Perhaps this precise mode of sweetness cannot be obtained in Paramapada. **"I."** I who have received the fortune of being able, neither in hell nor even in this world, to speak and savor words expressing Your Names, form, qualities, and manifestations without obstruction. **"Going."** If the benefit obtainable without going and the benefit obtained only after going were equal, the effort of going would itself be needless. When the present fruit is even more delightful in this respect, how could I desire departure?
+
+**"The sweetness of ruling Indra's world."** The bliss that belongs to Your rulership of all worlds is famous in the Śruti expression *sa eko brahmaṇa ānandaḥ*. Those who reach Your divine feet also possess an equal bliss, as implied by the Śruti's repeated measure, *śrotriyasya cākāmahatasya*.
+
+**"I do not desire it."** This present sweetness is experienced through the material body itself. Other embodied beings can see such enjoyment and thereby be drawn into it. This exact form of witness-bearing experience will not occur after one has gone there. My desire, therefore, is to prolong this taste here. If, because indefinitely sustaining the body would conflict with the nature of things, You instead grant me the bliss of liberation, I am of course bound to accept and enjoy what You bestow; nevertheless, what I myself ask for is this sweetness.
+
+---
 </details>
 </details>
 
@@ -655,6 +1526,42 @@ Hence this dhivyadhESam (SrIrangam) possesses all the special features that the 
 
 We shall next move on to the 4^(th) pAsuram “*moyththa valvinaiyuL*”.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Lord might say: "The enjoyment of My form, qualities and manifestations, and the sweetness of speaking words about them, exist also for those who reach Paramapada. What you call 'this sweetness' seems to be specifically the sweetness obtained through a material body. Such a taste can be obtained by receiving body after body here. Therefore you may, according to your wish, take further births." The Āḻvār replies: "Even though I cherish this sweetness associated with this body, I do not desire another birth," and explains why.
+
+**English Translation of the Pāsuram**
+
+Even if human beings should attain the hundred-year lifespan spoken of in the Vedic texts, half of it passes away in sleep. Of what remains, fifty years are consumed in childish ignorance and youth; disease, hunger, old age, and suffering beset the rest. Therefore I do not desire another birth, O You who dwell in the great city of Araṅgam!
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** even so, the Āḻvār does not desire another birth here.
+
+**"The great city of Araṅgam"** - the great city called Śrīraṅgam. **"You who dwell there!"** - You who have graciously taken residence there. **"The Vedic text"** - according to the Vedic śāstra. **"A hundred years of age"** - a life extending to one hundred years. **"Human beings"** - those born as men. **"Even if they attain it"** - even supposing they actually receive such a span. **"Half"** - a full half of that lifespan. **"Passes in sleep"** - for human beings it is spent in sleep. **"Fifty years"** - half the hundred. **"Of what remains"** - of the remaining portion. **"As a babe and child"** - in infancy and childhood. **"That"** - sensual attachment in youth. **"Disease"** - illnesses. **"Hunger and old age"** - the need for food and the debility of age. **"Suffering"** - many other pains. **"Will arise"** - all these necessarily appear as obstacles. **"Therefore I do not desire birth"** - because embodied life is for the most part unfavorable, I do not desire to be born again.
+
+We frequently see human beings die immediately after birth. Although the Veda says *śatāyuḥ puruṣaḥ*, "man is of a hundred years," *jīvema śaradaḥ śatam*, "may we live a hundred autumns," and *jijīviṣec chataṃ samāḥ*, "one should desire to live a hundred years," actually reaching a hundred is exceedingly rare. Let us nevertheless grant that the full span is obtained. Even then, the opportunity available for experience of You, nāma-saṅkīrtana, and the like is very small.
+
+Of a hundred years, roughly half is day and half night; thus half disappears in sleep. The remaining half is fifty years. During infancy one cannot even speak. During childhood, as the saying goes, *bālye krīḍanakāsaktāḥ*, one is engrossed in toys and play. With youth comes the state described as *yauvane viṣayonmukhāḥ*: one turns toward sensual objects, becomes preoccupied with women, and forgets everything else. If there is a period when one is neither playing nor immersed in sensuality, it is often because disease or hunger has begun to afflict the body. What then remains for speaking of You?
+
+Old age is no better than the periods of sickness and hunger. The body grows old, but desire does not. The chief occupation becomes babbling, "Formerly I enjoyed this; formerly I enjoyed that." As age advances further one can no longer even move the hands and feet, is subjected to countless pains, and also suffers from the separation and death of relatives. If the waking years are apportioned among all these occupations and afflictions, where is any time left for speaking of You?
+
+Is there any human birth entirely free from all these? After mokṣa one may assume a form according to one's wish; that is not possible for people like me while remaining bound here. Hence: "I do not desire another birth." **"Sleeping"** is an elliptical verbal form: "when one sleeps."
+
+Some explain **"of what remains, fifteen years"** to mean: "after the portion spent in sleep is removed, fifteen years of the remaining half are spent as an infant and child." But since infancy and childhood occupy about fifteen years of day-and-night time together, it is not especially apt to call the wakeful part alone fifteen years. A reading equivalent to "these fifty years which remain" is therefore preferable, *patiṉaiyāṇḍu* being taken as fifty. The demonstrative force of "these" may also indicate that the defects subsequently mentioned are visible before one's own eyes.
+
+Others, denying that exactly half one's life is spent asleep, understand *pāti* merely as "a portion," and take *pētai* as "woman," thus construing the line as "fifteen years pass in being concerned with woman or child." Tamil scholars sometimes regard the reading *patiṟṟaiyāṇḍu* as preferable. Though infancy, youth, sickness, and old age occur partly during sleeping hours too, sleep is itself the dominant obstacle during those hours; hence the Āḻvār mentions the other obstacles specifically with respect to waking time.
+
+Some might suppose that youth, above all other stages, is the period most favorable to experience of Emberumān. To exclude that idea entirely, the Āḻvār places youth in a very low position and does not even dignify it by name, referring to it simply as **"that."** In the syntax, "disease," "hunger," and the rest may be understood as subjects governed by "become/arise," just as "infant" and "child" are.
+
+A further objection arises. The Āḻvār said in the preceding pāsuram, "Even if I attain that sweetness, I do not want it," apparently rejecting Paramapada; here he says, "I do not desire birth." If he abandons both vibhūtis, where and how is Īśvara to place him? The answer is that, as a prapanna who has consented to endure his prārabdha-karma until the fall of this body, he said only that the present sweetness is, in one respect, more delectable to him than the experience of Paramapada. He did not thereby express a desire to be reborn here again and again merely to preserve that taste. There is therefore no contradiction.
+
+Another reply is sometimes given: "I desire to remain in Tiruv-araṅgam, which is, as it were, outside the ordinary division into the two vibhūtis. If I can remain there, then in childhood, youth, and old age alike I can enter the temple, or even remain at home while continually beholding Araṅgan and His manifestations." On this reading the vocative "O You who dwell in the great city of Araṅgam!" is especially significant. If so, one might ask why he does not simply desire repeated births in Araṅgam. The answer would have to be that he rejects only those births in which life is spent predominantly away from divine experience; births wholly dedicated to such experience are not what he condemns.
+
+---
 </details>
 </details>
 
@@ -848,6 +1755,53 @@ andhO – Oh! \[how sad it is!\]
 Let us move on to the 5th pAsuram.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Can nāma-saṅkīrtana really remove all sins and also lead to liberation? Is it not established by pramāṇa and sampradāya that knowledge is the direct means to mokṣa? The statement "meditating in Kṛta, sacrificing in Tretā..." places nāma-saṅkīrtana on a level with sacrifices and other practices of earlier yugas; yet our predecessors do not accept that karma such as sacrifice directly gives mokṣa. The direct means for those who seek kainkarya is taught as supreme bhakti or prapatti:
+
+> *bhaktyā paramayā vāpi prapattyā vā mahāmate |  
+> prāpyo 'haṃ nānyathā prāpyo mama kaiṅkaryalipsubhiḥ ||*
+
+"I am to be attained either by supreme bhakti or by prapatti, O wise one; by those who desire My service I am not attained in any other way."
+
+If neither bhakti nor prapatti is present, another birth would seem inevitable. What is gained merely by saying, "I do not want birth"? In response, the Āḻvār cites the history of Kṣatrabandhu and explains the exalted power of nāma-saṅkīrtana.
+
+**English Translation of the Pāsuram**
+
+Was it not Kṣatrabandhu who, though standing engulfed in mighty accumulated sins, through a Name of but three syllables attained and realized the supreme goal? When we have obtained as our own this Araṅgan of ours, mad with compassion for those who become His servants through so little - alas! how can people still struggle and compete for birth within saṃsāra?
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** how the Divine Name puts an end to birth.
+
+**"Kṣatrabandhu himself, was it not?"** - even he, the very lowest among kṣatriyas. **"Accumulated"** - packed closely together. **"Mighty sins"** - powerful transgressions. **"Standing within"** - though trapped within them. **"Possessing three syllables"** - consisting of three akṣaras. **"By the Name"** - by uttering the Name Govinda. **"The supreme goal"** - the highest object to be attained. **"He saw and obtained"** - he realized and attained it. **"By so little"** - through an undertaking this small. **"Those who became servants"** - those whom the Lord counts among His dāsas. **"Having compassion upon them"** - showing mercy to such persons. **"Our Araṅgan"** - our own Śrī Raṅganātha. **"The mad One"** - One possessed by an overwhelming infatuation for the jīvas. **"Even after obtaining Him"** - even when He has become available to us here as our very own. **"Within birth"** - in the matter of taking birth, or by descending into saṃsāra. **"How they contend!"** - how they struggle and compete! **"Alas!"** - what misery and folly!
+
+The history of Kṣatrabandhu is narrated in the *Viṣṇudharma*, chapter 97. A son of a kṣatriya named Viśvavrata, belonging to the Solar dynasty, became a great sinner through his cruel actions. Rejected by his relatives, he wandered through forests with bow in hand, living by violence against those who passed by. One day a great sage, oppressed by the sun's heat, lost his way and entered that forest. When Kṣatrabandhu asked, "Who are you, and how have you strayed here?", the sage, tormented by thirst, found a pond, entered it, and because of exhaustion fell into deep water. The sight of the sage awakened a good disposition in Kṣatrabandhu. He brought him safely to the bank, gave him lotus stalks to eat, and attended upon him.
+
+The sage then learned who he was and instructed him to live without harming living creatures. That counsel did not take hold in his mind. The sage therefore said, "At least keep saying at all times, 'Govinda! Govinda!' You will obtain a good end," and departed. Kṣatrabandhu followed this instruction. Though filled with lust, anger, greed, delusion, pride, and jealousy, he was in a later birth born into an excellent brāhmaṇa family. Remembering his former birth, he investigated the greatness of Govinda's Name, became a devotee of Govinda, and ultimately attained the Supreme Reality.
+
+By citing this history, the Āḻvār clarifies that even if nāma-saṅkīrtana does not itself function as the immediate formal means to mokṣa, it removes all sins opposed to the saving means, swiftly and without obstruction brings about the practice of the proper upāya, and thus brings one to liberation. There is therefore no contradiction with the doctrinal conclusion that saving knowledge, in the appropriate form of bhakti or prapatti, is the direct means; nor is the greatness of nāma-saṅkīrtana diminished.
+
+**"Accumulated."** Sins have crowded upon one another in ever greater heaps. **"Mighty."** Each sin is so terrible that it would not be quickly exhausted even by taking many births and suffering its results. **"Standing within the sins."** His self lay so deeply buried inside the mass of karma that one could scarcely tell where the ātman was.
+
+**"Three syllables."** Countless sins are countered by a single Name; even when that Name is broken into its constituent syllables, there are only three. Indeed, even a one-syllable Name of the Lord would possess saving power. Since in the actual story he was benefited by the Name *Govinda*, the Āḻvār speaks exactly as events occurred. The expression also hints that this Divine Name is no less powerful than the famous three-syllabled mantra, the Praṇava.
+
+**"By the Name."** A mantra ordinarily carries many restrictions regarding place, time, eligibility, preparatory rites, and the like. This is simply a Name, fruitful without such constraints.
+
+**"Kṣatrabandhu."** As *brahmabandhu* denotes a degraded member of the brāhmaṇa class, *kṣatrabandhu* indicates that he was the lowest sort among kṣatriyas. His infamy became so great that even his actual personal name disappeared behind this epithet.
+
+**"Was it not?"** The word does not mean "in that very birth," since he later took a brāhmaṇa birth, cultivated bhakti, and attained liberation. It means simply "was it not so?"
+
+**"He saw and obtained the supreme goal."** Taking different births, he eventually beheld Bhagavān through bhakti and gained the *parāṅgati* - Bhagavān Himself, the supreme object of attainment. Massive sacrifices and similar works yield only limited fruits here or hereafter; if this man, through the power of the Name, obtained both what was necessary for performance of the true upāya and the greatest goal itself, where can one set a limit to the Name's power?
+
+**"Those who become servants through so little."** By the tiniest favorable feature - the utterance of a Name, the mere absence of hatred, or something comparable - the Lord already regards beings as His servants. The reason is that He is "mad" with love for them. His innate friendliness and causeless compassion make Him act in this way. Is it not precisely because of this that He appeared as Araṅgan?
+
+**"Alas, how they contend for birth!"** When the highest puruṣārtha can be gained through such an easy route, people expend their entire life-force in struggling for births marked by disease, hunger, old age, and suffering. To whom can one describe such lack of discrimination? *Piṇaṅkal* means quarrelling or competing. Just as a thousand candidates struggle for one worldly post in order to live by employment, people compete for the positions of Brahmā, Rudra, Indra, for other divine births, and for comfortable human births. Fearing obstruction by rivals, they even seek out elaborate forms of upāsana such as those taught in statements beginning *yad eva vidyayā karoti*, combine them with karmic rites, and labor to obtain precisely such further births. The Āḻvār marvels at the folly of this when Araṅgan, so compassionate and so easily attained, is already present.
+
+---
+</details>
 </details>
 
 ## ०५ पॆण्डिराल् शुकङ्गळुय्
@@ -1036,6 +1990,36 @@ sORu ugakkumARE – how do they relish food?!
 The summary of this pAsuram is that were the samsAri capable of delving deeper into his intelligence, would he not have found out what is beneficial for the AthmA? If he had the knowledge in one aspect, would he not have the same knowledge in another aspect too?
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Someone may say: "Among the stages of birth - childhood, adolescence, youth, and old age - youth is the best. Then the body and senses possess strength, and the pleasure enjoyed at that time is the chief benefit of embodied life. It is obtained through women. Why should it be improper to compete for birth in order to obtain that happiness? Such pleasure is possible if one nourishes the body, properly maintains one's wife, and labors to acquire food, wealth, and the rest." The fifth pāsuram is the Āḻvār's reply.
+
+**English Translation of the Pāsuram**
+
+Thinking to enjoy pleasures through women, men take upon themselves a great and singular misery; after laboring, they merely eat at night and lie exhausted, wasting and pining for the body alone. Instead of becoming servants of Him whose chest bears the cool tulasī garland, singing and dancing, taking up His service and eating that nectar - how astonishing that these wretched people crave mere rice!
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** the misery inherent in petty sensual pleasure.
+
+**"Through women"** - by means of women. **"Pleasures"** - many varieties of enjoyment. **"To enjoy"** - imagining that they will obtain and enjoy them. **"A great and unique misery"** - a great distress, such as becoming a servant to others. **"Taking it upon themselves"** - accepting that burden and laboring throughout the day. **"At night"** - only in the night. **"Having eaten"** - finding a little leisure and taking food. **"When they lie down"** - so exhausted that they cannot enjoy the women for whose sake they labored, but merely fall down to sleep. **"For the body alone"** - concerned only with their own physical frame. **"Melting and wasting"** - becoming weakened and emaciated. **"The cool tulasī garland"** - the refreshing holy basil garland. **"He whose chest bears it"** - Araṅgan. **"Becoming His people"** - becoming devotees who belong to Him. **"Singing and dancing"** - celebrating Him in song and dance. **"Taking up service"** - delighting greatly in service to Him. **"The nectar thereby obtained"** - the amṛta of kainkarya. **"Not eating it"** - refusing such nectar. **"Wretches"** - degraded persons. **"Craving rice"** - desiring ordinary food. **"What a manner of existence!"** - how astonishing.
+
+Can pleasure truly come through women who insist on garments, ornaments, wealth, and all the rest? What comes through that route is suffering, not happiness. Yet desiring sensual enjoyment and children through women, people labor to maintain them and provide ornaments; they accept improper gifts and even esteem as an honorable livelihood the degrading condition of serving others. They wander and toil all day; after spending much of the night as well, they return home, endure harsh words, eat whatever happens to be available, and, so exhausted that they cannot even sit upright, collapse and sleep. What sensual enjoyment can a person whose body has been reduced to such a state actually enjoy?
+
+If people suffer thus every day, why do these wretches fail to gain discrimination? Why do they waste away solely for the body and crave food merely for its sake? They suppose that there is no self beyond the body and no happiness higher than the enjoyment of beautiful women, yet they do not even succeed in protecting and delighting that body. Is this not itself the result of former karma? Can they not infer from this very failure that there must be an ātman distinct from the body? Why, abandoning that inquiry, should they pine only for the body?
+
+If one recognizes that there is a self and regards the body as given for the welfare of that self, following the principle *śarīram ādyaṃ khalu dharmasādhanam* - "the body is indeed the primary instrument of dharma" - then concern for both body and self may be accepted. But concern **for the body alone** is improper. Even if one were wasting away for both, craving food would at least possess some rationale. To waste away for the body alone and crave rice is not right.
+
+When one inquires what truly benefits the self beyond the body, it becomes evident that the proper course is to offer cool tulasī garlands and other services and to dedicate oneself to Tirumāl. Knowing this, if one sings Him, dances before Him, and takes up service, one eats nectar. Why should a person who has nectar available crave plain rice?
+
+A man who labors like a dog and descends into *śvavṛtti* - literally "the livelihood of a dog," servile dependence upon another merely for food - may consistently regard his own body as no better than a dog's body. Yet if he possesses enough discrimination to think, "I need rice for myself," why can he not discriminate one step further and recognize a living self distinct from the body?
+
+One may ask: if serving other men is condemned, how can serving the Lord be proper? The beauty of the food eaten by one who becomes another man's servant for the sake of rice has already been described. Service to the Lord, by contrast, is itself the eating of nectar. The distinction is understood only by one who actually enters that service and experiences it.
+
+---
+</details>
 </details>
 
 ## ०६ मऱञ्जुवर् मदिळॆडुत्तु
@@ -1219,6 +2203,42 @@ kidakkinRIRE – lying down, wasted
 **kidakkinRIRE** – AzhwAr mocks at samsAris saying that while emperumAn was waiting nearby (at SrIrangam) to provide them sustenance, the samsAris went their own ways so much that even vultures are not interested in their carcasses. He is saddened because of the difficulties that the samsAri encounters in the samsAram by not following the correct path. nammAzhwAr, in the decad “kOvai vAyAL” (thiruvAimozhi 4.3) talks about his body being the sandalwood paste, garland and vasthram (divine dress) for emperumAn. A similar body of the samsAri is being pecked by birds instead of being offered to emperumAn through kainkaryam, feels the AzhwAr. Is he saying these words after the samsAri has encountered death? No, even when the samsAri is alive and spending his life in worldly matters, AzhwAr is able to conclude for sure, the events to come (including pecking by the birds) and feels sorry for such samsAris and tells them what they should instead do. Even when rAvaNan was alive and sitting on his throne in his court, thiruvadi \[hanuman\] told the courtiers “*nEyamasthi purI lankA na yUyam na cha rAvaNa:* ….” (since you have invited the enmity of the great warrior and descendent of ikshvAku kulam, SrI rAma, this lankApuri, you and rAvaNa will not be there soon). This was said even when rAvaNa was alive. When dhuryOdhana and his clan were lying dead in the battlefield, vEdha vyAsar says with contempt that they did not pay heed to his advice and have paid the price. In a similar vein, AzhwAr feels contemptuous of the wayward lives of samsAris and warns them of what would happen if they do not mend their ways.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The power of the Divine Name cannot be properly appreciated without understanding the greatness of Tirumāl, the One signified by that Name. In a world weakened by people who do not believe that any Lord exists, and by others who believe in a deity but identify the supreme deity as someone other than Tirumāl, the Āḻvār considers how true *tattva-jñāna* - "there is a God, and He is Tirumāl" - may arise. He therefore gives a sequence of five pāsurams rejecting the Cārvāka, Buddhist, Jain, and other systems outside the Veda, as well as views that, though proceeding within the Vedic sphere, confine themselves to partial and distorted conclusions. The first of these addresses the Cārvāka view. The preceding pāsuram had already occasioned the doctrines "the body itself is the self" and "pleasure through women is the highest goal," so this view is removed first. Even if some persons who live by servitude suffer the defects just described, there are many wealthy and fortunate materialists who seem free of those defects. How are they to be led away from body-as-self doctrine? This pāsuram gives the remedy.
+
+**English Translation of the Pāsuram**
+
+Raising cruelty as a wall and rampart, you store up only poverty for the world to come. You do not know when this outward wall, this mansion full of holes, will collapse and roll to the ground. Instead of serving Araṅgan who stands as the very wall of dharma, you decorate the outer wall of the body and will lie fallen for birds to peck at.
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** there is a self beyond the body.
+
+**"A wall of cruelty"** - cruelty itself made into a wall. **"Raising it as a rampart"** - making it high and inaccessible. **"For the hereafter"** - with respect to happiness in another state after this body. **"Possessing only emptiness"** - acquiring nothing but poverty. **"The outer wall"** - that which appears outwardly like a wall. **"A mansion full of holes"** - the body, outwardly resembling a building but perforated within. **"When it collapses"** - at the time when it falls and rolls on the ground. **"You do not know"** - you lack even the ability to know when that will happen. **"Standing as the wall of dharma"** - remaining firm as a protective wall constituted by righteousness. **"Araṅgan"** - Śrī Raṅganātha. **"Without serving Him"** - abandoning dāsya to Him. **"The outer wall"** - this external body. **"Decorating it"** - adorning it. **"For birds to peck"** - so that birds will eventually seize and tear it. **"You lie there"** - you will fall and remain thus.
+
+O great ones who identify the body with the self! You have not understood reality. You desire unending happiness; why then deny that the self capable of such desire is distinct from this body? The body is a house for the self; house and inhabitant are not identical. Do not imagine even that this house is some lofty and solid mansion. It is a building full of holes. It has nine obvious apertures - *navadvāre pure dehī*, "the embodied self dwells in the city of nine gates" - and indeed it is porous everywhere, with heat and sweat emerging through it. From outside it looks as though a substantial wall has been built; do not infer solidity merely from the skin. Within, this "wall" is nothing of the sort.
+
+If anyone approaches to provide a better dwelling for you who inhabit so defective a house, you hide yourselves behind a rampart of cruelty. You are so disposed that anyone who approaches with counsel about benefit and harm is attacked rather than heard; therefore no one can come near you, and you remain ignorant of the hereafter. What wealth, then, have you stored for it?
+
+You are the enduring self; why try to become the perishable body? Before your own eyes, people born before and after you die one after another. Can you still maintain that the body is permanent? You may say, "Even if it is impermanent, what defect is there while it lasts?" But do you know how long it will last? You who deny the next world - do you nevertheless place faith in astrology and imagine that you know the hour of death? Since you do not know when this body will collapse, what benefit is there in adorning it without fear of what may happen next?
+
+Nor may you postpone dharma, saying, "I shall do it later." What if the body ends immediately? One should practice dharma as though Death had seized one by the hair: *gṛhīta iva keśeṣu mṛtyunā dharmam ācaret*. As soon as one reaches an age capable of recognizing dharma, one should complete what must be done. For that, reality must first be understood.
+
+The truth is that Araṅgan, intending to grant you the highest welfare, has given you this remarkable body so that you may serve Him. If instead you wander like animals, treat this life alone as everything, and adorn the outer wall, then even the post-mortem rites such as cremation would be wasted upon the assumptions of your own doctrine. You, who say that you **are** the body, will simply lie there for birds to eat. Indeed, because Araṅgan gave you this wonderful body for His service and you, ungrateful, refuse to serve Him, perhaps even the birds will not want it: they will peck it, inspect it, and throw it aside.
+
+As body-as-self theorists you reject dharma while decorating the external wall. Would the inhabitant of a house make no improvements to the interior where he actually lives, decorating only its exterior? He first makes the interior fit for residence. The self that must consume the bitter fruits of karma as though they were sweet needs purification and nourishment within: prāṇāyāma, purity of mind, dharma, and the like should be honored.
+
+Araṅgan Himself stands as a wall of dharma. Scripture and sacred tradition say: *amṛtasya eṣa setuḥ* - "He is the bridge to immortality"; *eṣa setur vidharaṇa eṣāṃ lokānām asaṃbhedāya* - "He is the boundary that upholds these worlds so that they do not collapse into one another"; *rāmo vigrahavān dharmaḥ* - "Rāma is dharma embodied"; *bhūtabhavyabhavannāthaḥ keśavaḥ keśisūdanaḥ* - "Keśava, slayer of Keśin, is Lord of past, future, and present"; and *prākāraḥ sarvavṛṣṇīnām āpatsv abhayado hariḥ* - "Hari is the rampart of all the Vṛṣṇis, giving fearlessness in calamity."
+
+Even if you perform only a little dharma, He will treat it as though a wall of laid brick and stone had been erected, protect you so that nothing harmful can reach you, and thereby adorn the self itself. The qualities proper to the ātman are then attained; ultimately one can receive even the *brahmālaṅkāra*, the adornment of liberation in Paramapada. Why abandon knowledge of such an Emberumān and rejoice instead in bodily decoration - an adornment of what is unreal and perishing, like decorating a corpse or adorning one whose state makes the ornament meaningless? What can clothes and jewels finally accomplish? Therefore recognize that this unstable body is not the self, know that the self's true bliss comes after freedom from bodily bondage, and walk the good path.
+
+In **"outer wall, perforated mansion,"** both expressions designate the body while highlighting different characteristics. **"Wall of cruelty"** additionally indicates the Cārvāka's way of life: according to the maxim "strength itself is king," he appears fearless and without gentleness, strikes others violently, and lives like an animal with his own pleasure as his sole concern. Thus even ordinary social life cannot proceed properly under that doctrine. Those who abandon it can appreciate the conduct of Him who stands as the wall of dharma.
+
+---
+</details>
 </details>
 
 ## ०७ पुलैयऱमाहि निन्ऱ
@@ -1386,6 +2406,38 @@ dhEvan AvAn – the one emperumAn who is fit to be attained.
 
 **dhEvanE dhEvan AvAn** – there are two roots for the word dhEvan – in the first it means “dhivu – kAnthi“ (radiance) and in the second it means “dhivu – gathi” (refuge). AzhwAr says that SrI rAma, who was resplendent with radiance, holding the bow in his hand near the fallen body of rAvaNa is the supreme entity in whom all have to take refuge.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Anyone who asks why there are such differences as poor and rich, learned and ignorant, happy and miserable will not find the Cārvāka explanation *cāru* - attractive or satisfactory. Let that view therefore be abandoned. But one may ask: when Buddhism, Jainism, and related systems broadly proclaim such striking virtues as compassion toward all creatures, non-violence, and truthfulness, why abandon them for the Vedic religion? Why not adopt their doctrines and, if they teach some deity, worship that deity? Why insist upon the particular sacred Names praised here? The Āḻvār answers.
+
+**English Translation of the Pāsuram**
+
+Will men who have mastered the disciplines completely even look at or listen to Buddhism, Jainism, and all such systems that have become degraded forms of dharma? Sirs, even if my head is cut off and I die, know this to be the truth: the Lord who destroyed Laṅkā with His bow - He alone is truly God.
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** rejection of Buddhist, Jain, and similar doctrines.
+
+**"Standing as degraded dharmas"** - systems conclusively determined to be low and invalid as dharma. **"Buddhism and Jainism"** - the Buddhist and Kṣapaṇaka/Jain systems. **"All"** - other comparable systems. **"The disciplines"** - the Veda and the recognized fields of knowledge. **"Having learned them completely"** - thoroughly mastered them. **"Men"** - the foremost among human beings. **"Will they look or listen?"** - they will neither read nor give ear to such doctrines. **"Sirs!"** - O respected hearers. **"Even if my head is cut off"** - even if I must submit to beheading. **"I shall die"** - I accept even death; there is also a variant reading "I shall not die," meaning that even decapitation will not disprove this truth. **"Know it as truth"** - see that what I say is true. **"By the bow"** - with His unique bow. **"He who destroyed Laṅkā"** - Śrī Rāma. **"He alone is God"** - He alone is the true Supreme Deity.
+
+It is true that Buddhist and related systems speak of "dharmas." But one must ask what their foundational pramāṇa is. Buddha and Jina speak in mutually conflicting ways; which is to be accepted and which rejected? The Veda is beginningless, not composed by a human author, and speaks of matters beyond ordinary human cognition. It therefore has no place for the defects attributed to human authors - ignorance, mistaken knowledge, deception, or inability to express what is intended. Teachings that contradict it lack a valid root. Their classifications of "this is dharma, this is adharma, this act gives this result" were later fashioned by non-Vedic teachers in imitation of Vedic dharma; lacking the power established by valid pramāṇa, they do not constitute true dharma.
+
+The word **"all"** is taken, in accordance with the following pāsuram, to include Śaiva systems of the kind under criticism here. Śrī Deśika states in the *Adhikaraṇasārāvalī* in substance: "The Sāṅkhyas and Vaiśeṣikas accepted dharma known through hundreds of Śruti texts, though they failed to grasp tattva correctly; but in the doctrines of Buddha, Kṣapaṇaka, and Paśupati both doctrine and conduct depart from Śruti." Thus the distinction is one of relation to Vedic authority.
+
+**"Will they look?"** Those who have completely learned the śāstras will not wish even to read books teaching such systems; alternatively, "looking" means examining them as authoritative guides. **"Will they listen?"** They will not incline an ear even when others read them.
+
+An aitihya is remembered here. Kūrat-tāḻvān once spent some time in discussion with people reading a work called *Iṣṭasiddhi*. When Emberumānār asked why he had been delayed and Āḻvān told him, Emberumānār reminded him of this very statement, "Will men who have mastered the disciplines look at or listen to them?" The *Iṣṭasiddhi* in this report is not a Sāṅkhya or some other explicitly non-Vedic work; it is understood to be an Advaita treatise criticized by Āḷavandār and other teachers.
+
+**"Even if my head is cut off..."** Two readings are transmitted, one equivalent to "I shall die" and another "I shall not die." Under the latter: "Even if a sword repeatedly cuts my neck and the head is severed, I will not die; take even this as a test that what I say is truth." The Āḻvār's point is rhetorical certainty: mere victory in debate could be attributed to intellectual skill even if truth lay elsewhere, so he expresses a willingness to stake his life itself upon the proposition. It is like an ordeal employed in a judicial setting. Whether he cuts his own head or another does so is not the point. Why say "though cut, I shall not die" rather than "it cannot be cut"? The concessive particle already implies even the cutting itself; otherwise someone might say that the blow simply failed. The statement deliberately grants the severing and stakes the truth on what follows.
+
+Under the reading **"I shall die,"** the sense is: "If any Buddhist or Jain, enraged by the severity with which I speak, cuts off my head and I die thereby, so be it. I will not abandon this firm declaration for that reason. I shall speak without fear of convention or threat." Neither Buddha, Jina, nor Śiva as conceived in the rival systems is the Supreme Deity; Śrīman Nārāyaṇa, who as Rāma destroyed the rākṣasas with His bow, is the Supreme.
+
+The tradition recalls the firmness of Kūrat-tāḻvān, who could not tolerate the proposition "there is none higher than Śiva" when it was demanded of him. Yet this pāsuram does **not** mean that only the Rāma-form is deity and Kṛṣṇa and other forms are not. Rāma is singled out because in that avatāra He established Vedic dharma in manifold ways - *rāmo vigrahavān dharmaḥ*, "Rāma is dharma embodied." All forms of Śrīman Nārāyaṇa that do not promulgate delusive teachings are included here, just as the Araṅga-form is.
+
+---
 </details>
 </details>
 
@@ -1562,6 +2614,41 @@ An AzhwAr such as thoNdardippodi, who is full of mercy, who always goes in the p
 
 We shall go on to the 9^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having instructed that one should not abandon the Vedic faith even if adherents of hostile systems were willing to kill in defense of their own doctrines, the Āḻvār now speaks, in the idiom of the legal-religious texts cited by the commentary, about resisting public revilers of the Lord.
+
+**English Translation of the Pāsuram**
+
+O You who dwell in the great city of Araṅgam! If the hostile Jains, the shaven ones, and the ill-fated Śākyas speak intolerable abuse against You, merely hearing it becomes an affliction. If they fall within the proper scope of action and if one has the lawful capacity, the prescribed act, says the Āḻvār, is to cut off the reviler's head there itself - behold, this is the duty he declares.
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** within the historical śāstric framework invoked here, suppression of public revilers of Vedic religion is described as a duty.
+
+**"O You who dwell in the great city of Araṅgam!"** - O Lord resident in Śrīraṅgam. **"Against You"** - directed toward You. **"With hatred"** - possessing exceptional hostility and reviling intent. **"Jains and the shaven ones"** - Jains and the Śaivas designated by this term in the commentary. **"Ill-fated Śākyas"** - Buddhists without the fortune to experience You. **"If they speak things impossible to endure"** - if they utter abusive statements that a devotee cannot bear. **"That itself becoming disease"** - the abuse becomes an affliction leading to ruin; or hearing it wounds the faithful. **"If it comes within the intended scope"** - if the case falls within the legally relevant circumstances. A variant reads **"if it comes within my scope."** **"If it is possible"** - if one possesses both the authority and capacity. **"There itself"** - at the very place where the reviling occurs. **"Cutting off the head"** - the severe punitive action described by the old legal idiom. **"Is the act/duty"** - is said to be the act prescribed for those empowered to enforce such law. **"Behold"** - consider that this is claimed to accord with the śāstra invoked by the commentator.
+
+The modifiers **"with hatred"** and **"ill-fated"** can grammatically be connected with all three groups. The separate wording may nevertheless suggest a nuance: the Jains and Śaivas mentioned here are characterized as displaying particularly overt hatred, while Buddhists, who expanded Vedic ideals such as non-violence and compassion beyond their proper limits rather than initially introducing entirely new moral categories, are described more as unfortunate or deprived of the fortune of divine experience.
+
+**"Their going itself becomes disease."** One explanation is that such abusive speech becomes the very cause of their own ruin and fall into painful states, in the sense of the Gītā's *kṣipāmy ajasram aśubhān āsurīṣv eva yoniṣu* - "I continually cast those inauspicious ones into demoniac births." On the old commentator's religious logic, immediate punishment is then described paradoxically as preventing still worse spiritual ruin. Another interpretation is that when foremost āstikas hear such speech their hearts are wounded so deeply that it can become a mortal affliction; tradition says that hearing such abuse became the illness leading to the death of the great Sāttvika Tirunaraiyūr Araiyar.
+
+A further interpretation takes **"going away itself"** as the required conduct: unable to bear such speech, one should leave the place where it is uttered. This corresponds to the rule:
+
+> *guror yatra parīvādo nindā vāpi pravartate |  
+> karṇau tatra pidhātavyau gantavyaṃ vā tato 'nyataḥ ||*
+
+"Where abuse or blame of one's teacher is proceeding, one should cover the ears; if possible, one should go elsewhere." This is the course for a person without coercive authority. The more severe following lines are then interpreted by the commentator as describing what one possessing legitimate power might do under an older juridical framework.
+
+**"If it comes within the scope."** Some read *kuṟippu eṉakku* - "if it comes within my scope." The older commentary does not preserve the word "for me," and since the passage is describing a general rule for Vaidikas rather than a private undertaking of the Āḻvār, the more general reading is not unnecessary. Regarding **"duty,"** the earlier commentary says that it can mean both "His cause" and "one's own prescribed cause": suppressing revilers of Veda and Īśvara is represented as pleasing to the Lord who created the world for its welfare.
+
+This is why the Āḻvār addresses the Lord of the great city of Araṅgam rather than directly exhorting other people to violence: he states what he takes to be the śāstric principle before Emberumān. The commentary compares the logic to capital punishment for treason in a polity: if a king's law authorizes punishment of one who attacks the king, devotees in an older sacral kingship might reason similarly regarding treason against Nārāyaṇa, the King of kings.
+
+Crucially, the commentary itself immediately restricts the application: such coercive action is to be understood only in a setting where a Nārāyaṇa-devotee is the **lawful ruler or empowered authority**. Otherwise, if private individuals each undertake such acts, the world would be destroyed by disorder. Therefore merely finding an offender within reach is **not** sufficient. One must also consider whether harm and disorder will result, and only if it is firmly established as a lawful means of protecting society could the historical rule even be invoked. The words "if it comes within the proper scope" and then "if it is possible" are expressly taken to impose these restrictions.
+
+---
 </details>
 </details>
 
@@ -1753,6 +2840,53 @@ Please identify the person who you are referring to as “avan”, say the samsA
 **kazhaliNai paNimin nIrE** – hold on to his two exalted feet. Just as iLaiyaperumAL (lakshmaNan) said in SrI rAmAyaNam kishkinthA kANdam 4-12 “*ahamasyAvarO bhrAthA guNair dhAsyamupAgatha:*” – by his (SrI rAma’s) account, I am his brother. But I am a servitor to his qualities. I fell at the exalted feet of emperumAn seeing how fond he was of calves and cows. You could also hold on to his exalted feet. It is only emperumAn who, even when he takes incarnation in a lowly birth, allows his ASrithars (followers) to enjoy to the same extent whatever he himself experiences. Other deities cannot share this pride as is clear from events that happened in krishNAvathAram (*kaRRinam mEyththa*) and as seen in ithihAsas and purANas. In mahAbhAratham, there is a story on yayAthi. He was a king who attained the position of Indhra by his sheer puNya (good deeds) and sat on the same throne that Indhra sat on, along with Indhra. Indhra was very jealous of him and wanted to push him out of his place somehow. Very casually, he asked yayAthi as to who, in his time on earth,  was the one who had done greatest puNya? Afraid of telling a lie, yayAthi very truthfully said that people used to say that it was he who had done the greatest puNya. Indhra thundered that he had indulged in vanity and said that such a person was unfit to sit on his throne and toppled him from his seat. nanjIyar, one of our pUrvAchAryas, told his AchArya, SrI parASara bhattar that the purpose of this incident in mahAbhArath was not clear to him. bhattar responded saying that this was quoted to explain that other deities (such as indhra) cannot bear others coming anywhere near them and partaking in their enjoyment and that only emperumAn allows that and hence only he is fit to be surrendered to and not the other deities.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār has rejected systems outside the Veda. He now gives instruction to those who accept the Veda but, failing to recognize Viṣṇu's supremacy, continue to worship other deities as independent equals.
+
+**English Translation of the Pāsuram**
+
+O humans without discernment! Is there really another God besides Him? Until the destined moment arrives you will not understand that the Lord of Śrī alone is the One. You do not know the hidden truth beyond what you have learned: apart from Him there is no God. Worship the twin ankleted feet of my Father who herded the calves.
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** other deities are not to be worshipped as independent supreme deities.
+
+**"Humans without discernment"** - human beings lacking the capacity for proper reflection. **"Another"** - someone other than Śrīman Nārāyaṇa. **"A God"** - even one additional independent Supreme Deity. **"Is there?"** - there is not. **"Except when the proper moment has arrived"** - apart from the time when the necessary spiritual ripeness is obtained. **"That He is One"** - that the Lord of Śrī alone is God. **"You cannot understand"** - your confused minds cannot presently grasp it. **"A hidden truth beyond"** - a concealed reality higher than what you presently know. **"You do not know it."** **"Apart from Him"** - apart from the One just described. **"There is no God"** - no other independent Supreme exists. **"The herd of calves"** - groups of cow-calves. **"My Father who herded them"** - Kṛṣṇa, my Father, who graciously tended them. **"The pair of ankleted feet"** - His two mutually matching divine feet. **"Worship them"** - take refuge in them.
+
+This pāsuram addresses those who argue: "The Vedas teach many routes for obtaining different fruits. When one route is being prescribed, another is sometimes disparaged simply to create interest in the first. It would be wrong to infer that all the alternatives are invalid; each must be regarded as great in its own context. Since the Veda speaks of many deities and teaches methods of worshipping them, one may resort to whichever deity one desires and obtain the corresponding result. Therefore all are equally Gods."
+
+The Āḻvār replies sharply: if you think thus, you possess a human form but not the reflective capacity proper to a human being. You cannot collect the Vedic sentences together with Smṛti, Itihāsa, and Purāṇa, compare the stronger and weaker indications, and arrive at a final determination. The great person who did so was Bhagavān Vedavyāsa, spoken of by Kṛṣṇa as "among sages I am Vyāsa." Vyāsa declares in substance: *tattvaṃ jijñāsamānānāṃ hetubhiḥ sarvatomukhaiḥ, tattvam eko mahāyogī hariḥ nārāyaṇaḥ paraḥ* - "For those who seek to know the ultimate Reality through reasons examined on every side, the one supreme Reality is the great Yogin Hari, Nārāyaṇa." He further concludes:
+
+> *āloḍya sarvaśāstrāṇi vicārya ca punaḥ punaḥ |  
+> idam ekaṃ suniṣpannaṃ dhyeyo nārāyaṇaḥ sadā ||*
+
+"Having churned all the śāstras and examined them again and again, this alone emerges as the firm conclusion: Nārāyaṇa is always to be meditated upon."
+
+And: *na daivaṃ keśavāt param; satyaṃ satyaṃ punaḥ satyam* - "There is no deity higher than Keśava. True, true, again it is true." When such a conclusion has been made so emphatically, how can there be another independent Supreme? There may be many *devatās*, but the Supreme Deity is one. The one who is eternally divine in His own right is properly called the Supreme God; other deities do not remain in their offices eternally and independently.
+
+You may not easily arrive at this conclusion. A suitable spiritual time must come; you must gain the power to examine all the evidence; perhaps even the particular deity you revere must teach you; perhaps trust must arise because the teacher belongs to a lineage you respect; perhaps you would need the opportunity to enter the divine worlds and encounter many deities. Then you would understand that He alone is Supreme.
+
+Yet even without all this, one hidden point is enough. If all deities were truly equal, why does the Veda repeatedly speak of Nārāyaṇa as the indwelling Self of each deity just as He indwells the other entities of the universe; say that all things arise from Him in order; teach that He alone remains at the great dissolution; and declare that there is no other means to mokṣa apart from Him? You may reply that there are also passages praising Brahmā and Rudra. But you have not recognized that words such as Brahmā and Rudra can, in their ultimate indwelling reference, culminate in Emberumān who is their antaryāmin. Therefore He alone is the Supreme Deity.
+
+Even if His supremacy was not displayed openly in exactly this manner in the Rāma avatāra, in the Kṛṣṇa avatāra it was made visible. Anyone who knows the episodes of restoring the calves stolen by Brahmā, defeating Bāṇa and those who supported him, and lifting Govardhana can understand clearly that Kṛṣṇa stands above Brahmā, Rudra, and Indra. Yet those of you who have resorted to minor deities should not fear, "We are lowly; we cannot approach Him." Know the extraordinary accessibility and gracious mingling (*saulabhya* and *sauśīlya*) of Gopāla, who herded calves; approach without fear and be saved.
+
+Some traditional introductions take the pāsuram more specifically as answering people who say: "It is not attachment to another religion that keeps us from following your instruction. You told us to take refuge in Rāma, but we are frightened by the transcendent majesty of the emperor's son." The fourth line would then prescribe the universally accessible Kṛṣṇa. That explanation fits the last line in particular. But in light of the words "another God" and "the One," the more natural overall purpose is to reject **equality of all deities**.
+
+**"Humans."** Compare the declaration, "Those who are not servants of Him who once subdued the seven bulls are not human beings - this I have fixed in my mind." Since the people addressed show only the external form of humanity, the Āḻvār uses a deliberately diminished expression, as though they were animals possessing a human species-form rather than true reasoning persons.
+
+**"When the moment arrives."** The older commentary also explains this as the time of pralaya: when dissolution arrives and both you and the deities you presently worship run searching for a refuge, you will then understand who the One is.
+
+**"Apart from Him there is no God."** The Lord Himself is the antaryāmin of the beings whom you call gods; through them it is ultimately He who is worshipped, and through them He grants the finite fruits. If He is abstracted away from them, they cannot be called independent Gods.
+
+**"Who herded the calves."** In condemning systems that preserve what the Āḻvār regards as degraded dharmas, he invoked Rāma, the blessed person who established ancient Vedic dharmas. Here he invokes Kṛṣṇa, Nārāyaṇa manifest as One superior to all deities and yet far easier than they to approach.
+
+**"Worship."** You yourselves, despite so much mistaken knowledge, acquire the discernment fitting human beings and worship Him. Do not do it for my sake. Or: even you who have accumulated so many faults and stand so low may worship; my Father is the One who looks upon even the most lowly as equal in His compassionate regard.
+
+---
+</details>
 </details>
 
 ## १० नाट्टिनान् दॆय्वमॆङ्गुम्
@@ -1894,6 +3028,61 @@ selvam pArththu irukkinRirE – waiting, begging for wealth
 
 **chEttaithan madiyagaththuch chelvam pArththu irukkinRIRE** – you samsAris are waiting to get money from mUdhEvi (deity for penury).  Expecting mOksham (SrIvaikuNtam) from other deities is similar to expecting money from mUdhEvi. Is it possible to obtain mOksham (from which there is no returning to samsAram) from deities who can offer only lowly benefits, and which bind the samsAris further to samsAram? Begging for dress from a person who himself is not wearing anything is equivalent to killing him. In the same way, asking for mOksham from other deities will lower their esteem. How can one get mOksham, which is reachable only by a person with sathva (purely  good) qualities, from deities who are immersed in rajO and thamO qualities (passion and ignorance respectively)? Is it proper to call deities which have knowledge and strength as mUdhEvi? The answer is that a chakravarthy’s (emperor’s) wife and children will not bother about his servants. In the same way, those who have taken refuge under emperumAn will not value other deities. It is pertinent here to remember that thirumazhisai AzhwAr continued to stitch his vEshti (dhOthi, lower body cloth) even after rudhra and pArvathi were waiting to bless him and grant him boon.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+One may concede that the other deities are not equal to Nārāyaṇa and are dependent upon Him, yet ask: "Can we not still obtain benefits through them? Kṛṣṇa Himself manifests Māyā and establishes the worship of other deities under names such as *Durgati, Bhadrakālī, Vijayā,* and *Vaiṣṇavī*. If we resorted to those deities before learning the truth, why not continue to rely on them after learning it?" The Āḻvār replies.
+
+**English Translation of the Pāsuram**
+
+He established deities everywhere; yet by His own uniquely beneficent grace He also revealed holy Araṅgam, so that those who wish to be saved may truly be saved. Have you understood this, O accomplished ones? While the Lord who rides Garuḍa Himself stands ready, you remain waiting for wealth from the fold of Jyeṣṭhā's garment!
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** one should not worship other deities merely as subordinate channels while neglecting Tirumāl Himself.
+
+**"Everywhere"** - wherever one looks. **"He established deities"** - He Himself allowed and empowered numerous devatās and their cults. **"Good"** - beneficial because it is ultimately ordered toward welfare. **"Unique"** - incomparable. **"By His grace"** - through His own compassion. **"For those who would be saved"** - for those disposed toward true uplift. **"Tiruv-araṅgam"** - His own temple-city Śrīraṅgam. **"So that they may be saved"** - as a directly accessible means of reaching Him. **"He showed it"** - made it manifest. **"O accomplished ones!"** - persons supposedly complete in faith in śāstra and other virtues. **"Have you heard?"** - have you understood the significance? **"While Garuḍavāhana stands"** - while the Lord whose vehicle is Periya Tiruvaḍi, Garuḍa, stands ready to grant wealth and welfare. **"From Jyeṣṭhā"** - from Mūdevi, the goddess of misfortune. **"From the fold at her waist"** - from the knot or fold of her garment. **"Wealth"** - prosperity. **"You stand waiting"** - expecting to receive it there!
+
+There is no doubt that Nampi, the Lord Himself, has allowed temples of Durgā and numerous other deities to be established throughout the land so that people may approach them. He explains this arrangement even in the Gītā:
+
+> यो यो यां यां तनुं भक्तः श्रद्धयाऽर्चितुमिच्छति ।  
+> तस्य तस्याचलां श्रद्धां तामेव विदधाम्यहम् ॥  
+> स तया श्रद्धया युक्तः तस्याराधनमीहते ।  
+> लभते च ततः कामान् मयैव विहितान् हि तान् ॥
+>
+> *yo yo yāṃ yāṃ tanuṃ bhaktaḥ śraddhayārcitum icchati |  
+> tasya tasyācalāṃ śraddhāṃ tām eva vidadhāmy aham ||  
+> sa tayā śraddhayā yuktaḥ tasyārādhanam īhate |  
+> labhate ca tataḥ kāmān mayaiva vihitān hi tān ||*
+>
+> "Whichever form a devotee desires to worship with faith, I Myself make that faith steady. Endowed with that faith, he seeks to worship that form and obtains the desired objects - but those very objects are in fact allotted by Me."
+
+Yet the same Lord says that the fruits obtained through those deities are perishable and that seeking them is the mark of limited understanding: *antavat tu phalaṃ teṣāṃ tad bhavaty alpamedhasām* - "finite indeed is the fruit of those people of small understanding." He teaches the way of true rescue: His devotees attain Him, become fit for life with Him, and no longer sink in the ocean of saṃsāra. Correspondingly, He has manifested divya-deśas such as Tiruv-araṅgam, where He can be directly and easily approached and served.
+
+Wealth obtained through other deities, when sought as an independent end, leads again into saṃsāra and therefore becomes a cause of suffering. Wealth obtained from Emberumān can instead foster discrimination and dispassion and finally bring one to His feet, where one acquires the imperishable wealth of service. That kind of wealth cannot be obtained from other deities. To seek it there is like asking the goddess of misfortune for prosperity: the undesirable, not the desired, is what results. Therefore one should not worship them while neglecting the Supreme Lord.
+
+The following *Tiruvāymoḻi* pāsuram (5.2.8) is pertinent:
+
+> இறுக்குமிறை யிறுத்துண்ண எவ்வுலகுக்கும் தன்மூர்த்தி,  
+> நிறுத்தினான் தெய்வங்களாக அத் தெய்வநாயகன்தானே;  
+> மறுத்திருமார்பனவன்தன் பூதங்கள் கீதங்கள் பாடி,  
+> வெறுப்பின்றி ஞாலத்துமிக்கார் மேவித்தொழுதுய்ம்மினீரே.
+
+Its sense is that the Lord of all deities has installed His own dependent forms as deities for the various worlds so that beings may receive allotted fruits; therefore the wise should sing of and worship the Lord whose chest bears Śrī, and thereby be saved.
+
+**"By a uniquely good grace"** may also be syntactically connected with "He established deities." Out of compassion He thought: "Let ignorant people who do not yet know how to approach Me not descend into utterly non-Vedic ways and become atheists. In time, let them come to Me." Thus He grants powers to subordinate deities and permits regulated forms of worship as an intermediate arrangement.
+
+Alternatively, **"He established deity everywhere"** can mean that throughout all pramāṇas - Veda, Gītā, Smṛti, Itihāsa, Purāṇa, Pāñcarātra - and throughout all worlds, He has established, by His own declarations and through the words of others, that He Himself is the Supreme Deity. He establishes this meaning so firmly that no one can shake it; then, according to Pāñcarātra and other āgamas, He takes arcā-forms and comes forward to bless beings. On that reading "so that they may be saved" also connects directly with "He established."
+
+**"O Nampimīr"** praises those who, without falling into non-Vedic or distorted-Vedic systems, know that the Lord of Śrī is the Supreme Deity. Alternatively it can be mildly ironic: "O people who consider yourselves complete merely by holding some other refuge!" When the plural *nampimār* is used vocatively, the form becomes *nampimīrkāḷ*.
+
+**"Garuḍavāhana."** Do not say that another deity gives a fruit more quickly. There is no vehicle faster than Garuḍa; do those deities possess such a carrier? Remember how, in Gajendra's crisis, the Lord came so swiftly that it was as though He pulled even Garuḍa along in His haste. Recall also the condition in which the other deities stood at that moment.
+
+**"Jyeṣṭhā."** Jyeṣṭhā is Mūdevi, the goddess of misfortune. Wealth increases for one who takes refuge in Śrīdevī. And where does Śrīdevī dwell, declaring, "I will not leave Him even for an instant"? Upon Araṅgan's divine chest. Therefore take refuge in Him, receive **her** grace, and obtain true wealth.
+
+---
 </details>
 </details>
 
@@ -2080,6 +3269,50 @@ kazhikkinRIrE – wasting
 We shall proceed to pAsuram 12.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having rejected non-Vedic religions as well as Veda-accepting views that fail to determine the Supreme Deity correctly, and having established the Lord of Śrī as the Supreme Reality, the Āḻvār returns to the subject with which he began: nāma-saṅkīrtana. Once the greatness of the Bearer of the Name has been established, the power of His Name follows naturally. "If, after all this instruction, you still do not enter into Divine-Name recitation, one must conclude that you lacked divine fortune even in the womb." Some say this pāsuram also resolves the bewilderment of those who ask, "Is Rāma God? Kṛṣṇa? Raṅganātha?" The elders say it arose from the Āḻvār's pain on seeing people remain unmoved even when the word "Tiruv-araṅgam" was uttered.
+
+**English Translation of the Pāsuram**
+
+With a single bow He subdued the swelling threefold sea and bridged it so that the worlds might be saved; in battle He slew the king of the rākṣasas - that heroic Lord of ours has made His abode in the Great Temple, walled Tiruv-araṅgam. You who do not even say its name! You had no divine fortune in the womb; you merely waste your time.
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** the greatness of the Divine Name is understood by those who received Tirumāl's gracious glance even while in the womb.
+
+**"With one bow"** - with His unique bow. **"So that the worlds might be saved"** - for the uplift of all worlds. **"The swelling threefold water"** - the surging ocean. **"Bridged"** - caused a causeway to be built across it. **"The king of the rākṣasas"** - Rāvaṇa, lord of the rākṣasas. **"Slew in battle"** - destroyed him in war. **"Our heroic Lord"** - our Lord, the valorous Rāma. **"Made His abode"** - is closely associated with and resides in. **"The Great Temple"** - the pre-eminent temple. **"Walled Tiruv-araṅgam"** - Śrīraṅgam surrounded by seven prākāras. **"Not saying it"** - not even celebrating it by name. **"You without fortune in the womb"** - you who did not receive the auspicious divine glance while still in the womb. **"You waste time"** - you let the rare span of life pass fruitlessly.
+
+There is no dispute that **"with one bow"** connects with "slew." It may also connect with "bridged." The Ocean-king would not submit easily. Only after Rāma said *cāpam ānaya saumitre* - "Bring My bow, O Saumitri" - and prepared to punish him did the sea become compliant enough for a bridge to be laid. **"Swelling"** therefore suggests the sea's fearful upheaval when Rāma prepared to discharge the arrow. The sea is called *munnīr*, "three waters," because it contains river-water, spring-water, and rain-water.
+
+**"So that the worlds might be saved."** Sacred tradition praises the bridge as a means for removing very many grave sins merely by being seen: *setuṃ dṛṣṭvā samudrasya... prakṛṣṭabahupātakapraśamahetunā setunā*. Rāma built it not merely for the immediate military need but so that later generations too might benefit. Otherwise He could have mounted Hanumān, gone with a small company, or even gone alone and slain Rāvaṇa in battle.
+
+**"The king of the rākṣasas"** can include both the rākṣasa host and their king. **"Our heroic servant-Lord."** Since *cēvakan* denotes heroic excellence, the honorific plural marks reverence. Another nuance is possible: because the Lord destroys the wicked only as a subsidiary act to protecting the good, He regards Himself as performing service for the sādhus. Thus "servant" indicates His service to His own devotees. It may also remind us that Rāma served the Araṅgan of the Great Temple in Ayodhyā. He first lived as one who serves, instructing the world by His conduct, and later returned to the One who is to be served.
+
+This also answers the question, "If Araṅgan, worshipped by Rāma, is the Supreme Deity, why did you previously call Rāma Himself God?" The worshipper and the worshipped in those divine manifestations are not independent rival beings; the avatāra enacted service for instruction while being none other than the Supreme.
+
+**"The Great Temple."** It is great because Sarveśvara Himself worshipped this arcā, because Brahmā worshipped it, and because, as if determined, "I will not let these beings go until they themselves come to Me," He abandoned merely standing or sitting and lay down patiently to wait even for those who delay. **"The ramparts."** Śrīraṅgam was already renowned for its walls before Tirumaṅgai Āḻvār's birth; that Āḻvār later restored and embellished them.
+
+**"Not saying Tiruv-araṅgam."** The Āḻvār spends three lines recalling the greatness of Śrīraṅgam so that people may appreciate the dignity of the simple Name "Tiruv-araṅgam" and become absorbed in its recitation. If one knows that this is not merely another shrine but the temple inhabited by the Rāma who is famously the avatāra of Viṣṇu, one thereby knows it as the temple of the Supreme Deity. The seven walls visible at once make it externally recognizable as the "Great Temple"; when one further knows that the Supreme whom we worship as "our heroic Lord" has chosen it, its superiority over other shrines becomes ever clearer. A person may expound all this at length, or, knowing it all, may simply say "Tiruv-araṅgam" - either is a worthy use of life.
+
+If, despite all the instruction delivered by people such as myself, your mind does not become clear, the Āḻvār says there is only one conclusion: you lacked **tiruvu**, auspicious fortune, even in the womb. Scripture says:
+
+> जायमानं हि पुरुषं यं पश्येत् मधुसूदनः ।  
+> सात्त्विकः स तु विज्ञेयः स वै मोक्षार्थचिन्तकः ॥
+>
+> *jāyamānaṃ hi puruṣaṃ yaṃ paśyen madhusūdanaḥ |  
+> sāttvikaḥ sa tu vijñeyaḥ sa vai mokṣārthacintakaḥ ||*
+>
+> "That person upon whom Madhusūdana casts His glance as he is being born is to be known as sāttvika; he is one who comes to think upon mokṣa as his goal."
+
+Without the Lord's gracious glance at the time of birth, true tattva-jñāna does not arise. Conversely, another verse says in substance: *paśyaty enaṃ jāyamānaṃ brahmā rudro 'thavā punaḥ, rajasā tamasā cāsya mānasaṃ samabhiplutam* - "If Brahmā or Rudra sees him at birth, his mind becomes overwhelmed by rajas or tamas." The commentary understands this as indicating that one dominated by such guṇas remains sunk in saṃsāra rather than striving for release in that very birth.
+
+**"You waste your time."** Human birth is rare; rarer still is association with great teachers who can direct one toward everlasting happiness. Having received all the remarkable equipment of body and faculties fit to be offered to Īśvara - *vicitrā dehasampattir īśvarāya niveditum* - to waste it is indeed lamentable.
+
+---
+</details>
 </details>
 ## १२ नमनुम् मुऱ्
 
@@ -2244,6 +3477,42 @@ kavar(l)ginREnE – I am worrying
 **adhanukkE kaval(r)ginREnE** – I suffer because of that itself. While being qualified to recite the divine names and immerse themselves in the ocean of happiness, these samsAris are immersing in the ocean of sorrow and AzhwAr says that he is suffering because of their action. The reason for adding “E” to adhanukku to make it adhanukkE (only for that) is because instead of suffering for self or suffering for self and others, he is suffering only for others (samsAris). The identity of a SrivaishNava is one who cannot bear the suffering of others and AzhwAr shows that quality here. *kavalai* means sorrow and kaval(r)ginREnE means suffering.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+For one who has accepted Tirumāl's greatness and recognized Tiruv-araṅgam as His chosen Great Temple, understanding the power of the Divine Name is not difficult; the story of Kṣatrabandhu has already made it clear. The Āḻvār now strengthens the teaching by showing that even **hearing** the Name possesses exceptional power: merely hearing it gave immediate relief to certain inhabitants of hell. He also makes clear that his insistence is not sectarian conceit, but anguish at the suffering of others.
+
+**English Translation of the Pāsuram**
+
+When Yama and Mudgala spoke and those standing in hell happened to hear, hell itself became heaven - such are the Names possessed by that all-perfect Lord. Yet poor human beings, instead of saying merely, "His city is Araṅgam," grow forgetful, fall away, and sink into distress. It is precisely over their distress that I grieve.
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** even inhabitants of hell gain benefit from hearing the Divine Name.
+
+**"Yama"** - the lord of justice and the dead. **"Mudgala"** - a man named Mudgala. **"When they spoke"** - when their conversation happened to bring up the Divine Name. **"Hell itself"** - the place constituted by suffering. **"Becomes heaven"** - is transformed, for the hearers, into a place like Svarga, a locus of happiness. **"Those standing in hell"** - beings immersed in its torments. **"On merely hearing"** - hearing accidentally, without prior intention. **"Possessing Names"** - the Lord who has such sacred Names. **"Nampi"** - the One complete in all auspicious qualities. **"His city is Araṅgam"** - His city is Śrīraṅgam. **"Not saying so"** - failing even to utter that simple expression. **"Poor humans"** - pitiable human beings. **"Growing forgetful"** - hearing and yet losing remembrance. **"Falling"** - falling into other religions, other objects, and lower pursuits. **"Entering distress"** - becoming subject to sorrow. **"Knowing this"** - seeing their condition. **"Over that very thing I grieve"** - I sorrow over their sorrow.
+
+The story of Mudgala is said to occur in the *Viṣṇudharma*. One may investigate whether the famous sage Mudgala and the person of this episode are different or the same. The story is as follows. A certain Mudgala had committed many evil deeds for which Yama's servants were taking him toward hell. As they brought him near Yama's realm, Yama himself came forward and treated him respectfully. Astonished, Mudgala asked, "Why do you show me such honor?"
+
+Yama replied: "Once, when you gave a cow in charity, you said that you were giving it 'to Kṛṣṇa' (*kṛṣṇāya*). 'Kṛṣṇa' is a Name of Bhagavān. Since you uttered that Name, I must honor you. My attendants did what they did without understanding this." In the course of that explanation Yama said such words as "You said *kṛṣṇāya*" and "Kṛṣṇa is Bhagavān's Name." Merely because several utterances of the Divine Name reached the ears of those suffering in hell, they immediately experienced extraordinary happiness; for that moment the world of sorrow became a world of joy.
+
+Observe the force of the example. Did Yama utter the Name with a melted heart as a personal devotional experience? No. Did he intend to give Mudgala pleasure by uttering it? No. Did he intend that the hell-dwellers should receive relief? No. Did the hell-dwellers themselves know the Name's greatness and assemble to listen lovingly? No. He did not even directly address or worship Bhagavān. He merely made an explanatory statement: "The word Kṛṣṇa is a Name of Bhagavān." Yet the accidental falling of that sound into the ears of the sufferers overwhelmed all the pain of hell and showed them happiness immediately. If so, can there be any measure to the happiness that would arise when **we ourselves**, understanding the greatness of His Names, willingly savor those sacred Names with our own mouths and with awareness of their meaning?
+
+**"Not saying Araṅgam."** It is not necessary to pronounce the whole sentence, "Araṅgam is the city of Nampi who possesses Names capable of turning hell into heaven." Once the understanding is present, even the single word **Araṅgam** is enough. As in the previous pāsuram, the descriptive qualifications establish the greatness of the simple Name.
+
+**"Pitiable."** Human beings possess all the equipment needed to obtain the wealth of knowledge about Bhagavān, yet by failing to acquire it they become exceedingly poor and fall through forgetfulness; this is what the Āḻvār laments. Some explain *aḷiya* as "rare and precious": human birth is an exceedingly rare medicine or opportunity, and in this birth the organs and body are particularly suited to divine experience.
+
+Some say the pāsuram is an answer to Emberumān's question, "Why do you trouble yourself instructing saṃsārins who refuse to listen to you?" That interpretation would fit especially well if the text read "O Nampi, Your city..." The elders instead explain that, seeing sinners say, "We are not capable even of uttering the Divine Name with our mouths," the Āḻvār answers, "At least hear it and let your sins fall away." He may also be speaking inwardly to himself, or describing his own state to good people who are near him. On that understanding the vocative "O people of the world!" occurring explicitly in pāsuram 19 can be understood as carrying back from this point until the later point where he turns to address his own mind.
+
+One may object: if merely hearing removes sin, no explicit instruction is needed. So many great devotees utter the Names within everyone's hearing that all should easily lose their sins; yet we do not see people experience heavenly joy whenever they hear the Name here. Nor can hearing function this way only in hell.
+
+The answer is that hearing gradually gives rise to desire for utterance and thereby raises the hearer step by step. In this world, people immersed in semblances of pleasure keep their minds fixed on other objects and on sinful activity; therefore hearing the Name does not immediately appear as sweet to them. Those in hell, by contrast, are immersed in intense suffering and desperately long for any relief; hence the inherently blissful nature of the Name becomes perceptible at once. Like an āstika at the final stage of life, hell-dwellers who lament, "We have no functioning faculties with which to chant the Name aloud," experience Tirumāl's Name as pure delight when it reaches their ears.
+
+Thus the pāsuram also implies: why fall into hell, where even hearing the Name is rare? While one possesses a suitable human body, one can utter the Name directly and reap its fruit.
+
+---
+</details>
 </details>
 
 ## १३ ऎऱियुनीर् वॆऱिकॊळ्
@@ -2405,6 +3674,34 @@ ozhiyum anRE – will it not go waste?
 We shall now move to the 14^(th) pAsuram.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār began, "We roam planting victory upon the heads of Yama's servants" and "Behold the exultation gained by learning Your Name." He has now said that merely naming the place of the arcā - "Araṅgam" - is enough. One may ask: "If so, why does the whole world labor to praise Paravāsudeva in manifold ways? Surely without such elaborate praise hell cannot be escaped." Further, because the previous two pāsurams gave elaborate qualifications of Araṅgam, some might suppose that one's sins are removed only if those qualifications are recited along with the place-name. He removes that misunderstanding.
+
+**English Translation of the Pāsuram**
+
+Let all the living beings of this vast earth, ringed by wave-hurling, fragrant shores, praise the Lord of the celestials who wears the sweet-scented flowering tulasī garland. If even all the ignorant humans merely call out "Araṅgam!", then every hell maintained by the tyranny of the senses will become empty, with grass springing up everywhere.
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** the bare name **Araṅgam**, the place of the arcā, is itself sufficient.
+
+**"Wave-hurling water"** - the seas that throw up waves. **"Fragrant shore"** - shores surrounded by and carrying distinctive odors. **"The great earth"** - the vast terrestrial realm, including other islands and regions. **"All living beings"** - humans and all higher and lower embodied beings. **"Fragrant"** - possessing exceptional scent. **"Flowering tulasī garland"** - the garland made of blossoming holy basil. **"The Lord of the celestials"** - the Leader of the Nityasūris. **"Let them praise"** - suppose the capable beings continuously praise Him. **"Without knowledge"** - lacking the knowledge required for such elaborate praise. **"All humans"** - ordinary persons of any kind. **"If they call 'Araṅgam'"** - if they utter merely that one word. **"At that very moment"** - then itself. **"Hells that live through the senses"** - hells that obtain occupants because of the destructive tyranny of the senses. **"All hells"** - all infernal realms. **"Grass will spring up"** - because no suffering beings remain there to tread upon it. **"They will pass away"** - they become empty of inhabitants.
+
+The expression **"living beings"** is broad enough to include even extraordinary beings such as those of Śvetadvīpa. The most ordinary are designated by "humans." The idea is: the highly qualified, endowed with knowledge and strength, may praise the Lord in countless ways; but for the ignorant, saying merely "Araṅgam" is enough.
+
+The running sense is this. You say that on earth sins are removed by praising Tirumāl in many elaborate ways. Let that be so. Suppose every living creature throughout this vast world - surrounded by seas that forever fling their waves, with shores diffusing the odors produced by the earth's abundance - were to gather, turn away from all earthly attractions, and praise Paramapada, the heavenly realm; the excellence of the fragrant tulasī garland manifest there; the power of its celestials; and the many glories of Tirumāl who possesses that sovereignty. Even granting all this, my statement remains true. When people lack the knowledge required for such praise, there is no need for doubt: one word, **Araṅgam**, is enough.
+
+Then the ignorant, no less than the learned, will stand freed from sin. No one will remain to go to hell; every hell becomes a place inhabited only by stationary vegetation, grass growing everywhere because no sentient being remains there to suffer. The Sanskrit-derived *velā* primarily means shore or coastline, though it can by extension be used in relation to the sea itself.
+
+Some commentators insert an implied verb after **"praise"** in the second line and close a sentence there: "All beings were created and equipped for the purpose of praising Him." The Āḻvār would then lament that they ignore the śāstra He gave, misuse organs and bodies intended for Him, and perish on wrong paths; even if they cannot perform elaborate praise, could they not at least say "Araṅgam"? The doctrinal sense is acceptable, but the present commentator notes that the text does not supply words requiring such an ellipsis; the smoother construction needs no supplementation.
+
+The elders also explain **"wave-hurling, fragrant velā"** as "seas possessing water that throws waves and *veṟi*, a distinctive odor." The "fragrance" of the sea may in fact be its strong marine smell. The older avatārikā says that, after ceasing to address saṃsārins directly with beneficial instruction, the Āḻvār sees their bad condition and laments inwardly: "They do not understand that their very self exists for Emberumān; and they do not even wish to say 'Araṅgam'." All agree that this pāsuram advances beyond the previous one by declaring that **Araṅgam without any added qualification is itself sufficient**.
+
+---
+</details>
 </details>
 
 ## १४ वण्डिनमुरलुम् शोलै
@@ -2563,6 +3860,36 @@ Let us look at the pAsuram and its meanings:
 
 **pAyndhu uNNum sORRai vilakki nAykku idumin nIrE** – those who do not say the word *thiruvarangam* are ungrateful people. They eat by stealing the materials from emperumAn. Remove the food that they are eating and give it to dogs, ordains the AzhwAr of good people.  sarvESvaran, who created the samsAris, out of consideration for their well-being, has left SrIvaikuNtam and is dwelling in the temple. Forgetting such a great help, these samsAris are enjoying their food. Remove that food and give to a dog, which is grateful to someone who gives it food once and remains at his doorstep to protect him. *nIrE* – this refers to good people who remove materials from bad people and give them to good people (such as thirumangai AzhwAr).
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Lord gives beings bodies and faculties for experiencing Him. Even when they misuse those very gifts to commit whatever sins occur to them and fall into hell, He provides the easiest possible pretext for rescuing them - the simple Name "Araṅgam." Seeing people ignore even that and remain ungrateful, the Āḻvār addresses those who feed and support such obstinate sinners. The first three lines are also traditionally read as his own internal contemplation, a kind of expiation for having spent so long speaking to the spiritually recalcitrant.
+
+**English Translation of the Pāsuram**
+
+Groves where swarms of bees hum; groves where peacock flocks dance; groves whose tops the clouds descend upon; groves where companies of cuckoos call; groves where the Lord of the celestials abides - such is lovely Tiruv-araṅgam. As for the food upon which arrogant fools who will not even say its name rush and gorge themselves: take it away from them and give it to dogs.
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** those who fail to appreciate even the Name of Araṅgam, the site of the arcā, are not to be honored and sustained as though spiritually discerning.
+
+**"Swarms of bees"** - clusters of bees. **"Groves that hum"** - gardens filled with their musical sound. **"Flocks of peacocks"** - companies of peacocks. **"Groves where they dance."** **"Clouds come down upon them"** - groves so high that clouds seem to rest upon their tops. **"Cuckoo flocks"** - groups of cuckoos. **"Groves where they call."** **"Where the Lord of the celestials dwells"** - groves graced by the abiding presence of the God of gods. **"Lovely Tiruv-araṅgam"** - Śrīraṅgam itself, an ornament to the earth. **"Not saying its name"** - not celebrating even "Tiruv-araṅgam." **"Arrogant fools"** - spiritually intoxicated and obstinate people. **"The rice they rush upon and eat"** - the food they aggressively seize. **"Remove it"** - take it away from them. **"Give it to dogs"** - dogs, the Āḻvār says, are more worthy recipients.
+
+One sees Tiruv-araṅgam with gardens where bees, having drunk as much honey as they wish, move in multitudes and make music; where, in response, peacocks dance; where the groves rise so high that clouds lie across them, making it seem as though the peacocks dance precisely because they have seen the rain-clouds; and where flocks of cuckoos sing. Why does Tiruv-araṅgam flourish like Vṛndāvana? Because **the Lord of the celestials abides there**. The many beauties of the first lines are ornaments, but the true reason the place itself is an ornament is that Aṇḍarkōn dwells there.
+
+When the Lord of the Nityasūris left the untroubled celestial city and came through Satyaloka and Ayodhyā to Śrīraṅgam in order to bless beings within this material cosmos, one may poetically understand those very divine attendants as gathering around Him in the forms of bees, peacocks, and cuckoos and continuing to enjoy Him here. One who knows this has tattva-jñāna.
+
+But some, not understanding such majesty, imagine that all these delights exist merely for **their** consumption, forget that the Lord of the celestials resides there, and gorge themselves. It is unbearable to see such obstinacy. Śrīraṅgam is the wondrously beautiful Great Temple and ornament of the earth only because He has taken residence there. Yet these people treat Aṇḍarkōn almost as though He were simply one more participant, like the bees and birds, in a pleasure-scene arranged for their enjoyment; they do not recognize His sovereignty.
+
+Even when Emberumān has given them bodies and faculties, shown Himself, and impelled them toward worship, these obstinate people show no gratitude. They do not even think, "We are eating food supplied by Him"; instead they compete to eat merely so that their bodies may grow heavy. You who possess discrimination, says the Āḻvār, might as well remove that food and give it to dogs, which are famous for loyalty. Eating with gratitude, perhaps those animals would obtain a better birth, come to say "Tiruv-araṅgam," and gain welfare.
+
+Periyāḻvār similarly says: "Take away the food eaten by these burdens of the earth, whose hard hearts do not remember Him whose broad hand bears the discus, and feed them grass." There the obstinate are reduced to grass-eating animals. Here Toṇḍaraḍippoḍi tells us to give their rice to dogs, perhaps implying that food ordinarily considered fit for a dog is too good for such men, whose ingratitude makes them lower still.
+
+In **"the grove where He dwells, the ornament"**, *cōlai* can, as in the preceding lines, mean "the place possessing such groves," while "ornament" is an independent qualification. Others construe it as "Tiruv-araṅgam that has those groves as its ornaments."
+
+---
 </details>
 </details>
 
@@ -2754,6 +4081,48 @@ A doubt arises that this beauty can be enjoyed only at *paramapadham.* AzhwAr re
 **Ur arangamanrE** – There is  no need to go to *paramapadham* to enjoy his beauty. This can be enjoyed in this samsAram, in thiruvarangam itself, he says. If paramapadham is his court hall, fit for an emperor, once the court sitting is over, the palace where he takes rest is thiruvarangam. This is why he rests permanently in SrIrangam.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+However many sins a person may have committed, if there is at least enough good fortune for the thought "There is one Lord" to arise, the beautiful Lord of Araṅgam will gradually develop that seed and remove every doubt. The Āḻvār presents himself as the example.
+
+**English Translation of the Pāsuram**
+
+To the truthful He becomes truly present; to the false, those without even the fortune that came to one such as me, He becomes as though unreal. The Sovereign whose banner bears Garuḍa - once those who possess the resolve to be saved understand, "He alone is the One," He cuts away the damage of doubt and reveals Himself. The city of that Beautiful One is surely Araṅgam.
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** the immeasurable grace of the Beautiful Lord of Araṅgam.
+
+**"To the true"** - to those possessing genuine favorable disposition. **"He becomes true"** - He exists and manifests for them as an immediately real Lord. **"Like me, without fortune"** - persons lacking even the small good fortune that somehow reached me. **"To the false"** - to those wholly lacking truthfulness or favorable disposition. **"He becomes false"** - He seems as though He does not exist. **"Bearing the bird-banner"** - having Garuḍa, king of birds, upon His banner. **"The Sovereign"** - the Lord. **"Knowing He is the One"** - understanding that He alone is the Supreme. **"After that knowledge has arisen."** **"For those whose awareness is 'we shall be saved'"** - those who possess a will toward uplift. **"The damage of doubt"** - obstacles produced by uncertainty. **"Cutting it off"** - removing it from the root. **"He appears"** - manifests clearly. **"The Beautiful One"** - the supremely delectable Lord. **"His city is surely Araṅgam."**
+
+A verse says:
+
+> परमात्मनि गोविन्दे ये नरा न्यस्तचेतसः ।  
+> विषयत्यागिनस्तेषां विज्ञेयं च तदन्तिके ॥
+>
+> *paramātmani govinde ye narā nyastacetasaḥ |  
+> viṣayatyāginas teṣāṃ vijñeyaṃ ca tad antike ||*
+>
+> "For those men who have placed their minds in Govinda, the Supreme Self, and have turned away from sense-objects, know that He is near at hand."
+
+Thus He is "true to the true": for those with dispassion toward sense-objects and deep involvement in Emberumān, He is always available to experience. Conversely, a traditional verse says: *parāṅmukhānāṃ govinde viṣayāsaktacetasām, teṣāṃ tat paramaṃ brahma dūrād dūratare sthitam* - "For those turned away from Govinda, whose minds cling to sense-objects, that Supreme Brahman stands farther than the farthest." Hence He is "false to the false" - not literally nonexistent, but experientially absent.
+
+"Truth" can mean recognizing oneself as the śeṣa of the Lord of Śrī and performing desireless duties. Yet, because this pāsuram is emphasizing a special excellence of the Lord's own qualities, some prefer to take **mey** here in the minimal sense of **absence of hatred** (*adveṣa*). Even where good knowledge and other virtues are absent, if hostility is absent He strives to become fully "real" for that person. "Falsehood," correspondingly, is a state in which no opening remains for any good quality and a disposition of hostility is constantly present.
+
+**"Like me, without fortune."** The Āḻvār says: "I was such that I ought to have remained false, but through some accidental merit (*yadṛcchā-sukṛta*) or unknown merit (*ajñāta-sukṛta*) I came to be counted among the true. Those who, unlike even me, do not obtain that slightest favorable destiny are the ones for whom He appears false." Thus he makes his own state the example. The elders also syntactically connect "like me" with the first clause: "He becomes true to those like me," while taking the larger phrase "those false people who, unlike me, have no such fortune" in the second. The simple construction "those without fortune like me" can, however, yield the whole sense without strain. Nor is there contradiction in the Āḻvār saying "fortune-less me" after having received "unconfused knowledge and devotion"; it is an expression of humility and reflection upon the prior condition.
+
+**"The Sovereign bearing the bird-banner."** Garuḍa serves to carry Him far away from those full of hatred; the same swift bird is needed to place Him immediately before the true, as in Gajendra's deliverance.
+
+**"For those who mean to be saved."** Among tattva, hita, and puruṣārtha, knowledge of tattva is foundational. Once the awareness arises that the Lord of Śrī alone is the Supreme Reality, doubts concerning "What is salvation? What is the means?" will be removed by Him. His causing even the initial realization "He alone is Reality" belongs to His being "true" to the seeker; the minimal condition is the absence of hostility.
+
+**"The Beautiful One appears."** Because He is beautiful, He makes Himself known as the supreme puruṣārtha, the ultimate object of enjoyment. Because He **appears** here in arcā, the upāya of resorting to Him is likewise easy.
+
+Some explain **"knowing the One"** more generally as recognizing that above the body there is a jīvātman, and above the jīvātman there exists Īśvara. The pāsuram's fuller context, however, supports the specific determination of the Lord of Śrī as the One Supreme.
+
+---
+</details>
 </details>
 
 ## १६ शूदनाय् क्कळ्वनाहित्तूर्
@@ -2917,6 +4286,45 @@ By displaying what, did emperumAn make AzhwAr to show affection?  ……
 
 We shall next see the 17^(th) pAsuram.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār expands upon how the Lord became "true" to him through the pretext of some slight good fortune.
+
+**English Translation of the Pāsuram**
+
+When I was deceitful, a thief, and joined with libertines, sunk within the net called the fish-like eyes of women, He called, "Come here!" Entered my mind, and caused love for Himself to grow ever greater. The city of that Beautiful One is surely Araṅgam.
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** the Lord became real and graciously accessible even to the Āḻvār who considers himself wicked.
+
+**"A cheat"** - one who deceives. **"A thief"** - one who takes another's property. **"Joined with libertines"** - keeping company with men devoted to sensual pursuits. **"At that time"** - especially in youth. **"Women's fish-like eyes"** - the net formed by their attractive glances. **"Caught in the net and sinking"** - trapped without power to escape. **"Saying 'Come!'"** - the Lord Himself called me. **"Entering the mind"** - taking residence within my awareness. **"Toward Himself"** - directing the love formerly scattered elsewhere toward Him. **"Made affection increase"** - caused devotion to swell. **"The Beautiful One"** - Aḻagiya Maṇavāḷan. **"His city is Araṅgam."**
+
+Do not think, "We have committed too many powerful sins ever to attain the Supreme." Look at the state to which Tiruv-araṅgan has brought me. From the beginning I was, as I describe myself, a cheat, a deceiver, one who gambled, and a thief who took others' property without their knowledge. When youth arrived another fault attached itself to these: I joined men who ran after women and sank into petty sensuality, caught in the beauty of women's eyes. If wealth and desire alone were my great goals, who could count my sins?
+
+Yet He Himself called such a person, showed me His own form, planted that form in my mind, and caused love for Him to grow more and more. When I saw His beauty, remorse and relief arose together: "Alas, I had been caught by women's eyes! Like a creature trapped in a net, I stood right before that net unable to escape. Yet somehow I was not swallowed by the great sea-monster of sensuality." Now I shall no longer be a cheat, a thief, or a slave of women.
+
+These terms also admit a theological sense. Once the Lord's existence is known, it is "cheating" to reject with sophistry the sound reasons offered by those devoted to Him merely because one harbors hostility toward Him. It is "theft" to appropriate the jīvātman, which is Bhagavān's property, and call it one's own. Scripture says:
+
+> *yo 'nyathā santam ātmānam anyathā pratipadyate |  
+> kiṃ tena na kṛtaṃ pāpaṃ coreṇātmāpahāriṇā ||*
+
+"What sin has not been committed by that thief who steals the self, when he conceives the self - which exists in one relation - as though it existed in another?"
+
+Once one knows that He is the Master, this theft ceases. Thus the pāsuram teaches that you too can receive His grace.
+
+One must not infer from the words "cheat, thief, joined with libertines" that every conceivable form of gambling, theft, and debauchery literally characterized the Āḻvār's biography. In praise, one may call a person "Indra, Candra, Kubera" without intending strict identity in every respect; similarly, in devotional self-condemnation, a mahātman can magnify a small defect into a mountain-like sin because repentance is intense. We should remain within what reliable evidence actually establishes.
+
+Āḷavandār likewise says of himself, *amaryādaḥ kṣudraś calamatir... kṛtaghno durmānī smaraparavaśo vañcanaparaḥ, nṛśaṃsaḥ pāpiṣṭhaḥ* - "without restraint, petty, unsteady-minded... ungrateful, arrogant, subjugated by desire, devoted to deceit, cruel, most sinful" - and again, *na ninditaṃ karma tad asti loke sahasraśo yan na mayā vyadhāyi* - "there is no censured act in the world that I have not committed a thousand times." No one therefore concludes that such great teachers literally committed every enormity. In the realm of prakṛti, even a great soul can, through traces of rajas and tamas, experience some slight crookedness of mind, speech, or body, some small appropriation, or some sensual attachment. Precisely because he is a mahātman, that little appears enormous to him. The maxim *viduṣo 'tikrame daṇḍabhūyastvam* indicates that a small lapse of the learned weighs heavily. Teachers use this sensitivity to give courage to ordinary people and direct them toward reform. The phrase "joined with libertines" itself may even imply that libertinism belonged more to the company than to the Āḻvār.
+
+In **"the Beautiful One who made affection grow,"** does "who made" qualify the Beautiful One or His beauty? Since He makes love grow precisely by beauty, one could grammatically take it with the beauty. Yet the participle "having said 'Come!'" joins naturally with "made," and speaking is the act of the Beautiful Person, not an abstract quality; therefore it more straightforwardly qualifies the Lord. If taken with beauty, a different relation must be supplied for "having said."
+
+The older commentary explains the sequence beautifully: the Lord found in the Āḻvār at least the non-obstruction that allowed Him to enter. Taking that tiny openness as His pretext, He entered the heart. What did He do after entering? He transferred the affection that had previously flowed toward an unworthy object and made it flow toward Himself - like cutting a channel so that water wasting itself on barren ground is redirected into a fertile field. Saying, entering, and causing love to grow are thus all acts of one compassionate Lord.
+
+---
 </details>
 </details>
 
@@ -3092,6 +4500,32 @@ AzhwAr next describes the entity that changed his mind….
 
 We shall go on to the 18^(th) pAsuram, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The preceding pāsuram said that despite many defects the Lord caused love for Himself to grow. Now the Āḻvār says that this became manifest although he had no positive virtues at all: the Lord entered his mind, and his two eyes obtained the delight of seeing Him.
+
+**English Translation of the Pāsuram**
+
+I am not capable of standing with eager love and praising Him; I have no observance of prescribed rule, and not a trace of true understanding. Yet my heart, hard as iron, melts little by little: my two eyes have seen and taken possession of that Sugarcane-sweet Lord who has chosen great Araṅgam, surrounded by bee-filled groves, as His temple - how they rejoice!
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** He grants His vision even to one who considers himself devoid of virtues.
+
+The first line says that the Āḻvār is incapable of directing the three instruments - speech, body, and mind - exclusively toward the Lord. **"I cannot stand desiring and praise"** means that he lacks uninterrupted, eager praise with the mind fixed nowhere else. Since he has already composed many pāsurams, "I cannot praise" cannot mean literal absence of speech; the qualifications "desiring" and "standing fixed" are essential. **"I have no vidhi"** means: I do not perform things strictly according to śāstric prescription. **"I have no understanding"** means: I possess no sustained contemplation exclusively concerning Emberumān. The calculations and plans needed for worldly dealings may be plentiful, but all such cleverness, when divorced from the Supreme, is ignorance rather than knowledge - *tad jñānam; ajñānam ato 'nyad uktam*, "that is knowledge; what is other than it is called ignorance."
+
+**"A heart hard as iron."** It was already iron-like; because no good practice softened it, it became harder still. What caused a change in such a condition? The fact that He chose Araṅgam as His temple.
+
+Ordinarily all senses are said to be subordinate to the mind. Here the wonder is that the mind becomes subordinate to the eyes. The eyes see the "sugarcane" that is Araṅgan, rejoice themselves, then bring the heart under their control and make it melt little by little. Even seeing the bees that dwell in His groves produces joy because they are perceived as belonging to His presence.
+
+**"Having seen and taken the sugarcane."** If sugarcane juice is extracted into the hand, it may become soiled; the sweetness kept within the cane remains pure until tasted. The eye can ordinarily only **see** sugarcane, while "taking" and tasting belong to the tongue. By saying "having seen and taken," the Āḻvār suggests that the eye now seems to perform even the tongue's office. Nor only that: perhaps the eye even "hears" the song of the bees. As the cited saying puts it, *tvak ca dṛk ca nipipāsati jihvā vihvalā śravaṇavat parivṛttau* - in intense divine experience every sense longs to perform the functions of all the others.
+
+**"How my eyes rejoice!"** The eye has subdued not only the heart but even me; it has become independent. What is equal to it now? The answer is: only the other eye. Hence **"the pair of eyes"** - one eye's only equal is its fellow.
+
+---
 </details>
 </details>
 
@@ -3279,6 +4713,38 @@ Who became the target of this brahmAsthram? ….
 We shall now move on to the 19^(th) pAsuram.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The two eyes have seen Him, melted the heart, and thereby brought distress upon the Āḻvār himself.
+
+**English Translation of the Pāsuram**
+
+Upon the cool expanse where the waves throw up droplets that strike Him sweetly, He lies incomparable and rules - my Lord of lotus-eyes. My eyes have seen that Kṛṣṇa, whose red mouth resembles a perfectly ripened fruit; now drops of moisture well up and fall from them. Alas! What shall I, a sinner, do?
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** after seeing Him, the eyes melt the heart and become filled with tears.
+
+**"The cool expanse"** - the cool waters, likened to the sea. **"Throwing waves"** - casting up waves. **"Resounding droplets"** - fine drops of water, accompanied by the sound of the current. **"Striking sweetly"** - spreading delectably over His divine body. **"Lying uniquely"** - reclining without equal. **"Ruling"** - governing the whole world even while reclining. **"Lotus-eyed"** - possessing eyes like red lotuses. **"Our Lord."** **"A fruit fully ripened"** - a ripe kovvai fruit. **"A red mouth like it"** - His coral-red divine lips. **"Kṛṣṇa"** - Araṅgan, the same Kṛṣṇa. **"The eyes that saw Him"** - my two eyes after worshipping Him. **"Drops of dew arise and fall"** - tears gather and descend. **"I, a sinner - what can I do? Alas!"**
+
+In the midst of the cool Tirukkāverī, as though upon the Milk Ocean itself, droplets spread upon His body and shine pleasantly like stars against a dark-blue sky. Reclining without equal, He rules this entire vibhūti just as He rules the eternal realm, captivating all through the beauty of His red-lotus eyes. Those eyes and the other limbs such as the kovvai-red mouth are far more fit for loving enslavement than the eyes of women in whose nets people are caught. This is my Father, Kṛṣṇa who has, as it were, emerged from the Milk Ocean and appeared here. When my eyes see Him, tears increase and fall like fragments of the heart that is melting little by little.
+
+If the heart did not melt, tears would not flow; then I could continue seeing Him clearly. But I lack the fortune for that. The Āḻvār therefore says, "I have committed the sin that makes uninterrupted vision impossible." His eyes, by seeing the Lord and melting the heart, have made even a momentary interruption in divine experience painful to him.
+
+On the compound commonly read **"tirai-t-tivalai"**, "droplets born from the wave," the commentator notes a grammatical difficulty: the text would then seem to repeat the wave twice, because "throwing" itself naturally refers to waves. Since *irai* can mean existence, sound, or water, he prefers to split the phrase as *iṉitu irai-t-tivalai*: "the delightful, sounding/watery droplets." "The droplets strike" connects with His lying there. One may recall the Sanskrit image *kṣīrasāgarataraṅgaśīkarāsāratārakitacārumūrtaye* - "to Him whose lovely body is starred with showers of droplets from the waves of the Milk Ocean."
+
+How can one say that the Lord reclining in the Kāverī lies "upon the sea"? The emphatic particle may convey that when Nārāyaṇa became Tiruv-araṅgan, the Milk Ocean itself became, in effect, the holy Kāverī. Or the Kāverī can simply be likened to that ocean because of its expansive waters and other similarities.
+
+**"Lying alone and ruling."** There is no deficiency in the presence of Śrī here any more than in the Milk Ocean. "Alone" can mean that, as in Paramapada, He requires no help even from the Nityasūris to rule. Or it means "without equal": there is no equal either to His reclining here or to His kingship here. Elsewhere rulers must sit upon thrones surrounded by attendants in order to govern; here He rules while lying down, even apparently alone. His rule consists in lovingly causing all subjects to recognize, "We belong to Him." The quarrel "You are mine / I am my own" persists only until one sees Periya Perumāḷ reclining; His lotus-eyes settle the dispute. The following **"our Lord"** shows that this is how the Āḻvār himself has been conquered.
+
+**"Like a fruit that has ripened and remained."** Ordinary kovvai fruits, always changing, cannot equal His eternally perfect red mouth. The fruit would first have to acquire and retain exactly the right color and sweetness before it could become a worthy comparison. Thus the word "having remained" is significant.
+
+**"Tears."** By saying *paṉi*, dew-drops, the verse suggests an unending succession of drops, continuously obstructing vision. A few water-drops upon Emberumān's body serve as ornament and enhance the sight; these water-drops from the eyes destroy that experience by veiling Him. Hence the doubled cry of anguish. He first asks, **"What shall I do?"**, searching for some remedy. When no remedy is found, he concludes, **"I am a sinner!"** This explains the order of the words.
+
+---
+</details>
 </details>
 
 ## १९ कुडदिशै मुडियैवैत्तु
@@ -3444,6 +4910,36 @@ en seygEn – what will I do?
 
 We shall now move on to the 20^(th) pAsuram.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+He lamented that the lotus-eyed Lord sees him clearly, while his own eyes cannot see the Lord without becoming clouded by tears. Now he says that earlier only the heart melted; when he tries to behold the entire divine body, the whole body melts.
+
+**English Translation of the Pāsuram**
+
+Placing His crowned head toward the west, stretching His feet toward the east, showing His back to the north, and facing south toward Laṅkā - my Father, the ocean-hued God, reclines asleep upon the serpent-bed. Seeing Him thus, my whole body melts. Alas! What shall I do, O people of the world?
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** the entire body melts in divine experience.
+
+The directions of His reclining allow beings on every side to receive some part of His divine form: those in the east behold the feet, those in the west the crowned head, those in the north His back, and those in the south His front. The Lord created directions partly for the ordering of worlds, guardians, rites, and spatial distinctions; yet because beings in all four directions long to see Araṅgan, He has reclined in a manner that distributes His vision to all.
+
+When Vibhīṣaṇa brought the Lord and arrived at Śrīraṅgam, if the Lord had placed His head eastward it might have confirmed Vibhīṣaṇa's fear, "He will never come toward my land again." Instead He placed His head westward, making Araṅgam appear like a temporary stopping-place while His gaze remained toward Laṅkā. The proverb says, "one's own town is east; the town where one stays is west." Thus those west of Him receive the vision of the crown.
+
+Tradition says Āḷavandār offered maṅgalāśāsana from east of the sanctum, remarking that those like Duryodhana, destined for destruction, stand at the head, while the submissive stand at the feet. Yet there is no doubt that Araṅgan also intends grace for those who, for want of space, must stand near His head. Because He must face Laṅkā, the southern people receive the frontal vision and the northern regions receive the rear. "North" includes the Tamil lands and other Drāviḍa regions north of the temple as well as Āryāvarta. Many Āḻvārs born in these regions and those trained in Sanskrit or other languages therefore received what is outwardly the rearward vision; some Āḻvārs received the front, while Kulacēkara stood toward the head. But what deficiency can there be in seeing any part of Emberumān? Arjuna's prayer applies: *namaḥ purastād atha pṛṣṭhatas te namo 'stu te sarvata eva sarva* - "obeisance before You and behind You; obeisance to You on every side, O All."
+
+What direction does the Lord Himself especially look toward? Laṅkā. Vibhīṣaṇa wished to reform Laṅkā by the Lord's gracious glance, and the Lord's special affection for Vibhīṣaṇa explains this orientation. By saying not merely "looking south" but "looking toward Laṅkā in the south," the verse indicates that while all the inhabitants of this island-world are connected with some portion of His body and thereby uplifted, His special gaze is directed toward Laṅkā which is to be transformed.
+
+**"Ocean-colored God."** "God" by itself is generic, so "ocean-colored" prevents confusion with other deities and identifies Viṣṇu. Or the implication is that the sea has acquired its own blue splendor from resemblance to His body. The comparison also indicates that, like the sight of the sea, His hue removes the beholder's fatigue.
+
+**"My body melts."** "O people of the world, your bodies may remain firm; mine melts. Do not ask what loss there is in melting. I want it not to melt, because when the body melts the instruments inside it - mind and senses - cease to function or themselves dissolve. Then both experience and kainkarya are interrupted." A *Tiruvāymoḻi* pāsuram similarly prays to Kṛṣṇa to remove the impurity of the eyes and call the devotee near, because otherwise tears and agitation obstruct service.
+
+**"O people of the world."** You are absorbed in the world and therefore do not know this condition. I have placed my whole love upon Him and neglected worldly objects; that is why this has happened to me.
+
+---
 </details>
 </details>
 
@@ -3660,6 +5156,34 @@ In the previous word Aya sIr mudiyum, the vyAkhyAthA says that “*Ayam*” mean
 We shall now go on to the 21^(st) pAsuram.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The expression "seeing how He sleeps" can be unfolded as seeing each limb. One might ask: if seeing the beauty of His sleep makes the body melt, why not avoid looking? And why do many of us look without melting? The Āḻvār answers.
+
+**English Translation of the Pāsuram**
+
+Within Araṅgam where Kāverī's waters flow, the Wondrous One reclines upon the serpent-bed. His auspicious chest where Śrī dwells, His emerald form, His shoulders, His pure lotus-eyes, His red-petaled coral mouth, His incomparable crown and radiance - can His servants possibly turn away from these?
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** the devotee cannot remain without experiencing Him.
+
+The One who reclined upon the serpent-bed in the Milk Ocean left that place and reclined in Araṅgam precisely so that the people of this land could see Him. Araṅgam is already a divya-deśa and is further sanctified by the flowing Kāverī. Anyone wishing to dwell there with spiritual intention cannot fail to develop a desire to see Him; even the serpent couch draws pilgrims to behold it. Why, then, do some see Him and remain hard like stone? The Wondrous Lord Himself must answer. He governs the three-guṇa māyā in accordance with each person's condition and possesses inconceivable power.
+
+Each of His limbs prevents the eye once placed upon it from being withdrawn. A servant who truly sees Him cannot bring himself to leave. Those who came seeking some separate fruit may depart after obtaining it; those who regard kainkarya itself as the fruit do not. Nor would departure accord with their true nature as servants. They must therefore continue seeing Him. What they need is the power to retain intense love without the body dissolving and the faculties being ruined, so that service can continue. Such a condition is difficult for those still under prakṛti; hence the previous lament. Yet because He is the Wondrous One of limitless power, a favorable resolution is certainly possible.
+
+**"The auspicious, good chest."** It is innately auspicious because it contains the Lord's natural friendship toward beings and is adorned by Śrīvatsa, Kaustubha, the vanamālā, and above all Śrī Herself. Through Śrī's association it becomes supremely auspicious. Once the chest bears *Tiru*, the rest of the body too receives honorific expressions such as "divine form" and "divine shoulders."
+
+**"Pure lotus-eyes."** "Pure" can qualify both lotus and eyes. The purity of His eyes is their condition of graciously welcoming everyone, as in the image *svāgatodāranetram* - eyes magnanimously saying "welcome."
+
+**"Red-petaled coral mouth."** One may take "petal" as the upper lip and "mouth" as the divine lips collectively. Some take *itaḻ* itself as the lip and "mouth" as the inner mouth; but then the comparison would more naturally have been arranged differently, because the inner mouth cannot literally have coral's form and, in any case, devotees see the smiling lips rather than the interior of Araṅgan's mouth. Thus "coral mouth" most fittingly denotes the divine red lips themselves.
+
+**"Can His servants leave?"** Even the lowest among His true servants cannot leave, and it is not proper for them to do so. If they remain and see Him for some days because departure is recognized as improper, in time they will acquire the intense longing that makes departure psychologically impossible as well. "Therefore I will not leave; I must endure even the melting of the body."
+
+---
+</details>
 </details>
 ## २१ पणिविऩाल् मऩमदु ऒऩ्ऱिप् पवळ वाय् अरङ्गऩार्क्कुत्
 
@@ -3797,6 +5321,36 @@ In the case of  emperumAn, it is enough if one were to change the vow that “I
 
 We shall now take up the 22^(nd) pAsuram.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Beginning with pāsuram 12 the Āḻvār had been addressing the people of the world. He now turns for four pāsurams to his own heart. One might ask: "You say a servant cannot leave Araṅgan. But if one goes away, could one not survive by remembering or speaking of Him? Why must one remain physically before Him at all times?" The next two pāsurams explain that neither mental recollection nor verbal description can be obtained in adequate fullness.
+
+**English Translation of the Pāsuram**
+
+O ancient heart! You could not gain life even by humbly fixing yourself upon coral-mouthed Araṅgan and firmly resolving upon the truth of servitude. Tell me yourself: can one adequately picture in the mind the way that Gem-like Lord reclines in the temple, beautiful and like the rare golden mountain Meru?
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** without direct sight, merely thinking of Him with the mind cannot be sustained in full clarity.
+
+**"With humility"** - through the lowliness proper to the servant. **"The mind becoming one"** - bringing the mind into conformity with the disposition of the Nityasūris in Paramapada. **"By firm resolve"** - by the steadfast determination, "this servitude is indeed my essential nature." **"Unable to live"** - you, heart, failed even to obtain the life that such resolve should give. **"Ancient heart"** - you have accompanied me from beginningless time. **"Tell me"** - you are the instrument of thought, so examine and answer. **"Filled with beauty"**, **"made of excellent gold"**, **"like the rare mountain"** - like golden Meru, the Great Temple. **"The Gem-like One"** - Araṅgan, like a blue jewel within that golden casket. **"The way He reclines"** - all the distinctive features of His repose. **"Can it be thought with the mind?"** - can mental representation reproduce the vividness of direct seeing?
+
+Ahirbudhnya teaches: *nantavyaḥ paramaḥ śeṣī, śeṣā nantāra īritāḥ; nīcoccayoḥ svabhāvo 'yaṃ nantu-nantavyatātmakaḥ* - the Supreme is the One to whom obeisance is made; the dependent selves are those who bow. The essential relation of the lower and the higher is precisely bowing and being bowed to. Since lowliness and service are our true nature, it is enough to stand fixed in the disposition of the Nityas and Muktas, who joyfully fold their hands and say *namaḥ*: "We are servants of Araṅgan who reclines on Śeṣa."
+
+One need not entertain ideas such as "the self is independent and should serve no one" or "service to another deity is the way to salvation." Even firm determination against those errors is enough to place one on the path toward the blissful life with Puruṣottama, like Śrī herself.
+
+**"Ancient heart."** You have been with me from beginningless time. Had this firm resolve ever arisen in you, you could have lived spiritually even then. Your failure to obtain it is why you continue revolving here. You know your own misery; therefore answer without concealment. Can you hold before yourself in complete detail the beauty and adornment of the temple, its golden Meru-like form, and within it Periya Perumāḷ like a sapphire, reclining with head west and feet east and with all the other features already described? Can you contemplate all these continuously without the mind wandering elsewhere? You cannot. Therefore do not abandon direct vision and imagine that memory will substitute for it.
+
+*Tiruvāymoḻi* says, "Merely intending to worship is itself the decisive turn." This serves as evidence that even before actual humility and worship are fully developed, firm resolve concerning the object will certainly bear fruit and lead to worship.
+
+A prapatti-oriented interpretation is also possible. Without requiring uninterrupted meditation, one understands, "I am the śeṣa of Araṅgan," resolves that prapatti is the means to mokṣa, and performs the act of submission. The heart addressed here is one that feels itself so unqualified that it has not even entered the prapatti appropriate to an *akiñcana*. If that is so, how could it vividly meditate upon Araṅgan, His abode, and all His modes? Such sustained visualization belongs to those established in bhakti-yoga and may arise only after long practice.
+
+**"Golden"** may qualify the mountain rather than the temple: "like Meru, the golden mountain." In either case, the Great Temple is a golden casket for the blue-jewel Araṅgan within.
+
+---
 </details>
 </details>
 ## २२ पेशिऱ्ऱे पेशलल्लाल्
@@ -3982,6 +5536,44 @@ In all the cases mentioned above, they had to use prAkrutha vasthus (materials i
 We shall next enjoy the 23^(rd) pAsuram.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+In accordance with *yato vāco nivartante aprāpya manasā saha* - "from whom speech returns, together with the mind, not having attained Him" - if even the mind cannot encompass the Lord's greatness, how can speech do so? Someone may say this is obvious and needs no separate pāsuram: speech requires prior thought. But in difficult subjects one sometimes writes down or verbally formulates partial conclusions so that the mind can later combine them into one coherent understanding. Could the Lord's greatness be approached little by little in this way? The Āḻvār says no: even partial speech cannot keep pace. Because speech both arises from memory and can help memory, he continues to address the heart rather than the tongue.
+
+**English Translation of the Pāsuram**
+
+We can only repeat what has already been said; we cannot comprehend even one of His greatnesses. Except to those free from defect He is not One who can be known. He dwells in the minds of those free from stain. What is there for us to do but bow and remain silent before Him? Can He really be spoken? O foolish heart, you tell me.
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** one cannot remain content with merely speaking of Him, because His greatness exceeds speech.
+
+Who can spread out and describe all Emberumān's greatness? Even the eternal Vedas try to speak and, when they attempt to measure merely one of His qualities - bliss - fail to find its shore and fall silent. What then shall we say? Speech should follow understanding: *san manasā manute, tad vācā vadati* - one first conceives with the mind and then expresses by speech. At best we repeat some statements spoken by Veda and other pramāṇas without fully knowing their meaning.
+
+**"Only repeating what has been spoken."** Even once we begin speaking one quality, how can we ever finish expanding it and proceed to another? One must complete one before moving to the next; but we cannot fully comprehend even one.
+
+Who, then, can know Him? **"Those free from defect"** - the Nityas such as Ananta, Garuḍa, and Viśvaksena; the Muktas; and those here who have been granted "unconfused knowledge and devotion." Others cannot know Him as He truly is.
+
+Yet He also manifests in the hearts of another class. Who are they? **"Those free from stain"** - great persons free from attachment and aversion arising from separate, self-centered goals. A verse says:
+
+> रागादिदूषिते चित्ते नास्पदी मधुसूदनः ।  
+> न बध्नाति रतिं हंसः कदाचित् कर्दमाम्भसि ॥
+>
+> *rāgādidūṣite citte nāspadī madhusūdanaḥ |  
+> na badhnāti ratiṃ haṃsaḥ kadācit kardamāmbhasi ||*
+>
+> "Madhusūdana does not make His abode in a mind polluted by attachment and the like; a swan never delights in muddy water."
+
+Would a swan choose water churned into mire? The Lord who destroyed Madhu and Kaiṭabha, embodiments of dark guṇas, does not choose as His seat a mind polluted by the attachment, delusion, and other effects of rajas and tamas. Such pure-minded people may not know Him with the exhaustive knowledge of Nityas and Muktas, but they obtain some clear inward experience, almost like direct inner vision.
+
+We belong fully to neither class. How can we speak of the Lord whom even they cannot exhaust in speech? As the maxim says, *viśeṣataḥ sarvavidāṃ samāje vibhūṣaṇaṃ maunam apaṇḍitānām* - "especially in an assembly of the all-knowing, silence is the ornament of the unlearned." Our beauty is to feel ashamed, bow, and remain quiet.
+
+"Do you not know even this, foolish heart? In ignorance you begin composing pāsurams as though you could speak Him. How much have you actually said? You keep circling over what has already been said; have you become capable of unfolding His distinct greatnesses? Tell me yourself whether speech is possible." And since even speaking a little at a time cannot finally be assembled into an adequate mental whole, there is no substitute for seeing Him directly - though direct seeing in turn brings tears and bodily melting.
+
+---
+</details>
 </details>
 
 ## २३ कङ्गैयिऱ् पुनितमाय
@@ -4155,6 +5747,38 @@ EzhaiyEnE – (caught in emperumAn’s matter) I am standing, stunned, unable to
 We shall proceed to the 24^(th) pAsuram.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+This is the third pāsuram directly addressed to the heart. Araṅgan's body and limbs are such that servants cannot depart from them. The Āḻvār has shown that neither speaking nor remembering can adequately replace seeing. But direct sight too is obstructed by tears, and when achieved it melts the body. The heart might therefore propose: "For relief, forget Him for a while." The Āḻvār answers that forgetting is no more possible than leaving.
+
+**English Translation of the Pāsuram**
+
+In the midst of Kāverī, purer than Gaṅgā, where swelling waters spread and flow around flower-filled groves, lies Araṅgam. There our infatuated Lover, our Master, the Supreme Ruler, reclines in an incomparable repose. Having seen that posture, how could I live by forgetting Him? Poor me - poor me indeed!
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** it is impossible to forget Him.
+
+Even one who merely hears of the greatness of the kṣetra, of the Lord, and of His incomparable posture there cannot forget them. How could I, after actually seeing Him, forget? Therefore I shall remain remembering Him. Since memory alone is insufficient, I shall stay near and look. Even if tears prevent sight and the body melts, I shall lament only, "Alas, poor me, I lack the fortune to see clearly"; I will not willingly abandon the One who stands available to be seen.
+
+**"Kāverī, purer than Gaṅgā."** Traditional polemic says that Gaṅgā bears certain incidental blemishes: she remained in Śiva's matted hair and, according to another episode, entered the mouth of Jahnu and emerged through his ear. Verses such as *pāvanārthaṃ jaṭāmadhye dadhāra śirasā haraḥ* and *tīrthena mūrdhni vidhṛtena śivaḥ śivo 'bhūt* are taken to mean that Śiva bore Gaṅgā upon his head for his own purification. Her deepest greatness, however, is that she arose from Viṣṇu's feet - *viṣṇupādodbhavāṃ gaṅgām apāpāṃ pāpanāśinīm*, "Gaṅgā, arisen from Viṣṇu's foot, sinless and destroying sin." Brahmā became blessed by taking the water in his vessel and offering it to the Lord's foot; Śiva became purified by bearing that foot-water on his head.
+
+The commentary nevertheless recounts traditional stories in which Gaṅgā displayed pride, wishing to carry Śiva down toward the netherworld; bore Rudra's fiery energy through Agni in connection with the birth of Subrahmaṇya; and became connected with Śantanu, father of Bhīṣma. These are presented as incidental narrative "faults." None of this denies her sacred power: authoritative teachers have no doubt that, by Bhagavān's and the gods' ordinance, she destroys the sins even of those who bathe in her or remember her name, and even exclusive devotees invoke Gaṅgā when bathing elsewhere.
+
+Kāverī, however, has a further excellence. She has none of the particular narrative blemishes just listed. Gaṅgā touched the Lord's foot and flowed away; Kāverī surrounds Tiruv-araṅgan, cradling Him as Yaśodā cradled Kṛṣṇa, constantly offering cooling service. Her waters are used for His sacred bathing and worship; every Śrīvaiṣṇava knows the name "Tirukkāverī" for the water-vessel of the Lord's tiruvārādhana. Gaṅgā is a daughter of Menā associated with golden Meru; Kāverī herself is called the golden river, **Ponni**. Parāśara Bhaṭṭar therefore praises the golden river as if laughing at Gaṅgā's pride in merely being Viṣṇupadī.
+
+A sacred verse lists Tāmraparṇī, Kṛtamālā, Payasvinī, highly fortunate Kāverī, and the great western river among the river-regions from which those devoted to Nārāyaṇa arise and establish the Śrīvaiṣṇava teaching throughout the world. Kāverī is singled out as *mahābhāgā*, "greatly blessed." Another traditional verse explicitly says that Kāverī first obtained equality with Gaṅgā by the grace of the Lord of gods and, after Raṅga descended upon her island, obtained superiority.
+
+**"In the middle."** *Pāṭu* functions as a locative: Araṅgam is surrounded by Kāverī. **"Our Māl, Master, Lord."** However many sins we have committed, His infatuated love for us is manifest in His arranging rare human bodies and many other opportunities. We ought to respond appropriately. Our serving Him is no servitude to a mere equal: He is our rightful Master. No one stands above Him with power to prevent His rule over us; He is the Supreme Controller.
+
+**"An incomparable reclining."** He may appear to recline slightly on one side or fully stretched; one remembers descriptions such as "showing His back to the north." We cannot adequately describe the perfection of that posture. It can only be indicated in general and understood by seeing. One sight of it is enough; nothing else can be its comparison.
+
+**"Poor me, poor me."** When I was a cheat, thief, and caught in the net of women's eyes, I was poor because I lacked experience of Tiruv-araṅgan. After abandoning those things and beginning to experience Him, I remain poor because neither memory nor speech gives experience in sufficient measure. When I try direct vision, tears fill my eyes and my body melts, so again I am poor. What can I do?
+
+---
+</details>
 </details>
 
 ## २४ वॆळ्ळनीर् परन्दु
@@ -4325,6 +5949,30 @@ If such an involvement had not taken place, in the earlier pAsurams. what is the
 
 We shall now take up the 25^(th) pAsuram.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Seeing the Āḻvār suffer from this sense of poverty, Emberumān graciously arranges His vision so that tears do not overwhelm the eyes and the body does not melt. Yet when the Āḻvār now enjoys Him calmly, he notices another deficiency and reproaches his own heart. The older introduction says: when the Āḻvār tried to forget after saying "How can I live forgetting?", the Lord showed His own love in such a way that forgetting became impossible; the Āḻvār then condemned his heart for not possessing equal love.
+
+**English Translation of the Pāsuram**
+
+O heart! In Araṅgam of spreading groves, where flood-waters range and flow, you have seen how that Great Thief reclines and have seen His lovely lotus-face. Yet you remain hard, it seems; you cannot realize that He alone is both the Goal and the Means. You make only counterfeit love, and spend your time in your own native deceit.
+
+**English Translation of the Commentary**
+
+**Summary of the meaning:** the Āḻvār's love is not yet as vast as the Lord's love for him.
+
+Kāverī itself seems eager to reach Him: its flood spreads throughout Araṅgam and surrounds the place. The Lord reclines there stealing the eyes, mind, and every faculty of the beholder; His face, pure, ever fresh, and like a blossoming lotus, is turned toward protecting those who seek Him. After seeing such a Lord, can your heart still fail to understand, "He alone is the supreme goal"? If you had truly understood the delightfulness of His form and had no other end in view, could you remain hard without melting? Hearts remain stone-like in those who approach Him for separate benefits. Since you too remain firm, I suspect that you lack exclusive devotion and do not truly recognize Him as the supreme puruṣārtha.
+
+Do not spend life with **counterfeit love** - approaching Him for something else while outwardly displaying affection. Abandon that crooked love and firmly desire Him alone. Earlier, when the heart melted, tears overflowed, and the body dissolved, the Āḻvār lamented that he could not see; now that the agitation has subsided enough for sight, he criticizes the heart because the signs of full love are no longer visible.
+
+**"The Thief."** We are actually the thieves: we belong to Him as His property, yet we imagine ourselves independent and refuse to regard ourselves as His. He is the **Great Thief** because, without our even noticing, He steals from us precisely this false idea of independence. Once one sees Him, the natural result is to desire only His experience and become dispassionate toward everything else. Tradition remembers how Maṇakkāl Nambi described Emberumān's delightfulness to Āḷavandār; when Āḷavandār longed to see Him directly, Nambi brought him to Araṅgan and fulfilled that desire.
+
+**"How He reclines."** Without any need for gestures, sports, or active allurements, merely by the posture of reclining He steals us so completely that one may wonder, "Has He already taken me?" **"The One."** In pāsuram 15 "knowing the One" meant realizing that Tirunārāyaṇa alone is the Supreme Deity. Here the required insight is deeper: **the same One is both prāpya and prāpaka**, both the supreme Goal and the saving Means. The Āḻvār intends that this recognition should arise precisely upon seeing the Beautiful One who "cuts away doubt and appears."
+
+---
 </details>
 </details>
 
@@ -4503,6 +6151,40 @@ periya perumAL  divines “since you have known that you have nothing with you 
 We shall proceed to the 26^(th) pAsuram.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having found that uninterrupted mental contemplation, speech, and direct vision are all beyond him in the required fullness—and that even when vision occurs he does not display the marks corresponding to *paramabhakti*, supreme love—the Āḻvār reflects that, if only he attained the condition of the liberated in Paramapada, the Lord's nature, form, qualities, and manifestations could be experienced without deficiency and supreme love could remain steady. He therefore investigates the means to that state and discovers that he possesses none of the principal means taught by śāstra.
+
+This does not contradict the earlier praise of *nāma-saṅkīrtana*. The commentary explains that chanting the divine name wards off hell and progressively supplies the conditions and practices leading toward the saving means; it is not here being treated as an independently completed formal means that immediately confers mokṣa. Kṣatrabandhu too, whose story was cited earlier, escaped hell through the power of the name, was born as a brāhmaṇa in a subsequent birth, practised bhakti-yoga, and then attained Paramapada. The Āḻvār therefore sets out his lack of eligibility for bhakti-yoga and the preceding disciplines, so that the inquiry may culminate in *prapatti* as the means appropriate to him.
+
+**English Translation of the Pāsuram**
+
+O Nampi, complete in every auspicious quality! O One of ocean-hue! O Lord who dwells in the great city of Araṅgam! I have made invisible the very brāhmaṇahood whose mark is bathing according to rule and tending the three sacred fires. I have no vision even of myself, nor am I a practitioner of bhakti toward You. On the strength of what, then, can I rejoice in the hope of liberation? I cry aloud. Give me a means I can undertake and, I pray, graciously bestow the fruit.
+
+**English Translation of the Commentary**
+
+**Theme:** he possesses neither karma-yoga nor the other disciplines that lead to bhakti-yoga.
+
+**Word-by-word sense.** *Nampi* means “You who are full of auspicious qualities.” *Kaṭal-vaṇṇā*—“You whose form is like the ocean and who remove the heat of saṃsāra.” *Araṅkamā nakaruḷāṉē*—“You who have graciously taken residence in the great city Śrīraṅgam.” The Āḻvār says: “I do not possess the brāhmaṇa-state whose distinguishing marks include bathing as prescribed and maintaining the three Vedic fires. I have made that identity practically disappear. Nor do I possess *en-kaṇ*, a vision of my own self, i.e. *ātma-avalokana*. Nor, with regard to You, am I one who practises bhakti-yoga. What, then, do I possess on account of which I may rejoice, thinking ‘I shall become liberated’? Being *akiñcana*, devoid of means, yet intensely desiring the fruit, I cry out. Give me a practicable means and graciously grant its fruit.” *Kaṇṭāy* functions here as an emphatic particle.
+
+O Nampi! Because You are full of auspicious qualities and remove the anguish of saṃsārins, the Vedāntas teach many forms of bhakti-yoga in which one meditates upon You with particular arrangements of Your qualities and form. A person of the three eligible varṇas is to take up one of these and cross saṃsāra. But prior to such meditation upon You as the inner ruler, one must first see one's own self. This is *ātma-avalokana*. It is obtained through jñāna-yoga, or through karma-yoga that prepares for it. Karma-yoga itself cannot be properly practised unless the obligatory duties are performed in due form.
+
+Those duties are not exhausted by common observances such as *sandhyopāsana*. Vedic study is required, together with Vedic rites such as Agnihotra and Darśa-Pūrṇamāsa. Such rites presuppose *ādhāna*, the establishment of the three fires—Gārhapatya, Āhavanīya, and Dakṣiṇāgni—and are carried out in those fires. All these observances in turn begin with bathing prescribed by śāstra, as the maxim says, *snānamūlāḥ kriyāḥ sarvāḥ*—“all rites have bathing as their root.” Even bathing must be performed in the manner laid down by śāstra.
+
+“I was born a brāhmaṇa, but I am incapable of all this beginning with the prescribed bath. Since these distinguishing marks are absent, no one could recognize me as a brāhmaṇa. My brāhmaṇahood, though present by birth, lies hidden; in this sense I have myself ‘concealed’ it. Therefore I have no karma-yoga. Without that, where is jñāna-yoga or *ātma-avalokana*? Thus *en kaṇ illai*: I do not even possess the vision of myself. And if I have not obtained that, how can there be bhakti-yoga, meditation on You who dwell within me?” This is the state expressed in the prayer: *na dharmaniṣṭho'smi na cātmavedī na bhaktimān tvaccaraṇāravinde*—“I am not established in dharma; I am not a knower of the self; nor am I a devotee at Your lotus feet.” What, then, can such a person possess on account of which he should rejoice?
+
+If I had at least reached the first step—if I were standing at the threshold of karma-yoga—then, taking refuge in You who are *Nampi*, I might trust that the higher stages would come gradually. But there is not even a foundation. Therefore, although born a brāhmaṇa, I am ineligible for bhakti-yoga. Give me another way and grant me the fruit. If You do not show an easy means practicable even by the powerless, what is the purpose of Your dwelling in the great city of Araṅgam? Is not the very point of the *arcāvatāra* to bless those who lack the strength for difficult yogic disciplines? The dictum *yoginām adhikāraḥ syād ekasmin hṛdayeśaye* means, “only yogins have the qualification for concentrating upon the One Lord dwelling in the heart”; people such as us therefore need another mode of rescue.
+
+One may ask why the Āḻvār enumerates karma-, jñāna-, and bhakti-yoga separately when the absence of karma-yoga already implies the absence of the subsequent disciplines. The answer is that, following statements such as *na dharmaniṣṭho'smi...*, he deliberately displays the succession of stages that would have to be accomplished. The syntax may alternatively be rearranged: “I am no bhakta with respect to You; I have no vision of myself; I have concealed my brāhmaṇahood.” Some explain the first portions as referring to karma-yoga, jñāna-yoga, and bhakti considered even as means to *kaivalya*, in accordance with the statement *ātmārthī cet trayo'py ete tat kaivalyasya sādhakāḥ*—“if one seeks the self, all three become means to that kaivalya.”
+
+**“The brāhmaṇahood that bears the mark.”** *Kuṟi* means a sign or characteristic. Some take the phrase to mean “brāhmaṇahood that has to be guarded with difficulty”; then “tending” qualifies the brāhmaṇa-state itself. According to the older explanation, the sense is that its marks require vigilant attention to every relevant śāstric prescription. Kṣatriyas and Vaiśyas too possess eligibility for the relevant yogas, but the Āḻvār speaks of brāhmaṇahood because that is his own birth-status.
+
+**“I cry aloud.”** His urgency for the fruit is greater even than that of one who actually practises the difficult means. **“Give and show me grace.”** Another explanation takes it as “make me an object of compassion and then show compassion”; the word-by-word interpretation used here separates the two: “give me a practicable means; then graciously grant the fruit.”
+
+---
+</details>
 </details>
 
 ## २६ पॊदॆल्लाम् पोदुकॊण्डु
@@ -4657,6 +6339,30 @@ thOnRinEnE – was I born?
 
 Let us now move on to the 27th pAsuram.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Lord might reply: “Even if Vedic study and Vedic ritual are absent, if your mind, speech, and body can at least be kept from wandering away from Me, then either in this life, or in a later life, or gradually through growing faith, the missing qualifications can be acquired.” The Āḻvār answers that he lacks even this threefold engagement.
+
+**English Translation of the Pāsuram**
+
+At every proper time I am unable to bring flowers and adorn Your golden feet. With faultless words I am unable to recount Your auspicious qualities. My heart has not become mingled with love born from longing for You. Therefore I possess nothing at all for the Lord of Araṅgam. Alas! For the performance of what means was I born?
+
+**English Translation of the Commentary**
+
+**Theme:** he does not enter even into the ordinary acts of service to Bhagavān.
+
+At each of the three times of worship one should bring flowers and decorate His beautiful golden feet. The Āḻvār says he lacks the ability to do so. One should employ words free from fault and describe His auspicious qualities; he lacks the learning and capacity for this too. The mind should be permeated by *anbu*, love arising from *kātal*, intense desire to experience Him alone; that too is absent. Thus, with regard to Śrīraṅganātha, he possesses no effective resource whatsoever. “Alas—what means could I have been born to perform?”
+
+There was indeed a time, he says, when he gathered flowers, employed words, and entertained affection in his heart. But the flowers were not gathered to adorn Your feet; the words were not used to praise Your qualities; the affection was not love for You. They were directed toward women—decorating them, praising their qualities, and seeking the fruit of erotic attachment. Those activities were therefore evil, not divine service. Now an inclination to act for You may have arisen, but the capacity is lacking. Flowers may perhaps be obtainable, but I lack the learning needed to compose faultless words about Your qualities.
+
+One might object: “Do you truly have no love? In the previous pāsuram you said, ‘I cry aloud.’” The answer is that he lacks the fully developed love that would make mind and body melt and produce an unceasing desire to experience Him here and now. What he undeniably possesses is enormous eagerness for the fruit. “Why was this birth, with such overwhelming desire for the fruit but without a practicable means, produced for me? I do not know.”
+
+**“For Araṅgar—alas!”** Because the earlier lines address the Lord as “Your,” this is also addressed directly to Him: “with regard to You, the Lord Araṅgar.” The respectful plural carries an awareness of His greatness. Had He not descended as Araṅgan, the Āḻvār would not have acquired either this knowledge or this yearning for the fruit. Seeing Him has created immense longing; yet, because no means appears available, the very sight has become a cause of pain. **“I was born.”** The expression implies: “Something must be done so that this birth does not remain futile.”
+
+---
 </details>
 </details>
 
@@ -4835,6 +6541,36 @@ ayarkkinREnE – standing foolishly, forgetting
 There is a variant in the vyAkhyAnam, “*salamilA marangaL pOl*” which means that a tree can be shaken with the help of an implement while my mind cannot be shaken by anything.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Lord is imagined as saying: “Even if you lack the strength for complete worship through all three instruments, do whatever little you can with the intention, ‘This is worship of Him.’ I overlook even defects when an act is offered under the guise of service. As scripture says, *kathañcid upakāreṇa kṛtenaikena tuṣyati*—‘He is pleased by even a single service somehow performed’; and *aṇv apy upahṛtaṃ bhaktaiḥ premṇā bhūry eva me bhavet*—‘even the smallest thing offered by devotees with love becomes very great to Me.’” The Āḻvār replies that he does not possess even the guileless disposition shown by the squirrels at Rāma's bridge.
+
+**English Translation of the Pāsuram**
+
+While the monkeys pushed mountains forward, the guileless squirrels bathed, rolled in the sand, ran, and took part in damming the wave-filled sea. I am not even like those squirrels. I am a deceiver whose heart is hard like timber; without serving Lord Araṅgan even with my mind, I, a pitiable creature, grieve.
+
+**English Translation of the Commentary**
+
+**Theme:** he lacks even the disposition of the squirrels who served Rāma.
+
+When all the moving and unmoving beings of Ayodhyā were devoted to Rāma, it is not astonishing that squirrels too should have desired to help with the bridge. The Rāmāyaṇa contains many details beyond the bare principal narrative, and the commentator prefers to receive this episode as true rather than as a mere poetic fancy of the Āḻvār.
+
+A bridge across the vast ocean could not be made from small rocks and hills alone. The mighty Vānara heroes therefore had to move enormous mountains, sometimes not carrying them individually but rolling them onward through chains of monkeys placed at intervals. The squirrels watching this desired, without anyone commanding them, to perform some service for Rāma. Knowing that they could not carry rocks, they entered the water so their bodies would become wet, rolled in the fine beach sand so that grains adhered to their fur, ran directly to the bridge because their load could not be passed hand-to-hand, and shook the grains onto the structure. They thought, in all sincerity, “We too are building the bridge,” and thereby became objects of Rāma's grace.
+
+Their sand did not materially determine the success of the bridge; what mattered was the intention in their hearts to build it. They were *calam-ilā*, free from deceit, straight by nature. For the Lord, who looks at the intention, that was sufficient. Their love was so strong that it prevented the discouraging thought, “This little act of ours contributes nothing.” The Āḻvār says: “I do not possess even such love. Even in my mind I have not formed a guileless determination to perform service. Thus I am utterly *akiñcana*.”
+
+**“The monkeys pushed the mountain.”** The wording magnifies the squirrels by contrast. Even if a monkey could carry many mountains, the poet may deliberately speak as though many monkeys were needed for one. Another explanation says that because innumerable monkeys all desired participation in the service and there were not enough separate mountains for each, many jointly carried one mountain. By contrast, each squirrel carried many grains of sand.
+
+**“Wave-filled water.”** Samudrarāja might have arranged for the ocean not to batter the bridge, yet even the tiny waves produced by the squirrels' repeated plunging and emerging could wash away the grains stuck to their bodies. Their service was therefore still more fragile and yet no less sincere.
+
+**“A heart hard like trees.”** Earlier the Āḻvār spoke of an “iron-like heart.” Why now “like trees,” when wood seems softer than iron? Since the Vānaras were bringing both mountains and trees, the trees are immediately suggested by the scene. Moreover, the earthen portions of mountains can dissolve in the waves; rocks can be broken by other rocks or split by a chisel. Strong seasoned timber may remain stubbornly intact. Even iron rusts and can be heated, softened, and bent into a desired shape; a hard piece of wood may remain as it is until it perishes. So too, his heart seems more likely to perish than bend toward service.
+
+**“Deceiver.”** The squirrels were without guile; he is full of deception. **“Pitiable.”** Another explanation takes the word as “rare, precious”: although he has obtained the rare human birth, he lacks even virtues shown by Vānaras and squirrels belonging to animal species. **“I grieve.”** *Ayarttal* can mean either grief or forgetfulness. Since he has already said, “How can I live forgetting Him?”, grief is primary here. Yet in connection with “not serving even with my mind,” another nuance is possible: while outwardly doing service his mind runs elsewhere, and in that sense he forgets the Lord during the very act of worship.
+
+---
+</details>
 </details>
 
 ## २८ उम्बरालऱियालाहा ऒळियुळारानैक्काहि
@@ -4996,6 +6732,34 @@ Let him not see the lowliness of the follower. Was the enemy befitting the statu
 
 We shall take up pAsuram 29, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Lord might ask: “You were investigating the means to mokṣa; why have you suddenly shifted to lamenting the absence of service?” The Āḻvār answers from Gajendra's history that the burden of effecting mokṣa need not be carried by the soul. If the burden is placed upon the Lord, one's faculties may be used simply for service. Yet, he says, he lacks even that service.
+
+**English Translation of the Pāsuram**
+
+The radiant Lord whose greatness cannot be known even by those of the higher worlds, for the sake of an elephant, came raging against a crocodile that lives by eating red flesh. Is there, then, any burden that rests upon us? He is our Lord who does not examine the lowliness of us who are like dogs. Yet without rendering service to Him, for what purpose was I born?
+
+**English Translation of the Commentary**
+
+**Theme:** the Lord does not scrutinize the lowliness of the dependent soul.
+
+“Those above” can mean the inhabitants of the higher worlds. When Gajendra cried “O First Cause! O First Cause!”, Brahmā, Rudra, Indra, and the others had to acknowledge, “I am not the First, nor am I capable of rescuing him from the crocodile.” Their glory proved insufficient; the necessary radiance belonged to the Lord alone. Alternatively, “the radiant One” points to Him as dwelling in Paramapada. Scripture describes that abode as *atyarkānaladīptaṃ tat sthānaṃ viṣṇor mahātmanaḥ*—“that abode of the great Viṣṇu shines beyond sun and fire.” It also says: *yan na devā na munayo na cāhaṃ na ca śaṅkaraḥ | jānanti parameśasya tad viṣṇoḥ paramaṃ padam*—“that supreme abode of Viṣṇu, the Supreme Lord, is not known in its fullness by the gods, the sages, myself, or Śaṅkara.”
+
+What a contrast: where is that supreme Lord, and where is an animal such as an elephant? What *vātsalya*, *saulabhya*, and *sauśīlya*! If He bridges so vast a difference, what doubt can remain about His protecting human beings who lie, as it were, between the two? The crocodile did not attack Gajendra in revenge for some injury; it simply desired the elephant's good flesh. Thus Gajendra was innocent. The Lord's affection for him therefore transformed into furious anger against the crocodile.
+
+Why should the Lord, whose glory cannot be grasped even by celestial beings, need to become angry in order to destroy so feeble a crocodile? He could have sent the discus from His seat, as Kṛṣṇa sent His weapon to burn Kāśī. Yet for the elephant's sake He Himself came from there to here. Such is His love.
+
+**“Is there any burden upon us?”** What did Gajendra finally do? For a long time he had struggled to save himself. Then, realizing that this self-effort was mistaken as the ultimate refuge, he placed the burden of protection upon the Lord and simply stood dependent upon Him. We too should realize that the burden of bringing us to mokṣa belongs to Him and cease imagining it as ours. What, then, are the body and faculties He has given us for? For service to Him, like the faculties of the nityasūris.
+
+One might object that, if He alone saves, the scriptural injunctions to worship and meditate on Him would become useless. The Āḻvār answers by calling himself and people like himself “dogs.” Though born human, we are dog-like in spiritual eligibility. The dictum *śunām iva puroḍāśaḥ* compares a Vedic sacrificial cake placed before dogs to something for which the recipient has no qualification. If even Gajendra gave up the burden of self-rescue, how could dog-like people such as us claim fitness for bhakti-yoga?
+
+Yet one should not infer that the Lord will refuse to approach us because touching a dog ordinarily calls for purification. He is “our Lord who does not examine our lowliness.” The Gītā speaks of one who sees equally *śuni caiva śvapāke ca*—“a dog and an eater of dogs”—and the Lord declares *samo'haṃ sarvabhūteṣu*—“I am equal toward all beings.” Once He, out of grace, makes one who was unqualified into a person fit for His service, such service becomes our proper vocation. My misery is that I fail even to perform it.
+
+---
 </details>
 </details>
 
@@ -5167,6 +6931,34 @@ emperumAn asks the AzhwAr, “since it is non-negotiable that you are my servito
 
 **arangamA nagar uLanE** – even if you are the owner, if you are not near me, I might have remained calm, using that as an excuse. The meaning here is that “when you are lying at the nearby temple \[at SrIrangam\] expecting whether someone will come calling out to you to attain you, how can I remain quiet and not cry out to you?
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār now says that he does not possess even Gajendra's practical possibility of service. If the Lord has descended into temples and homes in order to be served, one may ask why service should be difficult. He replies that all ordinary supports are absent.
+
+**English Translation of the Pāsuram**
+
+I have no town of my own, no landed holding, and no other relative. On this earth I have not taken hold of the root that is Your feet. O Supreme Form! O One whose hue is the cloud lit by lightning! O my Kṛṣṇa! I cry aloud. Who else is there as a support, O Master? O Lord dwelling in the great city of Araṅgam!
+
+**English Translation of the Commentary**
+
+**Theme:** he possesses no practical resource for worship.
+
+A person with a stable village or home, land yielding grain, and relatives who cooperate can establish the Lord in a house and maintain worship. The Āḻvār says he has none of these. His condition resembles Vibhīṣaṇa's renunciation expressed in *parityaktā mayā laṅkā mitrāṇi ca dhanāni ca*—“I have abandoned Laṅkā, friends, and wealth.”
+
+Nor has he attached himself to the Lord's feet in any one of the many earthly *arcā* manifestations—Tirumalai, Kāñcī, and the other sacred places. His heart is fixed only on Araṅgan. This exclusive local attachment is compared with Hanumān's declaration to Rāma: *sneho me paramo rājan tvayi nityaṃ pratiṣṭhitaḥ | bhaktiś ca niyatā vīra bhāvo nānyatra gacchati*—“O King, my supreme affection is permanently established in You; my devotion is fixed, O Hero, and my feeling goes nowhere else.” Thus: “I have no ordinary support, and I will not transfer my service to another manifestation merely because it is easier. You, Araṅgan, are my only support; I desire service to You.”
+
+Another introductory interpretation is possible. Perhaps birth in a favored *divyadeśa* itself could furnish opportunities for service even if Gajendra-like surrender is lacking. The Āḻvār then says: “I have no town”—I was not born in such a sacred center; “no land”—I have no temple endowment or agricultural resource by which to sustain a service and sing auspicious benedictions; “no relatives”—none settled there to assist me; and in this earth, full of obstacles, I have not attained attachment to Your feet. Because he is in fact now in Śrīraṅgam and has spoken repeatedly of the feet, this reading is understood either as referring to his previous state, to lack of settled possession there, or as a compressed confession of the absence of a dependable means.
+
+A further explanation distinguishes *ājñā-kainkarya* and *anujñā-kainkarya*. The first line says he lacks the material conditions for commanded duties; the second says he has not hitherto possessed even the freer forms of service permitted by love. Although he does perform the tulasī-garden service—hence the later description “Toṇḍaraḍippoḍi whose ancient glory became tulasī-service”—his longing is so great that this one service does not satisfy him.
+
+**“Cloud-and-lightning-colored One.”** *Kār* is the raincloud and *oḷi* evokes lightning. The commentator connects this with the Vedic phrase *vidyutaḥ puruṣād adhi* and sees in the lightning the inseparable presence of Śrī. Just as no one needs first to beg a cloud, “Please rain”; it comes and pours by its own nature, so You, as the already-established saving Means (*siddhopāya*), must Yourself protect me.
+
+**“My Kṛṣṇa.”** The reading includes the possessive “my,” though it need not be heavily pronounced. **“Who is there as a support?”** Here *ār* can refer not only to conscious protectors but to any conscious or non-conscious aid. Thus the sense is not merely “Who else is the ultimate savior?” but also “What assistance of any kind do I possess by which to perform service?” Even in the total absence of such supports, the responsibility to protect me remains Yours. *Ammā* evokes Your lordship and the obligation attached to it; the address “You who dwell in the great city of Araṅgam” shows that the protective intention has become concrete and accessible.
+
+---
 </details>
 </details>
 
@@ -5392,6 +7184,30 @@ What is the compulsion for me to tell you the way for your salvation, asks emper
 We shall proceed to the 31^(st) pAsuram, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Lord is imagined as answering: “I did save the elephant, but it had practised exalted bhakti-yoga in a former birth. Service is indeed intrinsically delightful to Me when performed solely for the Master's pleasure, as it is by prapannas and the liberated; but would I grant mokṣa causelessly? If your present acts are merely the beginning of karma-yoga accompanied by *sāttvika-tyāga*, further stages still remain. More important even than doing what is enjoined is refraining from what is prohibited—*vidher niṣedho balīyān*, ‘a prohibition carries greater force than a positive injunction.’ At least avoid forbidden conduct and serve to the extent possible.” The Āḻvār responds that he does not possess even freedom from such faults.
+
+**English Translation of the Pāsuram**
+
+There is not the least purity in my mind, nor a single pleasant word in my mouth. Through anger, bent upon hostility, I uselessly utter only fierce and hurtful cries. O One adorned with a garland of tulasī from the garden! O Tiruv-araṅgan encircled by Ponni! O King who owns me as Your servant! Tell me now—what means remains for me?
+
+**English Translation of the Commentary**
+
+**Theme:** he is not free from faults and prohibited conduct.
+
+“O King who owns me! You have graciously allowed me to pluck tulasī from Your garden watered by holy Kāverī and daily make You the One adorned with cool tulasī ‘upon the pair of shoulders, upon the noble chest, upon the radiant crown, and upon the pair of feet.’ You have thus accepted me as Your servant. Yet You now say that service by itself is not enough and that other conditions are required. If the requirement is that mind, speech, and body must abstain from forbidden acts, I do not possess even that qualification.”
+
+The mind has no purity: lust, anger, greed, delusion, pride, and jealousy have not been removed; rajas and tamas have not given way to a sattva-filled mind. Thoughts of injuring others and obtaining others' wealth reside in it. Some people may at least train their speech to be pleasant, but he lacks even one agreeable word. He regards people who are not in fact hostile as enemies merely because they have not fulfilled his wishes. Anger arises; he glares at them as though to destroy them, so even the body becomes distorted. Whether or not he can actually harm them, the force of anger leads him to spew cruel expressions and provoke quarrels. Thus speech too is corrupted.
+
+If someone then asks, “Why are you producing such an apocalypse? What did this achieve?”, he examines the matter afterward and can identify no real benefit. Hence *vāḷā*: it was all useless. He has acted as though the angry display itself were the end sought. All three instruments—mind, speech, and body—are therefore spoiled. “With instruments such as these, what saving discipline can I perform to attain You? Looking at my actual condition, tell me an appropriate *gati*.”
+
+**“Ceṟṟam.”** If translated simply as “anger,” it would merely repeat *ciṉam*. It is better understood as hostility, contentious opposition, or the obstinate determination to prove one's own position correct. *Nōkki* may also supply the bodily component: glaring and directing oneself toward conflict. **“Garlanded with garden-tulasī.”** Some take this to mean “the crowned protector of all”; in the present explanation it also deliberately recalls the tulasī service the Āḻvār has actually been permitted to perform, in keeping with the phrase “the King who owns me.”
+
+---
+</details>
 </details>
 ## ३१ तवत्तुळार् तम्मिल् अल्लेऩ् तऩम् पडैत्तारिल् अल्लेऩ्
 
@@ -5509,6 +7325,32 @@ Even people who are not good to his relatives, they will be good to women who ar
 
 Let us take up 32^(nd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Lord may say: “You ask for the path to mokṣa, but such an interest will not remain steady. Human ends are four—dharma, artha, kāma, and mokṣa. One absorbed in the first three, the *trivarga*, cannot maintain a stable orientation toward the fourth, *apavarga*. You have said that you do not even perform obligatory rites, and that you have no village or land; nevertheless association with religious men, wealthy men, relatives, or lovers can gradually draw one back toward dharma, artha, and kāma. Do not therefore rush to seek mokṣa.” The Āḻvār replies that those associations too are gone.
+
+**English Translation of the Pāsuram**
+
+I am not among those who practise austerity; I am not among those possessed of wealth. Like briny water, I am of no use whatever even to those related to me. Even to the women of red, betel-colored lips I became such a deceiver that the connection was completely severed. O Lord dwelling in the great city of Araṅgam, if even mokṣa is unavailable, You have given me this birth only in vain.
+
+**English Translation of the Commentary**
+
+**Theme:** he has abandoned or lost the associations that could draw him toward dharma, artha, and kāma.
+
+The first line excludes association with those devoted to dharma and artha. The second line excludes the possibility that these pursuits might arise later through relatives. *Tapas* can include the whole range of dharma, in accordance with usages such as “truth is tapas” and “giving is tapas.” He is neither among ascetics practising for mokṣa or prosperity, nor among those doing penance as expiation for sin. Nor does he associate with wealthy people, including those who practise the dharma of giving. There are even people who acquire wealth by irregular means but then spend it well on worship of Bhagavān and Bhāgavatas; he is not among such people either.
+
+**“Like briny water.”** If water is sweet everyone drinks it. Even if not sweet, provided it is not salty, a thirsty person may drink it or it may be used for cooking. But water strongly impregnated with salt is useless in every way; if thrown into the face it burns the eyes. “I am like that: association with me brings harm even to my own relatives.” He is of no value to those naturally connected to him.
+
+*Turicaṉ* is explained as a rogue, thief, or deceiver. He did not conduct himself with true love even toward women; he deceived them in many ways and was consequently abandoned by them as well. The emphatic particle in “even to the red-lipped women” indicates that, unlike ascetics, wealthy people, and relatives who are only indirect causes of the first three goals, women are a direct cause of the goal of sensual pleasure—yet even this connection has failed. Alternatively: he never possessed the other associations at all; the one association he once had was with women, and that too has disappeared. He now has no erotic desire; and even if desire arose, it would be useless because the women themselves have rejected him. Yet another nuance is: “Those very women to whom I once seemed infinitely devoted have found me so false that all connection is broken.”
+
+If this birth is useless for dharma, artha, and kāma but becomes the basis for the supramundane fruit of mokṣa, then it is supremely worthwhile. But if there is no path to mokṣa either, the only possible verdict is: “You have given me birth in vain.” The Āḻvār is not asking the Lord to restore the first three goals merely so that life will become useful. Those goals themselves require many qualifications and resources. By contrast, all who are born can become *akiñcana* and receive mokṣa easily by the grace of the Lord of Araṅgam. If even this is made as difficult as the others, what is the use of possessing human eligibility and yet failing to obtain its supreme fruit?
+
+One may also read the details more specifically: “I do not belong among those who perform tapas for mokṣa or aiśvarya, or as expiation for sins. I do not belong among wealthy donors. I am not a person who, by whatever means, gathers abundant food and then spends it in Bhagavat- and Bhāgavata-worship. I am not pleasing even to my relatives. There are people disliked by everyone else who at least remain secretly pleasing to women; I do not belong even among them.” Thus, along with *akiñcanya*, the text has now made explicit *ananya-gatitva*—having no alternative refuge.
+
+---
 </details>
 </details>
 ## ३२ आर् त्तु
@@ -5663,6 +7505,30 @@ mUrkkanEn kUrkkanEnE – how foolish am I !
 
 We shall consider the 33^(rd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The previous pāsuram established *ananya-gatitva*, the absence of any other refuge. The Āḻvār now turns to *ākiñcanya*: possessing no saving means of one's own. This may arise because one does not know the proper means, because one lacks the capacity to practise what is known, or because one lacks the scripturally required qualification for its performance. This pāsuram declares the first of these - ignorance of the means.
+
+**English Translation of the Pāsuram**
+
+O Kṛṣṇa, whose body resembles a mass of rain-clouds, dwelling in beautiful Tiruv-araṅgam whose groves resound with swarming bees! I, the rogue among men who does not know even a single path by which to attain You, have come and stand before You - obstinate that I am. I am obstinate; obstinate indeed am I.
+
+**English Translation of the Commentary**
+
+The groves are filled with bees that roam about noisily as intoxicated men sing and dance wherever they go. Looking at the luxuriance of those groves one could wonder whether the very mass of rain-clouds responsible for their prosperity has itself assumed this form. Thus: “O Kṛṣṇa whose divine body resembles a gathered bank of clouds! Just as, in the Vibhava incarnation, You caused Vṛndāvana to flourish, so too You make Śrīraṅgam flourish.” The Supreme Person whom the Veda describes in the words *parāt paraṃ puriśayaṃ puruṣam īkṣate* is here praised by the gathered bees just as He is praised in Paramapada by the Nityasūris.
+
+“I do not know even one *mārga*, one means, by which to see or attain You.” Among ordinary embodied human beings there is consequently no one lower than I. No one could possess more strongly than I the mistaken identification of the self with the body or the mistaken notion that the self is independent. The self is in truth Yours; yet I have behaved as though I had stolen Your own property - myself - away from You. Such a thief has nevertheless come directly before You and stands here.
+
+I came thinking that merely seeing You would remove all doubt and cause knowledge of the saving means to arise. Yet even while standing before You this knowledge has not arisen. Should I not at least understand that such knowledge must be obtained by taking refuge in the great teachers? Even here I continue obstinately. At the same time, I have arrived with another fixed conviction: “You grant the highest good even to those who lack knowledge.” If You do not grant it, my continued standing here may look like sheer stubbornness. Yet to obtain a human birth capable of knowledge and still refuse to move away until true knowledge is given - this too is a kind of obstinacy. “I will not abandon this stubborn stand until the fruit is obtained.”
+
+The “paths by which one sees Him” may be enumerated in many ways: karma-yoga, jñāna-yoga, bhakti-yoga, meditation on the secret of the divine incarnations, Puruṣottama-vidyā, recitation of the divine names, residence in holy places, and so forth. That karma-yoga and jñāna-yoga are preliminary means toward bhakti-yoga and toward vision of the self is undisputed. The place of contemplation on the incarnation-secret and similar disciplines should be understood from Vedānta Deśika's statement in the *Śrīmad Rahasyatrayasāra*, in the discussion of *sarva-dharma* in the Caramaśloka chapter: knowledge of the Lord's Puruṣottamatva is fundamental *tattva-jñāna* assisting all the vidyās; contemplation of the incarnation-secret is a cause of the rapid completion (*śīghra-niṣpatti-hetu*) of the upāsanās that one practises; and residence in sacred places and related acts remove sins that obstruct the means and therefore help bring the means to completion.
+
+Yet the Āḻvār already possesses nāma-saṅkīrtana from the very first pāsuram. By rejecting Veda-external and distorted doctrines and declaring, “The God who destroyed Laṅkā with His bow alone is God,” he has also plainly manifested knowledge of the Supreme Person. His extraordinary absorption in the Lord of Śrīraṅgam shows knowledge of the incarnation-secret as well, though whether uninterrupted meditation on it is present is another question. Therefore, if all these items are included in “I know no path,” the verse may be spoken on behalf of an aspirant who lacks them. Or, since this is the self-abasing contemplation (*naiçyānusandhāna*) of an Āḻvār who was granted unclouded knowledge - like his statement “I am low; I possess not a single excellence” - the literal deficiency is not to be imposed upon the Āḻvār. It is also possible to restrict “path” here to karma-yoga, jñāna-yoga, and the divisions of bhakti-yoga. For a prapanna, this last scope is the most directly applicable contemplation.
+
+---
 </details>
 </details>
 
@@ -5838,6 +7704,40 @@ emperumAn says “I am waiting for persons like you who do not have anything goo
 Let us move on to pAsuram 34, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Muṇḍaka Upaniṣad says:
+
+> **Original:** सत्येन लभ्यस्तपसा ह्येष आत्मा सम्यग् ज्ञानेन ब्रह्मचर्येण नित्यम् । अन्तश्शरीरे ज्योतिर्मयो हि शुभ्रो यं पश्यन्ति यतयः क्षीणदोषाः ॥  
+> **IAST:** *satyena labhyas tapasā hy eṣa ātmā samyag-jñānena brahmacaryeṇa nityam | antaḥ-śarīre jyotirmayo hi śubhro yaṃ paśyanti yatayaḥ kṣīṇa-doṣāḥ ||*  
+> **Translation:** “This Self is attained through truth, austerity, right knowledge, and constant brahmacarya. Within the body is the radiant, pure One whom ascetics whose faults are exhausted behold.”
+
+The Āḻvār has said that he lacks knowledge of the means. He now says that he lacks brahmacarya and even the universally required virtue of truthful speech.
+
+**English Translation of the Pāsuram**
+
+Abandoning every form of truth, caught among women with flowing hair, I gathered every kind of falsehood into myself. Shameless as I am, I have come and stand here. O Master! O Lord of Araṅgam! Because of the desire for what is called Your grace, I, the false one, have come and stand. I am false; false indeed am I.
+
+**English Translation of the Commentary**
+
+“O Master, Lord of Śrīraṅgam! In knowledge, speech, and action I have abandoned truth altogether.” The three instruments should agree in truth: one should understand a thing as it actually is, speak in accordance with what one understands, and act in accordance with what one says. The Āḻvār declares himself deficient in all three. He thinks in one distorted way, speaks in another distorted way, and acts in yet another.
+
+Even a thief may ordinarily speak truthfully to his own wife. A person firmly resolved not to disclose his hardship to his wife, lest she suffer, may nevertheless lose composure on seeing a beloved spouse. Rāma Himself, though the very embodiment of dharma, could not conceal His inner grief when He went to see Sītā after the decision that He should go to the forest. Thus the Rāmāyaṇa says:
+
+> **Original:** तां दृष्ट्वा स हि धर्मात्मा न शशाक मनोगतम् । तं शोकं राघवः सोढुं ततो विवृततां गतः ॥  
+> **IAST:** *tāṃ dṛṣṭvā sa hi dharmātmā na śaśāka manogatam | taṃ śokaṃ rāghavaḥ soḍhuṃ tato vivṛtatāṃ gataḥ ||*  
+> **Translation:** “Seeing her, that righteous Rāghava could no longer conceal what was in His mind; unable to bear that sorrow, He opened His heart.”
+
+But “I do not behave truthfully even toward women with flowing hair. I become entangled with them and undergo things I ought never to undergo; yet even after suffering I continue to accumulate falsehood.” What sort of falsehood? Anyone may come to him as though begging and carry away lies in abundance. Yet he is unwilling to give them away: he hoards the whole collection within himself. Such a person has now come boldly into the presence of the omniscient Lord of Araṅgam and stands there.
+
+Why? “Because I have an enormous desire to receive Your grace - that grace which is required by those who perform an upāya, even though I have performed none.” But is even this assertion true? He worries that his very act of standing there may be unstable: “How will I behave in the next instant? Will I make even this standing false? The statement that I came because of longing for Your grace may itself become false, for even this desire can decay.” Therefore the repeated “I am false, I am false.” The prayer is: “Accept the fact that, with such a wavering mind, I nevertheless came here at this very moment; bestow grace so that I do not continue to become false.”
+
+**“Women with flowing hair.”** Their hair may be so abundant that when loosened it spreads like a peacock's tail. Alternatively, they are devoted lovers whose hair remains unbound when separated from him; the Āḻvār thus censures himself for being false even to such faithful women. It may also indicate his susceptibility to the beauty of loose hair as well as dressed hair. *Pōḻkkaṉ* means shameless, or one who has violated proper order and conduct.
+
+---
+</details>
 </details>
 
 ## ३४ उळ्ळत्तेयुऱैयुम् मालै
@@ -5988,6 +7888,34 @@ siriththittEn – I laughed.
 
 **vilavaRach chiriththittEnE** – He laughed so much that his ribs broke, says AzhwAr. Since the deed that he carried out \[of finding a place which did not have emperumAn’s presence\] was in the forefront of all foolish acts, there was no limit to his laughter too. His act of trying to leave emperumAn’s presence is like a person who, wishing to commit suicide by jumping into fire, eats betel leaves and decorates himself with flowers before he jumps and he laughs at that. When arjuna heard the other paths to attain bhagavAn, before krishNa spoke to him about [charama SlOkam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html), arjuna felt disheartened because the other paths were so very difficult to practice. He waited with the hope that krishNa would offer a solution to this. AzhwAr, since he thought that he should not approach emperumAn any more, decides to leave him without any desire. He tries to leave the presence of emperumAn, laughing to himself, just as a person, deciding to jump into fire, takes betel leaves and decorates himself with flowers.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār now explains in what sense he can be “false” even while standing before the Lord. This corresponds to the clause in the Muṇḍaka passage, *antaḥ-śarīre jyotirmayo hi śubhraḥ* - “within the body is the radiant, pure One” - and therefore concerns the omniscient Inner Controller (*antaryāmin*).
+
+**English Translation of the Pāsuram**
+
+Though I am a deceiver without even the understanding needed to contemplate the loving Lord who dwells within the heart, I became outwardly a servant and put on the very appearance suited to service. Knowing that You dwell together with those who think and know everything they think, I became ashamed and went away - yet within my own heart I laughed until my ribs seemed to break!
+
+**English Translation of the Commentary**
+
+The actual condition is this: out of great affection You dwell in the heart of every being so that contemplation of You may become easy. I have heard this countless times, yet I possess no effective saṃskāra that makes me remember it when the occasion arises. Without truly loving service to You, I dress myself in the external marks suitable to a servant and perform something before You. As a fraudulent servant I may fool ignorant people standing nearby; let that pass. I even imagine that I have fooled You.
+
+A moment later I remember that You know whatever anyone thinks because You dwell within all hearts. Then I feel ashamed that my service was not wholehearted. But as soon as I leave the sanctum in which Your arcā form is manifest, I forget this again. In the very heart in which You dwell I congratulate myself as a clever man who has deceived You, and I laugh until my ribs hurt. One may even imagine: while still inside I laugh only inwardly, lest You notice; once I come outside, I laugh openly as though You no longer knew it.
+
+The Nārāyaṇa teaching says:
+
+> **Original:** अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः ।  
+> **IAST:** *antar bahiś ca tat sarvaṃ vyāpya nārāyaṇaḥ sthitaḥ |*  
+> **Translation:** “Nārāyaṇa stands pervading all of it, within and without.”
+
+Yet every instant I forget that this Nārāyaṇa is You. In truth, therefore, I myself am the proper object of my rib-breaking laughter.
+
+The word *māl* may mean “the loving Lord,” and the third-person expression “the Lord who dwells in the heart” subtly indicates how quickly the awareness that “that very Lord and You before me are one” disappears. The word “I” occurs twice, suggesting that this condition of non-discernment clings to him from the beginning to the end. *Vilavu* denotes the ribs or the joints at the sides of the chest.
+
+---
 </details>
 </details>
 
@@ -6169,6 +8097,32 @@ emperumAn asks the AzhwAr “the words that you speak are beautiful. Are these a
 
 We shall take up the 36^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār cautions that calling himself a fraud and a false servant does not mean that he is devoted to another deity or seeks another fruit. In these matters he possesses clear discernment of the Lord's uniqueness.
+
+**English Translation of the Pāsuram**
+
+O my Father who, on that day, strode across all the worlds and took every head wholly for Yourself! I will certainly worship none but You, O red-eyed loving Lord. O my very Self! O Nectar! O my Master, as precious as my dear life-breath! Apart from You I will contemplate no other goal. I am a sinner; a sinner indeed am I.
+
+**English Translation of the Commentary**
+
+All beings properly belong bowed beneath Your feet. Yet they stood like proud kings saying, “I will not bow.” Therefore You deceptively begged land from Mahābali and, as Trivikrama, spread Your feet everywhere, touching each head completely and leaving no share of it to another deity. After You have made the truth so clear by Your own act, how could it be reasonable to seek another deity? “I will worship no other. This is firm.”
+
+The Veda itself identifies the lotus-eyed Lord (*Puṇḍarīkākṣa*) as the Supreme Deity. One should naturally seek the One whose glance is cool and compassionate rather than those who cast fiery glances. Because You are my Father and we are Your property, Your affection for us is so great that You Yourself placed Your feet upon our heads and blessed us.
+
+Nor is this merely refusal to worship other deities. Your Trivikrama act taught that continually bearing Your feet on one's head and serving You is itself the human end. Therefore I have chosen You alone as the supreme *puruṣārtha*. Even from You I do not seek some separate reward. What could I desire beyond experiencing the beauty of You, the red-lotus-eyed One? A father labors for his child's welfare; in that way You labor for us. You are the very Self to whom the self properly renders its *śeṣa-vṛtti*, the activity of dependent service. You are deathless nectar, the One to be enjoyed. To those who mistake the body for the self, the life-breath seems indescribably precious; You are as dear as that life itself. And for me, the conscious self distinct from the body, You alone are the Master who has the right to preserve His possession. Therefore I will not even mentally project another fruit besides You.
+
+“I was a sinner before obtaining this clarity. If, even now, I remain unable to attain this immeasurable fruit, I am still a sinner indeed.”
+
+**“Cikkeṉa.”** Primarily, “firmly, decisively.” If taken as “quickly,” it can indicate a hasty approach made without full discernment. **“Talai viḷāk koṇṭa.”** The verb can bear the sense “to take wholly, without leaving a share for another.” *Viḷāppu* similarly suggests the absence of another's share. **“Ār uyir.”** Since the verse says “like” (*aṉaiya*), it is best understood as the precious life-breath rather than simply “the soul”; hence *āvi* in the preceding expression is taken as “the self.” The two terms may also be interpreted in reversed senses.
+
+Some earlier interpreters connect this pāsuram with the preceding one: “Having become ashamed and gone away from the Lord, the Āḻvār remembers the Vātsalya shown in Trivikrama and reproaches himself - ‘Sinner that I am, it was wrong to go away.’”
+
+---
 </details>
 </details>
 
@@ -6352,6 +8306,30 @@ Even after hearing this from AzhwAr, why is emperumAn keeping quiet? emperumAn h
 Let us next take up the 37^(th) pAsuram.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+One might object: “How can a person caught in the net of women with flowing hair claim to be free from desire for other goals?” The Āḻvār answers that even that attachment has truly been abandoned, and he calls urgently upon the Lord.
+
+**English Translation of the Pāsuram**
+
+O mighty Youth who, on that day, raised the mountain beforehand against the rain! O sweet-flowing stream! I was caught in the net of women whose glance is like that of a young deer and am suffering. Will You simply refrain from looking upon me? It is You alone whom I call, O Primordial Lord dwelling in the great city of Araṅgam!
+
+**English Translation of the Commentary**
+
+“O Paravāsudeva, the causal source and Lord of the whole universe! O One who has descended as arcā in Śrīraṅgam to save people such as me! Like the Gaṅgā descending from the higher world to give a good destiny even to those reduced to ashes, You have flowed down from Paramapada as a sweet river of compassion in order to save us, scorched in the fire of saṃsāra.”
+
+When Kṛṣṇa stopped the cowherds' worship of Indra so as to teach them not to resort to another deity, Indra angrily sent the deluge-clouds. Without waiting for anyone's prayer, and even avoiding the use of weapons such as the discus so that no injury should come to Indra and the others, Kṛṣṇa lifted the very Govardhana mountain that the cowherds had worshipped and held it confidently aloft. “It is such a You whom I call.” Indeed, why should one even have to call the One whose nature is to protect without waiting to be requested?
+
+Do not think that I remain absorbed in another goal. It is true that I saw women whose eyes resembled those of a fawn and entered the many nets woven from their glance, gait, and other attractions. But afterward I recognized, “Alas, this is a net! I have been trapped,” and I struggle in distress. Having turned from their glance, have I not long desired Your glance alone? Therefore, “Will You now refuse to look at me?”
+
+Each address carries a doctrinal implication. **“Mighty Youth”** shows power to remove what is undesirable. **“Sweet-flowing stream”** shows supreme desirability and enjoyability. **“Primordial Form”** indicates causal lordship and other relationships that ground His obligation to bless. **“Dwelling in the great city of Araṅgam”** shows *saulabhya*, easy accessibility, and also a compassionate flow that does not run away but abides for the sake of worshippers.
+
+The grammar of *uḻaikkiṉṟēṟku eṉṉai* permits several explanations. It can be understood as “me who am struggling,” with a case-shift (*urubu-mayakkam*), or *eṉṉai* can carry the interrogative force “what?”/“why?” In the reading *uṉṉai aṉṟē*, the sense is “Is it not You, the self-acting Protector, whom I call?” A variant reads *eṉṉē*, yielding: “I am calling You - what a strange thing! Should not You, who protect of Your own accord, protect without needing to be called?”
+
+---
+</details>
 </details>
 
 ## ३७ तॆळिविलाक्कलङ्गल् नीर्
@@ -6502,6 +8480,32 @@ What is the favour to be done now?
 
 Let us proceed to the 38^(th) pAsuram.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+When the Āḻvār laments, “Will You refrain from looking upon me?”, intimate devotees may object: “You have yourself said ‘I worship none but You’ and ‘I have no village, no land, no other relative.’ Yet the Lord has already granted you the great grace of making tulasī garlands for Him daily. Is this complaint fitting?” The Āḻvār answers: “I grieve because the One who has already become father and mother to me has not yet completed His grace up to mokṣa and made me one who abides with Him forever.”
+
+**English Translation of the Pāsuram**
+
+Is not He whose radiance rises high within Tiruv-araṅgam, encircled by ever-turbid waters, Himself both father and mother? Is not even one small act of grace toward me easy for my Benefactor? Yet He does not say, “This pitiable fellow is our boy.” Alas! How cruel this manner seems!
+
+**English Translation of the Commentary**
+
+In the “great city free from confusion,” Paramapada, imperishable Nityasūris remain praising Him in joy. Yet, as though He lacked full splendor until He came to Tiruv-araṅgam, He descended here and became radiant in this place surrounded by “waters that never become clear and never cease to be agitated.” Why is Kāverī agitated? One traditional explanation says: before reaching Śrīraṅgam she is stirred with joy that she is approaching it; after passing it she is agitated by sorrow that she has left it; near the island she is stirred by love; elsewhere she is restless because she is not yet near. Another says that Kāverī, as a bride from the ocean's family, wonders what suitable gifts she can bring to the beautiful Bridegroom who delights with the Lady born from the ocean, and therefore comes mingled with sandalwood, camphor, gems, pearls, and other offerings.
+
+Is this agitation accompanied by clear discernment that everything must be offered to the Lord without separation from Him, or is it an agitation lacking clarity? Outwardly it looks like “turbid water without clarity.” Why then does He cherish even such a river? Because He comes precisely to protect people like us whose minds are similarly confused, and by saving them His radiance becomes manifest.
+
+The reason is His relationship as father and mother. A father may sometimes wait to see his child's conduct before showing favor; the mother is naturally gracious without such a pretext. The Veda therefore calls Him both mother and father. The Āḻvār has experienced this directly: the Lord has already enabled him to perform so much service. One tiny drop from the ocean of His compassion would suffice for everything. “Why then does this Benefactor, who has already done so much, not say, ‘This destitute one belongs to us; let our boy remain and render faultless service like the Nityasūris’?”
+
+The Āḻvār has sung the divine names, destroyed sin, and entered temple service, yet the supreme end of mokṣa has not visibly arrived. For one immersed in and drinking this sweet river of divine experience, “What a cruel course this seems!”
+
+**“Tāmē aṉṟē.”** *Aṉṟē* may mean “is it not so?” - “Is He not father and mother?” If taken temporally, it can suggest: “Even before He came to Śrīraṅgam He was already father and mother.” **“One easy grace.”** Granting mokṣa is not arduous for Him; it requires only the slightest resolve. The phrase can also suggest that the Āḻvār does not ask to be given some easy practice to perform; grace itself is the saving factor. **“My Benefactor.”** This recalls all the causeless favors already received. **“Cruel indeed.”** For one who is already the Benefactor not to say “our boy” is experienced as harsher even than the sufferings of hell.
+
+Vedānta Deśika accordingly states in the *Aparādha-parihāra-adhikāra* that Toṇḍaraḍippoḍi Āḻvār - whose defining delight is Bhāgavata-śeṣatva - revealed the terrible character of remaining outside the Lord's loving acceptance (*bhagavad-abhimāna-bāhyatā*).
+
+---
 </details>
 </details>
 
@@ -6676,6 +8680,62 @@ Thus, in these two lines \[of this pAsuram\], the meaning of prApyam (the benefi
 Now, over the next two lines of this pAsuram, the upAyathvam (being the *means* of attaining emperumAn) as mentioned in the first line of dhvayam and the first part of charama SlOkam are being mentioned. We shall see this, along with the meanings of the remaining two lines, in the next part.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār has repeatedly asked, “Tell me what refuge now remains for me,” and lamented that the Lord did not appear to be granting mokṣa. When the Lord finally turns His gracious attention toward him, the Āḻvār understands: “Without resorting to the means called prapatti, one does not receive this completion; I must become one who has placed the burden (*nyasta-bhara*) upon Him.” He therefore declares that he now understands the Lord's special delight in those who entrust their burden to Him, devote themselves to service, and refuse to descend into alternative means.
+
+**English Translation of the Pāsuram**
+
+Casting away the superficial goals, fully discerning the truth, understanding and accepting the end proper to one's nature, restraining the five senses inwardly, shaving the head down to the very root - abandoning all other means - they remain living at Your threshold as “idlers” who refuse to bear their own burden. O Lord of Araṅgam encircled by waters, it seems that You delight in such people!
+
+**English Translation of the Commentary**
+
+This pāsuram is regarded as the principal verse of the entire *Tirumālai*, just as the Caramaśloka is the essence of the Gītā. The verses before and after serve it. It teaches *bhara-nyāsa*, the entrusting of the burden, together with its fruit; it contains the import of the Tirumaṇtra and the Dvaya. Periyavāccāṉ Piḷḷai explains that Nammāḻvār, in “agalakillēṉ,” contemplated the upāya expressed by the Dvaya; Āṇḍāḷ, in “uṉ taṉṉōṭu uṟṟōmē āvōm, uṉakkē nām āṭceyvōm,” contemplated the puruṣārtha expressed in its latter half; Toṇḍaraḍippoḍi here contemplates both.
+
+The Dvaya states the means first and the fruit afterward, following the order in which they arise in practice. This pāsuram places the fruit first and the means afterward because it follows the order of the seeker's understanding: one first becomes clear about the desired end and only then investigates the means for attaining it.
+
+**“Higher/superficial goals” (*mēm-poruḷ*).** The jīva dwells within the body, and the Paramātman dwells within the jīva. Aiśvarya and kaivalya are goals suited to outer levels rather than to the innermost self and are therefore “upper/surface objects.” Earlier teachers offer three nuances: (1) a thing lying only on the surface and therefore unable to remain in one who has true tattva-jñāna; (2) a thing to which the jīva has become attached; (3) a thing that produces a false sense of superiority when one obtains some petty fruit.
+
+**“Fully discerning the truth.”** The word *mika* (“fully, greatly”) means that one does not stop with knowledge merely of the jīva or the general admission that there is an Īśvara. One discerns Śrī and the Lord together as both the saving Means and the Goal, and understands the relationships of *śeṣa* and *śeṣi* between oneself and Him. Without such knowledge, proper fixation on the puruṣārtha cannot arise.
+
+**“Restraining the five senses within.”** One may ask: if superficial goals have already been rejected, are not the sense-objects automatically restrained? The verse also requires that the senses be deliberately employed in Bhagavat-kainkarya and, even while tasting, hearing, seeing, and so forth in the course of service, not become independently attached to taste, song, form, and the other objects. It also includes avoiding offences such as disrespect toward knowers of Brahman. Through the word “within,” freedom from ahaṅkāra and mamakāra is included. Up to this point a practitioner of bhakti-yoga may possess similar discipline.
+
+The specifically prapanna character begins with **“shaving the head down to the root.”** The point is not merely physical tonsure. It signifies removing the very root of reliance on alternative saving disciplines: “If I cannot perform jñāna-yoga, I will do karma-yoga; if even that is impossible, I will at least perform obligatory karma with sāttvika-tyāga as a remote aid; I shall somehow descend into some means that eventually contributes to salvation” - even this impulse is cut off.
+
+**“Remaining at Your main threshold.”** This is the first and chief entrance. One may describe a sequence such as auxiliary prapatti, karma-yoga, bhakti-yoga, and attainment of Bhagavān, but the prapanna remains at the first gateway itself, making prapatti principal and seeking Bhagavat-prāpti through it. “Living” there means that all that follows is interpreted as *kainkarya*. **“Idlers” (*cōmbar*).** Even if later they acquire power to perform another upāya, they remain “lazy” with respect to taking up any other saving means; they refuse to resume the burden.
+
+The word **“it seems” (*pōlum*)** marks the Āḻvār's inferential realization: “As I have been examining what refuge remains, this understanding has now arisen in me.” An inference can be true or false; this one is true because it agrees with śāstra and has arisen from special divine favor. “It seems You delight in them” therefore means: You especially approve the principal prapanna who has no attachment to another fruit, another saving means, or another deity. Even prapannas who lack this full discernment are gradually corrected and disciplined by You and brought to their desired fruit at the proper time.
+
+The commentary cites the principle *nārhanti śaraṇasyāsya kalāṃ koṭitamīm api* - other disciplines do not deserve even a ten-millionth part of the value of this refuge - to indicate why the Lord's special delight can be spoken of with respect to prapannas. Vedānta Deśika cites this pāsuram in the *Niryāṇa-adhikāra*.
+
+Thus the verse teaches self-protective surrender (*ātma-rakṣā-bhara-samarpaṇa*) to the Lord together with the limbs such as *ānukūlya-saṅkalpa*. How is prapatti specifically inferred from “remaining at the threshold”? Because the Āḻvār, who has already used nāma-saṅkīrtana to remove the danger of hell, now seeks a distinct means to mokṣa; because he has already declared himself unfit for karma-yoga and the rest; and because scripture says:
+
+> **Original:** मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते ।  
+> **IAST:** *mām eva ye prapadyante māyām etāṃ taranti te |*  
+> **Translation:** “Those who take refuge in Me alone cross over this māyā.”
+
+Prapatti is the first gateway because it can also serve, in subordinate ways, people who pursue bhakti for other fruits, bhakti-yoga for mokṣa, and the jñāna- and karma-yogas preliminary to it. More importantly:
+
+> **Original:** प्रपन्नादन्येषां न दिशति मुकुन्दो निजपदम् ।  
+> **IAST:** *prapannād anyeṣāṃ na diśati mukundo nijapadam |*  
+> **Translation:** “Mukunda does not bestow His own abode upon one who is not in the class of those who have sought refuge.”
+
+One may object that a bhakti-yogin too can contemplate the incarnation-secret and attain mokṣa in that very birth. True; but before reaching the stage of bhakti-yoga he may already have passed through many births practising karma- and jñāna-yoga. He could instead have performed prapatti then and attained mokṣa without such delay. Hence the Lord's special delight in the prapanna is greater. The delight in an *ārta-prapanna*, who longs for immediate release, is greater still; nevertheless even these “idlers” are recognized as prapannas in whom He delights.
+
+The final *pōlum* can also express humility: “This is the meaning I have grasped. Who can completely know the meaning You Yourself intend in śāstra?”
+
+A further implication is drawn from “the idlers who live at Your threshold”: even among prapannas, the Lord may especially delight in those who do not independently perform surrender but become prapannas through an Ācārya or other authorized mediator. A traditional verse says:
+
+> **Original:** सिद्धिर्भवति वा नेति संशयोऽच्युतसेविनाम् । न संशयोऽत्र तद्भक्तपरिचर्यारतात्मनाम् ॥  
+> **IAST:** *siddhir bhavati vā neti saṃśayo 'cyuta-sevinām | na saṃśayo 'tra tad-bhakta-paricaryā-ratātmanām ||*  
+> **Translation:** “There may be doubt whether perfection comes to those who serve Acyuta; there is no such doubt concerning those whose whole selves delight in service to His devotees.”
+
+Jñānins are greater than ordinary people; prapannas are greater among jñānins; and among prapannas those who take refuge through great teachers and live in dependence upon them are especially exalted.
+
+---
+</details>
 </details>
 
 ## ३९ अडिमैयिल् कुडिमैयिल्ला
@@ -6835,6 +8895,40 @@ Through the remaining part of the pAsuram, it says about those who are different
 
 **aranga mAnagar uLAnE** – the purpose of coming to SrIrangam and lying here is to hear these people, who have affection towards you, even if they are of lowly birth. If you wanted to hear only great people, you would have remained at SrIvaikuNtam, is the meaning here.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having taught prapatti, the Āḻvār now turns to what remains for a prapanna afterward: service to the Lord and, as the culmination of the puruṣārtha, servitude to His devotees. In keeping with his own name Toṇḍaraḍippoḍi - “the dust of the servants' feet” - he expounds the greatness of the devotees over the next six pāsurams.
+
+**English Translation of the Pāsuram**
+
+O One who wears tulasī upon Your crown! O Lord dwelling in the great city of Araṅgam! Even if they are born among people placed at the very bottom with respect to lineage, it seems that You delight in servants who love Your closely joined feet more than in four-Veda scholars who possess no hereditary claim to servitude and remain alien to You.
+
+**English Translation of the Commentary**
+
+Every jīva should understand that it possesses a hereditary right and obligation in servitude to the Lord crowned with tulasī. The very nature of the jīva is to be *śeṣa*, a dependent belonging to Bhagavān. There is also a lineage-based way of speaking: all creatures descend from Brahmā, who was born from the Lord's navel-lotus; thus all are His subjects. To abandon this servitude is therefore itself the anomaly.
+
+Even if a person does not actively engage in His service, one might hope that he at least accepts the Lord's supremacy. But if he becomes altogether “alien” (*ayal*) - indifferent to the Vedic domain like a Veda-external person, atheistic like certain ritualist Mīmāṃsakas, or devoted to the supremacy of another deity like those Śaivas who make another god ultimate - then even mastery of one Veda, let alone all four, does not make him spiritually superior. The purpose of Vedic recitation is to know reality and live accordingly. Without that fruit, the bare title “Vedī” is no ground for praise.
+
+The commentary invokes the Bhāgavata principle:
+
+> **Original:** विप्राद् द्विषड्गुणयुताद् अरविन्दनाभ-पादारविन्दविमुखात् श्वपचं वरिष्ठम् ।  
+> **IAST:** *viprād dvi-ṣaḍ-guṇa-yutād aravinda-nābha-pādāravinda-vimukhāt śvapacaṃ variṣṭham |*  
+> **Translation:** “Better is even a dog-eater devoted to Him than a brāhmaṇa endowed with the twelve qualities who has turned away from the lotus-feet of the Lotus-naveled Lord.”
+
+Thus, even if one is born as a *śvapāka* and has no eligibility for Vedic recitation, if he is truly the Lord's servant he is superior in the decisive spiritual respect.
+
+**“You who wear tulasī upon Your crown.”** Why is a mere leaf celebrated above a golden crown set with many gems? Because tulasī has made itself exclusively *śeṣa* to the Lord, separated from all other divine claimants. The Lord therefore places it upon His own head. In the same way He places upon His head the acts of those whose minds are exclusively fixed upon Him. The cited statement is:
+
+> **Original:** याः क्रियाः संप्रयुक्ताः स्युः एकान्तगतबुद्धिभिः । ताः सर्वाः शिरसा देवः प्रतिगृह्णाति वै स्वयम् ॥  
+> **IAST:** *yāḥ kriyāḥ saṃprayuktāḥ syur ekānta-gata-buddhibhiḥ | tāḥ sarvāḥ śirasā devaḥ pratigṛhṇāti vai svayam ||*  
+> **Translation:** “Whatever acts are performed by those whose understanding is exclusively fixed on Him, the Lord Himself receives all of them upon His head.”
+
+The phrase **“You delight in them”** must be understood precisely. It does not mean that a person born as a *śvapāka* thereby becomes a brāhmaṇa in the juridical sense, nor that a brāhmaṇa becomes a *śvapāka*. Statements such as *caṇḍālam api vṛttasthaṃ taṃ devā brāhmaṇaṃ viduḥ* (“the gods regard even a caṇḍāla of righteous conduct as a brāhmaṇa”) and *sarvavarṇeṣu te śūdrā ye hy abhaktā janārdane* (“among every varṇa, those who lack devotion to Janārdana are, in this evaluative sense, śūdras”) teach that high birth by itself supplies no spiritual eminence before Bhagavān, whereas servitude to Him is the decisive cause of His grace. The established varṇa order itself is not being erased.
+
+---
 </details>
 </details>
 
@@ -7060,6 +9154,46 @@ uyyAr – will not enjoy
 We shall now see pAsuram 41.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Birth-status by itself is therefore not decisive; becoming the Lord's servant is what makes one the object of His favor. The next pāsuram teaches that even devotees with serious faults are not abandoned to ruin. The introductory authority states:
+
+> **Original:** अनाचारान् दुराचारान् अज्ञातॄन् हीनजन्मनः । मद्भक्तान् श्रोत्रियो निन्दन् सद्यश्चण्डालतां व्रजेत् ॥  
+> **IAST:** *anācārān durācārān ajñātṝn hīna-janmanaḥ | mad-bhaktān śrotriyo nindan sadyaś caṇḍālatāṃ vrajet ||*  
+> **Translation:** “If a Veda-learned man reviles My devotees as ill-conducted, badly behaved, ignorant, or low-born, he immediately falls to the condition of a caṇḍāla.”
+
+**English Translation of the Pāsuram**
+
+O Lord whose chest bears Śrī and the Śrīvatsa mark! O Lord dwelling in the great city of Araṅgam! If any beings on this vast earth firmly establish You in their minds and remain fixed in that resolve, then even if they have accumulated deeds of killing and burning beings so terribly that all creatures tremble, they will not live to undergo the fruit of those dreadful sins.
+
+**English Translation of the Commentary**
+
+“O Lord of Araṅgam, whose chest bears both the divine Lady and the Śrīvatsa! Śrī and You together are the Lords, supports, and sovereigns of all beings. You are the already-established saving Means (*siddhopāya*), accepting some prescribed act as a slight pretext and then granting the fruit appropriate to it. If any jīva firmly realizes and resolves upon You both as the Means and the Goal, such a person becomes the object of Your compassion.”
+
+The verse states the matter in extreme language: even one who had accumulated terrifying sins by harming, killing, or burning living beings would not ultimately remain alive merely to endure the terrible fruits of those acts after becoming firmly established in this refuge. The commentator recalls the teachings: “He saves even the killer of his own mother and father if that person has taken refuge in the Remover of worldly distress,” and the Gītā's principle:
+
+> **Original:** यस्य नाहंकृतो भावो बुद्धिर्यस्य न लिप्यते । हत्वाऽपि स इमाँल्लोकान् न हन्ति न निबध्यते ॥  
+> **IAST:** *yasya nāhaṅkṛto bhāvo buddhir yasya na lipyate | hatvāpi sa imāṃl lokān na hanti na nibadhyate ||*  
+> **Translation:** “One whose disposition is free of egoism and whose understanding is untainted - though he were to slay these worlds, he does not truly slay and is not bound.”
+
+Periyavāccāṉ Piḷḷai takes the expression “whose mind has become joined” (*maruviya maṉattar*) as firm determination regarding both the *prāpaka* (the saving Means) and the *prāpya* (the Goal). The address “O chest that bears Śrī” also confirms that the saving Lord is contemplated together with Pirāṭṭi. Her protective and mediating greatness is included.
+
+The syntax “all the beings on the great earth” can be linked with “tremble” and also with the objects of “kill and burn.” “Killing and burning” need not mean burning corpses after killing, for cremating an already dead body is not the sin intended; it means killing some and burning others alive, or more generally committing many forms of violent harm.
+
+The word **“even if”** is important. Vedānta Deśika teaches in the *Śrīmad Rahasyatrayasāra* that for one whose essential nature is exclusive Bhagavat-śeṣatva and whose taste is solely for śāstra-regulated service, deliberate offence in a non-emergency after prapatti is generally not to be expected, because it directly contradicts the very kainkarya-niṣṭhā that he has embraced. A genuine prapanna desires only what pleases the Lord and therefore does not deliberately descend into what śāstra prohibits.
+
+Still, prapatti, while destroying accumulated karmas and also neutralizing prārabdha insofar as salvation is concerned, leaves enough prārabdha for the present body to continue until its accepted end. During that interval a prapanna may perform good acts and may also, through the residual force of prārabdha, incur some sins. If such sins are unintentional, or even intentional but committed under genuine emergency because place and time did not permit normal conduct, the Lord, honoring the greatness of prapatti, does not assign their ordinary punitive result. A deliberate sin outside emergency can occur exceptionally; the prapanna should fear and avoid it. Yet even such a lapse does not mean that the Lord simply abandons him.
+
+This must **not** be misread as a license to sin after prapatti. The words “they do not undergo the fruit” are explained with several distinctions. Sins committed before prapatti no longer produce their former result; at death they are spoken of as transferred away, as an arrow once aimed at the ocean may be redirected toward a desert. The Upaniṣadic formulation *dviṣantaḥ pāpakṛtyām* is recalled in this connection. For sins after prapatti, the gravest hellish result is not necessarily imposed; instead some limited affliction in this life may consume the fault, like Karṇa's serpent-arrow that failed to kill Arjuna and only knocked away his crown. An inadvertent later fault may be borne by the Lord Himself, as Kṛṣṇa took Bhagadatta's missile upon His own chest. He does not parade the offence publicly; He forgives it.
+
+If the prapanna performs the prescribed expiation for a deliberate later sin, the Lord may even spare him temporal sufferings such as blindness or lameness that might otherwise expiate it. The commentator connects this with “I shall release you from all sins” (*sarva-pāpebhyo mokṣayiṣyāmi*). These distinctions are also found in Periyavāccāṉ Piḷḷai's exposition.
+
+The conclusion is not “sin no longer matters,” but rather: the Lord will not finally abandon the prapanna; He will correct him and, at the desired time, grant mokṣa. Therefore one must not despise a prapanna who has fallen into sin as though he were equivalent to the four-Veda scholar described in the previous verse who remains alien to the Lord.
+
+---
+</details>
 </details>
 ## ४१ वाऩुळार् अऱियल् आगा वाऩवा ऎऩ्बर् आगिल्
 
@@ -7179,6 +9313,56 @@ Next it shows that they have taken emperumAn himself as upEyam (goal or benefit)
 
 **punidham anRE** – if one takes the remaining portion of the food that these knowledgeable people had, it will sanctify that person who takes it, immediately, just as the *kuLigai* (magic lump, touchstone) called *sparSavEdhi* converts iron into gold as soon as it touches it. There is no need to wait for another body, another time, another place, for this effect (to sanctify). *vihakOSam* (a sacred text) says “*nArAyaNaika nishtasya yA yA vruththis thadharchanam* I *yO yO jalpas sa sa japas thath dhyAnam yannirIkshaNam*  II *thathpAdhAmbvathulam thIrtham thadhuchchishtam su pAvanam* I *thadhukthimAthram manthrAgryam thathsprushtamakhilam Suchi* II” (whatever activities are performed by a person who is an exclusive devotee of nArAyaNa, they are all bhagavath ArAdhanam (worship of emperumAn); whatever words are mumbled by him, they are prayers; whatever he sees, are meditation on vishNu; whichever water comes into contact with his feet, becomes incomparable *thIrtham* (sacred water); the food that remains after he has eaten, is sanctified; his every word becomes a *manthra* (vEdhic hymn); everything he touches becomes purified). Thus SAsthrams also spoke high of *pOnaga sEdam*. If emperumAn’s *prasAdham* (grace) is *pAvanam* (purifying), the *prasAdham* of his followers is *supAvanam* (very purifying).
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The previous pāsuram established that the Lord does not abandon a prapanna merely because birth or an unfortunate act is low. One who has bathed in the pure, sweet, dirt-removing river of divine grace does not properly go back to muddy water and smear himself again; yet if, because place and time leave no better course, a prapanna becomes involved in a livelihood regarded as low, the Lord may treat such fault like an inadvertent transgression. The present verse speaks of the sanctifying greatness of what remains from the food of such a Bhāgavata, while the commentary carefully restricts how this is to be applied according to śāstra.
+
+**English Translation of the Pāsuram**
+
+If they call upon You, “O Transcendent One whom even the dwellers in heaven cannot know!”; if they call, “O One whose head bears a tulasī garland over which honey-bees roam!” - then even if they perform deficient occupations and cause others to perform such low occupations, if they give the remnant of food prepared for and partaken by them, is it not purifying then and there?
+
+**English Translation of the Commentary**
+
+Some devotees sincerely care for good conduct yet, because defects of place and time make normal livelihood impossible, may themselves engage in an occupation regarded as lower than that prescribed for their station and may have their sons, disciples, or dependants do the same. If they have nevertheless taken refuge in the Lord and remain people who recite His names, such livelihood-faults can, in emergency, be treated by Him like inadvertent faults rather than as abandonment of devotion. Therefore, says the first exposition, even food remaining after such a Bhāgavata has eaten possesses a special sanctifying dignity because it is both Bhagavat-prasāda and, in the relevant sense, Bhāgavata-prasāda.
+
+**“O One unknowable even to the dwellers in heaven.”** Brahmā and the other devas naturally possess greater knowledge and power than human beings, yet even they cannot comprehend in full His transcendence, compassion, *sauśīlya*, and innumerable qualities. He abides in Paramapada, inaccessible to them in their ordinary state, and even the Nityasūris such as Ananta, Garuḍa, and Viṣvaksena do not exhaustively comprehend Him. Indeed, aspects such as His *sauśīlya* are most dramatically manifested here in His descent among lowly beings. The address therefore contains an appeal: “You, who show grace not only to devas and spotless Ekāntins but also to people of deficient livelihood like us, should accept us.”
+
+**“O One whose head bears honey-filled tulasī.”** As bees drink honey from the tulasī garland worn upon His head, so may the Lord receive upon His head even offerings arising from the constrained livelihood of such servants and make the great regard them for the devotion present within them.
+
+The “deficient occupations” include, in one explanation, agriculture and similar work undertaken contrary to the normal livelihood-rule of a particular āśrama or varṇa when poverty forces it. Śāṇḍilya is quoted:
+
+> **Original:** निर्धनांश्चरतो लोके वृत्त्यर्थं भृशकर्शितान् । नावमन्येत तैर्लोकं पवित्रीकुरुते हरिः ॥  
+> **IAST:** *nirdhanāṃś carato loke vṛttyarthaṃ bhṛśa-karśitān | nāvamanyeta tair lokaṃ pavitrīkurute hariḥ ||*  
+> **Translation:** “One should not despise those destitute people who wander in the world severely afflicted in search of livelihood; through such persons Hari purifies the world.”
+
+The intent is that, rather than receive wealth from an improper source, one may in true emergency adopt another livelihood to maintain the family and continue Bhagavat worship. The maxim *mannimitta-kṛtaṃ pāpam api dharmāya kalpate* is taken here in the regulated sense that, during emergency, a brāhmaṇa and others may temporarily adopt occupations assigned to lower varṇas in order to sustain worship of the Lord; it is not a general permission to violate dharma.
+
+Periyavāccāṉ Piḷḷai gives a harsher illustration of the words “doing low acts and causing low acts”: people who, for the sake of their stomach, cut meat for those who come seeking it, and not only kill themselves but have others kill. He contrasts this with the opposite sacrificial ideal of cutting one's own flesh for another. Vedānta Deśika, in the *Prabhāva-vyavasthā-adhikāra*, summarizes the point: even if one devoted to Bhagavat-saṅkīrtana has, through defects of place and time, come to a deficient livelihood or to directing such livelihood, the remnant connected with his meal is nevertheless spoken of as purifying.
+
+The exact meaning of **“pōṉakam ceyta cēṭam”** is then carefully examined. Periyavāccāṉ Piḷḷai glosses it with expressions meaning “the prasāda remaining in the vessel after the devotee has finished eating,” comparable to *tvadīya-bhuktojjhita-śeṣa-bhojinā* and the Tamil “eating from the vessel.” If the verse is taken to mean literal saliva-contaminated leftovers from the eating plate, however, the commentary insists that śāstric restrictions must be observed. The *Sanatkumāra-saṃhitā*, quoted by Yāmunācārya in the *Āgamaprāmāṇya*, prescribes significant expiation for eating the *ucchiṣṭa* of one who is not one's guru:
+
+> **Original:** निर्माल्यं भक्षयित्वैवम् उच्छिष्टम् अगुरोरपि । मासं पयोव्रतो भूत्वा जपन्नष्टाक्षरं सदा । ब्रह्मकूर्चं ततः पीत्वा पूतो भवति मानवः ॥  
+> **IAST:** *nirmālyaṃ bhakṣayitvaivam ucchiṣṭam aguror api | māsaṃ payovrato bhūtvā japann aṣṭākṣaraṃ sadā | brahmakūrcaṃ tataḥ pītvā pūto bhavati mānavaḥ ||*  
+> **Translation:** “Having eaten such nirmālya or the ucchiṣṭa of one who is not one's guru, a person becomes purified by observing a milk-vow for a month, constantly reciting the eight-syllabled mantra, and then drinking the prescribed brahmakūrca.”
+
+Therefore, if “remnant” means literal *ucchiṣṭa* from the eater's plate, the pāsuram must be applied to the specially authorized cases such as the Ācārya, not indiscriminately to every Bhāgavata. Otherwise one would collide with the scriptural regulation just cited. The same qualification applies to statements such as *nārāyaṇaika-niṣṭhasya ... tad-ucchiṣṭaṃ supāvanam*. The specific sanctity of an Ācārya's ucchiṣṭa is well established elsewhere. If that Ācārya is a Bhagavad-bhakta, such a remnant is immediately purifying and possesses special excellence.
+
+A second, and in context very natural, interpretation therefore takes *śeṣa* as food remaining in the cooking/serving vessel after a portion has been set apart and eaten, rather than as saliva-contaminated remnants in the eating plate. Ordinary language also uses “anna-śeṣa” in this broader sense: “What shall be done with the remaining food?” Vedic usage of *ucchiṣṭa* can likewise have a wider sense. On this reading, the verse means that whichever great person's *śeṣa* śāstra permits one to eat, if that person is also a Bhāgavata then the food possesses special sanctity even when his emergency livelihood is deficient.
+
+The commentary explicitly warns against taking the verse as authority for abolishing varṇa-āśrama boundaries or insisting on a practice not sanctioned in the tradition. The phrase **“if they give”** is also significant. It fits more naturally with food remaining in a vessel that the devotee consciously distributes. It also indicates that sacred prasāda is not to be handled carelessly; when newcomers present themselves as belonging to Viṣṇu, prasāda should be given to them according to proper rule and hospitality. Uttamūr refers the reader to *Saccaritra-rakṣā* and *Sārāsvādinī* for these regulations.
+
+Vedānta Deśika rendered the pāsuram into Sanskrit in the *Tātparyacandrikā* discussion of Bhagavad Gītā 17.10:
+
+> **Original:** दिव्यैरवेद्यविभवेति यदि ब्रुवन्ति माध्वीमनोज्ञतुलसीक यदीति चाहुः । ऊनक्रिया अपि परानपि कारयन्तो भुक्ताधिकं ददति तेद् ननु तत् पवित्रम् ॥  
+> **IAST:** *divyair avedya-vibhaveti yadi bruvanti mādhvī-manojña-tulasīka yadīti cāhuḥ | ūna-kriyā api parān api kārayanto bhuktādhikaṃ dadati ted nanu tat pavitram ||*  
+> **Translation:** “If they say, ‘O One whose greatness is unknowable even to the celestials,’ and ‘O One adorned with delightful honeyed tulasī,’ then, though they perform deficient acts and cause others to do them, if they give what remains beyond what was eaten - surely that is purifying.”
+
+A variant reads *na na* in place of *nanu*, yielding the sense “it is certainly not impure.” The word *ūna* is explained from the traditional gloss *ūno hīnaḥ parisrasto naṣṭaḥ*; in the *Prabhāva-rakṣā-adhikāra*, *ūna* is taken of Bhāgavatas who, because of circumstance, cannot maintain their own prescribed practices perfectly.
+
+---
 </details>
 </details>
 ## ४२ पऴुदिलावॊऴुहलाऱ्ऱु प्पलशदुप्पेदिमार्हळ्
@@ -7343,6 +9527,60 @@ In some texts, it is mentioned that this pAsuram extols the virtues of SrIpAdha 
 
 We shall next take up the 43^(rd) pAsuram.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The previous verse said that a devotee of high birth who, through emergency, becomes involved in a low occupation may nevertheless possess prasāda worthy of honor. The present verse goes further: even a devotee born in a socially low community may be someone from whom the highly born and learned have something spiritually important to receive.
+
+**English Translation of the Pāsuram**
+
+“O many four-Veda scholars who stand in a flawless hereditary stream of conduct! Even if they are people of low birth, if they are My servants, bow to them; give to them; receive from them.” O Lord of walled Tiruv-araṅgam, it seems that You have graciously commanded that such servants be worshipped in a manner comparable to Yourself.
+
+**English Translation of the Commentary**
+
+The verse is understood in light of a Garuḍa Purāṇa passage:
+
+> **Original:** मद्भक्तजनवात्सल्यं पूजायाञ्चानुमोदनम् । मत्कथाश्रवणे भक्तिः स्वरनेत्राङ्गविक्रिया । स्वयमाराधनञ्चैव ममार्थे डम्भवर्जनम् । ममानुस्मरणं नित्यं यच्च मां नोपजीवति । भक्तिरष्टविधा ह्येषा यस्मिन् म्लेच्छेऽपि वर्तते । तस्मै देयं ततो ग्राह्यं स च पूज्यो यथा ह्यहम् ॥  
+> **IAST:** *mad-bhakta-jana-vātsalyaṃ pūjāyāṃ cānumodanam | mat-kathā-śravaṇe bhaktiḥ svara-netrāṅga-vikriyā | svayam ārādhanaṃ caiva mamārthe dambha-varjanam | mamānusmaraṇaṃ nityaṃ yac ca māṃ nopajīvati | bhaktir aṣṭavidhā hy eṣā yasmin mlecchē 'pi vartate | tasmai deyaṃ tato grāhyaṃ sa ca pūjyo yathā hy aham ||*  
+> **Translation:** “Affection for My devotees; delight in My worship; devotion to hearing My stories; transformations of voice, eyes, and limbs; personally worshipping Me; absence of ostentation in acts done for My sake; constant remembrance of Me; and not using Me merely as a means of livelihood - these are the eight forms of devotion. If they are present even in a mleccha, one should give to him, receive from him, and he is to be honored as I am.”
+
+Thus the Lord's instruction is imagined as directed even to people who stand in an unbroken, faultless lineage from their ancestral founders and who have thoroughly studied all four Vedas: do not despise a Vaiṣṇava merely because he is of a community conventionally considered low. If one has recited the Vedas yet lacks some knowledge of Bhagavān that such a Vaiṣṇava possesses, one should approach and receive that knowledge. One should also support such great devotees with food, clothing, and other suitable offerings.
+
+**“Catuppētimārkaḷ.”** *Catuppēti* is a Tamilized form of *caturvedī*, “knower/reciter of the four Vedas,” here used in direct address. **“If they are My servants.”** A Vaiṣṇava of low birth should not infer from spiritual devotion that he may despise brāhmaṇas, abandon his own *svadharma*, or enter an unauthorized path. The Gītā says:
+
+> **Original:** स्वे स्वे कर्मण्यभिरतः संसिद्धिं लभते नरः ।  
+> **IAST:** *sve sve karmaṇy abhirataḥ saṃsiddhiṃ labhate naraḥ |*  
+> **Translation:** “A person devoted to his own proper work attains perfection.”
+
+If one deliberately violates the Lord's scriptural command, the tradition says:
+
+> **Original:** श्रुतिः स्मृतिर्ममैवाज्ञा यस्तामुल्लङ्घ्य वर्तते । आज्ञाच्छेदी मम द्रोही मद्भक्तोऽपि न वैष्णवः ॥  
+> **IAST:** *śrutiḥ smṛtir mamaivājñā yas tām ullaṅghya vartate | ājñācchedī mama drohī mad-bhakto 'pi na vaiṣṇavaḥ ||*  
+> **Translation:** “Śruti and Smṛti are My own command. One who lives by transgressing them breaks My command and acts against Me; though he calls himself My devotee, he is not truly a Vaiṣṇava.”
+
+How, then, could one devoted to his own prescribed conduct teach someone of higher caste-status? Because knowledge may be acquired from wherever it genuinely exists. The cited maxim is:
+
+> **Original:** प्राप्यं ज्ञानं ब्राह्मणात् क्षत्रियाद् वा वैश्यात् शूद्राद् वाऽपि नीचादभीक्ष्णम् ।  
+> **IAST:** *prāpyaṃ jñānaṃ brāhmaṇāt kṣatriyād vā vaiśyāt śūdrād vāpi nīcād abhīkṣṇam |*  
+> **Translation:** “Knowledge should repeatedly be obtained from a brāhmaṇa, a kṣatriya, a vaiśya, a śūdra, or even one lower, when it is genuinely available there.”
+
+**“Bow to them.”** One might note that the previously cited Garuḍa passage explicitly says “give” and “receive,” and ask whether the Āḻvār has independently added prostration. The commentary answers that this element is established by other authorities, such as:
+
+> **Original:** न परीक्ष्य वयो वन्द्या नारायणपरायणाः । अपि स्युर्हीनजन्मानो मान्या निर्मनचेतसा ॥  
+> **IAST:** *na parīkṣya vayo vandyā nārāyaṇa-parāyaṇāḥ | api syur hīna-janmāno mānyā nirmana-cetasā ||*  
+> **Translation:** “Those devoted to Nārāyaṇa are to be honored without examining whether they are young; even if they are of low birth, they are to be regarded with reverence by a mind free from pride.”
+
+**“Give; receive.”** These words permit such acts as giving appropriate material support and receiving Bhagavad-jñāna from them. They are **not** interpreted as abolishing caste-based marriage regulations or as authorization to exchange daughters in marriage across prohibited boundaries.
+
+Periyavāccāṉ Piḷḷai explains: “Bow at their feet; worship them. By bowing to them, the false pride that is the seed of saṃsāra is destroyed. Where have we seen a man of low birth protect a brāhmaṇa? In the Kaisika narrative we see the low-born devotee release the brāhmaṇa, who had become a Brahmarākṣasa through loss of brahminical conduct, from that condition. ‘Give and receive’: if they seek knowledge from you, teach them respectfully; if they bestow Bhagavad-jñāna upon you, listen and become fulfilled. The relation formed with them is not like a relation based merely on caste or even on ordinary qualities, which may be transient like writing upon water; it is a relation that lasts as long as the self exists.”
+
+If persons of low birth possess intrinsic spiritual eminence like Nammāḻvār, extraordinary reverence like Madhurakavi's toward him is required. Yet one should remember Vedānta Deśika's caution in the *Prabhāva-vyavasthā-adhikāra*: the exceptional histories of Āḻvārs, whose glory surpasses even Vidura and others, are not automatically to be converted into general models overriding every rule of ordinary conduct. When their histories are carefully examined, they need not be understood as dissolving the established social rules. The point is to recognize Bhāgavata greatness **without collapsing the varṇa order**.
+
+On **“O Lord of walled Tiruv-araṅgam,”** the older commentary adds a celebrated experiential illustration: “Did You leave this as a mere verbal instruction? In the temple itself, did You not place Tiruppāṇāḻvār upon the head of Lokaśārṅga Mahāmuni and enact the principle? Only by crossing the wall of the temple could one cross the boundary You established.” Tiruppāṇāḻvār appeared historically after Toṇḍaraḍippoḍi, but there is no impropriety in savoring this later event while reading the revealed utterance of an Āḻvār, for the Āḻvārs may speak with knowledge of past and future. Tiruppāṇ's unique status was made manifest by the Lord's special command, and Vedānta Deśika celebrated him as “our Pāṇanātha” in the *Munivāhana-bhoga*. That unique episode does not establish that everyone must literally be carried on one's head; it establishes the profound respect due to every genuine Vaiṣṇava.
+
+---
 </details>
 </details>
 
@@ -7509,6 +9747,36 @@ The calamity due to such abuse is given now……
 
 We shall take up the 44^(th) pAsuram, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār now teaches the calamity that befalls those who, instead of honoring such devotees, think of them as inferior or revile them. The rule is stated generally: one must not commit Bhāgavata-apacāra against any Vaiṣṇava.
+
+**English Translation of the Pāsuram**
+
+O Lord dwelling in the great city of Araṅgam! Even if they are well-born brāhmaṇas, masters among Your devotees, who have carefully learned the peerless six Vedāṅgas and the peerless four Vedas, if they revile those who belong to You, then in the very instant of a finger-snap, right there, they themselves become as outcastes.
+
+**English Translation of the Commentary**
+
+*Noṭippu* is the sound made by snapping the fingers, or the time required to utter a single word. The point is immediacy: in the very moment they revile a Bhāgavata, their former spiritual distinction collapses.
+
+Nothing among ordinary authorities equals the four Vedas. Unlike the scriptures of Veda-external schools, the Veda is beginningless, discloses reality, and is not the composition of any individual author. Its six limbs - Śikṣā and the rest - are correspondingly extraordinary. Suppose, then, that someone has carefully studied and retained all four Vedas together with all six Vedāṅgas, has reflected upon them, obtained dispassion, become a leading Bhagavad-bhakta, and in addition is a brāhmaṇa by birth of particularly excellent lineage. Bhāgavata-apacāra can make **all** these excellences fruitless.
+
+The offence does not necessarily wait to ruin him in another place or another age. At that very instant he becomes a *karma-caṇḍāla*, an outcaste by conduct. In the preceding verse, even a person conventionally classified as a *jāti-caṇḍāla* was said to be worthy of respect when genuinely devoted to Bhagavān. Here even a *jāti-brāhmaṇa* becomes morally and spiritually degraded through offence against a devotee. If Bhāgavata-apacāra can drag down one who possesses every other excellence, its danger for ordinary people requires no further argument. Everyone should therefore guard himself from falling into the ruined well of Bhāgavata-apacāra.
+
+Connection with Bhagavān is supremely powerful; Bhāgavata-apacāra is so grave precisely because it can sever the benefit of that connection. Periyavāccāṉ Piḷḷai explains: “For a prapanna who is to attain the goal through Bhagavat-sambandha, Bhāgavata-apacāra cuts that sambandha. Thus there is no way to attain while the offence remains. Just as relationship with the devotees is sufficient for attainment, offence against them is sufficient for loss. Hence what a prapanna must especially fear and guard against are contact with other deities as independent refuges and Bhāgavata-apacāra.”
+
+The commentary recalls the statement:
+
+> **Original:** विघ्नायुतेन गोविन्दे नृणां भक्तिर्निवार्यते ।  
+> **IAST:** *vighnāyutena govinde nṛṇāṃ bhaktir nivāryate |*  
+> **Translation:** “By hosts of obstacles men's devotion to Govinda is obstructed.”
+
+Other-deity dependence is among the great obstacles to exclusive Bhagavad-bhakti. Therefore one must not be favorable toward what is spiritually hostile and hostile toward what is spiritually favorable. At the beginning of the *Tirumālai* the Āḻvār taught the rejection of other-deity dependence; near its conclusion he teaches at length the equally necessary avoidance of Bhāgavata-apacāra.
+
+---
 </details>
 </details>
 ## ४४ पॆण्णुलाम् जडैयिनानुम्
@@ -7684,6 +9952,42 @@ karudhum ARu ennO – how to think?
 
 We shall now take up the last pAsuram in this prabandham.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+A question now arises. Those who have studied the Veda may become qualified for bhakti-yoga and are therefore clearly Bhāgavatas. If one says that people of low birth who cannot enter that discipline are not Bhāgavatas, then would not criticism of them be harmless? The Āḻvār answers by pointing out that prapatti, like bhakti, is a saving means. One who has entered either valid means can be a Bhāgavata; indeed prapatti has a distinctive superiority because bhakti-yoga is restricted in eligibility and ordinarily grants mokṣa only after the relevant prārabdha is exhausted, whereas prapatti is available even to a creature born in a non-human species.
+
+**English Translation of the Pāsuram**
+
+While Śiva, whose matted locks are traversed by the divine Woman Gaṅgā, and Brahmā perform austerity through age after countless age in order to behold You and stand there ashamed, You came - to the amazement of those in heaven - and on that day bestowed Your grace upon the elephant. O hard-hearted One! How strange is the manner in which one must understand You as the sole refuge!
+
+**English Translation of the Commentary**
+
+Śiva is the great ascetic who restrained Gaṅgā within the forest of his matted hair when she, proud of her feminine power, rushed down as though to overturn him into the netherworld. Alternatively, because Gaṅgā sprang from the Lord's feet, Śiva bore her on his head to purify himself and thereby made the name *Śiva*, “auspicious,” meaningful. Brahmā, for his part, bears as his own name the neuter *brahman* transformed into a masculine name, indicating a special relation to the Supreme Brahman. The austerities by which Brahmā and Rudra obtained their offices are beyond description. Śiva is said to have performed the Sarvamedha; Brahmā worshipped the Supreme Lord for thousands of yugas to obtain his post. Even while holding their cosmic offices, they continue prolonged austerity.
+
+Yet the Lord who leaves these great gods waiting came rushing for an elephant. The Nityasūris themselves wondered at the magnitude of His *vātsalya* as He left the supreme world and hurried to the place where the animal cried out in distress. When Gajendra cried “Mūlamē! Mūlamē!” - “O Root Cause! O Root Cause!” - Brahmā and Śiva, who had sometimes been regarded by others as “root causes,” stood aside in embarrassment. The true Primordial Cause alone came and helped him. Hence He alone is the ultimate Protector.
+
+But the mode by which He protects can seem difficult to fathom. Brahmā and Rudra undertake exalted austerity over immense periods and do not immediately obtain the desired direct vision. An elephant born in a far lower species remembers the Protector in anguish and obtains the fruit. Therefore the very Lord who gave grace to the elephant can appear “hard-hearted” toward others. The Āḻvār asks: “What, then, is the proper way to understand You as refuge?”
+
+The doctrinal answer is that one should not remain, like Brahmā and Rudra in this comparison, engaged for immensely long periods in a bhakti-path that does not itself eliminate prārabdha at once. One should imitate Gajendra, who, though a great devotee, became overwhelmed by distress and performed prapatti for immediate rescue and liberation. To take Him as *kaḷaikaṇ*, the sole saving refuge, in that manner is especially excellent. Vedānta Deśika expresses a similar contrast in the *Dayāśataka*:
+
+> **Original:** विश्वाचार्या विधिशिवमुखाः स्वाधिकारोपरुद्धाः मन्ये माता जड इव सुते वत्सला मादृशे त्वम् ।  
+> **IAST:** *viśvācāryā vidhi-śiva-mukhāḥ svādhikāroparuddhāḥ manye mātā jaḍa iva sute vatsalā mādṛśe tvam |*  
+> **Translation:** “The world-teachers headed by Brahmā and Śiva are constrained by their own offices; but toward one like me, I think, You are like a mother tenderly attached to a helpless child.”
+
+The reading **“kaṇṇaṟāy”** is discussed. It may be read as a vocative meaning “O hard-hearted one,” or a variant *kaṇṇuṟā* can mean “one with whom the compassionate glance does not make contact,” that is, apparently merciless. Some reciters join the phrase with the preceding line as a direct address: “O You who bestowed grace upon the elephant!” Another possible older reading, *kaṇṇaṟā*, can be interpreted so as to preserve the sense of unfailing compassion. The commentator acknowledges these transmitted variants rather than forcing a single reading.
+
+The older commentary gives another sharp formulation of **“How can one regard You as the refuge?”**: “People who call You, who side with those who have sought You and destroy some for the sake of others, the common protector of the entire world seem lacking in discernment. How can one who destroys some for some be called the protector of all?” The resolution is that He is indeed the protector of all, administering each being through the karmic order, but for mokṣa the decisive recourse is prapatti. The principle already cited is:
+
+> **Original:** प्रपन्नादन्येषां न दिशति मुकुन्दो निजपदम् ।  
+> **IAST:** *prapannād anyeṣāṃ na diśati mukundo nijapadam |*  
+> **Translation:** “Mukunda does not grant His own abode to those outside the class of those who have taken refuge.”
+
+One pursuing bhakti must at least employ surrender as an auxiliary; to abandon reliance on bhakti as an independent route and take prapatti alone as the means to mokṣa is superior in immediacy and universality. Thus the pāsuram firmly reaffirms at the end of the work the special excellence of the prapatti already highlighted in “You seem to delight in the idlers who live at Your threshold.”
+
+---
 </details>
 </details>
 
@@ -7868,5 +10172,41 @@ thoNdaradippodi AzhwAr thiruvadigaLE SaraNam
 periyavAchchAn piLLai thiruvadigaLE SaraNam  
 jIyar thiruvadigaLE SaraNam
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having disclosed these supreme truths, the Āḻvār now offers the entire verbal service of the *Tirumālai* to the Lord, praying that it be as pleasing to Him as his physical service of making tulasī garlands.
+
+**English Translation of the Pāsuram**
+
+In the great city of Mathurā, where prosperity rises among white mansions, Kṛṣṇa slew the huge young elephant. Concerning that Kṛṣṇa, the Lover of Araṅgam, these words of Toṇḍaraḍippoḍi - whose ancient glory became service with tulasī - though but an immature and humble poem, are nevertheless sweet to our Benefactor.
+
+**English Translation of the Commentary**
+
+Just as a tulasī garland is made and offered to the Lord who loves Śrīraṅgam, this *Tirumālai*, a garland of words, has been made and offered to Him and is exceedingly delightful to Him.
+
+The commentary cites:
+
+> **Original:** अनन्यदेवताभक्ताः ये मद्भक्तजनप्रियाः । मामेव शरणं प्राप्तास्तेऽतीव दयिता मम ॥  
+> **IAST:** *ananya-devatā-bhaktā ye mad-bhakta-jana-priyāḥ | mām eva śaraṇaṃ prāptās te 'tīva dayitā mama ||*  
+> **Translation:** “Those who are not devoted to another deity, who love My devotees, and who have taken refuge in Me alone - they are exceedingly dear to Me.”
+
+The *Tirumālai* has taught exactly these things: dependence upon other deities is unfitting; one should be gracious and reverent toward all Bhāgavatas; and one should perform prapatti at the Lord's feet and regard Him alone as the saving refuge. Therefore, says the Āḻvār, “May this verbal service be as pleasing to Him as my tulasī service. I offer it to Him alone. I desire nothing apart from His pleasure.”
+
+If some people, angered by the work's rejection of rival doctrines, refuse to accept its claims, the Āḻvār invokes Kṛṣṇa's Mathurā deed. Northern Mathurā has shone from beginningless time through the Lord's presence and was later properly established when Śatrughna destroyed Lavaṇāsura. There, the demonic kṣatriya Kaṃsa placed Kuvalayāpīḍa and other obstacles before Kṛṣṇa; Kṛṣṇa uprooted them completely. In the same way He can remove opposition to this teaching and graciously bring about acceptance.
+
+**“Prosperity rising.”** The city was richly decorated for Kaṃsa's bow-festival. Alternatively, prosperity arose because Kṛṣṇa had resolved to enter and placed His feet there. **“Kaḷapa-māl yāṉai.”** A reading *kaḷapa-māl-yāṉai* fits the alliteration. *Kaḷabha* can mean a young elephant; a young elephant in its prime is especially strong. *Kaḷabha* may also mean a kind of unguent, yielding the image of an elephant darkened or anointed at the head, comparable to the commentary on “mai-vāya kaḷiṟu” in *Perumāḷ Tirumoḻi* 9.2. Another reading is *kavaḷa-māl*: an elephant made massive by eating great mouthfuls. The wording may even faintly suggest Kaṃsa who fed and maintained the elephant and was himself slain.
+
+The third line shows the attainment of the puruṣārtha consisting in Bhagavat- and Bhāgavata-kainkarya. **“Immature, poor poetry.”** Since the Āḻvār has not composed hundreds and hundreds of verses and the poem emerged before, as he humbly imagines, his poetic art had reached full maturity, he calls it “young”; because he refuses to credit it with great literary richness, he calls it “poor.” This is *naiçyānusandhāna*, deliberate contemplation of one's own littleness. The concessive **“though”** in fact hints that the work possesses true greatness despite this self-description.
+
+**“To our Benefactor.”** He is the Benefactor who caused this prabandha to arise through the Āḻvār and thereby did good to us. The plural “our” includes the Āḻvār together with all who learn and hear the *Tirumālai*. Since the Lord takes delight in benefiting all of them through this work, the verse also states its fruit.
+
+The fruits of learning the *Tirumālai* are: clear conviction that the Supreme Deity is Śrīyaḥpati, the Lord inseparable from Śrī; understanding that dependence upon another deity is unfitting; understanding that prapatti at the feet of that Sovereign of the good is the saving good (*hita*); and deep orientation toward the Bhāgavatas (*Bhāgavata-prāvaṇya*). Another way to state the fruit is: if even this “young and poor poem” is sweet to the Lord because it is the word of Toṇḍaraḍippoḍi, then the Lord will also bestow sweet grace upon the Āḻvār who composed it and upon us who study it. Is He not, after all, the *Pirān*, the Benefactor?
+
+Thus even every benefit we obtain through the *Tirumālai* is itself subordinate to and for the sake of the Lord's delight.
+
+---
 </details>
 </details>

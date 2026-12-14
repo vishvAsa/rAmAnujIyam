@@ -260,4 +260,9 @@ When asked, “while they don’t realise his presences, why is he toiling for t
 Thus, with the previous pAsuram and this pAsuram, his attractive nature and being the goal is explained; with the next five pAsurams, his being the means will be explained.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என்றுகொல் சேர்வது? அந்தோ! அரன் நான்முகனேத்தும் செய்ய நின் திருப்பாதத்தை யான் நிலநீரெரிகால் விண்ணுயிர் என்றிவை தாம் முதலா முற்றுமாய் நின்ற எந்தாயோ! குன்றெடுத்து ஆநிரை மேய்த்து அவை காத்த எம் கூத்தாவோ! Verse. When, [oh] when, shall I reach [it]? Ah! — your red sacred feet, that Araṉ [Śiva] and the four-faced one [Brahmā] extol — I [reach them when]? O our Father, who stand as [the inner Self of] all — earth, water, fire, wind, sky, [living] souls, and these [as their] very source [and more]! O our [wondrous] Dancer, who, lifting the hill, herded the kine and guarded them! Commentary. (என்றுகொல்) O you who are the [inner] Self (ātma-bhūta) of all things sentient and insentient (cid-acid-ātmaka-samasta-vastu)! O supremely compassionate one, who, without cause (nirhetuka), lifting up Śrī Govardhana, protected the cattle (paśu)! When shall I reach your sacred foot-blossoms (tiru-aṭi malar), [which are] a boundless, unsurpassed enjoyment (spṛhaṇīya-niratiśaya-bhogya) [longed for] even by the Brahmā- and-the-rest (brahmādi) [who are] inclined to lordship (aiśvarya-pravaṇa)? — so he says.
+</details>
 </details>

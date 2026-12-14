@@ -403,4 +403,9 @@ nammAzhwAr, the leader of AzhwArthirunagari which has tall mansions, mercifully 
 ऎत्तैन भवनालतो नुन्न आळ्वार्तिरुनगरिकि प्रभुवैन नम्माळ्वार्लु ऎंतो कृपतो वॆय्यि पाशुरमुलनु पाडारु; मीरु ई संसार दुःखालनु वदिलिंचुकॊनि, अवि तम दग्गरकु कूडा राकुंडा आनंदंगा उंडालनि आशिस्ते, द्रविड भाषलो संगीत रूपमुलो उन्न आ वॆय्यि पाशुरमुललो ई पदिगान्नि कूडा सेविंचंडि. परमानंदमुतो नाट्यमु चेयंडि, अति सुलभुडु सुलुवुगा चेरुकोगल सर्वेश्वरुनि दिव्य पादालनु पूजिंचडानिकि प्रयत्निंचंडि, वाटिनि अनुभविंचंडि. ई पदिगमु द्वारा भगवानुडिनि अनुभविंचिन वारिकि दुःखालु जाड लेकुंडा तॊलगिंचबडतायि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பாடு சாரா வினை பற்றற வேண்டுவீர் ! மாட நீடு குருகூர்ச் சடகோபன் சொல் பாடலான தமிழ் ஆயிரத்துள் இப்பத்தும் பாடியாடிப் பணிமின் அவன் தாள்களே. Verse. O you who would have karma's hold cut off, so that [its] weight comes not [near]! Of the thousand song-wrought Tamil [verses] of Caṭakōpaṉ of Kurukūr of soaring mansions, singing these ten too and dancing, bow to his feet! Commentary. (பாடு சாரா) O you who would gain Emperumāṉ, [becoming] one from whom all obstacles are cast off (nirastasamasta-pratibandhaka), by a means that is [itself] of the form of happiness (sukha-rūpa-upāya)! Sing this Tiruvāymoḻi — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+</details>
 </details>

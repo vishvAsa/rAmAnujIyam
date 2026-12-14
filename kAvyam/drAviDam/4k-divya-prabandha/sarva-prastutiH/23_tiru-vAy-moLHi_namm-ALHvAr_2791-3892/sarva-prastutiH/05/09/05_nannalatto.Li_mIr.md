@@ -264,4 +264,9 @@ See nampiLLai‘s vyAkyAnam.
 - *enRu kol kaNgaL kANbadhuvE* – As a mother would say “Let me suffer anyway, let my child live”, AzhwAr is saying “when will my eyes be relieved of their suffering?”. AzhwAr is the one who had his faculties fully desiring to enjoy emperumAn in thiruvAimozhi 3.8 “*mudhiyAnE*“. Both his senses and himself will long for emperumAn. SrI rAmAyaNam sundhara kANdam 40.3 “*gAthraiS SOkAbhikarSitha: samspruSEyam*” (I should be blessed to touch SrI rAma with my weakened limbs). When children live, those who are dear to them will be relieved \[similarly, if AzhwAr‘s eyes enjoy emperumAn, that will relieve AzhwAr from stress too\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நன்னலத் தோழிமீர்காள்! நல்ல வந்தணர் வேள்விப் புகை, மைந்நலங் கொண்டுயர்விண் மறைக்கும் தண் திருவல்லவாழ், கன்னலங்கட்டி தன்னைக் கனியை யின்னமுதந்தன்னை, என்னலங் கொள் சுடரை என்று கொல் கண்கள் காண்பதுவே? Verse. O friends of fair goodness! [In] cool Tiruvallavāḻ, where the sacrifice-smoke of the good brāhmaṇas, taking on the beauty of dark-blue [cloud], hides the high sky — the [Lord who is] cane-sugar candy, the [ripe] fruit, the sweet nectar, the radiance that took [captive] my goodness [beauty]: when [shall it be] that [my] eyes behold [him]? Commentary. (நன்னலம்) Is it not your [very] nature (svabhāva), [that,] if I long for a thing, [you] accomplish it [for me]? [In] Tiruvallavāḻ — where the homa-smoke rising dark in the sacrifices (yāga) of the brāhmaṇas of no [other] purpose (ananya-prayojana) hides all the expanse of the sky (ākāśāvakāśa) — [the Lord] who is supremely enjoyable (niratiśaya-bhogya), and who possesses the beauty [wherewith he] wrought the seizing of my [very] all (sarva-sva-haraṇa): when [shall it be] that my eyes are granted to behold [him] to the quenching of [their] thirst? — so she says.
+</details>
 </details>

@@ -246,4 +246,9 @@ When asked “To whom, does he show mercy in this manner?” AzhwAr says,
 - *kodiyERku* – For the cruel me. While this town remains reachable even for those who have a little bit of desire, I have committed sin to suffer in not reaching there even after having overwhelming desire.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அறுக்கும் வினையாயின ஆகத்து அவனை நிறுத்தும் மனத்தொன்றிய சிந்தையினார்க்கு வெறித்தண் மலர்ச் சோலைகள் சூழ் திருநாவாய் குறுக்கும் வகையுண்டு கொலோ ? கொடியேற்கே. Verse. For those of one-pointed mind, whose thought sets within [their] body him who cuts off [all] karmas — [there is] Tirunāvāy, girt by cool, fragrant flower-groves. Is there any way (vakai) for me, the cruel-fated one, to draw near [it]? Commentary. (அறுக்கும் வினை) Having thus sent the messenger [in 9.7], and then still not seeing Emperumāṉ come, [the Āḻvār] grew faint (avasanna), and [says:] Is there any means (upāya) for me too to draw near, even once, to Tirunāvāy, which removes the sorrows (duḥkha) of those who long for the sight of the Lord (bhagavad-darśana-apekṣā)? — so he says.
+</details>
 </details>

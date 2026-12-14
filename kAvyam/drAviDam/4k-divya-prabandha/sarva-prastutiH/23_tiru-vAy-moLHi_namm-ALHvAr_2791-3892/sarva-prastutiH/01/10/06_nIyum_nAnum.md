@@ -355,4 +355,22 @@ What is the reason for him descending here?
 As declared \[by vEdha vyAsa bhagavAn\] “…*sathyam sathyam…*” (There is no sAsthram greater than vEdham, there is no God superior to kEsava – this is truth, truth and truth again), this is truth.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+If you and I stand firm in this way, He will let no other affliction come near us henceforth, O heart! I have told you. Being both mother and father, in this world He reaches [us] — the Lord, the sapphire-hued, my Father. (Nīyum nānum) ‘Thus we two have alike been granted to behold our Lord. What now if He should let us go?’ To this: ‘If you and I stand thus, not letting Him go, then He who is mother and father to all souls, Master of all, easy of access to His devotees, and thus [now] united [with us], will never let us go. O heart, trust me!’ he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O heart, if you and I remain disposed toward Him in this manner, He will allow no further affliction to reach us—believe my word. He is our jewel-hued Lord and Father, who comes into this world as our mother and father.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** If one says, “A Lord so accessible will surely not abandon us,” the Āḻvār responds to his heart: “If you and I remain willing in this manner, rather than saying, because of our unworthiness, that we should not unite with Him, then He will never desert us.”
+
+**Vyākhyāna:** “No other affliction ...”: Throughout the future He will remove every obstacle to union with Himself and will continue that union. O heart, trust me in this matter. “Mother and father ...”: He possesses the tenderness of both parents; entering this world through divine incarnations, He reveals the beauty of His form, makes us subject to His will, and takes us into service. The central teaching of this verse is that, for the attainment of the Lord, all that is required on the side of conscious beings is the cessation of opposition (*prātikūlya-nivṛtti*).
+</details>
 </details>

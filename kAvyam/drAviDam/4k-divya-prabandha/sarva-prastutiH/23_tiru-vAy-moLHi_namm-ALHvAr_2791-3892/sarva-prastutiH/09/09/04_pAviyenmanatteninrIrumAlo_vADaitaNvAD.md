@@ -260,4 +260,11 @@ See nampiLLai‘s vyAkyAnam.
 - *yAm udai nenjamum thuNai anRAlO* – When the external factors become harmful, one can sustain if the heart is present, by sharing the grief with the heart; even my heart is not being a companion now.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பாவியேன் மனத்தே நின்றீருமாலோ! வாடை தண்வாடை வெவ்வாடையாலோ! மேவு தண்மதியம் வெம்மதியமாலோ! மென்மலர்ப்பள்ளி வெம்பள்ளியாலோ! தூவியம் புள்ளுடைத் தெய்வ வண்டு துதைந்த எம் பெண்மை யம்பூவிதாலோ!
+
+ஆவியின் பரமல்ல வகைகளாலோ! யாமுடை நெஞ்சமும் துணையன்றாலோ!. Verse. [His eyes, mouth, tresses, shoulders] stand in the heart of me the sinner and cut [me]! The north wind, the cool north wind, is a cruel north wind — alas! The pleasing cool moon is a burning moon — alas! The soft flower-bed is a burning bed — alas! The divine bees, thick amid the fair-plumed birds, have swarmed; this blossom[- arrow] of my womanhood — alas! [All these are] in ways beyond what [my] life can bear — alas! And the heart we have is no companion [either] — alas! Commentary. (பாவியேன்) While the sacred eyes, the sacred coral [mouth], the sacred tresses, and the beauty of the sacred shoulders stand and cut my heart, on top of that these too — the cool north wind and the rest — scorch (dahana) me like the fire of doomsday (kāla-agni). The manner in which [he], mounting the great Garuḍa (periya tiruvaṭi) and coming — as bees enjoy (bhoga) a flower-garland — enjoyed (bhoga) me so that [my] very substance was drawn out (ātta-sāra), stands and torments (bādha) [me]. Not [merely] to the extent of this self [do they afflict me]: thus do these boundless afflictions (aparyanta-bādhaka) torment [me]. All these one might [yet] bear, were there [but] one companion (tuṇai). [But] my heart too has gone, ceasing to be a companion — so she says.
+</details>
 </details>

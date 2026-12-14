@@ -283,4 +283,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thI vinai uLLaththin sArvallavE* – When that happens, cruel sins will not remain in our heart. Will light and darkness reside together? When emperumAn eternally resides in the heart, is there any place for the cruel sins?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அன்றி மற்றொன்றிலம் நின்சரணேயென்று அகலிரும் பொய்கையின் வாய் நின்று தன் நீள்கழலேத்திய ஆனையின் நெஞ்சிடர் தீர்த்த பிரான் சென்றங்கினிதுறைகின்ற செழும் பொழில்சூழ் திருவாறன்விளை ஒன்றி வலஞ்செய்ய ஒன்றுமோ? தீவினையுள்ளத்தின் சார்வல்லவே. Verse. “Save [you], we have naught else — your refuge-[feet] alone [are ours]!” — [so crying,] standing in the wide, great pond (poykai), the elephant (Gajendra) that extolled his long [ankleted] feet — [him,] the Benefactor who cured the elephant's heart-distress (neñcu iṭar): [if] one join [oneself] to Tiruvāṟaṉviḷai, girt with rich groves, where he went and sweetly dwells, and circumambulate [it] — shall [evil karma] hold? Evil karma is not [a thing] that can cleave to [such a one's] heart (uḷḷattiṉ cārvu allavē)! Commentary. (அன்றி மற்றொன்றிலம்) [If it be asked,] “If one take refuge (śaraṇa), will he do [one's] desire (apekṣita)?” — Is not he who abides in Tiruvāṟaṉviḷai the one tender toward the refugee (śaraṇāgata-vatsala), [who,] removing all the calamity (āpat) of Śrī Gajendra-āḻvāṉ — [who,] fallen into supreme calamity (paramāpad-āpanna), had become a refugee (śaraṇāgata) — protected him? He will do our desire. Therefore, so that all your sufferings (samasta-duḥkha) may depart, go to Tiruvāṟaṉviḷai and experience [it]! — so he says.
+</details>
 </details>

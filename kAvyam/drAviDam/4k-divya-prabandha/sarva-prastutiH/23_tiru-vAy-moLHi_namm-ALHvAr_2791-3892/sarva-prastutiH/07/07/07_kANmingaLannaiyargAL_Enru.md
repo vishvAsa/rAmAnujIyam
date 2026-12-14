@@ -262,4 +262,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kodiyEn uyir kOL izhaiththu – kOL manni Avi adum* – It desired to destroy the beauty of my life and finished my soul.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காண்மின்க ளன்னையர்காள்! என்று காட்டும் வகையறியேன் நாள் மன்னு வெண்திங்கள் கொல் நயந்தார்கட்கு நச்சிலைகொல்! சேண்மன்னு நால்தடந்தோள் பெருமான் தன் திருநுதலே கோள்மன்னி யாவியடும் கொடியேனுயிர் கோளிழைத்தே. Verse. “Behold, O mothers!” — I know not the way to show [it]. Is it the white moon that abides [full] on [its] day (nāḷ)? Is it a poison-bow (nacc-ilai) for those who long [for him]? [No —] it is the sacred forehead (tiru-nutal) of the Benefactor of the four broad shoulders, abiding on high (cēṇ): fixing [its] grip (kōḷ), it [ever] slays [my] soul, working destruction (kōḷ) upon the life of me, the cruel one! Commentary. (காண்மின்கள் — நாள்மன்னு) [In the way of a] prima-facie [guess] (pūrva-pakṣa): is it the eighth-day moon (aṣṭamī-candra)? Or [rather], is it [something] that need not be longed for (nacca) by those who longed [for it]? [No —] it is the sacred forehead of the Lord of all (sarveśvara), [he] of the four sacred shoulders that put forth a sprout and have a curve [of grace]: resolved and fixated (abhiniveśa) upon making an end of my life-breath (prāṇa) — [I who] wrought the sin (pāpa) [that brings] this suffering — it harries [me]. “Behold this, O mothers!” — I know not the way to show [it] — so she says.
+</details>
 </details>

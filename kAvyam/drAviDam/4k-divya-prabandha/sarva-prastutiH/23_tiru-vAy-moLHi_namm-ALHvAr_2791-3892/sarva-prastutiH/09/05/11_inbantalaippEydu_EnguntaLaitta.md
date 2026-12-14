@@ -279,4 +279,13 @@ See nampiLLai‘s vyAkyAnam.
 - *mU ulagum urugumE* – No one will be able to sustain. After AzhwAr said “this world should not be destroyed hearing my cry”, the residents of this world ended up breaking down \[seeing his anguish\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இன்பந் தலைப்பெய்து எங்குந் தழைத்த பல்லூழிக்குத் தன் புகழேத்தத் தனக்கருள் செய்த மாயனைத் தென் குருகூர்ச் சடகோபன் சொல்லாயிரத்துள் இவை ஒன்பதோடொன்றுக்கும் மூவுலகும் உருகுமே. Verse. On the wondrous one (Māyaṉ) who granted [the Āḻvār the grace] to extol his glory — [a glory] that, bliss setting in, flourished everywhere for the many aeons — of the thousand words of Caṭakōpaṉ of southern Kurukūr: at these nine-with-one [ten], the three worlds melt. Commentary. (இன்பம்) Then again, in the manner of "after a long while regaining consciousness" (cireṇa saṃjñāṃ pratilabhya),
+
+[the Āḻvār,] himself [restored] to being, graciously speaks on. Those who contemplate (anusandhāna) the anguish (ārti) uttered in this Tiruvāymoḻi — among the thousand words of Caṭakōpaṉ of southern Kurukūr, on the wondrous one (Māyaṉ) who granted [the Āḻvār the grace] to extol, at all times and even in whatever wretched states (durdaśā), his glory that, bringing boundless happiness to those who experience it (anubhavitṛ-niravadhika-sukha-āvaha), fills all the world — what will [not] befall them [in their melting]? — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 9 . 6 திருவாய்மொழி ஒன்பதாம் பத்து Ninth Pattu · Decade 6
+</details>
 </details>

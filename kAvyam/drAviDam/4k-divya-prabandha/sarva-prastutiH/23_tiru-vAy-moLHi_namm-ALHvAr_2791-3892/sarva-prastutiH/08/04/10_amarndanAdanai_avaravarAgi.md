@@ -261,4 +261,11 @@ See nampiLLai‘s vyAkyAnam.
 - *amarndhEnE* – AzhwAr is saying that he has attained. SrI vishNu purANam 2.12.38 “*bhUthAni vishNu:*” (Every creature is vishNu) etc.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அமர்ந்த நாதனை அவரவராகி அவர்க்கருளருளு மம்மானை அமர்ந்த தண்பழனத் திருச்செங்குன்றூரில் திருச்சிற்றாற்றங்கரையானை அமர்ந்த சீர் மூவாயிரவர் வேதியர்கள் தம்பதி அவனிதேவர் வாழ்வு அமர்ந்த மாயோனை முக்கணம்மானை நான்முகனை யமர்ந்தேனே. Verse. The Lord who dwells [there]; the Master who, becoming each and every [being], grants his grace to them; He of the bank of Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr with its settled cool fields; the home-town of the glorious three thousand Vedic [brahmins], the very life of the earth-gods; the dwelling Māyōṉ; the three-eyed Lord; the four-faced [Brahmā] — Him I have settled upon.
+
+Commentary. (அமர்ந்த நாதனை) He whose one nature is union with his dependents (āśrita-saṃśleṣa-eka-svabhāva); my Master (mama nātha); who accomplishes what his dependents desire (āśrita-samīhita-nirvartaka); who has the three-eyed [Śiva] and the four-faced [Brahmā] for his dominion (tri-ṇetra-catur-mukha-vibhūtika); who has the bank of Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr, encircled by lotus-pools (kamala-taṭāka-parivṛta), as his land of enjoyment (bhogya-bhūmi) — the dwelling Māyōṉ, in whom is settled the flourishing life of the hundreds of divine earth-gods (divya-bhū- sura) of the thirty [celestials'] rank, whose lotus-hearts are made radiant by the glory of their love (anurāga-mahima-avadāta-hṛdaya-aravinda) for the pair of lotus-feet of the Supreme Person (parama-puruṣa-caraṇa-aravindayugaḷa), foremost among the knowers of the Vedas (veda-vid-agresara) — Him I have settled upon — so he says.
+</details>
 </details>

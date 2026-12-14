@@ -245,4 +245,11 @@ Subsequently, AzhwAr explains how his life was finished.
 - *dheyva vArikku* – vAri – ocean. The ocean which is the origin for dhEvathAs. The creator of dhEvathAs. One who is the creator of prideful dhEvathAs, finished me who has no pride! He finished AzhwAr by showing his beauty and his presence in this town.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆருயிர் பட்டது ? எனதுயிர் பட்டது பேரிதழ்த் தாமரைக்கண் கனிவாயது ஓர் காரெழில் மேகத் தென்காட்கரை கோவில் கொள் சீரெழில் நால் தடந்தோள் தெய்வவாரிக்கே.
+
+Verse. What did [my] dear life suffer? What my life suffered [it suffered] for the divine flood-[of-beauty] of fair, glorious, four broad shoulders — [the Lord] of the great-petalled lotus eyes and fruit-[red] mouth, of a certain dark, lovely cloud[-hue], who holds [his] temple at southern Kāṭkarai. Commentary. (ஆருயிர்) "Did he do anything special in your regard? Does he not lay low in the same way all who deal with him?" [If it be asked:] Did the dwellers of the sacred Realm ever suffer the ordeal I suffered by him? What lack (kuṟai) had he, that he should do thus? — so he says.
+</details>
 </details>

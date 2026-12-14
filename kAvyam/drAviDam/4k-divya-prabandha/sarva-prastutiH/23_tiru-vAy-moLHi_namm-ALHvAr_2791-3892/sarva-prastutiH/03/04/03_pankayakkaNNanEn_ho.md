@@ -287,4 +287,38 @@ See nampiLLai‘s vyAkyAnam.
 - *sAdhi mANikkaththaiyE* – Instead of a counterfeit gem, it is real gem which was fetched from a mine. Like that real gem, emperumAn too has no defects and has natural beauty.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Shall I call him the lotus-eyed one? Shall I call him the one of coral-red lips? Shall I call him the one with radiant feet? Shall I call him the collyrium-hued one? Shall I call him the one of the red-rayed crown? Shall I call him the one with the sacred mark (Śrīvatsa) on his breast? Shall I call him the one of the conch and discus? — [him who is like] a gem of [finest] kind. Commentary. (Paṅkayak kaṇṇaṉ) [This] tells that he possesses a divine form that is the adversary of all faults (aśeṣa-doṣa-pratyanīka), attuned solely to auspiciousness (kalyāṇaika-tāna), of unsurpassed radiance (niratiśaya-tejomaya), and endowed with divine ornaments and weapons of unsurpassed brilliance (niratiśaya-dīpti-yukta-divyabhūṣaṇāyudha) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பங்கயக்கண்ணனென்கோ? பவளச்செத்வாயனென்கோ?*
+அங்கதிரடியனென்கோ? அஞ்சனவண்ணனென்கோ?*
+செங்கதிர்முடியனென்கோ? திருமறுமார்பனென்கோ?*
+சங்குசக்கரத்தனென்கோ? சாதிமாணிக்கத்தையே.
+
+**IAST-style transliteration**
+
+paṅkayakkaṇṇaṉeṉkō? pavaḷaccetvāyaṉeṉkō?*
+aṅkatiraṭiyaṉeṉkō? añcaṉavaṇṇaṉeṉkō?*
+ceṅkatirmuṭiyaṉeṉkō? tirumaṟumārpaṉeṉkō?*
+caṅkucakkarattaṉeṉkō? cātimāṇikkattaiyē.
+
+**English translation of the pāsuram**
+
+Shall I call that flawless sapphire the lotus-eyed One, the Lord whose red mouth is like coral, whose feet shine like the sun, whose color is like collyrium, whose crown sends forth red rays, whose breast bears the auspicious mark, and who holds the conch and discus?
+
+**English translation of the commentary — Avatārikā**
+
+To show that the Lord’s possession of this dominion is as fitting an excellence as his supramundane divine body, adorned with divine ornaments and the rest, the Āḻvār speaks of the beauty of his body in the middle of his description of his dominion. The same is the purpose wherever other verses speak of his distinctive personal nature. “Katir” means radiance.
+
+**English translation of the commentary — Vyākhyāna**
+
+“A perfect sapphire”: the expression indicates someone who is completely free from blemish and possessed of beauty innate to himself.
+</details>
 </details>

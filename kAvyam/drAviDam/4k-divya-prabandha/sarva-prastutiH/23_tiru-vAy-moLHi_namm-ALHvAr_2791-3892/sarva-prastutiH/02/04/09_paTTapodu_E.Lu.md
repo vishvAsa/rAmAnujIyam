@@ -315,4 +315,22 @@ Hearing this emperumAn became too joyful and raised his sudharSana chakra thinki
 - *ivvEzhaikkE* – What are you thinking about this girl who is completely desirous to attain you?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பட்ட போதெழு போதறியாள், விரை மட்டலர் தண்துழாய் என்னும், சுடர் வட்டவாய் நுதி நேமியீர், நும திட்ட மென்கொ லிவ்வேழைக்கே. Verse. She knows not the time the sun sets nor the time it rises; she cries, “O the cool tuḷasī fragrant with opening honey!” O you who hold the discus with its bright round rim and sharp edge — what is your resolve for this hapless girl? Commentary. (பட்ட போது) You who hold the discus for the protection of those who resort to you (āśrita-rakṣaṇa) — what have you resolved to do concerning this girl, who, through the intense yearning (abhiniveśa) to be united with you, has no capacity (kṣama) to attend to anything else? — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+She does not know when the sun sets or when it rises. She keeps murmuring, “The cool, honey-laden fragrant tulasī!” O bearer of the radiant discus, round and sharp-edged—what do You intend for this helpless girl?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The mother asks what the Lord intends to do for the weak and innocent girl who suffers continuously through separation from Him.
+
+**Vyākhyāna:** “Not knowing when the sun sets or rises”: She cannot distinguish its appearance from its disappearance. The divine tulasī, rich with honey and the perfume produced through contact with His sacred body, she deliriously asks to have. “O wielder of the bright, circular, keen-edged discus!” Surely You bear that brilliantly luminous and sharp discus for the very purpose of removing the obstacles that beset Your dependants. Why not use it for this girl?
+</details>
 </details>

@@ -287,4 +287,9 @@ See nampiLLai‘s vyAkyAnam.
 - *onRum ninaiththilaLE* – Should she not consider me as one amongst those who receive her there, or those who accompany her? The mother remains “Her thoughts about me are what I need”. The care of those who are close to emperumAn is that which is desirable/necessary.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காரியம் நல்லனகள் அவை காணில் என் கண்ணனுக்கென்று, ஈரியா யிருப்பாள் இதெல்லாங் கிடக்க இனிப்போய் சேரி பல்பழி தூய் இரைப்பத் திருக்கோளூர்க்கே நேரிழை நடந்தாள் எம்மை யொன்றும் நினைத்திலளே. Verse. “[If] one beholds good, [worthy] things and deeds, they [all belong] to my Kaṇṇaṉ” — [so] saying, she who [ever] stayed tender-hearted (īri) — letting all this be, having gone, now, so that the [whole] quarter scatters much blame [and] clamours, to Tirukkōḷūr, [my girl] of fitting jewels has walked; she did not think [even] a whit of us! Commentary. (காரியம்) This girl, who, if she beheld the most charming (atimanohara) objects of enjoyment (bhogya-vastu), would say, “all these [are] for my Kaṇṇaṉ” — not reckoning as [even] a straw (tṛṇa) the objects of enjoyment we brought for her sake, nor us, [but] casting [them] off, has gone to Tirukkōḷūr, so that the whole world, [saying] “she has gone alone!”, speaks blame [and] clamours — so she says.
+</details>
 </details>

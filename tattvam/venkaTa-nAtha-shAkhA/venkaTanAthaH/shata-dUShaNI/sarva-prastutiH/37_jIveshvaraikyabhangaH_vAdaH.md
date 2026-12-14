@@ -327,3 +327,101 @@ title = "37 जीवेश्वरैक्यभङ्गः वादः"
 इति वत्सकुलजलधिनृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणीटीकायां सप्तत्रिंशोवादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 37 — Refutation of Absolute Identity Between the Individual Soul and the Lord (*Jīveśvaraikyabhaṅgaḥ*)**
+
+**Expanded translation from the Sanskrit**
+
+> आत्मतत्त्वविदां पुंसां यद्दास्यं लास्यकारणम् ।
+> तद्वन्दे परमानन्दमिन्दिरामन्दिरं महः ॥
+
+I bow to that supreme blissful radiance, the abode of Lakṣmī, service to whom is a cause of rejoicing for those who know the truth of the self.
+
+**Can the finite self be God?** Those carried away by an obstinate illusion about the self, disregarding the opposition of perception and other valid means of knowledge, suppose that their own individual self is the Supreme Lord. The earlier establishment of genuine differences and of the plurality of selves has already answered much of this error. We examine its special form. Is the individual self's being Īśvara established by perception, reasoning, or scripture? No other accepted proof is at hand.
+
+It is not established by perception, for each person apprehends himself as one who lacks lordly control. The opponent asks how someone who has not seen God can know that he differs from God; the reply is that those who know the Lord from scripture know the differences, and even others directly encounter frustration of wishes, suffering, and an inability to accomplish many desired actions. People say “I cannot do this,” and they are quite right. If the opponent declares that one may still be “lord” over a particular action, we accept that limited mastery. The word “lord” admits degrees in ordinary use; such finite mastery does not exhaust the highest divine sovereignty revealed by scripture. Conversely, the lack of direct perception of omnipotence is not proof that there is no omnipotent Lord; scripture can disclose what cannot be apprehended by the ordinary senses. The appropriate conclusion is “I am not that Lord,” not “there is no Lord.”
+
+Every ordinary person is dependent upon actions and their fruits, frustrated in many endeavours and afflicted by bodily, environmental and other pains, and seeks some means for removing suffering. These conditions establish one's own absence of supreme lordship directly and the same absence in other similarly conditioned persons by inference. Thus reasoning cannot establish identity with the Lord. A proposed inference “the conscious individual is Īśvara” confronts an obvious opposing case: the unequal qualities of finite jīva and boundless Lord. To dismiss those unequal attributes as superimpositions would also allow opposed imagined properties—rope-snake and rope-ground, light and darkness—to be declared really identical without any discriminating criterion. In a corrected illusion only the substratum remains; the several imaginary appearances do not become genuinely identical with one another. Nor can one treat the double moon of defective sight as a self-superimposition without distinguishing its visual cause and the spatial appearance in which the second moon is shown.
+
+**The third proposed proof: revelation.** Scripture explicitly and repeatedly teaches the distinction between soul and Lord, their different attributes, and relations that imply difference. Examples include:
+
+> द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते ।
+> तयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्योऽभिचाकशीति ॥
+
+“Two birds, united companions, cling to the same tree; of them one eats the sweet fruit and the other, not eating, looks on.”
+
+> उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः
+
+“But the Supreme Person is another; He is called the Supreme Self.”
+
+The texts speak of the Lord as the one who controls the organs and their rulers, the omniscient cause, the Supreme Lord of lords; of individual selves as naturally servants of the Supreme Self; and of the self being the **body of the indwelling Lord**:
+
+> य आत्मनि तिष्ठन् ... यस्यात्मा शरीरम्
+
+“He who stands within the self ... whose body the self is.” The distinct relations of inner ruler and indwelt, owner and owned, master and servant, cannot be turned into numerical identity without destroying what the texts express. Even liberation preserves the relation. The liberated one is described as enjoying all desires **together with the wise Brahman** and as attaining **supreme likeness**, not as having been the independent sovereign all along. Elsewhere revelation declares that finite selves are different from the transcendent Lord.
+
+Where scripture employs co-reference and unity-language for the individual and the Lord, that language can be understood in view of the relation of **body and indwelling self** or **dependent manifestation and its possessor**. In some contexts identity-language is also figurative, as when a person identified with his kingdom is said to become that kingdom. The completed Vedāntic understanding of word-signification supports a unity of a **qualified whole** without eliminating the real difference of its constituents. To take every co-referential expression as literal identity would make the Lord indistinguishable from unconscious things as well, since the same scripture identifies all the world with Him.
+
+**Statements used in meditation do not make the meditator God.** The opponents cite meditations in which the worshipper imagines himself as the deity. But a meditation in which one is told to apprehend an entity *as* Garuḍa presupposes the difference between Garuḍa and the meditator. An *ahaṃgrahopāsanā*—worship by identifying oneself with the object of contemplation—need not establish that the finite ego possesses divine omnipotence by nature. Statements of Vāmadeva's identity and other expressions may point to the Lord indwelling and qualifying the worshipper. Recognizing one's dependence and worshipping the actual Lord frees one from bondage, while the pride “I am the almighty Lord Himself” reverses the intended discipline.
+
+Nor do examples of river and ocean, space in a pot and space outside it, or apparent identity in liberation overturn texts on the continued existence of the individual. They may describe the removal of karmic differences of names and bodily forms, or the soul's likeness to the Supreme. The *Brahmasūtra* principle indicated by “because of His abiding in them” supports comprehension of unity through the Lord's indwelling rather than numerical identity. The *Mokṣadharma* similarly states that the other, higher reality remains distinct while wise persons call the whole “one” because of indwelling.
+
+**A longer objection concerning liberation.** The opponent presses a particular difficulty. Even if all beings are related to Brahman as His modes, the statement
+
+> ब्रह्म वेद ब्रह्मैव भवति
+
+“One who knows Brahman becomes Brahman,” describes something **newly attained**. The dependence of a soul as Brahman's mode has always existed, and so cannot by itself be the result attained at liberation. If the newly attained state is merely *manifestation* of an already existing relation, that manifestation is not explicitly named. Moreover, if the soul still belongs to the Lord and depends on Him, it cannot be completely happy; dependence is painful and independence delightful. Texts say “all that is subject to another is suffering; all that is within one's own control is happiness.” Liberation is also called sovereign freedom:
+
+> स स्वराड् भवति
+
+“He becomes self-ruling,” and the sūtra says:
+
+> अत एव चानन्याधिपतिः
+
+“For this very reason he has no other overlord.” The liberated soul is said to accomplish desires through will alone, move freely in worlds, assume desired forms, and have true resolves; its deceased ancestors arise at its wish. Thus, argues the opponent, a liberated self must be independent of the Lord. If it lacks cosmic creation but simply does not wish to perform it, that is not dependence; if another prevents it, liberated freedom has been denied. If the liberation of an individual includes direct likeness to God in happiness, equality in sovereignty too is supposed to follow.
+
+**Reply: appropriate interpretation of “becomes Brahman.”** We do not demand that every occurrence of co-reference express precisely the same subsidiary relation regardless of context. Where jīva or matter is said to be Brahman in virtue of divine indwelling, **mode and possessor** is the appropriate relation. Where “becomes Brahman” denotes a future result, scripture on *supreme likeness* indicates an additional attainment. One may call a worshipper “Viṣṇu Himself” through the dignity of a ritual observance without claiming literal identity of the worshipper and Viṣṇu. Similarly, the seeker attains likeness in freedom from karma, knowledge, bliss and other respects; the Lord's unshared function as the source, governor and cosmic creator is not thereby conferred. Some older authorities even interpret the force of the particle “indeed” in such figurative identifications as marking comparison.
+
+Alternatively, one can retain the relation of possession and dependence while taking the **manifestation** of its previously obstructed glory as the newly attained condition. The opponent also accepts that Brahman's supposed identity has always existed while taking later sublation of an imagined distinction as something newly realized. He cannot forbid us a distinction between what has always existed and its newly manifest condition while relying on a parallel move in his own system.
+
+**Does dependence necessarily cause misery?** If dependence itself caused misery, one could infer that the liberated self, being dependent, would again suffer; or that God, remaining the ruler of the liberated, could cause suffering there. But this is contradicted by hundreds of scriptural statements that the liberated self is permanently untouched by sorrow and attains unsurpassed bliss. What causes the pain of bondage is the **specific dependence imposed through karma and its afflictive conditions**. Mere relationship to another, even one of willing service, is not invariably painful. In ordinary life, children, spouses and loyal servants sometimes take delight in association and service, and can regard removal from that service as unwelcome. These worldly analogies are not themselves the measure of divine bliss, but they defeat the alleged universal rule that every dependence is painful. Independence can be painful too when used for self-injury or futile undertakings. A monkey that independently pulls out a restraining peg illustrates that unrestricted action does not guarantee happiness.
+
+The value of freedom or service depends on their concrete nature, the character of the person or Lord concerned, and whether they lead to what is desirable. To confuse undesired service to unworthy masters with the eternal willing service of Bhagavān is an error. The scriptural injunction to avoid servility in a degrading sense concerns unworthy service, not service to the Lord. In the words of the source:
+
+> अयोग्यपारतन्त्र्यं हि दुःखायेति निषिध्यते ।
+> भगवद्दास्यमेवाहुर्लास्यहेतुं मनीषिणः ॥
+
+“Dependence upon an unworthy one is forbidden because it causes misery. The wise call service to the Lord itself a cause of dancing with joy.”
+
+The source also contrasts the demonic boast “I am the lord, I am the enjoyer, I am accomplished and powerful and happy” with the remembered devotion of sages who call themselves servants of Hari or Rāma. The inferential claim that dependence entails suffering is unsupported; where suffering is observed, karma, harmful intentions, a defective master, or related conditions must be considered. Liberation removes the afflictive adjuncts, not the soul's essential relationship to God.
+
+**“Self-ruling” and “without another overlord.”** These expressions deny the power of **karma and worldly rulers** to constrain the liberated person. They do not deny the eternally constitutive relation to the Supreme. The exact formulation of the sūtra is “without *another* overlord,” not “without any Lord whatsoever.” The liberated person's wish is realized without ordinary instruments; this does not imply that the divine will ceases to sustain its realization. The affirmation “from his resolve alone” distinguishes it from ordinary processes such as physical labour, not from the presence of God's sovereign agency. References to assuming many forms concern the ability to enjoy the Lord through appropriate manifestations, not possession of the Lord's universal power of creation.
+
+Nor is a general statement about desires proof that a liberated person possesses an **actual desire to create the cosmos**. There is no source attributing to him every possible object of willing. Had such a desire arisen and been frustrated, liberation would indeed be miserable; the more appropriate understanding is that liberated persons desire their suitable blissful experiences and possess the power granted for them. The Lord alone is explicitly described as willing “May I become many” in relation to cosmic creation. God's influence on the liberated is not the product of their bondage-producing karma: the latter ends; the former follows from their intrinsic nature as His dependents.
+
+Finally, neither the presence of a distinct divine governor nor the individual character of the liberated can be removed by inferences based solely on the word “conscious.” The counter-inference “The liberated self depends on Īśvara because it is not Īśvara, like an acknowledged bound individual” can be made. Its subject is not disqualified merely by the fact that liberation has occurred, for what has changed is karma and its restraints rather than the self's creaturehood. The enduring distinction is supported by texts declaring God's universal rule. The supposed erasure of all difference even at cosmic dissolution would abolish the real powers needed for creation to recur; poetic descriptions of God sleeping at dissolution merely speak of withdrawal from manifest activity and do not impute ignorance. Apparent ignorance enacted by God in incarnations is a dramatic manifestation, not real loss of His omniscience.
+
+A Mahābhārata passage describes Keśava as Lord of death, time, and all movable and immovable things, who can nevertheless perform acts as though He were a weak servant in order to veil His majesty. Those who truly seek refuge in Him are not deluded thereby. The final distinction of Lord and individual is therefore not erased by any genuine knowledge of liberation.
+
+> स्वदुःखं यदि जानाति नारभेत परः पुमान् ।
+> यदि नैव विजानाति नारभेत पुनः पुमान् ॥
+
+“If the Supreme Person knew the suffering as His own, He would not undertake its cause; and if He did not know it, He again could not undertake it [as the omniscient ruler].” The *Śrībhāṣya* develops this objection in its treatment of the nature of difference-producing knowledge.
+
+> इति शतदूषण्यां जीवेश्वरैक्यभङ्गः सप्तत्रिंशो वादः ॥३७॥
+
+Thus ends the thirty-seventh debate refuting the identity of the individual soul and Īśvara.
+
+**Explanation in simpler terms**
+
+The central question is not whether God is intimately present within the self—Deśika fully affirms that—but whether an individual who depends on karma and has limited knowledge is **numerically identical** with the unlimited Lord. The most extended part of this debate asks whether the liberated self remains God's servant or becomes a second independent God. Deśika insists that service to a perfect and beloved Lord is not the same sort of unwanted dependence as suffering under karma or an abusive worldly ruler. God's universal sovereignty and the liberated soul's freedom from misery can therefore coexist.
+
+---
+
+---
+</details>
+
+</details>

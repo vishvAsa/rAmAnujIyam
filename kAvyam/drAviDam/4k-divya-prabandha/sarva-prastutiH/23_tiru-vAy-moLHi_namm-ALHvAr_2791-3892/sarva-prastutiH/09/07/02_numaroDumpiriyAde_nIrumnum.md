@@ -242,4 +242,11 @@ Leaving such sorrow at that, again, due to her sorrow, she starts telling them (
 - *thamarOdu angu uRaivArkku* – Ask him “Would we not be acceptable for emperumAn who is residing there with his devotees?” Ask him “Would those who remain as said in thiruvAimozhi 2.3.10 ‘*adiyAr kuzhAngaL udan kUduvadhu enRukolO*‘ (when will I unite with the groups of devotees in paramapadham?) be not acceptable for this beautiful presence of emperumAn along with his devotees?”
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நுமரோடும் பிரியாதே நீரும் நுஞ்சேவலுமாய் அமர்காதற் குருகினங்காள்! அணி மூழிக்களத்துறையும்
+
+எமராலும் பழிப்புண்டு இங்கு என் தம்மாலிழிப்புண்டு தமரோடங்குறைவார்க்குத் தக்கிலமே? கேளீரே! Verse. O flocks of storks of settled love, [dwelling] with your kin, unparted, you and your mates! Am I not fit [even] to be [numbered] among the kin [that dwell] there with him who dwells at lovely Mūḻikkaḷam with his own folk — [I] who here am blamed by my kin and looked down upon by his own [messengers]? Hear [me]! Commentary. (நுமரோடும்) "Hear the message I would send him!" — [so] she summons the storks; and in the midst, out of her own pain, saying to herself, "What [use] is this dwelling here, disregarded (upekṣita) even by him and reviled (garhita) by my kinsfolk (bandhu)! Better to die (muṭikai) in this state [than endure it]" — she grieves; and then, unable still to give him up, she asks, "Am I to be lost (anarha), unfit [even] to behold the [happy] dwelling in which he abides with his retinue (parijana)? — Hear [me]!" — and so she tells them the message she had set out to send — so she says.
+</details>
 </details>

@@ -254,4 +254,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thirumEni adigaLaiyE* – Without having to explain anything else, just on seeing his divine form, he will make one think “he is the lord for everything”. Alternative explanation \[bhattar‘s view\] – having such divine form, and yet keeping such form for his own enjoyment.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திருந்தக் கண்டு எனக்கொன்றுரையாய் ஒண்சிறுபூவாய்! செருந்தி ஞாழல் மகிழ் புன்னை சூழ் தண் திருவண்வண்டூர் பெருந்தண் தாமரைக்கண் பெருநீண்முடி நாற்றடந்தோள் கருந்திண்மாமுகில் போல் திருமேனி யடிகளையே. Verse. Beholding well, tell me [back] one [word], O bright little mynah (pūvāy)! [In] cool Tiruvaṇvaṇṭūr, girt with cerunti, ñāḻal, magiḻ, [and] puṉṉai [trees] — [behold] the Lord (aṭikaḷ), of the great, cool lotus-eyes, the great long crown, the four broad shoulders, [and] the sacred body like a dark, dense, great cloud. Commentary. (திருந்த) She tells the manner in which the beauty (aḻaku) born of union with herself (sva-saṃśleṣa-janita) [yet abides in him] — so she says.
+</details>
 </details>

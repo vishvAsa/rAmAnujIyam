@@ -335,4 +335,22 @@ not only that;
 - *adiyEn aRiyEnE* – you who bestowed such favours may know what was done by you; I can only experience the bliss and be submerged into it instead of counting those favours.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஒத்தார் மிக்காரை இலையாய மாமாயா, ஒத்தாயெப் பொருட்கு முயிராய், என்னைப் பெற்ற அத்தாயாய்த் தந்தையா யறியாதன வறிவித்த, அத்தா, நீ செய்தன அடியேனறியேனே. Verse. O great wondrous one who has none equal or superior! O you who, being [impartial] to all, became the very life of every thing! O father who, being the mother that bore me and being the father, made known to me things unknown! O my Lord — I, your servant, cannot know [the full extent of] the things you have done. Commentary. (ஒத்தார்) Having thus extolled his heart, he now experiences and recounts to the Lord himself the abundance the Lord has bestowed. Being one who has cast off all equals and superiors (nirasta-samābhyadhika), being wondrous (āścaryabhūta), and yet coming to be born of the same kind (sajātīya) as all who resort to him, and being utterly accessible (atyanta-sulabha) to them — to me you did even more than that: you did the good a person does for his own self, the good a mother does for her child, the good a father does for his child, and the good a teacher (ācārya) does for his disciple. Even now, of the things you have graciously done for me, your servant, I can see no end — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O great Wonder, who has neither equal nor superior! You become like all things, their life. You have become my own mother who bore me, my father, teaching me what I did not know. O Father, I Your servant cannot comprehend all that You have done!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** You, who need nothing from another, nevertheless became one who seeks something from me. You made even my heart favourable to me, and I cannot finish counting the successive benefits You bestowed.
+
+**Vyākhyāna:** “Without equal or superior”: O astonishing Being, utterly destitute of anyone equal or greater than Yourself! For the sake of becoming readily accessible to those who approach You, You become of their own kind, assuming the condition of gods, human beings and others. “Becoming life, mother and father”: You do for me the good that a person does for himself, the good a mother who has given birth does for her child, the good a father does, and the good a teacher (*ācārya*) does in imparting unknown knowledge. By these means You won me into service. O my Master, the whole sequence of Your kindnesses is beyond my reckoning.
+</details>
 </details>

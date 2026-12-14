@@ -486,4 +486,26 @@ ninainthu – mAnasa (by mind); nainthu – kAyika (by actions); enban – vAchi
 - AzhwAr is feeling sorry for saying “*ayarvaRum amarargaL adhipadhi*” (which matches “*vaLavEzhulagin mudhalAya vAnOr iRaiyai*“), “*eththiRam“* (which relates to “*kaLavEzh veNNey thoduvuNda kaLvA*“) and sending messenger assuming the form of his consort in thiruvAimozhi 1.4 (which relates to “*iLavEREzhum thazhuviya enthAy*“).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The First of the seven bounteous worlds, the Lord of the celestials —
+
+Him I, of cruel karma, call with my own mouth: ‘O thief who scooped up and ate the churned butter in stealth!’ And again, thinking of Him and melting, I call Him: ‘O my Father, who, for Piṉṉai of the jasmine-bud smile, became chief of the mighty cowherds and embraced the seven fierce young bulls!’ ‘This our Lord, the cause of all the worlds and sovereign of the immortals that know no weariness — I, utterly base, call with my own mouth “O thief who scooped up and ate the churned butter in stealth!” And again I say: “O my Father, who — to unite with Nappiṉṉai Pirāṭṭī, endowed with matchless beauty and every quality — came and were born as chief of the mighty cowherds, in a clan befitting her own, and embraced the seven fierce young bulls!” And in saying it, I say it dwelling on His qualities in my heart. What an utterly base one am I! What a doer of the unfitting!’ — thus he reproaches himself. And he grieves: ‘That His very qualities make me speak thus is the sin (pāpa) that is my own matchless love for Him.’ Why does he call love toward the Supreme Person — which is the highest of human ends — a ‘sin’? Because what produces suffering is sin; because disgrace coming to our Lord is a suffering to him; because he holds that his speaking of Him with his own [base] mouth is a disgrace to Him; and because it is his love that produces this speech, which is thus a suffering to him for being a disgrace to Him — for
+
+all these reasons he calls the very love he bears toward Him a ‘sin.’ TRANSLATOR’S NOTE The decad’s startling premise: the Āzhwār recoils from the very intimacy he had won, convinced that his lowliness soils the Lord. He even calls his supreme love a ‘sin’ — not because love is wrong, but because (by his reasoning) it makes him presume to speak of the Spotless One and so, he fears, disgrace Him. This is garhā, ritualised self-reproach, and it sets up the whole movement of the decad, which the Lord will answer with sīla — the divine willingness to stoop.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I, weighed down with dreadful deeds, call the Lord of the immortals, the source of the seven flourishing worlds, “Thief who stole and ate the butter!” And again, remembering the chief of the cowherds who embraced and subdued seven young bulls for Nappiṉṉai of jasmine-bud smile, I languish and cry, “My Father!”
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the first verse the Āḻvār grieves: “I, who am exceedingly lowly, have polluted the supremely exalted Lord with my mind, speech, and body.”
+
+**Vyākhyāna:** “The Lord of the immortals, source of the seven worlds”: The Master of the tireless immortals, who are singularly qualified to enjoy God and who stand at the origin of all seven worlds. Alternatively, “the seven flourishing worlds” themselves are intended. Even before completing the sentence begun here, he recognizes his folly and says, “I of dreadful karma.” Because it would cause an undesirable union with the Lord, he calls even his devotion a “terrible deed.” “Thief who stole butter”: He repeats Yaśodā's own words when she caught Kṛṣṇa stealing butter, a theft renowned throughout the world. “Again ...”: Reflecting that the Lord, born as the chief of the powerful cowherds, subdued seven bulls to gain union with Nappiṉṉai, whose smile resembles jasmine buds, he becomes weak. Unable to contain the feeling, he calls out, “My Father, who captured me as His servant by this deed of embracing the seven young bulls!”
+</details>
 </details>

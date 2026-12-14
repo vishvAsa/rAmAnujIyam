@@ -307,4 +307,32 @@ What is the cause for his such attachment towards us?
 - *ini yAvar nigar agal vAnaththE* – Are those who stay firm in paramapadham and sing as in thaiththirIya upanishath “*aham annam aham annam aham annam*” (I am the food to be enjoyed by bhagavAn \[repeated thrice\]), a match for me? Even if everyone from the vast spiritual realm were compared with me, are they a match for me? Since paramapadham (spiritual realm) is known as “*theLi visumbu*” (the spiritual realm where every one is perfectly wise), it will naturally make them recite \[perfectly\]; but since this samsAram (material realm) is known as “*iruL tharumA gyAlam*” (the world which gives ignorance), this will deviate everyone from such recitals \[as I stay in this material realm and recite firmly, I am greater than them\]. AzhwAr already said in thiruviruththam 79 “*sIdhanaiyE thozhuvAr viNNuLArilum sIriyarE*” (those who worship cool natured emperumAn only \[in this realm\], are better than the residents of paramapadham).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நமக்கும் பூவின் மிசை நங்கைக்கும் இன்பனை, ஞாலத்தார் தமக்கும் வானத்தவர்க்கும் பெருமானை, தண்டாமரை சுமக்கும் பாதப் பெருமானைச் சொன்மாலைகள், சொல்லுமா றமைக்க வல்லேற் கினி யாவர் நிகரகல் வானத்தே? Verse. He who is bliss both to us and to the Lady upon the [lotus-]flower (Śrī); the Lord both to the people of the earth and to the dwellers of heaven; the Lord whose feet the cool lotus [itself] bears [as their seat] — for me, who am able to fashion garlands of words in such wise as to utter [them], who now is [my] equal in the wide heaven? Commentary. (நமக்கும்) When the Lord — who, [now that] both we, who this day have resorted to his holy feet, and Periya Pirāṭṭi [are before him], is [yet] more enamoured (vyāmugdha) of us than of Periya Pirāṭṭi; who is hard [to attain] alike, without the least difference, for both the gods and the men who have not resorted to him (anāśrita); and whose pair of feet are of a tenderness surpassing the half-opened red lotus (vidaḷadaruṇāravindādhika-saukumārya-caraṇa-yugaḷa)  —  graciously  said,  “Come,  say something [of me],” then for me, who am able to fashion garlands of words such that they may be [worthily] uttered, is there henceforth any equal in the Sacred Land? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நமக்கும்பூவின்மிசைநங்கைக்கும்இன்பனை ஞாலத்தார்
+தமக்கும்வானத்தவர்க்கும்பெருமானைத் தண்தாமரை
+சுமக்கும்பாதப்பெருமானைச்சொல்மாலைகள் சொல்லுமாறு
+அமைக்கவல்லேற்கு இனியாவர்நிகர்அகல்வானத்தே.
+
+**IAST transliteration**
+
+namakkumpūviṉmicainaṅkaikkumiṉpaṉai ñālattār
+tamakkumvāṉattavarkkumperumāṉait taṇtāmarai
+cumakkumpātapperumāṉaiccolmālaikaḷ collumāṟu
+amaikkavallēṟku iṉiyāvarnikarakalvāṉattē.
+
+**Verse translation:** He is delight to us and to the lotus-dwelling Lady, Master of those on earth and in heaven, Lord of feet that can rest only upon a cool lotus. To me, who can arrange and utter garlands of words in his praise, who can now be an equal even in the vast heaven?
+
+**Commentary — introductory note:** Reflecting upon the exceptional intimacy the Lord has shown him, he rejoices that, being able to sing this sovereign Lord, he has no equal even in the eternal realm.
+
+**Commentary — detailed explanation:** He is even more tenderly affectionate toward us who have sought his feet than toward the great Lady herself. His exceptional love is grounded in the naturally existing relationship of dependent and master (*śeṣa-śeṣi-bhāva*) between him and those on earth and in heaven. His feet are so soft that they can be supported only by the cool lotus upon which they rest. My wreaths of words are as desirable to him as that lotus seat. “I can arrange my words”: although remembrance of his qualities would ordinarily overwhelm me, I have the power to steady my heart sufficiently to begin a poem. Alternatively, the phrase means that I am able to sing the poem on the very instant it is called for.
+</details>
 </details>

@@ -312,4 +312,22 @@ What should I do? (asks emperumAn)
 - *thavaLa vaNNar thagavugaLE* – embAr explains it as parAnkuSa nAyaki saying “You who are pure! Where did your compassion etc go?” bhattar explains it as parAnkuSa nAyaki saying (censuring emperumAn on his lack of compassion) “A few persons like you will be sufficient for weak women to perish”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இவளிராப் பகல் வாய்வெரீஇ, தன குவளையொண் கண்ணநீர் கொண்டாள், வண்டு திவளும் தண்ணந் துழாய் கொடீர், என தவள வண்ணர் தகவுகளே. Verse. Night and day she raves aloud; her lovely lily-eyes have brimmed with tears. You give not the cool, beautiful tuḷasī where the bees shimmer. O you of the fair-white hue — is this what your graciousness comes to? Commentary. (இவள்) Crying “O you who crushed Laṅkā!” and “O you who raised the victorious bird!”, night and day she raves aloud, and her lovely lily-eyes have brimmed with tears. Though she has come to such a pitiable state (dayanīya-daśā), you do not give the cool, beautiful tuḷasī where the bees shimmer. O you, the supremely compassionate (parama-kāruṇika) — is this what your compassion (kāruṇya) amounts to? — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+By night and day she cries in delirium; her luminous eyes, like dark water-lilies, fill with tears. You do not give her the cool tulasī upon which bees swarm. Are these the compassionate ways of You, the One of radiant hue?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The mother reproaches Him: “You do not have mercy on her in her dreadful condition. Is this the manner of Your compassion?”
+
+**Vyākhyāna:** “Delirious by night and day”: In her extreme desolation she speaks without composure throughout day and night. “Her lily-like eyes filled with tears”: Her beautiful eyes, which are not fit to experience sorrow, have become filled with tears born of grief. “The tulasī visited by bees”: You do not console her by giving the divine tulasī that she delights in beyond all comparison. Truly we have seen in Your treatment of her what it means for You to be incapable of enduring another's suffering (*para-duḥkhāsahatva*)! “*Tivaḷum*” means settling or alighting—the bees come down upon the garland.
+</details>
 </details>

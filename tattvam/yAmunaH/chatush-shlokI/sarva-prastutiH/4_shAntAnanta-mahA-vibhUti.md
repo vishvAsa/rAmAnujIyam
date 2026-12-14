@@ -1401,4 +1401,450 @@ www.srihayagrivan.org
 
 www.srihayagrivan.org
 </details>
+
+<details><summary>पेरियवाच्चान् पिळ्ळै (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Śloka**
+
+That essential nature of Hari which is peaceful, infinite, possessed of vast manifestations, supreme, and denoted by the word Brahman - and, even more dear to Him than that, His embodied, visible, Brahman-natured and exceedingly wondrous divine form - and all the other forms in which He freely delights according to His pleasure: the authorities declare that every one of them is closely embraced by your own corresponding and uniquely appropriate splendours of form.
+
+**Padavurai - Word-by-word Explanation**
+
+**śānta** - free from the six waves or afflictions; **ananta** - of the nature of limitless bliss; **mahāvibhūti** - possessed of vast manifestations and sovereignty; **paramam** - having nothing superior to it; **brahma** - called *Brahman* because it is great (*bṛhat*) and makes others great (*bṛṃhayati*); **hareḥ yat rūpam** - that essential nature (*svarūpa*) of Hari; **tataḥ api** - even more than that; **tat-priyataram** - exceedingly dear to Bhagavān; **mūrtam** - visible and possessed of determinate divine form; **brahma** - still denoted by the word *Brahman*; **atyadbhutam** - supremely wondrous; **rūpaṃ yat** - that divine form which exists; **yathāsukhaṃ viharataḥ** - for Emperumān who sports freely according to His will; **anyāni rūpāṇi yāni** - whatever other forms there are; **tāni sarvāṇi** - all those forms; **te** - by you; **svaiḥ anurūpa-rūpa-vibhavaiḥ** - by your own unique divine forms, each perfectly corresponding to His; **gāḍhopagūḍhāni āhuḥ** - the authorities say they are tightly and intimately embraced.
+
+**English Translation of the Commentary**
+
+**“śāntānanta-mahāvibhūti paramaṃ yad brahma rūpaṃ hareḥ”** - What does **śānti**, “peace,” mean here? Scripture describes the self as **54. “aśanāyā-pipāse ca śoka-mohau jarā-mṛtī; ṣaḍ-ūrmibhir viśuddhā ...”** - free from the six “waves”: hunger, thirst, sorrow, delusion, old age, and death. Thus the word indicates absence of the six afflicting waves (*ṣaḍūrmi*). It may also be understood, following Parāśara, as absence of the six modifications of conditioned existence. He says **55. “apakṣaya-vināśābhyāṃ pariṇāma-janmabhiḥ; varjitaḥ śakyate vaktuṃ yaḥ sadāstīti kevalam”** - “That which is devoid of decline, destruction, transformation and birth [and the other changes] can simply be spoken of as that which always is.” Thus the divine essential nature is free from the six transformations (*ṣaḍ-bhāva-vikāra*).
+
+**“ānanda” - “bliss.”** The authority says **56. “jñānānandamayaṃ yasya svarūpaṃ paramātmanaḥ”** - “the essential nature of the Supreme Self is constituted by knowledge and bliss.” What does it mean to be of the nature of bliss? It means that when He experiences His own essential nature, that experience is intrinsically delightful and joy-giving.
+
+**“mahāvibhūti” - “possessed of vast manifestation.”** Parāśara says **57. “aṅgulyagra-pramāṇo 'pi na so 'sti munisattama; na santi prāṇino yatra karma-bandha-nibandhanāḥ”** - “O best of sages, there is not even a space the size of a fingertip where there are no living beings bound by the bonds of karma.” Wherever a community of individual selves exists, the Supreme Self is present there as their indwelling ruler. How so? Scripture says **58. “yasyātmā śarīram; yasya pṛthivī śarīram”** - “for whom the self is the body; for whom the earth is the body.” The embodied ruler (*śarīrin*) is never separated from the body (*śarīra*) that is sustained and controlled by Him. Therefore the word **mahāvibhūti** teaches the all-pervasiveness and vast manifestation (*vibhutva*) of the Lord's divine essential nature.
+
+**“paramam” - “supreme.”** According to the etymological explanation “that beyond which there is no higher” (*paro mā'syeti paramaḥ*, as transmitted), the word teaches the unsurpassed nature of this reality. What is the authority for this? Scripture says **59. “na tat-samaś cābhyadhikaś ca dṛśyate”** - “no one equal to or greater than Him is seen,” and **60. “na sandṛśe tiṣṭhati rūpam asya; na cakṣuṣā paśyati kaścanainam”** - “His form does not stand within ordinary sight; no one sees Him with the physical eye.” The Āḻvār says **“ஒத்தார் மிக்காரையிலையாய மாமாயா!”** - “O wondrous One who has neither equal nor superior!”
+
+The relative expression **yat**, “that which,” also indicates, in accordance with **61. “vacasām ātma-saṃvedyam”**, that this essential nature is beyond the reach of speech and mind and is known immediately in itself rather than enclosed by verbal definition.
+
+**“brahma.”** The authority says **62. “bṛhatvād bṛṃhaṇatvāc ca brahma ity abhidhīyate”** - “It is called Brahman because of its greatness and because it causes greatness [in others].” What was expressed semantically by the word **mahāvibhūti**, namely the vastness and pervasiveness of the divine essential nature, is now expressed explicitly by the word **Brahman**. Thus the first portion of the śloka teaches the divine essential nature as free from the six afflictive waves and the six transformations, intrinsically blissful, unsurpassed, beyond speech and mind, and characterized by the two senses of *Brahman*: infinite greatness and the power to make others great.
+
+The latter portion of the sentence now teaches the **divya-maṅgala-vigraha**, the Lord's divine auspicious form.
+
+**“mūrtaṃ brahma tato 'pi tat-priyataraṃ rūpaṃ yad atyadbhutam”** - There exists a divine auspicious form that, even in comparison with the incorporeal essential nature described above, produces in Bhagavān an extraordinary intensity of delight; it is determinate and visible (*mūrta*), it too is properly denoted by the word *Brahman*, and it is supremely wondrous.
+
+Someone may object: “But there are statements such as **63. ‘arūpī hi janārdanaḥ’** - ‘Janārdana is indeed formless,’ and **64. ‘na te rūpaṃ na cākāraḥ’** - ‘You have no [material] form or shape.’ If authorities say that Īśvara has no body, how can you speak both of a divine essential nature and of a divine auspicious body?” The commentary remarks sharply that one who draws such a conclusion has excluded himself from the assembly of those established in Vedānta. The proper procedure is to raise the objection and then resolve it, not to use one set of texts to reject the teaching of the others.
+
+The transcript at this point notes that one cited authority before **“arūpī hi janārdanaḥ”** is unclear in the source.
+
+If one asks, “Are there really authoritative texts that establish a divine form?” the answer is emphatically yes. Scripture says **46. “ya eṣo 'ntarāditye hiraṇmayaḥ puruṣo dṛśyate”** - “That golden Puruṣa who is seen within the sun”; **41. “sarve nimeṣā jajñire vidyutaḥ puruṣād adhi”** - “all moments arose from the radiant Puruṣa”; and **65. “ādityavarṇaṃ tamasaḥ parastāt”** - “sun-coloured, beyond darkness.” The meditation text says **66. “dhyeyaḥ sadā savitṛ-maṇḍala-madhyavartī nārāyaṇaḥ sarasijāsana-sanniviṣṭaḥ; keyūravān makara-kuṇḍalavān kirīṭī hārī hiraṇmaya-vapur dhṛta-śaṅkha-cakraḥ”** - “Nārāyaṇa, abiding in the centre of the solar orb and seated upon a lotus, is always to be meditated upon: adorned with armlets, makara-shaped earrings, crown and garland, possessing a golden body, and bearing conch and discus.” Another says **67. “kirīṭa-kaustubha-dharaṃ mitrāṇām abhaya-pradam”** - “wearing the crown and Kaustubha and granting fearlessness to His friends.” The Āḻvār says **“நீண்டபொன்மேனியொடும் நிறைந்தென்னுள்ளே நின்றொழிந்தான்”** - “with His tall golden body, He entered, filled, and stood within me.” Since such authorities clearly teach a divine form, the opponent's proposed conclusion cannot stand.
+
+**“yāny anyāni yathāsukhaṃ viharato rūpāṇi sarvāṇi” - “all the other forms in which He freely sports.”** Scripture says **68. “ajāyamāno bahudhā vijāyate”** - “though unborn, He is born in many ways,” and the Āḻvār says **“பிறப்பில் பல் பிறவிப் பெருமான்”** - “the Great Lord who, though beyond birth, has many births.” Sarveśvara is utterly untouched by the defects and sufferings that ordinarily accompany birth, old age, and embodiment. Nevertheless, in order to reveal and make manifest His quality of *saulabhya*, easy accessibility, He assumes manifold births by His own will.
+
+Thus scripture gives the creative resolve **38. “bahu syāṃ prajāyeya”** - “May I become many; may I be born as many.” A Purāṇic verse says **69. “eṣa nārāyaṇaḥ śrīmān kṣīrārṇava-niketanaḥ; nāga-paryaṅkam utsṛjya hy āgato mathurāṃ purīm”** - “This is Nārāyaṇa, possessed of Śrī, whose abode is the Milk Ocean; leaving His serpent couch, He has come to the city of Mathurā.” The Rāmāyaṇa says **70. “sa hi devair udīrṇasya rāvaṇasya vadhārthibhiḥ; arthito mānuṣe loke jajñe viṣṇuḥ sanātanaḥ”** - “That eternal Viṣṇu, petitioned by the gods who desired the death of the mighty Rāvaṇa, was born in the human world.”
+
+The Bhagavad Gītā says **71. “sambhavāmi yuge yuge”** - “I manifest Myself age after age.” Another authority says **25. “icchā-gṛhītābhimatoru-dehaḥ saṃsādhitāśeṣa-jagad-dhito 'sau”** - “He assumes, by His own will, the vast body pleasing to Him and thereby accomplishes the welfare of the entire universe.” Another says **72. “viṣṇutvam upajagmivān”** - “[He] assumed/manifested the condition of Viṣṇu,” a phrase used to indicate voluntary divine manifestation rather than karmically compelled embodiment.
+
+Therefore there is no essential difference, from this doctrinal standpoint, between His transcendent manifestation and the avatāra in which He appeared as the son of Daśaratha, the Rāma whom the Āḻvār calls **“தயரதன் பெற்ற மரதக மணித்தடம்”** - “the great slab of emerald-gem whom Daśaratha received as his son”; nor between that and the Kṛṣṇa avatāra, of whom the Āḻvār says **“மண்ணின் பாரம் நீக்குதற்கே வடமதுரைப் பிறந்தான்”** - “He was born in northern Mathurā precisely to remove the burden of the earth.” Rāma, Kṛṣṇa and the other avatāras are divine manifestations undertaken for the purposes of the gods and the welfare of the world, not products of karma.
+
+**“tāny āhuḥ svair anurūpa-rūpa-vibhavair gāḍhopagūḍhāni te” - “the authorities say that all those forms are tightly embraced by your own corresponding splendours of form.”** The Purāṇic authority says **73. “rāghavatve 'bhavat sītā rukmiṇī kṛṣṇa-janmani; anyeṣu cāvatāreṣu viṣṇor eṣānapāyinī”** - “When He was Rāghava she became Sītā; at Kṛṣṇa's birth she became Rukmiṇī; in His other avatāras too, this Lady never departs from Viṣṇu.” Thus, for every one of His avatāra-bodies, you possess a corresponding divine auspicious body in that very avatāra.
+
+The authorities further say **74. “upetaḥ sītayā bhūyaś citrayā śaśinaṃ yathā”** - “once more united with Sītā, He shone as the moon joined with Citrā,” and **75. “bhartāraṃ pariṣasvaje”** - “she closely embraced her husband.” Such texts show the intimate, firm embrace of the divine Couple in corresponding forms.
+
+Thus, by these four ślokas, Āḷavandār teaches that the reality to be attained as the final goal (*upeya*) is not an abstract, solitary Brahman, but the Supreme Reality qualified by Lakṣmī - **Lakṣmī-viśiṣṭa-vastu**, Bhagavān inseparably united with Śrī.
+
+**Source references noted in the transcript:** Tiruvāymoḻi 2.3.2, 5.5.7, 2.9.5, 10.1.8 and 9.1.10.
+
+---
+</details>
+
+<details><summary>गोपालः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Verse**
+
+Hari’s Brahman-nature is supreme and utterly peaceful, with the endless mighty manifestations stilled within it. Yet even dearer to Him than that is embodied Brahman—His divine form, wondrous beyond measure. And all the other forms in which He freely sports at pleasure are said to be tightly embraced by Your own corresponding manifestations and forms.
+
+**English Translation of the Commentary**
+
+In the previous verse, Śrī was called “the Beloved of the mind of the Lotus-eyed Bhagavān.” Her extreme dearness to Him establishes the invariable and inviolable efficacy of the *puruṣakāra* performed by Her. With respect to the accomplishment of the resolve to liberate, Mother Śrī performs this mediating and recommendatory function.
+
+Yet the resolve to liberate belongs to the reality called Īśvara-tattva. Texts such as the commentaries on the *Mumukṣuppaḍi* repeatedly determine that Īśvara-tattva is constituted by the divine couple together, not by the Husband alone after mentally separating Him from His Wife. On that basis, it is not difficult to accept—consistently with the position of the Śrīvaiṣṇava ācāryas—that the resolve to liberate may be attributed to both members of the couple.
+
+If both are described as agents of the liberating resolve, one may understand the matter through the sage’s teaching, spoken through Janaka, foremost among knowers: “Follow like a shadow” (*chāyevā'nugatā bhava*). Whatever is resolved by the Husband is also followed in resolve by Śrī, who is either His very shadow or one who, like a shadow, reproduces all that He does. In every case it is natural and easy to understand that the resolve formed by the Husband at once arises as a reflected counterpart in the mind of the Wife.
+
+Because reflection occurs with unsurpassed speed, any temporal distinction between the original activity of the object and the activity reflected in its image is not worth reckoning as a real sequential gap. In the *Saṅkalpasūryodaya*, when Agastya’s hermitage is described, righteous wives are compared to living shadows: “According to what is proper, the lawful wives follow [their husbands / the sacred fire] like shadows endowed with life.” The Goddess Chāyā is famously the wife of the Sun. When the sun or moon shines and a person’s visible shadow moves, the shadow’s movements conform to the movements of the person’s body.
+
+In the Śrī Madhva system, all actions of the jīvas, who are described as reflections of Keśava, are said to be reflected counterparts of the actions of Īśvara, the original image. Similarly, in the sūtra “because of imitation of Him also,” one may understand the Wife who is His shadow as following the activity of the original. Compare the *Raghuvaṃśa* expression, “when he stood she stood; when he moved she proceeded,” and the śruti cited by Bhaṭṭar in the *Bhagavadguṇadarpaṇa*: “As a cow follows its calf, or a shadow follows the being [that casts it].”
+
+The conjoint participation of husband and wife in all Vedic rites is well known. It is therefore entirely natural to understand the Mother and Father of all beings as conjoint agents in the act of liberating the saṃsāric jīva, which is the culminating purpose of the Vedāntas. All the earlier ācāryas accept the principle: “There is one *śeṣitva*, Lordship, whose locus is both.”
+
+The *Śrīstuti* says:
+
+> उद्देश्यत्वं जननि भजतोरुज्झितोपाधिगन्धं प्रत्यग्रूपे हविषि युवयोरेकशेषित्वयोगात् । पद्मे पत्युस्तव च निगमैर्नित्यमन्विष्यमाणो नावच्छेदं भजति महिमा नर्तयन्मानसं नः ॥
+>
+> “O Mother Padmā! When the innermost self is offered as the oblation, You two together possess the status of the intended recipient, free from even the scent of limiting adjuncts, because one undivided *śeṣitva* belongs to You both. The greatness of Your Husband and of You, eternally sought by the Vedas, admits no delimitation and makes our mind dance with joy.”
+
+Thus, when the self itself is offered as the oblation, the divine couple jointly possess the status of the recipients to whom it is given. That status is utterly primary and free from even the slightest limiting qualification. Their greatness is described as making the mind dance in bliss. The *Pṛthu-gadya* likewise repeatedly teaches that sovereignty and all other forms of greatness belong intrinsically and by nature to both members of the couple—explicitly to Śrī no less than to Bhagavān.
+
+A person first approaches and surrenders to Mother Śrī for the performance of *puruṣakāra*, receives from the Mother the blessing “May your *prapatti* bear fruit,” and then enters the moment of the prayer that constitutes *prapatti*. At that moment the divine couple, Mother and Father, jointly constitute Īśvara-tattva.
+
+Now ordinary cognition is itself repeatedly taught to have as its object Bhagavān precisely as eternally qualified by Śrī. A hymn of Śrī Saromuni says:
+
+**English Translation**
+
+“True awareness looks only toward the One who is the Husband of the Lotus-Lady.”
+
+The saying of Yatipati likewise teaches: “If there is knowledge, it cannot attain firm standing apart from the Husband of Śrī.” Thus, if even general cognition is required to apprehend Bhagavān specifically as the one eternally distinguished by Śrī, everyone should consider whether it is really natural to insist that, in the special cognition called *prapatti*, one must make a deliberate effort to turn away from Śrī, exclude Her completely and without remainder, set aside the opening śruti embodied in the word *Śrīmān* without cause, and choose Bhagavān alone—stripped of all reference to Her—as protector and object of refuge.
+
+Because the presence of both in the mind is naturally and invariably established, if one insists on excluding Śrī from the object intended in *prapatti*, it would seem necessary to make a special effort at the very moment of surrender to remove from one’s cognition the Śrī who otherwise inevitably appears there as protectress.
+
+Nor does the fact that Śrī is a conscious being, unlike qualifying attributes such as compassion, necessarily violate the rule that the saving means is independent of all auxiliary means. The fact that She qualifies Him is not in itself an obstacle. As the Husband’s inseparable shadow, Her presence as a distinguishing element in the object to whom the prayer for the means is addressed cannot be said to diminish Īśvara’s independence. Just as mercy and the other qualities are not separate from Īśvara, Śrī too is inseparable from Him.
+
+In the Gāyatrī-mantra, the word *bharga* in “the *bharga* of the divine Savitṛ” has naturally been interpreted as referring to the Goddess in the form of the radiant compassion of Bhagavān. A verse expresses this beautifully:
+
+> जयत्याश्रितसन्त्रासध्वान्तविध्वंसनोदयः । प्रभावान् सीतया देव्या परमव्योमभास्करः ॥
+>
+> “Victorious is the Sun of the Supreme Sky, radiant through Devī Sītā, whose rising destroys the darkness of terror afflicting those who have sought refuge.”
+
+Accordingly, for attaining Viṣṇu’s supreme abode—the farther shore of the path described in the Kaṭha-vallī and designated in the previous verse as the Vaiṣṇava path—it is not unnatural to explain the procedure in two stages of compound analysis. First, by a *tatpuruṣa* analysis, Śrī is approached in Her role as *puruṣakāra*. Then, with the relevant term understood again, both members of the pair are united in a *dvandva* and jointly taken as the direct object of *prapatti*. One may recall the celebrated verse:
+
+> अनन्याधीनकल्याणमन्यमङ्गलकारणम् । जगन्निदानमद्वन्द्वं द्वन्द्वं वन्दामहे महः ॥
+>
+> “We worship that pair of Radiances, dependent on none for their auspiciousness, the cause of every other auspicious thing, the source of the universe, a pair that is itself beyond all opposition.”
+
+We see no scriptural statement that makes an exception, specifically for the act of *prapatti*, to Śrī Parāśara Bhaṭṭar’s principle that Śrī is included within Bhagavān and therefore need not always be separately named. Śrī is famed as eternally united with Him, and the śruti-like word formed with the *matup* suffix—*Śrīmān*—explicitly declares Him to be qualified by Her. Therefore the demand that, in this one special cognition called *prapatti*, She must deliberately be excluded and Bhagavān alone, in isolation, be intended does not appear altogether natural.
+
+One should also not forget a further feature of the *karaṇa-mantra*: in the first portion, which teaches the means, the relevant expression is used in compounded form; in the latter portion, which presents the fruit, the words are used separately. This structural difference itself has interpretive force.
+
+Thus, following Bhagavān’s own preference for the *dvandva*—which He declared superior among compounds, especially where the source-pair of the universe is concerned—the preceding verse employed such a compound. The present verse now describes the result. Those who have attained the supreme purification spoken of in Yājñavalkya Smṛti—“The highest purification of the knower of the field is held to arise from knowledge of Īśvara”—are the *nityas* and *muktas*, the children of this divine pair.
+
+With an affection brought to its highest pitch in the act of eternally embracing their children without distinction, the divine Mother and Father remain wholly and continuously engaged, together, in that embrace: through their own bliss-dense essential natures; through their original divine bodies, dearer to them even than their own natures; and through all other bodies assumed by their own will, in accordance with their devotees’ desires and by means appropriate to those manifestations.
+
+In the first verse it was declared that the serpent-lord’s couch is common to Puruṣottama and to the Bride who is highest among women. In this fourth and final verse, which describes the fruit, the highest extremity of the divine couple’s compassion is shown by teaching that their purified children—the liberated—also share in the privilege of ascending the serpent-lord’s couch and being held in the embrace of the divine pair.
+
+The final Brahma-sūtra adhikaraṇa contains the sūtra “and because there is an indication of equality only in enjoyment” (*bhogamātra-sāmya-liṅgāc ca*). The word *mātra* there also carries a sense of completeness or totality, and the present verse brings out that implication. This fourth verse explains the fruit taught in the fourth chapter of the *Śārīraka*. As the benedictory verse to the commentary on this hymn says, “and the fruit too is taught by the *Śārīraka* from this [Brahman].”
+
+The true fruit is attainment of the Mother and Father in the form of their eternal embrace. Accordingly, this verse presents as the object attained in liberation their two divine essential natures, dense with bliss and clasped in an eternal embrace; their primordial, eternal, auspicious divine forms, dearer even than those essential natures; and also the many supremely sweet divine forms that are transformations or manifestations of those primordial forms, assumed by their own will in accord with the desires of devotees who are their very selves.
+
+The mere verbal form of the expression “**peaceful, infinite, great *vibhūti***” also suggests the liberation-world known as the peaceful, eternal realm of enjoyment. The divine couple, Mother and Father, are perpetually filled with unceasing parental tenderness. They are endlessly eager to hold tightly, without interruption, the *nityas* and *muktas* who are their utterly purified children. Through tenderness and compassion they grant all of those children the privilege of ascending Śeṣa, the serpent-couch that is also their lion-throne.
+
+Before liberation, the bound jīvas are covered by ignorance. When those children enter the world of liberation, the divine couple remove that ignorance completely, give them final and absolute purity, and with a desire brought to its highest point embrace them closely.
+
+Even during the state of saṃsāra, every day, when their children have become exhausted and need a place of rest, the divine couple grant repose. They make the external and internal organs—which otherwise become instruments of sinful thought, attraction, and the like—cease their activity in sleep. They then grant the jīvas a temporary purity consisting in absence of identification with the body and its relations, in the manner described by the śruti:
+
+> अत्र स्तेनो अस्तेनो भवति भ्रूणहा अभ्रूणहा, पुल्कसो अपुल्कसः, अनन्वागतं पुण्येन, अनन्वागतं पापेन ।
+>
+> “Here the thief becomes no thief; the killer of an embryo becomes no killer of an embryo; the outcaste becomes no outcaste; he is not followed by merit and is not followed by sin.”
+
+Having granted this temporary purity, they embrace those souls tightly, give them a distinctive kind of happiness, and through compassion bring about the absence of experienced pain. In this way, even before liberation, they satisfy their own desire to embrace their children.
+
+When knowledge of Īśvara produces the highest purification and its fruit, liberation, is attained, that embrace becomes eternal. The intense and unceasing desire of the Mother and Father to bestow such an embrace is already indicated during saṃsāra by the embrace they grant in the state of deep sleep, in which the indwelling divine couple cause the soul to forget everything other than themselves.
+
+In the *Hārda* manifestation, both Mother and Father dwell equally in the cave of the heart, both in their essential natures and with divine auspicious form. It follows that with respect to reviving and rescuing the saṃsāric conscious self, both alike function as the already-established saving means (*siddhopāya*), continuously from beginningless time until the rise of the final fruit.
+
+The Brahma-sūtra says:
+
+> अर्भकौकस्त्वात्तद्व्यपदेशाच्च नेति चेन्न निचाय्यत्वादेवं व्योमवच्च ।
+>
+> “If it be objected that this cannot be so because the abode is small and because He is described in that way—no; because He is to be directly realized there, and it is so, as in the case of space.”
+
+This sūtra makes clear that Bhagavān’s compassionate dwelling as the Hārda manifestation in the hearts of all saṃsāric beings is for the sake of becoming the object of *bhakti-yoga*, knowledge transformed into loving vision, and thereby for granting the fruit of direct vision that is liberation. Another sūtra concerning His abode explicitly uses the expression “favored by the Hārda,” thereby making this desire to confer grace unmistakable. This willing, effortful, saving function belongs to both the Mother and Father who dwell in the heart-cave.
+
+We think that the word *arbhaka* in the sūtra has not been chosen merely to state the opponent’s reason that the heart-abode is “small.” Bādarāyaṇa, supreme connoisseur among authors of compact and many-sided aphorisms, may also have intended the word’s more familiar primary sense, “little child”—that is, one’s own offspring.
+
+The opponent’s thought is: how could the all-pervading Lord of all honor as His perpetual abode, from beginningless time, the tiny cavity of the saṃsāric jīva’s heart, filled with the darkness of ignorance? And how could He who is infinite in nature remain there?
+
+The siddhāntin turns the very word used as the opponent’s reason into a reason for the conclusion, creating a striking aesthetic effect. The *Saṅkalpasūryodaya* (10.69) says:
+
+> दहरकुहरे देवस्तिष्ठन् निषद्वरदीर्घिकानिपतितनिजापत्यादित्सावतीर्णपितृक्रमात् ।
+>
+> “The Lord stands in the tiny cave of the heart like a father who has descended into a deep village pond in the desire to retrieve his own child who has fallen into it.”
+
+The meaning is that the saṃsāric jīva, His own child, has fallen there through the force of its karma and must remain embodied there for the duration of that life. Bhagavān, unable to bear separation from the child and intensely desiring somehow to rescue it, remains there with it until the body falls. Thus the objection from the smallness of the abode becomes the very reason for His compassionate presence.
+
+The phrase “because He is to be directly realized, thus” (*nicāyyatvād evam*) may therefore also be understood with *evam* meaning “in precisely this manner, in the small abode.” That is: because the paternal Bhagavān who has made that tiny place His dwelling is there to be seen and realized, the smallness of the place is no objection.
+
+The final phrase “and as in the case of space” (*vyomavac ca*) may likewise permit an interpretation based on the principle that a part of a name can evoke the full name: the “space” may suggest the *parama-vyoman*, the supreme space. The very tiny and physically impure cavity called the heart can be honored as His abode just as the boundless and immaculate Supreme Space, the three-quarter realm of bliss, is honored as His abode. The Taittirīya statement “he who knows [Brahman] lodged in the cave, in the supreme space” supports such an interpretation.
+
+A devotional verse frames the objection in the same manner:
+
+> औदन्वते महति सद्मनि भासमाने श्लाघ्ये च दिव्यसदने तमसः परस्मिन् । अन्तः कलेबरमिदं सुषिरं सुसूक्ष्मं जातं करीश कथमादरणास्पदं ते ॥
+>
+> “O Lord of Hastigiri! You have a vast shining mansion in the oceanic realm, a praiseworthy divine abode beyond darkness; how then has this minute hollow within the body become worthy of Your esteem?”
+
+This expresses the very objection represented by the sūtra phrase “if not, because the abode is small and because of that description.” The answer is that, impelled by unsurpassed parental tenderness and the desire to raise up the child, He chooses to live exactly where the child lives. He even regards the body produced by our karma as His own city, the *brahmapura* famed in the śruti, and regards our heart as a lotus and His own house.
+
+According to the authority “Śruti and Smṛti are My own commands,” the description found in the Chāndogya’s Dahara teaching should be understood as conforming to Bhagavān’s own intention, taste, and loving preference.
+
+Parāśara gives his final statement to Maitreya in the eighth chapter of the first aṃśa of the *Viṣṇu Purāṇa*:
+
+> नित्यैवैषा जगन्माता विष्णोः श्रीरनपायिनी । यथा सर्वगतो विष्णुः तथैवेयं द्विजोत्तम ॥
+>
+> “This Śrī is eternally the Mother of the world and inseparable from Viṣṇu. Just as Viṣṇu is all-pervading, so too is She, O best of twice-born men.”
+
+In the following chapter, in Indra’s hymn of seventeen verses, it is said:
+
+> त्वं माता सर्वलोकानां देवदेवो हरिः पिता । त्वयैतद्विष्णुना चाम्ब जगद्व्याप्तं चराचरम् ॥
+>
+> “You are the Mother of all the worlds, and Hari, God of gods, is the Father. O Mother, this entire moving and unmoving universe is pervaded by You and by Viṣṇu.”
+
+Both passages declare, without qualification, Her motherhood of the whole universe and the all-pervasiveness of both Mother and Father—a pervasiveness whose purpose is the embrace of all their children. Indeed, Lakṣmī’s pervasion is mentioned first.
+
+Indra’s hymn explicitly says that both pervade the entire moving and unmoving universe. And in Parāśara’s prior concluding statement, the comparison “just as Viṣṇu is all-pervading” naturally appears to transfer to the Mother not merely the bare fact of omnipresence but the same intrinsic character of that quality.
+
+Śrī Viṣṇucitta, in his commentary on the jewel among Purāṇas, first explains “just as Viṣṇu is all-pervading” thus: “*Yathā* means: just as Viṣṇu is all-pervading—whatever His nature is, She too is of that nature.” On this reading, Parāśara extends to the Mother Viṣṇu’s all-pervasiveness together with the intrinsic nature of that quality, and by implication the auspicious essential attributes such as truth and knowledge.
+
+Afterward Viṣṇucitta gives another construction: “Alternatively, Bhagavān is all-pervading by being infinite in extent; She, though atomic in nature, is called all-pervading because through the power of that pervasiveness She is present in each and every place.” The intention appears to be that even if Her essential nature is taken to be atomic, She possesses the power of pervasive presence and is all-pervading through Her own divine power. The pronoun “that” in “through the power of that” may naturally refer to the power of pervasiveness itself. Even if one instead takes it as referring to Viṣṇu, the resulting omnipresence is eternal in either interpretation, and there is no practical difference in the fruit. Therefore there is neither necessity nor usefulness in internal quarrel over the point.
+
+There is indeed disagreement concerning whether, after Śrī has performed *puruṣakāra*, both are to be intended as the object at the moment of *prapatti* or Bhagavān alone; and similarly whether the resolve to liberate belongs to both or to Him alone. Yet in the expression *Śrīmannārāyaṇa*, the *matup* suffix explicitly states qualification by Śrī, and this is accepted by nearly everyone, unless one adopts a view in which Śrī is merely an incidental indicator.
+
+Because there also exists between the spouses a relation in which each may be spoken of through the categories of *śeṣa* and *śeṣin*, it is not always natural to insist upon an absolutely undifferentiated equality of functional prominence in every possible context. Still, the second verse of this very hymn declared Her greatness to be intrinsically limitless and incapable of delimitation even by Bhagavān, while also declaring Her and Her greatness to be eternally and by nature favorable to Him. She invariably follows His will; together with Her Husband She has undertaken the vow of protecting their children. Therefore, if She shares with Him in forming the resolve to liberate those children, there is no reason to suspect any violation of His independence.
+
+In the traditional commentary on the *Catuḥślokī*, the ācāryas explicitly allow both formulations: either Bhagavān, specifically qualified by His conjunction with His Wife, may be the object, or the pair may be taken jointly as a *dvandva*. A particularly important statement from that commentary should be carefully noted and experienced in its full force:
+
+> “It is accepted by all that, with respect to Bhagavān who grants liberation, She stands as the mediating *ghaṭaka* for those who seek liberation. As for the resolve to grant complete experience, let it belong to Bhagavān Himself alone or to Him together with His Wife, according to whichever scriptural authority is established. In every case, the statement here that She bestows the good belonging to the Vaiṣṇava path is not contradictory.”
+
+Likewise the saying “Among these five positions, let whichever one is supported by authority be accepted” may be understood as displaying the ācārya’s desire for harmony and his fear of fruitless internal dispute: “Let there be no quarrel over this matter.” Among the five views, even a view of personal unity is mentioned. In works such as the *Lakṣmī Tantra*, the Goddess is repeatedly said to be an avatāra or manifestation of Bhagavān. If that approach is taken, it offers an especially close accommodation of the śruti “One alone, without a second.”
+
+Yet the author of this very *Catuḥślokī* has graciously explained that the “without a second” text need not negate inseparably established qualifiers. The illustration is:
+
+> “When one says, ‘Today the Cōḷa king is the emperor, without a second on earth,’ the sentence excludes another king equal to him; it does not deny his servants, children, wife, and the rest.”
+
+Accordingly, the non-duality text does not exclude what is inseparably established as a qualifying mode of the one Supreme. On this issue, let each person adopt whichever position accords with the authorities and with his interpretive inclination. We neither wish nor claim power to impose any one of them by force.
+
+We now enter into the meaning of the individual words of the verse.
+
+“**Peaceful, infinite, great *vibhūti*.**” One way to understand the expression is this: all the endless mighty manifestations—the diverse transformations and operations naturally associated with the *līlā-vibhūti*, including the activities through which the world is administered and the experiences of saṃsāric suffering—are utterly stilled in Bhagavān’s essential nature. Thus the compound may be expanded: “that in which the endless great manifestations, the many special states constituted by world-activities and the like, are pacified.” The word *vibhūti* can mean sovereignty or glorious manifestation, and also manifold becoming. Even Bhagavān can be described as assuming endlessly varied states in the conduct of the universe; His essential nature itself, however, is free from the infinite material activities conceivable in the realm of play.
+
+The *Saṅkalpasūryodaya* describes how, at the very beginning of the attainment of love-transformed knowledge by those striving through *bhakti-yoga* and similar means, a sprout of the profound peace that will later be experienced in liberation already appears:
+
+> त्रिभुवनमिदं शान्तक्षोभं समाधिरनाकुलः प्रसृमरसुधाधाराकारा प्रसीदति शेमुषी ॥
+>
+> “The agitation of the three worlds has become quiet; contemplation is undisturbed; the understanding becomes serene, taking the form of an ever-spreading stream of nectar.”
+
+Alternatively, “peaceful” may directly qualify Bhagavān’s essential nature in the familiar scriptural sense of *śāntodita*. The *Varadarājapañcāśat* says:
+
+> सञ्चिन्तयन्त्यखिलहेयविपक्षभूतं शान्तोदितं शमवता हृदयेन धन्याः । नित्यं परं वरद सर्वगतं सुसूक्ष्मं निष्पन्दनन्दथुमयं भवतः स्वरूपम् ॥
+>
+> “O Varada, blessed persons with pacified hearts meditate on Your nature, which is the contrary of every imperfection, tranquil and self-manifest, eternal, supreme, all-pervading, extremely subtle, and a motionless mass of bliss.”
+
+Thus “peaceful, infinite, great *vibhūti*” can evoke His inactive, utterly tranquil, motionless, bliss-dense essential nature. One should also recall the description in the *Prabodhacandrodaya*:
+
+> शान्तेऽनन्तमहिम्नि निर्मलचिदानन्दे तरङ्गावलीनिर्मुक्तेऽमृतसागराम्भसि मनाङ्मग्नोऽपि नाचामति ।
+>
+> “Even when slightly immersed in the water of that ocean of nectar—peaceful, of infinite greatness, pure consciousness and bliss, free from the succession of waves—he does not drink even a little of it.”
+
+The poet’s wonder there is precisely that one who has actually plunged into the wave-free nectar-ocean that is Brahman’s essential nature still does not taste even a little of its water; normally one who is immersed in water naturally and unavoidably takes some of it in.
+
+“**Supreme.**” Our ācāryas, and writers of the Śrī Madhva tradition as well, explain the derivation of *parama* as “that beyond which there is nothing higher” (*paro mā asmāt*). In the adhikaraṇa beginning “because of the statements concerning a bridge, measure, connection, and difference from what is higher,” the Brahman that creates the world and is defined beginning with origination appears likewise to be taught as higher than all. Here, however, the word “supreme” describes the tranquil, peace-filled Brahman-nature experienced in the eternal *vibhūti*: “that Brahman-form which is peaceful and supreme.”
+
+The word “**of Hari**” seems to suggest that the operations of the universe and related activities have here been withdrawn into the peaceful realm and into His tranquil essential nature. This creates a contrast with the second half of the verse, where the same Brahman is described as “sporting at pleasure” in the *līlā-vibhūti*. The unqualified name “Hari” thus helps mark the distinction between the one whose tranquil nature is of the essence of the enjoyment-realm and the one who freely undertakes sportive manifestations.
+
+“**Embodied Brahman; and even dearer than that is that wondrous form.**” In the first pāda of the first chapter of the *Śārīraka*, the *Ānandamayādhikaraṇa* establishes the unsurpassed delightfulness of Brahman’s essential nature and of His bliss. The subsequent adhikaraṇas then describe another distinctive excellence: Brahman possesses a divine auspicious body that captivates the minds and eyes of devotees, is assumed by His own will in accordance with their desire, is entirely free from even the slightest connection with material nature, and serves as the supremely auspicious support for meditation.
+
+The śrutis describe the essential Brahman as invisible and supersensuous: “unseen, ungraspable… without hands and feet,” and “soundless, touchless, formless, undecaying, likewise tasteless, eternal, and without smell.” Because such an unembodied nature is difficult to take as a concrete support for meditation, while the divine auspicious body can be readily meditated upon, that body is exceedingly beneficial to conscious beings who are His children. This is one reason why His own embodied divine form is dearer to Him even than His essential nature.
+
+There is another reason, explicitly presented by Uddhava to the great devotee Vidura at the beginning of the second chapter of the third Skandha of the Śrī Bhāgavata:
+
+> यन्मर्त्यलीलौपयिकं स्वयोगमायाबलं दर्शयता गृहीतम् । विस्मापनं स्वस्य च सौभगर्द्धेः परं पदं भूषणभूषणाङ्गम् ॥ (3.2.12)
+>
+> “That form which He assumed as suitable for His sports among mortals, displaying the power of His own Yogamāyā, was an amazement even to Himself through the overflowing abundance of its beauty—the supreme form whose limbs are ornaments even to ornaments.”
+
+And again:
+
+> तथैव चान्ये नरलोकवीराः य आहवे कृष्णमुखारविन्दम् । नेत्रैः पिबन्तो नयनाभिरामं पार्थास्त्रपूताः पदमापुरस्य ॥ (3.2.20)
+>
+> “So too the other heroes of the human world who, in battle, drank with their eyes Kṛṣṇa’s lotus-face, delightful to the sight, were purified by Arjuna’s weapons and attained His abode.”
+
+The phrase “the supreme form whose limbs are ornaments even to ornaments” describes Bhagavān Kṛṣṇa’s divine auspicious body. Immediately before it, that body had been introduced in the verse:
+
+> प्रदर्श्याऽतप्ततपसामवितृप्तदृशां नृणाम् । आदायान्तरधाद्यस्तु स्वबिम्बं लोकलोचनम् ॥ (3.2.11)
+>
+> “Having displayed His own image—the very eye of the world—to men whose austerities were not yet fulfilled and whose eyes could never be satisfied by seeing Him, He then withdrew it and disappeared.”
+
+The description in the *Vikramorvaśīya* (2.3) of Urvaśī’s bodily beauty follows the same aesthetic idea:
+
+> आभरणस्याप्याभरणं प्रसाधनविधेः प्रसाधनविशेषः । उपमानस्यापि सखे प्रत्युपमानं वपुस्तस्याः ॥
+>
+> “Her body is an ornament even to ornaments, a special adornment to the very process of adornment, and, my friend, a counter-comparison even to that which is taken as its comparison.”
+
+One should also recall the experience of Devanāyaka’s form expressed in the *Devanāyakapañcāśat*:
+
+> भूषायुधैरधिगतं निजकान्तिहेतोर्भुक्तं प्रियाभिरनिमेषविलोचनाभिः । प्रत्यङ्गपूर्णसुषमासुभगं वपुस्ते दृष्ट्वा दृशौ विबुधनाथ न तृप्यतो मे ॥
+>
+> “O Lord of the gods, Your body is accompanied by ornaments and weapons that themselves gain beauty from Your radiance; it is enjoyed by Your beloveds with unblinking eyes; every limb is filled with perfect beauty. Even after seeing it, my eyes are not satisfied.”
+
+The Bhāgavata’s use of *paramaṃ padam*, “supreme form/abode,” for the body also recalls the śruti “that supreme station of Viṣṇu” (*tad viṣṇoḥ paramaṃ padam*), traditionally applied to His supreme reality. Especially significant is the phrase “an amazement even to Himself.” Śuka explicitly says that Bhagavān’s body is so extraordinarily wondrous that it causes wonder even in Bhagavān. This statement must surely have been present in the poet’s mind, both because it supplies direct ancient authority for the present meaning and because the mode of expression is so closely similar.
+
+The word *saubhagarddhi*, “overflowing abundance of beauty and charm,” gives the reason: Bhagavān Himself experiences the unsurpassed loveliness of His own body. Thus His own astonishment at it is entirely appropriate. The element *ṛddhi*, “abundance,” emphasizes excess: the sage’s intention is that the beauty and charm of the divine body is, in a certain sense, more richly manifest even than that of the unembodied essential nature.
+
+It is therefore established that the embodied divine form is both dearer and more astonishing than the unembodied nature of Parabrahman. The use of the word *Brahman* for the body—“embodied Brahman”—is especially delightful. By balancing the essential nature and the body against each other, the verse shows that the designation *Brahman* applies equally to both. Yet once both are alike called Brahman, a further contrast appears: the Brahman that is the divine body is embodied and therefore easily available as a support for meditation, whereas the essential Brahman is unembodied. The difficulty of meditating on the unembodied essence and the ease of meditating on the embodied form become a real excellence of the latter over the former.
+
+The traditional definition says:
+
+> बृहत्वात् बृंहणत्वाच्च तद्ब्रह्मेत्यभिधीयते ।
+>
+> “It is called Brahman because of greatness (*bṛhatva*) and because of making great or expanding (*bṛṃhaṇatva*).”
+
+The word *Brahman* is derived from the roots *bṛh* and *bṛṃh*, both connected with growth and expansion. By the principle of non-restriction, when *bṛhatva* is applied to Parabrahman’s essential nature it indicates limitless unsurpassed greatness. A bodily form, being possessed of parts and measurable extension, cannot possess that particular kind of infinite spatial greatness in the same literal sense.
+
+But *bṛṃhaṇatva*, the capacity to make another great, belongs to the divine form just as it belongs to the essential nature. The bound jīva possesses *dharmabhūta-jñāna* that is naturally capable of unlimited expansion but has been contracted by karma and ignorance. Bhagavān removes the karma, ignorance, and other causes of contraction, allows that knowledge to expand into its natural unsurpassed state, manifests the eight intrinsic qualities of the liberated self, and makes the jīva Brahman-like in knowledge, bliss, and other excellences. This is *bṛṃhaṇatva*.
+
+The embodied Brahman has precisely this power. A verse says:
+
+> आपीठान्मौलिपर्यन्तं पश्यतः पुरुषोत्तमम् । पातकान्याशु नश्यन्ति किं पुनस्तूपपातकम् ॥
+>
+> “For one who beholds Puruṣottama from pedestal to crown, great sins quickly perish—how much more the lesser sins?”
+
+Thus embodied Brahman destroys sin. It also dissolves bad latent tendencies, wrong understanding, heaps of bad reasoning, and the like. It has the power required for liberation to destroy karma, as in the statement “and his karmas are destroyed.” Because Bhagavān’s own body, known as the supreme auspicious support, is extraordinarily useful in the work of liberating saṃsāric beings who are exceedingly dear to Him, it is entirely reasonable that He should cherish it even more intensely than His bare essential nature.
+
+The simple expression “**exceedingly wondrous**” is intentionally general. It means both “wondrous to Him” and “wondrous to us,” precisely because it is not narrowly qualified. The ācāryas recall here the Bhāgavata’s description, through Nārada, of the Lakṣmī-Nṛsiṃha form in the eighth chapter of the seventh Skandha:
+
+> सत्यं विधातुं निजभृत्यभाषितं व्याप्तिं च भूतेष्वखिलेषु चात्मनः । अदृश्यतात्यद्भुतरूपमुद्वहन् स्तम्भे सभायां न मृगं न मानुषम् ॥
+>
+> “To make true the word spoken by His own servant and to manifest His own pervasion of all beings, He appeared in the pillar in the assembly, bearing a form unseen before and utterly wondrous, neither beast nor man.”
+
+The present words “that form which is exceedingly wondrous” evoke this description. Śrī Bhaṭṭar explains that in the Sahasranāma the juxtaposition of the two names “Nārasiṃha-vapuḥ” and “Śrīmān” suggests the extraordinarily surpassing beauty of the Nṛsiṃha body.
+
+Likewise, in the Kṛṣṇa birth narrative, the description “that wondrous lotus-eyed Child” (*tam adbhutaṃ bālakam ambujekṣaṇam*) uses the pronoun “that” together with “wondrous” to suggest an unsurpassed marvel beyond the reach of speech and mind. In the description of Śrī Rāma’s birth, the words “a son of immeasurable splendor” may likewise imply extraordinary beauty.
+
+A later poet says:
+
+> राम इत्यभिरामेण वपुषा तस्य चोदितः । नामधेयं गुरुश्चक्रे जगत्प्रथममङ्गलम् ॥
+>
+> “Moved by His body, which delighted all around, the guru gave Him the name Rāma, the first auspiciousness of the world.”
+
+By the adjective *abhirāma*, “delighting on every side,” the great poet seems to unfold the sage’s phrase “of immeasurable splendor”: the body was so wonderfully captivating that it stole even Vasiṣṭha’s mind. In the present verse, however, “that form which is exceedingly wondrous” primarily intends the primordial divine body eternally established in Paramapada. If the sages describe the avatāra bodies of Nṛsiṃha and the others as extraordinarily beautiful and wondrous, the unsurpassed wonder of the original divine form follows all the more strongly.
+
+“**All the other forms in which He sports at pleasure.**” One should recall here such scriptural and traditional statements as:
+
+> स्वेच्छागृहीताभिमतोरुदेहः संसाधिताशेषजगद्धितोऽसौ ।
+>
+> “He assumes by His own will the great bodies He desires and thereby accomplishes the welfare of the entire world.”
+
+> यद्यद्धिया उरुगाय विभावयन्ति तत्तद्वपुः प्रणयसे सदनुग्रहाय ।
+>
+> “Whatever form devotees contemplate in their thought, O widely sung Lord, that very body You lovingly assume for the grace of the good.”
+
+And the Gītā:
+
+> अजोऽपि सन्नव्ययात्मा भूतानामीश्वरोऽपि सन् । प्रकृतिं स्वामधिष्ठाय सम्भवाम्यात्ममायया ॥
+>
+> “Though unborn and of imperishable nature, though Lord of beings, I preside over My own nature and come into manifestation through My own Māyā.”
+
+Likewise: “For the protection of the good” (*paritrāṇāya sādhūnām*).
+
+The *vibhava* avatāras are endless. Śuka sings that they cannot be enumerated: “Who could say in what manner, how many, or when You expand and sport through Yogamāyā?”
+
+When the purpose of avatāra is explained in the commentary on “for the protection of the good,” the *sādhus* are defined as the foremost Vaiṣṇavas, possessed of the dharma and conduct previously described, who have turned toward taking refuge in Bhagavān. Because His name, acts, essential nature, and other excellences are beyond the reach of speech and mind, these devotees are unable to sustain or nourish their very selves without seeing Him. A mere moment without Him seems like a thousand kalpas; all their limbs become slack and powerless. Therefore Bhagavān descends “for their protection, by granting them the sight of My form and actions, opportunities to behold Me, converse with Me, and so forth.”
+
+The *Candrikā* explains this still more explicitly. The sustaining and nourishing factors for such devotees are not food, drink, betel, and the like; rather, “I, Kṛṣṇa, alone am everything for them.” The ācāryas recognize here the same experiential teaching found in the hymns of Parāṅkuśa Muni. Thus “without seeing Me they cannot sustain or nourish themselves” means exactly that Bhagavān Himself is their food, drink, life, and support.
+
+The *Candrikā* further says that Bhagavān, setting out to revive those who have been tormented by separation from Himself, gradually manifests forms that can be experienced by devotees: “by giving them the vision of My form, My actions, My speech, and so on.” Unlike the bliss of liberation, such direct personal interaction cannot be granted by mere resolve alone without an avatāra. That is the point. Thus “protection of the good” includes protection from inward fear and distress caused by separation.
+
+The śruti concerning fear is present in the ācārya’s mind:
+
+> उदरमन्तरं कुरुते । अथ तस्य भयं भवति । तत्त्वेव भयं विदुषोऽमन्वानस्य ।
+>
+> “When one makes even the slightest interval or difference, then fear arises for him; that itself is fear for one who knows but fails to remain in the truth.”
+
+The next Gītā phrase, “and for the destruction of evildoers,” refers to protection from the external fear caused by hostile asuras.
+
+Whenever Bhagavān assumes any avatāra form, Śrī also assumes the corresponding condition. One should recall the ācārya’s verse:
+
+> यद्भावेषु पृथग्विधेष्वनुगुणान् भावान्स्वयं बिभ्रती यद्धर्मैरिह धर्मिणी विहरते नानाकृतिर्नायिका ।
+>
+> “In the many different conditions assumed by Him, She Herself assumes corresponding conditions; bearing His very dharmas, the sovereign Lady moves here through many compassionate activities.”
+
+And, as the source of that statement, the already cited verses of Parāśara:
+
+> राघवत्वेऽभवत्सीता रुक्मिणी कृष्णजन्मनि । सर्वेषु चावतारेषु विष्णोः श्रीरनपायिनी ॥
+>
+> “When He became Rāghava, She became Sītā; in Kṛṣṇa’s birth She became Rukmiṇī. In every avatāra Śrī is inseparable from Viṣṇu.”
+
+It was already said that, throughout this hymn, the poet-ācārya keeps abundantly in mind the verses of the “jewel among Purāṇas” that he himself praised so highly. One should also recall the broad Gadyam expression addressing Śrī’s Husband as the one possessed of “an endless and unsurpassed multitude of countless auspicious qualities—His eternally flawless essential nature, forms, qualities, manifestations, sovereignty, gracious accessibility, and all else—each in perfect accord with His own desire.”
+
+The words “forms in which He sports” indicate that the purpose of assuming avatāra forms is not only to give devotees overwhelming joy; Bhagavān Himself also receives overwhelming joy through giving them that delight. The phrase “at pleasure” (*yathāsukham*) may naturally be taken in a double sense: He sports in the manner that is delightful to the divine couple, and also in whatever manner brings happiness to the devotees. Literally, He never transgresses bliss—He acts “in accordance with happiness.” Thus, displays of suffering in the avatāras are only dramatic enactments, not real subjection to misery.
+
+Śuka’s verse in the ninth chapter of the ninth Skandha should be remembered:
+
+> रक्षोऽधमेन वृकवत् विपिनेऽसमक्षं वैदेहराजदुहितर्यपयापितायाम् । भ्रात्रा वने कृपणवत् प्रियया वियुक्तः स्त्रीसङ्गिनां गतिमिति प्रथयंश्चचार ॥
+>
+> “When the daughter of the king of Videha had been carried away in the forest, out of His sight, by the vile rākṣasa like a wolf, He wandered with His brother as though a miserable man separated from his beloved, thereby displaying the condition of those attached to women.”
+
+The sorrow shown in Rāma’s avatāra is thus part of the avatāra-play and instruction.
+
+Another verse describes the couple in the manifestation as the Lord reclining in the Milk Ocean:
+
+> स्फारास्तीर्णभुजङ्गपुङ्गववपुः पर्यङ्कवर्यं गतौ सर्गस्थित्यवसानकेलिरसिकौ तौ दम्पती नः पती । नाभीपङ्कजशायिनः श्रुतिसुखैरन्योन्यबद्धस्मितौ डिम्भस्याम्बुजसम्भवस्य वचनैरोंतत्सदित्यादिभिः ॥
+>
+> “Those two, our Lord and Lady, connoisseurs of the sportive acts of creation, maintenance, and dissolution, have ascended the excellent couch formed by the vast outspread body of the foremost serpent. Listening to the ear-delighting words—‘Om, Tat, Sat,’ and the like—of their child, the lotus-born Brahmā who rests in the lotus of His navel, they exchange smiles with one another.”
+
+The delight they experience in hearing the words of their child is itself described as “pleasing to the ear.” The proverb says: “What is sweet? A child’s speech. What is sweeter still? That very child’s speech again.” Thus the speech of one’s child is held sweeter than anything else.
+
+“**All of them, they say, are tightly embraced by Your own corresponding manifestations and forms.**” In the words “all of them,” the word “all” gathers together three classes: the essential nature intended by the word “form” in the first pāda; the primordial divine body established in Paramapada and mentioned in the second pāda; and all the avatāra bodies referred to in the third pāda by “the other forms.”
+
+The word “all” deliberately recalls Parāśara’s vow: “In every avatāra, Śrī is inseparable from Viṣṇu.” The opening of the *Raghuvaṃśa* describes Pārvatī and Parameśvara as eternally united “like word and meaning”; the same inseparability applies still more properly to Viṣṇu and His Wife.
+
+At the end of the *Varadarājapañcāśat*, a morning verse addressed to the beloved arcā-form says:
+
+> अशिथिलपरिरंभैराहितामिन्दिरायाः कनकवलयमुद्रां कण्ठदेशे दधानः । फणिपतिशयनीयादुत्थितस्त्वं प्रभाते वरद सततमन्तर्मानसं सन्निधेयाः ॥
+>
+> “O Varada! At dawn, rising from the serpent-lord’s couch while bearing upon Your neck the mark impressed by Indirā’s golden bracelet through Her unrelaxed embraces, may You ever remain present within my mind.”
+
+This describes the two divine forms lying upon the Śeṣa-couch in a close embrace. One should compare Rāma’s words to Sītā in the *Uttararāmacarita* (1.27):
+
+> किमपि किमपि मन्दं मन्दमासक्तियोगादविरलितकपोलं जल्पतोरक्रमेण । अशिथिलपरिरंभैर्व्यापृतैकैकदोष्णोरविदितगतयामा रात्रिरेव व्यरंसीत् ॥
+>
+> “Speaking slowly of one thing and another in no fixed order, cheeks never separating because of their intimate union, each with one arm occupied in an unloosened embrace, we did not know the passing of the watches; the whole night simply came to an end.”
+
+The ācārya’s verse concerning Varada and Mahādevī deliberately recalls the mode of description in Bhavabhūti’s verse.
+
+It also recalls the end of the second canto of the *Kumārasambhava*, where Kāma is described as having his neck marked by Rati’s bracelet:
+
+> रतिवलयसनाथे ... कण्ठे ॥ (2.64)
+>
+> “[With] his neck adorned by the mark of Rati’s bracelet…”
+
+The ācārya explains the great poet’s intention. Kāma approached Indra without embarrassment while still bearing on his neck the visibly fresh, moist impression of Rati’s bracelet. His neck was not literally “accompanied by Rati’s bracelet”; rather, a few moments earlier a tight embrace from his beloved had left upon it the moist mark of the bracelet on her lotus-hand. The lion among poets, the ācārya, thus reveals the heart of the emperor among poets.
+
+The present verse follows Parāśara’s statement:
+
+> विष्णोर्देहानुरूपां वै करोत्येषाऽऽत्मनस्तनुम् ।
+>
+> “She indeed fashions for Herself a body corresponding to the body of Viṣṇu.”
+
+This is the force of the words “by Your corresponding forms and manifestations.” Whenever Bhagavān, for the welfare of the world, assumes some divine body—whether in response to the wishes of devotees who are His very selves or simply by His own free will—She cannot tolerate even for a single moment the danger of being without close embrace with that body of Her beloved. At that very instant She assumes for Herself a corresponding body and, embraced by the newly assumed divine body of Her Husband, remains tightly clasped to Him.
+
+Thus every one of the *vibhava* forms assumed by the Husband is immediately embraced by a corresponding form assumed by the Goddess. This is the meaning of Her *anapāyitva*, Her inseparability: for every avatāra body of Viṣṇu, She assumes the appropriate corresponding body and is never separated from Him.
+
+In the introductory verse to a hymn describing the many avatāras, the ācārya says:
+
+> यद्भावेषु पृथग्विधेष्वनुगुणान् भावान् स्वयं बिभ्रती यद्धर्मैरिह धर्मिणी विहरते नानाकृतिर्नायिका ।
+>
+> “In the diverse states He assumes, She Herself assumes corresponding states; bearing His dharmas, the sovereign Lady moves here through manifold compassionate activity.”
+
+The word *svayam*, “Herself,” is significant. It indicates that She does not wait for the Husband to command or prompt Her. Since She cannot endure even the possibility of a momentary interruption in the rule that She remain eternally and tightly united with every one of His forms, She spontaneously and immediately, without even a moment’s delay, assumes the corresponding state. Just as the shadow of a newly assumed body would instantly follow that body inseparably, She too assumes the matching form and is at once tightly embraced with His new manifestation.
+
+Yāmunācārya’s intention in the present verse is correspondingly easy to understand. As Hari sports freely by assuming ever new forms, whatever forms He takes up as the instruments of that sport are, at that very instant, matched by Your assumption of corresponding forms; through those manifestations, each new form of the Husband remains tightly embraced by each new form of You.
+
+Parāśara’s programmatic declaration “In every avatāra, Śrī is inseparable from Viṣṇu” therefore means more than merely that the essential natures of the divine Husband and Wife are eternally united. Nor does it mean only that their primordial, eternally established divine bodies remain united. Rather, every single form assumed by the couple in every avatāra is assumed together, by their mere will, in a state of close embrace.
+
+In the eighth chapter of the first aṃśa of the *Viṣṇu Purāṇa*, Parāśara first declares:
+
+> नित्यैवैषा जगन्माता विष्णोः श्रीरनपायिनी । यथा सर्वगतो विष्णुः तथैवेयं द्विजोत्तम ॥
+>
+> “This Śrī is eternally the Mother of the world, inseparable from Viṣṇu. Just as Viṣṇu is all-pervading, so too is She, O best of twice-born men.”
+
+He then explains at length that husband and wife are eternally inseparable in essential nature, divine body, manifestation, and all-pervasiveness. It is therefore plain that this passage stood in the hearts of both ācāryas as their foundational authority.
+
+Parāśara’s further statement “She is eternally the bearer of His dharmas” is directly followed in the avatāra-hymn’s introductory verse by “bearing His dharmas, the sovereign Lady moves here…” The word *nānākṛti* there should not be understood merely as “possessing many different shapes.” As explained in our commentary on the *Daśāvatāra-stotra*, with the *Śrīguṇaratnakośa* verse beginning “Mother Maithilī” as illustration, the intended sense is rather that She performs an even greater multiplicity of compassionate activities (*kṛtis*) than the Lord. Thus, although She is like Him in divine attributes, a contrast is suggested in the abundance of Her acts of grace.
+
+The hymn began in its first verse with “the Lord of serpents is the couch.” Here, at the very conclusion, the description of the couple in close embrace implicitly brings that couch back into view and thus completes the composition by returning to its beginning. One should again remember the *Śrīstuti* verse:
+
+> शेषश्चित्तं विमलमनसां मौलयश्च श्रुतीनां सम्पद्यन्ते विहरणविधौ यस्य शय्याविशेषाः ।
+>
+> “Śeṣa, the minds of the pure-hearted, and the crowns of the Vedas become special couches for His sportive movement.”
+
+**End of the commentary on Verse 4.**
+
+---
+</details>
 </details>

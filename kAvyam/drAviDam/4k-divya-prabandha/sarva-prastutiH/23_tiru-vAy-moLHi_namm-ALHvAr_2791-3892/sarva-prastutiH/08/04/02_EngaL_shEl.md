@@ -279,4 +279,9 @@ See nampiLLai‘s vyAkyAnam.
 - *allAl yAvar maRRu en amar thuNaiyE* – There is no one else other than emperumAn who is a matching companion. Others pretend like companion, but end up strangling my neck, only to lead me to disaster.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எங்கள் செல்சார்வு யாமுடை யமுதம் இமையவரப்ப னென்னப்பன் பொங்கு மூவுலகும் படைத்தளித்தழிக்கும் பொருந்து மூவுருவனெம்மருவன் செங்கயலுகளுந் தேம்பணை புடைசூழ் திருச்செங்குன்றூர்த் திருச்சிற்றாறு அங்கமர்கின்ற ஆதியானல்லால் யாவர் மற்று என்அமர் துணையே? Verse. Our journey's resort; our own nectar; the Father of the celestials; my Father; He who, as the fitting three forms, creates, protects, and destroys the surging three worlds; my kinsman — He, the Primal One (Āti), who dwells there at Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr, girt by honeyed fields where red carp leap — apart from Him, what other close companion have I? Commentary. (எங்கள் செல்சார்வு) Apart from Him who dwells at Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr — a place encircled by thickets of fragrant-blossomed trees with abundant palāśa foliage, dark and cool, its waters mingled with honey and thronged with fish delighting in their play (mada-mudita-mīna-ākula-madhu-miḷita-salila-śītaḷa-śyāmala-bahulapalāśa-surabhi-kusuma-taru-nikara-parivṛta) — who is our goal (prāpya), our object of enjoyment (bhogya), the sovereign of the immortals that know no languor, my master (svāmin), whose sport (līlā) is the creation, protection, and dissolution of all the worlds, of the three-form (trimūrtirūpa) manifestation, hard for hostile folk to look upon (pratikūla-janadurdarśa), and the cause of all (sarva-kāraṇa) — apart from Him I have no other companion — so he says.
+</details>
 </details>

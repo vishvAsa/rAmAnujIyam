@@ -331,4 +331,9 @@ Saying that I am placing my beautiful face in my hand and becoming weakened, you
 ऎत्तैन भवनालु उन्न तिरुक्कुरुंगुडि नंबि यॊक्क ऎर्रटि दिव्य कमल नयनालु, सन्ननि नडुमु, अतडि स्वरूपमु, अतनि भुजालपै जालुवारे दट्टमैन शिरोजालु चूसिन तरुवात, अतडि स्वरूपमु ना मुंदु निलबडि उंडि नन्नु बलहीनमु चेस्तुंडगा,  ई बलहीनतकु दारितीसे यत्नाललो नन्नु तोसिन तल्लुलु, इप्पुडु कोपगिस्तुन्नारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கையுள் நன்முகம் வைக்கும் நையுமென்று அன்னையரும் முனிதிர், மைகொள் மாடத் திருக்குறுங்குடி நம்பியை நான்கண்டபின், செய்யதாமரைக் கண்ணு மல்குலும் சிற்றிடையும் வடிவும், மொய்ய நீள்குழல் தாழ்ந்ததோள்களும் பாவியேன் முன்நிற்குமே. Verse. “She lays [her] fair face in [her] hand; she pines” — [so] you, mothers, chide [me]. After I beheld the Nampi of Tirukkuṟuṅkuṭi of dark[-blue-hued] mansions, the red lotus-eyes, and the [broad] hips, and the small waist, and the [whole] form, and the shoulders over which the dense, long tresses fall — stand [ever] before me, the sinner! Commentary. (கையுள்) Downcast (viṣaṇṇā), she lays in her hand [her] tender (sukumāra) face, which cannot [even] bear the touch of a hand; she will grow utterly sunk (atyantam avasannā) — [so] you, [my] mothers, like strangers (anya), reproach [me]. After I beheld the Nampi of Tirukkuṟuṅkuṭi, whose mansions are dark (mai) with the blue-hued radiance (nīla-varṇa-tejas) of the Nampi's sacred body — the red lotuseyes, and the broad hips (nitamba), and the slender waist, and the peerless (nirupama) form, and the shoulders over which the beautiful tresses fall — these stand before me, who wrought the sin of [being parted after] experiencing them, and torment [me] — so she says.
+</details>
 </details>

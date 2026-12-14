@@ -88,3 +88,72 @@ title = "35 तिरोधानानुपपत्तिः वादः"
 वत्सकुलजलधिकौस्तुभ नृसिंह गुरुसुतेन सिंहदेवेन कृतायां शतदूषणीटीकायां पञ्च(षट्त्रिं)त्रिंशो वादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 35 — The Incoherence of the Concealment of Brahman (*Tirodhānānupapatti-vāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> यन्मायामोहितात्मनो यान्मायामोहितं विदुः ।
+> तत्प्रपद्य तदुक्तोयं तिरोधिरवधूयते ॥
+
+“Having taken refuge in Him whom those deluded by His māyā regard as obscured by māyā, we now reject the concealment asserted of Him.” [The opening verse is transmitted with irregular forms; its sense is given contextually.]
+
+Those who profess to know Brahman but in truth injure Brahman say that **Brahman's intrinsic nature is concealed by ignorance**. What, then, is this concealment? Does it mean removing the connection of Brahman with the senses? Removing Brahman from the objects of sense-produced cognition? Excluding Brahman from **all** cognition? Preventing Brahman from becoming the object of its own cognition? Destroying its self-luminosity itself? Turning an intrinsically clear nature into something unclear? Removing a feature constituting the collection of conditions required to illuminate Brahman? Or some wholly different, “indefinable” thing?
+
+**First possibility: severance of connection with the senses.** This is impossible. Does “connection” mean **every sort** of relation, or a particular one? If every relation, there could not even remain such relations between Brahman and the senses as the status of substrate of superimposition and the status of what is superimposed; the senses themselves would then be unestablished. In that event, why would one need to remove their relation to Brahman? You may say that the nonestablishment of the senses is no fault in your school. But you do not admit the collapse of every empirical establishment through the very order of understanding on which it depends. Otherwise ordinary perceptual dealings, the inferences based upon them, and the rest of daily practice would all become untenable. Vedic statements about the **production** of the senses would also be contradicted.
+
+If a **particular** relation is intended, do you deny all particular kinds or only some? Denying them all has already been answered: that which is wholly without differentiation is not a universal, as those acquainted with reasoning say. If some kinds are denied, is the allegedly denied relation merely a conjunction or something similar **not** suited to producing knowledge, or is it distinguished by being suited to knowledge? In the first case the word “concealment” is inappropriate; such a relation would in any case be unavoidable in Brahman, the all-pervading substrate of everything. In the second, is that suitability removed **everywhere**, or solely with respect to Brahman? If everywhere, perception and other forms of cognition cease to be possible. If only for Brahman, is the concealment someday removed, or never removed?
+
+If removable, Brahman must eventually become an object of sensory perception, contrary to passages such as:
+
+> अद्रेश्यमग्राह्यम् ।
+
+“Not perceptible, not graspable.”
+
+You would also incur the consequences, alleged by your own side, that what is seen is unreal or inert. The scriptural statements about Brahman would become mere repetitions of what the senses can disclose. But if the concealment is **never** removed, ignorance-founded superimposition, whose existence you tie to the concealment, will be eternal; and your teaching that ordinary perception apprehends bare existence would also be undermined.
+
+**Second possibility: exclusion from sense-cognition.** This fails for the same reasons. Moreover, does the cognition you admit to be sense-based apprehend the world **together with the substrate** upon which it is supposedly superimposed, or without the substrate? On the first alternative, just as illusory silver cognition includes the presented “this” underlying silver, the substrate must be present to cognition along with the imagined world. How could it be removed from that cognition? On the second alternative, you contradict your own theory and admit an illusion without a substrate. You do not propose any separate substrate of the world outside Brahman.
+
+**Third possibility: exclusion from all cognition.** This is equally impossible. On the principle just explained, every cognition of a superimposed appearance also involves its substrate. Otherwise how could your disputes and inquiries concerning Brahman's non-inertness, self-luminosity, existence, and other properties ever begin?
+
+**Fourth possibility: excluding Brahman from being its own object.** You do not yourself allow Brahman to be its own cognitive object in that fashion. If you did, you would make Brahman directly *seen*, and in the state without concealment there would be a real differentiation between being a subject and being an object, contradicting the strict doctrine of the distinctionless.
+
+**Fifth possibility: destruction of self-luminosity.** By “self-illumination” do you mean a further light which apprehends Brahman, or Brahman's own nature? The first has already been answered. In the second, does “destroying self-luminosity” mean annihilating a luminosity which already exists, or obstructing the arising of one not yet produced? The former makes Brahman destructible, conflicts with scripture, and brings back the problem of an illusion without a substrate. The latter denies Brahman's beginninglessness. Moreover, ignorance that destroys the intrinsic nature of Brahman would itself be left without a substrate in which to reside. If it could exist independently of Brahman, its existence would have to be real.
+
+**Sixth possibility: making what is clear unclear.** It is impossible to impose the absence of manifestness upon the self which is inherently immediate to itself. Otherwise the self's very nature would be abolished. One also cannot formulate greater distinctness as an additional feature of an entity taken to be changeless and without qualities. If you say that “clarity” means becoming the object of a special mental modification produced by Vedānta, then if no additional illumination results, the modification accomplishes nothing—like a continuous series of the same awareness. If there is new illumination, the supposedly qualificationless entity must possess a distinction after all.
+
+**Seventh possibility: deprivation of the conditions of manifestation.** The self-luminosity which constitutes Brahman's nature is not something to be produced; it needs no assemblage of conditions. You do not admit a distinct luminosity, whether located in Brahman or elsewhere, that makes Brahman an object. If you do, you must face the unwanted consequences of attributing qualities and perceptibility to Brahman. If the distinct luminosity is unreal, a causal assemblage directed toward it is pointless. Besides, the interruption of causes for generating **erroneous** cognition is not normally considered a defect. This seventh theory is especially difficult for those who deny that the absence of an obstruction can be a relevant causal condition.
+
+**Eighth possibility: an otherwise indefinable concealment.** This is a desperate alternative. Is Brahman, its supposed substrate, **opposed to manifestation**, favourable to it, or indifferent? If opposed, all the earlier contradictions return. If favourable, how could it need assistance when its luminosity is unproduced? If luminosity must be produced, the earlier objections return. If the nature itself favours manifestation, calling the alleged condition “concealment” becomes inappropriate; and if it is already manifest, how can there be superimposition?
+
+You might say that superimposition everywhere requires a **manifest** substrate. Then why labour to posit concealment at all? If you respond that a substrate known exactly as it is cannot support superimposition, that also fails. A completely distinctionless self-luminosity cannot, even by the alleged power of ignorance, appear in a form contrary to its own nature; if you allow that possibility, both its qualificationlessness and its intrinsic self-luminosity are lost. If Brahman is indifferent, the alleged “concealment” is as useless as the proverbial teat on a male goat.
+
+**An objection against our own system.** You may say that in our position the intrinsic natures of the individual self and Brahman are self-luminous and are nevertheless, by common admission, concealed by ignorance in the form of karma and by *māyā* comprised of the three guṇas and of sins resulting from karma. Otherwise all saṃsāra would cease. Therefore we must admit the same concealment and suffer the same objection.
+
+**Reply.** The suffering of the objection is yours, while we remain unaffected. Brahman's intrinsic nature, although self-luminous, is not thereby directly illuminated to **another** self; it is known to that other through knowledge belonging to the other. Likewise, the intrinsic nature of each individual self shines by itself **to that very self**, but becomes an object for another only through the other's act of knowledge. It is thus coherent to speak of concealment as **obstruction of the arising or expansion of knowledge about** a given self. Brahman never loses His own self-manifestness or omniscience, since He is forever manifest to Himself.
+
+The individual self, too, is self-present, although superimposition of bodyhood and other conditions occurs in that very self. This is no contradiction for us. A substrate need not illuminate **every relevant differentiating attribute** for an error to be possible. What is concealed are precisely those features whose illumination would oppose the false identification. Consider the illusion of silver in mother-of-pearl: the underlying “this” is presented, while the shell's **difference from silver**, established by mother-of-pearl's own features, is not apparent. Likewise, though the self is intrinsically different from the gross, composite, impermanent, mutable, and inert body, that difference need not be apparent when its essential nature is apprehended only in general. The opposite bodily characteristics may therefore be superimposed when the marks that distinguish the self—partlessness, immateriality, eternality, changelessness, self-luminosity, and the like—are not clearly cognized.
+
+You say that your own doctrine can allow concealment in the same way. Not so, since on your theory Brahman lacks the relevant distinguishing qualities altogether. You may reply that their very absence assists the failure to perceive them. Then the concealment is **eternal**, and so must be the superimposition: a failure to reveal qualities that are wholly nonexistent cannot at some later point be lifted by knowledge revealing them. To make absent qualities appear as genuine attributes of Brahman at the time of liberation would turn true knowledge into erroneous knowledge, with liberation again impossible.
+
+If you say that Brahman's intrinsic nature itself simply appears in different ways, ask whether that varying manner of appearance **is identical to the intrinsic nature**, or something distinct from it. If identical, it should already have been manifest. If distinct, the later cognition would still be exposed to the very illusion you seek to remove. This is a dilemma from which the proposed doctrine cannot emerge.
+
+Consequently concealment can be spoken of consistently in either of two ways: if something is intrinsically without qualities but **inert**, there can be concealment of its intrinsic nature; or, if it is self-luminous **and possesses real qualities**, there can be concealment of those qualities. But for an eternally self-luminous, wholly qualificationless being, which is not even an object of another cognition, there is no coherent sense in calling anything its “concealment.”
+
+> इति शतदूषण्यां तिरोधानानुपपत्तिः पञ्चत्रिंशो वादः ।
+
+“Thus ends the thirty-fifth debate, on the incoherence of concealment.”
+
+**Explanation of the vāda**
+
+Deśika separates **not knowing the true nature of a thing** from **the nature itself being hidden or destroyed**. Viśiṣṭādvaita allows the former: the self remains self-aware but does not apprehend all of its own distinguishing properties, and a person can therefore misidentify the self with the body. Strict Advaita faces a harder task, according to Deśika, because Brahman is held to be eternally self-revealing and devoid of any differentiating qualities. If Brahman is already completely manifest, what remains to be concealed? If its own luminosity is suppressed, the alleged immutable Brahman changes or disappears. The various definitions of *tirodhāna* offered by the opponent do not solve that tension.
+
+---
+
+---
+</details>
+
+</details>

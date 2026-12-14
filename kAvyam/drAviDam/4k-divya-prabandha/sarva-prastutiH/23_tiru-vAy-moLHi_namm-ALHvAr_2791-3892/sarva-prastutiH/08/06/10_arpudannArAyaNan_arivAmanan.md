@@ -231,4 +231,9 @@ See nampiLLai‘s vyAkyAnam.
 - *nal pugazh …* – First explanation – AzhwAr is standing in thirukkadiththAnam which is having kalpaka tree forest which resounds with the four vEdhams chanted by vaidhikas who are ananya prayOjanas, and further, he is seated in my heart; alternative explanation – emperumAn who is nArAyaNan, ari, vAmanan and aRpudhan who is from thirukkadiththAnam, is standing and fittingly residing in my heart.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அற்புதன் நாராயணனரி வாமனன், நிற்பது மேவி யிருப்பதென் னெஞ்சகம், நற்புகழ் வேதியர் நான்மறை நின்றதிர், கற்பகச் சோலைத் திருக்கடித்தானமே. Verse. The wondrous One, Nārāyaṇa, Hari, Vāmana — the place where he stands and abides by choice is my heart, and Tirukkaṭittāṉam of wish-tree groves, where the four Vedas of the well-famed Vedic [brahmins] resound. Commentary. (அற்புதன்) Thus [the Āḻvār says that] the place where [the Lord] stands and abides by choice — a place exceedingly dear to him (atyantam abhimata) above all the sacred cities, beginning with the sacred Realm and the sacred ocean of milk — is my heart [together with Tirukkaṭittāṉam], so he says.
+</details>
 </details>

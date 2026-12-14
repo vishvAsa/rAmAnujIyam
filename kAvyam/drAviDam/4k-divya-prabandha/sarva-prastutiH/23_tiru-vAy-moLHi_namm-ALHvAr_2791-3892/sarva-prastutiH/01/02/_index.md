@@ -344,4 +344,11 @@ After enjoying bhagavAn’s supremacy fully, AzhwAr starts explaining the means 
 भगवान् यॊक्क आधिपत्यान्नि पूर्तिगा आस्वादिंचिन पिदप, आळ्वार् ई पदिगंलो आ भगवानुडिनि पॊंदे मार्गालनु विवरिंचडं प्रारंभिस्तुन्नारु. तानु अनुभविंचिन विषयं यॊक्क गॊप्पतनं कारणंगा, आळ्वार् इतरुलतो आ विषयान्नि पंचुकोवालनुकॊनि ई संसारुलवैपु चूस्ते, वाळ्ळु  प्रापंचिक विषयाललो पूर्तिगा मुनिगिपोयि उन्नारु. गॊप्प दयतो वाळ्ळकि सहायं चेयालनुकुन्नारु. भौतिक आसक्ति  वदुलुकोवालनि, भगवान् पट्ल भक्तिनि पॆंचुकोवालनि वाळ्ळकि बोधिंचारु.
 </details>
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction to the decade (*Avatārikā*)**
+
+In the second *Tiruvāymoḻi*, having contemplated the supreme transcendence (*paratva*) of the Lord, the Āḻvār is overwhelmed by the excess of joy born from that experience and cannot live without conversing about Him with others, as in “Enlightening one another” (बोधयन्तः परस्परम्; *bodhayantaḥ parasparam*, Bhagavadgītā 10.9). Finding none who are his equals in that enjoyment, he longs to reform everyone so that they will become fit companions and he may experience the Lord together with them. Considering how he might reform them, he reasons: “Conscious beings naturally abandon what they recognize as bad and accept what they recognize as good. Therefore I shall show them the faults in whatever they cling to and the excellence of the Lord's auspicious qualities.” He accordingly teaches the defects of impermanence and the like in the things they have embraced, describes the Lord, who is free from every imperfection, full of every auspicious quality, and worthy of everyone's desire, and explains the removal of obstacles to seeking Him together with all the other accessories necessary for worship. He thus instructs them: “Worship Him in this way,” teaching the discipline of loving devotion (*bhakti-yoga*).
+</details>
 </details>

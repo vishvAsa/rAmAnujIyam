@@ -305,4 +305,9 @@ When asked “what did he capture from you?”, she is accounting them here.
 - *seyya vAyum karum kaNNum payappUrndhE* – As the ocean, mountains, cities etc will transform to single water body during total deluge, her whole body became pale. As poison spreads in the body, while seeing, in front of the eyes, the paleness spread abundantly.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என் செய்யு மூரவர் கவ்வை தோழீ! இனி நம்மை, என் செய்ய தாமரைக் கண்ணனென்னை நிறை கொண்டான், முன்செய்ய மாமை யிழந்து மேனி மெலிவெய்தி, என்செய்ய வாயும் கருங்கண்ணும் பயப்பூர்ந்தவே. Verse. What [now] can the townsfolk's gossip do to us, O friend? My red-lotus-eyed one has taken away my [modest] reserve (niṟai). Having lost the fair complexion I had before, [my] body grown wan, my red mouth and dark eyes are [now] o'erspread with pallor (payappu). Commentary. (என் செய்யும்) The Lord, showing [me] his beautiful sacred eyes — utterly cool (atiśītaḷa), enchanting to all beings (sarva-sattva-manohara), like the red lotus (aruṇa-kamala-sadṛśa) — vanquished me and went [away]. Not obtaining union with him, I have lost the brightness (aujjvalya) born of that union (tat-saṃśleṣa-janita), [my] body has grown wan, and my red mouth and dark eyes, which had freshened [in beauty] through that union, are [now] o'erspread with pallor. What, henceforth, can the townsfolk's gossip do to us, O friend? — so she says.
+</details>
 </details>

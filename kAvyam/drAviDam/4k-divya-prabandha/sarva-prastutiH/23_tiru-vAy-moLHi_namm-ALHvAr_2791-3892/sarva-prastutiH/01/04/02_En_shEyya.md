@@ -425,4 +425,22 @@ bhattar was staying in thirukkOshtiyUr and there were two sishyas of his who wer
 - *vidhiyinamE* – there is no other way (from our side). piLLai thirunaRaiyUr araiyar says “parAngusa nAyaki says ‘even though we have nothing in our side to achieve our desires (service to you), why are you hesitating?'”
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+O flock of cuckoos! Will you not be my messengers to the Lord of red-lotus eyes? What harm, if you tell Him? ‘By the whole heap of karma I did before, I did not earlier strive to do intimate service beneath Your feet — must I now be cast away? What a fate!’ (Enseyya) When those herons still did not go, she turns to some cuckoos: ‘If you were to tell my plight to Him who conquered me by His beauty and made me His servant, what harm could it do?’ And when these too did not go, taking them to be lingering only to hear the message before setting out, she says: ‘Tell Him this — “By my sin of former births I did not earlier earn the good fortune to render service at Your feet. Must I now depart, cast away from Your feet? What a fate!”’ TRANSLATOR’S NOTE The heroine’s self-reproach is theologically pointed: she blames not the Lord but her own past karma for the separation. This is the devotee’s characteristic stance — ākāṅkṣā (longing) mixed with humility — rather than accusation.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O flock of cuckoos! If you would go as my messenger and speak even one word to my Lord of beautiful red-lotus eyes, what harm would it do you? Have I been destined to stay apart because, through all the terrible karma I formerly committed, I did not strive beforehand to perform intimate service beneath His feet?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the second verse she tells some cuckoos what they should say when they approach the Lord as messengers.
+
+**Vyākhyāna:** “My Lord of red-lotus eyes”: He once looked with affectionate tenderness, as though saying “Your self and everything belonging to it are mine,” and looked with a special dignity that subdued the heroine. Alternatively, He won her to His service by His affectionate glance at their union. If you convey just one word on behalf of me who am so distressed, what loss could befall you? Is not relieving someone else's anguish a worthy achievement? “O cuckoos in a flock”: You never part, like our company before separation; you at least should be worthy of this name. “Through past deeds ...”: Owing to the mass of grievous sins stored up from beginningless time, did I fail to accumulate merit that would qualify me to perform the most intimate service at His feet, and must I therefore perish through separation? Even those who have nothing they can claim as their own are surely deserving of pity. “We who are fated” means “we sinners”; it may also be understood as “such is fate.”
+</details>
 </details>

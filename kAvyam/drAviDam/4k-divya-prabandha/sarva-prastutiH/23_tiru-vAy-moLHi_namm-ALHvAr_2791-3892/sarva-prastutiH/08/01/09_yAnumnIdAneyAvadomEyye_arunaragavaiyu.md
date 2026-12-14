@@ -289,4 +289,11 @@ emperumAn asks “Can I do anything just because you are scared?” AzhwAr says
 - *vAn uyar inbam manni vIRRirundhAy …* – Instead of being here \[in this samsAram\], you have a particular presence in nithyavibhUthi (paramapadham) where you remain perfectly blissful, manifesting your supremacy; you should invite me there and grant me distinguished interactions with you.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+யானும் நீ தானேயாவதோ மெய்யே அருநரகவையும் நீயானால் வானுயரின்ப மெய்திலென்' மற்றை நரகமே யெய்திலென்' எனினும் யானும் நீதானாய்த் தெளிதொறும் நன்றும் அஞ்சுவன் நரகம் நானடைதல் வானுயரின்பம் மன்னிவீற்றிருந்தாய் அருளு நின்தாள்களை யெனக்கே. Verse. Is it truly so that I too am but you? If those terrible hells too are you, what does it matter whether I attain the bliss high as heaven or attain the other — hell? Even so, the more I grow clear that "I too am but you," the
+
+more greatly I dread my falling into hell. O you who abide enthroned in bliss high as heaven — grant your feet to me [alone]! Commentary. (யானும் நீ தானே) "If you have understood that all — your own essential nature (svarūpa) included — is but you, then is there any portion of you left unattained for you?" [If it be asked:] Since all is [governed by] you alone, when the matter is examined there is no difference between abiding here and abiding in the sacred Realm [of parama-pada]. Yet even so — though I have been made to understand that all is but you — I greatly dread this abiding [of mine here], which is a hell (naraka): the abiding in which I do not behold your being-as-you-are in the sacred Realm. "Grant your feet to me [alone]," he says.
+</details>
 </details>

@@ -103,3 +103,65 @@ title = "21 संविदनुत्पत्तिदूषणवादः"
 वत्सजलधिकौस्तुभ नृसिंहगुरु सुतेन सिंहदेवेन कृतायां शतदूषणीटीकायाम् एकविंशः समाप्तः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 21 — Refutation of the Claim That Cognition Is Never Produced (*Saṃvidanutpattidūṣaṇavāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> विविधविषयाकृष्टैर्वागादिभिस्सुलभागसां स्वयमुपनतं स्वान्तर्घ्वान्तं चिरस्य निरस्य नः ।
+>
+> भगवति हरौ प्रत्यक्तत्वान्तरात्मनि निर्भरप्रसृमरसुधाधाराकारा प्रसीदतु शेमुषी ॥
+
+May our understanding, like a richly flowing stream of nectar, become serene in Hari, the inner Self of all selves, after finally dispelling the inner darkness brought upon us by speech and other faculties attracted to the many objects that readily draw us into error.
+
+Against those who disregard even the contradictions in their own statements and deny the arising of cognitions attested by everyone, we ask: do you deny that **cognition presenting pots and other specific things** is produced, or do you deny the production of some quite different cognition which is free from every object?
+
+**Against the first alternative.** If a cognition of a pot exists eternally, then either the pot must have been presented to us even before it was made, or the cognitive presentation of the pot must have appeared later. The former is absurd and would make everyone omniscient at all times. The opponent answers that cognition always exists in itself and, through an appropriate assemblage of causes, comes later to present this or that pot. But if cognition is already wholly present, why are those causes required? “They establish a relation of object-awareness.” Where is the evidence for such a new relation apart from the specific act of knowing the object itself?
+
+Perhaps scripture proves cognition eternal, so the additional relation is posited to explain the role of causes. Is this relation a new characteristic of consciousness, or consciousness's eternally established nature? If **new**, it contradicts the opponent's refusal to admit real attributes or changes in consciousness. Calling it merely superimposed does not help: its very function of presenting an object is what needs explanation. If awareness of that superimposition requires another act of object-presentation, the process never ends. If somewhere such a presentation is real, the original problem returns. Nor can a superimposed object-presentation simply be unapprehended, which defeats its purpose. If it appears immediately by its own nature, without another cognition, the need for a causal assemblage disappears again, and all particular objects would have to appear continually.
+
+Consider your beginningless awareness that pervades the universe and is supposed to be the substrate of every apparent pot. You cannot say that the pot, superimposed on it, is established only by the occurrence of an additional relation supplied by causes: you admit no pot apart from this conscious substrate and do not make the pot's existence consist only in such a relation. It follows that the appearance of each pot would last throughout its alleged existence. To whom is it manifest? If to one subject on the basis of a single consciousness, why not to all? You hold the entire world to be superimposed on the **same** consciousness.
+
+If you multiply apparent cognitions to explain why some subjects know what others do not, but make all these cognitions unreal and establish no real consciousness beyond them as their witness, the position approaches the doctrine of universal voidness. If the underlying cognition is real but only its numerical plurality is illusory, the same objects must be manifest everywhere, as the one moon's marking is visible in each of its reflections. And if you deny a genuine relation between seer and seen to dismiss the world, you cannot consistently introduce just such a relation in order to explain object-awareness. Thus the theory of unproduced cognition must accept either **no apprehension of objects** or apprehension of every object for as long as it exists.
+
+**Objection.** How can cognition originate when no antecedent absence of it has ever been known? A cognition cannot experience its **own prior absence**: before arising it is not there to know anything, while after its arising the prior absence has ended. Nor can another cognition know that prior absence, for the absent cognition has not been independently established as its counterpositive; and you reject the notion that a self-luminous cognition can itself be an object of another.
+
+**Answer.** An antecedent absence of cognition can be understood both through one's own experience and through other evidence. We say, “Until that time I did not know anything of it.” This judgment takes account of one's own previous failure to know. Knowing that something **was** absent is not invalid merely because that absence is now past. Memory and inference continually apprehend past and future facts. Correct knowledge is knowledge that does not misrepresent its object—not necessarily knowledge numerically simultaneous with its object. Otherwise an error presenting an illusory silver at the very time the appearance occurs would have to be counted valid.
+
+What means of knowing apprehends cognition's prior absence? Use the same means with which you apprehend the absence of a pot. If an eligible non-apprehension is included in perception or is treated as a separate means, it can function here too. You can learn in the morning that an elephant was **not** present somewhere during the night; likewise, recollection of an earlier non-apprehension can ground the judgment that knowledge had not arisen at the earlier time. One can assign whatever customary epistemological label is appropriate; the point is that the cognition is possible.
+
+Nor is the earlier lack of a recollection always explained by destruction of mental dispositions. Deep sleep cannot destroy every disposition, for otherwise no one would recognize friends, enemies, children or even familiar organs after waking. The result would be a complete collapse of ordinary recognition. Nor is a disposition impossible merely because one did not attend distinctly to a particular object or to the ego; by your account consciousness as such lacks all these determinations, yet recollection occurs. Even indistinct experiences, such as experiencing darkness, may be remembered.
+
+The previous absence of cognition may also be inferred or established through the cognition of another person. If cognition were never an object of knowledge, your own verbal argument could not establish that its prior absence cannot be known, for that argument necessarily turns upon knowledge of a particular cognition as counterpositive. Teachers speak because students **do not yet know** what they teach; disputants present arguments because their opponents have not apprehended them; an individual can say “I do not know” and seek instruction. The distinctions between learned and unlearned people, and the point of commandments to gain knowledge, presuppose intelligible instances of knowledge not yet arisen.
+
+Thus a future cognition's absence may be learned through present appropriate non-apprehension; its previous absence through memory or inference; and the absence of another's cognition through inference or related means. Its antecedent absence is not unknowable.
+
+**Final objection.** Viśiṣṭādvaita too accepts eternal *dharma-bhūta-jñāna*; speaking of its origin or destruction contradicts your position. **Answer.** The knowledge which belongs eternally to the self is a reality with characteristics and different states. Accordingly, specific object-presenting states arise when their proper conditions come together. There is no contradiction between the enduring possession of the attribute of knowledge and the arising of a particular disclosure of an object. Even unproduced things may have changes of state, as the opponent's ignorance and our material nature illustrate.
+
+To infer that consciousness cannot undergo state-changes because its substance is unoriginated fails for the reasons just given. If the conclusion concerns **real states**, the opponent lacks the necessary example of an acknowledged real change; if only illusory states, the opponent has already accepted apparent differences of awareness. Likewise specific object-cognitions can **cease**, as deep sleep and liberation on the opponent's premises would require. The absence of a cognition after it ends is no more impossible to establish than its earlier absence.
+
+The *Śrībhāṣya* clarifies the language of origin and setting: 
+
+> तमिममिन्द्रियद्वारकज्ञानप्रसरमपेक्ष्योदयास्तमयव्यपदेश
+
+“The expressions ‘rising’ and ‘setting’ [of knowledge] have reference to the expansion of knowledge through the senses.”
+
+**Against the second alternative.** A wholly objectless cognition, different from the self called “I,” is not actually found. Its existence in liberation has been rejected elsewhere; the claim that it is found in sleep, intoxication or unconsciousness is mere assertion. The self may then manifest in its own nature even without apprehending external objects, but the self is not a bare contentless consciousness: it is known as an inner subject possessing such characteristics as inwardness and bliss. We do not affirm anywhere a wholly featureless self-disclosure. In deep sleep the self's attribute-knowledge may be without external objects, yet it still has a subject in which it inheres; in the absence of any object it is not then manifest as an individual object-cognition. Hence no illicit recollection of unexperienced external objects is entailed.
+
+The general inference, “Experience is unproduced because it is experience,” is accordingly contradicted by perception and the other means of knowledge and undermined by the arguments already given. If the supposed subject is a non-objectual consciousness wholly distinct from anything commonly experienced, the subject is unestablished, or the opponent merely proves what has not been disputed.
+
+*Here ends the twenty-first vāda, refuting the denial of the origination of individual cognitions.*
+
+**Explanation in simple terms**
+
+Deśika distinguishes an enduring **capacity or attribute of knowing** from a **particular episode of knowing this pot, this thought, or this event**. The opponent says every cognition is really eternal, and different contents simply appear because of other conditions. Deśika asks what those conditions newly add. If they add a real state, cognition has changed. If nothing new happens, every object must always be known. The ordinary statement “I did not know this yesterday but know it now” makes sense, and teaching and inquiry depend on that distinction. The chapter does not say the self ceases to be conscious whenever it lacks some particular object-knowledge; it argues that the self's knowledge can have genuinely different object-presenting states.
+
+---
+
+---
+</details>
+
+</details>

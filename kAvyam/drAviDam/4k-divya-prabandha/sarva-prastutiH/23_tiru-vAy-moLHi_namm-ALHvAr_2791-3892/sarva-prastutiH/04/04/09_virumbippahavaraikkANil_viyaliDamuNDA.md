@@ -310,4 +310,32 @@ See nampiLLai‘s vyAkyAnam.
 - *alaRRi ayarppikkinRAn* – He made her constantly mutter about himself. Further, he bewildered her.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+விரும்பிப் பகவரைக் காணில் வியலிடம் உண்டானே! என்னும், கரும்பெரு மேகங்கள் காணில் கண்ணன் என்றேறப் பறக்கும், பெரும்புல ஆநிரை காணில் பிரானுளன் என்று பின் செல்லும், அரும்பெறல் பெண்ணினை மாயோனலற்றி அயர்ப்பிக்கின்றானே. Verse. If, [full of] longing, she sees the Bhāgavatas [holy ones], she says, “O you who swallowed the wide expanse!”; if she sees dark, great clouds, she flies upward, [crying] “Kaṇṇaṉ!”; if she sees a herd of cattle in the great meadow, she goes after [them], [crying] “the Benefactor is [there]!” — the wondrous one makes my hard-won girl rave and swoon. Commentary. (விரும்பி) If she sees those possessed of measureless knowledge of the Lord (aparimita-bhagavaj-jñāna-viśiṣṭa), and therefore indifferent to objects other than the Lord (bhagavad-vyatirikta-viṣaya-nirapekṣa) — since such indifference (nairapekṣya) can belong to none but the Lord — she says with reverence (sādara), “O you who swallowed the wide expanse!” If she sees dark, great clouds, she flies upward, [crying] “Kaṇṇaṉ, [Lord] of me his servant!” — taking the very excess of her love (prīty-atiśaya) for wings; and when [he] proves beyond her reach, she droops. Regaining her senses (labdha-saṃjñā), if she sees a very full herd of cattle, she goes after them, [crying] “the Benefactor is [there]!” Thus the wondrous one is making my hard-won girl rave and swoon — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+விரும்பிப்பகவரைக்காணில் வியலிடமுண்டானேயென்னும்
+கரும்பெருமேகங்கள்காணில் கண்ணனென்றேறப்பறக்கும்
+பெரும்புலவாநிரைகாணில் பிரானுளனென்றுபின்செல்லும்
+அரும்பெறல்பெண்ணினைமாயோன் அலற்றியயர்ப்பிக்கின்றானே.
+
+**IAST transliteration**
+
+virumpippakavaraikkāṇil viyaliṭamuṇṭāṉēyeṉṉum
+karumperumēkaṅkaḷkāṇil kaṇṇaṉeṉṟēṟappaṟakkum
+perumpulavāniraikāṇil pirāṉuḷaṉeṉṟupiṉcellum
+arumpeṟalpeṇṇiṉaimāyōṉ alaṟṟiyayarppikkiṉṟāṉē.
+
+**Verse translation:** When she sees those devoted to the Lord she rejoices, “He swallowed the vast world!” Seeing huge dark clouds, she almost flies upward, crying, “Kṛṣṇa!” Seeing a great herd of cattle she follows, thinking, “Our Lord is there!” The wondrous Lord has made this precious girl rave and swoon.
+
+**Commentary — introductory note:** The Lord does not stop here; he continues to cause pain to this daughter, so difficult to obtain.
+
+**Commentary — detailed explanation:** Seeing devotees who cling to the Lord and are indifferent to other objects, she lovingly approaches them and remembers the Lord who, unconcerned with himself, relieved the world's danger of dissolution; their indifference to worldly things prompts the remembrance. On seeing great black rain clouds, she imagines them to be the Lord and is so delighted that she seems ready to fly toward them. On seeing a large, handsome herd of cows, she follows, convinced that Kṛṣṇa, whose chief concern is blessing those who seek him, must be there alongside them. By revealing his affectionate character and other blessed qualities to a girl so rare and precious, he has brought her to incoherent cries and fainting.
+</details>
 </details>

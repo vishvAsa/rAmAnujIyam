@@ -261,4 +261,9 @@ See nampiLLai‘s vyAkyAnam.
 - *enRum … en sindhai uLAnE* – As he eternally resides in my heart, there is no room for fear.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திருச்செங்குன்றூரில் திருச்சிற்றாறதனுட் கண்ட அத்திருவடி யென்றும் திருச்செய்ய கமலக்கண்ணும் செவ்வாயுஞ் செவ்வடியுஞ் செய்ய கையும் திருச்செய்ய கமலவுந்தியும் செய்ய கமல மார்வுஞ் செய்ய வுடையும் திருச்செய்யமுடியு மாரமும் படையும் திகழ வென்சிந்தையுளானே. Verse. That sacred Lord whom I beheld within Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr — forever now, within my heart, shine his sacred red lotus eyes, his red mouth, his red feet, his red hands, his sacred red lotus-navel, his red lotus chest, his red raiment, his sacred red crown, his garland, and his weapons. Commentary. (திருச்செங்குன்றூரில்) He whom I beheld within Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr now abides in my mind, so that there shine forth: his sacred eyes, lovely as ruddy lotuses (ramaṇīya-tāmrakamala-sadṛśa); his sacred coral [lips] like red coral (vidruma-sadṛśa); his sacred feet like lotuses (kamala-sadṛśa); his sacred hands like lotuses; his sacred navel like a lotus (kamala-sadṛśa-nābhi); his sacred chest, reddened like a red lotus because it is overspread by the rays of the divine form of Indirā [Lakṣmī], who dwells in the temple of his own chest (nija-bhujaantara-mandira-indirā-divya-rūpa-mayūkha-abhibhūta); his divine yellow raiment  (divya-pītāmbara);  his  sacred  crown  of  consecration,  of unsurpassed radiant form (niratiśaya-tejo-rūpa-tiru-abhiṣeka); his divine pearl-garland (divya-mauktika-hāra); and his divine weapons — conch, discus, and the rest (śaṅkha-cakra-ādi-divya-āyudha) — so he says.
+</details>
 </details>

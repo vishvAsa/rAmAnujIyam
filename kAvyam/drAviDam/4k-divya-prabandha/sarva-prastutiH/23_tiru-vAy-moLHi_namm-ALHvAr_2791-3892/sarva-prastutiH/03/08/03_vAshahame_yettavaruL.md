@@ -283,4 +283,38 @@ See nampiLLai‘s vyAkyAnam.
 - *thadavum en kaigaL* – AzhwAr searching to catch emperumAn red-handed while he enters the house for stealing. Alternatively – when AzhwAr starts meditating upon emperumAn’s butter stealing act, his hands are not able to locate his eye. SrI rAmAyaNam ayOdhyA kANdam 42.34 “*rAmam mE anugathA dhrushti:*” (dhaSaratha says to kausalyA – My vision followed rAma to the forest). Can we retrieve that which was consumed by the ocean? How will my eyes which waited for 60000 years \[to see rAma\] return to me? \[Still, are they not your eyes?\] When something gets attached to an apt target, is there any point arguing based on ownership? “*adhyApi*” (even now) when their (eyes’) help is needed, they are not here to help. Even if I cannot see him, at least I will touch you who gave birth to him and feel his presence.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. “O chief of the celestials, who grants that [my] speech should praise [you]! O you who, [as] the cowherd, the mother's darling among the herdsfolk, releasing [smiles like] the beams of the young crescent moon, scooped and ate the milk-butter within [the house]!” — so my hands [grope and] fumble [seeking him]. Commentary. (Vācakamē) “Even as, being chief of the celestials, you showed the grace that [my] speech should praise you, so must you show the grace that I too may praise that beauty of yours — [the beauty] with which, opening your sacred coral [lips] so that the light of your pearl-[teeth] came forth like the beams of the ever-new full moon (abhinava-pūrṇa-candra-kiraṇa), you scooped and ate the butter” — so my hands fumble [seeking him] — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வாசகமேயேத்தஅருள்செய்யும் வானவர்தம்
+நாயகனேஎ!* நாளிளந்திங்களைக்கோள்விடுத்து*
+வேயகம்பால்வெண்ணெய்தொடுவுண்ட ஆனாயர்
+தாயவனேஎ!* என்றுதடவும் என்கைகளே.
+
+**IAST-style transliteration**
+
+vācakamēyēttaaruḷceyyum vāṉavartam
+nāyakaṉēe!* nāḷiḷantiṅkaḷaikkōḷviṭuttu*
+vēyakampālveṇṇeytoṭuvuṇṭa āṉāyar
+tāyavaṉēe!* eṉṟutaṭavum eṉkaikaḷē.
+
+**English translation of the pāsuram**
+
+“O Lord of the immortals, who grants that your praise may be uttered! O tender moon-faced one, who smilingly stole and ate butter from the cowherds’ bamboo houses! O mother to the herdsmen!”—so my hands stretch and search for you.
+
+**English translation of the commentary — Avatārikā**
+
+His hands long not only for their own proper work but also for the work of the faculty of speech.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Who grants that speech may praise”: although you are the ruler of the undeluded immortals, you give to speech itself the capacity to praise you; the hands too wish that you would let them worship you thus. “The young moon…”: entering the bamboo dwellings of the cowherds, you stole butter. Delighted at obtaining it, you smiled and ate it; your divine face glowed like the bright young moon, which grows toward fullness. Toward those cowherds you showed the affectionate concern of a mother.
+</details>
 </details>

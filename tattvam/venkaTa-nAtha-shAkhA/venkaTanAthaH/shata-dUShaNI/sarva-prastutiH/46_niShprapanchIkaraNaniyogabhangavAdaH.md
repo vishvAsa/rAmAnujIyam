@@ -92,3 +92,67 @@ title = "46 निष्प्रपञ्चीकरणनियोगभङ�
 इति वत्सकुलजलधिकौस्तुभ नृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणी टीकायां षट्चत्वारिंशोवादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 46 — Refutation of an Injunction to Make Brahman Worldless (*Niṣprapañcīkaraṇaniyogabhaṅgavādaḥ*)**
+
+**Expanded translation from the supplied Sanskrit**
+
+> आविर्भावतिरोभावजन्मनाशविकल्पवत् ।
+> यस्यैतदक्षयं नित्यं जगतं विष्णुमाश्रये ॥
+
+I take refuge in Viṣṇu, for whom this imperishable and enduring universe has the varying conditions of manifestation and concealment, birth and destruction.
+
+**The proposal of an injunction.** There are opponents who, dissatisfied even with the view that Vedic words principally enjoin action, and overlooking the fact that the Upaniṣads can fulfil their purpose simply by communicating the unsurpassed, intrinsically desirable Brahman, say that the already existent Brahman must itself be made **free of the universe**. That achievement, they say, is the object of a scriptural command, and is required for Brahman's purity. But a command of this kind has no authoritative sentence to establish it, and neither can its accompanying conditions be made coherent.
+
+First, we do not read any injunction saying, “One should make Brahman devoid of the universe.” Nor is such an injunction inferred from mentions of a result, a means, or a related demonstration. No accepted Smṛti usage requires us to infer such a Vedic sentence. An eternally inferred Vedic text is itself an untenable proposal; nor has anyone observed a practice of “making Brahman worldless” that could serve as the inferential mark of such a command. A command without a source of knowledge is not proved by asserting that it exists.
+
+The opponent responds that passages censuring perception of plurality, prohibiting plurality, describing Brahman as without qualities, and requiring the explanation of *māyā* as a material cause all support the injunction implicit in such statements as:
+
+> न दृष्टेर्द्रष्टारं पश्येः
+
+“You should not see the seer of seeing [as an object].” On his interpretation this commands one to produce Brahman as bare consciousness, stripped of distinctions between subject and object, and although Brahman is eternally established, its **worldless condition** can be produced by the prescribed activity.
+
+**Reply: where is the alleged commanding expression?** Each of the supposed supporting arguments has already been examined. In the claimed injunction itself, which word denotes Brahman, and which word denotes **making it worldless**? It may be said that “seeing,” “thinking,” “hearing,” and related words denote consciousness-Brahman and that the prohibitions on apprehending a seer, thinker, and the like denote making consciousness devoid of the world. But is that the meaning established by conventional linguistic usage? Is it a secondary meaning required by impossibility of the primary one? Or is it a technical convention created solely by the opponent's doctrine?
+
+It is not conventional usage: seeing and hearing are not synonyms of “Brahman.” They designate particular modes of cognition dependent on the relevant instruments; otherwise the several words would be redundant. A prohibition against “seeing the seer” does not thereby prescribe the destruction of the seer. Nor is a secondary meaning required, for alternative intelligible readings remain. For example, with the supplied word “different,” the statement may mean “one should not see the seer as different from seeing,” where the point is the close relation between the self and its knowledge. It would not establish that either is unreal.
+
+Without that supplied word, one may take “seer of seeing” to designate the embodied individual self as the ordinary subject of instrument-dependent cognition, much as an ordinary construction can use an agent-expression for emphasis. In that case the injunction means: do not take the finite subject of such cognition as the **ultimate object of worship**; worship instead the indwelling Supreme Self, whose naturally unsurpassed knowledge and other excellent attributes are independent of material organs. Nor is this inconsistent with worshipping the Lord as qualified by the individual: the individual, purified and possessing knowledge free from material obstruction, is apprehended as a dependent mode of the Supreme. Interpretations directed against egoistic appropriation of agency are also consistent with perception and other means of knowledge. None requires turning a prohibition against a cognition into an injunction to annihilate the known thing. Private stipulation is no better: if one doctrine could dictate scriptural meanings by stipulation alone, the rival doctrine could refute it in the same way.
+
+**The missing elements of the alleged command.** Even apart from the absence of the commanding sentence, every command should allow determination of the **obligation**, the **person enjoined**, the condition qualifying that person, the **object or subject-matter of the act**, the **instrument**, the **manner of carrying it out**, and the **instigator**. Neither the general nor the specific existence of this alleged obligation is established by any valid source. Who is to be enjoined? Not Brahman: for the opponent Brahman is not a deliberating agent capable of receiving a command; and for us Brahman is omniscient and lacks any need to be ordered to achieve His nature. Not ignorance, which is insentient. Not egoity or reflected consciousness within it: no deliberating agent would reasonably undertake a prescription to destroy himself, and an agent without deliberation is not an appropriate recipient of scripture. A child or another person seeking pure distinctionless experience does not thereby become a suitable agent for the annihilation of the self. Scriptural speech cannot impel without generating understanding and intention as wind pushes water; otherwise it would not function as instruction at all.
+
+What is the qualification of the enjoined person? Perhaps direct experience of Brahman's true nature. Is that an already existing condition of the agent or the result of the command? If already existing, it would provide the end without a command. An indirect understanding produced by hearing also fails, because the hearing that produces that understanding is already identified with the proposed means of making Brahman worldless: no additional distinct action remains. A direct realization cannot be an already present qualification for the very command meant to bring it about. If the eternal intrinsic luminosity of Brahman is taken as the qualification, it is not a contingent attribute of a distinct agent; moreover, a permanently present qualification would make the performance perpetual, like a lifelong rite conditioned upon remaining alive.
+
+If direct experience is instead the **result**, is it produced by scriptural words, by the senses, or is it simply Brahman's own consciousness? If produced by the words, it precedes the supposed later command and cannot be its result. If by the senses, how could sense organs and their perceptual activities function after all worldly distinction had ceased? If those remain, the alleged worldlessness has not been effected. If it is Brahman's eternally existent consciousness, it cannot be a product. If a supposedly new condition of worldlessness is the product, then it is **that condition alone** that is produced, not the eternally existent Brahman itself; moreover, the causal means and result are no longer properly distinguished.
+
+What is the specific object of the injunction—Brahman itself, Brahman freed from the world, or the extinction of the world? Not the first, because Brahman is eternal and cannot be brought into being as a result of human action. Not the second, for the same reason; simply being an attainable goal does not make a thing the **enjoined act**, any more than heaven becomes the enjoined ritual act by being attainable. The added qualification would have to be what is obtained, rather than Brahman's own nature. Not the third: on the opponent's view the disappearance of the world *is liberation itself*, the result rather than a separate action productive of it. And when everything in the world has disappeared, how could the obligation itself subsist? If the world's disappearance depends on the injunction and the injunction depends on that disappearance as its prescribed object, mutual dependence follows. The same reasoning defeats treating the disappearance as an instrument rather than an object.
+
+**Can the injunction directly dispel the world?** Does the supposed command itself remove worldly appearance, or does it bring about true knowledge that removes it? If directly, the doctrine that the illusory world is sublated specifically by knowledge has been abandoned. An entity abolished by a rite would instead resemble a real demerit destroyed through an expiation. If true knowledge already removes the world, no extra work remains for the command. If the command brings about true knowledge, the intelligible sentence with its required expectancies already produces the cognition: what additional force does a command contribute? Once that cognition sublates everything except Brahman, what can remain to constitute an injunction with all its attendant conditions? The alleged distinction between immediate and indirect cognition has also been examined elsewhere.
+
+The world-dispelling injunction cannot be identical with Brahman, for then as an eternal remover it would prevent the beginning of all world-appearance and could not be produced by enjoined action. It must therefore be different from Brahman. But when the supposed act is the destruction of the entire world, the agent who performs it is destroyed along with everything else. How could the injunction then arise without a support? If the agent persists, how can total destruction have taken place? Even if an unsupported command could somehow arise, while that false command itself remained present, the entirety of the world would not yet have ceased. What further result called liberation is then to be produced?
+
+**The missing instrument and assisting performance.** What additional manner of operation, *itikartavyatā*, is specified for this alleged instrument, the removal of the world? If none, the alleged instrument lacks what is needed for it to function as a Vedic means. A traditional saying is cited:
+
+> नहि तत्करणं लोके वेदे वा किंचिदीदृशम् ।
+> इतिकर्तव्यतासाध्ये यस्य नानुग्रहेऽर्थिता ॥
+
+“There is no such instrument, either in ordinary life or in the Veda, as has no need of assistance from a prescribed mode of performance in accomplishing its result.” If an assisting positive act is introduced, does it assist by direct contact or indirectly? For direct assistance, no separate process is established that would contribute to the *very instrument defined as the cessation of the whole world*. If knowledge of nonduality is named, that knowledge already completes the supposed result and renders the other instrument superfluous. Indirect assistance likewise fails, since the proposed world-removal has not been established as an independent instrument capable of receiving aid. If the assistance is a negative condition, it belongs already to the universal negation; it is not a distinct assistance. This is the point of the cited Bhāṣya passage stating that an absence cannot independently supply the required instrumental body or auxiliary.
+
+Thus there is neither an authoritative text enjoining the act of making Brahman worldless nor a coherent obligation equipped with its required elements. The alleged injunction cannot be established.
+
+> इति शतदूषण्यां निष्प्रपञ्चीकरणनियोगभङ्गवादः षट्चत्वारिंशः ॥४६॥
+
+Thus ends the forty-sixth debate refuting the proposed injunction to make Brahman devoid of the world.
+
+**Explanation in simpler terms**
+
+This debate concerns the grammar and logic of **religious commands**. Deśika asks: where is the command to remove the entire world? Who is supposed to perform it? What action would the person perform, with what means, and what would exist after it succeeded? Descriptions of pure Brahman cannot automatically be converted into a command to annihilate real distinctions. In particular, an injunction normally requires an agent, an action and a result. If all distinctions disappear, the agent, act and injunction disappear too. If they do not disappear, the alleged total “worldlessness” has not been achieved.
+
+---
+
+---
+</details>
+
+</details>

@@ -259,4 +259,11 @@ See nampiLLai‘s vyAkyAnam.
 - *ip punai izhaiyE* – Every time she utters the divine name, it looks as if she becomes decorated with one more ornament.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஊர்வளம் கிளர்சோலையும் கரும்பும் பெருஞ்செந்நெலும் சூழ்ந்து
+
+ஏர்வளம் கிளர் தண்பணைக் குட்டநாட்டுத் திருப்புலியூர், சீர்வளம் கிளர் மூவுலகுண்டுமிழ் தேவபிரான், பேர்வளம் கிளர்ந்தன்றிப் பேச்சிலளின்றிப் புனையிழையே. Verse. This maiden of wrought jewels — save when the rich fullness of the name of the Lord of the gods (deva-pirāṉ), who swallowed and gave forth the three worlds of surging glorious abundance, wells up [in her], she has no speech — [that Lord of] Tiruppuliyūr in Kuṭṭanāṭu of cool fields, ringed by town-enriching groves, sugarcane, and tall red paddy, its beauty and richness swelling. Commentary. (ஊர்வளம்) Manliness alone will not suffice, [surely]; must he not also be a [true] husband? [If it be asked:] It is in his qualities, such as being a friend in adversity (āpat-sakhatva) and the rest, that she is caught — so she says.
+</details>
 </details>

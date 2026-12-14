@@ -286,4 +286,9 @@ When asked “What are you going to do now?”, AzhwAr says,
 - *en koLvanE* – Will I pursue those aspects which accept the pursual but fail while giving the results? Will I pursue those who are difficult to worship and cannot bestow anything? \[No – I will pursue nothing/none other than you\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உள்ளன மற்றுளவாப் புறமே சில மாயஞ்சொல்லி, வள்ளல் மணிவண்ணனே! என்றென்றே யுன்னையும் வஞ்சிக்கும், கள்ளமனம் தவிர்ந்தே யுன்னைக் கண்டுகொண்டுய்ந்தொழிந்தேன், வெள்ளத்தணைக் கிடந்தாயினி யுன்னை விட்டென் கொள்வனே? Verse. Making [my] inner [feelings, which were] other, [appear] as though they were [really] present, uttering outwardly some illusion (māyam), [crying] “O bounteous jewelhued one!”, again and again — [my] deceitful heart, which deceives even you, [now] forsaken, I have beheld and taken you and been saved. O you who repose on the [ocean-]flood! Henceforth, forsaking you, what [other goal] shall I take? Commentary. (உள்ளன) Though my inner faculty (antaḥkaraṇa) was inclined toward material objects (prākṛta-viṣaya-pravaṇa), [so] that even you, the omniscient one (sarvajña), would take [it] to be “true” — uttering outwardly some illusion, [crying] “O bounteous jewel-hued one!” again and again, so as to deceive [you]: I have now, by your grace (prasāda), forsaken this deceit, and, become one endowed with unfeigned, boundless devotion (akṛtrima-niravadhika-bhakti-yukta), have beheld and taken you. O you who repose on the flood! Henceforth, to the very end of [my] self (ātmānta), I desire no other goal (prāpya) than you — so he says.
+</details>
 </details>

@@ -289,4 +289,9 @@ When you say “vArAy”, should he keep coming!
 - magizhavE – to avert the destruction and survive.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நீராய் நிலனாய்த் தீயாய்க் காலாய் நெடுவானாய் சீரார் சுடர்களிரண்டாய்ச் சிவனாய், அயனானாய்! கூராராழி வெண்சங்கேந்திக் கொடியேன் பால் வாராய் ! ஒருநாள் மண்ணும் விண்ணும் மகிழவே. Verse. Being [the inner Self of] water, and earth, and fire, and wind, and the tall sky; being the two glory-full luminaries [sun and moon]; being [the inner Self of] Śiva and of Ayaṉ [Brahmā]! Bearing the sharp discus and the white conch, come to me, the cruel one — one day, so that earth and heaven [both] rejoice! Commentary. (நீராய்) Having [thus] sent messengers, and, not seeing the Lord come, [the Āḻvār] cries out and calls him, with his great distress (ārti), so that [even] the Sacred Land hears. O supremely compassionate one (parama-kāruṇika), who — [being] established as the Self (ātmatayā avasthita) of all beings from Brahmā to the ant (brahmādi-pipīlikāntasarva-jantu), for the sake of their [very] existence (sadbhāvārtha), and being the Self even of things [down] to water and the rest, so as to do them the benefit [that runs] from [supplying their] thirst-and-hunger (pipāsādi-vṛtti) to the removing of [their] darkness (tamo-nirasana)! Hearing the voice of distress (ārta-svara) of me, who cry out, not being granted to behold you — the souls (ātman) within this cosmic-egg (aṇḍāntar-vartin) and the divine persons (divya-puruṣa) in the Sacred Land [alike] are [all] going utterly to ruin. Therefore, with the beauty [wherewith you] bear the sharp discus and white conch, so that your play-things (līlopakaraṇa) and enjoyment-things (bhogopakaraṇa) rejoice, come, at least one day, to me, the cruel one, who cry out so that all your glory (vibhūti) is forsaken and grows faint — [so] he cries out — so he says.
+</details>
 </details>

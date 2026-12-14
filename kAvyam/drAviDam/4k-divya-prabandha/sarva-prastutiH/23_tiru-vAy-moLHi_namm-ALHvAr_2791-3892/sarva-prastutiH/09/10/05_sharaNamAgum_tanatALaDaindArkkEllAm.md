@@ -283,4 +283,11 @@ Being the means for all those who performed prapaththi (surrender) unto his divi
 तन दिव्य पादालकु प्रपत्ति (शरणागति) चेसिन वारंदरिकी, वारि चिवरि क्षणाललो, अतडु महा उपकारिगा मनकि मळ्ली तिरिगि रानि स्थानान्नि अनुग्रहिस्तारु. अटुवंटि भगवानुडु ई भूमि संरक्षण कॊरकैन, पटिष्टपरचबडिन अति सुरक्षित तिरुक्कण्णपुरंलो निवासुडै उन्नाडु. तन दिव्य पादाल पट्ल प्रेम उन्नवारिकि, अतडु प्रेम स्वरूपुडु. “शरणम् आगुम् ताळ्” अनगा मोक्ष साधनमुलैन वारि दिव्य पादालु अनि कूडा चॆप्पुकोवच्चु. “तरणियाळन्” अनगा  श्री भूमि पिराट्टि यॊक्क प्रियुडु अनि कूडा अर्धमु चॆप्पुकोवच्चु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சரணமாகும் தனதாளடைந்தார்க்கெல்லாம் மரணமானால் வைகுந்தங் கொடுக்கும் பிரான் அரணமைந்த மதிள்சூழ் திருக்கண்ணபுரத் தரணியாளன் தனதன்பர்க்கு அன்பாகுமே. Verse. To all who reach his feet, [he] becomes [their] refuge; the Lord who, when death comes, grants Vaikuṇṭha; the earth-ruler of Tirukkaṇṇapuram, girt by fortress-fitted ramparts — [he] becomes love [itself] to his loving ones. Commentary. (சரணமாகும்) To those who — not being able (kṣama) to resort to him by the discipline of devotion (bhakti-yoga) — have grasped his sacred feet alone as [their] means (upāya), [he becomes] the protector (rakṣaka) not in one way [only] but in every way. Though [he is such that] he cannot bear (dhāraṇa) [to do] otherwise than at once release them from this material nature (prakṛti), carry them off to the sacred Realm, make them [beings] of divine nature (divya-prakṛti), and unite (saṃśleṣa) with them — [yet,] because for them the connection with this material nature (prakṛti-sambandha) is bearable (sahya) by reason of beginningless habit-impression (anādi-vāsanā), he grants the sacred Realm when
+
+this material nature [body] itself falls away at the appointed time (kḷpta-kāla); and [meanwhile,] out of the love (sneha) he bears toward them, he — himself doing nothing [to hasten it] — remains [thinking], "What [more] shall I do for these?" — so he says.
+</details>
 </details>

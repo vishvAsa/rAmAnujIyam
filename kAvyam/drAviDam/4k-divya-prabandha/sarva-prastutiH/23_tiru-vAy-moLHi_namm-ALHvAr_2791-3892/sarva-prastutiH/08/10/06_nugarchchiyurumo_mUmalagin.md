@@ -314,4 +314,9 @@ emperumAn, my lord, is having divine hands with attractive divine ring, which we
 ना प्रभुवैन भगवानुडि दिव्य हस्तमुनु, असमानमैन शौर्यमुतो ऎर्रटि मुखं उन्न गजमुनि नाशनं चेयडानिकि उपयोगिंचारु; ऎर्रटि शिरोजालु मंडुतुन्न कळ्ळुतो कंडलु पॆंचिन राक्षसुलनु चंपे पॆरिय तिरुवडि (गरुडाळ्वार्) यॊक्क नियामकुडु इतडु; मुल्लोकालनु सृष्टिंचगल सामर्ध्यं उन्न वारि स्वामित्वमु, भागवतुलनु आह्लादपरचे तिरुवाय्मॊळि द्वारा  अतडि अपरिमित विशेष गुणाल अनुभवानिकि सरितूगुतुंदा?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நுகர்ச்சியுறுமோ? மூவுலகின் வீடுபேறு தன்கேழில் புகர்ச்செம்முகத்த களிறட்ட பொன்னாழிக்கை யென்னம்மான் நிகர்ச் செம்பங்கி யெரிவிழிகள் நீண்டவசுரருயிரெல்லாம் தகர்த்துண்டுழலும் புட்பாகன் பெரிய தனிமாப் புகழே. Verse. Would the [mere] enjoyment [of it] equal [this]? — the great, matchless, solitary glory of the bird-rider [Garuḍa's master], my Lord of the golden-discus hand who slew the bright red-faced elephant [of the foe], whose [mount] shatters, devours, and roves after the lives of all the tall asuras with their bristling red manes and blazing eyes — [would even] the release (vīḍu-pēṟu) [enjoyed] equally throughout the three worlds [equal this glory]? Commentary. (நுகர்ச்சி) Even were the delight of the experience of the Lord [obtained] upon the cessation of transmigration (saṃsāra-nivṛttipūrvaka-bhagavad-anubhava-prīti) and the [enjoyment of the] Lord's bliss with all the worlds under one's sway (svādhīna-akhila-loka-bhagavad- ānanda) to be joined together — would that equal the delight (prīti) there is in experiencing Emperumāṉ by means of the Tiruvāymoḻi? — so he says.
+</details>
 </details>

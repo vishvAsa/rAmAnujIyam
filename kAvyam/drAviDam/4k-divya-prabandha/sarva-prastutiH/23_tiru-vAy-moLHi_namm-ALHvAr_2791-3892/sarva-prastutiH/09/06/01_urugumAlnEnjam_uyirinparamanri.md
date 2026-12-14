@@ -252,4 +252,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ninaidhoRum* – How long did he think? How long he avoided thinking? emperumAn is capable of giving enjoyment to millions of contradictory entities; AzhwAr is capable of enjoying a single quality of emperumAn forever, immersing fully every moment in that quality as if it is fresh every time; he says in thiruvAimozhi 2.5.4 “*appozhudhaikku appozhudhu en ArAvamudham*” (every moment, emperumAn is like infinitely relishable nectar).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உருகுமால் நெஞ்சம் உயிரின் பரமன்றிப் பெருகுமால் வேட்கையும் என் செய்கேன் தொண்டனேன் தெருவெல்லாங் காவி கமழ் திருக்காட்கரை மருவிய மாயன் தன் மாயம் நினைதொறே. Verse. My heart melts away; and, beyond the [utmost] limit of [my] life, [my] longing too swells [ever] on. What shall I do, I the servant, at every thought of the wondrous power (māyam) of the Māyaṉ who has settled at Tirukkāṭkarai, where the whole street is fragrant with the kāvi[-flower]? Commentary. (உருகுமால்) The Āḻvār — who, having ended [swooned away] through the affliction (vyasana) of separation from Emperumāṉ, and then, after a long while, regained consciousness (labdha-saṃjña) — [says:] The more and more I think of the [loving] dealings the Māyaṉ who has settled at Tirukkāṭkarai once had with me in consorting, the more, through excess of love (prīty-atiśaya), my heart dissolves and melts to water. When one is [thus] afflicted, one might [think] to leave off thinking of [his] wondrous ways (māyam); [but] my boundless (niravadhika) ardent attachment (abhiniveśa) will not let [me] leave off. What shall I do? — so he says.
+</details>
 </details>

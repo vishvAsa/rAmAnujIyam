@@ -375,4 +375,24 @@ See nampiLLai‘s vyAkyAnam.
 - *nedumAlE* – Starting from here until “*muniyE nAnmuganE*” (thiruvAimozhi’s last decad), AzhwAr is speaking about the great favours done by emperumAn to him. He is calling out for emperumAn constantly until the last decad when emperumAn finally takes him to paramapadham.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Driving off the two clinging karmas, root and branch, cutting away the bond of delusion, He sets the mind, purified, wholly on Himself, and makes ready [for me] the release; a radiance of full knowledge, transcending breadth and height and depth, He is the great Lord who is the very soul of these [forms] with form and without — Nedumāl. (Sārndha) It is our Lord’s omniscience, omnipotence, supreme compassion, and tender love for His devotees — all these boundless qualities — that, heedless of my lowliness, drive away all the great sins in me that opposed union with Him, remove too the attachment to material objects that those sins had caused, and set me right, so that, resolving ‘He alone is both the goal (prāpya) and the
+
+means (prāpaka),’ my one unbroken enjoyment becomes the ceaseless contemplation of Him — and then grant me the Sacred Land as well, he says. TRANSLATOR’S NOTE The theological summit of the decad: God is both prāpya (the goal sought) and prāpaka (the means of reaching it). The soul does not earn Him by its own effort; His own qualities — knowledge, power, compassion, vātsalya — do the whole work of clearing sin, detaching from matter, and settling the mind on Him. Grace is cause and crown alike.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He shakes off the two strong karmas attached to me, severs illusory bonds, reforms me so my mind is wholly fixed on Him, and prepares liberation for me. He is the complete light of knowledge, beyond above and below and every measure of space; present as the indwelling life in forms and formless things—that great Tirumāl!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the tenth verse he describes the Lord's overwhelming fondness for him: He is making the Āḻvār willing to serve and preparing to take him to the supreme abode.
+
+**Vyākhyāna:** “The two attached strong karmas ...”: He effortlessly removes the forms of karma, merit and demerit, inseparable from the self; cuts off tastes for and latent impressions of worldly objects; and thereby brings it to fulfilment. Displaying His beauty and other charms, He turns the mind entirely toward Himself. “Reforming him to set his mind upon Me” can alternatively mean making him fix his mind upon the Lord alone without longing for any other result. “He prepares liberation”: He begins to adorn the divine land for the grand festival of the Āḻvār's arrival. He is full in the radiance of knowledge, all-pervasive, the Self of sentient and insentient things however subtle, and possessed of unsurpassed affection for His devotee. Some explain the purpose of His omnipresence as His wish to reform this Āḻvār; or they say that after obtaining him, His pervasion itself becomes complete.
+</details>
 </details>

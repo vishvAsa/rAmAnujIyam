@@ -177,3 +177,261 @@ title = "66 सूत्रस्वारस्यभङ्गवादः"
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 66 — Refutation of the Opposing Interpretation of the Brahmasūtras (*Paramata-sūtra-svārasyabhaṅga-vāda*)**
+
+**Expanded English translation based on the supplied Sanskrit**
+
+> नमोऽस्तु ब्रह्मणे तस्मै बादरायणरूपिणे ।
+> यस्यैव ब्रह्मसूत्राणां रचना सगुणायते ॥
+
+“Homage to that Brahman in the form of Bādarāyaṇa, whose very composition of the Brahmasūtras presents Brahman as possessed of attributes.”
+
+> अद्वैतमतनिष्ठानामनुष्ठानमपाकृतम् ।
+> ब्रह्मसूत्रार्थवैरूप्यं तेषामथ निरूप्यते ॥
+
+“The conduct of those attached to the Advaita doctrine has been refuted. Now we shall demonstrate their distortion of the meaning of the Brahmasūtras.”
+
+**The opponent claims that the entire Brahmasūtra teaches nondualism**
+
+**Opponent.** “From beginning to end (*āpāda-cūḍa*) the Brahmasūtras teach nothing but Brahman without distinctions (*nirviśeṣa-brahman*), and plainly establish that the world is unreal. This follows from the scripture ‘There is no multiplicity here’ and from the natural meaning of the sūtras themselves. Brahman, which the work first proposes as the object of inquiry, must be that undifferentiated reality.
+
+“In many sūtras and the scriptural statements they interpret, the self is referred to with the **singular** number. This naturally suggests the unity of all selves. Moreover, groups of sūtras such as:
+
+> न स्थानतोऽपि परस्योभयलिङ्गं सर्वत्र हि ।
+
+“Not even according to place [does the Supreme acquire imperfection], for both characterisations of It are everywhere [taught],”
+
+“determine this Self as devoid of attributes. The following, too, deny the supposed plurality and form:
+
+> भेदादिति चेन्न प्रत्येकमतद्वचनात् ।
+> अरूपवदेव हि तत्प्रधानत्वात् ।
+> आह च तन्मात्रम् ।
+
+“‘If because of difference—no, because each [text] expressly denies that’; ‘It is indeed just as the formless, since that is primary’; ‘And scripture says that alone.’
+
+“Other entities are no more than appearances whose true nature is not completely manifest. This is established, for example, by:
+
+> मायामात्रं तु कार्त्स्येनानभिव्यक्तस्वरूपत्वात् ।
+
+“‘But [it is] mere māyā, because its nature is not manifested in completeness.’
+
+“The final chapter states:
+
+> संपद्याविर्भावः स्वेन शब्दात् ।
+> अविभागेन दृष्टत्वात् ।
+
+“‘On attainment, there is manifestation in one's own nature, because scripture says so’; ‘Because it is seen without division.’ The former describes the liberated self's own appearance and the latter establishes as the fruit **indivisibility from Brahman's very essence**. Since these sūtras throughout the work teach pure Brahman, the absence of multiplicity, and identity with the Self, other sūtras must also be interpreted in that light.
+
+“Texts attributing properties to Brahman describe imagined forms useful for meditation. Like the injunction to conceive oneself as Garuḍa, they postulate forms to assist worship, which only **indirectly** leads toward liberation according to the doctrine of gradual liberation. Sometimes a form is only a temporary indication, as the branch of a tree is used to show the otherwise difficult-to-spot moon (*śākhā-candra-nyāya*). Vyāsa is our first teacher, whose intention all followers of the Upaniṣads should accept. Objections based on other supposed sources of knowledge cannot destroy the authority of his sūtras: rather, sources that contradict his teaching must be dismissed as invalid. The supposed credentials of different schools' proofs depend upon those schools' commitments, and the sources employed by different schools also disagree with one another. Therefore, once Bādarāyaṇa's intention has been established from the natural sense of his sūtras, either accept it—even reluctantly—or abandon it and adopt another school. Do not distort it.”
+
+**The opening sūtras cannot introduce a distinctionless object**
+
+**Deśika replies.** The very first sūtra, *athāto brahmajijñāsā* (“Now, therefore, the desire to know Brahman”), is inapplicable on your doctrine. Pure consciousness, if it is self-luminous and never an object of cognition, cannot be something unknown into whose nature inquiry is undertaken. Brahman as qualified by alleged form and qualities cannot serve instead, since for you these qualifications are formations of ignorance. The problem concerning the very meaning of the word *Brahman* has already been developed in the earlier debate.
+
+The second sūtra is:
+
+> जन्माद्यस्य यतः ।
+
+“That from which the origin and other states of this [world] proceed.” It teaches a characteristic by which Brahman's nature can be identified. A **definition** (*lakṣaṇa*) identifies an extraordinary or distinctive property. How can such a property qualify an altogether undifferentiated entity? Saying that causality is merely an external indication (*upalakṣaṇa*) does not rescue the thesis: indication requires a distinction between what is used as the sign and what is signified. In the absolutely distinctionless, even these cannot be established. This, too, has been examined earlier. The word-combination in sentences such as “truth, knowledge, infinity” has already been shown by argument to communicate a subject qualified by intelligible characteristics; attempts to convert these into a mere definition of abstract consciousness must therefore be abandoned.
+
+Consider also the *Śāstrayonitvādhikaraṇa*. If Brahman is not knowable by scripture, the intended subject of that discussion disappears. If Brahman **is** knowable by scripture, then it is an object of valid cognition, bringing upon your position the very criticism you level against things that are known as objects (*dṛśyatva*). The suggestion that scripture communicates Brahman only on the everyday or transactional level (*vyavahāra*) has already been rejected alongside similar appeals to everyday inference. By attacking the very distinction between valid proof and its objects, you undermine the authority of scripture itself, reducing it to a status comparable to the doctrines you reject. If Vedānta is itself a kind of reasoning, how can those who overthrow the reality and definition of reasoning establish the intended meaning of scripture by reasoning? On that approach, what force is left to *tat tvam asi* (“You are that”) and similar sentences as disclosures of reality? The radical scepticism associated with the Madhyamaka Buddhist would then prevail even over your own claims.
+
+The *Samanvayasūtra* relies on **harmonious connection among different scriptural statements**. But intelligible connection and coordination presuppose distinguishable items; they cannot be harnessed to abolish all distinction. The *Ānandamayādhikaraṇa* uses the *-maya* suffix in the sense of abundance, and points to the repeated mention of bliss; the very reasons given presuppose a reality truly characterised by bliss. In the *Īkṣatyadhikaraṇa*, and in passages interpreted by the sequence of beginning, ending, and the other indicators of a text's purport, the subject is an all-knowing personal Lord, the inner controller of Indra and the vital powers. The meaning of a sentence, whether one takes the theory that it directly expresses the connected whole (*anvitābhidhāna*) or the theory that separately expressed meanings are then combined (*abhihitānvaya*), refers to distinguishable terms in an intelligible relationship. We have established repeatedly that the sentence and its intended object are thus qualified realities.
+
+When the beginning of the *Śārīraka* is correctly understood as concerned with Brahman having genuine qualities, the disciples competent in reasoning may determine the following sūtras in the same way. A handful of grains from a cooked pot can reveal the condition of the whole (*sthālī-pulāka-nyāya*). The **second chapter**, which answers objections, is a continuation of the meaning established in the first, not an independent book about formlessness. The sections on dispassion and Brahman's twofold attributes discuss the very real differences between the saṃsārin, whose bondage is to be removed, and the supreme Self who removes it. This is a teaching of difference. A section titled **the collection or coordination of qualities** (*guṇopasaṃhāra*) itself causes acute discomfort to one who denies all real qualities. The discussion of means and their auxiliary acts (*aṅga-aṅgi-bhāva*) causes the same difficulty.
+
+Thus the first three chapters establish a Brahman with genuine qualities. In the **fourth**, the detailed description of the fruits of liberation still more clearly refutes the position that all distinctions are unreal. It describes the removal and nonattachment of the devotee's merit and demerit, departure from the physical body, progression by the bright path (*arcirādi-devayāna*), attainment of the supreme light, manifestation in one's own proper nature, and freedom from subsequent return. How could such teaching be an exposition of a merely formless, relationless consciousness without body, retinue, or possessions?
+
+**The *ātman* sūtras concern the individual self as knower and agent**
+
+The opponent has argued that since the first sūtra introduces Brahman, even such sūtras as:
+
+> नात्मा श्रुतेः ।
+
+“[It is] not [so for] the self, because of scripture,”
+
+must deal with that same Brahman. Deśika says that this misunderstands the context. The adjoining sūtras say:
+
+> ज्ञोऽत एव ।
+> कर्ता शास्त्रार्थवत्त्वात् ।
+> परात्तु तच्छ्रुतेः ।
+
+“[The self is] a knower, for the same reason”; “[It is] an agent, for only thus does scriptural instruction have meaning”; “But [its agency depends] upon the Supreme, as scripture declares.” These explicitly describe the **individual self** as knowing, acting, and dependent upon the supreme Self. Neither your proposed pure Brahman nor the supreme Brahman of our school can be equated simply with this limited and dependent individual. Nor can you explain these statements away as merely describing ignorance. A section that purports to teach the true nature of the self by rejecting a false conception cannot properly establish, as the final conclusion, the self's supposed ignorance-bound agency. If ordinary experience alone were controlling, the same sūtras should also endorse the self's arising and destruction, which the discussion actually rejects. You are therefore reversing the meaning of the very sūtras you cite.
+
+**Objection.** “How can the individual self be investigated here if Brahman alone is the topic?” **Reply.** The very opening statement, “Now, therefore, inquiry into Brahman,” implicitly introduces both Brahman **as the object** and the aspirant seeking liberation **as the eligible inquirer**. Knowledge of that aspirant's own nature is indispensable, so the author must explain it at some point. The individual self is also in view throughout the first chapter, often to be distinguished from Brahman, just as the primordial matter (*pradhāna*) is discussed there when necessary for exclusion. If you refused to discuss anything not itself the primary subject of inquiry, you would have to exclude the investigations of ether, vital breath, and many other connected matters. A treatise on dharma necessarily treats its associated things; similarly a treatise on Brahman must treat the inquiring self.
+
+Moreover, in the earlier sūtra:
+
+> असंभवस्तु सतोऽनुपपत्तेः ।
+
+“But [origin] is impossible for Being, because it would be inconsistent,”
+
+the origin and destruction of the supreme Brahman signified by *sat* were already ruled out. If *nātma śruteḥ* again simply meant the same thing for the same entity, it would be a needless repetition. Here therefore *ātman* refers to the embodied individual whose nature must be explained to the inquirer.
+
+**Objection.** “But the self is referred to in the singular, showing that only one self exists.” **Reply.** Singular usage can express the unity of a **kind or class** (*jātyaikya*) without denying the plurality of its members. The commentary on the *aṃśādhikaraṇa* explains the singular in *nātma śruteḥ* in just this way. The scripture:
+
+> नित्यो नित्यानां चेतनश्चेतनानाम् ।
+
+“The eternal among eternals, the conscious among conscious beings,”
+
+makes it plain that the singular wording of such sūtras can concern a class whose members are many. If the plurality of the subject is left implicit, what grounds are there for making a grammatical singular express numerical uniqueness? The same answer extends to expressions such as “unborn” and “eternal.”
+
+***Ubhayaliṅga* is not the denial of every divine quality**
+
+You further appeal to the sūtras on the Lord's “twofold characterisation” (*ubhayaliṅga*), taking them to teach that Brahman is entirely without distinguishing predicates. This is wrong. Those sūtras deny **undesirable and defective** characteristics while establishing the presence of auspicious ones. As the commentary says, “The point is indeed to teach Brahman as qualified” (*saviśeṣaṃ brahma*). If you object that the sūtras do not explicitly insert the absent word “fault” after the word “qualities,” we reply that a negative statement cannot be interpreted as denying goodness merely **because goodness is called a quality**. There is no proof that omniscience and similar perfections are faults. The discussion has already introduced the embodied self's defects in waking, dream, and other states; these are the attributes denied of the supreme Self in the present passage. This provides the required subject of negation.
+
+You cannot take:
+
+> भेदादिति चेन्न प्रत्येकमतद्वचनात् ।
+
+as proof for the complete denial of all difference, because the next sūtra says:
+
+> प्रकृतैतावत्त्वं हि प्रतिषेधति ततो ब्रवीति च भूयः ।
+
+“For it denies the limitation of the topic to what has previously been stated, and then says more.” What is denied is **the limitation to the previously mentioned amount** (*prakṛta-etāvattva*), not everything previously mentioned. This teaches how negative scriptural expressions must be allotted their proper objects consistently with positive declarations. In the Veda it is familiar that a broad negative is understood in relation to the injunctions with which it occurs, rather than as annihilating their subject.
+
+**The dream sūtra does not prove that the waking world is false**
+
+Likewise:
+
+> मायामात्रं तु कार्त्स्येनानभिव्यक्तस्वरूपत्वात् ।
+
+cannot establish the unreality of the entire world. The term *māyā* need not denote falsehood; elsewhere it denotes an extraordinary or wondrous form of creation. The scriptural expression “the manifold māyās of Viṣṇu” is an example of the latter usage. Alternatively, **even conceding** that *māyā* here means unreality, the discussion specifically concerns the contents of **dream**, not all waking things. Its preceding opponent's case is expressly about dream-creation:
+
+> सन्ध्ये सृष्टिराह हि ।
+> निर्मातारं चैके पुत्रादयश्च ।
+
+“[There is] creation in the intermediate state, for scripture declares it”; “And some mention a maker and also sons and other things.”
+
+**Opponent.** “Agreed: the immediate conclusion says that dream-objects are unreal. But by the argument *a fortiori*, if dream things are unreal then waking things too must be unreal; that is the hidden force of ‘because its nature is not completely manifest.’” **Reply.** If the unreality of the waking world had **already** been established, there could be no genuine preliminary objection defending the reality of dreams simply on the basis of the worldly order. Conversely, if this is where the waking world's unreality is to be proved for the first time, then the exposition should properly have introduced the waking world's nature and used dreams as an illustration, rather than doing the reverse. Moreover, on the opponent's own explanation the beginning of the Brahmasūtras already established the world's unreality as the necessary starting point for an inquiry whose fruit is knowledge. If you now insist that the proof is supplied only much later, the opening investigation lacks its asserted foundation.
+
+Most decisively, the words “because its nature is not manifested **in completeness**” contain no reference to waking experience. “Completeness” can quite naturally include **all of the dream objects already under discussion**. If the subject were dream-objects but the proposed ground instead concerned waking objects, premise and conclusion would refer to different substrates, and the sūtra would not establish what it set out to prove. The cause introduced by the sūtra must refer to the same dream-things whose truth was disputed. There is therefore no demonstration here of the unreality of waking existence.
+
+**“One should apprehend [Brahman] as the Self”**
+
+The opponent next quotes:
+
+> आत्मेति तूपगच्छन्ति ।
+
+“But they approach [Brahman] as the self,”
+
+as if it enjoined the cognition “I am Brahman” in a sense abolishing the distinction between the individual and the Supreme. The word *ātman* has several well-attested senses. In relation to a body, it commonly means the **indwelling possessor of the body** (*śarīrin*). Thus the sūtra can enjoin contemplating Brahman as one's inner Self; this is particularly fitting because the Upaniṣadic *Antaryāmin-brāhmaṇa* extensively teaches Brahman as the indwelling Self of all bodies. Even if one provisionally explains *ātman* as “oneself,” the point is finally resolved in the body–self relationship. The earlier commentary expressly refers to *śarīrātma-bhāva* as the kind of identity involved.
+
+On your interpretation, however, the practitioner must meditate “I am Brahman,” although your Brahman has no finite ego or ‘I’-cognition and the finite sense of “I” is supposed to arise from erroneous superimposition. Would not the sūtra be teaching a **delusive thought as the means of liberation**? A reinterpretation based on an ulterior metaphor is especially inappropriate when the argument is precisely about the wording's natural sense.
+
+The particle *iti* (“as,” “thus”) in such expressions naturally suggests an **injunction to regard** one thing in a given way (*dṛṣṭi-vidhi*), like:
+
+> आत्मेत्येवोपासीत ।
+> मनो ब्रह्मेत्युपासीत ।
+
+“One should meditate upon [it] as the Self”; “One should meditate upon mind as Brahman.” Comparable instructions occur in Smṛti (“one should think, ‘I am Brahman’”) and in ritual texts (“one should think, ‘I am the deity’”). Where the wording commands *regarding X as Y* as part of worship, it does not remove the actual difference between the thing contemplated and the characteristic superimposed for that meditation. Thus this very interpretation ultimately preserves the distinction between individual self and Brahman.
+
+**“Without division” in liberation does not mean numerical identity**
+
+Another cited sūtra says:
+
+> अविभागेन दृष्टत्वात् ।
+
+“Because it is seen without division.” The opponent infers that the liberated individual becomes numerically **one identical essence** with Brahman. But *avibhāga* need not mean that. *Vibhāga* can signify a kind of separation that prevents a relation; its opposite then means **inseparable connection** (*apṛthaksiddhi*), rather than one and the same substance. If “division” is taken in this sense, identity is an overtranslation. Or, even granting that it literally means the absence of “difference,” it may deny a **specific relevant type of difference**, not every differentiation whatsoever. Where ordinary evidence and reason contradict absolute numerical identity, a restricted meaning is appropriate.
+
+For instance, neutral speakers say, “The staff is separate from Devadatta, but his class and qualities are inseparable from him.” Even if absolute difference is under discussion, there is no proof that **difference in individual identity** is what the sūtra excludes. The hundreds of adjoining teachings and the near-final sūtra:
+
+> भोगमात्रसाम्यलिङ्गाच्च ।
+
+“And because there is indication of similarity only as regards enjoyment,”
+
+rather suggest the disappearance in liberation of certain **unequal conditions**: the individual formerly had limited knowledge and limited happiness, whereas the Lord is omniscient and enjoys unsurpassable bliss. Attainment of the relevant likeness is a plausible meaning. The *tat-kratu* teaching about becoming like the object of steady contemplation, as well as stories of the caterpillar and of Bharata's becoming associated with the object of his fixation, concern **transformation into likeness**. If such analogies are made proofs of strict identity, they turn into counterexamples to that very claim.
+
+Thus the few sūtras the opponent selected have been shown, with their wider context, to admit interpretations contrary to the proposed nondualism. The division into a small set of “direct” sūtras and a great remainder to be explained indirectly loses all warrant. It is undeniable even to the opponent that many other sūtras teach Brahman with genuine attributes and divine manifestations; why should their evident intent be relegated to invented meditation or mere indication? Deśika sums up:
+
+> अर्थवत्त्वेऽपि सूत्राणामन्योन्यार्थविभागतः ।
+> सगुणं ब्रह्म वेद्यं स्यान्न चेत्सूत्रकथा मुधा ॥
+
+“If the sūtras have meaning even when assigned different subject-matters, Brahman known by them must possess attributes; otherwise discourse about the sūtras is futile.”
+
+**The argument from the sūtras as a whole**
+
+The commentary cited on the *janmādyadhikaraṇa* argues that for someone who says the object of inquiry is absolutely undifferentiated, both “inquiry into Brahman” and “that from which the world arises” become incongruous. *Brahman* is explained as the supremely great and as making others great, and is called the origin and other cause of the universe. Later sūtras and the scriptural statements they cite likewise speak of willing, seeing, and acting. A view that rejects all these as descriptions of reality cannot consistently treat those sentences as adequate proofs of a distinctionless object.
+
+In the **first chapter**, sūtras such as:
+
+> ईक्षतेर्नाशब्दम् ।
+> आनन्दमयोऽभ्यासात् ।
+> अन्तस्तद्धर्मोपदेशात् ।
+
+“Not the non-scriptural [pradhāna], because of willing”; “The one abundant in bliss, because [bliss] is repeated”; “The one within, because His attributes are taught,”
+
+repeatedly state Brahman's distinction by the attributes truly belonging to Him. They also distinguish Him from the individual self and other candidates. Thus the sūtras formulate the explicit scriptural assertions of difference:
+
+> भेदव्यपदेशाच्चान्यः ।
+> कर्मकर्तृव्यपदेशाच्च ।
+> उभयेऽपि हि भेदेनैनमधीयते ।
+> विशेषणभेदव्यपदेशाभ्यां च नेतरौ ।
+> आकाशोऽर्थान्तरत्वादिव्यपदेशात् ।
+> सुषुप्त्युत्क्रान्त्योर्भेदेन ।
+
+“Also another, because a distinction is declared”; “And because object and agent are separately stated”; “Both [traditions] teach Him as different”; “Neither of the other two, because of distinctive qualifications and express statements of difference”; “Ākāśa is [here] another reality, since it is described as such”; “Because [a difference is given] in deep sleep and departure.” The precise referents differ from one context to another, but the argumentative point is the same: the sūtra-author treats distinctive attributes and relations as **relevant evidence**, not as an ignorance to be effaced by interpretation.
+
+In other sūtras, the individual self or vital breath is mentioned by name in order to be **excluded** from a passage about supreme Brahman, as is the primordial matter. There are discussions beginning “If it be said that [the passage means the jīva and principal prāṇa]—no, because of the threefold meditation,” or “Nor [does it mean] that known from Smṛti, for those properties are not attributed to it,” and similar reasonings. The text about “two selves entered into the cave” is particularly evident. Throughout, therefore, the first chapter determines a Brahman possessed of blissful excellences and **distinct from both matter and the finite person**.
+
+The **second chapter** strengthens that conclusion, as a firmly planted post is driven deeper (*sthūṇā-nikhanana-nyāya*). It anticipates the objection that if Brahman were identical with the bound self then defects such as the nonproduction of one's own good would follow:
+
+> इतरव्यपदेशाद्धिताकरणादिदोषप्रसक्तिः ।
+
+“Because [Brahman] is spoken of as the other [individual], faults such as not producing what is beneficial would arise.” It resolves the difficulty by declaring:
+
+> अधिकं तु भेदनिर्देशात् ।
+> अश्मादिवच्च तदनुपपत्तिः ।
+
+“But [Brahman is] greater, since difference is explicitly taught”; “And, as with stones and the like, that [conclusion] is untenable.” The cited commentary rejects the interpretation that such difference exists only in a state of ignorance and disappears when the same individual self is purified. The finite self freed of ignorance still is not thereby established as the natural possessor of **omnipotence, omniscience, universal causality, and cosmic rule**. The scriptural texts ascribe these to the Supreme to distinguish Him from the individual; on a doctrine where all such ascriptions are merely superimpositions, they could not furnish the sūtra-author's real argument. Ordinary illusion—shell appearing as silver, or a mirage appearing as water—is not what the author is establishing when he explicitly asserts the greatness and difference of the supreme cause. Consequently, the first two chapters concern the real Brahman who creates the world, is known through Vedānta, and is defended against apparent conflicts with reason or other traditions.
+
+The **third chapter**, in its section on dispassion, examines the going and returning of indefinitely many karmic subjects who experience their respective fruits. This gives a further recognition of their plurality. The section on the **twofold characteristics** removes what must be negated while preserving the Lord's excellences. The *guṇopasaṃhāra* section considers which qualities specified in different meditations are or are not to be combined, thus expressly dealing with **qualified** modes of meditation, not an empty abstraction. The section on human ends shows knowledge and worship surrounded by duties linked to the recognized orders of life; this is the opposite of a theory that the sole liberating teaching is a once-for-all knowledge of an absolutely unqualified identity.
+
+The **fourth chapter** proceeds through repeated contemplation, departure from the gross body, travel on the bright path, and the account of liberated enjoyment. The very repetition enjoined of worship exposes a practice pursued toward its fruit. The descriptions of departure and the bright path, as even the opponent commonly acknowledges, concern worshippers of Brahman with qualities attaining Him. The final account describes the liberated self's manifestation in its own essential condition and the free enjoyment which **resembles** that of the Supreme. Nowhere does Deśika find a necessary intent to teach the featureless entity his opponent claims.
+
+Bhāskara is quoted:
+
+> सूत्राभिप्रायसंवृत्त्या स्वाभिप्रायनिवेशनात् ।
+> व्याख्यातं यैरिदं सूत्रं व्याख्येयं तन्निवृत्तये ॥
+
+“Those who, by hiding the intention of the sūtras, inserted their own intention into their exposition have so interpreted this text that it must be explained again to undo that interpretation.” Likewise the present commentator cites the declaration of the earlier tradition:
+
+> भगवद्बोधायनकृतां विस्तीर्णां ब्रह्मसूत्रवृत्तिं पूर्वाचार्यास्सञ्चिक्षिपुः ।
+> तन्मतानुसारेण सूत्राक्षराणि व्याख्यास्यन्ते ।
+
+“The earlier teachers abridged the extensive commentary on the Brahmasūtras written by the revered Bodhāyana; the words of the sūtras will be explained in accordance with their understanding.”
+
+**How far may one adjust a sūtra's wording to fit scripture?**
+
+Finally the opponent had argued that when the obvious meaning of a sūtra conflicts with genuine means of knowledge, one may give the sūtra a secondary interpretation. Deśika replies that this concession is at odds with the opponent's earlier position. Advaitin commentators themselves sometimes say that sūtras must be arranged by legitimate devices of interpretation; and commentators upon Jaimini, Patañjali, Kaṇāda, and Gautama/Akṣapāda likewise supply implied terms and other grammatical completions. There is a recognized maxim:
+
+> लोके येष्वर्थेषु प्रसिद्धानि यानि पदानि तानि सति संभवे तदर्थान्येव सूत्रेष्वपि ।
+
+“Words familiar in ordinary usage for particular meanings should, **when possible**, be taken in those meanings in the sūtras too.” The condition **when possible** matters. In the interpretation of works received as authoritative, such as the Dharmaśāstras of Manu, the commentator may supply implied expressions or construe a passage so that an apparent limited conflict with the Veda is removed. This is not arbitrary licence to rewrite every sentence; it expresses the precedence of scriptural authority where such a conflict is genuinely demonstrated.
+
+Thus **when Śruti and sūtra agree**, importing artificial ellipses or unexpressed qualifications into a sūtra is unjustified. **When an apparent conflict arises**, one may appropriately interpret the sūtra in the way that best conforms to Śruti. A mistake in the sūtras should not casually be assumed: their author is traditionally regarded as the promulgator and arranger of the entire Veda, and his trustworthy reception, together with the absence of an established contradiction, strongly supports interpreting the difficulty away. If a genuine disagreement with another means of knowledge were established in some particular passage, one would seek a defensible solution; in the present case, Deśika holds that the supposed contradiction has not been proved.
+
+> इति श्रीकवितार्किकसिंहस्य सर्वतन्त्रस्वतन्त्रस्य श्रीमद्वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु शतदूषण्यां परमते सूत्रस्वारस्यभङ्गवादः षट्षष्टितमः ॥
+>
+> ॥ समाप्ता च शतदूषणी ॥
+
+“Thus, among the works of Śrī Veṅkaṭanātha, the Lion among Poets and Logicians and Master of Every Discipline, the sixty-sixth debate of the *Śatadūṣaṇī*—the refutation of the rival's claimed natural interpretation of the sūtras—ends. And the *Śatadūṣaṇī* is complete.”
+
+**Explanation of the debate in simple terms**
+
+This final vāda is Deśika's argument over **who is reading the Brahmasūtras more naturally**. His Advaitin opponent begins with a controlling premise: reality is Brahman without qualities; the world and finite selves are merely appearances; therefore anything in the sūtras that talks of God knowing, willing, creating, possessing bliss, directing creatures, being meditated upon, or granting liberation must ultimately refer to the temporary or transactional level. Deśika responds that such an interpretive rule is not established **by** the sūtras, but is imposed **upon** them. He tests the allegedly decisive proofs and asks what they actually mean in context.
+
+First, an object of *inquiry* must be something about which there is genuine content to learn. A statement identifying Brahman by the world's origin and by omniscience supplies such content; a strictly undifferentiated consciousness does not. Second, passages in the second chapter concern the finite self precisely as an individual knower, agent, and dependent being; their singular grammatical form can speak of an entire kind, not necessarily of one numerically unique self. Third, negations such as “without qualities” cannot simply cancel positive descriptions of omniscience and bliss; the intended target can be **defects**, whereas auspicious qualities remain.
+
+Fourth, the famous sūtra about *māyā* occurs in a discussion of **dreams**, so it cannot be straightforwardly universalized into a proposition that the waking universe is unreal. Fifth, regarding Brahman “as the self” is compatible with thinking of Brahman as **the inner Self of every being**, just as a body has a conscious possessor. Sixth, liberation “without division” may mean inseparability and likeness of enjoyment, not that a formerly finite individual has become numerically identical to the sovereign Lord. Finally, when the **whole four-chapter architecture** is considered, it repeatedly treats real souls, differentiated contemplations, divine qualities, scriptural duties, departure from the body, a path to God, and eternal enjoyment as substantial topics.
+
+The disagreement is thus a dispute over **interpretive priority**. Deśika argues that the rival's theory requires reinterpreting too many explicit descriptions as imagined signs, whereas his own approach allows the positive and negative scriptural sentences to stand together: God possesses unlimited auspicious qualities and lacks limiting defects. This is why the work closes not with a denial of the sūtras' authority, but with a defence of their natural and contextual reading.
+
+**Editorial note:** This chapter translates the sustained argumentative sequence in the uploaded source and preserves major Sanskrit quotations. Small readings in the source are rough, and citation numbering has not been independently checked against a critical sūtra edition. It is an expanded, close prose translation with explanations, not a fully diplomatic edition or an independently collated literal translation of every source word.
+</details>
+
+</details>

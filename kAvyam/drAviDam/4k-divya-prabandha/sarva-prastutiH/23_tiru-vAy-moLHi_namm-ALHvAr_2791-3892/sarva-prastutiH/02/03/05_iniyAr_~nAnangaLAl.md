@@ -318,4 +318,22 @@ See nampiLLai‘s vyAkyAnam.
 - *ini una pAdham sErndhEnE* – Just like lifting up the world from the praLayam, when you rescued me from the ocean of samsAram, I have attained the divine feet of your highness. Right at the time when you gave knowledge to me to say in thiruviruththam 1st pAsuram “*imaiyOr thalaivA – in ninRa nIrmai ini yAm uRAmai*” (1st prabandham of nammAzhwAr), I have attained your divine feet.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இனியார் ஞானங்களா லெடுக்க லெழாத வெந்தாய், கனிவார் வீட்டின்பமே யென் கடற்படா வமுதே, தனியேன் வாழ்முதலே, பொழிலேழு மேனமொன்றாய், நுனியார் கோட்டில் வைத்தா யுனபாதம் சேர்ந்தேனே. Verse. O my Father, whom none can raise up by any knowledge! O melting bliss of Release! O my nectar that rose from no [churned] sea! O sole ground of the life of me, forlorn! Becoming a single Boar, you set the seven groves upon your tip-most tusk — and I have reached your feet. Commentary. (இனியார்) Being beyond the reach (agocara) of the knowledge of the unresorting (anāśrita), however exalted they be; being supremely accessible (paramasulabha) to those of undivided devotion (ananya-bhakti); and though I was destitute of any such devotion, becoming an enjoyment attained by me without any effort (ayatnasiddha-bhogya) — even as one lifts up, without cause (nirhetuka), the class of souls sunk in the sea and revives them, so, by your grace (kṛpā), you became the very ground of the revival of me who had no other recourse (ananya-gati). I have reached your holy feet in such wise as never again on any day to part from them — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O my Lord beyond the grasp of the highest knowledge! Ripened delight of liberation, nectar that has not entered my ocean, source of life for me who stand alone! As the one Boar You bore the seven worlds on the tip of Your sharp tusk. I have attained Your feet.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Just as He graciously raised the world submerged in the waters of dissolution, the Lord has raised me from the ocean of *saṃsāra* by revealing my relationship to His sacred feet. Having obtained those feet, the Āḻvār is satisfied.
+
+**Vyākhyāna:** “O Lord whom no knowledge can encompass”: Unless one is related to Your sacred feet, no one, however great his understanding, can define or delimit You. “Ripened delight of liberation”: For those who have at least a measure of love for Your feet, You are an object of enjoyment like the happiness of liberation itself, though Your excellence is truly measureless. Even for me, who am not counted among the devoted, You are delight attained without exertion. “Delight of liberation” may alternatively mean that He comes to the very place where such devotees dwell and becomes their delight there. “Source of life to me who stand alone”: While I was a worldly being who did not even know of my relation to Your feet, You Yourself generated the merit (*sukṛta*) that became the cause of my attainment of them. “Sharp tusk” means the extremely keen horn or tusk of the Boar.
+</details>
 </details>

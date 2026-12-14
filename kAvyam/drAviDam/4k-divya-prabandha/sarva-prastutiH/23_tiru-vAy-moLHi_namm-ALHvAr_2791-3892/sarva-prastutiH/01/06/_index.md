@@ -328,4 +328,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction to the decade (*Avatārikā*)**
+
+In the sixth *Tiruvāymoḻi*, the Āḻvār answers someone who doubts: “Is it possible for a person of the lowest condition, with very meagre resources, to resort to the Lord, who has all His desires fulfilled (*avāpta-samasta-kāma*), is completely independent, and is perfect in every respect?” Even though the Lord is supremely perfect, His perfection actually contributes to His being easy to worship (*svārādhatā*), for He is the Consort of Śrī and is gracious in character. For those who approach Him, no expenditure or laborious effort is required; there is no danger of adverse consequences (*pratyavāya*); the resulting fruit is exceptionally great; and no precise arrangement of materials or procedures is indispensable. As is taught in the middle six chapters of the Bhagavadgītā and elsewhere, approaching Him is therefore easy.
+</details>
 </details>

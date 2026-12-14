@@ -317,4 +317,9 @@ Friends and mothers are angry at me saying that I am standing in front; after se
 ऎत्तैन दिव्य किरीटान्नि शिरस्सुन धरिंचि ऎत्तैन सुस्थिर  भवनालुन्न तिरुक्कुरुंगुडि नंबिनि दर्शिंचिन तरुवात, तीयनि तेनॆला, पालला अनंत रुचि कलिगि उन्नावाडु लॆक्कलेनन्नि आभरणालतो ना हृदयंलोकि प्रवेशिंचगा, नेनु मुंदु निलबडि उन्नाननि ना स्नेहितुलु मरियु तल्लुलु नापै कोपंगा उन्नारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+முன்நின்றாயென்று தோழிமார்களும் அன்னையரும் முனிதிர், மன்னு மாடத் திருக்குறுங்குடி நம்பியை நான் கண்ட பின், சென்னி நீண்முடியாதியாய உலப்பி லணிகலத்தன், கன்னல் பாலமுதாகி வந்தென் நெஞ்சம் கழியானே. Verse. “You stood before [everyone's eyes, immodestly]!” — [so] you, friends and mothers, chide [me]. After I beheld the Nampi of Tirukkuṟuṅkuṭi of abiding mansions — he of the endless adorning-ornaments, beginning with the long crown on [his] head, becoming [like] cane-sugar, milk, [and] nectar, has come and departs not from my heart! Commentary. (முன்நின்றாயென்று) “You, possessed of a womanhood (strītva) [that ought] to abide [modestly] where none can see — that you should stand where [all] eyes behold [you]!” — [so] the friends and mothers, gathered [together], stand and torment [me]. After I beheld the Nampi of Tirukkuṟuṅkuṭi, whose mansions run on eternally (nitya) — through the joining together of [his] endless divine ornaments (divya-bhūṣaṇabhūṣya), beginning with the long crown on [his] head, he, become supremely enjoyable (niratiśaya-bhogya) like broken sugar-candy (khaṇḍa-śarkara) and milk mingled, has entered my heart, and, in such wise that the reckoning [of it] cannot be forgotten, does not for a single moment (kṣaṇa) leave my heart (hṛdaya) — so she says.
+</details>
 </details>

@@ -343,4 +343,9 @@ emperumAn being a benefactor for me by assuming the form of a varAha and digging
 वराह रूपान्नि धरिंचि भूमिनि वॆलिकि तीसिन नीवु, कृष्णुनिगा, परमपदमुलोनि आनंदं वलॆ आनंदिंचे ना वाक्कु सेवलनु अंदुकुंटू नन्नु संरक्षिस्तू;  अरुदैन माणिक्यमु वलॆ प्रकाशिस्तू नित्यमू तेनॆलनु कार्चे मामिडि तोटलतो निंडि उन्न  श्रीवरमंगळ नगर् दिव्य देशमुलो निवसिस्तुन्नावु, ई दिव्य देशवासुलतो सेवलंदुकुंटुन्नावु. परमव्योम \[श्रीवैकुंठमु\] निवासितुलु  आस्वादिंचे विशालमैन पर्वतान्नि पोलिन दृढ रूपान्नि कलिगि उन्न ओ ना स्वामी!  नी आसनान्नि वदिलि नापै कृपतो, नी दासिडनैन ना वद्दकु रा. वच्चि ना सॆवलनंदुको.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஏனமாய் நிலங் கீண்ட என் அப்பனே! கண்ணா! என்று மென்னை யாளுடை, வானநாயகனே! மணிமாணிக்கச் சுடரே!, தேனமாம் பொழில் தண்சிரீவரமங்கலத்தவர் கை தொழவுறை வானமாமலையே! அடியேன் தொழ வந்தருளே. Verse. O my Father who, becoming the Boar, clove [up] the earth! O Kaṇṇā! O Lord of the celestial [land], who possess me [as your servant] for ever! O radiance of jewelsapphire! O Vāṉamāmalai (great celestial hill), who dwell [so] that the people of cool Śrīvaramaṅkalam of honey-laden groves may worship [you] with [folded] hands! Come graciously, that I, your servant, may worship [you]! Commentary. (ஏனமாய் நிலங்கீண்ட) If [it be asked], “What else, then, is [there] to be done for you?” — You must come graciously, that I, your servant, may worship [you]. If [it be asked], “Is that to be done without cause (nirhetuka)?” — Was it not without cause that you uplifted the world that lay [sunk] in the nether region (rasātala-stha), and [that you did] the deeds you wrought before this in my case? What [yet] remains, do for me in the same [wise] — so he says.
+</details>
 </details>

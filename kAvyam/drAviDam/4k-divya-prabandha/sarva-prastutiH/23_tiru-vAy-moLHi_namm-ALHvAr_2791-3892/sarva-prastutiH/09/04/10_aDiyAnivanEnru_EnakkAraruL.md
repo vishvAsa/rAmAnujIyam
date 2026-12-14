@@ -244,4 +244,11 @@ When asked “What is the goodness in you for being accepted by bhagavAn?” Azh
 - *adaindhu adiyEn uyndha ARE* – How did I become uplifted just due to my SEshathvam (servitude)? Is there so much benefit for the SEshathva gyAnam (knowledge about one’s servitude towards bhagavAn)?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அடியானிவனென்று எனக்காரருள் செய்யும்
+
+நெடியானை நிறைபுகழ் அஞ்சிறைப்புள்ளின் கொடியானைக் குன்றாமலுலகமளந்த அடியானை யடைந்து அடியேன் உய்ந்தவாறே ! Verse. How I, the servant, have been saved by reaching the Tall One (Neṭiyāṉ) who shows me abundant grace, [saying] "this one is my servant"; he of the banner of the fair-winged bird [Garuḍa] of full glory; he whose foot measured the worlds without failing! Commentary. (அடியானிவன்) How I have been saved by resorting (āśraya) to that peerless One — who, without any prompting cause (nirhetuka), made me perform, through myself, all the [loving] services (vṛtti) that the great Garuḍa (periya tiruvaṭi) performs at his sacred feet! — so he says.
+</details>
 </details>

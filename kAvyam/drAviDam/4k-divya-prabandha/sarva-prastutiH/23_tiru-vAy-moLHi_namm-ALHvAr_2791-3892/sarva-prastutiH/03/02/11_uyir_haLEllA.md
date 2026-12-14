@@ -373,4 +373,44 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உயிர்க ளெல்லா உலகமு முடையவனை, குயில்கொள் சோலைத் தென்குருகூர்ச் சடகோபன், செயிரில் சொல் இசைமாலை ஆயிரத்து ளிப்பத்தும், உயிரின் மேலாக்கை ஊனிடை ஒழிவிக்குமே. Verse. Him who possesses all souls and all worlds — of the thousand flawless-worded garland of song of Caṭakōpaṉ of southern Kurukūr of koel-filled groves, these ten will remove [from the soul] the body, [made] of flesh, that [rides] upon the soul. Commentary. (உயிர்கள்) Because the Āḻvār [now] exists [restored], the Lord's supreme lordship (sarveśvaratva) too is undefective (avikala), and the whole Sacred City (Kurukūr) has become flourishing (samṛddha): this is what is meant by the phrase “Him who possesses all souls and all worlds — [uttered by Caṭakōpaṉ] of southern Kurukūr of koel-filled groves.” Henceforth this Tiruvāymoḻi will remove the bondage to matter (prakṛti-sambandha) that obstructs the experience of the Lord (bhagavad-anubhavavirodhi) — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · THIRD PAT TU · DECADE 3 3.3 — “Oḻivil kālam” Having beheld the Lord of Tiruvēṅkaṭam and regained the revival of his very self (labdhātma-sañjīvana), and been drawn into servitude (dāsyam upāgata) by the Lord's qualities, the Āḻvār calls his own heart and his fellow devotees to the enjoyment of the Lord — which, he teaches, is to render every mode of service at his feet, in every place, time, and state. This is the great decade on eternal, faultless service (kaiṅkarya) at Tiruvēṅkaṭam.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+உயிர்களெல்லாவுலகமு முடையவனை*
+குயில்கொள்சோலைத் தென்குருகூர்ச்சடகோபன்*
+செயிரில்சொல்லிசைமாலை ஆயிரத்துள் இப்பத்தும்*
+உயிரின்மேலாக்கை ஊனிடையொழிவிக்குமே.
+
+**IAST-style transliteration**
+
+uyirkaḷellāvulakamu muṭaiyavaṉai*
+kuyilkoḷcōlait teṉkurukūrccaṭakōpaṉ*
+ceyirilcollicaimālai āyirattuḷ ippattum*
+uyiriṉmēlākkai ūṉiṭaiyoḻivikkumē.
+
+**English translation of the pāsuram**
+
+Upon the one who possesses all lives and all worlds, Caṭakōpaṉ of southern Kurukūr, with its groves filled with cuckoos, uttered a flawless garland of a thousand musical words. These ten will put an end to the embodied condition in which flesh surrounds the living self.
+
+**English translation of the commentary — Avatārikā**
+
+Those who learn this Tiruvāymoḻi need not suffer as he did; they will attain release from saṃsāra.
+
+**English translation of the commentary — Vyākhyāna**
+
+He possesses complete lordship, made fuller through the attainment of his devotees. The Āḻvār’s sacred city flourishes with luxuriant groves because he himself has been restored to life. Among the thousand verses graciously uttered by him, flawless in the joining of sound and meaning, these ten remove for their learners the karma that causes the self’s association with material nature and embodiment.
+
+*Nanjīyar tiruvaṭikaḷē śaraṇam — The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

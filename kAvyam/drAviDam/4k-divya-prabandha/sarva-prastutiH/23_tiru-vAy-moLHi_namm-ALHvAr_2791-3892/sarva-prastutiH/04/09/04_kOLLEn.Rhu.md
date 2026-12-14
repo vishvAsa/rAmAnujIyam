@@ -301,4 +301,32 @@ See nampiLLai‘s vyAkyAnam.
 - *vAngAyE* – AzhwAr says “*vAngAy*” considering himself to be a insentient entity \[which cannot do anything on its own\]. This is because – even if one acquires up to paramabhakthi, looking at the greatness of the benefit, it appears that everything was acquired by emperumAn‘s mercy only.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொள்ளென்று கிளர்ந்தெழுந்த பெருஞ்செல்வம் நெருப்பாக, கொள்ளென்று தமம் மூடும் இவையென்ன உலகியற்கை? வள்ளலே! மணிவண்ணா! உனகழற்கே வரும் பரிசு, வள்ளல் செய்தடியேனை உனதருளால் வாங்காயே. Verse. The great wealth that rose up surging, [as if crying] “Take [me]!”, [turns] to fire; [and,] as if [crying] “Seize [it]!”, darkness (tamas) enshrouds [them] — what [kind of] worldly ways are these? O generous one! O jewel-hued! Being bountiful, by your grace draw me, your servant, [in] the way that I may come to your feet alone. Commentary. (கொள்ளென்று) Ending my living-together (sahavāsa) with these worldly folk — who, instead of longing for you, long, out of their own ignorance (svājñatā), for lordship (aiśvarya) that is utterly petty (atikṣudra) and calamity-working (anarthakara): O supremely generous one (paramodāra)! O you who, by [your] supreme compassion (parama-kāruṇya), are accessible to those who resort to you (āśritasulabha)! By your supreme generosity (paramaudārya) and supreme compassion, draw me, your servant, [in] the way that I may come to your feet alone — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கொள்ளென்றுகிளர்ந்தெழுந்த பெருஞ்செல்வம்நெருப்பாகக்
+கொள்ளென்றுதமம்மூடும் இவையென்னவுலகியற்கை?
+வள்ளலே! மணிவண்ணா! உனகழற்கேவரும்பரிசு
+வள்ளல்செய்தடியேனை உனதருளால்வாங்காயே.
+
+**IAST transliteration**
+
+koḷḷeṉṟukiḷarnteḻunta peruñcelvamneruppākak
+koḷḷeṉṟutamammūṭum ivaiyeṉṉavulakiyaṟkai?
+vaḷḷalē! maṇivaṇṇā! uṉakaḻaṟkēvarumparicu
+vaḷḷalceytaṭiyēṉai uṉataruḷālvāṅkāyē.
+
+**Verse translation:** Wealth arises in abundance, crying “Take me!” yet turns to a consuming fire; darkness descends, crying “Seize!” What is this way of the world? O generous jewel-colored Lord, by your own grace take me, your servant, with loving generosity to your ankleted feet!
+
+**Commentary — introductory note:** Riches of extraordinary magnitude themselves become the cause of ruin, yet people still long for them. Thinking of this evil, he asks to be taken to the Lord's feet, where even the memory of such sorrow has no place.
+
+**Commentary — detailed explanation:** Wealth increases again and again, but becomes the cause of new misfortune. Yet people continue to covet it, even gladly, so that the darkness of ignorance overtakes them. Who can bear a world conducted in this manner? Alternatively, the mind itself is what urges a person to “take” these things. You, the supremely generous and easily approached Lord, must take me in your grace without making a reckoning of my good and bad qualities.
+</details>
 </details>

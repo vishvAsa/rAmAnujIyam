@@ -310,4 +310,38 @@ See nampiLLai‘s vyAkyAnam.
 - *paravuminO* – Being captivated with the beauty of his eyes, praise him in a disorderly manner saying as in jithanthE sthOthram 1 “*jithanthE puNdarIkAskha*” (Let there be victory for the lotus eyed lord).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The Being who [abides] as the three; the first cause even of the first three; he who removes [all] curses and evils that there are; he who lay upon the vast sea; the God of gods; the bowman who destroyed southern Laṅkā so that flames arose; the destroyer of sin; the wide-lotus-eyed one — extol him! Commentary. (Mūvarākiya) Beyond this, [the decade] tells of the accessibility (eḷimai) of the Lord who is to be resorted to (samāśrayaṇīya). Abiding in the form of the triad (trimūrti-rūpeṇa avasthita); being the sustaining agent (nirvāhaka) of Brahmā, Rudra, and Indra, who [themselves] sustain all the worlds; being the one who releases them from calamities such as the theft of the Vedas, the sin of slaying a teacher, and the afflictions of the demons (vedāpahāra-guru-pātaka-daitya-pīḍādy-āpad-vimocana-kara); dwelling in the ocean of milk (kṣīrārṇava-niketana), yet, for the sake of being resortable-to by those who resort to him (āśrita-samāśrayaṇīyatva), coming and descending (avatīrṇa) as the son of Daśaratha; and, though thus [seeming] a man, being as distinct [above men] as the gods are distinct above men by form, quality, majesty, and deeds (rūpa-guṇavibhava-ceṣṭitādi), and yet more distinct above the gods; whose sole enjoyment is the destruction of the enemies of those who resort to him (āśrita-virodhi-nirasanaikabhoga); and who by the mere sight of him works the destruction of all the sins of all creatures (darśana-mātra... sarva-jantūnāṃ sarva-pāpa-kṣaya-kara) — extol that Lord! — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மூவராகியமூர்த்தியை முதல்மூவர்க்கும்முதல்வன்தன்னை*
+சாவமுள்ளனநீக்குவானைத் தடங்கடற்கிடந்தான்தன்னை*
+தேவதேவனைத் தென்னிலங்கையெரியெழச்செற்றவில்லியை*
+பாவநாசனைப் பங்கயத்தடங்கண்ணனைப்பரவுமினோ.
+
+**IAST-style transliteration**
+
+mūvarākiyamūrttiyai mutalmūvarkkummutalvaṉtaṉṉai*
+cāvamuḷḷaṉanīkkuvāṉait taṭaṅkaṭaṟkiṭantāṉtaṉṉai*
+tēvatēvaṉait teṉṉilaṅkaiyeriyeḻacceṟṟavilliyai*
+pāvanācaṉaip paṅkayattaṭaṅkaṇṇaṉaipparavumiṉō.
+
+**English translation of the pāsuram**
+
+Praise the One manifested as three, the first cause even of the original three; the remover of their curses, who lies upon the broad ocean; the God of gods, the archer who destroyed southern Laṅkā with rising flames, the destroyer of sins, the One with wide lotus eyes!
+
+**English translation of the commentary — Avatārikā**
+
+From the second verse onward the subject is his *saulabhya*. Though he is sovereign Lord of all, he entered the world in a nature like that of his dependents to become accessible. In particular, take refuge in the son of Emperor Daśaratha, Śrī Rāma.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The one manifested as three”: this repeats the earlier expression of identity in order to explain its basis. He is the origin of Brahmā, Rudra, and Indra, the principal figures in the universe; the identity of reference (*sāmānādhikaraṇya*) is grounded in the causal relationship. “The remover of curses”: he effortlessly removes curses upon them. “Reclining in the broad ocean”: he lies in the Milk Ocean near the gods in order to remove their calamities. “God of gods”: he reclines there as the refuge even of the gods; although he becomes incarnate as a human, he transcends the gods just as they are distinguished from ordinary humans. “Who destroyed southern Laṅkā”: he overthrew Laṅkā after Rāvaṇa had caused terror. His hand and bow remove the sins of all who behold them. Even if they did not remove a single sin, beholding them would itself suffice as a goal; the same holds for his eyes, as beautiful as an expanded pond of lotuses in bloom.
+</details>
 </details>

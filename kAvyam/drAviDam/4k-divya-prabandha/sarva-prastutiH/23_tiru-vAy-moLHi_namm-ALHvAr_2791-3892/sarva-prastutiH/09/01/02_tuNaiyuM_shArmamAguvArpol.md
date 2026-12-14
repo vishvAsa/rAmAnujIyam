@@ -250,4 +250,9 @@ When asked “When this is his nature, what are we supposed to do for him?” Az
 - *illai kaNdIr poruLE* – By holding on to others, there is no benefit. There are some who become worried, when we surrender unto them; but there is nothing which gives benefit.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+துணையும் சார்வு மாகுவார் போல் சுற்றத்தவர் பிறரும், அணைய வந்த ஆக்கமுண்டேல் அட்டைகள் போல் சுவைப்பர், கணையொன்றாலே யேழ்மரமு மெய்த எங்கார்முகிலை, புணையென் றுய்யப் போகிலல்லா லில்லை கண்டீர் பொருளே. Verse. Kinsfolk and others too, [who seem] as though they would be [your] help and support — if there be [any] gain that comes near [them], they suck [it] like leeches. There is, behold, no [true] good but to go and be saved, taking as [your] raft (puṇai) our dark cloud[-hued Lord] who pierced the seven trees with a single arrow. Commentary. (துணையும்) Giving up those who, behaving as though bent on another's good (para-prayojana-para), are [really] bent on their own good (sva-prayojana-para), look [instead] to grasp as [your] protector (rakṣaka) the son of Daśaratha [Rāma] alone, who was purely bent on another's good (kevalaṃ para-prayojana-para). There is no profit (prayojana) in grasping any other — so he says.
+</details>
 </details>

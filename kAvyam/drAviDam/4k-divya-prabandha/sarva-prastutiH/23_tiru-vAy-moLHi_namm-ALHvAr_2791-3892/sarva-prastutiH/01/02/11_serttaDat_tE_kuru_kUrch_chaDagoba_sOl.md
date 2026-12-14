@@ -405,4 +405,24 @@ nammAzhwAr of beautiful AzhwArthirunagari which has abundance of ponds (showing 
 सुंदरमैन सरोवरालतो अलंकरिंचबडि उन्न आळ्वार्तिरुनगरि यॊक्क नम्माळ्वार्ल मनकि चक्कटि ई वेयि पाशुरमुल प्रबंध रूपमुलो अंदमैन भावार्थमुलतो ई पदिगान्नि मनकि अनुग्रहिंचिंदि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The words of Śaṭhakōpan of cool-tanked southern Kuṛugūr — of the beautifully wrought thousand, these ten well-pondered [verses]. · phala-śruti · (Sērthaḍam) Among this whole thousand, which expounds the qualities of the Lord, this decad has spoken having realised [the very way of attaining] our Lord. Śrī: The sacred feet of the Āzhwār are our refuge. The sacred feet of Thirukurugai Pirān Piḷḷān are our refuge.
+
+Thiruvāimozhi 1.3 — “Pattuḍai Aḍiyavarkku” Easy to His own: the accessibility (saulabhya) of the Supreme If it be asked, ‘How can a most lowly sentient being take refuge in the Lord of all?’, the Āzhwār now speaks, dwelling on that quality of easy accessibility (saulabhya) which the Lord shows toward His devotees.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+These are the ten carefully discerned verses from the beautiful garland of a thousand words of Śaṭhakōpan of southern Kurukūr, rich in joined and spreading tanks.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In conclusion, he says these are the ten verses, carefully considered, among the thousand *Tiruvāymoḻi* hymns strung together concerning the Lord's qualities.
+
+**Vyākhyāna:** “Śaṭhakōpan of southern Kurukūr, with joined tanks”: The Āḻvār belongs to sacred Tirunagari with its abundant, broad tanks. Another interpretation is “possessing connected tanks”; another takes “join these ten” as an imperative verb. Since the instruction to others begins by addressing many persons, subsequent singular forms are to be understood collectively, referring to their class (*jāti*).
+</details>
 </details>

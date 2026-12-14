@@ -379,4 +379,22 @@ See nampiLLai‘s vyAkyAnam.
 - *ennudai nAvinuLAnE* – Became an identity to be praised by me; became the controller of my speech.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The Master who wears the cool tulasī upon His two shoulders, upon His fair chest, upon His radiant crown, and upon His two feet; who has no equal, no peer; of a form of surging radiant light; nearer day by day, He parts not at all — He is [now] within my tongue. (Thōḷiṇai) In order to unite with me, our Lord — over and above His boundless, matchless, natural beauty — put on the cool tulasī to unite with me, and, of a nature that cannot sustain Himself if He leaves me even for a moment, came and entered into my tongue, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Adorning His pair of shoulders, broad beautiful chest, shining crown, and two feet with cool sacred basil, our peerless Lord, whose form is a blaze of rising splendour, has entered my tongue and remains with me without departing even for a day.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the seventh verse he says that the Lord adorned His entire divine form with sacred basil and entered the Āḻvār's tongue for the sake of union. Alternatively, He became the object of his praise.
+
+**Vyākhyāna:** “Without peer or equal”: He has no equal, either taken as a totality or considered in any individual essential property or quality; alternatively, He is unsurpassed without qualification. “The form of rising luminous radiance”: His form is radiance itself, possessed of ever-increasing brilliance. “Approaching every day and never departing”: He joins me day after day and never leaves.
+</details>
 </details>

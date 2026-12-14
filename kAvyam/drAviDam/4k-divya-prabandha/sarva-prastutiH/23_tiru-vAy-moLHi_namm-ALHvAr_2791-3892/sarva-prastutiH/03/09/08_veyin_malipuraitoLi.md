@@ -278,4 +278,38 @@ See nampiLLai‘s vyAkyAnam.
 - *en vAy koNdu* – May be others speech can praise them \[not my speech\]. “*mana: pUrvO vAguththara:*” (whatever occurs in mind first is then spoken by mouth). After having great devotion towards bhagavAn, how can I praise others? Would we desire for one thing and speak about some thing else? For all sensory organs, mind is the root; all sensory organs would follow the mind only. What is the reason for AzhwAr highlighting this? That is because – though everyone has the same privilege to serve bhagavAn, it is seen that some people are glorifying mortal beings, AzhwAr says “I have fortunately escaped from such situation from the beginning”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The bridegroom of Piṉṉai (Nappiṉṉai) of shoulders [smooth and rounded] surpassing the abounding bamboo — singing of his fitting great glory that has no bound, then casting off [this] body and entering beneath his paired feet: [such is] the loving one [that I am]. What can I, with my mouth, [bring myself to] say of illusory [transient] men? Commentary. (Vēyiṉ) Being one from whom all obstacles are removed (nirasta-samastapratibandhaka), singing the boundless, faultless auspicious qualities (kalyāṇa-nissīmaniravadhika-guṇa) of the bridegroom of Piṉṉai of shoulders surpassing the bamboo, and having the love (kātal) to enter, when I cast off [this body], beneath his paired feet — [if it be supposed] that I would forsake him and compose poetry upon these men, subject to matter (prakṛti-vaśya) — is my [own] mouth then under my command [to do such a thing]? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வேயின்மலிபுரைதோளி பின்னைக்குமணாளனை*
+ஆயபெரும்புகழ் எல்லையிலாதனபாடிப்போய்*
+காயம் கழித்து அவன்தாளிணைக்கீழ்ப்புகும்காதலன்*
+மாயமனிசரை என்சொல்லவல்லேன்என்வாய்கொண்டே?
+
+**IAST-style transliteration**
+
+vēyiṉmalipuraitōḷi piṉṉaikkumaṇāḷaṉai*
+āyaperumpukaḻ ellaiyilātaṉapāṭippōy*
+kāyam kaḻittu avaṉtāḷiṇaikkīḻppukumkātalaṉ*
+māyamaṉicarai eṉcollavallēṉeṉvāykoṇṭē?
+
+**English translation of the pāsuram**
+
+Singing the countless, excellent praises of the Lord of Nappinnai, whose matched shoulders surpass bamboo, and loving to depart this body to enter beneath his paired feet—how could I use my own mouth to speak about deceitful human beings?
+
+**English translation of the commentary — Avatārikā**
+
+Even if I attempted to praise some petty human other than the husband of Nappinnai, the ocean of all auspicious qualities and opponent of every evil, my own mouth would not cooperate.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The shoulders more lovely than bamboo”: Nappinnai Pirāṭṭi has beautiful shoulders matched to each other and surpassing bamboo in their loveliness. Her beloved possesses countless great auspicious qualities, which I wish to enjoy sweetly and continuously over a long time. Thereafter I seek to abandon this material body, obtain a supramundane body fit for service to God, and enter beneath his divine feet. I, who have such a goal, cannot properly praise lesser beings.
+</details>
 </details>

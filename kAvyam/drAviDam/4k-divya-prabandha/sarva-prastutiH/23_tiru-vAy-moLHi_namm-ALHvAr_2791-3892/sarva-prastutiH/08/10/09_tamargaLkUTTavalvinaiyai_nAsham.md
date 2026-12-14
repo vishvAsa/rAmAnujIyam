@@ -303,4 +303,11 @@ emperumAn, the lord, is having the ability to cause destruction of the strong si
 मनंदरिकी स्वामि अयिन भगवानुडिकि, तन भक्तुलकु संभविंचे अनेक दोषालनु नाशनं चेसे सामर्थ्यमु उंदि;  श्री पंच आयुधमुलतो प्रारंभिंचि अनेक रकाल असंख्याक आयुधाल अतडि वद्द उन्नायि; गॊप्प अतिलोक सुंदरुडु पंच बाणालु तन आयुधालुगा उन्न नित्य यव्वनुडैन कामदेवुनिकि तंड्रि होदागा उन्नवाडु भगवानुडु; ई संसारंलो निस्सहायंगा उन्न मनकु, अटुवंटि भगवानुडि यॊक्क शुद्द भक्तुल दासुलकि दासुलनु सेविंचे संपद मन वद्द उन्नंदुन, आतडि कृप मनपै संभविंचालि. ‘कूट्ट वल् विनै’ अने पदमु प्रापंचिक आसक्ति द्वारा पॊंदिन पापालु अनि सूचिस्तुंदि. “चदु मूर्ति” (शदिर् मूर्तिकि बदुलुगा) अनि पठिंचिनप्पुडु, इदि भगवानुडि यॊक्क विविध स्वरूपालनु सूचिस्तुंदि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தமர்கள் கூட்டவல்வினையை நாசஞ்செய்யுஞ் சதுமூர்த்தி அமர்கொளாழி சங்கு வாள் வில் தண்டாதி பல்படையன் குமரன் கோல வைங்கணை வேள் தாதை கோதிலடியார் தம்
+
+தமர்கள் தமர்கள் தமர்களாம் சதிரே வாய்க்க தமியேற்கே. Verse. [He,] the four-formed (catur-mūrti) who destroys the cruel karma [that keeps] the devotees [from] union; wielder of the manifold weapons — the battle-taking discus, conch, sword, bow, mace, and the rest; the everyouthful (kumāra); the father of the god of love [Kāma] of the beautiful five arrows — may the excellence (catir) of being of the devotees of the devotees of his flawless devotees be mine to gain, [even] for me the solitary one! Commentary. (தமர்கள்) "Is [even] co-dwelling (sahavāsa) with them [required]?" [If it be asked:] The excellence (catir) of being the servants of the servants of their servants (aṭiyār-aṭiyār-aṭiyār) is enough to be attained — so he says.
+</details>
 </details>

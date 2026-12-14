@@ -291,4 +291,9 @@ See nampiLLai‘s vyAkyAnam.
 - *unnai enRu thalaippeyvanE* – Instead of becoming weakened meditating upon you, you should make me sustain myself and meditate upon you. Also explained as – when will I reach you?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வதுவை வார்த்தையுள் ஏறுபாய்ந்ததும் மாய மாவினை வாய்பிளந்ததும் மதுவைவார் குழலார் குரவை பிணைந்த குழகும், அதுவிதுவுது வென்னலாவனவல்ல என்னையுன் செய்கை நைவிக்கும், முதுவைய முதல்வா! உன்னை யென்று தலைப் பெய்வனே? Verse. How, in the matter of the wedding [of Nappiṉṉai], you leapt upon the bulls; and how you split the mouth of the wondrous horse [Keśin]; and the [tender] charm (kuḻaku) of your joining the kuravai-[dance] with [the cowherd-women] of honey-dripping tresses — [these are] not [things] one can say, “that, this, the other” [cannot be reckoned]: your doings enervate me. O primal One of the ancient world (mutu-vaiyam mutalvā)! When [shall it be] that I join myself to you? Commentary. (வதுவை) The manner in which, in the occasion of the marriage (vivāha) [of Nappiṉṉai], you leapt upon the bulls; and the manner in which you split the mouth of the horse that came deceitfully (vañcaka) [Keśin]; and the union (kalappu) whereby you joined in the sacred kuravai[-dance] with [the cowherd-women] of honey-flowing (madhu-syandi) tresses — since [all these] are your doing, they greatly enervate (śithila) me, whose [very] nature (prakṛti) it is to melt at the [least] mention of your qualities (guṇa-prasaṅga) in [any of] all [your] deeds (ceṣṭita). As you brought into being the world [that] lay sunk in the dissolution (praḷaya), [so] sustain me (dhāraṇa), and graciously make me able to experience (anubhava) you — so he says.
+</details>
 </details>

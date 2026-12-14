@@ -254,4 +254,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ivaL* – She who does not know to interact with anyone other than me.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மடவர லன்னைமீர்கட் கென்சொல்லிச் சொல்லுகேன்? மல்லைச்செல்வ வடமொழி மறைவாணர் வேள்வியுள் நெய்யழல் வான்புகைபோய் திடவிசும்பிலமரர் நாட்டை மறைக்கும் தண் திருப்புலியூர், படவரவணையான் தன் நாமம் அல்லால் பரவாளிவளே. Verse. O mothers of the maiden, what shall I say to tell you? Save the name of him who has the hooded serpent for his couch [dwelling in] cool Tiruppuliyūr — where the tall smoke of the ghee-fire in the sacrifices of the abundant, rich masters of the northern-tongue Veda [Sanskrit] rises and veils the land of the immortals in the solid sky — she praises nothing. Commentary. (மடவரல்) When [the mother says], "Along with his loving nature (praṇaya-svabhāva) he must also have good standing (vṛtta-vattai)" — [the friend replies:] Can one not [just] look at how his standing is? Save the sacred name of him who has Tiru-Anantāḻvāṉ [Ādiśeṣa] for his couch, [dwelling] at Tiruppuliyūr — supremely enjoyable (niratiśaya-bhogya), where the tall smoke of the ghee-fire in the sacrifices of the masters of the northern-tongue Veda, endowed with abounding wealth (sampat), rises and veils the land of the immortals in the solid sky — she utters nothing — so she says.
+</details>
 </details>

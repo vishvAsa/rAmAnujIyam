@@ -237,4 +237,9 @@ See nampiLLai‘s vyAkyAnam.
 - *aNdaththu amarar perumAn adiyEnE* – I was accepted by sarvESvaran.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கண்டு கொண்டு என் கண்ணிணையாரக் களித்து பண்டை வினையாயின பற்றோடறுத்து, தொண்டர்க்கமுதுண்ணச் சொல்மாலைகள் சொன்னேன் அண்டத்தமரர் பெருமான் அடியேனே. Verse. Having beheld and claimed [him], my two eyes sated, exulting, and cutting off, root and all, the ancient karmas — I, the servant of the Lord of the immortals of the [heavenly] sphere, have uttered garlands of words, that [his] devotees might drink [them as] nectar. Commentary. (கண்டு கொண்டு) Having thus beheld him to my eyes' fill and claimed him, I have [also] obtained to extol him — so he says.
+</details>
 </details>

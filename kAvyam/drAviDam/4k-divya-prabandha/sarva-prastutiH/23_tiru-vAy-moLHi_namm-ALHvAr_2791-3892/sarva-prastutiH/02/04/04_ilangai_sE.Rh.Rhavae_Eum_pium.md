@@ -301,4 +301,22 @@ See nampiLLai‘s vyAkyAnam.
 - *ivaLE* – she, who is so great to be prayed by him, is now herself praying for him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இலங்கை செற்றவனே, என்னும், பின்னும் வலங்கொள் புள்ளுயர்த்தாய் என்னும், உள்ளம் மலங்க வெவ்வுயிர்க்கும், கண்ணீர் மிகக் கலங்கிக் கைதொழும் நின்றிவளே. Verse. “O you who crushed Laṅkā!” she cries; and again, “O you who raised the victorious bird upon your banner!” she cries; her heart reeling, she sighs hot sighs; her eyes flooding, all bewildered, this girl stands with hands joined in worship. Commentary. (இலங்கை) When I, thinking of his cruelty, said “You crushed Laṅkā,” she, hearing it and thinking only of his loving devotion (praṇayitva), cried, “O you who crushed Laṅkai!” And again she cries, “Mount the great bird (Garuḍa) and come, appear before me!” — and when even so she does not see him come at once, her heart reels, she sighs hot sighs, her eyes flood, and, all bewildered, she stands with hands joined in worship — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+“O Destroyer of Laṅkā!” she cries; then, “O You who bear aloft the mighty bird!” With her heart bewildered she sighs harshly; her tears overflow, and she stands in agitation with folded hands.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The mother says that hearing her recite Rāma's history brought the daughter a little relief; yet her inability to endure soon makes her cry and perform gestures of worship again.
+
+**Vyākhyāna:** “O bearer of the mighty bird”: She calls upon the Lord who has Garuḍa as His mount, the great divine attendant who can carry Him wherever He wishes in an instant. “Her heart bewildered”: When there is no obstacle whatever to His coming, His failure to come agitates her heart and makes her breathe heavy sighs. She suffers, weeps and looks about with overflowing tears. Unable to put the pain into words, she reveals her intention through the gesture of joining her hands in supplication. “She” indicates her extraordinary nature: separation from her has caused this terrible suffering, and separation from Him has caused the same in her.
+</details>
 </details>

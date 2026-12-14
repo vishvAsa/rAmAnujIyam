@@ -251,4 +251,9 @@ See nampiLLai‘s vyAkyAnam.
 - *en vAy mARRam* – When you set out to convey my message, speak about how my beautiful bangle and garment have become broken! If you are speaking about me, that itself is my radiant bangle and garment. As soon as he is informed, he will arrive.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தூதுரைத்தல் செப்புமின்கள் தூமொழிவாய் வண்டினங்காள்! போதிரைத்து மதுநுகரும் பொழில் மூழிக்களத்துறையும் மாதரைத் தம் மார்பகத்தே வைத்தார்க்கு, என் வாய்மாற்றம் தூதுரைத்தல் செப்புதிரேல் சுடர்வளையும் கலையுமே. Verse. Declare [my] message, O flocks of bees of pure-speaking mouths! To him who has set the Lady [Śrī] upon his own chest, who dwells at Mūḻikkaḷam of groves where [you] throng the blossoms and sip nectar — if you would declare, [as] my message, the words from my mouth — [tell of] my radiant bangles and my garment [both lost]! Commentary. (தூதுரைத்தல்) "O flocks of bees of pure-speaking mouths! You must say, 'I have lost my radiant bangles and my garment.' When you say [it], you must say it in the presence (sannidhi) of Pirāṭṭi, [so] that he does not disregard (anādara) your word" — so she says.
+</details>
 </details>

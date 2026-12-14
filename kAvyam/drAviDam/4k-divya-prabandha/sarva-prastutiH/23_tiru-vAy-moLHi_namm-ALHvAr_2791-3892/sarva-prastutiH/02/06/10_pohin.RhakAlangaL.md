@@ -281,4 +281,22 @@ See nampiLLai‘s vyAkyAnam.
 - *thaN thuzhAy virai nARu kaNNiyanE* – Having accepted AzhwAr and eliminated all his sufferings, giving him wonderful experience and having his own doubts of “what if AzhwAr leaves?” also eliminated, emperumAn is gracefully standing there with the beautiful garlands which have wonderful fragrance and design.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+போகின்ற காலங்கள் போய காலங்கள் போகு காலங்கள், தாய் தந்தையுயி ராகின்றாய் உன்னை நானடைந்தேன் விடுவேனோ, பாகின்ற தொல்புகழ் மூவுலகுக்கும் நாதனே, பரமா, தண்வேங்கடம் மேகின்றாய், தண்டுழாய் விரைநாறு கண்ணியனே. Verse. In the times that are passing, the times that have passed, and the times to come, you become [my] mother, father, and very life. I have attained you — shall I let you go? O Lord of all three worlds of spreading ancient glory! O Supreme! O you who abide in cool Vēṅkaṭam! O you of the garland fragrant with cool tuḷasī! Commentary. (போகின்ற) You whose nature it is at all times to do for me the good a mother does, the good a father does, and the good one does for one's own self, for all souls (sarvātma); who possess boundless, eternally established auspicious qualities; who are Lord of all the worlds (sarva-lokeśvara); who have cast off all equals and superiors (nirasta-samābhyadhika); and who, entering the Sacred Hill, became to me too supremely accessible (parama-sulabha) and the supreme object of enjoyment (paramabhogya) — you I have attained. Shall I now let you go? — so [he says]; and thus he declares that for the union in which he mingled with the Lord there can be no undoing — neither by himself, nor by the Lord, nor by any other cause (hetvantara).
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Through times to come, times past and times now passing, You have been my mother, father and very life. Having attained You, would I ever release You? O Supreme Lord of the three worlds, whose ancient glory spreads everywhere, who dwell on cool Vēṅkaṭam and wear a fragrant wreath of cool tulasī!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Having perceived directly the One who in past, present and future has benefited me in every manner through His compassion, could I possibly abandon Him now?
+
+**Vyākhyāna:** “Past, present and future”: Through all three divisions of time Your nature has been to render me the benefits that mother and father render, and all the good that the self itself seeks for itself. I once wondered, “Shall I ever be capable of seeing You, such a benefactor?” Having now seen You, how could I let You go? “Ancient fame extending everywhere”: You have none equal to or greater than Your sovereignty and other excellences. Yet for the sake of union with me You remain graciously standing on the exceptionally delightful Tirumalai, and through our meeting You have become mature and adorned with a sacred tulasī wreath of extraordinary fragrance.
+</details>
 </details>

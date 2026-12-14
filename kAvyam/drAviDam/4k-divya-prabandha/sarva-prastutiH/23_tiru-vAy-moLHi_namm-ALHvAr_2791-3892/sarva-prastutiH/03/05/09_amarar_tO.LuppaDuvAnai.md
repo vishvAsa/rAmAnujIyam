@@ -285,4 +285,40 @@ See nampiLLai‘s vyAkyAnam.
 - *amara ninaindhu ezhundhAdi* – Being ananya prayOjana (focussed exclusively on serving bhagavAn), meditating upon him firmly, out of the bliss acquired from such meditation, dance and praise him in a disorderly manner – this is to be done.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Him whom the immortals worship, the Benefactor of all the worlds — save those who are able to resolve firmly to become one with him — for all others, to think intently upon him, and rise up, and dance, and rave [in ecstasy]: that is [their proper] task. Commentary. (Amarar) Save those base ones (kṣudra) who resort to the Lord — chief of the never-wearying immortals and Lord of all the worlds — [merely] for the sake of solitary self-enjoyment (kaivalya), let all others resort to him thus, dwelling upon him so as to be carried out of their material selves (aprakṛtiṅgata) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அமரர்தொழப்படுவானை அனைத்துலகுக்கும்பிரானை*
+அமரமனத்தினுள் யோகுபுணர்ந்து அவன்தன்னோடொன்றாக*
+அமரத்துணியவல்லார்களொழிய அல்லாதவரெல்லாம்*
+அமரநினைந்தெழுந்தாடி அலற்றுவதேகருமமே.
+
+**IAST-style transliteration**
+
+amarartoḻappaṭuvāṉai aṉaittulakukkumpirāṉai*
+amaramaṉattiṉuḷ yōkupuṇarntu avaṉtaṉṉōṭoṉṟāka*
+amarattuṇiyavallārkaḷoḻiya allātavarellām*
+amaraniṉainteḻuntāṭi alaṟṟuvatēkarumamē.
+
+**English translation of the pāsuram**
+
+Apart from those who resolve, by firmly fixing him in their minds through yoga, to become one in likeness with him—the Lord of all whom the immortals worship—everyone else should remember him with devotion, arise and dance, and cry his names aloud. That alone is their duty.
+
+**English translation of the commentary — Avatārikā**
+
+He reproves those intent on the separate goal of *kaivalya*, and instructs everyone else to experience the Lord’s qualities, overcome by love; this alone is the true human end.
+
+**English translation of the commentary — Vyākhyāna**
+
+“He whom immortals worship”: the Lord is sovereign over all and master of the immortals who know no forgetfulness. The excluded aspirants are those who undertake yoga, fixing him firmly in the mind, with the resolve to attain likeness or equality with him. “All the others”: everyone else must contemplate his qualities so intimately that the heart is absorbed, leap up and dance, and cry them aloud. That is their proper work.
+
+*Textual note: the Tamil transcript contains an evidently damaged expression at “அவன்தன்?ேனாடொன்றாக”; the accompanying explanation understands it as seeking likeness with him through yogic concentration.*
+</details>
 </details>

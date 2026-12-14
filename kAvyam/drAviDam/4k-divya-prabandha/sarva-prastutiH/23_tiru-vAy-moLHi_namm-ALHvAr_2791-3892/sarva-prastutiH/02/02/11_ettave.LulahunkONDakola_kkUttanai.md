@@ -354,4 +354,24 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஏத்த வேழுலகுங் கொண்ட கோலக் கூத்தனை, குருகூர்ச் சடகோபன் சொல், வாய்த்த வாயிரத்துள் ளிவை பத்துடன், ஏத்த வல்லவர்க் கில்லையோர் ஊனமே. Verse. The beautiful Dancer who, while all seven worlds stood praising him, seized the seven worlds — of the fitting thousand verses of Caṭakōpaṉ of Kurukūr, for those able to praise him with these ten as well, there shall be no defect whatsoever. Commentary. (ஏத்த ஏழுலகும்) By the divine sportive deeds beginning with this — his graciously seizing the seven worlds while all the worlds stood praising his victory (vijaya) — this Tiruvāymoḻi sets forth (pratipādana) the Lord's supreme lordship; and for those able to praise him with it, together with this contemplation (bhāvanā), there is henceforth on no day any separation (viśleṣa) from the Lord — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · SECOND PAT TU · DECADE 3 2.3 — “Ūṉil vāḻ uyirē” ஊனில் வாழ் உயிரே The Lord, who came and manifested himself in order to revive the Āḻvār, is now graciously united with him. In this decade the Āḻvār celebrates that union — the mingling in which he and the Lord became as honey, milk, ghee, cane-sugar, and nectar all in one — recounts the great and manifold favour the Lord has shown him, gives over his very soul in return, and, discerning that even this “giving” is but the Lord's reclaiming of what was always his own, longs at last to enjoy Him in the company of the eternally perfected ones.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Of the fitting thousand uttered by Sadagopan of Kurukūr, these ten praise the captivating Dancer who measured and took the seven worlds while all stood praising Him. Those able to sing these ten in praise will have no defect.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the conclusion, he declares that those who learn these ten with an understanding of their intention will incur neither of two evils: the misconception that the Lord is not supreme, nor the misconception that other deities are independent Lords.
+
+**Vyākhyāna:** “The One whom they praised”: He performed the lovely, captivating act of measuring all the worlds while the gods and others stood praising Him. These verses are devoted to that Lord as He is truly encountered.
+</details>
 </details>

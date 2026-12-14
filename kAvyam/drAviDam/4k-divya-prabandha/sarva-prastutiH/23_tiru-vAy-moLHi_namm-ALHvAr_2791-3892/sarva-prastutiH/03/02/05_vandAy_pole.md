@@ -279,4 +279,38 @@ AzhwAr is saying “*idhuvE idhu Agil … engu vandhu aNugiRpan” *(if this is
 - *yAn* … – (*yAn*) I, who does not have anything worthy in me to reach you; I, who knows the enjoyable nature of your divine form. (*unnai*) You who is having the form that will make others unable to sustain themselves in separation from you. You who presents yourself to others as said in muNdaka upanishath 3.2.3 “… *thasyaisha AthmA vivruNuthE thanUm svAm*” (For such AthmA who bhagavAn pursues, he himself shows his true nature). What sAdhanam (means) will I perform and where (how) will I reach you? Is there even something like “I can reach you \[on my own efforts\]”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வந்தாய் போலே வந்தும் என் மனத்தினை நீ, சிந்தாமல் செய்யாய் இதுவே யிதுவாகில், கொந்தார் காயாவின் கொழுமலர்த் திருநிறத்த எந்தாய், யானுன்னை எங்கு வந்தணுகிற்பனே? Verse. Even though you have come as though [truly] coming, you do not keep my mind from breaking to pieces. If this is [all] there is to it — O my Father of the sacred hue of the rich, clustered blossom of the kāyā flower — where shall I come and draw near to you? Commentary. (வந்தாய்) “If it is not your gracious will to come [and be born] in that way, then at least come as you came for the noble elephant (Gajendra)” — [yet] you do not [even so] keep my mind from breaking to pieces. If you do not do it, there is no such thing as my reaching you by my own effort (yatna). Am I then to be but lost, never attaining to behold your beauty? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வந்தாய்போலேவந்தும் என்மனத்தினை நீ*
+சிந்தாமல்செய்யாய் இதுவேயிதுவாகில்*
+கொந்தார்காயாவின் கொழுமலர்த்திருநிறத்த
+எந்தாய்* யான்உன்னை எங்குவந்தணுகிற்பனே*.
+
+**IAST-style transliteration**
+
+vantāypōlēvantum eṉmaṉattiṉai nī*
+cintāmalceyyāy ituvēyituvākil*
+kontārkāyāviṉ koḻumalarttiruniṟatta
+entāy* yāṉuṉṉai eṅkuvantaṇukiṟpaṉē*.
+
+**English translation of the pāsuram**
+
+Though you seem to have come, you do not keep my mind from breaking apart. If this is to go on forever, O my Lord, whose divine complexion is like the luxuriant blossoms clustered on the kāyā tree, where shall I come and reach you?
+
+**English translation of the commentary — Avatārikā**
+
+“Unless you yourself come, accept me, and keep me alive, no means depending on my own ability can attain you. Am I to lose forever the unsurpassably delightful beauty of your divine form?”
+
+**English translation of the commentary — Vyākhyāna**
+
+“Though you seem to have come”: you are exceedingly merciful, yet unlike the appearances you made as Rāma, Kṛṣṇa, and others, you do not come even in the manner you came to Śrī Gajendra, so as to prevent my mind from becoming shattered. If this failure to accept me continues, what can I do? “Blossoms of the kāyā”: Lord, you showed me the color of your divine body, like the thick, fresh flowers of a kāyā tree covered in clusters of blossoms, and thus made me your servant.
+</details>
 </details>

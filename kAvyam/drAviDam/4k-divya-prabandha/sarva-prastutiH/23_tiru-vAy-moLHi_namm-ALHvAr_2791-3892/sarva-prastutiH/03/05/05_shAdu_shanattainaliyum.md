@@ -374,4 +374,38 @@ Are you condemning such people who are not dancing and ignorant?, AzhwAr says
 In the previous decad, AzhwAr enjoyed this material realm considering it to be a property of bhagavAn. In this decad, as said in periya thirumozhi 11.6.7 “*eNNAdha mAnidaththai eNNAdha pOdhellAm iniyavARE*” (when I don’t think about those who don’t think about bhagavAn, it is very pleasant) and periya thirumozhi 7.4.4 “*pErALan pErOdhum periyOrai oru kAlum pirigilEnE*” (I will never separate from those great souls who constantly recite the names of supreme lord), AzhwAr accepted some and rejected others. Why is this contradiction? Previously, though he realized his position of being in this material realm, he was overwhelmed with considering everything as owned by bhagavAn and expressed his emotions liked that. AzhwAr has different states \[at different times\]. \[pUrvAchAryas\] would explain that AzhwAr can be said to have the state of muktha (liberated soul) by seeing the previous decad; He can be said to have the state of mumukshu (desirous to be liberated) by seeing this decad.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. To subdue Kaṃsa who oppressed the good folk, setting his primal, beautiful radiant form there [in the supreme abode] and being born here — the Vedic first cause: those who do not sing of him and leap through the streets — what do such men avail, [even] before those learned and wise from study? Commentary. (Sātu) Those who do not sing of, and roam street by street [in ecstasy over], the One of the great quality (mahā-guṇa) — who, though established as the Lord of all (sarveśvaratvena pratipādyamāna) by all the Vedas, yet, to destroy Kaṃsa and the other asuras hostile to those who resort to him (āśrita-jana-virodhi-kaṃsādy-asuranirasana), came and was born as a man in this world, endowed with his own incomparable divine form (svāsādhāraṇa-divya-rūpa) — however learned they be, there is no [true] purpose served by them — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சாதுசனத்தைநலியும் கஞ்சனைச்சாதிப்பதற்கு*
+ஆதியஞ்சோதியுருவை அங்குவைத்திங்குப்பிறந்த*
+வேதமுதல்வனைப்பாடி வீதிகள்தோறும்துள்ளாதார்*
+ஓதியுணர்ந்தவர்முன்னா என்சவிப்பார்மனிசரே?
+
+**IAST-style transliteration**
+
+cātucaṉattainaliyum kañcaṉaiccātippataṟku*
+ātiyañcōtiyuruvai aṅkuvaittiṅkuppiṟanta*
+vētamutalvaṉaippāṭi vītikaḷtōṟumtuḷḷātār*
+ōtiyuṇarntavarmuṉṉā eṉcavippārmaṉicarē?
+
+**English translation of the pāsuram**
+
+To destroy Kaṃsa who tormented the good, the Lord of the Vedas left his beginningless form of radiance there and was born here. Those who cannot sing him and leap through every street—what shall such humans utter before those who have studied and understood?
+
+**English translation of the commentary — Avatārikā**
+
+Those who remain unchanged on hearing of the Lord’s quality of descending, while possessing his incomparable divine form, to remove enemies of those who seek refuge, scarcely count as beings with genuine understanding.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The primal…”: retaining there his eternal divine form, made of supramundane light, he came and was born here, while remaining the one proclaimed by the Vedas. “Before those who studied and understood”: those who have studied and gained knowledge but have none of the fruit of knowledge rank among the first deserving of reproach. “What shall humans utter?” What are they to recite? Are they even conscious beings in the meaningful sense?
+</details>
 </details>

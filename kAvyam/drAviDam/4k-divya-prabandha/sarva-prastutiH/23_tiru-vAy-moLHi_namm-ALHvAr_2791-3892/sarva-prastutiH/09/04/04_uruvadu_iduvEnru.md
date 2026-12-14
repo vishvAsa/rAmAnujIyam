@@ -245,4 +245,11 @@ When asked “What is the reason for such agitation?” AzhwAr says “Heart’s
 - *vAnavar …* – As said in jithanthE sthOthram “*dhEvAnAm dhAnavAnAm*” (for the celestials and the demoniac people), being the lord for both of them, he is difficult to be known by both dhEvas and asuras, but still, in that same state, you revealed yourself to a small child (prahlAdhAzhwAn); not knowing, which group am I part of? This is similar to arjuna asking krishNa “Which group am I part of?” after krishNa explained the difference between dhEvas and asuras in SrI bhagavath gIthA. What was the remedy  given by emperumAn for this? He manifested his saulabhyam (easy approachability). emperumAn says – as you say that I am easily approachable for my devotees, and if you are in that group of devotees, is it not clear that you can easily attain me?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உறுவதிது வென்று உனக்காட்பட்டு நின் கண் பெறுவதெது கொலென்று பேதையேன் நெஞ்சம்
+
+மறுகல் செய்யும் வானவர் தானவர்க்கென்றும் அறிவதரிய அரியாய அம்மானே! Verse. "This is what befits [me]" — [thinking so,] having become your servant, "what is it I shall obtain from you?" — [thus] my foolish  heart  frets.  O  Lord  who  became  the  man-lion (Hari/Narasiṃha), forever hard for celestials and demons to know! Commentary. (உறுவதிது) Because — though you are easily accessible to your dependents (āśrita-sulabha) — you are [yet] hard [to attain] for some, my heart trembles, [thinking,] "What is to be done if you are hard for me too [to attain]?" — so he says.
+</details>
 </details>

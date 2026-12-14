@@ -334,4 +334,32 @@ but there is a difference between her and them,
 - *seyginRadhu onRaRiyEnE* – I am unable to understand what she is starting and what she is ending.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பெய்வளைக் கைகளைக்கூப்பிப் பிரான்கிடக்கும் கடல் என்னும், செய்யதோர் ஞாயிற்றைக் காட்டிச் சிரீதரன் மூர்த்தி யீதென்னும், நையும் கண்ணீர் மல்க நின்று நாரணன் என்னும் அன்னே, என் தெய்வ வுருவில் சிறுமான் செய்கின்ற தொன்றறியேனே. Verse. Folding her bangle-decked hands, she says, “This is the sea where the Benefactor reposes!”; pointing to a certain red sun, she says, “This is the form of Śrīdhara!”; she pines; standing with tears brimming, she says “Nārāyaṇa!” — O mother, I know nothing at all of what this little doe [my daughter] of god-like form is doing. Commentary. (பெய்வளை) Taking this [ordinary] sea to be the milk-ocean where he reposes, folding her bangle-decked hands, she says, “This is the sea where the Benefactor reposes.” Since the Lord and Pirāṭṭi are like the sun (āditya) and its radiance (prabhā), she points to that sun and says, “This is the form of Śrīdhara.” When he does not come within her hand's [reach], she pines. Unable to bear that anguish (vyasana), standing with tears brimming, she says “Nārāyaṇa!” Nothing at all is discernible of what this wondrous one (āścarya-bhūtā) [my daughter] is doing — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பெய்வளைக்கைகளைக்கூப்பிப் பிரான்கிடக்கும்கடலென்னும்
+செய்யதோர்ஞாயிற்றைக்காட்டிச் சிரீதரன்மூர்த்திஈதென்னும்
+நையும்கண்ணீர்மல்கநின்று நாரணனென்னுமன்னே! என்
+தெய்வவுருவிற்சிறுமான் செய்கின்றதொன்றறியேனே.
+
+**IAST transliteration**
+
+peyvaḷaikkaikaḷaikkūppip pirāṉkiṭakkumkaṭaleṉṉum
+ceyyatōrñāyiṟṟaikkāṭṭic cirītaraṉmūrttiīteṉṉum
+naiyumkaṇṇīrmalkaniṉṟu nāraṇaṉeṉṉumaṉṉē! eṉ
+teyvavuruviṟciṟumāṉ ceykiṉṟatoṉṟaṟiyēṉē.
+
+**Verse translation:** Joining her hands, adorned with fitted bangles, she says, “The sea in which our benefactor reclines!” Pointing to the red sun, she says, “This is Śrīdhara’s form!” She melts, stands with eyes overflowing in tears, and says, “Nārāyaṇa!” Alas, I cannot understand the deeds of this girl of divine appearance.
+
+**Commentary — introductory note:** “I cannot understand anything that this daughter, whose form is beyond the material world, is doing,” declares the mother.
+
+**Commentary — detailed explanation:** Through remembering the ocean-complexioned Lord, her bangles have become full and fitting upon her hands. “Benefactor” means one disposed to give help. Seeing the sun and its rays conjoined, she rejoices: “This is the form of Śrīdhara, together with Śrī.” Then she thinks, “Even when the great Lady is near him, why am I unable to obtain him?” and her heart collapses. Tears rise from this weakness. To sustain her life, she recalls the bond between him and herself and cries out, “Nārāyaṇa!”
+</details>
 </details>

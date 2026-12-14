@@ -294,4 +294,22 @@ See nampiLLai‘s vyAkyAnam.
 - *en irudIkESanE* – Those senses which were mine and did harm to me by opposing me, gave up their arms (surrendered to you). Would the ones (senses) which have seen parama SEshi (ultimate master – bhagavAn) stop at dhvAra SEshi (local master – jIvAthmA)? \[No – they will become subservient to bhagavAn.\]
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சிரீஇதரன் செய்யதாமரைக் கண்ணனென்றென்றிராப்பகல் வாய் வெரீஇ, அலமந்து கண்கள் நீர்மல்கி வெவ்வுயிர்த் துயிர்த்து, மரீஇய தீவினை மாள வின்பம் வளர வைகல் வைகல் இரீஇ, உன்னை யென்னுள் வைத்தனை யென்னிருடீகேசனே. Verse. “Śrīdhara, the red-lotus-eyed one” — so, again and again, night and day, raving aloud, distraught, my eyes brimming with tears, sighing hot sighs upon sighs, so that the evil deeds clinging to me perished and bliss increased — day after day you kept yourself set within me. O my Hṛṣīkeśa! Commentary. (சிரீஇதரன்) Because you are the bearer of Śrī (Śrīdhara), [I cry] “the red-lotus-eyed one!” — so, again and again, night and day, raving aloud, distraught, my eyes brimming with tears, sighing hot sighs upon sighs, so that the evil deeds that clung to me perished and bliss increased, you have at all times set and kept yourself within me. O you who, by your beauty, have vanquished even my senses (karaṇa)! What shall I do for you? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Crying night and day, “Śrīdhara! The Lord with the lovely red-lotus eyes!” I wander distraught, tears filling my eyes and sigh following sigh. You made the sins that had clung to me die away, made delight grow every day, and placed Yourself firmly within me, O Hṛṣīkeśa!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** He rejoices that the Lord has entered and remained so completely within him that the suffering of “Āṭiyāṭi” (2.4) is gone and his joy is great; the Lord has made the Āḻvār's senses obedient to His will. Alternatively, as the Āḻvār experiences Him with devotion, He stays within so that every impediment departs and supreme happiness arises.
+
+**Vyākhyāna:** “*Vāy verīi*” means babbling or crying out involuntarily. “*Marīiya*” means joined to, attached to, or clinging. “*Irīi vaittaṉai*” means You placed and established Yourself so that You remained there. Thus the bodily expressions of love and the permanent inward presence of the Lord together explain the verse.
+</details>
 </details>

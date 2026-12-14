@@ -231,4 +231,11 @@ See nampiLLai‘s vyAkyAnam.
 - *kOyil koL …* – Every one of them \[nithyasUris\] will have his/her own abodes/temples – thiruvadi (garudAzhwAr), thiruvananthAzhwAn (AdhiSEsha), sEnai mudhaliyAr (vishvasEnar) and so on; sarvESvara who has SrIvaikuNta as his abode/temple to be worshipped by all of them. Such sarvESvaran incarnated as krishNa and danced with pots; to eliminate that fatigue, he accepted thirukkadiththAnam as his abode; along with that, he accepted my heart as his abode; as said in periyAzhwAr thirumozhi 5.2.10 “*azhagiya pARkadalOdum*” (along with the milk ocean), since his presence in thirukkadiththAnam was to attain me; just as one discards the means after attaining the goal, since emperumAn attained me by being in that abode, he entered in my heart along with that abode.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கோயில் கொண்டான் தன் திருக்கடித்தானத்தை, கோயில் கொண்டானதனோடு மென்னெஞ்சகம், கோயில் கொள் தெய்வமெல்லாம் தொழ, வைகுந்தம் கோயில் கொண்ட குடக்கூத்த வம்மானே.
+
+Verse. He took his Tirukkaṭittāṉam as his temple; along with it he took my heart as his temple — He, the pot-dancer Lord, who took Vaikuṇṭha as his temple, [there] worshipped by all the temple-enshrined deities. Commentary. (கோயில் கொண்டான்) Not [content] with being here and there [separately], out of the excess of his affection (sneha-atiśaya) he took Tirukkaṭittāṉam too [with him] and entered within my heart, so he says.
+</details>
 </details>

@@ -242,4 +242,11 @@ See nampiLLai‘s vyAkyAnam.
 - *maRRu onRu illai surukkE* – Being present and explaining it elaborately, this cannot be stated briefly.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இல்லை கண்டீர் இன்பம் அந்தோ! உள்ளது நினையாதே தொல்லையார்க ளெத்தனைவர் தோன்றிக் கழிந்தொழிந்தார் ? மல்லை மூதூர் வடமதுரைப் பிறந்தவன் வண்புகழே
+
+சொல்லியுய்யப் போகலல்லால் மற்றொன்றில்லை சுருக்கே. Verse. There is, behold, no [other] bliss — alas! — [for those who,] not pondering what [truly] is, [perish]: how many of the men of old appeared and passed and were gone? There is nothing else, in brief, but to go and be saved by uttering the bounteous glory of him who was born in Vaṭamadurai, the ancient, prosperous city. Commentary. (இல்லை கண்டீர்) Not realizing this truth — that there is no [other] human end (puruṣārtha) but Emperumāṉ — how many [men] have [thus] met their end and passed away! You too, do not perish (naśana) thus; be saved by uttering [only] the generosity (audārya) of him who came and was born to give himself (ātmadāna) to his dependents (āśrita)! There is no other device for salvation. This we have said in brief (saṅkṣepeṇa) — so he says.
+</details>
 </details>

@@ -127,4 +127,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+In the fifth Tiruvāymoḻi the Āḻvār, overpowered by the Lord’s qualities, has been enabled to serve and rejoices in ecstasy like Hanumān and the foremost servants entering the Madhu grove. Just as the Lord distinguished divine and demonic natures in the Śrī Gītā, reproved the demonic, and praised the divine, so the Āḻvār reproves those who—whether unlearned, conceited about their refinement despite lacking relationship to God, showy and deceitful, insufficiently learned, attached to secondary benefits after seeking refuge, or by nature rākṣasas or asuras—fail to become overwhelmed when remembering the Lord’s qualities, bowing, dancing, and wandering absorbed in delight. He praises instead those whose very disposition is to be shaken in love by discourse about the Lord’s qualities: we cannot adequately imagine or describe their state. How, though, can the Āḻvār, foremost in *sāttvika* nature, rejoice extravagantly and censure others? Scripture forbids pride born of sensual pleasure and condemnation without cause; it does not forbid ecstasy born of the experience of divine servitude or disapproval of those who lack it. The lives of the liberated and of the sage Śrī Nārada show that delight arising from the enjoyment of the Lord may find such expression.
+</details>
 </details>

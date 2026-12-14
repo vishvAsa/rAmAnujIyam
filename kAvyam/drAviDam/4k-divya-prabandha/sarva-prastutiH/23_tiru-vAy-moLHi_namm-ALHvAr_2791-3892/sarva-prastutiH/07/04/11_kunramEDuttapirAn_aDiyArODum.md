@@ -313,4 +313,11 @@ AzhwAr remained united with and had the same nature as the bhAgavathas who are d
 अत्युन्नत संरक्षकुडु गोवर्धन गिरिनि ऎत्तिन कृष्णडि विशेष भक्तुलगा उन्न भागवतुललो आळ्वारु उन्नारु; आळ्वारु पाडिन वेयि पाशुरमुललो सर्वेश्वरुनि विजयालनु वॆल्लडिचेसे ई पदिगान्नि अर्धालतो अनुसंधानमु चेसेवारिकि अन्नि अंशाललो विजयमु संभविस्तुंदि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+குன்றமெடுத்த பிரானடியாரோடும் ஒன்றி நின்ற சடகோபனுரை செயல் நன்றி புனைந்த வோராயிரத்துள் இவை வென்றி தரும் பத்தும் மேவிக் கற்பார்க்கே. Verse. Of the thousand decked with goodness (naṉṟi) [that were] the utterance-work (urai ceyal) of Caṭakōpaṉ, [who] stood [made] one (oṉṟi) with the servants (aṭiyār) of the Benefactor who lifted the hill — these ten give victory (veṉṟi) to those who, cleaving [to them], learn [them]! Commentary. (குன்றமெடுத்த) For those who learn with reverence (sādara) this Tiruvāymoḻi — wherein the Āḻvār himself, standing beneath Govardhana together with the cowherds (tiru-āyar), extolled all [his] divine deeds (sakala-divya-ceṣṭita) of the form of victory, beginning with the up-lifting of Govardhana (govardhanoddharaṇa-pūrvaka-vijayarūpa) — in this Tiruvāymoḻi, each and every verse gives victory (vijaya) — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · SEVENTH PAT TU · DECADE 5 7.5 — “Kaṟpār irāma piṟāṉai” கற்பார் இராமபிரானை அல்லால் மற்றும் கற்பரோ His heart sunk in the Lord's deeds, the Āḻvār experiences their beneficence to others (paropakāratva) — the quality that shines through avatāra after avatāra — framing each as a rhetorical question: would those who learn, or hear, or understand, ever serve any but him? Verse by verse, chained end-to-beginning in antāti: Rāma raising even the beasts of Ayodhyā to his feet; Rāma born as man to save mankind; Kṛṣṇa giving his feet even to the reviling Śiśupāla; the making of all things after the great dissolution; the Boar lifting the drowned Earth; Vāmana relieving the gods; Kṛṣṇa granting Mārkaṇḍeya his full span; Narasiṃha tearing Hiraṇya; the charioteer felling the Kaurava host; and Rāma, who removes birth, disease, age, and death, and joins the soul beneath his feet.
+</details>
 </details>

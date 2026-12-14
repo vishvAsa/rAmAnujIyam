@@ -260,4 +260,9 @@ See nampiLLai‘s vyA35kyAnam.
 - *perum dhEvudai mU ulagE* – The three layered world which has dhEvathAs who considered themselves to be lords. mU ulagu – the world which has higher, middle and lower layers. The principle explained by this – the garden will not know to ask for protection; having the nature of withering after a while, and the one who created it himself taking care of it subsequently; similarly irrespective of one being a lord \[dhEvathA\] or controlled \[humans etc\], everything is working per his directive. (AzhwAr is implying that even his romantic fight with emperumAn was not done by AzhwAr’s sanction \[but occurred per the will of emperumAn\].)
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கைதவம் செம்மை கருமை வெளுமையுமாய் மெய் பொய் இளமை முதுமை புதுமை பழமையுமாய் செய்த திண்மதிள் சூழ் திருவிண்ணகர் சேர்ந்த பிரான் பெய்த காவு கண்டீர் பெருந்தேவுடை மூவுலகே. Verse. Being crookedness [and] uprightness, red [and] black [and] white; being truth [and] falsehood, youth [and] age, newness [and] oldness — behold, the three worlds, possessed of [their] great gods, are [but] a grove (kāvu) planted by the Benefactor who abides at Tiruviṇṇakar, girt with the firm ramparts [men] have made! Commentary. (கைதவம்) The Lord — [being] of the form of uprightness [and] crookedness, white [and] blue, truth [and] falsehood, youth [and] age, newness [and] nonnewness,  and  the  rest  (ārjavānārjava-sita-nīla-satyāsatya-yauvana-vārdhakanavatvānavatvādi-rūpa) — is the protector (rakṣaka) of all the worlds, replete with the whole class of beings, from Brahmā down to the tuft-of-grass (brahmādi-stamba-paryantanikhila-jantu-paripūrṇa) — so he says.
+</details>
 </details>

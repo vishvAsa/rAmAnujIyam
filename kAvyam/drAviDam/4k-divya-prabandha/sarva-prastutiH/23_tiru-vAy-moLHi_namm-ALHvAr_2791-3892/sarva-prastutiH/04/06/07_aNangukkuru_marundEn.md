@@ -297,4 +297,32 @@ Who are “they”?
 - *mAyap pirAn …* –  The SrIvaishNavas who are engaged in the qualities of emperumAn who has amazing qualities and activities. As said in SrI bhagavath gIthA 15.15 “*vEdhaiScha sarvair ahamEva vEdhya:*” (All of the vEdhams reveal about me only), katavalli upanishath 1.2.5 “*sarvE vEdhA yathraikam bhavanthi*” (the supreme lord about whom all vEdhams talk in unison) and SrIvishNu purANam 1.14.23 “*nathAssmasarvavachasAm prathishtA yathraSAsvathI*” (we worship gOvindha who is the essence of all words), those who have understood the essence of vEdham. What is meaning of this adjective “*vEdham vallAraiyE*” (only those who are expert in vEdham)? parAnkuSa nAyaki‘s friend set out to highlight the remedy for being treated by the devotees of other dhEvathA; while doing that she says fall at the divine feet of those who feel “Without emperumAn, no dhEvathA has independent capability; He is the only goal”. Instead of falling at the feet of those who think “each dhEvathA has its own duties”, take shelter of those who think that all words are ultimately indicating emperumAn.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அணங்குக் கருமருந் தென்றங்கோர் ஆடும் கள்ளும் பராய் சுணங்கை யெறிந்து நுந்தோள் குலைக்கப்படும் அன்னைமீர், உணங்கல் கெடக் கழுதை யுதடாட்டம் கண்டென் பயன்? வணங்கீர்கள் மாயப்பிரான் தமர் வேதம் வல்லாரையே. Verse. [Saying] “this is the rare medicine for the affliction,” spreading there a goat and liquor, scattering the [meal-]powder, you [go] shaking your shoulders, O mothers — but what avails it to watch the donkey-lip-wagging that [only] spoils the drying-grain? Bow, [rather,] to the devotees of the wondrous Benefactor, those learned in the Veda! Commentary. (அணங்குக்கு) While she lies drooping, if — [saying] “this is the rare medicine for her” — you spread there a goat and liquor and do certain unfitting things (asaṅgata), what profit (prayojana) is there for you? Therefore, so that all her disease may be cured, go and resort to the Śrīvaiṣṇavas, foremost among the knowers of the Veda (veda-vid-agresara) — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அணங்குக்கருமருந்தென்று அங்கோராடும்கள்ளும்பராய்ச்
+சுணங்கையெறிந்து நும்தோள்குலைக்கப்படும்அன்னைமீர்!
+உணங்கல்கெடக் கழுதையுதடாட்டம்கண்டுஎன்பயன்?
+வணங்கீர்கள்மாயப்பிரான்தமர் வேதம்வல்லாரையே.
+
+**IAST transliteration**
+
+aṇaṅkukkarumarunteṉṟu aṅkōrāṭumkaḷḷumparāyc
+cuṇaṅkaiyeṟintu numtōḷkulaikkappaṭumaṉṉaimīr!
+uṇaṅkalkeṭak kaḻutaiyutaṭāṭṭamkaṇṭueṉpayaṉ?
+vaṇaṅkīrkaḷmāyappirāṉtamar vētamvallāraiyē.
+
+**Verse translation:** Mothers, crying that this is a rare medicine, you demand liquor, strike your hands together, and shake your shoulders in a dance! What is gained by watching a donkey chew its jaws after it has spoiled the grain? Worship instead the Lord's people who know the Vedas!
+
+**Commentary — introductory note:** Resorting to other deities will destroy the girl. If they want her to survive, they must seek refuge in Vaiṣṇavas.
+
+**Commentary — detailed explanation:** This girl has a nature beyond the material; yet you gather in crowds, demand impure substances, clap hands, shake shoulders, and dance, claiming to perform a rare cure no one else can accomplish. Suppose a donkey were allowed to eat and ruin rice and other grains that sustain life, while people merely watched the movement of its lips and wasted their time. Of what use would that be? Just so, when she is suffering, what is gained by spending your time on irrelevant practices?
+</details>
 </details>

@@ -2,6 +2,36 @@
 title = "+२२ पॆरियतिरुमडल् तिरुमङ्गै २७१३-२७९०"
 
 +++
+<details><summary>उत्तमूर् वीरराघवाचार्यः - अवतारिका (GPT 5.6 Sol.)</summary>
+
+# Periya Tirumaḍal — Prabandha Rakṣā
+
+**Complete English Translation**
+
+**Work:** *Periya Tirumaḍal* of Tirumaṅgai Āḻvār  
+**Commentary:** *Prabandha Rakṣā* of Uttamūr T. Vīrarāghavācārya  
+
+Śrī. Refuge at the sacred feet of the Āḻvār, Emperumānār, and Deśika.
+
+> **Editorial note.** This translation follows the supplied transcript in full. Obvious repeated headers, page-number noise, and unmistakable transcription artifacts are omitted or cautiously repaired. The poem is continuous, while the transcript divides Uttamūr's commentary into 78 numbered units; those divisions are retained here. Sanskrit quotations embedded in the commentary are retained in transliteration where useful and translated in context.
+
+---
+
+# Taniyan
+
+**English Translation**
+
+O ladies of fine brows! If the Perfect Lord of Naṟaiyūr, whom the celestials and the divine Lady praise in the golden world, should see my condition here in this enduring world and yet show me no compassion — then I shall come forth and ride the lasting *maḍal*.
+
+**English Translation of the Commentary**
+
+“Ladies of fine brows” means companions whose foreheads are beautifully formed. “In the golden world” means in Paramapada. “The celestials” are the Nityasūris; “the earth-born Lady” may be understood as Periya Pirāṭṭiyār, and an alternative reading, “the earth-born one,” can refer to Brahmā. “Whom they praise” means the Lord who receives their hymns of praise. “Nampi” means one who is complete in all auspicious qualities. “The Lord of Naṟaiyūr” is He who has also come and taken His abode at Tirunaṟaiyūr. “In the enduring world” means this earth on which both He and I now remain. “My condition” means the suffering I undergo. “If He does not compassionate me even after seeing it” — this is certain. “Then” means after matters have reached this point. “Coming forth” means going out openly and appearing wherever He is. “The lasting *maḍal*” means the established practice of riding the *maḍal*.
+
+This taniyan merely summarizes what the Āḻvār himself says in the *Periya Tirumaḍal*, as though rehearsing his own contemplation. Since it reveals the Āḻvār’s own state, it has become a taniyan of the Āḻvār. In the middle of the *Periya Tirumaḍal*, the sequence of arcā forms begins with Tirunaṟaiyūr, and at the conclusion too the Lord of Naṟaiyūr is contemplated. It is therefore also possible to understand “the Lord of Naṟaiyūr” as the Āḻvār himself standing at Tirunaṟaiyūr: seeing the abundance of his love, the Nityasūris, Pirāṭṭi, and Brahmā praise him. On that reading a great devotee says, “If that Āḻvār will not show compassion to me, I shall ride the *maḍal* in relation to the Āḻvār, just as he resolved to ride the *maḍal* in relation to Emperumān.” In that sense this becomes an especially excellent taniyan. The taniyan of the *Siriya Tirumaḍal* may also be used for this work.
+
+---
+</details>
+
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 thirunaRaiyUr nambi with nAchchiyAr

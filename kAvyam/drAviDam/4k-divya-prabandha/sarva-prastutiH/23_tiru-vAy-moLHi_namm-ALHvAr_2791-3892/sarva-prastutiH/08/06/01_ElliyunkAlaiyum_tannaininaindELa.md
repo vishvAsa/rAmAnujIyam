@@ -251,4 +251,9 @@ See nampiLLai‘s vyAkyAnam.
 - *elliyum …* – this is the abode of appan (benefactor); thirukkadiththAnam is the abode of those who have the wealth of kainkaryam; the benefactor who is wearing a crown decorated with cool, attractive thuLasi, will grant us distinguished mercies and shower his grace upon us.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எல்லியும் காலையும் தன்னை நினைந்தெழ, நல்ல அருள்கள் நமக்கே தந்தருள் செய்வான், அல்லியந் தண்ணந் துழாய்முடி யப்பனூர், செல்வர்கள் வாழும் திருக்கடித்தானமே. Verse. That we may rise thinking of him evening and morning, he graciously grants good graces to us alone. The town of the Father whose crown [bears] the cool, lovely tuḻasī of [many] petals is Tirukkaṭittāṉam, where the affluent [devotees] dwell. Commentary. (எல்லியும் காலையும்) Emperumāṉ has graciously bestowed grace so as to remove all my languishing (viṭāy) — bestowed it such that I lie ever thinking, "See how the peerless One has graced me!" And what is that grace? — that he first came and entered Tirukkaṭittāṉam, so he says.
+</details>
 </details>

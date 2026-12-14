@@ -320,4 +320,24 @@ Though he does not discriminate while engaging individuals in service, does he t
 - *OramudhE* – he will be distinct nectar; AzhwAr himself says in thiruvAimozhi 5.8.1 “*ArAvamudhu*” (unflinching nectar).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+He who makes no distinction of accepting or refusing; who has no fault of loving [some] and slighting [others]; to those who, in love, have inwardly united with Him, choosing never-parting over parting — He is a nectar all their own. (Koḷgai) Having, in the excess of his love, spoken in passing of the prosperity he won without any cause [on his own part], the Āzhwār turns again to those who, though inclined toward serving the Lord, hung back bashful through their sense of unfitness, and — to dispel their bashfulness — tells the Lord’s qualities once more. That He is of a nature to have devotees serve without regard to their high or low estate was established by ‘Īdum eduppum.’ Now [a question arises:] ‘Since, when He has them serve, He has them all render every service, inner and outer, alike, and shows no unevenness of affection or
+
+indifference toward them — if He is thus gracious (śīlavān), why does He not give His very Self as the goal equally to all who resort to Him, but gives Himself only to some?’ The cause is this: He releases the one who resorts to  Him  for  the  sake  of  some  other  benefit (prayojanāntara), and does not release the one who resorts to Him with Himself as the goal. To those who take Him alone as the goal and do not let go, He gives His very Self as their object of enjoyment; to the rest, He gives the other benefits they sought, apart from Himself. TRANSLATOR’S NOTE A cardinal doctrine, stated with great delicacy: God’s grace is perfectly impartial, yet its fruit tracks the devotee’s own desire. Want a lesser gift, and He grants it and lets you go; want Him alone, and He gives Himself and never lets go. The difference lies not in His favour but in what the seeker will receive.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He knows no partial acceptance or rejection, no contempt or excessive preference. For those who inwardly contemplate whether to depart or remain, and who choose to remain for Him alone, He is singular nectar.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The fifth verse teaches that the Lord is an incomparable object of enjoyment for those who seek no other result (*ananya-prayojanas*).
+
+**Vyākhyāna:** “Without acceptance or nonacceptance”: In His dealings with those who seek refuge, He does not distinguish one as higher and another as lower. “Without contempt or attachment”: He loves everyone equally. “Whether to depart or not ...”: A devotee should earnestly consider whether one is going to withdraw in pursuit of some other end, or remain without any other goal; to those who turn to Him alone He is nectar itself.
+</details>
 </details>

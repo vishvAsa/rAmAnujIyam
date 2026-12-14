@@ -280,4 +280,11 @@ When asked “Don’t you at least need to sustain yourself in all manner?” sh
 - *nAL malarp pAdham adaindhadhuvE* – It reached like a beetle reaching a fresh flower – what can I do now?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என்னுடை நன்னுதல் நங்கைமீர்காள்! யானினிச் செய்வதென்! என்னெஞ்சு என்னை, நின்னிடையே னல்லேனென்று நீங்கி நேமியுஞ்சங்கும் இருகைக்கொண்டு, பன்னெடுஞ் சூழ்சுடர் ஞாயிற்றோடு பால்மதியேந்தி ஓர் கோலநீல, நன்னெடுங் குன்றம் வருவதொப்பான் நாண் மலர்ப் பாதம் அடைந்ததுவே. Verse. O my fair-browed ladies! What am I now to do? My heart, saying "I am no longer with you," has left me and reached the fresh-blossom feet of him who — bearing discus and conch in his two hands, holding aloft the far-
+
+spreading radiant sun and the milk-pale moon — is like a beautiful, blue, noble, towering hill on the move. Commentary. (என்னுடை) When they said, "Even so, longing for him is not fitting," then — just as I let go my friends before — my heart, saying "I am no longer with you," left me and reached the fresh-blossom feet of him: the wielder of conch, discus, and mace (śaṅkha-cakra-gadā-dhara), of blue (nīla) sacred form, [standing] like a moving blue mountain (jaṅgama-nīlamahācala) — supremely lovely, choice-worthy (varaṇīya), and adorned with sun and moon of boundless brilliance (niravadhika-dīpti). What am I now to do? O my fair-browed ladies! — so [the Āḻvār] says.
+</details>
 </details>

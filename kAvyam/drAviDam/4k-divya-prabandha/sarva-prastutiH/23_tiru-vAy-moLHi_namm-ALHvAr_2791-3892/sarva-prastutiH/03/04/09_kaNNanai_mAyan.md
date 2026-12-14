@@ -294,4 +294,38 @@ When asked “can that be explained briefly?”, AzhwAr says,
 - *yAvaiyum yavarum thAnE* – bhagavAn is the prakAri (underlying entity) and all chEthana and achEthana (sentient and insentient objects) are his prakAram (form/attribute).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Kaṇṇaṉ, the Wondrous One; the Lord who churned the ocean and took the nectar; the imperishable (Acyuta); the endless one (Ananta); who, drawing near [and resting] upon Ananta (Ādiśeṣa), dwells [there] well; Māl who swallowed and spewed forth the world — I know not how to reckon him: he is all things and all beings, himself. Commentary. (Kaṇṇaṉai) I know not how to speak of the Lord — who, for the sake of accessibility to those who resort to him (āśrita-sulabhatva), descended in kinship with them (tat-sajātīyatayā avatīrṇa); who has wondrous and utterly enchanting divine deeds (āścaryāti-manohara-divya-ceṣṭita); whose nature it is never to forsake those who resort to him; who is endowed with endless auspicious qualities (ananta-kalyāṇa-guṇa); who has for his divine couch and seat Tiruvaṉantāḻvāṉ (Ādiśeṣa), himself a great ocean of endless auspicious qualities; who is the protector of all the worlds (sarva-lokaparipālaka); and who is the inner Self of all (sarvāntarātma-bhūta) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கண்ணனைமாயன்தன்னைக் கடல்கடைந்து அமுதங்கொண்ட*
+அண்ணலை அச்சுதனை அனந்தனை அனந்தன்தன்மேல்*
+நண்ணிநன்குறைகின்றானை ஞாலமுண்டுமிழ்ந்தமாலை*
+எண்ணுமாறு அறியமாட்டேன் யாவையும்யவரும்தானே.
+
+**IAST-style transliteration**
+
+kaṇṇaṉaimāyaṉtaṉṉaik kaṭalkaṭaintu amutaṅkoṇṭa*
+aṇṇalai accutaṉai aṉantaṉai aṉantaṉtaṉmēl*
+naṇṇinaṉkuṟaikiṉṟāṉai ñālamuṇṭumiḻntamālai*
+eṇṇumāṟu aṟiyamāṭṭēṉ yāvaiyumyavarumtāṉē.
+
+**English translation of the pāsuram**
+
+I know not how to comprehend Kṛṣṇa, the wondrous Lord who churned the sea and obtained nectar, the mighty one, Acyuta, Ananta, who rests upon Ananta, who swallowed and brought forth the world—for he himself is all things and all persons.
+
+**English translation of the commentary — Avatārikā**
+
+It is impossible to enumerate separately the full extent of the Lord’s dominion. It can only be said, with reason, that every sentient and insentient thing, both as cause and effect, is his dominion.
+
+**English translation of the commentary — Vyākhyāna**
+
+“He who churned the ocean and obtained the nectar”: this great one did not regard the gods as petitioners for an inferior goal and dismiss them; he labored personally to achieve their ends. “Acyuta”: he is one whose dependents are never allowed to fall away or perish.
+</details>
 </details>

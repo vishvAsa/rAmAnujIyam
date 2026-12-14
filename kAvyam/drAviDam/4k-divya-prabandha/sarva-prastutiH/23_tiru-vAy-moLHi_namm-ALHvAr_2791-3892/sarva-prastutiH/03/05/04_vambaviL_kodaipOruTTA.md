@@ -332,4 +332,38 @@ See nampiLLai‘s vyAkyAnam.
 - *tham piRappAl* – having been born amidst those who dance in a disorderly manner, what is the purpose of such birth? What is the purpose of them accepting a body amidst vaishNavas? piLLaip piLLai AzhwAn (a disciple of kUraththAzhwAn) explained “\[The presence of such uninterested persons among vaishNavas would be like – when it is raining\] When many SrIvaishNavas stand squeezed under a *thiruppunnai* (a divine tree), if strong village leaders with hairy shoulders and head covered with clothes \[like turban\] squeeze them further \[it will be very uncomfortable\]”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Śrīdhara, of the massed red-coral lips, who subdued the seven mighty bulls for the sake of the fragrant-garlanded [Nappiṉṉai] — those who do not sing his ancient glory, and worship, and leap and dance in wild rapture, and reel [in ecstasy] — what is the profit of their birth, [set] amid the good folk (sādhu-jana)? Commentary. (Vambaviḻ) Because he is Śrīdhara, [he wears] the sacred coral [lips] freshened by the surpassing love born of his having subdued the seven bulls for the sake of union with Nappiṉṉai Pirāṭṭi. Those who, through the surpassing love born of dwelling upon his loving devotion and other qualities (praṇayitvādi-guṇānusandhānajanita-prīty-atiśaya), do not become carried out of their material selves — for what purpose were they born amid the Śrīvaiṣṇavas who have the Lord as their sole enjoyment (bhagavad-eka-bhoga)? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வம்பவிழ்கோதைபொருட்டா மால்விடையேழுமடர்த்த*
+செம்பவளத்திரள்வாயன் சிரீதரன்தொல்புகழ்பாடி*
+கும்பிடுநட்டமிட்டாடிக் கோகுகட்டுண்டுழலாதார்*
+தம்பிறப்பாற்பயனென்னே சாதுசனங்களிடையே.
+
+**IAST-style transliteration**
+
+vampaviḻkōtaiporuṭṭā mālviṭaiyēḻumaṭartta*
+cempavaḷattiraḷvāyaṉ cirītaraṉtolpukaḻpāṭi*
+kumpiṭunaṭṭamiṭṭāṭik kōkukaṭṭuṇṭuḻalātār*
+tampiṟappāṟpayaṉeṉṉē cātucaṉaṅkaḷiṭaiyē.
+
+**English translation of the pāsuram**
+
+Śrīdhara, with red lips like a cluster of coral, mastered the seven powerful bulls for the sake of Nappinnai, adorned with fragrant flower garlands. What purpose does the birth of those serve among holy people who will not sing his ancient fame, bow and dance, and wander in rapturous abandon?
+
+**English translation of the commentary — Avatārikā**
+
+What are those who are not captivated by the Lord’s loving devotion (*praṇayitva*)—shown when he subdued seven bulls and united with Nappinnai Pirāṭṭi—doing in the midst of Vaiṣṇavas?
+
+**English translation of the commentary — Vyākhyāna**
+
+“For the sake of the garlanded lady”: to win Nappinnai, whose flower garland releases its sweet fragrance, he crushed and subdued all seven great bulls so decisively that their strength could no longer withstand him. His divine coral lips appeared redder as he smiled, and he bore the glory of valor won by this deed. One must lovingly recount Kṛṣṇa’s intimate devotion. “Dancing in obeisance”: unless one is filled with exceeding joy, bows, dances, and behaves without the ordinary restrictions of worldly dignity, taking this alone as one’s delight, one has not fulfilled the purpose of birth.
+</details>
 </details>

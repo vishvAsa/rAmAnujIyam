@@ -254,4 +254,9 @@ See nampiLLai‘s vyAkyAnam.
 - *yAdhum illai mikkadhE* – Only if there is something greater than this, it needs to be identified; tThere is nothing greater than this.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வாழ்தல் கண்டீர் குணமிது அந்தோ மாயவனடி பரவி போழ்து போகவுள்ளகிற்கும் புன்மையிலாதவர்க்கு வாழ்துணையா வடமதுரைப் பிறந்தவன் வண்புகழே வீழ்துணையாப் போமிதனில் யாதுமில்லை மிக்கதே. Verse. To live [thus] is, behold, the [true] good way — alas! For those free of baseness (puṉmai), who can [bear to] let their time pass [only] in extolling the wondrous One's (Māyavaṉ's) feet, the bounteous glory of him who was born in Vaṭamadurai goes [with them] as [their] life-companion and [their] refuge-companion [in death]. There is nothing greater than this. Commentary. (வாழ்தல் கண்டீர்) For the noble ones (sīriyar) whose sole soul-sustenance (eka-ātma-dhāraṇa) is the contemplation of his auspicious qualities (kalyāṇa-guṇa-anusandhāna), there is no means to the human end (puruṣārtha-upāya) higher than the contemplation of the auspicious qualities of the sovereign of all (sarveśvara), who came and was born in Vaṭamadurai to be [their] life-companion — so he says.
+</details>
 </details>

@@ -256,4 +256,9 @@ When asked “like whom?”, parAnguSa nAyaki says,
 - *ulagu O! uRangumE* – Initially she was anguished that the mothers and friends were sleeping; subsequently she became so anguished that the whole world is sleeping. The world became similar to the emperumAn who separated from me \[both are not speaking at all\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நின்றுருகுகின்றேனே போல நெடுவானம், சென்றுருகி நுண்துளியாய்ச் செல்கின்ற கங்குல்வாய், அன்றொருகால் வையம் அளந்தபிரான் வாரானென்று, ஒன்றொருகால் சொல்லாதுலகோ உறங்குமே. Verse. As though [it too] were melting, standing [with me] — in the depth of the night that goes on, the tall sky itself melting away [in dew], [drizzling] a fine mist — [yet even] to say once, one word, “The Benefactor who, on that day, once measured the world comes not” — the world [does not]; it [only] sleeps. Commentary. (நின்று) In the depth of the night that goes on, the tall sky itself, as though [it were] melting like me who stand [here] melting, [drizzles] a fine mist [of dew]. [Yet even] to say — were it but once, one word — “The Benefactor who on that day once measured the world comes not,” on his account, the world [does not]; it [only] sleeps — so she says.
+</details>
 </details>

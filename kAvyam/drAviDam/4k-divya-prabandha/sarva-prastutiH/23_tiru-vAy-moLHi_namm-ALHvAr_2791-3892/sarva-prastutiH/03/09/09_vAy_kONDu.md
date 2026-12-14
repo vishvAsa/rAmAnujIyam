@@ -322,4 +322,38 @@ See nampiLLai‘s vyAkyAnam.
   - Also explained as – emperumAn will give sufficient experience of himself here in this material realm, attainment of parampadham and the joy of kainkaryam in small/adequate portions.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. I am not a poet who came to sing, with [my] mouth, of men [mortals]; the choicequality generous one, the Benefactor of the discus, is [there] for me alone. Fulfilling for me even this [worldly] life [now] cast down [in longing], and [then, saying] “Behold and take, too, the Land of the celestials for yourself,” he grants, [standing by me] again and again, even Release. Commentary. (Vāy koṇṭu) I have been born of a nature (prakṛti) unfit to compose poetry upon men. I have been granted [this]: that the Lord — an ocean of all auspicious qualities (samasta-kalyāṇa-guṇodadhi), bearer of the conch and discus (śaṅkha-cakradhārin) — of his supreme generosity (paramaudārya), has given himself to be the object of my poems. And still, thus in this world, having given himself to me to experience, and then [saying] “Take, too, the Sacred Land for yourself for all time,” he grants me that Sacred Land as well — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வாய்கொண்டுமானிடம்பாடவந்த கவியேனல்லேன்*
+ஆய்கொண்டசீர்வள்ளல் ஆழிப்பிரான்எனக்கேயுளன்*
+சாய்கொண்டஇம்மையும்சாதித்து வானவர்நாட்டையும்*
+நீகண்டுகொள்ளென்று வீடுந்தரும்நின்றுநின்றே.
+
+**IAST-style transliteration**
+
+vāykoṇṭumāṉiṭampāṭavanta kaviyēṉallēṉ*
+āykoṇṭacīrvaḷḷal āḻippirāṉeṉakkēyuḷaṉ*
+cāykoṇṭaimmaiyumcātittu vāṉavarnāṭṭaiyum*
+nīkaṇṭukoḷḷeṉṟu vīṭuntarumniṉṟuniṉṟē.
+
+**English translation of the pāsuram**
+
+I am not a poet come to praise a human being with my mouth. The perfectly beneficent Lord of the discus has made himself my own. He gives me fulfillment and joy even in this life, grants the heavenly world of immortals, and says, “Go and see it for yourself!”
+
+**English translation of the commentary — Avatārikā**
+
+The supremely generous Lord has made it my nature to praise him. I therefore have no qualification to offer hymns to anyone else.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The wholly excellent Benefactor”: he possesses every auspicious quality and divine weapons such as the discus. In supreme generosity he gave himself to be the subject of my poetry alone. “This life and the higher world”: he grants me experience of himself in this life, better even than the pleasure of liberation; then he gives liberation itself, telling me, “Behold Śrī Vaikuṇṭha.” Yet he remains unsatisfied, saying, “We have done nothing worthy for him.” Alternatively, “again and again” means that he grants these gifts one after another in their proper order.
+</details>
 </details>

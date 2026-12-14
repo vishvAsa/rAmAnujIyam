@@ -77,3 +77,131 @@ title = "32 जीवन्मुक्तिभङ्गो वादः"
 इति नृसिंह गुरुसुतेन सिंहदेवेन कृतायां शतदूषणीटीकायां द्वात्रिंशोवादस्समाप्तः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 32 — Refutation of a Necessarily Sublative Reading of Co-reference (*Sāmānādhikaraṇya-bādha-vāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> यदधिकरणमेतद्यद्विधेयं यदर्थं यत उदितमपीति प्रोच्यते यद्वि विश्वम्् ।
+> तमजमजडमन्तर्यामिणं सर्वजन्तोः निरवधिमहिमानं देवमाराधयामः ॥
+
+“We worship that unborn, conscious divine Lord of boundless majesty, the Inner Ruler of every being: the One of whom the world is spoken of as the dependent support, the governed, the purposeful, and that which has arisen from Him.” [The initial verse is transmitted with a duplicate final *m* and an uncertain compound; its broad syntactic sense is preserved.]
+
+**The opposing argument.** Some maintain that when sentences intended to impart the truth place the names of different things in co-reference (*sāmānādhikaraṇya*) with Brahman—the things being supposedly transformations of ignorance superimposed on Brahman, pure consciousness without distinctions—the function of co-reference must be **sublation**, since no other meaning is possible and that is the intended meaning.
+
+Consider someone who in darkness sees a post without recognizing it clearly and thinks, “This is a thief.” A person who knows the fact tells him, “The thief you saw is a post.” What is communicated? That the supposed object of his belief in thiefhood is **not** a thief. One cannot suppose, under any other possible circumstances, that the thief is itself a post or the post itself possesses the essence of a thief. An authoritative person does not communicate a contradiction. Neither is he trying to teach posthood for its own sake: that information is not what the frightened listener primarily needs. Hence the sentence must intend the cancellation of thiefhood.
+
+Likewise, in sentences which place the real and the allegedly unreal in one grammatical construction,
+
+> इदं सर्वं यदयमात्मा ।
+
+“All this is this Self,”
+
+> पुरुष एवेदं सर्वम् ।
+
+“The Person alone is all this,”
+
+> जगच्च सः ।
+
+“And the world is He,” and
+
+> ज्योतींषि विष्णुर्भुवनानि विष्णुः ।
+
+“The luminaries are Viṣṇu; the worlds are Viṣṇu,”
+
+numerical identity of the things in their own nature is impossible. It follows, they say, that the unreal element is meant to be sublated. When the thief is recognized to be a post, thieves in general continue to exist elsewhere. But when **all this** is cancelled by a statement repeating everything and identifying it with Brahman, no part of the world can remain. Just as teaching posthood removes fear of the alleged thief by denying thiefhood, so teaching that everything is the Self removes the whole range of worldly fears taught to arise from a second reality:
+
+> द्वितीयाद्वै भयं भवति ।
+
+“Fear indeed arises from a second.”
+
+**Our reply: how is cancellation supposed to be established?** Are you already taking the world's unreality as proved and therefore interpreting co-reference as a cancelling statement? Or do you mean that the intrinsic signifying power of co-reference itself proves the unreality of the world and the intended cancellation?
+
+**Not the first.** The storm of bold arguments seeking to plunder the entire world of its reality has been quieted on every side. But let us suppose for discussion that the world's unreality were established. It would still not follow that a co-referential expression here **must** be one of cancellation. You yourselves interpret
+
+> सर्वं खल्विदं ब्रह्म तज्जलानिति शान्त उपासीते ।
+
+“All this indeed is Brahman; being from Him, into Him and sustained by Him, one should meditate in tranquillity,”
+
+as an instruction to meditate peacefully upon everything as Brahman. Such an interpretation of the scriptural purpose, which avoids the defects of repeated secondary indications, can also apply to other sentences. Do not insist that the immediate presence or absence of an injunction creates a decisive difference; an injunction may lie close by or farther away in a shared scriptural context. It is more reasonable to connect with a somewhat distant injunction than to embrace hundreds of alleged defects from secondary interpretation of several words. The *Śrībhāṣya*, in its discussion of sentences such as *tat tvam asi*, makes precisely this point: if their co-reference were assigned a sublative meaning, one would incur the same faults of making one term secondarily indicate the substrate and the other secondarily indicate the cancellation of its supposed property.
+
+**Not the second either.** We have established that the ordinary signifying capacity of co-reference consists simply in the reference of words with **different grounds of application** to **one referent**. You may say that, because the grounds of application of the two words cannot exist in the same thing, cancellation must be the intrinsic meaning of co-reference. That does not follow. Where a conflict arises, as in a sentence whose subject and predicate have different grammatical cases, a secondary interpretation may permit the words to be joined upon an appropriate meaning. The co-reference then denotes the qualified single referent; it does not of itself communicate cancellation.
+
+You may argue that in “the thief is a post” it is precisely the co-reference of the words which makes “thief” denote the **absence** of thiefhood; therefore co-reference is at least the cause of sublation in that example and ought to have the same force here. We reply: even where the incompatibility makes secondary indication necessary, the lighter interpretation of **one** word is preferable, as in “the king is the kingdom”; there is no justification for imposing secondary interpretations on every word.
+
+For in “the thief is a post,” if “thief” is made to signify the substrate onto which thiefhood was imposed, while “post” is made to signify its own meaning as associated with the absence of thiefhood, both words are interpreted secondarily. They do so in different ways, producing heterogeneous secondary indications. Worse, the second word is made to signify the absence of a property introduced by the first; an incompatible property is thereby introduced merely through elaborate indication. The *Śrībhāṣya* points to precisely these defects by referring to “indication of the substrate” and “indication of the negation.” Perhaps one accepts such complexity in the post-and-thief example because no other solution seems available. Even there, the complexity need not be so great: if the sentence is understood as “what was taken to be a thief is a post,” the word *post* can retain its primary meaning.
+
+For sentences such as “the world is He,” however, an alternative sense is attested throughout ordinary speech and Vedic literature. People say, “The king himself is the realm.” Vālmīki similarly records:
+
+> रामभूतं जगदभूद्रामे राज्यं प्रशासति ।
+
+“When Rāma was ruling the kingdom, the world had become Rāma-like [was wholly devoted to Rāma].”
+
+The Veda too has constructions such as:
+
+> सराष्ट्रमभवत् सराष्ट्रन्नाभवत् ।
+
+“He became the realm; he became the food of the realm.” [Transcription and contextual reading uncertain; the source supplies only this citation-form.] In these constructions at most **one** word acquires a meaning appropriate to the meaning supplied by the other, through **one** basis of indication. None of the multiple defects described above arises.
+
+In your interpretation of “all this is Brahman,” you face a further inconsistency. “All this” refers to the whole world, both sentient and insentient. If you accept identity for the conscious part but denial for the nonconscious part, you must impose two different interpretive operations on one construction. If, to avoid that, you declare that “all this” means only insentient matter, you have imposed a restriction founded merely on your preference.
+
+Further, even where we permit secondary indication in expressions co-referring the world and Brahman, we have shown that **our** meaning is simpler. But those who understand the Vedānta do not admit that secondary indication is necessary here. The rule is that a term denoting a qualifying feature that cannot exist apart from its qualified bearer may ultimately refer to that bearer. A body cannot exist independently of its indwelling self, and words such as *god* and *human* are used in the world and the Veda to refer to the embodied conscious being through its body. Scripture teaches that the entire universe of the sentient and insentient is, without exception, the body of the Supreme Self. Thus expressions denoting these things can ultimately refer to Brahman, and **this** explains their scriptural co-reference. Once this is accepted, expressions regarding Brahman and either conscious or nonconscious reality are explained uniformly, within one sentence and across many sentences, and all the Upaniṣads are reconciled.
+
+Moreover, the Vedic and traditional texts which speak of the world in co-reference with Brahman usually also specify the **reason** for doing so, without contradicting any means of valid cognition:
+
+> तदनुप्रविश्य सच्च त्यच्चाभवत् ।
+
+“Entering into that, He became the manifest and the unmanifest.”
+
+> स भूमिं विश्वतो वृत्वा, अत्यतिष्ठद्दशाङ्गुलम् । पुरुष एवेदं सर्वम् ।
+
+“He pervaded the earth on every side and extended beyond it by ten measures; the Person indeed is all this.”
+
+> सर्वं समाप्नोषि ततोसि सर्वः ।
+
+“You pervade everything; therefore you are all.”
+
+> सर्वगत्वादनन्तस्य स एवाहमवस्थितः ।
+
+“Through the all-pervasiveness of the Infinite, He indeed is present as ‘I.’”
+
+When scripture itself supplies so effective a ground for co-reference, one capable of harmonizing these teachings, to insist instead upon an interpretation that unsettles everything is fitting only for those who delight in overturning the Veda.
+
+There is another decisive disanalogy with the post-and-thief case. In “the thief is a post,” the second word introduces a **contrary property**, posthood, distinct from the substrate of the supposed thief, and the conviction of thiefhood is therefore removed. But when a word for the world is supposed to indicate Brahman's own nature, **what contrary property** does the other word introduce in excess of that nature? If it introduces none, there is no ground for sublation. If its contradictory property is itself imaginary, what makes one equally imaginary thing the canceller and the other the cancelled? You may propose that they cancel each other, like Sunda and Upasunda. But the very same sentence cannot coherently intend and assert mutual cancellation in that way. If, abandoning both opposed properties, you say that each word refers only to bare nature, you have admitted that the construction is **not** sublative at all; you have adopted merely indicative co-reference, which you yourselves have described, and we have already refuted the use you make of it.
+
+Perhaps it is not a contrary property but the very **nature** of Brahman which is opposed to illusion, and presenting that nature through a word cancels the world. But the nature of Brahman, being the supposed substrate of illusion, must already be manifest in itself. There is no need to teach it as though it were unknown; moreover, were it intrinsically hostile to illusion, illusion could never begin. If you say that its nature did not appear before, illusion would lack any manifested substrate and Brahman's eternal luminosity would be denied. You may say that the nature first shines unclearly under the concealment of ignorance, allowing delusion, but later appears distinctly and without concealment through the cancelling word. We have already argued at length that such concealment and clarity cannot be predicated of the alleged indivisible nature without consequences like destruction of that very nature. And if clarity does not differ from the nature itself, and that nature exists and shines even before instruction, either all illusions would be cancelled from the outset or none would arise. Thus there is nothing left for this co-reference to cancel.
+
+> प्रागेव सत्वेऽसत्वे च तत्स्वरूपप्रकाशयोः ।
+> सामानाधिकरण्येन नैव बाध्यन्तु दृश्यते ॥
+
+“Whether its nature and illumination were already present or absent before, no thing is seen to be cancelled by co-reference in the proposed way.”
+
+You may respond by comparing “all this is Brahman” to the corrective sentence
+
+> नेदं रजतम् ।
+
+“This is not silver,”
+
+where a statement of silver's absence removes the silver illusion without necessarily teaching “this is mother-of-pearl.” But this repeats difficulties already answered. The proposed absence of the world either belongs within Brahman's own nature or is something outside it, and both possibilities have been examined. Moreover, the co-referential sentences under discussion do **not** contain a directly negative word like “not.” Nor must we force an affirmative expression to perform the function of negation, as some say happens in “the thief is a post,” since the present case has a clear, unobstructed alternative explanation.
+
+All that would remain would be to insert a separate word **“not”** into each part of expressions such as “the luminaries are Viṣṇu; the worlds are Viṣṇu” in order to manufacture a cancellation. But then we too could insert another negation and cancel that cancellation!
+
+The *Śrībhāṣya* sums up these points in passages quoted here in part: to posit a negation never directly apprehended, as in “this is not silver,” is gratuitous; and a sublation is impossible where the supposed cancelling term presents no feature distinct from the substrate upon which the error was imposed.
+
+> इति शतदूषण्यां जीवन्मुक्तिभङ्गो द्वात्रिंशो वादः ।
+
+“Thus ends the thirty-second debate.” **Title note:** although the **closing colophon of the supplied text** calls this *jīvanmuktibhaṅga* (“refutation of liberation while living”), its actual content is the refutation of the claim that co-reference necessarily cancels the world. The mismatch has not been silently corrected in the quoted Sanskrit.
+
+**Explanation of the vāda**
+
+This vāda turns on a grammatical question with major philosophical consequences. An Advaitin says that just as “the thief is a post” cancels the mistaken thief, “all this is Brahman” cancels the existence of the entire world. Deśika answers that grammatical co-reference does **not** intrinsically mean negation: different descriptions can identify one reality by different aspects or relations. Scripture repeatedly represents Brahman as the indwelling self of the world, and the world as Brahman's dependent body. Under that account a world-denoting word can refer to Brahman without the world becoming unreal. He also argues that the analogy with a misperceived thief fails because an ordinary corrective sentence supplies genuinely conflicting features, while the proposed Brahman-and-world identity need not. The preserved colophon is itself a reminder that the OCR/source contains editorial irregularities and should not be normalized without notice.
+
+---
+
+---
+</details>
+
+</details>

@@ -290,4 +290,9 @@ See nampiLLai‘s vyAkyAnam.
 - *enakku en ini nOvadhuvE* – Whatever suffering emperumAn undergoes, AzhwAr considers that to be his own; that got eliminated. emperumAn’s suffering is the suffering for AzhwAr whose suffering is eliminated by emperumAn himself. When emperumAn’s suffering is eliminated, AzhwAr’s suffering is eliminated too. Alternative explanation – the suffering which is for the soul \[emperumAn\] will also affect the body \[AzhwAr\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நிகரில் மல்லரைச்செற்றதும் நிரைமேய்த்ததும், நீள் நெடுங்கைச் சிகரமா களிறட்டதும் இவை போல்வனவும் பிறவும் புகர்கொள் சோதிப்பிரான் தன் செய்கை நினைந்து புலம்பி என்றும் நுகர வைகல் வைகப்பெற்றேன் எனக்கு என்னினி நோவதுவே! Verse. How he crushed the peerless wrestlers; how he grazed the herd; how he slew the peak-like great elephant [Kuvalayāpīḍa] of the long, tall trunk; and [deeds] like these, and others — thinking of the deeds of the Benefactor of resplendent radiance, [I] cry out, and [each] day I have been granted to spend [in] savouring [them] for ever. What is there, now, to pain me? Commentary. (நிகரில்) Contemplating (anusandhāna) all the divine deeds [that were] the destroying of the hostile (pratikūla-nirasana-rūpa) — the wrestlers of surpassing strength and prowess like a mountain-peak (atibala-parākrama-malla-giri-vara-sadṛśa), [the elephant] Kuvalayāpīḍa and the rest, of boundless strength (niravadhika-bala) — [deeds] he wrought as effortlessly (anāyāsena) as [when] he grazed the cattle and played; and, through the love [born] of that contemplation, gone beyond [my] nature (aprakṛtiṅgata), babbling and experiencing [them] — for me, [thus granted], there is no pain (nōvu) henceforth at all — so he says.
+</details>
 </details>

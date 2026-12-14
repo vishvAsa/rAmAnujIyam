@@ -333,4 +333,24 @@ See nampiLLai‘s vyAkyAnam.
   - *enakku upakArakan anRu enRu maRappanO* – Can I forget him saying he has not favoured me? \[No – he is my lord who favoured such beautiful form to me\]
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Nampi, who stands in southern Tirukkuṛuṅguḍi; the sacred Form that shines like pure red gold; the primal, lovely Effulgence of the celestials on high; my Benefactor — with what could I ever say it, and forget Him?
+
+(Nampiyai) ‘If, because of my fickleness, He will not let me go — might I not, by not engaging in hearing His qualities, grow intent on other things and forget Him?’ To this: at the mere hearing of His qualities I grow fickle and fall upon Him; and beyond that, standing in Tirukkuṛuṅguḍi together with the unwearying immortals, showing His boundless beauty, He conquered me and made me fall upon Him. How, henceforth, could I ever forget Him? he says. TRANSLATOR’S NOTE Tirukkuṛuṅguḍi is a divya-deśa (a consecrated temple-abode) in the far south of the Tamil country, where the Lord as Nampi is worshipped. The verse marks the Āzhwār’s movement from the God experienced within to the same God standing worshippable in an earthly shrine — arcā, the image-descent, is the last and most accessible of the Lord’s forms.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+How could I possibly forget Nampi who stands in southern Tirukkuṟuṅkuṭi, whose divine body gleams like pure molten gold, who is the first splendid light of the heavenly ones, and who is my Lord?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the ninth verse he responds to the suggestion, “If the Lord will not abandon you, might you busy yourself elsewhere and forget Him?” Having seen Nampi graciously standing at Tirukkuṟuṅkuṭi, what possible way remains to forget Him?
+
+**Vyākhyāna:** “Pure gold ...”: He has a divine body glittering like the radiance of flowing molten pure gold, yet not measurable by anyone's speech, mind, or other instruments. “The heavenly ones ...”: He is the sustaining source of the eternal attendants, far superior to Brahmā, Śiva, and the others. Possessed of supremely captivating light, He has made Himself my very means of sustenance, as He is for the tireless immortals.
+</details>
 </details>

@@ -208,6 +208,40 @@ I am the lowliest among all mothers since I do not have the wealth of singing lu
 We will next take up the 2nd pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஆலை நீள் கரும்பன்னவன் தாலோ அம்புயத்தடங்கண்ணினன் தாலோ  
+வேலை நீர்நிறத்தன்னவன் தாலோ வேழப்போதக மன்னவன் தாலோ  
+ஏலவார் குழலென்மகன் தாலோ என்றென்றுன்னை யென்வாயிடை நிறையத்  
+தாலொலித்திடும் திருவினையில்லாத் தாயரில் கடையாயின தாயே.
+
+**IAST Transliteration**
+
+ālai nīḷ karumpaṉṉavaṉ tālō ampuyattaṭaṅkaṇṇiṉaṉ tālō  
+vēlai nīrniṟattaṉṉavaṉ tālō vēḻappōtaka maṉṉavaṉ tālō  
+ēlavār kuḻaleṉmakaṉ tālō eṉṟeṉṟuṉṉai yeṉvāyiṭai niṟaiyat  
+tālolittiṭum tiruviṉaiyillāt tāyaril kaṭaiyāyiṉa tāyē.
+
+**English Translation of the Pāsuram**
+
+“Lullaby to you, sweet as the long ripe sugarcane fit for the mill! Lullaby to you, whose wide eyes are lotuses! Lullaby to you, whose hue is like the waters of the sea! Lullaby to you, like a young elephant calf! Lullaby to you, my son with long fragrant hair!” - alas, I am the lowest among mothers, one without the blessed merit to fill my mouth with such words again and again and sing you a lullaby.
+
+**English Translation of the Commentary**
+
+Devakī laments: “I performed immense austerity and obtained you as my son. Yet because I had to send you immediately to Tiruvāyppāṭi, I did not possess the auspicious merit needed to describe and enjoy every feature of you, place you in a cradle, and sing lullabies. Mothers who have their infants beside them but are busy with other tasks may miss many opportunities, yet at some time they still get to sing at least a little lullaby. No one is as unfortunate as I.”
+
+The phrase *tiru-viṉai*, “auspicious deed/fortunate merit,” makes a doctrinal point explicit: just as obtaining the Lord as one’s child is the fruit of prior merit, so actually raising him and enjoying him directly is also the fruit of each person’s good deeds; this particular experience is not said here to arise without any causal pretext whatsoever.
+
+From the fourth pāsuram and the final pāsuram it becomes clear that these verses are imagined as Devakī’s words after Kṛṣṇa has killed Kaṃsa and returned to her.
+
+“Like the long sugarcane for the mill” means sugarcane ripened enough to be crushed, thus stressing consummate sweetness. The verse then praises in sequence the Lord’s enjoyability, the beauty of his limbs, his complexion, and the charming structure of his child-form. Finally comes his hair. For the other features one can find comparisons, but for those fragrant locks no adequate comparison exists; after describing the body, Devakī therefore singles out the hair that adorns and accompanies that body.
+
+“Lowest among mothers”: this should not be misunderstood. If one says merely “the lowest among mothers who lack the merit of lullaby,” it might sound as though she still possesses most of that merit. Nor can she be the lowest among mothers who possess such merit, because then she would have sung at least once. Rather, count mothers by how fully they enjoyed the child: one enjoyed completely, another missed one day, another missed two, and so on; Devakī stands at the very end, having lost the entire infant experience. Grammatically, because “my” appears in “my mouth,” the negative “without” most naturally joins “mother” rather than directly modifying “among mothers.” (1)
+</details>
 </details>
 ## ०२ वडिक्कॊळञ्जनमॆऴुदु शॆम्मालर्
 
@@ -407,6 +441,46 @@ Oh the one with beautiful locks! I became such a great sinner that I could not �
 We will next take up the 3rd pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+She first lamented that she never sang him to sleep. Now she laments that she never watched the baby lie quietly in the cradle, listening to the lullaby and looking upward at the hanging toys - parrots and the like - suspended from the canopy.
+
+**Tamil Mūlam**
+
+வடிக்கொள் அஞ்சனமெழுது செம்மலர்க்கண்  
+மருவிமேலினி தொன்றினை நோக்கி  
+முடக்கிச் சேவடி மலர்ச் சிறு கருந்தாள்  
+பொலியு நீர்முகிற் குழவியே போல  
+அடக்கியாரச் செஞ்சிறு விரலனைத்தும்  
+அங்கையோடு அணைந்து ஆனையிற் கிடந்த கிடக்கை கண்டிடப் பெற்றிலேன் அந்தோ!  
+கேசவா! கெடுவேன் கெடுவேனே.
+
+**IAST Transliteration**
+
+vaṭikkoḷ añcaṉameḻutu cemmalarkkaṇ  
+maruvimēliṉi toṉṟiṉai nōkki  
+muṭakkic cēvaṭi malarc ciṟu karuntāḷ  
+poliyu nīrmukiṟ kuḻaviyē pōla  
+aṭakkiyārac ceñciṟu viralaṉaittum  
+aṅkaiyōṭu aṇaintu āṉaiyiṟ kiṭanta kiṭakkai kaṇṭiṭap peṟṟilēṉ antō!  
+kēcavā! keṭuvēṉ keṭuvēṉē.
+
+**English Translation of the Pāsuram**
+
+O Keśava! With your red lotus-eyes lined in carefully prepared collyrium, fixed sweetly upon some pleasing object above; your little feet, dark on top and red-lotus-like beneath, drawn up; all your tiny red fingers curled inward and resting snugly against your palms - shining like the infant of a rain-cloud and lying still like a young elephant - I never obtained the fortune of beholding that way you lay. Alas! I am ruined, ruined indeed.
+
+**English Translation of the Commentary**
+
+*Vaṭikkoḷ añcaṉam* means collyrium carefully prepared or shaped for application to the eye. Alternatively *vaṭi*, “sharpness,” may qualify the eyes: eyes made keen by the collyrium. “Shining” may be understood in harmony with the red lotus-eyes, red soles, and red tiny fingers: the rain-cloud body glistens with little flashes like lightning.
+
+*Aṅkai* means the inner palm. “The way the elephant lay” evokes the motionless, majestic repose of a young elephant. Had Devakī been able to watch that still posture intently and imprint it in her mind, she could have preserved it from forgetfulness. The previous comparison to a rain-cloud suggests one who removes burning distress and showers happiness; the comparison to an elephant adds the sense of something majestic and worthy of reverence.
+
+In *āṉaiyil*, *-il* can function as the suffix of comparison: “like an elephant.” Others construe it as a genitive phrase, “the lying posture of an elephant,” comparable to compounds such as “a herd of camels”; still others understand “the elephant’s lovely posture.”
+
+The older commentator understands “I am ruined” with reference both to past and future: “Formerly I suffered as though barren; then, even after obtaining a child, I failed to enjoy raising him. In both respects I am a great sinner.” There is yet another depth. When a mother raises a child from infancy, the conviction “this is my son” and the corresponding love grow day after day and remain powerful even when the child is grown. If one encounters a grown adopted son after having previously been childless, can the same intimate maternal love arise with equal force? Devakī fears that because she did not raise Keśava from infancy, the maternal attitude toward him will never become fully firm. That matured maternal love could later transform, through recognition of Brahman, into intense devotion leading to liberation. Having lost its growth, she fears losing even that final fruit. “Alas - was all my austerity wasted?” (2)
+</details>
 </details>
 ## ०३ मुन्दैनन् मुऱैयन्
 
@@ -593,6 +667,58 @@ Women, who are affectionate and who have good relationship through their clans, 
 
 We will take up the 4th pAsuram of this decad, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+She now laments the stage when a child first begins to distinguish and identify other people.
+
+**Tamil Mūlam**
+
+முந்தை நன்முறை யன்புடை மகளிர்  
+முறை முறை தந்தம் குறங்கிடையிருத்தி  
+எந்தையே! எந்தன் குலப்பெருஞ்சுடரே!  
+எழுமுகில் கணத்தெழில் கவரேறே!  
+உந்தை யாவன் என்றுரைப்ப நின் செங்கேழ் விரலினும் கடைக்கண்ணினும் காட்ட  
+நந்தன் பெற்றனன் நல்வினை யில்லா நங்கள் கோன் வசுதேவன் பெற்றிலனே.
+
+**IAST Transliteration**
+
+muntai naṉmuṟai yaṉpuṭai makaḷir  
+muṟai muṟai tantam kuṟaṅkiṭaiyirutti  
+entaiyē! entaṉ kulapperuñcuṭarē!  
+eḻumukil kaṇatteḻil kavarēṟē!  
+untai yāvaṉ eṉṟuraippa niṉ ceṅkēḻ viraliṉum kaṭaikkaṇṇiṉum kāṭṭa  
+nantaṉ peṟṟaṉaṉ nalviṉai yillā naṅkaḷ kōṉ vacutēvaṉ peṟṟilaṉē.
+
+**English Translation of the Pāsuram**
+
+The loving elder women, related to you by venerable family ties, would take turns seating you upon their laps and say, “O our father! O great lamp of our lineage! O young lion who steals the beauty of masses of rising rain-clouds! Who is your father? Show us!” Then with your red-hued finger and with a sidelong glance you would point him out. Nanda obtained that blessed fortune; our lord Vasudeva, lacking the needed good karma, did not.
+
+**English Translation of the Commentary**
+
+*Muntai muṟai* refers to relations older than the parents - grandmothers and similar elders who stand in a maternal relation. Some explain it more broadly as the family relationship handed down through beginningless generations. Both “relationship” and “love” can be construed with “possessing.” Where the text has *eṉtaṉ*, the old commentary paraphrases “our”; there may accordingly have been a reading *emtam*.
+
+*Ēṟu* can carry different imagery according to the speakers. Cowherd women might mean a bull; kṣatriya women connected with Devakī may mean a lion. *Kēḻ* means color or radiance.
+
+“Lacking good karma”: no fruit can ordinarily be obtained without some corresponding deed. The Lord too commonly waits for some pretext before openly bestowing grace. One may object: “We have heard that Vasudeva and Devakī performed austerity in a previous birth. What did Nanda do?” Since an effect cannot arise without a cause, we must say that Nanda too possessed the appropriate merit even if no narrative of it has reached us. Reality does not change merely because we have not heard the story.
+
+Moreover, Nanda was intensely favorable to Vasudeva and, in opposition to Kaṃsa, protected Rohiṇī, Balarāma, and the others. He was therefore a devotee of the Lord’s devotee. The Lord has said in substance:
+
+**Cited Sanskrit**
+
+मम मद्भक्तभक्तेषु प्रीतिरभ्यधिका भवेत्।
+
+**IAST**
+
+mama mad-bhakta-bhakteṣu prītir abhyadhikā bhavet.
+
+**Translation**
+
+“My love is still greater toward the devotees of my devotees.”
+
+Thus the Lord’s gracious glance toward Nanda can be understood as even greater, precisely because he served Vasudeva, the Lord’s devotee. (3)
 </details>
 </details>
 ## ०४ कळिनिलावॆऴिल् मदि
@@ -797,6 +923,44 @@ Oh kaNNapirAn! I am now imbibing the beauty of youthfulness which is shining bea
 Next, we will take up the 5th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+களிநிலாவெழில் மதிபுரை முகமும்  
+கண்ணனே! திண்கை மார்வும் திண்தோளும்  
+தளிர் மலர்க்கருங்குழல் பிறையதுவும் தடங்கொள் தாமரைக் கண்களும், பொலிந்த  
+இளமை யின்பத்தையின்று என் தன் கண்ணால்  
+பருகுவேற்கு இவள் தாயென நினைந்த  
+அளவில் பிள்ளைமை யின்பத்தை யிழந்த  
+பாவியேன் எனதாவி நில்லாதே.
+
+**IAST Transliteration**
+
+kaḷinilāveḻil matipurai mukamum  
+kaṇṇaṉē! tiṇkai mārvum tiṇtōḷum  
+taḷir malarkkaruṅkuḻal piṟaiyatuvum taṭaṅkoḷ tāmaraik kaṇkaḷum, polinta  
+iḷamai yiṉpattaiyiṉṟu eṉ taṉ kaṇṇāl  
+parukuvēṟku ivaḷ tāyeṉa niṉainta  
+aḷavil piḷḷaimai yiṉpattai yiḻanta  
+pāviyēṉ eṉatāvi nillātē.
+
+**English Translation of the Pāsuram**
+
+O Kṛṣṇa! Now my eyes drink the delight of your radiant boyhood: your face like the beautiful full moon that spreads joy, your firm hands, chest, and strong shoulders, your dark hair adorned with tender shoots and flowers and arranged like a crescent, and your broad lotus-eyes. Yet I, sinner that I am, lost the bliss of that earliest childhood when you knew only enough to think, “This woman is my mother.” Remembering what I lost, my life will not remain in me.
+
+**English Translation of the Commentary**
+
+Kṛṣṇa might ask, “Why grieve over what has passed instead of rejoicing in what you see now?” Devakī replies: “Kṛṣṇa, I am indeed drinking with my eyes the beauty of your present *kaumāra* stage, limb by limb. Yet I remember the unique bliss of the much earlier infant stage, when you knew no relative at all except the woman who held you on her lap and fed you milk, and looking at me would have recognized only, ‘This is my mother.’ The thought of having lost that makes life itself waver.”
+
+The first two lines describe the beauty he possesses in the present *kaumāra* state. *Kuḻal piṟai* may alternatively be explained as the crescent-like forehead visible beneath the hair. Since *piṟai* is a slender lunar crescent, the forehead could be compared to it. But because the whole face has already been compared to the full moon, it is more natural to take the phrase as hair itself arranged in a crescent-like form. *Piṟai* can also denote the young crescent moon or a particular crescent-shaped arrangement of flower-decoration; thus the dark hair may be tied and partially covered with pale flowers in that form.
+
+*Taṭaṅkoḷ* may mean simply “broad.” But the earlier commentarial image should be remembered: the eye is like a single lotus that has bloomed so widely that it seems to swallow the entire pond.
+
+There is an immeasurable difference between seeing, in the *kaumāra* age, “this is my mother” as an ordinary recognition, and witnessing the first infant awakening by which he discovers that fact while knowing almost nothing else. The *kaumāra* stage is especially enjoyable to young maidens; to a mother, the infant stage is uniquely delectable. “The childhood that existed only to the measure of thinking” means that extremely early stage in which his cognition extended only so far as recognizing his mother. Others rearrange the syntax as “the limitless joy of the childhood I remembered,” taking *aḷavil* as *aḷavu-il*, “without measure.” (4)
+</details>
 </details>
 ## ०५ मरुवुनिन् तिरुनॆऱ्ऱियिल्
 
@@ -972,6 +1136,56 @@ I have not had the fortune to enjoy any of your childhood activities such as pla
 
 We will take up the 6th pAsuram of this decad, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having lamented the stage when the child identifies mother and father, she now speaks of a later stage: standing, giving kisses, and pouring out infant babble.
+
+**Tamil Mūlam**
+
+மருவும் திரு நெற்றியில் சுட்டி யசைதர  
+மணிவாயிடை முத்தம் தருதலும்  
+உன் தன் தாதையைப் போலும்  
+வடிவு கண்டு கொண்டு உள்ளம் உள் குளிர  
+விரலைச் செஞ்சிறு வாயிடைச் சேர்த்து வெகுளியாய் நின்றுரைக்கும் அவ்வுரையும்  
+திருவிலேன் ஒன்றும் பெற்றிலேன், எல்லாம் தெய்வ நங்கை யசோதை பெற்றாளே.
+
+**IAST Transliteration**
+
+maruvum tiru neṟṟiyil cuṭṭi yacaitara  
+maṇivāyiṭai muttam tarutalum  
+uṉ taṉ tātaiyaip pōlum  
+vaṭivu kaṇṭu koṇṭu uḷḷam uḷ kuḷira  
+viralaic ceñciṟu vāyiṭaic cērttu vekuḷiyāy niṉṟuraikkum avvuraiyum  
+tiruvilēṉ oṉṟum peṟṟilēṉ, ellām teyva naṅkai yacōtai peṟṟāḷē.
+
+**English Translation of the Pāsuram**
+
+I never received even one of these joys: the ornament set upon your lovely forehead moving as you gave me kisses with your jewel-like mouth; my heart cooling as I beheld your form resembling your father; or your childish words as you stood at a distance in mock anger, putting a finger into your little red mouth. I am without fortune. All of it was obtained by the divinely blessed lady Yaśodā.
+
+**English Translation of the Commentary**
+
+In *acaitara*, “to move,” *taru* functions as an auxiliary verb. Grammatically, both “giving kisses” and “those words” join with “I did not obtain.”
+
+“Your form resembling your father”: although the Lord’s non-material divine body possesses innumerable excellences that Vasudeva’s body does not, there was still enough familial resemblance to make the observer immediately say, “This is so-and-so’s son.” That recognition would cool the mother’s heart with joy.
+
+“Divine lady”: Devakī says, “I am without *tiru*, without fortune; she obtained all these experiences and is therefore the one who possesses *tiru*. For that very reason she is the divine woman.” Some suppose Devakī’s own name means she possesses a divine portion, but that is not the point here; Yaśodā is the one who actually manifested the divine fortune of enjoyment. Or, since those who enjoy the merit of a former birth are metaphorically “gods,” she can be regarded as wholly divine. As the lexical saying has it:
+
+**Cited Sanskrit**
+
+दैवं दिष्टं भागधेयम्।
+
+**IAST**
+
+daivaṃ diṣṭaṃ bhāgadheyam.
+
+**Translation**
+
+“*Daiva*, *diṣṭa*, and *bhāgadheya* denote allotted fortune or destiny.”
+
+Thus her “divinity” is precisely the ripened fruit of her former good acts. (5)
 </details>
 </details>
 ## ०६ तण्णन्तामरैक्कण्णने कण्णा
@@ -1180,6 +1394,46 @@ Was it not said in thirukkuRaL 64 “*amizhdhinum ARRa inidhE tham makkAL siRu k
 Next, we will consider the 7th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+She has spoken of the stage when the child stands. Now she laments the later delight of the tottering walk and the intimate acts surrounding a mother’s meal.
+
+**Tamil Mūlam**
+
+தண்ணந் தாமரைக் கண்ணனே கண்ணா  
+தவழ்ந்தெழுந்து தளர்ந்ததோர் நடையால்  
+மண்ணில் செம்பொடியாடி வந்து, என் தன்  
+மார்வில் மன்னிடப் பெற்றிலேன் அந்தோ!  
+வண்ணச் செஞ்சிறு கை விரலனைத்தும்  
+வாரிவாய்க் கொண்ட அடிசிலின் மிச்சில்  
+உண்ணப் பெற்றிலேன், ஓ கொடுவினையேன்  
+என்னை என் செய்யப் பெற்றது எம்மோயே.
+
+**IAST Transliteration**
+
+taṇṇan tāmaraik kaṇṇaṉē kaṇṇā  
+tavaḻnteḻuntu taḷarntatōr naṭaiyāl  
+maṇṇil cempoṭiyāṭi vantu, eṉ taṉ  
+mārvil maṉṉiṭap peṟṟilēṉ antō!  
+vaṇṇac ceñciṟu kai viralaṉaittum  
+vārivāyk koṇṭa aṭiciliṉ miccil  
+uṇṇap peṟṟilēṉ, ō koṭuviṉaiyēṉ  
+eṉṉai eṉ ceyyap peṟṟatu emmōyē.
+
+**English Translation of the Pāsuram**
+
+O Kṛṣṇa, whose eyes are cool, beautiful lotuses! I never obtained the fortune of seeing you crawl, rise, and come with that incomparable unsteady walk after playing in the fine red dust of the earth, then settle against my breast, dust and all. Nor did I obtain the fortune of eating the leftover rice that your beautiful little red fingers had scooped up and put into your mouth. Alas, I am one of cruel karma! Why did my mother ever give birth to me - for what purpose?
+
+**English Translation of the Commentary**
+
+The baby’s coming covered in dust and settling upon the mother’s chest occurs through the sequence “crawling, rising, and walking with an unsteady gait.” Crawling and walking can each be connected with both playing in the dust and finally resting upon her chest. “Red dust in the earth” may simply mean reddish street-dust.
+
+When a small child scoops rice with all its fingers and eats, not everything stays in the mouth; a portion falls back onto the food on the leaf or plate. A mother lovingly eats even that remainder as nectar. Devakī laments that she did not obtain even this intimate remnant.
+
+“Why did my mother give birth to me?” means: “Had I never been born, I would not have had to experience this agony.” (6)
+</details>
 </details>
 ## ०७ कुऴकनेयॆन् तन्
 
@@ -1352,6 +1606,40 @@ Oh one who mixes easily with everyone! Oh my child who has distinguished beauty!
 
 We will next take up the 8th pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+குழகனே என்தன் கோமளப் பிள்ளாய்  
+கோவிந்தா என் குடங்கையில் மன்னி  
+ஒழுகுபேரெழில் இளஞ்சிறு தளிர்போல்  
+ஒருகையால் ஒருமுலை முகம் நெருடா  
+மழலை மென்னகை யிடையிடை யருளா  
+வாயிலே முலையிருக்க என் முகத்தே  
+எழில்கொள் நின் திருக்கண்ணிணை நோக்கந் தன்னையும், இழந்தேன் இழந்தேனே.
+
+**IAST Transliteration**
+
+kuḻakaṉē eṉtaṉ kōmaḷap piḷḷāy  
+kōvintā eṉ kuṭaṅkaiyil maṉṉi  
+oḻukupēreḻil iḷañciṟu taḷirpōl  
+orukaiyāl orumulai mukam neruṭā  
+maḻalai meṉṉakai yiṭaiyiṭai yaruḷā  
+vāyilē mulaiyirukka eṉ mukattē  
+eḻilkoḷ niṉ tirukkaṇṇiṇai nōkkan taṉṉaiyum, iḻantēṉ iḻantēṉē.
+
+**English Translation of the Pāsuram**
+
+O captivating child, my tender little son! O Govinda! Resting in my cupped palm as I nursed you, with one hand - like a tender little shoot overflowing with beauty - kneading one breast while the other breast remained in your mouth; granting, between sucklings, soft infant smiles; and casting upon my face the lovely gaze of your two beautiful eyes - I lost even that. I lost it utterly.
+
+**English Translation of the Commentary**
+
+*Kuṭaṅkai* is best taken as the cupped inner palm. When nursing, a mother supports the infant’s head with one palm so that the raised head, aligned with the breast, does not ache. Some say the word should mean the crook of the elbow because a child is commonly held there while feeding. Yet since the preceding pāsuram has already reached the stage of tottering walking, this verse can easily envisage seating the somewhat older child upon the lap while nursing; supporting the head with the palm remains natural.
+
+*Neruṭā* means “kneading, pressing,” and *aruḷā* means “bestowing”; these are verbal participial forms whose surface ending resembles a negative form. The wonder lies in the simultaneity: one breast in his mouth, one tiny hand pressing the other, smiles flashing between mouthfuls, and his two eyes looking directly into the mother’s face. Devakī says she lost that entire world of maternal reciprocity. (7)
 </details>
 </details>
 ## ०८ मुऴुदुम् वॆण्णॆयळैन्दु
@@ -1568,6 +1856,52 @@ yaSOdhAp pirAtti saw and enjoyed the boundary of unbounded pleasures when you \[
 Next, we will consider the 9th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Until now Devakī has mentioned acts of the child that a mother delights to see. But children also perform acts that provoke a mother’s anger. It would sound strange to say directly, “I was unfortunate not to have the chance to become angry at you.” She therefore approaches the matter from another angle: “By doing forbidden things, being struck by Yaśodā with a rope, crying, pleading, and becoming utterly helpless before her, you revealed the extreme limit of your *saulabhya*. She saw that sight; I did not obtain even that.”
+
+**Tamil Mūlam**
+
+முழுதும் வெண்ணெயளைந்து தொட்டுண்ணும் முகிழிளஞ் சிறுத் தாமரைக் கையும்  
+எழில் கொள் தாம்புகொண்டடிப்பதற்கு எள்கு நிலையும், வெண் தயிர் தோய்ந்த செவ்வாயும்  
+அழுகையும் அஞ்சி நோக்கும் அந்நோக்கும்  
+அணிகொள் செஞ்சிறுவாய் நெளிப்பதுவும் தொழுகையும், இவை கண்ட அசோதை  
+தொல்லை யின்பத் திறுதி கண்டாளே.
+
+**IAST Transliteration**
+
+muḻutum veṇṇeyaḷaintu toṭṭuṇṇum mukiḻiḷañ ciṟut tāmaraik kaiyum  
+eḻil koḷ tāmpukoṇṭaṭippataṟku eḷku nilaiyum, veṇ tayir tōynta cevvāyum  
+aḻukaiyum añci nōkkum annōkkum  
+aṇikoḷ ceñciṟuvāy neḷippatuvum toḻukaiyum, ivai kaṇṭa acōtai  
+tollai yiṉpat tiṟuti kaṇṭāḷē.
+
+**English Translation of the Pāsuram**
+
+Yaśodā saw your little hands, like tender unopened lotus-buds, plunge in and disturb all the butter before scooping it up to eat; she saw the humbled, writhing posture you assumed when she took a stout rope to beat you; your red mouth smeared with white curd; your crying; the tearful look you gave her in fear, wondering what she would do; the way your lovely little red mouth pushed forward in a pout; and your supplicating posture, clinging to her feet. Seeing all this, Yaśodā reached the very boundary of the ancient bliss of Brahman.
+
+**English Translation of the Commentary**
+
+Yaśodā had laboriously set the churning staff, churned the curd, and gathered the butter. Kṛṣṇa plunged his arm into the pot up to the shoulder, disordered the whole mass, and repeatedly scooped curd and butter into his tender lotus-bud hand to eat. Seeing this, she became angry and struck or threatened him with a firm rope. He endured her blows and reproaches, twisting his body in helpless embarrassment. Finally, in fear, he caught hold of her very feet.
+
+Was not Yaśodā, who obtained the sight of this entire sequence, the truly fortunate one? Even those in Paramapada do not ordinarily obtain this boundary-point of the bliss of Brahman. To enact the deeds through which this supreme *saulabhya* becomes experiential, one must temporarily lose the active awareness “he is the Supreme Lord” and simultaneously possess ordinary concern for butter, household order, and the like. Without such concealment, who in Paramapada could scold, threaten, bind, or make the Supreme tremble?
+
+This very simplicity and accessibility is what Nammāḻvār contemplated in the famous line:
+
+**Cited Tamil**
+
+எத்திறம் உரலினோடு இணைந்திருந்து ஏங்கிய எளிவே!
+
+**Translation**
+
+“What wondrous simplicity - that he remained bound to the mortar and wept in distress!”
+
+It was this quality that left Nammāḻvār overcome for a long time. Yaśodā herself experienced that immeasurable great quality and, through her, even the residents of Paramapada are enabled to contemplate a complete Brahman-experience that includes this unlimited *saulabhya*.
+
+For “she saw the end of the ancient bliss,” some explain: “She placed a boundary upon what is boundless in Paramapada; through his supplication before her, the limitless experience became, as it were, measurable and brought to a visible culmination.” The point is not diminution in reality, but the astonishing fact that the infinite bliss of the Supreme becomes concentrated into this intimate domestic scene. (8)
+</details>
 </details>
 ## ०९ कुन्ऱिनाल् कुडैकवित्तदुम्
 
@@ -1760,6 +2094,46 @@ The servitor that I am, have not seen any of the activities of yours in thiruvAy
 
 We will take up the 10th pAsuram of this decad, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having contemplated such extreme accessibility, Devakī now also remembers his sovereign, divine exploits. Delighting in and explicitly acknowledging the *śeṣa-śeṣi-bhāva* between herself and him, she petitions him directly.
+
+**Tamil Mūlam**
+
+குன்றினால் குடை கவித்ததும், கோலக்  
+குரவை கோத்ததும் குடமாட்டும்  
+கன்றினால் விளவெறிந்ததும், காலால்  
+காளியன் தலை மிதித்ததும் முதலா  
+வென்றி சேர் பிள்ளை நல்விளையாட்டம் அனைத்திலும் அங்கு என்னுள்ளம் உள் குளிர  
+ஒன்றும் கண்டிடப் பெற்றிலேன், அடியேன்  
+காணுமாற் இனியுண்டெனில் அருளே.
+
+**IAST Transliteration**
+
+kuṉṟiṉāl kuṭai kavittatum, kōlak  
+kuravai kōttatum kuṭamāṭṭum  
+kaṉṟiṉāl viḷaveṟintatum, kālāl  
+kāḷiyaṉ talai mitittatum mutalā  
+veṉṟi cēr piḷḷai nalviḷaiyāṭṭam aṉaittilum aṅku eṉṉuḷḷam uḷ kuḷira  
+oṉṟum kaṇṭiṭap peṟṟilēṉ, aṭiyēṉ  
+kāṇumāṟ iṉiyuṇṭeṉil aruḷē.
+
+**English Translation of the Pāsuram**
+
+I did not obtain the fortune of seeing even one of those victorious, noble childhood sports you performed there in the cowherd settlement so that my heart and soul might cool with joy: lifting the mountain as an umbrella; joining hands in the beautiful *kuravai* dance; dancing with pots; hurling the calf-demon at the wood-apple tree; trampling Kāliya’s heads with your feet; and the rest. I am your servant. If there is now any way left for me to see, grant it by your grace.
+
+**English Translation of the Commentary**
+
+“Covering with the mountain as an umbrella” refers to the seven days during which, in response to Indra’s wrath and the deluge-like rain, Kṛṣṇa inverted Govardhana like a great parasol and sheltered the cows and cowherds beneath it.
+
+“Pot-dance” refers to the performance in which pots are stacked on the head, placed on the shoulders and hands, thrown into the air, caught again, and manipulated while dancing.
+
+“Throwing with the calf”: divide *viḷavu eṟintatum*. *Viḷavu* is the wood-apple tree or fruit. Kṛṣṇa used the calf-demon Vatsāsura as a missile so that the fruits fell.
+
+The phrase “if there is now any way for your servant to see” suggests that Devakī’s longing to witness these sovereign childhood exploits may be even stronger than her longing for some of the domestic scenes previously mentioned. Some commentators invert the expression “the child’s good play” and explain it as “the play of the good child.” (9)
 </details>
 </details>
 ## १० वञ्जमेवियनॆञ्जुडैप्पेय् च्चि
@@ -1959,6 +2333,54 @@ pUthanA, the demon, came with a deceitful heart, with heavily poisoned milk in h
 
 Next, we will take up the last pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Even if other women perform many acts needed for an infant’s protection, the birth-mother normally never gives up the one uniquely maternal act of nursing. The physical pressure of milk itself impels her to feed the child. Devakī reflects: “If I had at least done this one thing even once, I could call myself your mother. But I did not.” Because the subject is nursing, she finally brings in the story of Pūtanā. By placing it at the end, she also indicates that this first great exploit of slaying Pūtanā surpasses even the extraordinary acts previously listed.
+
+**Tamil Mūlam**
+
+வஞ்சமேவிய நெஞ்சுடைப் பேய்ச்சி  
+வரண்டு நார் நரம்பெழக் கரிந்துக்க  
+நஞ்ச மார் தருசுழி முலையந்தோ  
+சுவைத்து, நீ யருள் செய்து வளர்ந்தாய்  
+கஞ்சனாள் கவர் கருமுகிலெந்தாய்  
+கடைப்பட்டேன் வெறிதே முலை சுமந்து  
+தஞ்சமேலொன்றிலேன் உய்ந்திருந்தேன்  
+தக்கதே நல்ல தாயைப் பெற்றாயே.
+
+**IAST Transliteration**
+
+vañcamēviya neñcuṭaip pēycci  
+varaṇṭu nār narampeḻak karintukka  
+nañca mār tarucuḻi mulaiyantō  
+cuvaittu, nī yaruḷ ceytu vaḷarntāy  
+kañcaṉāḷ kavar karumukilentāy  
+kaṭaippaṭṭēṉ veṟitē mulai cumantu  
+tañcamēloṉṟilēṉ uyntiruntēṉ  
+takkatē nalla tāyaip peṟṟāyē.
+
+**English Translation of the Pāsuram**
+
+Alas! You savored the violently swelling breast of the demoness whose heart loved only deceit - a breast filled with poison - until she dried up, her cord-like veins stood out, and she was scorched and collapsed. By doing so you bestowed grace and grew. O dark rain-cloud, my father, who stole away Kaṃsa’s span of life! I have become the lowest of mothers, carrying my breasts uselessly. With no refuge at all, I somehow continued to live. How fitting indeed: you found yourself such an excellent mother!
+
+**English Translation of the Commentary**
+
+You, whose birth has no fixed material limitation, were born as the son of me, a kṣatriya woman. You went away to grow as the son of the cowherdess Yaśodā. Then you drank milk from a demoness. You abandoned nectar-like maternal milk and grew by consuming poison itself. You were only a tiny infant, while the woman who came was a huge demoness; yet you not only drank from her breast - her very life ended through you. Her blood and flesh vanished as though no one knew where they had gone; she dried up, was scorched, and perished.
+
+All this took place with an eye toward the lifespan allotted to Kaṃsa. Had you not chosen to wait for the appointed time, you could have destroyed Kaṃsa then and there as well.
+
+“Whatever else I failed to do, if only I had given you my milk, I could at least claim to be your mother. Even the demoness’s breast entered your mouth; mine did not. My breasts grew for nothing. Even if I did not nurse all my children, I hoped that with you, my eighth child, they would at least find their purpose. My breasts were wasted and the milk was wasted. That I remained alive without even this maternal refuge is astonishing to me.”
+
+The irony of the final line is bitterly tender: “A child who thrives on poison deserves, it seems, a mother who somehow survives without any refuge. You chose an excellent mother indeed!”
+
+At *nār narampeḻa*, some commentators supply words such as “flesh and blood rose outward together with the milk,” then connect “veins” with “were scorched and fell.” Since *varaṇṭu*, “dried up,” already conveys the drying of blood and flesh, it is more natural to connect *eḻa* directly with the string-like veins: as the body dries, the veins stand out visibly. *Pēycci* then joins with the verb expressing collapse. If collapse is predicated only of the veins, the final condition of the demoness herself would remain unexpressed.
+
+If the reading is *kañcaṉ āḷ* rather than *kañcaṉ nāḷ*, one may divide it as “Kaṃsa’s men”: “O one who destroyed Kaṃsa’s agents in Gokula, and then slew Kaṃsa himself here, ending everyone’s servitude to him!”
+
+The final phrase can also be heard positively: “You have at last obtained me, who remained alive for your sake; this is indeed fitting.” Or: “Because you have now come to me, my strange survival has finally become meaningful.” (10)
 </details>
 </details>
 ## ११ मल्लैमानहर् क्किऱैवन्
@@ -2167,6 +2589,69 @@ dhEvaki did not get to see the unlimited, amazing activities of krishNa, who had
 
 Next, we will take up the 8th decad of this prabandham.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மல்லை மாநகர்க்கிறையவன் தன்னை வான் செலுத்தி வந்தீங்கணை மாயத்து  
+எல்லையில் பிள்ளை செய்வன காணாத் தெய்வத் தேவகி புலம்பிய புலம்பல்  
+கொல்லி காவலன் மாலடி முடிமேல்  
+கோலமாம் குலசேகரன் சொன்ன  
+நல்லிசை தமிழ்மாலை வல்லார்கள்  
+நண்ணுவாரொல்லை நாரணனுலகே.
+
+**IAST Transliteration**
+
+mallai mānakarkkiṟaiyavaṉ taṉṉai vāṉ celutti vantīṅkaṇai māyattu  
+ellaiyil piḷḷai ceyvaṉa kāṇāt teyvat tēvaki pulampiya pulampal  
+kolli kāvalaṉ mālaṭi muṭimēl  
+kōlamām kulacēkaraṉ coṉṉa  
+nallicai tamiḻmālai vallārkaḷ  
+naṇṇuvārollai nāraṇaṉulakē.
+
+**English Translation of the Pāsuram**
+
+Kṛṣṇa came to great Mathurā and sent to the heavenly realm Kaṃsa, the mighty wrestler and lord of that prosperous city; then he came and embraced Devakī. Yet that divinely fortunate Devakī had not seen the boundless wondrous acts her child performed in infancy, and she lamented in this way. Kulacēkara, guardian of Kolli, whose ornament upon his crown is the feet of Māl, sang her lament as this melodious Tamil garland. Those who master it will swiftly reach the world of Nārāyaṇa.
+
+**English Translation of the Commentary**
+
+*Mallai* may qualify Kaṃsa: because he prided himself as the greatest of wrestlers, he summoned Kṛṣṇa intending to have him killed in wrestling. *Mā* can indicate prosperity; accordingly, some earlier commentators take the phrase as “lord of the wealthy great city.” Another possibility is that the name Mathurā has been transformed in Tamil usage into a form resembling *mallai*.
+
+“Having sent him [to heaven], he came here” can be understood as “after disposing of Kaṃsa, Kṛṣṇa came to Devakī.” In accordance with the older explanation, both “embracing” and “without limit in wondrousness” qualify the child. Others rearrange the syntax as “the boundless wondrous deeds performed by the child who came and embraced her.”
+
+“Divine Devakī”: because she did not witness the childhood sports, one must not think her an accursed or impious woman. Although she herself called Yaśodā “the divine lady,” in truth Devakī too is divinely fortunate. She carried Kṛṣṇa in her womb and gave birth to him; after his childhood she enjoyed all his later stages in full.
+
+Kṛṣṇa was born here, grew up there, and then returned here. In doing so he made Yaśodā like the crow and Devakī like the cuckoo in the familiar cultural contrast: one enjoys first and later suffers separation, the other suffers first and is later rewarded. To have enjoyed first and then be separated is almost unbearable; the Āḻvār appears to consider the life in which one first suffers and later attains the Lord the more praiseworthy pattern.
+
+“The feet of Māl as an ornament upon his crown”: perhaps Kulacēkara literally placed a representation of the Lord’s feet upon his royal crown, comparable to the Śrī Śaṭāri placed upon devotees’ heads in temples today.
+
+“Swiftly”: those who contemplate Devakī’s lament over not experiencing the Lord’s wondrous childhood will themselves develop the pain, “We too have not experienced these immeasurable divine sports!” From that will arise an intense longing: “When shall we enjoy the limitless Wonder in all his fullness, without deficiency?” That longing impels them joyfully into the means for attaining him, and therefore they swiftly approach Nārāyaṇa’s eternal realm. (11)
+
+**Colophon**
+
+The sacred feet of the Āḻvārs, Emperumāṉār, and Deśika are our refuge. Thus ends the commentary in *Prabandha-rakṣā* on Perumāḷ Tirumoḻi 7, “Ālai Nīḷ.”
+
+---
+# Eighth Tirumoḻi — “Maṉṉu Pukaḻ”: A Lullaby to Rāma at Tirukkaṇṇapuram
+
+**Introductory Commentary**
+
+The Lord, though filled with intense love for his devotees and therefore exceedingly accessible to them, sometimes also approves of separation: he makes the difficulty of attaining him manifest to them, increases their love through separation, and thereby gives a special intensity to the joy of later union. In the preceding Tirumoḻis the Āḻvār illustrated this through the relationship of lover and beloved and through that of mother and child.
+
+The Āḻvār’s thought is that the anguish of a mother separated from the son she has borne is even greater than that of a beloved separated from her lover, for it brings both the burning of the womb and the pain of the breasts. A beloved, when the lover who abandoned her returns, may have the firmness not even to raise her eyes toward him and may say, “Do not speak deceitfully; go away, Nampi!” But can a mother behave with such firmness when she sees her son? Devakī’s grief — “Today, even when I could drink you in with my own eyes, I have lost the bliss of your childhood” — is beyond full expression. Thus the mother possesses an especially intense love for the son, and the Āḻvār fixed his contemplation upon that state.
+
+For such an Āḻvār, the Lord now wished to reveal an avatāra-state in which he did **not** leave his mother during his childhood. At this point the Āḻvār obtained the occasion to perform *maṅgalāśāsana* to Saurirāja, who abides at Tirukkaṇṇapuram.
+
+A local tradition known there is as follows. Vibhīṣaṇāḻvār had brought Śrī Raṅganātha from the son of the Emperor, Śrī Rāma. After Raṅganātha had reclined at Śrīraṅgam, Vibhīṣaṇa bowed to him and petitioned: “Now that Your Majesty has reclined in this manner, where shall I behold the beauty of your divine gait?” The Lord replied, “Then behold us in that manner at Tirukkaṇṇapuram.” Vibhīṣaṇa accordingly went there, obtained that vision, and rejoiced. For this reason there is also a shrine for Vibhīṣaṇa at Tirukkaṇṇapuram, and it is said that on every new-moon day Saurirāja comes forth and grants Vibhīṣaṇa his vision. These are traditions familiar to the people of that holy place.
+
+In the same way, it seems, the Āḻvār’s own deity, Śrī Raṅganātha, graciously allowed him to behold himself at Tirukkaṇṇapuram as a little child. Since the avatāra in which the Lord remained with his mother during childhood was the Rāmāvatāra, Raṅganātha — appearing there as Saurirāja, that is, as Kṛṣṇa — manifested himself to the Āḻvār as the infant Rāma. The Āḻvār therefore enjoys him there in that form and lovingly sings a lullaby. In Devakī’s Tirumoḻi he had spoken of her grief at not having performed a lullaby and the other maternal services. Of those services, the foremost — the lullaby — alone is sung here.
+
+Although Nammāḻvār in *Tiruvāymoḻi* 9.10 performs *maṅgalāśāsana* at Tirukkaṇṇapuram specifically to Saurirāja, it is possible that Kulacēkara here takes as his subject the Rāma who is enshrined there. Or should we suppose that this royal Āḻvār himself caused Rāma to be installed there, and for that very reason imagined him as his own son and sang the lullaby? Or did that Rāma-image appear there only after the Āḻvār’s hymn? This may be investigated. Tirumaṅgai Āḻvār, in the eighth decad of his own treatment of Tirukkaṇṇapuram, takes Kṛṣṇa as the principal form while enjoying all the ten avatāras.
+
+Alternatively, the Āḻvār need not be imagining himself as Kauśalyā at all. The one who once appeared as her infant may simply be granting that same infant vision to him, and the Tirumoḻi is composed accordingly. The final Tirumoḻi will narrate the Rāmāyaṇa at greater length; here too the first two lines of each verse successively condense its history.
 </details>
 </details>
 

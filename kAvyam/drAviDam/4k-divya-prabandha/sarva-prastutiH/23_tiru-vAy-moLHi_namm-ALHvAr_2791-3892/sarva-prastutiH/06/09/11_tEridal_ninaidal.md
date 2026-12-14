@@ -295,4 +295,11 @@ See nampiLLai‘s vyAkyAnam.
 - *uriya thoNdarAkkum* – True servitors are those who will not discard bhagavath vishayam even if it turns bad and this material realm turns good.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தெரிதல் நினைதல் எண்ணலாகாத் திருமாலுக்கு உரிய தொண்டர் தொண்டர் தொண்டன் சடகோபன் தெரியச் சொன்ன ஓராயிரத்துளிப்பத்தும் உரிய தொண்டராக்கும் உலகமுண்டாற்கே. Verse. To Tirumāl, [who] cannot be discerned, [nor] contemplated, [nor] reckoned [by mind] — Caṭakōpaṉ, the servant of the servants of the servants proper [to Him] — of the thousand he uttered clearly (teriya); these ten too [shall] make [men] into servants proper (uriya toṇṭar) to him who swallowed the world! Commentary. (தெரிதல்) To the Lord — [who,] being beyond the ground (abhūmi) of the hearing, pondering, and profound meditation (śravaṇa-manana-nididhyāsana) of Brahmā, Śiva, Sanaka, and the rest (vidhi-śiva-sanakādi), was [yet] the Lord of Śrī (śriyaḥ-pati) — of the thousand that Caṭakōpaṉ, the servant of the servants of the servants proper [to Him], uttered: this Tiruvāymoḻi, uttered clearly (viśada), [so] as to be [clearer] than what is beheld with the eye — this Tiruvāymoḻi itself shall make those able [to recite] it into servants (aṭimai), vanquished by his qualities (guṇa) — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · SIXTH PAT TU · DECADE 10 6.10 — “Ulakam uṇṭa peruvāyā” உலகம் உண்ட பெருவாயா உலப்பில் கீர்த்தி அம்மானே Having cried out in vain, the Āḻvār now concludes that the sole means to attain the Lord is to take refuge (śaraṇa) at his feet, and, speaking of the Lord's compassion and tender love as his handhold and with Pirāṭṭi as his mediator (puruṣakāra), performs self-surrender (prapatti) at the feet of Tiruveṅkaṭamuṭaiyāṉ, the refuge of all worlds. This is the doctrinal heart of the Sixth Pattu, closing with the celebrated verse “I cannot leave you, not for an instant — I, with no other refuge, have entered and rested beneath your feet.” It seals the Sixth Pattu.
+</details>
 </details>

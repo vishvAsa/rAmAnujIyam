@@ -421,4 +421,24 @@ bhattar explains “one can even burn some dry leaves and offer that smoke; one 
 bhattar further explains periya thirumozhi 11.7.6 pAsuram here “*kaLLAR thuzhAyum kaNavalarum kUviLaiyum muLLAr muLariyum Ambalum”* – different kinds of flowers soft or thorny are cited here without any discrimination – this is to highlight that emperumAn does not distinguish between the variety of offerings. In the same pAsuram it is explained “*puLLAy Or EnamumAyp pukkidandhAn*” – If he thought that he wanted pure offerings, would he not have stayed in paramapadham itself? But he descended as a bird (swan), a wild boar etc (to accept the offerings of his devotees without any discrimination). Once when nanjIyar was reading vArAha kalpam (varAha purANam), it is noted there that varAha bhagavAn accepts muththakkAsu (a type of root which is liked by pigs) – nanjIyar became astonished by bhagavAn‘s true association with the form he accepts. The pAsuram ends with “*uLLAthAr uLLaththai uLLamAk koLLOmE*” (we will not consider the hearts of such persons as hearts) – the plural in “we will not consider” indicates thirumangai AzhwAr is including all the other AzhwArs as well and indicates that all 10 AzhwArs are in the same mood.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+O you who long to attain [flourishing] expansion by singing the Lord free of every defect! Serve Him without any parting — offering pure water, and incense, and flowers [is enough]. (Parivadil Īsanai) Out of his own boundless love, born of experiencing the Lord’s qualities such as sauśīlya, the Āzhwār desired that all should — freed of every obstacle — sing forever, never parting, the praise of our Lord, the Master of all who is opposed to all that is to be shunned (heya-pratyanīka), and so grow prosperous. Turning to those who, having taken up the practice of bhakti-yoga (the means to that), had grown dejected — because the ritual substances fit for bhakti-yoga are hard to obtain, and because bhakti-yoga cannot be carried out flawlessly — he says: ‘Even if you render Him some small service with wholly easy means — leaves, flowers, mere water, and the like — He will, by His boundless condescension,
+
+accept it. So do not be dejected, thinking the means of His worship hard to get or its faultless performance difficult: render service to Him.’ TRANSLATOR’S NOTE This verse is Piḷḷān’s Tamil echo of Bhagavad-Gītā 9.26 — patraṃ puṣpaṃ phalaṃ toyaṃ: ‘a leaf, a flower, a fruit, water,’ offered with love, the Lord gladly accepts. The whole decad, in short couplets, is an open invitation: God’s accessibility (saulabhya) means no one is barred from Him for want of costly means or ritual perfection.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+You who desire to sing and expand in the delight of the Lord who is free from every flaw! Without anxiety over divisions or prescribed kinds of offerings, sprinkle pure water and offer incense and flowers, whatever you have.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the first verse the Āḻvār says that because the Lord is complete and exceedingly gracious, He is satisfied with any leaves, flowers, and similar offerings.
+
+**Vyākhyāna:** “The Lord without affliction”: He is the Lord of all, free from every defect (*heya-pratyanīka*). The expression also indicates by implication all His auspicious qualities, and thereby identifies the true object to be attained. “Singing and expanding ...”: You wish to be freed from *saṃsāra*, experience Him, and, with the joy born of that experience, sing and expand in delight, as in “He sits singing this Sāman” (एतत्साम गायन्नास्ते; *etat sāma gāyann āste*). “Without kinds of separation ...”: Do not withdraw because you see some lack among the required implements. Employ water even if it has received no elaborate ritual preparation; similarly, whatever simple fragrant smoke and flowers you can provide are acceptable to Him.
+</details>
 </details>

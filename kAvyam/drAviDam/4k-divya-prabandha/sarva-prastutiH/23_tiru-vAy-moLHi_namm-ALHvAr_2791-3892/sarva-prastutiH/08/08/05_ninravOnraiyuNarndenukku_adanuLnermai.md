@@ -275,4 +275,11 @@ When asked “How did you feel about it when you analysed it?” AzhwAr says,
 - *gyAnam kadandhadhE* – Will be beyond the knowledge acquired through senses. In achith (matter), though each entity is distinguished from one another, they have equality in being perceivable by physical senses; even that is not possible for AthmA. Thus, in this pAsuram, the manner in which the AthmA is described in sAnkhya philosophy through entity numbering system, and the difficulty in understanding the same are explained.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நின்றவொன்றை யுணர்ந்தேனுக்கு அதனுள் நேர்மை யதுவிதுவென்று ஒன்று மொருவர்க்குணரலாகாது உணர்ந்து மேலுங் காண்பரிது சென்று சென்று பரம்பரமாய் யாதுமின்றித் தேய்ந்தற்று நன்று தீதென்றறிவரிதாய் நன்றாய் ஞானங்கடந்ததே.
+
+Verse. To me who have realized the One that stood [within] — the [subtle] excellence within it, "it is this, it is that," none can [fully] make out; and though realized, it is hard to see further. Going on and on, subtler than the subtle (param-para), void of all [material qualities], worn quite clear of them, hard to declare "good" or "ill," [utterly] good, it transcends [ordinary] knowing (jñāna). Commentary. (நின்ற வொன்றை) From "uṇarvum uyirum uṭambum" [8.8.3] onward, up through the fourth verse, the reference (nirdeśa) — though centred on the self (ātmani tātparya) — was carried all the way to the Lord (bhagavat-paryanta). Now this reference is made to reach only as far as the self (ātma-paryanta). [On "niṉṟa oṉṟai":] This essential nature of the self (ātma-svarūpa) — directly realized (sākṣāt-kṛta) by me through Emperumāṉ's compassion (kāruṇya); distinct from the twenty-four principles (catur-viṃśati-tattva-vilakṣaṇa), namely primordial matter, the great [principle], egoity, the eleven senses, the elements beginning with earth, and the objects such as sound (prakṛti-mahad-ahaṅkāra-ekādaśaindriya-pṛthivy-ādi-bhūta-śabda-ādi-viṣaya-rūpa); and free of even the scent of their nature (tat-svabhāva-gandha-rahita) — is hard for anyone to know, and hard to make an object of direct perception (pratyakṣa) even by yoga — so he says.
+</details>
 </details>

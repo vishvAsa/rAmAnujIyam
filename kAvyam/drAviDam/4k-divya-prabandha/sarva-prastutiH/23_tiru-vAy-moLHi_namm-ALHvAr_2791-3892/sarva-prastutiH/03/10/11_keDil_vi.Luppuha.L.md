@@ -894,4 +894,48 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Keśava of ruinless, choice glory — of the thousand songs uttered by Caṭakōpaṉ of Kurukūr, for those able to practise these ten, he — that they may well behold together [both] his Land and his City — making [their] passage [to lie] amid [all] good, and granting [them] Release too, gives [them] the sole sovereignty over his own three worlds. Commentary. (Kēṭil) For those able to practise these ten too, among the thousand songs uttered by Caṭakōpaṉ of Kurukūr concerning Keśava — endowed with eternally established auspicious qualities (nitya-siddha-kalyāṇa-guṇa) — he, making them experience in this world the good riches [whereby] they well behold together [both] his Land and his City, and making them ones from whom all transmigratory suffering is removed (nirasta-samasta-sāṃsārika-duḥkha), gives them also his own supreme lordship (sarveśvaratva) — so he says. Āḻvār tiruvaḍigaḷē śaraṇam — refuge at the sacred feet of the Āḻvār. Tirukkurukaippirāṉ Piḷḷāṉ tiruvaḍigaḷē śaraṇam — refuge at the sacred feet of Tirukkurukaippirāṉ Piḷḷāṉ.
+
+❦ ❧ C O L O P H O N Here ends the English rendering of the Ārāyirappaḍi (Six- Thousand-Paḍi) commentary of Tirukkurukaippirāṉ Piḷḷāṉ — Kurukeśvarācārya, the disciple of Śrī Rāmānuja — upon the Second  and  Third  Pattu  of  Nammāḻvār's  Tiruvāymoḻi, comprising the twenty decades from Vāyum tirai (2.1) to Saṉmam palapala (3.10), two hundred and twenty verses in all, with the master's full gloss on each. ஆழ்வார் திருவடிகளே ஶரணம் எம்பெருமானார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம் • • •
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கேடில்விழுப்புகழ்க்கேசவனைக் குருகூர்ச்சடகோபன்சொன்ன*
+பாடலோராயிரத்துள் இவையுமொருபத்தும் பயிற்றவல்லார்கட்கு* அவன்
+நாடும்நகரமும்நன்குடன்காண நலனிடையூர்திபண்ணி*
+வீடும்பெறுத்தித்தன்மூவுலகுக்குந்தரும் ஒருநாயகமே.
+
+**IAST-style transliteration**
+
+kēṭilviḻuppukaḻkkēcavaṉaik kurukūrccaṭakōpaṉcoṉṉa*
+pāṭalōrāyirattuḷ ivaiyumorupattum payiṟṟavallārkaṭku* avaṉ
+nāṭumnakaramumnaṉkuṭaṉkāṇa nalaṉiṭaiyūrtipaṇṇi*
+vīṭumpeṟuttittaṉmūvulakukkuntarum orunāyakamē.
+
+**English translation of the pāsuram**
+
+On Keśava, whose glorious fame is indestructible, Caṭakōpaṉ of Kurukūr uttered a thousand songs. For those able to practice these ten, the single sovereign Lord will grant excellence of standing in town and country, arrange for their flourishing, grant liberation, and bestow even his three worlds upon them.
+
+**English translation of the commentary — Avatārikā**
+
+He grants those who study this Tiruvāymoḻi the prosperity and standing of Vaiṣṇavas so that all the world may recognize them, then takes them to the divine abode and places his entire sovereignty at their disposal.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Keśava of imperishable glory”: he is the slayer of Keśī, eternally established in perfect auspicious qualities. This decade belongs to the thousand Tiruvāymoḻi songs graciously uttered by the Āḻvār. For those able to practice it, “country and city” means those possessing particular spiritual discernment and those who do not; both groups will recognize their excellence.
+
+*Nanjīyar tiruvaṭikaḷē śaraṇam — The sacred feet of Nanjīyar are my refuge.*
+
+---
+
+**Colophon of the supplied source:** *Tiruvāymoḻi, Third Centum, Nine-Thousand-Paṭi Vyākhyāna, concluded.*
+
+**Textual emendations:** In 3.5.9 the corrupt transcript “அவன்தன்?ேனாடொன்றாக” was read “அவன்தன்னோடொன்றாக” (in keeping with the verse and commentary); in 3.9.8 “பின்னைக்கும௰ளனை” was corrected to “பின்னைக்குமணாளனை.” The commentary at 3.5.9 explicitly marks the reading difficulty. Romanization is a script transliteration of the supplied Tamil spelling, not a phonetic transcription of modern spoken Tamil.
+</details>
 </details>

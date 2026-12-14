@@ -355,4 +355,9 @@ I have not entered into your apt abode, having you as ready means. I am not rema
 निन्ने साधनमुगा उंचि श्रेष्ठमैन नी नीलयमुलोकि नेनिंका प्रवेशिंचलेदु.  सहनमुतो ओपिकगा इप्पुडु उन्न चोट नेनु उंडनू लेनु. निन्नु आस्वादिंचिन तरुवात नेनु नी प्रेमलो आकर्षितुडैय्यि, ई प्रापंचिक जनुलु उन्न स्थितिलो कूडा नेनु उंडनू लेनु. सीता पिराट्टिकि अड्डंकि अयिन लंकनु नाशनं चेसि, आमॆनु तिरिगि पॊंदिन ओ ना स्वामी! नी भक्तुल शत्रुवुलनु नाशनमु चेयडानिकि, नी भक्तुलु कूडा आनंदिंचे विशिष्ठमैन आयुधालुन्न ओ ना स्वामि, कॆंपुलतो आकाशमुलो चंद्रुनि ताकेटंत ऎत्तैन भवनालुन्न श्रीवरमंगळ नगर्लो नित्य निवासुडै उन्नवाडा! नी तोडु तप्पा मरे दिक्कु लेनि ऒंटरि नैन नन्नु दयतो आशीर्वदिंचु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அங்குற்றேனல்லே னிங்குற்றேனல்லேன் உன்னைக் காணும் அவாவில் வீழ்ந்து, நான் எங்குற்றேனுமல்லே னிலங்கை செற்ற அம்மானே, திங்கள் சேர்மணி மாட நீடு சிரீவர மங்கல நகருறை, சங்கு சக்கரத்தாய்! தமியேனுக் கருளாயே. Verse. I have not attained [you] there [Vaikuṇṭha]; I have not attained [you] here [either]; fallen into the longing (avā) to behold you, I am [now] nowhere at all. O Lord who crushed Laṅkā! O you of the conch and discus, who dwell in Śrīvaramaṅkalanakar of tall jewel-mansions that reach the moon! Show grace to me, the forlorn one! Commentary. (அங்குற்றேனல்லேன்) I have not gained your lotus-feet; I have not the means (upāya) fit to gain [them]. Fallen into the longing to behold you, I am not [one] who shall henceforth practise (anuṣṭhāna) any [other] means. Yet, even as you of old removed the obstacle (pratibandhaka) of Pirāṭṭi in the aśoka-grove (aśoka-vanikā), so remove, of your own accord and without cause (nirhetuka), the obstacle of your servant too, and show grace to the forlorn one — so he says.
+</details>
 </details>

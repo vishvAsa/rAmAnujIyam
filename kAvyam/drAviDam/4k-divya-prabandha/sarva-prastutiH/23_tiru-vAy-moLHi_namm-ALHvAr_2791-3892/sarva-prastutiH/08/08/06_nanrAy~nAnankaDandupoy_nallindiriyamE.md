@@ -252,4 +252,11 @@ Even if these are given up, if ruchi and vAsanA remain, they will again come up.
 - *vIdAmE* – AzhwAr thinks AthmA to be a prakAram of emperumAn and in that manner considers it to be the goal. Even for those who see this self enjoyment and remain at this level without reaching up to bhagavAn, it remains as an option! – says AzhwAr. Previously AzhwAr laughed at this \[in thiruvAimozhi 4.1, as an inferior goal\] since it was considered as the ultimate goal \[by others\], though it is only a small aspect of AzhwAr’s goal \[of eternal enjoyment of emperumAn\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நன்றாய் ஞானங் கடந்து போய் நல்லிந்திரிய மெல்லாமீர்த்து ஒன்றாய்க் கிடந்தவரும் பெரும்பாழ் உலப்பிலதனை யுணர்ந்துணர்ந்து சென்றாங்கின்பத் துன்பங்கள் செற்றுக்களைந்து பசையற்றால் அன்றே யப்போதே வீடு அதுவே வீடு வீடாமே. Verse. [The self,] transcending [ordinary] knowing entirely, drawing away all the good senses [from their objects], lying as one — [it is] a great, endless "void" [i.e. pure of matter]. Realizing and realizing it, going on there [in that realization], destroying and casting off [both material] joys and sorrows, when [attachment] dries up — then and there is release (vīḍu); that itself is release, [that which] becomes the [true] release. Commentary. (நன்றாய்) If it be asked wherein lies the difficulty of directly realizing (sākṣāt-karaṇa) the essential nature of the self (ātma-
+
+svarūpa) by yoga — [the answer is:] only when, by contemplating the faults, such as impermanence (asthiratva-ādi-doṣa-anusandhāna), of material objects (prākṛta-viṣaya), one turns back all the pleasure-laden senses (rasayukta-sarva-indriya) from all objects other than the self (ātma-vyatiriktasarva-viṣaya) does this essential nature of the self come to hand. Therefore it is hard to see — so he says.
+</details>
 </details>

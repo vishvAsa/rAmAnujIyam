@@ -282,4 +282,11 @@ See nampiLLai‘s vyAkyAnam.
 - *nIdulagaththup piRavArE* – They will not be born in this realm where if one looks around the vast earth, one will not find anyone to care for emperumAn; they will get to reach paramapadham where the whole realm performs mangaLASAsanam for emperumAn and enjoys him eternally.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உரையா வெந்நோய் தவிர அருள் நீள்முடியானை வரையார் மாட மன்னு குருகூர்ச் சடகோபன் உரையேய் சொல் தொடை ஓராயிரத்துளிப்பத்தும் நிரையே வல்லார் நீடுலகத்துப் பிறவாரே. Verse. On Him of the tall crown, who graced [the Āḻvār] to end the fierce, unspeakable disease [of separation] — Caṭakōpaṉ of Kurukūr, firm with mansions high as mountains, [composed these]. Of the thousand wellworded string of verses, those who can [master] these ten in order will not be born [again] into the enduring world. Commentary. (உரையா) [These verses speak] of Emperumāṉ, who made [the Āḻvār] his own (viṣayī-karaṇa) by a compassionate nodding of his sacred  head  (kāruṇya-maya-śiraḥ-kampana)  that  betokened  his unsurpassed acceptance (niratiśaya-viṣayī-kāra), so as to end the torment (santāpa) caused by the heat of separation (viraha-gharma), which is beyond words (durvaca) and like the fire at the end of an age (kāla-agni). Those able [to master] this Tiruvāymoḻi will not be born into the desert-wilderness of transmigration (saṃsāra-maru-kāntāra) — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 8 . 4 திருவாய்மொழி எட்டாம் பத்து Eighth Pattu · Decade 4
+</details>
 </details>

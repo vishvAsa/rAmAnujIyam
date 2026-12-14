@@ -294,4 +294,22 @@ See nampiLLai‘s vyAkyAnam.
 - *AN allan peN allan* – Not like any other man.  Just like he is unlike any other woman, he is also unlike any other man. This indicates that he cannot be compared to any one.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சொல்லீரென் னம்மானை யென்னாவி யாவிதனை, எல்லையில் சீரென் கருமாணிக்கச் சுடரை, நல்ல வமுதம் பெறற்கரிய வீடுமாய், அல்லிமலர் விரையொத் தாணல்லன் பெண்ணல்லனே. Verse. Tell of my Lord, the very soul of my soul, the radiant dark-sapphire of endless glory, who is [both] the good nectar and the Release hard to attain; who is like the fragrance of the lily-flower; who is not male, not female. Commentary. (சொல்லீர்) Though his qualities are thus beyond all telling, [the Āḻvār,] out of his own insatiable longing, saying, “Even were I to tell his qualities through the whole expanse of time (kāla-tattva), I could find no end to them,” tells his qualities yet again; and, addressing the Śrīvaiṣṇavas, says: “This Lord — who is the supreme object of enjoyment (parama-bhogya); who is dissimilar in kind (visajātīya) to all things whatsoever, male, female, neuter, and the rest; who, by his beauty, became my very support (dhāraka); and who entered within me and mingled with me — do you too tell these qualities of his, his gracious accessibility (sauśīlya) and the rest.”
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Tell me of my Lord, the life of my life, the dark-jewel light of boundless glory, excellent nectar and the liberation so difficult to obtain! He is like the fragrance of the water-lily, neither a man nor a woman.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Having fallen silent because he cannot speak adequately of the Lord, the Āḻvār, impelled again by eagerness, calls everyone to join with him in attempting to describe Him.
+
+**Vyākhyāna:** “The life of my life”: He stands within me showing His qualities and activities and thus keeps me alive. “My dark-jewel light of boundless glory”: He gave Himself to me, possessing the radiance of a dark gem and unlimited beauty. “Excellent nectar”: He is delightful like the finest nectar among material enjoyments; He is also liberation itself, the supreme end to be attained. The fragrance of a lotus-flower may serve as a comparison for the sweetness of His enjoyment. “Neither man nor woman”: He does not conform to the mode of being of the men and women ordinarily seen in this world.
+</details>
 </details>

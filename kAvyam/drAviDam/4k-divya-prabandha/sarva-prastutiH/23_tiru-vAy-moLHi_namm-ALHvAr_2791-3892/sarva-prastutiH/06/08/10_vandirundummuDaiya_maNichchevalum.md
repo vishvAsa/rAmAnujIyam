@@ -279,4 +279,9 @@ See nampiLLai‘s vyAkyAnam.
 - *uraiyIr maRu mARRangaLE* – Hearing the words speak seeing my previous offenses, and the words she speak on seeing our relationship and my situation, and inform them to me.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வந்திருந்து உம்முடைய மணிச்சேவலும் நீருமெல்லாம் அந்தரமொன்றுமின்றி அலர்மேலசையுமன்னங்காள்! என்திருமார்வற்கு என்னை இன்னவாறிவள் காண்மினென்று மந்திரத்தொன்றுணர்த்தியுரையீர் மறுமாற்றங்களே. Verse. O swans that sway upon the [lotus-]blooms, you and your jewel-[hued] cocks, all [of you together], with no separation (antaram) [between you at] all! To my [Lord] of the sacred breast, making known [my case] in [some] secret (mantiram), “Behold, she is in such a plight!” — [thus] tell [him], and [bring back] the replies! Commentary. (வந்திருந்து) Not [speaking] at the time [when] he is enthroned in the sacred assembly (tiruvolakkam), when his sacred heart is [turned] to other matters (anyapara); [but rather,] when that assembly has risen and he has gone into the divine inner chamber (divyāntaḥpura), there, in the divine presence (divya-sannidhi) of Pirāṭṭi, making petition (vijñāpana) of my plight so that it enters his sacred heart, and taking the reply he graciously speaks — come and sit by me and tell [it]. — [So] she speaks to the swans whose sole enjoyment is unceasing union (anavarata-saṃśleṣaika-bhoga) — so she says.
+</details>
 </details>

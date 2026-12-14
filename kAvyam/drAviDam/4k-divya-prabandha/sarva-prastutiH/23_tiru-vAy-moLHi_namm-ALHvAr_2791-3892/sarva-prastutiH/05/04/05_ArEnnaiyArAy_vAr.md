@@ -278,4 +278,9 @@ See nampiLLai‘s vyAkyAnam.
 - *pin ninRu* – Even while I die, this name remains after me and does not let me die fully. As they (name and form) come along during birth, should they not be finished at the time of death? They are recited together as in chAndhOgya upanishath 6.3 “*nAma rUpE vyAkaravANi*” (Let me create names and forms), SrIvishNu purANam 1.5.63 “*nAma rUpam cha bhUthAnAm*” (paramAthmA gave names and forms to the many creatures). Those who came first, should go first too, but why are they not going even later?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆரென்னை யாராய்வார்? அன்னையரும் தோழியரும், நீரென்னே? என்னாதே நீளிரவும் துஞ்சுவரால், காரன்ன மேனி நங்கண்ணனும் வாரானால், பேரென்னை மாயாதால் வல்வினையேன் பின்நின்றே. Verse. Who [is there] to search out [and care for] me? [My] mothers and [my] friends, without [even] saying “What ails you?”, sleep [right] through the long night! Our Kaṇṇaṉ, of the body like the [dark] cloud, comes not. My [very] name does not [even] perish [with me], [but] stands after [me] — [I] of cruel karma! Commentary. (ஆரென்னை) [My] mothers and friends, without [even] saying “What ails you?”, have slept [through] the long night. Who [is there] to search out [and care for] me? Our Kaṇṇaṉ, of the body like the [dark] cloud — who ought to be my helper in every state (sarvāvasthā) — does not come. If he does not come, one might [at least] have [one's] name — the seat (āśraya) of this anguish (vyasana) — perish; [but] even after I perish, my name does not perish — so she says.
+</details>
 </details>

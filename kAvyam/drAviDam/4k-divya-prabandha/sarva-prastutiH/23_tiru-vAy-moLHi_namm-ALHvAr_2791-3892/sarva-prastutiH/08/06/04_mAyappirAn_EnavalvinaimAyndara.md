@@ -228,4 +228,9 @@ See nampiLLai‘s vyAkyAnam.
 - *vAsap pozhil mannu* – Having fragrant garden. To be recited as “*thEsaththamarar thirukkadiththAnaththai kOyil koNdAn, nEsaththinAl nenjam nAdu kudi koNdAn*“.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மாயப் பிரானென வல்வினை மாய்ந்தற, நேயத்தினால் நெஞ்சம் நாடு குடிகொண்டான், தேசத் தமரர் திருக்கடித்தானத்தை, வாசப் பொழில் மன்னு கோயில் கொண்டானே. Verse. [When] one [cries] "O wondrous Lord!", one's cruel karma perishes utterly; out of loving affection (nēyam) he has taken up dwelling in the land [and] heart. He has taken as his temple Tirukkaṭittāṉam of the radiant immortals, set amid fragrant groves. Commentary. (மாயப்பிரான்) [More] than Tirukkaṭittāṉam, [the Lord] has come to dwell in my heart — forming an affection (sneha) [so great] as to destroy my cruel karmas, and settling there as a resident, so he says.
+</details>
 </details>

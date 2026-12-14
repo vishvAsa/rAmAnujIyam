@@ -251,4 +251,9 @@ See nampiLLai‘s vyAkyAnam.
 - *viN mIdhE* – Did I ask you to descend to earth?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தளர்ந்தும் முறிந்துஞ் சகடவசுரர் உடல்வேறா பிளந்து வீயத் திருக்காலாண்ட பெருமானே ! கிளர்ந்து பிரமன் சிவன் இந்திரன் விண்ணவர் சூழ விளங்க வொருநாள் காண வாராய் விண்மீதே. Verse. O Benefactor who wielded [your] sacred foot so that the cart-asura [Śakaṭa], slackening and breaking, [his] body split asunder, perished! So that, [with] Brahmā, Śiva, Indra, and the celestials [all] gathered round, exulting, [everything] may shine [radiant] — come, one day, to be seen, upon the sky! Commentary. (தளர்ந்தும்) Even as you wrought the destroying of the cart-asura (śakaṭāsura-nirasana), do you [yourself] destroy, [leaving] no remnant (niḥśeṣa), the sins in me that are the obstacle to beholding you; and beholding the manner in which you come for my salvation (mad-ujjīvanārtha), [with] the whole host of gods, Brahmā, Śiva (Paśupati),  and  the  rest  (caturmukha-paśupati-prabhṛti-samasta-sura-gaṇa-parivṛta), gladdened (prahṛṣṭa) and gathered round — so that all the worlds may shine [radiant] with the radiance (tejas) of your sacred body, like the radiance of a hundred thousand suns risen all at once (yugapad-udita-dinakara-śata-sahasra-tejaḥ-sadṛśa) — come, one day, to be seen, upon the sky, as you came and appeared to Śrī Gajendra-āḻvāṉ! — [so] he cries out — so he says.
+</details>
 </details>

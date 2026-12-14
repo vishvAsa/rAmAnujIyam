@@ -267,4 +267,11 @@ See nampiLLai‘s vyAkyAnam.
 - *ammAnE* – Either you should see your supremacy and take me to paramapadham and engage me in service there, or if you don’t desire to be finished, you should come here and accept my service.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வந்து தோன்றா யன்றேலுன் வையம் தாய மலரடிக்கீழ், முந்தி வந்து யான் நிற்ப முகப்பே கூவிப் பணிகொள்ளாய், செந்தண் கமலக் கண்கைகால் சிவந்த வாயோர் கருநாயிறு, அந்தமில்லாக் கதிர்பரப்பி அலர்ந்த தொக்கும் அம்மானே.
+
+Verse. If you will not come and appear [there], then — beneath your blossom-feet that measured the world, where I have come and stand before [you] — summon me to your face and take my service. O Lord, [you who are] like a dark sun that spreads endless rays and has blossomed open, with your cool-red lotus eyes, hands, and feet, and your reddened mouth! Commentary. (வந்து தோன்றாய்) O you who possess eyes, hands, feet, and face like cool ruddy lotuses (ā-tāmra-śītaḷa-saroruha-sadṛśa), and who are like a dark sun endowed with boundless radiance (niravadhika-dīptiyukta) — come and appear. Or if not, then beneath your blossom-feet — [feet that are] the refuge of all the worlds without their asking (anālocita-viśeṣaaśeṣa-loka-śaraṇya), that strode across the world (loka-vikrānta) — as I come forward and stand ready, made fit to know and perform the service (kaiṅkarya) desired in your sacred heart even before you utter it, summon me to your face and take my service — so he says.
+</details>
 </details>

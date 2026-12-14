@@ -265,4 +265,9 @@ When asked “What is the purpose of inviting them?”, AzhwAr says,
 - *vaNdAr* … – emperumAn is having fresh thuLasi garland which retains the beetles always, and is having greatness due to being Sriya:pathi (lord of SrI mahAlakshmi). SrIvaishNavas who are captivated by such decoration and Sriya:pathithvam, in this material realm (which is inimical to enjoying bhagavAn) instead of in paramapadham which is said as in thiruvAimozhi 4.9.10 “*oNdodiyAL thirumagaLum nIyumE*” (only you and SrI mahAlkshmi who has thin waist), instead of being triggered by others but releasing their loving experience, themselves singing with great tunes, which make them dance and they spread out everywhere.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கண்டோம் கண்டோம் கண்டோம் கண்ணுக்கினியன கண்டோம், தொண்டீர்! எல்லீரும் வாரீர் தொழுது தொழுது நின்றார்த்தும், வண்டார் தண்ணந் துழாயான் மாதவன் பூதங்கள் மண்மேல், பண்டான் பாடி நின்றாடிப் பரந்து திரிகின்றனவே. Verse. We have seen, we have seen, we have seen — sweet things to the eye we have seen! O you devotees, come, all of you! Let us worship and worship and stand and shout [for joy]! The hosts of Mādhava, of the cool, beautiful, bee-thronged tuḷasī, upon the earth are singing the [very] tune, standing and dancing, spreading abroad and roaming. Commentary. (கண்டோம்) “We have seen, we have seen, we have seen — sweet things to the eye we have seen! O devotees, come, all of you; let us worship and worship and stand and shout.” If [it be asked] “what [have you seen]?” — The hosts of Mādhava, of the cool, beautiful, bee-thronged tuḷasī, upon the earth are singing the very tune, standing and dancing, spreading abroad and roaming — so he says.
+</details>
 </details>

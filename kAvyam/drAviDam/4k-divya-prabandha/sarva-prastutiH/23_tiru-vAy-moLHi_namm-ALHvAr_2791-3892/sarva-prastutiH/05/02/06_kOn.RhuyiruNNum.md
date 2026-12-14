@@ -286,4 +286,9 @@ While doing that,
 - *sindhaiyaich chenniRuththiyE* – Worship in such a manner that you don’t say as in “*dhEhi mE dhadhAmi thE*” (I give you something and you give me something back) \[i.e., worship purely, without expecting anything in return\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொன்றுயிருண்ணும் விசாதி பகை பசி தீயன வெல்லாம், நின்றிவ் வுலகில் கடிவான் நேமிப்பிரான் தமர் போந்தார், நன்றிசை பாடியும் துள்ளி யாடியும் ஞாலம் பரந்தார், சென்று தொழுதுய்ம்மின் தொண்டீர்! சிந்தையைச் செந்நிறுத்தியே. Verse. To drive away, standing [firm] in this world, all the evil things — the disease that kills and devours life, enmity, hunger — the servants of the Benefactor of the discus have come; singing good tunes, leaping and dancing, they have spread over the earth. Go, worship, and be saved, O devotees, setting [your] heart aright! Commentary. (கொன்று) For the removal of all the afflictions of all souls (sarvātman sarva-bādhā-parihārārtha), the Śrīvaiṣṇava folk — whose sole essential nature is service to the Supreme Person, endowed with the divine weapons, conch, discus, mace, Śārṅga [bow], and the rest (śaṅkha-cakra-gadā-śārṅgādi-divyāyudha-upeta-parama-puruṣakaiṅkaryaika-svarūpa) — have come into this world, singing good tunes, leaping and dancing, and have spread over the earth. You too, forsaking these [other] deities, with no [other] purpose (ananya-prayojana), resort to the Lord and be saved — so he says.
+</details>
 </details>

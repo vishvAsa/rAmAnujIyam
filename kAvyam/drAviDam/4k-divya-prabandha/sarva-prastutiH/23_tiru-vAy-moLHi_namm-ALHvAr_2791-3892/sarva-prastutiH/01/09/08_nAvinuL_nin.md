@@ -357,4 +357,24 @@ See nampiLLai‘s vyAkyAnam.
 - *en kaNNin uLAnE* – emperumAn became visible to **me** who was seeing (enjoying) worldly pleasures.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+For all the arts of knowledge that rise and blossom upon the tongue, He Himself is both soul and body; He Himself destroys and bestows; He of the four broad, flower-like shoulders, bearing the warring disc and conch, of fine dark-lily-hued form, the lotus-eyed — He is [now] within my eye. (Nāvinuḷ) He who is expounded by the whole Veda with its ancillaries (sāṅga-sakala-veda); the cause of its essential nature, existence, and activity; whose sport is the arising, flourishing, and dissolution of the whole universe; delicate as a blossom’s smile (puṣpa-hāsa-sukumāra); four-armed;
+
+bearing conch, disc, and mace (śaṅkha-cakra-gadā-dhara); dark  as  the  blue-lily  petal  (indīvara-daḷa-śyāma); lotus-petal-eyed (kamala-patra-akṣa) — He entered within my eye, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He is the very life and body of every art of knowledge that blossoms upon the tongue, who creates, preserves, and dissolves. He possesses four great flower-adorned shoulders and bears the warring discus and conch. The lotus-eyed Lord with a blue water-lily complexion has entered my eyes.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the eighth verse he says that the Lord who establishes the ordered relation of word and meaning in every field of learning, and governs their preservation and dissolution, has entered his eyes. Alternatively, He has become an object directly seen by those eyes.
+
+**Vyākhyāna:** “All the arts of knowledge blossoming in the tongue”: All branches of learning that unfold upon the tip of the tongue. Their “life” is their *meaning* (*artha*); their “body” is their *word* (*śabda*). “Destroying and preserving” refers to safeguarding disciplines from loss and, if the original form becomes corrupted by a copyist's errors or the like, removing that corrupt form. “Four flower-like shoulders”: He has four divine shoulders ornamented with sacred garlands. “Bearing the battle-weapons ...”: He holds His discus and Śrī Pāñcajanya conch, fit for warfare. His divine body has a hue recalling the blue water-lily, yet incomparably superior to it, and His eyes resemble lotuses.
+</details>
 </details>

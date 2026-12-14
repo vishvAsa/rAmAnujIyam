@@ -432,4 +432,44 @@ nammAzhwAr, the leader of AzhwArthirunagari which is having high (well-grown) g
 ई वॆय्यि पासुरमुललो आळ्वार्तिरुनगरिकि नायकुडैन नम्माळ्वार्लु, तन दिव्य पादालतो मुल्लोकालनु कॊलिचिन सर्वेश्वरुनि वर्णिस्तुन्नारु; ई पदिगान्नि पठिंचगलिगे वाळ्ळु (अर्थालनु ध्यानिंचडंतो पाटु), अद्भुतमैन कैंकार्य संपदनु पॊंदुतारु, ई प्रपंचं मॊत्तंलो प्रशंसिंपबडुतू अद्भुतंगा जीविस्तारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The Lord who, spreading out his feet, strode across the earth — of the peerless thousand [verses] of Caṭakōpaṉ of Kurukūr of tall groves, those who master these ten shall live, attaining [true] life, so that the [whole] world praises [them]. Commentary. (Tāḷ parappi) Those who master this Tiruvāymoḻi, which tells of the Lord of Tiruvēṅkaṭam who spread out his feet — so that all souls (sarvātma) might enjoy them — and measured this world, shall gain the great wealth (mahā-sampat) that is the Sacred Hill, exalted above all else, and shall live so that all the world praises [them] — so he says. Āḻvār tiruvaḍigaḷē śaraṇam — refuge at the sacred feet of the Āḻvār. Tirukkurukaippirāṉ Piḷḷāṉ tiruvaḍigaḷē śaraṇam — refuge at the sacred feet of Tirukkurukaippirāṉ Piḷḷāṉ.
+
+TIRUVĀYMOḺI · THIRD PAT TU · DECADE 4 3.4 — “Pukaḻum nal oruvaṉ eṉkō” Having called his heart and his fellow devotees to the enjoyment of the Lord of Tiruvēṅkaṭam, and having set out upon it, the Āḻvār beholds along the way the enjoyability of the Sacred Hill and then goes on to enjoy the Lord by telling of his being the Self of all things (sarva-vastu-śarīritva), his being untouched by any of the faults that reside in all things (sarva-vastu-gatāśeṣa-doṣair asaṃspṛṣṭatva), and his being possessed of divine form, ornaments, weapons, consort, retinue, and abode. Overwhelmed, he asks throughout: “Shall I call him this? shall I call him that?” — for the Lord is everything and yet beyond all naming.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தாள்பரப்பி மண்தாவிய ஈசனை*
+நீள்பொழில் குருகூர்ச்சடகோபன்சொல்*
+கேழிலாயிரத்து இப்பத்தும்வல்லவர்*
+வாழ்வர்வாழ்வெய்தி ஞாலம்புகழவே.
+
+**IAST-style transliteration**
+
+tāḷparappi maṇtāviya īcaṉai*
+nīḷpoḻil kurukūrccaṭakōpaṉcol*
+kēḻilāyirattu ippattumvallavar*
+vāḻvarvāḻveyti ñālampukaḻavē.
+
+**English translation of the pāsuram**
+
+On the Lord who spread out his feet and strode across the earth, Caṭakōpaṉ of Kurukūr with its vast groves has uttered these ten of the matchless thousand. Those who master them will live in true fulfillment and be praised by the world.
+
+**English translation of the commentary — Avatārikā**
+
+Learners of these verses will, just as the Āḻvār desired, be blessed to perform every form of service.
+
+**English translation of the commentary — Vyākhyāna**
+
+He speaks of the Lord of Tiruvēṅkaṭam, who by his qualities and deeds as Śrī Vāmana drew all the world into servitude. These ten belong to the unparalleled thousand graciously spoken by the Āḻvār of the sacred city adorned with spreading groves. “They will live…”: they will obtain the service desired in this Tiruvāymoḻi, in such a way that the people of the world praise them, saying, “Through praise of this person, we ourselves have become blessed.”
+
+*Nanjīyar tiruvaṭikaḷē śaraṇam — The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

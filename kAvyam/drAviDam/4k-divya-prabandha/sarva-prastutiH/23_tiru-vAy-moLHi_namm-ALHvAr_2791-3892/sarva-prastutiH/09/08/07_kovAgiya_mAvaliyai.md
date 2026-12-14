@@ -235,4 +235,9 @@ See nampiLLai‘s vyAkyAnam.
 - *adiyAn* – AzhwAr is highlighting the relationship \[of self being a servitor of bhagavAn\] which makes him \[bhagavAn\] shower his mercy and makes AzhwAr \[AthmA\] accepting such mercy.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கோவாகிய மாவலியை நிலங்கொண்டாய்! தேவாசுரஞ் செற்றவனே! திருமாலே! நாவாயுறைகின்ற என் நாரண நம்பீ ! ஆவாவடியான் இவனென்றருளாயே. Verse. O you who took the earth from Māvali [Bali], who was [their] king! O you who crushed [the asuras in] the war of gods and asuras! O Tirumāl! O my Nārāyaṇa-Nampi who dwells at Nāvāy! "Ah, alas — this one is [my] servant!" — [saying so,] show [me] grace! Commentary. (கோவாகிய) O Nārāyaṇa-Nampi who — the granter of what his dependents (āśrita-jana) desire (samīhita-prada); whose nature it is to ward off the ills of his dependents (āśrita-janaaniṣṭa-nivāraṇa-svabhāva); tender toward his dependents (āśritavatsala) — descended (avatīrṇa) at Tirunāvāy for the sake of [his] easy accessibility to his dependents (āśrita-sulabhatva-artha)! "Ah, alas — this one is [my] servant!" — [saying so,] show grace! — so he says.
+</details>
 </details>

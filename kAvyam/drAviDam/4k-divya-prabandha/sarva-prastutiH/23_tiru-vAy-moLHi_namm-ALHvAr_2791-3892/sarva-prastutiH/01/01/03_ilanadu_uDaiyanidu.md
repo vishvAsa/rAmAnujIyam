@@ -523,4 +523,26 @@ bhagavAn cannot be understood by limiting him to certain objects only saying “
 भगवानुडिनि कॊन्नि वस्तुवुलकु तत्वमुलकु परिमितं चेसि “अतडु आ वस्तुवुलकि दूरंगा उन्नाडु काबट्टि अतडु अंदुलो लेडु”,  “अतनु ई वस्तुवुकि दग्गर्लो उन्नाडु काबट्टि अतडु अंदुलो उन्नाडु” अनि चॆप्पडंलो अर्थं लेदु.  अतडु क्रिंदि लोकालु मरियु पै लोकाल्लोनि चित् अचित्तुलन्निंटिकी अधिपति.  चिदचित्तुल रूपमुगा अतडु अंतटा व्यापिंचि उन्नाडु. अटुवंटि कळ्याण गुणालतो निंडिन उन्न अत्यंत विशिष्ठत उन्न भगवानुडिनि आश्रयिंचडं मन अदृष्ठमु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+‘He is not,’ ‘He is,’ ‘He is possessed of this’ — hard is He to think of by such categories; present in earth and present in sky, He is with form and without form;
+
+He is [experienced through] the senses and yet not [confined to] the senses; He is unfailing, all-pervading. That One — the possessor of that [supreme] goodness — Him have we, indeed, drawn near. (Ilanadu) This verse declares the universal sovereignty (jagad-aiśwarya) of our Lord, who is thus distinct in essential nature, qualities, and glories from every other thing (svetara-samasta-vastu-vilakṣaṇa). He is the Principal (śeṣin) of all sentient and insentient things whatsoever that abide in every world — earth, mid-region, and the rest; He is the Self of the whole universe (sarva-jagad-ātma-bhūta); He remains untouched by the faults inhering in those things (tad-gata-doṣair asaṃspṛṣṭa); He possesses the sovereignty (aiśwarya) that is the ruling of the universe which is His own body; and He is utterly dissimilar to everything other than Himself. Him have we obtained. ‘O my mind! Worship His radiant, sorrow-ending feet, and rise up.’
+
+TRANSLATOR’S NOTE The dense first line answers the philosophies of mere negation and mere affirmation: God cannot be pinned down as simply “non-existent,” “existent,” or “qualified thus.” Piḷḷān draws out the śarīra-śarīrin (body–soul) relation that is the heart of Viśiṣṭādvaita: the cosmos is God’s body, He is its indwelling Self and Ruler, yet — as the soul is untouched by the body’s decay — He remains free of all the faults of what He pervades.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He cannot be grasped by thinking “He does not have that; He has this.” He has forms and is without form, in earth and in heaven. He is among perceptible things and yet unlike those things; without cessation He pervades all. We have indeed drawn near that incomparable One who possesses such excellence!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The third verse explains that the Lord who, according to the first verse, possesses the eternal domain (*nitya-vibhūti*), also possesses the world-domain (*jagad-vibhūti*) for His play (*līlā*).
+
+**Vyākhyāna:** If, pointing to a particular thing, one says “He does not possess it,” His sovereignty seems deficient in that respect. If, pointing to another, one says “He does possess this,” He would possess only that object to the exclusion of everything else and therefore have an exceedingly small domain. Neither formulation can adequately measure Him. How then is He to be described? He possesses all conscious and unconscious things in both the lower and upper worlds. Can “having form and being formless” signify that He possesses sentient and insentient beings? Yes, just as an expression such as “He whose body is the hue of the dark rain-cloud” conveys its intended description. “Among perceptible things”: Though as their indwelling Self He is intimately present within objects accessible to the means of knowledge, their faults never touch Him. He pervades all entities and, beyond this world of play, also possesses the eternal domain, supremely distinct and most intimate, mentioned in the first verse. We who have languished in beginningless *saṃsāra*, devoid of even the scent of devotion to God, have obtained the full experience of that peerless Lord. Delighted and amazed, he speaks to his own mind as Bharata said, “I think we have reached that land” (मन्ये प्राप्ताः स्म तं देशम्; *manye prāptāḥ sma taṃ deśam*).
+</details>
 </details>

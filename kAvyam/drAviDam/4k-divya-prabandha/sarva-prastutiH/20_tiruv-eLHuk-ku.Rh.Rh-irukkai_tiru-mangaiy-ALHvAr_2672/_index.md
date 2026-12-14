@@ -2,6 +2,41 @@
 title = "+२० तिरुवॆऴुकुऱ्ऱिरुक्कै तिरुमङ्गै-आऴ्वार् २६७२"
 
 +++
+<details><summary>उत्तमूर् वीरराघवाचार्यः - अवतारिका (GPT 5.6 Sol.)</summary>
+
+# Tiruvēḻukūṟṟirukkai - Complete English Translation of Uttamūr Vīrarāghavācārya’s *Prabandha Rakṣā* Commentary
+
+**Source:** Transcript of *Tiruvēḻukūṟṟirukkai Vyākhyā* by Śrī Uttamūr T. Vīrarāghavācārya.
+
+**Editorial method.** The full meaningful source content is translated below without abridgment. Obvious page numbers and repeated running headers have been omitted. Unmistakable transcription errors in the Tamil mūlam have been corrected cautiously; the numerical 1-7 architecture of the *ratha-bandha* is substantive and has therefore been retained, including the transcript’s inline Arabic-numeral compartment markers (these markers are editorial guides, not additional sung words). Where the transmitted Sanskrit is visibly corrupt or only phonetically represented in Tamil script, a normalized IAST reading is supplied and marked as such.
+
+Śrī. Refuge at the sacred feet of Āḻvār, Emperumānār, and Deśikan.
+
+Śrī Uttamūr T. Vīrarāghavācārya, disciple at the sacred feet of Śrī Raṅgarāmānuja Mahādeśika (Śrī Kōḻiyālam Svāmi), the Paramahaṃsa Parivrājaka and Ubhaya-Vedāntācārya, composed this *Prabandha Rakṣā*.
+
+**General Taniyan on Tirumaṅgai Āḻvār**
+
+**English Translation**
+
+Long live Parakālan! Long live Kalikaṉṟi! Long live the king who dwells in Kuṟaiyalūr - long live indeed the radiant great spear of that pure lord of Maṅgai, who, by the strength of his sword, obtained the mantra from Māyōn!
+
+**English Translation of the Commentary**
+
+May Parakālan flourish; may Kalikaṉṟi flourish. May the king who dwells in Tirukkuṟaiyalūr flourish. May the radiant great spear of the pure Āḻvār also flourish - he who, waylaying Māyōn, Śrī Nārāyaṇa, and through the strength of the sword used in that act, received from Māyōn himself the sacred Aṣṭākṣara mantra; he who is the lord of those who dwell in Tirumaṅgai. The final particle *arō* is merely metrical.
+
+**Taniyan for the Tiruvēḻukūṟṟirukkai Prabandham**
+
+**English Translation**
+
+May the feet of Aruḷmāri be our refuge: beneath the twin feet of Ārāvamudan, the Lord of Kuḍandai, he drew forth all the meanings of the beautiful Vedas and, through the excellent Tamil called the glorious *Tiruvēḻukūṟṟirukkai*, proclaimed them unweariedly so that this world might be saved.
+
+**English Translation of the Commentary**
+
+Through the excellent Tamil prabandham called the glorious *Tiruvēḻukūṟṟirukkai*, Tirumaṅgai Āḻvār - who bore the title “Aruḷmāri,” the Rain-cloud of Grace - stood beneath the two sacred feet of the Lord of Tirukkuḍandai known as Ārāvamudan, examined and held in mind all the meanings of the beautiful Vedas, and uttered them without weariness or interruption so that everyone in this world might be spiritually uplifted. His sacred feet are therefore our refuge.
+
+As in the preceding taniyan, the title “Aruḷmāri” in this verse also belongs to this Āḻvār. One may see that the Āḻvār himself does not abandon his own honorific titles: in the concluding pāsuram of the Kāḻic Cīrāma Viṇṇagaram decad of the *Periya Tirumoḻi* (3.4.10), he himself employs them.
+</details>
+
 <details><summary>V. Sadagopan (en)</summary>
 
 *By V.Sadagopan (`sadagopan.org`, SS105, English).*

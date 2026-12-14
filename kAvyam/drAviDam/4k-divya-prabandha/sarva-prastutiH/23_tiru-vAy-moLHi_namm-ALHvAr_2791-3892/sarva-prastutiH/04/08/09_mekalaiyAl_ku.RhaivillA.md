@@ -285,4 +285,32 @@ Why is it said “*thuyilvAnpOl*” (pretending to be sleeping)? Is he not reall
 - *kavarAdha* – While emperumAn cares for everyone else but me, what will I do with my body? Her body is meant for him. She also likes her own body because it belongs to him. Just as emperumAn himself remains as said in jithanthE sthOthram “*bhakthAnAm*” (my forms etc are for the sake of my devotees), her body is meant for the lord.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மேகலையால் குறைவில்லா மெலிவுற்ற அகலல்குல், போகமகள் புகழ்த் தந்தை விறல்வாணன் புயம் துணித்து, நாகமிசைத் துயில்வான் போல் உலகெல்லாம் நன்கொடுங்க, யோகணைவான் கவராத உடம்பினால் குறைவிலமே. Verse. He who sheared off the shoulders of the valiant Bāṇa — the father of [Uṣā] the girl of [wedded] enjoyment, of grown fame, whose broad hips, flawless in [their] girdle, had grown wan [in love] — and who, [then,] as though reposing upon the serpent, [drew] all the worlds well into [his] subsiding [rest] and joined the yoga[-slumber] — since he does not desire it, by my body (uḍampu) I have no lack. Commentary. (மேகலையால்) He who sheared off the shoulders of Bāṇa — the thwarter of what [his] devotee desired (svāśrita-samīhita-bhañjaka) — and then, fearless (nirbhaya), driving all the worlds (sarva-loka) so that they move within his [own] will (saṅkalpa), makes upon the serpent-couch (nāga-paryaṅka) the yoga-slumber that is the experience of his own self (svātmānubhava-rūpa-yoga-nidrā). Since he does not desire [it], by my body I have no lack — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மேகலையாற்குறைவில்லா மெலிவுற்றவகலல்குல்
+போகமகள்புகழ்த்தந்தை விறல்வாணன்புயந்துணித்து
+நாகமிசைத்துயில்வான்போல் உலகெல்லாம்நன்கொடுங்க
+யோகணைவான்கவராத உடம்பினாற்குறைவிலமே.
+
+**IAST transliteration**
+
+mēkalaiyāṟkuṟaivillā melivuṟṟavakalalkul
+pōkamakaḷpukaḻttantai viṟalvāṇaṉpuyantuṇittu
+nākamicaittuyilvāṉpōl ulakellāmnaṉkoṭuṅka
+yōkaṇaivāṉkavarāta uṭampiṉāṟkuṟaivilamē.
+
+**Verse translation:** He cut off the arms of powerful Bāṇa, father of the beautiful Uṣā whose slender waist was adorned with a girdle; as he reclines upon the serpent he contemplates how every world may flourish. If he will not delight in it, what value has this body of mine?
+
+**Commentary — introductory note:** The Lord destroyed the forest of Bāṇa's arms, for Bāṇa was hostile to those who sought him. Like the Lord reclining on Ananta, he continuously considers the well-being of all beings. A body he does not desire has no value.
+
+**Commentary — detailed explanation:** Uṣā was soft by nature, possessed of a broad, beautiful hip ornamented with a girdle, and worthy of enjoyment. Her father Bāṇa was famous for prowess and heroic power, exceptionally proud and mighty. The Lord cut down the forest of his arms.
+</details>
 </details>

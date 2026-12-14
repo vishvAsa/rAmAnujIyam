@@ -281,4 +281,22 @@ Where did we observe this?
 - *em vAnavar ERE* – This is the place where the nithyasUris and mukthAthmAs serve him matching their serving nature and he accepts their service matching his lordship over them. AzhwAr says “*em*” to indicate that he (badhdhAthmA – bound soul) is as qualified as they are (nithasUris – ever free soul), yet, he lost and became worthless.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+யானே யென்னை அறியகிலாதே, யானே யென்தனதே யென்றிருந்தேன், யானே நீயென் னுடைமையும் நீயே, வானே யேத்து மெம் வானவரேறே. Verse. Not knowing my own self, I remained thinking “I am my own,” “this is mine.” [But] I too am you; what is mine is also you — O our celestial Bull whom the very heaven praises. Commentary. (யானே) “Though I and what is mine are wholly subordinate to you alone, for all the time that is past I did not know that I am your subordinate, but was undone (naṣṭa) through the conceit of independence (svātantryābhimāna) — thinking ‘I’ and ‘mine’” — thus, dwelling on his own loss, he became utterly sunk (atyantam avasanna), and asks: “Who are they that, of their very nature endowed with unfaltering knowledge (askhalita-jñāna), abide in the Sacred Land and experience the Lord without losing him for even a single moment?”
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I myself did not know myself. I went on thinking, “I, and what is mine, are mine alone.” Yet I am You, and all that I own is Yours, O heavenly Bull of ours, praised by heaven!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** He laments having lost from beginningless time the supremely delightful good of service to the Lord.
+
+**Vyākhyāna:** “I did not know myself”: Although I and all my possessions always existed as subordinate to You (*śeṣa*), through all the past time I did not know that I was Your servant. Instead, my understanding was perverted into “I” and “mine.” The emphatic “I myself” indicates that this ignorance was not caused by the Lord: it arose through my own defect. “Praised by heaven”: The tireless immortals live by eternally serving You, and You accept their service, whereas we have forsaken the same inheritance even though we too possess a rightful share in it. How sorrowful to lose the service which belongs to our very nature!
+</details>
 </details>

@@ -254,4 +254,22 @@ See nampiLLai‘s vyAkyAnam.
 - *enakku enRum ekkAlE* – For me on all days and in all situations, “*vArAy*” – please come.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வாராயுன் திருப்பாதமலர்க்கீழ், பேராதே யான் வந்தடையும்படி தாராதாய், உன்னை யென்னுள் வைப்பிலென்றும் ஆராதாய், எனக்கென்று மெக்காலே. Verse. Come! — so that I may come and reach, without ever stirring away, beneath the flowers of your holy feet; O you who [as yet] have not granted [this]; O you who, though set within me, are never [enough] experienced by me — [come] for me, always, at every time. Commentary. (வாராய்) You who, having shown me your boundless enjoyability (niravadhika-bhogyatā), yet do not grant me to enjoy you — O Benefactor, come! — so that at all times I may come and reach beneath the flowers of your holy feet, never stirring away — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Come! Grant that I may reach and remain beneath the flowers of Your divine feet without ever moving away. You who remain within me and make me constantly long for You without satisfaction—when will You come for me, at every time, forever?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Through the intensity of his attachment he cries, “Come, that I may be accepted as Your servant at every time.”
+
+**Vyākhyāna:** “Beneath Your sacred lotus feet”: You have not yet granted me uninterrupted service beneath Your feet; nevertheless You manifest Yourself continually within me so vividly that I can never forget You. The Lord thus awakens a longing that is never satiated. Because He makes the Āḻvār remember while delaying the externally realized service, the longing bursts forth in the repeated demand, “Come!”
+</details>
 </details>

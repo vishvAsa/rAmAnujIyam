@@ -339,4 +339,22 @@ If he is descending to bestow liberation, should everyone not become liberated?
 - *piRavik kadal nIndhuvArkkup puNaivan* – For those who say “This samsAram (material realm) is a great ocean and we cannot cross it on our own. You who are all powerful, should help us cross over”, he would be the one who takes responsibility for them (puNai – bailing them out and liberating them). puNai is also explained as boat; he would be the one who controls all their aspects \[relieves them from their burdens\]. He would help cross over this samsAram for those who think as said in jithanthE sthOthram “*samsArasAgaram gOramananthaklESabhAjanam \| thvAmEva SaraNam prApya \|\|*” (Those intelligent persons surrender unto you and cross over this cruel ocean of samsAram (material realm) which has unbounded sufferings). puNaivan is also explained as boat, as explained in SrIvishNu dharmam “*vishNupOtham*” (the boat named vishNu); unlike the boat which is seen in this world which resides in a single place, this boat of vishNu is spread from spiritual realm to material realm \[This is explained based on the root meaning for vishNu which means “all pervading”, “omnipresent”\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அணைவதரவணை மேல் பூம்பாவையாகம் புணர்வது, இருவரவர் முதலும் தானே, இணைவனா மெப்பொருட்கும் வீடுமுதலாம், புணைவன் பிறவிக்கடல் நீந்துவார்க்கே. Verse. He reclines upon the serpent-couch; he embraces the bosom of the Lady-lotus (Śrī); he himself is the source of the two (Brahmā and Rudra) and of all; he is joined [as inner Self] to every thing; he is the cause of Release; he is the raft for those who would swim across the sea of birth. Commentary. (அணைவது) Because he reclines upon the serpent-couch (nāgaparyaṅka-śāyin); because he is the consort of Śrī (śriyaḥ-pati); because he is the sustaining agent (nirvāhaka) of Brahmā, Rudra, and the rest; because, having descended (avatīrṇa) as one of the same kind as all souls (sarvātma-sajātīyatayā), he is the protector of the whole world (sarva-jagad-rakṣaka); and because, removing the obstacles of those who seek liberation (mumukṣu), he is the bestower of liberation (mokṣa-prada) — Nārāyaṇa alone is the Lord of all (sarveśvara) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He rests upon the serpent couch and embraces the lovely Lady's body; He is Himself the source of those two renowned lords. He joins Himself to all things and is the liberator who serves as a raft for those crossing the sea of birth.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The first verse summarizes the matter taught throughout this decade.
+
+**Vyākhyāna:** “Reclining upon the serpent couch”: The aim of liberation is to behold Periya Pirāṭṭiyār and the Lord together seated upon the divine serpent Ananta. *Ākam* means body. “Those two” are the well-known Brahmā and Rudra, whose ultimate source He is. “Joined to all things”: He graciously descends as one of the same class as the whole range of living beings—gods, humans and others—and thereby grants liberation. “Raft”: He takes upon Himself the entire burden of those who have sought Him and wish to cross the otherwise impassable ocean of *saṃsāra*.
+</details>
 </details>

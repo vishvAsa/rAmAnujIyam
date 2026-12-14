@@ -391,6 +391,134 @@ periya perumAL, who has unmatched tenderness and is like a bluish gemstone, is f
 *aham annAdhO’hamannAdhO’ham annAdha*: II” (I am an enjoyable entity (for emperumAn), like food. I am the enjoyer of food (enjoying the happiness of emperumAn)). AzhwAr is wondering as to when he will attain the happiness of having dharSan of perumAL in SrI rangam, just like the mukthAthmA enjoys after attaining mOksham.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+இருளிரியச் சுடர்மணிகள் இமைக்கும் நெற்றி  
+இனத்துத்தி யணிபணம் ஆயிரங்களார்ந்த  
+அரவரசப் பெருஞ்சோதி அனந்தனென்னும் அணிவிளங்கும் உயர் வெள்ளையணையை மேவித்  
+திருவரங்கப் பெருநகருள் தெண்ணீர்ப் பொன்னி  
+திரைக்கையாலடி வருடப்பள்ளி கொள்ளும்  
+கருமணியைக் கோமளத்தைக் கண்டுகொண்டு என் கண்ணினைகளென்று கொலோ களிக்கும் நாளே.
+
+**IAST Transliteration**
+
+iruḷiriyac cuṭarmaṇikaḷ imaikkum neṟṟi  
+iṉattutti yaṇipaṇam āyiraṅkaḷārnta  
+aravaracap peruñcōti aṉantaṉeṉṉum aṇiviḷaṅkum uyar veḷḷaiyaṇaiyai mēvit  
+tiruvaraṅkap perunakaruḷ teṇṇīrp poṉṉi  
+tiraikkaiyālaṭi varuṭappaḷḷi koḷḷum  
+karumaṇiyaik kōmaḷattaik kaṇṭukoṇṭu eṉ kaṇṇiṉaikaḷeṉṟu kolō kaḷikkum nāḷē.
+
+**English Translation of the Pāsuram**
+
+When indeed will the day come when my pair of eyes will rejoice after beholding the tender Lord, a dark sapphire, who reclines in the great city of sacred Araṅgam while the clear-watered Ponni, with her wave-hands, gently massages his feet — he who has taken as his lofty white couch the radiant serpent-king Ananta, splendid with ornaments, possessed of a thousand shining foreheads crowned with luminous jewels, a thousand distinguished hood-marks, and a thousand beautiful expanded hoods, whose radiance drives darkness away?
+
+**English Translation of the Commentary**
+
+The word-by-word sense is: “clear water” means water of limpid purity; “Ponni” is the Kāverī river; her waves are imagined as her hands, with which she strokes the Lord’s sacred feet. “Sacred Araṅgam, the great city” means the great city of Śrīraṅgam, specifically the Raṅga-vimāna. “So that darkness flees” describes the brilliance of the gems; “foreheads” are the serpent’s heads, on which radiant jewels shine. The “distinguished hood-marks” are the special markings on those hoods, and the “beautiful hoods” are the expanded serpent-hoods. Each is spoken of in the thousand. The serpent-king, of immense radiance, is Ananta; his lofty, white, ornamented body serves as the couch. On that couch the Lord of Śrīraṅgam reclines. He is a dark gem and tenderness itself. Having his darśana, the Āḻvār asks: when will both my eyes be plunged into bliss?
+
+“Gems”: authoritative texts commonly speak of precious stones on the heads of excellent serpents. *Tutti* means the design or mark on a serpent’s hood. *Iṉam* can mean excellence — the marking is excellent, being reminiscent of the Lord’s sacred foot. This use of *iṉam* in the sense “excellent” may be seen in expressions such as *iṉavaḷai* and *iṉavēl*. If *iṉam* is taken as “species,” the sense is “the hood-mark proper to its own species.” If it means “group,” then the marks form a group because they are arranged in rows upon the hoods. If it means “kind,” the sense may be “marks of many kinds”: on expanded hoods those near the edges appear large while those toward the middle appear smaller, so the markings are seen in both large and small forms. Another possibility is that *iṉam* refers to a form with two borders on either side, like the Śrīvaiṣṇava *tirumaṇ-kāppu* drawn on a wall.
+
+“A thousands”: if there are only one thousand hoods, why use a plural form? The plural suffix *-kaḷ* may be separated and construed with *paṇam* (“hood”), yielding “a thousand hoods.” In the word-gloss above, however, “thousands” was taken because the foreheads, the hood-marks, and the hoods are each a thousand in number. Accordingly, *tuttiyaṇi* should not here be understood simply as “beautiful through the hood-marks.” In the later phrase *aṇi viḷaṅkum*, since “beauty” has already been indicated earlier, *aṇi* is best taken as “ornament.”
+
+“Ananta”: the traditional explanation is:
+
+**Cited Sanskrit**
+
+नान्तं गुणानां गच्छन्ति तेनानन्तोऽयमुच्यते।
+
+**IAST**
+
+nāntaṃ guṇānāṃ gacchanti tenānanto ’yam ucyate.
+
+**Translation**
+
+“They do not reach the end of his qualities; therefore he is called Ananta.”
+
+The adjectives “lofty” and “white” indicate the proper characteristics of the divine couch.
+
+“Clear-watered”: elsewhere, in *Tirumālai*, it is said:
+
+**Cited Tamil**
+
+தெளிவிலாக் கலங்கல் நீர் சூழ் திருவரங்கத்துள்
+
+**IAST**
+
+teḷivilāk kalaṅkal nīr cūḻ tiruvaraṅkattuḷ.
+
+**Translation**
+
+“Within sacred Araṅgam surrounded by turbid, unsettled waters.”
+
+If the Kāverī is visibly turbid, why call her “clear-watered” here? The Kāverī has seasons when she runs muddy and seasons when she swells in clarity. When she wishes to grasp the Lord’s feet with her wave-hands, she chooses to be clear so that no dirt may adhere to his feet. Alternatively, just as all rivers are said to have become clear when Kṛṣṇa was born —
+
+**Cited Sanskrit**
+
+प्रसादं निम्नगा याता जायमाने जनार्दने।
+
+**IAST**
+
+prasādaṃ nimnagā yātā jāyamāne janārdane.
+
+**Translation**
+
+“When Janārdana was born, the rivers attained limpid clarity.”
+
+— so too, the very moment the Lord of Śrīraṅgam manifested, Ponni became clear and grasped his feet; thus he could comfortably enter his divine repose. Or one may imagine Kāverī thinking: “Raṅgan is the husband of the Lady born from the ocean. If he treats me as her mother and does not allow me to massage his feet, what shall I do?” In her anxiety she is disturbed, but the moment he accepts her service she becomes clear with joy.
+
+Another explanation compares her with an officiant performing worship. Just as one who undertakes *ārādhana* performs *bhūta-śuddhi* and imagines oneself transformed into a form fit to worship the Lord, Ponni imagines herself as clear water and her waves as hands fit for service. Yet another explanation takes “clear water” as an allusion to the unmaterial, stainless river called Virajā and calls Ponni “like that river.” On this reading, the Āḻvār regards Śrīraṅgam itself as Vaikuṇṭha and regards one who goes there to see the Supreme as already liberated, in accord with the Kauṣītaki teaching and the statement:
+
+**Cited Sanskrit**
+
+परात् परं पुरिशयं पुरुषमीक्षते।
+
+**IAST**
+
+parāt paraṃ puriśayaṃ puruṣam īkṣate.
+
+**Translation**
+
+“He beholds the Person, higher than the high, who dwells in the divine city.”
+
+“Tender”: if the Lord’s very person is so delicate, what can be said of the delicacy of his feet? Tradition says they are so tender that even the touch of the flower-like hand of the Lady seated upon the lotus would make them redden and suffer.
+
+**Cited Tamil**
+
+மலர்மகள் கைவருட மலர்போதிற் சிவந்தன.
+
+**IAST**
+
+malarmakaḷ kai varuṭa malarpōtiṟ civantaṉa.
+
+**Translation**
+
+“They reddened like a flower when the Lotus-Lady’s hand stroked them.”
+
+Since “dark gem” has already explicitly denoted the Lord, another possible construction is that “the tender one” refers to Pirāṭṭi, the Divine Lady.
+
+“When indeed?” shows how difficult it had become for the Āḻvār actually to reach Śrīraṅgam. A traditional verse says:
+
+**Cited Sanskrit**
+
+घुष्यते यत्र नगरे रङ्गयात्रा दिने दिने ।  
+तमहं शिरसा वन्दे राजानं कुलशेखरम् ॥
+
+**IAST**
+
+ghuṣyate yatra nagare raṅgayātrā dine dine |  
+tam ahaṃ śirasā vande rājānaṃ kulaśekharam ||
+
+**Translation**
+
+“I bow with my head to King Kulacēkara, in whose city the proclamation ‘Pilgrimage to Raṅga!’ resounds day after day.”
+
+There is also the reading *yasya nagare*, “in whose city.” If *yatra* is read, the locative may be causal: “the Āḻvār on whose account the whole city resounded with the proclamation of pilgrimage to Raṅga.” It was not merely the burdens of kingship that prevented him. By the time he had completed the daily worship of Bhagavān and the Bhāgavatas, the day itself was spent; before preparations for departure could be completed, another day would end. Thus, unable to go and enjoy the Lord of Śrīraṅgam peacefully in the company of his servants, he laments in the manner expressed throughout this Tirumoḻi. (1)
+</details>
 </details>
 ## ०२ वायोरीरैन्नूऱु तुदङ्गळार्न्द
 
@@ -632,6 +760,58 @@ emperumAn is lying on the white mattress of AdhiSEshan, like a garland strung wi
 Next, we will take up the third pAsuram in this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The preceding verse asked to see the Lord from a distance. Having asked for that, he now desires to stand close by and praise him with a garland of words.
+
+**Tamil Mūlam**
+
+வாயோரீரைஞ்ஞாறு துதங்களார்ந்த  
+வளையுடம்பினழல் நாக முமிழ்ந்த செந்தீ  
+வீயாதமலர்ச் சென்னி விதானமே போல்  
+மேன்மேலும் மிகவெங்கும் பரந்ததன்கீழ்  
+காயாம்பூமலர்ப் பிறங்க லன்ன மாலைக்  
+கடியரங்கத் தரவணையிற் பள்ளி கொள்ளும்  
+மாயோனை மணத்தூணே பற்றி நின்று, என்  
+வாயார என்று கொலோ வாழ்த்துநாளே.
+
+**IAST Transliteration**
+
+vāyōrīraiññāṟu tutaṅkaḷārnta  
+vaḷaiyuṭampiṉaḻal nāka mumiḻnta centī  
+vīyātamalarc ceṉṉi vitāṉamē pōl  
+mēṉmēlum mikaveṅkum parantataṉkīḻ  
+kāyāmpūmalarp piṟaṅka laṉṉa mālaik  
+kaṭiyaraṅkat taravaṇaiyiṟ paḷḷi koḷḷum  
+māyōṉai maṇattūṇē paṟṟi niṉṟu, eṉ  
+vāyāra eṉṟu kolō vāḻttunāḷē.
+
+**English Translation of the Pāsuram**
+
+When indeed will the day come when, grasping the fragrant pillars, I shall stand and praise to the full satisfaction of my mouth the wondrous, enamoring Lord who reclines upon the serpent-couch in excellent Araṅgam — beneath the canopy-like expanse of the fierce serpent whose curved body spreads wider and wider everywhere, whose thousand mouths are filled with praises, and whose heads bear unfading flowers unharmed by the red fire he emits — the Lord who is like a great garland of dark kāyā blossoms?
+
+**English Translation of the Commentary**
+
+The gloss is: in the excellent Raṅga-vimāna, the serpent has “one-two-five-hundred mouths,” that is, one thousand mouths, filled with praises. His curved body is suited to becoming a canopy. The red fire he emits does not destroy the flowers adorning his heads. The angry serpent spreads everywhere above the couch like an overhead pavilion. Beneath it, upon that serpent-bed, reclines the Lord, dark and captivating like a massed garland of kāyā blossoms. The Āḻvār longs to grasp the two *āmoda-stambhas*, stand steadily without falling, and praise the wondrous Lord until his mouth is fully satisfied.
+
+“Two five-hundreds”: there is phonetic interchange between *ñ* and *n*; two groups of five hundred equal one thousand. The word *tutam* may also be connected with Sanskrit *dhuta*, “movement.” On that explanation, the thousand mouths or heads move so as to fan and delight Tirumāl as he reclines. If, however, *stutam* (“praise”) has become *tutam* by phonetic change, the statement refers to Ādiśeṣa praising the Lord. One need not object that praise seems out of place in a passage describing a canopy. Ādiśeṣa is celebrated as the unique abode of the qualities of knowledge and strength, as in the phrase *prakṛṣṭa-vijñāna-balaika-dhāmani* — “in him who is the unique abode of supreme knowledge and strength.” Mentioning this greatness of his is therefore appropriate.
+
+On the latter interpretation, “a thousand mouths” becomes especially meaningful. Rather than merely saying that red fire issues from so many mouths, the verse says that all those mouths praise the Lord. This reveals both Ādiśeṣa’s greatness and the Lord’s immeasurable glory, which cannot be exhausted even by a thousand mouths. It also intensifies the final question: if even those thousand mouths cannot finish praising him, what can it mean for *my* one mouth to praise him “to the full”?
+
+“Curved body”: some explain *vaḷai* as “white.” Even with the variant reading “in the body,” the sense remains “possessing such a body.”
+
+“Head with unfading flowers”: Periyavāccāṉ Piḷḷai felt this phrase did not combine naturally in its immediate position. He separated it and construed “the red fire he emitted, like a canopy,” taking the phrase about unfading flowers as an adjective of Raṅgan: “the Lord whose sacred crown never loses its flowers.” Later commentators abandoned that explanation as insufficiently natural. This itself teaches that, where an older explanation does not fit the inherent sense of the pāsuram, one should seek the genuine meaning of the verse rather than cling mechanically to precedent.
+
+Another interpretation says that the red fire emitted by the serpent spreads over his heads like a canopy made of unfading flowers. But then the syntactic difficulty regarding “head” remains: whose head is meant, and for whom is the fire a canopy? Surely the overhead canopy should be described in relation to the reclining Lord, and the serpent himself ought to be the canopy. Hence the word-gloss above adopts a different construction: “the serpent whose heads are adorned with flowers not destroyed even by his own red fire.” Then there is no difficulty in asking whether it is appropriate for him to breathe fire beside Raṅgan’s couch. If that fire does not injure even the flowers on his own heads, could it possibly be harmful to the Lord? Like the fire that blazed on the tail of Hanumān, the “small sacred feet” (*ciṟiya tiruvaṭi*), it is hot to enemies but cool toward the beloved. The same idea can be drawn from the interpretation “the flower that is red fire,” since calling it a flower already suggests its benign nature.
+
+“Under that which spreads very widely everywhere” may also be parsed as “spreading everywhere, exceedingly; beneath it.” Or *parantataṉ* may mean “of the thing that has spread,” with “beneath” qualifying it. Some take the thing spread out to be the red fire; the word-gloss here takes it to be the serpent himself.
+
+“Like that garland”: *mālai* is the accusative form of *Māl*, Tirumāl, not necessarily the noun “garland,” though the comparison with a mass of kāyā flowers is present. *Kaṭi* can mean excellence, beauty, or fragrance; older commentators also take it as “fortification.”
+
+The “fragrant pillars”: near the reclining Lord of Śrīraṅgam there are two pillars where worshippers stand for darśana. They are conveniently placed so that those overwhelmed by the sight and liable to faint and fall may hold onto them. They are called *āmoda-stambhas*. *Āmoda* means fragrance, but like Tamil *maṇam*, it can signify both fragrance and joy. (2)
+</details>
 </details>
 ## ०३ ऎम्माण्बिनयन् नान्गु
 
@@ -872,6 +1052,48 @@ Golden-hued emperumAn is reclining on the mattress of thiruvananthAzhwAn, with h
 We will next take up the fourth pAsuram in this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having desired to see and to praise him, the Āḻvār now desires also to worship him with flowers.
+
+**Tamil Mūlam**
+
+எம்மாண்பினயன் நான்கு காவினாலும்  
+எடுத்தேத்தி ஈரிரண்டு முகமுங் கொண்டு  
+எம்மாடும் எழிற்கண்கள் எட்டினோடும் தொழுதேத்தி யினிதிறைஞ்ச நின்ற, செம்பொன்  
+அம்மான்றன் மலர்க்கமலக் கொப்பூழ் தோன்ற  
+அணியரங்கத் தரவணையிற் பள்ளிகொள்ளும்  
+அம்மான்றன் அடியிணைக் கீழலர்களிட்டங்கு அடியவரோ டென்றுகொலோ அணுகு நாளே.
+
+**IAST Transliteration**
+
+emmāṇpiṉayaṉ nāṉku kāviṉālum  
+eṭuttētti īriraṇṭu mukamuṅ koṇṭu  
+emmāṭum eḻiṟkaṇkaḷ eṭṭiṉōṭum toḻutētti yiṉitiṟaiñca niṉṟa, cempoṉ  
+ammāṉṟaṉ malarkkamalak koppūḻ tōṉṟa  
+aṇiyaraṅkat taravaṇaiyiṟ paḷḷikoḷḷum  
+ammāṉṟaṉ aṭiyiṇaik kīḻalarkaḷiṭṭaṅku aṭiyavarō ṭeṉṟukolō aṇuku nāḷē.
+
+**English Translation of the Pāsuram**
+
+When indeed will the day come when I shall approach, together with the servants there, and place flowers beneath the twin feet of the Lord who reclines upon the serpent-couch in beautiful Araṅgam, his sacred navel clearly manifest with its magnificent golden lotus — that lotus upon which Brahmā of immeasurable glory stands, praising aloud with his four tongues, possessing his four faces, worshipping and praising with his eight beautiful eyes shining in every direction, and bowing sweetly without cease?
+
+**English Translation of the Commentary**
+
+“Brahmā of what greatness!” — whether one reads *emmāṇpiṉ* or the variant *māṇpil*, the sense is substantially the same. Great indeed is the dignity of one who accumulated enough merit to be directly commanded by the Lord, “Create the world.” Beyond this, there is no measure to the splendor gained from Sarasvatī herself residing upon all four of his tongues. It is because of this that he is able to praise properly. *Eṭuttu* can mean selecting the loftiest Vedic mantras after discrimination, as well as uttering them in a raised voice.
+
+One might object: once “with four tongues” has been said, is it not already evident that he praises with four faces? Why then say again “possessing two times two faces”? Some jokingly say that, overcome by jealousy because we ourselves do not possess the fortune of four-faced Brahmā, the Āḻvār’s mind became confused and he said the same thing twice. But “possessing the faces” is not actually to be joined with the earlier verb “praising”; it does not mean simply “praising with the faces.” Rather, it gives the reason for “his beautiful eyes shine in every direction.” Brahmā sits at the center upon the navel-lotus and simultaneously sees, with his eyes, the Lord’s sacred body in all four directions and worshipfully praises it. Brahmā is not commonly called “the eight-eyed one,” and if all eight eyes were located on a single face he could not see all sides at once. Therefore the verse says “possessing four faces” to explain that, because he is four-faced, his eyes shine toward every side; seated on the lotus, he beholds the corresponding limbs of the Lord with the eyes belonging to each face at one and the same time and praises them. The same causal force may also be understood with the earlier “with four tongues.”
+
+It is therefore unnecessary to force a segmented syntax such as “praising with the faces” and then “bowing sweetly with the eight eyes.” If “with the eight eyes” can be joined with “bowing,” it can equally be joined with “worshipping.” To “worship and praise with the eyes” is to behold each limb and praise what has been seen; to praise with the tongue is to utter every excellent word that speech can express. *Toḻutu* indicates the reverence present in the act of praise, and “bow sweetly” further suggests full prostrations such as *sāṣṭāṅga-praṇāma*.
+
+Both “fine gold” and *ammān* qualify the lotus, while *taṉ* alone refers back to Raṅgan. Thus the second *ammān* is not needless repetition. Periyavāccāṉ Piḷḷai beautifully explains the phrase as the Lord’s navel “manifesting with the lotus that is desirable and whose greatness appears in its being the cause of the entire class of effects that has arisen.” The navel-lotus is the seat upon which four-faced Brahmā stands, worships, praises, and bows. How can there be any doubt that it is exceedingly great? That very lotus is the causal locus from which the worlds arise. Calling the lotus *ammān* is intended to make precisely this greatness evident.
+
+The expression *ammāṉṟaṉ malar* may alternatively be split as *am māṉṟal malar*. *Māṉṟal/māṉal* can mean bewilderment or infatuation: the lotus is the object of the Lord’s loving infatuation, because it supports his son, four-faced Brahmā. *Māṉal* may also mean greatness. To construe the phrase as “the flower-lotus of the Lord whose form is like beautiful gold” produces a less elegant sentence, especially because *ammāṉṟaṉ aṭiyiṇai* occurs again immediately afterward.
+
+“His navel appears”: this is one of the distinctive differences between the form of the Lord at Śrīraṅgam and many other manifestations. Elsewhere one does not see such a beautiful sacred navel, generously supporting Brahmā upon a long-stemmed lotus that it has produced. “The servants there” may specifically denote those engaged in intimate inner service (*antaraṅga-kaiṅkarya*). (3)
+</details>
 </details>
 ## ०४ माविऩै वाय् पिळन्दु उगन्द मालै वेलै
 
@@ -1054,6 +1276,64 @@ SrI ranganAthan, the lord, is reclining atop thiruvananthAzhwAn, inside the temp
 
 We will take up the 5th pAsuram in this decad, in the next article.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Previously he longed to see with his eyes the dark gem made radiant by the shining jewels that drive away darkness, to praise fully with his mouth the Lord whom Ādiśeṣa praises with a thousand mouths, and to approach the beautiful Lord of the lotus-navel by offering flowers. Now he asks: when will I use my own hands to scatter flowers and perform añjali before the one who tore open the horse-demon’s mouth and lifted the mighty mountain? And when will I praise with my mouth the one whom the great celebrate in many languages?
+
+**Tamil Mūlam**
+
+மாவினை வாய் பிளந்து உகந்த மாலை  
+வேலை வண்ணனை யென் கண்ணனை, வன் குன்றமேந்தி  
+ஆவினை யன்றுய்யக் கொண்ட ஆயரேற்றை  
+அமரர்கள் தந்தலைவனை அந்தமிழினின்பப்  
+பாவினை, அவ்வடமொழியைப் பற்றற்றார்கள்  
+பயிலரங்கத் தரவணையிற் பள்ளி கொள்ளும்  
+கோவினை, நாவுற வழுத்தி என்தன் கைகள்  
+கொய்மலர் தூய் என்று கொலோ கூப்பும் நாளே
+
+**IAST Transliteration**
+
+māviṉai vāy piḷantu ukanta mālai  
+vēlai vaṇṇaṉai yeṉ kaṇṇaṉai, vaṉ kuṉṟamēnti  
+āviṉai yaṉṟuyyak koṇṭa āyarēṟṟai  
+amararkaḷ tantalaivaṉai antamiḻiṉiṉpap  
+pāviṉai, avvaṭamoḻiyaip paṟṟaṟṟārkaḷ  
+payilaraṅkat taravaṇaiyiṟ paḷḷi koḷḷum  
+kōviṉai, nāvuṟa vaḻutti eṉtaṉ kaikaḷ  
+koymalar tūy eṉṟu kolō kūppum nāḷē.
+
+**English Translation of the Pāsuram**
+
+When indeed will the day come when my hands will scatter freshly gathered flowers and fold in añjali while my tongue clings to him in praise — the Lord reclining upon the serpent-couch at Araṅgam, where the detached dwell and study; the loving Māl who rejoiced after tearing open the mouth of the horse-demon; the ocean-hued one, my Kṛṣṇa and my sustainer; the bull among cowherds who once lifted the mighty mountain and took the cattle under his protection so that they might live; the leader of the immortals; the delight of the beautiful Tamil songs and of that exalted northern language, Sanskrit; the sovereign of all?
+
+**English Translation of the Commentary**
+
+The previous verse described the Lord of Śrīraṅgam as the Supreme who created Brahmā. Here the Āḻvār declares that this very Lord is the one who descended as Kṛṣṇa. *Mā* is the demon Keśin who came in horse-form; the Lord split open his mouth and rejoiced. He is *Māl*, full of love and overpowering affection, ocean-hued, “my Kaṇṇaṉ,” both Kṛṣṇa and the one who governs and sustains me. When Indra angrily sent the deluge, he held aloft the mighty mountain and accepted responsibility for the cows so that they might survive; thus he is the bull among the cowherds. He is the leader of the *amaras*, here especially the Nityasūris.
+
+Some construe both “the song” and “the northern language” as direct accusative epithets of Kṛṣṇa, parallel to other accusatives before and after them. Since poems and Sanskrit are insentient attributes and ontologically distinct from Īśvara, however, the Lord cannot literally be identical with them in the ordinary sense. On that interpretation one must say that he is “as enjoyable as beautiful Tamil poetry and as enjoyable as Sanskrit.” Alternatively, because he is their meaning and their inner ruler (*antaryāmin*), he can be spoken of as those very things, just as one speaks of *śabda-brahman*. If that interpretation is adopted, *payil* must mean “dwells perpetually.”
+
+In the word-gloss above, however, the ordinary meaning “word/composition” was retained for “song” and “northern language,” because the syntax then works naturally. Just as *māviṉai* (“the horse-demon”) and *āviṉai* (“the cow”) are not direct epithets of the Lord, *pāviṉai* and the following terms need not be either. The intended idea is: “In the place where detached great ones lovingly cultivate both languages, I too desire to praise him until my mouth is filled with him.”
+
+By “delightful Tamil song” he may have in mind the inspired compositions beginning with the first Āḻvārs and extending through Madhurakavi. Other Tamil works may also be included. “That northern language”: the demonstrative “that” can imply all the recognized excellences of Sanskrit — that it shines in the higher worlds as well as throughout the earth, that it is regarded as the primordial language from which others derive, that it is constituted in the forms of Veda and Vedāṅga, and its many other forms of superiority.
+
+Because the verse specifies “those free from attachment,” “that northern language” should be understood after excluding forms of literary speech that renunciants are commanded to avoid, as in the injunction:
+
+**Cited Sanskrit**
+
+काव्यालापांश्च वर्जयेत्।
+
+**IAST**
+
+kāvyālāpāṃś ca varjayet.
+
+**Translation**
+
+“One should also avoid frivolous/literary poetic conversation.”
+
+Those who explain the phrase as “the Lord who is enjoyable like Sanskrit” accordingly restrict the comparison to sacred Sanskrit works such as the Rāmāyaṇa. Finally, “praise” expresses the Āḻvār’s wish that his own praise should be such that even detached persons who cultivate many languages would lovingly accept it. (4)
 </details>
 </details>
 ## ०५ इणैयिल्लाविन्निशैयाऴ् कॆऴुमि
@@ -1264,6 +1544,58 @@ SrI ranganAthan is worshipped and praised by celestial entities such as thumburu
 
 **en malarchchenni enRu kolO vaNangu nALE** – AzhwAr is longing to know as to when his head, which is decorated with flowers, will bow down to the divine feet of such emperumAn.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having asked for the opportunity to perform añjali with his hands, he now longs to bow with his head.
+
+**Tamil Mūlam**
+
+இணையில்லா இன்னிசையாழ் கெழுமி இன்பத்  
+தும்புருவும் நாரதனுமிறைஞ்சி யேத்தத்  
+துணையில்லாத் தொன்மறை நூல் தோத்திரத்தால்  
+தொன்மலர்க்கண் அயன் வணங்கி யோவாதேத்த  
+மணிமாட மாளிகைகள் மல்கு செல்வ  
+மதிளரங்கத் தரவணையிற் பள்ளி கொள்ளும்  
+மணிவண்ணனம்மானைக் கண்டுகொண்டு என் மலர்ச்சென்னி என்று கொலோ வணங்கு நாளே.
+
+**IAST Transliteration**
+
+iṇaiyillā iṉṉicaiyāḻ keḻumi iṉpat  
+tumpuruvum nārataṉumiṟaiñci yēttat  
+tuṇaiyillāt toṉmaṟai nūl tōttirattāl  
+toṉmalarkkaṇ ayaṉ vaṇaṅki yōvātētta  
+maṇimāṭa māḷikaikaḷ malku celva  
+matiḷaraṅkat taravaṇaiyiṟ paḷḷi koḷḷum  
+maṇivaṇṇaṉammāṉaik kaṇṭukoṇṭu eṉ malarcceṉṉi eṉṟu kolō vaṇaṅku nāḷē.
+
+**English Translation of the Pāsuram**
+
+When indeed will the day come when, beholding and fixing in my heart the Lord of sapphire hue who reclines upon the serpent-couch in wealthy, walled Araṅgam, abounding in gemmed towers and mansions, my flower-adorned head will bow before him — while Tumburu and Nārada, delighting in incomparable sweet music, play the vīṇā and bow in praise, and Brahmā, seated upon the primeval lotus, bows and praises him without cease with hymns from the peerless, beginningless Veda?
+
+**English Translation of the Commentary**
+
+The word-gloss is: the incomparable, sweet-toned *yāḻ* or vīṇā is mastered and played by the divine sages Tumburu and Nārada, who become immersed in bliss through its music; they bow and offer praises mingled with melody. Brahmā, seated upon the beginningless navel-lotus, bows at the Lord’s feet and ceaselessly praises him with hymns drawn from the incomparable and beginningless scripture, the Veda. In Śrīraṅgam, rich with beautiful upper stories, mansions, abundant prosperity, and the seven enclosing walls, the Lord of blue-gem complexion reclines upon the serpent-bed. The Āḻvār longs to see him with his eyes, establish that sight firmly in his mind, and then bow with his own flower-adorned head.
+
+*Keḻumi* can mean “to be established,” “to be filled,” or “to learn/master.” Here “to master” is appropriate. “To be established” may also be taken in the sense “to be in harmony with”: to be in harmony with the vīṇā is to sing along with it in a sweet, gentle voice appropriate to its tone. “To fill” is not the direct sense intended here.
+
+“Flower-adorned head” may mean the head ornamented with flowers as a royal mark. Alternatively, when one goes to worship the Lord’s feet, one ought to approach after adorning oneself suitably for his presence. The Āḻvār therefore longs to go with his head decorated with flowers and bow. Compare the sacred description:
+
+**Cited Sanskrit (as represented in the transcript)**
+
+ப்ரணத ஸுரகிரீடப்பாந்த மந்தார மாலா விகளித மகரந்த ஸ்நிக்தபாதாரவிந்த:
+
+**IAST**
+
+praṇata-sura-kirīṭa-prānta-mandāra-mālā-vigalita-makaranda-snigdha-pādāravindaḥ.
+
+**Translation**
+
+“His lotus feet are made moist and glossy by the honey dripping from the mandāra garlands at the edges of the crowns of the gods who bow before him.”
+
+Thus the Āḻvār asks: when will I too bow with my head, just as the sages who praise him to the accompaniment of sweet vīṇā music bow before him, and just as Brahmā, who praises without ceasing, bows? (5)
 </details>
 </details>
 ## ०६ अळिमलर् मेलयनरनिन्दिरनोडु
@@ -1494,6 +1826,62 @@ emperumAn is reclining on top of AdhiSEshan in SrI rangam, which is surrounded b
 **en uLLam miga enRu kolO urugu nALE** – when will my mind melt (after seeing such emperumAn)?
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having spoken of seeing the Lord, holding him within the heart, and bowing, he now asks when the Lord will remain vividly present within so that the heart itself melts.
+
+**Tamil Mūlam**
+
+அளிமலர்மேல் அயன் அரன் இந்திரனோடு ஏனை  
+இமரர்கள் தம் குழுவும் அரம்பையரும் மற்றும்  
+தெளிமதிசேர் முனிவர்கள் தம் குழுவுமுந்தித்  
+திசைதிசையின் மலர் தூவிச்சென்று சேரும் களிமலர் சேர்பொழிலரங்கத் துரகமேறிக்  
+கண்வளரும் கடல் வண்ணர் கமலக்கண்ணும்  
+ஒளிமதிசேர் திருமுகமும் கண்டுகொண்டு என் உள்ளமிகவென்றுகொலோ உருகு நாளே.
+
+**IAST Transliteration**
+
+aḷimalarmēl ayaṉ araṉ intiraṉōṭu ēṉai  
+imararkaḷ tam kuḻuvum arampaiyarum maṟṟum  
+teḷimaticēr muṉivarkaḷ tam kuḻuvumuntit  
+ticaiticaiyiṉ malar tūvicceṉṟu cērum kaḷimalar cērpoḻilaraṅkat turakamēṟik  
+kaṇvaḷarum kaṭal vaṇṇar kamalakkaṇṇum  
+oḷimaticēr tirumukamum kaṇṭukoṇṭu eṉ uḷḷamikaveṉṟukolō uruku nāḷē.
+
+**English Translation of the Pāsuram**
+
+When indeed will the day come when my heart melts more and more after beholding and retaining within it the lotus-eyes and the radiant, full-moon-like sacred face of the ocean-hued Lord, who reclines upon the serpent in Araṅgam with its groves full of honey-laden flowers — Araṅgam to which Brahmā upon his bee-thronged lotus, Śiva, Indra, the hosts of the other gods, the celestial women, and the assemblies of sages endowed with lucid wisdom all press forward, jostling one another, scattering lovely flowers from every direction as they come?
+
+**English Translation of the Commentary**
+
+“Bee-filled flower” is the navel-lotus on which Brahmā sits. Brahmā, Śiva, and Indra are to be directly joined with the comitative particle “with” in “with Indra,” while the following nouns — “the host of other immortals,” “the celestial women,” and “the assemblies of sages” — are coordinated by their respective conjunctive particles. This is also the construction recognized by the earlier commentators. “Flowers from direction after direction” may alternatively be divided as “flowers, in every direction.”
+
+The gods, apsarases, and sages such as Sanaka possess clear knowledge. So eager are they to reach Śrīraṅgam that they press and jostle one another, scattering sweet flowers from every side. The groves of Araṅgam are themselves filled with blossoms rich in honey. There the ocean-colored Lord mounts the serpent-couch and reclines. The Āḻvār longs to see separately his red-lotus eyes and his sacred facial disk, comparable to the bright full moon, retain them within, and have his heart melt increasingly.
+
+“His lotus-eyes”: in the preceding verses the Āḻvār wanted to see the Lord’s sacred body as a whole. Here longing intensifies and he wishes to behold the individual limbs separately. Śrī Vedānta Deśika, with this pāsuram in mind, composed:
+
+**Cited Sanskrit (Tamil-script source form)**
+
+ஸாபிப்ராயஸ்மிதவிகஸிதம் சாருபிம்பாதரோஷ்டம்  
+து:க்காபாயப்ரணயிநி ஜநே தூரதத்தாபிமுக்யம்  
+காந்தம் வக்த்ரம் கநகதிலகாலங்க்ருதம் ரங்கபர்த்து:  
+ஸ்வாந்தே காடம் மம விலகதி ஸ்வாகதோதாரநேத்ரம்.
+
+**IAST**
+
+sābhiprāya-smita-vikasitaṃ cāru-bimbādhar-oṣṭhaṃ  
+duḥkhāpāya-praṇayini jane dūra-dattābhimukhyam |  
+kāntaṃ vaktraṃ kanaka-tilakālaṅkṛtaṃ raṅga-bhartuḥ  
+svānte gāḍhaṃ mama vilagati svāgatodāra-netram ||
+
+**Translation**
+
+“The charming face of the Lord of Raṅga, blossoming with a meaningful smile, with lovely lips red like bimba fruit, turning even from afar toward the beloved person whose sorrow he desires to remove, adorned with a golden tilaka, and possessing generous eyes that bid one welcome — that face shines and clings deeply within my heart.”
+
+“Joined to a radiant moon”: *oḷi mati* means the full moon. Alternatively, “radiant” may be joined directly with “sacred face,” indicating the light produced by the gentle smile, the coral-red lips, and the tilaka. Because “moon” conveys coolness, and because *mati* can also suggest a planet whose gaze is cast upon someone, Deśika’s second line speaks of the Lord graciously turning toward the devotee in order to remove sorrow. The pāsuram’s “my heart melts exceedingly” is reflected in Deśika’s *gāḍhaṃ ... vilagati*, while “lotus-eye” is echoed in *svāgatodāra-netram*, “eyes generous in welcome.” (6)
+</details>
 </details>
 ## ०७ मऱन्दिहऴुम् मनमॊऴित्तु
 
@@ -1692,6 +2080,68 @@ emperumAn is lying atop AdhiSEshan, inside the beautiful SrI rangam which is sur
 
 We will take up the 8th pAsuram of this padhigam, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār has desired the melting of the inner being. Now, as in the descriptions of a devotee whose heart dissolves, whose body trembles and whose eyes pour tears, he longs to stand motionless while tears overflow.
+
+**Cited Tamil**
+
+உள்ளம் சோர வுகந்தெதிர்விம்மி உரோம கூபங்களாய்க் கண்ணநீர்கள் சோர
+
+**IAST**
+
+uḷḷam cōra ukantetir-vimmi urōma kūpaṅkaḷāyk kaṇṇa-nīrkaḷ cōra.
+
+**Translation**
+
+“With the heart melting, swelling in delighted response, the hair standing on end, and streams of tears flowing from the eyes.”
+
+The transcript also cites a Sanskrit description in a somewhat corrupt Tamil-script form — “அமர்ந்தமாநந்தபயோயி மந்த: பயோ பிரக்ஷணாம் பரிவாஹயந்தி” — whose intended sense is that, from settled and abundant bliss, streams of tears slowly pour forth.
+
+**Tamil Mūlam**
+
+மறந்திகழு மனமொழித்து வஞ்சமாற்றி  
+ஐம்புலன்களடக்கி இடர்ப்பாரத் துன்பம் துறந்து இருமுப்பொழுதேத்தி யெல்லை யில்லாத்  
+தொன்னெறிக்கண் நிலை நின்ற தொண்டரான  
+அறந்திகழு மனத்தவர்தம் கதியைப், பொன்னி அணியரங்கத் தரவணையிற் பள்ளி கொள்ளும்  
+நிறந்திகழு மாயோனைக் கண்டென் கண்கள் நீர் மல்க வென்று கொலோ நிற்கு நாளே.
+
+**IAST Transliteration**
+
+maṟantikaḻu maṉamoḻittu vañcamāṟṟi  
+aimpulaṉkaḷaṭakki iṭarppārat tuṉpam tuṟantu irumuppoḻutētti yellai yillāt  
+toṉṉeṟikkaṇ nilai niṉṟa toṇṭarāṉa  
+aṟantikaḻu maṉattavartam katiyaip, poṉṉi aṇiyaraṅkat taravaṇaiyiṟ paḷḷi koḷḷum  
+niṟantikaḻu māyōṉaik kaṇṭeṉ kaṇkaḷ nīr malka veṉṟu kolō niṟku nāḷē.
+
+**English Translation of the Pāsuram**
+
+When indeed will the day come when I stand transfixed, my eyes overflowing with tears, after seeing the wondrous Lord of resplendent hue reclining upon the serpent-couch in Araṅgam beautified by the Ponni — he who is the goal of those servants whose minds shine with dharma, who have cast away the mind blazing with anger, removed deceit, restrained the five senses, abandoned the crushing suffering born of obstacles, praised him through the fivefold divisions of the day, and remained steadfast in the boundless ancient disciplines?
+
+**English Translation of the Commentary**
+
+Because the pāsuram speaks of “servants,” meaning devotees, the expressions beginning “casting away the anger-filled mind” may be understood as teaching the *sādhana-saptaka*, the seven disciplines that serve as means to the rise of bhakti. Śrībhāṣya, citing the earlier authority, names them as *viveka, vimoka, abhyāsa, kriyā, kalyāṇa, anavasāda,* and *anuddharṣa*. Since most of them are visibly suggested here, it is reasonable to see the seven attributes in the pāsuram as recalling those seven disciplines.
+
+How so? *Vimoka* is explained there as freedom from desire, anger, and similar faults. Here it is indicated by “casting away the mind blazing with anger.” *Anavasāda* is freedom from excessive despondency caused by defects of place and time and by subjection to many hardships; here it is “abandoning the crushing burden of suffering caused by obstacles.” *Kriyā* corresponds to “remaining steadfast in the endless ancient disciplines.” *Kalyāṇa*, the cultivation of auspicious virtues, is expressed by “those whose minds shine with dharma.”
+
+“Praising during the two-and-three periods,” that is, through the five periods, indicates *abhyāsa*: at all times directing mind, speech, and body toward the Lord, performing remembrance, praise, and prostration, remaining wholly permeated by Bhagavān, and repeatedly dwelling on the chosen support (*ālambana-saṃśīlana*). “Removing deceit” indicates *viveka*. *Viveka* here means bodily purity arising from purity of food (*āhāra-śuddhi*). Purity of food means obtaining and eating food cooked according to śāstra only after it has been honestly and non-deceptively offered through the Lord’s worship, through sacrifices, and in proper sharing with others. “Restraining the five senses” indicates *anuddharṣa*: one must not let the senses run unchecked toward whatever objects they encounter.
+
+This broad interpretation is preferable, and thus the sevenfold discipline may be understood as summarized here. Even if “servants” is taken to mean those who are already *prapannas*, for whom these are not required as independent means to mokṣa, all these practices remain necessary as faultless forms of *kaiṅkarya* to be maintained for the rest of embodied life. Up to “abandoning” the verse speaks of remaining free from defects; from there through “those whose minds…” it speaks of positive virtues.
+
+The reading “the five senses” (*aimpulaṉkaḷ*) is both the commonly recited reading and the one used by the commentators. Since “mind” has already been mentioned separately, the verse says specifically “five senses” rather than simply “senses.” Some read “strong senses” (*vaṉpulaṉkaḷ*).
+
+“Praising in the two-and-three periods”: by referring to the five divisions of daily observance and then, through “endless ancient path,” to sacrifices and other Vedic duties, the pāsuram shows that there is no contradiction between the divisions of time prescribed in Bhagavān’s śāstra, the Pāñcarātra, and the sacrifices taught in the Veda. This is explained in *Śrī Pāñcarātra Rakṣā*. *Iru* means two and *mu* means three, together yielding five, hence the five periods (*pañcakāla*).
+
+Pāñcarātra prescribes the fivefold division as *abhigamana, upādāna, ijyā, svādhyāya,* and *yoga*. One should not imagine that only the daylight hours are divided into five. The entire day and night together are divided. From waking, bathing, and performing *sandhyā* until formally approaching and taking refuge in the Lord is the *abhigamana* period. Next comes *upādāna*, gathering what is required for the Lord’s worship: both external materials and the inner “flowers” of virtues such as devotion and patience acquired through study and religious instruction. The middle period, *ijyā*, consists of the Lord’s *tiruvārādhana* through the act of satisfying the indwelling Lord. Thereafter is *svādhyāya*, extending until the night meal. From the period before sleep through the night until awakening is the time of *yoga*.
+
+The earlier Ācāryas interpreted this pāsuram in terms of the five periods. In keeping with that, Śrī Deśika says that Bhāṣyakāra taught the *pañcakāla-prakriyā* and that Vaṅgipurattu Nampi summarized it, as discussed in the *Śrīmad Rahasya* section on the means to be accomplished.
+
+Periyavāccāṉ Piḷḷai, after giving this explanation, offers another. The expression may mean either “five periods” or “two sets of three large periods.” If time is divided into five or more parts, they are relatively small periods; when divided into three, they are large. Just as the daytime can be divided into dawn, midday, and evening, the night too can be divided into an early waking period, the sleeping period, and a later waking period. Thus there are two triads of time, *iru-mu-p-poḻutu*.
+
+Finally, by saying “the endless ancient path,” the Āḻvār expresses compassion: when there are righteous disciplines so numerous that one could not exhaust them even by practicing without a moment’s interruption, how pitiable that people cling instead to anger and deceit and thereby ruin themselves. It also indicates the virtually limitless number of subsidiary disciplines belonging to bhakti-yoga. (7)
 </details>
 </details>
 ## ०८ कोलार्न्द नॆडुञ्जार्ङ्गम्
@@ -1901,6 +2351,46 @@ emperumAn, who is lying atop AdhiSEshan inside the huge temple in SrI rangam is 
 **val vinaiyEn enRu kolO vAzhu nALE** – one has to leave this samsAram (materialistic realm), attain nithya vibhUthi (spiritualistic realm) which is totally different from samsAram, in order to have dharSan of emperumAn. However, that supreme entity is reclining here itself, in nearby SrI rangam. AzhwAr says “I have done so many sins. When will I get to see that emperumAn and uplift myself?” His ministers were preventing him from proceeding to SrI rangam since he was the king.  Could he refer to carrying out his regal duties as sins? The opinion here is that any activity which prevents one from experiencing emperumAn is a sinful activity only.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having longed to see and bow, to have the mind melt, and to shed tears, the Āḻvār now desires, through the overflowing intensity of a love-filled vision, to embrace the Lord wholly and attain supreme delight in union.
+
+**Tamil Mūlam**
+
+கோலார்ந்த நெடுஞ்சார்ங்கம் கூனற் சங்கம்  
+கொலையாழி கொடுந்தண்டு கொற்றவொள்வாள்  
+காலார்ந்த கதிக்கருடனென்னும் வென்றிக்  
+கடும் பறவையிவை யனைத்தும் புறஞ்சூழ் காப்பச்  
+சேலார்ந்த நெடுங்கழனி சோலை சூழ்ந்த  
+திருவரங்கத் தரவணையிற் பள்ளி கொள்ளும்  
+மாலோனைக் கண்டு இன்பக்கலவி யெய்தி வல்வினையேன் என்று கொலோ வாழு நாளே.
+
+**IAST Transliteration**
+
+kōlārnta neṭuñcārṅkam kūṉaṟ caṅkam  
+kolaiyāḻi koṭuntaṇṭu koṟṟavoḷvāḷ  
+kālārnta katikkaruṭaṉeṉṉum veṉṟik  
+kaṭum paṟavaiyivai yaṉaittum puṟañcūḻ kāppac  
+cēlārnta neṭuṅkaḻaṉi cōlai cūḻnta  
+tiruvaraṅkat taravaṇaiyiṟ paḷḷi koḷḷum  
+mālōṉaik kaṇṭu iṉpakkalavi yeyti valviṉaiyēṉ eṉṟu kolō vāḻu nāḷē.
+
+**English Translation of the Pāsuram**
+
+When indeed will the day come when I, burdened by mighty sins, shall truly live by seeing Māl who reclines upon the serpent-couch at sacred Araṅgam, encircled by long paddy-fields filled with fish and flourishing groves, and attaining blissful union with him — while all around stand guard his long Śārṅga bow full of arrows, his excellent curved conch, his death-dealing discus, his terrible mace, his radiant victorious sword, and victorious Garuḍa, the fierce great bird whose speed rivals the wind?
+
+**English Translation of the Commentary**
+
+Because Ponni spreads and flows everywhere, the water-filled fields are alive with fish swimming and playing, and the groves flourish luxuriantly. In such Śrīraṅgam the Lord lies in delight, sleeping for a long time as though oblivious to everything. Enemies might think, “He will not rise,” enter, and attempt harm. To prevent even such a thought, his five divine weapons, Periya Tiruvaṭi (Garuḍa), the fiery serpent, and all the other attendants surround and protect him.
+
+The Āḻvār’s longing is now not merely: “When will I see him and have my heart melt?” It is: “When will I, like Periya Pirāṭṭi herself, attain the joy of intimate union with him?” The adjectives beginning “filled with arrows” are chosen to display the excellence and fitness of each protective implement.
+
+“Curved excellent conch”: since *kūṉal* itself means curvature, one could divide the phrase as “curved conch.” Yet the preferred division is *kūṉ nal caṅkam*, “curved, excellent conch,” in order to signal the special greatness of the conch: it is useful both for humiliating enemies and for summoning those dear to the Lord.
+
+Because “fierce bird” already directly describes Garuḍa and the commentary follows that construction, there is no need to combine “fierce” with “speed” and read “fierce speed.” The comparison to wind itself conveys extremity of speed; “fierce bird” then expresses his other forms of strength. *Mālōṉ* is simply a name of Tirumāl, though it also carries the resonance of his overwhelming love. (8)
+</details>
 </details>
 ## ०९ तूराद मनक्कादल्
 
@@ -2099,6 +2589,46 @@ AzhwAr says that he wishes to be in the assembly of SrI vaishNavas, reciting the
 
 We will take up next, the 10th pAsuram in this padhigam.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Here he gathers together all that he has prayed for so far and adds something new.
+
+**Tamil Mūlam**
+
+தூராத மனக்காதல் தொண்டர் தங்கள்  
+குழாம் குழுமித் திருப்புகழ்கள் பலவும் பாடி  
+ஆராதமனக்களிப்போடு அழுத கண்ணீர்  
+மழைசோர நினைந்துருகி ஏத்தி, நாளும்  
+சீரார்ந்த முழவோசை பரவை காட்டும்  
+திருவரங்கத் தரவணையிற் பள்ளி கொள்ளும்  
+போராழி யம்மானைக் கண்டு துள்ளிப்  
+பூதலத்தில் என்று கொலோ புரளும் நாளே.
+
+**IAST Transliteration**
+
+tūrāta maṉakkātal toṇṭar taṅkaḷ  
+kuḻām kuḻumit tiruppukaḻkaḷ palavum pāṭi  
+ārātamaṉakkaḷippōṭu aḻuta kaṇṇīr  
+maḻaicōra niṉainturuki ētti, nāḷum  
+cīrārnta muḻavōcai paravai kāṭṭum  
+tiruvaraṅkat taravaṇaiyiṟ paḷḷi koḷḷum  
+pōrāḻi yammāṉaik kaṇṭu tuḷḷip  
+pūtalattil eṉṟu kolō puraḷum nāḷē.
+
+**English Translation of the Pāsuram**
+
+When indeed will the day come when I join the assembly of loving servants whose hearts can never be filled, sing many sacred glories, praise him while remembering and melting, and, with insatiable joy of heart, weep until tears fall like rain — and then, seeing the Lord with the battle-discus reclining upon the serpent-couch at Śrīraṅgam, where every day the noble booming of drums resembles the roar of the ocean, leap up in ecstasy and roll upon the earth?
+
+**English Translation of the Commentary**
+
+“An unfilled heart”: such is the love of the servants that no matter how many of the Lord’s sacred glories they sing, their minds never reach satisfaction. “Unfilled” therefore qualifies the mind, not necessarily love itself.
+
+“Showing the ocean”: in respect of sound, the roaring sea with its crashing waves is the comparison for Śrīraṅgam’s resonant drums.
+
+“Roll upon the earth”: the Āḻvār thinks, “Was it not because I entered the assembly of the servants that my speech, my eyes, and my mind obtained such extraordinary fulfillment?” Filled with gratitude and ecstasy, he desires to roll upon the ground so that the dust of those servants’ sacred feet may touch every part of his body and so that every limb may share in the fruit of this joy. One should remember Akrūra: when he went to Gokula praying to behold Kṛṣṇa, he leapt down from his chariot upon reaching the streets there and, overwhelmed by supreme bliss, rolled upon the ground. (9)
 </details>
 </details>
 ## १० वन् पॆरुवानहमुय्यव
@@ -2324,6 +2854,64 @@ It is pertinent here to recall the following SlOkam from SrI ranga mahAthmyam wh
 We will take up the last pAsuram of this padhigam, in the next article.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+He had desired to enter the servants’ assembly, sing and dance with them before the Lord, and roll upon the earth. Now he understands that, for himself, beholding the devotees and experiencing their state is even higher than directly experiencing the Lord; he therefore prays for that.
+
+**Tamil Mūlam**
+
+வன் பெரு வானகமுய்ய அமரருய்ய  
+மண்ணுய்ய மண்ணுலகில் மனிசருய்யத் துன்பமிகு துயரகல அயர் வொன்றில்லாச்  
+சுகம் வளர, அகமகிழும் தொண்டர் வாழ  
+அன்பொடு தென்திசை நோக்கிப் பள்ளி கொள்ளும் அணியரங்கன் திருமுற்றத்து அடியார் தங்கள் இன்பமிகு பெருங்குழுவு கண்டு யானும்  
+இசைந்துடனே என்று கொலோ இருக்கும் நாளே.
+
+**IAST Transliteration**
+
+vaṉ peru vāṉakamuyya amararuyya  
+maṇṇuyya maṇṇulakil maṉicaruyyat tuṉpamiku tuyarakala ayar voṉṟillāc  
+cukam vaḷara, akamakiḻum toṇṭar vāḻa  
+aṉpoṭu teṉticai nōkkip paḷḷi koḷḷum aṇiyaraṅkaṉ tirumuṟṟattu aṭiyār taṅkaḷ iṉpamiku peruṅkuḻuvu kaṇṭu yāṉum  
+icaintuṭaṉē eṉṟu kolō irukkum nāḷē.
+
+**English Translation of the Pāsuram**
+
+When indeed will the day come when I too, beholding the great and intensely blissful gathering of the servants in the sacred courtyard of beautiful Araṅgan — who, out of love, reclines facing south so that the vast firm heavens may be saved, the immortals may be saved, the earth may be saved, the human beings of this world may be saved, heavy sorrow and sin may depart, unalloyed happiness may increase, and the inwardly rejoicing servants may truly live — will gladly harmonize with them and remain there together with them?
+
+**English Translation of the Commentary**
+
+“Facing south”: Toṇḍaraḍippōḍi Āḻvār describes the posture:
+
+**Cited Tamil**
+
+குடதிசை முடியை வைத்துக் குணதிசை பாதம் நீட்டி  
+வடதிசை பின்பு காட்டித் தென்திசை யிலங்கை நோக்கி
+
+**IAST**
+
+kuṭaticai muṭiyai vaittuk kuṇaticai pātam nīṭṭi  
+vaṭaticai piṉpu kāṭṭit teṉticai yilaṅkai nōkki.
+
+**Translation**
+
+“Placing his crown toward the west, extending his feet toward the east, showing his back to the north, he looks southward toward Laṅkā.”
+
+Do not reason as follows: “Raṅgan once dwelt in Satyaloka in heaven. He then descended from there to Ayodhyā, so the gods lost their means of salvation. By dwelling in the capital of the emperor who ruled the entire earth, he at least became accessible for human salvation. But he abandoned that too and came to Araṅgam. If after coming here he looked toward those who live here, at least some human beings might be saved; instead he faces south, and so he favors the Rākṣasas while turning away from everyone else.” This is incorrect.
+
+Precisely out of love, he faces south for the salvation of heaven and its inhabitants, earth and its inhabitants. He placed himself under Vibhīṣaṇa’s loving claim and, because of that intimate bond, cast his affectionate glance upon all the Rākṣasas. By the excellence of that glance they lost their rākṣasa-nature. Human beings on earth could then perform sacrifices, austerities, and other religious acts without obstruction. Worshipped by those humans, the gods in turn became satisfied. Thus he left his previous abodes and now looks south in order to save everyone.
+
+When he formerly dwelt in heaven, heaven itself was uplifted: it became a great Divya-deśa. Residence there in a sacred field became favorable to the salvation even of creatures born in that place. The gods dwelling there were saved not only by residence in the Divya-deśa but also by praying to him and receiving from him whatever they required at the proper times. In the same way, when he came to earth, the earth became a Divya-deśa, and thereby even non-human creatures gained an opportunity for uplift. Recall how, in auspicious Ayodhyā, not merely humans but every moving and unmoving being, down to grass and ants, was led toward the good state. Now, even while he reclines at Araṅgam, gods and humans come and worship him and are saved; through association with them, creatures in their respective places become connected with them and likewise receive uplift.
+
+“To be saved” can mean to become happy, or, at the end of one’s embodied lifespan, to attain the state of living in the experience of the Lord. This remains a future attainment for gods and ordinary humans, hence “may they be saved.” But for the inwardly rejoicing servants that state is already present; therefore the verse does not say “may the servants be saved” but “may the servants live.”
+
+In the phrase corresponding to “I too, having seen,” the *u* of *kaṇṭu* becomes *i* before the following *y*, a regular phonetic change summarized by the grammatical rule cited in the commentary, “before *y*, *i* arises.”
+
+“Gladly harmonize”: one explanation is that Kulacēkara does not hold himself aloof from the assembly through pride — “I am a great king” — but makes his mind fully consonant with theirs. Yet one need not suppose that his inability to reach Śrīraṅgam was caused by such royal ego. Another, subtler meaning is that he sees the states of mind, speech, and body of the servants absorbed in experiencing the Lord and chooses to experience precisely *their* experience as superior even to direct experience of the Lord. This harmony with the Bhāgavatas is itself what gives him true existence; hence he says “the day when I shall remain.”
+
+Alternatively, “harmonizing” means renouncing royal administration itself and becoming one with them. Tradition indeed says that he came to despise kingship, entrusted the realm to his son, and dwelt for a long time at Śrīraṅgam. This appears also to have been the intention of the earlier commentators. (10)
+</details>
 </details>
 ## ११ तिडर् विळङ्गु
 
@@ -2524,6 +3112,53 @@ emperumAn is reclining on top of AdhiSEshan inside the SrI rangam temple, which 
 
 Inthe next article, we will take up the *pravESam* (introduction) for the second decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The transcript marks this item as **NA** and supplies no pāsuram or commentary for 1.11.
+
+---
+# Second Tirumoḻi — The Greatness of the Lord’s Devotees
+
+**Introductory Commentary**
+
+Scripture teaches that to be favorable (*anukūla*) to the Lord is, in practice, to be favorable toward all living beings. The well-known definition of surrender states:
+
+**Cited Sanskrit**
+
+आनुकूल्यस्य सङ्कल्पः प्रातिकूल्यस्य वर्जनम्।
+
+**IAST**
+
+ānukūlyasya saṅkalpaḥ prātikūlyasya varjanam.
+
+**Translation**
+
+“One resolves upon what is favorable and abandons what is unfavorable.”
+
+This is further explained as:
+
+**Cited Sanskrit**
+
+आनुकूल्यमिति प्रोक्तं सर्वभूतानुकूलता।
+
+**IAST**
+
+ānukūlyam iti proktaṃ sarvabhūtānukūlatā.
+
+**Translation**
+
+“Favorability is said to consist in being favorable toward all beings.”
+
+Thus one who is favorable toward the Bhāgavatas will also, within the limits laid down by śāstra, cultivate all possible benevolence toward other creatures. The contemplations “Everything that stands is Neṭumāl” and “all this is Brahman” teach a peaceful disposition common to all who possess Brahma-jñāna.
+
+One may ask: if the Lord is *avāpta-samasta-kāma*, one in whom every desire is already fulfilled, can anything we do truly be favorable to him? The expression does not mean that he is incapable of taking pleasure in anything further; it means that whenever he wills something, he is fully capable of accomplishing it. As an Ācārya has said in substance, the doctrine of the Lord’s fulfilled desire means that, by his own will, every desired accomplishment is available to him. He therefore continues freely to enjoy the flavors of divine play and experience. To discern his sacred will and act according to his injunctions is what it means to act favorably toward him.
+
+It is precisely so that the individual soul may engage in many such favorable acts and thereby obtain its true benefit that the Lord takes innumerable manifestations, down through the *arcā* form, and graciously awaits the worship and offerings of the devotee. When we inquire into the intention of such grace, śāstra itself makes clear that worship of his devotees is even more highly cherished than worship offered directly to him. Hence the devotee ought to cultivate especially intense favorability toward the Bhāgavatas.
+
+Kulacēkara Āḻvār is not here entering into a detached technical investigation of which favorable act should be performed for the Lord. Rather, from limitless love he first longed to see, worship, praise, melt before, roll before, and experience the Lord. At the end of the preceding Tirumoḻi he reached the prayer: “When will I see the great, bliss-filled gathering of his servants and, harmonizing with them, remain together with them?” Because that love now surges forth and wishes to expand this desire for the Bhāgavata assembly, he composes an entire Tirumoḻi on that subject.
 </details>
 </details>
 

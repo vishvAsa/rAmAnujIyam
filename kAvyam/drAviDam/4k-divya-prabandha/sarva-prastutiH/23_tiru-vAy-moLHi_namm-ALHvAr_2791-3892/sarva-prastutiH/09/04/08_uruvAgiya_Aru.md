@@ -218,4 +218,11 @@ See nampiLLai‘s vyAkyAnam.
 - *kaNdu koNdEnE* – Though AzhwAr‘s times are subsequent to krishNAvathAram, he is saying “I have seen”; for those whose mind and vision are filled with love, emperumAn can be seen always; for SiSupAla et al, even during krishNavathAram, they could not see emperumAn \[as he is\]. AzhwAr is saying “I have seen emperumAn who is beyond the comprehension of bhAhya mathams, the antharAthmA of all, the controller of all, the origin for brahmA et al and easily approachable for the devotees”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உருவாகிய ஆறுசமயங்கட்கெல்லாம்
+
+பொருவாகி நின்றானவன் எல்லாப் பொருட்கும் அருவாகிய ஆதியைத் தேவர்கட்கெல்லாம் கருவாகிய கண்ணனைக் கண்டு கொண்டேனே. Verse. He who stands as the counter (poru) to all the six [heterodox] systems (camayam) that have arisen [as rival] forms; the Primal One (Āti), formless [beyond all], [the ground] of all things; the seed (karu) of all the gods — Kṛṣṇa — Him I have beheld and claimed. Commentary. (உருவாகிய) Him who, keeping me from falling into the six systems (ṣaṭ-samaya) that are outside the Veda (vedabāhya), showed himself to me — [himself] the inner Self of all (sarva-ātma-bhūta) — Him I have obtained to behold — so he says.
+</details>
 </details>

@@ -126,4 +126,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+In the third decade the Āḻvār has obtained the union with the Lord for which he longed. Reflecting upon the Lord's extraordinary affection (*praṇayitva*) toward himself, he becomes supremely joyful and, from the abundance of that joy, speaks of this very quality of the Lord’s affection.
+</details>
 </details>

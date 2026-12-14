@@ -324,4 +324,9 @@ emperumAn is having endless qualities, wealth etc and greatness of going beyond
 ऎंबॆरुमान् अंतुलेनि गुणालु, ऐश्वर्यमु उन्नवाडु. अतडु, मुंदु चूपु सामर्थ्यमु उन्नवारिकि मिंचिन सामर्थ्यमु कलवाडु;  समस्थ लोकालु तन सेवलो उन्नवाडु; मनकि अत्युन्नत लक्ष्यमैन ऒक विशेष स्वरूपान्नि कलिगि उन्नवाडु; मी पट्ल गॊप्प प्रेम प्रपत्तुलु उन्नवारितो तयारैन तिरुक्कुडंदैलो विश्रामिस्तुन्न ओ भगवानुडा!  गॊप्प भक्ति प्रपत्तुलतो निन्नु आराधिंचे वारिला, निन्नु चूसि आनंदिंचालने कांक्षतो आकाशं वैपु चूस्तू दुःखिस्तुन्नानु. चिन्नपिल्लवाडिला एड्चुट, परिपक्वमैन व्यक्तिला आराधिंचुट अनि विवरिंचबडिंदि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+செலக் காண்கிற்பார் காணும் அளவும் செல்லும் கீர்த்தியாய், உலப்பிலானே! எல்லா வுலகும் உடைய ஒரு மூர்த்தி, நலத்தால் மிக்கார் குடந்தைக் கிடந்தாய்! உன்னைக் காண்பான் நான் அலப்பாய், ஆகாசத்தை நோக்கி அழுவன் தொழுவனே. Verse. O you of the glory that runs on [far] as those able to keep beholding [it] can behold! O endless one! O sole Being who possesses all the worlds! O you who lie in Kuṭantai [where] those abounding in goodness [dwell]! To behold you, I, distraught, look up to the sky, [and] weep, [and] worship. Commentary. (செலக் காண்கிற்பார்) O great ocean of boundless, innumerable auspicious qualities (anavadhikāsaṅkhyeya-kalyāṇa-guṇa-mahodadhi)! O you who possess a sacred body able to vanquish all souls (sarvātman) by [its] beauty and make [them] your servants! O you who lie in Kuṭantai [where] those abounding in goodness [dwell]! To behold you, I, distraught (alamarndu), look up to the sky, [crying] “come and appear [to me], as you came and appeared graciously to Śrī Gajendra-āḻvāṉ (the elephant-king)!”, [and] weep, [and] worship — so he says.
+</details>
 </details>

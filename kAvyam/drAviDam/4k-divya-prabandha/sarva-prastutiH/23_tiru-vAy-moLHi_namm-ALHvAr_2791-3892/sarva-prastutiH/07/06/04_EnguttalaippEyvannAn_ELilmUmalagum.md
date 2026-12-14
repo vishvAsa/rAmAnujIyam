@@ -250,4 +250,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kongu alar …* – You who have at your disposal, the greatness of all entities other than yourself, have placed your greatness at my disposal. Oh obedient krishNa who is having hair which is decorated with fresh, blossomed, honey-laden, beautiful thiruththuzhAy and who manifested that beauty to me! By “*kongu alar thaN am thuzhAy mudi*“, the overwhelming enjoyability is explained; by “*ennudaik kOvalanE*“, obedience towards followers is explained.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எங்குத் தலைப்பெய்வன் நான்! எழின் மூவுலகும் நீயே அங்கு உயர் முக்கண்பிரான் பிரமபெருமானவன் நீ வெங்கதிர் வச்சிரக்கை இந்திரன் முதலாத் தெய்வம் நீ கொங்கலர் தண்ணந்துழாய் முடி என்னுடைக் கோவலனே. Verse. Where [and when] shall I attain [you]? — The lovely three worlds [are] you [yourself]! There, the exalted three-eyed Benefactor [Śiva], the great Lord Brahmā — [as their inner Self,] you [are] he! The fierce-rayed one, Indra of the thunderbolt-hand, [and all] the gods [with him] as [their] head — [as their inner Self,] you [are] he! O my Cowherd (Kōvalaṉ), of the crown [decked with] cool, beautiful tuḷasī [where] the pollen (koṅku) opens! Commentary. (எங்குத் தலைப்பெய்வன்) Is it [only] the mere existence (sattā-mātra) of all beings, Brahmā, Īśāna, and the rest (brahmeśānādi-sarva-jantu), that depends on your will (tvat-saṅkalpāyatta)? Is not their lordship (aiśvarya) too dependent on your grace (tvat-prasādādhīna)? Therefore, removing graciously the obstacle (pratibandhaka) too, join me, [your] servant, to your holy feet — so he says.
+</details>
 </details>

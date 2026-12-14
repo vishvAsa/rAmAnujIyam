@@ -279,4 +279,9 @@ During the initial creation, the great benefactor, who is the creator of the uni
 सृष्टि आदिलो, संरक्षकुडु मरियु सृष्टिकर्त अयिन भगवानुडु ई विश्वान्नि सृष्टिंचाडु; अतडु भूमितो मॊदलुपॆट्टि  ऐदु तत्वालनु सृष्टिंचाडु – अवि पर्वतालु मॊदलैन प्रापंचिक सृष्टिकि कारणमुगा मारायि; अतडु सूर्य  चंद्रुलनु, नक्षत्रालनु, ग्रहालनु सृष्टिंचाडु; आपैन वर्षान्नि सृष्टिंचाडु, वर्षं मीद आधारपडे जीवुलनु, वर्षान्नि अनुग्रहिंचे देवतलनु सृष्टिंचाडु. महाप्रळयमु तरुवात प्रारंभ सृष्टि गुरिंचि आळ्वारु विवरिस्तुन्नारनि चॆप्पुकोवच्चु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அன்று மண் நீரெரி கால் விண் மலை முதல் அன்று சுடர் இரண்டு பிறவும் பின்னும் அன்று மழையுயிர் தேவும் மற்றும் அப்பன் அன்று முதல் உலகஞ் செய்ததுமே. Verse. On that day, earth, water, fire, wind, sky, mountains, and [all] the rest; on that day, the two luminaries [sun and moon] and [all] else; and on that day, rain, [living] souls, gods, and the rest — [ah,] on that day my Father made, from the beginning, the world! Commentary. (அன்று) For the Lord of all (sarveśvara), who creates, preserves, [and] dissolves all the worlds (nikhila-jagat-sṛṣṭi-sthiti-saṃhāra) by a [mere] fraction of [his] will (saṅkalpa-leśa) — is the destroying of the exceedingly feeble hostile (atyalpa-balapratikūla-nirasana) any [great] matter? — so he says.
+</details>
 </details>

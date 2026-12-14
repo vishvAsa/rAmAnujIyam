@@ -290,4 +290,13 @@ When asked “Who gave such faith to AzhwAr?”, AzhwAr says “Could that be an
 - *nammai AL udaiyArgaL paNdE* – Even if they become qualified to recite this in a particular birth, they will be our lord from previous times. \[Alternative explanation\] As said in SrI bhagavath gIthA 18.70 “*adhyEshyathE*” (recites), from the time one becomes qualified to recite this decad, he will be my lord.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆதுமில்லை மற்றவனில் என்றதுவே துணிந்து தாது சேர் தோள் கண்ணனைக் குருகூர்ச் சடகோபன் சொன்ன தீதிலாத ஒண்தமிழ்கள் இவையாயிரத்து ளிப்பத்தும் ஓத வல்ல பிராக்கள் நம்மை யாளுடையார்கள் பண்டே. Verse. Firmly resolved that "there is nothing [one's own] apart from him" — Caṭakōpaṉ of Kurukūr uttered [these] on Kṛṣṇa of the pollen-dusted shoulders: of these thousand flawless, bright Tamil [verses], the noble ones (pirākkaḷ) able to recite these ten too are our masters — from of old. Commentary. (ஆதுமில்லை) Caṭakōpaṉ — firmly resolved that the self and all that belongs to the self (ātma-ātmīya) are [the Lord's] own alone (śeṣa) — uttered [these] on Kṛṣṇa of the pollen-dusted shoulders: the great souls (mahātman) able to recite this flawless
+
+(niravadya), auspicious (kalyāṇa) Tiruvāymoḻi are our masters (svāmin) — from of old — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 9 . 2 திருவாய்மொழி ஒன்பதாம் பத்து Ninth Pattu · Decade 2
+</details>
 </details>

@@ -260,4 +260,9 @@ When asked “What did emperumAn do seeing my shivering?”, AzhwAr says,
 - *adiyEnodum AnAn* – Matching his nature and my nature, he came as the lord and master, and united with me.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆவாரார் துணையென் றலைநீர்க்கடலு ளழுந்தும் நாவாய் போல், பிறவிக் கடலுள் நின்று நான் துளங்க, தேவார் கோலத்தொடும் திருச்சக்கரம் சங்கினொடும், ஆவா வென்றருள் செய்தடியேனொடு மானானே. Verse. Like a ship that sinks in the billowing-watered sea, [with none to ask] “who is [there] for a helper?” — as I stood trembling in the sea of birth [saṃsāra], the Lord, [crying] “Alas, alas!”, showed grace, and, with [his] god-like [divine] beauty, together with the sacred discus and conch, came and became one with me, his servant. Commentary. (ஆவாரார்) As I stood trembling in the sea of birth (saṃsāra), most piteous (atidayanīya), like a ship that sinks in the billowing-watered sea [with none to ask] “who is [there] for a helper?”, the Lord, by his boundless compassion (niravadhikakāruṇya), [crying] “Alas, alas!”, showed grace, and came with his boundless beauty (niravadhika-saundarya), which betokens his lordship over all the worlds (sarvalokeśvaratva-sūcaka), together with the divine weapons beginning with the sacred discus and sacred conch (divyāyudha) — and, just as he unites with those [eternal beings], so he united with me, his servant — so he says.
+</details>
 </details>

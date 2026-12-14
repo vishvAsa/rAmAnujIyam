@@ -228,4 +228,11 @@ See nampiLLai‘s vyAkyAnam.
 - *vAnavar …* – thinking about emperumAn‘s simplicity of manifesting himself for the sake of samsAris, nithyasUris too approach thirukkadiththAnam – keep it in your heart/mind to eliminate your sorrows fully. The residents of samsAram (material realm) go to paramapadham to enjoy his supremacy; the residents of paramapadham (spiritual realm) come to samsAram to enjoy his simplicity.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொண்மின் இடர்கெட வுள்ளத்துக் கோவிந்தன், மண்விண் முழுதும் அளந்த வொண்தாமரை, மண்ணவர் தாம்தொழ வானவர் தாம் வந்து, நண்ணு திருக்கடித்தான நகரே. Verse. Take [into] your heart, that distress may perish, the city of Tirukkaṭittāṉam, where the celestials themselves come and draw near —
+
+that the earth-dwellers may worship the radiant lotus [feet] of Govinda that measured the whole earth and sky. Commentary. (கொண்மின்) Meditate on the city of Tirukkaṭittāṉam — where the celestials themselves come and draw near, to behold how the earth-dwellers worship the radiant lotus [feet] of Govinda that measured the whole earth and sky — and your distress will perish, so he says.
+</details>
 </details>

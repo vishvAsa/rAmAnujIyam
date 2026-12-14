@@ -140,4 +140,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+In the fourth Tiruvāymoḻi, the Lord shows the Āḻvār his nature as the inner self of everything, so that he may accept the service the Āḻvār previously begged to offer. Overwhelmed, the Āḻvār contemplates the Lord as the possessor of all the elements and their effects, radiant objects such as lamps, pleasurable tastes, pleasing songs, the human goals including liberation, the great powers of the world such as Brahmā and Rudra, and both matter and self, the causes of the universe. As the inner self of this whole dominion, which is his body, he pervades it without being touched by its defects. Possessing such a dominion also lends fitting greatness to his extraordinary divine form; he is the Lord of Śrī. Remembrance of his virtues renders the Āḻvār incapable of physical service, as expressed in the phrase, “my feet sink, my heart dissolves, my eyes reel” (Periya Tirumoḻi 3.4). Again, in “Kōvai vāyāḷ” (4.3), the Lord receives the very speech uttered by him as every kind of service. Moreover, a word designating the Lord’s dominion signifies the Lord through that dominion. Therefore, speaking of his possessions, he speaks of their possessor and undertakes service through speech (*vācika-kaiṅkarya*).
+</details>
 </details>

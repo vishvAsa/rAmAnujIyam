@@ -263,4 +263,9 @@ See nampiLLai‘s vyAkyAnam.
 - *en seygEn adiyEnE* – Are you letting me, a parathanthran (one who is totally existing for you) to fulfil my own desires? Or can I engage in any other activity to sustain myself? What shall I do?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திருவுருவு கிடந்தவாறும் கொப்பூழ்ச் செந்தாமரைமேல், திசைமுகன் கருவுள் வீற்றிருந்து படைத்திட்ட கருமங்களும், பொருவிலுந் தனிநாயகமவை கேட்குந்தோறு மென்னெஞ்சம் நின்றுநெக்கு, அருவி சோரும் கண்ணீரென் செய்கேன் அடியேனே. Verse. The manner in which [your] sacred form lay [reposing on the ocean]; and the [creative] works (karumaṅkaḷ) wherein the four-faced one (Brahmā), enthroned within the womb[-calyx] of the red lotus upon [your] navel, created [the worlds]; and [your] peerless, unique sovereignty (taṉi-nāyakam) — as often as I hear [of] these, my heart, standing, melts, and [my] eyes stream tears like a cascade (aruvi). What shall I do, I your servant? Commentary. (திருவுருவு) The manner in which [you] graciously reposed on the singleocean (ekārṇava) with [your] beautiful form; and the [creative] works (karma) [wherein Brahmā,] enthroned within the abode (adhiṣṭhāna) that is the four-faced one (caturmukha) in [your] sacred navel-lotus (nābhi-kamala), created [the worlds]; and your peerless, dissimilar (visajātīya) qualities and deeds (guṇa-ceṣṭita) — as often as I hear [of them], my heart melts [and] stands [so], and [my] tears stream like a cascade — so he says.
+</details>
 </details>

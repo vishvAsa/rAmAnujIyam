@@ -255,4 +255,9 @@ See nampiLLai‘s vyAkyAnam.
 - *enakku ini enna kalakkam uNdE* – Do I have the bewilderment of “I have not got to see emperumAn“? Another explanation – I don’t have the bewilderment of considering dhEvathAntharams (other dhEvathas) as saviours, the bewilderment of doubting emperumAn’s saviourship and the bewilderment of “I can protect myself”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நீணிலத்தொடு வான் வியப்ப நிறை பெரும் போர்கள் செய்து வாணனாயிரந்தோள் துணித்ததும் உட்பட மற்றும் பல மாணியாய் நிலங்கொண்ட மாயன் என்னப்பன் தன் மாயங்களே காணும் நெஞ்சுடையேன் எனக்கினியென்ன கலக்கமுண்டே ! Verse. How, so that the wide earth and the heaven marvelled, he did great, full battles and severed the thousand arms of Bāṇa; and, besides, many more — the wonders of the wondrous one (Māyaṉ), my Father, who, becoming the [dwarf] student (māṇi), took the earth: I, who have a heart that beholds [these], what confusion (kalakkam) is there, now, for me? Commentary. (நீள்நிலத்தொடு) I, who have a heart that contemplates (anusandhāna) the deeds of Kṛṣṇa (kṛṣṇa-ceṣṭita), foremost the victory over Bāṇa (bāṇa-vijaya-pramukha), and, besides, the wondrous deeds of Śrī Vāmana (śrī-vāmana-āścarya-ceṣṭita): for me, is there, henceforth, any confusion? — so he says.
+</details>
 </details>

@@ -240,4 +240,11 @@ When asked “How did you get this benefit?” AzhwAr says,
 - *than thiruvaruL* – The distinguished mercy which is seen only in him and no one else. He placed his distinguished divine form which is opposite to all defects, having great radiance and is in pure goodness state, inside me. He manifested his divine form which manifests that he is ananyasAdhya (not attained by the effort of anyone else) as said in muNdaka upanishath 3.2.3 “*thasyaisha AthmA vivruNuthE thanUmsvAm*” (bhagavAn shows his true form to those who are dear to him).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மாயமயக்கு மயக்கான் என்னை வஞ்சித்து ஆயனமரர்க்கரியேறு எனதம்மான் தூய சுடர்ச்சோதித் தனதென்னுள் வைத்தான் தேசந் திகழும் தன் திருவருள் செய்தே. Verse. He does not delude me with the bewilderment of wondrous power, deceiving me — he, the cowherd, the lordly lion to the immortals, my Lord — rather he has set his pure, radiant, luminous [form] within me, [thus] doing his own splendour-shining sacred grace. Commentary. (மாயமயக்கு) O you who possess boundless tender love and gracious accessibility (niravadhika-vātsalya-sauśīlya)! Regarding my
+
+lowliness (nikarṣa), he practises no falsehood toward me. Therefore he has, in very truth, set his sacred form — the form that is the opposite of all that is to be shunned (heya-pratyanīka) — within me, so that all the worlds may know it, so he says.
+</details>
 </details>

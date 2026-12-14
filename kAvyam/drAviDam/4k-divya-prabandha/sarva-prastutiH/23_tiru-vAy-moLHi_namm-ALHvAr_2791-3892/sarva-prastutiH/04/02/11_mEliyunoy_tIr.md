@@ -368,4 +368,36 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மெலியு நோய் தீர்க்கும் நங்கண்ணன் கழல்கள் மேல், மலிபுகழ் வண்குருகூர்ச் சடகோபன் சொல், ஒலிபுகழ் ஆயிரத் திப்பத்தும் வல்லவர், மலிபுகழ் வானவர்க் காவர் நற்கோவையே. Verse. Upon the feet of our Kaṇṇaṉ, who cures the wasting disease [of separation] — the words of Caṭakōpaṉ of bounteous Kurukūr of abounding glory; of the sounding-glory thousand, those able [to recite] these ten shall become a fair jewel-string [ornament] for the immortals of abounding glory. Commentary. (மெலியும்) Those able [to recite] these ten of the sounding-glory thousand — the words of Caṭakōpaṉ of bounteous Kurukūr, who possesses the great renown of sole delight in servitude to him (tac-cheṣataika-ratitva-mahā-yaśas), [concerning] the feet of the Lord of bounteous Dvārakā, who united with [the Āḻvār] so as to remove all the despondency (avasāda) of him who had become utterly sunk (atyantam avasanna) through longing to unite with him and not obtaining [it] — shall become an ornament (bhūṣaṇa) for the divine assembly (divya-pariṣad) of the neverwearying immortals — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · FOURTH PAT TU · DECADE 3 4.3 — “Kōvai vāyāḷ” கோவை வாயாள் பொருட்டு In such wise that all his despondency (avasāda) might depart, the Āḻvār — through the love born of experiencing the Lord's quality of amorous devotion (praṇayitvaguṇānubhava-janita-prīti), the Lord who had united with him — now speaks of that amorousness (praṇayitva). Though the Āḻvār offers no outward sandal-paste, garland, flowers, or worship, his mere remembrance, his very soul, becomes for the Lord every unguent, garland, ornament, and enjoyment; and he marvels at the bewilderment of love (vyāmoha) this reveals in the Supreme.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மெலியும்நோய்தீர்க்கும் நம்கண்ணன்கழல்கள்மேல்
+மலிபுகழ்வண்குருகூர்ச் சடகோபன்சொல்
+ஒலிபுகழாயிரத்து இப்பத்தும்வல்லவர்
+மலிபுகழ்வானவர்க்காவர் நற்கோவையே.
+
+**IAST transliteration**
+
+meliyumnōytīrkkum namkaṇṇaṉkaḻalkaḷmēl
+malipukaḻvaṇkurukūrc caṭakōpaṉcol
+olipukaḻāyirattu ippattumvallavar
+malipukaḻvāṉavarkkāvar naṟkōvaiyē.
+
+**Verse translation:** Upon the ankleted feet of our Kṛṣṇa, who dispels the sickness of wasting away, Caṭakōpaṉ of bountiful Kurukūr, rich in overflowing fame, uttered a thousand widely praised hymns. Those proficient in these ten will become like the immortals of abundant fame—an excellent garland of verses.
+
+**Commentary — concluding note and explanation:** Kṛṣṇa came and united with the Āḻvār, removing the anguish that had made his continued existence seem impossible. Those who learn this decade from the thousand songs spoken at Kṛṣṇa's feet will become comparable to the unfailing celestial attendants (*nityasūris*). “Abundant fame” refers to the Āḻvār’s surpassing reputation for intense longing to experience even that which was out of reach. These ten explicitly express the Lord’s auspicious qualities.
+
+*நஞ்சீயர் திருவடிகளே ஶரணம் — Nanjīyar tiruvaṭikaḷē śaraṇam: The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

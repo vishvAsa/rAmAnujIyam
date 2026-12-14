@@ -96,3 +96,75 @@ title = "19 ब्रह्माश्रयाज्ञाननिरास�
 ॥वत्सकुलजलधिकौस्तुभनृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणी टीकायाम् एकोनविंशस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 19 — Refutation of Ignorance Residing in Brahman (*Brahmāśrayājñānanirāsavāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> अनन्यचेतसां पुंसामज्ञानमवधून्वते ।
+> निरस्ताज्ञानगन्धाय नित्यं सर्वविदे नमः ॥
+
+Perpetual reverence to the all-knowing Lord, in whom there is not even a trace of ignorance, who shakes away the ignorance of those whose minds are devoted to him alone.
+
+In rejecting the view that consciousness becomes manifest through the ego, the *Śrībhāṣya* also denies that ignorance can reside in consciousness. In examining the locus of *avidyā* it declares that ignorance cannot have Brahman as its support, for Brahman's self-luminous nature is incompatible with it. It elsewhere invokes the many texts affirming Brahman's omniscience and faultlessness. We collect and explain the force of those arguments.
+
+Whether the supreme Self is merely consciousness, as you say, or **omniscient**, as scripture teaches, ignorance cannot reside in it.
+
+First determine **what ignorance means**. It cannot mean the complete absence of the ability to know, as in a pot, for if Brahman were by its essence so devoid of knowership, such an absence would persist wherever Brahman existed and could never be removed. It cannot mean prior absence or destruction of a particular knowledge, since you admit no knowledge belonging to Brahman as an attribute that might arise and cease. Nor can it be mutual absence between one knowledge and another, for you posit no second real cognition and nothing can be distinct from itself. If the other cognition is a mental modification or an imposed awareness, the alleged difference is treated by you as unreal and removable, and thus does not establish the kind of ignorance required. Your positive, substantive ignorance is not one of these mere absences.
+
+Whatever ignorance is to be dispelled by knowledge normally belongs to a **knower**: a cognition dispels ignorance in the individual who has that cognition. Devadatta's knowledge does not, merely by existing, remove Yajñadatta's ignorance. **Objection.** Your God dispels the ignorance of another person through grace; does this not refute your rule? **Answer.** Divine grace works through an additional distinctive power, not merely through the abstract property of being luminous; otherwise, since God eternally knows everything, every person's ignorance would have ceased from the beginning. You cannot therefore claim that the knowledge arising in an individual or internal organ automatically dispels an ignorance supposed to reside in Brahman.
+
+The *Śrībhāṣya* thus implies such inferences as:
+
+> विवादाध्यासितमज्ञानं न ज्ञानमात्रब्रह्माश्रयम्, अज्ञानत्वात्
+
+“The ignorance under dispute does not have Brahman, regarded as bare consciousness, as its locus—because it is ignorance [whose locus is a knower].”
+
+And:
+
+> ब्रह्म नाज्ञानास्पदम्, ज्ञातृत्वविरहात्, घटवत्
+
+“Brahman [on your conception] is not a receptacle of ignorance, because it lacks knowership, as does a pot.”
+
+**Objection.** Brahman may possess an **imputed** knowership, and ignorance may reside there. **Answer.** You connect this imagined knowership with Brahman as conditioned by the ego, yet even when the ego disappears in deep sleep and similar states you make bare consciousness the support of ignorance. The accounts do not agree. Either put ignorance in the real “I,” as is ordinary ignorance of a shell or other object, or abandon the notion of a Brahman possessed by ignorance. If one instead makes Brahman's knowership genuine while maintaining ignorance in it, its eternal omniscience becomes inexplicable.
+
+**Ignorance conflicts with self-luminosity.** The ignorance you posit is supposed to be dispelled by the illumination of Brahman, whose nature is eternally self-revealing. How could darkness inhabit a light whose illumination never fails? If ignorance could remain there, what additional light could dispel it? The mental knowledge that takes Brahman as its object? But you have argued elsewhere that what becomes an object of awareness is, like a pot, not itself primordial awareness. And a further mental modification cannot be privileged as a remover of ignorance if there is no intelligible difference between it and the eternally self-luminous Brahman.
+
+**Objection.** Viśiṣṭādvaita accepts that the individual self is self-revealing and nevertheless is subject to ignorance. **Answer.** We do **not** say that a self fails to manifest itself in precisely the respect in which it is self-manifest. Its ignorance concerns its **qualified condition**—that it is an enduring inner self, distinct from body and organs, and characterized by consciousness and other properties. When a prince reared among hunters falsely believes himself to be of their community, his own existence may be perfectly evident to him even while his royal birth remains unknown. Correct instruction reveals that hitherto unknown status. Similarly the soul may directly experience “I” while failing to know its real nature or relation to the Lord. Knowledge of this truth removes that ignorance, without hiding the very subject's self-luminosity.
+
+**Ignorance conflicts with eternal liberation.** Bondage necessarily includes ignorance, and liberation the absence of the ignorance constituting bondage. Even accounts in which liberation leaves a soul inert do not admit a residual seed of saṃsāra there. On our view the individual's innate capacity for knowledge can be obstructed during bondage and unrestricted in release; these are **different conditions** of one enduring self. You might say that on your view ignorance and its cessation also belong to different times. But then Brahman is not **eternally** liberated. If you say ignorance was in truth absent even in the period when it appeared, the proposed distinction between times is lost. Appeal to different appearances only repeats the trouble: those appearances too are supposed to be removed eternally, and on your premises there is no real difference between them on which the sequence can rest.
+
+**Ignorance conflicts with omniscience.** Something cannot both know **everything** and fail to know anything, or lack knowledge of some essential thing, in that same respect. The opponent may deny divine omniscience, but saying so is neither a proof nor a legitimate reading of the testimony:
+
+> यस्सर्वज्ञस्सर्ववित्
+
+“He who is all-knowing and knows everything.”
+
+The *Bhagavadgītā* says:
+
+> वेदाहं समतीतानि वर्तमानानि चार्जुन ।
+> भविष्याणि च भूतानि मां तु वेद न कश्चन ॥
+
+“I know beings past and present, O Arjuna, and those yet to come; but no one [unaided] knows me.”
+
+The *Viṣṇupurāṇa* likewise describes the Lord as all-knowing, all-wise, endowed with every power, knowledge and strength. To say omniscience never belongs to him contradicts such teaching; to say he has it only intermittently contradicts the teaching that it is **intrinsic**. A naturally inherent omniscience can neither suddenly be born in the Lord nor perish from him. Thus Brahman cannot at any time be the locus of ignorance. The texts denying every defect in the Lord reinforce this result.
+
+**Final objection.** “Who ever said that Brahman was the locus of ignorance, so that you must deny it?” If the opponent genuinely withdraws the doctrine because of these reasons, our objection is over. If instead he claims, without an intelligible distinction, both that Brahman is and is not the locus of ignorance, the conflict remains. Different qualifications, different times, or the supposed contrast of merely apparent affirmation and ultimate negation do not rescue the thesis. On your method the negation too is eventually called merely apparent; calling both sides “indefinable” does not create a third possibility between contradictories. A hare's horn is neither fragrant nor not fragrant because there is **no such object** to serve as the subject; Brahman is acknowledged as real, so that example fails. Otherwise the denial of Brahman's reality would hand victory to the Mādhyamika. Where the subject exists and evidence establishes the **denial** of ignorance, its affirmation cannot also be true.
+
+If one may accept mutually inconsistent positions simply by choice, there remains no reason not to accept theories of momentary existence or any other school in the same way. Every philosopher could keep a clever argument alive for a few rounds of disputation. That does not establish the nature of the world; it merely multiplies forms of intellectual enchantment.
+
+*Here ends the nineteenth vāda, refuting Brahman as a locus of ignorance.*
+
+**Explanation in simple terms**
+
+Deśika says that someone who really knows **everything** cannot at the same time be subject to ignorance. The opponent wants one Brahman to be eternally liberated yet somehow to experience the very ignorance whose disappearance constitutes liberation. Deśika identifies four difficulties: ignorance requires a **knower** as its locus; bare self-luminosity should already dispel it; eternal freedom cannot contain the bondage from which one must become free; and scriptural **omniscience** excludes it. He carefully contrasts this with the ordinary soul's ignorance: a person can experience “I am” while misunderstanding **who** that “I” really is, just as a prince can know himself while not knowing his birth.
+
+---
+
+---
+</details>
+
+</details>

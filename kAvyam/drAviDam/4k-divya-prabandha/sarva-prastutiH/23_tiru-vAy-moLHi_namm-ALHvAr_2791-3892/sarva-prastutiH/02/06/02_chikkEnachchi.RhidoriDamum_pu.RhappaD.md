@@ -306,4 +306,22 @@ See nampiLLai‘s vyAkyAnam.
 - *en paim thAmaraik kaNNanE* – His divine eyes became cool, after the heat they acquired looking at the suffering of AzhwAr in “*AdiyAdi*“.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சிக்கெனச் சிறிதோரிடமும் புறப்படாத் தன்னுள்ளே, உலகுகள் ஒக்கவே விழுங்கிப் புகுந்தான் புகுந்ததற்பின், மிக்க ஞானவெள்ளச் சுடர்விளக்காய்த் துளக்கற்றமுதமாய், எங்கும் பக்கம் நோக்கறியானென் பைந்தாமரைக் கண்ணனே. Verse. Firmly, letting not the least part [of the worlds] escape, having swallowed all the worlds at once within himself, he entered [me]; and after entering, becoming a radiant lamp that is an abounding flood of knowledge, becoming unwavering nectar, my freshlotus-eyed one knows not how to look aside anywhere [but at me]. Commentary. (சிக்கென) He now speaks of the abundance (samṛddhi) that arose for the Lord after he had thus entered within him. Setting aside all preoccupation with the creation of the world and the rest (jagat-sṛṣṭyādy-anya-paratā), he entered within me; and after entering, being endowed with measureless knowledge and all the auspicious qualities, being free of fever [of anxiety] (vijvara), being full of joy (pramudita), and having his sacred eyes freshened like new buds by his surpassing gladness (harṣātiśaya), he knows not how to look anywhere aside but upon me — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Swallowing all worlds together so completely that not the least place is left outside Himself, He entered within me. Having entered, He became a steady lamp of flood-like, abundant knowledge, an unfailing nectar; my cool lotus-eyed Lord no longer looks aside anywhere.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** He describes the fullness which arose in the Lord after union with him.
+
+**Vyākhyāna:** “Completely, leaving not the smallest space”: So that no distraction with other concerns might occur during union with me, He first made all the necessary arrangements for all the worlds, omitting not even the most insignificant objects, with a single act of His divine will. He then entered me never to depart. “After entering”: His innate omniscience blossomed and shone forth; He became free from all anxiety, and, through His own joyful delight, became an object of enjoyment for me. So intent was He upon me that even if Periya Pirāṭṭiyār approached and touched Him He did not know to turn and look to the side. His sacred lotus eyes grew cool and restful through union with me.
+</details>
 </details>

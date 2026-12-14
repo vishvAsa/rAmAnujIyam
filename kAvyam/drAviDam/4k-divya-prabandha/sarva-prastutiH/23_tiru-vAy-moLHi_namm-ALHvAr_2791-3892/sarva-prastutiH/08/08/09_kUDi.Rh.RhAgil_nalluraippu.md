@@ -261,4 +261,9 @@ When asked “Is there someone who speaks about samsAri chEthana to be the one \
 - *illai allarE* – Their absence is inapplicable. Time is eternal; there is no end to the sins which are committed. In this should there not be such great yOgis \[AzhwAr being sarcastic\]? Is there anything impossible in samsAram?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கூடிற்றாகில் நல்லுறைப்புக் கூடாமையைக் கூடினால் ஆடற்பறவை யுயர்கொடி எம்மாயனாவ ததுவதுவே வீடைப் பண்ணி யொருபரிசே எதிர்வும் நிகழ்வுங் கழிவுமாய் ஓடித்திரியும் யோகிகளும் உளருமில்லை யல்லரே. Verse. If [that union] comes to be, [that is] the good, firm [state]. If one "joins" that-which-is-not-to-be-joined [wrongly identifying self with Lord] — [claiming] "our Māyaṉ of the high dancing-bird [Garuḍa] banner — that [self] is that [very Lord]" — and, making that [confusion] their "release," in one uniform way run about [as] yogins amid future, present, and past — such [yogins] there are; are there not? Commentary. (கூடிற்றாகில்) "Why does he say the essential nature of the self (ātma-svarūpa) is to be contemplated as having a form like the Supreme Person (parama-puruṣa-samāna-ākāratā)? Is it not [rather] nondifferent (tad-abhinna) from him?" [If it be asked:] Oneness (aikya) between the Supreme Person and this self could be established only if oneness could be established between being and non-being (bhāva-abhāva). Therefore He is He, and this one is this one; He cannot be [identical with] this one. "Are there any who speak of these [things] thus [wrongly]?" [If it be asked:] There are indeed — the false-seers (kudṛṣṭi) who are Advaita-expounders (advaitavādin) of a groundless [doctrine] fabricated by their own imagination (svamati-parikalpita-nirmūla) — so he says.
+</details>
 </details>

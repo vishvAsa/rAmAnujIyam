@@ -300,4 +300,38 @@ See nampiLLai‘s vyAkyAnam.
 - *semmaiyAl* … – Though they have ulterior motives in their heart, they would take shelter of emperumAn like an ananyaprayOjana. Though their heart is impure with ulterior motives, they would pretend to be like those who are exclusively devoted to him – emperumAn’s nature is such that he would even let them visit him, leave and roam around \[like pure devotees would do\]! semmai – sevvai – Arjavam – honesty. That is, as they meditate  upon his divine feet like ananyaprayOjana, they would praise him to reveal that those praises are a result of such meditation, and sustain them with that and would roam around \[singing his glories\] as said in kaNNinuN chiRuth thAmbu 2 “*pAdith thirivanE*” (I \[madhurakavi AzhwAr\] roam around singing nammAzhwAr‘s glories)
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The excellence of the wondrous one, of whom I say to you, “Set [him] in your mind” — what can such as we [avail to] tell of it? Let that be; day after day, he who rules over the celestials [Indra], and the four-faced one (Brahmā), and the matted-crowned Lord (Rudra), meditating in [full] sincerity upon the lotus of his feet, praise [him] and go about [so]. Commentary. (Vaimmiṉ) If it be asked, “If we resort to him thus, will he take us to himself?” — He who possesses measureless graciousness (nīrmai), giving his holy feet so that even Brahmā, Īśāna (Rudra), and the rest — themselves inclined toward lordship (aiśvarya-pravaṇa) and utterly petty (atikṣudra) — may resort to him without any hindrance: will he forsake those who resort to him with no [other] purpose (ananyaprayojana)? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வைம்மின்நும்மனத்தென்று யானுரைக்கின்றமாயவன்சீர்மையை*
+எம்மனோர்களுரைப்பதென் அதுநிற்கநாடொறும்* வானவர்
+தம்மையாளுமவனும் நான்முகனும்சடைமுடியண்ணலும்*
+செம்மையால்அவன்பாதபங்கயம் சிந்தித்தேத்தித்திரிவரே.
+
+**IAST-style transliteration**
+
+vaimmiṉnummaṉatteṉṟu yāṉuraikkiṉṟamāyavaṉcīrmaiyai*
+emmaṉōrkaḷuraippateṉ atuniṟkanāṭoṟum* vāṉavar
+tammaiyāḷumavaṉum nāṉmukaṉumcaṭaimuṭiyaṇṇalum*
+cemmaiyālavaṉpātapaṅkayam cintittēttittirivarē.
+
+**English translation of the pāsuram**
+
+I tell you, “Hold the wondrous Lord’s excellence in your hearts!” What can people like me say of it? Leave my words aside! Each day Indra, lord of gods, four-faced Brahmā, and the matted-haired Lord worship and celebrate his lotus feet with true devotion.
+
+**English translation of the commentary — Avatārikā**
+
+He describes the Lord’s gracious disposition (*śīla*), through which even the proud and powerful, such as Brahmā and Śiva, can approach him without difficulty and take refuge.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Hold it in your minds”: if someone like me speaks of the wondrous Lord’s excellence through his beauty and other qualities, you might dismiss it as the speech of one carried away by devotion. So set aside my words. “Every day…”: Indra, the lord of the gods, four-faced Brahmā, and Rudra, who, although an aspirant, prides himself on being a ruler, all approach and seek refuge in the Lord unhindered, and thereafter move about according to the favor they have sought.
+</details>
 </details>

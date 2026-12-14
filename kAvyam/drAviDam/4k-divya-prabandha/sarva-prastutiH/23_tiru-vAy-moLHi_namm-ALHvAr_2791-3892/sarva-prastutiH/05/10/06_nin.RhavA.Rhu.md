@@ -340,4 +340,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ulagam uNda on sudarE* – “You protected the universe considering it to be your personal gain” is truly revealed by your radiant form itself.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நின்றவாறு மிருந்தவாறும் கிடந்தவாறும் நினைப்பரியன ஒன்றலா வுருவாய் அருவாய நின் மாயங்கள், நின்றுநின்று நினைகின்றே னுன்னை எங்ஙனம் நினைகிற்பன், பாவியேற்கு ஒன்று நன்குரையாய் உலகமுண்ட ஒண்சுடரே!. Verse. The manner of [your] standing, and the manner of [your] sitting, and the manner of [your] lying — [things] hard to conceive; your wonders (māyaṅkaḷ), [wherein you are] of not-one [manifold] form, [now] with form and [now] formless — standing and standing, I [try to] contemplate [them]. How am I to [rightly] contemplate you? Speak [some] one good [thing] to me, [I] the sinner! O bright radiance who swallowed the world! Commentary. (நின்றவாறும்) The deeds (ceṣṭita) beginning with your gracious standing [manifest] in the Rāma and Kṛṣṇa descents (rāma-kṛṣṇāvatāra); and your [other] wondrous (āścarya) deeds, hard to conceive, of manifold kinds (aneka-prakāra), which do not [fully] appear to me — standing and standing so as to [try to] contemplate [them], I ponder [them]. How am I to contemplate you? O radiant one (ujjvala), who removed the calamity (āpat) that came upon the world at the dissolution (praḷaya)! You must speak [me] one good device (viraku) whereby the enervation (śaithilya) of me — who wrought the sin (pāpa) [that makes me] enervated (śithila) at the [least] mention of your qualities (guṇa-prasaṅga) — may depart, and I may sustain myself (dhāraṇa) — so he says.
+</details>
 </details>

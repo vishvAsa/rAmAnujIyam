@@ -230,4 +230,11 @@ See nampiLLai‘s vyAkyAnam.
 - *aRpudhan* – One who has amazing forms/qualities. AzhwAr is saying “though emperumAn has desire for all dhivyadhESams, he mercifully remained in thirukkadiththAnam manifesting his supremacy and simplicity, to attain me”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தாயப் பதிகள் தலைச் சிறந்தெங்கெங்கும், மாயத்தினால் மன்னி வீற்றிருந்தானுறை, தேசத் தமரர் திருக்கடித்தானத்துள், ஆயர்க் கதிபதி அற்புதன் தானே. Verse. Though [all places] everywhere be foremost among his inherited abodes, where by his wondrous power (māyā) he abides enthroned — the wondrous One (aṟputaṉ), sovereign of the cowherds, himself dwells within Tirukkaṭittāṉam of the radiant immortals.
+
+Commentary. (தாயப்பதிகள்) "Are not all [places] his inherited abodes?" [If it be asked:] Though that be so, it is a marvel (āścarya) that at [the mere name of] Tirukkaṭittāṉam his sacred heart is [so] fallen [in love] and lies [there], so he says.
+</details>
 </details>

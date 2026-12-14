@@ -278,4 +278,22 @@ Like a thirsty person, swallows camphor block to quench the thirst (parAnkuSa nA
 - *vanjanai* – Big army (kaurava army) loses to small army (pANdava army) by mischief only. Just like he (krishNa) changed day into night, declared “I won’t touch any weapons” and used it (during mahAbhAratha battle), here he deceived parAnkuSa nAyaki.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உள்ளுளாவி யுலர்ந்துலர்ந்து, என வள்ளலே கண்ணனே யென்னும், பின்னும் வெள்ளநீர்க் கிடந்தாய், என்னும், என் கள்வி தான் பட்ட வஞ்சனையே. Verse. Her inmost life drying and drying, she cries, “O my bounteous one! O my Kaṇṇaṉ!”; and again, “O you who lay upon the flood of waters!” — such is the beguilement my cunning girl has suffered. Commentary. (உள்ளுளாவி) Scorched (paritapta) by separation from the Lord, and unable to bear that scorching, she cries — as one dying of thirst cries “Water! Water!” — “O my bounteous one! O my Kaṇṇaṉ!”; and again, “O you who lay upon the flood of waters!” This girl, whose beauty could subdue (vaśīkṛ) even the Lord himself, has been caught fast like this in his qualities — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+As her inner soul dries and dries, she says, “My generous Lord! Kṛṣṇa!” Then she says, “You who reclined in the floodwaters!” See the deception this clever daughter of mine has suffered!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Her mother describes both the girl's exhaustion and how the Lord has captivated, even “deceived,” her by His very qualities.
+
+**Vyākhyāna:** “Her inner soul dries”: Because this pain arises from the bond of loving affection, her very self is dried within. To sustain herself she recounts His generosity (*audārya*) and charming, noble nature (*bhavyatā*). “Then she speaks of the waters”: Her thirst for Him leads her to repeat the account of His divine resting upon the floodwaters. My exceptionally clever girl is undergoing for herself precisely the painful experience that her beloved Lord's captivating ways have brought upon her!
+</details>
 </details>

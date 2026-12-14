@@ -327,6 +327,40 @@ See nampiLLai‘s vyAkyAnam.
 - *kaNNanaik kUvumARE* – For AzhwAr, saying “*poruvil bhUmi*” \[etc\] is not different from arjuna saying “*hE krishNa*” (Oh krishNa!).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Shall I call him the one good [being] who is praised [by all]? Shall I call him the earth of peerless excellence? Shall I call him the shining, cool sea? Shall I call him fire? Shall I call him wind? Shall I call him the pervading ether? Shall I call him the two great lights [sun and moon]? Shall I call him all this [world] without exception? — [thus I am at a loss] how to call upon Kaṇṇaṉ. Commentary. (Pukaḻum nal oruvaṉ) Shall I say he is the One praised by all (sarvaiḥ saṃstūyamāna), possessed of every auspicious quality (sakala-kalyāṇa-guṇa), and peerless (nirupama)? Shall I say he is the inner Self (antarātma-bhūta) of the elements beginning with earth, which possess the qualities of forbearance and the rest (kṣamādiguṇa)? Shall I say he is the inner Self of the moon, sun, and the rest, which possess surpassing radiance (prakṛṣṭa-tejas)? Or shall I say he is the inner Self of all these things without exception? How shall I speak of him? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+புகழும் நல்லொருவனென்கோ? பொருவில்சீர்ப்பூமியென்கோ*
+திகழுந்தண்பரவையென்கோ? தீயென்கோ? வாயுவென்கோ?*
+நிகழும் ஆகாசமென்கோ? நீள்சுடரிரண்டுமென்கோ?*
+இகழ்வில் இத்வனைத்துமென்கோ? கண்ணனைக்கூவுமாறே.
+
+**IAST-style transliteration**
+
+pukaḻum nalloruvaṉeṉkō? poruvilcīrppūmiyeṉkō*
+tikaḻuntaṇparavaiyeṉkō? tīyeṉkō? vāyuveṉkō?*
+nikaḻum ākācameṉkō? nīḷcuṭariraṇṭumeṉkō?*
+ikaḻvil itvaṉaittumeṉkō? kaṇṇaṉaikkūvumāṟē.
+
+**English translation of the pāsuram**
+
+Shall I call Kṛṣṇa the uniquely good One whom all praise? Or earth of peerless qualities, or the cool shining sea, or fire, or air? Shall I call him the abiding ether, the two far-shining lights, or all these things together, with nothing excluded? How shall I call upon Kṛṣṇa?
+
+**English translation of the commentary — Avatārikā**
+
+The first verse states in summary the teaching of this whole decade.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The uniquely good One whom all praise”: shall I call him the one, unequalled Person whose goodness is praised by the Vedas, smṛtis and the rest? “Earth of peerless greatness”: shall I call him earth, endowed with incomparable attributes beginning with forbearance? “The enduring sky”: shall I call him ether, which remains for a time even after the other four elements have been dissolved? “The two great lights”: shall I call him the sun and moon with their immense brilliance? “All these”: shall I call him every one of these things without leaving anything out?
+</details>
 </details>
 
 अत्याकर्षकनादवनन्नु कूगि करॆयुव रीतियल्लि \(अवनन्नु\) स्तुतिगॆ तक्कवनाद उत्तमनाद साटियिल्लद ’ऒब्बनु’ ऎन्नुवुदे, अद्वितीयवाद सद्गुणगळुळ्ळ ’भूमि’ ऎन्नुवुदे, प्रकाशिसुव तम्पाद ’नीर्नॆलॆग’गळु ऎन्नुवुदे, ’अग्नि’ ऎन्नुवुदे, ’वायु’ ऎन्नुवुदे, ऎल्लॆल्लू व्यापिसिरुव ’आकाश’ ऎन्नुवुदे, विस्तारवाद ऎरडु ’ज्योति’गळु ऎन्नुवुदे, निन्दनॆगॆ अवकाशविल्लदॆ परिशुद्धवाद ’इवॆल्लवू’ ऎन्नुवुदे? 

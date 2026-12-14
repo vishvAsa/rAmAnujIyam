@@ -272,4 +272,9 @@ See nampiLLai‘s vyAkyAnam.
 - *dheyvangAL en seygEnO* – There is similarity between the dhEvathAs and parAnguSa nAyaki. The are animishar (those who don’t blink) by birth, and she remains as in thiruviruththam 97 “*undO kaNgaL thunjudhalE*” (will my eyes sleep?). Now, she is not sleeping fearing the darkness; she thinks that they (mothers, friends) are watching her condition and remaining sleepless and considering the dhEvathAs as the refuge. Since they (animishar) are not sleeping even when the friends are sleeping, she considers them to be close confidantes and tells them. The dhEvathAs are recited along with the mothers in “*Ayum amarulagum thunjilum*” (if the mothers and the dhEvathAs slept). When the suffering increases, one will call “Oh mother! what will I do!” – this appears like that.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காப்பாரார் இவ்விடத்து? கங்கிருளின் நுண்துளியாய், சேட்பால தூழியாய்ச் செல்கின்ற கங்குல் வாய், தூப்பால வெண்சங்கு சக்கரத்தன் தோன்றானால், தீப்பால வல்வினையேன் தெய்வங்காள்! என்செய்கேனோ? Verse. Who [is there] to guard [me] in this place? In the depth of the night that goes on — [drizzling] a fine mist of thick darkness, [stretched] far off into an aeon — he of the pure-white conch and the discus appears not. O [you] gods! What shall I do, I of fiery, cruel karma? Commentary. (காப்பாரார்) In the night that goes on, attended by a [drizzle-]rain of great darkness (mahāndhakāra-varṣopeta) and become an endless aeon (yuga), he of the pure-white conch and the discus has failed to appear. Who [is there] to guard [me] in this place? — “O [you] gods! What shall I do, I of fiery, cruel karma?” — so she cries out, out of her boundless anguish (niravadhika-vyasana) — so she says.
+</details>
 </details>

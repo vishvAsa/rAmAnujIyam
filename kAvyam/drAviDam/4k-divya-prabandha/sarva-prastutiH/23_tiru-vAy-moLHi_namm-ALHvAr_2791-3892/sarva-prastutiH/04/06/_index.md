@@ -161,4 +161,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+In the preceding decade the Āḻvār's enjoyment was only a mental experience, not a union available through the external senses. Consequently he becomes utterly exhausted. By indirect representation (*anyāpadeśa*), he describes his state as one that others must recognize and remedy. A heroine once united with and now separated from the Lord lies senseless, just as Śrī Bharata swooned at Śṛṅgaverapura when he heard news of Śrī Rāma. Her family, distraught and ignorant both of the nature and cause of her affliction, consult a fortune-telling woman and ask, “What is her illness and what has caused it?” Trusting her words, they treat an external religious doctrine as their authority, take an extremely petty being as their deity, use objectionable substances as offerings, and begin a misguided ritual. Because of their love for the daughter, they hope she may somehow recover. But the girl's intimate friend knows both her illness and her true nature. The friend restrains them, saying, “Neither the illness nor its cure is what you imagine.” She identifies the illness as longing for Kṛṣṇa and directs them to save the girl through the singing of divine names and other practices well established in Śrīvaiṣṇava congregations.
+</details>
 </details>

@@ -523,6 +523,28 @@ At thirumAlirunjOlai, cochineal insects (a variety of moth), in red colour, have
 तिरुमालिरुंजोलैलो ऎर्रटि सीताकोक चिलुकलु तम रॆक्कलु विप्पुकॊनि अटु इटू ऎगुरुतुन्नायि. सीताकोक चिलुकलु पुष्पाल नुंडि तेनॆनु (पुष्पामृतं) तीसि त्रागुतायि. मंतर पर्वतमुतो क्षीर सागरान्नि चिलिकि देवतलकि अमृतान्नि प्रसादिंचिन सुंदरत्तोळुडैयान् (तिरुमालिरुंजोलैलो कॊलुवै उन्न भगवानुडु) अमृत रसं लांटि पिराट्टिनि पॊंदारु. अय्यो! अटुवंटि भगवानुडि प्रेम वललो नुंडि बयटपडुट मनकु साध्यमा?
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+All over Tirumāliruñcōlai the indragopa insects have risen and spread like bright red vermilion powder. Will I ever escape from the snare of the beautiful-shouldered One who once planted Mount Mandara and took the rich sweet essence?
+
+**English Translation of the Commentary**
+
+The sacred hill has become red with masses of **indragopa** insects, as though someone had scattered vermilion powder over the entire landscape. Their brilliant red immediately recalls the Lord’s lips and other red features. Because Āṇḍāḷ cannot see Him directly, the resemblance does not console; it multiplies the wound.
+
+She had hoped that at least the hill where He resides would sustain her. Instead, the Lord has allowed His own landscape to become another reminder of Himself. The commentary compares her condition to a person who escapes one net only to discover that a larger one has already been spread around the place of escape. **“Will I survive His snare?”** (*cuḻalai*) therefore refers to the divine strategy by which every path of thought turns back toward Him.
+
+The Lord is **“the beautiful-shouldered One who planted Mandara.”** At the churning of the milk-ocean He used the mountain as the churning rod and brought forth the rich nectar. The commentary dwells upon His shoulders because the labor of churning displays their strength and beauty. The gods sought nectar, but the devotee finds the Lord’s own form sweeter than the nectar He produced.
+
+**“He took the rich sweet juice.”** He secured amṛta for the devas, yet to Āṇḍāḷ He Himself is the more concentrated nectar. The irony is sharp: the one who knows how to produce and distribute life-giving nectar leaves her dying of separation.
+
+Thus the red insects, the mountain, the ocean-churning, the strong shoulders, and nectar all converge in a single accusation. His *saundarya* and *upakāra* are precisely what make it impossible for her to turn elsewhere. The “snare” is His beauty joined to His history of saving others.
+
+---
+</details>
 </details>
 ## ०२ पोर् कळिऱुपॊरुम्
 
@@ -754,6 +776,28 @@ thirumAlirunjOlai is the place where elephants, which are engaged in war, will f
 
 युद्ध एनुगुलु आडुकुंटू पोट्लाडुकुंटू उंडे प्रदेशं तिरुमालिरुंजोलै. अटुवंटि तिरुमालिरुंजोलै कॊंड लोयललो मल्लॆ तीगलपै उन्न मल्लॆ मॊग्गलु नाकु अळगर्ल तॆल्लटि चिरुनव्वुनि गुर्तु चेस्तुन्नायि. पडा (ऒक औषध गिंजलु) मॊक्कल पुव्वुलु दृढंगा निलबडि “नीवु ना नुंडि तप्पिंचुकोलेवु” अनि नन्नु चूसि नव्वुतू अन्नट्लुगा कनिपिस्तुन्नायि. ई कारणंगा नन्नु नेनु आपुकोलेकपोतुन्नानु. ओ मित्रमा! आतडि दिव्य तोमालनु (भुजालपैन वालि उन्न माल) गुर्तुचेसुकॊनि नेनु अनुभविंचिन क्षोभनि ऎवरिकि तॆलुपुकोवालि?
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+In the flower-filled outskirts of Māliruñcōlai, where battle-elephants clash, the jasmine creepers display their white smiles; the dark-hued growths stand there as though scolding and laughing at me. I cannot bear it. O friend, to whom can I take this quarrel caused by His garland?
+
+**English Translation of the Commentary**
+
+The hill’s luxuriance becomes a dramatic scene. Elephants clash; creepers flower; white jasmine blossoms open like rows of teeth in laughter. Dark vegetation beside them supplies the color of Kṛṣṇa’s body. To Āṇḍāḷ, nature appears to have assembled a living imitation of the Lord: darkness, white smile, garlands, fragrance, vigorous movement.
+
+The jasmine’s **“white smile”** is especially cruel. A smile ordinarily attracts and reassures. Here it seems to mock the woman whom the smiling Lord has left behind. The commentary reads the flowers as though they were conscious antagonists because extreme love projects the beloved’s agency upon whatever resembles Him.
+
+**“I cannot bear their scolding laughter.”** The language of rebuke indicates the shame of separation. The flowers seem to say, “He did not come to you; yet look how fully His beauty appears here.” Her own mind supplies the accusation.
+
+She turns to her companion: **“To whom can I complain?”** Normally a quarrel can be carried to an arbitrator. But the wrongdoer is the universal Lord; His garland, His hill, His flowers, and even her own heart are on His side. There is no independent court to which she can appeal.
+
+The phrase **“the quarrel made by His garland”** refers both to literal floral reminders and to the entire disturbance caused by His beauty and fragrance. His garland should be a token of grace; in absence, even its memory becomes an instrument of conflict. The friend can only hear the complaint, not resolve it.
+
+---
 </details>
 </details>
 ## ०३ करुविळैयॊण् मलर्
@@ -1000,6 +1044,28 @@ Oh beautiful *karuviLai* flowers (creeper with dark blue flowers)! Oh *kAyAmbU* 
 ओ अंदमैन अपराजित (मुदुरु नीलं रंगु पुव्वुलु) पुष्पालारा! ओ अल्लि पुष्पालारा! मीरु आ दिव्य तिरुमाल् यॊक्क दिव्य स्वरूपान्नि नाकु गुर्तु चेस्तुन्नारु. दयचेसि नेनु तप्पिंचुकुने मार्गान्नि चॆप्पंडि. पिराट्टि विलयाडे धृढमैन भुजालु वक्ष स्थलमुन्न वाडु, गुणसंपूर्णुडैन तिरुमालिरुंजोलै अळगर् ना इंट्लोकि प्रवेशिंचि बलवंतंगा ना चेयि पट्टुकॊनि ना गाजुलु दोचुकॊनि वॆळ्लिपोयाडु. इदि सरैनदेना?
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O shining karuviḷai flowers! O kāyā blossoms! You display the radiance of Tirumāl’s form. Tell me some way by which I may live. Is there any rule by which the Nampi of Tirumāliruñcōlai, whose strong shoulders engage in divine play, may enter these striped bangles and come seize them?
+
+**English Translation of the Commentary**
+
+The dark-blue flowers reproduce the Lord’s bodily color so exactly that merely seeing them is like being shown His form without being given His presence. Āṇḍāḷ therefore addresses them directly: if you insist on displaying Him, at least supply **a means of survival**.
+
+The commentary emphasizes the contradiction. A representation of the Lord should normally be auspicious; *sārūpya* should turn the mind toward Him and preserve it. But for one already at the limit of separation, resemblance without contact increases distress. The flowers must therefore assume responsibility for the effect of the image they present.
+
+The Lord is **Nampi**, the complete One, of Tirumāliruñcōlai, with **strong sportive shoulders**. Completeness means He lacks no power or virtue. If such a Lord fails to protect, inability cannot be the explanation. His very arms are celebrated for heroic and loving acts; they should now embrace rather than remain remote.
+
+Her **striped bangles** have begun to slip as she grows thin. She jokingly asks whether the Lord has a custom of **entering into the bangles and seizing them**. The physical cause is emaciation, but love attributes it to Him: He has stolen the bracelets because He stole the fullness of the arms that supported them.
+
+The question **“Is there such a way?”** allows both meanings: is there a way for her to survive, and is there a way for Him to come bodily and take possession of what is already His? The only true cure would be His arrival.
+
+---
+</details>
 </details>
 ## ०४ पैम् पॊऴिल्
 
@@ -1231,6 +1297,28 @@ Oh cuckoo birds which live in the expansive gardens! Oh peacocks! Oh beautiful *
 
 विशाल तोटललो निवसिंचे कोकिलारा! ओ नॆमळ्लारा! ओ अंदमैन पुत्रंजीविक (मुदुरु नीलं) पुष्पमा! ओ ताजा कस्तूरी पुष्पमा! मंचि रंगु सुवासनतो उन्न ओ काय पुष्पमा! द्रोहुललैन मी ऐदुगुरिकि अंदमैन तिरुमालिरुंजोलै अळगर्नि पोलिन अंदमैन रंगु ऎंदुकु उंदि? (नन्नु बाधपॆट्टडानिकेना?)
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O cuckoos living in the green groves! O peacocks! O radiant karuviḷai flowers! O fragrant dark fruits! O beautifully colored fragrant pūvai blossoms! You five are great sinners. What am I to do with the color of our Lord who stands in lovely Māliruñcōlai, which all of you bear?
+
+**English Translation of the Commentary**
+
+She now indicts an entire coalition of five: cuckoos, peacocks, dark flowers, dark fruit, and colored blossoms. Each reproduces some aspect of the Lord - hue, voice, graceful movement, fragrance, or beauty. Together they are **“five great sinners.”**
+
+The phrase humorously echoes the category of the five great sins, but the commentator explains the emotional logic. A sin is what destroys one’s welfare; these five objects, by forcing remembrance of Kṛṣṇa while withholding Him, destroy her capacity to live. Hence they receive a name normally reserved for grave moral transgression.
+
+The possessive **“our Lord”** is again important. She cannot escape by deciding that the form they imitate belongs to someone else. He is *Emperumān*, her Master by nature. That relationship is precisely why resemblance bites so deeply.
+
+**“What can I do with His color in you?”** She does not object to His color itself. She longs for it. The unbearable thing is its fragmentation among external objects. Dark blue on a flower, peacock sheen, black fruit, and living birds are not the dark body she can embrace. The world seems filled with copies while the original remains hidden.
+
+The verse thus exposes the limit of symbolic consolation. For the advanced lover, signs no longer substitute for presence. The signs themselves demand fulfillment.
+
+---
 </details>
 </details>
 
@@ -1466,6 +1554,26 @@ Oh swarm of beetles which are settled on flowers which appear like the beautiful
 
 नील मेघ वर्णुडु, अंदमैन कमलमुल वंटि ऎर्रनि नेत्रमुलुन्न वाडु, आह्लादकरमैन नंदन वनालतो निंडि उन्न तिरुमालिरुंजोलैलो कॊलुवै उन्न अळगर् ऎंबॆरुमानुडि यॊक्क सुंदर रूपंला कनिपिंचे अंदमैन पुष्पमुपै स्थिरपडिन भ्रमर समूहमा! ऒकरि नॊकरु ताकुतू प्रवहिंचे अंदमैन ओ सॆलयेरुलारा! आ सॆलयेरुललो उन्न ऎर्रटि तामर पुव्वुलारा! नेनु ऎवरिनि आश्रयिंचालो दयचेसि नाकु चॆप्पंडि.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O swarms of bees hanging over the flowers like the sacred form of the red-eyed dark cloud who stands in Tirumāliruñcōlai surrounded by lofty flowering groves! O clustered flower-pools! O red lotuses dwelling in those pools! Declare to me some refuge.
+
+**English Translation of the Commentary**
+
+The landscape now reproduces a complete icon. Dark swarms of bees suggest the cloud-colored body; red flowers and lotuses suggest His eyes; the flowering groves supply fragrance and ornament. Āṇḍāḷ can no longer isolate one tormenting resemblance. The whole hill is His form.
+
+She therefore changes the request: **“Tell me a refuge.”** In Śrīvaiṣṇava language, *śaraṇa* is not casual assistance. The true refuge is the Lord Himself. Yet the very objects that display Him stand between reminder and realization. She asks them to show the route from image to the One imaged.
+
+The Lord is **the red-eyed dark cloud**. Red eyes signify affection, majesty, and the intensity of His gaze; the dark body is cool and rain-bearing like a cloud. Such a form should relieve the heat of separation. Its reflected forms instead increase it.
+
+The commentary hears a doctrinal confession in her helplessness. She does not say, “I will save myself by austerity.” She asks for a refuge because she has no independent means. Even her speech to flowers is ultimately a form of *ananya-śaraṇatva* - having no shelter other than the Lord whose traces fill the hill.
+
+---
 </details>
 </details>
 ## ०६ नाऱुनऱुम् पॊऴिल्
@@ -1709,6 +1817,28 @@ emperumAn has completeness in his qualities and resides permanently in thirumAli
 सुवासनतो निंडिन सॆलयेरुलुन्न तिरुमालिरुंजोलैलो गुण संपूर्णुडैन ऎंबॆरुमानुडु नित्य निवासुडै उन्नाडु.  आ ऎंबॆरुमानुडिकि नूरु कुंडल वॆन्ननि ना वाक्कु द्वारा समर्पिंचानु. आपै,  ई पलुकुल द्वारा नूरु कुंडल चक्कॆर पॊंगलिनि समर्पिंचुकुन्नानु.  दिनदिनमु तन संपद ऎदिगिपोतुन्न अळगर् ऎंबॆरुमानुडु, ई रोजु ई ना रॆंडु समर्पणलनु दयतो स्वीकरिस्ताडा?
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+For Nampi of Māliruñcōlai with its fragrant groves, I have vowed and set apart one hundred vessels of butter; I have promised one hundred vessels filled with sweet akkāra-aṭisil. Will the Lord of rising auspicious fortune come today and accept these?
+
+**English Translation of the Commentary**
+
+After accusing nature, she turns to an act of offering. The Lord is **Nampi**, complete and self-sufficient; He does not need butter or sweet rice. The offering is therefore not meant to fill a lack in Him. It gives form to the devotee’s desire to serve and to see Him accept service.
+
+**One hundred vessels of butter** and **one hundred of akkāra-aṭisil** express abundance. Love refuses to calculate narrowly. The sweetness and richness of the offerings correspond to the sweetness of the Lord she seeks.
+
+The commentary carefully preserves the structure of a vow. She has **spoken, dedicated, and set them apart**. Her word to the Lord is serious; service promised to Him becomes His property. The question is whether He will come visibly to receive what already belongs to Him.
+
+**“Will He come today?”** The time-word carries the whole urgency of the decad. A future acceptance in some remote time cannot sustain the present body. She needs the Lord’s receiving presence now.
+
+The famous offering also illustrates a central Śrīvaiṣṇava principle: *kainkarya* is itself desired as the fruit. She does not bargain, “Give me liberation and I will feed You.” She wants Him to come so that she may feed Him, and His acceptance would itself be fulfillment.
+
+---
+</details>
 </details>
 ## ०७ इन्ऱुवन्दित्तनैयुम् अमुदुशॆय्दिडप्पॆऱिल्,
 
@@ -1943,6 +2073,28 @@ My lord azhagar resides permanently at thirumAlirunjOlai mountain where southerl
 दक्षिण दिश नुंडि सुवासनतो निंडिन  चल्लनि गालुलु वीसे तिरुमालिरुंजोलै कॊंडपै ना स्वामि अळगर् नित्य वासुडै उन्नाडु. आ अळगर् दयतो नूरु कुंडल वॆन्न मरियु नूरु कुंडल चक्कॆर पॊंगलिनि स्वीकरिस्ते, अंतटितो आगकुंडा, आतडु ना मनस्सुलो निवासुडै उंटे, नेनु वंदल वेल कुंडल वॆन्न मरियु चक्कॆर पॊंगलिनि समर्पिंचुकॊनि आतडिकि कैंकर्यालु चेस्तानु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+If He comes today and I obtain the joy of His eating all this, I will make each one into a hundred thousand offerings and thereafter perform service. If only the Lord who stands in Tirumāliruñcōlai, fragrant with the southern breeze, will come directly into the mind of me, His servant!
+
+**English Translation of the Commentary**
+
+The hundred becomes **a hundred thousand for each one**. This is not commercial escalation but the nature of service: when the Lord accepts a little, the servant’s desire to serve expands rather than concludes. Acceptance generates further *kainkarya*.
+
+**“And afterwards I will serve.”** The commentator treats this as decisive. The material offering is not the final goal. Butter and sweet rice are occasions; continuous service is the desired state. The verse therefore moves from food-offering to the soul’s permanent occupation.
+
+She identifies herself explicitly as **aḍiyēn**, the servant. Bridal love does not cancel ontological servitude. The lover’s embrace and the servant’s service are two expressions of the same exclusive belonging.
+
+**“Come directly into my mind.”** The word can suggest manifesting before her in a manner corresponding to the form held inwardly. She already thinks of Him constantly; the problem is the gap between internal remembrance and direct experience. She asks that He make the mental presence *nērpaṭa* - immediate, face-to-face, realized.
+
+The fragrant breeze at Tirumāliruñcōlai, earlier capable of tormenting a separated lover, is here gathered into the sacred setting of service. When the Lord becomes present, the same sensory world that wounded her will become an accessory to enjoyment.
+
+---
+</details>
 </details>
 ## ०८ कालैयॆऴुन्दिरुन्दु करिय
 
@@ -2173,6 +2325,28 @@ Flocks of black coloured sparrows, getting up early in the morning, are speaking
 नल्लटि पिच्चुकल मंदलु उदयान्ने लेचि, सर्वाधिपति अयिन तिरुमालिरुंजोलै प्रभुवु गुरिंचि, लेत मर्रि आकुपै पवलिंचि उन्न श्री द्वारकाधिपति गुरिंचि माट्लाडुकुंटुन्नायि. वाळ्ळु ‘पण’ संगीत रागालतो पाडुकुंटू आतडि राकनु प्रकटिस्तुन्नायि. इदि निजंगा जरुगुतुंदा?
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+At dawn the flocks of dark little birds rise and sing excitedly, announcing Māl’s coming. Is it true? Are they really speaking the word of Him who is Lord of the grove-covered hill, our Lord of Dvārakā, the great One who lay upon the banyan leaf?
+
+**English Translation of the Commentary**
+
+Birdsong at dawn sounds to her like an announcement: **“He is coming.”** Because longing converts every sound into possible news, she immediately asks whether the message is true. Hope itself has become dangerous; a false promise could destroy the little strength remaining.
+
+The birds are dark, again resembling Him. But unlike mute flowers, they possess voice. Their song can therefore be interpreted as actual speech. The commentator relishes the ambiguity between natural birdsong and divinely arranged omen.
+
+She identifies the one whose arrival they announce through three manifestations: **Lord of the grove-hill**, **Lord of Dvārakā**, and **the great One on the banyan leaf** at cosmic dissolution. Local deity, Kṛṣṇa of Dvārakā, and cosmic child are one. Her beloved is not confined to one episode of līlā.
+
+The banyan-leaf image especially magnifies the paradox: the Lord who holds the worlds within Himself can lie as a baby on a tiny leaf. If He can compress cosmic greatness into such accessibility, He can surely come to a waiting girl.
+
+The verse marks a turn toward hope. She is no longer only fighting reminders; she begins to hear creation itself as messenger of arrival. Yet she demands truth: the Lord she seeks is truthful, so news of Him must not be illusion.
+
+---
+</details>
 </details>
 ## ०९ कोङ्गलरुम् पॊऴिल्
 
@@ -2381,6 +2555,28 @@ thirumAlinjOlai has groves where the Indian malabar trees are flowering. I am re
 
 तिरुमालिरुंजोलैलो वृक्षाल तोटलु ऎन्नो उन्नायि, आ कॊंड लोयललो बंगारु पुष्प मालल क्रिंदकि वेलाडुतुन्न कॊन्न पुष्पाल मादिरिगाने  नेनु कूडा ऎटुवंटि उपयोगं लेकुंडा मिगिलिपोतुन्नानु. ऎंबॆरुमानुडि सुंदर दिव्य अदरमुलपै उंच बडिन श्री पंचजन्य शब्दं, आतडि शारंग विल्लु यॊक्क नारि (तीग) शब्दं ऎप्पुडु ना चॆविन पडुतुंदो? (ई पुष्पालनु तिरुमालिरुंजोलै अळगर् स्वामिकि समर्पिंचरु)
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+In Māliruñcōlai’s groves where kōṅku blossoms, I stand languishing together with the hanging golden garlands upon the koṉṟai trees. When will the sound of the conch blown at His flower-like sacred mouth and the twang of the string of the Śārṅga bow reach me?
+
+**English Translation of the Commentary**
+
+The golden clusters of the koṉṟai hang down heavily, and she sees her own exhausted posture in them. **“I stand drooping with them.”** Once again nature mirrors the heroine, but now the resemblance is not to Kṛṣṇa’s body; it is to her own waiting condition.
+
+What she longs to hear are two sounds of the Lord: **Pāñcajanya at His beautiful mouth** and **the string of Śārṅga**. The first recalls the intimacy praised in the seventh decad; the second proclaims heroic action. Mouth-sweetness and martial protection come together.
+
+The commentary reads the two sounds as assurances. The conch announces His presence and summons His people; the bow-string announces the destruction of obstacles. If both are heard, she can know not only that He has come but that nothing hostile can prevent the meeting.
+
+**“When will they reach me?”** Sound can cross a distance before visible form. In her extremity, even this preliminary contact would be enough to revive hope. The ear becomes the avenue of grace before the eye receives Him.
+
+The verse also gathers earlier motifs: the conch whose fortune she envied is now desired as herald; the hill whose flowers tormented her becomes the place from which the sound should come. Objects previously hostile are being reintegrated into expectation of union.
+
+---
 </details>
 </details>
 ## १० शन्दॊडु कारकिलुम्
@@ -2668,6 +2864,40 @@ nUpura gangai is a stream which is flowing past the banks on either side, with s
 
 रॆंडुवैपुला चंदनपु वृक्षालतो सुवासनलु वॆदजल्लुतू नूपुर गंग प्रवहिस्तुन्न तिरुमालिरुंजोलैलो अळगर् नित्य निवासुडै उंटाडु.  अंदमैन पुष्पालतो अलंकरिंचिन तन शिरोजालपै भ्रमरालु झंकारालु चेस्तुन्न आंडाळ्, तिरुमलिरुंजोलैलो भगवानुडिपै दयतो ई पदि पासुरालनु कूर्चिंदि. ई पदि पाशुरालनु पठिंचगल सामर्थ्यं उन्नवारु श्रीमन्नारायणुनि दिव्य चरणालनु पॊंदुतारु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Of the Beautiful One who stands in Māliruñcōlai, where the Silambāru descends carrying sandalwood and dark akil wood and striking against the broad banks, Kōdai of bee-thronged hair composed and spoke these ten refined Tamil verses. Those who master them will reach Tirumāl’s feet.
+
+**English Translation of the Commentary**
+
+The phalaśruti returns to the physical sacred geography. The **Silambāru** comes down the hill carrying fragrant sandal and *akil*, striking its banks. Fragrance, water, mountain, and movement create a fitting setting for **Sundara**, the Beautiful Lord.
+
+The Lord is now simply **“the Beautiful One.”** After an entire decad in which His beauty was refracted through insects, flowers, bees, birds, fruit, and sound, the source of all those attractions is named directly.
+
+Kōdai’s hair is described as surrounded by bees, a conventional sign of fragrance and beauty but also a fitting echo of the buzzing groves she addressed. The poet herself belongs to the sensuous world through which divine remembrance operates.
+
+**“Composed and spoke.”** The verses are deliberate theological-poetic construction, not uncontrolled complaint. They gather the experience of separation, helplessness, vowed service, hope, and sacred geography into *centamiḻ*, refined Tamil.
+
+The fruit is **reaching Tirumāl’s feet**. The decad’s movements through many sensory substitutes terminate in the feet themselves. To master these ten verses is to move from being trapped among reminders to attaining the one they signify. The promised result is not merely relief from worldly sorrow but direct relation to the Lord in service.
+
+# Tenth Tirumoḻi — **Kārkkōṭal Pūkkāḷ** (597–606)
+
+**Avatārikā**
+
+In the preceding decad Āṇḍāḷ reached Tirumāliruñcōlai through the objects that resembled the Lord and finally steadied herself by promising service to Him. Yet the desired direct attainment has still not occurred. Her life therefore hangs by the thinnest thread. Those around her try to protect her by turning her attention toward the flowers and other objects of the season, but these too become reminders of Him and intensify the separation.
+
+The commentary places this decad within the larger progression of the *Nācciyār Tirumoḻi*. When direct attainment fails, the lover first treats the world around her as messenger, companion, enemy, or medicine according to the changing pressure of *anurāga*. She quarrels with objects that resemble His complexion, smile, gait, weapons, and ornaments; she sends messages; she asks them to stop tormenting her; and sometimes she takes comfort from the thought that all of them are His property. In every case the movement is governed not by ordinary attachment but by the soul's natural relation of *śeṣatva* to its Lord.
+
+At the end of the preceding decad she had remembered her birth as the daughter of Viṣṇucitta, Periyāḻvār. That recollection becomes decisive here. If her own longing, petitions, vows, and appeals are insufficient, her *ācārya-sambandha* cannot fail. The commentary explains the *ācārya* as a **ghaṭaka**, a mediator who brings the soul and the Lord together. One who is received through the relationship of such an ācārya does not depend upon the strength of personal accomplishment. Thus the decad begins with the apparent hostility of flowers and ends with confidence in Periyāḻvār's power to bring “his Lord” to her.
+
+The commentator also preserves the paradox of her anger. She rebukes flowers, cuckoos, peacocks, rain, and sea, but these things have no independent power. Their ability to torment derives from their resemblance to Him and therefore ultimately from Him. When she asks, “To whom can I complain?” the theological answer is that there is no jurisdiction outside the Lord. His *vibhūti* is His; her heart is His; she too is His. The complaint must finally return to the very One against whom it is made.
+
+---
 </details>
 </details>
 

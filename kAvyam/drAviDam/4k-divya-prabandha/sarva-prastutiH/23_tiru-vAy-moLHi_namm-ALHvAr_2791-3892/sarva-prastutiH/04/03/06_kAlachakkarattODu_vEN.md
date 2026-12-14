@@ -301,4 +301,32 @@ See nampiLLai‘s vyAkyAnam.
 - *kurai kazhalE* – kurai can mean vastness, which indicates enjoyable nature of the divine feet; it can also mean the sound of ornaments \[decorating the feet\]. Why is AzhwAr saying “*vArAyAgilum kOlamAm*” (even if you don’t come, your divine feet are my decoration)? AzhwAr says “You should not avoid coming here. But if that happened \[you did not arrive\], this is my thinking”. AzhwAr is saying “you have pushed me to such a state \[of deep attachment towards you\]”. Naturally, AzhwAr would say “*ninnalAl ilEn kAN*” (I won’t exist without you).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காலசக்கரத்தொடு வெண்சங்கம் கையேந்தினாய், ஞால முற்று முண்டுமிழ்ந்த நாராயணனே! என்றென்று, ஓலமிட்டு நானழைத்தால் ஒன்றும் வாரா யாகிலும், கோலமாமென் சென்னிக்குன் கமலம் அன்ன குரைகழலே. Verse. “O you who bear in your hand the [Time-]wheel discus (kāla-cakra) and the white conch! O Nārāyaṇa who swallowed and spewed forth the whole world!” — so, again and again, though, when I cry aloud and call, you come not at all — yet your lotus-like, resounding-anklet feet are the very adornment for my head. Commentary. (காலசக்கரத்தொடு) You have united with me in such wise that even you, [though] omniscient (sarvajña) and all-powerful (sarva-śakti), cannot part [from me] — so he says. That is: though you — endowed with the divine weapons, conch, discus, and the rest (śaṅkha-cakrādi-divyāyudha-upeta), whose nature is to destroy the enemies of those who resort to you, and endowed with the auspicious qualities of compassion, good-heartedness, gracious accessibility, and the rest (kāruṇya-sauhārdasauśīlyādi-kalyāṇa-guṇa) — should not [outwardly] unite with me thus, yet you have made me such that your very existence (sattā) is to me the object of all enjoyment (sarva-bhogya). This too may be [the meaning].
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+காலசக்கரத்தொடு வெண்சங்கம்கையேந்தினாய்
+ஞாலமுற்றும்உண்டுமிழ்ந்த நாராயணனே என்றென்று
+ஓலமிட்டுநானழைத்தால் ஒன்றும்வாராயாகிலும்
+கோலமாம்என்சென்னிக்கு உன்கமலமன்னகுரைகழலே.
+
+**IAST transliteration**
+
+kālacakkarattoṭu veṇcaṅkamkaiyēntiṉāy
+ñālamuṟṟumuṇṭumiḻnta nārāyaṇaṉē eṉṟeṉṟu
+ōlamiṭṭunāṉaḻaittāl oṉṟumvārāyākilum
+kōlamāmeṉceṉṉikku uṉkamalamaṉṉakuraikaḻalē.
+
+**Verse translation:** O Nārāyaṇa, bearing in your hands the wheel of Time and the white conch, swallowing and emitting the whole world! Even though you do not come when I call and cry out for you repeatedly, your lotus-like, resounding ankleted feet are the ornament of my head.
+
+**Commentary — introductory note:** Even if the Lord, though so affectionate, does not unite with him, his very existence becomes the Āḻvār’s sustenance and enjoyment. Why does the Āḻvār speak of his own loving attachment? Because the Lord’s excess of affection has itself made the Āḻvār affectionate toward him.
+
+**Commentary — detailed explanation:** You hold the divine discus, whose nature is to destroy opponents, and the white Pāñcajanya, whose whiteness is the complementary opposite of your dark complexion. I call upon you, describing this beauty, and call you the loving protector of the world, who swallows and emits all things that belong to him, extending at each proper time the protection suited to their condition. Yet even though you do not come when I cry out, “Nārāyaṇa!” your deeply desirable sacred feet remain my enjoyment.
+</details>
 </details>

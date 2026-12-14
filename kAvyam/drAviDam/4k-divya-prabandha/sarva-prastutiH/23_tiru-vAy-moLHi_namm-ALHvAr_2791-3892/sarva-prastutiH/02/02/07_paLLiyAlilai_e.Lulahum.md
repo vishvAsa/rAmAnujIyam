@@ -282,4 +282,22 @@ See nampiLLai‘s vyAkyAnam.
 - *uLLuL … karuththE* – I have told whatever I have seen, but there is much more which cannot be known by anyone in his mind. Who will know that?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பள்ளியாலிலை யேழுலகும் கொள்ளும், வள்ளல் வல்வயிற்றுப் பெருமான், உள்ளுளா ரறிவார் அவன்றன், கள்ளமாய மனக்கருத்தே. Verse. The bounteous Lord of the mighty belly who, reclining upon the banyan leaf, holds within it all the seven worlds — who among those who dwell within him can know the secret, wondrous intent of his mind? Commentary. (பள்ளி ஆலிலை) He who possesses the supreme munificence of granting room to all the worlds (sarva-lokāvakāśa-pradatva-paramaudārya), holding all the worlds within his own belly that is able to sustain them all (sarva-loka-bharaṇasamartha), reclines graciously upon the banyan leaf. To the divine sportive deeds of this Lord — the very marks of his supreme lordship (sarveśvaratva-cihna-bhūta-divyaceṣṭita) — is there any end? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The Lord reclines upon a banyan leaf; His bountiful, mighty stomach contains all seven worlds. Who could fathom within their minds the wondrous, unfathomable intention of His heart?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The seventh verse describes His otherwise impossible form of resting on a banyan leaf (*vaṭa-dala-śayana*) and thereby establishes that He alone is Lord.
+
+**Vyākhyāna:** “Containing all the seven worlds”: He is the Lord whose stomach protects the universe and is still spacious even after the whole world has entered it. “Who could know in his heart?” No one can know the astonishing workings of His mind. His inward intention is bottomless, beyond anyone's comprehension and hidden from view.
+</details>
 </details>

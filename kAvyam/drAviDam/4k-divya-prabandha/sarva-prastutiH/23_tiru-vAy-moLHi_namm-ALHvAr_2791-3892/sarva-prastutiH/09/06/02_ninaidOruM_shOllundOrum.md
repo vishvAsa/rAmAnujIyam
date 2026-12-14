@@ -279,4 +279,11 @@ See nampiLLai‘s vyAkyAnam.
 - *unakku* – To you who are the apt lord. AzhwAr is saying about the way emperumAn humbly interacted with him by saying “*Atcheyyum nIrmai*” due to his (AzhwAr’s) humility \[as it was an intimate, confidential interaction\]. While emperumAn humbly interacted with AzhwAr, AzhwAr is saying in this manner, to not lose this opportunity of expression as well. When embAr was asked “Why is AzhwAr saying that he does not know how to serve emperumAn, while it was emperumAn who humbly served AzhwAr?” embAr replies “will he lose this opportunity of expression also?”
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நினைதொறுஞ் சொல்லுந்தொறும் நெஞ்சிடிந்துகும் வினைகொள் சீர் பாடிலும் வேமெனதாருயிர் சுனைகொள் பூஞ்சோலைத் தென்காட்கரை யென்னப்பா!
+
+நினைகிலேன் நான் உனக்காட் செய்யும் நீர்மையே. Verse. At every thought, at every telling, my heart shatters and drips away; even to sing [your] deed-laden glory, my dear life burns. O my Father of southern Kāṭkarai of flowery groves with mountainpools! I cannot [even] think of the manner of doing service to you. Commentary. (நினைதொறும்) When I think, or tell, or sing these qualities of yours — able to remove the sorrows (duḥkha) of all — both my heart and this self (ātman) melt away. "What have I done in your regard, that you should be undone (īṭu-paḍukai) thus?" [If it be asked:] Can I [even] bear to think of the deeds you graciously did in my regard, coming [saying,] "We take you as [our] servant"? — so he says.
+</details>
 </details>

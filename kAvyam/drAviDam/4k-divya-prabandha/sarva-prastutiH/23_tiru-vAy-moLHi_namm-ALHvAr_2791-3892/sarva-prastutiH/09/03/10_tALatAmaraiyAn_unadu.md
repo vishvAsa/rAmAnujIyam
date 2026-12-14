@@ -234,4 +234,11 @@ See nampiLLai‘s vyAkyAnam.
 - *nALum …* – Even if all the times to come are combined and presented to me, to let me praise you, is your Seela guNam such that it could be easily praised to the full extent?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தாளதாமரையான் உனதுந்தியான் வாள்கொள் நீள் மழுவாளி உன்னாகத்தான் ஆளராய்த் தொழுவாரும் அமரர்கள் நாளும் என் புகழ் கோ உன சீலமே ? Verse. He of the stalk-lotus [Brahmā] is upon your navel; the wielder of the bright, long axe [Rudra] is upon your body; and even those who worship [you] as servants are the immortals — [so] how am I, day by day, to praise your gracious condescension (sīlam), [that stoops even to me]? Commentary. (தாள தாமரையான்) So that all the shyness (kūccam) that had arisen in him about doing service at his sacred feet — through his contemplation of his own unworthiness (an-
+
+arhatā-anusandhāna) — might depart, [the Āḻvār,] beholding the boundless quality of gracious condescension (niravadhika-sauśīlyaguṇa) of Tiruvēṅkaṭamuṭaiyāṉ, out of delight (prīti) praises that quality — so he does.
+</details>
 </details>

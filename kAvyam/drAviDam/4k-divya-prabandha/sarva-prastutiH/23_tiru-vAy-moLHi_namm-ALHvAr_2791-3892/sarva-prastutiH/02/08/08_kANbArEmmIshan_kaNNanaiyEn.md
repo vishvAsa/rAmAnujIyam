@@ -298,4 +298,22 @@ After saying his activities are difficult to understand, AzhwAr further says tha
 - *parandhu uLanAm engumE* – When he is pervading, he pervades everywhere without leaving any space. This being the case, how can any of the objects which are pervaded by bhagavAn, comprehend emperumAn who is pervaded everywhere?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காண்பாரா ரெம்மீசன் கண்ணனை யென் காணுமாறு, ஊண் பேசிலெல்லா வுலகுமோர் துற்றாற்றா, சேண்பால வீடோ வுயிரோ மற்றெப்பொருட்கும், ஏண்பாலும் சோரான் பரந்துளனா மெங்குமே. Verse. Who can behold our Lord Kaṇṇaṉ? In what wise is he to be beheld? If one speaks of his “eating,” all the worlds together are but a single morsel [and even so not enough]; whether the far-off Release, or the [individual] soul, or any other thing whatsoever — at no point does he fail; he is spread out, present everywhere. Commentary. (காண்பார்) Is the supreme lordship (sarveśvaratva) of the Lord — who is able to swallow and to govern the whole world (sarva-jagan-nigaraṇa-niyamanasamartha) — within the compass of anyone's [full] knowing? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Who can see our Lord Kṛṣṇa? What is the means of seeing Him? If one speaks of food, all the worlds together are not sufficient for one morsel of His meal! He transcends the lofty abode, yet pervades everywhere, failing no being or thing, free or bound.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** No finite being can measure even any one of His wondrous deeds.
+
+**Vyākhyāna:** “Who can behold our Kṛṣṇa?” No creature of limited power is equal to beholding the Supreme Lord in His full measure. His nature is so immeasurable that no finite intellect can encompass Him. “If one speaks of food”: When at dissolution He receives the worlds into His divine stomach, the whole universe does not amount even to a single proper mouthful. This is one illustration of His incomprehensibility. “The high realm and all selves”: Whether one considers the eternal beings in *paramapada*, whose nature is boundless excellence, or the essential nature of liberated selves, or beings still bound within *saṃsāra*, including animals and all other objects—He pervades them all without leaving a single place unoccupied.
+</details>
 </details>

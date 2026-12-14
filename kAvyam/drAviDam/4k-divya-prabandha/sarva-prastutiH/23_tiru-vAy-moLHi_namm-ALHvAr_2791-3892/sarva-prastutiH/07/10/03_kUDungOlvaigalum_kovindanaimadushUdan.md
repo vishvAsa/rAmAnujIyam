@@ -252,4 +252,9 @@ See nampiLLai‘s vyAkyAnam.
 - *vAykkungol nichchalumE* – Will I get to eternally enjoy with the SrIvaishNavas there?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கூடுங்கொல்? வைகலும் கோவிந்தனை மதுசூதனைக் கோளரியை ஆடும் பறவை மிசைக் கண்டு கைதொழுதன்றி யவனுறையும் பாடும் பெரும்புகழ் நான்மறை வேள்வியைந்து ஆறங்கம் பன்னினர்வாழ் நீடுபொழில் திருவாறன்விளைதொழ வாய்க்குங்கொல்! நிச்சலுமே. Verse. Shall it come to be? — day by day (vaikalum), beholding Kōvindaṉ, Madhusūdaṉa, the mighty man-lion (kōḷ-ari), upon the dancing bird [Garuḍa], and worshipping [him] with folded hands; and, more, [beholding] Tiruvāṟaṉviḷai of the long groves, where he abides, and where the divine folk (divya-jana) live — [they who] recite the great-famed four Vedas, [perform] the five sacrifices (vēḷvi), and expound the six aṅgas — shall I be granted to worship [it], daily (niccalum)? Commentary. (கூடுங்கொல்) [Not merely] the worshipping with folded hands, beholding the manner in which the Lord — possessed of the auspicious qualities of gracious accessibility, tender love, and the rest (sauśīlya-vātsalyādi-kalyāṇa-guṇa-viśiṣṭa) — is enshrined upon Periya Tiruvaṭi (Garuḍa); [but, more,] shall I be granted to worship, daily (niccalum), Tiruvāṟaṉviḷai — where live the divine folk (divya-jana) [who are] foremost among the knowers of all the Vedas with their [six] aṅgas (sāṅga-sakala-veda-vidagresara), of the nature of performing the five great sacrifices and the rest, of the form of the worship of the Supreme Person for that [Veda's] sake (tad-artha-paramapuruṣārādhana-rūpa-pañca-mahā-yajñādy-anuṣṭhāna-śīla), and [which is] a goal (prāpya) even for him [the Lord]? — so he says.
+</details>
 </details>

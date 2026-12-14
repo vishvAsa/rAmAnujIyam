@@ -311,4 +311,24 @@ See nampiLLai‘s vyAkyAnam.
 - *viNNOr veRpanE* – Though he is presenting himself equally for both nithyasUris and samsAris, thirumalai is owned by nithyasUris. As in the case of paramapadham which is called as “*vAnavar nAdu*” (land of the nithyasUris/mukthas – thiruvAimozhi 3.9.9), here it is said “*viNNOr veRpu*” (the mountain of the nithyasUris/mukthas). nithyasUris meditate upon emperumAn‘s simplicity in presenting himself for the monkeys etc., in the forest as highlighted in nAnmugan thiruvanthAdhi 47 “*kAnamum vAnaramum*” (forests, monkeys) and become immersed in him – thus AzhwAr declares thirumalai belongs to such nithyasUris.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Being ever the [guiding] eye for the folk of earth and of heaven — He of cool, abounding Vēṅkaṭam, the celestials’ own hill. (Kaṇṇāvān)  Over  and  above  that  sovereignty,  He possesses the great wealth of standing on the Sacred Hill (Vēṅkaṭam) — being alike the very eye (dṛṣṭi-bhūta, that by which they see and are guided) for the unwearying immortals and for the souls of this world, and being attainable (prāpya) even to the unwearying immortals, he says.
+
+TRANSLATOR’S NOTE Vēṅkaṭam (Tirumalai–Tirupati) is, in Śrīvaiṣṇava thought, the meeting-point of the two realms: the same Lord who is remote in Vaikuṇṭha stands here on a hill, equally the ‘eye’ — the guide and object of sight — for gods above and souls below.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He is always the eye of the people of earth and heaven—the Lord who stands upon cool Veṅkaṭa, the divine hill cherished by the immortals.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the third verse he says that the Lord graciously stands upon Tirumalai in order to unite with both classes, bound beings and eternally free or liberated beings.
+
+**Vyākhyāna:** “Eye ...”: He is forever the very sight of beings dwelling in *saṃsāra* as well as the eternally perfect; another reading means “He who is our eye.” “Cool Veṅkaṭa ...”: The Lord stands on Tirumalai, which soothes His own weariness because He is close to the beings needing protection, and which is the supreme object of attainment for the tireless immortals.
+</details>
 </details>

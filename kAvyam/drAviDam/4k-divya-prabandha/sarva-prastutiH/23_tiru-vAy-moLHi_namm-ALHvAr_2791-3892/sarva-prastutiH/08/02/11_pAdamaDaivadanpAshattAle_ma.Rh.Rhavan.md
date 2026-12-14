@@ -304,4 +304,11 @@ See nampiLLai‘s vyAkyAnam.
 - *thAmE* – \[They need not depend on ISvara\] They will be the chief for both material and spiritual realms.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பாதமடைவதன் பாசத்தாலே மற்றவன் பாசங்கள்முற்ற விட்டுக் கோதில்புகழ்க் கண்ணன் தன்னடிமேல் வண்குருகூர்ச் சடகோபன் சொன்ன தீதிலந்தாதி யோராயிரத்துள் இவையுமோர்பத்து இசையொடும்வல்லார் ஆதுமோர்தீதிலராகிஇங்குமங்குமெல்லாம்அமைவார்கள்தாமே. Verse. By the longing to reach his feet, and letting go utterly all other bonds (pācam) — upon the feet of Kṛṣṇa of flawless glory, Caṭakōpaṉ of bounteous Kurukūr uttered these blameless antādi verses. Among the thousand, those who can [master] these ten too, with their music, become free of every ill, and are made whole in every way, here and hereafter. Commentary. (பாதமடைவதன்) By the longing to reach the sacred feet, having relinquished without remainder (niśśeṣa) attachment to objects other than those feet (tad-vyatirikta-viṣaya-saṅga) — upon the feet of Kṛṣṇa, who possesses the auspicious qualities that turn one away from attachment to all objects other than himself (sva-vyatirikta-sakala-viṣaya-saṅganivartaka), Caṭakōpaṉ of bounteous Kurukūr uttered this faultless (niravadya) Tiruvāymoḻi. Those able [to master] it become free of every sorrow (nirasta-samasta-duḥkha) and complete (paripūrṇa) in every way, both here and there — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 8 . 3 திருவாய்மொழி எட்டாம் பத்து Eighth Pattu · Decade 3
+</details>
 </details>

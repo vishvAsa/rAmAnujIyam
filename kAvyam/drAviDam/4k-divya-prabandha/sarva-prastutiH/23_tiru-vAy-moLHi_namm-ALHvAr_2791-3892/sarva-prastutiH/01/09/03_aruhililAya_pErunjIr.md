@@ -386,4 +386,22 @@ See nampiLLai‘s vyAkyAnam.
 - *udanE* – He does not treat me differently thinking that he is supreme etc. He even addresses the concerns of nithyasUris from my close proximity.  In previous decad, AzhwAr  said emperumAn showed his attachment towards me just as he shows his attachment towards paramapadham; now, he says emperumAn engages with him in all the different ways by which he engages with all the residents of srI vaikuNtam.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+He of great, undiminishing glory; primal First of the immortals; of dark, fair blue-hued form; of red-lotus eyes; who gladly mounts the battle-winged bird; the sole Consort of the Flower-Lady — having given the savour of a unique refuge, He departs not: He is one with me. (Arugalilāya) Our Lord — endowed with auspicious, boundless, countless qualities opposed to all that is to be shunned; sovereign of the unwearying immortals; full of unlimited auspicious qualities such as matchless beauty, fragrance, tenderness, loveliness, and youth; having the great bird for His divine mount; the Consort of Śrī (śriyaḥ-pati) — came to my side, and thereafter did not unite with me in only one manner and then leave; He united with me in every possible way, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The eternal source of the glorious immortals, free from decay, whose good body is deep blue and whose eyes are red lotuses, who joyfully mounts the bird of powerful wings and is the unique Lord of the earth's divine Lady—He has given me the taste of every form of union and never leaves my side.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the third verse he says that the Lord granted him the enjoyments of union in every manner, unlike the several Consorts and other devotees who each enjoy a particular manner, and became one who never abandons him.
+
+**Vyākhyāna:** “Free from decline ...”: He is opposed to all defects, filled with great auspicious qualities, and the source of the being, continuance, nourishment, and everything else of the tireless immortals. He has the unique dark, lustrous colour of His divine body. “The bird with combative wings ...”: Mounted joyfully upon Garuḍa, whose divine wings remain uplifted through the overflowing joy of having been accepted into His service. He is distinguished as the Lord of Periya Pirāṭṭi. “Arukal” means decay or diminution.
+</details>
 </details>

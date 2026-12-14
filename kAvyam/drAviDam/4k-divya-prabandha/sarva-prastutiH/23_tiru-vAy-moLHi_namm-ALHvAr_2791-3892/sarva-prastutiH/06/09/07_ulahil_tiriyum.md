@@ -258,4 +258,9 @@ See nampiLLai‘s vyAkyAnam.
 - *aruLAyE* – As I have the prerequisite (not having anything in me), what stops you from bestowing your mercy! As said in sthOthra rathnam 24 “*anuththamam pAthram idham dhayAyA:*” (You now have the best recipient for your mercy).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உலகில் திரியுங் கருமகதியாய் உலகுமாய் உலகுக்கே யோருயிருமானாய் ! புறவண்டத்து அலகில் பொலிந்த திசை பத்தாய அருவேயோ ! அலகில் பொலிந்த அறிவிலேனுக்கருளாயே. Verse. Being [the inner Self of] the deed-course (karma-gati) that goes on in the world; being the world [itself]; being the one soul (uyir) for the [whole] world! O formless one (aru) who are [the inner Self of] the ten quarters resplendent, beyond measure, in the outer cosmic-egg! Show grace to me, the witless one (aṟivilēṉ), [wandering] resplendent [in error] beyond measure! Commentary. (உலகில் திரியும்) The sacrificial and all [other] rites, the yāga and the rest (yāgādi-sarva-kriyā), performed (anuṣṭhīyamāna) as [being] the means to a desired human end  (svābhimata-puruṣārtha-sādhanatvena);  and  the  world  (loka)  fitted  to  that performance of rites (kriyānuṣṭhānānuguṇa); and the souls, the performers of rites (kriyānuṣṭhātṛ) present in that world; and the released souls (muktātman), present outside the [cosmic-]egg, of knowledge un-contracted by karma (karmabhir asaṅkucita-jñāna), and innumerable — is not all this dependent on your will (saṅkalpāyatta)? Therefore, there is no [saving] act [possible] by me. To me, who am without a whiff of the knowledge that is the means to beholding you (tvad-darśanopāya-viṣaya-jñāna-gandha), show yourself by your boundless grace (niravadhika-kṛpā)! — so he says.
+</details>
 </details>

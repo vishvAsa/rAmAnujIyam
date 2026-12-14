@@ -266,4 +266,9 @@ When asked “what are you going to do now?”, AzhwAr says “Is there anything
 - *avarE ini AvArE* – I don’t need to worry about such relationships which cause suffering. subAla upanishath “*mAthA pithA …*” (SrIman nArAyaNa is the mother, father, brother etc). SrI rAmAyaNam ayOdhyA kANdam 58.31 “*aham thAvath …*” (lakshmaNa to sumanthra – I do not consider dhaSaratha chakravarthi as my father. I consider SrI rAma to be my brother, master, all relatives and father).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மேலாத் தேவர்களும் நிலத்தேவரும் மேவித்தொழும், மாலார் வந்தினநாள் அடியேன் மனத்தே மன்னினார், சேலேய் கண்ணியரும் பெருஞ்செல்வமும் நன்மக்களும், மேலாத் தாய்தந்தையும் அவரேயினி யாவாரே. Verse. Māl, whom the exalted celestials [the eternals] and the earth-gods [the Vaiṣṇavas] draw near and worship, has come these [recent] days and abides firm in the heart of me, his servant. The women of carp-like eyes, and great wealth, and good children, and exalted mother and father — henceforth all these He alone shall be [to me]. Commentary. (மேலாத் தேவர்களும்) The Lord — worshipped both by the eternallyestablished beings (nitya-siddha-puruṣa), and by the divine persons (divya-puruṣa) who, though dwelling in the land of [ritual] works (karma-bhūmi) and conjoined with material nature (prakṛti-saṃsṛṣṭa), have Him as their sole enjoyment (svānubhavaika-bhoga) — has these [recent] days come to abide firm in the heart of me, his servant. Henceforth, at all times, He alone shall be to me the carp-eyed women, and great wealth, and good children, and exalted mother and father, and all else besides — so he says.
+</details>
 </details>

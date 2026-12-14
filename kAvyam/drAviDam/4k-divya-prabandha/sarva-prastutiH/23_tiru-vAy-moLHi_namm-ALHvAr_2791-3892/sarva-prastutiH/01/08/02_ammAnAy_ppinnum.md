@@ -291,4 +291,22 @@ See nampiLLai‘s vyAkyAnam.
 - *pinnum emmANbum AnAn* – Not just stopping with that avathAram, he assumed many other avathArms as explained in srI bhagavath gIthA 4.5  “*bahUni mE vyathIthAni…*” (Oh destroyer of enemies (arjuna)! I have also taken many births and you have too. I remember all my births but you do not). *mANbu* means beauty; the beauty of manifesting supremacy in human form is glorified here.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Being the Master, and moreover becoming every kind of glory — He of the large red eyes, Kṛṣṇa, who tore open the fierce horse’s mouth. (Ammānāy) Over and above that eternally-established sovereignty, He came to possess boundless sovereignty in the  form  of  countless  divine  descents (asaṅkhyeya-divyāvatāra), he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Our Lord became the Master, and beyond that assumed still more splendour—red-eyed Kṛṣṇa who tore apart the mouth of the fierce horse-demon!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The second verse describes the Lord's union with His devotees still in *saṃsāra*.
+
+**Vyākhyāna:** “Becoming Lord, and moreover ...”: Although He already possesses the eternal domain mentioned in the preceding verse, He acquired every further excellence. “Excellence” (*māṇpu*) here denotes His divine incarnations. “The fierce beast ...”: After effortlessly tearing open the mouth of the cruel horse-demon Keśin, His divine eyes became red and expanded in delight.
+</details>
 </details>

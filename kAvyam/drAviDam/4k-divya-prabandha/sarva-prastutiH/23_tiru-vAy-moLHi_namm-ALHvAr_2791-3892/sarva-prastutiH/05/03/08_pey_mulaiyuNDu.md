@@ -266,4 +266,9 @@ Now we are not desiring to get in touch with him for our own sake, but
 - *annaiyar nANavE* – Right in front of the mothers who blame both of us as in “After being separated, she is not being patient for him to come on his own, and he too delayed his arrival”; they should be ashamed and put their heads down seeing emperumAn feeling shameful thinking “I have delayed so much that she even set out to engage in madal” as said in SrI rAmAyaNam AraNya kANdam 10.9 “*hrIrEshAhi mamAthulA*” (I am feeling immensely ashamed) and they should say “How could we have blamed such emperumAn?”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பேய்முலை யுண்டு சகடம் பாய்ந்து மருதிடைப் போய் முதல் சாய்த்து, புள்வாய் பிளந்து களிறட்ட, தூமுறுவல் தொண்டை வாய்ப் பிரானை யெந்நாள் கொலோ, யாமுறுகின்றது தோழீ! அன்னையர் நாணவே? Verse. The Benefactor of the pure smile and the toṇḍai[-red] mouth — who sucked the demoness's breast, kicked [through] the cart, went between the marutu-[trees] and felled [them] at the root, split the [demon-]bird's beak, and slew the [rut-]elephant — on what day [shall it be], O friend, that we attain [him], so that the mothers are [made] ashamed? Commentary. (பேய் முலை) On what day [shall it be], O friend, that we attain the Benefactor — whose sole nature is the destruction of the enemies of those who resort to him: Pūtanā, Śakaṭa, the twin arjuna-trees, Kuvalayāpīḍa, and the rest (pūtanā-śakaṭayamaḷārjuna-kuvalayāpīḍa-prabhṛty-āśrita-virodhi-nirasanaika-svabhāva) — so that the mothers, ashamed [to think] “to say of him, of all beings, that he is devoid of the qualities of amorousness, tender love, compassion, and the rest (praṇayitva-vātsalyakāruṇyādi-guṇa-rahita)!”, cannot [so much as] lift up their heads? — so she says.
+</details>
 </details>

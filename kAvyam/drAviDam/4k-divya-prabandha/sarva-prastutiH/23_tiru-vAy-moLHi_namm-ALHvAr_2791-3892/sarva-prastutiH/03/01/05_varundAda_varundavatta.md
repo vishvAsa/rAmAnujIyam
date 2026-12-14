@@ -283,4 +283,38 @@ See nampiLLai‘s vyAkyAnam.
 - *varungAlam* … – How is it possible for me to comprehensively explain the auspicious qualities of yours, protecting all the worlds in a stable manner, being the controller at all times (past, present and future)? First two lines explain the greatness of your divine forms. Subsequently your presence as the one who can visualize everything at once and you being the protector are explained. Among these what can I speak about comprehensively?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வருந்தாத அருந்தவத்த மலர்க்கதிரின் சுடருடம்பாய், வருந்தாத ஞானமாய் வரம்பின்றி முழுதியன்றாய், வருங்காலம் நிகழ்காலம் கழிகாலமாய், உலகை ஒருங்காக அளிப்பாய் சீர் எங்குலக்க ஓதுவனே? Verse. Having a radiant body like a blossoming ray [gained] of unstriven, rare austerity; being knowledge that never toils; being fashioned whole, without limit; being the coming time, the present time, and the time gone by — you who cherish the world all as one: where shall I ever end the telling of your glory? Commentary. (வருந்தாத) Where shall I ever finish telling the qualities of you — who possess a sacred body supremely auspicious (atikalyāṇa), natural (svābhāvika), and of boundless radiance (niratiśaya-tejomaya), such that one wonders “by what austerity (tapas) was it gained?”; who are endowed with natural, unshrinking divine knowledge (svābhāvika-asaṅkucita-divya-jñāna); and whose sole nature at all times, unvaryingly, is the protection of all souls (sarvātma-rakṣaṇaika-svabhāva)? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வருந்தாத அருந்தவத்த மலர்கதிரின்சுடருடம்பாய்*
+வருந்தாதஞானமாய் வரம்பின்றிமுழுதியன்றாய்*
+வருங்காலம்நிகழ்காலம் கழிகாலமாய்* உலகை
+ஒருங்காக அளிப்பாய்சீர் எங்கு உலக்க ஓதுவனே.
+
+**IAST-style transliteration**
+
+varuntāta aruntavatta malarkatiriṉcuṭaruṭampāy*
+varuntātañāṉamāy varampiṉṟimuḻutiyaṉṟāy*
+varuṅkālamnikaḻkālam kaḻikālamāy* ulakai
+oruṅkāka aḷippāycīr eṅku ulakka ōtuvaṉē.
+
+**English translation of the pāsuram**
+
+Your radiant body is the effortless fruit of supreme austerity, your knowledge is free from painful striving, and you are boundlessly complete. You are past, present, and future, protecting the worlds together throughout all three times. How could I ever recount your virtues to their end?
+
+**English translation of the commentary — Avatārikā**
+
+If the Lord asks, “If the unknowing world cannot speak of me, could you?” the Āḻvār answers: “I cannot finish describing you, who have limitless qualities, dominion, and every other excellence.”
+
+**English translation of the commentary — Vyākhyāna**
+
+“The effortless…”: your divine body, blazing with unfolding light, is the very embodiment of the supreme fruit of austerity; it is innate, not something attained through effort. You possess knowledge that is likewise innate and requires no laborious acquisition, as well as qualities, dominion, and all else without any limit. You protect the world in the same unfailing manner throughout past, future, and present. “Ulakka” means “to finish or exhaust.” It is impossible to exhaust the account of such qualities.
+</details>
 </details>

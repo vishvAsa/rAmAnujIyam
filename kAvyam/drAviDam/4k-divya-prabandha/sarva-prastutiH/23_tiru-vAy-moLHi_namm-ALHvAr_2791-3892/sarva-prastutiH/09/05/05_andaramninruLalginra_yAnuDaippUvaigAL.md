@@ -243,4 +243,9 @@ See nampiLLai‘s vyAkyAnam.
 - *nam Avi uNNa nangu eNNinAn* – He looked out for a good means to finish us off. You have nothing to do here. Are you thinking that there is some shortcoming in the acts of emperumAn who is sarvaSakthi (omnipotent) and trying to help him! Also said as – she is feeling distressed and saying “he gave a deadly glance to finish me off”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அந்தரம் நின்றுழல்கின்ற யானுடைப் பூவைகாள் ! நுந்திறத்தேது மிடையில்லை குழறேன்மினோ இந்திரஞாலங்கள் காட்டி இவ்வேழுலகுங் கொண்ட நந்திருமார்வன் நம்மாவியுண்ண நன்கெண்ணினான். Verse. O my mynahs (pūvai), [dear to] me who stand suspended and rove! On your account there is no offence [in you] — do not [you too] warble! Our [Lord] of the Śrī-blessed chest, who took these seven worlds by showing [his] magic tricks (indra-jāla), has well purposed to devour our life. Commentary. (அந்தரம் நின்று) "What harm (aniṣṭa) have I done you? Do not you [too], standing in the midst, torment (bādha) me by uttering his sacred names!" — [so] she says, turning to the mynahs; and, reflecting that "just as of old he did certain falsehoods (poy) to make this world his own, so, having done certain falsehoods to make me trust that he was consorting and dealing with me, he then withdrew and went — this [was his] finding a good device (viraku) to make an end of me" — she laments to herself, "What a cunning one (catura) [he is]!" — so she says.
+</details>
 </details>

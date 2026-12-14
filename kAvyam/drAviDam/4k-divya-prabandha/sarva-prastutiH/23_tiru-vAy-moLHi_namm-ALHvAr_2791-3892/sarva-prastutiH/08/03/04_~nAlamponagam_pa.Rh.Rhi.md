@@ -258,4 +258,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kANaluRRu Azhum kodiyERku* – For me, the great sinner who desires to see your beautiful form to perform mangaLASAsanam (wishing for well being), yet not getting to see the same and suffering due to that. The fear in samsAram will be eliminated as one takes refuge of emperumAn; but I have committed such a great sin that I have this fear \[for emperumAn’s well being\] which will go on eternally without an end. There is no end for the fear of thinking “What will happen to the protector of all?”
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஞாலம் போனகம் பற்றி ஓர் முற்றாவுருவாகி ஆலம் பேரிலை அன்னவசஞ் செய்யுமம்மானே! காலம் பேர்வது ஓர் காரிருளூழி யொத்துளதால் உன் கோலங்காரெழில் காணலுற்று ஆழுங்கொடியேற்கே. Verse. O Lord (ammāṉ) who, taking the world as your food, became a notyet-grown [infant] form and ate [it up while lying] upon the great banyanleaf! Each passing moment of time has become to me like a black aeon of night — to me, this ill-fated woman, who set out to behold your beautiful, dark, cloud-lovely form and now drown [in grief]. Commentary. (ஞாலம்) Becoming a not-yet-grown [infant] form, and with that infancy consuming all the worlds, and reposing alone upon a small banyan-leaf in the great flood — without even a mother like Yaśodā- Pirāṭṭi beside you — [O Lord:] both because I did not get to be your companion in that state (daśā), and because I longed to behold the beauty of your form and could not, each single moment (kṣaṇa) passes for me — sunk (nimagna) in a fathomless (agādha) ocean of sorrow (duḥkha-arṇava) — as a whole aeon (yuga) of pitch-dark (andhakāra-maya) night — so he says.
+</details>
 </details>

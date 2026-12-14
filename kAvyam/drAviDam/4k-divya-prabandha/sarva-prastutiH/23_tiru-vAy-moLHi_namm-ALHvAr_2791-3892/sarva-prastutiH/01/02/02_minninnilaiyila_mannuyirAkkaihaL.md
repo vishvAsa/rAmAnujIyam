@@ -357,4 +357,24 @@ jIvAthmA accepts many bodies (birth after birth) which are liked by him. But the
 जीवात्म अनेकानेक शरीरालनु धरिस्ताडु. कानी ई शरीरालन्नी ऎंत अस्थिरमैनवंटे, वाटि जीवितं ऒक मॆरुपु मॆरिसि अला मायमैपोयिनंत कालमु कूडा उंडवु, अला कनिपिंचि अदृश्यमैपोतायि. इदि गमनिंचि मीरु क्षणं आलस्यमु चेयकुंडा महोन्नतुडैन आ भगवानुडिनि ध्यानिंचंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The bodies that clothe the enduring soul are as fleeting as lightning; knowing this, do you yourselves turn your thought to the Lord. (Minnin nilai) ‘Is it even possible to give up objects to which one has been habituated since beginningless time?’ To this he replies: examine and realise for yourselves the defects — impermanence and the rest — of the material objects, such as the body, that are bound up with this soul. Once you realise this, you can give them up with ease.
+
+TRANSLATOR’S NOTE Renunciation is not willed away by force but dissolved by insight: see clearly that the body and its objects are lightning-brief, and attachment loosens of itself. The Āzhwār addresses the listeners’ own discernment — “do you yourselves reflect.”
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The bodies of enduring selves have less stability than lightning. You yourselves, when considering this, think upon the Lord.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** If one asks, “Can things to which we have become attached over a long time really be abandoned?”, the second verse says that recollecting their defects, particularly impermanence, makes abandonment easy.
+
+**Vyākhyāna:** “They have not the stability of lightning”: They do not last even as long as a flash of lightning. Though unstable, they may appear stable while lasting for a little while. “Bodies of lasting selves”: These are the bodies to which a self clings, thinking them worthy of possession and refusing to relinquish them. The singular “self” and plural “bodies” show that one self suffers in many bodies according to its karma. “At the thought of this”: It is unnecessary to contemplate the entire multitude of defects; recalling only a portion is sufficient to bring about detachment from worldly objects. “You yourselves”: To contemplate their defects, no external means of knowledge is required; you can recognize them yourselves.
+</details>
 </details>

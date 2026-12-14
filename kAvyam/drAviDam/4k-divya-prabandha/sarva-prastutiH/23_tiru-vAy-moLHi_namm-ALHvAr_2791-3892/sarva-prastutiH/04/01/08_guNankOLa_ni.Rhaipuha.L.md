@@ -364,4 +364,32 @@ Those kings who are the abode of qualities such as seelam (simplicity) etc, who 
 सीलं (सरळत) वंटि लक्षणालुन्न राजुलु, राज कुमारुलुगा पट्टाभिषेकं अयिनवारु, ख्याति गांचिनवारु, उदार स्वभावुलु (अंदरि संक्षेमं कोसं तम संपदनु खर्चुपॆट्टेवारु), सुस्वरमुगा शांतिप्रियुलु अनि ई प्रपंचंतो पेरु प्रख्यातुलु उन्न वारु  ऎवरैनाकानी, अष्ट ऐश्वर्याललो सुसंप्पन्नुडै उन्नप्पटिकी आ संपदकु संबंधिंचिन विषयाललो सर्वेश्वरुडिकि अधीनुडै लेनिवारु, दिवाळा तीसि आ ऐश्वर्यमु कोल्पोतारु; काबट्टि,  तन भक्तुलतो ऐक्यमै उंडटानिकि इष्टपडे वाडि दिव्य नामालनु मीरु पठिस्ते / आचरिस्ते, आ अनंत शेषुडु तन शय्यगा उन्नवाडु, मळ्ळी ई संसारानिकि तिरिगि रानि चोटकि मिम्मल्नि तीसुकुवॆळतारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+குணங்கொள் நிறைபுகழ் மன்னர்க் கொடைக்கடன் பூண்டிருந்து, இணங்கி யுலகுட னாக்கிலும் ஆங்கவனை யில்லார், மணங்கொண்ட போகத்து மன்னியு மீள்வர்கள் மீள்வில்லை, பணங்கொள் அரவணையான் திருநாமம் படிமினோ. Verse. Even if, taking up the [kingly] duty of giving (dāna) as kings of quality-full, brimming fame, they win the whole world into concord [under them] — those who lack Him [there] will, [even] abiding in fragrant [wedded] enjoyment, [in the end] return [into rebirth]. [For the] no-return [state], recite the sacred name of Him who [reposes] on the hooded serpent-couch! Commentary. (குணங்கொள்) Even if, endowed with the kingly virtues of giving and the rest (dānādi-kṣatra-dharma-upeta), they set about the enjoyment of kingship (rājyānubhava), yet if they do not resort to the Lord (āśraya), this kingship is not [truly] accomplished (siddhi). And even having gained [it] by resorting to him, they will [only] enjoy it for a long time and [then] turn back (nivṛtta). Therefore, grasp as [your] goal the very feet of the Lord, who never forsakes those who have attained his feet. If it be asked, “Does he indeed not forsake those who have attained his feet?” — only if he were to forsake Tiruvaṉantāḻvāṉ (Ādiśeṣa) [would he forsake] those who have attained his feet [i.e., he never does] — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+குணங்கொள்நிறைபுகழ்மன்னர் கொடைக்கடன்பூண்டிருந்து
+இணங்கியுலகுடனாக்கிலும் ஆங்கவனையில்லார்
+மணங்கொண்டபோகத்துமன்னியும் மீள்வர்கள் மீள்வில்லை
+பணங்கொளரவணையான் திருநாமம்படிமினோ.
+
+**IAST transliteration**
+
+kuṇaṅkoḷniṟaipukaḻmaṉṉar koṭaikkaṭaṉpūṇṭiruntu
+iṇaṅkiyulakuṭaṉākkilum āṅkavaṉaiyillār
+maṇaṅkoṇṭapōkattumaṉṉiyum mīḷvarkaḷ mīḷvillai
+paṇaṅkoḷaravaṇaiyāṉ tirunāmampaṭimiṉō.
+
+**Verse translation:** Even kings endowed with fine qualities and full fame, bound by their duty to give, though they unite the entire world around themselves, cannot retain it without his favor. Those settled in fragrant enjoyments too must depart, never to return. Recite the sacred name of him whose bed is the many-hooded serpent!
+
+**Commentary — introductory note:** Royal enjoyment and the like cannot be obtained without approaching the Lord; even when attained with his favor, they do not endure.
+
+**Commentary — detailed explanation:** Kings outwardly endowed with excellent qualities and having the reputation of being virtuous may make the giving of their wealth to others their very nature, thereby uniting the world in a relationship that seems inseparable from themselves. Nevertheless, without the Lord’s grace, the kingdom itself is unobtainable. Even if royal happiness is obtained, it is not lasting. Therefore become devoted to the sacred names of him who makes those uttering his names his own intimate dependents, as he has done with divine Ananta. Alternatively, the statement that enjoyment does not endure means that gifts, austerity, and other meritorious activities, when undertaken for heaven or other enjoyments instead of the Lord himself, produce no lasting result.
+</details>
 </details>

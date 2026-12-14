@@ -283,4 +283,22 @@ See nampiLLai‘s vyAkyAnam.
 - *pUvum pUsanaiyum thagumE* – For the one with matted hair, flowers are not applicable;  worshiping does not fit for one who begs for alms. Flowers are to be offered to one who is tender natured; worshiping befits the one who is predominant; AzhwAr says that except for emperumAn, no one else is qualified to accept worship.  In mahAbhAratham, during rAjasUya yAgam, bhIshma explains emperumAn‘s supremacy and concludes in the end to pANdavas “yaScha dhEvO mayA dhrushta: purA padhmAyathEkshaNa: \| *sa Esha pruthudhIrgAkshas sambandhI thE janArdhana: \|\|*”  (The lotus-eyed lord (krishNa) who is explained in Sruthi as supreme has now appeared as your father’s sister’s son). But when sahadhEva (one among the pANdavas) declared “*archyamarchchithumichchAmas sarvE sammanthumarhatha*” (We consider krishNa as worshipable – you (those who are in this assembly) are capable of acknowledging his glories to facilitate his worship); hearing this vow, the celestial beings rained flowers on sahadhEva in joy. From this we can understand that, vairAgyam \[sahadhEva declaring krishNa as worshippable and encouraging others to accept that\] is more important than gyAnam \[bhIshma merely highlighting krishNa’s supremacy\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தேவுமெப் பொருளும் படைக்க, பூவில் நான்முகனைப் படைத்த, தேவனெம் பெருமானுக்கல்லால், பூவும் பூசனையும் தகுமே?. Verse. To create the gods and every existent thing, He created the four-faced one (Brahmā) upon the lotus. Save to this God, our Lord, do flower-offering and worship rightly belong to any? Commentary. (தேவும்) He whose sport is the creation of all things beginning with the four-faced Brahmā (caturmukhādi-sakala-padārtha-sṛṣṭi-līla), and who by his quality of beauty (saundarya) became my Master — other than this Lord, is there any who is Lord of all, or any so beautiful [that flower and worship should be his]? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He created the four-faced one upon the lotus so that he might create the gods and all things. To what other than our Lord, that God, do flowers and worship rightly belong?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** No other being possesses beauty and softness befitting the offering of flowers, or preeminence deserving worship, as the Lord does. Therefore He alone is the Supreme Lord.
+
+**Vyākhyāna:** “To create gods and all things”: The Lord brought forth Brahmā in the lotus of His divine navel, making him capable of generating all the entities, gods, human beings and the rest. Flowers and worship rightly belong to Him alone, who through His beauty and other excellences made me His servant; they are not appropriately offered as supreme worship to anyone else.
+</details>
 </details>

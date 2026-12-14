@@ -405,4 +405,24 @@ See nampiLLai‘s vyAkyAnam.
 - *en kaNNuLadhAgumE* – The people of the universes don’t know his glories. But since AzhwAr knows his glories he says “*en kaNNuLadhAgumE*” (visible to my eyes). “kaN” also means “idam” meaning that he is in me. Since he compared emperumAn to “*karumANikkam*” (an insentient), he is saying “*kaNNuLadhu Agum*” (instead of saying *kaNNuLAnAgum*).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+With the great, long, warring weapons — the disc and the conch — so that all seven worlds might worship His sacred, great, long feet, He became a unique dwarf-boy and rose up towering: that dark-sapphire is [now] within my eye. (Poru mā nīḷ paḍai) Out of the boundless bliss (nirvṛti) born in him from the union our Lord effected with him, he speaks of that union. Bearing the divine weapons — the sacred disc, the sacred conch, and the rest — whose nature it is, when destroying His devotees’ foes, to surge up  beyond  even  what  those  [foes]  warrant:  that dark-sapphire (karu-māṇikkam), who — that all souls might behold and worship both that beauty and His feet of measureless beauty — became a unique dwarf-boy and
+
+rose up towering [as Trivikrama], has come, with that same beauty, to dwell within my eye, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The dark jewel-like Lord, carrying the immense battle discus and conch, assumed the unique, lovely form of a dwarf and rose up so that the seven worlds might worship His great, beautiful feet. That dark sapphire now dwells within my eyes.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the first verse he recalls and celebrates how the Lord showed His beauty, graciousness, and other qualities, captivated him, made him belong to Him alone, and formerly united with him in the most intense delight.
+
+**Vyākhyāna:** “The great fighting weapons ...”: His divine discus is vast, appropriate to the Lord's greatness, and through love for Him it rushes eagerly against His enemies. He is accompanied by this discus and Śrī Pāñcajanya, the conch. His beautiful and worshipful sacred feet grow so great that all the worlds can behold and worship them. “Assuming the unique dwarf form ...”: In keeping with the request addressed to Him, He took an attractively beautiful dwarf form. Then, in the overflowing joy of obtaining what He sought, He expanded to immeasurable size. The Lord of extraordinary beauty became in this same fashion accessible to me.
+</details>
 </details>

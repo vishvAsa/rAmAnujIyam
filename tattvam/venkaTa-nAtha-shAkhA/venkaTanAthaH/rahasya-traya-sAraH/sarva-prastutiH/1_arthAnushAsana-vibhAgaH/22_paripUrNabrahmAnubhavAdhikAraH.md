@@ -11924,4 +11924,2067 @@ Fin de la parte que **forma** la exposición de la doctrina.
 श्रीमते निगमान्द कुरवे नमः
 सुबमस्तु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Twenty-second Adhikāra: The Complete Experience of Brahman (*Paripūrṇa-brahmānubhavādhikāra*)**
+
+श्रियै नमः। श्रीनिवासाय नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः॥
+
+Obeisance to Śrī, Śrīnivāsa, Śrī Rāmānuja and Śrī Nigamānta Mahādeśika.
+
+The preceding discussion explained the honours accorded by the conveying deities along the way beginning with flame, the divine adornment bestowed by the attendants, and the arrival at the Supreme Vāsudeva through the nonhuman guide associated with lightning. This chapter now explains the nature of the complete experience of Brahman acquired by the liberated soul. The justification of the chapter's title will emerge from the first proposition of its exposition; there is no need to repeat it separately in the introductory passage.
+
+The revered Deśika gives a summarizing verse. The scan divides the following Sanskrit verse between two leaves; a few words cannot be determined securely:
+
+> [Reading uncertain] … अतमसि पदे लक्ष्मीकान्तं विचित्रविभूतिकम् ।
+> … सहजान् … स्फुटिततदपृथक्सिद्धिः सिद्ध्यद्गुणाष्टकतत्फलः ।
+> भजति परमं साम्यं भोगे निवृत्तिकथोज्झितम् ॥
+
+Its purport is that the soul, led to the realm beyond material darkness and brought to the Lord of Lakṣmī, whose two domains are filled with extraordinary splendour, comes into the manifestation of its innate self. It clearly realizes its inseparable relation to Him, and manifests the eight attributes and the powers consequent upon them. It attains the highest likeness to Him in enjoyment, without any possibility of return.
+
+**The transcendent realm and its Lord**
+
+*Atamasi pade* means “in the realm without darkness.” The absence of *tamas* excludes material nature with the binding constituents; by extension, it excludes the *rajas* and ordinary *sattva* bound up with that nature as well. Thus this abode is made of pure *sattva* and is self-luminous, not illuminated by some alien material light. The Upaniṣadic expressions **तमसः परस्तात्**—“beyond darkness”—and **तमसः पारे**—“on the far side of darkness”—are recalled. The word *tamas* denotes the material nature in relation to bound souls, and the divine abode is free from its connection. Its distinction from material nature was discussed in the earlier chapter on the three realities. Its substance is pure, outside the admixture of *rajas* and *tamas*; it serves as an instrument of enjoyment for the Lord, and provides the setting in which the liberated soul receives the divine auspicious body and performs service to the Lord of Śrī.
+
+*Lakṣmī-kāntam* means the beloved Lord of Lakṣmī. She eternally and inseparably accompanies Him; His beauty is supremely captivating to Her and to all others. The opening part of the *Dvaya* places Him, with Śrī, in the position of the means; the latter part places Him, still with Śrī, as the end to be attained. Thus His being distinguished by Lakṣmī holds in both the means and the goal. With regard to Her presence in the attained state, says the commentator, the teachers of our tradition are of one mind; it is not a matter of dispute here.
+
+*Vicitra-vibhūtikam* means possessed of wonderfully diverse domains or classes of beings subject to His rule. Even a king of this world has a remarkable array of persons and properties under him. How much more must the King of kings possess! This material domain, His *līlā-vibhūti*, is of extraordinary variety, and the eternal domain, the *nitya-vibhūti*, is still more wondrous. He is the Lord of both. The Purāṇas, Itihāsas and the sayings of great devotees describe their manifold marvels. In the *Śrī Vaikuṇṭha-gadya*, Śrī Rāmānuja sets out their divine splendour in a concise account: Paravāsudeva, associated with Lakṣmī, resides in the great hall called Ānandamaya, furnished with a thousand pillars, and is attended by Ananta, Garuḍa and the eternally free. These descriptions illuminate what is meant by that unsurpassed abode and its Lord.
+
+The phrase describing being “conducted there” makes clear that the freed soul is welcomed by the ātivāhikas acting under the Lord's command. Principally the nonhuman guide takes it onward until it reaches the Lord. The verse now proceeds to describe, in brief, the liberated soul's own condition and its powers.
+
+**Manifestation of the soul's innate nature**
+
+Does the soul acquire an entirely new nature upon liberation, or does what has always been its own become fully manifest? The answer is the latter. The self, obscured while it was bound to material nature and karma, does not acquire a newly manufactured essence. When those obstructions cease, its original nature shines forth without concealment. The Chāndogya says:
+
+> एष संप्रसादोऽस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसंपद्य स्वेन रूपेणाभिनिष्पद्यते॥
+
+“This serene self, rising from this body and reaching the highest Light, becomes manifest in its own proper nature.” The sūtra **सम्पद्याविर्भावः स्वेनशब्दात्** establishes precisely this interpretation: the word “its own” precludes a wholly new self being produced. Accordingly, *sahajākṛti* means that which is natural to it from the beginning. Its self-luminous essence and its attributive consciousness (*dharma-bhūta-jñāna*) are no longer confined by material limitation; they shine freely. *Āvirbhāva* is manifestation of what was already real, not creation of something hitherto nonexistent.
+
+The next expression, *sphuṭita-tad-apṛthak-siddhiḥ*, concerns the liberated self's unmistakable realization that its being is inseparably related to the Supreme. The discussion of “non-separation” in the Vedānta-sūtras is recalled. Does the liberated individual experience Brahman while thinking itself an unrelated, self-standing entity, or does it know itself as an inseparable attribute or body of the Supreme? It knows the latter. In that qualified sense the experience expressed as **अहं ब्रह्मास्मि** is appropriate: the “I,” being the self whose inner Self is Brahman, is not separately established from Brahman. As “I am a human being” applies a predicate to the embodied person on the basis of the intimate body–soul relation, so “I am Brahman” must be understood with reference to the relation between the individual as body or dependent attribute and Brahman as its inner Self. It does not mean that the individual becomes the Supreme in numerical identity, as the reading associated here with Śrī Śaṅkarācārya would require. The proper sense is, “I am one whose Self is Brahman,” or, “Brahman is my indwelling Self.”
+
+The Gītā says **इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः**—“Taking refuge in this knowledge, they attain a likeness to Me.” The likeness involves manifestation of the self's true attributes, not abolition of its distinct dependence. The Muṇḍaka likewise says:
+
+> यदा पश्यः पश्यते रुक्मवर्णं कर्तारमीशं पुरुषं ब्रह्मयोनिम् ।
+> तदा विद्वान्पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति॥
+
+“When the seer beholds the golden-shining Person, the Maker, Lord and source of Brahmā, then, being wise, he casts off merit and demerit, becomes stainless, and attains supreme likeness.” He beholds the divine auspicious form of the Lord, the creator and ruler of the world and origin of the created Brahmā. Becoming free of the two kinds of karma and from material taint, the self realizes its eight auspicious attributes and likeness to Brahman. The Taittirīya further declares:
+
+> सोऽश्नुते सर्वान्कामान्सह ब्रह्मणा विपश्चिता॥
+
+“He enjoys all desires together with the all-knowing Brahman.” The dependent individual, inseparable as a qualified attribute from the Lord of Śrī, enjoys Brahman without possessing independent supremacy. It enjoys in His company and shares the fullness of the delight He makes available.
+
+**The eight attributes and what follows from them**
+
+What exactly is manifested in the liberated state? Is it only the eight excellences stated in the Chāndogya, only the self's nature as consciousness, or both? The commentator sets out three interpretations. Jaimini is associated with the view that the eight excellences alone are revealed; Auḍulomi with the view that pure consciousness alone is revealed. Vyāsa adopts the comprehensive position: the disclosure of the self's nature includes both its intrinsic consciousness and the eight auspicious attributes. This explains the summarizing verse's *sidhyad-guṇāṣṭaka*. The eight are freedom from sin, old age, death, sorrow, hunger and thirst, together with truth of desire and truth of resolve (*apahata-pāpmatva, vijaratva, vimṛtyutva, viśokatva, vijighatsatva, apipāsatva, satyakāmatva,* and *satyasaṅkalpatva*). In addition the expression *tat-phalaḥ* says that the soul obtains the results that follow upon those manifested attributes.
+
+For example, being true in resolve, the liberated person brings about what he wills, without need of extraneous material implements. Vyāsa's sūtra beginning **सङ्कल्पादेव तच्छ्रुतेः** is cited. The Chāndogya says, **सङ्कल्पादेवास्य पितरः समुत्तिष्ठन्ति**—“By his resolve alone his forefathers appear.” The point is not that the liberated person creates a universe from nothing, but that the object of his enjoyment appears in conformity with his unobstructed wish and the Lord's arrangement. Again, because his attributive consciousness is fully expanded, he may employ numerous bodies and direct their activities by his consciousness: the sacred text speaks of becoming onefold, threefold, or otherwise manifold. Such assumed forms may themselves be constituted of pure *sattva*, but they need not be permanent merely because they are nonmaterial. They are adopted through will for a particular enjoyment and may be withdrawn. The commentator compares the close of a divine manifestation: when the Lord determines that a manifestation should have a beginning and an end in the world, that form's assumption and withdrawal are no difficulty. One should not infer from a form's being divinely willed that the form can never be withdrawn.
+
+The story of Saubhari is adduced as an illustration of expanded consciousness and the assumption of many bodies. Through his extraordinary power he simultaneously maintained fifty forms to marry the fifty daughters of King Māndhātṛ and live with them. If such an event is related of a sage with expanded knowledge, the soul whose innate consciousness has become wholly unobstructed may likewise take multiple bodies in accordance with its will. The Chāndogya also says of the liberated person that he moves about “eating, playing and enjoying,” which establishes the availability of modes of delight appropriate to his condition. All these are enumerated as fruits of the manifestation of his eight qualities.
+
+Several objections arise. First, if the liberated person's resolve is effective, does it really require no other aid? The answer is that the scriptural wording “by resolve alone” excludes dependence on material instruments. Does this mean that he is exempt from every requirement? Yes, from the compulsory observance of duties imposed upon a bound person, since the revealed text speaks of his freedom from the binding authority of works. It does not imply a capacity or disposition to act wickedly. The soul's true nature has become manifest and there is no contrary or hostile inclination in it. Where there is no possibility of such transgression there is no need of a disciplinary command prohibiting it. This is the sense in which he is described as independent in his activity. Such independence does not make him an overlord equal to the Supreme: Brahman's supremacy and freedom from dependence upon any other remain unique. The sūtra **अत एव चानन्याधिपतिः** is recalled: no second sovereign can be placed over the Supreme.
+
+Second, does the freed self necessarily have a body, or none? Bādari is associated with an interpretation that the liberated soul is bodiless, while Jaimini is associated with the view that it has a body, on the evidence of passages describing manifold forms. Vyāsa's conclusion allows both conditions: it may be bodiless, or may take a body according to its own wish and the Lord's will. Thus the liberated person's delight is possible both without assuming a body and through the divinely suitable bodies and senses it elects to use. It also possesses the forms and honours the Lord grants it.
+
+Third, to what extent is the enjoyment of the liberated equal to that of the Lord? The verse carefully says *paramaṃ sāmyaṃ bhoge*: the highest likeness **in enjoyment**. The revealed assurance of *parama-sāmya* is not an assertion of numerical identity, nor of gradations in essential liberated bliss such as some rival readings propose. It also does not confer the Lord's unique government of creation, preservation, regulation and dissolution. The Vedānta-sūtras distinguish the enjoyment of Brahman from *jagad-vyāpāra*, the work of governing the universe. The revelations which begin “From whom all these beings arise” assign those functions to the Supreme Person alone. They do not speak of released selves as the universal creator in the same passages. Therefore equality in the promised sense does not extend to the government of all worlds.
+
+The Taittirīya's statement that the soul enjoys desires **together with** the all-knowing Brahman, and the sūtra concerning equality in enjoyment alone, must be interpreted without bringing the Upaniṣads into contradiction with their declarations of the Supreme Lord's exclusive lordship. The soul shares in the unobstructed experience of Brahman. It is like Him in the relevant freedom from limitation and in the bliss made available to it; it is not Him as the source and governor of the cosmos. This is why Deśika supplied the restricting expression “in enjoyment.” Were he merely to say “the highest equality,” the point could be misunderstood. By saying “in enjoyment,” he establishes both the real equality intended and the continuing difference in cosmic activity.
+
+**No return from that fulfilment**
+
+A final doubt remains: might some cause interrupt the soul's dwelling in divine Vaikuṇṭha and send it back to material life? Deśika's last compound, *nivṛtti-kathojjhitam*, means that even the question of return is excluded. Would the liberated person himself desire to come back? Having known the manifold misery of embodiment and then attained unending, unsurpassed bliss, how could he seek again the state comparable to hell? The Lord Himself declares in the Gītā:
+
+> मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।
+> नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः ॥
+>
+> आ ब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन ।
+> मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते ॥
+
+“Those great souls who have attained Me, having reached the supreme perfection, do not obtain another birth in this impermanent abode of suffering. Even the worlds up to Brahmā's world are subject to return, O Arjuna; but having reached Me, O son of Kuntī, rebirth does not exist.” The great souls who have approached Him through the means appropriate to them know His true nature, delight in Him alone as their supreme beloved, and no longer seek an inferior, impermanent world. Their attainment is permanent. All worlds within the material domain, even the lofty world of the four-faced Brahmā, are marked by return after the finite enjoyment they afford. In the transcendent realm there is no such exhaustion. The Supreme, being all-knowing, whose resolve cannot fail, and supremely compassionate, does not compel a liberated servant to return. His very promise removes that anxiety.
+
+The concluding Chāndogya promise, that the person who has reached Brahman's world “does not return again,” and the relevant Brahmasūtra conclusions are accordingly intended by the absence of any “story of return.” The liberated soul never wishes to be bound again; the Lord who has declared **ज्ञानी त्वात्मैव मे मतम्**, “the knower is My very self in My estimation,” would not impose it on His beloved. Nor can an unexhausted residue of karma force a return, for both merit and demerit, in their binding character, have already been removed. Thus none of the alleged grounds for return survives.
+
+The summary verse therefore embraces the whole state: arriving by the special divine path, the soul is received in the delightful hall of Vaikuṇṭha and attains the divine Couple. It is adorned, realizes that the Lord is its indwelling Self, manifests its innate nature and eight attributes with their attendant powers, enjoys according to the Lord's will and its own unobstructed resolve, may be embodied or bodiless as it chooses, and experiences Brahman in unsurpassed fullness without assuming the Lord's exclusive cosmic sovereignty. It serves the divine Couple and does not return. The remainder of the adhikāra explains this *paripūrṇa-brahmānubhava* in detail.
+
+**What “complete experience” means**
+
+We may now ask more precisely what sort of experience belongs to the liberated person who has reached the goal by this special route. The opening explanation takes the wording of a divine Tamil utterance, which speaks of the Lord who possesses all the worlds, the lotus-eyed beloved, from whom the devotee cannot bear to be separated even for the tiniest interval:
+
+> அனைத்துலகும் உடைய அரவிந்தலோசனனைத் தினைத்தனையும் விடாள் …
+
+[Reading uncertain: this is a partial restoration from the Kannada-script transcription; the continuation is discussed below.] “She will not leave the lotus-eyed One who possesses all the worlds even for a moment.” *Anaiththu ulakum uḍaiya* describes the Lord of all the worlds, the owner and governor of the two domains. *Aravinda-locanan* calls Him lotus-eyed. The beauty of His eyes, by which even Śrī is captivated, indicates by synecdoche His whole form and splendour; another phrase calls Him “the enchanter of the god of love himself.” *Tinaiththanaiyum*, literally a quantity as tiny as a grain of millet, denotes the smallest conceivable amount, and here also the smallest interval of time. *Viḍāḷ* means that she does not let Him go or cease to enjoy Him even for such an interval. Since the relationship of Lord and soul is compared to that of husband and devoted wife, the parallel is a wife who never abandons her husband, but delights unceasingly in his beauty, qualities, realms and activities.
+
+The continuation describes her going to sacred Tirukkōḷūr to reach Him, without thinking of the blame that might arise from her going:
+
+> அவன் சேர் திருக்கோளூர்க்கே … பழி நினையாள் …
+
+[Reading uncertain: words between the surviving phrases cannot safely be supplied.] “She went to Tirukkōḷūr to join Him, not considering the reproach that might result.” The point is unceasing absorption in the beloved. By analogy, the liberated soul realizes the Lord as the unsurpassed object of enjoyment in every place, at every time, and in every condition. His divine auspicious forms, His endless auspicious qualities, His two domains, and His divine activities are alike inexhaustible; no one feature is deficient. In other copies of the passage a variant reading is reported by the author of the *Sāravivaraṇa* [Reading uncertain: the exact Tamil letters of the variant], but it also teaches that nothing in His forms, qualities or activities falls short of being supremely enjoyable. The essential meaning is not altered by that variant.
+
+The word *sākṣātkṛtya* indicates that the object is actually and directly experienced: not an inferred deity, but the Supreme Brahman as He truly is, infinitely distinguished by forms, qualities, domains and actions. To realize Him thus as fully delightful at all places, times and states is the “complete experience of Brahman.” The phrase “all places, all times, all states” is essential. Ordinary delight depends on an occasion: something agreeable now may be disagreeable later, or agreeable here but painful elsewhere, or welcome in one condition but troublesome in another. The common saying is that pleasure is followed by pain, and pain by pleasure. In the supreme abode there is no such interruption or reversal. In every place, at every time and in every state, Brahman is the fully enjoyable end. It is “complete” because the Lord with all His infinite distinguished excellences is completely enjoyed, and also because that delight is continuous, not periodically obstructed. In the *Vaikuṇṭha-gadya*, Śrī Rāmānuja describes the Lord as complete in form, qualities, dominion and activities, and prays for unending, uninterrupted service in every place, time and state. The present definition expresses the same teaching.
+
+**The equality taught by revelation is equality in experience**
+
+A question now arises from the revelation **निरञ्जनः परमं साम्यमुपैति**, “stainless, he attains supreme likeness.” If the soul attains supreme likeness to the Lord, why speak separately of its complete experience of Brahman? To resolve the doubt the commentator explains what the revealed likeness concerns: it is the delight arising from the experience of the Lord's own nature. The Lord's nature is the object of enjoyment; both Lord and liberated soul partake of the unsurpassed gladness associated with it. The phrase “supreme likeness” in the Upaniṣad, and the Gītā's “likeness to Me,” signify this equality of delight. Both possess unobstructed knowledge, and enjoyment through that knowledge is without impairment in both. Their happiness is therefore described as supremely equal. It does not follow that the Lord and the soul are identical in all respects; the limiting expression “in enjoyment” remains in force.
+
+The ground and orientation of their joy nonetheless differ in an intelligible way. The Lord rejoices in all that belongs to Him, including the liberated soul and that soul's service. The servant rejoices in the realization that everything belongs to his Lord; service is the servant's own delight. The joy is unobstructed in both, but the relationships of Master and servant do not collapse. It is in this precise sense that the two joys are called equal. The distinctions in other functions will be considered later.
+
+The commentary adduces a Tamil *Tiruvāymoḻi* utterance and a verse of the *Viṣṇupurāṇa* as testimony that the Lord's own nature is the supreme object of delight. The Tamil verse begins with the need to cleanse the impurities of the mind and goes on to designate the Lord as the fullness of knowing and goodness:
+
+> மனனக மலமற … மனவுணர்வளவில் …
+> நினனுணர் முழுநலம் … என்னுயிர் …
+
+[Reading uncertain: several words and sandhi junctions of the Tamil verse are corrupt in the Kannada transcription. These are only fragments, not a claimed complete edition.] The commentator explains that the eight mental blemishes are desire, anger, greed, elation, pride, intoxication, lack of virtue and despondency. When these are removed, inward understanding becomes clear and expanded through the discipline of contemplation. Even then its object is not one of the things measured by the external senses; the Lord is unlike material nature, and unlike the atomic individual whose knowledge is limited by material conditions. He is the fullness described as **सत्यं ज्ञानमनन्तं ब्रह्म**, “Brahman is truth, knowledge and infinity,” and as the substance of uninterrupted and complete bliss. In past, present and future He has no equal or superior and is the support of the devotee's life. The expression for “fullness of knowing and goodness” should be read together; it teaches that there is no place, time or condition in which His nature is unmanifest, deficient or contrary to the devotee. The Upaniṣadic image of a block of salt, pervaded throughout by taste, is cited as a parallel for the undivided completeness of His being; the statement that Brahman is bliss is recalled for the same reason.
+
+The *Viṣṇupurāṇa* verse then speaks of attaining Bhagavān as the remedy for the soul burnt by the sun of the sorrows of worldly existence:
+
+> निरस्तातिशयाह्लादसुखभावैकलक्षणा …
+> … भेषजं भगवत्प्राप्तिरेैकान्तात्यन्तिकी मता ॥
+
+[Reading uncertain: the metrical quotation is damaged between its surviving phrases.] Its sense is: “The attainment of Bhagavān, exclusive and endless, is held to be the medicine for those whose minds have been scorched by the sun of suffering in worldly existence; it is marked solely by the happiness of a gladness beyond which none greater can be conceived.” *Nirasta-atiśaya* means that the possibility of surpassing it is denied: the happiness is unsurpassed. *Āhlāda-sukha* denotes positive and exuberant delight that does not need some other pleasure to supplement it. It is not merely the relief felt when a former pain ceases. Ordinary pleasure, the elders say, arises after or against the background of suffering and alternates with it. The delight of Brahman is not conditioned in this way; its very character is gladness. *Eka-lakṣaṇā* means that bliss is its one essential mark. The more such bliss is enjoyed, the greater the longing for its enjoyment; it does not grow wearisome or inadequate. *Bheṣaja* means a medicine: this attainment cools the mind exhausted under the heat of worldly misery. *Aikāntikī* excludes even the trace of an intention directed toward some other result; *ātyantikī* means without an end, always enduring. Therefore the attainment of Bhagavān, and the joy it gives, is without lapse. Such is the delight of His nature, and such is the joy in which the liberated soul is said to be like Him.
+
+**His qualities, realm and activities are enjoyable together with Him**
+
+It has been explained that the Supreme Self is the foremost object of enjoyment. But how can the qualities, two realms, attributes and activities inseparably belonging to Him also be enjoyed? The commentator answers with a familiar comparison. When a king is supremely dear to his chief queen, everything that is dear to him and serves his delight becomes pleasing to her: his royal ornaments, insignia, umbrella, fly-whisks, throne, gardens, pleasure grounds and palaces. The queen rejoices in them because they are connected with her beloved husband and serve his enjoyment. In the same way the Lord's auspicious qualities, splendour, domains and divine activities are all pleasing to His liberated servant. They are not alien objects placed beside Him; they are His inseparable excellences and belongings. His being enjoyable in His nature makes all that is bound up with Him enjoyable as well.
+
+The comparison involves a devoted and faithful wife, for a woman hostile to her husband might experience his possessions quite otherwise. Since the relation of the Supreme and His soul is analogized to husband and wife, the instance is apt. In this context *anukūla*, “agreeable or favourable,” explains how something can be called happiness and enjoyment. It suits and delights the person whose attention is set upon the beloved.
+
+Yet the earthly example has a limitation. A queen may enjoy her husband's royal possessions at one stage of life, only for old age, disease or altered circumstances to make those same things unwelcome later. With the Lord there can be no such alteration. Nor is a true devoted wife's fidelity dependent on her husband's worldly prosperity. Sītā herself gave this teaching. When Kausalyā instructed her daughter-in-law that service to a princely husband amid royal comforts was no great test, but that she should continue to serve him when he wore bark, ate roots and slept on the bare ground, Sītā answered:
+
+> मितं ददाति हि पिता मितं माता मितं सुतः ।
+> अमितस्य च दातारं भर्तारं का न पूजयेत् ॥
+
+“The father gives a limited gift, the mother a limited gift, the son a limited gift. Who would fail to honour the husband, who gives without limit?” Sītā also declares that a place with Śrī Rāma is heaven, while separation from Him makes even an otherwise pleasant place hell:
+
+> यस्यास्तु सह भर्त्रा स्वर्गो निरयोऽपि वा …
+
+[Reading uncertain: the second quoted Rāmāyaṇa sentence is only partly legible in the witness.] Its sense is that the presence of the beloved makes the place heaven; without him it is sorrowful. Place is mentioned expressly, but time and state are implied. If such single-minded devotion is intelligible even in embodied life, how much more can the liberated soul rejoice without interruption in the Lord together with every form, excellence, domain and action belonging to Him.
+
+**Testimony of revelation, remembered scripture, and Rāmānuja's exposition**
+
+That the Supreme, completely distinguished by all His attributes, is the object of enjoyment is established by the *śruti* and *smṛti*, says the commentator; “and so on” includes the Itihāsas and Purāṇas. It is not a teaching that requires the Lord to be stripped of every distinguishing excellence. In fact, the testimony is invoked to reject the suggestion that an attribute-less Brahman alone can be enjoyed. First, the Taittirīya says:
+
+> सोऽश्नुते सर्वान्कामान्सह ब्रह्मणा विपश्चिता॥
+
+“The liberated one enjoys all desirable things with the all-knowing Brahman.” The Brahman whose wisdom and auspicious attributes are expressed by the text is experienced along with those excellences. Second:
+
+> रसो वै सः । रसं ह्येवायं लब्ध्वाऽऽनन्दी भवति॥
+
+“He is indeed the essence of delight; attaining Him, this one becomes happy.” Here one attains the supremely blissful Person, whose nature and attributes alike are sources of joy. Third, the Chāndogya states:
+
+> न पश्यो मृत्युं पश्यति न रोगं नोत दुःखताम् ।
+> सर्वं ह पश्यः पश्यति सर्वमाप्नोति सर्वशः ॥
+
+“The seer no longer sees death, disease or suffering. He sees all; he attains all in every manner.” The liberated knower may experience whatever he wills without being troubled by the world as the bound person is. An example is given: milk tastes bitter to one suffering from a disorder of the bile, yet it is agreeable to the person free from that illness. Material conditions themselves are not forced upon the freed person as hostile or painful in the way they were during bondage. What is to be enjoyed is available under the Lord's order and is not contradicted by some opposing, binding condition.
+
+Among remembered texts the Gītā says:
+
+> इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः ।
+> सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च ॥
+
+“Taking refuge in this knowledge and attaining likeness to Me, they are not born even at creation and do not suffer at dissolution.” By realization of the innate nature and manifestation of the eight attributes, they enjoy a likeness to the Lord and are not subject to recurring birth or the disruption of cosmic dissolution. The statement is not a proof that the Lord loses His attributes, but that a soul associated with Him may fully enjoy the Lord's attributes without being subjected to material limitation.
+
+The commentator then asks whether Śrī Rāmānuja himself established this doctrine, rather than merely the quoted sources. The answer is yes: he proves it in the *Bhūmādhikaraṇa* of the *Śrībhāṣya*. The governing sūtra is quoted as **भूमा सम्प्रसादादध्युपदेशात्** [Reading uncertain; normalized from the defective Kannada printing]. Its sense is that the being described by the Upaniṣadic name *Bhūman*, the immeasurably full, is the Supreme, not the individual living self, because the passage teaches Him as superior to the individual called *samprasāda*. The Chāndogya defines the Full thus:
+
+> यत्र नान्यत्पश्यति नान्यच्छृणोति नान्यद्विजानाति स भूमा ।
+> अथ यत्रान्यत्पश्यत्यन्यच्छृणोत्यन्यद्विजानाति तदल्पम् ॥
+
+“Where one sees no other, hears no other and knows no other, that is the Full. Where one sees another, hears another and knows another, that is the limited.” On experiencing the supreme Lord, there is no independently desirable object left to seek, hear or know outside Him. Whatever requires something else to complete it is by that token limited. The liberated soul's enjoyment of Brahman, and of everything inseparably distinguished by Him, is thus the enjoyment of the infinite Full. This is the teaching Rāmānuja establishes in the *Bhūmādhikaraṇa*.
+
+**Three meanings of “the Supreme Abode”**
+
+The object attained by the liberated one is Brahman as distinguished by His infinite qualities and domains. The soul neither turns its eyes toward some independent object in search of a greater delight nor finds anything repellent in what it experiences as belonging to the Lord. A question may still be raised: the world itself belongs to the Lord, but it is finite and often mixed with pain. How can even material things be viewed as agreeable by the released soul? The earlier scriptural testimony and example explain it. When the individual is under the control of karma it treats things in the world as separate from the Lord; what is experienced can then be limited pleasure or sorrow. With the disease of karma removed, the soul sees all things as included in the Lord's domain and in association with Him. The obstruction which produced repugnance has gone. The analogy given in the *Śrībhāṣya* is that milk is bitter to the sufferer whose bile is disordered, but sweet to the same person upon recovery. It is the person and the condition of experience which differ. This question is considered here because an enjoyment of the Lord's “entire domain” might otherwise seem to contradict the obvious sufferings of embodied life. Deśika will treat it more fully in what follows.
+
+Because unsurpassed enjoyment belongs to that transcendent Lord, to the abode in which His plenitude is manifest and to the soul that enjoys Him, the name *parama-pada* admits three connected uses. The author explains them both by customary usage and by derivation from a word meaning “that which is attained.”
+
+First, the very nature of Bhagavān is called *parama-pada*. *Parama* means that than which no higher or better exists; *pada* means that which the soul reaches or attains. Since the Lord's divine essence, form, qualities, domains and activities are supremely agreeable and the highest object of attainment, He Himself is properly spoken of as the Supreme Goal or Supreme Abode. The Lord of Śrī is the highest attainable, not merely a resident in a place independently designated as such.
+
+Second, a particular place is also called *parama-pada*, namely divine Vaikuṇṭha. The complete enjoyment of Bhagavān's nature takes place in the unsurpassed abode where His unique splendour is manifest. By reaching that place one obtains the fullest experience of the highest object. Thus the place which is itself the most delightful and is the setting of complete enjoyment can also receive the name of the Supreme Goal. The derivation may be expressed as “that in which the supreme attainable is attained.”
+
+Third, the liberated soul's own nature can be called *parama-pada*. That soul is the subject or support of the complete experience, and is itself a fit object of enjoyment as a possession of Bhagavān. It is distinguished by consciousness and bliss; with its inherent nature and its eight attributes fully manifest it has reached the state most desirable to it. Inasmuch as it is the recipient and subject of the highest attainment, and its self is enjoyed as a belonging of the Lord, the name applies to it too. These three uses—Bhagavān's own nature, divine Vaikuṇṭha, and the released self—are not three competing ultimate objects. They are related through the attainment of the highest enjoyment. The same regard for what is attained extends to Bhagavān's divine form, auspicious attributes, domains and actions. The shared feature is *prāpyatva*, being attainable or fit to be attained in that unsurpassed relation; the particular sense varies with whether one is speaking of the Lord, His abode, or the self experiencing Him.
+
+**Even the material domain may be agreeable to the liberated person**
+
+An objection is now stated in its full force. The Lord's own nature, His divine form and attributes, His pure-sattva eternal domain, and the liberated self's own nature can readily be accepted as objects of joy. But material beings and things are known by experience to be impermanent, sources of at most small pleasure, and mixed with much suffering. Revelation and the texts of discipline therefore direct a seeker after liberation to renounce attachment to them. Can such things, within the material *līlā-vibhūti*, become agreeable or enjoyable to the soul once freed? The author replies that this too is possible. “There is no deficiency in this respect”: nothing prevents their being experienced without pain in the liberated condition.
+
+No separate proof is needed that this-worldly existence contains suffering. A person experiences many forms of distress in a single lifetime, but the fleeting relief given by a little worldly pleasure can make him forget the mass of grief. Though scorched by the sun of worldly suffering, he mistakes a momentary cooling for a lasting cure. The scriptural texts make its painful character unmistakable. The *Viṣṇupurāṇa* says, in a passage of which several words are damaged in the present witness:
+
+> यावज्जीवति तावच्च दुःखैर्नानाविधैः प्लुतः …
+> द्रव्यनाशे तथोत्पत्तौ पालने च सदा नृणाम् ।
+> भवन्त्यनेकदुःखानि तथैवेष्टविपत्तिषु ॥
+> यद्यत्प्रीतिकरं पुंसां वस्तु मैत्रेय जायते ।
+> तदेव दुःखवृक्षस्य बीजत्वमुपगच्छति ॥
+
+[Reading uncertain: the opening pāda and several compounds are indistinct; the following explanation reproduces the prose meaning of the witness.] “As long as a man lives he is submerged in manifold troubles. In the destruction, acquisition and protection of property people suffer innumerable pains; likewise when their cherished objects are lost. Whatever appears pleasing to a person, O Maitreya, becomes the seed of a tree of sorrow.” The commentary compares worldly entanglement to cotton fibres and seeds that are difficult to separate: the causes of distress adhere so closely to ordinary activity. The acquisition of possessions brings anxiety, their loss pain, and keeping them safe further trouble. The very object that now evokes fondness can, through its loss or danger, generate a future mass of grief.
+
+The Gītā says:
+
+> ये हि संस्पर्शजा भोगा दुःखयोनय एव ते ।
+> आद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः ॥
+
+“The pleasures arising from contact are verily wombs of suffering; they have beginning and end, O son of Kuntī, and the wise do not delight in them.” Because these contact-born enjoyments are impermanent and ultimately linked to distress, the knower of truth does not set his heart on them. The material world is thus judged both by observation and by revealed or remembered testimony. That is why the seeker is told to withdraw the dependence of his happiness upon it. Yet none of this proves that material things must remain repellent to a soul whose karmic limitations have been removed.
+
+Two illustrations show the difference. First, the milk and the sufferer from a disorder of the bile. While the disorder continues, wholesome milk tastes bitter and is rejected; when the illness subsides, it becomes sweet and welcome. Is bitterness the milk's unalterable essence? No. The illness caused it to seem so. Similarly, material things are not, by their intrinsic relation to Bhagavān, essentially hostile. They appear hostile under the soul's karmic disease. Once karma is removed they are experienced as belonging to the Lord and do not injure the liberated one. Thus the same class of things may be contrary to the bound individual yet agreeable to the released soul.
+
+But one may object that some things are not merely *seemingly* unpleasant; a prison is really an instrument of pain. The second illustration addresses precisely this. Imagine a sovereign king's son imprisoned, subject to punishment. To the prince while imprisoned, his father's prison is an utterly contrary place. Then the father, moved by affection, frees him, receives him joyfully and installs him as a prince possessing enjoyments comparable to his own. The same prison, without any structural change, is now regarded as an object belonging to his father's realm and no longer as a place in which he is trapped and tormented. Its relation to the father makes it agreeable to contemplate; the coercive relation to himself has ceased. The comparison is not that prison-pain is somehow pleasant while it is inflicted, but that the subject's relation to the same object has wholly altered. Similarly, in bondage the soul's karma and separation from conscious enjoyment of Bhagavān make the material world contrary to it. Once karma is ended and the Lord is experienced, the material world is understood as His property and becomes an agreeable aspect of His sovereignty.
+
+**Rāmāyaṇa and the Āḻvārs on what makes anything agreeable**
+
+Sītā's declaration is cited in support:
+
+> त्वया सह स स्वर्गो निरयो यस्त्वया विना …
+
+[Reading uncertain: the Sanskrit line is imperfectly transmitted.] “The place in which I am with You is heaven; the place in which I am without You is hell.” When Śrī Rāma hesitated to take her into the hardships of the forest, Sītā pleaded to accompany him and disclosed the principle of her devotion. Residence with her husband, however austere its surroundings, is her supreme happiness. Separation from him, however comfortable its surroundings, is a hell. The next half of the cited utterance asks Rāma to recognize the extent of her love and take her with him. The example means that separation from Bhagavān makes worldly things contrary, while His presence and the consciousness of belonging to Him make those same things favourable.
+
+In another declaration Sītā says:
+
+> न हि मे जीवितेनार्थो नैवार्थैर्न च भूषणैः ।
+> वसन्त्या राक्षसीमध्ये विना रामं महारथम् ॥
+
+“Life is of no use to me, nor riches, nor ornaments, while I dwell among rākṣasīs without the great warrior Rāma.” Here the *mahāratha* is the hero able to fight, preserving himself, his charioteer and his chariot, against mighty opponents. *Na hi me jīvitena arthaḥ* means that bare survival has no purpose for her when it cannot be used for the service of her husband and for giving him pleasure. Could wealth make living attractive? *Naivārthaiḥ*: she has no such desire on account of possessions. Could beautiful ornaments, ordinarily more alluring than money, supply that desire? *Na ca bhūṣaṇaiḥ*: neither ornaments nor any other comfort can replace him. Her residence among hostile rākṣasīs is one misery; separation from Rāma is a second. In that distress, the only remedy is reunion. Without Rāma, riches and ornaments can even intensify sorrow. With Him, things otherwise uncomfortable are agreeable.
+
+The commentator next adduces a set of Tamil sacred utterances by Nammāḻvār, spoken in the mode of a heroine whose beloved Lord has not granted the sight of Himself. The *Tiruvāymoḻi* passage opens, in the Kannada transcription, with a question concerning beauty of body without Him:
+
+> [Reading uncertain: the Tamil wording of the opening and several subsequent lines cannot be reliably restored from this scan.]
+
+The commentary gives the sense of each successive verse. First she asks what use is her beautiful bodily complexion without the beloved. Second, what use is her tender mind? Third, what use is her excellence as a woman? Fourth, what use is her budding, leaf-like loveliness? Fifth, what use is her understanding? Sixth, what use is the lustre and splendour of her appearance? Seventh, what use are her bangles and other ornaments? Eighth, what use are fine garments and ornaments about the waist? Ninth, what use is the body itself? Tenth, of what use is even the self? Every such excellence acquires meaning through the presence and service of the Lord; apart from Him it cannot be the object of ultimate delight. Thus the ten declarations expand the same distinction taught by Sītā.
+
+Śrī Yāmuna gathers this into one prayer of the *Stotra-ratna*:
+
+> न देहं न प्राणान्न च सुखमशेषाभिलषितं
+> न चात्मानं नान्यत्किमपि तव शेषत्वविभवात् ।
+> बहिर्भूतं नाथ क्षणमपि सहे यातु शतधा
+> विनाशं तत्सत्यं मधुमथन विज्ञापनमिदम् ॥
+
+[Reading uncertain: minor inflections have been normalized from the Kannada transcription.] “O Master, neither body, nor life-breaths, nor the happiness desired by all, nor even my self, nor anything whatsoever that lies outside the excellence of being Your servant can I endure even for an instant. Let it be broken into a hundred pieces. O Slayer of Madhu, this is my genuine petition.” The words require careful explanation. *Tava śeṣatva-vibhavāt bahirbhūtam* means anything excluded from the wealth and fruit of belonging to You as servant, namely the exercise of service in conformity with Your wish. Since You are Lord of all, You are Lord of me also. The fruit of my being Your servant is service to You. A body unable to serve is not cherished merely as a body. If someone says that the body is necessary for life, Yāmuna replies that life-breaths without service are no better. If life is needed for pleasure, pleasure unrelated to service is not desired. Even the self considered apart from its servitude is not wished for. Spouse, child, property, gardens, home and other possessions, if unrelated to service, are equally unfit to be made independent ends. *Yātu śatadhā vināśam*—let such things perish in a hundred fragments. *Satyaṃ vijñāpanam idam*—this is no ornamental speech but a sincere declaration to the Lord.
+
+This does not mean that a material object is metaphysically evil in itself. It means that, when it is regarded under the obstruction of karma, apart from the beloved Lord and from service, it may be contrary or afford only narrow enjoyment. When all things are perceived as His property, under the Lord's favourable resolve, they can become agreeable to the liberated person. The author adds that one thing's being pleasant to one person and disagreeable to another is familiar even in ordinary life. Delicious food gives pleasure to a healthy young man but may be like poison to someone afflicted with colic or a disorder of bile. Money may provide one man the means for the service of Bhagavān and His devotees, while leading another into vice, gambling and grief. The particular result depends on the person, condition and manner of use; it is not fixed in the object by itself.
+
+Scriptural support is then sought in the Bṛhadāraṇyaka's celebrated discourse to Maitreyī:
+
+> न वा अरे पत्युः कामाय पतिः प्रियो भवति, आत्मनस्तु कामाय पतिः प्रियो भवति । …
+> न वा अरे सर्वस्य कामाय सर्वं प्रियं भवति, आत्मनस्तु कामाय सर्वं प्रियं भवति ॥
+
+“O dear one, the husband is not dear for the husband's own sake; he is dear for the sake of the Self. … All is not dear for the sake of everything else; all is dear for the sake of the Self.” The commentator understands *ātman* here as the supreme indwelling Self, the final ground of every creature's capacity to be loved. A husband does not become beloved merely through an autonomous resolve of the husband or wife. By the Lord's governing will and the Self's deeper relation, he is experienced as beloved. The same explanation extends to other objects and finally to everything. Since all depends upon the Lord's resolve, what is a little agreeable or even contrary to a bound soul can be wholly agreeable to one liberated, whose experience rests upon inseparable relation to Bhagavān. Such is the point the commentator draws from the revelation.
+
+**The mantras designate Śrīman Nārāyaṇa as the goal**
+
+The Lord's will governs which things are favourable under which conditions. Thus what is contrary or only slightly agreeable to a soul in bondage can become fully agreeable to one free from the binding effect of karma. The source of this change is not that the liberated soul independently rewrites the essence of the world; the favourableness is established by Bhagavān's resolve. One expression in the transmitted passage has a variant that can be understood as “being joined” or “being regarded as joined”; either reading gives the same sense. The items of the material domain are considered in the company of the objects of delight because the soul's relation to them is henceforth determined by the Lord's favourable governance.
+
+Is there direct testimony in the secret mantras that the Lord possessed of all His excellences, not an attributeless abstraction, is the final object? There is. The text declares: **Śrīman Nārāyaṇa alone, who possesses all forms of favourableness established by His own will, is the goal to be attained.** The dative-ending words of the *Tirumantra* and the *Dvaya* show this. In the former the expression is **नारायणाय**—“to Nārāyaṇa”; in the latter it is **श्रीमते नारायणाय**—“to Nārāyaṇa, who is with Śrī.” The fourth-case endings designate the One for whom all service is performed. The term *svēcchā-siddha*, “established by His own will,” is significant: if the excellences and the objects of enjoyment were established by some will superior to His, something higher than the Supreme Lord would have to be admitted. That is incongruous. He Himself freely establishes their favourable relation.
+
+The *nāra* element in the name Nārāyaṇa indicates the collection of eternal dependent realities, conscious and unconscious, of which He is the support. By indwelling them all as their Self and having them as His body, He is designated by a name that includes all their kinds. Because that name appears in the dative, the service of the liberated one, in every one of its forms, is directed to Śrīman Nārāyaṇa alone. The complete experience of Brahman is the source from which those forms of service arise. Consequently, while the dative endings directly imply dedicated service, they also implicitly indicate the experience of the Lord that makes such service flow forth.
+
+But Rāmānuja, in the *Śrī Vaikuṇṭha-gadya*, describes the fruit as performing service to Śrīman Nārāyaṇa; in the *Śaraṇāgati-gadya*, too, he says service is occasioned by love. Why does he not separately name *paripūrṇa-brahmānubhava* in that very expression? The answer is that when the supreme love produced by full experience and the service that overflows from that love are both taught, the experience itself is already comprehended. The author recalls the earlier section on the deeds performed after surrender and quotes the prayer of the *Śaraṇāgati-gadya*:
+
+> तथाविधभगवदनुभवजनितानवधिकातिशयप्रीतिकारिताशेषावस्थोचिताशेषशेषतैकरतिरूपनित्यकिङ्करो भवानि॥
+
+[Reading uncertain: compounds are cautiously normalized from the damaged printing.] “May I become an eternal servant, devoted solely to the exercise of every form of servitude appropriate to every state, brought about by an unsurpassed love without limit, born of the experience of Bhagavān of that kind.” *Tathāvidha-bhagavad-anubhava* refers to the complete experience of the Lord being explained here. From it arises a boundless excess of affection; through that affection the soul delights in performing whatever service is suitable to the Lord in each condition. The petition means: “By Your grace may the full experience of You produce unlimited love in me, and may that love make me Your servant, at all times and in every fitting manner, devoted to the services appropriate to Your wish.” Service is the overflowing stream of that love. Thus the final meaning of the dative “to Nārāyaṇa” includes the complete experience of Brahman culminating in the service He desires.
+
+**Eating, playing and meeting loved ones are included in service**
+
+A further doubt emerges. Scripture describes the liberated soul eating, playing, experiencing various delights, and enjoying the company of women, vehicles and relatives. The Chāndogya says:
+
+> स तत्र पर्येति जक्षत्क्रीडन्रममाणः स्त्रीभिर्वा यानैर्वा ज्ञातिभिर्वा …
+
+“He moves about there, eating, playing, rejoicing, whether with women or with vehicles or with relatives.” Elsewhere the same Upaniṣad says:
+
+> स यदि पितृलोककामो भवति सङ्कल्पादेवास्य पितरः समुत्तिष्ठन्ति …
+
+“If he wishes for the world of his forefathers, by his resolve alone his forefathers appear.” It concludes by stating that whatever he desires or wishes appears through his resolve. If the revealed text explicitly allows all such enjoyments, why describe the final state only as experience of Brahman ending in service? The answer is that the individual enjoyments described by revelation are contained within the service of Bhagavān, not outside it.
+
+In the liberated state, all the acts of eating, sport, enjoyment, and acquiring or encountering loved ones arise from the freed soul's desire in conformity with the desire of the Lord. They are no longer fruits compelled by merit or demerit. The references to women, vehicles and relatives include the appropriate appearance of mother, father, spouse, brothers, musical instruments and other objects of delight. The word “and so on” in the commentary extends the categories, but not into binding sensory craving. All these are enjoyed in a state in which karma has ceased. The scriptures compare the burning of karma to cotton or reeds disappearing in fire; merit and demerit alike have lost their power to determine another birth. The same Upaniṣad says the liberated person does not remain bound by works. Thus the enjoyments mentioned cannot be treated as a new store of karmic rewards that would rebind him.
+
+He is free in his willing, but that freedom always concurs with Bhagavān's will. By allowing His beloved servant these varieties of delight the Lord is Himself pleased. Just as the Lord takes pleasure in the free expression of His own divine play, He takes pleasure in the innocent enjoyment of His devotee. The devotee is acting as one who loves and serves the Master and is rejoicing in the Master's wishes; the Lord rejoices in that conduct. Therefore such acts are not a rival goal to service; they are included in the expression of service and in the flowing abundance of the complete experience of Brahman.
+
+The established meaning of “attaining the Supreme Brahman” is accordingly clarified. In the earlier section on the five matters to be known, the attainment of Brahman had been counted among the objects of knowledge, with the detailed nature of that attainment reserved for the present discussion. Now it can be defined: *parama-brahma-prāpti* is the complete experience of Brahman **culminating in service according to the Lord's wish**. The experience produces unsurpassed love, and love flows out as service. It is not merely a bare vision without attendant action; nor is it a collection of independent pleasures unrelated to the Lord. The experience together with its chosen expression in service is the final attainment intended by the tradition.
+
+**The permanence of that experience: scriptural testimony**
+
+Once the complete experience is obtained by the Lord's grace, can it ever cease? The author now collects authoritative testimonies that it is eternal. One declares:
+
+> प्राप्यते परमं धाम यतो नावर्तते यतिः॥
+
+“The supreme abode is attained, from which the disciplined seeker does not return.” The quoted source is the *Ahirbudhnya-saṃhitā* [Reading uncertain: the full verse is not reproduced in the witness]. *Yati* means a seeker established in knowledge of Brahman. The word *parama-dhāma* signifies the highest station; *yato nāvartate* means no return into the material world from it.
+
+The Gītā testimony is the same statement cited earlier:
+
+> मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।
+> नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः ॥
+>
+> आ ब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन ।
+> मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते ॥
+
+“Having come to Me, the great souls who have reached highest fulfilment do not obtain another birth in the impermanent home of suffering. The worlds up to Brahmā's realm are subject to return, O Arjuna; but having attained Me there is no rebirth, O son of Kuntī.” The *mahātmans* are those who rightly know His nature, place their trust and love in Him, and find their life sustained in relation to Him. Their *paramā saṃsiddhi* is the attainment of the Lord of Śrī. The temporary worlds contained in Brahmā's sphere inevitably entail return when their rewards end. Those who reach the Supreme Himself no longer come back. Rāmānuja's explanation is cited: the all-knowing, true-willed Supreme Person never makes His supremely beloved knower turn back. Thus return is neither wished by the soul nor imposed by the Lord.
+
+A third testimony comes from the account of the dialogue involving King Janaka, Yājñavalkya and the teaching associated with Bhīṣma in the Śānti-parvan:
+
+> यदा स केवलीभूतः षड्विंशमनुपश्यति ।
+> तदा स सर्वसिद्धत्वात्पुनर्जन्म न विन्दति ॥
+
+“When, standing apart from material dependence, he beholds the twenty-sixth principle, then, being possessed of complete attainment, he obtains no rebirth.” In the reckoning referred to here, the twenty-four unconscious principles constitute material nature; the individual living self is reckoned the twenty-fifth and the Supreme Self the twenty-sixth. *Kevalī-bhūta* means freed from the encumbrance of material nature; *anupaśyati* means that the person directly experiences the Supreme. *Sarva-siddhatva* means the plenitude of attainment in which all appropriate enjoyments are available through complete experience of Brahman. Therefore *punarjanma na vindati*: rebirth no longer befalls him. Rāmānuja's explanation is recalled: one whose very disposition is continual experience of Brahman and whose love is directed to that unique beloved cannot desire an inferior pleasure apart from the uninterrupted experience of the unsurpassed Lord.
+
+A fourth verse speaks of the celestial luminaries as undergoing departure and return at the close of their respective terms, while those consecrated to the twelve-syllabled mantra never return:
+
+> गत्वा गत्वा निवर्तन्ते चन्द्रसूर्यादयो ग्रहाः ।
+> अद्यापि न निवर्तन्ते द्वादशाक्षरचिन्तकाः ॥
+
+[Reading uncertain: the verse has been normalized from its Kannada transcription.] “The moon, sun and other planetary lords reach their stations and return in turn; but the contemplators of the twelve-syllabled mantra do not return even now.” The sun and moon stand for the rulers of time, and by implication the other divinities up to four-faced Brahmā, whose assigned offices terminate according to cosmic law. The twelve-syllabled mantra is the Vāsudeva mantra, once taught by Nārada to Prahlāda in the traditional narrative. Its mention also indicates by extension the other mantras of Nārāyaṇa, including the eight- and six-syllabled formulas. “Even now” emphasizes that, from the beginning of the cycle to the present, the liberated devotees have not returned; the teaching intends permanent non-return, not merely a long absence.
+
+Fifth, a Tamil utterance of the *Periya Tirumoḻi* says, in the recoverable fragments of the original:
+
+> வாயினால் நமோ நாரணா என்று …
+> கைகளைக் கூப்பி …
+> போயினால் பின்னை இத்திக்கென்றும் … போகவிட்டாரே …
+
+[Reading uncertain: the Kannada transcription damages parts of the Tamil verse, and the ellipses mark the unestablished words.] The commentary explains: make proper use of the mouth by saying the name and mantra of Nārāyaṇa—“Namo Nārāyaṇa”—and make proper use of the hands by joining them at the head in reverential salutation. These constitute verbal and bodily services. If one thus lives out one's allotted time and leaves the body, the eternal abode is attained. Thereafter, even if someone were to offer a guarantee that one might briefly revisit the material world and then be taken back, the devotee would not agree to go. The latter half of the verse expresses this absolute refusal to exchange unbroken Vaikuṇṭha for a renewed passage through impermanent existence.
+
+The earlier half of that Tamil verse describes bodily decline: before a sore develops, flies settle on it, pain worsens, bewilderment sets in and the final moment approaches, one should utter the divine name and perform surrender. Then one can attain the supreme abode, and once attained will not consent to return to this inferior realm. The emphasis is not that mere sounds mechanically erase every spiritual condition; the passage commends timely remembrance and surrender instead of waiting until bodily incapacity makes them difficult. These sources together establish the scriptural maxim that the liberated person “does not return again.”
+
+No one who has received the supreme happiness wishes for the “impermanent abode of suffering” of which the Gītā speaks. And the supremely compassionate Lord, who had long awaited His devotee's coming, does not send that devotee back into unbearable distress after granting liberation. There is thus no motive on the soul's side and no motive on the Lord's side for a compelled return. This completes the demonstration of the concluding description of liberation as one from which any question of return has been excluded.
+
+**Visiting the material worlds is not rebirth**
+
+Yet an apparent contradiction requires resolution. Scripture also says of the liberated person:
+
+> स स्वराड्भवति तस्य सर्वेषु लोकेषु कामचारो भवति॥
+
+“He is self-ruling and has freedom to move through all the worlds.” The Taittirīya, too, speaks of a being becoming possessed of whatever form he desires and moving among worlds, experiencing enjoyments in the domains of high gods. Does this not allow the liberated soul to enter material worlds? It does. But freedom to visit is not the same as being reborn under karma. A visitor can move through a realm in enjoyment and in accordance with Bhagavān's wish, without being compelled to assume a binding body or to undergo its pains. The present text begins its answer by distinguishing a *svacchanda-vihāra*—free movement included within service to the Lord—from *punarāvṛtti* in the strict sense of a return to bondage. The former is compatible with the scriptural assurance that the latter never occurs.
+
+The remaining words of the statement settle the apparent contradiction. Even when the freed soul comes into the material domain through *svacchanda-vihāra*, it does so within the scope of Bhagavān's service. The complete experience of the Lord is not reduced, obscured or interrupted; nor does such a journey produce separation from His service. *Bhagavat-kaiṅkaryāntarbhūta*—included within service to Bhagavān—qualifies the movement. *Svacchanda* means that no compelling force of previous karma produces it; it is free, and not contrary to the Lord's desire. *Līlā-vibhūtiyil pukkālum* means “even if he enters the Lord's material domain.” What then makes it different from rebirth? *Anubhava-saṅkoca*—contraction of the experience of the Lord—and the other effects of bondage do not occur. “And so forth” comprises the nonappearance of the full experience and interruption of the service for which the soul exists. Since these are absent, the visit is not *punarāvṛtti*. One may understand the scriptural descriptions of freedom to travel in all worlds and assumption of desired forms in precisely this manner.
+
+**No restriction to a high-born final body**
+
+A new matter follows. The complete experience of Brahman that culminates in service is without a terminal limit. From what kind of last material body does a soul pass into that eternal condition? Is the “final body” necessarily that of a god, a human being, or some specially eligible social category? No such restriction can be made. Liberation may follow upon a divine body, a human body or the body of a creature conventionally called an animal. The Lord's saving grace is not limited to a bodily species. The question “From which body alone does it happen?” has no exclusive answer; whichever body is the last before release is, for that soul, its final body.
+
+Examples are given from sacred narrative. Gajendra the elephant, the devotee Jāmbavān, and other beings reached their goal while possessing nonhuman forms. Vidura's last embodiment was within the social category described in the commentary as Śūdra. Such cases rule out the claim that only a particular high-status human body can be the final one. A passage of the *Bhāgavata* speaks of people named by the text as women, Śūdras, Hūṇas and Śabaras being able to cross the divine road if they are trained in the conduct of persons who have made the wondrous Lord their refuge. The relevant verse is imperfectly preserved:
+
+> [Reading uncertain] … स्त्रीशूद्रहूणशबराः अपि पापजीवाः ।
+> यद्यद्भुतक्रमपरायणशीलशिक्षाः … किमुत श्रुतधारणा ये ॥
+
+Its sense is that even those who, owing to worldly conditions, have been placed in low standing can attain Bhagavān by attaching themselves to the great devotees who take the wonderful Lord's steps as their refuge, and by adopting their holy conduct. If that possibility is granted even to those unable to retain learned scriptural discourse, how much more does it hold for those who possess such powers! It is the association and support of Bhagavān's devotees, not the mere name of the body, which is being commended. Another quotation states:
+
+> पशुर्मनुष्यः पक्षी वा ये वैष्णवसंश्रयाः ।
+> तेनैव ते प्रयास्यन्ति तद्विष्णोः परमं पदम् ॥
+
+“Whether animal, human or bird, those who take refuge in a Vaiṣṇava attain thereby the Supreme Abode of Viṣṇu.” This is cited as further testimony that such bodies too can prove to be final bodies. The author's point is not that physical distinctions do not exist in worldly life, but that none can set an absolute limit to Bhagavān's ability to liberate a soul.
+
+It may then be asked whether Brahmā and the other gods can be liberated from their divine bodies. They can. The Vedānta-sūtra **तदुपर्यपि बादरायणः सम्भवात्** is brought forward to establish that the gods are eligible for the relevant knowledge and discipline, since they too possess the requisite desire and capacity. Accordingly, divine bodies may also be final. A class of practitioners follows disciplines of meditation for which the traditional discussion grants eligibility to qualified Brahmins, Kṣatriyas and Vaiśyas, and to gods; that does not mean meditation is the only mode by which Bhagavān grants release. The possibility of release through His favour and through the refuge of His devotees was already asserted in regard to animal beings. The mention of Brahmā and other gods fills out the conclusion: one cannot fix the last body as necessarily of this or that order.
+
+A saying of the sages makes a further qualification:
+
+> [Reading uncertain: the cited Sanskrit verse concerning Dharma-vyādha and Śabarī is substantially corrupt in the witness.]
+
+The attached explanation is that even one who has fallen into a bodily condition treated as low by worldly convention may attain perfection through the efficacy of spiritual practice in an earlier birth, as did Śabarī. An unfinished course of devotion may have borne sufficient fruit that the remaining birth assumes an unexpected form. Such a person may complete the work, or may obtain the support of an exalted devotee through accumulated spiritual merit. Hence the bodily circumstance does not contradict eventual liberation. Śrī Yāmuna expresses the depth of his affection for the devotees by praying for even the birth of a worm in their homes; the preference is for the company of Bhagavān's servants rather than the apparent honour of a bodily station.
+
+**The Dharma-vyādha and Śabarī narratives**
+
+The commentary supplies the story of Dharma-vyādha. A Brahmin, intent on rites and personal discipline and possessing aged parents, travelled one day to seek alms. Exhausted by the journey, he rested beneath a tree. A bird above him fouled his person. He glanced at it in anger, and the bird was burned and fell dead by the force of his ascetic power. Later he went to a house for alms. The devout woman living there first completed her service to her husband and so brought the food only after a delay. The Brahmin stared at her in the anger with which he had regarded the bird. She said, “I am not that bird, to be burned by the fire of your anger.” Astonished that she knew the previous incident, he asked how she possessed such knowledge. She directed him to a man named Dharma-vyādha in Mithilā, from whom he would learn.
+
+The Brahmin went to Mithilā. The man who lived there immediately asked whether the Brahmin lady had sent him. Amazed again, the visitor inquired how he could know it. The answer was that by following the teaching “regard your mother as a divinity; regard your father as a divinity,” and serving his parents as embodiments of the divine Couple, he had acquired that insight. The woman, too, had acquired her insight by regarding her husband as the deity to be honoured and discharging her obligations with fidelity. Recognizing the importance of such service, the Brahmin returned home and devoted himself to the care of his parents. The episode is brought forward to prevent an outward occupation or bodily status from being mistaken for the whole measure of spiritual attainment.
+
+Śabarī's account is then related. She was an ascetic instructed by the disciples of the sage Mataṅga. She waited in her hermitage for Śrī Rāma's arrival, honoured Him in every appropriate way, and presented the abundant excellent fruits of the region around Pampā. With Śrī Rāma's permission she relinquished her body and attained her goal. The commentator makes a precise textual observation: in the cited passage of the *Araṇyakāṇḍa* it is not stated that she first bit into each fruit and then offered to Rāma the leftovers of what she had tasted. A passage of the *Padmapurāṇa* describes testing fruits for ripeness or sweetness before offering them; its verse is quoted in a corrupted form in this printing:
+
+> फलानि च सुपक्वानि मूलानि मधुराणि च ।
+> … माधुर्यं परीक्ष्य … राघवाभ्यां दृढव्रता ॥
+
+[Reading uncertain: the intervening words are not secure.] One may understand her as testing fruits of a similar kind, then selecting fine fruits to present. The stronger claim that she gave Rāma fruits already made into her personal leavings is not established by the *Araṇyakāṇḍa* passage cited here; the commentator says that no authority for that exact assertion is known to him. To ascribe it without basis can diminish the portrayal of Śabarī's reverent service. Her story, like that of Vidura, establishes that spiritual excellence cannot be dismissed on account of social or bodily circumstances.
+
+**Does the liberated soul's bliss differ according to its former rank?**
+
+Having denied a fixed last-body qualification, the commentator considers a related dispute. Are those who were born in a high social or bodily condition happier in liberation than those born in a lower condition, or do the liberated partake of the same bliss? The position attributed here to certain teachers of the Dvaita tradition, especially Madhvācārya, is that liberated souls have different degrees of bliss, corresponding to inherent hierarchies, and that some souls do not attain liberation at all. The author rejects this position. In his account, all selves are alike in their essential nature as knowing subjects; all, once liberated, enjoy the unimpeded manifestation of their nature and the eight attributes. The past differences of body arose from karma and do not provide a surviving cause for different degrees of essential liberated enjoyment. To transfer the rank of a bound body's condition into the liberated state would mistake a temporary adjunct for the self's final nature.
+
+The phrase **स्वेन रूपेणाभिनिष्पद्यते**, “it manifests in its own nature,” is crucial. All liberated selves have this manifestation, not some deficient and some complete. The revelation assures **परमं साम्यमुपैति**, “it attains supreme likeness,” and the Gītā says **मम साधर्म्यमागताः**, “they attain likeness to Me.” The author argues that a theory of permanently unequal essential bliss conflicts with this language. Even where one person's former practice or occupation was externally more elevated than another's, the release of both from the material adjuncts removes that difference as a determining condition for the bliss of Brahman. The previous narratives of a great sage and Dharma-vyādha illustrate why worldly evaluations of occupation cannot settle spiritual worth.
+
+Vibhīṣaṇa's surrender to Śrī Rāma supplies another illustration. Having abandoned relatives and possessions and performed full surrender, Vibhīṣaṇa was defended by Rāma against Sugrīva's suspicions. Sugrīva, coming to understand the Lord's gracious intention, declared that the wise Vibhīṣaṇa should soon join them and have friendship with them:
+
+> तस्मात्क्षिप्रं सहास्माभिस्तुल्यो भवतु … ।
+> विभीषणो महाप्राज्ञः सखित्वं चाभ्युपैतु नः ॥
+
+[Reading uncertain: the opening pāda is partly illegible.] “Let the greatly wise Vibhīṣaṇa become like us and enter into friendship with us.” The comparison is employed here in respect of equal enjoyment and recognition after acceptance. The author links it with the promise of the Supreme and with the scriptural assertion of common liberation.
+
+The opponent's question is foreseeable: can a person who reached liberation from a lowly human or animal body truly have the same joy as one formerly celebrated as a great sage? The reply cites the principle:
+
+> नैव देवो न मर्त्योऽयं न पशुर्न च पादपः ।
+> शरीराकृतिभेदास्तु भूपैते कर्मयोनयः ॥
+
+[Reading uncertain: the second pāda and its compound are imperfectly preserved.] “The self is neither a god, nor a man, nor an animal, nor a tree. Differences in bodily form are conditions arising from karma.” When karma and its bodily effects are removed, how could the differences of god, human and animal determine the liberated person's amount of joy? The self does not change its essential kind upon assuming a different body. Such variation belongs to embodied existence, not to the unconstricted experience after release.
+
+Two verses of the *Viṣṇupurāṇa*, attributed to Parāśara, are then interpreted:
+
+> तद्भावभावमापन्नस्ततोऽसौ परमात्मना ।
+> भवत्यभेदी भेदश्च तस्याज्ञानकृतो भवेत् ॥
+>
+> विभेदजनकेऽज्ञाने नाशमात्यन्तिकं गते ।
+> आत्मनो ब्रह्मणो भेदमसन्तं कः करिष्यति ॥
+
+[Reading uncertain: the printed verse forms require comparison with a reliable edition before they can be treated as verbatim.] The first declares that when the self attains the state characterized by likeness to the Supreme, it becomes *abhedin* in the relevant sense; the distinction experienced under ignorance was occasioned by ignorance. The second asks: when the ignorance producing divisions is wholly destroyed, who will make an imagined division between self and Brahman? The commentary construes this *abheda* as likeness in knowledge and joy and the absence of the former material distinctions, **not** as cancellation of the eternal relation of dependent self and indwelling Lord. What ceases is the limitation occasioned by karma. In this context the verses are adduced against gradations of liberated bliss that would be determined by the outward body's status.
+
+The commentator raises a further difficulty for permanent inequality. If one liberated person had a lesser measure of bliss, might he not see one enjoying greater happiness and grieve over what he lacked? A condition with such want and sorrow could not be termed unsurpassed bliss. It would also make the infinite highest human end subject to an arbitrary limiting measure. One would then have to explain how an attainment defined as completely free from defect could contain intrinsic dissatisfaction. The author regards that as inconsistent with the very conception of *parama-puruṣārtha*.
+
+**The Taittirīya scale of bliss**
+
+The principal scriptural evidence invoked by advocates of unequal bliss, according to the commentator, consists of the graduated measures in the Taittirīya's *Ānandavallī* and related Bṛhadāraṇyaka passages. The Taittirīya invites us to imagine a youthful man in perfect health, vigorous, strong, learned and endowed with rule over the whole earth, and calls his happiness one human happiness. A hundred such measures are said to equal the happiness of a human Gandharva; a hundred of those the happiness of a divine Gandharva; and the scale proceeds through the gods and their officers, Indra, Bṛhaspati and Brahmā. Each higher measure is represented as a hundredfold of the preceding one. Does this scale not establish degrees of happiness even after liberation?
+
+The commentator answers by drawing attention to the refrain attached to each stage:
+
+> श्रोत्रियस्य चाकामहतस्य॥
+
+“And also of the learned one who is not struck down by desire.” The repeated refrain places the desireless knower alongside each successive degree of bliss. Its final culmination brings the joy of Brahman and that of the desireless knower into the same presentation. The conjunction *ca*, “and,” distinguishes the Supreme Lord from the self qualified by learning and freedom from desire, while associating both with that fullness of enjoyment. It does not merge the entities into a numerical identity; neither does it assign permanent, separate grades of essential bliss to liberated selves. The repetition of the refrain throughout the numerical ladder is interpreted as teaching that the self freed from craving is not confined by the lower and higher measures assigned to embodied ranks. The *Ānandavallī* thereby illustrates the incomparable greatness of Brahman's happiness and the liberation of the knower from finite worldly scales. It supports, in the commentator's view, the promise of *parama-sāmya* rather than a lasting inequality among liberated souls.
+
+**Why the gradation of the Ānandavallī does not establish gradations among the liberated**
+
+The followers of the Dvaita doctrine interpret the differences between the bliss of human Gandharvas, divine Gandharvas, Indra, four-faced Brahmā and the others as grounds for supposing that liberated selves likewise experience unequal measures of happiness. That interpretation does not fit the text. At every stage the Upaniṣad expressly adds the learned person who is untouched by desire. To separate the liberated persons into different grades of joy in spite of this repeated statement would be unwarranted. It would also ascribe partiality and cruelty to the Lord. The proper conclusion is that the enjoyment indicated at those various stages is accessible to the desireless knower; the successive ranks of embodied beings do not impose a corresponding inequality upon liberated selves.
+
+An objection may be raised: if saying that the liberated person's bliss equals Brahman's bliss already includes every lesser joy, why does the Upaniṣad take the trouble to speak separately of each grade? Is not the long enumeration superfluous? No. A repetition in revelation may have an instructive purpose. The Bṛhadāraṇyaka, when expounding the inner ruler, teaches that the Lord is the inner self of earth, of water, of fire, of the atmosphere, of air and of the other substances, continuing through a long enumeration. By identifying His immanence in one, the doctrine of His universal indwelling would already follow; nevertheless the successive examples are taught. Likewise the succession of joys is set forth so that the meaning may be understood without doubt.
+
+Nor does the multiplication by a hundred at each step set a finite measure upon the happiness of Brahman. Rather, the series moves from imaginable pleasures to an excellence beyond every conceivable measure, and the revelation finally declares:
+
+> यतो वाचो निवर्तन्ते अप्राप्य मनसा सह।
+
+“From which words turn back, together with the mind, without attaining it.” The inquiry was how far one might measure even a portion of the Lord's bliss; the conclusion is that no such measure can be completed by speech or mind. Śrī Deśika makes an analogous declaration about the glory of the divine Pādukā in the *Pādukāsahasra*. Even if all the space in the heavens were paper, the seven seas were made into ink, and the thousand-faced Supreme Person Himself undertook the writing, only then might its magnificence perhaps be described. This manner of praise does not limit that magnificence. Just so, the ascent through numerical comparisons does not impose a boundary upon Brahman's bliss.
+
+A second passage employed by the advocates of graduated bliss is in the Bṛhadāraṇyaka. Its account resembles the Taittirīya's: it begins with a young man endowed with the excellence of youth, mastery, worldly enjoyments and lordship, calls this the highest human pleasure, proceeds through joys represented as a hundred times the previous measure, and reaches the joy of four-faced Brahmā and then of Brahman. Throughout the progression it again attaches the condition of the learned, sinless person uninjured by desire:
+
+> श्रोत्रियस्य चावृजिनस्याकामहतस्य।
+
+[Reading uncertain: the compound is normalized from the Kannada transcription.] It does not teach that one liberated person has less bliss and another more. It equates the knower's bliss with what the progressively elevated descriptions intend. Other remembered and Purāṇic sentences are sometimes advanced for a distinction, but the commentator says that this is not the place to examine those subsidiary passages individually: they cannot override the principal meaning established by revelation. Thus the revealed **निरञ्जनः परमं साम्यमुपैति**, “being freed of stain, he attains supreme likeness,” must govern our understanding: liberated persons are alike in their bliss, and it corresponds to Brahman's bliss without abolishing their distinction from Him.
+
+The revered Yatirāja also makes this clear when explaining the Gītā's statement concerning the removal of delusion through knowledge:
+
+> नामरूपविनिर्मुक्तस्यात्मनस्तु नः परस्वरूपसाम्यमुपगम्यते। अतः प्रकृतिविनिर्मुक्तं सर्वमात्मवस्तु परस्परं समं, सर्वेश्वरेण च समम्।
+
+[Reading uncertain: the first phrase of the cited prose is restored from a damaged transcription.] The import is that, once freed from the distinctions of name and form arising from material embodiment, selves attain likeness to the Supreme in the relevant respects. All selves freed from matter are mutually alike in their essential knowing nature and have the likeness to the Lord signified by **निरञ्जनः परमं साम्यमुपैति**. It is not the claim that the dependent self becomes numerically identical with its master.
+
+**Conduct before release and happiness after release**
+
+Some worthy teachers have said that shortcomings in good conduct diminish the happiness of a person who seeks liberation:
+
+> मुमुक्षूणां सदाचारवैकल्यं यावदायुषम्।
+> भवेन्न यदि तदानन्दे न्यूनतां जनयेत् …॥
+
+And similarly:
+
+> आनन्दे तारतम्यं स्यादाचारे तारतम्यतः।
+
+[Reading uncertain: the first verse is not fully legible; only its secure words are retained. The latter line expresses the quotation's stated purport.] “If conduct differs, joy differs.” Even if this is a saying of trustworthy persons, it refers to the contraction of enjoyment **before** liberation, not to inequality in the state of release. If it were taken to assert different measures of bliss among the liberated, it would contradict revelation, remembered scripture and the Brahmasūtras and could not have authority against them. It is proper to preserve the authority of the saying by understanding it as referring to the present condition: defects of conduct may obstruct the Lord's favour and diminish the happiness enjoyed in embodied life.
+
+For instance the cited rule speaks of the person who neglects the daily twilight worship as impure and ineligible for certain other acts. Even should he perform them, the promised results are not obtained. Another cited declaration says that the Lord is especially worshipped through the proper fulfilment of the obligations of one's station; actions outside their appointed order do not please Him in the same manner. The upshot is that a fault in observance can cause a deficiency in present enjoyment by impeding divine favour. Such is the field of the authoritative statement; it does not transfer an inequality into the state in which all karmic limitations have ceased.
+
+Neither should it be maintained that the practitioner who pursued the path of meditative devotion obtains only the joy of beholding Brahman, whereas the one who performed surrender obtains only the joy of service, so that there must be different kinds and measures of bliss after liberation. The revelations teach the destruction of all karma in liberation, removing the supposed basis for such disparity. A cited verse speaks of the devotees who have attained union as forever performing the Lord's service and remaining free from affliction:
+
+> सायुज्यं प्रतिपन्ना ये … भक्तास्तपस्विनो हि नः।
+> किंकरा मम ते नित्यं भवन्ति निरुपद्रवाः॥
+
+[Reading uncertain: the first half is damaged.] The intent is that both full experience of Brahman and divine service belong to the liberated; one is not reserved to one set of seekers and the other to a different set.
+
+**Difference in the time of liberation is not difference in its fruit**
+
+Another opponent argues that some souls attained release very long ago, others attain it now, and still others will attain it only after a very long time. Must those liberated earlier possess greater joy? No. There can be a difference in the time at which the obstruction is removed without a difference in the nature of the good attained after its removal. The expression in the original Tamil, [conjectural transcription] **பிற்பட முக்தரான நாள்களாலே போக்கியிற் பேதமில்லை**, means that being liberated at different times does not produce a disparity in the enjoyment itself. A variant reading makes the point as a denial of disparity in the thing enjoyed. The end of the karmic impediment may occur at times determined by the respective karmic histories; the nature of liberation is not thereby portioned out in larger and smaller shares.
+
+**Sālokya, sārūpya, sāmīpya and sāyujya**
+
+A further difficulty is raised from scriptural accounts which speak of attaining the Lord's world (*sālokya*), resemblance to His form (*sārūpya*), proximity to Him (*sāmīpya*) and communion with Him (*sāyujya*). Do not these four terms describe distinct liberations, each with its own degree of bliss? The reply first distinguishes the nonultimate states from true release. In some realms called Viṣṇuloka, and in the worlds of Brahmā and other rulers, one can dwell in the same world as that ruler, obtain a similar form, or stay near him. These attainments may be called “liberation” by courtesy because they stand closer to the final goal than ordinary embodied existence. They are not the final, irreversible attainment of the Supreme Abode. The text's Tamil expression is [conjectural transcription] **ஸ்ரீ விஷ்ணுலோகாதிகளிலே சாலோக்ய சாரூப்யாதி மாத்திரம் பெற்றார்க்கு முக்த வ்யபதேசம் அதூரவிப்ரக்ருஷ்டத்தாலேயாம்**. It says precisely that the appellation *mukta* is bestowed figuratively upon those who have gained only such states, owing to their relative nearness to liberation.
+
+The “Viṣṇu” of one such named world is, in the commentator's explanation, a manifestation of Nārāyaṇa; the term “and the rest” also embraces Satyaloka, Kailāsa and similarly mentioned worlds. Those who obtain these stations are not necessarily like those who exhaust merit in heaven and fall back to the world under **क्षीणे पुण्ये मर्त्यलोकं विशन्ति**—“when merit is spent, they enter the mortal world.” Rather, the account under discussion allows progress from those higher stations to the Supreme Abode. Still, dwelling there, receiving a form there, or residing near their lord is not itself the completed attainment. If the distinction between *sālokya*, *sārūpya* and *sāmīpya* were imposed as different final classes inside Vaikuṇṭha, it would once more manufacture the rejected inequality of liberated bliss. This is why the qualification “in Viṣṇuloka and the other worlds” is important. Whoever obtains genuine *sāyujya* already receives these other conditions as included within it; a person receiving only an intermediate condition should not be credited with the same final state.
+
+The commentator explains the word “nearness,” or *aviprakarṣa*, by contrast with remoteness, *viprakarṣa*. There can be remoteness of place, remoteness arising from the nature of a thing, and remoteness in time. The sun reflected in water is not affected by the water's impurity or movement: this illustrates a distinction in place or relation. Space enclosed in a pot is not subjected to the pot's increase or decrease: this illustrates a distinction of nature. The knowledge of the eternal realm is not subject to temporal change: this illustrates the third distinction. States preparatory to liberation can be described as relatively near to it; that verbal proximity does not erase the difference between an intermediate attainment and final liberation.
+
+A quoted verse sets out the gradation of terms while explicitly identifying the last as liberation:
+
+> लोकेषु विष्णोर्निवसन्ति केचित् …
+> … वपुश्च केचिदन्ये।
+> अस्यैव रूपं सदृशं भजन्ते
+> सायुज्यमन्ये स तु मोक्ष उक्तः॥
+
+[Reading uncertain: the first half is too defective in the printing to present as a secure complete verse.] Some dwell in Viṣṇu's worlds; others attain nearness; others gain a form resembling His; others attain *sāyujya*. **That**—and not each preceding station independently—is called *mokṣa*. The term *sāyujya* means enjoying together in communion, and in the final abode it is the experience of Brahman endowed with both realms and His auspicious qualities. It is not attained merely by living in any of the subordinate worlds. The emphatic *tu* in *sa tu mokṣa uktaḥ* marks this distinction: that alone is release.
+
+There are two explanations recorded for what the demonstrative “this” in the next statement refers to. According to the *Sāradīpikā*, it refers to the quoted verse beginning “In the worlds of Viṣṇu”; according to the *Sārāsvādinī*, it refers specifically to the declaration “that alone is called liberation.” The commentator finds the second explanation natural in a discussion whose topic is precisely release. The subsequent Tamil, [conjectural transcription] **இது பரமபதத்திலே சென்றால் வரும் சாயுஜ்யமே மோக்ஷம் என்றது**, says that it is *sāyujya attained in the Supreme Abode* which is meant by mokṣa. If a like expression is employed for an experience short of that abode, the term is figurative. The assurances **निरञ्जनः परमं साम्यमुपैति** and **मम साधर्म्यमागताः** concern the true release, not a restricted residence in another world.
+
+Inside the *sāyujya* gained in the Supreme Abode are included *sālokya*, *sārūpya* and *sāmīpya*, just as the number one thousand includes one hundred, two hundred and the intervening smaller numbers. On attaining *sāyujya*, the person is in the Lord's own realm, has an appropriate divine and auspicious form—with four arms and emblems such as the conch and discus in the account being explained—and remains in His presence. Nothing further has to be conferred as an additional, separately measured liberation. Therefore the Tamil passage concludes that there is no inequality among any of those who arrive there. This can also mean that the Lord Himself shows no partiality by bestowing a greater share of joy upon one liberated soul and a lesser share upon another.
+
+One may object that the *Jitante Stotra* explicitly mentions *sālokya*, *sārūpya* and the rest as forms of liberation, and declares that they are not desired:
+
+> मोक्षं सालोक्यसारूप्यं न प्रार्थये कदाचन।
+> इच्छामि त्वन्महाबाहो सायुज्यं तव सुव्रत॥
+
+[Reading uncertain: the printed reading is partially defective and is retained only to the extent recoverable.] “O mighty-armed One of unfailing vow, I do not ever request a liberation consisting only in dwelling in the same world or sharing a form; I desire communion with You.” The epithets are explained: *suvrata* refers to the Lord whose established vow is to grant protection to anyone who comes once and surrenders; *mahābāhu*, the long-armed Lord, suggests His power to lift beings sunk in the ocean of transmigration. The verse rejects the incomplete attainments called mokṣa in a secondary sense, not the conditions of place, form and nearness already present within genuine *sāyujya*. The commentator considers this interpretation more natural than supposing that genuine liberation in the Supreme Abode itself comes in those inferior, separate classes.
+
+**The meaning of *sāyujya*: shared enjoyment, not erasure of the self**
+
+A further question requires settling the exact sense of *sāyujya*. The commentator has rejected the view that liberated bliss belongs to permanently unequal categories. But that must not be mistaken for the opposite view that in liberation the individual self disappears into an undifferentiated identity with Brahman. The Tamil asks, in effect, “What is *sāyujya*?” and answers through the ordinary meaning of *sayuk*—a fellow participant. Where two persons are related to one and the same object of enjoyment as enjoyers, they are fellow participants. This common usage is the basis of the theological word.
+
+In this case Brahman endowed with His full range of characteristics, including both the eternal and material domains and His inexhaustible auspicious qualities, is the supreme reality enjoyed. Both the Lord and the liberated self are related to this complete enjoyment. The liberated person's joy is thus equal in respect of the experience intended, and his union with Brahman is *sāyujya*. It does not follow that the two become a single, indistinguishable knower or that the eternally dependent self has abolished its dependence. A shared enjoyment presupposes the parties who share it. The commentator therefore rejects an interpretation attributed here to the Śāṅkara school in which the self's distinct reality is annulled at liberation.
+
+Equally, to call the Lord *nirguṇa* cannot mean that He is without any distinguishing characteristic whatsoever. In the author's explanation, *saguṇa* means possessed of all auspicious qualities, and *nirguṇa* means free from the undesirable qualities of material nature. These are compatible assertions. Even the individual self's essential nature is not sullied by the material qualities with which its body is associated. The Bhāgavata is cited:
+
+> प्रकृतिस्थोऽपि पुरुषो नाज्यते प्राकृतैर्गुणैः।
+> अविकारादकर्तृत्वान्निर्गुणत्वाज्जलार्कवत्॥
+
+[Conjectural restoration: the transmitted Kannada reading of some syllables is defective.] “Although present in matter, the self is not tainted by material qualities: because of its unchanging nature, its freedom from independent material agency, and its freedom from such qualities—like the sun reflected in water.” The sun and its reflected rays are not themselves made dirty by the mud and impurities of the pond. Likewise the knowing self, though its embodied reflection is affected by material conditions, is not transformed into a material quality. If this can be said of the individual self, then a fortiori the Supreme Self, its master, is untouched by such defects.
+
+To read *nirguṇa* as “entirely without properties” would also deprive the scriptural sentences which identify Brahman of their subject matter. Revelation calls Brahman the one to be known and gives distinguishing characteristics by which He is known; a reality stripped of every characteristic would be no more available to that teaching than a sky-flower or a hare's horn. Thus the term means freedom from inferior material predicates, not the absence of every attribute. This is why the Tamil uses the expression “Brahman with all His modes.” He is inseparable from Śrī, possesses His spiritual and material realms, is the repository of auspicious qualities, has no connection with defects, bears beautiful and diverse manifestations, commands every sovereignty, and has no unfulfilled desire. Such Brahman is the object of the liberated person's full experience. The Lord and the liberated self are therefore spoken of as participating in the one enjoyment; that is the sense of *sāyujya* taught here.
+
+**Why revelation mentions both *sāyujya* and *sārṣṭi***
+
+One more objection concerns a revealed sentence which says that a person attains *sāyujya*, *sārṣṭi* and the same world as the gods:
+
+> एतया … देवतानां सायुज्यं सार्ष्टितां समानलोकतामाप्नोति।
+
+[Reading uncertain: the introductory words of the quoted sentence are defective.] If *sāyujya* already means precisely the same amount of enjoyment, why has *sārṣṭi* been named separately? To escape repetition, ought *sāyujya* to be construed as identity of essence and *sārṣṭi* as equality of enjoyment? The commentator answers with the verse:
+
+> सायुज्यमुभयोस्तत्र भोग्यस्याविशिष्टता।
+> सार्ष्टिता तत्र तत्तारतम्यविहीनता॥
+
+[Conjectural normalization: the reading of the second pāda is damaged; the Kannada explanation securely identifies *sārṣṭi* as freedom from gradation in enjoyment.] The distinction is not between the self's loss of its essence and its subsequent enjoyment. *Sāyujya* states the absence of difference in **the object enjoyed** by the Supreme and by the liberated self: complete Brahman is the shared object of enjoyment. *Sārṣṭi* states the absence of inequality **in the experience itself**. Two people may possess access to the same object yet experience unequal pleasure from it—one having a much greater degree of agreeable affection and the other much less. In the Supreme Abode that disparity does not arise. The object is common, and the enjoyers' joy is not different in measure. Hence the words have distinguishable meanings, repetition is avoided, and there is no reason to insert the doctrine of identity of individual and Supreme selves into *sāyujya*.
+
+**Equality of enjoyment does not give the liberated soul control of the universe**
+
+But revelation and the Brahmasūtras deny that liberated selves perform the cosmic acts of creation, preservation and dissolution. If such acts belong only to the Lord, how can His enjoyment and theirs be equal? The answer is given through a simple analogy. A father acquires land, cultivates fields, obtains grain and wealth, and brings the estate into good order. The children, though they did none of the agricultural labour or business, partake of its fruits and the resulting family happiness. The wife, brothers and other members of the household may share this enjoyment too. The labour and the enjoyment are not the same thing. Likewise the Supreme Lord acts within and without the universe as its creator, maintainer and controller; the liberated self, who beholds those acts, shares in the joy arising from their manifestation without becoming their author. The Tamil speaks of the Lord who “carries on the activity” and the liberated person who “looks on”: [conjectural transcription] **ஜகத்வியாபாரத்தால் வரும் ரசம் வியாபரிக்கிற ஈச்வரனுக்கும் பார்த்திருக்கிற முக்தனுக்கும் துல்யம்**—the delight associated with the activity of the universe is equal for the Lord who operates and the liberated person who contemplates it.
+
+The qualification “the Lord who operates” is deliberate. Revelation says **तत्सृष्ट्वा तदेवानुप्राविशत्**—“Having created that, He entered that very thing.” The scriptural accounts of creating the universe name the Supreme as its cause; they do not name a liberated soul as co-creator. His title *Īśvara* is appropriate to the One who pervades, supports and controls the three worlds. The Gītā speaks of the imperishable Supreme Person:
+
+> यो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वरः।
+
+“He who pervades the three worlds and sustains them, the imperishable Lord.” According to Śrī Yāmuna's explanation, He is called Lord because of pervasion, sustaining and sovereignty over both the eternal and the material realms. Neither inert matter, nor a bound self, nor a liberated self has that universal governing and sustaining function. The liberated person is himself the Lord's possession, not an independent lord over the cosmic substance. Therefore he is not made a cause of subsequent creation. But, being no longer bound by the material order, he beholds the activities by which the Lord manifests, protects and withdraws the cosmos, and enjoys their excellence.
+
+It may be observed that even when several people share a meal or another object, their happiness can differ. That is true of people here, whose knowing nature is restricted by karma and whose feelings are affected by material conditions. It does not apply to the liberated, in whom the eight natural attributes and their own essential nature have become unobstructedly manifest. In the eternal realm everything is agreeable to them, and they all have the same perfected condition. Joy may be described as the distinctive pleasure occasioned by the awareness of what is agreeable. Since their complete knowledge and their favourable experience are alike, there is no warrant for imposing a difference of degree on their joy. The equality is in **enjoyment**; it is not an equality of cosmic government.
+
+The commentator explicitly appeals to the sūtras of the *Śārīrakamīmāṃsā* beginning with:
+
+> जगद्व्यापारवर्जं प्रकरणादसन्निहितत्वाच्च।
+
+“Excepting the activity of the universe, because of the context and because the liberated soul is not present in the passages under discussion.” The context of the cosmological revelation begins with the inquiry “from whom these beings are born” and concludes “that is Brahman”; the authority of creation therefore belongs to Brahman. A liberated soul is not introduced as its author in those passages. The following sūtra discusses the scriptural assertion that the liberated person has freedom of movement through worlds. That freedom means that, with the Supreme Person's favour, he can experience enjoyments in realms such as those of Brahmā and the others; it does not transform him into their creator or their ruler. The subsequent aphorisms clarify that his enjoyment is the experience of Brahman, unsubjected to birth, decay and the other modifications of matter. They continue to distinguish the Lord's activity of governing the universe from the liberated person's unimpeded delight.
+
+The conclusion is expressed in the sūtra:
+
+> भोगमात्रसाम्यलिङ्गाच्च।
+
+“And because of the indication of equality in enjoyment alone.” This refers to the revealed promise:
+
+> सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता।
+
+“He enjoys all desired objects together with the all-knowing Brahman.” The wording *saha brahmaṇā* confirms the sharing of the full experience. It says nothing about giving the liberated soul the Lord's unique work of creation. Thus, from the verse on *sāyujya* and *sārṣṭi*, through the example of father and children, to the scriptural reasoning of the sūtras, the explanation is consistent: supreme likeness in joy, without identity of function or of independent lordship.
+
+Śākaṭāyana is also quoted for the meaning of *sāyujya*:
+
+> सामरस्यं हि सायुज्यं वदन्ति ब्रह्मवादिनः।
+
+“The teachers of Brahman call *sāyujya* an equality of relish or experience.” The word *sāmarasya*, a common experience of delight, concerns what is enjoyed; it does not denote erasure of two beings into one. The qualification “supreme likeness” in revelation likewise presupposes the difference between the one who attains likeness and the One to whom it is attained. If the two became numerically one, talk of likeness would have no proper referent. The brahmasūtra carefully marks where likeness is and is not taught: equal enjoyment, but no exercise of the Lord's exclusive cosmic authority.
+
+**The distinction between the Lord and the soul in revelation**
+
+The commentator now develops a fuller refutation of the claim, attributed here to Śaṅkarācārya's interpretation, that *sāyujya* means the extinction of the individual self's distinctness. Such a reading both outruns the capacity of the word *sāyujya* and conflicts with the many sentences of revelation distinguishing the dependent soul from its supreme ruler. Moreover, scripture says that the liberated person attains *parama-sāmya*, supreme likeness, and *sādharmya*, similarity of attributes. Likeness and similarity do not mean numerical identity: without two distinguishable terms, their grammar and sense would be defeated. The cited passages include the following.
+
+> नित्यो नित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति कामान्।
+
+“The one eternal, conscious Being who fulfils the desires of the many eternal, conscious beings.” The many are individual souls; the One who confers what they seek is the Supreme. The giver and recipients are distinguished.
+
+> पृथगात्मानं प्रेरितारं च मत्वा।
+
+“Having known the self and the impeller as distinct.” The one ruled and the one who rules are differentiated.
+
+> द्वा सुपर्णा सयुजा सखाया।
+
+“Two beautiful-winged companions, associated together as friends.” The scriptural figure of the two within the heart refers to the individual self and the Supreme Self, who remain distinct even while inseparably associated in the account.
+
+> यस्यात्मा शरीरम्।
+
+“He whose body is the self.” The finite self stands to the Supreme in the body-and-indweller relation; a body is not simply the same subject as its indweller.
+
+> भोक्ता भोग्यं प्रेरितारं च मत्वा।
+
+“Having understood the enjoyer, the enjoyed, and the impeller.” The terms designate distinguishable aspects of the real order.
+
+> सर्वस्य शरणं सुहृत्।
+
+“The refuge and benefactor of all.” The Lord is the means of protection and supreme helper of the beings who take refuge in Him.
+
+> ईशानीशौ।
+
+“The ruler and the one who is not ruler.” The singular forms distinguish the Lord from the souls who are governed; the latter is spoken of collectively by a representative singular.
+
+> प्रधानक्षेत्रज्ञपतिर्गुणेशः।
+
+“The master of primordial matter, of the knower of the field, and of the qualities.” He is sovereign over insentient matter and sentient beings alike.
+
+> क्रियागुणैरात्मगुणैश्च तेषां संयोगहेतुरपरोऽपि दृष्टः।
+
+[Reading uncertain: some words of this longer quotation are indistinct.] The passage teaches a supreme cause distinct from the subjects, who brings about their association with the qualities and actions relevant to their embodied condition and release.
+
+> स कारणं करणाधिपाधिपः।
+
+“He is the cause and the Lord of the lords of the faculties.” The beings who control faculties have a ruler beyond them.
+
+> य आत्मनि तिष्ठन्।
+
+“He who dwells within the self.” The supreme indweller is distinct from the self in which He dwells.
+
+> तमेवं विदित्वातिमृत्युमेति।
+
+“Knowing Him in this manner, one crosses beyond death.” There is a knower and One known; the former attains release by knowing the latter.
+
+> प्राज्ञेनात्मनान्वारूढ उत्सर्जन्याति।
+
+[Reading uncertain: the wording of this Bṛhadāraṇyaka quotation is damaged.] It is understood to say that the departing soul is supported or accompanied by the omniscient Self. The one who departs and the one who supports are distinguishable.
+
+> अन्तःप्रविष्टः शास्ता जनानां सर्वात्मा।
+
+“Entering within, He is the ruler of beings and the self of all.” The Supreme enters and commands; the living selves are those governed.
+
+The fifteenth example makes the argument especially explicit:
+
+> यथा नद्यः स्यन्दमानाः समुद्रेऽस्तं गच्छन्ति नामरूपे विहाय।
+> तथा विद्वान्नामरूपाद्विमुक्तः परात्परं पुरुषमुपैति दिव्यम्॥
+
+[Conjectural normalization of corrupted syllables.] “Just as flowing rivers, relinquishing name and form, disappear into the sea, so the knower, released from name and form, attains the divine Person who is higher than the high.” The name and form which the released self leaves behind are the designations and formations dependent on material nature. In the actual sentence the knower is **the agent who attains**, and the Supreme Person is **the object attained**. Agent and object are not asserted to be the same numerical individual. The river comparison does not cancel that grammatical and doctrinal distinction.
+
+Hundreds of further examples could be cited, says the commentator. Remembered scripture is equally explicit. The Gītā distinguishes perishable beings and the imperishable self, and then speaks of the Supreme Person as **another**:
+
+> क्षरः सर्वाणि भूतानि कूटस्थोऽक्षर उच्यते।
+> उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः॥
+
+[Conjectural restoration to a recognized form; only the second line is securely recoverable in the scan.] The Supreme Self is other than the perishable and the imperishable beings. The Viṣṇupurāṇa compares the attraction of a meditating soul to the action of a magnet:
+
+> आत्मभावं नयत्येनं तद्ब्रह्म ध्यायिनं मुनिम्।
+> विकार्यमात्मनः शक्त्या लोहमाकर्षको यथा॥
+
+[Reading uncertain: quotation reconstructed only in its recoverable general shape.] As a lodestone by its power draws iron toward itself and changes its disposition, so Brahman brings the meditating sage, formerly affected by material change, into nearness or likeness to Himself. In this comparison the magnet is one thing and the iron another. To be drawn into likeness and association is not to be annihilated. The Mahābhārata's Śakuntalā narrative likewise asks the person who imagines himself alone whether he is unaware of the ancient witness dwelling in his heart. The distinction between the individual and that inward witness is again maintained. The Gītā also says:
+
+> मम साधर्म्यमागताः।
+
+“They have attained likeness of qualities to Me.” Such expressions confirm the same conclusion. [Reading uncertain: the intervening printed lines in the argument are substantially corrupt; no purported verbatim Sanskrit has been invented for them.] The author's polemical judgment is that explaining *sāyujya* as the extinction of the self violates the force of the word itself and this united evidence of śruti and smṛti. The positive account remains the one given above: the self, retaining its nature, shares complete experience of the Lord and is likened to Him in bliss.
+
+**On the Gītā's declaration of *sādharmya***
+
+Śrī Kṛṣṇa, the teacher of the Gītā, speaks of those who have attained His likeness of attributes and adds that they do not take birth again at creation or suffer distress at dissolution:
+
+> इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः।
+> सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च॥
+
+The words *mama sādharmyam* distinguish the one possessing the attributes from those who acquire likeness to Him. If both Brahman and the liberated self are described as having characteristics, an account in which Brahman is without every quality cannot be supported by this verse; and, since the verse speaks of acquiring similarity, there is no occasion to abolish the distinction of the two selves. The objector might rejoin that Śaṅkara's Gītā commentary explains *sādharmya* as attaining the Lord's form rather than equality of characteristics, because the Gītā supposedly does not accept a real difference between the field-knower and the Lord. The present commentator regards that reason as ill-founded. The very Gītā calls the supreme Person **अन्यः**, “another,” expressly distinguishing Him from the classes of embodied and unembodied selves. To take “other” there as only a temporary condition while taking “similar” here as identity of essence is, in this commentary's account, an inconsistent interpretation.
+
+Moreover the distinction between the Lord and the learner runs from the beginning of the teaching to its conclusion. Arjuna approaches in bewilderment and asks Śrī Kṛṣṇa to instruct him in what is good; Kṛṣṇa speaks of “I” and “you” in teaching the imperishability of selves. The closing injunction **सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज** again distinguishes the one who seeks refuge from the One in whom refuge is sought. The Gītā's instruction is not a tale in which a teacher first asserts a distinction and finally declares that no teacher or taught self ever existed. Vyāsa is presented as a sage who examined all the śāstras repeatedly and distilled their meaning; the commentator therefore turns also to a conversation in the Mahābhārata between Vasiṣṭha and Karāla, which expounds the sense of *parama-sāmya* at greater length.
+
+**Vasiṣṭha and Karāla on the liberated person's likeness**
+
+The first quoted statement says, in recoverable outline:
+
+> परेण परधर्मा च भवत्येष समेति वै।
+> विशुद्धधर्मा … बुद्धिमान् …॥
+
+[Reading uncertain: the metrical quotation spans damaged lines; this is not offered as its fully established text.] The commentator supplies the intended word meanings. *Eṣaḥ* denotes the liberated self; *pareṇa sametya*, joining with the supreme Vāsudeva; *para-dharmā bhavati*, acquiring qualities like those of the Supreme. When associated with Him who is free from the defects of ignorance, the liberated one too has purity; when associated with the omniscient One, he becomes possessed of unhindered knowledge. The likeness is in the manifestation of qualities once obscured by matter. It does not abolish the relation between the Lord who grants this realization and the soul that receives it.
+
+A following series of verses is explained expression by expression. Joining the one free from all bonds, the liberated self comes to have freedom from bondage. Joining the One subject to no external compulsion, the soul likewise ceases to be subject to karmic compulsion. Joining Him who is blissful, the soul experiences unsurpassed joy—the sense of **रसो वै सः। रसं ह्येवायं लब्ध्वानन्दी भवति**, “He indeed is the essence of delight; having attained Him, this one becomes joyful.” The commentary notes that *mokṣa* can signify the unhindered attainment of this bliss. Where another commentator understands “free from bondage” principally as removal of ignorance and karma, the same doctrinal end is intended. Association with the pure One leads to purity of action, with the infinitely radiant One to the splendour of knowledge or a beautiful divine form, with the One free from material taint to a likewise taintless condition. Association with Him whose body is not made of prakṛti leads to the liberated person's nonmaterial form. The series also uses the expression “free” or “independent.” This is carefully qualified below.
+
+Vasiṣṭha finally addresses King Karāla directly, enjoining him without jealousy or resentment to accept what has been taught as the true account of the eternal and pure Brahman and to contemplate that supreme source. The commentator records this as the considered conclusion of the Vasiṣṭha–Karāla dialogue, not an isolated rhetorical illustration. It makes explicit the *sādharmya* compressed into the Gītā's *mama sādharmyam āgatāḥ* and into the revelation's *parama-sāmya*: the liberated soul possesses similar excellent attributes and enjoys likeness to the Lord.
+
+What, however, of the statement that the liberated soul becomes “independent”? Could there then be a second absolute sovereign, contradicting the sole lordship of Brahman? No. Here freedom means **not being subject to karma**. The self remains, by its very nature, the Lord's servant both in bondage and in release. The cited doctrine declares:
+
+> दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मनः।
+> नान्यथा लक्षणं तेषां बन्धे मोक्षे तथैव च॥
+
+[Reading uncertain: a few transmitted letters are defective.] “All selves are by their own nature servants of the Supreme Self; that characteristic does not change in bondage or in release.” What changes is that the liberated self no longer undergoes the compulsions imposed by past acts. The Lord is unbound by karma, and in that respect the liberated self, too, is free. But the liberated self's delight lies precisely in dependence upon Him and in the great sovereignty of serving Him, not in becoming a second creator and legislator.
+
+This is also how Rāmānuja explains the Chāndogya's **स्वराड्भवति**, “he becomes self-ruling,” when discussing the aphorism **अत एव चानन्याधिपतिः**. The liberated person is *svarāṭ* in the sense that karma no longer makes him subject to an alien ruler or obstructs him in the enjoyment granted by God. The declaration that he moves freely through all worlds is likewise subject to the Supreme Lord's permission and does not imply absolute independence. The commentator distinguishes the freedom **from material bondage** from the eternally cherished dependence **upon the Lord**. A cited verse expresses this as the self relinquishing subjection to matter and obtaining an incomparable mode of service to the supreme Person. Its corrupted wording is not reproduced as secure Sanskrit.
+
+**Interpreting apparent statements of identity consistently**
+
+The objection then returns: do not the Upaniṣads sometimes say “I am Brahman,” “that art thou,” and “the knower of Brahman becomes Brahman”? How can these statements be reconciled with the explicit distinction just established? The answer is to interpret scripture consistently rather than attribute mutually contradictory doctrines to the same authoritative revelation. The ordinary expression “Rāma and Sugrīva became one” does not say that the two kings fused into one substance. They were brought into a strong union of friendship and purpose. So also the passages which speak of unity between the self and Brahman teach intimacy, relation, and likeness, not the erasure of the distinct knower. Brahman is all-pervasive, the independent possessor and inner self; the finite self is atomic in its own essential magnitude, dependent, supported and possessed. Literal identity of their respective natures would contradict these properties and all the explicit body–soul passages.
+
+The commentator discusses several examples separately. **अयमात्मा ब्रह्म**, “This self is Brahman,” may be understood in terms of the relation in which Brahman is the inward Self of the finite self, or of that self's likeness to Him. An ordinary comparison says of a strong and courageous child, “He is a lion”; it does not assert that the child has become an animal of that species. The intention is a shared excellence. So also the identity language must be read in the context of all the other teachings about the Lord and His dependent selves.
+
+The Chāndogya's **तत्त्वमसि श्वेतकेतो**, “That art thou, Śvetaketu,” receives an explanation founded on the body–indweller relation. “That” denotes the Supreme, free from defects, adorned with auspicious attributes, the cause of the universe, and possessed of unfailing resolve. He is the inner Self of the sentient and insentient realities, including Śvetaketu. “Thou” may accordingly designate that same Supreme insofar as Śvetaketu is His body. The sentence can have a common referent without asserting that Śvetaketu, as a finite dependent soul, is himself the independent maker of the cosmos. If the Lord's indwelling relation were abolished, the sentence would cease to bear the intended common predication.
+
+Likewise **ब्रह्मवेद ब्रह्मैव भवति**, “The knower of Brahman becomes Brahman,” teaches the attainment of Brahman's qualities in the relevant respects, or the manifestation of one's nature in likeness to Him. The expression “knower of Brahman” already distinguishes the knower from the object known. The relation of one who attains to One attained is preserved even in speaking of the state that follows attainment. The Brahmasūtras explicitly distinguish the higher Lord from the finite self and describe His superiority; those determinations must not be set aside when interpreting an apparently identical predicate.
+
+The Bṛhadāraṇyaka's **अहं ब्रह्मास्मि**, “I am Brahman,” belongs to the instruction to contemplate Brahman as one's inner Self. The first-person designation can apply to the Supreme who has the individual self as His body, just as in ordinary language the word “I” is applied to the embodied person although the physical body is distinct from the conscious self. That is not a demonstration that the body and its indwelling self have the same essence. The earlier Viṣṇupurāṇa verses about the destruction of difference-producing ignorance were already explained: what disappears is the karmic delusion that limits knowledge and enjoyment, not the eternal distinction of the finite knower and its supreme ruler.
+
+A further aphorism enjoining meditation on Brahman as one's Self is interpreted on the same principle. Contemplation proceeds by recognizing that the supreme indweller is the soul's very Self; it need not imagine that the dependent soul is identical in magnitude, lordship and creative power with its indweller. As ordinary speakers say “I am human,” taking a body-qualified person as the referent of “I,” so the first-person designation can refer to Brahman in the soul-as-body relation. Such a construction respects both kinds of scriptural sentence. It would be unreasonable for revelation to teach in one place that the soul is a dependent body of Brahman and in another that there is no such real relation at all. The commentator therefore insists that apparent identity passages must be read without opposition to the clear distinction passages.
+
+**Vyāsa's statements about the twenty-fifth and twenty-sixth principles**
+
+To demonstrate the problem with literal identity, the text quotes a further exchange from the Śāntiparvan. Vyāsa explains that one who understands “I am distinct, and this supreme Person is distinct” ultimately beholds the twenty-sixth principle after becoming free of material restrictions. He addresses the ruler, saying that the twenty-fifth principle is the individual self and the twenty-sixth is the Supreme Person. They are not the same by essence even though the one indwells the other and they are inseparably associated in experience. The ordinary language of “one” refers to that intimate relation, just as the body and indwelling self are spoken of as one person without being the same category of entity.
+
+The passage asks King Janaka to recognize that the Supreme, called *Acyuta*, is **other** than the twenty-fifth principle. Those practising knowledge and discipline, purified of the defilements that bind and frightened by birth and death, seek the twenty-sixth principle and behold Him through sustained contemplation. The sage's recurrent contrast of twenty-fifth and twenty-sixth would be inexplicable if he intended both expressions to denote one and the same essence. The enumeration counts twenty-four insentient principles, with the sentient finite self as twenty-fifth and the Supreme as twenty-sixth. The author refers readers elsewhere for the detailed classification of the twenty-four, but the distinction of the final two is the operative point here. Vyāsa, who had examined the śāstras, cannot be supposed to have employed these expressions carelessly in a discourse on liberation.
+
+The Gītā's teaching concerning the two classes of *puruṣa* and the Supreme confirms this:
+
+> द्वाविमौ पुरुषौ लोके क्षरश्चाक्षर एव च।
+> क्षरः सर्वाणि भूतानि कूटस्थोऽक्षर उच्यते॥
+> उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः।
+> यो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वरः॥
+
+The perishable designation belongs to selves seen in their changing material embodiment; the imperishable designation embraces the selves released from such changing material associations, including the eternally free. But the Highest Person is **another** even than these, because He alone enters, upholds and rules the three worlds as their inner controller. The distinction concerns the actual order of realities and their functions; it is not an incidental remark about appearances. The author emphasizes that Kṛṣṇa is instructing His beloved disciple in ultimate truth: it would be out of place to make His explicit distinction merely a provisional story with no standing in that truth.
+
+Both conscious selves and insentient matter are eternal in their appropriate senses. Matter changes its modes; the essential self does not cease when its body changes; and Brahman is the eternal inner ruler. The text invokes the revelation concerning the unborn red, white and black nature and the Gītā's declarations that the individual self is an eternal portion dependent on the Lord and cannot be cut, burned, wetted or dried. If all three kinds of reality are taught as enduring, dissolving them into a single unqualified essence would discard those teachings. The commentator objects to construing the Gītā's *akṣara* as Lakṣmī here, since the verses speak of the two *puruṣas* in masculine grammatical forms and then distinguish the highest Person from both. He also contrasts an interpretation of *kūṭastha* as merely motionless like a mountain with Rāmānuja's explanation as the self who remains in its nature free from material transformation. [These are the commentator's attributed interpretations, not independent assessments of other schools.]
+
+The Gītā's division of the Lord's two *prakṛtis* is given as another witness: material nature is the lower, and the conscious selves sustaining the world are the higher nature dependent upon Him:
+
+> अपरेयमितस्त्वन्यां प्रकृतिं विद्धि मे पराम्।
+> जीवभूतां महाबाहो ययेदं धार्यते जगत्॥
+
+This makes the individual beings distinct from the One who possesses both natures. The Mahābhārata's narrative of Śakuntalā supplies an additional illustration. Addressing Duṣyanta she says, in the recoverable quotation:
+
+> एकोऽहमस्मीति च मन्यसे त्वं
+> न हृच्छयं वेत्सि मुनिं पुराणम्।
+> यो वेदिता कर्मणः पापकस्य
+> तस्यान्तिके त्वं वृजिनं करोषि॥
+
+[Conjectural normalization from a partly corrupted quotation.] “You think you are alone, but do you not know the ancient sage abiding in the heart, who knows the sinful deed? In His very presence you commit this wrong.” The indwelling Lord is the witness and ruler; the finite self who can act wrongly is not that supreme witness. Calling the heart His shrine indicates His presence within, not that there is no difference between the two.
+
+The commentator next quotes a discourse in which Brahmā instructs his son Rudra:
+
+> स तु नारायणो ज्ञेयः सर्वात्मा पुरुषो हि सः।
+> न लिप्यते कर्मफलैः पद्मपत्रमिवाम्भसा॥
+> कर्मात्मा त्वपरो योऽसौ मोक्षबन्धैः स युज्यते॥
+
+[Reading uncertain: individual compounds are reconstructed from the source's damaged Kannada rendering.] The Lord to be known is Nārāyaṇa, the inner Self of all, the supreme Person. Like a lotus leaf that is not wetted by water, He is untouched by the fruits of the actions He causes beings to perform in His governance. The individual self, described as the other agent bound up with karma, is subject to bondage or release. A textual variant has “another” where the printing offers an expression for “not supreme”; either reading distinguishes the finite subject from Nārāyaṇa. The adjective *nirguṇa* applied here to the Lord means free from the low qualities of material nature, not empty of auspicious qualities. The commentator points to a later statement in the same chapter which contrasts the subject associated with the three *guṇas* and the Supreme object of knowledge free from them. If the word meant absence of all qualities, the praise and the injunction to know Him would become meaningless.
+
+A further citation offers the image of fire within a lump of iron:
+
+> अयःपिण्डे यथावह्निर्भिन्नस्तिष्ठत्यभिन्नवत्।
+> तथा विश्वमिदं देवो ह्यावृत्य परितिष्ठति॥
+
+[Conjectural normalization; the transmitted reading is imperfect.] Fire is really different from the iron which it pervades, though they may appear as one red-hot object. In the same way the divine indweller pervades the world, distinct from it yet so intimately present that ordinary speech may describe them together. The crucial word is *abhinnavat*, “as though not distinct”: the comparison does not assert real identity of the iron and fire. This agrees with the familiar teaching that whatever is seen or heard in the universe is pervaded by Nārāyaṇa inwardly and outwardly. These and many other authorities, says the author, would all be contradicted by a theory that removed every real distinction between Brahman and the world of souls and matter.
+
+**The scope of supreme likeness**
+
+Having opposed permanent differences in liberated bliss on the one side and the dissolution of the soul into numerical identity on the other, the text defines exactly the likeness taught in **पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति**. It would be equally mistaken to conclude that the liberated soul is like the Lord in every possible attribute. To say “this is like a horse” identifies certain relevant qualities, not a total identity with a horse in every respect. The very word “like” implies both a respect in which there is agreement and other respects in which difference remains.
+
+The Tamil states [conjectural transcription] **ஆகையால் முக்தனுக்கு ஞான போகாதிகளால் வந்த பரமசாம்யமே உள்ளது**—“Therefore the liberated person possesses supreme likeness by virtue of knowledge, enjoyment, and the like.” Knowledge here includes complete manifestation of the soul's capacity to know and, as the commentator phrases it, an unimpeded cognition of all its objects. Enjoyment means the universally agreeable contemplation of Brahman possessed of all His modes, including both realms. “And the like” includes the eight natural attributes beginning with freedom from sin. These are the features of likeness elaborated in the Brahmasūtra discussions of manifestation in one's proper nature and equality in enjoyment. The Lord's exclusive characteristics are to be distinguished next; they do not become the liberated soul's possessions.
+
+**The Lord's exclusive characteristics**
+
+The commentator now lists qualities which are peculiar to the Supreme Lord, as a royal parasol and fly-whisk distinguish the monarch. Other emblematic characteristics include His relationship with Śrī, the Kaustubha, the Vaijayantī garland and similar ornaments. Such insignia are not merely ornaments: they mark a distinction of lordship. In the same way the following characteristics belong to the Supreme in a sense in which they do not belong to even the highest finite beings—four-faced Brahmā, Rudra and the rest—and cannot be assigned to liberated souls. These are the distinctive attributes covered by the scriptural ruling that the liberated person's likeness excludes the activity of the universe.
+
+**Being the cause of the entire universe.** Revelation identifies Brahman as that from which all beings are born, by which they live, and into which they enter at dissolution:
+
+> यतो वा इमानि भूतानि जायन्ते। येन जातानि जीवन्ति। यत्प्रयन्त्यभिसंविशन्ति। तद्विजिज्ञासस्व। तद्ब्रह्म।
+
+The sūtra **जन्माद्यस्य यतः** makes the same determination. No liberated being is the independent cause of the origin, maintenance and dissolution of all reality. Causes are explained here under three headings: the material (*upādāna*), the intelligent efficient agent (*nimitta*), and the assisting instruments (*sahakāri*). In the making of a pot, clay is the material, the potter is the efficient cause, and the wheel, staff and other implements assist. The Lord, qualified by the conscious and unconscious realities that constitute His body, is the comprehensive cause of the cosmos in all these senses. The subtle body-qualified cause and the gross body-qualified effect are states of one and the same Supreme, rather than an independent matter standing outside His sovereignty. The author contrasts this explanation with a position that makes the Lord only the efficient cause and nature the independent material cause.
+
+The spider illustrates that a single subject may serve in all the causal roles:
+
+> यथोर्णनाभिः सृजते गृह्णते च।
+
+“As a spider sends forth and draws back [its threads].” The substance of the thread proceeds from the spider, which thus supplies the material; its purposeful action initiates the thread, which illustrates the efficient cause; its limbs assist in spinning, illustrating the auxiliary cause. If even a spider created by the Supreme can combine these causal relations on its own small scale, it is not unreasonable to ascribe the comprehensive causal power of the universe to the omnipotent Lord. The author connects this with the aphorism teaching the non-difference of effect and cause in the appropriate qualified sense. Matter is not a second independently self-sufficient creator, and liberated souls are not entrusted with this causal function.
+
+**Bestowing liberation.** The power to give final release belongs to Śrīman Nārāyaṇa alone. Brahmā, Rudra and other exalted beings cannot independently grant it. The commentator recalls his earlier treatment of the establishment of the Supreme Object, and points out that cases of rescue from danger are not identical with the grant of final mokṣa. Even the deliverance of Mārkaṇḍeya from immediate danger through Rudra is traced, according to the cited Āḻvār statement **நாராயணன் அருளே**, “the grace of Nārāyaṇa,” to the Supreme Lord's favour. The distinction is between temporary protection and the ultimate destruction of the bondage of transmigration.
+
+**Supporting all things.** The Lord is the underlying support of all the worlds and all beings; nothing outside Him supplies a higher support that He lacks. This universal *ādhāratva* does not belong to an individual self.
+
+**Ruling all things.** He is the inner ruler who moves all beings and determines their acts within the order of their karma. The revelation distinguishes enjoyer, enjoyed and impeller; the impeller in the ultimate sense is the Supreme. The individual enjoys or acts only within the order upheld by Him.
+
+**Being the universal śeṣin.** All things are His possessions, existing as *śeṣa*, dependent upon Him and for His pleasure. He alone is the universal possessor and purpose of their service. The phrase **पतिं विश्वस्य**, “Lord of the universe,” is among the proofs. A finite self may be master of a subordinate relation but is not the ultimate owner of every conscious and unconscious entity.
+
+**Having all things as His body.** All reality constitutes His body, and He is the inner Self of all. The Bṛhadāraṇyaka's inner-ruler texts, the Subāla teaching and the Chāndogya's doctrine of the Self of all things support this *sarvaśarīritva*. The specific criteria of body and indweller are taken up in the earlier doctrinal exposition. Here the point is that no finite self is the inner soul of the total universe.
+
+**Being designated by all words.** Because a word designating a body can also designate its indwelling self, expressions for all beings and all realities ultimately have application to the Supreme who possesses them as His body. This does not mean that their finite referents are abolished. Rather, their inner Self is included in the relevant total signification. Such universal applicability of words rests upon His universal indwelling, which finite beings do not have.
+
+**Being the object taught by all the Vedas.** The Gītā says:
+
+> वेदैश्च सर्वैरहमेव वेद्यः।
+
+“I alone am to be known by all the Vedas.” Some passages teach His own nature, form, qualities, manifested powers and actions. Others directly name the moon, fire, sun, Indra or other deities and the rites performed in their honour. Yet all those beings have the Supreme as their inner Self; therefore worship and offerings to them operate, through that inner ruler, under His sovereignty. Thus the whole Veda has the Lord as its ultimate import, although different sections designate their own immediate subjects. This unique *sarvaveda-vedyatva* does not pertain to any finite being.
+
+**Being the refuge of every world.** Rāmānuja's expression describes Him as the refuge of the entire world without taking account of distinctions of qualification. A person who lacks distinction of birth, conduct, learning or virtues may nevertheless approach Him through surrender; the Lord is the refuge even of such a person. This was the point established earlier in declaring the eligibility of all for *prapatti*. The commentator contrasts it with the attribution to some Dvaita teachers of permanently transmigrating and permanently condemned souls. In support of such an attribution an opponent quotes the Gītā, where Kṛṣṇa speaks of casting cruel and hateful men into demonic births, and of their going toward lower states from birth to birth. The opponent infers from this that these beings are never capable of liberation and also argues that a perpetual bound population is required to maintain the eternity of the Lord's material sphere of play.
+
+The commentator rejects the inference. Suppose only beings incapable of liberation remained in that world after all liberable beings had left; a material sphere in which the Lord's gracious rescue could no longer operate would not serve the proposed purpose of His play. Conversely, the Lord's uncaused mercy is not deficient: when even a long-bound soul turns from opposition and undertakes the means to reach Him, an opening for grace remains. The author refers here to the distinction made in the *Nyāyasiddhāñjana* between the eternally free and the souls in saṃsāra. “Eternally transmigrating” may describe one whose transmigration has continued from the beginning and will continue for an indefinitely long time; it does not by itself entail the impossibility of a subsequent change. Another designation refers to those presently bound who will in due course become free. A being's intrinsic nature is one fit for release, while its experience of saṃsāra is due to an adventitious karmic condition. Neither present bondage nor the length of its history cancels the Lord's universal status as refuge. Thus the author maintains the possibility of the means of deliverance for such souls and understands His refusal to favour sinful action without ascribing arbitrary cruelty or permanent inability to receive grace.
+
+**Being fit to be worshipped by every seeker of liberation.** He is the supreme object of meditation and surrender for all *mumukṣus*. The commentator recognizes that the practice of *bhakti-yoga* in its prescribed form was assigned, under the ritual and social rules being discussed, to certain qualified persons, traditionally the first three *varṇas*. That distinction of eligibility for a specific practice does not deny that all seekers can turn to Nārāyaṇa. Those outside that practice may undertake *bharaṇyāsa* or surrender; after surrender their remembrance and loving devotion concern the same Supreme Object. No finite god, however exalted, has universal entitlement to be worshipped as the final means and goal of liberation.
+
+**Being the giver of every fruit.** The Lord can bestow the four human ends. Other gods may be said to bestow *dharma*, *artha* and *kāma*, but they do so as subordinate instruments through His permission. They do not independently bestow release. The commentator says there is no scriptural narrative in which Brahmā or Rudra, by their own independent power, gives ultimate mokṣa to a supplicant. The one who bestows the first three along with liberation is therefore Nārāyaṇa; hence He alone is the universally complete giver of fruits and the object of worship in the ultimate sense.
+
+**Being all-pervasive in His essential nature as knowledge and bliss.** The Supreme pervades the universe as its inner Self, being *vibhu*. The declaration that Nārāyaṇa stands within and without whatever is seen or heard applies to His universal presence. The finite soul, too, is by nature conscious and blissful, but it is not itself spatially all-pervasive; its knowledge may have an extensive reach through *dharma-bhūta-jñāna*, yet that does not make the soul's essential magnitude infinite. Thus the Lord's omnipresence in the precise sense intended here is exclusive to Him.
+
+**Always having Śrī as His consort and helper.** In the creation, maintenance and withdrawal of the world, in His inner governance, in the appearances that restore dharma, in the protection of those who seek Him and in the subduing of the wicked, Lakṣmī is inseparably associated with Him. This is *Lakṣmī-sahāyatva*. By “and the rest” the description also recalls His unique relationship to Bhū and Nīlā, the serpent couch Ananta, the Garuḍa emblem and other insignia. These characteristics belong to the Lord's distinctive nature and court, not to a liberated dependent soul.
+
+The commentator adds a qualification of importance within this theology: the exclusive divine qualities mentioned of the Supreme are also to be understood as belonging to His inseparable consort Śrī in the manner appropriate to Her. Her governance may be described through Her exceptional beloved status, by which She influences the Lord; or through His acquiescence, by which She governs all that is not Himself. When predicating the relational characteristic of “having Lakṣmī as helper” of Śrī herself, the corresponding term is “having the Supreme Lord as helper.” This is a description of their eternal relation, not an attribution of all these powers to ordinary individual souls. The catalogue therefore distinguishes the inseparable divine pair from the world of dependent selves.
+
+**The liberated self's own inalienable characteristics**
+
+Correspondingly, certain characteristics belong to the finite self precisely as finite and do not disappear in liberation. It is supported, commanded, dependent and a servant; its essential magnitude is *aṇu*, atomic, rather than all-pervasive. The text gives the Tamil list [conjectural transcription] **முக்தனுக்கு ஆதேயத்வம், விதேயத்வம், சேஷத்வம், அணுத்வாதிகள் வ்யவஸ்திதங்கள்**—“For the liberated one, being supported, being subject to command, being a servant, being atomic, and the like are fixed.” Because they are intrinsic to the self, they apply also to the free and the liberated, not merely to a bound person. Additional examples included by “and the like” are dependence in protection and the other natural modes of *pāratantrya*. The commentator directs attention back to the earlier discussion of these defining relations. Liberation perfects the self's ability to serve the Lord; it does not alter it into a second universal support or the independent inner ruler of all things.
+
+**The possibility of return after liberation is rejected**
+
+If the liberated soul remains a dependent servant, someone may ask whether a future return to the realm of bondage could be imposed upon it. The objection cites a principle to the effect that no one except Puruṣottama is capable of gathering prosperity or removing adversity independently. Since the liberated one is not independent, why could some cause not bring it back? The reply is that there is no such cause. Any supposed return would have to come about either through the Lord or through the liberated soul. In the former case one might imagine that the Lord reverses His decision to liberate, withdraws His favour, or punishes the soul. In the latter one might imagine a wish to return, an offence against the Lord, or a new ignorance. These possibilities must be considered rather than dismissed simply by asserting the soul's freedom.
+
+First, the Lord does not rescind the promise by which He accepted the seeker and granted liberation. Having said, in the capacity of the supreme protector, that He will grant release, He will not destroy His own truthfulness by saying, “I shall return this one to bondage.” The commentary invokes a declaration of the *Parama-saṃhitā*. Its partly damaged wording distinguishes those who attain union with the Supreme, those of intense devotion, and those established in the austerity of surrender; it concludes, **नित्यं मम किंकरा भवन्ति निरुपद्रवाः** [reading restored from the reasonably clear Kannada transcription]—“They become My servants forever, free from affliction.” Here *tīvra-bhaktāḥ* refers to practitioners of the discipline of devotion, while *tapasvinaḥ* is taken to refer to those established in *bharanyāsa*, the burden-laying surrender taught as a supreme austerity. The word *nityam*, “forever,” excludes a subsequent fall for the successful practitioners of either accepted means. The same conclusion applies to those who have attained the Lord by other forms of duly authorised surrender.
+
+Nor would the liberated one choose to return. Even while still a *mumukṣu*, the aspirant acquires dispassion toward *aiśvarya*, the enjoyments of material wealth and dominion, and toward *kaivalya*, enjoyment of the self in isolation. These are respectively the experiences of mere non-conscious things and of the individual conscious self viewed apart from the supreme Self. They are limited, mixed with deficiencies, and not the complete goal. Upon liberation every thing is known as having Brahman for its indwelling Self; no independent enjoyment of mere matter or a separate self presents itself as a superior goal. The self's fully expanded knowledge also makes the defects of those alternative ends directly and continuously apparent. If their limitations were clear even before emancipation, when knowledge was still restricted, they cannot become more enticing after liberation. Who would abandon the uninterrupted, immeasurable delight of fully experiencing Brahman in order to regain some small and unstable pleasure?
+
+The commentator appeals to the concluding section of the *Śrībhāṣya* on the final aphorism. It says, in substance, that the beginningless, difficult-to-cross accumulation of action, which takes the form of ignorance, has been eradicated; the soul has attained its true manifestation and unequalled delight in Brahman; and there is no renewed bondage. The scriptural basis is the *Chāndogya* declaration: **ब्रह्मलोकमभिसम्पद्यते न च पुनरावर्तते**—“He reaches the world of Brahman and does not return.” The preceding injunction to live out the appointed span of life is understood in the context of observance of the means leading to Brahman, not as a limit to the attained condition. The *Gītā* likewise says: **मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम्। नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः॥**—“Having reached Me, the great souls who have attained supreme perfection do not undergo another birth in this impermanent abode of suffering.” Their knowledge, love of the Lord and exclusive dedication are not afterwards displaced by a desire for another material body.
+
+A second passage of the *Śrībhāṣya*, which begins with the soul's karmic fetters being destroyed and its knowledge no longer contracted, explains the absence of any further objective of desire: the self has attained the bliss of experiencing the Supreme Brahman alone, a bliss possessing no superior. The desire for something else, and hence any endeavour to leave the supreme abode for it, has no opportunity to arise. This argument is about the liberated self's own inclination; it does not rest merely on a prohibition imposed from outside.
+
+The Lord's will gives no opening for return either. The *Śrībhāṣya* declares that the supremely truthful Lord, having received the wise soul whom He loves, will never cast it away. This is not a human ruler who changes his word capriciously. The Lord's own promises include [reading of the quotation is partly impaired] **मित्रभावेन सम्प्राप्तं न त्यजेयं कथञ्चन**—“I shall never abandon one who has approached Me in friendship,” and the famous declaration **अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतं मम**—“I grant freedom from fear against all beings; this is My vow.” Having brought a long-separated, dearly loved one into His abode and declared such a welcome rare and precious, would He thrust that person out? The commentator's answer is emphatically no. This also answers the initial proposal that sheer sovereignty might arbitrarily create a new bondage. Sovereignty is not a denial of the Lord's true nature and His promises.
+
+A more subtle possibility remains: even if neither party desires return, might the liberated one fall into ignorance, and then develop a mistaken desire? The answer begins with the knowledge possessed before and after attainment. During the aspirant's time in the world, study of scripture, instruction from the teacher, discrimination and devotional practice produced an understanding of the three realities—conscious selves, non-conscious things and the Lord—and of the distinction between what should be relinquished and what should be sought. Such knowledge could then be interrupted or contracted. After the manifestation of the liberated self's natural knowledge, however, that understanding is expanded without the former obstruction, interruption or narrowing. It is continuously luminous. Without ignorance there is no basis for a mistaken preference; without the cause there can be no effect of the imagined return.
+
+A further distinctive knowledge concerns the Lord Himself. Even before release, instruction and devotion give a loving awareness of His exceptional excellences. In the liberated condition the Lord's extraordinary, non-material nature is directly perceived; love that was present during practice reaches its full expression. The self cannot bear separation from Him even for a moment. The commentator compares this love to floodwater: a great flood overflows its banks and climbs over places that normally rise above its level. The liberated one's affection thus exceeds the ordinary limits within which worldly desire and aversion operate. There is no foothold for dislike of the Lord, a dislike that would have been required if a desire to depart from Him were to arise.
+
+The scriptural testimony to reciprocal affection is given in the *Gītā*: **तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते। प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः॥**—“Among them the one of knowledge, ever united and exclusively devoted, is distinguished; I am exceedingly dear to the wise one, and that wise one is dear to Me.” The commentary recalls the four forms of seeker: the afflicted, the seeker of prosperity, the inquisitive and the wise. The earlier three may worship with the wished-for benefit as the immediate end, while the wise one's love has the Lord Himself as its end. Consequently *nityayukta*, “ever united,” is especially appropriate to the wise one. The other seekers' particular exercises can terminate upon the attainment of their separate benefits; such a termination does not apply to love of the Lord as the end in itself. “Exceedingly dear” is explained as a reciprocal and immeasurable affection, like the Lord's declaration in another context that the Pāṇḍavas are as dear to Him as life itself.
+
+The commentator gives examples of this attachment. In a statement addressed to Rāma the devotee says, in a partly damaged quotation, “My affection for You is firmly and permanently established; my devotion is fixed; my mind does not go elsewhere.” Prahlāda provides another illustration. His mind remains immersed in Kṛṣṇa, so that even the pain inflicted by hostile creatures and the attack upon his body cannot displace the joy of remembrance. The Lord's exceptional protection of Prahlāda, including the taking of a singular avatāra for his sake, manifests the corresponding affection of the protector. The flood-image refers to this strength of love, not to any worldly or destructive passion in the state of release.
+
+Hence, even if the sovereign Lord were described as absolutely free from external constraints, one cannot plausibly infer that He would freely choose to undo this loving union. It would contradict the permanent affection His own words establish. Yet the question is also treated in terms of obedience and transgression: might a liberated servant violate an injunction, become displeasing to the Lord, and be expelled? The text answers that the condition of being governed by commands and prohibitions of scripture, *śāstra-vaśyatva*, pertains to the restricted knowledge and worldly conduct of one still practising the means. In that condition the Veda establishes what to do and not to do. Transgression is possible because one's understanding is veiled, and the consequences of offences therefore need regulation. In the liberated condition the full reality is directly seen; the means of knowledge that removed ignorance have reached their purpose. The liberated one neither needs the former discipline in order to discover the Lord's will nor becomes lawless. On the contrary, everything the Lord approves is at once what the liberated person desires. The slightest act opposed to His intention has no place.
+
+To say that God Himself would ignore His own injunctions and inflict punishment without cause is also contrary to the conduct the text attributes to Him. It cites the steadfastness of Rāma and recalls the story of the *Syamantaka* jewel as illustrations of a divine regard for justice, truthfulness and avoidance of public reproach. The Lord is not likened to a proud, capricious earthly official. Punishment would presuppose His displeasure; displeasure would presuppose an offence; but the liberated soul has neither remaining sin nor an inclination to infringe His will. Where the prerequisites are impossible, the supposed fall cannot be built upon them.
+
+The argument is finally gathered into the purpose of liberation. **Service extending to every form of the Lord's pleasure is the overflowing expression of the complete experience of Brahman.** The Sanskrit and Tamil commentary speaks of the *mokṣākhya-puruṣārtha*—the end called liberation—as the direct enjoyment of Brahman *paripūrṇa-brahmānubhava*, culminating in *kaiṅkarya*, the work of loving service. This condition, obtained by the accepted path and by reaching the supreme abode, is enduring. The author rejects a proposed division in which worshippers of the discipline of devotion receive complete experience but those who have surrendered receive “service alone” without the experience. Both the enjoyment of the Lord and the service that overflows from it belong to the goal reached by the prapanna; “extending to service” was written precisely to prevent their separation.
+
+The concluding sūtra is cited twice: **अनावृत्तिः शब्दादनावृत्तिः शब्दात्**—“There is no return, on the authority of scripture; no return, on the authority of scripture.” This is an emphatic repetition, not a statement about two different kinds of return. The conclusion of the *Chāndogya* is also repeated: **न च पुनरावर्तते न च पुनरावर्तते**—“And he does not return, and he does not return.” The commentator notes that these arguments are elaborated in the *Śrībhāṣya*. Desika need not restate its whole proof whenever quoting the sūtra, since its explanation in the lineage is well established. The debt to Rāmānuja and to the teachers who transmitted and clarified his teaching is understood, even where the brief verse expressly names only Vyāsa's authoritative aphorism.
+
+**A verse on enduring experience and service**
+
+A passage of the *Tiruvāymoḻi* is introduced to show what complete Brahman-experience and the service overflowing from it amount to. The Tamil is transmitted here through Kannada transcription and is damaged in several places; the identifiable opening and central expressions are retained [conjectural Tamil restoration]: **ஏறி எழிற்பதம் ... நாறு துழாய் முடி நாதனை நண்ணி அடிமையில் ... மாறு தலின்றி மகிழ்வே ... போகத்து மன்னுவமே.** Its purport is: “Ascending to the splendid supreme abode, we approach the Lord whose crown bears fragrant *tulasi*, who accomplishes the welfare of all, and abide delighted in the experience and service that do not alter or cease.” The intervening phrase invokes the assembly of teachers and their feet, adorned with anklets; because the printed form is partly damaged, the full Tamil verse is not silently supplied from a different recension.
+
+The commentator gives the words their doctrinal sequence. *Eṟi*, “ascending,” points to the journey by the luminous path already discussed. *Eḻil-padam*, “the splendid abode,” denotes the supreme residence which fulfils all good desires. The Lord called *the fragrant tulasi-crowned master* is both accessible to the liberated one and sovereign over His two domains. *Naṇṇi*, “approaching,” signifies actual attainment, not merely a remote vision; *aṭimai*, “servitude,” signifies the privilege of service. The expression about our “share” says that what was withheld from the bound self during its worldly estrangement is now received as its proper inheritance. Its inheritance is not only the enjoyment of God's complete lordship and auspicious excellences: an inheritance in the kingdom of service is also explicitly declared. The phrases meaning “without change,” “in increasing delight” and “we remain” indicate uninterrupted service, enduring enjoyment and the absence of return.
+
+Why does the verse mention the teachers' assembly and its feet? Service does not terminate in an exclusive personal enjoyment of the Lord that shuts out His devotees. The service to Him reaches its fullness in service to the preceptor and the devoted attendants. The episode of Śabarī offers a scriptural parallel. After seeing Rāma she says [the quoted verse is partly damaged in this witness] that she has become pure through His gracious, cool glance and that, by His favour, she can now reach the auspicious world. She then asks leave to attain the world of those holy sages in whose hermitage she served. Her masters were the sages headed by Mataṅga, in whose service she had lived. Rāma approves her request, and she enters their luminous abode. Thus the fulfilment of Bhagavat-service is not conceived as cancelling gratitude and service toward the great devotees. The teacher-disciple relation is preserved in the manner appropriate to the liberated condition.
+
+The text adduces the familiar comparison of milk with the addition of sugar. Milk is already pleasing; with sugar it becomes more delightful. Similarly service directly to the Lord is inherently delightful, but joined with service to His devotees it becomes specially pleasing to both the Lord and the servant. This is so here, in the domain of practice, and there, in the state of attainment. Because the teacher's feet remain the accessible locus of such service even after bodily death, the tradition speaks affectionately of reaching the preceptor's divine feet in liberation. The supreme abode is elsewhere called self-luminous, golden and brighter than sun and fire. The text cites **आदित्यवर्णं तमसः परस्तात्**—“of the lustre of the sun, beyond darkness”—and other scriptural expressions concerning the light of the supreme realm. Its radiance is not dependent upon a material lamp. It is not gained by the effort of another god or a chance journey: the Lord who accepts the soul, ordains its means, and conducts it through the luminous path brings it there. The Upaniṣadic expression **यमेवैष वृणुते तेन लभ्यः**—“He is attained by the one whom He chooses”—is recalled as stressing this gracious initiative.
+
+The expression “for the welfare of all” is explained by the Lord's intention to rescue every dependent self. He provides embodied existence, scriptures, preceptors and opportunities to pursue the appropriate means. His declaration **अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतं मम**—“My vow is to grant freedom from fear against all beings”—explains the universality of His offered protection. The *Gītā* calls Him the refuge and friend of all. The question why some remain in long-standing bondage despite this benevolence is answered by reference to the strength of their past karma and failure to take up the means, not by denying His disposition to receive them. The Lord does not cease to be merciful while awaiting even a small turning toward Him. A cited maxim says, **कथञ्चिदुपकारेण कृतेनैकेन तुष्यति** [reconstruction uncertain]—“He becomes pleased by even a single small act of service.” The narrative of Kucela illustrates how a tiny offering from a devotee is cherished, its affectionate significance immeasurably exceeding its worldly quantity.
+
+The reference to the *tulasi* garland has its own implications. It suggests the Lord's fragrance and all pleasing excellence; the crown denotes the sovereign who rules both domains and is the ultimate *śeṣin*, the recipient of service. Those who approach Him are His children. As such, they receive the beneficial inheritance He has set aside for them: the experience of His entire glory and the right to serve. The phrase *aṭimaiyil nam ...* makes the latter right explicit lest liberation be understood as mere disinterested looking. The teachers named as the agents of this inheritance are honoured because they have bestowed the liberating instruction and accepted so much effort for the disciple's ultimate good. Their joy on seeing the disciple's attainment belongs to the description of the goal. The teacher has not laboured in vain.
+
+The text dwells especially on the sound of the teachers' anklets. Their feet have defeated contrary doctrines and turned the adherents of those errors toward the truth. The anklet-sound can therefore be imagined as an auspicious echo of the victory of right teaching. The *Saṅkalpa-sūryodaya* is cited for a poetic image in which the teacher, or the ruler delighted by his disciple's victory in debate, honours the victor with an ornament of the feet. The manuscript's quotations in this portion have significant character corruption; they are treated here as the commentator's figurative elaboration, not reconstructed as a complete Sanskrit verse. The lesson is the same: reaching the gracious teachers' feet and serving them is not a temporary substitute for divine service. It is part of its perfection.
+
+With this understanding the words about *never changing* and *abiding in joy* carry a further assertion. The liberated self's delight is not suspended by its acts of service, and its services are not suspended by delight. The teachers and devotees remain in their appointed relations; serving them never becomes contrary to serving the Lord. The freedom from return established in the previous discussion is again implied by “abiding.” What the verse sets forth is simultaneously the completeness of the object experienced, the abundance of the service performed, the gratitude owed to the teachers, and the permanence of the attained condition.
+
+**The prayer for a flood of Brahman-experience**
+
+The next conclusion is not satisfied with merely defining a future state. Knowing it to be the proper supreme goal, Desika prays that passionate eagerness for it may continually arise in his present mind. A closing Sanskrit verse, partly legible in the scanned witness, includes these secure phrases: **अनिश्रान्तश्रद्धाशतकलहकल्लोल ... मुनिसिद्धादिसुलभाः ... मधुक्षीरन्यायस्वगुणविभवासञ्जनक ... महानन्दब्रह्मानुभवपरिवाहा बहुविधाः॥** [the connecting words, their inflections and one variant reading are uncertain]. The central petition is: “May the many forms of service, floods arising from the experience of Brahman—Brahman of great delight, resplendent in the combination of His qualities and glory as honey and milk combine—appear in my mind; may they be readily attained by sages and perfected beings, and stirred into ever-rising waves by the unwearied, manifold eagerness for serving.” The commentary reports a variant *viṣamāḥ* in the clause of waves or apparent confusion. The alternative reading is not suppressed.
+
+The joy at issue is the service expressed by the dative ending of *Nārāyaṇāya* in the fundamental mantra and the *dvaya*: service **for** the Supreme Person, not merely experience **of** an object. Its forms are innumerable. One may offer a parasol, fan with an attendant's fan, wave the *cāmara*, sing hymns including the melodies of the Sāman, and perform every other act suited to the place, time and recipient. The wish is that the mind now be filled with the desire to do these things, so that the attainment is pursued without indifference.
+
+Three descriptions of these services are particularly explained. First comes the many hundreds of eager impulses, *śraddhāśata*. The lexicon identifies *śraddhā* here with willing confidence, ardent inclination and solicitude for a task to be properly performed. One liberated servant desires to perform a certain service, another desires the same, and each longs to do everything fitting for the Lord. It is as though they say, “I shall do it all,” and each impulse gives rise to another. The resulting *kalaha*, “commotion” or “contention,” is not the quarrel of envy, ignorance or hostility. Such defects cannot survive in those of expanded knowledge. The term points to the joyous competition of service and the hubbub of innumerable willing attendants. The word *kallola*, “wave,” pictures one new movement of zeal rising upon another like waves in water. *Kaluṣa*, a seeming disturbance, refers poetically to the stirred surface of that river; it does not impute moral stain to the divine abode. If the variant *viṣamāḥ* is read, it refers to the irregular or unequal crests of eagerness, not a defect in their joy.
+
+Second comes *muni-siddhādi-sulabhāḥ*, “easily obtained by sages, accomplished beings and others of that kind.” Sages such as Parāśara, Vyāsa and Śuka, the eternals such as Ananta, Garuḍa and Viṣvaksena, and the perfected devotees including the Āḻvārs and ācāryas, are all intended by the class and its concluding “and so forth.” Their ease of attainment does not suggest that these services are ordinary or cheaply accessible to worldly seekers. On the contrary, *Gītā* 7.3 is adduced: **मनुष्याणां सहस्रेषु कश्चिद्यतति सिद्धये। यततामपि सिद्धानां कश्चिन्मां वेत्ति तत्त्वतः॥**—“Among thousands of people one perhaps strives for perfection; even among those who strive and have attained, one perhaps truly knows Me.” The services are the natural possession of those whom such attainment has perfected. Desika wishes for the eagerness of those exemplary souls.
+
+Third, *madhu-kṣīra-nyāya*, “the illustration of honey and milk,” explains the delight of the experience from which service flows. Honey is pleasant, and milk is pleasant, yet the mingling is still more pleasing. So the Lord is complete and blessed, and His auspicious qualities, beauty, divine forms, two domains and lordly splendour are themselves most excellent. Their combination in the one wholly qualified Brahman gives the experience its surpassing richness. Some interpreters take “one's own qualities and glory” as referring to the manifested auspicious qualities of the liberated soul; other named interpreters take the Lord's perfections as its principal reference. The commentary distinguishes these explanations and indicates which it follows, rather than treating them as the same reading. Whatever the emphasis, the relation between experienced fullness and overflowing service remains essential.
+
+The word *mahānanda*, “great delight,” is grounded in the *Taittirīya* inquiry into degrees of bliss. The Upaniṣad measures the delight of different beings by successively multiplying it a hundredfold, yet it does not arrive at a finite measure for Brahman's bliss. It says: **यतो वाचो निवर्तन्ते अप्राप्य मनसा सह**—“From which words turn back, together with the mind, failing to reach it.” The verse therefore refuses a merely numerical description. Brahman is inexhaustible in being, knowledge, felicity, auspicious qualities, form and wealth. All this belongs to the experience of the liberated soul. The resulting forms of service are the *parivāha*, its outflow; they suit every place, time and appropriate occasion. Desika's prayer is that they appear to his mind even before attainment, making the hope of service an earnest and active hope rather than a deferred abstraction.
+
+After explicating the final verse, the commentary recapitulates the chapter: it has taught the complete experience of Brahman with His auspicious qualities and all His glory; that experience is a common perfection of those duly released, not something denied to the person who surrendered; the outflow of the experience is manifold divine service. It is for the increase of eager devotion toward precisely this end that the concluding prayer was uttered. The manuscript then closes the twenty-second section with the authorial formula identifying Vedānta Deśika as the poet, logician, and master of the systems, and names this the *Paripūrṇa-brahmānubhavādhikāra* of the *Śrīmad Rahasyatrayasāra*. The closing salutation is **श्रीमते निगमान्तमहादेशिकाय नमः**—“Salutation to the venerable Nigamānta Mahādeśika.”
+
+**Concluding Recapitulation of the Artha-anuśāsana**
+
+The last verses recapitulate, in a single connected account, the teachings of the twenty-two adhikāras just completed. From the initial exposition of the system's defining doctrine up to the present exposition of complete Brahman-experience, the text has described *tattva*, *hita* and *puruṣārtha*: what the realities are, what the means to salvation are, and what the final end is. These matters have been shown to lie within the meanings of the three secret mantras. The recapitulatory verse is given so that a student may remember the topics in their proper order and recollect them together rather than as disconnected lessons. The beginning and the latter portion are legible in parts, including **संदृष्टः ... सारवाग्यित् स्वपरनिशितधीः सङ्गजित् ... स्पष्टोपायोऽतिखिन्नः सपरिकरभरन्याससम्पन्नकृत्यः ... स्वावस्थार्हां सपर्याविधिमिह नियतं व्यागसं क्वापि बिभ्रत् ... निर्मुक्तस्थूलसूक्ष्मप्रकृतिरनुभवत्यच्युतं नित्यमेकः॥** [several compound boundaries and the intervening pādas are uncertain in this printing]. The finite verbs are to be read with the rare liberated person as subject: one such person *holds* the required conduct and *experiences* Acyuta forever. The discussion spells out how each descriptive expression recalls a portion of the earlier treatise.
+
+**Ekaḥ**, “one,” means a person of this kind is rare. The point recalls *Gītā* 7.3: **मनुष्याणां सहस्रेषु कश्चिद्यतति सिद्धये**—“Among thousands, scarcely one strives for perfection.” *Acyutam* may be taken as the Supreme Lord, from whom nothing falls away and whose aims are all fulfilled; or it may evoke the fullness of experience bestowed by the unfailing Lord. *Nityam*, “forever,” means that the obtained experience is not destroyed by a subsequent descent into worldly birth. By the word “one” the poet is not denying the possibility of liberation to a class of people; he is indicating how extraordinary the full sequence of discernment, appropriate effort, divine reception, and final attainment is.
+
+**Sandṛṣṭaḥ**, “looked upon,” means that the person was first favoured by the teacher's compassionate glance during bondage. This recalls the introductory lesson and the awakening of the longing for salvation. Such a longing is not said to spring from unaided individual cleverness. The Lord supplies the favourable conditions for the meeting with the teacher; the teacher looks kindly upon the pupil, instructs and protects. A cited traditional saying teaches that when Madhusūdana looks favourably upon a person at birth, that person acquires a disposition toward the good, the company of good people and concern for salvation. Thus the first word of the compendium remembers grace, which prepares all the later acts of understanding and choice.
+
+**Sāravāg-vit**, “one who knows the speech of the essence,” describes the pupil who, by the teacher's instruction, identifies the three secrets as the essence among the scriptures and knows their significant words. This recalls the selection of the essence. A little learning is needed even to understand the teaching properly: human embodiment is distinguished by a capacity for discrimination, and scripture and teachers have been provided precisely so that that capacity may be used. One must learn at least enough to discern the teaching that makes the apparently divergent passages of revelation consistent. The writer argues that if one neglects the doctrine of the Supreme as the inner Self of all things, the Upaniṣadic passages appear to contradict one another, and one is tempted to posit arbitrary mutual sublation between them. If one recognises that the conscious and non-conscious alike form the body of the Lord, the descriptions of their difference and their unity are reconciled. Revelation, remembered scripture, the approved Purāṇas and the epics are then interpreted consistently rather than made to negate each other.
+
+**Sva-para-niśita-dhīḥ**, “one who has sharpened, discriminating understanding of the self and the Supreme,” recalls the sections on the distinctive principles of the tradition, the three realities, the Lord as the supreme deity and the proper end. *Sva* includes the soul and what it is related to as an enjoyer, including non-conscious nature; *para* is the Supreme Lord. The student must know the realities as they are and what relation each bears to the others. In particular, all conscious and non-conscious entities are the Lord's body, and the Lord is their supporting inner Self. That realisation removes confusion about individual authorship and enjoyment. The bound soul, affected by material associations, thinks itself independent, thinks all its activity exists for its own pleasure, and may even imagine that no Lord distinct from itself exists. Correct understanding recognises that agency and enjoyment are dependent, the Lord is the ultimate master, and the self is His servant. The self's acts are therefore to be offered to Him for His delight and favour.
+
+The commentary explains why this scriptural discrimination matters. It is directed against simple lack of knowledge, *ajñāna*; against misconstruing what is known, *anyathājñāna*; and against knowledge of the opposite of the truth, *viparītajñāna*. Those disorders can persist even in a person who has encountered isolated scriptural phrases. The *artha-pañcaka*, five matters of salvific knowledge, is therefore to be understood together: the nature of the Supreme to be approached, the nature of the individual to be saved, the means, the fruit, and the obstacles to attainment. The three realities—self, non-conscious matter and Lord—must be known in their nature, attributes and actions; otherwise wrong doctrines can attach new confusion to the very words meant to remove it. Here the commentator criticises systems that set aside some revealed passages or reconcile them only by treating other passages as false. On his reading, the inseparable body–Self relation provides the coherent alternative.
+
+Knowledge also establishes whom one should seek as the supreme refuge. The commentary reiterates that freedom from bondage is finally bestowed by the Supreme Nārāyaṇa rather than by another independent limited deity. Brahmā, Rudra and Indra are not treated as rival self-sufficient liberators in this doctrinal scheme. At the same time, recognising the Lord's nature is not yet enough: the seeker must acquire the right disposition toward the goal and pursue the means appropriate to his condition. The word **saṅgajit**, “one who has conquered attachment,” recalls the adhikāra on longing for release. Worldly prosperity, pleasures of heaven and the isolation of *kaivalya* must be weighed against the permanent enjoyment of the Lord. Their insecurity and limitation make the aspirant dispassionate. The maxim “happiness is followed by suffering” is cited as a reason not to confuse finite pleasure with the end of suffering. Thus desire for liberation is distinguished from desire for more enduring forms of ordinary gratification.
+
+**Naika-saṃsthaḥ**, “one who understands the more-than-one class or established form,” recalls the division of qualified aspirants. There are two principal recognised means discussed here, the discipline of devotion and *prapatti*. The student must discern to which he is qualified. **Spaṣṭopāyaḥ**, “one whose knowledge of the means is clear,” recalls their further division and the need not to confuse one with the other. The commentary says that an aspirant may follow one of the thirty-two forms or modes of the devotional path enumerated in the broader tradition, or may resort to *bharanyāsa* in an appropriate established mode, including the forms referred to as *sva-niṣṭhā*, *ukti-niṣṭhā* and *ācārya-niṣṭhā*. The point is that selection is based upon recognised qualification and teaching, not upon an invented mixture of practices. Knowledge of the two paths and of the distinguishing conditions for them is included in the preparatory education.
+
+**Atikhinnāḥ**, or “one deeply afflicted,” denotes the state of being acutely aware of one's inability to secure liberation by one's own resources. The words are associated with *ākiñcanya*, possession of no adequate independent resource, and *ananya-gatitva*, having no other refuge. This recapitulates the section on qualification for surrender. The description is not an exhortation to despair for its own sake; it defines the one who recognises dependence upon the Lord and therefore has the proper disposition for *prapatti*. **Saparikara-bharanyāsa-sampanna-kṛtyaḥ**, “one whose task is accomplished through surrender accompanied by its auxiliaries,” then recalls the analysis of the accessories of surrender, the undertaking of surrender itself, and the condition of being one whose essential task has been done. The five accessories include the resolve to do what pleases the Lord and the related dispositions explained earlier. The chief act, *aṅgin*, is distinguished from its accessories, *aṅga*; its performance establishes the surrenderer's confidence and freedom from the burden of independently arranging deliverance.
+
+Being *kṛtakṛtya* does not mean that the person has nothing to do during the remainder of earthly life. **Svāvasthārhaṃ saparyāvidhim**, “the mode of service appropriate to one's own present condition,” describes the duties of a prapanna who understands that the means has already been undertaken. This recalls knowledge of one's own established position, the subsequent duties and the furthest end of all service. The duties take the shape of obedience to scriptural commands, the performance of obligatory and occasional acts as divinely appointed service, acts of willing service permitted by scripture, study and recollection of divine truth, and a life spent in the Lord's favour. These are performed not to manufacture an independent second means of liberation but as duties and gifts of service. Their culmination includes serving the Lord's devotees, since what the Lord loves is not restricted to acts addressed only to His image or name.
+
+**Iha niyatam**, “regulated here,” points to the authority of the scriptural prescriptions governing the prapanna's conduct in the world. His zeal for divine service does not license him to alter the injunctions according to private liking. This recalls the section on scriptural regulation. **Vyāgasam** [reading uncertain] is explained in the commentary as being without remaining offences. Its topic is the treatment and removal of offences. The efficacy of the surrender already made ensures that earlier sins and subsequent unintended offences are dealt with through the divine protection described in the prior chapters; the already-begun actions whose consequences must be endured are not confused with those eliminated by the means. Intentional subsequent offences, which the conscientious prapanna seeks to avoid, call for remorse, expiation and renewed turning to the Lord. When the offender neglects expiation, the Lord may arrange a lesser corrective suffering, rather than abandon the surrendered soul and nullify its accepted means. Thus the word recalls not carelessness about wrongdoing but an ordered account of its prevention and correction.
+
+**Kvāpि**, “somewhere,” recalls the section on a suitable place of residence. The prapanna remains, to the end of embodied life, wherever the conditions of his state may best be fulfilled: at a sacred residence such as Śrīraṅgam, or in the company of genuine devotees and preceptors. Such company is not merely a matter of social preference but a support for the discipline of service and avoidance of offences. The person thus *bibhṛt*, “holds” or “carries on,” the prescribed life until the departure from the body.
+
+**Nirmukta-sthūla-sūkṣma-prakṛtiḥ**, “one freed from gross and subtle material nature,” recalls the chapters on departure and contemplation of the path. At the time of dying the senses are gathered into the mind, the mind into the vital principle, and these into the individual self along with the subtle material principles; then by the Lord's favour the prapanna enters the upward-leading Suṣumṇā or Brahma channel and leaves the gross body. The traveller seeking finite fruits goes instead through one of the other channels and follows the route appropriate to those fruits. The prapanna is carried along the bright route beginning with flame. At each stage the presiding deity greets, honours and conducts him. The stages named in the recap are flame or fire, day, the bright fortnight, the northern course of the sun, the year, the deity of wind or the realm of gods, the sun, the moon, lightning, and then the regions of Varuṇa, Indra and the four-faced Prajāpati. The nonhuman guide associated with lightning has a special function of conducting the traveller onward to the supreme Brahman; the later deities aid him.
+
+The means of passing from one stage to another is recalled by the scriptural images of openings in the sun and moon, compared with the openings of particular musical instruments. Beyond these stages, Virajā forms the boundary of the divine realm. The cited textual expression calls it the great river Virajā at the frontier of Vaikuṇṭha. By bathing in and crossing it the traveller abandons the remaining subtle material body, so that “freed from gross and subtle material nature” comprises two successive relinquishments. In the company of the divinely appointed guide he obtains a body appropriate to that state, resplendent with unconditioned, pure spiritual substance, and enters the shining divine realm.
+
+The commentary then recalls the hospitality narrated in the Upaniṣads, the *Pāñcarātra* and Rāmānuja's *Vaikuṇṭha-gadya*. The traveller passes the regions and delightful reservoirs of nectar, including the waters named *Ara* and *Nya* in a partly damaged transcription, the lovely waters associated with *Airammadīya*, and the tree named *Somasavana*. A group of five hundred divine attendants honours and adorns the new liberated soul. He passes the gateway, comes to the golden divine mansion, is welcomed by the guardians—among them Caṇḍa—and enters the assembly. The eternals announce his arrival. He stands before the Lord of Śrī and bows in full prostration. The details of the separate bodies of water and of the tree are printed imperfectly and are not silently expanded into an unverified Sanskrit itinerary; the preserved Kannada prose, however, clearly affirms the sequence of reception, adornment, entry and introduction.
+
+The Supreme is contemplated there in the manner described in the *Vaikuṇṭha-gadya* and the *Stotra-ratna*: attended by Śrī, Bhū and Nīlā; surrounded by the eternals and the liberated; resplendent with divine weapons and ornaments and the forest-flower garland; praised by the chant of the Sāman; reclining upon the serpent couch; the support and sovereign of all His domains. The devotee sees in Him the completeness of the realities taught throughout the work, as though all the presiding deities and all the categories of reality have their proper place within His sovereignty. With gratitude for the immeasurable assistance the Lord has rendered, he also perceives in that great assembly the teachers whose compassionate mediation brought him there. The soul's gratitude is not lessened by its direct vision of the Supreme: he understands both the Lord's saving acts and the teacher's intercession as the causes by which he has come to stand there.
+
+Because the prapanna had taken the Lord's lotus feet as the means, the divine pair receive him at their feet. They bestow the complete delight of experiencing them and the sovereign privilege of serving them, fulfilling their promise to protect the surrendered. The cited declaration speaks of the Lord and His consort rejoicing in their servant. **Anubhavaty Acyutam**, “he experiences Acyuta,” is therefore explained as more than an inward state of undifferentiated contentment. The liberated soul sees, delights in, and attends the Lord whose innumerable distinctions were taught as objects of devotion. And because its essential characteristic is *śeṣatva*, being for another, the experience of the Supreme includes the uninterrupted “kingdom of service” to that Supreme. This is the sense of “he experiences.”
+
+An objection concerns a familiar narrative in which Kṛṣṇa brings the sons of a Brāhmaṇa back to their father, apparently taking them from a divine region and returning them to earthly existence. Does this contradict the teaching that the liberated never return? The commentator answers that those sons are not presented as persons who had passed through the *arcirādi* path and achieved final liberation. Their recovery was a wondrous event performed in connection with Arjuna, particularly the overcoming of his pride. It cannot be used to establish that the Lord withdraws liberation once actually granted. The relevant distinction is between a miraculous visit or movement and a renewed bondage under karma.
+
+Likewise, “no return” does not assert that a perfected being is physically incapable of appearing or moving in any other world for a divine purpose. Scripture says, **तस्य सर्वेषु लोकेषु कामचारो भवति**—“He has free movement among all the worlds,” and **इमान् लोकान् कामान्नी कामरूप्यनुसञ्चरन्** [the cited wording is damaged; the sense is of moving in the worlds in forms suited to one's will]. The eternals and liberated ones may, by the Lord's command, appear in a world in the form of a teacher. Such a mission is not a fall into ignorance or compulsion by previous karma. One must not regard the mere sight of a human-looking body as proving that its bearer is a bound human individual. The cited tradition warns against such a superficial judgment of those who appear for divine service. It is compulsory rebirth into karmic bondage, not freely undertaken movement in the Lord's work, that the final *anāvṛtti* excludes.
+
+The concluding words **nityam ekaḥ**, “one [such rare soul experiences Him] forever,” collect all these meanings. Attaining sound knowledge of the realities, rejecting inferior ends, accepting an appropriate means, fulfilling its duties, reaching the Lord through the instructed path, and entering the unending experience of Brahman is indeed a precious and unusual fulfilment. Yet in that fulfilment the soul does not become independent of God. It experiences Acyuta, and as a dependent *śeṣa* enjoys serving its master without interruption. What is denied is the reappearance of bondage; what is affirmed is the endless, affectionate exercise of service.
+
+The treatise calls the first of its two great portions the **Artha-anuśāsana**, the instruction in the meanings. The twenty-two adhikāras have explained the realities, the proper means and the supreme end embodied in the secret threefold teaching. The closing recollection brings these topics together in a single devotional life, from the first gracious glance to the last unbroken experience of the Lord. The Kannada commentator states that the *Ācārya-hṛdayānveṣiṇī* explanation of this *Artha-anuśāsana* by the author of Tirunārāyaṇapuram, Vijayarāghava Śarmā, has come to an end. Its salutation is **श्रीमते श्रीनिवासमहादेशिकाय नमः**—“Obeisance to the venerable Śrīnivāsa Mahādeśika.”
+
+**Publisher's catalogue (supplementary leaf)**
+
+The final printed advertising leaf is headed “Books available with us” and identifies the series as the Kannada word-by-word meanings and explanatory purports entitled *Ācārya-hṛdayānveṣiṇī*, prepared for works of Śrī Nigamānta Mahādeśika. The catalogue presents the following titles in its printed order. The prices are printed to the right of the titles, but several digits and separators cannot be distinguished reliably and so are not silently supplied.
+
+The initial independent items are the **Abhīti-stava**, a hymn of Śrīraṅganātha, and the **Śrī-stuti**, a hymn of Śrīraṅganāyakī. Then follows the **Śrīmad Rahasyatrayasāra** in separately issued fascicles: *Guruparamparāsāra*; *Upodghāta* together with *Sāraniṣkarṣa*; *Pradhāna-pratitantra* with *Arthapañcaka*; *Tattvatraya*; *Paradevatāpāramārthya* with *Mumukṣutva*; *Adhikārivibhāga*, *Upāyavibhāga*, and *Prapattiyogyatā*; *Parikaravibhāga* with *Sāṅgaprapadana*; *Kṛtakṛtya*, *Svaniṣṭhābhijñāna*, and *Uttarakṛtya*; *Puruṣārthakāṣṭhā*, *Śāstrīyaniyamana*, and *Aparādhaparihāra*; *Sthānaviśeṣa* with *Niryāṇa*; *Gaticintana* with *Paripūrṇabrahmānubhava*; and *Siddhopāyaśodhana* [the precise division of the final entry is unclear]. After these come **Śrī Yāmuneyar's Catuḥślokī** and a **Śrī Viṣṇusahasranāmāvalī with meanings**. The closing imprint names Vijayarāghavācārya and an educational-department affiliation in Bengaluru; the street or postal particulars at the foot of the image are not fully legible.
+
+[Editorial note: This catalogue is publisher's advertising material, not part of the doctrinal commentary. Its named entries have been translated in sequence. Unclear price numerals and genuinely illegible imprint details are marked rather than guessed. The further photographed leaves do not contain recoverable running text.]
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**बाईसवाँ अधिकार : परिपूर्ण ब्रह्मानुभवाधिकार**
+
+श्रियै नमः। श्रीनिवासाय नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः॥
+
+श्री, श्रीनिवास, श्रीरामानुज और श्रीनिगमान्तमहादेशिक को प्रणाम।
+
+पूर्वाधिकार में अर्चिरादिगति, आतिवाहिक देवताओं का सत्कार, दिव्य परिचारिकाओं के द्वारा ब्रह्मालङ्कार और विद्युत्सम्बद्ध अमानव पुरुष के द्वारा परवासुदेव की प्राप्ति बतायी गयी। अब मुक्तात्मा को प्राप्त होने वाला परिपूर्णब्रह्मानुभव किस प्रकार का है, यह कहा जाता है। अधिकारनाम की सार्थकता प्रतिपादन के प्रथम वाक्य में ही स्पष्ट होगी, इसलिए भूमिका में उसका पृथक् विस्तार आवश्यक नहीं है।
+
+श्रीदेशिक के सङ्ग्रहश्लोक का संस्कृत पाठ प्रति में दो भागों में आता है और कुछ अक्षर अस्पष्ट हैं—
+
+> [पाठ संदिग्ध] … अतमसि पदे लक्ष्मीकान्तं विचित्रविभूतिकम् ।
+> … सहजान् … स्फुटिततदपृथक्सिद्धिः सिद्ध्यद्गुणाष्टकतत्फलः ।
+> भजति परमं साम्यं भोगे निवृत्तिकथोज्झितम् ॥
+
+भावार्थ—जीव प्रकृतितमस् से अतीत परमधाम में, अद्भुत उभयविभूतियों के अधिपति लक्ष्मीकान्त को प्राप्त होता है। उसका नित्यसिद्ध स्वकीय स्वरूप प्रकट होता है, प्रभु के साथ अपने अपृथक्सिद्ध सम्बन्ध का स्पष्ट ज्ञान होता है और आठ गुण उनके फलों के साथ प्रकाशित होते हैं। वह भोग में परमसाम्य प्राप्त करता है, जिसमें पुनरागमन की सम्भावना तक नहीं रहती।
+
+**अप्राकृत परमपद तथा लक्ष्मीकान्त**
+
+‘अतमसि पदे’—अन्धकाररहित धाम में। यहाँ तमस् का अभाव प्रकृति के बन्धक तमोगुण का निषेध करता है। उससे सम्बद्ध रजस् और प्राकृत सत्त्व का भी निषेध समझना चाहिए। अतः यह शुद्धसत्त्वमय और स्वयम्प्रकाश धाम है, किसी भौतिक प्रकाश से चमकने वाला प्रदेश नहीं। **तमसः परस्तात्**—‘तमस् से परे’—और **तमसः पारे**—‘तमस् के पार’—आदि श्रुतिवाक्य याद किये गये हैं। बद्ध चिदचित् से सम्बद्ध प्रकृति ही यहाँ तमःशब्द का विषय है; श्रीवैकुण्ठ उससे असम्बद्ध है। उसका प्रकृति से भेद पूर्व के तत्त्वत्रयाधिकरण में विवेचित है। वह रजस्तमस्स्पर्शरहित शुद्धसत्त्वमय होकर श्रीभगवान् के भोग का उपकरण बनता है; इसी में मुक्त को दिव्यमङ्गलविग्रह तथा श्रीपति की सेवा के अनुकूल विविध उपादान प्राप्त होते हैं।
+
+‘लक्ष्मीकान्तम्’—श्रीलक्ष्मी के प्रियतम स्वामी। वे सदा अपृथग्भूत एवं नित्याविनाभाविनी लक्ष्मी से विशिष्ट हैं; लक्ष्मी तथा अन्य सबके लिए भी अत्यन्त मनोहर हैं। द्वयमन्त्र का पूर्वभाग उपायस्थिति में तथा उत्तरभाग उपेयस्थिति में श्रीसहित भगवान् को ही बताता है। इस प्रकार उपाय और प्राप्य दोनों में लक्ष्मीविशिष्ट परमेश्वर हैं। प्राप्य दशा में भगवान् का लक्ष्मी से संयुक्त होना हमारी परम्परा के आचार्यों में निर्विवाद है, ऐसा टीकाकार कहते हैं।
+
+‘विचित्रविभूतिकम्’—अनेक आश्चर्यपूर्ण नियाम्यवर्गों अथवा ऐश्वर्यों से सम्पन्न। सामान्य राजा के ही अधीन कितने विचित्र जन और वस्तुएँ रहती हैं; तब राजाधिराज की विभूतियों का वैचित्र्य कितना अधिक होगा! यह लीलाविभूति ही कितनी विविधता से पूर्ण है; नित्यविभूति उससे भी अद्भुत है। भगवान् उभयविभूतिनाथ हैं। पुराण-इतिहास और महाभागवतों के वचनों में उनका वर्णन बहुत मिलता है। श्रीरामानुज ने *श्रीवैकुण्ठगद्य* में उसका सार प्रस्तुत किया है। ‘आनन्दमय’ कहलाने वाले सहस्रस्तम्भयुक्त महान् मण्डप में श्रीलक्ष्मीसहित परवासुदेव विराजमान हैं; अनन्त, गरुड तथा नित्यसूरि उनकी सेवा करते हैं। इसी आधार पर ‘विचित्रविभूतिक’ पद का विशेष अर्थ समझना चाहिए।
+
+वहाँ ‘पहुँचाया जाना’ बतलाता है कि मुक्तात्मा श्रीभगवान् की आज्ञा में स्थित आतिवाहिकों से सत्कृत होता है। मुख्यतः अमानव पुरुष उसे प्रभु के समीप तक ले जाता है। अब श्लोक उसी मुक्तात्मा की अवस्था और सामर्थ्य बताता है।
+
+**नित्यसिद्ध स्वस्वरूप का आविर्भाव**
+
+मुक्ति में क्या जीव को सर्वथा नूतन स्वरूप मिलता है या पूर्व से विद्यमान स्वरूप ही स्पष्ट हो जाता है? उत्तर दूसरा है। प्रकृतिसम्बन्ध और कर्म के कारण उसका सहज स्वरूप अब तक तिरोहित था। बन्धन हटते ही वही प्रकट होता है; नये आत्मतत्त्व की उत्पत्ति नहीं होती। छान्दोग्य कहती है—
+
+> एष संप्रसादोऽस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसंपद्य स्वेन रूपेणाभिनिष्पद्यते॥
+
+‘यह प्रशान्त आत्मा इस शरीर से उठकर परमज्योति को प्राप्त होता है और अपने ही स्वरूप में अभिव्यक्त होता है।’ व्याससूत्र **सम्पद्याविर्भावः स्वेनशब्दात्** भी यही सिद्ध करता है। ‘स्वेन’—अपने ही—शब्द से किसी नये स्वरूप के निर्माण की कल्पना रुक जाती है। इसीलिए ‘सहजाकृति’ पद है। आत्मा की स्वयम्प्रकाश सत्ता और उसका धर्मभूतज्ञान प्रकृति की संकुचित अवस्था से छूटकर अविरोधरूप से प्रकट होते हैं। ‘आविर्भाव’ का अर्थ पहले से सत्य वस्तु का उद्घाटन है, न कि पहले न होने वाली सत्ता की उत्पत्ति।
+
+‘स्फुटिततदपृथक्सिद्धिः’ से प्रभु के साथ जीव के अविनाभावसम्बन्ध का साक्षात् ज्ञान सूचित है। वेदान्तसूत्र का अविभागसम्बन्धसम्बद्ध विचार उपस्थित है। क्या मुक्त स्वयं को परमात्मा से अलग, स्वतन्त्र सत्ता समझकर ब्रह्मानुभव करता है? अथवा परमात्मा का अपृथक्सिद्ध विशेषण और शरीर होने का ज्ञान रखकर अनुभव करता है? दूसरा पक्ष युक्त है। इसी विशिष्ट अर्थ में **अहं ब्रह्मास्मि** अनुभूति उचित है। ‘अहम्’ से व्यक्त जीव, जिसका अन्तरात्मा ब्रह्म है, उससे पृथक् सिद्ध नहीं है। जैसे ‘मैं मनुष्य हूँ’ में मनुष्यशरीर और उस शरीर के आत्मा में शरीर-शरीरिसम्बन्ध के आधार पर सामानाधिकरण्य है, वैसे ‘अहं ब्रह्मास्मि’ में शरीरभूत जीव और उसका अन्तर्यामी ब्रह्म का सामानाधिकरण्य है। इसका अर्थ जीव और परमेश्वर का संख्यात्मक तादात्म्य नहीं है, जैसा यहाँ शङ्कराचार्यसम्बद्ध व्याख्या का प्रतिषेध करते हुए कहा गया है। भाव है—‘ब्रह्म मेरा अन्तरात्मा है’; अथवा ‘मैं वह हूँ जिसका आत्मा ब्रह्म है।’
+
+गीता कहती है—**इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः**—‘इस ज्ञान का आश्रय लेकर वे मेरे साथ साधर्म्य प्राप्त करते हैं।’ साधर्म्य का अर्थ आत्मस्वरूपगत गुणों का प्रकाश है, परतन्त्र जीव का भिन्न अस्तित्व मिट जाना नहीं। मुण्डक में भी कहा है—
+
+> यदा पश्यः पश्यते रुक्मवर्णं कर्तारमीशं पुरुषं ब्रह्मयोनिम् ।
+> तदा विद्वान्पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति॥
+
+‘जब द्रष्टा सुवर्णसदृश दीप्तिमान्, जगत्कर्ता, ईश्वर, ब्रह्मा के कारण परमपुरुष का साक्षात्कार करता है, तब ज्ञानी पुण्य-पाप झाड़कर, निष्कलङ्क होकर, परमसाम्य पाता है।’ दिव्यमङ्गलविग्रहयुक्त, जगत्स्रष्टा और जगन्नियामक परमपुरुष की प्राप्ति पर जीव कर्म के दोनों बन्धनों से छूटता है। उसके अपहतपाप्मत्वादि आठ गुण प्रकट होते हैं और वह ब्रह्म के साथ परमसाम्य पाता है। तैत्तिरीय का वाक्य है—
+
+> सोऽश्नुते सर्वान्कामान्सह ब्रह्मणा विपश्चिता॥
+
+‘वह सर्वज्ञ ब्रह्म के साथ समस्त अभिलषित आनन्द का अनुभव करता है।’ श्रीपति का अपृथक्सिद्ध विशेषणरूप परतन्त्र जीव ब्रह्म का सहानुभव करता है; किसी स्वतन्त्र सर्वोच्चेश्वरता का अधिकारी नहीं होता। वह प्रभु के साथ रहता और प्रभु द्वारा उपलब्ध कराये गये आनन्द की पूर्णता पाता है।
+
+**अष्टगुणों और उनके फलों की अभिव्यक्ति**
+
+मुक्तावस्था में कौन-सी वस्तु प्रकट होती है? छान्दोग्यवर्णित आठ गुण मात्र, ज्ञानस्वरूप मात्र अथवा दोनों? तीन मत सामने रखे गये हैं। जैमिनि से आठ गुणों के ही आविर्भाव का, औडुलोमि से केवल चैतन्यस्वरूप के आविर्भाव का मत सम्बद्ध बताया गया है। व्यास का सिद्धान्त समन्वयरूप है—आत्मस्वरूप और अष्टगुण दोनों प्रकट होते हैं। यही ‘सिध्यद्गुणाष्टक’ का आशय है। आठ गुण हैं—अपहतपाप्मत्व, विजरत्व, विमृत्युत्व, विशोकत्व, विजिघत्सत्व, अपिपासत्व, सत्यकामत्व तथा सत्यसङ्कल्पत्व; अर्थात् पापरहितता, जरारहितता, मृत्युरहितता, शोकरहितता, क्षुधारहितता, तृषारहितता, सत्यकामता और सत्यसङ्कल्पता। ‘तत्फलः’ पद से इन प्रकट गुणों के परिणाम भी मुक्त को प्राप्त होना व्यक्त है।
+
+सत्यसङ्कल्प होने से मुक्ति में बाहरी भौतिक साधनों की अपेक्षा किये बिना इच्छित वस्तु प्राप्त होती है। व्याससूत्र **सङ्कल्पादेव तच्छ्रुतेः** इसी का प्रमाण है। छान्दोग्य कहती है—**सङ्कल्पादेवास्य पितरः समुत्तिष्ठन्ति**—‘उसके सङ्कल्पमात्र से उसके पितर सम्मुख उपस्थित होते हैं।’ इसका अर्थ मुक्त का स्वतन्त्र जगत्सर्जन नहीं; अर्थ यह है कि भगवान् की व्यवस्था में मुक्त की अबाधित इच्छा के अनुरूप अनुभव के विषय उपस्थित होते हैं। उसी प्रकार पूर्णविकसित धर्मभूतज्ञान की व्याप्ति से वह अनेक शरीर ग्रहण करके उनमें व्यवहार कर सकता है। श्रुति एकरूप, त्रिरूप एवं बहुरूप होने का वर्णन करती है। इच्छानुसार धारण किये ऐसे देह शुद्धसत्त्वमय हो सकते हैं; पर केवल अप्राकृत होने से उनका नित्य बने रहना आवश्यक नहीं। किसी अनुभवविशेष के लिए सङ्कल्प से ग्रहण किया रूप आवश्यकता समाप्त होने पर छोड़ दिया जाता है। भगवान् के अवतार का उपसंहार भी इसी दृष्टि से समझाया जाता है—जिन रूपों के ग्रहण एवं अन्त को भगवान् ने सङ्कल्पित किया है, उनमें प्राकट्य तथा उपसंहार का विरोध नहीं। सङ्कल्पजन्य रूप को अनिवार्यतः अनन्तकालस्थायी नहीं कहना चाहिए।
+
+धर्मभूतज्ञान के विस्तार तथा अनेकदेहग्रहण के दृष्टान्त में सौभरि ऋषि का वृत्तान्त आता है। उन्होंने पचास शरीर ग्रहण करके राजा मान्धाता की पचास कन्याओं से विवाह किया और उनके साथ जीवन बिताया। जब योगसिद्ध ऋषि का विस्तृत ज्ञान ऐसे शरीरग्रहण का आधार हो सकता है, तो मुक्त का सर्वतोविकसित चैतन्य भी इच्छानुसार अनेक शरीर ग्रहण करने में समर्थ हो सकता है। छान्दोग्य में मुक्त का ‘खाता है, खेलता है और रमण करता है’ आदि व्यवहार भी आता है। इस प्रकार विविध भोगसमर्थता को गुणाष्टक का फल बताया गया है।
+
+इस पर कुछ पूर्वपक्ष हैं। पहला—यदि केवल सङ्कल्प से सब प्राप्य है, तो क्या किसी दूसरे साधन की आवश्यकता नहीं? ‘सङ्कल्पादेव’ का उत्तर है कि बाहरी भौतिक साधनों की अनिवार्यता नहीं है। क्या वह सभी विधिनिषेध से भी मुक्त है? बद्धजीव के ऊपर लागू कर्मबन्धनकारी आज्ञाओं के अर्थ में हाँ, क्योंकि मुक्त कर्म के वश में नहीं है। किन्तु इसका यह अर्थ कदापि नहीं कि वह अधर्माचरण करने के लिए स्वतन्त्र है। उसका वास्तविक स्वरूप प्रकट है और प्रतिकूल प्रवृत्ति शेष नहीं है। जिस स्थिति में विरोधी इच्छा ही नहीं, वहाँ उसका निवारण करने वाली शास्त्रविधि की आवश्यकता भी नहीं। इसी अर्थ में उसका व्यवहार स्वतन्त्र है। यह स्वतन्त्रता परमात्मा के समान सर्वाधिपतित्व नहीं बन जाती; भगवान् का स्वयं किसी के अधीन न होना अद्वितीय है। **अत एव चानन्याधिपतिः** सूत्र के अनुसार परमेश्वर से ऊपर दूसरा अधिपति नहीं है।
+
+दूसरा प्रश्न—मुक्त आत्मा सदैव शरीरयुक्त है या शरीररहित? बादरि से अशरीरत्व तथा जैमिनि से बहुरूपवर्णन के कारण शरीरयुक्तता का पक्ष सम्बद्ध बताया गया है। व्यास का निर्णय दोनों की सम्भावना स्वीकार करता है। मुक्त अपनी इच्छा तथा भगवान् की व्यवस्था के अनुसार अशरीर अथवा शरीरयुक्त हो सकता है। दिव्य शरीर, इन्द्रियाँ और अलङ्कार लेकर भी अनुभव कर सकता है; उनके बिना भी उसका ब्रह्मानन्द बाधित नहीं है।
+
+तीसरा प्रश्न—उसका भोग भगवान् के भोग के साथ किस सीमा तक समान है? श्लोक का सटीक पद है—*भोगे परमं साम्यम्*—अर्थात् **भोग में** परमसाम्य। ‘परमसाम्य’ से जीव-ब्रह्म का संख्यात्मक ऐक्य सिद्ध नहीं होता; न ही मुक्तों के अनिवार्य ब्रह्मानन्द में हीनाधिकतारतम्य को मानने वाले अन्य पाठ यहाँ ग्राह्य हैं। उसी प्रकार सृष्टि, स्थिति, नियमन और संहार का अद्वितीय विश्वव्यापार मुक्तजीव को प्राप्त नहीं होता। वेदान्तसूत्रों में ब्रह्मानन्द के सहभोग और *जगद्व्यापार* में भेद स्थापित है। ‘जिससे सब भूत उत्पन्न होते हैं’ जैसे श्रुतिवाक्य सृष्टि का कारण केवल परमपुरुष को कहते हैं, मुक्तजीव को नहीं। अतः मुक्त का साम्य सब जगत् का स्वतन्त्र शासन नहीं है।
+
+तैत्तिरीय का ‘सर्वज्ञ ब्रह्म के साथ समस्त अभिलषित आनन्द का अनुभव’, तथा केवल भोग में साम्य प्रतिपादित करने वाला सूत्र, सृष्ट्यादि में भगवान् की अनन्य प्रभुता बताने वाली श्रुतियों के विरोध में नहीं पढ़ना चाहिए। जीव परिपूर्णब्रह्मानुभव में सहभागी होता है; भौतिक सीमा से रहित होने और भगवान् से प्राप्त सुख में सदृश होता है, किन्तु सर्वलोकस्रष्टा और नियन्ता परमेश्वर स्वयं नहीं बनता। इसी कारण देशिक ने ‘परमसाम्य’ कहकर छोड़ने के स्थान पर ‘भोगे परमं साम्यम्’ कहा। ‘भोगे’ द्वारा साम्य का यथार्थ विषय सुनिश्चित होता है और जगद्व्यापार का असाम्य भी स्वतः स्पष्ट हो जाता है।
+
+**परिपूर्णता से पुनरावर्तन नहीं**
+
+अन्तिम शङ्का यह है कि कहीं किसी कारण से दिव्यवैकुण्ठवास छूटकर जीव फिर संसार में आ जाए। ‘निवृत्तिकथोज्झितम्’—ऐसी दशा जिसमें लौटने की चर्चा तक नहीं उठती—इसका उत्तर है। क्या मुक्त स्वयं लौटने की इच्छा करेगा? अनन्त प्रकार के सांसारिक दुःख पहचानने और फिर पूर्ण, अक्षय, अतुल्य सुख प्राप्त करने के पश्चात् वह पुनः नरकतुल्य दशा कैसे चाहेगा? स्वयं भगवान् ने गीता में कहा है—
+
+> मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।
+> नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः ॥
+>
+> आ ब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन ।
+> मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते ॥
+
+‘मुझको प्राप्त होकर परमसिद्धि पाए महात्मा इस अनित्य दुःखालय में पुनर्जन्म नहीं लेते। हे अर्जुन, ब्रह्मलोक तक के लोक पुनरावर्तन वाले हैं; किन्तु मुझे प्राप्त करने पर, हे कुन्तीपुत्र, पुनर्जन्म नहीं है।’ उचित उपाय से भगवान् को प्राप्त महात्मा उनके वास्तविक स्वरूप को जानकर उन्हीं को परमप्रिय भोग्य मानते हैं। वे तुच्छ और अस्थायी ऐश्वर्य का फिर चिन्तन नहीं करते। चतुर्मुख ब्रह्मा का उच्चतम प्राकृत लोक भी कर्मोपार्जित भोग की समाप्ति पर पुनरावर्तन से सम्बद्ध है। नित्यविभूति में वह सीमा नहीं। सर्वज्ञ, सत्यसङ्कल्प और परमकारुणिक भगवान् अपने मुक्तसेवक को लौटा देने वाला सङ्कल्प नहीं करते; उनका दिया हुआ वचन ही इस शङ्का को दूर करता है।
+
+छान्दोग्य के उपसंहार में ब्रह्मलोकप्राप्त व्यक्ति के विषय में ‘वह पुनः नहीं लौटता’ तथा सम्बद्ध ब्रह्मसूत्रों का यही आशय है। मुक्तजीव में बन्धन की पुनरिच्छा नहीं; जिसे भगवान् ने **ज्ञानी त्वात्मैव मे मतम्**—‘ज्ञानी मेरे मत में मेरा अपना आत्मा ही है’—कहा, उसे वे फिर बन्धन में नहीं भेजते। कर्मशेष से भी लौटने का प्रश्न नहीं, क्योंकि बन्धक पुण्य और पाप दोनों का क्षय हो चुका है। इस प्रकार पुनरावर्तन की कल्पना का कोई कारण शेष नहीं रहता।
+
+सङ्ग्रहश्लोक का समग्र आशय यह हुआ—मुक्तात्मा विशिष्ट देवयान से श्रीवैकुण्ठ के आनन्दमय मण्डप में पहुँचता है, दिव्यदम्पति को प्राप्त करता है, ब्रह्मालङ्कार से भूषित होता है और भगवान् को अपना अन्तरात्मा जानता है। उसका सहज स्वरूप, अष्टगुण और उनके फल प्रकट होते हैं। भगवत्सङ्कल्प के अनुकूल वह अपनी अबाधित इच्छा से शरीरयुक्त अथवा अशरीर होकर विविध भोगों को प्राप्त कर सकता है। जगत्सृष्ट्यादि में प्रभु की अनन्य सार्वभौमता ग्रहण किये बिना वह भगवान् के साथ आनन्द में सर्वोच्च साम्य पाता है, दिव्यदम्पति की सेवा करता है और कभी नहीं लौटता। इसी सम्पूर्ण अवस्था को आगे *परिपूर्णब्रह्मानुभव* नाम से विस्तारपूर्वक समझाया जाता है।
+
+**‘परिपूर्ण अनुभव’ का विशिष्ट अर्थ**
+
+अब विशेषतः पूछा जाता है कि अर्चिरादिगति से परमपद पहुँचे मुक्त का अनुभव कैसा है। एक तमिळ दिव्यसूक्ति में सम्पूर्ण लोकों के अधिपति कमलनयन प्रभु का उल्लेख है, जिनसे अनन्य प्रिया क्षणभर भी पृथक् रहना नहीं चाहती—
+
+> அனைத்துலகும் உடைய அரவிந்தலோசனனைத் தினைத்தனையும் விடாள் …
+
+[पाठ संदिग्ध: कन्नड-लिप्यन्तरण से केवल इतना अंश अनुमानपूर्वक स्थापित किया गया है; शेष का आशय आगे समझाया जाता है।] ‘सभी लोकों के स्वामी कमलनयन को वह राई बराबर समय के लिए भी नहीं छोड़ती।’ ‘अनैत्तुलकुम् उडैय’ अर्थात् उभयविभूतियों के नियामक और स्वामी। ‘अरविन्दलोचन’—कमलनयन; जिनके सुन्दर नेत्र लक्ष्मीजी को भी मोहित करते हैं। नेत्र उपलक्षण हैं; ‘साक्षात् मन्मथमन्मथ’ कहे जाने वाले उनके समस्त रूपलावण्य का बोध कराते हैं। ‘तिनैत्तनैयुम्’ का शाब्दिक अर्थ सूक्ष्म धान्यकण-परिमाण है; यहाँ अत्यल्प समय का भी बोध है। ‘विडाळ्’—इतने अल्प समय के लिए भी उनके अनुभव का परित्याग नहीं करती। परमेश्वर और जीव के बीच पति-पत्नी के सम्बन्ध की उपमा है। जैसे परमपतिव्रता अपने पति को पलभर नहीं छोड़ना चाहती तथा उसके रूप, गुण, ऐश्वर्य और व्यवहार से आनन्दित होती है, उसी प्रकार जीव का अभिप्राय है।
+
+अगले तमिळ अंश में उसी प्रियतम को पाने के लिए तिरुक्कोळूर जाने और उससे अपने ऊपर आने वाले लोकापवाद की चिन्ता न करने की बात है—
+
+> அவன் சேர் திருக்கோளூர்க்கே … பழி நினையாள் …
+
+[पाठ संदिग्ध: मध्य के शब्द नष्ट हैं; उन्हें गढ़ा नहीं गया है।] ‘उन्हें प्राप्त करने के लिए वह तिरुक्कोळूर पहुँची; उससे होने वाली निन्दा का विचार तक न किया।’ इससे अखण्ड भगवदनुराग बोध होता है। उसी प्रकार मुक्त सभी देशों, सभी कालों और सभी अवस्थाओं में भगवान् को ही अद्वितीय भोग्यरूप में प्रत्यक्ष अनुभव करता है। भगवान् के अनन्त दिव्यमङ्गलविग्रह, कल्याणगुण, उभयविभूतियाँ और दिव्यचेष्टाएँ—किसी में भी न्यूनता नहीं। *सारविवरण* के लेखक द्वारा एक पाठान्तर का भी उल्लेख किया गया है [तमिळ अक्षर क्षतिग्रस्त हैं], जिसमें उनके विग्रह, गुण और व्यापारों में किसी प्रकार के अभाव का न होना कहा गया है। मूल भाव वही रहता है।
+
+‘साक्षात्कृत्य’ से प्रत्यक्ष अनुभव अभिप्रेत है। केवल अनुमान से ज्ञात वस्तु नहीं, बल्कि अनन्त विग्रह-गुण-विभूति-चेष्टितविशिष्ट ब्रह्म ही साक्षात्कार का विषय है। उसी पूर्णविशिष्ट ब्रह्म को देश, काल एवं अवस्था के किसी भी भेद से रहित निरतिशय भोग्यरूप में साक्षात् करना परिपूर्णब्रह्मानुभव है। ‘सर्वदेश, सर्वकाल, सर्वावस्था’ का ग्रहण अनिवार्य है। यहाँ संसार का सुख स्थानविशेष, समयविशेष या अवस्थाविशेष में मिलता है; अन्यत्र या अन्य समय में वही वस्तु अप्रिय हो सकती है, अथवा सुख के स्थान पर दुःख आ सकता है। व्यवहार में कहा जाता है कि सुख के बाद दुःख और दुःख के बाद सुख आता है। परमपद में यह विक्षेप नहीं। वहाँ सर्वत्र, सदैव और सर्वावस्था में ब्रह्म पूर्ण भोग्य हैं। उनका स्वरूप अनन्तविशेषणविशिष्ट है, अतः उसके अनुभव का विषय पूर्ण है; और अनुभव कभी अवरुद्ध नहीं होता, अतः उसका काल भी पूर्ण है। *श्रीवैकुण्ठगद्य* में श्रीरामानुज ने भगवान् की रूप-गुण-विभूति-चेष्टितपूर्णता तथा ‘सर्वदेश, सर्वकाल, सर्वावस्था’ में अविच्छिन्न सेवा की आकाङ्क्षा व्यक्त की है। इसी से यह परिभाषा मेल खाती है।
+
+**श्रुतिप्रतिपादित साम्य भोग में है**
+
+**निरञ्जनः परमं साम्यमुपैति**—‘निष्कलङ्क होकर परमसाम्य पाता है’—इस श्रुति के आधार पर एक प्रश्न उठता है। जब जीव भगवान् के बराबर होगा, तब उसके लिए अलग ‘ब्रह्मानुभव’ कहना कैसे उचित है? समाधान है कि श्रुति में साम्य का विषय ब्रह्मस्वरूप का अनुभव और उससे उत्पन्न आनन्द है। परमेश्वर का स्वस्वरूप भोग्य है; उससे उत्पन्न निरतिशय आह्लाद भगवान् तथा मुक्त दोनों में अवरोधरहित होता है। ‘परमसाम्य’ और गीता का ‘मम साधर्म्य’ इसी आनन्दसाम्य का प्रतिपादन करते हैं। दोनों का ज्ञान अबाधित है; उस ज्ञान के द्वारा अनुभव भी दोनों में अविकल है। इसीलिए आनन्द को अत्यन्त तुल्य कहा जाता है। पर सभी दृष्टियों से जीव और भगवान् में तादात्म्य सिद्ध नहीं होता; ‘भोगे’ का परिसीमक पद यथावत् है।
+
+उनके आनन्द का आश्रयसम्बन्ध और स्वरूपगत दिशा भी समझनी चाहिए। भगवान् अपनी सब विभूतियों और उनमें मुक्तजीव की सेवा का अनुभव कर आनन्दित होते हैं। सेवक इस बोध में आनन्दित है कि सब उसके स्वामी का है और सेवा ही उसका स्वाभाविक सुख है। दोनों का आनन्द अखण्ड है, किन्तु स्वामी और दास का सम्बन्ध मिटता नहीं। इसी सूक्ष्म अर्थ में साम्य बताया गया है। अन्य प्रकारों में भेद आगे आता है।
+
+भगवत्स्वरूप ही परम भोग्य है—इसके समर्थन में तिरुवाय्मोळि का पद तथा विष्णुपुराण का श्लोक उद्धृत हैं। तमिळ पद्य का प्रारम्भ मन के मल दूर करके दिव्य अनुभव का वर्णन करता है—
+
+> மனனக மலமற … மனவுணர்வளவில் …
+> நினனுணர் முழுநலம் … என்னுயிர் …
+
+[पाठ संदिग्ध: कन्नड में लिखे मूल तमिळ पद्य के अनेक अक्षर दूषित हैं। यहाँ केवल शेष अंश संकेतस्वरूप हैं, सम्पूर्ण प्रमाणित पाठ नहीं।] आचार्य बताते हैं कि मन के आठ दोष काम, क्रोध, लोभ, हर्ष, मान, मद, अगुण और विषाद हैं। उनके नष्ट होने से मानसिक ज्ञान उज्ज्वल और विकसित होता है; योगजनित बोध के सामने भगवान् का साक्षात्कार होता है। वे बाह्य इन्द्रियों से ग्राह्य प्रकृति से विलक्षण तथा प्रकृतिसम्बन्ध से संकुचित धर्मभूतज्ञान वाले अणुजीव से भी विलक्षण हैं। **सत्यं ज्ञानमनन्तं ब्रह्म** की भाँति पूर्णज्ञानस्वरूप और पूर्णानन्दस्वरूप हैं। भूत, भविष्य और वर्तमान—कभी उनके बराबर अथवा उनसे श्रेष्ठ कोई नहीं; वे भक्त के जीवन के आश्रय हैं। ‘मुळुनलम्’ अर्थात् पूर्णकल्याण को ज्ञान के साथ पढ़ना चाहिए। देश, काल या अवस्था के किसी भी भेद से भगवान् का स्वरूप अप्रकाशित अथवा भक्त के प्रतिकूल नहीं बनता। श्रुति में नमक के ढेले की तरह एकरस व्यापकता का उदाहरण तथा ब्रह्म को आनन्दस्वरूप कहने वाला वाक्य इसी अनवच्छिन्न पूर्णता का संकेत करते हैं।
+
+विष्णुपुराण का पद्य संसारी जीव के दुःखरूपी सूर्य से तप्त अन्तःकरण को शान्त करने वाला औषधरूप भगवत्प्राप्ति कहता है—
+
+> निरस्तातिशयाह्लादसुखभावैकलक्षणा …
+> … भेषजं भगवत्प्राप्तिरेैकान्तात्यन्तिकी मता ॥
+
+[पाठ संदिग्ध: मूल छन्द के मध्यभाग में दूषण है।] आशय—‘संसार-दुःखरूपी सूर्यताप से संतप्त जीवों के लिए केवल एकान्तिक तथा अत्यन्तिक भगवत्प्राप्ति ही परमौषध है; उसका स्वरूप उस आह्लादमय सुख से निश्चित है जिससे बड़ा दूसरा सुख हो ही नहीं सकता।’ ‘निरस्तातिशय’—जिससे बढ़कर किसी सुख की कल्पना निरस्त हो। ‘आह्लादसुख’—ऐसा सकारात्मक उल्लास जिसमें अतिरिक्त सुख की अपेक्षा नहीं रहती। केवल पुराने दुःख के हटने से पैदा होने वाला सीमित आराम नहीं। लोक में सुख और दुःख बारी-बारी आते हैं; आचार्यों ने दुःख से उपजने वाले सुख का वर्णन भी किया है। यहाँ ऐसी शर्त नहीं; आनन्द स्वयं उसका लक्षण है। ‘एकलक्षणा’—अखण्ड उल्लास ही उसका एक प्रधान स्वरूप। उसका अनुभव जितना होता है, अभिलाषा उतनी बढ़ती है; वह कभी नीरस या न्यून नहीं होता। ‘भेषज’—औषध; संसारदुःख से झुलसे हुए मन को शान्त करता है। ‘एकान्तिकी’—किसी अन्य प्रयोजन की गन्ध तक रहित। ‘आत्यन्तिकी’—अनन्तकाल तक स्थिर, जिसका अन्त नहीं। ऐसी भगवत्प्राप्ति और उससे मिलने वाले आह्लाद में च्युति नहीं। भगवान् का स्वस्वरूप इस अर्थ में भोग्य है और मुक्त का आनन्द उस भगवान् के आनन्द से तुल्य कहा गया है।
+
+**स्वरूप के साथ रूप, गुण, विभूति और चेष्टा भी भोग्य**
+
+भगवत्स्वरूप के भोग्यत्व का विवेचन तो हुआ; किन्तु उनके कल्याणगुण, उभयविभूति और दिव्यचेष्टाएँ कैसे भोग्य होंगी? उत्तर के लिए लौकिक दृष्टान्त है। जिस पटरानी को राजा परमप्रिय है, उसे राजा के प्रिय और उसके सुख के उपयोगी पदार्थ भी प्रिय होते हैं। उसके भूषण, राजचिह्न, छत्र, चामर, सिंहासन, उद्यान, विहारस्थान तथा महल उसके लिए अनुकूल और आनन्ददायक होते हैं, क्योंकि वे उसी प्रिय राजा के भोग से सम्बन्धित हैं। उसी प्रकार मुक्त को भगवान् के रूप, गुण, विभूति और क्रियाएँ प्रिय हैं। वे भगवान् से अलग परायी वस्तुएँ नहीं, उनके अविनाभावसम्बद्ध वैभव हैं। अतः स्वरूप के भोग्य होने पर वे सभी भी भोग्य हैं।
+
+दृष्टान्त परमपतिव्रता का है। पति के प्रति प्रतिकूल भाव रखने वाली स्त्री को वही पदार्थ अप्रिय हो सकते हैं। भगवान् और जीव के बीच पति-पत्नी सम्बन्ध की उपमा दी गयी है, इसलिए पतिव्रता महारानी का उदाहरण ठीक है। यहाँ ‘अनुकूल’ अर्थात् ‘प्रियतम के अनुरूप और प्रियतम को सुख देने वाला’ ही सुख अथवा भोग का अभिप्राय है।
+
+फिर भी लौकिक दृष्टान्त सीमित है। एक समय रानी को राजा के भोगस्थान प्रिय लगें, पर जरा, रोग अथवा अवस्था बदलने पर वही अप्रिय बन जाएँ—ऐसा सम्भव है। भगवान् के साथ ऐसा कभी नहीं। सच्ची पतिव्रता भी स्वामी की लौकिक समृद्धि पर अपनी निष्ठा निर्भर नहीं करती। सीताजी ने स्वयं यह आदर्श बताया। कौसल्या ने पुत्रवधू से कहा कि राज्यवैभवभोगी राजकुमार की सेवा सामान्य बात है; अब वन में वल्कल धारण करने, कन्दमूल खाने तथा धरती पर सोने वाले पति को भी तुच्छ न मानकर उसी श्रद्धा से सेवा करना उचित है। सीताजी का उत्तर है—
+
+> मितं ददाति हि पिता मितं माता मितं सुतः ।
+> अमितस्य च दातारं भर्तारं का न पूजयेत् ॥
+
+‘पिता सीमित देता है, माता सीमित देती है, पुत्र सीमित देता है; असीम देने वाले पति का कौन आदर नहीं करेगा?’ वे श्रीराम के विषय में यह भी कहती हैं कि उनके साथ जिस स्थान में रहें वह स्वर्ग है, उनके बिना सुखपूर्ण स्थान भी नरकतुल्य है—
+
+> यस्यास्तु सह भर्त्रा स्वर्गो निरयोऽपि वा …
+
+[पाठ संदिग्ध: दूसरे रामायणवाक्य के शब्दशः अक्षर आंशिक रूप से ही पठनीय हैं।] स्थान का उल्लेख होने पर भी काल और अवस्था इस उदाहरण से बोध्य हैं। जब बद्धावस्था की परमपतिव्रता भी पति के रूप, वैभव और परिस्थिति बदलने से प्रेम नहीं छोड़ती, तब मुक्तजीव को भगवान् के सभी स्वरूपविशेषों और नित्यसम्बद्ध गुणों का अविच्छिन्न सुख मिलना अधिक सुसङ्गत है।
+
+**श्रुति, स्मृति और श्रीरामानुजभाष्य का प्रमाण**
+
+सर्वप्रकारविशिष्ट परमेश्वर का भोग्यत्व श्रुति और स्मृति से प्रसिद्ध है; ‘आदि’ में इतिहास और पुराण भी अन्तर्भूत हैं। इसके लिए भगवान् को समस्त विशेषणरहित मानने की आवश्यकता नहीं। टीकाकार का आशय है कि केवल निर्विशेष को भोग्य मानकर समस्त कल्याणगुणों का निषेध करना प्रमाणसम्मत नहीं। पहला तैत्तिरीयवचन—
+
+> सोऽश्नुते सर्वान्कामान्सह ब्रह्मणा विपश्चिता॥
+
+‘मुक्त सर्वज्ञ ब्रह्म के साथ सब अभिलषित भोगों का अनुभव करता है।’ ‘विपश्चित्’ से सर्वज्ञ और कल्याणगुणसम्पन्न ब्रह्म सूचित है; उसके साथ उसके समस्त कल्याणगुण भोग्य हैं। दूसरा—
+
+> रसो वै सः । रसं ह्येवायं लब्ध्वाऽऽनन्दी भवति॥
+
+‘वह रसस्वरूप है। उस रस को प्राप्त करके ही यह आनन्दित होता है।’ यहाँ आनन्दस्वरूप और आनन्दगुणयुक्त परमपुरुष प्राप्य हैं; उनका अनुभव निरतिशय आनन्द देता है। तीसरा छान्दोग्यवचन—
+
+> न पश्यो मृत्युं पश्यति न रोगं नोत दुःखताम् ।
+> सर्वं ह पश्यः पश्यति सर्वमाप्नोति सर्वशः ॥
+
+‘द्रष्टा मृत्यु, रोग और दुःख को नहीं देखता। वह सब देखता और हर प्रकार से सब प्राप्त करता है।’ मुक्त के अनुभव में संकल्पानुसार विषय अनुकूल उपलब्ध होते हैं; संसार बद्धजीव की भाँति प्रतिकूल दुःखकारक नहीं रहता। दृष्टान्त—पित्तदोषयुक्त रोगी को दूध कड़वा लग सकता है, स्वस्थ को वही भोग्य होता है। इसी प्रकार मुक्त पर बन्धन की विपरीत स्थिति आरोपित नहीं होती।
+
+स्मृतिप्रमाण में गीता कहती है—
+
+> इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः ।
+> सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च ॥
+
+‘इस ज्ञान के आश्रय से मेरे साथ साधर्म्य प्राप्त करके वे सृष्टि होने पर भी फिर उत्पन्न नहीं होते और प्रलय में कष्ट नहीं पाते।’ आत्मस्वरूप तथा अष्टगुणों का आविर्भाव होकर उनके लिए भगवान्-साधर्म्य और अविच्छिन्न आनन्द सिद्ध है। इससे भगवान् के कल्याणविशेषों की उपेक्षा नहीं, बल्कि उनसे सम्पन्न प्रभु के परिपूर्ण अनुभव की सिद्धि होती है।
+
+क्या श्रीरामानुज ने भी इसी बात को स्थापित किया है? टीकाकार कहते हैं—हाँ, *श्रीभाष्य* के भूमाधिकरण में उन्होंने ऐसा ही सिद्ध किया है। वहाँ के सूत्र का पाठ **भूमा सम्प्रसादादध्युपदेशात्** [मूल कन्नड में अस्पष्ट; अनुमानपूर्वक संशोधित] दिया गया है। आशय—‘भूमा’ अथवा पूर्णत्वविशिष्ट पद से जीव नहीं, परमात्मा बोध्य है; क्योंकि श्रुति उसे सम्प्रसाद नाम से कहे गये जीव से श्रेष्ठ उपदिष्ट करती है। छान्दोग्य कहती है—
+
+> यत्र नान्यत्पश्यति नान्यच्छृणोति नान्यद्विजानाति स भूमा ।
+> अथ यत्रान्यत्पश्यत्यन्यच्छृणोत्यन्यद्विजानाति तदल्पम् ॥
+
+‘जहाँ दूसरे को नहीं देखता, दूसरे को नहीं सुनता, दूसरे को नहीं जानता—वही भूमा है। जहाँ दूसरे को देखता, सुनता अथवा जानता है, वह अल्प है।’ परमात्मा का अनुभव होने पर उनसे पृथक् कोई अन्य वस्तु अपनी कमी पूरी करने वाला स्वतन्त्र प्राप्य नहीं बचती। जिसके अनुभव के बाद भी कुछ और देखना, सुनना या जानना आवश्यक लगे, वह अल्प है। परब्रह्म के अनुभव में समस्त भगवद्विशेषण भी उसी के साथ भोग्य होकर पूर्णता प्रदान करते हैं। इसी तात्पर्य को श्रीरामानुज भूमाधिकरण में स्थापित करते हैं।
+
+**‘परमपद’ शब्द के तीन अर्थ**
+
+मुक्त जिस परब्रह्म का अनुभव करता है वह अपने अनन्त गुणों और विभूतियों से विशिष्ट है। उनसे पृथक् किसी अधिक भोग्य वस्तु की खोज में जीव दृष्टि नहीं डालता और प्रभु की सम्पत्ति के रूप में जो कुछ देखता है उसमें प्रतिकूलता नहीं पाता। एक शङ्का फिर भी है—यह संसार भी प्रभु की विभूति है, किन्तु वह अल्पसुख और बहुत दुःख वाला है। उसे मुक्त के लिए अनुकूल कैसे कहेंगे? पूर्वोक्त श्रुति तथा उदाहरण इसका समाधान करते हैं। कर्माधीन जीव वस्तुओं को भगवत्सम्बन्ध से पृथक् अनुभव करता है; इसलिए सीमित सुख अथवा दुःख प्राप्त होता है। कर्मरूपी रोग के हटने पर जीव सब वस्तुओं को भगवान् की विभूति के अन्तर्गत और उनके साथ सम्बद्ध अनुभव करता है। प्रतिकूलता का उपाधि हट जाता है। *श्रीभाष्य* में दिया गया दूध का उदाहरण यही समझाता है—पित्तदोष से पीड़ित को दूध कड़वा लगता है, रोग छूटने पर वही स्वादिष्ट होता है। वस्तु की अपेक्षा अनुभोक्ता की दशा बदली है। ‘भगवान् की सम्पूर्ण विभूति’ का भोग भी दुःखरहित कैसे हो सकता है, इस शङ्का का विचार यहाँ इसलिए किया गया है; आगे देशिक स्वयं उसका विस्तार करेंगे।
+
+श्रीभगवान् का स्वस्वरूप, उनके परिपूर्ण भोग की भूमि और उन्हें भोगने वाला मुक्त—इन सब में निरतिशय प्राप्यता होने से ‘परमपद’ शब्द के तीन परस्पर सम्बद्ध अर्थ सम्भव हैं। आचार्य प्रसिद्ध प्रयोग तथा ‘प्राप्त होना’ अर्थ वाली व्युत्पत्ति, दोनों से इनकी स्थापना करते हैं।
+
+प्रथम अर्थ स्वयं भगवान् का स्वरूप है। ‘परम’ वह है जिससे श्रेष्ठ कोई नहीं; ‘पद’ प्राप्य अथवा प्राप्त होने वाला। भगवान् का दिव्यात्मस्वरूप, दिव्यमङ्गलविग्रह, कल्याणगुण, विभूति और चेष्टाएँ सर्वोत्कृष्ट रूप में अनुकूल और परमप्राप्य हैं। इसीलिए श्रीपति स्वयं ‘परमपद’ कहे जाते हैं। वे किसी स्वतन्त्र धाम के केवल निवासी नहीं, बल्कि परमगन्तव्य के मुख्य प्राप्य हैं।
+
+दूसरा अर्थ दिव्यवैकुण्ठ नामक स्थानविशेष है। भगवत्स्वरूप का सम्पूर्णतम भोग उनके अद्वितीय धाम में प्रकट होता है। वहाँ पहुँचकर पराभोग्य प्रभु का परिपूर्ण अनुभव मिलता है। अतः वह विशिष्ट, स्वयं निरतिशय मनोहर स्थान, जहाँ परमप्राप्य की प्राप्ति होती है, ‘परमपद’ कहलाता है। इसकी व्युत्पत्ति ‘जिसमें परम वस्तु प्राप्त की जाती है’ इस रीति से समझी जा सकती है।
+
+तीसरा अर्थ मुक्त का अपना आत्मस्वरूप है। वही इस पूर्ण अनुभव का आश्रय और अनुभोक्ता है तथा भगवान् की सम्पत्ति होने से स्वयं भी अनुभवयोग्य है। उसका स्वरूप ज्ञानानन्दलक्षणयुक्त है। सहज आत्मस्वरूप और आठ गुणों का आविर्भाव होने पर वह अपनी सर्वाधिक अभिलषित दशा में पहुँच गया है। वह परमफल का अधिकारी और अनुभव का आश्रय है, इसलिए इस दृष्टि से उसका स्वस्वरूप भी ‘परमपद’ कहलाता है। ये तीन अर्थ—परमात्मस्वरूप, दिव्यवैकुण्ठ और मुक्तात्मस्वरूप—तीन प्रतिस्पर्धी परमसाध्य नहीं हैं। सर्वोच्च प्राप्यता के सम्बन्ध से ही इन सब में इस शब्द का प्रयोग होता है। इसी प्राप्यत्व का विस्तार भगवान् के विग्रह, गुण, विभूति और चेष्टाओं तक है। समान तत्त्व ‘प्राप्यत्व’ है; प्रयोजन के अनुसार मुख्य अभिधेय कभी भगवान्, कभी उनका धाम, कभी उनसे संयुक्त मुक्त का स्वरूप है।
+
+**लीलाविभूति भी मुक्त को अनुकूल हो सकती है**
+
+अब पूर्वपक्ष पूर्ण रूप में आता है। भगवान् के स्वस्वरूप, दिव्यविग्रह, गुण, शुद्धसत्त्वाश्रय नित्यविभूति और मुक्त के स्वस्वरूप का भोग्यत्व तो समझ में आता है। पर प्राकृत पदार्थ अनुभव से अनित्य, अल्पसुखमय तथा अनेक दुःखों के कारण सिद्ध हैं। इसलिए शास्त्र मुमुक्षु को उनसे आसक्ति छोड़ने के लिए कहते हैं। तब लीलाविभूति के ऐसे पदार्थ मुक्त के लिए भोग्य अथवा अनुकूल कैसे हो सकते हैं? उत्तर है—उसमें भी बाधा नहीं। बद्धावस्था में प्रतिकूल प्रतीत होने पर भी मुक्तावस्था में उनका अनुभव निःसन्देह दुःखरहित हो सकता है।
+
+संसार के दुःखमय होने के लिए अलग प्रमाण आवश्यक नहीं। मनुष्य एक जीवन में ही अनेक शोक झेलता है। तथापि थोड़े-से सांसारिक सुख से मोहित होकर सारे दुःख भूल जाता है। संसारदुःखरूपी सूर्य से संतप्त होकर भी क्षणिक शीतलता को स्थायी उपचार मान लेता है। शास्त्र इसकी दुःखात्मकता को और स्पष्ट करता है। विष्णुपुराण में कहा गया है—
+
+> यावज्जीवति तावच्च दुःखैर्नानाविधैः प्लुतः …
+> द्रव्यनाशे तथोत्पत्तौ पालने च सदा नृणाम् ।
+> भवन्त्यनेकदुःखानि तथैवेष्टविपत्तिषु ॥
+> यद्यत्प्रीतिकरं पुंसां वस्तु मैत्रेय जायते ।
+> तदेव दुःखवृक्षस्य बीजत्वमुपगच्छति ॥
+
+[पाठ संदिग्ध: आरम्भ और कुछ समास मूल प्रति में दूषित हैं; नीचे वही अर्थ है जो कन्नड टीका में दिया गया है।] ‘जब तक मनुष्य जीता है, नानाविध दुःखों से घिरा रहता है। धन नष्ट होने, धन प्राप्त करने और उसकी रक्षा करने में तथा प्रिय पदार्थों के विनाश पर उसे अनेक क्लेश होते हैं। हे मैत्रेय, जो वस्तु मनुष्य को प्रीतिकर लगती है, वही आगे दुःखरूपी वृक्ष का बीज बनती है।’ आचार्य कपास के बीज और रेशे की उपमा से सांसारिक उलझन की दुर्विमोच्यता दर्शाते हैं। धन उपार्जन में परिश्रम, नाश पर शोक, उसकी रक्षा में चिन्ता होती है। आज जो स्नेह का कारण है, उसकी क्षति अथवा उससे बिछुड़ने की आशङ्का आगे दुःख का कारण बन सकती है।
+
+गीता कहती है—
+
+> ये हि संस्पर्शजा भोगा दुःखयोनय एव ते ।
+> आद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः ॥
+
+‘हे कौन्तेय, विषयसम्पर्क से उत्पन्न भोग दुःख के ही जन्मस्थान हैं; वे आरम्भ और अन्त वाले हैं, इसलिए ज्ञानी उनमें नहीं रमते।’ लौकिक विषयसुख अनित्य हैं और अन्ततः दुःख से सम्बद्ध हैं; तत्त्वज्ञ अपनी पूर्णता उन पर निर्भर नहीं करते। प्रत्यक्ष और प्रमाणग्रन्थ दोनों से उनका ऐसा रूप स्पष्ट है। इसीलिए मुमुक्षु के लिए उनसे मोहमुक्ति का विधान है। किन्तु इससे यह सिद्ध नहीं कि कर्मबन्धन से मुक्त होने के बाद भी वही पदार्थ जीव के लिए सदा प्रतिकूल रहने चाहिए।
+
+दो उदाहरण इस भेद को समझाते हैं। पहले पित्तदोष से पीड़ित व्यक्ति और दूध का। रोग रहने पर गुणकारी दूध भी कड़वा लगता है; रोग शान्त होते ही वही दूध मधुर लगता है। क्या दूध का मूल स्वभाव कड़वाहट है? नहीं, रोग के कारण ऐसा अनुभव हुआ। इसी प्रकार भगवत्सम्बन्ध में प्राकृत पदार्थ अनिवार्यतः शत्रुरूप नहीं हैं; कर्मव्याधि के कारण वे प्रतिकूल प्रतीत होते हैं। कर्म हटने पर भगवान् की सम्पत्ति के रूप में उनका बोध होता है और वे मुक्त को हानि नहीं पहुँचाते। इसीलिए वही पदार्थ बद्ध के लिए प्रतिकूल, मुक्त के लिए अनुकूल हो सकते हैं।
+
+फिर कोई पूछ सकता है कि कुछ वस्तुएँ केवल प्रतीतिरूप से अप्रिय नहीं हैं; कारागृह तो सचमुच दुःख देने का साधन है। इसी पर दूसरा दृष्टान्त है। एक चक्रवर्ती राजा का पुत्र कारागृह में दण्ड भोग रहा है। उस समय पिता के राज्य का कारागार उसके लिए पूरी तरह प्रतिकूल है। बाद में पिता स्नेहपूर्वक उसे छोड़ देता है, आनन्द से स्वीकार करता है और अपने समान राजकीय भोगों से सम्पन्न युवराज के पद पर प्रतिष्ठित करता है। तब उसी कारागार का स्वरूप बदले बिना भी राजपुत्र उसे अपने पिता की विभूति का एक अंग मान सकता है; वह स्वयं अब उसके द्वारा पीड़ित नहीं होता। इसका अर्थ यह नहीं कि दण्ड भोगते समय पीड़ा सुख हो जाती है; अर्थ यह है कि अनुभोक्ता और उस पदार्थ का सम्बन्ध सर्वथा बदल गया। बद्धावस्था में कर्म और भगवत्सान्निध्य का अप्रकाशित होना संसार को प्रतिकूल बनाता है; मुक्तावस्था में कर्म क्षीण होता है और वह संसार को अपने स्वामी की सम्पत्ति के रूप में देखता है। इसलिए प्रतिकूलता की वही दशा नहीं रहती।
+
+**रामायण और आळ्वारों के वचनों में अनुकूलता का आधार**
+
+सीताजी का वचन उद्धृत है—
+
+> त्वया सह स स्वर्गो निरयो यस्त्वया विना …
+
+[पाठ संदिग्ध: कन्नड प्रति में संस्कृतपाठ अपूर्ण है।] ‘तुम्हारे साथ रहने का स्थान स्वर्ग है; तुम्हारे बिना रहने का स्थान नरक है।’ वन के कष्टों के कारण श्रीराम सीताजी को साथ ले जाने में संकोच कर रहे थे। तब सीताजी ने साथ चलने का आग्रह करते हुए अपनी पति-परायणता का तत्त्व कहा। स्वामी के साथ कठोर परिस्थितियों में भी रहना उनके लिए मोक्षसुखतुल्य है; स्वामी के बिना सुखमय स्थान भी नरक है। उद्धृत उत्तरार्ध में वे श्रीराम से अपनी इस प्रीति को जानकर उन्हें साथ ले चलने का निवेदन करती हैं। दृष्टान्त का तात्पर्य है कि भगवान् के वियोग में लौकिक वस्तुएँ प्रतिकूल हैं, पर भगवत्सान्निध्य और शेषत्व-बोध से वही वस्तुएँ अनुकूल बन सकती हैं।
+
+एक अन्य घोषणा में सीताजी कहती हैं—
+
+> न हि मे जीवितेनार्थो नैवार्थैर्न च भूषणैः ।
+> वसन्त्या राक्षसीमध्ये विना रामं महारथम् ॥
+
+‘महारथी श्रीराम के बिना राक्षसियों के बीच रहते हुए मुझे जीवन, धन अथवा आभूषण—किसी से प्रयोजन नहीं।’ यहाँ ‘महारथ’ वह महान् योद्धा है जो युद्ध में अपने को, सारथि को और रथ को सुरक्षित रखकर महाशत्रुओं से लड़ सकता है। ‘जीवितेन न अर्थः’—जीवित रहने से क्या लाभ, यदि पति की सेवा और उन्हें प्रसन्न करना सम्भव नहीं? कोई कहे कि धन के लिए जीवन चाहोगी, तो ‘नैवार्थैः’—धन से भी नहीं। फिर कहे कि आभूषण धन से अधिक प्रिय हैं, तो ‘न च भूषणैः’—उनसे भी नहीं। राक्षसियों का प्रतिकूल सान्निध्य एक नरक है और श्रीराम का वियोग दूसरा। इस दुर्दशा में एकमात्र औषध पुनर्मिलन है। राम के बिना धन और अलङ्कार भी दुःख बढ़ा सकते हैं; राम के साथ प्रतिकूल सामग्री तक प्रिय हो जाती है।
+
+इसके बाद नम्माळ्वार की तिरुवाय्मोळि के दस पदों का भाव दिया गया है। वे स्वयं को उस नायिका के समान मानते हैं जिसे उसके नायक भगवान् ने अभी दर्शन और स्नेह नहीं दिया। मूल तमिळ के आरम्भ में प्रभु के बिना देहकान्ति की निरर्थकता पूछी गयी है। [पाठ संदिग्ध: इस दशपद्य के कई तमिळ अक्षर कन्नड लिप्यन्तरण में भ्रष्ट हैं; अक्षरशः मूल न गढ़कर टीकाकार की क्रमिक व्याख्या यहाँ दी जाती है।] पहले पद में ‘मेरी सुन्दर देहकान्ति किस काम की?’ दूसरे में ‘मेरे कोमल मन से क्या प्रयोजन?’ तीसरे में ‘मेरे स्त्रीत्व की पूर्ति का क्या लाभ?’ चौथे में ‘कोमल पल्लवसदृश रूपकान्ति किस काम की?’ पाँचवें में ‘मेरे ज्ञान का क्या प्रयोजन?’ छठे में ‘मेरी लावण्यपूर्ण आभा से क्या लाभ?’ सातवें में ‘कङ्कण और अन्य आभूषण किस काम के?’ आठवें में ‘सुन्दर वस्त्र और कटिभूषण किस काम के?’ नवें में ‘इस शरीर का क्या प्रयोजन?’ और दसवें में ‘मेरे आत्मस्वरूप का भी क्या प्रयोजन?’ यह क्रम बतलाता है कि भगवान् के सान्निध्य एवं सेवा में ही इन सबका अर्थ है। उनके बिना ये परमप्राप्य नहीं बन सकते। सीताजी के शिक्षित भेद को दस पदों में विस्तार मिला है।
+
+श्रीयामुनाचार्य *स्तोत्ररत्न* में इसी तत्त्व को एक श्लोक में संक्षिप्त करते हैं—
+
+> न देहं न प्राणान्न च सुखमशेषाभिलषितं
+> न चात्मानं नान्यत्किमपि तव शेषत्वविभवात् ।
+> बहिर्भूतं नाथ क्षणमपि सहे यातु शतधा
+> विनाशं तत्सत्यं मधुमथन विज्ञापनमिदम् ॥
+
+[पाठ संदिग्ध: कन्नड-लिप्यन्तरण से कुछ विभक्तियाँ सुधारी गयी हैं।] ‘हे नाथ, आपकी शेषता की समृद्धि से पृथक् शरीर, प्राण, सबको अभिलषित सुख, आत्मा अथवा दूसरी कोई भी वस्तु मैं क्षणभर नहीं सह सकता। वह सौ टुकड़ों में नष्ट हो जाए। हे मधुसूदन, मेरी यह सत्य प्रार्थना है।’ पदों का विस्तार यह है—‘तव शेषत्वविभवात् बहिर्भूतम्’ अर्थात् आपके दास होने की पूर्णता तथा उसके फलरूप आपकी इच्छानुकूल सेवा से असम्बद्ध। जब आप सभी के स्वामी हैं, तब मेरे भी स्वामी हैं; मेरे दासत्व का फल आपकी सेवा ही है। सेवा में अनुपयोगी देह देहमात्र होने से वाञ्छनीय नहीं। प्राणरक्षा के लिए देह रखना चाहते हो तो प्राण भी सेवा से पृथक् व्यर्थ हैं। सुख के लिए प्राण रखना चाहो तो सेवा से रहित सुख भी नहीं चाहिए। यहाँ तक कि सेवा से अलग समझा हुआ अपना आत्मस्वरूप भी नहीं चाहिए। पत्नी, पुत्र, घर, उपवन, धन और अन्य वस्तुएँ यदि सेवा में अनुपयोगी हों तो उन्हें स्वतन्त्र साध्य नहीं बनाया जा सकता। ‘शतधा विनाशं यातु’—ऐसी वस्तु सौ भागों में टूट जाए। ‘सत्यं विज्ञापनम् इदम्’—यह केवल वागलंकार नहीं, प्रभु के सम्मुख सत्य निवेदन है।
+
+इसका अर्थ लौकिक वस्तुओं का स्वभावतः परमेश्वरविरोधी होना नहीं है। कर्मप्रतिबन्ध, भगवान् से पृथक् अनुभव और सेवाभाव के अभाव में वे प्रतिकूल अथवा अल्पसुखदायी लगते हैं। भगवान् की अनुग्रहपूर्ण व्यवस्था के भीतर उन्हीं को उनकी विभूति के रूप में अनुभव करने पर वे मुक्त के लिए अनुकूल हो सकते हैं। एक वस्तु का अलग-अलग व्यक्तियों को अलग परिणाम देना यहाँ भी देखा जाता है। मिष्टान्न निरोगी युवक को प्रिय है, किन्तु पेटशूल अथवा पित्तविकारयुक्त रोगी को विषसदृश हो सकता है। धन एक मनुष्य के लिए भगवद्भागवतसेवा से कल्याण का कारण और दूसरे के लिए स्त्रीदुराचार, द्यूत आदि से अनेक दुःखों का कारण बनता है। फल पदार्थ में स्वतन्त्रतः स्थिर नहीं, भोक्ता की दशा और उपयोग पर भी निर्भर है।
+
+इसके लिए बृहदारण्यक के मैत्रेयीप्रकरण का प्रसिद्ध श्रुतिवाक्य उद्धृत होता है—
+
+> न वा अरे पत्युः कामाय पतिः प्रियो भवति, आत्मनस्तु कामाय पतिः प्रियो भवति । …
+> न वा अरे सर्वस्य कामाय सर्वं प्रियं भवति, आत्मनस्तु कामाय सर्वं प्रियं भवति ॥
+
+‘हे प्रिय, पति पति के अपने प्रयोजन के लिए प्रिय नहीं होता; वह आत्मा के प्रयोजन के लिए प्रिय होता है। … सभी वस्तुएँ केवल अपने-अपने प्रयोजन के लिए प्रिय नहीं होतीं; वे आत्मा के प्रयोजन से प्रिय होती हैं।’ टीकाकार ‘आत्मन्’ को सबका अन्तर्यामी परमात्मा मानते हैं, जिसकी इच्छा और सम्बन्ध ही सबकी प्रियता का अंतिम आधार है। पति केवल अपने अथवा पत्नी के स्वाधीन सङ्कल्प से प्रिय नहीं बनता; परमात्मा की नियामक इच्छा से उसमें प्रियता सम्भव होती है। यही अन्य वस्तुओं से लेकर ‘सर्वम्’ तक लागू है। जब सब भगवत्सङ्कल्पाधीन हैं, तब बद्ध को अल्पानुकूल अथवा प्रतिकूल लगने वाली वस्तु भगवत्सायुज्य प्राप्त मुक्त के लिए पूर्णानुकूल हो सकती है—यही प्रस्तुत श्रुति से टीकाकार का अभिप्राय है।
+
+**मन्त्रों में श्रीमन्नारायण ही परमप्राप्य**
+
+किस परिस्थिति में कौन-सी वस्तु अनुकूल होगी, यह भगवान् के सङ्कल्पाधीन है। अतः बद्ध को प्रतिकूल अथवा केवल अल्पानुकूल लगने वाले पदार्थ कर्मबन्धरहित मुक्त को पूर्णानुकूल हो सकते हैं। यह परिवर्तन मुक्त के द्वारा जगत् का स्वतन्त्र नवीन निर्माण नहीं है; अनुकूलत्व भगवान् की इच्छा से सिद्ध होता है। मूल तमिळ वाक्य में ‘जुड़ना’ और ‘जुड़ा हुआ मानना’ अर्थ वाले पाठान्तर का उल्लेख है; दोनों का भाव समान है। लीलाविभूति की वस्तुएँ परमभोग्यवर्ग में इस अर्थ में आती हैं कि मुक्त उनके साथ भगवदनुकूल सम्बन्ध रखता है।
+
+क्या मूल रहस्यमन्त्रों में भी गुणादिसविशेष श्रीमन्नारायण को ही प्राप्य बताया गया है, न कि किसी निर्विशेष भावमात्र को? आचार्य कहते हैं—हाँ। अपनी इच्छासिद्ध अनुकूलता से युक्त **श्रीमन्नारायण ही परमप्राप्य हैं।** तिरुमन्त्र और द्वय के चतुर्थ्यन्त शब्द इसका प्रमाण हैं। मूलमन्त्र में **नारायणाय**—‘नारायण के लिए’—और द्वय में **श्रीमते नारायणाय**—‘श्रीसहित नारायण के लिए’—कहा गया है। चतुर्थी उस परमस्वामी को लक्षित करती है जिसके लिए सभी सेवाएँ सम्पन्न होती हैं। ‘स्वेच्छासिद्ध’ पद आवश्यक है। यदि ये गुण और सुख किसी दूसरे की इच्छासिद्ध हों, तो भगवान् से उच्च किसी अन्य स्वतन्त्र नियामक को मानना पड़ेगा; यह असङ्गत है। उनकी अनुकूल व्यवस्था उन्हीं की स्वतन्त्र इच्छा से है।
+
+‘नारायण’ नाम का ‘नार’ पद नित्य, चेतन और अचेतन आश्रित पदार्थों का समुदाय बताता है। वे सबके आधार हैं, सबको शरीर बनाकर उनके अन्तरात्मा के रूप में नियमन करते हैं। इसीलिए नारायण नाम से सभी प्रकार के आश्रित तत्त्वों का सम्बन्ध बोधित है। चतुर्थी लगने से मुक्त का प्रत्येक प्रकार का कैङ्कर्य उसी श्रीमन्नारायण के लिए सिद्ध होता है। परिपूर्ण ब्रह्मानुभव उस कैङ्कर्य का कारण है। इसलिए नारायणाय आदि चतुर्थ्यन्त पद सीधे समर्पित सेवा बताकर परोक्ष रूप में उस सेवा को उत्पन्न करने वाला परिपूर्णब्रह्मानुभव भी व्यक्त करते हैं।
+
+किन्तु श्रीरामानुज ने *श्रीवैकुण्ठगद्य* में फल के रूप में श्रीमन्नारायण की सेवा ही कही है; *शरणागतिगद्य* में भी प्रीतिप्रेरित कैङ्कर्य बताया है। वहाँ अलग से परिपूर्णब्रह्मानुभव क्यों नहीं कहा? उत्तर है—पूर्णानुभवजनित परमप्रीति और उससे उमड़ने वाला कैङ्कर्य बताने पर उसके कारणभूत अनुभव का भी बोध हो जाता है। उत्तरकृत्यप्रकरण में उद्धृत शरणागतिगद्य की प्रार्थना का स्मरण कराया गया है—
+
+> तथाविधभगवदनुभवजनितानवधिकातिशयप्रीतिकारिताशेषावस्थोचिताशेषशेषतैकरतिरूपनित्यकिङ्करो भवानि॥
+
+[पाठ संदिग्ध: दूषित मुद्रण से समासों का सावधानीपूर्वक पाठस्थापन किया गया है।] ‘वैसे भगवदनुभव से उत्पन्न, सीमा और अतिशयता से रहित परमप्रीति द्वारा सम्पन्न, सभी अवस्थाओं में उपयुक्त समस्त शेषताव्यापारों में ही रति रखने वाला नित्यसेवक मैं होऊँ।’ ‘तथाविध भगवदनुभव’ से यहीं निरूपित सम्पूर्ण भगवदनुभव अभिप्रेत है। उससे अप्रमेय प्रेम उत्पन्न होता है; वह प्रेम भगवान् की प्रत्येक स्थिति और इच्छा के अनुरूप सेवा के लिए प्रेरित करता है। प्रार्थना है—‘आपकी कृपा से आपके परिपूर्ण अनुभव द्वारा मुझमें अपार प्रेम हो, और उसी प्रेम से मैं सदा आपका दास होकर हर उपयुक्त अवस्था में आपकी इच्छानुसार सेवा करता रहूँ।’ कैङ्कर्य प्रेम का उमड़ता प्रवाह है। अतः ‘नारायणाय’ चतुर्थी का फल सेवा है, और सेवा तक पहुँचाने वाला परिपूर्णब्रह्मानुभव भी उसमें अन्तर्भूत है।
+
+**खाना, खेलना और प्रियजनों से मिलना भी सेवा में अन्तर्भूत**
+
+फिर शङ्का होती है कि श्रुति मुक्त के खाना, खेलना, विविध भोग लेना, स्त्रियों, वाहनों और बन्धुजनों के साथ रमण करने का वर्णन करती है। छान्दोग्य में कहा है—
+
+> स तत्र पर्येति जक्षत्क्रीडन्रममाणः स्त्रीभिर्वा यानैर्वा ज्ञातिभिर्वा …
+
+‘वहाँ वह भोजन करता, क्रीड़ा करता और स्त्रियों, वाहनों अथवा स्वजनों के साथ आनन्दपूर्वक विचरता है।’ उसी उपनिषद् में—
+
+> स यदि पितृलोककामो भवति सङ्कल्पादेवास्य पितरः समुत्तिष्ठन्ति …
+
+‘यदि वह अपने पितरों को देखना चाहे तो उसके सङ्कल्पमात्र से वे उपस्थित हो जाते हैं।’ अन्त में जो-जो इच्छित हो, वह संकल्प से उपलब्ध होने का वर्णन है। जब शास्त्र ऐसे सभी भोगों की अनुमति देता है, तब फल को केवल ब्रह्मानुभव से उपजे कैङ्कर्य तक सीमित कैसे कहें? उत्तर है कि ये व्यक्तिगत भोग भी भगवत्कैङ्कर्य के भीतर समाविष्ट हैं, उससे बाहर के स्वतन्त्र साध्य नहीं।
+
+मुक्तदशा में भोजन, क्रीड़ा, अन्य भोग तथा प्रियजनों की प्राप्ति मुक्त की उस इच्छा से होती है जो भगवान् की इच्छा के अनुकूल है। ये पुण्य-पाप से बाध्य होकर प्राप्त कर्मफल नहीं हैं। ‘स्त्रियाँ, वाहन, ज्ञाति’ आदि में उचित दशा में माता, पिता, भार्या, भ्राता, गीत-वाद्य और दूसरे उपभोगोपकरणों का प्राकट्य समाविष्ट है। ‘आदि’ से और भी अनुकूल विषय सूचित हैं, किन्तु कर्मबन्धक विषयतृष्णा नहीं। कर्म तो पूर्णतः निवृत्त हो गया है। श्रुति पुण्य-पाप को अग्नि में जलते रूई अथवा घास के समान भस्म होने का दृष्टान्त देती है। मुक्ति में कर्म का पुनर्जन्म देने वाला सामर्थ्य शेष नहीं; उपनिषद् कहती है कि वह कर्म के अधीन नहीं। तब वहाँ के भोगों को नया कर्मफल मानकर फिर बन्धन का कारण नहीं कहा जा सकता।
+
+मुक्त का सङ्कल्प स्वतन्त्र व्यवहार करता है, फिर भी भगवान् की इच्छानुकूल ही होता है। भगवान् अपने प्रिय भक्त को विविध प्रकार का आनन्द देकर स्वयं प्रसन्न होते हैं। जैसे वे अपनी लीला से प्रसन्न होते हैं, वैसे ही भक्त की निष्कलुष प्रीति और उसके अनुकूल सुखानुभव से भी प्रसन्न होते हैं। सेवक स्वामी का प्रेमपूर्वक अनुसरण करता और उसकी इच्छाओं में आनन्दित होता है; स्वामी उस प्रेमपूर्ण व्यवहार में आनन्दित होता है। इसीलिए ये आनन्द सेवा के प्रतिस्पर्धी नहीं, कैङ्कर्य के अन्तर्गत तथा परिपूर्णब्रह्मानुभव के प्रवाह में स्थित हैं।
+
+इससे ‘परब्रह्मप्राप्ति’ की सिद्धान्तोक्त परिभाषा स्पष्ट होती है। अर्थपञ्चकप्रकरण में ब्रह्मप्राप्ति को एक ज्ञेय विषय बताया गया था और उसके फलस्वरूप का विशद विवेचन प्राप्यप्रकरण के लिए रखा गया था। अब उसका अर्थ है—**भगवान् के अभिमत के अनुरूप कैङ्कर्यपर्यन्त परिपूर्णब्रह्मानुभव।** अनुभव से निरतिशय प्रीति उत्पन्न होती है और प्रीति सेवा का रूप लेती है। यह कैङ्कर्यरहित निष्क्रिय दर्शन नहीं है, और प्रभु से असम्बद्ध स्वतन्त्र इन्द्रियसुखों का संग्रह भी नहीं। अनुभव और उसकी इच्छानुकूल सेवापर्यवसान—दोनों मिलकर परमप्राप्ति का सिद्धान्तार्थ देते हैं।
+
+**ब्रह्मानुभव की नित्यता के प्रमाण**
+
+भगवत्कृपा से पूर्णानुभव एक बार प्राप्त होने पर क्या आगे उसका विनाश सम्भव है? आचार्य प्रमाण देकर बतलाते हैं कि वह नित्य है। एक वचन है—
+
+> प्राप्यते परमं धाम यतो नावर्तते यतिः॥
+
+‘उस परमधाम की प्राप्ति होती है जिससे ब्रह्मनिष्ठ यति वापस नहीं लौटता।’ इसका सम्बन्ध *अहिर्बुध्न्यसंहिता* से बताया गया है [मूल श्लोक का सम्पूर्ण पाठ यहाँ प्रस्तुत नहीं है]। ‘यति’ ब्रह्मनिष्ठ साधक; ‘परमधाम’ सर्वोच्च प्राप्यस्थान; ‘यतो नावर्तते’—जहाँ से प्राकृत संसार में लौटना नहीं।
+
+गीता के पहले उद्धृत श्लोक भी इसी का प्रमाण हैं—
+
+> मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।
+> नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः ॥
+>
+> आ ब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन ।
+> मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते ॥
+
+‘मुझे प्राप्त होकर परमसंसिद्धि को पहुँचे महात्मा इस अनित्य दुःखालय में पुनर्जन्म नहीं लेते। हे अर्जुन, ब्रह्मलोकपर्यन्त सभी लोक पुनरावर्तनवाले हैं; मुझे पाने पर पुनर्जन्म नहीं।’ महात्मा वे हैं जिन्होंने भगवत्स्वरूप को यथार्थ जाना, उन्हीं में पूर्ण श्रद्धा और प्रेम रखा तथा अपने जीवन का आधार उन्हीं को माना। परमसंसिद्धि श्रीपति की प्राप्ति है। ब्रह्माण्डस्थ लोकों का फल क्षीण होता है, इसलिए वहाँ से लौटना होता है; स्वयं श्रीपति को प्राप्त करने वाले के लिए ऐसा नहीं। श्रीरामानुज का अभिप्राय है कि सर्वज्ञ सत्यसङ्कल्प प्रभु अपने परमप्रिय ज्ञानी भक्त को फिर जन्म लेने के लिए बाध्य नहीं करते। इस प्रकार न भक्त लौटना चाहता है, न स्वामी उसे बाध्य करते हैं।
+
+तीसरा प्रमाण जनक, याज्ञवल्क्य और भीष्म के शिक्षाप्रसङ्ग से सम्बद्ध शान्तिपर्व का वचन है—
+
+> यदा स केवलीभूतः षड्विंशमनुपश्यति ।
+> तदा स सर्वसिद्धत्वात्पुनर्जन्म न विन्दति ॥
+
+‘जब प्रकृतिसम्बन्ध से मुक्त होकर वह छब्बीसवें तत्त्व का साक्षात्कार करता है, तब सर्वसिद्धता के कारण पुनर्जन्म नहीं लेता।’ यहाँ चौबीस अचित्तत्त्व, पच्चीसवाँ जीवात्मा और छब्बीसवाँ परमात्मा—इस सांख्यसम्बद्ध गणना का अभिप्राय है। ‘केवलीभूत’ प्रकृतिबन्ध से छुटा; ‘अनुपश्यति’ भगवान् को प्रत्यक्ष अनुभव करता है; ‘सर्वसिद्धत्व’ परिपूर्णब्रह्मानुभव द्वारा उपयुक्त सभी आनन्दों की प्राप्तिसामर्थ्य है। इसलिए ‘पुनर्जन्म न विन्दति’। श्रीरामानुज का अभिप्राय भी है कि जिनका स्वभाव सदा परब्रह्मानुभव और प्रेम केवल उसी प्रियतम में है, वे अनवधिकानन्दस्वरूप ब्रह्म के अनुभव से पृथक् किसी तुच्छ भोग की इच्छा नहीं करते।
+
+चतुर्थ प्रमाण में चन्द्र-सूर्यादि के अधिकारीस्थान से प्रत्यावर्तन की तुलना द्वादशाक्षरमन्त्रनिष्ठ के अनावर्तन से है—
+
+> गत्वा गत्वा निवर्तन्ते चन्द्रसूर्यादयो ग्रहाः ।
+> अद्यापि न निवर्तन्ते द्वादशाक्षरचिन्तकाः ॥
+
+[पाठ संदिग्ध: कन्नड-लिप्यन्तरण से संस्कृतपाठ सुधारा गया है।] ‘चन्द्र, सूर्य आदि ग्रह अपने-अपने पद पर बार-बार पहुँचकर लौटते हैं; किन्तु द्वादशाक्षर का चिन्तन करने वाले आज भी नहीं लौटते।’ चन्द्रसूर्य काल-नियामक होने से मुख्य उदाहरण हैं; उनके द्वारा चतुर्मुख ब्रह्मा तक के अधिकारी समझे जाते हैं जिनके पदों की अवधि है। द्वादशाक्षर वासुदेवमन्त्र है, जिसे परम्परावृत्तान्त में नारद द्वारा प्रह्लाद को उपदिष्ट बताया गया है। उसका उल्लेख अष्टाक्षर नारायणमन्त्र तथा षडक्षर विष्णुमन्त्र आदि का भी उपलक्षण है। ‘अद्यापि’ से यह सूचित है कि सृष्टि के आरम्भ से आज तक ऐसे मुक्त प्रत्यावर्तित नहीं हुए; उद्देश्य सदा के लिए अनावर्तन ही है।
+
+पाँचवाँ प्रमाण *पेरिय तिरुमोळि* के तमिळ पद्य में आता है। उसके बचे हुए अंश हैं—
+
+> வாயினால் நமோ நாரணா என்று …
+> கைகளைக் கூப்பி …
+> போயினால் பின்னை இத்திக்கென்றும் … போகவிட்டாரே …
+
+[पाठ संदिग्ध: कन्नड में लिखे तमिळ पाठ के अनेक शब्द क्षतिग्रस्त हैं; बीच की रिक्तियाँ अस्थापित पाठ हैं।] टीका का अर्थ है—मुख को सफल करने के लिए ‘नमो नारायण’ कहो, अर्थात् भगवन्नाम और मूलमन्त्र का उच्चारण करो। दोनों हाथ मस्तक के समीप जोड़कर प्रणाम करो; यह कायिक सेवा है, नामोच्चारण वाचिक सेवा। इस प्रकार जीवन बिताकर देहत्याग करने पर नित्यविभूति प्राप्त होगी। उसके बाद कोई यह आश्वासन भी दे कि कुछ समय के लिए इस संसार में घूम आओ, हम फिर वैकुण्ठ पहुँचा देंगे, तब भी मुक्त ऐसी वापसी स्वीकार नहीं करेगा। पद्य का उत्तरार्ध इसी पूर्ण अनिच्छा का वर्णन है।
+
+पूर्वार्ध शरीर के क्षय का चित्र खींचता है—घाव उठे, उस पर मक्खियाँ बैठें, पीड़ा बढ़े, भ्रम छा जाए और मृत्युक्षण आ पहुँचे, उससे पहले भगवन्नाम-स्मरण तथा शरणागति करनी चाहिए। इस प्रकार परमपद पाने पर तुच्छ लीलाविभूति में लौटने की इच्छा नहीं होती। यहाँ आशय केवल ध्वनि की किसी यान्त्रिक शक्ति का निरूपण नहीं, बल्कि देहसमर्थता के रहते भगवदाश्रय की ओर प्रवृत्त होने का उपदेश है। ये प्रमाण मिलकर ‘मुक्त फिर नहीं लौटता’ की श्रुतिसिद्ध निष्पत्ति करते हैं।
+
+गीता के ‘दुःखालयम् अशाश्वतम्’ संसार में लौटने की इच्छा परमसुख प्राप्त जीव को नहीं होती। परमकारुणिक भगवान् भी जो भक्त के आने की प्रतीक्षा करते थे, मुक्ति देने के पश्चात् उसे असह्य दुःख में पुनः नहीं भेजते। न मुक्त की ओर से, न प्रभु की ओर से विवश प्रत्यावर्तन का हेतु है। इसी से सङ्ग्रहश्लोक का ‘निवृत्तिकथोज्झितम्’ सिद्ध हुआ।
+
+**प्राकृत लोकों में स्वच्छन्द विहार पुनर्जन्म नहीं**
+
+फिर भी श्रुति में प्रत्यक्षतः एक विपरीत वचन मिलता है—
+
+> स स्वराड्भवति तस्य सर्वेषु लोकेषु कामचारो भवति॥
+
+‘वह स्वराज्यवान् होता है; सभी लोकों में इच्छानुसार उसका विहार होता है।’ तैत्तिरीय में भी इच्छानुसार रूप धारण कर ब्रह्मा-इन्द्रादि लोकों में संचार तथा विविध भोग का वर्णन है। क्या इसका अर्थ मुक्त का लीलाविभूति में भी आना-जाना नहीं है? है; किन्तु स्वेच्छया विचरण और कर्मवश पुनर्जन्म में भेद है। मुक्त भगवदभिमत सेवा के अन्तर्गत किसी प्राकृत प्रदेश में आ सकता है, पर न बन्धक देह लेने को विवश होता है, न उसके दुःखों का भोग करता है। इस प्रश्न का उत्तर देने के लिए पाठ *स्वच्छन्दविहार*—भगवत्कैङ्कर्य के अन्तर्गत स्वतन्त्र भ्रमण—को वास्तविक *पुनरावृत्ति*—कर्मबन्ध से पुनर्जन्म—से पृथक् करता है। पहला सम्भव है; दूसरे का श्रुति ने सदा निषेध किया है।
+
+अगले वाक्य स्पष्ट करता है कि यह विरोध नहीं है। मुक्त स्वच्छन्दविहार से लीलाविभूति में आता भी है तो उसका वह विहार भगवत्कैङ्कर्य के अन्तर्गत है। भगवान् का पूर्णानुभव संकुचित, अवरुद्ध अथवा विस्मृत नहीं होता; सेवा से विच्छेद नहीं होता। ‘भगवत्कैङ्कर्यान्तर्भूत’ से भ्रमण का यही स्वरूप बताया है। ‘स्वच्छन्द’ का अर्थ पूर्वकर्म की विवशता से रहित होना है, भगवान् की इच्छा के विरुद्ध मनमाना व्यवहार नहीं। ‘लीलाविभूति में प्रवेश करे तो भी’—इसमें संसार का स्थान तो है, किन्तु बन्धनदशा नहीं। भेद का कारण यह है कि *अनुभवसङ्कोच*, अर्थात् भगवदनुभव की संकुचित दशा, और दूसरे बन्धक परिणाम उत्पन्न नहीं होते। ‘आदि’ में परिपूर्णानुभव का अप्राकट्य और स्वभावोचित सेवाविच्छेद भी सूचित हैं। उनके अभाव से भ्रमण *पुनरावृत्ति* नहीं है। सभी लोकों में इच्छानुसार विहार और कामरूपता की श्रुतियाँ इसी प्रकार सुसङ्गत होती हैं।
+
+**अन्तिम शरीर की उच्च-नीच मर्यादा नहीं**
+
+अब दूसरा विषय है। कैङ्कर्यपर्यन्त परिपूर्णब्रह्मानुभव की कभी समाप्ति नहीं होती। किस प्रकार के आखिरी प्राकृत शरीर के अनन्तर यह दशा प्राप्त होती है? क्या वह अन्तिम शरीर देवता, मनुष्य अथवा किसी निश्चित सामाजिक वर्ग का होना चाहिए? ऐसा कोई नियम नहीं है। देवदेह, मनुष्यदेह तथा तिर्यग्योनि का शरीर—इनमें किसी से भी अन्तिम बन्धन छूट सकता है। भगवान् की मोक्षप्रदायिनी कृपा किसी एक देहभेद से सीमित नहीं। ‘केवल किस शरीर से मोक्ष?’ इसका अनन्य उत्तर नहीं दिया जा सकता; जो शरीर किसी जीव के लिए मुक्ति से पहले का आखिरी शरीर है, वही उसका अन्तिम शरीर कहलाता है।
+
+धर्मकथाओं में दृष्टान्त आते हैं। गजेन्द्र हाथी, भक्त जाम्बवान् तथा अन्य जीवों ने अमानुष देह रहते हुए परमगति प्राप्त की। विदुर का अन्तिम शरीर टीका की सामाजिक संज्ञा के अनुसार शूद्रदेह था। इससे केवल किसी सामाजिक उच्चस्थिति वाले मानवशरीर को अन्तिम देह मानने का निराकरण होता है। भागवत के एक क्षतिग्रस्त श्लोक में स्त्रियों, शूद्रों, हूणों और शबरों तक के लिए देवयान पार करने की सम्भावना बतायी गयी है यदि वे अद्भुतचरित भगवान् के चरणों के शरणागत महाभागवतों के शील का आश्रय लें—
+
+> [पाठ संदिग्ध] … स्त्रीशूद्रहूणशबराः अपि पापजीवाः ।
+> यद्यद्भुतक्रमपरायणशीलशिक्षाः … किमुत श्रुतधारणा ये ॥
+
+भावार्थ यह है कि संसार में नीची स्थिति में माने गये लोग भी उन महाभागवतों के आश्रय और सत्सङ्ग से भगवत्प्राप्ति कर सकते हैं जो भगवान् के अद्भुत चरणों को ही सर्वस्व मानते हैं। जिन्हें विस्तारपूर्वक श्रुतार्थ धारण करने की शक्ति नहीं, उनके लिए भी यह सम्भव है; फिर श्रुतिधारणसमर्थ मनुष्यों की तो बात ही क्या? यहाँ महाभागवतसम्बन्ध की महिमा है, शरीरनाम के द्वारा मोक्ष की सीमा बाँधना नहीं। एक अन्य प्रमाण है—
+
+> पशुर्मनुष्यः पक्षी वा ये वैष्णवसंश्रयाः ।
+> तेनैव ते प्रयास्यन्ति तद्विष्णोः परमं पदम् ॥
+
+‘पशु, मनुष्य अथवा पक्षी—जो वैष्णव का आश्रय ग्रहण करें, वे उसी से विष्णु का परमपद प्राप्त करते हैं।’ इसलिए ऐसे शरीर भी अन्तिम शरीर हो सकते हैं। तात्पर्य लौकिक देहभेद का निषेध नहीं, किन्तु भगवान् की मोक्षप्रदानशक्ति पर शरीरजाति की परम सीमा न लगाना है।
+
+फिर पूछा गया कि चतुर्मुख ब्रह्मा और अन्य देवताओं को भी दिव्य देह से मुक्ति सम्भव है? हाँ। वेदान्तसूत्र **तदुपर्यपि बादरायणः सम्भवात्** से देवताओं की भी ज्ञानोपासनाधिकारिता सिद्ध है, क्योंकि उनमें अपेक्षित अर्थित्व और सामर्थ्य सम्भव हैं। अतः देवशरीर भी अन्तिम हो सकता है। ध्यानादि विशिष्ट साधनों की पारम्परिक अधिकारचर्चा में योग्य ब्राह्मण, क्षत्रिय, वैश्य और देवता गिने जाते हैं; किन्तु इसका अर्थ यह नहीं कि भगवत्कृपा का एकमात्र माध्यम वही योग हो। पूर्वोक्त तिर्यग्जीवों के सम्बन्ध में भगवदनुग्रह और भागवतसमाश्रय का मार्ग स्पष्ट किया जा चुका है। देवताओं के उदाहरण से निष्कर्ष पूरा होता है—देहविशेष को अनिवार्य अन्तिम देह नहीं ठहराया जा सकता।
+
+ऋषिवचन के प्रमाण में धर्मव्याध और शबरी का उल्लेख भी है—
+
+> [पाठ संदिग्ध: धर्मव्याध और शबरी सम्बन्धी संस्कृत श्लोक इस प्रति में अत्यन्त दूषित है।]
+
+उसकी कन्नड व्याख्या का भाव है कि सामाजिक रूढ़ि में निम्न माने गये शरीर में जन्मे साधक को भी पूर्वजन्म के साधनाभ्यास के फल से मुक्ति प्राप्त हो सकती है, जैसे शबरी को हुई। भक्ति का आरम्भ किसी पूर्वजन्म में हुआ हो, पर कर्मशेष से अन्य जन्म लेना पड़ा हो; शेष साधना अथवा संचित सुकृत से महाभागवतों का सङ्ग उस जीवन में पूर्ण फल दे सकता है। इसलिए देह की स्थिति मुक्ति में विरोधी नहीं। श्रीयामुन ने तो भगवान् के दासों के घरों में कृमियोनि तक माँगकर यह जताया कि भागवतसम्बन्ध देहगत प्रतिष्ठा से अधिक प्रिय है।
+
+**धर्मव्याध तथा शबरी के वृत्तान्त**
+
+धर्मव्याधोपाख्यान आता है। एक ब्राह्मण अपने वृद्ध माता-पिता के रहते तप, कर्मनिष्ठा और धार्मिक शक्ति से सम्पन्न था। एक दिन भिक्षा के लिए निकला और यात्रा से थककर पेड़ के नीचे बैठा। ऊपर से एक पक्षी ने उसके शरीर पर बीट गिरा दी। उसने क्रोध से उस पक्षी को देखा; तपःशक्ति से पक्षी जलकर मर गया। बाद में वह एक घर में भिक्षा माँगने गया। भीतर की महापतिव्रता ने पहले पति की सेवा पूरी की और कुछ विलम्ब से भोजन लायी। ब्राह्मण ने उसी क्रोध से उसे देखा जैसे पक्षी को देखा था। स्त्री बोली—‘मैं वह पक्षी नहीं हूँ जो आपकी क्रोधाग्नि से जल जाऊँ।’ पहले के वृत्तान्त को उसके जानने पर ब्राह्मण आश्चर्यचकित हुआ और ज्ञान का कारण पूछा। उसने बताया कि मिथिला में धर्मव्याध नामक पुरुष है; उससे इसका रहस्य समझ सकते हो।
+
+ब्राह्मण मिथिला पहुँचा तो व्याध ने स्वयं पूछा—‘क्या उस ब्राह्मणगृहिणी ने आपको यहाँ भेजा है?’ इस अप्रत्याशित ज्ञान पर ब्राह्मण फिर चकित हुआ। धर्मव्याध ने कहा कि **मातृदेवो भव, पितृदेवो भव** के अनुसार माता-पिता को लोकदम्पति का स्वरूप मानकर उनकी सेवा से यह बोध प्राप्त हुआ। वह गृहिणी भी अपने पति को परमपूज्य मानकर निष्ठापूर्वक पतिसेवा करती थी; इसलिए उसे भी ऐसी अन्तर्दृष्टि है। ब्राह्मण ने सेवा का महत्त्व पहचानकर घर लौट माता-पिता की सेवा में स्वयं को लगा दिया। दृष्टान्त यह है कि बाह्य व्यवसाय और शरीर की स्थिति से किसी की सम्पूर्ण आध्यात्मिक पात्रता निश्चित नहीं की जा सकती।
+
+शबरी का वृत्तान्त इसके बाद है। वे मतङ्गऋषि के शिष्यों से उपदेश प्राप्त तपस्विनी थीं। अपने आश्रम में श्रीराम के आगमन की प्रतीक्षा करती रहीं, और उनके आने पर सभी उचित सत्कार किये। पम्पातीर के स्वादिष्ट और उत्तम फल अर्पित किये। श्रीराम की अनुमति लेकर देहत्याग किया तथा परमगति प्राप्त की। टीकाकार एक सूक्ष्म पाठसम्बन्धी बात बताते हैं—यहाँ उद्धृत *अरण्यकाण्ड* के प्रसङ्ग में ऐसा नहीं कहा गया कि शबरी ने प्रत्येक फल में दाँत लगाकर अपने जूठे फल श्रीराम को अर्पित किये। पद्मपुराण के एक उद्धरण में फलों की पकावट अथवा मधुरता जाँचकर अर्पित करने का कथन मिलता है, जिसका यहाँ मुद्रित संस्कृतपाठ टूटा हुआ है—
+
+> फलानि च सुपक्वानि मूलानि मधुराणि च ।
+> … माधुर्यं परीक्ष्य … राघवाभ्यां दृढव्रता ॥
+
+[पाठ संदिग्ध: बीच के शब्द निश्चित नहीं।] सम्भव है कि एक प्रकार के फलों को चखकर उसी प्रकार के अच्छे फल चुन लिये हों। पर यहाँ के *अरण्यकाण्ड* प्रमाण से श्रीराम को व्यक्तिगत उच्छिष्ट फल अर्पण की कथा अक्षरशः स्थापित नहीं होती। टीकाकार कहते हैं कि ऐसे विशेष दावे का प्रमाण उन्हें ज्ञात नहीं; बिना प्रमाण ऐसा आरोप शबरी के श्रद्धामय सत्कार के वर्णन को दूषित कर सकता है। उनका जीवन, विदुर की ही भाँति, बताता है कि सामाजिक अथवा शारीरिक स्थिति से आध्यात्मिक महिमा का निषेध अनुचित है।
+
+**क्या पूर्व देह के पद से मुक्तानन्द में भेद होता है?**
+
+अन्तिम शरीर का नियम हटाने के पश्चात् सम्बद्ध मतभेद उठता है। उच्च देह से मुक्ति प्राप्त जीव का सुख निम्न देह से मुक्ति प्राप्त जीव के सुख से अधिक होता है या सभी मुक्त समान ब्रह्मानन्द का अनुभव करते हैं? यहाँ माध्वाचार्यादि द्वैतपरम्परा से सम्बद्ध मत के अनुसार मुक्तों में भिन्न-भिन्न आनन्दपरिमाण हैं, जिन्हें स्थायी स्वभावगत श्रेणी से जोड़ा जाता है, और कुछ जीव कभी मुक्त भी नहीं होते। लेखक इसका निराकरण करते हैं। उनके मत में सब जीव ज्ञानस्वरूप अथवा ज्ञातृत्वसत्त्व के विचार से एक ही प्रकार की आत्मसत्ता हैं। मुक्ति में सबका स्वस्वरूप तथा अष्टगुण निर्बाध प्रकाशित होते हैं। पहले के देहभेद कर्म से उत्पन्न थे; अतः मुक्तानन्द के भेद का स्थायी कारण नहीं हो सकते। बद्धशरीर की अस्थायी सामाजिक श्रेणी को मुक्तात्मा का स्थायी स्वरूप बना देना उपाधि को आत्मस्वरूप मानने की भूल होगी।
+
+**स्वेन रूपेणाभिनिष्पद्यते**—‘अपने स्वरूप में प्रकट होता है’—इस श्रुति से सभी मुक्तों का पूर्ण स्वरूपाविर्भाव सिद्ध है। कुछ में आधा तथा कुछ में पूरा स्वरूप प्रकट होता है—ऐसा नहीं। **परमं साम्यमुपैति**—‘परमसाम्य पाता है’—और **मम साधर्म्यमागताः**—‘मेरे साथ साधर्म्य पाते हैं’—भी इसी को स्पष्ट करते हैं। लेखक के अनुसार स्थायी आनन्दतारतम्य इन श्रुतियों के विरुद्ध पड़ता है। किसी का पुराना कर्म और स्थान बाह्य रूप से अधिक प्रतिष्ठित हो, दूसरे का कम; दोनों का प्रकृतिबन्ध छूटने पर वह भेद पूर्णब्रह्मानुभव का कारण नहीं बचता। महर्षि और धर्मव्याध आदि के कथानक भी संसारगत व्यवसाय से किसी के परम आध्यात्मिक मूल्य का निर्णय नहीं करने की शिक्षा देते हैं।
+
+विभीषण की श्रीरामशरणागति का उदाहरण आता है। सगे सम्बन्धियों तथा सम्पत्ति को छोड़कर पूर्ण भरन्यास करने पर सुग्रीव का सन्देह होते हुए भी श्रीराम ने अपनी शरणागत-रक्षणप्रतिज्ञा प्रकट की। भगवान् की कृपा को समझकर सुग्रीव ने विभीषण के सम्बन्ध में कहा—
+
+> तस्मात्क्षिप्रं सहास्माभिस्तुल्यो भवतु … ।
+> विभीषणो महाप्राज्ञः सखित्वं चाभ्युपैतु नः ॥
+
+[पाठ संदिग्ध: पूर्वार्ध आंशिक रूप से अस्पष्ट है।] ‘महाबुद्धिमान् विभीषण शीघ्र हमारे समान हो और हमारी मित्रता स्वीकार करे।’ यहाँ शरण में ग्रहण किये जाने के बाद प्राप्त तुल्य सम्मान और सुख का दृष्टान्त है। लेखक उसे श्रुति के परमसाम्य तथा सबके लिए समान मोक्षफल के वचन से जोड़ते हैं।
+
+पूर्वपक्षी पूछ सकता है—जिसने पशु अथवा नीच माने गये मानवशरीर से मुक्ति पायी, उसका आनन्द पूर्व में महर्षिरूप प्रसिद्ध आत्मा के आनन्द के बराबर कैसे हो? उत्तर है—
+
+> नैव देवो न मर्त्योऽयं न पशुर्न च पादपः ।
+> शरीराकृतिभेदास्तु भूपैते कर्मयोनयः ॥
+
+[पाठ संदिग्ध: दूसरे चरण के कुछ पद दोषपूर्ण हैं।] ‘यह आत्मा न देवता है, न मनुष्य, न पशु, न वृक्ष। शरीरों के आकारभेद कर्म से उत्पन्न अवस्थाएँ हैं।’ कर्म तथा उससे प्राप्त देह के छूटने पर देव, मनुष्य और पशु के पुराने शरीरभेद मुक्त के सुख को कैसे निर्धारित करेंगे? शरीर बदलने से आत्मा की ज्ञानस्वरूप जाति नहीं बदल जाती। शरीर का वैचित्र्य बद्धावस्था में है; मुक्ति में वह आनन्द की मात्रा निश्चित नहीं करता।
+
+फिर श्रीपराशरप्रणीत विष्णुपुराण के दो पद्यों का अर्थ दिया जाता है—
+
+> तद्भावभावमापन्नस्ततोऽसौ परमात्मना ।
+> भवत्यभेदी भेदश्च तस्याज्ञानकृतो भवेत् ॥
+>
+> विभेदजनकेऽज्ञाने नाशमात्यन्तिकं गते ।
+> आत्मनो ब्रह्मणो भेदमसन्तं कः करिष्यति ॥
+
+[पाठ संदिग्ध: इन्हें प्रामाणिक संस्करण से मिलाये बिना अक्षरशः निश्चित पाठ न मानें।] पहले का आशय—परमात्मा की सदृश अवस्था प्राप्त जीव निर्दिष्ट अर्थ में ‘अभेदी’ हो जाता है; अज्ञान से अनुभव में आने वाला भेद अज्ञानकृत था। दूसरा पूछता है कि विभेदोत्पादक अज्ञान सर्वथा नष्ट हो जाने पर आत्मा और ब्रह्म के बीच असत्य कल्पित भेद कौन उत्पन्न करेगा? टीकाकार यहाँ ‘अभेद’ का अर्थ ज्ञान और आनन्द में साम्य तथा पुराने प्राकृत उपाधिभेद का नाश लेते हैं, **परतन्त्र जीव और उसके अन्तर्यामी स्वामी का नित्य सम्बन्ध मिटना नहीं**। कर्मजन्य संकोच निवृत्त होता है। इस प्रसङ्ग में पद्यों का उपयोग पुराने देहस्थान के कारण मुक्तानन्द में नित्यभेद मानने का खण्डन करने के लिए है।
+
+लेखक स्थायी आनन्दभेद पर दूसरी आपत्ति देते हैं। यदि किसी मुक्त का सुख कम हो, तो क्या वह अधिक सुख पाने वाले को देखकर ‘मुझे उतना नहीं मिला’ ऐसा शोक नहीं करेगा? जहाँ ऐसी न्यूनता और शोक हो, उसे निरतिशयानन्द कैसे कहेंगे? अनन्त परमपुरुषार्थ पर सीमा और उपाधि लग जाएगी। पूर्णदोषरहित प्राप्ति में अन्तर्निहित असन्तोष कैसे स्वीकार किया जा सकता है? लेखक के अनुसार यह परमपुरुषार्थ की परिभाषा से असङ्गत है।
+
+**तैत्तिरीय आनन्दवल्ली का आनन्दमान**
+
+लेखक के अनुसार आनन्दतारतम्य का मुख्य श्रुतिप्रमाण तैत्तिरीय *आनन्दवल्ली* तथा सम्बद्ध बृहदारण्यकवचन माने जाते हैं। तैत्तिरीय पहले ऐसे यौवनसम्पन्न पुरुष की कल्पना करती है जो आरोग्य, बल, विद्या आदि से परिपूर्ण हो और सम्पूर्ण पृथ्वी का सम्राट् हो; उसकी प्रसन्नता को एक मानुषानन्द मानती है। उसके सौ गुने को मनुष्यगन्धर्व का आनन्द; उसके सौ गुने को देवगन्धर्व का आनन्द; फिर देवता, देवाधिकारियों, इन्द्र, बृहस्पति और ब्रह्मा के आनन्द की ऊपर चढ़ती श्रेणी बतायी जाती है। प्रत्येक उच्च स्तर पूर्ववर्ती स्तर का सौ गुना बताया है। क्या इससे मुक्ति में भी आनन्दश्रेणी सिद्ध होगी?
+
+टीकाकार ध्यान दिलाते हैं कि प्रत्येक स्तर के साथ एक आवर्तक वाक्य आता है—
+
+> श्रोत्रियस्य चाकामहतस्य॥
+
+‘और उस श्रुति-वेदविद् का भी, जो कामना से आहत नहीं है।’ इस पंक्ति में निष्काम ज्ञानी को प्रत्येक आनन्दस्तर के साथ रखा गया है। अन्तिम परिपूर्णता में ब्रह्मानन्द और कामनारहित ज्ञानी का आनन्द एक ही वर्णन में उपस्थित हैं। ‘च’—‘और’—का प्रयोग परमात्मा और उनके अपृथक्सिद्ध विशेषण जीव के भेद को बचाये रखता है, जबकि आनन्द की पूर्णता में दोनों का सम्बन्ध दिखाता है। इससे जीव-ब्रह्म का संख्यात्मक तादात्म्य नहीं, किन्तु मुक्तों के लिए पूर्वदेहाधीन नित्य आनन्दश्रेणी भी नहीं निकलती। पंक्ति की बार-बार पुनरावृत्ति बताती है कि कामनारहित ज्ञानी मानुषगन्धर्वादि शरीरगत मापों में बँधा नहीं है। *आनन्दवल्ली* ब्रह्मानन्द की असाधारण महिमा और ज्ञानी के सीमित सुखमानों से छूटने का बोध कराती है। टीकाकार इसे मुक्तात्माओं में स्थायी वैषम्य के स्थान पर परमसाम्य की श्रुति का समर्थन मानते हैं।
+
+**आनन्दवल्ली की आनन्दश्रेणी से मुक्तों में तारतम्य सिद्ध नहीं होता**
+
+द्वैतमतानुयायी मनुष्यगन्धर्व, देवगन्धर्व, इन्द्र, चतुर्मुखब्रह्मा आदि के आनन्द में जो अन्तर बताया गया है, उसके आधार पर मुक्तात्माओं में भी अधिक और न्यून आनन्द की व्यवस्था मानते हैं। परन्तु ऐसा अर्थ उस श्रुतिवचन के अनुकूल नहीं है। प्रत्येक क्रम पर उपनिषद् निष्काम श्रोत्रिय का उल्लेख करती है। उस प्रतिपादित समानता को छोड़कर प्रत्येक मुक्त को अलग-अलग सीमित आनन्द देना उचित नहीं। इससे सर्वेश्वर में वैषम्य तथा नैर्घृण्य का दोष भी कल्पित होगा। समुचित तात्पर्य यही है कि उन सभी आनन्दों का अनुभव निष्काम ज्ञानी को भी प्राप्त है; देहयुक्त जीवों की ऊँच-नीच की अवस्थाएँ मुक्तों के आनन्द में नित्यभेद नहीं बनातीं।
+
+पूर्वपक्षी प्रश्न करता है—यदि केवल ‘मुक्त का आनन्द ब्रह्मानन्द के समान है’ इतना कहने से ही शेष सभी आनन्द सम्मिलित हो जाते हैं, तब उपनिषद् ने प्रत्येक के आनन्द का पृथक् वर्णन क्यों किया? क्या यह पुनरुक्ति निष्प्रयोजन नहीं है? नहीं। श्रुति में शिक्षार्थ पुनरावृत्ति होती है। बृहदारण्यक के अन्तर्यामिब्राह्मण में पृथ्वी के भीतर अन्तर्यामी होने का कथन करने के पश्चात् जल, अग्नि, अन्तरिक्ष, वायु इत्यादि अनेक पदार्थों के भीतर अन्तर्यामी होने का पृथक्-पृथक् प्रतिपादन होता है। एक उदाहरण से सर्वान्तर्यामित्व समझ में आ सकता था, फिर भी शिष्य की स्पष्ट प्रतिपत्ति के लिए बहुत से उदाहरण दिये गये। इसी प्रकार आनन्द की क्रमशः कल्पना भी शिक्षार्थ ही है।
+
+प्रत्येक अवस्था में पूर्ववर्ती आनन्द का सौ गुना बताने से क्या ब्रह्मानन्द पर परिमाण की सीमा नहीं लग जाएगी? ऐसा नहीं। सम्भव मापों को एक-एक करके पार कराते हुए श्रुति अन्त में कहती है—
+
+> यतो वाचो निवर्तन्ते अप्राप्य मनसा सह।
+
+‘जिसको प्राप्त न करके वाणी मन के साथ लौट आती है।’ प्रश्न था कि परमात्मा के आनन्द के एक अंश का भी पूरा परिमाण किया जा सकता है या नहीं। निष्कर्ष है कि वाणी और मन उसको माप नहीं सकते। श्रीवेदान्तदेशिक ने *पादुकासहस्र* में पादुका की महिमा के लिए भी ऐसा ही प्रकार अपनाया है—सारा आकाश काग़ज़ बन जाए, सातों समुद्र स्याही बन जाएँ और सहस्रमुखवाले परमपुरुष स्वयं लिखें, तब भी सम्भवतः उसकी महिमा का वर्णन किया जा सके। इस असाधारण कथन से पादुका की महिमा पर सीमा नहीं लगती। उसी प्रकार आनन्दवल्ली की शतगुणोत्तर श्रेणी से ब्रह्मानन्द का परिच्छेद नहीं होता।
+
+आनन्दतारतम्य के पक्ष में बृहदारण्यक का एक अन्य वचन दिया जाता है। उसमें भी युवा, गुणसम्पन्न, समर्थ, पृथ्वी के ऐश्वर्य का उपभोग करने वाले पुरुष के आनन्द को उत्तम मानुषानन्द मानकर उत्तरोत्तर सौ गुना आनन्द बताया जाता है। क्रम से उच्च देवताओं और चतुर्मुखब्रह्मा का आनन्द बताया जाता है, फिर ब्रह्मानन्द का प्रसङ्ग आता है। साथ ही इच्छा से अनाहत पापरहित श्रोत्रिय का सम्बन्ध भी प्रत्येक स्तर पर बतलाया जाता है—
+
+> श्रोत्रियस्य चावृजिनस्याकामहतस्य।
+
+[पाठ संदिग्ध: कन्नड़लिप्यन्तरण से उपलब्ध पदों का सामान्यीकृत रूप।] इसका आशय एक मुक्त का आनन्द कम और दूसरे का अधिक बताना नहीं, अपितु उत्तरोत्तर वर्णित आनन्द का निष्काम ज्ञानी से सम्बन्ध प्रकट करना है। स्मृति और पुराणों के कुछ अन्य वचन भी इस पक्ष में प्रस्तुत किये जाते हैं। टीकाकार कहते हैं कि उनका पृथक् विवेचन यहाँ प्रकरण का विषय नहीं; वे प्रधान श्रुति के निश्चित अर्थ को उलट नहीं सकते। अतः **निरञ्जनः परमं साम्यमुपैति**—‘निर्मल होकर परमसाम्य प्राप्त करता है’—इसी के अनुसार निर्णय करना चाहिए। मुक्तों का आनन्द परस्पर समान और परब्रह्म के आनन्द के अनुरूप है; फिर भी शेषभूत जीव और शेषी परमात्मा का भेद नष्ट नहीं होता।
+
+गीता के ज्ञानप्राप्ति से मोह-निवृत्ति सम्बन्धी वचन की व्याख्या में यतिराज भी यही तत्त्व स्पष्ट करते हैं—
+
+> नामरूपविनिर्मुक्तस्यात्मनस्तु नः परस्वरूपसाम्यमुपगम्यते। अतः प्रकृतिविनिर्मुक्तं सर्वमात्मवस्तु परस्परं समं, सर्वेश्वरेण च समम्।
+
+[पाठ संदिग्ध: उद्धृत गद्य के आरम्भिक पद बिगड़े प्रतिलेख के आधार पर सम्भावित रूप में रखे गये हैं।] आशय यह है कि प्रकृतिसम्बन्ध से उत्पन्न नाम और रूप के भेद छूट जाने पर आत्मा को यथोक्त अर्थ में परमात्मा का साम्य प्राप्त होता है। प्रकृति से मुक्त सभी आत्माओं में ज्ञातृत्वस्वरूप की एकरूपता है और परमात्मा के साथ वह साम्य है जिसका उपदेश **निरञ्जनः परमं साम्यमुपैति** में है। इसका अर्थ परतन्त्र जीव और उसके स्वामी का संख्यात्मक एकत्व नहीं।
+
+**मुक्ति से पहले के आचार और मुक्ति के बाद का आनन्द**
+
+कुछ आप्त पुरुषों का कथन उद्धृत किया जाता है कि सदाचार में कमी होने पर मोक्षार्थी का आनन्द घटता है—
+
+> मुमुक्षूणां सदाचारवैकल्यं यावदायुषम्।
+> भवेन्न यदि तदानन्दे न्यूनतां जनयेत् …॥
+
+और—
+
+> आनन्दे तारतम्यं स्यादाचारे तारतम्यतः।
+
+[पाठ संदिग्ध: प्रथम श्लोक का सम्पूर्ण शुद्ध पाठ सुरक्षित नहीं; उसके पहचान में आने वाले पद ही रखे गये हैं। दूसरे का भाव ‘आचार के तारतम्य से आनन्द का तारतम्य होता है’ है।] आप्तवचन होने पर भी इसका विषय **मुक्ति के पहले होने वाला भगवदनुभव** है, मुक्तावस्था का नित्य आनन्दभेद नहीं। इसे मुक्तों के आनन्द में स्थायी न्यूनाधिक्य बताने वाला मानेंगे, तो श्रुति, स्मृति और सूत्र के प्रतिकूल होने के कारण उसका प्रामाण्य न बचेगा। उचित अर्थ यह है कि बद्धदशा में आचार का वैकल्य भगवत्प्रसाद में बाधा पहुँचाकर वर्तमान सुख और भगवदनुभव को संकुचित कर सकता है।
+
+उदाहरणार्थ, उद्धृत शास्त्रवचन नित्य सन्ध्यावन्दनादि का त्याग करने वाले को अशुद्ध और कुछ अन्य कर्मों में अनधिकारी कहता है। वे कर्म कर भी लिये जाएँ, तो उनका अपेक्षित फल नहीं मिलता। एक अन्य वचन कहता है कि अपने वर्णाश्रम के नियुक्त आचार का पालन भगवान् को विशेष प्रिय है; मर्यादा के विपरीत कर्म से उसी प्रकार की प्रसन्नता नहीं होती। अतः आचारन्यूनता से इहलोक के आनन्द में कमी सम्भव है। किन्तु कर्मबन्ध छूटने के पश्चात् उस कमी को मुक्तात्मा का शाश्वत गुण कहना इस प्रमाण का विषय बदल देना होगा।
+
+यह भी कहना उचित नहीं कि भक्तियोग से सिद्ध उपासक को केवल ब्रह्मानुभव मिलेगा और भरन्यास करने वाले को केवल कैङ्कर्य का आनन्द मिलेगा, इसलिए मुक्तानन्द के प्रकार और परिमाण भिन्न-भिन्न हैं। श्रुति सब मुक्तों के कर्मों के विनाश का उपदेश करती है। अतः ऐसे आनन्दतारतम्य का कारण नहीं बचता। एक प्रमाण में सायुज्यप्राप्त भक्तों को भगवान् के नित्य किंकर और उपद्रवरहित कहा गया है—
+
+> सायुज्यं प्रतिपन्ना ये … भक्तास्तपस्विनो हि नः।
+> किंकरा मम ते नित्यं भवन्ति निरुपद्रवाः॥
+
+[पाठ संदिग्ध: पूर्वार्ध दूषित है।] ब्रह्मानुभव और कैङ्कर्य दोनों ही मुक्तों को प्राप्त होते हैं। इनमें एक फल किसी एक साधन के साधकों के लिए और दूसरा फल किसी दूसरे वर्ग के लिए आरक्षित नहीं है।
+
+**पहले अथवा बाद में मुक्ति मिलने से फलभेद नहीं**
+
+फिर आपत्ति होती है कि कोई आत्मा बहुत पहले मुक्त हुई, किसी को अब मुक्ति मिलती है और कोई बहुत काल बीतने पर मुक्त होगी। क्या बहुत पहले मुक्त हुई आत्मा अधिक आनन्द की अधिकारी नहीं होगी? नहीं। जिस काल में प्रतिबन्ध का अन्त हुआ, उसमें अन्तर हो सकता है; प्रतिबन्ध हटने पर प्राप्त होने वाले पुरुषार्थ के स्वरूप में अन्तर नहीं होता। मूल तमिल का आशय है—[सम्भावित लिप्यन्तरण] **பிற்பட முக்தரான நாள்களாலே போக்கியிற் பேதமில்லை**—‘मुक्ति पहले या बाद में होने के कारण भोग में भेद नहीं है।’ एक अन्य पाठ में ‘भोग्य पदार्थ में भेद नहीं’ ऐसा अर्थ निकलता है। कर्मानुसार बन्धनिवृत्ति का समय भिन्न हो सकता है, किन्तु मुक्तिस्वरूप को इससे छोटी-बड़ी मात्रा में नहीं बाँटा जा सकता।
+
+**सालोक्य, सारूप्य, सामीप्य और सायुज्य**
+
+पुनः पूर्वपक्ष उठता है—शास्त्र में भगवद्-लोक में रहना (*सालोक्य*), भगवान् के समान रूप प्राप्त करना (*सारूप्य*), उनके समीप रहना (*सामीप्य*) और उनके साथ संयुक्त अनुभव (*सायुज्य*)—ये चार फल बताये जाते हैं। यदि सब मुक्तों का आनन्द समान है, तो ये भिन्न-भिन्न फल किसलिए? समाधान के लिए पहले अपरम अवस्थाओं और वास्तविक परममोक्ष का भेद बताया जाता है। विष्णुलोक आदि कुछ लोकों में, तथा ब्रह्मलोकादि में, वहाँ के अधिष्ठाता के लोक में निवास, उसके समान रूप, अथवा उसका सान्निध्य प्राप्त हो सकता है। ये अवस्थाएँ साधारण संसार से आगे और मोक्ष के अपेक्षया निकट होने के कारण *मुक्ति* शब्द से औपचारिक रूप में कही जा सकती हैं। परन्तु वे परमपद की पूर्ण, अनावृत्तिप्रद प्राप्ति स्वयं नहीं हैं। यहाँ तमिल का आशय है—[सम्भावित लिप्यन्तरण] **ஸ்ரீ விஷ்ணுலோகாதிகளிலே சாலோக்ய சாரூப்யாதி மாத்திரம் பெற்றார்க்கு முக்த வ்யபதேசம் அதூரவிப்ரக்ருஷ்டத்தாலேயாம்**—विष्णुलोकादि में केवल सालोक्य-सारूप्यादि पाने वालों को मोक्ष से बहुत दूर न होने के कारण ही ‘मुक्त’ की संज्ञा दी जाती है।
+
+इस प्रसङ्ग में ‘विष्णु’ कहे गये लोकाधिपति को टीकाकार नारायण की एक अभिव्यक्ति के सम्बन्ध में समझाते हैं; ‘आदि’ शब्द से सत्यलोक, कैलास आदि भी लिये जाते हैं। उन लोकों की प्राप्ति के बाद के सम्बन्ध में यहाँ केवल स्वर्गादि के क्षयशील पुण्यफल जैसा विधान नहीं किया गया है। **क्षीणे पुण्ये मर्त्यलोकं विशन्ति**—‘पुण्य क्षीण होने पर मर्त्यलोक में आते हैं’—यह स्वर्ग आदि के लिए कहा गया है। यहाँ विचारित उच्च स्थितियों से परमपद की ओर गमन सम्भव बताया जाता है। फिर भी उस लोक में बस जाना, लोकाधिपति के समान रूप पा लेना या उसके निकट रहना ही परिपूर्ण मोक्ष नहीं है। यदि सालोक्य, सारूप्य, सामीप्य को परमपद के भीतर अलग-अलग छोटे और बड़े मोक्ष मान लिया जाए, तो मुक्तानन्द के निषिद्ध तारतम्य को फिर स्थापित करना पड़ेगा। इसी कारण ‘विष्णुलोक आदि में’ यह विशेषण महत्त्वपूर्ण है। यथार्थ सायुज्य मिलने पर शेष अवस्थाएँ उसमें समाविष्ट हो जाती हैं; किसी एक मध्यवर्ती स्थिति की मात्र प्राप्ति को उसी परमप्राप्ति के तुल्य नहीं समझना चाहिए।
+
+टीकाकार *अविप्रकर्ष* अर्थात् निकटता का अर्थ *विप्रकर्ष* अर्थात् दूरी के भेद से स्पष्ट करते हैं। देश-विप्रकर्ष, स्वभाव-विप्रकर्ष और काल-विप्रकर्ष—ये तीन प्रकार कहे जाते हैं। जल में सूर्य का प्रतिबिम्ब पड़ता है, किन्तु जल के मैल और चञ्चलता से वास्तविक सूर्य प्रभावित नहीं होता; इससे स्थान-सम्बन्ध का अन्तर समझाया जाता है। घट में अवस्थित आकाश घट के बढ़ने-घटने के धर्म से परिवर्तित नहीं होता; यह स्वभाव-विप्रकर्ष का दृष्टान्त है। नित्यविभूति का ज्ञान काल की घट-बढ़ से स्पृष्ट नहीं होता; यह काल-विप्रकर्ष का उदाहरण है। मोक्ष के निकट कही जाने वाली अवस्थाओं का निकटत्व भी ऐसा विवेचनीय सम्बन्ध है; वह मध्यवर्ती प्राप्ति और परममोक्ष का भेद नहीं मिटाता।
+
+एक उद्धृत श्लोक विभिन्न शब्दों को बताकर अन्तिम सायुज्य को स्पष्टतः मोक्ष कहता है—
+
+> लोकेषु विष्णोर्निवसन्ति केचित् …
+> … वपुश्च केचिदन्ये।
+> अस्यैव रूपं सदृशं भजन्ते
+> सायुज्यमन्ये स तु मोक्ष उक्तः॥
+
+[पाठ संदिग्ध: प्रथम अर्ध का पाठ बिगड़ा है; पूर्ण श्लोक की प्रमाणित पाठरचना का दावा नहीं।] कोई विष्णु के लोकों में रहते हैं, कोई उनके निकट जाते हैं, कोई उनके समान रूप पाते हैं और कोई सायुज्य पाते हैं। **वह सायुज्य ही मोक्ष कहा गया है।** यहाँ सायुज्य का अर्थ संयुक्त आनन्दानुभव है, और परमपद में वह उभयविभूतिविशिष्ट, अनन्तकल्याणगुणमय परब्रह्म का परिपूर्ण अनुभव है। किसी अन्य लोक में केवल निवास से ऐसी प्राप्ति नहीं होती। **स तु मोक्ष उक्तः** में *तु* इसी विशिष्टता को बतलाता है—वही मोक्ष है, पूर्व के सभी पद अलग-अलग वास्तविक मोक्ष नहीं।
+
+अगले वाक्य के ‘इदु’ अथवा ‘यह’ शब्द के सम्बन्ध में दो व्याख्याएँ बतायी गयी हैं। *सारदीपिका* इसका सम्बन्ध ‘लोकेषु विष्णोः’ से आरम्भ होने वाले पूरे श्लोक से जोड़ती है, और *सारास्वादिनी* विशेषतः ‘स तु मोक्ष उक्तः’ वचन से। मोक्ष ही यहाँ का प्रकरण होने से टीकाकार को दूसरा अर्थ अधिक उपयुक्त जान पड़ता है। अगले तमिलवाक्य का आशय है—[सम्भावित लिप्यन्तरण] **இது பரமபதத்திலே சென்றால் வரும் சாயுஜ்யமே மோக்ஷம் என்றது**—‘यहाँ परमपद में जाकर मिलने वाले सायुज्य को ही मोक्ष कहा गया है।’ इस पद का प्रयोग उससे पहले की किसी अवस्था के लिए हो तो वह लाक्षणिक अथवा औपचारिक है। **निरञ्जनः परमं साम्यमुपैति** और **मम साधर्म्यमागताः** जैसी प्रमाणवाणियाँ इसी वास्तविक मुक्ति के विषय में हैं।
+
+परमपदप्राप्त सायुज्य में सालोक्य, सारूप्य और सामीप्य उसी प्रकार अन्तर्भूत हैं जैसे एक सहस्र संख्या में सौ, दो सौ, तीन सौ और उनसे छोटी संख्याएँ समाहित हैं। सायुज्य पाने वाला भगवान् के अपने लोक में निवास करता है, उसके लिए उपयुक्त दिव्यमङ्गलविग्रह—चार भुजाओं तथा शङ्ख-चक्रादि से युक्त रूप का यहाँ वर्णन है—प्राप्त करता है और उनके सान्निध्य में रहता है। इसके बाद अलग-अलग माप के अतिरिक्त मोक्ष देने की आवश्यकता नहीं है। इसलिए तमिल का निष्कर्ष है कि वहाँ पहुँचने वाले किसी भी मुक्त के लिए वैषम्य नहीं। एक दूसरा आशय भी ग्रहण किया जा सकता है—सर्वेश्वर किसी मुक्त को अधिक और किसी को कम आनन्द देकर पक्षपात नहीं करते।
+
+आपत्ति हो सकती है कि *जितन्तेस्तोत्र* में सालोक्य-सारूप्यादि को मोक्ष के रूप कहकर उन्हें न चाहने और सायुज्य को चाहने की बात स्पष्ट है—
+
+> मोक्षं सालोक्यसारूप्यं न प्रार्थये कदाचन।
+> इच्छामि त्वन्महाबाहो सायुज्यं तव सुव्रत॥
+
+[पाठ संदिग्ध: मुद्रित पदों में दोष हैं; उपलब्ध अंश के आधार पर पाठ रखा गया है।] ‘हे महाबाहो, हे सुव्रत! केवल एक ही लोक में रहना अथवा समान रूप पाना—ऐसा मोक्ष मैं कभी नहीं माँगता; मैं तुम्हारा सायुज्य चाहता हूँ।’ *सुव्रत* वह प्रभु हैं जिनकी प्रतिज्ञा है कि एक बार शरण में आने वाले को अभय देंगे। *महाबाहु* उनकी ऐसी समर्थ भुजाओं की ओर भी संकेत करता है जो संसारसागर में डूबे को ऊपर उठा लेती हैं। स्तोत्र उन अपरिपूर्ण अवस्थाओं को अस्वीकार करता है जिन्हें उपचार से मोक्ष कह दिया जाता है; सच्चे सायुज्य में पहले से विद्यमान लोक, रूप और सान्निध्य को नहीं। टीकाकार के अनुसार यह अर्थ उस अनुमान से अधिक संगत है कि परमपद में भी छोटी-बड़ी, परस्पर पृथक् मुक्ति के स्तर हैं।
+
+**सायुज्य का वास्तविक अर्थ—संयुक्त अनुभव, आत्मलय नहीं**
+
+अब *सायुज्य* शब्द का निष्कर्षार्थ स्पष्ट किया जाता है। मुक्तानन्द में चिरस्थायी न्यूनाधिक्य को नकारने से यह भ्रम न हो कि मुक्ति में जीव का अपना स्वरूप मिटकर निर्विशेष परब्रह्म में संख्यात्मक एकता हो जाती है। तमिल में पूछा गया है—‘सायुज्य क्या है?’ और सामान्य व्यवहार के *सयुक्त* शब्द से उत्तर दिया गया है। जब एक ही भोग्य वस्तु के साथ दो भोक्ताओं का सम्बन्ध हो, तो वे दोनों उस भोग के सयुक्त कहे जाते हैं। इसी संयुक्तानुभव के आधार पर सायुज्य शब्द की व्याख्या है।
+
+यहाँ उभयविभूति, सम्पूर्ण विशिष्ट रूप तथा अनन्तकल्याणगुणों से युक्त परब्रह्म ही परम अनुभव का विषय है। उसके अनुभव में भगवान् और मुक्तात्मा, दोनों का सम्बन्ध वर्णित होता है। मुक्ति में जीव का आनन्द यथोक्त अर्थ में परमात्मा के आनन्द के समान है; उसके इस सम्बन्ध को सायुज्य कहते हैं। इससे यह नहीं निकलता कि दोनों एक अभिन्न ज्ञाता बन जाएँ अथवा शेषभूत जीव का परतन्त्रत्व मिट जाए। संयुक्त अनुभव में अनुभव करने वाले सम्बद्ध पक्षों का अस्तित्व बना रहता है। इसीलिए टीकाकार शाङ्करमत से सम्बद्ध उस अर्थ का खण्डन करते हैं जिसमें जीव का पृथक् स्वभाव मोक्ष में निरस्त मान लिया जाता है।
+
+भगवान् को *निर्गुण* कहने से भी यह अर्थ नहीं होता कि उनके भीतर कोई विशेषण या स्वरूपधर्म ही नहीं है। इस मत में *सगुण* का अर्थ समस्त कल्याणगुणों से सम्पन्न, और *निर्गुण* का अर्थ प्राकृत हेयगुणों से सर्वथा रहित है। ये कथन परस्पर विरोधी नहीं। जीवात्मा का स्वभाव भी देह से सम्बद्ध पदार्थगुणों के कारण वस्तुतः दूषित नहीं होता। इस सम्बन्ध में भागवत का वचन उद्धृत है—
+
+> प्रकृतिस्थोऽपि पुरुषो नाज्यते प्राकृतैर्गुणैः।
+> अविकारादकर्तृत्वान्निर्गुणत्वाज्जलार्कवत्॥
+
+[सम्भावित संशोधन: कन्नड़लिप्यन्तरण में कुछ अक्षर बिगड़े हैं।] ‘प्रकृति में अवस्थित होने पर भी पुरुष प्राकृत गुणों से मलिन नहीं होता; क्योंकि उसका स्वभाव निर्विकार है, वह स्वतंत्र प्राकृत कर्तृत्व से रहित है और उन गुणों से असङ्ग है—जल में प्रतिबिम्बित सूर्य के समान।’ तालाब का जल मैला हो, तो भी वास्तविक सूर्य अथवा उसकी किरणें उस मैल से दूषित नहीं होतीं। उसी प्रकार आत्मा ज्ञानस्वरूप तथा ज्ञानगुणक होते हुए देह के प्राकृत विकार से अपना शुद्ध स्वभाव नहीं खोती। जीव के सम्बन्ध में भी हेयगुणों से असङ्गता मान लेने पर परमात्मा के विषय में तो यह बात और अधिक स्पष्ट है।
+
+निर्गुण का अर्थ सर्वविशेषणशून्य करने पर ब्रह्म के स्वरूप का प्रतिपादन करने वाले श्रुतिवाक्यों का विषय ही न बचेगा। श्रुति ब्रह्म को ज्ञेय बताकर उसके परिचायक धर्म भी कहती है। हर प्रकार का गुण और सम्बन्ध मिटा देने पर वह ज्ञेय वस्तु आकाशकुसुम अथवा शशशृङ्ग जैसी असम्भव कल्पना बन जाएगी। इसलिए निर्गुण का अर्थ हेय प्राकृत धर्मों का निषेध है, न कि प्रत्येक गुण का अभाव। इसीलिए मूल तमिल में ‘सप्रकार ब्रह्म’ कहा गया है। वह श्रीविशिष्ट है; नित्य और लीलाविभूति का स्वामी है; अनन्तकल्याणगुणों से सम्पन्न है; दोषसम्बन्ध से सर्वथा रहित है; विविध शुभ विग्रहों से प्रकट होता है; सर्वैश्वर्यसम्पन्न और अवाप्तसमस्तकाम है। ऐसे ब्रह्म का पूर्ण अनुभव मुक्तात्मा को होता है। परमात्मा और मुक्त दोनों के समान आनन्दानुभव में सम्बन्ध होने के अर्थ में वे *सयुक्त* कहे जाते हैं। यहाँ यही सायुज्य का विवक्षित अर्थ है।
+
+**श्रुति में सायुज्य और सार्ष्टि दोनों का पृथक् उल्लेख क्यों?**
+
+एक और शङ्का है। किसी श्रुतिवाक्य में देवताओं के साथ सायुज्य, सार्ष्टि तथा समानलोकता का फल एक साथ बताया गया है—
+
+> एतया … देवतानां सायुज्यं सार्ष्टितां समानलोकतामाप्नोति।
+
+[पाठ संदिग्ध: उद्धरण के आरम्भिक पद अस्पष्ट हैं।] यदि सायुज्य शब्द से ही समान परिमाण का आनन्द सिद्ध हो जाता है, तो सार्ष्टि का पृथक् उल्लेख क्यों? पुनरुक्ति बचाने के लिए क्या सायुज्य को स्वरूपैक्य और सार्ष्टि को भोगसाम्य नहीं समझना चाहिए? इसके उत्तर में कारिका है—
+
+> सायुज्यमुभयोस्तत्र भोग्यस्याविशिष्टता।
+> सार्ष्टिता तत्र तत्तारतम्यविहीनता॥
+
+[सम्भावित पाठ-संशोधन: उत्तरार्ध के कुछ अक्षर बिगड़े हैं; कन्नड़ व्याख्या से उसका आशय भोग में तारतम्याभाव निश्चित होता है।] यहाँ दो शब्दों का अलग प्रयोजन है। *सायुज्य* में भगवान् और मुक्तात्मा दोनों के **भोग्य पदार्थ में अविशेष** कहा जाता है—उभयविभूतिविशिष्ट पूर्णब्रह्म ही दोनों के अनुभव का विषय है। *सार्ष्टि* में **अनुभव के आनन्द में तारतम्य का अभाव** कहा जाता है। संसार में एक पदार्थ का उपभोग दो मनुष्यों को उपलब्ध हो सकता है, फिर भी एक में अनुकूलता का अनुभव अधिक और दूसरे में कम होने से दोनों का सुख अलग हो सकता है। परमपद में ऐसी विषमता नहीं। वहाँ भोग्य एक ही है और उस विषय का अनुभव भी असमान नहीं। इसलिए दोनों शब्दों में पुनरुक्ति नहीं, और सायुज्य में जीव-परमात्मा के स्वरूप का संख्यात्मक एकत्व कल्पित करना अनावश्यक है।
+
+**आनन्दसाम्य से मुक्तात्मा को जगत्कारणत्व नहीं मिलता**
+
+किन्तु शास्त्र मुक्त को जगत्सृष्टि, स्थिति और प्रलय का अधिकारी नहीं मानते। यदि जगद्व्यापार भगवान् के ही हैं, तो उनके और मुक्त के आनन्द में साम्य कैसे? एक सरल दृष्टान्त दिया गया है। पिता खेत, भूमि और सम्पत्ति प्राप्त करता है; खेतों की देखभाल कर अन्न और धन उपार्जित करता है; गृहस्थी की व्यवस्था सँभालता है। पुत्रों ने खेती अथवा व्यवसाय में वह श्रम नहीं किया, फिर भी घर के अन्न, सम्पत्ति और सुख का उपभोग करते हैं। पत्नी, भ्राता तथा अन्य बान्धव भी उस फल के भागी हो सकते हैं। काम करने वाला और उसके फल को भोगने वाला हर बार एक ही व्यक्ति हो, ऐसा नियम नहीं। इसी प्रकार सर्वेश्वर जगत् की सृष्टि, रक्षा और लय के कर्ता हैं; उनके कार्यों को देखते हुए मुक्तात्मा उनके माधुर्य और ऐश्वर्य से उत्पन्न आनन्द का उपभोग करता है, पर उन कार्यों का स्वतंत्र कर्ता नहीं होता। मूल तमिल का आशय है—[सम्भावित लिप्यन्तरण] **ஜகத்வியாபாரத்தால் வரும் ரசம் வியாபரிக்கிற ஈச்வரனுக்கும் பார்த்திருக்கிற முக்தனுக்கும் துல்யம்**—जगत्कर्म से उत्पन्न आनन्द उस व्यापार के कर्ता ईश्वर तथा उसे देख रहे मुक्त के लिए समान है।
+
+‘व्यापार करने वाले ईश्वर’ ऐसा विशेषण प्रयोजनपूर्वक है। श्रुति कहती है—**तत्सृष्ट्वा तदेवानुप्राविशत्**—‘उसको रचकर उसी में प्रवेश किया।’ जगत्कारण का प्रतिपादन करने वाले श्रुतिप्रकरणों में परब्रह्म का उल्लेख आता है; मुक्तात्मा को जगत्सृष्टि का सहकर्ता नहीं कहा जाता। *ईश्वर* वही है जो तीनों लोकों को व्यापकर धारण और नियन्त्रित करता है। गीता कहती है—
+
+> यो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वरः।
+
+‘जो तीनों लोकों में प्रवेश करके उनका धारण करता है, वह अव्यय ईश्वर है।’ श्रीयामुनाचार्य के *गीतार्थसङ्ग्रह* की व्याख्या के अनुसार उभयविभूति में व्यापक होकर उसका भरण, नियमन और स्वामित्व करना ईश्वरत्व का लक्षण है। अचेतन प्रकृति, प्रकृतिबद्ध जीव तथा प्रकृतिसम्बन्ध से मुक्त जीव—इनमें किसी को भी समस्त जगत् पर यह भरणनियामक अधिकार नहीं है। मुक्त स्वयं भगवान् का शेष और उनकी सम्पत्ति है; जगत् का स्वतंत्र स्वामी नहीं। अतः वह नूतन सृष्टि का कारण नहीं बनता। किन्तु बन्ध से मुक्त होने के कारण वह सर्वेश्वर की जगत्सृष्टि, स्थिति और प्रलय की लीला को देखकर आनन्द का अनुभव करता है।
+
+कोई कह सकता है कि एक साथ भोजन करने वाले अथवा एक भोग्य पदार्थ पाने वाले लोगों के सुख में भी अन्तर देखा जाता है। यह देहबद्ध जीवों का विषय है। कर्म के कारण उनका आत्मस्वरूप और ज्ञान संकुचित है तथा भौतिक परिस्थितियाँ उनकी प्रसन्नता में भेद उत्पन्न करती हैं। मुक्ति में आत्मा का स्वरूप अष्टगुणों के साथ निर्बाध प्रकट होता है। नित्यविभूति में प्रत्येक वस्तु अनुकूल और आनन्ददायी होती है। वहाँ सब मुक्तों की पूर्ण ज्ञानावस्था और अनुकूलानुभव में समानता है। आनन्द का लक्षण अनुकूल वस्तु के दर्शन या अनुभव से उत्पन्न विशेष प्रीति है। अतः सबके आनन्द में साम्य है; पर जगद्व्यापार में साम्य नहीं।
+
+इसी निर्णय के लिए *शारीरकमीमांसा* का सूत्र उद्धृत किया जाता है—
+
+> जगद्व्यापारवर्जं प्रकरणादसन्निहितत्वाच्च।
+
+‘जगत्सृष्ट्यादि व्यापार को छोड़कर—क्योंकि प्रकरण का विषय परब्रह्म है और इन सृष्टिवाक्यों में मुक्त का सान्निध्य नहीं।’ ‘जिससे ये समस्त भूत उत्पन्न होते हैं’ आदि वचनों के प्रसङ्ग में अन्ततः **तद्ब्रह्म** कहा गया है। इसलिए प्रकरण के बल से जगत्कारणत्व परब्रह्म का ही सिद्ध है। उन वाक्यों में मुक्तात्मा को कर्ता नहीं बताया गया है। आगे छान्दोग्य के मुक्त की सर्वलोकगत स्वच्छन्दगति के वचन पर विचार होता है। उसका अर्थ है कि परमपुरुष के अनुग्रह से मुक्त ब्रह्मलोकादि में उपलब्ध भोगों का भी अनुभव कर सकता है; वह उन लोकों की सृष्टि अथवा शासन का स्वतंत्र अधिकारी नहीं बन जाता। अगले सूत्रों में मुक्त का भोग जन्म, विकार और प्राकृत बन्ध से रहित पूर्णब्रह्मानुभव बताया गया है। इस प्रकार भगवान् का जगद्व्यापार तथा मुक्त का निर्बाध आनन्द—दोनों अलग-अलग विषय बने रहते हैं।
+
+सूत्रकार का निर्णय है—
+
+> भोगमात्रसाम्यलिङ्गाच्च।
+
+‘और भोगमात्र में साम्य बताने वाले लिङ्ग के कारण।’ वह लिङ्ग श्रुति का यह वचन है—
+
+> सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता।
+
+‘वह सर्वज्ञ ब्रह्म के साथ समस्त अभिलषित भोगों का अनुभव करता है।’ **सह ब्रह्मणा** संयुक्त पूर्णानुभव को स्पष्ट करता है; इससे मुक्त को भगवान् के एकान्तिक जगत्कारणत्व का भागी नहीं बनाया जाता। सायुज्य-सार्ष्टि की कारिका, पिता-पुत्र के दृष्टान्त तथा ब्रह्मसूत्र—इन सबका एक ही सिद्धान्त है: आनन्द में परमसाम्य, पर स्वतन्त्र शासन और जगत्कारणत्व में नहीं।
+
+सायुज्य के अर्थ में श्रीशाकटायन का वचन भी प्रमाण के रूप में आता है—
+
+> सामरस्यं हि सायुज्यं वदन्ति ब्रह्मवादिनः।
+
+‘ब्रह्मविषयक तत्त्वज्ञ सायुज्य को समरसता अर्थात् अनुभव में समानता कहते हैं।’ *सामरस्य* एकरस आनन्दानुभव की ओर संकेत करता है; दो व्यक्तियों के स्वरूप का संहार करके संख्यात्मक एकत्व बना देना इसका अर्थ नहीं। ‘परमसाम्य’ शब्द में भी जिसकी समानता प्राप्त हुई और जिसके साथ समानता प्राप्त हुई, दोनों का भेद पूर्वसिद्ध है। यदि दोनों संख्यात्मक रूप से एक ही हो जाएँ, तो साम्य की बात ही निरर्थक हो जाएगी। सूत्रकार ने साम्य का विषय और उसकी सीमा स्पष्ट की है—भोग में साम्य, पर जगत् के सार्वभौम शासन में नहीं।
+
+**श्रुति में जीव और परमात्मा का भेद**
+
+अब टीकाकार शाङ्करव्याख्या से सम्बद्ध उस मत का विशेष खण्डन करते हैं जो सायुज्य में जीवस्वरूप का पृथक् अस्तित्व मिट जाना मानता है। ऐसा अर्थ सायुज्य शब्द की अपनी शक्ति से नहीं निकलता; जीवात्मा और उसके नियामक परमात्मा का भेद बताने वाली असंख्य श्रुतियों से भी विरोध होता है। ‘परमसाम्य प्राप्त करता है’ तथा ‘साधर्म्य प्राप्त करते हैं’ जैसे वाक्य भी दो पृथक् विषयों की अपेक्षा रखते हैं। यदि दो के बीच किसी प्रकार का वास्तविक भेद न बचे, तो उनकी समानता कहना कैसे सार्थक होगा? यहाँ दिये गये श्रुतिप्रमाणों का आशय इस प्रकार है।
+
+> नित्यो नित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति कामान्।
+
+‘अनेक नित्य चेतन जीवों की अभिलषित वस्तुएँ प्रदान करने वाला एक नित्य चेतन परमात्मा है।’ अनेक जीव आश्रित हैं और एक परमात्मा दाता; दोनों का भेद प्रतिपादित है।
+
+> पृथगात्मानं प्रेरितारं च मत्वा।
+
+‘जीवात्मा तथा उसके प्रेरक को पृथक् समझकर।’ प्रेरित और प्रेरक भिन्न हैं।
+
+> द्वा सुपर्णा सयुजा सखाया।
+
+‘दो सुन्दर पक्षियों के समान साथ रहने वाले मित्र।’ हृदयगुहा में जीव और परमात्मा के सहावस्थान का दृष्टान्त है; उनका साथ रहना संख्या की दृष्टि से एक हो जाना नहीं है।
+
+> यस्यात्मा शरीरम्।
+
+‘जिस परमात्मा का शरीर जीवात्मा है।’ शरीर और शरीरी का सम्बन्ध शेष-शेषिभाव को प्रतिपादित करता है; आश्रित शरीर अपने शरीरी की संख्यात्मक आत्मा नहीं बन जाता।
+
+> भोक्ता भोग्यं प्रेरितारं च मत्वा।
+
+‘भोक्ता, भोग्य और प्रेरक को जानकर।’ अलग पदों से उनके तत्त्वगत सम्बन्ध का प्रतिपादन होता है।
+
+> सर्वस्य शरणं सुहृत्।
+
+‘जो सबका शरण्य और परम हितकारी है।’ उसकी शरण ग्रहण करने वाले और सबके आश्रयभूत प्रभु का भेद स्पष्ट है।
+
+> ईशानीशौ।
+
+‘शासक और अशासक।’ यहाँ एक परमेश्वर तथा उनके अधीन अनेक जीव विवक्षित हैं; प्रतिनिधि एकवचन से जीववर्ग कहा गया है।
+
+> प्रधानक्षेत्रज्ञपतिर्गुणेशः।
+
+‘प्रधान, क्षेत्रज्ञ तथा गुणों का स्वामी।’ अचेतन प्रकृति और चेतन जीव दोनों पर भगवान् का अधिपत्य है।
+
+> क्रियागुणैरात्मगुणैश्च तेषां संयोगहेतुरपरोऽपि दृष्टः।
+
+[पाठ संदिग्ध: उद्धरण के कुछ पद दोषपूर्ण हैं।] उसके द्वारा देहबन्ध तथा मुक्तिसम्बन्धी क्रिया और गुणों का जीवों के साथ सम्बन्ध स्थापित होता है; परमकारण जीवों से भिन्न है।
+
+> स कारणं करणाधिपाधिपः।
+
+‘वह कारण है और इन्द्रियों के अधिपतियों का भी अधिपति है।’ इन्द्रियादि के देवताओं के ऊपर भी सर्वेश्वर का आधिपत्य है।
+
+> य आत्मनि तिष्ठन्।
+
+‘जो आत्मा के भीतर रहता है।’ अन्तर्यामी और उसका आधारभूत जीव भिन्न हैं।
+
+> तमेवं विदित्वातिमृत्युमेति।
+
+‘उसको इस प्रकार जानकर मृत्यु से परे जाता है।’ परमात्मा को जानने वाला जीव तथा उसके ज्ञान का परमविषय अलग हैं।
+
+> प्राज्ञेनात्मनान्वारूढ उत्सर्जन्याति।
+
+[पाठ संदिग्ध: बृहदारण्यक के उद्धरण के अक्षर दूषित हैं।] देहत्याग करने वाला जीव सर्वज्ञ परमात्मा से सम्बद्ध अथवा उनके सहारे गमन करता है। जो गमन करता है और जो सहारा देते हैं—उनमें भेद है।
+
+> अन्तःप्रविष्टः शास्ता जनानां सर्वात्मा।
+
+‘सबमें प्रवेश करके वह सबका अन्तर्यामी और नियामक है।’ नियन्ता एवं नियन्त्रित जीव एकार्थक नहीं।
+
+पन्द्रहवाँ प्रमाण विशेष स्पष्ट है—
+
+> यथा नद्यः स्यन्दमानाः समुद्रेऽस्तं गच्छन्ति नामरूपे विहाय।
+> तथा विद्वान्नामरूपाद्विमुक्तः परात्परं पुरुषमुपैति दिव्यम्॥
+
+[सम्भावित पाठ-संशोधन: कुछ मूल अक्षर बिगड़े हैं।] ‘जैसे बहती नदियाँ अपने नाम और रूप का परित्याग करके समुद्र को प्राप्त होती हैं, वैसे ही विद्वान् नामरूप से मुक्त होकर परात्पर दिव्य पुरुष को प्राप्त होता है।’ यहाँ त्याज्य नामरूप प्राकृत देहजन्य सीमाएँ हैं। श्रुतिवाक्य का कर्ता परमपुरुष को प्राप्त करने वाला विद्वान् है और उसका कर्म उस विद्वान् द्वारा प्राप्तव्य परमपुरुष। कर्ता तथा प्राप्य एक ही संख्यात्मक व्यक्ति घोषित नहीं किये गये। अतः नदी के दृष्टान्त से इस व्याकरणगत तथा तत्त्वगत भेद का अपलाप नहीं होता।
+
+टीकाकार कहते हैं कि ऐसी सैकड़ों श्रुतियाँ प्रस्तुत की जा सकती हैं। स्मृति भी भेद को सुरक्षित रखती है। गीता में क्षर जीववर्ग और अक्षर के बाद *अन्य* उत्तमपुरुष कहा गया है—
+
+> क्षरः सर्वाणि भूतानि कूटस्थोऽक्षर उच्यते।
+> उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः॥
+
+[सम्भावित संशोधन: मुद्रित प्रति में उत्तरार्ध अधिक स्पष्ट है।] परमात्मा क्षर और अक्षर, दोनों से विलक्षण हैं। विष्णुपुराण के चुम्बक और लोहे के दृष्टान्त से भी यही अर्थ निकलता है—
+
+> आत्मभावं नयत्येनं तद्ब्रह्म ध्यायिनं मुनिम्।
+> विकार्यमात्मनः शक्त्या लोहमाकर्षको यथा॥
+
+[पाठ संदिग्ध: दूषित पाठ से उपलब्ध सामान्य रूप रखा गया है।] जैसे चुम्बक अपने प्रभाव से लोहे को आकर्षित करके उसके व्यवहार में परिवर्तन लाता है, वैसे ही ब्रह्म ध्यान करने वाले मुनि को प्रकृतिजन्य विकारमय दशा से ऊपर उठाकर अपने साम्य में ले जाता है। लोहे का चुम्बक के निकट आना या उसके गुण का प्रभाव ग्रहण करना, उसका सर्वथा लोप होना नहीं है। महाभारत के शकुन्तलोपाख्यान में भी ‘तुम अपने को अकेला समझते हो, किन्तु हृदय में स्थित पुराण पुरुष को क्या नहीं जानते?’ ऐसा प्रश्न है। यह हृदयस्थ साक्षी और जीव में भेद रखता है। गीता का—
+
+> मम साधर्म्यमागताः।
+
+‘वे मेरा साधर्म्य प्राप्त हुए हैं’—भी इसी आशय का है। [पाठ संदिग्ध: शेष कुछ पंक्तियाँ अत्यन्त दूषित होने से उनके नाम पर कोई अप्रमाणित अक्षरशः संस्कृत नहीं बनाया गया है।] टीकाकार का निष्कर्ष है कि सायुज्य को जीव के स्वरूपलोप के अर्थ में समझना शब्द की शक्ति तथा श्रुति-स्मृति के इस संयुक्त प्रमाण के प्रतिकूल है। वास्तविक अर्थ वही है: जीव अपने स्वरूप को सुरक्षित रखते हुए भगवान् का पूर्ण अनुभव प्राप्त करता है और आनन्द में उनके साथ परमसाम्य का भागी होता है।
+
+**गीता में साधर्म्यवचन का अर्थ**
+
+गीताचार्य भगवान् श्रीकृष्ण अपने साधर्म्य की प्राप्ति बताकर कहते हैं कि वे मुक्त पुरुष नूतन सृष्टि में फिर जन्म नहीं लेते और प्रलय से व्यथित नहीं होते—
+
+> इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः।
+> सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च॥
+
+**मम साधर्म्यम्** में एक परमात्मा हैं जिनके धर्म हैं और दूसरे मुक्त जीव हैं जो उनका साधर्म्य प्राप्त करते हैं। जब दोनों गुणधर्मी बताये गये, तो ब्रह्म को सर्वगुणशून्य मानने का आधार कहाँ रहा? तथा साधर्म्यप्राप्ति से दोनों का स्वरूप सर्वथा एक कैसे हो गया? पूर्वपक्ष में कहा जा सकता है कि शङ्कराचार्य की गीता-व्याख्या में साधर्म्य का अर्थ भगवान् का रूप पाना है, समान गुण पाना नहीं, क्योंकि गीताशास्त्र में क्षेत्रज्ञ और ईश्वर के वास्तविक भेद का स्वीकार नहीं है। यहाँ के टीकाकार इस हेतु को दोषयुक्त मानते हैं। उसी गीता में उत्तमपुरुष को **अन्यः** कहकर स्पष्ट भेद प्रतिपादित हुआ है। ‘अन्य’ को वहाँ केवल अस्थायी उपाधिजन्य भेद मानना और ‘साधर्म्य’ को यहाँ स्वरूपैक्य मानना उनके अनुसार सङ्गत नहीं।
+
+गीता के आरम्भ से अन्त तक जीव और ईश्वर का भेद शिक्षा का आधार है। अर्जुन शोक और मोह से व्याकुल होकर श्रीकृष्ण से परमहित का उपदेश माँगता है; श्रीकृष्ण ‘मैं’ और ‘तुम’ कहकर आत्मा का नित्यत्व बताते हैं। अन्तिम उपदेश **सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज** में भी शरण ग्रहण करने वाला जीव और शरण्य भगवान् भिन्न हैं। आरम्भ में भेद बताकर अन्त में शिक्षक, शिष्य और शरण्य—इन सबकी वास्तविकता का निषेध कर देना इस टीकाकार के मत में गीता का अभिप्राय नहीं। व्यासमहर्षि ने सब शास्त्रों का बार-बार विचार करके उनका निश्चय किया है। इसी निश्चय को विस्तार से समझने के लिए महाभारत में वसिष्ठ और कराल का संवाद उद्धृत किया जाता है।
+
+**वसिष्ठ–कराल संवाद में मुक्त का परमसाम्य**
+
+पहले उद्धृत श्लोक के उपलब्ध अंश हैं—
+
+> परेण परधर्मा च भवत्येष समेति वै।
+> विशुद्धधर्मा … बुद्धिमान् …॥
+
+[पाठ संदिग्ध: अनेक अक्षर अस्पष्ट हैं; इसे श्लोक का पूर्ण प्रमाणित पाठ न समझें।] टीकाकार शब्दार्थ बताते हैं। *एषः* मुक्तात्मा है; *परेण समेत्य* अर्थात् परमवस्तु वासुदेव के साथ सम्बन्ध पाकर; *परधर्मा भवति* अर्थात् परमात्मा के सदृश धर्मसम्पन्न बनता है। जिस परमात्मा में अविद्यादि दोषों का लेश नहीं है, उनके साथ योग पाकर मुक्त भी विशुद्ध होता है। सर्वज्ञ परमात्मा से सम्बन्ध पाकर उसका ज्ञान निर्बाध प्रकाशित होता है। यहाँ साधर्म्य प्रकृतिसम्बन्ध से आवृत आत्मधर्मों के पूर्ण आविर्भाव का है; प्रभु और उनकी कृपा से वह दशा पाने वाला जीव एक संख्यात्मक आत्मा नहीं बन जाते।
+
+अगले श्लोकसमूह का पदानुसार अर्थ दिया गया है। बन्धरहित परमात्मा को प्राप्त करके मुक्तात्मा अपने बन्ध से रहित हो जाता है। किसी बाह्य कर्म के वश में न रहने वाले प्रभु से सम्बन्ध पाकर वह भी कर्मपरवशता से छूट जाता है। अनन्तानन्दमय प्रभु के साथ योग पाकर निरतिशय आनन्द को प्राप्त करता है। यही **रसो वै सः। रसं ह्येवायं लब्ध्वानन्दी भवति**—‘वे ही आनन्दरसमय हैं; उन्हें प्राप्त करके यह जीव आनन्दी होता है’—का आशय है। प्रसङ्ग में मोक्ष शब्द निर्बाध आनन्दप्राप्ति का भी वाचक है। एक दूसरे व्याख्याकार ने बन्धमुक्ति को अविद्या-कर्मनिवृत्ति की प्रधानता से समझाया है, पर अभिप्राय वही है। शुद्ध परमात्मा के योग से मुक्त में शुद्ध व्यवहार, अनन्त तेजोमय के योग से निर्बाध ज्ञान की दीप्ति अथवा दिव्यमङ्गलविग्रह, प्रकृतिमलरहित के योग से वैसी निर्मलता और अप्राकृत शरीरवाले के सम्बन्ध से अप्राकृत देह की प्राप्ति का वर्णन है। इस क्रम में ‘स्वतन्त्र’ होने का भी कथन आता है; उसका विशेष अर्थ नीचे स्पष्ट किया गया है।
+
+अन्त में वसिष्ठ करालराजा को सम्बोधित करके कहते हैं कि इस कथित तत्त्व को मत्सर और संशय छोड़कर यथार्थ समझो तथा अनादि, निर्मल, सबके मूलकारण परमब्रह्म की उपासना करो। टीकाकार इसको वसिष्ठ–कराल संवाद का सुनिश्चित उपसंहार मानते हैं। गीता के **मम साधर्म्यमागताः** तथा श्रुति के **परमं साम्यमुपैति** में जो अर्थ सङ्क्षेप से है, उसका ही वहाँ विस्तृत प्रतिपादन है—मुक्तात्मा परमात्मा के समान उत्कृष्ट धर्म प्राप्त करके उनके साम्य का अनुभव करता है।
+
+किन्तु ‘मुक्त स्वतन्त्र होता है’ इससे क्या दूसरा निरपेक्ष जगदीश्वर उत्पन्न हो जाता है? नहीं। यहाँ स्वतन्त्रत्व का अर्थ **कर्मवशता का अभाव** है। आत्मा बद्ध और मुक्त, दोनों अवस्थाओं में भगवान् का शेष तथा दास है। उद्धृत सिद्धान्तवचन है—
+
+> दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मनः।
+> नान्यथा लक्षणं तेषां बन्धे मोक्षे तथैव च॥
+
+[पाठ संदिग्ध: कुछ मुद्रित अक्षरों का पुनर्निर्माण सम्भावित है।] ‘सब आत्माएँ स्वभावतः परमात्मा की दास हैं। बन्ध और मोक्ष में यह उनका लक्षण बदल नहीं जाता।’ परिवर्तन इतना है कि मुक्ति में कर्म अब जीव को वश में नहीं रखता। भगवान् कर्मवश नहीं; उसी प्रसङ्ग में मुक्त भी कर्मवश नहीं। फिर भी वह भगवान् के आधीन रहने तथा उनके कैङ्कर्य के परम साम्राज्य में ही अपना स्वाभाविक आनन्द पाता है; दूसरा जगत्कर्ता नहीं बनता।
+
+छान्दोग्य के **स्वराड्भवति**—‘स्वराट् होता है’—का अर्थ भी रामानुजाचार्य ने **अत एव चानन्याधिपतिः** आदि सूत्र की व्याख्या में इसी प्रकार किया है। कर्मरूप बाह्य नियन्त्रण से मुक्त होना, परमात्मा के स्वतन्त्र अधिकार का अपना अधिकार बना लेना नहीं है। सभी लोकों में उसकी कामचारिता भगवान् के अनुग्रह और आज्ञा के अनुरूप है। प्रकृतिबन्ध से छूटने की स्वतन्त्रता और भगवान् की नित्य परतन्त्रता को अलग-अलग समझना चाहिए। उस अवस्था में भगवत्कैङ्कर्य की ही अत्यन्त उत्कृष्ट सम्पदा मिली है। सम्बन्धित उद्धृत पद्य का छपा पाठ बहुत बिगड़ा है; उसका मनगढ़न्त संस्कृत यहाँ नहीं रखा गया है।
+
+**स्वरूपैक्य जैसा दिखने वाले वाक्यों का समन्वित अर्थ**
+
+पूर्वपक्षी फिर पूछता है कि ‘अहं ब्रह्मास्मि’, ‘तत्त्वमसि’, ‘ब्रह्मविद् ब्रह्मैव भवति’ इत्यादि प्रत्यक्षतः एकत्व कहते हैं; उनका क्या अर्थ होगा? उत्तर है कि स्पष्ट भेदवाक्यों का विरोध खड़ा किये बिना प्रत्येक वाक्य का अर्थ समझना चाहिए। साधारण व्यवहार में ‘राम और सुग्रीव एक हो गये’ कहने से दोनों राजाओं का एक द्रव्य में विलीन हो जाना नहीं समझा जाता। उनकी मैत्री, उद्देश्य तथा पक्ष की एकता समझी जाती है। इसी प्रकार जीव-ब्रह्म के ऐक्यवाचक प्रमाण परममैत्री, सामीप्य, साधर्म्य अथवा शरीरी-शरीरसम्बन्ध को बताते हैं। ब्रह्म विभु, स्वतन्त्र, सर्वाधार तथा शेषी है; जीव स्वभावतः अणु, आधेय, परतन्त्र तथा शेष है। दोनों के स्वरूप का अक्षरशः एक हो जाना इन नित्य धर्मों तथा प्रत्यक्ष भेदश्रुतियों के विपरीत पड़ेगा।
+
+*अयमात्मा ब्रह्म*—‘यह आत्मा ब्रह्म है’—का अभिप्राय ब्रह्म का जीव का अन्तरात्मा होना, अथवा यथाविवक्षित साम्य है। किसी साहसी बालक को ‘यह तो सिंह है’ कहने से वह जैविक रूप से सिंह नहीं बन जाता; वीरता आदि सदृश गुण के कारण प्रयोग होता है। इसी प्रकार आत्मा तथा परमात्मा का कथित ऐक्य उनके यथोचित सम्बन्ध में ग्रहण करना चाहिए।
+
+छान्दोग्य का **तत्त्वमसि श्वेतकेतो** भी शरीरी-शरीरभाव से समझाया गया है। ‘तत्’ से समस्त दोषों से रहित, कल्याणगुणसम्पन्न, जगत्कारण, सत्यसङ्कल्प परमात्मा अभिप्रेत है। वह चेतन तथा अचेतन, दोनों को शरीररूप में धारण करता है, जिसमें श्वेतकेतु भी सम्मिलित है। इसलिए ‘त्वम्’ पद से उस श्वेतकेतुशरीरक परमात्मा का निर्देश सम्भव है। सामानाधिकरण्य तब सिद्ध होता है; इससे निर्भर श्वेतकेतु स्वयं जगत्कारण नहीं बन जाता। देह और अन्तर्यामी का सम्बन्ध हटा देने पर इस व्याख्या का आधार नष्ट होगा।
+
+**ब्रह्मवेद ब्रह्मैव भवति**—‘ब्रह्मवेत्ता ब्रह्म ही होता है’—का अर्थ ब्रह्म की समता के योग्य स्वभावधर्मों का आविर्भाव और प्राप्ति है। ‘ब्रह्मवेत्ता’ कहने से पहले ही जानने वाला और ज्ञेय ब्रह्म दो प्रतिपाद्य पद बनते हैं। मुक्ति में भी प्राप्ता और प्राप्य का सम्बन्ध सुरक्षित है। ब्रह्मसूत्र में अनेक स्थानों पर जीव से परब्रह्म का अधिकत्व तथा भेद स्पष्ट होने से वहाँ की निश्चित शिक्षा के विरुद्ध यहाँ स्वरूपैक्य नहीं कल्पित किया जाना चाहिए।
+
+बृहदारण्यक के **अहं ब्रह्मास्मि** में भी परमात्मा अपने अन्तर्यामित्व के कारण आत्मा का आत्मा है। देह और आत्मा अलग होते हुए भी व्यवहार में ‘मैं मनुष्य हूँ’ कहा जाता है; उसका ‘मैं’ देहविशिष्ट व्यक्ति के लिए प्रयुक्त होता है। उसी प्रकार जीव को शरीर बनाकर स्थित परमात्मा पर अहंप्रत्यय का सम्बन्ध हो सकता है। इससे परतन्त्र जीव का सर्वेश्वर के समान सर्वकारणस्वरूप बन जाना सिद्ध नहीं। पहले विवेचित विष्णुपुराण के अज्ञाननाशवाचक पद्यों का भी आशय कर्मजन्य अविद्या का नाश तथा ज्ञानानन्द का साम्य है, नित्य जीवेश्वरभेद का उच्छेद नहीं।
+
+परमात्मा को अपना आत्मा मानकर उपासना करने का सूत्र भी इसी के अनुरूप है। उपासक को ‘परमात्मा मेरा अन्तरात्मा है’ इस ज्ञान से उपासना करनी चाहिए; अपने को उसी रूप में निरपेक्ष सर्वशक्तिमान् मानकर नहीं। देहशरीरक आत्मा के लिए अहंप्रत्यय कैसे सम्भव है, इसी प्रकार आत्मशरीरक परमात्मा का निर्देशा भी सम्भव है। शास्त्र स्वयं एक ओर जीव को परमात्मा का शरीर कहे और दूसरी ओर ऐसा कोई वास्तविक सम्बन्ध नहीं—ये परस्पर विरोधी तत्त्व एक साथ स्थापित नहीं करता। इसलिए ऐक्यप्रतीतिवाक्यों के अर्थ में स्पष्ट भेदश्रुतियों का विरोध नहीं आने देना चाहिए।
+
+**पच्चीसवें तथा छब्बीसवें तत्त्व पर व्यासवचन**
+
+स्वरूपैक्य से उत्पन्न कठिनाई स्पष्ट करने के लिए शान्तिपर्व का एक और संवाद आता है। व्यासमहर्षि समझाते हैं कि ‘मैं अलग हूँ और यह परमपुरुष अलग हैं’ ऐसा विवेक होने पर साधक प्रकृतिबन्ध से छूटकर छब्बीसवें तत्त्व का साक्षात्कार करता है। राजा को सम्बोधित करके पच्चीसवें तत्त्व को जीवात्मा और छब्बीसवें को परमात्मा बताया है। दोनों स्वभावतः एक नहीं हैं, यद्यपि परमात्मा जीव का अन्तर्यामी और जीव उसका शरीर होने से अन्तरङ्ग सम्बन्ध है। देहात्मा के व्यवहारिक ऐक्य की भाँति यहाँ ‘एक’ का प्रयोग होता है; वास्तविक आत्मस्वरूप का एक हो जाना नहीं।
+
+हे जनकराज! अच्युत परमात्मा पच्चीसवें तत्त्व से *अन्य* है। जन्म और मृत्यु से भयभीत, ज्ञानयोग और कर्मयोग से शुद्ध हुए तथा परमात्मप्राप्ति को अभिलषित करने वाले लोग छब्बीसवें तत्त्व का निरन्तर चिन्तन और साक्षात्कार करते हैं। यदि पच्चीसवाँ और छब्बीसवाँ वास्तव में एक ही होते, तो महर्षि दोनों का बार-बार पृथक् उल्लेख क्यों करते? चौबीस अचेतन तत्त्वों के पश्चात् पच्चीसवाँ चेतन जीव और छब्बीसवाँ परमात्मा कहा गया है। अन्यत्र चौबीस तत्त्वों का विस्तार दिया गया है; यहाँ जीव और ईश्वर का भेद प्रधान है। सभी शास्त्रों की समीक्षा करने वाले व्यास ने मोक्षप्रकरण में यह विभाजन असावधानी से नहीं किया।
+
+गीता भी क्षर, अक्षर और उत्तमपुरुष का भेद बताती है—
+
+> द्वाविमौ पुरुषौ लोके क्षरश्चाक्षर एव च।
+> क्षरः सर्वाणि भूतानि कूटस्थोऽक्षर उच्यते॥
+> उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः।
+> यो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वरः॥
+
+प्रकृतिसम्बद्ध रूपों में परिवर्तन करने वाले बद्धजीव क्षर के नाम से, और प्राकृत विकार से रहित स्वरूप में स्थित मुक्त तथा नित्य आत्मवर्ग अक्षर के नाम से यहाँ व्याख्यात हैं। इन दोनों से *अन्य* उत्तमपुरुष परमात्मा हैं, क्योंकि वे लोकत्रय के अन्तर्यामी होकर उसका धारण तथा नियमन करते हैं। यह परमार्थविषयक गीता का उपदेश है, न कि कोई केवल व्यावहारिक उपमा। अर्जुन को परमसत्य बताने के स्थान में श्रीकृष्ण के स्पष्ट भेदवचन को असत्य अस्थायी कथा बना देना युक्त नहीं।
+
+चित्त और अचित्त अपने-अपने स्वरूप में नित्य हैं। अचित्त के रूपों में परिवर्तन है, जीव का स्वरूप देहपरिवर्तन से नष्ट नहीं होता, और परमात्मा नित्य नियामक है। इस विषय में अजामेका, भगवान् के सनातन अंशरूप जीव तथा आत्मा के अच्छेद्य, अदाह्य, अक्लेद्य, अशोष्य और सनातन होने के गीता-वचन उद्धृत हैं। तीन वास्तविक तत्त्वों की नित्यता मानने पर उनके स्वरूप का सर्वथा एक हो जाना कठिन है। टीकाकार उस व्याख्या से मतभेद प्रकट करते हैं जिसमें क्षर तथा अक्षर का भेद केवल उपाधिजन्य माना जाता है। वे *कूटस्थ* का अर्थ पर्वतवत् अचल देहस्थ जीव बताने वाली एक अन्य व्याख्या से भी रामानुज की उस व्याख्या को अलग रखते हैं जिसमें प्राकृत परिवर्तन से छूटा स्वस्वरूपनिष्ठ आत्मा अभिप्रेत है। इसी गीता के दोनों *पुरुष* पुल्लिङ्ग हैं, अतः अक्षर पद को इस प्रसङ्ग में लक्ष्मी का निर्देश मानना भी टीकाकार को अनुचित लगता है। [ये टीकाकार द्वारा दूसरे मतों को आरोपित अर्थ हैं; उनके मतभेद का यथावत् अनुवाद किया जा रहा है।]
+
+गीता में भगवान् की दो प्रकृतियों का भेद भी प्रमाण है—
+
+> अपरेयमितस्त्वन्यां प्रकृतिं विद्धि मे पराम्।
+> जीवभूतां महाबाहो ययेदं धार्यते जगत्॥
+
+जड प्रकृति अपरा और जीववर्ग परा प्रकृति है, तथा दोनों भगवान् के अधीन हैं। अतः जीव और उभयप्रकृतिस्वामी परमात्मा अलग हैं। शकुन्तलोपाख्यान का प्रमाण भी आता है। शकुन्तला दुष्यन्त से कहती है—
+
+> एकोऽहमस्मीति च मन्यसे त्वं
+> न हृच्छयं वेत्सि मुनिं पुराणम्।
+> यो वेदिता कर्मणः पापकस्य
+> तस्यान्तिके त्वं वृजिनं करोषि॥
+
+[सम्भावित संशोधन: मूल के कई अक्षर बिगड़े हैं।] ‘तुम अपने को अकेला समझते हो; हृदय में रहने वाले पुरातन साक्षी को नहीं जानते क्या? जो तुम्हारे पापकर्म को जानते हैं, उन्हीं के सामने तुम पाप करते हो।’ वह हृदयस्थ परमात्मा सर्वज्ञ, अन्तर्यामी तथा नियामक है; अन्याय करने वाला जीव उस सर्वोच्च साक्षी से भिन्न है। हृदय को उनका देवालय कहना अन्तर्यामित्व बताता है, स्वरूपैक्य नहीं।
+
+इसके बाद ब्रह्मा द्वारा अपने पुत्र रुद्र को नारायणतत्त्व का उपदेश उद्धृत होता है—
+
+> स तु नारायणो ज्ञेयः सर्वात्मा पुरुषो हि सः।
+> न लिप्यते कर्मफलैः पद्मपत्रमिवाम्भसा॥
+> कर्मात्मा त्वपरो योऽसौ मोक्षबन्धैः स युज्यते॥
+
+[पाठ संदिग्ध: कुछ पद क्षतिग्रस्त कन्नड़लिप्यन्तरण से सम्भावित रूप में रखे गये हैं।] ज्ञेय पुरुष नारायण हैं; वही सबके अन्तरात्मा तथा परमपुरुष हैं। कमलपत्र जल से अलिप्त रहता है, उसी प्रकार वे जीवों को उनके कर्मों के अनुसार प्रेरित करके भी कर्मफल से लिप्त नहीं होते। दूसरी ओर कर्मसम्बन्धयुक्त जीव बन्ध अथवा मोक्ष का भागी होता है। एक पाठ में ‘अनरः’ और दूसरे में ‘अपरः’ ऐसा पाठान्तर बताया गया है; दोनों में जीव का परमात्मा से भेद रहता है। यहाँ प्रभु को *निर्गुण* कहने का अर्थ सत्त्व-रजस्-तमस् आदि हेय प्राकृत गुणों से रहित होना है। बाद में ज्ञाता के प्राकृत गुणसम्बन्ध तथा ज्ञेय परमात्मा के उनसे असङ्ग होने का विवेचन है। यदि निर्गुण को सर्वगुणशून्य मान लें, तो उपदेश में ज्ञेय और उसकी स्तुति निरर्थक होगी।
+
+अगला दृष्टान्त अग्नि और लोहे का है—
+
+> अयःपिण्डे यथावह्निर्भिन्नस्तिष्ठत्यभिन्नवत्।
+> तथा विश्वमिदं देवो ह्यावृत्य परितिष्ठति॥
+
+[सम्भावित पाठ-संशोधन: मुद्रित पाठ पूर्णतया शुद्ध नहीं है।] अग्नि लोहे के पिण्ड में व्याप्त होकर उसे तपाती है। अग्नि और लोहा वस्तुतः अलग हैं, किन्तु जलते हुए पिण्ड में एक से प्रतीत होते हैं। उसी प्रकार परमात्मा विश्व को अन्तर्यामीरूप से व्याप्त करते हुए भी उससे स्वरूपतः विलक्षण हैं। यहाँ **अभिन्नवत्**, ‘अभिन्न के समान’, प्रयोग हुआ है; वास्तव में अभिन्न नहीं कहा गया। ‘जो कुछ इस जगत् में दिखाई देता अथवा सुना जाता है, उसके बाहर और भीतर नारायण व्याप्त हैं’—इस प्रमाण का भी यही आशय है। इन जैसे अनेक प्रमाण वास्तविक भेद को मिटा देने पर विरोध में पड़ेंगे।
+
+**परमसाम्य की मर्यादा**
+
+इस प्रकार एक ओर द्वैतपक्ष के नित्य मुक्तानन्दतारतम्य और दूसरी ओर स्वरूपैक्यवाद का खण्डन करके **पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति** का निश्चित अर्थ कहा जाता है। साम्य का अर्थ यह नहीं कि परमात्मा में जो भी विशिष्ट धर्म हो, वह सब जीव को प्राप्त हो जाए। ‘यह घोड़े के समान है’ कहने पर घोड़े के कुछ विवक्षित धर्मों का साम्य बताया जाता है; उस वस्तु की सर्वथा घोड़ा हो जाने की बात नहीं। समानता कहने से कुछ धर्मों में भेद होना भी समझ में आता है।
+
+मूल तमिल का आशय है—[सम्भावित लिप्यन्तरण] **ஆகையால் முக்தனுக்கு ஞான போகாதிகளால் வந்த பரமசாம்யமே உள்ளது**—‘अतः मुक्तात्मा को ज्ञान, भोग आदि की दृष्टि से प्राप्त परमसाम्य ही है।’ ज्ञान के अन्तर्गत आत्मा का निर्बाध ज्ञानाविर्भाव और समस्त ज्ञेयों का यथोचित प्रकाश है। भोग के अन्तर्गत उभयविभूतिविशिष्ट, अपने समस्त प्रकारों सहित भगवदनुभव और सबकी अनुकूलता का रस है। ‘आदि’ से अपहतपाप्मत्वादि आठ आत्मगुण आते हैं। ब्रह्मसूत्र के स्वरूपाविर्भाव तथा भोगमात्रसाम्यविषयक अधिकरणों में इसी का निर्णय हुआ है। भगवान् के कुछ अनन्य धर्म अगले प्रसङ्ग में बताये जाते हैं; वे जीव की प्राप्त वस्तु नहीं बनते।
+
+**मुक्त में न पाये जाने वाले भगवान् के असाधारण धर्म**
+
+पूर्वोक्त ज्ञान, भोग और अपहतपाप्मत्वादि गुणों में साम्य होने से मुक्त और भगवान् के बीच सम्पूर्ण भेद मिट गया, ऐसा समझना उचित नहीं। जैसे किसी वस्तु को घोड़े के समान कहने से यह नहीं समझा जाता कि वह घोड़ा ही हो गयी; उसके कुछ गुणों के विषय में समानता मानी जाती है। उसी प्रकार ‘परमसाम्य’ का विषय निर्धारित हो जाने पर उन धर्मों का निर्देश आवश्यक है जो परमात्मा में तो हैं, पर मुक्त जीव में नहीं। जिस प्रकार छत्र, चामर, श्रीवत्स, कौस्तुभ और वैजयन्ती आदि भगवान् के विशेष चिह्न हैं, उसी प्रकार आगे गिनाये जाने वाले धर्म उनके अनन्य लक्षण हैं। ब्रह्मा और रुद्र से लेकर दूसरे सभी जीवात्माओं में ये धर्म नहीं हैं। इनमें प्रधानतः जगद्व्यापार अर्थात् सृष्टि आदि का स्वतन्त्र संचालन सम्मिलित है; इसीलिए व्यास ने **जगद्व्यापारवर्जम्** कहकर मुक्त की समानता की सीमा बतायी है।
+
+**जगत्कारणत्व।** सम्पूर्ण जगत् के जन्म, स्थिति और प्रलय का कारण होना केवल परब्रह्म का धर्म है। तैत्तिरीय की भृगुवल्ली में कहा है—**यतो वा इमानि भूतानि जायन्ते। येन जातानि जीवन्ति। यत्प्रयन्त्यभिसंविशन्ति। तद्विजिज्ञासस्व। तद्ब्रह्म।**—‘जिससे ये भूत उत्पन्न होते हैं, उत्पन्न होकर जिसके द्वारा जीवित रहते हैं और अन्त में जिसमें प्रवेश करते हैं, उसे जानने की इच्छा कर; वही ब्रह्म है।’ **जन्माद्यस्य यतः** सूत्र का अर्थ भी यही है। मुक्तों में किसी को जगत्कारण बनने की शक्ति नहीं मिलती। कारण तीन प्रकार के माने गये हैं—उपादान, निमित्त और सहकारी। घट बनाने में मिट्टी उपादान है, कुम्हार निमित्त है तथा चक्र-दण्ड आदि सहकारी हैं। जगत् के प्रसङ्ग में ये तीनों कारण परमब्रह्म में ही प्रतिष्ठित हैं। **यथोर्णनाभिः सृजते गृह्णते च**—‘जिस प्रकार मकड़ी जाला निकालती और समेटती है’—इस श्रुति के दृष्टान्त में मकड़ी का अपना द्रव्य उपादान, उसका संकल्प निमित्त और उसके अंगों की सहायता सहकारी कारण है। एक छोटे प्राणी में भी यह त्रिविध सामर्थ्य देखा जाता है, तो सर्वशक्तिमान् में इसे असम्भव क्यों माना जाये? जिन सिद्धान्तियों के मत में ईश्वर केवल निमित्त है और प्रकृति उपादान, उनसे यहाँ मतभेद है। इस ग्रन्थ के मत में सूक्ष्म चिदचित्-विशिष्ट ईश्वर कारणावस्था में और स्थूल चिदचित्-विशिष्ट ईश्वर कार्यावस्था में हैं; कार्य कारण से सर्वथा पृथक् द्रव्य नहीं। **तदनन्यत्वमारम्भणशब्दादिभ्यः** आदि सूत्रों की व्याख्या भी इसी के अनुकूल की जाती है।
+
+**मोक्षप्रदत्व।** मोक्ष प्रदान करने की अन्तिम स्वतन्त्र शक्ति श्रीमन्नारायण की है, अन्य जीवों की नहीं। मार्कण्डेय की आपत्ति से रक्षा के प्रसङ्ग को भी टीकाकार नारायण की कृपा के अधीन समझता है और आल्वार-वचन **நாராயணன் அருளே**—‘यह नारायण की ही कृपा है’—को स्मरण कराता है। यहाँ केवल लौकिक संकट से छुड़ाना और अन्तिम मोक्ष देना अलग-अलग अर्थ हैं।
+
+**सर्वाधारत्व।** समस्त वस्तुओं का अन्तिम आधार होना ईश्वर का विशिष्ट धर्म है; नित्य, मुक्त और बद्ध जीव स्वयं उसी पर आश्रित हैं। **सर्वनियन्तृत्व।** सबका अन्तर्यामी होकर सबको प्रेरित एवं नियन्त्रित करना उनका धर्म है। **भोक्ता भोग्यं प्रेरितारं च मत्वा**—‘भोक्ता, भोग्य और प्रेरक को जानकर’—जैसे श्रुतिवाक्य से जीव तथा अचेतन का प्रेरक उनसे भिन्न सिद्ध होता है। **सर्वशेषित्व।** सब कुछ जिनकी सेवा और प्रयोजन के लिए है, ऐसे परमशेषी होना। समस्त जगत् उनकी सम्पत्ति है; **पतिं विश्वस्य**—‘सम्पूर्ण विश्व के पति’—इसी बात को बताता है। **सर्वशरीरित्व।** समस्त चित्-अचित् जिनका शरीर है और जो उन सबके अन्तरात्मा हैं, ऐसी स्थिति। बृहदारण्यक के अन्तर्यामी-वचनों, सुबालोपनिषद् और छान्दोग्य के वचनों के साथ ग्रन्थ अपने पूर्ववर्ती शरीर-शरीरि-लक्षण-विवेचन का स्मरण कराता है। यह बन्धन में पड़े जीव का देह से सम्बन्ध जैसा दोषजनक सम्बन्ध नहीं।
+
+**सर्वशब्दवाच्यत्व।** जहाँ किसी वस्तु को उसके नाम से बताया जाता है, वहाँ उस वस्तु में अन्तर्यामी और शरीरि के रूप में स्थित भगवान् भी उस शब्द के अन्तिम अभिप्राय हैं। शरीर को बताने वाला शब्द उसके शरीरि से सर्वथा असम्बद्ध नहीं हो सकता। **सर्ववेदवेद्यत्व।** समस्त वेदों द्वारा उनका ज्ञेय होना। गीता का वचन है—**वेदैश्च सर्वैरहमेव वेद्यः।**—‘समस्त वेदों से जानने योग्य मैं ही हूँ।’ कुछ वैदिक वाक्य सीधे भगवान् के स्वरूप, दिव्यरूप, गुण, विभूति, ऐश्वर्य और कर्म का वर्णन करते हैं; कुछ अग्नि, सूर्य, चन्द्र, इन्द्र आदि देवताओं तथा उनके लिए किये गये यज्ञ-हविष्यादि का। किन्तु इन सबके भी अन्तर्यामी ईश्वर होने से वैदिक आराधना का अन्तिम आश्रय वही है। इस अर्थ में सर्ववेदवेद्यत्व किसी पृथक् जीव का स्वातन्त्र्य नहीं बनता।
+
+**सर्वलोकशरण्यत्व।** समस्त लोक के प्राणियों के लिए शरण होने का धर्म। श्रीभाष्यकार द्वारा प्रयुक्त **अनालोचितविशेषाशेषलोकशरण्यत्व** का तात्पर्य यह है कि शरणागत के कुल, गुण और आचरण में न्यूनता देखकर भगवान् उसे केवल उसी आधार पर अस्वीकार नहीं करते। प्रपत्ति में सर्वाधिकारित्व का पूर्व में इसी रूप में प्रतिपादन हुआ है। टीकाकार यहाँ उस मत की चर्चा भी करता है जिसमें कुछ जीवों को सर्वथा अनन्त-संसारी और कुछ को नित्य नरकवासी कहा जाता है। उस पक्ष में गीता के **तानहं द्विषतः क्रूरान् संसारेषु नराधमान् ... क्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु** तथा **आसुरीं योनिमापन्ना मूढा जन्मनि जन्मनि ... ततो यान्त्यधमां गतिम्** (गीता १६.१९–२०) जैसे वचनों से निष्कर्ष निकाला जाता है कि कुछ का मोक्ष कभी नहीं होगा। ऐसा भी तर्क दिया जाता है कि यदि सब मुक्त हो गये तो लीलाविभूति में जीव ही न रहेंगे। टीकाकार के अनुसार यह सर्वथा सिद्ध निष्कर्ष नहीं है: दीर्घकाल तक संसारी होने से उपासना या शरणागति का अवसर सदा के लिए निषिद्ध सिद्ध नहीं होता; ईश्वर की कृपा प्राप्त होने की सम्भावना अस्वीकार करने का प्रमाण नहीं। ‘नित्यसंसारी’ शब्द का प्रयोग अब तक और अत्यन्त दीर्घकाल तक संसार में रहने वाले के लिए हो सकता है; ‘भाविसंसारनिरपेक्ष’ वह होगा जो उपाय प्राप्त करके आगे मुक्त हो। मुक्त और नित्य जीव पाप-पुण्य से असम्बद्ध असंसारी हैं। संसार की वर्तमान दशा को सदा के लिए कठोर अपरिवर्तनीय नियति मान लेना भगवान् की निष्कारण कृपा और समदर्शिता की व्याख्या में बाधक होगा। यहाँ यह टीकाकार का सिद्धान्तार्थ-विवेचन है; भगवद्गीता के उपर्युक्त कठिन श्लोकों को उद्धृत करने वाले दूसरे व्याख्याताओं का मत भी पृथक् रूप में बताया गया है।
+
+**सर्वमुमुक्षूपास्यत्व।** प्रत्येक मोक्षार्थी के लिए अन्तिम उपास्य होना। भक्तियोग का विधिपूर्वक अनुष्ठान कुछ वर्णाधिकारों से सम्बद्ध बताया गया हो, तब भी शरणागति करने वाले दूसरे मुमुक्षुओं के लिए भगवद्विषयक प्रेम और अन्तिम ध्येय का अभाव नहीं होता। अतः भगवान् की मोक्षोपास्यता व्यापक है; अन्य किसी सीमित देवजीव को इस अर्थ में परमोपास्य नहीं कहा जाता। **सर्वफलप्रदत्व।** धर्म, अर्थ, काम और मोक्ष सहित सभी फल प्रदान करने की अन्तिम शक्ति। ब्रह्मा आदि किसी तपस्वी को धर्म-अर्थ-काम का फल देते हुए वर्णित हों, तो भी वह परमतत्त्व की अनुमति और व्यवस्था से है; मोक्ष उनके स्वतन्त्र अधिकार का फल नहीं। इस कारण लक्ष्मीपति ही समस्त पुरुषार्थों के अन्तिम प्रदाता हैं।
+
+**सर्वव्याप्तज्ञानानन्दस्वरूपत्व।** भगवान् का ज्ञानानन्दरूप स्वरूप सर्वव्यापक है। **यच्च किञ्चिज्जगत्सर्वं दृश्यते श्रूयतेऽपि वा। अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः।**—‘जगत् में जो कुछ देखा या सुना जाता है, उसके भीतर और बाहर सबमें नारायण व्याप्त हैं।’ जीव भी ज्ञानानन्दस्वरूप है, पर उसका स्वरूप अणुपरिमाण है; उसके धर्मभूतज्ञान का विस्तार और उसके अपने स्वरूप का विभुत्व एक बात नहीं हैं। मुक्ति में ज्ञान का पूर्ण प्रकाश होने पर भी जीव का स्वाभाविक अणुत्व निरस्त नहीं होता। **लक्ष्मीसहायत्व।** सृष्टि-स्थिति-लय, अन्तर्यामित्व, अवतार द्वारा धर्मस्थापना, आश्रितपालन और दुष्टनिग्रह आदि समस्त दिव्यकार्य में लक्ष्मी का नित्य सहचर्य। ‘आदि’ से भूदेवी-नीलादेवी का नायकत्व, अनन्तशयन, गरुडध्वज आदि अन्य विशिष्ट चिह्न भी समझे जाते हैं।
+
+भगवान् के ये विशिष्ट धर्म उनकी अवियुक्त सहधर्मिणी श्री के विषय में भी उस सम्बन्ध के अनुरूप समझे जाते हैं। उदाहरणार्थ, श्री के सर्वनियमन का वर्णन भगवान् के प्रति उनके विलक्षण वल्लभत्व अथवा उनके अनुमोदन से उनके अतिरिक्त अन्य सबको नियन्त्रित करने के रूप में किया जा सकता है। लक्ष्मीसहायत्व के स्थान पर श्री के लिए ‘सर्वेश्वरसहायत्व’ कहना उपयुक्त होगा। इस विवेचन का अभिप्राय श्री तथा भगवान् के अवियुक्त दिव्य सम्बन्ध को बताना है, साधारण मुक्त जीव को जगत् का दूसरा स्वतन्त्र नियन्ता बनाना नहीं।
+
+**मुक्त जीव के अपने स्वाभाविक धर्म**
+
+भगवान् की उपर्युक्त असाधारणताओं के विपरीत जीव के कुछ धर्म मुक्ति से भी नहीं मिटते। मूल में—[तमिल मूल का सम्भावित पुनर्लेखन] **முக்தனுக்கு ஆதேயத்வம், விதேயத்வம், சேஷத்வம், அணுத்வாதிகள் வ்யவஸ்திதங்கள்**—‘मुक्त के लिए आधेयत्व, विधेयत्व, शेषत्व, अणुत्व आदि नियत हैं।’ **आधेयत्व** का अर्थ है किसी अन्य अर्थात् ईश्वर पर आश्रित रहना; **विधेयत्व** उनका आदेश मानने योग्य होना; **शेषत्व** उनकी सेवा के लिए होना; **अणुत्व** आत्मस्वरूप का सीमित परमाणुपरिमाण होना। ‘आदि’ से संरक्षण के लिए आश्रितत्व तथा अन्य प्रकार की पारतन्त्र्यस्थिति भी आती है। ये धर्म बन्धन से पैदा नहीं होते, इसलिए बन्धन के नाश से नष्ट नहीं होते। ग्रन्थ पूर्व प्रतितन्त्राधिकर के आरम्भिक श्लोक में इनके लक्षण को देखने के लिए कहता है। मुक्ति इन सम्बन्धों को निर्मल एवं फलित करती है; जीव को स्वतन्त्र सर्वाधार या समस्त जगत् का अन्तर्यामी नहीं बनाती।
+
+**मुक्तात्मा की पुनरावृत्ति की शङ्का का निरसन**
+
+जीव का आधेयत्व, विधेयत्व, शेषत्व और पारतन्त्र्य मुक्ति में भी बना रहता है। इस पर प्रश्न किया जा सकता है: जो स्वतन्त्र नहीं, उसे किसी बाहरी कारण से फिर संसार में लौटा देना क्यों असम्भव हो? सम्पत्ति को एकत्र करना और विपत्ति को दूर करना पुरुषोत्तम के अतिरिक्त किसी के स्वतन्त्र वश में नहीं है। अतः मुक्तात्मा अपने आश्रयभूत ईश्वर के अधीन है, तब उसकी अनावृत्ति का निश्चय कैसे किया जाये? उत्तर यह है कि ऐसी पुनरावृत्ति करने वाला कोई कारण ही नहीं है। सम्भावना के सभी रूपों पर विचार किया जाना चाहिए: भगवान् अपना संकल्प बदलकर उसे लौटा दें; उनके प्रेम में अन्तर पड़ जाये; मुक्त अपने मन से लौटने की इच्छा करे; वह आज्ञालङ्घन करके दण्ड पाये; अथवा उसमें पुनः अज्ञान उत्पन्न हो। इन आशङ्काओं में से कोई भी सिद्ध नहीं होती।
+
+सबसे पहले भगवान् अपनी दी हुई मोक्षप्रतिज्ञा का खण्डन नहीं करते। परमशरणागत का ग्रहण करके उसे नित्यधाम में पहुँचाने के बाद ‘अब मैं इसे पुनः संसार में भेजूँगा’ ऐसा परिवर्तन उनकी सत्यसंकल्पता के विरुद्ध होगा। इस प्रसङ्ग में *परमसंहिता* का एक श्लोक उद्धृत है; उसका कुछ भाग मूल प्रति में विकृत है। उसमें परमतत्त्व की प्राप्ति करने वालों, तीव्र भक्तियोग से पहुँचे हुए भक्तों तथा न्यासरूप तप करने वालों की चर्चा है और आशयतः कहा गया है—**नित्यं मम किंकरा भवन्ति निरुपद्रवाः** [पाठ का सम्भावित पुनर्निर्माण]—‘वे सदा मेरे सेवक बनकर, उपद्रवरहित रहते हैं।’ यहाँ *तीव्रभक्ताः* भक्तियोगनिष्ठों को और *तपस्विनः* प्रपत्ति अथवा भरन्यासनिष्ठों को सूचित करता है। न्यास को दूसरे तपों से भी उत्कृष्ट बताने वाले वचन का यह सन्दर्भ है। **नित्यम्** से स्पष्ट है कि इस साधन से मुक्त होने पर फिर किसी संसारक्लेश की प्राप्ति नहीं होती। ईश्वर के द्वारा स्वीकृत भक्त और प्रपन्न दोनों के सम्बन्ध में नित्यत्व का यह कथन है।
+
+मुक्त अपनी इच्छा से भी वापस नहीं आता। मुमुक्षुदशा में ही साधक को ऐश्वर्य और कैवल्य में वैराग्य हो चुका था। ऐश्वर्य केवल अचेतनभोग, भौतिक सम्पत्ति, सत्ता आदि के फल का नाम है; कैवल्य परमात्मानुभव से पृथक् आत्मानुभव का नाम है। इन दोनों के सीमित तथा अल्पस्थिर स्वरूप और उनमें निहित दोष जानकर ही मुमुक्षु ने उन्हें छोड़ा। मुक्ति के पश्चात् तो साक्षात् ज्ञान में समस्त चिदचित् भगवान् के शरीररूप तथा उन्हीं को अपना अन्तरात्मा रखने वाले देखे जाते हैं। भगवान् से पृथक् किसी पदार्थ या आत्मा को स्वतन्त्र चरमभोग्य मानने का अवसर ही नहीं। धर्मभूतज्ञान की पूर्ण अभिव्यक्ति होने से मोक्ष से भिन्न पुरुषार्थों के दोष भी निरन्तर प्रत्यक्ष रहते हैं। जब संकुचित ज्ञानवाला मुमुक्षु ही उन फलों से विरक्त था, तब असङ्कुचित ज्ञानवाला मुक्त उनके लिए लौटने का विचार कैसे करेगा? परिपूर्ण, अनवधिक, निरतिशय ब्रह्मानन्द छोड़कर क्षणिक सुख के लिए संसारी हो जाना उसके अपने प्रयोजन के प्रतिकूल है।
+
+ग्रन्थ श्रीभाष्य के अन्तिम सूत्र-व्याख्यान का सहारा लेता है। उसमें बताया गया है कि अनादिकाल से प्राप्त, पार करना कठिन, सञ्चित कर्मरूप अविद्या का समूल नाश हो जाता है; आत्मा का निजस्वरूप प्रकट होता है; वह अनुपम ब्रह्मानुभवरूप आनन्द प्राप्त करता है और फिर लौटता नहीं। छान्दोग्य-श्रुति में उपासना और आयुष्य की समाप्ति के बाद ब्रह्मप्राप्ति बताकर कहा गया है—**ब्रह्मलोकमभिसम्पद्यते न च पुनरावर्तते**—‘वह ब्रह्मलोक को प्राप्त होता है और फिर नहीं लौटता।’ साधनावस्था में ‘आयुष्य-पर्यन्त’ उपासना की व्यवस्था और सिद्धावस्था की नित्यता को परस्पर मिलाना नहीं चाहिए। गीता में भी कहा है—
+
+**मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम्। नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः॥**
+
+‘मुझे पाकर और परमसिद्धि प्राप्त करके महात्मा लोग इस अनित्य, दुःखमय संसार में पुनः जन्म नहीं लेते।’ परमात्मा के स्वरूप का यथार्थज्ञान, उनसे घनिष्ठ प्रेम तथा उनकी अनन्य अभिलाषा प्राप्त कर लेने वाले फिर किसी संसारी शरीर के लिए प्रयत्न नहीं करते।
+
+श्रीभाष्य का एक अन्य उद्धरण आरम्भ में ‘जिसका कर्मबन्ध छिन्न हो चुका है और जिसका ज्ञान संकुचित नहीं रहा’ ऐसा कहता है। उसके अनुसार मुक्त के लिए परब्रह्म का अखण्ड अनुभव ही परमनिष्ठा और परमप्रियसुख है। उससे अधिक आनन्द देने वाले किसी दूसरे फल की सम्भावना नहीं रहती। अतः दूसरी वस्तु की अपेक्षा न होने से उसके लिए प्रयत्न भी नहीं होता; और प्रयत्न न होने पर दूसरे लोक में गिरने का प्रश्न नहीं। यह तर्क केवल ‘ईश्वर उसे जाने नहीं देंगे’ इतना नहीं, स्वयं मुक्त के अन्तःकरण का भी विवेचन है।
+
+अब भगवान् के संकल्प की चर्चा है। श्रीभाष्यकार कहते हैं कि सर्वथा सत्यसंकल्प परमपुरुष अपने परमप्रिय ज्ञानी को ग्रहण करके फिर कभी त्याग नहीं करते। वे अस्थिरचित्त साधारण मनुष्य की भाँति वचन बदलने वाले नहीं हैं। उद्धृत प्रतिज्ञाओं में एक का पाठ कुछ विकृत है—**मित्रभावेन सम्प्राप्तं न त्यजेयं कथञ्चन** [सम्भावित पाठ]—‘मित्रभाव से मेरे पास आये हुए को मैं किसी प्रकार न छोड़ूँगा।’ दूसरी सुप्रसिद्ध प्रतिज्ञा है—**अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतं मम**—‘मैं समस्त प्राणियों से अभय देता हूँ; यही मेरा व्रत है।’ जिस परमप्रिय को बहुत दिनों के बाद वैकुण्ठ में प्राप्त करके स्वयं भगवान् आनन्दित होते हैं, उस दुर्लभ अतिथि को फिर धकेल देना उनके सत्यसंकल्प और वात्सल्य दोनों का निषेध होगा। श्रीदेशिक भी कहते हैं कि इन आशङ्काओं का कोई कारण नहीं। इस प्रकार केवल ‘भगवान् स्वतन्त्र हैं; अतः चाहे तो मुक्त को लौटायें’ कहना उनकी अन्य सिद्ध विशेषताओं को अनदेखा करना है।
+
+फिर भी यह कल्पना उठ सकती है कि स्वयं मुक्त न चाहे, ईश्वर भी न चाहें, पर अज्ञान से उसका विवेक बिगड़ जाये और वह लौटने का अवसर बना ले। इसका उत्तर साधक और मुक्त के ज्ञान की दशाओं का तुलनात्मक विवेचन है। चित्, अचित् और ईश्वर—इन तीन तत्त्वों का यथार्थ ज्ञान; हेय तथा उपादेय का विवेक; गुरु का उपदेश; शास्त्र का अध्ययन; अपने अनुभव से पैदा हुआ वैराग्य—ये सब मुमुक्षुदशा में प्राप्त होते हैं। उस समय कर्मबन्ध के कारण ज्ञान में सङ्कोच, अवरोध, कभी विस्मृति और कभी न्यूनाधिक विकास होता है। किन्तु मुक्त में धर्मभूतज्ञान अपने स्वाभाविक विस्तार के साथ प्रकट हो जाता है। उसमें विच्छेद या सङ्कोच नहीं रहता। अतः जो सही ज्ञान पहले साधनरूप में था, वह अब अविच्छिन्न प्रत्यक्षता का रूप ग्रहण करता है। जिस अज्ञान को पुनरावृत्ति का कारण कहा जाये, उसका सम्भव ही नहीं; कारण न होने पर कल्पित कार्य भी नहीं।
+
+एक दूसरी ज्ञानविशेषता भगवद्विषयक है। मुमुक्षु ने शास्त्र और गुरु से भगवान् के अतुलनीय स्वरूप, रूप, गुण तथा विभूति को जाना और उनमें प्रीतिरूप भक्ति का विकास किया। मुक्ति में इन अप्राकृत विशेषताओं का प्रत्यक्षदर्शन होता है; उसकी प्रेममयी बुद्धि की पूर्णता प्रकट हो जाती है। तब क्षणमात्र का भगवद्वियोग भी उसके लिए असह्य है। मूल में इस प्रेम का जलप्रवाह से दृष्टान्त है। प्रबल बाढ़ किनारों को लाँघकर उनसे ऊँची भूमि पर भी चढ़ जाती है; उसी प्रकार मुक्त का भगवद्विषयक प्रेम अपनी समस्त लौकिक सीमाएँ पार कर जाता है। उसमें परमात्मा के प्रति अप्रीति के लिए कोई स्थान नहीं। यह दृष्टान्त जल की अनियन्त्रित विनाशलीला का नहीं, सीमाओं को अतिक्रमित करती प्रेमाधिकता का है।
+
+भगवान् की ओर से भी यही प्रेम है। गीता का वचन—
+
+**तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते। प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः॥**
+
+‘उनमें नित्ययुक्त और एकभक्तिवाला ज्ञानी विशेष है; मैं ज्ञानी को अत्यन्त प्रिय हूँ और वह भी मुझे प्रिय है।’ चार प्रकार के भक्तों में आर्त, अर्थार्थी, जिज्ञासु और ज्ञानी की चर्चा के उपरान्त यह निर्णय है। प्रथम तीन के लिए किसी विशेष लाभ की प्राप्ति सामने रहती है; ज्ञानी के लिए स्वयं भगवान् ही प्रयोजन हैं। अतः उसकी भक्ति फल की प्राप्ति से समाप्त नहीं होती। ‘नित्ययुक्त’ के लिए यही कारण है। दूसरे भक्तों की विशिष्ट अभिलाषा पूरी हो जाने पर उस अभिलाषा का साधन समाप्त हो सकता है, पर भगवान् को ही परमप्रिय मानने वाले की प्रीति नहीं। ‘अत्यन्त प्रिय’ कहने में भगवान् और भक्त के बीच परस्पर अतिशय प्रेम है; दूसरे प्रसङ्ग में पाण्डवों को प्राणप्रिय कहने वाला वचन भी याद किया गया है।
+
+इसका दृष्टान्त देने के लिए राम के भक्त का यह कथन उद्धृत है कि ‘आपमें मेरा स्नेह सदैव स्थिर है; मेरी भक्ति नियत है; मन किसी अन्य वस्तु की ओर नहीं जाता’ [उद्धरण का कुछ अंश मूल में अस्पष्ट है]। प्रह्लाद के विषय में भी कहा गया है कि उनका मन श्रीकृष्ण के ध्यान में इतना तल्लीन था कि उन्हें सर्पादि के द्वारा दिये गये शरीरकष्ट का अनुभव अपनी भगवत्स्मृति को हटाने वाला न हुआ। दारुण प्रहार के बीच भी वे उसी स्मरण के आनन्द में स्थित रहे। प्रह्लाद के लिए भगवान् ने जो अद्भुत विशेष अवतार ग्रहण किया, वह उनके प्रति भगवान् के प्रेम का भी प्रत्यक्ष उदाहरण है। अतः यहाँ प्रेम की बाढ़ का अर्थ वही भक्त-भगवान् का परस्पर अनन्य अनुराग है।
+
+इस कारण यह भी नहीं कहा जा सकता कि ‘भगवान् की स्वतन्त्र इच्छा हो तो वे मुक्त को वापस भेज देंगे’। मुक्त को लौटाने में उनके लिए कोई लाभ नहीं, उनके अनन्त प्रेम के अनुकूल कोई कारण नहीं और उनके दिये हुए अभय तथा सत्यवचन के अनुकूल भी नहीं। फिर प्रश्न है: यदि मुक्त कभी आज्ञा का उल्लङ्घन करे, तब भगवान् अप्रसन्न होकर उसे दण्डस्वरूप लौटा सकते हैं? इसका उत्तर है कि मुक्तावस्था में आज्ञालङ्घन होता ही नहीं। शास्त्र के विधि-निषेध से नियन्त्रित होने की साधनावस्थावाली स्थिति—*शास्त्रवश्याधिकार*—ज्ञान के सङ्कोचवाले संसारी जीव से सम्बद्ध है। जहाँ ठीक क्या है यह प्रत्यक्ष ज्ञात नहीं, वहाँ वेद आज्ञा देता है और निषेध करता है। उसी दशा में अज्ञानवश उसका लङ्घन सम्भव होता है।
+
+मुक्त को सब बातों का साक्षात्कार है। शास्त्र ने जिसे समझाने के लिए उपदेश दिया था, वह उसके ज्ञान में प्रत्यक्ष हुआ। अतः उस पुराने शास्त्रवश्याधिकार का प्रयोजन पूर्ण हो जाता है। इसका अर्थ यह नहीं कि वह स्वेच्छाचारी होकर भगवान् की मर्यादा को तोड़ता है। इसका उल्टा अर्थ है—भगवान् को जो प्रिय है वही मुक्त को प्रिय होता है; उनकी इच्छा के विरुद्ध कोई आचरण उसमें उत्पन्न नहीं हो सकता। तब अप्रसन्नता का हेतु कहाँ? मूल के शब्दों में [सम्भावित तमिल पुनर्लेखन] **ஈச்வராபிமதத்துக்கு விபரீதமான அனுஷ்டானம் இல்லை**—‘ईश्वर की अभिमत बात के विरुद्ध अनुष्ठान नहीं है।’ मुक्त पहले से अविद्याजनित पापशेषरहित भी है। इसलिए न किसी पूर्व अपराध से और न किसी नये अपराध से दण्ड का प्रश्न बनता है।
+
+भगवान् स्वयं भी अनुचित ढङ्ग से शासन करने वाले अभिमानी सांसारिक अधिकारी नहीं हैं। वे अपने दिये हुए विधि-निषेध के प्रति सत्यनिष्ठ हैं, और लोक में अपने ऊपर अनुचित दोष लगने का अवसर नहीं देते। श्रीराम की मर्यादा तथा स्यमन्तकमणि-वृत्तान्त को इसी का दृष्टान्त बताया गया है। अन्यथा उनके ऊपर वैषम्य और नैर्घृण्य का आरोप आ सकता था। केवल सार्वभौम प्रभुता का उल्लेख करके न्याय और करुणा के इन गुणों को निरस्त नहीं किया जा सकता। जिस अवस्था में अपराध का कारण ही नहीं, वहाँ अपराधजनित दण्ड से पुनरावृत्ति का विचार भी निराधार है।
+
+इन सब शङ्काओं और उनके समाधानों से एक बात स्पष्ट की जाती है: **परिपूर्ण ब्रह्मानुभव से प्रवाहित भगवत्कैङ्कर्य ही मोक्षरूप पुरुषार्थ की परिपक्व अभिव्यक्ति है।** परमपद में भगवान् के प्रिय प्रत्येक प्रकार की सेवा करते हुए उनके सम्पूर्ण स्वरूप, गुण, विभूति और ऐश्वर्य का अनुभव—दोनों एक ही सिद्धावस्था के पक्ष हैं। मुक्त को प्राप्त होने वाला यह मोक्ष नित्य है। जो भेद यह कहकर किया जाता है कि भक्तियोगी को ब्रह्मानुभव मिलेगा, पर प्रपन्न को केवल सेवा मिलेगी और ब्रह्मानुभव नहीं—टीकाकार उसे स्वीकार नहीं करता। ‘कैङ्कर्यपर्यन्त’ का पद इसलिए है कि भगवदनुभव के साथ उससे जन्मने वाला अनन्त सेवासुख भी अनिवार्य रूप से समझा जाये; दोनों को अलग न किया जाये।
+
+अन्तिम ब्रह्मसूत्र में बादरायण कहते हैं—**अनावृत्तिः शब्दादनावृत्तिः शब्दात्।**—‘पुनरावृत्ति नहीं है, क्योंकि श्रुति ऐसा कहती है; पुनरावृत्ति नहीं है, क्योंकि श्रुति ऐसा कहती है।’ इस पुनरुक्ति में निष्कर्ष की दृढ़ता है। छान्दोग्य के अन्त में भी **न च पुनरावर्तते न च पुनरावर्तते**—‘वह फिर नहीं लौटता, फिर नहीं लौटता’—दो बार कहा गया है। श्रीभाष्य में इन आशङ्काओं पर विस्तार से विचार किया गया है। देशिक द्वारा सूत्र का उल्लेख करते समय भाष्य का प्रत्येक तर्क दोहराया न जाना भाष्य की उपेक्षा नहीं है; श्रीरामानुज की स्थापित व्याख्या और उसे परम्परा से प्रकट करने वाले आचार्यों का आशय उसमें स्वीकार किया गया है। इसी गुरु-परम्परा के उपकार का स्मरण करते हुए आगे पूर्ण ब्रह्मानुभव की नित्य परिणति का काव्यात्मक वर्णन किया जाता है।
+
+**परिपूर्ण अनुभव और नित्यकैङ्कर्य पर आल्वार की दिव्यसूक्ति**
+
+अब एक *तिरुवाय्मोळि* का पाशुर उद्धृत कर पूर्वोक्त सिद्धान्त को अनुभवपूर्ण शैली में कहा जाता है। मूल तमिल इस प्रति में कन्नड-लिप्यन्तरण से प्राप्त होता है और कई शब्द क्षतिग्रस्त हैं। कुछ पहचानने योग्य पद [सम्भावित तमिल पुनर्लेखन] इस प्रकार हैं—**ஏறி எழிற்பதம் ... நாறு துழாய் முடி நாதனை நண்ணி அடிமையில் ... மாறு தலின்றி மகிழ்வே ... போகத்து மன்னுவமே.** आशय है: ‘दिव्य, सुशोभित परमपद में पहुँचकर, सबका परमहित करने वाले, सुगन्धित तुलसी से विभूषित मुकुटधारी स्वामी को प्राप्त होकर, अविच्छिन्न आनन्द तथा उनकी सेवा में सदैव स्थित होंगे।’ जिस अन्तरवर्ती पद में आचार्यों के समूह और उनके नूपुरयुक्त चरणों का उल्लेख है, उसका अक्षरपाठ यहाँ टूटा हुआ है; उस रिक्ति में किसी दूसरी प्रति का पूरा पाशुर बिना सूचना नहीं जोड़ा गया है।
+
+टीकाकार पद-पद का अभिप्राय बताता है। **ஏறி**—‘चढ़कर पहुँचना’; इससे पूर्वोक्त अर्चिरादिमार्ग की यात्रा समझ में आती है। **எழிற்பதம்**—‘अत्यन्त रमणीय पद’; इससे सर्वाभीष्टवर्षक परमधाम। **நாறு துழாய் முடி நாதனை**—‘सुगन्धित तुलसीवाले मुकुट के स्वामी’; उनकी रमणीयता और समस्त विभूतियों पर अधिकार दोनों इसमें सूचित हैं। **நண்ணி**—‘समीप प्राप्त होकर’; यह केवल दूर से भगवान् का दर्शन नहीं, उनकी प्रत्यक्ष प्राप्ति है। **அடிமை**—‘दासत्व, कैङ्कर्य’; यह मुक्ति का ऐसा उपभोग है जिसमें स्वामी के लिए सेवा करने का अधिकार भी सम्मिलित है। हमें जो अंश इतने दिन संसार में रहते हुए प्राप्त नहीं हुआ, अब वह हमारा यथोचित दायभाग बनकर मिलता है। संसार में भटकने के कारण जो सेवा अधूरी थी, वहाँ उसके लिए कोई अवरोध नहीं। ‘परिवर्तनरहित’, ‘आनन्द में बढ़ते हुए’ और ‘सदा स्थिर’ जैसे पद सेवा के अविच्छेद, अनुभव की निरन्तरता और पुनरावृत्ति के अभाव को व्यक्त करते हैं।
+
+यहाँ आचार्यों के चरणों को क्यों स्मरण किया गया? परमात्मा का अनुभव उनकी प्रियजनमण्डली से अलग होकर किसी एकाकी भोग में सीमित नहीं होता। आचार्य तथा भागवतों की सेवा भगवत्कैङ्कर्य की परम परिपक्वता है। शबरी-वृत्तान्त का स्मरण किया जाता है। श्रीराम के सौम्य, अनुग्रहपूर्ण कटाक्ष से स्वयं को शुद्ध और कृतार्थ जानकर शबरी कहती है कि मैं अब निष्पाप होकर श्रेष्ठ लोक प्राप्त करूँगी। तत्पश्चात् वह उन तपस्वियों के लोक को पाने की अनुमति माँगती है जिनकी वह परिचारिका रही थी। मातङ्गादि महर्षि उसके गुरु थे; उनकी सेविका होकर ही उसका जीवन बीता था। श्रीराम उसके निवेदन पर प्रसन्न होते हैं और वह तेजोमय लोक में प्रवेश करती है। टीकाकार के अनुसार भगवत्प्राप्ति से पूर्वगुरु के प्रति कृतज्ञता या उनके चरणों में सेवा का सम्बन्ध कट नहीं जाता। उस सम्बन्ध की शुद्ध, नित्य अभिव्यक्ति ही वहाँ मिलती है।
+
+इसके समर्थन में दूध और चीनी का दृष्टान्त है। दूध अपने आप में भी मधुर एवं रुचिकर है; उसमें चीनी मिल जाने पर विशेष स्वाद उत्पन्न होता है। उसी प्रकार भगवद्सेवा स्वयं भोग्य है; भागवतसेवा उससे जुड़ने पर स्वयं सेवक को भी और स्वामी को भी विशिष्ट आनन्द देती है। यहाँ के भगवद्भागवतकर्म में भी यही बात है और परमपद में भी। शरीर छूटने के बाद भी आचार्यचरणों की सेवा के लिए स्थान है; इसलिए आचार्य के तिरुवडि अर्थात् पवित्र चरणों की प्राप्ति को भी मुक्तिफल कहा जाता है। भगवान् की सेवा भागवतों की सेवा में समाप्त या परिपूर्ण होती है, न कि उससे रुद्ध हो जाती है।
+
+*एळिल्पदम्* का दूसरा अर्थ है स्वयंप्रकाश परमधाम। इस दिव्यधाम की स्वाभाविक ज्योति पर पूर्वाधिकारों में भी विचार हुआ है। **आदित्यवर्णं तमसः परस्तात्**—‘आदित्य के समान ज्योतिमान्, अन्धकार से परे’—तथा हिरण्मय दिव्यलोक के वचनों से उसकी अद्भुत प्रभा दिखायी जाती है। अन्य उद्धरणों में वह सूर्य और अग्नि के सम्मिलित तेज से भी अधिक उज्ज्वल, देवगण के लिए भी दुर्लभ दृष्टि का विषय कहा गया है। यह भौतिक दीपक से प्रकाश पाने वाला लोक नहीं। जिस परमपुरुष ने शरणागत को स्वीकार किया और अर्चिरादिपथ से ले जाने का विधान किया, वही वहाँ प्रवेश भी कराते हैं। **यमेवैष वृणुते तेन लभ्यः**—‘जिसे वह चुनता है, उसे ही प्राप्त होता है’—श्रुति उनकी कृपामयी ग्रहणशीलता का स्मरण कराती है।
+
+‘सबका हित करने वाला’ यह विशेषण भी स्वतन्त्र अर्थ रखता है। परमात्मा जीवों को शरीर, इन्द्रियाँ, शास्त्र और आचार्य उपलब्ध कराते हैं, जिससे वे उपाय का अनुष्ठान कर सकें। उनका व्रत **अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतं मम**—‘समस्त प्राणियों से अभय देना मेरा व्रत है।’ वे सबके शरण तथा सुहृद् कहे गये हैं। फिर भी अनेक जीव दीर्घकाल तक संसार में क्यों रहते हैं? टीकाकार उत्तर देता है कि उनके कर्मप्राबल्य और उपाय का अवलम्बन न होने से उनकी वर्तमान दशा बनी रहती है। इससे भगवान् की ओर से आश्रित को ग्रहण करने की इच्छा शून्य नहीं हो जाती। वे छोटे-से अनुकूल आचरण से भी अतीव प्रसन्न होते हैं। उद्धृत वचन का एक भाग क्षतिग्रस्त है, पर अभिप्राय है—‘किसी प्रकार की अल्प-सी सेवा कर देने पर भी वे प्रसन्न हो जाते हैं।’ सुदामा अथवा कुचेल के क्षुद्र अर्पण को अत्यन्त प्रेम से स्वीकार करने का वृत्तान्त इसी का उदाहरण है। उपहार का भौतिक आकार छोटा होने से उसका भक्तिप्रद मूल्य भी छोटा हो, ऐसा नहीं।
+
+मुकुट में तुलसी की माला धारण करने वाले प्रभु को ‘हमारा नाथ’ कहने से जीव और भगवान् का नित्य सम्बन्ध भी प्रकट होता है। सभी जीव उनके पुत्रवत् हैं; उनके लिए जो हितकर दायभाग नियत है, वह सम्पूर्ण विभूति-विशिष्ट भगवान् के अनुभव और उनके कैङ्कर्य का साम्राज्य है। सुगन्धित तुलसी से सर्वगन्धत्वादि माधुर्य और मुकुट से सर्वविभूति पर शासन का भाव निकाला जाता है। वे परमशेषी हैं, अतः सबकी सेवा के प्राप्तकर्ता हैं। **அடிமை** का उल्लेख यह स्पष्ट करने के लिए है कि भगवदनुभव के साथ स्वामी की सेवा करना भी उसी दायभाग का अंश है।
+
+गुरुमण्डली का स्मरण उपकृतज्ञता से है। आचार्य के करुणामय प्रयत्न और उपदेश से शिष्य ने साधन समझा तथा परमश्रेयस् प्राप्त किया। उसकी सिद्धि देखकर आचार्य आनन्दित होते हैं कि शिष्य के लिए किया हुआ उपकार सफल हुआ। इसलिए उनके चरणों में सेवा भी आनन्द का विषय है। चरणों के नूपुर-शब्द को विशेष रूप से वर्णित किया जाता है। आचार्य ने अपने तर्क और शास्त्रीय विवेचन से परस्परविरोधी अपसिद्धान्तों का निरसन किया; इसलिए उनके नूपुर की ध्वनि को विजय के शुभ घोष से तुलना दी गयी है। *सङ्कल्पसूर्योदय* के पद्यों में विजय प्राप्त करने वाले शिष्य या आचार्य को राजा द्वारा पादाभरण भेंट करने का कविकल्पित प्रसङ्ग है। यहाँ छपे उन संस्कृत पद्यों में अनेक अक्षर अस्पष्ट हैं। टीका उन्हें सम्पूर्ण निश्चित पाठ मानकर पुनर्लेखित करने की अपेक्षा उनके मुख्य अर्थ—आचार्य की सिद्धान्तविजय के गौरव—पर ध्यान देती है।
+
+‘परिवर्तन न हो’ और ‘आनन्द में स्थिर रहें’ इन पदों का एक और अर्थ है। परमपद में भगवान् की सेवा करते हुए उनका अनुभव टूटता नहीं; और उनके अनुभव में स्थित रहकर सेवा की प्रवृत्ति समाप्त नहीं होती। आचार्य तथा भागवतों के प्रति सेवा भगवान् की सेवा से अलग पड़ने वाला कोई प्रतिद्वन्द्वी कर्म नहीं है। अतीत में सिद्ध किये हुए *अनावृत्ति* के तत्त्व को भी यहाँ ‘स्थिर रहना’ शब्द पुनः दिखाता है। अतः एक ही पाशुर से परिपूर्ण भोग्य, बहुविध कैङ्कर्य, गुरुकृतज्ञता और सिद्धावस्था का नित्यत्व प्रतिपादित होते हैं।
+
+**ब्रह्मानुभव से निकली सेवातरङ्गमाला की प्रार्थना**
+
+मुक्तिफल का विवेचन कर देने पर देशिक उसमें अपनी उत्कट अभिलाषा भी प्रकट करते हैं। समापन-श्लोक में कुछ पठनीय पद हैं—**अनिश्रान्तश्रद्धाशतकलहकल्लोल ... मुनिसिद्धादिसुलभाः ... मधुक्षीरन्यायस्वगुणविभवासञ्जनक ... महानन्दब्रह्मानुभवपरिवाहा बहुविधाः॥** [संयुक्त पाठ में अनेक अक्षर अस्पष्ट हैं; ‘विषमाः’ आदि पाठान्तर भी दिया गया है]। इसका भाव है—‘परमब्रह्म के गुण, विभूति और महा-आनन्द का जिस प्रकार मधु और दूध का संयोग विशेष आस्वाद उत्पन्न करता है, उस प्रकार पूर्ण अनुभव होता है; उससे प्रवाहित अनेक रूप की सेवाएँ मेरे मन में प्रकट हों। उनमें अनवरत और बहुविध श्रद्धा की तरङ्गें उठती रहें; वे मुनियों, सिद्धों तथा उनके सदृश भागवतों को सहज प्राप्त होने वाली हों।’ प्रार्थना भावी सिद्धि के प्रति वर्तमान जीवन में ही अनवरत उत्साह उत्पन्न करने की है।
+
+यहाँ सेवा का निर्देश मूलमन्त्र और द्वयमन्त्र के **नारायणाय** पद की चतुर्थी में अन्तर्निहित है—‘नारायण के लिए’। भगवान् का अनुभव प्राप्त करके उनके लिए अनुकूल कर्म करना ही उस चतुर्थी की चरम अभिव्यक्ति है। सेवा बहुविध है: छत्र धारण कराना, पंखा करना, चामर डुलाना, सामगानादि से स्तोत्र करना, स्थान तथा अवसर के अनुरूप और भी प्रकार की सेवाएँ। इनके प्रति मेरी चित्तवृत्ति सदा उत्कण्ठित रहे, यही प्रार्थना है। ये केवल क्रिया की बाहरी विधाएँ नहीं; उनका आन्तरिक तत्त्व भगवान् को सुख पहुँचाने की अभिलाषा है।
+
+पहला विशेषण **अनिश्रान्तश्रद्धाशतकलहकल्लोल** है। *श्रद्धा* यहाँ कर्म को ठीक तरह सम्पन्न करने की भक्तिपूर्वक दृढ़ रुचि तथा उत्साह है। कई मुक्तों को एक ही सेवा करने की इच्छा हो सकती है, या प्रत्येक को हर सम्भव सेवा में अग्रणी बनने की उत्कण्ठा हो सकती है। मानो सभी कह रहे हों, ‘सब मैं करूँ।’ इस प्रकार शतशत अभिलाषाएँ पैदा होती हैं। उनमें *कलह* शब्द आता है, किन्तु वह द्वेष अथवा ईर्ष्यापूर्ण झगड़ा नहीं। ईर्ष्या का आधार अज्ञान और अभाव है, जिसका वहाँ स्थान नहीं। यह परस्पर शुभ स्पर्धा का हर्षपूर्ण कोलाहल है। *कल्लोल* नदी की एक के बाद दूसरी उठती लहर है; उसी प्रकार नयी-नयी सेवाउत्सुकता प्रकट होती रहती है। *कलुष* कहने से जल के हिलते हुए तल का रूपक है, कोई नैतिक मलिनता नहीं। पाठान्तर में *विषमाः* पढ़ने पर तरङ्गों की विषम-ऊँचाई अथवा प्रकारान्तर सूचित होते हैं; उस अवस्था में भी दोष की कल्पना नहीं करनी चाहिए।
+
+दूसरा विशेषण **मुनिसिद्धादिसुलभाः** है। पराशर, व्यास, शुक तथा सनकादि मुनियों; अनन्त, गरुड, विष्वक्सेन आदि नित्यसूरियों; और ‘आदि’ से आल्वार, आचार्य तथा मुक्तभागवतों के लिए ये सेवाएँ सहज उपलब्ध हैं। ‘सहज’ का अर्थ यह नहीं कि किसी भी सांसारिक आकाङ्क्षी को बिना उपाय और अनुग्रह के वे उपलब्ध हैं। गीता कहती है—
+
+**मनुष्याणां सहस्रेषु कश्चिद्यतति सिद्धये। यततामपि सिद्धानां कश्चिन्मां वेत्ति तत्त्वतः॥**
+
+‘हजारों में कोई एक सिद्धि के लिए प्रयत्न करता है; प्रयत्नशील सिद्धों में भी कोई विरला मुझे यथार्थतः जानता है।’ इसलिए पूर्णज्ञानियों को सहज मिलने वाला यह अनन्त सेवासौभाग्य अभी दुर्लभ हो सकता है। देशिक उसके प्रति वैसी ही स्थिर उत्कण्ठा की याचना करते हैं जैसी उन आदर्श महात्माओं में है।
+
+तीसरा विशेषण **मधुक्षीरन्याय** है। मधु मधुर है और क्षीर भी मधुर; उनका सम्मिश्रण विशेष स्वाद उत्पन्न करता है। इसी प्रकार परब्रह्म अपने आप में पूर्ण हैं; उनके दिव्य कल्याणगुण, रूप, अनन्त विभूतियाँ और ऐश्वर्य भी सर्वोत्कृष्ट हैं। उन समस्त विशेषणों से विशिष्ट एक परब्रह्म का अनुभव अत्यन्त परिपूर्ण होता है। कुछ व्याख्याकार ‘स्वगुणविभव’ को मुक्तात्मा के प्रकाशित अपहतपाप्मत्वादि गुणों का भी बोधक मानते हैं, जबकि अन्य व्याख्याकार भगवान् के स्वगुण और विभूति को इसका प्रधान विषय कहते हैं। टीका इन व्याख्याओं का उल्लेख करके विवक्षित अर्थ निर्धारित करती है। दोनों में भगवान् का अनुभव और उससे प्रवाहित कैङ्कर्य अलग-अलग पुरुषार्थ नहीं बनते।
+
+ब्रह्मानन्द को **महानन्द** क्यों कहा? तैत्तिरीयोपनिषद् पहले मनुष्यानन्द की कल्पना करके क्रमशः उससे सौगुना उच्च आनन्द बताती चलती है, किन्तु ब्रह्म का आनन्द किसी सीमित गणना में नहीं आता। वह कहती है—**यतो वाचो निवर्तन्ते अप्राप्य मनसा सह**—‘जिसको पहुँच न सकने से वाणी मन के साथ लौट आती है।’ इस आनन्द की मात्रा न भाषा बाँध सकती है और न कल्पना। ज्ञेय के रूप में ब्रह्म अनन्त हैं; उनके गुण, रूप, विभूति और ऐश्वर्य की परिपूर्णता उस अनुभव का विषय है। ऐसी आनन्दधारा का प्रवाह ही सेवा के अनेकरूप हैं। वह देश, काल और अवसर के अनुसार बिना अन्त के आगे बढ़ती है। इसलिए अन्तिम प्रार्थना अभी से उसी नित्यसेवा की आकाङ्क्षा को जगाने की है।
+
+समापन में पूरे अधिकार का तात्पर्य फिर कहा गया है। मुक्त को शुभगुण, दिव्यविग्रह और समस्त विभूति-विशिष्ट परब्रह्म का अनुभव होता है। यह केवल किसी एक साधन के अनुयायी का फल नहीं, विधिपूर्वक प्राप्त मुक्ति की सामान्य परिपूर्णता है। परिपूर्ण अनुभवरस से स्वामी के प्रिय अनगिनत कैङ्कर्य उत्पन्न होते हैं। ऐसी प्राप्ति की त्वरित अभिलाषा मन में प्रकट हो, यही उपसंहार का प्रयोजन है। इसके बाद ग्रन्थकार को कवितार्किकसिंह, सर्वतन्त्रस्वतन्त्र वेदान्ताचार्य श्रीवेङ्कटनाथ कहकर इस ग्रन्थ के **परिपूर्णब्रह्मानुभवाधिकार** का समापन सूचित किया गया है। मन्त्रवत् नमस्कार आता है—**श्रीमते निगमान्तमहादेशिकाय नमः**—‘श्रीमान् निगमान्तमहादेशिक को नमस्कार।’
+
+**अर्थानुशासनभाग का उपसंहार: समस्त अधिकारों का पुनरवलोकन**
+
+अन्त में एक श्लोक से पूर्वोक्त बाईस अधिकारों का क्रमपूर्वक सारार्थ स्मरण कराया जाता है। आरम्भ के प्रधानप्रतितन्त्राधिकार से लेकर अभी समाप्त हुए परिपूर्णब्रह्मानुभवाधिकार तक तत्त्व, हित और पुरुषार्थ का निर्णय किया गया है—यथार्थ पदार्थ कौन-कौन हैं, उन्हें प्राप्त करने का हितकारी साधन क्या है और अन्तिम प्राप्य फल कैसा है। इन अर्थों को रहस्यत्रय में अन्तर्निहित दिखाया गया। अब वे पृथक् शिक्षाओं के समान विस्मृत न हो जायँ; शिष्य उनका एक साथ, क्रमबद्ध अनुसन्धान कर सके, इसलिए दीर्घ समासवाला श्लोक प्रस्तुत है। आरम्भ और अन्त के कुछ पद स्पष्ट हैं—**सन्दृष्टः ... सारवाग्वित् स्वपरनिशितधीः सङ्गजित् ... स्पष्टोपायोऽतिखिन्नः सपरिकरभरन्याससम्पन्नकृत्यः ... स्वावस्थार्हां सपर्याविधिमिह नियतं व्यागसं क्वापि बिभ्रत् ... निर्मुक्तस्थूलसूक्ष्मप्रकृतिरनुभवत्यच्युतं नित्यमेकः॥** [समासों की कुछ सन्धियाँ तथा मध्य के चरण मुद्रण में क्षतिग्रस्त हैं]। इस सम्पूर्ण वाक्य में एक दुर्लभ प्रपन्न ही कर्ता है। वह उपयुक्त आचरण को धारण करता हुआ अन्त में अच्युत का नित्य अनुभव करता है। प्रत्येक पद से पहले बताये गये एक या अनेक अधिकारों का अर्थ याद दिलाया जाता है।
+
+**एकः**—‘कोई एक, विरला’। गीता का **मनुष्याणां सहस्रेषु कश्चिद्यतति सिद्धये**—‘हजारों मनुष्यों में कोई एक सिद्धि के लिए प्रयत्न करता है’—यहाँ स्मरणीय है। अनुकूल गुरु की प्राप्ति, सही तत्त्वज्ञान, साधन के अनुरूप पात्रता, यथार्थ अनुष्ठान तथा परमप्राप्ति का संयोग अत्यन्त महत्त्वपूर्ण है। ‘विरला’ कहने का आशय यह नहीं कि किसी जन्मजात वर्ग को मुक्ति असम्भव घोषित की गयी; साधन और सिद्धि की उपलब्धि के दुर्लभ समग्र क्रम की ओर ध्यान दिलाया गया है। **अच्युतम्**—जिसका कुछ भी च्युत नहीं होता और जो अवाप्तसमस्तकाम है, ऐसा परमेश्वर। यह पद उस प्रभु के अविचल स्वरूप और उनके द्वारा दिये गये परिपूर्ण फल दोनों को सूचित करता है। **नित्यम्**—सदा; पुनर्जन्म और भगवदनुभव के विच्छेद का अभाव।
+
+**सन्दृष्टः**—‘जिस पर कृपाकटाक्ष किया गया’। बन्धनावस्था में ही सद्गुरु के अनुग्रहपूर्ण अवलोकन से उसके भीतर मोक्ष की भावना जागी। यह उपोद्घात में वर्णित प्रसङ्ग है। सत्त्वगुण तथा सत्सङ्ग की ओर जन्म से ही प्रवृत्ति, महापुरुषों से भेंट, शास्त्र की ओर ध्यान, और मुक्ति की चिन्ता—सबके पीछे भगवान् की कृपामयी व्यवस्था है। उद्धृत एक वचन का भाव है कि जिस पर मधुसूदन जन्म के समय से अनुकूल दृष्टि रखते हैं, वह सात्त्विक प्रवृत्ति और सत्पुरुषों के संसर्ग से मोक्षार्थी बनता है। फिर ऐसे गुरु की दृष्टि पड़ने से उसके पास सत्य को समझने का मार्ग आता है। अतः इस पद में केवल मनुष्य का अपना प्रारम्भिक उद्योग नहीं, साधनप्रवेश के पूर्व का भगवत्कृपाकटाक्ष भी स्मरित है।
+
+**सारवाग्वित्**—‘सारभूत वचन को जानने वाला’। सद्गुरु की शिक्षा से वह जानता है कि अनेक शास्त्रों का सार रहस्यत्रय में है और उन मन्त्रों के पदों का अर्थ क्या है। यह सारनिष्कर्षाधिकार की शिक्षा है। मनुष्य देह और इन्द्रियों में अन्य जीवों से तुलनीय हो सकता है, पर भगवान् ने उसमें विवेकयुक्त ज्ञान की विशेष सम्भावना रखी तथा उसके हित के लिए शास्त्र और उपदेशक उपलब्ध कराये। उसे इतना तो अवश्य पढ़ना और समझना चाहिए कि शास्त्र के प्रधान सिद्धान्त को पहचान सके। टीकाकार पूछता है: श्रुतियों में कहीं जीव और जगत् का भेद, कहीं परमात्मा से उनकी एकता, कहीं पूजा और कहीं निर्विकल्पता-सा कथन मिलता है; इनके बीच सामञ्जस्य किस प्रकार होगा? यदि समस्त चिदचित् को ईश्वर का शरीर और ईश्वर को उनका अन्तरात्मा जानें, तो भिन्नता और आश्रित-एकता के कथन अपने-अपने स्थान पर सत्य रहते हैं। श्रुति, स्मृति, सात्त्विक पुराण तथा इतिहास में भी तदनुसार सङ्गति स्थापित की जा सकती है। इस समन्वय को न पहचानने पर कुछ शास्त्रवचनों को असत्य मानकर दूसरे से बाधित करने की आवश्यकता प्रतीत हो सकती है; टीकाकार उसे भ्रामक पद्धति मानता है।
+
+**स्वपरनिशितधीः**—‘अपने तथा परमात्मा के सम्बन्ध में तीक्ष्ण, निर्णयात्मक बुद्धि रखने वाला’। *स्व* से आत्मा और उसके भोग्य अचेतन पदार्थों का बोध है; *पर* से परमेश्वर का। ज्ञान ऐसा होना चाहिए कि जीव, अचित् तथा ईश्वर की प्रकृति, धर्म, प्रवृत्ति और सम्बन्ध स्पष्ट हों। इससे प्रधानप्रतितन्त्र, तत्त्वत्रय, परदेवतापारमार्थ्य और सम्बन्धित अधिकारों का विषय समाहित होता है। बद्ध जीव अचित्संसर्ग से स्वयं को स्वतन्त्र कर्ता और भोक्ता समझता है, कभी अपने से पृथक् परमेश्वर को भी नहीं स्वीकारता। सही ज्ञान से वह जानता है कि परमात्मा उसका आधार, नियन्ता और शेषी है; कर्तृत्व और भोक्तृत्व भी उनके अधीन हैं। इसलिए मैं सर्वथा स्वतन्त्र नहीं; मेरे कार्यों का अन्तिम आश्रय स्वामी हैं, अतः मैं उन्हें समर्पित होकर उनके अनुग्रह का पात्र बनूँ—यह विचार उसके भीतर दृढ़ होता है।
+
+शास्त्रज्ञान की आवश्यकता अज्ञान, अन्यथाज्ञान और विपरीतज्ञान का निरसन करना है। मात्र कोई एक उद्धरण सुन लेने से ये तीनों दोष नहीं मिटते। साधक को *अर्थपञ्चक* के पाँच विषय समझने चाहिए: जिस परमात्मा को प्राप्त करना है उनका स्वरूप, प्राप्त होने वाले जीव का स्वरूप, उपायरूप साधन, प्राप्य फल और प्राप्ति के विरोधी। इसके साथ चित्, अचित् और ईश्वर के यथार्थ सम्बन्ध को जाने। कुछ मत श्रुतिवाक्यों का समन्वय न बनाकर उनके बीच परस्पर विरोध या बाध्यबाधकभाव कल्पित करते हैं; ऐसे मत ग्रहण करने से पूर्व भ्रम मिटने के स्थान पर नया भ्रम भी पैदा हो सकता है। इस टीका में सर्वशरीरि परमात्मा का सिद्धान्त प्रमुख समन्वयसूत्र है। इस ज्ञान द्वारा साधक को शास्त्रार्थ ठीक से ग्रहण कर अपने पारतन्त्र्य और सेवारूप स्वभाव को समझना है।
+
+यहाँ परदेवता का निर्णय भी आता है। शास्त्रों के अनुसार किसे अपना परमशरण और मोक्षदाता माना जाये? टीकाकार के मत में श्रीमन्नारायण ही परमदेवता हैं। ब्रह्मा, रुद्र, इन्द्र आदि कोई दूसरे, स्वतन्त्र मोक्षदाता नहीं। परमदेवता के स्वरूप और अपने शेषत्व को जानकर ही हितरूप उपासना या शरणागति की ओर बढ़ना चाहिए। केवल ‘सत्य क्या है’ जानना पर्याप्त नहीं; ‘मेरे लिए क्या उचित है’ तथा ‘मुझे क्या छोड़ना है’ इस विवेक को भी जीवन में उतारना है।
+
+**सङ्गजित्**—‘आसक्ति पर विजय प्राप्त करने वाला’। इससे मुमुक्षुत्वाधिकार स्मरण होता है। सांसारिक ऐश्वर्य, स्वर्गसुख और कैवल्य की इच्छा को अनन्त भगवत्प्राप्ति के सामने रखकर देखना चाहिए। ये फल अल्पस्थायी हैं अथवा परमभोग्य के समग्र अनुभव से वञ्चित रखते हैं। सांसारिक सुख के बाद दुःख आता है; केवल आत्मानुभव भी भगवद्भागवतकैङ्कर्य का स्थान नहीं ले सकता। अतः साधक की ममता वहाँ से हटती है और परमश्रेयस् की ओर मुड़ती है। इस वैराग्य का अभिप्राय जीवित रहते हुए आवश्यक कर्तव्य छोड़ना नहीं, सीमित सुख को अन्तिम लक्ष्य न मानना है।
+
+**नैकसंस्थः**—‘अधिकारी और साधन की अनेक विभाग-स्थितियों को ठीक जानने वाला’। इससे अधिकारीविभाग की शिक्षा आती है। यहाँ मुख्यतः भक्तियोग और प्रपत्ति, दो उपायों का विवेचन हुआ है; साधक को अपनी योग्यता समझनी चाहिए। **स्पष्टोपायः**—‘जिसे उपाय का स्पष्ट निर्णय है’। इससे उपायविभागाधिकार का अर्थ स्मरित होता है। व्यापक परम्परा में भक्तियोग की बत्तीस प्रकार की विधियों का उल्लेख है; शरणागति के प्रसङ्ग में स्वनिष्ठा, उक्तिनिष्ठा और आचार्यनिष्ठा की अवस्थाएँ बतायी गयी हैं। किस मार्ग में कौन अधिकार रखता है, कौन-सा साधन किससे अलग है, और क्या स्वीकारना चाहिए—इस विषय में बिना विचार के मनमाना मिश्रण करने की अपेक्षा परम्परासम्मत स्पष्टता आवश्यक है।
+
+**अतिखिन्नः**—‘अपनी असहाय दशा से अत्यन्त व्याकुल’। यहाँ आकिञ्चन्य तथा अनन्यगतित्व की दशा बतायी गयी है। यह प्रपत्तियोग्याधिकार का सार है। वह जानता है कि मेरे अपने बल से मोक्षसिद्धि नहीं हो सकती, और प्रभु से भिन्न कोई शरण नहीं है। इस आर्तबोध का फल व्यर्थ शोक में डूबे रहना नहीं; भार को उसके वास्तविक रक्षक के चरणों में रखने के लिए तैयार होना है। **सपरिकरभरन्याससम्पन्नकृत्यः**—‘आवश्यक अङ्गों के सहित भरन्यास करने से जिसके प्रधान कर्तव्य की सिद्धि हो गयी’। इसमें परिकरविभाग, साङ्गप्रपदन तथा कृतकृत्याधिकार समाविष्ट हैं। अनुकूल्यसङ्कल्प आदि पाँच अङ्गों का ज्ञान होने पर अङ्ग तथा अङ्गी का भेद जानकर प्रपत्ति की जाती है। वह प्रपन्न तब निर्भर और निर्भय होकर स्वीकार करता है कि उपाय का भार उस परमकर्ता को समर्पित किया जा चुका है। उसे पुनः स्वयं का स्वतन्त्र मोक्षप्रयत्न खड़ा करने की आवश्यकता नहीं।
+
+किन्तु कृतकृत्यता से उत्तरजीवन के कर्तव्य समाप्त नहीं हो जाते। **स्वावस्थार्हां सपर्याविधिम्**—‘अपनी वर्तमान अवस्था के अनुरूप सेवा का विधान’। इससे स्वनिष्ठाभिज्ञान, उत्तरकृत्य और पुरुषार्थकाष्ठा की शिक्षा स्मरण आती है। अब वह नित्य-नैमित्तिक वैदिक कर्मों को भगवान् की आज्ञारूप कैङ्कर्य मानकर करता है; अनुमति प्राप्त वैकल्पिक सेवाओं को भगवत्प्रीत्यर्थ करता है; शास्त्राध्ययन, उपदेश और अनुसन्धान से समय व्यतीत करता है। उसका प्रयोजन यह नहीं कि पहले की प्रपत्ति के अतिरिक्त एक नया स्वतन्त्र मोक्षोपाय बन जाये। यह सब स्वभावानुकूल भगवान् की सेवा है। और उस सेवा का चरम भाग उनके भक्तों तथा आचार्यों का कैङ्कर्य है। भागवतों की प्रसन्नता भगवान् की प्रसन्नता से विरोधी नहीं; इसी कारण ‘सपर्याविधि’ से भगवद्भागवत-सेवा दोनों ग्रहण की जाती हैं।
+
+**इह नियतम्**—‘इस लोक में नियमानुसार’। इससे शास्त्रीयनियमनाधिकार स्मरण आता है। भक्त को भावावेश से अपने लिए नयी, शास्त्रविरुद्ध मर्यादा नहीं बना लेनी चाहिए; आज्ञा और अनुज्ञा के कर्तव्यों का विधान शास्त्र से ही निश्चित होता है। **व्यागसम्** [पाठ अस्पष्ट; प्रसङ्ग में अपराधरहित दशा]—इस पद से अपराधपरिहार का सार आता है। प्रपत्ति से पूर्व के पाप और उसके बाद प्रमाद से होने वाले अपराधों के विषय में स्वीकार किये गये उपाय का प्रभाव समझाया गया। प्रारब्धकर्म का शेष भोग और उपाय से विनष्ट कर्म एक बात नहीं। बुद्धिपूर्वक अपराध की प्रवृत्ति सजग प्रपन्न के अनुरूप नहीं; तथापि हो जाये तो पश्चात्ताप, प्रायश्चित्त और पुनः भगवान् की ओर मुड़ना बताया गया है। प्रायश्चित्त न करे तो भगवान् परित्याग के स्थान पर लघु दण्ड द्वारा उसका संशोधन कर सकते हैं। इस तरह शरण में लिये हुए जीव के अपराध का भी परिहार कराकर मोक्षोपाय को निष्फल न होने देना उनके रक्षणसङ्कल्प का भाग है। अतः यह शब्द अपराध की उपेक्षा नहीं, उससे सावधानी तथा उसके दयापूर्ण संशोधन का स्मरण है।
+
+**क्वापि**—‘किसी उचित स्थान में’। इससे स्थानविशेषाधिकार के उपदेश का स्मरण है। प्रपन्न देहावसान तक श्रीरङ्ग आदि किसी दिव्यदेश में अथवा सद्भागवतों की संगति में रह सकता है। जहाँ ऐसे प्रपन्नों की सन्निधि मिले वहाँ उसके अनुकूल धर्म, सेवा तथा अपराधनिवृत्ति में सहायता मिलती है। केवल अपने नगर, कुल अथवा परिचितों की सुविधा से निवास के मूल्य का निर्णय नहीं किया जाता। इसी उचित स्थान में वह **बिभृत्**, अर्थात् निर्धारित जीवनचर्या को धारण किये रहता है।
+
+**निर्मुक्तस्थूलसूक्ष्मप्रकृतिः**—‘जिसका स्थूल और सूक्ष्म दोनों प्रकार का प्रकृतिसम्बन्ध छूट गया’। इससे निर्याण तथा गतिचिन्तन, दोनों अधिकारों की शिक्षा पुनः सामने आती है। देहावसान में इन्द्रियाँ मन में, मन प्राण में, और ये जीवात्मा के साथ सूक्ष्मभूतों में क्रमशः समाहित होते हैं। भगवान् की कृपा से प्रपन्न सुषुम्णा अर्थात् ब्रह्मनाडी में प्रवेश करके स्थूल देह छोड़ता है। सीमित फल चाहने वाला अन्य नाड़ियों से निकलकर अपने कर्म के अनुरूप पथ पकड़ता है। प्रपन्न का मार्ग अग्नि अथवा अर्चिस् से आरम्भ होता है। क्रम से अहस्, शुक्लपक्ष, उत्तरायण, संवत्सर, वायु अथवा देवलोक, आदित्य, चन्द्र और विद्युत् के अधिष्ठाता आतिवाहिक उसे आदरपूर्वक आगे पहुँचाते हैं। सूर्य तथा चन्द्र के प्रसङ्ग में वाद्यविशेषों के रन्ध्र-जैसे मार्गद्वारों की श्रुतिगत कल्पना स्मरण की गयी है। विद्युत् से सम्बद्ध अमानव पुरुष का विशेष कार्य उसे आगे परब्रह्म तक पहुँचाना है; वरुण, इन्द्र और चतुर्मुख प्रजापति उसके सहकारी आदरकर्ता हैं।
+
+विरजा परमधाम की सीमा पर स्थित महानदी है। एक उद्धरण उसे वैकुण्ठसीमा की विरजा कहता है; दूसरे के अनुसार उसके जल में अवगाहन से शेष सूक्ष्मदेह का त्याग होता है। इस प्रकार *निर्मुक्तस्थूलसूक्ष्मप्रकृतिः* में दो अवस्थाएँ संगृहीत हैं: पहले स्थूल शरीर से छुटकारा, फिर सूक्ष्म प्रकृतिसम्बन्ध का परित्याग। नित्यसूरिरूप मार्गदर्शक के साथ वह अपने अनुरूप दिव्यमङ्गल देह पाकर शुद्धसत्त्वमय, दिव्य, तेजोमय वैकुण्ठ में प्रवेश करता है।
+
+उपनिषद्, पाञ्चरात्रसंहिता और श्रीरामानुज के *वैकुण्ठगद्य* में बतायी गयी यात्रा की शोभा को अब एक साथ स्मरण किया जाता है। मार्ग में अमृतपूर्ण जलाशय तथा सरोवर हैं। कुछ के नाम इस प्रति में अस्पष्ट हैं; *अर* और *ण्य* नामक जलराशियाँ, *ऐरम्मदीय* नामक सरोवर और *सोमसवन* नामक अश्वत्थ वृक्ष पहचान में आते हैं [नामों की वर्तनी अनिश्चित]। तत्पश्चात् पाँच सौ दिव्य अप्सराएँ समूह बनाकर नये मुक्त को ब्रह्मालङ्कार से विभूषित करती हैं। वह गोपुरद्वार पार करके हिरण्मय दिव्यविमान तक आता है। चण्ड आदि द्वारपाल उसे आदर देते हैं। मण्डप में प्रवेश करने पर नित्यसूरियों की सभा में उसके आगमन की घोषणा होती है। वह श्रीपति के सामने आकर साष्टाङ्ग प्रणाम करता है। मूल की इस यात्रा में प्रत्येक स्थान, स्वागत और अलङ्कार का अपना महत्व है; जहाँ किसी सरोवर का विशेषण अथवा नाम अक्षरशः अस्पष्ट है, वहाँ कल्पित विवरण नहीं जोड़ा गया है।
+
+वहाँ जो परब्रह्म दिखाई देते हैं, वे *वैकुण्ठगद्य* तथा यामुनाचार्य के *स्तोत्ररत्न* में प्रतिपादित दिव्यश्रीपति हैं। श्री, भू और नीला उनकी सेवा करती हैं; नित्यमुक्तों की मण्डली उनके सम्मुख है; पञ्चायुध, दिव्याभरण और वनमाला से उनका अनन्त सौन्दर्य प्रकाशमान है; सामगानादि द्वारा उनका स्तवन होता है; अनन्त-शेष-पर्यङ्क पर विराजमान होकर वे सभी विभूतियों का धारण-पोषण करते हैं। शिष्य उनमें तत्त्वत्रय का पूर्ण समन्वय साक्षात् देखता है, मानो मार्ग में मिले अधिष्ठातृदेवता और तत्त्वसमुदाय सब उनके शासन में यथास्थान अवस्थित हों। अपने प्रति भगवान् के महोपकार के लिए वह गहन कृतज्ञता से भर जाता है। उसी दिव्यसभा में जिन आचार्यों का उपदेश उसे वहाँ तक लाया था, उनके दर्शन से भी उसके भीतर कृतज्ञता की तरङ्गें उठती हैं। भगवान् का प्रत्यक्ष दर्शन होने से आचार्य का महोपकार विस्मृत नहीं होता।
+
+प्रपन्न ने श्रीपति के चरणारविन्द को ही उपाय स्वीकारा था। अब श्री और नारायण उसे अपने चरणों में स्थान देकर अपने पूर्ण अनुभव का आनन्द तथा अपनी सेवा का साम्राज्य देते हैं। इससे शरणागतपरिपालन की अपनी प्रतिज्ञा वे चरितार्थ करते हैं। उद्धृत वचन का भाव है कि दिव्यदम्पति अपने नये सेवक से परमसन्तुष्ट होते हैं। **अनुभवत्यच्युतम्**—‘वह अच्युत का अनुभव करता है’—यह केवल निर्विशेष आनन्द में डूब जाने का कथन नहीं। वह दिव्यगुण, रूप, आभूषण, विभूति, सन्निधि और कृपाकटाक्ष सहित उसी अच्युत का अनुभव करता है, जिनका परिचय शास्त्र ने दिया था। जीव का विशिष्ट धर्म शेषत्व है; इस कारण उसके स्वामी को नित्यकैङ्कर्य करने का अधिकार भी उसी अनुभव में सम्मिलित है। भगवान् को अनुभव करना और उनके लिए सेवा करना यहाँ अविच्छिन्न हैं।
+
+एक पूर्वपक्ष उठता है। श्रीकृष्ण ने एक ब्राह्मण के मृत पुत्रों को वापस लाकर पिता को सौंप दिया था। क्या इससे यह सिद्ध नहीं होता कि दिव्यलोक को प्राप्त हुआ कोई जीव पुनः पृथ्वी पर आ सकता है? उत्तर में टीकाकार बताता है कि उन पुत्रों का अर्चिरादिमार्ग द्वारा अन्तिम मोक्षप्राप्ति करना प्रमाणित नहीं है। वह प्रसङ्ग अर्जुन का अभिमान दूर करने के लिए किया गया अद्भुत लीला-कौतुक है। इसे उस दशा से मिलाना उचित नहीं जिसमें प्रपन्न विरजा पार करके कर्मबन्ध से सर्वथा मुक्त हो चुका है। भगवान् द्वारा किसी को किसी लोक से वापस लाना और प्राप्त मोक्ष का नाश करके उसे कर्मवश संसार में डालना दो पृथक् बातें हैं।
+
+अनावृत्ति का अर्थ यह भी नहीं कि मुक्त या नित्यसूरी दूसरे लोकों में किसी प्रयोजन से कभी आ-जा नहीं सकते। श्रुति में **तस्य सर्वेषु लोकेषु कामचारो भवति**—‘उसे समस्त लोकों में इच्छानुसार सञ्चरण प्राप्त है’—जैसा वचन आता है। एक दूसरे उद्धरण में भी इच्छानुसार रूप लेकर लोकों में विचरण का वर्णन है; वहाँ इस मुद्रित प्रति में कुछ अक्षर टूटे हैं। श्रीपति की आज्ञा से नित्य अथवा मुक्त महात्मा आचार्यरूप में संसार में प्रकट हो सकते हैं; वह उनके पूर्वपाप के कारण अनिवार्य पुनर्जन्म नहीं। इसलिए केवल मानवाकृति देखकर ऐसा निष्कर्ष नहीं निकालना चाहिए कि वह साधारण कर्मबद्ध मनुष्य ही होगा। कुछ पारम्परिक वचनों में ऐसे आचार्यावतारों को साधारण मानव मानने के प्रति चेतावनी है। *न पुनरावर्तते* जिस बात का निषेध करता है वह है अविद्या और कर्म के अधीन होकर फिर संसारबन्ध पाना; दिव्याज्ञा से होने वाले मुक्तगमन का निषेध नहीं।
+
+अन्ततः **नित्यमेकः** पदों में समस्त प्रयोजन समाहित होता है। यथार्थ तत्त्वज्ञान प्राप्त करना, हीन पुरुषार्थों की ममता छोड़ना, अनुकूल साधन ग्रहण करना, उसके उत्तरकृत्यों का पालन करना और निर्दिष्ट मार्ग से प्रभु तक पहुँचकर उनके स्वरूप, गुण और विभूति का अनुभव करना—यह अनुपम सिद्धि है। वह मुक्त आत्मा भगवान् से स्वतन्त्र दूसरा स्वामी नहीं बन जाता। उसका शेषत्व बना रहता है और उसी के कारण अनन्त सेवा करना उसके आनन्द का भाग है। संसारबन्ध का फिर उत्पन्न होना निषिद्ध है, जबकि भगवद्भागवतकैङ्कर्य की नित्यप्रवृत्ति स्वीकृत है।
+
+ग्रन्थ के इस प्रथम महाविभाग को **अर्थानुशासन** कहा गया है, अर्थात् रहस्यत्रय के अर्थों का विधिवत् उपदेश। बाईस अधिकारों ने तत्त्व, हित और पुरुषार्थ का स्वरूप बताया। अन्तिम संक्षेपश्लोक से आरम्भ के गुरु-अनुग्रह और अन्त के नित्यब्रह्मानुभव को एक ही साधक की क्रमशः विकसित जीवनगाथा में देखा जाता है। तिरुनारायणपुरम् के विजयाराघवशर्मा द्वारा रचित *आचार्यहृदयान्वेषिणी* नामक कन्नड अर्थ-तात्पर्य की इस अर्थानुशासनविषयक व्याख्या का यहाँ समापन घोषित है। अन्त में नमस्कार है—**श्रीमते श्रीनिवासमहादेशिकाय नमः**—‘श्रीमान् श्रीनिवासमहादेशिक को नमस्कार।’
+
+**प्रकाशक की पुस्तक-सूची**
+
+अन्तिम मुद्रित विज्ञापन-पत्र का शीर्षक है ‘हमारे यहाँ मिलने वाले ग्रन्थ’। उसमें श्रीनिगमान्तमहादेशिक के ग्रन्थों की कन्नड प्रतिपदार्थ तथा तात्पर्ययुक्त *आचार्यहृदयान्वेषिणी* व्याख्यामाला का परिचय दिया गया है। पुस्तकों के दाहिने मूल्य मुद्रित हैं; अनेक मूल्याङ्क तथा विभाजक चिह्न इस प्रति में स्पष्ट नहीं, इसलिए उन्हें अनुमान से नहीं भरा गया है। नीचे क्रम उसी मुद्रित विज्ञापन का है।
+
+प्रारम्भिक स्वतन्त्र ग्रन्थ हैं **अभीतिस्तव**, अर्थात् श्रीरङ्गनाथस्तोत्र, और **श्रीस्तुति**, अर्थात् श्रीरङ्गनायकीस्तोत्र। इनके पश्चात् **श्रीमद्रहस्यत्रयसार** की पृथक् प्रकाशित पुस्तिकाएँ आती हैं—*गुरुपरम्परासार*; *उपोद्घात* तथा *सारनिष्कर्ष*; *प्रधानप्रतितन्त्र* तथा *अर्थपञ्चक*; *तत्त्वत्रय*; *परदेवतापारमार्थ्य* तथा *मुमुक्षुत्व*; *अधिकारीविभाग*, *उपायविभाग* तथा *प्रपत्तियोग्यता*; *परिकरविभाग* तथा *साङ्गप्रपदन*; *कृतकृत्य*, *स्वनिष्ठाभिज्ञान* तथा *उत्तरकृत्य*; *पुरुषार्थकाष्ठा*, *शास्त्रीयनियमन* तथा *अपराधपरिहार*; *स्थानविशेष* तथा *निर्याण*; *गतिचिन्तन* तथा *परिपूर्णब्रह्मानुभव*; और *सिद्धोपायशोधन* [अन्तिम प्रविष्टि का पुस्तिकाविभाग आंशिक रूप से अस्पष्ट है]। इसके पश्चात् **श्रीयामुनेय की चतुःश्लोकी** तथा **अर्थसहित श्रीविष्णुसहस्रनामावली** का उल्लेख है। निम्न मुद्रण-विवरण में विजयराघवाचार्य का नाम, शिक्षा-विभाग से सम्बन्धित परिचय और बेंगलूरु का संकेत है; छोटे मुद्रित पते के सभी अक्षर स्पष्ट नहीं हैं।
+
+[सम्पादकीय सूचना: यह विज्ञापन ग्रन्थ के दार्शनिक व्याख्यान का अंश नहीं है। इसके पठनीय शीर्षक मूलक्रम में दिये गये हैं। अपठनीय मूल्य और छपाई-विवरण कल्पित नहीं किये गये हैं। आगे के चित्रित पत्रों में पठनीय निरन्तर पाठ नहीं है।]
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+२२. ब्रह्मानुभवाधिकारः (ब्रह्म के आनन्द का पूर्ण एवं परिपूर्ण अनुभव)
+
+अपने मार्गदर्शक अर्चिस् आदि के द्वारा तमस्—अर्थात् प्रकृति—से परे के प्रदेश में, विविध विभूतियों से युक्त लक्ष्मीपति तक पहुँचाया जाकर, और उन्हें प्राप्त करके, मुक्त अपने स्वरूप को पूर्ण अभिव्यक्ति में पाता है और भगवान् के साथ अपने अविच्छेद्य सम्बन्ध का साक्षात्कार करता है, और फलस्वरूप, पाप से मुक्ति आदि आठ गुणों को प्राप्त करता है; और संसार में उसके पुनः लौटने का कोई प्रश्न न रहने पर, वह अनुभव की दृष्टि से, भगवान् के साथ पूर्ण सादृश्य प्राप्त करता है।
+
+ब्रह्म के आनन्द का स्वरूप
+
+यदि यह प्रश्न किया जाए कि पूर्व-वर्णित मार्ग को पार करने वाले मुक्त द्वारा ब्रह्म का यह पूर्ण एवं परिपूर्ण अनुभव क्या है, तो उत्तर इस प्रकार है—
+
+यह अग्रलिखित पद्य में इस प्रकार वर्णित है—
+
+'वह कभी, तनिक भी, उन भगवान् के दर्शन से वंचित नहीं होगी, जिनके नेत्र कमल के समान सुन्दर हैं और जो जगत् के स्वामी हैं।'
+
+वह समस्त स्थानों में, समस्त कालों में, और समस्त परिस्थितियों में, अपने अनुपम आनन्दों के लिए, परमेश्वर को उनके अनगिनत रूपों, गुणों, विभूतियों तथा लीलाओं-सहित—उनमें से किसी से भी वंचित हुए बिना—प्राप्त करेगा।
+
+चूँकि भगवान् अपने ही रूपों, गुणों, विभूतियों तथा लीलाओं का स्वयं अनुभव करते हैं, अतएव मुक्त के अनुभव तथा भगवान् के अनुभव के बीच पूर्ण सादृश्य है। इसीलिए श्रुतियाँ पूर्ण सादृश्य की बात करती हैं।
+
+'वे समस्त ज्ञान एवं समस्त आनन्द-स्वरूप हैं।'
+
+'भगवान् की प्राप्ति संसार-रोग की औषधि है। वह उस आनन्द के स्वरूप वाली है जो अनुपम है और अन्यों को आनन्द प्रदान करता है। वह स्वयं में साध्य है और सर्वदा बनी रहती है।'
+
+भगवान् का स्वरूप आनन्ददायक है, जैसा उपर्युक्त वचनों से देखा जा सकता है।
+
+अन्य वस्तुएँ इस प्रकार आनन्ददायक हैं—
+
+यदि राजा महारानी का आनन्द है, तो उसके भोग की समस्त वस्तुएँ एवं उपकरण, तथा वे स्थान भी जहाँ वह आनन्द पाता है, सब समान रूप से उसके (महारानी के) लिए आनन्द के विषय हैं। इसी प्रकार, मुक्त उन समस्त वस्तुओं में आनन्द पाता है जो भगवान् से सम्बद्ध हैं।
+
+यह कि परमेश्वर, जो समस्त रूपों, गुणों आदि से युक्त हैं, अनुभव के विषय हैं—यह श्रुतियों तथा स्मृतियों से स्पष्ट है।
+
+यह भाव ब्रह्मसूत्र के भूमाधिकरण (भूमविद्या-प्रकरण) में व्यक्त किया गया है।
+
+भगवान् का स्वरूप 'परमपद' कहलाता है, क्योंकि वह अनुपम प्रियता वाला होने के कारण परम एवं सर्वोच्च प्राप्तव्य है।
+
+चूँकि भगवान् के स्वरूप का पूर्ण अनुभव केवल उस परम आनन्दमय प्रदेश तक पहुँचने के पश्चात् ही होता है जो अन्य समस्त से कहीं श्रेष्ठ है, अतएव वह प्रदेश भी 'परमपद' कहलाता है।
+
+जीव का स्वरूप, जो भगवान् की प्राप्ति में इस आनन्द का प्राप्तिस्थान है, जो भगवान् की दिव्य विभूतियों में से भी एक है, और जिसके धर्म ज्ञान तथा आनन्द हैं—वह भी कभी-कभी 'परमपद' कहलाता है।
+
+अन्यों के साथ, इन तीनों में एकमात्र सामान्य लक्षण यही है कि वे प्राप्तव्य हैं।
+
+ऊपर यह कहा गया है कि भगवान् का स्वरूप, गुण एवं रूप, शुद्ध सत्त्व से निर्मित नित्यविभूति का प्रदेश, तथा उसका अपना (जीव का) स्वरूप—ये सब मुक्त के लिए आनन्द के विषय हैं।
+
+यह प्रश्न किया जा सकता है—
+
+'यह सत्य हो सकता है। किन्तु प्रत्यक्ष तथा ज्ञान के अन्य साधनों से, इस लीलाविभूति के जगत् की वस्तुएँ अप्रिय पाई जाती हैं और शास्त्रों द्वारा भी त्याज्य घोषित की गई हैं। तब वे, अर्थात् लीलाविभूति की वस्तुएँ, मुक्त के लिए आनन्द के विषय कैसे हो सकती हैं?'
+
+उत्तर इस प्रकार है—इसमें कुछ भी अकल्पनीय नहीं है।
+
+जो वस्तु पित्त की अधिकता से पीड़ित मनुष्य को अप्रिय प्रतीत होती है, वही पित्त के घट जाने पर प्रिय अनुभव होती है।
+
+पुनः, जब राजकुमार कारागार में होता है, तब वह अप्रिय होता है। किन्तु जब सम्राट् प्रसन्न होकर उसे मुक्त कर देता है और उसे अपने पार्श्व में समान सुखों के भोग के लिए स्थापित कर लेता है, तब वह कारागार, यद्यपि उसमें कोई परिवर्तन नहीं हुआ, उसके पिता की महिमा के प्रतीक के रूप में प्रिय प्रतीत हो सकता है।
+
+रामायण में कहा गया है—
+
+'आपके साथ रहना मेरे लिए मोक्ष है; आपके बिना रहना मेरे लिए नरक है;'
+
+पुनः—
+
+'महान् योद्धा श्रीराम के बिना, इन राक्षसियों के मध्य रहने वाली मुझको, जीवन, अथवा धन, अथवा आभूषणों से क्या प्रयोजन?'
+
+तिरुवाय्मोऴि (4-8) में कहा गया है—
+
+'चूँकि भगवान् मेरी चिन्ता नहीं करते, तो यदि मैं वह सब खो दूँ जिसे मैं अन्यथा अत्यन्त मूल्यवान् समझती—अर्थात् अपना सौन्दर्य, अपना मन, अपनी लज्जा, अपने वर्ण की आभा, अपनी बुद्धि, अपना लावण्य, अपने कंकण, अपनी करधनी, अपना शरीर और अपने प्राण भी—तो इससे तनिक भी कोई अन्तर न पड़ेगा।'
+
+जैसा उपर्युक्त उद्धृत वचनों में उदाहृत है, इस लीलाविभूति-जगत् की वे वस्तुएँ, जो तब अप्रिय अथवा केवल थोड़ी-सी प्रिय प्रतीत होती हैं जब जीव भगवान् के साथ मिलन से आशीर्वादित नहीं होता,
+
+तब परम प्रिय प्रतीत हो सकती हैं जब वह मुक्त बनकर भगवान् के आनन्द का बिना किसी विच्छेद के अनुभव कर रहा होता है।
+
+इसमें कुछ भी असंगत नहीं है। वही वस्तु संसार से बद्ध मनुष्य के लिए अप्रिय अथवा केवल थोड़ी-सी प्रिय हो सकती है,
+
+जबकि कर्म के बन्धन से मुक्त हुए मनुष्य के लिए वह प्रिय होती है। यही स्वभाव उनके लिए भगवान् के संकल्प द्वारा नियत किया गया है।
+
+यह कि श्रीपति भगवान्, जिनके प्रकार (मोड) के रूप में वे समस्त वस्तुएँ हैं जिनकी प्रियता उनके संकल्प पर आश्रित है, प्राप्तव्य लक्ष्य हैं—यह तिरुमन्त्र तथा द्वय में चतुर्थी विभक्ति के पद 'नारायणाय' में अन्तर्निहित है।
+
+पूर्व-निर्दिष्ट सेवा ब्रह्म के पूर्ण अनुभव से उत्पन्न प्रेम का उद्रेक (उमड़ाव) है, और भाष्यकार ने शरणागतिगद्य में अनेक स्थलों पर इसकी व्याख्या की है।
+
+भगवान् का पूर्ण एवं परिपूर्ण अनुभव कैंकर्य (सेवा) में उमड़ पड़ता है
+
+श्रुतियों में कहा गया है कि मुक्त जो चाहे वह खाता है और जिन सम्बन्धों को चाहे उनकी सृष्टि कर सकता है। मुक्ति की अवस्था में भोजन का उपभोग तथा सम्बन्धियों आदि का संसर्ग कर्म—चाहे पुण्य हो अथवा पाप—के कारण नहीं है, अपितु केवल मुक्त के संकल्प पर आश्रित है, जो सदा भगवान् के संकल्प के अनुरूप रहता है।
+
+अतएव वे कर्म के परिणाम अथवा फल नहीं हैं, अपितु शुद्ध सेवा की कोटि में आते हैं, जो ब्रह्म के पूर्ण अनुभव का उद्रेक है।
+
+इस प्रकार, परम प्राप्तव्य लक्ष्य ब्रह्म का वह पूर्ण एवं परिपूर्ण अनुभव है, जो उन सेवाओं तक भी विस्तृत है जो मुक्त द्वारा अभिलषित हैं।
+
+जब यह अनुभव एक बार प्राप्त हो जाता है, तब वह तत्पश्चात् कभी समाप्त नहीं होता, और यह अग्रलिखित वचनों से देखा जा सकता है—
+
+'वह स्थान जहाँ से ब्रह्म का ध्यान करने वाला मनुष्य कभी नहीं लौटता—वह स्थान उसके (प्रपन्न के) द्वारा प्राप्त किया जाता है;'
+
+पुनः—
+
+'जिन महात्माओं ने परम को प्राप्त कर लिया है, वे मुझे प्राप्त करते हैं और तत्पश्चात् कभी संसार में जन्म नहीं लेते, जो दुःख का आवास है और सतत परिवर्तनशील है। हे अर्जुन! ब्रह्मा के लोक-सहित समस्त लोक ऐसे स्थान हैं जहाँ से आत्माएँ संसार में लौटती हैं। किन्तु जिस आत्मा ने मुझे प्राप्त कर लिया है, वह, हे कुन्तीपुत्र, कभी पुनः जन्म नहीं लेती।'
+
+और आगे—
+
+'जब प्रकृति के समस्त संसर्ग से पृथक् हुआ मनुष्य ब्रह्म को, जो छब्बीसवाँ तत्त्व है, देख लेता है, तब वह कभी पुनः जन्म नहीं लेगा, क्योंकि उसने वह सब प्राप्त कर लिया है जो प्राप्तव्य था।'
+
+और इसी प्रकार—
+
+'चन्द्र तथा सूर्य जैसे आकाशीय पिण्ड—उनका शासन करने वाले अधिष्ठाता देवता—अपने उच्च पदों को प्राप्त करने के पश्चात् भी संसार में पुनः जन्म लेते हैं। किन्तु जो बारह अक्षरों वाले मन्त्र से भगवान् का ध्यान करते हैं, वे कभी संसार में वापस नहीं आते।'
+
+'नमो भगवते वासुदेवाय'—इसके पूर्व 'ॐ' अथवा 'औं' लगाकर।
+
+यही भाव इसमें भी स्पष्ट है—
+
+'यदि कोई मनुष्य मस्तक पर हाथ जोड़कर "नमो नारायण" शब्दों का उच्चारण करता है—अर्थात् प्रपत्ति करता है—और तत्पश्चात् देदीप्यमान मार्ग से जाता है, तो उसे संसार के जगत् में लौटने की अनुमति नहीं दी जाएगी, चाहे वह वैकुण्ठ लौट आने की जमानत ही क्यों न दे।'
+
+—और इस जैसे अन्य वचनों में (भी)।
+
+यदि वे अपनी इच्छा एवं रुचि से—जो भगवान् की सेवा के स्वरूप की है—इस लीलाविभूति में, अर्थात् हमारे इस जगत् में, आ भी जाएँ, तो उनके ब्रह्मानुभव में कोई ह्रास नहीं होगा, और इस अर्थ में संसार में कोई वापसी नहीं होगी।
+
+मुक्तों में आनन्द की तरतमता (कोटियाँ) नहीं होती
+
+जो आत्माएँ ब्रह्म का यह अनन्त अनुभव प्राप्त करती हैं, उनके विषय में यह कहना सम्भव नहीं कि उनका अन्तिम शरीर देव का था, मनुष्य का, अथवा अन्य प्राणियों का।
+
+ब्रह्मा जैसे प्राणियों को भी मोक्ष प्राप्त करना पड़ता है।
+
+इसी प्रकार महर्षि कहते हैं—
+
+'यहाँ तक कि सदाचारी व्याध जैसे अन्य जन भी, जो घोर (क्रूर) व्यवसाय करते हैं, अपने पूर्वजन्म में भक्तियोग के अभ्यास के कारण उस लक्ष्य को प्राप्त करते हैं, जैसा श्रमणी के दृष्टान्त से देखा जा सकता है।'
+
+आनन्दतीर्थ (माध्व) के अनुयायी मुक्ति की खोज की अवस्था में जीवों की श्रेष्ठता अथवा हीनता को ध्यान में लेते हैं और यह मानते हैं कि मुक्ति की खोज की अवस्था में इन गुण अथवा दोष की कोटियों के अनुसार, मुक्ति प्राप्त कर लेने के पश्चात् भी अनुभव में भेद होगा।
+
+कुछ लोग यह मानते हैं कि मोक्षार्थी द्वारा विहित आचार-संहिता के पालन में दोषों के अनुसार, भोगे जाने वाले आनन्द में ह्रास होगा।
+
+यदि यह भी स्वीकार कर लिया जाए कि उनके वचन विश्वसनीय प्रमाणों के वचनों के रूप में गम्भीर विचार के योग्य हैं, तो उनका तात्पर्य केवल इतना ही है कि मुक्ति से पूर्व होने वाले भगवद्-अनुभव में आनन्द की कोटियाँ होंगी।
+
+यह सत्य है कि बन्धन से मुक्ति प्राप्त करने में विलम्ब हो सकता है अथवा नहीं, किन्तु एक बार मुक्ति प्राप्त हो जाने के पश्चात्, मुक्तों तथा मुक्तों के बीच आनन्द के अनुभव में कोई भी भेद नहीं है।
+
+कुछ जीव, विष्णु के लोकों जैसे लोकों में, विष्णु के समान लोक में निवास का सौभाग्य (सालोक्य) प्राप्त करते हैं; कुछ जीव विष्णु की उपस्थिति की समीपता (सामीप्य) प्राप्त करते हैं; कुछ विष्णु के सदृश रूप (सारूप्य) प्राप्त करते हैं—ये भी कभी-कभी उपचार से मुक्त कहलाते हैं, क्योंकि वे परम लक्ष्य के अत्यन्त निकट हैं, किन्तु वे शब्द के यथार्थ अर्थ में वस्तुतः मुक्त नहीं हैं।
+
+यह भाव अग्रलिखित श्लोक में प्रस्तुत किया गया है—
+
+'कुछ विष्णु के लोकों में निवास करते हैं; अन्य विष्णु के अत्यन्त निकट पहुँचते हैं; और अन्य विष्णु के सदृश रूप प्राप्त करते हैं; फिर भी अन्य विष्णु के साथ सायुज्य प्राप्त करते हैं। केवल यही मोक्ष कहलाता है।'
+
+यह श्लोक यह घोषित करता है कि केवल परमपद में सायुज्य ही मोक्ष है।
+
+जैसे सौ आदि सहस्र के भीतर सम्मिलित हैं, वैसे ही सालोक्य आदि सायुज्य के भीतर सम्मिलित हैं।
+
+इस कथन का सत्य अग्रलिखित श्लोक में देखा जा सकता है—
+
+'मैं सालोक्य तथा सारूप्य नामों से जाने जाने वाले मोक्ष की याचना बिलकुल नहीं करता। हे प्रभो, जिन्होंने उनकी रक्षा का व्रत लिया है जो आपकी सहायता चाहते हैं—मैं, हे दीर्घबाहु, आपके साथ सायुज्य की अभिलाषा करता हूँ।'
+
+सायुज्य का अर्थ है दो के बीच वह सम्बन्ध जो संयोग (सयुक्) में एक हुए हैं।
+
+कोई किसी अन्य के साथ सयुक् हो सकता है, यद्यपि केवल किसी विशिष्ट सुख के सामान्य (साझे) अनुभव में।
+
+यहाँ मुक्त के विषय में, अनुभव का विषय ब्रह्म हैं, अपने प्रकारों (मोड्स) सहित। चूँकि ब्रह्म तथा मुक्त—दोनों उस आनन्द के अनुभव में परस्पर संयुक्त होते हैं, अतएव मुक्त ब्रह्म के साथ सयुक् कहलाता है।
+
+इस प्रसंग में यह प्रश्न किया जा सकता है कि वेद के किसी वचन में 'सायुज्य' तथा 'सार्ष्टिता' ये दो शब्द एक ही वाक्य में क्यों प्रयुक्त हैं, जबकि वे एक ही वस्तु का अर्थ देते हैं, अर्थात् अनुभव में संयोग—क्या दो शब्दों का प्रयोग करना पुनरुक्ति न होगी जब एक ही पर्याप्त हो?
+
+उत्तर यह है कि इन दो शब्दों के अर्थ में भेद है, और वह इस प्रकार है—
+
+दोनों—ब्रह्म तथा मुक्त—के बीच 'सायुज्य' का अर्थ है कि अनुभव के विषयों के सम्बन्ध में कोई भेद नहीं है। दोनों के बीच 'सार्ष्टिता' का अर्थ है कि उनके अनुभव की मात्रा अथवा तीव्रता में कोई भेद नहीं है। दो मनुष्यों के समक्ष अनुभव का एक ही विषय हो सकता है, फिर भी उनमें से एक उसका अनुभव दूसरे की अपेक्षा अधिक तीव्रता से कर सकता है।
+
+यह सत्य है कि मुक्त का जगत् के सम्बन्ध में सृष्टि, पालन, संहार तथा ऐसे अन्य कार्यों (जगद्व्यापार) से कोई सरोकार नहीं है।
+
+किन्तु जैसे खेत को जोतने वाला पिता तथा उसे न जोतने वाले पुत्र आदि, कर्षित खेत के फल का समान रूप से उपभोग करते हैं,
+
+वैसे ही जगद्व्यापार के कार्य में लगे हुए ईश्वर तथा उसे केवल देखने वाले मुक्त—दोनों को उस कार्य से उत्पन्न आनन्द में समान मात्रा का अनुभव होता है।
+
+ब्रह्मसूत्र के रचयिता ने प्रकरण के आरम्भ में कहा है—
+
+'मुक्त का अनुभव जगत् के कार्य से रहित है (जगद्व्यापार को छोड़कर),'
+
+और उसका उपसंहार इन शब्दों से करते हैं—
+
+'मुक्त तथा ब्रह्म के बीच सादृश्य अथवा समता (साम्य) केवल अनुभव के सम्बन्ध में है, जैसा श्रुतियों में कहा गया है, और अनुमान (लिंग) से भी।'
+
+शाकटायन ने भी इस प्रकार कहा है—
+
+'जो ब्रह्म का ध्यान करते हैं, वे कहते हैं कि सायुज्य अनुभव की समानता अथवा समता में निहित है।'
+
+अद्वैत के तादात्म्य-सिद्धान्त का खण्डन
+
+जो अद्वैती यह मानते हैं कि 'सायुज्य' शब्द का अर्थ ब्रह्म के साथ एकत्व अथवा तादात्म्य (ऐक्य) है, उनके प्रति 'सायुज्य' शब्द का व्युत्पत्तिजन्य (यौगिक) अर्थ विरुद्ध पड़ता है, और वे श्रुति-वचन भी विरुद्ध पड़ते हैं जो यह घोषित करते हैं कि ब्रह्म जीवों से भिन्न हैं।
+
+अग्रलिखित जैसी श्रुतियाँ—'ब्रह्म नित्यों में नित्य हैं, चेतनों में चेतन हैं।'
+
+'वे एक हैं और अनेकों की अभिलाषाओं को पूर्ण करते हैं'—श्वेताश्वतर उपनिषद्।
+
+'किसी दोष अथवा कलंक के बिना वह परम सादृश्य (परमं साम्यम्) प्राप्त करता है।'
+
+इसके अतिरिक्त, उनका मत उन श्रुतियों के भी विरुद्ध है जो यह घोषित करती हैं कि मुक्त ब्रह्म के साथ पूर्ण सादृश्य (साम्य) प्राप्त करेगा और यह कि मुक्त ब्रह्म के सदृश होगा।
+
+गीता के रचयिता ने यही भाव इसमें व्यक्त किया है—'वे मेरे सादृश्य (साधर्म्य) को प्राप्त करेंगे।'
+
+'बन्धन से मुक्त हुआ जीव, अर्थात् मुक्त, परमेश्वर को प्राप्त करता है और परमेश्वर के सदृश गुण प्राप्त कर लेता है। उन्हें प्राप्त करने पर वह भी समस्त दोषों से मुक्त हो जाता है। सर्वज्ञ ब्रह्म को प्राप्त करके, वह भी सर्वज्ञ बन जाता है।'
+
+'कर्म के बन्धन से रहित उन्हें प्राप्त करके, वह भी कर्म से मुक्त हो जाता है। कष्ट एवं शोक से रहित भगवान् को प्राप्त करके, वह भी उनसे मुक्त हो जाता है।'
+
+'आनन्दमय उन्हें प्राप्त करके, वह भी आनन्दमय हो जाता है। हे भरतश्रेष्ठ! कर्म से प्रभावित हुए बिना केवल अपने संकल्प से कार्य करने वाले भगवान् को प्राप्त करके, वह भी केवल अपने संकल्प से कार्य करता है। वह देदीप्यमान हो जाता है,'
+
+'और प्रकृति के गुणों से रहित भगवान् को प्राप्त करके, वह भी उन गुणों से रहित हो जाता है। प्रकृति से निर्मित शरीर एवं इन्द्रियों से रहित ब्रह्म को प्राप्त करके, वह भी उनसे मुक्त हो जाता है।'
+
+'कर्म से स्वतन्त्र परमेश्वर को प्राप्त करके, वह भी स्वतन्त्र हो जाता है।'
+
+'इस प्रकार मैंने तुम्हें, हे महाराज, सत्य का वर्णन किया है, जैसा वह यथार्थ में है। इस उपदेश को असूया (दोषदृष्टि) से रहित मन के साथ स्वीकार करके, उन ब्रह्म का ध्यान करो जो नित्य हैं, समस्त दोषों से रहित हैं, और जो जगत् के परम कारण हैं।'
+
+महर्षि व्यास ने भी वसिष्ठ तथा कराल के बीच के संवाद में इस भाव को विस्तारपूर्वक इस प्रकार व्यक्त किया है और यह कहकर उपसंहार करते हैं कि यही परम सत्य है।
+
+उपर्युक्त उद्धृत वचन में, मुक्त को 'स्वतन्त्र' कहा गया है, क्योंकि वह पूर्वकर्म के प्रभाव से मुक्त है।
+
+भाष्यकार श्रीरामानुज ने 'स्वराट्' शब्द के अर्थ को—जिसका शाब्दिक अर्थ 'स्वतन्त्र राजा' है—कर्म के अधीन न होने के रूप में व्याख्यायित किया है।
+
+इस प्रकार, चूँकि श्रुतियों, स्मृतियों तथा सूत्रों में मुक्त एवं ब्रह्म के बीच सादृश्य (साम्य) स्पष्ट रूप से कहा गया है, अतएव ग्रन्थों के वे स्थल जो बन्धन से मुक्ति की अवस्था में मुक्त एवं ब्रह्म के बीच तादात्म्य (ऐक्य) की बात करते प्रतीत होते हैं, उनकी व्याख्या ऐसी रीति से की जानी चाहिए जो उन श्रुतियों के विरुद्ध न हो जो जीव तथा ब्रह्म के बीच भेद घोषित करती हैं।
+
+ऐसे वचनों में 'ऐक्य' अथवा तादात्म्य शब्द की व्याख्या उसी प्रकार की जानी चाहिए जैसे इस श्लोक में—
+
+'राम तथा सुग्रीव के बीच ऐक्य, हे देवि, इस प्रकार उत्पन्न हुआ।'
+
+यहाँ 'ऐक्य' का अर्थ मैत्री है—आत्माओं का तादात्म्य नहीं, अपितु प्रयोजनों (हितों) का।
+
+यदि इसकी व्याख्या इस प्रकार न की जाए—
+
+'जब द्विज व्यक्ति यह देखता है कि वह परमेश्वर से भिन्न है और परमेश्वर उससे भिन्न हैं, तब वह बन्धन से मुक्त हो जाता है और उन भगवान् को सर्वदा देखेगा जो छब्बीसवाँ तत्त्व हैं। परमेश्वर एक हैं और जीव—जो पच्चीसवाँ तत्त्व है—दूसरा है। चूँकि परमेश्वर उसके (जीव के) भीतर हैं, अतएव सज्जन उन्हें एक कहते हैं। हे राजन्! परमेश्वर जीव से भिन्न हैं, और जीव, जो पच्चीसवाँ तत्त्व है, चौबीस तत्त्वों से भिन्न है। अतएव सज्जन जीव को, जो पच्चीसवाँ तत्त्व है, परमेश्वर से अभिन्न नहीं मानते। अतएव जन्म एवं मृत्यु के भय से, वे, हे कश्यप, कर्मयोग करते हैं, उससे चित्त की शुद्धि प्राप्त करते हैं, और तत्पश्चात् ज्ञानयोग करते हैं, और तब परमेश्वर का, परम प्राप्तव्य के रूप में, ध्यान करते हैं।'
+
+'पुरुषोत्तम बद्ध तथा मुक्त—दोनों से भिन्न हैं। वे परमेश्वर कहलाते हैं।'
+
+'जो जीव के भीतर उसके अन्तर्यामी के रूप में हैं—वे नित्य हैं; वे प्रकृति के गुणों से रहित हैं; उन्हें नारायण जानना चाहिए; वे सबके आत्मा हैं और वेदों द्वारा "पुरुष" कहलाते हैं। पूर्वकर्म के परिणाम उनसे नहीं चिपकते, जैसे जल कमल के पत्ते से नहीं चिपकता। जीव, जो परमेश्वर से हीन है, पूर्वकर्म के कारण बन्धन के अधीन हो जाता है और ब्रह्म का ध्यान करके मोक्ष प्राप्त करता है।'
+
+'जैसे तप्त लोहे के गोले में अग्नि लोहे के साथ एक प्रतीत होती है, यद्यपि वह वस्तुतः उससे भिन्न है, वैसे ही परमेश्वर जगत् में व्याप्त हैं और उससे अविच्छेद्य हैं।'
+
+—(यदि ऐसी व्याख्या न की जाए तो) यह उपर्युक्त जैसे सहस्रों प्रामाणिक वचनों के विरुद्ध होगा।
+
+अतएव जीव का ब्रह्म के साथ पूर्ण सादृश्य (परम साम्य) केवल वही है जो ज्ञान तथा भोग (अनुभव) आदि से उत्पन्न होता है।
+
+ईश्वर के, उनकी परिभाषा (लक्षण) के रूप में, अग्रलिखित गुण हैं, जो राजत्व के छत्र एवं चामर के राजचिह्नों के समान हैं—जगत् का कारण होना; जीवों को मोक्ष प्रदान करना; जगत् का आधार होना; जगत् का नियन्ता होना; वह जिसके लिए समस्त वस्तुएँ एवं समस्त चेतन प्राणी विद्यमान हैं; वह जिसका शरीर सब कुछ है; वह जो समस्त शब्दों द्वारा निर्दिष्ट है; वह जो समस्त वेदों से समझा जा सकता है; वह जो समस्त जगत् का आश्रय है; वह जो मोक्षाभिलाषी समस्त जनों द्वारा आराधनीय है; वह जो समस्त कर्मों के फल प्रदान करता है; वह जिसका स्वरूप सर्वव्यापकता, ज्ञान तथा आनन्द है; तथा वह जो लक्ष्मी का पति है।
+
+ये उनके असाधारण एवं विशिष्ट लक्षण हैं।
+
+मुक्त के विशिष्ट गुण अग्रलिखित हैं—ईश्वर द्वारा धारित होना; उनके द्वारा नियन्त्रित होना; केवल भगवान् के लिए विद्यमान होना (शेषत्व); अणु-परिमाण होना, तथा ऐसे अन्य।
+
+मुक्त कभी पुनः संसार में नहीं होगा
+
+यदि ऐसा है, तो चूँकि जीव की ईश्वर पर परतन्त्रता श्लोक में इस प्रकार कही गई है—
+
+'मनुष्य को जीवन की उत्तम वस्तुएँ प्राप्त कराने के लिए, और उससे जीवन के अनिष्टों को दूर करने के लिए, पुरुषोत्तम के अतिरिक्त कोई अन्य समर्थ नहीं है।'
+
+यह प्रश्न किया जा सकता है कि क्या वह मुक्त, जो भगवान् से स्वतन्त्र नहीं है, किसी न किसी कारण से, संसार में लौटने की सम्भावना को प्राप्त न कर ले।
+
+उस प्रश्न का उत्तर यह है—'ऐसी कोई सम्भावना नहीं होगी,' क्योंकि क्या उन्होंने स्वयं यह घोषित नहीं किया—
+
+'जो महती भक्ति से भक्तियोग करते हैं और जिन्होंने प्रपत्ति की है—जो तप का श्रेष्ठ रूप मानी जाती है—वे सायुज्य प्राप्त करेंगे और सर्वदा मेरी सेवा करेंगे। वे सदा संसार के अनिष्टों से मुक्त रहेंगे।'
+
+मुक्ति की अभिलाषा की अवस्था में सदा, मुक्त को अचेतन वस्तुओं (जड़ द्रव्य) के अनुभव के प्रति, तथा अपनी ही आत्मा के मात्र अनुभव (कैवल्य) के प्रति भी, विरक्ति थी। यह विरक्ति अब उसमें भलीभाँति प्रतिष्ठित है; क्योंकि जब वह समस्त वस्तुओं को ब्रह्म को अपना अन्तरात्मा रखने वाली देखता है, तब उसके लिए अपनी आत्मा को अन्य समस्त से पृथक् रूप में अनुभव करने की कोई सम्भावना नहीं रहती, और क्योंकि वह निरन्तर प्रत्यक्ष द्वारा भगवान् से भिन्न समस्त अन्य वस्तुओं के दोषों को देखता है।
+
+अतएव उसके अपनी स्वतन्त्र इच्छा से संसार में लौटने की कोई सम्भावना नहीं है।
+
+चूँकि तीन तत्त्वों—चित्, अचित् तथा ईश्वर—का, और श्रेय एवं अश्रेय का उसका वह ज्ञान, जो उसने पहले प्राप्त किया था, अब बिना किसी विच्छेद अथवा संकोच के विकास प्राप्त कर चुका है,
+
+अतएव अज्ञान के कारण उसके कभी संसार में लौटने की कोई सम्भावना नहीं है।
+
+जो ज्ञान पूर्व में संसार में भक्ति नामक प्रेम के रूप में गहन हुआ था और जिसे उसने भगवान् के विशिष्ट स्वरूप के अपने विशिष्ट ज्ञान द्वारा प्राप्त किया था, वह अब, मुक्ति की अवस्था में, परम प्रेम के रूप में परिपक्व हो गया है, क्योंकि उसे अब भगवान् के विशिष्ट स्वरूप के उन समस्त पक्षों का दर्शन है जिनका (वर्णन करने में) शास्त्र भी असमर्थ हैं।
+
+अतएव उसके प्रति ईश्वर का महान् प्रेम, जैसा श्लोक में कहा गया है—
+
+'ज्ञानी मुझे प्रिय है। वह मुझे कितना प्रिय है, इसका वर्णन मेरे द्वारा भी नहीं किया जा सकता, यद्यपि मैं सर्वज्ञ हूँ।'
+
+उसके प्रति ईश्वर का प्रेम इतना प्रबल है कि उसका प्रवाह अप्रतिहत है और उसकी धारा उन ऊँचे स्थलों तक भी पहुँचती है जो उससे केवल दूर के सम्बन्ध में जुड़े हैं।
+
+अतएव यह नहीं कहा जा सकता कि यद्यपि वह कर्म से मुक्त है, तथापि स्वतन्त्र एवं सर्वशक्तिमान् ईश्वर के संकल्प से उसके संसार में लौटने की सम्भावना है।
+
+चूँकि मुक्त अब शास्त्र के विधानों के अधीन नहीं है, अतएव मुक्ति की अवस्था में उसके भगवान् की आज्ञा का उल्लंघन करने की कोई सम्भावना नहीं है।
+
+वह ईश्वर के संकल्प के विरुद्ध कुछ नहीं कर सकता, क्योंकि भगवान् की प्रसन्नता अब उसकी प्रसन्नता है।
+
+अतएव मोक्ष नामक वह परम लक्ष्य अथवा प्राप्ति, जो ब्रह्म के पूर्ण एवं परिपूर्ण अनुभव के स्वरूप वाली है और जो सेवा-पर्यन्त विस्तृत है, अब उसके लिए नित्य हो गई है, अर्थात् वह तब तक बनी रहेगी जब तक उसकी आत्मा बनी रहती है।
+
+यह सब विचार करके, सूत्रकार ने कहा—
+
+'संसार में कोई वापसी नहीं—कोई वापसी नहीं, क्योंकि शास्त्र ऐसा कहता है।' (अनावृत्तिः शब्दात्)
+
+परमपद के देदीप्यमान प्रदेश तक पहुँचकर, और सुगन्धित तुलसी का मुकुट धारण करने वाले उन भगवान् के निकट पहुँचकर, जो सदा समस्त प्राणियों का हित करने में आनन्दित रहते हैं, और उनकी सेवा में अपना भाग प्राप्त करके, हम सदा अपने आचार्यों की सभा के झंकृत होते नूपुरों के नीचे निवास करेंगे और उन आनन्दों का उपभोग करेंगे जो कभी परिवर्तित न होंगे और जो हमारे भीतर से हमारे महान् हर्ष के लिए उमड़ेंगे।
+
+सेवा के विविध रूप, जो उनके गुणों तथा विभूतियों की महत्ता से उत्पन्न ब्रह्म के आनन्दमय अनुभव के उद्रेक हैं—जो गुण एवं विभूतियाँ मधु तथा दुग्ध के समान परस्पर मिली हुई हैं—सेवा के वे रूप, जिनमें सेवा करने की सैकड़ों अश्रान्त अभिलाषाओं का (परस्पर) संघर्ष है और जो ऋषियों एवं सूरियों जैसे जनों के लिए सुलभ हैं—वे मेरे मन में प्रकट हों!
+
+भगवान् तथा आचार्य की कृपादृष्टि प्राप्त करके, और शास्त्रों में जो सर्वाधिक सारभूत एवं सर्वाधिक महत्त्वपूर्ण है—अर्थात् तीन मन्त्र अथवा रहस्य—उसे समझकर, अपनी आत्मा तथा परमेश्वर का स्पष्ट एवं यथार्थ ज्ञान प्राप्त करके, और जीवन के अन्य प्रयोजनों के प्रति अपनी आसक्ति को जीतकर, विभिन्न प्रकार के अधिकारियों के लिए जो उपयुक्त है उसका ज्ञान प्राप्त करके, और दो उपायों—भक्ति तथा प्रपत्ति—के स्वरूप का साक्षात्कार करके, अन्य उपायों को ग्रहण करने की अपनी असमर्थता पर मन में व्याकुल होकर, और भरन्यास को उसके समस्त अंगों-सहित सम्पन्न करके, और इस प्रकार वह करके जो उसे करना चाहिए, इस लोक में भगवान् तथा उनके भक्तों की आराधना निर्दोष रूप से, अपनी अवस्था अथवा निष्ठा के अनुसार, और शास्त्रों में विहित रीति से करते हुए, और तत्पश्चात् स्थूल तथा सूक्ष्म—दोनों प्राकृत शरीरों का त्याग करके, कोई एक ऐसा (विरला) जन हो सकता है जो भगवान् का नित्य अनुभव करता है।
+
+यह श्लोक इस ग्रन्थ के प्रथम भाग के बाईस अध्यायों में से प्रत्येक के सार का संक्षेप में निर्देश करता है।
+
+*सिद्धान्त-प्रतिपादन-रूप प्रथम भाग समाप्त।*
+</details>
 </details>

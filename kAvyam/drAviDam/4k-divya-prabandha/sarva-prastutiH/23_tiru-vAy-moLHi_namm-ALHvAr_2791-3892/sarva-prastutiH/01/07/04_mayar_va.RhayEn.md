@@ -382,4 +382,24 @@ Such emperumAn who helped me as if its a favour to himself – does he not have 
   - Should I leave him since I attained him out of my own efforts? (*en isaivinai*)
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Him who, that delusion might cease, settled firm within my mind; the mass of bright radiance that gives only exaltation; the fountainhead and first cause of the immortals who know no weariness — by what plea of my own consent could I ever let Him go?
+
+(Mayarvara) He declares that the union effected with our Lord can, by no means, ever end. ‘Him who entered within me so that all my ignorance of Him might depart, revealed His auspicious qualities and essential nature to me most vividly, and united with me just as He unites with the unwearying immortals who are His equals — how could I ever let Him go?’ he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He abides in my mind without delusion—the cluster of splendid radiance who grants ever greater elevation, the prime support of the tireless immortals. He awakened my love for Him. How could I speak of leaving Him?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the fourth verse he says: “He disclosed His nature and made me willing; He united with me as He unites with the tireless immortals. Is there any way I could leave so great a benefactor?”
+
+**Vyākhyāna:** “Without bewilderment ...”: He dwells permanently in my heart so that all ignorance has disappeared, raises me to greater and greater exaltation, and counts that uplift as His own gain; His beauty consequently becomes ever more manifest. Some explain “a cluster of bright splendour” as the very beauty by which He brought the Āḻvār under His control. “The prime support of the immortals”: He is the origin and sustainer of the very existence of those immortals who never forget the Lord, yet He also caused me to become willing to experience Him.
+</details>
 </details>

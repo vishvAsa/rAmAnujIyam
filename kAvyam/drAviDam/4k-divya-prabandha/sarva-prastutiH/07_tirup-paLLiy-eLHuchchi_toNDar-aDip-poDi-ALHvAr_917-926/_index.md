@@ -2,6 +2,99 @@
 title = "+०७ तिरुप्पळ्ळिय्-ऎऴुच्चि तॊण्डरडिप्पॊडि-आऴ्वार् ९१७-९२६"
 
 +++
+<details><summary>उत्तमूर् वीरराघवाचार्यः - अवतारिका (GPT 5.6 Sol.)</summary>
+
+# *Tiruppaḷḷiyeḻucci* — Complete English Translation of the *Prabandha Rakṣai* Commentary
+
+**Commentator:** Śrī Uttamūr Tirumalai Nallān Cakravarti Vīrarāghavācārya  
+**Text:** *Tiruppaḷḷiyeḻucci* of Toṇḍaraḍippodi Āḻvār  
+**Translation:** Complete English rendering from the supplied Manipravāḷa transcript
+
+This edition follows the sequence of the supplied transcript. Obvious transcription noise and page furniture have been omitted; meaningful glosses, grammatical discussions, alternative interpretations, quotations, doctrinal observations, concluding remarks, and colophons have been retained and translated.
+
+**Opening Invocations and Heading**
+
+**Original:** ஸ்ரீ:  
+**Translation:** Śrī.
+
+**Original:** ஆழ்வார் எம்பெருமானார் தேசிகன் திருவடிகளே சரணம்.  
+**IAST:** āḻvār emperumāṉār tēcikaṉ tiruvaṭikaḷē caraṇam.  
+**Translation:** The sacred feet of the Āḻvārs, Emperumānār, and Deśika are my refuge.
+
+**Original:** ஸ்ரீ உத்தமூர், திருமலை நல்லான் சக்ரவ்த்தி வீரராகவாசார்யர் இயற்றிய ப்ரபந்தரக்ஷை  
+**Translation:** *Prabandha Rakṣai*, composed by Śrī Uttamūr Tirumalai Nallān Cakravarti Vīrarāghavācārya.
+
+**Original:** நாலாயிர திவ்ய ப்ரபந்தங்களின் தனியன் வ்யாக்யானம் — திருப்பள்ளியெழுச்சி  
+**Translation:** Commentary on the taniyans of the Four-Thousand Divine Prabandham — *Tiruppaḷḷiyeḻucci*.
+
+The Āḻvār has two taniyans concerning this Divine Prabandham. One is in Sanskrit and the other in Tamil. The Sanskrit taniyan, graciously composed by Tirumālaiyāṇḍān, is as follows.
+
+**Sanskrit Taniyan of Tirumālaiyāṇḍān**
+
+**English Translation**
+
+I praise the venerable Bhaktāṅghrireṇu — Toṇḍaraḍippodi Āḻvār — who, firmly understanding that very Lord reclining at Raṅga to be Paravāsudeva and one worthy of royal honor, composed this garland of excellent utterances whose subject is awakening Him from sleep.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss.** *Yaḥ* — whoever; *raṅgeśayaṃ tam eva* — that very One who reclines at Śrīraṅgam; *paravāsudevam* — as the Paravāsudeva who is in Paramapada; *rājavat* — like a king; *arhaṇīyam* — worthy of honor; *matvā* — having understood this firmly and clearly; *prābodhikīm* — concerning the awakening from sleep; *sūktimālām* — the garland of sacred utterances; *akṛta* — composed; *bhaktāṅghri-reṇum* — that Toṇḍaraḍippodi Āḻvār, “the dust of the devotees’ feet”; *bhagavantam* — one endowed with *bhaga*, here explained as omniscience; *īḍe* — I praise, I celebrate.
+
+The word *tam eva* (“that very One”) may also be connected with *bhaktāṅghri-reṇum*. In the first construction it qualifies the Lord who reclines in Raṅga. It indicates that He is the very Lord already praised in *Tirumālai*. If one construes the expression as “that very One, the Paravāsudeva,” the sense is that He is the Lord celebrated in the Veda and Vedānta. In *Tirumālai* too Raṅgan is invoked as Paravāsudeva in the words, “I call upon You, O Primal Lord, O One who abides in the great city of Raṅgam.” Likewise, the Āḻvār declared in effect, “He showed Tiruvāraṅgam so that those who would be saved may be saved; listen, O good people — the Bearer of Garuḍa stands there.” Thus the very Garuḍavāhana is Raṅgan. He is not merely the Vāsudeva described as “our Father who grazed the herds of calves”; He is also that Vāsudeva possessed of supreme transcendence (*paratva*).
+
+Moreover, Scripture says, **यथा युवानं राजानं यथा च मदहस्तिनम्** (*yathā yuvānaṃ rājānaṃ yathā ca mada-hastinam*) — “as [one approaches with reverence] a youthful king and also a rutting elephant.” Since the Lord is to be worshipped with the conception of Him as a king, and since He, as Master of both *vibhūtis* — the eternal realm and the realm of transmigration — is in truth the King of kings, it is appropriate to awaken Him in the manner in which court bards awaken kings, by announcing the signs of daybreak. At that time, because He is the supreme King of all kings, it is also fitting to report that all the deities have arrived seeking the privilege of service. And it is literally true that the sun and the other beings that bring about the reckoning of time stand waiting for His service.
+
+The Āḻvār who awakened the Lord of southern Raṅgam in this manner through explicit Tamil utterances is therefore replete with auspicious qualities. His *Tiruppaḷḷiyeḻucci* itself is a *sūkti-mālā*, a garland of excellent utterances. *Tirumālai* alone is not such a garland; this composition that awakens the Lord from His couch is a “garland” too. Indeed, offering garlands was itself this Āḻvār’s service.
+
+It is as though Periya Perumāḷ, having heard the *Tirumālai* graciously composed by this Āḻvār, thought, “Now it has become easy for the world to understand *tattva*, *hita*, and *puruṣārtha*. I need no longer be concerned about this,” and therefore slept without anxiety. The force of *tam eva* may also suggest the Āḻvār’s appeal: “Through *Tirumālai* and through other means the whole world has been instructed; now everyone waits to worship You and serve You throughout the day. Should You not rise?” Is it not the very Lord praised in *Tirumālai* as “the God who destroyed Laṅkā with the bow” whom he now calls and awakens as “our King of Ayodhyā”? *Tirumālai* made clear that He is the Benefactor who awakened us, who had lain asleep in the night of *saṃsāra*, and granted us understanding. This Prabandham may now be understood as the Āḻvār awakening that very Lord when, relieved of His burden, He Himself sleeps.
+
+The Tamil taniyan graciously composed by Tiruvaraṅgapperumāḷ Araiyar is as follows.
+
+**Tamil Taniyan of Tiruvaraṅgapperumāḷ Araiyar**
+
+**English Translation**
+
+The great knowers of the Veda call it Maṇḍaṅguḍi — the ancient town in which arose the beneficent Toṇḍaraḍippodi, possessed of abiding glory, who awakens from His couch the Lord of southern Raṅgam, whose fields swarm with bees.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss.** *Māmaṟaiyōr* — by distinguished knowers of the Veda; *maṉṉiya* — abiding, firmly established, and praised; *cīr* — possessed of auspicious qualities; *toṇḍar-aḍi-poḍi* — bearing the divine name Toṇḍaraḍippodi; *tol nakaram* — the beginningless/ancient city; *vaṇḍu tiṇartta vayal* — the fields thick with bees, belonging to the beautiful holy place called Śrīraṅgam; *ammāṉai* — Raṅgan, the Lord; *paḷḷi uṇarttum* — who composed a Prabandham to make Him wake and rise from His bed; *pirāṉ* — the Āḻvār, the supreme benefactor; *utitta ūr* — the village in which he appeared; *maṇḍaṅguḍi eṉpar* — they call it Maṇḍaṅguḍi.
+
+Some take *tonnakaram* (“ancient city”) as referring to Maṇḍaṅguḍi itself. In that case, however, the two words “village” (*ūr*) and “city” (*nakaram*) do not combine very elegantly; there is also some difficulty in making *pirāṉ* agree with *Toṇḍaraḍippodi*. Since *tonnakaram* can instead be connected with “Raṅgam,” and since Śrīraṅgam is indeed the pre-eminent city, our word-by-word explanation was given in the latter way. This also supplies a reason why he awakened Raṅgan rather than the Lord in one of the other nearby sacred places.
+
+One may nevertheless retain the older explanation. In that case understand the sense thus: because this was the place of incarnation of one who possessed such abundant excellences that all the great Vedic scholars could partake of them, it became a great city sought by those who desire many kinds of wealth.
+
+“*Maṇḍaṅguḍi*, they call it”: the name might superficially sound as though it means “a settlement full of people who drink *maṇḍa*.” One should not therefore infer such a meaning. We call the pavilion in which the Lord takes His seat a *maṇḍapa*; does the word *maṇḍapa* there mean “one who drinks *maṇḍa*”? In the same way, *Maṇḍaṅguḍi* is to be taken as a single proper name. Alternatively, the name may suggest the enjoyment of the qualities of Bhagavān and of His devotees. *Maṇḍa* can mean rice-gruel, the cream on milk, or more generally an essence or concentrated sap.
+
+# *Prabandha Rakṣai* — Commentary on *Tiruppaḷḷiyeḻucci*
+
+**Maṅgala and Introductory Śloka**
+
+**Original invocations:**  
+ஸ்ரீ:  
+ஸ்ரீமதே ரங்கராமானுஜ மஹாதேசிகாய நம:  
+ஆழ்வார் எம்பெருமானார் தேசிகன் திருவடிகளே சரணம். தொண்டரடிப்பொடியாழ்வார் திருவடிகளே சரணம்.
+
+**Translation:** Śrī. Salutations to Śrī Raṅgarāmānuja Mahādeśika. The sacred feet of the Āḻvārs, Emperumānār, and Deśika are my refuge. The sacred feet of Toṇḍaraḍippodi Āḻvār are my refuge.
+
+**Introductory Sanskrit Śloka**
+
+**English Translation**
+
+When all people had been awakened to understanding by hearing his own *Śrīmālai*, and Bhagavān, greatly pleased and as though relieved of a burden, had entered into sleep, then at dawn Bhaktāṅghrirajas, seeing the foremost gods and men assembled for service, appropriately submitted words to awaken Him.
+
+**English Translation of the Commentary**
+
+In the *Mudhal Āyiram*, *Tiruppaḷḷiyeḻucci* comes immediately after *Tirumālai*. It has already been stated that the one who graciously composed both — first *Tirumālai* and afterwards this work — is Toṇḍaraḍippodi Āḻvār. The Āḻvār would bathe, perform the daily obligatory rites, and every day go to the presence of Periya Perumāḷ with shoulders shining forth, bearing “garlands of tulasī arranged in rows and the flower-basket.” On one such day, at the time for awakening the Lord, he seems to have made this submission.
+
+This hymn is recited in every divine presence and wherever Śrīvaiṣṇavas perform worship, including private homes, in the same way as the Śrīmad Rāmāyaṇa verse beginning **कौसल्या सुप्रजा राम** (*kausalyā suprajā rāma*), “O Rāma, noble son of Kausalyā.” *Paḷḷi* means a bed or couch; *eḻucci* means rising from it — awakening and graciously getting up. Since in this hymn the prayer is repeatedly made, “O Lord of Raṅgam, please arise from Your couch,” this became the divine name of the Prabandham.
+
+The honorific *tiru* indicates special excellence. That excellence may belong to the couch or to the rising. The excellence of the couch — Ādiśeṣa, endowed with countless auspicious qualities — is well known. The rising too is excellent because it is for the grace of all the subjects who desire to serve Him. Although the individual songs say simply *paḷḷi eḻundaruḷāyē* without the prefix *tiru*, there is no fault in adding *tiru* here to express excellence. It may also be said that, in distinction from other sacred compositions made for awakening the Lord, this particular Divine Prabandham has the explicit honorific *tiru*. Just as one particular *bhāṣya* is conventionally called *Śrībhāṣya*, it is proper that this particular awakening hymn be called *Tiruppaḷḷiyeḻucci*.
+
+It is exalted because it elucidates the meanings of Vedānta by making clear the Lord’s *paratva* (supreme transcendence) and *saulabhya* (easy accessibility), and by showing that all the deities stand serving Him; because it is fit to be recited and contemplated by people of all *varṇas*; and because it is a divine utterance of an Āḻvār who was granted flawless knowledge and devotion.
+
+The verse **कौसल्या सुप्रजा राम** may concern the occasion when the great sage Viśvāmitra, though already awake himself, roused Śrī Rāma before beginning such acts as bathing. This Prabandham has a further excellence: unlike that situation, it is constructed for each worshipper to recite first upon coming into the Lord’s presence at the time of *abhigamana*, after completing bathing and the other morning duties. This point should be carefully considered.
+</details>
+
 <details><summary>V. Sadagopan (en)</summary>
 
 *By V.Sadagopan (`sadagopan.org`, SS070, English).*
@@ -1380,6 +1473,33 @@ Oh the lord who is dwelling in thiruvarangam! Sun has dawned on the eastern side
 तिरुवरंगंलो निवसिंचे ओ स्वामि! रात्रि चीकटिनि तरिमिवेस्तू तूर्पु कॊंडल नुंडि सूर्युडु उदयिस्तुन्नाडु. वॆलुतुरु रागाने, विकसिस्तुन्न पुव्वुलु नुंडि तेनॆ कारुतुंदि.  देवलोक वासुलु मरियु राजुलु मी दृष्टि अनुग्रह प्रसादंगा पॊंदडानिकि मॊदट मेमु वच्चामु लेदु मेमु वच्चामु अनि प्रस्ताविंचुकुंटू आलय दक्षिण द्वारं वद्द पॆद्द समूहंगा गुमिगूडारु. वारितो पाटु वारि वाहनालु अयिन मग आड एनुगुलु, विविध संगीत वायिद्युलु कूडा वच्चारु. नीवु निद्र नुंडि मेल्कॊंटावनि चूसि वाळ्ळु उत्साहंगा चप्पट्लु कॊडुतुंटे आ ध्वनि अन्नि दिशललो प्रतिध्वनिस्तुंदि, समुद्र अलल नुंडि वच्चे महाध्वनिल अनिपिस्तुंदि अनि वारि विवरिस्तुन्नारु.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**English Translation**
+
+The sun has reached the peak in the eastern quarter; the dense darkness has withdrawn, and the lovely morning has come. All the great flowers have opened and pour forth honey. The gods of heaven and the kings of earth come one after another and crowd together, filling the quarter before You. With them have entered hosts of huge elephants, she-elephants, and resounding drums; everywhere the tumult is like the billowing sea. O Lord of Raṅgam! Please arise from Your couch.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss.** *Araṅgattu ammā* — O Śrī Raṅgarāja! *Katiravaṉ* — the sun. *Kuṇaticai cikaram* — the summit of the mountain in the eastern direction. *Vantu aṇaintāṉ* — he has come and joined his visible form to it. *Kaṉam iruḷ* — dense darkness. *Akaṉṟatu* — has moved away. *Am kālai poḻutu āy* — the beautiful dawn has come into being. *Mā malar ellām* — all the great flowers. *Virintu* — opening. *Matu oḻukiṉa* — have poured forth honey. *Vāṉavar* — the gods in heaven. *Aracarkaḷ* — the kṣatriya kings on earth. *Vantu vantu* — coming repeatedly, advancing little by little. *Īṇṭi* — gathering closely. *Etir ticai* — in the direction facing You. *Niṟaintaṉar* — they stood crowded together with no room left. *Ivar-oṭum pukunta* — entering together with those who rode upon them. *Piṭiyoṭu* — together with the she-elephants. *Iru kaḷiṟu īṭṭamum* — the massed hosts of great male elephants. *Murasum* — and the royal drums. *Atirtalil* — by their thundering. *Alai kaṭal pōṉṟu* — like a sea whose waves crash. *Eṅgum uḷatu* — it appears so in every direction. *Paḷḷi eḻundaruḷāy* — graciously rise from the sacred couch.
+
+When kings are awakened, it is customary to announce the signs that daybreak has come. That such signs are used in awakening anyone can also be seen clearly in *Tiruppāvai*. When the Lord is awakened, however, the special feature is that those signs are generally understood as things that have come into being for His *kaiṅkarya*. Just as all the subjects gather to see a king, the Āḻvār says that people from all worlds have assembled to serve the Lord of all. Raṅgam is thereby shown to be the place where dwellers of heaven and dwellers of earth come together and worship.
+
+*Katiravaṉ* — “the one rich in rays.” The sun naturally possesses thousands of rays, subtle, revealing even minute things clearly, and purifying. We know that he has “arrived” because his rays have begun to spread in long streaks over Mount Sunrise. *Kuṇaticai*: *kuṇakku* means east, so *kuṇaticai* is the lower/eastern direction. Perhaps the Āḻvār chose this expression to suggest that this “lower” direction is no longer low: it has itself acquired excellence (*guṇa*) and bestows excellence on other places. “Having come to the summit” means that from the lower portion of the sunrise mountain the sun has reached the region adjoining its peak. “He has reached it” means that his disc is still below the crest and not yet directly visible to the eye; some time remains before he rises fully.
+
+“Dense darkness has gone”: not all darkness has yet vanished, but the heavy darkness is no more. Its complete disappearance will be stated in later pāsurams. “The lovely morning”: according to the saying **नन्दन्त्युदित आदित्ये नन्दन्त्यस्तमिते रवौ** (*nandanty udite āditye nandanty astamite ravau*), “some rejoice when the sun rises, and some rejoice when the sun sets,” there may indeed be persons who celebrate the night. But for us the whole night was a period of separation from You, so it cannot be called a good night. Now, because the time that grants us Your sight has come, morning has become beautiful — truly a *suprabhāta*.
+
+“All the great flowers”: because of the abundance of water and fertile soil, and because of Raṅgan’s gracious glance, all the flowers here are, as it were, great flowers. Alternatively, among flowers, the lotus flowers are “great” in form, qualities, and superiority; they are dear to the One whose chest is “the abode in which the Lady who dwells upon the great lotus gladly resides.” Those lotuses are intended here. Jasmine and other flowers are mentioned in later pāsurams. *Mā* can also mean Lakṣmī; thus *mā-malar* may mean “the flower in which Mā dwells.” Lotuses are among the first flowers to open when the sun rises, and they are especially excellent for the Lord’s worship.
+
+As the time has come for the requisites of worship to be assembled, so too those desiring service have eagerly come even from the celestial world: hence “the gods.” Leave aside those who do not sleep; even kings — who possess such majesty that many bards must sing their praises to awaken them — have risen at daybreak, completed their baths and other rites, and come to stand here so as to become fit recipients of Your first gracious glance: hence “the kings.” “Coming, coming” indicates that, because the crowd is immense, they cannot advance quickly but must stop repeatedly and move forward little by little.
+
+“Facing direction”: Nañjīyar says this is the southern direction, appropriate for receiving the Lord’s first glance as He rises. Periyavāccāṉ Piḷḷai says it means all mutually opposite directions: they filled every side. One may understand that the people themselves gathered in the south, while the elephants on which they had ridden stood everywhere in the other directions; hence “it is everywhere.” “Together with she-elephants”: the male elephants came as mounts, and apparently the female elephants too came without separating from them. If even the she-elephants refuse separation, what doubt can there be that the women of the kings’ inner apartments came with the kings? *Murasu* refers to the types of drums that are royal insignia. “With the she-elephants and drums” may even suggest that the kings rode the tuskers and the instruments were carried on the female elephants. When the movement of elephants everywhere and the roar of the instruments combined, the whole scene looked like a wave-tossed ocean. The singular “it is” is used because the many sounds and movements appeared as one sea. (1)
+**Transition to Pāsuram 2**
+
+The previous pāsuram stated that the sun had appeared in the eastern direction, that the flowers had opened, and that those desiring service had arrived on elephants. Now the Āḻvār announces another sign: the east wind blows carrying fragrance from the flowers. While doing so, he awakens the Lord by speaking of His greatness in showing grace to Gajendra, the foremost of elephants. Is it not fitting that elephants accompanied by their female companions should come joyfully to serve the Lord who rescued Gajendra after he and his many she-elephants had struggled and finally exhausted their own efforts?
+</details>
 </details>
 
 ## ०२ कॊऴुङ्गॊडि मुल्लैयिन्
@@ -1651,6 +1771,29 @@ The wind from eastern direction is gently rubbing against jasmine creepers whose
 तूर्पु दिक्कु नुंडि वस्तुन्न गालि विरिसिन मल्लॆल तीगलनु मॆल्लिगा रासुकुंटू वीस्तोंदि. आ पुव्वुल तल्पंपैन निद्रिस्तुन्न हंसलु, अवि तम अंदमैन रॆक्कलपै पडिन सन्ननि मंचुनु वर्षंला विदिलिंचुकुंटू निद्र लेस्तुन्नायि. तिरुरंगंलो दिव्य निद्रलो उन्न ओ स्वामी! गजेंद्रुनि कालुनु पदुनैन विषपूरित दंतालतो कॊरिकि, दानि गुह लांटि नोटितो अतनि कालुनु म्रिंगडानिकि प्रयत्निंचिन मॊसलिनि नीवु वधिंचि एनुगु कष्टान्नि तीर्चावु. नीवु इक मेल्कॊनि इप्पुडु नी कृपा वर्षान्नि मापै कूडा कुरिपिंचालि.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**English Translation**
+
+This eastern breeze, brushing against the luxuriant blossoms of the flourishing jasmine creepers, has grown strong. The swans that slept upon beds of flowers have risen, shaking their broad wings that were drenched through the night by the falling dew. O Lord of Raṅgam, You who removed the unbearable anguish of the elephant that suffered and cried when the white teeth in the cavern-like gaping mouth of the crocodile that had seized him sank in, with the creature’s venom afflicting him — please arise from Your couch.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss.** *Viḻuṅkiya* — [the crocodile] that swallowed/seized, specifically that bit and held the foot; *mutalaiyiṉ* — of the crocodile; *pilam purai* — like a cave; *pēḻ-vāy* — in its great gaping mouth; *veḷ eyiṟu uṟa* — when its white teeth took hold; *ataṉ viṭattiṉukku* — because of its poison; *aṉuṅki aḻuṅkiya* — pained, trapped, and crying; *āṉaiyiṉ* — of Gajendra; *aru tuyār keṭutta* — who removed the incomparable sorrow; *araṅgattu ammā* — O Śrī Raṅgarāja! *Kuṇaticai mārutam itu* — this east wind; *koḻu koṭi* — having thriving creepers; *mullaiyiṉ* — of the jasmine plants; *koḻu-malar* — the luxuriant flowers; *aṇavi* — touching, mingling with; *kūrntatu* — has grown abundant and blows strongly; *malar-aṇai* — on beds of flowers; *paḷḷi koḷ* — having lain down; *aṉṉam* — swans; *īṉ paṉi* — the dew that keeps falling; *naṉainta tam iru-ciṟaku* — their broad wings soaked through the night; *utaṟi eḻuntaṉa* — they awoke, shook them out, and set forth; *paḷḷi eḻundaruḷāy* — graciously rise from Your couch.
+
+Upon rising at daybreak one traditionally remembers the Lord who came running in furious haste — with clothing and hair disordered, as it were — to remove Gajendra Āḻvān’s distress, crying “Hari! Hari! Hari! Hari! Hari! Hari! Hari!” With that remembrance, the Āḻvār rose, completed bathing and the other rites, and came to the Lord. It then occurred to him to submit: “You hurried so greatly for the sake of a single dependent. Can You properly remain lying asleep when innumerable dependents stand waiting for You to end their distress?” Gajendra’s anguish was precisely, “How will the lotus in my hand reach the Lord?”
+
+Those who have come here too are standing with many flowers in hand, waiting to offer them in worship. Even the swans, which had slept all night on the flowers because of their delightfulness without caring that the east wind brought heavy dew, have now left them — almost as if afraid that someone might pluck the flowers. Even before these worshippers arrive, the east wind, carrying the fragrance of the jasmine that has opened, blows nearby and touches the Lord’s divine body itself as though to awaken Him. Therefore: “Please arise from Your couch.”
+
+*Kūrntatu*: “to become keen/strong” here means “to increase.” *Ituvō* — the demonstrative “this” points to something near at hand: “this wind is blowing here, close by, with the jasmine fragrance.” The exclamatory *ō* expresses wonder that the wind, which had been running on its course, has become so intense as though it too has stopped and entered the Lord’s service. It may also suggest: “You ought to have risen as soon as the sun arrived; even these insignificant creatures, the swans, are awake — can You remain unawakened even when this breeze touches You?” A loud “ō” itself can easily wake a sleeper.
+
+*Viḻuṅkiya* may qualify either the crocodile or its mouth. Merely seizing Gajendra’s leg was equivalent to swallowing him; or it may mean “the crocodile that had swallowed so many living beings.” Both *aṉuṅki* and *aḻuṅki* express suffering, and so they may together mean “suffering intensely.” *Aṉuṅkutal* means being distressed or withering — becoming exhausted and unable to save oneself. *Aḻuṅkutal* can mean sinking, crying, or making a sound; one may take it as his crying out “O Primordial Source!” The “rare/unbearable sorrow” is something never seen elsewhere: being caught by a crocodile and suffering for so long. Alternatively, even as he weakened from the poison in its teeth, his grief was that he could not offer to the Lord the lotus he had plucked. To experience a sorrow of that kind in such a condition is indeed extraordinary. (2)
+**Transition to Pāsuram 3**
+
+To end the elephant’s unbearable distress, did not Raṅgan employ His fiercely radiant discus? Immersed in the beauty of the discus together with the divine hand that bears it, the Āḻvār now shows its superiority: just as the stars and moon lose their brilliance before the sun, everything else is without luster before the discus. He also states the signs produced by the strengthening breeze scented with jasmine and awakens the Lord.
+</details>
 </details>
 
 ## ०३ शुडरॊळि परन्दन
@@ -1910,6 +2053,31 @@ Sun’s rays have spread in all directions now. The well spread light from dense
 
 सूर्युनि किरणालु इप्पुडु अन्नि दिक्कुला व्यापिंचि उन्नायि. दट्टमैन नक्षत्राल नुंडि वच्चे कांति इप्पुडु दागिपोयिंदि. चल्लनि चंद्रुडु कूडा तन कांतिनि कोल्पोयाडु. अंतटा व्यापिंचि उंडिन चीकटि मटुमायमय्यिंदि. उदयान्ने वक्क चॆट्टु आकुल गुंडा वीस्तुन्न गालि तीपि सुवासननु तनतो पाटु तीसुकुवस्तोंदि. चेतिलो बलमैन दिव्य चक्रमु उन्नवाडा! तिरुरंगंलो दिव्य विश्रांति तीसुकुंटुन्न ओ स्वामि! नीवु इक मेल्कॊनि नी कृपा वर्षान्नि मापै कुरिपिंचालि.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**English Translation**
+
+The sun’s radiant light has spread through every surrounding direction. The sparkling brilliance of the clustered stars has contracted, and this cool moon, whose rays had spread everywhere, has grown pale. The pervasive darkness has departed. Splitting between the sheaths of the areca trees in the green groves, the generous flower-spathes give forth fragrance; this dawn breeze has grown strong. O Lord of Raṅgam, whose beautiful broad hand bears the discus that shines with fierce radiance — please arise from Your couch.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss.** *Aṭal* — possessing prowess; *oḷi tikaḻ taru* — shining with brilliance; *tikiri* — the sacred discus; *am taṭa-kai* — borne in the beautiful, broad divine hand; *araṅgattu ammā* — O Śrī Raṅgarāja! *Cūḻ ticai ellām* — in all the directions surrounding everywhere; *cuṭar oḷi* — the sun’s rays; *parantaṉa* — have spread. *Tuṉṉiya* — closely clustered in the sky; *tārakai* — of the stars; *miṉ oḷi* — their glittering brilliance; *curuṅki* — has contracted and diminished. *Paṭar oḷi paṉi mati ivaṉ* — this cool moon whose rays had spread widely everywhere; *pacuttaṉaṉ* — has become pale/dim. *Pā iruḷ* — the darkness that had spread; *akaṉṟatu* — has departed. *Paim-poḻil* — in the green groves; *kamukiṉ* — of the areca trees; *maṭal iṭai kīṟi* — splitting through the sheaths; *vaṇ pāḷaikaḷ* — the bountiful spathes; *nāṟa* — becoming fragrant; *vaikaṟai mārutam itu* — this breeze of daybreak; *kūrntatu* — has greatly increased. *Paḷḷi eḻundaruḷāy* — graciously rise from Your couch.
+
+“The radiant light has spread.” In the eighth pāsuram the Āḻvār will say, “the sun has appeared.” Earlier it was said that the sun was still largely hidden; now it is said that its rays have become conspicuous at the mountain summit. “All the surrounding directions”: if one simply said “all directions,” it could mean merely the four quarters; *cūḻ* indicates that not a single point in the regions surrounding those quarters has been left untouched.
+
+Not only has the light of the stars diminished; even the moon, which possesses much greater light, has become dim. That makes it obvious that day has arrived. “Cool moon”: because the sun’s brilliance is spreading, even the moon’s coolness can no longer be perceived. It may also suggest that only now it becomes evident that the moon possesses no light intrinsically and is merely, as it were, a mass of water or a lump of ice. *Miṉ-oḷi* may be taken as an adjective of *tārakai*: “the glittering stars contracted, just as the moon became pale.” Or, taking “spread-radiance became pale” specifically of the moon’s light, one may say that the stars suffered contraction with respect to their glittering light.
+
+The juxtaposition “the sun’s radiance spread; [the others] contracted and grew pale” suggests that it is difficult for everyone to flourish simultaneously. The great poet said: **तेजोद्वयस्य युगपद् व्यसनोदयाभ्यां लोको नियम्यत इवात्मदशान्तरेषु** (*tejodvayasya yugapad vyasanodayābhyāṃ loko niyamyata ivātmadaśāntareṣu*) — in effect, “the world seems governed through the simultaneous decline of one radiance and rise of another, as through alternating states.” It is as though the stars and moon lost their light out of sorrow: “We have no good fortune to behold the Lord as He rises.”
+
+“Kīṟi” (“splitting”) is to be connected with *kūrntatu* (“grew strong”): the wind has grown so strong that it splits through the sheaths. “Bountiful spathes”: the generosity of the tender areca spathes consists in giving their fragrance to the wind so that through it they may become enjoyable to Raṅgan. The wind has not merely opened flowers; it even rends the sheaths, which clearly shows its force.
+
+“O You whose discus shines with fierce radiance”: during the Bhārata war You used the discus to conceal the sun and turn day into apparent night. But now You do no such thing; You allow the sunlight to spread while still holding the discus in Your divine hand. From this I infer that You do intend to rise from Your couch — please arise. The element *taru* functions here as an auxiliary verb. (3)
+**Transition to Pāsuram 4**
+
+By means of things belonging to the sky — birds, the wind, and so forth — the Āḻvār has indicated the morning hour. He now indicates it through things on earth, such as cattle and human beings. In the preceding pāsuram he was absorbed in the beauty of the divine hand together with the discus; now he enters the experience of the particular incarnation in which the beauty of the hand together with the Śārṅga bow is prominent. He is one who thinks of Raṅgan as “the God who destroyed Laṅkā with the bow.”
 </details>
 </details>
 
@@ -2177,6 +2345,35 @@ The sound as the herd-boys play on their flutes after letting their buffaloes to
 
 गो बालुरु तम गेदॆलु मेयडानिकि वदिलि तम पिल्लनग्रोविनि वायिंचुकुंटुन्नारु, वाटि मॆडलो कट्टिन गंटल शब्दं अन्नि दिक्कुललो व्यापिंचिंदि. गड्डिपरकल मीद उन्न तूनीगलु कूडा शब्दं चेयडं प्रारंभिंचायि. ओ श्री रामा, शत्रुवुलनु चील्चिवेसे सारंग विल्लु उन्नवाडा, अत्युन्नत तत्वमैनवाडा!  राक्षसुलनु नाशनं चेसि मा प्रभुवुगा मारिनवाडा,  विश्वामित्रुडने ऋषिनि तन यागं संपन्नमु गाविंचडंलो सहायं चेसिनवाडा, अवब्रुतस्नानं (दिव्य स्नानं) काविंचिनवाडा, शत्रुवुलनु नाशनं चेसे बलमुगल अयोध्यकु प्रभुवु अयिनवाडा!  तिरुवरंगंलो दिव्य निद्रलो उन्नवाडा! नीवु इक मेल्कॊनि नी कृपा वर्षान्नि मापै कुरिपिंचालि.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**English Translation**
+
+The cowherds loosen the tethers of the tall, young buffaloes; the sound of their bamboo flutes and the ringing of the bulls’ bells gather and spread through the directions. In the fields the swarms of bees roam noisily. O Bull among the celestials, wielder of the beautiful bow that devastated the race of Laṅkā! O our King of Ayodhyā, of destructive valor, who protected the great sage’s sacrifice and enabled him to perform the concluding avabhṛtha bath! O Lord of Raṅgam! Please arise from Your couch.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss.** *Ilaṅkiyar* — the rākṣasas who dwelt in Laṅkā; *kulattai vāṭṭiya* — who withered/destroyed their clan; *vari-cilai* — bearing the beautiful Śārṅga bow; *vāṉavar ēṟē* — O foremost one, Bull among the gods! *Mā-muṉi* — the great sage Viśvāmitra; *vēḷviyai kāttu* — protecting his sacrifice; *avapiratam āṭṭiya* — causing him to perform the ritual bath (*avabhṛtha*) at the end of the sacrifice; *aṭu-tiṟal* — possessing the prowess that destroys enemies; *ayōtti em aracē* — O our King who incarnated in Ayodhyā! *Araṅgattu ammā* — O Śrī Raṅgarāja! *Mēṭṭu iḷa* — lofty/grown and yet young in age; *mētikaḷ* — buffaloes; *taḷai viṭum āyarkaḷ* — the cowherds who release their bonds; *vēy-kkuḻal ōcaiyum* — the sound of bamboo flutes; *viṭai-maṇi-k-kuralum* — the sound of bells tied to the necks of bulls; *īṭṭiya icai* — the collected sounds; *ticai parantaṉa* — spread through the directions; *curumpu iṉam* — swarms of bees; *vayaluḷ irintaṉa* — moved noisily about the cultivated fields; *paḷḷi eḻundaruḷāy* — graciously rise from Your couch.
+
+*Mētikaḷ*: the Tamil term for buffalo may have arisen through phonetic transformation of the Sanskrit **महिषी** (*mahiṣī*) into forms such as *mahtī, mehtī, mēti*. *Mētikaḷ* is to be connected with “tethers.” “In the fields” connects with the preceding verb “roamed,” just as “the clan of Laṅkā” connects upward with the line about the bow. Thus the bees in lotus ponds amid the fields made their noisy movements. This follows Periyavāccāṉ Piḷḷai’s explanation. There is no need to suppose that bees came out of the groves and entered the fields; the groves belonged to the preceding pāsuram.
+
+Nañjīyar instead construes “spread in the fields” with what precedes. One might investigate whether the commentator intended: “the tall young buffaloes and the gathered sounds spread through the fields; the buffaloes too spread out with the speed at which the sound spread.” But this was rejected as lacking naturalness; moreover, *icai* would then have to be treated as plural. If buffaloes are milked and released only after the cows, mentioning buffaloes may be intended to show that sunrise is already well advanced. The phrase “the sound of the bulls’ bells” may likewise indicate that the cows too are now being driven out. Cows also wear bells, but the sound of the bull’s bell is louder.
+
+“O Bull among the gods, with the beautiful bow that devastated [Laṅkā].” His destruction of the rākṣasas and bestowal of the kingdom upon Vibhīṣaṇa ensured that Indra’s own sovereignty remained secure; hence “Bull among the gods.” Alternatively, after Rāvaṇa’s destruction Rāma acts as though He were merely human, saying **आत्मानं मानुषं मन्ये** (*ātmānaṃ mānuṣaṃ manye*) — “I regard Myself as a human being.” Brahmā and the other gods came, praised Him as “You are Nārāyaṇa Himself,” beheld the Divine Couple together, and departed. From then on His merely human appearance was set aside and He became renowned as sovereign over all the gods. Remembering that, the Āḻvār may say, “O Bull among the celestials!” One may also remember the assistance the gods rendered for Rāvaṇa’s destruction — providing the bow and other weapons through Agastya and sending the chariot with Mātali.
+
+Yet even without the gods’ prayer, Your greatness is sufficiently shown by Your helping the sages in Your boyhood. Even at that age, were You not the mighty one capable of devastating the clan of Laṅkā? The Āḻvār’s thought in mentioning “the great sage” is: “For me, who now awaken You, is it not fitting to remember the grace You showed the great sage who himself awakened You with the words *Kausalyā suprajā Rāma*?” You are the prince who protected the sacrifice and enabled the concluding *avabhṛtha* bath for the one who had awakened You so that You might bathe and perform Your daily rites.
+
+Viśvāmitra is “the great sage” because, saying **अहं वेद्मि महात्मानम्** (*ahaṃ vedmi mahātmānam*) — “I know the Great-Souled One,” he knew Your greatness as it truly is. Though he himself possessed the power to protect himself, he understood that when the welfare of subjects is properly conducted through the king it would be improper to waste ascetic power; he therefore took into account Daśaratha’s lack of sufficient power and removed his own obstacles through You, who deserved to be King of Ayodhyā. Later, after Rāma entered the forest, other sages petitioned Him: **नगरस्य वनस्य वा त्वं नो राजा जनेश्वर** (*nagarasya vanasya vā tvaṃ no rājā janeśvara*) — “Whether of the city or the forest, You are our king, O Lord of men.” Viśvāmitra, by contrast, entered the city and chose Him already in boyhood, while Daśaratha still reigned; hence he is the “great sage.”
+
+He was also the great sage who could take Rāma away from Daśaratha without causing the emperor’s immediate death from separation. And as soon as the subject of marriage arose, because he desired to behold the Lord and Pirāṭṭi together, he quickly brought about the fulfillment of his own cherished wish; for this too he is a great sage. He is the sage graced by the glance of *Mā*, the divine Lady.
+
+“O our King of Ayodhyā”: this indicates that even while Daśaratha was alive, Rāma was regarded as the true King of Ayodhyā. Since the sage declared the son’s superiority even over the emperor, was He not already fit to reign? The word “our” includes all human beings: just as You are *Sureśvara*, Lord of the gods, being the Bull among the celestials, You alone are also *Nareśvara*, Lord of humankind. And because the Āḻvār now awakens You just as Viśvāmitra did, he calls You “our King.” (4)
+**Transition to Pāsuram 5**
+
+Not only the bees in the fields: all the birds and bees in the dark groves too have begun to cry, and the Āḻvār thus declares that the day has fully dawned. Having just praised Rāma, he now extols the reclining Lord as the Deity bestowed by Rāma and worshipped by Śrī Vibhīṣaṇa Āḻvān, and awakens Him.
 </details>
 </details>
 
@@ -2449,6 +2646,31 @@ Birds in the gardens, which are full of blossomed flowers, are chirping joyously
 विकसिंचिन पुव्वुलतो निंडिन तोटललो पक्षुलु आनंदंगा किलकिललाडुतुन्नायि. रात्रि पोयि वेकुव वच्चिंदि. तूर्पुन उन्न महासमुद्रं यॊक्क अलल शब्दं अन्नि दिक्कुल्लो  विनबडुतुंदि. निन्नु आराधिंचडानिकि, देवलोक वासुलु पूलदंडलतो वच्चारु, वाटिलो नुंडि तुम्मॆदलु तेनॆ त्रागालनि प्रयत्निस्तुन्नायि. लंकाधिपति अयिन विभीषणुनिचे पूजिंपबडेवाडा! तिरुवरंगंलो दिव्य निद्रलो उन्नवाडा! नीवु इक मेल्कॊनि नी कृपा वर्षान्नि मापै कुरिपिंचालि.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**English Translation**
+
+The birds too cry out within the flowering groves. Night has gone; dawn has entered. The roar of the resounding eastern sea has spread abroad. Bearing lovely, shining garlands woven from mingled flowers in which jubilant bees hum, the immortals have entered to bow at Your pair of feet. Therefore, O Lord — O Supreme Lord of the Temple, worshipped by the king of Laṅkā — please arise from Your couch.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss.** *Ammā* — O Master! *Ilaṅkaiyar kōṉ* — by Vibhīṣaṇa, king of the residents of Laṅkā; *vaḻipāṭu cey* — worshipped; *kōyil emperumāṉ* — O Supreme Deity reclining in the Temple! *Pūm-poḻilkaḷiṉ-vāy* — in the flowering groves; *puṭkaḷum* — even the birds; *pulampiṉa* — cried out noisily; *kaṅkul* — night, or darkness; *pōyiṟṟu* — has gone away; *pulari pukuntatu* — dawn has entered the groves; *kuṇaticai* — in the east; *kaṉai-kaṭal* — of the roaring sea; *aravam kalantatu* — its sound has spread/mingled. *Kaḷi-vaṇḍu* — delighted bees; *miḻaṟṟiya* — sounding/humming; *kalampakam* — a mixture of many kinds of flowers; *puṉainta* — strung together; *am alaṅkal toṭaiyal* — beautiful, shining garlands, also garlands mixed with tender shoots; *koṇṭu* — taking them; *aṭi-iṇai paṇivāṉ* — in order to render service at the pair of divine feet; *amararkaḷ pukuntaṉar* — the immortals have entered; *ātalil* — therefore; *paḷḷi eḻundaruḷāy* — graciously rise from Your couch.
+
+“Birds” can include the bees that had been sleeping pleasantly inside the flower-filled groves. It has already been said that, because the sun’s rays quickly spread over the tanks in the open fields, the bees there began their noise early. The large groves, however, are dense with blossoms and therefore dark; creatures lying there might have thought that night had not yet ended even at sunrise. Now even those birds and bee-like creatures cry out and leave their resting places. The reason is that the darkness, the mark of night, has departed even from there and dawn itself has entered.
+
+Twice already the Āḻvār has said that darkness departed — “the dense darkness withdrew” and “the spreading darkness departed.” Here he specifically declares that there is no darkness even within the groves.
+
+“The roar of the sea mingled/spread”: one may say that at sunrise the eastern sea roars especially loudly. Otherwise one might object, “Why say that the roar of the resounding sea spread everywhere just now? The sea is often audible at night; in the daytime it is difficult to hear amid the many sounds of people.” One may also understand that the cries of other living beings mingled with the roar of the sea.
+
+“Garland,” etc.: *alaṅkal-toṭaiyal* can also mean a garland interwoven with tender shoots. The arrival of the celestials was already mentioned. Now some who came later are described as arriving with garlands of divine flowers. Or the meaning may be that as soon as dawn entered the flowering groves they quickly plucked blossoms, made garlands, and came. “The pair of feet” — the two divine feet perfectly matching one another.
+
+“The king of Laṅkā”: as the saying **देवानां दानवानां च सामान्यं अधिदैवतम्** (*devānāṃ dānavānāṃ ca sāmānyam adhidaivatam*) expresses, “the common supreme Deity of gods and dānavas alike,” is not this Temple the place of worship for all? “Our Lord”: are You not the Lord of all human beings just as You are Lord of the celestials and the rākṣasas? Therefore, please rise for our sake as well. (5)
+**Transition to Pāsuram 6**
+
+In the preceding pāsuram he said that the immortals had entered. He now explains in detail who those immortals are.
+</details>
 </details>
 
 ## ०६ इरवियर् मणिनॆडुन्तेरॊडुमिवरो
@@ -2711,6 +2933,35 @@ The twelve *Adhithyas* (sun gods) have come in their chariots. The eleven rudhra
 पन्नॆंडु आदित्युलु (सूर्य देवतलु) वारि रथाललो वेंचेसारु. ई प्रपंचान्नि परिपालिंचे पदकॊंडु रुद्रुलु कूडा वेंचेसारु. आरु मुखालुन्न सुब्रमण्युडु तन नॆमलि वाहनंलो वेंचेसारु. नलभै तॊम्मिदि मरुतुलु मरियु ऎनिमिदि वासुलु \[इतर देवलोक वासुलु\] मी दर्शनमु कोसं वरुसलो तनु मुंदनि कादु तानु मुंदनि गॊडवपडुतुन्नारु. ऒकरिकॊकरु दग्गरगा निलबडि, वारि रथालपै, गुर्रालपै देवतलंदरू पाडुतू नृत्यं चेस्तुन्नारु. मी दृष्थि पडेला, सुब्रमण्युनितो सहा देवतलंदरू तिरुवरंगं मुंदु समावेशमय्यारु, इदि ऒक विशाल पर्वतंला कनिपिस्तुंदि. तिरुवरंगंलो दिव्य निद्रलो उन्नवाडा! नीवु इक मेल्कॊनि नी दया वर्षान्नि मापै कुरिपिंचालि.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**English Translation**
+
+Are these, with their beautiful lofty chariots, the twelve Ādityas? Are these the eleven lords who ride bulls — the Rudras? Is this the six-faced one upon his inseparable peacock? The Maruts and the Vasus come, advancing again and again. Horses, dancing and singing, and chariots enter amid the swelling flood of Kumāra’s host. Are these gathered before Your temple, which resembles a rare and mighty mountain? O Lord of Raṅgam! Please arise from Your couch.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss.** *Araṅgattu ammā* — O Śrī Raṅgarāja! *Maṇi neṭu* — beautiful and lofty; *tēroṭum ivarō* — “who are these upon the chariots?”; *iraviyar* — the twelve Ādityas. *Ivarō* — “and who are these?”; *iṟaiyavar* — those who stand as lords; *patiṉoru viṭaiyar* — the eleven Rudras, riders upon bulls. *Ivaṉō* — “and who is this one?”; *maruviya* — attached, inseparably joined; *mayiliṉaṉ* — one whose vehicle is the peacock; *aṟumukaṉ* — the six-faced Subrahmaṇya. *Ivarō* — “and who are these?”; *aru-varai aṉaiya niṉ kōyil muṉ* — before Your temple, like a rare and mighty mountain; *āṭalum pāṭalum* — dancing and singing; *puraviyoṭu tērum* — horses and chariots; *pukuntu īṇṭiya* — entering gradually and drawing close; *kumara-taṇṭam* — the army of Subrahmaṇya; *veḷḷam* — a flood; *vantu vantu īṇṭi* — coming repeatedly and moving ever closer; *marutarum vacukkaḷum* — the forty-nine Maruts and the eight Vasus; *paḷḷi eḻundaruḷāy* — graciously rise from Your couch.
+
+We can see before our very eyes the twelve Ādityas in their beautiful chariots, the eleven Rudras upon bulls, and the six-faced Subrahmaṇya upon his peacock. Because he is commander of the celestial army, a flood of troops follows him, with chariots and horses, drawing ever closer. O Lord of Raṅgam! Because Your temple is like the immense Mount Meru, this military flood cannot enter lightly and all at once; it stands banked up before it. Behind them the Maruts and Vasus, who too have come with chariots and horses, pass through that host and, eager to join the Ādityas and Rudras in serving You, slowly enter and approach. Since all these immortals have arrived, please arise from Your couch. The phrase beginning “horses...” may also be taken as describing those who, leaving their horses and chariots, are engaged in dancing and song.
+
+The Veda recites them in the order **आदित्या रुद्रा वसवः** (*ādityā rudrā vasavaḥ*) — “the Ādityas, Rudras, and Vasus.” The Maruts too are included with them in the teaching called *Madhu-vidyā*. Only the Rudras are called “lords” (*iṟaiyavar*), on account of the widespread designation Paśupati. As in the expression “even Śiva who stands speaking,” many people in the world regard Paśupati as their deity and wear horizontal sectarian marks. There is no comparable class that takes the Sun, the Vasus, and so on as its exclusive refuge. Hence the Rudras are singled out as “lords.” *Ivarō* is plural. Since the six-faced one is a single individual, the singular *ivaṉō* is used.
+
+After mentioning the Rudras it is appropriate immediately to mention Subrahmaṇya, the son of Rudra; hence the next phrase “the one attached to the peacock.” Because he is the army commander and remains inseparable from the peacock while directing the troops, *maruviya* (“closely attached”) is used. It may alternatively mean “Subrahmaṇya devoted to his father Rudra and following behind him.”
+
+“Six-faced”: Rudra, the son of four-faced Brahmā, is said to have five faces. Brahmā too is said once to have had five; unable to tolerate Rudra’s having the same number of faces as himself, one of Brahmā’s heads was plucked off, and thus he became four-faced. To that Rudra a son was born with six faces.
+
+“Maruts and Vasus ... these before the temple”: the *ivarō* (“these?”) that occurs in the phrase “before Your temple — are these?” should be connected with the Maruts and Vasus. We have therefore treated everything up to that point as a single sentence. It is also fitting that Subrahmaṇya’s army should follow behind Subrahmaṇya. Understand that the Maruts and Vasus enter through that army and hurry forward. That is why the text specifies “Kumāra’s host” rather than saying merely “the divine army.”
+
+There is a grammatical difficulty. If *īṇṭi* is taken as a verbal participle, the sentence seems to remain unfinished. It may therefore be the suffix *-i* used in an agentive sense and serve as a qualifier of the Maruts and Vasus. Nor need one double the consonant and read *īṇṭip puravi*. If one explains, “while the Maruts and Vasus are gathered, Kumāra’s host became a gathered flood,” then *īṇṭi* would have to be treated as an altered participial form; but in that case *ivarō* is left without a proper connection. If desired, one may supply a verb here just as one does in the earlier occurrence “this one who came.”
+
+It does not seem satisfactory to give *ivar* the meaning “in order that You may graciously glance at all these people.” Nor does it seem natural — whether because the resulting order would place the Maruts and Vasus behind Subrahmaṇya and then him behind them, or for some other reason — to explain *kumara-taṇṭam* as “the host or weapons of the gods who are *kumāras*, eternally youthful.” Some have even considered whether a textual variant may lie behind *kumara-taṇṭam*, perhaps one giving the sense “roaring.” Since it is preferable to find a construction in which the passage from “Maruts” through “these?” forms one sentence, we have explained the reading as it stands. The reader may adopt whichever construction is reasonable. The repeated exclamatory *ō* may also convey the delight of seeing each divine group. (6)
+**Transition to Pāsuram 7**
+
+The preceding pāsuram elaborated the statement that “the immortals entered.” Those who could find no space on the ground now stand in the air. This pāsuram gives special prominence to Indra.
+</details>
 </details>
 
 ## ०७ अन्दरत्तमरर्हळ् कूट्टङ्गळिवैयो
@@ -2962,6 +3213,37 @@ Oh lord! indhran has come on his elephant airAvadham and is waiting at the entra
 
 ओ प्रभू! इंद्रुडु तन ऐरावतं मीद वच्चि मी आलय प्रवेशद्वारं वद्द वेचि उन्नाडु. इंका, वारि अनुचरुलतो पाटु स्वर्गं नुंडि वच्चिन स्वर्गलोक वासुलु, सनकादुलु, मरुतुलु, वारि अनुचरुलु, यक्षुलु, गांधर्वुलु,  विद्याधरुलु अंदरू वच्चि आकाशंलो ऒकरिनॊकरु तोसुकुंटू निलबडि उन्नारु. मी दिव्य पादालनु आराधिंचालन्न मैकंतो वारंदरू वेचि उन्नारु. ओ स्वामि, तिरुवरंगंलो दिव्य निद्रलो उन्न ओ भगवान्! दयचेसि मेल्कॊनि नी कृपा वर्षान्नि मापैन कुरिपिंचंडि.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**English Translation**
+
+Are these the hosts of immortals standing in the mid-air? Are these the sages of rare austerity and the Maruts? Is this Indra, who has come together with his elephant? O our Lord, at the gateway of Your temple, as the beautiful Gandharvas press forward and the Vidyādharas push, even the Yakṣas between them grow bewildered, all to worship Your divine feet. In sky and on earth there is no other unoccupied place here. O Lord of Raṅgam! Please arise from Your couch.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss.** *Araṅgattu ammā* — O Śrī Raṅgarāja! *Tiruvaṭi toḻuvāṉ* — in order to worship Your sacred feet. *Emperumāṉ uṉ kōyiliṉ vācal* — at the outer gateway of Your holy temple, You who are our Master. *Cuntarar nerukka* — as the Gandharvas, beautiful ones, crowd and press; *viccātarar nūkka* — as the Vidyādharas thrust forward; *iyakkarum mayaṅkiṉar* — even the Yakṣas caught in between became bewildered. *Antarattu* — in the sky; *ivaiyō* — “what are these seen close by?”; *amararkaḷ* — certain divine classes standing in groups upon groups. *Ivarō* — “and who are these in the air?”; *aru-tavam* — possessed of rare austerity; *muṉivarum marutarum* — sages, perhaps the Seven Ṛṣis, and Maruts. *Āṉaiyum tāṉum* — together with the elephant Airāvata; *vantu ivaṉ* — “this one who has come and stands here”; *intiraṉ* — Indra, king of the gods. *Antaram pār* — in both sky and earth; *maṟṟu itu iṭam illai* — there is no other space near Raṅgam left empty of persons. *Paḷḷi eḻundaruḷāy* — graciously rise from Your couch.
+
+*Antarattu*: because *antara* can be a name for the celestial world, some explain it as “the immortals belonging to that world.” Why, one may ask, identify immortals by the world to which they belong? The reply sometimes given is that a Vaiṣṇava should not be designated by village, lineage, and the like: **एकान्ती व्यपदेष्टव्यो नैव ग्रामकुलादिभिः** (*ekāntī vyapadeṣṭavyo naiva grāma-kulādibhiḥ*) — “an exclusive devotee should not be designated by village, family, and so forth.” These beings are not such exclusive Vaiṣṇavas, and the wording reveals that. Alternatively, “in the celestial region” may emphasize that they left even that supremely delightful place for the Lord’s service. In the present context, however, it is more fitting to understand that, finding no room on the ground, they have taken their stand in mid-air.
+
+Some connect the expressions “immortals,” “sages,” and “Maruts” with the later verb “even the Yakṣas became bewildered,” perhaps because the inclusive particle in “even the Yakṣas” seems to invite such coordination, or because there appears to be no other verb. Nañjīyar, however, naturally treats them as separate sentences. In “this one who has come,” the verbal participle seems to leave the sentence incomplete; commentators supply “has come and stands.”
+
+Periyavāccāṉ Piḷḷai says that Indra’s arrival is the principal matter in this pāsuram. Though the immortals and others appear grammatically prominent, that is not the intended emphasis. He gives three illustrations: (1) though one might expect *agnyāhita*, usage gives *āhitāgni*; (2) although the praṇava principally denotes Bhagavān’s essential nature, the individual self may appear prominent in its exposition; (3) in the compound *rājapuruṣa* (“the king’s man”), the word “man” appears to have prominence. One need not object that the first illustration concerns the technical act of establishing the sacred fires. Although the primary lexical sense is “the fire that has been established,” in the bahuvrīhi compound the expression comes to mean “one who has established the fire.” The point is that what first looks like a qualifier can later be understood as the substantive.
+
+From these examples, the construction Periyavāccāṉ Piḷḷai seems to have intended may be something like: “Indra having arrived together with his elephant, the groups of immortals in the air, the Maruts, and the rest reached the gateway of Your temple.” On that construction the examples become relevant: Indra is the real principal even if he appears grammatically subordinate. If one merely says, “Indra came and, besides him, the immortals and others came,” Indra’s special importance is lost. It may instead be a separate sentence: just as one supplies “they reached,” one may, following Nañjīyar, supply “stood” after “came.”
+
+Because Indra has arrived together with his elephant, those who came later may be understood as remaining in mid-air so as not to obstruct him; and among those already before the temple, some press, some push, and some become bewildered so as to make way for him. In that way Indra’s primacy is maintained.
+
+“The sages” may be the Seven Ṛṣis or may be Sanaka and the other mind-born sages. “The Maruts”: the group intended here can be taken as different from the group mentioned in the previous pāsuram. The Śrīmad Rāmāyaṇa (1.47.3 in the transcript’s citation) recounts Indra’s splitting Diti’s embryo and her request, **मरुतां सप्त सप्तानां स्थानपाला भवन्तु इमे** (*marutāṃ sapta saptānāṃ sthānapālā bhavantu ime*) — “May these, seven groups of seven Maruts, become guardians of their stations.” Understand those Maruts in one of the occurrences.
+
+“Beautiful ones” means Gandharvas, so called because they are handsome. “Even the Yakṣas became bewildered”: Rāma asks Viśvāmitra, **अल्पवीर्या यदा यक्षाः श्रूयन्ते मुनिपुङ्गव** (*alpavīryā yadā yakṣāḥ śrūyante munipuṅgava*) — “O foremost sage, when the Yakṣas are heard to be of little strength...” The Yakṣas thus seem weaker among the divine hosts; unable to withstand the crowding, they became faint or confused. The “even” in “even the Yakṣas” may coordinate them with those who had to stand in the air. Or, in the earlier expression “our Lord,” the “our” can bring human beings too into the total assembly.
+
+“In the sky and on earth”: earlier pāsurams mentioned those on the earth. In this pāsuram the opening lines mention those who, lacking space on the ground, stand in the air, while the later lines mention those on earth. In the phrase “there is no other place — this indeed,” retain the demonstrative *itu* in the sense reflected in the word-by-word explanation: no other unoccupied place whatsoever remains near here. (7)
+**Transition to Pāsuram 8**
+
+The Āḻvār now submits that the Lord may rise because the auspicious objects He should behold the instant He awakens are already prepared.
 </details>
 </details>
 
@@ -3223,6 +3505,31 @@ Oh swAmy, my lord! Eminent sages, thumburu and nAradha, celestial entities who d
 ओ स्वामी, ना नाथा! प्रमुख ऋषुलु, तंबुरु मरियु नारद महर्षि, सुवासनगल स्वर्गंलो निवसिंचे देवतलु, कामधेनुवु नी तिरुवाराधनं चेयडानिकि अवसरमैन दिव्य पत्रालु, संपद, अद्दं मॊदलैन वस्तुवुलतो वच्चारु. चीकटि तॊलगि सूर्य किरणालु अन्नि प्रदेशाललो व्यापिस्तुन्नायि. तिरुवरंगंलो दिव्य निद्रलो उन्नवाडा! नीवु इक मेल्कॊनि नी कृपा वर्षान्नि मापैकूडा कुरिपिंचंडि.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**English Translation**
+
+The fragrant celestials have come to offer the mouthful of auspicious grass; noble sages have brought the great treasures, the tawny cow, the shining mirror, and other fitting ritual objects for our Lord to behold. Tumburu and Nārada too have entered and drawn near. The sun has now appeared, spreading gleaming light, and darkness has gone far away from the expanse of the sky. O Lord of Raṅgam! Please arise from Your couch.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss.** *Araṅgattu ammā* — O Śrī Raṅgarāja! *Vāyuṟai vaḻaṅka* — to offer a mouthful of *arukampul* grass as an auspicious feeding; *vampu aviḻ vāṉavar* — the inhabitants of the fragrant upper world. *Emperumāṉ kāṇṭaṟku* — for You, our Lord, to glance upon immediately after rising; *ēṟpaṉa āyiṉa* — things suitable for that sight; *mā niti* — the great treasures; *kapilai* — the tawny Kapilā cow, Kāmadhenu; *oṇ kaṇṇāṭi* — the bright mirror; *mutalā paṭimam kalam koṇṭu* — bearing these and other implements of worship; *nal muṉivar* — excellent sages. *Tumpuru Nāratar* — the sages Tumburu and Nārada, for song; *ivar pukuntaṉar* — these have entered the crowd and come near. *Iraviyum* — the sun too; *tulaṅku oḷi parappi* — spreading brilliant rays; *tōṉṟiṉaṉ* — has fully risen into view; *amparam talattiṉ niṉṟu* — from the expanse of the sky; *iruḷ pōy akalkiṉṟatu* — darkness has gone and receded very far; *paḷḷi eḻundaruḷāy* — graciously rise from Your couch.
+
+The things the Lord should first behold when He rises after being awakened are such auspicious objects as the Śaṅkha-nidhi and Padma-nidhi treasures, the nine gems, a cow, and a mirror. Sages stand waiting with these. Nārada and the others have also drawn near in order to give delight to the Lord’s divine ears through song. Therefore, please rise from Your couch.
+
+*Vampu aviḻ* may be taken as qualifying the *vāyuṟai*, “a fragrant mouth-offering.” Nañjīyar, however, takes it as qualifying heaven: “the fragrant celestial realm.” Heaven possesses fragrance in many ways — because Nandana and its other flower-gardens are fragrant, and because of the excellence of the knowledge, powers, enjoyments, and so forth of its inhabitants. The arrival of the celestials has already been stated at the very beginning in “the gods of heaven and kings.” Hence here it is suitable to understand *vāyuṟai* as the handful/feed offered by the celestial attendants. Our word-by-word explanation was therefore arranged without separately construing “offering,” “mouth-offering,” “celestials,” and “great treasure” in an alternative way.
+
+*Paṭimak-kalam* means the other implements required for divine worship. *Paṭimam* can mean *vrata*, observance. There is also a reading *paṭimaik-kalam*; the same sense is taken there. One may even connect “mai” with the auspicious black cosmetic, in view of the scriptural-looking phrase **शतमञ्जनहस्ताः** (*śatam añjana-hastāḥ*) cited in the transcript; then *kalam* may be understood as a vessel containing the fitting collyrium. The syntactic connection may be made either with the cosmetic or with the vessel.
+
+“Good sages”: as in **स्वस्तीत्युक्त्वा महर्षिसिद्धसङ्घाः** (*svastīty uktvā maharṣi-siddha-saṅghāḥ*) — “the assemblies of great ṛṣis and siddhas, saying ‘May there be well-being’” — these sages do not think of their own reward. Their sole concern is that the Lord flourish in auspiciousness; they sing *tiruppallāṇḍu* and have the excellent intention that the Lord behold auspicious objects. “Good sages” may qualify Tumburu and Nārada specifically, or it may denote a separate group.
+
+“Darkness goes far away”: earlier, when the sun’s disc was not yet visible but its rays were rising, the departure of darkness was described. Here the sun itself shines as a full disc above the sunrise mountain; its rays spread equally everywhere, even toward the opposite western quarter. Darkness has therefore receded so far that one cannot even tell where it has gone. (8)
+**Transition to Pāsuram 9**
+
+Not only the two, Tumburu and Nārada: those capable of providing every kind of song and instrumental music have assembled and stand waiting.
+</details>
 </details>
 
 ## ०९ एतमिल् तण्णुमैयॆक्कम्
@@ -3480,6 +3787,27 @@ Celestial entities such as *kinnaras, garudas, gandharvas* et al are playing on 
 
 किन्नरुलु, गरुडलु, गंधर्वुलु तदितर अनेक देवलोक वासुलु ऎक्कं, मत्तळि, वीण, मुरळि मॊदलैन विविध संगीत वायिद्यालतो वायिस्तुन्नारु, आ संगीतमु अन्नि दिक्कुललो  व्यापिंचि उंदि. कॊंदरु रात्रंता इक्कडे उन्नारु, मरि कॊंदरु वेकुवजामु वच्चारु. प्रमुख ऋषुलु, देवतलु, चारणुलु, यक्षुलु, सिद्धुलु अंदरू मी दिव्य पादालनु आराधिंचडानिकि वच्चारु. तिरुवरंगंलो दैविक योग निद्रलो उन्न ओ प्रभू! दयचेसि मेल्कॊनि मी दयनु मापै चूपडंडि. मी विशालमैन सभलो वारिकि स्थानमिव्वंडि.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**English Translation**
+
+Throughout the night the flawless taṇṇumai, ekkam, maddalam, yāḻ, flute, and great drum sounded, filling the directions with music. Kinnaras, Garuḍas, and Gandharvas sang songs; great ascetics, celestials, Cāraṇas, Yakṣas, and Siddhas became enraptured as they waited to worship Your divine feet. Therefore, to grant them the daytime royal audience, O Lord of Raṅgam, please arise from Your couch.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss.** *Araṅgattu ammā* — O Śrī Raṅgarāja! *Kaṅkulum ellām* — throughout the whole night. *Ētam il* — faultless; *taṇṇumai* — the small kettle-drum; *ekkam* — an *eka-tantrī* or single-stringed instrument; *mattaḷi, yāḻ* — the maddalam and the lute/harp; *kuḻal* — the flute; *muḻavamōṭu* — together with the booming of the great drum; *ticai icai keḻumi* — so that melodic sound filled and spread through the directions. *Kinnarar, keruṭarkaḷ, kentaruvar* — Kinnaras, Garuḍas, and Gandharvas; *tiruvaṭi toḻuvāṉ* — in order to worship Your divine feet; *gītaṅkaḷ pāṭiṉar* — they remained singing songs. Hearing them, *mātavar* — great ascetics; *vāṉavar* — those who move in the sky, celestials; *cāraṇar, iyakkar* — Cāraṇas and Yakṣas; *cittarum* — Siddhas too; *mayaṅkiṉar* — became entranced or bewildered. *Ātalil* — because there is such intense eagerness; *avarkku* — for all those just mentioned; *nāḷ ōlakkam* — the daytime royal audience/assembly; *aruḷ* — in order to grant it graciously; *paḷḷi eḻundaruḷāy* — please arise from Your couch.
+
+Earlier I prayed that You awaken in order to grace those who had assembled shortly before and shortly after sunrise. Now I say: “Throughout the entire night some have sung only songs concerning You, combining them with many instruments; many kinds of celestial beings, immersed in the relish of that music, have become entranced. They are waiting to worship Your sacred feet in the daytime royal assembly before departing. Please rise from Your couch to bless them.” Some explain the intention more generally: without making a distinction between low and high, You must bestow grace on everyone.
+
+*Ekkam* can also mean a cymbal or time-beating instrument; *muḻavam* can denote a large drum. *Keḻumi*: *keḻuma* means “to become full”; the form is an altered verbal participle. Some interpret *pāṭiṉar* not as a finite verb “they sang,” but as “those who are to sing,” and then construe the passage so that the Kinnaras and others, and the great ascetics and others who remained throughout the night, all became bewildered through the crowd while seeking to worship the feet. According to that interpretation their “bewilderment” is caused by congestion.
+
+We have instead kept *pāṭiṉar* as the finite verb “sang” and arranged the construction and sense to suit the contrast between *kaṅkul* (“night”) and *nāḷ-ōlakkam* (“daytime audience”). In the expressions “Garuḍas” and “Gandharvas,” some recensions read the initial consonant simply as *ka-* rather than *ke-*. There is also a reading “and these Gandharvas,” and another reading *kaṅkuluḷ ellām*, “throughout the night.” “To grant them the daytime audience” means: to rise and sit in the morning court during the day and bestow grace upon them. (9)
+**Transition to Pāsuram 10**
+
+The Āḻvār has submitted many signs showing that day is arriving and has reported that the celestial kings stand waiting. In the final pāsuram, while mentioning a few more signs, he prays that the Lord rise also in order to grant grace to himself, who seeks servitude. In keeping with his own divine name, he prays that Perumāḷ’s rising from the sacred couch should become favorable to his being made a servant of the Lord’s devotees.
 </details>
 </details>
 
@@ -3781,5 +4109,41 @@ Oh SrI rangAnAthA who is having your divine sleep in thiruvarangam which is surr
 
 पवित्रमैन दिव्य कावेरि चुट्टू प्रवहिस्तुन्न तिरुरंगंलो दिव्य निद्रलो उन्न ओ श्रीरंगनाथ!  महासमुद्रमु नुंडि पैकि उदयिस्तुन्न सूर्युडिनि चूस्तू सुवासनगल तामर पुव्वुलु विकसिंचायि. सन्ननि नडुमुन्न स्त्रीलु नदिलो स्नानं चेसिन तरुवात , वारि वस्त्रालनु आरबॆट्टि, नवीन वस्त्रलतो गट्टुकि चेरुकुन्नारु. तेजस्सुगल भुजालतो तुळसि दंडलु कलिगिन बुट्टनु पट्टुकॊनि उन्न तॊंडरडिप्पॊडि अनि पिलुवबडे ई सेवकुडिनि स्वीकरिंचंडि, दयचेसि मी सेवकुडिगा मरियु मी सेवकुलकु सेवकुडिगा नन्नु स्वीकरिंचंडि. ई कारणं कोसमे नीवु नी दिव्य निद्र नुंडि मेल्कॊनि नापैन नी कृपा वर्षानि कुरिपिंचालि.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**English Translation**
+
+These fragrant lotus flowers have fully opened; this sun has risen up from the roaring eastern sea. Women with waists slender as the uḍukkai drum and curling hair have wrung out and shaken their garments, clothed themselves, and climbed from the river. O Raṅga, encircled by flowing waters! Graciously regard this servant called Toṇḍaraḍippodi, whose shoulders shine bearing well-matched garlands of tulasī and the flower-basket; deem me one worthy of compassion and make me a servant of Your servants. Please arise from Your couch.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss.** *Cūḻ-puṉal Araṅgā* — O Lord of Śrīraṅgam, which possesses the flowing Kāverī encircling the city! *Kaṭi-malar* — fragrant flowers; *kamalaṅkaḷ ivai* — these lotus blossoms; *malarntaṉa* — have opened. *Katiravaṉ ivaṉ* — this one called the sun; *kaṉai-kaṭal* — from the roaring eastern sea; *muḷaittaṉaṉ* — has risen upward. *Curi-kuḻal* — possessing curling hair; *tuṭi-iṭaiyār* — women whose waists are like the little *uḍukkai* drum; *tukil piḻintu utaṟi* — wringing and shaking their garments so as to remove the water; *uṭuttu ēṟiṉar* — they put them on and climbed up from the bank. *Otta* — suitable/matching Your sacred crown and other limbs; *toṭai tuḷapamum* — strung garlands of sacred tulasī; *kūṭaiyum* — and the flower-basket for them; *polintu tōṉṟiya* — the place where these shine forth; *tōḷ* — the shoulders; *toṇḍaraḍippodi eṉṉum* — one known as Toṇḍaraḍippodi; *aṭiyaṉai* — this servant; *aḷiyaṉ eṉṟu* — “he is an object of compassion,” or “he is affectionate”; *aruḷi* — graciously regarding him so; *uṉ aṭiyārkku* — to Your Bhagavata devotees; *āṭpaṭuttāy* — make him their servant; *paḷḷi eḻundaruḷāy* — graciously rise from Your couch.
+
+Because this is Raṅgam encircled by water, lotuses bloom and spread fragrance everywhere. The sun, which causes them to blossom, has risen from the sea and now shines above the mountain summit. Just as the sun makes lotus flowers open, Your gracious glance should first make the faces of us, Your servants, blossom.
+
+Before the men come for their bath, the women have already bathed in the Kāverī, wrung and shaken their garments, put them on, and hurried up the bank. Just as the celestial kings and others have arrived in order to become recipients of Your glance, I too have come for Your service, filling my basket with tulasī garlands and other flowers, making my shoulders blessed by bearing them. Please favor me as “this poor boy of Ours, an object of compassion.” You, who give names and forms to all beings, should make the name *Toṇḍaraḍippodi* — “dust of the devotees’ feet” — become true in meaning by making me a servant of Your servants.
+
+One should not object: “You have come with sacred tulasī and a flower-basket to serve Me; how can I make you a servant of My devotees instead?” Handing these garlands into the divine hands of the fortunate devotees who adorn You with them and perform Your service is itself service to the devotees. Please graciously accept these offerings according to Your will; then also grant me the ability to perform other services for the many Bhagavatas who have come to offer auspicious benedictions to You. This is the very fruit I seek from my service of sacred tulasī. Is not Bhagavata-kaiṅkarya — service to the Lord’s devotees — regarded as even higher than Bhagavat-kaiṅkarya, direct service to the Lord? Only upon attaining service to Bhagavatas does one’s *Bhagavat-śeṣatva*, one’s condition of being wholly for Bhagavān, reach its fullness. For this purpose please rise from Your couch. Rise quickly, so that after completing Your own service I may proceed to servitude at the feet of Your devotees.
+
+“Fragrant flower”: the lotus is said to possess especially abundant fragrance because it is the abode of the Lady described as **வாசஞ்செய்பூங்குழலாள்** (*vācancey pūṅkuḻalāḷ*), “She of fragrant, flower-adorned tresses.” “These have blossomed”: the lotus flowers that had already begun to open are now fully blossomed. The repetition here of sunrise and lotus-blossoming is intended to convey, “As the lotuses rejoice through the sun, so may we rejoice through You.” Alternatively, “these lotus flowers which have blossomed” may mean that those brought by us for offering have reached such perfection that one can point and say, “Look at these!”
+
+“This one, the sun, has risen”: he has ascended so far that one may point and say, “This is the sun that sprouted from the roaring sea.” The remark may also imply urgency: if You delay, the flowers will wilt in the sun’s heat.
+
+“Curling hair ... wringing and shaking ... garment”: some construe the words as “wringing and shaking their curled hair” and then “putting on the garment.” Yet Nañjīyar’s explanation runs: “women of a sort possessing waists and locks of hair capable of driving onlookers mad have all bathed and each put on her own *pariyaṭṭam* garment.” From this, *curi-kuḻal* appears to be an adjective of “the women with drum-like waists.” Accordingly “wringing and shaking” belongs with the garment, which also gives the more natural sense to “wringing.”
+
+“They climbed up”: this shows that it was customary for women to bathe in the Kāverī at the very break of day. Like all the other signs, this too is therefore an ordinary sign that recurs with each dawn. Nācciyār too graciously says, “Before the cock calls, we came and plunged in to bathe.”
+
+Perhaps the Āḻvār also reminds the Lord of an older episode. When the cowherd girls bathed in the Yamunā, You rose before they could come up the bank, took all their garments, climbed the kurunta tree, hid Yourself, and savored the play, not readily returning them even when they begged, “O dark-hued beautiful Lord, please give us our clothes from the kurunta tree!” Now You lie in Raṅgam, encircled by the sacred Kāverī, which is superior even to the Yamunā; why have You not risen by the time such maidens have bathed, dressed, and departed? Or perhaps You remain asleep because these women, unlike those cowherd girls who left their garments on the bank, bathe in accordance with śāstric rule while still clothed, then wring, shake, and put their garments properly in order, so there is no corrective “punishment” to be administered to them. Even so, You should rise to bless those who stand at the summit of proper conduct.
+
+“Garlands that match”: tulasī garlands suitable for offering upon many divine limbs — upon the two shoulders, the noble chest, the radiant crown, and the pair of feet. “The tulasī and the basket”: it seems the Āḻvār comes with the flower-basket full of blossoms and sacred tulasī placed above them. “The basket shining forth”: when Rāma set out for the forest, Lakṣmaṇa followed Him absorbed in service, described as **खनित्रपिटकाधरः** (*khanitra-piṭakādharaḥ*) — “bearing a spade and basket.” Just as Lakṣmaṇa shone in that servant’s appearance, this Āḻvār desires always to appear in precisely such a form of service.
+
+*Aḷiyaṉ* may mean “one possessing affection” or “one who is an object fit for compassion.” Nañjīyar explains it through affection, since the devotee’s love becomes a reason for the Lord’s compassion, as in the Bhagavad Gītā statement **प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः** (*priyo hi jñānino 'tyartham ahaṃ sa ca mama priyaḥ*) — “I am exceedingly dear to the knower, and he is dear to Me.”
+
+Thus the Āḻvār sees Tiruvaraṅgapperumāḷ as Lord of both *vibhūtis*, the King of kings, and sees not only the people of this earth but also the dwellers of heaven gathered before Him. Among them are those who desire other fruits such as sovereignty (*aiśvarya*) or isolated self-enjoyment (*kaivalya*); devotees and *prapannas* who desire to attain Him alone; those absorbed in His direct *kaiṅkarya*; and those who, above even His direct service, perform servitude toward His devotees. Because all such persons are assembled, the Āḻvār prays that the Lord rise from His couch. Because they have been waiting since before dawn, and because the many signs required to establish that day has arrived are now all present, he prays that the Lord rise and bestow grace.
+
+In this manner the Āḻvār has taught us, for our own daily *āhnika*, how at the very beginning — during *abhigamana* — we are to awaken the Lord. (10)
 </details>
 </details>

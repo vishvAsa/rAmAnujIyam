@@ -284,4 +284,11 @@ See nampiLLai‘s vyAkyAnam.
 - *achchonna mAlai naNNith thozhudhu – avani uL alaRRi ninRu uymmin thoNdIr* – Reaching emperumAn who can create such great desire in us for him, worshipping him, oh those who are desirous towards him! Call out incoherently, standing on this earth and seek to be uplifted. Those who recite these pAsurams need not call out like me; there is no shortcoming for the result unlike me who desired saying “*en solli uyvan*” (how will I be saved?)
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அவனை விட்டகன்றுயி ராற்றகில்லா அணியிழையாய்ச்சியர் மாலைப் பூசல், அவனை விட்டகல்வதற்கே யிரங்கி யணிகுருகூர்ச் சடகோபன் மாறன், அவனியுண்டுமிழ்ந்தவன் மேலுரைத்த ஆயிரத்துள்ளிவை பத்துங்கொண்டு, அவனியுளலற்றி நின்றுய்ம்மின் தொண்டீர்! அச் சொன்ன மாலை நண்ணித் தொழுதே. Verse. The evening-clamour of the fair-jewelled cowherd-women who, forsaking him, could not sustain their life — [that clamour which] Māṟaṉ, Caṭakōpaṉ of lovely Kurukūr, grieving [for their sake at] the very parting from him, uttered on him who swallowed and spat forth the earth: taking these ten of the thousand, [and] reaching that declared evening [hour], worship — [and so], crying out in this world, be saved, O servants! Commentary. (அவனை விட்டு) Just as the fair-jewelled cowherd-women, unable to sustain themselves in parting from the Lord of bounteous Dvārakā (vaṇ-tuvarai), stood thronged at the evening hour and cried out — so the Āḻvār too, unable to sustain [himself] in parting from him, cried out; [and] taking this Tiruvāymoḻi [which is his] crying-out, one may cry out and be saved — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 9 . 1 0 திருவாய்மொழி ஒன்பதாம் பத்து Ninth Pattu · Decade 10
+</details>
 </details>

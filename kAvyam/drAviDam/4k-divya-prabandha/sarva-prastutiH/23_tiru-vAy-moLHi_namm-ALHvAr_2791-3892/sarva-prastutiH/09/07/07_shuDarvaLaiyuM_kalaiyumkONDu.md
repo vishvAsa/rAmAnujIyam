@@ -254,4 +254,11 @@ See nampiLLai‘s vyAkyAnam.
 - *paNiyIrE* – Even if one is born in janaka’s clan and even if the other entity is an animal, this is how gataka (messenger/AchArya) for bhagavAn should be addressed.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சுடர்வளையுங் கலையுங் கொண்டு அருவினையேன் தோள்துறந்த படர்புகழான் திருமூழிக்களத்துறையும் பங்கயக்கண் சுடர் பவளவாயனைக் கண்டு ஒரு நாள் ஓர் தூய் மாற்றம் படர்பொழில் வாய்க் குருகினங்காள்! எனக்கொன்று பணியீரே.
+
+Verse. O flocks of storks in the spreading grove! Having beheld the lotus-eyed, radiant-coral-mouthed one — the widely-famed one who, taking my radiant bangles and garment, forsook the shoulders of me of cruel karma, [and now] dwells at Tirumūḻikkaḷam — one day, [say] one pure word for me: bid [him] one thing. Commentary. (சுடர்வளையும்) O flocks of storks in the spreading grove! Say [to him]: "Does it become you (poru) — this abiding [of yours] wherein, having by your beauty subdued (vaśī- karaṇa) her and united with her, and then forsaken her, you [now] count that very [forsaking] as [your] glory?" — so she says.
+</details>
 </details>

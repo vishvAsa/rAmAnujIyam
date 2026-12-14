@@ -358,4 +358,24 @@ Similar to nampiLLai‘s vyAkyAnam.
 - nalladippOdhu – most desirable lotus feet. ALavandhAr too prays in sthOthra rathnam 31 “*kadhApuna:…*” (thrivikrama! when will your beautiful lotus feet decorate my head?). This is similar to one who desires to decorate his head with fresh flowers.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+He who can wield the bewildering wonders — vaster even than the sky — that delude even the immortals of flawless mind and true knowledge; He of the dark rain-cloud hue: His fair lotus-feet that strode across the vast earth I shall never forget; I shall cry aloud [to them], embrace them, and worship them, settled [wholly in this]. (Tuyakkaṛu) Our Lord — who can perform the great wonders, beginning with His divine descents, that are hard  to  know  even  for  the  flawless-minded, rightly-knowing Brahmā, Rudra, and the rest, and who bears a divine form like a rain-laden cloud: His fair lotus-feet that measured out the [three] worlds I have been granted to enjoy with all my faculties, needing no further instruction and seeking no other end — thus he
+
+speaks of his own [blessed] nature. TRANSLATOR’S NOTE After the doctrine, the ecstasy: the Āzhwār turns from teaching to first-person rapture. He has been granted, without further prompting and with no ulterior motive, to enjoy the feet that once measured the worlds (the Vāmana–Trivikrama descent) — and he responds with the whole body of devotional expression: crying out, embracing, bowing.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+His wondrous deeds of incarnation, greater even than heaven, confound even immortals of clear minds and perfect knowledge. He is dark as a raincloud. Without forgetfulness I shall cry out, embrace, and bow in love to the good lotus-feet with which He measured the great earth.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the tenth verse he prepares to enjoy with mind, speech, and body the incomparable, readily accessible feet with which the Lord measured the worlds—feet that, without distinguishing water from dry land, came to rest upon the heads of all and were attained by him without effort.
+
+**Vyākhyāna:** “Confounding the immortals ...”: He can enact the great marvels of divine incarnation, with deeds and qualities incomprehensible even to the gods, who possess correct knowledge because their inner faculties are free from faults, and thereby leave them at a loss. “Dark like a cloud”: His complexion is like a deep black raincloud heavy with water. “In loving composure” means without seeking any other benefit (*ananya-prayojana*). Others interpret the concluding expression as “I have obtained the experience of Him through mind, speech, and body.”
+</details>
 </details>

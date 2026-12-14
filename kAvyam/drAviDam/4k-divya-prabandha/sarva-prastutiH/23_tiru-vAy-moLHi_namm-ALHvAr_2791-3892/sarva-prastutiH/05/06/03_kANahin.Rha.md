@@ -265,4 +265,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kANginRa* *en kArigai* … – What can I explain about my daughter who is immersed in the infinite emperumAn as said in thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (the speech returned unable to measure bhagavAn‘s qualities) and is speaking about him?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காண்கின்ற நிலமெல்லாம் யானே என்னும் காண்கின்ற விசும்பெல்லாம் யானே என்னும், காண்கின்ற வெந்தீயெல்லாம் யானே என்னும் காண்கின்ற இக்காற்றெல்லாம் யானே என்னும், காண்கின்ற கடலெல்லாம் யானே என்னும் காண்கின்ற கடல்வண்ண னேறக் கொலோ? காண்கின்ற வுலகத் தீர்க்கென் சொல்லுகேன் காண்கின்ற வென் காரிகை செய்கின்றனவே? Verse. “All the earth [that] is beheld is I myself” — she says; “All the ether that is beheld is I myself” — she says; “All the hot fire that is beheld is I myself” — she says; “All this wind that is beheld is I myself” — she says; “All the sea that is beheld is I myself” — she says. Has the sea-hued one who is beheld descended [into her]? O [you] of the world that is beheld, what shall I tell of what my [lovely] woman[-child], [herself] beheld, is [now] doing? Commentary. (காண்கின்ற) She says that the immeasurable five elements, earth and the rest (aparicchedya pṛthivyādi-bhūta-pañcaka), are at my disposal. Has he — of the sacred hue ever beautiful-to-behold (darśanīya) like the sea — descended [into her]? Beyond what you [yourselves] behold, I cannot tell of the doings (ceṣṭita) that my daughter performs, having entered and immersed herself (avagāhana) in a ground (nilam) unknown to us — so she says.
+</details>
 </details>

@@ -442,4 +442,26 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam
 jIyar thiruvadigaLE charaNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+For the God of gods who stands within the crown, Kṛṣṇa the Benefactor, Śaṭhakōpan of bounteous Kuṛugūr, making his longing reach [Him] — of the thousand thus uttered, these ten also,
+
+daily offered in petition to our Lord: His long feet will come to rest upon [the reciter’s] head. · phala-śruti · (Uchiyuḷḷē) Because He thus stands within the crown of the head — [for] the Lord of all — when this Thiruvāimozhi, so uttered, is daily offered in petition to our Lord, His long feet (nīḷ kazhal) will come and rest upon [the reciter’s] head, he says. Śrī: The sacred feet of the Āzhwār are our refuge. The sacred feet of Thirukurugai Pirān Piḷḷān are our refuge.
+
+Thiruvāimozhi 1.10 — “Poru Mā Nīḷ Paḍai” The Lord’s causeless grace Inquiring whether there was in himself any cause (hetu)  at  all  for  the  all-limb  union (sarva-aṅga-saṃśleṣa) which the Lord of all had effected — and finding no cause whatever — the Āzhwār graciously tells of the Lord’s causeless benefaction (nirhetuka-upakāra).
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Of the thousand verses uttered by generous Śaṭhakōpan of Kurukūr, with heart entirely given to the Lord of lords, blessed Kṛṣṇa who stands upon the crown of my head, these ten are included. If one continually submits them before my Lord, His long feet will rest upon one's head.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In conclusion he says that when this *Tiruvāymoḻi* is submitted to the Lord, His sacred feet will rest daily upon the reciter's head.
+
+**Vyākhyāna:** “The Lord of gods who stands upon my head”: Although He is Lord of all gods, He stands upon my very head. Alternatively, because He stands upon my head, He has thereby become the Lord of the tireless immortals. “For the dear Lord Kṛṣṇa”: Compose and direct the presentation in a way that enters His heart.
+</details>
 </details>

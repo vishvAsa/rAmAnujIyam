@@ -224,4 +224,11 @@ See nampiLLai‘s vyAkyAnam.
 - *aRindhanar, nOygaL aRukkum marundhE* – They only knew that emperumAn is “*samsAra dhuritha bhEshajam*” (the quick medicine to eliminate samsAra); “*samsAra sarpa sandhashta  nashta chEshtaika bhEshajam*” (Those who are bitten by the snake of samsAra and remain unconscious, will be freed as soon as they hear the name of krishNa). They did not immerse in his enjoyability; another explanation – they did not immerse in his being the unconditional means.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அறிந்தன வேத அரும் பொருள் நூல்கள் அறிந்தன கொள்க வரும் பொருளாதல் அறிந்தனரெல்லாம் அரியை வணங்கி அறிந்தனர் நோய்களறுக்கும் மருந்தே. Verse. The Vedas of rare meaning, and the [other] scriptures, have known [him]; take it that [he] is the great goal (poruḷ); all who have known, having worshipped Hari, have known [him] — the medicine that cuts off [all] diseases.
+
+Commentary. (அறிந்தன) He who is known — by all the Vedas (sakala-veda), which, being not of human authorship (apauruṣeya), are therefore possessed of faultless, most-rare, purpose-laden meaning (nirdoṣa-atidurlabha-prayojana-rūpa-arthavat) and set in motion solely to make known the true nature of the Supreme Person (parama-puruṣa-yāthātmya-jñāpanāya eva pravṛtta); and by persons (puruṣa) in whom, all their sins worn quite away by austerity, knowledge, and contemplation amassed over thousands of other births  (janma-antara-sahasra-ārjita-tapo-jñāna-samādhi-prakṣīṇaaśeṣa-kalmaṣa), devotion (bhakti) has been born toward his sacred feet; who is known as the medicine for all transmigratory sorrow (sāṃsārika-samasta-duḥkha-bheṣaja)  and  as  the  supremely attainable (parama-prāpya) — him I have come to know, without any prompting cause (nirhetuka) — so he says. Or: him who cannot be known by the Vedas or by the knowers of the Veda (veda-vit), I have come to know, without cause (nirhetuka), as he truly is — so it may [also] be [taken].
+</details>
 </details>

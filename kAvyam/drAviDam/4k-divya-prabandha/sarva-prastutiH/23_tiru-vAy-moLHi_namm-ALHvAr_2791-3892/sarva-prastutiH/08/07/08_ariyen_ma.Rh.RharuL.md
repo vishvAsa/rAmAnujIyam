@@ -248,4 +248,11 @@ When asked “Where did you find his causeless mercy?” AzhwAr says “should I
 - *mU ulagum …* – An owner will care for his possessions due to the relationship (owner – owned). One who properly cares for his belongings, remained in my heart and interacted with me improperly. Due to considering himself as lowly, AzhwAr considers emperumAn‘s interactions with him to be improper. emperumAn considers AzhwAr to be greater than the three worlds; AzhwAr considers himself to be lower than the three worlds.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அறியேன் மற்றருள் என்னையாளும் பிரானார் வெறிதே யருள் செய்வர் செய்வார்கட்குகந்து சிறியேனுடைச் சிந்தையுள் மூவுலகும் தன் நெறியா வயிற்றில் கொண்டு நின்றொழிந்தாரே. Verse. I know no other grace. The Lord who rules me bestows grace freely (veṟitē, without motive), delighting in those [to whom] he does it; within the thought of me, the little one, he took the three worlds — as his own way — into his belly, and [there] stood. Commentary. (அறியேன் மற்றருள்) If it be asked what is the cause (hetu) of his thus, ardently attached (abhiniviṣṭa), entering and abiding
+
+within me together with all his sovereignty (sarva-aiśvarya) — [the answer is that] he did it freely, without any cause (hetu), so he says.
+</details>
 </details>

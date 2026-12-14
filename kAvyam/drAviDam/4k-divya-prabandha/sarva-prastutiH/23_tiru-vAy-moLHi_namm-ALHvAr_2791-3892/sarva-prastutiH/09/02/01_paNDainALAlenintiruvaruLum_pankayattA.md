@@ -272,4 +272,11 @@ See nampiLLai‘s vyAkyAnam.
 - *un thAmaraik kaNgaLAl nOkkAy* – It is apt for a qualified devotee to be grateful for what is already done by emperumAn and to pray for what is to be done by emperumAn.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பண்டைநாளாலேநின்திருவருளும் பங்கயத்தாள்திருவருளுங் கொண்டு நின்கோயில் சீய்த்துப் பல்படிகாற் குடிகுடி வழிவந்தாட்செய்யும் தொண்டரோர்க் கருளிச் சோதி வாய் திறந்துன் தாமரைக் கண்களால் நோக்காய் தெண்டிரைப் பொருநல் தண்பணை சூழ்ந்த திருப்புளிங்குடிக் கிடந்தானே ! Verse. To [your] servants who, from days of old, having your sacred grace and the sacred grace of the lotus-lady [Śrī], sweep your temple and, generation upon generation, come in [unbroken] line to serve — showing grace, open your radiant mouth and look [on us] with your lotus eyes! O you who recline at Tiruppuḷiṅkuṭi, girt by cool fields and the clear-waved Porunal! Commentary. (பண்டை  நாளாலே)  Having  contemplated (anusandhāna) the kinship (uṟavu) of Emperumāṉ, and longing (manoratha), "I must consort and deal with him who possesses this kinship," [the Āḻvār] went and entered Tiruppuḷiṅkuṭi; and there, finding that toward himself [the Lord] made no special sidelong glance (viśeṣa-kaṭākṣa) beyond a general glance (sāmānya-kaṭākṣa), he grew greatly grieved, and prays for all his longings (manoratha) on these several counts: "You must look upon me with your beautiful sacred eyes; you must place your sacred feet upon my head; you must awaken from your sacred sleep and abide together with Pirāṭṭi; you must rise and come before me." [He prays:] Since [Śrī], Pirāṭṭi, is your consort (parigraha), show grace to us your servants — made
+
+your own (viṣayī-kṛta) by you from of old, ever devoted to service of every kind (sarva-vidha-kaiṅkarya-nirata), doing service generation upon generation — and, opening your radiant mouth, look [on us] with your lotus eyes. O you who came and repose at Tiruppuḷiṅkuṭi, encircled by lovely water-lands [joined] with the clear-waved sacred Porunal! — so he prays.
+</details>
 </details>

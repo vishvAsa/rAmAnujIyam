@@ -353,4 +353,32 @@ If we set out to speak (about kings who died giving up bhagavath anubhavam), mor
 ‌भगवत् अनुभवं लेकुंडा मरणिंचिन राजुल गुरिंचि चॆप्पडानिकि बयलुदेरिनट्लयिते अनेक युगालुगा मरणिंचिन वारि संख्य समुद्रंलो इसुक दिनुसुल कन्ना पॆद्ददौतुंदि; वाळ्ळ कोट भवनालकु यडारिकि मध्य व्यत्यासं लेनंत रीतिलो अवि नाशनमै पोयि, गुर्तुपट्टलेनंत नेलमट्टमै उन्नायि. काबट्टि, ताटि चॆट्टु वले गुंड्रंगा पादालु उन्न मत्त गजान्नि \[कुवलयापीडं\] वधिंचिन कृष्णुनि दिव्य पादालनु मीरंदरू आराधिंचंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நினைப்பான் புகில் கடல் எக்கலின் நுண்மணலிற்பலர், எனைத்தோருகங்களும் இவ்வுல காண்டு கழிந்தவர், மனைப்பால் மருங்கற மாய்தலல்லால் மற்றுக் கண்டிலம், பனைத்தாள் மதகளி றட்டவன் பாதம் பணிமினோ. Verse. If one sets out to reckon [them], they are more numerous than the fine sand of the sea's alluvium — those who, through however many aeons, ruled this world and passed away. We have seen nothing but [their] perishing, [their] households destroyed root and branch. Bow to the feet of Him who slew the rutting elephant of palm-tree-like legs! Commentary. (நினைப்பான்) All those who were enjoyers of lordship (aiśvaryabhoktṛ) have perished together with their lineage (sānvaya); we have not seen a single one that remained enduring (sthira). Therefore, bow to the feet of Him whose nature it is to destroy the enemies of those who resort to him (āśrita-virodhi-nirasana-svabhāva) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நினைப்பான்புகின் கடலெக்கலின்நுண்மணலிற்பலர்
+எனைத்தோருகங்களும் இவ்வுலகாண்டுகழிந்தவர்
+மனைப்பால் மருங்கற மாய்தலல்லால் மற்றுக்கண்டிலம்
+பனைத்தாள்மதகளிறட்டவன் பாதம்பணிமினோ.
+
+**IAST transliteration**
+
+niṉaippāṉpukiṉ kaṭalekkaliṉnuṇmaṇaliṟpalar
+eṉaittōrukaṅkaḷum ivvulakāṇṭukaḻintavar
+maṉaippāl maruṅkaṟa māytalallāl maṟṟukkaṇṭilam
+paṉaittāḷmatakaḷiṟaṭṭavaṉ pātampaṇimiṉō.
+
+**Verse translation:** Count the many who ruled this world for countless ages, more numerous than the fine grains on the shore of the roaring sea: none remains; even the whereabouts of their homes have disappeared. Bow down to the feet of him who slew the rutting elephant with legs like palm trunks!
+
+**Commentary — introductory note:** Not only does royal power pass away; those who enjoy it, together with their entire retinue, perish.
+
+**Commentary — detailed explanation:** “Countless ages” means many *yugas*. Nothing of those former rulers endures: not even the places where they lived or the neighboring sites can be identified. We have never seen anyone who remained permanent. Therefore seek the feet of him whose very nature is to remove obstacles confronting those who take refuge in him.
+</details>
 </details>

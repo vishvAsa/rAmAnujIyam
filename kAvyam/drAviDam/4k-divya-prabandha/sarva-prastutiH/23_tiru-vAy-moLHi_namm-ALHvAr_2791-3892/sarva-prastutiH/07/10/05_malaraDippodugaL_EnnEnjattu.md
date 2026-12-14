@@ -306,4 +306,9 @@ See nampiLLai‘s vyAkyAnam.
 - *nam mEl vinai onRum nillA kedumE* – We need not do anything separate to eliminate the sins; just as a disease gets cured by drinking milk \[which is sweet too\], the sins will themselves get destroyed.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மலரடிப்போதுகள் என்னெஞ்சத்தெப்பொழுதும் இருத்திவணங்க பலரடியார் முன்பருளிய பாம்பணையப்ப னமர்ந்துறையும் மலரின் மணி நெடுமாடங்கள் நீடு மதிள் திருவாறன்விளை உலகமலி புகழ்பாட நம்மேல் வினையொன்று நில்லா கெடுமே. Verse. So that, setting [his] sacred foot-blossoms at all times in my heart, I bow [to them] — the Father of the serpent-couch (pāmpaṇai-appaṉ), who [thus] graciously [appeared] before the many devotees (palar aṭiyār), abides [and] dwells — [in] Tiruvāṟaṉviḷai of the long ramparts and the tall, jewelled mansions [set] with flowers: [if we] sing [its] worldabounding fame (ulakam ali pukaḻ), not one karma shall stand [against] us — [all] shall perish! Commentary. (மலரடிப் போதுகள்) So that, setting his sacred foot-blossoms at all times in my heart and bowing [to them], he composes [me by making me] sing the Tiruvāymoḻi — the supremely compassionate one (parama-kāruṇika) who graciously [appeared] before the many devotees (palar aṭiyār), Tiruvanantāḻvāṉ (Ādiśeṣa) and the rest, abides [and] dwells [in Tiruvāṟaṉviḷai]: [if we] sing the world-abounding fame of Tiruvāṟaṉviḷai, all our affliction (kleśa) shall end. Sing [ye] Tiruvāṟaṉviḷai! — [so] he speaks, addressing the Śrīvaiṣṇavas — so he says.
+</details>
 </details>

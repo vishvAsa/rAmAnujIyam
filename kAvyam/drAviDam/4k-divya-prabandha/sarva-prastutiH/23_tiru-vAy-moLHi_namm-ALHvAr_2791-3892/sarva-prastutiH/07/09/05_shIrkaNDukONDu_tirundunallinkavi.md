@@ -242,4 +242,9 @@ See nampiLLai‘s vyAkyAnam.
 - *paramarE* – We need not know his greatness through the phrase in SvEthAsvathara upanishath “*na thath samaScha*” (there is none equal to him); just by seeing him use me as a tool to sing his glories, one can understand his greatness.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சீர் கண்டு கொண்டு திருந்து நல்லின்கவி நேர்பட யான் சொல்லும் நீர்மையிலாமையில் ஏர்விலா என்னைத் தன்னாக்கி என்னால் தன்னை பார்பரவின்கவி பாடும் பரமரே. Verse. In [my] lack of the wherewithal (nīrmai) to behold [his] glory (cīr) and utter, aptly, well-made, good, sweet poems — [he] who, making me, the graceless (ērvilā) one, his own, and through me, [so] that the [whole] earth (pār) extols [them], sings sweet poems of himself — the Supreme One (paramar)! Commentary. (சீர் கண்டு) In [the matter of] the lack of the wherewithal (nīrmai) to behold his auspicious qualities (kalyāṇa-guṇa) as they [truly] are and utter, aptly, refined, good, sweet poems — there is none like me. Making me — [who was] thus without a whiff of quality (guṇa-leśa) — [to be,] like himself, one possessed of the qualities of opposition to all that is to be shunned, of omniscience, and the rest (heya-pratyanīkatva-sarvajñatvādiguṇa-viśiṣṭa); and, through me, singing sweet poems of himself so that all the world (sarva-loka) extols this poem (stuti) — the Supreme One (parama): when [shall] I forget [him]? — so he says.
+</details>
 </details>

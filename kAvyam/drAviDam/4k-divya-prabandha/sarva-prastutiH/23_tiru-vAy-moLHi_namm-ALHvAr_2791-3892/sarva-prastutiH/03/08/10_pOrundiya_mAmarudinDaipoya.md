@@ -283,4 +283,38 @@ See nampiLLai‘s vyAkyAnam.
 - *eththanai kAlam pulambuvanE* – He will not utter a word as means to attain him; but he cannot stop speaking about him as part of the goal \[kainkaryam\]; AzhwAr asks “what is the end for this?”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. O my great, noble one who passed between the [twin] great marutu-trees that stood close-set! Distraught [in longing] to behold your feet, worn with grief, taking up [this] garland of words [addressed] to you alone — sitting on and on, for how long a time must I wail? Commentary. (Poruntiya) O supremely compassionate one (parama-kāruṇika) who protected me, passing [as an infant] between the close-set great marutu-trees without being caught [crushed]! Having longed to behold your holy feet and not obtained [it], and [yet] not obtaining even to perish thus, but with great affliction telling of your qualities — for how much longer a time must I lie wailing? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பொருந்தியமாமருதினிடைபோய எம்
+பெருந்தகாய்!* உன்கழல்காணியபேதுற்று*
+வருந்திநான் வாசகமாலைகொண்டு* உன்னையே
+இருந்திருந்து எத்தனைகாலம்புலம்புவனே?
+
+**IAST-style transliteration**
+
+poruntiyamāmarutiṉiṭaipōya em
+peruntakāy!* uṉkaḻalkāṇiyapētuṟṟu*
+varuntināṉ vācakamālaikoṇṭu* uṉṉaiyē
+iruntiruntu ettaṉaikālampulampuvaṉē?
+
+**English translation of the pāsuram**
+
+O our mighty Lord who passed between the two great adjoining maruta trees! In passionate longing to see your ankleted feet, how many more days must I sit suffering, making garlands of words and lamenting you?
+
+**English translation of the commentary — Avatārikā**
+
+Conquered by your qualities and distressed because I cannot see you, for how much longer must I suffer?
+
+**English translation of the commentary — Vyākhyāna**
+
+“Between the adjoining great trees”: although the pair of maruta trees were immense and stood with very little gap between them, you passed through without becoming trapped, revealing your great power to protect me. I long to see the very feet that crawled between those trees. “Suffering and speaking…”: in great pain I keep repeating and recounting your divine qualities.
+</details>
 </details>

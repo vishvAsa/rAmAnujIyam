@@ -266,4 +266,9 @@ Her friend says “You can speak like this, but can you do anything about it? Yo
 - *nAdum iraikkavE* *– yAmadalUrndhum* – The accusations of the people are those which sustain her. She herself said in thiruvAimozhi 5.3.4 “*Uravar kavvai eru*” (the accusations of people of the town are the manure), she sustains by firmly rooting in them.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+யாமட லூர்ந்தும் எம்மாழியங்கைப் பிரானுடை, தூமடல் தண்ணம் துழாய் மலர் கொண்டு சூடுவோம், யாமடமின்றித் தெருவு தோறயல் தையலார், நாமடங்காப் பழி தூற்றி நாடும் இரைக்கவே. Verse. Even riding the maṭal, we will take and wear the pure-petalled, cool, beautiful tuḷasī-blossom of our Benefactor of the discus-bearing beautiful hand — [we,] without [any] reserve (maṭam), while the women of every street round about scatter blame their very tongues cannot hold back, and the whole town clamours. Commentary. (யாமடலூர்ந்தும்) Even riding the maṭal — [we,] without reserve (maṭam), while the women of every street round about scatter blame that not even [their] tongues can hold back (nā maṭaṅkāta), and the whole town clamours — we will take and wear the pure-petalled, cool, beautiful tuḷasī-blossom of our Benefactor of the discus-bearing beautiful hand — so she says.
+</details>
 </details>

@@ -298,4 +298,32 @@ Another explanation
 - *inRu thottum ini enRumE* – Starting today when I commenced my servitude and forever going forward. As said in thaiththirIya upanishath “*athasO’bhayangathO bhavathi*” (Subsequently, he (jIvAthmA) becomes fearless). AzhwAr is saying this without realizing what is coming in the next decad “*thIrppAraiyAmini*” \[In this next decad, AzhwAr again grieves in separation\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கரிய மேனிமிசை வெளிய நீறு சிறிதேயிடும், பெரிய கோலத் தடங்கண்ணன் விண்ணோர் பெருமான் தன்னை, உரிய சொல்லா லிசைமாலைகள் ஏத்தியுள்ளப் பெற்றேற்கு, அரிய துண்டோ எனக்கின்று தொட்டுமினி யென்றுமே? Verse. He who lays a little of the white [sandal-]powder upon [his] dark body; he of the great, beautiful, wide eyes; the Lord of the sky-dwellers — for me, who have been granted, extolling [him] with garlands of song in fitting words, to hold [him] within [me], is there anything hard [to attain] — from this day on, ever? Commentary. (கரியமேனி) Anointed with the divine unguent fit for his divine form like a dark rain-cloud (nīla-megha-nibha-divya-rūpocita-divyāṅga-rāga); possessed of sacred eyes like a supremely vast, supremely lovely lotus-tank (ativiśāla, atiramaṇīya lotustaṭāka); and by that beauty the Lord of the sky-dwellers — for me, who have been granted, extolling that Lord with garlands of song in words fit for him (sadṛśa), to hold [him] within [me], is there anything hard [to attain], from this day on and ever? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கரியமேனிமிசை வெளியநீறுசிறிதேயிடும்
+பெரியகோலத்தடங்கண்ணன் விண்ணோர்பெருமான்தன்னை
+உரியசொல்லால் இசைமாலைகளேத்தி உள்ளப்பெற்றேற்கு
+அரியதுண்டோஎனக்கு இன்றுதொட்டும் இனியென்றுமே.
+
+**IAST transliteration**
+
+kariyamēṉimicai veḷiyanīṟuciṟitēyiṭum
+periyakōlattaṭaṅkaṇṇaṉ viṇṇōrperumāṉtaṉṉai
+uriyacollāl icaimālaikaḷētti uḷḷappeṟṟēṟku
+ariyatuṇṭōeṉakku iṉṟutoṭṭum iṉiyeṉṟumē.
+
+**Verse translation:** The Lord of the immortals has vast, handsome eyes, as if a little pale powder had been placed upon his dark form. I have been allowed to praise and contemplate him with musical garlands of fitting words. Is there anything hard for me to attain, now or ever hereafter?
+
+**Commentary — introductory note:** When the Lord asks, “What else do you wish?” he replies, “Is there anything still lacking that you must now obtain and give me?”
+
+**Commentary — detailed explanation:** The great beautiful eyes are as if a measured touch of collyrium had been applied to enhance the beauty of their dark pupils. Alternatively the application is upon the lovely dark body. His beauty is so extraordinary that even the flawless immortals cannot finish enjoying it. “Fitting words” means expressions that directly signify his nature; I have obtained the blessing of praising and thinking upon him by such musical verses.
+</details>
 </details>

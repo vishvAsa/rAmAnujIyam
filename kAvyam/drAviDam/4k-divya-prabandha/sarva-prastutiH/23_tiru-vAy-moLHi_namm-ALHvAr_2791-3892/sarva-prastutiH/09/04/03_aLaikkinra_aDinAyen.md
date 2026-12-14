@@ -242,4 +242,9 @@ See nampiLLai‘s vyAkyAnam.
 - *pizhaikkinRadhu aruL enRu pEdhuRuvanE* – ALavandhAr mercifully explains “I am worried ‘you are going to lose your great quality of protecting everyone by not help me’ “. emperumAnAr mercifully heard that and said – the meaning is nice; but, it does not fit AzhwAr‘s current state of mind; hence AzhwAr is saying “I am worried thinking ‘Am I outside this great quality of lifting the hill to protect the cows and cowherds from getting affected by the rain?’ “
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அழைக்கின்ற அடிநாயேன் நாய் கூழை வாலாற் குழைக்கின்றது போல என்னுள்ளங் குழையும் மழைக்கு அன்று குன்றமெடுத்து ஆநிரை காத்தாய் ! பிழைக்கின்றதருளென்று பேதுருவனே. Verse. As a dog fawns with its stub of a tail, so my heart melts [and fawns], I the servant-dog who call [out to you]. O you who, on that day, lifted up the mountain [Govardhana] against the rain and guarded the cattle-herds! — "The [only] thing that will save [me] is [your] grace" — [saying] so, I grow distraught. Commentary. (அழைக்கின்ற) My heart, heedless of its own unfitness (ayogyatā) and of the lack of [all] means (sāmagrī- vaikalya), through its own fickleness (cāpala) longs for you and will not let [you] go. Though all my faculties (sarva-karaṇa) grow faint thus, [you] remain silent; and so I fear, "Shall I not be caught even in the flood of your boundless compassion (niravadhika-kāruṇya) — that compassion which is bound to protect those in distress (āpanna), destitute of [any other] means (upāya-śūnya)?" — so he says.
+</details>
 </details>

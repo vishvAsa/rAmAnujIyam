@@ -294,4 +294,9 @@ See nampiLLai‘s vyAkyAnam.
 - *nekku osindhu kariyumE* – As the bank will lose its form during a great flood after loosening and giving up its strength, parAnguSa nAyaki too melted to be not seen in her whole form.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+குமுறுமோசை விழவொலித் தொலைவில்லிமங்கலங் கொண்டுபுக்கு அமுதமென்மொழியாளை நீருமக்கு ஆசையின்றி யகற்றினீர் திமிர்கொண்டாலொத்து நிற்கும் மற்றிவள் தேவதேவபிரானென்றே நிமியும் வாயோடு கண்கள் நீர்மல்க நெக்கொசிந்து கரையுமே. Verse. Into Tolaivillimaṅkalam, resounding with the roaring sound [of festival], with the din of the feast, you took this girl of nectar-soft speech, and, [having] no [more claim of] hope on her, you [yourselves] have estranged [lost] her. She stands as though seized by a stupor (timir); “O God of gods, O Benefactor!” — [so crying,] with lips [that] quiver and eyes brimming with tears, she melts, droops, [and] dissolves [away]! Commentary. (குமுறும்) From the day you took her into Tirutolaivillimaṅkalam — [where] a great festival (mahotsava), [full of] the din of folk gladdened by the various deep-toned auspicious  instruments  (gambhīra-vividha-maṅgaḷa-vādya-pramudita-jana-ghoṣa),  was going on — from that day, through the anguish of separation (viraha-vyasana), she stands like [a figure] painted in a picture (citrārpitā), unable for any [other] doing (ceṣṭitakṣamā), and, in a most sweet voice (atimadhura-svara), saying over and over “O God of gods, O Benefactor!”, weeps, droops, [and] melts like water. Therefore, taking her there, you have of your own doing lost [her]. Will she now be [gotten back], for [all your] longing? — so she says.
+</details>
 </details>

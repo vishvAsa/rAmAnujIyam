@@ -338,4 +338,22 @@ One should not be attached to the words and actions of intelligent and youthful 
 अंदरिनी मंत्रमुग्दुलनु चेसे तॆलिवैन यव्वन कन्यल माटलु विनि मैमरिचिपोकूडदु; बदुलुगा तिरुमालिरुंजोलै अने प्रसिद्ध दिव्य देशान्नि कीर्तिंचालनि तन लक्ष्यंगा पॆट्टुकॊनि पैकि ऎदगालि; पर्वत प्रांतमुलो उन्न ई तिरुमालिरुंजोलै अळगर् ऎंबॆरुमान्ल दिव्य देशमु, चंद्रुडिनि ताके ऎत्तैन शिखरालु उन्न प्रांतमदि; ई अळगर् ऎंबॆरुमान् श्री पांचजन्यमुतो अद्भुत सौंदर्यमुतो दर्शनमिस्तुन्नारु. ई पाशुरान्नि आळ्वार् तन मनस्सुकि चॆप्पुकुंटुन्नारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சதிரிளமடவார் தாழ்ச்சியை மதியாது, அதிர்குரல் சங்கத் தழகர் தம் கோயில், மதிதவழ் குடுமி மாலிருஞ்சோலை, பதியது வேத்தி யெழுவது பயனே. Verse. Heeding not the wiles of clever young women — the temple of the Beautiful One (Aḻakar) of the thunder-voiced conch, Māliruñcōlai whose peaks the moon glides over: to praise that abode and rise up is the [true] fruit. Commentary. (சதிரிள) Forsaking inclination (prāvaṇya) toward material objects (prākṛta-viṣaya), praise and rise up [in devotion] to the abode of Tirumāliruñcōlai — the temple of the Lord who possesses boundless beauty, since he bears the holy Pāñcajanya (conch) whose divine sound splits the hearts of the hostile (pratikūla-hṛdaya-bhedaka), and who by that beauty bears the sacred name “Aḻakar,” the Beautiful One — that Hill whose peaks are adorned by the full orb of the moon (paripūrṇa-candra-maṇḍala). That alone is the supreme purpose (parama-prayojana) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Do not regard the lowly attractions of clever young women. Praise and rise to life in the sacred dwelling of Aḻagar, who bears the conch of thundering voice: Māliruñcōlai, whose peak is so high that the moon crawls upon it.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** More excellent even than merely seeing the hill is experiencing the sacred town or shrine associated with it; that is the supreme purpose.
+
+**Vyākhyāna:** “Clever young women”: Do not suppose that the affection shown toward you by women endowed with excellent personal qualities and bodily beauty constitutes the purpose of birth. “The temple of Aḻagar”: He holds Śrī Pāñcajanya, which sounds deeply and majestically, and is known as “Aḻagar,” the Beautiful One, because of that beauty. His temple is an object of desire. “The moon creeping upon its summit”: The mountain rises so high that even the moon seems to struggle upward past its crest. “Praise and rise”: praise the holy place and thereby truly live; the reference may also be to the shrine or town called Māliruñcōlai itself.
+</details>
 </details>

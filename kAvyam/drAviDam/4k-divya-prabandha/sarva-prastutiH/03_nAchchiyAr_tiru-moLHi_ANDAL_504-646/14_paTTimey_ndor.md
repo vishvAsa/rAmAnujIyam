@@ -672,6 +672,28 @@ Next, we will consider the 2^(nd) pAsuram of this decad.
 नल्लनि वृषभमुला (ऎद्दु) उंडे कृष्णुडु, तनकि साटिलेनि वाडिला  ऎलांटि निर्बंधं लेकुंडा स्वेच्छगा वृंदावनंलो विहरिंचेवाडु. आतडु बलदेवुडि (बलरामुडु) विधेयुडैन विशेष सोदरुडु. आतडि संतोषं कोसं अन्नो आटलाडि अतनिनि मॆप्पिंचेवाडु. मीरु अवन्नी चूशारा? वृंदावनंलो, तनकि इष्टमैन पेर्लतो कृष्णुडु आवुलनु पिलवडं, वाटिनि नीळ्लु तागडानिकि तीसुकॆळ्लडं, वाटिनि मेपडानिकि तीसुकॆळ्लडं, आडुकोवडं मेमु चूशामु अनि अंटुन्नारु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Have you seen coming this way the dark bull who herds the outlying cattle, the younger calf-brother of Balarāma, playing freely and displaying His pride? We saw Him in Vṛndāvana: He had gently gathered the beloved cows, made them drink water, let them go, and was playing there.
+
+**English Translation of the Commentary**
+
+The questioners identify Him through the most unroyal signs imaginable. He is a **dark bull**, vigorous and beautiful, who herds cattle. He is also the younger brother of Balarāma. Supreme lordship is concealed inside the ordinary relational language of the cowherd settlement.
+
+The commentary notes that such concealment is not diminution. It is the excellence of incarnation: the one served by eternal beings becomes a boy who can be called someone's younger brother and can spend His day among animals. His freedom to do so displays sovereignty more perfectly than distant majesty alone.
+
+**“Playing, showing His spirited pride.”** His cowherd play has no external purpose forced upon Him. The Lord acts out of fullness and affection. The companions therefore ask not merely whether a person answering to Kṛṣṇa's description has passed, but whether anyone has witnessed this unmistakable mode of divine freedom.
+
+The answer is concrete: **“We saw Him in Vṛndāvana.”** He was tending the cows with affectionate competence—gathering those He chose, stopping them at water, letting them drink, and releasing them again. The commentator sees the pastoral act as a mirror of divine governance. The universal Lord guides beings, provides what sustains them, and allows them their movement, yet in Vṛndāvana that cosmic function is made visible as a boy caring for cows.
+
+The refrain is itself medicinal. Previous decads asked “Where is He?” Here trustworthy witnesses answer with place and action. The sought form has become publicly seen.
+
+---
+</details>
 </details>
 ## ०२ अनुङ्गवॆन्नैप्पिरिवुशॆय्दु आयर्
 
@@ -904,6 +926,28 @@ Next, we will consider the 3^(rd) pAsuram of this decad.
 ना नुंडि दूरमै नन्नु दुःख सागरंलो मुंचि, श्रीगोकुलान्नि चेजिक्किंचुकॊनि, आवुलनु मेपुतू, आनंदिस्तू, वॆन्न वासनतो उन्ननल्लनि ऎद्दुला कनिपिंचे कृष्णुडिनि मीरु चूशारा? नल्लनि मेघं मरियु मॆरुपुलु ऒकेसारि कनिपिस्तुन्नट्लुगा, तन नल्लटि दिव्य स्वरूपंपै तॆल्लटि वनमालतो वृंदावनंलो आतडि मित्रुलतो आडुकोवडं मेमु चूशामु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Have you seen Govardhana, the fragrant young bull who separated from me so that I tremble, and who roams Āyppāḍi stealing and eating? We saw Him in Vṛndāvana, standing and playing with His forest-garland flashing upon Him like lightning mingled with masses of dark cloud.
+
+**English Translation of the Commentary**
+
+The question begins from her wound: **“He separated from me and made me tremble.”** The Lord's identity is inseparable from the effect He has produced in the lover. Yet she immediately describes the same offender with relish as the fragrant, spirited young bull who steals and eats in Āyppāḍi.
+
+The commentary notes the impossible mixture of accusation and attraction. Theft is normally blameworthy, but His butter-theft and heart-theft are līlā. She has been “stolen” as completely as the cowherd households' stores.
+
+He is called **Govardhana**, recalling the lifting of the mountain and therefore His protective power. The protector who caused her separation remains the one in whom she seeks protection; no contradiction can send her elsewhere.
+
+The witnesses saw a striking visual union: His dark body like a mass of storm-clouds and the **vana-mālā** shining like lightning across it. The very forest-garland whose contact Āṇḍāḷ begged for in the previous decad is now seen on His body. A requested relic is restored to its source.
+
+The commentator uses the image to stress that Vṛndāvana reveals beauty dynamically. He is not a static icon alone: body, garland, movement, fragrance, and play form one experienced whole. Those who saw do not report doctrine abstractly; they report the visible Lord.
+
+---
+</details>
 </details>
 ## ०३ मालाय् प्पिऱन्द
 
@@ -1127,6 +1171,28 @@ Next, we will consider the 4^(th) pAsuram of this decad.
 अन्नी अबद्धालु चॆप्पेवाडु, अंदरिकी प्रिय वरुडैनवाडु, गोपिकलकै दिव्य अवतारमु ऎत्तिन आ कृष्णुडिनि इक्कडॆक्कडैना चूशारा? दहिंचे सूर्य किरणालु ऎंबॆरुमानुडि नल्लनि दिव्य तिरुमेनिपैन पडकूडदनि, आकाशंलो गरुडाळ्वान् तन रॆक्कलनु गॊडुगुला चाचि उंडटं मेमु वृंदावनंलो चूशामनि अंटुन्नारु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Have you seen coming here the complete Bridegroom, born as the great enchanter, who makes us mad with love and speaks impossible lies? We saw Him in Vṛndāvana, coming beneath the great canopy made by the wings of Vinatā's son, which spread above Him to shield Him from the burning sun.
+
+**English Translation of the Commentary**
+
+He is **Nampi**, complete in every auspicious quality, yet He is also the Bridegroom who produces *māl*—overwhelming love or bewilderment. The lover's “madness” is not caused by deficiency in its object but by His very completeness.
+
+She again calls Him a speaker of **unacceptable lies**. The commentary reads the line in continuity with earlier complaints about promises and delay. Kṛṣṇa's playful speech, excuses, and teasing assertions can appear false to the gopīs. Yet His essential *satyatva* remains; the word “lies” belongs to the privileged vocabulary of intimate quarrel.
+
+The witnesses answer with an image of extraordinary service: **Garuḍa, son of Vinatā**, spreads his wings as a parasol against the sun. The one who bears Garuḍa as vehicle and banner now walks like a cowherd youth while the great celestial servant shades Him from above.
+
+The commentary sees several hierarchies folded together. Kṛṣṇa appears human and vulnerable to heat; Garuḍa manifests the cosmic Lord hidden in that form; yet Garuḍa's service does not break the intimacy of Vṛndāvana. Paratva and saulabhya coexist without conflict.
+
+The desired Bridegroom is therefore not elsewhere in an unreachable heaven. He is seen walking the forest path under a servant's wing-canopy.
+
+---
+</details>
 </details>
 ## ०४ कार् त्तण्
 
@@ -1343,6 +1409,26 @@ Next, we will consider the 5^(th) pAsuram of this decad.
 
 नल्लनि मेघमुलपै विकसिंचिन चल्लनि तामरपुव्वुल वंटि दिव्य नेत्रालु कलिगि उन्नवाडु ऎम्पॆरुमानुडु. आ दिव्य नेत्रालु ऒक ताडुला नन्नु कट्टिवेसुकुनि, ना हृदयान्नि तन वैपुकि लाक्कुनि आडुकुंटुन्न सर्वेश्वर भगवानुनुनि मीरु चूशारा? तन वॊल्लंता मुत्यालला मॆरिसे चॆमट बिंदुवुलतो आडुकुंटू ऒक एनुगु पिल्लला उन्न अतडिनि वृंदावनंलो मेमु चूशामु अनि वारु अंटुन्नारु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Have you seen the Lord who casts upon me the long rope called His cool, dark lotus-eyes, draws me to Himself, and plays with me? We saw Him in Vṛndāvana, standing and playing, perspiring like a splendid young elephant covered with a garment of clustered pearls.
+
+**English Translation of the Commentary**
+
+His **eyes are a long rope**. They bind at a distance, draw the heart, and make escape impossible. Earlier His sidelong glance was an arrow or prison-bar; here it is a tether. The metaphors differ because the same divine glance wounds, confines, and pulls according to the stage of love.
+
+She calls Him **Īśa**, the Lord. Thus even when she complains that He “plays with me,” she confesses His sovereignty. The soul's inability to escape His eyes corresponds to its ontological inability to become independent of Him.
+
+The witnesses saw Him sweating from play. Drops of perspiration cover the dark body like **pearls upon a young elephant**. The commentator values the image because sweat is evidence of concrete embodied līlā. The Supreme Lord does not merely appear as an untouchable ideal; He runs and plays until His body beads with moisture.
+
+This also answers the previous decad's thirst for substances from His body. There she begged for mouth-water and flute-moisture; here His very perspiration is visible upon Him. The imagery moves from mediated remnants to the living body from which they come.
+
+---
 </details>
 </details>
 ## ०५ मादवनॆन् मणियिनै
@@ -1586,6 +1672,26 @@ Next, we will consider the 6^(th) pAsuram of this decad.
 नीलिमणिला नाकु अति मधुरमैनवाडु, वल नुंडि तप्पिंचुकुन्न वराहंला गर्वंगा उन्नवाडु, तन वद्द उन्न वाटिनि ऎव्वरिकी इव्वनिवाडु, श्रीमहालक्ष्मिकि पति अयिन गॊप्प सर्वेश्वरुनि मीरु चूशारा? नल्लनि मॆघवर्णंतो उन्न ऎम्पॆरुमानुडु क्रिंदकु व्रेलाडुतू तन दिव्य पीतांबरान्नि धरिंचि वृंदावनं वीधुललो स्वेच्छगा विहरिस्तुंडगा मेमु चूशामु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Have you seen Mādhava, my jewel, the Lord who gives no handle by which He may be caught, like a wild boar that has escaped the net? We saw Him in Vṛndāvana, filling the street as He came, His yellow garment hanging low, like a great young rain-cloud.
+
+**English Translation of the Commentary**
+
+She calls Him **Mādhava** and **my jewel**. Association with Śrī and intimate possession appear together. A jewel is precious, brilliant, and kept close; yet this jewel behaves like a wild animal that has slipped through a hunter's net.
+
+**“He gives nothing by which He may be caught.”** All the devices she tried—messengers, vows, auspicious signs, appeals to His qualities—failed to make Him submit on her timetable. The Lord is sovereign, not an object captured by technique. The commentary uses this to reinforce that even *prapatti* is not a coercive instrument; He gives Himself by His own grace.
+
+The answer again gives a bodily image: His **yellow garment hangs low** against the dark body, creating the contrast of lightning/gold against rain-cloud. The pītāmbara she asked to be brought as medicine is now seen worn naturally at His waist.
+
+He **fills the street** as He approaches. The uncatchable Lord is nevertheless publicly accessible in Vṛndāvana. Sovereign freedom and overflowing availability are not opposites in Him.
+
+---
+</details>
 </details>
 ## ०६ तरुममऱियाक्कुऱुम्बनै त्तन्
 
@@ -1814,6 +1920,26 @@ Next, we will consider the 7^(th) pAsuram of this decad.
 
 नित्यं अल्लरि चेस्तू उंडेवाडु, तानु चेत पट्टिन ‘सार्न्ग’ विल्लुवंटि दिव्य कनुबॊम्मलतो अंदंगा अलंकरिंचबडिनवाडु, दय अने माटकि अर्थं तॆलियनिवाडु, तन अनुचरुलतो पॊंदिक लेनि ऎंबॆरुमानुडिनि मीरु चूशारा? वृंदावन पर्वतं नुंडि उदयिंचे सूर्युनि वलॆ ऎर्रटि तेजस्सुनु कलिगि दिव्य स्वरूपमुतो उन्न आतडिनि मेमु चूशामु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Have you seen the mischievous One who seems not to know justice, the incomparable beauty whose curved brows are like His Śārṅga bow? We saw Him in Vṛndāvana: His form was dark, His face red-bright, like rays spreading over the rising mountain at dawn.
+
+**English Translation of the Commentary**
+
+Calling Him **“one who does not know dharma”** is the familiar language of intimate reproach. What justice is there, she asks, in awakening exclusive love and then hiding? The Supreme source of dharma is accused of not knowing it because His conduct exceeds the heroine's ability to reconcile love and delay.
+
+His **curved brows resemble Śārṅga**, His own bow. Beauty itself is weaponry. The face carries no ordinary ornament; the bodily feature reproduces the instrument by which He conquers enemies. Here it conquers the lover.
+
+The witnesses describe a color composition: dark body, reddish radiant face. The image is **sunrise over a dark mountain**. The commentary sees the face as the source of illumination within the darkness of His complexion.
+
+The apparently “incomparable” or “ill-matched” One is beyond ordinary pairing because no created beauty supplies an adequate counterpart. Yet the devotee's love seeks exactly this incomparable Person as Bridegroom.
+
+---
 </details>
 </details>
 ## ०७ पॊरुर्रमुडैय नम्बियैप्पुऱम्
@@ -2062,6 +2188,26 @@ Next, we will consider the 8^(th) pAsuram of this decad.
 तन दिव्य स्वरूपं वलॆ नल्लनि हृदयं कूडा कलवाडु \[ऎटुवंटि दय लेनि\], ना भावनलकु भिन्नमैन आ नल्लनि मेघवर्णुडु, अंदरिकी स्वामि अयिन कृष्णुडिनि मीरु चूशारा? नक्षत्रालतो निंडिन आकाशंला, अनेक मंदि तन स्नेहितुल मध्य उन्न ऎंबॆरुमानुडिनि  वृंदावनंलो मेमु चूशामु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Have you seen the perfectly fitting, complete One, dark both outside and within, that great black cloud who has escaped the grasp of my thought? We saw Him in Vṛndāvana, coming in great majesty like the vast sky swelling full with dense clusters of stars.
+
+**English Translation of the Commentary**
+
+He is **poruttam uḍaiya Nampi**, the one perfectly suited and fully complete. Yet He is dark **outside and within**. The commentary does not take inner darkness as moral defect; it belongs to the lover's complaint that His intention is unreadable. His visible body is dark, and His hidden plan toward her seems equally impossible to penetrate.
+
+He has **escaped her thought**. The mind that continually contemplates Him still cannot circumscribe Him. This is an experiential form of transcendence: intense intimacy does not reduce the Infinite to an object mastered by cognition.
+
+The witnesses compare His approach to a **great sky crowded with stars**. His ornaments, companions, and surrounding brilliance fill the dark form as stars fill night. His “growth” or majesty is expansive; the closer He comes, the larger the experience becomes.
+
+The verse therefore unites unknowability and visibility. She cannot capture His inner intention, but He is nonetheless seen in Vṛndāvana, coming in overwhelming splendor. The solution to cognitive frustration is not conceptual mastery but His self-manifestation.
+
+---
+</details>
 </details>
 ## ०८ वॆळियशङ्गॊन्ऱुडैयानै प्पीतहवाडैयुडैयानै
 
@@ -2290,6 +2436,26 @@ Next, we will consider the 9^(th) pAsuram of this decad.
 
 साटिलेनि तॆल्लटि श्री पांचजन्यं (दिव्य शंखं), दिव्य पट्टु पीतांबरमुलु धरिंचिनवाडु, करुणामयुडु, दिव्य चक्रान्नि धरिंचिन श्रीमहालक्ष्मिकि पति अयिन आ कृष्णुडिनि मीरु चूशारा? तेनेनु त्रागिन भ्रमरालु आनंदंतो विहरिस्तुन्नट्लु सुगंधभरितमैन आतडि दिव्य शिरोजमुलु तन दिव्य भुजालपै शोभायमानंगा वेलाडुतुंडगा आयन माकु वृंदावनंलो दर्शनमिच्चाडु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Have you seen Tirumāl, possessed of the white conch, wearing the yellow garment, rich in gracious mercy, and bearing the discus? We saw Him in Vṛndāvana, standing and playing, His luxuriant flower-like locks shining over His broad shoulders like joyful bees swarming everywhere.
+
+**English Translation of the Commentary**
+
+The identification becomes almost iconographic: **white conch, yellow garment, discus**. These emblems prevent any reduction of the Vṛndāvana youth to an ordinary charming boy. He is unequivocally Tirumāl, the Supreme Lord associated with Śrī.
+
+He is also **full of mercy**. After long complaints that His compassion seemed inactive, the final decad names it directly in the visible Lord. The delay has not erased the quality; attainment reveals what separation temporarily obscured.
+
+His dark curls fall and shine across broad shoulders, compared to **swarms of intoxicated bees**. The commentator delights in the moving visual texture: hair, shoulders, ornaments, and play. The body she wanted to touch is reported feature by feature as fully present.
+
+The conch is especially resonant after the seventh decad, where Āṇḍāḷ interrogated Pāñcajanya about exclusive intimacy with His mouth. Here the conch has returned to its hand-held place in the complete vision. Likewise the pītāmbara asked for as medicine is no longer a detached object; it clothes Him. Earlier fragments are reintegrated into the whole Person.
+
+---
 </details>
 </details>
 ## ०९ नाट्टैप्पडैयॆन्ऱयन् मुदलात्तन्द
@@ -2535,6 +2701,26 @@ Next, we will consider the last pAsuram of this decad as well as this prabandham
 
 ब्रह्म मरियु अतनु उंडुटकु निवासान्नि तन नाभी कमलमुलो सृष्थिंचिनवाडु. आपै प्रजापतुलकु (सृष्थि चेयुवारु) सृष्थि कार्यमु चॆय्यमनि आदेशिंचि तानु आडे रसान्नि आनंदिंचिन आ ऎंबॆरुमानुनि मीरु चूशारा? धेनुकासुरुडिनि, कुवलयापीडम् एनुगुनि, बकासुरुडिनि वधिंचिन कृष्णुडिनि मेमु चूशामु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Have you seen the stainless One from whose cool great lotus-navel Brahmā and the others were brought forth and to whom the task “create the worlds” was given—the One who makes and unmakes the cosmic home in play? We saw Him in Vṛndāvana, coming back from ranging the forest in a hunt in which Dhenuka, the elephant, and the bird-demon were all destroyed.
+
+**English Translation of the Commentary**
+
+The penultimate verse explicitly unveils cosmic supremacy. From His **lotus navel** arises Brahmā, who receives the task of creation. The Lord Himself remains the ultimate source and can fashion or dissolve the universal “house” in play. He is **Vimala**, untouched by defect even while entering material worlds.
+
+This cosmic description is immediately placed beside forest adventures: Dhenukāsura, the elephant Kuvalayāpīḍa, and the bird-demon Bakāsura or related hostile forms are destroyed as He ranges about. The one who generates Brahmā returns like a young hunter from the woods.
+
+The commentary makes the juxtaposition central to avatāra theology. Supreme causality is not suspended when He becomes Kṛṣṇa; nor does supreme causality prevent the free, local, tangible actions of the cowherd youth. The same person is both creator's source and forest-player.
+
+The witnesses therefore give the final answer to every earlier doubt about identity. The beloved whose mouth, garment, garland, eyes, and feet were sought is none other than the stainless cosmic Lord, and that Lord is seen in Vṛndāvana.
+
+---
 </details>
 </details>
 ## १० परुन्दाळ् कळिऱ्ऱुक्करुळ्
@@ -2801,5 +2987,27 @@ This brings us to the end of this dhivya prabandham.
 
 बलिष्टमैन काळ्लु उन्न श्री गजेंद्राळ्वान् (एनुगु)पै तन कृपनु कुरिपिंचिन सर्वेश्वरुनि आराधिस्तू ई पाशुरमुलनु पॆरियाळ्वार्ल दिव्य कुमार्तॆ अयिन आंडाळ् दयतो पाडिंदि. पुट्टुक अने व्याधिकि विरुगुडुगा ई पाशुरालनु मनस्सुलो ध्यानिंचेवारु, ऎन्नडू विडिपोकुंडा ऎंबॆरुमानुनि दिव्य पादाल वद्द शाश्वत कैंकर्यमु पॊंदुतारु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Kōtai, daughter of Viṭṭucittar, spoke of seeing upon this earth, in Vṛndāvana, the Supreme Lord who bestowed grace upon the elephant with the mighty feet. Those who live keeping these words in their hearts as medicine will remain forever, without separation, beneath the feet of the Lord whose feet are great.
+
+**English Translation of the Commentary**
+
+The work closes by naming the Lord through **Gajendra's rescue**. The elephant, trapped and helpless, cried to the Supreme Lord, who came and granted grace. The episode is an archetype of refuge: inability on the dependent's side and immediate saving initiative on the Lord's side.
+
+That **Paraman**, the transcendent Supreme Person, was seen **on this earth in Vṛndāvana**. The two locutions must be held together. He does not cease to be supreme by appearing within earthly geography; earthly appearance makes the Supreme directly accessible.
+
+The witness is given through the speech of **Kōtai, daughter of Viṭṭucittar**. The final identification returns once more to ācārya-sambandha. Her entire journey—from *Tiruppāvai* through the fourteen decads—stands within the relation given by Periyāḻvār.
+
+These words are called **medicine**. Earlier she asked for many medicines: sight, places, garment, tulasī, garland, mouth-water, flute-water, foot-dust, embrace. At the end the narrated sight of the Lord itself becomes medicine for later devotees. Those who hold this report in the heart are treated by the certainty that the sought Lord can and does make Himself visible to those who belong to Him.
+
+The fruit is stated in the strongest form: they will remain **without separation, forever, beneath His great feet.** The problem that drove the entire *Nācciyār Tirumoḻi*—separation—is abolished in the phalaśruti. The feet are “great” because they measured the worlds, protected Gajendra, walked Vṛndāvana, and constitute the eternal station of the servant.
+
+The commentary thus ends where Śrīvaiṣṇava theology expects the soul to end: not in autonomous bliss, but in unbroken proximity and service at the Lord's feet.
 </details>
 </details>

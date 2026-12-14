@@ -469,4 +469,26 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam
 jIyar thiruvadigaLE charaNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Him who churned the surging ocean while the immortals worshipped and rose up — the intimate services of Śaṭhakōpan of grove-girt, prosperous Kuṛugūr; among that thousand of abiding sweetness, those able in these ten shall go up on high with the immortals, and their fair-fettered [prison of] birth shall be cut away. · phala-śruti · (Amararkal) Our Lord descended within the cosmic egg for the sake of being resorted to by His devotees, and performed divine deeds — the churning for the nectar and the rest — that made servants of gods and of all beings alike. This decad, a form of service to Him and of matchless  savour,  stands  amid  the  thousand Thiruvāimozhi verses. To those able in it, our Lord — rather than merely removing their obstacles and then
+
+bringing them to His feet — first brings them to His feet, sets them among the servants who share the endless great bliss, and only then graciously removes the bondage to matter (prakṛti-sambandha) that was the obstacle, he says. TRANSLATOR’S NOTE A striking reversal in the fruit-verse: ordinarily one imagines obstacles cleared before reaching God. Piḷḷān says the Lord does the opposite for the devotee of this decad — He first draws him into the fellowship of the eternal blissful servants, then dissolves the last tie to matter. Grace precedes purification. Śrī: The sacred feet of the Āzhwār are our refuge. The sacred feet of Thirukurugai Pirān Piḷḷān are our refuge.
+
+Thiruvāimozhi 1.4 — “Añjiṛaiya Maḍanārāi” The sending of messengers: the Āzhwār as the pining heroine The Āzhwār, having experienced our Lord through a knowledge  as  vivid  as  direct  vision (darśana-samānākāra-jñāna), conceived a longing for outward union (bāhya-saṃśleṣa); he strove for it, and — because it did not come to hand — fell utterly cast down. Contemplating the Lord’s qualities — above all His bearing with every offence (sarvāparādha-sahatva) — and reflecting that One so full of good qualities will not forsake us, he now conveys his own longing to the Lord through the words of messengers (dūta-vākya), adopting the voice of a certain lady (a heroine).
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The One who churned the billowing ocean so the immortals might rise and worship—of Him these ten are the concentrated sweetness within the thousand loving services sung by Śaṭhakōpan of Kurukūr with flourishing, sheltered groves. Those who master them shall attain the rank of the immortals and be freed from the fearful prison of rebirth.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In conclusion he says that those who know these ten will first attain the order of the tireless immortals and afterwards be released from the fetters of worldly existence.
+
+**Vyākhyāna:** “The One whom the immortals ...”: He churned the ocean so intensely that it was greatly disturbed, enabling the race of gods to enjoy the nectar and flourish. These ten, when studied, belong to the thousand *Tiruvāymoḻi* verses of Śaṭhakōpan of holy Kurukūr, whose pleasant groves thrive. They are intensely relishable and are intimate services rendered to the Lord.
+</details>
 </details>

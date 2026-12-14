@@ -336,4 +336,22 @@ emperumAn who lifted the huge (gOvardhana) hill and protected the cowherd girls/
 गोवर्धन गिरिनि ऎत्ति व्रज वासुलनु  रक्षिंचिन भगवान्, विशाल तोटललो ऎत्तैन चॆट्लनु ताकुतू तेलियाडे मेघालु विहरिस्तुन्न अंदमैन तिरुमालिरुंजोलैलो दिव्य तेजस्सुनि वॆदजल्लुतू निवासुडै उंटुन्नाडु; अतडु अक्कड उंडि तॊलगिंचलेनि अतिकष्टमैन मन कर्म बंधालनु छेदिस्तू, जीवात्म सेवलनु अंदुकुंटुन्नारु; कावुन, मनमंदरमू चेरुकोवाल्सिनदि आ तिरुमलने.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கருமவன் பாசம் கழித்துழன் றுய்யவே, பெருமலை யெடுத்தான் பீடுறை கோயில், வருமழை தவழும் மாலிருஞ்சோலை, திருமலை யதுவே யடைவது திறமே. Verse. That we may cast off the strong bondage of karma, wander no more, and be saved — the temple where in majesty abides He who lifted the great mountain (Govardhana), Māliruñcōlai over which the coming rain-clouds glide: to reach that Sacred Hill — that is the [right] course. Commentary. (கருமம்) The very reaching of the Sacred Hill — which destroys all torment (samasta-santāpa-nāśaka), and to which He who is supremely compassionate (parama-kāruṇika) has come and abides, precisely so that we, our obstacles removed (nirasta-pratibandhaka), may render service at his holy feet and be revived — is the means (upāya) to rendering service — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+To break the strong bonds of karma, wander there and be saved. Tirumāliruñcōlai, the great sacred hill upon which clouds of coming rain move, is the lofty temple of Him who lifted the great mountain. To attain it is the fitting way.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The fitting course is to take refuge in Tirumalai, where the Supreme Lord dwells so that His devotees may cast off the bondage of karma, serve Him and live.
+
+**Vyākhyāna:** “He who lifted the great mountain”: The temple is where Kṛṣṇa, the friend and rescuer in the dangers of those seeking refuge, abides in the fullness of His sovereignty. “Clouds that wander over it”: Tirumalai possesses sacred groves and is so immense and high that it rises above the ordinary cloud-path. The Lord has taken His dwelling there to provide present access to His devotees.
+</details>
 </details>

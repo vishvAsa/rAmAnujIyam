@@ -201,6 +201,90 @@ Oh SrI rAma! After you had worshipped the divine feet of SrIman nArAyaNan, the p
 We will next take up the second pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வன்தாளினிணை வணங்கி வளநகரம்  
+தொழுதேத்த, மன்னனாவான்  
+நின்றாயை, அரியணைமேலிருந்தாயை  
+நெடுங்கானம் படரப்போகு என்றாள் எம்மிராமாவோ! உனைப் பயந்த  
+கைகேசி தன் சொற்கேட்டு  
+நன்றாக நானிலத்தை யாள்வித்தேன்  
+நன்மகனே உன்னை நானே.
+
+**IAST Transliteration**
+
+vaṉtāḷiṉiṇai vaṇaṅki vaḷanakaram  
+toḻutētta, maṉṉaṉāvāṉ  
+niṉṟāyai, ariyaṇaimēliruntāyai  
+neṭuṅkāṉam paṭarappōku eṉṟāḷ emmirāmāvō! uṉaip payanta  
+kaikēci taṉ coṟkēṭṭu  
+naṉṟāka nāṉilattai yāḷvittēṉ  
+naṉmakaṉē uṉṉai nāṉē.
+
+**English Translation of the Pāsuram**
+
+O my good son, our Rāma! The people of the prosperous city were bowing to your pair of mighty feet, worshipping and praising you; you stood ready to become king, seated upon the splendid throne. Yet I listened to the word of Kaikeyī — she who had set her thought upon you — when she said, “Go, travel far through the long forest!” What an excellent way indeed I made you rule the fourfold earth — I myself, who had promised you the kingdom!
+
+**English Translation of the Commentary**
+
+The word-by-word sense is: “Good son!” means excellent child. “Our Rāma!” means the Rāma who brings delight to all of us. The inhabitants of the prosperous city bowed to the pair of his strong feet; some, according to their age and status, prostrated, worshipped, and praised him. He had reached the stage immediately preceding kingship, all the arrangements for consecration having been performed, and he was seated upon a beautiful couch or royal seat. Then Kaikeyī said, “Go, continue through the long forest,” and Daśaratha listened to her word. The “fourfold land” means the whole habitable earth, conventionally divided into the four landscape-types Mullai, Kuṟiñci, Marutam, and Neytal. Daśaratha’s bitter irony is: “How beautifully I made you rule it! One day I publicly promised you sovereignty; the next day I did the exact opposite.”
+
+Daśaratha’s lament is therefore: “My good son! I knew your greatness. I wished to rejoice by hearing the citizens themselves proclaim it, so I convened the assembly. The whole prosperous city gathered; the subordinate kings bowed at your mighty feet, and all the others worshipped and praised you according to their station. I made every preparation to make you king. You wore the consecratory bracelet, fasted, and by dawn were seated in splendid royal state. Then Kaikeyī, holding her evil intention, summoned you and without shame spoke her demand. I heard her and consented. You went to the forest. I behaved one day in the exact reverse of what I had declared the day before. Truly, what a magnificent enthronement I gave you! Alas, what a great sinner I am.”
+
+Why call the feet “mighty”? The Rāmāyaṇa praises the firmness with which Rāma goes into battle and never withdraws in defeat:
+
+**Cited Sanskrit**
+
+यदा व्रजति संग्रामं ग्रामार्थे नगरस्य वा ।  
+गत्वा सौमित्रिसहितो नाविजित्य निवर्तते ॥
+
+**IAST**
+
+yadā vrajati saṃgrāmaṃ grāmārthe nagarasya vā |  
+gatvā saumitrisahito nāvijitya nivartate ||
+
+**Translation**
+
+“Whenever he goes to battle for the sake of a village or a city, he goes with Saumitri and never returns without victory.”
+
+The epithet therefore indicates feet that, once advanced, do not retreat in defeat — a kingly qualification praised by the assembled people.
+
+Some also connect the firmness of the feet with the Lord’s firmness in protecting those who take refuge under them, as in the idea, “Reach the firm feet of Nārāyaṇa of generous fame.” That is certainly a quality devotees praise when experiencing Rāma as the Supreme Lord. In the present dramatic voice, however, Daśaratha seems more immediately to be recalling Rāma’s martial steadfastness; the refuge-protecting sense may still be included, especially in relation to subordinate kings who had themselves submitted to him.
+
+The two verbs “bow” and “worship” can distinguish the actions of younger and elder persons, or different modes within the general act of reverence.
+
+“Seated upon the *ari*-couch”: *ari* can mean lion, making *ariyaṇai* a lion-throne; it can also mean beauty, hence a beautiful couch. Although the formal coronation had not yet occurred, Rāma had already reached the state of one about to occupy the throne, so the poet may use the past expression “you who were seated on the throne.” More directly, when Daśaratha consented to Kaikeyī and sent Sumantra to summon Rāma, Sumantra actually found him seated in splendid royal fashion:
+
+**Cited Sanskrit**
+
+तं वैश्रवणसङ्काशमुपविष्टं स्वलङ्कृतम् ।  
+ददर्श सूतः पर्यङ्के सौवर्णे सोत्तरच्छदे ॥
+
+**IAST**
+
+taṃ vaiśravaṇasaṅkāśam upaviṣṭaṃ svalaṅkṛtam |  
+dadarśa sūtaḥ paryaṅke sauvarṇe sottaracchade ||
+
+**Translation**
+
+“The charioteer saw him, splendidly adorned and resembling Vaiśravaṇa, seated upon a golden couch furnished with its upper covering.”
+
+Thus “you who sat upon the couch” fits quite literally.
+
+The clause “she said” can be treated as a finite sentence, but because what she said is already well known, it is more elegant not to close the sentence there: “Listening to the word of Kaikeyī — she who said, ‘Go into the long forest’ — I ruined everything.” “Go travelling through the long forest” indicates not merely entering the woods briefly but spending fourteen years continuously moving within forests, without settling in towns or cities.
+
+“Our Rāma!” means: “You are the one who delights all of us; separation from you therefore produces precisely the opposite — unrelieved sorrow.”
+
+“*Uṉaip payanta* Kaikeyī”: if *payattal* is taken as “to give birth,” the phrase properly belongs to Kauśalyā, not Kaikeyī. Some explain it as a deliberate reminder that Kaikeyī had once loved and regarded Rāma like her own son. One might object that in the middle of Daśaratha’s outcry against her cruelty, remembrance of her former good qualities is unlikely. The word can therefore instead mean “she who thought about you,” since *payattal* can carry a sense of considering or conceiving in the mind. Another interpretation derives the phrase from the idea of suddenly springing up: Kaikeyī, despite Daśaratha’s resistance, suddenly rose in determination and produced this disaster.
+
+“The four lands” are Mullai, Kuṟiñci, Marutam, and Neytal — forest/pastoral land, mountain land, cultivated country, and coastal region, together with their associated territories. Pālai is sometimes counted as a fifth, but because it is not normally fit for settled human life it is omitted here.
+
+Finally, “I myself” is emphatic. “The very father who granted it to you one day denied it the next. Why blame Kaikeyī alone? I, who loved you as my son, heard her and destroyed everything.” (1)
+</details>
 </details>
 ## ०२ वॆव्वायेन् वॆव्वुरैकेट्टु
 
@@ -375,6 +459,122 @@ Oh our SrI rAma! After hearing the harsh words from my cruel mouth \[that you ha
 
 We will next take up the 3rd pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having lamented Rāma’s departure for the forest, Daśaratha now grieves over the very act of walking there and over the suffering endured by Sītā and Lakṣmaṇa who followed him.
+
+**Tamil Mūlam**
+
+வெவ்வாயேன் வெவ்வுரைகேட்டு, இருநிலத்தை  
+வேண்டாதே விரைந்து, வென்றி  
+மைவாய களிறொழிந்து தேரொழிந்து  
+மாலொழிந்து வனமே மேவி  
+நெய்வாய வேல் நெடுங்கண் நேரிழையும்  
+இளங்கோவும் பின்பு போக  
+எவ்வாறு நடந்தனை! எம்மிராமாவோ!  
+எம்பெருமான்! என்செய்கேனே.
+
+**IAST Transliteration**
+
+vevvāyēṉ vevvuraikēṭṭu, irunilattai  
+vēṇṭātē viraintu, veṉṟi  
+maivāya kaḷiṟoḻintu tēroḻintu  
+māloḻintu vaṉamē mēvi  
+neyvāya vēl neṭuṅkaṇ nēriḻaiyum  
+iḷaṅkōvum piṉpu pōka  
+evvāṟu naṭantaṉai! emmirāmāvō!  
+emperumāṉ! eṉceykēṉē.
+
+**English Translation of the Pāsuram**
+
+Listening to the cruel words of me, whose very mouth is cruel, you did not desire the vast kingdom but hurried away. Abandoning the victorious, dark-marked elephant, abandoning the chariot, abandoning the horse, you chose the forest alone. With the straight-ornamented lady whose long eyes are like sharp, oil-anointed spears, and with the young prince following behind you — how did you walk all that way? O our Rāma! O my Lord, what shall I do?
+
+**English Translation of the Commentary**
+
+The gloss is: “I of the cruel mouth” spoke “cruel words.” Rāma heard them, rejected the great kingdom without desire for it, and hurried toward the forest. He gave up the victorious elephant whose head bore dark cosmetic markings, gave up the chariot, and gave up the horse, choosing the forest itself. Sītā, possessed of long eyes like fierce spearheads anointed with oil and adorned with perfectly arranged ornaments, followed him; so did the young prince Lakṣmaṇa. Daśaratha cries, “How could you, accustomed to royal conveyances, possibly have walked? O our Rāma, O my own Lord and father, how can I undo this calamity?”
+
+“Cruel-mouthed I, cruel words”: Daśaratha traces the disaster back through his own choices. During the ancient deva-asura battle, when he fought the asura Śambara, also called Timidhvaja, in the Daṇḍaka region, Kaikeyī had rescued him after he was rendered unconscious by the missiles of māyā-wielding enemies. Why, instead of simply speaking as a warrior — “Why did you remove me from the field while I was still fighting?” — did he respond by offering her a boon? And even if he offered a boon, why did he offer **two**? In that sense his very mouth was cruel.
+
+Then came the still more terrible speech of the present episode: having granted the kingdom to Rāma one day, he ordered him to abandon it the next. Since the kingdom had already been solemnly promised to Rāma, Daśaratha should have told Kaikeyī that she had no right to demand that same object as fulfillment of an older boon. Instead, when she insisted that he first swear to grant whatever she asked, he swore by Rāma himself. The source recalls words transmitted in the Rāmāyaṇa to the effect: “By that unconquerable, foremost, great-souled Rāghava ... by that Rāma, O Kaikeyī, I swear to carry out your word.” Thus he made Rāma himself the guarantee of the oath that would exile Rāma.
+
+Rāma would not willingly make his father false. Daśaratha himself, even after the terrible decision, opened his mouth and blessed the departure:
+
+**Cited Sanskrit**
+
+श्रेयसे वृद्धये तात पुनरागमनाय च ।  
+गच्छस्वारिष्टमव्यग्रः पन्थानमकुतोभयम् ॥
+
+**IAST**
+
+śreyase vṛddhaye tāta punarāgamanāya ca |  
+gacchasvāriṣṭam avyagraḥ panthānam akutobhayam ||
+
+**Translation**
+
+“Go safely and without anxiety, my son, upon a path free from fear — for your welfare, your increase, and your return.”
+
+He also reproached Rāma in substance, “Son, how can you wish to make your father a liar?” Thus Daśaratha himself, not Kaikeyī alone, became the immediate royal authority by which Rāma departed. Kaikeyī spoke first, but Daśaratha consented and sent Sumantra to summon Rāma. Sītā later says in the *Sundarakāṇḍa*:
+
+**Cited Sanskrit**
+
+ततस्तु स्थविरो राजा सत्ये धर्मे व्यवस्थितः ।  
+ज्येष्ठं यशस्विनं पुत्रं रुदन् राज्यमयाचत ॥
+
+**IAST**
+
+tatas tu sthaviro rājā satye dharme vyavasthitaḥ |  
+jyeṣṭhaṃ yaśasvinaṃ putraṃ rudan rājyam ayācata ||
+
+**Translation**
+
+“Then the aged king, established in truth and dharma, weeping, asked the kingdom back from his eldest and illustrious son.”
+
+Thus “hearing my cruel words” need not be restricted to Kaikeyī’s speech; it includes Daśaratha’s own role throughout.
+
+“Hurrying”: Daśaratha had pleaded, “At least remain here tonight with your mother and me and go tomorrow.” Rāma replied in effect: “The qualities I may gain by leaving today — who will give them to me tomorrow?”
+
+**Cited Sanskrit**
+
+प्राप्स्यामि यानद्य गुणान् को मे श्वस्तान् प्रदास्यति ।
+
+**IAST**
+
+prāpsyāmi yān adya guṇān ko me śvastān pradāsyati |
+
+**Translation**
+
+“Who will give me tomorrow those virtues that I may obtain today?”
+
+So he hastened away.
+
+“The victorious elephant”: everyone was accustomed to seeing Rāma travel magnificently — “going upon a great elephant.” Daśaratha had always seen him arrive when summoned upon some royal conveyance. A Rāmāyaṇa description says in substance:
+
+**Cited Sanskrit**
+
+गजस्कन्धेऽश्वपृष्ठे च रथचर्यासु संमतः ...  
+यदा हि हयमारूढो मृगयां याति राघवः ...  
+संग्रामान् पुनरागम्य कुञ्जरेण रथेन वा ...
+
+**IAST**
+
+gajaskandhe ’śvapṛṣṭhe ca rathacaryāsu saṃmataḥ ...  
+yadā hi hayam ārūḍho mṛgayāṃ yāti rāghavaḥ ...  
+saṃgrāmān punar āgamya kuñjareṇa rathena vā ...
+
+**Translation**
+
+“He was accustomed to the elephant’s back, the horse’s back, and travel by chariot ... when Rāghava went hunting he mounted a horse ... and returning from battle he came by elephant or chariot.”
+
+Remembering this, Daśaratha wanted at least to send an army and conveyances with him, but Rāma refused even that. Once he had rejected the elephant itself, what attachment could he have to the chain with which an elephant is tethered? If he had gone into the forest as warriors go for a royal hunt, Daśaratha might have endured it somewhat; but this was nothing of that kind.
+
+*Veṉṟi* may specifically allude to Rāma’s elephant named Śatruñjaya, “Conqueror of Enemies,” or may simply denote the strength and victorious character proper to royal elephants. *Maivāy* is sometimes explained as “an elephant like a mountain of collyrium,” but the text contains no explicit word for mountain. Since royal elephants are customarily marked with dark pigment on the head, that is the more direct explanation.
+
+Sītā’s eyes are compared with sharp spearheads. Daśaratha laments that he lost not only his son but also the sight of his exquisitely beautiful daughter-in-law, described in the Rāmāyaṇa as *asitekṣaṇā*, “the dark-eyed one.” He had delighted in thinking the daughter-in-law even more beautiful than the son. Now, in the forest, will those beautiful eyes look for Rāma hidden among creepers, or will they be forced downward toward the stones and thorns beneath her feet? “Straight-ornamented” also recalls that Daśaratha himself sent her forth with her full ornaments.
+
+“Young prince” reflects Daśaratha’s former hope that Rāma would be king and Lakṣmaṇa the crown-prince. “How did you walk?” almost means: “Do you even know how to walk such a road?” The next pāsurams describe what walking on that cruel terrain implies. (2)
 </details>
 </details>
 ## ०३ कॊल्लणैवेल् वरिनॆडुङ्गण्
@@ -553,6 +753,46 @@ Oh one who came to uplift the clan of SrI kausalyA, who has expansive eyes with 
 
 We will next take up the 4th pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Daśaratha now thinks: even after such exhausting walking, there is no proper bed in the forest to remove that fatigue.
+
+**Tamil Mūlam**
+
+கொல்லணை வேள் வரிநெடுங்கண், கௌசலை தன்  
+குலமதலாய்! குனிவில்லேந்தும்  
+மல்லணைந்த வரைத்தோளா வல்வினையேன்  
+மனமுருக்கும் வகையே கற்றாய்  
+மெல்லணை மேல் முன் துயின்றாய்  
+இன்றினிப் போய் வியன் கான மரத்தின் நீழல்  
+கல்லணை மேல் கண்துயிலக் கற்றனையோ?  
+காகுத்தா! கரியகோவே!
+
+**IAST Transliteration**
+
+kollaṇai vēḷ varineṭuṅkaṇ, kaucalai taṉ  
+kulamatalāy! kuṉivillēntum  
+mallaṇainta varaittōḷā valviṉaiyēṉ  
+maṉamurukkum vakaiyē kaṟṟāy  
+mellaṇai mēl muṉ tuyiṉṟāy  
+iṉṟiṉip pōy viyaṉ kāṉa marattiṉ nīḻal  
+kallaṇai mēl kaṇtuyilak kaṟṟaṉaiyō?  
+kākuttā! kariyakōvē!
+
+**English Translation of the Pāsuram**
+
+O child and uplifter of the lineage of Kauśalyā, whose long, streaked eyes are like a spear devoted to killing! O mountain-shouldered one, strong and bearing the curved bow! You have learned only the ways that melt the heart of sinful me. Formerly you slept upon soft couches. Now, after going into the vast forest, beneath the shade of a tree, have you somehow learned to sleep upon a stone as your bed? O Kākutstha, O dark-hued Lord!
+
+**English Translation of the Commentary**
+
+The eyes of Kauśalyā are long, marked with beautiful red lines, and compared to the sharp spear whose very function is to kill. Her son is the child and glory of her lineage. His mountain-like shoulders possess strength and carry the curved bow. Yet all his actions seem designed to melt the heart of Daśaratha, the sinner. “Kākutstha” identifies him as one born in the Kakutstha line, and “dark king/Lord” refers to his dark divine complexion.
+
+“Formerly” — throughout all the days when he lived in Ayodhyā — he slept only upon excellent soft beds. Now, after travelling into the vast forest, worn out by the journey, he must lie beneath whatever tree offers shade and use a rock as his couch. Daśaratha asks, “Where did you ever acquire the practice needed to sleep like this in the very bloom of youth?”
+
+“Ways that melt my mind”: “However much I tried to stop you, you acted in a manner that, when remembered, dissolves my heart. Could you not have simply remained?” A variant reading gives the sense “ways that destroy my mind.” The phrase “having gone — under the shade of a forest tree” can emphasize that after walking a very great distance, exhausted by that exertion, Rāma must finally rest in the shade of a wild tree. (3)
 </details>
 </details>
 ## ०४ वापोहु वाविन्नम्
@@ -738,6 +978,42 @@ As you keep coming and going, look at me and then go. Oh one who broke Sivan’s
 We will next take up the 5th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+“You have learned the very way to melt my heart.” Yet even a melted heart has not ended Daśaratha’s suffering. He now says that if the heart would only split into two and perish, the pain would finally cease.
+
+**Tamil Mūlam**
+
+வா போகுவா இன்னம் வந்து ஒருகால் கண்டுபோ மலராள் கூந்தல்  
+வேய்போலும் எழில் தோளிதன் பொருட்டா விடையோன் தன் வில்லைச் செற்றாய்  
+மாபோகு நெடுங்கானம் வல்வினையேன்  
+மனமுருக்கும் மகனே!, இன்று  
+நீ போக என்னெஞ்சம் இருபிளவாய்ப் போகாதே நிற்குமாறே.
+
+**IAST Transliteration**
+
+vā pōkuvā iṉṉam vantu orukāl kaṇṭupō malarāḷ kūntal  
+vēypōlum eḻil tōḷitaṉ poruṭṭā viṭaiyōṉ taṉ villaic ceṟṟāy  
+māpōku neṭuṅkāṉam valviṉaiyēṉ  
+maṉamurukkum makaṉē!, iṉṟu  
+nī pōka eṉṉeñcam irupiḷavāyp pōkātē niṟkumāṟē.
+
+**English Translation of the Pāsuram**
+
+“Come! Go — no, come! Come once more; let me see you one more time, then go.” O you who, for the sake of the maiden with flower-adorned hair and beautiful bamboo-like shoulders, broke the bow of the Bull-Rider! O son who melts the heart of sinful me! Today you go into the long forest where great beasts roam, yet my heart remains without splitting into two and perishing — how can it remain so hard?
+
+**English Translation of the Commentary**
+
+Sītā is the lady whose hair is adorned with flowers and whose beautiful shoulders are like bamboo. For her sake Rāma broke the bow of Śiva, the one who rides the bull. Daśaratha’s “come, go, come” is the speech of one unable to bear even an instant without seeing Rāma. He calls, “Come!” When the son has come, he longs to see the beauty of Rāma’s back as he departs and says, “Go.” Immediately wanting the face again, he calls, “Come!” Thus some understand the line as recalling the countless times Daśaratha had lovingly called his son back and forth.
+
+Another historical arrangement is possible: Daśaratha first called Rāma when he resolved to grant him the kingdom; later told him to “go” to perform the fast and preparations for the next day; under Kaikeyī’s demand called him back once more; and when he set out for the forest begged him to return again.
+
+The most natural sense of the pāsuram itself, however, is immediate and desperate. Daśaratha cries after the Rāma already leaving for the forest: “Do not go into that long wilderness full of beasts. Come back now; you can go later. Do not say, ‘I have already come once or twice.’ Come just once more and let me see you. After that, if you must, you may spend the fourteen years away.” It is the incoherent repetition of unbearable separation.
+
+Yet even while Rāma departs that very day into the vast beast-filled forest, Daśaratha’s heart does not split into two. He marvels bitterly at its hardness. (4)
+</details>
 </details>
 ## ०५ पॊरुन्दार् कैवेल्
 
@@ -909,6 +1185,44 @@ With stones which are like the sharp edge of a spear which pierces enemies’ ha
 We will next take up the 6th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+He remembers the softness of Rāma’s feet and the harshness of the forest terrain.
+
+**Tamil Mūlam**
+
+பொருந்தார் கைவேல் நுதிபோல் பரல்பாய மெல்லடிக்கள் குருதி சோர  
+விரும்பாத கான் விரும்பி வெயிலுறைப்ப வெம்பசி நோய் கூர, இன்று  
+பெரும்பாவியேன் மகனே போகின்றாய்  
+கேகயர்கோன் மகளாய்ப் பெற்ற  
+அரும்பாவி சொற்கேட்ட அருவினையேன்  
+என்செய்கேன் அந்தோ யானே!
+
+**IAST Transliteration**
+
+poruntār kaivēl nutipōl paralpāya mellaṭikkaḷ kuruti cōra  
+virumpāta kāṉ virumpi veyiluṟaippa vempaci nōy kūra, iṉṟu  
+perumpāviyēṉ makaṉē pōkiṉṟāy  
+kēkayarkōṉ makaḷāyp peṟṟa  
+arumpāvi coṟkēṭṭa aruviṉaiyēṉ  
+eṉceykēṉ antō yāṉē!
+
+**English Translation of the Pāsuram**
+
+O son of this great sinner! Today you willingly go into a forest that none would willingly choose. Sharp stones, like the tips of spears in enemies’ hands, will pierce your soft soles until blood flows; the sun will beat upon you, and the torment of fierce hunger will increase. I, of dreadful karma, listened to the word of that rare sinner whom the king of Kekaya obtained as his daughter. Alas, what shall I do now?
+
+**English Translation of the Commentary**
+
+The coarse stones are like the points of spears held by enemies who do not harmonize with us. As those points strike, blood must flow; how much worse when an enemy deliberately thrusts a spear with strength? And if such a thing is dreadful anywhere, what will happen when stone-points attack Rāma’s exquisitely soft soles? The forest will do exactly what enemy spears would do. At the same time the sun will scorch his whole body and the disease of fierce hunger will intensify.
+
+“This very day,” when he should have been enjoying royal consecration, Rāma voluntarily chooses a wilderness that even an old man such as Daśaratha would not willingly enter, and he goes with wife and brother.
+
+“Obtained as the daughter of the king of Kekaya”: an old story is alluded to. The king of Kekaya is said to have had a wife who, when he refused to disclose what ants had said, insisted that he tell her even if doing so cost him his life. He abandoned such a wife and thereby preserved the dignity of a king. Daśaratha laments: “I, unlike that great man, did not cast away his daughter when she showed the same pitiless disposition; I listened to her and was ruined.”
+
+The earlier “I am a great sinner” indicates another failure: “At least I myself could have set out with you; I did not even possess that much courage.” Here “I of dreadful karma” looks specifically to the earlier act of granting Kaikeyī the boons that made the disaster possible. (5)
+</details>
 </details>
 ## ०६ अम्मावॆन्ऱु कन्दऴैक्कुम्
 
@@ -1076,6 +1390,42 @@ I am not hearing the happy word “ayyA” called out with affection by you. I a
 
 We will take up the 7th pAsurtam of this decad, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Daśaratha now suffers because none of his senses can any longer enjoy his son.
+
+**Tamil Mūlam**
+
+அம்மாவென்று உகந்தழைக்கும் ஆர்வச்சொல் கேளாதே, அணிசேர் மார்வம்  
+என்மார்வத்திடை யழுந்தத் தழுவாதே  
+மழுவாதே மோவாதுச்சி  
+கைம்மாவின் நடையன்ன மென்னடையும்  
+கமலம் போல் முகமும் காணாது எம்மானை யென்மகனை யிழந்திட்ட  
+இழிதகையேன் இருக்கின்றேனே.
+
+**IAST Transliteration**
+
+ammāveṉṟu ukantaḻaikkum ārvaccol kēḷātē, aṇicēr mārvam  
+eṉmārvattiṭai yaḻuntat taḻuvātē  
+maḻuvātē mōvātucci  
+kaimmāviṉ naṭaiyaṉṉa meṉṉaṭaiyum  
+kamalam pōl mukamum kāṇātu emmāṉai yeṉmakaṉai yiḻantiṭṭa  
+iḻitakaiyēṉ irukkiṉṟēṉē.
+
+**English Translation of the Pāsuram**
+
+I no longer hear the loving word with which, delighted, you call me “ammā!” I do not embrace you so that your ornamented chest sinks deeply against mine; I do not kiss you; I do not smell and kiss the crown of your head. I do not behold your gentle gait, like that of a great elephant, or your lotus-like face. I have lost my Lord, my own son — and I, a man of such degraded nature, still remain alive!
+
+**English Translation of the Commentary**
+
+The son, overflowing with affection, calls his father *ammā*. Ordinarily *ammā* is a word for the mother, while *ammān* can denote the father or lord. Here the child’s intense eagerness makes him call his father with the tender, imperfectly differentiated speech of intimate affection. “Delighted, he calls” means that he is not summoning his father to obtain some practical object; sheer overflowing love does not allow him to remain silent.
+
+Daśaratha no longer hears that sound. He no longer embraces Rāma so tightly that the prince’s ornamented chest presses into his own. He does not kiss him or inhale the fragrance of the crown of his head. He cannot behold Rāma’s gentle gait, like the gait of an elephant with its trunk, or his lotus-like face. Having himself brought about the absence of his Lord and son, he calls his own character degraded and wonders that he remains alive despite the shame of the world.
+
+At *maḻuvātē*, some prefer the reading *maḻu cātē* and explain “without clasping him firmly.” Their thought is that the preceding “embracing until he presses deeply against my chest” is then reiterated with emphasis. *Takai* means quality or disposition. (6)
 </details>
 </details>
 ## ०७ पूमरुवुनऱुङ्गुजिपुन् शडैयाप्पुनैन्दु
@@ -1252,6 +1602,60 @@ In this pAsuram he calls sumanthran (his minister) and vasishtar (his advisor) a
 
 We will next take up the 8th pAsuram of this decad/
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Daśaratha now turns to Vasiṣṭha, Sumantra, and the other elders and asks in effect, “Could you not correct and restrain me?”
+
+**Tamil Mūlam**
+
+பூமருவு நறுங்குஞ்சி புன்சடையாப் புனைந்து  
+பூந்துகில் சேரல்குல்  
+காமரெழில் விழலுடுத்துக் கலனணியாது அங்கங்கள் அழகுமாறி  
+ஏமருதோளென் புதல்வன், யான் இன்று  
+செலத்தக்க வனம் தான் சேர்தல் தூமறையீர்! இது தகவோ! சுமந்திரனே!  
+வசிட்டனே! சொல்லீர் நீரே!
+
+**IAST Transliteration**
+
+pūmaruvu naṟuṅkuñci puṉcaṭaiyāp puṉaintu  
+pūntukil cēralkul  
+kāmareḻil viḻaluṭuttuk kalaṉaṇiyātu aṅkaṅkaḷ aḻakumāṟi  
+ēmarutōḷeṉ putalvaṉ, yāṉ iṉṟu  
+celattakka vaṉam tāṉ cērtal tūmaṟaiyīr! itu takavō! cumantiraṉē!  
+vaciṭṭaṉē! collīr nīrē!
+
+**English Translation of the Pāsuram**
+
+O knowers of the pure Veda! O Sumantra! O Vasiṣṭha! My son of mighty, arrow-bearing shoulders has twisted his fragrant locks, once joined with flowers, into wretched matted hair. Around the waist fit for beautiful silk he has put on rough grass of the sort forest-dwellers desire; he wears no ornaments, and the beauty of all his limbs is changed. Today he, still young, has gone to the forest that **I**, an old man, ought properly to enter. Is this right? You yourselves tell me!
+
+**English Translation of the Commentary**
+
+The “knowers of the pure Veda” are especially Vasiṣṭha and the other Vedic authorities, and Sumantra is directly addressed as well. Rāma’s fragrant hair, formerly adorned with flowers, has been twisted into lowly matted locks. Around the waist that properly belongs with beautiful silk, he wears *viḻal*, a kind of grass or rough ascetic covering. He puts on no jewels, and the beauty of his limbs is transformed. The prince’s shoulders are powerful and vigorous; *ēmaru* can indicate joyous strength or a fierce readiness to crush obstacles, and Periyavāccāṉ Piḷḷai glosses it in the sense “capable of destroying anyone who obstructs the coronation.” Alternatively *ē* may mean arrow, so that the shoulders are those upon which arrows and the quiver rest.
+
+Daśaratha’s complaint is rooted in the order of life-stages: “I am the old man for whom departure to the forest would now be appropriate. How can my young son be the one who goes? Is this consistent with dharma? You who know the pure Veda — tell me! Could you not declare that this is contrary to śāstra and correct the course of events?”
+
+*Kāmar-eḻil viḻal* may mean “the brightly attractive grass desired by a *vānaprastha*,” or that Rāma wears it with a detachment whose radiance itself becomes desirable. Some take the phrase ironically, like calling a dangerous serpent “good”: “that unattractive and lustreless grass which no one should desire.”
+
+The description of the bow-bearing brothers recalls:
+
+**Cited Sanskrit**
+
+कलापिनौ धनुष्पाणी शोभयानौ दिशो दश ।  
+विश्वामित्रं महात्मानं त्रिशीर्षाविव पन्नगौ ॥
+
+**IAST**
+
+kalāpinau dhanuṣpāṇī śobhayānau diśo daśa |  
+viśvāmitraṃ mahātmānaṃ triśīrṣāv iva pannagau ||
+
+**Translation**
+
+“Bearing quivers and bows in their hands, illumining the ten directions, the two accompanied the great-souled Viśvāmitra like splendid serpents.”
+
+The verse thus makes the contrast sharper: those heroic royal limbs, fit for weapons and ornaments, have been turned toward an ascetic forest life. (7)
 </details>
 </details>
 ## ०८ पॊन् पॆऱ्ऱारॆऴिल्
@@ -1441,6 +1845,50 @@ Oh the daughter of kaikEyi! You have made SrI rAma, who has learnt all the vEdha
 We will next take up the 9th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Vasiṣṭha and the elders might answer: “Your son knows everything properly — the Veda together with its limbs — and in successive questions and answers speaks like Bṛhaspati himself. What authority do we possess to forbid what such a son has chosen?” The source recalls a description to that effect: *yathāvat sāṅgavedavit, uttarottara-yuktaś ca vaktā vācaspatir yathā* — “he knows the Veda with its limbs as it ought to be known and, answering point after point, speaks like the Lord of Speech.” Even if Rāma’s conduct is therefore righteous, Kaikeyī’s demand remains wrong. Daśaratha turns directly toward her and laments that she has ruined others and herself alike.
+
+**Tamil Mūlam**
+
+பொன் பெற்றார் எழில் வேதப் புதல்வனையும்  
+தம்பியையும், பூவை போலும்  
+மின்பற்றா நுண்மருங்குல் மெல்லியலென் மருகியையும், வனத்திற் போக்கி  
+நின்பற்றா நின் மகன் மேல் பழிவிளைத்திட்டு  
+என்னையும் நீள் வானில் போக்க  
+என் பெற்றாய் கைகேசீ! இருநிலத்தில்  
+இனிதாக இருக்கின்றாயே.
+
+**IAST Transliteration**
+
+poṉ peṟṟār eḻil vētap putalvaṉaiyum  
+tampiyaiyum, pūvai pōlum  
+miṉpaṟṟā nuṇmaruṅkul melliyaleṉ marukiyaiyum, vaṉattiṟ pōkki  
+niṉpaṟṟā niṉ makaṉ mēl paḻiviḷaittiṭṭu  
+eṉṉaiyum nīḷ vāṉil pōkka  
+eṉ peṟṟāy kaikēcī! irunilattil  
+iṉitāka irukkiṉṟāyē.
+
+**English Translation of the Pāsuram**
+
+O Kaikeyī! You sent into the forest my radiant, Veda-knowing son — the beauty even of those rich in the treasure of learning — and his younger brother; and you sent my gentle daughter-in-law too, she whose slender waist is like the pūvai-bird and whom even lightning cannot equal. You have brought disgrace upon your own son, the very object of your attachment; you are sending me also to the long heaven. What have you gained from all this, that you can still remain here pleasantly upon this broad earth?
+
+**English Translation of the Commentary**
+
+In the preceding verse Daśaratha addressed the knowers of the pure Veda and Vasiṣṭha, foremost among them. “Those who have obtained gold” here can again denote those same learned men, with “gold” standing for wealth — specifically the wealth of learning. The syntax may be “my Veda-knowing son, whose splendour exceeds that of all who possess such wealth.” Some instead construe it as “the son taught by the beautiful Veda.” Another possibility is that the Veda itself acquires splendour through those who possess the treasure of learning.
+
+The transmitted citation *sā hi śarīramṛtā satām* is invoked in this connection; the point is the life-giving value of sacred learning among the good. The learned are “those known through Vasiṣṭha,” and in truth Vasiṣṭha himself receives glory from a pupil such as Rāma. Viśvāmitra too should be included in the thought. The teacher dignifies the pupil, but here the pupil also dignifies the teachers.
+
+*Pūvai* can denote a particular bird, and in traditional usage may be associated with the parrot or cuckoo-like class of beautiful birds. Sītā’s waist is so slender that even lightning cannot follow or equal it, and her disposition is soft and gentle. *Maruki* is daughter-in-law, the wife corresponding to *marukan*, son-in-law.
+
+“Your attachment — your son”: “You have not harmed merely my son, my daughter-in-law, and Lakṣmaṇa; by your action you have brought harm even upon the son you yourself love.” Bharata receives a bad name because the kingdom appears to have been obtained for him by his mother’s intrigue.
+
+*Niṉ paṟṟā* can alternatively mean “your son who in truth has no attachment to you.” Bharata’s lack of partiality toward his mother is evident even from the very manner in which, when messengers came to summon him from Kekaya, he made inquiries about the welfare of each member of the family. “Your son” may therefore carry a bitter conditional force: “If he does not regard what you have done as a disgrace to himself, then he is no son of mine — he may be yours alone.”
+
+By sending Rāma, Lakṣmaṇa, and Sītā into the forest and breaking the heart of the husband who cannot survive his son’s absence, Kaikeyī sends Daśaratha himself toward the long road to heaven. “What have you gained, then, that you alone remain alive and comfortable upon this earth without shame?” (8)
+</details>
 </details>
 ## ०९ मुन्नॊरुनाळ् मऴुवाळिशिलैवाङ्गि
 
@@ -1618,6 +2066,48 @@ At an earlier point of time, you took the bow of paraSurAma, who has axe as his 
 Next, we will take up 10th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Absorbed in the auspicious qualities of his beloved son and convinced that he will not enjoy him again in this life, Daśaratha now wishes to obtain this very Rāma as his son in every future birth.
+
+**Tamil Mūlam**
+
+முன்னொருநாள் மழுவாளி சிலை வாங்கி  
+அவன் தவத்தை முற்றும் செற்றாய்  
+உன்னையும் உன் அருமையையும் உன்மோயின்  
+வருத்தமும் ஒன்றாகக் கொள்ளாது  
+என்னையும் என் மெய்யுரையும் மெய்யாகக்  
+கொண்டு, வனம் புக்கவெந்தாய்!  
+நின்னையே மகனாகப் பெறப் பெறுவேன்  
+ஏழ் பிறப்பும், நெடுந்தோள் வேந்தே!
+
+**IAST Transliteration**
+
+muṉṉorunāḷ maḻuvāḷi cilai vāṅki  
+avaṉ tavattai muṟṟum ceṟṟāy  
+uṉṉaiyum uṉ arumaiyaiyum uṉmōyiṉ  
+varuttamum oṉṟākak koḷḷātu  
+eṉṉaiyum eṉ meyyuraiyum meyyākak  
+koṇṭu, vaṉam pukkaventāy!  
+niṉṉaiyē makaṉākap peṟap peṟuvēṉ  
+ēḻ piṟappum, neṭuntōḷ vēntē!
+
+**English Translation of the Pāsuram**
+
+Once, long ago, you took the bow from the wielder of the axe and utterly destroyed the fruit of his austerity. Yet you did not count yourself, your own incomparable worth, or the anguish of the mother who bore you as matters of primary importance. Instead you treated me, and the truth of the word I had once spoken, as what must be made true, and entered the forest. O my father! O long-shouldered king! May I obtain the fortune of receiving **you alone** as my son through seven births — through every birth!
+
+**English Translation of the Commentary**
+
+“Wielder of the axe” is Paraśurāma. *Vāḷ* can be used generically for a weapon, so one who wields the weapon that is the axe is *maḻuvāḷi*. The later Tirumoḻi itself says “bearing the axe.” On the return journey after Sītā’s wedding, Rāma received Viṣṇu’s bow from Paraśurāma and, by making the arrow fitted to that bow consume the fruit of Paraśurāma’s austerities, destroyed that accumulated ascetic power.
+
+“Your rarity/greatness” includes Rāma’s power to overcome Paraśurāma and all others, his wisdom, gentleness, the love of the citizens for him, his status as eldest son, and the many other excellences that made him uniquely precious. Some additionally hear in it Daśaratha’s own thought: “After how much austerity did I finally obtain you? That is how rare you are to me.”
+
+Yet Rāma did not treat his own interests, his own greatness, or even the anguish of Kauśalyā, the mother who bore him, as decisive. He regarded Daśaratha — his father — and the truthfulness of Daśaratha’s earlier promise of boons to Kaikeyī as the realities that had to be upheld, and for their sake entered the forest.
+
+*Entāy* is a vocative form of *entai*, “my father/lord.” Daśaratha, overwhelmed by the son’s greatness, addresses the son himself as his father. He now asks for the blessing that through “seven births” — that is, through every future birth — this same Rāma and no other may again be obtained as his son. (9)
+</details>
 </details>
 ## १० तेनहुमामलर् क्कून्दल्
 
@@ -1780,6 +2270,46 @@ Oh the greatest among all the kings who came in the lineage of manu! kaikEyi lis
 
 Next, we will take up the last pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Unable to remain in Ayodhyā without seeing Rāma, Daśaratha says that he now desires heaven itself: perhaps by going there he may somehow look down and see Rāma dwelling in the forest.
+
+**Tamil Mūlam**
+
+தேனகு மாமலர்க் கூந்தல், கௌசலையும்  
+சுமித்திரையும் சிந்தை நோவக்  
+கூனுருவின் கொடுந் தொழுத்தை சொற் கேட்ட  
+கொடியவள் தன் சொற்கொண்டு, இன்று  
+கானகமே மிகவிரும்பி, நீ துறந்த வள நகரைத் துறந்து, நானும்  
+வானகமே மிக விரும்பிப் போகின்றேன்  
+மனுகுலத்தார் தங்கள் கோவே!
+
+**IAST Transliteration**
+
+tēṉaku māmalark kūntal, kaucalaiyum  
+cumittiraiyum cintai nōvak  
+kūṉuruviṉ koṭun toḻuttai coṟ kēṭṭa  
+koṭiyavaḷ taṉ coṟkoṇṭu, iṉṟu  
+kāṉakamē mikavirumpi, nī tuṟanta vaḷa nakarait tuṟantu, nāṉum  
+vāṉakamē mika virumpip pōkiṉṟēṉ  
+maṉukulattār taṅkaḷ kōvē!
+
+**English Translation of the Pāsuram**
+
+O king of all who belong to Manu’s lineage! Today, causing Kauśalyā and Sumitrā — whose hair is decked with great flowers smiling with honey — to suffer in heart, you accepted the word of cruel Kaikeyī, who had listened to the command of the wicked hunchbacked maid, and greatly desired the forest. You abandoned this prosperous city. I too now abandon the prosperous city you abandoned and, with intense desire, depart for the heavenly world.
+
+**English Translation of the Commentary**
+
+“Kauśalyā and Sumitrā, of flower-decked hair”: *nakutal* can mean to smile or to blossom. Thus *tēṉ naku* may mean flowers blossoming with honey, or flowers that “make the honey come forth.” Both queens are left with aching minds.
+
+The hunchbacked servant is Mantharā, the cruel maid whose word Kaikeyī heard and accepted. Kaikeyī in turn became cruel and treated that word as decisive. On the very day when Rāma should have begun to rule, he instead desired the forest above all else and abandoned Ayodhyā with all its preparations for coronation.
+
+Daśaratha says: “My attachment is to you. Since you have abandoned this prosperous city, I too abandon it. I now intensely desire the world of heaven.” The idea is not ordinary enjoyment of heaven, but the desperate hope that from the upper world he may obtain some vision of Rāma in the forest.
+
+In *kūṉ-uruvin*, the suffix *-iṉ* can mean “possessing”: “the maid possessing a hunchbacked form.” If one divides it as “in hunchbacked form,” the sense is effectively the same. Some instead take *-iṉ* comparatively: “a maid whose mind was more crooked than even her crooked body.” To obtain that interpretation one supplies “mind,” taking the bodily crookedness as a metaphor for the more severe inward crookedness. (10)
 </details>
 </details>
 ## ११ एरार्न्द करुनॆडुमालिरामनाय्
@@ -1964,6 +2494,57 @@ Unable to bear the activity of sarvESvaran, who is complete in all auspicious qu
 
 We will take up the pravESam of the 10th decad, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஏரார்ந்த கருநெடுமால் இராமனாய் வனம் புக்க, அதனுக்கு ஆற்றா  
+தாரார்ந்த தடவரைத்தோள் தயரதன் தான்  
+புலம்பிய, அப்புலம்பல் தன்னைக்  
+கூரார்ந்த வேல் வலவன் கோழியர் கோன்  
+குடைக் குலசேகரன் சொற் செய்த  
+சீரார்ந்த தமிழ் மாலை யிவை வல்லார்  
+தீநெறிக்கண் செல்லார் தாமே.
+
+**IAST Transliteration**
+
+ērārnta karuneṭumāl irāmaṉāy vaṉam pukka, ataṉukku āṟṟā  
+tārārnta taṭavaraittōḷ tayarataṉ tāṉ  
+pulampiya, appulampal taṉṉaik  
+kūrārnta vēl valavaṉ kōḻiyar kōṉ  
+kuṭaik kulacēkaraṉ coṟ ceyta  
+cīrārnta tamiḻ mālai yivai vallār  
+tīneṟikkaṇ cellār tāmē.
+
+**English Translation of the Pāsuram**
+
+The beautiful, dark, immeasurable Māl became Rāma and entered the forest. Unable to bear that separation, Daśaratha of broad mountain-like shoulders adorned with the victory-garland uttered this lament. Kulacēkara, king of the people of Kōḻi, seated beneath the royal umbrella and powerful with the keen spear, fashioned that lament into this Tamil garland filled with excellence. Those who master these verses will never enter an evil path.
+
+**English Translation of the Commentary**
+
+“Beautiful dark Nedumāl” is the dark-hued Śrī Viṣṇu, filled with beauty, who descended as Rāma. Daśaratha, unable to endure Rāma’s entrance into the forest, lamented. He is described as broad-shouldered like a mountain and adorned with garlands of victory. Kulacēkara, wielder of the sharp spear, king of the people of Kōḻi and royal lord beneath the umbrella, put that lament into these Tamil verses filled with auspicious qualities.
+
+Those who learn this Tirumoḻi become, like Daśaratha, speakers of truth; like him they develop long and deep love for Nedumāl; and like Rāma they become obedient and responsive to elders and walk in the path of dharma. They become people without crooked or improper conduct. Hence “they will not enter the evil path.”
+
+*Āṟṟā* is an apocopated form of *āṟṟātu*, “unable to bear.” *Tāṉ* and *tām* can function here as metrical particles with little independent semantic force. (11)
+
+**Colophon**
+
+The sacred feet of the Āḻvārs, Emperumāṉār, and Deśika are our refuge. Thus ends the commentary in *Prabandha-rakṣā* on Perumāḷ Tirumoḻi 9, “Vaṉ Tāḷiṉ Iṇai.”
+
+---
+# Tenth Tirumoḻi — “Aṅkaṇeṭu Matiḷ”: The Rāmāyaṇa in Tirucchitrakūṭam
+
+**Introductory Commentary**
+
+Among those who became utterly unable to bear the loss of the Lord’s experience, Daśaratha Cakravartin stood foremost. Having entered into his words and experienced his grief in the preceding Tirumoḻi, the Āḻvār now longs to enjoy Śrī Rāma himself. Unlike the *vibhava* form, which manifested in an earlier age and then departed from sight, the *arcā* form remains established so that one may serve and behold it whenever one thinks of the Lord. Therefore Kulacēkara desires to experience the arcā-form of Śrī Rāma who has taken up residence at Tirucchitrakūṭam in Tillai, with the same ardour with which he experienced the Lord of Śrīraṅgam, and he gives this Tirumoḻi.
+
+That the form of Rāma was the Āḻvār’s chosen object of worship, and that he habitually gathered assemblies of elders for the relish of the Rāmāyaṇa, is illustrated by a tradition handed down by the elders. On one occasion, a *paurāṇika* was narrating how, in Janasthāna, Rāma had to fight single-handed against Khara, Dūṣaṇa, and the fourteen thousand Rākṣasas who came massed in chariots. The narrator described how even the gods, gathered in the sky to witness the battle, became afraid. Kulacēkara, hearing this in the royal assembly, at once rose with bow in hand to rush to Rāma’s assistance and ordered his army to march. Seeing the Āḻvār’s agitation, the narrator quickly continued the story: Rāma discharged marvellous arrows and in a moment destroyed all the Rākṣasas, achieved victory, and was embraced by Sītā, overcome with bliss. Hearing this continuation, Kulacēkara became calm.
+
+In the eighth Tirumoḻi, while experiencing the Lord at Tirukkaṇṇapuram, the Āḻvār had already given the Rāmāyaṇa narrative in compressed form. Here the same narrative is presented somewhat more extensively. In the final pāsuram Kulacēkara himself explicitly identifies this decade as a summary of the Rāmāyaṇa.
 </details>
 </details>
 

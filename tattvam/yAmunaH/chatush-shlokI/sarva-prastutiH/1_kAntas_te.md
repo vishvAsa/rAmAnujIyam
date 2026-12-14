@@ -2259,4 +2259,312 @@ www.srihayagrivan.org
 
 www.srihayagrivan.org
 </details>
+
+<details><summary>पेरियवाच्चान् पिळ्ळै (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Śloka**
+
+O Bhagavatī! Puruṣottama is your beloved. The lord of serpents is your couch; the lord of birds, whose very being is the Veda, is your seat and vehicle. Māyā, which deludes the world, is your curtain. The host of gods beginning with Brahmā and Īśa, together with their consorts, forms the multitude of your male and female servants. Even your very name is simply “Śrī.” How, then, can we possibly describe you?
+
+**Continuation of the Avatārikā as transmitted at this point**
+
+Through the second śloka, while relishing that supremacy, Pirāṭṭi's *puruṣakāratva* - her mediating and recommendatory role - is taught. Through the third śloka, it is declared that the Great Pirāṭṭi, possessed of qualities such as this accessibility, also has participation in the causality of the universe; thus the means (*upāya*) is praised. Through the fourth śloka, the nature of the fruit (*phala-svarūpa*) resulting from the means described below [...] is determined.
+
+**Padavurai - Word-by-word Explanation**
+
+**bhagavati** - O you who are filled with auspicious qualities! **puruṣottamaḥ** - Bhagavān, the Supreme Person; **te** - for you; **kāntaḥ** - is the beloved husband. **phaṇipatiḥ** - Ādiśeṣa, king of the serpents; **śayyā** - is the couch. **vedātmā** - he whose body or nature is the Veda; **vihageśvaraḥ** - Periya Tiruvaḍi, Garuḍa, the king of birds; **āsanaṃ vāhanam** - is both seat and vehicle. **jaganmohinī** - that which causes the world to be deluded; **māyā** - Prakṛti; **yavanikā** - is your curtain. **sadayitaḥ** - together with their wives; **brahmeśādi-suravrajaḥ** - the company of gods beginning with Brahmā and Śiva; **tvad-dāsa-dāsīgaṇaḥ** - constitutes your host of male and female servants. **te nāma ca** - and your sacred name; **śrīḥ iti eva** - is precisely “Śrī.” **tvām** - you, endowed with such greatness; **vayam** - we, who are ignorant; **kathaṃ brūmaḥ** - how shall we describe you?
+
+**English Translation of the Commentary**
+
+**“kāntas te puruṣottamaḥ” - “Puruṣottama is your beloved.”** When Pirāṭṭi is defined, she must be defined on the basis of her relationship with Emperumān; and He too must always be defined through His relationship with her. How is that so? The authorities say: **1. “kaḥ śrīḥ śriyaḥ”** - “Who is the Śrī, the glory, of Śrī herself?”; **2. “śriyaḥ śriyaṃ bhaktajanaikajīvitam”** - “the Śrī of Śrī, the sole life of the devotees”; and the Āḻvār says, **“திருவுக்கும் திருவாகிய செல்வா”** - “O Wealth who are the very Śrī even of Śrī,” and **“என் திருமகள் சேர்மார்வனே என்னும்”** - “she says: ‘O You whose chest is joined by my Tirumagaḷ!’” Thus, even when Pirāṭṭi is being defined, the formulation is “Puruṣottama is your beloved.”
+
+Why does Āḷavandār say **kāntaḥ**, “beloved,” rather than merely **bhartā**, “husband”? Because the authorities speak in this very mode: **3. “rāghavo 'rhati vaidehīṃ taṃ ceyam asitekṣaṇā”** - “Rāghava is worthy of Vaidehī, and this dark-eyed lady is worthy of him”; **4. “bhagavan-nārāyaṇābhimatānurūpa-svarūpa-rūpa-guṇa-vibhava-aiśvarya-śīlādy-anavadhikātiśayāsaṅkhyeya-kalyāṇa-guṇagaṇā”** - “she possesses an innumerable host of boundlessly excellent auspicious qualities - nature, form, qualities, manifestations, sovereignty, character, and the rest - agreeable to and perfectly corresponding to Bhagavān Nārāyaṇa”; **5. “śrīvallabha”** - “the Beloved of Śrī”; and **6.** the partially corrupt phrase **“bhogopabhoga-keli-...-bhagavad-vaiśvarūpyānubhāvā”**, whose recoverable sense praises her as manifesting a greatness corresponding to Bhagavān's own in enjoyment, mutual enjoyment, divine play, and the like. Because the transcript is defective here, the obscured compound is not conjecturally reconstructed. Likewise the Āḻvārs say, **“உனக்கேற்கும் கோலமலர்ப்பாவைக்கு அன்பாகிய என் அன்பேயோ!”** - “O my Love, who are the beloved of the beautiful lotus Lady perfectly suited to You!” and **“பித்தர் பனி மலர்மேல் பாவைக்கு”** - “[He is] madly enamoured of the Lady upon the cool lotus.” Such usages show not merely a legal marital relation, but complete mutual suitability and love.
+
+Why say **Puruṣottama** rather than “Hari” or “Viṣṇu”? The Bhagavad Gītā teaches: **7. “dvāv imau puruṣau loke kṣaraś cākṣara eva ca; kṣaraḥ sarvāṇi bhūtāni kūṭastho 'kṣara ucyate; uttamaḥ puruṣas tv anyaḥ paramātmety udāhṛtaḥ; yo lokatrayam āviśya bibharty avyaya īśvaraḥ; yasmāt kṣaram ...”** - “There are two puruṣas in the world, the perishable and the imperishable. All beings constitute the perishable; the immutable is called the imperishable. But distinct from both is the Highest Puruṣa, called the Supreme Self, the imperishable Lord who, entering the three worlds, sustains them. Because He is beyond the perishable ...” and so on. Insentient matter (*acit*) is subject to alteration of its essential condition; the sentient self (*cit*) is subject to alteration of its modes or states. The Lord alone is free from both forms of alteration. He is therefore distinct from both the sentient and insentient realities that form His *vibhūti*, and for this reason He is called **Puruṣottama**, the Supreme Person.
+
+**“phaṇipatiḥ śayyā” - “the lord of serpents is the couch.”** A woman who is merely dear to a king may be enjoyed by him when he sees her, but it does not follow that she has the right to ascend his own royal couch. Pirāṭṭi is not like that. The authorities say that she possesses a form and nature perfectly corresponding to Bhagavān Nārāyaṇa; the Āḻvār calls her **“உனக்கேற்கும் கோலமலர்ப்பாவை”** - “the beautiful lotus Lady suited to You”; and the Rāmāyaṇa says, **“rāghavo 'rhati vaidehīm”** - “Rāghava is worthy of Vaidehī.” Thus she is not merely dear to Him: she is His perfect counterpart (*anurūpā*). Therefore the couch that belongs to Him belongs to her as well.
+
+The expression **“phaṇipatiḥ”** also brings out another principle. The tradition says: **8. “akāreṇocyate viṣṇuḥ sarvalokeśvaro hariḥ; uddhṛtā viṣṇunā lakṣmīr akāreṇocyate sadā; makāras tu tayor dāsa iti praṇavalakṣaṇam”** - “The letter *a* denotes Viṣṇu, Hari, Lord of all worlds; Lakṣmī, inseparably upheld by Viṣṇu, is also always denoted by *a*; the letter *m* denotes the servant of the two: this is the import of the Praṇava.” And Lakṣmaṇa says, **9. “bhavāṃs tu saha vaidehyā giri-sānuṣu raṃsyate; ahaṃ sarvaṃ kariṣyāmi”** - “You, together with Vaidehī, shall delight upon the mountain slopes; I shall perform every service.” Since the supreme goal for the self is service (*śeṣatva*) to the divine Couple, here too Tiruvantāḻvān, Ādiśeṣa - chief of the servants and lord over the eight great serpent-kings such as Vāsuki and Takṣaka - is said to be **your** sacred couch as well.
+
+**“āsanaṃ vāhanaṃ vedātmā vihageśvaraḥ” - “the Veda-bodied lord of birds is seat and vehicle.”** The Vedic text addresses Garuḍa in detail: **10. “suparṇo 'si garutmān; trivṛt te śiro; gāyatraṃ cakṣuḥ; stoma ātmā; sāma te tanūḥ; vāmadevyaṃ ...; bṛhad-rathantare pakṣau; yajñāyajñiyaṃ puccham; chandāṃsy aṅgāni; dhiṣṇiyāḥ ...; yajūṃṣi nāma”**. In the recoverable text this means: “You are Suparṇa, Garutmān. The Trivṛt is your head; the Gāyatra is your eye; the Stoma is your self; the Sāman is your body; the Vāmadevya [chant is associated with you]; the Bṛhat and Rathantara are your two wings; the Yajñāyajñiya is your tail; the Vedic metres are your limbs; the Dhiṣṇya [sacrificial hearths] are [members of your body]; and the Yajus formulas are your name.” The transcript is slightly corrupt in the middle of this Vedic quotation, so no missing item is conjecturally supplied. Its point is nevertheless explicit: Garuḍa is *Veda-maya*, constituted by the Veda. Just as Ananta, lord of the serpent race, serves as the divine couch, so Periya Tiruvaḍi, Garuḍa, the chief of birds and embodiment of the Veda, is both her seat and her vehicle.
+
+If she were only one who happened to be desired by Him, it might be fitting for Him to embrace her on the couch, but it would not follow that she was entitled to sit on the same throne with Him. That is not the case. Scripture says: **11. “vaikuṇṭhe tu pare loke śriyā sārdhaṃ jagatpatiḥ; āste viṣṇur acintyātmā bhaktair bhāgavataiḥ saha”** - “In the supreme realm of Vaikuṇṭha, Viṣṇu, Lord of the universe and of inconceivable nature, abides together with Śrī and with His Bhāgavata devotees.” Since she is His perfectly corresponding consort, the seat and vehicle that are His are rightfully hers as well.
+
+Thus, by the arguments given so far, Pirāṭṭi's relation to the eternal manifestation (*nitya-vibhūti*) has been shown. The remainder of the śloka now teaches her relation to the realm of play (*līlā-vibhūti*) and the servitude of Brahmā, Rudra, and the other deities dwelling within it.
+
+**“yavanikā māyā jaganmohinī” - “world-deluding Māyā is your curtain.”** The authorities say: **12. “māyāṃ tu prakṛtiṃ vidyān māyinaṃ tu maheśvaram”** - “Know Māyā to be Prakṛti and the wielder of Māyā to be the Great Lord”; **13. “indro māyābhiḥ pururūpa īyate”** - “Indra, through his powers of māyā, assumes many forms”; and **14. “daivī hy eṣā guṇamayī mama māyā duratyayā; mām eva ye prapadyante māyām etāṃ taranti te”** - “This divine Māyā of Mine, constituted of the guṇas, is difficult to cross; those who take refuge in Me alone cross over this Māyā.” That Bhagavān's Māyā which is taught by such texts is, for you, merely a curtain. A curtain prevents those outside from seeing those within and those within from seeing those outside. Yet Āḷavandār does not say that it veils Bhagavān; he calls it **jaganmohinī**, “that which deludes the world.” Its obscuring function pertains to the world, not to Him.
+
+**“brahmeśādi-suravrajaḥ sadayitas tvad-dāsa-dāsīgaṇaḥ” - “the host of gods beginning with Brahmā and Īśa, together with their consorts, is the multitude of your male and female servants.”** Consider all the upper worlds from Bhūloka through Satyaloka, and all the lower worlds - Atala, Vitala, Sutala, Pātāla and the other subterranean regions down to Rasātala and Bhogavatī; consider the many classes of gods who dwell in them; consider Brahmā, Rudra and the others who stand as chiefs over those groups; consider the divine women such as Sarasvatī, Rudrāṇī and Pulomajā (Indrāṇī), and the companies of Apsarases. All of them, males and females alike, are servants under her sovereignty.
+
+One may ask: “Is all this literally true, or is it merely poetic praise? How can such a claim be sustained?” Āḷavandār answers with **“śrīr ity eva ca nāma te” - “your very name is Śrī.”** The verbal root **śri - sevāyām**, “to resort to, serve, or seek,” explains the name: all sentient and insentient realities other than her resort to her for their very nature, continuance, and activity. Hence she is called Śrī. The authorities say: **15. “īśvarī sarvabhūtānām”** - “the sovereign Lady of all beings,” and **16. “asyeśānā jagataḥ”** - “the ruler of this universe.” Her universal sovereignty is therefore not a mere poetic exaggeration.
+
+**“bhagavati” - “O Bhagavatī.”** The Rāmāyaṇa describes Sītā as **17. “tulya-śīla-vayo-vṛttāṃ tulyābhijana-lakṣaṇām”** - “equal [to Rāma] in character, age and conduct, and equal in noble birth and auspicious marks.” In the same way, Pirāṭṭi possesses an aggregation of auspicious qualities opposed to all defect, corresponding to Emperumān's own.
+
+The *Viṣṇu Purāṇa* explains the word **Bhagavān**: **18.** “O Maitreya, the word *Bhagavān* in its primary sense belongs to the Cause of all causes. The syllable *bha* conveys support and lordship; *ga* conveys leadership, movement and creation. Complete sovereignty, power, fame, splendour, knowledge and detachment - these six are called *bhaga*. All beings dwell in Him who is the Self of all, and He dwells in all beings; this is conveyed by *va*. Knowledge, power, strength, sovereignty, energy and splendour in their completeness, devoid of every defect, are indicated by the word *Bhagavān*. Thus, O Maitreya, this great word *Bhagavān* belongs in the primary sense to Vāsudeva, who is the Supreme Brahman, and to no other. Elsewhere it is applied only secondarily or honorifically.”
+
+Accordingly, when the Lord of Śrī is indicated, the tradition says **19. “pratiśatu bhagavān aśeṣapuṃsām ...”** - “may Bhagavān [grant/protect] all persons ...”; **20. “smartavyo bhagavān hariḥ”** - “Bhagavān Hari is to be remembered”; **21. “bhagavān bhūtair bālaiḥ krīḍanakair iva”** - “Bhagavān [deals with] beings as though with children's playthings”; and **“bhagavan-nārāyaṇa”** - “O Bhagavān Nārāyaṇa.” Likewise, when she is indicated, the tradition says **“bhagavatīṃ śriyaṃ devīm”** - “the divine Śrī, Bhagavatī,” and here, **“śrīr ity eva ca nāma te bhagavati”** - “your very name is Śrī, O Bhagavatī.” Thus the title *Bhagavatī* is fully appropriate to her.
+
+**“brūmaḥ kathaṃ tvāṃ vayam” - “how can we describe you?”** Even when praising the qualities of Īśvara, the immeasurable Vedas themselves, of which it is said **22. “anantā vai vedāḥ”** - “the Vedas are indeed endless,” reach the point described by **23. “yato vāco nivartante aprāpya manasā saha”** - “from whom words turn back, together with the mind, unable to attain Him.” Their measuring rod breaks and they fall silent. You share Bhagavān's splendour in such a way that even He is included in the relation by which you are defined. How then can we, foremost among those of dull understanding, adequately speak of you? In this way Āḷavandār establishes Pirāṭṭi's *paratva*, her supremacy.
+
+**Source notes:** The transcript glosses *paripruṭan* as “leader.” It also cites Tiruneḍuntāṇḍakam 18 and Tiruvāymoḻi 10.10.6 in connection with this discussion.
+
+---
+</details>
+
+<details><summary>गोपालः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Verse**
+
+Your beloved is Puruṣottama. The Lord of serpents is Your couch and seat; Your vehicle is the Lord of birds, whose very nature is the Veda. Māyā, which deludes the world, is Your curtain. The hosts of gods beginning with Brahmā and Īśa, together with their consorts, are the multitude of Your male and female servants. And “Śrī” itself is Your very name, O Bhagavatī. How, then, can we adequately speak of You?
+
+**English Translation of the Commentary**
+
+From this too it is possible to infer that the *Stotraratna* was composed earlier. This hymn consists of only four verses. It is as though the poet thinks of himself as a little child in relation to his Mother. In the *Saundaryalaharī*, Śrī Śaṅkara Bhagavatpāda refers to himself, in the presence of the Mother, as a “Drāviḍa child.” A lengthy hymn is unnecessary for pleasing one’s mother.
+
+The number four in this hymn appears to have been adopted with regard to the four chapters of the *Śārīraka* (Brahma-sūtra). The subjects of those four chapters are, in order, brought together in these four verses with respect to Śrī Bhagavatī just as they are with respect to Bhagavān. One should recall here the teacher’s verse:
+
+> स्वशेषाऽशेषार्थो निरवधिकनिर्बाधमहिमा फलानां नेता यः फलमपि च शारीरकमितः । श्रियं तत्सध्रीचीं तदुपसदनत्रासशमनीमभिष्टौति स्तुत्यामवितथमतिर्यामुनमुनिः ॥
+>
+> “Yāmuna Muni, whose understanding is true, praises in this hymn Śrī, who is coequal with Him whose entire universe is His *śeṣa*, whose greatness is unlimited and unobstructed, who is the bestower of fruits and also the supreme fruit taught by the *Śārīraka*, and who removes the fear involved in approaching Him.”
+
+By this it is established that Īśvaratva—Lordship—belongs distributively to the divine couple together.
+
+The Ādikavi sings concerning Rāma, “because he is the beloved of Him who is the beloved of the worlds” (*lokakāntasya kāntatvāt*). He who is charming to all the worlds, the beloved of all the worlds, is the beloved of Śrī. “Your beloved” means “the beloved of all the worlds.” Your beloved is Puruṣottama. Puruṣottamatva is predicated of the Lord of Śrī: first comes the subject to be qualified, and afterward the predicate.
+
+The concluding anuvāka of the Puruṣa-sūkta says, “Hrī and Lakṣmī are Your wives” (*hrīś ca te lakṣmīś ca patnyau*). Upon seeing the pair of consorts Śrī and Bhū, and thus recognizing the accessibility of their Husband—the Puruṣa taught by the Puruṣa-sūkta—one draws near and directly addresses Him there with the word *te*, “Your”; before that point Bhagavān had been referred to only indirectly, by words such as “He.” There the wives are defined through the Husband: “Your wives are Hrī and Lakṣmī.” Here the Husband is defined through the Wife: “Your beloved is Puruṣottama,” by the same principle as the expression “Rāmānuja and the elder brother of Lakṣmaṇa.”
+
+One should also recall the verse from the *Śrīguṇaratnakośa*:
+
+> मातर्लक्ष्मि यथैव मैथिलजनस्तेनाध्वना ते वयं त्वद्दास्यैकरसाभिमानसुभगैर्भावैरिहामुत्र च । जामाता दयितस्तवेति भवतीसम्बन्धदृष्ट्या हरिं पश्येम प्रतियाम याम च परीचारान् प्रहृष्येम च ॥
+>
+> “Mother Lakṣmī! Just as the people of Mithilā regarded Rāma by thinking, ‘He is our dear son-in-law because He is Your beloved,’ so may we, here and hereafter, behold Hari through the relation He bears to You; may we approach Him, go about His services, and rejoice, adorned by sentiments whose sole savor is the proud consciousness of being Your servants.”
+
+Likewise the statements of the *Sārāvalī* should be kept in mind: “The treasure of qualities, the destroyer of sin, famous from the Puruṣa-sūkta and other texts, is declared to be the meaning of the word *Brahman*” (1.1.35), and “because, after quieting the divergent matters raised by many āgamas, Brahman is declared as possessed of Śrī” (1.1.38).
+
+Because the hymn opens with the words “Your beloved is Puruṣottama,” in the manner shown in the *Śrībhāṣya* it acquires the character of beginning with the meaning of the word *Brahman*. The exclusive fame of Puruṣottama as the giver of liberation is proclaimed by Śrīharṣa, author of the *Khaṇḍanakhaṇḍakhādya*, at the opening of the second canto of the *Naiṣadhīya*:
+
+> अधिगत्य जगत्यधीश्वरादथ मुक्तिं पुरुषोत्तमाद्यथा । वचसामपि गोचरो न यः स तमानन्दमविन्दत द्विजः ॥
+>
+> “Having then attained liberation from Puruṣottama, the Lord of the world, the brāhmaṇa attained that bliss which is beyond even the reach of words.”
+
+By this name it is indicated that the divine couple possess the power to bestow the supreme good described in the third verse—the crossing of the Vaiṣṇava path. In the *Śrīguṇaratnakośa*, the statement “The Vedāntas cross over their inquiry into reality by the footprints on the breast of the slayer of Mura” appears to say that being the Husband of Śrī is itself a distinguishing mark of Parabrahman.
+
+By saying *te*, “Your,” the poet has come near the Mother and addresses Her directly. The word *te* recalls the śruti “Your two wives.” In place of the sentence “Lakṣmī is Your wife,” addressed to Bhagavān, the words are transformed here so as to address the Mother: “Your beloved is Puruṣottama.” In the Viṣṇusahasranāma, “Śrīmān, the refuge of the three worlds,” conveys that because He possesses Śrī, the three worlds seek refuge in Him; otherwise His very accessibility would not be established. The direct reference to the person addressed by *te* is repeated at the end of the verse in the fourth pāda, “Śrī alone is Your name.” The repeated occurrence—*te, te*—both imitates the word *te* in the śruti “Hrī and Lakṣmī are Your wives” and expresses affectionate insistence by repetition.
+
+The word *Puruṣottama* is established by conventional usage (*rūḍhi*) in both the world and the Veda as a name of Bhagavān. Its primary denotation belongs to Him alone; when applied elsewhere it is secondary and figurative, based on some slight participation in His qualities. The use of the word here recalls the Bhagavad-gītā verse:
+
+> यस्मात् क्षरमतीतोऽहमक्षरादपि चोत्तमः । अतोऽस्मि लोके वेदे च प्रथितः पुरुषोत्तमः ॥
+>
+> “Because I transcend the perishable and am higher even than the imperishable, therefore I am celebrated in the world and in the Veda as Puruṣottama.”
+
+The word *prathitaḥ*, “celebrated,” in the Gītā indicates this conventional and well-established usage. “Prathita” means “well known.” His superiority consists in transcending even the liberated self denoted by *akṣara* and *kūṭastha*, and it also indicates His Lordship over both *vibhūtis*. The beings designated by *akṣara* in the expression concerning Puruṣottama belong to the *līlā-vibhūti*; the changeless, eternally free and liberated persons denoted by *kūṭastha* abide in the *nitya-vibhūti*. In the first half of the verse, the statements “Lord of serpents” and “Lord of birds,” indicating service rendered by the *nityasūris*, convey His Lordship over the eternal realm. In the second half, the declaration of His mastery over the hosts beginning with Brahmā and Īśa and their consorts conveys His Lordship over the *līlā-vibhūti*.
+
+Grammarians analyze *Puruṣottama*, like *Nāgottama*, as “the highest among persons” (*puruṣeṣu uttamaḥ*). Bhagavān Himself teaches that the conventional force of this name remains even when the two words are separated: “But the Highest Person is another, declared to be the Supreme Self, who, entering the three worlds, sustains them—the immutable Lord.” The repeated śruti of the Dahara- and Prajāpati-vidyās says: “Having attained the supreme Light, he manifests in his own form; he is the Highest Person.” The “Highest Person” there is Puruṣottama, the supreme Light, Nārāyaṇa.
+
+Śaṅkara’s commentary on the Gītā explains: He is “other than these two, the perishable and imperishable; wholly different from them; untouched by the defects of the two limiting adjuncts of the perishable and imperishable; eternally pure, conscious, and free by nature. He is the *uttamaḥ puruṣaḥ*, the most exalted Person, altogether distinct from these two, called the *Paramātman*: ‘parama’ because He is beyond the selves produced by ignorance associated with body and so forth, and ‘ātman’ because He is the inner conscious Self of all beings. Thus He is called Paramātman in the Vedāntas. He is further qualified as the one who enters the three worlds called Bhūḥ, Bhuvaḥ, and Svaḥ by His own power and sustains them, sustaining them merely by the fact of His being; He is imperishable, because no diminution belongs to Him; and He is Īśvara, the omniscient ruler called Nārāyaṇa.”
+
+Thus the name “Puruṣottama” is famous for the Lord described in this way. By showing the meaningfulness of the name through its well-known derivation, Bhagavān manifests Himself as saying, “I am the unsurpassed Lord.” The explanation runs: “Because I transcend the perishable—the aśvattha tree that is the māyā of saṃsāra—and because I am higher even than the imperishable, the seed of that tree of saṃsāric māyā, therefore, being superior to both the perishable and imperishable, I am celebrated and renowned in the world and in the Veda as Puruṣottama. Thus devotees know Me; poets also place this name in their works.”
+
+The *Bhāṣyotkarṣadīpikā* on that passage explains: “By the fame of usages in the world and the Veda such as ‘Hari alone is remembered as Puruṣottama’ and ‘He is the Highest Person,’ Bhagavān says, ‘My devotees know Me as Puruṣottama.’” At the beginning of the Ayodhyākāṇḍa it is said: “These six qualities adorn Rāghava, Puruṣottama,” thereby declaring Rāghava’s Puruṣottamatva and His possession of six extraordinary qualities that establish that name. Parāśara says, “When He became Rāghava, She became Sītā,” and “Sītā is Lakṣmī.” Even the rākṣasī, the younger sister of Rāvaṇa, when desiring Rāghava, employed the word Puruṣottama for Him. The import is that Yāmunācārya, who had asked “Who is Puruṣottama?”, might as well be told: “Ask Kālidāsa, that devotee of the Lord.”
+
+Just as Your beloved is Puruṣottama, so You are “the highest bride among women” (*nārīṇām uttamā vadhūḥ*). Thus the equality of the husband and wife is all the more complete. The Lord of serpents is the couch suited to the Lord of Śrī. The serpent-lord is both couch and lion-throne for the divine couple, while the Lord of birds is their conveyance; this is suggested by the terms “lord” and “sovereign” as employed in relation to the couch and vehicle. Once the two lovers, the divine husband and wife, have been celebrated, the natural question arises: what is the most excellent couch for them? The answer is supplied at once by the statement, “the Lord of serpents is the couch.”
+
+This couple are the supreme Yogins. Bhagavān Patañjali has formulated the principle that in the presence of perfected Yogins even beings that are mutual enemies and have an ancient, permanent hostility give up their enmity: “In his presence hostility is abandoned” (*tat-sannidhau vairatyāgaḥ*). Here the Lord of serpents and the eater of serpents dwell continually together in perfect friendship in the presence of the divine couple whom they serve. This indicates the eternally perfected yogic nature of their two Lords.
+
+The Lord of serpents becomes both couch and seat. One should recall the *Stotraratna* verse:
+
+> तया सहासीनमनन्तभोगिनि प्रकृष्टविज्ञानबलैकधामनि । फणामणिव्रातमयूखमण्डलप्रकाशमानोदरदिव्यधामनि ॥
+>
+> “Seated together with Her upon Ananta, the serpent-lord, who is the unique abode of unsurpassed knowledge and strength, in the divine interior dwelling illumined by the circle of rays from the multitude of jewels on his hoods.”
+
+The word *anantabhogin* in that verse admits two meanings. One is “upon the serpent named Ananta”; the other is “upon one whose enjoyment is endless.” Just as the pleasure and joyful experience of the couple while sitting or reclining is infinite, so the delight of Ananta himself is endless. No enjoyment that is inferior to their enjoyment deserves to be called enjoyment for him. Even if, on some occasion, one were to imagine the couple’s use of the couch or throne as having a temporal end, the delight of the serpent-lord who becomes their couch and seat is necessarily without end.
+
+A couch is generally insentient. Their couch, however, is a conscious being, omniscient and the unique abode of unsurpassed knowledge and power. There is a special convenience in having a conscious couch. While the couple recline, Ananta remains always awake, wholly intent on providing every kind of pleasure desired by the Lord and Lady whom he serves. Knowing every wish that arises in them from moment to moment, he can alter and transform his own form in whatever manner will give them comfort. His sentience is therefore advantageous.
+
+Yet a possible objection arises. The couple who bear the universe are themselves of infinite nature; if the couch is conscious, might it not experience pain from bearing such an unbearable weight? Such a difficulty would not arise for an insentient couch. A conscious being oppressed by a very great and difficult burden might, because of pain, breathe heavily and sigh. If their couch is sentient, would it not incur precisely this distress?
+
+The answer is that Ananta perpetually and effortlessly bears the entire universe upon his heads as mere sport. Because his strength is infinite, not the slightest pain can arise in him from bearing the weight of the infinite divine couple whom he serves. This is suggested in the *Stotraratna* by the words “the unique abode of unsurpassed knowledge and strength,” which declare both his knowledge and his strength to be unlimited. The word “one” in “one abode” points to the rarity of the simultaneous coexistence of the highest possible degrees of both knowledge and strength. The absence of gasping and sighing due to the pain of bearing weight is easily conceivable in a very strong insentient couch; here that same freedom from strain is present in a sentient couch through limitless strength.
+
+The beloved is the Lord of the lords of all; His Wife is the supreme Lady over the foremost of males, the sole sovereign of the worlds, the ruler of this universe. The seat of the couple who are Lords of all the worlds must therefore be a lion-throne. There is a certain grammatical difficulty in explaining the compound *Puruṣottama*. It is resolved by the grammatical explanation associated with *phaṇipati*. The commentator’s statement that such a compound is established like *nāgottama* also appears to have remained in the poet’s memory. By placing “Puruṣottama” immediately beside “phaṇipati,” the poet seems intentionally to recall that grammatical explanation.
+
+Because this couple are the Lords of both *vibhūtis*, and must continually move throughout both realms under their governance, it is natural that they should require the very best and fastest vehicle. These two are the Mother and Father of all the worlds. All afflicted beings throughout the universe, longing to cross beyond suffering, cry out intensely: “May Bhagavān protect us!” Bound by millions of terrible and difficult-to-break fetters of karma, tormented by the threefold afflictions, they long to be released from saṃsāra. They call upon this couple, the givers of that result, to free them from every bond.
+
+The divine couple have undertaken a solemn vow to relieve the distress of those who have fallen into calamity. To reach such persons with extreme speed and protect them, they naturally require a swift vehicle. One should recall the verse of the *Devanāyakapañcāśat*:
+
+> आहुः श्रुतिं विबुधनायक तावकीनामाशागणप्रशमहेतुमधीतवेदाः । आकर्णिते तदियमार्तरवे प्रजानामाशाः प्रसाधयितुमादिशति स्वयं त्वाम् ॥
+>
+> “O Lord of the gods, those learned in the Veda say that hearing of You is the means for calming all the longings of Your people. When the anguished cry of Your creatures is heard, that very hearing seems itself to command You to go and fulfil their hopes.”
+
+Likewise the *Saṅkalpasūryodaya* says (10.17):
+
+> आनेतुमात्मरभसेन समीहमानः रक्षोन्मुखं नतगृहेषु रमासहायम् । प्रायः प्रभोस्तदपृथक्स्थितिवृत्तिशक्तिं सङ्कल्पमप्युपहरिष्यति तद्रथोऽसौ ॥
+>
+> “That chariot, eager through its own impetuous speed to bring the Lord together with Ramā to the homes of those who bow to Him when He turns toward protecting them, will perhaps even outrun the Lord’s own resolve, that power which functions inseparably from Him.”
+
+Movement through the three worlds by an aerial vehicle may also be for the enjoyment of the couple. Śuka describes the household life of Kardama and Devahūti, rich in pleasures such as travel through the sky in an aerial mansion, as incomparable and desirable even to the denizens of celestial vehicles. For moving throughout all the worlds, a vehicle such as Garuḍa—exceedingly swift and capable of racing through the aerial path—is most suitable.
+
+Garuḍa, Suparṇa, is himself of the nature of the Veda. Scripture in the form of the Veda carries the divine couple, approaches our ears, and by the succession of hearing, understanding, and so forth establishes them in our hearts. The *Śrīstuti* famously sings:
+
+> शेषश्चित्तं विमलमनसां मौलयश्च श्रुतीनां सम्पद्यन्ते विहरणविधौ यस्य शय्याविशेषाः
+>
+> “Śeṣa, the minds of the pure-hearted, and the crowns of the Vedas become special couches for His sportive movement.”
+
+After praising Śeṣa as their couch, it is therefore entirely fitting to indicate also the couch constituted by the crown of the Vedas by praising Suparṇa, who is himself of that nature.
+
+“**Māyā, the deluder of the world, is the curtain.**” The husband and wife are mutually enchanting, eternally youthful, treasuries of beauty. It is therefore appropriate, after speaking of the couch and vehicle that facilitate their private and outward sports, to speak of a curtain. By describing their reclining and sportive movements, the verse suggests, in the manner explicitly stated in the final verse—“all those other forms in which He sports at pleasure are said to be tightly embraced by Your corresponding forms”—that the eternally united couple generally remain in close embrace.
+
+It would be wholly improper for the public to behold them, or the divine bodies in which they thus sport. All people are blind with respect to the vision of this couple. Māyā, which conceals Bhagavān’s true nature, becomes a curtain and renders people endowed only with fleshly eyes entirely incapable of seeing them; it thus completely conceals the close embraces and other intimate sports of the couple. The Bhāgavata says, “covered by the curtain of Māyā” (*māyā-yavanikācchannam*). The Śvetāśvatara says, “and at the end there is the cessation of the cosmic Māyā” (1.10), describing Māyā as *viśvamāyā*, the cosmic illusion that conceals from the minds and eyes of the people of the world.
+
+The curtain celebrated in this verse is precisely that cosmic Māyā, the deluder of the whole universe. There is no one in the world who has not been concealed by that obscuring power of Māyā. Since the divine couple are veiled by Yogamāyā, those whose knowledge has been carried away by Māyā have no possibility of witnessing their sports. But when those who have conquered Māyā and whose minds are pure attain the path of vision, there is no impropriety in their beholding these divine sports. Indeed, the minds of such pure persons themselves become couches for the couple’s sport, just like the previously mentioned Lord of serpents and the crown of the Veda; this is what the earlier-cited verse of the *Śrīstuti* sings. In the sports of this spiritual couple, which consist solely in states of knowledge overflowing with knowledge and bliss, not even the faintest trace of materiality can reasonably be suspected.
+
+“**The host of gods beginning with Brahmā and Īśa.**” The first half of the verse has described the eternal *vibhūti* and the couple’s Lordship over it; it has also explained that, although that realm is self-luminous, it does not appear to a world whose knowledge has been stolen by Māyā. Now, in the *līlā-vibhūti*, the chief gods beginning with Brahmā and Īśa and their queens are said to fall within the governance of the divine couple, and all of them are declared to be their servants.
+
+At the outset of the first half, the *śeṣatva*—the status of being wholly for the Lord—of Śeṣa, the foremost among servants, was stated. The same *śeṣatva* was attributed to the Veda, which is authoritative like a sovereign and governs the world, by saying that it becomes the vehicle that brings the Lord near to our understanding. The *śabda-brahman*, Brahman in the form of sacred sound, carries us near to Parabrahman. The Śrī Bhāgavata says: “One who is thoroughly grounded in the Brahman of sound attains the Supreme Brahman”; and again: “If one is immersed in the Brahman of sound but does not become immersed in the Supreme, his labor is fruitless—like that of one who tends a cow that gives no milk.”
+
+By describing the divine couple as objects of worship even for all the gods beginning with Brahmā and Īśa, their being objects of worship for human beings and others follows *a fortiori*. In the third verse, with the express word *nṛṇām*, “for human beings,” it is sung that ordinary human beings may attain the four kinds of fruits through worship of this couple, and that without them those fruits cannot be attained. The sūtra indicating that śāstra has human eligibility as its immediate field is also suggested by the word *nṛṇām*. Yet beyond humans, the first verse’s third pāda also suggests the *Devatādhikaraṇa* and the two adhikaraṇas beginning with the *Madhvadhikaraṇa*, which establish that even the chief gods must worship the Supreme for liberation.
+
+Regarding those inner selves also, the *Ahirbudhnya* statement declares that servitude alone is their essential nature:
+
+> दासभूतास्स्वतस्सर्वे ह्यात्मानः परमात्मनः । अतोऽहमपि ते दासः इति मत्वा नमाम्यहम् ॥
+>
+> “All selves are by their very nature servants of the Supreme Self. Therefore, thinking ‘I too am Your servant,’ I bow down.”
+
+The universal teachers headed by Brahmā and Śiva clearly proclaim this truth. By themselves practicing steadfastness in service, which is their very nature, they also teach us, so that we may be established in that conduct. The collective word *vraja*, “host,” shows that all the gods and their queens, without regard to the many gradations of rank among themselves, form one undifferentiated body of servants in relation to the divine couple. Brahmā and the other gods, though possessing numerous degrees of superiority and inferiority among themselves, are without distinction members of the single class consisting of servants of the divine pair. This is precisely what is suggested by the quoted *Ahirbudhnya-saṃhitā*: because all selves are servants by nature, Mahā-īśvara too proclaims his own natural servitude in the same universal manner.
+
+“**Together with their beloved consorts.**” They are not merely male servants; their wives too are female servants. All the gods, together with their beloved wives, become as households devoted with the highest reverence to this service. The whole assembly of gods is a company of male servants, and the whole assembly of their beloved wives is a company of female servants.
+
+Parāśara says:
+
+> देवतिर्यङ्मनुष्येषु पुंनामा भगवान् हरिः । स्त्रीनाम्नी श्रीश्च विज्ञेया नानयोर्विद्यते परम् ॥
+>
+> “Among gods, animals, and human beings, whatever bears a male designation is to be understood as pertaining to Bhagavān Hari, and whatever bears a female designation as pertaining to Śrī; there is nothing beyond these two.”
+
+Thus, when speaking in terms of male and female participation, Parāśara appears to assign all males to Hari and all females to Lakṣmī. Yet even though husband and wife are distinguished in this way, all women and all men are servants of the two together, without division. The *Śrīviṣṇucittīya* commentary explains that verse: “Although everything has the nature of both, particular entities such as meaning and speech are described as belonging to one or the other because of a special predominance of orientation.”
+
+In the phrase “among gods, animals, and humans,” gods and humans, who possess eligibility for śāstra, are mentioned together with animals, which do not. Thus the essential nature of all living beings—whether qualified or unqualified for scriptural observance—is service to the divine couple. The śruti describing the praṇava says:
+
+> अकारेणोच्यते विष्णुः उकारो लक्ष्मिवाचकः । मकारस्तु तयोर्दासः इति प्रणवलक्षणम् ॥
+>
+> “The letter *a* denotes Viṣṇu; the letter *u* denotes Lakṣmī; the letter *m* is the servant of those two. Such is the meaning of praṇava.”
+
+It thereby teaches, without distinction, that all women and men are servants of both. This is made explicit here by speaking of service to Lakṣmī, who is directly addressed in the verse. Even if only “the company of servants” had been said, the female servants, the beloved wives of those male servants, could already have been included in that group. By explicitly adding “female servants,” however, the verse makes absolutely clear that, without counting the distinction between male and female, all divine selves are servants of both members of the divine couple.
+
+“**And Śrī alone is Your name.**” The excellence of Śrī and of Her Husband has been stated in their joint status as Lords to whom both *vibhūtis* are subordinate. That excellence is common to both. Here, however, Her excellence is expressed by the very name *Śrī*. Through this name Her unique character as *puruṣakāra*, the mediating and recommendatory Mother, is taught; and through that character even an additional excellence of Bhagavān is revealed. Śrī possesses the threefold forms (*ākāras*), while Bhagavān possesses two. The ancient derivations of the word *Śrī* teach many meanings.
+
+One recalls the *Ahirbudhnya-saṃhitā* (21.8):
+
+> शृणाति निखिलान् दोषान् श्रीणाति च गुणैर्जगत् । श्रीयते चाखिलैर्नित्यं श्रयते च परं पदम् । श्रयन्तीं श्रीयमाणां च शृण्वतीं शृणतीमपि ॥
+>
+> “She removes all faults; She enriches the world with virtues. She is eternally resorted to by all; She Herself resorts to the Supreme Abode. She is one who seeks refuge, one who is sought as refuge, one who hears, and one who destroys [faults].”
+
+The relevant verbal roots include *śrīṅ sevāyām* (“śrīṅ, in the sense of service”), *śṛ vistāre* (“śṛ, to expand”), *śṛ hiṃsāyām* (“śṛ, to destroy”), and *śru śravaṇe* (“śru, to hear”). Everything living beings require for their protection is conveyed by these roots. Although Bhagavān is described in the Rāmāyaṇa as “the Śrī of Śrī” (*śriyaḥ śrīḥ*), the bare name “Śrī” belongs to Śrī Herself alone.
+
+All other exalted persons receive their excellence and honor precisely by being preceded by the honorific *Śrī*, which is Her name. It is well known that Śaṅkara, the four-faced Brahmā, and others are styled *Śrī-Śaṅkara*, *Śrī-Caturmukha*, and so forth. In an expression such as “the new incarnation of Śrī Śaṅkarācārya,” it would not be possible to replace *Śrī* with “Umā” or some other name; expressions such as “Umā-Śaṅkarācārya” do not occur. Thus the greatness of Śrī becomes evident through the derivation of Her name alone.
+
+Whatever greatness belongs, through its denotation, to a name belongs to the bearer of that name. Yet the totality of Her greatness is beyond the reach of speech and mind. On hearing the word *Śrī*, many questions arise: By whom is She resorted to? Whom does She resort to? For what purpose is She resorted to? What does She hear? Whom does She cause to be heard? What does She destroy? Whom does She prosper or enrich? These questions are answered through the traditional derivations and etymologies. By the principle of non-restriction, She is resorted to by everyone for every desired fruit; She destroys and removes all faults of those who seek Her; and She enriches those who seek Her with every virtue. Śrī is the very embodiment of *śreyas*, the highest good; and the goods She gives are, without restriction, all forms of *śreyas*. By the vocative *bhagavati*, “O Bhagavatī,” it is also suggested that the word *Bhagavat* applies to Her in its primary sense, just as it does to Bhagavān.
+
+“**How can we speak of You?**” How could we describe You and Your greatness as they really are? Because this occurs in a context of praise and within a hymn, *brūmaḥ*—“we speak”—must be understood as “we utter words of praise.” The present passage declares the inability to praise adequately, and the following verse explicitly develops that theme. Thus, of the four verses, two are devoted to establishing the incapacity of the poet’s praise. Yet even those verses are themselves supreme praise, precisely because they express the extremity of Her greatness.
+
+The first verse is intended to correspond to the subject matter of the first chapter of the *Śārīraka*. By “the beloved of Śrī” and “Puruṣottama,” the meaning of the word *Brahman* is stated. In the sentence that forms the topic of the *janmādi* sūtra, the reality into which “all beings that have arisen enter” and which is attained as the supreme goal in liberation is the pair Lakṣmī-Nārāyaṇa, constituting the reality of Īśvara. Lordship, *śeṣitva*, being the object to be attained, and the other divine attributes belong to both members of the couple together. All these attributes of Īśvara are *vyāsajya-vṛtti*—properties that reside jointly in the pair.
+
+The statement “The twofold *vibhūti* is indeed the *śeṣa* of Her and of Me” (*asyā mama ca śeṣaṃ hi vibhūtir ubhayātmikā*) explicitly teaches, as do the three first pādas of the present verse, that both *vibhūtis* are subordinate to them jointly. Service to these two alone is the essential nature of all selves—eternally free, liberated, and bound. Even in liberation, *kaiṅkarya* performed with the delight of the divine couple as its sole purpose is the overflowing form of bliss.
+
+By stating that the Lord of birds, whose nature is the Veda, carries Them close to our understanding, the *Śāstrayonitvādhikaraṇa* is summarized. In the reason “because scripture is the source,” the intended sense is “because scripture alone is the source.” Without the exclusivity of scripture as source, *śāstrayonitva* would not be established, according to the principle that scripture has purpose only in relation to what is not otherwise known.
+
+By “Māyā, the deluder of the world, is the curtain,” the obstacle to attaining the divine couple who are the supreme goal is stated. This Vaiṣṇavī Māyā, constituted of the guṇas, is difficult to cross. “Those who take refuge in Me alone cross this Māyā”: only through *prapatti* to Brahman can cosmic Māyā be brought to an end. The third pāda summarizes the *Devatādhikaraṇa* and the *Madhvadhikaraṇa*.
+
+**Summary of Āccān Piḷḷai’s Explanation**
+
+We now gather the essential points from the commentary of the ācārya Āccān Piḷḷai, famed as *Abhayapradānarājaputra*.
+
+**(1)** In the *Stotraratna*, following the saying “The worship of Bhagavān comes first, preceded by worship of the guru,” Yāmunācārya performs *guruvandana* in three verses. The guru praised there is Muninātha, his *prācārya*—the teacher of his teacher—not his immediate ācārya. Muninātha was the first revealer for us of our system, which destroys all darkness and rests upon both the Sanskrit and Drāviḍa Vedāntas. Hence those who know the tradition say that the teaching “arose first with Nātha and then spread.” When, in the mental act of remembering the guru-paramparā, both the immediate ācārya and the *prācārya* are simultaneously present to the mind, the rule is followed: “When ācārya and prācārya are together, one should approach the ācārya for reverence, but the other forbids it.” Accordingly, here the *prācārya* is praised while the immediate ācārya is not separately praised.
+
+**(2)** In the final verse of the Bālakāṇḍa of the Rāmāyaṇa, Sītā is described as “the daughter of the highest king” (*uttama-rāja-kanyā*), and Śrī is given there as the comparison in the phrase “the mighty Lord, like Viṣṇu together with Śrī, the Lord of the immortals.” Śrī Herself descended as Sītā when Bhagavān descended as Rāghava. It is appropriate that the “highest king’s daughter” should have Puruṣottama alone as her beloved; this is suggested right at the opening of the hymn.
+
+The liberated soul says, “I am a maker of verses” (*ahaṃ ślokakṛt*): in liberation, composing and singing verses about Brahman occurs as an overflow of bliss. In the same way, the ācāryas, who are comparable to liberated beings even here, pass their days in a state like liberation itself by composing and singing verses on Uttamaśloka, the Supreme Lord.
+
+**(3)** Just as the *Stotraratna* is a guide showing the proper path for all hymns to Bhagavān, this *Catuḥślokī* is the guide for all hymns to Śrī.
+
+**(4)** The Śvetāśvatara passage, “He who first fashioned Brahmā and who indeed transmitted the Vedas to him,” teaches that Bhagavān is the creator of the four-faced Brahmā. The declaration “Whomever I desire, I make him fierce (*ugra*)” teaches that Īśa, called Ugra, becomes entitled to the office of Rudra by the gracious glance of Śrī. At the end of the *Viṣṇu Purāṇa*, verses that explain the meaning of every syllable of the word *Bhagavat* and establish its primary reference to Bhagavān are cited by the ācārya when commenting on the vocative *bhagavati* in the fourth pāda. Whatever belongs to the husband belongs also to the wife. The principle stated by Bhaṭṭapāda is well known: “Because You are included within Him, even the śruti does not speak of You separately.”
+
+That all conscious selves are *śeṣas* of the divine couple has been established by all trustworthy teachers. In the opening benedictory verse of the *Śrībhāṣya*, the prayer “May my understanding, in the form of devotion, be fixed upon the Supreme Brahman, Śrīnivāsa” expresses, in the commentator’s intention, devotion toward Bhagavān together with the ever-present Śrī, because the object named is Śrīnivāsa, “the abode of Śrī.” The *Śrutaprakāśikā* concludes that the devotion prayed for there is *sādhana-bhakti*, devotion as a means. Thus the fourth pāda of the present verse may be understood as dealing with the means of devotion taught in the third chapter and the first portion of the fourth chapter of the *Śārīraka*.
+
+“**The Lord of serpents is the couch.**” The Lord of serpents becomes a *paryaṅka*, a couch. The Upaniṣads, in the Sadvidyā and elsewhere, are well known to teach that whenever we enter deep sleep each day, Bhagavān dwelling in the cave of the heart becomes the couch for our bare self, while we are devoid of the recollection of connection with body, senses, and so forth. In the sūtra “Its absence is in the nāḍīs, because of that śruti, and in the Self also,” all commentators understand the phrase “and in the Self” as declaring the indwelling Supreme Self in the heart to be the couch-like locus of deep sleep. They indicate that the sūtrakāra’s wonder at the boundless compassion and parental tenderness manifested by Bhagavān in thus becoming the soul’s resting place is expressed by the small word *ca*, “and.”
+
+The *hitā* nāḍīs, the fleshy enclosure of the heart called the *purītat*, and the indwelling Paramātman in the heart all become, in different senses, “places of deep sleep” for the bare jīva whose connection with body and other instruments—the bondage that produces saṃsāra—has for the time been forgotten. All commentators illustrate the three by the analogy of palace, bedstead, and couch. Of these three, Paramātman alone is directly the place of deep sleep; the other two are so called because they lead to Him as a path. The *Śrībhāṣya* states plainly: “Brahman alone is directly the place of deep sleep.” Thus He Himself becomes our couch for sleep.
+
+Through countless births in saṃsāra, every night without fail, Bhagavān has graciously become our couch in the common condition of sleep. Following the principle “a benefit received must be reciprocated,” the Lord of serpents, who is our ācārya in the path of *śeṣatva* and leads us to its practice, becomes a couch for Him eternally, from beginningless and endless time, so that all of us may be freed from our debt. Although this specific service is assigned to Śeṣa alone, nevertheless in the supreme abode all *nityas* and *muktas* share completely in the savor attained by the direct performer of every service performed by any other servant. This follows the declaration of the Gadyas that their single relish is “unlimited *śeṣatva* toward Him.”
+
+The “seat” mentioned in the verse is the lion-throne called the *paryaṅka* taught in the Kauṣītaki *Paryaṅka-vidyā*, upon which Bhagavān sits together with Kamalā. At times when Bhagavān moves from place to place, Śeṣa regularly assumes the form of His sandals, the means of locomotion. In this way Śeṣa also becomes a vehicle carrying Bhagavān near to His devotees.
+
+The coronation of the sandals as sovereigns of Kosala is, in a sense, the coronation of Lakṣmaṇa. Rāma had said:
+
+> यदि राज्यस्य हेतोस्त्वमिमां वाचं प्रभाषसे । वक्ष्यामि भरतं दृष्ट्वा राज्यमस्मै प्रदीयताम् । उच्यमानोऽपि भरतो मया लक्ष्मण तत्त्वतः । राज्यमस्मै प्रयच्छेति बाढमित्येव वक्ष्यति ॥
+>
+> “Lakṣmaṇa, if you speak these words because of the kingdom, then when I see Bharata I shall tell him, ‘Let the kingdom be given to this Lakṣmaṇa.’ If I tell Bharata truly, ‘Give him the kingdom,’ he will certainly say, ‘So be it.’”
+
+That word of Rāma was made true by the event in which the sandals were consecrated as rulers. Śeṣa’s descent as Lakṣmaṇa is well known. Śeṣa is Lakṣmaṇa, and Śeṣa is also the pair of sandals; therefore, in truth, the consecration of the sandals is also the consecration of Lakṣmaṇa.
+
+In the *Stotraratna* verse “By becoming Your residence, couch, seat, sandals, garment, pillow, protection from rain and sun, and so forth…,” the word “residence” denotes the lion-throne taught in the *Paryaṅka-vidyā*. In the Drāviḍa hymn of Saromuni that forms the source of that *Stotraratna* verse, the explicit word “lion-throne” occurs in place of “residence.” The further services mentioned in those two sources but not expressly mentioned in this verse of the *Catuḥślokī* are intended to be included here by implication.
+
+The word “vehicle” can, by the *madhyamaṇi-nyāya*—the principle of a central jewel connected to what lies on both sides—be construed both with the Lord of serpents and with the Lord of birds. It appears to have been placed precisely for that purpose: last among the words referring to the serpent-lord and first among those referring to the bird-lord. In the *Pādukāsahasra*, the sandals are repeatedly entreated to carry Bhagavān to His devotees.
+
+“**The vehicle is the Lord of birds, whose nature is the Veda.**” The Upaniṣads, which form the final portion of the Veda, fall auspiciously into our ears and, by producing knowledge of their meaning, carry the nature of Bhagavān into the closest proximity of our understanding. Bringing Him near to the intellect is the primary sense; this is precisely the purpose of the Vedāntas, the Upaniṣads. The prefix *upa-* denotes nearness.
+
+Bhagavān Suparṇa, Garuḍa, whose nature is Veda and Vedānta in the form of *śabda-brahman*, descends through ākāśa, whose distinctive quality is sound, and by our good fortune falls from the honey-sweet tip of the ācārya’s tongue into our organ of hearing—the portion of space enclosed by the conch of the ear. The word *vihaga* means a bird that moves through the sky: “Birds fly in the sky only according to their own capacity,” says Sūta with humility at the beginning of his narration of the Bhāgavata, acknowledging the limits of his power. One who goes through the sky is a *vihaga*; the sovereign of such birds is *Vihageśvara*.
+
+Your beloved is the Lord of the universe and the ruler of all selves. The Lord of serpents, Ahīndra, Ahīśvara, is Your couch and also the lion-throne that becomes Your seat. For the *mumukṣus*, who are His subjects, Śeṣa descends as their own guide and ācārya in forms such as Lakṣmaṇa and other teachers; in that sense too he is an ācārya-vehicle.
+
+The sage says:
+
+> बाहुं भुजगभोगाभमुपधायारिसूदनः । अञ्जलिं प्राङ्मुखः कृत्वा प्रतिशिश्ये महोदधेः ॥
+>
+> “The destroyer of enemies, placing beneath his head an arm resembling the coil of a serpent, joined his palms facing east and lay down by the great ocean.”
+
+By this simile the sage suggests that Śeṣa serves Bhagavān as a pillow when He lies on the shore of the sea. Near the end of the first act of the *Uttararāmacarita*, Rāma says to Sītā:
+
+> आविवाहसमयाद्गृहे वने शैशवे तदनु यौवने पुनः । स्वापहेतुरनुपाश्रितोऽन्यया रामबाहुरुपधान एष ते ॥
+>
+> “From the time of our marriage, at home and in the forest, in youth and afterward, this arm of Rāma has been your pillow for sleep, never resorted to by another.”
+
+One may note that, in accordance with the sage’s verse recited at the occasion of Rāma’s reclining, Rāma seems to have remembered His own arm as resembling the body-coil of Śeṣa.
+
+Śeṣa’s service as an umbrella protecting from rain and sun is described when Vasudeva carries Kṛṣṇa from Kaṃsa’s prison to Gokula through pouring rain: “Śeṣa followed, warding off the rain with his hoods.” Because Lakṣmī’s perpetual presence on Bhagavān’s chest in the form of eternal union is always established, even when Bhagavān assumed in the Vāmana incarnation the external dress of *brahmacarya*—which is radically opposed to household life—He concealed Śrī on His chest by His own Māyā-power with the black antelope skin that is the recognized emblem of that āśrama. Parāśara says: “Covering with the black antelope skin Śrī who dwelt upon His chest.”
+
+The expression “dwelling upon the chest” indicates that She remained firmly hidden in that very place even when Her Husband assumed the state of a celibate student. It is as though She says: “Never will I abandon You; I am incapable of leaving You even for a moment; may there never even arise an occasion for separation.” Even had Bhagavān said, “Remain away for a short time,” She, saying “I cannot endure separation even for a moment,” did not move away from His breast. Therefore, even in the stage described as “He became an ordinary child,” since He remained united with Her, it is proper to say that Śeṣa’s umbrella-service was rendered to both of them. In the supreme abode, when Śeṣa becomes their couch and lion-throne, his service as their umbrella is displayed before the entire assembly of *nityas* and *muktas*.
+
+The Śrīsūkta and related texts; the concluding Puruṣa-sūkta statement “Hrī and Lakṣmī are Your wives”; and śrutis such as “through Śraddhā the god attains godhood” are scriptural authorities teaching Lakṣmī’s status as supreme reality together with Her Husband. These texts carry the true nature of the Śrī-tattva near to our ears.
+
+“**Śrī alone is Your name.**” The simple word *Śrī* is Your name alone. According to the ancient derivational verse already cited, the word *Śrī* does not merely indicate in You a fullness of qualifying excellence; it is, uniquely and conventionally, Your very name. All other persons who possess greatness acquire auspiciousness and greatness only when their names are preceded by the honorific word *Śrī*, which is itself Your name.
+
+Bhagavān says in the Gītā:
+
+> यद्यद्विभूतिमत् सत्वं श्रीमदूर्जितमेव वा । तत्तदेवावगच्छ त्वं ममतेजोंशसंभवम् ॥
+>
+> “Whatever being is possessed of glory, endowed with Śrī, or mighty, know each such thing to have arisen from a fraction of My splendor.”
+
+Thus Bhagavān teaches that the greatness of every great being arises from a portion of His splendor. But when Rāvaṇa asks, in effect, whence Bhagavān’s own immeasurable splendor comes, the sage, through the mouth of Mārīca, says: “Immeasurable indeed is the splendor of Him whose wife is that daughter of Janaka.” In this way the sage traces that splendor to the fact that He is Your Husband.
+
+Śūrpaṇakhā too, following Mārīca’s teaching that Sītā is the source of such greatness, proclaims in Rāvaṇa’s court after his return from Mārīca’s hermitage:
+
+> यस्य सीताभवेद्भार्या यं च हृष्टा परिष्वजेत् । अतिजीवेत्स सर्वेषु लोकेष्वपि पुरन्दरात् ॥
+>
+> “He whose wife Sītā becomes, and whom She joyfully embraces, would outlive and surpass even Indra among all the worlds.”
+
+The ācāryas have graciously explained in the commentary on the *Catuḥślokī* that all other persons are designated as great and auspicious only when preceded by *Śrī* as an honorific. All of this is intended by the portion of the first verse, “Śrī alone is Your name.” The restrictive particle *eva* in *śrīr ity eva* declares the exclusivity of *Śrī* as Her name and denies that it functions for others as anything more than a prefixed honorific. The syntax may also be understood as “Śrī indeed is Your very name.” For others it is merely a prefix placed before their respective names. Their greatness and auspiciousness arise precisely from the use before them of the word *Śrī*, which is Your name.
+
+In the *Śrīstava*, the address “O Śrī, O Devī, Mother of all the worlds! We desire to praise You” uses the bare name Śrī itself in direct address in order to display Her unsurpassed greatness. “How can we speak of You?” then means: how can the unsurpassed greatness conveyed by Your very name Śrī be correctly described by us? It expresses the impossibility of praise in the strict sense—praise that accurately sets forth the true nature and qualities of its object.
+
+The word “we” should be understood in the spirit of the *Yādavābhyudaya* verse:
+
+> यदेकैकगुणप्रान्ते श्रान्ता निगमवन्दिनः । यथावद्वर्णने तस्य किमुतान्ये मितम्पचाः? ॥
+>
+> “When even the Vedas, His bards, grow weary before reaching the limit of a single one of His qualities, how much more incapable are others—poor, meager speakers like us—of describing Him as He truly is?”
+
+Thus “we” means “we who are but *mitampacāḥ*, persons of very limited capacity.”
+
+**End of the commentary on Verse 1.**
+
+---
+</details>
 </details>

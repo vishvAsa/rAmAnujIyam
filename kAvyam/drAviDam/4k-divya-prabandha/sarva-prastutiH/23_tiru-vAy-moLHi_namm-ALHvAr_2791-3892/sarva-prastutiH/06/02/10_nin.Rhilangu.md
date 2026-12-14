@@ -273,4 +273,9 @@ emperumAn said “Leave that aside; Have I not eliminated your hesitation and wo
 - *AychchiyOmE* – We who don’t even know the difference between left hand and right hand.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நின்றிலங்கு முடியினாய்! இருபத்தோர் கால் அரசு களைகட்ட வென்றி நீள் மழுவா! வியன் ஞாலம் முன் படைத்தாய் ! இன்றிவ்வாயர் குலத்தை வீடுய்யத் தோன்றிய கருமாணிக்கச் சுடர்! நின் தன்னால் நலிவே படுவோம் என்றும் ஆய்ச்சியோமே. Verse. O you of the standing, shining crown! O you of the long victory-axe, [with which, as Paraśurāma,] you weeded out the kings [of the earth] twenty-one times! O you who of old created the wondrous world! O dark-sapphire radiance who this day appeared for the salvation-and-flourishing of this cowherd-clan! We — cowherd-women that we are — are ever doomed to suffer torment (nalivu) at your [hands]! Commentary. (நின்றிலங்கு) All her sulking (ūṭal) [now] dispelled — both by the Lord's beauty and by the boundless despondency born of parting from him (sva-viśleṣa-janitaniravadhikāvasāda) — she speaks of the beauty of him who [thus] ensnared her, and of his qualities of valour, compassion, tender love, and the rest (śaurya-kāruṇya-vātsalyādiguṇa); [and she says:] being [thus] full of qualities (guṇavān), yet by successions of separation (viśleṣa-paramparā) you have ever tormented us [thus] and gone [your way]. Born cowherd-women [as we are], what we have suffered at your hands — you, who know not the anguish (vyasana) that those parted from you suffer, know [it] not — so she says.
+</details>
 </details>

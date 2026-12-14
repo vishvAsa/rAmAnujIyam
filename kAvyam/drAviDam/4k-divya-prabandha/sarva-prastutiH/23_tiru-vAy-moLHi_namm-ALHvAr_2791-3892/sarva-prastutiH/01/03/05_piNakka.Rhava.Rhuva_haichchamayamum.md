@@ -377,4 +377,24 @@ Similar to nampiLLai‘s vyAkyAnam.
   - Through holding on to the principle explained by him in charama slOkam.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The Bhagavān — beginningless, endless, of measureless auspiciousness — who, dispelling dispute, expounded the [true] path having weighed the six [rival] systems: standing in the path of humble austerity [devotion], pluck out the weeds of the outer paths, and, that even the least residue [of attachment] within you may vanish, know Him by taking up the very knowledge of Him [that He Himself gave]. (Piṇakkaṛa) ‘When there are such conflicting positions, how is one to ascertain the truth?’ To this: so that this conflict between the six hostile systems and the favourable followers of the Veda might be resolved, He Himself — endowed with all auspicious qualities such as innate omniscience — graciously declared in the Śrī Gītā both
+
+that He alone is the One made known by all the Vedas together with their auxiliaries, and that, since the other systems  contradict  the  Veda  —  which,  being  of superhuman origin, is flawless — those systems are no valid authority. Thus our Lord, possessed of this great quality of having made the Veda’s meaning plain exactly as it is, [bids you]: standing firm in the discipline of devotion (bhakti-yoga), cut away the weeds that are material objects and give up attachment to them. ‘How is one to give them up?’ By the Śrī Gītā that He graciously gave, realise Him who is the very embodiment of all auspicious qualities, and thereby give up attachment to all else, he says. TRANSLATOR’S NOTE The remedy for doubt is the Bhagavad-Gītā, where the Lord Himself settles the question by declaring (as at Gītā 15.15, ‘I alone am to be known by all the Vedas’) that the whole Veda converges on Him. The “six rival systems” are the non-Vedic schools; the “weeds” are sense-objects choking the field of devotion.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The Beginningless Blessed One, of innumerable excellences, has taught the rightful way that dispels the conflict of the six systems. Stand upon the path of reverent, disciplined devotion; cast away outside paths, and, with the understanding given by Him, dry up attachment until none remains.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The fifth verse removes the objection that, because the Lord is remote, He is difficult for those who seek refuge. As graciously taught in the Bhagavadgītā, the Āḻvār enjoins resorting to the Lord through *bhakti-yoga*.
+
+**Vyākhyāna:** “Dispelling contention”: He is the supremely generous teacher who expounded the Vedic path through reflection so that conflict—arising from the mutual opposition of the six systems and the Vedic doctrine—might be resolved. “Beginningless, endless, Blessed Lord”: He has no end, is the origin of everyone, and is naturally full of knowledge and other auspicious qualities, free from every defect. This establishes His supreme reliability (*āptatama*), so that what He teaches may be believed. “The reverential path ...”: Practise *bhakti-yoga* without interruption, cast off opposing external objects, and relinquish even the lingering taste for them together with its latent traces. Although devotion itself is delightful to the devotee, it is called the “path of austerity” (*tava-neṟi*) because the Lord regards the devotee's hardship as burdensome. “Understanding through His knowledge” may mean knowledge of Him assuming the form of devotion, or knowledge of the means taught by Him in the final teaching (*carama-śloka*) of the Gītā.
+</details>
 </details>
