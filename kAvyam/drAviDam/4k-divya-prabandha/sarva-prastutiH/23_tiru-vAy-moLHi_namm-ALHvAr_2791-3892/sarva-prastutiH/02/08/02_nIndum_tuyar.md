@@ -292,4 +292,22 @@ Where did we see him eliminating sorrows and bestowing joy?
 - *puNarppu* – relationship with bhagavAn. The connection with his divine feet will remove the sufferings and also bestow the blissful result \[of service to bhagavAn in paramapadham\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நீந்தும் துயர்ப்பிறவி யுட்பட மற்றெவ்வெவையும், நீந்தும் துயரில்லா வீடுமுதலாம், பூந்தண்புனல் பொய்கை யானை இடர் கடிந்த, பூந்தண்துழா யென் தனிநாயகன் புணர்ப்பே. Verse. For [all] the sufferings — including the grief-laden birth one must swim across — and for everything else besides, He is the cause of that Release which is free of the grief one must swim through; He of the cool, beautiful tuḷasī, my sole Master who drove away the distress of the elephant in the flower-cool watered pond: [that Release is] his contriving. Commentary. (நீந்தும்) This expounds the phrase “He is the cause of Release.” The cause of liberation (mokṣa) — which is free of all measureless suffering, of birth, old age, death, and the rest (janma-jarā-maraṇādy-aparimita-samasta-duḥkha-rahita) — is connection (sambandha) with the Lord. And where have we seen this? — In the case of the noble elephant-king (Śrī-Gajendra), we have seen it — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Union with my unique Lord—He whose cool flowering tulasī is lovely, who ended the suffering of the elephant in the cool lotus pond—makes one cross sorrowful birth and all that attends it and grants liberation without suffering.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Explaining “beginning with liberation” in the preceding verse, he teaches that not only the Lord Himself but the very relationship with Him is capable of bestowing liberation.
+
+**Vyākhyāna:** “Crossing sorrowful birth”: His relationship is the cause of liberation, where birth, death and the other painfully difficult conditions are wholly absent. “The elephant in the cool pond”: The surpassingly delightful Lord rescued the elephant Gajendra from the distress inflicted by a crocodile in a pond of cool, flowering water. He likewise claimed me for His own exclusive service. The deliverance of Gajendra is mentioned here as a concrete illustration of His power to rescue those who approach Him.
+</details>
 </details>

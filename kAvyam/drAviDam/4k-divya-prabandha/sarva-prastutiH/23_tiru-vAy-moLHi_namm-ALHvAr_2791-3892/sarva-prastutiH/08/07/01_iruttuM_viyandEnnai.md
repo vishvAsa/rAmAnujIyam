@@ -256,4 +256,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kaNdu koNdE* – Just as parents would lovingly keep seeing their child who survived a great disease, emperumAn is seeing AzhwAr as he escaped the suffering he went through in thiruvAimozhi 8.5 “*mAyak kUththA*“.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இருத்தும் வியந்தென்னைத் தன் பொன்னடிக் கீழென்று அருத்தித்தெனைத்தோர் பல நாளழைத்தேற்குப் பொருத்தமுடை வாமனன் தான் புகுந்து என் தன் கருத்தையுற வீற்றிருந்தான் கண்டுகொண்டே. Verse. To me, who for I-know-not-how-many long days had implored him, "Marvellously seat me beneath your golden feet!", the fitting (poruttamuḍai) Vāmana himself entered and, [taking me] to himself, sat enthroned within my mind, having found and claimed me. Commentary. (இருத்தும் வியந்து) Thus [the Lord] enters my heart. As if [to say] "all that I suffered in parting from you is as nothing," he himself, having been afflicted (vyasana) in parting from me, somehow found and claimed me, entered, and abode in fullness (paripūrṇa). What manner of loving nature (praṇayitva) is this in one [like him]! And it was of this very One — not another — that I [wrongly] said, "Is this [your] fitness?" — so he says.
+</details>
 </details>

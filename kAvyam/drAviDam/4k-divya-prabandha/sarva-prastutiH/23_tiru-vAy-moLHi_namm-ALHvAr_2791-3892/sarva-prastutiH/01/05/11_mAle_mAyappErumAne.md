@@ -446,4 +446,26 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam
 jIyar thiruvadigaLE charaNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+‘O Māl! O Wondrous Lord! O great Wondrous One!’ — crying thus again and again, mounting into love-madness, by Māl’s own grace, Śaṭhakōpan of enduring Kuṛugūr: these ten that fell within the thousand the milk-sweet Tamil singers of melody, the devotees, extol — for those able in them, there is no grieving. · phala-śruti · (Mālē) Though one were to speak, for the whole span of Time, of the wondrous condescension, tender love, and other auspicious qualities of our Lord, and of His wondrous divine deeds, still Śaṭhakōpan of Kuṛugūr — who bears an insatiable absorption in Him and has those very qualities for his sustenance — sang this decad, enjoyable to all. For those able in these ten that fell within
+
+the thousand, there is no such ill as separation (viśleṣa) from our Lord, he says. Śrī: The sacred feet of the Āzhwār are our refuge. The sacred feet of Thirukurugai Pirān Piḷḷān are our refuge.
+
+Thiruvāimozhi 1.6 — “Parivadil Īsanai” The Lord is not hard to worship: let all take refuge and be uplifted Considering it a wrong (anyāya) that souls, not knowing the Lord possesses such [a gracious] quality, should fall into hell, the Āzhwār declares: the Lord is not hard to worship (durārādhya); let everyone take refuge in Him and be uplifted.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Again and again crying, “O great Lord! O wondrous Master! O supreme Wonder!”, Śaṭhakōpan of enduring Kurukūr, overcome with love through His abundant grace, uttered these ten of the thousand praised by lovers of Tamil verse and music and by devotees. Those who master them have no cause to grieve.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The concluding verse declares the fruit of studying this *Tiruvāymoḻi*.
+
+**Vyākhyāna:** “O great Lord ...”: Calling Him “Great One,” “Possessor of wondrous qualities,” and “Possessor of wondrous acts,” the Āḻvār dwelt upon His incomparable distinction and fainted, fearing that he should not serve such a Lord. He suffered from failing to attain service, but through the Lord's boundless mercy he was brought back into service and preserved. “Those who know the divisions of Tamil and the musical modes ...”: These thousand verses are loved by connoisseurs of Tamil literature, those versed in its music, and those deeply moved by the Lord's qualities. Whoever learns this decade will not endure the sorrow of withdrawing from Him because one thinks oneself unworthy in view of His greatness. “Pāl” may mean a section of Tamil literature; “pāl-ēy Tamil” may also mean Tamil sweet as milk.
+</details>
 </details>

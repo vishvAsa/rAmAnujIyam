@@ -267,4 +267,9 @@ See nampiLLai‘s vyAkyAnam.
 - *nIyum pAngallaiyE* – Though you both have some similarity, would it not be nice if you there were some differences \[i.e., even if he did not help, at least you could help\]? Should you who are naturally dependent behave like emperumAn who is independent but assume dependency \[due to romantic mood\]? If he gives up his romantic mood, he will be left with fully independent attitude only, but that is not the case for you \[because you are naturally dependent\]. When there are two obedient entities \[emperumAn and the heart\], if one \[emperumAn\] becomes disobedient, should the other entity \[my heart\] too become disobedient? Here, emperumAn and her heart are mentioned \[and to be recited\] in the same tone in “*en kaNNanum vArAnAl*” and “*en nenjamE*“.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆவி காப்பாரினி யார்? ஆழ்கடல் மண் விண் மூடி, மாவிகாரமாயோர் வல்லிரவாய் நீண்டதால், காவிசேர் வண்ணனென் கண்ணனும் வாரானால், பாவியேன் நெஞ்சமே! நீயும் பாங்கல்லையே? Verse. Who now shall guard [my] life? The deep sea, the earth, the sky [all] enveloped, [everything] become one great transformation (mā-vikāram) — it has lengthened into one dreadful night! My Kaṇṇaṉ, of the hue of the kāvi[-blue lily], comes not. O heart of me, [I] of [evil] karma! You too — are you not [even] a helper [to me]? Commentary. (ஆவி காப்பார்) The deep sea, the earth, the sky [all] enveloped, become one great transformation, it has lengthened into one dreadful night. My Kaṇṇaṉ, of the hue of the kāvi[-lily], does not come. O heart of me, [I] of [evil] karma! You too have gone [from me], being no helper (tuṇai) to me. Who now shall guard [my] life? — so she says.
+</details>
 </details>

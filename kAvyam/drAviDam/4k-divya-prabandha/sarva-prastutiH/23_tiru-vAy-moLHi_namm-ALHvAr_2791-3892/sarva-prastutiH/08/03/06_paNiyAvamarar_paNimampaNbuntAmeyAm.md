@@ -255,4 +255,9 @@ See nampiLLai‘s vyAkyAnam.
 - *sUzha varuvArE* – one who descends to make my mind spin in bewilderment.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பணியா வமரர் பணிவும் பண்புந் தாமேயாம் அணியாராழியுஞ் சங்கமும் ஏந்துமவர் காண்மின் தணியா வெந்நோய் உலகில் தவிர்ப்பான் திருநீல மணியார் மேனியோடு என் மனம்சூழ வருவாரே. Verse. The homage and the very nature of the [ever-serving] immortals who bow [to none else] — these are his own; behold him who bears the lovely discus and the conch! To end in the world the fierce, unabating disease [of his devotees], he comes with his sacred sapphire-blue (nīla) body to encompass my heart. Commentary. (பணியா) It is because I longed for him — who bestows upon his own dependent gods, such as the four-faced [Brahmā], the unsurpassed lordship (niratiśaya-aiśvarya) of being reverenced by all beings other than themselves; who, to remove the sorrow of all the worlds, bears his own bodily ornaments, the conch, discus, and other divine weapons (divya-āyudha); and who is like a supremely lovely blue gem (nīla-ratna) — that I suffer this ordeal — so he says.
+</details>
 </details>

@@ -26,6 +26,11 @@ page 255
 Página 255
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+२०. उत्क्रान्त्यधिकारः (शरीर से आत्मा के प्रस्थान का अधिकार)
+</details>
+
 <details><summary>मूलम्</summary>
 
 ॥ श्रीः ॥  
@@ -76,6 +81,27 @@ Página 255
 श्रीमते निगमान्त-महा-देशिकाय नमः 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Adhikāra 20 — Niryāṇādhikāra (Departure from the body)**
+
+<!-- Source PDF p. 55; printed p. 1663. -->
+**श्रियै नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः।** Homage to Śrī, Rāmānuja, and Nigamānta Mahādeśika. Now begins the twentieth chapter, dealing with departure. Its introductory śloka begins **मनसि करणग्रामं प्राणे मनः पुरुषे च तम् ...**—the instruments of sense are brought into the mind, the mind into vital breath, the latter into the conscious self, and the self, together with the subtle elements, into the indwelling Supreme Self. [The rest of the printed śloka is badly distorted; its clauses are explained on subsequent pages.]
+
+**Introduction.** In the preceding seven chapters the condition and conduct of the person who has performed *sāṅga-prapadana*—surrender in all its requisite aspects—were explained for the period up to the end of the body. First, since nothing additional remains to be accomplished by him as a means to liberation, he is described as *kṛtakṛtya*, one who has done what needs doing. Next he is to understand his own nature, the means and the goal, through knowledge of his proper steadfastness; despite being *kṛtakṛtya* he has subsequent duties. Among those duties the crowning human end is service to the Lord's devotees. The divinely commanded or permitted services must observe the rules of scripture. The surrendered person must take care that offences do not occur after surrender; if through failure of vigilance he knowingly commits one, he must apply the prescribed expiation. To avoid such offences he should live where the Lord and Bhagavatas are honoured and seek their favour. This chapter discusses the process at the time when such a person's body comes to its end.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**अधिकार २० — निर्याणाधिकार (देहत्याग)**
+
+<!-- स्रोत PDF पृ. 55; मुद्रित पृ. 1663। -->
+**श्रियै नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः।** श्री, रामानुज तथा निगमान्त महादेशिक को नमस्कार। अब बीसवाँ **निर्याणाधिकार** आरम्भ होता है। उसका प्रारम्भिक श्लोक **मनसि करणग्रामं प्राणे मनः पुरुषे च तम् ...** से शुरू होता है—इन्द्रियसमूह मन से, मन प्राण से, प्राण जीवात्मा से, और जीवात्मा सूक्ष्मभूतों सहित हृदयवासी परमात्मा से संयुक्त होता है। [मुद्रित श्लोक का शेष पाठ अत्यन्त विकृत है; आगे की व्याख्या में उसके खण्डों का अर्थ मिलता है।]
+
+**अवतारिका।** पिछले सात अधिकारों में साङ्गप्रपदन—समस्त आवश्यक अङ्गों सहित शरणागति—करनेवाले मुमुक्षु के देहावसान तक के आचरण का उपदेश हुआ। पहले वह मोक्ष के उपाय के रूप में और कुछ करने का अधिकारी नहीं रहता, इसलिए ‘कृतकृत्य’ है। उसे अपने स्वरूप, उपाय और पुरुषार्थ के विषय में स्वनिष्ठाभिज्ञान होना चाहिए। कृतकृत्य होने पर भी उत्तरकृत्य हैं; उनमें पुरुषार्थ की पराकाष्ठा भागवतकैङ्कर्य है। भगवान् की आज्ञा से तथा उनकी अनुमति से किए जानेवाले सेवा-कर्मों में शास्त्रीय नियम आवश्यक हैं। प्रपत्ति के बाद अपराध न हों, इसके प्रति सावधान रहना चाहिए। असावधानी के कारण बुद्धिपूर्वक अपराध हो जाए तो विहित प्रायश्चित्त करना चाहिए। अपराध से बचने के लिए भगवद्भागवतों के प्रिय स्थान में रहकर उनकी प्रसन्नता प्राप्त करनी चाहिए। इस अधिकार में ऐसे प्रपन्न के देहावसानसमय की प्रक्रिया कही जाती है।
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -166,6 +192,13 @@ de acuerdo con las calificaciones (de cada individuo).
     El alma del hombre que **no se ha dado cuenta** de Brahman  
     **se guía** a través de otras venas hacia el camino oscuro **llamado** Dhuma o Fumar.  
     **Nacerá** de nuevo en Saṁsāra.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+भगवान् इन्द्रियों के समूह को मन में, मन को इन्द्रियों-सहित प्राण (प्राणवायु) में, प्राण को इनके सहित आत्मा में, आत्मा को सूक्ष्म भूतों में, तथा आत्मा को इन भूतों-सहित स्वयं में (परमात्मा में) अत्यन्त शीघ्र लीन कर देते हैं। यहाँ तक, आत्मा के प्रस्थान की प्रक्रिया उस व्यक्ति के लिए, जिसने उनका साक्षात्कार कर लिया है, तथा उस व्यक्ति के लिए, जिसने नहीं किया है—दोनों के लिए समान है। तत्पश्चात्, भगवान् आत्मा को भिन्न-भिन्न नाड़ियों से ले जाते हैं, जो या तो धूम के अन्धकारमय मार्ग की ओर, अथवा अर्चिरादि के देदीप्यमान प्रकाश-मार्ग की ओर, अथवा अन्यत्र, प्रत्येक व्यक्ति की योग्यता के अनुसार ले जाती हैं।
+
+जिस मनुष्य ने ब्रह्म का साक्षात्कार कर लिया है, उसकी आत्मा मस्तक से निकलने वाली एक नाड़ी से होकर अर्चिस् के देदीप्यमान मार्ग की ओर ले जाई जाती है, जिस पर चलकर वह वैकुण्ठ में अमरत्व को प्राप्त होती है। जिस मनुष्य ने ब्रह्म का साक्षात्कार नहीं किया, उसकी आत्मा अन्य नाड़ियों से होकर धूम कहलाने वाले अन्धकारमय मार्ग की ओर ले जाई जाती है। वह संसार में पुनः जन्म लेगा।
 </details>
 
 <details><summary>मूलम् (सं॰प॰)</summary>
@@ -404,6 +437,69 @@ de acuerdo con las calificaciones (de cada individuo).
 उत्तरार्दत्तिल् स्वविदविदुषोः ऎऩ्बदऱ्कु स्वं वेत्तीति स्ववित्; अथवा स्वस्य वित् स्ववित् स्वं ब्रह्म स्वविच्च अविद्वांश्च स्वविदविद्वांसौ तयोः ऎऩ्ऱु विक्रहम्, स्व ऎऩ्ऱु कर्त्तावाऩ ईश्वरऩैच् चॊल्लुम्; जीवऩै स्वपदत्ताले सॊल्लि अवऩुक्कन्दर्यामि यॆऩ्ऱु सॊल्ल वेण्डुमॆऩ्बदिल्लै.  
 विदविद्वत् ऎऩ्ऱु ऒऩ्ऱागच्चेर्त्तुप् पिऱगु स्व ऎऩ्बदोडु विक्रहम् सॊल्वदिल् क्लेसमिरुक्किऱदु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 56; printed p. 1664. -->
+The introductory verse ends **स्वविदविदुषोरित्थं साधारणे सरणेर्मुखे ... नयति ... नाडीभेदैर्यथोचितमीश्वरः** [several syllables unclear]. The commentary poses the questions to be examined. Is the departure of the prapanna in any respect different from that of another person? Are his sins and merits destroyed at the instant of surrender or at the end of life? Must a particular season or time of day be attained in order for him to die and gain liberation, or may he be liberated whenever death comes? Does he remember the Lord at the last moment? Is that recollection indispensable, so that failure to recall Him would cause another birth? These and connected matters are discussed here.
+
+First the author describes the order of departure and distinguishes what is common to the prapanna and one who has not surrendered from what differs. *Manasi karaṇagrāmam*: all the instruments of sense are rapidly gathered in the mind. *Prāṇe manaḥ*: that mind is gathered in the principal vital breath, which operates in five ways. *Puruṣe ca tam*: the vital breath with the mind is joined to the conscious soul. That soul, accompanied by instruments, mind and breath, becomes associated with the subtle five elements; finally the Lord dwelling within the heart gathers that soul, provided with the subtle elemental body, into Himself. *Jhaṭiti ghaṭayya*, “causing them to join swiftly,” describes this process. The Supreme Lord brings it about for both the person who knows Him through bhakti or prapatti and the person who has not so known Him. The beginning of their outward journeys is common, although one will subsequently travel by the path of light (*arcirādi*) and the other by other routes including the path of smoke (*dhūmādi*). The points at which the two ways become distinct are set forth next.
+
+<!-- Source PDF p. 57; printed p. 1665. -->
+After the common gathering within the Supreme Self, the Lord conducts the two classes by *nāḍī-bheda*, the different bodily channels appropriate to each. The prapanna proceeds through the upward-going *suṣumṇā*, while other souls pass by surrounding channels; the latter are destined for routes such as the *dhūmādi*. This is the verse's point.
+
+The process of the living soul's exit is expounded in the *Chāndogya Upaniṣad* and in the *Śārīraka* or Brahmasūtras. The Upaniṣadic statement is **अस्य सोम्य पुरुषस्य प्रयतो वाङ्मनसि सम्पद्यते मनः प्राणे प्राणस्तेजसि तेजः परस्यां देवतायाम्**—“Dear one, when this person departs, speech becomes joined to mind, mind to breath, breath to *tejas*, and *tejas* to the Supreme Deity.” *Prayataḥ* means one in the act of leaving the body. *Vāk*, speech, exemplifies the other nine external senses as well. These instruments join the mind; the mind joins the principal vital breath; the vital breath, gathered with the senses and mind, joins the conscious soul; the soul becomes joined to the five elements in their subtle condition, which serve it as a subtle body; and the soul together with all these is joined to the supreme Lord who dwells in the heart. This much is common to the surrendered and the non-surrendered. Afterwards one departs by *suṣumṇā* along the path of light, another by other channels along the path of smoke. The author follows the explanation of the first six topics in the second quarter of the fourth chapter of the Śrībhāṣya.
+
+<!-- Source PDF p. 58; printed p. 1666. -->
+**वाङ्मनसि**, “speech [joins] mind,” does not mean that the organ of speech is dissolved into or destroyed in the mind. The word **सम्पद्यते** expresses a coming together or connection. Speech stops functioning while the mental organ remains capable of operation; its *vṛtti*, rather than its very existence, ceases. The instrument of speech is associated with the mind. The scriptural mention of speech stands for all ten external organs. This is taught in the Brahmasūtras **वाङ्मनसि दर्शनाच्छब्दाच्च** and **अत एव सर्वाण्यनु**. Hence Deśika says *manasi karaṇagrāmam*, “the entire company of organs in mind,” including all ten.
+
+Next **मनः प्राणे** is followed in the verse by *prāṇe manaḥ*: the mind, together with the ten organs in a subtle condition, is connected with the chief breath. The Brahmasūtra **तन्मनः प्राण उत्तरात्** teaches this from the subsequent Upaniṣadic statement “mind [joins] breath.” Then Deśika says **पुरुषे च तम्**: the breath with those organs and mind is united with the living soul. An apparent contradiction arises, since the Chāndogya text says *prāṇas tejasi*, “breath [joins] tejas,” not “breath [joins] the soul.” The *Bṛhadāraṇyaka* says **एवमेवेममात्मानमन्तकाले सर्वे प्राणा अभिसमायन्ति ... तमुत्क्रामन्तं प्राणोऽनूत्क्रामति** [the intervening syllables are damaged]—at the final hour the breaths gather around the soul and follow it as it departs. Scriptural utterances are to be explained so that they do not contradict each other. Vyāsa's relevant sūtra therefore explains breath as joining the conscious self, the *adhyakṣa* or presiding owner of the senses. The precise wording of the sūtra is corrupt in the scan.
+
+<!-- Source PDF p. 59; printed p. 1667. -->
+The Bṛhadāraṇyaka statement and Vyāsa's sūtra establish that the breath associated with mind and senses joins their master, the soul. Deśika follows them in writing **पुरुषे च तं घटय्य**. How is this consistent with the Chāndogya's **प्राणस्तेजसि**? Breath reaches *tejas* while accompanied by the soul, just as one can say that the Yamunā reaches the sea even though it first joins the Gaṅgā and reaches the sea together with it. Rāmānuja accepts this non-contradictory reading. Furthermore, *tejas* is not to be regarded as a single material element here. Since the text speaks of the soul's bodily equipment for the onward journey, it signifies the subtle elemental constituents of that body.
+
+Thus *bhūteṣv enam*, “joining this [soul] to the elements,” means that the living self, now accompanied by organs, mind and breath, takes the five elements in their subtle state as its vehicle. The cited Brahmasūtra beginning **भूतेषु ...** makes the same point [its ending is damaged]. “Breath in *tejas*” is not restricted to fire; *tejas* is used representatively for the subtle combination of all five elements, including earth and water. The Bṛhadāraṇyaka also supports the view that the soul thus equipped is associated with a subtle elemental body. The *Gītā* expression **अधिष्ठानं तथा कर्ता करणं च पृथग्विधम्**—the substratum, agent and several instruments—provides a parallel: the subtle elements are the substratum or vehicle for the conscious agent's passage through the channels, whether towards the light or the smoke. Thereafter **परे च तमात्मनि** means that the Lord gathers this soul with its associated subtle body into the supreme, indwelling Self. The Chāndogya likewise concludes **तेजः परस्यां देवतायाम्**.
+
+<!-- Source PDF p. 60; printed p. 1668. -->
+The subtle elements are associated with the Supreme Self along with the soul; *tejas* alone would not suffice as a complete vehicle, and the subtle elements do not independently join Him without the living soul. The soul furnished with them is what is meant. Does “joining the Supreme Self” entail extinction of the soul's individuality or a total dissolution of form? No: the Brahmasūtra **अविभागो वचनात्** explains a close conjunction without dissolution. The earlier **सम्पद्यते** similarly denotes their union, not the destruction of speech or of the soul.
+
+Nor does this conjunction mean that the individual already attains full liberation at that point while still in the body. The entire sequence is expressly common to the prapanna and the person who has not surrendered. The sūtra explaining this common commencement of departure [**समान ... मृत्यु ...**, printed text defective] is invoked. Only after this first gathering does the Lord guide each along a distinct nāḍī according to his condition: **नयति ... नाडीभेदैर्यथोचितमीश्वरः**. The supporting *Kaṭha* verse is **शतं चैका च हृदयस्य नाड्यस्तासां मूर्धानमभिनिःसृतैका। तयोर्ध्वमायन्नमृतत्वमेति विष्वङ्ङन्या उत्क्रमणे भवन्ति॥**—“One hundred and one channels issue from the heart. One passes upward to the crown; one who goes by it reaches immortality, while the others lead to various departures.” Of the 101 channels, the upward one leads through the crown and is termed the *suṣumṇā*.
+
+<!-- Source PDF p. 61; printed p. 1669. -->
+The one who exits by the upward channel follows the *arcirādi* course and reaches liberation. The other hundred channels spread in diverse directions and provide ways of departure leading to renewed saṃsāra, including the *dhūmādi* route. The expressions “swiftly causing to join” in the opening verse must be taken seriously: although the separate conceptual stages are enumerated—senses into mind, mind into breath, breath into soul, the soul into subtle elements and all into the indwelling Lord—the process is not supposed to consume a long period. It occurs very quickly at departure. The opening verse thus gathers many scriptural propositions about the common beginning and the divergence of the two paths.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 56; मुद्रित पृ. 1664। -->
+प्रारम्भिक श्लोक का अन्त **स्वविदविदुषोरित्थं साधारणे सरणेर्मुखे ... नयति ... नाडीभेदैर्यथोचितमीश्वरः** के निकट पढ़ा जा सकता है [कुछ अक्षर अस्पष्ट]। अब प्रश्न उठाए जाते हैं। प्रपन्न का देहत्याग अन्य जीवों के देहत्याग से किस अर्थ में अलग है? उसके पाप-पुण्य प्रपत्तिकाल में ही नष्ट होते हैं अथवा देहान्त में? मोक्ष के लिए किसी विशेष काल या ऋतु में मृत्यु आवश्यक है अथवा जिस समय मृत्यु हो, मुक्ति सम्भव है? अन्तिम स्मरण होता है या नहीं? क्या वह अनिवार्य है—ऐसा कि स्मरण न होने पर फिर जन्म लेना पड़े? इसी प्रकार के अन्य प्रश्न इस अधिकार में विचारे जाएँगे।
+
+पहले निर्याणक्रम का सामान्य भाग और प्रपन्न-अप्रपन्न के भेद का निरूपण है। *मनसि करणग्रामम्*—सम्पूर्ण इन्द्रियसमूह को शीघ्र मन में जोड़ा जाता है। *प्राणे मनः*—मन पाँच वृत्तियोंवाले मुख्य प्राण से संयुक्त होता है। *पुरुषे च तम्*—प्राण और उससे संयुक्त मन जीवात्मा के साथ जुड़ते हैं। इन्द्रिय, मन, प्राणसहित जीवात्मा सूक्ष्म पञ्चभूतों से सम्बन्ध प्राप्त करता है। अन्त में हृदय में अन्तर्यामी प्रभु उस सूक्ष्मभूत-शरीरयुक्त जीवात्मा को अपने साथ जोड़ते हैं। *झटिति घटय्य* कहकर इस संयोग की शीघ्रता बताई है। भक्ति या प्रपत्ति के द्वारा प्रभु को जानकर आश्रय लेनेवाला और उन्हें इस प्रकार न जाननेवाला—दोनों के लिए इस गमन का आरम्भ समान है। आगे प्रपन्न को अर्चिरादिमार्ग और दूसरे को धूमादि जैसे अन्य मार्ग मिलने से भेद उत्पन्न होगा।
+
+<!-- स्रोत PDF पृ. 57; मुद्रित पृ. 1665। -->
+परमात्मा में उस सामान्य संयोग के उपरान्त भगवान् दोनों प्रकार के जीवों को योग्यतानुसार पृथक् *नाड़ियों* के द्वारा ले जाते हैं। प्रपन्न ऊपर जानेवाली *सुषुम्ना* से और अन्य जीव आस-पास की दूसरी नाड़ियों से निकलते हैं; दूसरे प्रकार के जीवों को धूमादि गति प्राप्त होती है। यही श्लोक का आशय है।
+
+जीवात्मा के देह से निकलने की प्रक्रिया छान्दोग्योपनिषद् तथा शारीरकसूत्रों में कही गई है। श्रुति है—**अस्य सोम्य पुरुषस्य प्रयतो वाङ्मनसि सम्पद्यते मनः प्राणे प्राणस्तेजसि तेजः परस्यां देवतायाम्**—‘हे सौम्य! इस प्रस्थान करते पुरुष की वाणी मन में, मन प्राण में, प्राण तेज में और तेज परदेवता में संयुक्त होता है।’ *प्रयतः* अर्थात् देह छोड़कर जानेवाला। *वाक्* के उल्लेख से शेष नौ बाह्येन्द्रियाँ भी गृहीत हैं। ये सब मन से, मन मुख्यप्राण से, प्राण जीवात्मा से और जीवात्मा सूक्ष्म पञ्चभूतों से जुड़ता है; सूक्ष्म पञ्चभूत उसके सूक्ष्मशरीररूप होते हैं। फिर वह उन सबसे सहित हृदयस्थ परमात्मा से संयुक्त होता है। यहाँ तक की प्रक्रिया प्रपन्न और अप्रपन्न दोनों के लिए समान है। तदनन्तर एक सुषुम्ना द्वारा अर्चिरादि गति, दूसरा अन्य नाड़ियों से धूमादि गति प्राप्त करता है। देशिक इस विवेचन में श्रीभाष्य के चतुर्थाध्याय, द्वितीय पाद के आरम्भिक छह अधिकरणों का अनुसरण करते हैं।
+
+<!-- स्रोत PDF पृ. 58; मुद्रित पृ. 1666। -->
+**वाङ्मनसि**—‘वाणी मन में’—का अर्थ वागिन्द्रिय का मन में नाश या लय नहीं है। श्रुति का **सम्पद्यते** शब्द संयोग बताता है। वाणी की क्रिया रुक जाती है, मन की क्रिया चलती रहती है; वागिन्द्रिय का स्वरूप नष्ट नहीं होता। वह मन के साथ सम्बन्ध पाता है। श्रुति की एक वागिन्द्रिय अन्य दस बाह्येन्द्रियों के लिए उपलक्षण है। यह **वाङ्मनसि दर्शनाच्छब्दाच्च** तथा **अत एव सर्वाण्यनु** ब्रह्मसूत्रों द्वारा भी उपपादित है। अतः देशिक ने *मनसि करणग्रामम्* कहा—दसों इन्द्रियों का समूह मन से जुड़ता है।
+
+फिर **मनः प्राणे** के अनुसार *प्राणे मनः* कहते हैं। सूक्ष्मावस्था में दसों इन्द्रियों से संयुक्त मन मुख्यप्राण में संगत होता है। **तन्मनः प्राण उत्तरात्** ब्रह्मसूत्र आगामी ‘मनः प्राणे’ श्रुतिवचन से इसकी सिद्धि करता है। फिर **पुरुषे च तम्** कहकर इन्द्रिय-मनसहित प्राण के जीवात्मा से जुड़ने का वर्णन है। आपत्ति हो सकती है: छान्दोग्य तो **प्राणस्तेजसि**, ‘प्राण तेज में’, कहता है, ‘प्राण जीवात्मा में’ नहीं। किन्तु बृहदारण्यक का वचन **एवमेवेममात्मानमन्तकाले सर्वे प्राणा अभिसमायन्ति ... तमुत्क्रामन्तं प्राणोऽनूत्क्रामति** [बीच का मुद्रित अंश क्षतिग्रस्त] बताता है कि अन्तकाल में प्राण आत्मा को घेरकर उससे जुड़ते और निकलते समय उसका अनुसरण करते हैं। श्रुतियों का अर्थ परस्पर अविरोध से करना आवश्यक है। इसीलिए व्याससूत्र प्राण को इन्द्रियों के अधिष्ठाता जीवात्मा से संयुक्त बताता है [उस सूत्र का सही पूर्ण पाठ प्रति में नहीं बचा]।
+
+<!-- स्रोत PDF पृ. 59; मुद्रित पृ. 1667। -->
+बृहदारण्यक श्रुति एवं व्याससूत्र से सिद्ध है कि इन्द्रिय और मन से युक्त प्राण उन सबके स्वामी जीवात्मा से जुड़ता है। उनका अनुसरण कर देशिक **पुरुषे च तं घटय्य** कहते हैं। छान्दोग्य का **प्राणस्तेजसि** इससे विरुद्ध कैसे नहीं है? प्राण जीवात्मा के साथ तेज को प्राप्त होता है। जिस प्रकार यमुना पहले गङ्गा से मिलकर उसके साथ समुद्र में पहुँचती है और फिर भी ‘यमुना समुद्र में मिलती है’ कहना सत्य है, उसी प्रकार प्राण आत्मा को प्राप्त करके उसके साथ तेज को प्राप्त होता है। श्रीरामानुज इस अविरोधी अन्वय को स्वीकार करते हैं। यहाँ *तेजस्* केवल अग्नितत्त्व नहीं है, क्योंकि आगे की गति में जीव के लिए सूक्ष्मभूतों से बने शरीर की चर्चा है; तेजःशब्द से उसी सूक्ष्मभूतसमूह का बोध है।
+
+इसलिए *भूतेष्वेनम्* में इन्द्रिय, मन एवं प्राणसहित आत्मा को सूक्ष्मावस्था के पञ्चभूतों से संयुक्त कराया जाता है। **भूतेषु ...** से आरम्भ होनेवाला ब्रह्मसूत्र भी यही बताता है [अन्तिम अक्षर विकृत हैं]। ‘प्राण तेज में’ से केवल अग्नि ग्रहण नहीं करनी चाहिए; पृथ्वी, जल आदि सभी भूतों का सूक्ष्मसमुदाय उपलक्षित है। बृहदारण्यक भी सूक्ष्मभूतों को आत्मा के वाहनस्वरूप मानने का समर्थन करता है। गीता का **अधिष्ठानं तथा कर्ता करणं च पृथग्विधम्** उदाहरण है: आगे नाड़ियों द्वारा अर्चिरादि अथवा धूमादि गमन के लिए सूक्ष्मशरीर अधिष्ठान है, जीवात्मा कर्ता है और इन्द्रियादि करण हैं। तत्पश्चात् **परे च तमात्मनि** से परमेश्वर सूक्ष्मशरीरसहित जीव को अपने अन्तर्यामिस्वरूप में संगत कराते हैं। छान्दोग्य का **तेजः परस्यां देवतायाम्** भी यही कहता है।
+
+<!-- स्रोत PDF पृ. 60; मुद्रित पृ. 1668। -->
+जीव के साथ सूक्ष्मभूतसमूह परमात्मा से संयुक्त होता है; केवल तेजस् सम्पूर्ण वाहन नहीं बन सकता। जीवात्मा से पृथक् सूक्ष्मभूतों का स्वतन्त्र रूप से वहाँ पहुँचना भी अभिप्रेत नहीं। अतः सूक्ष्मभूतशरीरधारी जीवात्मा का ही परमात्मा से संयोग समझना चाहिए। ‘परमात्मा में संयुक्त हुआ’—क्या इसका अर्थ जीव का पृथक् स्वरूप नष्ट हो गया, अथवा उसमें पूर्ण लय हो गया? नहीं। **अविभागो वचनात्** ब्रह्मसूत्र में निकट संयोग बताया है, स्वरूपनाश नहीं। पहले भी **सम्पद्यते** से यही संयुक्त होना सूचित था।
+
+इस अवस्था में जीव देह रहते ही पूर्ण मुक्त हो गया, यह भी नहीं मानना चाहिए। क्योंकि इस क्रम को प्रपन्न और अप्रपन्न दोनों के लिए समान कहा गया है। **समान ... मृत्युपक्रमात्** [मुद्रित सूत्रपाठ विकृत] से इस समान आरम्भ की सिद्धि की जाती है। प्रारम्भिक संयोग के पश्चात् भगवान् योग्यतानुसार अलग नाड़ियों से ले जाते हैं—**नयति ... नाडीभेदैर्यथोचितमीश्वरः**। कठश्रुति का प्रमाण है—**शतं चैका च हृदयस्य नाड्यस्तासां मूर्धानमभिनिःसृतैका। तयोर्ध्वमायन्नमृतत्वमेति विष्वङ्ङन्या उत्क्रमणे भवन्ति॥**—‘हृदय की एक सौ एक नाड़ियाँ हैं। उनमें एक सिर के शीर्ष की ओर जाती है; उससे ऊपर जानेवाला अमृतत्व पाता है, अन्य नाड़ियाँ विभिन्न उत्क्रमणों का मार्ग हैं।’ इसी ऊपर जानेवाली नाड़ी को सुषुम्ना कहते हैं।
+
+<!-- स्रोत PDF पृ. 61; मुद्रित पृ. 1669। -->
+ऊर्ध्वगामी नाड़ी से निकलनेवाला अर्चिरादिमार्ग द्वारा मोक्ष प्राप्त करता है। शेष सौ नाड़ियाँ विविध दिशाओं में जाती हैं; उनसे निकलनेवालों को धूमादि मार्ग और पुनर्जन्मादि संसारगतियाँ मिलती हैं। प्रारम्भिक श्लोक में ‘झटिति’—शीघ्र—कहने का उद्देश्य यह स्पष्ट करना है कि यद्यपि इन्द्रियों का मन में, मन का प्राण में, प्राण का जीवात्मा में, जीव का सूक्ष्मभूत में और समस्त का अन्तर्यामी परमात्मा में संयोग अलग-अलग क्रम से समझाया गया है, वास्तव में देहावसान के समय बहुत शीघ्र सम्पन्न होता है। इस एक श्लोक में अनेक शास्त्रवचनों का अभिप्राय लेकर समान आरम्भ तथा आगे के विभिन्न मार्गों का निरूपण किया है।
+</details>
+
 </details>
 
 ## प्रपन्नस्य भगवद्-अभिमतत्वम्
@@ -547,6 +643,16 @@ Cuando con estas palabras, la Prapanna **toma** los pies del Señor,
 अङ्गे नीयुम् उऩ् तिरुवडिगळुम् ऎङ्गुमिरुप्पदामॆऩ्ऱु करुत्तु.  
 इवऩ् कैयाल् तिरुवडिगळैप् पिडित्ताल् अवऩ् तऩ्ऩैप् पिडिक्कुम् कैयैप् पिडित्तुत् तूक्कुगिऱाऩ् ऎऩ्गिऱार् हस्तेति.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The chapter now asks when this departure occurs for a prapanna. It recalls the *Aparādha-parihārādhikāra* on the sources of delay or absence of delay: which class of surrendered persons depart without waiting, which after some time, and why. It begins with the prapanna especially cherished by the Supreme Lord. The Tamil prose opens with the person who has grasped the Lord's feet: **லோகவிக்ராந்த சரணௌ சரணம் தேऽவ்ரஜம் விபோ**—“O Master, I have sought as refuge Your feet which have traversed the worlds.” [The Tamil context continues on the next page.]
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अब प्रश्न है कि प्रपन्न को यह निर्याण कब प्राप्त होता है। पूर्ववर्ती अपराधपरिहाराधिकार में प्रतिपादित विलम्ब तथा अविलम्ब के कारणों को स्मरण कराते हैं: कौन प्रपन्न बिना रुके देह छोड़ते हैं, किन्हें कुछ समय लगता है, और क्यों? पहले परमेश्वर को अत्यन्त प्रिय अधिकारी का वर्णन है। तमिऴ् गद्य का आरम्भ भगवान् के चरण पकड़ने से होता है—**लोकविक्रान्तचरणौ शरणं तेऽव्रजं विभो**—‘हे सर्वसमर्थ प्रभु! मैंने आपके उन दोनों चरणों को शरण माना है जिन्होंने समस्त लोक नापे हैं।’ [गद्यांश अगले पृष्ठ पर जारी है।]
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -588,6 +694,15 @@ Lo cual, **se ha dicho**, es el único apoyo de la Prapanna:
 > "Las manos del Señor que **se llama** Janārdana  
 > y quién ha **sido comprado** con el precio de Bhakti  
 > **es** el único **apoyo** para la Prapanna ".
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'समस्त उपायों का त्याग करके, और अपनी आत्मा के अनुभव की अभिलाषा-सहित समस्त अभिलाषाओं का भी त्याग करके, मैं आपके उन चरणों को अपना आश्रय ग्रहण करता हूँ, हे प्रभो, जिन्होंने जगत् को नापा।' जब इन शब्दों के साथ प्रपन्न भगवान् के चरणों को ग्रहण करता है,
+
+तब भगवान् उसे हाथ से थाम लेते हैं—वह हाथ, जो, जैसा कहा गया है, प्रपन्न का एकमात्र आधार है—
+
+'जनार्दन कहलाने वाले और भक्ति के मूल्य से क्रीत भगवान् के हाथ ही प्रपन्न के एकमात्र आधार हैं।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -636,6 +751,19 @@ Lo cual, **se ha dicho**, es el único apoyo de la Prapanna:
 [^vr_2_1670]: विष्णु धर३.२४, 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 62; printed p. 1670 [numeral unclear in scan]. -->
+The devotional text continues: As the prapanna clasps the Lord's feet, the Lord, **हस्तावलम्बनो ह्येको भक्तिक्रीतो जनार्दनः**—“Janārdana alone, won over by devotion, takes him by the hand”—takes his hand and lifts him. The Supreme Lord, described as **राजाधिराजः सर्वेषाम्**, the emperor even of emperors and master of both worlds—the transient *līlā-vibhūti* and the eternal *nitya-vibhūti*—places him where it pleases Him. The illustration is of a highly honoured, newly consecrated queen placed in a position loved by her husband. Being deeply dear to the Lord, the prapanna should go on living with conduct appropriate to complete one-pointed devotion, wanting no object other than Him.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 62; मुद्रित पृ. 1670 [मुद्रित अङ्क अस्पष्ट]। -->
+इस प्रकार प्रपन्न जब प्रभु के चरण पकड़ता है, तब **हस्तावलम्बनो ह्येको भक्तिक्रीतो जनार्दनः**—‘भक्ति के हाथ बिके हुए एकमात्र जनार्दन हाथ पकड़कर सहारा देते हैं’—के अनुसार भगवान् उसका हाथ पकड़कर ऊपर उठाते हैं। **राजाधिराजः सर्वेषाम्**, समस्त राजाओं के भी अधिराज तथा दोनों विभूतियों—सृष्टि-स्थिति-प्रलय के अधीन लीलाविभूति और नित्य नाशरहित नित्यविभूति—के स्वामी उसे अपने प्रिय स्थान पर रखते हैं। अभिषिक्त, अत्यन्त प्रिय महारानी को पति जिस प्रकार सम्मानित स्थान पर रखता है, वही उपमा दी है। परमेश्वर को प्रिय प्रपन्न केवल उनकी कामना रखनेवाले परमैकान्ती को उचित आचरण करता हुआ जीवन व्यतीत करे।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -675,6 +803,11 @@ Līlā vibhūti (en este mundo) y nitya vibhūti o gloria eterna en Paramapada,
 (**habiéndolo tomado** de la mano) lo **arregla** en un lugar de su propio **gusto**
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+वे भगवान्, जो 'समस्त प्राणियों के राजाओं के राजा' कहलाए गए हैं और जो दो विभूतियों—लीलाविभूति (इस लोक में) तथा नित्यविभूति अर्थात् परमपद में नित्य ऐश्वर्य—के स्वामी हैं, उसे हाथ से थामकर, अपने ही रुचिकर स्थान में प्रतिष्ठित कर देते हैं,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘‘राजाधिराजस्सर्वेषां’’(भारतम् शान्ति-पर्व ४३-१३।) ऎऩ्गिऱबडिये उभयविभूति नाथऩाऩ सर्वेश्वरऩ् ताऩुगन्ददॊरु निलत्तिले वैक्क 
@@ -699,6 +832,22 @@ Līlā vibhūti (en este mundo) y nitya vibhūti o gloria eterna en Paramapada,
 [^vr_3_1670]: भारत. 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Explanation of the individual expressions.** The Lord's feet that strode across all worlds belong to the Trivikrama who made Himself the refuge of everyone. *Kālaip piṭikka*, “grasping the feet,” is to take refuge, treating those feet as the sole means. **भक्तिक्रीतः** means that devotion has as it were bought Him, so that He submits to His devotees. The epithet Janārdana also evokes the Lord who draws all living beings into a subtle state at dissolution. He alone holds the surrendered person by the hand. *Ubhaya-vibhūti-nātha* signifies ownership of both the ever-changing created world and the eternal world unaffected by creation and dissolution. He sets the soul *tāṉ ukanta ōr nilattil*, “in a condition or place of His own choosing,” as a husband places his cherished queen. Such a soul is *bahu-mataṉ*, greatly prized by the Lord, and lives as befits an exclusive devotee.
+
+<!-- Source PDF p. 63; printed p. 1671 [the printed numeral is distorted]. -->
+This passage recalls the preceding eight chapters in compressed form. “Grasping His feet” conveys complete surrender. “Taking him by the hand” indicates that the Supreme Lord has accepted him as something to be protected and that he is *kṛtakṛtya*. The “feet that traversed the worlds” disclose God's causeless mercy, His being the refuge of all, and His eagerness that every person should seek Him. **विभो**, “O omnipotent Master,” affirms that He is owner and the souls belong to Him and are His *śeṣas*. “Taking by the hand” suggests His resolve to raise those who have sunk and struggled in the sea of saṃsāra. He is **भक्तिक्रीतः**, won by the devotion of those who cling to Him. **एकः**, “alone,” indicates that Janārdana, Śrīman Nārāyaṇa, and none of the subordinate gods, is the sole adequate protector; resort to Brahmā, Rudra, Indra and others is inappropriate to this exclusive surrender.
+
+The metaphor of taking the hand is elaborated as a marriage-like protective bond. The Supreme Puruṣa is the one masculine Lord; everything else is, in relation to Him, figured as feminine—**स्त्रीप्रायमितरत्**. By taking the living soul's hand, He cares for the dependent soul as a husband protects a faithfully devoted wife. Kṛṣṇa's saying **प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः** (*Gītā* 7.17), “I am exceedingly dear to the knowing devotee and he to Me,” establishes the mutual attachment. Hence the comparison to a consecrated queen, whose relationship with her husband is explained on the next page.
+
+<!-- Source PDF p. 64; printed p. 1672 [numeral indistinct]. -->
+A faithful queen depends wholly upon her husband, takes him as her sole end, thinks of him alone, seeks delight in him alone, and reckons service to him her entire wealth. Similarly the prapanna lives under the Supreme Lord's absolute direction, has no refuge or end apart from Him, fixes thought on Him, knows only Him as the true object of enjoyment, and continually serves Him. This sums up the accounts of self-knowledge and subsequent duties.
+
+The phrase “He places him in a condition that pleases Him” may also refer to a suitable *place*. The Lord provides the soul with a living in a region frequented by His own devotees, rather than one given over to devotion to other deities. This gathers the teaching of the preceding *Sthāna-viśeṣādhikāra*. Why is He called master of both worlds? Both the visible realm and Vaikuṇṭha are His possessions; the soul is dependent, He sovereign, and He may therefore place it anywhere He pleases. A prapanna who has no desire for ordinary pleasures finds something of the bliss of Vaikuṇṭha in earthly service too; if the Lord wills that he remain here a little longer, he accepts it. His mind rests upon the Lord in the form accessible for worship, so that dwelling here or in Vaikuṇṭha makes no essential difference to his commitment to the Lord's will.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -723,6 +872,11 @@ being held in as high a regard as an anointed queen
 
 Y la Prapanna **lleva su vida** allí,  
 **ser considerado** tan alto como una reina ungida
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+और प्रपन्न वहाँ अपना जीवन बिताता है, किसी अभिषिक्त महारानी के समान उच्च आदर का पात्र बनकर,
 </details>
 
 <details><summary>मूलम्</summary>
@@ -774,6 +928,7 @@ Y la Prapanna **lleva su vida** allí,
 **अभिषिक्तैयान महिषियैप्पोलॆ** - अभिषेक माडल्पट्ट पट्ट-महिषिय हागॆ, **बगुमतनाय्** - सर्वेश्वरन प्रीतिगॆ पात्रनागि, 
 
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -797,6 +952,13 @@ and following such occupations as are consistent with his exclusive and supreme 
 <details><summary>Español</summary>
 
 y **siguiendo las ocupaciones** que son consistentes con su apego exclusivo y supremo al Señor.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+और ऐसे कार्यों में लगा रहकर जो भगवान् के प्रति उसकी अनन्य एवं परम अनुरक्ति के अनुरूप हैं।
+
+लक्ष्य-प्राप्ति में विलम्ब
 </details>
 
 <details><summary>मूलम्</summary>
@@ -850,6 +1012,24 @@ y **siguiendo las ocupaciones** que son consistentes con su apego exclusivo y su
 ई कृत-कृत्यराद प्रपन्नरु हिन्दॆ हेळिद रीतियल्लेनो इरतक्कद्दु. आदरॆ प्रारब्ध-पाप--विशेषवु कॆलवर विषयदल्लि प्रबलवागि कॆलवु वैपरीत्यगळुण्टागुत्तवॆन्दू, इन्नु कॆलवरिगॆ कॆलवु सुकृतादि-कारणगळिन्द अन्तह वैपरीत्यगळुण्टागदे इरुवदरिन्द, मॊदलनॆयवरिगॆ निर्याणक्कॆ विळम्बवू, ऎरडनॆयवरिगॆ अ-विळम्बवू उण्टागुत्तदॆन्दुपदेशिसुत्तारॆ. कॆलवरिगॆ विळम्बवुण्टॆन्दु हेळितल्ला, आ विळम्बवेनु कल्पान्त-पर्यन्तवे ? जन्मान्त-पर्यन्तवे ? कॆलवरिगॆ विळम्बविल्लवॆन्दु हेळल्पट्टितल्ला, अदेनु उत्तर-क्षणदल्ले ? अथवा शरीरावसानदल्लिये ? ई प्रश्नॆगळिगू समाधानवन्नु दयपालिसुत्तारॆ. 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**पदों का अर्थ।** लोकविक्रान्त चरण वे त्रिविक्रम के पाद हैं जिन्होंने समस्त लोक नापकर सबके लिए अपना शरण्यस्वरूप प्रकट किया। *कालै पिडिक्क*—चरण पकड़ना—अर्थात् इन्हें एकमात्र उपाय मानकर शरण लेना। **भक्तिक्रीतः** का अभिप्राय भक्तों के प्रेम से मानो बिककर उनके वश में हो जाना है। *जनार्दन* नाम प्रलय में जीवों को सूक्ष्मावस्था में समेटनेवाले प्रभु को भी स्मरण कराता है। वही अकेले प्रपन्न का हाथ पकड़ते हैं। *उभयविभूतिनाथ* सृष्टि-विनाशशील जगत् और सृष्टि-विनाश से परे नित्यलोक, दोनों का स्वामी है। *तान् उगन्ददोर् निलत्तिले*—भगवान् अपनी पसन्द की दशा या जगह में प्रपन्न को स्थापित करते हैं, जैसे पति अपनी प्रिय रानी को उचित स्थान देता है। भक्त *बहुमतन्*—भगवान् का परमप्रिय—है और उसके अनुरूप एकनिष्ठ जीवन बिताता है।
+
+<!-- स्रोत PDF पृ. 63; मुद्रित पृ. 1671 [अङ्क विकृत]। -->
+इस गद्य में पिछले आठ अधिकारों का सार स्मरण कराया है। ‘चरण पकड़ना’ साङ्गप्रपत्ति को बताता है; ‘हाथ पकड़कर उठाना’ बताता है कि प्रभु ने उसे रक्षणीय वस्तु मानकर स्वीकार किया, अतः वह कृतकृत्य हुआ। ‘लोकविक्रान्त चरण’ परमेश्वर की निर्हेतुक कृपा, सर्वलोकशरण्यत्व तथा सबके अपने आश्रय में आने की उनकी उत्कण्ठा दर्शाते हैं। **विभो** सम्बोधन से वे स्वामी और जीव उनके अधीन शेष हैं। हाथ पकड़ना यह भी सूचित करता है कि संसारसागर में डूबकर कष्ट पानेवालों को उठा लेना प्रभु अपना कर्तव्य मानते हैं। **भक्तिक्रीतः**—भक्तों के वशीभूत प्रभु। **एकः**—इस रक्षण का पर्याप्त सामर्थ्य श्रीमन्नारायण के सिवा दूसरे देवता में नहीं; इसलिए ब्रह्मा, रुद्र, इन्द्र आदि को अलग शरण मानना परमैकान्ती को उचित नहीं।
+
+हाथ पकड़ने में दाम्पत्यसदृश रक्षणसम्बन्ध का भाव भी है। प्रभु पुरुषोत्तम एकमात्र स्वतन्त्र पुरुष हैं; उनके सम्बन्ध में शेष सभी मानो स्त्रीस्वरूप हैं—**स्त्रीप्रायमितरत्**। जीव का पाणिग्रहण कर वे परमपरतन्त्र पतिव्रता की रक्षा करनेवाले पति के समान उसकी रक्षा करते हैं। गीता (७.१७) में कृष्ण का वचन **प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः**—‘मैं ज्ञानी को अत्यन्त प्रिय हूँ और वह मुझे अत्यन्त प्रिय है’—इसी परस्पर अनुराग का प्रमाण है। इसीलिए आगे अभिषिक्त महिषी की उपमा आती है।
+
+<!-- स्रोत PDF पृ. 64; मुद्रित पृ. 1672 [अङ्क अस्पष्ट]। -->
+पतिव्रता रानी पति के सर्वाधीन रहती है, उसी को परमगति, उसी को चिन्तनीय तथा उसी को भोग्य मानती है; पति की सेवा को अपना समस्त धन समझती है। उसी प्रकार प्रपन्न परमेश्वर के विषय में परतन्त्र, अनन्यगतिक, तदेकचित्त, तदेकभोग्य और सदैव उनके कैङ्कर्य में निरत रहे। इससे स्वनिष्ठाभिज्ञान तथा उत्तरकृत्याधिकार का आशय एक साथ प्रकट हुआ।
+
+‘जिस दशा में प्रभु प्रसन्न हों उसमें स्थापित करना’ से विशेष *निवासस्थान* भी अभिप्रेत है। देवतान्तरसम्बन्धी जगह में न रखकर जहाँ भगवद्भागवतों की बहुलता और प्रभु का अनुराग है, वहीं उसके जीवनयापन का उपाय भी वे निर्मित कर देते हैं। यह स्थानविशेषाधिकार का सार है। ‘दोनों विभूतियों के नाथ’ इसीलिए कहा कि दृश्यमान संसार और दिव्य वैकुण्ठ दोनों उनके हैं; जीव परतन्त्र और वे स्वतन्त्र हैं। जहाँ रखना चाहें, रख सकते हैं। ऐहिक भोग की इच्छा न रखनेवाले को यहाँ भगवदार्चा और सेवा में भी वैकुण्ठ के आनन्द की कुछ अनुभूति होती है; भगवान् यदि उसे कुछ समय यहीं रखें तो वह भी उसे स्वीकार है। उसका चित्त अर्चावतार में लगा होने से स्वामिसङ्कल्प के पालन के विषय में यहाँ और वैकुण्ठ के निवास में भेद नहीं।
+
+*बहुमतन्*—परम प्रिय—कहने से भगवान् का अनुग्रह बनाए रखने और प्रपत्ति के बाद बुद्धिपूर्वक अपराध करके निग्रह का पात्र न बनने की शिक्षा है; यह अपराधपरिहाराधिकार का अभिप्राय है। दूसरे अनेक जीवों से भिन्न इस प्रपन्न को प्रभु विशेष प्रेम देते हैं, इस सम्बन्ध में वह युक्त है। ‘परमैकान्ती के अनुरूप आचरण’ में शास्त्रोक्त आज्ञा-अनुज्ञाकैङ्कर्य आते हैं; यह शास्त्रीयनियमनाधिकार का विषय है। साथ ही भगवत्कैङ्कर्य, उसकी पराकाष्ठा भागवतकैङ्कर्य और भगवद्भक्तों की प्रसन्नता प्राप्त करना भी समाविष्ट है। इस प्रकार पिछले अधिकारों की समस्त व्यवहार-संबन्धी शिक्षा देहावसान तक के प्रपन्न-जीवन में ग्रहण की गई है।
+</details>
+
 </details>
 
 ## वैपरीत्यानि
@@ -893,6 +1073,11 @@ Entre Prapannas, **puede haber** (algunos)
 quien, debido a ciertas acciones malvadas específicas realizadas en **vidas** pasadas que **han comenzado a operar** ahora -  
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+प्रपन्नों में कुछ ऐसे हो सकते हैं, जो पूर्वजन्मों में किए गए कुछ विशिष्ट दुष्कर्मों के कारण, जो अब फल देने लगे हैं—
+</details>
+
 <details><summary>मूलम्</summary>
 
 इप्पडिपट्ट धिकारिकळिले प्रारब्धदुष्कृतविशेषवैचित्रियाले वरुम् 
@@ -934,6 +1119,21 @@ quien, debido a ciertas acciones malvadas específicas realizadas en **vidas** p
 इंथह अधिकारिगळल्लि कॆलवरिगॆ निर्य्याणवु विळंबिसुवुदू कॆलवरिगॆ विळंबिसदॆ इरुवुदू संभविसुत्तदॆये ऎंदु शंकिसि **इप्पडिप्पट्ट अधिकारिहळिले**-ऎंदारंभिसि समाधान हेळुत्तारॆ.  
 अदागि इंथह अधिकारिगळिगॆ **प्रारब्धदुष्कृत विशेष वैचित्रियाले**-आरंभिसि फलकॊडुत्तिरुव कर्मगळल्लि दुष्कर्मवू सेरिदॆ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+*Bahu-mataṉ*, “especially dear,” implies that he must preserve the Lord's favour and not make himself fit for correction by knowingly committing offences after surrender; this recalls the chapter on the removal of offences. His being especially valued by the Lord rather than being treated like others is appropriate to the relationship. “Conduct suitable to his exclusive devotion” includes prescribed and permitted service according to scripture; this recalls the chapter on scriptural regulation. It further includes direct service to the Lord, its culmination in service to Bhagavatas, and gaining their pleasure. In this way the opening account embraces all the relevant instruction on how the surrendered person lives until death.
+
+<!-- Source PDF p. 65; printed p. 1673. -->
+The preceding expression about the prapanna's delight in service without any other object also gathers the intent of the *Puruṣārtha-kāṣṭhādhikāra*. It has been explained how one who has completed surrender should conduct himself until the end of this body. Yet among persons who have done so, the diversity of *prārabdha*—the karmic fruits already begun to ripen—may produce different consequences. In some, a particularly strong portion of past evil occasions a reversal in conduct; in others, because of a different kind of merit or of a special resolution at the time of surrender, such reversals do not arise. This distinction can occasion delay or absence of delay in the time of liberation. What is the length of that delay? Does it persist across another birth or even until the end of a cosmic cycle? And is the absence of delay an immediate departure in the moment after surrender, or departure at the end of the present body? The passage now resolves these questions.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 65; मुद्रित पृ. 1673। -->
+पूर्वोक्त परमैकान्ती के अनन्यप्रयोजनभूत कैङ्कर्य से पुरुषार्थकाष्ठाधिकार का तात्पर्य भी सूचित हुआ। कृतकृत्य प्रपन्न का देहान्त तक का आचरण बताया। किन्तु प्रपन्नों के प्रबल *प्रारब्ध*—पहले से फल देना आरम्भ कर चुके कर्म—की विविधता के कारण भिन्न स्थितियाँ उत्पन्न हो सकती हैं। किसी के प्रबल प्रारब्ध-पाप से आचरण में विपरीत प्रवृत्ति आती है; दूसरे के प्रारब्ध-पुण्य अथवा शरणागतिसमय के विशेष सङ्कल्प से ऐसी प्रवृत्ति नहीं आती। पहले को निर्याण में विलम्ब, दूसरे को अविलम्ब हो सकता है। प्रश्न है: विलम्ब क्या दूसरे जन्म तक, अथवा कल्पान्त तक हो सकता है? और अविलम्ब का अर्थ प्रपत्ति के बाद तत्काल प्रस्थान है या वर्तमान शरीर के समाप्त होने पर? आगे इनका समाधान है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -961,6 +1161,13 @@ quien, debido a ciertas acciones malvadas específicas realizadas en **vidas** p
 
 (1) **Pueden mostrar** los sentimientos de 'yo' y 'mío' (Ahankāra y Mamakara)
 (2) Como resultado de estos (sentimientos) **pueden cometer** delitos;
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'अहम्' तथा 'मम' के भाव (अहंकार तथा ममकार) प्रकट कर सकते हैं।
+
+इन भावों के फलस्वरूप, वे अपराध कर सकते हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1011,6 +1218,15 @@ quien, debido a ciertas acciones malvadas específicas realizadas en **vidas** p
 उपाय पक्तियाल्
 लैक्कु वाङ्गप्पट्ट ईश्वरऩ् कैयैप् पिडिक्किऱवऩागिऱाऩ्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Among these *kṛtakṛtyas*, one whose already-active evil karma takes a particular form may develop *ahaṃkāra* and *mamakāra*, the notions “I act independently” and “this is mine.” These may produce offences against the Lord and His devotees. There may also develop desire for other fruits such as wealth and pleasure. Pursuit of those fruits can lead to contact with worship of other deities. The order of possible deviations continues on the next page. The source distinguishes already-active karma from an unbegun category and makes clear that it is the active portion whose various qualities are in question here.
+
+<!-- Source PDF p. 66; printed p. 1674. -->
+The chain of deviations continues: attachment to other deities, weakening of the intellect and of firm trust in surrender, and finally expectation from some different means, such as resorting to a form of upāsanā because one doubts whether the completed prapatti will work. This is not an endorsement of such conduct; the commentator insists that other-deity dependence is incompatible with the prapanna's proper exclusive relationship. For those in whom such offences arise, there may be a delay before departure from saṃsāra.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1038,6 +1254,13 @@ quien, debido a ciertas acciones malvadas específicas realizadas en **vidas** p
 
 (3) **Pueden mostrar** un sabor o deseo de otros objetos que el Señor;
 (4) Debido a este deseo **pueden contactar** a otras deidades;
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+वे भगवान् से भिन्न अन्य वस्तुओं के प्रति रुचि अथवा अभिलाषा प्रकट कर सकते हैं।
+
+इस अभिलाषा के कारण, वे अन्य देवताओं का सम्पर्क कर सकते हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1073,6 +1296,15 @@ quien, debido a ciertas acciones malvadas específicas realizadas en **vidas** p
 इदु सम्
 सारक्कडलिल् मूऴ्गित् तूक्किऩ कैयैप् पिडित्तुत् तूक्कुवदागुम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+कृतकृत्य अधिकारियों में किसी के प्रारब्ध-दुष्कृत की विशेषता से अहङ्कार—‘मैं स्वतन्त्र कर्ता हूँ’—और ममकार—‘यह मेरा है’—उत्पन्न होते हैं। उनसे भगवद्भागवतापचार हो सकते हैं। अन्य फलों, जैसे अर्थ और काम, में रुचि जाग सकती है। उनके लिए देवतान्तर का संस्पर्श या आश्रय पैदा होता है। इस प्रसङ्ग में प्रारब्ध को पहले ही फलारम्भ कर चुके भाग के अर्थ में लेते हैं, न कि उस पाप के रूप में जिसका फलारम्भ अभी नहीं हुआ।
+
+<!-- स्रोत PDF पृ. 66; मुद्रित पृ. 1674। -->
+इस विपरीत क्रम में आगे अनन्यदेवताश्रय, बुद्धि और महाविश्वास की दुर्बलता, तथा किसी अन्य उपाय की प्रतीक्षा भी है। कोई ‘मेरी प्रपत्ति काम करेगी या नहीं’ इस आशङ्का से दूसरा उपाय, जैसे उपासना, अपनाना चाहे। टीकाकार इसका अनुमोदन नहीं करते; प्रपन्न के एकनिष्ठ सम्बन्ध में देवतान्तरपरायणता असंगत है। जिनमें ऐसे अपराध होते हैं उनके संसार-त्याग में विलम्ब सम्भव है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1178,6 +1410,13 @@ may become subject to such lapses as the ~~following~~ above.
 **puede estar sujeto** a lapsos como el ~~ siguiente ~~ arriba.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+वे दुर्बलमति हो सकते हैं; इस दुर्बलमति के कारण, वे अन्य उपायों को ग्रहण करने की इच्छा कर सकते हैं।
+
+—उपर्युक्त जैसे स्खलनों के अधीन हो सकते हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 इव्वैपरीत्यम् पिऱन्दवर्गळुक्कुम्
@@ -1212,6 +1451,7 @@ may become subject to such lapses as the ~~following~~ above.
 कैप्पिडिप्पदु= पाणिक्रहणम् विवाहत्तिलुमुण्डागैयाल् राजाति
 राजऩाल् कैबिडिक्कप्पट्ट प्रबन्धऩ् राजमहिषिक्कु समा नमॆऩ्ऱार्.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1248,6 +1488,11 @@ Debido a las buenas obras **hechas** en **vidas** pasadas
 que **han comenzado a producir** sus frutas en esta vida  
 y debido a la naturaleza específica de la solicitud de beneficios **obtenidos** en el momento de Prapatti,  
 **nunca he desviado del servicio** del Señor.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+कुछ अन्य ऐसे हो सकते हैं, जो पूर्वजन्मों में किए गए सत्कर्मों के कारण, जो इस जीवन में फल देने लगे हैं, तथा प्रपत्ति के समय की गई लाभ-याचना के विशिष्ट स्वभाव के कारण, भगवान् की सेवा से कभी विचलित नहीं हुए।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1312,6 +1557,17 @@ y debido a la naturaleza específica de la solicitud de beneficios **obtenidos**
 कीऴ्क्कूऱिय मूऩ्ऱु वैबरीत्यङ्गळैयुम् तऩित्तऩियाग अडैवाग विव
 रिक्किऱार् इव्विडत्तिल् इत्यादियाल्.वहितराय् नडप्पार् - कवऩत्तुडऩ्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Others experience no such faults: neither egoism and possessiveness nor offences to the Lord and Bhagavatas, attachment to worldly fruits, reliance on other deities, loss of confidence, or adoption of another means. Because their *prārabdha* includes a specially beneficial portion, and because when making the original prapatti they specifically sought the removal of that portion of already-operative sin which might cause later deliberate offence, they are established in uninterrupted service. The prayer cited is **उपचारापदेशेन कृतानहरहर्मया। अपचारानिमान् सर्वान् क्षमस्व पुरुषोत्तम॥** [some printed syllables uncertain]—“O Puruṣottama, forgive all the offences committed day after day under the appearance of service.” For a person living firmly in service without such breaches, there need be no delay in the departure from this body. The passage will specify more exactly what each outcome means.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+दूसरे कुछ प्रपन्नों में अहङ्कार-ममकार, भगवद्भागवतापचार, ऐहिक फलों की आसक्ति, देवतान्तरभजन, बुद्धिदौर्बल्य तथा अन्योपाय का आग्रह—इनमें कोई नहीं होता। उनकी प्रारब्धसुकृत की विशेषता और प्रपत्तिकाल में किए उस विशिष्ट सङ्कल्प के कारण, जिसमें भावी बुद्धिपूर्वक अपराध करानेवाले प्रारब्ध-पाप के अंश का भी निवारण माँगा था, वे अखण्ड कैङ्कर्य में स्थिर रहते हैं। प्रमाणरूप प्रार्थना है—**उपचारापदेशेन कृतानहरहर्मया। अपचारानिमान् सर्वान् क्षमस्व पुरुषोत्तम॥** [मुद्रित पाठ के कुछ अक्षर अस्पष्ट]—‘हे पुरुषोत्तम! प्रतिदिन सेवा के नाम पर मुझसे हुए सब अपराध क्षमा करें।’ जिनका सेवा-आचरण ऐसे दोषों से रहित और दृढ़ है, उन्हें इसी शरीर से निर्याण में विलम्ब नहीं होना चाहिए। इसकी आगे और व्याख्या होगी।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1342,6 +1598,13 @@ in the case of these two classes of prapannas.
 **Se puede preguntar** cuál **es** la naturaleza del retraso  
 En el **lanzamiento** de Saṁsāra  
 En el caso de estas dos clases de Prapannas.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यह प्रश्न किया जा सकता है कि इन दो प्रकार के प्रपन्नों के विषय में संसार से मुक्ति में होने वाले विलम्ब का स्वभाव क्या है।
+
+उत्तर इस प्रकार है—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1394,6 +1657,27 @@ En el caso de estas dos clases de Prapannas.
 
 **ऎंगनेयॆन्निल्** इदु हेगॆ ऎंदरॆ, **इव्विडत्तिल् इवर्हळुक्कु** इत्यादि-ई विषयदल्लि प्रसन्नराद इवरुगळिगॆ चार्वाकादिगळिगॆ हेगो हागॆ **निलैनिन्र**-स्थिरवाद अहंकारममकारगळु उंटागुवुदिल्ल.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 67; printed p. 1675. -->
+Two authorities appear to differ. One says in effect that grief, longing, infatuation and the condition of worldly enjoyment persist only until one reaches the refuge of the destroyer of all sins: **तावदार्तिस्तथा वाञ्छा तावन्मोहस्तथा सुखम्। यावन्न याति शरणं त्वामशेषाघनाशनम्॥** The other indicates gradual approach: **तनूकृत्याखिलं पापं मामाप्नोति नरः शनैः ... अथोपायप्रसक्तोऽपि भुक्त्वा भोगाननामयान्। अन्ते विरक्तिमासाद्य विशते वैष्णवं पदम्॥**—“Having attenuated all sin, the person reaches Me gradually ... Even one attached to other means, having enjoyed untroubled enjoyments, eventually becomes detached and enters Viṣṇu's abode.” [The printed version of the second quotation has variant readings.] How can immediate liberation and gradual attainment both be taught? The explanation distinguishes surrenderers with different active karmic dispositions. The person whose already-ripened bad karma was not specifically surrendered for removal when he performed prapatti may still develop ego, possessiveness, offences against the Lord or His devotees, desire for worldly ends, worship of other deities and eventual loss of confidence in the completed means; for him departure may be delayed. But one whose prapatti sought the prevention or removal of that obstructing karma, or whose active karma is specially good, does not undergo those deviations; the delay need not arise. Does this mean that the first class will necessarily be detained in subsequent births? The question is explicitly left for the next passage.
+
+<!-- Source PDF p. 68; printed p. 1676. -->
+**How the causes of delay are removed**
+The objection about how long delay lasts is reasonable. The response is that, for one whose prapatti has genuinely been performed, the issue here is the time remaining before the end of this body, not the inevitability of another birth. The chapter therefore describes how the faults which arise in sequence—first egoism and possessiveness, then the others—are removed before departure. It will also determine whether “no delay” means the instant following surrender or the time at which the body normally falls. A prapanna overwhelmed by longing to depart (*ārta*) can be taken immediately; another whose approach is steadfast but not accompanied by such anguish (*dṛpta*) departs when the body ends. The first topic is egoism and possessiveness.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 67; मुद्रित पृ. 1675। -->
+दो प्रमाणों में विरोध प्रतीत होता है। एक में है—**तावदार्तिस्तथा वाञ्छा तावन्मोहस्तथा सुखम्। यावन्न याति शरणं त्वामशेषाघनाशनम्॥**—‘हे सम्पूर्ण पापनाशक प्रभो! जब तक आपकी शरण नहीं ली जाती, तभी तक पीड़ा, आकाङ्क्षा, मोह और इस प्रकार के सुख बने रहते हैं।’ इससे शरणागति करते ही फलप्राप्ति का आभास होता है। दूसरी ओर **तनूकृत्याखिलं पापं मामाप्नोति नरः शनैः ... अथोपायप्रसक्तोऽपि भुक्त्वा भोगाननामयान्। अन्ते विरक्तिमासाद्य विशते वैष्णवं पदम्॥** [उद्धरण का पाठान्तर है] कहता है कि ‘समस्त पाप क्षीण करके जीव धीरे-धीरे मुझे पाता है; अन्य उपायों या भोगों में लगा हुआ भी अन्ततः विरक्त होकर वैष्णवपद में प्रवेश करता है।’ तत्काल और विलम्बित प्राप्ति का सामञ्जस्य कैसे? उत्तर अधिकारीभेद है। किसी के प्रारब्धदुष्कृत का विशेष निवारण प्रपत्तिकाल में नहीं माँगा गया हो, तो उससे अहङ्कार-ममकार, अपचार, भोगासक्ति, देवतान्तरभजन, महाविश्वासहानि और अन्योपायग्रहण होने का अवसर रहता है; उसके निर्याण में विलम्ब सम्भव है। जिसने प्रपत्ति करते समय ऐसे बाधक प्रारब्ध के निवारण की प्रार्थना भी की हो, अथवा जिसका प्रारब्ध विशेष पुण्यमय हो, उसे वे दोष नहीं आते और विलम्ब आवश्यक नहीं। पहले अधिकारी का विलम्ब क्या जन्मान्तर तक जाएगा—इसीका आगे निर्णय है।
+
+<!-- स्रोत PDF पृ. 68; मुद्रित पृ. 1676। -->
+**विलम्बहेतुभूत दोषों का परिहार**
+विलम्ब कितना चलेगा—यह उचित प्रश्न है। विधिपूर्वक सम्पन्न प्रपत्ति के प्रसङ्ग में पहले बताई गई बाधा वर्तमान देहावसान तक की है; उससे अनिवार्यतः पुनर्जन्म सिद्ध नहीं होता। अतः क्रम से उत्पन्न विपरीत वृत्तियों—प्रथम अहङ्कार-ममकार और उसके बाद अन्य दोषों—के निवृत्त होने की विधि बताई जाती है। ‘अविलम्ब’ का भी अर्थ समझना है: प्रपत्ति के उत्तरक्षण में या स्वाभाविक देहान्त पर? तीव्र आर्तिभाववाले को तुरन्त निर्याण प्राप्त हो सकता है; दृप्त अर्थात् धैर्यपूर्वक प्रतीक्षा करनेवाले को देहावसान पर। पहले अहङ्कार-ममकार का परिहार सुनिए।
+</details>
+
 </details>
 
 ### अहंकार-ममकारौ
@@ -1429,6 +1713,11 @@ La **respuesta** es la siguiente:
 en cualquier forma profundamente arraigada  
 
 como los cārvākas (materialistas) **tienen**.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस विषय में, प्रपन्नों में 'अहम्' तथा 'मम' के भाव कभी उस गहन रूप में नहीं होंगे जिस रूप में चार्वाकों (भौतिकवादियों) में होते हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1485,6 +1774,12 @@ como los cārvākas (materialistas) **tienen**.
 **ऋणं कृत्वा घृतं पिबेत्** ऎम्बुदु आतन सिद्धान्तवादुदरिन्द अहङ्कार-ममकारगळु उण्टु. आदरॆ ई प्रपन्ननु सर्वेश्वरन अनुग्रहवन्नु हॊन्दिरुवदरिन्द ईतनल्लि अवु स्थिरवागि नॆलिसलारवॆम्ब भाववु. ईतन निर्याण-कालदवरॆगू अनुसरिसिकॊण्डु बरलारवु. एकॆन्दरॆ भगवद्-अनुग्रहविरुवदरिन्द अवु निवर्तिसुत्तवॆ ऎम्बुदु मुख्य-तात्पर्यवु. इरलारवॆम्बुदु कौमुतिक-न्याय--सिद्धवु. 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+तमिऴ् मूल में बताया कि प्रपन्न में ये अहङ्कार-ममकार चार्वाक की तरह स्थायी नहीं रह सकते। चार्वाक के मत में परलोक और दिव्यधाम का निषेध तथा दृश्यमान जीवन ही सब कुछ मानना आता है; अतः उसमें ‘मैं’ और ‘मेरा’ की वृत्ति उसके सिद्धान्त से निरुद्ध नहीं होती। प्रपन्न भगवान् के अनुग्रह में है और अपना उनका शेषत्व जानता है। इसलिए कभी अहङ्कार-ममकार आ भी जाए तो उसके जीवन का स्थायी आधार नहीं बनता। [यह विवेचन ग्रन्थकार की धार्मिक तुलना है, किसी दूसरे मत के सभी अनुयायियों के बारे में अनुभवसिद्ध कथन नहीं।]
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1517,6 +1812,11 @@ Incluso las personas que **caminan** con cautela a veces **tropiezan**;
 Así también Prapannas puede, en raras ocasiones, **mostrar** estos sentimientos;  
 Pero estos sentimientos o nociones inadecuados **desaparecerán**  
 por la sabiduría posterior que se origina en la razón.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+सावधानी से चलने वाले लोग भी कभी-कभी ठोकर खा जाते हैं; इसी प्रकार प्रपन्न भी, विरले अवसरों पर, ये भाव प्रकट कर सकते हैं; किन्तु ये अनुचित भाव अथवा धारणाएँ तर्क से उत्पन्न परवर्ती विवेक से विलीन हो जाएँगी।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1579,6 +1879,12 @@ por la sabiduría posterior que se origina en la razón.
 इव्वळवुम् कीऴे सिन्दित्तिरुन्दालुम् अबाय विषयत्तिल् सिलरुक्कु देहावसानत्तिऩ् पिऱगुम् विळम्बम् तॆरिगिऱदे ऎऩ्ऱु केळ्वि.  
 इदऱ्कु समादानम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The Tamil original explains that in such a prapanna they cannot remain established in the manner they remain in a Cārvāka. The Cārvāka, denying another world and the divine abode and affirming only this visible life, can maintain the ideas “I” and “mine” without opposition from his own doctrine. The prapanna, by contrast, is under the Lord's favour and knows that he belongs to Him. Therefore even if these notions intrude, they do not become fixed as the governing principle of his life. [The passage's contrast with Cārvāka is a contrast within the author's religious argument; it is not an empirical claim about all people of another school.]
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1616,6 +1922,11 @@ and how the offences will be expiated within the required time.
 Si **se cometen** delitos,  
 **durarán** solo hasta el momento de **ganar perdón o el castigo**  
 y cómo **se expirarán** los delitos dentro del tiempo requerido.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+अपराधों के प्रायश्चित्त-विषयक अध्याय में, हमने यह बताया कि यदि अपराध किए जाएँ, तो वे केवल क्षमा-प्राप्ति अथवा दण्ड-भोग के समय-पर्यन्त ही रहेंगे, और यह कि अपराध अपेक्षित समय के भीतर भोग लिए जाएँगे।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1656,6 +1967,25 @@ y cómo **se expirarán** los delitos dentro del tiempo requerido.
 प्रारब्ध-दुष्कृत--मूलक प्राप्तवागुव अहङ्कार-ममकारगळु स्थिरवागि ई प्रपन्ननल्लि निल्ललारवॆन्दु हेळुत्तारॆ. चार्वाकनिगादरॆ स्थिरवागि निल्लबहुदु. ई प्रपन्ननिगादरॆ भगवद्-अनुग्रह--महिमॆयिन्द इन्तह अहङ्कार-ममकारगळु ऎल्लो ऒन्दु कालदल्लि उण्टागबहुदु, उण्टादरू शीघ्र-निवृत्तियुण्टॆन्दु हेळुत्तारॆ. परिताप हुट्टि प्रायश्चित्त-मूलक क्षमापणॆयन्नु केळिकॊण्ड ऒडनॆये निवर्तिसबहुदु. हागॆ क्षमापणॆयन्नु प्रार्थिसदिद्दरॆ अल्प-शिक्षॆयिन्द निवर्तिसबहुदु. अथवा स्वल्प-कालविद्दु विवेक उण्टाद ऒडनॆये निवर्तिसिहोगबहुदु, आदुदरिन्द ईतनु देहावसानदल्लि मोक्षवन्नु प्रार्थिसिद्दल्लि, अष्टरॊळगे इवॆल्ला कळॆदु होगि प्रपन्नन प्रार्थनॆगॆ अनुसारवागि निर्याणवुण्टागलु अभ्यन्तरविल्लवॆन्दु हेळिरुत्तारॆ. ई प्रपन्ननु प्रपत्ति-कालदल्लि प्रार्थिसिद कालक्कॆ मेलॆ विळम्बविल्लवॆम्बुदु मुख्याभिप्रायवु. सत्य-व्रतनल्लि माडिद शरणागति-सङ्कल्पानुगुण आ सत्य-सङ्कल्पनु नडिसिकॊडदे इरनु. ई अभिप्रायगळु हिन्दॆये अपराध-परिहाराधिकारदल्लि हेळिदुदन्नु ज्ञापक कॊट्टिरुत्तारॆ. 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 69; printed p. 1677 [printed numeral defective]. -->
+Since the surrendered person has divine favour, ego and possessiveness cannot permanently abide in him. Yet he can stumble, just as even one who walks attentively may accidentally trip. On some occasion these faults may arise and continue until discrimination reasserts itself; through the restored clarity of understanding they then depart. Where they occasion a specific offence, that offence too has a limit: it can end with a request for the Lord's forgiveness, *kṣamāpaṇa*, or, where such repentance and expiation are not performed, with a light corrective punishment, *śikṣā*. The author recalls that these modes were explained in the *Aparādha-parihārādhikāra*. By the time specified in the person's surrender-prayer—particularly by the end of the present body—the offending condition is removed. It is not an endless bond that overrides the surrender. A passing stumble can be cleansed by discrimination, by contrite supplication, or by correction; it is unlike firmly holding a Cārvāka doctrine of independent self-ownership.
+
+<!-- Source PDF p. 70; printed p. 1678. -->
+Thus past evil may occasionally provoke possessiveness, but it cannot remain fixed against the Lord's favour. The fault may cease through renewed understanding, or immediately on begging pardon with remorse and expiation, or after mild discipline if forgiveness is not sought. If the prapanna prayed that his liberation take place at the end of this present body, these faults are removed within that time and no delay beyond the promised time is needed. The Lord whose solemn promise was invoked at surrender does not fail to carry out the terms of that prayer. This recalls the teaching of the chapter on offences.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 69; मुद्रित पृ. 1677 [अङ्क अस्पष्ट]। -->
+प्रपन्न को भगवदनुग्रह प्राप्त है, इसलिए अहङ्कार और ममकार स्थिर नहीं रहेंगे। फिर भी अत्यन्त सावधानी से चलनेवाला मनुष्य कभी ठोकर खा सकता है। उसी प्रकार ये दोष किसी समय उत्पन्न हो सकते हैं; किन्तु विवेक पुनः जागते ही तत्त्वज्ञान से मिट जाते हैं। यदि उनसे अपचार हुआ तो उसकी भी अवधि है: भगवान् से क्षमायाचना (*क्षमापण*) करते ही दोष दूर हो सकता है; यदि पश्चात्ताप और प्रायश्चित्त न किया जाए तो प्रभु द्वारा दिए अल्प दण्ड (*शिक्षा*) के भोग से निवृत्ति हो सकती है। यह क्रम पहले अपराधपरिहाराधिकार में कहा जा चुका है। व्यक्ति ने अपने समर्पण में जिस समय को निर्दिष्ट किया, विशेषतः इस देह के अन्त तक, तब तक ये बाधाएँ हटाई जाती हैं। क्षणिक ठोकर शरणागति को अनन्त काल के लिए निष्फल नहीं करती। विवेक, अनुतापपूर्ण क्षमाप्रार्थना तथा उचित सुधार—इनके द्वारा परिहार होता है; यह स्वतन्त्र स्वामित्व की स्थायी भावना से भिन्न है।
+
+<!-- स्रोत PDF पृ. 70; मुद्रित पृ. 1678। -->
+प्रारब्धदुष्कृत से अहङ्कार-ममकार कभी प्रकट हो सकते हैं, पर भगवदनुग्रह के कारण स्थिर नहीं रहते। विवेक से, पश्चात्तापसहित क्षमाप्रार्थना करते ही, अथवा क्षमा न माँगने पर अल्प दण्ड सहने से वे निवृत्त होते हैं। यदि प्रपन्न ने अपने वर्तमान शरीर के अन्त में मोक्ष माँगा है, तो उस समय तक ऐसे दोष हट जाने से निर्दिष्ट समय के आगे विलम्ब का कारण नहीं रह जाता। सत्यव्रत परमेश्वर प्रपत्तिकाल में माँगे गए फल की उस समय परिपूर्ति अवश्य करेंगे। इस प्रकार अपराधपरिहाराधिकार का निर्णय स्मरण कराया।
+</details>
+
 </details>
 
 #### काल-नियमाभावे
@@ -1694,6 +2024,15 @@ In the case of those who performed prapatti without indicating any definite time
 
 En el caso de aquellos que **realizaron** Prapatti  
 sin **indicar** ningún tiempo definido (para el logro de mokṣa),
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जिन्होंने मोक्ष-प्राप्ति के लिए कोई निश्चित समय इंगित किए बिना प्रपत्ति की, उनके विषय में इस प्रकार कहा गया है—
+
+'जिस मनुष्य ने मेरे प्रति प्रपत्ति की है और जो बारम्बार किए गए पापों से विरत नहीं हुआ, वह अपने समस्त पापों को भोग चुकने के पश्चात्, विलम्ब से मुझे प्राप्त करता है।'
+
+चूँकि प्रपन्न मोक्ष-प्राप्ति पर उद्यत है, अतएव उसमें अन्य लाभों के प्रति किसी दीर्घकालिक अभिलाषा की सम्भावना नहीं है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1764,6 +2103,17 @@ sin **indicar** ningún tiempo definido (para el logro de mokṣa),
 मुदल् च्लोकत्तिल् मुदऱ्पदम् अबाय अविरद; ऎऩ्बदाम्, अपायात् विरतः, ऎऩ्ऱुम् पाडम्.  
 च्लोकार्त्तमावदु—नरः—संसारविरक्तऩाय् मुमुक्षुवाय्, मां शरणं गतः—ऎऩ्ऩैच् चरणमागवुम् अडैन्दवऩ् पिऱगु शश्वत्—अडिक्कडि सॆय्यप्पडुगिऱ अपाय-अबरादङ्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Why, then, does the *Lakṣmītantra* speak of delay? The answer turns on whether the time of liberation was specified. The previous passage addressed a person who prayed for departure at a definite time. The next concerns one who performed surrender without specifying a time and may have to wait for detachment. This is the scope assigned to the *Lakṣmītantra* passage, cited in this context as chapter 17.102.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+तब लक्ष्मीतन्त्र में विलम्ब क्यों कहा? इसका उत्तर समय का निर्देश करना या न करना है। पिछला कथन उस व्यक्ति के लिए था जिसने निर्याण का समय स्पष्ट माँगा है। आगामी लक्ष्मीतन्त्रवचन ऐसे व्यक्ति के लिए लिया गया है जिसने समर्पण किया, किन्तु समय निर्दिष्ट नहीं किया और जिसे वैराग्य तक प्रतीक्षा हो सकती है। यहाँ लक्ष्मीतन्त्र १७.१०२ का उल्लेख है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1862,6 +2212,22 @@ it is said as follows:
 
 [[P1679]]
 
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 71; printed p. 1679. -->
+The *Lakṣmītantra* line, with variants, is **अपायानिरतश्चेन्मां चैव शरणं गतः। तनूकृत्याखिलं पापं मामाप्नोति नरः शनैः॥** [the first word also appears as **अपायाद्विरतः** in some reading]. If read “one who persists in offences,” it says: even someone who has sought Me as refuge, if after that he repeatedly engages in offences, attains Me after gradually exhausting all those sins, by expiation or undergoing their fruits. With the other reading, “one who has turned away from offences,” the grammatical meaning changes correspondingly. The printed Kannada explicitly treats these alternatives. The passage does not itself say whether the delay is confined to this life or extends into another. The *Sārāsvādinī* commentator, in connection with the next statement, is reported as accepting that a surrender made without designating the departure-time may be delayed even through another birth if taste for other ends does not cease.
+
+Previously the text had said that a genuine prapanna's egoism and possessiveness could not remain fixed: if they occur, they last only until insight, pardon or corrective punishment, and so do not thwart a request for liberation at the time of this body's end. The *Lakṣmītantra*'s teaching of delay is therefore assigned to the case where the prapanna did not pray for any particular time. The conditions for delay and its absence in regard to egoism have thus been distinguished.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 71; मुद्रित पृ. 1679। -->
+लक्ष्मीतन्त्र का वचन पाठभेद सहित आता है—**अपायानिरतश्चेन्मां चैव शरणं गतः। तनूकृत्याखिलं पापं मामाप्नोति नरः शनैः॥** [प्रथम पद का अन्य पाठ **अपायाद्विरतः** बताया है]। ‘अपराधों में लगा रहता है’ पढ़ें तो अर्थ: ‘मेरी शरण लेने के बाद भी यदि मनुष्य बार-बार अपराध करे, तो उनके प्रायश्चित्त या फलभोग द्वारा पाप क्षीण करके धीरे-धीरे मुझे पाता है।’ ‘अपराधों से निवृत्त’ पाठ लेने पर तदनुसार व्याकरणार्थ भिन्न होगा। कन्नड टीका दोनों सम्भावनाओं को स्पष्ट रखती है। इस वचन में विलम्ब इसी जन्म तक है या दूसरे जन्म तक, यह स्वयं निर्दिष्ट नहीं। *सारास्वादिनी* के टीकाकार का मत बताया है कि निर्याणकाल के निर्देश के बिना प्रपत्ति करनेवाले की दूसरे फलों में रुचि न मिटे तो जन्मान्तर तक विलम्ब भी सम्भव है।
+
+पिछले कथन में अहङ्कार-ममकार की अस्थिरता तथा विवेक, क्षमापण या अल्पशिक्षा से उनकी निवृत्ति बताकर यह सिद्ध किया था कि वर्तमान शरीर के अन्त में मुक्ति की विशिष्ट प्रार्थना बाधित नहीं होती। लक्ष्मीतन्त्र की विलम्बवाणी को बिना किसी कालविशेष की प्रार्थना किए प्रपत्ति करनेवाले से सम्बन्धित करते हैं। इस प्रकार अहङ्कार-विषयक अविलम्ब और विलम्ब का भेद बताया।
 </details>
 </details>
 
@@ -1996,6 +2362,20 @@ he is not likely to have any long-standing desire for other benefits.
 जगत् व्यापारादि प्राकृत कार्यत्तिलुम् मोक्षार्त्त भगवत् पक्तियिलुम् इऴिन्दवरागैयाले अवर्गळ् इरुविद सिन्दऩै युळ्ळवर्गळ्.  
 इवऩ् वेऱु प्रयोजनत्तिऱ्काग उपायम् सॆय्दालुम् ईश्वरऩ् पलऩळिक्काद पोदुम् मोक्षत्तिऱ्कु विळम्बमिल्लै.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 72; printed p. 1680. -->
+**Desire for another fruit as a possible cause of delay**
+The second obstacle is *prayojanāntara-ruci*: fondness for wealth, pleasures and other fruits besides liberation. Because the prapanna has turned towards liberation and performed surrender, this attraction ought not to remain firm in him. Worldly pleasures are trifling, unstable, mixed with sorrow and productive of sorrow, while liberation is lasting and unsurpassed. Reflection upon their nature soon loosens attachment, so in an ordinary case such a passing taste need not cause delay.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 72; मुद्रित पृ. 1680। -->
+**अन्य प्रयोजन की रुचि से विलम्ब**
+दूसरा दोष *प्रयोजनान्तररुचि* है—मोक्ष के अतिरिक्त धन, भोग आदि की आकाङ्क्षा। प्रपन्न मोक्षार्थी बनकर समर्पण करता है; अतः उसके चित्त में यह रुचि स्थायी नहीं होनी चाहिए। सांसारिक सुख तुच्छ, क्षणिक, दुःखमिश्रित और दुःखफलवाले हैं; मोक्ष स्थिर और निरतिशय सुख है। इनका विवेक होने से दूसरी इच्छा शीघ्र ढीली पड़ती है, इसलिए सामान्यतः उसका क्षणिक उदय विलम्ब का अनिवार्य कारण नहीं।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2028,6 +2408,11 @@ Como los que **tienen** Brahma Bhāvana y Karma Bhavana, (Brahma, Rudra y simila
 **podrían entretener** el deseo de otros beneficios  
 junto con el deseo de mokṣa;  
 Si **es** así, Iśvara, que **es** su **simpatizante**,
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जिनमें ब्रह्मभावना तथा कर्मभावना—दोनों हैं, जैसे ब्रह्मा, रुद्र आदि, उनके समान वे भी मोक्ष की अभिलाषा के साथ-साथ अन्य लाभों की अभिलाषा रख सकते हैं; यदि ऐसा हो, तो ईश्वर, जो उनके हितैषी हैं,
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2100,6 +2485,17 @@ Si **es** así, Iśvara, que **es** su **simpatizante**,
 इदऱ्कु प्रमाणम् याचित इत्यादि.  
 उत्तरार्त्तम् बालमग्नौ पतन्तं तु माता किं न निवारयेत् ऎऩ्ऱदु, पक्तर्गळाले
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+But one may object from the example of gods such as Brahmā, Rudra and Indra: some are said to possess desire for Brahman-attainment alongside a desire to discharge cosmic functions and enjoy other fruits. May not an aspirant likewise continue to want both liberation and the fruits of *dharma, artha* and *kāma*? The author accepts that such mixed desire can occur and asks what the beneficent Supreme Lord does for one who has entrusted himself to Him. The scriptural reply is given in the following verses. The contrast is not that the mixed desire becomes the person's ultimate true nature; rather the divine protector treats it as an obstacle whose removal is for his welfare.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+किन्तु ब्रह्मा, रुद्र, इन्द्र आदि के उदाहरण से शङ्का हो सकती है: कुछ प्राणियों में ब्रह्मप्राप्ति की इच्छा के साथ लौकिक कार्य, सृष्टिव्यापार और अन्य फलों की आकाङ्क्षा भी देखी जाती है। क्या किसी मोक्षार्थी में मोक्ष तथा धर्म-अर्थ-काम—दोनों की रुचि सम्भव नहीं? इस मिश्रित इच्छा को मानकर पूछा जाता है कि उस प्रपन्न के हित में तत्पर परमेश्वर क्या करते हैं। अगली प्रमाणवाणियाँ उसी का समाधान देती हैं। प्रयोजनान्तरवासनाओं को यहाँ आत्मा का सच्चा परमलक्ष्य नहीं मानते; वे उसके हित में दूर किए जानेवाले अवरोध हैं।
+</details>
+
 </details>
 
 #### अहितादानम्
@@ -2139,6 +2535,13 @@ Does not the mother prevent her child
 that longs to fall into the fire ?" 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'भक्त के माँगने पर भी, ईश्वर उसे वह करने की अनुमति नहीं देते जो उसके अपने लिए हितकर नहीं है। क्या माता अपने उस शिशु को नहीं रोकती जो अग्नि में गिरने को उत्सुक है?'
+
+'जिसे मैं आशीर्वाद देना चाहता हूँ—उसका धन मैं उससे हर लेता हूँ। तब उसके सम्बन्धी उसे त्याग देते हैं। वह दुःखी हो जाता है। यदि, अपने दुःख में, वह फिर भी मुझसे लिपटा रहता है, तो मैं उसे ऐसे आशीर्वाद प्रदान करता हूँ जो देवों के लिए भी अप्राप्य हैं।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘‘याचितोऽपि सदा भक्तैर्नाहितं कारयेद्धरिः’’(विष्णुधर्मः।) 
@@ -2167,6 +2570,7 @@ that longs to fall into the fire ?"
 प्रपन्ननाद नन्तर आतनु भगवन्तनिगॆ इष्टनादुदरिन्द आतनु बुद्धियिल्लदॆ ऒन्दु वेळॆ अ-हितवादुदन्नु केळिकॊण्डरू सर्वेश्वरनु परम-हितैषियागि अदन्नु कॊडुवदिल्लवॆम्ब भाववु," 
 
 </details>
+
 </details>
 
 #### हरणम्
@@ -2262,6 +2666,38 @@ porque **se dice** (como arriba)
 
 यस्यानुग्रहमिच्छामि धनंतस्यहराम्यहम्। बांधवानां वियोगैश्च भृशंभवतिदुःखितः॥ तेनदुःखेन संतप्तो यदिमां न परित्यजेत्। तंप्रसादं करिष्यामि यस्सुरैरपि दुर्लभः॥ यारिगॆ अनुग्रहिसलु इच्छिसुत्तेनो अवन धनवन्नु अपहरिसुत्तेनॆ. बंधुगळ वियोगदिंदलू बहळ दुःखवन्नु पडॆदवनागुत्तानॆ. आ रीतिय दुःखदिंद संतप्तनागि नन्नन्नु बिडदॆ इद्दरॆ, इंद्रादि देवतॆगळिगू सिगद अनुग्रहवन्नु अवनिगॆ नानु माडुत्तेनॆ,
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 73; printed p. 1681. -->
+For the prapanna the Lord acts as the one principally concerned with his good. Scripture says **याचितोऽपि सदाभक्तैरनाहितं कारयेद्धरिः** [the text reads *nāhitam*, and the fuller quotation is uncertain]—“Hari does not bring about what harms His devotees, even if they ask for it repeatedly.” If a person from want of insight asks for something harmful, He declines to give it. Another declaration is **यस्यानुग्रहमिच्छामि धनं तस्य हराम्यहम्**—“From the person to whom I wish to show grace, I take away wealth”; *dhana* can signify wealth or an object the person regards as his greatest treasure. Removal is not arbitrary malice but a means to dislodge attachment. The *Kuṇḍadhāra* story is adduced for this purpose.
+
+The Lord may therefore remove other-fruit desire in more than one way: He may refuse the requested worldly acquisition; He may take away a deeply valued possession so that the devotee develops dispassion; He may grant insight into the littleness, impermanence and suffering mixed into those pleasures, thereby producing aversion; or He may allow some enjoyments and afterwards cause the person to turn away from them. The stories of Saubhari and Kucela exemplify the latter possibilities. If liberation was sought for a specified time, the Lord brings about the requisite dispassion within that period and does not postpone liberation beyond the requested time.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 73; मुद्रित पृ. 1681। -->
+प्रपन्न के लिए भगवान् सर्वथा हितपरायण हैं। प्रमाण है—**याचितोऽपि सदाभक्तैरनाहितं कारयेद्धरिः** [मूल में *नाहितं* का पाठ है; पूरा उद्धरण सन्दिग्ध]—‘भक्त बार-बार माँगें, फिर भी हरि उनके लिए अहितकारी वस्तु नहीं करते।’ अज्ञानवश हानिकर वस्तु माँगने पर वे उसे देने से इनकार कर सकते हैं। दूसरा वचन है—**यस्यानुग्रहमिच्छामि धनं तस्य हराम्यहम्**—‘जिस पर कृपा करना चाहता हूँ, उसका धन हर लेता हूँ।’ *धन* से पैसा अथवा अत्यन्त प्रिय वस्तु—दोनों अभिप्रेत हो सकते हैं। उसे हटाना द्वेष नहीं, आसक्ति नष्ट करने का उपाय है। कुण्डधार की कथा इसी हेतु उद्धृत है।
+
+अतः भगवान् अन्यप्रयोजन की रुचि अनेक प्रकार से मिटाते हैं: माँगा हुआ ऐहिक फल न दें; प्रिय वस्तु छीनकर वैराग्य जगाएँ; भोग की अल्पता, अस्थिरता और दुःखमिश्रता का विवेक दें; अथवा कुछ भोगों का अनुभव कराकर अन्त में उनसे विरक्ति उत्पन्न करें। उत्तरवर्ती दो उपायों के उदाहरण सौभरि और कुचेल हैं। यदि प्रपन्न ने मुक्ति के लिए विशिष्ट काल माँगा है, तो उससे पहले ये बाधाएँ दूर कर देते हैं; उस निर्दिष्ट काल के बाद निर्याण रोकना नहीं पड़ता।
+
+<!-- स्रोत PDF पृ. 74; मुद्रित पृ. 1682। -->
+सौभरि और कुचेल के प्रसङ्ग की तरह भगवान् कभी कुछ भोग देकर उनसे स्वयं घृणा अथवा वैराग्य उत्पन्न कराते हैं; कभी प्रत्यक्ष विवेक से रुचि छुड़ाते हैं। परिणाम एक है: जिस प्रपन्न ने देहत्याग का समय निर्धारित किया है, उसके लिए *प्रयोजनान्तरवैमुख्य*, अन्य फलों से विमुखता, उसी समय के भीतर हो जाती है। परमपद को परमश्रेय माननेवाला छोटा फल स्थायी रूप से नहीं चाहता।
+
+ब्रह्मा-रुद्र-इन्द्रादि के उदाहरण का प्रश्न इसलिए दोहराया गया कि मोक्षरुचि के साथ दूसरे फलों की कामना का मिश्रण सम्भव है, अतः उसका वास्तविक परिहार बताना आवश्यक है। कालविशेष माँगनेवाले प्रपन्न के हित में भगवान् (१) अज्ञान से माँगे अहित को रोकते हैं, (२) बाधक प्रिय वस्तु दूर करते हैं, (३) भोग की क्षुद्रता तथा दुःखयुक्तता का ज्ञान कराते हैं, अथवा (४) सीमित भोग दिलाकर उनमें अरुचि उत्पन्न कराते हैं। कथाएँ और काल निर्दिष्ट न करनेवाले प्रपन्न की स्थिति आगे आती है।
+
+<!-- स्रोत PDF पृ. 75; मुद्रित पृ. 1683। -->
+भगवान् द्वारा प्रपन्न की प्रयोजनान्तररुचि दूर करने के चार प्रकार पूरे होते हैं: (१) हानिकर याचना को न देना; (२) जिस सम्पत्ति में ममता हो, उसे हटाकर विरक्ति जगाना—कुण्डधारोपाख्यान इसका उदाहरण है; (३) भोगों की क्षुद्रता, अस्थिरता और दुःखमिश्रता का विवेक कराना; (४) कुछ दिन भोग कराकर पीछे उन्हें छोड़ने की इच्छा उत्पन्न करना—सौभरि और कुचेल की कथाएँ इसके उदाहरण हैं। इसलिए जिसने समर्पण करते समय मोक्ष का समय निश्चित माँगा हो, उससे पहले अन्य प्रयोजनों का आकर्षण मिटाकर उसी काल में निर्याण और मोक्ष दिया जाता है; आगे विलम्ब नहीं। जिसने कालविशेष निर्दिष्ट नहीं किया, उसके लिए वैराग्य प्राप्त होने तक विलम्ब सम्भव है—अब यह प्रमाणपूर्वक बताते हैं।
+
+**नाहितं कारयेद्धरिः**—हरि अहित नहीं करते। निर्हेतुक कृपा से उन्होंने जीवों को देह और इन्द्रियाँ दीं, सत्शास्त्र दिए तथा उन्हें उपदेश करनेवाले सद्गुरुओं का पृथ्वी पर प्रादुर्भाव कराया। वे इस प्रतीक्षा में रहते हैं कि जीव उनकी शरण लेकर उन्हें प्राप्त करें। ऐसा दयासागर क्या किसी का अहित करेगा? नहीं। शङ्का होती है: हिंसक व्याघ्र और सर्प आदि किसने उत्पन्न किए? दुष्टजन और लोगों का आचरण बिगाड़नेवाली प्रवृत्तियाँ क्यों पैदा होती हैं? राजस-तामस पुराण तथा कुदर्शन क्यों हैं, और उन्हें सिखाकर स्वयं को तत्त्वदर्शी कहनेवाले क्यों उत्पन्न होते हैं? ये क्या अहित नहीं? समाधान यह है कि कर्मानुसार दण्ड देनेवाले शास्ता के लिए ये सब जीव के अपने दुष्कर्म से देय दुःख के साधन हैं। जैसे न्यायाधीश अपराध के अनुरूप दण्ड के लिए कारागार की व्यवस्था करता है, उसी प्रकार प्रभु भी कर्मानुरूप शासना करते हैं। न्यायाधीश का दण्ड देना उसे स्वभाव से अहितैषी नहीं बना देता। जीव शुभ कर्म करने लगे तो प्रभु उसका हित कर उसे अपने आश्रय की ओर लाते हैं और रक्षा करते हैं।
+
+<!-- स्रोत PDF पृ. 76; मुद्रित पृ. 1684। -->
+न्यायाधीश के दृष्टान्त से स्पष्ट हुआ कि दण्डविधान दुर्भावना नहीं है। **कुण्डधारोपाख्यान।** एक निर्धन ब्राह्मण यज्ञ करने के लिए धन चाहता था। उसने देवताओं की उपासना में तप किया, किन्तु इच्छा पूरी न हुई। एक दिन कुण्डधार को देखकर सोचा कि ये उसकी कामना पूरी करेंगे। उसने अर्घ्य, पाद्य, गन्ध, धूप, दीप आदि से कुण्डधार की पूजा कर निवेदन किया। कुण्डधार ने पहले **आशायाः ... धर्मः क्रोधोऽसूया सुतौ स्मृतौ** जैसे वचन से उपदेश दिया [सही उद्धरण प्रति में क्षतिग्रस्त है] और अपनी शक्ति से ब्राह्मण को स्वप्न दिखाया। स्वप्न में अनेक तपस्वी कुशासन पर बैठे मणिभद्र नामक देवता से वर प्राप्त कर रहे थे। कुण्डधार ने भी मणिभद्र को नमस्कार करके अपने शिष्य के लिए धन माँगा, किन्तु उसके साथ यह भी प्रार्थना की कि ब्राह्मण की धनतृष्णा मिटे और धर्म में रुचि बढ़े। देवता ने आशीर्वाद दिया। जागने पर ब्राह्मण को ज्ञान हुआ; धन की इच्छा छोड़कर धर्माचरण और तपस्या के लिए वन गया। कुछ समय बाद कुण्डधार ने दर्शन देकर उसे दिव्यदृष्टि दी। कहा: अपार धनवाले राजाओं की दशा देखो; अनेक महापाप करके नरक भोग रहे हैं। धन-कामना के साथ क्रोध, लोभ, मद, मत्सर और भय आते हैं; ये परमकल्याण का द्वार बंद करते हैं। कुण्डधार ने फिर कहा कि यदि अब भी धन चाहो, तो उसे देने की शक्ति मुझमें है। ब्राह्मण का उत्तर अगले पृष्ठ पर है।
+
+<!-- स्रोत PDF पृ. 77; मुद्रित पृ. 1685। -->
+ब्राह्मण ने कुण्डधार के चरणों में प्रणाम कर कहा कि आपने परम तत्त्व का उपदेश किया; अब मुझे धन नहीं चाहिए। कुण्डधार ने उसे आशीर्वाद देकर अन्तर्धान किया। स्रोत में इस कथा का निर्देश महाभारत, अध्याय २७६ की ओर है। इससे ज्ञात हुआ कि प्रिय भोग्य वस्तु की आसक्ति हटाना अनुग्रह हो सकता है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2301,6 +2737,15 @@ La misma idea **se encuentra** en la historia de Kundadhāra [^es57].
     **asegurada** que su **seguidor** debe **apegarse** al Dharma.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+क्योंकि ऐसा कहा गया है। यही भाव कुण्डधार की कथा में पाया जाता है।
+
+कुण्डधार—एक मनुष्य, जो कुण्डधार के प्रति भक्तिपूर्वक अनुरक्त था, ने उनसे धन की याचना की। कुण्डधार ने, धन प्रदान करने के स्थान पर, यह सुनिश्चित किया कि उनका अनुयायी धर्म के प्रति अनुरक्त हो जाए।
+
+वे उन्हें वे तथाकथित लाभ प्रदान नहीं करेंगे, क्योंकि वे उसके हित के लिए नहीं हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुण्डधारोपाख्यानादिगळिलुञ्जॊल्लुगिऱबडिये 
@@ -2323,6 +2768,26 @@ La misma idea **se encuentra** en la historia de Kundadhāra [^es57].
 ऎम्ब, **इत्यादिगळिलुम्** - इन्तह प्रमाणगळल्लू, मत्तु कुण्ड-धारोपाख्यानवे मॊदलादवुगळल्लू, **शॊल्लुगिरपॆडिये** - हेळिरुव मेरिगॆ, 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 74; printed p. 1682. -->
+Some enjoyments can be granted to the prapanna until he grows disgusted with them of his own accord, as in the stories of Saubhari and Kucela. Or the Lord gives him direct discrimination and thereby produces disinclination. The crucial result is the same: where surrender explicitly named the time for departure, *prayojanāntara-vaimukhya*, aversion to other objects, is produced before that time. One who regards the Lord's supreme abode as the highest good cannot permanently cherish lesser ends.
+
+The commentator repeats the objection concerning cosmic deities, who appear both to aspire to the highest and to continue worldly operations; this explains why mixed desire must be dealt with rather than assumed never to arise. For the prapanna who has specified a time, the Lord, resolved to do good, (1) declines the harm he inadvertently asks for, (2) takes away favourite things when attachment to them obstructs his true welfare, (3) reveals their weakness and the sorrow inseparable from them, or (4) grants limited enjoyments until they no longer attract. The historical examples and the qualification about cases without a specified time follow.
+
+<!-- Source PDF p. 75; printed p. 1683. -->
+The four ways in which the Lord removes the prapanna's desire for other fruits are completed: (1) refusing an injurious request; (2) taking away possessions to which he is attached, illustrated by the account of Kuṇḍadhāra; (3) causing him to understand that worldly objects are slight, impermanent and mixed with misery; and (4) granting some such enjoyments for a time and then giving rise to a desire to relinquish them, as with Saubhari and Kucela. Hence, for the person who stated at surrender the time when liberation should be attained, the Lord removes attachment to other ends and grants departure at that requested time without additional postponement. For someone who made no such specification, the next passage explains, with scriptural warrant, that there may be a waiting period until detachment arises.
+
+**नाहितं कारयेद्धरिः**, “Hari does not bring about what is harmful.” He bestowed upon embodied souls their bodily and sensory faculties, taught sound scripture, and arranged for true teachers to appear on earth to impart it. He waits for souls to seek refuge in Him and come to Him. Could an ocean of compassion such as this deliberately do them harm? No. An objection is raised: has He not created tigers, serpents and other dangerous beings? Do wicked persons not arise and corrupt others? Do misleading teaching and Purāṇas of *rajas* and *tamas* not occur, along with teachers who corrupt understanding while styling themselves knowers of truth? Do these not cause injury? The reply is that the Lord also functions as the karmically just disciplinarian. Such things can serve as conditions for the suffering due to each soul's misdeeds, just as a judge maintains prisons to administer the punishment due for crimes. The fact that a judge corrects offenders does not make him one who wishes harm for its own sake. Similarly the Lord provides for correction under karma, and when the soul begins good action He guides it to seek Him and be protected.
+
+<!-- Source PDF p. 76; printed p. 1684. -->
+The argument that a judicial correction is not malevolence concludes. **Kuṇḍadhāra's story.** A poor Brahmin wished to perform sacrifices and undertook penance directed towards the deities in search of the wealth needed; it brought no result. He then encountered Kuṇḍadhāra, thought this figure could accomplish his intention, worshipped him with water of welcome, water for the feet, fragrant substances, incense and lamps, and stated his request. Kuṇḍadhāra first instructed him with a saying beginning **आशायाः ... धर्मः क्रोधोऽसूया सुतौ स्मृतौ** [the exact quotation is damaged], then through his power caused the Brahmin to dream. In the dream many ascetics sat upon *kuśa* seats and received favours from the deity Maṇibhadra. Kuṇḍadhāra also approached Maṇibhadra and asked not only that the Brahmin be endowed with wealth but, more importantly, that he be blessed with freedom from the craving for wealth and an inclination towards dharma. The blessing was granted. On awakening the Brahmin gained insight, abandoned desire for wealth and went to the forest to practise austerity and live by dharma. After a time Kuṇḍadhāra appeared and bestowed divine sight upon him. He directed him to see the fate of kings possessing enormous riches: they had committed great sins and were suffering hell. He pointed out that desire, with its companions anger, greed, pride, jealousy and fear, bars the road to the highest good. Kuṇḍadhāra nevertheless offered to provide abundant wealth if he still wished for it. The Brahmin's response follows.
+
+<!-- Source PDF p. 77; printed p. 1685. -->
+The Brahmin bowed at Kuṇḍadhāra's feet and said that the supreme truth had been taught to him and he wanted wealth no longer. Kuṇḍadhāra blessed him and vanished. This is referred to the *Mahābhārata*, chapter 276 in the edition cited. The example shows that removal of a cherished aim can be an act of beneficence.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2446,6 +2911,11 @@ A veces Iśvara **crea** en la Prapanna un disgusto por estas otras cosas
 al **hacerle darse cuenta** de que **son** triviales, transitorios y se mezclan con dolor.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+कभी-कभी ईश्वर प्रपन्न में इन अन्य वस्तुओं के प्रति विरक्ति उत्पन्न कर देते हैं, उसे यह अनुभव कराकर कि वे तुच्छ, अनित्य तथा दुःख से मिश्रित हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 सिलवऱ्ऱिले अल्पास्थिरत्वदुःखमिश्रत्वादिविवेकत्तालेय् इवऩ् तऩक्करुचियै विळैप्पित्तुम्  
@@ -2465,6 +2935,7 @@ al **hacerle darse cuenta** de que **son** triviales, transitorios y se mezclan 
 [[P1681]]
 
 </details>
+
 </details>
 
 #### भोगेन स्वतो निर्वेदावकाशः
@@ -2499,6 +2970,11 @@ A veces, como en el caso de Soubhari y Kuchela,
 pero les **hace sentir** una aversión para ellos después.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+कभी-कभी, जैसा शौभरि तथा कुचेल के विषय में हुआ, वे उन्हें उनके द्वारा अभिलषित लाभ दे देते हैं, किन्तु तत्पश्चात् उनमें उनके प्रति विरक्ति उत्पन्न कर देते हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 सौभरिकुचेलादिगळुक्कुप्पोले सिल भोगङ्गळैक् कॊडुत्तुत् ताऩे यलमर्न्दुविडप्पण्णियुम् 
@@ -2530,6 +3006,33 @@ pero les **hace sentir** una aversión para ellos después.
 सौभरि मत्तु कुचेलरे मॊदलादवर हागॆ, **शिलभोगङ्गळै कॊडुत्तु** - संसार-सुख, धन-वसनादिगळाद कॆलवु भोगगळन्नु कॊट्टु ताने, **अलवुरन्दु विडप्पण्णियुम्** - तावे जुगुप्सॆ हॊन्दि तटस्थरागियागुव हागॆ माडियू, 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Saubhari's story**, referred to *Viṣṇu Purāṇa*, book 4, chapter 2: the sage Saubhari lived in water performing austerities. He repeatedly saw a large fish sporting happily with its mates, children and grandchildren. Through the fault of such association he conceived the wish to marry a beautiful wife, have children and grandchildren, and enjoy household life. He approached Emperor Māndhātṛ, asking for one of his fifty daughters. The king was unwilling to give a daughter to the aged sage, and proposed that marriage could take place only if a daughter herself chose him. Saubhari assented, adopted an extraordinarily handsome form and attracted all fifty daughters. He married them all, provided luxurious dwellings and every enjoyment, begot a hundred and fifty sons and had grandchildren. After enjoying these things he grew disenchanted and reproached his own lack of understanding. **पूर्णेषु पूर्णेषु पुनर्नवानामुत्पत्तयः सन्ति मनोरथानाम्** [printed reading approximately]—“As each wish is fulfilled, fresh wishes arise yet again”: desires have no end. **निःसङ्गता मुक्तिपदम्**, “freedom from attachment is the path to release”; **सङ्गात् सर्वे प्रभवन्ति दोषाः**, “all faults arise through association.” Resolving **आराधयिष्ये तपसैव विष्णुम्**, “I shall worship Viṣṇu through austerity,” he went to the forest with his wives, eventually renounced them, entered the ascetic order and attained Acyuta's abode. The commentator next gives the example of Kucela.
+
+<!-- Source PDF p. 78; printed p. 1686. -->
+**Kucela's story.** Kucela, a learned Brahmin, foremost devotee and beloved boyhood friend of Kṛṣṇa, lived in poverty. His highly faithful wife, distressed by their want, asked him to approach Kṛṣṇa, the giver of all human ends, and request assistance. Kucela thought it enough good fortune to see and bow to the spouse of Śrī; he carried, as a gift, a little flattened rice (*avalakki*, *pṛthuka*) that his wife secured from neighbours. Arriving in Dvārakā, he was overwhelmed by Kṛṣṇa's divine form. Kṛṣṇa embraced him warmly, seated him on a couch, gave the water of reception and other honours, enquired after his welfare, and talked with him about the incidents of their childhood together in the home of their teacher Sāndīpani. He then asked his Brahmin friend **किमुपायनमानीतं ब्रह्मन् मे भवता गृहात्** [quotation partially corrupt]—“What gift have you brought me from your home?” Kucela stood silent in embarrassment because so meagre a gift seemed unfit for the king of kings. Kṛṣṇa's declaration is **अण्वप्युपाहृतं भक्तैः प्रेम्णा भूर्येव मे भवेत्। भूर्यप्यभक्तोपहृतं न मे तोषाय कल्पते॥**—“Even the smallest gift brought in devotion is abundant to Me; an ample gift without devotion brings Me no contentment.” Vidura's hospitality and Duryodhana's elaborate but unwelcome arrangements illustrate the contrast. Kṛṣṇa Himself opened the cloth bundle, took a handful of the flattened rice with joy, and honoured his friend, together with Rukmiṇī. On the following day Kucela departed for home. Neither had he requested riches nor had Kṛṣṇa openly presented them while they were together. The reason is considered on the next page.
+
+<!-- Source PDF p. 79; printed p. 1687 [printed numeral damaged]. -->
+The Lord had reflected, as the *Bhāgavata* explains, that if so poor a person were given great wealth he might become intoxicated by prosperity and forget Kṛṣṇa. Out of compassion He did not immediately place riches before him. Kucela, delighted above all by the meeting, proceeded home, thinking that he had attained extraordinary fortune in seeing the sovereign Lord and receiving such intimate affection. Arriving, he found that his poor dwelling had become an astonishing mansion; his wife was dressed in splendid garments and ornaments; the house overflowed with wealth. He recognised the whole transformation as Kṛṣṇa's grace. Yet he would not allow his mind to be possessed by it; he lived gratefully, worshipping the Lord more intently, and, with wife and children, made use of the means of life without acquisitive obsession. In due course he attained liberation at the body's end. The saying beginning **विषयान् ... भुञ्जीत ...** is adduced to mean that one may receive objects while not clinging to them.
+
+Kṛṣṇa's washing of Kucela's feet teaches another point. The quoted verse beginning **तस्यैव देवदेवस्य हरेर्यज्ञपतेः प्रभोः ... ब्राह्माः प्रभवो दैवं न तेभ्यो विद्यते परम्** [wording partially damaged] shows that, although the Lord is unequalled, sovereign and worshipped by all, He treats exalted devotees and Brahman-knowers as His masters and acknowledges no divinity more honourable to Him than they. If He so regards them, how much more should we revere Bhagavatas? The Saubhari and Kucela narratives are thus used to show that one may be granted enjoyment but eventually grow free of its hold.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**सौभरि का वृत्तान्त** विष्णुपुराण के चतुर्थांश, द्वितीय अध्याय में कहा गया है। मुनि सौभरि जल में तप कर रहे थे। प्रतिदिन उन्होंने एक बड़ी मछली को उसके परिवार, सन्तान और पौत्रों के साथ खेलते देखा। उस संगदोष से उन्हें भी सुन्दरी से विवाह, पुत्र-पौत्र और गृहस्थसुख की इच्छा हुई। वे सम्राट् मान्धाता के पास गए और उसकी पचास कन्याओं में एक को माँगा। वृद्ध मुनि को कन्या देना राजा को रुचिकर न था; उसने कहा, जिस कन्या को आप स्वयं प्रिय लगें वही विवाह करेगी। सौभरि ने स्वीकार कर अत्यन्त सुन्दर रूप धारण किया; सभी पचास कन्याएँ उन पर मोहित हुईं। उन्होंने सबके साथ विवाह कर विलासपूर्ण आवास तथा सब प्रकार के भोग दिए; डेढ़ सौ पुत्र और पौत्र हुए। बहुत सुख भोगने के बाद उन्हें विरक्ति हुई और अपनी अविवेकपूर्ण इच्छा को धिक्कारा—**पूर्णेषु पूर्णेषु पुनर्नवानामुत्पत्तयः सन्ति मनोरथानाम्** [मुद्रित पाठ निकटवर्ती है]—‘एक इच्छा पूरी होने पर फिर नयी इच्छा जन्म लेती है’; मनोरथों का अन्त नहीं। **निःसङ्गता मुक्तिपदम्**—‘अनासक्ति ही मुक्ति का मार्ग है’; **सङ्गात् सर्वे प्रभवन्ति दोषाः**—‘संग से सब दोष जन्म लेते हैं।’ **आराधयिष्ये तपसैव विष्णुम्**—‘तपस्या से विष्णु की आराधना करूँगा’—यह संकल्प कर वे पत्नियों के साथ वन गए; अन्ततः उन्हें छोड़ संन्यासाश्रम लेकर अच्युतपद प्राप्त किया। अब कुचेल का वृत्तान्त आता है।
+
+<!-- स्रोत PDF पृ. 78; मुद्रित पृ. 1686। -->
+**कुचेल की कथा।** कुचेल वेदविद् ब्राह्मण, श्रेष्ठ भागवत और श्रीकृष्ण के प्रिय बालसखा होते हुए भी निर्धन थे। उनकी महापतिव्रता पत्नी ने अभाव से व्याकुल होकर कहा कि आप समस्त पुरुषार्थ देनेवाले कृष्ण के पास जाएँ, सम्भव है उनसे सहायता मिले। कुचेल ने सोचा, श्रीपतिदर्शन और प्रणाम से ही जीवन सफल होगा। पत्नी ने पड़ोस से कुछ चिउड़ा (*अवलक्कि*, *पृथुक*) मँगवाकर उपहार दिया। द्वारका पहुँचकर कृष्ण के दिव्यरूप का दर्शन करते ही कुचेल आनन्दविह्वल हुए। प्रभु ने गाढ़ आलिङ्गन किया, आसन पर बैठाया, अर्घ्य-पाद्य आदि उपचार किए, कुशल पूछा और सान्दीपनि गुरु के आश्रम की बाल्यकालीन लीलाओं का स्मरण कर दोनों ने वार्तालाप किया। फिर कृष्ण ने पूछा—**किमुपायनमानीतं ब्रह्मन् मे भवता गृहात्** [कुछ शब्द अस्पष्ट]—‘हे ब्रह्मन्! घर से मेरे लिए कौन-सा उपहार लाए?’ राजाधिराज को इतने छोटे उपहार के अयोग्य जानकर कुचेल संकोच से झुके रहे। कृष्ण ने कहा—**अण्वप्युपाहृतं भक्तैः प्रेम्णा भूर्येव मे भवेत्। भूर्यप्यभक्तोपहृतं न मे तोषाय कल्पते॥**—‘भक्त प्रेम से अत्यल्प भी दें तो मुझे बहुत लगता है; अभक्त का बड़ा उपहार मुझे प्रसन्न नहीं करता।’ इसके लिए विदुर का आतिथ्य और दुर्योधन की विशाल परन्तु अप्रिय व्यवस्था उदाहरण हैं। कृष्ण ने स्वयं कपड़े की पोटली खोली, एक मुट्ठी चिउड़ा परम प्रसन्नता से ग्रहण किया। रुक्मिणी सहित उन्होंने कुचेल का सत्कार किया। अगले दिन कुचेल घर लौटे। उन्होंने धन माँगा नहीं और कृष्ण ने उस समय सामने धन दिया भी नहीं। इसका कारण आगे बताया है।
+
+<!-- स्रोत PDF पृ. 79; मुद्रित पृ. 1687 [अङ्क अस्पष्ट]। -->
+भगवान् ने सोचा कि ऐसे दरिद्र को अपार सम्पत्ति मिले तो सम्भव है वह मदान्ध होकर मुझे भूल जाए; इसी करुणा से उन्होंने मित्र के सामने धन नहीं रखा। कुचेल के लिए सर्वश्रेष्ठ सौभाग्य था कृष्णदर्शन और उनका आत्मीय स्वागत। घर लौटकर देखा कि झोंपड़ी दिव्य प्रासाद बन गई, पत्नी सुन्दर वस्त्राभूषणों से सजी है और घर समृद्ध है। उन्होंने जान लिया कि यह सब कृष्ण की कृपा है। किन्तु उस ऐश्वर्य में चित्त नहीं लगाया; अधिक कृतज्ञ होकर भगवान् का ध्यान और उपासना की, पत्नी-पुत्रों के साथ गृहस्थजीवन की आवश्यक वस्तुएँ बिना लोभ के बरतीं, और देहावसान पर मोक्ष प्राप्त किया। **विषयान् ... भुञ्जीत ...** से आरम्भ उद्धरण का आशय है कि विषय मिले तो आसक्त हुए बिना उनका उपयोग हो सकता है [पाठ क्षतिग्रस्त]।
+
+कृष्ण द्वारा ब्रह्मविद् कुचेल के पादप्रक्षालन में विशेष उपदेश है। **तस्यैव देवदेवस्य हरेर्यज्ञपतेः प्रभोः ... ब्राह्माः प्रभवो दैवं न तेभ्यो विद्यते परम्** [आंशिक पाठ अस्पष्ट] से द्योतित है कि सर्वस्वामी, सर्वाराध्य, अनुपम भगवान् भी महाभागवत ब्रह्मविदों को अपना स्वामी और अपने लिए सर्वोच्च पूज्य मानते हैं। तब मनुष्यों को ऐसे भागवतों में सर्वोच्च सम्मान क्यों न रखना चाहिए? सौभरि-कुचेल की कथाएँ यह भी दिखाती हैं कि भोग मिलने पर भी उसकी ममता मिट सकती है।
+</details>
+
 </details>
 
 #### काल-नियमे सति
@@ -2771,6 +3274,17 @@ Como **se ha dicho** en el Śloka: -
 > Después de lo cual **llega** a la morada de Bhagavān.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस प्रकार जिस मनुष्य ने वह समय इंगित करते हुए प्रपत्ति की जब उसे मोक्ष प्राप्त करना चाहिए, वह उस विहित समय के भीतर भगवान् से भिन्न अन्य लाभों के प्रति विरक्ति प्राप्त कर लेगा।
+
+जिस मनुष्य ने प्रपत्ति करते समय ऐसा कोई समय इंगित नहीं किया, उसके विषय में भी विलम्ब होगा, जैसा श्लोक में कहा गया है—
+
+'जो मनुष्य ऐसे कर्म करने का अभिलाषी है जो भगवान् से भिन्न अन्य लाभों की प्राप्ति का साधन हैं, वह दुःख से अमिश्रित सुखों का भोग करता है, और अन्ततः उनके प्रति विरक्ति तथा त्याग की भावना प्राप्त करता है, जिसके पश्चात् वह भगवान् के धाम को पहुँचता है।'
+
+इसके अनुसार, उसकी परम लक्ष्य-प्राप्ति में विलम्ब केवल लौकिक वस्तुओं के प्रति विरक्ति के उदय-पर्यन्त ही होगा।
+</details>
+
 <details><summary>मूलम्</summary>
 
 मऱ्ऱैयवऩुक्कुम् ‘‘अथोपायप्रसक्तोऽपि भुक्त्वा भोगाननामयान् । अन्ते विरक्तिमासाद्य विशते वैष्णवं पदं’’(लक्ष्मीतन्त्रम् १७-१०३) ऎऩ्गिऱबडिये 
@@ -2816,6 +3330,19 @@ Como **se ha dicho** en el Śloka: -
 [^vr_1_1688]: लक्ष्मी-तन्त्रम् १७-१०३ 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 80; printed p. 1688. -->
+The text now treats surrender without a specified time. Citing the *Lakṣmītantra* (17.103), it says **अथोपायप्रसक्तोऽपि भुक्त्वा भोगाननामयान्। अन्ते विरक्तिमासाद्य विशते वैष्णवं पदम्॥**—“Even if a person has become attached to other means, having enjoyed pleasures that are not prohibited, he finally obtains dispassion and enters Viṣṇu's abode.” [The Kannada copy has a slightly different reading in the first half.] It is possible that after surrender he performs *kāmya* acts for additional fruits and enjoys their legitimate rewards. Liberation is then delayed until *vairāgya*, dispassion, has developed.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 80; मुद्रित पृ. 1688। -->
+अब उस समर्पित का प्रसङ्ग है जिसने मोक्ष का समय नहीं बताया। लक्ष्मीतन्त्र (१७.१०३) का वचन है—**अथोपायप्रसक्तोऽपि भुक्त्वा भोगाननामयान्। अन्ते विरक्तिमासाद्य विशते वैष्णवं पदम्॥**—‘जो अन्य उपायों में लग गया हो, वह भी निर्दोष भोगों का अनुभव कर अन्त में वैराग्य प्राप्त करके वैष्णवपद में प्रवेश करता है।’ [कन्नड प्रति के पूर्वार्ध में कुछ पाठभेद है।] समर्पण के बाद भी दूसरे फलों के लिए काम्यकर्म करना अथवा धर्मानुकूल भोग भोगना सम्भव है। ऐसे व्यक्ति के मोक्ष में वैराग्य आने तक विलम्ब होता है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2870,6 +3397,16 @@ La demora en su **logro** (del objetivo supremo) **será** solo hasta el nacimie
 [[P1688]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Does that delay mean waiting in the same body until detachment, or could another birth be involved if detachment has not come before death? The preceding statement assured that for one who *did* name his desired time the Lord would produce detachment **within that time**. No such assurance was made here. Accordingly, in this case, delay can extend across another birth. The *Sārāsvādinī* commentator is said to read it this way. The *Sāravivaraṇa* is reported as explaining the verse as referring particularly to persons without a fixed lifespan, while the preceding statement concerns those of determined duration. The source does not adopt these distinctions without qualification; it records how the commentators seek to reconcile the statements. The next subject is dependence upon other deities.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यह विलम्ब क्या इसी शरीर में वैराग्य आने तक सीमित है, या देहान्त तक वैराग्य न आए तो जन्मान्तर भी सम्भव है? काल निर्दिष्ट करनेवाले के लिए पूर्व कथन ने ‘उस काल के भीतर’ विरक्ति कराने का आश्वासन दिया था; यहाँ वैसा निर्देश नहीं। अतः इस अवस्था में जन्मान्तर तक विलम्ब सम्भव कहा गया है। *सारास्वादिनी* का टीकाकार इसी प्रकार अर्थ करता है। *सारविवरण* की व्याख्या में इस वाक्य को अनियतायु और पूर्ववाक्य को नियतायु अधिकारियों से सम्बद्ध किया गया है। स्रोत अलग-अलग टीकाकारों द्वारा समन्वय के इन मतों का उल्लेख करता है; उन्हें अकारण एक ही व्याख्या नहीं मानता। इसके बाद देवतान्तराश्रय का विषय है।
+</details>
 </details>
 
 ### देवतान्तर-स्पर्शः
@@ -2919,6 +3456,11 @@ El gobernante de todos lo **traerá de vuelta** algún día u otro
 en la compañía de aquellos que **están dedicados** a Bhagavān de manera firme y exclusiva,  
 **corrija** su lapso hasta que **se avergüence**  
 y así **eliminar su desviación** del camino correcto.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+अन्य देवताओं के सम्पर्क के विषय में, सर्वेश्वर उसे किसी न किसी दिन उन जनों के संग में पुनः ले आएँगे जो भगवान् के प्रति दृढ़ एवं अनन्य रूप से अनुरक्त हैं, और उसके स्खलन को तब तक सुधारेंगे जब तक वह लज्जित न हो जाए, और इस प्रकार सन्मार्ग से उसके विचलन को दूर कर देंगे।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3034,6 +3576,31 @@ y así **eliminar su desviación** del camino correcto.
 
 ऎंब श्रुत्यनुसार कै बिडदॆ, परमैकांतिगळॊडनॆ सहवासवन्नुंटुमाडि **लज्जावधियाह**-लज्जॆयन्नुंटु माडि, **तिरुत्ति**-देवतांतर सहवासदिंद बिडिसि, शिक्षिसि सरिपडिसि इवन व्यभिचारवन्नु होगलाडिसुत्तानॆ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 81; printed p. 1689. -->
+**The consequences of turning to another deity**
+Suppose attachment to some other deity occurs after surrender. The Supreme Lord can bring the person back, at some point before departure, by bringing him into the company of *paramaikāntikas*, Bhagavatas devoted to Him alone. Seeing their practice, the errant surrenderer becomes ashamed: how could he, who belongs exclusively to Nārāyaṇa, have gone to another as a protector? Through this shame and understanding he abandons the conduct. An expression in the Tamil source describes the offence by the metaphor of a faithful wife who has turned from her husband. The proper spiritual relationship is to remain exclusively dependent upon Śrīman Nārāyaṇa. If he feels shame and performs the needed expiation, the transgression is removed; if he does not undertake repentance, mild discipline may correct it. The passage's point is that the Lord brings him back before the specified end and removes the fault; it cites scripture to support the efficacy of restoring such a relationship. [The next page examines the limits of this claim.]
+
+<!-- Source PDF p. 82; printed p. 1690. -->
+One cited *Taittirīya Āraṇyaka* statement (3.14 in the source) begins **संधां च यां सन्दधे ब्रह्मणैष रमते तस्मिन्नुते जीर्णे शयाने नैवं जहात्यहस्सु पूर्वेषु** [substantially corrupt text]. The commentary takes its meaning to be that one who has entered into a bond with the Supreme Brahman enjoys Him when the body decays, and that the Supreme does not then abandon him. The *Sāradīpa*, *Sārāsvādinī* and *Sāravivaraṇa* are mentioned as taking the general import in this manner. The *Sāraprakāśikā* and *Sāravivaraṇa* are also reported as referring to the *Jānaśruti–Raikva* dialogue as a parallel. Yet the commentator cautions that Jānaśruti had neither turned to other deities nor performed prapatti before meeting Raikva; it is not an exact example of an already surrendered person transgressing exclusive worship. The phrase “bringing him among paramaikāntikas” may also be read alongside the instruction about consulting learned Brahmins whose minds are directed by dharma, and the principle that Bhagavatas do not go to Yama's realm.
+
+A further qualification arises from strong scriptural warnings. **यो वै स्वां देवतामतियजते ... देवतायाश्च्यवते ...** [middle words illegible] is read as saying that one who abandons the chosen supreme deity to worship another falls away from the protection of the first. **ध्यायतेऽर्चयते योऽन्यं विष्णुलिङ्गमुपाश्रितः। कल्पकोटिशतैरपि गतिस्तस्य न विद्यते॥**—“One who has taken refuge in Viṣṇu's sacred form yet meditates upon and worships another finds no higher goal even in hundreds of crores of ages.” The commentary explicitly acknowledges that these severe declarations seem to conflict with the earlier assurance of correction. It takes up the distinction on the following page.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 81; मुद्रित पृ. 1689। -->
+**देवतान्तराश्रय से विलम्ब अथवा अविलम्ब**
+मान लें, शरणागति के बाद किसी दूसरी देवता में आश्रयभाव उत्पन्न हुआ। परमेश्वर देहावसान से पहले किसी उपयुक्त अवसर पर ऐसे व्यक्ति को परमैकान्ती भागवतों के सङ्ग में ला सकते हैं। उनका आचरण देखकर प्रपन्न को लज्जा होती है—श्रीमन्नारायण का अनन्यशेष होकर मैंने अन्य देवता को रक्षक क्यों माना? उस लज्जा और विवेक से वह अनुचित भजन छोड़ देता है। तमिऴ् वाक्य में इसका दृष्टान्त पति से विमुख हुई पतिव्रता के आचरण से दिया गया है। प्रपन्न को अपने एकमात्र पति-सदृश श्रीमन्नारायण में विश्वास रखना है। लज्जा के बाद प्रायश्चित्त कर ले तो दोष निवृत्त होता है; पश्चात्ताप न करे तो अल्प अनुशासन भी सुधार सकता है। आशय यह है कि भगवान् निर्दिष्ट समय के भीतर उसे फिर अपने अनन्याश्रय में स्थापित करके अपराध हटाते हैं। अगले पृष्ठ पर प्रमाण और इस आश्वासन की सीमा की चर्चा है।
+
+<!-- स्रोत PDF पृ. 82; मुद्रित पृ. 1690। -->
+तैत्तिरीय आरण्यक (३.१४, स्रोत निर्देश) का एक उद्धरण है—**संधां च यां सन्दधे ब्रह्मणैष रमते तस्मिन्नुते जीर्णे शयाने नैवं जहात्यहस्सु पूर्वेषु** [मूलपाठ अत्यन्त विकृत]। टीकाकार उसका अभिप्राय यह लेते हैं कि जिसने परमब्रह्म से सम्बन्ध जोड़ लिया, वह देह जीर्ण होने पर भी उससे आनन्द पाता है और परमात्मा उसे नहीं छोड़ते। *सारदीप*, *सारास्वादिनी* और *सारविवरण* के व्याख्याताओं का इस आशय में उल्लेख है। *सारप्रकाशिका* और *सारविवरण* में जानश्रुति-रैक्व संवाद का भी सादृश्य बताया गया है। किन्तु सावधानी यह है कि जानश्रुति न देवतान्तराश्रयी था न रैक्व से मिलने से पहले प्रपत्ति कर चुका था; इसलिए वह किसी प्रपन्न के अनन्यदेवताव्रत से पतन का ठीक-ठीक उदाहरण नहीं। ‘परमैकान्तियों के सङ्ग में जोड़ना’ उस श्रुतिनिर्देश से भी समझा जाता है जिसमें धर्मज्ञ ब्राह्मणों से आचरण सम्बन्धी परामर्श तथा भागवतों के यमलोक न जाने की बात कही गई है।
+
+दूसरी ओर कठोर निषेधवचन हैं। **यो वै स्वां देवतामतियजते ... देवतायाश्च्यवते ...** [बीच के शब्द अस्पष्ट] का अर्थ है कि अपनी परमदेवता को छोड़ दूसरी का भजन करनेवाला पहले देवता के रक्षण से च्युत होता है। **ध्यायतेऽर्चयते योऽन्यं विष्णुलिङ्गमुपाश्रितः। कल्पकोटिशतैरपि गतिस्तस्य न विद्यते॥**—‘विष्णु के दिव्यरूप का आश्रय लेकर भी जो दूसरे की ध्यान-पूजा करता है, सैकड़ों कोटि कल्पों में भी उसे परमगति नहीं मिलती।’ इस प्रकार के गम्भीर प्रमाण पहले कहे अल्पशिक्षा द्वारा सुधार के आश्वासन से विरुद्ध लग सकते हैं; अगले पृष्ठ पर अधिकारीभेद से समाधान है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3077,6 +3644,11 @@ Se puede **inferir** que la **adopción** de Prapatti como upāya **estaba incom
 
 También se puede **entender** que  
 **Pueden tener** cosas como Naraka en el futuro.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यदि कुछ जनों में यह अन्य देवताओं का सम्पर्क स्थायी हो जाए, तो यह अनुमान किया जा सकता है कि उनके विषय में उपाय के रूप में प्रपत्ति का ग्रहण अपूर्ण था। यह भी समझा जा सकता है कि उन्हें भविष्य में नरक जैसी वस्तुएँ प्राप्त हो सकती हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3177,6 +3749,19 @@ También se puede **entender** que
 कल्पकोटि शतेनापि गतिस्तस्य न विद्यते' ॥ ऎऩ्ऱु वैष्णव लक्षणम् पूण्डवऩ् देवतान्दर अर्च्चऩै सॆय्दाल् पल कल्पगोडि कालमाऩालुम् अवऩुक्कु गतियिल्लैयॆऩ्ऱालुम् जन्मान्दरत्तिलावदु पाबबलऩै यनुबवित्ताग वेण्डुमॆऩ्ऱु तॆरिवदाल् जन्मान्दरमुम् उण्डु. देवतान्दर सम्बन्धमिऩ्ऱि जन्मान्दरत्तिल् अनुबविक्कुम् पलऩुक्काग उपायान्दरङ्गळैच् चॆय्दवऩुम् अदुबोल् जन्मान्दरत्तिल् अनामयान्—रोगादिगळाल् ऒरु कुऱैयुमेऱ्पडाद भोगान् पोगङ्गळैयुम् अनुबवित्तु अदऩ् मुडिविल् पूर्व प्रपत्ति बलत्तिऩाले वैराक्यत्तै अडैन्दु परमबदम् सॆल्गिऱाऩ्. इप्पडि देवतान्दर सम्बन्धमिराद प्रयोजनप् पऱ्ऱुक्कुप् पलऩ् इरुप्पदु पोल् देवतान्दर सम्बन्धमुळ्ळवऩुक्कुम् विळम्बित्तु मोक्षमुण्डु. इवऩैयुम् ऎम्बॆरुमाऩ् विडुवदिल्लै. प्रपन्नऩुक्कु नित्यकर्मानुष्टानत्तिलुम् अन्तर्यामियिऩ् आरादनमे, देवतान्दर सम्बन्धमिल्लै, मोक्षोबायम् निष्पन्नमायिरुप्पदाल् वेऱु पलऩिल् नसैयुमिराददाल् देवतान्दर सम्बन्धमुम् वर्जिक्कप्पट्टिरुक्कुम्. अव्वाऱिऩ्ऱि अन्द सम्बन्धत्तिल् पादिव्रत्यहान्याय् व्यबिसार दोषमाम्. अप्पडियिरुन्दालुम् ये तत्र ब्राह्मणाः संमर्शिनः... अलूक्षा धर्मकामाः स्युः ऎऩ्ऱ परमैगान्दिगळोडु सम्बन्धत्तै युण्डुबण्णि, प्रायच्चित्त पूर्वकमाग स्वीकरिप्पदाल् प्रपत्ति पलिक्कुम्. नीडित्त देवतान्दर सम्बन्धमाऩाल् ऎऩ्ऩवामॆऩ्बदऱ्कु उत्तरम् सिलर्क्कु इदि. नरगादिगळुम् इदि. पापीयान् भवति ऎऩ्ऱु कीऴे कुऱिक्कप्पट्टदु. उपाय स्पर्शमिल्लै ऎऩ्बदऱ्कु यथावत्ताग उपायसम्बन्धमिल्लै ऎऩ्ऱु पॊरुळ्. एदो नडन्द उपायबावऩै नेहाभिक्रमनाशोऽस्ति ऎऩ्गिऱ न्यायमाय् वीणागादॆऩ्गिऱार् इवऩुक्कु इदि, अज्ञाद सुकृतादिगळुक्कु मेलाग इदु ऎप्पिऱवियिलावदु ऒरु समयम् कार्यम् सॆय्युम्.
 इप्पडि निषित्त प्रवृत्तियुळ्ळवर्क्कुम् काम्य प्रवृत्ति युळ्ळवर्क्कुम् पलऩ् विसारिक्कप्पट्टदु. मूऩ्ऱावदाऩ पुत्तिदौर्बल्य मूलमाऩ दोषमुळ्ळ पोदु पलऩै विसारिक्किऱार् महाविच्वासमिदि.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 83; printed p. 1691. -->
+A verse of the *Yādavābhyudaya* is cited as warning that one who abandons his own established deity and worships another loses both sides: the original chosen refuge is abandoned while the other deity lacks the power to confer the final end. The reader should not infer from the earlier assurances that dependence upon other deities may remain permanently and still be counted an effective, complete surrender. The severe warnings apply to a person whose alien-deity attachment continues established to the end; his supposed prapatti never in fact matured into a complete means, for the indispensable *mahāviśvāsa*—complete trust in Nārāyaṇa—was absent. Because divine grace did not then produce repentance or shame, his original surrender was incomplete. Under that condition, other births and even painful courses such as hell are not excluded. The commentator's reasoning is conditional: **if** the person's dependence upon another deity remains permanent, **then** his undertaking lacked the requisite trust. Conversely a surrender really accomplished, with supreme trust, does not permanently turn from the spouse of Śrī. An ensuing question asks whether all the other religious efforts of a person whose trust had failed are therefore lost.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 83; मुद्रित पृ. 1691। -->
+*यादवाभ्युदय* का वचन उद्धृत करके बताते हैं कि निजदेवता को छोड़कर दूसरे का भजन करनेवाला दोनों ओर से वञ्चित है: मूल आश्रय से पतन हुआ और दूसरी देवता में परमपुरुषार्थ देने की स्वतन्त्र शक्ति नहीं। पहले कथन से यह न मानना चाहिए कि देवतान्तरपरायणता जीवनभर स्थिर रहे और फिर भी पूर्ण प्रभावशाली प्रपत्ति सिद्ध हो। कठोर निषेध उसी व्यक्ति के विषय में हैं जिसकी अन्यदेवतासक्ति अन्त तक स्थायी है। ऐसी दशा में उसकी प्रपत्ति वस्तुतः पूर्ण उपाय बन ही नहीं पाई, क्योंकि आवश्यक *महाविश्वास*—श्रीमन्नारायण में पूर्ण विश्वास—नहीं था। भगवदनुग्रह से लज्जा और निवृत्ति भी न होने पर समझना चाहिए कि प्रथम समर्पण अपरिपक्व था। उसके लिए पुनर्जन्म अथवा नरकादि कष्टदशाओं की सम्भावना कही गई है। यह **शर्तबद्ध निर्णय** है: अन्यदेवतासम्बन्ध स्थायी रहने पर समर्पण में अपेक्षित विश्वास का अभाव सिद्ध होता है। इसके विपरीत जिसका उपाय सचमुच निष्पन्न हो गया, वह श्रीपति से स्थायी रूप से विमुख नहीं रहेगा। अब प्रश्न है: जिस व्यक्ति का महाविश्वास कम था, उसके पहले किए अन्य साधनरूप धार्मिक प्रयत्न क्या व्यर्थ हो गए?
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3209,6 +3794,15 @@ En un hombre de esta descripción,
 El fragmentario **Prapatti realizado** a Bhagavān  
 **puede**, en algún momento en el futuro,  
 **alcanzar la finalización y volverse efectivo**.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस प्रकार के मनुष्य में, भगवान् के प्रति की गई खण्डित प्रपत्ति, भविष्य में किसी समय, पूर्णता प्राप्त कर प्रभावी हो सकती है।
+
+जिन्होंने पूर्ण एवं महती श्रद्धा के उदय के पश्चात् प्रपत्ति की, उनमें न कोई दुर्बलमति होगी, न अन्य उपायों को ग्रहण करने की इच्छा।
+
+यदि ये—अर्थात् दुर्बलमति तथा अन्य साधनों को ग्रहण करने की इच्छा—विद्यमान हों, तो यह अनुमान किया जाना चाहिए कि उनकी पूर्व श्रद्धा पर्याप्त रूप से दृढ़ नहीं थी।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3285,6 +3879,19 @@ El fragmentario **Prapatti realizado** a Bhagavān
 आदरॆ इवनु पूर्वदल्लि अनुष्ठिसिद उपायक्कॆ एनू फलविल्लवे ऎंदरॆ, **इवनुक्कु भगवद्विषयत्तिल्**-इत्यादि अनुग्रहिसुत्तारॆ.  
 इवनिगॆ, भगवंतनल्लि अनुष्ठिसिद-कृत्यांशवु नरकानुभवानंतर यावागलादरू, सुकृतलेश फलवागि परिणमिसि, उपाय **निष्पत्ति**-परिपूर्तियन्नुंटु माडि, फलकारियागुत्तदॆ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 84; printed p. 1692. -->
+Someone might have turned towards God, received *pañcasaṃskāra*, made a resolution of favourability to Him and undertaken other parts of surrender, yet later displayed deficient *mahāviśvāsa* and lasting dependence on another deity. Were those earlier acts futile? No. The portion of service performed in relation to the Lord can, by His grace, eventually bring the remaining conditions of surrender to completion. It may become effective in this life or in a later one. The *Gītā* declares **नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते। स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात्॥** (2.40): “Here an undertaking is not lost; there is no contrary consequence. Even a little of this dharma protects from great fear.” Thus an unfinished beginning of prapatti is not useless, although the complete means has not yet taken effect. A similar illustration is drawn from the *Gītā*'s treatment of a yoga-practitioner whose undertaking is interrupted: **पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते** (6.40), “O Pārtha, neither here nor hereafter is there destruction for him”; at another time he regains **बुद्धिसंयोगम्**, connection with the understanding required for yoga. Analogously the incomplete attempt at surrender can ripen into full faith and completed surrender later. The conclusion of this parallel continues on the next page.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 84; मुद्रित पृ. 1692। -->
+किसी ने भगवान् की ओर अभिमुखता दिखाई हो, पञ्चसंस्कार प्राप्त किया हो, अनुकूल्यसङ्कल्प तथा प्रपत्ति के अन्य अङ्गों का कुछ आचरण किया हो; फिर महाविश्वास में न्यूनता से अन्यदेवतासम्बन्ध बना रहा हो—क्या उसके आरम्भिक प्रयत्न सब निष्फल हैं? नहीं। भगवत्सम्बन्ध से किए हुए वे अंश प्रभुकृपा से किसी समय शेष अङ्गों को पूर्ण कराकर प्रपत्ति को कार्यक्षम बना सकते हैं—इस जन्म में अथवा आगे किसी जन्म में। गीता (२.४०) कहती है—**नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते। स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात्॥**—‘इस मार्ग पर आरम्भ किया कार्य नष्ट नहीं होता और प्रत्यवाय नहीं है; इस धर्म का थोड़ा भाग भी महान् भय से बचाता है।’ इसलिए अपूर्ण आरम्भ बेकार नहीं, यद्यपि सम्पूर्ण उपाय अभी सिद्ध नहीं हुआ। गीता में विघ्न से रुके योगाभ्यासी का भी उदाहरण है—**पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते** (६.४०)—‘हे पार्थ! न यहाँ, न परलोक में उसका नाश है।’ आगे किसी समय उसे योगसम्बन्धी **बुद्धिसंयोगम्** पुनः मिलता है। उसी प्रकार अधूरा समर्पण भी परवर्ती काल में पूर्ण विश्वास एवं पूरी प्रपत्ति का हेतु बन सकता है। इसका विवेचन आगे चलता है।
+</details>
+
 </details>
 
 ### बुद्धि-दौर्बल्यम्, उपायान्तर-प्रावण्यम्
@@ -3411,6 +4018,13 @@ Debe **inferirse** que su fe anterior **no era** lo suficientemente fuerte.
 
 हागॆ इव्वैपिरंदवर्हळुक्कु, बुद्धि दौर्बल्यवू, उपायांतरदल्लि आसॆयू उंटादवरिगॆ मॊदलु उंटाद विश्वासवु **मंदमायिरुक्कुम्**-कडिमॆयागिरुत्तदॆ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 85; printed p. 1693. -->
+**Weakness of understanding and expectation of another means**
+When *mahāviśvāsa*, the complete conviction that the Lord will unfailingly save the surrendered person, was fully present at the performance of prapatti, weakness of understanding and expectation from another means cannot arise as entrenched attitudes. One certain that this simple means suffices has no occasion to regard some different practice as necessary in order to finish the rescue. Where a person does develop intellectual weakness and looks instead to another means, the trust felt at the time of the earlier act was deficient or had grown weak. The Lord corrects that deficiency and leads him towards fully established conviction; until complete trust is attained the fulfilment of the means can be delayed. An expression about subsequently attaining the good end applies also to one who has slipped from the intended practice. Restoring the necessary trust brings the surrender to completion. Once all its requisite members, including *mahāviśvāsa*, have truly been fulfilled, liberation at the end of the body is assured. The correction can take the form of light discipline or some other intervention beneficial to the soul.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3438,6 +4052,13 @@ until they acquire great faith and make them perfect prapannas.
 
 El Señor de todos corregirá a estos hombres también  
 Hasta que **adquieran** una gran fe y los **conviertan** en perfectas prapanias.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+सर्वेश्वर इन मनुष्यों को भी तब तक सुधारेंगे जब तक वे महती श्रद्धा प्राप्त न कर लें, और उन्हें पूर्ण प्रपन्न बना देंगे।
+
+जिनमें ऐसे कोई स्खलन नहीं होते, उनके विषय में परम लक्ष्य की प्राप्ति में विलम्ब की कोई सम्भावना ही नहीं है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3471,6 +4092,14 @@ Hasta que **adquieran** una gran fe y los **conviertan** en perfectas prapanias.
 मंद विश्वासवु प्रपत्तिगॆ अंगविल्लदिद्दरिंदलू, ऎल्ला अंगगळू सन्निपत्योपकारकगळागिरुवुदरिंदलू अंदरॆ ऒट्टुगूडि उपकारकगळाद्दरिंदलू, महा विश्वासवु एर्पट्ट नंतरवे अदु इतर अंगगळॊडनॆ कूडिदुदागि अंगि निष्पत्तियन्नुंटु माडि, पूर्ण प्रपत्ति निष्ठरन्नागि माडुत्तदॆ.  
 तावत्पर्यंत मोक्षक्कॆ विळंबवुंटु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 85; मुद्रित पृ. 1693। -->
+**बुद्धिदौर्बल्य और अन्योपाय की आशा**
+जिस समय प्रपत्ति की गई, तब *महाविश्वास*—‘परमेश्वर निश्चय ही रक्षा करेंगे’—पूर्णरूप से उपस्थित था, तो बुद्धिदौर्बल्य और अन्योपाय की आशा स्थायी रूप में जन्म नहीं लेते। इस लघु उपाय से ही सब सिद्ध होगा, ऐसी पूर्ण निश्चिति रखनेवाला किसी दूसरे उपाय को आवश्यक क्यों मानेगा? यदि किसी में बुद्धि की दुर्बलता और अन्य उपाय की प्रतीक्षा उत्पन्न हुई, तो पहले उसके मन में आया विश्वास अपूर्ण या मन्द हो गया था। परमेश्वर उस कमी को सुधारकर पुनः सम्पूर्ण महाविश्वास उत्पन्न करते हैं। विश्वास पूर्ण होने तक उपाय की निष्पत्ति में विलम्ब रह सकता है। आगे सद्गति की प्राप्ति कहनेवाली उक्तियाँ प्रपत्तिमार्ग से विच्युत हुए व्यक्ति पर भी इस अर्थ में लागू हैं कि भगवान् उसे सुधारकर पूरे विश्वास और पूर्ण प्रपत्ति तक पहुँचा सकते हैं। समस्त अङ्ग, विशेषतः महाविश्वास, यथार्थ रूप में सम्पन्न हो जाने पर देहावसान में मोक्ष निश्चित है। सुधार में अल्प दण्ड अथवा अन्य हितकारी अनुग्रह भी हो सकते हैं।
+</details>
+
 </details>
 
 ### वैपरीत्य-रहितेषु
@@ -3540,6 +4169,13 @@ En el caso de aquellos en quienes **no ocurren** tales fallas,
 **इवर्हळुक्कु** इत्यादि—इवरुगळिगॆ इच्छावधि विळंब.  
 अंदरॆ आर्तियिल्लदॆ देहावसानदल्लियो कर्मावसानदल्लियो मोक्षवु बेकॆंदु अपेक्षिसिदरॆ तावत्पर्यंत विळंबवु एर्पडुत्तदॆ ऎंदु तात्पर्य.  
 हागॆ इच्छावधि विळंबवादरॆ, ऒब्बनु ऒडनॆयो, देहावसानदल्लियो मोक्षवन्नु अपेक्षिसि प्रपत्तियन्नु माडिरुत्तानॆ.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 86; मुद्रित पृ. 1694। -->
+**विपरीत वृत्तियों से रहित प्रपन्न का अविलम्ब**
+जिनमें पूर्वोक्त अहङ्कार-ममकार, अन्य फलों का अनुराग, देवतान्तरपरायणता, विश्वास की कमी तथा अन्योपाय ग्रहण आदि कोई विपरीत वृत्ति नहीं, उनके वचनबद्ध मोक्ष के विषय में विलम्ब का सन्देह तक नहीं। पर ‘अविलम्ब’ का अर्थ सबके लिए प्रपत्तिक्षण में ही देहत्याग नहीं है। भगवान् प्रपन्न की इच्छा के अनुसार करते हैं। जिसे संसार में और रहना अग्निमध्य में रहने के समान असह्य है और जो तुरन्त मुक्ति माँगता है, वह *आर्त* प्रपन्न है; प्रभु उसके शेष प्रारब्ध को भी समाप्त कर शीघ्र निर्याण दे सकते हैं। दूसरा *दृप्त* प्रपन्न है, जो कुचेल के समान प्रभुदत्त उचित भोगों का अनासक्त होकर उपयोग करता और शरीर के स्वाभाविक अन्त में मुक्ति चाहता है; प्रभु उसकी वह इच्छा भी पूर्ण करते हैं। *इच्छावधि विलम्बम्*—जितनी प्रतीक्षा व्यक्ति ने चाही, उतनी ही; तुरन्त जानेवाले को प्रतीक्षा नहीं, देहान्त तक रुकनेवाले को उतना समय। ‘इनके शरीर की सीमा पर मोक्ष अवार्य है’, यही पद का अर्थ है।
 </details>
 </details>
 
@@ -3652,6 +4288,18 @@ There will be delay for them only as long as they desire it.
 किऱार् इन्निष्ट्टैयै इदि.  
 इदु पॊदुवाग इवर्गळ् विषय
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 86; printed p. 1694. -->
+**No delay for persons free of these deviations**
+For those in whom none of the foregoing reversals of conduct arises—no egoism, possessiveness, affection for other fruits, alien-deity dependence, weakness of trust or pursuit of another means—there is not even ground to doubt that the promised liberation will occur. But “no delay” does not indiscriminately mean that everyone must depart the moment surrender is made. The Lord acts according to the person's wish. One who finds remaining in the body unbearable as being in a fire and implores immediate removal—the *ārta* prapanna—may have even the still-active karmic remainder removed and be granted departure at once. Another, the composed *dṛpta* prapanna, accepts such wholesome enjoyment as the Lord gives him, as Kucela did, without attachment, and desires liberation at the natural end of the body. For him the Lord fulfils that desire. *Icchāvadhi vilambam* means that the period of waiting ends at the point wished for: one who wants no further delay need not wait; one who wishes to remain till the end of life is kept until that point. **इवर्‌गळ् कोलिन एल्लैयिल् मोक्षम् अनिवारितम्**: liberation at the designated end is without obstruction.
+
+<!-- Source PDF p. 87; printed p. 1695. -->
+The timing is governed by what was requested at the genuine act of surrender. If the person asked for immediate liberation, the Lord can grant it; if he stipulated liberation at this body's end, the Lord remembers that original resolution. Even if later, in ignorance, the person asks for a fresh birth, the Lord, true to the original undertaking and concerned only for the devotee's welfare, does not abandon the earlier determination. The Lord does not give an injurious thing merely because it has been asked for after understanding has weakened.
+
+Reviewing all the possible obstacles, the commentator concludes that actual delay arises only in certain defined circumstances. In particular: (1) a prapanna who did not specify the time at surrender may be delayed where contrary tendencies arise; (2) if attachment to other fruits develops, the delay lasts until dispassion, and can be prolonged where no time was stipulated; (3) where other-deity dependence persists firmly, the person may not have completed prapatti at all. In most other circumstances the Lord Himself supplies correction in time. The exalted standing of one who truly makes surrender is next indicated in the Tamil hymn of Toṇḍaraḍippoḍi Āḻvār, beginning with those who live at the entrance to the Lord's temple, helpless to follow a more arduous discipline, and surrender their entire burden to Him.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3674,6 +4322,11 @@ They will attain mokṣa at the time when they desire to have it.
 <details><summary>Español</summary>
 
 **Llegarán** a Mokṣa en el momento en que **deseen tenerlo**.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+उनके लिए विलम्ब केवल तब तक होगा जब तक वे उसकी इच्छा करें। वे उस समय मोक्ष प्राप्त करेंगे जब वे उसे पाना चाहें।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3731,6 +4384,15 @@ They will attain mokṣa at the time when they desire to have it.
 निश्चयवॆंदर्थ.  
 अनंतर उंटाद विपरीत इच्छॆयन्नू भगवंतनु आ ऎल्लॆयॊळगॆ सरिपडिसि मोक्षवन्नु कॊडुत्तानॆंबुदु तात्पर्य.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 87; मुद्रित पृ. 1695। -->
+प्रामाणिक प्रपत्तिकाल में जिस समय की अभिलाषा हुई, वही निर्णायक है। तत्काल मुक्ति माँगे तो उसे भी भगवान् दे सकते हैं; इस देह के अन्त में मोक्ष माँगे तो उसी मूल सङ्कल्प को याद रखते हैं। बाद में विवेकशून्यता से व्यक्ति जन्मान्तर की माँग भी करे, तो सत्यसङ्कल्प प्रभु आरम्भिक देहावसान-सङ्कल्प का पालन करते हैं। उनके प्रिय भक्त की अज्ञानपूर्ण अहितकारी याचना को हानिकर होने से वे स्वीकार नहीं करते।
+
+सब सम्भव बाधाओं पर विचार कर निष्कर्ष है कि वास्तविक विलम्ब केवल कुछ अवस्थाओं में है: (१) प्रपत्ति करते समय मोक्षकाल निर्दिष्ट न हो और बाद में विपरीत प्रवृत्ति आ जाए; (२) प्रयोजनान्तरासक्ति आए और वैराग्य होने तक समय लगे—समय न ठहराया होने पर वह बढ़ भी सकता है; (३) देवतान्तराश्रय स्थायी बन जाए, जिस दशा में प्रपत्ति का उपाय ही पूर्ण न हुआ हो। अन्य अधिकांश अवस्थाओं में भगवान् स्वयं दोषपरिहार कराते हैं। सचमुच समर्पित व्यक्ति का भगवद्प्रियत्व आगे तोण्डरडिप्पोडियाळ्वार् के तमिऴ् पद से दिखाते हैं: ऐसे असहाय जो कठिन उपासनादि करने में असमर्थ होकर प्रभु के मन्दिर के द्वार पर जीवन बिताते और सम्पूर्ण रक्षणभार उन्हीं पर डालते हैं।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3794,6 +4456,15 @@ Después de Prapatti **no buscan** ningún otro upāya.
 **Se dice** que se **paran** "más exterior" porque,  
 **no poder adoptar** karma yoga, jñāna yoga y bhakti yoga,  
 **Han adoptado** el upāya (Prapatti) que **se prescribe** en el Carama Śloka de la Gita.]
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जिस अधिकारी ने प्रपन्न की यथार्थ अवस्था प्राप्त कर ली है, वह सदा सर्वेश्वर, लक्ष्मीपति, का प्रियपात्र रहेगा, जैसा इस वचन में इंगित है—
+
+'हे श्रीरङ्ग के अधिपति, जो उन आलसी जनों (प्रपन्नों) में आनन्दित होते हैं जो कर्मयोग, ज्ञानयोग अथवा भक्तियोग करने में असमर्थ होने के कारण सबसे बाहर (बाह्यतम) खड़े हैं।'
+
+वे 'आलसी' इसलिए कहलाते हैं कि प्रपत्ति के पश्चात् वे किसी अन्य उपाय की खोज नहीं करते। वे 'बाह्यतम' खड़े इसलिए कहे जाते हैं कि कर्मयोग, ज्ञानयोग तथा भक्तियोग को ग्रहण करने में असमर्थ होने के कारण, उन्होंने उस उपाय (प्रपत्ति) को ग्रहण किया है जो गीता के चरमश्लोक में विहित है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3896,6 +4567,43 @@ Después de Prapatti **no buscan** ningún otro upāya.
 अन्तवनु तुम्बा प्रियनॆन्दू सर्वेश्वरनु कॊण्डाडिरुत्तानॆ.
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 88; printed p. 1696. -->
+The *Tirumālai* verse 38 is quoted in Kannada-script transcription. Its Tamil is approximately:
+
+> மேம்பொருள் போக விட்டு மெய்ம்மையை மிக உணர்ந்து
+> ஆம்பரிசு அறிந்து கொண்டு ஐம்புலன் அகத்தடக்கி
+> காம்பறத் தலை சிரைத்து உன் கடைத்தலை இருந்து வாழும்
+> சோம்பரை உகத்தி போலும் சூழ்புனல் அரங்கத்தானே॥
+
+[Some words of the restored Tamil require comparison with a reliable edition.] “O Lord of Raṅga, surrounded by the waters of the Kāverī! Those who turn from attachment to the external world, discern the true nature of the self and the final purpose, draw the five senses away from their objects, remove claims to an arduous alternative spiritual discipline, and dwell waiting at the threshold of Your temple, have placed their whole burden upon You. It appears that You rejoice in such helpless people.” The Kannada commentator stresses that the *sōmbar*, “those who do not undertake an arduous means,” are not idle in ordinary conduct. They have subdued their senses and renounced the idea of achieving liberation by their own independent efforts. They want only to live at His threshold as those who have surrendered. The Lord of Śrī esteems these persons exceedingly, addressing them as dear and generous.
+
+The *Rāmāyaṇa* supplies parallel expressions of the Lord's affection for surrenderers. Rāma declared to Sītā **अप्यहं जीवितं जह्यां त्वां वा सीते सलक्ष्मणाम्। न तु प्रतिज्ञां संश्रुत्य ब्राह्मणेभ्यो विशेषतः॥**: He would relinquish life, Sītā and Lakṣmaṇa rather than break the promise protecting those who had come to Him, especially the Brahmin seers. The commentator recalls that Rāma went into the forest to protect surrendered sages, and that His separation from Sītā occurred in the fulfilment of His avatāra's work. The account continues with Sugrīva.
+
+<!-- Source PDF p. 89; printed p. 1697. -->
+Sugrīva, at his first sight of Rāvaṇa, angrily recognised him as the enemy of his dearest friend and sprang across to strike him. Rāvaṇa's crown fell; then a duel began. Seeing that solitary combat amid the enemy army placed him in danger, Sugrīva withdrew and came back to Rāma. The Lord told him, in effect, “O Sugrīva, if some injury had befallen you in this dangerous undertaking, what would Sītā herself be to me?” This illustrates that the surrendered friend is exceedingly dear. The *Gītā* similarly calls the Lord's devotees generous—**उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम्** (7.18)—and dear to Him [the second cited verse is damaged, but the sense is *he who is devoted to Me is dear to Me*].
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 88; मुद्रित पृ. 1696। -->
+तिरुमालै ३८ का तमिऴ् पाठ कन्नड-लिपि से लगभग इस प्रकार मिलता है—
+
+> மேம்பொருள் போக விட்டு மெய்ம்மையை மிக உணர்ந்து
+> ஆம்பரிசு அறிந்து கொண்டு ஐம்புலன் அகத்தடக்கி
+> காம்பறத் தலை சிரைத்து உன் கடைத்தலை இருந்து வாழும்
+> சோம்பரை உகத்தி போலும் சூழ்புனல் அரங்கத்தானே॥
+
+[कुछ तमिऴ् पदों के शुद्ध पाठ के लिए प्रमाणित संस्करण से मिलान अपेक्षित है।] ‘हे कावेरी के जल से परिवेष्टित श्रीरङ्गनाथ! जो बाहरी वस्तुओं की आसक्ति छोड़कर आत्मा का सत्य स्वरूप और चरम प्रयोजन समझते हैं, पाँचों इन्द्रियों को विषयों से रोकते हैं, कठिन अन्य उपाय करने का अपना दावा छोड़कर आपके मन्दिर की देहरी पर आश्रित होकर जीवन बिताते हैं—ऐसे असहाय लोगों पर आप विशेष प्रसन्न प्रतीत होते हैं।’ यहाँ *शोम्बर्* का भाव साधारण आलस्य नहीं है। इन्द्रियनिग्रह तथा स्वरूपज्ञान रखनेवाले ये लोग मोक्ष को अपने स्वतन्त्र प्रयत्न से उत्पन्न करने का आग्रह त्याग चुके हैं। मन्दिर के द्वार पर उनका जीवित रहना भी भगवान् पर रखे रक्षणभार का प्रतीक है। श्रीपतिदेव उन्हें परमप्रिय और उदार कहते हैं।
+
+रामायण भी शरणागतों पर प्रभु का प्रेम दिखाता है। राम का वचन है—**अप्यहं जीवितं जह्यां त्वां वा सीते सलक्ष्मणाम्। न तु प्रतिज्ञां संश्रुत्य ब्राह्मणेभ्यो विशेषतः॥**—‘सीते! मैं प्राण, तुम्हें और लक्ष्मण को छोड़ दूँ, किन्तु विशेषतः ब्रह्मविद् ऋषियों से की रक्षणप्रतिज्ञा नहीं तोड़ूँगा।’ शरणागत मुनियों की रक्षा के लिए राम का वनगमन और अवतारकार्य में सीतावियोग का उल्लेख इसी सन्दर्भ में है। फिर सुग्रीव का उदाहरण आता है।
+
+<!-- स्रोत PDF पृ. 89; मुद्रित पृ. 1697। -->
+सुग्रीव ने रावण को पहली बार देख कर पहचाना कि यह उनके परमप्रिय मित्र का शत्रु है। क्रोध से छलाँग लगाकर उससे भिड़े, वक्ष पर प्रहार किया और उसका मुकुट गिरा दिया। फिर दोनों में द्वन्द्वयुद्ध हुआ। शत्रुसेना के बीच अकेले ऐसी लड़ाई अत्यन्त जोखिमपूर्ण जानकर सुग्रीव किसी प्रकार छूटकर राम के पास लौटे। प्रभु ने कहा: ‘हे सुग्रीव! इस बड़े संकट में तुम्हें थोड़ा भी कष्ट होता तो मुझे सीता से भी क्या प्रयोजन रहता?’ इससे शरणागत मित्र का परमप्रियत्व समझाया। गीता भी भक्तों को उदार कहती है—**उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम्** (७.१८)—और भक्त की प्रभु को प्रियता बताती है [दूसरे उद्धरण का पाठ प्रति में विकृत]।
+</details>
+
 </details>
 
 ## सुप्रपन्नय् ईश्वरोपकारः
@@ -3956,6 +4664,11 @@ El Señor que **es** el incondicional Śeṣī de todos,
 que **es** independiente de todos los demás  
 y sin limitaciones de ningún tipo  
 y cuya voluntad es irresistible,
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस प्रपन्न के विषय में, भगवान्, जो सबके निरुपाधिक शेषी हैं, जो अन्य समस्त से स्वतन्त्र हैं और किसी भी प्रकार की सीमाओं से रहित हैं, और जिनका संकल्प अप्रतिहत है,
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4079,6 +4792,19 @@ y cuya voluntad es irresistible,
 अदऩाल् अन्तिम स्मृति वरवागाद अधिकारिक्कु अदु वरुवदऱ्कागच् चिऱिदु संसारबन्धमिसैय वेण्डुम्, पल प्रपन्नर्गळ् वेऱु विषयम् पेसिक्कॊण्डे मरिक्किऩ्ऱऩर्, अवर्गळुक्कु अत्तगैय अन्तिम स्मृति वरक्कूडुमो, वन्दिरुन्दाल् अवर्गळ् सॆयलिलिरुन्दे तॆरियुमे—ऎऩ्ऱवाऱाम्.  
 इदऱ्काग, 'भक्तऩ् विषयत्तिलेयुळ्ळ शास्त्र
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The successive favours shown by the Lord to a prapanna**
+The long Tamil passage now beginning *ivaṉ tiṟattil* enumerates, with scriptural and ācārya citations, the benefits which the spouse of Śrī grants to the surrenderer before departure, at departure and thereafter. The Kannada commentator warns that the original is a long sentence and can be divided into shorter clauses for exposition. The first point is that the Supreme Lord is *nirupādhika sarvaśeṣin*, the unconditioned owner to whom every other thing belongs as a *śeṣa*. He is likewise *nirupādhika svatantra*, absolutely independent, and *satyasaṃkalpa*, unfailing in His determination. Hence His choice to protect can operate without any superior agency's permission. In this person's case the Lord begins by removing the intention to punish for sin. Its scriptural basis and the point at which it occurs are explained on the next page.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**प्रपन्न पर प्रभु के अनुग्रहों की परम्परा**
+अब *इवन् तिरत्तिल्* से आरम्भ लम्बे तमिऴ् गद्य में श्रीपति प्रपन्न के लिए निर्याण के पहले, उसके समय और उसके बाद क्या-क्या उपकार करते हैं, इसका प्रमाणपूर्वक विवरण है। कन्नड टीकाकार कहता है कि लम्बे मूलवाक्य को समझने के लिए छोटे खण्डों में विभाजित किया जा सकता है। प्रथम बात: भगवान् *निरुपाधिक सर्वशेषी* हैं—प्रत्येक जीव उनका स्वभावतः शेष है, इसलिए वे सबके स्वतन्त्र स्वामी हैं। वे *निरुपाधिक स्वतन्त्र* तथा *सत्यसङ्कल्प* भी हैं; उनकी रक्षणेच्छा किसी दूसरे से अनुमति नहीं माँगती। इस प्रपन्न के विषय में वे सबसे पहले पाप के कारण दण्ड देने के सङ्कल्प को हटाते हैं। इस प्रथम उपकार का प्रमाण और समय आगे है।
+</details>
+
 </details>
 
 ### अबुद्धि-पूर्वक-पाप-नाशः
@@ -4142,6 +4868,13 @@ de quien se dice-
 > La **destrucción** de los antiguos pecados  
 > y la **ausencia** de contacto con los pecados posteriores (ocurridos),  
 > Porque así los Śrutis **dicen** ".
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+अपनी दण्ड देने की इच्छा को, जो समस्त भयों का कारण है, ठीक उसी प्रथम क्षण में रोक लेते हैं जिसमें वह प्रपत्ति व्यक्त करने वाले वाक्य का उच्चारण करता है—ठीक वैसे ही जैसे उपासक अथवा भक्तियोगनिष्ठ के विषय में, जिसने प्रपत्ति को भक्ति के साधन के रूप में ग्रहण किया है, उपासना के आरम्भ में, जिसके विषय में कहा गया है—
+
+'जब विद्या आरम्भ होती है, तब पूर्वपापों का नाश तथा परवर्ती पापों के संसर्ग का अभाव होता है, क्योंकि श्रुतियाँ ऐसा कहती हैं।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4221,6 +4954,29 @@ de quien se dice-
 
 ङ्गळ् इवऩिडत्तिलुम् प्रवर्त्तिप्पदाल् रात्रि मुदलाऩ कालङ्गळ् तडैयागा; अन्तिम स्मृतियुम् ताऩे वरुम्' ऎऩ्ऱॆल्लाम् उबबादिक्किऱार् इङ्गु. कीऴे सञ्जिद कर्मनासम् कूऱप्पट्टुळ्ळदु, अदैयुम् पक्तियोगनिष्ट्टऩ्विषयत्तिल् पोल् पिरित्तऱिय वेण्डुमॆऩ्गिऱार् मुदलिल्. इवऩ् तिऱत्तिल् ऎऩ्बदऱ्कु निक्रहसङ्कल्पत्तै ऎऩ्ऱदिल् अन्वयम्, इवऩ् विषयमाऩ निक्रह सङ्कल्पमावदु सञ्जिद सकल कर्म फलानुभव सङ्कल्पम्. "तदधिगमे" इत्यादि ब्रह्म सूत्रम्, तदधिगमे—तर्सनसमानागार ज्ञानम् पॆऱ्ऱवुडऩे पक्तऩुक्कु भगवत् सङ्कल्पत्ताल् प्रामादिगमाऩ उत्तराघाश्लेषमुम् पूर्वाघनाशमुम् एऱ्पडुगिऩ्ऱऩ. तद्व्यपदेशात्—इदै प्रमाणम् सॊल्लि यिरुप्पदाल् ऎऩ्ऱु अदऩ् पॊरुळ्. तदधिगमे ऎऩ्बदऩ् पॊरुळ् उपासनाप्रारम्बत्तिले ऎऩ्ऱदु. इन्द उपासनत्तिऱ्कु आयुळ्मुडिविल् वरुम् अन्तिम प्रत्ययम् वरै प्रदिदिनम् आवृत्ति युण्डु. 'इप्पडि अदऩ् पूर्त्तियिल् विडुविप्पेऩ्' ऎऩ्ऱु मुदलिल् सङ्कल्पम्. मुडिन्द पिऱगु विडुवित्तेऩॆऩ्ऱु सङ्कल्पम्. अदुबोल् प्रपन्नऩ्विषयत्तिलुम् देहावसान कालत्तिल्, 'विडुवित्तेऩ्' ऎऩ्ऱु सङ्कल्पमाम्. आऩाल् प्रपत्तिक्कु आवृत्ति किडैयादु. इवऩुक्कुम् प्रारम्बत्तिल् सङ्कल्पम् सॆय्वदुण्डु. अदु ऎप्पोदॆऩ्बदै यऱिविक्किऱार् उच्चारणत्तिल् प्रदम क्षणत्तिले ऎऩ्ऱु. प्रपत्तिये उपायमागैयाल् ज्ञान स्वरूप साङ्ग प्रपत्ति अनुष्टान क्षणङ्गळिल् ऎदु प्रदम क्षणमो अदिल् ऎऩ्ऱु पॊरुळुरैप्पर्. प्रपत्ति वाक्योच्चारणमॆऩ्ऱु पूर्ण प्रपत्ति प्रयोगत्तैक् कूऱिल्, तदुच्चारणाधिकरणक्षणमे अदावदु प्रपत्ति निष्पत्ति क्षणमे प्रपन्नऩुडैय स्तिदिगालत्तिल् प्रदम क्षणम्; अन्द क्षणत्तिल् सङ्कल्पमॆऩ्बदुमाम्. प्रपत्तियिऩुडैय अङ्गाङ्गि अनुष्टानत्तिल् प्रपत्ति मन्त्रोच्चारणम् मुदलागैयाल् पूर्ण मन्त्रोच्चारणक्षणमे प्रदमक्षणम्. ऐन्दु अङ्गङ्गळोडु प्रबत्यनुष्टानम् अदऩ् मेल्. उपासनारम्बत्तिऱ् पोल् मन्त्रोच्चारणम् मुडिन्दवुडऩ् अच्लेष विनास सङ्कल्पम्. ऒरुवऩ् मन्त्रोच्चारणमाऩ पिऱगु प्रपत्ति यनुष्टिक्क मुडियामऱ् पोऩालुम्, मन्त्राख्यं मुक्तिबीजं परिणतिवशतः कल्पते सत्फलाय ऎऩ्ऱु न्यास विंसदियिल् अरुळिच्चॆय्दबडि पिऩ् ऎप्पोदावदु अनुष्टिक्कुम् प्रपत्तियुम् कार्यगरमागुमॆऩ्ऱबडि. प्रपत्ति पूर्त्तियाऩालुम् विडुवित्तेऩ् ऎऩ्गिऱ सङ्कल्पम् देहावसानत्तिलेये. हानोबायनङ्गळ् ऒरे समयत्तिलल्लवो. इऩि प्रबऩ्ऩऩिडम् सिऱप्भाग इवऩुक्कुप् पोल् इवऩ्बरन्यासत्तिल्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 90; printed p. 1698. -->
+The Supreme Lord, the unconditioned owner, the independent One whose resolve unfailingly comes to pass, first withdraws the punitive resolve that would otherwise cause all the soul's fears. The supporting Brahmasūtra **तदधिगम उत्तरपूर्वाघयोरश्लेषविनाशौ तद्व्यपदेशात्** (4.1.13, as cited) is explained thus: when knowledge of Brahman, in the form of the required contemplative practice, is attained, later good and evil do not attach, while previously accumulated good and evil are destroyed, as scripture explicitly says. The *Chāndogya* comparisons are invoked. Just as cotton or the soft fibre of a grass blade burns when cast into fire, so the sins of the practitioner are consumed: **तद्यथैषीकातूलमग्नौ प्रोतं प्रदूयेत ... एवं हास्य सर्वे पाप्मानः प्रदूयन्ते** [some words indistinct]. Just as water does not adhere to the surface of a lotus leaf, so deeds cannot cling to one who has attained the relevant knowledge: **तद्यथा पुष्करपलाश आपो न श्लिष्यन्ते ...**. The commentator says this rule for the practitioner of the *bhakti*-means applies by analogy also to the *prapatti*-means. For the former the decisive occasion is the commencement of his meditation; for the latter it is the recitation of the surrender-formula, immediately upon the completion of surrender, expressed as *prapatti-vākyoccāraṇattil prathama-kṣaṇattil*. This is the Lord's first benefit to the soul.
+
+<!-- Source PDF p. 91; printed p. 1699. -->
+*Prathama-kṣaṇam* denotes the very first moment following genuine surrender. Since surrender is frequently performed in the form of *ukti-niṣṭhā* through an ācārya, the expression also shows the efficacy of that form. “Unconditioned owner” is used to show that, since the soul is by its own nature His servant and He gains the benefit of its protection, the burden of protecting belongs properly to Him. “Independent” forestalls the objection that a comparatively brief act of surrender cannot bear the same result as an arduous and long *bhakti-yoga*: His mercy is capable of conferring its fruit, and no higher constraint limits His freedom. **सत्यसङ्कल्प** indicates that the promise **सर्वपापेभ्यो मोक्षयिष्यामि** never fails; He does not speak falsehood. As the Vedānta disciplines of devotion and surrender aim at the same ultimate result, the scriptural rule about the immediate consequences of gaining salvific knowledge is also applied to *nyāsa-vidyā*.
+
+Some people suppose that one must recite Rāmānuja's *Śaraṇāgati-gadya* and make a fresh surrender each day before the deity to have sins removed. The statement “removing them in the first moment” rejects the claim that daily repetitions are indispensable to make the original surrender efficacious. Nor is “moment” meant in the precise philosophical atomistic sense of a Buddhist or a logician. All components of a valid act of surrender cannot be enacted in an indivisible instant; it means “as soon as the act is duly accomplished.” Contemplative practice involves repeated performance, yet the beginning of that practice is the occasion for the scripturally stated destruction of obstructing sins. Surrender, by contrast, is a once-performed act; this is an additional reason for speaking of its immediate efficacy. The next benefit concerns not only the person but those included within his surrender.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 90; मुद्रित पृ. 1698। -->
+स्वभावतः सभी के शेषी, सर्वथा स्वतन्त्र और सत्यसङ्कल्प प्रभु जीव के समस्त भयों के हेतु बने अपने निग्रहसङ्कल्प को पहले हटाते हैं। ब्रह्मसूत्र **तदधिगम उत्तरपूर्वाघयोरश्लेषविनाशौ तद्व्यपदेशात्** (४.१.१३, स्रोत निर्देश) का आशय है: ब्रह्मविद्यारूप उपासना का आरम्भ होते ही उत्तरकालीन पुण्य-पाप का लेप नहीं होता और पूर्वसञ्चित पुण्य-पाप का नाश होता है; श्रुति में ऐसा कहा गया है। छान्दोग्य के दो उपमान हैं। अग्नि में डाले हुए सूखे तृण के रूई-जैसे रेशे के जलने की तरह पाप नष्ट होते हैं—**तद्यथैषीकातूलमग्नौ प्रोतं प्रदूयेत ... एवं हास्य सर्वे पाप्मानः प्रदूयन्ते** [बीच का मुद्रित पाठ अस्पष्ट]। जैसे पद्मपत्र पर पानी नहीं ठहरता, वैसे ही उपासक पर कर्म नहीं चिपकते—**तद्यथा पुष्करपलाश आपो न श्लिष्यन्ते ...**। भक्ति-उपाय वाले उपासक पर लागू इस नियम को प्रपत्ति-उपाय पर भी अनुरूपता से लगाया है। उपासक के लिए उपासनारम्भ और प्रपन्न के लिए शरणागति-वाक्य का उच्चारण करके पूरे समर्पण के सिद्ध होते ही *प्रथम क्षण* इस उपकार का अवसर है।
+
+<!-- स्रोत PDF पृ. 91; मुद्रित पृ. 1699। -->
+*प्रथम क्षणम्* का अर्थ यथार्थ समर्पण के पूर्ण होने का उत्तरकाल है। आचार्य द्वारा उच्चरित वाणी के माध्यम से होनेवाली *उक्तिनिष्ठा* प्रपत्ति भी प्रचलित है, अतः इस प्रयोग से उसकी सिद्धि सूचित होती है। ‘निरुपाधिक सर्वशेषी’ इसलिए कहा कि जीव उनका स्वाभाविक दास है, अतः रक्षा का भार उन्हीं का है; उसकी रक्षा करना प्रभु को ही प्रिय है। ‘निरुपाधिक स्वतन्त्र’ कहने से यह आपत्ति नहीं रहती कि अल्पकाल की प्रपत्ति को कठिन और दीर्घ भक्तियोग का फल कैसे मिले। वे समर्थ और स्वतन्त्र होने से अपनी कृपा से वह फल दे सकते हैं। **सत्यसङ्कल्प** से **सर्वपापेभ्यो मोक्षयिष्यामि** की प्रतिज्ञा अव्यर्थ कही गई; वे मिथ्यावादी नहीं। वेदान्तविद्यारूप उपासना और न्यासविद्या का परमफल एक होने से ब्रह्मसूत्र का पापविनाश-विषयक नियम न्यास पर भी लागू करते हैं।
+
+कुछ लोग मानते हैं कि रामानुज के *शरणागतिगद्य* का नित्य पाठ कर देवसन्निधि में प्रतिदिन नयी शरणागति किए बिना पाप नहीं मिटते। ‘प्रथम क्षण में ही हटाना’ इस आग्रह को निरस्त करता है: पहली यथार्थ प्रपत्ति पूर्ण प्रभावशाली है। ‘क्षण’ को बौद्ध या तार्किक के अणुपरिमाण समय की विशेष पारिभाषा में नहीं लेना चाहिए। समस्त अङ्गों की सम्पन्नता उस क्षणभर में नहीं हो सकती; इसका अर्थ ‘समर्पण पूरा होते ही शीघ्र’ है। उपासना में आवृत्ति आवश्यक होते हुए भी बाधकपाप का निवारण उसके आरम्भ में कहा गया; प्रपत्ति तो एक बार ही की जानेवाली क्रिया है। इसी कारण उसके प्रथम प्रभाव का उल्लेख हुआ। अगला उपकार प्रपन्न और उससे जुड़े व्यक्तियों को भी सम्मिलित करता है।
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -4262,6 +5018,13 @@ El Señor **decide** (en ese mismo instante)
 para **traerlo** a él y a los que son sus seguidores  
 en la compañía de la eterna sūris  
 Y, **no satisfecho con haber hecho** solo esto,
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+भगवान् उसी क्षण यह निश्चय कर लेते हैं कि उसे तथा उसके अनुयायियों को नित्यसूरियों के संग में ले आएँ, और केवल इतना करके ही सन्तुष्ट न होकर,
+
+वे, मानो, उन जनों द्वारा किए गए समस्त पाप-राशियों को निगल जाते हैं जिन्होंने उनकी शरण ली है, और उनका कोई चिह्न बाहर प्रकट नहीं करते, और यह भी अनुभव करते हैं कि उन्हें इन पापों को और भी अधिक पचा लेना चाहिए।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4360,6 +5123,19 @@ Y, **no satisfecho con haber hecho** solo esto,
 तॆरियादपडि वयिऱुदारियाय्=मेऩ्मेल् उण्ण आवलुळ्ळवऩायिरुप्प
 ताल् अनुबन्धिगळुडैय अपराधत्तैयुम् उण्णप्पार्क्किऱाऩ्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 92; printed p. 1700. -->
+The first favour, removal of past sin other than the portion already being experienced as *prārabdha* and prevention of attachment of future, unwitting sins, has been explained. The second begins *ivaṉaiyum ivaṉuḍaiya anubandhikaḷaiyum*: not only the prapanna but the dependants included in his surrender, such as wife and children, are included in the Lord's benevolent intention. He links them with the company of the *nityasūris*. Once He has made that promise, His eagerness on their behalf does not diminish. He does not parade their accumulated sins before others; instead He is compared to one who swallows the entire heap of the faults of those who seek Him without ever becoming sated. As for deliberate offences that may occur later in the dependant family, He resolves to cause them to be removed by remorse, the request for forgiveness and the appropriate expiation. Thus the grace which the Lord directs towards the prapanna also embraces those covered by his explicit surrender; the text does not assume, without qualification, that an arbitrary person sharing a household has thereby personally performed surrender.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 92; मुद्रित पृ. 1700। -->
+पहले उपकार में प्रारब्धरूप भोग्य अंश से अतिरिक्त पूर्वपाप का नाश और बाद के अबुद्धिपूर्वक पापों का लेप न होना बताया गया। दूसरा उपकार *इवनैयुम् इवनुडैय अनुबन्धिगळैयुम्* से शुरू होता है: प्रपन्न के साथ उसकी उस शरणागति में सम्मिलित पत्नी-पुत्र आदि अनुबन्धियों पर भी कृपा होती है। भगवान् उन्हें नित्यसूरियों की मण्डली से जोड़ते हैं। उस स्वीकार के बाद उनके प्रति उत्साह नहीं घटाते। वे आश्रितों के संचित पापों का सार्वजनिक बखान नहीं करते; उपमा है कि भक्तों के अपराधों का सारा ढेर निगल जाने पर भी प्रभु का पेट नहीं भरता। बाद में अनुबन्धियों से बुद्धिपूर्वक अपचार हों तो अनुताप, क्षमायाचना तथा यथाविहित प्रायश्चित्त द्वारा उन्हें दूर कराने का सङ्कल्प करते हैं। इस प्रकार मूल प्रपत्ति में सचमुच सम्मिलित आश्रितों पर भी अनुग्रह है; यह नहीं कहा जा रहा कि किसी घर में रहनेवाले सभी व्यक्ति बिना किसी सम्बन्ध के स्वतः निजी प्रपत्ति कर चुके हैं।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4482,6 +5258,18 @@ y también **siente** que **debería soportar** aún más (de estos pecados).
 कालम् कोरामल्
 प्रपत्ति सॆय्दवरिल् सिलरुक्कुप्पोल् तमक्कु अदु वारामैक्कु नॆञ्जैत् तिरुत्तुगिऱार्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 93; printed p. 1701 [printed numeral corrupt]. -->
+The Lord stands, as it were, bound by a vow to benefit both the prapanna and the persons expressly included with him. Glad that they have come under His protection, He does not tally the multitude of their past faults. The Rāmāyaṇa expression **न स्मरत्यपकाराणां शतमप्यात्मवत्तया**—“He does not remember even a hundred injuries”—is invoked. The imagery of the Lord “swallowing” the sins without filling His belly recalls Deśika's *Dayāśataka* verse 29, addressed to the compassionate power of the Lord of Śrī, whose belly seems unable to be filled with the countless offences of souls. The printed first line begins **मयि तिष्ठति दुष्कृतां प्रधाने ...** and the fourth addresses **कमलाकान्त दये ...** [remaining words badly corrupted]. The underlying point is the Lord's boundless willingness to forgive.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 93; मुद्रित पृ. 1701 [अङ्क विकृत]। -->
+भगवान् प्रपन्न और समर्पण में सम्मिलित अनुबन्धियों का हित करने को मानो प्रतिज्ञाबद्ध हैं। उनके शरण आने से प्रसन्न होकर पूर्वपापों की संख्या नहीं गिनते। रामायण का **न स्मरत्यपकाराणां शतमप्यात्मवत्तया**—‘सौ अपराध भी याद नहीं रखता’—यही बताता है। अनन्त अपराधराशि निगलने पर भी न भरनेवाले पेट की उपमा देशिक के *दयाशतक* श्लोक २९ से दी गई है। मुद्रित श्लोक का आरम्भ **मयि तिष्ठति दुष्कृतां प्रधाने ...**, अन्त **कमलाकान्त दये ...** के निकट है [शेष शब्द विकृत]। भगवान् की अपराध-क्षमापरायण अनन्त दया ही उसका भाव है।
+</details>
 </details>
 
 ### बुद्धि-पूर्वकाघ-नाशः
@@ -4517,6 +5305,11 @@ Incluso cuando se **comprometen** deliberadamente,
 por su voluntad de **otorgar** a la Prapanna su bendición.  
 ~~ en ~~ en virtud de esto,  
 **Expilarán** sus pecados por arrepentimiento y similares.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+वे उसके अनुयायियों के पापों को भी—चाहे वे जानबूझकर किए गए हों—प्रपन्न को अपना आशीर्वाद देने के अपने संकल्प द्वारा दूर कर देते हैं। इसके बल पर, वे अपने पापों को पश्चात्ताप आदि द्वारा भोग लेंगे।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4592,6 +5385,17 @@ por su voluntad de **otorgar** a la Prapanna su bendición.
 वाग्-दान माडिद्देनो उण्टु, इष्टु कॆट्टवरॆन्दु योचिसलिल्लवॆन्देनादरू ईतनिगॆ अवर विषयदल्लि श्रद्धॆयु कम्मियादीतो ऎन्दरॆ हागॆ ऎन्दिगू श्रद्धॆयु कुन्ददु ऎन्दु हेळुवदक्कागि, **आविल् कॆडादे** ऎन्दु हेळिरुत्तारॆ. ई श्रद्धॆयिन्द अवरुगळिगॆ ऎष्टु पाप-राशिताने इरकूडदु, अवॆल्लवन्नू एकापोशनदल्लि नुङ्गिबिट्टु इन्नू हॊट्टॆ तुम्बलिल्लवॆन्दु हेळुव महा-कृपाळुवु ऎन्दु हेळिरुत्तारॆ. ई प्रपन्ननिगू तद्-अनुबन्धिगळिगू बुद्धि-पूर्वोत्तराघगळु ऒन्दु वेळॆ प्राप्तवादरॆ अनुतापादिगळ मूलक परिहार माडिसियो, अल्प-दण्डनॆय मूलकवो, हेगो, अन्तु सर्वापराध--परिहार--मूलक अनुग्रह माडबेकॆम्ब सङ्कल्प माडुत्तानॆम्बुवदु ऎरडनॆय उपकारवु.
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Why say that He has joined the dependants to the company of the *nityasūris*, and “without losing eagerness”? At the surrender, the devotee included those dear to him in the request for protection. The Lord promised **सकृदेव प्रपन्नाय तवास्मीति च याचते ... अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम**. Could He subsequently inspect the people He had promised to protect and say, “These are too sinful to deserve my grace,” withdrawing His enthusiasm? No. He included them in His protective company from the day of the pledge. *Āval keḍādē* expressly denies any cooling of that care. If deliberate later offences occur, He brings them to contrition and their removal through expiation or measured correction. This is the second favour.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+‘अनुबन्धियों को नित्यसूरियों की पङ्क्ति से जोड़ा’ और ‘उत्साह न घटाते हुए’—ये क्यों? प्रपत्तिकाल में व्यक्ति ने अपने प्रियजनों को भी रक्षणप्रार्थना में लिया था। प्रभु का वचन **सकृदेव प्रपन्नाय तवास्मीति च याचते ... अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम** है। क्या बाद में उनकी अल्प योग्यता या पाप देखकर प्रभु कहेंगे कि ये अनुग्रह के अधिकारी नहीं और अपना उत्साह घटा देंगे? कभी नहीं। जिस दिन शरणागति स्वीकार की उसी दिन वे अपने रक्षणसमूह में आ गए। *आवल् केडादे* इसी अकुण्ठित अनुराग का निर्देश है। बाद में जान-बूझकर अपचार हों तो अनुताप, प्रायश्चित्त अथवा समुचित अल्पशिक्षा से दूर कराते हैं। यही दूसरा उपकार हुआ।
+</details>
+
 </details>
 
 ### उभय-त्वरा
@@ -4637,6 +5441,23 @@ and hastens to create in him an impatience of delay (in attainment).
 El Señor **se huele** la Prapanna  
 por la demora que **ha elegido**  
 y **se acelera** para **crear** en él una **impaciencia** de retraso (en el logro).
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+कहा गया है—'वे भगवान् उस मनुष्य को परमपद देने के लिए शीघ्रता करते हैं जो मुक्ति के योग्य है।'
+
+भगवान् प्रपन्न पर उस विलम्ब के लिए दया करते हैं जिसे उसने स्वयं चुना है, और उसमें प्राप्ति में विलम्ब के प्रति अधीरता उत्पन्न करने की शीघ्रता करते हैं।
+
+'अब से मैं इस अज्ञान के जगत् में जन्म लेना नहीं चाहता'
+
+और—
+
+'मुझे वैसे मत ठगिए जैसे आपने पहले ठगा था।'
+
+'मैं आपकी तथा आपकी उस देवी की शपथ खाता हूँ जिसके सुन्दर केश-गुच्छ आपके वक्षःस्थल पर माला के समान अपनी सुगन्ध बिखेरते हैं—मैं शपथ खाता हूँ कि मुझे परमपद ले जाया जाना ही चाहिए।'
+
+उसे लक्ष्य-प्राप्ति के लिए इतना उत्सुक तथा इतना अधीर बनाकर, भगवान् यह निश्चय करते हैं कि इस जीवन के अन्त में, जो उसे पूर्वकर्म के फलस्वरूप प्राप्त हुआ है, उसके द्वारा अभिलषित परमपद उसे दे दें। ऐसा कहा गया है—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4726,6 +5547,39 @@ y **se acelera** para **crear** en él una **impaciencia** de retraso (en el log
 इदरर्थवु :- **ओ ऎन्नॆञ्जे** - नन्न मनस्से, **पलनामङ्गळ्शॊल्लि** - कॆलवु अष्टोत्तरादिगळन्नु हेळि, नारायणनन्नु, **नण्णिनम्** - **सर्वस्य शरणं सुहृत्** ऎन्दु भाविसि, **"नमो नारायणायेति मन्त्रस् सर्वार्थ-साधकः"** ऎन्दु हेळिरुव मेरिगॆ, आतनन्नु आश्रयिसिदॆवु, **मण्णुलगिल्** - ई भू-लोकदल्लि, **वळम् मिक्क** - दया मॊदलाद कल्याण-गुणगळुळ्ळ सम्पत्तिन अतिशय हॊन्दिद, **वाट्टात्तान्** - तिरुवाट्टात्तॆम्ब ऊरल्लि बिजमाडिसिरुव श्रीयः-पतियु, **वन्दु इन्रु** - बन्दु ईग, **विण्णुलकम्** - परम-पदवन्नु, **विधिवगिये तरुवानाय्** - नम्म नियननवॆन्दु भाविसि ऎन्दरॆ नम्म प्रार्थनॆयन्ने ऒन्दु आज्ञॆयागि शिरसा वहिसि कॊडलु इष्टवुळ्ळवनागि, **विरैकिन्रान्** - नावु त्वरॆ माडुवुदक्कॆ मुञ्चॆ अवने त्वरॆपडिसुवनु, **इक्करुमङ्गळ्** - ई कार्यगळु, **ऎण्णिनवारका** - नावु योचिसिद हागॆ आगदु, ऎन्दरॆ नावु आतनिगॆ तॊन्दरॆ कॊट्टु नम्म कॆलसवागुवदक्कागि आतनन्नु त्वरॆपडिसबेकॆन्दिद्दॆवु, अदक्कॆ बदलागि यावाग आतन मेलॆ भारवन्नु हाकिदॆवो, आग ऎल्लवन्नू ताने वहिसिकॊण्डु नम्मन्ने त्वरॆगॊळिसुवनॆम्ब भाववु. 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 94; printed p. 1702 [numeral corrupt]. -->
+The **third favour** is now stated. In the Tamil phrase **விண்ணுலகம் தருவானாய் விரைகின்றான்**—“He hastens to bestow the heavenly, divine world”—the prapanna is not the only one anxious for the arrival of liberation. The Lord Himself seems impatient with the waiting time that the prapanna desired; He longs to grant Vaikuṇṭha. Normally, when we have requested a benefit from another person, we ourselves must return, remind him and exert ourselves until it is received. Here, after one act of taking refuge, the surrendered person has no further independent action to perform as a means: the Lord has accepted the entire burden. He takes the initiative, continues what is required, and hastens the fulfilment of the devotee's wish—even when the devotee has requested that liberation occur only after a period of delay. This is the special grace expressed by the *Tiruvāymoḻi* verse 10.6.3; the stanza itself is quoted on the following page.
+
+<!-- Source PDF p. 95; printed p. 1703. -->
+The *Tiruvāymoḻi* hymn cited for the Lord's haste begins, in the source's Kannada-script transcription, with this Tamil:
+
+> நண்ணினம் நாராயணனை நாமங்கள் பல சொல்லி
+> மண்ணுலகில் வளமிக்க வாட்டாற்றான் வந்து இன்று
+> விண்ணுலகம் தருவானாய் விரைகின்றான் விதிவகையே
+> எண்ணினவாறாகா இக்கருமங்கள் என் நெஞ்சே॥
+
+[Restoration from the printed transliteration; spelling in the source is imperfect.] “O my mind! Uttering the many names of Nārāyaṇa, we have approached Him as refuge, as in the saying **नमो नारायणायेति मन्त्रः सर्वार्थसाधकः**. The Lord dwelling at the rich Tiruvāṭṭāṟu upon this earth—rich not merely in objects but in auspicious qualities such as compassion—has come to us. He rushes to give the heavenly Vaikuṇṭha. Treating our prayer as His command, He assumes all initiative. These affairs do not occur as we had supposed: we thought we would have to goad Him and repeatedly demand our goal, but now that we have placed the burden upon Him, He carries it and hastens us.” The stanza is attributed to *Tiruvāymoḻi* 10.6.3.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 94; मुद्रित पृ. 1702 [अङ्क विकृत]। -->
+**तीसरा उपकार।** तमिऴ् **விண்ணுலகம் தருவானாய் விரைகின்றான்**—‘दिव्यलोक देने के लिए वह स्वयं शीघ्रता करता है।’ मुक्ति के लिए केवल प्रपन्न ही उत्सुक नहीं रहता; प्रभु को भी उसके माँगे हुए प्रतीक्षाकाल में मानो विलम्ब का खेद होता है और वैकुण्ठ देने की त्वरा रहती है। साधारणतः किसी से उपकार माँगें तो हम स्वयं बार-बार जाकर उसे याद दिलाते और फल मिलने तक यत्न करते हैं। यहाँ एक बार शरण लेने के बाद जीव को मोक्ष-साधन के रूप में कोई नया स्वतन्त्र प्रयास नहीं करना पड़ता। भगवान् समस्त भार अपने ऊपर ले चुके हैं; स्वयं आगे बढ़कर प्रपन्न की अभिलाषा पूरी करने के सब कार्य करते हैं। यद्यपि भक्त ने कुछ समय रुककर मुक्ति चाही हो, भगवान् तब भी उसके लिए शीघ्रता दिखाते हैं। तिरुवाय्मोऴि १०.६.३ के पद से यह अर्थ समर्थित है; पूरा पद अगले पृष्ठ पर उद्धृत होता है।
+
+<!-- स्रोत PDF पृ. 95; मुद्रित पृ. 1703। -->
+भगवान् की शीघ्रता के विषय में उद्धृत तिरुवाय्मोऴि की पङ्क्तियाँ मूल पुस्तक में कन्नड़ लिपि में तमिऴ उच्चारण के रूप में दी गयी हैं। उनका सावधानीपूर्वक पुनर्निर्मित तमिऴ पाठ यह है—
+
+> நண்ணினம் நாராயணனை நாமங்கள் பல சொல்லி  
+> மண்ணுலகில் வளமிக்க வாட்டாற்றான் வந்து இன்று  
+> விண்ணுலகம் தருவானாய் விரைகின்றான் விதிவகையே  
+> எண்ணினவாறாகா இக்கருமங்கள் என் நெஞ்சே॥
+
+[मूल लिप्यन्तरण में अनेक अक्षर अस्पष्ट हैं; पाठान्तर मिलान आवश्यक है।] “हे मेरे मन! अनेक नामों का उच्चारण करते हुए हमने नारायण का आश्रय लिया है।” यहाँ **नमो नारायणायेति मन्त्रः सर्वार्थसाधकः** का भी स्मरण कराया गया है। इस पृथ्वी पर स्थित समृद्ध तिरुवाट्टारु के भगवान्—जिनकी वास्तविक समृद्धि करुणा आदि मङ्गलगुणों में है—स्वयं हमारे पास आते हैं और दिव्य वैकुण्ठ देने के लिए शीघ्रता करते हैं। भक्त ने जो निवेदन किया था, उसे वे अपनी आज्ञा के समान ग्रहण करते हैं। “हे मन! ये घटनाएँ हमारी पूर्वकल्पना के अनुरूप नहीं हो रही हैं।” हमने सोचा था कि बार-बार निवेदन करके भगवान् को प्रेरित करना पड़ेगा; किन्तु जब हमने अपना भार उन्हीं पर रख दिया, तब वे स्वयं उसे धारण करके हमें परमपद पहुँचाने के लिए उत्कण्ठित हैं। यह पद तिरुवाय्मोऴि 10.6.3 के रूप में उद्धृत है।
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -4810,6 +5664,42 @@ y
 [^vr_1_1704]: तिरुवाय्मॊळि १०-६-१ 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The same dependence is expounded through another hymn. When one knows oneself to be the Lord's *śeṣa* and has grasped His feet, the one absolutely independent Lord chooses, through His own solicitude for the devotee, what is good, and makes the devotee accept it as good. The next verse begins “In this great world that gives darkness, I no longer desire another birth.” The point is that *rajas* and *tamas* had led to ignorance; after the Lord's gracious gift of true understanding, this soul rejects renewed birth in that vast realm. The connected verse also cries to Him, “Do not deceive me again.” Its words are explained next.
+
+<!-- Source PDF p. 96; printed p. 1704. -->
+The first Tamil stanza is quoted:
+
+> அருள் பெறுவார் அடியார் தம் அடியேற்க்கு ஆழியான்
+> அருள் தருவான் அமைகின்றான் அது நமது விதிவகையே
+> இருள் தருமா ஞாலத்துள் இனிப் பிறவி யான் வேண்டேன்
+> மருள் ஒழி நீ மடநெஞ்சே வாட்டாற்றான் அடி வணங்கே॥
+
+[The transmitted Kannada is unclear in the first two lines; this Tamil is a cautious reconstruction.] “To us, who are servants of the devotees who receive grace, the Lord bearing the discus is prepared to show grace. His favour, far from being bestowed according to mere whim, accords with the longing we entrusted to Him. I no longer seek rebirth in this great, darkness-giving world. O unsteady mind, put away bewilderment! Bow to the feet of the Lord at Tiruvāṭṭāṟu.” The commentator elucidates: *aruḷ peṟuvār aḍiyār* are Bhagavatas conscious of their essential servitude and favoured by God. They protect those under them; the discus-bearing Lord Himself protects His dependants and accepts the conditions of their prayer as if bound to them. Rāma's petition to Viśvāmitra **आज्ञापय यथेष्टं वै**—“Command me as you wish”—illustrates such willingness. *Iruḷ taru mā ñālam* is the great world where the increase of *rajas* and *tamas* produces ignorance; once he has received discernment and the favour of the deity present in the shrine, the devotee no longer asks for a further embodied life. He addresses his own deluded and wavering mind: rather than think that continued local service is enough and stop striving for the Lord's own fulfilment of the promise, take refuge in the feet of the Tiruvāṭṭāṟu Lord. [The source's phrase about *arcā*-service is difficult and admits more than one nuance.]
+
+<!-- Source PDF p. 97; printed p. 1705. -->
+Another Tamil *Tiruvāymoḻi* (10.10.2) is quoted in the transcription; its principal lines read approximately:
+
+> மாயன் செய்யேல் என்னை உன் திருமார்வத்து மாலை நங்கை
+> வாசம் செய் பூங்குழலாள் திருவாணை நின்னாணை கண்டாய்
+> நேசம் செய்து என்னோடு என்னை உயிர் வேறு இன்றி ஒன்றாகவே
+> கூசம் செய்யாது கொண்டாய் என்னைக் கூவிக் கொள்ளாய் வந்தந்தோ॥
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+इसके बाद भी आश्रित की परतन्त्रता स्पष्ट की जाती है। जीव जब स्वयं को भगवान् का शेष समझकर उनके चरण पकड़ लेता है, तब सर्वस्वतन्त्र प्रभु अपने वात्सल्य से जो उसके लिए हितकर है वही निश्चित करते हैं; और भक्त भी उनके निर्णय को अपना हित स्वीकार करता है। अगला पद इस अन्धकार देने वाले महान् संसार में पुनर्जन्म न चाहने की बात कहता है। रजस् और तमस् के कारण होने वाला अज्ञान भगवत्कृपा से प्राप्त विवेक के सामने टिक नहीं सकता। उसके बाद का पद “मुझसे छल मत कीजिए” कहकर इसी प्रार्थना को अधिक तीव्र करता है।
+
+<!-- स्रोत PDF पृ. 96; मुद्रित पृ. 1704। -->
+आगे उद्धृत तमिऴ पद इस प्रकार पढ़ा जा सकता है—
+
+> அருள் பெறுவார் அடியார் தம் அடியேற்க்கு ஆழியான்  
+> அருள் தருவான் அமைகின்றான் அது நமது விதிவகையே  
+> இருள் தருமா ஞாலத்துள் இனிப் பிறவி யான் வேண்டேன்  
+> மருள் ஒழி நீ மடநெஞ்சே வாட்டாற்றான் அடி வணங்கே॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4889,6 +5779,19 @@ Produce en él un entusiasmo por **alcanzar** el objetivo como **se ilustra** en
 
 [[P1704]]
 
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+[पहली दो पङ्क्तियों का कन्नड़ लिप्यन्तरण अत्यन्त अस्पष्ट है; दिया हुआ तमिऴ पाठ अस्थायी पुनर्निर्माण है।] अर्थ—“जिन भगवद्भक्तों को प्रभु की कृपा मिलती है, उनके भी सेवक मुझ पर चक्रधारी प्रभु कृपा करने को प्रस्तुत हैं। यह हमारी शरणागति के अनुकूल ही है। अन्धकार देने वाले इस विशाल संसार में अब मैं जन्म नहीं चाहता। हे चञ्चल मन! भ्रम त्यागकर तिरुवाट्टारु के प्रभु के चरणों का वन्दन कर।” *अरुळ् पेरुवार् अडियार्* वे भागवत हैं, जो अपने शेषत्व का ज्ञान रखते और भगवदनुग्रह पाते हैं। वे अपने आश्रितों की रक्षा करते हैं; चक्रधारी भगवान् भी अपने शरणागत की प्रार्थना को मानो स्वयं पर बन्धन बनाकर उसकी रक्षा करते हैं। विश्वामित्र के प्रति राम का **आज्ञापय यथेष्टं वै**—“आप अपनी इच्छानुसार आज्ञा दीजिए”—इस भाव का उदाहरण है। *इरुळ् तरु मा ञालम्* वह विराट संसार है जहाँ रजस् और तमस् से अज्ञान बढ़ता है। विवेक और अर्चावतार भगवान् का अनुग्रह मिलने के बाद भक्त वहाँ नया जन्म नहीं माँगता। अपने चञ्चल मन को समझाता है कि इसी स्थान में सेवा मिल रही है, इतने पर सन्तुष्ट होकर भगवान् द्वारा परमपद दिलाने की प्रतिज्ञा न भूलो; उनके चरणों को ही पकड़े रहो। [मूल में अर्चासेवा से सम्बन्धित व्याख्या का एक अंश सन्दिग्ध है।]
+
+<!-- स्रोत PDF पृ. 97; मुद्रित पृ. 1705। -->
+इसके बाद तिरुवाय्मोऴि 10.10.2 का पद उद्धृत है। मूल का पाठ विकृत होने से निम्न तमिऴ रूप केवल अर्थ और दिखाई पड़ते अक्षरों के आधार पर पुनर्निर्मित है—
+
+> மாயன் செய்யேல் என்னை உன் திருமார்வத்து மாலை நங்கை  
+> வாசம் செய் பூங்குழலாள் திருவாணை நின்னாணை கண்டாய்  
+> நேசம் செய்து என்னோடு என்னை உயிர் வேறு இன்றி ஒன்றாகவே  
+> கூசம் செய்யாது கொண்டாய் என்னைக் கூவிக் கொள்ளாய் வந்தந்தோ॥
 </details>
 </details>
 
@@ -5027,6 +5930,16 @@ cuyas hermosas cerraduras de cabello
 पुगु आ—पुगुम् निलैमैयिल् इरुप्पऩवुम्; कडन्दवै पोग मऱ्ऱवैयुमॆऩ्ऱबडि.  
 तीयिल्—अग्नियिल् विऴुन्द, तूसु
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+[This verse needs collation with an established Tamil recension; several forms are illegible.] “O wondrous Lord! Do not deceive me or hold me here longer. I cannot bear even a moment apart from You. By Śrī's oath—She who rests upon Your divine chest as a garland and whose lovely hair is fragrant—and by Your own oath, hear me. Your intimacy has taken me, a soul burdened with imperfection, into inseparable service without shame. Come, call me, take me to Yourself!” The appeal to Śrī is not ornamental. She is the Lord's constant companion, equal to Him in fitting divine beauty, qualities and glory, like the garland resting on His chest; Her perfume is likened to the fragrance of flowers, and the Vedic expression **सर्वगन्धः** is brought into the explanation. The Rāmāyaṇa phrase **अप्रमेयं हि तत्तेजो यस्य सा जनकात्मजा** [as cited] and a *Viṣṇu Purāṇa* testimony are adduced to affirm that Her eminence cannot be separated from His. The devotee invokes Her as *puruṣakāra*, mediating for him, and appeals likewise to the Lord's own all-powerful and all-causing nature. His cry *nēcam ceytu* recalls their established affectionate relation: the devotee has entrusted himself to this inseparable bond, not to independent achievement.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+“हे अद्भुत प्रभु! अब मुझे बहकाकर यहाँ न रखिए; आपका वियोग एक क्षण भी सहन नहीं होता। आपके श्रीवक्षःस्थल पर माला के समान विराजने वाली, सुगन्धित पुष्पों से सुशोभित केशों वाली श्रीदेवी की शपथ और आपकी अपनी शपथ—मेरी पुकार सुनिए। आपने मुझ दोषपूर्ण जीव को बिना संकोच अपनाया और अपनी सेवा से अभिन्न सम्बन्ध दिया है। अब आइए, मुझे बुलाकर अपना लीजिए।” यहाँ श्रीदेवी का आह्वान मात्र अलङ्कार नहीं है। भगवान् की नित्यसहधर्मिणी होने से वे दिव्य सौन्दर्य, गुण और महिमा में उनके अनुरूप हैं; वक्षःस्थल की माला का दृष्टान्त उनकी अविच्छिन्न स्थिति बताता है। पुष्पसुगन्ध का वर्णन करते हुए **सर्वगन्धः** श्रुतिवचन का निर्देश है। **अप्रमेयं हि तत्तेजो यस्य सा जनकात्मजा** नामक रामायणवचन [मूल में जैसा उद्धृत है] और विष्णुपुराण का प्रमाण भी उनकी अनुपमेय महिमा बताते हैं। भक्त श्रीदेवी को *पुरुषकार*—अपनी ओर से अनुग्रह की मध्यस्थता करने वाली—मानकर उनका नाम लेता है। साथ ही भगवान् की सर्वशक्तिमत्ता और सर्वकारणता की भी शपथ देता है। *नेसम् सेय्दु* का आशय है: पूर्व से स्थापित स्नेहसम्बन्ध को ध्यान में रखिए; मैंने किसी स्वतन्त्र साधन पर नहीं, इसी सम्बन्ध पर अपना भार रखा है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5078,6 +5991,11 @@ Entonces se **ha dicho**:-
 > que **confiere** a Vaikuṇṭha  
 > En aquellos que **han realizado** Prapatti,  
 > Cuando **mueren** ". +++(5)+++
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'हमारे प्रभु वे परम उपकारी हैं जो प्रपत्ति करने वालों को, जब उनकी मृत्यु होती है, वैकुण्ठ प्रदान करते हैं।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5145,6 +6063,37 @@ Entonces se **ha dicho**:-
 [[P1706]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 98; printed p. 1706. -->
+The verse continues the insistence: “You have treated me, who am full of defects, as joined to Your pure self, without being ashamed of my unworthiness. Now come and take me! Is it not Your work to hasten? Must I bind You even by an oath?” The commentator relates this to the prapanna who had originally allowed a period of waiting but, touched by the Lord's grace, now urges Him to take him to the supreme abode. The Lord Himself kindles that urgency and brings the devotee to address Him as one who will not let go until fetched.
+
+A further *Tiruvāymoḻi* verse (9.10.5) expresses the promise of the Lord at Tirukkaṇṇapuram:
+
+> சரணமாகும் தனதாளடைந்தார்க்கெல்லாம்
+> மரணமானால் வைகுந்தம் கொடுக்கும் பிரான்
+> அரணமைந்த மதிள்சூழ் திருக்கண்ணபுரத்து
+> தரணியாளன் தனதன்பர்க்கு அன்பாகுமே॥
+
+[Reconstructed Tamil line-endings uncertain.] He Himself is the means to all who, unable to pursue the demanding *bhakti*-path, have taken His feet as refuge. At death the great benefactor gives divine Vaikuṇṭha. He dwells at Tirukkaṇṇapuram, protected by surrounding walls; He is the Lord of the earth—both the spouse of Bhūdevī and ruler of the bound *līlā-vibhūti*—and cherishes in particular those who love and trust His feet. Thus the prapanna is to receive supreme Vaikuṇṭha at the ending of the body according to his prayer. The sequence of favours performed at that end is now introduced.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 98; मुद्रित पृ. 1706। -->
+तमिऴ पद की प्रार्थना आगे कहती है: “आपने अशुद्धियों से भरे हुए मुझ जीव को अपने नित्यानवद्य स्वरूप का सम्बन्ध देकर, मेरी अयोग्यता की लज्जा किये बिना अपनाया है। अब मुझे लेने आइए। शीघ्रता क्या आपका कार्य नहीं है? क्या मुझे आपको शपथ देकर बाँधना पड़ेगा?” इसकी व्याख्या में उस प्रपन्न की चर्चा है जिसने पहले शरीरान्त तक प्रतीक्षा स्वीकार की थी, किन्तु कृपा से उत्पन्न उत्कण्ठा के कारण अब शीघ्र परमपद-प्राप्ति चाहता है। ऐसी उत्कण्ठा का स्रोत भी भगवान् ही हैं। भक्त उन्हें बार-बार पुकारकर तब तक नहीं छोड़ता जब तक वे अपने पास बुला न लें।
+
+फिर तिरुवाय्मोऴि 9.10.5 में तिरुक्कण्णपुरम् के प्रभु की प्रतिज्ञा का उल्लेख है—
+
+> சரணமாகும் தனதாளடைந்தார்க்கெல்லாம்  
+> மரணமானால் வைகுந்தம் கொடுக்கும் பிரான்  
+> அரணமைந்த மதிள்சூழ் திருக்கண்ணபுரத்து  
+> தரணியாளன் தனதன்பர்க்கு அன்பாகுமே॥
+
+[तमिऴ पङ्क्तियों के अन्तिम रूपों का पाठान्तर सत्यापन अपेक्षित है।] “जो अपने को साधन मानने वाले भक्ति-योग में असमर्थ होकर भगवान् के चरणों को ही शरण मानते हैं, उन सबको मृत्यु के समय परमोपकारी प्रभु वैकुण्ठ प्रदान करते हैं। वे दुर्ग-प्राकार से घिरे तिरुक्कण्णपुरम् में विराजमान हैं; पृथ्वी के स्वामी और भूदेवी के पति हैं; अपने भक्तों पर विशेष स्नेह रखते हैं।” अतः जिस प्रपन्न ने शरीरान्त में परमपद देने का निवेदन किया है, उसे उसी समय वैकुण्ठ दिया जाएगा। अब देहान्त के अवसर पर भगवान् द्वारा किये जाने वाले उपकारों का क्रम आता है।
+</details>
+
 </details>
 
 ### पाप-पुण्य-सङ्क्रान्तिः
@@ -5229,6 +6178,15 @@ Porque se interpone en el camino de Mokṣa.] +++ (4) +++
 > "Los pecados del pasado  
 > y los pecados **cometidos** después de Prapatti  
 > **Venisca** como algodón **arrojado** al fuego ".
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+भगवान् पहले ही यह सुनिश्चित कर चुके होते हैं कि जो स्वर्ण एवं लौह की बेड़ियाँ उसे संसार से बाँधती हैं—अर्थात्, उसके पाप एवं पुण्य, भूत तथा भविष्य के, तथा वह कर्म भी जो फल देने लगा है, उस भाग को छोड़कर जिसे इस जीवन में भोगने के लिए उसने स्वीकृति दी है—वे बिना कोई चिह्न छोड़े काट दी जाएँ।
+
+स्वर्ग की ओर ले जाने वाला पुण्यकर्म भी एक बेड़ी है, यद्यपि स्वर्ण की, क्योंकि वह मोक्ष के मार्ग में बाधक है।
+
+कहा गया है—'पूर्वपाप तथा प्रपत्ति के पश्चात् किए गए पाप अग्नि में डाली गई रुई के समान विलीन हो जाते हैं।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5325,6 +6283,29 @@ Porque se interpone en el camino de Mokṣa.] +++ (4) +++
 
 **वैक्कैयाल्** मेलॆ हेळिदंतॆ पुण्य पापगळ फल संबंधवन्नु नीगिसिरुवुदरिंद, **शरीर पाततुक्कु**-इत्यादि.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 99; printed p. 1707. -->
+At the end of the present body, produced by the operative *prārabdha*, the Lord ensures that the devotee receives the supreme abode at the time he sought. Then He deals with good and bad karmas. Both *puṇya* and *pāpa* can be fetters binding a soul to renewed saṃsāra: merit grants enjoyable worlds and is accordingly compared with a **golden chain**; sin grants suffering and is compared with an **iron chain**. Neither can remain a cause of renewed birth for one who is being liberated.
+
+The text distinguishes previous and subsequent karma. The good and evil deeds preceding surrender and any subsequent deeds which might otherwise bind him, along with any remainder of operative karma **not** accepted as the necessary portion to maintain his present life, are severed. That portion of *prārabdha* expressly allowed to continue so that the present body may run its course is excepted up to the body's fall. The wording is *prārabdha-kāryamāna-karmattil ivaṉ iṣṭamāṉa aṃśam oḻiya*: “apart from the portion of the karma producing the present body that he accepted.” The unaccepted remainder of the operative karma, which could produce another birth, is likewise removed. How this severance and the distribution of deeds to other persons occur is next explained.
+
+<!-- Source PDF p. 100; printed p. 1708. -->
+The text likens the destruction of karma to dry cotton burning in fire. A Tamil citation (from *Tiruppāvai* in the printed note) compares the sins already standing and those arising afterward to dust or cotton cast into flame [its exact wording is defective here]. The *Chāndogya* has **तद्यथैषीकातूलमग्नौ प्रोतं प्रदूयेत एवं हास्य सर्वे पाप्मानः प्रदूयन्ते**, the burning of fine reed-cotton when thrown into fire. At surrender the Lord cuts the binding relation of earlier and later sin by His resolve. When the prearranged time of bodily departure arrives, this arrangement comes fully into effect.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 99; मुद्रित पृ. 1707। -->
+प्रारब्धकर्म से बना यह वर्तमान शरीर जब अपने अन्त को प्राप्त होता है, तब भगवान् प्रपन्न को प्रार्थित समय में परमपद पहुँचाते हैं। इस अवसर पर उसके पुण्य और पाप दोनों का सम्बन्ध दूर होता है। पुण्य भी लोकभोग प्रदान करके पुनर्जन्म में बाँधता है, इसलिए उसे **सोने की बेड़ी** कहा गया है; पाप दुःख प्रदान करता है, इसलिए वह **लोहे की बेड़ी** है। दोनों ही संसारबन्धन हैं; मुक्त होने वाले के लिए इनमें से कोई भी पुनर्जन्म का कारण नहीं रह सकता।
+
+समर्पण के पहले के शुभाशुभ कर्म और समर्पण के बाद के वे कर्म, जो अन्यथा बन्धन देते, छेदे जाते हैं। परन्तु जिस प्रारब्ध-अंश को इस देह की अवधि बनाए रखने के लिए प्रपन्न ने स्वीकार किया है, वह शरीरपात तक चलता है। मूल अभिव्यक्ति *प्रारब्ध-कार्य्यमान-कर्मत्तिल् इवन् इष्टमान अंशम् ओऴिय* का आशय है—“वर्तमान शरीर का कारण बने कर्म के उसके द्वारा स्वीकारे हुए अंश को छोड़कर।” प्रारब्ध का शेष अनभिमत भाग, जो आगे जन्म का कारण बन सकता था, वह भी नष्ट किया जाता है। इस कर्मच्छेद तथा मित्रों और विरोधियों को कर्मफल मिलने के विधान का विवरण आगे है।
+
+<!-- स्रोत PDF पृ. 100; मुद्रित पृ. 1708। -->
+कर्मनाश की तुलना अग्नि में पड़ी सूखी रुई के जलने से की गयी है। मुद्रित टिप्पणी में तिरुप्पावै का तमिऴ वचन भी इसी प्रकार पहले के और पीछे के पापों को अग्नि में पड़े तिनके के समान बताता है [यहाँ मूल पाठ दोषपूर्ण है]। छान्दोग्य का प्रमाण है—**तद्यथैषीकातूलमग्नौ प्रोतं प्रदूयेत एवं हास्य सर्वे पाप्मानः प्रदूयन्ते**—जिस प्रकार सूक्ष्म तृणरुई अग्नि में पड़कर भस्म होती है, उसी प्रकार उसके पाप नष्ट होते हैं। शरणागति के समय प्रभु का संकल्प पूर्ववर्ती तथा परवर्ती पापों की बन्धकता काट देता है। नियत देहान्त आने पर उस संकल्प की क्रिया अन्तिम रूप से प्रकट होती है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5347,6 +6328,11 @@ So when the time for leaving the body has come,
 <details><summary>Español</summary>
 
 Entonces, cuando **ha llegado** el momento de salir del cuerpo,
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+अतएव जब शरीर छोड़ने का समय आ जाता है, तब—क्योंकि कहा गया है—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5383,6 +6369,7 @@ Entonces, cuando **ha llegado** el momento de salir del cuerpo,
 नम्मऩ् (5-4-3 पॆरियाऴ्वार् तिरुमॊऴि) नम्मऩ् पोले—यमऩैप् पोले वीऴ्त्तु अमुक्कुम्—कीऴे तळ्ळि अऴुत्तुगिऩ्ऱ नाट्टिलुळ्ळ पाबम्-उलग प्रसिद्धमाऩ पुण्यबाबङ्गळ् यावुम् सुम् ऎऩादे-निच्चप्तमाय् कैविट्टु ओडि—विरैविल् ओडि, तूऱुगळ्—मोक्षबलऩुक्काऩ कार्यम् सॆय्यादवराऩ, वीण्सॆडिगळ् पोऩ्ऱ प्रियर्गळ् अप्रियर्कळिडम्, पाय्न्दऩ—विऴुन्दुविट्टऩ; इऩि इङ्गे वरावॆऩ्ऱबडि.  
 समर्त्ताक्कळ् = 'तस्य प्रिया ज्ञातयः सुकृतमुपयान्ति', अप्रिया दुष्कृतम् ऎऩ्गिऱ उपनिषत्तिऩ् अर्दत्तै निऩैत्तु वॆळियिट्ट मनुविष्णुचित्तादिगळ्.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5435,6 +6422,13 @@ Porque **se ha dicho**:-
 > "El hombre que está a punto de **alcanzar** Mukti  
 > **Deja** su puṇya y pāpa a sus amigos y enemigos respectivamente  
 > y **alcanza** Brahman como el fruto de Bhakti Yoga ".
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'जो मनुष्य मुक्ति प्राप्त करने वाला है, वह अपने पुण्य तथा पाप को क्रमशः अपने मित्रों तथा शत्रुओं के लिए छोड़ देता है और भक्तियोग के फलस्वरूप ब्रह्म को प्राप्त करता है।'
+
+और पुनः—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5513,6 +6507,28 @@ Porque **se ha dicho**:-
 त्तरणियाळन् तनदन्बर्क्कन्बामुमे ॥ तिरुवाय् (9-10-5)  
 भगवंतनु, तन्न पादगळन्नु आश्रयिसिदवरिगॆल्ला रक्षकनागुत्तानॆ. ई जीवनु अपेक्षिसिद कालदल्लि मरणवु एर्पट्टरॆ, तदनंतर श्री वैकुंठवन्नु दयपालिसुव परमोपकारनु. कोटॆगळिंद सुत्तल्पट्ट तिरुक्कण्णपुरदल्लि बिजय माडिसिरुव स्वामियु तन्न भक्तरिगॆ प्रीति विषयनागुत्तानॆ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Another scriptural or remembered expression says **प्रियेषु स्वेषु सुकृतम् अप्रियेषु च दुष्कृतम्। विसृज्य ध्यानयोगेन ब्रह्मैति सनातनम्॥**—“Leaving his merit among the dear and his demerit among the unfriendly, he reaches the eternal Brahman by meditation.” The source applies this saying to the surrenderer by its underlying doctrine of the assignment of karma. The Lord resolves that what would otherwise cling as both good and evil should never subject this dear devotee to renewed restraint or fear. The question then arises: if those karmas were already destroyed or prevented from adhering at surrender, how can they be described as going to friends and enemies only at death? The reconciliation is taken up on the next page.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+एक अन्य स्मृतिवचन है—**प्रियेषु स्वेषु सुकृतम् अप्रियेषु च दुष्कृतम्। विसृज्य ध्यानयोगेन ब्रह्मैति सनातनम्॥**—“अपना सुकृत प्रियजनों में और दुष्कृत अप्रियजनों में छोड़कर साधक सनातन ब्रह्म को प्राप्त होता है।” ग्रन्थकार इसका भाव प्रपन्न के कर्मफल-विभाजन पर लागू करते हैं। भगवान् का संकल्प है कि मेरे इस प्रिय आश्रित के पुण्य-पाप न तो पुनः बन्धन बनें और न भय का कारण। तब प्रश्न उठता है: यदि शरणागति के क्षण ही कर्म नष्ट अथवा अलिप्त हो गये, तो देहान्त पर उनके मित्रों-शत्रुओं में जाने की बात क्यों? इसका समाधान अगले पृष्ठ पर है।
+
+<!-- स्रोत PDF पृ. 101; मुद्रित पृ. 1709 [अङ्क अस्पष्ट]। -->
+श्रुतिवचन है—**द्विषन्तः पापकृत्यां सुहृदः साधुकृत्याम्**—विरोधी दुष्कृत और सुहृद् सुकृत ग्रहण करते हैं। शरणागति के समय ही भगवान् ने निश्चय किया था कि पहले और पीछे के शुभाशुभ कर्म प्रपन्न को बाँधेंगे नहीं; उसी समय यह भी निर्धारित हुआ कि उनका वितरण किस रीति से होगा। इस प्रकार *संकल्प* पहले होता है और *उसकी फलरूप क्रिया* शरीरान्त में; कोई विरोध नहीं। जो उसके अनुकूल हैं और स्वयं ऐसी शरणागति की दशा में नहीं हैं, वे सुकृत के अधिकारी बनते हैं; प्रतिकूल जन दुष्कृत के। देशिक के *परमपद-सोपान* में, छठी सीढ़ी अर्थात् देहत्याग के वर्णन में, कहा गया है कि शरणागति के समय से ही विनाश अथवा अनुल्लेप के नियम में रखे गये ये शुभाशुभ कर्म उपयुक्त समय पर दूसरों को हस्तान्तरित होने के लिए तैयार हैं। अन्त में व्यक्ति का प्रपन्न के प्रति अनुकूल या प्रतिकूल व्यवहार देखकर वितरण होता है।
+
+आऴ्वार् का तमिऴ पद पापों के भागने को उस बन्दी के समान चित्रित करता है, जो अपने पकड़ने वालों से निकल भागे। पुराने पाप असंख्य और यम के समान पीड़ादायी हैं; किन्तु जिसने भगवान् का आश्रय लिया है, वे उसके पास टिकते नहीं। उस पद और उसकी व्याख्या का आरम्भ आगे दिया जाता है।
+
+<!-- स्रोत PDF पृ. 102; मुद्रित पृ. 1710 [अङ्क अस्पष्ट]। -->
+*पेरिय तिरुमोऴि* (मुद्रित टिप्पणी 5.4.3) का पद खण्डों में आया है। पहले भाग का सम्भावित तमिऴ पाठ—
+
+> என்னை நான்வே குலதெய்வமே என்னுடை நாயகனே  
+> நின்னுளேன் ஆய் பெற்ற நன்மை இவ்வுலகினில் யார் பெறுவார் ...
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5567,6 +6583,11 @@ y de nuevo
 
 Los autores de los Smṛtis han expresado la verdad contenida en los Upaniṣads
 de la manera indicada anteriormente.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'जो पाप इस जगत् में कुख्यात हैं और जो, यम के समान पीड़क होकर, मनुष्य को संसार में डुबा देते हैं, वे मुक्ति प्राप्त करने वाले मनुष्य को बिना तनिक भी शब्द किए छोड़ गए और वनस्पतियों में, अर्थात् उसके शत्रुओं में, प्रविष्ट हो गए।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5665,6 +6686,12 @@ de la manera indicada anteriormente.
 [[P1710]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+[यह पुनर्निर्माण अत्यधिक अनिश्चित है; मूल तमिऴ संस्करण से मिलान आवश्यक है।] जीव भगवान् से कहता है: “माता के समान आपने मुझे सच्चा ज्ञान देकर मानो नया जीवन दिया। नियामक स्वामी के समान मेरी स्वतन्त्रता की मिथ्या कल्पना हटायी। आप हमारे समस्त कुल के देवता, मेरे नियन्ता और परम प्रयोजन हैं। आपका होकर मुझे जो सौभाग्य मिला है, संसार में उसका अधिकारी और कौन होगा?” उत्तरार्ध में पाप मानो दम साधकर प्रपन्न को छोड़ कहीं और भागते हैं। टीकाकार तमिऴ दिव्यप्रबन्ध के रचयिताओं को *स्मर्ता*—श्रुत्यार्थ का स्मरण और विवेचन करने वाले—कहते हैं; क्योंकि उनके तमिऴ पद उपनिषद् में निहित सिद्धान्त को विस्तार से समझाते हैं। यहाँ मूल श्रुतिप्रमाण शाट्यायनीय शाखा का सुहृदों तथा विरोधियों में सुकृत-दुष्कृत जाने वाला वचन है। *अनुकूल* और *प्रतिकूल* का भेद उस व्यवहार से होता है जिसके द्वारा किसी ने प्रपन्न की सहायता या विरोध किया। पृष्ठान्त पर कथन अगले पृष्ठ में चलता है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5778,6 +6805,35 @@ Como consecuencia del bien y el mal que le **causó**.
 एऱिडल्—अडैदलुमाम्—एऱविडुगिऱदुमाम् इङ्गे एऱिट्टु ऎऩ्ऩामल् एऱिडुगिऱदु इत्यादि सॊऱ् प्रयोगत्ताले ताऩे यडैगिऱदु ऎऩ्ऱ पॊरुळै, "कैविट्टोडित् तूऱुगळ् पाय्न्दऩवे" ऎऩ्बदऱ्किणङ्ग सारविवरिणियिऩ्बडि कॊळ्ळलाम्.  
 सारप्रकाशिगैयिल् मरत्तोडु मरम् सेर्क्कुम् पोदु ओरङ्गळिल् सॆदुक्किच् चेर्त्ताल् ऒऩ्ऱोडॊऩ्ऱु पडिन्दु सेर्वदु पोल् सेरुगिऩ्ऱऩवॆऩ्ऱु उरैक्कप्पट्टदु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 101; printed p. 1709 [numeral damaged]. -->
+The relevant Upaniṣadic words are **द्विषन्तः पापकृत्यां सुहृदः साधुकृत्याम्**, “those hostile [receive] evil acts, friends the good acts.” When the Lord resolved at surrender that earlier and later good and bad deeds should not bind the prapanna, He also determined the manner in which they would finally be assigned. There is no contradiction between a resolve made at surrender and its eventual implementation at the body's end. The merit reaches those dear to the soul who have not themselves taken the prapanna's position, while the ill effects are allotted to those unfriendly. Deśika's *Paramapada-sopāna*, in the sixth step on departure, is quoted as explaining that the Lord has kept these good and evil deeds, subject from the time of surrender to the scriptural rule of destruction and non-adhesion, ready to be shifted. At the proper time they are assigned in accordance with the attitude of favour or opposition that others have shown to the devotee.
+
+The Tamil quotation from the Āḻvār illustrates the release of sins like a prisoner escaping his captors, the numerous old misdeeds racing away and attaching elsewhere. The sins are described as vast, oppressive as Yama, and numerous beyond counting; the important point is that they do not stay with the person whose shelter is the Lord. The opening half of the stanza and its commentary follow.
+
+<!-- Source PDF p. 102; printed p. 1710 [numeral damaged]. -->
+The Tamil stanza from *Periya Tirumoḻi* (5.4.3 in the note) is given in parts; the first half begins approximately:
+
+> என்னை நான்வே குலதெய்வமே என்னுடை நாயகனே
+> நின்னுளேன் ஆய் பெற்ற நன்மை இவ்வுலகினில் யார் பெறுவார் ...
+
+[The Tamil reconstruction is highly uncertain; preserve the Kannada manuscript spelling when collating.] The soul addresses the Lord: “You have, like a mother, given me a new life through knowledge; like a ruler, removed my claim to self-independence. You are the divine Lord of our whole family, my director and my final end. Now that I have the good fortune of belonging to You, who in this world is fortunate like me?” The latter half pictures sins fleeing “without so much as breathing” and running towards something other than the liberated soul. The commentator expressly calls the composers of these Tamil verses *smārtṛs*, those who remember and explain scriptural meaning, because their Tamil Prabandhas expand upon the Upaniṣadic teaching. Its scriptural original is the *Śāṭyāyanīya* saying about assigning merit to well-wishers and evil to the hostile. *Anukūla* and *pratikūla* persons are distinguished by how they have helped or opposed the prapanna. The source's last line carries the discussion into the next page.
+
+<!-- Source PDF p. 103; printed p. 1711. -->
+The text makes explicit that the Lord confers the resulting portions of the prapanna's karma on others according to their favourable or adverse conduct towards him. This is the **fifth benefit** in the list. The original divine determination was made already at surrender, when the Lord resolved upon the non-adhesion and destruction of earlier and later karmas; but the *distribution* of the consequences takes place when the body ends. An analogy is drawn from Rāma's earlier resolution to make Vibhīṣaṇa king: the rule over Laṅkā was promised before the ocean was crossed but actually received after Rāvaṇa's death. Similarly God's resolve is made at one point and its manifestation comes later.
+
+Why wait until the body falls to assign the karma? Someone friendly at the moment of surrender might later become hostile, and an enemy might later turn into a friend. Others could change in either direction. It is therefore fitting that the allocation be made with regard to the conduct standing at the end. The text cites an Upaniṣadic sentence, a supporting Smṛti, and an Āḻvār's Tamil utterance. The gold- and iron-chain comparison establishes why even meritorious karmas are called fetters: merit yields pleasure mixed to some extent with sorrow and therefore a golden chain; sin yields sorrow and therefore an iron one. Both bind a person to continuing mundane existence, though in different ways.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 103; मुद्रित पृ. 1711। -->
+भगवान् प्रपन्न के प्रति अन्य लोगों के अनुकूल अथवा प्रतिकूल आचरण के अनुसार उसका कर्मफल उनके भाग में देते हैं। उपकारों की गिनती में यह **पाँचवाँ उपकार** है। पूर्व और उत्तर कर्मों के अनुल्लेप तथा विनाश का मूल संकल्प शरणागति के समय हो चुका; फल का वास्तविक स्थानान्तरण शरीरान्त में होता है। दृष्टान्त: राम ने समुद्र पार करने से पहले ही विभीषण को लङ्का का राजा बनाने का संकल्प और वचन दिया था; किन्तु रावणवध के पश्चात् ही विभीषण को वास्तविक राज्य मिला। उसी तरह भगवान् का दृढ़ निश्चय एक समय पर होता है और उसका प्रत्यक्ष फल बाद में प्रकट होता है।
+
+देहान्त तक कर्मफल-विभाजन क्यों प्रतीक्षा करता है? शरणागति के क्षण का मित्र आगे शत्रु हो सकता है, और शत्रु मित्र। अतः अन्तिम समय के अनुकूल-प्रतिकूल व्यवहार को देखकर विभाजन करना उचित है। इस विषय में उपनिषद्वचन, स्मृतिप्रमाण और आऴ्वार्-वचन साथ रखे गये हैं। सोने और लोहे की बेड़ियों का दृष्टान्त यह भी समझाता है कि पुण्य को बन्धन क्यों कहते हैं—उससे सुख अवश्य मिलता है, परन्तु उसमें दुःखमिश्रण और पुनर्जन्म का बन्धन है; पाप से दुःख मिलता है। फल अलग-अलग हैं, किन्तु दोनों संसार में रोके रखते हैं।
+</details>
 </details>
 
 ### मृत्यु-कालेऽनियमः
@@ -5850,6 +6906,13 @@ en el contexto de la partida del cuerpo
 Ese día de día, la mitad brillante del mes (Sukla pakṣa) y el uttarāyaṇa **son** tiempos favorables para aquellos que mueren
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+स्मृतियों के रचयिताओं ने उपनिषदों में निहित सत्य को उपर्युक्त रीति से व्यक्त किया है।
+
+भगवान् उसके पुण्यकर्मों तथा उसके पापों को अन्यों में, अर्थात् क्रमशः उन जनों में जो उसके हितैषी थे और जिन्होंने उसका अनिष्ट किया, विभाजित एवं वितरित करा देते हैं—उनके द्वारा उसके प्रति किए गए भले तथा बुरे के परिणामस्वरूप।
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘‘दिवा च शुक्लपक्षश्च उत्तरायणमेव च । मुमूर्षतां प्रशस्तानि’’(भारतम् आनुशाासनिक-पर्व २४२-३१) ऎऩ्ऱु स्मृतियिलुम् ज्योतिश्शास्त्रत्तिल् निर्याणप्रकरणत्तिलुम् 
@@ -5898,6 +6961,22 @@ Ese día de día, la mitad brillante del mes (Sukla pakṣa) y el uttarāyaṇa 
 आनुशासनिगम्.  
 241, 31 मुमूर्षतां-मरणमडैगिऩ्ऱवर्गळुक्कु दिवा—पगलुम्, शुक्लबक्षमुम्, उत्तरायणमुम् प्रसस्तङ्गळ्, नऱ्गतिक्कुक् कारणमागिऩ्ऱऩ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 104; printed p. 1712. -->
+**No requirement of a particular place or time for the prapanna's death**
+Another favour of the Lord is freedom from conditions concerning the place and time of departure. A Smṛti verse quoted from the *Mahābhārata*, Anuśāsana 220.51 as noted, says **दिवा च शुक्लपक्षश्च उत्तरायणमेव च। मुमूर्षतां प्रशस्तानि ...**—daylight, the bright half of the month and the sun's northern passage are auspicious times for the dying; night, the dark half and the southern passage are described in a contrasting way. Daytime for humans, the bright fortnight for the ancestors and northern passage for the gods are called auspicious in that conventional scheme. The astrological literature likewise discusses departure at such times.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 104; मुद्रित पृ. 1712। -->
+**प्रपन्न की मृत्यु के लिए किसी विशेष देश या काल का नियम नहीं**
+
+भगवान् का एक और उपकार यह है कि प्रपन्न के शरीरत्याग के लिए किसी नियत देश अथवा काल की अनिवार्यता नहीं रखी जाती। महाभारत के अनुशासनपर्व के रूप में उद्धृत स्मृतिवचन कहता है—**दिवा च शुक्लपक्षश्च उत्तरायणमेव च। मुमूर्षतां प्रशस्तानि ...**—मृत्यु की ओर जाने वालों के लिए दिन, शुक्लपक्ष और उत्तरायण प्रशस्त हैं; विपरीत रूप में रात्रि, कृष्णपक्ष तथा दक्षिणायन की भी चर्चा आती है। उस सामान्य काल-विभाग में मनुष्यों के लिए दिन, पितरों के लिए शुक्लपक्ष तथा देवों के लिए उत्तरायण प्रशस्त कहे जाते हैं। ज्योतिषशास्त्र में भी ऐसी काल-व्यवस्था का वर्णन है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6043,6 +7122,26 @@ Porque **se ha dicho** sobre él -
 
 [^mk_503_3]: ब्रह्मसूत्र (4-2-19) पूर्व सूत्रदल्लि हेळिद कारणदिंदले दक्षिणायनदल्लि मृति हॊंदिदवनिगू मोक्ष उंटु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+But those time specifications govern persons desiring other fruits or those whose means of liberation remains incomplete. They are **not** restrictions that may hinder a prapanna who has successfully entrusted the burden of his liberation to the Lord. The Brahmasūtra **निशि नेति चेन्न सम्बन्धस्य यावद्देहभावित्वाद् दर्शयति च** (4.2.18 in the source's numbering) is cited against a restriction to daylight. The remainder of its explanation continues on the following page.
+
+<!-- Source PDF p. 105; printed p. 1713. -->
+The text resumes the declaration that death at night cannot prevent liberation: **निशि नेति चेन्न सम्बन्धस्य यावद्देहभावित्वाद् दर्शयति च** and **अतश्चायनेऽपि दक्षिणे**. Thus a devotee may depart during what are called the days of humans, ancestors, and gods—daytime, bright fortnight, and northern passage—or during their nights—ordinary night, dark fortnight, and southern passage. The sequence of departure described below applies equally. The *Mahābhārata*'s statement commencing **दिवा च शुक्लपक्षश्च** was raised as an objection: since it distinguishes favourable from unfavourable hours of dying, does this restriction apply to the prapanna? The *Śrībhāṣya* rules that it concerns others, not the person who has completed surrender. Such passages in the *Bhārata* and the science of time relate to those desiring a different reward, or whose means to liberation has not been perfected. A favourable time facilitates their desired superior worldly result, and an unfavourable one a lesser result; neither is a new qualification for liberation conferred by the Lord's promise. As to the seeker of release through *bhakti* and the prapanna, the two Brahmasūtras reject both restrictions. The objection **निशि नेति चेत्**—“If one says, not by night”—fails, for the connection with the binding karma lasts only so long as the present body does. [Printed citation: *Brahmasūtra* 4.2.19, numbering uncertain between editions.]
+
+<!-- Source PDF p. 106; printed p. 1714 [printed numeral damaged]. -->
+The unbegun karmic connection is removed through the saving knowledge and surrender already described; the begun portion, which supports the existing body, terminates when the body ends. Because the entire binding relation to merit and sin is thus exhausted at death, it is untenable to forbid the prapanna's death at night. **दर्शयति च** means “and Scripture demonstrates it.” The cited Upaniṣadic teaching **तस्य तावदेव चिरं यावन्न विमोक्ष्येऽथ सम्पत्स्ये** says that the delay persists only while the body has not been relinquished; afterwards there is the attainment of Brahman. The next sūtra, **अतश्चायनेऽपि दक्षिणे**, settles the same question concerning the southern course of the sun: even when death occurs then, Brahman is attained. A Taittirīya passage about those departing in the southern course reaching a lunar state is objected to, since the lunar sphere is elsewhere said to involve return. The reply is that the brahmavid who has surrendered may pass by the lunar station as a stage or resting-place in his onward progress; this does not entail return from the supreme Brahman. The restriction in the *Chāndogya*, similarly, is about one who has not surrendered. **अतश्च**—because the preceding proof established that darkness does not obstruct the final result—the southern passage, too, is no obstacle. The discussion then raises Bhagavadgītā 8: Kṛṣṇa says that He will explain the times or courses by which yogins depart and either return or do not return, **यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः ...**; and begins the path of light **अग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम्**.
+
+<!-- Source PDF p. 107; printed p. 1715. -->
+The Gītā continues **तत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः** and contrasts **धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम्। तत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते॥**, then calls these the bright and dark paths, **शुक्लकृष्णे गती ह्येते**. Some understand these verses as prescribing the *calendar instant* of death: daylight, bright fortnight and northern passage alone yield nonreturn, while night, dark fortnight and southern passage necessarily entail return. This would contradict the just-cited Brahmasūtras. Both are attributed to Vyāsa, celebrated as “Vyāsa who has Viṣṇu's form”; a single authoritative teacher cannot have meant such irreconcilable propositions. Śrī Rāmānuja therefore explains, in accordance with the sūtras, that *kāla* here signifies the **deities presiding over times**, and by metonymy their respective paths along which the departed soul is conducted. *Yogins* encompasses the different classes of meditators, not exclusively a single class. “I shall tell you the time” accordingly means “I shall describe the way of passage by which some attain nonreturn and others return.” The *arcirādi* or path of flame is first explained: **अग्निः** indicates the flame's divine presiding power, then light, day, bright fortnight and northern passage; through these presiding deities the Brahman-knowers are escorted to the supreme Brahman. It is called *devayāna*, the divine way. This is a description of the route, not a command to arrange the hour of one's last breath.
+
+<!-- Source PDF p. 108; printed p. 1716. -->
+The following Gītā verse describes the other route. Through the presiding deities of smoke, night, the dark half of the month and the southern course, the aspirant seeking a different fruit reaches lunar light and then returns: this is *dhūmādi*, the ancestral way, or *pitṛyāna*. Thus “bright and dark are these two paths” describes two *routes* after leaving the body. If the word *kāla* were taken to mean just a time of day, the verses' equating them with *gati* (“path”) would become incoherent; their locative expressions about going by a place or course would also be inappropriate. One may ask why Bhīṣma and others waited for the northern passage. By the force of their yoga, they could relinquish their bodies when they chose; waiting displayed respect for the conventional auspiciousness of the northern course and promoted right conduct. Their example does not make that date necessary for a prapanna's salvation. No binding rule as to time, place, or manner of death has therefore been established for the surrenderer. Hence the Tamil “whether in the days or the nights” admits all of these cases. At the time fixed by His own intention—**तत्काले**—the Lord sees to it that the soul's **अप्रच्युतपूर्वसंस्कारमनोरथ**, its previous dispositions towards service and its longing for liberation, have not fallen away. It retains its love of service and desire for the supreme abode. Having described six preliminary favours preparing the soul for departure, the author turns to the actual sequence of dying and the Lord's further mercies. [Reference: Rāmānuja's *Śaraṇāgatigadya*.]
+
+<!-- Source PDF p. 109; printed p. 1717 [numeral damaged]. -->
+**The process of departure and the Lord's assistance**
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6134,6 +7233,25 @@ Ya **sea** en el día de los Pitṛs (Śukla Pakṣa) o en la noche de los Pit�
 Ya **sea** en el día de los dioses (Uttarāyana) o en la noche de los dioses (Dakṣinayana) -
 en el momento **designado** por el Señor,  
 Él le **hace recordar** todos sus **pensamientos** y **deseos** anteriores (para mokṣa)
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+प्रपन्न किसी भी समय मर सकता है—दिन में अथवा रात्रि में, शुक्ल पक्ष में अथवा कृष्ण पक्ष में, इत्यादि
+
+स्मृति में, तथा ज्योतिष-शास्त्र में, शरीर से प्रस्थान के प्रसंग में कहा गया है कि दिन का समय, शुक्ल पक्ष तथा उत्तरायण—मरने वालों के लिए अनुकूल समय हैं—
+
+(यह) उनके विषय में (है) जो मोक्ष से भिन्न अन्य लाभों के अभिलाषी हैं और जिन्होंने मोक्ष-प्राप्ति के साधन को पूर्णतः सम्पन्न नहीं किया है। किन्तु चूँकि प्रपन्न ने उचित उपाय का सफलतापूर्वक ग्रहण कर लिया है, अतएव मृत्यु के समय के विषय में उसके लिए ऐसा कोई नियम नहीं है।
+
+क्योंकि उसके विषय में कहा गया है—
+
+'यह कहना उचित नहीं कि जो मनुष्य रात्रि में मरता है वह मोक्ष प्राप्त नहीं करेगा, क्योंकि कर्म के साथ संसर्ग केवल तब तक रहता है जब तक शरीर रहता है,'
+
+और पुनः—
+
+'इसी कारण से, यह मत भी उचित नहीं कि जो मनुष्य दक्षिणायन में मरता है वह मोक्ष प्राप्त नहीं करेगा।'
+
+चाहे मनुष्य के दिन में हो अथवा मनुष्य की रात्रि में, चाहे पितरों के दिन (शुक्ल पक्ष) में हो अथवा पितरों की रात्रि (कृष्ण पक्ष) में, चाहे देवों के दिन (उत्तरायण) में हो अथवा देवों की रात्रि (दक्षिणायन) में—भगवान् द्वारा नियत समय पर, वे उसे उसके समस्त पूर्व विचारों तथा मोक्ष की अभिलाषाओं का स्मरण करा देते हैं,
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6254,6 +7372,27 @@ en el momento **designado** por el Señor,
 कत्यत्तिलुम् मदीययैव दययाऽतिप्रबुद्धः, अप्रच्युतपूर्वसंस्कारमनोरथः ऎऩ्ऩप्पट्टदु.  
 इऩि इवऩुक्कु निर्याणत्तै विवरिक्कप् पोगिऱवराय् संसारत्तिल् वैत्त सर्वेच्वरऩे प्रीतियोडु अऴैत्तुच् चॆल्वदऱ्कुत् तक्क त्रुष्टान्दत्तै मुऩ्ऩे कूऱुगिऱार् सिऱै इत्यादियाल्, विलङ्गै वॆट्टि ऎऩ्बदु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+किन्तु ये देश-काल विषयक नियम अन्य फलों के अभिलाषियों अथवा जिनकी मोक्षसाधना अभी अधूरी है, उनके विषय में हैं। जिसने अपनी मुक्ति का भार भगवान् को सौंप दिया है, उस प्रपन्न के मोक्ष में ये बाधक नहीं होते। इसीलिए ब्रह्मसूत्र **निशि नेति चेन्न सम्बन्धस्य यावद्देहभावित्वाद् दर्शयति च** (मूल की गणना के अनुसार 4.2.18) का उल्लेख कर रात्रि में मृत्यु होने पर मोक्ष न मिलने की आपत्ति हटायी जाती है। सूत्रार्थ का विस्तार अगले पृष्ठ पर चलता है।
+
+<!-- स्रोत PDF पृ. 105; मुद्रित पृ. 1713। -->
+रात्रि में मृत्यु मोक्ष की बाधा नहीं है—इस सिद्धान्त का आधार **निशि नेति चेन्न सम्बन्धस्य यावद्देहभावित्वाद् दर्शयति च** और **अतश्चायनेऽपि दक्षिणे** सूत्र हैं। अतः मनुष्यों, पितरों और देवताओं के “दिन”—दिन, शुक्लपक्ष और उत्तरायण—में अथवा उनके “रात्रिकाल”—रात्रि, कृष्णपक्ष और दक्षिणायन—में, किसी में भी प्रपन्न का देहान्त हो सकता है। आगे बताया जाने वाला निर्गमनक्रम सब अवस्थाओं में सम्भव है। महाभारत का **दिवा च शुक्लपक्षश्च** से आरम्भ होने वाला वचन प्रशस्त और अप्रशस्त मृत्यु-काल बताता है। शङ्का यह है कि क्या वह प्रपन्न पर भी लागू होता है? श्रीभाष्य का निर्णय है कि वह दूसरे साधकों के सम्बन्ध में है, सफलतापूर्वक शरणागति करने वाले के सम्बन्ध में नहीं। महाभारत और ज्योतिष के ये कालविधान अन्य फल चाहने वाले अथवा जिनकी मोक्षोपाय-साधना अभी पूरी नहीं हुई, उन लोगों से सम्बन्धित हैं। प्रशस्त काल उनके उच्चतर सांसारिक फल में अनुकूल तथा अप्रशस्त काल निम्न फल में सहायक हो सकता है; किन्तु भगवत्प्रतिज्ञा से मिलने वाले मोक्ष की वह नयी शर्त नहीं है। भक्ति द्वारा मोक्ष चाहने वाले और प्रपन्न के सम्बन्ध में उक्त दोनों ब्रह्मसूत्र ऐसे काल-नियम का निषेध करते हैं। **निशि नेति चेत्**—“यदि कहो कि रात्रि में नहीं”—यह आपत्ति ठीक नहीं, क्योंकि बन्धक कर्म के साथ सम्बन्ध इस शरीर के रहने तक ही है। [सूत्र का मुद्रित क्रमाङ्क 4.2.19 दिया है; विभिन्न संस्करणों में गणना का भेद सम्भव है।]
+
+<!-- स्रोत PDF पृ. 106; मुद्रित पृ. 1714 [अङ्क अस्पष्ट]। -->
+अनारब्ध कर्मों का सम्बन्ध पहले कही गयी भगवत्प्राप्ति-विषयक विद्या और शरणागति से समाप्त होता है। जो कर्म वर्तमान शरीर का पोषण कर रहा है, वह देहावसान पर समाप्त हो जाता है। इसलिए शरीरपात के साथ पुण्य-पाप का समस्त बन्धक सम्बन्ध मिट जाने पर यह कहना अनुचित है कि प्रपन्न रात्रि में न मरे। **दर्शयति च** का अभिप्राय है—“और श्रुति भी यही बताती है।” उद्धृत उपनिषद्वचन **तस्य तावदेव चिरं यावन्न विमोक्ष्येऽथ सम्पत्स्ये** का अर्थ है: शरीर छूटने तक ही विलम्ब है; उसके बाद ब्रह्मप्राप्ति होती है। अगला सूत्र **अतश्चायनेऽपि दक्षिणे** सूर्य के दक्षिणायन में मरने के विषय में इसी प्रकार निर्णय करता है: उस समय भी ब्रह्मप्राप्ति सम्भव है। तैत्तिरीयवचन में दक्षिणायन-मृत व्यक्ति का चन्द्रलोक से सम्बन्ध कहा गया है; और चन्द्रलोक से पुनरावृत्ति का विधान भी मिलता है—यह आपत्ति है। उत्तर: ब्रह्मविद् प्रपन्न चन्द्रमण्डल को यात्रा के एक विश्रामस्थान की भाँति पार करके आगे परमब्रह्म को प्राप्त कर सकता है; इसका अर्थ परमपद से लौटना नहीं है। छान्दोग्य में दक्षिणायन सम्बन्धी निषेध भी अप्रपन्न के विषय में समझना चाहिए। **अतश्च**—चूँकि पूर्वसूत्र ने रात्रि में ब्रह्मप्राप्ति सिद्ध की है, इसलिए दक्षिणायन भी बाधक नहीं है। इसके बाद गीता के आठवें अध्याय से प्रश्न उठता है। श्रीकृष्ण कहते हैं—**यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः ...**—मैं वे काल बताऊँगा जिनमें योगियों की अनावृत्ति अथवा आवृत्ति होती है। आगे **अग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम्** कहकर उज्ज्वल मार्ग आरम्भ किया जाता है।
+
+<!-- स्रोत PDF पृ. 107; मुद्रित पृ. 1715। -->
+गीता में आगे **तत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः** तथा इसके विपरीत **धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम्। तत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते॥** और **शुक्लकृष्णे गती ह्येते** कहा गया है। कुछ लोग इसका अर्थ लेते हैं कि मृत्यु का *समय* ही निर्णायक है—दिन, शुक्लपक्ष और उत्तरायण में मरना अनावृत्ति तथा रात्रि, कृष्णपक्ष और दक्षिणायन में मरना पुनरावृत्ति देगा। ऐसा अर्थ अभी उल्लिखित ब्रह्मसूत्रों से विरोध करेगा। गीता और ब्रह्मसूत्र दोनों व्यासमहर्षि से सम्बद्ध हैं, जिनके सम्बन्ध में **व्यासाय विष्णुरूपाय** कहा जाता है। ऐसे ब्रह्मविद् परस्पर विरुद्ध सिद्धान्त नहीं कह सकते। इसलिए श्रीभाष्यकार ने सूत्रों के अनुकूल अर्थ दिया है। यहाँ *काल* शब्द **कालाभिमानी देवताओं** का बोधक है; उन्हीं देवताओं के मार्ग से मृत जीव को ले जाया जाता है, अतः शब्द से उनके मार्ग का भी बोध होता है। *योगिनः* का तात्पर्य विभिन्न प्रकार के उपासक हैं। “मैं काल बताऊँगा” का आशय है कि किन मार्गों से जाने वाले अनावृत्ति और किनसे जाने वाले आवृत्ति पाते हैं, यह बताऊँगा। पहले *अर्चिरादि* अर्थात् प्रकाशमार्ग का वर्णन है: **अग्निः** से अर्चि के देवता, फिर ज्योति, दिन, शुक्लपक्ष और उत्तरायण के अधिदेवता समझे जाते हैं। इन मार्गदर्शक देवताओं के द्वारा ब्रह्मविद् परमब्रह्म को प्राप्त होते हैं। यह *देवयान* कहलाता है। यह देहत्याग की घड़ी निश्चित करने का नियम नहीं, अपितु गमनमार्ग का निरूपण है।
+
+<!-- स्रोत PDF पृ. 108; मुद्रित पृ. 1716। -->
+अगला गीतावचन दूसरे मार्ग का वर्णन करता है। धूम, रात्रि, कृष्णपक्ष और दक्षिणायन के अभिमानी देवताओं के द्वारा किसी अन्य फल के उपासक चान्द्रमस ज्योति को प्राप्त करके फिर लौटते हैं। यह *धूमादि* अथवा *पितृयान* है। इस प्रकार “शुक्ल और कृष्ण ये दोनों गतियाँ हैं” कहने का अभिप्राय देहान्त के पश्चात् दो **मार्गों** से है। यदि *काल* को केवल घड़ी या मौसम मानें, तो उसे *गति* कहने और मार्गसूचक विभक्तियों का प्रयोग करने में असङ्गति होगी। अब प्रश्न है: भीष्म आदि ने उत्तरायण की प्रतीक्षा क्यों की? योगसामर्थ्य से वे इच्छानुसार शरीर छोड़ सकते थे; परन्तु लोक में धर्म की प्रतिष्ठा और उत्तरायण की सामान्य प्रशस्ति दिखाने के लिए प्रतीक्षा की। इससे प्रपन्न की मुक्ति के लिए उत्तरायण अनिवार्य नहीं हो जाता। इसी प्रकार देश और मृत्यु की बाह्य रीति का कोई अपरिहार्य नियम नहीं। तमिऴ मूल का “दिनों में हो या रात्रियों में” सभी अवस्थाओं को ग्रहण करता है। भगवान् के अपने **तत्काल**—निर्धारित समय—में प्रपन्न के **अप्रच्युत-पूर्वसंस्कार-मनोरथ** को अचल रखते हैं। पूर्व से विद्यमान भगवद्कैङ्कर्य की रुचि और मोक्षप्राप्ति की अभिलाषा भूलने नहीं देते। इस प्रकार निर्गमन से पहले के छह उपकार बताकर ग्रन्थकार वास्तविक निर्गमन तथा भगवान् के आगामी अनुग्रहों का वर्णन आरम्भ करते हैं। [श्रीरामानुज के *शरणागतिगद्य* का निर्देश।]
+
+<!-- स्रोत PDF पृ. 109; मुद्रित पृ. 1717 [अङ्क अस्पष्ट]। -->
+**निर्गमनक्रम और भगवान् के अनुग्रह**
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -6298,6 +7437,11 @@ and who cuts off the fetters of the prince lying in the prison-house,
 y como un rey que **es** amable  
 y quien **corta** los grilletes del príncipe  
 **acostado** en la prisión,
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+और उस कृपालु राजा के समान जो कारागार में पड़े राजकुमार की बेड़ियाँ काट देता है,
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6345,6 +7489,17 @@ y quien **corta** los grilletes del príncipe
 आनंतर **तिरैकिडंद** इत्यादि–कारागृहदल्लिरुव राजकुमारनन्नु, महाराजनु प्रसन्ननाद तरुवाय, **विलंगैवॆट्टि**–अवन कै कालु बेडिगळन्नु कत्तरिसि.  
 कारागृहदिंद बिडिसिकॊंडु हॊरटु बरुवंतॆ–अंदरॆ बेडिगळन्नु कत्तरिसि बिडिसलु तन्न प्रसन्नतॆ विनह बेरॆ प्रशस्त काल नियमविल्ल अदरंतॆ, भगवंतनु प्रशस्तकाल, आ प्रशस्तकालवॆंब नियमगळिल्लदॆ, शरीर विश्लेषक्कॆ तत्कालदल्लि ऒंदु निमित्तवन्नु उंटुमाडुत्तानॆ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The seventh favour is introduced with a figure: **a king's son confined in a prison**. When the king graciously determines to release him, the fetters are cut and he is brought out from the cell, without insisting that the bonds be severed at some particularly auspicious place, hour, or by a particularly auspicious method. Likewise the Supreme Lord may produce **any bodily circumstance that serves as the occasion for the separation from the gross body**, according to the prārabdha and His saving resolve. Someone may fear that a painful or “inauspicious” form of dying is proof of an evil future, as it might be for another spiritual aspirant. The text expressly denies that inference for the prapanna. When the promised liberation is secure, a bodily illness, external circumstance, unexpected death, or apparently favourable manner of passing is only the immediate occasion by which this body is left. It cannot alter the assured result. The Tamil phrases *ciṟai kiḍanta rājakumāran tiṟattil*, *nilaṅgaḷ veṭṭi*, *ciṟaikkūṭattil niṉṟum koṇḍu puṟappaḍumāpōlē* evoke the captive prince, the cutting of his bonds, and his departure from prison. *Praśasta-apraśasta-niyamam aṟa* denies a rule separating acceptable from unacceptable conditions. *Śarīra-vicchēda-nimittattai uṇḍākki* means that the Lord supplies whatever cause of bodily dissolution is at hand. The devotee's final result is the king's liberation of his child, not the outward appearance of the severing of chains.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+सातवें उपकार को एक दृष्टान्त से समझाते हैं। **राजकुमार कारागार में बन्द है।** राजा का अनुग्रह पाकर उसकी बेड़ियाँ काट दी जाती हैं और वह कोठरी से बाहर लाया जाता है। उस समय इस बात का नियम नहीं लगता कि बेड़ी केवल किसी शुभस्थान, शुभमुहूर्त या शुभरीति से ही कटनी चाहिए। इसी प्रकार प्रारब्ध और अपने रक्षणसंकल्प के अनुसार परमेश्वर **स्थूलशरीर से पृथक् होने के लिए उस समय उपस्थित किसी भी कारण** को उत्पन्न कर सकते हैं। शङ्का है कि कठिन अथवा ‘अशुभ’ मृत्यु किसी अशुभ भविष्य को सूचित करती होगी—दूसरे अधिकारियों के विषय में ऐसा विचार हो सकता है, किन्तु प्रपन्न पर नहीं। जहाँ परमपदप्राप्ति भगवान् की प्रतिज्ञा से निश्चित है, वहाँ रोग, अचानक घटना अथवा शान्त-मृत्यु जैसी बाहरी दशाएँ केवल वर्तमान शरीर छोड़ने का निमित्त हैं; परमफल में परिवर्तन नहीं कर सकतीं। तमिऴ मूल के *शिरै किडन्त राजकुमारन्*, *विलङ्गै वेट्टि*, *शिरैक्कूडत्तिल् निन्ऱुम् पुरप्पडुमापोले* पद क्रमशः बन्दी राजकुमार, बेड़ियों का काटा जाना और उसका बाहर आना कहते हैं। *प्रशस्त-अप्रशस्त नियमम् अर* शुभाशुभ दशाओं का नियमन न होने का निर्देश है। *शरीर-विच्छेद-निमित्तत्तै उण्डाक्कि* से भगवान् द्वारा उस समय उपलब्ध निमित्त बनाना समझना चाहिए। मुख्य बात राजपुत्र की मुक्ति है, न कि बेड़ी कटने की बाहरी रीति।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6379,6 +7534,15 @@ El Señor lo **lleva** junto con él.
 **Causa** alguna ocasión u otra  
 adecuada para la hora de la separación del alma del cuerpo  
 **sin tener en cuenta** el tiempo auspicioso o desfavorable.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+भगवान् उसे अपने साथ ले लेते हैं। वे आत्मा के शरीर से पृथक् होने के लिए, शुभ अथवा अशुभ समय का विचार किए बिना, समय के अनुकूल कोई न कोई अवसर उत्पन्न कर देते हैं।
+
+शरीर से आत्मा के निकलने की प्रक्रिया
+
+तब भगवान् वाणी जैसी दस बाह्य इन्द्रियों को मन में लीन कर देते हैं,
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6436,6 +7600,13 @@ adecuada para la hora de la separación del alma del cuerpo
 मनुष्यादि शरीरत्तिऱ्कु त्रिस्थूणत्वं उण्डागैयाल् इप् पद प्रयोगम्.  
 स्थूणा ऎऩ्बदऱ्कु तूण् ऎऩ्ऱु पॊरुळ्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 110; मुद्रित पृ. 1718। -->
+राजकुमार अपने अपराध से राजा की अप्रसन्नता पाकर बन्धन में पड़ा था। राजा की कृपा मिलने पर उसे मुक्त किया जाना है; ऐसे अवसर में किसी नगर, ऋतु या उपकरण की प्रशस्तता सोचने की आवश्यकता नहीं होती। उसी प्रकार राजाधिराज भगवान् के निग्रह के योग्य होकर जीव संसारबन्ध में पड़ा; अब उन्हीं की कृपा से बन्धन की बेड़ी कट रही है। जहाँ, जब और जिस प्रकार यह देहान्त हो, इससे वरदान के फल में कोई भेद नहीं पड़ता। ग्रन्थ इस प्रसङ्ग को वराहचरमश्लोक के **अहं स्मरामि मद्भक्तम्** से जोड़ता है: अन्तकाल में भगवान् स्वयं अपने भक्त का स्मरण करते हैं, जिससे उसकी पुरानी भगवत्सेवा-रुचि और मोक्षाभिलाषा च्युत नहीं होती। स्थूलशरीर का बन्धन हटाकर नया बन्धन रोकना उन्हीं का महोपकार है। अब **विद्वान् और अविद्वान् के लिए सामान्य उत्क्रान्तिक्रम** बताया जाता है—यह आठवाँ अनुग्रह है। वाणी से आरम्भ होने वाली दस बाह्य इन्द्रियाँ, अर्थात् पाँच कर्मेन्द्रियाँ और पाँच ज्ञानेन्द्रियाँ, सूक्ष्मावस्था में मन के साथ संयुक्त की जाती हैं। देहत्याग शरीर-अङ्गों का अव्यवस्थित विलय नहीं; भगवान् के संकल्प से उनकी क्रियाओं का क्रमिक समाहार होता है। इसका विस्तार अगले पृष्ठ में है।
+</details>
+
 </details>
 
 ### उत्क्रान्तिः साधारणी
@@ -6499,6 +7670,12 @@ Entonces el Señor **hace** que los diez sentidos externos se fusionen en la men
 इदुवरॆगॆ निर्याणक्कॆ पूर्वभाविगळाद उपोद्घात रूपगळाद विषयगळन्नु तिळिसि अधिकारार्थवाद निर्याण प्रकारवन्नु **वागादिहळान** ऎंदारंभिसि अनुग्रहिसुत्तारॆ.  
 अदागि त्वगिंद्रिय, चक्षुरिंद्रिय, श्रोत्रेंद्रिय, घ्राणेंद्रिय, जिह्वा, ऎंब ऐदु ज्ञानेंद्रियगळन्नू, पायु (मलविसर्गेंद्रिय) उपस्थ (जल विसर्गेंद्रिय), पाणि-कै, पाद-कालु, वाक् ऎंब ऐदु कर्मेंद्रियगळन्नू–ब्रह्म सूत्रदल्लि “वाङ्मनसीदर्शनाच्चब्दाच्च” (4. 2–1) “अतएवसर्वाण्यनु” (4–2–2) ऎंदु मॊदलु वागिंद्रियवु मनस्सिनॊडनॆ सेरिकॊळ्ळुत्तदॆ अनंतर बाकि ऒंबत्तु इंद्रियगळू मनस्सिनॊडनॆ सेरिकॊळ्ळुत्तवॆ ऎंबुदन्नु उद्देशिसि **वागादिहळान** ऎंदारंभिसि हेळिरुवंतॆ वाक् मॊदलाद हत्तु बाह्येंद्रियगळन्नु, मनस्सिनॊडनॆ सेरिसि, **इप्पडि** इत्यादि हीगॆ कर्मज्ञानेंद्रियगळॆल्लवुगळॊडनॆ कूडिद मनस्सन्नु प्राणवायुविनॊडनॆ सेरिसि, हीगॆ हन्नॊंदु इंद्रियगळॊडनॆ (बाह्येंद्रियगळु हत्तु मनस्सॆंब अंतरिंद्रियवु ऒंदु) कूडिद प्राणवायुवन्नु जीवनॊडनॆ सेरिसि, प्राण, मत्तु, हन्नॊंदु इंद्रियगळॊडनॆ कूडिद जीवनन्नु **त्रिस्थूणक्षोभदशैयिले**–इत्यादि गमनक्कॆ अवश्यकवाद शरीर जननमाडलु, त्रिस्थूण बॆन्निन मध्यदल्लिरुव स्थूलवाद मूरु नाडिगळु-अवुगळन्नु कडॆदु ऎत्तिद पंचभूत सूक्ष्मगळॊडनॆ सेरिसि, हीगॆ इंद्रिय प्राणगळॊडनॆ सेरिद पंचभूत सूक्ष्म रूपवाद शरीरदॊडनॆ कूडिद जीवनन्नु स्वाभाविकवाद सौहार्दयुक्तनाद हार्दनाद भगवंतनु तन्न मडियल्लिट्टुकॊंडु, त्रिस्थूण क्षोभदिंद उंटाद श्रमवन्नु परिहार माडुत्तानॆ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 110; printed p. 1718. -->
+The commentator develops the simile: the prince was confined because he had incurred the king's displeasure; the sovereign's mercy now leads to his release. No one would say that only a certain celebrated city, season, or tool can cut his irons. Similarly the individual soul became entangled in the bondage of saṃsāra, and by the grace of the Sovereign of sovereigns its bonds are removed. The particular locality, time and manner in which the body ceases have no influence over the gift. The source connects this with the Varāha-caramaśloka, **अहं स्मरामि मद्भक्तम्**: at the last moment it is the Lord who remembers His devotee, so that former love of divine service and longing for liberation do not slip away. It is His business to remove the gross covering and prevent fresh bondage. Having thus prefaced the subject, the commentary begins the **sequence of withdrawal common to those who know Brahman and those who do not** (*vidvad-avidvat-sādhāraṇa-utkrānti-krama*). The eighth divine assistance is described: the ten external instruments, beginning with speech—five instruments of action and five of perception—are gathered in their subtle forms into the mind. The soul's exit is not the arbitrary disappearance of bodily organs; there is an ordered contraction of their functions, carried out through the Lord's will. The next page traces that contraction.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6529,6 +7706,13 @@ que por lo tanto son once en número,
 **fusionarse** en el aliento vital (prāṇa)
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+और मन को, कर्मेन्द्रियों तथा ज्ञानेन्द्रियों-सहित, जो इस प्रकार ग्यारह की संख्या में हैं, प्राण (प्राणवायु) में लीन कर देते हैं,
+
+और प्राण को आत्मा में।
+</details>
+
 <details><summary>मूलम्</summary>
 
 इप्पडिक् कर्मज्ञानेन्द्रियङ्गळॆल्लावत्तोडुङ् गूडिऩ मनस्सै प्राणवायुवोडे सेर्त्तु, 
@@ -6549,6 +7733,16 @@ que por lo tanto son once en número,
 **इप्पडि** - ई रीतियल्लि, **कर्म-ज्ञानेन्द्रियङ्गळॆल्ला त्तोडुम्** - ऐदु कर्मेन्द्रियगळु, ऐदु ज्ञानेन्द्रियगळु इवुगळॊन्दिगॆ सेरिद मनस्सन्नु, **प्राण-वायुवोडॆ शेर्त्तु** - प्राण-वायुविनॊन्दिगॆ सेरिसि, 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 111; printed p. 1719. -->
+The Tamil sequence says: “Unite the ten external senses beginning with speech in the mind; unite that mind, together with the ten, in the vital breath; unite the vital breath with all eleven organs in the individual soul; draw that soul, associated with breath and senses, out of the gross frame at the place where the vertebral column turns; join it with the subtle portions of the five elements; then bring the soul, accompanied by senses, breath and elemental subtleties, to the Lord who is its intimate friend by nature, the Lord present in the heart.” The ten are the five *karmendriyas* and five *jñānendriyas*; mind is counted as the eleventh. The five *prāṇas* are present in a subtle condition. The **tri-sthūṇa** is explained as the chief bone or vertebral support of the back and the region where it bends; the word in the transmitted line is difficult, but it is an anatomical point in the progression. *Sthūla-deha* is the perceptible gross body; the subtle assemblage accompanying the departing self is not visible to the eye. The Lord “churns out” or draws the soul from this gross bodily association, gathering it with the elemental subtleties. The **hārda** is the inner Lord abiding in the lotus of the heart, naturally a true friend, not prompted by some external occasion: hence the cited description **सर्वस्य शरणं सुहृत्**. At His side the departing soul is given repose from the exertion of bodily departure. These phases are not presented as an autonomous achievement of the individual.
+
+<!-- Source PDF p. 112; printed p. 1720. -->
+The explanation follows the Brahmasūtras point by point. Speech and the other instruments are gathered into mind: this explains **वाङ्मनसि दर्शनाच्छब्दाच्च** (4.2.1) and the following **अत एव च सर्वाण्यनु** (4.2.2), affirming the analogous withdrawal of all organs. The mind, which now contains their subtle functions, is gathered into the breath, as indicated by **तन्मनः प्राण उत्तरात्** (4.2.3). Next the vital breath together with mind and senses enters into the soul; this is related to **सोऽध्यक्षे तदुपगमादिभ्यः** (4.2.4). The *saṃgrahaśloka* summarizes the successive steps with “mind into breath” and “breath into the *puruṣa*.” Subsequently the self, with all these faculties, is conjoined with the subtle five elemental principles. **भूतेषु तच्छ्रुतेः** (4.2.5) provides the textual basis for that stage. Next it comes to repose in the presiding supreme deity dwelling in the heart, not as the loss of the soul's individuality, but as a dependent soul sustained by the Lord. Thus the commentary uses each phrase of the Tamil original to explain the ordered *utkrānti*: external senses to mind, mind to breath, breath to soul, soul with elemental subtleties to the inner Lord. Each stage, including the temporary easing of the soul's travail, is an act of His assistance.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6636,6 +7830,13 @@ El Señor **produce** los elementos sutiles del cuerpo bruto (Sthūla deha)
 y se pone en **contacto** con los elementos sutiles (sūkṣma bhuta)
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+तब पीठ की 'वंश' नामक अस्थि के कम्पन के क्षण में, भगवान् स्थूल देह से सूक्ष्म भूतों का मन्थन करके निकाल लेते हैं और आत्मा का सूक्ष्म भूतों के साथ संसर्ग करा देते हैं,
+
+और तत्पश्चात् इन्द्रियों, प्राण तथा सूक्ष्म भूतों के साथ इस प्रकार मिली हुई आत्मा को, उस रूप में जो उन्होंने हृदय में धारण किया है, अपने पार्श्व में रखकर सान्त्वना देते हैं; क्योंकि वे स्वभावतः उसके मित्र एवं हितैषी हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्राणेन्द्रिय संयुक्तऩाऩजीवऩै त्रिस्थूणक्षोभदशैयिले स्थूलदेहत्तिऩिऩ्ऱुङ् गडैन्दॆडुत्त पञ्चभूतसूक्ष्मङ्गळोडे सेर्त्तु, 
@@ -6680,6 +7881,7 @@ y se pone en **contacto** con los elementos sutiles (sūkṣma bhuta)
 **प्राणेन्द्रिय-संयुक्तनान जीवनै** - हीगॆ प्राण, हन्नॊन्दु इन्द्रियगळू इवुगळिन्द सेरिद चीवात्मनन्नू, **त्रि-स्थूण-क्षोभ-दशैयिले** - त्रि-स्थूणवॆन्दरॆ बॆन्निनल्लिरुव वंशवॆन्दु हॆसरु मुख्यवाद मूराद ऎलुबु, अदक्कुण्टागुव क्लेशद दॆशॆयल्लि, **स्थूल-देहत्तिल् निन्रुम्** - ईग नावु हॊन्दिरुव स्थूल-देहदिन्द (कण्णिगॆ काणुव देहवु स्थूल-देहवॆन्दू कण्णिगॆ काणदिरुव देहवु सूक्ष्म-देहवॆन्दू ऎनिसुत्तवॆ;) **कडैन्दॆडुत्त** - मथन माडि तॆगॆद, **पञ्च-भूत-सूक्ष्मङ्गळोडु शेर्त्तु** - सूक्ष्म-दॆशॆयल्लिरुव पञ्च-भूतगळॊन्दिगॆ सेरिसि, 
 
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6753,6 +7955,15 @@ Porque, por naturaleza, él **es** su amigo y simpático.
 जीवऩ् पुऱप्पडुवदऱ्काग इवऱ्ऱै यॆल्लाम् ऒऩ्ऱु सेर्प्पदु अवच्यमाऩालुम् हृदयत्तिले परदेवदैयिऩ् अरुगिल् जीवऩ् सेर्वदु ऎदऱ्काग ऎऩ्बदऱ्कु उत्तरमाग इळैप्पाऱ्ऱि ऎऩ्ऱरुळिऩार्.  
 अदऩाल् इवऩुक्कु कळैप्पुत्तीर्वदाल्, प्रयाणत्तिऱ्कु अनुकूलमुण्डागिऱदु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 111; मुद्रित पृ. 1719। -->
+तमिऴ मूल का क्रम है: “वाणी आदि दस बाह्य इन्द्रियों को मन में मिलाकर; उन दस के सहित मन को प्राणवायु में मिलाकर; इन ग्यारह के सहित प्राण को जीव से संयुक्त करके; प्राण और इन्द्रियों से संयुक्त जीव को स्थूलशरीर में त्रिस्थूण के मोड़ के स्थान से निकालकर; उसे पाँच भूतों के सूक्ष्मांशों से संयुक्त करके; इन्द्रिय, प्राण और भूतसूक्ष्म के सहित जीव को उसके स्वाभाविक सुहृद्, हृदय में विराजमान हृदयस्थ भगवान् के निकट विश्राम कराकर।” दस इन्द्रियाँ पाँच कर्मेन्द्रिय तथा पाँच ज्ञानेन्द्रिय हैं; मन ग्यारहवाँ है। पाँच प्राण सूक्ष्मदशा में संयुक्त रहते हैं। **त्रिस्थूण** का अर्थ पीठ का मुख्य अस्थिस्तम्भ तथा उसके मुड़ने का स्थान बताया गया है; मूल अक्षर कुछ अस्पष्ट हैं। *स्थूलदेह* वह शरीर है जो आँखों से दिखायी देता है; जीव के साथ जाने वाला सूक्ष्मसमुदाय दृश्य नहीं है। भगवान् उस स्थूल देह से जीव को मानो मथकर अलग करते और भूतसूक्ष्मों के साथ संयुक्त कराते हैं। **हार्द** कमलवत् हृदय में स्थित अन्तर्यामी भगवान् हैं। **सर्वस्य शरणं सुहृत्** के अनुसार वे बिना किसी बाहरी प्रयोजन के स्वभावतः परममित्र हैं। उन्हीं के निकट निर्गमन की श्रान्ति मिटाने के लिए जीव को विश्राम मिलता है। इस क्रम में जीव की स्वतन्त्र सिद्धि नहीं, प्रत्येक अवस्था में परमेश्वर का उपकार प्रधान है।
+
+<!-- स्रोत PDF पृ. 112; मुद्रित पृ. 1720। -->
+व्याख्या में ब्रह्मसूत्रों को क्रमशः लगाया गया है। वाणी और अन्य इन्द्रियों का मन में समाहार **वाङ्मनसि दर्शनाच्छब्दाच्च** (4.2.1) तथा **अत एव च सर्वाण्यनु** (4.2.2) से समझाया जाता है; दूसरी उक्ति अन्य इन्द्रियों के भी ऐसे ही समाहार का बोध कराती है। दसों की सूक्ष्मशक्तियाँ लिये मन प्राण में मिलता है; यह **तन्मनः प्राण उत्तरात्** (4.2.3) का विषय है। फिर मन तथा इन्द्रियों को साथ लेकर प्राण जीव में मिलता है; यह **सोऽध्यक्षे तदुपगमादिभ्यः** (4.2.4) से सम्बद्ध है। सङ्ग्रहश्लोक भी “मन प्राण में और प्राण पुरुष में” कहता है। फिर इन सबको लिये जीव पाँच भूतों के सूक्ष्मतत्त्वों से संयुक्त होता है। **भूतेषु तच्छ्रुतेः** (4.2.5) इस चरण का प्रमाण है। इसके बाद हृदयस्थ परमदेवता में उसे विश्रान्ति दी जाती है। इसका अर्थ उसकी पृथक् सत्ता का लोप नहीं, अपितु भगवान् के आधार पर रहने वाले परतन्त्र जीव का उनसे सम्बन्ध है। इस प्रकार तमिऴ वाक्य का प्रत्येक खण्ड उत्क्रान्ति के क्रम को समझाता है: बाह्य इन्द्रियाँ—मन—प्राण—जीव—भूतसूक्ष्म—अन्तर्यामी। श्रमहरण सहित सभी अवस्थाएँ भगवदनुग्रह हैं।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6782,6 +7993,15 @@ El Señor **ve** que el yo **pasa** del cuerpo.
 Hasta ahora, el proceso **es** el mismo  
 tanto para el hombre que se **ha dado cuenta** de Brahman  
 Y para el hombre que **no lo ha hecho**.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+आत्मा को विश्राम एवं शिथिलता देने के पश्चात्, भगवान् यह देखते हैं कि आत्मा शरीर से बाहर निकल जाए। यहाँ तक, प्रक्रिया उस मनुष्य के लिए, जिसने ब्रह्म का साक्षात्कार कर लिया है, तथा उस मनुष्य के लिए, जिसने नहीं किया—दोनों के लिए समान है।
+
+प्रस्थान के पश्चात् यात्रा का मार्ग
+
+शरीर से आत्मा के इस प्रस्थान के विषय में इस प्रकार कहा गया है—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6827,6 +8047,7 @@ Y para el hombre que **no lo ha hecho**.
 
 स्थूलशरीरत्तिऩिऩ्ऱुम् इदि.
 </details>
+
 </details>
 
 ### विविधा गतयः
@@ -6958,6 +8179,28 @@ se **llaman** rayos (rasmis)).
 सरणेर्मुखै ऎऩ्ऱु च्लोकत्तिल् सॊऩ्ऩदै विवरिक्किऱार् अनन्ता इदि.  
 दीपवत्—तीबम् पोले हृदयत्तिल् ऎवऩ् इरुक्किऱाऩो, अन्द जीवऩुक्कु तीबत्तिऩिऩ्ऱुम् प्रबैगळ् पोले ऎण्णऱ्ऱ नाडिगळ् इरुक्किऩ्ऱऩ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 113; printed p. 1721. -->
+The elemental subtleties and the soul enter the Supreme Lord, as expressed in **तेजः परस्यां देवतायाम्** of the *Chāndogya* and in the cited Brahmasūtra **तानि परे तथा ह्याह** (4.2.14). One might mistakenly infer either a liberation in the living body, or an obliteration of the soul's identity at this union. The sūtra **अविभागो वचनात्** (4.2.15) is taken to mean conjunction as an inseparable, dependent qualification, not the abolition of the distinct soul. This repose occurs to relieve the labour of the departure. The whole process until the subtle assemblage has rested with the Lord in the heart is **common to the prapanna and the non-prapanna**; only the later exit by a particular nāḍī marks the divergence. The proof is **समानाचासृत्युपक्रमादमृतत्वं चानुपोष्य** (4.2.7, as cited). *Āsṛtyupakramāt* means until the soul begins its movement on the path leading to its end; before the commencement of the path of light, the preparatory withdrawal is common to the knower and the non-knower. A heading now announces “the difference in entering the nāḍī for the knower and the non-knower.” The ninth favour begins by citing a *Yājñavalkya Smṛti* verse about the many differently coloured channels associated with the heart.
+
+<!-- Source PDF p. 114; printed p. 1722. -->
+**The different channels of exit**
+
+The remembered verse, transmitted across the page division, begins approximately **अनन्ता रश्मयस्तस्य दीपवद्यः स्थितो हृदि । सिताः कद्रुनीलाः कपिलाः पीतलोहिताः ...** and says that by **one upwards-running channel** a person passes to the sun's sphere and onward to Brahman. [Several letters of this quotation are defective in the scan; the Devanāgarī here represents its recoverable wording.] The earlier withdrawal was common, but the exit now differs. The inner soul, accompanied by senses, mind, vital breath and elemental subtleties, leaves through one of **101 channels**. One of these is the upward *suṣumṇā*, also called the hundred-and-first or *mūrdhanya* channel; through it the prapanna proceeds by the *arcirādi* route towards the supreme abode. The other hundred channels lead to departures not following this supreme way, and beings who follow the other courses remain subject to return. The commentator relates this to the summary phrase about guiding the appropriate soul by its appropriate channel. Since Yājñavalkya's words elucidate the underlying Śruti without contradicting it, they are invoked here as evidence. The self, luminous with consciousness like a flame, abides in the heart, and around its dwelling extend many rays or channels. Some are described as pale, tawny, violet or dark blue, greyish, yellow and red. The **single upward channel** is the crucial one for the promised liberation. Its explanation and the Lord's role in illuminating it continue on the next page.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 113; मुद्रित पृ. 1721। -->
+भूतसूक्ष्म-सहित जीव परमात्मा में संयुक्त होता है। छान्दोग्य का **तेजः परस्यां देवतायाम्** तथा ब्रह्मसूत्र **तानि परे तथा ह्याह** (4.2.14) इसके प्रमाण हैं। यहाँ पूर्वपक्ष हो सकता है कि क्या यह जीवन्मुक्ति है अथवा जीव-परमात्मा का स्वरूपैक्य? सूत्र **अविभागो वचनात्** (4.2.15) के आधार पर उत्तर है कि संयुक्त होने पर भी जीव का स्वतन्त्र व्यक्तित्व नष्ट नहीं होता; वह भगवान् का अपृथक्सिद्ध, परतन्त्र विशेषण बना रहता है। यह मिलन देहत्याग की श्रान्ति मिटाने के लिए है। हृदयस्थ भगवान् के निकट इस सूक्ष्मसमुदाय के पहुँचने तक की पूरी प्रक्रिया **प्रपन्न और अप्रपन्न दोनों में सामान्य** है। विशिष्ट नाड़ी से निकलने पर आगे भेद आता है। इसीलिए **समानाचासृत्युपक्रमादमृतत्वं चानुपोष्य** (4.2.7, मूल में उद्धृत रूप) का प्रमाण दिया है। *आसृत्युपक्रमात्* का आशय है—गमनमार्ग आरम्भ होने तक; अर्थात् अर्चिरादि मार्ग में प्रवेश से पहले उत्क्रान्ति के आरम्भिक चरण ज्ञानी और अज्ञानी में समान हैं। अब नया शीर्षक है: “विद्वान् और अविद्वान् की नाड़ी में प्रवेश का भेद।” नवम उपकार के वर्णन के लिए हृदय से सम्बन्धित भिन्न-भिन्न वर्णों की नाड़ियों पर याज्ञवल्क्यस्मृति का श्लोक उद्धृत किया जाता है।
+
+<!-- स्रोत PDF पृ. 114; मुद्रित पृ. 1722। -->
+**भिन्न नाड़ियों से निर्गमन**
+
+स्मृतिवचन दो पृष्ठों में आया है। उसका प्राप्य पाठ लगभग है—**अनन्ता रश्मयस्तस्य दीपवद्यः स्थितो हृदि । सिताः कद्रुनीलाः कपिलाः पीतलोहिताः ...**; आगे एक **ऊर्ध्वगामी नाड़ी** से सूर्यलोक होते हुए ब्रह्मप्राप्ति कही गयी है। [उद्धरण के कई अक्षर विकृत हैं; देवनागरी में केवल पुनर्निर्माण योग्य पाठ रखा गया है।] पहले का उत्क्रान्तिक्रम सबमें सामान्य था, किन्तु निर्गमनमार्ग अलग होता है। इन्द्रिय, मन, प्राण और भूतसूक्ष्म से संयुक्त हृदयस्थ जीव **एक सौ एक नाड़ियों** में से किसी एक से निकलता है। उनमें एक ऊर्ध्वगामी **सुषुम्ना**, अर्थात् एक सौ एकवीं अथवा *मूर्धन्या* नाड़ी है। प्रपन्न उसी मार्ग से निकलकर अर्चिरादि गति द्वारा परमपद को प्राप्त होता है। अन्य सौ नाड़ियों के मार्ग से निकलने वाले अपर मार्गों में जाते हैं और पुनः बन्धन के अधीन रहते हैं। सङ्ग्रहश्लोक का “योग्य जीव को योग्य नाड़ी में ले जाना” इस भेद से समझाया गया है। याज्ञवल्क्य ने श्रुत्यर्थ का ऐसा उपबृंहण किया है जिसमें श्रुतिविरोध नहीं; इसलिए स्मृतिप्रमाण दिया गया है। हृदय में दीपक-सदृश प्रकाशमान, ज्ञानस्वरूप जीव के निवासस्थान से अनेक रश्मियाँ अथवा नाड़ियाँ निकलती हैं। उनमें कुछ उजली, कुछ कद्रु या कपिलवर्ण, कुछ नील या बैंगनी, कुछ धूसर, पीली और लाल बतायी गयी हैं। भगवान् जिस **एक ऊर्ध्वनाड़ी** का द्वार खोलते हैं, वही प्रपन्न के परमपदगमन का साधन बनती है। आगे उस नाड़ी के प्रकाशन और भगवान् की भूमिका का निरूपण है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6996,6 +8239,15 @@ se **llaman** rayos (rasmis)).
 > **rompe** la esfera del sol  
 > Y, después de **haber pasado** más allá del mundo de Brahma,  
 > **alcanza** el estado más alto.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'जीव, जो हृदय में दीप के समान अवस्थित है, अनगिनत नाड़ियों वाला है। वे अनेक वर्णों की हैं—श्वेत, कृष्ण, नील, आसमानी, स्वर्ण-पीत, पीत तथा रक्त।'
+
+चूँकि नाड़ियाँ दीप-सदृश हृदय से निकलने वाली किरणों के समान हैं, अतएव वे किरणें (रश्मि) कहलाती हैं।
+
+'इन विविध वर्णों वाली नाड़ियों में, एक ऐसी है जो ऊर्ध्व की ओर जाती है। जो व्यष्टि आत्मा (जीव) इस नाड़ी से होकर जाती है, वह सूर्यमण्डल को भेदकर, और ब्रह्मा के लोक से भी परे जाकर, परम अवस्था को प्राप्त होती है।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7043,6 +8295,13 @@ se **llaman** rayos (rasmis)).
 ये—ऎन्द नाडिगळ्, अधस्तात्—कीऴ् नोक्कियवैयाय्, नैकरूपाः—पलवगैगळाय्, मृदुप्रभाः—ऒळि कुऱैवाग इवऩुक्कु इरुक्किऩ्ऱऩवो, अवै मूलमाग इव्वुलगिल् तऩक्कदीऩमागामल् कर्मबलानुबवत्तिऱ्काग जीवऩ् संसरिप्पाऩ् ऎऩ्ऱार् याज्ञवल्क्यर् (4-66-69).  
 इङ्गुच् चॊऩ्ऩ मार्गङ्गळिल् ब्रह्मनाडि तविर मऱ्ऱवै कळ्ळर्वऴिगळुक्कु समानमॆऩ्गिऱार्, ताङ्गळ् कॊळ्ळैयिट्ट कळ्ळर्गळ्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 115; मुद्रित पृ. 1723। -->
+याज्ञवल्क्य के उद्धरण में आगे **तेन याति परां गतिम्**—“उस ऊर्ध्वनाड़ी से परमगति प्राप्त करता है”—कहा गया है। वह सूर्यमण्डल से आगे सृष्टि के अधीन रहने वाले लोकों को पार करके दिव्य वैकुण्ठ को प्राप्त करता है। दूसरी सौ रश्मियाँ अथवा नाड़ियाँ अलग-अलग दिशाओं में जाती हैं। उनसे निकलने वाला जीव किसी देवता के लोक के योग्य देह पा सकता है; नीचे जाने वाली नाड़ियाँ उसके शेष कर्म का फल भोगने के लिए फिर जन्म देती हैं। व्याख्याकार केवल श्लोक का पाठ नहीं करते, उसका आशय खोलते हैं: एक ऊर्ध्वगामी मार्ग सुषुम्ना है; शेष नाड़ियाँ कर्मानुसार स्वर्ग, नरक अथवा पुनः पृथ्वी आदि पृथक् स्थानों में ले जाती हैं। तमिऴ मूल में इन दूसरे मार्गों को **चोरों के जाने के मार्ग** के समान कहा है। चोर क्यों? जो जीव परमेश्वर की सम्पत्ति है, उसे स्वतन्त्र अपनी सम्पत्ति मानने वाले ने मानो स्वामी की वस्तु अपने नाम कर ली; इसलिए वह **आत्मापहारी**, अर्थात् आत्मा को चुराने वाला, कहलाता है। भगवान् प्रपन्न को ऐसी सौ नाड़ियों के किसी मार्ग पर जाने नहीं देते; उसकी ओर जाने वाला द्वार रोककर उसे अर्चिरादि के राजमार्ग की द्वारभूत ऊर्ध्वनाड़ी में ले जाते हैं। [उद्धृत स्मृतिश्लोक के अनेक अक्षर विकृत हैं; ऊपर और नीचे जाने वाले मार्गों का मूल आशय पठनीय है।]
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7079,6 +8338,11 @@ se **llaman** rayos (rasmis)).
 > y **llega** a sus mundos.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'एक सौ अन्य नाड़ियाँ भी ऊर्ध्व की ओर जाती हैं। जो जीव उनसे होकर निकलता है, वह देवों के शरीरों को प्राप्त होता है और उनके लोकों को पहुँचता है।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदस्यान्यद् रश्मिशतम्  
@@ -7102,6 +8366,7 @@ se **llaman** rayos (rasmis)).
 **अस्य** - ई जीवात्मनिगॆ, **यत्** - याव, **अन्यत्** - इतरवाद, **रश्मि-शतं** - नाना बण्णद नाडिगळ नूरु, **ऊर्ध्वम् एव** - अवुगळू मेलक्कॆ हरडुववुगळागि, **व्यवस्थितं** - इरुत्तदो, **तेन** - अदरिन्द, **स-धामानि** - आयाय लोकगळिन्द सेरिद, **देव-शरीराणि** - आयाय देवतॆगळिगॆ योग्यवाद शरीरगळन्नु, **प्रपद्यते** - हॊन्दुवनु; 
 
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7144,6 +8409,11 @@ se **llaman** rayos (rasmis)).
 > Para **experimentar** los frutos de su karma.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'कुछ विविध वर्णों वाली नाड़ियाँ अधोमुख जाती हैं और वे मन्द (धूमिल) हैं। जो जीव उनसे होकर निकलता है, वह अपने कर्म के फल भोगने के लिए, बिना अपनी ओर से किसी विकल्प के, इस जगत् में संसार में जन्म लेता है।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 येनैकरूपाश्चाधस्ताद्  
@@ -7168,6 +8438,7 @@ se **llaman** rayos (rasmis)).
 **ये** - याव, **नैकरूपाः** - अनेक बण्णगळुळ्ळ, **मृदु-प्रभाः** - अल्पवाद प्रकाशवुळ्ळ, **रश्मयः** - नाडिगळु, **अस्य** - ई जीवात्मनिगॆ, **अधस्तात्** - कॆळगॆ प्रसरिसुवदागिवॆयो, **तैः** - अवुगळ मूलकवागि, **सः** - आ जीवात्मनु. **अवशः** - कर्म-वश्यनादवनागि, **इह** - ई लोकदल्ले, **कर्मोपभोगाय** - आ कर्म-फलगळन्ननुभविसुवदक्कागि, **संसरति** - बद्ध-जीवनागि हुट्टु वनु." 
 
 </details>
+
 </details>
 
 ### मुक्ति-गतिः
@@ -7203,6 +8474,11 @@ El Señor **se ve** que
 el yo de la Prapanna **no sale** a través de ninguno de estos nādīs  
 que **llevan** a los que **son ladrones** de sí mismos, ((es decir) que **no se dan cuenta** de que **pertenecen** al Señor) a Svarga y Naraka (infierno)  
 y, por lo tanto, **son** como las rutas a lo largo de las cuales los ladrones **llevan** a sus víctimas.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+भगवान् यह सुनिश्चित करते हैं कि प्रपन्न की आत्मा इनमें से किसी नाड़ी से होकर न निकले, जो 'अपने ही चोरों' को—अर्थात् उन्हें जो यह नहीं समझते कि वे भगवान् के हैं—स्वर्ग तथा नरक की ओर ले जाती हैं, और इसीलिए उन मार्गों के समान हैं जिनसे होकर चोर अपने शिकार को ले जाते हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7250,6 +8526,7 @@ y, por lo tanto, **son** como las rutas a lo largo de las cuales los ladrones **
 
 [^mk_505_169]: दीपद हागॆ प्रकाशिसुव जीवनिगॆ हृदयदल्लि लॆक्कविल्लदष्टु नाडिगळिवॆ. अवुगळु बिळुपु, कप्पु, बूदा, नील, हळदि, कॆंपु मॊदलाद अनेक बण्णगळिंद कूडिवॆ. अवुगळल्लॊंदु ऊर्ध्वमुखवागिदॆ. अदर मार्गवागि होगुव जीवनु सूर्यमंडलवन्नु भेदिसिकॊंडु ब्रह्मलोकवन्नु दाटि परम पदवन्नु पडॆयुत्तानॆ. बेरॆ ऊर्ध्व मुखगळाद नूरु रश्मिगळु देवलोकक्कॆ करॆदॊय्दु, देवशरीरगळन्नु हॊंदिसुत्तवॆ. ऒंदे रीतियाद कॆलवु नाडिगळु अधोमुखगळागि मंद प्रकाशगळागिवॆ. अवुगळ मार्गवागि हॊरबीळुववनु ई लोकदल्लिये कर्मफलवन्नु अनुभविसलु कर्मपरवशनागि संसारियागि हुट्टुत्तानॆ.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7276,6 +8553,13 @@ which is beyond the hundredth among those nādīs that go upwards and which lead
 Él hace que el yo de Prapanna **entra** en el Brahma Nāḍī,  
 que **está** más allá de la centésima entre los nādīs que **van** hacia arriba  
 y que **conduce** al camino brillante **llamado** Arcirādi,
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+वे प्रपन्न की आत्मा को ब्रह्मनाड़ी में प्रवेश कराते हैं, जो ऊर्ध्वगामी उन नाड़ियों में सौवीं से भी परे है और जो अर्चिरादि कहलाने वाले देदीप्यमान मार्ग की ओर ले जाती है,
+
+और सूर्य की किरणों के आधार से उसे प्रस्थान करने में सहायता करते हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7313,6 +8597,22 @@ y que **conduce** al camino brillante **llamado** Arcirādi,
 नूऱु नाडिगळुक्कु मेलाऩ; सूर्यकरावलम्बियाय् छान्दोग्य दहर विद्यैयिल्, 'सूर्य किरणङ्गळ् मेलुलगुक्कुम्, इव्वुलगुक्कुम् सम्बन्धप्पट्ट पॆरिय मार्गम् पोले परवियिरुप्पदाल् नाडिगळुक्कुम् वेऱु उलगत्तिऱ्कुम् सम्बन्धप्पट्ट किरणम् वायिलाग मेले सॆल्लुगिऱाऩ्' ऎऩ्ऱु सॊल्लप्पट्टिरुक्किऱदु.  
 अदऩाल् ब्रह्म नाडियिलिरुन्दु अर्चिरादि मार्गम् सॆल्लुवदऱ्कु नडुविल् सूर्यकिरणमे वऴियागुम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 115; printed p. 1723. -->
+The Yājñavalkya passage continues: **तेन याति परां गतिम्**, “by that [upper channel] he reaches the supreme destination,” passing through the solar sphere and beyond the worlds still governed by created processes, to Vaikuṇṭha. A hundred other rays or channels proceed in various directions. A soul passing by these may assume a body appropriate to a particular divine world, while those branching downwards carry it back for experience of its karma. The commentator explains the lines rather than merely quoting the verse: the one upward route is the *suṣumṇā*; the other channels conduct souls to the separate destinations suited to their deeds, including heaven, hell, or renewed terrestrial existence. The latter are described through a striking Tamil simile as **paths taken by thieves**. Why thieves? Those who regard the individual soul as their own independent possession have appropriated what rightfully belongs to the Supreme Lord; hence they are called **ātmāpahārins**, appropriators of the self. To ensure that the prapanna is never led by one of those hundred paths, the Lord stops the opening to the routes appropriate to the un-surrendered and leads him to the channel issuing into the path of light. [Some words of the quoted metrical Smṛti are damaged; the sense concerning upper and lower channels remains legible.]
+
+<!-- Source PDF p. 116; printed p. 1724. -->
+The Tamil continues that God **causes the soul to enter the hundred-and-first Brahma-nāḍī, the gate to the arcirādi path**, and makes it leave by holding to the sun's rays. The operative subject of these verbs is the Lord of true resolve, who throughout has been conducting the stages of liberation. The hundred-and-one channels are connected with the heart. The special channel, called *suṣumṇā*, stretches upwards. The departing prapanna, together with his subtle senses, mind, breath and elemental principles, is guided up this channel and then, following a solar ray, reaches the sun and proceeds on the *arcirādi* path. In the preceding common withdrawal, prapanna and non-prapanna were not different; their destinies diverge at the choice of channel. Those who do not know Brahman are led by a different channel, selected in accordance with the karma that remains for them to experience. They then follow smoke and the other stations, entering a godly world, a suffering world or a new human birth according to their respective deeds. The commentator again likens these subordinate ways to robbers' roads. A thief's path here does not mean that every person going by it is a thief in ordinary law; it expresses the metaphysical failure to acknowledge the self's master and place the self at His feet.
+
+<!-- Source PDF p. 117; printed p. 1725. -->
+The scriptural statement cited to justify *ātmāpahāri* begins **योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते। किं तेन न कृतं पापं चोरेणात्मापहारिणा॥**: the one who treats the self as other than it truly is—independent when it is the Lord's servant—is a thief of his own self; what evil has such an appropriator not committed? The Lord's ninth great favour is therefore to prevent a surrenderer from entering one of the hundred other channels and to open for him the royal road of the *suṣumṇā*. From there He conducts him along the sun's ray to the sun and the archirādi course, which the next *Gati-cintanādhikāra* will examine separately. The *Chāndogya* (8.6.5) says **अथैतैरेव रश्मिभिरूर्ध्वमाक्रमते**, “then by these very rays he goes upward”; the Brahmasūtra **रश्म्यनुसारी** (4.2.17 in the commentary's numbering) agrees. What if he dies at night, when no solar beams are visible? As sunlight continues to exist in a subtle form when clouds hide the sky, so a connection with the sun's rays persists by night; the path is not closed. The bond between the upward nāḍī and the solar ray is itself described by the *Chāndogya*. For the prapanna, final recollection is not made another obligatory means. Having finished the description of what is common in dying and where the two routes diverge, the author now turns expressly to whether remembrance at the last breath is necessary.
+
+<!-- Source PDF p. 118; printed p. 1726. -->
+**The prapanna is not required to perform remembrance at death**
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7396,6 +8696,18 @@ y lo **ayuda** a **comenzar** con el **apoyo** de los rayos del sol.
 अवलम्बियाय्क् कॊण्डु ऎऩ्बदऱ्कु अवलम्बित्तु ऎऩ्ऱु पॊरुळ्.  
 'पुऱप्पडुम्बडि पण्णुम्' ऎऩ्ऱविडत्तिल्, 'कीऴे इवऩ् तिऱत्तिल्' ऎऩ्ऱारम्बित्त वाक्यत्तिऩ् मुडिवु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 116; मुद्रित पृ. 1724। -->
+तमिऴ मूल आगे कहता है कि भगवान् **प्रपन्न को अर्चिरादि मार्ग की द्वारभूत एक सौ एकवीं ब्रह्मनाड़ी में प्रवेश कराते हैं और सूर्यरश्मि का आलम्बन लेकर आगे निकलने देते हैं**। इन क्रियाओं के कर्ता सत्यसङ्कल्प भगवान् हैं। हृदय से जुड़ी नाड़ियाँ एक सौ एक हैं; विशेष ऊर्ध्वनाड़ी *सुषुम्ना* कहलाती है। इन्द्रिय, मन, प्राण और भूतसूक्ष्म के साथ प्रस्थान करता प्रपन्न उसी से ऊपर उठकर सूर्यकिरण का अनुसरण करता है, सूर्यमण्डल को प्राप्त होता और अर्चिरादि मार्ग पर चलता है। पहले का समाहार प्रपन्न और अप्रपन्न दोनों में समान था; नाड़ी चुनने के स्थान से उनके मार्ग अलग होते हैं। अप्रपन्न जीव अपने शेष कर्मभोग के अनुरूप किसी दूसरी नाड़ी से निकलता है। धूमादि मार्ग से किसी को देवलोक, किसी को दुःखप्रद लोक और किसी को पुनः मनुष्यजन्म मिलता है। इन्हीं गौण मार्गों को फिर चोरों की राह कहा गया है। आशय यह नहीं कि उनमें जाने वाला प्रत्येक जीव व्यवहारिक विधि का अपराधी है; इसका आध्यात्मिक कारण अपने वास्तविक स्वामी को न पहचानकर आत्मा उनके चरणों में समर्पित न करना है।
+
+<!-- स्रोत PDF पृ. 117; मुद्रित पृ. 1725। -->
+*आत्मापहारी* शब्द के प्रमाणार्थ श्रीव्यासवचन उद्धृत है—**योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते। किं तेन न कृतं पापं चोरेणात्मापहारिणा॥**—जो अपने वास्तविक स्वरूप को अन्यथा समझता है, जो भगवान् का शेष होकर भी स्वयं को स्वतन्त्र मानता है, वह आत्मा का चोर है; ऐसा आत्मापहारी कौन-सा पाप नहीं करता? भगवान् का नवम महोपकार है कि वे अपने शरणागत को अन्य सौ नाड़ियों के गौण रास्तों में जाने से रोककर **सुषुम्ना का राजमार्ग** खोल देते हैं। वहाँ से सूर्यरश्मि द्वारा सूर्य तक, और फिर अर्चिरादि गति तक ले जाते हैं। अर्चिरादि का विस्तृत विवेचन अगले *गतिचिन्तनाधिकार* में होगा। छान्दोग्य (8.6.5) कहता है—**अथैतैरेव रश्मिभिरूर्ध्वमाक्रमते**—“फिर इन्हीं किरणों से ऊपर जाता है”; ब्रह्मसूत्र **रश्म्यनुसारी** (मूल की गणना में 4.2.17) भी यही बताता है। रात में मृत्यु हो तो सूर्यकिरण कैसे मिलेंगे? जैसे मेघाच्छन्न दिन में भी सूर्यरश्मि सूक्ष्मरूप से रहती है, वैसे ही रात्रि में उसका सम्बन्ध समाप्त नहीं होता। छान्दोग्य में ऊर्ध्वनाड़ी और सूर्यरश्मि का सम्बन्ध भी बताया गया है। इसलिए उस समय मार्ग बन्द नहीं होता। प्रपन्न के लिए अन्तिम स्मरण को नयी अनिवार्य उपासना नहीं बनाया जाता। मरते समय की सामान्य प्रक्रिया तथा नाड़ी से पृथक् गति का वर्णन करके अब अन्तिमस्मृति के आवश्यक होने या न होने पर विचार आरम्भ होता है।
+
+<!-- स्रोत PDF पृ. 118; मुद्रित पृ. 1726। -->
+**प्रपन्न के लिए देहान्त में स्मरण का अनिवार्य नियम नहीं**
+</details>
 </details>
 
 ## अन्तिम-स्मृतौ प्रयासानपेक्षा
@@ -7439,6 +8751,11 @@ his tongue was parched with the fatigue (of the moment) and (unable to speak or 
 Cuando Kooratth Alvan (Śrīvatsāṅkamiśra) **estuvo** en sus últimos momentos,  
 Su lengua **estaba reseca** con la fatiga (del momento) y (incapaz de **hablar o pronunciar** ninguna palabra)  
 se **apoderó** de los pies de Śrī Rāmānuja.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जब कूरत्ताळ्वान् (श्रीवत्साङ्कमिश्र) अपने अन्तिम क्षणों में थे, तब उस क्षण की क्लान्ति से उनकी जिह्वा सूख गई थी, और बोलने अथवा कोई शब्द उच्चारण करने में असमर्थ होकर उन्होंने श्रीरामानुज के चरण पकड़ लिए।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7502,6 +8819,17 @@ se **apoderó** de los pies de Śrī Rāmānuja.
 इप्पेऱु—इन्द लाभम्.  
 अदावदु नमदु अन्तिमकालत्तिल् आचार्यऩ् नम् सॆवियिल् द्वयत्तै युपदेशिप्पदु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+A familiar episode about Kūrēśa, the dear disciple of Rāmānuja, is brought forward because Gītā passages on remembering God at death might seem to make such recollection indispensable. “Last remembrance” means recollecting Śrī's Lord in the final state, before the mind's activity stops, while speech and the sense organs may already have ceased to function. Kūrēśa, also called Kūrattāḻvān and Śrīvatsāṅkamiśra, was born at Kūr near Kāñcī. As he lay exhausted near death, his tongue dried and clung so that speech was impossible. He took hold of his teacher Yatirāja's feet. Rāmānuja then uttered the **Dvaya-mantra** at Kūrēśa's ear. Devoted elder disciples witnessing this said sorrowfully, “How rare a blessing it would be for such a preceptor to recite Dvaya in our ears at the final moment! How could people like us receive such fortune? What shall we do?” They assumed that without this great final assistance their own path might remain incomplete. Rāmānuja understood the meaning of their distress and instructed them in the actual purpose of what he had done.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+गीता आदि में मृत्यु के समय ईश्वरस्मरण का विधान देखकर शङ्का उठ सकती है कि प्रपन्न को भी वह अवश्य करना पड़ेगा। इसका समाधान श्रीरामानुज के प्रियशिष्य **कूरेश** के एक प्रसिद्ध प्रसङ्ग से किया गया है। *अन्तिमस्मृति* का अर्थ है—देहान्त के निकट, इन्द्रियों की क्रियाएँ शिथिल पड़ने के बाद और मन की क्रिया बन्द होने के पहले, श्रियःपति का स्मरण। कूरेश *कूरत्ताऴ्वान्* और *श्रीवत्साङ्कमिश्र* भी कहलाते थे; वे काञ्ची के निकट कूर ग्राम में उत्पन्न हुए थे। अन्तकाल के श्रम से उनकी जीभ सूखकर चिपक गयी थी और बोलना सम्भव न रहा। उन्होंने अपने गुरु यतिराज के चरण पकड़ लिये। तब श्रीरामानुज ने उनके कान में **द्वयमन्त्र** का उच्चारण किया। पास में सेवा करते ज्ञानवृद्ध शिष्यों ने दुःख से कहा: “ऐसे गुरु अपने अन्तिम समय में हमारे कान में द्वय कहें—ऐसा पुण्य हम जैसे अल्पभागियों को कैसे मिलेगा? हम क्या करेंगे?” उन्होंने मान लिया कि ऐसी अन्तिम सहायता के बिना अपना साधन अधूरा रह जाएगा। श्रीरामानुज उनका खेद समझ गये और बताने लगे कि उन्होंने वास्तव में क्या किया था।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7545,6 +8873,21 @@ En ese momento Śrī Rāmānuja **susurró** el mantra dvaya en su oído [^es58]
 **इवरप्पोदु** - ई यति-राजरु आ समयदल्लि, **आळ्वान् शॆवियलॆ** - श्री-कूरेशर किवियल्लि, **द्वयत्तै अरुळच्चॆय्य** - द्वय-मन्त्रवन्नु कृपया उच्चरिसलागि, 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 119; printed p. 1727. -->
+Rāmānuja pointed to Kūrēśa's disposition: he had placed his entire good and evil, what should happen to him, and his means and goal under the teacher's authority. The *Sundarabāhustava* (v. 129, as cited) has Kūrēśa say in effect, “As formerly in Śrīraṅga, so may I always remain subject to Rāmānuja, my teacher.” The commentators explain this in two compatible ways: absolute dependence on the preceptor, and an inexhaustible desire to hear the teacher's exposition again, even after grasping it. Kūrēśa had received the teaching of *Śrībhāṣya* and allied works completely, yet took delight in hearing the same truth over and over. This latter meaning applies immediately. The Dvaya had already been imparted at the time of surrender, so there was no deficiency to repair at death. Because Kūrēśa was exhausted and speechless, his master repeated the cherished mantra in his ear to bring back the memory and sweetness of the earlier instruction. To those disciples who feared for themselves Rāmānuja asked, “Do you not understand this Āḻvān's nature?” His next simile reveals why the recitation took place: it was not an additional rite to finish the surrender already made.
+
+<!-- Source PDF p. 120; printed p. 1728. -->
+“It was merely as though I had put **camphor and pieces of sugar** into his dried mouth.” A little camphor or crystallized sugar can moisten a tongue dried by physical weakness and bring relief; likewise a beloved mantra heard in the teacher's voice relieves this disciple's agony by restoring a delightful memory. It was an act of affectionate comfort, not the conferral of the means to liberation. Rāmānuja says expressly: “We did not recite this as an *aṅga* of the earlier *bhara-nyāsa* or as an auxiliary action by which it becomes effective.” The elder disciples are thereby cleared of their mistaken inference and regain confidence in the surrender already performed. The commentator elaborates the episode: they had seen the saintly teacher approach the dying Kūrēśa and utter Dvaya, imagined that such recitation was necessary to complete his final state, and lamented that they would not have Rāmānuja physically at their own deaths. He reassured them that Kūrēśa simply longed to hear again what he knew. Repetition at that moment brought joy and relieved the difficulty of death; it did not repeat or complete the earlier act of self-surrender. Once the distinction between refreshing remembrance and performing an essential means was understood, their fear disappeared.
+
+<!-- Source PDF p. 121; printed p. 1729. -->
+The conclusion is categorical within this account: **a prapanna's final remembrance is not an indispensable condition of liberation**. The Lord's overflowing affection for one who has taken refuge is expressed in the Varāha-caramaśloka, **अहं स्मरामि मद्भक्तम्**—“I remember My devotee.” Divine remembrance, not the helpless body's power to concentrate, secures the result. A source-critical qualification follows. This precise episode is not found in the *Mūvāyirappaḍi Guruparamparāsāra* attributed to the third Brahmatantra Svatantra Svāmin; it may have been omitted. A somewhat different narrative appears in the *Prapannāmṛta*, in its fifty-sixth chapter concerning Kūrēśa's entrance into the supreme abode. The commentator excerpts that version rather than concealing the variation. There, Rāmānuja first explains to Kūrēśa that in the eternal world the nityasūris do not transgress Scripture, whereas in this *līlā-vibhūti* human beings do and therefore must obey the rules. Kūrēśa marvels at the nature of servitude. As he rests in that mood, the teacher whispers Dvaya. Those standing nearby ask why he has done so when he has repeatedly taught that a surrendered Vaiṣṇava needs no obligatory recollection at the end. The *Prapannāmṛta*'s Sanskrit lines include **वैष्णवानां प्रपन्नानां न कर्तव्यान्तिमस्मृतिः** and **द्वयोपदेशम् अकरोत् तस्य कर्णे यतीश्वरः** [restored from the damaged printing]. The reply is given in the following page.
+
+<!-- Source PDF p. 122; printed p. 1730. -->
+In the variant story the nityasūris have no need for rules that restrain sin, since infringement is impossible in Vaikuṇṭha; in the world of divine play, however, the likelihood of transgression calls for scripturally regulated conduct. Kūrēśa, moved by his dependent status, listens as Rāmānuja repeats Dvaya in his ear. The disciples respectfully object: “You yourself have often taught that Vaiṣṇavas who have surrendered do not have to perform *antima-smṛti*. Why, then, are you now giving Kūrēśa the mantra as if to cause that remembrance?” His answer compares it to a **tablet of camphor placed upon the dry tongue of a royal child**: Dvaya is a refreshment for Kūrēśa. This is the central thrust of the variant's words **कर्पूरघटिकाभावात् ... द्वयम्** [quotation corrupt]. Repeating the mantra as often as one finds it comforting remains proper and beloved, but it is not a separate prerequisite to the fulfilment of an already accomplished surrender. The episode is offered precisely to refute the claim that recitation at the last breath supplies an indispensable element of salvation. The teacher's reply also prevents a converse misunderstanding: to deny the *necessity* of recitation is not to forbid loving recitation whenever it is possible.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7581,6 +8924,17 @@ Los otros discípulos, que **estaban** allí,
 > "¿Cómo **podemos esperar obtener** esta bendición?  
 > (Dvaya **siendo susurrado** en el oído por Śrīrāmānuja)?
 > ¿Qué **haremos**? "
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+उस समय श्रीरामानुज ने उनके कान में द्वयमन्त्र फुसफुसाया।
+
+वहाँ उपस्थित अन्य शिष्यों ने मन ही मन विषाद के साथ कहा—
+
+'हम इस आशीर्वाद की—श्रीरामानुज द्वारा कान में द्वय फुसफुसाए जाने की—आशा कैसे कर सकते हैं? हम क्या करें?'
+
+श्रीरामानुज ने उनके भय को समझा और कहा—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7629,6 +8983,7 @@ Los otros discípulos, que **estaban** allí,
 इव्ववस्थैयिल् = विडायिऩाल् नाक्कॊट्टियिरुक्कुम्बोदु.  
 पच्चैक्कर्प्पूरमुम् कऱ्कण्डुम् नाक्किल् पट्टाल् जलम् पॆरुगुवदु पोल् इङ्गु द्वयत्तैक् कादिल् केट्टवुडऩे जलम् स्रवित्तु नाक्कॊट्टि यिरुप्पदु नीङ्गुम्.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7683,6 +9038,15 @@ The disciples were relieved on hearing this.
 > para **hacer** que el upāya **se complete** con sus accesorios ".
 
 Los discípulos **se sintieron aliviados** al **escuchar** esto.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'क्या तुम आळ्वान् के यथार्थ स्वभाव को नहीं जानते? जब वे इस अवस्था में हैं, सूखे कण्ठ के कारण कुछ भी कहने में असमर्थ, तब मैंने जो किया वह केवल उनके मुख में थोड़ा-सा कपूर तथा मिश्री का एक टुकड़ा रखने के समान था, जिससे वह गीला हो जाए। मैंने द्वय इसलिए नहीं फुसफुसाया कि उपाय को उसके अंगों-सहित पूर्ण करूँ।'
+
+यह सुनकर शिष्यों को धैर्य मिला।
+
+अतएव—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7773,6 +9137,22 @@ Los discípulos **se sintieron aliviados** al **escuchar** esto.
 [[P1730]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 119; मुद्रित पृ. 1727। -->
+रामानुज ने कूरेश की प्रकृति याद दिलायी। वे अपना इष्ट-अनिष्ट, अपना उपाय और अपना प्रयोजन, सब कुछ गुरु के अधीन समझते थे। *सुन्दरबाहुस्तव* (मूल की टिप्पणी के अनुसार श्लोक 129) में कूरेश कहते हैं कि जिस प्रकार पूर्व में श्रीरङ्ग में रामानुजमुनि के प्रिय शिष्य होकर उनके अधीन थे, उसी प्रकार सदा रहें। व्याख्याकार इसके दो अर्थ बताते हैं। पहला—आचार्य के प्रति पूर्ण पारतन्त्र्य; दूसरा—आचार्य का कथन पूर्णतः समझ लेने पर भी उसे बार-बार उन्हीं के मुख से सुनने की अतृप्त रुचि। कूरेश ने श्रीभाष्य आदि के सभी विषय अपने गुरु से सीख लिये थे, फिर भी उन्हीं अर्थों को पुनः सुनकर आनन्दित होते थे। यहाँ दूसरा अर्थ विशेष सम्बद्ध है। द्वयमन्त्र उन्हें पहले शरणागति के समय दिया जा चुका था; अन्तकाल में उसकी कोई कमी पूरी नहीं करनी थी। गुरु ने थकान और वाक्शक्तिहीनता देखकर उसी प्रिय मन्त्र को उनके कान में दुहराया ताकि पहले के उपदेश की स्मृति से उन्हें आनन्द और सान्त्वना मिले। डरे हुए शिष्यों से पूछा: “क्या तुम इस आऴ्वान् की प्रकृति नहीं जानते?” अगला दृष्टान्त स्पष्ट करता है कि मन्त्राभ्यास पहले सम्पन्न भरण्यास का पूरक अनुष्ठान नहीं था।
+
+<!-- स्रोत PDF पृ. 120; मुद्रित पृ. 1728। -->
+“मैंने तो जैसे उनके सूखे मुख में **कपूर और मिश्री के टुकड़े** रख दिये।” जब जीभ सूखती है तो कपूर अथवा मिश्री का स्पर्श उसे तृप्त करके मुख की शुष्कता कुछ घटा देता है। उसी प्रकार गुरु की आवाज में प्रिय द्वयमन्त्र सुनकर शिष्य को पूर्वोपदेश की आनन्दपूर्ण स्मृति हुई और देहत्याग की क्लान्ति कम हुई। यह स्नेहपूर्ण सान्त्वना थी, मोक्षोपाय का नया सम्पादन नहीं। श्रीरामानुज ने स्पष्ट कहा: “हमने यह उच्चारण पहले किये हुए *भरण्यास* का अङ्ग समझकर अथवा उसे फलदायी बनाने वाला कोई सहायक कर्म समझकर नहीं किया।” यह सुनते ही शिष्यों की गलत धारणा और उनका खेद दूर हुआ; वे अपनी पूर्वशरणागति में निश्चिन्त हुए। व्याख्याकार कहानी खोलते हैं: उन्होंने मरते हुए कूरेश के पास स्वयं रामानुज को द्वय कहते देखा, उसे अन्तिम सिद्धि की अनिवार्य शर्त मान बैठे, फिर दुःखी हुए कि अपने देहान्त में गुरु उपस्थित न होंगे। गुरु ने समझाया कि कूरेश जान चुके मन्त्र को पुनः सुनना चाहते थे। उस पुनःउच्चारण से आनन्द और क्लान्तिनिवारण हुआ; पहले सम्पन्न आत्मसमर्पण की पुनरावृत्ति अथवा पूर्णता नहीं। इस भेद को जानकर शिष्यों का संशय जाता रहा।
+
+<!-- स्रोत PDF पृ. 121; मुद्रित पृ. 1729। -->
+इस प्रसङ्ग का निर्णय है कि **प्रपन्न के मोक्ष के लिए मृत्यु के क्षण उसकी अपनी अन्तिमस्मृति अनिवार्य नहीं**। शरणागत से भगवान् का असीम स्नेह वराहचरमश्लोक के **अहं स्मरामि मद्भक्तम्**—“मैं अपने भक्त का स्मरण करता हूँ”—में व्यक्त है। अशक्त होते शरीर की एकाग्रता नहीं, भगवान् का स्मरण फल का आश्वासन है। यहाँ टीकाकार पाठसम्बन्धी एक सूचना भी देते हैं। यह वृत्तान्त तृतीय ब्रह्मतन्त्र स्वतन्त्र स्वामी से सम्बद्ध *मूवायिरप्पडि गुरु-परम्परा-सार* में नहीं मिलता; सम्भव है छोड़ दिया गया हो। *प्रपन्नामृत* के छप्पनवें अध्याय, जिसमें कूरेश के परमपदगमन की बात है, में कुछ भिन्न रूप मिलता है। इस भेद को छिपाने के बजाय उसका अंश उद्धृत किया है। उस संस्करण में रामानुज पहले कूरेश को बताते हैं कि नित्यविभूति में नित्यसूरियों से शास्त्रविरुद्ध आचरण नहीं होता; पर लीलाविभूति में जीवों से अवज्ञा हो सकती है, अतः शास्त्रीय नियमन आवश्यक है। यह सुनकर कूरेश अपने शेषत्व पर विस्मित होते हैं। उस दशा में गुरु उनके कान में द्वय कहते हैं। पास के शिष्य पूछते हैं कि जब आप सदा बताते हैं कि शरणागत वैष्णव के लिए अन्तिमस्मृति कर्तव्य नहीं है, तब ऐसा क्यों किया? *प्रपन्नामृत* के संस्कृत पदों में **वैष्णवानां प्रपन्नानां न कर्तव्यान्तिमस्मृतिः** तथा **द्वयोपदेशम् अकरोत् तस्य कर्णे यतीश्वरः** [मुद्रण के विकृत पाठ से पुनर्निर्मित] सम्मिलित हैं। उत्तर आगे दिया है।
+
+<!-- स्रोत PDF पृ. 122; मुद्रित पृ. 1730। -->
+भिन्न कथा में नित्यसूरी शास्त्र का उल्लङ्घन नहीं कर सकते, इसलिए वैकुण्ठ में उन्हें पाप रोकने वाले नियम की आवश्यकता नहीं; संसाररूपी लीलाविभूति में उल्लङ्घन सम्भव है, अतः शास्त्र और उसके अनुकूल आचरण आवश्यक हैं। गुरु के कथन से शेषत्व पर आश्चर्य करने वाले कूरेश के कान में रामानुज द्वय कहते हैं। शिष्य आदरपूर्वक पूछते हैं: “आपने अनेक बार बताया है कि प्रपन्न वैष्णव के लिए अन्तिम स्मरण का कोई कर्तव्य नहीं। फिर कूरेश में उसे उत्पन्न करने के लिए अभी मन्त्र क्यों कहा?” उत्तर फिर **राजपुत्र की सूखी जीभ पर रखी कपूर की गोली** का दृष्टान्त है: द्वयमन्त्र कूरेश को तृप्त और सान्त्वित करने वाला है। संस्कृत के **कर्पूरघटिकाभावात् ... द्वयम्** [पाठ दोषपूर्ण] का मुख्य अभिप्राय यही है। जब सम्भव हो तब मन्त्र का प्रेमपूर्वक पुनःउच्चारण उचित है, किन्तु पूर्व में सम्पन्न शरणागति को फलवती बनाने का यह कोई अतिरिक्त साधन नहीं। वृत्तान्त जानबूझकर उस पूर्वपक्ष का निरास करता है जो मरते क्षण के उच्चारण को आवश्यक मानता है। फिर भी “अनिवार्य नहीं” का अर्थ “करना मना है” नहीं; भक्त कभी भी प्रेम से उसका स्मरण कर सकता है।
+</details>
+
 </details>
 
 ### अन्तिम-स्मृतेर् अनपेक्षा
@@ -7845,6 +9225,13 @@ Por lo tanto
 > Incluso si **muere** inconsciente  
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'जिस मनुष्य ने प्रपत्ति की है, वह चाहे किसी पवित्र स्थान में मरे अथवा किसी श्वपच के घर में, वह मोक्ष प्राप्त करेगा, चाहे वह अचेत अवस्था में ही क्यों न मरे,'
+
+और जैसा अग्रलिखित दो श्लोकों में कहा गया है—
+</details>
+
 <details><summary>मूलम्</summary>
 
 आगैयाल् ‘‘नष्टस्मृतिरपि परित्यजन् देहं’’(वराहपुराणम्।) ऎऩ्ऱुम्,
@@ -7892,6 +9279,7 @@ Por lo tanto
 **आगैयाल्** - हीगॆ श्री-भाष्यकारर उपदेश-मूलक, **अन्तिम-स्मृतियु** उपायवागुवदिल्लवादुदरिन्द, **"नष्ट-स्मृतिः"** ऎम्ब श्लोकदल्लू,
 
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7973,6 +9361,26 @@ Y como se ha dicho en los siguientes dos Ślokas,
 **"स्थिते मनसि सुस्वस्थे"** -(वराह-पुराण.) ऎन्दारम्भिसि हेळिरुव, **श्लोक-द्वयत्तिलुम्** - ऎरडु श्लोकदल्लू, 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 123; printed p. 1731. -->
+The passage draws together three evidences: the verse **नष्टस्मृतिरपि परित्यज्य देहम्**, the two Varāha verses beginning **स्थिते मनसि सुस्वस्थे**, and Periyāḻvār's Tamil song beginning *tuppuḍaiyārai*. All establish that the prapanna has **no obligation of final recollection**, nor of such related performances as chanting names, when bodily death makes these impossible. The first verse, cited as from the Varāha Purāṇa, says in substance: “Whether in a holy pilgrimage place or in the house of one who cooks dog-meat, even bereft of recollection at departure, one who once uttered [the saving words] in the time of full awareness reaches the supreme state without sorrow.” [The Sanskrit printing of this verse is severely damaged; only its recoverable phrases, not an invented full text, are quoted.] The first contrast abolishes a restriction as to place, already established earlier. The second, **नष्टस्मृतिरपि**, expressly removes the proposed obligation to remember at death. The soul's earlier conscious act of surrender and recitation is what is relevant. The Varāha-caramaśloka, in its two better-known verses, begins **स्थिते मनसि सुस्वस्थे शरीरे सति यो नरः। धातुसाम्ये स्थिते स्मर्ता विश्वरूपं च मामजम्॥** and continues **ततस्तं म्रियमाणं तु काष्ठपाषाणसन्निभम्। अहं स्मरामि मद्भक्तं नयामि परमां गतिम्॥** [forms normalized from the source]. The first verse speaks of remembering the unborn Lord while faculties are sound; the second deliberately describes the dying person as insentient like wood or stone. Their exegesis continues.
+
+<!-- Source PDF p. 124; printed p. 1732. -->
+The Varāha declaration means: “While his mind was sound, his body healthy and bodily constituents in balance, a person remembered Me, the unborn Lord of all forms. Later, when dying, he may lie unable to know or recollect, like a log or stone. **I remember that devotee and lead him to the highest state**.” The Lord's undertaking does not depend on a last exercise of memory or operation of speech. The commentary says that this is also the meaning of the sixth stanza of Vedānta Deśika's *Abhītistava*, for whose fuller explanation the interested reader may consult the separate commentary. The words *kāṣṭha-pāṣāṇa-sannibha* rule out an imposed requirement that the soul must still possess sensory awareness. Periyāḻvār is then quoted; the source's Kannada-script Tamil is partly recoverable as:
+
+> துப்புடையாரை அடைவதெல்லாம் சோர்விடத்துத் துணையாவரென்றே  
+> ஒப்பிலேனாகிலும் நின்னடைந்தேன் ஆனைக்கு நீ அருள் செய்தமையால்  
+> எய்ப்பென்னை வந்து நலியும்போதங்கு ஏதும் நானுன்னை நினைக்கமாட்டேன்  
+> அப்போதைக்கிப்போதே சொல்லிவைத்தேன் அரங்கத்தரவணைப் பள்ளியானே॥
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 123; मुद्रित पृ. 1731। -->
+अब तीन प्रमाण एकत्र किये जाते हैं: **नष्टस्मृतिरपि परित्यज्य देहम्** वाला श्लोक; **स्थिते मनसि सुस्वस्थे** से आरम्भ होने वाले दो वराहश्लोक; और पेरियाऴ्वार् का *तुप्पुडैयारै* से आरम्भ होने वाला तमिऴ पद। तीनों से स्पष्ट होता है कि **प्रपन्न पर अन्तिमस्मृति का बन्धन नहीं**। अन्तिम समय अशक्त होने पर नामसङ्कीर्तन जैसे सम्बद्ध कर्मों का भी अनिवार्य नियम नहीं। वराहपुराण से उद्धृत पहले श्लोक का आशय है: “तीर्थस्थान में अथवा कुत्ते का मांस पकाकर खाने वाले के घर में भी, अन्तिम क्षण स्मृति न रहने पर भी, जिसने पूर्ण चेतना के समय [रक्षामन्त्र] कहा था, वह देह छोड़कर शोकातीत परमगति पाता है।” [मूल श्लोक के संस्कृत अक्षर अत्यन्त विकृत हैं; अनुमान से पूरा पद नहीं बनाया गया है।] तीर्थ तथा दूसरे घर का विरोध पहले सिद्ध किये गये देश-नियमाभाव को दोहराता है। **नष्टस्मृतिरपि** से अन्तिम स्मरण का कथित अनिवार्य बन्धन भी हटता है। महत्त्व पूर्व में चेतनावस्था में किये हुए आत्मसमर्पण का है। वराहचरमश्लोक के दो श्लोकों का प्राप्य पाठ—**स्थिते मनसि सुस्वस्थे शरीरे सति यो नरः। धातुसाम्ये स्थिते स्मर्ता विश्वरूपं च मामजम्॥** तथा **ततस्तं म्रियमाणं तु काष्ठपाषाणसन्निभम्। अहं स्मरामि मद्भक्तं नयामि परमां गतिम्॥** [मूल से सामान्यीकृत]—पहले स्वस्थ इन्द्रियों के समय अजन्मा भगवान् का स्मरण करने को और फिर मृत्यु के समय लकड़ी-पत्थर समान अचेत दशा का वर्णन करते हैं। उनकी व्याख्या अगले पृष्ठ में है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8051,6 +9459,14 @@ y como se **ha dicho** también en los versos tamiles, -
 
 **"तुप्पु डैयार्"** - (पॆरि. तिरु ४-१०-१.) ऎम्ब पाशुरदल्लू सह, **श्लॊल्लुगिरपडिये** - हेळिरुव हागॆ, 
 
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+[Collation needed: the third line's exact reading varies in this corrupted transcription.] “People seek one strong enough to protect them at the moment of exhaustion; although I have no equal qualification to offer, I have reached You because You showed mercy to the elephant. When weakness comes to oppress me I shall be unable to remember You then. Therefore, O Lord reclining on the serpent-bed at Śrīraṅga, I have told You **now** what concerns **that** moment.” The commentary glosses *tuppuḍaiyār* as those possessing power to protect. In real danger, only the Supreme Puruṣottama has the capacity to remove affliction and confer good; the cited remembered saying declares that without Him no one has such power. The singer therefore places his plea now, before the weakness of dying, rather than treating mental concentration at death as his own saving effort. His remaining words are explained on the following page.
+
+<!-- Source PDF p. 125; printed p. 1733. -->
+Periyāḻvār's first word, *tuppuḍaiyār*, means those having the power to protect; in the fullest sense that power belongs to Śrī's Lord alone, not to any other refuge. *Cōrviḍattu* refers to the final moment when bodily faculties cease their operations and a man lies like wood or stone. *Tuṇaiyāvar* expresses the Lord's pledge **अहं स्मरामि मद्भक्तम्**, reinforced by **मा शुचः**: He, rather than the helpless individual, will protect at the hour of distress. *Oppilēṉāyinum* is the admission “though I have no worth or fitness comparable to Yours”—the creature is a bundle of faults, while the Lord is sovereign over every auspicious attribute. Nevertheless **நின்னடைந்தேன்**, “I have reached Your feet,” through absolute trust in His protection. What evidence has the singer that the Lord protects an utterly helpless petitioner? **ஆனைக்கு நீ அருள் செய்தமையால்**: He rescued Gajendra, an elephant, when the animal's anguish and utter want of another refuge came before Him. If the Lord were to demand that the singer likewise call out *at the instant* of bodily collapse, the response would be that wind, bile and phlegm overpower his senses then, preventing deliberate recollection. *Appōtaikk'ippōtē colli vaittēṉ*: he has therefore made his prayer, worship and Dvaya recitation **now**, in the strength of body and senses, in provision for **then**, when these faculties are useless. And why should the Lord accept this earlier prayer as binding? Because He came even from His glorious distant abode to dwell visibly upon Śeṣa at Śrīraṅga, in the midst of the Kāverī, adopting the role of the protector accessible to such souls. The final invocation *Araṅkattaravaṇaip paḷḷiyāṉē* addresses precisely that accessible protective presence.
 </details>
 </details>
 
@@ -8196,6 +9612,22 @@ La Prapanna **no necesita buscar** el **recuerdo** (de Dios) en sus últimos mom
 [[P1734]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 124; मुद्रित पृ. 1732। -->
+वराहवचन का भाव है: “जब मन ठीक था, शरीर स्वस्थ और धातुओं में साम्य था, उस समय उस मनुष्य ने मुझ अजन्मा विश्वरूप को स्मरण किया। अन्त में मृत्यु आने पर वह लकड़ी या पत्थर के समान अचेत पड़ा रह सकता है; **तब मैं स्वयं अपने उस भक्त को स्मरण करके उत्तमगति ले जाता हूँ**।” भगवान् की प्रतिज्ञा अन्तिम क्षण में उसकी अपनी स्मरणशक्ति या वाणी की क्रिया पर निर्भर नहीं। टीकाकार बताते हैं कि देशिक के *अभीतिस्तव* के छठे श्लोक में भी यही अर्थ निरूपित है; विस्तृत व्याख्या के लिए उस स्तोत्र की टीका देखी जा सकती है। *काष्ठ-पाषाण-सन्निभम्* विशेषण से स्पष्ट है कि इन्द्रियों की चेतना बनी रहने को शर्त बनाना ठीक नहीं। इसके बाद पेरियाऴ्वार् का तमिऴ पद उद्धृत है। कन्नड़ लिपि में छपे पाठ से उसका अस्थायी रूप इस प्रकार है—
+
+> துப்புடையாரை அடைவதெல்லாம் சோர்விடத்துத் துணையாவரென்றே  
+> ஒப்பிலேனாகிலும் நின்னடைந்தேன் ஆனைக்கு நீ அருள் செய்தமையால்  
+> எய்ப்பென்னை வந்து நலியும்போதங்கு ஏதும் நானுன்னை நினைக்கமாட்டேன்  
+> அப்போதைக்கிப்போதே சொல்லிவைத்தேன் அரங்கத்தரவணைப் பள்ளியானே॥
+
+[तीसरी पङ्क्ति के अक्षर विशेषतः अस्पष्ट हैं; प्रामाणिक तमिऴ प्रति से मिलान अपेक्षित है।] अर्थ—“जिसमें रक्षा का सामर्थ्य है, लोग क्लान्ति के समय उसी का सहारा लेते हैं। मेरे पास कोई तुल्य योग्यता नहीं, तथापि आपने हाथी पर कृपा की थी, इसलिए आपके पास आया हूँ। जब दुर्बलता मुझे पीड़ित करेगी, उस समय आपका स्मरण करना मुझसे नहीं हो सकेगा। अतः हे श्रीरङ्ग में शेषशय्या पर शयन करने वाले प्रभु! **उस समय** के लिए मैंने **अभी** निवेदन कर दिया है।” *तुप्पुडैयार्* का अर्थ रक्षा करने में समर्थ जन हैं। सब सुख देने और विपत्ति हरने का परम सामर्थ्य केवल पुरुषोत्तम का है; उद्धृत स्मृतिवचन भी कहता है कि उनके अतिरिक्त कोई ऐसा रक्षक नहीं। इसीलिए गायक अन्तिम क्षण की अपनी मानसिक एकाग्रता को मोक्ष का आधार न बनाकर स्वस्थावस्था में ही अपनी प्रार्थना उनके चरणों में रखता है। शेष पद की व्याख्या आगे आती है।
+
+<!-- स्रोत PDF पृ. 125; मुद्रित पृ. 1733। -->
+पेरियाऴ्वार् के **तुप्पुडैयार्** का अभिप्राय है—रक्षा करने का सामर्थ्य रखने वाले। पूर्ण अर्थ में ऐसा सामर्थ्य केवल श्रियःपति के पास है, किसी अन्य शरण में नहीं। *शोर्विडत्तु* वह अन्तिम समय है जब शरीर और इन्द्रियाँ अपना-अपना व्यापार छोड़ देते हैं तथा मनुष्य काष्ठ-पाषाण की भाँति पड़ जाता है। *तुणैयावर्* से **अहं स्मरामि मद्भक्तम्** तथा **मा शुचः** का आश्वासन है: कष्ट के क्षण रक्षक भगवान् स्वयं होंगे, असहाय जीव नहीं। *ओप्पिलेनायिनुम्*—“मुझमें आपके अनुरूप कोई योग्यता नहीं”—इससे जीव अपनी दोषपूर्णता स्वीकार करता है और भगवान् को समस्त कल्याणगुणों का सार्वभौम मानता है। फिर भी **நின்னடைந்தேன்**, “मैंने आपके चरण पकड़े हैं”, कहकर उनकी रक्षा का पूरा विश्वास प्रकट करता है। बिना दूसरी गति वाले प्रार्थी की भगवान् रक्षा करते हैं—इसका प्रमाण **ஆனைக்கு நீ அருள் செய்தமையால்** है: आपने संकटग्रस्त गजेन्द्र हाथी की आर्तता और अनन्यगतित्व देखकर उसे छुड़ाया था। यदि भगवान् कहें कि तुम भी उसी प्रकार अन्तिम वेदना के क्षण पुकारना, तो उत्तर होगा कि तब वात, पित्त और कफ इन्द्रियों पर अधिकार करके स्मरण की क्षमता छीन लेंगे। इसलिए **अप्पोदैक्किप्पोदे शोल्लि वैत्तेन**—मैंने *उस समय* के बदले *अभी*, शरीर-इन्द्रियों के दृढ़ रहते, आपकी शरण लेकर स्तुति तथा द्वयमन्त्रादि कर लिये हैं। भगवान् को पूर्वकृत प्रार्थना स्वीकार क्यों करनी चाहिए? इसीलिए गायक उन्हें **अरङ्गत्तरवणैप् पळ्ळियाने** कहता है: आप दूर के वैभवपूर्ण निवास से आकर कावेरी के बीच श्रीरङ्ग में शेषशय्या पर विराजे, जिससे हमारे जैसे निर्बलों को आपकी रक्षकता प्रत्यक्ष हो।
+</details>
 </details>
 
 ### गद्य-वाक्य-निर्वाहः
@@ -8330,6 +9762,28 @@ La declaración:-
 
 अदऱ्काग उपदेशित्तोम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 126; printed p. 1734. -->
+The source continues that He chose to reveal His divine glory by coming near the devotees in the Kāverī's island shrine. Kulaśekhara Āḻvār conveys the same sentiment through the well-known Sanskrit stanza: **कृष्ण त्वदीयपदपङ्कजपञ्जरान्तमद्यैव मे विशतु मानसराजहंसः। प्राणप्रयाणसमये कफवातपित्तैः कण्ठावरोधनविधौ स्मरणं कुतस्ते॥**—“O Kṛṣṇa, let the royal swan of my mind enter the cage of Your lotus-feet this very day. When the life-breath departs, and phlegm, wind and bile obstruct the throat, how can remembrance of You be possible?” The cage stands for the mind's stable attachment to the Lord's feet rather than its wandering after worldly objects: a bird held in a cage cannot fly hither and thither. Why call the mind a *royal* swan? It rules the other senses; **मन एव मनुष्याणां कारणं बन्धमोक्षयोः** declares it the agent of bondage or release according to its orientation. When it serves the saving direction, it may rightly be called a royal swan. The urgency of *adyaiva*, “today itself,” rests on bodily reality: when the throat is obstructed in death by the humours, the capacity to recall the Lord may disappear. But there is a seeming contrary statement. In the *Śaraṇāgatigadya*, Rāmānuja records the Lord promising that the surrenderer will be illumined or conscious at the body's fall. Does this impose a requirement of final remembrance after all? The commentator now quotes that passage and provides a harmonizing interpretation. Rāmānuja, who received the celebrated teaching through Kāñcīpūrṇa and Varadarāja that final recollection is unnecessary, cannot intend a contradictory requirement here.
+
+<!-- Source PDF p. 127; printed p. 1735. -->
+**Interpretation of the *Śaraṇāgatigadya* at the last moment**
+
+Following Rāmānuja's supplications, Śrī Raṅganātha addresses His devotee, in the wording recovered from the text: **शरीरपातसमये तु केवलं मदीययैव दययातिप्रबुद्धो मामेवावलोकयन्नप्रच्युतपूर्वसंस्कारमनोरथः ...**. [The printed quotation is badly broken; its recoverable expressions are given without fabricating a continuous full quotation.] *Śarīra-pāta-samaye tu*: at the hour of the body's fall; the particle *tu* marks a particular intensification of the Lord's mercy then, or contrasts that helpless stage with normal awareness. *Kevalaṃ madīyayā eva dayayā*: solely by **My own compassion**, requiring no separate person's power or any qualification supplied by the soul. The *eva* indicates exclusion of another cause; the compassion is itself natural to Him. Not even dwelling in an auspicious shrine, worshipping, reciting Dvaya, or intellectually contemplating its meaning is imposed as an auxiliary operation of the dying man. *Atiprabuddhaḥ* may mean illumined as before death, illumined even more deeply, or the recipient of the divine knowledge then about to be bestowed. *Mām eva avalokayan*: seeing **Me alone**, whether through direct manifestation of His auspicious form, through His gracious presentation to awareness, or by a soul's total orientation towards Him. *Eva* excludes an independently desired object. One may also understand the vision of the Lord in all things, as their inseparable inner ruler. The promise describes **what His mercy effects**, not an exam that a weakening devotee has first to pass.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 126; मुद्रित पृ. 1734। -->
+भगवान् ने दिव्य वैभव को केवल दूर न रखकर भक्तों के निकट श्रीरङ्ग में प्रकट किया। कुलशेखर आऴ्वार् भी इस आशय से प्रसिद्ध संस्कृत पद कहते हैं—**कृष्ण त्वदीयपदपङ्कजपञ्जरान्तमद्यैव मे विशतु मानसराजहंसः। प्राणप्रयाणसमये कफवातपित्तैः कण्ठावरोधनविधौ स्मरणं कुतस्ते॥**—“हे कृष्ण! मेरे मन का राजहंस आज ही आपके चरणकमलरूपी पिंजरे में प्रविष्ट हो जाए। प्राणप्रयाण में कफ, वात तथा पित्त कण्ठ रोक देंगे, तब आपका स्मरण कैसे हो सकेगा?” पिंजरे का दृष्टान्त बताता है कि मन अब सांसारिक विषयों में इधर-उधर उड़ने के बदले प्रभुचरणों में स्थिर रहे। उसे साधारण पक्षी नहीं, **राजहंस** क्यों कहा? मन सभी इन्द्रियों का नियामक राजा है; **मन एव मनुष्याणां कारणं बन्धमोक्षयोः** के अनुसार विषयासक्त हो तो बन्धन और भगवदनुरक्त हो तो मोक्ष का सहायक बनता है। ऐसी स्थिति में *मानसराजहंस* नाम उचित है। **अद्यैव** का आग्रह इसलिए है कि देहान्त में श्लेष्म, वात और पित्त से कण्ठ रुक सकता है तथा ईश्वरस्मरण असम्भव हो सकता है। तब एक आपत्ति उठती है: श्रीरामानुज के *शरणागतिगद्य* में अन्तकाल में विशेष ज्ञान अथवा दर्शन का वचन है। क्या वह अन्तिमस्मृति की आवश्यकता बताता है? व्याख्याकार उस गद्य को लेकर सामञ्जस्य दिखाते हैं। काञ्चीपूर्ण और वरदराज की कृपा से प्राप्त अन्तिमस्मृति-अनावश्यकता का प्रसिद्ध सिद्धान्त स्वयं रामानुज अन्यत्र उलट नहीं सकते।
+
+<!-- स्रोत PDF पृ. 127; मुद्रित पृ. 1735। -->
+**अन्तकालसम्बन्धी शरणागतिगद्य-वचन का अर्थ**
+
+रामानुज की प्रार्थनाओं के बाद श्रीरङ्गनाथ का वचन, उपलब्ध अक्षरों से, इस प्रकार पढ़ा जाता है—**शरीरपातसमये तु केवलं मदीययैव दययातिप्रबुद्धो मामेवावलोकयन्नप्रच्युतपूर्वसंस्कारमनोरथः ...**। [मुद्रित श्लोक अत्यन्त टूटा है; अनुपलब्ध शब्द गढ़कर पूर्ण पाठ नहीं दिया जा रहा है।] **शरीरपातसमये तु**—देहपात के समय; *तु* से उस समय विशेष रूप से प्रकट होने वाली कृपा अथवा सामान्य ज्ञान और अशक्त दशा का अन्तर सूचित है। **केवलं मदीययैव दयया**—केवल **मेरी अपनी दया से**, न किसी अन्य की सहायता से, न जीव की उस समय की योग्यता से। *एव* अन्य कारणों का निषेध करता है; दया भगवान् का स्वाभाविक गुण है। इसका अर्थ यह भी है कि उस क्षण विशेष तीर्थ में रहना, पूजा, द्वयोच्चारण या उसके अर्थ का बौद्धिक अनुसंधान जीव के नए अनिवार्य कर्तव्य नहीं हैं। **अतिप्रबुद्धः** का अर्थ देहत्यागपूर्व ज्ञान के समान प्रकाशित होना, उससे भी विशेष प्रकाश पाना अथवा आगे मिलने वाले दिव्य ज्ञान का अधिकारी बनना हो सकता है। **मामेवावलोकयन्**—केवल मुझे देखता हुआ; इसका अर्थ भगवान् का दिव्यमङ्गलविग्रह साक्षात् देखना, उनके अनुग्रह से उन्हें चेतना में उपस्थित पाना, अथवा अपना सम्पूर्ण अभिमुखीकरण उन्हीं की ओर रखना है। *एव* दूसरे स्वतन्त्र प्रयोजन का निषेध करता है। सब वस्तुओं को उनके अन्तर्यामी परमात्मा का विशेषण मानकर सबमें उन्हीं को देखना भी सम्भव अर्थ है। यह वचन **भगवत्कृपा का फल** बताता है, न कि मरणासन्न भक्त को पहले उत्तीर्ण करनी पड़ने वाली परीक्षा।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8393,6 +9847,21 @@ que **no estaría en conflicto** con los versos **citados** anteriormente.
 
 [[P1736]]
 
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 128; printed p. 1736. -->
+The commentary recalls the saying **वृक्षे वृक्षे च पश्यामि चीरकृष्णाजिनाम्बरम्**, in which the observer sees Rāma, clad in bark and deer-skin, in every tree: to see the Lord alone is thus compatible with seeing everything as qualified by His presence. *Apracyuta-pūrva-saṃskāra-manorathaḥ* means that the earlier scripturally established impression—“the Lord alone is the supreme goal”—and the longing born from that conviction remain unfallen. Bodily pain at departure cannot dislodge this disposition, nor can attachment to the family and other relations overpower the surrenderer. The passage from the *Gadya* must accordingly be interpreted **without contradiction** to the *Śrībhāṣya*, the cited Varāha statements and Periyāḻvār's Tamil teaching. All those witnesses deny the necessity for the surrenderer to perform a final effort of recollection; it is implausible that Rāmānuja secretly reversed this principle in the *Gadya*. The Lord's words indicate a condition He establishes by grace, not a further means to be achieved by the dying individual. The author observes that several teachers offer slightly different ways of reconciling the language. He proposes first to set out one interpretation and the difficulties following it, then another. The analysis therefore does not terminate on this page; it extends into the next section of the source.
+
+<!-- Source PDF p. 129; printed p. 1737 [scan numeral irregular]. -->
+**A proposed interpretation of the *Gadya*, and the difficulty it entails**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- स्रोत PDF पृ. 128; मुद्रित पृ. 1736। -->
+**वृक्षे वृक्षे च पश्यामि चीरकृष्णाजिनाम्बरम्** वचन का स्मरण कराया गया है—जिस प्रकार हर वृक्ष में वल्कल और मृगचर्मधारी राम ही दिखाई पड़ते हैं, उसी प्रकार सबको भगवान् के अपृथक्सिद्ध विशेषण के रूप में देखकर *मामेव* का अर्थ लगाया जा सकता है। **अप्रच्युत-पूर्वसंस्कार-मनोरथः** का तात्पर्य है कि शास्त्राधारित पूर्वसंस्कार—“सर्वेश्वर ही परम प्राप्य हैं”—और उससे उत्पन्न भगवत्प्राप्ति की उत्कण्ठा नष्ट नहीं होती। देहत्याग का कष्ट न उस भावना को गिराता है, न कुटुम्बादि से लगाव उसे दबा सकता है। अतः गद्यवाक्य का अर्थ **श्रीभाष्य, वराहवचन और पेरियाऴ्वार् के तमिऴ उपदेश से विरोध रहित** करना चाहिए। वे सभी प्रपन्न को अपने प्रयत्न से अन्तिमस्मृति करना अनिवार्य नहीं मानते; स्वयं रामानुज गद्य में विपरीत निर्णय नहीं दे सकते। यहाँ भगवान् द्वारा अपनी कृपा से उत्पन्न की गयी दशा का वर्णन है, न मरणासन्न व्यक्ति का अतिरिक्त साधन। व्याख्याकार कहते हैं कि विभिन्न आचार्य इसका सामञ्जस्य अलग-अलग प्रकार से बताते हैं। पहले एक मत और उससे उठने वाली अनुपपत्ति, फिर दूसरा अर्थ स्पष्ट किया जाएगा। अतः यह विवेचन अगले पृष्ठों में चलता है।
 </details>
 </details>
 
@@ -8531,6 +10000,19 @@ Algunos ācāryas **interpretan** de la siguiente manera:-
 स्मृतियुम् तऩक्कु वेण्डुमॆऩ्ऱु इवऩ् केट्टिरुन्दाल् इवऩुक्कु
 अदै सादित्तुक् कॊडुप्पाऩॆऩ्ऱदागुम्. ऎल्लोरुक्कुम् न्दिम स्मृति वेण्डुमॆऩ्बदिल्लै.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The commentator now examines what certain teachers have said in order to make the *Śaraṇāgatigadya* agree with statements denying any obligation to remember at death. The proposal is this: the Varāha passage and **नष्टस्मृतिरपि**, “even with memory lost,” describe surrenderers who did **not** ask for last recollection as a fruit of their surrender. The *Gadya*'s language of final illumination and looking at the Lord, by contrast, addresses the surrenderer who **did** ask, at the very time of *bhara-nyāsa*, for final recollection as one of its gifts. Such a soul would receive the requested final cognition; one who had not requested it would be exempt from its requirement. On this reading the two groups of passages would, at first appearance, refer to different persons and cease to contradict each other.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ 129; मुद्रित पृष्ठ 1733। -->
+**गद्यवाक्य की एक अन्य व्याख्या और उसकी अनुपपत्ति**
+
+अब टीकाकार उस अर्थ का परीक्षण करते हैं जिसे कुछ आचार्यों ने *शरणागतिगद्य* और अन्तिम समय के स्मरण की अनिवार्यता का निषेध करनेवाले प्रमाणों में सामञ्जस्य स्थापित करने के लिए प्रस्तुत किया था। उनका अभिप्राय इस प्रकार है। वराह-वचन में **नष्टस्मृतिरपि**—‘स्मृति नष्ट हो जाने पर भी’—इत्यादि पदों से उन प्रपन्नों का विषय बताया गया है जिन्होंने भरन्यास करते समय अन्तिम स्मृति की प्राप्ति को उसके फल के रूप में नहीं माँगा। दूसरी ओर गद्य में श्रीभगवान् का अत्यन्त स्पष्ट होकर दर्शन देना और अन्तिम काल में उन्हीं का अवलोकन करना उन प्रपन्नों के सम्बन्ध में कहा गया है जिन्होंने भरन्यास करते समय अन्तिम स्मृति को भी उसका फल मानकर उसकी प्रार्थना की। इस मत के अनुसार जिन लोगों ने उसे माँगा, उन्हें वह अन्तिम स्मृति अवश्य प्राप्त होती है; जिन लोगों ने नहीं माँगा, उनके लिए उसकी आवश्यकता नहीं रहती। दोनों प्रमाणों का विषय अलग-अलग ठहराकर विरोध दूर करने का यह एक प्रयत्न है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8588,6 +10070,25 @@ porque **se ha dicho** -
 > "Cualquiera que **sea** el objeto que uno **piense**  
 > En el momento en que uno **deja** el cuerpo de uno   
 > Eso solo **se alcanzará** (después de la **muerte**) ".
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'जो मनुष्य, जब उसका मन अपनी सामान्य दशा में हो, जब शरीर विशीर्ण न हुआ हो, और जब शरीर के मूल घटक (धातु) पूर्ण सन्तुलन में हों, उस मुझ का ध्यान करता है जिसका शरीर जगत् है और जो कर्मजन्य जन्मों के अधीन नहीं—उस मनुष्य को, जब वह अपने मरण-क्षणों में काष्ठ के कुन्दे अथवा पत्थर के टुकड़े के समान पड़ा हो, मैं अपना भक्त मानकर उसका स्मरण करता हूँ और उसे परम अवस्था की प्राप्ति की ओर ले जाता हूँ,'
+
+और जैसा तमिल पद्यों में भी कहा गया है—
+
+'हे प्रभो, जो श्रीरङ्गम् में आदिशेष पर शयन करते हैं! मनुष्य किसी बलवान् की शरण इसलिए लेता है कि वह विपत्ति में पड़ने पर उसका सहारा प्राप्त कर सके; यद्यपि मैं आपके उन भक्तों के समान नहीं हूँ जो आपकी सहायता माँगना जानते हैं, तथापि मैं आपके पास आता हूँ, क्योंकि आप उस हाथी पर भी कृपालु हुए थे; जब मरण-क्षण की क्लान्ति आ जाएगी, तब मैं आपका स्मरण करने में समर्थ न हो सकूँगा। अतएव मैं आपसे, अभी से ही, यह प्रार्थना करता हूँ कि उस समय आप मेरी रक्षा के लिए आ जाएँ,'
+
+जैसा इन वचनों में कहा गया है, प्रपन्न को अपने अन्तिम क्षणों में भगवान् के स्मरण की खोज अपने किसी प्रयत्न से करने की आवश्यकता नहीं है।
+
+अन्तिम स्मृति (अन्तिम प्रत्यय)
+
+यह कथन—
+
+'शरीर का त्याग करते समय, तुम मेरी कृपा से अपनी बुद्धि के पूर्ण अधिकार में रहोगे; तुम्हें मेरा दर्शन होगा और तुम्हें अपनी समस्त पूर्व स्मृतियाँ तथा मोक्ष की अभिलाषाएँ प्राप्त रहेंगी'
+
+—इस कथन की भी व्याख्या ऐसी रीति से की जानी चाहिए जो उपर्युक्त उद्धृत पद्यों के विरुद्ध न हो।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8679,6 +10180,44 @@ porque **se ha dicho** -
 अहं स्मरामि ऎऩ्ऱबडि नाऩे अन्द समयम् मऱवामलिरुन्दु वेऱु कारणमिऩ्ऱि तयैयिऩालेये अन्तिम स्मरणत्तै उण्डु पण्णुवेऩ् आगैयिऩाल् अन्द स्मरणम् वेऱु विषयमागिल् ऎम्बॆरुमाऩैप् पॆऱत् तडैयागुमे यॆऩ्ऱु अञ्ज वेण्डा.  
 अदऩालेये ऐदिह्यत्तिल् ऎम्बॆरुमाऩार् 'उपायत्तुक्कुप्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+But that interpretation does not adequately explain the Lord's unfailing protection. The expression in the *Gadya*, understood as **अतिप्रबुद्धो मामेवावलोकयन्**, makes final God-directed awareness conditional on a separate item expressly requested at surrender. A new question then arises about the surrenderer who omitted such a request. The source introduces its own word-by-word explanation of the Tamil sentence, saying “the last cognition in any embodied person is not without an object.” It is not possible for a final mental state to be absolutely *nirviṣaya*, free from any object whatsoever. If it is not about Bhagavān, it must concern something other than Him. The next page follows the unwelcome consequence of the proposal from the Gītā's account of the thought present at death.
+
+<!-- Source PDF p. 130; printed p. 1738. -->
+The Tamil argument is: *oru śarīrattilum antima-pratyayam nirviṣayam āhāmaiyāl; idu bhagavad-vyatirikta viṣayattilē pōmāgil, ‘yaṃ yaṃ vāpi smaran bhāvam’ enkiṟa kaṇakkilē viparīta-phalamām*. The commentary glosses each part. Whatever body an individual has taken, the cognition with which he finally departs cannot lack an object; it will be directed towards some item. Suppose a prapanna who had not requested a final recollection of Bhagavān thinks instead of an object other than the Lord. Under an unrestricted reading of Bhagavadgītā 8.6 the result would be appropriate to that remembered object and contrary to the liberation promised the surrenderer. The Gītā verse is:
+
+> यं यं वापि स्मरन् भावं त्यजत्यन्ते कलेवरम्।  
+> तं तमेवैति कौन्तेय सदा तद्भावभावितः॥
+
+“O son of Kuntī, whatever condition one recalls as one relinquishes the body, one reaches that very kind of condition, the mind having been continually coloured by it.” *Antē* means at the end of life; *smaran* means recollecting; *kalevaram tyajati* means abandoning the body. In the traditional illustration Bharata's mind fixed itself upon a young deer and he received a deer's birth. If the proposed distinction between those who requested and did not request final remembrance were accepted without limit, the latter might receive a comparable worldly result and lose release. That is why the suggestion, although devised to reconcile two sayings, gives rise to a stronger contradiction.
+
+<!-- Source PDF p. 131; printed p. 1739. -->
+The second half of Gītā 8.6 is unpacked. *Sadā tadbhāva-bhāvitaḥ* describes the longstanding tendency of the meditator's mind towards a certain form of object; *taṃ tam evaiti* signifies attainment of a condition or body of the appropriate form. It does not say that the individual soul becomes the numerically identical substance of the remembered deer. Bharata acquired a deer-body, not absolute identity with the particular animal on which his mind had settled. The same care is required when the Lord says that a person remembering Him “attains My state”: this language must not be converted into a thesis of the soul's substance-identity with Brahman, as some rival interpreters propose. This aside is not the principal argument here, but clarifies what the Gītā verse actually means.
+
+Does “whatever state” apply indiscriminately to **every** spiritual seeker? The *Śrībhāṣya* tradition, according to this Kannada commentary, locates it among **three types of practitioners of bhakti-yoga**: those who wish for material enjoyments or powers, those who desire the experience of the individual self, and those who desire Bhagavān Himself. Its prescription therefore concerns practitioners whose meditation is the adopted means to their respective goals, not a person who has surrendered and placed the independent burden of liberation upon the Lord. Imagine that such a surrenderer did not explicitly request final recollection and his final mental object were the cow belonging to his household. To require a cow-birth by Gītā 8.6 would cancel God's undertaking of mokṣa. That result is the *anupapatti*, the unacceptable consequence, of the proposal on the preceding page. The discussion now puts forward what the author takes to be the appropriate interpretation.
+
+<!-- Source PDF p. 132; printed p. 1740. -->
+**The interpretation the commentator accepts**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+किन्तु टीकाकार कहते हैं कि इस प्रकार का समाधान यथार्थ नहीं है। गद्य के **अतिप्रबुद्धो मामेवावलोकयन्** इत्यादि शब्दों में अन्तकालीन भगवत्स्मृति को केवल प्रार्थना करनेवाले एक विशेष वर्ग तक सीमित कर देने से उन शरणागतों का क्या होगा जिन्होंने वैसी प्रार्थना नहीं की? अन्तिम समय में मन में उत्पन्न होनेवाला प्रत्यय बिना किसी विषय के नहीं हो सकता। यदि उसका विषय भगवान् न हों, तो किसी दूसरी वस्तु का स्मरण अवश्य होगा। इस पर भगवद्गीता का यह वचन सामने आता है कि देहत्याग के समय स्मरण किए हुए भाव के अनुरूप गति होती है। अगला पृष्ठ इसी कठिनाई को खोलकर समझाता है।
+
+<!-- मूल पीडीएफ पृष्ठ 130; मुद्रित पृष्ठ 1738 [मुद्रित अङ्कों में अस्पष्टता]। -->
+मूल तमिल वाक्य का आशय है—किसी भी देह में रहनेवाले प्राणी का अन्तिम प्रत्यय निर्विषय नहीं होता। यदि अन्तिम प्रत्यय भगवद्विषयक न होकर भगवान् से भिन्न किसी वस्तु का विषय ग्रहण करे, तो **यं यं वापि स्मरन् भावम्** इस गीता-वचन के अनुसार विपरीत फल प्राप्त होने की सम्भावना खड़ी होगी। ‘निर्विषय’ का अर्थ है, किसी भी पदार्थ का विषय न होना; ऐसी अन्तिम चेतना की कल्पना नहीं की जा सकती। जिस प्रपन्न ने अन्तिम भगवत्स्मृति को पृथक् फल के रूप में नहीं माँगा, उसके मन का विषय यदि अन्य पदार्थ बन जाए, तो क्या उसे उस पदार्थ के अनुकूल दूसरी जन्मगति मिलेगी? टीकाकार भरत के मृगशावक-स्मरण का प्रसिद्ध दृष्टान्त प्रस्तुत करते हैं।
+
+> यं यं वापि स्मरन् भावं त्यजत्यन्ते कलेवरम्।  
+> तं तमेवैति कौन्तेय सदा तद्भावभावितः॥
+
+अर्थ—‘हे कौन्तेय! कोई व्यक्ति देहत्याग के अन्त में जिस-जिस भाव का स्मरण करते हुए शरीर छोड़ता है, उसी के अनुरूप स्थिति को प्राप्त होता है; क्योंकि उसका चित्त निरन्तर उसी भाव से भावित रहा है।’ **अन्ते** अर्थात् देहावसान के समय; **स्मरन्** अर्थात् स्मरण करता हुआ; **कलेवरं त्यजति** अर्थात् शरीर को छोड़ता है। भरत ने अन्तिम समय में मृगशावक को स्मरण किया, इसलिए उन्हें मृगजन्म प्राप्त हुआ। यदि उपर्युक्त मत को बिना भेद किए प्रपन्न पर भी लागू करें, तो शरणागत को मोक्ष के स्थान पर कोई दूसरा जन्म मिल सकता है। इस प्रकार विरोध मिटाने के उद्देश्य से की गई कल्पना स्वयं भगवान् के रक्षण-वचन से विरोध उत्पन्न कर देती है।
+
+<!-- मूल पीडीएफ पृष्ठ 131; मुद्रित पृष्ठ 1739। -->
+गीता-वचन के उत्तरार्ध में **सदा तद्भावभावितः** का अर्थ है—जिसका चित्त बहुत समय से एक विशेष भाव या विषय के संस्कार से युक्त रहा हो। **तं तमेवैति** में उस प्रकार के भाव के अनुकूल जन्म या स्थिति की प्राप्ति बताई गई है; स्मरण में आई हुई वस्तु के साथ आत्मा का वस्तुगत तादात्म्य नहीं। भरत मृगशावक का स्मरण करके मृगशरीर को प्राप्त हुए; यह नहीं कि उनकी आत्मा उसी स्मरण किए हुए मृग की वस्तुसत्ता बन गई। इसी प्रकार **मामेव स्मरन् मद्भावं याति** इत्यादि भगवद्वचन में ‘मेरे भाव को प्राप्त होता है’ सुनकर आत्मा और परमात्मा का स्वरूपैक्य प्रतिपादित करना, जैसा कुछ अन्य दार्शनिक करते हैं, युक्त नहीं। यहाँ यह मुख्य प्रतिपाद्य नहीं है, परन्तु गीता-वचन की व्याख्या करते समय इसका निरूपण आवश्यक है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8780,6 +10319,25 @@ que **adoptan** Bhakti como medios
 y **se produce** por su propio esfuerzo;  
 Pero en el caso de la Prapanna,  
 El **recuerdo sale** solo de la gracia del Señor).
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इसकी व्याख्या इस प्रकार की जानी चाहिए। कुछ आचार्य इस प्रकार व्याख्या करते हैं—
+
+'शरणागतिगद्य में किया गया कथन उन प्रपन्नों पर लागू होता है जिन्होंने प्रपत्ति करते समय अपने अन्तिम क्षणों में भगवान् के स्मरण की भी याचना की थी।'
+
+यह व्याख्या अग्रलिखित कारण से स्वीकार नहीं की जा सकती—शरीर का त्याग करते समय कोई न कोई अन्तिम विचार अवश्य होगा, और उस विचार का कोई न कोई विषय अवश्य होगा। यदि जिस विषय का चिन्तन किया जाए वह भगवान् से भिन्न हो, तो वह संकटपूर्ण हो जाएगा, क्योंकि कहा गया है—
+
+'मनुष्य शरीर छोड़ते समय जिस भी विषय का चिन्तन करता है—मृत्यु के पश्चात् वह केवल उसी को प्राप्त करता है।'
+
+अतएव हमें यह निष्कर्ष निकालना पड़ता है कि यदि मनुष्य ने स्वतन्त्र साधन के रूप में प्रपत्ति की है, तो चाहे उसने प्रपत्ति करते समय अपने अन्तिम क्षणों में भगवान् के स्मरण की याचना की हो अथवा न की हो, उसे वह स्मरण प्राप्त होगा, जैसा गद्य में कहा गया है। यह व्याख्या कुछ आचार्यों को अभीष्ट है।
+
+संस्कृत तथा तमिल के उन उपर्युक्त उद्धृत पद्यों में, जहाँ अन्तिम स्मृति को आवश्यक घोषित नहीं किया गया, तात्पर्य यह है कि प्रपन्न के लिए अन्तिम स्मृति उपाय के रूप में उसके अपने प्रयत्न से सम्पादित की जाने वाली वस्तु के रूप में विहित नहीं है। गीता के अष्टम अध्याय में, तथा उस श्लोक में जो कहता है—
+
+'जिन भगवान् को योगीजन शरीर छोड़ते समय प्रयत्नपूर्वक अपने मन में धारण करते हैं—उन भगवान् को मन में धारण करके भीष्म ने अपना शरीर त्यागा। क्या वे अपनी भक्ति अथवा उपासना का फल प्राप्त करने वाले नहीं थे?'
+
+जो भक्ति को साधन के रूप में ग्रहण करते हैं, उनके लिए अन्तिम स्मृति उपाय के रूप में आती है और वह उनके अपने प्रयत्न से आती है; किन्तु प्रपन्न के विषय में, वह स्मृति केवल भगवान् की कृपा से आती है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8909,6 +10467,59 @@ El **recuerdo sale** solo de la gracia del Señor).
 
 योगिगळु तम्म प्राण वियोगवु एर्पडुव कालदल्लि प्रयत्न पूर्वकवागि याव भगवंतनन्नु तम्म मनस्सिनल्लिट्टु ध्यान माडुत्तारो, आ हरियन्नु तन्नॆदुरिगॆ प्रत्यक्षवागि नोडिकॊंडे भीष्मरु प्राणवन्नु बिट्टरु. अवरु योगद फलवन्नू पडॆदरु. स्वयत्न पूर्वकवाद अंतिम स्मृतियु योगिगळिगॆ बेकॆंबुदु ई श्लोकद तात्पर्य.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Instead of assigning the *Gadya* to a specially favoured subgroup that asked for an extra reward, the commentator begins from its own words. The person in view is a **svatantra-prapatti-niṣṭha**: one for whom *bhara-nyāsa*, the entrusting of the burden, is the independent saving means. This is distinguished from one who performs an act of surrender merely as a subsidiary part of *bhakti*-discipline. The Tamil wording says that, just as the *Gadya* declares, **final cognition directed towards Bhagavān necessarily comes to the independently surrendered person**. The word “necessarily” here is explained by the next clause: it comes **through the grace of the Lord**, not as another indispensable effort to be accomplished by the soul. The Varāha saying **अहं स्मरामि मद्भक्तम्** shows the extraordinary affection that causes the Lord Himself to bring about this favourable consciousness. He has accepted the soul as His own responsibility and delights in succouring it when departure approaches.
+
+The sixth verse of Vedānta Deśika's *Abhītistava* is cited through the expression **स्वयं विहितसंस्कृतिः**: the Lord Himself establishes the needed disposition. A condition of the devotee is thereby effected by the protector without having to be separately produced by the devotee's straining faculties. The phrase from the *Gadya*, “by My mercy alone,” will be crucial to this reading. Yet there remains a serious question. Does a positive assertion that final recollection comes through divine grace conflict with the Varāha verses and the passages that expressly contemplate its loss? Both sets of declarations seem general. The next two pages distinguish the **effortful recollection prescribed as a means to the meditative practitioner** from a **Lord-given cognition occurring for the surrendered person**, a difference sufficient to preserve both statements.
+
+<!-- Source PDF p. 133; printed p. 1741. -->
+A number of discerning teachers in the established tradition, the commentator says, have adopted the following reconciliation. The evidence beginning **नष्टस्मृतिरपि** includes the Varāha promise **अहं स्मरामि मद्भक्तम्**; these teach that the independently surrendered devotee need not produce the final recollection as **a saving act of his own**. In contrast, Bhagavadgītā chapter eight and the *Śāntiparvan* passage describing Bhīṣma's withdrawal of breath concern people for whom disciplined meditation is the means and who are accordingly enjoined to perform remembrance by their **own exertion**. The Sanskrit excerpt from the Bhīṣma story begins **यं योगिनः प्राणवियोगकाले यत्नेन चित्ते विनिवेशयन्ति ...**: it speaks of the Lord whom yogins place in their mind with effort when breath is about to depart. These are instructions to those whose upāsanā is accomplished through continued practice. One cannot remove the explicit word *yatnena*, “by effort,” and impose the passage upon a different class whose protection rests on *prapatti*.
+
+This explanation follows a distinction of means, not a denial of either authority. As for the surrendered person's actual final God-directed cognition, the Lord may bestow it without turning it into an obligation. The *Gadya* speaks of His mercy creating that condition, while *Varāha* denies the requirement that the helpless soul actively remember for salvation. The author attributes the interpretation to teachers whose examination of the received teaching has been careful. It protects the distinctive nature of the bhakti-practitioner's spiritual discipline on the one hand, and the independently surrendered person's dependence on the Lord on the other. The details of the meditative references are explained more fully on the following page.
+
+<!-- Source PDF p. 134; printed p. 1742. -->
+The *Sāraprakāśikā* and *Sāravivaraṇa*, according to the commentary, cite Bhagavadgītā 8.13 as the pertinent statement:
+
+> ओमित्येकाक्षरं ब्रह्म व्याहरन्मामनुस्मरन्।  
+> यः प्रयाति त्यजन्देहं स याति परमां गतिम्॥
+
+“One who, uttering the single syllable Oṃ, which denotes Brahman, and remembering Me, goes forth abandoning the body, reaches the supreme destination.” *Oṃ* is the single-syllabled expression of the supreme Brahman; *vyāharan* means pronouncing it, and *mām anusmaran* consciously fixing thought on the Lord. For the *upāsaka* described by the verse, these belong to the course of practice leading to the unsurpassed, nonreturning condition, freed from the material world and made fit for likeness in divine condition to the Lord without erasing the individual self.
+
+The related Bhīṣma verse is explained word by word. *Yoginaḥ* are those practising upāsanā. *Prāṇa-viyoga-kāle* is the hour when the five vital functions separate from the body. *Yatnena* is their own intentional exertion; *citte viniveśayanti* is installing that Lord in their minds. The latter part depicts Bhīṣma beholding Hari before him and letting go his breath, possessed of the fruit for which he had disciplined himself. The example thus shows the required final concentration for the **meditator**, not an extra saving performance on top of an independent *bhara-nyāsa*. The contrary Varāha teaching contemplates the surrenderer who is like stone or timber and cannot exercise his faculties. The commentator preserves both without attributing incompatible intentions to the same scriptural tradition. That is the chief purport of the preceding distinction.
+
+<!-- Source PDF p. 135; printed p. 1743 [scan numeral irregular]. -->
+The point can be verified in Rāmānuja's *Śaraṇāgatigadya* itself, rather than relying only on an outside distinction. The Lord says **केवलं मदीययैव दयया**—“by My mercy **alone**”—and then describes the soul as greatly illuminated and seeing Him. The opening *kevalam* rules out an auxiliary operation by the dying person. The emphatic *eva* in *madīyayā eva* rules out independent assistance from anyone else. No feat of recollection performed by one's debilitated speech, breath or mind is being introduced as necessary. The Lord is the one who acts; final cognition, when bestowed, is the result of His intense affection towards the soul that has surrendered. That is why the *Gadya* cannot be read as making the person's own effort a second means of release.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+फिर पूछा जाता है: क्या **यं यं** कहने से यह नियम सभी साधकों पर, बिना किसी अधिकारिभेद के, समान रूप से लागू होता है? टीकाकार के अनुसार श्रीभाष्य की परम्परा इस प्रसङ्ग को भक्तियोग के तीन प्रकार के अधिकारियों में समझाती है—भोग अथवा ऐश्वर्य चाहनेवाले, जीवात्मानुभव चाहनेवाले तथा स्वयं भगवान् की प्राप्ति चाहनेवाले। इन सबके लिए उपासना उनकी उपयुक्त साधना है। यहाँ बताए गए प्रयत्नपूर्वक अन्तिम ध्यान के नियम को, भगवान् पर स्वतन्त्र रूप से रक्षणभार रख देनेवाले प्रपन्न पर भी उसी रीति से आरोपित नहीं करना चाहिए। यदि उस प्रपन्न ने अन्तिम स्मृति को फल के रूप में नहीं माँगा और देहत्याग के समय अपने घर की गाय का ही विचार कर लिया, तो उक्त सामान्यीकरण से उसे गो-जन्म प्राप्त होना पड़ेगा और भगवदाश्रित मोक्ष रुक जाएगा। यही उस मत की अनुपपत्ति है। इसलिए अब गद्यवाक्य का उचित अर्थ बताया जाता है।
+
+<!-- मूल पीडीएफ पृष्ठ 132; मुद्रित पृष्ठ 1740। -->
+**गद्यवाक्य का अभिमत अर्थ**
+
+गद्य के अपने शब्दों के अनुसार, **स्वतन्त्र-प्रपत्ति-निष्ठ**—अर्थात् जिसने भरन्यास को स्वयं स्वतन्त्र उपाय मानकर किया है, भक्तियोग का मात्र एक अङ्ग मानकर नहीं—उसके लिए भगवान् को विषय बनाकर अन्तिम प्रत्यय अवश्य आता है। इस ‘अवश्य’ का आशय यह नहीं कि उसे साधक अपने देह-मन के परिश्रम से उत्पन्न करता है। वह **सर्वेश्वर की कृपा से** आता है। वराहचरमश्लोक में **अहं स्मरामि मद्भक्तम्**—‘मैं अपने भक्त का स्मरण करता हूँ’—इस भगवान् की प्रगाढ़ भक्तवत्सलता को प्रकाशित करता है। प्रभु ने प्रपन्न का रक्षणभार स्वीकार किया है; इसलिए उसके देहवियोग का अवसर आने पर वही आवश्यक उपकार करते हैं।
+
+श्रीवेदान्तदेशिक के *अभीतिस्तव* के छठे श्लोक का **स्वयं विहितसंस्कृतिः** पद भी यही प्रतिपादित करता है कि भगवान् स्वयं अपेक्षित संस्कार अथवा अनुकूल मनोवृत्ति को सम्पन्न कराते हैं। प्रपन्न को अपने क्षीण होते इन्द्रियसमूह से उसे पृथक् बनाना नहीं पड़ता। फिर एक प्रश्न रह जाता है। यदि प्रभु अन्तकाल में भगवत्स्मृति स्वयं उत्पन्न कराते हैं, तो **नष्टस्मृतिरपि** इत्यादि कथन—जो अन्तिम स्मृति के बिना भी रक्षण का आश्वासन देते हैं—कैसे संगत होंगे? गद्य और वराह-वचनों का स्वर सामान्य दिखाई देता है। इसका समाधान अगली चर्चा में अन्तिम स्मरण के **स्वप्रयत्नरूप साधन** और भगवान् के **कृपाजनित अनुग्रह** में भेद करके किया जाता है।
+
+<!-- मूल पीडीएफ पृष्ठ 133; मुद्रित पृष्ठ 1741। -->
+कुछ विवेकी पूर्वाचार्यों ने दोनों वचनों का सामञ्जस्य इस प्रकार किया है। **नष्टस्मृतिरपि** और **अहं स्मरामि मद्भक्तम्** से यह बताया गया है कि स्वतन्त्र प्रपत्ति करनेवाले को अपना अन्तिम स्मरण स्वयं उत्पन्न करके उसे मोक्षोपाय बनाना आवश्यक नहीं। दूसरी ओर गीता के आठवें अध्याय तथा महाभारत के शान्तिपर्व में भीष्म के प्राणत्याग सम्बन्धी वचन प्रयत्नपूर्वक उपासना करनेवालों के लिए हैं। वहाँ साधक को अपनी साधना के नियमानुसार अन्तकाल में भगवान् का ध्यान करना है। भीष्मप्रसङ्ग का उद्धृत पद है **यं योगिनः प्राणवियोगकाले यत्नेन चित्ते विनिवेशयन्ति …**—‘जिस परमात्मा को योगी प्राणवियोग के समय प्रयत्नपूर्वक चित्त में स्थापित करते हैं …।’ यहाँ **यत्नेन**, ‘अपने प्रयत्न से’, शब्द स्वयं अधिकारिभेद स्पष्ट कर देता है। ऐसे प्रयत्न की आज्ञा को उस प्रपन्न पर नहीं थोपा जा सकता जिसने मुक्तिदायित्व का भार भगवान् को सौंप दिया है।
+
+इस व्याख्या में किसी प्रमाण को अस्वीकार नहीं किया गया। भक्तियोगी के लिए उपासना, अभ्यास तथा उसके अनुकूल अन्तिम चित्तैकाग्रता अपने-अपने स्थान पर हैं। प्रपन्न के लिए प्रभु की प्रतिज्ञा और उनका दयामय रक्षण अपने स्थान पर है। गद्य के अनुसार अन्तिम भगवद्विषयक चेतना भगवान् की कृपा से मिल सकती है; वराह-वचन उसके मोक्ष हेतु प्रपन्न के स्वतन्त्र अन्तिम प्रयत्न की अनिवार्यता का निषेध करते हैं। इस भेद को समझे बिना दोनों प्रकार के अधिकारी एक मान लेने से ही विरोध प्रतीत होता है। अगला पृष्ठ गीता और भीष्मप्रसङ्ग के शब्दों की व्याख्या करता है।
+
+<!-- मूल पीडीएफ पृष्ठ 134; मुद्रित पृष्ठ 1742। -->
+टीका में *सारप्रकाशिका* तथा *सारविवरण* के आधार पर भगवद्गीता 8.13 को उद्धृत किया गया है:
+
+> ओमित्येकाक्षरं ब्रह्म व्याहरन्मामनुस्मरन्।  
+> यः प्रयाति त्यजन्देहं स याति परमां गतिम्॥
+
+अर्थ—‘जो व्यक्ति “ओम्” इस एकाक्षर ब्रह्म का उच्चारण करता हुआ, मेरा स्मरण करता हुआ शरीर त्यागकर प्रस्थान करता है, वह परम गति को प्राप्त होता है।’ **ओम्** परमब्रह्म का एकाक्षर द्योतक है; **व्याहरन्** उसका उच्चारण करता हुआ; **मामनुस्मरन्** भगवान् में चित्त लगाकर उनका स्मरण करता हुआ। यहाँ वर्णित उपासक अपनी साधना के अनुकूल ऐसा अन्तिम स्मरण करता है। ‘परम गति’ सांसारिक पुनरागमन से रहित परमप्राप्ति है; इससे जीवात्मा का भगवान् में वस्तुगत विलय समझना नहीं चाहिए। उसकी अपनी सत्ता रहते हुए उसे भगवत्सम्बन्धी उत्कृष्ट अवस्था की प्राप्ति होती है।
+
+भीष्म के प्रसङ्ग में **योगिनः** उपासना करनेवालों को कहते हैं; **प्राणवियोगकाले** वह समय है जब शरीर से प्राण अलग होता है; **यत्नेन** उनकी अपनी साधनाजन्य चेष्टा है; **चित्ते विनिवेशयन्ति** भगवान् को अपने मन में स्थापित करते हैं। भीष्म ने सम्मुख स्थित हरि का अवलोकन करते हुए प्राण छोड़े; उपासना की परिपक्वता का यह दृष्टान्त है। इससे यह सिद्ध नहीं होता कि स्वतन्त्र भरन्यास करनेवाले के ऊपर भी अन्तिम स्मरण का कोई दूसरा अनिवार्य साधन निर्धारित हो गया है। वराह-वचन में तो लकड़ी या पत्थर के सदृश निष्क्रिय, स्मृति से रहित हो गए शरणागत के विषय में भी रक्षण कहा गया है। इसलिए एक वचन उपासक के प्रयत्नविषयक है, और दूसरा भगवान् की कृपाविषयक—यही इन प्रमाणों का अभिप्राय है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8935,6 +10546,11 @@ El **recuerdo sale** solo de la gracia del Señor).
 <details><summary>Español</summary>
 
 "Kevalam madiya dayaya" **son** las palabras de Śrī Rāmānuja.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'केवलं मदीयदयया' (केवल मेरी दया से)—ये श्रीरामानुज के शब्द हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8989,6 +10605,15 @@ El **recuerdo sale** solo de la gracia del Señor).
 [[P1743]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ 135; मुद्रित पृष्ठ 1743 [अङ्क अस्पष्ट]। -->
+इसके समर्थन के लिए गद्यवाक्य की ओर पुनः देखा जाता है। वहाँ भगवान् **केवलं मदीययैव दयया** कहते हैं—‘केवल मेरी ही दया से’। आरम्भ का **केवलम्** किसी सहायक मानवीय प्रयत्न को आवश्यक साधन के रूप में आने नहीं देता। **मदीयया एव** का **एव** अन्य किसी स्वतन्त्र सहायक के आश्रय को निषिद्ध करता है। ऐसे कथन के बाद अत्यन्त प्रबुद्ध होकर भगवान् को देखना प्रपन्न की क्षीण वाणी, प्राण या मन के द्वारा किया गया नया मोक्षोपाय नहीं बन सकता। प्रभु स्वयं उसकी दशा अनुकूल करते हैं और उसका रक्षण करते हैं। इस प्रकार गद्य में प्रयुक्त अन्तकालीन भगवद्दर्शन भगवान् की विशेष कृपा का फल है; शरणागत पर आरोपित दूसरा कार्य नहीं।
+
+अन्त में यह भी स्पष्ट करना चाहिए कि **अन्तिमस्मृति** शब्द से ठीक कौन-सी चेतनावृत्ति अभिप्रेत है। यदि इस शब्द का अर्थ निर्दिष्ट न करें, तो मुक्तावस्था की नित्यप्रकाशमान ज्ञानवृत्ति और शरीर से युक्त जीव की अन्तिम मनोवृत्ति एक ही समझ ली जाएगी। ऐसा करना ठीक नहीं। अन्तिम स्मृति का सम्बन्ध देहगत इन्द्रियों के क्रमशः उपशम से है। उस काल में साधक के मन की जो अन्तिम स्मरणात्मक प्रवृत्ति होती है, उसी का विषय यहाँ विचाराधीन है। प्रपन्न के लिए उसे अपने प्रयत्न से मोक्ष के साधन के रूप में अनिवार्यतः पैदा करना विधेय नहीं है; भगवान् उसे दे सकते हैं। अब अगले पृष्ठ पर इस पद की सुस्पष्ट परिभाषा और दूसरों के द्वारा उसके ज्ञान की सम्भावना बताई जाती है।
+</details>
+
 </details>
 
 ### अन्तिम-स्मृति-निरूपणम्
@@ -9025,6 +10650,11 @@ Cuando el **discurso** y otras **actividades** han sido **imposibles**
 El **recuerdo** o el **pensamiento** que **surge** en la mente  
 ante la mente también **deja** de funcionar -  
 Este es el último recuerdo.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस अन्तिम स्मृति का क्या अर्थ है? जब वाणी तथा अन्य क्रियाएँ असम्भव हो चुकी हों, तब मन के भी क्रिया करना बन्द कर देने से पूर्व मन में जो स्मृति अथवा विचार उठता है—यही अन्तिम स्मृति है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9095,6 +10725,43 @@ Este es el último recuerdo.
 
 इप्पडियागक् कूऱप्पडुम् “अन्तिमस्मृति” ऎऩ्ऱाल् ऎऩ्ऩ? वाक्कु मुदलाऩ सॆय्गैगळ् अडङ्गुम्बोदु, मऩदिलिरुन्दु उण्डागुम् ऎण्णङ्गळ् अऩैत्तुम्, मऩम् अडङ्गुवदऱ्कु मुऩ्बाग अडङ्गिविडुगिऩ्ऱऩ। इदुवे इङ्गु उणर्त्तप्पडुगिऱदु। आऩाल् इदऩै अरुगिल् उळ्ळवर्गळाल् अऱिय इयलादु। श्रीभाष्यत्तिल् (४-२-१) - त्रुच्यदे हि वागिन्द्रिय उबरदे अबि मन: प्रवृत्ति: - मरणम् अडैयुम् नेरत्तिल् वाक् इन्द्रियम् तऩदु सॆयल्बाट्टै इऴन्द पिऩ्ऩरुम् मऩम् तॊडर्न्दु इयङ्गुवदैक् काण मुडिगिऱदु – ऎऩ्ऱु कूऱियदु एऩ् ऎऩ्ऱाल्, मऩदि इयक्कम् ऎऩ्बदु सॆय्गैगळ् मूलम् उणर इयलुम् ऎऩ्बदाल् आगुम्। तऩक्कु नोय्वाय्प्पट्ट कालङ्गळिल् उण्डाऩ अनुभवत्तिऩ् मूलम् कूऱुवदागवुम् कॊळ्ळलाम्। आगवे अन्तिमस्मृति ऎऩ्बदु मुक्ति पॆऱ्ऱवऩुक्कुम्, अवऩुक्कु मोक्षम् अळित्त ऎम्बॆरुमाऩुक्कुम् मट्टुमे तॆरियुम्।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The commentator asks for the precise meaning of **antima-smṛti**. Without such a definition one might suppose that any later divine awareness—such as the fully manifest wisdom of a liberated soul—must be included in the mental exercise enjoined upon an embodied practitioner. That would confound two stages. The term must be defined in relation to the embodied soul's last operation of mind. Once that is done, the absence of a binding rule can be stated exactly: a prapanna is not commanded to manufacture that cognition by effort as his path's final indispensable act. Where the Lord chooses to bestow it, the act of giving and the assurance of result are His. The next page accordingly begins, “What, then, is last remembrance?”
+
+<!-- Source PDF p. 136; printed p. 1744. -->
+“Last recollection” is **a memory arising after the operation of speech and the other outward instruments has stopped but before the mind's activity has ceased**. The Tamil defines it by *vāg-ādigaḷ upaśāntam āṉāl, maṉas upaśāntam āvataṟku muṉṉē piṟappatu oru smṛti*. It belongs to the last stage of awareness dependent on the instruments of embodied life. *Antima* means the final among these bodily-connected cognitions, not the last cognition that the soul can ever have. The object of such a final mental occurrence might, in an ordinary person, be a worldly thing; by special grace the surrendered person may receive one directed towards the Lord. The grace-given cognition is neither identical with the earlier verbal recitation nor a physical display necessarily evident to others.
+
+May the spectators beside a dying prapanna discern the precise content of the last recollection? The commentator answers no. They may have reason to think **some** mental operation continues, even after the lips and other organs have fallen silent. But the particular object—whether this specific mental impression is Bhagavān—cannot thereby be identified from outside. The dying man cannot put it into speech after his faculty of speech has ceased. The commentary therefore carefully separates knowing that mentality persists from knowing what the mentality is about. As evidence that mind may continue after speech has failed, it introduces Rāmānuja's *Śrībhāṣya* statement **दृश्यते हि वागिन्द्रियोपरतेऽपि मनःप्रवृत्तिः**, “it is indeed seen that the mind remains active even when speech has stopped.” Its purpose and limits are developed on the next pages.
+
+<!-- Source PDF p. 137; printed p. 1745 [first digit in scan imperfect]. -->
+**What can be known of the final thought**
+
+The commentary explains the Tamil statement that even people standing close to the surrenderer at the time of death cannot know which last thought has occurred. Since speech and the other outward instruments have ceased operating, he cannot tell them, “This is the recollection that I am having.” Nor can his particular object of remembrance be determined simply from external signs. An objection arises: can the mind continue functioning once the faculty of speech has stopped? It can. The commentator cites Rāmānuja's *Śrībhāṣya*: **दृश्यते हि वागिन्द्रियोपरतेऽपि मनःप्रवृत्तिः**—“For it is observed that there is an activity of the mind even when the organ of speech has ceased to function.” This proves the existence of some mental activity, which may be inferred by an appropriate sign. It does **not** establish that spectators can identify the precise content of the person's last recollection. The *Śrībhāṣya*'s statement therefore does not contradict the proposition just stated.
+
+The quoted explanation belongs to the commentary on the sūtra **वाङ् मनसि दर्शनाच्छब्दाच्च** (*Brahmasūtra* 4.2.1), concerned with speech at the approach of departure. “Speech enters the mind” does not mean that the material entity called speech becomes numerically identical with mind: the mind is not the material cause of the organ of speech. It is the faculty's activity, in the appropriate subtle condition, that is said to be joined to mind. The continuation explains in what sense this can be called an observed fact and in what sense observation cannot identify a last mental object.
+
+<!-- Source PDF p. 138; printed p. 1746. -->
+There are two possible explanations of “it is observed.” First, people at a sick person's bedside may see a movement of the hand or some other sign at a time when he can no longer speak. They may reasonably infer that the mind is still engaged in an activity. Secondly, a person may undergo a disease in which speech is temporarily suspended, recover, and afterwards report that his mind had continued to function during the speechless interval. On the second explanation one knows the condition from the sufferer's own direct experience, rather than solely from an observer's inference. The Tamil says that the statement may describe either what can be inferred from signs or what one has found in oneself in certain conditions of illness.
+
+Both explanations show why Rāmānuja writes **दृश्यते हि**, “for it is seen”: continued mental activity after the cessation of speech is established. They do not make the contents of another person's thought an object of direct perception. In particular, the dying surrenderer's final thought about the Lord cannot be certified by the people around him. The commentator nevertheless maintains, on the strength of the promises already discussed, that the Lord's grace can bring about God-directed final recollection for the surrenderer. Its occurrence as an act of grace is one claim; an external spectator's ability to observe exactly what is remembered is another, and the latter is denied.
+
+<!-- Source PDF p. 139; printed p. 1747. -->
+The Tamil conclusion is, in the reading supported by the Kannada gloss, *aṉpiṉpu bhagavad-viṣayattil antima-smṛti muktarāgiravarkkum mōkṣam koḍukkiṟavarkkum teriyum; ittaṉai*. That is: “After this, the final recollection whose object is Bhagavān is known to the one who becomes liberated and to the One who grants liberation. That is all.” The Kannada carefully explains each part: the liberated recipient knows his own consciousness, and Śrīpati, whose power grants mokṣa, knows it. The people nearby, still subject to the qualities of material nature, cannot discern it. Once liberation is attained and the individual's proper nature is revealed, that person can know; the Lord knows as the bestower.
+
+Why does the Tamil say “the One who grants liberation,” rather than merely “the Lord”? The description also excludes Brahmā, Rudra, Indra, Yama and other figures who do not, in this teaching, independently give final liberation: they are not being assigned knowledge of the surrenderer's particular last God-directed consciousness. The *Śrībhāṣya* expression **दृश्यते हि** remains compatible with this restriction. It may refer to a person in the last stages of an illness apparently preceding death, or to someone in a similar condition who later recovers and can testify to his own inner experience. Neither reading authorizes an outsider to announce the specific object of a prapanna's last thought. The distinction concludes the treatment of the proof for final recollection.
+
+<!-- Source PDF p. 140; printed p. 1748. -->
+**The condition following last recollection**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ 136; मुद्रित पृष्ठ 1744। -->
+‘अन्तिम स्मृति’ वह स्मरण है जो **वाणी आदि इन्द्रियों का व्यापार शान्त हो जाने के बाद, किन्तु मन का व्यापार शान्त होने से पहले** उत्पन्न होता है। तमिल मूल में इसे *vāg-ādigaḷ upaśāntam āṉāl, maṉas upaśāntam āvataṟku muṉṉē piṟappatu oru smṛti* कहा गया है। यह देहगत उपकरणों की सहायता से होनेवाली चेतना की अन्तिम अवस्था है। ‘अन्तिम’ का अर्थ यह नहीं कि उस जीव में कभी फिर ज्ञान ही नहीं होगा; केवल शरीर-सापेक्ष मनोवृत्तियों के क्रम में इसे अन्तिम कहते हैं। साधारण जीव में उसका विषय सांसारिक पदार्थ भी हो सकता है। प्रपन्न में भगवान् अपने कृपाप्रभाव से उसे भगवद्विषयक कर सकते हैं। यह पूर्वकाल के जप-उच्चारण के समान नहीं है और न किसी निश्चित बाह्य चिह्न से इसकी वस्तु जानी जा सकती है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9117,6 +10784,11 @@ Those who stand by cannot know it.
 <details><summary>Español</summary>
 
 Las que **están** de pie **no pueden saberlo**.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+पास खड़े रहने वाले इसे नहीं जान सकते।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9171,6 +10843,12 @@ Las que **están** de pie **no pueden saberlo**.
 अन्तिम ज्ञानम् पीष्मरुक्कु वन्द कृष्ण प्रत्यक्षम् पोले वेऱु अनुबवरूपमुमागलामे अन्तिम स्मृति यॆऩ्ऱु एऩ् सॊल्लवेण्डुम्. उऱक्कत्तिऱ्पोल् मरणत्तिलुम् सिल नाऴिगै अज्ञानमेऱ्पट्टबिऱगे ज्ञानम् वरुगिऱदु आगैयिऩाल् अन्तिम ज्ञानमुण्डु. अदु स्मरणमे यॆऩ्बदऱ्कुक् कारणम् ऎऩ्ऩवॆऩ अरुळिच्चॆय्गिऱार् वागादिगळ् इदि, इप्पडि अन्तिम स्मृति युण्डागिल् अदु इवऩुडैय सॆयलाले पिऱर् काणुम्बडि यागुमे; अप्पडिक् काणामैयाल् पल प्रपन्नरुक्कु भगवत् विषयमाग अन्तिम स्मृति किडैयादॆऩ्ऱु मुऩ् सॆय्दुळ्ळ आक्षेपत्तिऱ्कुम् इदु परिहारमागुम्. इन्द्रियङ्गळ् मनदिल् सेर्न्द पिऱगु मनदु प्राणनिऱ् सेर्न्दु निर्व्यापारमावदऱ्कु मुऩ्ऩे वरुम् ज्ञानम् प्रत्यक्ष ज्ञानमागादु. ऒरे ज्ञानमागैयाल् संस्कार मूलमाऩ ज्ञानमागैये तगुम्. अप्पोदु वॆळि इन्द्रियङ्गळुक्कु व्यापारमिल्लै यागैयाल् अरुगिलिरुप्पवर् अवऩ् सेष्टादिगळैक् कॊण्डु अदै ऊहिक्कवागादु. सिलर् मरणगालत्तिल् नारायणादि सप्तङ्गळैच् चॊल्लुगिऱार्गळे ऎऩ्ऩिल्—वॆळि इन्द्रियङ्गळ् वेलै सॆय्वदऱ्कुक् कारणमाऩ अदु अन्तिम ज्ञानमागादु. अन्तिम ज्ञानत्तिऱ्कु मनदु मट्टुम् पोदुमे. अन्द समयत्तिल् अदु वेऱु विषयमाऩाल् संसारमे. अदऱ्कु मुऩ्ऩुम् अदे विषयमाऩ ज्ञानम् तद्भावभावितः ऎऩ्ऩुम् न्यायमाय् अन्तिम स्मृतिक्कु उपकारकमाम् अत्तऩै यॆऩ्ऱबडि,
 अरुगिरुन्दार्क्कुत् तॆरियादागिल् तॆरियुमॆऩ्ऱु अरुळिय श्रीभाष्य सूक्ति (4-2-1.) विरोदिक्कुम् ऎऩ्बदैप् परिहरिक्किऱार् दृश्यते इति. वाक्कु उबसान्दमाऩ पिऱगुम् मनत्तिऩ् प्रवृत्ति काणप्पडुगिऱदे यॆऩ्ऱु पाष्यार्त्तम्. इदु सेरुमावॆऩ्ऩिल्—इन्द सूक्ति वन्ददऱ्कुक् कारणत्तै मुदलिल् केण्मिऩ्—'वाङ्मनसि दर्शनात् शब्दाच्च' ऎऩ्ऱदु सूत्रम्. मरणगालत्तिल् वाक् मनसि संपद्यते ऎऩ्गिऱ वचनत्तिऱ्कु वागिन्द्रिय व्यापारम् मनदिल् लयिक्किऱदॆऩ्ऱु पूर्वबक्षियिऩ् पॊरुळ्. सिद्धान्तत्तिल् वागिन्द्रियमे व्यापारमिऩ्ऱि मनदिल् सेर्न्दु विडुगिऱदॆऩ्ऱु पॊरुळ्. इदऩ् मेल् केळ्वि—वॆळियिन्द्रियङ्गळुडैय व्यापारम् मनदिऱ्कु अदीनमागैयाल् अन्द व्यापारम् मनदिल् लयिक्किऱ तॆऩ्बदु तगुम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+क्या देहावसान के समय समीप उपस्थित लोग यह जान सकते हैं कि उस प्रपन्न की अन्तिम स्मृति किस विषय में है? नहीं। वे कभी-कभी इतने भर का अनुमान कर सकते हैं कि वाणी के रुक जाने के बाद भी **कोई न कोई** मनोवृत्ति चल रही है। किन्तु मन की उस विशेष वृत्ति में भगवान् ही स्मरण किए जा रहे हैं, यह उन्हें प्रत्यक्ष नहीं होता। बोलने की शक्ति रुक जाने के कारण वह व्यक्ति स्वयं भी इसे उनसे कह नहीं सकता। मनोवृत्ति के अस्तित्व का ज्ञान और उसके विषय का ज्ञान, ये दो भिन्न बातें हैं। पहले के समर्थन में श्रीभाष्यकार का वाक्य उद्धृत है:
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9218,6 +10896,13 @@ El comentario de Śrī Rāmānuja sobre el Brahma Sūtra:
 **significa** solo esto,  
 que **se puede inferir** el funcionamiento de la mente  
 por algún signo u otro.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+ब्रह्मसूत्र पर श्रीरामानुज की व्याख्या—
+
+'यह देखा जाता है कि इन्द्रियों के क्रिया करना बन्द कर देने के पश्चात् भी मन क्रिया करता है,'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9320,6 +11005,12 @@ por algún signo u otro.
 इन्द्रियमे सेरुगिऱदॆऩ्ऱाल् अदु तऩ्ऩैप् पोल्
 इन्द्रियमायिरुक्किऱ मऩत्तिल् एऩ् सेरवेण्डुम्?
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+> दृश्यते हि वागिन्द्रियोपरतेऽपि मनःप्रवृत्तिः।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9345,6 +11036,11 @@ It may also describe his own experience in some states of ill-health and the lik
 
 También **puede describir** su propia experiencia  
 en algunos estados de mala salud y similares.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+—का अर्थ केवल इतना है कि मन की क्रिया का अनुमान किसी न किसी चिह्न से किया जा सकता है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9437,6 +11133,7 @@ en algunos estados de mala salud y similares.
 तिऱ्कु अप्पोदु व्यापारमिरुन्दे यागवेण्डुमॆऩ्बदॆऩ्?  
 सिलरुक्कु
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9465,6 +11162,13 @@ and to (the Lord) who gives him mokṣa .
 Por lo tanto, este último **recuerdo** es una cosa  
 que solo **podría ser conocido** por el hombre que se **convierte** en un mukta  
 y a (el Señor) que le **da** mokṣa.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यह उनके अपने अनुभव का भी वर्णन कर सकता है, जो अस्वस्थता आदि की कुछ अवस्थाओं में हुआ।
+
+अतएव यह अन्तिम स्मृति एक ऐसी वस्तु है जिसे केवल वही मनुष्य जान सकता है जो मुक्त बन जाता है, और वे भगवान् जो उसे मोक्ष देते हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9568,6 +11272,7 @@ y a (el Señor) que le **da** mokṣa.
 पॊरुळे तगुमॆऩ्ऱबडि. मत्त इदि कीदै 15. 15. जीवऩुक्कु निऩैवो अनु
 पवमो मऱदियो विवेचन सक्तियो ऎल्लाम् ऎऩ्ऩाल् ऎऩ्ऱाऩ् भगवाऩ्.
 </details>
+
 </details>
 
 ## भगवति विश्रान्तिः
@@ -9619,6 +11324,11 @@ o de alguien que no es un yogui,
 **toma reposo** al lado del ser supremo  
 quien **está** en su corazón (Harda)  
 y **está** en un estado similar al de sueño sin ensueños (Suṣupti).
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इसके पश्चात्, आत्मा—चाहे वह योगी की हो अथवा अयोगी की—उस परमेश्वर के पार्श्व में विश्राम करती है जो उसके हृदय में हैं, और स्वप्नरहित सुषुप्ति के सदृश अवस्था में रहती है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9695,6 +11405,12 @@ y **está** en un estado similar al de sueño sin ensueños (Suṣupti).
 
 नऩ्ऩिलमामदु नऱ्पगलामदु नऩ्ऩिमित्तम् ऎऩ्ऩलुमामदु यादाऩुमा मङ्गडियवर्क्कु मिऩ्ऩिलैमेऩि विडुम् पयणत्तु विलक्किलदोर् नऩ्ऩिलैया नडुनाडि वऴिक्कु नडैबॆऱवे।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The next Tamil sentence introduces the states subsequent to that last memory: *itukkup piṉṉarum yōgikaḷōṭum ayōgikaḷōṭum vāciyaṟa, hārdanāṉa paramātmāviṉ pakkalilē kuṟu suṣupti-tulyamāy irukkumē*. [The exact opening word and one compound are obscured in the scan; the Kannada construes the passage as follows.] “After this, without difference from yogins and non-yogins, the soul rests beside the Paramātman who dwells in the heart, in a state similar to deep sleep.” A variant construes the first grouping as “those who are not yogins”; the sense remains the same for the immediate condition described here. The surrenderer, the practitioner of meditation and other souls all reach a condition analogous to sleep when the outward operations withdraw. The inward guide is the *hārda*, the Lord present in the heart.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9748,6 +11464,19 @@ y
 **puede no ser una referencia** a este estado de Suṣupti.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यह प्रश्न किया जा सकता है कि उपर्युक्त उद्धृत श्लोकों तथा तमिल पद्यों में निहित वर्णन—जैसे—
+
+'काष्ठ के कुन्दे अथवा पत्थर के टुकड़े के समान होना,'
+
+और
+
+'समस्त स्मृति अथवा चेतना का लोप'
+
+—कहीं इसी सुषुप्ति की अवस्था का निर्देश तो नहीं है।
+</details>
+
 <details><summary>मूलम्</summary>
 
 इव्ववस्थैयैप्पऱ्ऱ‘‘काष्ठपाषाणसन्निभं', 'नष्टस्मृतिरपि’’(वराहसरमश्लोकम्) ऎऩ्ऱुम्, 
@@ -9792,6 +11521,22 @@ y
 **इव्ववस्थैप्पत्त** - ई परमात्म-सम्पत्तियिन्दुण्टागुव सुषुप्ति-तुल्यावस्थॆयन्नु कुरितु, **काष्ठ-पाषाण-सन्निभम्** - मरद तुण्डु कल्लिगू समाननागि निश्चेष्टितनागिरुवनॆन्दु वराह-पुराणदल्लिन, **नष्ट-स्मृतिर् अपि** - ई प्रमाणदल्लि स्मृतियु नष्टवागुत्तदॆ, **ऎन्रुम्** - ऎम्बुव, 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The commentator distinguishes two matters that follow the last remembrance. First is this interval of repose, which may be called *suṣupti-tulya*, resembling deep sleep; later comes the unwavering manifestation of knowledge associated with release. Earlier the soul, along with mind, vital breath and the subtle constituents, was described as reaching the Lord in the heart. Here it is asked whether the prapanna's condition at that juncture has a distinguishing excellence. Outwardly there is a resemblance to the condition of others. This does not decide whether the *dharmabhūta-jñāna*, the self's attributive consciousness, has the same degree of disclosure in all of them. The following passages warn against drawing that conclusion from resemblance in external inactivity alone.
+
+<!-- Source PDF p. 141; printed p. 1749. -->
+The wording “without difference” means that the soul abides in repose in relation to the Paramātman of the heart in the way described; it does not rule out a distinction in the expansion of knowledge. The text cites **काष्ठपाषाणसन्निभम्**, “resembling wood and stone,” and **नष्टस्मृतिरपि**, “even though recollection has been lost.” It also cites Periyāḻvār's Tamil **நினைக்கமாட்டேன்** (*niṉaikka māṭṭēṉ*), “I shall not be able to remember.” All of these express the incapacity of the failing bodily instruments to perform an act of recollection. The Tamil hymn addresses the Lord when the body is afflicted by disease and disorder of wind, bile and phlegm; its confession that the singer cannot remember then concerns the helplessness of the embodied person. It does not say that the Lord's grace must be unable to sustain the soul's inner illumination.
+
+Suppose one argued instead that, in this sleep-like condition, the expansion of knowledge bestowed upon the independently surrendered soul is wholly destroyed or contracted to the same extent as everyone else's. Then there would be no distinctive advantage to explain after saying that the Lord, from His full mercy, brings about final God-directed awareness and receives the surrenderer beside Him. The examples about loss of ordinary memory would be made to contradict the very excellence they were introduced to illuminate. The commentary therefore rejects the inference that cessation of speech and action entails annihilation or contraction of the grace-given development of consciousness. It is necessary to distinguish the incapacity for an externally perceptible act from the underlying condition of the soul's knowledge.
+
+<!-- Source PDF p. 142; printed p. 1750 [scan heading and numeral irregular]. -->
+There is a further consequence of the rejected view. After the soul has rested in the heart, the Lord enables its passage into the one hundred and first *nāḍī*, the *Brahma-nāḍī*, rather than the remaining hundred channels. Does the prapanna enter that passage with no expansion of knowledge at all? If the response is that the Lord **creates** the expansion afresh at that later instant, a fresh difficulty arises: what has a beginning as a newly made product is subject to an end. Scripture nevertheless speaks of the liberated person's unimpeded and enduring knowledge. The postulated extinction followed by a fresh production would not accord with that description. Thus, even though no outward action is present in the sleep-like condition, it is unwarranted to posit the loss of the established expansion of knowledge.
+
+The commentator quotes the Lord's statement in Bhagavadgītā 15.15:
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9857,6 +11602,11 @@ La **respuesta** es que si **es** así,
 **No habría** una consideración especial para la Prapanna (que ciertamente **hay**).
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+उत्तर यह है कि यदि ऐसा हो, तो प्रपन्न के लिए कोई विशेष विचार न रहेगा, जो निश्चय ही है।
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रपन्नाधिकारिक्कु विशेषित्तोरतिशयञ्जॊल्लिऱ्ऱागादु। 
@@ -9905,6 +11655,7 @@ La **respuesta** es que si **es** así,
 [[P1750]]
 
 </details>
+
 </details>
 
 ## अन्तिम-प्रबोधः
@@ -9960,6 +11711,11 @@ and who says that
 the Jīva gets knowledge, memory and forgetfulness only from Him.  
 Lighted by that knowledge, it enters into the Brahma Nadi.  
 Thence  forward Time is one eternal day for the self.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+तत्पश्चात्, अर्थात् परमेश्वर के पार्श्व में विश्राम के पश्चात्, आत्मा पूर्ण ज्ञान प्राप्त करती है, उन भगवान् द्वारा जगाए जाने पर जो सर्वज्ञ हैं और जो कहते हैं कि जीव को ज्ञान, स्मृति तथा विस्मृति केवल उन्हीं से प्राप्त होते हैं। उस ज्ञान से प्रकाशित होकर, वह ब्रह्मनाड़ी में प्रवेश करती है। उस क्षण से आत्मा के लिए काल एक नित्य दिवस बन जाता है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10108,6 +11864,43 @@ Thence  forward Time is one eternal day for the self.
 प्रपन्ननु देह-त्याग माडुवदक्कॆ देश-कालावस्थादि याव नियमवू इल्लवु. ऎन्दु अधिकारोपपादनदल्लि हेळल्पट्टितु. ई अभिप्रायवन्ने गर्भीकरिसि, परमात्मनु परम-कृपया सङ्कल्पिसिद देश-कालादिगळे, मूर्धन्य-नाडियन्नु प्रवेशिसि देहवन्नु बिट्टु अर्चिरादि-गतियिन्द परमात्मनन्नु हॊन्दलु प्रशस्तवादवॆन्दु मुन्दिन अधिकार-सङ्ग्रह-श्लोकद मूलक उपदेशिसुत्तारॆ :-
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+> सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च।
+
+“And I am established in everyone's heart; from Me come memory, knowledge and *apohana*.” **Smṛti** is knowledge of a previously experienced object, arising by virtue of the impression left by that experience. **Jñāna** is ascertainment of an object through sense-perception, scripture or yoga. **Apohana** can mean loss of knowledge or forgetting; the commentary also offers what it regards as the preferable understanding here—reasoned consideration, such as determining the conditions under which a given means of knowledge is applicable and what assists its operation. The all-knowing Lord causes the disclosure of knowledge needed for the soul's further passage. The subsequent Tamil wording applies this divine awakening directly to the entrance of the luminous channel.
+
+<!-- Source PDF p. 143; printed p. 1751 [scan numeral imperfect]. -->
+“Having been awakened by the All-knowing One and having obtained the doorway made manifest by His light, if he enters the *Brahma-nāḍī*, thereafter it is as a single day for as long as time exists.” The terms are glossed in sequence. *Prājña*, “the one who knows thoroughly,” designates the omniscient Lord; He awakens the soul with the expansion of knowledge. *Tat-prakāśita-dvāram*, “the doorway made luminous by Him,” is the way shown through His grace. The *Brahma-nāḍī* is the one hundred and first channel. *Piṉpu*, “afterwards,” introduces the state following this passage. “So long as the principle of time endures” indicates continuance without a terminus, and “as one day” denies an intervening night of knowledge's eclipse. The soul remains illumined thereafter, without falling back into the sleep-like limitation connected with embodied karma.
+
+The earlier contraction of the soul's consciousness was due to its involvement with material nature under karma. When the Lord's grace removes the obstruction, the soul's proper nature shines forth. This is the teaching of the Chāndogya statement:
+
+> एवमेवैष सम्प्रसादोऽस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसम्पद्य स्वेन रूपेणाभिनिष्पद्यते।
+
+“In just this way, this serene self, rising from this body and reaching the supreme Light, appears in its own form.” The words **स्वेन रूपेण**, “in its own form,” are important: the self does not receive an alien nature manufactured for the first time at death. Its own form becomes manifest. The next page adduces the *Brahmasūtra* and three examples to show that what had been covered is revealed, not newly created.
+
+<!-- Source PDF p. 144; printed p. 1752. -->
+The same meaning is upheld by the sūtra **सम्पद्याविर्भावः स्वेनशब्दात्** (*Brahmasūtra* 4.4.1): “Upon reaching [Brahman] there is manifestation, because of the word ‘own.’” The commentator then cites three verses attributed to Śaunaka in *Viṣṇudharma*. Their argument is rendered and explained without turning these illustrations into a doctrine of the soul's identity with God:
+
+> यथा न क्रियते ज्योत्स्ना मलप्रक्षालनान्मणेः।  
+> दोषप्रहाणान्न ज्ञानमात्मनः क्रियते तथा॥
+
+“Just as a gem's radiance is not **made** when the dirt on it is washed away, so the self's knowledge is not **made** when its faults are removed.” The act of washing removes an impediment; the gem's radiance was already its own. Similarly, the removal of karmic obscuration discloses the soul's knowledge rather than generating an altogether new faculty.
+
+> यथोदपानकरणान्न क्रियते जलाम्बरम्।  
+> सदेव नीयते व्यक्तिमसतः सम्भवः कुतः॥
+
+“Just as digging a well does not manufacture its water or the space there, what already exists is brought into manifestation; how could what does not exist arise in that way?” The well's digging makes accessible or apparent what was there, and the self's nature likewise comes to disclosure.
+
+> तथा हेयगुणध्वंसादनबोधादयो गुणाः।  
+> प्रकाश्यन्ते न जन्यन्ते नित्या एवात्मनो हि ते॥
+
+“Similarly, when the objectionable qualities are destroyed, the self's attributes beginning with knowledge are manifested, not generated: they belong to the self eternally.” The Kannada explicitly includes bliss and such qualities as having true wishes and true resolve under the expression “and so on.” The conclusion is not that a new soul or an impermanent power has been produced. What karma had restricted is opened fully through the Lord's gracious protection.
+
+This is the purport of **तस्य ह वैतस्य हृदयस्याग्रं प्रद्योतते** and the connected declaration about the soul's departure by the illuminated point at the heart: the Lord makes the relevant doorway shine. After the disclosure of the soul's own nature there is no fresh bondage by karma, and therefore no further “night” of the contraction of knowledge. Its expansion continues without interruption. The ensuing passage follows how the Lord directs the departing soul into the proper channel and towards His eternal realm.
+</details>
+
 </details>
 
 ## सङ्ग्रहः
@@ -10183,6 +11976,11 @@ El lugar de su partida **es** en sí mismo un lugar auspicioso,
 El día de su partida **es** en sí mismo un día auspicioso,   
 Los presagios y los signos que **se ven son** auspiciosos,  
 cualquiera que **sean**.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जो प्रपन्न श्रीरङ्गनाथ का भक्त है, जो विद्युत् के समान क्षणभंगुर इस शरीर से प्रस्थान करता है और जिसे मध्यवर्ती ब्रह्मनाड़ी से होकर, समस्त विघ्नों से रहित अर्चिरादि के सुन्दर एवं देदीप्यमान मार्ग पर यात्रा करनी है—उसके लिए उसके प्रस्थान का स्थान ही शुभ स्थान है, उसके प्रस्थान का दिन ही शुभ दिन है, और उस समय जो शकुन एवं चिह्न दिखाई देते हैं वे सब, चाहे वे कोई भी हों, शुभ हैं।
 </details>
 
 <details><summary>मूलम् (त॰प॰)</summary>
@@ -10409,6 +12207,41 @@ cualquiera que **sean**.
 अदु अन्द निमित्तमे, (दुर्मरणादियुम्) नल् निमित्तम् ऎऩ्ऩल् उम् आम्—नल्ल निमित्तमॆऩ्ऱु सॊल्लप्पडुवदुमाम्.  
 इदऱ्कु मट्टुम् ऎऩ्ऩलॆऩ्ऱु पदम् सेर्त्तदु एऩ् ऎऩिल्— कालदेशङ्गळ् स्मृति सूत्रादि
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 145; printed p. 1753. -->
+The preceding exposition compared the liberated soul's continuous illumination to **a single day**: the Tamil *oru pakalāy uṇarttiyē yām* expresses awakening as unbroken daylight, and the closing verse of *Puruṣārtha-kāṣṭhādhikāra* had likewise used *muktaiśvarya-dina* to designate the day of liberated sovereignty. The commentary adduces Upaniṣadic sayings including **स वै एष ब्रह्मलोकः** [partial quotation in the scan] to support the absence of a night-like contraction of knowledge. The principal rule of the present chapter has been that **no condition of place, hour, or bodily situation governs the surrendered person's release**. It is now restated in a concluding Tamil verse: the soul receives by God's mercy the passage through the upward *mūrdhanya-nāḍī* and goes by the *arcirādi* course to the Lord. The printed stanza admits **two divisions of words**. The *Sāradīpikā* follows readings marked in parentheses, separating the expressions corresponding to “whatever it be” and “there” from “the servants”; the *Sāraprakāśikā*, *Sāravivaraṇa*, and *Sārasaṃgraha* adopt the unparenthesized reading and combine the words relating to the servants of Raṅganātha. These alternatives scarcely alter the meaning. The first reading addresses devotees serving the Supreme Lord's feet and speaks of *miṉṉilai mēṉi*, a body whose existence is as transitory as a lightning flash. *Viḍum payaṇattu*, the journey on which that body is left, refers to the subject of this very chapter. What is *nilakkil atōr*, “without an obstruction,” is the journey along the middle channel. The next page gives its complete explanation.
+
+<!-- Source PDF p. 146; printed p. 1754. -->
+The legible principal Tamil segment is:
+
+> மின்னிலை மேனி விடும்பயணத்து நிலக்கிலதோர்  
+> நன்னிலையான நடுநாடி வழிக்கு நடந்திடவே ...
+
+[Only the securely recoverable part is set in Tamil; the remainder of the verse is badly corrupted in the scanned Kannada transcription. The source records two alternative word divisions.] *Miṉṉilai mēṉi*: the body has lightning-like instability. *Viḍum payaṇattu*: on the journey of leaving it. *Nilakkil atōr*: not subject to impediment. *Naṉṉilaiyāṉa*: possessing the supremely suitable, incomparable condition leading to God. *Naḍu-nāḍi vaḻikku*: by the middle *suṣumṇā*, called the Brahma-nāḍī or *mūrdhanya-nāḍī*. *Naḍantidavē*: in order to proceed there. For those devotees, *aṅgu yādāṉum āṉāl* may refer to **any** place, time or external occasion: wherever and whenever the Lord provides the event, that place is the **good place**, that day the **good day**, and that circumstance the **good omen**. An “occasion” may be the bodily cause of death or a conventional astrological *lagna*. Under the other commentators' word division, the addressees are specifically the servants of Śrī Raṅganātha; whichever country, hour and circumstance obtains at the time they abandon the lightning-like body is, because it occasions their entry into the unobstructed supreme channel, the appropriate one. The sense is unchanged. Ordinary travellers select a fortunate hour for a journey; should this most momentous journey not require one? The answer is that the Lord has undertaken the entire burden. Whatever place, moment or cause His decision appoints is for this journey the fortunate place, moment or cause.
+
+<!-- Source PDF p. 147; printed p. 1755. -->
+A person seeking a successful result from uncertain worldly means may consult omens and times. But the Lord has explicitly undertaken to produce the surrendered person's union with Him: He provides the culmination of remembrance as His gift, the coming to rest in the heart, entrance into the Brahma-nāḍī, passage by *arcirādi*, and liberation. As the result is made certain by the Lord Himself, another condition about land, season or omen serves no purpose. An objection recalls Bhīṣma's passing in the *Śāntiparvan*. The text says, in part, **भीष्मस्य कुरुशार्दूल देहोत्सर्गं महात्मनः । प्रवृत्तमासीत् त्वयने उत्तरेण दिनाकरे ... शुक्लपक्षस्य चाष्टम्यां माघमासस्य पार्थिव ...** [quotation's printed syllables defective]. Thus Bhīṣma waited for the northern solar course and the bright eighth of the month of Māgha. Why, if no restriction is needed? Bhīṣma's yoga and Kṛṣṇa's favour gave him the power to choose the hour of relinquishing the body. He chose a conventionally admired hour **to display the praise of the northern course and encourage dharma**, not because liberation would be denied him at another hour. Indeed the setting of his departure was outwardly a battlefield and a bed of arrows—hardly a universally prescribed auspicious circumstance. The *Śrībhāṣya* explains Bhīṣma's conduct in terms of the display of auspicious practice by one endowed with yogic mastery. Nor does a statement listing day, bright fortnight and northern passage as *praśasta* apply as a binding condition to the surrendered person; the next page resumes that point.
+
+<!-- Source PDF p. 148; printed p. 1756. -->
+The verse describing daylight and northern passage as favourable pertains to others, not to the prapanna. Another objection quotes the Gītā's eighth chapter:
+
+> अग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम्।  
+> तत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः॥ 8.24
+>
+> धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम्।  
+> तत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते॥ 8.25
+>
+> शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते।  
+> एकया यात्यनावृत्तिमन्ययावर्तते पुनः॥ 8.26
+
+Does this not say that dying in daylight, bright fortnight or northern passage yields nonreturn, whereas dying at night, in the dark fortnight or southern passage yields return? No: **गती**, “the two *ways*,” shows from the verses themselves that these are **routes**, not mere points of time. Moreover, *agni* and *jyotis* stand alongside day, bright fortnight and northern course. Since “fire” is not a calendar period, the coordinated expressions name the routes presided over by their respective deities. The Gītā says **तत्र प्रयाता गच्छन्ति**, “those who depart **there** go,” rather than *tadā*, “**then**”; the locative concerns a pathway. If 8.23 uses **यत्र काले** and the following verses mention day and month, why is *kāla* not literal? Arjuna's seven questions at the chapter's beginning did not ask which hour of the calendar is best for dying; he asked how the Lord is to be known at the last moment. The Lord discusses last cognition and then the two types of route that follow it, not a compulsory death-calendar.
+
+<!-- Source PDF p. 149; printed p. 1757 [scan numeral indistinct]. -->
+The word *kāla* identifies the route through the many time-presiding deities, from Day through the Year. If the distinction were not one of routes, why would some yogins enjoy nonreturn and others return? The **bright or *arcirādi* path** belongs to the Brahman-knowing meditator, whereas the **dark or *dhūmādi* path** belongs to aspirants for other aims. The text's respective expressions “Brahman-knowers” (Gītā 8.24) and “yogin” (8.25) help distinguish their aims. More detail may be sought in the *Śrībhāṣya* and *Tātparyacandrikā*. Having examined the matter, Deśika mercifully teaches that the actual circumstance of the prapanna's departure itself constitutes **the good place, the good day, and the good occasion**, because it is the occasion the Lord has chosen for the desired liberation. No obstacle affects entry into the *middle channel* when that result is His resolution. In contrast, other channels lead to routes involving obstructed or renewed worldly experience. *Naṉṉilaiyāṉa naḍu-nāḍi vaḻi* accordingly refers to the rightly ordered, unsurpassed upward passage. The commentary offers another possible construal of *miṉṉilai*: as life is already measured out and its ending arrives in an instant, like a lightning flash, there is no occasion left for elaborate examination of the place, hour or omen. This explanation gives a second reason for relinquishing such calculations.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
@@ -10454,6 +12287,11 @@ y en el momento de que **salga** del cuerpo,
 Él **nos ayuda** a **ingresar** al Nadī que **está** más allá de la centésima  
 para que **podamos comenzar** en nuestro **viaje**  
 a la ciudad que **no fue construida** por nadie.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+उस पिता के समान जो अपने उस पुत्र को निकालने के लिए कीचड़ से भरे कुएँ में उतर गया जो उसमें गिर पड़ा था, भगवान्, अपनी लीला में, हृदय की गुहा (दहर) में निवास करते हैं और हमारे शरीर छोड़ने के समय, वे हमें उस नाड़ी में प्रवेश करने में सहायता करते हैं जो सौवीं से परे है, जिससे हम उस नगरी की यात्रा पर प्रस्थान कर सकें जो किसी के द्वारा नहीं बनाई गई थी।
 </details>
 
 <details><summary>मूलम् (सं॰प॰)</summary>
@@ -10643,6 +12481,36 @@ a la ciudad que **no fue construida** por nadie.
 
 निर्याणदिगारम् मुऱ्ऱुम् 20
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 150; printed p. 1758. -->
+Alternatively *miṉṉilai* may qualify the **channel**, along with “without obstruction” and “good condition”: the Lord makes the upward nāḍī shine **like lightning**, illuminating the opening for the departing soul. The relevant Brahmasūtra, quoted as **तदोकोऽग्रज्वलनं तत्प्रकाशितद्वारो विद्यासामर्थ्यात् तच्छेषगत्यनुस्मृतियोगाच्च हार्दानुगृहीतः शताधिकया** (4.2.16 in the cited numbering), says that the tip of the heart shines, the doorway becomes luminous, and the one favoured by the heart's indwelling Lord departs through the hundred-and-first channel. The strength of the knowledge of Brahman and the recollection of the route, cultivated as part of the meditation, are mentioned; the compassionate inner Lord makes the opening usable. This can explain *miṉṉilai naḍu-nāḍi vaḻi*, “middle channel possessing the radiance of lightning.” Thus in either word division or grammatical attachment, whatever place, time and circumstance God's mercy appoints is sufficient. The **introduction** to the final Sanskrit verse now raises another doubt: can the all-pure Lord dwell in this impure gross body as the indwelling heart-deity and perform these mercies there? He has inhabited the heart since the beginning of creation; why should this exceptional help be expected now? Further, does He not take delight in the entire *līlā-vibhūti*? Why would He deliberately end this individual's involvement in the worldly realm that forms part of His own divine play? These objections prepare the closing simile.
+
+<!-- Source PDF p. 151; printed p. 1759. -->
+The closing verse compares the Lord to a **parent who descends into a muddy well to save a beloved child fallen into it**. All selves are His children, and both His worldly domain and His eternal domain belong to Him. Yet the worldly realm gives results according to karma, with pleasure mixed with suffering, so it is described as **दुःखालयमशाश्वतम्**. The bliss of the supreme abode, by contrast, is unmixed with such bondage. The worldly state thus resembles a muddy pit in relation to Vaikuṇṭha. When a child becomes fit to be lifted out, a loving parent does not hesitate to draw it out of the mire. Removing even one of the innumerable selves from the conditioned realm does not impoverish the Lord's world-play. Nor does the saving act compromise His purity: His indwelling remains utterly untainted. The verse opens with **दहरकुहरे देवस्तिष्ठन् ...** [a variant reads *jaṭhara-kuhare*]. The *dahara* is the heart-cavity described by Scripture as the seat of the inner Lord. Some commentators accept *jaṭhara*, “the bodily cavity,” which then serves as a broader indication of the body; the intended residence remains the subtle heart, not the stomach as a physical deity-throne. *Devaḥ* means the one rejoicing in divine play; *prabhuḥ* the sovereign. The verse's phrase for a well thick with mud contains synonyms of mire, glossed with a Sanskrit lexicon. *Nipatita-nijāpatya* is one's own child fallen in; *āditsā*, the wish to pick it up; *avatīrṇa*, the parent who has descended. The lines must be read as an analogy of **love overcoming apparent contamination**, not of any real impurity in the Lord.
+
+<!-- Source PDF p. 152; printed p. 1760. -->
+The last half-verse, printed across the page division, is in recoverable form:
+
+> ... स एव शताधिकाम्  
+> अकृतकपुरप्रस्थानार्थं प्रवेशयति प्रभुः॥ ४५॥
+
+[The beginning of the Sanskrit stanza, especially the words for the muddy well, is too damaged for a secure complete transcription.] *Akṛtaka-pura-prasthānārtham*: so that the soul may set out for the **unmade city**, the divine Vaikuṇṭha beyond creation, preservation and dissolution. The present gross world is made and dissolved; leaving it for the eternal realm is leaving a constructed lodging for one's lasting home. The next *Gati-cintanādhikāra* will explain that onward route. *Tasmin kāle*: at the appointed hour of the body's fall, or the moment in which the Lord resolves to rescue. *Sa eva*: **He Himself**, the playful Lord who is also protector. *Naḥ*: for us who have surrendered. *Iha*: while still present in this body. *Śatādhikāṃ dhanim/nāḍīm*: the channel exceeding the hundred by one, the hundred-and-first *mūrdhanya* channel. *Praveśayati prabhuḥ*: the omnipotent Lord causes the soul to enter it. The commentary recalls the *Hārda*—the Lord present in the heart—through a Taittirīya passage about the **thumb-sized person**: **अङ्गुष्ठमात्रः पुरुषोऽङ्गुष्ठं च समाश्रितः। ईशः सर्वस्य जगतः ...** [source wording incomplete]. The thumb measure describes Him as accommodated to the heart-lotus for the individual soul's meditation, not as a limit to His universal lordship. He is ruler and enjoyer of the entire world, though present so intimately in the creature's heart. Other Upaniṣads are quoted to unfold that mystery.
+
+<!-- Source PDF p. 153; printed p. 1761. -->
+The *Kaṭha* says **अङ्गुष्ठमात्रः पुरुषो मध्य आत्मनि तिष्ठति। ईशानो भूतभव्यस्य न ततो विजुगुप्सते॥**, and another passage places the inner person within the heart. The *Chāndogya* speaks of the little lotus-home in this “city of Brahman”: **अथ यदिदमस्मिन् ब्रह्मपुरे दहरं पुण्डरीकं वेश्म दहरोऽस्मिन्नन्तराकाशः**. The **dahara-kuhara** of the Sanskrit verse designates this heart-cavity in which the all-controlling Lord always dwells. Why does He choose such intimate association with every soul? As *deva*, the Lord freely enacts His play, assigning courses of life to the four kinds of devotees in accordance with their longings. The knowing and surrendered soul is particularly dear, as **ज्ञानी त्वात्मैव मे मतम्** and **प्रियो हि ज्ञानिनोऽत्यर्थम्** (Gītā 7.17) indicate. To behold one so beloved mired in a degrading embodied condition cannot be a matter of indifference to Him. A human father cannot complacently watch a beloved child fall into a muddy well. Even if his own body is soiled by descending, he jumps down immediately to rescue the child. Likewise the Lord, from **uncaused compassion**, dwells within the very body of the soul plunged into saṃsāra. The passage **अनश्नन्नन्यो अभिचाकशीति** is taken as an indication of His guarding presence; **न ततो विजुगुप्सते** describes His absence of aversion. For Him the little heart itself is a magnificent temple, **आयतनं महत्**, since there He performs the work of protecting the dependent soul. Is He thereby tainted by that body's defects? The answer continues on the next page.
+
+<!-- Source PDF p. 154; printed p. 1762. -->
+Even when the Supreme Lord pervades bodies and imperfect things, He is untouched by their shortcomings. The Brahmasūtra **न स्थानतोऽपि परस्योभयलिङ्गं सर्वत्र हि** [the scan cites 3.2.11 in shortened form], together with the Upaniṣadic **अपहतपाप्मा**, **निरवद्यं निरञ्जनम्**, and a *Viṣṇupurāṇa* verse beginning **परः पराणां ...**, establishes His freedom from stain. His presence in a defect-bearing place brings Him **the delight of divine governance**, not any acquisition of that defect. As a lotus leaf may be in water without retaining the water, so the Lord is intimately present without being morally or materially tainted. The commentary returns the simile to the human soul: one who has fallen into the muddy well of saṃsāra must seek a state in which that mire does not cling. Attachment to objects through the mind makes the mud adhere. Hence the saying **मन एव मनुष्याणां कारणं बन्धमोक्षयोः। बन्धाय विषयासक्तं मुक्त्यै निर्विषयं मनः॥**. The Lord abides in the surrenderer's heart precisely to pull up the one who has grasped His lotus feet. A Bhāgavata verse speaks of the soul as fallen in the well of worldly existence, blinded by sense pleasures and seized by the serpent of time: apart from this Lord, who can rescue it? [Its exact printed Sanskrit is broken.] The *Saṅkalpasūryodaya* likewise describes the ocean of saṃsāra with waves of diseases and painful experience. The world-mother Śrī's compassion moves the Lord to descend for the endangered soul as a loving parent follows a child into a well. These illustrations concern the **same salvific solicitude**.
+
+<!-- Source PDF p. 155; printed p. 1763. -->
+The *Saṅkalpasūryodaya* comparison casts the rescuer in a mother's role, running after an innocent child into a well; the present verse's **पितुः क्रमात्** uses the corresponding image of a father who follows a fallen son. Countless souls are immersed in worldly enjoyment and cannot see the way out. Across their births as gods, humans and other beings the Lord offers knowledge and opportunity, and remains in their heart-cavity waiting for any among them to turn towards Him and take refuge at His feet. He has said in Gītā 3 that though nothing remains for Him to obtain, **नानवाप्तमवाप्तव्यं वर्त एव च कर्मणि**: He nevertheless remains engaged in work, understood here as protection of the world. Many do not make use of His benevolent resolve. When someone actually performs *bhara-nyāsa*, however, the Lord rejoices that His protective resolve has found its occasion. **Sa eva**—He Himself, and no other—acts; **tasmin kāle**, at the right moment, He manifests the light by which the hundred-and-first channel becomes apparent, and **praveśayati prabhuḥ**, causes the surrenderer to enter it. Calling Him *deva* does not deny His protective commitment; it is precisely the playful sovereign who undertakes protection and therefore cannot fail to accomplish it. The worldly realm, subject to origination and dissolution, is the soul's temporary manufactured residence. Vaikuṇṭha is the **akṛtaka-pura**, an abode not constructed and undone by cosmic processes. The departure is thus the journey from a temporary manufactured residence to the enduring city of the Lord, and anticipates the subject of the next chapter.
+
+<!-- Source PDF p. 156; printed p. 1764 [running number faint]. -->
+The chapter ends by pointing forward. In the following *Gati-cintanādhikāra*, the *arcirādi* way will be discussed. The Brahmasūtra **रश्म्यनुसारी** says that, after leaving the body through the upper channel, the soul travels following the rays of the sun. This does not bar one who dies by night or on a cloudy day: rays are present even when their visible light is hidden, as the continuation of warmth at night and the sun's continuing presence behind clouds indicate. Thus the *suṣumṇā* remains connected with the solar route regardless of the apparent hour of death. The promised release is not defeated by darkness or weather. The next adhikāra will discuss the stages of the path of light at length.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -10708,5 +12576,153 @@ a la ciudad que **no fue construida** por nadie.
 
 [[P1764]]
 
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Colophon.** Here end the Kannada word-meanings and purports entitled *Ācārya-hṛdayānveṣiṇī*, composed by Tirunārāyaṇapuram Vijayarāghavaśarma on the twentieth *Niryāṇādhikāra* of *Śrīmad Rahasyatrayasāra*. **श्रीमते श्रीनिवासमहादेशिकाय नमः**—Obeisance to Śrī Śrīnivāsa Mahādeśika. [The printed final name-mantra has corrupt letters; this is a conjectural restoration.]
+
+<!-- Source PDF p. 157 blank; p. 158 printed advertisement. -->
+**Publisher's advertisement (printed back cover)**
+The advertising page announces other Sanskrit works with Kannada word-meanings and explanations in the *Ācārya-hṛdayānveṣiṇī* series. Legible entries include *Abhītistava*, a hymn to Śrī Raṅganātha; *Śrīstuti*, a hymn to Śrī Raṅganāyaki; and additional parts of *Śrīmad Rahasyatrayasāra* dealing with early adhikāras, means and surrender, later accomplishments, and *Gati-cintanādhikāra*. It also mentions *Śrīyādi-catuḥślokī* and a work relating to the Viṣṇusahasranāma. [The advertisement's individual fascicle numbers, some prices, and the Bengaluru printer's precise address are illegible and have not been reconstructed.] This is publishing information, not a continuation of the doctrinal commentary.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अर्थ—‘वागिन्द्रिय का व्यापार रुक जाने पर भी मन की प्रवृत्ति देखी जाती है।’ इस कथन का आशय और उसकी सीमा अगले पृष्ठों पर विचारित है।
+
+<!-- मूल पीडीएफ पृष्ठ 137; मुद्रित पृष्ठ 1745 [मुद्रित अङ्क अस्पष्ट]। -->
+**अन्तिम स्मृति के विषय को कौन जान सकता है?**
+
+अब उस तमिल कथन की व्याख्या की जाती है कि देहावसान के समय प्रपन्न के पास उपस्थित लोग भी उसकी विशेष अन्तिम स्मृति को नहीं जान सकते। वाणी आदि बाह्य इन्द्रियों का व्यापार रुक जाने पर वह व्यक्ति ‘मुझे इस प्रकार का स्मरण हो रहा है’ ऐसा कह नहीं सकता। न किसी बाह्य चिह्न से निश्चित रूप में स्मरण का विषय पहचाना जा सकता है। फिर प्रश्न होता है—वागिन्द्रिय का व्यापार नष्ट हो जाने पर क्या मन की प्रवृत्ति रह सकती है? हाँ। इसके लिए श्रीरामानुजाचार्य के *श्रीभाष्य* का वचन प्रस्तुत किया गया है:
+
+> दृश्यते हि वागिन्द्रियोपरतेऽपि मनःप्रवृत्तिः।
+
+अर्थ—‘वाणी की इन्द्रिय शान्त हो जाने पर भी मन की प्रवृत्ति देखी जाती है।’ यह वचन यह बताने के लिए है कि किसी उपयुक्त बाह्य संकेत से मन में **किसी** प्रवृत्ति का होना समझा जा सकता है। उससे यह सिद्ध नहीं होता कि देखनेवाले यह भी जान लेते हैं कि वह व्यक्ति किस निश्चित पदार्थ का स्मरण कर रहा है। जिस प्रत्यक्ष या अनुमान से मनोवृत्ति का अस्तित्व जाना जाता है, उसी से उसकी विशिष्ट विषयवस्तु नहीं जानी जाती। इसीलिए पास खड़े हुए लोगों की अज्ञानता बताना श्रीभाष्यकार के उक्त वचन के विरुद्ध नहीं है।
+
+यह भाष्यवाक्य **वाङ् मनसि दर्शनाच्छब्दाच्च** (*ब्रह्मसूत्र* 4.2.1) की व्याख्या के प्रसङ्ग में आता है। श्रुति में वाणी का मन में प्रवेश बताया गया है; इसका तात्पर्य यह नहीं कि वाणी का द्रव्यस्वरूप बदलकर वही मन हो जाता है। मन वागिन्द्रिय का उपादान कारण नहीं है। यहाँ इन्द्रियों की प्रवृत्तियाँ सूक्ष्म अवस्था में मन से सम्बद्ध हो जाने की चर्चा है। अतः भाष्यकार के **दृश्यते हि** का अर्थ सावधानी से समझना होगा। अगले पृष्ठ पर ऐसे ‘देखने’ की दो सम्भावित व्याख्याएँ दी गई हैं।
+
+<!-- मूल पीडीएफ पृष्ठ 138; मुद्रित पृष्ठ 1746। -->
+पहली व्याख्या यह है कि रोगी के निकट रहनेवालों को उसके हाथ के हिलने अथवा किसी दूसरी चेष्टा से यह अनुमान हो सकता है कि वाणी बन्द होने पर भी मन अभी कार्य कर रहा है। वे मनोवृत्ति का होना जानते हैं, उसके प्रत्येक विषय को नहीं। दूसरी व्याख्या में किसी व्यक्ति को स्वयं ऐसी अवस्था का अनुभव होता है। कोई प्रबल व्याधि आने पर बोलने की शक्ति खो सकता है, फिर भी भीतर सोचता रहता है; यदि वह रोग से बचकर स्वस्थ हो जाए, तो बाद में अपने उस अनुभव का वर्णन कर सकता है। इस दूसरी रीति में मनोवृत्ति की बात दूसरे के अनुमान पर नहीं, स्वयं अनुभव करनेवाले की स्मृति और साक्ष्य पर निर्भर होती है। तमिल पाठ में इसी को ‘कुछ रोगादि अवस्थाओं में स्वयं जैसा अनुभव किया है, उसे कहने के रूप में भी लिया जा सकता है’ ऐसा बताया गया है।
+
+दोनों प्रकार से ‘वाणी का व्यापार रुकने पर भी मन की प्रवृत्ति होती है’ यह तथ्य स्पष्ट होता है। इसीलिए श्रीभाष्यकार के **हि** पद से उसका सिद्ध होना सूचित होता है। किन्तु ‘मन में कुछ होता है’ और ‘भगवान् ही उस मनोवृत्ति के विषय हैं’, इन दोनों कथनों का प्रमाण अलग है। अन्तिम अवस्था में प्रपन्न की भगवद्विषयक स्मृति भगवान् की कृपा से होती है, यह पूर्वोक्त प्रमाणों से स्वीकार किया जाता है; उसकी विषयवस्तु आसपास के प्राकृतिक गुणों से सम्बद्ध लोगों के प्रत्यक्ष में आए, ऐसी बात नहीं। इस भेद के कारण श्रीभाष्य के प्रतिपादन और समीपस्थ जनों की असमर्थता में कोई विरोध नहीं रह जाता।
+
+<!-- मूल पीडीएफ पृष्ठ 139; मुद्रित पृष्ठ 1747। -->
+तमिल निष्कर्ष, जिसका आशय कन्नड टीका से स्पष्ट होता है, यह है—*aṉpiṉpu bhagavad-viṣayattil antima-smṛti muktarāgiravarkkum mōkṣam koḍukkiṟavarkkum teriyum; ittaṉai*। अर्थात् ‘इसके बाद भगवान् को विषय बनाकर होनेवाली अन्तिम स्मृति उस व्यक्ति को ज्ञात होती है जो मुक्त हो रहा है, और उनको ज्ञात होती है जो मोक्ष देते हैं; बस इतना ही।’ पदानुसार **मुक्त होनेवाला** अपनी उस चेतना को जानता है; **मोक्ष देनेवाले** श्रीपति भी उसे जानते हैं। अन्य बद्ध जीवों के विषय में यह प्रत्यक्षज्ञान नहीं कहा जा सकता। मुक्ति प्राप्त होने पर अपने स्वरूप का आविर्भाव पानेवाला जीव उस विषय को जान सकता है और परमात्मा रक्षणकर्ता होने के कारण जानता ही है।
+
+मूल में केवल ‘ईश्वर जानता है’ न कहकर ‘मोक्ष देनेवाला जानता है’ क्यों कहा गया? टीकाकार बताते हैं कि ब्रह्मा, रुद्र, इन्द्र, यम आदि, जो इस परम्परा की दृष्टि से स्वतन्त्र मोक्षदाता नहीं हैं, उन्हें भी प्रपन्न की विशेष अन्तिम भगवत्स्मृति का प्रत्यक्ष ज्ञाता मानने की आवश्यकता नहीं। यहाँ ज्ञान का सम्बन्ध स्वयं मुक्ति पानेवाले और उसे देनेवाले से स्थापित किया गया है। **दृश्यते हि** के दो निर्वाह फिर स्मरण कराए जाते हैं: एक ओर देहावसान की आशङ्कावाले रोग में बाह्य चेष्टा से मन की प्रवृत्ति का अनुमान; दूसरी ओर बच जानेवाले रोगी द्वारा अपने पूर्व अनुभव का कथन। अतः वह भाष्यवचन **अन्तिम स्मृति का विशेष विषय** प्रत्यक्ष होने का विधान नहीं है। बीमारी की ऐसी अवस्था का वर्णन भी उसके अन्तर्गत हो सकता है जो अन्ततः मृत्यु में परिणत न हो। इस प्रकार केवल मन की प्रवृत्ति के प्रमाण से विशेष भगवत्स्मृति का प्रत्यक्षज्ञान सिद्ध नहीं होता।
+
+<!-- मूल पीडीएफ पृष्ठ 140; मुद्रित पृष्ठ 1748। -->
+**अन्तिम स्मृति के बाद की अवस्थाएँ**
+
+अब अन्तिम स्मृति के पश्चात् प्राप्त होनेवाली दशाओं का विचार आरम्भ होता है। तमिल वाक्य का अभिप्राय यह है कि उसके बाद योगियों और अयोगियों से कोई भेद न रखते हुए जीव, हृदय में स्थित **हार्दरूपी परमात्मा** के समीप, सुषुप्ति के सदृश अवस्था में रहता है। [मूल की आरम्भिक संयुक्त अभिव्यक्ति क्षतिग्रस्त है; कन्नड व्याख्या से ‘योगी-अयोगी के लिए इस तत्कालीन दशा में समानता’ का अर्थ स्पष्ट है।] कुछ पाठों में प्रथम वर्ग-विभाजन भिन्न ढङ्ग से पढ़ा जा सकता है; यहाँ प्रतिपादित मुख्य तथ्य नहीं बदलता। पहले बताया गया था कि इन्द्रिय, मन, प्राण और सूक्ष्म भूतों के साथ जीव हार्द-अन्तर्यामी की समीपता को प्राप्त करता है। उस विश्राम-जैसी दशा की तुलना गहरी नींद से की जाती है।
+
+टीकाकार अन्तिम स्मृति के बाद की दशाओं को दो दृष्टियों से अलग करते हैं। पहली, परमात्मा के समीप रहने की **सुषुप्ति-तुल्य स्थिति**, जिसमें बाहर से विशेष चेष्टा दिखाई नहीं देती। दूसरी, आगे प्राप्त होनेवाला ऐसा ज्ञानप्रकाश जिसका फिर अवसान नहीं होता। भक्तियोग का साधक, स्वतन्त्र प्रपत्ति करनेवाला और अन्य जीव—सबकी इन्द्रियगत प्रवृत्तियों के निवर्तन के स्तर पर उपर्युक्त सुषुप्ति-सादृश्य कहा जा सकता है। प्रश्न यह है कि क्या इससे **धर्मभूतज्ञान** के विकास में भी सर्वथा अभेद सिद्ध होता है? टीकाकार कहते हैं कि नहीं। बाह्य निष्क्रियता का एक-जैसा दिखना आत्मा के ज्ञान-विस्तार को एक-जैसा मान लेने का कारण नहीं है। इसी शङ्का के समाधानार्थ आगे के प्रमाण प्रस्तुत किए जाते हैं।
+
+<!-- मूल पीडीएफ पृष्ठ 141; मुद्रित पृष्ठ 1749। -->
+‘बिना भेद’ का सम्बन्ध उस समय हार्द-परमात्मा के समीप विश्राम की दशा से है; इसका अर्थ यह नहीं कि सभी जीवों के धर्मभूतज्ञान का विकास समान सीमा तक सङ्कुचित हो जाता है। **काष्ठपाषाणसन्निभम्**—‘लकड़ी और पत्थर के समान’—और **नष्टस्मृतिरपि**—‘स्मृति का लोप होने पर भी’—जैसे वचन उद्धृत किए जाते हैं। श्रीपेरियाऴ्वार् का तमिल पद **நினைக்கமாட்டேன்** (*niṉaikka māṭṭēṉ*) भी स्मरण किया जाता है—‘मैं स्मरण नहीं कर पाऊँगा।’ भाव यह है कि शरीर की व्याधि और इन्द्रियों की असमर्थता के कारण साधक इच्छापूर्वक स्मरण नहीं कर पाता। जिस पाशुर में यह कहा गया है, उसमें वात, पित्त और श्लेष्म के विकारों से शरीर के व्यथित होने का वर्णन है। इस प्रकार का असमर्थतावचन भगवान् के विशेष कृपाप्रसाद से प्राप्त आन्तरिक ज्ञानप्रकाश के नष्ट हो जाने का प्रमाण नहीं है।
+
+यदि कोई यह कहे कि हार्द-परमात्मा की समीपता में पहुँचे हुए प्रपन्न का विकसित ज्ञान भी उसी प्रकार पूर्णतः नष्ट या संकुचित हो जाता है जैसे किसी और का, तो फिर उसके लिए बताया गया विशेष उपकार कहाँ रहा? अभी तो कहा गया था कि प्रभु अपने पूर्ण अनुग्रह से प्रपन्न में अन्तिम भगवत्स्मृति उत्पन्न करते हैं और उसे अपने समीप ग्रहण करते हैं। उस कृपाप्रसाद को स्वीकार करने के बाद, केवल लकड़ी-पत्थर जैसी बाह्य निष्क्रियता देखकर विकसित ज्ञान के विनाश की कल्पना करना निराधार है। ‘मैं स्मरण नहीं कर सकता’ और ‘भगवान् की कृपा से आत्मा में ज्ञान का कोई प्रकाश भी नहीं रह सकता’, ये दो अलग कथन हैं। यहाँ पूर्वोक्त प्रमाणों से पहले कथन का बोध होता है, दूसरे का नहीं।
+
+<!-- मूल पीडीएफ पृष्ठ 142; मुद्रित पृष्ठ 1750 [मुद्रित अङ्क अस्पष्ट]। -->
+उस कल्पना में दूसरी कठिनाई भी है। हार्द-परमात्मा के समीप विश्राम के पश्चात् प्रपन्न शेष सौ नाड़ियों को छोड़कर एक सौ एकवीं **ब्रह्मनाड़ी** में प्रवेश करता है। यदि उससे ठीक पहले उसके ज्ञान का विकास बिल्कुल नष्ट हो गया हो, तो क्या वह ज्ञानशून्य होकर उस मार्ग में जाएगा? यदि कहा जाए कि उस क्षण भगवान् नया ज्ञान उत्पन्न कर देते हैं, तो जो वस्तु नयी उत्पन्न हुई है उसके विनाश की सम्भावना भी स्वीकार करनी होगी। किन्तु मुक्त जीव के ज्ञान को अनावरण, निरन्तर और स्थायी बतानेवाले प्रमाणों से यह संगत नहीं। इसलिए उस सुषुप्ति-सदृश दशा में चेष्टा का अभाव होने पर भी पहले से प्राप्त ज्ञान-विकास के समूल लोप अथवा संकोच की कल्पना आवश्यक नहीं है।
+
+इसके समर्थन में भगवद्गीता 15.15 उद्धृत है:
+
+> सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च।
+
+अर्थ—‘मैं सबके हृदय में स्थित हूँ; मुझसे ही स्मृति, ज्ञान और अपोहन होते हैं।’ **स्मृति** पूर्वानुभव के संस्कार से उस अनुभव के विषय का स्मरण है। **ज्ञान** इन्द्रियों, आगम अथवा योग द्वारा वस्तु का निश्चय करानेवाला बोध है। **अपोहन** का एक अर्थ विस्मृति अथवा ज्ञान का अभाव है। टीकाकार दूसरा अर्थ भी देते हैं, और इस प्रसङ्ग में उसे अधिक युक्त समझते हैं—ऊहापोह अथवा प्रमाण के विषय में विचार; जैसे कौन-सी प्रमाण-सामग्री किस स्थिति में प्रयोज्य है तथा किस साधन से वस्तु का ठीक निर्णय होगा, इसका विवेचन। जो सर्वज्ञ प्रभु हृदय में स्थित हैं, उन्हीं के कारण ऐसी स्मृति, ज्ञान और विचार-शक्ति का प्रकाश होता है। आगे उस सर्वज्ञ के द्वारा जगाए जाने और प्रकाशित द्वार से प्रस्थान करने का निरूपण है।
+
+<!-- मूल पीडीएफ पृष्ठ 143; मुद्रित पृष्ठ 1751 [मुद्रित अङ्क अस्पष्ट]। -->
+तमिल वाक्य का अर्थ है—‘उस सर्वज्ञ ने ज्ञान-विकास के साथ जगा दिया; उनके द्वारा प्रकाशित द्वार को पाकर जब जीव ब्रह्मनाड़ी में प्रवेश करता है, तब उसके बाद कालतत्त्व के रहने तक उसके लिए एक ही दिन बना रहता है।’ **प्राज्ञ**, जो सब कुछ भलीभाँति जानते हैं, वे सर्वज्ञ परमेश्वर हैं। **उणर्त्ति**, जगाना, जीव के ज्ञान-विकास को प्रकाशित करना है। **तत्प्रकाशित-द्वार**, उन्हीं की अनुकम्पा के तेज से प्रकट किया गया प्रवेशमार्ग है। **ब्रह्मनाड़ी** वही एक सौ एकवीं नाड़ी है। **पिन्पु**, उसके बाद; **कालतत्त्व के रहने तक**, अर्थात् अनन्तकाल तक; **एक ही दिन**, अर्थात् ऐसी अवस्था जिसमें ज्ञान-संकोचरूपी रात्रि फिर नहीं आती। इस प्रकार आगे उस प्रपन्न को बार-बार सुषुप्ति के अन्धकार-जैसे संकोच से गुजरना नहीं पड़ता।
+
+पहले कर्मवश प्रकृति के सम्बन्ध ने आत्मा के धर्मभूतज्ञान को संकुचित किया था। भगवान् का अनुग्रह मिलने पर वह प्रतिबन्ध हटता है और आत्मा का निजस्वरूप प्रकाशित होता है। छान्दोग्यश्रुति का वचन है:
+
+> एवमेवैष सम्प्रसादोऽस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसम्पद्य स्वेन रूपेणाभिनिष्पद्यते।
+
+अर्थ—‘इसी प्रकार यह प्रशान्त आत्मा इस शरीर से उठकर परम ज्योति को प्राप्त होता है और अपने ही स्वरूप में प्रकट होता है।’ यहाँ **स्वेन रूपेण**, ‘अपने ही स्वरूप में’, शब्द विशेष महत्त्व रखते हैं। न कोई नयी आत्मा रची जाती है, न उसका स्वभाव बाहर से नया बनाकर जोड़ा जाता है; उसका अपना स्वरूप प्रकट होता है। इसी बात का प्रतिपादन अगले पृष्ठ पर ब्रह्मसूत्र तथा तीन दृष्टान्तों से किया जाता है।
+
+<!-- मूल पीडीएफ पृष्ठ 144; मुद्रित पृष्ठ 1752। -->
+इस अर्थ को ब्रह्मसूत्र **सम्पद्याविर्भावः स्वेनशब्दात्** (4.4.1) भी स्थापित करता है—‘प्राप्ति के पश्चात् स्वरूप का आविर्भाव होता है, क्योंकि श्रुति में “स्वेन”—अपने—शब्द आया है।’ तदनन्तर *विष्णुधर्म* में शौनक मुनि से सम्बद्ध तीन श्लोक दिए गए हैं। उनका निरूपण इस प्रकार है:
+
+> यथा न क्रियते ज्योत्स्ना मलप्रक्षालनान्मणेः।  
+> दोषप्रहाणान्न ज्ञानमात्मनः क्रियते तथा॥
+
+अर्थ—‘जिस प्रकार मणि का मैल धोने से उसकी ज्योति **नयी उत्पन्न नहीं** की जाती, उसी प्रकार दोष हट जाने पर आत्मा का ज्ञान नया उत्पन्न नहीं किया जाता।’ मणि का अपना प्रकाश पहले भी था; मैल हटने पर वह दीखने लगा। वैसे ही कर्मजन्य आवरण हटने पर जीव का अपना ज्ञान प्रकट होता है। धोना प्रकाश का उत्पादन नहीं, उसके प्रकाश में आने का कारण है।
+
+> यथोदपानकरणान्न क्रियते जलाम्बरम्।  
+> सदेव नीयते व्यक्तिमसतः सम्भवः कुतः॥
+
+अर्थ—‘जिस प्रकार कुआँ खोदने से जल और आकाश नये उत्पन्न नहीं किए जाते, पहले से विद्यमान वस्तु ही प्रकट होती है—जो है ही नहीं उसकी ऐसी उत्पत्ति कहाँ से होगी?’ कुएँ की खुदाई जल को उपलब्ध कराती है; जल का द्रव्यस्वरूप उसी क्षण नया बनता नहीं। ज्ञान का विकास भी उसी प्रकार पहले से विद्यमान स्वरूप का आविर्भाव है।
+
+> तथा हेयगुणध्वंसादनबोधादयो गुणाः।  
+> प्रकाश्यन्ते न जन्यन्ते नित्या एवात्मनो हि ते॥
+
+अर्थ—‘इसी प्रकार त्याज्य गुणों के विनाश से आत्मा के ज्ञानादि गुण प्रकाशित होते हैं, नये उत्पन्न नहीं किए जाते; क्योंकि वे आत्मा के नित्य गुण ही हैं।’ [उद्धृत पाठ में **अनबोधादयो** का अक्षररूप स्पष्ट नहीं; कन्नड व्याख्या इसे ‘ज्ञान आदि गुण’ समझाती है।] टीका में ‘आदि’ के अन्तर्गत आनन्द, सत्यकामत्व और सत्यसङ्कल्पत्व जैसे गुण गिनाए गए हैं। यहाँ न आत्मा का नया निर्माण कहा गया, न उसके ज्ञान का अस्थायी उत्पादन; कर्मवश संकुचित तत्त्व कृपा से प्रकाशित होता है।
+
+इसीलिए **तस्य ह वैतस्य हृदयस्याग्रं प्रद्योतते** और उसके साथ आनेवाले, उस प्रकाश से आत्मा के प्रस्थान का उल्लेख करनेवाले श्रुतिवाक्य उद्धृत किए जाते हैं। परमात्मा मार्ग के द्वार को प्रकाशित करते हैं; आत्मा उसमें प्रवृत्त होती है। अपने स्वरूप का आविर्भाव हो जाने पर फिर कर्मबन्ध नहीं रहता, इसलिए ज्ञानसङ्कोचरूपी रात्रि की पुनरावृत्ति नहीं होती। आत्मा का ज्ञान-विकास अनवरत रहता है। इसके बाद की व्याख्या बताती है कि प्रभु प्रस्थान करनेवाले प्रपन्न को उचित नाड़ी से अपनी नित्यविभूति की ओर किस प्रकार ले जाते हैं।
+
+<!-- स्रोत PDF पृ. 145; मुद्रित पृ. 1753। -->
+पूर्व विवेचन में मुक्त जीव के अखण्ड ज्ञानप्रकाश को **एक दिन** से तुलना की गयी। तमिऴ *ओरु पगलाय् उणर्त्तिये याम्* का अभिप्राय है ऐसा जागरण जिसमें पुनः रात्रिवत् ज्ञानसङ्कोच नहीं आता। पहले *पुरुषार्थकाष्ठाधिकार* के अन्तिम श्लोक में भी *मुक्तैश्वर्य-दिन* कहकर पूरी मुक्तावस्था को एक दिन की भाँति बताया था। कुछ उपनिषद्वचन, जिनमें **स वै एष ब्रह्मलोकः** [मूल उद्धरण अपूर्ण है] सम्मिलित है, उसी अविच्छिन्नता के प्रमाण हैं। वर्तमान अध्याय का मुख्य निर्णय है कि **प्रपन्न के मोक्षार्थ देहत्याग का देश, काल या शरीर की दशा सम्बन्धी कोई नियम नहीं है**। अब इसे समापन के तमिऴ पद में फिर कहते हैं: भगवान् की कृपा से वह मूर्धन्यनाड़ी में प्रवेश करके अर्चिरादि मार्ग से उनकी प्राप्ति करता है। मुद्रित पद के **दो प्रकार के पदच्छेद** दिये हैं। *सारदीपिका* कोष्ठक में दिये पाठ को लेकर “जो कुछ भी हो”, “वहाँ” और “सेवक” जैसे पद अलग करती है। *सारप्रकाशिका*, *सारविवरण* तथा *सारसङ्ग्रह* कोष्ठकबाह्य पाठ स्वीकार करके श्रीरङ्गनाथ के सेवकों से सम्बन्धित पद मिलाते हैं। अर्थ में विशेष भेद नहीं। पहले अर्थ में सम्बोधन सर्वेश्वरपादसेवक प्रपन्नों को है। **मिन्निलै मेनि**—बिजली के चमकने जितना अस्थायी हमारा शरीर; **विडुम् पयणत्तु**—इस शरीर को छोड़ने की यात्रा, अर्थात् वर्तमान निर्गमनाधिकार का विषय। **निलक्किलदोर्** से जिस मार्ग में प्रतिरोध नहीं, उसका संकेत है। शेष व्याख्या अगले पृष्ठ पर है।
+
+<!-- स्रोत PDF पृ. 146; मुद्रित पृ. 1754। -->
+तमिऴ मूल का जो भाग सुरक्षित पढ़ा जाता है वह है—
+
+> மின்னிலை மேனி விடும்பயணத்து நிலக்கிலதோர்  
+> நன்னிலையான நடுநாடி வழிக்கு நடந்திடவே ...
+
+[मूल कन्नड़ लिप्यन्तरण में आगे का पद बहुत विकृत है; केवल विश्वसनीय भाग तमिऴ लिपि में रखा है। ग्रन्थ दो पाठान्तरों के पदच्छेद भी बताता है।] **मिन्निलै मेनि**—बिजली के समान अस्थिर देह; **विडुम् पयणत्तु**—उसे छोड़ते हुए यात्रा में; **निलक्किलदोर्**—बाधारहित; **नन्निलैयान**—भगवत्प्राप्ति कराने वाली अनुपम उचित स्थिति वाला; **नडु नाडि वळिक्कु**—मध्य की सुषुम्ना, जिसे ब्रह्मनाड़ी तथा मूर्धन्यनाड़ी कहते हैं; **नडन्दिडवे**—उसमें जाने के लिए। ऐसे प्रपन्नों के विषय में *अङ्गु यादानुम् आनाल्* का अर्थ किसी भी **देश, काल और बाह्य निमित्त** का होना है। परमेश्वर जिस स्थान और समय में शरीरत्याग कराएँ, **वही शुभ देश, वही शुभ दिन और वही शुभ निमित्त** बनता है। निमित्त देहावसान का कारण अथवा परम्परागत ज्योतिषीय लग्न हो सकता है। दूसरे पदच्छेद में श्रीरङ्गनाथ के चरणसेवकों को सम्बोधित किया गया है: वे जिस देशकाल-निमित्त में इस विद्युद्-सदृश शरीर को छोड़ें, वही अवरोधहीन ब्रह्मनाड़ी में प्रवेश के लिए उत्तम है। फलार्थ एक ही है। सामान्य यात्रियों को शुभमुहूर्त देखकर निकलते हैं; तो ऐसी असाधारण यात्रा के लिए मुहूर्त क्यों न चाहिए? उत्तर: भगवान् ने सम्पूर्ण भार उठा लिया है। उनका नियुक्त स्थान, क्षण और देहावसान का कारण ही इस यात्रा के प्रशस्त साधन हैं।
+
+<!-- स्रोत PDF पृ. 147; मुद्रित पृ. 1755। -->
+जब सांसारिक साधनों से मिलने वाले फल में संशय हो, तब कोई शुभाशुभ काल और निमित्त की जाँच कर सकता है। किन्तु भगवान् ने प्रपन्न को अपना सान्निध्य दिलाने का स्वयं उत्तरदायित्व लिया है: अन्तिम अनुकूल चेतना उनकी देन है; हृदयस्थ भगवान् में विश्राम, ब्रह्मनाड़ी में प्रवेश, अर्चिरादि गमन तथा मोक्ष सब वे ही कराते हैं। जब फल का आश्वासन उन्हीं से है, फिर अन्य देश-काल की शर्त क्या करे? आपत्ति: शान्तिपर्व में भीष्म ने देहत्याग के लिए उत्तरायण और शुक्लपक्ष की प्रतीक्षा की थी। उद्धृत वचन का प्राप्य भाग—**भीष्मस्य कुरुशार्दूल देहोत्सर्गं महात्मनः । प्रवृत्तमासीत् त्वयने उत्तरेण दिनाकरे ... शुक्लपक्षस्य चाष्टम्यां माघमासस्य पार्थिव ...** [अक्षर विकृत हैं]—उत्तरायण, माघ शुक्लाष्टमी की बात कहता है। यदि काल-नियम नहीं है तो ऐसा क्यों? भीष्म महाभागवत थे और योगशक्ति तथा श्रीकृष्ण के प्रसाद से इच्छानुसार प्राणत्याग करने में समर्थ थे। उन्होंने उत्तरायण की प्रशस्तता प्रकट करके लोक में धर्मप्रवर्तन के लिए वह समय चुना, इसलिए नहीं कि अन्य समय मोक्ष रुक जाता। बाहरी दशा तो युद्धक्षेत्र और शरशय्या की थी, जो सामान्यतः प्रशस्त मृत्यु का अनिवार्य रूप नहीं मानी जाती। श्रीभाष्य में भीष्म के आचरण को योगप्रभाव से मृत्यु का समय चुनने वाले पुरुष का धर्मप्रवर्तनार्थ उत्तरायण-महत्त्व दिखाना कहा है। दिन, शुक्लपक्ष और उत्तरायण को *प्रशस्त* कहने वाला स्मृतिवचन प्रपन्न की मुक्ति की बाधक शर्त नहीं है। अगले पृष्ठ पर यही बात आगे स्पष्ट की जाती है।
+
+<!-- स्रोत PDF पृ. 148; मुद्रित पृ. 1756। -->
+प्रशस्त समय का उपदेश अन्य साधकों के सम्बन्ध में है। पुनः गीता के आठवें अध्याय से आपत्ति की जाती है—
+
+> अग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम्।  
+> तत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः॥ ८.२४
+>
+> धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम्।  
+> तत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते॥ ८.२५
+>
+> शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते।  
+> एकया यात्यनावृत्तिमन्ययावर्तते पुनः॥ ८.२६
+
+क्या इससे दिन, शुक्लपक्ष और उत्तरायण में मरने पर अनावृत्ति तथा रात, कृष्णपक्ष और दक्षिणायन में मरने पर संसार में लौटना सिद्ध नहीं होता? नहीं। **गती**—“ये दोनों गतियाँ”—स्वयं सिद्ध करता है कि ये **मार्ग** हैं, केवल मृत्यु के समय नहीं। फिर **अग्नि** और **ज्योति** को दिन, शुक्लपक्ष और उत्तरायण के साथ रखा है; अग्नि स्वयं कोई कालविभाग नहीं है। इसलिए इनके अधिदेवताओं से युक्त मार्ग समझने चाहिए। **तत्र प्रयाता गच्छन्ति**—“वहाँ से जाने वाले पहुँचते हैं”—कहा है, **तदा**—“उस समय”—नहीं। सप्तमी मार्गस्थान का बोध कराती है। यदि गीता 8.23 में **यत्र काले** कहकर आगे दिन-मास बताये हैं तो काल का सीधा अर्थ क्यों नहीं? अर्जुन ने अध्याय के आरम्भ में सात प्रश्नों में कहीं नहीं पूछा था कि कौन-सी घड़ी मरने के लिए उत्तम है। उन्होंने पूछा कि अन्तसमय में विविध योगी भगवान् को कैसे जानते हैं। उत्तर में पहले अन्तिमस्मृति और फिर उस परवर्ती यात्रा की दो गतियाँ बतायी गयीं, न कोई मृत्यु-पञ्चाङ्ग।
+
+<!-- स्रोत PDF पृ. 149; मुद्रित पृ. 1757 [अङ्क अस्पष्ट]। -->
+**काल** से दिन से वर्ष तक के समयाभिमानी देवताओं वाला मार्ग लक्षित है। अन्यथा विभिन्न उपासकों को क्रमशः अनावृत्ति और आवृत्ति क्यों? **शुक्ल अथवा अर्चिरादि मार्ग** ब्रह्मज्ञानी योगी का है; **कृष्ण अथवा धूमादि मार्ग** अन्य पुरुषार्थ चाहने वालों का। गीता 8.24 में **ब्रह्मविदः** तथा 8.25 में **योगी** का अलग प्रयोग भी साध्यों के भेद को दिखाता है। विस्तृत विवेचन *श्रीभाष्य* तथा *तात्पर्यचन्द्रिका* में है। इन विषयों पर विचार करने वाले श्रीदेशिक महान् ज्ञाननिधि हैं; उन्होंने अतिशय कृपा से बताया कि प्रपन्न का जिस दशा में देहत्याग हो, **वही शुभ देश, वही शुभ दिन और वही शुभ कारण** है—क्योंकि उसी क्षण से भगवान् उसका अभिमत मोक्ष देते हैं। भगवान् का संकल्प होने पर *मध्यनाड़ी* अर्थात् ब्रह्मनाड़ी के प्रवेश में कोई प्रतिरोध नहीं है; दूसरी सौ नाड़ियों से निकलना दूसरी गतियों का कारण बनता है। इसलिए **नन्निलैयान नडु नाडि वळि** उत्तम, अवरोधहीन मूर्धन्य मार्ग है। *मिन्निलै* का दूसरा अर्थ भी है: नियत आयु पूरी होने पर शरीर छोड़ने की घटना बिजली की चमक जैसे क्षणभर में होती है; उस क्षण विस्तृत देशकाल-विचार करना सम्भव ही कहाँ? यह मुहूर्तसमीक्षा छोड़ने का दूसरा कारण है।
+
+<!-- स्रोत PDF पृ. 150; मुद्रित पृ. 1758। -->
+अथवा **मिन्निलै** शब्द देह का नहीं, **नाड़ी का विशेषण** माना जाए। जिस प्रकार “प्रतिबन्धरहित” और “सुस्थित” मध्यनाड़ी के विशेषण हैं, वैसे ही वह भगवान् के प्रभाव से **विद्युत् के समान प्रकाशित** होकर मरणासन्न जीव को उसमें प्रवेश करने योग्य द्वार देती है। उद्धृत ब्रह्मसूत्र **तदोकोऽग्रज्वलनं तत्प्रकाशितद्वारो विद्यासामर्थ्यात् तच्छेषगत्यनुस्मृतियोगाच्च हार्दानुगृहीतः शताधिकया** (मूलानुसार 4.2.16) बताता है कि हृदय का अग्रभाग प्रकाशित होता है, उससे द्वार उज्ज्वल होता है, और हार्द परमेश्वर के अनुग्रह से वह साधक एक सौ एकवीं नाड़ी द्वारा निकलता है। ब्रह्मविद्या की सामर्थ्य और उसके अङ्गरूप अर्चिरादि-गतिचिन्तन का भी सूत्र में निर्देश है; किन्तु हृदयस्थ पुरुषोत्तम का अनुग्रह ही वास्तविक सहायक है। इस प्रकार *मिन्निलै नडु नाडि वळि* से “बिजली-जैसी ज्योति वाला मध्यनाड़ीमार्ग” भी समझ सकते हैं। दोनों पदच्छेदों और व्याख्याओं से निष्कर्ष वही है: ईश्वरप्रसाद जिस देश, काल और निमित्त में मिले, वही पर्याप्त और प्रशस्त है। अब **अवतारिका** में अन्तिम संस्कृत श्लोक से पहले नयी शङ्काएँ आती हैं। यह शरीर अत्यन्त हेय है; फिर भगवान् इसी में हार्द रूप से रहकर इतनी कृपा क्यों करते हैं? सृष्टि से अब तक हृदयस्थ होकर भी ऐसा अद्भुत उद्धार पहले क्यों नहीं किया? और यदि उन्हें लीलाविभूति प्रिय है, तो जीव को उससे अलग कर अपनी लीला में कमी क्यों करेंगे? आगे के दृष्टान्त से समाधान मिलेगा।
+
+<!-- स्रोत PDF पृ. 151; मुद्रित पृ. 1759। -->
+अन्तिम श्लोक में परमेश्वर की तुलना **उस पिता से है जो कीचड़ से भरे कुएँ में गिरे अपने प्रिय बच्चे को निकालने के लिए स्वयं नीचे उतरता है**। सभी जीव भगवान् के पुत्रवत् हैं और लीलाविभूति तथा नित्यविभूति दोनों उन्हीं की हैं। फिर भी लीलाविभूति कर्मानुसार सुख-दुःख का फल देती है और **दुःखालयमशाश्वतम्** कहलाती है। परमपद का सुख इसके विपरीत सांसारिक बन्धन से रहित है। उसकी तुलना में संसार की दशा कीचड़भरे कुएँ की है। जब बच्चा बाहर आने को योग्य और तैयार हुआ, तब स्नेहशील पिता उसे उठाने से क्यों चूकेगा? असंख्य जीवों में से एक की मुक्ति से भगवान् की लीलाविभूति का कोई ह्रास नहीं होता। स्वयं हृदय में रहकर रक्षा करने से उनकी पवित्रता भी कम नहीं होती। श्लोक का आरम्भ **दहरकुहरे देवस्तिष्ठन् ...** है; पाठान्तर **जठरकुहरे** भी दिया गया है। *दहर* शास्त्रवर्णित हृदयगुहा है, जिसमें अन्तर्यामी निवास करते हैं। *जठर* पाठ लेने वाले आचार्यों के लिए वह सामान्य देहगुहा का उपलक्षण है; तब भी वास्तविक आश्रय सूक्ष्म हृदय है, भौतिक उदर नहीं। **देवः**—लीलारस का भोक्ता; **प्रभुः**—स्वामी। कीचड़भरे कुएँ के लिए श्लोक में प्रयुक्त शब्दों को अमरकोश के कीचड़वाचक पर्यायों से समझाते हैं। **निपतित-निजापत्य**—अपना गिरा हुआ बच्चा; **आदित्सा**—उठा लेने की इच्छा; **अवतीर्ण**—कुएँ में उतरा हुआ पिता। दृष्टान्त का प्रयोजन प्रेमवश नीचे आने से **भगवान् को दोष न लगना** है।
+
+<!-- स्रोत PDF पृ. 152; मुद्रित पृ. 1760। -->
+समाप्तिश्लोक का पठनीय उत्तरार्ध—
+
+> ... स एव शताधिकाम्  
+> अकृतकपुरप्रस्थानार्थं प्रवेशयति प्रभुः॥ ४५॥
+
+[संस्कृत श्लोक का पूर्वार्ध, विशेषतः कीचड़युक्त कुएँ के पद, अत्यन्त विकृत हैं; गढ़कर पूरा पाठ नहीं दिया गया है।] **अकृतकपुरप्रस्थानार्थम्**—ऐसे **अकृतक नगर** के लिए यात्रा कराने को, जो दिव्य वैकुण्ठ है और सृष्टि-स्थिति-प्रलय का विषय नहीं। वर्तमान प्रकृतलोक का निर्माण और लय होता है; इससे निकलकर नित्यविभूति में जाना अस्थायी निवास छोड़कर नित्यगृह जाना है। आगे *गतिचिन्तनाधिकार* में यही मार्ग स्पष्ट होगा। **तस्मिन् काले**—देहावसान के नियत समय में, अथवा प्रभु द्वारा बचाने के लिए निश्चित क्षण में। **स एव**—वही लीलामय भगवान् स्वयं। **नः**—हम शरणागतों के लिए। **इह**—इसी शरीर में रहते। **शताधिकां धमनिम्/नाडीम्**—सौ से एक अधिक अर्थात् एक सौ एकवीं मूर्धन्यनाड़ी। **प्रवेशयति प्रभुः**—सर्वसमर्थ प्रभु जीव को उसमें प्रविष्ट कराते हैं। यहाँ हार्दावतार का स्मरण कराते हुए तैत्तिरीय का अङ्गुष्ठपरिमित अन्तर्यामी सम्बन्धी वचन उद्धृत है: **अङ्गुष्ठमात्रः पुरुषोऽङ्गुष्ठं च समाश्रितः। ईशः सर्वस्य जगतः ...** [मुद्रण में वचन अपूर्ण है]। “अँगूठे-जितना” कहना हृदयकमल में उपासनार्थ सुलभ रूप ग्रहण करने से है, सम्पूर्ण जगत् के स्वामित्व का परिमाण नहीं। वे सबके नियन्ता और भोक्ता होकर भी प्रत्येक जीव के अन्तर में कृपापूर्वक विद्यमान हैं। अन्य उपनिषद्वाक्य भी इसी रहस्य को खोलते हैं।
+
+<!-- स्रोत PDF पृ. 153; मुद्रित पृ. 1761। -->
+कठोपनिषद् में **अङ्गुष्ठमात्रः पुरुषो मध्य आत्मनि तिष्ठति। ईशानो भूतभव्यस्य न ततो विजुगुप्सते॥** कहा गया है; अन्य वचन भी हृदय में अन्तर्यामी पुरुष की स्थिति बताते हैं। छान्दोग्य **अथ यदिदमस्मिन् ब्रह्मपुरे दहरं पुण्डरीकं वेश्म दहरोऽस्मिन्नन्तराकाशः** कहकर इस ब्रह्मपुररूप शरीर के छोटे कमल-गृह और उसमें विद्यमान अन्तराकाश का उल्लेख करता है। श्लोक का **दहरकुहरे** यही हृदयगुहा है जहाँ परमेश्वर सदा जीव के अन्तर्यामी रहते हैं। सबके भीतर इतने समीप रहने का कारण? **देवः**—वे लीलारस का अनुभव करते हैं, अतः चार प्रकार के भक्तों में उनकी चाह के अनुसार प्रवृत्तियाँ कराते हैं। ज्ञानी और प्रपन्न उन्हें विशेष प्रिय हैं: **ज्ञानी त्वात्मैव मे मतम्** तथा **प्रियो हि ज्ञानिनोऽत्यर्थम्** (गीता 7.17)। प्रिय जीव को इतने हेय देहबन्ध में देखकर वे उदासीन नहीं रह सकते। संसार में पिता का प्रिय पुत्र कीचड़ के कुएँ में गिर जाए तो पिता अपने शरीर पर कीचड़ लगने की चिन्ता किये बिना उसे निकालने उतर पड़ता है। उसी प्रकार भगवान् अहेतुक करुणा से संसाररूपी कुएँ में पड़े जीव के देह के भीतर ही वास करते हैं। **अनश्नन्नन्यो अभिचाकशीति** को उनकी रक्षक-सन्निधि का और **न ततो विजुगुप्सते** को उनकी वितृष्णारहित स्थिति का प्रमाण मानते हैं। वह छोटा हृदय भी उनके लिए **आयतनं महत्**, उत्कृष्ट देवालय है, क्योंकि वहाँ वे आश्रित की रक्षा करते हैं। तो क्या हेयशरीर के दोष उन पर लगते हैं? अगले पृष्ठ पर इसका उत्तर है।
+
+<!-- स्रोत PDF पृ. 154; मुद्रित पृ. 1762। -->
+परमात्मा दोषयुक्त शरीरों और पदार्थों में अन्तर्यामी होकर भी दोषस्पर्शरहित हैं। ब्रह्मसूत्र **न स्थानतोऽपि परस्योभयलिङ्गं सर्वत्र हि** [मूल में 3.2.11 का संक्षिप्त उद्धरण], श्रुति के **अपहतपाप्मा**, **निरवद्यं निरञ्जनम्**, तथा **परः पराणां ...** से आरम्भ होने वाला विष्णुपुराणवचन उनकी निर्मलता बताते हैं। दोषपूर्ण आश्रय में उपस्थित होने से उन्हें कोई दोष नहीं लगता; **समस्त के नियमन का लीलारस** मात्र प्राप्त होता है। जैसे पानी में रहते हुए भी कमलपत्र पर पानी नहीं ठहरता, वैसे ही भगवान् संसार में सर्वव्यापी होकर अलिप्त हैं। टीकाकार इसी रूपक को जीव की ओर मोड़ते हैं: संसाररूपी कीचड़ में गिरा जीव भी उससे छूटने का यत्न करे। मन की विषयासक्ति ही कीचड़ को चिपकाती है। इसीलिए **मन एव मनुष्याणां कारणं बन्धमोक्षयोः। बन्धाय विषयासक्तं मुक्त्यै निर्विषयं मनः॥** कहा गया है। भगवान् शरणागत के हृदय में इसलिए हैं कि उनके चरणकमल पकड़ने वाले को वे बाहर उठा सकें। भागवतवचन में जीव को संसारकूप में पड़ा, भोगविषयों से अन्धा और कालसर्प से ग्रस्त बताया है—ऐसी अवस्था में इस हार्द भगवान् के अतिरिक्त रक्षा कौन करे? [उस उद्धरण का संस्कृत मूल अनेक स्थानों पर टूटा है।] *सङ्कल्पसूर्योदय* का वचन भी संसारसागर, रोगरूपी ऊँची तरङ्गें और जीव की असहनीय वेदनाएँ बताता है। जगन्माता श्री की करुणा से प्रेरित भगवान् बच्चे के पीछे कुएँ में उतरती माता के समान बचाने उतरते हैं। दोनों दृष्टान्त एक ही **रक्षण-वात्सल्य** को व्यक्त करते हैं।
+
+<!-- स्रोत PDF पृ. 155; मुद्रित पृ. 1763। -->
+*सङ्कल्पसूर्योदय* में कुएँ में गिरे भोले बालक के पीछे उतरती माँ का दृष्टान्त है; वर्तमान श्लोक के **पितुः क्रमात्** में गिरे पुत्र को लेने उतरते पिता का दृष्टान्त। असंख्य जीव भोगासक्ति में अन्धे होकर संसार में पड़े हैं। विविध जन्मों में भगवान् उन्हें देव-मनुष्यादि देह और ज्ञान के अवसर देते हैं तथा हृदयगुहा में रहते हैं कि इनमें कोई उनकी ओर देखकर चरण पकड़े, तो उसकी रक्षा करें। गीता के तीसरे अध्याय में भगवान् कहते हैं कि उन्हें पाना बाकी कुछ नहीं, **नानवाप्तमवाप्तव्यं वर्त एव च कर्मणि**; तथापि वे लोक-रक्षणरूप कर्म में प्रवृत्त हैं। बहुत-से जीव उनकी कृपासङ्कल्पना का लाभ नहीं उठाते। किन्तु जब कोई **भरण्यास** कर लेता है, तब अपने रक्षणसङ्कल्प को कार्यरूप देने का अवसर देखकर प्रभु आनन्दित होते हैं। **स एव**—वही स्वयं; **तस्मिन् काले**—उस उचित क्षण; **शताधिकां धमनिम्**—एक सौ एकवीं नाड़ी को प्रकाशित करते हैं; **प्रवेशयति प्रभुः**—अपने शरणागत को उसमें प्रवेश कराते हैं। लीलारस में प्रवृत्त होना उनकी रक्षणप्रतिज्ञा का निषेध नहीं। इसलिए *देव* कहे जाने पर भी उनकी रक्षा में सन्देह नहीं। सृष्टि और प्रलय के अधीन लीलाविभूति जीव का अस्थायी, निर्मित निवास है; नित्यविभूति का दिव्य वैकुण्ठ **अकृतकपुर** है। यहाँ से निर्गमन निर्मित-नाशवान् आश्रय छोड़कर भगवान् के नित्यनगर की यात्रा है; आगे के अधिकार का विषय इसी से सूचित होता है।
+
+<!-- स्रोत PDF पृ. 156; मुद्रित पृ. 1764 [अङ्क फीका]। -->
+अन्त में अगले अधिकार की भूमिका है। *गतिचिन्तनाधिकार* में अर्चिरादि मार्ग का विस्तार होगा। ब्रह्मसूत्र **रश्म्यनुसारी** बताता है कि जीव ऊर्ध्वनाड़ी द्वारा शरीर छोड़कर सूर्यरश्मियों का अनुसरण करता है। इससे रात्रि अथवा मेघाच्छन्न दिन में मृत्यु रुकती नहीं। जैसे रात में उष्णता बने रहने और दिन में बादलों के पीछे सूर्य रहने से पता चलता है कि दृश्य किरण न होने पर भी उनका सूक्ष्म सम्बन्ध बना है, वैसे ही सुषुम्ना का सूर्यमार्ग से सम्बन्ध किसी भी मृत्यु-समय में समाप्त नहीं होता। इसलिए रात्रि या दुर्दिन प्रपन्न के मोक्ष में बाधा नहीं है। अगले अध्याय में प्रकाशमार्ग के अगले सोपानों पर चर्चा होगी।
+
+**समापन-पुष्पिका।** इस प्रकार *श्रीमद्रहस्यत्रयसार* के बीसवें *निर्याणाधिकार* पर तिरुनारायणपुरम् के विजयराघवशर्मा-रचित **आचार्यहृदयान्वेषिणी** नामक कन्नड़ पदार्थ और तात्पर्य समाप्त हुए। **श्रीमते श्रीनिवासमहादेशिकाय नमः**—श्रीश्रीनिवासमहादेशिक के चरणों में प्रणाम। [अन्तिम प्रणाममन्त्र के अक्षर अस्पष्ट हैं; यह अनुमानित पाठ है।]
+
+<!-- स्रोत PDF पृ. 157 रिक्त; पृ. 158 पर प्रकाशकीय विज्ञापन। -->
+**प्रकाशकीय विज्ञापन (पिछला आवरण)**
+अन्तिम विज्ञापन में *आचार्यहृदयान्वेषिणी* शृङ्खला में कन्नड़ पदार्थ तथा तात्पर्य सहित अन्य संस्कृत ग्रन्थों का उल्लेख है। स्पष्ट पढ़े जाने वाले नाम हैं—श्रीरङ्गनाथ पर *अभीतिस्तव*; श्रीरङ्गनायकी पर *श्रीस्तुति*; *श्रीमद्रहस्यत्रयसार* के अन्य अधिकारों के भाग, जिनमें प्रारम्भिक अधिकार, उपाय, प्रपत्ति, उत्तरकृत्य और *गतिचिन्तनाधिकार* आते हैं; *श्रियादि चतुःश्लोकी* तथा विष्णुसहस्रनाम से सम्बद्ध एक ग्रन्थ। [विज्ञापन के कुछ खण्डाङ्क, मूल्य और बेंगलूरु स्थित मुद्रक का पूरा पता अपठनीय है; उनका अनुमान नहीं लगाया गया है।] यह प्रकाशनसूचना है, दार्शनिक टीका का आगे का भाग नहीं।
 </details>
 </details>

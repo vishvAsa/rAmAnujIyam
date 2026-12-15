@@ -310,4 +310,32 @@ What was the nature of my sins?
 - *chakkaraththaNNalaiyE* – How can I see sarvESvara who is holding the divine chakra in his hand? Like mother yaSOdhA held krishNa with butter in his hands, AzhwAr desires to see emperumAn with the sharp chakra in his hands.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இடகிலேனொன் றட்டகில்லேன் ஐம்புலன் வெல்லகில்லேன், கடவனாகிக் காலந்தோறும் பூப்பறித் தேத்தகில்லேன், மடவன் நெஞ்சம் காதல்கூர வல்வினையேன் அயர்ப்பாய், தடவுகின்றே னெங்குக் காண்பன் சக்கரத் தண்ணலையே? Verse. I cannot give [in charity]; I cannot offer [oblations]; I cannot conquer the five senses; I cannot, [taking it as] a bounden duty, at all times pluck flowers and extol [you]; [my] simple heart [only] deepening in love, I, of cruel karma, in [my] swooning, grope about — where shall I behold the Lord of the discus? Commentary. (இடகிலேன்) Though I have none of the karma-yoga, jñāna-yoga, [and] bhakti-yoga (karma-yoga-jñāna-yoga-bhakti-yoga) laid down (parikḷpta) as the means (upāyatvena) for beholding the Lord — yet, being of a nature to fall [helplessly] into the Lord's qualities (bhagavad-guṇa), and having [so] fallen, my heart — which has such a strength [obstinacy] that even the Lord himself cannot lift it [out] — deepening in love, and thereby losing [all] its wits, I go groping about. How, then, am I to behold [him]? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+இடகிலேனொன்றட்டகில்லேன் ஐம்புலன்வெல்லகில்லேன்
+கடவனாகிக்காலந்தோறும் பூப்பறித்தேத்தகில்லேன்
+மடவன்னெஞ்சங்காதல்கூர வல்வினையேன்அயர்ப்பாய்த்
+தடவுகின்றேன்எங்குக்காண்பன் சக்கரத்தண்ணலையே?
+
+**IAST transliteration**
+
+iṭakilēṉoṉṟaṭṭakillēṉ aimpulaṉvellakillēṉ
+kaṭavaṉākikkālantōṟum pūppaṟittēttakillēṉ
+maṭavaṉṉeñcaṅkātalkūra valviṉaiyēṉayarppāyt
+taṭavukiṉṟēṉeṅkukkāṇpaṉ cakkarattaṇṇalaiyē?
+
+**Verse translation:** I cannot give food, cannot practice even one austere rite, cannot conquer the five senses; nor can I faithfully pluck flowers and praise you at the prescribed times. My tender heart increases in love, but I, burdened by terrible karma, grope about in confusion. Where shall I see the Lord with the discus?
+
+**Commentary — introductory note:** Lacking the means of karma-yoga and the other disciplines that would qualify one for beholding him, what way can there be for a person such as I, however deeply I long to see him?
+
+**Commentary — detailed explanation:** I cannot feed the hungry or bring water to the thirsty so as to please the Lord. Nor, if I fail to do those things through greed for possessions, can I even subdue the senses. I cannot regularly offer flowers, despite being duty-bound to such service. My heart is naturally liable to fall into his blessed qualities and, once it falls, even he cannot draw it away. Love grows in that heart; knowing the sweetness of service to his feet, yet prevented from attaining what I wish by the sins I have committed, I reach out blindly for the Supreme Lord whose discus signifies sovereignty.
+</details>
 </details>

@@ -333,4 +333,38 @@ Subsequently, his presence with distinguished form is explained.
 - *engaL sudar mudi aNNal thORRamE* – thORRam – prakASam (glow), avathAram (appearance). sarvESvaran‘s appearance having divine radiant crown which reveals his supremacy and is enjoyable by ananyaprayOjanar (those who are exclusively devoted to emperumAn without any expectation in return).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Being the moving wind, the wide sky, the dense-packed earth, the outlying sea, the burning fire, the two luminaries, the gods, and yet more and more and all — the dark-bodied one, the red-lotus-eyed, Kaṇṇaṉ, the Lord of the sky-dwellers, our radiantcrowned Lord of thick, curling dark locks — [such is] his manifestation! Commentary. (Tiriyum) I have been granted the sight of the Lord — who possesses all things, wind, ether, and the rest, dependent upon his own will (sva-saṅkalpādhīna), together with their several properties, mobility, vastness, and so on (gatvaratvaviśālatvādi-tad-tad-dharma); who is dark as the petal of the blue lotus (indīvara-daḷa- śyāma); whose eyes are lotus-petals (padma-patrekṣaṇa); who is lovely with the cluster of his dark curls (nīlālaka-bandha-bandhura); and who is served (sevyamāna) by innumerable eternally perfected supreme sages — Śeṣa, Garuḍa the serpent-eater (śeṣāśana / vainateya), and the rest! — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+திரியும்காற்றோடுஅகல்விசும்பு திணிந்தமண்கிடந்தகடல்*
+எரியும்தீயோடுஇருசுடர்தெய்வம் மற்றும்மற்றும்முற்றுமாய்*
+கரியமேனியன்செய்யதாமரைக்கண்ணன் கண்ணன்விண்ணோரிறை*
+சுரியும்பல்கருங்குஞ்சி எங்கள்சுடர்முடியண்ணல்தோற்றமே.
+
+**IAST-style transliteration**
+
+tiriyumkāṟṟōṭuakalvicumpu tiṇintamaṇkiṭantakaṭal*
+eriyumtīyōṭuirucuṭarteyvam maṟṟummaṟṟummuṟṟumāy*
+kariyamēṉiyaṉceyyatāmaraikkaṇṇaṉ kaṇṇaṉviṇṇōriṟai*
+curiyumpalkaruṅkuñci eṅkaḷcuṭarmuṭiyaṇṇaltōṟṟamē.
+
+**English translation of the pāsuram**
+
+The roaming wind, wide sky, firm earth, ocean, blazing fire, the two lights, the gods, and all other things are his manifestation. He is Kṛṣṇa, with dark body and red lotus eyes, the Lord of heaven, our Master with clustered dark locks and a brilliant crown.
+
+**English translation of the commentary — Avatārikā**
+
+The Lord cannot bear separation from even one object within his dominion; therefore he manifests himself always joined to everything. Alternatively, as expressed in the Gītā, “Though I am the Lord of beings” (*bhūtānām īśvaro 'pi san*, Bhagavad Gītā 4.6), he comes in incarnation together with his divine sovereignty and attributes.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The moving wind…”: he is associated with the five elements, each with its distinct fixed nature, with sun and moon, gods and humans, animals and stationary beings—all these without exception. “Kṛṣṇa…”: through his very nature as Kṛṣṇa he has made the immortals his servants. His divine locks curl so that each strand can be perceived separately, and he wears a luminous crown of boundless splendor, indicating his loving dependence upon those who seek refuge. This is the appearance of the sovereign Lord.
+</details>
 </details>

@@ -281,4 +281,9 @@ See nampiLLai‘s vyAkyAnam.
 - *uruk kAttAdhE oLippAyO* – When not seeing your form, I cannot forget you and sustain myself too. Only for those who sustain themselves with the knowledge about his qualities, sustenance without seeing his form is possible!
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+விண்மீதிருப்பாய்! மலைமேல் நிற்பாய்! கடற்சேர்ப்பாய்! மண்மீதுழல்வாய்! இவற்றுள் எங்கும் மறைந்துறைவாய்! எண்மீதியன்ற புறவண்டத்தாய்! எனதாவி உள் மீதாடி, உருக்காட்டாதே ஒளிப்பாயோ ? Verse. You who abide upon the sky [Sacred Land]! You who stand upon the hill [Veṅkaṭam]! You who repose on the sea [milk-ocean]! You who roam upon the earth [the shrines]! You who dwell hidden everywhere within [all] these! You who are [the inner Self of] the outer cosmic-eggs (puṟa-aṇḍam), formed beyond [all] reckoning! Sporting [present] within my very soul (āvi) — will you [yet] hide, not showing [your] form? Commentary. (விண்மீது) You who — being present (sannihita), for the sake of those who resort to you, everywhere: in the Sacred Land, and on the sacred hill [Veṅkaṭam], and in the milk-ocean, and in the [other] sacred cities on the earth, and, [more] than these, in all things sentient and insentient (sthāvara-jaṅgamātmaka-sarva-vastu) within [this] cosmicegg, and within the innumerable [other] cosmic-eggs (asaṅkhyeya-aṇḍāntara), and within my [own] soul (ātman) — [yet,] to me, one [poor soul], do you look to hide, not showing [your] sacred form? — so he says.
+</details>
 </details>

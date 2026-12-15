@@ -374,4 +374,22 @@ Here, AzhwAr is explaining one such avathAram.
 - *avan en arugalilAnE* – Unlike staying in-between \[kshIrAbdhi is not as far as paramapadham, but it is not very close either\], emperumAn came very close to me.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Master of many, many wondrous ways; Kēśava who, becoming a lone boar, dug up the earth in the ancient time — my Master; who snapped the tusk of the elephant; whom the celestials cannot fathom; who reclines upon the deep, long ocean — He is [now] here at my side. (Sūzhal palapala) Thus, having come and entered into my precincts, He showed me His divine deeds and His auspicious qualities — unfathomable by the speech and mind of Brahmā and the rest — and won me over; and then He came and stood right beside me, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+My Lord Keśava, capable of countless wondrous stratagems, took the form of a boar in ancient times and raised the world; He tore away the elephant's tusk. Unfathomable even to the heavenly ones, He rests in the deep, great sea, yet now He has come beside me.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the second verse he is satisfied that the Lord, beyond even the speech and mind of Brahmā and Rudra, who reposes in the Ocean of Milk for their sake, who captivates through His incarnations, qualities, and deeds, and has made the Āḻvār His servant, now stands beside him to grant the delight of union.
+
+**Vyākhyāna:** “Able in countless devices”: He can take innumerable divine incarnations by which to bring all conscious beings into His embrace. In the beautiful primeval time of the Varāha cycle, when He was to incarnate, He effortlessly raised the earth submerged in the ocean of dissolution, assuming the exceptionally beautiful form of the divine Boar. He bears an exceedingly charming, moist and lovely mass of hair; thus He is Keśava. “He broke the elephant's tusk”: He effortlessly pulled away the tusk of Kuvalayāpīḍa.
+</details>
 </details>

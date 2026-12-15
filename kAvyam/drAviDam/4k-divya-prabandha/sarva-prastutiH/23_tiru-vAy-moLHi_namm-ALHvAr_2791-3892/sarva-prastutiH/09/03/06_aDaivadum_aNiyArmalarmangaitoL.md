@@ -229,4 +229,9 @@ See nampiLLai‘s vyAkyAnam.
 - *en manam …* – My heart becomes broken in a singular manner for emperumAn who has such activities. As he churned the snow \[milk\] ocean, his heart started breaking apart. A very skillful person, while trying to grab the wealth of a cowardly person, would first grab the wealth of a brave person by force, which will make the cowardly person  hand over his wealth voluntarily; similarly, as emperumAn placed a pestle in the middle of the ocean, which is a huge entity and grabbed its life \[nectar\], AzhwAr‘s divine heart started breaking.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அடைவதும் அணியார் மலர்மங்கை தோள் மிடைவதும் அசுரர்க்கு வெம்போர்களே கடைவதுங் கடலுளமுதம் என் மனம் உடைவதும் அவற்கே ஒருங்காகவே. Verse. What [my heart] reaches for is the shoulders of the lovely flower-lady [Śrī]; what [he] presses into is fierce battles against the asuras; what [he] churns is the nectar in the sea; and what my heart breaks open for — [all] at once — is he alone. Commentary. (அடைவதும்) Even before I have finished saying "Do not let him slip," my heart has — [at the mere thought] of his deeds — broken open, like a sea giving way, and lies [so]; [thus] he praises his own heart — so he does.
+</details>
 </details>

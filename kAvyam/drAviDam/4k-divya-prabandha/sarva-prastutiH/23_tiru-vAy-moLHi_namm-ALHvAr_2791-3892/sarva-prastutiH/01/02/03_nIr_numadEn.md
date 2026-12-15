@@ -398,4 +398,22 @@ Give up ahankAram and mamakAram and reach out to the master. For the jIvAthmA, t
 अहंकर ममकारालनु वदलि आचर्युलनु आश्रयिंचंडि. जीवात्मकि तगिनदि अंतकन्ना मरॊकटि लेदु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Destroy, root and origin, these [notions of] ‘I’ and ‘mine’, and join yourselves to the Lord; for the soul there is nothing so worthy as He. (Nīr) Giving up — together with their latent tendencies (vāsanā)  —  egoism  (ahaṃkāra)  and  possessiveness (mamakāra), which destroy the soul, take refuge in the Lord of all. For this soul there is nothing so excellent as that, he says. TRANSLATOR’S NOTE “You” (nīr) and “yours” (numadu) stand for the twin roots of bondage: the false sense of being an independent self (ahaṃkāra) and of owning things (mamakāra). These must go not only in act but in their very seed — the buried vāsanās that would sprout them again.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Destroy from the very root these notions “I” and “mine”; seek the Lord. For the self there is nothing to equal that gain.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The third verse states concisely what must be renounced.
+
+**Vyākhyāna:** “You and yours” means the harmful notions of egoism and possessiveness (*ahaṃkāra* and *mamakāra*). “Destroy these from the root”: While such notions still continue, one may determine through prolonged service to an ācārya and extensive study of the śāstras that they are not genuine human ends. This decisive understanding is what is meant by uprooting them. To renounce them together with all residual tendencies (*vāsanās*) and then seek the Lord would be extremely difficult; hence this explanation is most appropriate. “Seek the Lord”: Take refuge in the Lord of all; nothing can compare with this for the self in both goodness (*hita*) and delight (*priya*).
+</details>
 </details>

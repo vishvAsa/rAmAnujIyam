@@ -372,4 +372,24 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கண்டலங்கள் செய்ய கருமேனி யம்மானை, வண்டலம்பும் சோலை வழுதிவளநாடன், பண்டலையில் சொன்ன தமிழாயிரத்திப் பத்தும் வல்லார், விண்டலையில் வீற்றிருந் தாள்வரெம்மா வீடே. Verse. The dark-bodied Lord who makes joyful the eyes [of all who behold him] — of the thousand Tamil [verses] which the lord of the fertile Vaḻuti land of bee-humming groves uttered, foremost in melody, those able [to recite] these ten shall dwell enthroned at the summit of the sky and rule our great Release. Commentary. (கண்டலங்கள்) The Sacred Land shall be the possession, at the disposal, of those able [to recite] this Tiruvāymoḻi — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · SECOND PAT TU · DECADE 9 2.9 — “Emmā vīṭṭut tiṟamum” எம்மா வீட்டுத் திறமும் செப்பம் Prompted by the mention of the goal to be attained — “O you who would enter that Land of endless goodness” — the Āḻvār now distils the human end that is dear to his own heart (svābhimata-puruṣārtha) and prays for it: not Release for its own sake, nor heaven, but unbroken service (kaiṅkarya) at the Lord's feet, that the Lord set his beautiful feet upon his head and abide there for ever.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The Lord's eyes are wide and red and His form dark and lovely. Those who master these ten of the thousand Tamil verses sung in melody by the lord of prosperous Vaḻuti country, whose groves resound with bees, shall rule enthroned in the heights of heaven—the great liberation that is our goal.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Those who study this Tiruvāymoḻi will receive the sovereign condition attainable by the liberated, extraordinary in every respect, just as the decade describes.
+
+**Vyākhyāna:** “His wide red eyes and dark divine body”: His eyes expanded and reddened, and His form gained beauty and colour through union with the Āḻvār. The Āḻvār comes from Tiruvaḻuti Vaḷanāḍu, where the sacred groves have grown lush through the Lord's acceptance and bees wander intoxicated with honey. “Upon the melody” (*paṇ talaiyil*) means set to a musical mode. “At heaven's summit” (*viṇ talaiyil*) signifies the loftiest divine realm.
+</details>
 </details>

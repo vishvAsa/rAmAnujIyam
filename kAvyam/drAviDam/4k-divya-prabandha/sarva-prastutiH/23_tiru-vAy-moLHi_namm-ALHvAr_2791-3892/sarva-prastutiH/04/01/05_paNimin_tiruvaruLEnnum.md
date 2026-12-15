@@ -383,4 +383,32 @@ Those \[kings, wealthy folks\] who enjoyed the nectar of blissful union of damse
 सुखान्नि पॊंदटानिकि, सुन्नितमैन चल्लनि पूल मंचं मीद अलंकरिंचुकॊनि पडुकुनि उन्न सुंदरीमणुलनु आनंदिंचिन राजुलु मरियु धनवंतुलु, आ सुंदरीमणुलु तम पट्ल अवमानकरमैन माटलु माट्लाडुतुन्नप्पटिकी, आ युवति वद्दकि तिरिगि वॆळतारु; अंदुवल्ल, तननु आस्वादिंचमनि तम भक्तुलकु अनुमतिंचे नीलमणि वंटि तेजमु गल दिव्य स्वरूपमुन्न प्रभुवु यॊक्क दिव्य नामालनु पठिंचडं द्वारा मीरु संतोषंगा जीविस्तारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பணிமின் திருவருள் என்னும் அஞ்சீதப் பைம்பூம்பள்ளி, அணிமென் குழலார் இன்பக்கலவி அமுதுண்டார், துணிமுன்பு நாலப்பல் லேழையர் தாமிழிப்பச் செல்வர், மணிமின்னு மேனிநம் மாயவன் பேர் சொல்லி வாழ்மினோ. Verse. “Bow [before us]!” [they commanded]; reclining on the beautiful, cool, freshflowered couch that is [called] “divine grace,” they drank the nectar of blissful union with women of lovely, soft tresses — yet they will go [in the end] with their garment[- ends] hanging [in tatters] before them, while many wretched folk despise them. [Rather,] uttering the names of our wondrous one (Māyavaṉ) of the jewel-flashing body, live [truly]! Commentary. (பணிமின்) Like this relish of [issuing] commands (ājñā-rasa), the relish of women and the like (strī-ādi-viṣaya-rasa) too is tainted with the faults of utter pettiness, impermanence, and the rest (atyanta-alpatva-asthiratvādi-doṣa-dūṣita). Therefore, forsaking these, utter the sacred names of Him who is a treasury of the host of auspicious qualities — unsurpassed radiance, beauty, and the rest (niratiśayaujjvalyasaundaryādi-kalyāṇa-guṇa-gaṇa-nidhi) — and tender to those who resort to him (āśritavatsala), and [so] live — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பணிமின்திருவருளென்னும் அஞ்சீதப்பைம்பூம்பள்ளி
+அணிமென்குழலா ரின்பக்கலவியமுதுண்டார்
+துணிமுன்புநாலப் பல்லேழையர்தாமிழிப்பப்செல்வர்
+மணிமின்னுமேனி நம்மாயவன்பேர்சொல்லிவாழ்மினோ.
+
+**IAST transliteration**
+
+paṇimiṉtiruvaruḷeṉṉum añcītappaimpūmpaḷḷi
+aṇimeṉkuḻalā riṉpakkalaviyamutuṇṭār
+tuṇimuṉpunālap pallēḻaiyartāmiḻippapcelvar
+maṇimiṉṉumēṉi nammāyavaṉpērcollivāḻmiṉō.
+
+**Verse translation:** Those who enjoyed the nectar of union with lovely soft-haired women on cool, flower-filled beds, entreating them, “Grant me your favor,” will later wander, jeered at by many, their rags hanging in front. Live by uttering the name of our wondrous Lord, whose body glitters like gems!
+
+**Commentary — introductory note:** Even the pleasure of union with women is, like royal prosperity, tainted by impermanence and other defects.
+
+**Commentary — detailed explanation:** On beautiful, cool, luxuriant flower-beds, a pleasure-seeker may be so eager that he must abase himself, saying, “Be pleased to grant me your favor.” The women are sought after, yet disregard his praise, busy tending their hair; he drinks what he regards as the nectar of intercourse, beginning with their granting or withholding consent. Some also interpret “grant your favor” as the women’s speech of submission. Subsequently these men become so poor that their scraps of cloth scarcely cover them, and women who once could not bear to be without them despise them in many ways. Yet, without taking that rejection to heart, they continue to go where those women live. Instead, sustain yourselves by reciting the sacred name of the Lord, famed for incomparable beauty and for an exceptionally great, unconditioned love that cannot bear separation from those who take refuge in him.
+</details>
 </details>

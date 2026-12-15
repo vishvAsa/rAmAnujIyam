@@ -234,4 +234,9 @@ See nampiLLai‘s vyAkyAnam.
 - *en thaiyal* … – My daughter lost her collective beauty which improves her look, just as a gem appears attractive due to its radiance. He manifested his removable ornaments and took away her irremovable ornament \[her collective beauty\]. thaiyal – girl; chAy – lAvaNyam (collective beauty).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மெய்யமர் பல்கலன் நன்கணிந்தானுக்கு பையரவினனைப் பள்ளியினானுக்கு கையொடு கால் செய்ய கண்ணபிரானுக்கு, என் தையல் இழந்தது தன்னுடைச் சாயே. Verse. To him who has well-adorned [his] body with the many ornaments that cleave [to it]; to him who reposes on the couch of the hooded serpent; to Kaṇṇaṉ the Benefactor of red hands and feet — my delicate girl (taiyal) has lost her own lustre (cāy)! Commentary. (மெய்யமர்) Vanquished by the beauty [wherewith] he is decked with the innumerable (asaṅkhyeya) sacred ornaments, [that are] as though the radiance (tejas) of his sacred body had blossomed [into flower]; and by the beauty [wherewith] he reposes on the sacred serpent-couch of unsurpassed, blissful touch (niratiśaya-sukha-sparśa) in the milk-ocean; and by the beauty of [his] sacred hands, feet, and eyes, [whose] lustre issues forth surpassing both the boundless radiance of those sacred ornaments and the boundless radiance of the hood-jewels (phaṇā-maṇi) of Tiruvaṉantāḻvāṉ — this [girl] has lost her own lustre — so she says.
+</details>
 </details>

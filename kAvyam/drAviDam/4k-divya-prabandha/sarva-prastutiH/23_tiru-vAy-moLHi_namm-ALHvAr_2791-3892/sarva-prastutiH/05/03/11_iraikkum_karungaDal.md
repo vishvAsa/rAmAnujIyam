@@ -306,4 +306,11 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இரைக்கும் கருங்கடல் வண்ணன் கண்ணபிரான் தன்னை, விரைக்கொள் பொழில் குருகூர்ச் சடகோபன் சொன்ன, நிரைக்கொளந்தாதி யோராயிரத்து ளிப்பத்தும், உரைக்க வல்லார்க்கு வைகுந்தமாகும் தம்மூரெல்லாம். Verse. Kaṇṇaṉ the Benefactor, of the hue of the roaring dark sea — of the ordered antādi[-linked] thousand that Caṭakōpaṉ of Kurukūr of fragrant groves uttered; these ten too — for those able to recite [them], their [own] every town shall become Vaikuṇṭha. Commentary. (இரைக்கும்) Kaṇṇaṉ the Benefactor, whose sacred form is like the sea when the tide surges up — of the ordered antādi thousand [in the] words of Caṭakōpaṉ of Kurukūr of fragrant groves; these ten too — for those able to recite [them]: when they utter this Tiruvāymoḻi, the [very] land where they dwell becomes for them the Sacred Land — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · FIFTH PAT TU · DECADE 4 5.4 — “Ūrellām tuñci” ஊரெல்லாம் துஞ்சி உலகெல்லாம் நள்ளிருளாய் Having resolved to ride the maṭal but now too utterly sunk even to do that, the heroine endures a single dark, dreadful night that seems to lengthen into aeons. Verse by verse she laments: the whole town sleeps, the world is swathed in thick darkness, the sun has hidden himself, and the Lord — her sole helper in every state — does not come. Even the cool south wind scorches her worse than fire; the sky itself melts in dew as she melts; and, unable even to perish, she cries, “who now shall guard my life?”
+</details>
 </details>

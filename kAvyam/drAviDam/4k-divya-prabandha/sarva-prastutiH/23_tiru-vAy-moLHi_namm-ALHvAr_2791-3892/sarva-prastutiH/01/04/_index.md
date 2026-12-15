@@ -516,4 +516,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction to the decade (*Avatārikā*)**
+
+In the fourth *Tiruvāymoḻi*, the Lord delays the Āḻvār's longing to enjoy Him for a short while, in order to develop the spiritual fitness necessary to enjoy Him, just as physicians restrict the food of patients to restore their health. Unable to endure that short delay, the Āḻvār is acutely distressed. Because he exists solely for the Lord (*ananyārha-śeṣatva*), derives in union with Him the relish enjoyed by His divine Consorts, has Him alone as his enjoyment, and cannot survive separation, he is like those Consorts. He enters the condition of a heroine who, having united with her Lord, is separated from Him and suffers intolerable separation, and by speaking in her voice reports his condition to Him. The heroine had been playing with her companions in her own pleasure garden. When by divine circumstance her companions became occupied elsewhere, the Lord came and united with her in the natural manner; later, unable to bear that He did not return, she thought, “He may have recalled some offence of ours and remained away. Let us send someone to remind Him that He forgives offences.” Just as Lord Rāma and the daughter of King Janaka, in the extremity of their longing, could not carefully distinguish what was appropriate from what was not and addressed the Aśoka tree—“O Aśoka, remover of sorrow” (अशोक शोकापनुद; *aśoka śokāpanuda*)—and spoke of a place “filled with swans and kāraṇḍava birds” (हंसकारण्डवाकीर्णाम्; *haṃsa-kāraṇḍavākīrṇām*), this heroine does not say, “These creatures cannot understand our words.” She sends birds inhabiting the garden as messengers to the Lord.
+</details>
 </details>

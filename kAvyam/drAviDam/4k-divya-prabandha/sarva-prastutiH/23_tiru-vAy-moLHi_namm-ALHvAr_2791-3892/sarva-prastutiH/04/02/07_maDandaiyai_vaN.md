@@ -265,4 +265,32 @@ See nampiLLai‘s vyAkyAnam.
 - *en madak kombE* – Without separating from me, she remains steadfast in her goal and suffering as a result of that.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மடந்தையை வண்கமலத் திருமாதினை, தடங்கொள் தார் மார்பினில் வைத்தவர் தாளின்மேல், வடங்கொள் பூந்தண்ணந்துழாய் மலர்க்கே யிவள் மடங்குமால், வாணுதலீர்! என் மடக்கொம்பே. Verse. “For the strand-strung, cool, beautiful tuḷasī-blossom upon the feet of Him who set the Lady, the sacred Lady of the bounteous lotus (Śrī), upon his broad, garlanded breast!” — for this alone my tender-vine[-daughter] droops [and folds up], O you of bright brows! Commentary. (மடந்தையை) She raves that [her daughter] has perished, for not obtaining the strand-strung, cool, beautiful tuḷasī-blossom upon the feet of Him who set Periya Pirāṭṭi — the Sovereign of all the worlds (sarva-lokeśvarī), adorned with the boundless host of qualities, beauty, tenderness, and the rest (saundarya-saukumāryādyanavadhika-guṇa-gaṇa-vibhūṣitā) — upon his supremely vast (ati-viśāla), supremely fragrant, tuḷasī-glistening breast (ati-parimaḷa-tuḷasī-vilasita) — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மடந்தையை வண்கமலத்திருமாதினைத்
+தடங்கொள்தார்மார்பினில்வைத்தவர் தாளின்மேல்
+வடங்கொள்பூந்தண்ணந்துழாய்மலர்க்கே இவள்
+மடங்குமால் வாணுதலீர்! என்மடக்கொம்பே.
+
+**IAST transliteration**
+
+maṭantaiyai vaṇkamalattirumātiṉait
+taṭaṅkoḷtārmārpiṉilvaittavar tāḷiṉmēl
+vaṭaṅkoḷpūntaṇṇantuḻāymalarkkē ivaḷ
+maṭaṅkumāl vāṇutalīr! eṉmaṭakkompē.
+
+**Verse translation:** “Only the cool tulasī blossoms arranged in garlands upon the feet of him who placed on his vast, garlanded chest the youthful Lady of the rich lotus!” For those blossoms my delicate creeper swoons, O bright-browed ladies!
+
+**Commentary — introductory note:** The mother says her daughter longs for the tulasī upon the Lord’s feet at the moment he placed Mahālakṣmī upon his chest during the churning of the ocean for nectar.
+
+**Commentary — detailed explanation:** “Young lady” indicates her youthful condition. “His broad garlanded chest” means the expansive chest adorned with a divine garland. She longs only for the cool and delightful blossoms of tulasī, artfully strung together, and so collapses. The mother implies that a daughter whose nature had remained unchanged in every circumstance has now become transformed. “Bright-browed women!” expresses the mother’s wish that she might see her own daughter as beautiful and composed as they are.
+</details>
 </details>

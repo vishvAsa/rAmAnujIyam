@@ -275,4 +275,9 @@ When asked “Now, what did he do now?” she says “he is still working on his
 - *ingu avanai vittu en solli uyvan* – Amidst the harmful entities, what will I say and survive, in his absence? They are tormenting me further; he has not come; is there anything called survival for me? I am finished.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மாலையும் வந்தது மாயன் வாரான் மாமணி புலம்ப வல்லேறணைந்த கோல நன்னாகுகளுகளுமாலோ! கொடியன குழல்களுங் குழறுமாலோ!, வாலொளி வளர்முல்லைக் கருமுகைகள் மல்லிகை யலம்பி வண்டாலுமாலோ!, வேலையும் விசும்பில் விண்டலறுமாலோ! என் சொல்லி யுய்வனிங்கவனை விட்டே. Verse. The evening too has come; the Māyaṉ comes not; the fine, lovely young heifers whom the strong bulls have approached — their great gem-[bells] tinkling — come [home] frolicking, alas! and the [cowherds'] flutes trill cruelly, alas! The bright-lustred, thriving mullai, the dark buds, [and] the jasmine, thronged by humming bees, [torment me], alas! and the sea too, surging, roars into the sky, alas! Saying what shall I survive, [here,] forsaken by him? Commentary. (மாலையும்) The evening too has come; the Māyaṉ comes not; the fine, lovely heifers that the strong bulls have approached, their great gem-bells tinkling, come frolicking. The sacred comrades of the Lord of bounteous Dvārakā (vaṇ-tuvarai) come, entering, playing [their] flutes. The bees, having drunk the nectar of the flowers — the exceedingly-white, lustre-thriving mullai, the dark buds, the jasmine, and the rest — hum [in their intoxication]. The sea too, surging, comes [roaring]. In this state (daśā), forsaking him, saying what am I to survive? — so she says.
+</details>
 </details>

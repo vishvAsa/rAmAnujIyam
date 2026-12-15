@@ -232,4 +232,9 @@ See nampiLLai‘s vyAkyAnam.
 - *narasingam adhAya uruvE* – You are having the form which is described as in SrIvishNu purANam 1.2.1 “*sadhaikarUpa rUpAya*” (one who is having unchanging divine auspicious form), in this manner! You are having two forms \[lion and human\]! With this, it is explained that since emperumAn will arrive immediately on the vow of his devotees, just as he appeared from within a pillar, he pervaded everywhere in my (AzhwAr‘s) heart, and similar to watering the dry lands, you fully allowed me to enjoy you.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உகந்தே உன்னை உள்ளும் என்னுள்ளத்து அகம்பால் அகந்தானமர்ந்தே இடங்கொண்ட அமலா! மிகுந்தானவன் மார்வகலம் இருகூறா நகந்தாய்! நரசிங்கமதாய வுருவே. Verse. O stainless One (amala) who, delighting, have settled within and taken [your] place in the inmost part of my heart that dwells [ever] upon you! O you who, becoming the man-lion form (Narasiṃha), clove in two the broad chest of that overweening demon [Hiraṇyakaśipu]! Commentary. (உகந்தே) As my heart, delighting, takes and contemplates (anusandhāna) your beauty and your deeds that entered within me — by reason of this you became greatly delighted (prīta), and, so that my heart, which had been agitated at not obtaining your sight, might grow clear, you graciously took my heart as [your] place forever — so he says.
+</details>
 </details>

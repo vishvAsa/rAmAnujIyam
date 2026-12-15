@@ -286,4 +286,11 @@ All of you worship emperumAn, who is the beloved lord of nappinnaip pirAtti, who
 समस्थ गुण संपूर्णुडु, जिंकलकि ईर्ष्य कलिगिंचे अंदमैन मृग नेत्रालु उन्नवाडु, नप्पिन्नै पिराट्टि यॊक्क प्रियुडु अयिन भगवानुडिनि मीरंदरू ताजा पूलतो आराधिंचंडि. आश्रित वत्सलुनि रूपमुलो सर्वेश्वरुडु, आकाशान्नि अंटुकुनेटंत ऎत्तैन कोटलुन्न  तिरुक्कण्णपुरंलो तन प्रीतितो कॊलुवै उंडि मन सेवलनु स्वीकरिस्तुन्नारु. “तेनै वाडा मलर्” अनगा नित्यमु तेनॆलु कारुस्तुन्न पुष्पालु अनि अर्थमु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மானை நோக்கி மடப்பின்னை தன் கேள்வனை தேனை வாடாமலரிட்டு நீர் இறைஞ்சுமின் வானையுந்தும் மதிள்சூழ் திருக்கண்ணபுரம் தான் நயந்த பெருமான் சரணாகுமே.
+
+Verse. The consort of gentle Piṉṉai [Nīḷā] of the doe-like glance; the Honey[-sweet one] — offering unfading blossoms, bow down [to him]! The Lord who himself favoured Tirukkaṇṇapuram, girt by ramparts that push against the sky, will be [your] refuge (caraṇ). Commentary. (மானை நோக்கி) When [you] thus do service, as those who seek no other end (ananya-prayojana), to Emperumāṉ — who,  being  sweet  to  all  (iṉiyaṉ),  graciously  abides  at Tirukkaṇṇapuram together with Nappiṉṉai Pirāṭṭi [Nīḷā] — he will give you the treasure that is service in the form ever-established at his sacred feet (nitya-siddha-kaiṅkarya-rūpa-sampat), and protect [you] — so he says.
+</details>
 </details>

@@ -308,4 +308,32 @@ When asked “Just because he is sweet and the benefactor, are you capable of gl
 - *yAn uyvAnE* – If I don’t glorify him, how can I survive?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+யானும் ஏத்தி ஏழுலகும் முற்றும் ஏத்தி, பின்னையும் தானும் ஏத்திலும் தன்னை ஏத்த ஏத்த எங்கெய்தும், தேனும் பாலும் கன்னலும் அமுதுமாகித் தித்திப்ப, யானு மெம்பிரானையே ஏத்தினேன் யானுய்வானே. Verse. Though I praise, and all the seven worlds entire praise, and then he himself too praise [himself] — however much one praises and praises, where [can it] reach [the end of him]? [Yet,] becoming honey and milk and cane-sugar and nectar, sweetening [me], I too have praised my Benefactor alone — I, that I might be saved. Commentary. (யானுமேத்தி) If [it be asked], “What if [only] those able to praise [rightly] were to praise?” — Even if I, and all the souls (sarvātman) dwelling in all the worlds, and the Lord himself — endowed with natural omniscience and the other qualities (svābhāvika-sārvajñyādi-guṇa-viśiṣṭa) — stood praising together at all times, could one [ever] reach [even] the shore of the ocean of his boundless glory (niravadhikakīrti-samudra)? If [it be asked], “Why then praise a glory that not even the Lord himself can [finish] praising?” — Because it was sweet [to do so], I praised. If [it be asked], “Is there anyone who begins a thing that cannot be finished, merely because it is sweet?” — Because I could not sustain myself except by praising, I praised — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+யானுமேத்தி ஏழுலகும்முற்றுமேத்திப் பின்னையும்
+தானுமேத்திலும் தன்னையேத்தவேத்தஎங்கெய்தும்
+தேனும்பாலும்கன்னலும் அமுதுமாகித்தித்திப்ப
+யானும்எம்பிரானையேஏத்தினேன் யானுய்வானே.
+
+**IAST transliteration**
+
+yāṉumētti ēḻulakummuṟṟumēttip piṉṉaiyum
+tāṉumēttilum taṉṉaiyēttavēttaeṅkeytum
+tēṉumpālumkaṉṉalum amutumākittittippa
+yāṉumempirāṉaiyēēttiṉēṉ yāṉuyvāṉē.
+
+**Verse translation:** Even if I praise, all seven worlds praise, and afterward he himself praises himself, where can such praise ever come to an end? Sweet as honey, milk, sugarcane and nectar, I too have praised my Lord in order that I may live!
+
+**Commentary — introductory note:** Neither I, nor the entire world, nor even the Supreme Lord himself can complete the praise of his affection. Yet because of his surpassing sweetness I could not desist; I praised him so that I might be saved.
+
+**Commentary — detailed explanation:** [The supplied transcript gives only the introductory explanation for this pāsuram; no separate detailed gloss occurs here.]
+</details>
 </details>

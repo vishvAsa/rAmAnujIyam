@@ -155,4 +155,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+In the ninth Tiruvāymoḻi, the Āḻvār and all his faculties have long cried for a vision of the Lord, but without obtaining it, and are profoundly distressed. He looks for others who share his sorrow and sees that, unlike himself, everyone is deeply devoted to sound and the other sense-objects, composing poems in praise of mere human beings as a way of pursuing these things. Forgetting his own sorrow, he addresses them. The Lord possesses every auspicious quality, incomparable beauty, Śrī as his consort, and an excellent retinue worthy of praise. Even if he did not confer liberation and every other attainable goal upon poets, singing about him is itself the end of poetry. In contrast, petty human patrons possess no qualities worthy of poetry and have nothing to give the poet; they lack splendor and may die before the poet can even meet them. Poems about them yield no lasting benefit. By attributing nonexistent virtues to such patrons, poets expose their actual defects and disgrace them; by praising an unsuitable object they bring ruin upon themselves. Therefore, do not devote your beautiful poetry, which properly belongs to God, to such objects. He ends rejoicing that, unlike those poets, his own organs have become incapable of praising anyone other than the Lord. Just as in “Ūṉil vāḻuyir” (2.3) he sought the eternal beings as companions in joy, here he initially imagines worldly people might be companions in sorrow and, finding that they are not, attempts to reform them.
+</details>
 </details>

@@ -261,4 +261,9 @@ See nampiLLai‘s vyAkyAnam.
 - *val vinaiyEn peN piRandhE – mAyum vagai aRiyEn* – One can as and when they desire, if they are men like dhaSaratha, bhIshma et al; either gyAnavAn (very wise) \[like bhIshma\] or svathanthra (one who considers themselves to be independent) \[like dhaSaratha\] to die as and when they desire; would it be possible for ignorant persons who are born as women?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நீயும் பாங்கல்லை காண் நெஞ்சமே! நீளிரவும், ஓயும் பொழுதின்றி ஊழியாய் நீண்டதால், காயும் கடுஞ்சிலையென் காகுத்தன் வாரானால், மாயும் வகையறியேன் வல்வினையேன் பெண்பிறந்தே. Verse. You too are no helper, behold, O heart! And the long night, with no moment of ceasing, has lengthened into an aeon (ūḻi)! My Kākutstha (Rāma) of the fierce, scorching bow comes not. I know no way [even] to perish — I, of cruel karma, [who was] born a woman! Commentary. (நீயும்) O tender heart! You too have gone [from me], being no helper; and the long night, with no moment of ceasing, lengthens into an aeon (ūḻi). My Kākutstha (Rāma), who bears the Śārṅga bow of scorching nature toward the hostile (pratikūla-dahana-svabhāva śrī-śārṅga), does not come. Were he to not come [and I to die of it], one might [at least] perish; but being one who, born through [my evil] karma, is dependent [on another] (pāpa parādhīnā) [and cannot even end my own life], I know no way to perish — so she says.
+</details>
 </details>

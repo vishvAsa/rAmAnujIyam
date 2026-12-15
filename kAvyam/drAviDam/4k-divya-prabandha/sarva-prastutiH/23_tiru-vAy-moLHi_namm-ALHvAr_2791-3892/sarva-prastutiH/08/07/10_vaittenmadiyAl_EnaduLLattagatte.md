@@ -243,4 +243,9 @@ When asked “How long will this remain true?” AzhwAr says,
 - *nam paranai* – One who revealed such greatness to us; emperumAn entered AzhwAr‘s divine heart as said in periyAzhwAr thirumozhi 5.2.10 “*aravaththamaLiyinOdum azhagiya pARkadalOdum”* (emperumAn arrived with his serpent mattress, SrI mahAlakshmi et al into my heart)
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வைத்தேன் மதியால் எனதுள்ளத்தகத்தே எய்த்தே யொழிவேனல்லேன் என்றுமெப்போதும் மொய்த்தேய் திரைமோது தண்பாற்கடலுளால் பைத்தேய் சுடர்ப் பாம்பணை நம்பரனையே. Verse. I have set [him] within my heart by [my] understanding; I shall not, ever, at any time, waste away and let him go — him, our Supreme One [reclining] on the radiant hooded serpent-couch within the cool ocean of milk beaten by thick-thronging waves. Commentary. (வைத்தேன் மதியால்) If it be asked how I came to know his manner (paṭi) — I have come to know that his manner is to be ardently attached (abhiniviṣṭa) to his dependents (āśrita). Since this is his manner, I shall never on any day let him go, so he says.
+</details>
 </details>

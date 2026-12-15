@@ -339,4 +339,24 @@ AzhwAr wondered, why is emperumAn blessing him (since he considers himself as no
 - *mada nenjamE* – My heart is so obedient/qualified to receive the instruction “*thozhudhu ezhu*” (worship and arise)
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+My Benefactor; the Lord of my father’s father’s father [and beyond]; the cool-lotus-eyed; who bears on His chest the Lady of slender, creeper-shaming waist; my Benefactor — worship Him, O my tender heart! (Empirānai) Beholding how our Lord who united with him abides, He and the Lady (Pirāṭṭī) together, and how He looks upon him coolingly with His sacred eyes, the Āzhwār, delighted, extols Him — ‘My Benefactor!’ and ‘the
+
+Lord even of my father’s father’s father!’ — and, as his own companion, graciously bids his own sacred heart: ‘Worship our Lord, O tender heart!’ TRANSLATOR’S NOTE The refrain tozhāy maḍaneñjamē — ‘worship Him, O my tender heart’ — gives this decad its intimate voice. Having received a wholly unmerited grace, the Āzhwār turns to his own heart as to a beloved companion, and the two of them savour the Lord together — a dialogue of the self with itself in the presence of God.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O innocent heart, worship my Lord, the Lord of my father and my father's father, the lotus-eyed One who bears upon His chest the Lady whose slender, straight waist is like a climbing vine or serpent. Worship my own Master!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the third verse, remembering the Lord's connection with Lakṣmī as the basis of His kindness to those who seek refuge, he tells his own heart, “Worship Him, O gentle heart.”
+
+**Vyākhyāna:** “My Lord ...”: With extraordinary delight he says, “My Master, the Lord of my whole lineage.” “Whose waist resembles a vine or serpent ...”: He holds upon His divine chest Periya Pirāṭṭi, whose exceedingly slender, straight waist resembles a creeper or serpent. Another interpretation is that her waist makes even a vine seem heavy and coarse by comparison. “My Lord” is repeated out of affection as he remembers the Lord's relationship to His divine Consort.
+</details>
 </details>

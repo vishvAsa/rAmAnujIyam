@@ -297,4 +297,11 @@ See nampiLLai‘s vyAkyAnam.
 - *ivaRRAl uyyalAm thoNdIr nangatkE* – For us who were facing away from emperumAn since time immemorial, being engaged in worldly pleasures, and remained as said in thaiththirIya upanishath “*asannEva*” (he does not exist), there is hope for redemption as said in thaiththirIya upanishath “*santhamEnam*” (to exist).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பெரியவப்பனைப் பிரமனப்பனை உருத்திரனப்பனை முனிவர்க்கு உரியவப்பனை அமரரப்பனை உலகுக்கோர் தனியப்பன் தன்னை பெரிய வண்குருகூர் வண்சடகோபன் பேணின ஆயிரத்துள்ளும் உரிய சொல்மாலை யிவையும் பத்து இவற்றால் உய்யலாம் தொண்டீர்! நங்கட்கே. Verse. The great Father; the Father of Brahmā; the Father of Rudra; the Father who belongs to the sages (munis); the Father of the immortals; the one peerless Father of all the world — of Him, among the thousand [verses] cherished by Caṭakōpaṉ of great, bounteous Kurukūr, these ten too form a fitting garland of words. By them, O servants (toṇḍīr), we may be saved! Commentary. (பெரியவப்பனை) Longing, "You yourself, who are the Lord (Īśvara) of the whole host of gods beginning with Brahmā and of all the worlds, must graciously grant me your sacred feet" — and speaking as Pirāṭṭi [Sītā] spoke when she said, "I suspect [it is] from the exhaustion of my [good] fortune" (śaṅke mad-bhāgya-saṃkṣayāt) — in such words he composed this fitting garland-of-words, this Tiruvāymoḻi. To those able [to master] it, Emperumāṉ may be obtained. [Says he:] "You need not undergo the ordeal I have undergone." "[But] why do you suffer thus?" [If it be asked:] I suffer only because I long to see [him] this very instant, with these very eyes; I do not suffer as one who fails to obtain Emperumāṉ [at all]. — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 8 . 2 திருவாய்மொழி எட்டாம் பத்து Eighth Pattu · Decade 2
+</details>
 </details>

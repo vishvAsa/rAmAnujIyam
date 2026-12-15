@@ -304,4 +304,30 @@ See nampiLLai‘s vyAkyAnam.
 - *kavarAdha* – If he does not show his divine form and let me enjoy him, what is the use of my obedient heart? nanjIyar mercifully explains this here – Since emperumAn who desired for my heart then as said in thiruvAimozhi 4.3.2 “*pUsum sAndhu en nenjamE*” (my heart is the sandalwood paste he applies), is disregarding it now – as a beloved consort would break the container with the sandalwood paste inside it, in front of her beloved husband  when he comes late, here AzhwAr also says “I don’t want my heart”. Will I not be patient, had pirAtti not been with him? Will I not be patient, had he not manifested his beautiful shoulders to me? Will I not be patient thinking that he is not the apt goal, had he not manifested the beautiful combination of his divine hand and chakra? Will I not be patient, had he attracted me through his qualities \[so I can think about various aspects of him and engage in them\] instead of his divine beautiful form \[which cannot be forgotten\]?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மணிமாமை குறைவில்லா மலர்மாதர் உறைமார்வன், அணிமானத் தடவரைத்தோள் அடலாழித் தடக்கையன், பணிமானம் பிழையாமே யடியேனைப் பணிகொண்ட, மணிமாயன் கவராத மடநெஞ்சால் குறைவிலமே. Verse. He on whose breast dwells the Lady of the [lotus-]flower, flawless in jewel-fair beauty; he of the beautiful, glorious, mountain-broad shoulders, of the broad hand [bearing] the mighty discus; the jewel-hued wondrous one who took me, his servant, into service, so that [my] service and honour (paṇi-māṉam) should not fail — since he does not desire it, by my tender heart (maṭa-neñcu) I have no lack. Commentary. (மணிமாமை) The Lord — possessed of sacred shoulders that are a treasury of unsurpassed beauty (niratiśaya-saundarya-nidhi), adorned with the divine weapons, conch, discus, and the rest (śaṅkha-cakrādi-divyāyudha-bhūṣita) — of old united with me even as he unites with Periya Pirāṭṭi. Since he who was [thus] beloved (vallabha) to me does not desire [it], by [my] tender heart I have no lack — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மணிமாமைகுறைவில்லா மலர்மாதருறைமார்பன்
+அணிமானத்தடவரைத்தோள் அடலாழித்தடக்கையன்
+பணிமானம்பிழையாமே அடியேனைப்பணிகொண்ட
+மணிமாயன்கவராத மடநெஞ்சால்குறைவிலமே.
+
+**IAST transliteration**
+
+maṇimāmaikuṟaivillā malarmātaruṟaimārpaṉ
+aṇimāṉattaṭavaraittōḷ aṭalāḻittaṭakkaiyaṉ
+paṇimāṉampiḻaiyāmē aṭiyēṉaippaṇikoṇṭa
+maṇimāyaṉkavarāta maṭaneñcālkuṟaivilamē.
+
+**Verse translation:** The Lady of the lotus permanently dwells upon his chest; his huge mountain-like shoulders are graceful, and the mighty discus fills his broad hand. The jewel-colored wondrous Lord took me for his servant without failing the dignity of such service. If he does not delight in it, what value is there in my innocent heart?
+
+**Commentary — introductory note and explanation:** The great Lady resides forever upon his chest. His splendid shoulders are well formed, full, firm, and lovely, and his hand carries the powerful discus, which suppresses every opponent. He accepted me as his servant even as he accepts the great Lady herself, preserving the dignity of service, and his divine color is that of dark sapphire (*indranīla*). What could my heart be worth if such a Lord does not want it?
+</details>
 </details>

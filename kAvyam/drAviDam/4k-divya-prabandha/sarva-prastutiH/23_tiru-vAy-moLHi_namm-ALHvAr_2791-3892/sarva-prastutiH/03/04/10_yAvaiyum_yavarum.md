@@ -317,4 +317,38 @@ Another explanation is also given – if one meditates upon him during his final
 emperumAnAr heard these different explanations and said “Since previously emperumAn‘s all pervading nature is explained, this must be explained in the context of the defects of the pervaded entities not affecting emperumAn who is pervading them all; so, this should be the best explanation”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Being himself all things and all beings, yet in each several sect (samaya) he remains untouched; by none of the five senses is he [fully] told; he is the Form [made] of consciousness (uṇarvin mūrtti). Within the soul that dwells joined [to the body], the disposition (bhāvanā) that clings to nothing whatever — if one reach that, one may reach him too. Commentary. (Yāvaiyum) Though he is thus related as the Self (ātmatayā sambandha) to all things, yet, being the adversary of all that is to be shunned and hence dissimilar in kind from all else (heya-pratyanīkatayā svetara-samasta-vastu-visajātīya), and being of the essential nature of knowledge (jñāna-svarūpa), he remains untouched by all the faults residing in all things that form his body (sva-śarīra-bhūta-samasta-vastu-gatasarva-doṣair asaṃspṛṣṭa). Is this possible? — the reply: If this nature — of remaining untouched by the faults residing in this body — is possible for the individual self (pratyag-ātman) dwelling in this body, then it is possible for the Lord — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+யாவையும்யவரும்தானாய் அவரவர்சமயந்தோறும்*
+தோய்விலன்புலனைந்துக்கும்சொலப்படான் உணர்வின்மூர்த்தி*
+ஆவிசேருயிரினுள்ளால் ஆதுமோர்பற்றிலாத*
+பாவனையதனைக்கூடில் அவனையும்கூடலாமே.
+
+**IAST-style transliteration**
+
+yāvaiyumyavarumtāṉāy avaravarcamayantōṟum*
+tōyvilaṉpulaṉaintukkumcolappaṭāṉ uṇarviṉmūrtti*
+āvicēruyiriṉuḷḷāl ātumōrpaṟṟilāta*
+pāvaṉaiyataṉaikkūṭil avaṉaiyumkūṭalāmē.
+
+**English translation of the pāsuram**
+
+Though he is all things and all persons, he does not become tainted by their separate conditions. The five senses cannot describe him; knowledge is his essential nature. If one joins the contemplation that has no attachment whatsoever, even while present within the embodied self, one may come into union with him.
+
+**English translation of the commentary — Avatārikā**
+
+Though he pervades sentient and insentient beings as their inner self, he is untouched by the defects belonging to them.
+
+**English translation of the commentary — Vyākhyāna**
+
+“All things and all persons”: he is the inner self of conscious and unconscious entities, but is not touched by any of their states, including sorrow and transformation. “Each and every” indicates both classes. “Not describable by the five senses”: he is not an object which may be grasped by the organs beginning with sight. “The embodiment of knowledge”: his nature is knowledge itself. “Within the soul…”: the individual self has, from beginningless time, been conjoined with material nature, both as causal and manifest matter, yet matter’s transformation and other features do not become properties of the self. In precisely this manner, although the Lord is present within both conscious beings and matter, their own natures do not attach themselves to him.
+</details>
 </details>

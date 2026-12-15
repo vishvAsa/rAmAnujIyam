@@ -373,4 +373,44 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The Benefactor who measured the earth, [him] of resounding glory — of the strength-laden thousand [verses] uttered by Caṭakōpaṉ of goodly Kurukūr of gracious glory, [if one utters] these too, [these] ten, all shall mount to the shining heaven, [merely] by uttering [them]. Commentary. (Pulampu-sīr) All who utter this Tiruvāymoḻi — uttered by Caṭakōpaṉ of goodly Kurukūr, possessed of the auspicious quality of being the sole vessel of [the Lord's] qualities (guṇaika-dhārakatva), [and telling] of the Lord who measured the earth, possessed of qualities praised by all — shall be admitted into the Sacred Land — so he says. Āḻvār tiruvaḍigaḷē śaraṇam — refuge at the sacred feet of the Āḻvār. Tirukkurukaippirāṉ Piḷḷāṉ tiruvaḍigaḷē śaraṇam — refuge at the sacred feet of Tirukkurukaippirāṉ Piḷḷāṉ.
+
+TIRUVĀYMOḺI · THIRD PAT TU · DECADE 9 3.9 — “Soṉṉāl virōtam idu” Sunk utterly low because his every faculty had not obtained the Lord as it longed, the Āḻvār looks for Śrīvaiṣṇavas to be his companions in this state, and finds instead a whole world turned away from the Lord (bhagavat-parāṅmukha), going about composing poems upon mere men. Grieving that faculties fit for the Lord should be spent upon the worthless, he rebukes the worldly poets — and celebrates his own gain: that he is of a nature (prakṛti) unable to sing of any but the Lord.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+புலம்புசீர்ப் பூமியளந்தபெருமானை*
+நலங்கொள்சீர் நன்குருகூர்ச்சடகோபன்சொல்*
+வலங்கொண்டவாயிரத்துள் இவையுமோர்பத்து*
+இலங்குவான் யாவரும்ஏறுவர்சொன்னாலே.
+
+**IAST-style transliteration**
+
+pulampucīrp pūmiyaḷantaperumāṉai*
+nalaṅkoḷcīr naṉkurukūrccaṭakōpaṉcol*
+valaṅkoṇṭavāyirattuḷ ivaiyumōrpattu*
+ilaṅkuvāṉ yāvarumēṟuvarcoṉṉālē.
+
+**English translation of the pāsuram**
+
+Caṭakōpaṉ of excellent Kurukūr, endowed with goodness, uttered these ten among the thousand powerful songs of the Lord who measured the earth and is praised for his goodness. Whoever recites them will ascend to the resplendent heavenly realm.
+
+**English translation of the commentary — Avatārikā**
+
+Anyone who preserves even the form of this Tiruvāymoḻi by recitation will go to the supremely delightful divine abode, where nothing hinders the enjoyment for which he has prayed.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The Lord who measured the earth”: by measuring the earth he established himself as everyone’s master, possessing qualities worthy of praise by all. “Caṭakōpaṉ of excellent Kurukūr”: the Āḻvār possesses the devotion described in this very Tiruvāymoḻi; these ten belong to the thousand that faithfully describe the Lord as he really is.
+
+*Nanjīyar tiruvaṭikaḷē śaraṇam — The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

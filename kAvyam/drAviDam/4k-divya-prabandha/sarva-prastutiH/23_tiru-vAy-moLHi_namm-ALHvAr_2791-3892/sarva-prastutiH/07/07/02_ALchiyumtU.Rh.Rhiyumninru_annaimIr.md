@@ -266,4 +266,9 @@ When said “whatever you are seeing, we are not seeing the same”, she respond
 - *niRkum vAliyadhE* – Will remain firm and torment. dhIpa (lamp) is generally kshaNika (transient) and prAdhESika (limited); unlike that, this is permanent and omnipresent; this is word uttered after considering the extent of torment.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆட்டியுந்தூற்றியும் நின்று அன்னைமீரென்னை நீர் நலிந்தென்? மாட்டுயர் கற்பகத்தின் வல்லியோ? கொழுந்தோ? அறியேன் ஈட்டிய வெண்ணெயுண்டான் திருமூக்கு எனதாவியுள்ளே மாட்டிய வல்விளக்கின் சுடராய் நிற்கும் வாலியதே. Verse. By harrying and by scattering [blame], standing [over me], O mothers, what [do] you [gain by] tormenting me? Is it the tender vine (valli) of the exalted Karpaka [wish-]tree? or its [tender] sprout (koḻuntu)? I know not. The sacred nose (tiru-mūkku) of him who ate the hoarded butter [Kṛṣṇa] stands, radiant (vāliyatu), within my soul, as the flame of a great, kindled lamp! Commentary. (ஆட்டியும்) Is it the tender (komaḷa) vine of the Karpaka-tree, sprung up and risen as the [very] source of fragrance (saurabhyopādāna)? Or [rather], its sprout (koḻuntu)? That too [it is] not: [it is] the sacred nose of him who ate the hoarded butter. That beauty of the sacred nose, perfumed with the divine fragrance (divya-vāsanā-vāsita) of that butter, [is] set [imposed] (āropita) within my soul (ātman), and stands, and burns (dahana), like the flame (jvālā) of a great (mahat) lamp. Not [only] that measure [of torment] — [it is] even more afflicting (bādhaka) [than that]. When [it,] harrying me and resounding everywhere, torments me thus — what profit (prayojana) [is there] for you, O mothers? — so she says.
+</details>
 </details>

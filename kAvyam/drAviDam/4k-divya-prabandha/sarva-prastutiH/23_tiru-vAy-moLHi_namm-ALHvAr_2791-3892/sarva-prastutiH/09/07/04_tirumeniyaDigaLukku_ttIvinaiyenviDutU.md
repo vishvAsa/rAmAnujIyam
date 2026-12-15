@@ -246,4 +246,9 @@ See nampiLLai‘s vyAkyAnam.
 - *than thirumEni oLi agaRRith theLivisumbu kadiyumE* – Would he eliminate the radiance in your form and drive you away from the pure sky? Instead of giving you that which you don’t have, would he take away what you already have and punish you? Would he not give full equivalence as said in muNdaka upanishath 3.1.3 “*paramam sAmyam upaithi*” (he attains supreme equivalence) instead of minimal equivalence and presence in supreme sky (SrIvaikuNtam) other than the \[material\] sky? How can you be relaxed while your words will lead to same result for both you and me?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திருமேனியடிகளுக்குத் தீவினையேன் விடு தூதாய் திருமுழிக்களமென்னுஞ் செழுநகர் வாயணிமுகில்காள் ! திருமேனி அவட்கருளீரென்றக்கால் உம்மைத் தன் திருமேனி யொளியகற்றித் தெளிவிசும்பு கடியுமே. Verse. O lovely clouds [dwelling] by the rich city called Tirumūḻikkaḷam — be the messengers I, of cruel karma, send to the Lord of the [beautiful] sacred body! When [you] say [to him], "Grant your sacred [self] to her!" — will he [ever] drive you from the clear sky, stripping you of the luster of his [own] sacred body [which you resemble]? Commentary. (திருமேனி) O lovely clouds by the rich city called Tirumūḻikkaḷam! Even if you say to him this much — "Grant your sacred [self] to her!" — will he strip you of the luster of his sacred body (which is your supreme wealth, parama-dhana) and drive you from that town [i.e. from the clear sky]? What [harm] will he do, [even] if you say all this? — so she says.
+</details>
 </details>

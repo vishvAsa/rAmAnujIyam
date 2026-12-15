@@ -247,4 +247,9 @@ See nampiLLai‘s vyAkyAnam.
 - *en mangai* – One who can defeat him with her age now lost her complexion! mAmai niRam – beautiful complexion. mAmai – beautiful. She lost her beautiful complexion.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சங்குவில்வாள் தண்டு சக்கரக்கையற்கு செங்கனிவாய்ச் செய்ய தாமரைக்கண்ணற்கு கொங்கலர் தண்ணந்துழாய் முடியானுக்கு, என் மங்கையிழந்தது மாமை நிறமே. Verse. To him of the hand [that holds] the conch, bow, sword, mace, and discus; to him of the red-fruit mouth and the red lotus-eyes; to him of the crown [decked] with the cool, beautiful, pollen-laden tuḷasī — my young girl has lost her fair complexion (māmai)! Commentary. (சங்கு) Vanquished by the beauty [wherewith] he bore the divine weapons — the discus, conch, Śārṅga, and the rest (rathāṅga-śaṅkha-śārṅgādi-divyāyudha) — that grew [large] at the time of his measuring [the world]; and by [his] sacred coral[-mouth] and sacred eyes, freshened [in beauty] through the excess of joy (harṣa-prakarṣa) at beholding all souls revived by the touch of the pair of his lotus-feet (sva-caraṇa-naḷinayugaḷa-saṃsparśojjīvita); and by the beauty [wherewith] the never-wearying immortals, to remove the fatigue born of the toil of striding the three worlds (trailokya-vikramaṇāyāsajanita-śramāpanodanārtha), decked him with garlands of most fragrant tuḷasī — my young girl has lost her fair complexion — so she says.
+</details>
 </details>

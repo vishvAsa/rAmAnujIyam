@@ -300,4 +300,32 @@ Is he doing like this since emperumAn is having some intention to arrive?
 - *EzhaiyEn* – No. I am only having the desire. \[emperumAnAr orders kUraththAzhwAn to compile varadharAja sthavam in praise of dhEVap perumAL and pray for regaining his eyesight. AzhwAn compiles the prabandham too\] When emperumAnAr listens to one of the SlOkams, he tells AzhwAn “emperumAn will surely bestow his mercy on hearing this SlOkam; you just show your face \[eyes\] to him \[and get it cured\]” \[AzhwAn eventually prays to emperumAn to have the vision to see perumAL and emperumAnAr only\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அப்பனே! அடலாழியானே! ஆழ்கடலைக் கடைந்த துப்பனே, உன் தோள்கள் நான்கும் கண்டிடக் கூடுங்கொலென்று, எப்பொழுதும் கண்ணநீர் கொண்டாவி துவர்ந்து துவர்ந்து, இப்பொழுதே வந்திடாயென் றேழையேன் நோக்குவனே. Verse. “O Father! O you of the mighty discus! O potent one who churned the deep sea!” — [thinking] “will it come to pass that I behold your four shoulders?” — at all times, with tears, my soul withering and withering, I, a wretched one, watch [for you, praying], “Come this very moment!” Commentary. (அப்பனே) Though you are thus hard to be seen (durdarśa) even by Brahmā and the rest, [I cry] for you alone — “O Father! O you who possess the sacred discus, able to destroy the enemies of those who resort to you (āśrita-virodhi-nirasanasamartha)! O you whose nature it is to accomplish what those who resort to you desire (āśrita-samīhita-nirvartana-śīla)! Will it come to pass that I behold your four shoulders?” — at all times, with tears, my soul withering and withering, watching for your coming, longing, “Come this very moment!” What a fickle [restless] one (capala) [am I]! — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அப்பனே அடலாழியானே ஆழ்கடலைக்கடைந்த
+துப்பனேஉன்தோள்கள்நான்கும் கண்டிடக்கூடுங்கொலென்று
+எப்பொழுதும்கண்ணநீர்கொண்டு ஆவிதுவர்ந்துதுவர்ந்து
+இப்பொழுதேவந்திடாயென்று ஏழையேன்நோக்குவனே.
+
+**IAST transliteration**
+
+appaṉē aṭalāḻiyāṉē āḻkaṭalaikkaṭainta
+tuppaṉēuṉtōḷkaḷnāṉkum kaṇṭiṭakkūṭuṅkoleṉṟu
+eppoḻutumkaṇṇanīrkoṇṭu āvituvarntutuvarntu
+ippoḻutēvantiṭāyeṉṟu ēḻaiyēṉnōkkuvaṉē.
+
+**Verse translation:** O benefactor! O bearer of the mighty discus! O powerful one who churned the deep ocean! Will I ever see your four divine shoulders? With tears ever pouring and my life drying away, I, helpless one, look out and plead, “Come this very moment!”
+
+**Commentary — introductory note:** I long to behold your beauty, inaccessible even to Brahmā and others, and cannot endure the delay. I beg that you come now, and I keep watching lest I fail to see you when you arrive. What instability is mine!
+
+**Commentary — detailed explanation:** “Benefactor”: one who helps us. “Bearer of the discus”: the Lord whose discus naturally destroys opponents. “Mighty one”: he has the power to grant everything his dependents desire. “Will I see your four arms?” means the beautiful shoulders, hands, and discus. I continuously shed tears, contemplating your beauty, while my life-breath grows ever drier and weaker.
+</details>
 </details>

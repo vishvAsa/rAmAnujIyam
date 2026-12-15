@@ -285,4 +285,32 @@ See nampiLLai‘s vyAkyAnam.
 - *kavarAdha* … – parAnkuSa nAyaki says “Such emperumAn who makes his divine form available for everyone, does not help me; in this case what is the use of having this AthmA?”. Previously she discarded her body and other bodily belongings, all of which are anyway temporary and will leave on their own at some point – so it would mean that parAnkuSa nAyaki was just discarding the temporary aspects; to make things clear, she now says that she does not even want her eternal self here. Why is she saying “I don’t want this AthmA too”? If the AthmA remains, as time progresses, she will acquire another birth and will acquire the previously discarded belongings again, and will have her bosom well developed and cause suffering \[in separation from emperumAn\]. The eternal nature of AthmA is due to emperumAn’s eternal desire \[for such aspect\]; if he himself has no liking for my AthmA, what is the use of this AthmA then?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உடம்பினால் குறைவில்லா உயிர்பிரிந்த மலைத்துண்டம், கிடந்தன போல் துணிபலவா அசுரர் குழாம் துணித்துகந்த, தடம்புனல சடைமுடியன் தனியொரு கூறமர்ந்துறையும், உடம்புடையான் கவராத உயிரினால் குறைவிலமே. Verse. He who, [with his discus,] sheared into many pieces the host of asuras — flawless [entire] in body [but now] with life gone forth — so that they lay like sundered mountain-fragments, and rejoiced; he who possesses the [half-]body wherein the one of the vast-watered matted crown (Śiva) abides, dwelling as a single peerless share [of him] — since he does not desire it, by my [very] life (uyir) I have no lack. Commentary. (உடம்பினால்) The Lord — who [with] the Sudarśana [discus] reduced to shreds (śakalīkṛta) the throng of asuras, Kālanemi and the rest (kāla-nemi-prabhṛtyasura-nikara); whose nature it is to unite equally with all, without regard to the high or low estate belonging to those who resort to him (āśrita-gata utkarṣa-nikarṣa). My [very] soul (ātman) too — which has not been made [worthily] embellished (upaskṛta) by his qualities of beauty, gracious accessibility, and the rest (saundarya-sauśīlyādi-guṇa), nor by his divine deeds that surpass the divine and the human (atidaiva-atimānuṣa-divyaceṣṭita), nor by the union whereby he united with me — I have no [need of]; it will suffice for this to perish and be gone — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+உடம்பினாற்குறைவில்லா உயிர்பிரிந்தமலைத்துண்டம்
+கிடந்தனபோல்துணிபலவா அசுரர்குழாந்துணித்துகந்த
+தடம்புனலசடைமுடியன் தனியொருகூறமர்ந்துறையும்
+உடம்புடையான்கவராத உயிரினாற்குறைவிலமே.
+
+**IAST transliteration**
+
+uṭampiṉāṟkuṟaivillā uyirpirintamalaittuṇṭam
+kiṭantaṉapōltuṇipalavā acurarkuḻāntuṇittukanta
+taṭampuṉalacaṭaimuṭiyaṉ taṉiyorukūṟamarntuṟaiyum
+uṭampuṭaiyāṉkavarāta uyiriṉāṟkuṟaivilamē.
+
+**Verse translation:** He tore the hosts of giant demons into many pieces, like fragments of mountains fallen lifeless, and rejoiced. The Lord possesses a body in which Śiva, whose matted hair holds the great Ganges, has a single allotted portion. If he does not desire it, what value is even my life?
+
+**Commentary — introductory note:** The Supreme Lord by nature removes opponents, however powerful they may be, while remaining supremely gracious. If he does not want the heroine's life, she has no use for it.
+
+**Commentary — detailed explanation:** Demon bodies huge as animated mountains were torn into pieces and lay like the fragments of mountains whose life had departed. The Lord delighted immeasurably because the enemies of those who had sought him had been removed. He possesses the divine body in a particular part of which Rudra, whose matted hair restrains the mighty waters of the Ganges, has his everlasting appointed place.
+</details>
 </details>

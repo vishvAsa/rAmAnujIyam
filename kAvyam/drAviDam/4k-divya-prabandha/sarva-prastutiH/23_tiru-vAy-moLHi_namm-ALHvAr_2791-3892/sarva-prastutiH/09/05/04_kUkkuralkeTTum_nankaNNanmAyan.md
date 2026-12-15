@@ -247,4 +247,11 @@ When asked “if they are there, how can you speak and act in this manner?” Sh
 - *Akkaiyum Aviyum andharam ninRu uzhalumE* – Due to the previous sorrows, my body and life are suffering in between \[neither here, nor there\]. Like a horn which was held and released, we only have the impressions. There is something which is needed here to be tormented \[by you\], but the faculties which can be tormented are not here.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கூக்குரல் கேட்டும் நங்கண்ணன் மாயன் வெளிப்படான் மேற்கிளை கொள்ளேன்மின் நீருஞ் சேவலுங் கோழிகாள்! வாக்கும் மனமும் கருமமும் நமக்காங்கதே ஆக்கையும் ஆவியும் அந்தரம் நின்றுழலுமே. Verse. Even hearing [your] cries, our Kṛṣṇa the wondrous one (Māyaṉ) does not appear. Do not raise [your cries] higher and higher, you and your mates, O jungle-fowl! Speech, mind, and deed [are all done] for us [and gone]; [only my] body and life stand suspended [in mid-air] and rove [aimlessly]. Commentary. (கூக்குரல்) O jungle-fowl! What [good is it] that you and your mates call him higher and higher? When they say, "We call him to come," [she says:] If you call for him to come, why does he not come? Therefore you do not call for him to come. Or is it, then, [only] to make an end of me that you call? But my faculties (sarvakaraṇa) have long since ended. Why then do you toil [thus]? — and when the birds ask, "If your faculties (karaṇa) have ended, how is it
+
+that your speech and these gestures (ceṣṭita) go on?", [she says:] Though [my faculties are] ended, my body and life, standing [suspended] in the midst, [merely] cry out by the old habitimpression of affliction (vyasana-vāsanā) — that is all — so she says.
+</details>
 </details>

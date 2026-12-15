@@ -367,4 +367,44 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The imperishable one (Acyuta) of abundant glory, able to reform and take into his service the servants who are wholly resolved [upon him]; the Benefactor of the immortals, my Lord — of the thousand fitting [verses] of Caṭakōpaṉ of cool, rich Kurukūr girt with well-watered fertile fields, these ten shall grind [one's] karma to dust. Commentary. (Tīrnta) This Tiruvāymoḻi, which tells of the Lord — who possesses abundant glory, being able to make those who resort to him (āśrita), those firmly resolved (adhyavasita) that his holy feet alone are both the goal (prāpya) and the means (prāpaka), free of obstacles (nirasta-pratibandhaka) and to take them into his service; whose nature it is to unite with those who resort to him even as he unites with the never-wearying immortals; and who is my Master — removes the obstacles to devotion to the Lord (bhagavad-bhakti-virodhi) — so he says. Āḻvār tiruvaḍigaḷē śaraṇam — refuge at the sacred feet of the Āḻvār. Tirukkurukaippirāṉ Piḷḷāṉ tiruvaḍigaḷē śaraṇam — refuge at the sacred feet of Tirukkurukaippirāṉ Piḷḷāṉ.
+
+TIRUVĀYMOḺI · THIRD PAT TU · DECADE 6 3.6 — “Ceyya tāmaraik kaṇṇaṉ” Addressing those he had earlier bidden — “Babble on, casting off your ignorance; take refuge in the Lord” — the Āḻvār now sets forth the utmost degree of the Lord's accessibility (sulabhatva-kāṣṭhā). He shows who is the Person to be resorted to (samāśrayaṇīya-puruṣa): the Lord of all, who by a single part of his will creates world, heaven, men, and gods; who abides as the inner Self of Brahmā and Rudra; who descended as Rāma and as Kaṇṇaṉ; who is accessible even to Prahlāda and to the Pāṇḍavas; and who graciously becomes the very form the devotee conceives in his heart.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தீர்ந்த அடியவர்தம்மைத் திருத்திப்பணிகொள்ளவல்ல*
+ஆர்ந்தபுகழச்சுதனை அமரர்பிரானைஎம்மானை*
+வாய்ந்தவளவயல்சூழ் தண்வளங்குருகூர்ச்சடகோபன்*
+நேர்ந்தவோராயிரத்திப்பத்து அருவினைநீறுசெய்யுமே.
+
+**IAST-style transliteration**
+
+tīrnta aṭiyavartammait tiruttippaṇikoḷḷavalla*
+ārntapukaḻaccutaṉai amararpirāṉaiemmāṉai*
+vāyntavaḷavayalcūḻ taṇvaḷaṅkurukūrccaṭakōpaṉ*
+nērntavōrāyirattippattu aruviṉainīṟuceyyumē.
+
+**English translation of the pāsuram**
+
+Acyuta of abundant fame, our Lord and the Lord of the immortals, can refine his devoted servants and receive their service. Of the thousand verses uttered by Caṭakōpaṉ of fertile, cool Kurukūr surrounded by excellent fields, these ten will reduce grievous karma to ashes.
+
+**English translation of the commentary — Avatārikā**
+
+This Tiruvāymoḻi itself completely destroys, for those who study it, the great sin of failing to be moved by contemplation of the Lord’s virtues.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Those who have determined…”: he possesses overflowing fame through removing all the obstacles of devotees who have settled firmly upon him as both their goal (*prāpya*) and their means (*prāpaka*), enabling them to perform service and accepting it. He remains eternally united with them. “Lord of the immortals and our Lord”: he took me, who did not even know that such a One exists, into service equal to that of the undeluded immortals. “The excellent fields…”: these verses belong to the thousand Tiruvāymoḻi songs bestowed by the Āḻvār of well-endowed sacred Kurukūr.
+
+*Nanjīyar tiruvaṭikaḷē śaraṇam — The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

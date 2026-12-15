@@ -336,4 +336,9 @@ Instead of ordering me you should experience nambi through my heart and see; aft
 नन्नु आज्ञापिंचेंदुकु बदुलु, नीवु ना मनस्सुतो नंबिनि दर्शिंचि अनुभविंचालि; दक्षिण दिक्कुलो चुट्टू चक्कनि उद्यानवनमुलतो  उन्न तिरुक्कुरुंगुडिलो वासमुन्न नंबिनि  चूसिन तरुवात, अतडि वैभवानिकि प्रतीक अयिन यज्ञोपवीतमु, अतडि दिव्य कर्णाभरणमुलु, अतडि दिव्य वक्ष स्थलमुलो स्थिरमै ऎन्नडू विडदीयरानि आभरणमैन श्रीवत्समु, अतडिनि विडुवनि अनेक दिव्य आभरणालु मरियु अतडि दिव्य चतुर्भुजमुलु नन्नु अनुसरिस्तुन्नायि, नेनु वॆळ्ळे चोटिकि नातो वच्चि नातोने उंटुन्नायि..
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என் நெஞ்சினால் நோக்கிக் காணீர் என்னை முனியாதே, தென்னன் சோலைத் திருக்குறுங்குடி நம்பியை நான் கண்டபின் மின்னு நூலும் குண்டலமும் மார்வில் திருமறுவும், மன்னு பூணும் நான்கு தோளும் வந்தெங்கும் நின்றிடுமே. Verse. Look and see with my heart [as I do], without chiding me! After I beheld the Nampi of Tirukkuṟuṅkuṭi of southern groves, the lightning-[bright] sacred thread, and the ear-rings (kuṇḍala), and the sacred mole (Śrīvatsa) on [his] breast, and the abiding ornaments, and the four shoulders come and stand everywhere [before me]. Commentary. (என்னெஞ்சினால்) When they reproach [her], [saying,] “Have we not [too] experienced the Nampi's sacred beauty? While we say nothing, why do you suffer so?” — [she says:] Do not reproach me; if you would [truly] see, then, having a heart full of love (sneha-yukta) like mine, contemplate (anusandhāna) and know [it]. After I beheld the Nampi of Tirukkuṟuṅkuṭi girt with southern groves, the lightning-[bright] sacred sacrificial thread (yajñopavīta), and the sacred ear-rings, and the sacred mole (Śrīvatsa) on [his] breast, and the sacred ornaments that fit [his] sacred body, and the beauty of [his] sacred shoulders — [all these] have come round about and press [close] upon me — so she says.
+</details>
 </details>

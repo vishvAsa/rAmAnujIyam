@@ -328,4 +328,11 @@ SrI vAmana made his small, attractive distinguished divine form grow in a single
 आकर्षणीयमैन चिट्टि मरुगुज्जु स्वरूपमुलो वच्चिन श्री वामनुडु ऒकेसारि मुल्लोकालनु निंपगलिगे विश्वरूपाकारमुलो तननु तानु पॆंचुकुन्नाडु;  ऎर्रटि कमलमुल वंटि अतडि नयनमुलु नाकु ऎंतो आनंदायकमुगा उन्नायि; मानव रूपमु कारणंगा आ श्री वामन दासुलु चिन्नगा कनिपिंचिना गॊप्प व्यक्तित्वमु उन्नवारु,  वाळ्ळु ई प्रपंचंलोने इक्कडे उंडगा, पापमुलतो कूडि उन्न नेनु, तेनॆलु कारुतू अप्पुडे विकसिंचिन कुसुममुलनु  पोलिन वामनुडि उत्तममैन श्री दिव्य पादालनु पॊंदुट सबबेना?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உறுமோ பாவியேனுக்கு? இவ்வுலகமூன்றுமுடன் நிறைய சிறுமாமேனி நிமிர்த்த என் செந்தாமரைக்கண் திருக்குறளன் நறுமா விரை நாண் மலரடிக்கீழ்ப் புகுதலன்றி யவனடியார் சிறுமாமனிசரா யென்னை யாண்டார் இங்கே திரியவே. Verse. Would it befit me, the sinner? — that, while his devotees, who as small-yet-great men ruled me, move about here, I should [instead], turning from them, enter beneath the fragrant, fresh-blossom feet of my red-lotuseyed sacred Dwarf (Tirukkuṟaḷaṉ), who stretched up his small-yet-great form to fill these three worlds at once — [rather than serve them]? Commentary. (உறுமோ பாவியேனுக்கு) While the Śrīvaiṣṇavas — small of form yet possessing great glories (mahā-māhātmya) — who took me
+
+as their slave move about here, would it befit me, the sinner, [instead], turning from them, to enter beneath the sacred feet, like fragrant freshblossoms, of Śrī Vāmana — the red-lotus-eyed one who stretched up his small-yet-great form to fill all these three worlds at once? — so he says.
+</details>
 </details>

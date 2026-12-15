@@ -307,4 +307,32 @@ When they ask “Would this cure her?”, the friend says
 - *thaNiyumE* – I guarantee that she will regain consciousness and her original complexion.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இவளைப் பெறும் பரிசிவ் வணங்காடுதல் அன்றந்தோ, குவளைத் தடங்கண்ணும் கோவைச் செவ்வாயும் பயந்தனள், கவளக் கடாக்களிறட்ட பிரான் திருநாமத்தால், தவளப் பொடிக் கொண்டு நீரிட்டிடுமின் தணியுமே. Verse. The way to have her [made well] is not this deity-dancing — alas! Her wide lilyeyes and her kōvai-red lips have grown pale. By the sacred name of the Benefactor who slew the rut-elephant [Kuvalayāpīḍa] of the [feeding-]mouthfuls, take the white [sacred] powder and lay it on [her]; [so] she will grow calm. Commentary. (இவளை) This deity-dancing you do, possessed by petty deities (kṣudradaivāviṣṭa), is no means (upāya) to have her [made well]. Her wide lily-eyes and her kōvai-red lips have grown pale. Therefore now, uttering the sacred name of the Benefactor who slew the rut-elephant of the [feeding-]mouthfuls, take the pure (pariśuddha) powder and lay it on [her]. When you [so] lay it on, her disease will grow calm — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+இவளைப்பெறும்பரிசுஇவ்வணங்காடுதலன்றந்தோ
+குவளைத்தடங்கண்ணும் கோவைச்செவ்வாயும்பயந்தனள்
+கவளக்கடாக்களிறட்டபிரான் திருநாமத்தால்
+தவளப்பொடிக்கொண்டுநீர் இட்டிடுமின்தணியுமே.
+
+**IAST transliteration**
+
+ivaḷaippeṟumparicuivvaṇaṅkāṭutalaṉṟantō
+kuvaḷaittaṭaṅkaṇṇum kōvaiccevvāyumpayantaṉaḷ
+kavaḷakkaṭākkaḷiṟaṭṭapirāṉ tirunāmattāl
+tavaḷappoṭikkoṇṭunīr iṭṭiṭumiṉtaṇiyumē.
+
+**Verse translation:** This spirit-dance is not the means of recovering her, alas! Her broad water-lily eyes and ripe red-fruit mouth have lost their color. Utter the divine name of the Lord who slew the intoxicated elephant and scatter the bright dust from his servants' feet upon her: she will grow calm.
+
+**Commentary — introductory note:** The friend explains the cure appropriate to the girl's particular illness.
+
+**Commentary — detailed explanation:** The remedy cannot be this grotesque dance of possession by a petty deity; quite apart from its inability to cure her, the girl's exceptionally large lily-dark eyes and red-fruit mouth have grown so pale that every onlooker pities her. Kṛṣṇa slew Kuvalayāpīḍa, the raging elephant excited by the morsels fed to it. Recite his names, then place upon her the dust of the feet of Śrīvaiṣṇavas, and the illness will subside. Chanting the Lord's name cures the affliction arising from association with other deities; the dust of the devotees' feet cures the disorder arising from the presence of those who are associated with such deities.
+</details>
 </details>

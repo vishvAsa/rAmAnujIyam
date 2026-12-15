@@ -1,6 +1,39 @@
 +++
 title = "+१२ तिरुनॆडुन्थाण्डगम्-तिरुमङ्गैयाळ्ःवार् २०५२ २०८१"
 +++
+<details><summary>उत्तमूर् वीरराघवाचार्यः - अवतारिका (GPT 5.6 Sol.)</summary>
+
+# Tiruneṭuntāṇḍakam - Uttamūr Vīrarāghavācārya Vyākhyāna
+
+**Complete Translation with Tamil Mūlam, IAST, and Full English Commentary**
+
+**Source:** *Tirunedtuntandakam Vyakhya Uttamur* (supplied Manipravala transcript)
+
+**Editorial note.** This edition translates the supplied Manipravala (Tamil + Sanskrit) transcript in its entirety. Obvious transcription noise and stray running section numbers are omitted, but all meaningful introductory material, word-glosses, grammatical explanations, doctrinal discussions, alternative interpretations, quotations, concluding remarks, and colophons are retained. Unmistakable OCR/transcription errors are cautiously corrected when necessary; uncertain repairs are marked **[Editorial reconstruction]** or **[Reading uncertain]**. Technical Śrīvaiṣṇava and Vedānta terminology is retained in transliteration where an English substitute would erase a distinction. Every pāsuram is presented in the requested order: Tamil mūlam, IAST transliteration, English translation of the pāsuram, and the complete English translation of the associated commentary.
+
+---
+
+**Śrīḥ**
+
+**Refuge at the sacred feet of the Āḻvārs, Emperumānār, and Deśika.**
+
+**Tiruneṭuntāṇḍakam, Graciously Composed by Tirumaṅgai Āḻvār**
+
+**Introductory Sanskrit Verse**
+
+**English Translation**
+
+**[Editorial reconstruction guided by the introductory commentary.]** Having already spoken in the Short Tāṇḍaka of the accessible experience of the Lord in the divine *kṣetras*, through the excess of his love he again composes the Great Tāṇḍaka. Having set aside two forms while determining the truth, he manifests his thirst for Kṛṣṇa: first through his own utterance, then while assuming the state of a woman through the words of her mother, and thereafter again through her own speech.
+
+**Introduction**
+
+Earlier Āḻvār had taught that one may attain salvation simply by speaking of and experiencing Divya Deśas such as Kaṇḍiyūr and Śrīraṅgam, which are praised by the whole world. Now, through the *Tiruneṭuntāṇḍakam*, he once again experiences the Lord. In the first pāsuram he expounds the three *tattvas* in detail and explains the superiority among the three with respect both to their essential nature (*svarūpa*) and to their status as objects of human attainment (*puruṣārtha*). In the next pāsuram the superiority, among the three divine forms, of the cloud-hued form is declared. These first two pāsurams form an introduction establishing the fitness for the experience that Āḻvār is about to undertake. Through them the succession of benefits the Lord bestowed upon him is also brought to light. In the first pāsuram he sets aside the sentient and insentient principles as ultimate ends; in the second he sets aside two of the three divine forms. Ten pāsurams are then spoken in his own state; ten are spoken after he becomes the heroine, through the speech of her mother; thereafter comes speech with the heroine's friend.
+
+When Parāśara Bhaṭṭar journeyed to the northern country and prepared to debate an Advaitin Vedāntin whom he wished to defeat, the followers of that Vedāntin asked in which *śāstra* Bhaṭṭar possessed special expertise. Since Bhaṭṭar knew all the śāstras better than his opponent, he had no wish to single out any familiar discipline. He therefore thought it fitting to mention a śāstra of which the Vedāntin would have had no occasion whatever to know, and said that the śāstra called the *Tiruneṭuntāṇḍakam*, unknown to outsiders but fully under our command, was his field. As soon as the name of the śāstra was uttered, they understood that it was a Tamil *prabandha*. They then wondered what greatness it possessed that justified calling it a śāstra. The explanation is that the first two pāsurams of this work gather together and display all the meanings that constitute the essence of all the Śruti, Smṛti, Itihāsa, Purāṇa, and Pāñcarātra texts. Bhaṭṭar therefore intended to establish as *siddhānta* the very matters taught here and defeat the Vedāntin on that basis. This became clear later, when that Vedāntin sage was defeated in debate, took refuge at Bhaṭṭar's sacred feet, received instruction in the Ubhaya Vedānta, and became Nanjīyar. Having unfolded so many meanings, Āḻvār makes himself wholly subservient to the experience of the Lord in *arcā*. The *Tiruneṭuntāṇḍakam* is an expansion of the final two pāsurams of the *Tirukkuṟuntāṇḍakam*.
+
+---
+</details>
+
 <details><summary>V. Sadagopan (en)</summary>
 
 *By V.Sadagopan (`sadagopan.org`, SS103, English).*

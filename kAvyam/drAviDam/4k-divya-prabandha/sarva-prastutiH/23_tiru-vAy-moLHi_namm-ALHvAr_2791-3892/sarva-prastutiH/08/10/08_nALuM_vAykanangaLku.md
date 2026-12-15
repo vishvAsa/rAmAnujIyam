@@ -308,4 +308,9 @@ emperumAn created the causal ocean with naturally cool water, and is resting in 
 वेदमु वॆल्लडिंचिनट्लुगा, भगवानुडु चल्लनि नीटि समुद्रान्नि सृष्टिंचि,  प्रत्येकमैन असमानमैन रीतिलो अनेक दिव्य मुखालतो, अनेक दिव्य किरीटालतो, अनेक दिव्य भुजालतो, अनेक दिव्य चरणमुलतो अंदमैन कल्प वृक्षमुलु पॆरुगे माणिक्य पर्वतमुला अनेक दिव्य किरणालतो प्रकाशिस्तुन्न सूर्युनि वले आ सागरमुलो विश्रमिस्तुन्नारु; अटुवंटि भगववानुडि सेवकुलतो नित्य संबंधमु मनकु ऎप्पटिकी उंडालि. कूट्टं – सेर्ति – कलयिक. मरोविवरण – कुट्टं अंटे संघमु (समूहमु), इक्कड आळ्वारु अटुवंटि समूहमु तन ऎदुट उंडालनि प्रार्थिस्तुन्नारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நாளும் வாய்க்க நங்கட்கு நளிர்நீர்க் கடலைப் படைத்துத் தன் தாளும் தோளும் முடிகளும் சமனிலாத பல பரப்பி நீளும் படர்பூங் கற்பகக்காவும் நிறை பன்னாயிற்றின் கோளுமுடைய மணிமலைபோல்கிடந்தான் தமர்கள்கூட்டமே. Verse. May the company of the devotees (tamar) of him who — having made the cool-watered ocean, and spread wide his incomparable, manifold feet, shoulders, and crowns — lay [reclining] like a gem-mountain possessed of a spreading, flowering grove of wish-trees (karpaka) and the light of many full-blazing suns — be ours to gain, day by day! Commentary. (நாளும் வாய்க்க) "Is union (saṃśleṣa) with them [required]?" [If it be asked:] Mere co-dwelling (sahavāsa-mātra) is enough to be attained always — so he says.
+</details>
 </details>

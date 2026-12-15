@@ -299,4 +299,38 @@ See nampiLLai‘s vyAkyAnam.
 - *yAn enRum kEdilanE* – There is no disaster for me who properly held on to the divine feet of emperumAn who sustains due to the eternal relationship with the AthmA, even when the AthmA is shying away from him and when that AthmA becomes friendly towards him, he appears in front and protects the AthmA.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Without [any] flagging, [being] the sole first cause spread everywhere, always; being knowledge, one [alone]; standing formless [to sense], in a manner the limited five senses cannot know; the growing-radiant Lord; the embodiment; the five elements; the two luminaries; the up-springing-radiant wondrous one, Kaṇṇaṉ — holding fast to his feet, I shall never [come to] ruin. Commentary. (Taḷarviṉṟiyē) Holding fast to the holy feet of the Lord — who, effortlessly (anāyāsena), pervades [all] at all times and everywhere as [their] controller (sarvadā sarvatra niyantṛtayā vyāpta); who is the cause of the world (jagat-kāraṇa-bhūta); who is of the nature of knowledge (jñāna-rūpa); who is dissimilar in kind to all things other than himself (svetara-samasta-visajātīya); who is beyond the range (abhūmi) of the senses (indriya) of the pervaded souls (vyāpya-bhūta ātman), which grasp only limited objects (paricchinna-vastu-grāhaka); who is untouched by the faults residing in the pervaded things (vyāpya-vastu-gata-doṣair asaṃspṛṣṭa); who is endowed with his own peculiar divine form (svāsādhāraṇa-divya-rūpa); who has the world for his body — the elements earth and the rest, and the sun, moon, and the rest (pṛthivyādi-bhūta-candrasūryādi-jagac-charīra); and who came, together with his form of boundless radiance, and descended in the house of Vasudeva (vasudeva-gṛhe avatīrṇa) — henceforth, I shall never on any day [come to] ruin — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தளர்வின்றியே  என்றும் எங்கும்பரந்த தனிமுதல்ஞானமொன்றாய்*
+அளவுடை ஐம்புலன்களறியாவகையால் அருவாகிநிற்கும்*
+வளரொளியீசனைமூர்த்தியைப் பூதங்களைந்தை இருசுடரை*
+கிளரொளிமாயனைக்கண்ணனைத்தாள்பற்றி யான் என்றுங்கேடிலனே.
+
+**IAST-style transliteration**
+
+taḷarviṉṟiyē  eṉṟum eṅkumparanta taṉimutalñāṉamoṉṟāy*
+aḷavuṭai aimpulaṉkaḷaṟiyāvakaiyāl aruvākiniṟkum*
+vaḷaroḷiyīcaṉaimūrttiyaip pūtaṅkaḷaintai irucuṭarai*
+kiḷaroḷimāyaṉaikkaṇṇaṉaittāḷpaṟṟi yāṉ eṉṟuṅkēṭilaṉē.
+
+**English translation of the pāsuram**
+
+He is the one independent cause, pervading everywhere forever without weariness, the essence of matchless knowledge, unseen by the limited five senses. He is the growing Radiance, the sovereign Lord, the five elements and the two great lights, the wondrously shining Kṛṣṇa. Having taken refuge in his feet, I shall never suffer loss.
+
+**English translation of the commentary — Avatārikā**
+
+I have worshiped Kṛṣṇa, who pervades all things as their inner self, is not an object of their senses, and has the universe as his body; therefore no harm will ever come to me.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Without weariness…”: in one unchanging mode he pervades all places at every time. He is the cause of the universe, independent of any helper, and has knowledge as his extraordinary nature. Since the senses grasp only limited things, he is not their object and cannot be known by them. “The Lord of increasing light”: he is untouched by defects in the entities he pervades and controls them all. He possesses a divine body of surpassing splendor, and the entire world, composed of the elements and their products, exists as his body. He descends into the house of Vasudeva as Kṛṣṇa, manifesting a supramundane form distinguished by immeasurable radiance. It is his divine feet that I have obtained.
+</details>
 </details>

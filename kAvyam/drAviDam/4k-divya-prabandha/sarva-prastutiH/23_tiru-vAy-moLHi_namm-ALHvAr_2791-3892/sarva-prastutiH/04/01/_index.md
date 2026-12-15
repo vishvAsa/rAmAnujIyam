@@ -157,4 +157,11 @@ Among the three purushArththams (goals) namely aiSvaryam (worldly pleasures), ka
 ऐश्वर्ययमु (लौकिक सुखालु), कैवल्यमु (शाश्वतंगा तननु तानु आनंदिंचुट) मरियु भगवत् कैंकार्यमु (भगवानुडिकि नित्य कैंकार्यमु) अने मूडु पुरुषार्थमु‌ललो, ऐश्वर्ययमु मरियु कैवल्यं तम स्वभावानिकि सरितूगवनि, अल्पमैनवनि आळ्वारु नॊक्कि चॆबुतुन्नारु. सर्वेश्वरुडु, श्रियः पति, श्रीमन्नारायणुनि पाद पद्माल वद्द कैंकर्यान्नि कोरुकोवालनि आळ्वारु कृपतो विवरिस्तुन्नारु. ऎंबॆरुमानार् ई पदिगान्नि तिरुनारायणपुरं तिरुनारण ऎंपॆरुमानुडिकि  समर्पिंचुकुन्नारु.
 </details>
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+Having experienced the Lord and become exceedingly delighted, the Āḻvār, through the overflowing intensity of that joy, addresses those who desire sovereignty and other enjoyments instead of him. He demonstrates the defects of such ends—their insignificance, impermanence, and the like—and thus establishes that they should be rejected. He exhorts them to seek refuge at the sacred feet of the Lord, the supreme end of human life (*parama-puruṣārtha*). Whereas the decade “Vīḍumiṉ muṟṟavum” principally taught taking refuge in the Lord, this decade principally teaches the unworthiness of other human ends, in order to engender detachment (*vairāgya*).
+</details>
 </details>

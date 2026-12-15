@@ -250,4 +250,9 @@ See nampiLLai‘s vyAkyAnam.
 - *en Ar uyir pattadhE* – This is the struggle of an AthmA! Those who opposed will lose their body or apply medicine to the wounds caused by him; but here AthmA itself has been harmed; there is no remedy for the harm caused by his qualities which affected the AthmA itself.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கோளுண்டானன்றி வந்து என்னுயிர் தானுண்டான் நாளுநாள் வந்து என்னை முற்றவுந் தானுண்டான் காரெழில் மேகத் தென்காட்கரை யென்னப்பற்கு ஆளன்றே பட்டது என்னாருயிர் பட்டதே. Verse. He was not [merely] one seized [by me]; he came and devoured my [very] life; day upon day he came and devoured me wholly. To my Father of southern Kāṭkarai of dark, lovely cloud[-hue] — was it not [only] as [his] servant that my dear life suffered what it suffered? Commentary. (கோளுண்டான்) Thus, having enjoyed (bhoga) my life to its ending, he then again becomes one who does not enjoy [it], and comes and enjoys [it once more]. Thus, day after day, he came and enjoyed me. Am I not [merely] his servant? Must he lay me low thus? — so he says.
+</details>
 </details>

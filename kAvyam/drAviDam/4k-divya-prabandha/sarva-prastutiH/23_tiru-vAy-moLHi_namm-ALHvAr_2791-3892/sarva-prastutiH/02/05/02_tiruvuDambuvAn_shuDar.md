@@ -309,4 +309,22 @@ See nampiLLai‘s vyAkyAnam.
 - *O* \[as in araNEyO\] – Before, AzhwAr was amazed at emperumAn‘s SilaguNam (simplicity) in giving a part of his body to periya pirAttiyAr (SrI mahAlakshmi) who fully exists for him and for those dhEvathAs like brahma, rudhra who are focused on worldly aspects. But after seeing emperumAn giving himself to AzhwAr, AzhwAr becomes even more amazed and thinks that emperumAn’s previous action of giving his limbs to brahmA, rudhra is like supremacy, when compared with him giving his body to AzhwAr (which is the top most manifestation of his simplicity).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திருவுடம்பு வான்சுடர் செந்தாமரை கண் கை கமலம், திருவிடமே மார்வ மயனிடமே கொப்பூழ், ஒருவிடமு மெந்தை பெருமாற் கரனேயோ, ஒருவிட மொன்றின்றி யென்னுள் கலந்தானுக்கே. Verse. The sacred body is heavenly radiance; the eyes are red lotus; the hands are lotus; his breast is the very abode of Śrī; his navel is the abode of Aja (Brahmā). Is there any single place [left untouched] for my Father the Lord, who mingled within me leaving not one place apart? Commentary. (திருவுடம்பு) He who mingled with me did so not as he mingles with the supreme Sovereign-Lady Periya-Pirāṭṭi (Śrī), nor as with Brahmā, Rudra, and the rest who resort to him; but, leaving no single region of his supremely radiant sacred body (niratiśaya-tejomaya) apart, he mingled with me by his every region. What an intense yearning (abhiniveśa) is this in one [such as He]! — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+His divine body is a heavenly radiance, His eyes red lotuses and His hands lotuses; His broad breast is the abode of Śrī, His navel that of Brahmā. Even Hara has a place in my great Father's being—yet this Lord has mingled within me with not a single part left apart!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Lakṣmī and the other gods obtain their very standing by occupying particular regions of the Supreme Lord's body. But He has joined me with every part of His own form, thereby becoming radiant.
+
+**Vyākhyāna:** “His divine body”: The divine body, made of light, became exceedingly brilliant. “Hara in some place of our great Father”: Rudra also receives his existence by depending on a place allotted him; if he were to leave the support upon which Śrī and Brahmā also depend in their respective places, he could not retain his essential existence. The exclamation “O!” expresses wonder. “Not a single place left out”: This same Supreme Lord, so foundational to everyone else, embraced a part of my small being with every part of His own divine body.
+</details>
 </details>

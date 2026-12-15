@@ -297,4 +297,13 @@ See nampiLLai‘s vyAkyAnam.
 - *thuvaL inRiyE paththar Avar* – thuvaL means defect. That is, instead of seeking out other incarnations of emperumAn, they will immerse in krishNAvathAram only.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நாயகன் முழுவேழுலகுக்குமாய் முழுவேழுலகும், தன் வாயகம் புக வைத்துமிழ்ந்தவையாய் அவையல்லனுமாம் கேசவனடி யிணை மிசைக் குருகூர்ச் சடகோபன் சோன்ன தூயவாயிரத்து இப்பத்தால் பத்தராவர் துவளின்றியே. Verse. Being the lord (nāyaka) of [all] the whole seven worlds; setting the whole seven worlds within his [own] mouth and [then] spewing [them] forth; being [the inner Self of] those [worlds], and [yet] not those — upon the paired feet of Keśava; of the pure thousand that Caṭakōpaṉ of Kurukūr uttered, by these ten [men] shall become devotees (bhakta), without stain (tuvaḷ inṟi). Commentary. (நாயகன்) This concludes (nigamana) the meaning told by the two Tiruvāymoḻis above. Of the thousand which told the Lord — [he] who possesses the lordship-of-all known through [his] controllership [in] the swallowing and spewing-forth of all the worlds, [his] faultlessness, and the rest (nikhila-bhuvana-nigiraṇodgiraṇaniyantṛtva-nirdoṣatvādibhir avagata-sarveśvaratva), and who is distinguished by [his] innumerable divine descents and divine deeds, [ever] enjoyable to those who bow [to him] (praṇata-bhogya-bhūtāsaṅkhyeya-divya-avatāra-divya-ceṣṭita-viśiṣṭa) — those able [to recite] this Tiruvāymoḻi, this Tiruvāymoḻi itself shall make into [men] possessed of that eternal, established, boundless devotion (nitya-siddha-niravadhika-bhakti) toward the lotus-feet of the Supreme Person — [a devotion] of no other purpose (ananya-prayojana) — [and this] preceded by the removal of every obstacle (nikhila-pratibandhaka-nirasanapūrvaka) — so he says. ஆழ்வார் திருவடிகளே ஶரணம்
+
+திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · SIXTH PAT TU · DECADE 5 6.5 — “Tuvaḷil māmaṇi māṭam” துவளில் மாமணி மாடமோங்கு தொலைவில்லிமங்கலம் தொழும் A young girl, having longed to behold the Lord of Tirutolaivillimaṅkalam and not gained [outward] union, is sunk in love-madness. Her mother and kinsfolk, fearing they will lose her, beg her friend to turn her back from her fixation on him; but the friend, speaking to the mothers, tells them it is hopeless. Ever since they themselves took the girl there and taught her the town's holy name, she does nothing but cry out his conch and discus and lotus-eyes and deeds, weeping, melting, gazing toward that one quarter — beyond turning, beyond even the friend's own governance. “You took her there and lost her; what use, now, to long for her back?”
+</details>
 </details>

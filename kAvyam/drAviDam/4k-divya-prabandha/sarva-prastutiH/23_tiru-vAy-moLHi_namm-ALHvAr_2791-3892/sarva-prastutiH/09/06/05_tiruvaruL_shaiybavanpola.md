@@ -233,4 +233,11 @@ See nampiLLai‘s vyAkyAnam.
 - *kaLvangaL* – His acts which appear one way on the face and different inside; entering the heart as if he is accepting AzhwAr‘s service, but ending up serving AzhwAr; entering the heart saying that he will eliminate the body which is a hurdle, but ending up enjoying AzhwAr’s body and soul (AthmA) without any discrimination; entering as the enjoyable person but ending up being the enjoyer; entering to favour me but ending as being the one receivied my favour and revealing all of these in his divine form. emperumAn eliminated my AthmApahAram (claiming ownership of self) by himself claiming ownership of my soul.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திருவருள் செய்பவன் போல என்னுள் புகுந்து உருவமும் ஆருயிரும் உடனேயுண்டான் திருவளர் சோலைத் தென்காட்கரை யென்னப்பன் கருவளர் மேனி நங்கண்ணன் கள்வங்களே. Verse. Entering within me like one who does sacred grace, he devoured, all at once, [both my] form and [my] dear life — my Father of southern Kāṭkarai of groves where Śrī [prosperity] increases, our Kṛṣṇa of the dark-swelling body — [such are his] thieveries! Commentary. (திருவருள்) Entering within me like one who does sacred grace, and not [content] with enjoying (bhoga) me, he enjoyed even my form. Is this how anyone's ardent attachment (abhiniveśa) [ever] is? The way he first set [himself] and entered — that [was one
+
+thing]; the way he then stood and acted — this [is another]. "[Such are his] thieveries!" — so he says.
+</details>
 </details>

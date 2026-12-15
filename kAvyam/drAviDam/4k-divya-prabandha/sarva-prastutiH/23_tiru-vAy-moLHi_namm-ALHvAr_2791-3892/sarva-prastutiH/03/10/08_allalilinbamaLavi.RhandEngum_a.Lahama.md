@@ -306,4 +306,38 @@ Who is such person?
 - *kaNNanaith thAL paRRi yAn Or dhukkam ilanE* – With pirAtti’s presence, emperumAn who would take care off our requirements with her recommendation and without assistance of anyone else, one who is filled with bliss as said in thaiththirIya upanishath “*Esha hyEvAnandhayAthi*” (this paramAthmA bestows bliss) – for me who is surrendered to such emperumAn, there is no sorrow.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. He of distress-free bliss surpassing [all] measure, everywhere, girt round with beauty-dwelling radiance; the Lord who stands being also the raptures of union (bhoga) with the lotus-[born] Flower-Lady (Śrī); he of boundless knowledge, who, taking that very knowledge, does all [his] deeds — holding fast to the feet of the boundless wondrous one, Kaṇṇaṉ, I have no grief. Commentary.  (Allalil)  Endowed  with  boundless  bliss  unmixed  with  suffering (duḥkhāsambhinna-niravadhikānanda-viśiṣṭa);  endowed  with  most  auspicious, unsurpassed radiance (kalyāṇatama-niratiśayaujjvalya-viśiṣṭa); through the love born of ceaseless union (anavarata-saṃśleṣa-janita-prīti) with Periya Pirāṭṭi — who is replete with the auspicious qualities of unsurpassed tenderness, beauty, and the rest (niratiśaya-saukumārya-saundaryādi-kalyāṇa-guṇa-paripūrṇa) — carried beyond his ordinary [material] self (aprakṛtiṅgata); of unsurpassed divine knowledge answering to that  union  (tat-saṃśleṣānuguṇa-niratiśaya-divya-jñāna);  and,  taking  that  very knowledge, performing the plays of world-creation and the rest (jagat-sṛṣṭy-ādi-līla) for the sake of Pirāṭṭi's delight (prīty-artha) — holding fast to the holy feet of the wondrous Lord of bounteous Dvārakā, I have become one from whom all suffering is removed (nirasta-samasta-duḥkha) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அல்லலில் இன்பம் அளவிறந்து எங்கும் அழகமர் சூழொளியன்*
+அல்லிமலர்மகள்போகமயக்குக்களாகியும் நிற்குமம்மான்*
+எல்லையில்ஞானத்தன் ஞானமஃதேகொண்டுஎல்லாக்கருமங்களுஞ்செய்*
+எல்லையில்மாயனைக்கண்ணனைத்தாள்பற்றி யான் ஓர்துக்கமிலனே.
+
+**IAST-style transliteration**
+
+allalil iṉpam aḷaviṟantu eṅkum aḻakamar cūḻoḷiyaṉ*
+allimalarmakaḷpōkamayakkukkaḷākiyum niṟkumammāṉ*
+ellaiyilñāṉattaṉ ñāṉamaḥtēkoṇṭuellākkarumaṅkaḷuñcey*
+ellaiyilmāyaṉaikkaṇṇaṉaittāḷpaṟṟi yāṉ ōrtukkamilaṉē.
+
+**English translation of the pāsuram**
+
+He is boundless bliss without sorrow, radiant everywhere with beautiful surrounding splendor; he enjoys union with the lotus-born Lady, Śrī. Possessing limitless knowledge and accomplishing every act by knowledge alone, he is the boundlessly wondrous Kṛṣṇa. I have taken refuge at his feet, and have no sorrow.
+
+**English translation of the commentary — Avatārikā**
+
+The Āḻvār speaks of and experiences the Lord’s enjoyment of his eternal dominion (*nitya-vibhūti*).
+
+**English translation of the commentary — Vyākhyāna**
+
+“Bliss without sorrow”: he has immeasurable bliss free from even the scent of suffering, possesses unmatched beauty, and enjoys the superlative joy arising from union with the supremely delightful great Lady, Śrī; such is his sovereignty. “He of infinite knowledge”: his greatness is fully adequate to such union. “By that knowledge alone”: his knowledge in the form of his resolve requires no assisting instrument; through it he produces the entire manifest universe in a manner pleasing to the great Lady. I have attained the feet of Kṛṣṇa, the possessor of such endless wonders.
+</details>
 </details>

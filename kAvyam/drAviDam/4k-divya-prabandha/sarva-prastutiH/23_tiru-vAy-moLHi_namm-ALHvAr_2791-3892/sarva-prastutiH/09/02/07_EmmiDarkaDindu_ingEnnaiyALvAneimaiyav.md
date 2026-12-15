@@ -256,4 +256,9 @@ See nampiLLai‘s vyAkyAnam.
 - *nI oru nAL irundhidAy engaL kaN mugappE* – You should mercifully remain in front of our eyes at least for one day. Should you, who are giving constant audience to nithyasUris, not present yourself to our eyes at least for one day? Should your audience be available for qualified persons only?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எம்மிடர் கடிந்திங்கென்னை யாள்வானே! இமையவர் தமக்கு மாங்கனையாய்! செம்மடல் மலருந்தாமரைப் பழனத் தண் திருப்புளிங்குடிக் கிடந்தாய்! நம்முடை யடியர் கவ்வை கண்டுகந்து நாம் களித்துள நலங்கூர இம்மடவுலகர் காண நீயொருநா ளிருந்திடா யெங்கள் கண்முகப்பே. Verse. O you who, dispelling our distress, rule me here! O you [hard-won yet gracious] to the celestials too! O you who recline at cool Tiruppuḷiṅkuṭi of lotus-fields where red-petalled [lotuses] blossom! Seeing the clamour [of joy] of us your servants and delighting [in it], that we may exult and [our] inner good may abound — one day sit before our eyes, that these simple worldly folk may see! Commentary. (எம்மிடர்) Without any division of high and low (utkarṣa-apakarṣa-vibhāga), is there any protector (rakṣaka) but you for all souls (sarva-ātman)? That being so, that we — who are dear to you — may live [in joy] at the sight of the [ordeal of] longing they suffer who behold the posture in which you graciously abide, one day sit before our eyes, that the folk of this world may see! — so he says.
+</details>
 </details>

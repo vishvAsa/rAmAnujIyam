@@ -282,4 +282,22 @@ See nampiLLai‘s vyAkyAnam.
 - *eppozhudum* – momentary joyful experience, joyful experience for a day, joyful experience for a month, joyful experience for a year, joyful experience kalpa (day of brahmA) after kalpa. Even if one enjoys emperumAn forever, as said previously, emperumAn is like nectar which cannot be consumed just once; we would want to consume him again and again. The experience of one moment is unlike the experience next moment. It is not just the experience of oneself which is acquired based on the change in time, place etc., based on the knowledge of the one who is experiencing; here, emperumAn himself looks new/fresh every moment.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எப்பொருளும் தானாய் மரகதக்குன்ற மொக்கும், அப்பொழுதைத் தாமரைப்பூக் கண் பாதம் கை கமலம், எப்பொழுதும் நாள்திங்க ளாண்டூழியூழி தொறும், அப்பொழுதைக் கப்பொழு தென்னாரா வமுதமே. Verse. He who is himself every thing, who is like a hill of emerald; his eyes, feet, and hands are lotus flowers [fresh] of that very moment; at every time — by day, by month, by year, age upon age — moment by moment, he is my inexhaustible nectar. Commentary. (எப்பொருளும்) He who is the inner Self of all (sarvāntarātma-bhūta) and possesses measureless beauty, by that beauty is at every time, moment by moment (pratikṣaṇam), an object of enjoyment ever-new (apūrvavat) to me. What manner of beauty is this in one [being]! — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He is all things; He resembles an emerald mountain, with hands, feet and eyes like lotus-flowers just blossomed. At every moment, by day, month, year, age upon age, He is nectar which can never satisfy one's longing, ever fresh at every instant.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The Āḻvār marvels that although one were to experience the Lord who united with him for as long as time exists, He would still be unsurpassably delightful at each new moment.
+
+**Vyākhyāna:** “Being all things”: Every entity follows His command. Because He has become extraordinarily radiant and full through union with me, grown in splendour and remained without departing from me, He resembles an emerald mountain. “Lotus of that very moment”: a lotus freshly opened just now. “At every moment”: even the smallest instant; at each such instant His delightful freshness remains inexhaustible.
+</details>
 </details>

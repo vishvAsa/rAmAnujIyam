@@ -1,6 +1,8 @@
 +++
 title = "०० अधि-ग्रन्थम्"
 +++
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 ## श्रीनिवास-राघवः - प्रस्तावना
 
 महद् इदं प्रमोद-स्थानं,  
@@ -1199,3 +1201,3213 @@ The Acharya's Ishta Devata is Lord Srinivasa of Tiruvengadam. That Lord reveals 
 
 \*\*\*\*\*
 [[PXII]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+***Vaikhānasa-vijaya* — Complete English Translation**
+
+**Source transcript:** *Vaikhānasa-vijaya*  
+**Author:** Abhinavadeśika Śrī Uttamūr T. Vīrarāghavācārya Mahādeśika  
+**With an Introduction by:** Mahāmahopādhyāya Paiyambāḍi Ceṭṭalūr Vāsudeva Śrīvatsāṅkācārya  
+**Published by:** Śrī Uttamūr Vīrarāghavācāryar Centenary Trust, Chennai, 2002
+
+> **Editorial note.** This is a complete English translation of the supplied transcript. Page tags, transcription counters, stray plus signs, and similar non-textual noise have been omitted. Sanskrit technical terms and proper names are retained where an English substitute would obscure the author’s meaning. Where the transcript itself is visibly corrupt or incomplete and a contextual reading has been adopted, this is explicitly marked as **[Reconstructed reading]** or **[Reading uncertain]**.
+
+---
+
+**Introduction by Śrīvatsāṅkācārya**
+
+*(Mahāmahopādhyāya Śrotriya Paiyambāḍi Ceṭṭalūr Vāsudeva Śrīvatsāṅkācārya)*
+
+**Worthiness of Both Traditions**
+
+Among the jewel-like works graciously composed by our world-renowned Ācārya, the Abhinavadeśika Śrī Vātsya Vīrarāghavārya Mahādeśika, the *Vaikhānasa-vijaya* is one.
+
+Among the foremost learned adherents of the doctrine of Śrī Viśiṣṭādvaita, reliance upon the Pāñcarātra is visible from the time of Śrīmān Nāthamuni onward. At the same time, citations from Vaikhānasa works as authoritative are also found here and there. Śrīmān Nigamānta Mahāguru [Vedānta Deśika], just as he discussed the Śrī Pāñcarātra, also undertook discussion of the Śrī Vaikhānasa Āgama in his works.
+
+The Śrī Vaiṣṇava Āgamas are of two kinds: Pāñcarātra and Vaikhānasa. For the Viśiṣṭādvaitins, these two divisions of Āgama are like the two eyes.
+
+In this connection, the statement of the great poet Kālidāsa is surely not in the least inappropriate if we understand it as referring precisely to these two divisions of Āgama, namely Pāñcarātra and Vaikhānasa:
+
+> “Many indeed are the paths, differing according to the Āgamas, that serve as means to accomplishment. Yet all their streams fall into You alone, as the waters of the Gaṅgā fall into the ocean.”
+
+This verse occurs in the tenth canto of the *Raghuvaṃśa*, in the hymn addressed to the Lord by the gods.
+
+At the sacred field of Jagannātha at Purī, at the shrine of Śrī Kṛṣṇa in Guruvāyūr, at the shrine of Pāṇḍuraṅga in Paṇḍharpur, and in other famous temples of Śrī Viṣṇu, worship of the Lord is performed according to one Āgamic path or another. In all these places the specific sequence of either the Vaikhānasa or Pāñcarātra Āgama is not necessarily followed. Here too the verse of Kālidāsa should be interpreted in this manner.
+
+Why say more? Kālidāsa intends that even the worship of other deities according to Śākta, Śaiva, and other Āgamic procedures is, in the final analysis, worship of the Lord who is clothed in the form of those respective deities. For it is indeed traditionally recited:
+
+> “Just as water fallen from the sky goes to the ocean, so every salutation made to any deity goes to Keśava.”
+
+It should be noticed that Kālidāsa too has employed precisely the analogy of rivers and the ocean in the verse cited above.
+
+**Absence of Doubt Concerning Authority**
+
+With respect to the Vaikhānasa tradition, no discussion ever arose in the form, “Is this authoritative or not?” The reason is that the Vaikhānasa Sūtra has remained in living circulation, and even Yajurvedic Kalpasūtra authors such as Āpastamba have accepted the Vaikhānasa Sūtra as an authority in matters such as the construction of the Pauṇḍarīka fire-altar.
+
+Discussion regarding the Pāñcarātra, however, has continued from a very early period. From time to time scholars composed works establishing the authority of the Pāñcarātra. From the following verse found at the end of the *Āgama-prāmāṇya* it is known that among the disciples of Śrīmān Nāthamuni there were many authors of works establishing the authority of the Śrī Pāñcarātra Āgama:
+
+> “By the various arguments devised by each, his doctrine was set forth in detail; by his disciples the arrogance of those who rivalled the Sāttvata doctrine was crushed. His mind ever rested upon the twin feet of Mukunda. May Nāthamuni live victorious, he who directly realized the three realities through the greatness of his yoga.”
+
+Śrīmad Yāmunamuni, grandson of Śrīmān Nāthamuni and heir to his disciplic succession, composed the work called *Āgama-prāmāṇya* for the purpose of establishing the authority of Śrī Pāñcarātra. Nor was this all. That Ācārya also mentioned in his own work a treatise entitled *Kāśmīrāgama-prāmāṇya*, which established the authorlessness of the Ekāyana branch. Some thirty years ago someone advanced the thesis that this latter work too was composed by Yāmunācārya himself. We responded orally, with evidence, establishing that it was in fact composed by another author.
+
+Let that matter rest.
+
+In the time of Śrīmān Nigamānta Guru [Vedānta Deśika], a controversy concerning the authority of the Pāñcarātra Āgamas was again initiated by Advaitins in another form, by the method of merely “throwing dust”; this too was properly refuted by the Ācārya through the work *Śrī Pāñcarātra-rakṣā*.
+
+Why, then, did objections in various periods arise specifically in regard to the Pāñcarātra Āgama?
+
+Our Ācārya explained the matter as follows.
+
+In a certain Tretā-yuga, Śrī Vibhīṣaṇa, wishing to take Śrī Raṅganātha from Ayodhyā to Laṅkā, received Him from Śrī Rāmabhadra. Later, understanding through another circumstance that the Lord’s own resolve was otherwise, he established Him at Śrīraṅgam. This is clearly narrated in Saṃhitās such as the Śrī Pārameśvara and also in works such as the Śrī Padma Purāṇa.
+
+That the worship and related rites of Śrī Raṅganātha in the northern country had been conducted according to the Pāñcarātra Āgama may still be inferred today from the fact that installation, worship, and related ceremonies in that temple are carried out in Pāñcarātrika fashion.
+
+From that time arose the first notable appearance of Pāñcarātra Āgama in the southern country. In famous temples that had existed from an earlier period, such as Śrī Veṅkaṭādri and the Śrī Pārthasārathi temple at Tiruvallikēṇi, installation and worship had long been conducted according to the Śrī Vaikhānasa Āgama and continue so even today.
+
+People are generally hesitant when a new procedure is introduced as a reform, or when a new path is adopted—even if that path itself is ancient but has entered a particular region only recently. Thus among thoughtful people the question naturally arose: “Is this path, newly introduced here, truly authoritative?” That circumstance became the occasion for works establishing the authority of Pāñcarātra.
+
+No such historical situation ever arose with respect to the Śrī Vaikhānasa Āgama. For this very reason learned men did not ordinarily compose works whose sole purpose was to establish Vaikhānasa authority.
+
+Nevertheless, since the Vaikhānasa Sūtra is followed only by a limited group of twice-born people, and since one does not everywhere encounter it among those devoted to other Sūtras, the question might arise: “How can a system whose eligibility is restricted to a particular body of adherents be authoritative?” In order to remove this doubt, Śrī Vāsudeva Svāmin composed a work establishing the authority of the Śrī Vaikhānasa system. This is stated by the Ācārya in the first adhikāra of the *Śrī Pāñcarātra-rakṣā*.
+
+The Ācārya’s words there are as follows:
+
+> “...The two systems whose authority is well established and whose acceptance is widespread, which have been maintained by tradition in such exceedingly famous places as Śrīraṅgam, Śrīmad Veṅkaṭādri, Śrī Hastigiri, Vṛṣabhagiri, and others; which are equally enumerated in Śrī Vaiṣṇava Dharmaśāstras, ritual sections, and other works compiled by Vyāsa and others—namely the two venerable systems of Pāñcarātra and Vaikhānasa, both unobjectionable to the Veda, whose authority was established by Bhagavad Yāmunācārya, Vāsudeva Svāmin, and others, and both embraced without distinction by the Vaiṣṇava community...”
+
+A scriptural passage quoted there asks:
+
+> “How are You to be worshipped? What forms are Yours? What do the Vaikhānasas declare, and what do the Pāñcarātrikas declare?”
+
+The Blessed Lord said:
+
+> “Hear, O Pāṇḍava, the whole procedure of My worship. Having drawn upon the altar a lotus of eight petals together with its pericarp,
+>
+> “one may establish Me by the procedure of the Eight-syllabled Mantra, or by the Twelve-syllabled Mantra, or by Vedic mantras, or again by My own Sūkta.
+>
+> “Having established and worshipped Me there, the learned Vaikhānasa knowers call Me Puruṣa, Satya, Acyuta, and Aniruddha, O Yudhiṣṭhira.
+>
+> “Others, the Pāñcarātrikas, know Me in this way, O King: they proclaim Me in four forms as Vāsudeva, Saṅkarṣaṇa, Pradyumna, and Aniruddha.
+>
+> “These and other forms, O King, differ only in designation. Know that they are not different realities. Thus should the wise man worship Me.”
+
+From passages such as these it is clear how greatly the Ācāryas honored both Āgamas. The attentive reader should reflect on this.
+
+**Greater Excellence in the Wording**
+
+Another point should be especially noticed. In the quoted passage the Lord first praises the Śrī Vaikhānasa Śāstra and first expounds its distinctions of divine forms. This itself indicates a certain precedence or special honor accorded to the Śrī Vaikhānasa Śāstra.
+
+Likewise, in the statement:
+
+> “Worshipped by Vikhanas for the protection of the universe, the Friend came into the clan of the Sāttvatas,”
+
+Śrī Śuka first states that the Lord was worshipped by Śrī Vikhanas, and only afterward declares the incarnation of that same Supreme Self in the clan of the Sāttvatas. In Pāñcarātra Saṃhitās the Sāttvatas are explicitly identified with Vāsudeva, Saṅkarṣaṇa, Pradyumna, and Aniruddha. From this too the primacy of the Vaikhānasa Śāstra is further strengthened.
+
+**Authority Even with Restricted Eligibility**
+
+One might then ask: Why is it that those who follow the Vaikhānasa Sūtra are necessarily Śrī Vaiṣṇavas, that its followers are found only in certain places, and that the Sūtra is not adopted by non-Vaiṣṇavas?
+
+There is no reason for doubt on this account. The Ācārya himself answered this objection in the second āhnika of the chapter on verbal testimony in the *Nyāya-pariśuddhi*:
+
+> “To begin with, this Kalpasūtra is not unauthoritative, because it is a Kalpasūtra just like the others; because its author is famous as an author of Kalpasūtra; because it does not contradict the Veda; because all rites in it are enjoined through Vedic mantras alone; because other Sūtras themselves depend upon it in some matters, such as the arrangement and characteristics of fire-pits; because its teaching of the supremacy of Nārāyaṇa in a manner consistent with the duties of varṇa and āśrama is rooted in sattva, and this very sattva is a sufficient basis for authority;
+>
+> “because Śaunaka and others likewise prescribe: ‘One should always remember Hari before and after one’s rites,’ and ‘One should meditate upon the god Nārāyaṇa in bathing and other rites’; and because the Vaikhānasas have studied it continuously through hereditary succession, leaving no scope for corruption.”
+
+Here the Ācārya used the expression “rooted in sattva” in accordance with such statements as:
+
+> “Sattva reveals Viṣṇu.”
+
+> “That person whom Madhusūdana beholds at birth should be known as sāttvika; he indeed is one who thinks upon liberation.”
+
+> “From sattva knowledge is born.”
+
+Manu too, in his Smṛti, extolled Nārāyaṇa alone and not other gods. Since the ancient supreme ṛṣis determined that the Lord alone is the Supreme Self, the acceptance of Śrī Viṣṇu as supreme in the Vaikhānasa Sūtras, and the corresponding exposition of worship and ritual, is entirely natural—like an added excellence to something already excellent.
+
+**Dependence of Other Sūtras upon It**
+
+There are more than eight authors of Sūtras belonging to the Taittirīya Saṃhitā, such as Āpastamba, Bodhāyana, Satyāṣāḍha, Hiraṇyakeśin, Bharadvāja, and others. Among them the Vikhanas Sūtra is also one.
+
+**Number of Followers**
+
+In practice, the Āpastamba Sūtra is followed by the largest number, and next the Bodhāyana Sūtra. Followers of the Satyāṣāḍha, Hiraṇyakeśin, and Bharadvāja Sūtras are exceedingly rare. Why is this so? The same kind of circumstance may apply here as well. Rarity of followers does not make a Sūtra unauthoritative.
+
+**Antiquity**
+
+On the contrary, as noted above, because Āpastamba and others draw upon this Sūtra in connection with the Pauṇḍarīka and other rites, its antiquity even in comparison with the Āpastamba Sūtra is thereby established. Both ordinary reasoning and Vedic hermeneutics accept that a work which depends upon another is later than the work on which it depends.
+
+Why say more? Kātyāyana explicitly states that the Yājñavalkya Brāhmaṇa of the White Yajurveda belongs to a later period:
+
+> “The prohibition with regard to Yājñavalkya and others is because they are of a later period.”
+
+This is clearly discussed in the *Mahābhāṣya* under the rule “in Brāhmaṇa and Kalpa works taught in the Purāṇas” (4.3.105). In the same manner, nowhere is the Vikhanas Sūtra said to be late.
+
+**Restriction of Eligibility for Initiation**
+
+There is this one difference. In Pāñcarātra works, initiation for the purpose of worshipping the Lord is accepted even for others—that is, for those outside families hereditarily following the Pāñcarātra Śāstra—and this is indeed practiced.
+
+In the Vaikhānasa Āgama this is not accepted. Temple worship and related rites are permitted only to those who inherit that tradition through family succession. Initiation into such temple worship is not taught to outsiders. The same principle is followed by those initiated in Śaiva Āgamas. Therefore this is not a defect.
+
+**The Procedure of Installation**
+
+A question may be raised here: since no direct extant Śruti passage explicitly teaches temple installation and image worship, how can a Śāstra built upon such practices claim authority?
+
+The Ācārya himself presents both the prima facie objection and the conclusion in the *Paramata-bhaṅga*:
+
+> “Even if the root in the Vedas presently available to us is not seen for the group of rites beginning with the preparation of the site and ending in installation, and for the special modes of conduct taught above, nevertheless, because no prohibitory statement exists, it is easy to posit a Vedic source for them, just as one does for special duties taught in Kalpasūtras and similar texts. This very point is stated within the Śāstra itself:
+>
+> ‘This Tantra has Śruti as its root; it is authoritative like a Kalpasūtra.’”
+
+Although this discussion was originally raised in regard to the Śrī Pāñcarātra Āgama, by parity of reasoning it applies here as well. Mīmāṃsakas have reasoned similarly with respect to the Aṣṭakā Śrāddha and other rites. From the existence of the mantra “that which people welcome,” Kumārila and others infer a Śruti basis for its use in the Aṣṭakā Śrāddha even where no explicit Brāhmaṇa text assigning that mantra to the rite is now heard. The same reasoning applies here.
+
+**The Vedic Character of Installing Devotees**
+
+Moreover, Śruti contains the statement:
+
+> “Therefore one who desires prosperity should worship a knower of the Self.”
+
+If this sentence authorizes the installation and worship even of self-knowing devotees of the Lord—divine sages and Ācāryas—then how can a “Brāhmaṇa-donkey” imagine that the installation and worship of the Lord Himself are non-Vedic? Let the intelligent reflect upon this.
+
+Such installation and worship of devotees is found not only among Vaiṣṇavas but also among followers of non-Vaiṣṇava Āgamas.
+
+The Ācārya says in the *Śatadūṣaṇī*, in the discussion refuting the objection concerning worship of plastered images:
+
+> “It is well known from the Purāṇas that these—Bhūta, Sarovetāla, Viṣṇucitta, Śaṭhajit, and others—are forms assumed at will by primordial devotees such as Ananta and Garuḍa. Therefore their installation and worship are to be understood according to the Śāstra governing the installation of devotees, just as in the case of the divine incarnations Rāma, Kṛṣṇa, and others.”
+
+Thus the installation and worship of the Lord and of His devotees are established by both Śruti and Smṛti.
+
+**“Image” (*Pratimā*)**
+
+The Śruti statement “There is no *pratimā* of Him” is not intended to prohibit divine images. Rather, *pratimā* there means “equal” or “comparison.” The statement has the same sense as:
+
+> “No one equal to Him or greater than Him is seen,”
+
+and:
+
+> “There is none equal to You; how then could there be another greater than You in the three worlds, O You of incomparable glory?”
+
+Thus even the Bhagavad Gītā’s expression “O You of incomparable glory!” should be understood as an explanation of the Śruti usage of *pratimā*.
+
+The Gītā says, “I eat what is offered by one of disciplined self.” Eating is an activity involving the passage below the opening of the throat. Such an activity is impossible without a form. Therefore worship of the Lord with form is precisely what the Gītā teaches.
+
+Likewise, in:
+
+> “Hearing, chanting of Viṣṇu, remembering Him, serving His feet...”
+
+it is impossible to think of the unbounded, all-pervading essential nature of the Divine Self as spatially circumscribed; and because “serving the feet” is stated alongside “remembering,” the Dharmaśāstra authors accept worship of the Lord in a manifest form.
+
+The sages plainly teach this same path in passages such as:
+
+> “Whatever acts are performed by those whose understanding is wholly fixed upon the One, the Lord Himself receives all of them upon His head.”
+
+and:
+
+> “Faith in the establishment of My image, and personal effort in gathering the necessary materials.”
+
+Manu in particular clearly refers to worship of the Lord according to the Vaikhānasa Śāstra when he says in the discussion of the forest-dweller:
+
+> “Living according to the Vaikhānasa doctrine, on things ripened by time and fallen of themselves...” (*Manusmṛti* 6.21)
+
+Bodhāyana likewise says plainly in his discussion of the forest-dweller:
+
+> “The forest-dweller follows the customary discipline of the Vaikhānasa Śāstra.”
+
+**Exclusive Vaiṣṇava Character**
+
+A petty objection is then raised: since Vaikhānasa Brāhmaṇas are seen to be devoted to Viṣṇu alone and to abstain from connection with other deities, how can one feel confidence in them?
+
+The answer was already given by the Ācārya:
+
+> “Association with those of the same disposition is not a fault.”
+
+Kapila’s instruction applies all the more to householders and others who seek liberation.
+
+The Bahvṛcas also teach:
+
+> “One who knows this should not dwell together with one who does not know it; he should not eat with him; he should not share his religious discipline.”
+
+According to the maxim “Everyone is affectionate toward those of a similar fragrance,” this is no defect. In the *Mahābhāṣya* too, on the sūtra *sthāne ’ntaratamaḥ* (1.1.50), mutual affinity among similar things is clearly stated. The same principle applies here.
+
+The Ācārya also cites statements such as:
+
+> “The unknowing man is called ordinary; the knowing man is called Vaiṣṇava. The knowing Vaiṣṇava should perform nothing together with one who is unknowing.”
+
+And:
+
+> “From this day onward, O people, you are you and we are we. You are devoted to wealth and pleasure; we are devoted to Nārāyaṇa. There is no mutual association between us and you. We are servants of Viṣṇu; you are servants of the senses.”
+
+He has discussed the matter at great length with such scriptural evidence.
+
+Just as the absence of close social association between meat-eaters and those who abstain from meat is not a defect in the latter, so should this case be understood.
+
+**Rarity of Citations**
+
+Another question is: Why did earlier Ācāryas not cite repeatedly from this Vaikhānasa Śāstra as they did from the Śrī Pāñcarātra Śāstra?
+
+The following should be understood.
+
+From time immemorial Viśiṣṭādvaitins have honored many matters of religious practice. Their roots are explicitly found in Śrī Pāñcarātra Saṃhitās, and therefore a greater degree of explicit reliance upon those Saṃhitās naturally developed.
+
+Examples include the heated branding with discus and conch, śaraṇāgati, the duties of a prapanna before, after, and at the time of surrender, and the detailed exposition of worship of the Lord.
+
+Even where a practice is Vedic, the exact form and meaning of the Dvaya and other mantras are analyzed in Pāñcarātra texts—for example, the Śrī Praśna Saṃhitā explains the syllables of the Dvaya Mantra and similar mantras in sequence. The ringing of a bell during worship is also there taught; no such discussion of bell-ringing is found in the presently available Dharmaśāstras of Vyāsa, Dakṣa, and others, or in the Kalpasūtras. Likewise, the division of the day into abhigamana, upādāna, ijyā, svādhyāya, and yoga, together with the detailed specification of the rites to be performed at the respective times, is set forth there.
+
+Such points highly valued by Śrī Viśiṣṭādvaitins are very clearly expounded in Pāñcarātra Saṃhitās. Especially clear there is the doctrine of the fivefold manifestation of the Supreme Self indicated by the Upaniṣadic phrase “fivefold, the fivefold Self.” Hence the greater explicit reliance upon those works.
+
+The supremacy of the Lord, the exalted status of Śrī, the description of Śrī Vaikuṇṭha and related worlds, and similar doctrines are abundantly set forth there.
+
+The Gītā’s statement:
+
+> “Those people who, thinking of Me alone, worship Me constantly...”
+
+is explained in detail in the Śrī Pāñcarātra works.
+
+The rejection by a seeker of liberation of resort to other deities, exclusive refuge in the Lord, and the practice of means accessible to all people for the sake of attaining Him are more fully expounded in the Śrī Pāñcarātra Śāstras than in many other works. Although many of these subjects are equally present in the Śrī Vaikhānasa Śāstras, by the rule that a ritual detail is especially taken from the branch whose particular subject it is, the Pāñcarātra texts receive greater attention in matters for which they give fuller treatment.
+
+**Branding with the Marks**
+
+Although the Śrī Vaikhānasa works do not clearly enjoin heated branding with the discus, the Vaikhānasa work of Marīci does teach the bearing of sacred marks:
+
+> “With the mantra ‘Sudarśana,’ one should bear the mark of Sudarśana on the right hand; with the mantra ‘Ravi,’ one should bear the conch-mark on the left.”
+
+Thus, just as followers of Ānandatīrtha bear the signs of the conch and discus painted with sandal paste and similar substances, so too such an observance is acceptable among the Vaikhānasas.
+
+Elders have told us that even today, in certain temples, people devoted to divine service may be seen bearing these marks.
+
+Even now one can directly observe Brāhmaṇas in Gayā bearing heated conch and discus marks.
+
+Therefore no one should object if we suppose that this custom, once maintained generally by Brāhmaṇas in ancient times, gradually declined for various causes.
+
+**A Particular Vedic Branch**
+
+**The Ekāyana Branch**
+
+The Ekāyana branch is the foundation of the Śrī Pāñcarātra Āgamas. The basis of that Śāstra is also found within the extant Veda.
+
+A verse cited by Bhaṭṭa Parāśara in the *Bhagavad-guṇa-darpaṇa* when explaining the name *Satyadharmaparākrama* says:
+
+> “He whom they praise in the Vāk passages, in the Anuvākas, in the Niṣads and Upaniṣads, the doer of true deeds, the True One in the true Sāmans.”
+
+From this statement it is clear that before Vedavyāsa divided the Veda, the primordial Saṃhitā was designated by terms such as *Vāk* and *Niṣad*, and the branches derived from it by terms such as *Anuvāka* and *Upaniṣad*. This primordial material is what is called the root. Elders say that the work repeatedly cited in the *Bhagavad-guṇa-darpaṇa* under the designation “the root texts” (*maulāḥ*) is precisely this.
+
+**The Vaikhānasa Branch**
+
+In the Kṛta age dharma stood unimpaired upon all four of its feet; with the succession of ages, one foot after another diminished. In the same way, in the Kṛta age Śrī Viṣṇu alone was worshipped as the Deity. At that time there was not even the slightest trace of devotion to other deities. Even if such deities existed, there were not, as there are today, works asserting their supremacy. It was as in Śvetadvīpa within the sphere of Prakṛti, where there is not even a trace of another deity.
+
+For this reason the Ācārya said in the *Śrī Pāñcarātra-rakṣā*: “According to one position, its footing was established in the Kṛta age.”
+
+The following statement, also cited by the Ācārya in the present *Vaikhānasa-vijaya*, deserves attention:
+
+> “Before the division and dispersion of the Vedas, the combined primordial form that existed—that indeed is the Vaikhānasa branch.”
+
+**Śaraṇāgati**
+
+Even the comparatively recent authors of the *Śrī-Lakṣmī-Viśiṣṭādvaita Śārīraka-bhāṣya* accepted and defended in their own work the doctrine of śaraṇāgati propagated by Śrī Bhagavad Rāmānuja Muni and others. For this reason too, our Vaikhānasa path is especially worthy of acceptance.
+
+Thus Śrīmān Nigamānta Guru says in the *Śaraṇāgati-dīpikā*:
+
+> “Those whose eligibility is fixed worship You by the distinct Pāñcarātrika method and by the Vaikhānasa path.”
+
+In this verse, because both the followers of the Pāñcarātrika path and those of the Vaikhānasa path are *paramaikāntins*, the expression “by a distinct method” is to be connected with both by the grammatical principle of the central jewel. It is meant to distinguish these pure worshippers from mixed worshippers whose rites are mingled with the worship of other deities.
+
+The emphasis is that these people are distinct from the ordinary world.
+
+We have explained this matter fully in our Tamil exposition of the *Śaraṇāgati-dīpikā*.
+
+**Exclusive Devotion to the Lord**
+
+The Vaikhānasa Sūtra says:
+
+> “Worship of the deity Viṣṇu becomes worship of all the deities.”
+
+For the Śrī Vaikhānasas, who seek both worldly flourishing and the supreme good, exclusive devotion to the Lord is itself an excellence, in accordance with the authoritative statement:
+
+> “Hari, the giver of liberation, ever grants to those who meditate upon Him bodily health, wealth, and the incidental enjoyments of life.”
+
+According to the maxim, “When the same cause already produces the result, what need is there for an intervening deity?” there can be no dispute that, instead of directly performing mixed worship and then having to contemplate the Lord as the inner ruler of the other deity, the Vaikhānasas attain their desired end through direct worship of the Lord Himself.
+
+**Citations from the Vaikhānasa Tradition**
+
+We shall now demonstrate with evidence that our doctrinal tradition has also repeatedly cited the venerable Vaikhānasa Śāstra as authoritative, just as it has cited the Śrī Pāñcarātra.
+
+In the third adhikāra of the *Śrī Pāñcarātra-rakṣā*, verses are quoted with the introduction “It is read in the Śrī Vaikhānasa Śāstra.” Among them are the following.
+
+**1. Forms of Prostration**
+
+> “That is the head-prostration in which one places the joined palms upon the head. That is the folded-hands prostration in which one offers the joined palms at the heart.
+>
+> “With the body bowed, one should make the folded gesture; that is called the bowed-body salutation. Touching the ground with the toes, knees, and head,
+>
+> “one should bow with palms joined; this is called the five-limbed prostration. Extending both feet and hands, one lies upon the ground like a staff.
+>
+> “That is the staff-like prostration. Thus should the various prostrations be performed.”
+
+**2. The Eight-Armed Form**
+
+A verse from the Vaikhānasa *Ānanda Saṃhitā* is cited in the commentary on a stotra to show that in Śrī Vaikuṇṭha the Supreme Self is also described in an eight-armed form:
+
+> “The gross form is said to have eight arms; therefore one should worship these three.”
+
+**3. Āmoda, Pramoda, Saṃmoda, and Vaikuṇṭha**
+
+The Vaikhānasa *Ānanda Saṃhitā*, after beginning:
+
+> “From the Supreme Self arose the golden cosmic egg,”
+
+and after describing above all cosmic eggs the eternal Vaiṣṇava sphere, speaks there of special worlds called Āmoda, Pramoda, Saṃmoda, and Vaikuṇṭha, and says:
+
+> “In Āmoda is Viṣṇu; in Pramoda, Mahāviṣṇu; in Saṃmoda, Sadāviṣṇu; and in Vaikuṇṭha sits the all-pervading Nārāyaṇa.”
+
+It is evidently on the basis of this that Śrī Vātsya Varadaguru, famous as Naḍādūr Ammāl, said in the hymn on the fivefold realities recited in the morning:
+
+> “In the world of Āmoda, and in Pramoda and Saṃmoda, [I contemplate] Saṅkarṣaṇa, Pradyumna, and likewise Aniruddha, who perform dissolution, creation, and preservation...”
+
+There is one special feature here. Śrī Vātsya Varadaguru, intending to indicate the unity of what is taught by Vaikhānasa and Pāñcarātra, included here the fivefold vyūha beginning with Vāsudeva.
+
+**4. Fourfold Liberation**
+
+The Ācārya determines the meaning of *sāyujya* in the section on the complete experience of Brahman, and likewise the meaning of *sārṣṭitā*. There he speaks of distinctions in liberation as *sālokya*, *sāmīpya*, *sārūpya*, and *sāyujya*, quoting the verse:
+
+> “Some dwell in the worlds of Viṣṇu; some others reach His nearness. Others attain a form resembling His; others attain sāyujya. This is called liberation.”
+
+We infer that this verse must occur somewhere in a Vaikhānasa Āgama, because the *Ānanda Saṃhitā* says:
+
+> “By differences in perfect worship there is attainment of a fourfold station: sālokya, sāmīpya, sārūpya, and sāyujya. Attainment of Āmoda is sālokya. Attainment of Pramoda is sāmīpya. Attainment of Saṃmoda is sārūpya. Attainment of Vaikuṇṭha is sāyujya. And that is eternal bliss... entrance into the Supreme Light.”
+
+It should not be inferred from this that sāyujya alone is liberation in the primary sense, because the other states too are equally states within the Supreme Abode. The fourfold distinction is only according to differences of descriptive intention. These are internal divisions within the realm of liberation itself.
+
+Nor should one imagine that a hierarchy of bliss such as that accepted by the school of Ānandatīrtha is intended here. Bliss is equal everywhere in liberation. The *priya*, *moda*, *pramoda*, and *ānanda* described in the Ānandamaya Vidyā with metaphors such as “priya is its head” have no connection with these worlds. The Ācārya has said this explicitly in the present *Vaikhānasa-vijaya*, and the attentive reader should understand it accordingly.
+
+**5. Viṣṇu as the Supreme Deity**
+
+For Śrī Vaiṣṇavas, Viṣṇu—declared by Śruti in the statement “The sacrifice indeed is Viṣṇu”—is the supreme deity. In Vaikhānasa Śāstras, greater emphasis is placed upon the name Viṣṇu than upon other names of the Lord.
+
+The *Marīci Vimānārcanā-kalpa* says:
+
+> “Of the five forms, Viṣṇu is the primordial form. The other four forms are His differentiations: Puruṣa, Satya, Acyuta, and Aniruddha. They differ in inverse order by quarter, half-quarter, three-quarters, and completeness with respect to dharma, knowledge, lordship, and detachment.”
+
+For this reason the Vaikhānasas are praised among Śrī Vaiṣṇavas as the “primordial Vaiṣṇavas.” After them, all who teach the supremacy of Viṣṇu are likewise recognized as Vaiṣṇavas.
+
+One should recall here Parāśara’s statement in the *Viṣṇu Purāṇa*:
+
+> “By sacrificers He is called the Person of Sacrifice; by the Sāttvatas, Vāsudeva; by those who teach Vedānta, Viṣṇu. To Him I bow.”
+
+Likewise the Kārikā of Kapardin:
+
+> “With four, and again with four, with two, with five, and again with two He is offered oblations. May that Viṣṇu be gracious to us.”
+
+**6. The All-Pervasiveness of Śrī**
+
+The all-pervasiveness of Śrī and, like the Lord, her residence within the heart as the inner ruler are clearly taught in the *Śrutaprakāśikā* on the Jyotis Adhikaraṇa. Its statements include the following:
+
+> “From statements such as ‘They recognized Indra in the supreme heaven’ and ‘Indra by his powers,’ it is established that the Supreme Person can be denoted by the word *Indra*. His wife dwelling in the left eye is directly Lakṣmī herself, because she is understood as the wife of the One denoted by the word Indra. In the Taittirīya too it is said, ‘You are the sovereign; you are the great Śrī, the wife of Indra, the lawful wife,’ and thus the wife of Indra is understood to be denoted by the word Śrī. Moreover, their residence in the cave of the heart is taught here: ‘This is the place of their meeting—the space within the heart.’”
+
+Because this group of statements from the *Śrutaprakāśikā* teaches that Śrī, just like the Lord, dwells in the cave of the heart, it is understood that the governance of the self expressed in the sentence “He who, dwelling within the self, rules the self” is accepted also with respect to Śrī. Residence within is precisely for the purpose of governance. Pervasion, support, and governance are marks of all-pervasiveness, as is made clear in the Bhāṣya and related works. Thus the established doctrine is that Śrī too is *vibhu*—all-pervading.
+
+This subject is also stated explicitly in the Vaikhānasa Śāstra, in the *Ānanda Saṃhitā* and in its Jñāna-kāṇḍa:
+
+> “That goddess is called Śrī. The supreme ṛṣis worship the Lord of gods together with her alone. She is Prakṛti. All women are non-different from her; all men are non-different from Him. Through the two of them there is continuance. Therefore He should be worshipped together with her. Śrī is the eternal power of Viṣṇu.”
+
+In this manner too the Vaikhānasa works are supremely valuable to Viśiṣṭādvaitins.
+
+While explaining the name *Mādhava* (name 73), Bhaṭṭa Parāśara explains passages from Vaikhānasa works cited there by first bringing forward Purāṇic statements. Among them:
+
+> “That invincible and formidable Power is remembered as the Power of Viṣṇu. Dwelling in the lotus-hearts of all beings, she is supreme and assumes many forms...
+>
+> “She who is declared to consist of the six qualities beginning with knowledge is the supreme Prakṛti...
+>
+> “She remains pervading this entire universe of moving and unmoving things...
+>
+> “She is the very essence of all powers and remains pervading the universe.”
+
+Regarding the statement:
+
+> “All women are non-different from her; all men are non-different from Him,”
+
+one should remember Parāśara’s declaration:
+
+> “Among gods, animals, and humans, whatever bears a masculine designation is Bhagavān Hari; whatever bears a feminine designation is Lakṣmī, O Maitreya. There is nothing beyond these two.”
+
+The statement “Through the two of them there is continuance” also implicitly includes creation and the other cosmic functions; alternatively, it may mean that the two are present everywhere. Having all this in mind, the Ācārya described the all-pervasiveness of Śrī with the phrase “whose manifest glory exceeds all measure.”
+
+**7. Body-Soul Relation**
+
+Viśiṣṭādvaitins clearly teach the body-soul relation between the individual self and the Supreme Self, and between the universe and the Supreme Self. This is one of the principal distinctive doctrines of the system. Those who have studied the Vaikhānasa works know clearly that the Vaikhānasa Śāstra is fully consonant with this doctrine as well.
+
+There are very many such examples.
+
+**Conclusion of the Introduction**
+
+In this *Vaikhānasa-vijaya*, our Ācārya has established many such points with evidence, bringing delight to the learned. Thinking that some of them required further explanation, I have expanded thus far under the pretext of commenting upon the Ācārya’s words.
+
+May Śrī Viṣṇu be pleased. May the Śrī Vaiṣṇavas be pleased.
+
+**Chennai**  
+**1 August 2002**
+
+---
+
+***Vaikhānasa-vijaya***
+
+**Benediction**
+
+Śrīḥ.
+
+Salutation to Śrīnivāsa, the Supreme Brahman.
+
+Composed by the great scholar Śrī Uttamūr Vīrarāghavācārya.
+
+> “I take refuge in that wondrous family deity who dwells upon Vṛṣaśaila: His moon-like face adorned by a crown, His cheeks blossoming with a smile, bearing the graceful upright *puṇḍra*, the abode overflowing with the prosperity of worship taught by Vikhanas.” **(1)**
+
+> “He who, commissioned by the Lord Himself to explain the essence of all the Śruti taught by Him, assumed the identity of Vikhanas in order to compose the Kalpasūtra—that Creator is indeed our Guru.” **(2)**
+
+**Mokṣa**
+
+All āstikas agree that among the goals of human life, mokṣa is the highest. As to what this mokṣa actually is, logicians and related schools are satisfied with defining it merely as the cessation of every undesirable condition. Those thoroughly versed in the conclusions of the Āgamas, however, also accept it as the experience of unsurpassed bliss.
+
+**The Supremacy of Hari**
+
+Since mokṣa must be understood in a manner consistent with the true determination of reality, when that reality is investigated the following must be kept in view.
+
+Bhagavān Kṛṣṇa Dvaipāyana—whose greatness is firmly established by his arrangement of the entire Veda, composition of the Purāṇas and Itihāsas, and construction of the Brahmasūtras—was the son of the supreme ṛṣi Parāśara, who, having obtained through the boon of Vasiṣṭha and Pulastya true knowledge concerning the highest deity, composed the Śrī *Viṣṇu Purāṇa*. He determined the supremacy of Śrīmān Nārāyaṇa in the words:
+
+> “For those who seek to know the truth by reasons approaching it from every side, the truth is one alone: the great Yogin, Hari Nārāyaṇa, is Supreme.”
+
+And lest even after this some should remain confused, he raised his arm and proclaimed:
+
+> “Truth! Truth! Again, truth! With uplifted arm it is declared: no scripture is higher than the Veda, and no deity is higher than Keśava.”
+
+**Praise of Worship and Related Practices**
+
+Showing the duty of the individual self, that same Vyāsa taught in the *Mahābhārata* that one must constantly meditate upon Him:
+
+> “Having thoroughly examined all the Śāstras and reflected again and again, this one conclusion is firmly established: Nārāyaṇa should always be meditated upon.”
+
+Likewise, while teaching the daily routine and intending to prescribe divine worship in the Dharma section, he declared:
+
+> “There is no Vedic act more meritorious than the worship of Viṣṇu.”
+
+Thus he presented worship of the Lord itself as Vedic.
+
+Concerning liberation he also said:
+
+> “Joyful, their palms joined, saying only ‘namaḥ’: this indeed is the mark of the liberated who dwell in Śvetadvīpa.”
+
+By describing in this way the condition of devotees in Śvetadvīpa, he showed that their very duty is to remain before the Lord with joined palms.
+
+**Conclusion Concerning the Nature of Mokṣa**
+
+From these teachings concerning meditation and service it is established that individual selves are eternally dependent upon the Lord, His servants, and rich only in *kaiṅkarya*—service. Therefore mokṣa must be understood as complete experience of the Lord accompanied by service to Him in every possible manner, appropriate to every place, every time, and every condition, after the total removal of all that is undesirable.
+
+A *śeṣa*, or dependent servant, is precisely one who finds the fulfillment of his own existence only in accomplishing the purpose of the *śeṣin*, his Lord. With this in mind Śrī Bhagavad Yāmunamuni said:
+
+> “When shall I, an exclusive and eternal servant, gladden Him, living only because I have a Lord?”
+
+He also decisively stated that, because it contradicts the realization of one’s eternal dependence, even for a single moment the thought “I exist for myself” is never proper:
+
+> “Neither my body, nor my vital breaths, nor happiness consisting of every desired pleasure, nor even my self, nor anything else whatsoever can I endure for even a moment if it stands outside the glory of being Your servant, O Lord. Let it perish a hundredfold! This, O Slayer of Madhu, is my truthful submission to You.”
+
+It is with precisely this intention that Śruti says:
+
+> “He who dwells in the self ... whose body is the self,”
+
+thereby teaching that individual selves are the body of the Supreme Self. A body can never exist for its own sake; it exists for the sake of the self that possesses it.
+
+One who has this discrimination—“my own self is His body”—will surely engage in nothing other than what causes delight upon the face of the Lord who is his very Self.
+
+**Violation of Śeṣatva and the Desire for Liberation**
+
+If one desires some fruit for one’s own sake, this realization of one’s condition as *śeṣa* is broken. Bearing all this in mind, Jaimini formulated the sūtra:
+
+> “A subsidiary exists for the sake of another.”
+
+To exist for another is precisely *śeṣatva*. Mīmāṃsakas likewise say, “That which is fruitless in the presence of something fruitful is its subsidiary,” and thereby deny to a subsidiary any fruit other than the fruit belonging to the principal act.
+
+Because acting “for one’s own sake” breaks *śeṣatva*, the Blessed Lord, while causing actions to be performed preceded by *sāttvika-tyāga*, sings:
+
+> “Do that as an offering to Me.”
+
+It is true that even discriminating people sometimes act to remove hunger and thirst. Yet for one who firmly understands, “Even this removal is for His sake,” there is no room for the notion that the action is for oneself.
+
+The use of objects that have an ordinarily recognized relation of cause and effect produces worldly results; but even those results are to be regarded as belonging to the Supreme Self.
+
+Even when one holds this understanding regarding unavoidable fruits, one must remain entirely indifferent toward other fruits that are produced only through deliberate desire and resolve.
+
+Even the desire for liberation (*mumukṣā*) should be understood as arising because one sees, within the realm of Prakṛti, the danger of violating this realization of the self as wholly dependent; liberation is desired only for the sake of escaping that danger.
+
+Thus the conclusion is:
+
+**The action that pleases the Lord alone belongs inherently to the nature of the individual self.**
+
+**Worship of Other Deities**
+
+Accordingly, discriminating people must abandon not only actions undertaken for their own sake but also actions performed for the sake of other deities, precisely out of fear that these would violate their condition as servants of the Lord.
+
+For this reason the *Nārāyaṇīya* section of the *Mahābhārata*, in the chapter concerning the recipient of the first offering in sacrifice, excludes the worship of other deities for *paramaikāntins*.
+
+Those who fail to examine this point nevertheless falsely accuse Vaiṣṇavas, saying:
+
+> “It is improper for Vaiṣṇavas to dislike service to other deities.”
+
+If such reasoning were accepted, then service to worldly masters would also have to be praised. The prohibition expressed in the saying “service [to a worldly master] has been called the livelihood of a dog” would then have to be explained away as an invention of people who were fortunate enough to obtain rare royal service!
+
+When the question is examined in terms of what does and does not contradict the essential nature of the self, worship of another deity is likewise shown, on scriptural evidence, to be inappropriate.
+
+**Exception and Conclusion**
+
+If, however, the Lord Himself were in a particular case specifically to impel someone to such an act, that person may indeed perform it for the very purpose of protecting his *śeṣatva* toward the Lord.
+
+Outside such a case, engagement in what conflicts with one’s essential nature is improper. Thus great teachers consider that even the unavoidable remembrance of other deities that occurs within obligatory and occasional rites should be understood only in the proper subordinate manner.
+
+It is therefore established that a discriminating person, having realized exclusive devotion to the Lord, must conduct himself even while still bound just as he would in liberation—devoted solely to conduct consonant with his condition as the Lord’s servant.
+
+This is a doctrine worthy of acceptance by all Vaiṣṇavas.
+
+**What Action Pleases the Lord?**
+
+What, then, is an action that pleases the Lord?
+
+The Lord is known only through Śāstra; therefore knowledge of what pleases and displeases Him also has Śāstra alone as its root. In this matter too, Śāstra is our eye.
+
+**Directly Known in Mokṣa**
+
+In the supreme abode, having attained the Supreme Light and become fully manifest in one’s own true form, the liberated directly know all His intention. In accordance with the Upaniṣadic declarations:
+
+> “He moves about there,”
+>
+> “Eating whatever he desires and assuming whatever form he desires, he moves about,”
+>
+> “He becomes onefold, threefold, fivefold,”
+
+they possess true desires and true resolves and are able to perform every form of *kaiṅkarya* in exact conformity with His will.
+
+**Known Through Śāstra While Bound**
+
+But here, in this bound state, it is not so. Therefore Śāstra must be honored.
+
+Otherwise, like men whose hearts are agitated by a fantasy of absolute independence, people might act in high and low ways according to their own whim. Even after giving up only explicit hostility toward God and outwardly accepting the Supreme, under the force of habitual tendencies they might come to think that even Brahminicide, drinking liquor, and other sins please Him.
+
+One may object: “True, Śāstra is indeed the eye. But from that same Śāstra we have already cited the command, ‘Nārāyaṇa should always be meditated upon.’ Therefore meditation alone must be the act that pleases Him.”
+
+So be it—if only one were capable of maintaining that meditation without abandoning it for even a single moment.
+
+Even to meditate, a person afflicted by hunger and thirst cannot engage in meditation unless those conditions are first removed.
+
+What is meditation to one who is starving?
+
+> “Nothing appears to one who is overcome by hunger.”
+
+The food that removes hunger must itself be pure food, for it is remembered:
+
+> “When food is pure, sattva becomes pure; when sattva is pure, memory becomes firm.”
+
+Otherwise it would be a case of:
+
+> “The very purpose for which the undertaking began has been ruined by the action.”
+
+Meditation itself would fail.
+
+The Gītā also says:
+
+> “The righteous who eat the remnants of sacrifice are freed from all sins; but those sinful people eat sin who cook only for themselves.”
+
+The five great sacrifices must be performed only with wealth acquired justly.
+
+Likewise, from the statement:
+
+> “One who neglects the twilight worship is perpetually impure and unfit for all rites,”
+
+it follows that these acts belong to one who has performed *sandhyā-upāsanā*.
+
+That *sandhyā* itself depends upon bathing performed according to Śāstric procedure, for:
+
+> “All rites have bathing as their root.”
+
+Bathing comes only after bodily purification and related preliminaries.
+
+Thus meditation depends upon many such conditions.
+
+Even for one who has already achieved meditation, its continued maintenance is possible only when these supporting conditions are present.
+
+Its beginning too depends upon yama, niyama, posture, breath-control, and withdrawal of the senses; it cannot be accomplished from the very first moment. Otherwise, in our own day every āstika could effortlessly practice Bhakti-yoga. Yet even one genuine practitioner is now exceedingly difficult to find.
+
+Therefore, because many Vedic and ordinary duties are unavoidable and also necessary, one must set apart the time required for them; the conclusion is that at all other times Nārāyaṇa is always to be meditated upon.
+
+**The Brahman-Orientation of Actions**
+
+Alternatively, the sentence “He should always be meditated upon” may be understood in another way.
+
+Every action that is performed may be performed with knowledge of Brahman embedded in it, in accordance with the Gītā:
+
+> “Brahman is the offering; Brahman is the oblation; by Brahman it is offered into the fire that is Brahman. Brahman alone is to be attained by one who is absorbed in Brahman as action.”
+
+Because one’s thought of Him thus runs continuously through every action at every time, meditation itself is in this sense being performed always.
+
+Śrī Deśika explains precisely this in the *Rahasya-traya-sāra* while establishing the necessity of performing daily duties.
+
+**The Vaikhānasa Jñāna-kāṇḍa**
+
+It was with this very understanding—that actions are pervaded by knowledge—that Kāśyapa, disciple of the sage Vikhanas, gave the title *Jñāna-kāṇḍa* (“Section on Knowledge”) to his own work, even though that work teaches primarily the installation and worship of the Lord.
+
+Śruti says, “Kāśyapa becomes a seer,” and the great ṛṣi Kāśyapa is indeed one who sees all. There is no absolute difference between the word forms *Kaśyapa* and *Kāśyapa*. How could such a sage abandon the primacy of knowledge?
+
+Marīci too says in the *Ānanda Saṃhitā* that such meditation cannot be maintained at all times:
+
+> “Because it is impossible to meditate always...”
+
+**The Extent of Renunciation of Action**
+
+Thus, when meditation is enjoined, it is enjoined together with those actions that support it. Only actions external and irrelevant to that purpose are thereby abandoned.
+
+Accordingly, rites of worship directed to other deities and all worldly acts that are useless for this purpose are to be given up, but not obligatory and occasional duties.
+
+A person who, being properly established in yoga, is actually able to pass a long period in meditation alone has no occasion for external actions; for him the nonperformance of actions that are otherwise to be performed according to one’s capacity is accepted because the capacity for them is absent while he is wholly absorbed. But one who has emerged from yoga is not entitled simply to abandon them.
+
+**Maintenance of the World (*Lokasaṅgraha*)**
+
+The Gītā says:
+
+> “Even looking to the maintenance of the world, you ought to act.”
+
+Therefore the performance of unavoidable duties remains required.
+
+There is, however, this distinction. An ignorant person, in the manner of Karma-yoga, may perform an act without knowing whose worship it ultimately constitutes. A learned person may outwardly perform exactly the same act, but he performs it with the understanding that it is worship of Brahman.
+
+**Varṇa and Āśrama Duties as a Preliminary Discipline**
+
+Just as Vedic recitation performed without knowledge of meaning does not wholly lose its beneficial character, so too religious practice performed by one who does not yet know that it is worship of the Inner Self does not entirely cease to be conducive to the good. Step by step it can produce the highest result.
+
+Because these duties are needed by all persons, whether they possess this knowledge or not, all the great ṛṣis devoted themselves to the exposition of varṇa- and āśrama-dharma.
+
+Their universal intention, however, is the pleasing of the Lord, as shown in the *Viṣṇu Purāṇa*:
+
+> “By a person who follows the conduct proper to his varṇa and āśrama, the Supreme Person Viṣṇu is worshipped; there is no other path that causes His satisfaction.”
+
+And in the Gītā:
+
+> “A man devoted to his own work attains perfection.”
+
+For this reason Manu—regarded as foremost among authors of Smṛti both in antiquity and excellence, and concerning whom it is said, “Any Smṛti contrary to the meaning of Manu is not to be praised”—began his Śāstra by teaching that the varṇa- and āśrama-dharmas he would later expound are forms of worship of the Lord. Thus, while describing His creative activity, he opened his work with statements such as:
+
+> “This universe was darkness...”
+>
+> “Then the self-born Lord...”
+
+**The Purpose of Desire-Motivated Rites**
+
+Even desire-motivated rites are not, in the ultimate intention, taught merely for their specific fruits; they are taught for the growth of knowledge concerning the Lord. For Śruti says:
+
+> “The Brāhmaṇas desire to know Him through recitation of the Veda, through sacrifice, through giving, through austerity, and through fasting.”
+
+At the beginning, people lack orientation toward the Lord and are distracted by other desired results. Therefore the Lord teaches them those very actions, first allowing those desired fruits to be produced by them so that faith in the actions may arise, and then intending that from those actions they later attain knowledge of Him.
+
+This is the truth of the matter.
+
+It is likewise remembered:
+
+> “For generating confidence in mokṣa, extraordinary attainments are proclaimed.”
+
+If even desire-motivated actions are thus understood as ultimately serving this purpose, there is not the slightest room for doubt that obligatory acts—which produce demerit when omitted and destroy sin when performed—are taught for the sake of knowledge of the Supreme Person.
+
+**The Three Instruments**
+
+The Lord fashioned the three principal instruments known as mind, speech, and body. For this reason too it cannot be that He is satisfied by the mind alone while the other instruments are left without employment for Him. Thus the dedication of all three to His purpose is established.
+
+**Service Authorized by the Lord**
+
+We have therefore two kinds of action that please the Lord: meditation and ritual action. The question now arises whether “action” means only rites such as bathing, twilight worship, and Agnihotra, or whether there is also another kind.
+
+We know from the Gītā that there is another kind.
+
+**“My Action” (*Mat-karma*)**
+
+In the twelfth chapter, the Lord first says to one who lacks the capacity to fix the mind steadily upon Him:
+
+> “If you are unable to establish your mind firmly in Me, then seek to attain Me through the yoga of repeated practice, O Dhanañjaya.”
+
+He thus teaches that one unable to meditate must cultivate the object of meditation repeatedly and constantly. When there is inability even for that, He then teaches another practice:
+
+> “If you are incapable even of repeated practice, be one whose highest concern is My work. Even by performing actions for My sake, you shall attain perfection.”
+
+**Distinction from Karma-yoga**
+
+The action taught here cannot be merely the performance of obligatory and occasional rites, because those remain in force even during the period of repeated practice and meditation and are therefore not something newly prescribed as an alternative. Nor can it simply be Karma-yoga, because immediately afterward Karma-yoga is taught for one who is incapable even of this *mat-karma*:
+
+> “If, relying on My yoga, you are unable even to do this, then, self-controlled, renounce the fruits of all actions.”
+
+From the force of the expression “My yoga,” we understand that the action previously taught is action useful for the yoga whose object is the Lord, whereas Karma-yoga in the form of renouncing all fruits is action useful for the yoga whose object is the individual self.
+
+Likewise, just as the expression “My yoga” has its natural force, the expression “My action” (*mat-karma*) naturally denotes a distinctive action directly performed for the Lord Himself.
+
+In accordance with this, the phrase “all actions” in the following verse includes even sacrifices and other acts involving intermediary deities; all such acts are made the subject of *sāttvika-tyāga*.
+
+**A Note on Confidence in This Interpretation**
+
+Sandhyā worship, Agnihotra, Darśa-Pūrṇamāsa, and similar rites involve the remembrance of various deities. Yet they are performed with the understanding that they are offered to the Lord.
+
+Therefore the expression *mat-karma* must, in its straightforward sense, indicate some more intimate kind of action whose direct object is Bhagavān Himself.
+
+**Kriyā-yoga**
+
+A passage cited in the *Tātparya-candrikā*, paraphrasing the meaning of these Gītā verses, deserves attention:
+
+> “If you are unable to establish the mind in Him, then become devoted to repeated practice and perform that yoga day and night.
+>
+> “If one lacks capacity even for that, let him constantly be devoted to the *kriyā-yoga* of the Supreme Self, which Brahmā has taught.
+>
+> “Whatever actions you perform, offer them to the God of gods, the Lord of the universe. Welfare will come to you, and thereafter you will be freed from karma.
+>
+> “Bhakti-yoga is the principal cause of liberation, O lord of the Daityas; and Kriyā-yoga is the supreme means for that Bhakti-yoga.”
+
+Here the word *Brahmā* may properly be understood as referring to Vikhanas, and the expression *kriyā-yoga* is very well known in the context of worship of the Lord in embodied, manifest form.
+
+In the eleventh book of the *Śrī Bhāgavata*, Uddhava, after already receiving instruction on varṇa- and āśrama-dharma beginning with the seventeenth chapter, asks again in the twenty-seventh chapter:
+
+> “Teach me Kriyā-yoga—Your worship, O Lord.”
+
+The Lord then teaches at length a threefold worship—Vedic, Tantric, and mixed—and concludes:
+
+> “Through installation one may attain sovereignty; through constructing a temple, the three worlds; through worship and related acts, Brahmaloka; and through all three, equality with Me.
+>
+> “But one attains Me Myself, independently of all else, through Bhakti-yoga. One who worships Me in this manner obtains Bhakti-yoga.”
+
+Here Bhakti-yoga is explicitly declared to be the direct means to mokṣa, and the attainment of Bhakti-yoga is explicitly connected with the establishment of temples, worship, and related rites.
+
+Therefore in the Gītā the expression *mat-karma*, taught to one who desires Bhakti-yoga, must refer to this very Kriyā-yoga.
+
+Bearing all this in mind, Śrī Bhagavad Rāmānujamuni explains *mat-karma* there as:
+
+> “Actions belonging to Me: constructing My temple, making a garden, lighting lamps, sweeping, sprinkling and plastering, gathering flowers, arranging worship, chanting My names, circumambulation, praise, prostration, and the like.”
+
+The eleventh book of the *Śrī Bhāgavata* likewise teaches all this explicitly:
+
+> “Seeing, touching, and worshipping My image and My devotees; service, praise, bowing, and recounting My qualities and deeds;
+>
+> “festivals in My temple with song, dance, instrumental music, and congregational celebration; Vedic and Tantric initiation; undertaking vows belonging to Me;
+>
+> “faith in installing My image, and personal effort in gathering what is needed for gardens, pleasure-groves, recreation areas, towns, and temples;
+>
+> “serving My house like a servant, without deceit, by sweeping, plastering, sprinkling water, drawing sacred designs, and similar acts.”
+
+**Arcana as a Limb of Bhakti-yoga**
+
+**As a Preliminary Limb**
+
+Since it is said:
+
+> “Loving meditation is called bhakti,”
+
+knowledge is the principal component. Yet bhakti, though defined through that cognitive element, becomes the means to mokṣa while flowing outward in the forms of worship, praise, prostration, and service.
+
+To show this, in the ninth chapter, where the nature of bhakti is distilled, the Lord says:
+
+> “Fix your mind on Me; become My devotee; worship Me; bow to Me.”
+
+In the commentary, the expression “worship Me” (*mad-yājī*) is explained as referring to the sacrificial worship elaborated in the arcana-śāstras, consisting of the complete offering of enjoyments in four classes: *aupacārika*, *sāṃsparśika*, *ābhyavahārika*, and *sāndṛṣṭika*.
+
+* Aupacārika: services such as waving lights.
+* Sāṃsparśika: offerings that touch the Lord, such as garlands and sandal paste.
+* Ābhyavahārika: food offerings (*naivedya*).
+* Sāndṛṣṭika: visual offerings such as lamps.
+
+The *Vedārtha-saṅgraha* likewise says:
+
+> “Meditation, worship, prostration, and related service to the twin feet of the Supreme Person—preceded by knowledge of the true nature of the individual self and the Supreme Self, and having the duties of varṇa and āśrama as its mode of performance—is exceedingly dear to Him and has attainment of Him as its fruit.”
+
+Thus varṇa- and āśrama-dharmas are shown to be the mode by which worship is carried out, while arcana and related acts enter the very category of means.
+
+It is remembered:
+
+> “Hearing about Viṣṇu, chanting Him, remembering Him, serving His feet, worshipping, bowing, servitude, friendship, and self-surrender—if these ninefold acts of bhakti are offered to Viṣṇu...”
+
+The intention is that bhakti means any loving form of service. The verbal root *bhaj* itself has the sense “to serve.”
+
+Thus it is entirely reasonable that arcana can function directly within the means to mokṣa.
+
+The final conclusion is that meditation qualified by the continuous overflow of worship and related service is the means to liberation. Arcana performed first serves as an intimate support for meditation.
+
+**As a Subsequent Overflow**
+
+After meditation has arisen, the same worship occurs spontaneously as its overflow and should also be understood as a subsequent limb.
+
+The Gītā verse:
+
+> “Whoever offers Me with bhakti a leaf, a flower, a fruit, or water—what is offered with bhakti by that purified self, I eat,”
+
+must likewise have image-worship in view.
+
+In the context, it is not natural to understand it merely as an occasional hand-to-hand offering made during a historical *vibhava* incarnation. Nor can one reasonably imagine an appropriate relation such as receiving or holding a leaf or flower offered to the absolutely partless Supreme in abstraction.
+
+The word “I eat” itself, denoting an activity involving the throat and related organs, evokes a manifest divine form rather than the pure, unmanifest essence of the Supreme Self.
+
+The *Mahābhārata* also says:
+
+> “Whatever acts are performed by those whose understanding is fixed exclusively upon Him, the Lord Himself receives all of them upon His head.”
+
+This too shows that the worshipped Lord is apprehended together with a form.
+
+**Vedic Character of Arcana**
+
+Vyāsa himself, teaching the daily routine in his Dharma section, says in the midst of his instruction on divine worship:
+
+> “There is no Vedic act more meritorious than worship of Viṣṇu.”
+
+Thus he teaches both the superiority and the necessity of arcana.
+
+**Why the Saṃskāras Are Called “Saṃskāras”**
+
+The Gṛhya, Śrauta, and Dharma works state that a person must be refined by forty *saṃskāras*. These include the rites beginning with conception, the Pākayajñas, and the Haviryajñas, embracing both Smārta and Śrauta rites.
+
+Why are these called *saṃskāras*? A saṃskāra is an act that produces fitness for some subsequent employment. Something that has been consecrated is expected later to be used for a further purpose. For example, rice grains purified by rites such as sprinkling—“he sprinkles the rice grains”—are later used in sacrifice by becoming the material of a *puroḍāśa* and similar offerings.
+
+A consecration performed only for the disposal of something already used may be admitted as a *pratipatti-karman*, but there is then no question of a further positive employment.
+
+These forty saṃskāras, however, are not consecrations of a person who has already been used elsewhere for some prior purpose; nor is there even the slightest possibility that all of them are merely disposal rites. Therefore a further use of the person consecrated by them is certain.
+
+Where is that use? On reflection, it is determined that he is to be employed, without distinction, in the three-instrument activities directed toward attaining the Lord and expressed in:
+
+> “Fix your mind on Me; become My devotee; worship Me; bow to Me.”
+
+Those who, wandering in other forms of ignorance and taking trivial heavenly pleasures and the like as the supreme enjoyment, choose to employ themselves in networks of karma that end in falling again may do so, like blind men led by the blind. What is that to us?
+
+**Arcana as a Means**
+
+Some also explain the statement:
+
+> “One should worship Bhagavān Nārāyaṇa with bhakti; he goes to that supreme abode of Viṣṇu,”
+
+as teaching bhakti as an auxiliary and arcana as the principal practice. They add that because worship, like Karma-yoga, is permeated by knowledge, the statement “mokṣa comes through knowledge” remains entirely consistent.
+
+The discussion in the *Nikṣepa-rakṣā* on the phrase “there is no other path” is relevant here.
+
+Thus, like upāsanā of the Lord, arcana is established as superior to ordinary varṇa- and āśrama-duties and as comparable with upāsanā itself.
+
+**Arcana as the Goal-Like Expression of Liberation**
+
+As explained earlier, in the Supreme Abode the liberated directly behold the divine and auspicious form of the Supreme Person and render Him manifold services. When one considers the similarity between those services and the worship performed here with supreme enthusiasm by bound souls, arcana here too acquires the same kind of primacy by being placed on the side of the very fruit itself.
+
+**Primacy of Arcana within Karma-yoga**
+
+Because worship is thus principal, because it is united with bhakti and can itself be a form of bhakti, and because it is also to be practiced in an earlier stage, the Lord, when enumerating the varieties of Karma-yoga worthy of adoption, placed worship of the deity first among them:
+
+> “Some yogins worship the divine sacrifice alone.”
+
+**Arcana in Dharmaśāstra**
+
+**Why Dharmaśāstras Do Not Expound It Fully**
+
+One may ask: why, then, did the authors of Dharmaśāstra not set forth the worship of Śrīmān Nārāyaṇa in complete detail?
+
+The answer is that among the four divisions—conduct, ritual action, knowledge, and yoga—their primary purpose was the exposition of conduct.
+
+They were expert in presenting the meaning of the Karma-kāṇḍa for the general public, who are occupied with many worldly and heavenly fruits. They did not regard it as their own task to make fully explicit the highest teachings and practices hidden in the caverns of the summit of the Veda.
+
+**What They Do Teach**
+
+Even so, fearing that their teaching might be assimilated to godless Mīmāṃsā or similar systems, they explicitly indicate the Lord’s causality of the universe and related doctrines, in order to teach that all the dharma they prescribe is in truth worship of the Lord of all.
+
+Thus Manu, not resting with a mere mention of the Lord at the beginning, prominently teaches yoga at the end of his Śāstra.
+
+Yājñavalkya says at the outset:
+
+> “This is the highest dharma: seeing the Self through yoga.”
+
+In the middle he says generally:
+
+> “Having bathed, one should satisfy the gods and ancestors and should also worship.”
+
+In the chapter on expiation, while enumerating causes of purification, he says:
+
+> “The highest purification is through knowledge of the Lord of the knower of the field.”
+
+That is, one who knows the Lord taught by his Śāstra receives, through His grace, the great purification consisting in release from all karma.
+
+Similar examples occur elsewhere.
+
+**Why Other Kalpasūtra Authors Did Not Elaborate Arcana**
+
+The authors of Kalpasūtras who teach Śrauta, Smārta, Gṛhya, and Dharma practice were themselves correct in their understanding of divine worship. Yet, being intent on explaining the ritual portion alone, they did not take up its full exposition.
+
+Bhagavān Vikhanas, by contrast, firmly believed that Vedic divine worship itself must be taught fully and properly. Therefore he set forth the whole matter in his Sūtra.
+
+Just as the White Yajurveda Saṃhitā is distinguished from other Saṃhitās that are almost entirely Karma-kāṇḍa by containing the Īśopaniṣad and therefore the meaning of the Upaniṣads, so among Sūtras the Vaikhānasa stands supreme.
+
+Otherwise many speculative explanations would have to be invented about the authors of other Sūtras. One might say:
+
+* that because modes of divine worship differ according to Saurya, Śaiva, Vaiṣṇava, and other schools, those Sūtra authors remained silent rather than elaborating one;
+* or, to avoid the charge that they lacked a definite conclusion, that they really ought to have shown which system they accepted but unfortunately left it unstated;
+* or that they deliberately omitted their own preference from fear that their works would cease to be accepted by devotees of different deities and thereby lose universal acceptance;
+* or that because divine worship can rightly be abridged or expanded according to place, time, and circumstance, they thought it inappropriate to teach an exact practical measure in a general Sūtra;
+* or that they expected one common author to compose a separate work applicable to all Sūtra traditions;
+* or that because Tantric Pāñcarātra too is worthy of honor, it was improper to bind it into a Sūtra devoted solely to Vedic procedure, while to teach only Vedic Vaikhānasa would have displayed partiality.
+
+Thus many explanations can be proposed. All āstikas may swim in this ocean of speculation concerning what those authors might have thought.
+
+**The Distinctive Greatness of Vikhanas**
+
+Vikhanas is different.
+
+His firm intention was: **only what is Vedic is universally to be honored.**
+
+Fearing that people might fall away from the principal matter if divine worship were left untaught, and moved by supreme compassion, he intended:
+
+> “Let those who follow my Sūtra not remain uncertain about the supreme deity or unsettled in doctrine. Let them determine the supremacy of Viṣṇu and become established in practices leading to the highest good.”
+
+Therefore he incorporated the installation and worship of Viṣṇu into his own treatise, which otherwise consists of Gṛhya, Smārta, and Śrauta Sūtras designed to expound the forty saṃskāras. For this reason all Vaikhānasas shine as Vaiṣṇavas alone.
+
+Beginning from such Śruti statements as:
+
+> “Agni is the lowest of the gods; Viṣṇu is the highest,”
+
+he everywhere, as appropriate, teaches devotion to Nārāyaṇa.
+
+It appears that his intention was that students should learn everything they need from his own Sūtra without dependence upon another. Thus he explains Gṛhya-dharmas in detail, then presents many subdivisions among the stages of brahmacārin, householder, forest-dweller, and renunciant, sets forth varieties of mixed castes and their livelihoods, and personally teaches the Śramaṇaka fire for forest-dwellers.
+
+In the Śrauta section too the arrangement of the Pauṇḍarīka fire-pit is everywhere recognized as originating with him.
+
+At the end of the daily homa he teaches:
+
+> “Viṣṇu must be worshipped every day.”
+
+He further states:
+
+> “Worship of Viṣṇu becomes worship of all the gods. Thus whatever may have been deficient in sacrifices becomes complete.”
+
+And:
+
+> “A twice-born person, free from negligence, should daily worship Bhagavān Nārāyaṇa with bhakti, either in his home or in a temple.”
+
+By extending this supreme teaching together with the full procedure of installation, he shines as worthy of praise in every way.
+
+**Acceptance of a Vaikhānasa Branch**
+
+One may object that in Atri’s *Samūrtārcana-kalpa* it is said:
+
+> “He who at the beginning taught the Vaikhānasa branch to the sages was called Vikhanas by name, and from him came the Vaikhānasa tradition. The doctrine taught by that ṛṣi in the Vaikhānasa Sūtra is called Vaikhānasa.”
+
+Yet, one might say, we do not hear elsewhere of any Vedic branch called “Vaikhānasa.” Who then is Vikhanas, and how is this tradition Vaikhānasa?
+
+Is this a question motivated by genuine inquiry, or by a desire to fabricate the non-authority of the system?
+
+**Accepted by Bodhāyana and Others**
+
+Those who doubted its authority were already refuted by the ancients. In the second section of the Bodhāyana Dharma text it is said:
+
+> “The forest-dweller follows the customary discipline of the Vaikhānasa Śāstra,”
+
+and the fire called Śramaṇaka, prescribed in the Vaikhānasa Sūtra, is assigned to the forest-dweller.
+
+Āpastamba and others likewise accept the Vikhanas Sūtra as authoritative not only with regard to the forest-dweller’s fire but also in matters such as the Pauṇḍarīka fire-pit.
+
+Manu himself, authority for all and foremost everywhere, both oldest and most excellent, uses the word *Vaikhānasa* in his exposition of forest-dweller dharma:
+
+> “Living according to the Vaikhānasa doctrine, on things ripened by time and fallen of themselves...” (6.21)
+
+In the Dharma section composed by Vyāsa, the following is also cited:
+
+> “How are You to be worshipped? What are Your forms? What do the Vaikhānasas say, and what do the Pāñcarātrikas say?”
+
+**The Term *Bhāgavata***
+
+The term *Bhāgavata* is understood to apply to both Vaikhānasa and Pāñcarātra.
+
+Just as the Pāñcarātra system is called Bhāgavata because its root texts issued from the mouth of Bhagavān, so the doctrine of Vikhanas is Bhāgavata because it is rooted in the instruction of Bhagavān. Or both are Bhāgavata because both are doctrines of great people exclusively devoted to Bhagavān.
+
+**Veṅkaṭanātha [Vedānta Deśika]**
+
+Śrīmān Nigamānta Mahādeśika, in the *Nyāya-pariśuddhi*, while distinguishing authoritative and unauthoritative human compositions, established the authority of Vaikhānasa at length.
+
+In the *Saccaritra-rakṣā*, in the procedure for wearing the *ūrdhva-puṇḍra*, while discussing sacred ash he says:
+
+> “By this, what is prescribed in the Vikhanas Sūtra and similar works is also understood as belonging only to the particular rite in question.”
+
+The reference is to the statement at the end of the first praśna of that Sūtra, after the homa:
+
+> “Taking ash, one should apply it upward upon the forehead, heart, arms, throat, and other places.”
+
+This application of ash after homa does not cancel the clay *ūrdhva-puṇḍra* already worn earlier. Moreover, because the ash itself is said to be applied with the upper end pointing upward, there is no possibility of interpreting it as a horizontal mark.
+
+In the same work, in the section on the use of what has been offered to the Lord, a passage from the Atri Saṃhitā of the Śrī Vaikhānasa tradition (chapter 43) is cited as authoritative:
+
+> “What is given at the feet with mantra and used for washing is called *pādya*. Taking that sacred water from the pādya, remembering the Lord with bhakti, one who sprinkles himself with it is freed from all sins.”
+
+In the *Saccaritra-rakṣā* a scribal mistake gives *mādhave* in place of *ādhāvam*. Any commentary based upon that erroneous reading must therefore be rejected. The original has the word *ādhāva*, from the root *dhāv*, “to wash.” Manu likewise says, “One should not wash the feet in bronze.” The word *ādhāva* in the sense of water is common in many Vaikhānasa works.
+
+Because the Vaikhānasa is thus accepted by all Ācāryas, it is improper to honor Pāñcarātra while showing disregard toward Vaikhānasa.
+
+The same Deśika says in the *Śaraṇāgati-dīpikā*:
+
+> “Those whose eligibility is fixed worship You by the distinct Pāñcarātrika method and by the Vaikhānasa path.”
+
+**Divisions of Pāñcarātra**
+
+Pāñcarātra is divided into four, according to the doctrinal divisions called Āgama, Mantra, Tantra, and Tantrāntara.
+
+From the *Kālottara*, as reported in the *Śrī Pāñcarātra-rakṣā*, it is also understood that the names *svayaṃ-vyakta*, *divya*, and *saiddha-ārṣa* are read as alternate designations related to these divisions.
+
+Another statement says:
+
+> “Vedic, Tantric, Śrauta, and mixed—thus it is of four kinds.”
+
+Again, Pāñcarātra works are divided into four as *divya*, *sāttvika*, *rājasa*, and *tāmasa*. The three jewels *Sāttvata*, *Pauṣkara*, and *Jayākhya*, which issued directly from the mouth of Bhagavān, are described as *divya*. Thus yet another form of classification is found.
+
+All of these are to be preserved without mutual admixture. Mixing distinct procedures of worship is improper.
+
+**Divisions within Vaikhānasa**
+
+Although Pāñcarātrika procedures are thus distinct from one another, such separation does not apply within the Vaikhānasa system.
+
+Atri, describing the two Vaiṣṇava methods—Vaikhānasa and Pāñcarātra—and the impropriety of mixing them, says:
+
+> “The Vaikhānasa procedure itself is fourfold, O twice-born: Ātreya, Kāśyapīya, Mārīca, and Bhārgava.
+>
+> “By these the Vaikhānasa doctrine is taught; the Vaikhānasa Sūtra is remembered as their basis. The single root of all these four forms is that very Sūtra.
+>
+> “Ātreya and all the others are therefore remembered as Vaikhānasa. Hence there is no fault in their mutual combination, for the source is one alone.”
+
+Thus, even though differences are seen in the respective manuals of worship, Atri explicitly declares that mutual combination within these Vaikhānasa streams is not faulty. The word “and” in “the Vaikhānasa procedure also” indicates that the similarity to Pāñcarātra lies only in the fact of having subdivisions.
+
+The summary is as follows:
+
+> “There are four works of Atri, known by names ending in *Tantra*. Thirteen works of Bhṛgu bear names ending in *Adhikāra*. **(3)**
+>
+> “Three works composed by Kāśyapa have names ending in *Kāṇḍa*. Eight works of Marīci bear names ending in *Saṃhitā*. Such is the established arrangement. **(4)**
+>
+> “The primordial Vikhanas Sūtra is the root of all of them. Other works not composed by these ṛṣis are followers of all of these. **(5)**”
+
+**Similarity with the Followers of the Ekāyana Branch**
+
+Śrī Bhagavad Yāmunamuni explains in the *Āgama-prāmāṇya* that those firmly established in the Pāñcarātra Siddhānta, abandoning the rites of the three Vedas and instead performing the forty saṃskāras enjoined in the Ekāyana Śruti, remain separately established in their hereditary dharma. They are distinct both from Vaikhānasas, who are spread in various places, and from other contemporary Śrī Vaiṣṇavas.
+
+In the same way, like followers of Āpastamba and other Sūtras, the Vaikhānasas perform all saṃskāras beginning with conception according to the procedure of their own Sūtra and are therefore Vedic. Because they are devoted to the worship of Viṣṇu approved by Vasiṣṭha Smṛti and other sources, they are even more thoroughly Vedic; and because they perform that worship exclusively with Vedic mantras, they may be called Vedic in the highest degree.
+
+**Vikhanas**
+
+Vikhanas himself is an authoritative figure.
+
+**Mention in the Veda**
+
+The word *Vaikhānasa* itself is found in the Veda. It is heard:
+
+> “The Vaikhānasa Sāman is sung on the preceding day.”
+
+This indicates a particular Sāman seen by that ṛṣi.
+
+Sāyaṇa’s commentary on the Ṛgveda also says that several ṛks were seen by him.
+
+The term *Vaikhānasa* is also applied to forest-dwellers. This is evidently because of their possession of the Śramaṇaka fire established according to the Vikhanas Sūtra.
+
+It follows that these usages arise from connection with a single ṛṣi called Vaikhānasa.
+
+**Vikhanas as Brahmā**
+
+In the Gopikā-gīta of the *Śrī Bhāgavata*, the word *Vikhanas* is used of Brahmā:
+
+> “Requested by Vikhanas for the protection of the universe, O Friend, You arose in the clan of the Sāttvatas.”
+
+A passage in Vyāsa’s Dharma section similarly says:
+
+> “Having dug out the Self by the Self, endowed with the qualities beginning with dharma, and entering meditation through yoga, the mighty one became Vikhanas.”
+
+Following this, he is called *Vikhanas* or *Vikhanasa* because of “special digging”—that is, the extraction of profound meanings, a special investigation suitable for determining distinctive Vaiṣṇava dharma.
+
+Accordingly another passage says:
+
+> “Thereafter the four-faced Creator, bearing matted locks, ochre garment, and staff, taking up residence in Naimiṣāraṇya and attended by hosts of sages, became known by the name Vikhanas and instructed his sons, the sages headed by Marīci...”
+
+Vikhanas himself is Vaikhānasa. Some, because Brahmā assumed another form appropriate for austerity, also describe a father-son relation between Brahmā and Vikhanas according to the difference of forms.
+
+**Grounds for Reverence**
+
+Because he is honored by the authors of all Sūtras, placed in the forefront by Manu, Marīci, and others, because he is the four-faced Creator who initiates all things, and because he performed a distinctive austerity to establish the Vaiṣṇava teaching instructed by Viṣṇu, Vikhanas is an authoritative source.
+
+His Sūtra too possesses extraordinary authority because it is entirely composed around Vedic mantras; because it has the excellence praised in the statement:
+
+> “That Sūtra, in whose beginning, middle, and end the imperishable Bhagavān Viṣṇu is sung as the One to be worshipped, is therefore the best of all Sūtras”; 
+
+because it sets forth every relevant matter without dependence upon another Sūtra; and because it is in large measure rooted in an extant Vedic branch.
+
+**Availability of the Vaikhānasa Branch**
+
+If one says, “The Vaikhānasa branch is not available,” the answer is: it is indeed available. It is the Taittirīya branch itself, existing either exactly in this form or with slight internal variation, and is designated accordingly.
+
+Thus it is said:
+
+> “In the beginning Bhagavān Brahmā, the sage Vikhanas, composed the great Sūtra in accordance with the Yajurvedic branch.”
+
+Among the Taittirīyas there was an internal division called the Aukheya. Because Vikhanas had studied that form, the designation “Aukheya branch” was formerly used. Later, out of reverence for Vikhanas, that same branch came to be referred to as the Vaikhānasa branch.
+
+Its complete conformity with the Taittirīya tradition is obvious even in its Śrauta material.
+
+Just as branch names such as Kāṭhaka and Kālāpaka arise because a particular great ṛṣi, with Vyāsa’s authorization, was the principal promulgator of that branch, so too, because the Kalpasūtra of the sage Vikhanas became the principal foundational text adopted within this branch, the branch came to bear his name out of reverence for that ṛṣi.
+
+Alternatively, one may accept that Vikhanas promulgated a particular branch just as Yājñavalkya promulgated the White Yajurveda branch. Those who understand the special divine favor bestowed upon him should not regard that possibility as unreasonable.
+
+**Followers**
+
+From the Sūtra itself it appears that many Kṣatriyas and Vaiśyas too once followed it. The Sūtra says that worship of Viṣṇu according to its procedure is to be performed by Kṣatriyas and Vaiśyas as well.
+
+Although today only a small number are seen as temple priests, it is clear that in earlier times there were learned and disciplined followers among all three twice-born varṇas who possessed the forty saṃskāras according to this Sūtra and were devoted to domestic worship.
+
+**Why Is It Not Followed by Others?**
+
+**The Rarity of Vaikhānasas**
+
+If this system is authoritative, why do all followers of other Sūtras who desire to know the method of Viṣṇu worship not adopt this one alone? Let followers of other Vedic branches be set aside; why do Taittirīyas themselves not follow the Vaikhānasa path for worship of Viṣṇu? Why do Vaiṣṇavas belonging to Āpastamba and other Sūtras, instead of embracing this pure Vedic Vaikhānasa method, practice the Lord’s worship through the Pāñcarātrika path?
+
+What loss does any of this bring upon the Vaikhānasas?
+
+Most likely, those who honored Vaikhānasa as the highest Vedic procedure had already, because of the rarity of teachers or some other cause, adopted a Tantric path in that particular area. Once a Pāñcarātrika lineage began flowing through succession, it naturally left no opening for a later transfer to Vaikhānasa.
+
+More fundamentally, Marīci and others explicitly restrict the rights of temple installation and worship to Brāhmaṇas who have undergone the conception and other saṃskāras according to the Vaikhānasa Sūtra, calling them “know­ers of the Veda who are endowed with the saṃskāras beginning with conception according to the Vaikhānasa Sūtra.” Followers of other Sūtras, recognizing that they lacked eligibility for those functions, therefore withdrew.
+
+**The Opening Available in Pāñcarātra**
+
+One might similarly object that Pāñcarātra has four fixed and famous Siddhāntas whose adherents perform the saṃskāras from garbhādhāna to cremation according to the Ekāyana Śruti. How then could followers of Ṛg, Yajus, Sāman, and other branches and Sūtras have any occasion to adopt Pāñcarātrika worship?
+
+The answer is that statements distinguishing “Vedic, Tantric, and mixed” procedures indicate the existence of Pāñcarātrika forms open to those who do not belong exclusively to the Tantric succession. Hence the broader adoption of that tradition.
+
+Thus it is said:
+
+> “By Brāhmaṇas, Kṣatriyas, Vaiśyas, and Śūdras who possess the prescribed marks, He is to be worshipped and served by those constantly established in their own duties, following the Sāttvata procedure sung by Saṅkarṣaṇa at the end of the Dvāpara age and the beginning of the Kali age.”
+
+From this it is understood that at the beginning of Kali-yuga the Sāttvata procedure obtained wider circulation for Brāhmaṇas and others belonging to different Vedic branches and Sūtras.
+
+**Bādarāyaṇa’s Attention to the Matter**
+
+For this very reason, when Pāñcarātra was being propagated and taught, certain faults were alleged against it by those who suspected it of lacking authority. Bhagavān Bādarāyaṇa, living in that period, therefore had to establish its authority in the *Śārīraka* [Brahmasūtras].
+
+Vaikhānasa, by contrast, was followed only by those belonging to its own Sūtra. Since no one had occasion to deny the authority of one Vedic Sūtra while accepting other Vedic Sūtras, and since the Vaikhānasa Sūtra was not being newly propagated among followers of other Sūtras, its authority was never seriously doubted. It stood entirely free from even a fragment of wording capable of provoking suspicion of non-authority, and its authority was accepted by all discriminating people.
+
+For this reason even Śaṅkara’s Bhāṣya, though taking a limited objection to an aspect of Pāñcarātra, does so in the form of asking how a system teaching the worship of Bhagavān could be unauthoritative. That very formulation indirectly indicates the unshakable authority of Vaikhānasa. Thus the status of Vaikhānasa as supremely Vedic is accepted by all.
+
+**Envy**
+
+A discriminating person does not deny the excellence of something merely because it is not personally applicable to him.
+
+In the *Nyāya-pariśuddhi*, one who declares Vaikhānasa unauthoritative is mocked as a “Brāhmaṇa-donkey.” A donkey merely carries a load.
+
+It is remembered:
+
+> “He who is crushed beneath the burden of the Vedas is indeed a Brāhmaṇa-donkey.”
+
+The intention is this. The Vedas proclaim:
+
+> “That goal which all the Vedas declare,”
+
+and:
+
+> “He is sung in the Vedas and Vedāntas by the name Viṣṇu.”
+
+If someone envies a foremost Bhāgavata Vaikhānasa who proclaims the supreme purpose—the worship of Viṣṇu after establishing His supremacy—then even though that person may have studied the Veda, he lacks knowledge of its supreme meaning. Like a donkey carrying a burden but obtaining none of the fruit, he is truly a donkey.
+
+Why, one may ask, did the excellent Śrī Deśika take so much trouble over this subject?
+
+One might equally ask: why did certain others lack confidence in the Vaikhānasas? If that lack of confidence has no cause, why did it arise?
+
+Why are gods and ascetics themselves sometimes reviled?
+
+Most likely, because the Vaikhānasas—eminent knowers of Brahman—follow passages such as:
+
+> “One who knows this should not dwell with one who does not know it, nor eat together with him,”
+
+and:
+
+> “From this day, O people, you are you and we are we ... we are servants of Viṣṇu; you are servants of the senses,”
+
+and therefore entirely exclude non-Śrī Vaiṣṇavas, and even restrict other Śrī Vaiṣṇavas from their own temple worship, some critics became overpowered by envy and eagerly formulated accusations against them.
+
+**They Are Not *Devalakas***
+
+Nor are Vaikhānasas to be disregarded as *devalakas*—mercenary temple priests.
+
+They perform worship with the resolve “May Acyuta be pleased,” while acting primarily for the welfare and security of village and city communities, satisfied with whatever livelihood comes of itself. Such a mode of life is not inferior to service of others and other occupations condemned as “dog-like livelihood.”
+
+Uddhava prays:
+
+> “Adorned with garlands, fragrances, garments, and ornaments that You have used, eating Your remnants, we, Your servants, shall conquer Your Māyā.”
+
+Those who see such statements cannot suspect impurity in objects that have been used for the Lord. On the contrary, hundreds of clear scriptural statements establish that things not offered to Him may become causes of sin, while things used for Him destroy floods of sin.
+
+Therefore the defect called *nirmālya* belongs properly to those who, contrary to Śāstra and merely for livelihood, perform mixed worship causing ritual confusion, and to worshippers of other deities. Both reasoning and scripture establish this. Those ignorant of Śāstra simply transfer the inferiority associated with worshippers of other deities onto Vaikhānasas merely because both are “priests.” What is surprising in such people?
+
+**The Honorific *Bhāgavata***
+
+Some allegedly learned people even use the word *Bhāgavata* with contempt, though in expressions such as “the foremost of Bhāgavatas began to speak” the term is used with high honor for Śuka, Brahmā, and others. They treat it as undiscriminating people treat words such as “Chāndasa” or “Rāmāyaṇa.” This is surely the extreme limit of irreligiosity.
+
+The real offense, then, is precisely that Vaikhānasa is supremely Vedic and supremely Vaiṣṇava. Envy produced by this very excellence lies behind whatever accusations are imagined.
+
+Kāśyapa and the other Vaikhānasa sages teach worship of Viṣṇu alone, with abandonment of other deities.
+
+When such exclusive, unconditional devotion to the One becomes complete, that itself is the perfection of Brāhmaṇahood. It is with this intention that the Bṛhadāraṇyaka, immediately after the state of the sage, speaks of full Brāhmaṇahood:
+
+> “Having become disillusioned with childhood and scholarship, then one becomes a sage. Having become disillusioned with silence and non-silence, then one becomes a Brāhmaṇa.”
+
+The Vaikhānasa Sūtra too, from its very beginning, recognizes as a sage only one devoted to Nārāyaṇa.
+
+Some Advaitins also maintained that all Brāhmaṇas ought in truth to be Vaiṣṇavas.
+
+**Praise of Pāñcarātra**
+
+The Vaikhānasa sage, who speaks so plainly, is therefore a speaker of the highest truth and supremely trustworthy. The fact that others do not follow even such an excellent tradition is explained by the reasoning already given.
+
+Just as in the *Śārīraka*, so in the *Mahābhārata* the surpassing excellence of Pāñcarātra and of its followers is elaborated at length.
+
+All this is intended to teach that even those who are not exclusively bound to a Pāñcarātra lineage can attain the highest good through worship of the Lord according to the Pāñcarātra procedure.
+
+The *Mahābhārata* even says of Manu Smṛti:
+
+> “From this Svāyambhuva Manu himself will proclaim the dharmas,”
+
+thus presenting Pāñcarātra as a root-source for Manu Smṛti as well.
+
+Hence Pāñcarātra, being accepted by Manu and all Smṛti authors who follow him, is authoritatively adopted by Vaidikas who follow Smṛti. For this reason later teachers embraced Pāñcarātra.
+
+**Why Was Vaikhānasa Not Similarly Enjoined for Everyone?**
+
+One may ask: if people consecrated by conception and other saṃskāras according to other Sūtras adopted Pāñcarātra because it gives a detailed method of Viṣṇu worship, why should they not similarly adopt Vaikhānasa?
+
+How else could Uddhava, when asking Śrī Kṛṣṇa about the Sāttvata Kriyā-yoga, also refer to what the unborn Bhagavān [Brahmā in the form of Vikhanas] taught to his sons headed by Bhṛgu:
+
+> “As the unborn Lord taught it to his sons headed by Bhṛgu...”?
+
+And why would Śrī Kṛṣṇa, if He approved only the Pāñcarātra procedure, have said:
+
+> “My worship is threefold: Vedic, Tantric, and mixed. One should worship Me by whichever of these three procedures one desires.”
+
+There may indeed be a natural opening into Pāñcarātra for followers of other branches. For all Taittirīyas, however, one might suppose eligibility for Vaikhānasa worship, which is especially rich in Taittirīya mantras.
+
+This can certainly be imagined. Nevertheless, the answer has already been given: Vaikhānasa texts themselves exclude from temple service those who have not undergone the saṃskāras taught in the Vaikhānasa Sūtra.
+
+Out of fear that outsiders would enter that domain, Vaikhānasas did not teach their path to others. Therefore followers of other Sūtras did not obtain teachers who were *paramaikāntins* and authorized to transmit Vaikhānasa temple worship.
+
+By contrast, great *paramaikāntins* following the Pāñcarātra procedure—sovereigns among exclusive devotees, bearers of the burden of Śrī Vaiṣṇava Siddhānta, and competent to bring disciples to the supreme accomplishment through instruction in the path of prapatti—were readily available as true Ācāryas.
+
+**Vaikhānasa Statements of Self-Praise**
+
+**Is Pāñcarātra Merely “Tantric”?**
+
+Another point must be mentioned. In the *Śrī Pāñcarātra-rakṣā*, in the very midst of the discussion of fourfold worship according to Pāñcarātra, the division is stated:
+
+> “Vedic, Tantric, Śrauta, and mixed—thus it is fourfold.”
+
+Therefore the contrast found in certain Vaikhānasa texts—“Vaikhānasa is Vedic whereas Pāñcarātra is Tantric”—is merely a statement praising one’s own system.
+
+**Vaikhānasa as Useful for Every Human Goal**
+
+Some Vaikhānasa texts say:
+
+> “Pāñcarātra is fiery; Vaikhānasa is gentle.”
+
+When asked why Pāñcarātra is called “fiery,” those texts explain:
+
+> “Vāsudeva Himself called it fiery because it bestows only mokṣa.”
+
+The meaning is that Pāñcarātra gives liberation alone, whereas Vaikhānasa, because it grants both worldly and otherworldly aims, is suitable for all. But this actually amounts to praise of Pāñcarātra.
+
+In fact Pāñcarātra itself says that one particular Āgama Siddhānta gives liberation alone, while Mantra, Tantra, and Tantrāntara grant both accomplishments and liberation. Thus this is not a unique distinction of Vaikhānasa.
+
+Pāñcarātra also teaches that even at a site installed according to the Āgama Siddhānta, later intrusion of another procedure is improper.
+
+Nor is Pāñcarātra called “fiery” merely because it is practiced by those initiated through the heated branding rite. In the Vaikhānasa polemical usage the expression is clearly intended as a term of censure.
+
+**The Desire to Prevent Mixture**
+
+Pāñcarātrikas who likewise seek to prevent mixing reverse the statement and say:
+
+> “Vaikhānasa is fiery; Pāñcarātra is gentle.”
+
+The *Tantra-sāra-samuccaya*, for example, says:
+
+> “Vaikhānasa is without Śrī, not gentle, and not sāttvika.”
+
+Thus even a “gentle” Pāñcarātra procedure becomes “fiery,” that is destructive, if introduced into a place already worshipped according to Vaikhānasa; likewise the gentle Vaikhānasa becomes “fiery” in a Pāñcarātra domain. The real intention of these statements is the necessity of avoiding mutual ritual admixture.
+
+For this reason even classifications as Vedic and non-Vedic are sometimes made merely because a system contains Tantric elements, with that one feature generalized to the whole.
+
+**The Mixed Character and Universal Accessibility of Pāñcarātra**
+
+The Atri work itself, while speaking from a Vaikhānasa standpoint, says:
+
+> “What is mixed with mantras belonging to the Ekāyana is remembered as Tantric.”
+
+Thus even there the presence of Vedic mantras in Pāñcarātra is admitted.
+
+The preceding half-verse says:
+
+> “In a time of necessity it was successively received by Yājñavalkya and others.”
+
+This means that Yājñavalkya and others, promulgators of branches such as the White Yajurveda and seekers of a method of arcana, accepted this path. From this too the universal accessibility of Pāñcarātra is established.
+
+Therefore Pāñcarātra is Vedic as well. Let this much suffice.
+
+**Vedic Character: Roots of the Vedic Tree**
+
+One may ask: in the previously quoted statement, how can there be a distinction between “Vedic” and “Śrauta”?
+
+The answer is as follows.
+
+It is universally accepted that Pāñcarātra is rooted in the Ekāyana Śruti. Ekāyana itself is a root-portion of the Veda, as stated:
+
+> “This great [Ekāyana] is the root-foundation of the great tree of the Veda.”
+
+There is one great Vedic tree that later divides in many ways. The Praṇava is its ultimate root. Above that, but before the division into branches, the trunk nearest the root—concerned specifically with the supremacy of Bhagavān and His worship and meditation—is called Ekāyana.
+
+Above this comes the portion in which the Creator established the four main branches known as Ṛg, Yajus, Sāman, and Atharvan, which include rites involving worship of various gods and other activities.
+
+Each of those branches in turn has sub-branches, taught separately by Vedavyāsa, and these remain alive in the world today.
+
+These branches, being occupied with many forms of worship, sacrifice, and ritual, are said to be incapable—except for supreme ṛṣis—of teaching with full clarity the ultimate truth, the means, and the supremacy of the Lord.
+
+To preserve unity between beginning and conclusion, the meaning found in the trunk is shown in a limited way at the end of each branch in its Upaniṣad.
+
+Those Upaniṣads are like descending roots of a banyan tree; by becoming roots again they nourish this Vedic tree. Pāñcarātra follows that root-level portion called Ekāyana.
+
+
+**Rooted in the Root-Veda**
+
+This is not all. Something must also be said concerning Vaikhānasa.
+
+There too the following statement is recited:
+
+> “That unified, original form which existed before the division of the Vedas—
+> that is the Vaikhānasa branch.”
+
+For *arvāk* (“before/this side of”), there is also the variant reading *pūrvam* (“formerly/before”). In any case, Vaikhānasa too is understood to be founded upon the total root-material that existed apart from the subsequently divided portions of the Veda. That portion concerns precisely the worship of Bhagavān. Since it was elaborated there, Vikhanas incorporated it into his own Sūtra.
+
+In the same way Pāñcarātra too is Vedic, because it is rooted in the root-Veda.
+
+**The Division into Śrauta and Vedic**
+
+Among the four Siddhāntas, the distinction between two as “Śrauta” and “Vedic” is to be understood in this way:
+
+> “One is founded on the Veda studied through an unbroken hereditary succession by those established in it; another is founded on the Veda heard, at the time of instruction, directly from the mouth of Bhagavān and others, and has as its root the supplementary Śruti.”
+
+**[Reconstructed reading: the transcript at this point is corrupt.]** The Tantric and mixed forms are distinguished in that their instruction is given without the explicit presentation of the Vedic or Śruti sentences that form their root.
+
+Although all of them are Śrauta in the broader sense, one may also understand “Vedic” to mean that only mantras connected with the Praṇava occur, and “Tantric” to mean that only mantras not so connected occur, and so forth.
+
+There is also a distinction between what was spoken directly by Bhagavān, what was spoken by sages such as Brahmā, and what was spoken by one not connected with such a Vedic lineage.
+
+Accordingly, the statement addressed to Uddhava may itself be intended to include both Vedic and Pāñcarātra practice. Precisely for this reason the *Bhāgavata* (Book 11) can say:
+
+> “Vedic initiation and Tantric initiation—
+> the undertaking of My vow.”
+
+Thus it is quite appropriate that initiation itself is also called Vedic. Otherwise even the Vaikhānasas could not accept initiation.
+
+Moreover, because the *Bhāgavata* itself states that Brahmā taught Bhṛgu and the other sages, there is no difference in Vedic status. Or, if Pāñcarātra is called “mixed” because of its performance of mixed modes of sacrifice, Vaikhānasa too must nevertheless be accepted as authoritative.
+
+**Ekāyana as the Root of All**
+
+The *Padma Purāṇa* also says:
+
+> “The primordial Veda is Ekāyana,
+> which teaches the true Brahman.
+> Brāhmaṇas sanctified by that alone
+> are qualified for the principal Kalpa.
+> Those of the other classes, beginning with Brāhmaṇas,
+> become qualified in due order through initiation.”
+
+Thus a connection with Pāñcarātra is taught for everyone.
+
+The meaning is this. Those who stand within the four Pāñcarātra Siddhāntas founded on the root-Veda called Ekāyana, and who receive the saṃskāras beginning with niṣeka according to that very system, are qualified to worship Bhagavān in temples.
+
+But there are also those who study the later, upper portion of the Vedic tree called *anuśrava*, distinct from the *pūrva-śrava* or primordial revelation described by King Bhoja and others as forming a division of the Veda, and thus distinct from Ekāyana. These later portions were taught by Vyāsa in their respective subsidiary branches. Their students, having received the saṃskāras beginning with niṣeka according to the many Sūtras based upon those branches, are spread throughout the earth. They too, upon receiving the initiation taught in Pāñcarātra, become qualified for its mode of worship.
+
+In this way Pāñcarātra is universally accessible.
+
+**Vaikhānasa’s Dependence upon Pāñcarātra**
+
+It is also said that even the Vaikhānasas make use of Pāñcarātra as a source. This too is a reason why others have such reverence for it.
+
+There is, however, a difference of opinion regarding precisely which elements are to be borrowed.
+
+A text says:
+
+> “By Brāhmaṇas, Kṣatriyas, Vaiśyas,
+> and Śūdras who have received the prescribed marks.”
+
+Some interpret “those who have received the marks” as meaning that all are to be marked with the discus and other emblems, and they therefore say that Vaikhānasas too must receive such marking.
+
+According to another position, however, the Vaikhānasa Sūtra itself teaches a saṃskāra called *Viṣṇu-bali*, not taught in the other Sūtras. It is performed after the *puṃsavana* and consists in giving the wife the remainder of an oblation made with Vaiṣṇava mantras such as the Twelve Names. By this, and by statements to the effect, “May one who is not a Vaiṣṇava not be born in our lineage,” it is established that the very birth of a non-Vaiṣṇava in that lineage is regarded as unacceptable. The child therefore acquires Vaiṣṇava status already in the womb. What need, then, is there for this separate initiation?
+
+Nor did the Sūtrakāra, who gives his instructions clearly and without dependence upon others, indicate heated branding even indirectly. On the contrary, in the section on worship Atri shows that, once a person has been brought to the teacher through *upanayana*, he can learn all the mantras through the study for which he becomes qualified after *upākarma*. He therefore states:
+
+> “Just as, after upanayana, one becomes qualified to place fuel in the fire,
+> so, after upanayana, one becomes qualified to worship Viṣṇu.”
+
+Thus eligibility for worship is shown to begin with upanayana itself. What purpose, then, would a separate initiation serve?
+
+The saṃskāra of wearing the *puṇḍra* is explicitly taught in the works of Marīci and others. The Aṣṭākṣara and other mantras are readily obtained either through ordinary Vedic study or directly from the mouth of the teacher; nothing therefore remains that must necessarily be accomplished by a separate initiation. On these grounds some reject heated branding.
+
+Even if absence of heated branding in Vaikhānasa does not create any defect in Viṣṇu worship, however, it is not proper for devotees of Viṣṇu simply to neglect a sign of Viṣṇu. Hence the command attributed to Śrī Kṛṣṇa:
+
+> “Those marked with the discus are to enter, until My coming.”
+
+Nor is this practice non-Śrauta such that it could simply be dismissed. Ṛgvedic and other Vedic mantras themselves are cited as authority for it, and therefore it cannot be restricted to Pāñcarātrikas alone. Many Purāṇas too declare such marking to be necessary.
+
+One passage says:
+
+> “The implements of sacrifice, and likewise those for arghya, pādya, and the rest,
+> as well as the bodily marks, should, as appropriate, bear the signs of the conch, discus, and so forth.
+> Every implement belonging to oneself, except the seat and the like,
+> down even to the finger-ring, beginning with the turban,
+> should be marked with the discus and the other signs.”
+
+Thus the necessity, as appropriate, of marking things with the discus and other emblems—whether heated or unheated—is widely known. It would therefore be incongruous for the body of the officiating worshipper itself to remain unmarked. Accordingly, the expression “those who have received the marks” can include marking with the discus just as it includes the *puṇḍra*, and such marking can appropriately be regarded as an auxiliary to the worship of Bhagavān.
+
+The special use of the term “initiated” (*dīkṣita*) for a Pāñcarātrika, however, refers to the distinctive initiation performed specifically for temple service. The statement:
+
+> “One born in a Vaikhānasa family who is initiated by Pāñcarātra—
+> neither truly initiated nor truly born, he is remembered as a *devalaka*.”
+
+because it occurs together with the term *devalaka*, is concerned with the special initiation for temple service and declares a Vaikhānasa ineligible for that particular Pāñcarātra initiation.
+
+Others argue that, because the necessity of Viṣṇu worship is firmly established, it is not unreasonable for Vaikhānasas to take from elsewhere a detail not expressly stated in their own Sūtra or related works.
+
+Even if one’s personal household worship begins after one’s own upanayana, they say, the wearing of the discus and similar marks is appropriate in communal temple worship. Yet many Vaiṣṇava traditions establish the wearing of the discus and other emblems without branding them by heat. The Marīci text itself instructs the priest:
+
+> “With the mantra ‘Sudarśana,’ he should bear the Sudarśana mark on the right hand;
+> with ‘Ravi,’ he should bear the conch mark on the left.”
+
+Accordingly, still others hold that it is enough to wear publicly visible signs of the conch and discus in any valid form.
+
+Why elaborate further? No ancient Vaikhānasa text anywhere explicitly mentions heated branding, while other traditions insist on it; and in practice there are many varieties—heated and unheated, the two weapons, the five weapons, and so on. In such a matter the maxim is sufficient:
+
+> “In matters that admit of doubt, the movement of the hearts of good people is authority.”
+
+Thus it is said that many mantra-procedures which Vaikhānasas properly accept are known through Pāñcarātra; in this sense Pāñcarātra serves as a source for all.
+
+Śaraṇāgati too may be learned from Pāñcarātra. It cannot plausibly be said that Vaikhānasas reject it, because at the very end of the Taittirīya branch honored by them it is taught:
+
+> “Therefore they say that *nyāsa* is superior to these austerities.”
+
+And the *Lakṣmī-viśiṣṭādvaita Śārīraka-bhāṣya*, composed by a Vaikhānasa, likewise accepts it.
+
+One may object: “If śaraṇāgati is already famous from Śruti and Purāṇa, why should it be taken from Pāñcarātra?” The answer is that the precise determination of the nature of prapatti is to be learned from Pāñcarātra.
+
+What more need be said? In the Ārya-Mleccha Adhikaraṇa of the *Pūrva-mīmāṃsā*, the question is considered how the meanings of Vedic words such as *pika* and *nema*, whose meanings are known from actual usage, are to be understood. Should one invent any meaning one likes through etymological speculation, or should the usage actually found somewhere be accepted? Since those words are used by Mlecchas, the Mīmāṃsā concludes that their usage itself should be treated as evidence and that the meanings established by it are to be accepted. If this is permissible, why should mutual borrowing among Āryas themselves be rejected?
+
+Therefore it is entirely proper for Vaikhānasas to learn clearly from Pāñcarātra the exact nature of prapatti, the group of its auxiliaries such as the resolve to act favorably (*ānukūlya-saṅkalpa*), its procedure of performance, and the like.
+
+If so, one might say, the Vaikhānasa position that “arcana leads to mokṣa” would have been abandoned. Not so. Vaikhānasas who have not performed prapatti, like non-Vaikhānasas, are qualified as practitioners established in bhakti to perform Viṣṇu worship together with meditation, regarding it as a means to mokṣa.
+
+Vaikhānasas who have performed prapatti, however, behave just like comparable non-Vaikhānasa prapannas: they perform worship here as *kaiṅkarya* that is its own end, just as in the Supreme Abode. By it they produce an ever greater delight in the Lord of Śrī. Bearing the highest excellence like gold of the purest standard, they become sovereigns among the *paramaikāntins* and are most pleasing to Vikhanas. With the greatest enthusiasm they engage in the worship of Bhagavān and thereby bless the world as well. Their greatness is therefore to be understood as exceedingly high.
+
+Thus, although the Vaikhānasa method of worship possesses the same scriptural authority, non-Vaikhānasas adopted the Pāñcarātra procedure because it can be used by everyone and because it is widely honored and celebrated in the Purāṇas. This implies inferiority neither in Vaikhānasa nor in those who follow Pāñcarātra.
+
+Their exceptional reverence for Pāñcarātra is also due to the fact that its worship is wholly permeated by the glorious Aṣṭākṣara. Once the principle “what is not stated here may be taken from elsewhere” is admitted, they may also think that Pāñcarātra, issuing directly from the mouth of Bhagavān, is preferable to the teaching of Vikhanas in his form as the Four-faced Brahmā, especially since Pāñcarātra is praised with the words, “Its speaker is Nārāyaṇa Himself.” Even so, the superior excellence of Vaikhānasa remains established.
+
+**Viṣṇu-Arcana Is Directly Vedic**
+
+Viṣṇu worship is called Vedic not merely because it was prescribed by the sage Vikhanas, the author of a Kalpa Sūtra that explains the Veda. It is Vedic also because it is prescribed by the Ṛgveda as actually transmitted.
+
+Just as karma-yoga, difficult to grasp clearly from the Veda alone, is understood distinctly from the *Gītā*, and just as the means called prapatti, though established in all the sources of knowledge, is understood distinctly from Pāñcarātra, so too the Vaikhānasa and Pāñcarātra works make clear—by examining the many scattered passages of Śruti and related texts—that Viṣṇu-arcana itself is prescribed by the transmitted Veda.
+
+Marīci and others cite a certain Ṛgvedic verse beginning *pra vaḥ pāntam*. Nor do the Vaikhānasas alone do so. Śaunaka also says:
+
+> “I, Śaunaka, shall declare the supreme daily worship of Viṣṇu,
+> according to the injunction contained in the half-verse beginning, ‘Pra vaḥ pāntam andhasaḥ.’”
+
+Śaunaka is praised in the *Śrī Bhāgavata* as a Bahvṛca, a knower of the Ṛgveda. From the statement in an Atharvan Upaniṣad, “Śaunaka, the great householder, duly approached Aṅgiras and asked him,” his connection with the Atharvaveda too is known. The procedures for rites of pacification taught by Śaunaka are famous, and they are chiefly Atharvavedic. Thus the following Ṛgvedic verse is cited both by Śaunaka, who knew all the Vedas, and by the Vaikhānasas:
+
+> “Worship greatly, with understanding, for the mighty hero and for Viṣṇu,
+> the protector of you from food.
+> The two unconquerable ones have stood mightily upon the peaks of the mountains,
+> as though with an excellent steed.”  
+> —Ṛgveda 1.155.1
+
+In the *Saccaritra-rakṣā*, when the Śaunaka passage was copied, a scribal error changed *andhasaḥ* into *andhatamasaḥ*. The explanation based on that corrupt reading consequently became different as well.
+
+That this ṛc concerns both Indra and Viṣṇu is very clear from the following mantra. Nevertheless, setting aside the usual Vedic commentary, its meaning may appropriately be explained in another way so as to accord with the use made of it by the great sages Marīci, Śaunaka, and others. This reading is also natural in itself.
+
+Here *pra arcata* means “worship intensely,” that is, “perform ārādhana.” When an object is required, it connects with *pāntam*: *vaḥ* means “you,” and *pāntam* means “the one who protects”; thus, “worship intensely the One who protects you.” Who is that protector? This must be determined from the context.
+
+The preceding ṛcs begin with “Now I shall proclaim the heroic deeds of Viṣṇu.” Regarding the half-verse:
+
+> “Now I shall proclaim the heroic deeds of Viṣṇu,
+> who measured out the earthly regions,”
+
+the Vedic commentary explains: “I shall quickly proclaim the mighty acts of that Viṣṇu who measured the worlds, transformations of earth and composed of *rajas*.” (*Nu* and *kram* convey the sense of quickness.)
+
+Here one should also recall the verse in the Tenth Skandha of the *Śrī Bhāgavata*:
+
+> “At some time one might count the particles of earthly dust,
+> but My births, qualities, deeds, and names—never.”
+
+and the verse in the Eleventh Skandha:
+
+> “He who would attempt to enumerate the infinite qualities of the Infinite Lord
+> would indeed be dull-witted. One might somehow, in time, count the particles of the earth,
+> but never the qualities of Him who is the abode of all powers.”
+
+Accordingly the ṛc may be understood in this manner: “Even if I were one who had individually counted all the particles of dust existing on earth, I would still merely say quickly that Viṣṇu, the widely praised One, strode forth in three steps.” The intention is: since I am not even capable of counting the particles of earthly dust, all the more am I incapable of counting the mighty deeds of Viṣṇu.
+
+Let that matter rest. These ṛcs, after describing the greatness of Trivikrama, express the aspiration to attain the Supreme Abode of Viṣṇu. His status as the protector of all had therefore already been taught. Thus *pāntam* refers to Him, and worship of Him is prescribed as the means to the desired fruit.
+
+*Andhasaḥ* may be taken as “from food,” or “because suitable food is available.” It may also be a fifth-case construction with an omitted absolutive: “having obtained food.” The sense is that, after collecting food, worship is to be performed.
+
+In sacrifices and similar rites only a small quantity can be offered into the fire, and to that extent the act of worship is limited. In the worship of the arcā, however, one can offer as much as desired. Thus arcana, in which all the various desired food-offerings can be presented, is especially suitable.
+
+For what result? To indicate the twofold result consisting of the three worldly aims and liberation, the verse says “for the hero and for Viṣṇu.” Here “the hero” is Indra, because Indra is mentioned later and because the dual in the latter half shows that two are intended. As in the glorious Aṣṭākṣara and Dvaya mantras, the dative case indicates a result consisting in attainment.
+
+*Dhiyāyate* means “to the One who delights in praise”; *mahe*, “to the great One.” “For the hero” means, in effect, “in order to obtain every worldly and otherworldly good associated with that hero, Indra.” “For Viṣṇu,” however, means “in order to attain Viṣṇu Himself as the supreme object of attainment.”
+
+The latter half describes the greatness of the two. *Adābhyā* means “the two who cannot be overpowered,” namely Indra and Viṣṇu. *Arvateva sādhunā* means that they stand firmly upon the peaks of the mountains with an excellent vehicle, as with a horse.
+
+Because Indra rides the cloud, he is understood as arriving upon mountain peaks in the rain-bearing cloud poised to pour for the welfare of the world. Viṣṇu, since He is presently being described as the object of worship, is to be understood here in His arcā form.
+
+Among arcā manifestations, the tradition especially understands Śrīnivāsa, who dwells upon Śrī Veṅkaṭādri, as preeminent. Learned authorities recount that, when Bhagavān descended from the Supreme Abode in order to become Śrī Raṅganātha, He first set His foot upon the lofty summit of Śrī Veṅkaṭādri and from there proceeded to Śrīraṅgam. That principal arcā of Viṣṇu is therefore described here.
+
+One should also remember the account in the *Veṅkaṭācala-māhātmya* that Bhagavān first came to this mountain riding Garuḍa, who had assumed the form of a horse. Since this mountain is famous as a complex of seven hills, the plural “mountains” is appropriate. With the stability of the arcā in mind, *tasthatuḥ* expresses abiding, stable presence. This also stands for the other arcā forms.
+
+Thus the meaning may be stated: “For the attainment of that great, unconquered Lord who remains standing upon the peaks of Veṅkaṭādri, the sevenfold hill, after mounting Garuḍa in the excellent horse-like form made of the Vedic metres—worship intensely that very Protector.”
+
+And even for the sake of Indra—who, for the welfare of the world, moves among the mountains mounted upon clouds and does not neglect his function—indeed even to bring him under favorable control and obtain the prosperity that depends upon him, worship Viṣṇu alone as the Protector.
+
+Worship of Viṣṇu alone is also worship of Indra. This follows the same principle by which Śaṅkara became satisfied through Kṛṣṇa worship performed by Arjuna; by which Durvāsas became satisfied when Kṛṣṇa was satisfied by the single particle of Draupadī’s food; and by which the officials of a kingdom become pleased when the king, whose satisfaction governs theirs, is pleased.
+
+Hence the Vaikhānasa Sūtra says:
+
+> “Worship of the Lord Viṣṇu is worship of all the gods.”
+
+And the *Śrī Bhāgavata* says:
+
+> “As by watering the root of a tree its trunk, branches, and twigs are nourished,
+> and as by feeding the life-breath the senses are nourished,
+> so the worship of Acyuta is the worship of all.”
+
+When He is pleased, moreover, the principle “the gods bring tribute to Him” applies. Indra, governed by Him, will himself approach the mountains and unfailingly secure our welfare.
+
+It should therefore be understood that this ṛc is cited by both traditions precisely because it can be understood so clearly as referring to arcā worship.
+
+The Sūtrakāra also taught the necessity of such worship because it remedies deficiencies occurring in fire rites such as Agnihotra. How can it have the power to remedy such deficiencies? Why should one doubt it? It is said:
+
+> “Of all expiations consisting of austerity and ritual action,
+> remembrance of Kṛṣṇa is supreme.”
+
+When it is firmly established that no expiation prescribed to correct defects in ritual, remove faults arising from prohibited conduct, or avert the negative consequence of omitting an obligatory act equals remembrance of Kṛṣṇa, the superiority of His actual worship follows all the more strongly.
+
+Nor is this all. The similarity of arcana to Agnihotra is admitted in many ways.
+
+**Arcana and Agnihotra**
+
+Because even the two *araṇi* sticks used for producing fire are visualized in human form, the fire born from them is implicitly conceived as possessing form. Offering into fire can therefore be regarded as offering into a form, and thus as a kind of worship of a form. The form of fire itself is described in three conditions—standing, reclining, and seated.
+
+Even so, worship through Agnihotra is classified as *amūrta-arcana*, worship without an explicit image, whereas the present mode is *samūrta-arcana*, worship with a manifest form.
+
+Within samūrta-arcana itself there is the following distinction:
+
+> “Worship with form is known to be threefold: in an image, in a kūrca, and in water.
+> Worship of the *bera* image is highest; worship of the kūrca is middling;
+> worship in water is lowest—so the Grandfather taught formerly.”
+
+Because Bhagavān exists in the Supreme Abode in a form comparable to an image, and because the form worshipped here resembles the form that is the object of meditation there, image worship is the best.
+
+For those whose delight is exclusively in arcā worship, the statement in the *Chāndogya Upaniṣad*—
+
+> “That golden Person who is seen within the sun, with golden beard and golden hair, entirely golden down to the nails”
+
+—by describing even His hair and beard as golden, may suggest that an arcā-like, fully formed manifestation shines even in the solar orb.
+
+**The Fire-Pits and the Worlds**
+
+In the Marīci Saṃhitā, after beginning the description of the fire-pits with the statement, “Brahmā created fire fivefold and distributed it among five worlds,” it is taught that the Āhavanīya pit is square because heaven is square; the Anvāhārya pit is half-moon shaped because the intermediate world has the form of a half-moon; the Gārhapatya pit is circular because the earth is circular; the Āvasathya is triangular because Maharloka is triangular; and the Sabhya is square because Janaloka is square.
+
+Regarding the exceptional Pauṇḍarīka fire-pit, which is the place of offerings that bring every good and remove every fault, it is likewise said to be lotus-shaped because Tapoloka has the form of a lotus.
+
+One may also recall that, in the commentary on the Thousand Names while explaining *Puṇḍarīkākṣa*, the word *puṇḍarīka* is said to denote the Supreme Abode.
+
+Thus homas performed in fires established in such pits are shown to be causes of satisfaction to all the worlds. When Viṣṇu worship is described as similar to such Agnihotra, that comparison establishes that it too truly gives satisfaction to all worlds.
+
+**The Five Fires and the Five Forms of Viṣṇu**
+
+In Atri’s section on worship with form, after saying that Nārāyaṇa is the presiding deity of the Pauṇḍarīka fire, the text states:
+
+> “For the homa that expiates all defects, this is the concluding sacrifice among sacrifices.
+> In that fire one should perform offerings for every desired end—so the ancestor declared.”  
+> (19.64)
+
+It then teaches that, just as the vital air is divided fivefold, the form of Viṣṇu becomes fivefold, through differences of name and form, for the welfare of all living beings. It cites as Śruti authority:
+
+> “Fivefold, the Five-Self.”
+
+For this purpose, it says, fire too is regarded as fivefold in the installation of Hari. It further teaches the Lord’s forms as the presiding deities of those respective fires: the Viṣṇu form presides over the Sabhya fire; Puruṣa over the Āhavanīya; Satya over the Anvāhārya; Acyuta over the Gārhapatya; and Aniruddha over the Āvasathya.
+
+From this it is known that worship in fire is not essentially different from worship of the divine forms.
+
+The expression “fivefold, the Five-Self,” quoted as Ṛgvedic, is also heard at the end of the Taittirīya Upaniṣadic tradition. Nārāyaṇa may be understood as “fivefold, the Five-Self” in several ways: as the five consisting of the food-self, vital-self, mind-self, knowledge-self, and bliss-self; as the five modes *para*, *vyūha*, *vibhava*, *hārda*, and *arcā*; as the five forms installed in Vaikhānasa temples—Viṣṇu, Puruṣa, Satya, Acyuta, and Aniruddha; and, according to Pāñcarātra and related systems, as Para-Vāsudeva, Vyūha-Vāsudeva, Saṅkarṣaṇa, Pradyumna, and Aniruddha.
+
+It may also be understood with reference to five modes consisting of the essential nature of the Supreme Self, His divine auspicious body and distinctive manifestation, the divine form worshipped by sāttvika persons, the yakṣa-like and other forms worshipped by rājasika persons, and the elemental and other forms worshipped by tāmasika persons. In such ways Nārāyaṇa is “fivefold, the Five-Self.”
+
+**Further Correspondences Between Fire-Ritual and Image Worship**
+
+Just as the deposit of a piece of gold is necessary in the places of the sacred fires, so too in temple installation the necessity of depositing gems is known from statements such as:
+
+> “If the deposit of gems is not performed, the presence of Hari does not arise,”
+
+and:
+
+> “Having deposited the nine gems...”
+
+The fire is consecrated with the three Vyāhṛtis, *bhūr, bhuvaḥ, suvaḥ*. In the image, conversely, the Vyāhṛtis *suvaḥ, bhuvaḥ, bhūḥ* are placed at the head, navel, and feet respectively (*Vi. Mā.* 33).
+
+Just as the five presiding deities of the fires are identical with the five temple forms, the same identity is described in the priest’s internal *dhāraṇā* when he progressively enters yogic concentration on Bhagavān (Marīci 98):
+
+> “From the feet to the knees is the region of earth, joined with the syllable *la*, and there Aniruddha is to be held in contemplation. From there to the anus is the region of water, joined with *va*, and there Acyuta is contemplated. From there to the heart is the region of fire, joined with *ra*, and there Satya is contemplated. From there to the space between the brows is the region of air, joined with *ya*, and there Puruṣa is contemplated. From there to the crown is the region of ether, joined with the syllable *h-(ṣ?)*, and there Viṣṇu is contemplated.”
+
+**[Reading uncertain: the transcript itself has “h-(ṣ?)kāra” at this point.]**
+
+The identity between the forms worshipped externally and the forms held internally in contemplation is thus explicitly described. Image worship, in due course, also serves as an auxiliary to meditation in the heart. With respect to this placement of the five forms, one may also compare, as appropriate, the Pāñcarātra placement of the five Upaniṣadic mantras.
+
+Again, in the fire ritual a continuous stream of water is made to flow from the stable Gārhapatya as far as the Āhavanīya to establish their connection. Similarly, to maintain continuity between the Dhruva and Kautuka images, a connecting kūrca is placed. This further strengthens the analogy.
+
+And just as the Gārhapatya, Āhavanīya, and Anvāhārya are primary among the fires, over and above the Sabhya and Āvasathya, so too among the temple images the Dhruva, Bali, and Utsava forms are primary in comparison with the Kautuka and Snāpana forms. Other correspondences may be understood in the same way.
+
+Temple worship of this kind is therefore equivalent to an Agnihotra faithfully performed on behalf of all the inhabitants of a town or city. From this one may infer that it can even avert for the people the negative consequence arising from failure to perform their own Agnihotra. Great indeed is this dharma.
+
+An objection may be raised: the kindling of the sacred fires, Agnihotra, and similar rites are understood to have both husband and wife as agents, because it is taught:
+
+> “From the taking of the hand onward, they are together in ritual actions and likewise in their meritorious results.”
+
+Mīmāṃsakas therefore explain the singular agent in statements such as “he should establish the fires,” “he should offer,” and “he should sacrifice” by saying that the couple jointly possess a single distributed agency.
+
+But in the worship of Bhagavān the wife is not an officiant in this way; indeed in temples women are generally not permitted even in such activities as cooking or cleansing the ritual vessels. Does this not destroy the comparison?
+
+No. In every analogy many differences between example and exemplified object are possible. In reality, temple worshippers correspond to Adhvaryus and the other officiating priests. Since the temple rite performs the function of the Agnihotra that ought to be performed by all the married couples included within the village or town, all those couples may be regarded as occupying the status of ritual agents together with the officiating priest and his wife who are included among them. Thus even the correspondence can readily be maintained. There is no need to labor the point further.
+
+**Is Agnihotra the “Prototype” of Arcana?**
+
+Some say that, because of this resemblance to Agnihotra, the two stand in the relation of *prakṛti* and *vikṛti*, prototype and derivative. But if Agnihotra is called the *prakṛti* and arcana the *vikṛti*, one must examine what kind of relation is intended.
+
+The forced claim that “Agnihotra alone continued from beginningless time, and only later, when image worship was devised, all its details were constructed in imitation of Agnihotra so as to make image worship attractive to people” is unacceptable to believers in the Vedic tradition.
+
+Nor does the technical Mīmāṃsā relation of prakṛti and vikṛti apply here. According to the Mīmāṃsakas, the rite in which all the auxiliaries are fully prescribed is the prakṛti; another rite which receives its auxiliaries from that rite by extension (*atideśa*) is a vikṛti. Such a relation cannot reasonably be posited between homa and arcana.
+
+The true state of affairs, established upon consideration of all the authorities, is rather this:
+
+> “In Vaikuṇṭha, the supreme world, together with Śrī, the Lord of the universe abides—
+> Viṣṇu of inconceivable nature, together with devotees and Bhāgavatas.”
+
+From this and other authorities it is an unshakable doctrine that, just as deities possessing forms exist in impermanent worlds, so in the uncreated Brahma-world Para-Vāsudeva Himself shines in a manifest form.
+
+Those who are *bhaktas* attain release through steadfastness in the bhakti-yoga taught in the Upaniṣads. The *Bhāgavatas* attain release through steadfastness in the worship taught by Vaikhānasa and Pāñcarātra, both of which are rooted in the primordial Śruti.
+
+Thus even the *Gītā* says:
+
+> “From the world of Brahmā downward, all worlds are subject to return, O Arjuna;
+> but having reached Me, O son of Kuntī, there is no rebirth.”
+
+And the promise:
+
+> “You shall attain the eternal abode”
+
+indicates that the Lord possesses a form in a distinct, eternal place.
+
+**Vaikuṇṭha and the “Vaiṣṇava Egg”**
+
+One may object that the Vaikhānasa texts seem to place Vaikuṇṭha, the Vaiṣṇava sphere, within the golden cosmic egg. This is not so.
+
+The *Ānanda Saṃhitā* (87), after saying:
+
+> “From the Supreme Self there arose the golden egg,”
+
+speaks of an eternal Vaiṣṇava sphere above all the eggs contained within it. There, one above another, are four Viṣṇu-worlds called Āmoda, Pramoda, Saṃmoda, and Vaikuṇṭha. It says:
+
+> “In Āmoda abides Viṣṇu; in Pramoda, Mahāviṣṇu; in Saṃmoda, Sadāviṣṇu; and in Vaikuṇṭha, the all-pervading Nārāyaṇa.”
+
+Later (94) it says:
+
+> “According to distinctions in perfect worship there is attainment of four states: sālokya, sāmīpya, sārūpya, and sāyujya. Attainment of Āmoda is sālokya; attainment of Pramoda is sāmīpya; attainment of Saṃmoda is sārūpya; attainment of Vaikuṇṭha is sāyujya. That is eternal bliss ... entrance into the Supreme Light.”
+
+and it cites:
+
+> “The seers ever behold that Supreme Abode of Viṣṇu.”
+
+The mention of the creation of the golden egg is precisely to make clear that the Vaiṣṇava sphere is not to be regarded as merely another of the worlds contained within it. Hence the text explicitly places it above all the worlds contained in that egg. In other words, it places the Vaiṣṇava sphere above the golden egg itself.
+
+Only in this way do the statements that it is eternal, that the *sūris* always behold it, that it is eternal bliss, and that it is eternally served become fully coherent.
+
+When the text says, “Attainment of Āmoda is sālokya,” the intention is not that only the highest of the four is eternal. All four alike are eternal worlds. Attaining Āmoda already gives *sālokya*, dwelling in the same divine realm as the Person of Vaikuṇṭha; advancing beyond it gives nearness to the Person of Vaikuṇṭha, and beyond that likeness of form, and so on.
+
+The well-known forms worshipped in Vaikhānasa temples are Viṣṇu, Puruṣa, Satya, Acyuta, and Aniruddha. Viṣṇu has already been mentioned here. The others too are explained (88):
+
+> “Puruṣa is a portion of Viṣṇu; Satya is a portion of Mahāviṣṇu; Acyuta is a portion of Sadāviṣṇu; Aniruddha is a portion of the all-pervading Nārāyaṇa.”
+
+They are respectively said to embody dharma, knowledge, sovereignty, and dispassion.
+
+In the supplementary section to the chapter on worship with form, after describing the golden egg, its enclosing layers, and the higher Prakṛti called Darkness, the text places, one above another beyond it, the realms of Aniruddha, Acyuta, Satya, and Puruṣa. Having thereby described the region of Viṣṇu, it places Mahāviṣṇu above that and Sadāviṣṇu above him.
+
+It is therefore beyond dispute that the worlds of Bhagavān are outside Prakṛti and consist of pure sattva. These are the very “Brahma-worlds” referred to in the plural by the statement:
+
+> “A nonhuman Person comes and conducts him to the Brahma-worlds.”
+
+Accordingly, in the *Śrī-bhāṣya*, in the Kāryādhikaraṇa, it is said:
+
+> “It is not the case that the fully perfect Supreme Brahman is altogether without worlds unique to Himself and nonmaterial in nature, because Śruti, Smṛti, Itihāsa, and Purāṇa establish them.”
+
+It is also possible that the Vaikhānasa forms Viṣṇu, Mahāviṣṇu, Sadāviṣṇu, and Nārāyaṇa are identical in referent with the Pāñcarātra forms Aniruddha, Pradyumna, Saṅkarṣaṇa, and Vāsudeva respectively.
+
+Hence a celebrated verse bestowed by Śrī Vātsya Varadārya, expressing the essential harmony of Vaikhānasa and Pāñcarātra, says:
+
+> “In the worlds Āmoda, Pramoda, and Saṃmoda I worship Saṅkarṣaṇa,
+> Pradyumna, and Aniruddha, who perform dissolution, creation, and maintenance,
+> who are constituted by the three pairs formed from the six qualities beginning with knowledge;
+> and I worship Vāsudeva, who presides over the Vyūhas, that Lord of Vaikuṇṭha.”
+
+**Harmony of the Vaikhānasa and Pāñcarātra Forms**
+
+The verses of the Śrī Vaiṣṇava Dharmaśāstra section composed by Vyāsa and others, quoted in the *Śrī Pāñcarātra-rakṣā*, should also be recalled here. From them it is known that the great sages made use of both Vaikhānasa and Pāñcarātra. There the Pāṇḍava asks:
+
+> “How are You to be worshipped?
+> What are Your forms like?
+> How do the Vaikhānasas describe them,
+> and how do the Pāñcarātrikas?”
+
+Bhagavān replies:
+
+> “By the procedure of the Aṣṭākṣara,
+> or again by the Dvādaśākṣara,
+> by Vedic mantras,
+> or once more by My own Sūkta.
+>
+> Those who know the Vaikhānasa teaching, O Yudhiṣṭhira,
+> call Me Puruṣa, Satya, Acyuta,
+> and Aniruddha.
+>
+> Others, the Pāñcarātrikas, O King,
+> know Me in this manner:
+> as Vāsudeva, O great king,
+> and likewise as Saṅkarṣaṇa,
+> Pradyumna, and Aniruddha;
+> they declare Me to possess four forms.
+>
+> These and other forms, O King,
+> differ only in their names.
+> Know them to be not different in reality.
+> Thus should the wise man worship Me.”
+
+Thus, even though the names differ, their identity in meaning is to be understood and their harmony contemplated.
+
+Differences in ritual performance do not oppose harmony. Contradiction would arise only if there were disagreement regarding the realities to be known. But there is no such disagreement here.
+
+**Niṣkala, Sakala, Nirguṇa, and Saguṇa**
+
+Likewise the Vaikhānasa division of the Supreme Self to be known into *niṣkala* and *sakala*, and the further division of the sakala mode into *nirguṇa* and *saguṇa*, does not conflict with the accepted doctrine.
+
+The essential nature of the Supreme Self, all-pervading like oil present throughout sesame seeds, is *niṣkala*—without parts. That very partless reality, when made the object of meditation as a body of supreme bliss and contemplated as localized in the heart and similar places, is *sakala*.
+
+When that form alone is apprehended, the meditation is called *nirguṇa-dhyāna*. When it is contemplated together with the Goddess, ornaments, weapons, and the assembly of attendants, it is called *saguṇa-dhyāna*.
+
+The “absence of qualities” accepted by Advaita is not accepted here at all. In this Vaikhānasa usage, the word *guṇa* denotes the accompanying equipment or subordinate accessories. In the Upaniṣads and similar texts, however, the Supreme is called *nirguṇa* because He is not subject to the guṇas sattva, rajas, and tamas. That is the distinction.
+
+**Śrī-Tattva in Vaikhānasa**
+
+Again, taking the Śruti:
+
+> “Know Māyā to be Prakṛti,
+> and the possessor of Māyā to be the Great Lord,”
+
+the Jñāna-kāṇḍa and the *Ānanda Saṃhitā* say:
+
+> “That Goddess is called Śrī.
+> Together with Her alone the supreme sages worship Him, the Lord of the gods.
+> She is Prakṛti.
+> All women are non-different from Her;
+> all men are non-different from Him.
+> Through the two of Them is continuance.
+> Therefore He should be worshipped together with Her.
+> Śrī is the eternal vibhūti of Viṣṇu.”
+
+In the Brahma-sūtra commentary belonging to this tradition, moreover, the all-pervasiveness and other attributes of Śrī are established at length.
+
+Thus, just as from Pāñcarātra, so also from Vaikhānasa one learns clearly the doctrine of Śrī that lies hidden within the Śruti.
+
+**Harmony Regarding the Means**
+
+Just as there is essential harmony concerning the tattvas, so there is harmony concerning the means as well.
+
+The *Ānanda Saṃhitā* says in substance:
+
+> “Because one is deluded by the Māyā of Bhagavān, one should take refuge in Bhagavān and worship Nārāyaṇa with bhakti. Through that worship, He too, being affectionate toward His devotee, releases him. Then the self enters true knowledge. Thereafter, joined to the dharmas of one’s āśrama, one performs the worship of Bhagavān. Through that worship the jīvātman sees the Paramātman. He in turn grants a state from which there is no return.”
+
+The worship of Nārāyaṇa “with bhakti” spoken of here consists, at this stage, of the hearing, reflection, karma-yoga, and related disciplines referred to in statements such as:
+
+> “Through bhakti I know Janārdana from the Śāstra,”
+
+and:
+
+> “Upāsanā itself is designated by the term ‘reflection.’”
+
+Thereafter comes “release” in the sense of the removal of obstacles to knowledge. Then comes vision of the jīvātman—that is, the clear ascertainment of its nature in a form suitable for realizing the supremacy of Nārāyaṇa and undertaking bhakti. This is the “entry into true knowledge.”
+
+Next comes the intimate auxiliary action taught in the *Gītā* by:
+
+> “Become one for whom action directed to Me is supreme,”
+
+namely worship of Bhagavān and related acts.
+
+Then the word “sees” denotes meditation having the character of immediate vision. Thereafter mokṣa arises through the grace of Bhagavān. All of this is entirely consistent with the accepted doctrine.
+
+From the initial stage all the way to the completion of meditation, the whole process can in a general sense be designated by the phrase “taking refuge in Bhagavān.” To make this clearer, the text subsequently divides it fourfold into *japa*, *huta* (homa), *arcana*, and *dhyāna*.
+
+Here the various recitations of Bhagavān’s mantras beginning with the Sāvitrī, the homas such as Agnihotra, and the worship of an image installed either in one’s house or in a temple are mentioned before meditation. This shows that meditation is the final means.
+
+Even those whose meditation has become mature must continue, throughout life, all the duties culminating in arcana, because they do not know the precise duration and variety of their prārabdha-karma and because even a momentary break in meditation can be a great loss. These acts remove obstacles, avert the negative results of omitted duties, and preserve the order of the world.
+
+At some stage such acts may indeed be performed with the awareness that they are means. At another stage, having forgotten all thought of them as means, the devotee may be unable to sustain himself without them and therefore perform them with the greatest enthusiasm as an overflow of bhakti—just as in ordinary life a person eagerly undertakes all manner of small and great acts simply to please a beloved friend.
+
+At that stage arcana and the rest are included within bhakti itself as the means. In every case the direct fruit is the pleasure of the Master.
+
+**The Original Pattern: Service in Vaikuṇṭha**
+
+In considering whether homa and arcana stand in a relation of prototype and derivative, this much must first be stated.
+
+In the Supreme Abode, Vaikuṇṭha, there is a city surrounded by seven ramparts, famed as Ayodhyā and Aparājitā, radiant with a thousand golden city-gates and shining like a thousand suns. Within it is a divine vimāna made entirely of celestial jewels, containing a vast thousand-pillared hall.
+
+There Bhagavān is continually delighted by the innumerable *nitya-sūris*, who ceaselessly extend to Him thousands of forms of service—praise, worship, and the like. His lotus feet are densely and constantly served by hosts of jīvas freed from saṃsāra.
+
+He shines upon the divine couch that is the serpent-king Śeṣa. The circles of rays from the multitude of gems blazing upon Śeṣa’s thousand hoods multiply the brilliance of that divine realm many times over. Śeṣa is the abode of extraordinary knowledge and strength. His very name “Śeṣa” proclaims his sovereignty in service, while the name “Ananta” declares that others can never see the end of his qualities.
+
+That divine couch seems to gather together everything one could desire in coolness, softness, beauty, fragrance, and tenderness.
+
+Upon it shines Nārāyaṇa. His divine yellow garment appears like a mass of light binding His splendid waist. His chest and arms are eternally adorned with Śrī, the Śrīvatsa, Kaustubha, innumerable varieties of jeweled necklaces, the incomparable garland of forest flowers, and other ornaments. His four arms are broad and full.
+
+His cheeks shine with the play of makara-shaped earrings. The rays of His gentle smile spread before Him. His pure lotus-petal eyes, as though formed from lotuses with perfectly fashioned stalks arising from deep waters and opened by the sun’s rays, flood the assembly of attendants with their gracious glance.
+
+The streaming radiance of His divine crown spreads throughout the universe and reduces the combined brilliance of many thousands of suns to something like the water held in a cow’s hoofprint. By that crown He manifests His lordship over both vibhūtis. He is served by the entire host of divine consorts, divine weapons, and attendants.
+
+The primordial resolve of the glorious Lord was that service of the kind rendered to Him there should be brought here as an object of practice for everyone.
+
+But such practice cannot be established without a prescribed meditation upon a visible image. Therefore image worship was promulgated at the very beginning.
+
+Accordingly, the relation between the service of mokṣa and image worship here is the most direct relation of original and derivative—comparable, in one respect, to the relation between Sanskrit and Prākrit.
+
+As creation progressively unfolded, however, and among creatures the tendency described in the *Gītā*—
+
+> “Those whose knowledge is carried away by various desires resort to other deities”
+
+—grew stronger, hundreds of sacrifices and homas came to be promulgated under names such as Agni and Indra. On the surface those names denote other deities; upon deeper inquiry they are capable of denoting the Supreme Himself. This was done both to preserve the reality underlying those various divine forms and to provide a mode of religion accessible to everyone.
+
+Arcana is an indispensable duty because it is intimate to meditation. But it is also intended for the attainment of the welfare and prosperity of all the worlds. Therefore the actual modes in which the Lord’s respective forms stand established in the various worlds were reflected, in corresponding fashion, within such rites as the establishment of the sacred fires and Agnihotra. In this way, the wise, perceiving the similarity, might gradually have their minds awakened to image worship and settle finally upon that principal form of service. Thus this resemblance was deliberately embodied in Vedic ritual practice.
+
+**The Criticism of Sacrifice**
+
+For this very reason, to make known the subordinate status of such rites, Śruti criticizes sacrifice:
+
+> “These eighteenfold forms of sacrifice are indeed fragile boats,
+> in which the inferior action is taught.
+> The fools who rejoice in this as the highest good
+> return again to old age and death.”
+
+One might object: if so, because arcana too is an action, it must be equally blameworthy.
+
+Not so. The passage first presents sacrifices and homas performed through the three sacred fires and says:
+
+> “This is your meritorious, well-made Brahma-world.”
+
+It then criticizes them precisely because they lead to an impermanent world.
+
+Once *puṇya* already shows that the world is attained through merit, the additional word *sukṛta*—literally “well-made”—is used to suggest that it is *made*, produced, created, and therefore impermanent.
+
+In the earlier mantra too it is the sacrifice in which “inferior action” is present that is condemned. Those same sacrifices, when performed without desire for their fruits, are not condemned.
+
+Hence Śrī Kṛṣṇa declares decisively:
+
+> “Sacrifice, gift, and austerity are actions not to be abandoned; they must indeed be performed.”
+
+One might fear that, just as seeds that have been sown or fallen into the ground inevitably sprout even without one’s desire, ritual actions must inevitably produce bondage. To reject that fear, the *Gītā*, relying upon the evident differences among kinds of seeds, teaches:
+
+> “Unpleasant, pleasant, and mixed—the threefold fruit of action accrues after death to those who have not renounced, but never to renouncers.”
+
+If even external ritual actions of this kind can be blameless, the excellence of the procedures of Bhagavad-arcana follows all the more strongly. They consist in presenting enjoyments to Bhagavān and are entirely free from the defect of failing to worship Him.
+
+Therefore the *Śrī Bhāgavata* (11.4) says:
+
+> “Performing only what is enjoined by the Veda, unattached, and offering it to the Lord,
+> one attains perfection through freedom from action; statements of fruits are merely for creating attraction.
+>
+> He who wishes quickly to cut the knot of the heart belonging to the embodied self
+> should worship the Lord Keśava according to the prescribed Vedic procedure and also according to Tantra.”
+
+The teaching is this. Statements promising fruits are meant to create attraction, on the principle of medicine mixed with honey in order to coax a child into taking it. Knowing this, one abandons desire for those fruits and performs those same Vedic actions; then they serve for the destruction of all sins.
+
+But the direct cutting of every knot of the heart—attachment, aversion, and the rest—is accomplished by worship of the Supreme Self through arcana in its Vedic and Tantric forms.
+
+**Arcana Does Not Independently Replace Meditation**
+
+This arcana does not become some separate act that independently gives mokṣa. It gives mokṣa only by entering into meditation, by containing meditation within itself, and by becoming an overflow of meditation. There is therefore no defect.
+
+The proper distinction is this: every artificial action that terminates in some petty material result is to be abandoned. But every natural and non-artificial act consonant with one’s true nature, whether performed through a material body or a nonmaterial one, is to be accepted.
+
+**Final Synthesis: Kaiṅkarya as the Supreme Goal**
+
+It is therefore established that uninterrupted *kaiṅkarya* to the glorious Nārāyaṇa in the Supreme Abode is the highest human goal.
+
+The Vedic actions prescribed for His sake become inferior when people, their knowledge carried away by various desires, fail to understand their true orientation and perform them instead for other deities and other ends. The Sūtras and other Śāstras that direct such desire-oriented performances are correspondingly subordinate in that use.
+
+But when those same Vedic acts are performed by seekers of liberation together with *sāttvika-tyāga*, they are praiseworthy.
+
+Among the divisions of karma-yoga, the *Gītā* first places worship of the divine:
+
+> “Others offer sacrifice to the Deity alone.”
+
+When, through karma-yoga and jñāna-yoga, the mind has been purified and the nature of the jīvātman has been seen, and the aspirant has entered bhakti, extensive worship of the arcā becomes an intimate means assisting meditation.
+
+When that same worship expands as an overflow of bhakti, it reaches the very class of the principal means.
+
+And when, after prapatti has secured mokṣa, all awareness of worship as a means is completely abandoned and it is performed here just as the nitya-sūris perform service in the Supreme Abode, then this very life becomes a liberation upon earth.
+
+It is for this alone that there are study, teaching, maintenance of the body, performance of the daily duties necessary for that maintenance, and all the rest.
+
+Arcā worship of this kind has been expounded in detail by both Vaikhānasa and Pāñcarātra.
+
+Because Pāñcarātra has been adopted by followers of many Sūtras and by many great persons, and because its dissemination became especially extensive from the beginning of the Kali age, its texts are innumerable. They describe many different procedures of worship which must be protected from mutual admixture, classifying them according to sattva, rajas, and tamas and according to enjoyment and liberation.
+
+Vaikhānasa, however, is the supreme Śāstra whose actual situation is as follows. It has been served from the sage Vikhanas onward by a purely Vaiṣṇava hereditary succession. It is propagated within a community whose members become Vaiṣṇavas already in the womb through the Vaiṣṇava *bali*. It makes Viṣṇu worship obligatory as one among the forty saṃskāras. Therefore there is no exhausting labor of repeatedly discriminating what may and may not be adopted, and the whole system can be followed without disturbance.
+
+From upanayana onward it displays firm reliance on continuous performance of that worship, just as in the case of *samid-ādhāna*. Although promulgated by several great sages called Atri, Bhṛgu, Marīci, and Kāśyapa, it has not fallen into mutual contradiction.
+
+It is composed with a view to the welfare and security of all creatures, bestowing every legitimate fruit while at the same time remaining fully compatible with those whose sole aim is mokṣa. It follows an actually transmitted Vedic branch. Because its rites are accomplished exclusively through Vedic mantras, it teaches the meaning of the Veda and brings clarity to the Veda as it is heard. It correctly causes one to understand even all the duties of varṇa and āśrama as worship of Bhagavān.
+
+Those who delight in truth should therefore understand, without envy, that this is the real nature of the supreme Vaikhānasa Śāstra.
+
+**Concluding Verses**
+
+**Verse 6**
+
+**[Reconstructed reading: the transmitted text of this verse is defective in more than one place; the following renders the sense that best fits its grammar and the surrounding argument.]**
+
+> “The Upaniṣads teach many and varied vidyās;
+> inferiority in some particular respect is not established by censuring another path.
+> Arising from the mouth of the Creator and grounded in unconditioned devotion to Bhagavān,
+> the path called Vaikhānasa shines forth, worthy of praise by all.”
+
+**Verse 7**
+
+> “Though I myself am not qualified to tread the Vaikhānasa path,
+> I have spoken thus of its greatness, for such praise too is worship of Viṣṇu.
+> Śrī Vīrarāghava, born in the noble Saccakravartin lineage
+> and known through his learned works, has expanded this *Vijaya*.”
+
+**Verse 8**
+
+> “Bearing titles such as *Tarkārṇava*,
+> author of a host of works on many Śāstras,
+> known by the name *Abhinavadeśika*—
+> I, Śrī Vīrarāghava, am blessed,
+> having offered this *Vijaya* at the twin lotus feet of Śrī Veṅkaṭeśa.”
+
+---
+
+Thus is completed the *Vaikhānasa-vijaya*, among the works of Uttamūr Śrī Vātsya Saccakravarti Vīrarāghavācārya.
+
+**May there be auspiciousness.**
+</details>
+
+<details><summary>मूलम्</summary>
+
+## श्रीनिवास-राघवः - प्रस्तावना
+
+महद् इदं प्रमोद-स्थानं,  
+यद् वैखानस-ग्रन्थ-रत्न-मालायां  
+वैखानस-विजयाभिधानस्य नूतनस्यास्य ग्रन्थ-रत्नस्यापि सङ्ग्रथनम् इति।  
+एतद्-ग्रन्थ-रत्न-प्रणेतृषु 'अभिनवदेशिकः' इत्य्-आद्य्-अन्वर्थ-बहु-बिरुद-विराजमानेषु  
+विशिष्ट-तन्त्र-विनीतेषु  
+सर्व-शास्त्रेष्व् अपि विरचित-विविधानेक-प्रबन्धेषु  
+विश्व-प्रसिद्धेषु विशिष्टाद्वैत-सिद्धान्त-विजय-ध्वजायमानेषु  
+श्री-उ.वे.-उत्तमूर्-वीरराघवाचार्य-स्वामि-पादेषु,  
+
+तथैतत्-प्रबन्ध-प्रणयन-प्ररोचक-महाशयेषु विश्व-विदितेषु  
+वैखानसागमीय-बहु-ग्रन्थ-परिष्करण-प्रकाशनादि-सद्-व्यापार-निरतेषु  
+अद्य च तिरुमलै-तिरुपति-देवस्थाने आगमाचार्य-पदे विराजमानेषु  
+वैयाकरण-पञ्चाननादि-बिरुद-भाक्षु पण्डित-श्रेष्ठेषु श्री-रोपिचर्ल-पार्थसारथि-भट्टाचार्य-वर्येषु, 
+
+एवं श्री-वेङ्कटाद्रि-प्रभृतिषु महत्सु दिव्य-देशेषु  
+नित्यादि-पूजा-विधौ आद्रियमाणे वैखानस-शास्त्रे च  
+सर्व-विवेकि-जना इव अहम् अपि  
+चिरात् महतीं गौरव-बुद्धिम् आवहन्न् अस्मि। 
+
+तस्माद् एव एते भट्टाचार्य-वर्याः  
+एतत्-पुस्तक-मुद्रापण-कैङ्कर्ये कृत्वा  
+सद्य एव कार्यम् इदं भगवतः श्री-वेङ्कटेश्वरस्य कृपया पर्यपूरयम्। अनेन भगवत्-कर्मणा भगवान् प्रीयतां श्री-वेङ्कटेशः।
+
+ममैतादृश-सद्-अवकाश-लाभे हेतु-भूतयोः  
+पूर्व-निर्दिष्टयोर् महतोर् विषये  
+
+एतद्-ग्रन्थानुमोदकानां  
+जगत्-कल्याण-जागरूक- श्री-काञ्ची-कामकोटि-पीठाधिपानां,  
+पण्डितराज-श्री-उ.वे.- डि.टि.-ताताचार्य-महोदयानां,  
+पण्डित-श्री-उ.वे. -वेदान्तं-जगन्नाथाचार्याणां  
+
+भूमिका-प्रदातॄणां वावदूकाग्रगण्य-श्री-उ.वे.-डि.-रामस्वाम्यय्यङ्गार्-महाशयानां च विषये  
+महतीं कृतज्ञतां निवेदयामि।
+
+इति  
+सुधी-जन-विधेयः  
+आचार्य-दीप-प्रकाशकः, श्री-कल्याणमय्यङ्गार-पर-नामधेयः- श्रीनिवास-राघवाचार्यः
+
+कर्णालवीथी, तिरुपति      
+३-७.१९६४  
+
+[[P3]]
+
+---
+॥ श्रीः ॥
+## तिरुमलै-तातार्यः - अनुमोदनम्
+
+तर्कार्णवादि-विविध-विरुद-भूषितैः प्रज्ञा-विशेष-शालिभिः पण्डितोत्तमैः नाना-शास्त्र-सम्बन्धि-प्रौढानेक-ग्रन्थ-कृद्भिः उत्तमूर्-श्री-वीरराघवाचार्यैः निबद्धः  
+
+सर्व-जन-कल्याण-करण-प्रावण्यातिशयेनान्वर्थ-भूतया 'कल्याणमय्यङ्गार' इत्य्-आख्यया प्रसिद्धैः  
+श्री-पत्तङ्गि-श्रीनिवास-राघवाचार्यैः प्रकाशितः  
+'वैखानस-विजयो' नाम ग्रन्थः  
+आ-मूलाग्रम् अक्षरशः व्यलोकि।
+
+वैखानसागमस्य वैभवं यथावत् प्रतिपादयितुं प्रवृत्ता आचार्याः  
+भगवतो विष्णोः पारम्यं,  
+जीवानां तच्-छेषतया तत्-कैङ्कर्य-धनित्वं,  
+ध्यानस्य भक्ति-रूपस्योपायत्वं,  
+आगम-प्रधान-प्रतिपाद्यस्यार्चनस्य  
+वर्णाश्रम-धर्म-विलक्षणत्व-- भक्त्य्-अन्तर्भावौ,  
+
+एतस्य आगमस्य वैदिकार्थैक-परतया वैदिकत्वं,  
+प्रत्यक्ष-वेद-शाखा-मूलकत्वं,  
+मनु-प्रभृतिभिर् आदृतत्वं  
+पाञ्चरात्रागमेन सहास्य +उपजीव्योपजीवक-भावादिकं च  
+अनितर-साधारण्या रीत्या  
+प्रसन्न-विशुद्ध-मधुर-गम्भीरया वाक्य-शैल्या च  
+सोपपत्तिकं निरूपयन्ति।
+
+यया कयापि विधया  
+यस्याः कस्याश्चिद् अपि न्यूनताया वक्तुम् अशक्यत्वात्  
+वेदानुसारि-शास्त्रान्तरवद्  
+अत्यन्तम् आदरणीयत्वाच् च  
+अयम् आगमो विजयते। 
+
+औपनिषद-विद्यान्तरात्मक-भक्ति-निष्ठवत्  
+एतद्-उपदिष्टार्चनात्मक-भक्ति-निष्ठाश् च विजयन्ते।  
+एतन्-निरूपणात् ग्रन्थो वैखानस-विजयो भवति।
+
+| | |
+| -------- | ------------------------------ |
+| ३-१-१९६४ | |
+| तिरुपति | **D. T. TATACHARYA, M.O.L.** |
+
+[[P4]]
+
+---
+
+## जगन्नाथाचार्यः - अनुमोदनम्
+॥ श्रीः ॥
+
+श्रीमद्भिः कल्याण-कृद्भिः कल्याण-गुण-शालिभिः कल्याणमय्यङ्गार्यैः प्रेषितं  
+सर्व-तन्त्र-स्वतन्त्रैः श्रीमन्-निगमान्त-महादेशिकैर् इव तत्त्व-विद्भिः 
+बहु-बिरुद-भूषितैः श्रीमद्-अभिनवदेशिकैर् अप्य् अनुगृहीतम्  
+एतं विजयं सानन्दम् अन्वविन्दम्।  
+
+सो ऽयं श्री-विजयः  
+श्री-पार्थसारथि-बलाद् विजय+++(=अर्जुनय्)+++ इव  
+विजयं समाकलयति तदीयानाम्  
+इति महान् विश्वासः।  
+
+अत्र सैद्धान्तिक-फल-पर्व-विभेदस् तु  
+सम्प्रदाय-विभेद-निबन्धनः।  
++++(तप्त-मुद्रादाव् आग्रहादि→)+++पर-विभेदः पराधीनः,  
+स च नान्तरीयकः। आस्ताम्।  
+
+तम् एतम् अपि सम्प्रदायं सम्मानयति  
+श्रीमन्-निगमान्त-महादेशिक-श्री-सूक्तिर् इव श्रीमद्-अभिनवदेशिक-श्री-सूक्तिर् अपीति  
+न पुनर्-उक्तिः।  
+महान् सन्तोषः।  
+
+परोक्तिर् हि न परोक्तिर् इति पारिशेषिको वादः  
++++(स्वसिद्धान्त-बाधिता हि परोक्तित्वम् आप्नुयात्)+++।  
+मधुरतरोक्तिर् हि  
+परान् अप्य् आनन्दयतीति  
+इयं न वाचो-युक्तिः।  
+अतो ह्य्  
+अभूवन्न् अधमर्णास् सर्वधा विजयिन  
+इति परं तत्त्वम्।
+
+समीकुर्यात् सर्वम् अपीदं  
+सर्वज्ञः स भगवान् श्रीनिवास  
+इति निवेदयति।
+
+इति विधेयः पण्डितः वेदान्तं जगन्नाथाचार्यः  
+तिरुमल तिरुपति देवस्थान आस्थान-विद्वान्, तिरुपति
+
+२०-७-१९६४   
+
+[[P5]]
+
+---
+॥ श्रीः ॥
+## जयेन्द्र-सरस्वती - अनुमोदनम्
+
+**श्रीमत्-परमहंस-परिव्राजकाचार्य-वर्य-  
+श्रीमच्-छङ्कर-भगवत्-पाद-प्रतिष्ठित-  
+श्री-काञ्ची-कामकोटि-पीठाधिप -  
+जगद्गुरु-श्रीमच्-चन्द्रशेखरेन्द्र-सरस्वती-  
+श्री-पादादेशानुसारेण**
+
+**श्रीमज्-जयेन्द्र-सरस्वती-श्री-पादैः क्रियते नारायण-स्मृतिः।**
+
+'तर्कार्णवे'त्य्-आद्य्-उपाख्या-विख्यातैः  
+उत्तमूर्-ग्रामाभिजनैः श्री-वीरराघवाचार्यैः विरचितः,  
+आचार्य-दीप-प्रकाशक-बिरुदालङ्कृतैः श्रीनिवास-राघवाचार्यैः प्रकाशितश् च  
+वैखानस-विजय-नामा लघुर् निबन्धः प्राप्तः।
+
+नैक-कृति-कृता ग्रन्थ-कृता  
+स्वीय-कुल-दैवतस्य श्री-वेङ्कटाद्रि-निलयस्य भगवतः श्रीनिवासस्य  
+स्वीयैः साम्प्रदायिकैः मुख्यत्वेन परिगृहीतस्य  
+अर्चारूप-मूर्ति-विशेषस्य  
+
+बहोः कालाद् आचर्यमाणाम्  
+अन्यत्र च बहुत्र दिव्य-देशेषु  
+प्रायशः विशिष्टैः शिष्टैः अनुष्ठीयमानां  
+वैखानस-परिचर्या-पद्धतिं 
+
+प्रामाणिकत्वेन परमोत्कृष्टत्वेन च व्यवस्थापयितुम्  
+एषः प्रबन्धो निरमायि।
+
+स्वयं पाञ्चरात्र-प्रकाशित-पदवीं पारम्पर्येणानुसरन्न् अपि  
+सो ऽयं ग्रन्थ-कृत्  
+स-विशेषं वैखानसोक्त-परिचर्या-पद्धतिं  
+मुक्त-कण्ठं च स्वीय-निबन्धे यत् प्रशंसति,  
+तद् इदम् एकम् एव पर्याप्तं प्रमाणं  
+वैखानस-विजये वास्त्विके।+++(4)+++ 
+
+तदीयानि च वस्तु-तत्त्वावगमकानि इमानि वचांसि - 
+
+> "भगवतः पुरुषोत्तमस्य नाना-विधासु परिचर्यासु  
+> प्राणिनां भोग-मोक्ष-प्रदासु  
+> वैखानसोक्त-पद्धतिर् अप्य् अन्यतमा  
+> तत्र तत्र विशिष्ट-शिष्टानुष्ठीयमाना  
+> अत्रि-भृगु-मरीचि-काश्यप- विखनो-मुनि-मुखैर् अनेकैर् महर्षिभिः  
+> प्रचारम् आपादिता पुरस्कार्यैव", 
+
+> "क्वचिद् अवतरता पुंसा  
+> नान्य-निन्दा गुणाय", 
+
+> "वैखानस-भगवद्-अर्चन-पद्धति-गौरवोक्तिर् अपि  
+> स्वस्य विष्णु-समर्चनैव", 
+
+> "पाञ्चरात्र-वैखानस-शास्त्रयोः समाराध्यस्य भगवतो मूर्ति-विशेषस्य  
+> नाम-भेदे ऽपि +अर्थैक्यम् अधिगम्य  
+> सामरस्यम् अनुसन्धेयम्", 
+
+> "पाञ्चरात्र-वैखानस-शास्त्रयोः [[P6]] परस्परम् अधिकारि-भेदेन  
+> अनुष्ठान-प्रकार-भेद-सत्त्वे ऽपि न दोषः,  
+> यतः अनुष्ठान-वैषम्यं न सामरस्य-विरोधि", 
+
+स्वीयाचार्य-पुरुषाणां श्री-वात्स्य-वरदार्य-गुरूणां वैखानस-पाञ्चरात्रैकरस्यानुभावी 
+
+> "आमोदे भुवने प्रमोद उत सम्मोदे ऽपि" 
+
+इत्य्-आदि-श्लोको ऽपि +अनुभाव्यः - 
+
+> "वेदान्त-देशिकैर् अपि वैखानस-प्रामाण्यं सम्यक् स्थापितं  
+> न्याय-परिशुद्ध्यादौ" 
+
+इत्य्-आदिना।  
+वास्तविक-सामरस्य-दृष्टयस् तत्-प्रचारकाश् च विरला एव  
+एतादृशाः विद्वांसः।  
+एतादृशो विद्वान् मुक्त-कण्ठं श्लाघाम् अर्हति सहृदयानाम्।
+
+
+**कुमारमङ्गलम्**  
+**शोभकृत् फाल्गुन शुद्ध-द्वितीया**   
+**नारायण-स्मृतिः**
+
+[[P7]]
+
+---
+## पार्थसारथिः - कृतज्ञता-निवेदनम्
+श्रीः
+
+कदाचिद् अहं विद्वद्-वरेण्यान् श्री-उ.वे.-उत्तमूर्-श्री-वीरराघवाचार्य-स्वामिनः 
+
+> “तत्र भवद्भिः वैखानस-शास्त्रम् अधिकृत्य कश्चन लेखः लेखितव्यः" 
+
+इति +अप्रार्थयम्।  
+ते तु मत्-प्रार्थनाम् अङ्गीकृत्य  
+सत्यपि बहु-कार्य-व्यग्रत्वे  
+अचिराद् एव 'वैखानस-विजया'भिधानम् इमं ग्रन्थं विरच्य  
+मह्यम् अदुः। 
+
+एतेषां सर्व-शास्त्र-निष्णाततायां  
+दुरूहार्थ-विचार-निर्णय-चातुर्यादिषु च  
+पाठकानां हृदयान् एव प्रमाणी-भवितुम् अर्हन्तीति  
+नात्र मया किम् अपि वितन्यते।  
+सर्वथा ऽहम् एभ्यः अधमर्ण इति  
+मदीयां कृतज्ञतां परं निवेदयामि।
+
+यद् अत्र वैखानस-प्राशस्त्य-प्रबोधन-परे ग्रन्थे  
+प्रायशः पाञ्चरात्र-प्राशस्त्यस्यापि  
+न केवलम् आगम-प्रामाण्य--आगम-डम्बर-- पाञ्चरात्र-रक्षादि-- ग्रन्थ-प्रतिपादितया प्रक्रियया,  
+अपि तु नूतनयापि पद्धत्या निरूपणं,  
+तद् इदम् अप्रकृत-स्व-परोत्कर्षापकर्ष-प्रतिपादन-विश्रान्तम्  
+इति च केचिन् मन्येरन्।  
+नेदं तत्त्वम्। 
+
+सावधानं ग्रन्थम् इमं परामृशतां  
+वस्तु-स्थितिर् भायाद् एव।  
+पाञ्चरात्रस्य कदाचिद् अप्रामाण्य-शङ्का काचित् बभूव।  
+तद्-अपनोदनाय ब्रह्म-सूत्र-कार-प्रभृतयो ऽपि तत्र व्याप्रियन्त,  
+स्थापयाम् आसुश् च तत्-प्रामाण्यम्।+++(4)+++  
+
+ईदृशाप्रामाण्य-शङ्कावकाश-लेशस्यापि  
+वैखानस-शास्त्रे असम्भावितत्वात्  
+बहोः कालाद् आरभ्य स्थितम् अप्रकम्प्यं प्रामाण्यं  
+नापोदितुं शक्यत  
+
+इति तुल्य-बल-प्रामाण्ययोः  
+साक्षात् मोक्ष-साधन-प्रतिपादन-परयोः  
+वैखानस-पाञ्चरात्रयोः  
+पाञ्चरात्रापेक्षया वैखानसं विशिष्यतेतराम्  
+इति प्रबोधनाय  
+तत्र तत्र पाञ्चरात्र-प्रस्तावः कृतो ऽस्तीति तु तत्त्वम्।
+
+तद् इदं ग्रन्थ-कार-हृदयं  
+वैखानसस्य परम-वैदिकत्वं  
+तस्याप्रकम्प्यं प्रामाण्यम्  
+अत एव सर्वातिशायित्वं च  
+अधो निर्दिष्टैः तद्-वाक्यैर् एवावगन्तुं शक्यम्।  
+यथा -१७-१८ पुटयोः- 
+
+> “सात्त्वत-प्रक्रिया कलियुग-प्रक्रमे प्रचारं प्रापीत्य् अवगम्यते।.....  
+> वैखानसं तु..... अनाशङ्कित-प्रामाण्यं  
+> अप्रामाण्य-शङ्कन-प्रसञ्जक-वाक्य-लव-लेशेनापि विधुरं  
+> सर्व-विवेकि-समादृत-प्रामाण्यम् एव व्यजयत।  
+> अत एव शङ्कर-भाष्ये ऽपि  
+> पाञ्चरात्रस्येषद्-अंशे ऽप्रामाण्य-मानिनि, [[P8]]  
+> 
+> > भगवद्-अर्चन-पद्धति-प्रदर्शकस्य पाञ्चरात्रस्य  
+> कथम् अप्रामाण्यम्  
+> 
+> इत्य् अप्रामाण्याक्षेप-वचन-मुखेन  
+> वैखानस-प्रामाण्यस्याप्रकम्प्यत्वम् असूचि।+++(5)+++  
+> अतो वैखानसस्य वैदिकोत्तमत्वं सर्व-सम्प्रतिपन्नम्"। 
+
+एवं ग्रन्थावसाने ३७ पुटे - 
+
+> "एवम् अपि वैष्णव-परम्परा-मात्रेण  
+> विखनो-मुनि-प्रभृति-सेव्यमानं  
+> वैष्णव-बलिना गर्भत एव वैष्णव-भूतानां सङ्घ एव सम्प्राप्त-प्रचारं  
+> चत्वारिंशत्-संस्काराविशेषेण आवश्यकतया विष्ण्व्-अर्चन-विधायकं  
+> अत एव उपादेयानुपादेय-विवेक-- श्रम-प्रसक्त्य्-अभावाद् अक्षोभानुष्ठेय-सर्वम्,  
+> उपनयन-प्रभृति-समिदाधानवत् तद्-अनुष्ठान-नैर्भर्य-दर्शकं,  
+> अत्रि-भृगु-मरीचि-कश्यपाख्यानेक-महर्षि-प्रचारितत्वे ऽप्य् अप्राप्त-मिथः-विरोधं,  
+> 
+> सर्व-प्रजा-योग-क्षेम-दृष्ट्या सर्व-फल-प्रसावकत्वेन  
+> मोक्ष-मात्र-पराणां तद्-अनुकूलत्वेन च निबद्धं  
+> श्रूयमाण-वेद-शाखानुसारि वैदिक-मन्त्रैक-साध्यतया सर्व-प्रतिपादकं सत् श्रूयमाण-वेद-वैशद्य-वहं,  
+> सर्व-वर्णाश्रम-धर्माणाम् अपि भगवद्-आराधनतां सम्यग् अवगमयत् परमं शास्त्रं वैखानसम्  
+> इति वस्तु-स्थितिर् इयं  
+> तत्त्व-रुचिभिर् अमत्सरम् अधिगम्येति।" 
+
+इत्य्-आदयः वैखानसस्येतरापेक्षया विशिष्ट-वैलक्षण्यं प्रतिपादयन्तीति स्पष्टम्।  
+किम् अत्र विस्तरेण।
+
+तुष्यतु पक्षे 'प्रायेण सामग्र्य-विधाव्' इति महा-कवि-सूक्तिः स्मारिता भवतीति सर्वम् अनवद्यम्।
+
++++(प्रायेण सामग्र्यविधौ गुणानां पराङ्मुखी विश्वसृजः प्रवृत्तिः ॥)+++
+
+ग्रन्थम् इमं मुद्रणार्थ-द्रव्य-व्यय-भरं कृत्स्नम् ऊह्य  
+मुद्राप्य प्रकाशितवतां  
+सर्वदा लोक-कल्याण-कर्म-करणेन “कल्याणमय्यङ्गार्" इत्य्-अन्वर्थ-नाम-भाजाम्,  
+'आचार्य-दीप-प्रकाशके'ति सार्थक-बिरुद-भूषितानां  
+श्री-उ.वे.-पि.बि.-श्रीनिवास-राघवाचार्य-महोदयानां विषये  
+सर्वदा सर्वधा चाहं कृतज्ञताम् आविष्कुर्वन्  
+दया-देव्या आलिङ्गितः श्री-श्रीनिवासः  
+तेभ्यो निरन्तरं सर्व-कल्याण-प्रदो भूयाद् इत्य् आशासे।
+
+इति
+सुधी-जन-विधेयः  
+**आकुलमन्नाड्व्-आर्.-पार्थसारथि-भट्टाचार्यः**     
+तिरुपति १८-७-१९६४
+
+[[P9]]
+
+
+## रामस्वामी - FOREWORD
+First Edition  
+**FOREWORD**
+
+**Srimate Nigamanta Maha Desikaya Namah**  
+**Sri Srinivasa Parabrahmane Namah.**
+
+My esteemed friend Acharyadeepaprakasaka Sriman U.Ve. P.B. Srinivasaraghavacharya Swamy, alias Sriman Kalyanam Iyengar Swami of Tirupati, the publisher of this fine brochure "Vaikhanasavijaya" from the pen of a very eminent scholar, has laid a command on me to write a Foreword to it. His command issued to me in this sacred month of Margasira has impelled me to disregard my own utter incompetence and unworthiness for the task. That is my only apology for writing this Foreword.
+
+Sage Vikhanas, who was the founder of the system, and promulgator of the Vaikhanasa Sootras on which is based the Vaikhanasa Agama, is regarded as Lord Narayana Himself. Based on those Sootras of Vikhanas, four Samhitas sprung up, Atri, Kasyapa, Mareechi and Bhrigu being the authors of those respective Samhitas. 
+
+This Vaikhanasa Agama like the other Agama Pancharatra, is a Vaishnava Agama and extols the efficacy of Archana or worship of the Moorta or Image of Maha Vishnu as the highest form of worship of the Lord. In one sense it may be said that Vaikhanasas lay greater stress and emphasis on the potency of Archa-aradhana than even the votaries of Pancharatra. 
+
+As pointed out at page 15 et seq of the book, the term Vaikhanasa finds a place in the Vedas and the Upanishads. The Vaikhanasa system has got its roots more firmly in the Vedas than even Pancharatra. While Acharya Sankara has doubted the authority of Pancharatra in his Sootrabhashya, he has not questioned the authority of the Vaikhanasa system. Thus the Vaidikottamatvam of the Vaikhanasa system is accepted on all hands (p.18). [[P10]]
+
+Notwithstanding the foregoing, the great Vaishnava Acharyas have not noticed in their works this system as much as they have the other system of Pancharatra. I do not know if I am right in stating that there is no reference at all to this system in any of the nine works of Sri Ramanujacharya. That does not of course mean that great Acharya was not aware of it or had not great regard for it, any more than one can say that because there is no reference to the Divya Prabandhas of the Alwars in Ramanuja's works therefore he was not aware of them or had not much regard for them.+++(4)+++ 
+
+Vedanta Desika the illustrious successor to Ramanuja in the heirarchy who closely followed Ramanuja has dealt with Vaikhanasa Agama in several of his works such as Nyayaparisuddhi, Sri Pancharatra Raksha, Satcharitra Raksha and so on. 
+
+In his beautiful Stotra "Saranagati Deepika" sung by him in praise of Lord Deepaprakasa, the presiding Deity of his birth place in Kanchi, Desika has equated Vaikhanasa with Pancharatra thus:
+
+> "Tvaam Paancharaatrika-nayena prithag-vidhena  
+> Vaikhaanasena cha pathA niyataadhikaaraah"
+
+By referring to the one or the other in the alternative he has shown how the two systems are of equal validity.
+
+With all that, there has been a need for a compendious treatise on the Vaikhanasa system and our great and revered Acharya, Srimad Ubhaya Vedanta Vidwan Uttamoor Veeraraghavacharya Swamy has very ably supplied that need by writing out his excellent treatise about this System.
+
+Vedanta Desika had given to us Sri Pancharatra Raksha and our Abhinava Desika has now given to us a Vaikhanasa [[P11]] Raksha, only he has modestly named it as Vaikhanasa vijayah.+++(5)+++ 
+
+In the 38 pages of this book he has brought out the greatness of the system, its chief tenets, its conception of tattva, hita and purshartha, the peculiar place that the adherents of this system occupy among the vaishnavits, taking care at almost every point to compare and contrast with the better known Pancharatra system. 
+
+Only a scholar of his eminence can produce a consise and compact treatise like the present one on such a topic. Any words of praise from me about this great Acharya who is the recipient of the President's Award will be like holding a candle light to make the sun visible.
+
+The Acharya's Ishta Devata is Lord Srinivasa of Tiruvengadam. That Lord reveals in the name "Vaikahanasa-muni-sreshta Poojitaya" uttered daily in His Presence during Archana. Vaikhanasa Vijaya is therefore a fitting tribute to the great system employed in His worship paid by one of his great devotees, whom the world today looks up to for light and guidance in matters relating to philosophy and religion.
+
+**D. RAMASWAMY,**  
+**MADRAS-7,**          
+**Advocate**             
+**"TOOMANI"**  
+**24.12.63** 
+
+[[P12]]
+
+## श्रीवत्साङ्काचार्यः - भूमिका
+**(महामहोपाध्यायः श्रोत्रियम् पैयम्बाडि. चेट्टलूर् वासुदेव-श्रीवत्साङ्काचार्यः)**
+
+### उभयार्हणीयता
+अस्मद्-आचार्यैर् जगद्-विख्यातैर् अभिनव-देशिकैः श्री-वात्स्य-वीरराघवार्य-महादेशिकैर् अनुगृहीतेषु ग्रन्थ-रत्नेषु  
+वैखानस-विजयो ऽप्य् एकः।  
+श्रीमद्-विशिष्टाद्वैत-सिद्धान्तावलम्बिषु विद्वद्-वरेण्येषु पाञ्चरात्रावलम्बनं  
+श्रीमन्-नाथमुनि-मिश्र-कालाद् आरभ्य संलक्ष्यते।  
+एवं वैखानस-ग्रन्थानां प्रमाणत्वेनोदाहरणम् अपि  
+क्वचित् क्वचिद् दृश्यते।  
+श्रीमन्-निगमान्त-महा-गुरुभिः श्री-पाञ्चरात्र-विषये इव  
+श्री-वैखानसागम-विषये ऽपि ग्रन्थेषु विचारः प्रवर्तितः।  
+श्री-वैष्णवागमाः द्विविधाः - पाञ्चरात्रं वैखानसम् इति।  
+नेत्र-द्वयम् इवागम-विभाग-द्वयम् अपि विशिष्टाद्वैतिनाम्।  
+
+अत्र 
+
+> “बहुधा ह्य् आगमैर् भिन्नाः  
+> पन्थानः सिद्धि-हेतवः।  
+> त्वय्य् एव निपतन्त्य् ओघाः  
+> जाह्नवीया इवार्णवे" 
+
+इति महा-कवेः कालिदासस्य वचनं  
+(रघुवंशे दशम-सर्गे देवैः कृतायां भगवत्-स्तुताव् अयं श्लोकः)  
+नूनं पाञ्चरात्र-वैखानस-रूपागम-विभाग-द्वयम् अभिप्रेत्यैव प्रवृत्तम्  
+इत्य् अभ्युपगमे  
+न किञ्चिद् असाङ्गत्यम्। 
+
+पुरी-जगन्नाथ-क्षेत्रे, गुरुवायुपुरे श्री-कृष्ण-क्षेत्रे, पण्डरीपुरे पाण्डुरङ्ग-क्षेत्रे  
+अन्यत्रापि प्रसिद्धेषु श्री-विष्ण्व्-आलयेषु  
+केनापि +आगम-मार्गेण  
+(अत्र सर्वत्र न वैखानस-पाञ्चरात्रागमयोः क्रमः आदृतः) भगवत्-पूजा निर्वर्त्यते।  
+तत्रापि कालिदास-श्लोक-दिशा व्याख्या कार्या।  
+
+किं बहुना?  
+शाक्त-शैवागमादि-रीत्या देवतान्तराराधनम् अपि   
+तत्-तद्-देवता-कञ्चुकस्य भगवतः समाराधनम् एवेति  
+कालिदासो ऽभिप्रैति।  
+आमनन्ति खलु- 
+
+> "आकाशात् पतितं तोयं  
+> यथा गच्छति सागरम्।  
+> सर्व-देव-नमस्कारः  
+> केशवं प्रति गच्छति" 
+
+इति। सरित्-सागर-रूपोपमैव कालिदासेनापि +अत्र श्लोक उपात्तेत्य् अवधेयम्।  
+
+### प्रामाण्य-शङ्काभावः
+तत्र वैखानस-विषये "प्रमाणं वा एतत्" इति चर्चैव नोत्पन्ना;  
+यतः वैखानस-सूत्रस्य प्रचारे विद्यमानत्वात्,  
+आपस्तम्बादिभिर् अपि याजुष-कल्प-सूत्र-कारैः  
+पौण्डरीक-कुण्ड-विधान-विषये वैखानस-सूत्रस्य प्रमाणत्वेनादृतत्वात्।+++(4)+++
+
+पाञ्चरात्र-विषये विचारः  
+बहोः कालाद् आरभ्य वर्तते एव।  
+तदा तदा विद्वद्भिः पाञ्चरात्र-प्रामाण्य-विषये ग्रन्था आरचिताः।  
+आगम-प्रामाण्यस्य +अन्ते विद्यमानेन
+
+[[PI]]
+
+> “तत्-तत्-कल्पित-युक्तिभिः शकलशः कृत्वा यदीयं मतं  
+> यच्-छिष्यैर् **उदमर्दि** सात्त्वत-मत-स्पर्धावताम् उद्धतिः।  
+> यच्-चेतः सततं मुकुन्द-चरण-द्वन्द्वास्पदं वर्तते  
+> **जीयान्** नाथ-मुनिः स्व-योग-महिम-प्रत्यक्ष--तत्त्व-त्रयः॥"
+
+इति श्लोकेन ज्ञायते  
+श्रीमन्-नाथ-मुनि-शिष्य-वर्गेषु  
+बहवः श्री-पाञ्चरात्रागम-प्रामाण्य-संस्थापक-ग्रन्थ-निर्मातार आसन् इति।+++(4)+++  
+श्रीमन्-नाथ-मुनीनां पौत्राः शिष्य-परम्परागताश् च श्रीमद्-यामुन-मुनयः  
+श्री-पाञ्चरात्र-प्रामाण्यार्थम्  
+आगम-प्रामाण्य-नामकं ग्रन्थं निर्ममुः;  
+न केवलम् एतावत् -  
+एकायन-शाखाया अपौरुषेयत्व-स्थापकं काश्मीरागम-प्रामाण्याख्यं ग्रन्थम् अपि  
+स्व-ग्रन्थे प्रास्तौषीद् आचार्यो ऽयम्।  
+स च ग्रन्थ एतद्-आचार्य-कर्तृक एवेति च कश्चन वादः  
+त्रिंशत्-संवत्सरेभ्यः प्राक् केनापि +उपक्षिप्तः,  
+अस्माभिः स-प्रमाणम् अन्य-कर्तृक एवेति संस्थाप्य  
+वाङ्-मुख-रूपेण प्रत्य् उत्तरितश् च।  
+
+आस्ताम् एतत्।  
+श्रीमन्-निगमान्त-गुरु-चरणानां काले  
+पुनर् अपि प्रकारान्तरेण पाञ्चरात्रागमानां प्रामाण्यम् अधिकृत्य विवादो  
+ऽद्वैतिभिर् धूली-प्रक्षेप-न्यायेनोपक्रान्तः,  
+सम्यग् आचार्यैर् निराकृतश् च  
+श्री-पाञ्चरात्र-रक्षा-ग्रन्थ-द्वारा। 
+
+> एवं तत्तत्-कालेषु पाञ्चरात्रागम-विषये एवाक्षेपः कुतः?  
+
+इत्य् अत्र  
+अस्मद्-आचार्या एवम् उल्लेखम् अभ्यधुः-
+
+> कस्मिंश्चित् त्रेता-युगे  
+> अयोध्यायाः श्री-विभीषणेन श्री-रङ्गनाथः लङ्कां प्रति निनीषुणा  
+> श्री-राम-भद्रात् स्वीकृतः  
+> कारणान्तर-वशात् भगवत्-सङ्कल्पम् अन्यथा विद्यमानं विज्ञाय  
+> श्री-रङ्ग-क्षेत्रे प्रतिष्ठापित  
+> इति च श्री-पारमेश्वरादिषु संहितासु स्पष्टम्,  
+> श्री-पद्म-पुराणादिषु च।  
+> 
+> उत्तर-देशे श्रीमतो रङ्गनाथस्यार्चनादिकं पाञ्चरात्रागम-रीत्या आसीद् इति  
+> अद्यापि तद्-आलये पाञ्चरात्रिक-रीत्या प्रतिष्ठार्चनादीनां दर्शनेन ज्ञायते।  
+> 
+> इदं प्रथमं दक्षिण-देशे पाञ्चरात्रागम-प्रस्तावः तत आरभ्याभूत्।  
+> ततः पूर्वतनात् कालात् प्रभृति प्रसिद्धेषु  
+> श्री-वेङ्कटाद्रि--श्री-पार्थसारथि-क्षेत्र (तिरुवल्लिक्केणि) प्रभृतिषु श्री-वैखानसागमानुसारिणा प्रतिष्ठार्चनादिकं प्रचाल्यमानम्,  
+> अद्याप्य् अनुवर्तमानं दृश्यते।  
+> प्रायो जनाः नूतन-विधया परिष्करणे,  
+> नव्यस्य मार्गस्य  
+> (तस्य प्राचीनत्वे ऽपि  
+> +अत्र देशे इदं प्रथमं प्रविष्टस्य मार्गस्य) आश्रयणे च  
+> विमनायमाना भवेयुः।  
+> अतः "नूतनो ऽयं मार्गः प्रमाण-भूतो वा?" इति विपश्चित्सु विचारः स्वयम् एवोदेति।  
+> तद् एव पाञ्चरात्र-प्रामाण्य-स्थापने निदानम् 
+
+इति।+++(5)+++
+
+एतादृशी रीतिः श्री-वैखानसागमानां विषये कदापि नोत्पन्ना।  
+अत एव वैखानस-प्रामाण्य-स्थापनार्थं  
+ग्रन्था न विद्वद्भिर् निरमायिषत।  
+वैखानस-सूत्रस्य  
+परिमितैर् एव [[PII]] द्विजैः परिगृहीतत्वात्,  
+इतर-सूत्र-निष्ठानां सार्वत्रिकवद् अत्रादर्शनात्,  
+प्रतिनियताधिकारिकस्यास्य कथं प्रामाण्यम्?  
+इत्य् आशङ्काम् अपाकर्तुं  
+श्री-वासुदेव-स्वामिभिः श्री-वैखानस-प्रामाण्य-प्रतिष्ठापको ग्रन्थ आरचित  
+इति श्री-पाञ्चरात्र-रक्षा-प्रथमाधिकारे आचार्यैर् अभिहितम्।  
+तत्रत्या आचार्य-सूक्तय एवम्-
+
+> “...प्रसिद्ध-प्रामाण्ययोः परिग्रह-प्राचुर्यवतोः  
+> प्रसिद्धतरेषु श्री-रङ्ग--श्रीमद्-वेङ्कटाद्रि--श्री-हस्ति-शैल-- वृषभ-गिरि-प्रभृतिषु पारम्पर्येण प्रवृत्तयोः  
+> व्यासादि-निबद्ध-- श्री-वैष्णव-धर्म-शास्त्र-- कर्म-काण्डादिषु  
+> 
+> > “कथं त्वम् अर्चनीयो ऽसि?  
+> मूर्तयः कीदृशास् तु ते?।  
+> वैखानसाः कथं ब्रूयुः?  
+> कथं वा पाञ्चरात्रिकाः?॥  
+> 
+> > श्री-भगवान् उवाच-
+> 
+> > शृणु पाण्डव तत् सर्वम्  
+> अर्चनाक्रमम् आत्मनः।  
+> स्थण्डिले पद्मकं कृत्वा  
+> चाष्ट-पत्रं स-कर्णिकम्॥
+> 
+> > अष्टाक्षर-विधानेनाप्य्  
+> अथवा द्वादशाक्षरैः।  
+> वैदिकैर् अथवा मन्त्रैर्  
+> मम सूक्तेन वा पुनः॥
+> 
+> > स्थापितं मां ततस् तस्मिन्  
+> अर्चयित्वा विचक्षणः।  
+> पुरुषं तु ततः सत्यम्  
+> अच्युतं च युधिष्ठिरः॥
+> 
+> > अनिरुद्धं च मां प्राहुः  
+> वैखानस-विदो जनाः।  
+> अन्ये त्व् एवं विजानन्ति  
+> मां राजन्! पाञ्चरात्रिकाः।  
+> वासुदेवं च राजेन्द्र!  
+> सङ्कर्षणम् अथापि वा।  
+> प्रद्युम्नं चानिरुद्धं च  
+> चतुर्-मूर्तिं प्रचक्षते॥
+> 
+> > एता अन्याश् च राजेन्द्र!  
+> सञ्ज्ञा-भेदेन मूर्तयः।  
+> विद्ध्य् अनर्थान्तरा एव  
+> माम् एवं चार्चयेद् बुधः॥"
+>
+> इत्य्-आदिभिः  
+> वैष्णव-शास्त्र-भेदत्वेन सम-परिपठितयोः  
+> वेदाविरुद्धयोः  
+> भगवद्-यामुन--वासुदेव-स्वामि-प्रभृतिभिः स्थापित-प्रामाण्ययोः  
+> अविशेष-वैष्णव-समय-परिग्रहयोः  
+> श्रीमत्-पञ्चरात्र-वैखानस-शास्त्रयोः द्वयोः....." [[P III]]
+
+इति। 
+
+एतेन कियद् गौरवम् आचार्याणाम् उभयोर् आगमयोर्  
+इति सावधानैर् विभाव्यम्।  
+
+### शब्दे प्रशस्ततरता
+किञ्चात्र  
+प्रथमं श्री-वैखानस-शास्त्रस्य भगवता प्रशंसनं,  
+तत्रत्य-मूर्ति-भेदाः इत्य्-आदीनां प्रपञ्चनम् अपि  
+विशेषतो ऽवधातव्यम्। +++(5)+++  
+एतेनैव श्री-वैखानस-शास्त्रस्य +अभ्यर्हितत्वम् अपि सूचितम्।
+
+> "विखनसा अर्चितो विश्व-गुप्तये  
+> सख उपेयिवान् सात्त्वतां कुले" 
+
+इत्य्-अत्रापि  
+प्रथमं श्री-विखनसा अर्चितत्वं भगवतः प्रतिपाद्य,  
+तस्यैव परमात्मनः सात्त्वतां कुले ऽवतारो ऽभिहितः श्री-शुकेन।  
+सात्त्वताः = वासुदेव-सङ्कर्षण-प्रद्युम्नानिरुद्धाः  
+इति व्यक्तं पाञ्चरात्रिक-संहितासु।+++(4)+++  
+इतो ऽपि वैखानसस्य शास्त्रस्य प्राथम्यं सुदृढम्।
+
+### नियताधिकारे ऽपि प्रामाण्यम्
+> तर्हि वैखानस-सूत्रानुसारिणां नियमेन श्री-वैष्णवत्वं,  
+लोके क्वचिद् एव तद्-अनुसारिणां स्थितिः,  
+वैष्णवेतरैर् अपरिगृहीतत्वं तत्-सूत्रस्य  
+इत्य्-अत्र किं निदानम्? 
+
+इति न आशङ्कनीयम्।  
+अस्य +आक्षेपस्य समाधिर्  
+आचार्यैर् एव न्याय-परिशुद्धौ शब्दाध्याय-द्वितीयाह्निके ऽभिहितः। 
+
+तद्-यथा-
+
+> “तत्र तावत् कल्प-सूत्रं नाप्रमाणम्,  
+> इतरवद् एव कल्प-सूत्रत्वात्।  
+> तत्-कर्तुश् च कल्प-सूत्र-कारत्व-प्रसिद्धेः वेदाविरुद्धत्वात्,  
+> वैदिक-मन्त्रैर् एव सकल-कर्म-विधानात्,  
+> सूत्रान्तराणाम् अपि कुण्ड-सन्निवेश-लक्षणादिषु क्वचित् क्वचित् तद्-उपजीवनात्,  
+> वर्णाश्रम-धर्माणाम् अनुकूलं नारायण-परत्व-प्रतिपादनादेर् अपि  
+> सत्त्व-मूलत्वेन प्रामाण्यैक-हेतुत्वात्,  
+> 
+> "हरिम् एव स्मरेन् नित्यं  
+> कर्म-पूर्वापरेष्व् अपि”,  
+> “ध्यायेन् नारायणं देवं  
+> स्नानादिषु च कर्मसु" 
+> 
+> इत्य्-आदिना शौनकादिभिर् अपि तथैव विधानात्,  
+> वंश-परम्परया च वैखानसैः परम् अधीयमानतया  
+> विप्लवस्यानवकाशात्" - 
+
+इति।
+
+अत्र 'सत्त्वं विष्णु-प्रकाशकम्',  
+
+> 'जायमानं हि पुरुषं  
+> यं पश्येन् मधुसूदनः।  
+> सात्त्विकः स तु विज्ञेयः  
+> स वै मोक्षार्थ-चिन्तकः', 
+
+> 'सत्त्वात् सञ्जायते ज्ञानम्' 
+
+इत्य्-आद्य्-अनुसारेण  
+"सत्त्व-मूलत्वेन" इत्य् आचार्यैर् अभिहितम्॥ 
+
+मनुर् अपि स्व-स्मृतौ नारायणम् एव प्रास्तौषीत्,  
+नान्यान् देवान्।  
+अतः प्राचीनैः परमर्षिभिः परमात्मत्वेन  
+भगवत एव निर्धारणात्  
+वैखानस-सूत्रेषु  
+श्री-विष्णोः परत्वेन ग्रहणं,  
+तद्-अनुगुणं पूजार्चनादि-निरूपणं च  
+"हेम्नः परमामोदः" इति न्यायम् एवानुसरति। 
+
+### सूत्रान्तरोपजीवनम्
+तैत्तिरीय-संहितायाः सूत्र-काराः आपस्तम्ब-बोधायन-सत्याषाढ- हिरण्यकेशि-भरद्वाज-प्रभृतयः [[PIV]] अष्टाधिकाः सन्ति।  
+तेषु विखनस्-सूत्रम् अप्य् एकम्।  
+
+### सङ्ख्या
+आपस्तम्ब-सूत्रस्यैव प्रायेण परिग्रहो दृश्यते।  
+तदनु बोधायन-सूत्रस्य।  
+सत्याषाढ-हिरण्यकेशि-भरद्वाज-सूत्राणाम् अनुयायिनो ऽतीव विरलाः।  
+तत् कुतः?।  
+तद्वद् एव प्रकृते ऽपि भवितुम् अर्हति।+++(5)+++  
+न तावता ऽप्रामाण्यम्।  
+
+### प्राचीनता
+प्रत्युत पूर्वोक्त-दिशा पौण्डरीकादिष्व् आपस्तम्ब-प्रभृतिभिर् अस्योपादानात्  
+आपस्तम्ब-सूत्रापेक्षयापि प्राचीनत्वम् एव हि सिद्ध्यति।  
+उपजीव्यापेक्षयोपजीवकस्य +आर्वाचीनत्वं हि लोक-वेदोभय-सम्मतम्। 
+
+किं बहुना?  
+शुक्ल-यजुर्वेदीयं याज्ञवल्क्य-ब्राह्मणम् अवर-कालिकम् इति स्पष्टम् अभिहितं कात्यायनेन -  
+
+> "याज्ञवल्क्यादिभ्यः प्रतिषेधो ऽवर-कालत्वात्" 
+
+इति। स्पष्टम् इदं 'पुराण-प्रोक्तेषु ब्राह्मण-कल्पेषु' (४-३-१०५) इत्य् अत्र महा-भाष्ये।  
+तद्वद् अत्र न कुत्राप्य् अर्वाचीनत्वम् अस्य सूत्रस्याभिहितम्।
+
+### दीक्षाधिकार-सङ्कोचः
+
+इयान् विशेषः - पाञ्चरात्र-ग्रन्थेषु भगवत्-पूजार्था दीक्षा इतरेषाम् अपि -  
+कुल-क्रमागत-पाञ्चरात्र-शास्त्रानुसारि-व्यतिरिक्तानाम् अप्य् अभ्युपगता,  
+वर्तते च आचारे।  
+अत्र वैखानसागम-विषये एवं नाङ्गीक्रियते,  
+कुल-क्रमागतैस् तैर् एव आलयादिष्व् अर्चा-विधानम् अनुमतं,  
+नान्येभ्यो ऽर्चादि-दीक्षोपदिश्यते इति,  
+अयं च क्रमः शैवागम-दीक्षितैर् अप्य् अनुपाल्यते  
+इत्य् अतो नायं दोषः। +++(5)+++
+
+### प्रतिष्ठा-विधानम्
+इदम् अत्रावधेयम् -  
+
+> प्रत्यक्ष-श्रुतिषु कुत्रापि प्रतिष्ठार्चनादीनाम् अश्रवणात्,  
+तद् आधारी-कृत्य प्रवृत्तम् इदं शास्त्रं  
+कथं प्रामाण्यम् अर्हति? 
+
+इति प्रश्नः।  
+तद् इदम् उक्तं पूर्व-पक्ष-सिद्धान्त-रूपेण आचार्यैर् एव पर-मत-भङ्गे-
+
+> “कर्षणादि-प्रतिष्ठान्त-क्रिया-कलापानाम् उपरि  
+> प्रतिपादितानां चर्या-विशेषाणाम् अप्य् अद्यात्र उपलभ्यमानेषु वेदेषु  
+> मूलं न दृश्यते चेद् अपि -  
+> प्रतिषेध-वाक्यानाम् अभावात्  
+> कल्प-सूत्रादि-प्रतिपादित-धर्म-विशेषाणाम् इव मूल-कल्पना सुकरा।  
+> अयम् अर्थः  
+> 
+> > 'श्रुति-मूलम् इदं तन्त्रं  
+> प्रमाणं कल्प-सूत्रवत्' 
+> 
+> इत्य् अस्मिन्न् एव शास्त्रे प्रतिपादितम्" 
+
+इति।
+
+श्री-पाञ्चरात्रागम-विषये प्रस्तुतो ऽप्य् अयं विचारः तुल्य-न्यायाद् अत्रापि सङ्गच्छते।  
+अष्टका-श्राद्धादि-विषये मीमांसकैर् एवम् एव निर्धारितम्।  
+'यां जनाः प्रतिनन्दन्ति' इति मन्त्रस्य श्रवणात्,  
+अस्याष्टका-श्राद्ध-करण-मन्त्रत्वेन ब्राह्मणादिषु स्पष्टं विनियोगाश्रवणे ऽपि  
+श्रुति-मूलत्वं कुमारिल-प्रभृतिभिर् अभिहितम्।
+
+[[PV]]
+
+तद्वद् अत्रापि। 
+
+#### भक्त-प्रतिष्ठा श्रौतता
+> किञ्च, "तस्माद् आत्मज्ञम् अर्चयेद् भूति-कामः" इति श्रुतिषु दृश्यते।  
+आत्मज्ञानां भगवद्-भक्तानां दिव्य-सूरीणाम् आचार्याणाम् अपि  
+प्रतिष्ठार्चनादिकम् अनेन वाक्येनाभ्यनुज्ञातम् इति वस्तु-स्थितौ स्थित्यां  
+कथं भगवत्-प्रतिष्ठार्चनादीनाम् अश्रौतत्वं ब्राह्मण-गर्दभो मन्यते?  
+
+इति सुधियो विभावयन्तु।  
+तद् एतत् भक्त-प्रतिष्ठार्चनादिकं न केवलं वैष्णवेषु,  
+वैष्णवेतरागमानुयायिष्व् अपि दृश्यते। 
+
+> > "आदि-भक्तानाम् अनन्त-गरुडादीनाम् इच्छावतार-भेदा इमे (=भूत-सरो-वेताल-- विष्णु-चित्त-- शठजित्-प्रभृतयः)  
+> 
+> इति पुराण-प्रसिद्धम्;  
+तेन तेषां प्रतिष्ठार्चनादिकं  
+राम-कृष्णादि-भगवद्-अवतारादीनाम् इव इति भक्त-प्रतिष्ठा-शास्त्रानुसारेण निर्णेतव्यम्"  
+(अलेपक-भङ्ग-वादे शत-दूषण्याम् आचार्याः) 
+
+इत्य् आचार्य-श्री-सूक्तिर् इहानुसन्धेया।  
+अतो भगवतस् तद्-भक्तानां च प्रतिष्ठार्चनादिकं श्रुति-स्मृति-सिद्धम् एव।
+
+#### प्रतिमा
+'न तस्य प्रतिमा अस्ति'  
+इति श्रौत-वाक्यस्य  
+भगवन्-मूर्ति-निषेधे न तात्पर्यम्;  
+अपि तु प्रतिमा = उपमा इत्य् अर्थः। +++(5)+++
+
+> "न तत्-समश् चाभ्यधिकश् च दृश्यते",  
+
+> "न त्वत्-समो ऽस्त्य् अभ्यधिकः कुतो ऽन्यो लोक-त्रये ऽप्य् अप्रतिम-प्रभाव" 
+
+इत्य्-आदि-समानार्थकम् इदं वाक्यम्।  
+अत एव गीतायां “अ-प्रतिम-प्रभाव!”  
+इति श्रौत-प्रतिमा-शब्द-व्याख्यानम्  
+इत्य् अप्य् अवगन्तव्यम्। 
+
+'अश्नामि प्रयतात्मनः' इत्य् उक्तं गीतायाम्।  
+अशनं नाम गल-बिलाधस्-संयोग-रूपो व्यापारः।  
+स च मूर्तिं विना न शक्यः।  
+अतः स-मूर्ताराधनम् एव गीतोपदिष्टम्।  
+
+एवं 
+
+> "श्रवणं कीर्तनं विष्णोः  
+स्मरणं पाद-सेवनम्” 
+
+इत्य् अत्राप्य्  
+अपरिच्छिन्नस्य सर्व-गतस्य दिव्यात्म-स्वरूपस्य स्मरणासम्भवात्  
+सहोपात्त-पाद-सेवन-शब्द-साहचर्याच् च स-मूर्तोपासनम् एव धर्म-शास्त्र-कार-सम्मतम्। 
+
+> “याः क्रियाः सम्प्रयुक्ताः स्युर्  
+एकान्ति-गत-बुद्धिभिः।  
+ताः सर्वाः शिरसा देवः  
+प्रतिगृह्णाति वै स्वयम्”  
+(भारतम्), 
+
+> “मद्-अर्चा-स्थापने श्रद्धा  
+स्वतः संहृत्य चोद्यमः”  
+(भागवतम्) 
+
+इत्य्-आदिषु  
+ऋषिभिर् अयम् एव पन्थाः स्पष्टम् अभिहितः।  
+विशिष्य वैखानस-शास्त्रोक्त-प्रकारेण  
+भगवद्-अर्चनं मनुना स्पष्टम् उक्तम्-
+
+> “काल-पक्वैः स्वयं शीर्णैः  
+वैखानस-मते स्थितैः”  
+(मनु. ६.२१) 
+
+इति।
+
+वानप्रस्थ-विचारावसरे  
+बोधायनः स्पष्टम् एवम् आह- 
+
+> "वानप्रस्थो वैखानस-शास्त्र-समुदाचारः"  
+(बो.धर्म-सूत्रे) 
+
+इति।
+
+### वैष्णव-मात्रता
+तद् उपरि कश्चन क्षुद्रोपद्रवः -  
+
+> वैखानसानां विप्राणां विष्णु-भक्तत्वेनैव दर्शनात् [[PVI]]  
+देवतान्तर-सम्बन्ध-वर्जनात्  
+कथम् एष्व् आश्वासः? 
+
+इति।  
+तस्य समाधानम् आचार्यैर् एवाभिहितम् 
+
+> "समान-शीलैः सह वासो न दोषाय" 
+
+इति कपिलानुशिष्टस्य कैमुत्येन  
+गृहस्थादिष्व् अपि मोक्षार्थिषु तुल्य-प्रसरत्त्वात्। 
+
+आमनन्ति च बह्व्-ऋचाः- 
+
+> "नेदं-विद् अनिदं-विदा समुद्दिशेत्,  
+न सह भुञ्जीत,  
+न स-धर्मादिः स्यात्" 
+
+इति।  
+"सर्वः स-गन्धेषु स्निह्यति" इति न्यायेन  
+नायं दोषः। 
+
+'स्थाने ऽन्तरतमः' (१-१-५०) इति सूत्रे महा-भाष्ये ऽपि स्पष्टम् अभिहितः  
+स-गन्धयोर् मिथः स्नेहः।  
+स एव न्यायो ऽत्रापि। +++(4)+++ 
+
+> "आविद्यः प्राकृतः प्रोक्तो  
+वैद्यो वैष्णव उच्यते।  
+आविद्येन न केनापि  
+वैद्यः किञ्चित् समाचरेत्॥", +++(5)+++
+
+> "अद्य प्रभृति हे लोकाः!  
+यूयं यूयं वयं वयम्।  
+अर्थ-काम-परा यूयं  
+नारायण-परा वयम्।  
+नास्ति सङ्गतिर् अस्माकं  
+युष्माकं च परस्परम्।  
+वयं तु किङ्करा विष्णोर्  
+यूयम् इन्द्रिय-किङ्कराः" 
+
+इत्य्-आदि-प्रमाण-प्रदर्शन-पूर्वकम्  
+आचार्यैर् एवात्र सुबहु-निरूपितम्।  
+
+मांस-भोजिभिः साकम् अमांस-भोजिनां सहवासाभावो यथा न दोषाय,  
+तथा ऽत्रापि  
+इत्य् अभ्युपगमनीयम्।
+
+### उदाहरण-वैरल्यम्
+> श्री-पाञ्चरात्र-शास्त्रवत्  
+अस्मात् वैखानस-शास्त्रात्  
+पूर्वाचार्यैर् असकृद् उदाहरणं कुतो वा न कृतम्? 
+
+इत्य् अन्यः प्रश्नः।  
+अत्रेदम् अवधेयम् - 
+
+विशिष्टाद्वैतिभिः अनुष्ठान-विषये बहवों ऽशाः  
+अनादि-कालाद् आरभ्यादृताः।  
+तेषां मूलं श्री-पाञ्चरात्र-संहितासु स्पष्टम् उपलभ्यते  
+इत्य् अतस्  
+तत्र भूयान् आदरः। 
+
+यथा- तप्त-चक्र-शङ्ख-धारणम्, शरणागतिः, प्रपन्न-पूर्वोत्तर--तत्-काल-कृत्यानां विवेचनम्, भगवद्-आराधन-वैशद्यम्।  
+
+श्रौतत्वे ऽपि द्वयादि-मन्त्र-स्वरूपार्थादि-विवेचनम्  
+(यथा-श्री-प्रश्न-संहितायां द्वय-मन्त्राद्य्-अक्षरोद्धार-क्रमेण विशदीकरणम्),  
+पूजा-काले घण्टायाः आघोषणम्  
+(न हि घण्टा-नादन-विषये  
+उपलभ्यमानेषु व्यास-दक्षादि-निर्मितेषु धर्म-शास्त्रेषु कल्प-सूत्रेषु वा प्रस्तावो वर्तते),  
+अभिगमनोपादानेज्या-स्वाध्याय-योग-रूपेण काल-विभागः  
+तत्-तत्-कालेषु कर्तव्यानां कर्मणां स्वरूप-निरूपणम् इत्य्-आदिकं,  
+
+श्री-विशिष्टाद्वैति-समादृतानाम् अंशानाम्,  
+विशिष्य "पञ्चधा पञ्चात्मा" इत्य् उपनिषत्सु निर्दिष्टस्य परमात्म-स्वरूप-पञ्चकस्य  
+निरूपणं 
+
+पाञ्चरात्रादि-संहितास्व् एव सुविशदम्। 
+अतो ऽत्र भूयान् आदरः। 
+
+प्राधान्येन भगवत्-पारम्यं, श्रियः परत्वं, श्री-वैकुण्ठादि-लोक-निरूपणम् इत्य्-आदिकम्  
+अत्रैव सुभिक्षम्। 
+
+गीतोपदिष्टस्य 
+
+> "अनन्याश् चिन्तयन्तो मां  
+ये जनाः पर्युपासते" 
+
+इत्य् उक्तस्य विवरणं  
+श्री-पाञ्चरात्र-ग्रन्थेष्व् एव विशदम् अभिहितम्। 
+
+[[PVII]]  
+मुमुक्षोर् देवतान्तर-परित्यागः,  
+भगवद्-एक-समाश्रयणं, तद्-अर्थं तत्-प्राप्त्यर्थं सर्व-जनीनोपायानुष्ठानम् इत्य्-आदिकं तु श्री-पाञ्चरात्र-शास्त्रेष्व् इतर-ग्रन्थापेक्षया अधिकम्। एषु बहवो विषयाः श्री-वैखानस-शास्त्रेष्व् अपि समाना इत्य् अपि स्थिते होतृ-शाखोक्त-हौत्र-परिग्रह-न्यायेन तत्-पर-शास्त्रे ऽस्मिन् अभ्यधिका इति तत्रादरः।
+
+#### मुद्राङ्कनम्
+तप्त-चक्राङ्कनस्य  
+श्री-वैखानस-ग्रन्थेषु स्पष्टम् अनुमत्य्-अभावे ऽपि  
+वैखानसीये मरीचि-ग्रन्थे मुद्रा-धारणम् अनुशिष्टम् एव।  
+यथा -  
+
+> "सुदर्शनम् इति दक्षिणे हस्ते सुदर्शन-मुद्रां धारयेत्,  
+रविर् इति वामे शङ्ख-मुद्रां धारयेत्" 
+
+इति।  
+एतेन यथा वा ऽऽनन्द-तीर्थीयैश् चन्दनाद्य्-उपलिप्त-शङ्ख-चक्रादि-धारणम् अनुष्ठीयते-  
+तद्वत् वैखानसैर् अप्य् आचारः सम्मत एव। 
+
+अद्यापि क्वचित् आलयेषु कैङ्कर्य-परैः मुद्रा-धारणम् अनुष्ठीयमानं पश्याम  
+इति वृद्धा विदाम् आसुः।  
+
+गया-क्षेत्रे विद्यमानैर् ब्राह्मणैः  
+तप्त-शङ्ख-चक्र-मुद्राया धारणं क्रियमाणं प्रत्यक्षम् अद्याप्य् अनुभूयते।  
+
+अतः पुरातन-काले ब्राह्मण-सामान्यैर् ध्रियमाणस्यास्य आचारस्य  
+क्रमेण निदानान्तरैर् ह्रासः समजनि  
+इत्य् आश्रयणे न को ऽपि विमन्येत।
+
+### शाखा-विशेषः
+#### एकायनशाखा
+श्री-पाञ्चरात्रागमानां मूल-भूता एकायन-शाखैव,  
+अस्यापि शास्त्रस्य उपलभ्यमान-वेदेष्व् एव मूलम् उपलभ्यते। 
+
+> “यं वाकेष्व् अनुवाकेषु  
+निषत्सूपनिषत्सु च।  
+गृणन्ति सत्य-कर्माणं  
+सत्यं सत्येषु सामसु”  
+
+(वचनम् इदं भगवद्-गुण-दर्पणे भट्ट-पराशर-पादैः  
+'सत्य-धर्म-पराक्रमः' इत्यत्रोपात्तम्)  
+इति वचनेन  
+वेद-व्यासेन वेद-विभजनात् पूर्वं  
+मूल-भूतायाः संहितायाः  
+वाक-निषत्-सञ्ज्ञया व्यवहार इति,  
+तद्-अनुसारिणीनां शाखानाम्  
+अनुवाकोपनिषत्-सञ्ज्ञकत्वं च स्पष्टम्।  
+एतद् एव मूलम् इति व्यपदिश्यते।  
+भगवद्-गुण-दर्पणे 'मौलाः' इत्य् असकृत् बहुत्र उपात्तो ग्रन्थः  
+एष एवेति वृद्धाः। +++(5)+++ 
+
+#### वैखानसी शाखा
+कृत-युगे धर्मो ऽविकलः पूर्णश् चतुष्-पाद् आसीत्।  
+क्रमेण युग-परिवृत्तिष्व् एकैक-पाद-हासः - इतिवत्  
+कृत-युगे श्री-विष्णुर् एक एव देवता।  
+तदानीं देवतान्तर-गन्ध एव नासीत्।  
+विद्यमानत्वे ऽप्य् अद्यत्वे इव  
+तासां देवतानां पारम्य-प्रतिपादकाः ग्रन्थाः नासन्।  
+यथा वा प्रकृति-मण्डल एव श्वेत-द्वीपे देवतान्तर-गन्धो ऽपि न, तद्वत्।  
+अत एवाचार्य-पादैः  
+"पक्षे कार्त-युगे निवेशित-पदाः" इत्य् अभिहितं श्री-पाञ्चरात्र-रक्षायाम्।  
+
+> “वेदानां व्यसनाद् अर्वाक्  
+प्राग्-रूपं मिलितं तु यत्।  
+तां तु वैखानसीं शाखाम्"  
+(वैखानस-विजये पु. २३) 
+
+इति वचनम् अप्य् अत्रार्थय् आचार्यैर् इहोपात्तम् अवधेयम्।  
+[[PVIII]]
+
+### शरणागतिः
+नवीनैर् अपि  
+श्री-लक्ष्मी-विशिष्टाद्वैत-शारीरक-भाष्य-कारैः 
+श्रीमद्-भगवद्-रामानुज-मुनि-प्रभृतिभिः प्रवर्तितस्य शरणागति-सिद्धान्तस्याभ्युपगमः  
+स्व-ग्रन्थे ऽभीष्टः समर्थितश् च।  
+अतो ऽप्य् अस्माकं वैखानसीयो ऽध्वा सुतराम् उपादेयः।  
+अत एव श्रीमन्-निगमान्त-गुरुभिः शरणागति-दीपिकायाम् - 
+
+> "त्वां पाञ्चरात्रिक-नयेन पृथग्-विधेन  
+वैखानसेन च पथा नियताधिकाराः" 
+
+इति श्लोके  
+श्री-पाञ्चरात्रिक-वैखानसाध्व-निष्ठानां परमैकान्तित्वात्  
+व्यामिश्र-देवतान्तर-सङ्कीर्ण-मिश्र-याजिभ्यो ऽमीषां शुद्ध-याजिनां वैलक्षण्य-द्योतनार्थं  
+पृथग्-विधेनेति पदम् उभयान्वयि  
+मध्यमणि-न्यायेन प्रायोजि।  
+
+एते लोक-विलक्षणाः इति प्रदर्शने नैर्भर्यम्।  
+
+अस्माभिर् अयं विषयो विशदं व्याख्यातः शरणागति-दीपिका-द्राविड-विवरणे।+++(4)+++
+
+### भगवद्-एक-निष्ठता
+> “विष्णु-देवार्चा सर्व-देवार्चा भवति" 
+
+इति वैखानस-सूत्रम्।  
+अभ्युदय-निःश्रेयसार्थिनां श्री-वैखानसानां 
+
+> “शरीरारोग्यम् अर्थांश् च  
+भोगांश् चैवानुषङ्गिकान्।  
+ददाति ध्यायिनां नित्यम्  
+अपवर्ग-प्रदो हरिः॥” 
+
+इति प्रमाणानुसारं भगवद्-एक-निष्ठत्वं गुणायैव भवति।  
+
+> "तेनैव तद्-धेतृत्वे, मध्ये किं तेन +++(देवतान्तरेण)+++" 
+
+इति न्यायेन  
+साक्षान् मिश्र-याजनं कृत्वा तस्यान्तर्यामि-पर्यन्त-भावनापेक्षया  
+साक्षात् भगवद्-याजनेनैवाभीष्ट-सिद्धिर् एतैर् आहता  
+इत्य् अत्र न वैमत्यम्।
+
+### वैखानसोदाहरणम्
+अथास्मत्-सिद्धान्त-निष्ठः  
+श्री-पाञ्चरात्रवत् श्रीमद्-वैखानस-शास्त्रम् अपि बहुत्र प्रमाणत्वेनोपात्तम्  
+इति स-प्रमाणं निरूपयामः।  
+
+श्री-पाञ्चरात्र-रक्षायां तृतीयाधिकारे - "श्री-वैखानस-शास्त्रे पठितम्" इत्य् उक्त्वोपात्ताः श्लोकाः-
+
+
+> १) “स **मस्तिष्क-प्रणामः** स्याद्  
+अञ्जलिं मस्तके न्यसेत्।  
+प्रणामः **सम्पुटः** स स्यात्  
+हृदये ऽञ्जलिम् अर्पयेत्॥
+> 
+> प्रह्वाङ्गः सम्पुटं कुर्यात्  
+सा प्रह्वाङ्ग-नमस्-क्रिया।  
+पादाङ्गुलिभ्यां जानुभ्यां  
+शिरसा चावनिं स्पृशन्॥
+> 
+> बद्धाञ्जलिर् नमस्कुर्यात्  
+स पञ्चाङ्ग उदाहृतः।  
+पादौ हस्तौ प्रसार्यैव  
+शेते भूमौ च दण्डवत्॥ [[PIX]]  
+स दण्डाङ्ग-प्रणामः स्यात्  
+प्रणामान् एवम् आचरेत्" 
+
+इति।
+
+> २. "स्थूलम् अष्ट-भुजं प्रोक्तं  
+तस्माद् एतत् त्रयं यजेत्" 
+
+इति श्री-वैकुण्ठे परमात्मनो ऽष्ट-भुजत्वम् अपि क्वचिद् दृश्यते  
+इत्य् अत्र वैखानसीयानन्दाख्य-संहिता-वचनम् उपात्तं स्तोत्र-भाष्ये।
+
+३. आनन्द-संहितायां वैखानसीयायां 
+
+> “परमात्मनः सकाशात् हिरण्मयम् अण्डम् अभवद्" 
+
+इत्य् आरभ्य  
+सर्वेषाम् अण्डानाम् उपरि सनातनं वैष्णवाण्डं प्रस्तुत्य,  
+तत्र आमोद-प्रमोद-सम्मोद-वैकुण्ठ-रूप-लोक-विशेषान् अभिधाय  
+
+> “आमोदे विष्णुः,  
+प्रमोदे महा-विष्णुः,  
+सम्मोदे सदा-विष्णुः,  
+वैकुण्ठे सर्व-व्यापी नारायणश् चासीनः"  
+
+इत्य् अभिहितम्।  
+एतद् आधारी-कृत्यैव श्रीमद्भिः "नडादूर्-अम्माल्" इति विख्यातैः श्री-वात्स्य-वरद-गुरुभिः  
+प्रातर् अनुसन्धेय-पञ्च-त्वादि-पञ्चक-स्तुतौ 
+
+> "आमोदे भुवने प्रमोद उत सम्मोदे च सङ्कर्षणं  
+प्रद्युम्नं च तथा ऽनिरुद्धम् अपि तान् संहार-सृष्टि-स्थितीः” 
+
+इत्य् अभिहितम् इति स्पष्टम्।  
+इयान् विशेषः-  
+श्री-वात्स्य-वरद-गुरुभिः श्री-वैखानस-पाञ्चरात्र-प्रतिपाद्यैक्य-विवक्षया  
+वासुदेवादि-व्यूह-पञ्चकानाम् अप्य् अत्रैवान्तर्भावः कृत इति।
+
+४. आचार्यैः परिपूर्ण-ब्रह्मानुभवाधिकरणे  
+सायुज्य-शब्दार्थ-निष्कर्षः कृतः।  
+एवं सार्ष्टिता-शब्दार्थश् च।  
+तत्र सालोक्य-सामीप्य-सारूप्य-सायुज्य-रूपेण  
+मोक्षे प्रभेदो ऽभ्यधायि-
+
+> "लोकेषु विष्णोर् निवसन्ति केचित्  
+समीपम् ऋच्छन्ति च केचिद् अन्ये।  
+> अन्ये तु रूपं सदृशं भजन्ते,  
+सायुज्यम् अन्ये, स तु मोक्ष उक्तः॥"
+
+इति श्लोकम् उपादाय।  
+नूनम् अयं श्लोकः कुत्रापि वैखानसागमे स्याद् इति तर्कयामः।  
+यतः- 
+
+> “समाराधन-विशेषात् चतुर्-विध-पदावाप्तिः -  
+सालोक्यं सामीप्यं सारूप्यं सायुज्यम् इति।  
+आमोद-प्राप्तिः सालोक्यम्।  
+प्रमोद-प्राप्तिः - सामीप्यम्।  
+सम्मोद-प्राप्तिः सारूप्यम्।  
+वैकुण्ठ-प्राप्तिः सायुज्यम्;  
+तच् च नित्यानन्दं ..... पर-ज्योतिः प्रवेशनम्"  
+
+इत्य् आनन्द-संहितायाम् अभिहितम्।  
+एतेन सायुज्यस्यैव मुख्य-मोक्षत्वम् इति न मन्तव्यम्,  
+अन्येषाम् अपि परम-पदत्वाविशेषात्।  
+विवक्षा-भेदेन चातुर्विध्यम्।  
+मोक्ष-लोके एवावान्तर-प्रघट्टका एते।
+[[PX]]
+
+नैतावता आनन्द-तारतम्यम् आनन्द-तीर्थीयाभिमतम् अत्र विवक्षितम् इति भ्रमितव्यम्,  
+सर्वत्रानन्दस्य तुल्यत्वात्।  
+आनन्दमय-विद्याया प्रिय-शिरस्त्वादि-रूपितानां प्रिय-मोद-प्रमोदानन्दानाम्, अत्रत्य-लोकानां च  
+न को ऽपि सम्बन्ध  
+इत्य् अपि विभाव्यम्।  
+स्पष्टम् इदम् अत्रैव वैखानस-विजये आचार्यैर् अभिहितं  
+सावधानैर् अवगन्तव्यम्।
+
+५. श्री-वैष्णवानां 'यज्ञो वै विष्णुः' इति श्रुति-प्रतिपादितो विष्णुः परा देवता।  
+वैखानस-शास्त्रेष्व् इतर-भगवन्-नामापेक्षया  
+विष्णु-नाम्नि भूयान् आदरः।  
+मरीचि-विमानार्चना-कल्पे  
+
+> "पञ्चानां मूर्तीनाम् आदि-मूर्तिर् विष्णुः  
+तद्-भेदाः चतस्रो मूर्तयः-  
+पुरुष-सत्याच्युतानिरुद्धाः।  
+ताः धर्म-ज्ञानैश्वर्य-वैराग्यैः  
+पादाद् अर्ध-पादाद् त्रि-पादाद् केवलाद् भिद्यन्ते प्रातिलोम्येन" 
+
+इत्य् अभिहितम्।  
+अत एव एते वैखानसाः श्री-वैष्णवेष्व् एव  
+आदि-वैष्णवाः इति प्रशस्यन्ते।+++(4)+++  
+तद्-अनु ये विष्णु-पारम्य-वादिनः  
+ते सर्वे ऽपि वैष्णवत्वेन मानिताः। 
+
+> "यज्वभिर् यज्ञ-पुरुषो  
+वासुदेवश् च सात्त्वतैः।  
+वेदान्त-वादिभिर् विष्णुः  
+प्रोच्यते, तं नतो ऽस्म्य् अहम्'  
+(विष्णु-पुराणे ५-१७) 
+
+इति पराशर-सूक्तिर् इहानुसन्धेया।  
+
+एवं 
+
+> "चतुर्भिश् च चतुर्भिश् च  
+द्वाभ्यां पञ्चभिर् एव च।  
+हूयते च पुनर् द्वाभ्यां  
+स नो विष्णुः प्रसीदतु" 
+
+इति कपर्दि-कारिकापि।
+
+६. श्रियो विभुत्वं,  
+भगवत इव हृदयायतने तस्या अप्य् अन्तर्यामिनीत्वेनावस्थानं च  
+ज्योतिर्-अधिकरण-श्रुत-प्रकाशिकायां स्पष्टम् अभिहितम्।  
+तत्रत्यानि वाक्यान्य् एवम्-
+
+> "… "इन्द्रं निचिक्युः परमे व्योमन्",  
+"इन्द्रो मायाभिः" इत्य्-आदिषु  
+परम-पुरुषस्येन्द्र-शब्द-वाच्यत्वं च सिद्धम्।  
+वामाक्षिस्था तत्-पत्नी साक्षाल्-लक्ष्मीर् एव,  
+इन्द्र-शब्द-वाच्यस्य पत्नीत्वेन प्रतीतेः।  
+तैत्तिरीयके च  
+"राड् असि, बृहती श्रीर् असीन्द्र-पत्नी धर्म-पत्नी”  
+इति इन्द्र-पत्न्याः श्री-शब्द-वाच्यत्वावगमात्।  
+किञ्च हृदय-गुहायाम् अवस्थानम् अनयोर् इह श्रूयते -  
+"तयोर् एष संस्तावो  
+य एषो ऽन्तर्-हृदय आकाशः"  
+इति।" 
+
+इति।
+
+अनेन श्रुत-प्रकाशिका-वाक्य-समुदायेन  
+भगवत इव श्रियो ऽपि हृदय-गुहावस्थान-निरूपणात्,  
+'य आत्मानम् अन्तरो यमयति'  
+इत्य्-उक्तात्म-नियमनम् अपि  
+श्रिय इत्य् अभ्युपेतम् इति ज्ञायते।  
+अन्तः-स्थितिश् च नियमनार्थम् एव।  
+व्यापन-भरण-नियमनादीनि [[PXI]] विभुत्वावेदकानि। +++(4)+++  
+स्पष्टम् इदं भाष्यादिषु।  
+अतः श्रीर् अपि विभुः = विभ्वी इति सिद्धान्तः।  
+
+अयं विषयो वैखानस-शास्त्रे  
+आनन्द-संहितायां ज्ञान-काण्डे च स्पष्टम् अभिहितम् -  
+
+> "सा देवी श्रीर् इति प्रोक्ता।  
+तम् अनयैव सह देवेशम् अर्चयन्ति परमर्षयः।  
+सा प्रकृतिः।  
+तद्-अभिन्नाः सर्वाः स्त्रियः।  
+पुरुषास् तद्-अभिन्नाः।  
+ताभ्यां स्थितिः।  
+तस्मात् सहैवार्चयेत्।  
+विष्णोर् विभूतिः श्रीर् नित्या" 
+
+इत्य्-आदि।  
+एवं-रीत्यापि विशिष्टाद्वैतिनां परमोपादेया वैखानस-ग्रन्थाः।  
+
+माधवः (७३) इति नाम्नो व्याख्यानावसरे  
+अत्रोपात्तानि वैखानस-ग्रन्थ-स्थानि वाक्यानि  
+पुराण-वाक्य-प्रदर्शन-पुरस्सरं  
+भट्ट-पराशर-पादैः विवृतानि - 
+
+> "तच्-छक्ति-दुर्-जया-ऽभीमा  
+विष्णु-शक्तिर् इति स्मृता।  
+सर्व-भूत-हृद्-अब्जस्था  
+नाना-रूप-धरा परा।...  
+ज्ञानादि-षाड्-गुण्य-मयी  
+या प्रोक्ता प्रकृतिः परा।...  
+जगच्-चराचरम् इदं  
+सर्वं व्याप्य व्यवस्थिता....  
+सर्व-शक्त्यात्मिका चैव  
+विश्वं व्याप्य व्यवस्थिता" 
+
+इति। 
+
+> "तद्-अभिन्नाः सर्वाः स्त्रियः।  
+पुरुषास् तद्-अभिन्नाः” 
+
+इत्य् अत्र 
+
+> “देव-तिर्यङ्-मनुष्येषु  
+पुं-नामा भगवान् हरिः।  
+स्त्री-नाम्नी लक्ष्मीः मैत्रेय!  
+नानयोर् विद्यते परम्" 
+
+इति श्री-पराशरोक्तिर् अनुसन्धेया। 
+
+"ताभ्यां स्थितिः” इत्य् एतत् सृष्ट्यादेर् अप्य् उपलक्षणम्।  
+यद् वा सर्वत्रानयोः स्थितिर् अनेनोच्यते।  
+एतत् सर्वम् अभिप्रेत्यैवाचार्यैः  
+“मानातीत-प्रथित-विभवाम्”  
+इति श्रियो विभुत्वम् अभिहितम्।+++(4)+++
+
+७. विशिष्टाद्वैतिभिः  
+जीव-परमात्मनोर् जगतः परमात्मनश् च शरीर-शरीरि-भावः विशदं प्रतिपादितः।  
+प्रधान-प्रतितन्त्र-भूतश् चायं विषयः।  
+अत्रापि वैखानस-शास्त्रम् अनुकूलम् इति  
+तद्-ग्रन्थानुसन्धायिनां स्पष्टम्।  
+
+एवं सुबहु वर्तते।
+
+
+### निगमनम्
+अत्र वैखानस-विजये  
+ऽस्मद्-आचार्यैः ईदृशा बहवो विषयाः स-प्रमाणं निरूपिता विदुषां मोदावहाः।  
+क्वचित् तस्य विवरणम् आवश्यकम् इति विचिन्त्य  
+आचार्योक्ति-व्याख्या-व्याजेन  
+एतावद् अस्माभिर् विस्तृतम्।  
+प्रीयतां श्री-विष्णुः, प्रीयन्तां श्री-वैष्णवाः॥
+
+चेन्नै  
+१.८.२००२
+
+\*\*\*\*\*
+[[PXII]]
+</details>
+
+</details>

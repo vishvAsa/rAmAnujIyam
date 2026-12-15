@@ -152,4 +152,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+In the seventh Tiruvāymoḻi the Āḻvār has been associating with Śrīvaiṣṇavas, for one must learn the service of God through interaction and effort. Rather than merely leave them and begin serving the Lord, he perceives that service to the Lord is their very sustenance. Even should they appear deficient in birth, occupation, or conduct, they are his masters and he is their servant. He rejoices in and celebrates his relationship to them. “Emmā vīṭu” (2.9) expressed the first limit of the object to be attained, while this Tiruvāymoḻi reaches its final limit: service to the servants of the Lord.
+</details>
 </details>

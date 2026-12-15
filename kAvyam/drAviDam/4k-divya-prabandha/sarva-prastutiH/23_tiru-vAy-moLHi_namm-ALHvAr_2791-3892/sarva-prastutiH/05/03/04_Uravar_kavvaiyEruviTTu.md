@@ -280,4 +280,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thOzhi* – Who are you talking like? What will he do after you, who first connected me with him, are unable to withdraw me from him as I have developed such deep attachment with him? Do you do both! You are the one who united him with me saying “he is merciful” and you are the one who is trying to take me away from him saying “he is merciless”! Has he who was identified by you as merciful, become merciless now?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஊரவர் கவ்வை யெரு விட்டன்னை சொல் நீர் மடுத்து, ஈரநெல் வித்தி முளைத்த நெஞ்சப் பெருஞ்செய்யுள், பேரமர் காதல் கடல் புரைய விளைவித்த, காரமர் மேனி நங் கண்ணன் தோழீ! கடியனே. Verse. Manuring [the field] with the townsfolk's gossip, letting in the water of [my] mother's [chiding] words, sowing the wet paddy [of longing] and [making it] sprout — in the great field that is my heart, our Kaṇṇaṉ of the cloud-dark body has ripened a love [vast] as the sea, in great abundance. O friend, is he [then] the cruel [greedy] one [you call him]? Commentary. (ஊரவர் கவ்வை) When the friend says, “While you lie thus utterly sunk (atyantam avasannā), parted from him, out of his [own] greed (lobha) he does not show himself to you — what [use] is it to long for him?” — [she replies:] Though there be a hundred  thousand  hindrances  (pratibandhaka-śata-sahasra),  taking  those  very [hindrances] as [so many] furtherances (vardhaka), our Kaṇṇaṉ of the cloud-dark body has ripened in me a boundless yearning (niravadhika abhiniveśa) toward his holy feet. Is it [then] he whom you, O friend, call the greedy one (lubdha)? — so she says.
+</details>
 </details>

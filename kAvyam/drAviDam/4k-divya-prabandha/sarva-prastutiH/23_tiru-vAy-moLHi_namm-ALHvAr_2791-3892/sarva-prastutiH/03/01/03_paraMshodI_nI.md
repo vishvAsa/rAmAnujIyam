@@ -284,4 +284,38 @@ Even if the radiance of his supremacy can be understood/comprehended,
 - *gOVindhA paNburaikka mAttEnE* – As said in thiruviruththam 98 “*nenjAl ninaipparidhAl veNNey UNennum Inach chol*” (That he was insulted saying that he stole and ate butter, cannot be comprehended in the heart), if it cannot be comprehended in the heart, how can it be explained?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பரஞ்சோதி, நீ பரமாய் நின்னிகழ்ந்து பின், மற்றோர் பரஞ்சோதி யின்மையில் படியோவி நிகழ்கின்ற, பரஞ்சோதி நின்னுள்ளே படருலகம் படைத்த, எம் பரஞ்சோதி கோவிந்தா!, பண்புரைக்க மாட்டேனே. Verse. Supreme Radiance! You, being supreme, surpassing [all] — and since there is no other Supreme Radiance beside you, you shine beyond compare; O Supreme Radiance who created the spreading worlds within yourself, my Supreme Radiance, Govinda! — I cannot [begin to] tell your nature. Commentary. (பரஞ்சோதி) Since you thus stand exalted above all by your beauty, and since there is none other as beautiful as you, [you stand] beyond compare (paṭi-ōvi) — hence you are named by the word “Supreme Radiance” (parañcoti-śabdābhidheya). You possess boundless radiance arising from your being the cause of the whole world (sarva-jagat-kāraṇatva-prayukta-niravadhika-tejas),  and  you  are  endowed  with boundless gracious accessibility (niravadhika-sauśīlya). These qualities of yours are beyond my power to tell — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பரஞ்சோதிநீபரமாய் நின்னிகழ்ந்துபின்* மற்றோர்
+பரஞ்சோதியின்மையின் படியோவிநிகழ்கின்ற*
+பரஞ்சோதிநின்னுள்ளே படருலகம்படைத்த* எம்
+பரஞ்சோதிகோவிந்தா பண்புரைக்கமாட்டேனே.
+
+**IAST-style transliteration**
+
+parañcōtinīparamāy niṉṉikaḻntupiṉ* maṟṟōr
+parañcōtiyiṉmaiyiṉ paṭiyōvinikaḻkiṉṟa*
+parañcōtiniṉṉuḷḷē paṭarulakampaṭaitta* em
+parañcōtikōvintā paṇpuraikkamāṭṭēṉē.
+
+**English translation of the pāsuram**
+
+Supreme Radiance! Since you transcend all, and no other supreme light exists apart from you, you remain without an equal. O our supreme Light, who created the spreading worlds within yourself! O Govinda, I cannot describe your qualities!
+
+**English translation of the commentary — Avatārikā**
+
+Should the Lord ask, “If others cannot adequately describe my nature, can you not do so?” the Āḻvār replies: “I cannot.”
+
+**English translation of the commentary — Vyākhyāna**
+
+“You are supreme Radiance”: you alone are supreme light, because in beauty you excel and stand above everyone. “Since there is no other supreme radiance apart from you”: you exist without anyone equal to you. You are the supreme Radiance who, by your mere resolve, creates this entire universe, and thus possess the extraordinary splendor belonging to the cause of the world; yet you are accessible to those who seek refuge. “Paṇpu” means your nature or distinguishing qualities.
+</details>
 </details>

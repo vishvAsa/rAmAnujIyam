@@ -119,4 +119,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+In the eighth Tiruvāymoḻi, the longing born in “Ceyya tāmarai kaṇṇā” (3.6), where the Āḻvār asked, “When will my eyes see the resounding ankleted feet of the great Lord who drove the chariot that day?” (3.6.10), grows a hundred branches through meditation on the supreme devotees in “Payilum cuṭaroḷi” (3.7). Unable to behold the Lord as desired, he becomes utterly distressed. Each of his senses thirsts not only for its own proper object but for the activity of all the other senses, and he himself longs no less. Like an impoverished father with many hungry children during a famine, unable to endure either their hunger or his own, he cries to see the Lord, adorned with divine ornaments and weapons, his incomparable supramundane body, all auspicious qualities, and acts performed for those who seek him. This attribution of desire to the senses, even desire by each for the other senses’ objects, shows the immeasurable strength of the Āḻvār’s attachment.
+</details>
 </details>

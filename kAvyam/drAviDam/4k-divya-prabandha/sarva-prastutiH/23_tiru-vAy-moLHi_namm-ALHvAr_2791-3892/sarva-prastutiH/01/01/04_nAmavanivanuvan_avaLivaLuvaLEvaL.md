@@ -471,4 +471,24 @@ bhagavAn is the one who has become (who is the antharyAmi of) all entities (male
 ‌अन्नि तत्वाललो (मग, आड, चेतनाचेतनुललो) भगवान् अंतर्यामि रूपमुलो उंडगा, अतडितो तम सान्निहित्यान्नि (दग्गरगा, दूरंगा, मध्यगा) बट्टि वर्तमान भूत भविष्यत्कालमुललो मंचिवैन चडुवैन अनेक पदालतो गुर्तिंचारु. संक्षिप्तंगा चॆप्पालंटे अन्नि पदालु भगवान्ने सूचिस्तायि. दीन्नि बट्टि अन्नि समयाल्लो अन्नि तत्वालु भगवान् पूर्ति नियंत्रणलो उंटायनि मनं अर्थं चेसुकोवालि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+We, He, that one, this one, those, whichever — they, this, that, these, whatever, of whatever kind — these here, those there, the good and the ill among them: all these He became, and having become them, He stands as their support. (Nāmavan) This [verse] now expands upon the previous one, which is the essential purport of this whole decad. It declares that the essential nature (svarūpa) of all things whatsoever — things pointed to by every variety of demonstrative reference — is dependent upon the Lord (bhagavad-adhīna); and that the very nature of what is to be worshipped by [ritual] acts (karma) is likewise dependent upon the Lord.
+
+TRANSLATOR’S NOTE The tumbling pronouns — nām, avan, uvan, ivar, avar, uvar… — sweep together every possible object, near and far, good and bad. Piḷḷān’s terse gloss: the very being of each depends on God, who is their inner Self. This prepares the ground for the next verse’s treatment of the many deities.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+“We, he, this man, that man; she, this woman, that woman, which woman; they, those, these; that, this, yonder, what; those perishing things, these and those; what is good and what is bad; things that will come to be and things already become”—He stands as all of these.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The remaining verses of this decade elaborate the meaning of the third. The fourth teaches through the grammatical relation of common reference (*sāmānādhikaraṇya*) that the essential nature and condition of every object indicated by diverse words are dependent upon the Lord.
+
+**Vyākhyāna:** “We, he, this one, that one” signifies oneself, a person far away, a person nearby, and one neither very near nor remote. “She, this woman, that woman, which woman” signifies objects of feminine gender who are distant, near, intermediate, and questioned about. “They, those, these” describes venerable persons far away, near at hand, and at intermediate distance. “That, this, yonder, what” denotes neuter objects that are distant, near, intermediate, and under question. “Those perishing things, these and those” refers to destructible things nearby, in intermediate locations, and far away. “Their good and their evil” means the good and bad among them. “Things that will be and have been—He is those things” signifies all that is yet to come into being and all that has already become. Where a particular demonstrative or distinguishing condition mentioned in the verse occurs only in one place and not another, one should understand it as applying wherever that condition is fitting.
+</details>
 </details>

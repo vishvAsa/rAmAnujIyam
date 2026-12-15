@@ -267,4 +267,11 @@ See nampiLLai‘s vyAkyAnam.
 - *unnai engE kANgEnE* – To see you in paramapadham, my bodily connection should be eliminated; I am subsequent to your incarnations; I am not attaining archAvathAra emperumAn as I desire; your being antharyAmi is invisible for my external eyes; now, I can only perish with this craving to see you.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பிறந்த மாயா! பாரதம் பொருத மாயா! நீ யின்னே, சிறந்த கால் தீ நீர் வான் மண் பிறவுமாய பெருமானே!, கறந்த பாலுள் நெய்யே போல் இவற்று ளெங்கும் கண்டுகொள், இறந்து நின்ற பெருமாயா! உன்னை எங்கே காண்கேனே? Verse. O Māyaṉ [wondrously] born! O Māyaṉ who waged the Bhārata war! O Lord who are the excellent air, fire, water, ether, earth, and the rest! Even so — though, like the ghee within milked milk, you may be perceived everywhere within these — O great Māyaṉ who [also] stand transcending [them all]: where shall I behold you? Commentary. (பிறந்த மாயா) O marvel (āścarya-bhūta) born in Śrī Mathurā for the deliverance of the good (sādhu-paritrāṇa) and the destruction of evildoers (duṣkṛd-vināśa)! Though you are thus present
+
+everywhere (sarvatra sannihita), you do not graciously show yourself. Where shall I now behold you? — so he says.
+</details>
 </details>

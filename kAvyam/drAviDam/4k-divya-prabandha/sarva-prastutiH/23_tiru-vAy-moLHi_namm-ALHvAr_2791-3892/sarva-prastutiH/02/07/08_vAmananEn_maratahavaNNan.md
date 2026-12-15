@@ -285,4 +285,22 @@ See nampiLLai‘s vyAkyAnam.
 - *unakku* … – Seeing the favours done by you, I cannot bear myself not reciprocating the same; but I am not finding ways to reciprocate; Neither am I able to reject your favour nor are you in need of something. What can I do to you who is already complete in all aspects?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வாமனனென் மரகதவண்ணன் தாமரைக் கண்ணினன் காமனைப் பயந்தாய், என்றென்றுன் கழல் பாடியே பணிந்து, தூமனத்தனனாய்ப் பிறவித்துழதி நீங்க, என்னைத் தீமனங்கெடுத்தா யுனக்கென் செய்கேனென் சிரீதரனே. Verse. “Vāmana, my emerald-hued one, the lotus-eyed, you who begot Kāma” — so, again and again singing your anklet[-adorned feet] and bowing, becoming pure of mind, that the trouble of birth might depart, you destroyed my evil mind. What return can I make to you, O my Śrīdhara? Commentary. (வாமனன்) Singing your form and its beauty — you who are the very birthplace of unsurpassed beauty (niratiśaya-saundarya-janma-bhūmi) — with no [other] purpose (ananya-prayojana), and bowing to your holy feet, you made my mind such that, its obstacles (pratibandhaka) removed, it knows nothing but your holy feet. O possessor of Śrī (Śrīmān)! what return (kaimmāṟu) can I make to you? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+“O Vāmana, my emerald-hued Lord, lotus-eyed One, Father of Kāma!” Repeating Your names, singing and bowing at Your feet with a purified heart, You removed my evil thoughts so that I might escape the mire of birth. O my Śrīdhara, what could I do in return?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Nothing can serve as a repayment for the benefits bestowed by the Lord.
+
+**Vyākhyāna:** “My emerald hue”: Your colour removes my fatigue and distress. “Father of Kāma”: You are the source of even the beauty of Kāma, the god whose loveliness drives the whole world mad. By causing me sweetly to utter the sacred names already mentioned, fall at Your divine feet, have an inner nature free of faults and overcome every suffering of worldly birth, You removed the defects of my mind. Since You lack nothing and are perfectly complete, I can see no service of repayment I am capable of rendering You.
+</details>
 </details>

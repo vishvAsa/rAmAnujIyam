@@ -318,4 +318,38 @@ See nampiLLai‘s vyAkyAnam.
 - *en nenjamE* – Unlike in thiruvAimozhi 5.3.5 “*kodiya en nenjam*” (my cruel heart) \[where AzhwAr praises his heart\], he is not praising his heart here. He says “While my heart do what I did \[desire for emperumAn\], what can I do to relieve it’s agony?”. When asked “Should you not wait for your husband \[lord\] to bless you with his visit?”, AzhwAr replies “How can I pacify my heart which is very eager to see him?”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. “O you of the [resplendent] crown! O you of the glorious feet that the three worlds worship and praise! O you who churned the deep sea! O you of the bird-banner! O rain-cloud-hued one! O you who tower beyond, above the [cosmic] egg!” — so [crying], my heart lies [pining]. Commentary. (Muḍiyānē) My heart lies pining, fallen into want because it could not, the very moment it longed to, obtain the sight of the Lord — [thus it cries:] “O you adorned with the sacred coronation-splendour (tiru-abhiṣeka), which betokens lordship over all worlds (sarva-lokādhipatya-sūcaka), is of unsurpassed brilliance, and is of most lovely aspect; who, though Lord even of Brahmā, Īśāna, and the rest, are yet the refuge of the whole world without weighing their particular [merits] (anālocita-viśeṣāśeṣa-loka- śaraṇya), and the accomplisher of what those who resort to you desire (āśrita-janasamīhita-nirvartaka)! Like a dark cloud upon a golden mountain, mount upon the shoulders of the great bird (Garuḍa) and come, appearing in this world” — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+முடியானேஎ மூவுலகுந்தொழுதேத்தும் சீர்
+அடியானேஎ!* ஆழ்கடலைக்கடைந்தாய்! புள்ளூர்
+கொடியானே!* கொண்டல்வண்ணா! அண்டத்து உம்பரில்
+நெடியானே!* என்றுகிடக்கும் என்நெஞ்சமே.
+
+**IAST-style transliteration**
+
+muṭiyāṉēe mūvulakuntoḻutēttum cīr
+aṭiyāṉēe!* āḻkaṭalaikkaṭaintāy! puḷḷūr
+koṭiyāṉē!* koṇṭalvaṇṇā! aṇṭattu umparil
+neṭiyāṉē!* eṉṟukiṭakkum eṉneñcamē.
+
+**English translation of the pāsuram**
+
+“O crowned One! O you whose feet are praised by the three worlds! O churner of the deep sea! O bearer of Garuḍa on your banner, cloud-hued Lord! O lofty One above the cosmic sphere!”—thus my heart lies languishing and calling.
+
+**English translation of the commentary — Avatārikā**
+
+His divine heart lies exhausted because it desires to see the Lord but cannot obtain that vision.
+
+**English translation of the commentary — Vyākhyāna**
+
+“O crowned One”: your beautiful, ever-visible divine crown signals universal and supreme kingship; without investigating which beings are virtuous or defective, you are the refuge of all worlds. The heart’s thought is, “I am unable to have your beautiful feet placed upon my head.” “Churner of the deep sea”: even for persons pursuing other goals you perform immense labor to grant their wishes. You have Garuḍa both as your mount, so that you may reach devotees even before they think of you, and as your banner, so that they may see you approaching from afar and rejoice. On Garuḍa you shine like a raincloud upon Mount Meru, greater in sovereignty and every other excellence than Brahmā and the gods.
+</details>
 </details>

@@ -222,4 +222,9 @@ See nampiLLai‘s vyAkyAnam.
 - *vandhE uRaiginRa* – Oh one who is eternally residing here for the sake of your devotees with the form that can be seen in paramapadham! Implies “Until you show that form to me, your arrival is as good as false”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அந்தோ! அணுகப் பெறுநாள் என்று எப்போதும் சிந்தை கலங்கித் 'திருமால்' என்றழைப்பன் கொந்தார் மலர்ச்சோலைகள் சூழ் திருநாவாய் வந்தே யுறைகின்ற எம்மாமணிவண்ணா!. Verse. Alas! "When shall be the day I obtain to draw near?" — [thinking] so always, my mind distraught, I call out "Tirumāl!" O our great sapphire-hued one, who has come and abides at Tirunāvāy, girt by flower-groves thick with blossom-clusters! Commentary. (அந்தோ) Even though, longing for you thus, I fail to obtain [you], [yet] unable to give myself over to despair (nirāśa), still — contemplating (anusandhāna) this quality [of yours], that you came and abide at Tirunāvāy in order to unite (saṃśleṣa) with me — "when shall it be that I obtain to draw near you?" — [thinking] so always, my mind distraught, I call out "Tirumāl!" — so he says.
+</details>
 </details>

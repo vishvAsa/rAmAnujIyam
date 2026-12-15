@@ -926,4 +926,200 @@ www.srihayagrivan.org
 
 www.srihayagrivan.org
 </details>
+
+<details><summary>पेरियवाच्चान् पिळ्ळै (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Śloka**
+
+O sole Sovereign Lady of the worlds! O beloved of the Lord of the worlds! O gentle and self-controlled Lady! Your greatness is boundless and, by its very nature, eternally devoted to Him; even your beloved Lord cannot measure it as “so much,” just as He cannot measure His own greatness. Knowing your compassion, I shall praise you without fear, declaring, “I am your servant” and “I have sought refuge.”
+
+**Padavurai - Word-by-word Explanation**
+
+**lokaikeśvari** - O sole sovereign Lady of the world! **lokanātha-dayite** - O beloved chief queen of Emperumān, the master of all worlds! **dānte** - O wish-fulfilling creeper of compassion! **yasyāḥ te** - your greatness, which is; **niravadhim** - without limit; **svataḥ nityānukūlam** - by nature always favorable and devoted to Bhagavān; **mahimānam** - that greatness; **prabhuḥ tvad-vallabhaḥ api** - even your beloved, the all-powerful Lord; **ātmanaḥ iva** - as in the case of His own greatness; **iyattayā** - as “this much”; **mātuṃ na alam** - is not able to measure. **tāṃ tvām** - you who are of such a nature; **dāsa iti** - saying, “I am a servant”; **prapanna iti** - saying, “I have taken refuge”; **te dayāṃ vidan aham** - I, knowing your compassion; **nirbhayaḥ** - fearless; **stoṣyāmi** - shall praise you.
+
+**English Translation of the Commentary**
+
+**“yasyās te mahimānam ... niravadhiṃ nityānukūlaṃ svataḥ”** - The authorities proclaim the Lord's supremacy in statements such as: **24. “yasyāyutāyutāṃśāṃśe viśvaśaktir iyaṃ sthitā”** - “this cosmic power abides in but a ten-thousandth upon a ten-thousandth fraction of His [power]”; **25. “svaśakti-leśoddhṛta-bhūtasargaḥ”** - “the multitude of beings is raised up by a mere trace of His power”; **26. “manasaiva jagat-sṛṣṭiṃ saṃhāraṃ ca karoti yaḥ”** - “He who by mind alone effects the creation and dissolution of the universe”; **27. “parāsya śaktir vividhaiva śrūyate svābhāvikī jñāna-bala-kriyā ca”** - “His supreme power is heard of as manifold; knowledge, strength and action belong to Him naturally”; **28. “eko ha vai nārāyaṇa āsīt”** - “Nārāyaṇa alone indeed existed”; and **29. “divyo deva eko nārāyaṇaḥ”** - “the one divine Deva is Nārāyaṇa.”
+
+The Sarveśvara who possesses the supremacy taught by these texts is your own beloved. Yet the relative pronoun in the śloka points to your greatness as something beyond the reach of speech and mind. Even He is unable to delimit that boundless greatness by saying “it is exactly this much,” just as, in the words of the Āḻvār, **“தனக்கும் தன் தன்மையறிவரியான்”** - “even to Himself, His own nature is difficult to comprehend [as an object to be measured].” As He does not delimit His own greatness, so, when it comes to determining your greatness, He too is unable to set a boundary to it.
+
+One might ask: “Does she therefore possess absolute *śeṣitva*, lordship, over the universe independently?” No. The phrase **“nityānukūlaṃ svataḥ”**, “naturally and eternally favorable [to Him],” together with **16. “asyeśānā jagato viṣṇupatnī”** - “the wife of Viṣṇu is the sovereign of this universe” - simultaneously teaches that, with reference to the universe, she is *śeṣiṇī*, the sovereign to whom it belongs, while with reference to Him she is *śeṣa*, one who exists wholly for Him. Thus her universal lordship does not abolish her essential dependence upon Bhagavān.
+
+Nor can one object: “If she is *śeṣabhūtā* with reference to Him, then her greatness cannot be immeasurable.” The reason is this. A hymn says **30. “apūrva-nānā-rasa-bhāva-nirbhara-prabuddha-mugdha-vidagdha-līlayā ...”**, describing the astonishing and supremely subtle splendour of the divine Couple's play, full of unprecedented and manifold flavours of love. The Āḻvār likewise says **“பித்தர் பனிமலர்மேல் பாவைக்கு”** - “He is madly enamoured of the Lady on the cool lotus.” Overcome by love for her, even though He is omniscient, He does not stand apart and measure her greatness as though she were an external object.
+
+**“tāṃ tvām” - “you such as this.”** That is: you whose defining characteristic is precisely the supremacy established in the previous śloka.
+
+**“dāsa iti” - “as a servant.”** Āḷavandār says: “I approach you declaring, ‘I am your servant.’” Pirāṭṭi might say: “Since scripture calls me **‘īśvarī sarvabhūtānām’**, ‘the sovereign Lady of all beings,’ and **‘asyeśānā jagataḥ’**, ‘the ruler of this world,’ is not the world's service to me common to all? What special distinction is there in you?” Āḷavandār replies: “There is a very great distinction between them and me: I am a *prapanna*, one who has consciously taken refuge, and my surrender is preceded by the *śeṣatva* that accords with my essential nature.” This is expressed by **“prapanna iti ca” - “and as one who has taken refuge.”**
+
+**“stoṣyāmy ahaṃ nirbhayaḥ” - “I shall praise, fearless.”** Because I have taken refuge in this way, I can praise you without fear. Ordinarily, “praise” may suggest attributing to someone an excellence that is not literally present. Here it is not so. As the authority says, **31. “bhūtārtha-vyāhṛtiḥ sā hi na stutiḥ parameṣṭhinaḥ”** - “a statement of what truly exists in the Supreme is not [mere] eulogy.” Indeed, our difficulty is the opposite: we cannot state her real qualities exactly as they are, in their full measure.
+
+Why are such qualities truly hers? **“lokaikeśvari”** - because she is the *śeṣiṇī*, sovereign mistress, of the world. And whence does that lordship over the world arise? **“lokanātha-dayite”** - because she is the divine chief queen of Nārāyaṇa, the Lord of all worlds.
+
+Pirāṭṭi might think: “Can you really delimit and describe one possessed of such greatness?” Āḷavandār replies in effect: “That is true. If we were claiming to define your greatness, only then would we be exposed as people of stunted understanding. But when we speak of your *nīrmai* - your tender, accessible, compassionate disposition - even persons of dull understanding like us acquire qualification to praise you.”
+
+Thus he says **“dānte”** - O wish-fulfilling creeper made radiant and luxuriant by compassion! The reading preserved in the commentary of his son Nāyaṉār Āccāṉ Piḷḷai is: “O wish-fulfilling creeper nourished by the nectar of compassion!”
+
+**“dayāṃ te vidan” - “knowing your compassion.”** The defining mark of compassion is expressed as **“svārtha-nirapekṣā para-duḥkha-asahiṣṇutā”** - “an inability to tolerate another's suffering, without regard for one's own advantage.” I stand knowing that your compassion is of precisely this nature.
+
+Pirāṭṭi might ask: “Is such compassion really found in me?” Āḷavandār recalls the Rāmāyaṇa episode encapsulated in the fragment **32. “pāpānāṃ vā ... nāparādhyati”** - “whether [they be] sinners ... no one is entirely without fault.” The source itself abbreviates the verse, but the commentary explains its purport in full through Sītā's conduct.
+
+Whenever Emperumān assumes a divine auspicious body for the sake of the gods, you assume a form corresponding to His. When He descended as Rāghava, you descended as Sītā, daughter of King Janaka. Rāvaṇa was to be struck down together with sons, friends, wives and all his establishment, and Śrī Vibhīṣaṇa was to be installed in his place. You remained in the Aśoka grove so that, after Rāvaṇa's destruction, the surviving community might be protected rather than indiscriminately annihilated - as a wilderness is cleared and made into a settled land, or weeds are removed so that the crop itself may be preserved.
+
+After Rāvaṇa had been killed, Hanumān was eager to kill the Rākṣasī women who had threatened, abused, and tormented you. At that moment you manifested your supreme compassion and restrained him, teaching that even offenders are to be shown mercy. Remembering that revelation of your compassion, Āḷavandār says: “Knowing such mercy to be yours, I praise you fearlessly.”
+
+**Source references noted in the transcript:** Tiruvāymoḻi 8.4.6; Tiruneḍuntāṇḍakam 18.
+
+---
+</details>
+
+<details><summary>गोपालः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Verse**
+
+Even Your own beloved Lord is not capable of measuring Your greatness as “so much,” just as He cannot measure His own; for it is without limit and, by its very nature, eternally pleasing and favorable. Knowing Your compassion toward one who is subdued before You, I shall praise You without fear, saying, “I am Your servant” and “I have surrendered.” O sole Sovereign Lady of the worlds, beloved of the Lord of the worlds!
+
+**English Translation of the Commentary**
+
+In the preceding verse, the Goddess was declared, like Her Husband, to be the sovereign of both *vibhūtis*. In its first half, Her Lordship over the eternal *vibhūti* was stated. In the first pāda of the second half, by declaring Brahmā, Īśa, the heavenly gods headed by Mahendra, and their beloved wives to be male and female servants, Her position as their Mistress was directly expressed; by *kaimutya*, “how much more,” Her sovereignty over human beings and all others protected by those deities was also established.
+
+In the Bhūmā-vidyā of the Chāndogya, after the question, “Cows, horses, elephants, wives and the like are called a man’s *mahimā*; O venerable one, in what is He established?”, the answer is given that He is established “in His own greatness” (*sve mahimni*), and then, more precisely, “or rather, not in greatness.” There the worldly usage of the word *mahimā* for possessions such as horses, elephants, vehicles, and the like is acknowledged. It is therefore particularly delightful that, in the present verse beginning “whose greatness,” the word *mahimā* can look back to the vehicle, seat, couch, and other manifestations of greatness described in the first verse.
+
+In the śruti phrase “in His own greatness,” His own greatness is first spoken of as the locus in which He is established. Yet, as though even that were unsatisfactory, the text says that He is established in Himself alone, not in “His greatness” understood as some attribute distinct from Himself. To teach that Bhagavān, denoted by the word *Bhūman*, rests on nothing other than Himself, it therefore adds “or rather, not in greatness.” As in the result-statement “he attains the greatness of Brahman,” the word *mahimā* here can also signify unsurpassed experience of Brahman.
+
+The terms *mahimā* and *anubhāva* are both words for greatness. Thus the *Varadarājapañcāśat* says, “those who are unable to reach the measure of whose *anubhāva*,” and the *Raghuvaṃśa* says, “because of the extraordinary *anubhāva*, as though surrounded by an army.” One should also recall the word *mahimā* in the *Stotraratna* verse:
+
+> तत्त्वेन यस्य महिमार्णवशीकराणुः शक्यो न मातुमपि शर्वपितामहाद्यैः । कर्तुं त्वदीयमहिमस्तुतिमुद्यताय मह्यं नमोऽस्तु कवये निरपत्रपाय ॥
+>
+> “Even Śarva, the Grandfather Brahmā, and the others cannot truly measure so much as a single atom of spray from the ocean of Your greatness. Salutation to me, then—the shameless poet who has set out to compose praise of Your greatness!”
+
+The similarity between the mode of description in that verse and the present one is especially pleasing. There it is said that even the all-knowing universal teachers headed by Śiva and Brahmā cannot measure so much as a droplet of the ocean of Bhagavān’s greatness. Here, by contrast, Bhagavān Himself is said to be unable to measure the greatness of Śrī, His own beloved, by assigning to it a definite extent. “As [He cannot measure] His own” provides an agreed and incontestable example: Bhagavān’s inability to delimit His own greatness is admitted by all.
+
+The first half of this verse may also be read as a sentence defining Śrī. The sense is: “You—Śrī, the Sovereign indicated by the pronoun ‘that,’ characterized by this definition, possessed of greatness incapable of delimitation by speech or mind, wholly unlike everything else, the highest among women.”
+
+By the words “as His own,” the equality of the husband and wife is suggested: each is alike in being unable to delimit the other’s greatness. They are equal in their inability to know a boundary to one another’s glory, just as they are equal in omniscience, unsurpassed bliss beyond speech and mind, and other such attributes.
+
+“**Even Your beloved, the Lord.**” Here the word *prabhu* is almost a synonym of *paribṛḍha*, “the all-surpassing, all-expansive one.” It is as though the wording recalls Yāska’s statement, “Brahman is great and expansive on every side.” Even He who is Lord over all and fully competent to accomplish every task is called “Your beloved Lord.” By that very order of words it is suggested that Bhagavān is the all-surpassing Lord because He is Your beloved. The order resembles the two names of the Sahasranāma, “Śrīmān, the refuge of the three worlds”: because He possesses Śrī, He becomes the refuge of the three worlds. “Refuge” is itself a primary meaning connected with Śrī and is the first meaning taught in the derivation of the word *Śrī*.
+
+Yet even this Lord “is not capable of measuring” Your greatness: with respect to measuring Your glory, He is, as it were, “not a lord.” *Alam mātum* means “capable of measuring sufficiently, completely, and according to reality.” He is incapable of measuring it as having “this much” extent. In the manner shown by the sūtra concerning *prakṛtaitāvattva*, the intended impossibility is precisely the impossibility of delimiting it by “so much.” The usage may be compared with the *Raghuvaṃśa* expression “whether by being of such a kind or of such an extent” (13.5); here *iyattayā* indicates quantitative delimitation.
+
+“**Without limit**” is an adjective containing its own reason. Since in truth there is no boundary to Her greatness, attributing a boundary to it would itself be unreal. To understand or describe the Goddess’s greatness as quantitatively limited would therefore amount to positive error—a false apprehension of what is not real. It is easy to say that such erroneous cognition is a graver defect than mere absence of knowledge.
+
+Śrīvatsāṅkamiśra explains this with great clarity in the *Śrīstava*:
+
+> देवि त्वन्महिमावधिर्न हरिणा नापि त्वया ज्ञायते यद्यप्येवमथापि नैव युवयोस्सर्वज्ञता हीयते । यन्नास्त्येव तदज्ञतामनुगुणां सर्वज्ञताया विदुः व्योमाम्भोजमिदन्तया किल विदन् भ्रान्तोऽयमित्युच्यते ॥
+>
+> “O Devī, the limit of Your greatness is known neither by Hari nor even by You. Yet for that reason the omniscience of neither of You is diminished. The wise know that not knowing what does not exist is fully compatible with omniscience; indeed, one who positively knows a ‘sky-lotus’ as a definite thing is called deluded.”
+
+Ignorance of something that truly exists is a fault. Failure to cognize a nonexistent thing is not contrary to omniscience. Cognizing a nonexistent object as existing would, on the contrary, directly contradict omniscience. Therefore not knowing such things as the son of a barren woman or the horn of a hare is a virtue, not a defect.
+
+“**By its very nature eternally favorable.**” Your greatness is in itself eternally favorable and delightful to Your beloved. If even one portion of Your greatness could at some time be disagreeable to Him, one might imagine some reason why He failed to know or forgot that particular portion. But since Your greatness is eternally pleasing to Him, no reason can be found even for ignorance or forgetfulness concerning the least part of it.
+
+“Favorable” here has the sense of giving joy. Eternal favorableness to the Husband is eternal blissfulness; this is the very nature of You and of Your greatness. It is favorable in itself, not because of some external condition, qualification, excuse, or occasion. Its eternal congeniality is intrinsic, always and in every way free from motive and limitation. There is never any absence of full loving feeling. As the *Mālavikāgnimitra* says (3.38), “In the courteous conduct of high-spirited women, even one who becomes more attentive than before is not therefore devoid of feeling.” Here Her favor toward Her Husband is always filled with complete affection.
+
+In the expressions “that You” and “eternally favorable by nature,” this natural favorableness should also be understood with regard to all Her subjects: as toward the Husband, so toward the children. Indeed it extends still more strongly toward dull and offending children. The *Dayāśataka* says, “I think You are a mother who, like one tender toward a dull-witted son, is especially affectionate toward someone like me.” Maternal tenderness (*vātsalya*), an innate love by nature, expands more and more precisely toward such dull, offending children as ourselves.
+
+A cow is naturally affectionate toward its calf. The Ekāyana-śruti says, “As a cow follows its calf, as a shadow follows the being [that casts it]…” In the same way, the Goddess, who is by nature the Mother of all creatures and made of affection, is intrinsically and eternally favorable toward them. One should recall sayings such as “I bow to Her who is made of grace and eternally knows no punishment.” The verse “He in whose mouth the auspicious name Nārāyaṇa abides—Nārāyaṇa follows him like a cow tenderly following its calf” describes Nārāyaṇa’s *vātsalya*; it is proper to say that even that tenderness has its source in the maternal tenderness of the Goddess.
+
+The word “by nature” can also be connected with “servant”: “I am a servant by nature.” Our *śeṣatva* and servitude toward both members of the divine couple are intrinsic. One should remember the verse of the *Nṛsiṃharājapada-stotra*, spoken by Rudra, the omniscient universal teacher:
+
+> दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मनः । अतोऽहमपि ते दास इति मत्वा नमाम्यहम् ॥
+>
+> “All selves are servants of the Supreme Self by their very nature; therefore, thinking ‘I too am Your servant,’ I bow to You.”
+
+Likewise, “Always remember the self’s servitude, Hari’s mastery, and [that both are] natural” teaches that Bhagavān’s Lordship and our servitude are established by nature itself. In the declaration “The twofold *vibhūti* is indeed the *śeṣa* of Her and of Me,” the word “Her” is placed first because the certainty, inviolability, and universal notoriety of subordination to Lakṣmī are already fully established. “And of Me” adds Bhagavān’s own *śeṣitva* afterward, almost secondarily.
+
+To describe Her in such a position of precedence while She stands beside Him is itself an excellent quality of the perfectly devoted Husband. Even the Śvetāśvatara śruti “You are woman; You are man” mentions womanhood before manhood. The idea that women deserve special honor is not a product of modern civility; it belongs to the ancient Vedic order. This is not a novelty of modern civilization but an old Vedic discipline.
+
+Yāska’s *Nirukta* derives the generic word *menā* for “woman” from honor: “They honor her; therefore all women are *menāḥ*.” Hence Kālidāsa sang concerning Menā, wife of Himavān, mother of Pārvatī, and daughter of Meru: “By proper rite he married Menā, worthy of honor even from sages, and suited to himself” (*Kumārasambhava* 1.18). A fuller discussion is to be seen in our own commentary on the *Kumārasambhava*.
+
+Being a *vandin*, one who recites praises and sacred texts, is well known as a hereditary service-task. Servants born in a lineage of court-bards may be skilled or unskilled in praise; lack of skill in performing a hereditary office does not strip them of their right and obligation to perform that office. Accordingly, it is certainly appropriate to understand the word “servant” here as one who belongs to a hereditary line of *vaitālika* bards whose family occupation is praise.
+
+The service of singing the Drāviḍa hymnal compositions with rhythm, gesture, and dance—known as the service of the *Araiyars*—was first instituted by the poet’s grandfather Nāthamuni. Even today descendants of Śrī Nāthamuni continue that service at Śrīraṅgam by hereditary succession. When members of that lineage are also blessed with the power of Sanskrit poetry, it is entirely natural that they should regard themselves as hereditary servant-performers whose task is to compose hymns to the divine couple, such as the *Stotraratna* and the present hymn.
+
+At the beginning of the *Stotraratna*, Yāmuna first praises his grandfather Nāthamuni in three verses. At the end, when concluding the hymn by setting forth all his desired petitions, he says: “Looking upon my grandfather Nāthamuni, be gracious, without considering my conduct.” Thus his relationship as grandson to Śrī Raṅganāthamuni is itself presented as the compelling reason why Bhagavān must show grace. That idea should be borne in mind here.
+
+Such an invocation of relationship also removes both defects that might attach to the speaker: lack of personal distinction and actual unworthiness. Muninātha was the sovereign among Yogins, the promulgator of our doctrine first revealed by Nātha, one “for whom Vedic reality had become as plain as an āmalaka fruit in the hand”—that is, one who had immediate realization of the supersensuous Supreme Self. He ordered Īśvaramuni to come to his own house so that he might become Yāmuna’s Vedānta teacher, thereby displaying the utmost degree of compassion for Yāmuna’s rescue. Explicitly invoking one’s relationship with such Śrī Raṅganāthamuni surely helps overcome any inadequacy of the speaker.
+
+In the prologue to the drama *Saṅkalpasūryodaya*, when describing the distinguished quality of the audience assembled to witness the performance, the spectators are said to be discerning persons who have set aside time to behold a divine enactment. The text says in substance:
+
+> “This assembly, filled with great persons who have mastered both the classical and regional paths of drama and who turn away from what is improper, now shines as though its members were the very deities of Bharata’s dramatic scripture.”
+>
+> “The magnanimous Bharata taught, under the name of an auxiliary Veda, that art for the enjoyment of all, in which *bhāva*, *rāga*, and *tāla* are indicated; we have not been excluded from the company of those who understand it.”
+
+The point is that the Araiyar families—servants of Śrī Raṅganātha—captivate the minds of viewers and hearers by enacting the divine emotions of the Divya Prabandham through gesture, dance, and the fully structured combination of *bhāva*, *rāga*, and *tāla*. Through repeated witnessing and performance of such enactments and dances, they have acquired expertise in *bhāva*, *rāga*, *tāla*, dramatic expression, dance, and aesthetic appreciation.
+
+In this verse of the *Catuḥślokī*, both occurrences of the word *iti* have causal force: “because [I am] a servant” and “because [I am] surrendered.” In “and because I am a *prapanna*,” the word *prapanna* appears, as in the *Śrīraṅgarājastava* (Pūrva 17), to indicate that the strength of surrender has carried the poet beyond cosmic Māyā and that his hereditary service to the royal household of Śrīraṅga is itself a reason for confidence:
+
+> किन्तु प्रपत्तिबलतारितविष्णुमायमद्वंश्यराजकुलदुर्ललितं किलैवम् । श्रीरङ्गराजकमलापदलालितत्वं यद्वाऽपराध्यति मम स्तुतिसाहसेऽस्मिन् ॥
+>
+> “Yet perhaps my daring in this praise is excused by this: through the power of *prapatti* I have crossed Viṣṇu’s Māyā; I am the pampered child of the royal line served by my family; and I have been cherished at the lotus feet of the King of Śrīraṅga.”
+
+The wording is also meant to recall śruti and smṛti passages that decisively promise freedom from fear to one who has surrendered, such as “They do not hand back one who has come for refuge to the person who would kill him,” and Rāma’s vow:
+
+> सकृदेव प्रपन्नाय तवास्मीति च याचते । अभयं सर्वभूतेभ्यो ददाम्येतत् व्रतं मम ॥
+>
+> “To one who has come to Me but once and begs, ‘I am Yours,’ I grant freedom from fear from all beings. This is My vow.”
+
+“From all beings” includes even Bhagavān Himself, the “great Being” praised in the saying “Viṣṇu alone is the Great Being.” Indeed, one who has surrendered desires fearlessness even from Him, since the Upaniṣad says, “From fear of Him the wind blows.” Bhagavān Himself is both the great cause of the fear called saṃsāra and the remover of that fear. The very One who creates fear is also the destroyer of fear.
+
+Others are incapable of protecting someone whom He has resolved to slay. He, however, has unsurpassed power to protect even one whom others have resolved to destroy. True and unfailing refuge produces its result only when taken in one who is both compassionate and capable of protection. Hence the statement in Rāvaṇa’s court:
+
+> ब्रह्मा स्वयंभूश्चतुराननो वा रुद्रस्त्रिनेत्रस्त्रिपुरान्तको वा । इन्द्रो महेन्द्रस्सुरनायको वा त्रातुं न शक्ता युधि रामवध्यम् ॥
+>
+> “Neither self-born four-faced Brahmā, nor three-eyed Rudra the destroyer of Tripura, nor Indra, Mahendra, lord of the gods, is capable in battle of protecting one whom Rāma has marked for death.”
+
+If Rāma resolves to kill Rāvaṇa, the abductor of Sītā, then even Brahmā, the grandsire who granted Rāvaṇa his boons, cannot protect him; nor can Rudra, whom Rāvaṇa worshipped daily for a very long time and who once favored him after being pleased when Rāvaṇa shook Mount Kailāsa with the strength of his twenty arms.
+
+Thus two very intimate forms of relationship exist between the poet and the Goddess: “I am a servant” and “I am one who has surrendered.” On the strength of these two, the conviction that he must perform this hymn without the slightest fear is easily established.
+
+“**I shall praise, fearless.**” The word “I” recalls the poet’s meditation on his own lowliness in such *Stotraratna* statements as “I am one who transgresses all bounds, petty, fickle-minded, the birthplace of envy…” The sense is: although I am utterly unqualified for the act of praise, indeed possessed of many faults that would positively exclude such qualification, still I shall praise. The word “I” is not intended as self-assertion or egoism. Quite the opposite: it conveys absence of pride, conceit, arrogance, and self-importance. It indicates only the distinctive qualification produced by the two relations that make approach to the Lord possible: servitude and surrender. Without their strength there would not be even the slightest connection between himself and eligibility to praise.
+
+The same twofold relationship is the reason for fearlessness in praising. One who has surrendered has been granted fearlessness by the Lord Himself. He fully trusts the infallibility of the protective resolve made at the very instant of surrender, by Him whose word “My speech shall never be false” can never fail. Therefore there is no room for fear. Fear also disappears because the poet’s hereditary daily occupation as a servant is precisely that of a *vandin*, a reciter of praise.
+
+As in the *Stotraratna* phrase “fearless me, shameless me,” the word *nirbhaya*, “fearless,” here may also imply “without shame.” The sense is therefore: “fearless and shameless.” In that way the Bhāgavata injunction “Let him wander unattached, singing without shame” is also fulfilled.
+
+“**O sole Sovereign Lady of the worlds!**” The wind, sun, fire, and other powers who produce fear and fearlessness for beings themselves tremble in dread before Bhagavān’s command, as though before a raised thunderbolt. This is famously taught in the text that forms the topic of the *Kampanādhikaraṇa*: “From fear of Him the wind blows; from fear the sun rises; from fear of Him fire and Indra [perform their functions], and Death runs as the fifth.”
+
+One might therefore ask: if even Lakṣmī is a ruling Lady, how can She grant fearlessness to Her servants and surrendered souls from Īśvara Himself, who is the cause of all fear? The answer is contained in the address “O sole Sovereign Lady of the worlds.” Here the word *eka*, “sole,” indicates supremacy or principal sovereignty. The title “the Sovereign even over the Lord who is foremost among males” (*puṃ-pradhāneśvareśvarī*) explicitly declares Her to be the Sovereign even of Īśvara.
+
+One should recall the *Śrīguṇaratnakośa* verse:
+
+> अपाङ्गा भूयांसो यदुपरि परं ब्रह्म तदभूत् अमी यत्र द्वित्राः स च शतमखादिस्तदधरात् ।
+>
+> “Upon whom Your sidelong glances fall abundantly, he becomes the Supreme Brahman’s own exalted one; where only two or three of them fall, there arise Indra and the others beneath that station.”
+
+Likewise the mantra “Whomever I desire, I make that one Ugra; I make him Brahmā…” should be remembered. Śrī Raṅgarāmānuja Muni, in his commentary on the *Nyāyasiddhāñjana*, cites at the end of the section on Īśvara the opening verse of the *Saundaryalaharī*:
+
+> शिवः शक्त्या युक्तो भवति च कदाचित् प्रभवितुं न चेदेवं देवः प्रभवति किल स्पन्दितुमपि ।
+>
+> “Śiva becomes capable of exercising power only when united with Śakti; otherwise, the god is said to be incapable even of moving.”
+
+He cites it in the context of explaining the purport of authorities that designate Lakṣmī as Śakti, and thus as power itself.
+
+The Vālmīkian explanatory verses beginning “Immeasurable indeed is that splendor…” state with particular clarity that the immeasurable, unsurpassed power by which Īśvara overcomes all others reaches its highest state solely in dependence upon His being the Husband of Lakṣmī. In this way the inner purport of the śrutis is made explicit. Even apart from the principle of Her inclusion within Him, it is therefore reasonable to say that explicit statements calling Her “the Sovereign of the Sovereign” possess especially strong authority for Her sovereignty even in relation to Īśvara.
+
+Another verse says:
+
+> त्वामेवाहुः कतिचिदपरे त्वत्प्रियं लोकनाथं किं तैरन्तःकलहमलिनैः किञ्चिदुत्तीर्यमग्नैः । त्वत्संप्रीत्यै विहरति हरौ संमुखीनां श्रुतीनां भावारूढौ भगवति युवां दैवतं दम्पती नः ॥
+>
+> “Some declare You alone to be supreme; others declare Your beloved, the Lord of the worlds. What have we to do with those whose minds are stained by inward quarrel, some rising a little and others sinking? For us, when the śrutis turn toward Hari, who sports for Your delight, the divine object established in their deepest purport is You two together—the Bhagavat-couple.”
+
+Since this divine couple constitute the paired Supreme Deity and the refuge of all, it is impossible even to suspect real rivalry between them or any possibility of inferiority and superiority. Indeed, the very attempt to introduce such a comparison is aesthetically and doctrinally tasteless. What should be accepted is their unobstructed love free from even the scent of disparity; their eternal inseparability and equality; their nature as love itself; and the fact that Lordship resides jointly in both as a *vyāsajya-vṛtti*.
+
+The *Godāstuti* speaks of “disputes concerning inferiority, superiority, and equality.” By mentioning inferiority and superiority first as positions to be rejected and equality last, as the point at which the argument comes to rest, it suggests that equality is the final and highest conclusion. In the Śrī Rāmānuja siddhānta, the doctrine that Īśvaratva resides jointly in the divine husband and wife is explicitly stated in many sayings of the earlier ācāryas preserved in the Drāviḍa work called the *Vārtāmālā*. The *Pṛthu-gadya* also clearly declares Lakṣmī’s sovereignty to be infinite and intrinsic.
+
+Therefore, without abandoning confidence in the first-described sense in which She is sovereign even over Īśvara, the immediately following address “**beloved of the Lord of the worlds**” suggests another reassuring fact: because She is the intensely beloved one of the Lord of the worlds, He will never frustrate Her desire to secure fearlessness for Her own subjects, nor will He ever reject Her word spoken on their behalf. The opening of the ancient *Mukundamālā*, “O beloved of Śrī,” should be remembered here. Because He is the beloved of Śrī, He becomes the giver of the highest boon, liberation. In the *Varadarājastava*, Śrīmad Dīkṣita suggests in the opening benedictory verse that the very name “Varada,” “Giver of boons,” already includes His status as the giver of liberation, and makes this explicit in the final pāda: “May Mukunda grant me the eternal highest good.”
+
+“**Knowing Your compassion toward one who is subdued.**” The poet has been raised from childhood in the hereditary service-lineage of the royal household constituted by Śrī Raṅganātha and Śrī Raṅganāyikā. By daily acting as their *vandin*, he has repeatedly practiced *śeṣatva* in the form of bowing and submission before them. The *Bhāmatī*, in explaining the Upaniṣadic expression “peaceful, controlled” (*śānta, dānta*), illustrates *dānta* with an animal made fit to bear a yoke, cart, or load. In that sense the poet possesses at least some degree of *dāntatva*: the submissiveness appropriate to *śeṣatva*, a readiness to bend low in the service of praise that accords with his essential status as servant.
+
+Thus the sense is: “Knowing Your innate compassion toward me, who am *dānta* in the sense of not being wholly unsubdued, I shall praise without fear.” The absence of being *adānta* is itself a positive condition called *dāntatva*. If one were utterly unsubdued, one would neither seek compassion nor receive it. The verse does not intend to claim a plenitude of the positive virtue of perfect self-control. Rather, following the principle “one positive state is the absence of its contrary; there is no wholly different third thing, because such a thing cannot be defined,” it seems to intend merely some minimal positive state of *dāntatva* indicated by the absence of complete unsubduedness.
+
+Both servitude and surrender are present in this poet. For one born in a lineage of servants, submissiveness in performing the hereditary servant-task of praise is natural. He has uttered words such as “I take refuge” and “Be my refuge.” Although he lacks the knowledge, power, and other qualifications required for adequately praising You, he knows at least this much: toward me, who am somehow subdued before You, Your compassion is certain.
+
+Finally, by saying “I shall praise” in the second half of the second verse, the poet indicates that the principal praise proper begins only from this point onward.
+
+**End of the commentary on Verse 2.**
+
+---
+</details>
 </details>

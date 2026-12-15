@@ -262,4 +262,11 @@ When asked “If they are going for their own sake, what would they say there?�
 - *Or adiyAnum uLan enRE* – Saying that there is a person (me) who is ananyaprayOjana (one who does not expect anything but kainkaryam). They would remain resigned thinking that there is none as said in SrI bhagavath gIthA 7.19 “*sa mahAthmA sa dhurlabha:*” (Such large-hearted souls are rare to attain); there is no one to inform my matters saying “don’t think like that, there is one person (AzhwAr)”; what shall I do?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வருவார் செல்வார் வண்பரிசாரத்திருந்த என் திருவாழ்மார்வற்கு என் திறம் சொல்லார் செய்வதென் ? உருவார் சக்கரம் சங்கு சுமந்து இங்கு உம்மோடு ஒருபாடுழல்வான் ஓரடியானு முளனென்றே. Verse. Those who come and those who go — will they not tell my plight to Him of the Śrī-blessed chest who dwells in bounteous Pariśāram, [telling him] that "here too there is a servant of yours who wanders about at [your] side, bearing the well-formed discus and conch"? What is to be done? Commentary. (வருவார்) Reflecting that "the reason he does not come, while I suffer thus, is that he does not know of my affliction (vyasana)" — [the Āḻvār] concludes that those going and coming on their own errands
+
+(sva-kārya-artha) are going up to Tiruppariśāram and coming from there, and [says]: Will they not tell my plight to Him of the Śrī-blessed chest (tiruvāḻ-mārbaṉ), who at Tiruppariśāram is as mother and father to me and seeks me out — [telling him] that "here in this world there is a servant of yours who, bearing his supremely beautiful divine weapons — the conch, the discus (Sudarśana), and the rest — roves behind him like a shadow (chāyā) when he goes forth alone"? What is to be done? — so he says.
+</details>
 </details>

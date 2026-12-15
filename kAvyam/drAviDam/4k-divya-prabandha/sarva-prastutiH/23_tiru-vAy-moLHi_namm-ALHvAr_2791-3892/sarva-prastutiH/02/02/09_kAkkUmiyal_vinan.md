@@ -280,4 +280,22 @@ See nampiLLai‘s vyAkyAnam.
 - *than … ulagugaLE* – In the lotus flower in his divine navel, he creates brahmA and explains him the process of creation; brahmA who is most intelligent (and blessed) then creates indhra, the other dhEvathAs, their residences etc., in proper order/structure.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காக்கு மியல்வினன் கண்ணபெருமான், சேர்க்கை செய்து தன்னுந்தியுள்ளே, வாய்த்த திசைமுக னிந்திரன் வானவர், ஆக்கினான் தெய்வ வுலகுகளே. Verse. Kaṇṇaṉ, the Lord whose nature is to protect, having brought them into union, within his own navel produced the well-set four-faced one (Brahmā), and Indra, and the celestials, and the divine worlds. Commentary. (காக்கும்) It is not creation alone that has the Supreme Person as its agent. All three — the creation, sustenance, and dissolution of the entire universe, from Brahmā down to a blade of grass (brahmādi-stamba-paryanta) — have the Supreme Person as their sole agent (parama-puruṣa-kartṛka). Therefore He alone is the Lord of all — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Our great Lord Kṛṣṇa, whose nature is to protect, gathered all things together and then from His own navel produced the worthy four-faced one, Indra, the celestials, and the divine worlds.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The ninth verse affirms that He alone is Lord because creation, continued existence and dissolution all follow His ordering.
+
+**Vyākhyāna:** “His nature is to protect”: Protection is His intrinsic disposition. Compare the cited verse beginning “Not in the accumulation of wealth” (न संपदां समाहारे; *na saṃpadāṃ samāhāre*, etc.). “The great Lord Kṛṣṇa”: He is the Supreme Lord who descended as Kṛṣṇa precisely for the protection of beings. “Having brought together”: When the time for withdrawal (*saṃhāra*) arrived, He drew everything together within Himself, in accordance with the statement beginning “It becomes one with Him” (तम एकीभवति; *tam ekībhavati*). “Within His navel”: From His divine navel-lotus He then created Brahmā, outstanding in the capacity to create, and also Indra, the other gods and the celestial worlds.
+</details>
 </details>

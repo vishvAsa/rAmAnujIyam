@@ -332,4 +332,9 @@ emperumAn is appearing majestic due to his uncontrollable independence, is havin
 अंतुलेनि तन स्वातंत्र्यमु कारणंगा भगवानुडु गंभीरंगा कनिपिस्तुन्नाडु, ऎर्रटि दिव्य नेत्रलतो, मुदुरु मेघ वर्णमुतो,  अग्निनि पोलिन ऎर्रटि पॊडवैन मुत्यपु दृढ पर्वतमुला उन्न ना प्रभुवु चतुर्भुजालतो दर्शनमिस्तू नन्नु तन सेवकुडिगा स्वीकरिंचाडु; तन कृपकु नन्नु ऎन्नडू वेरु काकुंडा ना वाक्कु सेवलनु स्वीकरिंचाडु;  लक्ष्मी समेतुडिगा तिरुक्कुडंदैलो दर्शनमिस्तू, ना सेवलनु अंदुकुंटुन्न ओ ना स्वामी! नीवु पिराट्टि समेतुडिगा ना स्वरसेवलनु अंदुकुंटुंडगा चूसिन पिदप नेनिक विश्रांति तीसुकोनु. ई शरीरंतो ना संबंधान्नि तॊलगिंचि नी दिव्य तिरुवडिनि नाकु प्रसादिंचुमु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அரியேறே! என் அம்பொற் சுடரே! செங்கட் கருமுகிலே!, எரியே! பவளக் குன்றே! நாற்றோள் எந்தாய்! உனதருளே, பிரியா அடிமை யென்னைக் கொண்டாய் குடந்தைத் திருமாலே!, தரியே னினியுன் சரணந் தந்தென் சன்மம் களையாயே. Verse. O lion-bull! O my beautiful golden radiance! O red-eyed dark cloud! O flame! O coral hill! O my four-shouldered Father! By your grace [alone] you have taken me into a service [that] parts not [from you]. O Tirumāl of Kuṭantai! I shall not [now] endure [separation]. Give [me] your refuge (śaraṇa) [now], and [then] remove my [round of] birth (saṉmam)! Commentary. (அரியேறே) By your grace (kṛpā), showing me your beauty, you have made me one whose sole delight is servitude [to you], to the very end of [my] self (ātmānta-dāsyaika-rati). Henceforth I cannot sustain myself (dhāraṇa), parted from your holy feet, [for even] a single moment (kṣaṇa-mātra). Therefore, first give [me] your holy feet, and [then] afterward graciously remove my obstacle (pratibandhaka) [of the body] — so he says.
+</details>
 </details>

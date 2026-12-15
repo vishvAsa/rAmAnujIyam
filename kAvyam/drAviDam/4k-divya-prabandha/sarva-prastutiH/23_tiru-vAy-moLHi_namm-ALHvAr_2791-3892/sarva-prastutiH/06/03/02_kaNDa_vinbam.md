@@ -250,4 +250,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thiruviNNagar nannagarE* – As SrIvaikuNtam is still not seen, should it even be considered as an abode? The abode \[thiruviNNagar\] which is dear to him is our destination.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கண்ட இன்பம் துன்பம் கலக்கங்களும் தேற்றமுமாய்த் தண்டமும் தண்மையும் தழலும் நிழலுமாய்க் கண்டு கொள்தற்கரிய பெருமான் என்னையாள்வானூர் தெண்திரைப்புனல் சூழ் திருவிண்ணகர் நன்னகரே. Verse. Being the pleasure and the pain [that are] beheld [experienced], the confusions and the clearings [of mind]; being punishment (daṇḍa) and gentleness, the flame and the shade — the Benefactor hard to behold, who rules me [as his servant]: his town is the fair city of Tiruviṇṇakar, girt with clear-waved waters! Commentary. (கண்ட இன்பம்) The Lord of all (sarveśvara) — being the inner Self of the mutually contrary further things [that are] experienced: pleasure and pain, turbidity and serenity, punishment and grace, cold and heat, and the rest (upalabhyamāna-sukhaduḥkha-kāluṣya-prasāda-nigrahānugraha-śītoṣṇādy-anyonya-viruddha-vastvantarātmabhūta), and [yet himself] most hard to behold (su-durdarśa) — [is he whom] I beheld with [my] eye, [and] who entered [and abides] so that I might do [him] service. That sacred city [is] Tiruviṇṇakar — [thus] he experiences the sacred city — so he says.
+</details>
 </details>

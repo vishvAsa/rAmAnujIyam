@@ -238,4 +238,9 @@ See nampiLLai‘s vyAkyAnam.
 - *irAp pagal inRiyE* – For worldly people, there are different tasks for night and day; for AzhwAr, this is the only activity at all times; as sIthAp pirAtti thought about SrI ayOdhyA as her own residence as said in SrI rAmAyaNam sundhara kANdam 33.17 “*samA dhvAdhaSa thathrAham rAghavasya nivESanE*” (I enjoyed all pleasures in SrI rAma’s residence for twelve years), AzhwAr’s heart considers paramapadham to be its own residence.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆகம் சேர் நரசிங்கமதாகி ஓர் ஆகம் வள்ளுகிரால் பிளந்தானுறை மாக வைகுந்தங் காண்பதற்கு என் மனம் ஏகமெண்ணும் இராப்பகலின்றியே. Verse. My heart thinks of one thing alone — with no [thought of] night or day — [namely] to see the vast Vaikuṇṭha where he dwells who, becoming the man-lion (Narasiṃha) fitted [to] the [demon's] body, split open a certain body [Hiraṇyakaśipu's] with his great claws. Commentary. (ஆகம் சேர்) Experiencing (anubhava) this marvel (āścarya), [my heart] now longs to go to the sacred Realm where he dwells — he who [also] performed such [other] deeds (evaṃ-vidhaceṣṭita) — and to see him. But that [Realm] is exceedingly far (atidūra). What shall I do with this heart of mine? — so he says.
+</details>
 </details>

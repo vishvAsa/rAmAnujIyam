@@ -283,4 +283,11 @@ See nampiLLai‘s vyAkyAnam.
   - *AychchiyarkkE Udhum* – That is, this flute sound will put those \[elders\], who are guarding, to sleep and will pull the young girls by their hair. It is like saying “the arrow shot at this person” \[aimed at and hitting the target\]. Even if I survived the other harmful entities, I will not survive this flute sound. If the torments of all of those together are at one level, the torment of the flute sound alone is at a higher level.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+புதுமண முகந்து கொண்டெறியுமாலோ பொங்கிள வாடை புன்செக்கராலோ, அது மணந்தகன்ற நங்கண்ணன் கள்வங் கண்ணனிற் கொடிதினி யதனிலும்பர், மதுமணமல்லிகை மந்தக்கோவை வண்பசுஞ்சாந்தினில் பஞ்சமம்வைத்து, அது மணந்தின்னருள் ஆய்ச்சியர்க்கே ஊதுமத்தீங்குழற்கே உய்யேன் நான். Verse. It scoops up the fresh fragrance and flings [it] — alas! the surging young north wind, the mean red[-glow of sunset] — alas! The thievery of our Kṛṣṇa, who consorted [with me] and then withdrew, is crueller than Kṛṣṇa [himself]; and beyond that — setting the pañcama [note] into the honey-fragrant jasmine, the mantammelody, and the rich fresh sandal, and blending [with] that fragrance — the sweet flute that he plays, with [his] sweet grace, for the cowherd-women alone: for that sweet flute, I shall not survive. Commentary. (புதுமண முகந்து கொண்டு) While the surging young north wind thus scoops up the fresh fragrance and flings [it], on top of that, the mean red-glow [of sunset] came and afflicted (bādha) [me]. On top of that, the union (kalavi) of our Kṛṣṇa — who, in a manner beyond telling and beyond all measure (atimātra), united with me and [then] withdrew — stands crueller than [Kṛṣṇa] himself and cuts me. Beyond that, the honey-fragrant jasmine, the
+
+mantam-melody-garland, and the rich fresh sandal came and afflicted [me]. Beyond that, the one sound of the sweet flute — which he sets the pañcama [into] and plays so as to be heard by us cowherd-women (āycciyar) alone, that [we] might come to him [and] he weave the round-dance (kuravai) with us and consort [with us] — that alone stands and makes an end of me — so she says.
+</details>
 </details>

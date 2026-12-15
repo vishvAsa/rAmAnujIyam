@@ -286,4 +286,9 @@ Even if the whole town is asleep, when looked around for good companions in the 
 - *val vianaiyEn Avi* – My self which is destined to live for 100 years even while being separated; she is thinking “is this AthmA which is not becoming weakened even after being separated, going to finish?”. The protector has not arrived, my friend is more anguished than me, now, are those harmful ones (the ones who hurl accusations), the protectors?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஊரெல்லாம் துஞ்சி யுலகெல்லாம் நள்ளிருளாய், நீரெல்லாம் தேறியோர் நீளிரவாய் நீண்டதால், பாரெல்லா முண்ட நம் பாம்பணையான் வாரானால், ஆரெல்லே! வல்வினையேன் ஆவி காப்பாரினியே? Verse. All the town has fallen asleep; all the world has become deep darkness; all the waters have grown still — it has lengthened into one long night! Our Lord of the serpent-couch, who swallowed all the earth, comes not — ah, alas! Who now shall guard the life (āvi) of me, of cruel karma? Commentary. (ஊரெல்லாந் துஞ்சி) Pirāṭṭi, who had [thus] resolved (adhyavasitā) upon riding the maṭal, [now,] having become so utterly sunk (atyantam avasannā) that she is not able (kṣamā) to ride the maṭal — [while] all creatures (sarva-jantu) are fast asleep (prasupta) and all the world is filled with darkness (andhakāra-paripūrita) — [endures as] a certain long night comes and, nowhere ending, [seems to last for ever]. In this state, if that supremely compassionate one (parama-kāruṇika) of the serpentcouch does not come, how am I henceforth to sustain myself (dhāraṇa)? — so she says.
+</details>
 </details>

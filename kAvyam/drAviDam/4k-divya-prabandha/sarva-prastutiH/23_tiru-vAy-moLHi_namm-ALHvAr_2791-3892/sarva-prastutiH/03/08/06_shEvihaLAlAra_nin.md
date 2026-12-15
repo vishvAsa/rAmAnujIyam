@@ -285,4 +285,38 @@ When asked “Isn’t this experience found in paramapadham only?”,
 - *enadhu AviyE* – My prANa will not listen when said “we should wait for emperumAn to come at his own will”. It is of the nature as said in thiruvAimozhi 9.9.6 “*avan aruL perum aLavil nillAdhu*” (My prANa cannot wait for him to come and give his mercy).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Cramming my ears to the full with the fruits that are the poems of your fame, steeped in the honey of measured melody — my soul, without flagging, cherishes [the longing] to behold you, of the long golden discus, [here] upon the earth. Commentary. (Cevikaḷāl-āra) My soul, cramming my ears to the full with the fruits that are the poems of your fame, mingled in the honey that is measured melody (kāla-paṇ), cherishes without flagging [the longing] to behold you, of the long golden discus, in this world — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+செவிகளாலார நின்கீர்த்திக்கனியென்னும்
+கவிகளே* காலப்பண்தேன் உறைப்பத்துற்று*
+புவியின்மேல் பொன்னெடுஞ்சக்கரத்து உன்னையே*
+அவிவின்றி ஆதரிக்கும் எனதாவியே.
+
+**IAST-style transliteration**
+
+cevikaḷālāra niṉkīrttikkaṉiyeṉṉum
+kavikaḷē* kālappaṇtēṉ uṟaippattuṟṟu*
+puviyiṉmēl poṉṉeṭuñcakkarattu uṉṉaiyē*
+aviviṉṟi ātarikkum eṉatāviyē.
+
+**English translation of the pāsuram**
+
+My very life wishes to drink to the full, through the ears, the fruit-like poems of your fame steeped in the honey of ancient melodies; yet it also longs without respite for you, the Lord of the great golden discus, here upon the earth.
+
+**English translation of the commentary — Avatārikā**
+
+My life-breath longs to hear of your renown and to experience you.
+
+**English translation of the commentary — Vyākhyāna**
+
+“With the ears”: let the ears consume to their fullness the fruits which are poems of your fame, richly soaked in the honey of traditional musical modes. “Here upon the earth”: my very life longs to see you, who hold the immense, beautiful golden discus in your divine hand, here in this worldly realm where one might encounter you, not only after traveling to the supreme abode.
+</details>
 </details>

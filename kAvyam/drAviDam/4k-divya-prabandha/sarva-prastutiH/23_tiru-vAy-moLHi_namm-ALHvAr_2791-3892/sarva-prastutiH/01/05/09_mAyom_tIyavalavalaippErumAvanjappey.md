@@ -358,4 +358,24 @@ Who was the one who changed pUthanA’s poison to nectar?
 - *am mA mUrththiyaich chArndhE* – surrendering unto such great personality who has a distinctly beautiful form and thus be protected.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+That the great, deceitful demoness of wicked wiles should die, He became a pure infant and made her poison-milk into nectar, and consumed it — the Wondrous One; the sole Leader of the celestials; the beloved of the Lotus-Lady; the Mother of every soul; my Lord: having resorted to that great-formed One, we shall not perish. (Māyom) Our Lord — who, though Lord of all and sovereign of the immortals that know no weariness, came and was born with His own unique divine form to protect His devotees; whose one nature is to destroy His devotees’ foes, heedless of merit or fault; whose one sustenance is the protection of all His devotees; and who is therefore my
+
+very Master — Him I take hold of, for the sake of establishing this His essential nature, and will never let Him go again, he says. TRANSLATOR’S NOTE The refrain māyom — ‘we shall not perish’ — answers the near-death of the previous decad. The Pūtanā episode (the infant Kṛṣṇa turning the demoness’s poisoned breast-milk to nectar) shows the Lord destroying the devotee’s enemies while yet an infant — majesty and helpless intimacy in one image. The Āzhwār resolves to cling to Him precisely to ‘establish’ the Lord’s need-for-His-devotees.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+We shall not perish! The wondrous One, a pure child, drank the poisoned milk as nectar and destroyed the great deceitful demoness with wicked snares. The unique Lord of the immortals, beloved of the lotus-Lady, mother to every living being, the universal Master—such is the wondrous form of my own Lord whom I have reached.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The Āḻvār says, “Butter belonging to loving people like Yaśodā is nectar to You; contact with me, however, must be poison. It is proper that I withdraw.” The Lord replies, “Just as Pūtanā's poison did not harm Me, your defects cannot harm Me.” At this the Āḻvār becomes reassured: “If that is so, I shall not depart.”
+
+**Vyākhyāna:** “We shall not perish” means that we shall not have to die. “Evil, deceitful ...”: Pūtanā, wicked at heart, praised and caressed Him like Yaśodā, yet possessed a deception so great that even the Lord, as if unaware of her identity, met her in the condition of a mere child, without mixing His knowledge of divinity into that role. He drank her poisoned milk so that it became nectar to Him, and thereby destroyed her and preserved us. “Unique Master of the immortals ...”: He is the peerless Lord of the tireless immortals, Consort of Śrī, tender as a mother toward all living beings, and universal Master. Revealing such qualities, that great Lord has taken me into His service.
+</details>
 </details>

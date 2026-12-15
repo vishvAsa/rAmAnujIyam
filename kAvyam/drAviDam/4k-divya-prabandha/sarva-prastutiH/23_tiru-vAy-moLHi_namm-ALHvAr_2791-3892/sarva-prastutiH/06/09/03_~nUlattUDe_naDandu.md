@@ -297,4 +297,9 @@ See nampiLLai‘s vyAkyAnam.
     - By “*unnaik kUdAdhE – thaLarvEnO*“, virOdhi (hurdle) is explained.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஞாலத்தூடே நடந்தும் நின்றும் கிடந்திருந்தும் சாலப் பலநாள் உகந்தோறுயிர்கள் காப்பானே ! கோலத் திருமாமகளோடு உன்னைக் கூடாதே சாலப்பல நாள் அடியேனின்னுந் தளர்வேனோ ? Verse. Walking through the world, and standing, and lying, and sitting, for very many days and every age, guarding [all] living beings! — not joining you, [who are] with the beautiful sacred great Lady (Śrī) — for very many days shall I, your servant, still [go on] wasting [away]? Commentary. (ஞாலத்தூடே) O supremely compassionate one who — having made [your] descents (avatāra) as Vāmana, and as the sacred son of the Emperor (Rāma), and as the sacred son of Śrī Vasudeva (Kṛṣṇa), and innumerable [others] — become the object of the eyes of all men (sakala-manuja-nayana-viṣayatāṃ gata), and doing divine deeds that steal away every heart and eye (aśeṣa-mano-nayana-hāri-divya-ceṣṭitāni kurvāṇa), protect all souls in every age (yuga)! — shall I, one [poor soul], [go on] wasting, not being granted, at all times (sarva-kāla), to behold the manner in which you are enshrined together with Pirāṭṭi, and your beauty, and your divine deeds? — so he says.
+</details>
 </details>

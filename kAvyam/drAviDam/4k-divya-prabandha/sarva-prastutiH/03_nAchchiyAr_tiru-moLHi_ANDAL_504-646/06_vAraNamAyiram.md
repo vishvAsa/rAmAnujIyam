@@ -434,6 +434,30 @@ Oh my dear friend! SrIman nArAyaNa, who is complete in all qualities, is coming 
 ओ ना प्रियमैन मित्रमा! अन्नि शुभ लक्षणाललो परिपूर्णुडु अयिन श्रीमन्नारायणुडु वॆय्यि एनुगुलतो वस्तुन्नाडु. बंगारु पूर्ण कुंभालु (अतिथुलनु निंडु कलशालतो स्वागतिंचे सांप्रदाय पद्धति) आतनि ऎदुट उंच बड्डायि. पट्टणं मॊत्तं तोरणालु मरियु स्तंभालतो अलंकरिंचबडिंदि. स्वप्नंलो इवन्नी चूसि नेनु अनुभविंचानु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I dreamed, my friend, that Nārāyaṇa Nampi was coming in procession, surrounded by a thousand elephants; everywhere people set full golden pots before Him and planted festoons throughout the streets.
+
+**English Translation of the Commentary**
+
+She begins not with herself but with **His arrival**. **“A thousand elephants surrounded Him and went in procession.”** The thousand signifies royal plenitude. The Lord is not presented as a private suitor slipping unnoticed into the house; He comes with the majesty appropriate to the sovereign of both *vibhūtis*. Yet this sovereign procession is for the purpose of marrying one devotee. His greatness does not swallow intimacy; it magnifies the value He places upon the soul He accepts.
+
+**“Nārāyaṇa Nampi.”** The name Nārāyaṇa identifies the universal Lord, the refuge and inner ground of all beings. *Nampi* indicates completeness: He is full in knowledge, power, beauty, virtue, and every auspicious quality. The bridegroom therefore lacks nothing and comes not to fill a deficiency in Himself but to grant Himself.
+
+**“He was walking toward me.”** The commentator delights in the movement. The One to whom all beings must go has Himself begun the approach. His majestic gait is part of the dream’s enjoyment. Āṇḍāḷ says to her friend, in effect, “I saw Him not merely enthroned but actually coming on the road toward us.”
+
+The city responds with **full golden pots** (*pūrṇa-kumbha*) and **festoons**. The full pot is an auspicious sign of plenitude and welcome. Golden vessels at the thresholds and decorations across the streets indicate that the entire community recognizes the event. The world around her has become a wedding-city.
+
+The commentary also notes a theological symbolism. The Lord who creates and fills the universe can create the dream-world required for His devotee’s consolation. There is therefore no absurdity in the extraordinary magnificence: the same sovereign who manifests cosmic worlds can manifest these auspicious forms in dream.
+
+She closes every verse with **“I saw it in a dream, my friend.”** The phrase preserves both joy and poignancy. The event was vivid enough to recount stage by stage, but she still needs the friend to receive and confirm the experience after waking.
+
+---
+</details>
 </details>
 ## ०२ नाळै वदुवै
 
@@ -644,6 +668,28 @@ Oh friend! The auspicious time for the wedding ritual has been fixed for tomorro
 
 ओ मित्रमा! कळ्याणानिकि अनुकूलमैन शुभ मुहुर्तमु रेपु निर्णयिंचबडिंदि. ना स्वप्नंलो, नरसिंह, माधव, गोविंद अने सहस्र दिव्य नामालु उन्न ऒक युवकुडु, मंगळ करमैन वक्क चॆट्टु कोशमुतो अलंकरिंचबडिन पॆळ्ळि पंदिरिलोकि प्रवेशिंचडं नेनु चूशानु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I dreamed, my friend, that they fixed the day, saying, “Tomorrow is the bridal wedding,” and beneath the splendid pavilion adorned with palmyra and areca decorations there entered, like a strong young bull, He who is Mādhava, Govinda, and a majestic lion.
+
+**English Translation of the Commentary**
+
+**“Tomorrow is the wedding.”** The day is formally fixed. The commentary notices the mercy in the word *tomorrow*: a lover in this condition could not bear a date placed far in the future. The Lord’s dream-consolation therefore allows only the shortest interval between announcement and fulfillment. Even “tomorrow” is almost too long, but it gives the rites their proper order.
+
+The pavilion is decorated with **palmyra and areca** and other auspicious materials. The physical setting marks the wedding as a public sacrament rather than a secret encounter. The private longing of previous decads now receives communal sanction and ritual form.
+
+The bridegroom enters as **“a lion”** and **“a bull.”** The lion suggests majesty and fearless power; the young bull suggests vigor, beauty, and masculine excellence. The commentary treats these comparisons as appropriate to the Lord whose tender form nevertheless contains unconquerable strength.
+
+He is **Mādhava**, the Lord of Śrī, and **Govinda**, the protector and delight of cows, earth, Veda, and devotees according to the many traditional explanations of the name. The juxtaposition is significant: the Bridegroom comes already inseparably associated with Śrī; Āṇḍāḷ does not imagine a union that excludes the divine consort. His title Govinda recalls the accessible Kṛṣṇa whom the gopīs loved.
+
+Thus the One entering the wedding pavilion is simultaneously cosmic Lord, Śrī’s consort, cowherd beloved, lion, and youthful bridegroom. The dream holds all these identities together.
+
+---
 </details>
 </details>
 ## ०३ इन्दिरनुळ्ळिट्त देवर्
@@ -878,6 +924,28 @@ Oh friend! Celestial entities such as indhra et al came here and discussed the w
 ओ मित्रमा! इंद्रुडु मरियु इतर देवलोक वासुलंदरू इक्कडकु वच्चि पॆळ्लि एर्पाट्ल गुरिंचि, वधुवुगा नातो चर्चिंचारु. दुर्गा (ना भर्त सोदरि) नाकु पॆळ्लि चीर कट्टडं, सुगंध पूरितमैन पुष्पमाललु वेयडं नेनु ना स्वप्नमुलो चूसानु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I dreamed, my friend, that all the hosts of gods beginning with Indra came and sat assembled, spoke for me as a bride and deliberated; then they clothed me in the consecrated wedding garment, and Antarī placed the bridal garland upon me.
+
+**English Translation of the Commentary**
+
+The wedding is now recognized by the **devas headed by Indra**. Their presence shows the rank of the Bridegroom and the cosmic significance of the event. They do not come as rivals but as witnesses and servants in the Lord’s marriage.
+
+**“They spoke of me as a bride and deliberated.”** The commentator hears the formal language of arranging a marriage: lineage, suitability, and consent are discussed. Yet in the case of the Lord and the soul there is a deeper preexisting fitness—He is the eternal owner, she the *śeṣa*. The human-like deliberation manifests that relation within the sweetness of wedding custom.
+
+They dress her in **the mantra-sanctified bridal garment**. The garment is not mere ornament but ritually consecrated. The commentary enjoys the movement from the earlier garment-decad, where Kṛṣṇa deprived the gopīs of clothes, to this dream, where sacred bridal clothing is deliberately placed upon the bride. Exposure and helplessness have matured into public acceptance and adornment.
+
+**Antarī**—understood in the tradition as a divine female relative, often connected with Durgā/Yogamāyā in Kṛṣṇa’s family narrative—places the wedding garland. The commentary does not treat this as independent deity-worship; she functions within the Lord’s own family and wedding arrangement.
+
+The garland announces mutual choice. Āṇḍāḷ, who formerly sent messengers and signs to discover whether He would come, now sees herself ritually prepared to meet Him.
+
+---
+</details>
 </details>
 ## ०४ नाऱ्ऱिशैत्तीर् त्तङ्कॊणर्न्दु
 
@@ -1091,6 +1159,28 @@ Oh friend! I saw in my dream that many brAhmaNa elders had brought sacred water 
 ओ मित्रमा! अनेक मंदि ब्राह्मनोत्तमुलु नालुगु दिक्कुल नुंडि पवित्र जलालनु तॆच्चिनट्लु नेनु स्वस्पमुलो चूशानु. वारु वेद मंत्रालनु उच्चरिस्तू आ ध्वनुल मध्य आ पवित्र जलालनु अन्नि चोट्ला चल्लडं चूशानु. पूमाललु धरिंचिन कृष्णुडिकि, वारितो पाटु ना चेतिकि रक्षण कंकणान्नि वारु कट्टडं नेनु चूशानु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I dreamed, my friend, that sacred waters were brought from the four directions and duly bestowed; many learned and disciplined brāhmaṇas raised their voices in benediction, and the protective thread was tied for me together with the holy One adorned with a flower-garland.
+
+**English Translation of the Commentary**
+
+**Sacred waters from the four directions** are brought for auspicious purification. The commentary compares the grandeur with royal and divine consecration: no local resource is treated as sufficient for this wedding; sanctity from every quarter converges upon it.
+
+**“Learned, disciplined brāhmaṇas”** are not praised for birth alone. The terms imply learning, conduct, ritual competence, and auspicious disposition. They recite benedictions aloud. The wedding is surrounded by Vedic sound just as Āṇḍāḷ’s own Tamil is elsewhere placed beside Vedic revelation.
+
+The Bridegroom is **“the holy One adorned with a flower garland.”** His holiness is intrinsic; flowers do not purify Him but display His beauty. The garland, fresh and fragrant, suits the bridal setting and also recalls the garlands central to Āṇḍāḷ’s own traditional identity.
+
+**The protective thread** (*kāppu-nāṇ*) is tied. In ordinary ritual it safeguards the participants through the ceremony. In the inner sense the commentator notes the irony that the supreme protector needs no protection. He accepts the rite because He has entered the human form of marriage and delights in fulfilling its conventions for His devotees.
+
+The phrase “for me together with Him” is central. Rites are no longer performed upon Āṇḍāḷ in isolation; bride and Bridegroom are being ritually constituted as a pair in the eyes of the community.
+
+---
+</details>
 </details>
 ## ०५ कतिरॊळिदीफम् कलशमुडनेन्दि
 
@@ -1301,6 +1391,28 @@ Oh friend! Beautiful young girls, holding auspicious lamps which were radiant li
 ओ मित्रमा!  सूर्य कांतुल वंटि मंगळ दीपालनु, स्वर्ण कलशालनु (पूर्णकुंभं) अंदमैन कन्यलु पट्टुकॊनि उत्तर मधुरकि राराजैन ऎंबॆरुमानुनि स्वागतिंचारु. आतडु पादुकलु धरिंचि, अतनि पादाल क्रिंद भूमि प्रतिध्वनिस्तुन्नट्लु गंभीरंगा नडुस्तुंडटं नेनु ना स्वप्नमुलो चूशानु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I dreamed, my friend, that graceful young women came forward to receive Him carrying radiant lamps and auspicious vessels, and the King of Mathurā entered, His sandals touching the ground, while everything everywhere resounded and trembled.
+
+**English Translation of the Commentary**
+
+The reception of the Bridegroom fills the scene with light. **Young women of accomplished grace** carry lamps whose rays shine like the sun, together with ceremonial vessels. Their beauty, movement, song, and festive skill are part of the collective welcome.
+
+He is **“the King of Mathurā.”** The cowherd beloved is also the rightful king. The title gathers royal dignity around the same Kṛṣṇa who once grazed calves. Āṇḍāḷ sees no contradiction between the two modes.
+
+The manuscript’s phrase concerning the **footwear/foot-contact** receives detailed attention in the commentary. The point is that He advances bodily and publicly into the pavilion; this is no distant heavenly vision. His steps touch the earth. The approach becomes audible as well as visible: **the place trembles and resounds**.
+
+One teacher’s explanation, preserved by the commentator, asks why the ground should resound merely from His wedding gait. Another connects the reverberation with the drums and music that accompany the entrance. Both preserve the central image: the bridegroom’s arrival is so momentous that the whole setting seems to participate.
+
+For the dreamer, this is the reversal of earlier waiting. Formerly she searched every direction and did not see Him coming; now all directions announce His entry.
+
+---
+</details>
 </details>
 
 ## ०६ मत्तळङ्काघ्कॊट्ट वरिशङ्गम्
@@ -1502,6 +1614,30 @@ Oh friend! madhuSudhanan (emperumAn) has completeness of all auspicious qualitie
 
 ओ मित्रमा!  सर्व गुण परिपूर्णुडैन वाडु मधुसूदनुडु (ऎंबॆरुमानुडु). अनेक मुत्यपु दंडलतो अलंकरिंचि उन्न  पॆळ्ळि पंदिरिलो, तन चेतिलो ना चेतिनि उंचि, पाणिग्रहणमु चेस्तू नातो परिणयमाडबोतुन्न ना अत्त कॊडुकु (मधुसूदनुडु) नि नेनु ना स्वप्नंलो चूशानु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I dreamed, my friend, that drums were beaten and rows of conches stood sounding; beneath the pavilion where strings of pearl-garlands hung low, Nampi Madhusūdana, my kinsman-bridegroom, came and took my hand in His hand.
+
+**English Translation of the Commentary**
+
+This is the central nuptial moment. **Drums beat and conches sound in ordered rows.** Sound marks public joy. The conch is especially fitting because it is His own emblem; the wedding-city seems to echo Pāñcajanya.
+
+The pavilion is hung with **strings of pearls**. The commentator notes their purity, luminosity, and auspiciousness; they create a canopy worthy of the divine couple.
+
+He is called **“my maittunan”**, a kinship-rich term for the bridegroom/relative acquired through marriage. The transcendent Lord has entered the network of intimate familial relation. *Nampi* once again asserts His fullness even while this relational title makes Him near.
+
+**“Madhusūdana came.”** The slayer of Madhu, destroyer of enemies, is the one who approaches the bride. The heroic hand that removes cosmic opposition now performs **pāṇigrahaṇa**, the taking of the bride’s hand.
+
+**“He took my hand in His hand.”** The commentary treats this as a decisive act of acceptance. The bride does not seize Him; He comes and grasps her. The hand-taking signifies protection, ownership, companionship, and the beginning of shared ritual action. For the *svāpadeśa*, it beautifully expresses the Lord’s acceptance of the dependent self.
+
+Āṇḍāḷ’s repeated “I dreamed, friend” becomes especially poignant here: the tactile certainty of the hand-grasp is being remembered after waking.
+
+---
 </details>
 </details>
 ## ०७ वाय् नल्लार्
@@ -1721,6 +1857,28 @@ Oh friend! Experts in vEdhas were chanting the great vEdhic hymns, with correct 
 
 ओ मित्रमा! स्पष्ठमैन उच्छारणतो वेद निपुणुलु वेद मंत्रालु पठिस्तुन्नारु. वारु लेत आकुलतो उन्न पवित्रमैन गड्डिनि परिचि, ऎंडु कॊम्मलनि अग्निकि समर्पिंचिरि. निंडुगा अलंकरिंचि उन्न महा गजमु वलॆ कृष्ण भगवानुडु  आनंदंतो ना चेयि पट्टुकुनि अग्नि प्रदक्षिणलु चेयुट नेनु स्वप्नंलो चूशानु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I dreamed, my friend, that worthy reciters with pure speech chanted the good Veda and mantras, spread fresh green reeds, kindled the sacred fire, and He—like a great elephant fierce with passion—took my hand and led me around the fire.
+
+**English Translation of the Commentary**
+
+The wedding now enters the **Vedic fire rite**. Qualified reciters utter the mantras with correct speech. Their mouth is “good” because both knowledge and disciplined conduct support the sound. The commentary again aligns right ritual with right understanding; empty sound is not the ideal.
+
+**Fresh green reeds** are laid and the **fire** is established. The Lord, who is Himself the inner ruler of fire and the recipient of sacrifice, accepts circumambulation around the ritual flame. His participation demonstrates His willingness to honor the rites He has ordained.
+
+He is compared to **a great elephant in intense rut/fervor**. The image conveys magnificence, energy, and irresistible masculine presence, not uncontrolled passion in the ordinary defective sense. Divine love is free of karmic compulsion.
+
+Again **He takes her hand**. The hand-grasp continues through the rite: acceptance is not a momentary gesture but a relation in which He leads. Together they perform **circumambulation of the fire**.
+
+In the inner interpretation, the Lord leads the soul through the sacred order rather than leaving it to invent its own path. Even in the highest intimacy, śāstric order is not treated contemptuously.
+
+---
 </details>
 </details>
 ## ०८ इम्मैक्कूम् एऴेऴ्
@@ -1947,6 +2105,28 @@ Oh friend! emperumAn is our refuge in this as well as in all the births to come.
 
 ओ मित्रमा! ई जन्मलोने काक राबोये अन्नि जन्मललो कूडा मनकु एकैक आश्रयं ऎंबॆरुमानुडु. सर्व गुण परिपूर्णुडैन आतडे मनकु स्वामि.  आ नारायणुडु, कृष्ण भगवानुडु, आतडि दिव्य हस्तमुतो (अतनि अनुचरुल पादालनु कूडा पट्टुकोगल), ना पादान्नि पट्टुकुनि सन्नि कल्लुपैन उंचडं नेनु ना कललो चूशानु .
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I dreamed, my friend, that Nārāyaṇa Nampi—our owner and support for this life and for seven times seven births—took my foot with His righteous sacred hand and caused me to step upon the grinding stone.
+
+**English Translation of the Commentary**
+
+The verse states the relationship explicitly. **“For this life and for seven times seven births He is the support.”** The number indicates indefinite continuity. Āṇḍāḷ’s bridal relation is not a temporary emotional episode limited to one body. The Lord-soul relation is permanent.
+
+**“He owns us.”** The plural can include Āṇḍāḷ with all souls who share the relation. *Śeṣatva* is not created by the wedding; it is manifested. The commentator gives special weight to this wording because it prevents the reader from mistaking the bridal metaphor for an autonomous romantic contract between equals.
+
+He is **Nārāyaṇa Nampi**, the complete universal Lord. The very One who owns all beings now bends in intimate service to the bride.
+
+With His **straight, auspicious sacred hand** He takes her foot and places it on the **stone** (*ammi*). In the marriage rite the stone signifies firmness and endurance. The commentary marvels at the role-reversal: the Lord whose feet are ordinarily grasped by devotees now Himself takes her foot in order to complete the rite.
+
+That act displays *sauśīlya* at its highest. Supremacy is not damaged when He touches the devotee’s foot; rather, His greatness is shown in freedom from pride and in His eagerness to secure the relationship.
+
+---
 </details>
 </details>
 ## ०९ वरिशिलैवाण् मुकत्तु
@@ -2178,6 +2358,28 @@ Oh friend! I saw in my dream my brothers, who had their eye brows similar to bow
 ओ मित्रमा! विल्लुलांटि वारि कनुबॊम्मलु मरियु दिव्य तेजस्सु गल मुखालुन्न ना सोदरुलु अग्नि समक्षमुन नन्नु निलबॆट्टि अग्निहोमादुलु गाविंचडं,  नेनु स्वप्नंलो  चूशानु. गंभीरमैन सिंहं लांटि मुखारविंदमु कलिगिन अच्युतुडि दिव्य हस्तान्नि ना चेति पैन उंचि, पेलालु (मुरमुरालु) ना चेतिलो उंचडं,  नेनु स्वप्नंलो  चूशानु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I dreamed, my friend, that my brothers, with bow-like brows and sword-bright faces, came, prepared the face of the blazing fire, and placed me before it; then Acyuta, lion-faced in majesty, placed my hand upon His, and we offered the parched grain into the fire.
+
+**English Translation of the Commentary**
+
+The bride’s **brothers** now take their ritual role. Their descriptions—bow-like brows, sword-like brightness—convey protective vigor. Those who might once have driven Kṛṣṇa away in the secret bathing episode now participate in the sanctioned marriage.
+
+They **prepare the fire and place her before it**. Family, society, and ritual order have ceased to be obstacles; they become collaborators in the divine union.
+
+The Bridegroom is **Acyuta**, the One who never falls from His nature, never abandons those who depend upon Him, and never loses His sovereignty. The name is particularly apt at a rite expressing permanent union. What He takes up, He does not relinquish.
+
+He is also described with **lion-like majesty**. Yet that formidable Lord puts His hand in position beneath hers for the offering. The two hands act together.
+
+**The parched-grain offering** (*lāja-homa*) is performed. The commentary preserves the ritual specificity rather than flattening the scene into “they were married.” Āṇḍāḷ’s dream is detailed because she desires not an undefined closeness but the complete, recognized conjunction of bride and Lord.
+
+---
+</details>
 </details>
 ## १० कुङ्गुममप्पिक्कुळिर् शान्दम्माट्टित्तु
 
@@ -2375,6 +2577,28 @@ Oh friend! I saw in my dream that vermillion was applied on the body; cool sanda
 
 ओ मित्रमा! ना शरीरमुपै कुंकुम पूवुतो कूडिन नलुगु, चल्लनि चंदन लेपनमु चेशारु, एनुगुपैन ऎंबॆरुमानुडितो पाटु नेनु दिव्यंगा अलंकरिंचबडिन वीधुल गुंडा पट्टणं चुट्टू  वॆळ्ळानु. मा इरुवुरिकी सुगंध जलालतो स्नानं गाविंचडं नेनु ना स्वप्नंलो चूशानु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I dreamed, my friend, that they anointed us with kuṅkuma and applied cooling sandal paste; we went in procession around the auspicious streets, and afterward I went together with Him to the place of the wedding water, where upon the elephant we were given the ceremonial bath.
+
+**English Translation of the Commentary**
+
+After the core marriage rites comes festive public completion. **Kuṅkuma** and **cool sandal paste** are applied. The former carries auspicious bridal color; the latter cools and fragrances the body. The commentator sees in the combination both splendor and relief after the intensity of the rites.
+
+The couple make a **procession through the auspicious streets**. Earlier the first verse described Nārāyaṇa entering through decorated streets toward the bride. Now bride and Bridegroom move together. The narrative has passed from expectation to shared public presence.
+
+They proceed **together** to the ceremonial bathing place. The word indicating companionship is important: no stage now separates her from Him.
+
+The **elephant** returns, linking the end of the dream with the royal elephants at the beginning. The marriage is framed by royal procession. Upon or in connection with the elephant they receive the **mañjana**, auspicious bath with wedding water.
+
+The commentary takes the circular structure as satisfying: He arrived amid royal signs; after hand-taking and all rites, they leave as a recognized pair amid the same grandeur. The dream has supplied a complete wedding rather than a fragment.
+
+---
 </details>
 </details>
 ## ११ आयनुक्काहत्तान् कण्डकनाविनै
@@ -2625,6 +2849,46 @@ periyAzhwAr is praised by those born in the clan of brAhmaNas. He is the leader 
 
 ब्राह्मनोत्तमुलचे कीर्तिंचबडिन वारु पॆरियाळ्वार्लु. वारु श्रीविल्लिपुत्तूर्कि नायकुडु. पॆरियाळ्वार्ल कुमार्तॆ अयिन आंडाळ् कृष्ण भगवानुनि तन स्वप्नंलो ऎला परिणयमु आडिंदो आमॆ दयतो वर्णिंचिन ई पदि पाशुरमुलनु नेर्चुकुन्न वारिकि गॊप्प गुणालतो, भगवत् विषयमुललो निमग्नमै उंडे पॆरियाळ्वार्ल वंटि संतानमु पॊंदि ऎल्ल कालमु संतोषमुगा जीविस्तारु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+This dream that she herself saw for the sake of the Cowherd—these pure Tamil garland-verses, twice five, were spoken by Kōtai, daughter of the lord of famous Villiputtūr of the Veyar lineage. Those who master them will obtain good children and rejoice.
+
+**English Translation of the Commentary**
+
+The phalaśruti calls the Lord simply **“the Cowherd.”** All the cosmic and royal titles of the dream resolve into the intimate Kṛṣṇa of the cowherd clan. Āṇḍāḷ saw the dream **for His sake**: its emotional and theological center is not marriage as a worldly institution but union with Him.
+
+She identifies herself as **Kōtai**, connected with the Veyar-famed lord of Villiputtūr, Periyāḻvār. The paternal and civic genealogy mirrors the family-rich wedding itself: divine love does not erase her place within the lineage from which her Tamil revelation emerges.
+
+The verses are a **pure Tamil garland**. Their purity includes linguistic beauty and the purity of their divine object. Though the conventional phrase says “twice five,” the transmitted decad includes the concluding phalaśruti in the received numbering; the commentary preserves the traditional designation.
+
+The promised fruit is **good children and joy**. This is particularly appropriate to wedding songs. Recitation of *Vāraṇam Āyiram* entered living marriage tradition precisely because the decad describes the auspicious sequence so completely. The commentator, however, does not let the worldly fruit eclipse the deeper content: the supreme auspiciousness is the relation with the Lord manifested through the dream-marriage.
+
+The “good children” can be received in the straightforward promised sense. More broadly, the verses confer auspicious continuity upon household life when that life is oriented toward Bhagavān. The dream of the divine wedding thus becomes a blessing recited at human weddings without ceasing to point beyond them to the eternal Lord-soul bond.
+
+---
+
+**Concluding Note on **Vāraṇam Āyiram**
+
+The commentary reads the decad as a divinely granted interval of sustenance. Āṇḍāḷ’s waking separation is not yet over, but Nārāyaṇa gives her a dream detailed enough to be almost sacramental: He arrives, is publicly received, accepts her hand, leads her through the rites, places her foot upon the stone, joins in the offerings, and goes with her through the final procession and bath.
+
+The wedding imagery therefore has two simultaneous truths. At the level of *līlā* and poetic experience it is a fully embodied bridal dream. At the level of *svāpadeśa*, every rite manifests the self’s preexisting and permanent relation of dependence, possession, protection, and service to Nārāyaṇa. The dream does not create belonging; it allows the devotee to experience, in nuptial sweetness, what is eternally true.
+
+# Seventh Tirumoḻi — **Karuppūram Nāṟumō / Address to Pāñcajanya** (567–576)
+
+**Avatārikā**
+
+The preceding dream of marriage gave Āṇḍāḷ an experience of union, but waking separation returned. Her longing now fixes itself upon an object that enjoys a privilege denied to her: the Lord’s conch, Śrī Pāñcajanya. The conch is constantly in His hand, is raised to His mouth, receives the fragrance and taste of His lips, and even rests close to His ear. Āṇḍāḷ therefore addresses it both as a fortunate confidant and as a rival whose intimacy provokes affectionate jealousy.
+
+The commentary treats the decad as more than poetic praise of an ornament. Pāñcajanya is a paradigmatic *nitya-kainkarya* servant. It came from an apparently low and dangerous origin, abandoned what did not belong to its true nature, entered the Lord’s hand, and thereafter existed only for Him. The commentator repeatedly draws a spiritual analogy: the soul too must leave false identification, become established in its relation of *śeṣatva* to the Lord, and find its wealth in intimate service. The conch’s whiteness, its rightward spiral, its residence in the divine hand, its sounding at the Lord’s command, its contact with His lips, and its nearness to His ear are all read as signs of an unsurpassed servant’s fortune.
+
+The special intensity of Āṇḍāḷ’s questions comes from the fact that the Lord’s mouth is not an abstract theological object. Earlier Āḻvārs had described Him as honey, milk, sugarcane, fruit, nectar beyond nectar, and the very consummation of taste. Āṇḍāḷ now turns to one that has actually entered that experience and asks it to testify. A person standing outside an experience can only infer; the conch is an insider. Hence the repeated command: “Tell me.”
+
+---
 </details>
 </details>
 

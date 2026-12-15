@@ -287,4 +287,32 @@ Though I am unable to see him, did I at least become saved by forgetting him due
 - *en thakka* … – Matching my nature, I will have an internal vision and through that I will see emperumAn and enjoy him. As the love became the cause for anguish due to not being able to see him, the internal shining wisdom in the heart also became the cause for anguish. The gyAnam (knowledge) and bhakthi (devotion) explained in thiruvAimozhi 1.1.1 “*mayarvaRa madhi nalam aruLinan*” (emperumAn blessed faultless gyAnam and bhakthi), became the hurdles themselves. AzhwAr says “Do I even need this knowledge which matches my stature, which stops me from forgetting him and sustaining myself?”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சக்கரத்தண்ணலே யென்று தாழ்ந்து கண்ணீர் ததும்ப, பக்கம் நோக்கி நின்றலந்தேன் பாவியேன் காண்கின்றிலேன், மிக்க ஞான மூர்த்தியாய வேத விளக்கினை, என் தக்க ஞானக் கண்களாலே கண்டு தழுவுவனே. Verse. “O Lord of the discus!” — [so crying,] bowing low, tears welling up, I stood looking about and grew faint; sinner that I am, I do not [get to] behold [you]. The lamp of the Veda, who is the embodiment of surpassing knowledge (jñāna-mūrti) — [when] shall I behold [him] with the knowledge-eyes (jñāna-cakṣus) fit for me, and embrace [him]? Commentary. (சக்கரத்தண்ணல்) “O Lord of the discus!” — bowing low, tears welling up, I stood looking about and grew exceedingly faint. Sinner that I am, I am not granted to behold [you]. O Lord — omniscient (sarvajña), knowable through the whole Veda (sakala-veda-vedya)! — [when shall I] behold [you] with certain knowledge-eyes (jñānacakṣus) fit for me, and embrace [you]? How am I to hold [on, and endure]? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சக்கரத்தண்ணலேயென்று தாழ்ந்துகண்ணீர்ததும்ப
+பக்கம்நோக்கிநின்றலந்தேன் பாவியேன்காண்கின்றிலேன்
+மிக்கஞானமூர்த்தியாய வேதவிளக்கினை என்
+தக்கஞானக்கண்களாலே கண்டுதழுவுவனே.
+
+**IAST transliteration**
+
+cakkarattaṇṇalēyeṉṟu tāḻntukaṇṇīrtatumpa
+pakkamnōkkiniṉṟalantēṉ pāviyēṉkāṇkiṉṟilēṉ
+mikkañāṉamūrttiyāya vētaviḷakkiṉai eṉ
+takkañāṉakkaṇkaḷālē kaṇṭutaḻuvuvaṉē.
+
+**Verse translation:** Crying “O Lord of the discus!” I fall low with overflowing tears and look about in helplessness. Sinful as I am, I do not see him. When will I see and embrace, with eyes of knowledge suited to me, that light of the Vedas, the form of perfect knowledge?
+
+**Commentary — introductory note:** I cannot forget him and live comfortably when I fail to see him. Why then have I been given knowledge that reveals him and yet leaves me unable to experience him?
+
+**Commentary — detailed explanation:** “O Lord of the discus!” means, “You who showed the discus and thereby drew me completely to yourself!” Uttering this, I collapse and stand with tears brimming, looking toward the places where you might come and appear. I grow utterly weary and, because I am a great sinner, do not obtain sight of you. “Embodiment of surpassing knowledge” refers to the one whose nature is complete knowledge, known only through the Vedas. “Seeing and embracing” means seeing and fully enjoying him.
+</details>
 </details>

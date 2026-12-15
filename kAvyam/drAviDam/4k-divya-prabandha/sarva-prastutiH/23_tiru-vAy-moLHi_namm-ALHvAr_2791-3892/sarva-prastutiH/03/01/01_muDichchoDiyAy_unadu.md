@@ -302,4 +302,38 @@ See nampiLLai‘s vyAkyAnam.
 - *katturaiyE* – please explain.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+முடிச்சோதியா யுனது முகச்சோதி மலர்ந்ததுவோ? அடிச்சோதி நீ நின்ற தாமரையாய் அலர்ந்ததுவோ? படிச்சோதி யாடையொடும் பல்கலனாய், நின் பைம்பொன் கடிச்சோதி கலந்ததுவோ? திருமாலே! கட்டுரையே. Verse. Is it your face's radiance that has blossomed, becoming the radiance of your crown? Is it the radiance of your feet that has bloomed, becoming the lotus on which you stand? Together with your world-radiant garment and your many ornaments, has [all this] mingled with the radiance of your fresh-golden waist? O Tirumāl, declare it plainly! Commentary. (முடிச்சோதி) As he proceeds experiencing the Sacred Hill, beholding Aḻakar there, out of surpassing love (prīty-atiśaya) he speaks in wonder (vismita) of the beauty that lies in the harmony (sērtti) between Aḻakar's sacred ornaments and his divine limbs (divyāvayava) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+முடிச்சோதியாய் உனதுமுகச்சோதிமலர்ந்ததுவோ*
+அடிச்சோதிநீநின்ற தாமரையாய் அலர்ந்ததுவோ*
+படிச்சோதியாடையொடும் பல்கலனாய்* நின்பைம்பொன்
+கடிச்சோதிகலந்ததுவோ திருமாலேகட்டுரையே.
+
+**IAST-style transliteration**
+
+muṭiccōtiyāy uṉatumukaccōtimalarntatuvō*
+aṭiccōtinīniṉṟa tāmaraiyāy alarntatuvō*
+paṭiccōtiyāṭaiyoṭum palkalaṉāy* niṉpaimpoṉ
+kaṭiccōtikalantatuvō tirumālēkaṭṭuraiyē.
+
+**English translation of the pāsuram**
+
+O Lord of Lakṣmī, tell me plainly! Did the radiance of your face blossom into the radiance of your crown? Did the splendor of your feet bloom into the lotus on which you stand? Did the beauty of your waist mingle with your yellow-gold garment and your many ornaments, becoming their radiance?
+
+**English translation of the commentary — Avatārikā**
+
+The Āḻvār marvels at the perfect and natural harmony between Aḻagar’s divine limbs and his divine adornments.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The crown”: Has the brilliance of your divine face unfolded as the brilliance of the crown? Has the beauty of the divine feet blossomed as the lotus that serves as their seat? “The garment and the rest”: Has the distinctive radiance of your waist become the naturally beautiful divine yellow garment and the other ornaments, mingling with your divine body? He asks: “You and the divine Consort together must be pleased to tell me.”
+</details>
 </details>

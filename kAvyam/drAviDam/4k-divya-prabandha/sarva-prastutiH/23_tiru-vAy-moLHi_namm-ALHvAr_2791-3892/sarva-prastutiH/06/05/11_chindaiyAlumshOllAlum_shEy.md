@@ -304,4 +304,11 @@ See nampiLLai‘s vyAkyAnam.
 - *sem thamizh …* – Honest thamizh, fresh thamizh. Reveals the meanings elaborately. Those who can practice this will get to serve SrIya:pathi. Just as iLaiyaperumAL (lakshmaNa) served perumAL and pirAtti together, they will also get to serve emperumAn who is with pirAtti.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சிந்தையாலுஞ் சொல்லாலுஞ் செய்கையினாலும் தேவபிரானையே தந்தை தாயென்றடைந்த வண்குருகூரவர் சடகோபன் முந்தையாயிரத்துள் இவை தொலைவில்லிமங்கலத்தைச் சொன்ன செந்தமிழ்ப் பத்தும் வல்லார் அடிமை செய்வார் திருமாலுக்கே. Verse. By thought and by word and by deed, [taking] the divine Benefactor alone as [his] father [and] mother, Caṭakōpaṉ of bounteous Kurukūr, [who thus] resorted [to him] — of the primal thousand, these, upon Tolaivillimaṅkalam, [these] ten [of] pure Tamil (centamiḻ) — those able [to recite them] shall do service (aṭimai) to Tirumāl [himself]! Commentary. (சிந்தையாலும்) Caṭakōpaṉ of Kurukūr, who by the workings of speech, mind, and body (vāṅ-manaḥ-kāya-vṛtti) resorted to the divine Benefactor alone as [his] father [and] mother — of the thousand Tiruvāymoḻis he uttered, [the] essence of the whole Veda (sakala-veda-sāra-bhūta), those able [to recite] this Tiruvāymoḻi, [itself] the essence [of that thousand] (sāra-bhūta), shall render all-service, dear [to them], to the Lord and to Pirāṭṭi (abhimata-sarva-śeṣa-vṛtti) — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · SIXTH PAT TU · DECADE 6 6.6 — “Mālukku vaiyam aḷanta maṇāḷaṟku” மாலுக்கு வையம் அளந்த மணாளற்கு The love-mad girl of the last decade has fallen into a swoon, having lost herself and all her belongings. Her mother, overwhelmed by anguish even more than the girl and herself vanquished by the Lord's qualities and deeds, babbles — naming, verse by verse, what her daughter has lost to him: her conch-bangles, her fair complexion, her dignity, her grace, her chastity, her body, her lustre, her excellence, her loveliness, and at last her whole self and all she had. Each verse pours out the Lord's epithets in the dative — “to Māl who measured the world, to him of the conch and discus, to the Boar, to the Dwarf, to Kākutstha” — and closes: “to him my girl has lost…”
+</details>
 </details>

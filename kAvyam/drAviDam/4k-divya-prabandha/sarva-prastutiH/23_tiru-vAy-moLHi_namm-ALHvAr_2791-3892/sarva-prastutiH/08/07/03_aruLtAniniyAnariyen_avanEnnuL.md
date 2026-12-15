@@ -261,4 +261,9 @@ When asked “Why so?” AzhwAr says,
 - *mAya mayakku mayakkE* – Or, did he manifest his amazing deceitful acts and bewilder me? For a long time he bewildered me with this prakruthi (worldly matter) and now he is bewildering me with his love.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அருள்தானினி யானறியேன் அவனென்னுள் இருள் தானற வீற்றிருந்தா னிதுவல்லால் பொருள் தானெனின் மூவுலகும் பொருளல்ல மருள் தானீதோ? மாயமயக்கு மயக்கே. Verse. I know now no [other] grace; he sits enthroned within me so that my darkness is quite gone. Save this, if [we speak of] a [real] thing (poruḷ), the three worlds are no [real] thing [to me]. Is this some delusion (maruḷ)? Or the bewildering bewilderment of [his] wondrous power (māyā)? Commentary. (அருள் தான்) Save this grace by which he has abided within me, I count no other as [real] grace; and he too, save this abiding within me, counts not even the cosmic eggs (aṇḍa) that are his instruments of sport (līlopakaraṇa), nor the sacred Realm, as a [real] thing. Having thus spoken of Emperumāṉ's ardent attachment (abhiniveśa) toward himself, and then reflecting on his own lowliness (nikarṣa), [the Āḻvār says:] such a treasure (sampat) as being an object of the Lord's attachment in this manner (evaṃ-vidha-bhagavad-abhiniveśa-viṣayatva) cannot befall (sambhava) me. This can only be either my own delusion (bhrama), or that he has deluded me — otherwise it does not fit, so he says.
+</details>
 </details>

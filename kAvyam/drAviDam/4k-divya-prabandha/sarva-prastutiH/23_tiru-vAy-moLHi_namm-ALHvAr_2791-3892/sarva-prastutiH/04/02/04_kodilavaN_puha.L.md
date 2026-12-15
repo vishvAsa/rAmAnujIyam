@@ -277,4 +277,32 @@ See nampiLLai‘s vyAkyAnam.
 - *thadam thOLiyE* – My daughter who is extremely beautiful is desiring for the thiruththuzhAy from the divine feet of emperumAn, which is the abode of auspicious qualities. Who will babble in such incoherent manner – the one who is the target of these beautiful shoulders (emperumAn) or she herself? \[He should be longing for her instead\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கோதில வண்புகழ் கொண்டு சமயிகள், பேதங்கள் சொல்லிப் பிதற்றும் பிரான் பரன், பாதங்கள் மேலணி பைம்பொன் துழாயென்றே ஓதுமால், ஊழ்வினையேன் தடந்தோளியே. Verse. “The fresh-gold tuḷasī that adorns the feet of the Benefactor, the Supreme, of whom the votaries [of the several schools], taking up [his] flawless, bounteous glory, babble, telling [it] in [their] differing [ways]!” — only this my broad-shouldered [daughter], [child] of me [bound by] fated karma, recites. Commentary. (கோதில) She raves many times over, saying only “that tuḷasī” — through longing for the fresh-gold tuḷasī worn upon the feet of the Lord, of whom the divine beings (divya-puruṣa) — who, when they experience some one particular quality (guṇaviśeṣa), become, vanquished by that quality, servants [saying], “Save this quality I know no other” — babble to one another, helplessly overcome (vivaśa) by the distinctiveness (vailakṣaṇya) of the quality each has experienced over against the qualities experienced by the others (itarānubhūta-guṇa) — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கோதிலவண்புகழ் கொண்டுசமயிகள்
+பேதங்கள்சொல்லிப் பிதற்றும்பிரான்பரன்
+பாதங்கள்மேலணி பைம்பொன்துழாயென்றே
+ஓதுமால் ஊழ்வினையேன் தடந்தோளியே.
+
+**IAST transliteration**
+
+kōtilavaṇpukaḻ koṇṭucamayikaḷ
+pētaṅkaḷcollip pitaṟṟumpirāṉparaṉ
+pātaṅkaḷmēlaṇi paimpoṉtuḻāyeṉṟē
+ōtumāl ūḻviṉaiyēṉ taṭantōḷiyē.
+
+**Verse translation:** “The bright golden tulasī adorning the feet of the supreme Lord, whose stainless, abundant fame leads followers of different schools to speak separately, each celebrating one aspect!” So recites my broad-shouldered daughter—I whose karma is ancient.
+
+**Commentary — introductory note:** The mother says that her daughter seeks the tulasī upon the divine feet of the Supreme Lord who dwells exalted above all in the eternal world.
+
+**Commentary — detailed explanation:** Different groups become so attached to the Lord's particular qualities that, when contemplating one, they cannot pass on to another. Each speaks of distinctions among those qualities and, overcome by the Lord's generosity, talks with passionate abandon. This is the Lord whose superiority transcends everyone and everything. “I of ancient karma” means that the mother must have committed the sin responsible for witnessing such suffering. “Broad-shouldered” means that her shoulders have a beauty capable even of making the Lord beg for their embrace.
+</details>
 </details>

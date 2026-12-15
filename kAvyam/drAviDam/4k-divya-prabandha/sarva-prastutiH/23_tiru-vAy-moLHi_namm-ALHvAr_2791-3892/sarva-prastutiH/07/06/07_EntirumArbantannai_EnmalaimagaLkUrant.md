@@ -239,4 +239,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kANEnO* – \[Will I not see?\] Hence, it is concluded; attaining the desired goal is at his disposal; my actions are also at his disposal, to not let me try on my own. Now, only if the result is acquired by my effort, there is reason for delay; as the result is at his disposal, there should not be any delay. Even after this being the case, as AzhwAr is seeing himself not having attained the result, becomes anguished thinking “Will I perish with this longing?”
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என் திருமார்பன் தன்னை என் மலைமகள் கூறன் தன்னை என்றும் என் நாமகளை அகம்பாற் கொண்ட நான்முகனை நின்ற சசீபதியை நிலங்கீண்டெயின் மூன்றெரித்த வென்று புலன் துரந்த விசும்பாளியைக் காணேனோ? Verse. My Lord of the sacred breast; [him whose inner Self is] the sharer [Śiva] of my Mountain-Lady [Pārvatī]; [him whose inner Self is] the four-faced one [Brahmā] who ever holds within [him] my Speech-Lady [Sarasvatī]; [him whose inner Self is] the standing Consort of Śacī [Indra]; [him] who dug up the earth [as Boar], who burnt the three forts, who conquered and drove out the senses [i.e. mastered them] — [him] the Ruler of the [Sacred] sky — shall I not behold? Commentary. (என் திருமார்பன் தன்னை) Even as your enjoyment-activities (bhogapravṛtti) depend on you (tvad-adhīna), the enjoyment-activities of Brahmā, Rudra, and the rest (brahma-rudrādi) too depend on you. Since [it is] so, my desire (apekṣita) too is to be gained by your grace alone (tvat-prasādaika-labhya). Though [it be] thus, you [yet] do not do my desire. Am I, then, henceforth but to go, not granted to behold you? — so he says.
+</details>
 </details>

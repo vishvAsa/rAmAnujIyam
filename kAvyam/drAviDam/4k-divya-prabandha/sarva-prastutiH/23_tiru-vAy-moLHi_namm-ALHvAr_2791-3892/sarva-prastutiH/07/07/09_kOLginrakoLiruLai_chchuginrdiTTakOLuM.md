@@ -250,4 +250,9 @@ See nampiLLai‘s vyAkyAnam.
 - *annaimIr kazhaRA niRRirE* – You, being angry, are scolding me thinking that I am assisting in his theft. \[Instead\] Can you help me by stopping this uruveLippAdu (visualisation)? Does being my mother where you can control me, give you rights to scold me? kazhaRal – hurting by words.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொள்கின்ற கோளிருளைச் சுகிர்ந்திட்ட கொழுஞ்சுருளின் உள்கொண்ட நீலநன்னூல் தழைகொல்? அன்று மாயன் குழல் விள்கின்ற பூந்தண் துழாய் விரை நாற வந்து என்னுயிரை கள்கின்றவாறு அறியீர் அன்னைமீர் கழறா நிற்றிரே. Verse. The all-seizing darkness (kōḷ-iruḷ), combed out [into] a rich curl, [its] inner [darkness taken] — is it a thriving strand of good blue thread (nīla-nal-nūl)? No — it is the sacred locks (kuḻal) of the wondrous one (Māyaṉ): [their] fragrance (virai) spreading with the beautiful, cool, opening tuḷasī, they come and steal (kaḷ) my life! You know not [this] way [of it], O mothers — [yet] you [stand] chiding [me]! Commentary. (கொள்கின்ற) Removing the pale (veḷiṟu) outer sheath [the bamboo-like husk] of the abundant darkness (tamas) that, at the time of dissolution (praḷaya-kāla), with no division of day and night (divārātra-vibhāga), pervaded (vyāpin) the whole world (jagat) — is it the essence (sāra), the dark thread-mass (nūṟṟiraḷ), of the rich, dark curl within it? Not so: [it is] the sacred locks (tiru-kuḻal) of Kṛṣṇa of most-wondrous (atyāścarya) beauty — [which,] the fragrance (parimaḷa) of the lovely sacred tuḷasī [that is] blossoming [there] spreading, come and ravish (apahāra) my life-breath (prāṇa). You know not [this]. You [stand] harrying [me], saying whatever [comes to you] — so she says.
+</details>
 </details>

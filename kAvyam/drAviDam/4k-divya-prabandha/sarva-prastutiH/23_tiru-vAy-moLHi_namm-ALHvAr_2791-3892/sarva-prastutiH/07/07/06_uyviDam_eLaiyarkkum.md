@@ -236,4 +236,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kANmingaLE* – She is assuming that they too can see everything through uruveLippAdu (visualisation); because AzhwAr‘s nature \[of considering everyone to be similar to self\] is explained already in thiruvAimozhi 2.1 “*vAyum thirai*“.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உய்விட மேழையர்க்கும் அசுரர்க்கு மரக்கர்கட்கும் எவ்விடம் என்றிலங்கி மகரந் தழைக்குந் தளிர்கொல்? பைவிடப் பாம்பணையான் திருக்குண்டலக்காதுகளே கைவிடலொன்றுமின்றி அடுகின்றன காண்மின்களே. Verse. [Asking] “where is the refuge for hapless women, and for asuras, and for rākṣasas?”, shining — are they sprouts (taḷir) that put forth [as pendants the] makara-[fish, i.e. the ear-rings]? [No —] they are the sacred ear-ring ears (tiru-kuṇṭalak-kātu) of him who has for [his] couch the serpent [Ādiśeṣa] of the spreading, poison[-fanged] hood (pai): with no leaving-go (kaiviṭal) at all, they [ever] slay [me] — behold! Commentary. (உய்விடம்) [Asking] “where is the refuge (uyviṭam) for feeble women (abalā), and for asuras, and for rākṣasas?”, shining — are they sprouts (taḷir), [namely] the sprouting-forth of the sacred makara-ear-rings (tiru-makara-kuṇḍala)? [No —] they are the sacred ear-ring ears of the Lord — [he] who has for [his] couch Tiruvanantāḻvāṉ (Ādiśeṣa), [the serpent] possessed both of hoods (phaṇa) blossomed [open] through [their] touch (sparśa) with him, and of poison (nañcu) [such] that the hostile (pratikūla) may not [even] approach, and [who is] the prop (uttambhaka) of his sacred beauty (tiru-aḻaku): unceasingly (nirantara) they harry [me] — behold, [O women]! — so she says.
+</details>
 </details>

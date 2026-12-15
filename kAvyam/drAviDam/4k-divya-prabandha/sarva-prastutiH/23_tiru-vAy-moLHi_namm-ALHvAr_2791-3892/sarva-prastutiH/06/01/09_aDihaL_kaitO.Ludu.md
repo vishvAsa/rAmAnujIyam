@@ -276,4 +276,9 @@ See nampiLLai‘s vyAkyAnam.
 - *vERu koNdE – kURumin* – As said in SrI rAmAyaNam AraNya kANdam 15.6 “*sIthA samaksham kAkuthstham*” (lakhmaNa spoke to SrI rAma, in the presence of sIthA), please inform this message in the presence of the one who will make it happen. Inform him where he is along with the one \[SrI mahAlakshmi\] who will give him good advice.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அடிகள் கைதொழுது அலர்மேலசையும் அன்னங்காள்! விடிவை சங்கொலிக்குந் திருவண்வண்டூருறையும் கடிய மாயன் தன்னைக் கண்ணனை நெடுமாலைக் கண்டு கொடிய வல்வினையேன் திறங்கூறுமின் வேறுகொண்டே. Verse. O swans that sway upon the [lotus-]blooms, worshipping the Lord (aṭikaḷ) with folded [wing]-hands! Beholding the swift wondrous one (Māyaṉ), Kaṇṇaṉ, the tall Māl, who dwells in Tiruvaṇvaṇṭūr — where the conch sounds [at] daybreak — take [him] aside (vēṟu koṇṭu) and tell [him] the plight of me, of cruel, strong karma! Commentary. (அடிகள்) [When they ask,] “if we go, will it be [an unseasonable] hour for us?” — the hour at which you set forth will be the hour of his sacred waking (tiruppaḷḷiuṇartal); and, on his sacred waking, beholding him — whose nature it is to remove in a single moment (kṣaṇa) all the sufferings of those who resort to him (āśrita), and who is easily accessible to those who resort to him (āśrita-sulabha) — take [him] aside and tell [him] the plight of me, of cruel, strong karma — so she says.
+</details>
 </details>

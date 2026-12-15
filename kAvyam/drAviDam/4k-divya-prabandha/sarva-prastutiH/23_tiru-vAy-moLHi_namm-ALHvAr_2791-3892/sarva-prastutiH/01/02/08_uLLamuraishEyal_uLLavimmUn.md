@@ -381,4 +381,22 @@ Understanding the purpose of mind, speech and body which we have from the beginn
 मनकि अति सुलुवुगा लभ्यमैन मन मनस्सु, वाक्कु, शरीरं यॊक्क उद्देश्यान्नि अर्थं चेसुकोवडं, प्रापंचिक सुखाल पट्ल आसक्तिनि वदिलि, मनकि तगिनवाडैन भगवान् अधीनुडै उंडालि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+These three that are yours — mind, word, and deed — recognising [their true purpose], turn them from [all else] and let them subside within the Lord. (Uḷḷam) ‘With what instruments is this service to be done?’ To  this:  the  three  —  speech,  mind,  and  body (vāṅ-manaḥ-kāya) — need not be newly acquired but are already given and ready. Reflecting that they were fashioned for the very purpose of rendering service to the Lord (bhagavat-paricaryā), turn them back from every object other than Him and make them fixed upon the Lord, he says. TRANSLATOR’S NOTE The instruments of service are not to be procured — we already possess them. Speech, mind, and body were made for God’s service; misdirecting them to worldly ends is the only error. Surrender here is simply restoring these faculties to their designed purpose.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Take these three—mind, speech, and bodily action—turn them from all else, and let them become absorbed in contemplation of the Lord.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The eighth verse describes how to worship.
+
+**Vyākhyāna:** “Mind ...”: Mind, speech, and body are the three instruments already available to you; you need not go seeking them. Examine why they were given and what purpose they properly serve, remove their improper inclination toward external objects unrelated to that purpose, and direct them toward Him.
+</details>
 </details>

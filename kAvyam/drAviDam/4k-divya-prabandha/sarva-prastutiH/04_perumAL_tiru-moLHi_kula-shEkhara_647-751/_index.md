@@ -2,6 +2,162 @@
 title = "+०४ पॆरुमाळ्-तिरुमॊऴि कुलशेखर ६४७-७५१ ५ श्रीः"
 
 +++
+<details><summary>उत्तमूर् वीरराघवाचार्यः - अवतारिका (GPT 5.6 Sol.)</summary>
+
+# Perumāḷ Tirumoḻi — Vyākhyā of Uttamūr Vīrarāghavācārya
+
+**Complete English Translation**
+
+**Source:** Transcribed Maṇipravāḷa (Tamil + Sanskrit) text supplied by the user. Obvious transcription noise, repeated running invocations, page furniture, and irrelevant artifacts have been omitted; meaningful textual content has been retained in sequence.
+
+---
+
+**Opening Invocations**
+
+**Original**
+
+ஸ்ரீ:
+
+श्रीमते रङ्गरामामुजाय महादेशिकाय नमः
+
+ஆழ்வார் எம்பெருமானார் தேசிகன் திருவடிகளே சரணம்.
+
+குலசேகரப்பெருமாள் திருவடிகளே சரணம்.
+
+**IAST Transliteration**
+
+Śrīḥ.
+
+śrīmate raṅgarāmānujāya mahādeśikāya namaḥ.
+
+āḻvār emperumāṉār tēcikaṉ tiruvaṭikaḷē caraṇam.
+
+kulacēkarapperumāḷ tiruvaṭikaḷē caraṇam.
+
+**English Translation**
+
+Glory! Obeisance to the great preceptor Śrī Raṅgarāmānuja. The sacred feet of the Āḻvārs, Emperumāṉār (Rāmānuja), and Deśika are my refuge. The sacred feet of Kulacēkara Perumāḷ are my refuge.
+
+# Perumāḷ Tirumoḻi
+
+**Prabandha-rakṣā — Introductory Verse**
+
+**Original (Sanskrit)**
+
+श्रीरङ्गलक्ष्मण मुनीन्द्रमुखान् प्रणम्य श्रीविष्णुवद्भुवनपालन तत्परस्य।  
+कोल्लीश्वरस्य कुलशेखरदिव्यसूरेः भक्त्यात्म वाङ्मय सुधारस भावकः स्याम्॥
+
+**IAST Transliteration**
+
+śrīraṅgalakṣmaṇa-munīndra-mukhān praṇamya śrīviṣṇuvad-bhuvanapālana-tatparasya |  
+kollīśvarasya kulaśekhara-divyasūreḥ bhaktyātma-vāṅmaya-sudhārasa-bhāvakaḥ syām ||
+
+**English Translation**
+
+Having bowed to the foremost sages beginning with Śrī Raṅgalakṣmaṇa, may I become one who enters into and makes manifest the nectar-essence of the sacred compositions whose very soul is devotion, belonging to Kulacēkara Divyasūri, lord of Kolli, who was intent upon protecting the world like Śrī Viṣṇu himself.
+
+**Original (Tamil-script rendering of the Sanskrit verse)**
+
+ச்ரீரங்கலக்ஷ்மண முநீந்த்ர முகாந் ப்ரணம்ய  
+ச்ரீவிஷ்ணுவத் புவந பாலந தத்பரஸ்ய  
+கொல்லீச்வரஸ்ய குலசேகர திவ்யஸூரே:  
+பக்த்யாத்ம வாங்மய ஸுதாரஸ பாவக: ஸ்யாம்.
+
+**IAST Transliteration**
+
+śrīraṅgalakṣmaṇa munīndra mukhān praṇamya  
+śrīviṣṇuvat bhuvana pālana tatparasya  
+kollīśvarasya kulaśekhara divyasūreḥ  
+bhaktyātma vāṅmaya sudhārasa bhāvakaḥ syām.
+
+**English Translation**
+
+The meaning is the same as the Sanskrit verse above.
+
+**Introduction to the Prabandham**
+
+Perumāḷ Tirumoḻi is the fourth Divya-prabandham in the *Mutalāyiram* and stands immediately before Nācciyār Tirumoḻi. “Perumāḷ” here is Kulacēkara Perumāḷ. The sacred name given to him by his father was itself Kulacēkara. Just as Śrīman Nārāyaṇa, who assigns Brahmā and Rudra their respective functions in creation and dissolution while reserving sovereign rule to himself, acquired the title *Perumāḷ*, so too Kulacēkara excelled in kingship and was therefore called Perumāḷ. Among the Āḻvārs he alone was a reigning king who also bestowed an *aruḷicceyal*; hence his sacred utterance is called *Perumāḷ Tirumoḻi*.
+
+There are two taniyans concerning him. Of these, the first is said to have been composed by Uḍaiyavar, Śrī Rāmānuja.
+
+**Taniyan 1 — Attributed to Śrī Rāmānuja**
+
+**Tamil Mūlam**
+
+இன்னமுதமூட்டுகேன் இங்கே வா பைங்கிளியே!  
+தென்னரங்கம் பாடவல்ல சீர்ப் பெருமாள், பொன்னம் (னின்)  
+சிலை சேர் நுதலியர் வேள் சேரலர் கோன்  
+எங்கள் குலசேகரனென்றே கூறு.
+
+**IAST Transliteration**
+
+innamutam ūṭṭukēṉ iṅkē vā paiṅkiḷiyē!  
+teṉṉaraṅkam pāṭavalla cīr-perumāḷ, poṉṉam (ṉiṉ)  
+cilai cēr nutaliyar vēḷ cēralar kōṉ  
+eṅkaḷ kulacēkaraṉ eṉṟē kūṟu.
+
+**English Translation of the Taniyan**
+
+“O green parrot, come here! I shall feed you sweet nectar. Say only: ‘Our Kulacēkara — the glorious king who can sing of beautiful southern Araṅgam, the Cupid of women whose fair brows are joined to bow-like eyebrows, the sovereign of the Cēras.’”
+
+**English Translation of the Commentary**
+
+“Green parrot” means a fresh green parrot. “Come here” means “come to this place.” “Sweet nectar” means delicious *amṛta*; “I shall feed you” means “I shall cause you to eat it.” What must the parrot do in return? It must say: “Our Kulacēkara — the glorious Perumāḷ, the king endowed with auspicious qualities, capable of praising beautiful Śrīraṅgam in song; golden-hued, or connected with women of beautiful foreheads and bow-like eyebrows, for whom he is like Manmatha; the foremost ruler of the Cēra lineage.”
+
+At Divya-deśas such as Śrīraṅgam there is a custom of training parrots to say “Raṅga! Raṅga!” But Emperumāṉār, whose devotion to Kulacēkara Perumāḷ was great because Kulacēkara’s love for the servants of Raṅgan was even more intense than his love for Raṅgan himself, felt it especially fitting to train parrots to pronounce Kulacēkara’s sacred name. The expression beginning “southern Araṅgam” reveals this *bhāgavata-prāvaṇya*, his deep inclination toward the devotees of the Lord.
+
+The “parrot” may also signify a disciple. A “green parrot” would then be someone such as Kūrattāḻvān. “I shall feed you sweet nectar” can mean: “I shall explain subtle and special meanings clearly to you.” Those meanings are contained in Perumāḷ Tirumoḻi. Before receiving them, the disciple is to contemplate the sacred names of Kulacēkara. Alternatively, the “sweet nectar” is precisely the recitation of Kulacēkara’s many sacred names. To utter those names and contemplate the qualities they signify is to drink the sweetest nectar; other nectars are merely ordinary nectar and do not possess this special sweetness.
+
+“Southern Araṅgam”: although this Āḻvār sang of many manifestations — Kṛṣṇa, Rāma, Veṅkaṭavan, Vittuvakkōṭṭammān, and the corresponding sacred places — Śrīraṅgan is made foremost here. Kulacēkara regarded Raṅgan himself as Rāma and Kṛṣṇa; he composed more songs about Raṅgan, began his work with Raṅgan, and tradition says that in his capital the cry announcing pilgrimage to Raṅga, the *Raṅga-yātrā-ghoṣa*, was heard continually.
+
+The words beginning with “golden” display another greatness: though he possessed every circumstance in which *artha* and *kāma* might have been treated as the goals of life, he abandoned attachment to them and became wholly absorbed in the Lord. In accord with the injunction, “One should abandon wealth and desire when they are devoid of dharma,” he rejected forms of *artha* and *kāma* opposed to dharma and employed them only in ways favorable to dharma. “Poṉ” (“golden”) may be construed with “forehead” or “women with foreheads.” Merely *am* (“beautiful”) is enough as an adjective for the bow. There is also a reading *poṉṉiṉ*. *Iṉ* means “sweet” or “lovely.” Since an eyebrow resembles a bow, the verse directly calls the eyebrow a bow by complete metaphor. “Our Kulacēkara” means “Kulacēkara who is our master”; some also explain it as “the ornament (*śekhara*) of our lineage (*kula*).”
+
+Thus the first taniyan has spoken of devotion to Bhagavān and detachment. The next taniyan speaks of devotion to the Bhāgavatas and of the exceptional character of his religious conduct. It is attributed to Maṇakkāl Nampi.
+
+**Taniyan 2 — Attributed to Maṇakkāl Nampi**
+
+**Tamil Mūlam**
+
+ஆரங்கெடப் பரன் அன்பர் கொள்ளாரென்று, அவர்களுக்கே  
+வாரம் கொடு குடப்பாம்பிற் கையிட்டவன், மாற்றலரை  
+வீரம் கெடுத்த செங்கோல் கொல்லி காவலன் வில்லவர் கோன்  
+சேரன் குலசேகரன் முடிவேந்தர் சிகாமணியே.
+
+**IAST Transliteration**
+
+āraṅkeṭap paraṉ aṉbar koḷḷār eṉṟu, avarkaḷukkē  
+vāram koṭu kuṭappāmpiṟ kaiyiṭṭavaṉ, māṟṟalarai  
+vīram keṭutta ceṅkōl kolli kāvalaṉ villavar kōṉ  
+cēraṉ kulacēkaraṉ muṭivēntar cikāmaṇiyē.
+
+**English Translation of the Taniyan**
+
+“When the necklace went missing, declaring, ‘The devotees of the Supreme would never take it,’ he showed such partiality toward them that he placed his hand into the pot containing the serpent. He is the righteous-sceptered guardian of Kolli who broke the valor of his enemies, lord of the bowmen, the Cēra Kulacēkara — the crest-jewel among crowned kings.”
+
+**English Translation of the Commentary**
+
+The gloss is as follows. When the *āram*, the jeweled necklace, disappeared and the ministers laid the blame upon the Śrīvaiṣṇavas, Kulacēkara firmly declared, “The lovers of the Supreme, the devotees of Bhagavān, would not take it.” Out of explicit *pakṣapāta*, loving partiality toward those devotees, he inserted his hand into the mouth of the serpent kept in the pot. He was also one who deprived hostile kings of their valor, whose sceptre represented righteous rule, who guarded the city of Kolli, who was lord of the bowmen, who belonged to the Cēra dynasty, and who was the crest-jewel among consecrated kings.
+
+Kulacēkara’s intense absorption in the Śrīvaiṣṇavas is expressed in his own words: “My heart loves, in every birth, the servants who love only the Lord of Araṅgam.” Seeing that Śrīvaiṣṇavas moved freely through the royal palace at all times and in all places without obstruction, jealous ministers and others secretly removed and hid the nine-gem necklace used in the king’s worship of the Lord. When asked where it was, they cast suspicion on the devotees, saying that no one except the Śrīvaiṣṇavas had access to the place. Kulacēkara could not bear this accusation. He ordered that a snake be shut in a pot and kept without food. Before a great assembly and in the presence of the accusers he declared: “I establish the truth that the Śrīvaiṣṇavas did not take it by placing my hand into this pot of the serpent.” He did so, and because the serpent did not bite him, he removed the accusation against them. How immeasurable must his devotion to them have been for him to possess such confidence? The point is that one wonders whether such a *mahānubhāva* could exist in this world.
+
+Another version of the episode is also told. The Āḻvār threw his own ring into the snake-pot and said to the accusers, “If it is true that the Vaiṣṇavas took the necklace, put your hands into this pot and retrieve my ring.” They stood terrified. He then declared that the Vaiṣṇavas had not taken it, put in his own hand, and retrieved the ring, thereby establishing their innocence. Afterward the ministers brought back the necklace, offered it, and begged pardon for their offense. Because of his devotion, his entire kingdom became permeated by Vaiṣṇavism. In keeping with the dictum that a man driven by craving for wealth and sensual enjoyment is not a devotee of Vāsudeva, the realm flourished without such evils as theft.
+
+Was devotion alone so extraordinary in him? The next two lines show that his power was equally distinguished. “Cēra” means that among the royal houses called Cēra, Cōḻa, and Pāṇḍya, he belonged to the Cēra dynasty. Although he was thus from the Malayalam/Cēra country, the title “lord of the bowmen” indicates that by his fame and might he also brought the Cōḻa and Pāṇḍya lands under his authority. Hence he became an overlord even of the Cōḻas and Pāṇḍyas and was called “the crest-jewel among crowned kings.” In this way the name *Kulacēkara* bestowed upon him acquired its fullest significance. He is Kulacēkara of the Prabandham, Kulacēkara the king, Kulacēkara the devotee, and the supreme king who made his realm like Rāma-rājya.
+
+*Vāram* means partiality or special attachment. The expression *kuṭappāmpil* is stronger than merely “in the snake-pot”: it suggests that even though the snake had lain hungry inside the pot, stretching its head to the mouth of the vessel and waiting there with open jaws, Kulacēkara inserted his hand into its very mouth and suffered no harm.
+
+The words beginning “his enemies” are illuminated by titles Kulacēkara applies to himself in his Tirumoḻi: “one with a mighty army beneath the royal umbrella; one with the bright victorious sword; king of Kūṭal; generous Kulacēkara; guardian of Kolli; lord of Kūṭal; king of Kōḻi; Kulacēkara; king of Koṅgu; wielder of a sharp, killing spear; possessor of a victorious spear-army; lord of the city of Kolli, sovereign of Kūṭal; guardian of Kolli, Kulacēkara whose crown is adorned by the feet of Māl; Kulacēkara of the white umbrella and the spear that speaks death; the strong one with the keen spear; king of the Kōḻiyas; Kulacēkara of the umbrella; possessor of an army skilled in slaying; bearer of the brilliant victorious sword; king of the Kōḻiyas; Śekhara.” *Viṟal* means valor or victory, and *tāṉai* means army. From these expressions it is evident that he was a great warrior, that he defeated rulers of many countries, that he was lord of several cities such as Kūṭal, Kolli, and Kōḻi, that he was renowned for both his royal umbrella and his generosity, and that, in addition to all this, he was a noble one wholly absorbed in the feet of Tirumāl. Kūṭal is said to be southern Madurai; Kōḻi is Uṟaiyūr, his city being called Kōḻikkūṭu. Koṅgu was a region ruled by the Cēras adjoining the Malayalam country. He belonged to the Cēra line. Tradition further says that his revered father was named Dṛḍhavrata and that Kulacēkara was born at Tiruvañcikkaḷam on the day of Punarvasu in the month of Māsi.
+
+---
+# First Tirumoḻi — Longing to See Śrīraṅganātha
+
+**Introductory Commentary**
+
+It is entirely fitting that Kulacēkara Perumāḷ, who ruled as a king without deviating from the path of dharma, should have had intense attachment to the son of the emperor Daśaratha, Śrī Rāma. The greatness of Rāma-rājya is praised throughout the world. The king also had devotion to Kṛṣṇa, for Kṛṣṇa destroyed royal lineages that, being embodiments of demonic forces, had sunk into adharma, and then established righteous rulers who had taken refuge in him so that justice would not collapse and dharma might flourish even in the Kali age. The elders therefore regard these two manifestations, Rāma and Kṛṣṇa, as pre-eminent among the ten avatāras.
+
+Those who turn from the *vibhava* manifestations to the *arcā* form say that the special greatness of those avatāras shines forth above all at Śrīraṅgam. This can also be seen in pāsurams such as the one beginning “uṟu sakaṭa…”. Āṇḍāḷ says, “The great city in which the Lord of the Lady dwells is Araṅgam.” The reason is that among the *arcā* manifestations this form is the most ancient; he is therefore called Periya Perumāḷ. He first dwelt in Satyaloka for the salvation of the immortals; he entered this earth for the salvation of human beings; he was given by Rāma so that even the Rākṣasas might be saved; and, casting his gracious glance toward Vibhīṣaṇa’s capital, he took residence at Araṅgam. Since, in accordance with Rāma’s prayer, this Periya Perumāḷ establishes the path of dharma in this world, our Kulacēkara Perumāḷ cherished extraordinary love for him. He therefore begins by yearning to experience Raṅgan. The first three Tirumoḻis concern Araṅgan. Since he will later reveal his deep orientation toward the Bhāgavatas, this first Tirumoḻi arises from the preceding and foundational orientation toward Bhagavān himself.
+</details>
+
 ५
 
 श्रीः

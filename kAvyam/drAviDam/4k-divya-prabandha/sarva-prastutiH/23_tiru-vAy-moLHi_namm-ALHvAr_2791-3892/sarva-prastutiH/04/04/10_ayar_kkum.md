@@ -311,4 +311,32 @@ See nampiLLai‘s vyAkyAnam.
 - *val vinaiyEnE* – I have committed great sins to see her in this state. Like emperumAnAr grieved after kUraththAzhwAn lost his eyes, the divine mother is grieving on seeing the state of her daughter.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அயர்க்கும் சுற்றும் பற்றிநோக்கு மகலவே நீள்நோக்குக் கொள்ளும், வியர்க்கும் மழைக்கண்துளும்ப வெவ்வுயிர் கொள்ளும் மெய்சோரும், பெயர்த்தும் கண்ணா, என்று பேசும், பெருமானே! வா! என்று கூவும், மயல்பெருங் காதலென் பேதைக்கென் செய்கேன் வல்வினையேனே. Verse. She swoons; she grips [things] all around and looks [about]; she casts a long, farreaching gaze into the distance; she sweats; her rain[-cloud] eyes brimming, she draws hot sighs; her body grows faint; again she speaks, “O Kaṇṇā!”; she cries out, “O Benefactor, come!” — for my simple girl of great love-madness, what am I to do, I of cruel karma? Commentary. (அயர்க்கும்) Through the excess of anguish (vyasanātiśaya) she lies with her senses gone. Then, waking after a long while, taking it that he has come near her, she grips [things] all around and looks [about]; and when she sees [him] not near, she casts a long gaze into the distance; and when she sees [him] not [even] far off, she melts like water. Her rain[-cloud] eyes brimming, she draws hot sighs; her body grows faint. Again she speaks, “O Kaṇṇā!”; she cries out, calling “O Benefactor, come!” For my simple girl, upon whom love-madness (kātal-mayal) has mounted thus, what am I to do, I the sinful one? — so she wails.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அயர்க்கும்சுற்றும்பற்றிநோக்கும் அகலவேநீள்நோக்குக்கொள்ளும்
+வியர்க்கும்மழைக்கண்துளும்ப வெவ்வுயிர்கொள்ளும்மெய்சோரும்
+பெயர்த்தும்கண்ணாஎன்றுபேசும் பெருமானேவாவென்றுகூவும்
+மயற்பெருங்காதலென்பேதைக்கு என்செய்கேன்வல்வினையேனே.
+
+**IAST transliteration**
+
+ayarkkumcuṟṟumpaṟṟinōkkum akalavēnīḷnōkkukkoḷḷum
+viyarkkummaḻaikkaṇtuḷumpa vevvuyirkoḷḷummeycōrum
+peyarttumkaṇṇāeṉṟupēcum perumāṉēvāveṉṟukūvum
+mayaṟperuṅkātaleṉpētaikku eṉceykēṉvalviṉaiyēṉē.
+
+**Verse translation:** She faints, then turns and looks in every direction; she gazes far into the distance, sweats, her rain-like eyes overflow, her breathing grows hot, and her body gives way. Again she says, “Kṛṣṇa!” and cries, “O Lord, come!” What can I, a sinner, do for my young, helpless daughter afflicted with overwhelming, maddening love?
+
+**Commentary — introductory note:** The mother describes the successive transformations caused in her daughter by an intensity of suffering that has made her unable even to contemplate objects which bring the Lord to mind. She asks what she can possibly do.
+
+**Commentary — detailed explanation:** First she remains motionless without any movement of thought. Then, even when a breeze passes, she supposes that the Lord has arrived; she looks around attentively. When she fails to see him, she stretches her eyes across the greatest distance she can survey, toward the regions where he might be. Failing again, she grows angry: “While I am suffering in this way, he still does not come!” She sweats. Her anger subsides, and grief makes her weep; then even weeping ceases and she breathes helpless sighs. Again she speaks his name. Repeated contemplation gives rise to an almost visible manifestation of the Lord (*uruvēḷippāṭu*); thinking that he has arrived, she addresses him: “Can you not come?” Such is the overwhelming love that has deprived her of judgment. She is still too young to heed beneficial counsel. I, whose sins are great, see no means of helping her.
+</details>
 </details>

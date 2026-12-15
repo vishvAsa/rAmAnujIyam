@@ -330,4 +330,11 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கார்வண்ணன் கண்ணபிரான் கமலத்தடங்கண்ணன் தன்னை ஏர்வளவொண்கழனிக் குருகூர்ச் சடகோபன் சொன்ன சீர்வண்ணவொண்தமிழ்கள் இவையாயிரத்துளிப்பத்தும் ஆர்வண்ணத்தாலுரைப்பார் அடிக்கீழ்ப்புகுவார் பொலிந்தே. Verse. The cloud-hued one, Kaṇṇaṉ the Benefactor, of the wide lotus-eyes — of the glory-hued bright Tamil [songs] that Caṭakōpaṉ of Kurukūr of beautiful, fertile bright fields uttered; of the thousand, these ten too — those who recite [them] with [true] love's [full] measure (ār-vaṇṇam) shall, resplendent, enter beneath [his] feet. Commentary. (கார்வண்ணன்) Those who recite, with [full] measure of love (ārvaṇṇam), this Tiruvāymoḻi, uttered of the Lord — dark like a rain-cloud (nīla-meghanibha),  of  eyes  spotless,  long,  [and  lovely]  as  lotus-petals  (puṇḍarīkadaḷāmalāyatekṣaṇa), accessible to those who resort to him (āśrita-sulabha) — shall, becoming ones whose sole delight is subordination to the Lord (bhagavac-cheṣataikarati), be granted to enter beneath his holy feet — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · FIFTH PAT TU · DECADE 2 5.2 — “Polika polika polika” பொலிக பொலிக பொலிக Beholding the people made Vaiṣṇavas by his teaching in “Oṉṟuṉ tēvum,” and filled with unsurpassed joy, the Āḻvār sings a Tiruppallāṇḍu — a benediction of “may you flourish” — over them. He sees a golden age: all sins gone, the hells emptied, Yama unemployed, the Kali age perishing, and the Lord's hosts (his devotees) spreading over the earth, singing and dancing of His essential nature, form, qualities, and deeds. Again and again he calls all to forsake lesser deities and resort to Nārāyaṇa, the Lord of all and the inner Self of every god, and be saved.
+</details>
 </details>

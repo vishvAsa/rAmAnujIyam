@@ -249,4 +249,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ivai enna vidamangaLE* – What kind of togetherness of unrelated objects is this!
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சித்திரத் தேர் வலவா! திருச்சக்கரத்தாய்! அருளாய் எத்தனை யோருகமும் அவையாய் அவற்றுள் இயலும் ஒத்த வொண் பல் பொருள்கள் உலப்பில்லனவாய் வியவாய் வித்தகத்தாய் நிற்றி நீ இவையென்ன விடமங்களே! Verse. O wondrous charioteer (cittira-tēr valavā)! O you of the sacred discus! Make [it] clear [to me]! Being however many ages [there are], and being the bright, manifold, matching things (poruḷkaḷ) that move within them, endless [in number], being [ever] a wonder (viyavu) — you stand [there], skilled (vittakattāy)! What [manner of] conjoinings (viṭamam) are these! Commentary. (சித்திரத்தேர் வலவா!) O you who are able to drive the chariot [so] as [to be] most wondrous (atyāścarya) at the time of charioteering (sārathya)! O you who have the most-wondrous sacred discus that made the day into night on the day of the slaying of Jayadratha (jayadratha-vadha)! Being one who has for [your] glory (vibhūti) the many ages (aneka-yuga), the Kṛta and the rest (kṛtādi), and the beings-and-things (padārtha) — [things] that come to be in those several times (tat-tat-kāla), and, in one manner match (equal) [each other], and, in another manner differ, [and are] manifold in the form of gods, men, and the rest (deva-manuṣyādi-rūpeṇa), [and] innumerable in [their] several individualities (prati-vyakty-asaṅkhyeya) — [and thus] standing [there], astonishing (vismayanīya): what unmatched matchings (cērā-cērtti) are these! — so he says.
+</details>
 </details>

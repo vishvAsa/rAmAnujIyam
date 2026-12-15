@@ -554,4 +554,38 @@ AzhwAr who is having the divine name “SatakOpa” and the family name “mARan
 महा विशिष्टत कलिगिन आळ्वार्तिरुनगरिकि नायकुडैन आळ्वारुकि “शठकोपुडु” अने दिव्य नाममु, “मारान्” अने इंटि पेरुन्न आळ्वारु, चक्रधारि अयिन भगवानुडिकि तन वाक्कु द्वारा सेवलंदिंचारु. वॆय्यि पासुरमुललो ई पदि पासुरमुलनु पाट रूपंलो पाडारु. ई पदि पासुरमुलनु पठिंचगलिगिन वारु, मरळा तिरिगि रालेनि दिव्य श्रीवैकुंठान्नि चेरुकुंटारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆட்செய்தாழிப் பிரானைச் சேர்ந்தவன் வண்குருகூர் நகரான் நாட்கமழ் மகிழ் மாலை மார்பினன் மாறன் சடகோபன், வேட்கையால் சொன்ன பாடல் ஆயிரத் துளிப்பத்தும் வல்லார், மீட்சி யின்றி வைகுந்த மாநகர் மற்றது கையதுவே. Verse. Having done service and reached the Benefactor of the discus; he of the city of bounteous Kurukūr, on whose breast is the day-fragrant magiḻ-garland; Māṟaṉ Caṭakōpaṉ — of the song he uttered out of [loving] longing (vēṭkai); of the thousand, those able [to recite] these ten — for them, without return (mīṭci inṟi), the great city of Vaikuṇṭha, and moreover [all] else, is [theirs] in [their] hand. Commentary. (ஆட்செய்து) The Āḻvār — whose breast is adorned with a garland of unsurpassed fragrance, blossoming filaments, [his] soul's essential nature and body made utterly serene by bathing in the utterly cool, nectar-like tank of service to the Lord  (bhagavat-kaiṅkarya-atiśītalāmṛtamaya-taṭākāvagāhana-suprasannātma-svarūpagātra) — [these ten] of the thousand which he uttered out of unsurpassed devotion toward the Supreme Person (parama-puruṣa-viṣaya-niratiśaya-bhakti): for those able [to recite] them, this [very ability] is what befits them, [and] the supreme goal (paramaprāpya) [is theirs]. And if they [also] desire the Sacred Land, that too is [theirs] in [their] hand — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+B O O K T H I R T E E N · B H A G A VA D -V I ṢA YA M The Fifth Pattu
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஆட்செய்தாழிப்பிரானைச்சேர்ந்தவன் வண்குருகூர்நகரான்
+நாட்கமழ்மகிழ்மாலைமார்பினன் மாறன்சடகோபன்
+வேட்கையாற்சொன்னபாடல் ஆயிரத்துள்இப்பத்தும்வல்லார்
+மீட்சியின்றிவைகுந்தமாநகர் மற்றதுகையதுவே.
+
+**IAST transliteration**
+
+āṭceytāḻippirāṉaiccērntavaṉ vaṇkurukūrnakarāṉ
+nāṭkamaḻmakiḻmālaimārpiṉaṉ māṟaṉcaṭakōpaṉ
+vēṭkaiyāṟcoṉṉapāṭal āyirattuḷippattumvallār
+mīṭciyiṉṟivaikuntamānakar maṟṟatukaiyatuvē.
+
+**Verse translation:** Māṟaṉ Caṭakōpaṉ of bountiful Kurukūr, his chest bearing a fragrant *makiḻ* garland renewed each day, belongs in service to the Lord whose hand holds the discus. Of his thousand songs spoken in fervent longing, those who master these ten have the great city of Vaikuṇṭha, without return, already within their grasp.
+
+**Commentary — concluding note:** To those who learn this decade, the supreme realm is easily attainable.
+
+**Commentary — detailed explanation:** The Āḻvār, captivated by the beauty of the Lord's hand and discus, became his servant and reached his feet. He dwells in Kurukūr and wears upon his chest a *makiḻ* garland made fresh and fragrant each day by the joy of experiencing the Lord. He is the enemy of all that obstructs such experience. “Spoken out of longing” means sung with intense devotion. For those who master these ten among the thousand Tiruvāymoḻi verses, the great city of Vaikuṇṭha, from which there is no return, becomes exceedingly easy to attain. Why does the Āḻvār appear to praise himself in this song? Because his knowledge of the Lord has become fit to proclaim the Supreme Reality, and the overflowing delight of that attainment makes him speak thus. So too the holy Vālmīki praised himself by the words **वाल्मीकिर्भगवानृषिः** (*vālmīkir bhagavān ṛṣiḥ*)—“Vālmīki, the venerable sage.”
+
+*நஞ்சீயர் திருவடிகளே ஶரணம் — Nanjīyar tiruvaṭikaḷē śaraṇam: The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

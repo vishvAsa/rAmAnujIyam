@@ -181,4 +181,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction (*Avatārikā*)**
+
+**Third Tiruvāymoḻi — “Ūṉil vāḻ.”** The Āḻvār experiences the bliss of union with the Lord: peerless, granted to him by the Lord's causeless favour, and impossible for a finite creature to obtain through mere exertion of bodily strength. Such delight cannot be enjoyed alone. Wishing to share it with those qualified to enjoy it, the “immortals who never grow weary,” he concludes by longing, “When shall I reach them?”
+</details>
 </details>

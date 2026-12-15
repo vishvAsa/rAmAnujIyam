@@ -240,4 +240,9 @@ See nampiLLai‘s vyAkyAnam.
 - *punak koL kAyA mEnip pU thuzhAy mudiyArkkE* – emperumAn‘s complexion resembles the complexion of kAyAm pU (purple coloured flower) in its natural habitat. for the one who is also beautifully decorated on top of that physical beauty. This is his physical beauty; this is his decoration. Please tell on behalf of me who enjoyed that physical beauty and decoration and separated from him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எனக்கொன்று பணியீர்கள் இரும்பொழில்வாய் இரைதேர்ந்து மனக்கின்பம் படமேவும் வண்டினங்காள்! தும்பிகாள் ! கனக்கொள் திண்மதிள் புடைசூழ் திருமூழிக்களத்துறையும் புனக்கொள் காயாமேனிப் பூந்துழாய் முடியார்க்கே. Verse. Bid [him] one thing for me, O flocks of bees, O beetles, that seek prey in the great grove and settle [there] to your hearts' delight! — [a word] to him of the wild-kāyā-blossom body and the flowery tuḻasī crown, who dwells at Tirumūḻikkaḷam girt round by massive firm ramparts. Commentary. (எனக்கொன்று) O flocks of bees, O beetles! Say [to him]: "Is she to be lost, without ever obtaining to behold your beauty?" — so she says.
+</details>
 </details>

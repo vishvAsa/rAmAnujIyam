@@ -148,3 +148,75 @@ title = "14 वेदप्रामाण्यपरिग्रहानु�
 वत्सकुलजलधिकौस्तुभनृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणीटीकायां चतुर्दशो वादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 14 — Inconsistency in Claiming Vedic Authority While Denying the Reality of All That the Veda Teaches (*Vedaprāmāṇyaparigrahānupapattivāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> यदात्मानो वेदा यदनुगुणवर्णाकृतिजुषः ।
+> प्रमाणं यत्रैते नियतमपरिच्छेद्यविभवे ।
+>
+> य एषामाहर्ता दनुजमथनो वाजिवदनः ।
+> स मे देवः श्रीमान् विदलयतु संमोहमखिलम् ॥
+
+May that blessed Horse-faced Lord, crusher of the demons and recoverer of the Vedas, whose nature the Vedas express, whose syllables and forms conform to him, and concerning whose immeasurable glory they are authoritative, dispel all my delusion.
+
+> वेदप्रामाण्यवाङ्मात्रकञ्चुकच्छन्नमर्मणाम् ।
+> बुद्धसिद्धान्तसुहृदां सन्तः पश्यन्तु बाध्यताम् ॥
+
+Let discerning readers observe the refutation of those friendly to Buddhist doctrines whose essential position is hidden beneath a mere verbal garment of adherence to Vedic authority.
+
+In the earlier division of Mīmāṃsā it was established that the Vedas are authoritative concerning duty and other supersensible things. In the investigation of Brahman, their authority is similarly accepted concerning an existent reality. Consequently the followers of Mīmāṃsā agree that the teaching of the Buddha and similar traditions is not an independent authority concerning ultimate truth and required practices. But this discrimination cannot be maintained by someone who says that **everything apart from bare consciousness is unreal**. Kumārila has already shown that the status of means of knowledge, religious merit and demerit, the fruits of action, injunctions, explanatory and laudatory texts, mantras, names, and causal connections between sacrifices and their results lose their footing if cognition and what it presents are without real objects.
+
+By **what criterion** do you declare the Vedas authoritative and Buddhist teachings unauthoritative? Is it (1) reality of their respective word-forms, (2) their possession of ultimately real authority or non-authority, (3) the reality of their knowing subjects, (4) their capacity to cause knowledge of real objects, (5) eternality as opposed to non-eternality, (6) beginninglessness as opposed to having a beginning, (7) freedom from defect as opposed to defect, (8) confirmation or contradiction in ordinary conduct, (9) acceptance or rejection by great persons, (10) simply being or not being called “Veda,” (11) a particular attachment born from ignorance, or (12) an indescribable difference directly apparent to each person, like the different tastes of sugarcane and milk?
+
+**1. Reality of the verbal form.** Buddhist idealists do not have to accept the letters of the Buddha's teaching as ultimately real, and you do not accept the letters of the Veda as ultimately real either. You may object that the Veda is not sheer non-being like a hare's horn. But is it ultimately true? No, you say, only true in everyday transactions or in an imagined order. Buddhist philosophers too accept **conventional truth** (*saṃvṛti-satya*). Changing “conventional” to “transactional” cannot establish a real difference, especially when both are used for descriptions ultimately deceptive about their objects. If an authority derives merely from the status that its adherents grant it, similar grants of authority by Buddhist and other schools must count equally.
+
+**2. Possessing real authority.** Merely saying that the Veda differs because it is authoritative assumes the very conclusion to be proved. The proposed qualification itself has not been established, since on your account the Veda's authority, like everything other than bare Brahman, is not ultimately real. Each side also entertains its own belief in the truth of its teaching; a belief's occurrence is not evidence for its superior validity.
+
+**3. A real knower.** Is the real knower unconditioned consciousness, consciousness with limiting adjuncts, or the adjunct alone? Bare consciousness cannot function as a distinct knowing agent on your own principles, and Buddhist idealists too may allow a fundamental cognition. A conditioned knower is not ultimately real for you, while the adjunct alone is likewise unreal. Thus no asymmetry with your opponent is secured.
+
+**4. Producing true knowledge.** Do you mean that the resulting **cognition itself** is real, or that it has a **real object**? You do not concede that the Veda-produced mental cognition is ultimately real. A Buddhist opponent may be more ready to affirm the reality of such episodes than you. If the criterion is a true object, then both sides deny the ultimate reality of their cognitions' non-conscious contents; and if bare consciousness is the object on both accounts, the alleged distinctive teaching is again missing. The contest over such descriptions as eternity or momentariness cannot be resolved merely by pointing to an unqualified consciousness which the disputants deny has genuine properties.
+
+**5. Eternity.** On your premises the Veda, as a structure presented through ignorance, is not ultimately eternal. If it were eternally manifest as part of ignorance, difficulties concerning the eternal persistence of the present condition would follow. Furthermore, the mere choice between eternal and momentary letters does not by itself show which assertions are true.
+
+**6. Beginninglessness.** As an appearance made by ignorance, the Veda is not established as intrinsically beginningless. Even Buddhist teachers may postulate a beginningless series of teachings and knowers. Differences about a momentary or enduring series remain irrelevant unless tied to the truth of its contents.
+
+**7. Absence of defect.** Buddhist believers do not concede that their own teaching rests on defect, while on your account both teachings have their existence through *avidyā*. If you exempt the Veda from ignorance entirely, you have begun the path to our conclusion and must likewise abandon its status as imagined. If the Veda can be unimagined and still false, the mere claim that Brahman is unimagined will not secure its immunity from the inferential reasoning you deploy against everything else.
+
+**8. Agreement with experience.** If both traditions rest on defective causes, lack of manifest error in a particular case does not by itself establish their authority. And how would you discover an error in alleged **invisible** sacrificial fruits? Some Buddhist remedies and instructions about observable matters may succeed as well. In matters of ultimate reality, both schools accuse their opponents of conflicting with perception. It would be circular to decide the validity of the Vedas by first assuming the special nondual metaphysics which those Vedas are supposed to prove.
+
+**9. Endorsement by eminent people.** If “many” are intended, support exists on different sides. If persons genuinely free from error are intended, your own doctrine that all empirical subjects are subject to ignorance removes any straightforward way to identify them. If the endorsement is by persons who have not discerned the defect in the source of their instruction, the endorsement proves little. Neither number nor social standing alone establishes the required metaphysical distinction.
+
+**10. The label ‘Veda.’** A difference of names cannot by itself give an utterance truth. Any special rules of usage concerning those names are outside the point presently in dispute.
+
+**11. Personal commitment or belief.** Such commitment varies among persons on both sides. If a Buddhist follower's belief in his own scripture does not prove its truth, neither does your belief in the Veda prove yours.
+
+**12. An immediately recognizable but indescribable superiority.** Whose direct insight discriminates the sources? Everyone's? Then it is false that all competent people experience the Veda's unique authority as unmistakably as a taste. Only **your** personal insight? An opponent may claim the same superior discernment, and neither is a neutral judge merely by saying so. The contrast of Vedic injunctions such as “One desiring heaven should sacrifice” with a Buddhist injunction “One desiring heaven should worship a caitya” is not settled merely by an ineffable taste of the statements.
+
+If you withdraw and say that Vedic authority should simply be accepted without investigation, you have abandoned the proposed distinction. The reality of the obligatory religious practices and their promised results is no longer defended. The outward adoption of Vedic language then fails to distinguish you fundamentally from those doctrines you profess to exclude. Yādavaprakāśa's verse presses the parallel:
+
+> वेदोऽनृतो बुद्धकृतागमोऽनृतः प्रामाण्यमेतस्य च तस्य चानृतम् ।
+> बोद्धाऽनृतो बुद्धिफले तथाऽनृते यूयं च बौद्धाश्च समान संविदः ॥
+
+“The Veda is false, and the teaching authored by the Buddha is false; the authority of each is false; the cognizer, cognition, and its result are false. You and the Buddhists are alike in making consciousness the [sole ultimate] reality.”
+
+A further difficulty arises from your attempts to establish featureless Brahman **through perception and inference**. If a short inference already establishes it, why undertake the enormous labour of studying the Upaniṣads? The Veda would add no knowledge. If you disown inference merely to preserve the Veda's authority, its independent occurrence remains possible and your choice changes nothing. If you disown its authority, is it because the inference produces no cognition, merely doubt, or positive error? A properly expressed inference does produce a cognition. It is not mere doubt if it has been arranged to affirm a definite alternative, and if you claim it is false you must show the fault in its object or reason. But if Vedic propositions teach the **same false object**, their authority too is lost. If instead you make nondual passages true and duality passages false without an independent criterion, you simply reverse the very distinction you were supposed to establish.
+
+Thus the attempted harmony of scriptural and perceptual cognition as knowledge of mere existence would itself make scripture a repetition of something already perceived, undermining the distinct work of the Veda. The other objections are treated in their respective places.
+
+*Here ends the fourteenth vāda, on the inconsistency of accepting Vedic authority while denying real differentiated objects.*
+
+**Explanation in simple terms**
+
+The opponent wants to say both that **the Veda is a genuine authority** and that **everything taught through words and mental operations is only provisionally real**. Deśika compares twelve possible criteria by which Vedic teaching might remain more reliable than teachings of other traditions. Each runs into a problem if even the Veda's words, teachers, hearers, proofs, distinctions, commands and results are ultimately mere products of ignorance. The argument is a challenge to the **consistency of the theory of knowledge**, not a claim that Buddhist and Advaita scriptures contain identical statements. Deśika's own position is that a real Veda can communicate real distinctions and a real supreme Brahman.
+
+---
+
+---
+</details>
+
+</details>

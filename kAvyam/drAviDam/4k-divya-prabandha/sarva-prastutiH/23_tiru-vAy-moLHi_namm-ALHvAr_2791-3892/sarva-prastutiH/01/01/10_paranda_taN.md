@@ -412,4 +412,22 @@ Just like staying conveniently (all by himself) in the huge universe, he stays i
 ई विशाल विश्वंलो ऎंत सुलभंगा उंटाडो अंते सहजंगा समुद्रंलोनि प्रति नीटि बिंदुवुलोनू अति सूक्ष्मंगा कूडा उंटाडु. अतडु अति सूक्ष्म प्रदेशाललो कूडा व्यापिंचि उंटाडु. तानु व्यापिंचि उन्नट्टु ग्रहिंचलेनि जीवात्मललो कूडा उन्नाडु. अतडु सर्वांतर्यामिगा उंडि प्रळय कालमुलो अन्निंटिनी तनलोकि तीसुकुंटाडु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+In the wide cool ocean, in every drop of water He is spread; ‘this is the vast cosmos’ — in earth and sky, leaving no gap, hidden in every small crevice and in each shining thing, hidden yet spread everywhere is He, the Devourer who took all these within. (Paranda) Pervading even the water-atoms of the ocean, and the exceedingly subtle insentient things within the worlds — earth, mid-region, and the rest — and the sentient beings that shine within them, just as effortlessly as He pervades the gross cosmic egg; unshrunken and unseen by others; being also the withdrawer of the universe; and established by the firmest authority — the Āzhwār says of this our Lord: ‘O my mind! Worship His radiant, sorrow-ending feet, and rise up.’ TRANSLATOR’S NOTE The counterpart to verse 7: there He pervaded the gross cosmos; here He pervades the infinitesimally subtle — every atom of ocean-water, every hidden crevice — and does so “effortlessly” and “unshrunken,” without being divided or diminished by the smallness of what He fills.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He pervades each drop of water in the wide, cool sea; He pervades the immeasurably spreading cosmic egg, earth and sky. Hidden in every concealed place and every manifest object, He is everywhere: the Lord who swallowed these worlds.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the tenth verse the Āḻvār explains the manner in which the Lord's pervasion, mentioned above, is readily intelligible.
+
+**Vyākhyāna:** “In the vast ...”: He pervades each minute particle of water in the extensive, cool sea, just as He pervades the uncontracted space of the cosmic egg. “Earth and sky ...”: In this manner He pervades all the elements, the small bodies made of them, and every inward self that dwells in those bodies and is self-luminous, although He remains unseen by others. The point is that He who drew all of these into His divine stomach at dissolution also pervades even their smallest atoms.
+</details>
 </details>

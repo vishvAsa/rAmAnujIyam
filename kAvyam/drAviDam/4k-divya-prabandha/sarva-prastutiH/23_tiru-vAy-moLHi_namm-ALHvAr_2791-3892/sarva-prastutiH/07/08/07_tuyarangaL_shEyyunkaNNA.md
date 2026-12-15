@@ -237,4 +237,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ivai enna suNdAyangaLE* – This is enjoyable sport for you. But this is causing sorrow for us.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+துயரங்கள் செய்யுங் கண்ணா! சுடர்நீள் முடியாய்! அருளாய் துயரஞ்செய் மானங்களாய் மதனாகி உகவைகளாய் துயரஞ்செய் காமங்களாய்த் துலையாய் நிலையாய் நடையாய் துயரங்கள் செய்து வைத்தி இவையென்ன சுண்டாயங்களே?. Verse. O Kaṇṇaṉ who work sufferings [upon me]! O you of the radiant, long crown! Make [it] clear [to me]! Being [the inner Self of] the suffering-working prides (māṉam, abhimāna), and [their] arisen intoxication (matam), and elations (ukavai); being the suffering-working desires (kāmam); being measure (tulai), being station (nilai), being gait (naṭai); you [ever] work sufferings and keep [them so]: what [manner of] sports (cuṇṭāyam) are these? Commentary. (துயரங்கள் செய்யுங்கண்ணா!) O Kṛṣṇa who harry [me] by the beauty of your sacred coronation-diadem (tiru-abhiṣeka)! You must make [me] clear [so] that [I] be not harried in like manner by the wonder (āścarya) of [your] glory (vibhūti) too. Being the pride (abhimāna) that is a cause of suffering (duḥkha-hetu), and the intoxication (mada) come thereof, and elation (ukappu), and the suffering-making desire (duḥkha-kara kāma), and measure (parimāṇa), and station and going (sthiti-gamana) — you have wrought and kept [set] workings (vyāpāra) suffering-natured (duḥkhātmaka) of such [a] form. What [manner of] plays (viḷaiyāṭṭu) are these? — so he says.
+</details>
 </details>

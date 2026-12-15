@@ -325,4 +325,38 @@ See nampiLLai‘s vyAkyAnam.
 - *uththamargatku en seyvArE* – Will they be companions for those great personalities who have lean body due to constant meditation of bhagavAn‘s qualities? AzhwAr says – the purpose of taking birth is to help/serve vaishNavas. Iswara makes himself and his wealth available for his devotees. \[An incident where AzhwAn explains this principle of everything existing for devotees\] When krimikaNda chOLa king in AyiraththaLi (the town) tortured and drove out periya nambi and [kUraththAzhwAn](https://guruparamparaitamil.wordpress.com/2016/07/20/kurathazhwan/), periya nambi ascends to the spiritual realm (giving up his body) placing his head on AzhwAn’s lap. At that time, some people who usually say “we will help those orphans who die without help in cremating them” came there and saw AzhwAn with periya nambi’s remains and said “there is one person to help” and started leaving. At that time AzhwAn who never has the habit of blaming any one, said “Come on sons! are you seeking out for a vaishNava who is orphan who needs to be cremated? While Iswara and his whole wealth (worlds) exist to do menial services to vaishNavas, where are you going to find vaishNavas who are orphans/helpless?”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The Supreme Radiance who, showing grace to the five (Pāṇḍavas) so that the ungracious hundred (Kauravas) perished, quelled the earth-swelling army — those who, thinking of him, do not become moist-eyed and melt in heart and waste away [in love], but only fatten the flesh and swell the belly — what [good] are they to the highest ones (uttama)? Commentary. (Nīrmaiyil) In the region where these Śrīvaiṣṇavas dwell, for what have those come to be who, not thinking of the One who — out of tender love (vātsalya) toward the Pāṇḍavas — destroyed Duryodhana and the rest who were hostile to them, and all the other hostile host (pratikūla-varga), and for whom that very deed was boundless radiance (niratiśaya-tejas) — do not become moist-eyed and melt in heart and waste away, but [merely] nourish the body (kevala śarīra-poṣaka)? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நீர்மையில்நூற்றுவர்வீய ஐவர்க்கருள்செய்துநின்று*
+பார்மல்குசேனையவித்த பரஞ்சுடரைநினைந்தாடி*
+நீர்மல்குகண்ணினராகி நெஞ்சங்குழைந்துநையாதே*
+ஊன்மல்கிமோடுபருப்பார் உத்தமர்கட்கென்செய்வாரே?
+
+**IAST-style transliteration**
+
+nīrmaiyilnūṟṟuvarvīya aivarkkaruḷceytuniṉṟu*
+pārmalkucēṉaiyavitta parañcuṭarainiṉaintāṭi*
+nīrmalkukaṇṇiṉarāki neñcaṅkuḻaintunaiyātē*
+ūṉmalkimōṭuparuppār uttamarkaṭkeṉceyvārē?
+
+**English translation of the pāsuram**
+
+He favored the five Pāṇḍavas and destroyed the hundred who lacked righteousness, bringing the crowded armies upon earth to ruin. Those who cannot remember that supreme Radiance and dance, their eyes flooding and their hearts melting, but merely fatten their bodies—what use are they to the excellent ones?
+
+**English translation of the commentary — Avatārikā**
+
+Those who do not become inwardly dissolved by remembering the Lord’s destruction of the Pāṇḍavas’ enemies merely cause their mothers the suffering of having borne them.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The hundred without right conduct”: Duryodhana and his hundred brothers had no concern even for the basic duty that their relatives should live. The Lord showed favor to the Pāṇḍavas, destroyed the hundred, and brought to an end the armies that burdened the earth, appearing in the extraordinary beauty of the charioteer’s form. The right response is remembrance and dancing from overflowing joy. “Eyes filled with water”: those who neither shed tears nor become inwardly softened and shaken, but only grow fleshy and fat in body, are of no help whatever to the Vaiṣṇavas.
+</details>
 </details>

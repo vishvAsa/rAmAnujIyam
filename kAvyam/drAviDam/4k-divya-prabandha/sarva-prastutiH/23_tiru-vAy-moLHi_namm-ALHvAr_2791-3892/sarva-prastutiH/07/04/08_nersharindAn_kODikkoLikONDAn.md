@@ -290,4 +290,9 @@ On that day when krishNa who helped anirudhdha, won over the strong shoulders of
 रुद्रुडु मॊदलगु अन्यदेवतल सहकारमुतो बलमैन भुजालतो उन्न बाणासुरुनि तो जरिगिन युद्दमुलो श्री कृष्णुडि सहकारमुतो अनिरुद्दुडु विजयान्नि पॊंदाडु; आ रोजुन, नॆमलि ध्वजमुतो उन्न सुब्रमण्युडु प्रतिद्वंदिनि अड्दुकोलेक किंद पडिपोयाडु; ऎत्तैन ज्वाललतो कूडा अग्निदेवुडु प्रतिघटिंचलेक किंद पडिपोयाडु; देवतललो अति प्रमुखुडु त्रिनेत्रुडैन रुद्रुडु युद्धभूमि नुंडि पारिपोयाडु; इवन्नी मनकि बागा तॆलिसिनवे कदा?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நேர் சரிந்தான் கொடிக்கோழி கொண்டான் பின்னும் நேர் சரிந்தானெரியு மனலோன் பின்னும் நேர் சரிந்தான் முக்கண்மூர்த்தி கண்டீர் அப்பன் நேர்சரி வாணன் திண்டோள் கொண்டவன்றே. Verse. He [Subrahmaṇya] fell back [from] the encounter, [he] who has the cock for [his] banner (koṭi-kōḻi); and again he [Agni] fell back [from] the encounter, [he] the blazing fireone; and again he [Śiva] fell back [from] the encounter, [he] the three-eyed Form (mukkaṇ- mūrti) — behold! — [ah,] on that day my Father took [away] the strong shoulders of Bāṇa (Vāṇaṉ), [who was] level [with them, his ally]! Commentary. (நேர் சரிந்தான்) On the day [he] lopped off Bāṇa's shoulders, Subrahmaṇya, as though he had come bearing a banner [of surrender] to be defeated, showed [himself] foremost [in flight]. The blazing (kiḷarnṭ-eri) fire (agni) too showed [himself] so. And the three-eyed one (trinetra, Śiva) went, veiled (avakuṇṭhita) in the shame of defeat (parājaya-vrīḷā). What [a thing was] the way my Father conquered (jaya)! — so he says.
+</details>
 </details>

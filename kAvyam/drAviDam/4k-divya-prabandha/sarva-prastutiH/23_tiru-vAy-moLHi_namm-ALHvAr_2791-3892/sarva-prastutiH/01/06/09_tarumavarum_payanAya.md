@@ -332,4 +332,22 @@ See nampiLLai‘s vyAkyAnam.
 - *irumai vinai kadivArE* – puNyam and pApam are only different in namesake for those who are seeking mOksham (liberation – eternal kainkaryam in paramapadham), since both bind them in this samsAram. So, bhagavAn removes both of them \[arumpadham – In his varadharAja panchAsath slOkam 29 “*sadhyas thyajanthi varadha*“, vEdhAnthAchAryar explains that puNyam and pApam are like gold and iron shackles respectively since puNyam leads one to svargam and pApam leads one to narakam – as both svargam and narakam are bindings within this material realm, they both are to be given up by mumukshus\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The unique Consort of Tirumagaḷ (Śrī), who is the rare fruit that righteousness yields — the Lord of [all] greatness — will drive away the karma of both [worlds]. (Tharum) When He removes the obstacles and grants that hard-won wealth, He grants it standing together with the Lady (Pirāṭṭī, Śrī), he says. TRANSLATOR’S NOTE Even in bestowing liberation, the Lord is never without Śrī. Her constant presence at His side guarantees the mediating tenderness (puruṣakāra) by which the erring soul is received — grace is always a joint act of the Divine Couple.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The Lord whose greatness consists in being the unique Consort of Śrī, the supreme fruit of righteousness, removes the twin karmas [merit and demerit] of those who approach Him.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the ninth verse he says that when He removes impediments and gives eternal service, the Lord does so attentively in union with Periya Pirāṭṭi.
+
+**Vyākhyāna:** “The giver of the supreme fruit ...”: He is the glorious Lord of Periya Pirāṭṭi, who gives the highest ends celebrated in the Upaniṣads; He is distinguished by His surpassing qualities. “The Lord of greatness ...”: His greatness is grounded in being the Consort of Śrī. His very nature is to favour those who take refuge, and His disposition is to remove their karmas consisting of merit and demerit. Alternatively “Tirumakaḷ” means the divine Lady who is herself the highest fruit of dharma.
+</details>
 </details>

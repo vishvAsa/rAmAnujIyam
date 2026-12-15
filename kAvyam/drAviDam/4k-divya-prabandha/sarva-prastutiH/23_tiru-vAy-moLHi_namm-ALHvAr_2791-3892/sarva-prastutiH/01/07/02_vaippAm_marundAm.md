@@ -399,4 +399,22 @@ Where did he do this?
 - *Ayar kozhundhu* – the primary in the cow-herd clan. Such emperumAn will protect his devotees.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+To His servants He is both treasure and healing medicine; He will not let the five senses, the fuel of cruel karma, undo them. Higher and higher in excellence than all beings, everywhere — and beyond even that — He, the tender shoot of us cowherds. (Vaippām) Again he tells of our Lord’s ardent attachment (abhiveśa) toward those who resort to Him, taking His feet alone as the supreme goal (paramaprāpya). Though higher than Brahmā and the rest by qualities such as bliss (ānanda), He came and was born of the same kind as His devotees, and is both the medicine that removes the saṃsāra obstructing union with Him and, [Himself], the goal (prāpya) to be attained, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He is their treasure and their medicine; He does not let the strong, sinful five senses destroy His servants. Beyond everyone everywhere, ever more exalted in goodness, that Lord is our young chief of the cowherds.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the second verse the Āḻvār describes the Lord's disposition toward those who seek nothing but Him.
+
+**Vyākhyāna:** “Treasure and medicine”: To those who resort to Him, He is both the supreme human goal to be attained and the remedy that destroys the *saṃsāra* opposed to attaining Him. He will not abandon them to the suffering caused by their senses, whose capacity for generating grave sins would lead to separation from Him. “Beyond everyone ...”: As taught in the Ānandavallī, He exceeds every being everywhere in bliss, beyond the reach of speech and mind, yet through limitless compassion He took birth among the cowherds as their principal young leader for the sake of His devotees.
+</details>
 </details>

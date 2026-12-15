@@ -93,3 +93,147 @@ title = "31 जीवन्मुक्तिभङ्ग वादः"
 वत्सकुलजलधिकौस्तुभ नृसिंह गुरुसुतेन सिंहदेवेन कृतायां शतदूषणीटीकायाम् एकत्रिंशोवादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 31 — Refutation of Liberation While Still Embodied**
+
+*Jīvanmuktibhaṅgavādaḥ — ekatriṃśaḥ*
+
+**Close translation of the complete argument**
+
+> अन्ते विरोधिजनसङ्क्रमणीयसर्वपूर्वोत्तराधनिवहप्रतिबन्धकेन ।
+> यद्व्यानसन्ततिलताप्रथमाङ्कुरेण मुक्ता इवात्र मुनयः स गतिस्स्वयन्नः ॥
+
+May He Himself be our goal, by the first sprout of the creeper of continuous meditation on whom, the sages here become as though released—through the obstruction of the entire mass of opposing [sins and their consequences], past and future, which otherwise would adhere at the end. **Reading note:** This verse contains apparent corrupt compounds in the supplied transcription (`विरोधिजनसङ्क्रमणीय`, `यद्व्यान-`), so the rendering of its imagery is provisional.
+
+In the *Śrībhāṣya*, in the commentary on the *Samanvayādhikaraṇa*, the disagreement among the opponents themselves is noted, and the doctrine of **liberation while living** is rejected. We now expand upon that issue in keeping with the earlier and later arguments.
+
+The opponents declare: “A person is freed even while alive simply by gaining firm knowledge of the truth through hearing the sentence *tat tvam asi*, which teaches the identity of Brahman and the self. The very nature of knowledge is to remove the obstacle to liberation, and the knowledge has already been produced. There is no separate removal of an opposing condition over and above the sublation of error. Once the rope is known as it really is, the cessation of fear of the illusory serpent does not additionally require a serpent to be destroyed. Nor do we recognize the body and the like as real, so that knowledge alone could not remove them.”
+
+They also cite scripture:
+
+> तमेवं विद्वानमृत इह भवति ।
+
+“Knowing Him in this way, one becomes immortal here.”
+
+> तमेव विदित्वाऽतिमृत्युमेति ।
+
+“Knowing Him alone, one passes beyond death.”
+
+> यदा सर्वे प्रमुच्यन्ते कामा येऽस्य हृदि स्थिताः ।
+> अथ मर्त्योऽमृतो भवत्यत्र ब्रह्म समश्नुते ॥
+
+“When all desires lodged in the heart are released, then a mortal becomes immortal and attains Brahman here.”
+
+Further, the very term “liberated while alive” is read in certain Purāṇas, in expressions such as:
+
+> जीवन्मुक्ता भवन्ति ।
+
+“They become liberated while living.”
+
+The opponents continue: “Even though the liberated person's body and the rest persist as before, those appearances are no longer binding, just like a cloth that has been burned [and retains a semblance of its form]. Eventually they will disappear on their own, as with the spinning of a wheel, the remnant of a dream, and the like. Scripture also teaches that works do not adhere to knowers of Brahman, as in:
+
+> कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः ।
+
+“Performing works here, one may wish to live for a hundred years.”
+
+> न कर्म लिप्यते नरे ।
+
+“Action does not adhere to the person.”
+
+> यस्य नाहङ्कृतो भावः ।
+
+“One in whom there is no egoistic sense of agency.”
+
+“Such freedom from the adhesion of works is impossible without liberation while alive. And the statement:
+
+> तस्य कार्यं न विद्यते ।
+
+“For him there is nothing that has to be done,”
+
+“shows that all means of attainment cease for him at once; this means he is already free. We who know the attributeless Brahman are therefore fit to do whatever we please!”
+
+**We reply as follows.** First, the claim that the obstacle to liberation is removed by knowledge alone, and that knowledge is already complete, is false. It has been established that the knowledge which serves as a means to liberation is a particular kind of knowledge **repeated again and again, continuing until the departure from the body**. Even though such knowledge has begun, it has not been completely accomplished until its concluding awareness at the final moment. But suppose, for the sake of argument, that the means consisting in knowledge were already complete. It does not follow by any universal rule that the fruit arises **at that moment**. The fruit of a sacrifice performed with all the required qualifications may be delayed by an intervening obstacle, even when the sacrifice as a means to heaven and the like has been completed.
+
+You cannot say that the obstacle too must already be destroyed by knowledge because it is just as unreal as the world; otherwise the person's **life** and all the conditions constituting it ought equally to have ceased, and the very expression “liberation **while living**” would be self-defeating. The defects in calling the body and the like unreal have been treated at length elsewhere. Here, scriptural expressions about immortality and similar matters must be understood, in view of their conflict with perception if construed literally as immediate bodily release and with many other passages of scripture and Smṛti, as referring to a **condition resembling liberation**: the nonadherence of future evils and the destruction of earlier ones. The Mahābhārata speaks in this sense of the characteristic of the freed inhabitants of Śvetadvīpa:
+
+> मुक्तानां लक्षणं ह्येतद्यच्छ्वेतद्वीपवासिनाम् ।
+
+“This is the mark of the liberated inhabitants of Śvetadvīpa.” [The quotation is abbreviated and textually rough in the source.]
+
+Likewise, “he attains Brahman here” refers to experiencing Brahman in the state of meditative concentration (*samādhi*). That is not the same as **complete direct attainment of Brahman**, for such meditative experience can be interrupted. What is sought as liberation is experience of Brahman in its fullness **without any future interruption**.
+
+The comparison of the persisting body to a burned cloth, no longer binding, is asserted against the testimony of one's own heart. Even immediately after hearing *tat tvam asi* and the like, pain and other experiences continue to arise through the still-functioning body and senses.
+
+What exactly is this so-called liberation while living? Does it mean that (1) bodily differentiation has ceased while the person is still alive; or (2) the **appearance** of such differentiation has ceased; or (3) activities dependent upon it have ceased; or (4) the merit and demerit which underlie it have ceased; or (5) the pleasure and pain caused by it have ceased; or (6) something else has ceased?
+
+**Not the first.** There is an immediate contradiction, because living means remaining connected with a body and the like in the relevant sense. You yourself explain scriptural statements on the basis that embodiment is bondage and bodilessness is liberation. If you reply that embodiment has ceased **because it has been sublated**, although its appearance persists, then how can someone who is already bodiless be said to be “living” in the special way intended? Even in your system liberation for someone who has died is merely the cessation of the erroneous notion of embodiment, not the further disappearance of some real embodied condition. Thus there is no intelligible difference between the alleged “liberated living person” and the “liberated nonliving person.”
+
+If you say that the former is distinguished by an appearance that persists after sublation, as with seeing two moons, this fails because we have elsewhere shown that, on your own premises, **persistence of a sublated appearance** is impossible. It also contradicts direct experience. If you reply that the appearance goes on **as though** it persisted even after being removed, this too fails. The body and its differentiation were, on your position, eternally absent in their own natures and established only through their appearance. If that appearance persists, it makes no sense to say that the very thing constituted by such appearance has ceased.
+
+**Not the second:** the appearance itself has not ceased, and its total removal conflicts with being alive. If every appearance of bodily difference vanished, what would remain that could be called an embodied life? Nor may one claim that the liberated person goes on breathing without such appearance just like someone in deep sleep: that would conflict with his continuing to engage in activities as before. **For the same reason the third alternative fails.** We neither see nor hear of anyone established in nonduality who is completely devoid of activity. On the contrary, it is precisely those who claim the highest nondual knowledge who have composed hundreds of volumes of doctrinal writing!
+
+**Not the fourth:** scriptural prescriptions and prohibitions, differentiated according to birth, station of life and other conditions, still apply even to one who knows Brahman, as is taught by such passages as:
+
+> नाविरतो दुश्चरितात् ।
+
+“Not one who has failed to turn away from evil conduct …”
+
+> नियतस्य तु संन्यासः कर्मणो नोपपद्यते ।
+> मोहात्तस्य परित्यागस्तामसः परिकीर्तितः ॥
+
+“Renunciation of prescribed action is not appropriate; abandoning it out of delusion is called *tāmasa*.” [Bhagavadgītā 18.7.]
+
+The detailed discussion is to be taken from the refutation of the doctrine that actions do not adhere [Vāda 65]. If you merely mean that **unintentional** acts do not cause such adhesion, we may allow it. Yet the person is not liberated, since bondage continues through deliberately initiated and already-fructifying actions. Indeed, we ourselves admit, on the strength of passages about the nonadherence of future works, a condition that in this **restricted** sense could be styled “liberation while alive.”
+
+**Hence not the fifth either:** even we admit that inadvertent actions of knowers of Brahman do not generate new consequences in the specified sense. But the results of intentional works and works whose consequences have already begun are established by perception and the other means of knowledge and cannot simply be dismissed. To dismiss them merely by calling them “indescribable” would make the person really liberated even **before** knowledge, since on that view bondage has never truly existed. The proposal of an additional stage called liberation while living would then be groundless.
+
+**Not the sixth:** is the disappearance of the unspecified “something else” incompatible with continuing to live, or is it not? If incompatible, liberation while living is self-contradictory. If compatible, pleasure, pain and other experiences inseparable from ordinary embodied life remain, and the requisite liberation has not been established. At the least, there can be no continued embodied life without some residue of ignorance in your explanation; while any such residue remains, liberation is not complete.
+
+If you liken the realized person to an incarnation of Īśvara and say that pain experienced while alive is only **acted out**, this is a bold claim contradicted by experience. Anyone could make it. And no one, however simple, would engage in such enactment without some purpose for himself or another. You do not even allow the possibility that a person completely liberated in your sense engages in divine **play**, since you have effectively swallowed the words “laughing” and the rest [from the descriptions of liberated beings] through reinterpretation. Thus **if he lives, he is not fully free; if fully free, he is not alive** in the contested sense. Liberation while living, understood as the opponent understands it, is not possible.
+
+Your further assertion that the lingering appearances disappear spontaneously, like the movement of a wheel that has ceased being driven, is rejected in our previous discussion of the persistence of what is said to have been sublated: disappearance **without a relevant cause**, and the other implications of that account, are untenable.
+
+Likewise, your argument that the scriptural teaching of nonadherence cannot be explained without liberation while living has already been answered by recognizing the particular role of **inadvertent** acts. Statements such as “for him no task remains,” seeming to remove the obligation to perform every means, must be understood, as appropriate, of the **actually liberated** or of the condition of absorption in *samādhi*. Otherwise they would contradict numerous scriptural and traditional passages obliging knowers of Brahman to perform prescribed duties throughout life and avoid forbidden acts.
+
+Moreover, the very text concerning the *Satvidyā*, which you take to concern attributeless Brahman, denies liberation while alive by making liberation await the **fall of the body**:
+
+> तस्य तावदेव चिरं यावन्न विमोक्ष्ये अथ सम्पत्स्ये ।
+
+“For him there is delay only so long as I am not released [from the body]; then I shall attain.” [Chāndogya Upaniṣad 6.14.2, wording in the source is textually imperfect.]
+
+We also study the passage:
+
+> न ह वै सशरीरस्य सतः प्रियाप्रिययोरपहतिरस्ति ।
+> अशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतः ।
+
+“For one who is embodied there is no escape from the agreeable and disagreeable; one who is bodiless is not touched by the agreeable or disagreeable.” [Chāndogya Upaniṣad 8.12.1, with supplied reading adjusted only where the quotation requires it.] We have established elsewhere that “bodilessness” in this context means freedom from a body **dependent upon karma**, not denial of every possible form of embodiment.
+
+Āpastamba, profoundly knowledgeable about the many meanings of the spiritual scriptures concerning meditation, the path [of the departing soul], and the like, refutes the doctrine of liberation while living. He says, in the wording cited:
+
+> वेदानिमं लोकममुं च परित्यज्यात्मानमन्विच्छेत् ।
+> बुद्धे क्षेमप्रापणम् ।
+> तच्छास्त्रैर्विप्रतिषिद्धम् ।
+> बुद्धे चेत् क्षेमप्रापणमिहैव न दुःखमुपलभेत ।
+> एतेन परं व्याख्यातम् ।
+
+“Having known, one should abandon this world and the next and seek the Self. [The proposal that] safety is attained through mere understanding is contradicted by the scriptures. For if safety were attained merely by understanding, one would experience no suffering here itself. By this the matter beyond is also explained.” **Editorial note:** The quoted Sanskrit is damaged in the supplied copy, particularly `बुद्धे क्षेमप्रापणम्`; the translation conveys the argument explicitly drawn from it rather than claiming a fully certain original text.
+
+By rejecting the distinctionless theorists' notion of liberation while alive, this reasoning rejects also the other consequences they have imagined on the same footing. Consequently, because the alleged doctrine contradicts perception, scripture, and traditional texts, seekers of release who themselves directly experience suffering should disregard a notion of liberation while alive devised by people wishing for unregulated conduct, or by those confused by an eagerness to enlist followers through such claims.
+
+> इति शतदूषण्यां जीवन्मुक्तिभङ्ग एकत्रिंशो वादः ।
+
+Thus ends the thirty-first debate of the *Śatadūṣaṇī*, “Refutation of Liberation While Living.”
+
+**Explanation of the vāda in simpler terms**
+
+Here Deśika is arguing against **complete** liberation before the end of embodied life, not against genuine progress or profound realization while alive. He first distinguishes **the means**—repeated, sustained knowledge or meditation—from **its final result**, which can occur later. He next rejects the claim that the body is merely a harmless, already-destroyed appearance: the person still suffers and acts. To make the question precise, he asks what has supposedly ended—embodiment, its appearance, activity, karma, painful pleasure, or something else—and finds a contradiction or a continuing element of bondage in every proposal. Finally, he reads the scriptural passages about “becoming immortal here” and nonadhesion of karma together with passages that connect the end of bondage with the fall of the karmically determined body. His alternative allows a **liberation-like state** in which future obstacles are weakened, but reserves uninterrupted, complete realization for the actual end of bondage.
+
+---
+
+---
+</details>
+
+</details>

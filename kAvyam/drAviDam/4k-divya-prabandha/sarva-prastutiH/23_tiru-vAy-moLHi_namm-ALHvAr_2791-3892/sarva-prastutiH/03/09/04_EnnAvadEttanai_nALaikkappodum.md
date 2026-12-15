@@ -290,4 +290,38 @@ Further,
 - *sanmam seyyAmaiyum koLLumE* – He will then eliminate the worldly birth which makes one to be submissive and to praise others. The birth in this material realm is the cause for praising worldly people. First he gives the qualities/enjoyment of nithyasUris and then only he removes the connection from this samsAram as an imprisoned prince is first crowned and then his shackles are broken and as SrI vibhIshaNAzhwAn was first crowned \[even before the war\] and then rAvaNa was killed.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. What comes of it? For how many days will it suffice, O poets — the great riches you win by singing of unenduring men? [But] if you sing of the Father of the skydwellers, of the jewel-crown flashing like lightning, he takes [you] to be his own and grants, too, [freedom] from taking birth. Commentary. (Eṉṉāvatu) If [it be said], “Yet we do see certain profits accomplished by singing of men” — what profit is won by singing of unstable (asthira) men? And [even] when won, for how many days will it suffice, O poets? Therefore sing of the Father of the sky-dwellers, of the jewel-crown flashing like lightning. If you sing [of him], is any other profit [even] needed? He makes [you] have sole delight in servitude to him (sva- śeṣataika-rati) and removes, too, the transmigration (saṃsāra) that obstructs service to him (sva-viṣaya-kaiṅkarya-virodhi) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+என்னாவது?எத்தனைநாளைக்குப்போதும்? புலவீர்காள்!*
+மன்னாமனிசரைப்பாடிப் படைக்கும்பெரும்பொருள்*
+மின்னார்மணிமுடி விண்ணவர்தாதையைப்பாடினால்*
+தன்னாகவேகொண்டு சன்மஞ்செய்யாமையுங்கொள்ளுமே.
+
+**IAST-style transliteration**
+
+eṉṉāvatu?ettaṉaināḷaikkuppōtum? pulavīrkāḷ!*
+maṉṉāmaṉicaraippāṭip paṭaikkumperumporuḷ*
+miṉṉārmaṇimuṭi viṇṇavartātaiyaippāṭiṉāl*
+taṉṉākavēkoṇṭu caṉmañceyyāmaiyuṅkoḷḷumē.
+
+**English translation of the pāsuram**
+
+What will it amount to, O poets, and for how many days will it last—the great riches earned by singing of mortals who do not endure? If instead you sing the Father of the immortals, whose jeweled crown flashes, he will make you equal to himself and free you from birth.
+
+**English translation of the commentary — Avatārikā**
+
+In contrast to the Lord who bestows an honor equal to his own upon those who sing him, the gain from praising short-lived mortals is exceedingly small.
+
+**English translation of the commentary — Vyākhyāna**
+
+“What will it amount to?”: mortals may not live long enough even for the poet to bring and recite the poem. Even if they survive, there is nothing worthwhile to receive from them; anything received is trivial. “Great riches” is spoken ironically, in reproach. “The jeweled crown…”: singing the Lord of the undeluded immortals, adorned with a crown of splendid gems, brings one honor equal to his own and finally cuts away saṃsāra. “He will take as himself” may also mean “he will make the poet his own.” By “the Father of the immortals crowned with flashing gems” it is suggested that he crowns the poets’ heads and joins the immortals in honoring them.
+</details>
 </details>

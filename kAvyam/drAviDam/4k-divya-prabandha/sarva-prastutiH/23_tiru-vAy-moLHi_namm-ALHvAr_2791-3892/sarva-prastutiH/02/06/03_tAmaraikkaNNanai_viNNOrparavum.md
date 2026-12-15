@@ -313,4 +313,22 @@ See nampiLLai‘s vyAkyAnam.
 It is also explained as AzhwAr saying “Oh lotus eyed lord! Oh you who resemble golden mountain! You have such quality which made us approach you and sing your glories! What a beautiful quality this is! Oh generous one!”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தாமரைக்கண்ணனை விண்ணோர் பரவும் தலைமகனை, துழாய்விரைப் பூமருவு கண்ணி யெம்பிரானைப் பொன்மலையை, நாமருவி நன்கேத்தி யுள்ளி வணங்கி நாம் மகிழ்ந்தாட, நாவலர் பாமருவி நிற்கத்தந்த பான்மையே வள்ளலே. Verse. The lotus-eyed one, the chief whom the celestials extol, my Benefactor of the tuḷasī garland fragrant with flowers, the golden mountain — that we might draw near and praise him well, meditate, bow, and dance in joy, and that verse might blossom on the tongues of the eloquent, he gave himself [as their object]: such is his nature! O what a bounteous giver! Commentary. (தாமரை) That He, who is endowed with the auspicious qualities beginning with unsurpassed beauty and loveliness (saundarya-lāvaṇya), who is adorned with a supremely fragrant divine garland, and who is praised (saṃstūyamāna) by the divine beings — Śeṣa (Ādiśeṣa), Garuḍa the serpent-eater (śeṣāśana / vainateya), and the rest — should make it his very nature to give himself as the object of the words that blossom on our tongues, so that we may draw near, praise him well, meditate, bow, and dance in joy! What a bounteous one (vadānya) is he! — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O generous Lord! You made it possible for my tongue to join the poets' hymns, so that we might fittingly praise, recollect and worship the lotus-eyed Leader praised by the celestials, our Benefactor garlanded with fragrant flower-bearing tulasī, the golden mountain, and rejoice and dance!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The Āḻvār rejoices: “As He has done for the tireless immortals, He gave me speech equal to describing His beauty and other excellences. What generosity!”
+
+**Vyākhyāna:** “The lotus-eyed Lord”: He is the Master of the tireless immortals who are captivated by the beauty of His eyes and praise Him. “Garlanded with fragrant tulasī”: He revealed to me, without any prior cause, His divine beauty adorned with a sacred tulasī garland whose blossoms and fragrance never diminish. “Golden mountain”: Through union with me He became immeasurably beautiful and unable to bear to leave me. “Our tongues joining”: He made us fit for the station of those who praise Him, the tireless immortals, so that we might praise Him in fitting terms, reflect upon His qualities, fall down at His feet when overcome by their force, and dance in overflowing joy—although before we knew nothing of this reality of love. “The poets' songs”: It is the nature of this generous Lord to make us able to express the abundance of joy without effort, giving us the capacity of the poet who cannot help uttering it.
+</details>
 </details>

@@ -301,4 +301,11 @@ See nampiLLai‘s vyAkyAnam.
 - *thigazh pon ulagu ALvArE* – Instead of having one person (mother) calling out and another person (daughter) going alone, they would enter the abode where they can eternally enjoy. Instead of having to travel alone, they would travel towards the distinguished abode, being witnessed by the residents of archirAdhi gathi (the multi layered path which leads to paramapadham).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வைத்தமாநிதியாம் மதுசூதனையே யலற்றி கொத்தலர் பொழில் சூழ் குருகூர்ச் சடகோபன் சொன்ன பத்து நூற்றுள் இப்பத்து அவன் சேர் திருக்கோளூர்க்கே சித்தம் வைத்துரைப்பார் திகழ்பொன்னுலகாள்வாரே. Verse. Wailing of Madhusūdana alone, [who is] the great treasure laid up (vaitta-mā-nidhi) — of the ten hundred [thousand] that Caṭakōpaṉ of Kurukūr, girt with clusteredblossoming groves, uttered; these ten — those who, setting [their] mind on Tirukkōḷūr where he abides, recite [them], shall rule the resplendent golden world [the Sacred Land]! Commentary. (வைத்தமாநிதி) The Āḻvār — wailing of the Lord alone, [who is] the great treasure (mahā-nidhi) laid up (vaitta) as [our] store (vaippu) against the calamity (āpat) that is separation (viśleṣa) — [uttered] this Tiruvāymoḻi; those who recite it, [their] mind grown fervent (pravaṇa) toward Tirukkōḷūr, [for them] the Sacred Land is [theirs] at [their] disposal (iṭṭa vaḻakku) — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · SIXTH PAT TU · DECADE 8 6.8 — “Poṉṉulaku āḷīrō” பொன்னுலகு ஆளீரோ? புவனி முழுது ஆளீரோ? The union at Tirukkōḷūr having been but a matter of longing, and, not granted as before to behold the Lord, unable to bear the separation, the heroine sends the birds as messengers to him — now withdrawn, after long union, into the bliss of the Sacred Land. Verse by verse she addresses a different messenger — good-natured birds, parrots, bees, mynahs, a white heron, water-birds, swans — begging each to go, behold him, tell him her plight, and bring back his reply; offering as reward the rule of the golden world and his very playspheres, yet finding no recompense enough for the benefit they would do her.
+</details>
 </details>

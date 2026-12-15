@@ -410,4 +410,32 @@ Those emperors who are conducting supremely independent empire, fitting firmly i
 ई भूमिपैन स्वतंत्र साम्राज्यालनु एलुतुन्न अत्युन्नतमैन  राराजुलु कुडा वाळ्ळ संपदनु कोल्पोयि, रात्रुल्लो नल्ल कुक्क करिचिन काळ्ळतो, विरिगिन बॊच्चॆ चेतिलो पट्टुकॊनि अडुक्कुटुंटारु. ऒकप्पुडु आ गॊप्प साम्राज्य प्रजलनु एलिन वारु, वारि मुंदे भिक्ष ऎत्तुकुंटारु.  प्रापंचिक  ऐश्वर्यमु तात्कालिकमु, काबट्टि समयं वृधा चेयकुंडा वॆंटने नित्य संपन्नुडैन नारायणुनि दिव्य पादाल यंदु ध्यानिंचंडि उद्धरिंचबडंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஒருநாயகமாய் ஓட வுலகுடனாண்டவர், கருநாய் கவர்ந்த காலர் சிதைகிய பானையர், பெருநாடு காண இம்மையிலே பிச்சை தாம் கொள்வர், திருநாரணன் தாள் காலம் பெறச் சிந்தித்துய்ம்மினோ. Verse. Those who ruled the whole world as sole sovereign, [with all] running [to obey] — the same, their legs bitten by black dogs, their [begging-]pots broken, will in this very life go about taking alms, for the great land to see. Meditating in [good] time upon the feet of the sacred Nārāyaṇa, save yourselves! Commentary. (ஒருநாயகமாய்) Even those who ruled as sole, unrivalled sovereigns (advitīyādhipati) over the whole seven-continented earth (sapta-dvīpavatī medinī), with all men following their will (sva-vaśānuvarti-sakala-manuja), may in the very next moment (uttara-kṣaṇa) become stripped of their whole kingdom (apahṛta-sakala-rājya), utterly wretched (ati-kṛpaṇa), afflicted with hunger (kṣudhārta), and wander as beggars seeking food (āhārārthin, bhikṣārthin) for all people to see. Since lordship (aiśvarya) is thus impermanent (asthira), forsake it and, grasping the feet of Nārāyaṇa, the consort of Śrī, as [your] goal, be saved — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஒருநாயகமா யோடவுலகுடனாண்டவர்
+கருநாய்கவர்ந்தகாலர் சிதைகியபானையர்
+பெருநாடுகாண விம்மையிலேபிச்சைதாங்கொள்வர்
+திருநாரணன்தாள் காலம்பெறச்சிந்தித்துய்ம்மினோ.
+
+**IAST transliteration**
+
+orunāyakamā yōṭavulakuṭaṉāṇṭavar
+karunāykavarntakālar citaikiyapāṉaiyar
+perunāṭukāṇa vimmaiyilēpiccaitāṅkoḷvar
+tirunāraṇaṉtāḷ kālampeṟaccintittuymmiṉō.
+
+**Verse translation:** Those who, as sole sovereign, ruled the whole world at once will find their legs seized by black dogs; with broken bowls they will beg alms in this very world, for all the people of a vast country to see. While time remains, contemplate the feet of glorious Nārāyaṇa and be saved!
+
+**Commentary — introductory note:** Universal emperors may lose their realms and descend to the wretched condition of surviving by begging. Therefore seek the sacred feet of Śrī Nārāyaṇa, whose sovereignty is eternal, as the supreme object to be attained, and attain deliverance.
+
+**Commentary — detailed explanation:** “Having been sole rulers”: those who held undivided sovereignty and ruled the entire world for a long time will lose their kingdom; their legs will be bitten by black dogs, and they will carry cracked vessels and desire alms in the very world where once they flourished. People who formerly had no chance even to obtain an audience with them will now all be able to see them.
+</details>
 </details>

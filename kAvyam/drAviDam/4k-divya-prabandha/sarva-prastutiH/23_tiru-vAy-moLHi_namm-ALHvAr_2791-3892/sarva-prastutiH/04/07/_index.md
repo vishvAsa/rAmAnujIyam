@@ -143,4 +143,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+In the preceding decade, recollection of the Lord's names gave the Āḻvār reassurance, as expressed in “To praise is to worship and dance.” Yet this consolation did not itself enable him to obtain and experience the Lord; indeed, the lack of direct attainment intensified his suffering. Thus his already excessive attachment now becomes a still more painful yearning. He contemplates the Supreme Lord as the sole worthy object of enjoyment: the Lord’s unique relation with all beings that sustains their very existence; his generosity in making them fit for no other and granting himself as their enjoyment; his extraordinary graciousness toward those exclusively his; the beauty that inspires their hopes; his gift of what they desire even when it demands extraordinary deeds; his indwelling presence that inflames longing; the remarkable delightfulness of that indwelling presence; his power, through his enjoyability, to generate intense attachment; his special recognizable marks for those thus devoted; and his being known through the entire Veda. The Āḻvār speaks of the extreme distress born of his passionate desire to enjoy such a Lord.
+</details>
 </details>

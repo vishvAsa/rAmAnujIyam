@@ -261,4 +261,9 @@ See nampiLLai‘s vyAkyAnam.
 - *vArAy* – Should I suffer all of these? Can you not show your face?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஒக்கும் அம்மானுருவ மென்றுள்ளம் குழைந்து நாணாளும், தொக்க மேகப் பல்குழாங்கள் காணுந் தோறும் தொலைவன் நான், தக்க ஐவர் தமக்காயன்று ஈரைம்பதின்மர் தாள் சாய, புக்க நல்தேர்த் தனிப்பாகா! வாராய் இதுவோ பொருத்தமே? Verse. "It resembles my Lord's form!" — so, my heart melting, day by day, whenever I behold the massed many throngs of clouds, I waste away. O solitary charioteer of the good chariot that, for the sake of the five worthy [Pāṇḍavas], drove in on that day so that the feet [i.e. lives] of the twice-fifty [Kauravas] were laid low! — come! Is this [your] fitness? Commentary. (ஒக்குமம்மான்) "It resembles your sacred body!" — so, whenever I behold the massed many throngs of clouds, my heart melts day by day and I waste away. These clouds will not let me forget you. O solitary charioteer of the good chariot who, being the dependent-servant (śeṣabhūta) of the five [Pāṇḍavas], who held your sacred feet to be both goal (prāpya) and means (prāpaka), drove in on that day so that the twice-fifty [Kauravas'] feet were laid low! — halt that chariot here [before me] and come. Is this your loving nature (praṇayitva)? — so he says.
+</details>
 </details>

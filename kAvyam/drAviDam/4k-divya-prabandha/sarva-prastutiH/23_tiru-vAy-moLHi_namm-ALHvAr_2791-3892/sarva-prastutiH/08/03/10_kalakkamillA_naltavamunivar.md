@@ -238,4 +238,11 @@ See nampiLLai‘s vyAkyAnam.
 - *ulakka …* – While we cannot understand his nature fully, how can we care for him and speak about him fully? Please tell. While emperumAn manifested the same valour previously, AzhwAr did not believe that and feared for it, but why is he feeling satisfied seeing the same now? This is because AzhwAr should complete this prabandham or it can be due to ISvara not sustaining himself \[by AzhwAr being satisfied, emperumAn will sustain himself\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கலக்கமில்லா நல்தவ முனிவர் கரைகண்டோர் துளக்கமில்லா வானவர் எல்லாந் தொழுவார்கள் மலக்கமெய்த மாகடல் தன்னைக் கடைந்தானை உலக்க நாம் புகழ்கிற்பது என் செய்வது? உரையீரே. Verse. The sages of good austerity, free of confusion, who have seen the [far] shore [of knowledge]; the unwavering celestials — all of them worship him. Him who churned the great ocean until it was thrown into turmoil — how could our praising him ever be complete? What is to be done? Tell me! Commentary. (கலக்கமில்லா) "Would you not do better to know him and so praise him?" [If it be asked:] The immortals that know no languor
+
+(ayarvaṟum amarar) — of unerring knowledge (askhalita-jñāna), possessed of supreme devotion (niratiśaya-bhakti), whose sole enjoyment is the experience of the Lord (bhagavad-anubhava-eka-bhoga) — have but seen the near shore of his ocean of auspicious qualities (kalyāṇa-guṇamahodadhi). The ever-perfected beings (nitya-siddha-puruṣa), whose sole enjoyment is service to the Lord (bhagavat-paricaryā-eka-bhoga), render praise and other service (stuty-ādi-paricaryā) at his sacred feet. And he whom all these serve is the very one who churned the unshakable great ocean (akṣobhya-mahodadhi) until it was thrown into turmoil (kṣubhita). What praise of such a one, with knowledge of him as he truly is, can there be for us? "Then why do you praise?" [If it be asked:] When my love (kātala) agitates me so, what am I to do? Therefore — by your grace (kṛpā), graciously accept my service — so he says.
+</details>
 </details>

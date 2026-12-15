@@ -233,4 +233,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction to the decade (*Avatārikā*)**
+
+In the seventh *Tiruvāymoḻi*, the Āḻvār censures those who worship the Lord while wishing for some other fruit. The Lord is the universal Master, Consort of Śrī, embodiment of all auspicious qualities, and full of unsurpassed bliss; He is capable of making those who enjoy Him still more completely filled with unsurpassed bliss than He Himself is. Seeing that this Lord nevertheless grants even other fruits requested by devotees, the Āḻvār marvels greatly. He proclaims that devotion (*bhakti*) to a Lord of this nature is itself incomparably enjoyable.
+</details>
 </details>

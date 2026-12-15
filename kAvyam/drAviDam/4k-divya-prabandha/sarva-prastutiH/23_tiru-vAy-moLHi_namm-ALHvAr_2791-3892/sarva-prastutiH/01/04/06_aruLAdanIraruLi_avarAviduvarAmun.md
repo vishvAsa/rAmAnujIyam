@@ -401,4 +401,24 @@ Similar to nampiLLai‘s vyAkyAnam.
 - *yAmum en pizhaiththOmE* – What mistake did I commit? “*yAmum*” (us also – um in the end indicates “also”) – Just like you let us suffer after separating from us, did we also wait for you to come at your pace? While you are the one who surrendered to an animal (sugrIva) and sent an animal (hanumAn) as messenger – now we have reversed that role (surrendering to crane, beetle etc., and sending them as messengers). Even after this, you not coming here – is it your fault or ours?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+O striped bee of gracious nature! When you see the Lord who bears the gracious disc, say this: ‘Show grace where You have shown none; before her life dries up, one day drive Your gracious disc-bird down her street.’ And [say]: ‘What wrong have we done [that even this You withhold]?’ (Arulādha nīrarulī) ‘He forgives everyone’s faults and is bound to protect all; but suppose He has resolved that He wants none of the qualities of compassion that would come from forgiving her grievous faults and mingling with her — what then is one to say?’ To this: ‘Even if it be not Your
+
+sacred will to mingle with her, show her such grace as would let her too be uplifted with no diminishment to Your compassion or to Your Lordship of all: before she perishes, mount the supremely compassionate Garuḍa and, when You set forth to protect Your devotees, one day drive him down that street of hers.’ And if even that be not His will, then say — when you see our supremely merciful Lord, who bears the disc and protects all souls — “What wrong have we done, that You will not do even this much?”’ Praising the bee, she makes this plea. TRANSLATOR’S NOTE The heroine’s demand keeps shrinking — from full union, to a mere passing glimpse of the Lord riding down her street. This diminuendo of request, paired with a rising note of reproach, is the emotional core of the decad: love asks for less and less, yet is denied, and so cries out the more.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+You who have not shown grace, show it now; before her very life dries up, let Your gracious feet travel down her street one day. O striped bee, ocean of kindness, if you see the Lord who is an ocean of grace, say this to Him. What wrong have we done that we should be left to die?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** If He should say, “Rather than incur the disrepute of uniting with one so full of offences, it is better to let even My nature as Nārāyaṇa remain unfulfilled,” she asks a bee to tell Him a course that preserves both His greatness and her life.
+
+**Vyākhyāna:** “Though You have not shown mercy ...”: O Lord, who have not desired to unite with her, take pity on this woman in her pitiable state and, before her life ends, direct toward her Your feet, supremely compassionate to devotees. Or it may mean, “You have had no occasion to show such pity before, because no one has ever suffered in this way.” “One day in her street”: There will be no blame merely for walking down her street once. “The Lord, an ocean of mercy”: The universal Master is a sea of compassion; alternatively He bears the merciful divine discus. “When you see Him ...”: O bee, with a body large enough for relieving an afflicted person's sorrow and of a form that dispels weariness, ask Him to come down her street for one day. “What wrong have we done?” If He refuses even that, why should walking in our street be forbidden? What offence of ours merits it?
+</details>
 </details>

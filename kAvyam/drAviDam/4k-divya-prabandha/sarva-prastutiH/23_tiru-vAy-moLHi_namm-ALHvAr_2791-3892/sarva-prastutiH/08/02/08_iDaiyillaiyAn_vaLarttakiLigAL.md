@@ -285,4 +285,11 @@ When asked “What stops you from enjoying it?” She responds “He is very pos
 - *kadai* … – Unless one’s worldly attachments are completely given up without the trace, he will not manifest the enjoyable abodes. Previously she gave up *prApaka AbhAsangaL* (false means) by saying “*vaNangum ARu aRiyEn*“; he she is giving up *prApya AbhAsangaL* (false goals).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இடையில்லை யான் வளர்த்த கிளிகாள்! பூவைகள்காள் குயில்காள்! மயில்காள், உடைய நம் மாமையுஞ் சங்கும் நெஞ்சும் ஒன்று மொழிய வொட்டாது கொண்டான்,
+
+அடையும் வைகுந்தமும் பாற்கடலும் அஞ்சன வெற்புமவை நணிய, கடையறப் பாசங்கள் விட்ட பின்னை யன்றி அவனவை காண் கொடானே. Verse. There is no more bond [with you] — O parrots I reared! O mynahs! O cuckoos! O peacocks! Our complexion, our bangles, our heart — leaving not one of them — he has taken. Though the Vaikuṇṭha he abides in, and the ocean of milk, and the collyrium-dark mountain [Tirumalai] be brought near to us, he grants not the sight of them save after our bonds [of attachment to others] are utterly cut away. Commentary. (இடையில்லை) Having cut off kinship even with her restraining mothers and friends, and yet failing to behold him, she reflects that the bond (sambandha) she has with the parrots, mynahs, cuckoos, and peacocks she reared — his own instruments of sport (līlopakaraṇa) — is likewise an obstacle (pratibandhaka) to beholding him; and so she calls out to them and speaks. "Though he has carried off our complexion, our bangles, our heart, and all our all (sarvasva), why would he withhold the sight of the supremely attainable (parama-prāpya) sacred Realm, the sacred ocean of milk, and the sacred hill, if they lie near [and easy] to be seen by those who long for him?" [If it be asked:] Not until the attachment (saṅga) you have [to me] is gone without remainder (niśśeṣa) will he grant the sight of them. Therefore, henceforth there is no more kinship with you either — so she says.
+</details>
 </details>

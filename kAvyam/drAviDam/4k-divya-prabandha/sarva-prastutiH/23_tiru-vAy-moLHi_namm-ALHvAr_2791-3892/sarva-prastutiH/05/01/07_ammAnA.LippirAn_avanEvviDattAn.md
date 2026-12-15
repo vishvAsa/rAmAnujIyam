@@ -295,4 +295,9 @@ Due to this reason,
 pUsalidugai means calling out well, and joining together.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அம்மா னாழிப்பிரான் அவனெவ்விடத்தான்? யானார்?, எம்மா பாவியர்க்கும் விதிவாய்க்கின்று வாய்க்கும் கண்டீர், கைம்மா துன்பொழித்தாய்! என்று கைதலை பூசலிட்டே, மெய்ம்மாலா யொழிந்தே னெம்பிரானுமென் மேலானே. Verse. The Lord, the Benefactor of the discus — where [in what exalted place] is he? And who am I? [Yet] behold, [this good] destiny comes to pass even for the greatest sinners of whatever sort! [Merely crying] “O you who dispelled the elephant's woe!”, raising an outcry with hands on head, I have truly become mad [with love] — and my Benefactor too has come to be over me [inclined toward me]! Commentary. (அம்மான்) Me — utterly lowly (atyanta-nihīna) in every way (sarvaprakāra), and moreover full of hostility (prātikūlya-yukta), [in that] I falsely worshipped and cried out, “O you who dispelled the elephant's woe!” — He, who is in every way whatsoever free of any equal or superior (sarva-prakāreṇāpi nirasta-samābhyadhika), by his boundless compassion (niravadhika-kāruṇya) made [me] one endowed with unsurpassed, unfeigned devotion toward Him (sva-viṣaya-niratiśaya-akṛtrima-bhaktiyukta); and He himself, becoming one endowed with unsurpassed yearning (niratiśayaabhiniveśa-yukta), came and entered within me — so he says.
+</details>
 </details>

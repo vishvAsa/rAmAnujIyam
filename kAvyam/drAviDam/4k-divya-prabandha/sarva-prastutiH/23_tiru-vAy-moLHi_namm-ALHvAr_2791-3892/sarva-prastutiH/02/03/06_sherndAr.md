@@ -312,4 +312,22 @@ See nampiLLai‘s vyAkyAnam.
 - *adiyEn adaindhEn mudhal munnamE* – Since you have given such blissful experience which made me forget the loss that was there since time immemorial, it cannot be said that “I just got it today”. Just like AzhwAr forgot the union he had before he composed “*vAyum thiraiyugaLum*” and subsequently remembered the separation only, here the abundant experience from the union makes him wonder if he had this experience forever.  *mudhal munnamE* – very ancient.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சேர்ந்தார் தீவினைகட் கருநஞ்சைத் திண்மதியை, தீர்ந்தார் தம்மனத்துப் பிரியாத வவருயிரை, சோர்ந்தே பொகல் கொடாச் சுடரை அரக்கியை மூக் கீர்ந்தாயை, அடியே னடைந்தேன் முதல்முன்னமே. Verse. You are the cruel poison to the evil deeds of those who reach you; you are firm wisdom; you are the very life, never parting, in the hearts of those who are freed; you are the Radiance that gives no leave to slip away; you who tore off the nose of the demoness — I, your servant, have reached you from the very first, from before. Commentary. (சேர்ந்தார்) Since he has become united with the Lord in such a way that it seems to him he was united even in time past, [he addresses] you who are poison to the sins that obstruct, in those who resort to you (āśrita), the divine knowledge concerning yourself; who bestow on them firm knowledge concerning yourself; whose nature is not to let those who, having thus gained knowledge by your grace (prasāda), stand rightly resolved (samyag-vyavasita) fall back into transmigration (saṃsāra), but to abide united with them without parting; and whose nature is to destroy the enemies of those who resort to you. Is it [only] today that I, your servant, have obtained union with you? Did I not obtain it in the very [moment] this soul came to be? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I attained, from the very beginning, Him who is a deadly poison to the sins of those who seek Him; firm knowledge itself; the light who never leaves the minds of those wholly devoted to Him and will not let their lives fade; Him who severed the demoness's nose.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The Lord has now united with him in such a way that their beginningless separation can no longer be perceived. The Āḻvār says: “Did I obtain You only today? Surely I had attained You for as long as this self has existed!”
+
+**Vyākhyāna:** “Poison to the sins of those who seek Him”: He destroys the sins of the surrendered so completely that they do not return. His nature is also to bestow firm, unshakable understanding. He never departs from the hearts of those who have resolved themselves entirely into Him and cannot live without Him; He prevents their souls from languishing through separation, and thereby shines resplendently. Just as He removed Śūrpaṇakhā, an obstacle to His union with Sītā, He is by nature one who removes whatever obstructs His dealings with those devoted to Him. It is this Lord whom I have attained.
+</details>
 </details>

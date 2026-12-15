@@ -307,4 +307,22 @@ See nampiLLai‘s vyAkyAnam.
 - *ammAn madhusUdhanan thanakkE* – for the one who is sarvESvaran (supreme lord) and being the destroyer of enemies.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+விட்டிலங்கு செஞ்சோதித் தாமரை பாதம் கைகள் கண்கள், விட்டிலங்கு கருஞ்சுடர் மலையே திருவுடம்பு, விட்டிலங்கு மதியம் சீர் சங்கு சக்கரம் பரிதி, விட்டிலங்கு முடியம்மான் மதுசூதனன் தனக்கே. Verse. The feet, hands, and eyes are red-radiant, out-shining lotuses; the sacred body is a dark-radiant, out-shining mountain; his glory is [like] the shining moon; the conch, the discus, [like] the sun; and the out-shining crown — all these belong to the Lord Madhusūdana himself. Commentary. (விட்டிலங்கு) He entered within me, taking his own beauty as his instrument (upakaraṇa) for making me a Vaiṣṇava — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Brightly shine the red-lotus feet, hands and eyes; brilliantly glows His form, a mountain of dark radiance. Brightly shine the moon-like glory, the splendid conch, the sun-like discus, and His shining crown: all belong to my Lord Madhusūdana.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** He made me and those related to me enjoy Him alone by revealing His divine beauty. Alternatively, the Lord acquired immeasurable added radiance because He obtained both me and my relations.
+
+**Vyākhyāna:** *Viṭṭu ilaṅkutal* means shining with exceeding brilliance. “Moon” (*matiyam*) is the moon; “sun” (*pariti*) is the sun. “Our Lord” (*ammāṉ*) signifies the Supreme Ruler of all. “Madhusūdana” signifies the One who destroys the hindrances confronting the Āḻvār. The feet, hands, eyes, form, conch, discus and crown are to be contemplated in precisely the lustrous manner declared in the verse.
+</details>
 </details>

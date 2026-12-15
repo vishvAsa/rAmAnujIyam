@@ -268,4 +268,11 @@ what should we do for him?
 - *illai kaNdIr araNE* – This is the only protection; everything else will end up as disaster only. Any other means which are considered as protection is similar to a child considering fire to be a bundle of gems. “*AdharENa yadhAsthauthi dhanavantha dhanEchchayA \| thadhAchEth viSvakarthAram kOna muchyEdhabandhanAth \|\|*” (If one who gleefully praises a wealthy person with the desire to acquire wealth, praises the creator of the world with such great desire, why would he not be freed from bondage?) – since he is used to praising others, he would praise highly. But is he praising a magnanimous person? \[No\] dhanavantham – useless blade of grass; there is no real love in him. And who prayed to him? *dhanEchchayA* (those who are interested in wealth). If the same desire is shown towards emperumAn who is the owner of everything, who is much greater than the wealthy person explained previously, emperumAn will not place this individual in a position to praise a mortal person for wealth.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பொருள் கையுண்டாய்ச் செல்லக்காணில் போற்றி யென்றேற்றெழுவர், இருள்கொள் துன்பத் தின்மை காணில் என்னே என்பாருமில்லை, மருள்கொள் செய்கை யசுரர் மங்க வடமதுரைப் பிறந்தாற்கு அருள்கொள் ஆளாய் உய்யல் அல்லால் இல்லை கண்டீரரணே. Verse. If they see [you] going about with wealth in hand, they rise to greet [you], crying "Hail!"; if they see the poverty of dark, gripping
+
+distress, there is none even to say "Alas, what [is this]?" There is, behold, no [other] fortress but to be saved as one who receives the grace of him who was born in Vaṭamadurai [so] that the asuras of deluded deeds might perish. Commentary. (பொருள் கை) Thus, giving up those whose nature it is — being bent on their own good (sva-prayojana-para) — to cling when there is profit and to abandon [you] in the calamity of poverty (dāridrya-āpat), there is no other protection (rakṣā) but to be saved by becoming an object of the grace (kṛpā) of Kṛṣṇa, the friend in adversity (āpat-sakha) — so he says.
+</details>
 </details>

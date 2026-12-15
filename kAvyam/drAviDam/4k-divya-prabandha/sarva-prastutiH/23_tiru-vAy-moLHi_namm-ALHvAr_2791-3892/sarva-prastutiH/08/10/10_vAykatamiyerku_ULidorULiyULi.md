@@ -297,4 +297,9 @@ emperumAn enslaved me by showing his attractive, great, physical beauty of his d
 कायमु (मुदुरु नीलमु रंगु) वर्णमुतो, चतुर्भुजालतो, अतडि दिव्य हस्थमुलो आकर्षणीयमैन दिव्य चक्रमुतो, आकर्षणीयमैन  गॊप्प स्वरूप सौंदर्यान्नि नाकु चूपिंचि नन्नु आकट्टुकॊनि नन्नु कट्टि वेशाडु; अटुवंटि भगवानुडिनि क्षणमु कूडा विडुवकुंडा सेविस्तू आनंदिस्तुन्न आ दासुलु नाकु मरियु ना सहचरुलकु प्रभुवुलांटिवारु;  प्रति महा कल्पामु नडुम संभविंचे मध्यम कल्पाललो कूडा वारिने कीर्तिस्तू अतडिने अनुसरिंचे वारितो ना सहवासमु संभविंचालि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வாய்க்க தமியேற்கு ஊழிதோறூழியூழி மாகாயாம் பூக்கொள் மேனி நான்கு தோள் பொன்னாழிக்கை என்னம்மான் நீக்கமில்லா வடியார் தம் அடியாரடியாரடியாரெங் கோக்கள் அவர்க்கே குடிகளாய்ச் செல்லும் நல்ல கோட்பாடே. Verse. May it be mine, the solitary one — aeon upon aeon upon aeon — the good rule (kōṭpāṭu) of proceeding as households [belonging] to them alone: the servants of the servants of the servants of the never-parting devotees of my Lord of the golden-discus hand, four shoulders, and body [dark] like the great kāyā-blossom in bloom — [who are] our [very] kings! Commentary. (வாய்க்க) [The Āḻvār] says: May this very goal (prāpya) be mine, and my whole household's (parigraha), to gain forever — so he says.
+</details>
 </details>

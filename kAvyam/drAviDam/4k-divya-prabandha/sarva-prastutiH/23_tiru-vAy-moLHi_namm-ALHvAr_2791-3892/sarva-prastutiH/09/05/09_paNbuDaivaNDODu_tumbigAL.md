@@ -242,4 +242,11 @@ See nampiLLai‘s vyAkyAnam.
 - *nam …* – He showed his beauty to finish me off and left me.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பண்புடை வண்டொடு தும்பிகாள்! பண் மிழற்றேன்மின் புண்புரை வேல்கொடு குத்தாலொக்கும் நும் இன்குரல் தண்பெருநீர்த் தடந்தாமரை மலர்ந்தாலொக்கும் கண்பெருங் கண்ணன் நம்மாவியுண்டெழ நண்ணினான். Verse. O well-mannered bees and beetles! Do not warble [your] tune! Your sweet voice is like a stab with a spear into a wound. Large-eyed Kṛṣṇa — whose eyes are like a broad lotus blossoming in cool, deep waters — has drawn near to devour our life and rise [away]. Commentary. (பண்புடை) "O well-mannered bees and beetles! On top of the affliction (vyasana) of separation from him, [even] this — [your] singing his sacred names — is not to be borne at all. Do not warble [your] tune!" — and when they say, "Is not singing his sacred names dearest of all (atyanta-priya) to you?", [she says:] "He showed
+
+his beauty and made an end of me and went, mark you!" — so she says.
+</details>
 </details>

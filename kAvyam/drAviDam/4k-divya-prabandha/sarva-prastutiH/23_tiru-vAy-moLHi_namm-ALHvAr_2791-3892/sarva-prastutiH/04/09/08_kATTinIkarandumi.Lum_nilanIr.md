@@ -293,4 +293,32 @@ emperumAn asks “after freeing you from this, where should I take you?”
 - *engyAnRu* – At least if you said as in SrI bhagavath gIthA 18.66 “*mAsucha:*” (do not worry), I can be content as said in SrI bhagavath gIthA 18.73 “*sthithOsmi*” (I am well situated); so, you should just mercifully say “I will accept you at my divine feet”. You should mercifully say that you will come in 14 years to make bharatha happy as said in SrI rAmAyaNam ayOdhyA kANdam 112.25 “*ArurOha ratham hrushta:*” (bharatha climbed the chariot happily along with Sathrugna). You should place me who want to be freed from here, in the abode where you place those who are dear to you – when will you, who are omnipotent, do it? You who created this fort, yourself should free me from it. One should surrender to emperumAn only to have the hurdles removed and to attain him also, he should be attained through him only; SrI bhagavath gIthA 7.14 “*mAmEvayE prapadhyanthE*” (surrender unto me only) and SrI bhagavath gIthA 18.62 “*thamEva SaraNam gachcha*” (surrender unto him only). piLLai thirunaraiyUr araiyar explains “No one can dismantle a nest created by a sparrow; how can the weakest samsAri break the nest/web created by sarvaSakthi (bhagavAn who is omnipotent) based on the karma of each individual, without surrendering unto him?”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காட்டி நீ கரந்துமிழும் நிலம் நீர் தீ விசும்பு கால், ஈட்டி நீ வைத்தமைத்த இமையோர் வாழ் தனிமுட்டைக், கோட்டையினில் கழித்தென்னையுன் கொழுஞ்சோதி யுயரத்து, கூட்டரிய திருவடிக்க ளெஞ்ஞான்று கூட்டுதியே? Verse. The earth, water, fire, ether, [and] wind, which you [now] show forth [in creation] and [now] hide and spew forth [in dissolution]; the unique egg[-shell fortress] which you, gathering [these], set up and fashioned, wherein the [petty] gods dwell — releasing me from that fortress, when will you join me to your holy feet, hard to attain, in the height of your rich radiance? Commentary. (காட்டி) Releasing [me] from the cosmic egg (aṇḍa) — which is the instrument for your sport of creation and the rest (sṛṣṭy-ādi-līlā-upakaraṇa-bhūta), begun from the five elements, earth and the rest, that are presided over by you (tvadadhiṣṭhita-pṛthivyādi-pañca-bhūtārabdha), replete with the class of embodied souls, Brahmā and the rest, whose sole enjoyment is material objects (prākṛta-viṣayaikabhoga-brahmādi-kṣetrajña-varga-paripūrṇa) — when will you take me to Śrīvaikuṇṭha — which is of boundless radiance (niravadhika-tejomaya), of the nature of the sattvaquality  (sattva-guṇātmaka),  abiding  beyond  primal  matter  (prakṛteḥ  parastād vartamāna) — and join me to your holy feet, hard to attain by one's own effort (svayatna-durlabha)? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+காட்டிநீகரந்துமிழும் நிலம்நீர்தீவிசும்புகால்
+ஈட்டிநீவைத்தமைத்த இமையோர்வாழ்தனிமுட்டைக்
+கோட்டையினிற்கழித்தென்னை உன்கொழுஞ்சோதியுயரத்துக்
+கூட்டரியதிருவடிக்கள் எஞ்ஞான்றுகூட்டுதியே?
+
+**IAST transliteration**
+
+kāṭṭinīkarantumiḻum nilamnīrtīvicumpukāl
+īṭṭinīvaittamaitta imaiyōrvāḻtaṉimuṭṭaik
+kōṭṭaiyiṉiṟkaḻitteṉṉai uṉkoḻuñcōtiyuyarattuk
+kūṭṭariyatiruvaṭikkaḷ eññāṉṟukūṭṭutiyē?
+
+**Verse translation:** You manifest, conceal within yourself, and issue forth earth, water, fire, sky, and air; from them you built the solitary cosmic egg that houses the immortals. Release me from that fortress and place me at the sacred feet so difficult to attain, in the supreme brilliance of your lofty realm. When will you join me there?
+
+**Commentary — introductory note:** When the Lord promises, “I will do as you wish,” the Āḻvār immediately asks, “When will you do it?”
+
+**Commentary — detailed explanation:** You create the five elements beginning with earth, gather them into your sacred stomach, release them again, and fashion the remarkable cosmic enclosure, the egg of the universe, as a place of enjoyment for Brahmā and other gods. Release me from that fortress and bring me to your divine feet in the supreme realm—radiant with incomparable light and exalted in every way—which cannot be reached through one's own strength or efforts.
+</details>
 </details>

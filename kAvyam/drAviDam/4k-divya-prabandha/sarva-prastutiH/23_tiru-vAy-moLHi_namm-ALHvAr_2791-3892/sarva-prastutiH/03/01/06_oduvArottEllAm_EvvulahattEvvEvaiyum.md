@@ -284,4 +284,38 @@ See nampiLLai‘s vyAkyAnam.
 - *en solli yAn vAzhththuvanE* – Is this decoration and togetherness singable in praise by me?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஓதுவார் ஓத்தெல்லாம் எவ்வுலகத் தெவ்வெவையும், சாதுவாய் நின்புகழின் தகையல்லால் பிறிதில்லை, போதுவாழ் புனந்துழாய் முடியினாய்!, பூவின்மேல் மாதுவாழ் மார்பினாய்! என் சொல்லி யான் வாழ்த்துவனே? Verse. All the recitations of all reciters, and all things in all the worlds — [expounded] rightly, they are nothing but [modes of] the excellence of your glory, and naught else. O you crowned with the field-tuḷasī that lives in blossom! O you on whose breast the Lady of the flower (Śrī) dwells! — what shall I say to praise you? Commentary. (ஓதுவார்) What is there that I, a single man, can say to praise you — who possess auspicious qualities immeasurable even by all the Vedas recited by all reciters (adhyetṛ) in all the worlds; who are the treasury of the host of auspicious qualities beginning with unsurpassed beauty (niratiśaya-saundaryādi-kalyāṇa-guṇagaṇa-nidhi); and who are the consort of Śrī (śriyaḥ-pati)? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஓதுவாரோத்தெல்லாம் எத்வுலகத்துஎத்வெவையும்*
+சாதுவாய்நின்புகழின் தகையல்லால்பிறிதில்லை*
+போதுவாழ்புனந்துழாய்முடியினாய்* பூவின்மேல்
+மாதுவாழ்மார்பினாய் என்சொல்லியான்வாழ்த்துவனே.
+
+**IAST-style transliteration**
+
+ōtuvārōttellām etvulakattuetvevaiyum*
+cātuvāyniṉpukaḻiṉ takaiyallālpiṟitillai*
+pōtuvāḻpuṉantuḻāymuṭiyiṉāy* pūviṉmēl
+mātuvāḻmārpiṉāy eṉcolliyāṉvāḻttuvaṉē.
+
+**English translation of the pāsuram**
+
+All that is recited by reciters, in every world and every form, is nothing other than some portion of your worthy fame. O bearer of a crown adorned with fresh-flowering tulasī! O you whose breast is the dwelling of the Lady upon the lotus! With what words can I praise you?
+
+**English translation of the commentary — Avatārikā**
+
+The Lord might say, “Praise me in the manner of the Vedas.” The Āḻvār replies: “Even the Vedas have only commenced their praise without bringing it to completion. How could I, who have no such capacity, praise you?”
+
+**English translation of the commentary — Vyākhyāna**
+
+“All that is recited”: the various Vedas, smaller or greater as suited to the grades of their students throughout the worlds, and which make things known, concern only some portion of your qualities and do not reach anything beyond them. Alternatively, they establish that your auspicious qualities are their subject, but cannot be said to know and describe you completely as you really are. “Whose crown bears…”: your divine crown carries tulasī, covered with blossoms and flourishing as though growing in its own native soil; and your divine chest is that in which the supremely enjoyable great Lady, Śrī, eternally dwells, experiences you, and finds her delight.
+</details>
 </details>

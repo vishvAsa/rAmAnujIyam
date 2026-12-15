@@ -138,4 +138,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+In the first Tiruvāymoḻi of the third centum, the Āḻvār, having thus experienced the enjoyability of the sacred hill, contemplates Aḻagar, whose immeasurable beauty and other excellences are beyond the reach of hymns and praises uttered by the Vedas, those who follow the Vedas, Brahmā, Rudra, and others; who is utterly subject to those who have taken refuge in him; and who, as the expression “the summit of the great northern hill” suggests, is like a wish-fulfilling tree forming a very part of the hill. Experiencing that incomparable beauty, the Āḻvār is filled with wonder.
+</details>
 </details>

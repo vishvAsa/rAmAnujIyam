@@ -312,4 +312,9 @@ You \[mothers\] are angrily scolding me saying that I am standing and seeing the
 नेनु, अतडु ऎक्कडि नुंडि वस्ताडा अनि निलुचॊनि ऎदुरुचूस्तुन्नाननि, अतडु राकपोयेसरिकि बाधतो बलहीनपडुतुन्नाननि मीरु नन्नु माटलंटुन्नारु; कीर्ति प्रसिद्दुलु कलिगि उन्न तिरुक्कुरुंगुडि नंबिनि आस्वादिंचिन तरुवात, ऎर्रनि दॊंड पंडुल वले  मॆरिसे अतडि दिव्य अदरमुलु, पॊडवैन दिव्य कनुबॊम्मलु, कनुबॊम्मलंत पॊडवैन आकर्षणीयमैन अतडि दिव्य कमल नेत्रमुलु, अतडिनि अनुभविंचकुंडा उंडे पापमुन्न वारुन्नारा?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பக்கம் நோக்கி நிற்கும் நையுமென்று அன்னையரும் முனிதிர், தக்க கீர்த்திக் திருக்குறுங்குடி நம்பியை நான் கண்ட பின் தொக்க சோதித் தொண்டை வாயும் நீண்ட புருவங்களும், தக்கதாமரைக் கண்ணும் பாவியேனாவியின் மேலனவே. Verse. “She stands looking to [her] side; she pines” — [so] you, mothers, chide [me]. After I beheld the Nampi of Tirukkuṟuṅkuṭi of fitting glory, the toṇḍai[-red] mouth of gathered radiance, and the long brows, and the fitting lotus-eyes — are upon the [very] life of me, the sinner! Commentary. (பக்கம் நோக்கி) Contemplating (anusandhāna) his state, and looking to the side (pārśva) where there is [some] likelihood of his possibly coming near, she stood; and, afterward, unable so to stand, she grew faint (śithilā). [At this] you, my mothers, who are [close] acquainted with me, reproach [me]. Like the glory (kīrti) fit for Tirukkuṟuṅkuṭi, [each part] fitting [each] other — the mouth, red like the toṇḍai[-fruit], of gathered radiance, and the sacred eyes like lotus-blossoms, fitting the [long] brows — these torment me, who wrought the sin (pāpa) worthy of suffering when I but remember his beauty, at the very seat of [my] life (uyir-nilai) — so she says.
+</details>
 </details>

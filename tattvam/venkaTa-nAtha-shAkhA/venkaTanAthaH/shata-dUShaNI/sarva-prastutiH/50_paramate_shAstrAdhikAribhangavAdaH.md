@@ -68,3 +68,71 @@ title = "50 परमते शास्त्राधिकारिभङ्�
 वत्सकुलजलधिकौस्तुभ नृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणीटीकायां पञ्चाशोवादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 50 — Refutation of the Qualifications of the Student in the Opponent's System (*Paramate Śāstrādhikāri-bhaṅga-vāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> हताशेषक्लेशा निरवधिमहानन्दधनिनो वयं भूयास्मेति स्थिरमनधवर्त्मन्यधिकृताः ।
+> अनाघ्रातद्वन्द्वा हयमुखपदद्वन्द्वरुचयः स्वदन्तां मे सन्तः श्रुतिजलधिमुष्टिन्धयधियः ॥
+
+“May the good people who draw the ocean of Vedic revelation into the grasp of their understanding, untouched by the pairs of opposites and devoted to the pair of feet of Hayagrīva, delight me. Firmly established upon the stainless path, they seek to become free from every trouble and rich in limitless great bliss.”
+
+Those who speak of the **four qualifications** (*sādhana-catuṣṭaya*) as preceding the inquiry into Brahman admit that the desire for liberation (*mumukṣutva*) qualifies the person eligible to begin it. That desire has the form “May liberation be mine.” Let the present-day disputants about Brahman now tell us **what sort of eligible person** possesses such a desire. Is it (1) consciousness whose intrinsic nature is eternally liberated? (2) That same consciousness now appearing as the witness of ignorance? (3) A reflected appearance of consciousness (*cidābhāsa*) in the internal organ? (4) Consciousness on which the activity of a mental modification has been superimposed? (5) The internal organ itself? (6) Some utterly indescribable possessor of the desire? Or (7) no possessor whatsoever?
+
+**Not the first.** It is contradictory for the eternally liberated consciousness to desire liberation, precisely because it is eternally liberated. Otherwise desire for liberation would be eternal in it as well. You may say it mistakenly regards itself as bound although actually free, and therefore desires release. But in that event it could not be competent as the person required by your system; or else its status as eternally free has been undermined. You say that a mistaken viewpoint and the actual state of things can coexist without contradiction. We respond that it is **the presence of the error itself** which disqualifies the proposed eternally free subject. To say the error itself exists only as an error merely repeats the problem at a further remove; the error has still not been explained away.
+
+**Not the second.** We have separately explained the impossibility, in your system, of consciousness being the witness of ignorance or undergoing any experience of ignorance. Even granting that witnessing, consciousness regarded as an entirely detached and indifferent witness could have no attraction or aversion toward anything. It cannot suffer the distress of saṃsāra, desire release from that distress, or undertake the labour of hearing, reasoning, and contemplation to that end. A universal witness desiring liberation would also entail the simultaneous liberation of every self. Proponents of multiple individual selves do not want this conclusion. Nor are proponents of just one empirical self free of it. Scriptural statements such as “Śuka was liberated” and “Vāmadeva was liberated” refer to specific releases which must correspond to specifically situated desires. If the desire belonged to the single universal witness, the release of Śuka or another would immediately release everybody and no embodied course of life would continue.
+
+Perhaps the desire belongs instead to someone imagined to be the witness, like a person seen in a dream. But if the supposed person is unreal, “liberation” understood as its absolute cessation amounts to the annihilation of its own identity. A fine account of liberation indeed! You might say that when ignorance attached to oneself is destroyed, the consciousness that had been its witness is left standing as pure self-revealing bliss, with the status of witnessing also left behind. That still cannot give rise to the action of a rational person pursuing a goal. As has been said:
+
+> निरस्ताखिलदुःखोऽहमनन्तानन्दभाक् स्वराट् ।
+> भवेयमिति मोक्षार्थी श्रवणादौ प्रवर्तते ॥
+> अहमर्थविनाशश्चेन्मोक्ष इत्यध्यवस्यति ।
+> अपसर्पेदसौ मोक्षकथाप्रस्तावगन्धतः ॥
+> मयि नष्टेऽपि मत्तोऽन्या काचिज्ज्ञप्तिरवस्थिता ।
+> इति तत्प्राप्तये यत्रः कस्यापि न भविष्यति ॥
+
+“One who desires liberation undertakes hearing and the other disciplines thinking, ‘May I, free from every suffering, become the enjoyer of limitless bliss and my own master.’ If he understood liberation to be the destruction of the very ‘I’ he is, he would flee at the mere beginning of a discussion of liberation. Nobody would endeavour to attain this: ‘When I am destroyed, a consciousness other than me will nevertheless remain.’” [The last word of the final line is corrupt in the transcript and has been understood as *yatnaḥ*, ‘effort’.]
+
+**Not the third.** The reflected *cidābhāsa* must itself cease, precisely because it is only an appearance of consciousness. You may compare it with a reflection that ceases while the original image remains, and say the reflected self remains as Brahman after losing its reflected condition. That cannot stand: a false reflection cannot continue to exist in the form of the real original. If you deny any difference between image and reflection, there cannot then be a proper distinction between the real and the unreal. And if their real-unreal distinction is abolished, one faces the unacceptable alternatives that everything is real, everything is empty, or a theory permitting incompatible classifications. Even if their difference could be denied, the identification of the reflected consciousness and Brahman would make Brahman itself subject to every stain or covering that befell the reflection, rendering your elaborate theory of reflection pointless. We have also explained elsewhere the independent difficulties with the theory of reflection.
+
+**Not the fourth.** Consciousness presented only as a **mental operation** cannot itself be the possessor of desire for release, the effort toward release, or even the delusion that it possesses those things. The attempt to explain these through confusing consciousness with the internal organ and its modifications has therefore already been rejected.
+
+**Not the fifth.** The internal organ itself is said to be abolished in final liberation and to be subject to cessation in deep sleep, dissolution, and the like. Why should such an instrument undertake such enormous effort for liberation? Moreover, a thing of the nature of an internal organ is not intrinsically capable of knowledge, desire, and the rest. We have shown elsewhere that the proposed superimposition of knowership upon it is untenable.
+
+**Not the sixth.** An entirely indescribable subject, too, must on your assumptions be unreal and therefore ultimately cease. If it is real, either it is included in Brahman's nature or it is excluded. In the first case it is unqualified for the reasons already stated; in the second, real duality follows. Nor may you say that someone whose own nature as an eligible subject cannot be known or stated simply confers eligibility upon itself: nowhere is it accepted that the qualification of a completely unknown possessor is established without knowing who possesses it. You might compare the taste of sugarcane juice, which can be experienced yet be difficult to describe. But no awareness of a desirer of liberation other than the immediately experienced referent of **“I”** is found. The cited verse beginning “May I become free from every suffering” makes that explicit.
+
+**Not the seventh.** If **nobody** is eligible, the labour of describing the eligible person's qualifications is pointless. Neither can anyone undertake hearing and the other disciplines on that basis, so the very beginning of the scriptural inquiry collapses. You may say that, although nobody is really eligible, somebody **appears as if eligible**, and this imagined person has desire for liberation. To whom does this supposed subject appear? If to nobody, how can it appear? If to Brahman, we have already explained the impossibility of attributing the requisite apprehension of another to Brahman. Even if you granted such an apprehension, Brahman would realize that the apparent desire and qualification are precisely **its own** appearances, leaving no independent subject to act. Without a self-apprehended goal, there is no undertaking.
+
+Perhaps Brahman apprehends itself as qualified by the student's eligibility and actions. That still does not explain why the imagined subject should desire liberation if, as you say, its liberation means its own complete cessation. You may say the imagined self mistakenly expects its own continued existence, and therefore desires what is really its destruction. Then Brahman must suffer precisely that delusion. And when the scripture discloses to the purported student that its liberation is its own destruction, the student will lose the motivation to proceed.
+
+You may ask why there should be any contradiction in desiring one's own cessation if liberation really is self-annihilation. But the teachers of the Upaniṣads do not, like the Mādhyamikas, admit annihilation as liberation. Even if one granted it, how could it be a human good? You may say that it is complete removal of suffering. But this interpretation collides with hundreds of scriptural affirmations, such as:
+
+> रसं ह्येवायं लब्ध्वाऽऽनन्दीभवति ।
+
+“Having indeed attained that Essence, this one becomes blissful.”
+
+Even if annihilation were accepted for argument's sake as a good, the imagined subject could not undertake to obtain it. Its own imagined existence cannot be ended without removal of Brahman's ignorance. If you say that Brahman's ignorance is removed by the effort of that individual, the liberation of one would imply the liberation of **all**, abolishing the distinction between bound and liberated persons envisaged by Brahman. This also destroys the possibility of different individuals' desires for liberation. If you say that only certain delusions of liberation-desire happen naturally to remove Brahman's ignorance at particular times, why do you and others deliberately begin scriptural inquiries **separately**, each on the basis of a personal desire for release? If you answer that nobody really begins inquiry, but that Brahman merely suffers a delusion of inquiry in your activities, then once Brahman recognizes inquiry and the knowledge produced through inquiry as its own activity, liberation should already have occurred, and the continued experience of bondage becomes inexplicable. Your scripturally eligible student thus remains impossible to specify.
+
+**An objection against our doctrine.** You say that our view has the same problem. Īśvara, whether considered as cause, as manifest world, or in His incarnations, is eternally liberated and cannot desire liberation. And we admit that the individual self, in its essential condition, is free from sin and has other pure characteristics. So it too should have no desire for liberation.
+
+**Reply.** Fire is hot by its nature, yet its heat can be obstructed by a gem, a mantra, or something else. Likewise, a self naturally possessing purity can experience saṃsāra through karma, and can therefore rationally desire **the removal of the obstruction**. We do not hold that the removal of this karmic bondage has already been eternally accomplished, so your objection from eternal liberation does not arise. We also do not reduce the self to cognition alone, which would make desire and effort impossible; nor do we say that every individual self is always omniscient, which would make the desire for limited human ends impossible and rob the teaching concerning karma of its foundation. Therefore the doctrine that the individual self is numerically identical with eternally liberated Brahman cannot account for a coherent candidate for the study of the teaching of liberation.
+
+> ॥ इति शतदूषण्यां परमते शास्त्राधिकारिभङ्गवादः पञ्चाशः ॥
+
+“Thus ends the fiftieth debate, refuting the opponent's account of the eligible student of scripture.”
+
+**Explanation of the vāda**
+
+Deśika asks a simple question: **Who wants mokṣa?** A person must be able to say “May *I* become free of suffering and enjoy bliss.” He then tests seven candidate “persons” in the Advaita account: eternally liberated Brahman, Brahman as witness, reflected consciousness, consciousness as mental activity, the mind, an indescribable subject, and nobody at all. In each case the desire and effort of an actual student become difficult to explain without making the student unreal or eliminating the self who was to benefit. His own account keeps the individual *jīva* real and distinct from God. The self can naturally possess purity while suffering temporary karmic limitations and reasonably seeking their removal; liberation does not require the self's annihilation.
+
+---
+
+---
+</details>
+
+</details>

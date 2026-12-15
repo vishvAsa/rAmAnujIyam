@@ -282,4 +282,11 @@ See nampiLLai‘s vyAkyAnam.
 - *manaththE ninRu eerumAlO* – They are eternally present in the mind and tormenting me. I am not having him within my arms’ reach to embrace him and also not being able to push him away from the heart. He has made me not to survive by losing my knowledge and forgetting him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இனியிருந்தென்னுயிர் காக்குமாறென்? இணைமுலை நமுக நுண்ணிடை நுடங்கத்
+
+துனியிருங்கலவி செய்தாகந் தோய்ந்து துறந்தெம்மை யிட்டகல் கண்ணன் கள்வன், தனியிளஞ் சிங்கமெம்மாயன் வாரான் தாமரைக் கண்ணுஞ் செவ்வாயும் நீலப்பனியிருங் குழல்களும் நான்கு தோளும் பாவியேன் மனத்தே நின்றீருமாலோ !. Verse. "Now, remaining [thus], how is my life to be guarded?" — Kṛṣṇa the thief, who, having made intense love [so] that [my] twin breasts were crushed and [my] slender waist swayed, and steeped [himself] in [my] body, then forsook us and departed; our lone young lion, our Māyaṉ, comes not. His lotus eyes, his red mouth, his dark cool-dewy tresses, and his four shoulders stand within the heart of me the sinner and cut [me] — alas! Commentary. (இனியிருந்து) Kṛṣṇa, who — having subdued (vaśī-karaṇa) me by his marvellous (āścarya) qualities of valour and the rest (śaurya-ādi-guṇa), and made the beyond-measure union (atimātra-saṃśleṣa) that, should he part [from it] for a single moment (kṣaṇa), breeds boundless sorrow (niravadhika-duḥkha) — then forsook (parityāga) me and departed, as one casts away a [mere] blade of grass (tṛṇa) — comes not. His lotus eyes, his red mouth, his dark cool-dewy tresses, and his four shoulders cut my heart. Now, remaining [thus], what means is there to guard my life? — [so] she cries out — so she says.
+</details>
 </details>

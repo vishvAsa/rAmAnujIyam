@@ -532,4 +532,26 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam
 jIyar thiruvadigaLE charaNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Kṛṣṇa, Lord of the folk of the seven measureless worlds — of the immeasurable antādi of a thousand that Śaṭhakōpan of fertile-fielded, bounteous Kuṛugūr aptly sang — by the fair recitation of these ten can be won the great, heaven-high prosperity. · phala-śruti · (Aḷaviyandra) Those able to recite beautifully this decad — itself of immeasurable greatness — which expounds our Lord of immeasurable greatness, the Lord of all worlds, whose one essential nature is easy accessibility to His devotees, will go to the Sacred Land (Vaikuṇṭha) and attain the great wealth that is service to the Lord (bhagavat-kaiṅkarya).
+
+Śrī: The sacred feet of the Āzhwār are our refuge. The sacred feet of Thirukurugai Pirān Piḷḷān are our refuge.
+
+Thiruvāimozhi 1.5 — “Vaḷavēzhulagin Mudalāya” The withdrawal and the drawing-back: the Lord’s gracious condescension (sīla) The Āzhwār graciously tells how our Lord, by His quality of gracious condescension (sīla), unable to bear the Āzhwār’s separation, united him to Himself. Having been parted from our Lord and fallen utterly cast down, the Āzhwār petitioned Him: ‘By Your boundless compassion, forgive all my offences and take me into service.’ When our Lord then came forward in a manner fit to grant him every kind of union, the Āzhwār — weighing the Lord’s matchless supremacy in every respect against his own matchless lowliness in every respect — reflected: ‘If one so base as I were to serve at His feet, it would bring Him disgrace (avadya). Since being uplifted by a service that disgraces Him is no true gain, it is rather my own true gain (ātma-lābha) to perish without serving. Therefore, to the very end of my being, I will not engage with Him thus.’ So, withdrawing from the service of the Supreme Person’s lotus-feet, he now reproaches himself (garhā) for having, before this, engaged with Him without so discerning.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Concerning Kṛṣṇa, the great Lord of those in the seven measured worlds, Śaṭhakōpan of bountiful Kurukūr surrounded by fertile fields uttered this carefully formed *antāti* among his thousand verses. Through the rich words of these ten one gains the lofty, abundant wealth of heaven.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The conclusion declares that those who learn this *Tiruvāymoḻi* will obtain in the supreme abode the unsurpassed riches attained by liberated beings.
+
+**Vyākhyāna:** “The Lord of the seven worlds ...”: The Lord is immeasurable in greatness, the sovereign of all worlds, and gracious to His dependents. In speaking of Him as Lord of those in the seven worlds, the Āḻvār rejoices that He has undertaken to protect even himself. “Śaṭhakōpan of fertile Kurukūr ...”: Through these abundant words of the ten beloved utterances of Śaṭhakōpan of surpassingly delightful Kurukūr, surrounded by fertile fields, from his immeasurable thousand verses arranged as an *antāti*.
+</details>
 </details>

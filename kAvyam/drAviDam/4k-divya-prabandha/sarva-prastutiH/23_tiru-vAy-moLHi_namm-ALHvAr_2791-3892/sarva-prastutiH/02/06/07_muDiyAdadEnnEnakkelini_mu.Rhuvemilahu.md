@@ -322,4 +322,22 @@ What type of relations?
 - *enRum sErdhal mARinarE* – forever they avoid reaching this material realm. Neither do I need to pray for that, nor does he need to specifically think about that. It is due to special affection (partiality) shown towards me that all those who are related to me also get benefited. So, nothing is impossible for me.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+முடியாததென் னெனக்கேலினி முழுவேழுலகு முண்டான், உகந்து வந் தடியேனுள் புகுந்தான் அகல்வானும் அல்லனினி, செடியார் நோய்களெல்லாம் துரந்தெமர் கீழ்மேலெழு பிறப்பும், விடியா வெந்நரகத் தென்றும் சேர்தல் மாறினரே. Verse. What is there that cannot be accomplished for me? Now, He who swallowed all the seven worlds has come gladly and entered within me, his servant, and will not depart. All the rank, matted diseases driven away, my people — for the seven births below and above — have ceased for ever to enter the dawnless, cruel hell. Commentary. (முடியாததென்) The intense yearning (abhiniveśa) of the Lord, who is Lord of all, toward me did not stop at me alone, but flooded even upon those connected with me. Therefore he does not think of departing from me. Is there now anything that cannot be accomplished? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+What now could be impossible for me? He who swallowed all seven worlds came gladly and entered His servant; He will never depart. All deep-seated ills are removed; even my people through seven generations before and after will never again enter the dreadful, unending hell.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Asked, “Have you truly obtained everything?” he responds, “Through the Lord's special partiality toward me, even those related to my relations have crossed *saṃsāra*. What then can be left for me to attain?”
+
+**Vyākhyāna:** “What can fail to be accomplished for me?” Is there now any object remaining for me to obtain? “He who swallowed the seven worlds”: At dissolution He received the whole world into His divine stomach, since the world could not exist without Him. In the same way, He became so deeply attached to me that it is as though He cannot exist without me; He gladly entered me and will never be separated from me. “All deep-seated sicknesses”: My relatives for seven generations back and forward are freed from every affliction of worldly existence, and have escaped the fate of remaining forever within the terrible hell of *saṃsāra*.
+</details>
 </details>

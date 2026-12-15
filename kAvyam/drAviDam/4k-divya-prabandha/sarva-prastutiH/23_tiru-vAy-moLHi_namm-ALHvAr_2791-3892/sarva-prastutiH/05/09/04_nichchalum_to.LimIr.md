@@ -281,4 +281,9 @@ See nampiLLai‘s vyAkyAnam.
 - *nam pirAnadhu nannalamE* – My good self reached the emperumAn who made me exclusively exist for him by showing his beautiful reclining form on AdhiSEshan. It can also be said as – he made me exist exclusively for him as AdhiSEshan is. When my good self is there with him, what is the point in giving advice just to my body? If you want, go to him and give your advice.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நிச்சலும் தோழிமீர்காள்! எம்மை நீர் நலிந்தென் செய்தீரோ? பச்சிலை நீள்கமுகும் பலவும் தெங்கும் வாழைகளும், மச்சணி மாடங்கள் மீதணவும் தண் திருவல்லவாழ் நச்சரவினணை மேல் நம்பிரானது நன்னலமே. Verse. Day by day, O friends — what [good] do you [do,] tormenting us? — [It is] the fair goodness [beauty] of our Benefactor, [reclining] upon the couch of the venom-serpent [Ādiśeṣa], in cool Tiruvallavāḻ, where the green-leaved tall areca, and the jack, and the coconut, and the plantain brush over the balcony-decked mansions. Commentary. (நிச்சலும்) The Lord who stood [enshrined] in fatigue-dispelling (śramahara) Tiruvallavāḻ — where the green-leaved tall areca, and the jack, and the coconut, and the plantain brush over the balcony-decked mansions — has made me exclusively his own (ananyārha), like Tiruvaṉantāḻvāṉ (Ādiśeṣa) [himself]. You who are [my] friends — tormenting me unceasingly (nitya), what doing is this you do? — so she says.
+</details>
 </details>

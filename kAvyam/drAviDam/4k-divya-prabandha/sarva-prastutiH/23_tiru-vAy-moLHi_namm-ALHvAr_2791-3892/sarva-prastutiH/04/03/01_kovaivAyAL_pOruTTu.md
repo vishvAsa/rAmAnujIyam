@@ -335,4 +335,32 @@ See nampiLLai‘s vyAkyAnam.
 - *mEnikkup pUsum sAndhu* – As said in SrIvishNu purANam kANdam 5 “*AvayOrgAthra sadhruSam*” (matching the body), when nambi mUththa pirAn (balarAma) and he (krishNa) entered SrI mathurA, they looked at kUni (the hunched-back lady) and told her “can you apply sandalwood paste on my elder brother and me, which is suitable for us?”, she first gave very inferior quality sandalwood paste; “*sugandhamEthath”* – he said “this may be suitable for you”; she then presented little better quality paste; “*rAjArham*” – he said “this may be suitable for kamsa”; she then presented even better quality paste; “*ruchiram*” – he said “this can be applied on us”. Hearing his merciful words, kUni wondered “How is that these young cowherd boys who are engaged with butter, know about the different qualities of sandalwood pastes?” and smiled due to that;  “*ruchirAnEna*” – he says “this is a beautiful face suitable to provide best quality sandalwood paste!”. Thus, krishNa says “Those who supply best quality sandalwood paste, should know about the bodies of the consumer of the same; thus you provide the suitable \[best\] sandalwood paste for my elder brother and myself”. For such body which is applied with the best sandalwood paste, let my \[AzhwAr‘s\] heart be the sandalwood paste.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கோவை வாயாள் பொருட் டேற்றி னெருத்த மிறுத்தாய், மதிளிலங்கைக் கோவை வீயச் சிலைகுனித்தாய், குலநல் யானை மருப்பொசித்தாய், பூவை வீயா நீர்தூவிப் போதால் வணங்கேனேலும், நின் பூவை வீயாம் மேனிக்குப் பூசும் சாந்தென் னெஞ்சமே. Verse. You broke the necks of the bulls for the sake of her of the kōvai-[red] lips [Nappiṉṉai]; you bent the bow so that the king of walled Laṅkā perished; you snapped off the tusk of the fine, noble elephant. Though I do not worship you [strewing] unfading flowers, sprinkling water, [and offering] blossoms — yet my heart is the sandal-paste smeared upon your kāyā-flower-dark, never-fading body. Commentary. (கோவை வாயாள்) [O you whose] toil (śrama) [was] born of destroying the enemies of those who resort to you — the seven bulls of demon-form, of mighty strength (atibala-vṛṣa-rūpa-asura-saptaka); the ten-headed one (Rāvaṇa) with his sons, kinsfolk, and people (saputra-jana-bāndhava-daśāsya); Kuvalayāpīḍa [the elephant]; Kaṃsa, and the rest! Though at those very times (tat-tat-kāla) I did not, on your behalf, render the cool ministrations (śiśiropacāra) fit to dispel that toil (śramāpanodana), yet my mind (manas) has become the cool, supremely fragrant (niratiśaya-sugandha) divine unguent (divyāṅga-rāga), dispelling all toil, fit for your sacred body — a body tender as the smile of a flower (puṣpa-hāsa-sukumāra). What amorousness (praṇayitva) is this [of yours]! — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கோவைவாயாள்பொருட்டு ஏற்றினெருத்தமிறுத்தாய் மதிளிலங்கைக்
+கோவைவீயச்சிலைகுனித்தாய் குலநல்யானைமருப்பொசித்தாய்
+பூவைவீயாநீர்தூவிப் போதால்வணங்கேனேலும் நின்
+பூவைவீயாம்மேனிக்குப் பூசும்சாந்துஎன்னெஞ்சமே.
+
+**IAST transliteration**
+
+kōvaivāyāḷporuṭṭu ēṟṟiṉeruttamiṟuttāy matiḷilaṅkaik
+kōvaivīyaccilaikuṉittāy kulanalyāṉaimaruppocittāy
+pūvaivīyānīrtūvip pōtālvaṇaṅkēṉēlum niṉ
+pūvaivīyāmmēṉikkup pūcumcāntueṉṉeñcamē.
+
+**Verse translation:** For the sake of her whose lips resemble red fruit you broke the bulls’ necks; you bent your bow to destroy the king of fortified Laṅkā; you broke the tusk of the noble elephant. Though I cannot worship you with flowers and water at the appointed times, my very heart is cooling sandal paste for your undying, flower-dark body.
+
+**Commentary — introductory note:** Although the Āḻvār could not perform cooling ministrations to relieve the exertion caused by the Lord’s removal of the enemies of those who sought refuge, he finds that the mere existence of his heart has itself become such a service.
+
+**Commentary — detailed explanation:** Defeated by the smile of Nappiṉṉai Pirāṭṭi, and in order to unite with her, you broke the great necks of the bulls. You bent the bow until the death of Rāvaṇa, invincible ruler of Laṅkā. You effortlessly broke the tusk of the elephant born of an excellent lineage, endowed with every auspicious characteristic and too formidable for anyone to approach. “With flowers” means using water accompanied by flowers at the proper times in service. “Flower-dark body” means a form having the quality and complexion of the *pūvai* flower; alternatively, a form that cannot remain without flowers adorning it.
+</details>
 </details>

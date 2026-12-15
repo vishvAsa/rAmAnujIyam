@@ -255,4 +255,9 @@ See nampiLLai‘s vyAkyAnam.
 - *malarth thAmaraip pAdhangaL* – The divine feet which are most enjoyable like freshly blossomed lotus flowers. He himself created the taste for AzhwAr at first, and at his divine feet. The enjoyability of his divine feet is such that it will make one recite “adigaL, adigaL” constantly.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காண்பதெஞ்ஞான்று கொலொ? வினையேன் கனிவாய் மடவீர்!, பாண்குரல் வண்டினொடு பசுந்தென்றலுமாகி யெங்கும், சேண்சினை யோங்குமரச் செழுங்கானல் திருவல்லவாழ், மாண்குறள் கோலப்பிரான் மலர்த்தாமரைப் பாதங்களே? Verse. When, O when [shall it be] that I behold [them] — O tender [women] of the fruit- [red] mouth [that torment] me of [evil] karma! — the flowering lotus-feet of the beautiful Benefactor, the noble Dwarf (Vāmana), [enshrined] in Tiruvallavāḻ of fertile groves, where, everywhere, [there is] the fresh south wind together with the songthroated (pāṇ-kural) bees, and the trees rise with far[-reaching] high boughs? Commentary. (காண்பது) O tender [women] of the fruit-[red] mouth [that torment] me of [evil] karma! Now, as I suffer, that you should be free of [your] pining (uṟāvu) and [remain] as before! When [shall it be] that I behold the supremely longed-for (spṛhaṇīya) feet of Śrī Vāmana, who stood [enshrined] in Tiruvallavāḻ of the beautiful grove [that] grows [lush] — [a grove] possessed of tunes (paṇ) risen to their utmost, [made so] by the fresh south wind [there] everywhere, together with the bees whose throat-notes are fine through their being honey-drunk (madhu-pāna-matta)? — so she says.
+</details>
 </details>

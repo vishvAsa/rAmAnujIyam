@@ -258,4 +258,9 @@ When asked “When one is here in this material realm, he cannot do anything due
 - *ingum angE* – at least here in material realm, due to dhEhAthmAbhimAnam \[identifying body with the soul\], as one roams around thinking “I, mine”, one may think “there is something to be done”; but there, in spiritual realm, after having eliminated all such limitations \[with fully expanded knowledge\], it is not necessary to explain that one need not do anything \[it is obvious that one will have clear understanding of that\]; as said in chAndhOgya upanishath 8-12-2 “*svEnarUpENa abhinishpadhyathE*” (realises his basic nature) – where one acquires true knowledge about self, hurdles will naturally be removed.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உதவிக் கைம்மா றென்னுயிரென்ன வுற்றெண்ணில் அதுவுமற்றாங்கவன் தன்னது என்னால் தன்னை பதவிய இன்கவி பாடிய அப்பனுக்கு எதுவுமொன்றுமில்லை செய்வதிங்குமங்கே. Verse. If, [seeking] a requital (kaimmāṟu) for [his] help (utavi), I set [myself] to reckon, [thinking] “my [very] soul (uyir) [I will give],” — that too [is] moreover his! — For the Father who, through me, sang measured (pataviya), sweet poems of himself, there is not any one [thing] at all to be done [as requital], here or there! Commentary. (உதவி) [Even] if, as a requital (kaimmāṟu) for this great benefit (mahopakāra) [wherewith], taking me, he graciously made [me] sing the Tiruvāymoḻi, I set [myself] to give my soul (ātman) to him as [his] servant (aṭimai) — that too, being his servant already (paṇṭē aṭimai), — there is no requital (kaimmāṟu) that can be made for this, here or there (iṅkum aṅkum) — [thus] he experiences his great benefit — so he says.
+</details>
 </details>

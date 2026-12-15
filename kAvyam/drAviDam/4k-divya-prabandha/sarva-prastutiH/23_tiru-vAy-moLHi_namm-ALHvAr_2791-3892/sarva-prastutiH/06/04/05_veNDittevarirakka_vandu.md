@@ -283,4 +283,9 @@ See nampiLLai‘s vyAkyAnam.
 - *enakku enna igal uLadhE* – After kamsa is destroyed, do I have any other enemies? igal – enemy. Also said as AzhwAr saying “for me who enjoyed today how he killed kamsa, there is no grief”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வேண்டித் தேவரிரக்க வந்து பிறந்ததும் வீங்கிருள்வாய் பூண்டு அன்று அன்னை புலம்பப்போய் அங்கோராய்க்குலம் புக்கதும் காண்டலின்றி வளர்ந்து கஞ்சனைத் துஞ்ச வஞ்சஞ் செய்ததும் ஈண்டு நான் அலற்றப் பெற்றேன் எனக்கென்ன இகலுளதே? Verse. How, when the gods entreated [him] with longing, he came and was born; how, on that day, in the thick-darkness, [his mother and father] taking on [dread], while [the] mother wailed, he went and entered there a certain cowherd-clan; how, growing up unseen [by the foe], he wrought a stratagem so that Kañcaṉ [Kaṃsa] perished — [these] I have been granted to babble [right] here. What enmity [strife] is there for me? Commentary. (வேண்டி) How, when the gods, [praying,] “come and make [your] descent upon the earth to destroy the earth's burden (bhū-bhāra-nibarhaṇārtha)!”, entreated [him], he himself, out of [his own] longing, came and was born in the sacred mansion of Śrī Vasudeva; and how, when Śrī Vasudeva and Devakī Pirāṭṭi, fearing “if the wickedsouled Kaṃsa (durātmā) sees [him], what will he do?”, wailed [in dread], he — so that their fear might depart — in the midnight (madhya-rātra) filled with the thickest darkness (atibahuḷatamaḥ-pūrṇa), [first] veiling his four-armed divine form (caturbhuja-divya-rūpatiraskāra-pūrvaka), went [and] entered the cowherd-village; and, growing up there unknown to Kaṃsa and the [other] hostile ones (kaṃsa-prabhṛti-pratikūla), wrought a stratagem so that Kañcaṉ perished — all these I have been granted to babble [right] here. Is there, now, any suffering (duḥkha) for me? — so he says.
+</details>
 </details>

@@ -323,4 +323,32 @@ emperumAn says “But would you not feel anguished when separated from your body
 - *adiyEnaik kuRikkoNdE* – You should consider my nature \[of being blessed by you with pristine knowledge/devotion\] which cannot cope with the activities of this material realm. Also explained as – after having realised my relationship with your divine feet, like yourself, I too am concerned about the sufferings of others – you should mercifully consider that. When AzhwAr says “*kUmARE virai kaNdAy*” (Please accept me quickly at your divine feet), how does that highlight the fact that AzhwAr cannot tolerate suffering of others? From his saying “*ivai enna ulagiyaRkai*” (How sad is the situation here) and requesting emperumAn to accept him in paramapadham, it is understood that he cannot tolerate seeing others suffering.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சாமாறும் கெடுமாறும் தமருற்றார் தலைத்தலைப்பெய்து, ஏமாறிக் கிடந்தலற்றும் இவையென்ன உலகியற்கை?, ஆமாறொன் றறியேன் நான் அரவணையாய்! அம்மானே!, கூமாறே விரை கண்டாய்! அடியேனைக் குறிக்கொண்டே. Verse. As [people] die and as [they] are ruined, kinsfolk and relatives, heaping [grief] one upon another, lie deceived [of their hopes] and cry aloud [in lament] — what [kind of] worldly ways are these? I know not one [good] way [amid them]. O you of the serpent-couch! O Lord! Make haste in the way of calling [me] — taking [me], your servant, to [your] mind! Commentary. (சாமாறும்) Instead of crying out “We are not granted to behold you,” [these people] — kinsfolk and relatives, on occasion of the death and destruction (maraṇa-vināśa) of sons and the like, heaping [grief] one upon another, lie moaning and cry aloud: what [kind of] worldly ways are these? What am I to do, if I too here become like [these] worldly folk (laukika)? O you whose sole enjoyment is union with those who resort to you (āśrita-saṃśleṣaika-bhoga)! O Benefactor! Taking me, your servant, into your sacred mind — “this one is our servant” — quickly draw me to [your] holy feet — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சாமாறும்கெடுமாறும் தமருற்றார்தலைத்தலைப்பெய்து
+ஏமாறிக்கிடந்தலற்றும் இவையென்னவுலகியற்கை?
+ஆமாறொன்றறியேன் நான்அரவணையாய்அம்மானே!
+கூமாறேவிரைகண்டாய் அடியேனைக்குறிக்கொண்டே.
+
+**IAST transliteration**
+
+cāmāṟumkeṭumāṟum tamaruṟṟārtalaittalaippeytu
+ēmāṟikkiṭantalaṟṟum ivaiyeṉṉavulakiyaṟkai?
+āmāṟoṉṟaṟiyēṉ nāṉaravaṇaiyāyammāṉē!
+kūmāṟēviraikaṇṭāy aṭiyēṉaikkuṟikkoṇṭē.
+
+**Verse translation:** People fall sick and die; their kinsfolk gather round and round, stagger in confusion, lie upon the ground and cry aloud. What is this way of the world? O Lord reclining on the serpent, I know no remedy. Consider me, your servant, and call me quickly to yourself!
+
+**Commentary — introductory note:** Deeply distressed by the calamities of death and all other afflictions of conscious beings, he asks the Lord either to relieve their suffering or to take him immediately to his feet.
+
+**Commentary — detailed explanation:** Relatives and kin throw themselves forward again and again, lie there in sorrow, and cry out. How can such a thing be the normal course of the world? I know no method that could remove this suffering. “Lord reclining upon the serpent”: being the sovereign Lord, their protection is your responsibility, and in furtherance of that protection you recline upon the Ocean of Milk. “Consider me your servant” means “take my nature and condition into account.”
+</details>
 </details>

@@ -297,4 +297,32 @@ When asked “Why did you get mad in this matter? Don’t you have some support?
 - *iraiththu* … – AzhwAr says “Did I praise him considering myself capable \[of praising him\]? \[No\] As I saw the nithyasUris who have parama bhakthi praise emperumAn like an ocean with rising tides, I too praised him”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உரைக்க வல்லேன் அல்லேனுன் உலப்பில் கீர்த்தி வெள்ளத்தின் கரைக்கண் என்று செல்வன் நான்? காதல் மையல் ஏறினேன், புரைப்பிலாத பரம்பரனே, பொய்யிலாத பரஞ்சுடரே, இரைத்து நல்ல மேன்மக்கள் ஏத்த யானும் ஏத்தினேன். Verse. I am not able to tell it. When shall I [ever] reach the shore of the flood of your unending glory? I have mounted [to the height of] love-madness (kātal-maiyal). O flawless Supreme-of-the-supreme! O false-less Supreme Radiance! As the good, exalted ones (the eternals) praise [you], thronging [in fervour], I too have praised [you]. Commentary. (உரைக்க) I am not able to tell it. If [it be asked], “What if one told the [Lord's] mighty family [of glories]?” — Can one [ever] reach the shore of the flood of your boundless glory (niravadhika-kīrti), which is the union whereby you united with me? If [it be asked], “Why speak of a glory that is boundless (abhūmi)?” — O you who, having shown me yourself as you truly are, and then, with no [other] purpose (ananyaprayojana), have as your boundless radiance (niravadhika-tejas) the very union whereby you united with me! Even as the never-wearying immortals, endowed with supreme devotion (parama-bhakti-yukta), grew mad [with love] and praised this union out of [their] yearning (abhiniveśa), so I too, out of the excess of my yearning (abhiniveśātiśaya), grew mad and praised [it] — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+உரைக்கவல்லேனல்லேன் உன்னுலப்பில்கீர்த்திவெள்ளத்தின்
+கரைக்கணென்றுசெல்வன்நான் காதல்மையலேறினேன்
+புரைப்பிலாதபரம்பரனே பொய்யிலாதபரஞ்சுடரே
+இரைத்துநல்லமேன்மக்களேத்த யானுமேத்தினேன்.
+
+**IAST transliteration**
+
+uraikkavallēṉallēṉ uṉṉulappilkīrttiveḷḷattiṉ
+karaikkaṇeṉṟucelvaṉnāṉ kātalmaiyalēṟiṉēṉ
+puraippilātaparamparaṉē poyyilātaparañcuṭarē
+iraittunallamēṉmakkaḷētta yāṉumēttiṉēṉ.
+
+**Verse translation:** I cannot tell it! When will I reach the shore of the limitless flood of your fame? My love has overcome my judgment. O supreme Lord without flaw, O supreme Radiance without falsity, I too have praised you along with the eminent and noble ones who praise you aloud.
+
+**Commentary — introductory note:** “The overflowing measure of your affectionate attachment to me is beyond my ability to speak of it.”
+
+**Commentary — detailed explanation:** When can I ever reach even the shore of your inexhaustible flood of fame? Even were I to speak only of the part within my ability, I could never reach the edge of your immeasurable affection. Why then do I begin? Because love has robbed me of sound judgment. “O supreme Lord without flaw! O supreme Radiance without falsehood!”: you have displayed to me the fullness of your loving disposition without concealing any part of it, and your union with me is itself boundless splendor. Alternatively, the greatness of your affection and my resulting intense joy are both visibly manifested in your form. “I too praised”: like the faultless immortals endowed with supreme devotion, who praise you with all the exertion of which they are capable, I too offered praise.
+</details>
 </details>

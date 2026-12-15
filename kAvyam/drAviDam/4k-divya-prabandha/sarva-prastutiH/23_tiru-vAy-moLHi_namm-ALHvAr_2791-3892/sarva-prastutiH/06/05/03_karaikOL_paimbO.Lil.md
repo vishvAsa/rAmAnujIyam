@@ -298,4 +298,9 @@ See nampiLLai‘s vyAkyAnam.
 - *niRkumE* – Being unable to even utter anything, she remained stunned as if this teary eyed form is her natural form.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கரைகொள் பைம்பொழில் தண்பணைத் தொலைவில்லிமங்கலங் கொண்டுபுக்கு உரைகொளின்மொழியாளை நீர் உமக்காசையின்றி யகற்றினீர் திரைகொள் பௌ வத்துச் சேர்ந்ததும் திசைஞாலந் தாவியளந்ததும் நிரைகள் மேய்த்ததுமே பிதற்றி நெடுங்கண் நீர்மல்க நிற்குமே. Verse. Into Tolaivillimaṅkalam of cool fields and fresh groves along the banks you took this girl of sweet-worded speech, and, [having] no hope on her, you [yourselves] have estranged [her]. “How he reposed on the wave-[filled] sea!” — “How he strode and measured the quarters and the world!” — “How he grazed the herds!” — [so] she prattles, [her] long eyes brimming with tears, and stands [there]! Commentary. (கரைகொள்) From the day you took her into Tolaivillimaṅkalam — [the town] whose borders are girt round with a host of trees, bakuḷa, campaka, and the rest, resplendent with utterly-charming, mind-delighting, utterly-cool boughs (atimanoharasumano-'bhirāmātiśītaḷa-viṭapa-virājita-vakula-campakādi-taru-nikara-parivṛta-paryanta) — from that day, through the anguish of parting from him, gone beyond [her] nature (aprakṛtiṅgatā), with utterly sweet words, she babbles of his divine deeds — how he reposed on the milk-ocean, how he measured this world, how he grazed the cattle, and the rest — and stands, [her] sacred eyes brimming with tears till [their] range [of vision] fails. Therefore, taking her there, you have of your own doing lost her — so she says.
+</details>
 </details>

@@ -269,4 +269,11 @@ See nampiLLai‘s vyAkyAnam.
 - *enakku nal araNE* – For me who is fearing in unnecessary situation, other than thiruchchiRRARu in thiruchchengunRUr, there is no other abode where my fear will be eradicated. thiruchchiRRARu is the name of the dhivyadhESam as well as the river.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அல்லதோரரணு மவனில் வேறில்லை அது பொருளாகிலும் அவனை யல்லதென்னாவி யமர்ந்தணைகில்லாது ஆதலாலவனுறைகின்ற நல்ல நான் மறையோர் வேள்வியுள் மடுத்த நறும் புகை விசும்பொளி மறைக்கும் நல்ல நீள் மாடத் திருச்செங்குன்றூரில் திருச்சிற்றாறெனக்கு நல்லரணே. Verse. Any other fortress too is none other than he — that is the truth; yet my soul cannot settle and cleave to any but him. Therefore Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr, where he dwells — with its fine, tall mansions, where the fragrant smoke poured into the sacrifices of the good four-Veda[-knowers] veils the light of the sky — is my good fortress. Commentary. (அல்லதோரரணும்) "Is not he who is the refuge (śaraṇya) in the other sacred cities also that very one who has now stood at Tiruccceṅkuṉṟūr? That being so, what is the insistence (nirbandha) that he
+
+there alone is the fortress?" [He replies:] He who is the fortress in the other sacred cities too is none other than he — that is so, the truth. Even so, my heart cannot settle and cleave to any but him [here]. Therefore Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr — his abode (āyatana), adorned with beautiful,  exceedingly  lofty  mansions  (darśanīya-aty-unnata-prāsādaalaṅkṛta) whose whole radiance eclipses the light filling the vault of heaven (tiraskṛta-gagana-tala-nikhila-tejaska) by the smoke of the fragrant oblations (havir-gandha-homa-dhūma) poured in the sacrifices (yāga) of those foremost among the knowers of the four Vedas, endowed with devotion (bhakti-yukta-catur-veda-vid-agresara) — is my good fortress — so he says.
+</details>
 </details>

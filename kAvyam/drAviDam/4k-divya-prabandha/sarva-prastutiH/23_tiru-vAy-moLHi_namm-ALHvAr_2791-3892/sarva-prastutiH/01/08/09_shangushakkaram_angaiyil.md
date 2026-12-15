@@ -291,4 +291,22 @@ See nampiLLai‘s vyAkyAnam.
 - *nangaL nAdhanE* – his whole aim is to accept us as his servitors.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+He who holds conch and disc in His fair hand; who is Himself in all places — our own Lord. (Saṅku cakkaram) Thus, for my sake, He is born in all wombs (sarva-yoni). Bearing in His sacred hands the beautiful sacred disc and sacred conch, He came and was born together with that beauty, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Bearing the conch and discus in His divine hands, He became present everywhere—He is our own Lord!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the ninth verse he teaches that whenever the Lord incarnates in many places to unite with devotees, He comes bearing the signs of His sovereignty.
+
+**Vyākhyāna:** “Everywhere ...”: Incarnating in the forms of gods, human beings, and others in many places, He captivates us and accepts our service. “He became everywhere” may also indicate His all-pervasive presence.
+</details>
 </details>

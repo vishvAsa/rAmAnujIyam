@@ -333,4 +333,22 @@ At the least, show your hand in upadhEsa mudhrA (instructing posture) – that w
 - *Adum en angam aNangE* – My body too started dancing out of bliss \[So, I can’t even show you the hastha mudhrA\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The Lord who holds none high and none low — my mind will not leave His side; my tongue sings His song; my limbs dance as though a deity possessed them. (Īdum eduppum) Thus our Lord — of a nature to have all serve Him alike, looking to no superiority or inferiority among those who wish to serve — I experienced with all my faculties (sarva-karaṇa); and by the love born of that experience, standing like one possessed by a deity (daivāviṣṭa), I got to dance, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O my mind! Do not move away from the Lord, who neither rejects because of inferiority nor accepts because of superiority. My tongue sings His songs, and my body dances as though possessed by a god.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the third verse he contemplates the qualities taught in the preceding two and speaks of the inclination of his mind, speech, and body toward the Lord of all.
+
+**Vyākhyāna:** “The Lord who neither raises nor lowers ...”: He is the unconditional Master of all, who neither abandons a devotee on grounds of inferior birth and the like nor embraces another because of superiority of birth or status. My mind therefore does not stray from Him. “My tongue sings ...”: My speech sings verses proclaiming precisely these qualities, and my body dances like that of one possessed by a deity.
+</details>
 </details>

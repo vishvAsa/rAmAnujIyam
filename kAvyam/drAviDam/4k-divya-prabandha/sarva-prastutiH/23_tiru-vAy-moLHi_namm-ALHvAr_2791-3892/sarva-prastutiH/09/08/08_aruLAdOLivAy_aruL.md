@@ -232,4 +232,11 @@ See nampiLLai‘s vyAkyAnam.
 - *maruLE inRi …* – Just as you gave unblemished knowledge and devotion as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhinalam aruLinan*” (blessed unblemished knowledge and devotion), to have you in my mind always without a trace of ignorance, you should give me the clarity which is explained in thiruvAimozhi 2.9.4 “*thanakkEyAga enaik koLLum IdhE*” (he should accept me for his own sake). *then thirunAvAy en dhEvE – theruLE tharu* – is the operational phrase; alternatively – piLLAn explains this as “*maruLE inRi unnai en nenjaththu iruththum theruLE tharu then thirunAvAy en dhEvE! aruLAdhu ozhivAy, aruL seydhu adiyEnaip poruLAkki un ponnadik kIzhp pugavaippAy*; (Oh my lord in the well-organized thirunAvAy! Without a trace of ignorance, give me the clarity to place you in my heart; whether you bless me by making me an entity and placing me at your divine feet or not bless me, do it as per your divine heart’s wish”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அருளாதொழிவாய் அருள்செய்து அடியேனைப் பொருளாக்கி உன் பொன்னடிக்கீழ்ப் புக வைப்பாய் மருளேயின்றி உன்னை என்னெஞ்சத்திருத்தும் தெருளே தரு தென்திருநாவாயென் தேவே! Verse. Whether you withhold grace, or, showing grace, make me the servant into something [of worth] (poruḷ) and set me beneath
+
+your golden feet — O my God of southern Tirunāvāy, who grant [me] the clarity (teruḷ) that, without any delusion, seats you within my heart! Commentary. (அருளாதொழிவாய்) You who, by your grace (kṛpā), have granted me a divine knowledge (divya-jñāna) — [directed] toward your essential nature, form, qualities, and glory (svarūpa-rūpa-guṇa-vibhūti-viṣaya-divya-jñāna) — free of any trace of ignorance (ajñāna-gandha): still, by your grace, making me your own (viṣayī-karaṇa) [with the thought] "this one is our servant," you will either set me the servant beneath your golden feet, or not so set [me] — do as your sacred heart wills! — [thus,] with such words, he is vexed at Emperumāṉ [in loving impatience] — so he says.
+</details>
 </details>

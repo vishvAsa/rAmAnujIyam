@@ -521,6 +521,30 @@ When the mothers and friends ask her “He seized your bangles only because you 
 Next, we will consider the 2^(nd) pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O ornamented women! Is the conch that He delights in holding in His hand unlike the conch-bangles that we delight in wearing upon ours? The Lord of Śrīraṅgam, who reclines upon the fierce-faced serpent-bed, will not look upon this face of mine. Alas, mother! Alas!
+
+**English Translation of the Commentary**
+
+Her bangles have loosened and slipped because separation has consumed the fullness of her arms. Seeing the women around her still wearing their ornaments, she asks a question that exposes the strange partiality of the Lord. **He carefully holds His conch; why does He not care whether the conch-shaped bangles belonging to her remain on her arms?**
+
+The comparison depends upon the word *śaṅkha*. Pāñcajanya rests securely in His hand and enjoys constant contact. Her own bangles are also “conches,” but they fall away because He has deprived her of bodily fullness. If He values the conch in His hand, should He not value the ornaments of the woman who belongs to Him?
+
+She addresses the women as those whose ornaments remain firm. The commentary notes the painful contrast: one whose beloved is present can sustain bodily beauty and ornament; the separated heroine cannot. Asking ornamented women about ornaments is therefore like asking the healthy to judge the condition of one wasting from love.
+
+The Lord is **the Lord of Śrīraṅgam who reclines on the serpent-bed**. Ādiśeṣa is described as fierce-faced toward enemies while becoming soft and serviceable beneath the Lord. Āṇḍāḷ's complaint is that the serpent gets uninterrupted bodily service while she cannot obtain even His glance.
+
+**“He does not look at my face.”** A glance would cost Him nothing and would be enough to restore life. The commentary emphasizes this minimum: she is not first demanding elaborate service or long union; He withholds even the facial acknowledgment naturally due between lovers.
+
+Her repeated **“ammanē! ammanē!”** is a cry of astonishment and grief: “What a marvel! What a strange conduct!” The Lord celebrated for *praṇayitva*, loving intimacy, has become frightening to the very person who trusts that intimacy. Yet the exclamation itself presupposes that such conduct is contrary to His true nature.
+
+---
+</details>
 </details>
 ## ०२ ऎऴिलुडैयवम्मानैमीर् ऎन्नरङ्गत्तिनमुदर्
 
@@ -703,6 +727,28 @@ Oh, mothers, who are beautiful! My lord, who is mercifully residing in SrIrangam
 Next, we will consider the 3^(rd) pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O beautiful mothers! My sweet nectar of Śrīraṅgam is beautiful in His locks, beautiful in His mouth, beautiful in His eyes, and beautiful in the lotus-flower rising from His navel. My Lord has made my bracelets too into slipping bracelets—He has caused them to depart.
+
+**English Translation of the Commentary**
+
+The women try to console her, but speaking of Him makes her enumerate the very beauties that destroyed her composure. He is **“my sweet nectar of Śrīraṅgam.”** Nectar common to the gods is one thing; this nectar is uniquely hers because the Lord is experienced through the relation of Master and beloved.
+
+She proceeds from feature to feature: His curling hair, mouth, eyes, and the lotus rising from His navel. The commentary treats the sequence as involuntary recollection. Once His form enters speech, one limb summons another. His hair attracts; His lips promise taste and speech; His eyes confer or withhold favor; His navel-lotus manifests Brahmā and displays His cosmic lordship. Beauty and supremacy meet in the same body.
+
+The contrast with her condition is abrupt. **“He has made my bracelets into bracelets that go away.”** The Lord whose limbs are complete has caused her bodily ornaments to lose their support. The Tamil plays on the bracelet's name and the act of departure: an ornament meant to encircle and remain has become one that slips off.
+
+The commentary reads this as deliberate divine appropriation. Earlier she said He entered her bangles and seized them; now she says He has made their very nature “departing.” Since her body is His property, its fullness and ornaments too lie under His sovereignty. Yet love asks why the Owner impoverishes what belongs to Him.
+
+Calling the women **“beautiful mothers”** sharpens the disparity. They retain the beauty and bodily stability that make ornament possible; the Lord's beauty has stripped hers away. Her account is therefore not a detached description of divine aesthetics. Every divine feature is causally connected to a loss in her.
+
+---
+</details>
 </details>
 ## ०३ पॊङ्गोदम् शूऴ्न्द
 
@@ -883,6 +929,28 @@ emperumAn, who is SrImAn, is capable of ruling with his sceptre, both this world
 
 Next, we will consider the 4^(th) pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Our Lord rules, without the slightest lapse anywhere, both this world encircled by surging ocean and the heavenly world. The wealthy Lord of Śrīraṅgam bears the righteous sceptre. Could He not relieve His need with my slender bangles—could He not end my distress instead of taking them?
+
+**English Translation of the Commentary**
+
+She now argues from His universal kingship. The earth surrounded by swelling seas and the higher world are both governed by Him without fatigue, negligence, or deficiency. He is therefore not a poor ruler forced to seize a subject's tiny property.
+
+The phrase **“red/righteous sceptre”** signifies just rule. A king's sceptre should protect the weak and maintain each person's rightful place. If the universal sovereign allows the ornaments of His dependent servant to disappear through the suffering He causes, what kind of royal justice does that seem to be?
+
+The commentator brings out the playful legal language. Her bangles are a negligible possession compared with His two *vibhūtis*. What possible shortage could they supply? If He “needs” them, let Him openly take them; if He does not, let Him restore the arms that support them and thereby remove her distress.
+
+**“Our Lord”** remains crucial. She does not accuse an alien oppressor. The one taking is the one whose ownership she already confesses. Hence the quarrel is internal to the relation of possession: because she is His, He ought to preserve His own property rather than let it waste.
+
+His title **Śrīraṅga-selvan**, the wealthy Lord of Śrīraṅgam, also invokes the presence of Śrī. One eternally united with the compassionate mediatrix and possessed of immeasurable wealth has no reason to behave like one taking the last ornament from a helpless girl.
+
+---
 </details>
 </details>
 ## ०४ मच्चणिमाड मदिळरङ्गर्
@@ -1080,6 +1148,28 @@ periya perumAL, who is very beautiful, has mercifully taken residence in thiruva
 
 Next, we will consider the 5^(th) pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The Lord of Raṅgam, whose mansions and walls are beautifully adorned, is that Vāmana. Long ago, when Mahābali poured the ritual water, did His mendicant's alms remain deficient? If He now desires my loose bangles as though to make up the shortage, why does He not come openly through this very street?
+
+**English Translation of the Commentary**
+
+The Lord of the magnificently built Śrīraṅgam is identified with **Vāmana**, who once appeared as a diminutive brahmacārin asking Mahābali for three paces of land. Mahābali formally gave the gift by pouring water into His hand. That “beggar” then measured all worlds.
+
+Āṇḍāḷ asks whether some deficiency remained in that famous alms. He obtained earth, heaven, and everything between; what could still be missing that He must secretly desire her bangles?
+
+The commentary relishes the irony. The possessor of the cosmos adopts the posture of a mendicant, and the one who begged all worlds now behaves as if the little bracelets of a girl are needed to complete His collection. His *sauśīlya* and līlā of begging become material for intimate reproach.
+
+If He truly wants them, she says, **let Him come through this street.** She does not ultimately resist surrendering anything to Him. The grievance is that He takes indirectly through separation rather than appearing as the receiver. Let the Owner come in person, ask, and accept; then the loss itself would become joyful *kainkarya*.
+
+Thus the verse distinguishes painful dispossession from offered service. The same bracelet that is misery when it slips in His absence would be blessed if placed in His hand in His presence.
+
+---
 </details>
 </details>
 ## ०५ पॊल्लाक्कुऱळुरुवाय् प्पॊऱ्
@@ -1304,6 +1394,26 @@ Among the sons of ALavandhAr was sottai nambi. Since he used harsh words against
 
 Next, we will consider the 6^(th) pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Our Lord took the lovely dwarf-form, received the water in His golden hand, and measured and possessed all the worlds. The One who reclines on the serpent in cool Raṅgam where the good dwell now appears intent on obtaining even the little hand-property of us who have nothing.
+
+**English Translation of the Commentary**
+
+The Vāmana episode continues. His dwarf-form is called “wicked” or mischievously beautiful because it concealed immeasurable sovereignty beneath irresistible smallness. With a golden hand He accepted the water of donation, and immediately the apparent beggar revealed Himself as Trivikrama and took all worlds.
+
+The commentator sees a parallel. Then He obtained everything from Mahābali through a formal gift; now He takes the heroine's remaining possessions without ceremony. She calls herself one of **“those who have nothing.”** Her color, strength, heart, sleep, and bangles have already gone. What remains for the Lord of everything to acquire?
+
+His location intensifies the irony: **cool Śrīraṅgam, inhabited by the good.** The place is cool, but she burns; the good live securely under His protection, but she experiences His taking hand. He reclines comfortably on Ādiśeṣa while she is progressively stripped of what sustains embodied life.
+
+Yet the theology of ownership remains intact. The commentary notes that strictly speaking there is no possession truly independent of Him. Her “hand-property” was always His. The complaint concerns not legal ownership but the mode of enjoyment: why does He take what is His in a manner that produces separation rather than receiving it as service in union?
+
+---
 </details>
 </details>
 ## ०६ कैप्पॊरुळ् कळ्
@@ -1540,6 +1650,28 @@ Isn’t there any eminence for him \[emperumAn\] who has made himself as very ea
 Next, we will consider the 7^(th) pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The wealthy Lord of Śrīraṅgam, where Kāvēri's waters roll across the fields, already took the possessions from my hands. He stands as the inner basis of every thing yet is unattainable to those who seek Him by their own reach; He stands as the meaning of the words of the four Vedas—and now He has taken my very true substance as well.
+
+**English Translation of the Commentary**
+
+She concedes that the bangles are already gone: **“He took my hand-possessions beforehand.”** The theft has progressed beyond ornaments. Now He has taken her *meypporuḷ*, her true substance—her very self, life, or essential possession.
+
+The Lord of Śrīraṅgam is described amid Kāvēri's overflowing abundance. Everything around Him suggests fullness, while the heroine is emptied. The contrast prepares the deeper assertion that He is not merely one wealthy object among others; He is the foundation and inner controller of all objects.
+
+**“He stands for every thing, yet cannot be reached [by them].”** The commentary reads this through His transcendence and dependence-free sovereignty. All entities rest in Him and exist for Him, but no finite effort can seize Him as an ordinary object. He must make Himself attainable.
+
+He is also **the meaning of the words of the four Vedas**. Vedic language ultimately points to Him as the Supreme Person possessed of auspicious attributes and as the indwelling self of all. The heroine's personal experience therefore repeats a universal truth: the One who is the meaning and owner of all has claimed her essence.
+
+But if He has truly taken her self, she asks implicitly, why does He not take responsibility for it? Ownership entails protection. The commentary uses the tension between *śeṣitva* and apparent neglect to sharpen her complaint: “You have taken me as Yours; do not leave what You have taken to perish.”
+
+---
+</details>
 </details>
 ## ०७ उण्णादुऱङ्गादु ऒलिकडलैयूडऱुत्तु,
 
@@ -1760,6 +1892,28 @@ A few words from another *vyAkyAnam*:
 Next, we will consider the 8^(th) pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Without eating and without sleeping, He cut a way through the roaring ocean; because of attachment to a woman's body He underwent all those hardships. Yet the wealthy Lord of Śrīraṅgam, surrounded by strong walls, does not think of that—He thinks only of His own excellences.
+
+**English Translation of the Commentary**
+
+Āṇḍāḷ invokes Rāma's separation from Sītā. For her sake He went without food and sleep, crossed or made a path through the noisy sea, and endured innumerable hardships. The Supreme Lord Himself once demonstrated what separation from a beloved woman means.
+
+The phrase **“attachment to a woman's body”** is intentionally intimate. It is not a reduction of Sītā to physicality; it emphasizes that Rāma's love was not abstract benevolence. He suffered because the embodied beloved was absent and He desired reunion. Therefore He should be uniquely capable of understanding Āṇḍāḷ's present bodily anguish.
+
+Yet the Lord now lies securely within the strong walls of Śrīraṅgam. She accuses Him of forgetting His own earlier experience. One who has personally undergone sleeplessness and hunger in separation ought not leave another in the same state.
+
+**“He thinks only of His own good qualities.”** The commentator reads the reproach as affectionate sarcasm. His virtues are universally praised—heroism, compassion, truth, love—but if He merely enjoys the reputation of possessing them without applying them to her, the praise becomes painful. She demands the operative manifestation of the qualities, not their abstract possession.
+
+There is also a theological reversal: devotees normally meditate upon His *kalyāṇa-guṇas* for consolation. Here the heroine says He Himself seems occupied with them while overlooking the person who needs their action. The very catalogue of virtues becomes an argument requiring Him to rescue her.
+
+---
+</details>
 </details>
 ## ०८ पाशिदूर् त्तु
 
@@ -1967,6 +2121,28 @@ When *mArIcha* \[demon rAvaNa’s uncle\] took the form of an illusory deer \[to
 Next, we will consider the 9^(th) pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Long ago, for the Earth-maiden who lay covered with moss, the radiant Lord became a shameless boar, water streaming from His mud-stained body. Yet the things spoken by the wealthy Lord of Śrīraṅgam cannot even be repeated without shame.
+
+**English Translation of the Commentary**
+
+The next precedent is Varāha. When Bhūdevī had sunk beneath the waters and lay covered with slime and moss, the Supreme Lord assumed the body of a boar and plunged down to raise her. His divine dignity did not prevent Him from taking a form that worldly people might consider low or dirty.
+
+**“Shameless boar”** is praise disguised as reproach. He had no concern for conventional prestige when His consort needed rescue. Mud and streaming water on the body were ornaments of compassion because they resulted from entering the place of danger for her sake.
+
+Āṇḍāḷ contrasts that boldness with His present verbal conduct. The Lord of Śrīraṅgam has uttered words of protection and love, yet their apparent nonfulfillment is so embarrassing that **“one cannot even repeat them.”** The One who once ignored worldly shame to save Earth now seems to incur a worse shame by allowing His promise to appear ineffective.
+
+The commentary again safeguards divine truth. She is not proving that His statements are false. She is pressing His own reputation upon Him: “You who made Yourself a boar rather than abandon one woman cannot let the words spoken to Your dependent be spoken of as empty.”
+
+Bhūdevī's rescue is especially apt because she is one of His divine consorts. Āṇḍāḷ, who seeks the same Lord as bride and servant, cites the older rescue as precedent. What He did for one who belonged to Him establishes what His nature should do for another.
+
+---
+</details>
 </details>
 ## ०९ कण्णालङ्कोडित्तुक्कन्नितन्नैक्कैप्पिडिप्पान् तिण्णार्न्दिरुन्द
 
@@ -2159,6 +2335,28 @@ SiSupAlan had carried out all the arrangements for marrying rukmiNip pirAtti and
 
 Next, we will consider the last pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Śiśupāla stood firmly prepared, intending to perform the wedding rite and take the maiden's hand; yet his splendor was destroyed and he could only stare upward as the Lord took her hand there. The great city cherished by that master of women is Raṅgam.
+
+**English Translation of the Commentary**
+
+Āṇḍāḷ now recalls Kṛṣṇa's carrying away of Rukmiṇī. Śiśupāla and the hostile kings had arranged the marriage and stood confident of success. Rukmiṇī, however, had given her heart exclusively to Kṛṣṇa and appealed to Him. He came, seized her hand, and made the rival's preparations useless.
+
+The episode is a direct precedent for the Lord responding to a maiden who has chosen Him alone. The commentary therefore hears an implicit question: **“You crossed opposition and publicly took Rukmiṇī's hand; what opposition prevents You from taking mine?”**
+
+Śiśupāla is left staring, his prestige destroyed. The Lord did not worry that public action would create conflict. When the beloved's exclusive dependence required intervention, He acted decisively. This makes present delay in Śrīraṅgam all the less intelligible.
+
+He is called **“the master of women”**—one who knows how to protect, win, and cherish the women who belong to Him. Śrīraṅgam is the city He loves. Āṇḍāḷ therefore turns the glory of the city into an argument: the place cherished by the rescuer of Rukmiṇī must not become the place where another dependent maiden is ignored.
+
+The verse also reinforces *ananya-bhogyatva*: Rukmiṇī would belong to no other, and Āṇḍāḷ likewise has no alternative beloved. The Lord's former response to such exclusivity is the standard by which she measures Him now.
+
+---
 </details>
 </details>
 ## १० शॆम्मैयुडैय तिरुवरङ्गर्
@@ -2396,6 +2594,50 @@ SrIranganAthar has the quality of honesty by which he synchronises the faculties
 
 Next, we will consider the pravESam of the twelfth decad.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Viṭṭucittar has heard the great true statement declared by the righteous Lord of Śrīraṅgam: “He Himself loves those who love Him.” If that statement should become false between Him and me, who now will establish its truth?
+
+**English Translation of the Commentary**
+
+The decad culminates in the same refuge that ended the previous one: **Viṭṭucittar, Periyāḻvār.** The Lord of Śrīraṅgam is called **cemmai uḍaiya**, possessed of rectitude, truth, and proper conduct. Such a Lord has declared a great and truthful principle: **He loves those who love Him.**
+
+Periyāḻvār has heard and received that statement. This detail is decisive. The promise is not merely a private impression of the heroine; it is preserved in the hearing of the ācārya. Thus the ācārya becomes witness and guarantor of how the Lord's own word applies to the disciple.
+
+Āṇḍāḷ has supplied the condition in overwhelming measure: no one can doubt that she loves Him. If the reciprocal divine love were not manifested toward her, the maxim would appear false **“between Him and me.”** The commentary deliberately says “appear,” for His word cannot truly fail. The contradiction is experiential and therefore demands resolution.
+
+**“Who will establish it now?”** The natural answer is Periyāḻvār himself. He who heard the Lord's truth and through whose sambandha Āṇḍāḷ stands before Him will make its truth evident. The question is not despair without remedy; it summons the ācārya's mediating role.
+
+The commentator connects this with the principle that the Lord's qualities and promises are never rendered fruitless in one connected to an accepted devotee. Personal inadequacy cannot cancel the ācārya's relationship. Thus the final verse converts intimate reproach into doctrinal certainty.
+
+The Lord's truth, her love, and Periyāḻvār's testimony form three strands that cannot finally contradict one another. The apparent delay must therefore end in attainment.
+
+---
+
+**Conclusion to the Eleventh Tirumoḻi**
+
+Throughout this decad Āṇḍāḷ places the Lord's present conduct beside His own public identity: keeper of Pāñcajanya, sovereign of both worlds, Vāmana who received all, Rāma who suffered for Sītā, Varāha who plunged into filth for Bhūdevī, Kṛṣṇa who carried off Rukmiṇī, and the truthful Lord of Śrīraṅgam. Every recollection functions as a precedent in a lover's case against delay.
+
+The case ends not in condemnation but in appeal to the ācārya who heard the Lord's own word. The commentary therefore maintains the characteristic Śrīvaiṣṇava structure: the devotee's helplessness, the Lord's inseparable auspicious qualities, and ācārya-sambandha converge so that apparent abandonment cannot be final.
+
+# Twelfth Tirumoḻi — **Maṟṟiruntīrkaṭku** (617–626)
+
+**Avatārikā**
+
+Although Āṇḍāḷ has resolved to depend upon the Lord's truth and upon Periyāḻvār's relationship to Him, the immediate fever of separation does not subside. Her strength has now declined so far that she cannot travel by herself. Those around her try to console, restrain, or advise her, but their words are directed toward preserving ordinary social life, while her whole being is directed toward Mādhava. The two stand on different planes of experience.
+
+The commentary explains that she therefore stops asking them to understand the inner measure of her love. They cannot. What they **can** do is physically carry her to the places sanctified by Kṛṣṇa's presence. She gives them a sequence of destinations, each connected to a particular *līlā*: Mathurā where He fought the wrestlers, Āyppāḍi where He grew among the cowherds, Nandagopa's threshold, the Yamunā bank, Kāliya's pool, Bhāṇḍīravana, Govardhana, and finally Dvārakā.
+
+This request is not ordinary pilgrimage undertaken as an independent means. The places are precious because they are **His** places, saturated with His feet, body, deeds, and relationships. When direct contact with Him is unavailable, contact with His *deśa* becomes the only tolerable medicine. The relatives who cannot cure her by argument may at least place her where every object bears His trace.
+
+The commentator also notes the heroine's abandonment of conventional shame. The whole town already knows her condition. Protecting reputation by keeping her indoors is therefore useless; if they truly wish to “save” her, they must take the risk of carrying her openly to Kṛṣṇa. What would be disgrace by ordinary standards becomes proper action when the soul's sole beloved and Master is the goal.
+
+---
 </details>
 </details>
 

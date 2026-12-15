@@ -406,4 +406,24 @@ Give up all self-centered means which are hurdles to worship emperumAn. After gi
 भगवत् आराधनकि अड्डंकुलुगा उन्न स्वार्थपु मार्गालन्नी वदिलि वेयंडि. वदिलिन तरुवात, मोक्षान्नि अनुग्रहिंचगल आचर्युलनु आश्रयिंचि तमनु तामु समर्पिंचुकोंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Cast off [attachment] to everything, utterly; and having thus released your soul, offer that soul unto Him who is the abode of release. (Vīḍumin  muṛṛavum)  The  boundless  love  born  of experiencing the Supreme Person as He truly is gives rise to a longing to enjoy the Lord’s glorious deeds — by telling them and hearing them — together with the many others who have the Lord as their one and only enjoyment (bhagavad-eka-bhoga). But since, to enjoy Him in keeping with that longing, there are in this world no souls who have the Lord for their sole enjoyment, the Āzhwār resolves that he must first make these souls into ones who have the Lord alone for their enjoyment, and so enjoy Him with them. He therefore teaches to these souls the discipline of devotion (bhakti-yoga) — the means to having the Lord as one’s sole enjoyment — preceded by dispassion (vairāgya) toward all objects other than the
+
+Lord. Abandon attachment to every object other than the Lord, and offer up (samarpaṇa) this soul as His dependent (śeṣatvena). (In offering it, offer it unto Him to whom it truly belongs.) And this offering, he says, means acknowledging that one is His śeṣa — that one exists wholly for Him. TRANSLATOR’S NOTE The decad lays out the classic threefold movement of self-surrender: (1) renounce attachment to all that is not God; (2) recognise that the self is God’s śeṣa, His own dependent property; (3) offer that self back to its rightful Owner. “Offering,” Piḷḷān stresses, is not giving God something new but acknowledging a truth that already holds — a hallmark of the tradition’s understanding of samarpaṇa.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Relinquish everything, utterly relinquish it; place your own self in the possession of the One to whom the self belongs, and make that your true release.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the first verse, he tells them: completely relinquish every object other than the Lord, and offer your self at the sacred feet of the Lord who is the sole owner and master of all (*sarva-śeṣin*).
+
+**Vyākhyāna:** “Relinquish”: He first orders renunciation to make manifest the extraordinary unfitness for retention of the things to which they have clung. “Altogether”: It is not that some of their former objects are to be rejected and others accepted; all must be renounced. “Having relinquished” repeats the instruction to indicate that although abandoning former attachments is a sufficient achievement in itself, an even greater good is now to be taught. “Your self ...”: When placing your self elsewhere, agree to place it not with one unrelated to it but in the keeping of its very owner.
+</details>
 </details>

@@ -299,4 +299,22 @@ Without the jIvAthmAs requesting emperumAn to help them,
 - *gOpAla kOL ari ERu* – kOL – pride; kOL (extension of koL) – one who overrules the detractors. The pride of being the leader of cow-herds even though he is the leader of nithyasUris (eternally servitors in paramapadham). Should we call those who get trapped in danger as ISwara (controller) or should we call the one who rescues them from such danger as ISwara?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஏ பாவம், பரமே, யேழுலகும், ஈபாவஞ் செய்தருளா லளிப்பாரார், மாபாவம் விட அரற்குப் பிச்சை பெய், கோபால கோளரி ஏறன்றியே. Verse. Ah, the pity! Is it too great a thing? Who else, by such a gracious act, could cherish all the seven worlds — save the bull-like Gopāla, the man-lion, who poured out alms to Aran (Rudra) to rid him of his great sin? Commentary. (ஏ பாவம்) If it be asked, “Is there no other protector for this universe?” — the reply, on the authority of “For without the supreme Lord Hari there is no power of protection” (न हि पालनसामर्थ्ययमृते सर्वेश्वरं हरिम्): other than the bull-like Gopāla-man-lion — the supremely compassionate one who removed the great sin of Rudra and protected him — is there anyone to remove the sin of all these worlds and protect them? Is there even anyone at all who is able to protect them? Does this need to be argued? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Alas! Who except the mighty lion of the cowherds will graciously protect the seven worlds, giving them their proper share, and fill the begging bowl of Hara to release him from his enormous sin?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** [The transcript contains no separate introductory note for this verse.]
+
+**Vyākhyāna:** “To release him from the great sin”: Rudra incurred a grave sin by severing a head of Brahmā, who is the teacher and father of the world. To free Rudra from that sin, the Lord filled the skull that served as his begging bowl with the moisture of His own divine body's perspiration. In order to help beings in dangers of this kind, He graciously incarnated as the son of Śrī Nandagopa. Who can protect them other than our Lord, who thus stands supreme? The verse's question points to Him alone.
+</details>
 </details>

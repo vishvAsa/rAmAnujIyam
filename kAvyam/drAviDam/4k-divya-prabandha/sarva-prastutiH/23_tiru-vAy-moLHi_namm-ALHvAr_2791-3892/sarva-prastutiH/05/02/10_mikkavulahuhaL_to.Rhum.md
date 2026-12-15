@@ -258,4 +258,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thoNdIr* … – Oh you all who are serving unsuitable \[worldly\] aspects! if you too take shelter of sarvESvara like them, not only will your defects be gone but also the defects which are induced by the \[kali\] yugam will be gone.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மிக்க வுலகுகள் தோறும் மேவிக் கண்ணன் திருமூர்த்தி, நக்கபிரானோ டயனும் இந்திரனும் முதலாக, தொக்க அமரர் குழாங்கள் எங்கும் பரந்தன தொண்டீர், ஒக்கத் தொழுகிற்றிராகில் கலியுக மொன்றுமில்லையே. Verse. Throughout the many [thronging] worlds, drawing near, the sacred forms of Kaṇṇaṉ — [with] the naked Benefactor (Rudra), and Aja (Brahmā), and Indra, and the rest, the massed throngs of the immortals (amarar) — have spread everywhere. O devotees, if you are able to worship [Him] equally [with all], the Kali age is [as] nothing! Commentary. (மிக்க) All the host of gods — the four-faced one (Brahmā), Paśupati (Rudra), Śatamakha (Indra), and the rest (caturmukha-paśupati-śatamakha-prabhṛtisamasta-deva-nikara) — attained their lordship over [their several] worlds (labdhalokādhipatya) by resorting to the Supreme Person (parama-puruṣa-samāśrayaṇa). Therefore, if you too, like them, are able to resort to the Lord, this Kali age is [as] nothing — so he says.
+</details>
 </details>

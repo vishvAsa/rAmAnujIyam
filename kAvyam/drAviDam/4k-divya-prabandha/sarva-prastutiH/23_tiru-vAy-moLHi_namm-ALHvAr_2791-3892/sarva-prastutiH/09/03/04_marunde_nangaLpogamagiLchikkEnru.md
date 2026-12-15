@@ -240,4 +240,11 @@ When asked “Who says this?” AzhwAr says,
 - *chOrEl kaNdAy manamE* – Oh heart! Don’t make him become pale! It appears that, AthmA leaving bhagavAn is a loss for bhagavAn. His efforts will go in vain; \[why would anyone lose him?\] otherwise, instead of realising his greatness, don’t ignore him considering him to be “*sulabhan*” (easily approachable!)
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மருந்தே நங்கள் போக மகிழ்ச்சிக்கென்று பெருந்தேவர் குழாங்கள் பிதற்றும் பிரான் கருந்தேவனெம்மான் கண்ணன் விண்ணுலகம் தருந்தேவனைச் சோரேல் கண்டாய் மனமே. Verse. The Lord over whom the throngs of great gods babble [in love], "[He is] the medicine, the nourisher of our enjoyment and joy!"; the dark God, our Lord, Kṛṣṇa, the God who grants the world of heaven — do not let him slip, mark you, O mind! Commentary. (மருந்தே) Being the Lord over whom the throngs of great gods babble [in love], "You who by your beauty nourish (vardhaka) our enjoyment (bhoga)!", and [yet] having come and been born here, easily accessible to his dependents (āśrita-sulabha) — Emperumāṉ, whose nature it is to grant even to such as us who resort to him (āśraya) the ever-established experience of himself
+
+(nitya-siddha-sva-anubhava) — him we have somehow gained. Now do not let him slip, mark you, O good heart! — so he says.
+</details>
 </details>

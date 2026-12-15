@@ -278,4 +278,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ennaiyE* – This anguish is unique to this AthmA (me) alone. People (bhakthi yOga followers) can meditate upon him and eliminate their anguish; it is possible for those who engage in bhakthi considering it as the means \[to attain him\], since such smruthi (remembrance) is ordained in SAsthram as in bruhadhAraNyaka upanishath “*nidhidhyAsithavya:*” (to be constantly meditated upon); but for those who are fully immersed in his nature/form, this situation \[suffering in separation\] is present.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பெண் பிறந்தார் எய்தும் பெருந்துயர் காண்கிலேனென்று, ஒண்சுடரோன் வாரா தொளித்தான், இம் மண்ணளந்த கண்பெரிய செவ்வாயெங் காரேறு வாரானால், எண்பெரிய சிந்தைநோய் தீர்ப்பாரார் என்னையே? Verse. “I cannot bear to behold the great sorrow that those born women attain” — [saying thus,] the bright-rayed one (the sun) has come not, [but] hidden [himself]. Our dark bull [-strong Lord] of the great eyes and red mouth, who measured this earth, comes not — who shall cure the mind-disease, past all reckoning, of me? Commentary. (பெண் பிறந்தார்) Reflecting, “to perish is better than to behold this great suffering (mahā-duḥkha) I undergo,” the sun (āditya), [rather than] coming, took himself [away] and perished [set]. In this state, he who, by his qualities of compassion, gracious accessibility, beauty, and the rest (kāruṇya-sauśīlya-saundaryādi-guṇa), vanquished me and was to me the supreme object of enjoyment (parama-bhogya), does not come. If he does not come, who shall cure the boundless mind-disease of me? — so she says.
+</details>
 </details>

@@ -350,4 +350,24 @@ What did he do after that?
 - *ottumO ini ennai negizhkkavE* – Such emperumAn who showered his grace on me unconditionally, even if I said ‘I want to leave’ would he let me go? After working so hard to give knowledge to me, and when the acquired knowledge started yielding result, if I said that I will leave, would he agree to that? \[No\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+It was not I who consented, saying ‘I will house You within me’; He Himself consented, came, beguiled my lonely heart, clung to my flesh, and mingled in my very life — will such a One now consent to let me slip away? (Yānotti) ‘What if, through some ill fortune of mine, He lets me go — and even instils in me a matching resolve to part?’ To this: with no assent on my part, He of His own accord took hold and came, and by displaying His qualities and deeds beguiled and captured my heart, and united with and abides within [my] self — the self bound to this
+
+contemptible material nature (prakṛti). If He who does this were to say ‘I will let him go,’ would He be able to let me go? he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I never consented to say, “I shall keep Him within me.” He consented of His own will, came and beguiled my solitary heart, clung to my flesh, and mingled with my life. Could it ever be in His nature to release me now?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the seventh verse he says that the Lord, on His own initiative, laboured to bring him to His feet without his consent, and would never let him leave even if he wished to go.
+
+**Vyākhyāna:** “I never consented ...”: I did not agree to make Him remain in my heart; instead, having resolved that He Himself would remain, He came and, by showing His auspicious qualities, captured my rebellious mind without my knowing it. “Clinging to my flesh ...”: He embraced even my body as something supremely enjoyable and would not leave; He mingled with my self, becoming unable to sustain Himself except through this union.
+</details>
 </details>

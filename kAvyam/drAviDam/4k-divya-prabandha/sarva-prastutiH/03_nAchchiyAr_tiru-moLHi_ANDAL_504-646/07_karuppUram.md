@@ -539,6 +539,28 @@ Oh SrI pAnchajanyAzhwAn who is profoundly white in colour! I ask you desirously 
 श्वेत रंगुलो उन्न ओ श्री पांचजन्यमा!  कंसुडि राचपु एनुगु अयिन कुवलयापीडं दंतान्नि विरिचिन श्री कृष्णुडि दिव्य पॆदवुल रुचि मरियु सुवासन ऎला उंटुंदनि आशतो नेनु मिम्मल्नि अडुगुतुन्नानु. ऎर्रटि रंगुलो उंडे आ ऎंबॆरुमानुनि दिव्य पॆदवुलु औषद कर्पूरंला सुवासन कलिगि उंटाया? लेदा तामर पुष्पपु सुवासन कलिगि उंटाया? तीपि रुचि कलिगि उंटाया? नुव्वु नाकु चॆप्पालि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Does it smell of camphor? Does it smell of the lotus flower? Is that sacred coral-red mouth exceedingly sweet? Desiring intensely to know the taste and fragrance of the mouth of Mādhava, who broke the tusk, I ask you: tell me, O white conch of the discus-bearing Lord!
+
+**English Translation of the Commentary**
+
+She addresses the conch as the one qualified to answer because it continually enters the Lord’s mouth. **“Does it smell of camphor? Does it smell of a lotus?”** Camphor suggests penetrating fragrance and cool purity; the lotus suggests fresh natural fragrance. Yet neither comparison is meant to limit the Lord’s mouth. She tests known fragrances against an experience that surpasses them.
+
+**“Is the coral-red sacred mouth sweet?”** The coral comparison concerns color, not hardness or tastelessness. His lips are red like coral but possess a softness and sweetness beyond any fruit, sugarcane, honey, milk, or nectar. The commentator recalls the language of earlier devotees who called the Lord “nectar within the ocean,” “a sweetness surpassing nectar,” “sugarcane,” “fruit,” “honey,” and the very fruit of taste. Such utterances come from those who have entered the divine experience. But the conch has an even more immediate qualification: it actually touches and drinks from the mouth.
+
+Why does she not ask the Lord Himself? One who is the object of love may, through majesty, reserve, or playful concealment, refuse to describe His own sweetness. Moreover, asking Him directly would itself require the contact she presently lacks. The conch, by contrast, is present before her imagination as a witness. She therefore asks: “You know by direct experience; tell me what it is like.”
+
+The commentary notes an additional intimacy in the word **Mādhava**. The mouth is naturally sweet, but because it belongs to Mādhava - the Lord inseparably united with Śrī - its auspiciousness and enjoyability are heightened. **“He who broke the tusk”** recalls Kṛṣṇa’s destruction of Kuvalayāpīḍa and identifies the very mouth with the heroic, accessible Kṛṣṇa of Mathurā. Thus sweetness, beauty, prowess, and the relation to Śrī converge in the one whose mouth the conch enjoys.
+
+The opening verse therefore establishes the decad’s mood: she does not ask for doctrinal information but for experiential testimony. The conch’s reply, if it could be spoken, would be the speech of one who has tasted what even accomplished devotees struggle to describe.
+
+---
+</details>
 </details>
 ## ०२ कडलिल् पिऱन्दु
 
@@ -752,6 +774,28 @@ Oh beautiful SrI pAnchajanyAzhwAn! You are were born in the body of a demon *pan
 ओ अंदमैन श्री पांचजन्यमा! नीवु समुद्रपु लोतुलो पंचशनुडु अने राक्षसुडि शरीरं नुंडि जन्मिंचि अक्कडे पॆरिगावु. कानी दानितो निमित्तं लेकुंडा, नीवु अक्कडे नित्य निवासुडैन ऎंबॆरुमानुडि दिव्य हस्तमु वंटि अत्यंत उन्नत दशकि चेरुकुन्नावु. नी ध्वनितो राक्षसुलनु भयपॆट्टे गॊप्पतनं नीकुंदि. काबट्टि ई उपकारं नीवु नाकु चेयालि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Born in the sea, without attachment to that birth, you grew in the body of Pañcajana; then you went and took up residence in the firm palm of the eternal Lord. O good conch, your very appearance is such that, when you resound, the wicked asuras are thrown into anguish!
+
+**English Translation of the Commentary**
+
+The conch’s history is praised as a spiritual ascent. **“Born in the sea”**: its birthplace did not determine its final worth. **“Grown in the body of Pañcajana”**: it existed within an asura, but did not take that as its defining identity. When Kṛṣṇa slew Pañcajana and recovered the conch, it left that former enclosure and **“entered the Lord’s palm as its dwelling.”** Its real greatness begins with belonging to Him.
+
+The commentator uses this to distinguish accidental association from essential nature. A servant of the Lord may have been born amid worldly conditions or may have dwelt among what is opposed to divine service, yet those circumstances need not become its identity. The conch did not think, “The sea is my permanent home,” nor “Pañcajana’s body is my self.” It moved to the hand of the true *śeṣin*, the Lord to whom it belongs.
+
+An alternate spiritual reading is explicitly drawn: the fortunate servant is **born in the Tirumantra, grows in the Dvaya, and becomes fixed in the Dvaya’s single-minded meaning**, finally living in service at the Lord’s hand. The point is not a literal chronology but a doctrinal analogy. The Tirumantra reveals the soul’s relation to Nārāyaṇa; the Dvaya develops surrender and service through Śrī; the mature servant exists only for *kainkarya*.
+
+The conch also does not remain a passive ornament. Its sound terrifies the Lord’s enemies. Thus its residence in the divine hand is immediately service-producing. The commentary contrasts this with mere proximity without function: the true servant’s joy lies in being used by the Lord. Pāñcajanya’s thunderous sound announces His presence, strengthens His own people, and makes hostile forces lose heart.
+
+Āṇḍāḷ therefore calls it **“good conch”** (*naṟ-caṅgu*). Its goodness consists not in material substance or origin but in having abandoned alien possession and attained the hand of the eternal Master. “Tell me your fortune,” she implies, “for you went from sea and demon-body to the hand that rules all worlds.”
+
+---
+</details>
 </details>
 ## ०३ तडवरैयिन् मीदे
 
@@ -946,6 +990,28 @@ Oh beautiful, huge pAnchajanyAzhwAn! Just as moon rises, from the rising mountai
 
 ओ अंदमैन, ब्रह्मंडमैन श्री पांचजन्यमा! शरदृतुवु समयंलो पौर्णमि रोजुन, पर्वतालनुंडि चंद्रुडु उदयिंचिनट्लु, नी वैभवान्नंता  तॆलियजेस्तू, नीवु उत्तर मधुरकि राजु अयिन वासुदेव भगवानुडि दिव्य हस्तमुलो निलयमै उन्नावु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+As the autumn moon rises at the middle phase above a broad mountain, so have you entered and sat enthroned in the hand of Vāsudeva, king of northern Mathurā. O beautiful great conch!
+
+**English Translation of the Commentary**
+
+The image depends on contrast and elevation. A full, clear autumn moon rising above a vast mountain is conspicuous because of its whiteness and brilliance. In the same way the white conch, lifted upon the dark and majestic divine hand, appears like a moon resting upon a great mountain.
+
+The commentator draws out both sides of the analogy. The Lord’s hand is broad, fragrant, tender, and powerful; it may be compared with a lofty mountain because it bears and protects. The conch’s spotless whiteness is like the clear autumn moon. Its greatness is not independent: the moon-image becomes magnificent because it has risen over the mountain; likewise the conch’s beauty becomes royal because it has ascended the hand of Vāsudeva.
+
+**“King of northern Mathurā”** recalls that Vāsudeva is no ordinary local youth. The one whose hand supports the conch is the sovereign who subdues enemies and rules those fit to be ruled. Yet the sovereign allows this servant permanent residence in His palm. The commentator therefore reads **“entered and sat enthroned”** as the conch’s astonishing promotion: what was once inside Pañcajana now occupies the hand of the ruler of worlds.
+
+Āṇḍāḷ’s praise carries envy without malice. “What qualification did you possess,” she asks in effect, “that you could climb to that hand and remain there with such honor?” The rhetorical force intensifies the doctrine of grace: the conch’s former state cannot explain its present dignity. The Lord’s acceptance explains it.
+
+The phrase **“beautiful great conch”** is thus not merely ornamental. It is beautiful because of form and color, great because of intimate service, and fortunate because its permanent station is on the hand from which divine protection and command flow.
+
+---
 </details>
 </details>
 ## ०४ चन्दिरमण्डलम् पोल्
@@ -1160,6 +1226,28 @@ Oh conch who has curled to the right! You are staying forever on the divine hand
 कुडिवैपुकि मॆलिक तिरिगि उन्न ओ शंखमा! चंद्र मंडलमु वलॆ नीवु दामोदर भगवानुडि दिव्य हस्तमुलो मॆलिक तिरिगि नित्य निवासमु उंडि, आतनि चॆविलो रहस्य विषयालु माट्लाडुतुन्नट्लुगा कनिपिस्तुन्नावु. स्वर्गाधि पति अयिन इंद्रुडु कूडा निजमैन नी सेवा संपदकि सरितूगलेडु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Like the disk of the moon, you mount Dāmodara’s hand without the least separation and seem to take counsel in secret at His ear, O right-spiralled conch! Even Indra, together with all his wealth, is no equal to you.
+
+**English Translation of the Commentary**
+
+Again the conch is a moon, but now the emphasis falls on **unbroken nearness**. It sits upon Dāmodara’s hand **“without any interval.”** The name Dāmodara recalls the Lord who allowed Himself to be bound by Yaśodā; the infinitely sovereign one becomes controllable by love. The conch shares in that accessible mode by staying continuously in His hand.
+
+More astonishing still, it is lifted near His ear. Āṇḍāḷ imagines it as though it were exchanging **mantra**, secret counsel, with Him. The servant appears to possess an intimacy normally granted only to the innermost confidant: the Lord tells it what others do not hear, or it whispers into His ear before sounding His command. The commentary intentionally savors this anthropomorphic intimacy without reducing the Lord’s majesty.
+
+**“Right-spiralled conch”** marks auspicious rarity. Many conches may be found, but this one is *valampuri*, distinguished in form and, above all, distinguished by divine possession. The rightward spiral becomes a physical sign matching its exceptional spiritual fortune.
+
+The verse then dismisses Indra’s riches as incomparable. Indra may possess heaven, attendants, elephants, weapons, and celestial enjoyments, but all these remain external possessions. Pāñcajanya has something greater: immediate service at the Lord’s hand and ear. The commentary uses this contrast to establish the Śrīvaiṣṇava valuation of wealth: intimacy of *kainkarya* exceeds sovereignty.
+
+It recalls the scriptural and epic ideal represented by Lakṣmaṇa, whose treasure was not a kingdom but inseparable service to Rāma. Even rulership is desirable only when subordinated to the Lord. Hence the conch’s wealth cannot be measured by celestial standards. Its “estate” is Dāmodara’s palm; its private chamber is the space beside His ear; its occupation is to obey and proclaim Him.
+
+---
+</details>
 </details>
 
 ## ०५ उन्नोडुडने ऒरुकडलिल्
@@ -1368,6 +1456,28 @@ Oh pAnchajanyAzhwAn! No one respects the other conches who are living with you i
 
 ओ पांचजन्यमा! अदे समुद्रंलो नीतो निवसिस्तुन्न इतर शंखालनु ऎवरू पट्टिंचुकोरु गौरविंचरु.  ऎंतो कालंगा ऎंबॆरुमानुडि नोटि मकरंदमु नीवु मात्रमे तागुतुन्नारु. काबट्टि अदृष्टवंतुडिवि नीवे.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Of those who lived in the same ocean with you, no one now asks, “Who are they? What became of them?” For many days you alone drink the nectar of the mouth of Madhusūdana, who stands as sovereign. O Pāñcajanya!
+
+**English Translation of the Commentary**
+
+Shared origin does not produce shared destiny. Countless shells and creatures lived in the same ocean as Pāñcajanya. No one remembers them; no one asks their lineage or fortune. The conch, however, is celebrated throughout the worlds because it became the Lord’s possession.
+
+The commentator therefore rejects pride of birth and external equality. At one time the conch could have been counted among innumerable ocean-born objects. Divine acceptance made the difference. In the same way, embodied souls may appear materially similar, but the one awakened to *śeṣatva* and admitted to divine service possesses a distinctive fortune that worldly classification cannot explain.
+
+**“Madhusūdana who stands as king”** unites victory and sovereignty. He destroyed Madhu and stands as the ruler; the conch’s privilege is to drink from the very mouth of that unconquered Lord. Its food is not ordinary nourishment but **vāy-amudam**, mouth-nectar. Nor is this a rare festival privilege. **“For many days”** means habitual, continuing enjoyment.
+
+The jealousy becomes sharper: “Others from your own birthplace vanished into obscurity, but you have arranged matters so that each day you drink what I cannot obtain even once.” The commentator reads this not as condemnation of Pāñcajanya but as praise through reproach. Its unique elevation shows the limitless efficacy of the Lord’s favor.
+
+The verse also advances the spiritual analogy. True distinction consists in continuous dependence on and enjoyment of the Lord, not merely in having originated from a sacred place. Even the ocean becomes secondary once the conch has reached Madhusūdana’s hand and mouth.
+
+---
 </details>
 </details>
 
@@ -1622,6 +1732,28 @@ Oh conch which has curled on the right side! You do not have to take the trouble
 कुडि वैपुन मॆलिक तिरिगिन ओ शंखमा! निन्नु नीवु शुद्धि चेसुकोवडानिकि गंगा मॊदलैन पवित्र नदुललो स्नानं माडेंदुकु दूर दूरं वेल्लाल्सिन अवसरं नीकु लेदु. बदुलुगा, नारदुनि शापं कारणंगा वृक्ष रूपमुलो निलबडि उन्न राक्षसुलनि कूल्चि नेलमट्टं चेसिन कृष्णुडि दिव्य हस्थान्नि अधीष्थिंचावु. ऎर्रटि नेत्रमुलु \[भक्तुल पट्ल आप्यायतनु प्रतिबिंबिस्तुंदि\] उन्न सर्वेश्वरुनि नोटि मकरंदमुलो स्थिरमै उंडे अदृष्टान्नि नीवु पॊंदावु, नीवु नित्य स्नानं अक्कडे चेसे अदृष्टान्नि पॊंदावु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Without going elsewhere to bathe in sacred waters, you have climbed and settled in the palm of Him who felled the joined maruda trees; and you are able to plunge and bathe in the mouth-tīrtha of the red-eyed Lord, which stands as the supreme and distant sacred ford. O right-spiralled conch!
+
+**English Translation of the Commentary**
+
+Ordinary seekers travel from *tīrtha* to *tīrtha* in pursuit of purification. Pāñcajanya needs no pilgrimage. By taking up residence in Kṛṣṇa’s hand, it has obtained immediate access to the source from which all sacredness derives.
+
+**“He who felled the joined maruda trees”** recalls the child Kṛṣṇa dragging the mortar between the twin arjuna trees and bringing them down. The name is chosen to show again the combination of childlike accessibility and immeasurable power. The hand into which the conch has entered belongs to the same Lord whose play liberates the bound.
+
+The Lord’s mouth is called **tīrtha**. Water sanctifies because of relation to Him; therefore the water of His mouth is not merely one holy water among others but an unsurpassed purification. The conch is able to **“leap and bathe”** in it whenever He blows it. What ascetics seek after long journeys, the conch receives as a natural incident of service.
+
+The commentator notes that this privilege is not self-indulgence. Pāñcajanya’s bathing occurs precisely when the Lord uses it. Its enjoyment and its *kainkarya* coincide. This is the highest form of service: one does not separately pursue personal purification and divine enjoyment; both arrive within obedience to Him.
+
+The expression **“red-eyed Māl”** evokes loving intensity and sovereignty. His eyes redden through affection and heroic ardor; the conch rests in the hand and bathes at the mouth of that beloved Lord. Āṇḍāḷ’s envy is therefore understandable: “You do not even have to set out for the holy place. You live at the source itself.”
+
+---
+</details>
 </details>
 ## ०७ शॆङ्गमलनाण् मलर्
 
@@ -1854,6 +1986,28 @@ Just like swan which settles and drinks the honey from a freshly blossomed lotus
 ताजागा विकसिंचिन तामर पुष्पमु नुंडि तेनॆलनु त्रागे हंसलागे, नीवु ऎर्रटि नेत्रमुलु मरियु नल्लनि स्वरूपमुन्न कृष्ण भगवानुडि अंदमैन दिव्य हस्थान्नि अधीष्थिंचावु. शंखाललो प्रमुखुडिवैन ओ पांचजन्यमा! नी सेवा संपद अपारमैनदि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Like a swan that drinks honey upon a freshly blossomed red lotus, you mount the palm of Vāsudeva, whose eyes are red and whose body is dark, and take your nourishment there. O king among conches, how exceedingly beautiful is your fortune!
+
+**English Translation of the Commentary**
+
+The conch on the Lord’s hand is compared with a white swan upon a red lotus. The analogy is deliberately visual: white conch or swan, red palm or lotus, and behind them the deep darkness of Vāsudeva’s body. The combination intensifies each color and makes the servant’s place conspicuous.
+
+A swan on a lotus does not merely sit; it drinks the flower’s honey. So too the conch’s residence in the hand leads directly to nourishment from the Lord’s mouth. **“You take your food there.”** Its food, as already stated, is divine mouth-nectar. The servant’s subsistence and service have become one.
+
+The commentator brings in the Upaniṣadic exclamation **“aham annam” - “I am food.”** In the perfected state, the self is for the Lord: its being, enjoyment, and action exist for Him. The conch both receives from Him and is itself available wholly for His use. This mutuality does not erase the relation of master and servant; it perfects it. The servant lives from the Lord and lives for the Lord.
+
+The title **“king of conches”** (*śaṅgaraiyā*) indicates superiority among its own class, but the reason is relational, not intrinsic. Pāñcajanya is not praised because no other shell could be white or spiral; it is praised because Vāsudeva has made it His intimate instrument.
+
+**“How beautiful is your wealth!”** Āṇḍāḷ openly admires what she previously envied. Wealth is defined as the Lord’s hand, mouth, and command. The world may measure riches in gold, territory, or heavenly pleasures; the devotee measures it in proximity and usefulness to Him.
+
+---
+</details>
 </details>
 ## ०८ उण्बदु शॊल्लिल्
 
@@ -2059,6 +2213,28 @@ Oh pAnchajanya! What you eat is the nectar from the divine mouth of emperumAn wh
 ओ पांचजन्यमा! समस्थ लोकालनु कॊलिचिन ऎंबॆरुमानुडि दिव्य नोटि मकरंदमु नीकु आहारमु वंटिदि. समुद्रमु वलॆ नील वर्णुडैन आ ऎंबॆरुमानुडि दिव्य हस्तमु नीवु निद्रिंचे चोटु. नीवु नित्यमु आतडि अदरमुलपै लेदा आतनि हस्तमुलो उंटावु. नीवु इला उन्नावु काबट्टि, अम्मायिलंदरू नीपै ईर्श पडुतुन्नारु.  मम्मल्नंदरिनी पक्कन पॆट्टि ई अन्यायमैन पनि चेयुट नीकु न्यायमा? इदि सरॆౖनदेना?
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+If one speaks of what you eat, it is the nectar of the mouth of Him who measured the worlds; if you sleep, it is in the palm of the ocean-hued Lord. The hosts of women lodge a great complaint against you. You carry on many such practices, O Pāñcajanya!
+
+**English Translation of the Commentary**
+
+The conch’s entire daily life is enviable. Its **food** is the mouth-nectar of Trivikrama, the Lord who measured all worlds. Its **bed** is the hand of the sea-colored Lord. There is no interval in which it returns to ordinary existence. Eating, resting, and working all occur in direct relation to Him.
+
+The women therefore bring a **great complaint**. The language is intentionally playful, like a legal accusation: “This fellow monopolizes every privilege. It eats there, sleeps there, receives secret counsel there, and when called to duty is placed upon the same mouth again. What remains for us?”
+
+The commentary explains that the complaint is born from *bhagavad-anurāga*, not hostility toward a devotee. Pāñcajanya is itself a servant of the Lord and thus worthy of honor. Yet the Lord’s lovers may speak in jealous intimacy when one servant seems to receive exclusive access. Such speech heightens *rasa* while leaving doctrinal reverence intact.
+
+**“You perform many services.”** The phrase can also be heard as “you do many things,” half admiration and half accusation. The conch blows in battle, proclaims victory, frightens enemies, encourages devotees, adorns the hand, receives the lips, and remains ready for command. The commentator especially values this multiplicity of service: it is not merely enjoying the Lord but preserving and serving His purposes.
+
+Thus even the women’s complaint confirms Pāñcajanya’s greatness. If no one envied its station, its fortune would not be so extraordinary.
+
+---
+</details>
 </details>
 ## ०९ पदिनारामायिरवर् देविमार्
 
@@ -2251,6 +2427,28 @@ Oh pAnchajanyam who has the opulence to constantly enjoy emperumAn! Sixteen thou
 
 निरंतरं ऎंबॆरुमानुडिनि अनुभविंचे संपद कलिगिन ओ पांचजन्यमा! पदहारु वेल मंदि भार्यलु (भगवानुडि) कृष्ण भगवानुडि दिव्य मकरंदान्नि आस्वादिंचालनि वेचि उन्नारु. आ भार्यलंदरितो पंचुकोवाल्सिन ऎंबॆरुमानुडि अदरामृतान्नि आत्रमुगा नीवॊक्कडिवे अनुभविस्ते, आ स्थ्रीलु नीपै दाडिकि रारा?
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+While the sixteen thousand divine consorts look on, you enter and drink, as though taking honey into your mouth, the nectar of Mādhava’s lips - nectar that should be common to them all. Will they not be enraged with you, O great and wealthy conch?
+
+**English Translation of the Commentary**
+
+The complaint reaches its climax. Kṛṣṇa’s sixteen thousand queens are present, each possessing a recognized marital claim to His intimacy, yet the conch appears to step before them all and drink the nectar of His mouth. **“What belongs in common you alone consume.”** The exaggeration is deliberate: the conch seems to have made a private property of the Bridegroom’s lips.
+
+Why **Mādhava** again? The name reminds the listener that the Lord is eternally inseparable from Śrī and that divine enjoyment is never a crude private possession. Āṇḍāḷ’s jealous language must therefore be read within the theology of shared service and divine plurality. The queens’ imagined anger dramatizes the intensity of desire, not a denial of Śrī or the other consorts.
+
+The commentator asks whether so many women could tolerate this monopoly. Ordinarily an offender against an entire royal household would be expelled. But Pāñcajanya is protected by the very intimacy that provokes complaint: it belongs to the Lord and performs indispensable service. To attack it would grieve Him. Thus the devotees’ affection for the Lord restrains their jealousy of His favored servant.
+
+A further point follows. The Lord Himself is the one who raises the conch to His lips. Pāñcajanya has not stolen the nectar through independent power. Its privilege is bestowed. The ultimate object of the playful grievance is therefore the Lord’s partial-looking distribution of intimacy.
+
+The verse ends **“wealthy great conch.”** The epithet is now fully justified. Its treasure is a degree of accepted nearness that even thousands of royal consorts might envy.
+
+---
 </details>
 </details>
 ## १० पाञ्चशन्नियत्तैप्पऱ् पनापनॊडुम्
@@ -2487,6 +2685,42 @@ ANdAL, through these ten pAsurams created a deep relationship between emperumAn 
 
 श्री पांचजन्यमु मरियु भगवानुडि मध्य लोतैन संबंधान्नि आंडाळ् ई पदि पाशुरमुल द्वारा स्पष्ठीकरिंचिंदि. आमॆ श्रीविल्लिपुत्तुर्लो अवतरिंचिंदि. आमॆ पॆरियाळ्वार्ल मुद्दु बिड्ड, गॊप्प कीर्तिवंतुरालु. आंडाळ् दयतो कूर्चिन ई पदि पाशुरालनु नेर्चुकुन्नवारु भगवानुडिकि निकट संबंधुलु अवुतारु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+These ten Tamil verses are by Kōdai, daughter of the renowned Paṭṭar Pirān of flourishing Puduvai, who made Pāñcajanya into a fitting member of the great intimate circle together with Padmanābha. Those able to understand and praise them will themselves become His intimate attendants.
+
+**English Translation of the Commentary**
+
+The decad is gathered into its theological conclusion. Āṇḍāḷ has not merely envied the conch; by praising its relation to Padmanābha she has **made it part of the great family-circle** in speech and contemplation. Pāñcajanya is viewed together with the Lord rather than as an independent object.
+
+**Padmanābha** identifies the Lord from whose navel-lotus Brahmā arises and who is the source and ruler of creation. The conch’s intimacy is therefore intimacy with the cosmic Lord Himself. That such a Lord allows a servant to become almost a family-member is the wonder celebrated by the decad.
+
+**“Flourishing Puduvai”** is Śrīvilliputtūr, rich not merely materially but because Viṣṇucitta and Kōdai appeared there. **Paṭṭar Pirān** is Periyāḻvār, celebrated as the eminent devotee; Kōdai is identified through that lineage while her own divine poetic authority is simultaneously affirmed.
+
+**“These ten Tamil verses”** are to be not only recited but **examined, understood, and praised**. The verb implies attentive apprehension of their inner meaning. One should recognize the conch’s ascent from alien association to intimate service, the supremacy of *kainkarya* over worldly wealth, and the sweetness of the Lord that produces such longing.
+
+The fruit is **aṇukkar** - those who are near, intimate attendants. This directly matches the subject of the decad. One who truly relishes the fortune of the conch is not promised merely external prosperity; one is promised the same category of nearness: service close to the Lord. The phalaśruti therefore turns poetic envy into spiritual aspiration.
+
+The section concludes with the traditional remembrance of the chapter’s opening words and with salutations to Periya Parakāla Svāmi and the teacher-lineage.
+
+# Eighth Tirumoḻi — **Viṇṇīla Mēlāppu / The Cloud-Messenger** (577–586)
+
+**Avatārikā**
+
+Having questioned Pāñcajanya about the Lord and entrusted to it the anguish of separation, Āṇḍāḷ still does not obtain the visible arrival she desires. The Lord, the commentary says, knows the time fixed by His own resolve; until that time He sustains her without allowing the thread of life to snap. Then the rainy season arrives. Kṛṣṇa is associated with the rain-cloud in color, and the season itself is one that awakens memories of promised return. Dark clouds gather over Vēṅkaṭa, and the sight of forms so like His body overwhelms her.
+
+For a moment she treats the clouds as though they might have come together with Him: **“Has my Tirumāl also come?”** When they give no answer, their silence itself becomes painful. Yet precisely because they resemble Him, move toward His mountain, and pour their waters there, she appoints them as messengers.
+
+The commentary anticipates an objection: how can an insentient cloud carry a message? Poetic convention permits messages to birds, wind, clouds, and other beings when longing has exceeded ordinary social limits. More deeply, everything is under the Lord’s control, and a thing resembling Him can become an occasion for addressing Him. The tradition recalls the contrast with Rāma’s sending Hanumān, the learned, discerning messenger. Here the heroine has no Hanumān at hand. Her condition is such that even an inert cloud, because it bears Kṛṣṇa’s color and goes toward Vēṅkaṭa, becomes fit to receive her words.
+
+The whole decad therefore oscillates between resemblance and reality. The cloud is not the Lord, and this difference wounds her; but its likeness to Him also lets her survive long enough to speak. She asks the clouds to tell Him not only that she suffers, but that His own reputation - as protector, truthful Lord, refuge of women, and consort of Śrī - is implicated in what happens to her.
+
+---
 </details>
 </details>
 

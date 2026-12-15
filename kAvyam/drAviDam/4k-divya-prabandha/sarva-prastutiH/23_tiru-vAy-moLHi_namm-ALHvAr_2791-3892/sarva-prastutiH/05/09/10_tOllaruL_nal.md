@@ -263,4 +263,9 @@ See nampiLLai‘s vyAkyAnam.
 - *nArAyaNan nAmangaLE* – The word “nArAyaNa” ascertains bhagavAn \[his true nature of being the antharyAmi and the support for all entities\]. All other names explain the qualities and activities of such emperumAn who is established by such specific aspects \[of being the antharyAmi and the support for all entities\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தொல்லருள்நல்வினையால் சொலக்கூடுங்கொல் தோழிமீர்காள், தொல்லருள் மண்ணும் விண்ணும் தொழ நின்ற திருநகரம், நல்லருளாயிரவர் நலனேந்தும் திருவல்லவாழ், நல்லருள் நம்பெருமான் நாராயணன் நாமங்களே? Verse. Will it come to pass, O friends, through the good karma [that is his] ancient grace, that we [may] utter — [the] sacred names of Nārāyaṇa, our Benefactor of fair grace, [our] Master, [enshrined in] Tiruvallavāḻ, the sacred city [that] stands [so] that the earth and heaven, [receiving his] ancient grace, may worship [him], where a thousand [devotees] of fair grace hold up [extol] [his] goodness? Commentary. (தொல்லருள்) O friends! [It is] the sacred names of Nārāyaṇa — our Master (svāmin), full of fair grace — who stood [enshrined] in Tiruvallavāḻ, the sacred city [that is] such that transmigration (saṃsāra) and the Sacred Land (Vaikuṇṭha) alike may experience [his] flawless grace, where a thousand [devotees], more disposed to grace (anugraha-śīla) than the Lord himself, celebrate his auspicious qualities (kalyāṇaguṇa): will it come to pass that we, impelled by love (prīti-prerita) through his own natural grace (svābhāvika-kṛpā), [may] utter [them]? — so she says.
+</details>
 </details>

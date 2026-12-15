@@ -293,4 +293,9 @@ When asked “What is the difficulty in explaining?”, she says
 - *ina vEl kaNNi* … – Shall I explain the torment she is going through which would normally be experienced by those who are caught in her eyes? Those who are caught in her eyes go through what is explained in thiruviruththam 6 “*uyir kAmingaL gyAlaththuLLE”* (Oh those who are in this world! Save yourself).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இனவேய் மலை யேந்தினேன் யானே என்னும் இனவேறுகள் செற்றேனும் யானே என்னும், இனவான் கன்று மேய்த்தேனும் யானே என்னும் இனவாநிரை காத்தேனும் யானே என்னும், இனவாயர் தலைவனும் யானே என்னும் இனத்தேவர் தலைவன் வந்தேறக் கொலோ?, இனவேற்கண் நல்லீர்க் கிவையென் சொல்லுகேன் இனவேற் கண்ணி யென் மகளுற்றனவே? Verse. “It is I myself who upheld the hill of clustered bamboo” — she says; “It is I myself who slew the [seven] herding-bulls” — she says; “It is I myself who grazed the fine calves of the herd” — she says; “It is I myself who guarded the herd of cattle” — she says; “It is I myself who am the chief of the cowherd-clan” — she says. Has the chief of the massed gods (iṉat-tēvar) come and descended [into her]? O [you] good [women] of the spear-[sharp] eyes, what shall I tell of these — the things that have befallen my daughter of the spear-[sharp] eyes? Commentary. (இனவேய்மலை) She says, “it is I myself who do all the deeds of Kṛṣṇa (kṛṣṇa-ceṣṭita), beginning with the upholding of Mount Govardhana (govardhana-giridhāraṇa), [the hill] of clustered bamboo.” “The chief of the massed gods” — has the Lord (adhipati) of the never-wearying immortals, [who are] massed [together] because [His glory] cannot be experienced one by one (tanit-taṉi), entered her? To you, attentive (avahita), of eyes like spears — what shall I tell of these things that have befallen her, of the eye-beauty that can make others suffer [as] the suffering I [myself] suffer? — so she says.
+</details>
 </details>

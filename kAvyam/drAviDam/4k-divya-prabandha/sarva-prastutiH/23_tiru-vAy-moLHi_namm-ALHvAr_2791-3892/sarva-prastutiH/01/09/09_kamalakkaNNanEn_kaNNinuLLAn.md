@@ -357,4 +357,22 @@ But don’t your senses stop you from seeing him (being attached to worldly plea
 - *en neRRi uLAnE* – He created the universe according to the karma and let it take care of itself. But he arrived at my forehead, without any expectation to stay here permanently.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The lotus-eyed is within my eye; through His [own] eyes I now see; my five senses gaze made spotless — all of them His form; He who brought forth the lotus-born Ayan, and the eye-in-the-brow Lord [Śiva], and with the pure gods fashioned the world — He is [now] within my forehead. (Kamalakkaṇṇan) The lotus-eyed One, who created the whole universe from Brahmā down to the immovable, entered within my eye; and I too was granted to see Him with my [own] eyes. With His cool, beautiful sacred eyes He looked upon me coolingly, so that all my afflictions (santāpa) departed; and thus with all my other faculties too — hearing and the rest — I was granted to enjoy Him alone.  When  this  boundless  bliss  (nirvṛti)  became agreeable to me, He then stood within my forehead, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The lotus-eyed Lord is within my eyes; I behold Him through His own eyes. My five senses, looking without impurity, are His body. Having brought forth the lotus-born Brahmā, the three-eyed Rudra, and the pure gods, and made all the worlds, He has entered my forehead.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the ninth verse he declares that the Lord, creator of all, has come and stood within his forehead.
+
+**Vyākhyāna:** “I behold ...”: I too see Him, as He graciously looks upon me to make me pure and fit to behold Him. On seeing His divine beauty, even my senses became obedient to Him as though they were His body. “Brahmā of the lotus ...”: He brought into being Brahmā, the pre-eminent one seated upon the lotus, together with Rudra who bears an eye in his forehead, and created all worlds together with the gods in whom *sattva* predominates.
+</details>
 </details>

@@ -283,4 +283,9 @@ See nampiLLai‘s vyAkyAnam.
 - *enakku ini yAr nigar nIL nilaththE* – Across this expansive earth, is there anyone matching me? Here, he is not considering anyone in paramapadham; since there is no one who can sing verses in praise of emperumAn, AzhwAr is asking “for me who can serve emperumAn through my verses right in this material world, is there any match?”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மனப்பரிப்போடு அழுக்கு மானிட சாதியில் தான் பிறந்து தனக்கு வேண்டுருக் கொண்டு தான் தன சீற்றத்தினை முடிக்கும் புனத்துழாய்முடி மாலை மார்பன் என்னப்பன் தன் மாயங்களே நினைக்கும் நெஞ்சுடையேன் எனக்கினியார் நிகர் நீள்நிலத்தே ! Verse. Born [himself] in the human kind, [seat of] agitation of mind and filth; taking for himself the forms he wills; and himself bringing his [righteous] wrath to its end — my Father of the breast [decked] with the garland of field-grown tuḷasī, of the tuḷasī-crown: I, who have a heart that thinks [only] of his wonders — who is my equal, now, in [all] the wide earth? Commentary. (மனப்பரிப்போடு) The Lord — [being] one whose heart's-wish is the accomplishing of what those who bow to him desire (praṇata-jana-samīhita-nirvartanaviṣaya-manoratha) — came and was born in the human kind, the seat of every fault (aśeṣadoṣāspada-manuṣya-jāti), with a divine form uncommon to it (svāsādhāraṇa-divya-rūpa); and, holding audience (āsthāna) with the forms he loves, the two-armed and four-armed and the rest (svābhimata-dvi-caturbhujādi-rūpa), wrought the destroying of the hostile, and [so] became one whose heart's-wish is fulfilled (paripūrṇa-manoratha) — I, who possess the great treasure (mahā-nidhi) that is a heart thinking [only] of the wondrous divine deeds of the Lord, decked with the garland of most fragrant tuḷasī (atiparimaḷatuḷasī-mālālaṅkṛta): is there, in this world, any blessed one (dhanya) [to equal] me? — so he says.
+</details>
 </details>

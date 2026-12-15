@@ -222,4 +222,9 @@ See nampiLLai‘s vyAkyAnam.
 - *Ana idaththum* – Still, he desired my heart and this town thirukkadiththAnam as his native/hereditary abode.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தான நகர்கள் தலை சிறந்தெங்கெங்கும், வானிந் நிலம் கடல் முற்றுமெம் மாயற்கே, ஆன விடத்துமென் நெஞ்சும் திருக்கடித் தான நகரும், தனதாயப் பதியே. Verse. Though the sky, this earth, and the whole sea everywhere be foremost among [his] holy cities and all belong to our Māyaṉ [wondrous Lord], even so, my heart and the city of Tirukkaṭittāṉam are his own inherited abode. Commentary. (தான நகர்கள்) Having thus relished Tirukkaṭittāṉam, [the Āḻvār] speaks further of the good [the Lord] has graciously done toward himself. "You have said that your heart and Tirukkaṭittāṉam are Emperumāṉ's abode. But are not the sky, this earth, and the whole sea his abode as well?" [If it be asked:] Even so, my heart and Tirukkaṭittāṉam are for him the sacred city he holds as his own by birthright (piṟandu-uḍaiya tiru-nagari), so he says.
+</details>
 </details>

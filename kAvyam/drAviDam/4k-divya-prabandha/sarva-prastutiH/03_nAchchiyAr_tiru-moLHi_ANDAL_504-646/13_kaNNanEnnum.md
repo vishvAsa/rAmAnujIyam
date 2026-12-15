@@ -548,6 +548,28 @@ Oh mothers! I am in the presence of kaNNan who is a dark, but an esteemed God. I
 ओ अम्मलारा!  नेनु भगवत्स्वरूपुडैन नल्लनि आ कृष्णुडि सान्निध्यमुलो उन्नानु. पुंडुपैन कारं चल्लिनट्लु नाकु सलहालिच्चि अला दूरंगा उंडि नन्नु चिकाकु पॆट्टे बदुलु, आडपिल्लल मनोवेदन तॆलियनि आ कृष्णुडु नडुमुन धरिंचि उन्न पच्चनि दिव्यमैन वस्त्रान्नि तॆच्चि नन्नु विसिरिते ई विरहवेदन बाद मायमौतुंदि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I lie here having become accustomed to the vision of the dark divinity called Kṛṣṇa. Do not stand outside and speak of His beauty, like pouring sourness into a wound. Bring the yellow-colored garment from the waist of that great Lord who does not understand a woman's anguish, and fan me with it so that my torment may cool.
+
+**English Translation of the Commentary**
+
+She begins with **“the dark deity called Kṛṣṇa.”** The expression combines familiarity and transcendence. He is the Kṛṣṇa of intimate cowherd līlā, yet He is *deivam*, the Supreme Person. His dark form has become so habitual to her inner sight that every attempt to think elsewhere returns to it.
+
+Her relatives praise that form. Ordinarily such praise is the greatest medicine, but now it is **like putting sour liquid into an open wound**. The commentary explains that the defect lies neither in His beauty nor in *guṇa-kīrtana*. The timing is wrong. Words intensify an image whose physical absence is already unbearable.
+
+**“Do not speak from outside.”** They stand outside the experiential enclosure created by her love; they speak *about* Him while she is consumed *by* Him. Instead of description she wants an object actually bearing His contact.
+
+The first remedy is His **pītāmbara**, the yellow garment worn at His waist. It has embraced the very body she longs to embrace. If they bring it and fan her, the breeze passing through it will carry the touch, fragrance, and association of His body. The commentary treats this as *sambandha-bala*: an object connected with Him is precious because that connection renders it an extension of His presence.
+
+She calls Him **“the great One who does not know a woman's suffering.”** This is a *praṇaya-roṣa* accusation, an angry intimacy. The omniscient Lord cannot literally be ignorant; she means His conduct makes it appear that He has never experienced or understood the special bodily anguish of separation. The charge is sharpened precisely because earlier she cited Rāma's suffering for Sītā. “If You know separation, why do You leave me so?”
+
+---
+</details>
 </details>
 ## ०२ पालालिलैयिल् तुयिल्
 
@@ -804,6 +826,28 @@ I am caught in the web of that supreme entity who mercifully lay on the tender b
 चिन्न शिशुवु रूपंलो लेत मर्रि आकुपै पडुकॊनि उन्न आ महोन्नतुडि वललो नेनु चिक्कुकुन्नानु. सूदुलला नन्नु गुच्चुकुंटुन्न मी माटलु आपंडि. दानि बदुलु, तिरुक्कुडन्दै लो शयनिंचि उन्न पशुकापरि कृष्णुडु धरिंचिन अंदमैन चल्लनि ताजानैन तुळसि मालनु तॆच्चि ना मॆत्तटि शिरोजालपैन अलंकरिंचंडि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I have been caught in the net of the Supreme One who slept upon the banyan leaf. Do not speak whatever comes to mind, like stitching me with a spear. Bring the dark, cool tulasī of the pot-dancing cowherd who herded the cattle with a staff and who reclines at Kuḍandai, and place it upon my thick, flowing hair.
+
+**English Translation of the Commentary**
+
+The Lord is first recalled as the infant on the **banyan leaf at cosmic dissolution**. The immeasurable universe lay within Him while He appeared as a tiny child. The commentary uses the image to join *paratva* and *saulabhya*: the Supreme Lord becomes visually and bodily approachable.
+
+Āṇḍāḷ says she is **caught in His net**. The net consists of His form, līlās, words, qualities, and the relation by which she belongs to Him. There is no desire to escape the Lord Himself; the pain comes from being caught by love while denied the captor's physical presence.
+
+Her relatives' indiscriminate words are like **sewing with a spear**. Every additional recollection pierces and fixes the wound more firmly. They must stop verbal treatment.
+
+She asks instead for His **cool, dark tulasī**. This is not any tulasī but the garland associated with the Kṛṣṇa who tended cattle with a staff, danced with pots, and reclines in the temple at Kuḍandai. The commentator lets multiple manifestations converge: cowherd, dancer, reclining arcā-Lord. The same Supreme Person is present through all.
+
+Place that tulasī **upon her hair**. The hair is part of bridal adornment, now disordered by separation. Tulasī that has rested on His body will restore not merely physical coolness but relational order: His worn ornament becomes hers, joining the two through shared contact.
+
+---
+</details>
 </details>
 ## ०३ कञ्जैक्काय्न्द करुविल्लि
 
@@ -1057,6 +1101,30 @@ I am in disarray having been pierced by the glance like arrow, with wings, of ka
 कंसुडिनि वधिंचिन विशाल बाणालनु पोलिन कनुबॊम्मलुन्न कृष्णुडु, चूपुल बाणालतो नन्नु गायपरचाडु. मनंदरिकी भिन्नमैनवाडु, ऎंतो विशिष्टत कलिगिन आ ऎंबॆरुमानुडु, “भयपडवद्दु” अनि अनट्लेदु. आ ऎंबॆरुमानुडु तानु धरिंचिन वनमालनु, ए  मोसपोकुंडा कृपतो इस्ते, दयचेसि दानिनि तीसुकुवच्चि ना छातीपै चुट्टंडि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The dark creeper who destroyed Kaṃsa has shot through my heart with the prison-bar/arrow of His sidelong glance; pierced and burnt, I lose my stability and waste away. That one will not even say, “Do not fear.” If He will honestly give the forest-garland that adorned His chest, bring it and roll it upon my breast.
+
+**English Translation of the Commentary**
+
+Kṛṣṇa is a **dark creeper**, supple, beautiful, and irresistible, yet He is also the destroyer of Kaṃsa. The warrior who kills tyrants conquers Āṇḍāḷ through nothing more than a **sidelong glance**.
+
+The commentary unfolds the wordplay of the glance as a weapon and a prison-bar. His eye both pierces the heart and confines the one struck. She has been penetrated inwardly; bodily stability therefore collapses outwardly.
+
+He does not say even **“añcēl—fear not.”** This is the minimum protective formula expected from the refuge-giving Lord. The charge is again against apparent conduct, not His essential compassion. A single reassuring word could sustain her, but the absent beloved leaves the wound without verbal salve.
+
+The requested medicine is the **vana-mālā**, the forest-garland that has actually adorned His chest. She adds **“if He gives it without deceiving me.”** Because promises and delays have already produced anguish, even the gift must be real, not another deferred assurance.
+
+If it comes, the women should **roll it upon her chest**. The garland has lain against His chest; by placing it upon hers, contact with Him is transmitted from body to body. The remedy therefore enacts the union that remains unavailable directly.
+
+The commentary reads such contact through the logic of service: what has served His body becomes supremely worthy, and the devotee seeks to receive that *śeṣa* as grace. The erotic image and the sacramental value of His remnants are inseparable.
+
+---
+</details>
 </details>
 ## ०४ आरेयुलहत्ताऱ्ऱुवार् आयर्
 
@@ -1297,6 +1365,30 @@ kaNNan is like a black bull who robbed the entire place of thiruvAyppAdi (SrI gO
 
 नल्लटि वृषभमुनु पोलिन कृष्णुडु  तिरुवाय् प्पाडि (श्रीगोकुलं) मॊत्तान्नि दोचुकुनि अनुभविंचाडु. नन्नु हिंसिंचि बलहीन परचिनवाडु, वेदनकु गुरिचेसि नन्नु ओदार्च गलिगे वाडु कूडा आतडे. (“मेमंदरं इक्कड उन्नामु; नीकु एमि कावालि?” अनि अम्मलु अडिगारु) ऎंत तागिना दाहं तीरनटुवंटि आतडि दिव्य नोटिलोनि तेनॆ लांटि रसान्नि ना कोसमु तीसुकुरंडि,  ना निरुत्साहान्नि तॊलगिंचगलिगिनदि, ना शरीरान्नि वाडिपोव्वनि आ मकरंदान्नि नाकु तागिंचि नन्नु संतृप्ति परचंडि.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Who in this world can console me? I lie exhausted and broken by the trampling of the dark bull who roams Āyppāḍi and steals and eats. Bring the moisture that has flowed from the nectar-mouth of that insatiable nectar-like One; before it dries, make me drink it and remove my weariness.
+
+**English Translation of the Commentary**
+
+Her question **“Who can console me?”** excludes every ordinary physician. The disease is caused by the one dark bull of Āyppāḍi—the vigorous, independent Kṛṣṇa who steals butter and the hearts of the cowherd women. Being “trampled” by Him means being overpowered by His beauty, play, and sovereign desire.
+
+The repeated language of being crushed, loosened, and broken marks the bodily extent of separation. She is no longer asking for an abstract insight. The body requires a substance from His body.
+
+That substance is the **moisture from His mouth**, which she calls nectar because He Himself is inexhaustible nectar. Earlier she questioned Pāñcajanya about the taste and fragrance of those lips; now she asks directly for what has issued from them.
+
+**“Before it dries.”** The immediacy matters. A relic whose living warmth and moisture remain most closely reproduces direct contact. The commentator does not shy away from the intimacy: the lover seeks His saliva as life-restoring nectar.
+
+At the devotional level this is the extremity of desire for **bhagavad-ucchiṣṭa**, what remains from the Lord and is sanctified by direct contact. What the world might consider bodily residue is to her medicine superior to celestial amṛta because it belongs to Kṛṣṇa.
+
+Let them make her drink it and remove her fatigue. The Lord's mouth is both the source of words that promise protection and the source of this nectar; if His spoken reassurance is absent, let at least the physical nectar reach her.
+
+---
 </details>
 </details>
 ## ०५ अऴिलुम् तॊऴिलु
@@ -1570,6 +1662,28 @@ kaNNan is a great person who will not manifest his divine form, whether one crie
 कृष्णुडु तननु पूजिंचिना, तन कोसमु क्षोबिंचि क्षीणिंचिना, तानु दर्शनमु इव्वडु, “भयपडकुमु” अनि कूडा अननि गॊप्पवाडु. आतडु  इक्कडिकि वच्चाडु, मुंदु वॆनुक नन्नु चुट्टुमुट्टाडु, नन्नु गट्टिगा कौगिलिंचुकुन्नाडु. अय्यो! इदि केवलमु ना भ्रम.  नॆमलि ईकलतो चेसिन गॊडुगु मादिरिगा गोवुल वॆनुक निलबडि उन्न कृष्णुडि मुरलि रंध्राल नुंडि चिट्लिन तेनॆ जल्लुलनु तीसुकुरंडि. ना मुखं मीद आ नीटि बिंदुवुलनु रासि नन्नु चल्ल परचंडि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+That one neither shows His form to my crying and worship nor says, “Do not fear.” Unless He comes, embraces me, immerses Himself in me, enters and surrounds me, and does not depart, bring the moisture from the holes of the flute that the Tall Lord plays as He comes behind the herds through the leafy groves, and rub it upon my face to cool me.
+
+**English Translation of the Commentary**
+
+Tears and worship have failed to produce visible response: **He does not show His form; He does not say “fear not.”** She therefore states the full cure without euphemism—He must come and embrace so completely that separation cannot reassert itself.
+
+The verbs accumulate: embrace, plunge into, enter, surround, remain. The commentary sees here the desire for total mutual possession, the bridal analogue of the soul's complete belonging to the Lord. Partial or momentary contact would not answer a disease caused by repeated disappearance.
+
+If He will not yet come personally, there is another direct-contact substance: **the moisture from the holes of His flute**. The flute receives His breath and touches His lips continuously. It is therefore a privileged object, comparable to Pāñcajanya in the earlier decad.
+
+The scene is the cowherd Lord returning behind the cattle through leafy groves, filling the air with music. His breath passes through the flute and becomes sound; condensation at its holes has thus been touched by mouth and breath. Let them bring that water and **rub it on her heated face**.
+
+The commentary again reverses ordinary value. Water from a flute-hole is physically trivial; because of Kṛṣṇa-sambandha it becomes a cooling medicine that no independent substance can equal.
+
+---
+</details>
 </details>
 ## ०६ नडैयॊन्ऱिल्लावुलहत्तु नन्दकोपालन्
 
@@ -1837,6 +1951,28 @@ In this world where all the boundaries have been crossed, I was tortured so much
 श्रीयः पति (श्री महालक्ष्मि भर्त), स्वार्धपरुडु, कृपाहीनुडैन आ नंदगोप तनयुडि कारणंगा,  अन्नि हद्दुलु दाटि ई प्रपंचंलो अनेक रकालुगा हिंसिपबड्डानु नेनु, कॊंचॆं कूडा कदललेक, पूर्ति शक्तिहीनमै उन्नानु. आ निर्लज्जुडैन कृष्णुडि दिव्य पादालु नडयाडिन मट्टिनि सेकरिंचि ना शरीरंपै पूयंडि, ना प्राणमु दक्किंचंडि.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+In this world without proper justice, by that cruel, hard Tirumāl called the son of Nandagopa I have been seized and allotted my share of torment, so that I cannot even move from side to side. Bring the dust from the footprints where that rogue has trodden and smear it over this body from which the life refuses to depart.
+
+**English Translation of the Commentary**
+
+She calls the world **“without a proper course/justice”** because such a thing is allowed to happen: the Lord famed as protector becomes, in the lover's experience, the source of intolerable torment. The statement is *praṇaya-kopa*, not a metaphysical denial of dharma.
+
+The culprit is **Nandagopa's son**, deliberately described through His cowherd intimacy rather than distant majesty. She calls Him cruel because His very accessibility made love possible and His absence then made that love painful.
+
+She has received a **share of crushing pain** so complete that she cannot turn even from one side to another. Yet life perversely remains in the body. Death would end the immediate sensation; the life that belongs to Him refuses to depart without His permission.
+
+The medicine is now lower than garment, garland, mouth-water, or flute-moisture in ordinary hierarchy but higher in the devotee's valuation: **dust from His footprints**. His feet have trodden it. Smear that dust over the whole body.
+
+The commentary naturally connects this with reverence for *pāda-dhūli*, dust sanctified by the Lord's feet. The body that cannot obtain His direct foot-touch may at least receive the earth that received it. Once again sambandha, not material composition, determines value.
+
+---
+</details>
 </details>
 ## ०७ वॆऱ्ऱिक्करुळक्कॊडियान् तन्
 
@@ -2093,6 +2229,28 @@ In this world where the order of emperumAn, who has garuda as his victorious fla
 गरुड ध्वजमु कलिगि उन्न आ ऎंबॆरुमानुडि आदेशान्नि दाटेवारु ई प्रपंचंलो ऎवरू लेरु, आतडि तल्लि अयिन यशोद आतडिकि भयमु भक्तुलु लेकुंडा पॆंचिंदि. अतनु ऒक, चेदु वेप पंडु वलॆ ऎव्वरिकी ऎलांटि फलितमु लेकुंडा अय्याडु. कल्प वृक्षपु कॊम्मल वंटि यौवनस्थुडैन ऎंबॆरुमानुडि भुजालतो ना स्थनमुलनु बंधिंचंडि, आयन तप्पा मरॊकरिनि इष्टपडे ऎलांटि दोषं वाटिकि अंटदु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+In this world over which the victorious Garuḍa-bannered One moves supreme, the mother who bore me gained only a useless thing and raised it like a bitter neem. Press and bind these faultless breasts in embrace against the young Lord's beautiful, bamboo-like shoulders, so that the defect of their being separated may be removed.
+
+**English Translation of the Commentary**
+
+The Lord bears the **victorious Garuḍa banner**, sign of supreme kingship and swift movement. In His world Āṇḍāḷ nevertheless remains unjoined. She therefore speaks bitterly of her own birth: her mother raised her only for a life that has not reached its intended fulfillment.
+
+The comparison with **neem** conveys bitterness. A daughter whose feminine maturity cannot attain the one for whom it exists seems, in the heroine's anguish, to have been reared without fruit.
+
+She immediately clarifies that there is no inherent defect in her breasts: they are **“faultless.”** Their only *kuṟṟam*, defect, is relational—being apart from the Lord's shoulders. The cure is therefore not mutilation or rejection of the body but placing the body in its proper relation.
+
+His shoulders are compared to beautiful bamboo: strong, smooth, youthful, made for embrace. She asks the women to **press her against them and bind the embrace tightly**. The language is intentionally forceful because weaker remedies have failed.
+
+The commentator understands this as the culmination of the body-contact remedies. Garment and garland transmit His touch indirectly; here she asks for direct contact. The servant-body reaches its purpose only when used in relation to its Lord.
+
+---
+</details>
 </details>
 ## ०८ उळ्ळेयुरुहिनैवेनै उळळोविलळोवॆन्नाद
 
@@ -2340,6 +2498,30 @@ He is not asking “Is she alive or is she dead?“ about me who is existing wit
 
 गायालतो करिगिपोयिन मनसुतो उन्न ना गुरिंचि ऒक्कसारैना “आमॆ बतिके उंदा लेक मरणिंचिंदा?” अनि इंतवरकु आयन अडग लेदु. अतनु ना आस्तिनंता काजेशाडु. नाकु इंत बाधनु कलिगिंचिन आ कृष्णुडिनि ऒक वेळ नेनु चूसिनट्लयिते, नेनु ई पनिकिरानि स्थनमुलनु पॆलिकि आतडि छातीपै विसिरेस्तानु. ना वेदन कॊंचं तग्गुतुंदि.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I melt and waste away within, yet that plundering, burning mischief-maker Govardhana does not even ask whether I exist or not. If I see Him, I will tear away from the root these breasts that serve no purpose, fling them upon His chest, and so extinguish my burning anguish.
+
+**English Translation of the Commentary**
+
+This is the decad's most violent expression of frustration. She melts internally while Kṛṣṇa does not appear even to inquire, **“Is she alive or not?”** The one who steals everything is called a **plundering fire and mischief-maker**.
+
+“Govardhana” evokes the protector who held the mountain above helpless cowherds. The irony is deliberate: the famous protector does not seem to protect her. His former act is therefore used as an accusation against present delay.
+
+Her breasts, which in the previous verse were called faultless, are now said to have **no usable fruit** because they remain separated from His chest. The apparent contradiction is resolved by the commentary: intrinsically they are proper; deprived of their proper Lord-directed function they are useless to her.
+
+The imagery of tearing them out **from the root** and throwing them on His chest is the extremity of exclusive belonging. She does not wish to give them to another, nor merely discard them. Even in destructive anger she sends them to Him. The organ whose nonfulfillment causes pain is returned to the Owner.
+
+The commentary reads the speech as hyperbolic *viraha-vākya*, revealing a theological point rather than prescribing bodily harm. She has no independent use for any faculty or part of herself. If it cannot serve Him in the desired mode, its separate possession is intolerable.
+
+**“I will extinguish my fire.”** Whether by embrace or by surrendering the very source of embodied longing to His chest, the anguish can end only in Him. There is no second destination.
+
+---
 </details>
 </details>
 ## ०९ कॊम्मै मुलैहळिडर्
@@ -2593,6 +2775,28 @@ Instead of engaging in a private servitude for kaNNan with my well risen, stout 
 
 बागा ऎदिगिन, बलिष्टमैन ना स्थनमुलतो कृष्णुडिकि ई जन्मलोने अंतरंग सेव चेयुटकु बदुलु, वेरे चोटिकि वॆळ्लि तपस्सु चेयडंलो अर्थमेमुंदि? तन भक्तुलनु आलिंगनमु चेसुकॊनुटकु मात्रमे उन्न आतडि दिव्य वक्ष स्थलमुतो नन्नु आप्यायततो आयन आलिंगनं चेसुकुंटे बावुंटुंदि. ऒक रोजु नन्नु अतडु चूसि, “नुव्वु नाकु अक्कर लेदु” अनि चॆप्पिना सरे, इंका बावुंटुंदि.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+To remove the distress of these swelling breasts, if I do not perform at least one small service to Govinda in this very birth, what use is some austerity I might go and perform hereafter? Even if He will not unite me with His righteous, beautiful chest, it would be very good if, at least one day, He would look into my face, speak the truth, and give me a clear answer.
+
+**English Translation of the Commentary**
+
+After the extreme speech of the previous verse, the tone becomes piercingly modest. Her central desire is summarized as **one small service—kuṟṟēval—to Govinda** in this very birth. Bridal union is interpreted as service, not autonomous sensual gratification.
+
+Why postpone fulfillment to another birth through austerities? A future discipline undertaken to obtain what belongs to her nature now would be a strange exchange. The commentary emphasizes the immediacy of *kainkarya*: service to the present Lord is the end, not a reward purchased by later effort.
+
+She is willing even to reduce the request. Ideally He would place her against His **true, auspicious chest**, the chest eternally adorned by Śrī. But if He will not, let Him at least appear once, look directly at her face, **speak truth**, and give a definite answer.
+
+The demand for *meymmai*, truth, recalls the earlier anxiety over promises. Uncertainty is itself torment. If He intends union, let Him say so; if not, let Him face her and speak. The commentary notes the intimacy of asking the Supreme Lord for an answer as one lover asks another, while simultaneously grounding the request in His intrinsic *satyatva*.
+
+Even a refusal spoken face-to-face would be “very good” compared with disappearance, because His visible face and true word would restore relation. This is the humility of one who values contact with Him above the form in which her own desire is satisfied.
+
+---
 </details>
 </details>
 ## १० अल्लल् विळैत्तपॆरुमानै
@@ -2866,6 +3070,50 @@ ANdAL has eye brows which have defeated bow \[in their beauty and curved appeara
 
 विल्लुनि कूडा ओडिंचिन कनुबॊम्मलु, अद्भुतमैन लक्षणालनु कलिगि उन्न आंडाळ्,  श्रीविल्लिपुत्तूर्कि नायकुडैन पॆरियाळ्वार्ल दिव्य कुमार्तॆ.  श्री गोकुलंलो अल्लरि चेष्थितालतो ऎन्नो लीललु आडि श्री गोकुल दीपमु अनि पेरु तॆच्चुकुन्न कृष्णुडिपै आमॆ करुणतो संकलनं चेसिन ई पाशुरालनु पाडे सामर्थ्यं उन्नवारिकि ई संसार सागरमुलो दुःखालु उंडवु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The great Kōtai, daughter of Viṭṭucittar, the complete one of Villiputtūr, her bow-like eyebrows wasted by longing, greatly desired the Lord who caused her distress, the ornament-lamp of Āyppāḍi, and uttered these words of yearning. Those able to praise them will not sink in the ocean of suffering.
+
+**English Translation of the Commentary**
+
+The Lord is paradoxically called both **the One who caused distress** and **the ornamental lamp of Āyppāḍi**. His beauty, accessibility, and relation are the cause of her love; His absence is therefore the cause of pain. Yet the pain cannot make Him cease to be the sole light.
+
+Āṇḍāḷ is again located within **Viṭṭucittar's** lineage. Even the most intense bodily language of the decad remains the speech of the ācārya's daughter. The commentary refuses any separation between her bridal mysticism and the Śrīvaiṣṇava structure of sambandha.
+
+Her eyebrows, naturally curved like a bow, have lost their former fullness through longing. The body itself records the history of *viraha*. Nevertheless she **greatly desires** precisely the One responsible for that state, because no other object could ever become her end.
+
+Those who praise these words will **not sink in the ocean of suffering**. The verse does not promise absence of all emotional intensity; it promises that participation in her exclusive Lord-directed longing becomes a path beyond saṃsāric sorrow. The suffering described is transformed into instruction in *ananya-bhogyatva*, *śeṣatva*, and longing for direct *kainkarya*.
+
+---
+
+**Conclusion to the Thirteenth Tirumoḻi**
+
+The movement of this decad is from speech **about** Kṛṣṇa to substances **touched by** Kṛṣṇa, and finally to Kṛṣṇa Himself. The yellow garment, tulasī, forest-garland, nectar-mouth water, flute moisture, and foot-dust are all valued according to one principle: contact with the Lord confers a power that generic resemblance or verbal praise no longer supplies.
+
+At the peak of separation even these intermediaries become insufficient. Her body asks for His shoulders and chest, or at minimum His face and truthful word. The next and final decad answers this trajectory not with another messenger or relic but with the report of **direct sight in Vṛndāvana**.
+
+# Fourteenth Tirumoḻi — **Paṭṭi Mēyntōr Kāṟēṟu** / The Vision at Vṛndāvana (637–646)
+
+**Avatārikā**
+
+The commentary introduces the final decad by looking back over the architecture of Āṇḍāḷ's two works. *Tiruppāvai* and *Nācciyār Tirumoḻi* are treated as mutually illuminating expositions of the soul's means and end. In *Tiruppāvai*, Āṇḍāḷ gathered the cowherd girls and made explicit the fundamental orientation toward Nārāyaṇa: He alone is the ultimate refuge and the service rendered to Him is the desired fruit. The prayer **“oḻivil kālam ellām uḍanāy manni vaḻuvilā aḍimai”**—unceasing, faultless service in His company—is the horizon in which all the later bridal longing is to be understood.
+
+The commentary connects this with the *Dvaya*: Śrīman Nārāyaṇa is both the one to be attained and the one through whom attainment occurs. The limbs of surrender—recognition of helplessness, rejection of what opposes Him, resolve for what pleases Him, confidence in His protection, and self-offering—are not independent techniques that produce Him by their own force. They articulate the dependent soul's orientation to the already-sufficient Lord, under the mediating grace of Śrī. Āṇḍāḷ's earlier speech, vows, messengers, and even her extreme *viraha* are therefore read within the structure of *prapatti*, not as autonomous means competing with Him.
+
+The commentator then recapitulates the course of *Nācciyār Tirumoḻi*. Love rose beyond endurance; she appealed first to Kāma only as an emotional device directed toward Kṛṣṇa, sought auspicious signs in *kūṭal*, commanded the cuckoo, experienced the dream-marriage, questioned Pāñcajanya, sent clouds as messengers, suffered from every natural resemblance to Him, rested in Periyāḻvār's *ācārya-sambandha*, demanded to be carried to His līlā-places, and finally asked for objects made potent by bodily contact with Him. At each stage the inadequacy of substitutes became clearer. The beloved Himself, not a sign of Him, is the completion demanded by the soul's nature.
+
+The preceding decad reached an extreme: if no lesser remedy would suffice, let there be direct bodily union, or at least His face and truthful word. The commentary says that the Lord too cannot indefinitely endure the devotee's mature hunger. The love of the two is mutually intensified: her need for Him and His desire to receive His servant meet. What had appeared an ocean of separation becomes small when the moment of conjunction arrives.
+
+The final decad is therefore not another lament addressed to an absent Lord. Its dramatic form changes. Some companions ask people returning from the region: **“Have you seen Him?”** Those who have seen answer again and again, **“We saw Him in Vṛndāvana.”** The refrain is the resolution of the entire Prabandha. The Lord who was sought through signs, dreams, messengers, places, and contact-remnants is now reported as directly visible in the landscape of His most intimate cowherd līlā.
+
+The commentator dwells on Vṛndāvana because there His supreme status does not obstruct free play. In Paramapada the nityas know His majesty; in Ayodhyā or Dvārakā royal order remains visible; in Vṛndāvana the Supreme Person freely herds cattle, steals, plays, sweats, lies, jokes, and allows Himself to be surrounded by those who love Him. The fullness of *saulabhya* and *sauśīlya* makes that place the proper stage for the culmination of Āṇḍāḷ's longing.
+
+---
 </details>
 </details>
 

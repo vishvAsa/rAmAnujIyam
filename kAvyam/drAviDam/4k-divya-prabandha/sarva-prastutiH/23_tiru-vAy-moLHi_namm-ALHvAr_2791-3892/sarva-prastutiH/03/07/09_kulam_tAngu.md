@@ -289,4 +289,38 @@ What strength/identity they have which makes them also desirable \[for AzhwAr\]?
 - AL enRu – AzhwAr says that the servitors of those who consider “serving him with true knowledge is the goal” are my lords. Taking shelter under the one who has the best conduct (of being the servitor) is the only aspect that is required. They are even more desirable than emperumAn himself.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Even if they be fallen below [all] the four clan-bearing castes, the very lowest of the low outcastes (caṇḍāḷa) without any goodness whatsoever — those who, [saying] “I am a servant to the jewel-hued Lord of the discus borne on his right,” have mingled [with him] in their hearts: the servants of those servants are our masters (aḍigaḷ). Commentary. (Kulam) Those who resort [to him] with this alone for their purpose — to render service to the jewel-hued Lord of the discus borne on his right — even if they be ever so low by birth, conduct, and the rest (jātyācārādi), their servants are our masters (svāmin) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+குலந்தாங்குசாதிகள்நாலிலும் கீழிழிந்து* எத்தனை
+நலந்தானிலாத சண்டாளசண்டாளர்களாகிலும்*
+வலந்தாங்குசக்கரத்தண்ணல் மணிவண்ணற்காளென்று*உள்
+கலந்தாரடியார்தம் அடியார் எம்அடிகளே.
+
+**IAST-style transliteration**
+
+kulantāṅkucātikaḷnālilum kīḻiḻintu* ettaṉai
+nalantāṉilāta caṇṭāḷacaṇṭāḷarkaḷākilum*
+valantāṅkucakkarattaṇṇal maṇivaṇṇaṟkāḷeṉṟu*uḷ
+kalantāraṭiyārtam aṭiyār emaṭikaḷē.
+
+**English translation of the pāsuram**
+
+Even if they fall below all four inherited classes and have no worldly distinction whatsoever, and are counted as lower even than those considered outcast, the servants of those whose hearts are united in declaring, “We belong to the gem-hued Lord with the discus in his right hand,” are our revered masters.
+
+**English translation of the commentary — Avatārikā**
+
+Those who serve persons that have entered into servitude through beholding the beauty of his hand bearing the divine discus are my masters.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Below the four classes that maintain lineages”: even if a person is placed below all four birth-classes beginning with Brahmins, without recognized worldly standing, and is considered degraded in comparison even with those who themselves are deemed outcast—just as, within the source’s conventional hierarchy, outcasts are called inferior to Brahmins—this has no bearing on the present point. “The Lord bearing the discus”: his divine complexion removes weariness and he holds the discus beautifully at his right side. By that beauty he draws all into service. Those for whom being his servant is the sole goal, and the servants belonging particularly to them, are my own masters.
+</details>
 </details>

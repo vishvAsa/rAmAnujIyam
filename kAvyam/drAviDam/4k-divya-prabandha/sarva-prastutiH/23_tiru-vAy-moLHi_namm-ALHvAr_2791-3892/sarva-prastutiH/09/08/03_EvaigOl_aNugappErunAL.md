@@ -236,4 +236,9 @@ See nampiLLai‘s vyAkyAnam.
 - *navai il thirunAraNan* – nArAyaNa who is SrImAn and who has no defects such as being difficult to attain etc. One who has arrived and is easily approachable in thirunAvAy along with pirAtti who is the cause for his easy approachability. While emperumAn is present in the great assembly in thirunAvAy, I don’t know, when I, who desired in thiruvAimozhi – 2.3.10 “*adiyArgaL kuzhAngaLai udan kUduvadhu enRu kolO*” (When will I be amidst the nithyasUris?), will reach in that divine assembly?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எவைகொல் அணுகப் பெறுநாள் என்றெப்போதும் கவையில் மனமின்றிக் கண்ணீர்கள் கலுழ்வன் நவையில் திருநாரணன் சேர் திருநாவாய் அவையுள் புகலாவது ஓர் நாள் அறியேனே. Verse. "When shall be the days I obtain to draw near?" — [thinking] so always, with a mind not forked [in two], I weep [my] tears. Tirunāvāy, where the flawless sacred Nārāyaṇa abides — the day I might enter within that assembly (avai), I do not know. Commentary. (எவைகொல்) "When shall I obtain to draw near Tirunāvāy?" — [thinking] so always, my mind fixed on that alone (tad-eka-citta), tears streaming, I [wait]; the day I might go and enter — into his divine assembly (divya-pariṣat), in Tirunāvāy where the sacred Nārāyaṇa, the opposite of all to be shunned (heyapratyanīka), abides — I do not know [when it is] — so he says.
+</details>
 </details>

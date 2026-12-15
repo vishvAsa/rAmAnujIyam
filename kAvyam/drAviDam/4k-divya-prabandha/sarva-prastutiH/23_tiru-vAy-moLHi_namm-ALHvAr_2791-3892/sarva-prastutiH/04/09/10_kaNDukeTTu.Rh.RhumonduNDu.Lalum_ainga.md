@@ -289,4 +289,32 @@ See nampiLLai‘s vyAkyAnam.
 By saying “*ondodiyAL thirumagaLum nIyumE*“, does it explain the togetherness in nithya vibhUthi (spiritual realm) \[being served with many devotees\]? As AzhwAr himself has said in thiruvAimozhi – 2.3.10 “*adiyArgaL kuzhAngaLai udan kUduvadhu enRu kolO*” (When will I be amidst the nithyasUris?), and there are other pramANams such as in Siva \[linga\] purANam “*vaikuNtE thu* … *bhakthai: bhAgavathais saha:*” (be along with bhakthas and bhAgavathas). Also, as he said in “*niRpanavum thirivanavum nIyE maRRoru poruLuminRi*” (all immovable and movable objects are your manifestation only) and then said “*kodu ulagam kAttEl*” (don’t show me this cruel world) \[where AzhwAr is saying there are innumerable entities in this material realm but all are pervaded and controlled by bhagavAn\]; similarly when it is said “only pirAtti and perumAL”, it would imply the \[spiritual\] realm which is fully under the full care of that divine couple. But can emperumAn accept such servitude from AzhwAr in this material realm itself? No, it will be in paramapadham with emperumAn’s distinguished form, as lakshmaNa prayed to SrI rAma in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*bhavAms thu saha vaidhEhyA*” (I want to serve you along with sIthAp pirAtti) and SrI rAma accepted lakshmaNa’s service as requested by him in SrI rAmAyaNam AraNya kANdam 15.7 “*kriyathAmithi mAm vadha*” (lakshmaNa to SrI rAma – order me in what should be done) \[In case of SrI rAma, sIthA and lakshmaNa, they were all present together and so lakshmaNa could serve there as he desired. Here, AzhwAr specifically prays to be freed from this world and engage in kainkaryam in paramapadham, so emperumAn gives him kainkaryam in paramapadham as AzhwAr desired\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கண்டு கேட்டுற்று மோந்துண்டுழலும் ஐங்கருவி கண்டவின்பம், தெரிவரிய அளவில்லாச் சிற்றின்பம், ஒண்டொடியாள் திருமகளும் நீயுமே நிலாநிற்பக், கண்ட சதிர் கண்டொழிந்தேன் அடைந்தேனுன் திருவடியே. Verse. The pleasure beheld [through] the five instruments [of sense] that go about seeing, hearing, touching, smelling, [and] eating; the petty pleasure [of kaivalya], hard to discern, unbounded [in seeming] — [these] I have done with, having beheld the grand [sight] I beheld: [namely,] the sacred Lady (Śrī) of bright bangles, and you [yourself], abiding [together] radiant; [and so] I have reached your holy feet. Commentary. (கண்டு) [If it be asked] “by what was dispassion (vairāgya) born, toward the savours of [sense-]objects (viṣaya-rasa) and toward the savour of the experience of kaivalya (kaivalyānubhava-rasa)?” — Beholding this enchanting (manohara) abiding [seat]: [where there are] the divine consort-ladies, Lakṣmī and the rest (lakṣmyādidivya-mahiṣī-jana), of the sole savour of the eternal, faultless, boundless auspicious qualities  (nitya-nirdoṣa-niravadhika-kalyāṇa-guṇaika-tāna),  fit  for  you  alone (tavaivocita); and the innumerable divine retinue, Śeṣa, Garuḍa the serpent-eater, and the  rest  (śeṣa-śeṣāśanādy-asaṅkhyeya-divya-parijana),  whose  sole  enjoyment  is [rendering] service to you, [they] being by their very nature such that all transmigratory nature is removed from them (svabhāvata eva nirasta-samasta-sāṃsārika-svabhāva); and you [yourself] — forsaking those [attractions of] lordship and kaivalya (aiśvaryakaivalya), so that all the suffering born of living-together with folk averse to you, whose sole enjoyment is that [petty pleasure] (tad-eka-bhoga-tvat-parāṅmukha-jana-sahavāsajanita-duḥkha), might depart, I have reached your holy feet — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கண்டுகேட்டுற்றுமோந்து உண்டுழலுமைங்கருவி
+கண்டவின்பம்தெரிவரிய வளவில்லாச்சிற்றின்பம்
+ஒண்டொடியாள்திருமகளும் நீயுமேநிலாநிற்பக்
+கண்டசதிர்கண்டொழிந்தேன் அடைந்தேனுன்திருவடியே.
+
+**IAST transliteration**
+
+kaṇṭukēṭṭuṟṟumōntu uṇṭuḻalumaiṅkaruvi
+kaṇṭaviṉpamterivariya vaḷavillācciṟṟiṉpam
+oṇṭoṭiyāḷtirumakaḷum nīyumēnilāniṟpak
+kaṇṭacatirkaṇṭoḻintēṉ aṭaintēṉuṉtiruvaṭiyē.
+
+**Verse translation:** The little pleasures tasted by the five instruments—seeing, hearing, touching, smelling, and eating—are immeasurable and hard to classify, yet fleeting. I have set them aside. I have seen the wondrous sight of you and the Lady of the shining bracelets dwelling together; I have attained your sacred feet.
+
+**Commentary — introductory note:** Through exceeding joy he now explicitly states what he has abandoned and what he has attained.
+
+**Commentary — detailed explanation:** There are the enjoyments supplied by the eye, ear, and other senses; and there is the happiness of experiencing the individual self (*ātmānubhava*), which is difficult for worldly people to know. The latter is greater than pleasures of the senses, but remains inferior to the joy of service to the Lord. I have relinquished both. In the eternal realm, no one else can claim independent possession, for all are under the loving ownership of the Lord and the great Lady. I have seen that direct reality, in which they alone are sovereign and present together; and I have attained the sacred feet. “Oṇtoṭi” means a beautiful bracelet.
+</details>
 </details>

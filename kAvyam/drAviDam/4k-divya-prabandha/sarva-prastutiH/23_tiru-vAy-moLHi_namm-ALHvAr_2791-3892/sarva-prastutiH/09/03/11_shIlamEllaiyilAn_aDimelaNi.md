@@ -270,4 +270,11 @@ See nampiLLai‘s vyAkyAnam.
 - *vaigundham …* – Ascending to paramapadham is apt \[sure to go\]. AzhwAr greatly desired to go to paramapadham as said in thiruvAimozhi 9.3.7 “*mAga vaigundham kANbadhaRku Egam eNNum*“; for those who are associated with this pAsuram, it need not be prayed for, but it will occur certainly. The wealth of the father will naturally belong to the son, due to the relationship \[we will inherit whatever AzhwAr attained, as his children/descendants\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சீலமெல்லையிலான் அடிமேல் அணி கோல நீள் குருகூர்ச் சடகோபன் சொல் மாலையாயிரத்துள் இவை பத்தினின் பாலர் வைகுந்தமேறுதல் பான்மையே. Verse. Upon the feet of him whose gracious condescension (sīlam) is boundless — [as its] fair ornament — [is] the word of Caṭakōpaṉ of lovely, spacious Kurukūr: of the garland of a thousand, those who are of the "party" (pāl) of these ten — their mounting to Vaikuṇṭha is [but] their [natural] way. Commentary. (சீலம்)  Those  who  have  any  connection (sambandha) with this Tiruvāymoḻi — which was a sacred ornament (tiru-aṇikalam) for the sacred feet of Tiruvēṅkaṭamuṭaiyāṉ, whose gracious condescension (sīla) is boundless — for them, mounting to Vaikuṇṭha is no marvel (āścarya) [but their due] — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 9 . 4 திருவாய்மொழி ஒன்பதாம் பத்து Ninth Pattu · Decade 4
+</details>
 </details>

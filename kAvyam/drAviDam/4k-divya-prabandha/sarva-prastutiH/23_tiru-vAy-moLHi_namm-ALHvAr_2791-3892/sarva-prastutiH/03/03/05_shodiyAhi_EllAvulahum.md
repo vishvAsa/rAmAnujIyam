@@ -344,4 +344,38 @@ If thiruvEngadamudaiyAn who is (as revealed in thaiththiriya upanishath as “*A
 ऒकवेळ तैत्तिरिय उपनिषत्तु‌लो “आनंदो ब्रह्म” (सर्वोन्नत ब्रह्मये ब्रह्मानंदमु) “रसो वै सः” (अतडु अन्नि रुचुलतो निंडि उन्नावाडु) अनि तिरुवेंगडवासुडिनि वेदमु कीर्तिस्तुंदि. ए अमंगळमुलु लेकुंडा केवलमु शुद्द मंगळ गुणालतो निंडिन अतडिनि मंगळ स्वरूपुडैन ‘सर्वेश्वरुडु’ अनि स्तुतिंचारु. सर्वमू व्यापिंचि सर्व कारकुडिगा पक्षपात रहितुडिगा विचक्षण लेकुंडा आराधिंपबडुतुन्नडु, अंदुलो गॊप्पतनं एमुंदि? अनगा – सर्वकारकुडिगा, सर्वव्यापिगा, अंदरिकी आश्रितुडिगा, अतडि आधिपत्य गुणानिकि, अतडि सरळतकि, माधुर्य गुणानिकि मध्य  साम्यमु लेदु अनि अर्थमौतुंदि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Being Radiance, worshipped by all the worlds — if one says “the primal Form (ādi-mūrti),” can [that] compass [him]? — the nectar of the whole Veda of the Vedic seers, the Lord of faultless-gloried Tiruvēṅkaṭam. Commentary. (Cōtiyāki) Is even his having given himself to me any [special] eminence, if one looks to his own nature? When his qualities of generosity and the rest (audāryādiguṇa) are to be told, must not those very Vedas [themselves] tell them? Is it within our compass? Therefore this Lord of Tiruvēṅkaṭam, thus supremely generous (paramodāra), will grant to you the wealth (sampat) that is service at his holy feet — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சோதியாகி எல்லாவுலகும்தொழும்*
+ஆதிமூர்த்தியென்றால் அளவாகுமோ?*
+வேதியர்முழுவேதத் தமுதத்தை*
+தீதில்சீர்த் திருவேங்டத்தானையே.
+
+**IAST-style transliteration**
+
+cōtiyāki ellāvulakumtoḻum*
+ātimūrttiyeṉṟāl aḷavākumō?*
+vētiyarmuḻuvētat tamutattai*
+tītilcīrt tiruvēṅṭattāṉaiyē.
+
+**English translation of the pāsuram**
+
+If I call the Lord of Tiruvēṅkaṭam the primordial Radiance whom every world worships, is that a sufficient measure of him—the nectar of the whole Veda known to Vedic scholars, the Lord of spotless virtues?
+
+**English translation of the commentary — Avatārikā**
+
+Merely saying that the Lord of Tiruvēṅkaṭam has taken me as his object—is even that enough praise of his nature?
+
+**English translation of the commentary — Vyākhyāna**
+
+“The Radiance whom all worlds worship”: is even such praise an elevation for him who, with utterly singular beauty and auspicious qualities, gave himself for my enjoyment? Since there is none lower than the Āḻvār himself, “all the world” includes him. “The nectar of the whole Veda”: all the Vedas, which are the treasure of those who follow Vedic learning, establish him as their supremely delightful subject. For his goodness to be “free from evil” means that he does not merely possess a virtue of making no distinctions between these or those beings as fit or unfit; impartial acceptance is his very nature.
+</details>
 </details>

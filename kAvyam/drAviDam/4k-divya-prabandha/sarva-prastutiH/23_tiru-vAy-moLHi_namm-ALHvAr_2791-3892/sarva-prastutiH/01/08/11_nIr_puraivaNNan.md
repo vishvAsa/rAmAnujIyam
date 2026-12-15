@@ -392,4 +392,24 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam
 jIyar thiruvadigaLE charaNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The water-hued One — whose glory Śaṭhakōpan [sang] — of the aptly-wrought thousand, these are the ten to ponder. · phala-śruti · (Nīrpurai) This Thiruvāimozhi has spoken, just as it is, the great  quality  of  tenderness  toward  His  devotees (āśrita-vātsalya) of our Lord, who bears a sacred hue utterly cooling and enjoyable to all, he says. Śrī: The sacred feet of the Āzhwār are our refuge. The sacred feet of Thirukurugai Pirān Piḷḷān are our refuge.
+
+Thiruvāimozhi 1.9 — “Ivaiyum Avaiyum” The progressive union: the Lord ascends, limb by limb, to the crown of the head The  Āzhwār  graciously  tells  the  sweetness  of experience (anubhava-rasa) that arose when, toward himself — who had contemplated the quality of straightforwardness (ārjava) — the Lord, as each stage became agreeable and yet more agreeable, effected union with his every limb (sarva-avayava-saṃśleṣa). TRANSLATOR’S NOTE This decad enacts one of the most beloved images in the whole Thiruvāimozhi: the Lord does not seize the soul all at once, but draws near by gentle stages, pausing at each until it becomes sātmita — ‘assimilated,’ grown wholly agreeable — before advancing. He enters the Āzhwār’s precincts, comes to his side, mounts his hip (as a child on its mother’s hip), rests on his chest, his shoulders, his tongue, his eye, his forehead, and at last the crown of his head — a courtship of the soul told as a slow, tender ascent. The verses are chained as an antādi, each rising from the last word of the one before.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+These are the especially considered utterances within the thousand spoken by glorious Śaṭhakōpan concerning the Lord whose complexion resembles water.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In conclusion he declares that this decade has been especially investigated and spoken among all the *Tiruvāymoḻi* verses.
+
+**Vyākhyāna:** “The glory of the water-hued Lord”: He has the properties of water, which those skilled in using it can conduct wherever they desire; such are His gracious qualities. “Nērtal” means speaking or utterance. “Ōrtal” can also mean things corresponding to or matching one another.
+</details>
 </details>

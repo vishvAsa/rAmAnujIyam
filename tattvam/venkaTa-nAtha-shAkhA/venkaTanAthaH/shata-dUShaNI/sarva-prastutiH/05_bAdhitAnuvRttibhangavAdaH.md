@@ -41,3 +41,80 @@ title = "05 बाधितानुवृत्तिभङ्गवादः"
 ॥वत्सकुलजलधिकौस्तुभनृसिंहगुरुसुतेन सिहन्देवेन कृतायां शतदूषणीटीकायां पञ्चमो वादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 5 — Refutation of the Continuance of an Appearance Already Sublated**
+
+*Bādhitānuvṛttibhaṅgavādaḥ, pañcamaḥ*
+
+**Translation**
+
+> नानुवर्तेत संसारो यत्प्रसादैकबाधितः ।
+> प्रसीदतु स मे देवः प्रथमाञ्जलिकिङ्करः ॥
+
+May that Lord be gracious to me, who becomes a servant at the very first joining of palms in reverence, and by whose grace alone saṃsāra, when overcome, cannot continue.
+
+It is said: even when true knowledge has arisen from a sentence such as
+
+> तत्त्वमसि ।
+
+“You are That,”
+
+and even after the realization of truth, the appearance of difference and similar manifestations continue in those who know Brahman for as long as they have bodies, through the continuance of what has already been sublated (*bādhitānuvṛtti*). Nevertheless, although such appearances continue, they cannot bind because their root has been severed, like a cloth that has been burned.
+
+Concerning this we ask: if the appearance has been sublated, how can its continuation be maintained? Or, if it continues, in what sense can it have been sublated?
+
+**Opponent:** Even if one has ascertained through the force of a means of knowledge that an appearance is false, it may continue to appear through the strength of a defect, as in the vision of two moons. Therefore there is no contradiction.
+
+**Reply:** In your system, what defect remains unsubdued by the knowledge of nonduality, which supposedly encompasses and swallows every duality? If you say “ignorance itself,” how, then, has ignorance ceased? There is no such thing as a definitive sublation that does not culminate in the removal of that ignorance.
+
+**Opponent:** Ignorance has ceased, but impressions (*vāsanā*) rooted in it remain.
+
+**Reply:** Are these impressions not removed by the knowledge of reality because, like Brahman, they are real? Or because they are unreal but do not fall within the scope of that knowledge?
+
+The first alternative is impossible. It leads to the faults of contradiction with your thesis of nonduality, and the rest. Nor may the impressions be incorporated into the very nature of Brahman; then the appearance of difference could never be brought to an end, and defects would belong to Brahman itself. Nor does an impression produced by unreal ignorance thereby become real. Not even a deranged person maintains that an effect continues to exist after its material cause has been destroyed.
+
+The second alternative also fails. At the time of hearing, the cognition of Brahman embraces everything other than Brahman under one characterization, namely its being an apparent adjunct or qualification. The impressions too, therefore, are within the scope of what must be sublated. If they were excluded merely because they were not expressly mentioned, ignorance itself would also fall outside the scope of the allegedly sublating cognition.
+
+**Opponent:** Ignorance is within the scope because texts say:
+
+> नेह नानास्ति ।
+
+“There is no plurality here.”
+
+**Reply:** The same scriptural negation equally applies to the impressions. If knowledge of the sentence's meaning does not remove those impressions, from what source could their removal arise? It cannot be from an unseen potency or other such factor: if they are destroyed by something other than sublating knowledge, their reality, in your own terminology, would follow, since they would not be objects removed by knowledge.
+
+For the same reason they cannot be said to disappear of themselves. Besides, that claim is contradictory. One never observes a destroyer and what is destroyed to be one and the same in that way. Even a pot does not cause its own destruction without further collaborating conditions. To propose a causeless destruction would proclaim friendship with the doctrines of Buddhists, Cārvākas, and similar thinkers. By the same reasoning, ignorance itself could be allowed to disappear without a cause, rendering your special epistemological account idle.
+
+It is no use appealing to the last sound of a fire, a final impression, or similar cases. Even there we accept a cause constituted by the Lord's will in conjunction with the relevant stages, times, and other conditions. [The supplied compound is textually compressed; its central claim is that these examples, too, have causal conditions.]
+
+The illustration of seeing two moons does not support your thesis. There the eye-defect produced by pressing upon the eye with a finger, by cloudiness of vision, and so forth is **not** the object of the knowledge that the moon is one. Even if one cognition could include both the defect and the moon, the illumination of the defect would not conflict with the cognition of the moon's oneness, any more than the illumination of a neighbouring star conflicts with it. Ordinary people do not have a further cognition that the visual defect itself is illusory. And any abstract philosophical claim that the defect is unreal is itself mistaken: the defect is real. Thus the uninterrupted series of appearances caused by that defect is intelligible. Recognition of the true state of the moon may nonetheless remove effects such as fear or astonishment.
+
+Your doctrine is different. According to it the causal ignorance is removable by a single cognition; so too are its effects, such as sorrow. The intermediate impressions of distinction, and the subsequent cognitions of distinction arising from them, would have to be removed in one stroke by that same cognition. Even if they were to continue, both the purportedly sublated and the purportedly sublating cognitions are, in your account, products of ignorance, and neither possesses ultimate validity. One cannot ascribe any special strength to the sublating cognition.
+
+The argument of the *Śrībhāṣya*, expressed in its discussion of sentence-meaning cognition and the removal of effects such as fear, is intended to include all these considerations. [The cited excerpt is fragmentary in the supplied transcript: `वाक्यार्थज्ञाने ... भयादिकार्यं तु निवर्तते`.]
+
+*Here ends the fifth discussion, the refutation of the continued appearance of what has been sublated, in the Śatadūṣaṇī of Śrī Veṅkaṭanātha, Vedāntācārya.*
+
+**Explanation of Vāda 5 in straightforward terms**
+
+The opponent wants two claims simultaneously: enlightenment has **entirely removed ignorance**, yet enlightened people **continue to perceive differences** in the ordinary world for as long as they live. The explanation is that appearances may persist even after one has correctly understood them to be false, as a person with defective vision can know there is only one moon and still see two.
+
+Deśika's response is about **what causes the persisting appearance**. In the two-moons example, the bodily defect continues. It was never removed simply by learning that there is one moon. But if the proposed liberating knowledge establishes that Brahman alone is real and removes the one ignorance supposed to explain every distinction, there is no independent defect left to produce the experience of duality. Saying that subtle impressions remain does not solve the problem: if these impressions are real, strict nonduality is compromised; if they are unreal, they too should fall under the cognition that negates all that is not Brahman.
+
+A final distinction concerns the authority of the cognition doing the correcting. If both the ordinary appearance and the alleged nondual realization belong to the same ultimately unreal domain, why should the latter possess a special capacity to abolish the former? The *Śatadūṣaṇī* challenges that explanatory asymmetry. It does **not** deny that a perceptual illusion can survive ordinary intellectual correction, and it does not claim that any person who understands an argument automatically ceases to see the world.
+
+**Textual note**
+
+The supplied source contains an abbreviated internal citation from the *Śrībhāṣya*. Its limits are uncertain; I have retained the visible words and reported the limited claim that this chapter draws from them, rather than inventing the missing intervening text.
+
+---
+
+---
+
+---
+</details>
+
+</details>

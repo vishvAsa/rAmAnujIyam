@@ -281,4 +281,38 @@ See nampiLLai‘s vyAkyAnam.
 - *nenjE! mey gyAnach chOdhik kaNNanai mEvudhumE –* Two explanations for kaNNan (sulabhan (easily approachable), nirvAhakan (controller)) Should we try to reach him thinking that he is easily approachable? Can we reach krishNa who is the controller?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எஞ்ஞான்று நாமிருந் திருந்திரங்கி நெஞ்சே? மெய்ஞ்ஞான மின்றி வினையியல் பிறப்பழுந்தி, எஞ்ஞான்றும் எங்கும் ஒழிவற நிறைந்து நின்ற, மெய்ஞ்ஞானச் சோதிக் கண்ணனை மேவுதுமே? Verse. On what day, O heart, sitting and sitting [in longing] and grieving, [shall we attain]? Sunk in the karma-natured birth, bereft of true knowledge — [when] shall we reach Kaṇṇaṉ, the radiance of true knowledge, who at all times, everywhere, stands filling [all] without a gap? Commentary. (எஞ்ஞான்றும்) We are bereft of the true knowledge of the reality of his essential nature, form, qualities, and dominion (tat-svarūpa-rūpa-guṇa-vibhūti-viṣayayāthātmya-jñāna), which is the means to attaining the Lord (bhagavat-prāpti-upāya), and are inclined toward the transmigration (saṃsāra) that obstructs that attainment. Being omniscient (sarvajña), he knows this unfitness (anarhatā) of ours. “On what day, sitting and sitting [in longing], shall we behold him?” — [thus] to grieve. Where is there for us any instrument (upakaraṇa) by which to behold him? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+எஞ்ஞான்றுநாம்இருந்திருந்து இரங்கிநெஞ்சே*
+மெய்ஞ்ஞானமின்றி வினையியல்பிறப்பழுந்தி*
+எஞ்ஞான்றும்எங்கும் ஒழிவறநிறைந்துநின்ற*
+மெய்ஞ்ஞானச்சோதிக் கண்ணனைமேவுதுமே.
+
+**IAST-style transliteration**
+
+eññāṉṟunāmiruntiruntu iraṅkineñcē*
+meyññāṉamiṉṟi viṉaiyiyalpiṟappaḻunti*
+eññāṉṟumeṅkum oḻivaṟaniṟaintuniṉṟa*
+meyññāṉaccōtik kaṇṇaṉaimēvutumē.
+
+**English translation of the pāsuram**
+
+How long shall we sit and sit in sorrow, O heart, sunk in births governed by deeds, without true knowledge? When shall we approach Kṛṣṇa, the luminous form of true knowledge who is always and everywhere present without omission?
+
+**English translation of the commentary — Avatārikā**
+
+The heart trembles as it remembers how delightful the Lord’s feet are. In order to restrain its agitation, the Āḻvār asks whether we, being unfit, gain anything merely by longing for him.
+
+**English translation of the commentary — Vyākhyāna**
+
+“How long…”: O heart, we remain immersed in saṃsāra, which breeds ignorance and karma, without proper knowledge; how long are we to linger and suffer? “Always and everywhere…”: Kṛṣṇa pervades without omission every object at every time. His knowledge shines so lucidly that all the knowledge possessed by other beings appears by comparison almost nonexistent. Is there any way for us to attain such a one? Alternatively, the wording may ask directly, “At what time shall we attain him?”
+</details>
 </details>

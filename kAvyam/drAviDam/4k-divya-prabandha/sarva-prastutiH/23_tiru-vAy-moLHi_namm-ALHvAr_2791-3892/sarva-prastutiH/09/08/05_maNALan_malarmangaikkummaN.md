@@ -235,4 +235,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kaNdE* – Due to firm belief in seeing bhagavAn, AzhwAr is saying “when will I become blissful seeing you?” instead of just saying “when will I become blissful?”
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மணாளன் மலர்மங்கைக்கும் மண்மடந்தைக்கும் கண்ணாளனுலகத்துயிர் தேவர்கட்கெல்லாம் விண்ணாளன் விரும்பியுறையுந் திருநாவாய் கண்ணாரக் களிக்கின்ற திங்கென்று கொல் கண்டே. Verse. The bridegroom of the flower-lady [Śrī] and of the earthmaiden [Bhūmi]; the [dear] eye-guardian of the souls of the world and of all the gods; the ruler of the sky[-realm] — Tirunāvāy, where he dwells with longing — when shall it be that [my eyes] exult, beholding [it] to [their] fill? Commentary. (மணாளன்) Tirunāvāy, where Emperumāṉ — the consort of Lakṣmī, Bhūmi, and Nīḷā (lakṣmī-bhūmi-nīḷā-nāyaka); the sustainer of the whole universe from the gods down to unmoving things  (deva-ādi-sthāvara-anta-nikhila-jagan-nirvāhaka);  whose abode is Śrī Vaikuṇṭha (śrī-vaikuṇṭha-nilaya) — dwells with longing (virumpi): when shall it be that I behold it to my eyes' fill and exult, [even while still] in this material [body] (prakṛti)? — so he says.
+</details>
 </details>

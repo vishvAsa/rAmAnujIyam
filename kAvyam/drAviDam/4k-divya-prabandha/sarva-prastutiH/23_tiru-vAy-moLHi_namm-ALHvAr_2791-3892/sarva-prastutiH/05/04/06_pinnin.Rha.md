@@ -276,4 +276,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ivvidaththE* – In this situation when even emperumAn who is the sarvarakshaka (protector of all) does not help, giving up my life and be protected is the joy.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பின்நின்ற காதல்நோய் நெஞ்சம் பெரிதடுமால், முன் நின்றிராவூழி கண் புதைய மூடிற்றால், மன்னின்ற சக்கரத்தெம் மாயவனும் வாரானால், இந்நின்ற நீளாவி காப்பாரார் இவ்விடத்தே? Verse. The love-disease that stands after [me] sorely torments [my] heart; the night that stands before [me], [now] an aeon, has closed over so as to blind [my] eyes. Our wondrous one (Māyavaṉ) of the abiding [ever-ready] discus comes not. Who [is there] in this place to guard the long [-lingering] life that stands [here in me]? Commentary. (பின்னின்ற) Even after [one] perishes, the anguish of separation (viśleṣa-vyasana) that goes on is such that not [even] a whit can be endured. This night that has become an aeon (yuga) has closed over, hiding my eyes so that, even were he to come, he could not be seen. So that all this darkness (andhakāra) might depart, he does not come bearing the sacred discus of unsurpassed radiance (niratiśaya-dīpti-yukta). In this state, who [is there] in this place to guard the long life that stands [here]? — so she says.
+</details>
 </details>

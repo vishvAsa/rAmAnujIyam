@@ -390,4 +390,24 @@ Who are they?
 - *en okkalaiyAnE* – He sat on my hip Just like he sat on mother yasOdhA’s hip.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The loving consorts who dwell with Him — Tirumagaḷ (Śrī), Maṇmagaḷ (Bhū), and the tender cowherd-daughter (Nappiṉṉai) — these three; and three the worlds they rule; swallowing them all alike at once, He reclined upon the banyan-leaf — my Master, the wondrous Lord welling like the ocean, Kṛṣṇa — He is [now] upon my hip. (Udanamar) Now henceforth he tells the sequence (krama) in which He united. Periya Pirāṭṭī (Śrī), Śrī-Bhūmi Pirāṭṭī
+
+(Bhū), and Nappiṉṉai Pirāṭṭī are His divine queens (divya-mahiṣī). All the worlds — earth, mid-air, and the rest — are His playthings (līlopakaraṇa); their creation, sustenance, and dissolution are His sport (līlā). Just as this Kṛṣṇa,  endowed  with  still-boundless  and  wondrous auspicious qualities, sits upon the hip of Yaśodā Pirāṭṭī, so now He mounted upon my hip, he says. TRANSLATOR’S NOTE The turning-point of the decad: the cosmic Lord who swallows all the worlds at the deluge and reclines, world-bearing, on a banyan-leaf, is the very same who now perches on the devotee’s hip like an infant — total majesty and total intimacy held in one image. From here the ‘sequence’ of the ascent is named at each step.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+His beloved women who ever abide with Him are Śrī, the Earth-Lady, and the gentle cowherd maiden, rulers of the three worlds. He swallowed all those worlds together and lay upon the banyan leaf. That Lord Kṛṣṇa, whose marvels fill the ocean, is seated close upon my hip.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the fourth verse he rejoices that Kṛṣṇa, the Supreme Lord, of surpassingly wondrous nature and the Āḻvār's Master, has come and sits beside him, touching his waist.
+
+**Vyākhyāna:** “Beloved women ever united ...”: These are the divine Consorts whose delight is the uninterrupted taste of union with Him. “The worlds they govern are three” can mean the lower, middle, and higher worlds; alternatively, it may denote the three classes of conscious beings. “Swallowing them all together, He lay on the banyan leaf”: He swallowed all the beings of His domain endangered by the dissolution, making no distinction between high and low, and rested upon the banyan leaf. “The great wondrous Lord amid the ocean”: He is the Lord of all whose marvels abound in the ocean.
+</details>
 </details>

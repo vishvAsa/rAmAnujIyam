@@ -258,4 +258,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thandhanan thana thAL nizhalE* – I tried to move away from him saying “I will be alright even with the heat of sunshine, staying away from you”, as said in “*azhiththAy un thiruvadiyAl*” (destroyed with your divine feet), he eliminated my ego with your divine feet, and bestowed the shadow of his divine feet to me. As soon as being touched by the divine feet, one would give up the objects which he considered as his.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என்னப்பன் எனக்காயிகுளாய் என்னைப் பெற்றவளாய் பொன்னப்பன் மணியப்பன் முத்தப்பன் என்னப்பனுமாய் மின்னப்பொன்மதிள்சூழ் திருவிண்ணகர் சேர்ந்த அப்பன் தன்னொப்பாரில்லப்பன் தந்தனன் தனதாள் நிழலே. Verse. My Father, who — being for my sake [my] companion, being she who bore me (my mother), being father-of-gold, father-of-sapphire, father-of-pearl, and being my [own] father — the Father who abides at Tiruviṇṇakar girt with lightning-[bright] golden ramparts, the Father who has no equal, has [now] given [me] the shade of his own feet! Commentary. (என்னப்பன்) The Father who abides at Tiruviṇṇakar — possessed of a sacred body [radiant] with the sheen of fine, assayed gold and the lustre of most brilliant gems (atyujjvala-ratna), beautiful, having no equal — by his beauty became my Master (svāmin), and, by his gracious accessibility (sauśīlya), made toward me the love (sneha) that a mother who bore [one] and a mother who reared [one] make, and gave me the shade of his holy feet — utterly cool (atiśītala), reviving-of-the-dead (mṛta-sañjīvana) — so that all my boundless torment (niravadhika-santāpa) born of parting from him might depart — so he says.
+</details>
 </details>

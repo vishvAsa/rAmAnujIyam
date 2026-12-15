@@ -86,3 +86,84 @@ title = "34 उपदेशानुपपत्तिः वादः"
 वत्सकुलजलधि कौस्तुभ नृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणी टीकायां चतुस्त्रिंशो वादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 34 — The Incoherence of Instruction Without Real Distinct Selves (*Upadeśānupapatti-vāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> हयमुखमुखैस्तत्तद्रूपैरकर्मविनिर्मितै-
+> रुपदिशति यस्तथ्यं पथ्यं सतामवसीदताम् ।
+> जननपदवीयातायातश्रमापहरां धियं
+> जनयतु स मे देवः श्रीमान् धनञ्जयसारधिः ॥
+
+“May that glorious Lord, the charioteer of Dhanañjaya [Arjuna], who teaches the beneficial truth to suffering good people in His various forms, beginning with the horse-faced one [Hayagrīva], forms not fashioned by karma, produce in me the knowledge that removes the weariness of repeatedly coming and going upon the road of birth.”
+
+From the Supreme Lord down to people like ourselves, and as long as saṃsāra lasts, there exists a succession of teachers and disciples. It serves both visible and unseen purposes and is accepted by every established philosophical tradition. Yet no such sequence can be made coherent by a doctrine in which, after the disappearance of the entire universe, nothing whatever remains except one qualificationless intellect or pure consciousness.
+
+Here is the difficulty. Does a teacher who expounds the absolute nonduality of the Self **perceive another person eligible to be instructed as a disciple**, or does he not? If not, to whom would he teach? If he says, “To nobody,” he would not teach at all, since instruction is intended to bring about the hearer's understanding. Otherwise it would be like delivering a discourse into a wilderness. If he says, “I teach myself,” this too is impossible: if he already understands the content of the intended instruction, there is no remaining need to be taught, so he is not a learner. If he does not understand it, he is ignorant and therefore not competent to be the teacher.
+
+If he **does** perceive a disciple, is that disciple other than his own self, or not other? If other, is that other's existence real or unreal? It cannot be real, for that contradicts the teacher's own established doctrine. It cannot be unreal when the teacher **recognizes** it as unreal, for there can be no meaningful undertaking of instruction on behalf of a figure known to be unreal. Not even a madman teaches an image as an image. You may compare the play of little girls who treat dolls as living persons. But their activity is explained by the pleasures of play among those whose childish simplicity diminishes their discrimination between appropriate and inappropriate acts. If you say the same explanation applies here, it conflicts both with your own declared motivation and with the intentions your tradition attributes to teachers: you say that teachings such as *tat tvam asi* are delivered **to uproot the delusion of difference together with its root**.
+
+If the teacher takes a disciple who is unreal to be **real**, he is himself confused, and his testimony is not to be followed. And a teacher who perceives a disciple as really distinct from himself and then teaches him the numerical identity of their selves is a deceiver. How, indeed, could one whose hearing of the Advaita sentence is supposed to have extinguished every appearance of unreality still accept the reality of a disciple who, on the teacher's own position, is unreal? If instead disciple and teacher are not distinct, does he perceive the disciple as nondistinct or as distinct? The objections just given exhaust both possibilities.
+
+**The teacher's ignorance.** Has the teacher who communicates nonduality eliminated ignorance, or not? If he has eliminated it, the whole network of distinctions between word, word-meaning, cognition, hearer, and their various appearances has also been eliminated; instruction will be an undertaking lacking its conditions. It is of no avail to speak of a continuing appearance of what has already been sublated: a cancelled appearance is precisely what has been cancelled. Nor can the Lord's own acts of instruction be explained as residue of a cancelled delusion. Being eternally omniscient, His cognition is not dependent upon cognitive instruments, and error, subsequent cancellation of error, and its leftover appearance cannot arise in Him. Scripture says:
+
+> यस्सर्वज्ञस्सर्ववित् ।
+
+“He who is all-knowing, who knows everything.”
+
+> परास्य शक्तिर्विविधैव श्रूयते, स्वाभाविकी ज्ञानबलक्रिया च ।
+
+“His supreme power is taught as manifold, and knowledge, strength, and activity are innate to Him.”
+
+Even if, for the sake of argument, a cancelled appearance could persist on your theory, it would not explain purposeful instruction. When the belief that mirage-waves contain water has disappeared, a person does not thirst for those shining waves merely because some sensory appearance remains. If, instead, ignorance has **not** been removed from the teacher, he remains subject to error and once again is not a reliable authority.
+
+**The alleged purpose of instruction.** Why is the doctrine of the one Self taught? If you answer, “To remove ignorance,” whose ignorance is to be removed: the teacher's, the student's, both, or that of someone distinct from them both?
+
+It cannot be **the teacher's** if he has already eliminated ignorance; and if he has not, how would his teaching another remove his own delusion? The explanation that his instruction earns exceptional unseen merit and thereby removes his own delusion would at least be a possible kind of answer, but you refuse it out of fear of admitting a real world and real action.
+
+It cannot be **the student's**, either. Ask whether the teacher's knowledge already possesses the power to destroy ignorance. If it does, that very knowledge ought already to have destroyed the student's ignorance, making the separate instruction useless. If it lacks that power, the student's knowledge, being of the same kind, will not remove ignorance either, and instruction is again useless. It cannot concern **both**, since the two sets of objections would combine. It cannot concern **a third person**, since that would have absurdly broad consequences: telling Devadatta that there is no snake does not thereby destroy Yajñadatta's illusion of a snake. Otherwise, whenever omniscient beings such as Īśvara are awake in their perfect knowledge of reality, nobody anywhere could ever fall into error.
+
+And how could the person who says “Brahman has eternally been free from ignorance” go on to say that the purpose of instruction is the removal of Brahman's ignorance? You may propose that instruction is **purposeless**. But even an unintelligent person does not deliberately act without envisaging a purpose: 
+
+> प्रयोजनमनुद्दिश्च न मन्दोपि प्रवर्तते ।
+
+“Not even a dull person acts without taking some purpose in view.”
+
+Nor can you say that in reality there is no one teaching anyone. For you yourself insist that ordinary relationships and activities are intelligible within the realm of practical dealings. Otherwise, just as your own doctrine would be incapable of establishment, your attack on opposing doctrines would also fail, and the opponents would win by default.
+
+Perhaps the teacher's **mistaken belief** that teaching has a purpose causes the illusion of instruction even though no purpose exists. But then you have once again beautifully demonstrated the teacher's supposed knowledge of reality—by portraying him as deluded! You may concede that he is not a knower of reality, but claim that his conduct is nevertheless conventionally accepted as that of teacher and disciple. How would it differ from the teacher–disciple practices of other systems? Practices of teachers and pupils are found among the followers of Jina, Sugata, and others. Nothing in the mere appearance of such conduct supplies the superiority you claim.
+
+You may say that the difference is that your own teaching concerns **reality**. But that too belongs to the category of unreality under your own assumptions, leaving no difference. The distinction between teaching reality and not teaching reality would remain only an agreeable-seeming assumption, with no better grounding on one side than on the other. Perhaps you accept that there is no difference and ask what harm follows. Then your ability to admit one position and exclude another falls apart. If you say that these choices too are based only on illusions of correctness and incorrectness, all your philosophical opponents prevail without effort: you have expressly described your acceptance of your own school as grounded in a mistaken appearance of correctness, and your rejection of theirs as grounded in a mistaken appearance of incorrectness.
+
+If you declare that *everything* is incorrect and that your own school thereby wins, ask whether that very statement is correct or incorrect. If correct, you have not established that everything is incorrect. If incorrect, the assertion has defeated itself. We have often exposed this inescapable fall into self-contradiction elsewhere. Enough, then, of these alleged answers that adorn contradictory positions as though a scar or wound were an ornament.
+
+**The related positions of Bhāskara and Yādava.** Those who maintain an intrinsic unity of selves, following the positions of Bhāskara and Yādava, cannot escape the same difficulty of instruction, whether their asserted distinctions are caused by adjuncts or intrinsic, because their accounts still confuse omniscience with ignorance and permit the attributes of different knowers to intermingle. If identity is intrinsic, intrinsic difference is already excluded by contradiction. Adjunctive difference does not prevent the recognition or recollective unification (*pratisandhāna*) of experiences; otherwise there should be no such unification across Saubhari's multiple bodies or across the various incarnations of the Lord. Differences between eyes and other sense organs, or between hands, feet, and other limbs, do not prevent their experiences from being appropriated by one subject. Neither can differences between internal organs, if there is really just one self. Hence all qualities and defects would be mixed together, conflicting with scriptural declarations of immutability and freedom from defect. The difficulty is not eliminated by invoking distinctions that the system itself ultimately refuses to make real. Without real, unconditional, absolute difference between selves, instructional activity cannot be coherently established.
+
+**An objection based on divine incarnations.** Yet the Lord's own incarnations sometimes stand in the relationship of disciple and teacher to one another, although they are not different selves in reality. A definite order and a purpose still exist. One may say that invoking the Lord's creative power improves Śaṅkara's view, that distinctions of adjuncts bring us back to Bhāskara's account, and that manifestations of a power of division revive Yādava's account. Other possibilities would leave our position equally exposed. Do you not therefore face the same problem in the teaching activities of forms such as the boar and other divine manifestations?
+
+**Reply.** The Lord's **play** (*līlā*) provides a coherent explanation. The Supreme Person, engaged in play fitting His boundless greatness, voluntarily transforms or displays His own divine form in diverse modes appropriate to different kinds of embodiment. He enacts the roles of teacher and disciple for the uplift of the whole universe, establishing dharma and maintaining the world through instruction, observance, and the like. Why should this be impossible? Even writers of the Nyāya tradition acknowledge analogous apparently dramatic or conventional divine manifestations, using the formulation cited here:
+
+> मायावत् समयादयः ।
+
+“Such arrangements are like a magical display.” [The context of the cited Nyāya expression is not supplied here.]
+
+You cannot claim that this provides the **same** solution for teachers and disciples in a theory of absolute nonduality. For if **there is no other being**, there is no actual other for whose sake teaching could be offered; an activity marked by suffering cannot sensibly be explained as being performed for the sole self's own pleasure. Our Īśvara, by contrast, has innumerable real individual selves other than Himself, still bound in saṃsāra, for whose benefit His freely chosen divine play and instruction are intelligible. How could pure, qualificationless consciousness have **play** at all? How could it be *Lord*? Nor, as already explained, can an ordinary empirical teacher be assigned the same divine play. Consequently the teaching of liberation cannot be made consistent without accepting real differences among individual selves and between the individual self and Īśvara.
+
+> इति शतदूषण्यां उपदेशानुपपत्तिः चतुस्त्रिंशो वादः ।
+
+“Thus ends the thirty-fourth debate, on the incoherence of instruction.”
+
+**Explanation of the vāda**
+
+Deśika makes a practical problem into a philosophical test. Teaching requires a teacher, a student, knowledge not yet possessed by the student, and a reason to convey it. If the teacher and student are literally one consciousness, their different knowledge-states, the student's need, and the teacher's competence become difficult to explain without repeatedly shifting from ultimate truth to an admitted illusion. Deśika's positive account is not that God cannot appear as both student and teacher—He can do so freely through *līlā*—but that divine play is meaningful **because a real community of other souls exists** and can benefit from it. The chapter also addresses qualified-nondualist rivals such as Bhāskara and Yādava, not only strict Advaita.
+
+---
+
+---
+</details>
+
+</details>

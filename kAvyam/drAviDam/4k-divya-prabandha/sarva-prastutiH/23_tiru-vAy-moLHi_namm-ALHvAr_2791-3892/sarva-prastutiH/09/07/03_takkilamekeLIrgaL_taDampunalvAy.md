@@ -242,4 +242,9 @@ See nampiLLai‘s vyAkyAnam.
 - *adigaLukku* – One who enslaved me by showing the beauty of the individual limbs and the wholesome beauty of the divine form. You ask him “Is the one who became pale after being won over by your physical beauty, not qualified to be there \[with you\]?” When he is purushOththama (best among men), she should be *nArINAmuththamA* (best among women).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தக்கிலமே கேளீர்கள் தடம்புனல்வாய் இரைதேரும் கொக்கினங்காள்! குருகினங்காள்! குளிர்மூழிக்களத்துறையும் செக்கமலத்தலர் போலும் கண்கைகால் செங்கனிவாய் அக்கமலத்திலை போலும் திருமேனியடிகளுக்கே. Verse. Are we not fit? — hear [me], O flocks of cranes, O flocks of storks, seeking prey in the broad waters! — [I speak of the message] for the Lord whose eyes, hands, and feet are like red-lotus blossoms, whose fruit-mouth is red, whose sacred body is like the leaf of that [same] lotus, who dwells at cool Mūḻikkaḷam. Commentary. (தக்கிலமே) Am I, not being fit (arha) to behold him, to be lost — without ever obtaining to behold that beauty [of his]? — Hear [me]! — so she says.
+</details>
 </details>

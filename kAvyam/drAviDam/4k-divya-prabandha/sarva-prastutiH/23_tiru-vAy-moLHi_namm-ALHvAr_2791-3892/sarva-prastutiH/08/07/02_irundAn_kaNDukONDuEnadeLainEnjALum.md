@@ -255,4 +255,11 @@ See nampiLLai‘s vyAkyAnam.
 - *ini yAn aRiyEn* – After he helped me, I don’t consider that \[help to gajEndhrAzhwAn\] as help. The elephant suffered for thousand years, the pond is limited in size and there is one crocodile; I have been suffering since time immemorial, caught in the samsArArNava (ocean of nescience) and there are five crocodiles \[five senses\]. Is the great quality of helping me only as good as helping gajEndhrAzhwAn? AzhwAr highlighted emperumAn’s help to SrI gajEndhrAzhwAn and highlighted how that is greater than his help for others; and then, he highlights the help to AzhwAr himself and highlighted how that is greater than his help to gajEndhrAzhwAn.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இருந்தான் கண்டு கொண்டு எனதேழை நெஞ்சாளும் திருந்தாத ஓரைவரைத் தேய்ந்தற மன்னிப் பெருந்தாட் களிற்றுக்கு அருள் செய்த பெருமான் தருந்தானருள் தான் இனியானறியேனே. Verse. He sat [there], having found and claimed me. The Lord who — fixing [himself] so that the five unruly ones [the senses] that rule my poor heart wasted quite away — showed grace to the great-footed elephant [Gajendra]: whatever grace he now bestows, I can no longer reckon [any other as grace]. Commentary. (இருந்தான்) He enters within me; he abides such that all my faculties (sarva-karaṇa) know no other quality (guṇa) than this [his]
+
+quality. Therefore — [feeling] "there is nothing beyond this" — I do not count as [any real] grace even the grace he once showed to the elephant [Gajendra], so he says.
+</details>
 </details>

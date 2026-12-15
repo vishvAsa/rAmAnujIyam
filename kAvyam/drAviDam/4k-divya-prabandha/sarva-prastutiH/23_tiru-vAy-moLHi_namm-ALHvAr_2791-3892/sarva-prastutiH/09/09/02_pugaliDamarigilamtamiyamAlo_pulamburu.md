@@ -287,4 +287,9 @@ See nampiLLai‘s vyAkyAnam.
 - *en uyir kAkkum ARu en* – Should I protect my life thinking that it is someone else’s belonging? Should I protect myself to only be tormented by these harmful entities?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+புகலிட மறிகிலம் தமியமாலோ ! புலம்புறு மணி தென்றலாம்பலாலோ! பகலடு மாலை வண்சாந்தமாலோ ! பஞ்சமம் முல்லை தண்வாடையாலோ! அகலிடம் படைத்திடந்துண்டுமிழ்ந்தளந்து எங்குமளிக்கின்ற ஆயன் மாயோன் இகலிடத்தசுரர்கள் கூற்றம் வாரான் இனியிருந்தென்னுயிர் காக்குமாறென் !. Verse. I know no place of refuge; [I am] alone — alas! The wailingrousing lovely south breeze — [alas]! the water-lily — [alas]! the dayslaying evening — [alas]! the rich sandal-paste — [alas]! the pañcama [note], the jasmine, the cool north wind — [alas]! The cowherd Māyōṉ who created, dug up, swallowed, spat forth, and measured the wide earth, and protects [it] everywhere — comes not; [he who is] the Death of the asuras on the hostile side. Now, [thus] remaining, how is my life to be guarded? Commentary. (புகலிடம்) These too — the wailing-rousing lovely south breeze and the rest — torment (bādha) [me]. Emperumāṉ, the supremely compassionate one (parama-kāruṇika), who, removing all sorrows (samasta-duḥkha), protects all souls (sarva-ātman) in manifold ways — comes not. Now, [thus] remaining, what means (upāya) is there for my deliverance (ujjīvana)? — so she says.
+</details>
 </details>

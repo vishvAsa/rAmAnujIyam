@@ -235,4 +235,11 @@ While doing that,
 - *ippaththum – than kaNgaL sivandhu – nOkkum* – That is, this decad is dhrushti visham (poison which kills on being seen) for samsAram. That is, the presence of this decad and birth together are contradictory.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சுடர்ப்பாம்பணை நம்பரனைத் திருமாலை அடிச்சேர்வகை வண்குருகூர்ச் சடகோபன் முடிப்பான் சொன்ன வாயிரத்து இப்பத்தும் சன்மம் விடத் தேய்ந்தற நோக்கும் தன் கண்கள் சிவந்தே. Verse. On our Supreme One of the radiant serpent-couch, Tirumāl — these ten among the thousand that Caṭakōpaṉ of bounteous Kurukūr uttered, as a means of reaching his feet and making an end [of bondage] — will, with his reddening eyes, gaze [upon one] so that [one's] birth (janma) wastes quite away and departs. Commentary. (சுடர்ப் பாம்பணை) [The Āḻvār says that] this Tiruvāymoḻi is poison (viṣa) to the transmigratory outlook (saṃsāra-dṛṣṭi) that obstructs the experience of the Lord (bhagavad-anubhava-virodhi), so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 8 . 8 திருவாய்மொழி எட்டாம் பத்து Eighth Pattu · Decade 8
+</details>
 </details>

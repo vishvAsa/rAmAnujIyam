@@ -285,4 +285,9 @@ How amazing the way emperumAn, the great benefactor, consumed the world as said
 पगलु रात्रि, भूमि नीरु, आकाशमु ग्रहालु, पर्वत स्थावरालु मॆरिसे नक्षत्राल मध्य तेडालनि लॊंगदीसुकोवालनि, “महा आकलितो आरगिंचाडु” अनि चॆप्पिनट्लुगा महोपकारि अयिन भगवानुडु विश्वान्नि ऎंतो अद्भुतंगा  भुजिंचाडु!
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நாளுமெழ நிலநீருமெழ, விண்ணும் கோளுமெழ எரிகாலுமெழ, மலை தாளுமெழச் சுடர் தானுமெழ, அப்பன் ஊளியெழ வுலகமுண்ட வூணே. Verse. The days (time) rising, earth and water rising, the sky and the planets rising, fire and wind rising, the mountains [to their very] roots rising, the luminary [sun] itself rising, the [very] aeon (ūḻi) rising up — [ah,] the [great] eating [wherewith] my Father swallowed the worlds! Commentary. (நாளுமெழ) He swallowed [them all] without remnant (niravaśeṣa) — as though effortlessly sucking up (anāyāsena cūṣaṇa) time (kāla) composed of the kalā, muhūrta, and the rest (kalā-muhūrtādi-maya), and the five elements, earth and the rest (pṛthivyādi-pañca-bhūta), and all the family-mountains (sakala-kulācala), and the constellations and luminaries (nakṣatra-jyotis), and all the worlds (samasta-jagat) overwhelmed by the flood of the waters of the time of dissolution (praḷaya-kāla-salilapūrābhibhūta) — my Father, my Father! — so he says.
+</details>
 </details>

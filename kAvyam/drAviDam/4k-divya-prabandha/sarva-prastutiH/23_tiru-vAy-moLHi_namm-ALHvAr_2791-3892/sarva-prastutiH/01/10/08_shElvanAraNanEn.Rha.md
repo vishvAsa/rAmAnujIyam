@@ -342,4 +342,24 @@ What did emperumAn do after that?
 - *nambiyE* – AzhwAr says “For acquiring a samsAri chEthana (bound soul who is imperfect) and yet considering as if its a great achievement, only bhagavAn is called paripUrNa (most complete) by all”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The moment I hear the words ‘Nārāyaṇa, the opulent One,’ my eyes brim over with tears; I seek Him — what a wonder this is! Night and broad day, without a moment’s pause, showing grace,
+
+He will not let me go — Nampi, the all-perfect! (Selvan Nāraṇan) Even while I remain [thinking] ‘I will not engage with Him,’ looking to my own unfitness (ayogyatā) — the moment I hear the word ‘Nārāyaṇa the opulent,’ all my faculties, beyond my control, drag me and fall upon Him. And I, exceedingly fickle (aticapala), seek Him: ‘Where are You, my Lord?’ What a wonder is this! If, when I am thus and cannot let Him go, He [in turn] were free to let me go [that would be one thing]; but He, more ardent even than I, holding me in exceeding high regard (atibahumāna), does not let me go. What am I to do? he grieves. TRANSLATOR’S NOTE A tender comedy of grace: the Āzhwār resolves to hold back out of humility, and his own eyes and senses mutiny at the mere sound of the Name and hurl him toward God — while God, for His part, clings harder still. The ‘grief’ of the last line is the helpless complaint of one who has lost every excuse for distance.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The moment I hear the words “Prosperous Nārāyaṇa,” tears fill my eyes, and I search for Him. How strange! Our all-perfect Lord loves me by night and by day, without an interval, and will not let me go.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the eighth verse he marvels: “I withdrew as unworthy, but the chance hearing of the Lord's name leaves me too weak to continue withdrawing. The Lord also loves me and will not release me. What a wonder!”
+
+**Vyākhyāna:** “Prosperous Nārāyaṇa”: Nārāyaṇa, inseparably endowed with Śrī. “I search—what a marvel!”: I, who had declared myself unfit, am so overcome with restless eagerness that I search everywhere, crying, “Where are You?” What extraordinary condition is this! “By night and day ...”: The Lord, complete through having obtained me, loves me and will not let me go, uninterruptedly throughout day and night, made good through union with Him.
+</details>
 </details>

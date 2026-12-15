@@ -238,4 +238,9 @@ See nampiLLai‘s vyAkyAnam.
 - *ivai enna iyaRkaigaLE* – You have them as your sport, and for us they remain amazing.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என்ன சுண்டாயங்களால் நின்றிட்டாய் என்னையாளுங் கண்ணா? இன்னதோர் தன்மையை என்று உன்னை யாவர்க்குந் தேற்றரியை முன்னிய மூவுலகுமவையாய் அவற்றைப் படைத்துப் பின்னும் உள்ளாய்! புறத்தாய் இவையென்ன இயற்கைகளே?. Verse. By what [manner of] sports (cuṇṭāyam) do you [thus] stand, O Kaṇṇaṉ who rule me? — You, [who are] hard for anyone to make clear [as] “he is of such [and such] a nature”; being [the inner Self of] the pre-existent three worlds, [and yet] creating them, and, moreover, being within [them]! being without [them]! — what [manner of] naturalworkings (iyaṟkai) are these? Commentary. (என்ன சுண்டாயங்கள்) By what [manner of] play-endowed (līlā-yukta) [ways] do you [thus] stand, O Kṛṣṇa who take me [as your] servant (aṭimai)? You, [who are] not to be known even by those of surpassing knowledge (jñānādhika) [as being] “of such [and such] a nature” (svabhāva); being the disposer of the ancient (paḻaiya) three worlds, and creating (sṛṣṭi) them, and, moreover, pervading [them] within and without (antar-bahiś ca vyāpin) [and so] standing. What [manner of] wonder (āścarya) is this! — so he says.
+</details>
 </details>

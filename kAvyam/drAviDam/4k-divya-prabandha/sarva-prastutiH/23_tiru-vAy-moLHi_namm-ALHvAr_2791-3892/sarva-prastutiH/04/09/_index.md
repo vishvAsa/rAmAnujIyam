@@ -162,4 +162,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+The Āḻvār had wished that his self and all belonging to him might perish, since the Lord did not desire them and they were useless without him. But even this did not occur as he wished; separation continued to torment him. Seeking other sufferers with whom he might lament and so sustain himself, he surveyed the world. Its creatures did not, like him, experience union with the Lord as happiness and separation from him as misery; they sought other ends and experienced pleasure or pain merely according to the gain or loss of sound and the other sense objects. Contemplating their miseries, he was so pained that he forgot even his own separation and became entirely concerned with how their suffering might be removed. He prayed: “You, the Supreme Lord, are all-knowing, all-powerful, extraordinarily generous, perpetually pledged to everyone's protection, forbearing of every offense, and competent to accomplish whatever you intend. How can you allow these beings to be crushed by immeasurable sorrows? Remove their suffering; or, if you will not, bring an end to me, since I cannot bear the sight.” The Lord answers, “What can I accomplish for them when they themselves have no desire?” The Āḻvār then begs, “In that case, take me to yourself without delay.” To end his distress from contemplating saṃsāra, the Lord reveals himself in the supreme realm, seated in distinction with the great Lady, served by the flawless immortals utterly free of worldly taint. The Āḻvār sees, enjoys, and finds fulfillment. Alternatively, his plea is: “To dwell among a world interested in everything except you is even more unbearable than the pain of separation from you. Let me come to an end rather than remain among them.”
+</details>
 </details>

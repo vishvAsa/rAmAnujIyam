@@ -354,4 +354,38 @@ When asked “How long will they remain dear to you?”, AzhwAr says,
 - *emmai ALum paramar* – The lords who can enslave me. When asked “previously you said emperumAn is ‘paraman’ (supreme) and now you are seeing his devotees are ‘paramar’; why is it like this?”, AzhwAr says “There, he was glorified due to his great qualities; here, those who are captivated by his such great qualities are glorified”. If individuals are glorified independently without their relationship with bhagavAn, that means AzhwAr’s relationship with bhagavAn will become void.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The embodiment of thick-clustering radiant light, the lotus-eyed; the Supreme who reposes in our milk-ocean, sweet to dwell upon; whosoever they be that possess the sacred [wealth of] love that dwells [upon him] — those, behold, are the supreme ones who rule over me through every recurring birth. Commentary. (Payilum cuḍaroḷi) Whosoever they be that possess the wealth of servitude (dāsatva-sampat), wrought by the love born of experiencing the Lord — who has the milk-ocean, the birthplace of Pirāṭṭi (Śrī), as his own beloved abode (priya-dhāman); who, though experienced at all times, is [ever] an object of enjoyment new as never before (apūrvavat bhogya-bhūta); who is endowed with unsurpassed brilliance (niratiśaya-dīpti); and who, of divine form (divya-rūpa), is the lotus-eyed one — those, behold, are our masters (svāmin) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பயிலுஞ்சுடரொளிமூர்த்தியைப் பங்கயக்கண்ணனை*
+பயிலவினிய நம்பாற்கடற்சேர்ந்தபரமனை*
+பயிலுந்திருவுடையார் யவரேலும் அவர்கண்டீர்*
+பயிலும்பிறப்பிடைதோறு எம்மையாளும்பரமரே.
+
+**IAST-style transliteration**
+
+payiluñcuṭaroḷimūrttiyaip paṅkayakkaṇṇaṉai*
+payilaviṉiya nampāṟkaṭaṟcērntaparamaṉai*
+payiluntiruvuṭaiyār yavarēlum avarkaṇṭīr*
+payilumpiṟappiṭaitōṟu emmaiyāḷumparamarē.
+
+**English translation of the pāsuram**
+
+Whoever has the wealth of intimate devotion to the radiant Lord with lotus eyes, the supreme One resting in the ocean of milk, so delightful to know and cultivate—behold, they are my sovereign masters through each of my successive births.
+
+**English translation of the commentary — Avatārikā**
+
+Summarizing the entire decade, he declares that whoever is overcome by the Lord’s beauty and qualities and performs service to him is his master.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The luminous Lord”: his body is nothing but a densely concentrated, extraordinary radiance, and his lovely eyes can draw in even those who are not already captivated by his bodily beauty. Thus he is delightful to approach. He has come to lie in the Milk Ocean to favor devotees and is superior to all by his virtues. “Those with the wealth of attachment”: they have the immense wealth of embracing him, the supremely enjoyable One, without turning away for other benefits. Whatever their birth, occupation, or other circumstances, they are objects worthy of our reverence. Even if they are lacking in the birth or conduct that worldly pride treats as qualifications for Vaiṣṇava status, this does not diminish them. “Successive births”: through the births that continue one after another without interruption they are the sovereigns to whom my service is due.
+</details>
 </details>

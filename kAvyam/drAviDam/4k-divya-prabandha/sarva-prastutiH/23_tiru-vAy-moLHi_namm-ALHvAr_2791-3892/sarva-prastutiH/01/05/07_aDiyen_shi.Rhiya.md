@@ -386,4 +386,24 @@ So, what happened to you now?
 - *idhanin mikkOr ayarvuNdE* – When I was a samsAri (materialistic – in previous births), being ignorant was blissful. How was that good? At least, back then, I stayed away from bhagavAn without causing disrepute to him. Now, I am trying to approach him and causing disrepute to him. What is more foolish than this?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+I, Your servant, of little knowledge, cry out to see Him — the One hard even for the knowing to know; who wears the fragrant, cool tulasī garland; Kṛṣṇa; Tirumāl, who ends His devotees’ bondage to the weed-ridden body — I, Your servant, cry to see Him: is there any folly greater than this? (Aḍiyēn) The Āzhwār, thus longing to see our Lord Himself, again contemplates His exaltedness and his own lowliness, and reproaches himself: ‘Alas! What ignorance is this longing of mine — “I must see Him, never parting from Him”!’ And he grieves: ‘What great fortune must those have earned who, not craving to see Him, take from Him [lesser] fruits such as kaivalya and depart! I have not been granted even to be like them.’
+
+TRANSLATOR’S NOTE The oscillation returns — longing gives way once more to self-reproach. But note the peculiar grief: he does not envy those who reach God; he envies (with heavy irony) those content with the lesser goal of kaivalya, who can walk away satisfied. He cannot: his love will accept nothing short of God, and that very inability torments him.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I, Your servant, of small knowledge, cry out to see Him who is difficult for anyone to know—Kṛṣṇa, adorned with a fragrant, cool garland of basil; Tirumāl, who prevents the harsh bodies of His servants from attaching to them. Is there any delusion greater than mine?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the seventh verse the Āḻvār longs intensely to see the Lord; but when the Lord moves toward union, the Āḻvār again remembers His greatness and his own inferiority and withdraws.
+
+**Vyākhyāna:** “I, Your servant”: Why does one who avoids service call himself a servant? Through the force of former dispositions. “Difficult to know ...”: He is beyond the grasp even of those with the greatest possible knowledge; He is adorned with a basil garland, signifying His sovereignty and providing incomparable delight, and is abundant in auspicious qualities. “The harsh body ...”: The Consort of Śrī protects those who resort to Him, preventing the calamity of perpetual bodily embodiment brought about by karma from reaching them. Persons seeking isolated enjoyment of the self (*kaivalya*) are called “servants” here because, unlike the Āḻvār who fears degrading Him through intercourse, they withdraw for some other fruit, avoiding such alleged dishonour. “I cry out to see Him”: Can there be greater foolishness than that I should cry, “I want to see Him”?
+</details>
 </details>

@@ -186,4 +186,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction (*Avatārikā*)**
+
+**Second Tiruvāymoḻi — “Tiṇṇaṉ vīṭu.”** The Āḻvār has experienced a joy so intense that it made him forget even the extremity of the anguish he previously suffered. He marvels at it. He realizes that the cause of such joy is that the Lord is an unsurpassably delightful object of experience (*niratiśaya-bhogya*); and that the reason for this delightfulness is His status as the Supreme Lord endowed with all auspicious qualities, chiefly His authorship of creation and His parental tenderness (*vātsalya*). Thus he reflects upon His supreme lordship (*īśvaratva*) and establishes it.
+</details>
 </details>

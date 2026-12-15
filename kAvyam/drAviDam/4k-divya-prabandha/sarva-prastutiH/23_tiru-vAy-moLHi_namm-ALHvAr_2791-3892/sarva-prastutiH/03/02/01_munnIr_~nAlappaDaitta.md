@@ -322,4 +322,38 @@ See nampiLLai‘s vyAkyAnam.
 - *ini vandhu kUduvanE* – Previous AchAryas would explain this as AzhwAr giving up thinking “Is it even possible to reach him?”. But emperumAnAr explains “AzhwAr is of the nature that if he gives up, he will be finished. He would give up in ninth pAsuram and emperumAn will appear immediately and convince him in the tenth pAsuram”. So here AzhwAr is saying “Tell me the day when you have arranged for me to reach you”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+முந்நீர் ஞாலம் படைத்த வெம் முகில்வண்ணனே, அந்நாள் நீ தந்த ஆக்கையின் வழியுழல்வேன், வெந்நாள் நோய் வீய வினைகளை வேர் அறப் பாய்ந்து, எந்நாள் யான் உன்னை இனிவந்து கூடுவனே? Verse. O our cloud-hued one who created the sea-girt world! I wander along the way of the body that you gave me on that day. Cutting my deeds off at the root, that the disease [i.e., the torment] of these cruel days may perish — on what day shall I, henceforth, come and be joined with you? Commentary. (முந்நீர் ஞாலம்) O you who, out of your boundless flood of compassion (niravadhika-kāruṇya) — which overflows its banks and floods toward all the transmigrating souls — gave to all souls the instruments beginning with the faculties and the body (karaṇa-kaḷebarādy-upakaraṇa) as the means to reach your holy feet! With that very instrument you gave me on that day, I could not reach your feet, but fell again into the ocean of transmigration (saṃsāra-samudra). On what day shall I come and be joined with you — cutting off at the root my deeds, which are the cause of my separation from you, so that this disease, [namely] this present time of separation, which is like the fire of universal dissolution (kālāgni-sadṛśa), may perish? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+முந்நீர்ஞாலம்படைத்த எம்முகில்வண்ணனே*
+அந்நாள்நீதந்த ஆக்கையின் வழி உழல்வேன்*
+வெந்நாள் நோய்வீய வினைகளைவேரறப்பாய்ந்து*
+எந்நாள்யானுன்னை இனிவந்துகூடுவனே.
+
+**IAST-style transliteration**
+
+munnīrñālampaṭaitta emmukilvaṇṇaṉē*
+annāḷnītanta ākkaiyiṉ vaḻi uḻalvēṉ*
+vennāḷ nōyvīya viṉaikaḷaivēraṟappāyntu*
+ennāḷyāṉuṉṉai iṉivantukūṭuvaṉē.
+
+**English translation of the pāsuram**
+
+O our cloud-hued Lord, who created the world enclosed by three waters! I wander under the sway of the body you gave me that day. When will I uproot the sins that cause my burning affliction of separation, and at last come and unite with you?
+
+**English translation of the commentary — Avatārikā**
+
+“I have used the body you gave me for taking refuge in you to follow the body’s own dictates, instead of seeking refuge in you, and so I have gone astray. When shall I see you?” In such anguish the Āḻvār cries out.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The world of three waters”: supremely generous Lord, who made this ocean-surrounded universe for my sake! At that time you gave me a body capable of reaching your feet. Instead of seeking a means to reach them through it, I went along with the body and suffer. When will you completely uproot the sins responsible for this painful estrangement, whose days are unbearable in their separation from you?
+</details>
 </details>

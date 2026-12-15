@@ -299,4 +299,22 @@ See nampiLLai‘s vyAkyAnam.
 - *solluvadhu en solleerE* – Oh \[worldly\] people! You who are able to share your worldly experiences! Are you able to explain his glories?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பொன்முடி யம்போரேற்றை யெம்மானை நால் தடந்தோள், தன்முடிவொன் றில்லாத தண்டுழாய் மாலையனை, என் முடிவு காணாதே யென்னுள் கலந்தானை, சொல்முடிவு காணேன் நான் சொல்லுவதென் சொல்லீரே. Verse. The golden-crowned war-bull, my Lord of the four broad shoulders, wearing the endless cool tuḷasī garland; who, not looking to any [worthiness or its] end in me, mingled within me — I find no end to the telling of him. What shall I say? Do you tell me! Commentary. (பொன்முடி) Though he possesses auspicious essential nature, qualities, and dominion beyond the measure of speech and mind (vāṅ-manasā-paricchedya), yet, not regarding the lowliness (hīnatā) of my essential nature, disposition, qualities, conduct, and the rest, he mingled within me — to this gracious accessibility (sauśīlya) I can find no end. That being so, what shall I say? Do you tell me! — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+How shall I finish describing the golden-crowned battle-bull, my Master of four vast arms and endlessly fresh cool tulasī garlands, who came to mingle within me without regarding my degradation? Tell me—how can my words ever reach an end?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** His union with me, though He transcends speech and thought, is an exceedingly great quality which I cannot adequately express.
+
+**Vyākhyāna:** “The golden-crowned battle-bull”: Wearing a crown of gold, He stands magnificently and proudly, like a majestic fighting bull, and has won me into service through His qualities and acts. “Four broad shoulders”: He possesses four lovely divine arms, with an incomparable greatness that cannot be measured; His sacred tulasī garland expresses all His sovereignty and affords boundless delight. “Without seeing my end”: He did not consider the boundless depth of my lowly condition, yet came and mingled within me. I cannot discover a way of bringing my description of Him to completion.
+</details>
 </details>

@@ -291,4 +291,38 @@ See nampiLLai‘s vyAkyAnam.
 - *uyir nIdu peRRadhu* – That AthmA which is explained in SrI bhagavath gIthA 2.24 as “*achchEdhyO ’yam adhAhyO*” (This AthmA cannot be cut, burnt) was going to be finished. Only now, it acquired permanence. But is there destruction for AthmA which is eternal while it is explained as “*chEdhyAdhi visajAthIyam*” (distinguished category which cannot be cut etc)? There is no destruction to bhagavAn‘s qualities which can enter subtly into the AthmA and destroy it \[by fully taking over the AthmA\]. Destruction for the eternal AthmA is dhAsya asidhdhi (not having servitude). When SEshathvam (being a servitor) is the true identity of AthmA, there is no identity other than this.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தலைப்பெய் காலம் நமன்தமர் பாசம் விட்டால், அலைப்பூ ணுண்ணுமவ் வல்லலெல்லா மகல, கலைப்பல் ஞானத்தென் கண்ணனைக் கண்டுகொண்டு, நிலைப்பெற்றென் னெஞ்சம் பெற்றது நீடுயிரே. Verse. As at the time of the last encounter [death], when the noose of Yama's men is cast off, and all that agony which torment brings to be endured departs — beholding my Kaṇṇaṉ of the many arts of knowledge, my heart has gained a firm standing; and thereby my abiding life has gained [its end]. Commentary. (தலைப்பெய் காலம்) Both that boundless grief (niravadhika-vyasana) born of separation from the Lord (bhagavad-viśleṣa-janita), which was utterly terrible and unbearable, like the agony of departure at death (utkrānti-vyasana), and the great fear (mahā-bhaya) — “His supreme lordship is coming to be defective” — departed wholly and without remnant; my heart came to a firm standing; and I obtained the sight, with my own eyes, upon the Sacred Hill, of the Lord who is to be attained through Scripture alone (śāstraika-samadhigamya), so that my soul (ātman) too becomes eternal (nitya) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தலைப்பெய்காலம் நமன்தமர்பாசம்விட்டால்*
+அலைப்பூணுண்ணும் அவ்வல்லலெல்லாம்அகல*
+கலைப்பல்ஞானத்து என்கண்ணனைக்கண்டுகொண்டு*
+நிலைப்பெற்றுஎன்னெஞ்சம்பெற்றது நீடுயீரே.
+
+**IAST-style transliteration**
+
+talaippeykālam namaṉtamarpācamviṭṭāl*
+alaippūṇuṇṇum avvallalellāmakala*
+kalaippalñāṉattu eṉkaṇṇaṉaikkaṇṭukoṇṭu*
+nilaippeṟṟueṉṉeñcampeṟṟatu nīṭuyīrē.
+
+**English translation of the pāsuram**
+
+The sufferings, like those inflicted when Yama’s attendants come and throw their nooses, have departed. I have beheld my Kṛṣṇa, the Lord of manifold Vedic knowledge. My mind has gained steadfastness and has obtained enduring life.
+
+**English translation of the commentary — Avatārikā**
+
+Just as the despairing Āḻvār is about to perish, the Lord reveals himself standing on Tirumalai, dispels all his anguish, and restores his life.
+
+**English translation of the commentary — Vyākhyāna**
+
+“When the appointed time arrives…”: the extreme sufferings born of separation from the Lord, like the misery endured when Yama’s servants cast their snares as death approaches, are removed completely. “The Lord of the many branches of knowledge”: through his own gracious favor, I have been allowed directly to behold Kṛṣṇa, who is known through the Vedas. My mind thereby attained stability, and the everlasting nature of the self was firmly realized.
+</details>
 </details>

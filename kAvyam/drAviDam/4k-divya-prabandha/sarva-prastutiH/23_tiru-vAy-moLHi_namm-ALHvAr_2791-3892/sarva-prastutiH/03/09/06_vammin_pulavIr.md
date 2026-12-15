@@ -282,4 +282,38 @@ They say “Alright. We accept that there is no human being who is capable of re
 - *en thirumAlukkuch chErum* – Even without your intentions, based on the nature/content of the poem, they will reach Sriya:pathi only. Alternate explanation – As said in mudhal thiruvanthAdhi 67 “*oNdAmaraiyAL kELvan oruvanaiyE nOkkum uNarvu*” ((knowledge of) AthmA will only focus on SrIman nArAyaNan who is the lord of SrI mahAlakshmi), as true knowledge will only be focussed on SrIman nArAyaNan, as poems are garlands of words and since bhagavAn is indicated by all words, they will reach him only. \[Words that directly mean could indicate him, but how could all words which point to chith (sentient) and achith (insentient) will indicate him?\] That is – as all words indicate the combination of achith (matter/form that is visible), the jIvAthmA who controls that form and the anthAryAmi (in-dwelling super soul – bhagavAn), due to the primary importance of being the viSEshya (primary entity), the words primarily indicate him \[For example – when we say goat – it indicates the body of goat (matter – achith), the AthmA inside that body which is controlling the activities of the goat and the paramAthmA who is the antharyAmi. Similarly, “table” indicates the physical form of table, the AthmA which is inside the table and the paramAthmA who is the antharyAmi. This principle applies to every form/body which is perceivable by our senses\]. dhaksha smruthi “*yE yajanthi* …” (Whoever worships pithrus (ancestors), dhEvathAs (celestial beings), brAhmaNas with agni, it implies that they worship vishNu who is the anthAryAmi of all beings).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Come, poets! Toil with your bodies, ply [honest] handiwork, and save yourselves! We have looked: there are, at this hour, no [true] wealthy men in this enduring [transient] world. [And even] if, with your own poems, you praise the deity you have each set up for yourselves — [know that] it [all] reaches [in the end] my Tirumāl of the red-flashing radiant crown. Commentary. (Vammiṉ) If [it be asked], “Must we not [somehow] carry on the body's course (deha-yātrā), even if only by singing of men?” — I will tell you the means: come. How? — Live by ploughing and the like (kṛṣyādi). [If it be said,] “But since ploughing and the like are laborious (āyāsātmaka), are they not hard (duṣkara)? Is it not better, for the sake of livelihood, to sing of wealthy men (śrīmān)?” — We have looked whether there are in this world any wealthy men able to grant your desired fruit; and there is not one. [If it be said,] “If there are none, what of praising Indra and the rest?” — Even if, with your beautiful poems, you praise the deities you desire, [know that] all of it reaches, in the end, the holy feet of the Lord — who, as the inner Self (antarātma-bhūta) of those deities, Indra and the rest, is [truly] the consort of Śrī (śriyaḥ-pati). Therefore, praise the Lord himself — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வம்மின்புலவீர்! நும்மெய்வருத்திக்கைசெய்து உய்ம்மினோ*
+இம்மன்னுலகினில் செல்வர் இப்போதில்லைநோக்கினோம்*
+நும் இன்கவிகொண்டு நும்நும் இட்டாதெய்வமேத்தினால்*
+செம்மின்சுடர்முடி என்திருமாலுக்குச்சேருமே.
+
+**IAST-style transliteration**
+
+vammiṉpulavīr! nummeyvaruttikkaiceytu uymmiṉō*
+immaṉṉulakiṉil celvar ippōtillainōkkiṉōm*
+num iṉkavikoṇṭu numnum iṭṭāteyvamēttiṉāl*
+cemmiṉcuṭarmuṭi eṉtirumālukkuccērumē.
+
+**English translation of the pāsuram**
+
+Come, poets! Labor with your own bodies and hands, and live! We have looked and found no wealthy patrons left in this earth at present. If you praise your chosen gods with your sweet songs, the praise will properly belong to my Lord of Śrī, whose crown flashes like lightning.
+
+**English translation of the commentary — Avatārikā**
+
+They reply that they praise humans to make a living. He says it is better to live by bearing loads and working with the hands, even if the body suffers, than by depending on petty mortals. They reply that such work will not give all that they desire, so they will praise their preferred deities. He answers that those deities do not possess the excellences attributed to them: those excellences belong to his Lord. The only result would be misappropriation of praise; therefore sing the Lord himself.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Come” means “come here.” “In this enduring world”: we have investigated and found, at present, no proud and wealthy people who understand the true worth of your poems, honor them, and reward you fittingly. Moreover, even the names of the deities praised lead back ultimately to the Lord: to the extent that those names actually signify qualities, they signify him. Therefore poetry directed to those deities is, in its true meaning, poetry concerning him.
+</details>
 </details>

@@ -306,4 +306,38 @@ What caused the demons to hurt them?
 - *maN koL* … – “*valvinai malaindhu mOdha maNkoL ulagil piRappAr*” (they will take birth in the world which has land, being forcefully pushed by their sins). Those who remain stiff and indifferent without showing any emotions while experiencing bhagavAn, cannot do anything when they are severely affected by chAthurthikam (a type of deadly fever). Here “*piRappu*” (birth) is indicated for other sorrows such as old age, disease and death.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Tirumāl, who works harm upon the strong-anklet-footed asuras that hew down and devour, as their own prey, those within the cool sea-girt round — those who do not sing of him so that the melodies take hold [of them], and soar and reel and wander [in ecstasy], shall be born in this earthy world, buffeted and battered by mighty karma. Commentary. (Taṇkaṭal) Those who do not sing so that the melodies take hold [of them], and soar and reel, over the One whose sole nature is the dispelling of others' suffering (para-duḥkha-nirasanaika-svabhāva), because he cannot bear the suffering of others (para-duḥkhāsahiṣṇutā) — they are eternal transmigrants (nitya-saṃsārin) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தண்கடல்வட்டத்துள்ளாரைத் தமக்கிரையாத்தடிந்துண்ணும்*
+திண்கழற்காலசுரர்க்குத் தீங்கிழைக்குந்திருமாலை*
+பண்கள்தலைக்கொள்ளப்பாடிப் பறந்துங்குனித்துழலாதார்*
+மண்கொளுலகிற்பிறப்பார் வல்வினைமோதமலைந்தே.
+
+**IAST-style transliteration**
+
+taṇkaṭalvaṭṭattuḷḷārait tamakkiraiyāttaṭintuṇṇum*
+tiṇkaḻaṟkālacurarkkut tīṅkiḻaikkuntirumālai*
+paṇkaḷtalaikkoḷḷappāṭip paṟantuṅkuṉittuḻalātār*
+maṇkoḷulakiṟpiṟappār valviṉaimōtamalaintē.
+
+**English translation of the pāsuram**
+
+He, the Lord of Śrī, brings destruction to mighty ankleted demons who slaughter and consume the inhabitants of the ocean-girt world as their prey. Those who do not sing him so that musical modes shine, and move about leaping and dancing, are born again on earth to be battered by fierce karma.
+
+**English translation of the commentary — Avatārikā**
+
+Those who are untouched by the nature of Śrī’s Lord, who rescues the whole world by destroying its tormentors, return to saṃsāra to be overwhelmed by grief beyond endurance.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Those within the cool sea…”: demons murder people in the world without cause, consume them as food, and wear unconquerable war-anklets upon their feet so as to perpetrate such injustice. Śrī and her Lord together devise destruction for these demons. “With the musical modes…”: those who do not sing so beautifully that the musical modes themselves grow radiant, their hearts unsettled with excitement, and dance as their natural occupation, have missed the proper response.
+</details>
 </details>

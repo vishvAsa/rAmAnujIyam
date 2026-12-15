@@ -104,3 +104,114 @@ title = "51 मुक्तसंविन्निर्विषयत्व�
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 51 — Refutation of the View That Liberated Consciousness Has No Objects (*Muktasaṃvin-nirviṣayatva-bhaṅga-vāda*)**
+
+**Expanded English translation**
+
+> अनुकूलतया सर्वं पश्यन्त्या मुक्तसंविदः ।
+> आन्ध्यं निर्विषयत्वेन वदतोऽर्थान्निरुन्ध्महे ॥
+
+“We refute the position of those who, by declaring liberated consciousness to have no objects, in effect attribute blindness to a consciousness that beholds everything in a favourable manner.”
+
+Those who take over a Buddhist doctrine—“a stream of cognitions shines forth without the impress of an object”—and merely drop the word “stream” have already been shown to be outsiders to the teaching of the scriptures. The *Taittirīya* begins:
+
+> ब्रह्मविदाप्नोति परम् ।
+
+“The knower of Brahman attains the Supreme,”
+
+and explains the fruit of this knowledge:
+
+> सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता ।
+
+“He enjoys all desirable things together with all-knowing Brahman.” The fruit described is thus the **experience of Brahman endowed with divine splendour and qualities**, not bare cognition with no object. Elsewhere scripture says the purified knower attains **supreme likeness** to the Lord:
+
+> निरञ्जनः परमं साम्यमुपैति ।
+
+“Stainless, he attains the highest likeness.” This supports the liberated self's possession of knowledge extending to all things. The Lord Himself declares:
+
+> मम साधर्म्यमागताः ।
+
+“They have attained likeness to Me.”
+
+The expression “one who knows Brahman becomes Brahman” must therefore be understood as a statement of **likeness**, as when a rite intended for rivalry says that the performer becomes Viṣṇu. Performing such a sacrifice does not literally transform the rival into the Lord Viṣṇu. The text also declares a particular additional fruit, victory; this confirms the intended force of the statement. The lexicographers explain that comparisons using *iva* or *vat* may be conveyed in emphatic expressions of this kind. Even the language of complete identity can designate sameness of type or likeness, just as a poet says:
+
+> नेदं मुखमिदं पद्मं न नेत्रे भ्रमराविमौ ।
+> एतानि केसराण्येव न च दन्तार्चिषस्तव ॥
+
+“This is not a face; it is a lotus. These are not eyes, but a pair of bees; these are the lotus's filaments, not the rays of your teeth.” The emphatic “it is precisely that” serves to heighten the comparison; it does not abolish the subject of the comparison.
+
+Becoming one's own nature cannot be a newly acquired fruit, for it was already one's nature. Becoming an actually **different** nature would violate the opponent's own doctrine and is impossible in the sense proposed. Parāśara similarly states:
+
+> परमात्मात्मनोर्योगः परमार्थ इतीष्यते ।
+> मिथ्यैतदन्यद् द्रव्यं हि नैति तद्द्रव्यतां यतः ॥
+
+“The connection of the Supreme Self and the self is held to be the supreme reality; for one substance does not become the very substance of another.” [The first part of the source citation is textually uncertain.] Here *yoga* cannot mean a literal merger of numerical identities, since the continuation expressly denies one substance becoming the substance of another. The analogy of Bharata taking birth as a deer does not prove that the individual becomes the same entity as Brahman: at most it would suggest acquiring characteristics belonging to a different type, and Brahman in reality belongs to no class of finite entities. If instead the claim is that what was always Brahman merely begins to manifest as Brahman, then the formula “becomes Brahman” is still figurative in its description of an acquired end. The consistent reading is therefore likeness, as explicitly taught by the cited scriptures.
+
+Passages such as “By what should one behold whom?” and “You cannot see the seer of seeing” have been interpreted in the commentary itself. In contrast, declarations that the liberated seer **sees everything** directly establish the amplitude of the released soul's knowledge. A Smṛti comparison explains that cleansing a jewel does not generate a new radiance but removes what concealed it:
+
+> यथा न क्रियते ज्योत्स्ना मलप्रक्षालनान्मणेः ।
+> तथा हेयगुणध्वंसादवबोधादयो गुणाः ।
+> प्रकाश्यन्ते न जन्यन्ते नित्या एवात्मनो हि ते ॥
+
+“Just as light is not newly made by washing the dirt from a jewel, so knowledge and the other attributes are revealed, not generated, when the removable defects are destroyed; for they eternally belong to the self.” Sūtra and commentary also speak of awakened knowledge after liberation, and the near-final sūtra says:
+
+> भोगमात्रसाम्यलिङ्गाच्च ।
+
+“And because the indication is of similarity in enjoyment alone.” Thus, for an interpreter attentive to scripture, Smṛti, and sūtra, liberation means supreme likeness to Īśvara and the unobstructed scope of knowledge, not objectless blindness.
+
+**Another difficulty.** Your Brahman is said to be nothing but self-luminous consciousness. Does it truly possess object-directedness at one time and truly lack objects at another? Are both states unreal? Or is one real and the other unreal? If **both are real**, then the difference between object, knowing subject, and their relation is also real, contradicting nondualism. If **neither is real**, you deny the only two possible modes in which you are trying to describe cognition, and contradict yourself. If you say both are unreal only because they belong to particular times, you nevertheless import time and its distinction into your supposedly timeless consciousness. If, by assigning different times, you actually mean that only one state is real, we are in the third alternative.
+
+If **object-directedness is the timelessly real state**, all of the earlier objections return. If instead **objectlessness is timelessly real**, then bondage has never occurred; ordinary experience contradicts you; teaching has no function; the scriptures cannot be made intelligible; and your own position, which relies upon apparent knowledge and its correction, becomes inconsistent. You may say that even though there are in truth no objects, the appearance of object-directedness generates the experienced condition of bondage. But then the fact that awareness *seems* to have an object must itself be explained. Your attempt to deny even that objective orientation leaves you without an intelligible account of error. Corrective cognition in the shell-silver example does not eliminate the fact that the earlier cognition **appeared to be of silver**. To declare even this harmless description unreal is an extravagant claim.
+
+Suppose you concede that object-directedness toward illusory things is a real feature of consciousness. If that feature is **eternal**, then bondage is eternal. If it is **temporary**, it cannot be ultimately real according to your own account. If you regard it as real because it enters the very essence of consciousness, the essence itself becomes subject to beginning and ending. If you hold that the essence is eternal and this feature belongs to it as essence, the feature becomes eternal again and bondage cannot cease.
+
+Where, then, does **objectlessness** come from in a consciousness that has been directed toward objects since beginningless time? Do you say that all the **instruments and conditions for apprehending objects** finally vanish? But why should consciousness, on your own doctrine, need instruments to manifest its own nature? If these conditions produce **a second cognition**, you have conceded plurality of cognitions. If they produce the *apprehension* of an object, is that apprehension identical to consciousness or something else? If identical, the supposedly self-luminous consciousness requires no instruments. If distinct, is it a property of the subject, of the object, of both, or the very essence of the object? In the first case the subject has a real qualification; an appeal to a purely illusory qualification has already been answered. In the second, producing a property of the object does not connect it with a distinct cognition any more than producing its colour necessarily produces a knower's relation to it. In the third case, a change in the knower cannot be avoided. In the fourth, no connection between the self and the apprehended thing has been established. It is also absurd to claim that the materials for **perceiving** a thing are literally the materials for **producing** that thing: normally the thing must be there to be revealed.
+
+**Objection.** “In error, producing the cognition of a thing and producing its apparent object are one.” **Reply.** Then you approach the Buddhist *ātmakhyāti* account of error. Even your school accepts, at least for practical purposes, the need for an instrument that apprehends objects already existing. Otherwise your own critique of instantaneous or momentary objects (*kṣaṇabhaṅga*) becomes impossible. You have therefore given no account of how the independently self-shining essence of consciousness loses object-directedness merely because its supposed instruments are removed.
+
+**Objection.** “Perhaps objectlessness arises simply when the objects themselves are destroyed.” **Reply.** The destruction of something does not prevent it from remaining an **object** of cognition. Otherwise recollection and inference concerning past things would be impossible. You may say that past objects remain objects but their destruction terminates bondage. Is the “destruction” simply nonappearance, or a positive cessation? If merely nonappearance, your phrase “although objecthood persists, its destruction ends bondage” defeats itself. If there is a positive cessation, you face the previous objections concerning the reality of what is removed and the introduction of something genuinely second to Brahman.
+
+Perhaps you say consciousness apprehends the vanished things **as vanished**. Is that apprehending just the essence of consciousness, or something distinct? If it is essence, it would have been present even before liberation, so things would have been eternally recognised as absent. If distinct, is it real or unreal? If real, you again introduce a second entity. If unreal, it depends on consciousness and on continuing ignorance as its ground; ignorance and bondage have not genuinely ceased. If this minute residue of error is harmless, then, by your own reasoning, it becomes irremovable and therefore real, with the same duality difficulties; more generally you undermine the very project of explaining the world's sublation.
+
+Consequently neither the removal of the instruments of perception nor the destruction of perceived things can give your eternal, object-directed consciousness a finally objectless condition.
+
+**Objection.** “Your school too says the self is of the nature of consciousness, sometimes without objects; why cannot we?” **Reply.** We do **not** say that the inward essence of the self ever became an outward apprehension of external things. That property belongs to its **attribute of knowledge** (*dharmabhūta-jñāna*), a distinguishable mode. For you the very indivisible essence is said both to apprehend the world and to lose that apprehension; hence your difficulty is not parallel to ours.
+
+**Objection.** “Then let our consciousness be sometimes directed toward objects and sometimes without objects, just like your *dharmabhūta-jñāna*.” **Reply.** We allow **real differences in modes and states**. You deny that any genuine differentiating mode can arise in pure consciousness. You cannot borrow the explanatory resource while continuing to deny it. Moreover, if all objects are manifest **solely in dependence upon one eternal consciousness**, they too will have to be eternal if their manifestation is constitutive of what they are. If they are not manifested even in that manner, and manifestation is denied, they become sheer nonentities; if their dependence is denied, they become independently real. Thus either all the world is admitted as real—the victory of those who defend reality—or the eternality of awareness must be abandoned, bringing your position close to the Buddhist theory you oppose.
+
+The same reasoning applies to sleep, intoxication, and fainting. You say that objectless consciousness shines in those states. But nobody, while awake and attentive, remembers an **objectless, unsupported luminosity** experienced in dreamless sleep or fainting. People rather recollect that **they themselves did not perish, that objects had not ceased existing, and that outward illumination or apprehension had stopped**. The scriptural passage beginning “I did not know...” also speaks to the lack of experienced knowledge, not the direct vision of an independently shining objectless consciousness.
+
+Our school accepts, on the force of declarations such as:
+
+> न विज्ञातुर्विज्ञातेर्विपरिलोपो विद्यते ।
+
+“There is no destruction of the knower's knowing,”
+
+that the self's essential conscious substance endures through the absence of particular outwardly manifest cognitions. But in that state it cannot manifest itself in the fashion of ordinary awareness of objects; nor does a new cognition arise in the absence of appropriate instruments. This makes sense of the scriptures that deny knowledge at that moment, without denying the abiding nature of the self. The disagreement is thus not about whether a self endures in sleep, but about whether **one and the same supposedly changeless and featureless cognition** can alternately have and lack object-relations.
+
+This difficulty is even greater in liberation. Scriptures promising universal knowledge occur in contexts of **meditation on the Supreme** and explanation of **its fruit**; they cannot reasonably be limited to worldly benefits, for those very passages also describe the removal of merit and demerit and other marks of final release. Nor, when they explicitly state the fruit expected of meditation, can their testimony be discarded as mere rhetorical praise. That would discard what scripture actually says while inventing what it does not say.
+
+Therefore the consciousness of the liberated person cannot be supposed to suffer the blindness of being utterly without objects. Liberation is not the abolition of knowing things; it is perfected, unobstructed knowing in the presence of the supreme Lord.
+
+> इति शतदूषण्यां मुक्तसंविन्निर्विषयत्वभङ्गवादः एकपञ्चाशः ॥
+
+“Thus ends the fifty-first debate, refuting the objectlessness of liberated consciousness.”
+
+**Explanation in simple terms**
+
+The opponent says that liberation brings the end of all subject–object relations: since Brahman is pure consciousness, there can be nothing other than Brahman for consciousness to know. Deśika makes two kinds of argument. First, the Upaniṣads describe the liberated person as **enjoying Brahman and divine excellences** and attaining a likeness to the all-knowing Lord. Second, if one eternal consciousness really apprehended the world during bondage, the opponent needs a coherent account of how it stops doing so without changing or becoming qualified. It is not enough to say that the senses cease or that things cease to exist, because a self-luminous essence would not need the senses to be what it is, and memories still have absent things as objects.
+
+The Viśiṣṭādvaita distinction between the self's abiding conscious nature and its **attribute of knowledge** explains why knowledge can have differing scopes while the self persists. On this account, the liberated soul does not become numerically the same as God; it has an unobstructed manifestation of its own knowledge and enjoys the Lord. Deśika therefore regards “objectless liberation” as a loss rather than a perfection.
+
+**Editorial note:** Translated in the source's argumentative order with the principal quotations and alternatives; rough readings in inherited verses are not silently turned into a critical text.
+
+---
+
+---
+</details>
+
+</details>

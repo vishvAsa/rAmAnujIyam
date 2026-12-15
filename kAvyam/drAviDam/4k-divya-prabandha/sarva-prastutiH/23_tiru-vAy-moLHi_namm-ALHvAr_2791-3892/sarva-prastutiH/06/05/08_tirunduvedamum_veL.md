@@ -276,4 +276,9 @@ See nampiLLai‘s vyAkyAnam.
 - *naindhirangumE* – She became weakened. Not just bodily deterioration, even her heart is  deteriorating.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திருந்து வேதமும் வேள்வியும் திருமாமகளிருந் தாம் மலிந் திருந்து வாழ் பொருநல் வடகரை வண்தொலைவில்லிமங்கலம் கருந்தடங்கண்ணி கைதொழுத அந்நாள் தொடங்கி இந்நாள் தொறும் இருந்திருந்து 'அரவிந்தலோசந' என்றென்றே நைந்திரங்குமே. Verse. Bounteous Tolaivillimaṅkalam on the north bank of the Poruṉal, where the perfect Veda and the sacrifice, and the sacred great Lady (Śrī), [all] abound and thrive in perfection — [this town] the girl of dark, broad eyes worshipped with folded hands: from that day, [and] every day since, sitting and sitting, “lotus-eyed one (aravinda-locana)!” — [so] saying over and over, she droops [and] grieves! Commentary. (திருந்து) [The town] Tolaivillimaṅkalam on the north bank of the Poruṉal — more abundant (samṛddha) [even] than the abode [of the Lord] in the Sacred Land, where the Supreme Person, Lord of Lakṣmī, Bhū, and Nīḷā (lakṣmī-bhūmi-nīḷā-nāyaka), extolled by all the Vedas of unbroken order of accent and syllable (avipluta-svara-varṇādi-kramasarva-veda-saṃstūyamāna), worshipped by all the daily and occasional rites and the rest (nitya-naimittikādi-sarva-karma) [performed] as service to him, [rites] whose fruit is not otherwise intended [than himself] (tat-samārādhana-veṣānabhisaṃhita-phalānuṣṭhita), is enshrined and thrives — she beheld, with sacred eyes like a full-blown neytal[-lily] pool, the seating of the Benefactor of red-lotus eyes, of the radiance [that dims] the ornaments; and from that day [and] every day since, sitting and sitting, thinking [only] of those [very] eyes, and saying over and over “lotus-eyed one! lotus-eyed one!”, she droops [and] grows faint — so she says.
+</details>
 </details>

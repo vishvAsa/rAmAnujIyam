@@ -265,4 +265,9 @@ See nampiLLai‘s vyAkyAnam.
 - *endhAy – vandhu en sindhai niRandhavA – solla mAttEn* – His shining form in my heart is causing sorrow and I cannot express it. In separation, thinking about his qualities will lead to sorrow only. His reclining on the pure ocean indicates that emperumAn arrived and reclined there ahead of time, for those \[dhEvas\] who don’t even have the desire to see him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தூநீர்முகில்போல் தோன்றும் நின்சுடர்கொள் வடிவும் கனிவாயும், தேநீர்க் கமலக் கண்களும் வந்தென் சிந்தை நிறைந்தவா, மாநீர் வெள்ளி மலைதன்மேல் வண்கார் நீல முகில்போல, தூநீர்க் கடலுள் துயில்வானே! எந்தாய்! சொல்ல மாட்டேனே. Verse. Your radiant form, that appears like a pure-watered cloud; your fruit-[red] mouth; your honey-watered lotus eyes — how they have come and filled my thought! O you who sleep within the pure-watered sea, like a lush dark-blue (nīla) cloud upon a great silver mountain! O my Father, I cannot tell it! Commentary. (தூநீர்) Your brilliant (ujjvala) sacred form, that was like a rain-cloud (payoda) full of pure water (vimala-salila-paripūrṇa); your fruit- [red] mouth; and your sacred eyes, like white-lotus petals (puṇḍarīka-daḷa) — brimming with nectar (makaranda-nirbhara), sprung from deep waters (gambhīra-ambhas-samudbhūta), with well-cleansed stalks (su-mṛṣṭa-nāḷa), opened by the sun's rays (ravi-kara-vikasita) — having come, not [merely] to eyesight (nayana-gocara), and filled my thought, and become a source of affliction (vyasana-kara) — this is beyond telling — so he says.
+</details>
 </details>

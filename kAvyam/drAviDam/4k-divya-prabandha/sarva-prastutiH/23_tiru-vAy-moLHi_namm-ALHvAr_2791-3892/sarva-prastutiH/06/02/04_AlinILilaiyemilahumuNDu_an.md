@@ -284,4 +284,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kazhaRElE* – don’t keep arguing with us; you cannot speak like this. When it is just you \[who has committed offense of discarding us\] and us \[who are suffering\], how apt is it for you to argue with us? You are speaking considering us to be chEthana (one who has knowledge)! That too you are speaking more and more. Only those who have helped in difficult times, can speak \[as you have not helped, you cannot speak like this\]!
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆலினீளிலை யேழுலகுமுண்டு அன்று நீ கிடந்தாய், உன்மாயங்கள் மேலை வானவரும் அறியார், இனி எம் பரமே? வேலினேர் தடங்கண்ணினார் விளையாடு சூழலைச் சூழவே நின்று காலி மேய்க்க வல்லாய்! எம்மை நீ கழறேலே. Verse. On that day you swallowed the seven worlds and lay [reposing] on the long banyanleaf: your wonders (māyaṅkaḷ) not even the high celestials know — are they, henceforth, within our reach [to understand]? O you who are able to graze the cattle [only by] standing round about the haunts where women of spear-like broad eyes sport! Do not [try to] talk us [round]! Commentary. (ஆலினீளிலை) [Reflecting,] “my [own] delay (viḷamba) is the cause of this over-suspicion (ati-śaṅkā) of hers,” the Lord graciously says: “Am I not dependent (paratantra)? Must I not go to graze the cattle? Can [I] come the [very] moment you think [of it]? Therefore I delayed; it was not by any other [cause].” [To which she:] Is it [any] wonder that you — of this great marvel (mahāścarya), who swallowed all the worlds and lay upon a single banyan-leaf — should tell a lie, “I went to graze the cattle,” in such wise that the hearer takes it for truth? “Is [my] going to graze the cattle a lie?” [says he]. — Is it [then] standing about the sand-hillocks where women of spear-like broad eyes sport that [you] graze the cattle? These lies you need not tell us — so she says.
+</details>
 </details>

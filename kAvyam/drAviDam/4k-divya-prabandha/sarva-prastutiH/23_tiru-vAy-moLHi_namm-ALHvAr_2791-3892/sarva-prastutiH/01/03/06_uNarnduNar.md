@@ -379,4 +379,24 @@ Similar to nampiLLai‘s vyAkyAnam.
 - *ari ayan aran ennum ivarai* *uNarndhu uNarndhu uraiththu uraiththu* … – One person is the destroyer of enemies and protector (hari), one person was born directly from the navel of vishNu (brahmA), one person is in-charge only for annihilation (rudhra). By neutrally analysing the authentic texts which explain about them and reciting them, you can understand who is truly superior. Instead of siding with one person just as it is done in (the beginning of) linga purANam “please give me a text that will explain the glories of lingam” (and then the rishi explains the glories of lingam in that purANam), you should analyse the svarUpam (true nature) and svabhAvam (attributes) of these persons. If that is done, you will understand that one person is supreme among the three. You can then hear about him and meditate on him and finally approach him to accomplish the ultimate goal (of being accepted by him to render service to him).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Even though, realising and realising again, you come to know this [pure] state of the self — sunk beneath [matter yet distinct], risen above it, wondrous — O souls, the Lord’s own state is hard to know! Therefore, realising and realising, declaring and declaring, contemplate these — Hari, Aja, and
+
+Hara — until one [of them] stands clear in your mind [as the true Lord]. (Uṇarndhuṇarndhu) Even if one clearly realises, exactly as it is, the pure essential nature of the self — whose sole nature is to be a knower, which is all-pervading by way of its knowledge, and which is released from matter — it is still hard to know whether this Lord of all, who has descended in the forms of gods, men, and the like for the sake of being resorted to by His devotees, is Brahmā, or Rudra, or Nārāyaṇa. ‘Then how is one to know?’ Perform much  hearing  and  reflection  upon  the  scriptures (bahu-śāstra-śravaṇa-manana) with regard to these — Hari, Aja, and Hara. Doing so, one of them will shine forth as the Lord; take refuge in Him, he says. TRANSLATOR’S NOTE Even correct knowledge of the soul does not by itself settle who God is. The method prescribed is not blind faith but sustained study and reflection (śravaṇa-manana) across the scriptures, weighing Hari (Viṣṇu), Aja (Brahmā), and Hara (Śiva); the truth, Piḷḷān promises, emerges of itself — as the next verse confirms.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O living beings! By repeated knowing one may know the condition of the self which, descending and expanding, takes exalted form; but the Lord's condition is difficult to know, however much one knows. Examine again and again the three called Hari, Aja, and Hara; determine whom one has resolved upon, establish Him in the heart, and worship Him.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Since the Supreme Lord incarnates in a manner resembling Brahmā and Rudra in order to become accessible, the old doubt of His inaccessibility may return in a new form: which of the three is truly to be approached? The sixth verse removes this difficulty by setting out the means of determining the reality of the three forms (*mūrti-traya-nirṇaya*).
+
+**Vyākhyāna:** “Knowing again and again”: The repetition indicates that being a knower (*jñātṛtva*) is not an adventitious condition of the self but its innate, eternal property. “Descending ...”: The self extends the radiance of its knowledge throughout the ten directions and exists distinct from matter. Through hearing, reasoning, and the other disciplines, one may directly realize this nature of the self. But since the Supreme Lord appears to restrict Himself and stands on a level with Brahmā and Rudra, it is difficult to determine which of the three is truly God. “Having considered ...”: Examine intensely their qualities, forms, names, and other characteristics, together with the scriptural testimonies that declare them. Determine which among the three is the Lord, establish that One within the heart by contemplation and related practices, and take refuge in Him.
+</details>
 </details>

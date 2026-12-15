@@ -340,4 +340,24 @@ See nampiLLai‘s vyAkyAnam.
 - *mayarvaRuththEnE* – Because he is the one who is enjoying the results as said in thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*” (I am unable to bear this life in samsAram) , he says he eliminated them.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Being the tender shoot of the cowherds, He let Himself be cuffed by them —
+
+the wondrous Benefactor, my ruby radiance, the pure nectar — drinking Him, and drinking Him again, I have severed the delusion of my illusory birth. (Āyar) Thus, drinking and drinking again the pure nectar that is our Lord — endowed with auspicious qualities such as  tenderness  toward  His  devotees  (vātsalya), condescension (sauśīlya), beauty (saundarya), and lustre (aujjvalya) — I have removed the saṃsāra that at all times obstructs union with Him, he says. TRANSLATOR’S NOTE The  image  of  the  cosmic  Lord  submitting  to  a cowherd-mother’s  scolding  cuff  (Yaśodā  binding  the butter-thief) is Piḷḷān’s favourite emblem of sauśīlya: supreme majesty that stoops to be handled. This very stooping is the ‘nectar’ the Āzhwār drinks.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Drinking again and again the pure nectar of the wondrous Lord, my jewel-like splendour—who became chief of the cowherds and suffered blows at their hands—I have removed the delusion arising from my illusory births.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the third verse he says that merely by enjoying the Lord as something sweet to himself, all his sufferings belonging to *saṃsāra* have vanished.
+
+**Vyākhyāna:** “Chief of the cowherds ...”: He regarded the cowherds' very existence as His own existence and, unable to live except by enjoying something belonging to them, stole butter and was caught. In an extraordinary event, all the inhabitants of the village, even those more tender toward Him than His mother, beat Him. Yet through this closeness to His devotees He made His priceless beauty available for my enjoyment. “Pure nectar ...”: He is nectar of a purity that removes *saṃsāra*, available to be enjoyed at every time, by persons of every qualification, without ritual constraints. By drinking ever more of that nectar I dispelled all the ignorance and its companions accumulated through birth in *saṃsāra*.
+</details>
 </details>

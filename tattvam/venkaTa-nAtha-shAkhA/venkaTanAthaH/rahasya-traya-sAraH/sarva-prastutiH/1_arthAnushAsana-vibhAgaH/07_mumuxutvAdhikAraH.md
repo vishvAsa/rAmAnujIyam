@@ -88,6 +88,13 @@ and also the nature of the body which is like a prison-house ?
 लोगत्तिल् कस्तितिक्षेत बन्धम् ऎऩ्ऱु सॊऩ्ऩ बन्धासहनपूर्वकमोक्षेच्छै उण्डागुम् रीदियै क्रममाग उपपादिक्किऱार् इप्पडि इत्यादि चूर्णिकैयाले. इप्पडि - प्रधानप्रतितन्त्राद्यधिकारचतुष्टयङ्गळिऱ्चॊऩ्ऩबडि. 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+७. मुमुक्षुत्वाधिकारः (मोक्ष की अभिलाषा का अधिकार)
+
+भला ऐसा कौन है जो संसार के बन्धन को सहेगा—वह जिसने काल के आवर्तनों को, जड़ द्रव्य (प्रकृति) तथा उसके कार्यों अथवा परिणामों को (जो ज्ञान का संकोच उत्पन्न करते हैं), इस लोक तथा स्वर्ग के भोगों के उपभोग में निहित दोषों को, पाप के फलस्वरूप होने वाले अग्निकुण्ड-सदृश कष्टों के अनुभव को, अपने और परमेश्वर के बीच अनिवार्य रूप से विद्यमान यथार्थ सम्बन्ध को, दिव्य आनन्द के लोक को, तथा कारागार-सदृश शरीर के स्वरूप को भी भलीभाँति समझ लिया हो?
+</details>
+
 <details><summary>मूलम् (सं॰प॰)</summary>
 
 कालावर्तान् प्रकृतिविकृतीः कामभोगेषु दोषान्  
@@ -464,6 +471,94 @@ and also the nature of the body which is like a prison-house ?
 दिव्यं—मिगवुम् सिऱन्ददाऩ यत् पदं—शास्त्र प्रसिद्धमाऩ यादॊरु परमबदमो तत्—नित्य परमानन्दमाऩ अन्द स्तानत्तैयुम्, काराकल्पं—सिऱैक्कूट्टुक्कु समानमाऩ वपुः अपि—तऩदु प्राकृत शरीरत्तैयुम्.  
 प्राकृत शरीरत्तै विट्टालल्लदु नऩ्मै इल्लै ऎऩ्ऱऱिवित्तबडि.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**The Section on the Desire for Liberation (*Mumukṣutvādhikāra*)**
+
+*Obeisance to Śrī. Obeisance to Śrī Rāmānuja. Obeisance to Nigamānta Mahādeśika.*
+
+**Mūlam**
+
+The whirlings of time ... **[The opening is supplied by the commentary; the mūlam line itself is cut.]**
+
+**Sāraprakāśikā**
+
+Through the preceding four sections the natures of the attainable goal, the means of attainment, and their obstacles were shown together with the relations relevant to the seeker of mokṣa. From this point onward the text begins to set out the qualifications for undertaking the upāya.
+
+Since the essence of the *Rahasya-traya-sāra* is *bharanyāsa*, the author will first establish the qualification for prapatti: *ākiñcanya*, the recognition that one possesses no adequate independent means, together with *ananya-gatitva*, the recognition that there is no other refuge. In the introductory discussion, Bhagavān’s favorable disposition had been spoken of as one cause of eligibility. Statements such as “the person whom [Madhusūdana] beholds at birth ...” show that the Lord’s gracious glance becomes a cause of the desire for liberation, ordinarily through the channel of ācārya-instruction. The previous four sections, taught through that instruction, therefore prepare this new section.
+
+This section now shows the desire for liberation (*mumukṣutva*) that results from such knowledge and that qualifies one for undertaking the saving means. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Even when the sixfold doctrinal content culminating in the reality of the Supreme Deity is known, eligibility for the liberating means is not complete if dispassion is absent. The present section therefore establishes the arising of *mumukṣutva* together with the knowledge and dispositions that accompany vairāgya. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+Following the principle “the one afflicted by the threefold suffering should inquire into Him for the sake of immortality,” the author first examines the forms of Prakṛti and its products together with the inequalities produced in them by time. He then shows that one who knows Bhagavān as the supreme goal and knows himself to be fit for the experience of Him finds saṃsāra intolerable.
+
+Alternatively, the knowledge taught in the four previous sections—beginning with the distinction between what is common and what is distinctive, and including the relations of *śeṣa* and *śeṣin*, the five objects of knowledge, the three realities, and the supremacy of the Lord—has as its fruit a desire for liberation characterized by inability to tolerate bondage. The present section shows that fruit.
+
+The verse is construed: “Knowing the whirlings of time, the transformations of Prakṛti, the defects in desired enjoyments, the experience of suffering whose outcome is sin and which is like a pit of flame; knowing the exact nature fixed in oneself and in the Supreme; knowing that divine abode; and knowing even this body to be like a prison—who could endure bondage?”
+
+“The whirlings of time” are days and nights, fortnights, months, sacrificial seasons, half-years, years, and so on, which revolve like a wheel and seize the powerless beings caught within them, dragging them downward like a whirlpool. The changes brought about by this wheel of time are then indicated by the phrase “the transformations of Prakṛti.” **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+To establish how the previously taught knowledge, accompanied by the many auxiliaries of dispassion, produces eligibility in the form of desire for liberation, the author begins a new section and summarizes its subject in the verse “the whirlings of time ...” The cycles of creation, preservation, and dissolution revolve like a whirlpool; Prakṛti and its transformations, together with the defects of their enjoyments, are to be known as the field from which the seeker longs to escape. **[Text cut.]**
+
+**Mūlam**
+
+“The transformations of Prakṛti; the defects in desired enjoyments; the experience of suffering whose consequence is sin, like a pit of flames ...”
+
+**Sāraprakāśikā**
+
+“Prakṛti and its transformations” refers first to the eight prakṛtis—Prakṛti, Mahat, Ahaṃkāra, and the five subtle elements—which serve as the material causes of the body. The products fashioned from them are the eleven senses and the five gross elements; these are denoted by the term *vikṛti*.
+
+“Desired enjoyments” are sounds and the other sense-objects that are sought after, together with worldly and heavenly forms of prosperity. Their defects differ. Even when they are not prohibited, they are small, unstable, finite, and so forth. When they are prohibited, they bring direct harm and further bondage.
+
+The “pit of flame” is a pit filled with fire. Suffering in saṃsāra is comparable to it in sheer hostility and intolerability. “Whose outcome is sin” means that suffering itself can become the occasion for further sinful action: poverty or pain gives rise to confusion, confusion to wrongdoing, wrongdoing to hellish experience, and that in turn to further states in which suffering and sin reproduce each other. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The cycles of creation and destruction, the material nature of the world and its products, and their defects are to be contemplated. Among those defects are smallness, instability, finitude, mixture with pain, ending in pain, and their power to generate false self-identification. The pains experienced here and hereafter are as intolerable as a pit of blazing fire and are also established by perception and revelation as causes and fruits within the cycle of sin. **[Text cut.]**
+
+**Mūlam**
+
+“... the exact nature fixed in oneself and in the Supreme, and that divine abode ...”
+
+**Sāraprakāśikā**
+
+“The exact nature fixed in oneself” means one’s natural characteristics: being a knower and experiencer, being dependent, being a *śeṣa* who exists solely for Bhagavān, possessing no other rightful master, having no other refuge, and having no goal other than Him.
+
+“The exact nature fixed in the Supreme” means the true nature of the Person higher than all: His essential being as unlimited knowledge and bliss; complete opposition to every defect; being the natural, limitless, inexhaustible treasury of innumerable auspicious qualities; possessing a unique divine form conforming perfectly to His will, inconceivable, wondrous, eternal, flawless, and unsurpassed in splendor, beauty, fragrance, softness, grace, youth, and infinitely many other qualities; having both vibhūtis as His body; and making creation, preservation, dissolution, and His other cosmic activities into divine play.
+
+“And that divine abode” means the Supreme Abode celebrated in statements such as: “The seers ever behold that supreme station of Viṣṇu”; “there those of unsurpassed greatness rejoice”; “there the ancient Sādhyas dwell”; “above the abode of Brahmā is that supreme station of Viṣṇu, the pure eternal Light”; and in descriptions of Vaikuṇṭha as filled with delightful aerial mansions, assemblies, playgrounds, spotless lotus-ponds, auspicious forests and gardens, wells and lakes, and clusters of trees; as non-material, inaccessible to the non-Vaiṣṇava, free from the three guṇas, and radiant like ten thousand suns. The connective “and” includes the complete divine experience found there, the perfect correspondence between the liberated condition and the true nature of the self, and the fact that there is no return from that state.
+
+“Even the body like a prison”: if a crown prince, fit by birth to mount the royal throne, is confined within a prison, that confinement is misery even if he is otherwise protected there. Likewise, for a self whose nature is eternal service to Bhagavān, embodiment in saṃsāra is prison-like. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The verse includes knowledge of oneself and the Supreme exactly as they are, the distinct excellence of the divine abode, and the recognition that the present body is analogous to imprisonment. **[Text cut.]**
+
+**Mūlam**
+
+“Knowing even the body to be like a prison, who could endure bondage?”
+
+**Sāraprakāśikā**
+
+The prison analogy is precise: just as a royal prince’s confinement remains suffering even if he is sustained there, so existence in a body produced by Prakṛti is intolerable to the self who knows its own proper destiny. The word “even” includes the body’s perishability and other defects as further reasons for detachment.
+
+Knowing all the forms just described, who could bear bondage? No one who truly knows them can bear it.
+
+The first half of the verse showed how the teachings of the section on the three realities produce inability to tolerate bondage: time and Prakṛti, through their transformations, generate the defects of finite enjoyment. The phrase “even the body like a prison” shows why the self’s conjunction with matter must be rejected, since that conjunction produces the false identification of self and body. “That divine abode” shows how the objects taught in the section on the five matters awaken dissatisfaction with bondage by revealing the true destination. “The exact nature fixed in oneself and in the Supreme” shows how the knowledge of the fundamental relation between self and Lord, taught in the principal doctrinal sections, generates the same intolerance. The supremacy of the Lord established in the immediately preceding section is likewise included in this exact knowledge of the Supreme. Thus all the preceding doctrine converges in *mumukṣutva*. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Who, after learning through the ācārya the cycles of time and the rest in their true nature, could continue to tolerate the bondage beginning with saṃsāra? True knowledge necessarily gives rise to aversion toward bondage. **[Text cut.]**
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -586,6 +681,21 @@ Thus, from the Śāstras which treat of the soul, a man should understand the pr
 पॊदुवागक् कूऱि इदु मोक्षरुचिक्कुम् कारणम्, इदु मोक्षरुचिक्कु मट्टुम् कारणमॆऩ्ऱु तॆळिवदऱ्काग मेले पिरित्तुक् कूऱुगिऱार् ऎऩ्ऩलुमाम्.  
 तत्त्वत्रयादिगारत्तिल् देहात्मविवेकमुम् जीवबरविवेकमुम् अऱिविक्कप्पॆऱ्ऱदु.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Having thus clearly understood these matters through the teachings concerning the self ... **[Text cut.]**
+
+**Sāraprakāśikā**
+
+The preceding verse summarized how the knowledge taught in the earlier sections gives rise to desire for liberation. The author now states the process in prose. The reality (*tattva*) among the triad of reality, means, and goal has been explained; the saving means (*hita*) will be explained next, and before that its qualification must be established. The first element of this qualification is understanding that the self is radically distinct from insentient matter and therefore cannot find its true good in bondage to it. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+When these matters have been learned as they truly are, dispassion from saṃsāra necessarily arises. **[Text cut.]**
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -632,6 +742,11 @@ which are attributes of the self.
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 इव्वर्थङ्गळै - शरीरात्मभावसंबन्धार्थङ्गळै. अध्या-त्मशास्त्रङ्गळ् - उपनिषत्तुक्कळुम्, सात्त्विकेतिहासपुराणङ्गळुम् आऴ्वार्गळुडैय दिव्यसूक्तिकळुम्. तॆळिन्दु - अज्ञानसंशयविपर्ययादिगळऱ सोपपत्तिकमाग विशदज्ञानत्तै यडैन्दु. इदु पूर्वसिद्धतत्त्वज्ञानरूपप्रथमपर्वत्तिऱ्कु अनुवादकम्. द्वितीयपर्वत्तै यरुळिच् चॆय्गिऱार् स्वयंप्रकाशत्वेत्यादिना वैलक्षण्यत्तैक्कण्डु इत्यन्तेन । इदऩाल् तत्त्वत्रयाधि-कारत्तिल् निरूपिक्कप्पट्ट अर्थङ्गळिल् आत्मावुक्कु देहेन्द्रियादिवैलक्षण्यप्रतिपादकमाऩ अंसम् मोक्षोपयुक्तमॆऩ्ऱु वॆळियिडप्पट्टदु. इङ्गु कण्डु ऎऩ्बदाल् मम शरीरं, ममेन्द्रियं, अहं जानामीत्यादि व्यतिरेकप्रत्यक्षमुम् विवक्षितम्. 
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस प्रकार, आत्मा का प्रतिपादन करने वाले शास्त्रों से मनुष्य को अब तक व्याख्यात सिद्धान्तों तथा सत्यों को समझ लेना चाहिए। उसे स्पष्ट रूप से यह जान लेना चाहिए कि आत्मा स्वयंप्रकाश है, ज्ञाता, कर्ता तथा भोक्ता है, शरीरधारी है; और यह कि आत्मा अणु है, नित्य है, अवयव अथवा अंगों से रहित है, न काटी जा सकती है, न जलाई जा सकती है, न किसी प्रकार क्षत, शुष्क अथवा अन्यथा प्रभावित की जा सकती है; और यह कि उसका स्वरूप ऐसा है जो वृद्धि अथवा ह्रास को स्वीकार नहीं करता; और इन समस्त दृष्टियों से वह शरीर, इन्द्रियों आदि से भिन्न है, जो आत्मा के धर्म (उपाधि) मात्र हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -735,6 +850,22 @@ which are attributes of the self.
 **[[आ तावुक्कु|आत्मावुक्कु]] विशेषणीभूत देहेन्द्रियादि वैलक्षण्य[[त्रॆ|त्तै]]** - देह मत्तु इन्द्रियगळु आत्माविगॆ विशेषणगळु, ई लीलाविभूतियल्लि जीवात्मनु इरुववरॆगू ईतनिगॆ देह मत्तु इन्द्रियगळ सम्बन्धवु तप्पिद्दल्लवु. आदुदरिन्द इवु ई आत्मनन्नु अनुसरिसि बरुत्तवॆ. आदुदरिन्द अपृथक्सिद्ध विशेषणगळागि मरणानन्तरवू आत्मनु देहवन्नु बिट्टु होगुवागलू इन्द्रियगळु सूक्ष्मदॆसॆयल्लि हिम्बालिसुत्तवॆन्दु श्रुतियल्लि हेळल्पट्टिरुत्तदॆ. आदुदरिन्द आगलू कूड इवु ई जीवात्मनिगॆ विशेषणवु. इवुगळादुदरिन्द आत्मनिगॆ विशेषणीभूतवादवु ऎन्दु हेळल्पट्टिरुत्तदॆ. देहेन्द्रियादि ऎम्बल्लिरुव आदिपददिन्द मनस्सु, प्राण, बुद्धिगळु हेळल्पट्टवु. आत्मा इवुगळिगिन्त बेरॆयागि विलक्षणनु ; हीगॆ इवॆल्लक्किन्त विलक्षणनॆन्दु [[श्री यामुनॆयरु|श्रियामुनेयरु]], “[[देहेन्द्रिय मनः प्राणधीन्यू Z नन्य साधनः|देहेन्द्रियमनःप्राणधीभ्योऽन्योऽनन्यसाधनः]]” ऎम्ब [[श्लोकार|श्लोकद]] मूलक अप्पणॆ कॊडिसिरुत्तारॆ. आत्मा [[SC|वु]] “अहं” ऎन्दु तोरिबरुवदरिन्दलू, नन्न देह, नन्न कण्णु, नन्न मनस्सु इत्यादिगळिन्द नानु ऎम्बुवदु, देह कण्णु मनस्सुगळिगिन्तलू भिन्नवॆन्दु भाविसतक्कद्दु. आदरॆ नन्न आत्मा ऎम्ब प्रयोगवू उण्टल्ल, हागादरॆ नानु ऎम्बुवदु [[आत्याविगिन्त|आत्माविगिन्त]] बेरॆये ऎन्दरॆ, नन्न आत्मा ऎम्बुवदरिन्द ई देहदल्लिरुव [[आता|आत्मा]] ऎम्ब भावदिन्द हागॆ प्रयोगवॆन्दरियतक्कद्दु. आदुदरिन्द देहेन्द्रियादिगळिगिन्तलू आत्मा विलक्षणनॆन्दु हेळल्पट्टितु. हेगॆ विलक्षणनॆन्दरॆ ज्ञातृत्व, कर्तृत्व, [[लोकत्यादि|भोक्तृत्वादि]] गुणगळिन्द विलक्षणनॆम्ब भाववु.
 
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+By reflecting upon the self’s characteristics—self-luminosity, being a knower, being an agent and experiencer, possessing a body while itself atomic, eternal and partless, incapable of being cut, burned, wetted, dried, or otherwise physically altered, and free in its essential nature from growth and decay—one distinguishes the self from the body, senses, and other things that merely qualify or serve it. From this one understands that the self is capable of passing to another world and taking another body. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+The author shows that knowledge of the self has *mumukṣutva* as its practical fruit. Self-luminosity, eternality, atomicity, and the like establish the self’s distinction from the body independently of anything else. Agency and enjoyership distinguish it from the senses, which are merely instruments. Being a knower distinguishes it from *dharmabhūta-jñāna*, which is its attributive consciousness. In this way discrimination is established, along with the self’s distinction from Īśvara. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The text now explains in their true form the self, the Supreme, the divine abode, and the other matters summarized in the preceding verse. It begins with self-luminosity and the characteristics of the self. **[Text cut.]**
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -923,6 +1054,11 @@ and abstains from those actions which are the causes thereof.
 कर्मङ्गळिऩिऩ्ऱुम् निवृत्तराय् - निषिद्धकर्मङ्गळिल् निऩ्ऱुम् निवृत्तरायॆऩ्ऱबडि. ऒरुवऩुक्कु लोकान्तरगमनयोग्यतैयुम् देहान्तरप्राप्तियोग्यतैयुम् नमक्कु उण्डॆऩ्ऱु निश्चयम् पिऱन्दालवऩ् नरकपतनादिजन्मान्तरक्लेशङ्गळुक्कञ्जुवाऩ्. अन्द अच्चत्ताल् निषिद्धत्तिल् निऩ्ऱुम् निवृत्तऩागवुमा वाऩॆऩ्ऱु करुत्तु.  
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस दृढ़ विश्वास के साथ कि आत्मा दूसरे लोक में जाने तथा दूसरा शरीर ग्रहण करने में समर्थ है, मनुष्य सामान्य रूप से यह सीख लेता है कि उसके लिए इस लोक में प्राप्त लक्ष्यों से उच्चतर लक्ष्य अथवा साध्य सम्भव हैं। वह नरक आदि में गिरने अथवा किसी अन्य जन्म के कष्टों का अनुभव करने के विचार से भयभीत हो जाता है और उन कर्मों से विरत रहता है जो उनके कारण हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 नरकपतनादिजन्मान्तरक्लेशङ्गळुक्कञ्जि यवऱ्ऱिऩ् कारणङ्गळाऩ कर्मङ्गळिऩिऩ्ऱुम् निवृत्तराय्,
@@ -980,6 +1116,7 @@ and abstains from those actions which are the causes thereof.
 तक्कद्दॆन्दु सूचिसल्पट्टितु. [[प्रधान प्रतितन्त्राधिकारदल्ल|प्रधानप्रतितन्त्राधिकारदल्लि]], [[अर्थपं चकाधिकारदल्लि|अर्थपञ्चकाधिकारदल्लि]], [[तत्वत्रयाधिकारदल्ल|तत्त्वत्रयाधिकारदल्लि]], उपपादिसल्पट्ट [[जीवेश्वररु गळिगिरुव|जीवेश्वररुगळिगिरुव]] व्यत्यास मत्तु, ईश्वरनु हेगॆ विलक्षणनॆम्ब ज्ञानवु हेगॆ मुमुक्षुविगॆ आवश्यकवॆम्बुवदन्नु मुन्दॆ तोर्पडिसुत्तारॆ.
 
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1029,6 +1166,11 @@ to desire the glory due to his essential nature (of rendering service to Bhagav�
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 इऩि मेल् पर्वत्तैक् काट्टुगिऱार् आधेयत्वेत्यादिना । इवैगळ् प्रधानप्रतितन्त्राधिकार-निर्णीतधर्मङ्गळ्. अल्पशक्तित्वमॆऩ्गिऱदु तत्त्वत्रयाधिकारत्तिल् ईश्वरऩुक्कु तदुभयनियन्तृत्व-कथनत्ताले अर्थसिद्धमाऩ धर्मम्. अणुत्वेत्यादि दुःखादियोग्यत्वेत्यन्तं तत्त्वत्रयाधिकारलब्धम्. अत्र आदिशब्देनसुखादिगळुक्कु ग्रहणम्. अशुभाश्रयत्वादिगळ् परदेवतापारमार्थ्याधिकारसिद्धङ्गळ्. इङ्गु आदिपदत्ताले कर्मवश्यत्वादिगळुक्कु ग्रहणम्. उण्डाऩ - जन्यमाऩ. विशेष्य-भूतेश्वरव्यावृत्ति निश्चयत्ताले - प्रकारीभूतऩाऩ पूर्वोक्तधर्मविरुद्धधर्माश्रयऩाऩ ईश्वरऩैक् काट्टिलुम् व्यावृत्ति; (वैलक्षण्यम्) अदऩुडैय निश्चयत्ताले. भगवत्कैङ्कर्यरूपमाऩ स्वरूपप्राप्तविभवत्तै - शेषियाऩ भगवाऩुडैय कैङ्कर्यम् शेषऩाऩ जीवऩुक्कु स्वरूपप्राप्तमाऩ सम्बत्तु; अदै. अपेक्षिक्कैक्कु योग्यराय् - व्यावृत्तिनिश्चयाभिन्नयोग्यतावाऩायॆऩ्ऱबडि. इङ्गु आधेयत्वविधेयत्वशेषत्वङ्गळाले उण्डाऩ ईश्वरव्यावृत्तिनिश्चयम् अन्द कैङ्कर्यविभवत्तै स्वरूपप्राप्तमाग वऱिन्दपेक्षिक्कैक्कु उऱुप्पाम्. इवऩ् ऒरु धर्मङ्गळाल् ईश्वरव्यावृत्तऩायिरुन्दालुम् शेषत्वादिरहितऩागिल् भगवत्कैङ्कर्यत्तै स्वरूपप्राप्तमाग अऱिन्दु अपेक्षिक्कमाट्टाऩिऱे. अदिल् स्वामियुगन्दगैङ्गर्यमिवऩुक्कु पुरुषार्थमागैक्कु शेषत्वमुऱुप्पायिरुक्कुम्. अदै स्वामिक्कु उगप्पाऩबडियिले सॆय्यवेण्डुमॆऩ्गिऱ वपेक्षैक्कु उऱुप्पायिरुक्कुम् विधेयत्वम्. तऩक्कु अवऩुडैय अपृथक्सिद्धत्वत्तैयऱिन्दु सर्वदा अन्द कैङ्कर्यत्तैयपेक्षिक्कैक्कु उऱुप्पाम् आधेयत्वम्. अल्पशक्तित्वादिगळालुण्डाऩ ईश्वरव्यावृत्तिनिश्चयम् तऩक्कुक् कैङ्कर्यापेक्षैक्कु उऱुप्पाम्. इवऩुम् सर्वशक्तऩाय्, विभुवाय्, अज्ञानसंशयादिदोषरहितऩाय् शुभाश्रयऩुमायिरुन्दाल् अन्ततः ईश्वरऩागवे आगवेण्डुमागैयालिवऩुक्कु ईश्वरकैङ्कर्यापेक्षैयॆऩ्बदु ऒऩ्ऱु घटियातिऱे.  
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+वह इस विषय में भी दृढ़ विश्वास कर लेता है कि वह ईश्वर से भिन्न है—इस अर्थ में कि जहाँ वह ईश्वर द्वारा धारित एवं नियन्त्रित है, केवल उन्हीं के प्रयोजनों की सिद्धि के लिए विद्यमान है, और इसके अतिरिक्त दुर्बल, अणु, तथा अज्ञान, सन्देह, भ्रम, कष्ट आदि के अधीन है, एवं अशुद्धियों का आवास है—वहीं ईश्वर, जिनके वह (जीव) एक धर्म-स्वरूप है, इन समस्त दृष्टियों से सर्वथा विपरीत हैं। इस ज्ञान से वह अपने स्वरूप के अनुरूप महिमा (अर्थात् भगवान् की सेवा) की अभिलाषा करने के योग्य हो जाता है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1092,6 +1234,30 @@ to desire the glory due to his essential nature (of rendering service to Bhagav�
 [[तत्वत्रयाधिकारदल्लि|तत्त्वत्रयाधिकारदल्लि]], सर्वेश्वरनिन्द व्यावृत्तियु हिन्दिन नाल्कु [[अधि कारगळल्लू|अधिकारगळल्लू]] उपपादितगळागिरुवदरिन्द, आ ज्ञानदिन्द मुमुक्षुविगॆ सर्वॆश्वर [[कैङ्करवे|कैङ्कर्यवे]] सरियाद स्वरूपवॆन्दु अदन्ने अपेक्षिसुव योग्यतॆयुण्टागुत्तदॆन्दु हेळि, अन्तह योग्यतॆयुळ्ळवने [[मुमु कुवु|मुमुक्षुवु]] ऎन्दु अप्पणॆकॊडिसिरुत्तारॆ. ईश्वर व्यावृत्ति हेगॆन्दरॆ [[जीव नु|जीवनु]] आधेयनु, ईश्वरनु आधारनु; जीवनु विधेयनु, ईश्वरनु [[निया मकनागि|नियामकनागि]] स्वतन्त्रनु; जीवनु शेषनु, ईश्वरनु शेषियु; जीवनु [[अल्प शक्तनु|अल्पशक्तनु]], ईश्वरनु [[सत्वशक्तनु|सर्वशक्तनु]]; जीवनु अणुवु, [[सरेश्वरनु|सर्वेश्वरनु]] विभुवु ; जीवनु ई प्रकृतिसम्बन्धदिन्द [[ज्ञानसंशयविपरिययुक्तनु|ज्ञानसंशयविपर्यययुक्तनु]] [[ईश्व रनु|ईश्वरनु]] [[सत्वज्ञनु|सर्वज्ञनु]]; जीवनु ई लीलाविभूतियल्लि दुःखादियोग्यनु, ईश्वरनु आनन्दमयनु; जीवनु इल्लि अशुभाश्रयनु, ईश्वरनु [[शुभाश यनु|शुभाश्रयनु]]; हीगॆ ईश्वरनु जीवसामान्यक्किन्तलू मत्तु [[बद्ध जीवनिगिं तलू|बद्धजीवनिगिन्तलू]] विलक्षणनॆम्ब भाववु. आदुदरिन्द तन्न स्वरूपवु अन्तह [[विल क्षणनादवनिगॆ|विलक्षणनादवनिगॆ]] [[कैङ्कय्य|कैङ्कर्य]] माडुवदे ऎन्दु हेळि, अदे तनगॆ परम साम्राज्यवु. हागॆ [[भाविसुवनीग|भाविसुववने]] मुमुक्षुवु ऎम्ब [[तात्सरवु|तात्पर्यवु]].
 
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+By recognizing this distinction one understands, in a general way, that the self is fit for a goal transcending ordinary worldly existence. Fear then arises toward the sufferings of future births, including falls into hell, and one becomes detached from the karmas that generate such states. One further recognizes oneself as supported by another, subject to another’s command, a *śeṣa*, of limited power, and so forth. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+The author next says that relational knowledge also serves the desire for liberation. Knowledge that one is supported, governed, and subordinate to the Lord awakens the orientation toward the Master’s *kainkarya*. Thus the usefulness of knowledge of the self and the Supreme has been shown; knowledge of their relation is useful in the same way, because it generates the disposition to serve the true Lord. **[Text cut.]**
+
+**Mūlam**
+
+One also recognizes that the self is atomic, liable in bondage to ignorance, doubt, error, and suffering, and unfit to be the supreme auspicious support; by contrast the Lord, who is the substantive of these relations, is free from such limitations and is fit to be desired as the unsurpassed goal. **[Reconstructed from a damaged line.]**
+
+**Sāraprakāśikā**
+
+One may object: if the spiritual śāstras themselves suffice to produce knowledge of reality and therefore the desire for liberation, what special need is there for the three Rahasyas? The answer follows. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The text now explains the mode of knowing the exact nature fixed in oneself and the Supreme and the forms of *ahaṃkāra* and *mamakāra* that such knowledge removes. **[Text cut.]**
+</details>
+
 </details>
 
 ## श्री-मन्त्रार्थतो ऽहं-कार-निवृत्तिः
@@ -1168,6 +1334,11 @@ and of 'mine' in regard to those things that are connected with the body.
 **प्रतिपन्नमाऩ** – मन ज्ञाने, मन परिमाणे, मन अवबोधने ऎऩ्गिऱ व्युत्पत्तिकळैक् कॊण्डु ज्ञातङ्गळाऩ.  
 **ज्ञानत्वाद्यनुसन्धानत्ताले** - इङ्गु आदिपदत्ताल् अणुत्वादिपरिग्रहः ।  
 **अनुसन्धानत्ताले** ऎऩ्बदऱ्कु अडियऱुत्तु ऎऩ्बदोडन्वयम्. देहतदनुबन्धिकळिल् वरुम् अहङ्कारममकारङ्गळैयुम् - देहत्तिल् वरुवदु अहङ्कारम्. देहानुबन्धिकळाऩ पुत्रादिगळिल् वरुवदु ममकारम्. प्रथमाक्षरत्तिल् लुप्तचतुर्थियाले - अकारत्तिलेयिरुन्दु समासत्ताले लोपित्तदाऩ आय ऎऩ्गिऱ चतुर्थियाले. प्रतिपन्नमाऩ तादर्थ्यत्ताले - ज्ञातमाऩ अकारार्थशेषत्वत्ताले यॆऩ्ऱबडि. इदऱ्कुम् अडियऱुत्तु ऎऩ्बदोडन्वयम्. देहातिरिक्तात्मस्वरूपतद्गुणङ्गळिल् - मकारत्तालेदेहातिरिक्तऩागत् तोऩ्ऱिऩ आत्मस्वरूपत्तिलुम् तदनुबन्धिकळाऩ ज्ञानाद्यात्मगुणङ्गळिलुम्.  
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+तत्पश्चात् वह तिरुमन्त्र से—जो समस्त आवश्यक तत्त्वों का संक्षिप्त सार है—अत्यन्त महत्त्वपूर्ण सत्यों का साक्षात्कार करता है। उसके प्रथम पद 'ॐ' के तृतीय अक्षर, अर्थात् 'म्', के महत्त्व को समझकर वह यह अनुभव करता है कि आत्मा स्वरूपतः ज्ञान है (और उसमें ज्ञान एक धर्म के रूप में भी है)। इस साक्षात्कार से वह शरीर के विषय में 'अहम्' (मैं) की धारणा—अर्थात् शरीर को ही 'मैं' मान लेना—तथा शरीर से सम्बद्ध वस्तुओं के विषय में 'मम' (मेरा) की धारणा का त्याग कर देता है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1285,6 +1456,22 @@ and of 'mine' in regard to those things that are connected with the body.
 ऩुक्के शेषम् ऎऩ्ऱऱिन्दाल् नाऩ् ऎऩक्के शेषऩ् ऎऩ्ऱ अहङ्कारमुम्
 तऩ्ऩैच्चेर्न्द कुणादिगळ् तऩ्ऩुडैयवै ऎऩ्ऱ ममकारमुम् तॊलैयुम्.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Therefore one should repeatedly contemplate the Mūla-mantra, which gathers in a concise form all that must be known and is the most essential essence of the śāstras. **[Transcript badly damaged; sense reconstructed from commentary.]**
+
+**Sāraprakāśikā**
+
+Even if one has learned from general śāstra the true nature of self and Supreme, so long as the body continues, the force of beginningless impressions keeps reviving the false identity of self and body. Moreover, the śāstras are vast, and continual study of all of them is impossible. Consequently, the desire for liberation does not become firm merely through an occasional encounter with their teachings. But the Mūla-mantra condenses the whole body of necessary śāstric meaning; when it is repeatedly contemplated, the required knowledge becomes steady and the desire for liberation becomes strong. Hence the author says that the mantra is “the compendium of everything required.” In this way the Mūla-mantra serves to establish the very qualification of *mumukṣutva*. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The phrase “the compendium of everything required” shows that the mantra gathers the essential meanings needed for the seeker’s qualification. **[Text cut.]**
+</details>
+
 </details>
 
 ### आय
@@ -1379,6 +1566,15 @@ Thus in this dispute between Bhagavān and the Jīva  , the need arises for an a
 
 तऩक्कुरिमैयुण्डाग निऩैक्किऱ - उरिमै - शेषत्वम्; तऩक्कु शेषत्वमुळ्ळ ताग निऩैक्किऱ, स्वभिन्नवस्तुक्कळिल् स्वशेषत्वज्ञानम् अयं मम पुत्रः, इदं मम गृहम् इत्यादिगळिले प्रसिद्धमाऩालुम् स्वस्वरूपत्तिल् स्वशेषत्वज्ञानमुण्डागुमोवॆऩ्ऱु शङ्गियामैक्काग मुऩ्बे अभियुक्तश्लोकत्तैक् काट्टियरुळिऩार्. त्वमेऽहं मे ऎऩ्गिऱ श्लोकत्तिऩ् पडिये इति । ‘‘त्वम्मेऽहम्मे कुतस्तत्तदपि कुत इदं वेदमूलप्रमाणादेतच्चानादिसिद्धादनुभवविभवात्तर्हि साक्रोश एव । क्वाक्रोशः कस्य गीतादिषु मम विदितः कोऽत्र साक्षी सुधीः (नरः) स्याद्धन्त त्वत्पक्षपाती स इति नृकलहे मृग्यमध्यस्थवत्त्वम् ॥’’ ऎऩ्गिऱ श्लोकत्तिऩ्बडिये ऎऩ्ऱबडि. इदिल् अहम्मे ऎऩ्गिऱ कलहत्तैच् चॊल्लियिरुप्पदाल् शब्दव्यवहाररूपमाऩ इन्द कलहम् अहंमे ऎऩ्गिऱ व्यवहर्तव्यज्ञानमऩ्ऱिक्के उण्डागादागैयाल् तऩक्कु स्वशेषत्वज्ञानमुण् डॆऩ्बदिलिदु प्रमाणमागलाम्. साक्रोशः – आक्षेपयुक्तमाऩदु. मृग्यमध्यस्थवत् – ‘‘प्रमाणं कर्तमुद्युक्तो मृग्यमध्यस्थ ईरितः’’, तद्वत् । अहङ्कारममकारङ्गळै – स्वस्वरूपत्तिल् तऩक्कुरिमै युण्डाग निऩैक्कै अहङ्कारम्. स्वभिन्नवस्तुविल् तऩक्कुरिमैयुण्डाग निऩैक्कै ममकारम्. 
 
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इसी प्रकार, प्रथम अक्षर 'अ' की चतुर्थी विभक्ति से—जहाँ चतुर्थी का प्रत्यय लुप्त हो गया है, अर्थात् 'अय' से—हमें यह सीखना चाहिए कि जीव ईश्वर के लिए विद्यमान है, और इसके द्वारा हमें निम्नलिखित के विषय में 'अहम्' तथा 'मम' शब्दों में निहित एवं स्पष्ट भ्रान्त धारणा का पूर्णतः, बिना किसी लेश के, त्याग कर देना चाहिए—शरीर से भिन्न आत्मा के विषय में भी 'अहम्' का व्यवहार, यह (मानना) कि आत्मा अपने ही लिए शेष है, तथा आत्मा के धर्मों के विषय में 'मम' की धारणा (जैसे 'यह ज्ञान मेरा है')।
+
+इस प्रसंग में हमें (भट्टर का) वह श्लोक स्मरण करना चाहिए (जो ईश्वर तथा जीव के बीच एक काल्पनिक संवाद के रूप में लिखा गया है और इस प्रकार है—)
+
+'भगवान्—तुम मेरे हो। जीव—मैं (केवल) अपने ही लिए विद्यमान हूँ। भगवान्—यह कहाँ कहा गया है? जीव—इसके विपरीत कहाँ कहा गया है? भगवान्—मूल प्रमाण, अर्थात् वेद में। जीव—इसके विपरीत मत तो अनादि काल से अपने ही आत्मानुभव के बल पर आधारित है। भगवान्—किन्तु उसके विरुद्ध तत्तत् स्थानों पर आपत्तियाँ अभिलिखित हैं। जीव—वह आपत्ति कहाँ की गई, और किसके द्वारा? भगवान्—वह आपत्ति गीता आदि ग्रन्थों में की गई, और मेरे ही द्वारा की गई। जीव—इसमें कोई साक्षी है? भगवान्—बुद्धिमान् (ज्ञानी) पुरुष। जीव—किन्तु वह तो पक्षपाती (हितबद्ध) साक्षी है। इस प्रकार भगवान् और जीव के इस विवाद में एक मध्यस्थ (पंच) की आवश्यकता उत्पन्न होती है।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1512,6 +1708,24 @@ Thus in this dispute between Bhagavān and the Jīva  , the need arises for an a
 इदऩिऩ्ऱु तऩ्ऩैत् तऩक्काग निऩैक्कुम् अहङ्कारम् जीवऩुक्कुण्डॆऩ्ऱु अऱिवित्तदाम्.  
 निऩैक्किऱ ऎऩ्गिऱ सॊल्लुक्कु निऩैवागिऱ ऎऩ्गिऱ पॊरुळिले नोक्कु.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+In the first word, the third phonetic element is contemplated as teaching the self’s nature as consciousness and the other characteristics already explained, thereby cutting off *ahaṃkāra* and *mamakāra* regarding the body and its connections. Through the first syllable and the implied dative relation, one understands the self as existing for another and not as independent. The verse “You are for Me, not I for myself” expresses this truth and removes the claim of self-ownership. **[Several technical words reconstructed from commentary.]**
+
+**Sāraprakāśikā**
+
+This shows how the mantra serves to make knowledge firm and well established. Among the misconceptions removed by true knowledge of the mutually distinct natures of *cit*, *acit*, and Īśvara, the most immediate obstruction to pursuit of the highest goal is the false identification “I am the body” together with possessiveness toward what belongs to the body. These must therefore be removed first.
+
+Even after discrimination of body and self, subtler forms of “I” and “mine” can remain: “You are me,” “I am you,” or the thought that one’s own existence and knowledge are self-grounded. Such errors are contradicted by Vedic revelation and by one’s dependence upon the Lord. The author therefore points to the first syllable and the dative relation implicit in the mantra as removing the illusion of independence and proprietorship. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The cognition “I am this body” is *ahaṃkāra*; the cognition “these children, possessions, and so forth are mine” is *mamakāra*. The further cognition “I, distinct from the body, am nevertheless independent” is also *ahaṃkāra*. Knowledge of the self’s qualities and relation to the Lord removes it. **[Text cut.]**
+</details>
+
 </details>
 
 ### उ
@@ -1553,6 +1767,11 @@ and the notion of ‘mine' in thinking, "Another (and not Bhagavān ) is my śe�
 
 अन्यशेषभूतोऽहमॆऩ्ऱुम् ममान्यश्शेषीयॆऩ्ऱुम् वरुम् अहङ्कारममकारङ्गळैयुमिति । उभयत्राप्यन्यपदम् भगवद्व्यतिरिक्तपरम्. अन्यशेषभूतोऽहमॆऩ्गिऱ अभिलापकशब्दत्तिल् अहं पदम् घटक मायिरुप्पदाल् इदऩाल् वरुम् ज्ञानविशेषत्तै अहङ्कारमॆऩ्गिऱदु. ममान्यश्शेषी ऎऩ्गिऱ अभिलापकशब्दत्तिल् ममपदम् घटकमायिरुप्पदाल् इदऩाल् वरुम् ज्ञानविशेषत्तै ममकारमॆऩ्गिऱदु. 
 
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'ॐ' में स्थित 'उ' का अर्थ, जो 'केवल' (एव) है, जानकर हमें यह सोचने में निहित 'अहम्' की धारणा—कि 'मैं अन्यों (भगवान् से भिन्न) का शेष हूँ'—तथा यह सोचने में निहित 'मम' की धारणा—कि 'कोई अन्य (न कि भगवान्) मेरा शेषी है'—का समूल उन्मूलन कर देना चाहिए।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1635,6 +1854,7 @@ and the notion of ‘mine' in thinking, "Another (and not Bhagavān ) is my śe�
 
 अहम् मम शेषी ऎऩ्गिऱदे अहङ्कार ममकारमागिऱदु.
 </details>
+
 </details>
 
 ### न
@@ -1677,6 +1897,11 @@ and the notion of 'mine' in thinking that this act or activity for securing prot
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 मध्यमपदम् - नमस्सु । निषेधविशेषत्ताले इति । स्वातन्त्र्यमॆऩ्गिऱ ओर् पदत्तै इत्तुडऩ् योजित्तु अदऩाल् वरुम् न मम स्वातन्त्र्यमॆऩ्गिऱ निषेधविशेषत्तालुम्, शेषित्वमॆऩ्गिऱ पदत्तै योजित्तु अदऩाल् वरुम् न मम शेषित्व मॆऩ्गिऱ निषेधविशेषत्तालुमॆऩ्ऱबडि. इदऱ्कुम् अडियऱुत्तु ऎऩ्बदोडन्वयम्. स्वरक्षणव्यापारत्तैप्पऱ्ऱवरुम् - स्वरक्षणार्थस्वव्यापारमाऩ उपायत्तैप् पऱ्ऱ वरुम्. निरपेक्षस्वातन्त्र्यनिरुपाधिकशेषित्वाभिमानरूपङ्गळाऩ - स्वरक्षणव्यापारे निरपेक्षस्वतन्त्रोऽहं, निरुपाधिकशेष्यहमॆऩ्ऱु वरुमदु अहङ्कारम्. स्वरक्षार्थव्यापारे मम निरपेक्षस्वातन्त्र्यं, ममनिरुपाधिकशेषित्वमॆऩ्ऱु वरुमदु ममकारम्. 
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+मध्यपद (अर्थात् 'नमः', जो 'न मम' है) में निहित उस निषेध को समझकर, जो यह घोषित करता है कि जीव के लिए स्वातन्त्र्य नामक कोई वस्तु नहीं है, हमें यह सोचने में निहित 'अहम्' की धारणा—कि अपनी रक्षा के साधन के विषय में मनुष्य पूर्णतः स्वतन्त्र है—तथा यह सोचने में निहित 'मम' की धारणा—कि रक्षा के लिए यह कर्म अथवा प्रवृत्ति निरुपाधिक रूप से 'मेरी' है—से मुक्त हो जाना चाहिए।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1749,6 +1974,22 @@ and the notion of 'mine' in thinking that this act or activity for securing prot
 मध्यमाक्षरमावदु उकारम्.  
 मध्यमपदम् नमः ऎऩ्बदु निषेधविशेषत्ताले मम न स्वातन्त्र्यम् मम न शेषित्वम् ऎऩ्गिऱ निषेधत्ताले, इदऩाल् अडियऱुक्कप्पडुम् अहङ्कारममकारङ्गळावऩ अहम् निरपेक्षस्वतन्त्रः मम निरपेक्षस्वातन्त्र्यम् ऎऩ्ऱाप्पोऩ्ऱवै.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+The middle syllable, understood with the force of restriction, removes the *ahaṃkāra* “I am a *śeṣa* of another [besides Bhagavān]” and the *mamakāra* “another [besides Bhagavān] is my *śeṣin*.” The negation expressed in the middle word also removes further false claims concerning the activity of self-protection. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+Knowledge that the self is *śeṣa* exclusively to Bhagavān removes the error that it belongs to another master. Yet even after this, in the matter of securing one’s own protection by surrendering to Bhagavān, one may imagine “I myself accomplish my protection,” thereby entertaining an independent sense of agency, or one may think of oneself as the unconditional owner of the protective act. These subtle forms of *ahaṃkāra* and *mamakāra* must also be removed. The author therefore appeals to the middle word of the mantra. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+To think of oneself as existing for one’s own purposes is a form of *mamakāra*. The restrictive force of the middle syllable removes the thought “I am a *śeṣa* of another besides Him,” and removes the complementary thought “some other being is my *śeṣin*.” In the act of protection it also removes the idea “I independently protect myself.” **[Text cut.]**
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1845,6 +2086,11 @@ and should say to oneself in the words of the Alwars,
 इप्पडि - कीऴ्च्चॊऩ्ऩ अहङ्गारममगारङ्गळॆल्लाम् सवासनमागक् कऴियुम्बडि.  
 स्थिरप्रतिष्ठितज्ञानरायिति ।ज्ञानस्य स्थिरप्रतिष्ठितत्वमावदु वादिगळाल् अचञ्चलमाय् यावत्फलमनुवर्तिक्कै.  
 
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इसी निषेध ('न मम') के बल पर, हमें उस फल (उपाय के फल) के विषय में विद्यमान भ्रान्त धारणाओं का त्याग कर देना चाहिए, जो (वैकुण्ठ में) भावी भोग के रूप में है और भगवान् की सेवा-पर्यन्त विस्तृत है—जो तृतीय पद ('नारायणाय') की चतुर्थी विभक्ति का अर्थ है—अर्थात्, यहाँ (इस लोक में) भोगे जाने वाले अन्य फलों की उपमा पर 'अहम्' की भ्रान्त धारणाएँ—'मैं स्वतन्त्र कर्ता बनूँगा' तथा 'मैं किसी अन्य के अधीन न रहने वाला भोक्ता बनूँगा'—एवं 'मम' की धारणाएँ—'मैं यह अपने लिए करता हूँ' तथा 'मैं इसका भोग अपने लिए करता हूँ।' (विविध परिस्थितियों में 'अहम्' और 'मम' की इन धारणाओं का, तिरुमन्त्र के विभिन्न पदों में निहित एवं स्पष्ट अर्थों पर विचार करके, पूर्णतः उन्मूलन कर देना चाहिए।)
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1968,6 +2214,36 @@ and should say to oneself in the words of the Alwars,
 अडियावदु—इवऱ्ऱिऩ् तॊडर्चिक्कुक् कारणमाऩ वासऩै.  
 तत्त्वज्ञानम् सुप्रतिष्ठितमाऩाल् मेले वरवेण्डियदु विषय वैराग्यमुम् प्राप्यमाऩ परमात्माविऩिडम् रुचियुम्।
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+The forms of *ahaṃkāra* and *mamakāra* consisting in independence in the activity of self-protection and in the claim of unconditional ownership are destroyed by the force of the negation. The dative sense in the third word points onward to the future *kainkarya* that culminates in perfect divine experience. Even there, notions such as “I act by my own independent agency,” “I enjoy for myself,” or “this experience is for my private benefit” must be cut off at the root. **[Reconstructed from the commentary.]**
+
+**Sāraprakāśikā**
+
+Even when false independence and lordship have been removed in the present act of surrender, another subtle error could arise regarding the future service that is attained through the Lord’s grace: one might imagine the coming *kainkarya* and divine experience to involve independent agency, independent enjoyership, or action and enjoyment for one’s own sake, much as worldly enjoyments are pursued for a separate personal end. Since such notions contradict the very fruit to be attained, they too must be eliminated. The negation in *namaḥ*, construed with the final portion of the mantra, removes them. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The thought “I independently perform the act that protects me” is a form of *ahaṃkāra*; the thought “the protective activity exists for me as though I were its ultimate lord” is *mamakāra*. The same distinction applies to the future *kainkarya* and Brahman-experience indicated by the dative: independent agency is *ahaṃkāra*, and the idea that the enjoyment is for one’s private purpose is *mamakāra*. **[Text cut.]**
+
+**Mūlam**
+
+Thus the notions of independent agency and enjoyership, and of acting or enjoying for one’s own sake, are removed in the appropriate places as *ahaṃkāra* and *mamakāra*. By uprooting them in this way, one acquires stable and firmly established knowledge. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+Independent agency and enjoyership are classed under *ahaṃkāra*; action and enjoyment conceived as serving one’s private purpose fall under *mamakāra*. The Tamil expressions distinguish removal “as ‘I’” and removal “as ‘mine’.”
+
+The negating word *namaḥ* removes the illusion of independence and self-lordship directly. The restrictive force elsewhere in the Praṇava likewise excludes service to another and ownership by another. Even if Śrī is also denoted in the mantra, the earlier *namaḥ* relation is not thereby cancelled. In the activity of self-protection, the independent sense of agency and unconditional sense of mastery are removed by *namaḥ* itself without needing another word. In future *kainkarya*, the same logic removes independent agency and enjoyership. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The negation is effective by its own force. It removes “I independently act” and “I independently enjoy” in the relation indicated by the final dative. Thus the mantra teaches a self stripped of the fivefold complex of *ahaṃkāra* and *mamakāra*. **[Text cut.]**
+</details>
+
 </details>
 
 ## सदोष-निर्दोष-फल-विवेचनम्
@@ -2131,6 +2407,23 @@ and found relief."
 असऩ्ऱेऩ्—निऩ्ऱेऩ् तिरुवाय्मॊऴि-3-2-6 कण्डु इत्यादि।  
 तिरुवाय्मॊऴि 4-9-10 उऱ्ऱु—स्पर्शित्तु।
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+The Āḻvār says: “Having tasted those things of little essence, I withdrew from them ...” **[Verse cut.]**
+
+**Sāraprakāśikā**
+
+The preceding discussion has shown the need to abandon false identification with *cit* and *acit* objects. One may now ask what precisely is defective about their experience. The author begins with six defects in the enjoyment of insentient objects, first establishing from authority that these defects are real.
+
+“Those things of little essence” means those objects whose value is slight. “Having tasted them” means having experienced them. “I withdrew” means I separated myself from them and abandoned further pursuit. The statement indicates, first, the smallness and instability of enjoyment of *acit* objects. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The self’s true nature, free of the fivefold *ahaṃkāra-mamakāra* complex, is to be known from the mantra. The text now turns to the defects in the objects of *artha* and *kāma*. “Having tasted those low-essence things, I withdrew” means that the sense-objects were actually experienced and then abandoned. **[Text cut.]**
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2167,6 +2460,15 @@ and found relief."
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 कण्डु केट्टु इत्यादि । कण्डु - रूपवद्वस्तुक्कळैक् कण्णाले कण्डु. केट्टु – शब्दङ्गळैक् कादाल् केट्टु, उऱ्ऱु - स्रक्चन्दनादिगळै स्पर्शित्तु. मोन्दु - गन्ध-वस्तुक्कळै घ्राणत्ताले मुगर्न्दु. उण्डु - रसङ्गळै रसनया आस्वादनम् पण्णि, उऴलुम् ऐङ्गरुवि - उऴलुगिऱ पञ्चेन्द्रियङ्गळ्, उऴलुगैयावदु - अनेककष्टङ्गळ् वन्दालुम् तऩ् व्यापारत्तै विडामै. कण्डविऩ्बम् - इन्द इन्द्रियङ्गळ् कण्ड विषयसुखम्. इदऩाल् चक्षुरादीन्द्रियङ्गळ् रूपादिगळिल् "कण्डु केट्टु" ऎऩ्गिऱबडि एकैकग्राहकङ्गळागैयाल् अवऱ्ऱाल् वरुम् सुखम् अत्यल्पमॆऩ्ऱु सूचितमागिऱदु. तॆरिवरिय - पञ्चेन्द्रियङ्गळाले काणवॊण्णाद. अत एव अळविल्ला - इन्द्रियङ्गळ् काट्टिऩ सुखम् पोले अल्पमिल्लाद. सिऱ्ऱिऩ्बम् - अल्पमाऩ सुखम्. ऐन्द्रियिकसुखापेक्षया अळविल्लाददाय् भगवदनुभवापेक्षया अत्यल्पमाऩदाऩ कैवल्यसुख मॆऩ्ऱबडि. 
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस प्रकार मनुष्य को यथार्थ ज्ञान में भलीभाँति प्रतिष्ठित हो जाना चाहिए और आळ्वारों के शब्दों में अपने आप से कहना चाहिए—
+
+'विषय-सुखों को भोगकर और उन्हें तुच्छ पाकर, अब मैंने उनका त्याग कर दिया है और शान्ति पा ली है।'
+
+'देखने, सुनने, स्पर्श करने, सूँघने और चखने में पाँचों इन्द्रियों के सुख, तथा इसी प्रकार अपनी आत्मा का वह असीम किन्तु निम्नतर अनुभव (आत्मानुभव), जो इन्द्रियों से गोचर नहीं—इन सबका मैंने त्याग कर दिया है।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2283,6 +2585,24 @@ and found relief."
 इप्पडि मोक्षत्तिऱ्कागच् चॆय्युम् उपायमुम् फलमुम् सॊल्लप्पडुम्।  
 इदै अडैन्देऩ् उऩ् तिरुवडियै ऎऩ्गिऱार्।
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+“The pleasure perceived by the five instruments which wander by hearing, touching, smelling, tasting, and seeing; and the small pleasure, immeasurable and difficult to discern ...” The authorities also say: “When He is pleased, what here is unattainable? Enough of dharma, wealth, and desire—small indeed are those things”; “their fruit is finite”; and so forth.
+
+**Sāraprakāśikā**
+
+“Hearing” means hearing sound; “touching,” contact; “smelling,” apprehending odor; “eating,” tasting; and “the five instruments that wander” are the five senses that waste one’s life in pursuit of their objects. “The pleasure perceived” is ordinary sensory pleasure.
+
+“The small pleasure, immeasurable and difficult to discern” refers to the joy of isolated self-experience (*kaivalya*). It cannot easily be measured by analogy with ordinary sensory pleasure, yet in comparison with the experience of Bhagavān it is small. Thus the defects of smallness and instability are shown for enjoyment of *acit* objects, while smallness is also shown for isolated *cit*-experience. The text next adduces scriptural and Smṛti statements demonstrating the smallness, instability, and other defects of both types of finite enjoyment. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The five senses, intensely attached to form, sound, touch, smell, and taste, perceive sensory happiness. “Immeasurable” can indicate that kaivalya is experienced for a very long time; nevertheless it is “small happiness,” because the self is atomic and its isolated experience cannot compare with the boundless experience of Bhagavān. **[Text cut.]**
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2318,6 +2638,11 @@ and found relief."
 इप्पडि ऐन्द्रियिकसुखत्तिऱ्कुम्, आत्मानुभवरूपकैवल्यसुखत्तिऱ्कुम् अत्यल्पतै यैक्काट्टि ऐश्वर्यसुखत्तिल् अल्पतैयैक्काट्टुगिऱार् तस्मिन् प्रसन्न इत्यादिना । तस्मिन् – भगवति । प्रसन्ने सति, अलभ्यं किमिहास्ति – अडैयक्कूडाद पुरुषार्थमॊऩ्ऱुण्डो? अपरिमितसुखमाऩ मोक्षमुम् किडैक्कुमॆऩ्ऱबडि. अतएव धर्मार्थकामैरलं – धर्मार्थकामङ् गळाले पोरुम्.  
 पर्याप्तमिति यावत् । यतस्ते अत्यल्पकाः – अत्यल्पङ्गळो? आगैयालवैगळ् वेण्डामॆऩ्ऱबडि.  
 इव्वळवाल् ऐश्वर्यकैवल्याद्यनुभवङ्गळुक्कु परिमि-तत्वमुम् भगवदनुभवत्तिऱ्कु अपरिमितत्वमुम् सॊल्लप्पट्टदु.  
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'जब वे प्रसन्न हों, तो कौन-सी वस्तु दुर्लभ रह जाती है? धर्म, अर्थ और काम—इनसे मैं तृप्त (ऊब) हो चुका हूँ। ये तुच्छ हैं।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2375,6 +2700,7 @@ and found relief."
 तस्मिन्—अन्द भगवाऩ्।  
 प्रसन्ने—अनुग्रहत्तिऱ्कु उऩ्मुगऩायिरुक्कुम् पोदु इह—इङ्गु, अलभ्यम्—अडैय मुडियाददु।
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2484,6 +2810,11 @@ and found relief."
 अनित्यमसुखं लोकमित्यादि । इदिल् अनित्यमिति अस्थिरत्वमुम् असुखमिति दुःखमिश्रत्वमुम् सॊल्लप्पडुगिऱदु. इमं लोकं प्राप्य वर्तमानः मां भजस्वेत्यन्वयः । इङ्गु इन्द पादत्तै उदाहरित्तदु अनित्यत्वादिदोषानुसन्धानम् मोक्षोपायाधिकारसंपादकमॆऩ्ऱु ज्ञापिक्कैक्काग. 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'इन दुर्बलमति मनुष्यों द्वारा प्राप्त फल अनित्य हैं और अल्प काल में ही समाप्त हो जाते हैं।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 > “अनित्यमसुखं लोकमिमं प्राप्य भजस्व मां” (गीता 9-33)
@@ -2528,6 +2859,7 @@ and found relief."
 पु.  
 4-24।
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2645,6 +2977,15 @@ and found relief."
 दुःख-मूलत्वेन दुःख-मिश्रत्वेन दुःखोदर्कत्वेन च दुःख-प्रचुरम् इति यावत् । 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'इस अनित्य तथा दुःखपूर्ण जगत् में आकर, मुझे ही अपना आश्रय बनाओ।'
+
+'जो पराक्रमी एवं शूरवीर थे, तथा जिनके पास धन के अपार भण्डार थे, और जो कुछ काल के पश्चात् अपने जीवन-वृत्तान्त के अतिरिक्त कुछ भी पीछे न छोड़ गए—उनके विषय में सुनकर बुद्धिमान् मनुष्य पुत्रों, पत्नियों, गृहों, भूमि आदि को, तथा धन को भी, कभी "अपना" नहीं मानता।'
+
+'यह जगत् समग्रतः दुःखमय है।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 “सर्वं दुःखमयं जगत्” (विष्णुपुराणम् 1-17-69.)
@@ -2689,6 +3030,7 @@ and found relief."
 यदितत्कथतामेवं सर्वं दुःखमयं जगत् ॥ (वि. पु. 1-17-69)
 तायिय गर्भदल्लि जंतुवु बहळ क्लेशवन्नु अनुभविसुत्तदॆ. अल्लि अल्पवाद सुखवन्नु नीवु अनुमानदिंद तिळियुवुदादरॆ तिळिसि. प्रपंचदल्लि सर्ववू दुःख प्रचुरवु.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2873,6 +3215,23 @@ because they are not intoxicated by the strong liquor of egotism (the sense of '
 खाण्डक्यन्, काण्डिक्यन् ऎऩ्गिऱ अरसऩ् सॊल्लुगिऱाऩ्.  
 अविद्वांसः — अऱिवऱ्ऱवर्गळ् ममकारत्ताले कवरप्पट्ट मऩमुडैयराय्, अहङ्कारमॆऩ्गिऱ पॆरुङ्गुडियिऩाल् एऱ्पट्टक् कॊऴुप्पिऩाल् पित्तुप् पिडित्तवर्गळाय् राज्यत्तिल् पेरासै वैत्तिरुक्किऱार्गळ्; न मादृशाः — ऎऩ्ऩैप् पोऩ्ऱवर्गळ् अप्पडि यिरुक्कमाट्टार्गळ्.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Scripture and Smṛti say: “Having attained this impermanent and joyless world, worship Me”; “Kings of great strength, great heroism, and immeasurable accumulations of wealth have, after a long time, become mere stories”; “Hearing this, an intelligent person does not place possessiveness in sons, wife, house, fields, wealth, or anything similar”; “the whole world is filled with suffering”; “Even in heaven there is no rest for one who fears falling, for its fruits perish”; “The ignorant are greedy for kingdoms”; “persons like us, intoxicated by the strong wine of egoistic pride ...”; “These faults exist even as far as Brahmā’s world, O great sage; therefore the wise do not desire it”; and “Above the abode of Brahmā is the supreme station of Viṣṇu ...” **[Several quotations are fragmentary.]**
+
+**Sāraprakāśikā**
+
+“The whole world is filled with suffering” teaches the mixture with pain. “For one who fears falling” and “because it is perishable” teach that finite enjoyment ends in suffering. “The ignorant are greedy for kingdoms,” together with “intoxicated by the strong wine of ego,” shows that such goals arise from false self-conception. “These faults exist even up to Brahmā’s world” shows their opposition to the self’s natural bliss. Hence “the wise do not desire them.” A *manīṣin* is one whose inner faculty has mastery and discernment; such persons restrain the mind from petty goals because those goals oppose natural bliss.
+
+The author then turns from these defect-ridden enjoyments to the supreme goal, the experience of Bhagavān, treasury of all auspicious qualities: “Above the abode of Brahmā is that supreme station of Viṣṇu.” “Supreme” excludes smallness; “pure” excludes mixture with pain. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The word “immeasurable” was already explained. The text now describes the divine abode: above Brahmā’s world is Viṣṇu’s supreme station, composed of pure *sattva* and free from the defects of finite enjoyments. **[Text cut.]**
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2912,6 +3271,15 @@ because they are not intoxicated by the strong liquor of egotism (the sense of '
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 आब्रह्मभवनादिति । एते दोषाः – इन्द अल्पत्वास्थिरत्वादिदोषङ्गळ्. इन्द वचनत्तै यिङ्गुदाहरित्तदु चतुर्मुखैश्वर्यत्तुक्कुङ्गूड इन्द दोषङ्गळ् समानङ्गळॆऩ्ऱु ज्ञापिक्कैक्काग. 
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'स्वर्ग में भी, चूँकि नियत अवधि की समाप्ति के पश्चात् पतन का भय रहता है, अतएव वहाँ कोई सुख नहीं।'
+
+'केवल मूर्ख ही राज्यों की लालसा करते हैं, यह मानकर कि वे उनके हैं। मेरे जैसे मनुष्य उनकी अभिलाषा कभी नहीं करते, क्योंकि वे अहंकार (मैं-भाव) की तीव्र मदिरा से उन्मत्त नहीं हैं।'
+
+'हे ऋषि! ब्रह्मा के भवन से नीचे तक—ये समस्त दोष विद्यमान हैं; अतएव बुद्धिमान् जन स्वर्ग की प्राप्ति की कभी अभिलाषा नहीं करते।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2964,6 +3332,7 @@ because they are not intoxicated by the strong liquor of egotism (the sense of '
 आब्रह्मेति इतिहाससमुच्चयम् 3.48  
 एते दोषाः — इन्द अल्बत्वादिदोषङ्गळ् आब्रह्म भवनात् सन्ति — नाऩ्मुगऩ् वीट्टिऱ्कुमुण्डु.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3035,6 +3404,11 @@ because they are not intoxicated by the strong liquor of egotism (the sense of '
 > (like pleasure and pain, heat and cold and the like),  
 > who have full control over their senses,  
 > and who are devoted to Yogic meditation go there." 
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'ब्रह्मा के भवन से ऊपर विष्णु का वह परम लोक है, जो शुद्ध, नित्य, परम तेज से परिपूर्ण, तथा परब्रह्म कहलाता है। विषय-सुखों से मोहित और अहंकार, लोभ, दर्प, क्रोध, कपट एवं मोह से पीड़ित मूर्ख जन उस लोक में कभी नहीं जाते। केवल वे ही सज्जन उस लोक में जाते हैं जो ममता तथा अहंकार से रहित हैं, जो द्वन्द्वों (सुख-दुःख, शीत-उष्ण आदि) के प्रति उदासीन रहते हैं, जिनका अपनी इन्द्रियों पर पूर्ण नियन्त्रण है, और जो योगध्यान में तत्पर हैं।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3125,6 +3499,22 @@ because they are not intoxicated by the strong liquor of egotism (the sense of '
 डम्भम् — लोभम् मदम् क्रोधम् द्रोहम् मोहम् इवऱ्ऱाल् विडामल् पिडिक्कप्पट्टवर्गळ् न गच्छन्ति — सॆल्ल वियलार्.  
 ममकारमुम् अहङ्कारमुम् अऱ्ऱु रागत्वेषादि त्वन्द्वङ्गळिऩ्ऱि
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+“... the pure, eternal Light—thus the knowers declare it. Deluded persons whose minds are absorbed in sense-objects do not go there, being assailed by pride, greed, arrogance, anger, malice, and delusion. Those free from ‘mine’ and ‘I,’ free from the pairs of opposites, with restrained senses, devoted to meditative yoga—such good persons go there. There are delightful self-moving aerial cars and assembly halls, many pleasure-gardens, and lotus lakes of stainless water. These indeed are the paradises of that Supreme Self.” Through such passages one understands the seven defects of insentient enjoyments: smallness, instability, being rooted in suffering, mixture with suffering, ending in suffering, arising from false identification, and opposition to the self’s natural bliss. Analogous defects, where applicable, characterize mere isolated self-enjoyment as well. The divine goal stands opposed to all these defects.
+
+**Sāraprakāśikā**
+
+“Eternal” excludes impermanence. “The Supreme Brahman is Light” excludes opposition to the self’s natural bliss. “The deluded do not go there,” together with the description of pride and other faults, excludes the possibility that the goal rests upon mistaken self-conception. “Free from ‘I’ and ‘mine’” and the subsequent virtues exclude outcomes that generate renewed suffering. In this way the Supreme Abode and the experience found there are shown to be free from the defects belonging to worldly and isolated enjoyments. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Eternal” means everlasting; “Light” means consciousness and luminosity. The wise know that Supreme Brahman itself is the unsurpassed attainable reality. “Those whose nature is sense-objects” means people engrossed in sound and the other objects. “Assailed” means surrounded and driven by pride and the rest, qualities unsuitable to one who seeks that abode. Those free of possessiveness and ego, who endure heat and cold and the other pairs or who have become indifferent to sense-objects through dispassion, restrain their senses and go there. **[Text cut.]**
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3165,6 +3555,11 @@ and, likewise lotus tanks, full of pellucid water.”
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 रम्याणीति । सभाः – आस्थानमण्डबङ्गळ्. आक्रीडाः – उद्यानङ्गळ्. 
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'हे राजन्! उस लोक में सुन्दर विमान (आकाशयान) हैं जो इच्छानुसार विचरण कर सकते हैं, सभा-भवन हैं, नाना प्रकार के उद्यान हैं, और इसी प्रकार स्वच्छ जल से परिपूर्ण कमल-सरोवर हैं।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3208,6 +3603,7 @@ and, likewise lotus tanks, full of pellucid water.”
 इन्दिरियङ्गळै यडक्कि त्यानयोगत्तिले ईडुबाडुडैय सत्तुक्कळे अङ्गे सॆल्वर्.  
 रम्याणीदि पा.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3241,6 +3637,11 @@ these lower worlds (of Brahma and Indra) are like hell."
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 एते वै निरया इति । इङ्गु एतच्छब्दत्ताले ‘‘अमूनि यानि स्थानानि देवानाममरात्मनाम् । रम्याणि कामचाराणि’’ ऎऩ्ऱु मुदलिल् सॊल्लप्पट्ट स्वर्गादिदेवस्थानङ्गळै परामर्शित्तु, अदऱ्कु निरया इति परमात्मस्थानापेक्षया निरयप्रायत्वम् सॊल्लप्पट्टदु. 
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'परमेश्वर के उस लोक की तुलना में ये निम्न लोक (ब्रह्मा और इन्द्र के लोक) नरक के समान हैं।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3277,6 +3678,7 @@ these lower worlds (of Brahma and Indra) are like hell."
 सा 196 रम्याणि—मऩत्तिऱ्कु इऩ्बम् तरुगिऩ्ऱऩवुम् कामसाराणि—इष्टमाऩ इडमॆल्लाम् सॆल्लक् कूडियदुमाऩ विमानङ्गळुम् सबा:—सबास्तानमाऩ मण्डपादिगळुम् आक्रीडा:—उत्यानङ्गळुम्.  
 राजन्—अरसऩे पलविद विळैयाडुमिडङ्गळुम् तॆळिवाऩ तीर्त्तङ्गळुळ्ळ पद्मिन्यः तामरै ओडैगळुम्" ताद-अप्पा! एदे वै—इप्पडि तेवलोकत्तिलिरुप्पवै यॆल्लाम् परमात्मन:—भगवानुडैय, स्तानस्य—इडमाऩ श्रीवैगुण्डत्तिऱ्कु (श्रीवैगुण्डत्तोडु ऒऱ्ऱुप् पार्क्कुम् पोदु) निरया:—नरगङ्गळेयागुम्, इङ्गु एदे ऎऩ्ऱ सॊल्लाऩदु; 'अमूनि यानि स्तानानि तेवानाम् अमरात्मनाम्' ऎऩ्ऱु अङ्गुळ्ळ वाक्यत्तिलिरुक्कुम् यच्चप्तत्तिऱ्कु प्रदिनिर्देशमागुम्. स्तानस्य परमात्मनः ऎऩ्ऱु स्तानत्तैच् चॊऩ्ऩबडियाल् अदऱ्किणङ्ग स्तानङ्गळै पॊरुळागक् कॊळ्वदु पॊरुन्दुम्, अदैविट्टु रम्याणि कामसाराणि ऎऩ्ऱ वाक्यङ्गळै ऎडुत्तदु एऩॆऩिल्—नरगमागक् कूडादवैयुम् नरगमामॆऩ्ऱु अवऱ्ऱिऩ् सिऱप्पैत् तॆळिविप्पदऱ्काग ऎऩ्ग. कूऱिय प्रमाण वाक्यङ्गळिलिरुन्दु किडैत्त अंशङ्गळैत् तॆळिविक्किऱार् इत्यादि इदि. अल्बत्वरूपदोषम् अल्बसारङ्गळ् अल्बगास्ते इत्यादियाल् कूऱप्पट्टदु. अस्तिरत्वम् अनित्यम् असुगम् ऎऩ्बदाल्; तुक्क मूलत्वादिगळ् असुगम् तुक्कमयम् ऎऩ्बदाल्; तुक्कमाऩ मूलत्तैयुडैयदायिरुक्कै तुक्क मूलत्वम्. तुक्कमिच्रत्वम् = तुक्कत्तोडु कलन्दिरुक्कै. तुक्क उदर्गत्वमावदु—तुक्कमागवे यिरुक्कुम् पलऩैयुडैयदायिरुक्कै. विपरीत अबिमान मूलगत्वमावदु—ममत्वाह्रुद, अहम्मानमहाबान इत्यादिचित्तम्. स्वाबाविगानन्दत्व विरुद्धत्वमावदु 'न तत्र मूडा कच्चन्दि' इत्यादि चित्तम्. एदे दोषास्सन्दि ऎऩ्बदिऩाल् इवैयॆल्लाम् दोषमॆऩ्ऱु कूऱिऩदागुम्. असित् विषय अनुबवमाऩदु प्राकृत पदार्त्तानुबवम्. ऐच्वर्यानुबवम् ऎऩ्ऱबडि. इवऱ्ऱिल् इन्द एऴुदोषङ्गळिल् सचेतनमात्र अनुबवमागिऱ कैवल्यत्तिऱ्कु सिल दोषङ्गळे वरुमागैयाल् यदासम्बवम् उण्डाऩ ऎऩ्ऱार्. इत्तऩै दोषङ्गळॆऩ्ऱु ऎण्णिच्चॊल्लामल् यदासम्बवम् ऎऩ्ऱु एऩ् सॊल्ल वेणुमॆऩ्ऩिल्—पञ्जाक्निवित्यानिष्टऩ् कैवल्यानुबवत्तिऱ्कुप् पिऱगु पञ्जाक्नि विद्यै यॆऩ्गिऱ उपायत्तालेये मोक्षानन्दमे पॆऱुगिऱाऩागैयाल् अन्द कैवल्यानुबवत्तिऱ्कुप् पिऱगु तुक्कमिल्लामैयाल्
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3375,6 +3777,11 @@ which, in every one of these respects, is opposed to them.
 भगवद्-अनुराग-विशेषम् सिद्धिक्कुमो तादृशावस्थै ।+++(5)+++ 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इन तथा अन्य वचनों से जीव को अचेतन पदार्थों के भोग में निहित सात प्रकार के दोषों का साक्षात्कार करना चाहिए, अर्थात्—उनकी अल्पता, उनकी अस्थिरता, उनका दुःख में उद्भव, उनका दुःख से मिश्रित होना, उनका अन्ततः दुःख में परिणत होना, उनका उद्भव विपरीत अहंकार के कारण होना, तथा उनका उस आनन्द के विरुद्ध होना जो उसका (जीव का) स्वरूप है। उसे उन दोषों का भी साक्षात्कार करना चाहिए जो अपनी आत्मा के अनुभव (आत्मानुभव) में निहित हैं। तत्पश्चात् उसे स्पष्ट दृष्टि से भगवद्-आनन्द के अनुभव के उस अनुपम स्वरूप का साक्षात्कार करना चाहिए, जो इन समस्त दृष्टियों से उनके (उन दोषों के) विपरीत है।
+</details>
+
 <details><summary>मूलम्</summary>
 
 इत्यादि प्रमाणङ्गळाले अल्पत्वास्थिरत्वदुःखमूलत्वदुःखमिश्रत्वदुःखोदर्कत्वविपरीताभिमानमूलत्व-स्वाभाविकानन्दविरुद्धत्वङ् गळागिऱ वचिद्विषयानुभवदोषसप्तकत्तैयुम्, इवऱ्ऱिल् यथासंभवमुण्डाऩ चेतनमात्रानुभवदोषङ्गळैयुम्, इव्वनुभवङ्गळुक् कॆदिर्त्तट्टाऩ भगवदनुभवत्तिऩ् वैलक्षण्यत्तैयुम् विशदमागवनुसन्धित्तु,
@@ -3468,6 +3875,22 @@ which, in every one of these respects, is opposed to them.
 आगैयाल् विषयानुबवत्याग रूपमोक्षमुम् सगुण ब्रह्मानन्दरूपमाऩ मोक्षमुम् विरुम्बप्पडवेण्डुमॆऩ्ऱदायिऱ्ऱु.  
 इव्वळवु विरुम्बियुम् अदऱ्काऩ उपायत्तिलिऴियादवऩुक्कु उत्कड मुमुक्षैयिल्लैयॆऩ्ऱु करुदि, ऎन्द तसैयिल् मोक्षोबाय अनुष्टा
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+One should contemplate clearly how the divine experience stands directly opposed to all these defects and should possess the disposition expressed in the saying: “He who is attached to the Supreme Self is detached from what is other than the Supreme Self.” Thus one withdraws from the *pravṛtti-dharma* spoken by Prajāpati and turns toward the path of release. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+These defects are opposed to the self’s natural bliss. Consequently, through dispassion one turns away from means to finite goals and develops the desire for mokṣa that leads to *nivṛtti-dharma*. For this purpose the Mūla-mantra, which presents *cit*, *acit*, and Īśvara in the manner already explained, should be contemplated clearly and repeatedly. The cited maxim expresses the resulting orientation: attachment to the Supreme necessarily brings detachment from what is other than Him. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Because the experience of Bhagavān is boundless and vast, its nature directly contradicts the finite enjoyments characterized by desire and defect. The dharma governed by desire for binding results is *pravṛtti-dharma*. **[Text cut.]**
+</details>
+
 </details>
 
 ## ब्रह्मैकानुरागः
@@ -3698,6 +4121,11 @@ that can be described as competent aspirants for mukti.
 मुमुक्षुक्कळाऩ अधिकारिकळिति । कीऴ् देवतापारमार्थ्यनिष्कर्षऩ् दॊडङ्गि एतावत्पर्यन्तम् क्रममागच् चॊऩ्ऩ दशैकळै यॆल्लामुडैयवर्गळे मुमुक्षुक्कळाऩ अधिकारिकळॆऩ्ऱबडि. 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+तब वह उस अवस्था को प्राप्त कर लेता है, जो 'ऐसे पुरुष की है जो परमेश्वर के लिए उत्कट अभिलाषा करता है और, फलस्वरूप, परमेश्वर से भिन्न वस्तुओं से विमुख रहता है।' तब वह उस प्रवृत्ति से विरत रहेगा जिसके लक्षण ब्रह्मा ने वर्णित किए कहे जाते हैं (जो मोक्ष से भिन्न फलों की ओर ले जाती है), और उस संन्यास (निवृत्ति) को अपनाएगा जिसके लक्षण नारायण ऋषि ने वर्णित किए कहे जाते हैं (जो मोक्ष की ओर ले जाती है)। केवल इसी प्रकार के मनुष्य ही मुक्ति के योग्य अभिलाषी (अधिकारी मुमुक्षु) कहे जा सकते हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 “निवृत्तिलक्षणं धर्ममृषिर्नारायणोऽब्रवीत्” ऎऩ्गिऱ निवृत्तिधर्मङ्गळिले प्रवृत्तराऩवर्गळ् मुमुक्षुक्कळाऩवधिकारिगळ्,  
@@ -3757,6 +4185,22 @@ that can be described as competent aspirants for mukti.
 नारायण:—पदरिगाच्रमत्तिल् वसिक्कुम् नारायणऩ् मोक्षम् पॆऱुदल् मुक्यमॆऩ्ऱु करुदि निवृत्तिलक्षणम् धर्मम् वेऱु पलत्तिलिरुन्दु निवृत्तियै लक्षणमाग उडैय धर्मत्तै अदावदु फलसङ्ग, कर्त्रुत्व-ममदात्यागमागिऱ सात्त्विग त्यागत्तै अङ्गमाग उडैय निष्काम कर्मावै उपदेशित्तारॆऩ्ऱदु पॊरुळ्.  
 इप्पडि उपाय प्रवृत्तियुडैयवऩुक्के पूरण मुमुक्षुत्वमॆऩ्ऱदायिऱ्ऱु.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Having withdrawn from those paths, one becomes eligible for the *nivṛtti-dharma* proclaimed by the ancient sages: “The dharma characterized by withdrawal was taught by the sages ...” Such are the qualified persons for the disciplines that follow. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+One may object: knowledge of *cit*, *acit*, and Īśvara cannot by itself be the cause of *mumukṣutva*, since some people hear such śāstra and still develop no desire for liberation. The author replies by referring back to the previously stated conditions. The knowledge that gives rise to mokṣa-seeking is not mere verbal information but the knowledge received through proper approach to a competent guru, joined with the Lord’s favorable grace and the maturity of the disciple. Thus the Upaniṣadic rule “for the sake of knowing That, one should approach a teacher” remains essential. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+*Nivṛtti-dharma* is the dharma appropriate to one whose desire is for release rather than binding worldly results. **[Text cut.]**
+</details>
+
 </details>
 
 ## केवल-तत्त्वज्ञानं निष्फलम्
@@ -3825,6 +4269,11 @@ after acquiring a distaste for other pleasures (vairāgya),
 इप्पडि परावरतत्त्वङ्गळिलुम् परावरपुरुषार्थङ्गळिलुम् तॆळिवु उण्डायिरुक्कच् चॆय्देयुम् ऒरुवऩ् अनादिपापविशेषवशाद्वैराग्यपूर्वकमाग मोक्षोपायत्तिल् प्रवृत्तियाऩागिल् अवऩुक्कु ऐहिकत्तिल् वरुम् फलहानियै अरुळिच् चॆय्गिऱार् कीऴ्च्चॊऩ्ऩबडियिले इत्यादिना । कीऴ्च्चॊऩ्ऩबडि - प्रधानप्रतितन्त्राधिकारत्तिऱ्चॊऩ्ऩबडि. परावरतत्त्वङ्गळ् - चिदचिदीश्वरतत्त्वङ्गळ्. परावरङ्गळाऩ पुरुषार्थङ्गळ् - धर्मार्थकामङ्गळुम् मोक्षमुम्. "तॆळिन्दालुम्" ऎऩ्गिऱविडत्तिलुम् विरोधद्योतकम्. तॆळिन्दवऩुक्कु वैराग्यपूर्वकोपायानुष्ठानप्रवृत्त्यभावम् विरुद्धमिऱे. "इप्पडि" ऎऩ्ऱदु इव्वधिकारत्तिऱ्चॊऩ्ऩ क्रमत्तालेयॆऩ्ऱबडि. इङ्गु कीऴ्च्चॊऩ्ऩदऱ्कु ऎदिर् तट्टाग ‘‘निवृत्तिधर्मत्तिल् प्रवृत्तियाऩागिल्" ऎऩ्ऱे सॊल्लवेण्डियिरुक्क ‘‘परमपुरुषार्थोपायानुष्ठानत्तिल् प्रवृत्तियाऩागिल्" ऎऩ्ऱु निर्देशित्तदु इदु इतरधर्म-प्रवृत्त्यभावम्बोल् स्वल्पफलहानिहेतुवऩ्ऱिक्के महाफलमाऩ मोक्षत्तिऱ्के हानिकरमॆऩ्ऱु ज्ञापिक्कैक्काग. 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यदि कोई मनुष्य, जैसा ऊपर बताया गया, तत्त्वों में उच्च और निम्न को तथा जीवन के लक्ष्य के रूप में अभिलषित साध्यों एवं वस्तुओं में उच्च और निम्न को स्पष्ट रूप से जानता भी हो, किन्तु यदि वह अन्य सुखों के प्रति विरक्ति (वैराग्य) प्राप्त करने के पश्चात् उस उपाय को नहीं अपनाता जो जीवन का परम लक्ष्य बन सकता है, तो—जैसा कहा गया है—
+</details>
+
 <details><summary>मूलम्</summary>
 
 कीऴ्च्चॊऩ्ऩप्पडियिले परावरङ्गळाऩ तत्त्वङ्गळुम् पुरुषार्थङ्गळुन्दॆळिन्दालुमिप्पडि वैराग्यपूर्वकमाग परमपुरुषार्थोपायानुष्ठानत्तिल् प्रवृत्तियाऩागिल्  
@@ -3889,6 +4338,7 @@ after acquiring a distaste for other pleasures (vairāgya),
 
 इदै व्यदिरेग मुगत्ताले विळक्कुगिऱार् कीऴ्...इप्पडि इदि.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3960,6 +4410,23 @@ As [So] has it been said :
 पा.  
 सबा.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Even if the true objects of knowledge have been intellectually understood, if a person does not become inwardly transformed in this way, he loses the very fruit of learning. Scripture says: “Conduct and character are the fruit of what has been heard”; “All the śāstras have been prescribed by the wise for the sake of tranquility; therefore he alone truly knows all the śāstras whose mind is always tranquil.” Without that transformation, learning is like knowledge that “does not even cover a loincloth or drive away biting insects”—mere useless scholarship deprived of dharma. **[Quotations partly reconstructed.]**
+
+**Sāraprakāśikā**
+
+Otherwise śāstra would fail to reach its intended practical culmination. Hence learning unaccompanied by dharma is condemned by statements comparing it to something unable even to cover one’s nakedness. If a person has studied but the desire for liberation does not arise, one should understand that the transformative knowledge itself has not yet arisen. As an authority says: “Even one who has looked deeply into the śāstras does not obtain their fruit without the instruction of the good.” The knowledge that causes *mumukṣutva* is knowledge born from approaching an ācārya, itself rooted in Bhagavān’s friendliness and in prior merit such as the apparently accidental good deed (*yadṛcchā-sukṛta*). **[Text cut.]**
+
+The cited series compares ordinary objects and their fruits: the fruit of the Agnihotra is known from the Veda, the fruit of wealth is consumption and giving, the fruit of marriage is affection and offspring, and the fruit of sacred learning is good character and conduct. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Character” (*śīla*) is disposition, enumerated in such forms as devotion to Brahman, devotion to gods and ancestors, impartiality, gentleness, non-cruelty, absence of envy and harshness, friendliness, pleasant speech, gratitude, being a refuge to others, and tranquility. “Conduct” (*vṛtta*) includes forgiveness, compassion, self-control, giving, non-injury, honoring the guru, purity, bathing, recitation, homa, austerity, Vedic study, truthfulness, contentment, firmness in vows, and related observances. Learning that does not culminate in such transformation is useless for true knowledge of the self. **[Text cut.]**
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4003,6 +4470,13 @@ As [So] has it been said :
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 शमार्थं – शमादिगुणसिद्ध्यर्थम्. सर्वशास्त्राणि विहितानि । तस्माद्यस्य मनः सदा शान्तं – प्राचीनसुकृतविशेषत्ताले संसारविरक्तम्. स एव सर्वशास्त्रज्ञः – शास्त्रज्ञानफलभूतशान्त्यादिमत्वात् अवऩ् सर्वशास्त्रार्थत्तैयुमऱिन्दवऩॆऩ्ऱबडि. श्रुतफलत्तैयुमिऴन्दु इति । 
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'विद्या तभी सफल है जब वह चरित्र तथा आचरण की शुद्धि की ओर ले जाए।'
+
+'शास्त्र बुद्धिमान् जनों द्वारा चित्त की शान्ति (प्रसन्नता) के लिए विहित किए गए हैं। अतएव जिसने चित्त की शान्ति प्राप्त कर ली है, केवल उसी को समस्त शास्त्रों का ज्ञाता समझना चाहिए।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4063,6 +4537,7 @@ As [So] has it been said :
 तस्मात्—समम् शास्त्रज्ञाऩत्तिऩ् पलऩागैयाले, यस्य मऩ:—ऎवऩुडैय मऩदु सदा सान्दम्—ऎप्पोदुम् अडङ्गियिरुक्किऱदो, स:—अवऩ् सर्व शास्त्रज्ञ:—ऎल्ला शास्त्रमुम् अऱिन्दवऩावाऩ् ऎऩ्ऱु शील वृत्तङ्गळैप्पोल् समत्तैयुम् पलऩागक् कूऱिऱ्ऱु.  
 इतिहास समुच्चयम् 12.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4244,6 +4719,11 @@ Therefore,
 वयस इति । वयःप्रभृतिकळुक्कु वेषवा-ग्वृत्तिकळ् सदृशङ्गळाग इरुक्कुम्बडि कर्मानुष्ठानङ्गळैच्चॆय्दुगॊण्डु इङ्गु सञ्चरिक्कक्कडवऩ्. ऎऩ्गिऱबडिये – इत्यादिप्रमाणोक्तप्रकारमागवे. 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+—वह उस कुत्ते के समान उपहास का पात्र बनेगा जिसकी पूँछ न तो उसके गुह्य अंगों को ढँकती है और न मक्खियों-मच्छरों को भगाती है। उसकी विद्या उसके किसी काम की नहीं होगी।
+</details>
+
 <details><summary>मूलम्</summary>
 
 आगैयाल्  
@@ -4308,6 +4788,24 @@ Therefore,
 बाल्यत्तिल् ब्रह्मचर्यत्तिल् कच्चम् दरिप्पदुम् टव्यप्पडामल् पेसुगैयुम्, यौवनत्तिल् गृहस्थाश्रमत्तिल् कच्चमिलामैयुम् काषायादि धारणमुम्, वैदिक कर्माक्कळिल् लौकिकवेषमुम्, ऐश्वर्यम् इरुन्दुम् एऴ्मै वेषमुम् इव्वाऱु ऒऩ्ऱुक्कॊऩ्ऱु ऒत्तिरामै कूडादु.  
 आगैयाल् ज्ञानत्तिऱ्कु अनुगुणमाग आचारमुम् सहवासमुम् उपायप्रवृत्तियुम् वेण्डुमॆऩ्ऱदायिऱ्ऱु.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Scholarship without dharma is therefore compared to the useless tail of an animal: it brings no true good. Hence one should live in accordance with the rule: “In this world one should conduct oneself with dress, speech, and behavior corresponding to one’s age, work, means, learning, and birth.” **[Text cut.]**
+
+**Sāraprakāśikā**
+
+This completes the earlier quotation concerning the fruit of learning. The meaning of the Mūla-mantra, being the compendium of all śāstra, is thus recommended indirectly through praise of the person established in it: all should continually contemplate its meaning.
+
+The statement about age and the rest teaches propriety in dress, speech, and conduct according to circumstance. Other authorities similarly say that whatever covering or dwelling one possesses should be used without vanity, so long as it supports the life of discipline. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Such “scholarship” is useless and harmful when it fails to terminate in conduct appropriate to one’s varṇa and āśrama and does not prevent improper action or omission of duty. “According to age” means dress suited to age, speech suited to age, and behavior suited to age; likewise one’s work, means, learning, and birth regulate external conduct. **[Text cut.]**
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4335,6 +4833,11 @@ it is only these that will secure the glory described in passages like the follo
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 श्रुतानुरूपमाग - शास्त्रजन्यज्ञानानुरूपमाग स्वोचितमाऩ - तऩ्ऩुडैय शक्त्यशक्तिक्कनुगुणमाऩ; इदऱ्कु उपाय मॆऩ्बदोडन्वयम्. परमपुरुषार्थोपायानुष्ठानत्तिल् - परमपुरुषार्थोपायमाऩ भक्तिप्रपत्त्यन्य-तरानुष्ठानत्तिल्, त्वरिक्कुमवर्गळ् - इङ्गु उपायत्तै अनुष्ठिक्कुमवर्गळॆऩ्ऱु सॊल् लादे अनुष्ठानत्तिले त्वरिक्कुमवर्गळॆऩ्ऱु सॊऩ्ऩदु उपायानुष्ठानपूर्वावस्थैये श्लाघ्यता हेतुवॆऩ्ऱु ज्ञापिक्कैक्काग. 
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+अतएव, 'मनुष्यों को अपने आचरण को अपनी अवस्था (आयु), अपने द्वारा स्वीकृत कर्तव्यों, अपने जीवन-लक्ष्य, अपनी विद्या, तथा अपने जन्म के अनुरूप रखना चाहिए, जिससे उनका वेश, वचन और कर्म—सब एकरूप हों'—केवल ये ही वह महिमा प्रदान करेंगे जो अग्रलिखित जैसे वचनों में वर्णित है—जब मनुष्य अपने कर्तव्यों का पालन करता है, तब अन्यों द्वारा उसकी प्रशंसा की जाती है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4436,6 +4939,7 @@ it is only these that will secure the glory described in passages like the follo
 
 इप्पडि नडन्दु कॊळ्वदुम् पुगऴ्पॆऱ वेणुमॆऩ्गिऱ ऎण्णत्तोडु कूडादु.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4644,6 +5148,13 @@ it is only these that will secure the glory described in passages like the follo
 > The gods bow to him (who is free from the pairs of opposites, who has no attachment to anything in life and who ever delights in doing good to all beings).
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'देवता उसे ब्राह्मण मानते हैं जो जो भी चीथड़े प्राप्त हो सकें उन्हें पहनता है, जो भी भोजन मिल जाए उसे खाता है, और जहाँ कहीं भी स्थान मिल जाए वहीं शयन करता है।'
+
+'देवता उसे प्रणाम करते हैं (जो द्वन्द्वों से रहित है, जिसकी जीवन की किसी वस्तु में आसक्ति नहीं, और जो सदा समस्त प्राणियों का हित करने में आनन्दित रहता है)।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 > (द्रवन्ति दैत्याः) प्रणमन्ति देवताः  
@@ -4681,6 +5192,22 @@ it is only these that will secure the glory described in passages like the follo
 इदर [[तात्सरवेनॆन्दरॆः|तात्पर्यवेनॆन्दरॆः]] “याव महानुभावनन्नु स्तोत्रमाडुवदरिन्द दैत्यरॆल्ला ओडिहोगुवरो, देवतॆगळु नमस्करिसुवरो, राक्षसरॆल्ला नाशहॊन्दुवरो, शत्रुगळॆल्ला तॊलगुवरो, अन्तह आश्चर्यकरवाद रूपवुळ्ळ नरहरिरूपावतारियाद श्रीहरियु नमगॆ मङ्गळगळ आधिक्यवन्नुण्टुमाडलि”. अमङ्गळगळु तॊलगि माङ्गल्यविवृद्धियुळ्ळ स्थितियन्नु हॊन्दुवरु ऎम्ब भाववु.
 
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Those whose conduct accords with what they have learned and who undertake the prescribed means to the Supreme Goal receive an excellence praised in texts such as: “The gods know him to be a Brāhmaṇa; the deities bow before him.” As it is also said: “Wherever he may lie, they know him to be a Brāhmaṇa; patient under all pairs of opposites, steadfast, free of attachments, intent upon the welfare of all beings, the gods know him to be a Brāhmaṇa. The Daityas flee, the gods bow, the Rākṣasas perish, and the enemies depart at the glorification of Hari, the Man-Lion. May He increase my good.” **[Text partly reconstructed.]**
+
+**Sāraprakāśikā**
+
+This is the meaning of the cited verses. Those established in the meaning of the revealed teaching become truly fit for the prescribed upāya and are honored even by the gods. Having understood the smallness and instability of sovereignty and kaivalya, and the infinitude of Bhagavān’s *kainkarya* as the true fruit, the great ones withdraw from finite goals. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The author now summarizes the qualification in a Tamil verse, speaking through the grace of his own ācārya of how the desire for liberation became established in him. **[Text cut.]**
+</details>
+
 </details>
 
 ## उपसंहारः
@@ -4774,6 +5301,11 @@ and of that which is good and that which is evil.
 इव्वधिकारत्तिल् सॊऩ्ऩ भगवदनुभवपूर्वकमाऩ भगवत्कैङ्कर्यवैलक्षण्यत्तैयुम् सांसारिकफलत्तिऩ् हेयत्वत्तैयुमुपदेशम् पण्णिऩ आचार्यऩुडैय कृपाविशेषत्तालेये ऒरुवऩ् इन्द्रियादिगळै जयित्तु मोक्षत्तै यभिलषिप्पऩॆऩ्ऱॊरु पाट्टाले यरुळिच्चॆय्गिऱार् निऩ्ऱपुराणनित्यादियाल्.  
 निऩ्ऱपुराणऩ् - तिरुमादुडऩ् निऩ्ऱ पुराणऩॆऩ्ऱु कीऴधिकारगाथैयिल् सॊल्लप्पट्ट पॆरियबिराट्टियोडु सर्वस्मात्परऩाग निऩ्ऱ पुराणबुरुषऩुडैय, अडियिणै - परस्परसादृश्यसौन्दर्यत्ताले इणैन्दिरुक्किऱ तिरुवडिगळै, एन्दुम् - शिरसा वहित्तु कैङ्कर्यम् पण्णुकैयागिऱ, नॆडुम्बयऩुम् - नीण्ड पुरुषार्थत्तैयुम् नित्यमाऩ पुरुषार्थत्तैयुम् ऎऩ्ऱबडि.  
 पॊऩ्ऱुदले - नशिक्कैये, निलैयॆऩ्ऱिड - स्वाभाविकधर्म मॆऩ्ऱु सॊल्लुम्बडि, पॊङ्गुम् - बाधकमाम्बडि अडिक्कडि अभिवृद्धमागुम्, पवक्कडलुम् - संसारसमुद्रत्तैयुम्, नऩ्ऱिदु - इदु नॆडुम्बयऩाऩ इदु, नऩ्ऱु - नल्लदु, तीयदिदु - इदु – बाधकमाऩ इन्द संसारसागरम्, तीयदु - पॊल्लाददु, हेयमॆऩ्ऱबडि. ऎऩ्ऱु नविऩ्ऱवर् - ऎऩ्ऱुबदेशित्त आचार्यर्गळुडैय, नल्ल रुळाल् - नल्लदाऩ कृपैयाले, इङ्गु कृपैक्कु नऩ्मैयावदु परोज्जीवनैकप्रयोजनतै. पुलऩ्गळै वॆऩ्ऱु – इन्द्रियङ्गळै जयित्तु, शब्दादिविषयङ्गळिल् निऩ्ऱुंसर्वात्मना निवर्तिप्पित्तॆऩ्ऱबडि. पॆरुम्बयऩे - परमपुरुषार्थमाऩ, वीडिऩै - मोक्षत्तैये, वेण्डुम् - अपेक्षिक्कुम्. मुमुक्षुवाऩ ऒरुवऩ् ऎऩ्ऱु अध्याहरिक्कवुम्.  
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+बुद्धिमान् मनुष्य मोक्ष की—जो जीवन का परम लक्ष्य अथवा साध्य है—अभिलाषा करता है, उन आचार्यों की कृपा से इन्द्रियों को जीतकर, जिन्होंने उसे भगवान् के चरणों को धारण करने के नित्य आनन्द का उपदेश किया—उन भगवान् का, जो उसका उद्धार करने के लिए सदा उद्यत हैं—तथा उस संसार-सागर का, जिसका स्वरूप ही नष्ट होना है, और जो श्रेय (कल्याणकारी) है तथा जो प्रेय (अनिष्टकारी) है, उसका (उपदेश किया)।
 </details>
 
 <details><summary>मूलम् (त॰प॰)</summary>
@@ -4956,6 +5488,40 @@ and of that which is good and that which is evil.
 वॆऩ्ऱु पुलऩ्गळै
 ऎऩ्ऱ विडत्तिल् पुलऩ् ऎऩ्ऱु मऩत्तैयुम् कॊण्डिरुप्पदाल् आत्मा
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+“The lofty fruit of reaching and holding the twin feet of the Ancient One who stands ready to protect; the ocean of becoming which surges though destruction is declared to be its only stability; those who have explained ‘this is good, this is evil’ ...” **[Verse continues.]**
+
+**Sāraprakāśikā**
+
+Withdrawing the five senses from their objects, seekers become desirous of liberation. “The Ancient One who stands” means the Puruṣa who remains ever ready, waiting for the occasion to protect. “His twin feet” are the two lotus feet of Bhagavān. “Holding them” is reaching and clinging to them. “The lofty fruit” is the great and eternal goal.
+
+The sense is: Bhagavān, as though asking “When will I be able to grant mokṣa to these people who, under the force of karmic flow, pursue other goals?”, stands ready to protect. The attainment of His two lotus feet is the eternal supreme goal.
+
+“The ocean of becoming” is worldly and heavenly prosperity together with isolated self-enjoyment. Its very nature is alteration and destruction; thus its only “stability” is that it inevitably perishes. “This is good; this is evil” refers to teachers who have correctly explained which goal is fitting and which is contrary. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The great fruit is attainment of the two feet of the Ancient Puruṣa who stands ready as protector. The swollen ocean of saṃsāra is “evil,” for revelation establishes destruction as the defining nature of its finite attainments. Those who compassionately explain this distinction between good and bad guide the seeker toward release. **[Text cut.]**
+
+**Mūlam**
+
+“By their good grace, conquering the senses, we desired the great fruit called release.”
+
+**Sāraprakāśikā**
+
+“By their good grace” means through the excellent compassion of those teachers who desire our uplift. “Conquering the senses” means turning the senses away from attractive objects of sound and the rest. “Release” means the Supreme Abode. “Desiring the great fruit” means seeking the supreme goal that surpasses all other aims. Thus ends the verse. **[Verse number in the source: 14.]**
+
+Having shown that the knowledge of the preceding doctrinal sections makes bondage intolerable, the author now shows how it produces desire for experience of Bhagavān together with release from bondage. He also emphasizes how rare such a qualified seeker is, in conformity with texts such as “among thousands of human beings ...” and “at the end of many births ...” The next verse begins with the image of “poisonous honey.” **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Conquering” means mastering the senses. “We desired the great fruit called release” means that our will became directed toward obtaining the joy of the true attainable goal. The text now speaks of the rarity of such a person: the wise one is he whose intellect has become steady and who despises the mass of sense-objects. **[Text cut.]**
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
@@ -5006,6 +5572,11 @@ longs for the enjoyment of the infinite bliss of Brahman.
   
 इति श्रीमदहोबिलमठास्थाने द्विचत्वारिंशत्पट्टे मूर्धाभिषिक्तस्य निरवधिकगुरुभक्तिभरितस्य श्रीलक्ष्मीनृसिंहदिव्यपादुकासेवक  
 श्रीवण्शठकोप श्रीश्रीरङ्गशठकोपयतीन्द्रस्य कृतौ श्रीसारबोधिन्याख्यायां व्याख्यायां मुमुक्षुत्वाधिकारः सप्तमः ॥
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस जगत् में कहीं ऐसा कोई एक जन उत्पन्न हो सकता है, जो भाग्यशाली एवं बुद्धिमान् होकर, और संसार से मुक्ति प्राप्त करने की अभिलाषा रखकर, विष-मिश्रित मधु-सदृश बाह्य पदार्थों के सुखों का त्याग कर देता है, और जो अपनी आत्मा के अनुभव (आत्मानुभव) के परिमित आनन्द से भी विमुख होकर, ब्रह्म के अनन्त आनन्द के अनुभव की अभिलाषा करता है।
 </details>
 
 <details><summary>मूलम् (सं॰प॰)</summary>
@@ -5187,6 +5758,46 @@ longs for the enjoyment of the infinite bliss of Brahman.
 मुमुक्षैयिऩ् मुदिर्चिक्कु उदारणमाग इवर्गळै ऎडुत्तालुम् इन्द च्लोकत्तिल् सॊऩ्ऩ निलै प्रायिगमाग प्रपन्नर्गळ् ऎल्लोरुक्कुम् उण्डु.  
 मुमुक्षुत्वादिगारम् मुऱ्ऱुम्.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+“The wise one, rejecting the poisonous honey whose nature is external sense-objects, turns away from the arduous attempt to attain the limited taste of the isolated self and becomes eager for the experience of Brahman, which is unlimited great bliss ...” **[Verse continues.]**
+
+**Sāraprakāśikā**
+
+The construction is: “By divine favor, in this world, some rare wise person rejects the poisonous honey consisting of external objects; turns away from the labor required to attain the limited taste of the isolated self; becomes eager for Brahman-experience, which is boundless great bliss; and seeks to abandon saṃsāra.”
+
+“By divine favor” refers ultimately to Bhagavān, whose gracious glance at the time of one’s birth and in subsequent life occasions awakening. The word *dhīra* is used, as in “some wise one, desiring immortality, turned his eyes inward and saw the inner Self,” for one whose senses have come under control.
+
+“External sense-objects” are sound and the other objects outside the self. They are “poisonous honey”: honey gives intense pleasure while it is being tasted, yet if mixed with poison it brings terrible harm afterwards. In the same way heavenly sovereignty and other worldly fruits appear pleasant during enjoyment, but, as scripture says, “when the merit is exhausted they enter the mortal world,” and return to saṃsāra brings innumerable sufferings. The wise person therefore rejects them.
+
+“The labor to attain the limited taste of the self” refers to kaivalya. The isolated self is indeed deeply agreeable when freed from bondage, yet because the self is atomic, its isolated enjoyment is limited. Moreover, the traditional route to such attainment through prolonged disciplines and bhakti-yoga is arduous and governed by many regulations. To undertake enormous effort merely for a small isolated joy would be like digging up a mountain to catch a mouse. The seeker therefore turns away from it and longs instead for the experience of Brahman, the opposite of self-isolation and the form of unlimited great bliss. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The “wise one” has an intellect disciplined against the pull of objects. The “poisonous honey” is the mass of external enjoyments which attracts the senses now but produces suffering later. **[Text cut.]**
+
+**Mūlam**
+
+“... eager for it—by divine favor, in this world, some rare person becomes one who longs to cast off saṃsāra.” Thus ends the verse.
+
+*Thus, among the works of Śrī Vedāntācārya, the lion among poets and logicians and master of every system ... obeisance to Śrī Nigamānta Mahādeśika.*
+
+**Sāraprakāśikā**
+
+“That which has no limit” is *niravadhi*. “Great bliss” means bliss that is both boundless and great; that very boundless great bliss is Brahman. One who is eager for its experience is *kutūhalin*. Authorities say: “Where one sees nothing else, hears nothing else, knows nothing else—that is the Infinite”; “He is rasa”; and “Brahman is bliss.” Thus Brahman is of the nature of unbounded bliss.
+
+“World” here denotes the community of conscious selves, as in statements where the word *jagat* is used with that sense. “Some rare person” follows the scriptural emphasis “some one strives for perfection.” He is one singled out by Bhagavān’s favorable glance even from birth. “One who longs to abandon saṃsāra” means one in whom the wish to cast off transmigration has arisen. The purport is that, by Bhagavān’s grace, the faults of lordly enjoyments and kaivalya—smallness, instability, and the rest—are seen, dispassion arises, and the qualification for the saving means takes the form of *mumukṣutva*. Thus ends verse 50. **[The source numbering and preceding verse numbering are inconsistent because the transcript is composite.]**
+
+**Thus ends the seventh section, the Section on the Desire for Liberation (*Mumukṣutvādhikāra*), in the Sāraprakāśikā.**
+
+**Sāraprakāśikāsaṅgraha**
+
+This is the purport. **Thus ends the seventh section, the Mumukṣutvādhikāra, in the Sāraprakāśikāsaṅgraha.**
+</details>
+
 </details>
 
 इति श्रीकवितार्किकसिंहस्य सर्वतन्त्रस्वतन्त्रस्य  

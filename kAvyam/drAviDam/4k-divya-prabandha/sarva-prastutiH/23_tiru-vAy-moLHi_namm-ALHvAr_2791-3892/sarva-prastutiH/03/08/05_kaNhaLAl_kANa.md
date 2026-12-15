@@ -278,4 +278,38 @@ Will he come as said in SrI rAmAyaNam sundhara kANdam 40.3 “*gAthraiSSOkAbhika
 - *thiN koLLa Orkkum* – Even if some one staying in front of him and say something, his ears do not hear them; they only hear the flapping sound of the wings. pakhsapAtham towards that is the reason \[double meaning – pakshapAtham means partiality; paksha also indicates wings, so attachment towards wings\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. “Will he come, for my eyes to behold?” — with [this] longing, my ears lie straining hard to catch, imagining [already] the sound of the wings of the melodious bird (Garuḍa) that bears [him], moving on in joy as the earth-seizing Vāmana mounts [it]. Commentary. (Kaṇkaḷāl) My ears lie longing both to behold the manner of his coming, mounted graciously upon the great bird (Garuḍa) — which moves on rejoicing like a bee that has drunk honey (madhu-pāna) — as the earth-seizing Vāmana mounts it, and to hear, when he comes, the sound of the sacred wings of that great bird — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கண்களால்காண வருங்கொல் என்று ஆசையால்*
+மண்கொண்டவாமனன் ஏற மகிழ்ந்துசெல்*
+பண்கொண்டபுள்ளின் சிறகொலிபாவித்து*
+திண்கொள்ளஓர்க்கும் கிடந்து என்செவிகளே.
+
+**IAST-style transliteration**
+
+kaṇkaḷālkāṇa varuṅkol eṉṟu ācaiyāl*
+maṇkoṇṭavāmaṉaṉ ēṟa makiḻntucel*
+paṇkoṇṭapuḷḷiṉ ciṟakolipāvittu*
+tiṇkoḷḷaōrkkum kiṭantu eṉcevikaḷē.
+
+**English translation of the pāsuram**
+
+“Will he come for these eyes to behold?” In this longing my ears lie listening intently, imagining the sound of the melodious wings of Garuḍa flying joyously with Vāmana, the measurer of the earth, upon his back.
+
+**English translation of the commentary — Avatārikā**
+
+The faculty of hearing desires both to hear him and to see him.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Will he come for the eyes to see?”: they long for Śrī Vāmana, whose nature is to come personally to the place where devotees dwell and fulfill their wishes. When he mounts Garuḍa, the great divine bird travels joyfully, his wings producing majestic Sāman melodies such as the Bṛhat and Rathantara, far surpassing ordinary music. The ears imagine this sound and, concentrating utterly, listen for it from the moment the Lord begins to set out.
+</details>
 </details>

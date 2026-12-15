@@ -296,4 +296,38 @@ See nampiLLai‘s vyAkyAnam.
 - *kaLi malar* … – kaLi – honey; malar – flower. emperumAn who is wearing a thuLasi garland which has both honey and flowers, and capturing me fully by manifesting that beautiful garland, being easily approachable by me and having amazing qualities and activities.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Shall I call him the bright-jewel-hued one? Shall I call him the one of the matted locks bearing the cool moon (Śiva), who stands praised as “the One”? Shall I call him the four-faced god (Brahmā)? — my Lord Kaṇṇaṉ, the Wondrous One (Māyaṉ), of the exulting tuḷasī-blossom, who, rejoicing in grace, created all the worlds and stands [as their inner Self] while they praise him. Commentary. (Oḷimaṇi vaṇṇaṉ) Shall I call my Lord Kaṇṇaṉ — the Wondrous One of the exulting tuḷasī-blossom, whose sole enjoyment is the protection of all the worlds (sarvaloka-saṃrakṣaṇaika-bhoga), the creator of the whole world (sarva-jagat-sraṣṭṛ), praised by Caturmukha (Brahmā) and all beings — a boundless ocean of beauty (niravadhikasaundarya-mahodadhi)? Shall I say he is the possessor of the quality of being the Self (ātma-bhūta-guṇavān) of Rudra, to whom he gave [such] sovereignty (aiśvarya) that all the world praises him as unmatched (advitīya)? Shall I say he is the inner Self of Caturmukha (caturmukhāntarātma-bhūta)? How shall I speak of him? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஒளிமணிவண்ணனென்கோ? ஒருவனென்றேத்தநின்ற*
+நளிர்மதிச்சடையனென்கோ? நான்முகக்கடவுளென்கோ?*
+அளிமகிழ்ந்துலகமெல்லாம் படைத்தவையேத்தநின்ற*
+களிமலர்த்துளவனெம்மான் கண்ணனைமாயனையே.
+
+**IAST-style transliteration**
+
+oḷimaṇivaṇṇaṉeṉkō? oruvaṉeṉṟēttaniṉṟa*
+naḷirmaticcaṭaiyaṉeṉkō? nāṉmukakkaṭavuḷeṉkō?*
+aḷimakiḻntulakamellām paṭaittavaiyēttaniṉṟa*
+kaḷimalarttuḷavaṉemmāṉ kaṇṇaṉaimāyaṉaiyē.
+
+**English translation of the pāsuram**
+
+Shall I call our wondrous Lord Kṛṣṇa, wearing flower-laden honeyed tulasī, the radiant gem-hued one? Or the matted-haired Rudra, bearing the cool moon, whom others praise as the foremost? Or four-faced Brahmā, whom the world-creating Lord himself established?
+
+**English translation of the commentary — Avatārikā**
+
+He speaks of the Lord as possessing Brahmā, Rudra, and other leaders of the world as his dominion.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The moon-crowned one praised as preeminent”: shall I call him Rudra, who occupies a position in which he may be praised as an eminent being? “Cool moon” means the moon with its cooling radiance. “Four-faced god”: shall I call him the deity Brahmā with four faces? “Rejoicing in mercy” means delighting in compassionate grace. “Kaḷi” means honey.
+</details>
 </details>

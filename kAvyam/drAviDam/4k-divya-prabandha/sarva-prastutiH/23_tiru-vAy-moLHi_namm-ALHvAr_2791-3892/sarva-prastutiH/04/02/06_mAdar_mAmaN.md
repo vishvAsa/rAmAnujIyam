@@ -264,4 +264,32 @@ See nampiLLai‘s vyAkyAnam.
 - *endhan madandhaiyE* – My daughter \[is so innocent that she\] thinks “he should be becoming mad \[thinking about me\]”. The torment one who goes through when looking at her stage, she is going through the same torment now \[In thamizh literature, seven stages of womanhood are explained – among those, madandhai indicates the age from 14 to 19\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மாதர் மா மண் மடந்தை பொருட்டேனமாய், ஆதியங் காலத் தகலிடம் கீண்டவர், பாதங்கள் மேலணி பைம்பொன் துழாயென்றே ஓதும்மால், எய்தினள் என் தன் மடந்தையே. Verse. “The fresh-gold tuḷasī that adorns the feet of Him who, becoming the Boar for the sake of the [beautiful] great Lady Earth, in the primal beginning of time clove [and lifted] the broad earth!” — reciting only this, my [daughter], my woman[-child], has reached [such a state]. Commentary. (மாதர்) Reciting only [this] — “the fresh-gold tuḷasī worn upon the feet of Him who, for the sake of Śrī-Bhūmi-Pirāṭṭi, a great ocean of auspicious qualities: unsurpassed beauty, gracious accessibility, and the rest (niratiśaya-saundaryasauśīlyādi-kalyāṇa-guṇa-mahodadhi), went, in the primal time of the aeon (kalpa), as the supremely lovely divine Boar-form (atiramaṇīya-divya-varāha-rūpa), and with his divine tusk (divya-daṃṣṭrā) gave a [firm] place to the orb of the earth (bhū-maṇḍala), which at the time of dissolution (pralaya-samaya) lay [sunk] in the nether world (rasātala-stha)!” — my woman[-child] has reached [such a state of longing] — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மாதர்மாமண்மடந்தைபொருட்டு ஏனமாய்
+ஆதியங்காலத்து அகலிடம்கீண்டவர்
+பாதங்கள்மேலணி பைம்பொன்துழாயென்றே
+ஓதும்மால்எய்தினள் என்தன்மடந்தையே.
+
+**IAST transliteration**
+
+mātarmāmaṇmaṭantaiporuṭṭu ēṉamāy
+ātiyaṅkālattu akaliṭamkīṇṭavar
+pātaṅkaḷmēlaṇi paimpoṉtuḻāyeṉṟē
+ōtummāleytiṉaḷ eṉtaṉmaṭantaiyē.
+
+**Verse translation:** “The bright golden tulasī adorning the feet of him who, becoming a boar for the great Lady Earth, cleft the great expanse at the beginning of time!” Thus my maiden endlessly speaks; such madness has seized her.
+
+**Commentary — introductory note:** The mother recounts her daughter’s desire for the tulasī upon the Lord’s feet at the time he took the form of Śrī Varāha and raised Earth from the ocean of dissolution.
+
+**Commentary — detailed explanation:** “For the Lady Earth” refers to Śrī Bhūmi Pirāṭṭi, worthy of the highest praise and joined to him by affection. “As a boar at the beginning” refers to the auspicious Varāha age in which the Lord incarnated, taking a vast boar-form beyond measurement in water or mud, and raising the mighty Earth. “To recite” means simply to say the desired name repeatedly.
+</details>
 </details>

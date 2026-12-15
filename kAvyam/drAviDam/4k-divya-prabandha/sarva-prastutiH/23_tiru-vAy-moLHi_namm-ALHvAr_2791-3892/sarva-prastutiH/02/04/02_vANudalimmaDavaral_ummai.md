@@ -328,4 +328,22 @@ See nampiLLai‘s vyAkyAnam.
 - *nIr irakkam ileerE* – As said in SrI rAmAyaNam sundhara kANdam 36.42 “…*naiva dhamSAn…*” (in separation from you, SrI rAma was not even driving away forest-flies etc from his body) – you were so attached to sIthA pirAtti; but here you are not even showing basic compassion towards parAnkuSa nAyaki who is suffering in separation from you. parAnkuSa nAyaki’s mother feels “her agony/craving is not the means for the goal; his mercy is the means for the goal”. She also thinks “her agony/craving is part of the entourage for his mercy; his mercy is the means for the goal”. As said in katavalli upanishadh “*nAyamAthmA pravachanEna labhyO na mEdhayA na bahunA SruthEna \| yamaivEsha vruNuthE thEna labhayasthasyaisha AthmA vivruNuthE thanUm svAm \|\|*” (This paramAthmA cannot be attained through contemplation, profound and repetitive meditation, lots of hearing etc; only those who are accepted by such paramAthmA can attain him; for such jIvAthmA, this paramAthmA  shows his true nature) – one can see him only when he himself makes him visible.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வாணுதலிம் மடவரல், உம்மைக் காணு மாசையுள் நைகின்றாள், விறல் வாண னாயிரந் தோள் துணித்தீர், உம்மைக் காண நீரிரக்க மிலீரே. Verse. This bright-browed, tender girl wastes away in the longing to behold you. O you who lopped off the thousand arms of the mighty Bāṇa! — you have no pity to let her see you. Commentary. (வாணுதல்) She is wasting away in the longing, “I must behold you.” You show her no grace (kṛpā) that she might behold you. Is such pitilessness (nairghṛṇya) to be shown only toward the hostile (pratikūla)? May such pitilessness be shown even toward one who longs for you? — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+This tender girl with the beautiful brow wastes away in her desire to behold You. O You who severed the thousand arms of mighty Bāṇa! You show no compassion that would allow her to see You.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** You cut down the forest of Bāṇa's arms to aid Aniruddha; how can You fail to pity her in this condition?
+
+**Vyākhyāna:** “The beautiful-browed young girl”: This maiden possesses very great beauty and is entirely unable to endure. She is wasting away in the desire: “I must behold You, separation from whom is impossible to survive.” “Mighty” (*viṟal*) means victorious, powerful. “You have no compassion to let her see You”: You do not show the pity that would permit her to behold You.
+</details>
 </details>

@@ -283,4 +283,9 @@ See nampiLLai‘s vyAkyAnam.
 - *puRamE* – You placed me in samsAram where your qualities are not well known. AzhwAr being parama vaidhika (fully faithful towards vEdham), tells “emperumAn placed him in samsAram”, as he considers his karma also to be fully under emperumAn’s disposal, as his \[AzhwAr’s\] svarUpam is.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கண்ணபிரானை விண்ணோர் கருமாணிக்கத்தை யமுதை, நண்ணியும் நண்ணகில்லேன் நடுவேயோ ருடம்பிலிட்டு, திண்ண மழுந்தக் கட்டிப் பலசெய்வினை வன்கயிற்றால், புண்ணை மறைய வரிந்தென்னைப் போரவைத்தாய் புறமே. Verse. Kaṇṇaṉ the Benefactor, the dark-sapphire of the sky-dwellers, the nectar — though I have drawn near [him], I cannot [wholly] draw near. Casting [me] into a body [here] in the midst [of saṃsāra], binding [me] firmly so that [I] sink deep, with the strong cord of the manifold karmas I have wrought, lacing [me] up so as to hide the wound, you have set me [swathed] all about, on the outside. Commentary. (கண்ணபிரானை) Though I have beheld you — you who, being the dweller in Vaikuṇṭha (vaikuṇṭha-nilaya) and chief of the never-wearying immortals, [yet] came and descended in the house of Vasudeva (vasudeva-gṛhe avatīrṇa) so as to be the object of all enjoyment (sarva-bhogya) — I am [still] not granted to attain your holy feet. Why so? — Because, casting [me] into a body here in the midst [of saṃsāra], binding [me] firmly with the strong cord of the manifold karmas I have wrought, and lacing [me] up so as to hide the wound, you have set me [swathed] all about, on the outside — so he says.
+</details>
 </details>

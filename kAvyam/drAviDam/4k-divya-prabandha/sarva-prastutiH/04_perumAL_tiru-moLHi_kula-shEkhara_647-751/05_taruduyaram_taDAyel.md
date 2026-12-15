@@ -232,6 +232,124 @@ ALavandhAr, one of our preceptors, had mercifully explained this pAsuram in his 
 We will take up the 2nd pAsuram of this decad, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தருதுயரம் தடாயேல் உன் சரணல்லால் சரணில்லை  
+விரை குழுவு மலர்ப் பொழில் சூழ் விற்றுவக்கோட்டம்மானே!  
+அரிசினத்தால் ஈன்றதாய் அகற்றிடினும், மற்றவள் தன்  
+அருள் நினைந்தேயழுஙம் குழவி அதுவே போன்றிருந்தேனே.
+
+**IAST Transliteration**
+
+tarutuyaram taṭāyēl uṉ caraṇallāl caraṇillai  
+virai kuḻuvu malarp poḻil cūḻ viṟṟuvakkōṭṭammāṉē!  
+ariciṉattāl īṉṟatāy akaṟṟiṭiṉum, maṟṟavaḷ taṉ  
+aruḷ niṉaintēyaḻuṅam kuḻavi atuvē pōṉṟiruntēṉē.
+
+**English Translation of the Pāsuram**
+
+O Lord of Viṟṟuvakkōṭu, surrounded by flower-groves in which fragrance gathers! Even if you do not ward off the suffering that you yourself allot, there is no refuge for me apart from your feet. I remain like an infant that, even when its own mother pushes it away in a fit of anger that ought to be cut off, remembers only her former tenderness and cries for her alone.
+
+**English Translation of the Commentary**
+
+A nursing child may bite its mother’s breast, or trouble her while she is occupied with work. If, in an improper burst of anger, the mother kicks or pushes the child away, the child does not forget that until then she has fed and nourished it. Thinking that she alone is its refuge, it remains at her feet and cries for her. In the same way, you are eternally both mother and father of all. Even if, in accordance with my previous karma, you sometimes cause me to experience sorrow, I remember both the joys you have granted and the immense prior help by which you furnished body, senses, and all other equipment suited ultimately to attaining you. I therefore continue to hold only your lotus feet as refuge.
+
+Yāmunācārya expressed the purport of this pāsuram in the *Stotraratna*:
+
+**Cited Sanskrit — Stotraratna**
+
+निरासकस्यापि न तावदुत्सहे  
+महेश हातुं तव पादपङ्कजम् ।  
+रुषा निरस्तोऽपि शिशुः स्तनन्धयो  
+न जातु मातुश्चरणौ जिहासति ॥
+
+**IAST**
+
+nirāsakasyāpi na tāvad utsahe  
+maheśa hātuṃ tava pāda-paṅkajam |  
+ruṣā nirasto 'pi śiśuḥ stanandhayo  
+na jātu mātuś caraṇau jihāsati ||
+
+**English Translation**
+
+“O Great Lord, even if you reject me, I cannot bring myself to abandon your lotus feet. A suckling child, though cast away by its mother in anger, never wishes to leave its mother’s feet.”
+
+“Taru tuyaram” indicates that you are the one who gives the suffering, and you are also the one who must prevent it. If, even after you prevent it, some other independent agent could certainly impose suffering, there would be no fruit in taking refuge in you. If you lacked the power to prevent it, one might seek some other refuge. But if your own resolve is so absolutely true that even you do not reverse what you have determined, then still there is no one else who can overturn it. Scripture illustrates the helplessness of all others before the Lord’s decree:
+
+**Cited Sanskrit**
+
+ब्रह्मा स्वयंभूः ... त्रातुं न शक्ताः युधि रामवध्यम्।
+
+**Translation**
+
+“Even Brahmā the self-born ... and the others are unable to save in battle one whom Rāma has determined to slay.”
+
+And the traditional maxim says:
+
+**Cited Sanskrit**
+
+त्वयि रक्षति रक्षकैः किमन्यैः?  
+त्वयि चारक्षति रक्षकैः किमन्यैः?
+
+**IAST**
+
+tvayi rakṣati rakṣakaiḥ kim anyaiḥ?  
+tvayi cārakṣati rakṣakaiḥ kim anyaiḥ?
+
+**Translation**
+
+“When you protect, what need is there of other protectors? When you do not protect, what can other protectors do?”
+
+If you stand unwilling to protect, who else is capable of protecting? Once you resolve to protect, why search for another protector? Hence, “apart from your feet there is no refuge.” You yourself have said:
+
+**Cited Sanskrit — Bhagavad Gītā 7.14**
+
+मम माया दुरत्यया।  
+मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते॥
+
+**IAST**
+
+mama māyā duratyayā |  
+mām eva ye prapadyante māyām etāṃ taranti te ||
+
+**English Translation**
+
+“My māyā is difficult to cross. Those who take refuge in me alone cross over this māyā.”
+
+No one can independently remove the bonds of karma, but surrender to you enables you yourself to remove them. As another authority says:
+
+**Cited Sanskrit**
+
+पशवः पाशिताः पूर्वं परमेण स्वलीलया ।  
+तेनैव मोचनीयास्ते नान्यैर्मोचयितुं क्षमाः ॥
+
+**IAST**
+
+paśavaḥ pāśitāḥ pūrvaṃ parameṇa sva-līlayā |  
+tenaiva mocanīyās te nānyair mocayituṃ kṣamāḥ ||
+
+**English Translation**
+
+“The bound souls were formerly bound by the Supreme according to his own play; they must be released by him alone, for others are not capable of releasing them.”
+
+The knot tied by you cannot be untied by someone else.
+
+The expression *taṭāyēl* is therefore to be understood with the force of *taṭāyēlum*, “even if you do not prevent it”: “Even if you do not prevent the suffering you allot, there is no refuge apart from you.” One could try to construe the sentence without supplying the concessive particle - “If you do not ward off the suffering, I remain like the child...” - but that is less elegant. In the simile itself the text explicitly says “even if she pushes it away,” and in the following pāsurams the corresponding concessive particle regularly appears. Thus the commentators rightly construe it concessively.
+
+Why then is the particle not overtly stated here? It also allows the phrase to intimate another truth: “If you do ward it off, your feet alone are refuge.” By performing *śaraṇāgati*, even such suffering can be removed.
+
+One should not object: “It is our own karma that produces suffering; why say that the Lord gives it?” The same objection would arise about merit: if our good act itself independently gave good results, what function would remain for the Lord? Such a question, our Emperumāṉār says, comes from not understanding what karma actually is. The operative efficacy of good action is the Lord’s gracious resolve (*anugraha-saṅkalpa*); that of evil action is his punitive or restraining resolve (*nigraha-saṅkalpa*). These resolves arise in accordance with the actions we perform, but the one in whom those resolves exist is the Lord. Other deities merely understand his will and function in accordance with it.
+
+Why one person performs a good act and another an evil act must itself be explained through prior karma. Even though the Lord grants the result in accordance with our deeds, he is named the principal cause because he established this whole ordered system and because he has revealed that he will remove even accumulated karma when he obtains the slightest pretext for grace.
+
+Periyavāccāṉ Piḷḷai’s explanation should be noted: “I myself am dependent upon him; the karma I performed is dependent upon him; and since he is the giver of the fruit of the means I perform, that means too is dependent upon him. Therefore the Āḻvār says, ‘the suffering that you give.’” Taking refuge in the Lord is itself such a dependent act of means; it becomes the pretext on account of which the Lord grants the fruit of removing all previous karmas.
+
+“Ariciṉattāl”: *arital* means “to cut off.” Because she is a mother, even if anger arises she ought to cut it off and not let it govern her. The phrase therefore means “even if she once entertains anger that ought to be cut away.” In *maṟṟavaḷ*, divide *maṟṟu + avaḷ*; some explain *maṟṟu* as “even afterwards.” (1)
+</details>
 </details>
 ## ०२ कण्डारिहऴ् वनवे
 
@@ -408,6 +526,34 @@ Among the nine different types of relationship between paramAthmA and jIvAthmA, 
 Next, we will take up the3rd pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கண்டாரிகழ்வனவே காதலன் தான் செய்திடினும்  
+கொண்டானையல்லால் அறியாக்குலமகள் போல்  
+விண்டோய்மதிள் புடை சூழ் விற்றுவக்கோட்டம்மா, நீ  
+கொண்டாளாயாகிலும் உன் குரைகழலே கூறுவனே.
+
+**IAST Transliteration**
+
+kaṇṭārikaḻvaṉavē kātalaṉ tāṉ ceytiṭiṉum  
+koṇṭāṉaiyallāl aṟiyākkulamakaḷ pōl  
+viṇṭōymatiḷ puṭai cūḻ viṟṟuvakkōṭṭammā, nī  
+koṇṭāḷāyākilum uṉ kuraikaḻalē kūṟuvaṉē.
+
+**English Translation of the Pāsuram**
+
+O Lord of Viṟṟuvakkōṭu, encircled by ramparts that reach the sky! Even if, after accepting me as yours, you do not employ me in your service, I shall speak only of your resounding ankleted feet - like a noble, chaste wife who, even if the husband she loves behaves in ways condemned by all who see him, knows no man but the one who took her in marriage.
+
+**English Translation of the Commentary**
+
+A woman of noble family may herself commit no fault and remain full of love; yet her husband, acting independently, may continue to afflict her without caring that the whole town condemns his behavior. Even then, a truly faithful wife does not think of another man even in her mind. She reflects, “This is the fruit of some deed I myself performed before,” and continues to serve him with devotion.
+
+In just this way, even though I conduct myself properly, if you subject me to many sorrows and do not appoint me to the service prescribed by your śāstra, I shall still cling to your feet. I shall not seek another deity. More than that: absorbed in your feet and in the sound of the heroic anklets that proclaim your supremacy over all deities, I shall continue praising them in manifold ways. (2)
+</details>
 </details>
 ## ०३ मीन् नोक्कूम्
 
@@ -580,6 +726,34 @@ Oh my lord, who has taken residence in thiruviththuvakkOdu, which is surrounded 
 We will consider the 4th pAsuram of this decad, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மீன் நோக்கும் நீள் வயல் சூழ் விற்றுவக்கோட்டம்மா,  
+என் பால் நோக்காயாகிலும் உன் பற்றல்லால் பற்றிலேன்  
+தான் நோக்காதெத்துயரம் செய்திடினும், தார் வேந்தன்  
+கோல் நோக்கி வாழும் குடி போன்றிருந்தேனே.
+
+**IAST Transliteration**
+
+mīṉ nōkkum nīḷ vayal cūḻ viṟṟuvakkōṭṭammā,  
+eṉ pāl nōkkāyākilum uṉ paṟṟallāl paṟṟilēṉ  
+tāṉ nōkkātettuyaram ceytiṭiṉum, tār vēntaṉ  
+kōl nōkki vāḻum kuṭi pōṉṟiruntēṉē.
+
+**English Translation of the Pāsuram**
+
+O Lord of Viṟṟuvakkōṭu, surrounded by long, water-rich fields in which the fish themselves testify that water is always abundant! Even if you do not cast a gracious glance toward me, I have no support other than attachment to you. I remain like a subject who lives looking only to the sceptre-command of the garlanded king, even if that king himself shows no favor and inflicts whatever hardship he will.
+
+**English Translation of the Commentary**
+
+Whether the sovereign’s sceptre is a just sceptre or a harsh one, the subject attends to the king’s command. He thinks, “He is my king because he has been crowned as such.” Similarly, because you alone have taken upon yourself the function of protecting the universe, I shall regard you alone as protector.
+
+For creation and dissolution the Lord may appoint subordinate deities as principal instruments, but for preservation he does not install another deity as the independent principal. When one considers his eagerness to protect the world, it becomes clear that he is the Lord of Śrī who bears the righteous sceptre. The very fertility of the place in which he resides bears witness to his beneficent qualities: the vast fields are so continuously filled with water that the fish themselves seem to “look” upon and certify its abundance. (3)
+</details>
 </details>
 ## ०४ वाळालऱुत्तुच्चुडिनुम् मरुत्तुवन्
 
@@ -747,6 +921,36 @@ In this pAsuram, the connection between *rakshya-rakshaka* (emperumAn, the prote
 
 We will next take up the 5th pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வாளாலறுத்துச் சுடினும் மருத்துவன்பால்  
+மாளாத காதல் நோயாளன் போல் மாயத்தால்  
+மீளாத் துயர் தரினும் விற்றுவக்கோட்டம்மா, நீ  
+ஆளா உனதருளே பார்ப்பன் அடியேனே.
+
+**IAST Transliteration**
+
+vāḷālaṟuttuc cuṭiṉum maruttuvaṉpāl  
+māḷāta kātal nōyāḷaṉ pōl māyattāl  
+mīḷāt tuyar tariṉum viṟṟuvakkōṭṭammā, nī  
+āḷā uṉataruḷē pārppaṉ aṭiyēṉē.
+
+**English Translation of the Pāsuram**
+
+O Lord of Viṟṟuvakkōṭu! Even if by your wondrous working you give me a suffering from which there seems no return, I, your servant, will look only to your grace, O Master - like a patient whose love for his physician does not perish even when the physician cuts him with a knife and cauterizes him.
+
+**English Translation of the Commentary**
+
+A physician may cut away a diseased swelling or other affected portion of the body and cauterize it; nevertheless the patient retains undying affection for that physician because he knows that the painful procedure is for his cure. In the same way, even if the Lord gives apparently inescapable suffering, the servant looks only to the Lord’s compassion.
+
+“Āḷā” may be the vocative of *āḷan*, “ruler, master”: “O Master!” Some suppose an elided form of *āḷāka* and interpret, “I shall look to you for the sake of being made your servant.” If the reading were *āḷāy*, it could be construed as “having become my ruler”; commentators have discussed that possibility. If *āḷā* is taken as a negative verbal participle, the syntax could be, “Even if you do not rule me - do not make me wholly dependent upon you - and give me an irreversible sorrow...” This also corresponds to the preceding verse’s “even if you do not take and rule me.” Thus it can mean “your grace, even while you do not employ me in service.”
+
+“Your grace alone”: just as the physician’s cutting and burning are themselves consequences of his intention to heal, the suffering you give is itself an operation of grace. You cause me to undergo it in order to exhaust impurity and make the soul pure and free of sin. Earlier the Āḻvār used past tense, “I remained”; here he uses the future, “I shall look,” while the present state is included as well. (4)
 </details>
 </details>
 ## ०५ वॆङ्गट्टिण् हळिऱडर्
@@ -933,6 +1137,52 @@ Oh my lord, who has mercifully taken residence in thiruviththuvakkOdu! Oh one wh
 We will next take up the 6th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வெங்கண் திண் களிறடர்த்தாய் விற்றுவக்கோட்டம்மானே!  
+எங்குப்போய் உய்கேன் உன் இணையடியே யடையலல்லால்  
+எங்கும் போய்க் கரைகாணாது எறிகடல்வாய் மீண்டேயும்  
+வங்கத்தின் கூம் பேறும் மாப்பறவை போன்றேனே.
+
+**IAST Transliteration**
+
+veṅkaṇ tiṇ kaḷiṟaṭarttāy viṟṟuvakkōṭṭammāṉē!  
+eṅkuppōy uykēṉ uṉ iṇaiyaṭiyē yaṭaiyalallāl  
+eṅkum pōyk karaikāṇātu eṟikaṭalvāy mīṇṭēyum  
+vaṅkattiṉ kūm pēṟum māppaṟavai pōṉṟēṉē.
+
+**English Translation of the Pāsuram**
+
+O Lord of Viṟṟuvakkōṭu, who destroyed the fierce-eyed, mighty elephant Kuvalayāpīḍa! Where could I go and survive except by reaching your twin feet? I am like the great bird that flies in every direction from the mast of a ship amid the tossing sea, sees no shore anywhere, and returns again to perch upon that same mast.
+
+**English Translation of the Commentary**
+
+You did not remain inaccessible in Paramapada. Out of extreme accessibility you incarnated, slew Kuvalayāpīḍa and the like, protected those who sought you, and, beyond even that, have come to dwell nearby in *arcā*. It is only your twin feet that I, your servant, can take as refuge. If I seek another deity, what rescue is there except to sink in the ocean of becoming?
+
+Suppose a bird has been sitting on the mast of a ship while the ship moves away from shore. When the vessel has reached mid-ocean, the bird decides to fly back to land. It flies in every direction, but even the shore cannot be seen. Where can it rest in the middle of the ocean? If it tries to land on the very waves that strike the ship, it will sink; if it merely remains flying, sooner or later it must fall into the sea. Realizing this, it returns to the mast and perches there again.
+
+Likewise, however far I wander away from you, in the end I must return here. The remembered expression is:
+
+**Cited Sanskrit**
+
+त्रीन् लोकान् सम्परिक्रम्य तमेव शरणं गतः।
+
+**IAST**
+
+trīn lokān samparikramya tam eva śaraṇaṃ gataḥ.
+
+**Translation**
+
+“Having wandered throughout the three worlds, he went to that very one alone as refuge.”
+
+In former births I may have wandered like that bird. Even when I had obtained a good human body suitable for remaining at your feet, I left it, performed many powerful karmas, and wandered for so long. Now I have become like the bird that has returned to its mast: I have again reached your feet. Once a bird leaves the mast in mid-ocean, can it finally remain anywhere except by returning to that mast? So it is with me.
+
+*Ēyum* can also be explained as “the mast with which the bird had previously been associated.” The phrase sometimes read as *kaṭṭiṇ* should be divided as *kaṇ tiṇ*, “fierce-eyed and strong.” (5)
+</details>
 </details>
 ## ०६ शॆन्दऴले वन्दु
 
@@ -1110,6 +1360,38 @@ Lotus flower will blossom only if the warm rays from the sun, which is shining b
 We will consider the 7th pAsuram of this decad, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+செந்தழலே வந்தழலைச் செய்திடினும், செங்கமலம்  
+அந்தரம் சேர் வெங்கதிரோற்கல்லால் அலரா ஆல்  
+வெந்துயர் வீட்டாவிடினும் விற்றுவக்கோட்டம்மா, உன்  
+அந்தமில் சீர்க்கல்லால் அகங்குழைய மாட்டேனே.
+
+**IAST Transliteration**
+
+centaḻalē vantaḻalaic ceytiṭiṉum, ceṅkamalam  
+antaram cēr veṅkatirōṟkallāl alarā āl  
+ventuyar vīṭṭāviṭiṉum viṟṟuvakkōṭṭammā, uṉ  
+antamil cīrkkallāl akaṅkuḻaiya māṭṭēṉē.
+
+**English Translation of the Pāsuram**
+
+Even if the blazing sun in the sky sends down a red, fire-like heat, the red lotus will bloom for none but that hot-rayed sun. Likewise, O Lord of Viṟṟuvakkōṭu, even if you do not remove my burning sorrow, my heart will melt for nothing except your endless auspicious qualities.
+
+**English Translation of the Commentary**
+
+The particle *āl* in *alarā āl* is merely euphonic or emphatic.
+
+The earlier commentators explain the simile thus. A lotus blooms because of the sun’s hot rays; it does not bloom through rays lacking heat. Suppose someone brings a red fire close to the lotus and supplies its heat as a substitute for the sun’s heat: would the lotus bloom for that fire? No. In the same way, my heart melts only for your qualities, never for some other deity or object.
+
+That interpretation is attractive. Yet because the line “even if the red blaze comes and produces burning” occupies precisely the place corresponding to the later phrase “even if you do not remove my burning sorrow,” the word-by-word explanation may be arranged another way if one understands the sun itself as causing the fiery heat. The lotus blooms through the sun’s warm rays, but at one time the sun, standing in mid-sky, may seem to discharge actual sparks of fire through those rays and increase the heat excessively; if the lotus has been plucked and lies apart, that same solar heat may even dry it out. Yet would the lotus ever seek to bloom for something other than the sun? Likewise, even if you sometimes leave my terrible suffering unremoved, it is through you alone that my heart rejoices and melts.
+
+The heat of sunlight falling upon a red lotus appears, through conjunction with the flower’s red color, like a red flame; the adjective “red lotus” helps evoke this. Or “red lotus” may stress its extreme softness and delicacy. “Joined to the sky” indicates the sun standing in mid-heaven and sending down its fiery rays. At night, when the sun has gone elsewhere, the lotus does not bloom; his rays no longer spread across the intervening space between him and the flower. (6)
+</details>
 </details>
 ## ०७ ऎत्तनैयुम् वान्
 
@@ -1271,6 +1553,40 @@ Even if clouds had not rained for a long time, crops will look up to the dark cl
 
 Next, we will take up the 8th pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+எத்தனையும் வான் மறந்த காலத்தும் பைங்கூழ்கள்  
+மைத்தெழுந்த மாமுகிலே பார்த்திருக்கும் மற்றவையே  
+மெய்த்துயர் வீட்டாவிடினும் விற்றுவக்கோட்டம்மா  
+என் சித்தமிக உன்பாலே வைப்பன் அடியேனே.
+
+**IAST Transliteration**
+
+ettaṉaiyum vāṉ maṟanta kālattum paiṅkūḻkaḷ  
+maitteḻunta māmukilē pārttirukkum maṟṟavaiyē  
+meyttuyar vīṭṭāviṭiṉum viṟṟuvakkōṭṭammā  
+eṉ cittamika uṉpālē vaippaṉ aṭiyēṉē.
+
+**English Translation of the Pāsuram**
+
+However long the sky may neglect them, the green crops keep looking only toward the great dark clouds that rise above. Just like those crops, O Lord of Viṟṟuvakkōṭu, even if you do not remove the suffering that is truly mine to undergo, I, your servant, shall set my mind ever more firmly upon you alone.
+
+**English Translation of the Commentary**
+
+The reading *maṟanta* - “forgot, neglected” - is accepted by the commentators; some read *vaṟanta*, “dried up.” *Maṟattal* here means neglect or inattention, while *vaṟattal* means drying. *Paiṅkūḻ* can denote cultivated crops or green grass.
+
+“The great cloud alone”: even if rain falls elsewhere and river-water reaches the fields, producing some fertility, crops naturally continue to look toward the great cloud for rain falling directly upon them from the sky. Crops upon which rain itself falls become green and bring forth their fruit. Even if no rain falls anywhere and the plants are approaching a state of total withering, they still look upward toward the sky; they do not bend down and put their trust in some other source of water.
+
+Similarly, if you benefit me indirectly through other agents, I still look to you alone and do not praise those secondary benefactors as independent. If instead you subject me to many sufferings, I continue looking toward you: I do not hate you; I praise you.
+
+“Like those other things” (*maṟṟavai*): if I leave you and go elsewhere, I incur real faults such as dependence on another deity. Crops do not incur theological fault if they somehow receive water from another source. Yet if even these nearly insentient things observe such a single-pointed vow, would it be proper for me, who understands so much, to abandon you? The word *maṟṟu* may also mark the transition: the simile has been stated; now the corresponding subject, the Āḻvār himself, is stated.
+
+“Meyttuyar,” “true/real suffering,” means suffering that genuinely must be experienced. If one has committed evil deeds and neglected the appropriate expiation, can suffering fail to come? Because the connection between karma and suffering is real, the suffering too is “true,” that is, inevitably due. What fault can be laid at the Lord’s door for bringing about the fruit that is justly connected with the act? Indeed, this very process is favorable to placing the mind more intensely upon him: when the karma is exhausted, bliss remains. (7)
 </details>
 </details>
 ## ०८ तॊक्किलङ्गियाऱॆल्लाम् परन्दोडित्तॊडुकडले
@@ -1447,6 +1763,64 @@ What is the reason for this?
 We will next consider the 9th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தொக்கிலங்கி யாறெல்லாம் பரந்தோடித், தொடுகடலே  
+புக்கன்றிப் புறம் நிற்க மாட்டாத. மற்றவைபோல்  
+மிக்கிலங்கு முகில் நிறத்தாய் விற்றுவக்கோட்டம்மா!, உன்  
+புக்கிலங்கு சீரல்லால் புக்கிலன் காண் புண்ணியனே!
+
+**IAST Transliteration**
+
+tokkilaṅki yāṟellām parantōṭit, toṭukaṭalē  
+pukkaṉṟip puṟam niṟka māṭṭāta. maṟṟavaipōl  
+mikkilaṅku mukil niṟattāy viṟṟuvakkōṭṭammā!, uṉ  
+pukkilaṅku cīrallāl pukkilaṉ kāṇ puṇṇiyaṉē!
+
+**English Translation of the Pāsuram**
+
+All rivers, gathering and shining, spread and run swiftly; they cannot remain elsewhere without entering the all-receiving sea. Like those rivers, O Lord of Viṟṟuvakkōṭu, whose complexion shines richly like a cloud, O embodiment and giver of merit, know that I shall enter and abide in nothing except your auspicious qualities, which enter everywhere and shine even within my heart.
+
+**English Translation of the Commentary**
+
+At their source rivers may be small, but through further confluences they grow, spread, and hurry toward the sea, unable to stop anywhere else. In just this way, through good association I have acquired expanded knowledge and a corresponding urgency that will not allow me to stop without reaching you. Wherever a river travels, it does not settle there; it reaches the sea. Wherever I may go, my final entry must be into you.
+
+Once water has entered the sea, it does not go elsewhere, for that sea is *toṭu-kaṭal*, the sea that “takes in” everything. Likewise, once I have entered you, I cannot enter another refuge. When I enter the experience of your qualities and they shine within me, how could attention turn toward something else? Even if I begin to perceive some other thing, in the state of complete experience I will see your qualities pervading that too. The relation of rivers and ocean may also be read through the *nāyikā-nāyaka-bhāva*, a bride and bridegroom relation, so that the Āḻvār’s own exclusive fidelity (*pātivratya*) is suggested.
+
+As *āṟu* means “river,” so the form *yāṟu* also occurs; the initial *y* accounts for the vowel variation. *Toṭutal* may mean “to eat” or consume; hence *toṭu-kaṭal* is the sea that swallows all waters, illustrating why rivers cannot enter anywhere else. Others derive it from “to dig,” alluding to the ocean excavated by Sagara’s sons. *Māṭṭāta* is a finite verbal form without the connective element *-aṉ*.
+
+“O Puṇṇiyaṉ!” Until now the Āḻvār has spoken with attention to the Lord’s giving of suffering, the fruit of sin. Here he looks toward the Lord’s giving of the fruit of merit; the next pāsuram also treats such fruit. He is the one who gives the result of every meritorious act. Thus the sayings:
+
+**Cited Sanskrit**
+
+पुण्यानामपि पुण्योऽसौ।
+
+**IAST**
+
+puṇyānām api puṇyo 'sau.
+
+**Translation**
+
+“He is the sanctity even of all things that are meritorious.”
+
+And:
+
+**Cited Sanskrit**
+
+कृष्णं धर्मं सनातनम्।
+
+**IAST**
+
+kṛṣṇaṃ dharmaṃ sanātanam.
+
+**Translation**
+
+“Kṛṣṇa is the eternal Dharma.” (8)
+</details>
 </details>
 ## ०९ निन्नैये तान्
 
@@ -1621,6 +1995,96 @@ In the *arumpadhavurai* (explanatory notes) for this vyAkyAnam, it has been show
 Next, we will consider the last pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+“I did not ask you never to give me suffering; I said that even if you give it, I shall not leave you. If you do not give suffering, there is naturally no difficulty in keeping the mind on you. But if you give me wealth - the fruit of merit - I shall certainly say that I do not want it.” With this the Āḻvār expansively teaches *paramaikāntya*, desiring the Lord alone as the end.
+
+**Tamil Mūlam**
+
+நின்னையேதான் வேண்டி நீள் செல்வம் வேண்டாதான்  
+தன்னையே தான் வேண்டும் செல்வம் போல், மாயத்தால்  
+மின்னையே சேர்திகிரி விற்றுவக்கோட்டம்மானே!  
+நின்னையே தான் வேண்டி நிற்பன் அடியேனே.
+
+**IAST Transliteration**
+
+niṉṉaiyētāṉ vēṇṭi nīḷ celvam vēṇṭātāṉ  
+taṉṉaiyē tāṉ vēṇṭum celvam pōl, māyattāl  
+miṉṉaiyē cērtikiri viṟṟuvakkōṭṭammāṉē!  
+niṉṉaiyē tāṉ vēṇṭi niṟpaṉ aṭiyēṉē.
+
+**English Translation of the Pāsuram**
+
+O Lord of Viṟṟuvakkōṭu, whose discus is joined to lightning-like radiance! Just as enduring wealth itself comes seeking the man who desires only you and does not desire that wealth, so, through your wondrous will, I, your servant, shall stand desiring you alone - desiring none but you as my sole attainment.
+
+**English Translation of the Commentary**
+
+The great devotee Kucela once went to see Kṛṣṇa, his former companion from the teacher’s household, after being sent by his wife, emaciated by hunger. Although the suffering caused by the poverty of his household knew no limit, Kucela went thinking that the vision of Kṛṣṇa itself was the fruit; he did not go in order to obtain wealth. Without Kucela asking and without even announcing it to him, Kṛṣṇa granted him immense, lasting prosperity. Why? One may say: because Kucela was husband to a wife who wished to be freed from the misery of poverty.
+
+Vibhīṣaṇa abandoned everything and took refuge in Rāma, the refuge of all worlds, solely in order to perform service at his feet. Rāma nevertheless crowned him king of the Rākṣasas. Later, when Rāma departed to his own supreme radiance, he did not take Vibhīṣaṇa along like the others; he established him for a long duration in the wealth and office of Rākṣasa kingship. Yet Vibhīṣaṇa himself did not desire wealth. Why then did Rāma do this? When Rāvaṇa ruled, Vibhīṣaṇa must at some point have thought, “If this kingdom were in our hands, dharma could be established.” The Lord therefore continued what was first granted so that Vibhīṣaṇa might remain a recipient of the grace of Śrī Raṅganātha.
+
+The strange working by which wealth was bestowed upon Kucela and others despite their not desiring it is what the word *māyattāl* evokes. Wealth itself seems to say of the person who does not want it, “I want him,” and comes of its own accord. In the same way, even if you do not appear to want me, even if you push me away, I shall stand wanting you alone. For this Āḻvār, one form of the Lord’s “pushing away” would itself be to give him great wealth. Since wealth has a tendency to disturb discernment, he regards the Lord’s attempting to separate him by wealth as a genuine test.
+
+There is an apparent difficulty. It is taught that when those who have taken refuge ask for some worldly benefit, the benevolent Lord may refuse it if it is harmful; indeed he may even remove their existing wealth:
+
+**Cited Sanskrit**
+
+यस्यानुग्रहमिच्छामि धनं तस्य हराम्यहम्।
+
+**IAST**
+
+yasyānugraham icchāmi dhanaṃ tasya harāmy aham.
+
+**Translation**
+
+“When I desire to bestow grace upon someone, I take away his wealth.”
+
+How then does wealth of itself come to one who does not desire it but desires the Lord alone? The word *māyattāl* answers this: we cannot fully know the Lord’s wondrous resolve. If a person becomes a *prapanna* and afterwards asks for something harmful, the Lord does not grant it. But suppose, unknown to the person himself, the Lord had already resolved that particularly strong merits performed earlier should bear fruit in this birth; if that person then becomes a *prapanna*, the Lord may give the wealth in a way that does not conflict either with the prior karmic ordinance or with the surrender. Because it arrives precisely when the devotee does not want it, it appears mysterious - almost as though it arrived without even the Lord knowing.
+
+The fuller traditional passage continues:
+
+**Cited Sanskrit**
+
+यस्यानुग्रहमिच्छामि धनं तस्य हराम्यहम् ।  
+बान्धवैश्च वियोगेन सदा भवति दुःखितः ।  
+तेन दुःखेन सन्तप्तो यदि मां न परित्यजेत् ।  
+तं प्रसादं करिष्यामि यः सुरैरपि दुर्लभः ॥
+
+**IAST**
+
+yasyānugraham icchāmi dhanaṃ tasya harāmy aham |  
+bāndhavaiś ca viyogena sadā bhavati duḥkhitaḥ |  
+tena duḥkhena santapto yadi māṃ na parityajet |  
+taṃ prasādaṃ kariṣyāmi yaḥ surair api durlabhaḥ ||
+
+**English Translation**
+
+“When I desire to favor someone, I take away his wealth. Through separation from relatives he remains afflicted. If, scorched by that sorrow, he still does not abandon me, I bestow upon him that grace which is difficult even for the gods to obtain.”
+
+Thus, just as sorrows may arise as the fruits of evil karma, pleasures too may proceed as fruits of good karma. Another possibility also fits: the Lord may first give many sorrows, delight in seeing that the devotee remains unwavering through all of them, and thereafter, as part of his favor, bestow long-lasting wealth. Since this Āḻvār earlier said “even if you do not remove the real suffering” and now speaks of the Lord granting “long wealth,” he may be teaching the principle that the Lord first tests by suffering and then grants favorable fruit. The Lord considers the condition of each person and decides, “This one’s wealth must be removed; to this one wealth should be given.”
+
+In the Āḻvār’s actual life, the Lord was pleased by the way he used his kingdom especially for the worship of Bhagavān and Bhāgavatas and made the whole realm pervaded by service. Therefore, even though the Āḻvār did not desire worldly prosperity, the Lord continued to grant bodily health, resources, and associated enjoyments, as another authority says:
+
+**Cited Sanskrit**
+
+शरीरारोग्यमर्थांश्च भोगांश्चैवानुषङ्गिकान् ।  
+ददाति ध्यायिनां पुंसामपवर्गप्रदो हरिः ॥
+
+**IAST**
+
+śarīrārogyam arthāṃś ca bhogāṃś caivānuṣaṅgikān |  
+dadāti dhyāyināṃ puṃsām apavarga-prado hariḥ ||
+
+**English Translation**
+
+“Hari, who grants liberation, also gives to those who meditate upon him bodily health, resources, and enjoyments that arise incidentally.”
+
+Śrīmad Rahasyatrayasāra cites this pāsuram in explaining such *anuṣaṅga-siddha-aiśvarya*, prosperity that comes incidentally rather than as the devotee’s chosen goal.
+
+Some commentators think *māyattāl* does not syntactically join naturally to any neighboring word and, following the style of earlier pāsurams, supply an understood phrase: “Even if by your mysterious way you neglect me...” It can instead be joined to the later “I shall stand desiring”: even making me stand thus while simultaneously giving wealth is your wondrous act. “Miṉṉaiyē cēr tikiri” may mean “the discus possessed of sheer radiance,” or “the discus resembling lightning.” Following expressions such as *sambhavāmy ātma-māyayā*, some take *māyattāl* as giving the cause of his incarnation as the Lord of Viṟṟuvakkōṭu: “by his own wondrous power.” Another parsing takes *māyattu āl*, with *āl* as an expletive particle, and “māyattu” qualifying the lightning-like discus as one of marvelous action. A shorter reading merely has “Viṟṟuvakkōṭṭammā.” (9)
+</details>
 </details>
 ## १० वित्तुवक्कोट्टम्मा नी
 
@@ -1782,6 +2246,49 @@ sarvESvaran has mercifully taken residence in the divine abode of thiruviththuva
 
 This completes the 5th decad. We will take up the pravESam (Introduction) to 6th decad, in the next article.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār now states the fruit of the decade in a form that teaches not merely that one who abandons Nārāyaṇa for another deity fails to obtain the supreme human goal, but that such exclusive refuge in Nārāyaṇa also keeps one from the torments of hell.
+
+**Tamil Mūlam**
+
+விற்றுவக்கோட்டம்மா நீ வேண்டாயேயாயிடினும்  
+மற்றாரும் பற்றிலேனென்று அவனைத்தாள் நயந்து  
+கொற்றவேல் தானைக் குலசேகரன் சொன்ன  
+நற்றமிழ் பத்தும் வல்லார் நண்ணார் நரகமே.
+
+**IAST Transliteration**
+
+viṟṟuvakkōṭṭammā nī vēṇṭāyēyāyiṭiṉum  
+maṟṟārum paṟṟilēṉeṉṟu avaṉaittāḷ nayantu  
+koṟṟavēl tāṉaik kulacēkaraṉ coṉṉa  
+naṟṟamiḻ pattum vallār naṇṇār narakamē.
+
+**English Translation of the Pāsuram**
+
+Saying, “O Lord of Viṟṟuvakkōṭu, even if you do not desire me, I shall take no one else as refuge,” Kulacēkara - possessed of a victorious spear and army - lovingly desired that Lord’s feet and spoke these ten excellent Tamil verses. Those who master them will never approach hell.
+
+**English Translation of the Commentary**
+
+The word “eṉṟu,” “saying thus,” joins with “spoke”: Kulacēkara spoke these verses saying, “Even if you do not desire me, I have no other refuge.” *Avaṉaittāḷ* may be explained as “his feet,” with the possessive relation understood. The reading *nayantu*, “having loved/desiring,” is the one used by the earlier commentary. One word-by-word commentator reads *nayanta* and makes it an adjective qualifying Kulacēkara: “Kulacēkara who loved [those feet].” (10)
+
+Across this Tirumoḻi, each analogy establishes a distinct mode of the relationship between the Lord and the individual soul. The analogies are: mother and child; husband and noble wife; king and subject; physician and patient; ship in mid-ocean and the bird on its mast; sun and lotus; cloud and crop; ocean and river. Correspondingly, the Lord’s qualities are presented in sequence as giving birth, granting enjoyment, protecting, removing affliction, sustaining, causing to blossom, nourishing, and finally receiving the soul into himself.
+
+In the ninth pāsuram, by saying that wealth itself seeks the man who does not seek it, the Āḻvār further indicates that he himself is the Lord’s “wealth”: he belongs to the Lord, who is his *svāmin*. Thus the final teaching of the decade is complete dependence coupled with exclusive attachment.
+
+**Colophon**
+
+The sacred feet of the Āḻvārs, Emperumāṉār, and Deśika are our refuge. Thus ends the commentary in *Prabandha-rakṣā* on Perumāḷ Tirumoḻi 5, “Taru Tuyaram.”
+
+---
+# Sixth Tirumoḻi — “Ēr Malar Pūṅkuḻal”: The Gopīs’ Loving Quarrel with Kṛṣṇa
+
+In the preceding decade the Āḻvār repeatedly said such things as “Even if you do not desire me” and “Even if you do not remove my burning sorrow.” This raises a question: does the Lord really reject or afflict those who have approached his feet? If so, would his love for those who seek him disappear, leaving no distinction between them and others?
+
+One answer is that, in this *līlā-vibhūti*, the Lord sometimes uses separation itself as a means of increasing the devotee’s love for him. Like *vipralambha-śṛṅgāra*, the aesthetic experience of love-in-separation, this too possesses a special sweetness. To illustrate that principle, the Āḻvār recalls the sports of the avatāra in which Kṛṣṇa separated himself from the cowherd maidens and others, and in this Tirumoḻi sings the *ūṭal*, the affectionate quarrel born of love, of the gopīs. Comparable scenes of sulking or lovers’ quarrel occur in other Prabandha passages such as “miṉṉiṭai maṭavārkaḷ” and “kātil kaṭippu.” Here several different women voice their reproaches in succession.
 </details>
 </details>
 

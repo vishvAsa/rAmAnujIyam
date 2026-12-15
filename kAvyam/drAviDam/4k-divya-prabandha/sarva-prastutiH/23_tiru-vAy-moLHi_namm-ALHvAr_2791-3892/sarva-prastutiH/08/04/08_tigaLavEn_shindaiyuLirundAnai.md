@@ -258,4 +258,11 @@ When asked “so what can be done?” AzhwAr says
 - *porundhu …* – I can only say collectively that he is the one who engages in creation etc of the universe which is subservient to him; I cannot individually highlight each aspect completely. I can only briefly explain about him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திகழ வென் சிந்தையு ளிருந்தானைச் செழுநிலத் தேவர் நான் மறையோர்
+
+திசை கை கூப்பி யேத்துந் திருச்செங்குன்றூரில் திருச்சிற்றாற்றங் கரையானைப் புகர் கொள் வானவர்கள் புகலிடந் தன்னை அசுரர் வன் கையர் வெங் கூற்றைப் புகழுமா றறியேன் பொருந்து மூவுலகும் படைப்பொடு கெடுப்புக் காப்பவனே. Verse. Him who shines within my heart; Him on the bank of Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr, whom the brahmins — gods of the fertile earth — and the four-Veda[-knowers] extol with palms joined toward [every] direction; the refuge of the resplendent celestials; the fierce Death to the stronghanded asuras — I know not how to praise Him who, with creation, destruction, and protection, [governs] the fitting three worlds. Commentary. (திகழவென் சிந்தையுள்) He whose sport (līlā) is the creation, protection, and dissolution of all the worlds, worlds enamoured of his  own  qualities  (sva-guṇa-anurakta-sakala-bhuvana-sañjananaparipālana-saṃhṛti-līlā); the refuge (śaraṇya) of all the host of gods — the devout four-faced [Brahmā] (bhakti-yukta-catur-mukha), Paśupati [Śiva], the hundred-sacrificer [Indra] (śata-makha), Agni (huta-vaha), and the rest; the very Death (mṛtyu-bhūta) to the asuras hostile to them — who, standing on the bank of Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr, extolled (saṃstūyamāna) by the earth-gods (bhauma-sura) foremost among the knowers of the four Vedas (catur-veda-vit-pravara), full of love (anurāga) for the pair of feet of the Supreme Person (parama-puruṣa-caraṇa-yugaḷa), with palms joined (kṛta-añjali), abides resplendent (dīpyamāna) in my heart — by what [word] shall I extol him? I know not how to praise him — so he says.
+</details>
 </details>

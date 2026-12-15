@@ -353,4 +353,38 @@ emperumAn is manifesting his supremacy in his divine form, having amazing qualit
 ऎर्रटि दॊंडपंडु वंटि पॆदवुलतो, आकर्षनीयमैन नल्लनि नील रत्नमुला मॆरिसे दिव्य सौंदर्यमुतो, अद्भुत लक्षणालतो, पुण्डरीकाक्षुनिगा ऎंबॆरुमान् तन आधिपत्य गुणान्नि व्यक्तं चेस्तुन्नारु. तेटनैन  तॆल्लनि जलालतो निंडिन कॊलनुलु उन्न तिरुमललो कॊलुवै उंडुटचेत ई भगवान् अनंत कोटि मंगळ गुणालकु अधिपति अयिनाडु, नित्यसूरुलकु प्रभुवुवैनाडु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The Lord, the wondrous One (Māyaṉ), the possessor of beautiful red-lotus eyes, the dark-sapphire of red ripe-fruit lips; of Tiruvēṅkaṭam of clear, brimming springwaters — of countless ancient glory, the Lord of the celestials. Commentary. (Aṇṇal) If it be asked, “Will he grant this abundance that is the experience of himself (svānubhava-rūpa-samṛddhi)?” — the reply: Is he not one supremely generous (paramodāra), who, being a great ocean of the innumerable host of auspicious qualities — eternal, faultless, of unsurpassed radiance and beauty and the rest (nitya-niravadyaniratiśayaujjvalya-saundaryādy-asaṃkhyeya-kalyāṇa-guṇa-gaṇa-mahodadhi)  —  gives himself to be enjoyed by all the innumerable eternally perfected beings (nitya-siddhapuruṣa)? Therefore, to you too he will grant himself to be enjoyed — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அண்ணல்மாயன் அணிகொள்செந்தாமரைக்
+கண்ணன்* செங்கனிவாய்க் கருமாணிக்கம்*
+தெண்ணிறைசுனைநீர்த் திருவேங்கடத்து*
+எண்ணில்தொல்புகழ் வானவரீசனே.
+
+**IAST-style transliteration**
+
+aṇṇalmāyaṉ aṇikoḷcentāmaraik
+kaṇṇaṉ* ceṅkaṉivāyk karumāṇikkam*
+teṇṇiṟaicuṉainīrt tiruvēṅkaṭattu*
+eṇṇiltolpukaḻ vāṉavarīcaṉē.
+
+**English translation of the pāsuram**
+
+The supreme Master is wondrous; his lovely lotus eyes adorn him, his red fruit-like mouth is a dark sapphire’s delight. He is the Lord of the immortals, whose innumerable ancient excellences abide upon Tiruvēṅkaṭam, with clear and full pools.
+
+**English translation of the commentary — Avatārikā**
+
+Will the Lord grant me such an abundance as the enjoyment I desire? Surely he will. Is he not supremely generous, offering himself—with incomparable beauty and countless auspicious virtues—for the enjoyment of innumerable eternally perfect beings? He will surely offer himself to us as well.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The wondrous one”: he has become a marvel through the lordship displayed upon Tirumalai, and his beautiful divine eyes themselves serve as ornaments. “Clear and full”: the sacred mountain is beautified by its pools, whose waters are transparent and abundant.
+</details>
 </details>

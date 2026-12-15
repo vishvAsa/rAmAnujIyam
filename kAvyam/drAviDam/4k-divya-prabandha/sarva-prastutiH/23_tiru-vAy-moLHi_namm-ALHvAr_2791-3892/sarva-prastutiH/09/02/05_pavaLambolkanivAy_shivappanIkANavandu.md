@@ -288,4 +288,11 @@ See nampiLLai‘s vyAkyAnam.
 - *kAy sinap paRavai UrndhAnE* – periya thiruvadi (garuda) has great anger on enemies. Did you not carry such periya thiruvadi on yourself since you considered that he was not fast enough for you \[to remove the danger of gajEndhrAzhwAn\] and arrive \[at the pond\]? My state is the same as that of the elephant! You should mercifully appear in front of me just as you did for the elephant.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பவளம்போல் கனிவாய்சிவப்ப நீகாணவந்து நின்பல்நிலாமுத்தம் தவழ்கதிர் முறுவல்செய்து நின்திருக்கண் தாமரை தயங்க நின்றருளாய் பவளநன்படர்க்கீழ்ச் சங்குறைபொருநல் தண்திருப்புளிங்குடிக் கிடந்தாய் கவளமா களிற்றினிடர் கெடத்தடத்துக் காய்சினப் பறவை யூர்ந்தானே.
+
+Verse. Coming that I may see [you], your coral-like fruit-mouth reddening, making a smile whose moonlike pearl-teeth spread rays, and standing [so] that your sacred lotus eyes shimmer — grant [this]! O you who recline at cool Tiruppuḷiṅkuṭi, [where] conches lodge beneath fine coral-[hued] creepers by the Porunal; you who rode the fierce-wrathed bird [Garuḍa] [so] that the distress of the great mouthful-eating elephant [Gajendra] at the pool might perish! Commentary. (பவளம் போல்) When [you] come — just as you came mounted upon the great Garuḍa (periya tiruvaṭi) for the sake of Śrī Gajendra — coming that I may see [you], your fruit-mouth reddening, making a smile whose moonlike pearl-teeth spread rays, stand [so] that your sacred lotus eyes shimmer! — so he says.
+</details>
 </details>

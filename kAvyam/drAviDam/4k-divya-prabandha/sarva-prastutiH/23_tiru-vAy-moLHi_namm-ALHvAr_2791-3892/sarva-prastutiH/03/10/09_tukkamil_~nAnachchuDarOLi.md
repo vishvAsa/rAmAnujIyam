@@ -298,4 +298,38 @@ See nampiLLai‘s vyAkyAnam.
 - *peRRu onRum thaLarvilanE* – Do I have any sorrow after taking shelter of sarvaSakthi (omnipotent lord) without any expectation? During naimiththika praLayam (partial deluge), since emperumAn protects the 3 worlds which are to be protected by the dhEvathAs, he is the real protector of all (including those dhEvathAs).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The embodiment of grief-free radiant knowledge; the Benefactor of the tuḷasī- garland; who, by [his] many surpassing wonders (māya), does marvels and takes on whatever form he wills — having gained him who is able, [all] at once, to make all beings and all things — the naked Benefactor (Rudra), and Aja (Brahmā) foremost — subside and be swallowed alike within himself, I have not the least faltering. Commentary. (Tukkamil) Having gained him who is free of all that is to be shunned (samasta-heya-rahita); omniscient (sarvajña); of a divine form of unsurpassed radiance (niratiśaya-tejomaya-divya-rūpa); adorned with the sacred tuḷasī; who, by his manifold wondrous powers (vicitra-śakti), taking on the divine forms he wills (svābhimata-divyarūpa) and doing wondrous divine deeds (āścarya-divya-ceṣṭita), is able, [all] at once, to make all souls, Brahmā and the rest (brahmādi-sarvātman), subside and be swallowed within his sacred belly — I have not the least faltering — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+துக்கமில்ஞானச்சுடரொளிமூர்த்தி துழாயலங்கல்பெருமான்*
+மிக்கபன்மாயங்களால்விகிருதஞ்செய்து வேண்டுமுருவுகொண்டு*
+நக்கபிரா னோடு அயன்முதலாக எல்லாரும் எவையும்* தன்னுள்
+ஒக்கவொடுங்கவிழுங்கவல்லானைப்பெற்று ஒன்றும் தளர்விலனே.
+
+**IAST-style transliteration**
+
+tukkamilñāṉaccuṭaroḷimūrtti tuḻāyalaṅkalperumāṉ*
+mikkapaṉmāyaṅkaḷālvikirutañceytu vēṇṭumuruvukoṇṭu*
+nakkapirā ṉōṭu ayaṉmutalāka ellārum evaiyum* taṉṉuḷ
+okkavoṭuṅkaviḻuṅkavallāṉaippeṟṟu oṉṟum taḷarvilaṉē.
+
+**English translation of the pāsuram**
+
+The Lord has stainless knowledge and a luminous divine form; he wears the tulasī garland and, through countless wonders, assumes desired forms and performs astonishing acts. He can draw Rudra, Brahmā, all beings, and all things equally within himself and swallow them at dissolution. Attaining him, I know no weakness.
+
+**English translation of the commentary — Avatārikā**
+
+Having been enabled to enjoy the infant reclining on the banyan leaf, the very ground of all wonders, I have no weakness. Alternatively, the Āḻvār contemplates the great cosmic dissolution.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Knowledge without sorrow”: he has knowledge free of every defect and a divine body of unsurpassed radiance. He is decorated by the tulasī garland, which proclaims his sovereignty over all. “Countless wonders”: by immeasurable and marvellous powers he assumes whatever divine bodies he wills and performs astonishing deeds. In one act he can swallow and hold all conscious and unconscious things together within his divine stomach, including the leading beings Rudra and Brahmā.
+</details>
 </details>

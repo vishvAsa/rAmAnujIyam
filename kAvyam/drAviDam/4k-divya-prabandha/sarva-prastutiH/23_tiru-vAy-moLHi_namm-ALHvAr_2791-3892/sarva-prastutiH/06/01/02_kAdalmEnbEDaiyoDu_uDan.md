@@ -264,4 +264,9 @@ See nampiLLai‘s vyAkyAnam.
 - *adiyEn thiRamE* – My situation is not the same as his. You explain my situation to him, and it can last as long as mahAbhAratham.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காதல் மென்பெடையோடு உடன் மேயுங் கருநாராய்! வேதவேள்வி யொலி முழங்கும் தண் திருவண்வண்டூர் நாதன் ஞாலமெல்லாமுண்ட நம்பெருமானைக் கண்டு பாதம் கைதொழுது பணியீர் அடியேன் திறமே. Verse. O dark stork (nārai) that feeds together with [your] loving, gentle mate! Beholding the Lord (nātha) of cool Tiruvaṇvaṇṭūr — where the sound of the Vedic sacrifice resounds — our Benefactor who swallowed all the world, worship [his] feet with folded hands (kaitoḻutu) and tell [him] the plight of me, [his] servant! Commentary. (காதல்) Beholding the Lord (nātha) of Tiruvaṇvaṇṭūr — supremely compassionate (parama-kāruṇika), tender toward those who resort to him (āśrita-vatsala) — worship [his] feet with folded hands and tell [him] the plight (tiṟam) of me, [his] servant — so she says.
+</details>
 </details>

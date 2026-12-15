@@ -315,4 +315,38 @@ See nampiLLai‘s vyAkyAnam.
 - *sanma sanmAntharam kApparE* – They will protect us from not taking subsequent births. In previous pAsurams, out of attachment towards SrIvaishNavas, he favoured more births; in this birth, he is explaining their action \[in stopping our worldly births\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The cherishing Supreme, Kaṇṇaṉ, the Benefactor of the discus; my Lord of purejewel hue with the fragrant, honey-dripping garland; the radiance that has taken on [all] light — those, behold, who hold him within their heart shall, without any wavering, rule and guard us through birth after birth. Commentary. (Aḷikkum) Those, behold, who hold within their heart the Lord — who descended in the forms of god, man, and the rest (deva-manuṣyādi-rūpeṇa avatīrṇa); who is the protector of all the world (sarva-jagad-rakṣaka); who bears the divine weapons, conch, discus, and the rest (śaṅkha-cakrādi-divyāyudha-dhara); who is resplendent with the divine garland (divya-mālyopaśobhita); who is the adversary of all that is to be shunned (heya-pratyanīka); and who possesses unsurpassed radiance (niratiśaya-tejas) — those shall, without any wavering (calana), rule and guard us through birth after birth — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அளிக்கும்பரமனைக்கண்ணனை ஆழிப்பிரான்தன்னை*
+துளிக்கும் நறுங்கண்ணித் தூமணிவண்ணன் எம்மான்தன்னை*
+ஒளிக்கொண்டசோதியை உள்ளத்துக்கொள்ளுமவர்கண்டீர்*
+சலிப்பின்றியாண்டுஎம்மைச் சன்மசன்மாந்தரங்காப்பரே.
+
+**IAST-style transliteration**
+
+aḷikkumparamaṉaikkaṇṇaṉai āḻippirāṉtaṉṉai*
+tuḷikkum naṟuṅkaṇṇit tūmaṇivaṇṇaṉ emmāṉtaṉṉai*
+oḷikkoṇṭacōtiyai uḷḷattukkoḷḷumavarkaṇṭīr*
+calippiṉṟiyāṇṭuemmaic caṉmacaṉmāntaraṅkāpparē.
+
+**English translation of the pāsuram**
+
+Kṛṣṇa the supreme protector, our blue-gem-hued Lord with the discus, wearing a sweet garland dripping fragrance, is the shining Radiance. Those who hold him in their hearts will, without weariness, govern and protect us in birth after birth.
+
+**English translation of the commentary — Avatārikā**
+
+Those who collectively enjoy within the heart all the beauty and other excellences previously described are my protectors at all times.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Kṛṣṇa the protecting supreme One”: in his nature as protector, none is greater than he. “The Lord of the discus”: through the beauty of his hand and the divine discus he gives life to conscious beings. His garlands drip honey through the touch of his divine body, and his restful complexion resembles a flawless blue jewel. Through these he has taken me as his servant. Those who enjoy this distinctive beauty inwardly are my masters. “Governing without weariness”: as the cited expression “न पित्र्यमनुवर्तन्ते” (*na pitryam anuvartante*, “they do not follow the paternal way”) suggests, they resemble great Śrī, the mother of the universe, who does not relinquish one she has accepted even on discovering his faults. [The original quotes only this fragment of the Sanskrit statement.]
+</details>
 </details>

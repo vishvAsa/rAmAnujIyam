@@ -287,4 +287,38 @@ See nampiLLai‘s vyAkyAnam.
 - *mAsUNA …* – As said in varAha purANam “*chathurmukAyu: …*” (If there is some one who has the life span of brahmA with crores of faces and very pure mind, we are not sure if he can explain 1/10000th of your qualities. Oh supreme among Gods! kindly show your mercy”, even if there is such a brahmA who is the leader of dhEvathAs, his praises would also cause blemish only to you. Only AzhwArs perform mangaLASAsanam knowing his greatness. A brahmA who has no blemishes should be created. This is what is implied by “*uthprEkshithanAna brahmA*” (an invented brahmA). Here, for the brahmA, at the end of his life, his knowledge will end too; for this \[invented\] brahmA, there should be no such defect. Since “*kOla*” (decoration) is seen as an adjective for “*vazhippadugai”* (praising/worshipping), it relates to the knowledge \[that is used to praise\]. If such brahmA praises you, the radiance of your divine feet that does not get reduced by the touch of anything else, will that not become minimized when considered “are his divine feet only as great as explained by brahmA \[instead of knowing their unlimited greatness\]?”. Due to his nature of servitude, AzhwAr is saying “*una pAdham*” (your feet) instead of “*un thirumEni*” (your divine form).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மாசூணாச் சுடருடம்பாய் மலராது குவியாது, மாசூணா ஞானமாய் முழுதுமாய் முழுதியன்றாய், மாசூணா வான்கோலத் தமரர்கோன் வழிபட்டால், மாசூணா உனபாதம் மலர்ச்சோதி மழுங்காதே? Verse. Having a radiant body that takes on no stain; neither blossoming nor closing; being untarnishable knowledge; being all; being fashioned whole — if the king of the immortals (Brahmā) of stainless heavenly splendour worshipped [you], would not the flower-radiance of your untarnishable feet [only] be dimmed [by his inadequacy]? Commentary. (மாசூணா) “What if, along with those gods, the four-faced one (Caturmukha, Brahmā) — sovereign of all (sarvādhipati) and of faultless knowledge (nirdoṣa-jñāna) — stood praising you?” The reply: Is even that Caturmukha able, is he fit, to praise your holy feet-flowers — you who possess a divine form that is the adversary of all that is to be shunned (heya-pratyanīka), radiant (tejomaya), and free of all change such as growth and decay (vṛddhi-kṣayādi-vikāra-rahita), and who possess all the auspicious qualities, omniscience and the rest (heya-pratyanīka-sārvajñyādy-aśeṣakalyāṇa-guṇa)? What, then, can I say to praise you who are thus? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மாசூணாச்சுடருடம்பாய் மலராதுகுவியாது*
+மாசூணாஞானமாய் முழுதுமாய் முழுதியன்றாய்*
+மாசூணாவான்கோலத்து அமரர்கோன்வழிப்பட்டால்*
+மாசூணாஉனபாத மலர்ச்சோதிமழுங்காதே.
+
+**IAST-style transliteration**
+
+mācūṇāccuṭaruṭampāy malarātukuviyātu*
+mācūṇāñāṉamāy muḻutumāy muḻutiyaṉṟāy*
+mācūṇāvāṉkōlattu amararkōṉvaḻippaṭṭāl*
+mācūṇāuṉapāta malarccōtimaḻuṅkātē.
+
+**English translation of the pāsuram**
+
+Your faultless, radiant body neither opens nor closes like a flower; your unblemished knowledge is both all things and yet beyond their sum. Even if an immaculate, majestic lord of the immortals served you, the flawless beauty of your lotus feet would not grow dim.
+
+**English translation of the commentary — Avatārikā**
+
+Setting aside Brahmā, who possesses both higher and lower modes of meditation and placing him among the class of plants, the Āḻvār imagines a Brahmā of exceptionally advanced knowledge: even such a one’s praise would be an inadequate measure of the Lord’s uniqueness.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Unblemished…”: your divine form is opposite to everything undesirable, is made of the radiance of pure sattva, does not alternately contract and expand, remains supremely delightful, and is ever of one unchanging kind. Likewise you are opposed to every defect, possess every excellence beginning with knowledge and all your dominions, and naturally sustain and govern them. “If the lord of the immortals of stainless, heavenly form served”: suppose there were a lord of immortals adorned with supramundane qualities, knowledge, and ornaments, and he undertook hymns and worship at your feet. This may also refer to four-faced Brahmā. “The radiance of your stainless lotus feet”: the beauty of your feet, which stands against every blemish, would not thereby suffer any diminution.
+</details>
 </details>

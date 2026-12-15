@@ -296,4 +296,11 @@ You who are having the desire to enjoy! Worship with flowers which are shedding 
 विमुक्ति पॊंदि आनंदिंचालने कोरिक उन्न मीरु! तेनॆ कारुतुन्न पुष्पालतो आ भगवानुडिनि आराधिंचंडि; चुट्टू वेंडितो कट्टबडिन कोटलु, आ कोटलु कंदकंतो चुट्टुमुट्टबडि उंडगा, तिरिगि आ कंदकमु आड पीतलु उंडे पंट पॊलालतो  चुट्टुमुट्टबडि उन्न तिरुक्कण्णपुरं गुरिंचि नित्यमु ध्यानिंचंडि. अतडि अनुभवान्नि पॊंदडं द्वारा कलिगिन प्रेमतो अतन्नि आराधिंचंडि, ऎडतॆगकुंडा प्रार्थिंचंडि.  ‘इऱैंजुमिन्’ नि  मुनुपटि पाशुरमुलो “अडि इणै”गा पठिंचिन ई पदानिकि ‘निवासमु’ अनि अर्थमु चॆप्पुकोवच्चु. ‘वॆळ्ळि एय् न्द’ अनगा सुक्रुडिनि (ग्रहमु) चेरुकोवडं अनि चॆप्पुकोवच्चु. वॆंडि रंगुलो उन्न कोट अनि अर्धमु चॆप्पुकोवच्चु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கள்ளவிழும் மலரிட்டு நீர் இறைஞ்சுமின் நள்ளி சேரும் வயல் சூழ் கிடங்கின் புடை வெள்ளியேய்ந்த மதிள் சூழ் திருக்கண்ணபுரம்
+
+உள்ளி நாளும் தொழுதெழுமினோ தொண்டரே ! Verse. Offering blossoms that unloose [their] nectar, bow down! Calling to mind, day by day, Tirukkaṇṇapuram — girt by silver- [bright] ramparts, by moats and fields where crabs gather at [their] side — worship and rise up, O servants! Commentary. (கள்ளவிழும்) When you bow to his sacred feet, offering blossoms that unloose [their] nectar, worship [him] day by day, calling those [feet] to mind in [your] heart — so he says.
+</details>
 </details>

@@ -379,4 +379,44 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வியப்பாய வியப்பில்லா மெய்ஞ்ஞான வேதியனை, சயப்புகழார் பலர் வாழும் தடங்குருகூர் சடகோபன், துயக்கின்றித் தொழுதுரைத்த ஆயிரத்து ளிப்பத்தும், உயக்கொண்டு பிறப்பறுக்கும் ஒலிமுந்நீர் ஞாலத்தே. Verse. The true-knowledge Vedic One (the Lord of the Veda) whose wonders are [past all] wonder — of the thousand which Caṭakōpaṉ of spacious Kurukūr, where many of victorious glory live, uttered in worship without confusion, these ten too, in this sounding sea-girt world, save [one] and cut off [re]birth. Commentary. (வியப்பாய) The Lord — who does not [merely] possess as wondrous the things held wondrous in the world, but who is the One to be established (pratipādya) by all the Vedas that speak of things as they are (yathābhūta-vādin) — was realized directly (sākṣāt-kāra), without the least trace of ignorance (ajñāna-gandha), by Caṭakōpaṉ of spacious Kurukūr, where many live who have the auspicious glory of delight in service to the Lord (bhagavat-kaiṅkarya-ratitva); and this Tiruvāymoḻi which he uttered in worship removes the transmigration (saṃsāra) that obstructs the direct vision of the Lord (bhagavat-sākṣātkāra-virodhi) — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · THIRD PAT TU · DECADE 2 3.2 — “Muṉṉīr ñālam” முந்நீர் ஞாலம் படைத்த Having directly realized the Lord in the preceding decade, yet, because of his bondage to matter (prakṛti-sambandha), unable to unite with Him as his heart desires, the Āḻvār cries out, sunk within a boundless sea of grief (nirmaryāda-vyasana-sāgara). He laments the karma that binds him, recalls how the Lord came again and again — as Vāmana, as the son of Vasudeva — and yet was not reached, and prays that the Lord himself cut off the bondage; at the last, beholding Him on the Sacred Hill, his grief and fear depart.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வியப்பாயவியப்பில்லா மெய்ஞ்ஞானவேதியனை*
+சயப்புகழார்பலர்வாழும் தடங்குருகூர்ச்சடகோபன்*
+துயக்கின்றித்தொழுதுரைத்த ஆயிரத்துள் இப்பத்தும்*
+உயக்கொண்டுபிறப்பறுக்கும் ஒலிமுந்நீர்ஞாலத்தே.
+
+**IAST-style transliteration**
+
+viyappāyaviyappillā meyññāṉavētiyaṉai*
+cayappukaḻārpalarvāḻum taṭaṅkurukūrccaṭakōpaṉ*
+tuyakkiṉṟittoḻuturaitta āyirattuḷ ippattum*
+uyakkoṇṭupiṟappaṟukkum olimunnīrñālattē.
+
+**English translation of the pāsuram**
+
+Upon the one whose wondrous acts cease to be surprising when found in him, the true-knowing Lord of the Vedas, Caṭakōpaṉ of spacious Kurukūr, dwelling among many of victorious renown, has spoken a garland of a thousand verses in worship without confusion. These ten will uplift people and cut off birth in this world of sounding seas.
+
+**English translation of the commentary — Avatārikā**
+
+This concluding verse declares that this Tiruvāymoḻi itself rescues those who study it and thereafter removes all the sufferings of worldly existence.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The wondrous…”: these deeds would be astonishing were they seen in any other refuge; in him their occurrence is no wonder. He is the one accurately and truthfully described by the Vedas. “Victorious fame” is fame gained by overcoming saṃsāra. “Without confusion” means without doubtful knowledge or mistaken knowledge.
+
+*Nanjīyar tiruvaṭikaḷē śaraṇam — The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

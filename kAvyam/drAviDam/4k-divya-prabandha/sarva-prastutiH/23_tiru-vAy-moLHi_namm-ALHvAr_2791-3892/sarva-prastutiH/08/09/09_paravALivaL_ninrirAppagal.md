@@ -263,4 +263,11 @@ See nampiLLai‘s vyAkyAnam.
 - *thiruppuliyUr pugazh anRi maRRu paravAr ivaL ninRu irAp pagal* – She is constantly talking incohesively about the vEdham chants of the residents of the town, the loud arguments on vEdhAntham by the residents of the town and the enjoyable nature of the town.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பரவாளிவள் நின்றிராப்பகல் பனிநீர்நிறக் கண்ணபிரான், விரவாரிசை மறை வேதியரொலி வேலையின் நின்றொலிப்ப, கரவார் தடந்தொறும் தாமரைக்கயந் தீவிகை நின்றலரும், புரவார் கழனிகள் சூழ் திருப்புலியூர்ப் புகழன்றி மற்றே. Verse. Standing [thus] night and day, she praises nothing but the glory of Tiruppuliyūr — ringed by nourishing fields, where in every deep pool the
+
+lotuses of the ponds stand and blossom like standing-lamps [of flame], while the sound of the Vedic brahmins of blended music [the Sāmaveda] resounds like the sea — [the town] of Kaṇṇapirāṉ of cool-watered hue. Commentary. (பரவாளிவள்) When [it is said], "Even if he has good conduct (vṛtta), there must also be the knowledge of reality that accords with it (tad-anuguṇa-tattva-jñāna)" — [the friend replies:] That too is there. While the chant of the recitation (adhyayana-ghoṣa) of the Sāmavedins of supremely enjoyable melody (niratiśaya-bhogya-dhvani), and the sound (ghoṣa) of those who ponder its meaning (tad-artha-cintā), resound like the sea; and while, in every pool thick with crocodiles, the lotuses blossom like standing-lamps aflame; in Tiruppuliyūr of foremost fields — save the glory of Kaṇṇapirāṉ of cool-watered hue, she praises nothing, standing night and day — so she says.
+</details>
 </details>

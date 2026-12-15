@@ -259,4 +259,9 @@ See nampiLLai‘s vyAkyAnam.
 - *unnai enguth thalaippeyvanE* – How will I pursue some means and reach you? Is there even anything like that \[myself pursuing and reaching you\]?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காத்த வெங்கூத்தாவோ! மலையேந்திக் கன்மாரி தன்னை பூத்தண்துழாய் முடியாய் புனைகொன்றை யஞ்செஞ்சடையாய்! வாய்த்த என் நான்முகனே! வந்து என்னாருயிர் நீயானால் ஏத்தருங் கீர்த்தியினாய்! உன்னை யெங்குத் தலைப்பெய்வனே?. Verse. O our [wondrous] Dancer who guarded [them, warding off] the rain of stones by lifting the hill! O you of the crown [decked with] cool, blossomed [sacred] tuḷasī! O you [whose inner Self is Śiva] of the beautiful red matted-locks [decked with] wreathed koṉṟai! O my apt (vāytta) four-faced one [Brahmā, whose inner Self you are]! Since you, coming, have become my [very] soul (āruyir), O you of fame hard to extol [to the full]! — where [and when] shall I attain you? Commentary. (காத்த வெங்கூத்தாவோ) O you who — being one whose [inner] nature is the ground of the four-faced one, the Lord of beasts [Śiva], and the rest (tvad-adhīnasvarūpa-caturmukha-paśupati-prabhṛtika), and one on whom my [own] nature [too] depends (tvad-adhīna-mat-svarūpa), and, being possessed of auspicious qualities not to be [fully] praised (aśakya-stava) because devoid of [all] limit and number (iyattā-saṅkhyā- rahita)! — when, by your grace alone (kevalaṃ tvat-kṛpā), shall I behold that manner of yours, fit to be beheld (darśanīya), [wherewith] you stood having lifted up Śrī Govardhana to protect the cattle afflicted by the rain (varṣa-pīḍita); and that beauty [wherewith], then, the sacred cowherds (tiru-āyar) decked [you] with sacred tuḷasī? — so he says.
+</details>
 </details>

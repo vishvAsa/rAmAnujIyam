@@ -302,4 +302,9 @@ He asked “Alright! What would they do when they come to know?”, they said
 - *thadi piNakkE* – It will end up in fights and tussles. As he would use his bow in SrI rAmAvathAram for everything, in krishNAvathAram, he would use his stick for everything \[so they would also fight him with their sticks\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கன்மமன்று எங்கள்கையில் பாவைபறிப்பது கடல்ஞாலமுண்டிட்ட நின்மலா நெடியாய்! உனக்கேலும் பிழை பிழையே வன்மமேசொல்லி எம்மை நீவிளையாடுதி, அதுகேட்கில் என்னைமார் தன்மபாவமென்னார் ஒரு நான்று தடி பிணக்கே. Verse. It is no [worthy] deed to snatch the doll (pāvai) from our hand, O flawless (nirmala) tall one who swallowed the sea-world! [Even] for you [of all beings], a fault [remains] a fault! Speaking [only] cruel [teasing] words, you make sport of us; if [my] mothers hear of it, they will not [pause to reckon] right or wrong (dharma-pāpa) [but] one day [it will come to] a stick-quarrel! Commentary.  (கன்மமன்று)  Though  [the  Lord]  was  [thus]  being  warded  off (nivāryamāṇa), [yet] he mounted into her circle and snatched the doll (pāvai) from her hand. [To which she:] To snatch the doll from our hand brings blame (avadya) upon you. Just as, being of no [other] purpose (ananya-prayojana), your setting all souls within [your] belly [in the deluge] wrought [you] a great merit (mahā-guṇa), so this ill-deed too will work [you] a great blame (mahā-avadya). — [When,] upon this, he speaks coaxing [humble] words — Speaking [only] such utterly unbearable (atidussaha) [teasing] words, you make sport of us; if [my] mothers hear of it, they, not looking to whether it be proper or improper, will disregard (upekṣā) you and never, on any day, [so much as] glance (kaṭākṣa) at you — so she says.
+</details>
 </details>

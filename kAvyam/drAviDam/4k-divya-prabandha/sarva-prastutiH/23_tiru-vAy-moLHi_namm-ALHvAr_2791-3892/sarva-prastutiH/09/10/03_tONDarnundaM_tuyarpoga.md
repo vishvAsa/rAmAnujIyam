@@ -276,4 +276,9 @@ emperumAn, the resident of paramapadham who remained there being enjoyed by nith
 नित्य सूरुलचे आनंदिंचि अनुभविंपबडे परमपद निवासि अयिन भगवानुडु, इप्पुड चुट्टू तोटलतो तुम्मॆदलु आह्लादमुगा विहरिंचे तिरुक्कण्णपुरंलो निवासुडै उन्नाडु. कैंकर्यालनु कोरे वाळ्ळारा! अतडिनि अनुभविंचलेकपोतुन्नामे अन्न बाधनि तॊलगिंचुकोडानिकि, एक दृष्टितो मीरंदरू मी स्वभावानिकि सरितूगे शेषत्वमुतो अप्पुडे विच्चुकुन्न लेतनैन पुष्पालतो अतडिनि आराधिंचंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தொண்டர் நுந்தம் துயர் போக நீர் ஏகமாய் விண்டு வாடா மலரிட்டு நீர் இறைஞ்சுமின் வண்டு பாடும் பொழில் சூழ் திருக்கண்ணபுரத்து அண்டவாணன் அமரர் பெருமானையே. Verse. O servants, [that] your sorrow may go, being single- [hearted], offering unfading blossoms that have opened, bow down — to the Lord of the [heavenly] sphere, the Lord of the immortals, at Tirukkaṇṇapuram girt by groves where bees sing. Commentary. (தொண்டர்) Do service, as those who seek no other end (ananya-prayojana), to him who — being the sovereign of all worlds (sarva-loka-īśvara) and the lord (adhipati) of the immortals that know no languor — [yet] graciously abides at Tirukkaṇṇapuram to be resorted to by all (sarva-samāśrayaṇīya) — so he says.
+</details>
 </details>

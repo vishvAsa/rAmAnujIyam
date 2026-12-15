@@ -241,4 +241,11 @@ See nampiLLai‘s vyAkyAnam.
 - *naNNAdhu ozhiyEn* – I cannot sustain myself if I don’t attain him. This is AyththAn’s explanation. AzhwAr is revealing his mahAviSvAsam (unflinching faith) in “*naNNAdhu ozhiyEn*“. Since they \[brahmA et al\] are residing in distinguished abodes, they can be rescued through a proper process \[such as bhakthi yOgam, which will take a long time to fructify\]; unlike them, AzhwAr who is caught in samsAram, should be rescued quickly. I am in the place which is apt for rescue; I also desired to be rescued; he is the saviour; if he protected me, he will be the beneficiary; this being the situation, what is the reason \[for me to suffer here\]?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கண்ணே! உன்னைக் காணக் கருதி என்னெஞ்சம் எண்ணே கொண்ட சிந்தையதாய் நின்றியம்பும் விண்ணோர் முனிவர்க்கென்றுங் காண்பரியாயை நண்ணாதொழியேனென்று நான் அழைப்பனே.
+
+Verse. O my [dear as my] eye! Longing to see you, my heart, its thought wholly bent [on you], stands and cries out; and I call [aloud], "I will not fail to reach you — [you] who are forever hard to see even for the celestials and the sages!" Commentary. (கண்ணே) My heart longs to see you. Though you are hard to see even for Brahmā and the rest, yet — since, apart from you who had become my very sight (dṛṣṭi-bhūta), nothing else avails me — I lie crying out, "If I fail to see you, I cannot bear [it]!" — so he says.
+</details>
 </details>

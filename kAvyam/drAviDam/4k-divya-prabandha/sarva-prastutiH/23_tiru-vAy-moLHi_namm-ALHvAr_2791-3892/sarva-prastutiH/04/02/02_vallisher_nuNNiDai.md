@@ -283,4 +283,32 @@ See nampiLLai‘s vyAkyAnam.
 - *pAvaiyE* – My daughter who has the nirupAdhika sthrIthvam (top-most, unconditional chastity) who will never reveal her mind, is not in a situation where she needs to express herself vocally to attain her goal.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வல்லிசேர் நுண்ணிடை யாய்ச்சியர் தம்மொடும், கொல்லைமை செய்து குரவை பிணைந்தவர், நல்லடி மேலணி நாறு துழாயென்றே சொல்லுமால், சூழ்வினை யாட்டியேன் பாவையே. Verse. “The fragrant tuḷasī that adorns the good feet of Him who, with the cowherdwomen of slender, creeper-like waists, played [wild] pastoral pranks (kollaimai) and wove the round-dance (kuravai)!” — only this my doll[-like daughter], [child] of me hemmed round by karma, keeps saying. Commentary. (வல்லிசேர்) She longs for the fragrant tuḷasī worn upon those beautiful feet of the Lord of bounteous Dvārakā (vaṇ-tuvarai-perumāḷ) — who, by the manifestation of his auspicious qualities of beauty, fragrance, tenderness, and the rest (saundarya-saugandhya-saukumāryādi-kalyāṇa-guṇāviṣkāra),  subdued  (vaśīkṛ)  the maidens of Tiruvāyppāṭi (Gokula) so that they came and fell at his feet [as if] struck dumb, and wove with them the sacred round-dance (kuravai) — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வல்லிசேர்நுண்ணிடை ஆய்ச்சியர்தம்மொடும்
+கொல்லைமைசெய்து குரவைபிணைந்தவர்
+நல்லடிமேலணி நாறுதுழாயென்றே
+சொல்லுமால் சூழ்வினையாட்டியேன்பாவையே.
+
+**IAST transliteration**
+
+vallicērnuṇṇiṭai āycciyartammoṭum
+kollaimaiceytu kuravaipiṇaintavar
+nallaṭimēlaṇi nāṟutuḻāyeṉṟē
+collumāl cūḻviṉaiyāṭṭiyēṉpāvaiyē.
+
+**Verse translation:** “The fragrant tulasī adorning the lovely feet of him who joined the *kuravai* dance, breaking all restraint as he sported with slender-waisted cowherd maidens like tender creepers!” So speaks my young girl, I who am caught in encompassing sin.
+
+**Commentary — introductory note:** The mother declares that her daughter yearns to witness Kṛṣṇa's sportive acts during the sacred *kuravai* dance.
+
+**Commentary — detailed explanation:** The girls of the cowherd settlement possessed creeper-like forms and slender waists. With the charm of his beauty and other excellences, Kṛṣṇa overcame their restraints and joined them in the festive *kuravai* dance. It is the desirable feet of this Lord which the daughter seeks. “Encompassing karma” means sin which surrounds and catches one without fail.
+</details>
 </details>

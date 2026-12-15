@@ -306,4 +306,22 @@ And the purpose of these incarnations is
   - sangE – mahA sankyA? – it is asked like a question; is it limited to mahA sankyA? Is there an end to his incarnations? This is explained in srI bhagavath gIthA 4.5  “*bahUni mE vyathIthAni…*” (Oh destroyer of enemies (arjuna)! I have also taken many births and you have too. I remember all my births but you do not).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+He became the cowherd; the Fish and the Boar too He Himself became — all of them mine to name — He of the conch [ever] His own. (Ānān) Was it only His divine deeds that He made enjoyable to me? All His divine descents (divyāvatāra) too — Matsya, Varāha, and the rest — He made enjoyable to me, by reason of the attachment (saṅga) He bears toward me, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He became a cowherd, a fish, and a boar. If one speaks of all that He became for my sake, who could count the multitude?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the eighth verse the Āḻvār says that through His extraordinary affection for him, the Lord took numerous incarnations in the forms of gods, men, and others.
+
+**Vyākhyāna:** Of the words “If [one thinks of] the multitude formed for my sake,” some explain: “Though He is the Lord of all, His divine incarnations undertaken for me are beyond counting.”
+</details>
 </details>

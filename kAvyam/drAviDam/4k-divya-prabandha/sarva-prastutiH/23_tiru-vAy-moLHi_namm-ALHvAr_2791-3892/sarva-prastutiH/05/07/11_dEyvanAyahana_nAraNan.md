@@ -357,4 +357,11 @@ sarvESvaran who is the leader of nithyasUris, having motherly forbearance due to
 नित्यसूरुल नायकुडैन सर्वेश्वरुडु, मातृ भावमुतो निरपेक्ष संबंधंतो अतडि अधीनुलनु स्वीकरिस्तारु; विरिसिन पुष्पालतो विस्तरिंचिन उन्न आळ्वार्तिरुनगरिकि नायकुडैन नम्माळ्वार् पाडिन वॆय्यि पासुरमुललो, शक्तिनि कलुगजेयु सिरीवरमंगै दिव्य देशान्नि उद्देशिंचि आ ऎंबॆरुमान् यॊक्क दिव्य पादालपै कृपतो ई पदि पासुरमुलनु पाडारु. ई पदिगान्नि अर्थानुसानमुलतो  पाडगलिगेवारु, नित्यानंदान्नि अनुभविस्तारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தெய்வ நாயகன் நாரணன் திரிவிக்கிரமன் அடியிணைமிசை, கொய்கொள் பூம்பொழில் சூழ் குருகூர்ச் சடகோபன் செய்த ஆயிரத் துள்ளிவை தண்சிரீ வரமங்கை மேய பத்துடன், வைகல் பாட வல்லார் வானோர்க் காராவமுதே. Verse. Upon the paired feet of the Lord of [all] the gods, Nārāyaṇa, Trivikrama — of the thousand that Caṭakōpaṉ of Kurukūr girt with flower-plucking groves made; these ten, [set] upon cool Śrīvaramaṅkai — those able to sing [them] day by day are, to the celestials, an insatiable nectar (ārā amutu). Commentary. (தெய்வநாயகன்) Upon the holy feet of Nārāyaṇa — who possesses the supreme  lordship  (sarveśvaratva)  known  through  the  striding  of  Trivikrama (trivikramaṇāvagata) — [these] of the thousand that Caṭakōpaṉ of Kurukūr girt with flower-plucking groves made; those able to sing these, together with the ten [set] upon cool Śrīvaramaṅkai, day by day, are to the celestials an object of enjoyment (bhogya) never sated (ārāta), though [they] enjoy [it] for the whole span of time (kāla-tattva) — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · FIFTH PAT TU · DECADE 8 5.8 — “Ārā amutē” ஆரா அமுதே அடியேன் உடலம் Somewhat at rest, having received the knowledge that the Lord's feet are both his goal and his means, yet still unfulfilled, the Āḻvār comes to Tirukkuṭantai, where the Lord reclines; and there too, not granted union, he lies wailing. Verse by verse he cries to the “insatiable nectar” who has melted even his insentient body with love, pleading to be looked upon, to be taken to those feet before his life ebbs away, and confessing that he has no recourse but the Lord's own grace.
+</details>
 </details>

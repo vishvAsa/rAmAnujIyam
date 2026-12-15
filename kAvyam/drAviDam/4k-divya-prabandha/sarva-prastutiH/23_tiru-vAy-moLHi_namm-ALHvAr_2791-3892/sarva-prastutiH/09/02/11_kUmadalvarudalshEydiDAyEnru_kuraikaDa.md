@@ -291,4 +291,13 @@ See nampiLLai‘s vyAkyAnam.
 - *Ovudhal …* – One who got to perpetually enjoy the divine feet of the one who is easily approachable by his devotees. All along, as AzhwAr was saying to emperumAn “You should mercifully glance with your divine eyes, you should mercifully place your divine feet on my head; I should see the merciful sitting posture of your highness; I should see the togetherness of your consorts and your highness; I should see you walk around; I should see your gentle smile” and desiring for them without getting those desires fulfilled, it appears that, this longing desire is the goal; even for those who recited this decad, this longing desire will continue all along – says AzhwAr as said in jithanthE sthOthram “*yadhinASam navindhEtha thAvadhAsmi kruthIsadhA*” (I will remain satisfied forever, if my heart which is placed on you remains the same forever).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கூவுதல் வருதல் செய்திடாயென்று குரைகடல் கடைந்தவன் தன்னை மேவி நன்கமர்ந்த வியன் புனல் பொருநல் வழுதிநாடன் சடகோபன் நாவியல் பாடலாயிரத்துள்ளும் இவையுமோர் பத்தும் வல்லார்கள் ஓவுதலின்றி உலகமூன்றளந்தானடியிணை உள்ளத்தோர்வாரே. Verse. "Either call [me] or come" — [so praying] to him who churned the roaring sea, [and] cleaving well to him, Caṭakōpaṉ of the Vaḻuti country of wide waters and the Porunal [composed these]. Of the thousand tongue-crafted songs, those able [to master] these ten too will, without ceasing, contemplate within [their] hearts the twin feet of him who measured the three worlds. Commentary. (கூவுதல்) Caṭakōpaṉ of the Vaḻuti country of wide waters and the Porunal — who, grasping (paṟṟu) him who churned the roaring sea as the supremely attainable (parama-prāpya), prayed
+
+(apekṣā), "Either call [me] or come" — [it is his song]: those able [to master] this Tiruvāymoḻi, among the thousand tongue-crafted songs, will obtain to experience ceaselessly (nirantara) within [their] hearts the sacred feet of Emperumāṉ, [who is] easily accessible to his dependents (āśrita-sulabha) — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 9 . 3 திருவாய்மொழி ஒன்பதாம் பத்து Ninth Pattu · Decade 3
+</details>
 </details>

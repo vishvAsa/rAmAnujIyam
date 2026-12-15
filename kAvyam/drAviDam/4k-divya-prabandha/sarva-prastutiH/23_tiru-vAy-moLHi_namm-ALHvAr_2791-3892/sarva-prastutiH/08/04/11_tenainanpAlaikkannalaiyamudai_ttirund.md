@@ -306,4 +306,13 @@ See nampiLLai‘s vyAkyAnam.
 - *vaN kurugUr …* – When a country become leaderless, the prince \[who was previously prisoned for some reason\] will be crowned first and then his shackles will be cut off; similarly, this decad will first grant paramapadham and then eliminate this great drama of samsAra.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தேனை நன்பாலைக் கன்னலை யமுதைத் திருந்துலகுண்ட வம்மானை வானை நான்முகனை மலர்ந்த தண் கொப்பூழ் மலர் மிசைப் படைத்த மாயோனை கோனை வண்குருகூர் வண்சடகோபன் சொன்ன வாயிரத்துளிப்பத்தும் வானின் மீதேற்றி யருள் செய்து முடிக்கும் பிறவி மாமாயக் கூத்தினையே. Verse. The Master who — as honey, good milk, sugarcane, and nectar — swallowed the well-ordered worlds; the sky [ether]; the four-faced [Brahmā]; Māyōṉ who created [Brahmā] upon the blossom of his cool, opened navel-lotus; the King — of the thousand that Caṭakōpaṉ of bounteous Kurukūr uttered, these ten too will, by his grace, raise [one] up above the heavens, and make an end of the great, wondrous drama of birth (piṟavi). Commentary. (தேனை)  He  of  the  bank  of  Tiruccciṟṟāṟu  in Tiruccceṅkuṉṟūr — who is an object of enjoyment sweet as honey, sweet milk, sugar-candy, and nectar (madhu-madhura-payaḥ-khaṇḍa-amṛta-vadbhogya-bhūta); who swallowed all the worlds (nigīrṇa-sakala-loka); from whose own navel-lotus the four-faced [Brahmā] arose (sva-nābhī-kamalaudbhūta-catur-mukha); who is a marvel (āścarya-bhūta); the Lord of all
+
+(sarva-svāmin) — of the thousand uttered by Caṭakōpaṉ of bounteous Kurukūr, these ten too will, by his grace, raise [one] up above the heavens, and thereafter remove the bond of transmigration (saṃsāra-sambandha) — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 8 . 5 திருவாய்மொழி எட்டாம் பத்து Eighth Pattu · Decade 5
+</details>
 </details>

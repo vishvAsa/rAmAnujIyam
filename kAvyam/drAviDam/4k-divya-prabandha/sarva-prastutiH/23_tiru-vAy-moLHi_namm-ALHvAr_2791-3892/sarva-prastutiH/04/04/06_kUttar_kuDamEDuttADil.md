@@ -324,4 +324,32 @@ Why does she get bewildered like this?
 - *ERiya piththu* – the madness of her.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கூத்தர் குடமெடுத்தாடில் கோவிந்தனாமெனா ஓடும் வாய்த்த குழலோசை கேட்கில் மாயவனென்று மையாக்கும் ஆய்ச்சியர் வெண்ணெய்கள் காணில் அவனுண்ட வெண்ணெயீதென்னும் பேய்ச்சி முலைசுவைத்தார்க்கு என் பெண்கொடியேறிய பித்தே. Verse. If dancers take up the pot and dance, she runs, [crying] “It is Govinda!”; if she hears the apt sound of a flute, [thinking] “the wondrous one,” she swoons; if she sees the butter of the cowherd-women, she says, “This is the butter he ate” — [such is] the madness that has mounted upon my vine of a girl, for him who sucked the demoness's breast. Commentary. (கூத்தர்) If dancers take up the pot and dance, even if [one] says “Look, it is not Govinda,” she [cries] “There he is!” and runs; and when it proves otherwise, she droops. If she hears the beautiful sound of a flute — though [we] keep her from hearing it, thinking “we shall not be able to keep her [alive]” — when [the sound] is caught again somewhere or other, she [cries] “the wondrous one, [Lord] of me his servant!” and runs; and when it is not he, she swoons (mohita). Again, if she sees the butter of the cowherd-women, she says, “This is the butter he ate.” This deed — of him who destroyed the demoness (Pūtanā) who, intending [his] destruction, gave [him] her breast to [his] mouth — is what reduces her to this state — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கூத்தர்குடமெடுத்தாடில் கோவிந்தனாமெனாஓடும்
+வாய்த்தகுழலோசைகேட்கில் மாயவனென்றுமையாக்கும்
+ஆய்ச்சியர்வெண்ணெய்கள்காணில்அவனுண்டவெண்ணெய் ஈதென்னும்
+பேய்ச்சிமுலைசுவைத்தார்க்கு என்பெண்கொடியேறியபித்தே!
+
+**IAST transliteration**
+
+kūttarkuṭameṭuttāṭil kōvintaṉāmeṉāōṭum
+vāyttakuḻalōcaikēṭkil māyavaṉeṉṟumaiyākkum
+āycciyarveṇṇeykaḷkāṇilavaṉuṇṭaveṇṇey īteṉṉum
+pēyccimulaicuvaittārkku eṉpeṇkoṭiyēṟiyapittē!
+
+**Verse translation:** When dancers raise pots and dance, she runs, saying, “It is Govinda!” When she hears the beautiful sound of a flute, she swoons, saying, “The wondrous one!” Seeing butter in the cowherd women's hands, she says, “This is the butter he ate!” Such is the madness that has seized my creeper-girl for the one who sucked the demoness's breast!
+
+**Commentary — introductory note:** The mother identifies the causes of her daughter’s lovesick distraction.
+
+**Commentary — detailed explanation:** Seeing dancers perform the pot-dance, she runs to see them, taking the dancer to be Govinda. Hearing someone playing a beautiful flute, she takes the musician for the Lord himself and faints with emotion. Seeing butter in the hands of cowherd women, she desires it, regarding it as the same kind of butter that he once enjoyed as food. These are the forms of madness that have seized her extraordinary daughter because she contemplates the gracious deed by which Kṛṣṇa destroyed Pūtanā while drinking from her breast.
+</details>
 </details>

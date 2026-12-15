@@ -232,4 +232,11 @@ When asked “Still, how can we try to understand him?” AzhwAr says,
 - *odiyA inbap perumaiyOn uNarvil umbar oruvan – adiyEn uLLAn – udal uLLAn* – One who is greatly desirable for everyone, is the one who desires my body.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அடியேனுள்ளான் உடலுள்ளான் அண்டத்தகத்தான் புறத்துள்ளான் படியேயிது வென்றுரைக்கலாம் படியனல்லன் பரம்பரன் கடிசேர் நாற்றத்துள்ளாலை இன்பத்துன்பக் கழிநேர்மை ஒடியாவின்பப் பெருமையோன் உணர்விலும்பரொருவனே. Verse. He is within me his servant; he is within [my] body; he is within the [cosmic] egg; he is outside it too. He is not one of whom one can say, "just this is his manner" — the Transcendent of the transcendent. Like sugarcane wholly filled with fragrant sweetness, of the perfect excellence that is beyond both joy and sorrow, of unbroken blissful greatness — the peerless One who is beyond [all] knowing.
+
+Commentary. (அடியேனுள்ளான்) He who is the sustainer (nirvāhaka) of all the innumerable (asaṅkhyeya) cosmic eggs (aṇḍa); who has none equal or superior (nirasta-samābhyadhika); who possesses eternal, established, boundless bliss untouched by even the scent of sorrow (anāghrāta-duḥkha-gandha-nitya-siddha-niravadhika-ānanda);  who  is omniscient (sarvajña) and free of all need (nirapekṣa) — being all this, and yet regarding my lowliness (nikarṣa) and his own eminence (utkarṣa), and fearing (bhaya) "lest I, thinking myself unfit to consort and deal with him, go away," has not [merely] shown me his beauty and entered within me in such a way that I could not leave him, but has entered even within my body — so he says.
+</details>
 </details>

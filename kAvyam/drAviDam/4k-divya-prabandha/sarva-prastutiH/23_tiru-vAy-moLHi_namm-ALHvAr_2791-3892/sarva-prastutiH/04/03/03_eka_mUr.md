@@ -334,4 +334,32 @@ Who becomes relieved from sorrows by this? emperumAn only.
 Some explain this as – *Eka mUrththi* indicates parathva \[his form as para vAsudhEva in spiritual realm\], *iru mUrththi* indicates vyUha state of vAsudhEva and sankarshaNa, *mUnRu mUrththi* indicates – vAsudhEva, sankarshaNa and pradhyumna, *pala mUrththi* indicates \[many\] incarnations and “*aindhu bUthamAy iraNdu sudarAy*” indicates the classification of this person is responsible for creation, this other person is responsible for sustenance and so on.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஏகமூர்த்தி இருமூர்த்தி மூன்றுமூர்த்தி பலமூர்த்தி ஆகி, ஐந்து பூதமாய் இரண்டு சுடராய் அருவாகி, நாகம் ஏறி நடுக்கடலுள் துயின்ற நாராயணனே, உன் ஆகம் முற்றும் அகத்தடக்கி ஆவி யல்லல் மாய்த்ததே. Verse. Becoming the one Being, the two Beings, the three Beings, the many Beings; becoming the five elements, the two luminaries, and the formless [subtle principles]; O Nārāyaṇa who, mounting the serpent, slept in the midst of the sea! — [taking] your whole form wholly within [my heart], [the experience of you] has destroyed the anguish of my soul. Commentary. (ஏகமூர்த்தி) O Nārāyaṇa — endowed with the non-material, eternallyestablished divine form (aprākṛta-nitya-siddha-divya-rūpa), dwelling in Śrīvaikuṇṭha; who is the creator (sraṣṭṛ) of primal matter (prakṛti), the great principle (mahat), the threefold ego (trividha-ahaṅkāra), the mind and the [other] faculties, the five elements, the sun, moon, and the rest of the substances (manaḥ-prabhṛti-karaṇa-pañca-bhūtacandra-sūryādi-padārtha), and of the class of sentient beings (cetana-jāta) that abide within them; who, for the sake of their sustenance, abides as [their] inner controller (antaryāmitayā avasthita); and who, for the protection of the created world (sṛṣṭa jagadrakṣaṇa), reposed in the milk-ocean, reclining on the serpent-couch (nāga-paryaṅka- śāyin)! — experiencing your great quality (mahā-guṇa), whereby all the enjoyments desired for your sacred body have become my very acts of remembrance, praise, and the rest (smṛti-kīrtanādi-vṛtti) toward you, my affliction (kleśa) too is ended — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஏகமூர்த்தியிருமூர்த்தி மூன்றுமூர்த்திபலமூர்த்தி
+யாகிஐந்துபூதமாய் இரண்டுசுடராய்அருவாகி
+நாகமேறிநடுக்கடலுள்துயின்ற நாராயணனே! உன்
+ஆகமுற்றுமகத்தடக்கி ஆவியல்லல்மாய்த்ததே.
+
+**IAST transliteration**
+
+ēkamūrttiyirumūrtti mūṉṟumūrttipalamūrtti
+yākiaintupūtamāy iraṇṭucuṭarāyaruvāki
+nākamēṟinaṭukkaṭaluḷtuyiṉṟa nārāyaṇaṉē! uṉ
+ākamuṟṟumakattaṭakki āviyallalmāyttatē.
+
+**Verse translation:** Being one form, two forms, three forms, and many forms, the five elements and the two luminaries, also the unseen inner Self, O Nārāyaṇa who reclines upon the serpent in the middle of the sea! You have taken all that sustains your divine form from my inner being and so removed my soul's suffering.
+
+**Commentary — introductory note:** He tells how the Lord himself has become fulfilled through such affectionate intimacy with him.
+
+**Commentary — detailed explanation:** Before creation, you possessed your own unique divine body. You created primordial nature (*prakṛti*), the great principle (*mahat*), the threefold ego-principle (*ahaṃkāra*), the instruments beginning with mind, the five elements, and the luminaries such as sun and moon. You became their inner Self to sustain them. You recline upon divine Ananta in the middle of the Ocean of Milk so that Brahmā and others created by you can seek you as their refuge, and you are gracious toward all beings. All the supports, nourishment, and other things needed by your divine body have now become my mind and the faculties beginning with it. Thus your mind became free of suffering. Alternatively, “removed the soul’s suffering” may mean that I myself became free from sorrow.
+</details>
 </details>

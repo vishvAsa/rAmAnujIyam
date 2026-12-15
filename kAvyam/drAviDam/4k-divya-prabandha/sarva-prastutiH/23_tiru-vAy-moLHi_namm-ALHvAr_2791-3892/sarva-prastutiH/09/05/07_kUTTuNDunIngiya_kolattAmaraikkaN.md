@@ -251,4 +251,9 @@ When asked “How is that?” She says,
 - *en uyirkku adhu kAlanE* – It is like death for my prANa which is consumed by separation and has become weak. After saying “*kuzhAngaLgAL kAttEnmin num uru*” (in first person), she is saying “*adhu*” (in third person), since she has turned her face away not desiring to see them.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கூட்டுண்டு நீங்கிய கோலத் தாமரைக்கண் செவ்வாய் வாட்டமிலென் கருமாணிக்கம் கண்ணன் மாயன் போல் கோட்டிய வில்லொடு மின்னு மேகக் குழாங்கள்காள் ! காட்டேன்மின் நும்முரு என்னுயிர்க்கு அது காலனே. Verse. O throngs of clouds that flash with a bent bow [of lightning], like the wondrous Kṛṣṇa — my flawless (vāṭṭam-il) dark ruby of beautiful lotus eyes and red mouth, who shared [my] union and departed! — do not show your form; to my life, it is Death (Kālaṉ). Commentary. (கூட்டுண்டு) O throngs of clouds that flash with a bent bow [of lightning], like Kṛṣṇa — who, having shared [my] union and departed, and by that suffering no diminishing (vāṭṭam), possessed a marvellous (āścarya) beauty, was endowed with divine weapons, the Śārṅga [bow] and the rest (śārṅga-ādi-divya-āyudhaupeta), and adorned with divine ornaments, necklace, armlets, and the rest (hāra-keyūra-ādi-divya-bhūṣaṇa-bhūṣita)! On top of this affliction (vyasana), do not show your form; to my life, it is Death (Kālaṉ) — so she says.
+</details>
 </details>

@@ -256,4 +256,9 @@ See nampiLLai‘s vyAkyAnam.
 - *vAykkum maNi niRak kaNNa pirAn than* – bhagavAn presented his divine, spiritual form into human form; hence, forever, will I get to meditate upon the blossomed, divine feet which are like fresh flowers, of the great benefactor, krishNa, who is having beautiful, blue gem like complexion?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வாய்க்குங்கொல்? நிச்சலும் எப்பொழுதும் மனத்தீங்கு நினைக்கப்பெற வாய்க்குங் கரும்பும் பெருஞ்செந்நெலும் வயல்சூழ் திருவாறன்விளை வாய்க்கும் பெரும்புகழ் மூவுலகீசன் வடமதுரைப் பிறந்த வாய்க்கும் மணிநிறக் கண்ணபிரான்தன் மலரடிப்போதுகளே. Verse. Shall it be granted [me]? — daily, at every moment, to be granted to think [on them] in [my] heart — the sacred foot-blossoms (malar-aṭi-pōtu) of Kaṇṇaṉ the Benefactor, of jewel-hue, born [and] made-manifest (vāykkum) in Northern Mathurā (vaṭa-Mathurai), the great-famed (peru-pukaḻ) Lord of the three worlds (mūvulaku-īcaṉ) [enshrined in] Tiruvāṟaṉviḷai, girt with fields where the sugar-cane and the great red paddy thrive (vāykkum)! Commentary. (வாய்க்குங்கொல்) When shall I be granted to experience (anubhava) with [my] heart (neñcāl) the sacred foot-blossoms of him — [who,] through his coming and making [his] sacred descent (avatāra) in Śrī Mathurā, was possessed of most-brilliant qualities-of-self and qualities-of-form (atyujjvala-ātma-guṇa, rūpa-guṇa) — [as] he is enshrined in Tiruvāṟaṉviḷai? — so he says.
+</details>
 </details>

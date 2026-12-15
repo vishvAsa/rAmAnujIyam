@@ -289,4 +289,11 @@ When asked “Can you not discuss with your friends and sustain?” she says,
 - *annaimIrgAL* – The friends have perished, townspeople are not interested, you, my mothers are only remaining here; can I tell you? Or can I tell this to nithyasUris like feeding water to fish? Or shall I tell this to brahmA et al who remain as said in SrI bhagavath gIthA 16-14 ‘*ISvarOham’* (I am the controller)?  Or shall I tell this to samsAris (materialistic people) who are chasing worldly pleasures? Or shall I tell this to those who have surrendered to an AchArya, attained true knowledge about the self and remain firmly focussed on the principle of “we cannot even cut a blade of grass to attain emperumAn \[he should only accept us on his own\]”? What can be said to whom? There are no words to express; there is no one qualified to hear.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அவனுடையருள் பெறும் போதரிதால் அவ்வருளல்லன அருளுமல்ல, அவனருள் பெறுமளவாவி நில்லாது அடுபகல்மாலையும் நெஞ்சுங்காணேன், சிவனொடுபிரமன் வண் திருமடந்தை சேர் திருவாகம் எம்மாவியீரும், எவமினிப் புகுமிடம் எவம் செய்கேனோ! ஆருக்கென் சொல்லுகேன்? அன்னைமீர்காள்!. Verse. The time to gain his grace is rare — alas! and [the graces I get] are not that [true] grace. My life will not endure until I gain his grace. I can see [neither] the life-slaying evening nor [my] heart. The sacred chest — where Śiva and Brahmā [resort], where the
+
+bounteous sacred Lady [Śrī] abides — cuts my life. What refuge is there now for me to enter? What shall I do? To whom shall I tell [it]? O mothers! Commentary. (அவனுடையருள்) I do not gain his sidelong glance (kaṭākṣa); and other than his sidelong glance there is no [other] sidelong glance [for me]; and until [I] gain his sidelong glance this self (ātman) does not hold [together]. The day-slaying evening has come; the quality of his gracious condescension (sauśīlya-guṇa), [which should be my] companion, cuts me. Now, where shall I enter? What shall I do? To whom shall I tell [it], O mothers! — [so] she cries out — so she says.
+</details>
 </details>

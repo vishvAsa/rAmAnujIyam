@@ -397,4 +397,32 @@ sarvESvaran, the first benefactor who created the dhEvathAs you determine \[to b
 सृष्टि आदिलो निन्नु, नीवु आश्रयिस्तुन्न देवतलनु सृष्टिंचि, मॊट्ट मॊदटि पोषकत्वं वहिंचिनवाडु सर्वेश्वरुडु. औन्नत्यमु, ज्ञानमु, शक्ति वंटि नित्य मंगळ गुणालतो कूडिनवाडु अतडु. अटुवंटि भगवानुडु गॊप्प राजभवनालु, गोपुरालु चुट्टू व्यापिंचि अंदंगा उन्न दिव्य तिरुनगरिलो स्थिरंगा कॊलुवै उन्नाडु; ओ! विविध लोकाललो निवसिस्तुन्न वारा! मीरु अतडिनि अन्नि वेळला अन्नि चोट्ला स्तुतिंचंडि, पाडंडि, आडंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நாடி நீர் வணங்கும் தெய்வமும் உம்மையு முன் படைத்தான், வீடில் சீர்ப்புகழாதிப் பிரானவன் மேவி யுறைகோயில், மாட மாளிகை சூழ்ந்தழகாய திருக்குருகூரதனைப், பாடி யாடிப் பரவிச் செல்மின்கள் பல்லுலகீர் பரந்தே. Verse. The deity you seek out and worship, and you yourselves, he of old created — the primal Benefactor of unfailing glory and fame; the temple where he abides and dwells, the beautiful Tirukkurukūr girt with mansions and palaces — sing [it], dance, extol [it], and go [thither], O [people of] many worlds, spreading abroad! Commentary. (நாடி நீர்) Therefore, resort to the Sacred City where the Lord of all (sarveśvara) is enthroned — he who is the cause (kāraṇa-bhūta) both of the deities you [thus] resort to and of yourselves; set forth by the sayings of the Brāhma, Vāmana, Vārāha, and other Purāṇas [“Who can know the qualities of Viṣṇu, the Self of all beings?”, “they turn back at the exhausting of their arrows,” “as [one gathering] gems from the ocean,” “though a man had a crore of mouths…”] as [Nārāyaṇa] of boundless, surpassing, innumerable hosts of auspicious qualities (anavadhikātiśayāsaṅkhyeyakalyāṇa-guṇa-gaṇa) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நாடிநீர்வணங்குந்தெய்வமும் உம்மையும்முன்படைத்தான்
+வீடில்சீர்ப்புகழாதிப்பிரானவன் மேவியுறைகோயில்
+மாடமாளிகைசூழ்ந்தழகாய திருக்குருகூரதனைப்
+பாடியாடிப்பரவிச்சென்மின்கள் பல்லுலகீர்பரந்தே.
+
+**IAST transliteration**
+
+nāṭinīrvaṇaṅkunteyvamum ummaiyummuṉpaṭaittāṉ
+vīṭilcīrppukaḻātippirāṉavaṉ mēviyuṟaikōyil
+māṭamāḷikaicūḻntaḻakāya tirukkurukūrataṉaip
+pāṭiyāṭipparavicceṉmiṉkaḷ pallulakīrparantē.
+
+**Verse translation:** He first created both you and the deities you seek and worship. His everlasting glory and fame endure; he is the Primal Lord whose beloved dwelling is beautiful Kurukūr, surrounded by mansions and towers. Peoples of many worlds, go there singing, dancing, praising him in abundance!
+
+**Commentary — introductory note:** In having been created by him, you do not differ in essential dependence from the deities you seek. Therefore take refuge in the holy city where the Supreme Lord, of eternal splendor, stands.
+
+**Commentary — detailed explanation:** You seek other deities by advancing semblances of scriptural statements and semblances of sound reasoning as proof; yet the Supreme Lord created both those deities and yourselves. Unlike them, he possesses eternal wealth and undiminishing fame. He is the cause of the universe and dwells permanently in that sacred city. “In abundance” means in a manner surpassing all other things on every side.
+</details>
 </details>

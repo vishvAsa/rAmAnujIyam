@@ -260,4 +260,9 @@ AzhwAr says “Instead, hold on to the one who will lead to good result and be u
 - *illai kaNdIr inbamE* – While there are some sorrows which appear like joy, there is nothing which is true joy. The joy derived by samsAris (materialistic persons) here is similar to the joy of a person facing death sentence becoming thirsty, drinking water and feeling satisfied. The joy for such samsAri is like resting under the hood of a swaying snake and being joyful thinking that it will give shade instead of knowing that it will swallow him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சதிரமென்று தம்மைத் தாமே சம்மதித்து இன்மொழியார் மதுரபோகம் துற்றவரே வைகி மற்றொன்றுறுவர் அதிர்கொள் செய்கை யசுரர் மங்க வடமதுரைப் பிறந்தாற்கு எதிர்கொளாளா யுய்யலல்லால் இல்லை கண்டீரின்பமே. Verse. Those who, approving themselves as "clever," have gorged on the sweet pleasures of women of honeyed words — they, in [due] time, meet with something else [i.e. ruin]. There is, behold, no [other] bliss but to be saved as a servant who goes forth to greet him who was born in Vaṭamadurai [so] that the asuras of earth-shaking deeds might perish. Commentary. (சதிரமென்று)  Those  who,  approving  to themselves that "we live cleverly (catir)," have gorged on the sweet pleasures (madhura-bhoga) of women (strī) of honeyed speech — when their fitness (yogyatā) for [such] enjoyment declines, they are utterly humiliated (paribhava) by those very [women]. There is no other form [of salvation] but to be saved as a devotee (aṭiyār) who, rendering welcome and the rest (svāgata-ādi), goes forth to greet him who was born in Vaṭamadurai [so] that the asuras — of deeds that make the whole world quake — might perish — so he says.
+</details>
 </details>

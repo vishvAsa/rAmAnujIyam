@@ -198,6 +198,50 @@ emperumAn had defeated seven strong bulls which were a hurdle to his marrying na
 We will take the 2nd pAsuram of this decad, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஊனேறு செல்வத்து உடற்பிறவி யான் வேண்டேன்  
+ஆனேறேழ்வென்றான் அடிமைத் திறமல்லால்  
+கூனேறு சங்கமிடத்தான் தன் வேங்கடத்துக்  
+கோனேரி வாழும் குருகாய்ப் பிறப்பேனே.
+
+**IAST Transliteration**
+
+ūṉēṟu celvattu uṭaṟpiṟavi yāṉ vēṇṭēṉ  
+āṉēṟēḻveṉṟāṉ aṭimait tiṟamallāl  
+kūṉēṟu caṅkamiṭattāṉ taṉ vēṅkaṭattuk  
+kōṉēri vāḻum kurukāyp piṟappēṉē.
+
+**English Translation of the Pāsuram**
+
+I do not desire birth in a body whose flesh increases amid growing wealth, except insofar as it is a condition of servitude to him who conquered the seven mighty bulls. I would rather be born as a water-bird living in Kōnēri, on the Vēṅkaṭa of him who bears in his left hand the lovely curved conch.
+
+**English Translation of the Commentary**
+
+The phrase “except the mode of servitude to the one who conquered the seven bulls” means that, apart from *dāsya* to Kṛṣṇa - who subdued the seven bulls for Nappiṉṉai - the Āḻvār does not desire bodily birth connected with wealth that merely increases flesh. “Ūṉ ēṟu” can mean “in which flesh grows increasingly”; thus “celvattu uṭal” may mean a body situated in the midst of wealth. Others explain it as “a body possessing the wealth that consists in the growth of flesh.”
+
+One might ask: “If you are born as a heron or other water-bird, perhaps there will be no wealth, but will there not still be flesh?” The Lord himself has no material body composed of flesh, fat, and bone, as the authority says:
+
+**Cited Sanskrit**
+
+न तस्य प्राकृता मूर्तिः मांसमेदोऽस्थिसम्भवा।
+
+**IAST**
+
+na tasya prākṛtā mūrtiḥ māṃsa-medo-'sthi-sambhavā.
+
+**Translation**
+
+“His form is not material, produced from flesh, fat, and bone.”
+
+Likewise the liberated do not possess such material bodies; and because those born on Tiruvēṅkaṭam are comparable to the liberated, the Āḻvār appears to intend that the same is true there. Alternatively, the sense is simply: “I do not want a body whose occupation consists only in eating and nourishing flesh,” so there is no difficulty.
+
+“Kōnēri” may be understood as the *puṣkariṇī* belonging to the Lord (*kōn* = master), that is, the Svāmi Puṣkariṇī. It may also mean “the king among sacred waters,” the superior *puṣkariṇī*. Or “Kōnēri” may collectively denote all the excellent sacred tanks there. The curved conch is Śrī Pāñcajanya, held in the Lord’s left hand. Thus the Āḻvār seeks the fortune of a water-bird whose entire life is spent in those sacred waters of the Lord’s mountain. (1)
+</details>
 </details>
 ## ०२ आनाद शॆल्वत्तु
 
@@ -359,6 +403,38 @@ When queried “What wealth did you desire?” he says
 **piRakkum vidhi udaiyEn AvEnE** – it is not necessary to be born immediately as a fish; due to the result of the virtuous deeds done by him (*puNyam*), if he gets an affirmation that in the next birth, he would be born as a fish, that is sufficient, he says. The term *vidhi* refers to the fortune that would surely result from virtuous deeds.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Since a bird, precisely because it is a bird, may at times fly away above the mountain, it would not remain perpetually immersed in the divine waters that are like the stream of the Lord’s compassion. Reflecting on this, the Āḻvār now asks for birth as a fish. This also prevents anyone from supposing that by asking to be a water-bird in Kōnēri he meant a bird that lives by eating the fish there: he now asks to be the fish itself.
+
+**Tamil Mūlam**
+
+ஆனாத செல்வத்து அரம்பையர் கடற் சூழ  
+வானாளும் செல்வமும் மண்ணரசும் யான் வேண்டேன்  
+தேனார் பூஞ்சோலைத் திருவேங்கடச் சுனையில்  
+மீனாய்ப் பிறக்கும் விதியுடையேனாவேனே.
+
+**IAST Transliteration**
+
+āṉāta celvattu arampaiyar kaṭaṟ cūḻa  
+vāṉāḷum celvamum maṇṇaracum yāṉ vēṇṭēṉ  
+tēṉār pūñcōlait tiruvēṅkaṭac cuṉaiyil  
+mīṉāyp piṟakkum vitiyuṭaiyēṉāvēṉē.
+
+**English Translation of the Pāsuram**
+
+I do not desire the wealth of ruling heaven, surrounded like an ocean by Apsarases endowed with unfailing splendor, nor sovereignty over the earth. May I instead possess the fortune of being born as a fish in a spring of sacred Tiruvēṅkaṭam, whose lovely groves abound in honey.
+
+**English Translation of the Commentary**
+
+The first two lines show that even if every form of lordly prosperity in this world and the next were gathered together in one place, it would not equal the excellence of being a fish at Vēṅkaṭam. Being surrounded by Apsarases is not confined to heavenly rulers: even a ruler on earth may experience it, as Urvaśī came to Purūravas. And earthly kingship itself can be esteemed even by the gods. In the wars between gods and Asuras, the gods have obtained victory with the assistance of earthly kings; the gods even praise birth in Bhārata-varṣa.
+
+The text can be divided as “arampaiyar taṉ cūḻa,” “with the Apsarases surrounding him,” but because it is difficult to construe *taṉ* naturally either as “him” or as “according to his own wish,” some divide it as “arampaiyar kaṭaṟ cūḻ”: “surrounded like an ocean by Apsarases.” Another explanation takes *kaṭaṉ* in the sense of duty or customary order: “surrounded by them as their appointed service.” “The wealth of heaven and sovereignty over earth” are mentioned together to say that even possessing both simultaneously is not desired.
+
+By describing Tiruvēṅkaṭam as having flower-groves filled with honey, the verse indicates that its springs always hold abundant water and therefore provide an ideal, permanent life for the fish. The fortune desired is not merely proximity to a holy place but ceaseless immersion in the Lord’s sacred mountain-water. (2)
+</details>
 </details>
 ## ०३ पिन्निट्ट शडैयानुम्
 
@@ -518,6 +594,44 @@ While entities such as brahmA, rudhran, indhran et al cannot even think of enter
 
 We will take up the 4th pAsuram of this decad, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The previous verses supplied examples of animal births. The Āḻvār now consents, in one particular form, to a human-type birth: that of the most menial intimate servant of the Lord.
+
+**Tamil Mūlam**
+
+பின்னிட்ட சடையானும் பிரமனும் இந்திரனும்  
+துன்னிட்டுப் புகலரிய வைகுந்த நீள் வாசல்  
+மின்வட்டச் சுடராழி வேங்கடக்கோன் தானுமிழும்  
+பொன் வட்டில் பிடித்துடனே புகப்பெறுவேன் ஆவேனே.
+
+**IAST Transliteration**
+
+piṉṉiṭṭa caṭaiyāṉum piramaṉum intiraṉum  
+tuṉṉiṭṭup pukalariya vaikunta nīḷ vācal  
+miṉvaṭṭac cuṭarāḻi vēṅkaṭakkōṉ tāṉumiḻum  
+poṉ vaṭṭil piṭittuṭaṉē pukappeṟuvēṉ āvēṉē.
+
+**English Translation of the Pāsuram**
+
+At the long outer entrance of the Lord’s Vaikuṇṭha-like abode, where even the matted-haired Śiva, Brahmā, and Indra press together yet find entry difficult, may I hold the golden bowl into which the Lord of Vēṅkaṭam - bearer of the blazing, circular discus that flashes like lightning - himself spits, and thereby gain immediate entry.
+
+**English Translation of the Commentary**
+
+Even a birth whose task is as lowly as standing ready with a vessel to receive the Lord’s saliva is, when it concerns service to the Lord, superior to all other stations. “May I obtain that,” says the Āḻvār.
+
+“Pinniṭṭa” admits several explanations. It may describe Śiva as one “born after Brahmā.” Or, taking it in relation to the divine assembly at Tiruvēṅkaṭam, it may mean that Śiva is stationed behind Brahmā. Or it may qualify his matted hair: the locks are tied or pushed backward. When Śiva bows to the Lord of Vēṅkaṭam, his locks are moved to the back so that his forehead may properly touch the ground and so that his humility is visibly manifest.
+
+Among the three named deities, Brahmā stands as the central dignitary. Indra goes in front to clear the crowd so that Brahmā may proceed, while Śiva stands behind to see that no one presses upon him from the rear. In this sense Śiva has been “placed behind.” *Tun* means crowding or compression; *tuṉṉiṭṭu* may also simply mean “having drawn close together.”
+
+“Vaikuṇṭha” can be a name of Tirumalai itself because the mountain was brought from Vaikuṇṭha. Yet since the same context already says “the Lord of Vēṅkaṭam,” here “Vaikuṇṭha” may more naturally mean the place or shrine in which the Lord is present - the Ānanda-nilaya-vimāna, which is itself a Vaikuṇṭha-vimāna.
+
+“The Lord of Vēṅkaṭam himself spits” depicts the *arcā* Lord as transcending mere immobility and behaving with the intimacy of a *vibhava* incarnation: he converses with those who approach him and permits direct personal service. To be present at precisely that moment and perform this intimate *kainkarya* is the birth the Āḻvār seeks.
+
+One need not insist that this is specifically a human birth. It may be something still higher; the essential point is only that it is neither an animal nor a plant birth. “Immediately” (*uṭanē*) has a further charm. Brahmā and the others are crushed in the crowd and struggle to gain entry, but if the Āḻvār approaches carrying the Lord’s golden spittoon, everyone will recognize him as one engaged in confidential service and will respectfully make way. Thus he enters without having to stop. Others explain *uṭanē* as “together with the other servants,” or “together with those who, taking refuge in me, wait for the Lord’s service,” or even “taking with me Brahmā and the others who request my assistance.” (3)
 </details>
 </details>
 ## ०४ ऒण् पवळवेलै
@@ -687,6 +801,38 @@ Swarms of beetles are singing joyously in thirumalai hill, which is apt for sing
 
 We will next take up the 5th pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār now begins to desire plant births.
+
+**Tamil Mūlam**
+
+ஒண்பவளவேலை யுலவு தண் பாற்கடலுள் கண் துயிலும் மாயோன் கழலிணைகள் காண்பதற்குப்  
+பண்பகரும் வண்டினங்கள் பண்பாடும் வேங்கடத்துச்  
+செண்பகமாய் நிற்கும் திருவுடையேன் ஆவேனே.
+
+**IAST Transliteration**
+
+oṇpavaḷavēlai yulavu taṇ pāṟkaṭaluḷ kaṇ tuyilum māyōṉ kaḻaliṇaikaḷ kāṇpataṟkup  
+paṇpakarum vaṇṭiṉaṅkaḷ paṇpāṭum vēṅkaṭattuc  
+ceṇpakamāy niṟkum tiruvuṭaiyēṉ āvēṉē.
+
+**English Translation of the Pāsuram**
+
+To behold the twin feet of the wondrous Lord who reposes in yogic sleep in the cool Milk Ocean whose shore is graced by shining coral, may I possess the blessed fortune of standing as a campaka tree on Vēṅkaṭam, where swarms of bees converse in melody and sing their musical modes.
+
+**English Translation of the Commentary**
+
+“Vēlai ulavu”: *ulavutal* may mean “to subside or cease.” However much the ocean rises with waves, those waves subside at the shore; this natural feature is indicated. Others explain the phrase as “the ocean that casts or heaps its corals upon the shore.”
+
+“To behold” can syntactically apply both to the bees and to the Āḻvār himself. “He whose eyes sleep” does not imply an ordinary sleep born from ignorance. Closing the eyes is what we call sleep, but for him, who remains aware of everything, no unconscious sleep can exist; it is *yoga-nidrā*.
+
+“The bees sing musical modes”: because they too are beings born at Vēṅkaṭam, they possess the fortune of singing knowingly and intentionally. *Paṇ* means musical mode, but can also mean excellence or fitness; the phrase can therefore mean that they sing with excellence. It may also be divided as *paṇbu āṭum*, “moving about endowed with noble qualities.”
+
+When born as a bird or fish, the Āḻvār may not be able to approach the Lord closely. Even if he holds the golden bowl, that does not necessarily place him at the Lord’s feet. Birth as a flowering campaka tree, whose blossoms may be offered directly to those feet, therefore seems more fitting. (4)
 </details>
 </details>
 ## ०५ कम् पमदयानैक्कऴुत्तहत्तिन्
@@ -868,6 +1014,52 @@ When asked as to what is it that he needs, he says
 We will take up the 6th pAsuram of this decad, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+One should not suppose that only a splendid campaka tree whose flowers can reach the Lord’s feet would be a great birth. The Āḻvār says that even if he were merely a small, bare, useless stump-like shrub somewhere on that sacred mountain - without leaves, fruits, or flowers - that would be enough.
+
+**Tamil Mūlam**
+
+கம்ப மதயானைக் கழுத்தகத்தின் மேலிருந்து  
+இன்பமரும் செல்வமும் இவ்வரசும் யான் வேண்டேன்  
+எம்பெருமானீசன் எழில் வேங்கடமலை மேல்  
+தம்பகமாய் நிற்கும் தவமுடையேன் ஆவேனே.
+
+**IAST Transliteration**
+
+kampa matayāṉaik kaḻuttakattiṉ mēliruntu  
+iṉpamarum celvamum ivvaracum yāṉ vēṇṭēṉ  
+emperumāṉīcaṉ eḻil vēṅkaṭamalai mēl  
+tampakamāy niṟkum tavamuṭaiyēṉ āvēṉē.
+
+**English Translation of the Pāsuram**
+
+I do not desire this kingship and the wealth that makes one dwell in pleasure while seated high upon the neck of a rutting elephant that causes others to tremble. May I instead possess the austerity-born fortune of standing as a mere stump-like shrub upon the beautiful Vēṅkaṭa hill of our Lord, the sovereign ruler of all.
+
+**English Translation of the Commentary**
+
+A royal elephant in rut produces trembling in those who approach it; the king sits high on its neck or upon the howdah and enjoys the wealth and pleasures of sovereignty. The Āḻvār rejects that entire state.
+
+“Emperumāṉ Īśan” is like the Sanskrit expression “O Lord of the entire universe, our Lord.”
+
+**Cited Sanskrit**
+
+अखिलजगत्स्वामिन् अस्मत्स्वामिन्।
+
+**IAST**
+
+akhila-jagat-svāmin asmat-svāmin.
+
+**Translation**
+
+“O Master of the entire universe, our Master.”
+
+Alternatively, *perumāṉ* conveys the Lord’s supreme greatness while *īśan* conveys his power to rule and regulate. He is the Supreme Lord who stands above even those who stand above us. Or *emperumāṉ* expresses his ownership of us, while *īśan* expresses his power of command. The point is: “When the one who is master of us all is present, would it be fitting for me to seek to become a master and king?”
+
+*Tampakam* is explained from the Sanskrit *stamba/stambaka*, the word being modified in Tamil usage. The suffix in *stambaka* can indicate something especially small or insignificant; hence the image of a mere bare stump or shrub. “Austerity” (*tavam*) means the extraordinary merit required even to become such an insignificant shrub on Tirumalai. Every moving and stationary living being there inwardly possesses the experience of the Lord. (5)
+</details>
 </details>
 ## ०६ मिन्ननैयनुण्णिडैयार् उरुप्पशियुम्
 
@@ -1002,6 +1194,36 @@ I do not desire the dancing or singing of beautiful \[celestial\] ladies such as
 – I have no desire in the singing and dancing of beautiful, celestial ladies such as UrvaSi, mEnakA et al who have slender waist like a streak of lightning. **thennavena vaNdinangaL paN pAdum vEngadaththuL** – just as nammAzhwAr had mercifully said in thiruvAimozhi 3-9-1 *thennAdhenA enRu vaNdu mural thiruvEngadaththu* (in thiruvEngadam where beetles will be singing with the introductory musical note of *thennA thennA*), thirumalai where beetles will be singing with their humming voice, saying *thennAdhenA*. **annanaiya poRkuvadAm** – it could be said that the golden peaks in thirumalai would match one another; nothing else can be said beyond that; there is no other peak elsewhere which could come anywhere near them. **arundhavaththan AvEnE** – isn’t the peak very close to thiruvEngadamudaiyAn! Hence, there is no shortcoming in AzhwAr saying that it is the result of the benefit of his earlier carried out virtuous deeds to remain as a peak in thiruvEngadam. We will take up the 7thpAsuram in this decad, next. adiyEn krishNa rAmAnuja dhAsan archived in pramEyam (goal) – pramANam (scriptures) – pramAthA (preceptors) – SrIvaishNava education/kids portal –
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+A tiny stump is short-lived and may not even fall within the gracious glance of the Śrīvaiṣṇavas who come to worship. The Āḻvār therefore leaves behind that kind of birth and seeks a great, stable form.
+
+**Tamil Mūlam**
+
+மின்னனைய நுண்ணிடையார் உருப்பசியும் மேனகையும்  
+அன்னவர் தம் பாடலொடும் ஆடலவை யாதரியேன் தென்னவென வண்டினங்கள் பண்பாடும் வேங்கடத்துள்  
+அன்னனைய பொற்குவடாம் அருந்தவத்தேனாவேனே.
+
+**IAST Transliteration**
+
+miṉṉaṉaiya nuṇṇiṭaiyār uruppaciyum mēṉakaiyum  
+aṉṉavar tam pāṭaloṭum āṭalavai yātariyēṉ teṉṉaveṉa vaṇṭiṉaṅkaḷ paṇpāṭum vēṅkaṭattuḷ  
+aṉṉaṉaiya poṟkuvaṭām aruntavattēṉāvēṉē.
+
+**English Translation of the Pāsuram**
+
+I have no desire for the songs and dances of Urvaśī, Menakā, and women like them, whose slender waists resemble lightning. May I possess the rare austerity-merit by which I might become a golden peak on Vēṅkaṭam, where swarms of bees sing their modes with a humming “tenna, tenna.”
+
+**English Translation of the Commentary**
+
+The songs and dances of Urvaśī, Menakā, and the other Apsarases are rejected. By contrast, the dancing and singing of the bees gathered on Vēṅkaṭam is a channel through which the experience of the Lord flows, and is therefore something to be enjoyed with reverence. If the Āḻvār becomes a mountain-peak there, the experience of all those Vēṅkaṭa bees will be available to him.
+
+“Aṉṉaṉaiya” is sometimes explained as a fusion of the two words *aṉṉa* and *aṉaiya*, both meaning “like” or “resembling,” comparable in force to Sanskrit *tatrādṛśa*, “such as that.” Others derive it from a contracted form meaning “equal to such a one,” that is, “equal only to itself.” Yet another reading is *aṉṟaṉaiya*, with the *ṟ* assimilated to *ṉ* under the influence of the preceding lines; *aṉṟu* may then carry the sense of firmness or non-movement.
+
+On the reading “aṉṉa aṉaiya,” the “peak” is itself non-material, like Vēṅkaṭa mountain, and is a place fit for the Lord to come with his entire retinue and sport. Thus the Āḻvār would gladly exchange the most exquisite entertainment of heaven for becoming one stable peak of that divine mountain. (6)
+</details>
 </details>
 ## ०७ वानाळुम् मामदिपोल्
 
@@ -1126,6 +1348,40 @@ I do not desire to be the king of all kings, sitting under the regal white colou
 
 – Just as moon brightens the entire sky with its bright and cool rays, bringing the entire world under one regal, white coloured, umbrella. **mannavar tham kOnAgi** – just as the assembly of stars has taken refuge under the moon, all the kings of the world have bowed down to AzhwAr, who is the king of all kings. **vIRRirundhu koNdAdum selvaRiyEn** – the wealth of sitting (on a throne), being distinct from everyone else, does not appear to be great, to my mind. **thEnAr pUnjOlaith thiruvEngadam malai mEl** – on top of thiruvEngadam hill, with gardens having flowers which have abundance of honey. **kAnARayp pAyum karuththu udaiyEn AvEnE** – if it is a river such as kAvEri which originates in a mountain and runs down towards plain, it will keep flowing down. Instead of that, AzhwAr says he desires to be a river in the jungle, which originates at one place on the hill and dries up in some other place within the hill itself. Next, we will take up the 8th pAsuram in this decad. adiyEn krishNa rAmAnuja dhAsan archived in pramEyam (goal) – pramANam (scriptures) – pramAthA (preceptors) – SrIvaishNava education/kids portal –
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār now wishes not merely to receive the gracious glance of the Bhāgavatas, but to become a stream over which their whole bodies may come into contact, and at the same time to be suitable for the Lord’s water-sports.
+
+**Tamil Mūlam**
+
+வானாளும் மாமதிபோல் வெண்குடைக்கீழ், மன்னவர் தம்  
+கோனாகி வீற்றிருந்து கொண்டாடும் செல்வறியேன்  
+தேனார் பூஞ்சோலைத் திருவேங்கட மலைமேல்  
+கானாறாய்ப் பாயும் கருத்துடையேன் ஆவேனே.
+
+**IAST Transliteration**
+
+vāṉāḷum māmatipōl veṇkuṭaikkīḻ, maṉṉavar tam  
+kōṉāki vīṟṟiruntu koṇṭāṭum celvaṟiyēṉ  
+tēṉār pūñcōlait tiruvēṅkaṭa malaimēl  
+kāṉāṟāyp pāyum karuttuṭaiyēṉ āvēṉē.
+
+**English Translation of the Pāsuram**
+
+I care nothing for the wealth of sitting in majesty as emperor over kings beneath a white parasol like the great full moon that rules the sky. My desire is to flow as a forest-stream upon Tiruvēṅkaṭa hill, whose lovely groves are rich with honey.
+
+**English Translation of the Commentary**
+
+“The great moon” may qualify the white parasol: the royal umbrella is like the full moon. Or it can qualify the emperor himself: the subordinate kings are like stars, while he, ruling the entire earth, is like the full moon occupying the whole sky with its rays. If the moon-image qualifies the umbrella, the subordinate kings may still be understood as stars whose light is dimmed before it; that presents no difficulty.
+
+“Koṇṭāṭum” is better understood here as the king himself rejoicing in and making much of his prosperity, because then it fits naturally with the preceding verbal participle “sitting enthroned.”
+
+Periyavāccāṉ Piḷḷai’s introduction to this pāsuram says in effect: “If he becomes a peak on the sacred mountain, only those capable of climbing to it can enjoy contact with him, while those unable to climb will miss it. Therefore he says, ‘Let me instead become a forest-stream fit for everyone’s use and enjoyment.’” Some later writers criticize this explanation, saying that the Āḻvār’s primary intention is not that his birth be useful to others; rather, he simply wants some place, however insignificant, from which he can obtain the Lord’s service and vision.
+
+They accordingly explain the transition from “peak” to “forest-stream” differently: if he becomes a rocky summit, temple-builders may quarry its stone for the *mūla-vigraha*, and the peak-form would be destroyed; therefore he abandons that birth. Yet why criticize what the great earlier teacher said? If the stone is taken for the Lord’s *mūla-vigraha*, it would obtain direct union with the Lord’s sacred body and that would be supreme good fortune! Moreover, a rock may be destroyed for other purposes too, while a forest-stream itself may flow into the sea, pass beyond Tirumalai, or dry up in summer. Thus every proposed birth has some particular sweetness as well as some possible limitation. One should delight in the specific spiritual flavor manifested in each explanation. Our own introduction may also be accepted as one such coherent account. (7)
 </details>
 </details>
 ## ०८ पिऱैयेऱुशडैयानुम् पिरमनुमिन्दिरनुम्
@@ -1278,6 +1534,68 @@ emperumAn, who is explained by the vEdhas alone, fulfils the desires of Sivan, w
 
 – Sivan displays through his matted hair that he is carrying out certain activities in order to reach emperumAn. At the same time, by donning the crescent on his matted hair, he also displays his penchant for worldly pursuits. **piramanum** – brahmA, who is Sivan’s father **indhiranum** – and indhran, who is next to brahmA and Sivan in terms of their wealth **muRaiyAya peru vELvik kuRai mudippAn** – appropriate to each of their positions, for the rituals which they carry out, emperumAn gives them benefits such as position etc **maRai AnAn** – vEdhas say uproariously that it is emperumAn who is apt to be attained by brahmA et al in order to get their positions **veRiyAr thaN sOlaith thiruvEngadam malai mEl neRiyAyk kidakkum nilai udaiyEn AvEnE** –  river in the jungle, which he had desired to be in the previous pAsuram, can flow during heavy rains and be of benefit to those who climb the hill, which has gardens having flowers with abundance of honey. However, during dry season, it can become dry and not be of any use to the followers of emperumAn. Unlike the river, should he come the pathway through which SrI vaishNavas would always climb up or climb down the hill, he will have continuous contact with the dust from their divine feet. He expresses his determination to be the pathway. Did he not desire in his perumAL thirumozhi 2-2 “*thoNdaradippodiyAda nAm peRil gangai nIr kudaindhAdum vEtkai ennAvadhE* “ (If we are able to engage with the fine dust particles sticking to their feet, will it not be greater than having a dip in the pious waters of river gangA?)! We will next take up the 9th pAsuram in this decad. adiyEn krishNa rAmAnuja dhAsan archived in pramEyam (goal) – pramANam (scriptures) – pramAthA (preceptors) – SrIvaishNava education/kids portal –
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Rather than becoming a river in which many devotees bathe, it is still more excellent to become the very path from the ascent of the hill to the temple, so that the feet of all of them touch one’s body. Such a path is also directly connected with the Lord’s temple. Therefore the Āḻvār asks to become the road itself.
+
+**Tamil Mūlam**
+
+பிறையேறு சடையானும் பிரமனும் இந்திரனும்  
+முறையாய பெருவேள்விக் குறை முடிப்பான் மறையானான்  
+வெறியார் தண் சோலைத் திருவேங்கட மலைமேல்  
+நெறியாய்க் கிடக்கும் நிலையுடையேன் ஆவேனே.
+
+**IAST Transliteration**
+
+piṟaiyēṟu caṭaiyāṉum piramaṉum intiraṉum  
+muṟaiyāya peruvēḷvik kuṟai muṭippāṉ maṟaiyāṉāṉ  
+veṟiyār taṇ cōlait tiruvēṅkaṭa malaimēl  
+neṟiyāyk kiṭakkum nilaiyuṭaiyēṉ āvēṉē.
+
+**English Translation of the Pāsuram**
+
+May I possess the steadfast fortune of lying as a pathway upon Tiruvēṅkaṭa hill, with its cool, fragrant groves - the hill of him who, for Śiva whose matted locks bear the crescent, for Brahmā, for Indra and the other gods, completed the deficiency connected with their properly performed great sacrifice, himself becoming hidden within them, or becoming the Veda.
+
+**English Translation of the Commentary**
+
+The gods became gods only by worshipping the Supreme Lord. In addition, the first two lines allude to what is narrated in the Nārāyaṇīya section of the Mahābhārata. All the gods once performed a great Vaiṣṇava sacrifice (*vaiṣṇava-mahākratu*) in order to obtain their own special eminence. Pleased by this, the Lord granted their wish and declared, in substance:
+
+**Cited Sanskrit**
+
+यो यो यथा कल्पितमान् भागमस्मिन् महाक्रतौ ।  
+स तथा यज्ञभागार्हो वेदसूत्रे मया कृतः ॥
+
+**IAST**
+
+yo yo yathā kalpitavān bhāgam asmin mahā-kratau |  
+sa tathā yajña-bhāgārho veda-sūtre mayā kṛtaḥ ||
+
+**Translation**
+
+“In accordance with whatever share each one has been assigned in this great sacrifice, I have established him in the Vedic ordinance as entitled to that corresponding share in sacrifices.”
+
+The purport is: “Although every sacrifice is fundamentally instituted as worship of me alone, in accordance with your request I have arranged that people in the world perform particular sacrifices apparently in worship of you and receive the corresponding fruits through you. Your desire has thus been fulfilled and your deficiency removed. Since I alone bestow *mokṣa*, however, when *paramaikāntins* who desire liberation perform these sacrifices, those acts do not constitute independent worship of you. Your sphere of authority operates in the case of others.”
+
+That same Supreme Person, who once gave the gods this delegated sacrificial status, has now manifested on Tiruvēṅkaṭam in order personally to grant every fruit to all and destroy the cruelty of the Kali age.
+
+“Kuṟai muṭippāṉ”: their “deficiency” was that they wished to be worshipped and to possess capacity to award fruits; he completed or supplied what they lacked. The verbal form *muṭippāṉ* may simply be understood as “the one who completes.”
+
+“Maṟaiyāṉāṉ” permits several interpretations. He “became hidden” by entering them as their inner ruler (*antaryāmin*) so that they could grant fruits. He also, for their sake, concealed the fact that he himself is the immediate giver when ordinary people worship for limited rewards. Or he “became the Veda” in the sense that, for their sake, he manifested as the Vedic revelation that prescribes the sacrifices. Since the Veda is called *śabda-brahman*, and because all things depend upon Brahman, the Lord himself can be spoken of as the Veda. It may also simply mean “he who is the one taught by the Veda” (*veda-pratipādya*).
+
+“May I lie as a path.” Earlier the Āḻvār said:
+
+**Cited Tamil**
+
+ஆடிப்பாடி அரங்கவோ என்றழைக்கும் தொண்டரடிப்பொடி ஆட நாம் பெறில் கங்கைநீர்க்குடைந்தாடும் வேட்கை யென்னாவதே.
+
+**Translation**
+
+“If we obtain the dust of the feet of the servants who dance, sing, and cry ‘Araṅgā!’, what need have we for the desire to plunge and bathe in the waters of the Gaṅgā?”
+
+Because his longing to take refuge in the devotees’ feet is so intense, and because the dust of those feet is greater even than the Gaṅgā, he abandons the desire to become a forest-river and asks instead to become the very path on which their feet fall. (8)
 </details>
 </details>
 ## ०९ शॆडियायवल् विनैहळ्
@@ -1458,6 +1776,52 @@ In that case, does he not have any knowledge or joy? He responds saying….
 
 We will consider the 10th pAsuram of this decad, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having successively examined increasingly excellent births, the Āḻvār had reached the desire to become the path extending up to the temple. Now another longing arises: if he could have a birth inside the temple itself, and there very near the Lord, he could behold the divine body directly and continuously. He wishes to remain in front of all who come to see the Lord and never cease looking.
+
+According to the sequence he has adopted, this birth too should be a stationary, plant-or-object-like condition, but it should at the same time receive the contact of devotees’ feet. He concludes that there can be no birth higher than this among those he seeks. Reflecting on how exceedingly difficult such a state is to obtain, he knows that he cannot produce enough austerity or other merit to earn it. The Lord, the already-established means (*siddhopāya*), who waits only for some pretext to bestow grace, must take the Āḻvār’s prayer itself as that pretext and grant it. Therefore, unlike the preceding pāsurams, he no longer speaks of the Lord in the third person; he addresses him directly and prays for this desired birth.
+
+**Tamil Mūlam**
+
+செடியாய வல்வினைகள் தீர்க்கும் திருமாலே  
+நெடியானே வேங்கடவா நின்கோயிலின் வாசல்  
+அடியாரும் வானவரும் அரம்பையருங் கிடந்தியங்கும்  
+படியாய்க் கிடந்துன் பவளவாய் காண்பேனே.
+
+**IAST Transliteration**
+
+ceṭiyāya valviṉaikaḷ tīrkkum tirumālē  
+neṭiyāṉē vēṅkaṭavā niṉkōyiliṉ vācal  
+aṭiyārum vāṉavarum arampaiyaruṅ kiṭantiyaṅkum  
+paṭiyāyk kiṭantuṉ pavaḷavāy kāṇpēṉē.
+
+**English Translation of the Pāsuram**
+
+O Lord united with Śrī, who destroys my terrible sins that have grown like a dense thicket! O transcendent Great One! O Lord of Vēṅkaṭam! May I lie as the threshold at the entrance of your shrine - the step at which your servants, the gods, and the Apsarases remain and hesitate - and behold your coral-red mouth.
+
+**English Translation of the Commentary**
+
+“O Tirumāl!” - united with Śrī and therefore able to burn away the forest-like mass of sins. “O Neṭiyān!” - the infinitely great, wholly independent Lord whom no one may question. “O Vēṅkaṭavā!” - the one who brought into this world the sacred mountain that bears the very name Vēṅkaṭa because it destroys sins. The Āḻvār’s prayer is: “Make me the first threshold at the entrance of your *garbhagṛha*. Even in that state, let me retain the functioning of all my senses, and especially let my eyes behold your true coral mouth.”
+
+The comparison of karmas to a thicket is like the earlier expression:
+
+**Cited Tamil**
+
+இறவு செய்யும் பாவக்காடு தீக்கொளீஇ வேகின்றதால்.
+
+**Translation**
+
+“The forest of sins that brings death catches fire and burns.”
+
+The ordinary Apsarases, the gods who desire limited fruits and stand above them, and above even those gods the *paramaikāntin* servants who prize nothing but service - all come to that threshold. They remain there, unwilling or hesitant to cross beyond it without permission. *Kiṭattal* means to stay where one is rather than pass onward.
+
+“May I be the step by lying there in such a way that I can see the coral mouth.” If at some time a stone threshold is covered with a golden casing, the Āḻvār is willing even to become that gold-covered threshold. Why specifically the coral mouth? Having imagined himself earlier as the servant who holds the golden vessel for the Lord’s spittle, he knows the excellence of what comes from that mouth; therefore he longs to behold the coral source itself. If the Lord graciously keeps him in the condition of a threshold where he can continually look at that mouth, the grace that grants direct enjoyment will naturally follow.
+
+As a bird, fish, bearer of the spittoon, campaka tree, stump, peak, forest-stream, or path, he would indeed have the Lord’s presence inwardly while dwelling on the sacred mountain. Yet the bliss of beholding him with one’s very eyes belongs especially to the condition of remaining extremely near him. That is why this threshold-birth is treated as the culmination. (9)
 </details>
 </details>
 ## १० उम्बरुलहाण्डु ऒरुकुडैक्कीऴुरुप्पशितन्
@@ -1647,6 +2011,72 @@ Even if I were to rule over all the worlds above, under my regal, white coloured
 We will take up the last pAsuram of this decad, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+If he now continues asking, “What birth is still higher than this?”, the pāsurams would extend beyond their intended number. More fundamentally, why should he descend into such calculation at all? Whatever birth pleases the Lord on Tirumalai is itself the highest birth, and all the births previously named are equally worthy of praise. Therefore the Āḻvār declares that among the countless moving and stationary forms on that non-material divine mountain, he desires to become anything whatsoever. In this pāsuram he returns to speaking of the Lord in the third person, as before.
+
+**Tamil Mūlam**
+
+உம்பருலகாண்டு ஒரு குடைக்கீழ், உருப்பசிதன்  
+அம்பொற் கலையல்குல் பெற்றாலும் ஆதரியேன்  
+செம்பவள வாயான் திருவேங்கடமென்னும்  
+எம்பெருமான் பொன்மலைமேல் ஏதேனும் ஆவேனே.
+
+**IAST Transliteration**
+
+umparulakāṇṭu oru kuṭaikkīḻ, uruppacitaṉ  
+ampoṟ kalaiyalkul peṟṟālum ātariyēṉ  
+cempavaḷa vāyāṉ tiruvēṅkaṭameṉṉum  
+emperumāṉ poṉmalaimēl ētēṉum āvēṉē.
+
+**English Translation of the Pāsuram**
+
+Even if I were to rule all the upper worlds beneath one imperial parasol and obtain Urvaśī’s beautiful waist clothed in a lovely golden garment, I would not cherish it. Upon the golden mountain called sacred Vēṅkaṭam, belonging to our Lord whose mouth is like red coral, I would become anything whatsoever.
+
+**English Translation of the Commentary**
+
+There is no sovereignty greater than ruling all the upper worlds together, and no sensual pleasure considered higher than possessing Urvaśī. Yet the Āḻvār has repeatedly declared that he does not belong among those whose nature descends into *artha* and *kāma*.
+
+When the Lord incarnated as Nārāyaṇa at Badarikāśrama and performed austerity, Apsarases came intending to disturb his tapas. To humble them, the Lord himself produced from his own thigh a woman of such beauty that she surpassed all of them; because she arose from the thigh (*uru*), she became known as Urvaśī. But what need has the Āḻvār of her beauty? He desires instead to behold and enjoy the coral lips of the Lord of Tiruvēṅkaṭam, whose very divine body was the source from which Urvaśī’s beauty arose. Therefore the birth the Lord grants on Tirumalai, insofar as it is favorable to that experience, is vastly dearer.
+
+Some explain “I shall become anything” as “I would even become the Lord of Tiruvēṅkaṭam himself,” but others take it as: “I shall become some tiny thing in some place unknown to anyone.” Whether exalted or lowly, any form is desired. In keeping with the words “he whose mouth is red coral,” the Āḻvār desires a form somehow suited to obtaining, at least one day, the experience of those lips.
+
+Wherever one may be and whatever the birth, if it is the Lord who grants it, it is excellent. Even if one has no active experience of him, birth on that mountain guarantees at least a moment of his gracious glance. Hence the remembered saying concerning Rāma:
+
+**Cited Sanskrit**
+
+yac ca rāmaṃ na paśyet tu yaṃ ca rāmo na paśyati.
+
+**Translation**
+
+“That which does not behold Rāma, and that which Rāma does not behold...”
+
+The sense invoked is that such a state would be intolerable or scarcely conceivable where Rāma is present: the supreme good lies either in seeing him or in being seen by him.
+
+Śrī Deśika gathers the purport of the earlier and later portions of this Tirumoḻi into a verse of the *Dayāśatakam*:
+
+**Cited Sanskrit — Dayāśatakam**
+
+प्राजापत्यप्रभृतिविभवं प्रेक्ष्य पर्यायदुःखं  
+जन्माकाङ्क्षन् वृषगिरिवने जग्मुषां तस्थुषां वा ।  
+आशासानः कतिचन विभोस्त्वत्परिष्वङ्गधन्यैः  
+अङ्गीकारं क्षणमपि दये हार्दतुङ्गैरपाङ्गैः ॥
+
+**IAST**
+
+prājāpatya-prabhṛti-vibhavaṃ prekṣya paryāya-duḥkhaṃ  
+janmākāṅkṣan vṛṣagiri-vane jagmuṣāṃ tasthuṣāṃ vā |  
+āśāsānaḥ katicana vibhos tvat-pariṣvaṅga-dhanyair  
+aṅgīkāraṃ kṣaṇam api daye hārda-tuṅgair apāṅgaiḥ ||
+
+**English Translation**
+
+“Seeing that exalted enjoyments beginning with the status of Prajāpati are attended in succession by sorrow, some long for birth in the forest of Vṛṣagiri among beings that move or beings that stand still, hoping, O Compassion, for even a moment’s acceptance by the Lord through those lofty, heart-born side-glances made blessed by your embrace.”
+
+Thus the entire hierarchy of worldly and heavenly attainment is abandoned for the least form of existence on the Lord’s golden mountain. (10)
+</details>
 </details>
 ## ११ मन्निय तण्
 
@@ -1802,6 +2232,71 @@ manniya thaN sAral vada vEngadaththAn than ponniyalum sEvadi kANbAn** – the co
 
 **pAngAya paththargaLE** – instead of having the necessity to desire “I should be born in that place which has connection with emperumAn or in this place”, being devoted to him such that they would subjugate themselves to emperumAn’s desire.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The Āḻvār has spoken in this way in order to enlighten those who, sunk in *artha* and *kāma*, lie absorbed in thoughts of Apsarases and Urvaśī: “We, who in relation to Puruṣottama are all essentially dependent and, as it were, feminine, ought not to abandon the Supreme Male and seek enjoyment of mortal women. Is it not his coral mouth that deserves our longing?” Yet, as a servant whose stable and proper orientation is toward the Master’s feet, the Āḻvār now returns his gaze to those feet and declares the fruit of this Tirumoḻi.
+
+**Tamil Mūlam**
+
+மன்னிய தண்சாரல் வடவேங்கடத்தான் தன்  
+பொன்னியலும் சேவடிகள் காண்பான் புரிந்திறைஞ்சிக்  
+கொன்னவிலும் கூர்வேல் குலசேகரன் சொன்ன  
+மன்னிய நூல் தமிழ் வல்லார் பாங்காய பத்தர்களே.
+
+**IAST Transliteration**
+
+maṉṉiya taṇcāral vaṭavēṅkaṭattāṉ taṉ  
+poṉṉiyalum cēvaṭikaḷ kāṇpāṉ purintiṟaiñcik  
+koṉṉavilum kūrvēl kulacēkaraṉ coṉṉa  
+maṉṉiya nūl tamiḻ vallār pāṅkāya pattarkaḷē.
+
+**English Translation of the Pāsuram**
+
+Kulacēkara, wielder of the sharp spear practiced in slaying foes, lovingly bowed in his desire to behold the red feet, lustrous like gold, of the Lord of northern Vēṅkaṭam whose cool slopes are an abiding home of the great. Those who master these enduring Tamil verses, which encompass the well-studied śāstras, become devotees who are pleasing and intimate to the Lord.
+
+**English Translation of the Commentary**
+
+“Maṉṉiya taṇ” may simply mean “possessing coolness that remains permanently.” The old commentary gives the evocative explanation: “a place that binds one so that, once one has seen it, one cannot draw one’s feet away.” Taking the phrase as “the place in which great persons desire to remain permanently” is supported by Śrī Deśika’s verse in the *Dayāśatakam*:
+
+**Cited Sanskrit — Dayāśatakam**
+
+अशिथिलकरणेऽस्मिन्नक्षतश्वासवृत्तौ  
+वपुषि गमनयोग्ये वासमासादयेयम् ।  
+वृषगिरिकटकेषु व्यञ्जयन् सुप्रतीतैः  
+मधुमथन दये त्वां वारिधाराविशेषैः ॥
+
+**IAST**
+
+aśithila-karaṇe 'sminn akṣata-śvāsa-vṛttau  
+vapuṣi gamana-yogye vāsam āsādayeyam |  
+vṛṣagiri-kaṭakeṣu vyañjayan supratītair  
+madhumathana-daye tvāṃ vāri-dhārā-viśeṣaiḥ ||
+
+**English Translation**
+
+“While my faculties are still unweakened, while the movement of breath is intact, and while this body remains fit for travel, may I attain residence on the slopes of Vṛṣagiri, where, O Compassion of Madhumathana, you reveal yourself unmistakably through the special streams of water.”
+
+For “panniya nūl,” the old commentary says, “possessing the characteristics laid down in proper sequence.” This is expanded as “conforming to the grammatical and literary characteristics described in the carefully examined treatises.” In the word-by-word explanation, however, we have taken it more broadly: all the śāstras that are studied and investigated are contained in these Tamil verses.
+
+“Pāṅgāya” means “pleasing and agreeable to the Lord.” Alternatively, it may describe those who have attained fullness of detachment, who continue to grow higher and higher, from whom sorrow has departed, and who obtain only bliss. Such are the devotees who master these verses. (11)
+
+**Colophon**
+
+The sacred feet of the Āḻvārs, Emperumāṉār, and Deśika are our refuge. Thus ends the commentary in *Prabandha-rakṣā* on Perumāḷ Tirumoḻi 4, “Ūṉēṟu.”
+
+---
+# Fifth Tirumoḻi — “Taru Tuyaram”: Exclusive Refuge in the Lord of Viṟṟuvakkōṭu
+
+The Āḻvār had desired that the experience of the Lord should never diminish through all his births, and had declared that any birth on Tiruvēṅkaṭam would be dear to him. An objection may arise: “In the beginningless stream of karma, there is no guarantee that only the rare merit conducive to birth on Vēṅkaṭam will fructify. As the results of many evil deeds, you may have to take other births and undergo suffering.” The Āḻvār now teaches that even so, it is not proper to abandon or hate the Lord on account of suffering. One must remain convinced that there is no refuge other than him.
+
+Alternatively, the Lord may appear to have inflicted many sufferings upon this Āḻvār, who had become detached from all worldly enjoyments, precisely in order to test him. Or again, because the Āḻvār regards even ordinary pleasures as misery, all the *aiśvarya* that the Lord grants may have appeared to him as suffering. The decade also teaches that it is undiscerning to blame God when hardship comes.
+
+The previous Tirumoḻi concerned the Lord of Tiruvēṅkaṭam; this one concerns the Lord of Viṟṟuvakkōṭu, a Divya Deśa in the Malai-nāḍu country, now commonly called Tirumiṟṟakkōṭu. This supports the ancient form *Viṟṟuvakkōṭu*, not *Vittuvakkōṭu*. Hence the popular derivation “the place where learned men (*vidvān*) gathered” is open to criticism. The older readings in the pāsurams themselves have *viṟṟuvakkōṭu*, and the alliterative correspondence in the final pāsuram also supports it. Tamil usage does not ordinarily permit one to pronounce *ṟṟ* everywhere as *tt* merely to force a preferred etymology; doing so could even reverse meanings in words such as *ceṟṟa* and *cetta*.
+
+If one nevertheless seeks an etymological derivation rather than treating Viṟṟuvakkōṭu as a conventional proper name, it can be divided as *vil + tuvam + kōṭu*: *Villavan* is a name of the Cēra king and the bow is the Cēra emblem; *tuvam* can suggest its fixed or unmoving establishment, and *kōṭu* a raised place or hill. Thus it may be explained as the height on which the Cēra bow-emblem stands firmly.
 </details>
 </details>
 

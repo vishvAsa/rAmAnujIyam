@@ -272,4 +272,11 @@ See nampiLLai‘s vyAkyAnam.
 - *mAyan vArAn* – The amazing emperumAn, who would come and hold the feet of those who are separated from him to make them shy, is not coming now.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஊதுமத்தீங்குழற்கே யுய்யேன் நானது மொழிந்திடையிடைத் தன் செய்கோலத் தூது செய் கண்கள் கொண்டொன்று பேசித் தூமொழி யிசைகள் கொண்டொன்று நோக்கிப், பேதுறு முகஞ்செய்து நொந்துநொந்து பேதை நெஞ்சறவறப் பாடும்பாட்டை, யாதுமொன்றறிகில மம்ம அம்ம! மாலையும் வந்தது மாயன் வாரான். Verse. For that sweet flute he plays, I shall not survive; and — voicing that [tune], now and again — with his beautiful messagemaking eyes saying one thing, and with pure-worded melodies looking [and meaning] another, making a face of feigned distress, aching and aching — the song [he] sang, [so] that [the] foolish heart was quite undone: of it I know nothing [any longer] — alas, alas! The evening too has come; the Māyaṉ comes not. Commentary. (ஊதுமத்தீங்குழற்கே) For the sweet flute he plays, I cannot survive. Beyond that — calling us thus, soothing [us] with gentle words (sāntva-vādana) by his message-making eyes, and looking [at us] full of love (prema-garbha) with pure-worded melodies, and making a face of feigned distress and aching and aching — the song [he] sang, undoing [our] sulking (ūḍal) and weaving the round-dance (kuravai) with us, so that the hearts of all who heard were undone: the way it stands and cuts me, nothing [of
+
+it] is [now] clear [to me]. On top of that, the evening too has come; the Māyaṉ comes not — [so] she cries out — so she says.
+</details>
 </details>

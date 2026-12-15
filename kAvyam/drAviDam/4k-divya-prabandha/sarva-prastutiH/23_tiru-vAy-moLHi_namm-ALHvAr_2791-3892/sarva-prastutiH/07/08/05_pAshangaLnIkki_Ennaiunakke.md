@@ -251,4 +251,9 @@ What did emperumAn manifest to eliminate the bondage and to make AzhwAr exist fu
 - *ivai enna mayakkukkaLE* – What kind of inconceivable acts are these! I thought that you accepted me since you eliminated my attachment towards worldly pleasures and developed my attachment towards you; but I am thinking that you are planning to abandon me since you have still kept me in this samsAram; what kind of bewilderment is this!
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பாசங்கள் நீக்கி என்னை யுனக்கே யறக்கொண்டிட்டு நீ வாசமலர்த் தண் துழாய்முடி மாயவனே! அருளாய் காயமுஞ் சீவனுமாய்க் கழிவாய்ப் பிறப்பாய்ப் பின்னும் நீ மாயங்கள் செய்து வைத்தி யிவையென்ன மயக்குக்களே. Verse. Removing [my] bonds (pācaṅkaḷ), taking me wholly for yourself alone — you, O wondrous one (Māyavaṉ) of the crown [decked with] fragrant-blossomed cool tuḷasī! Make [it] clear [to me]! Being [the inner Self of] body and soul (kāyam, jīvaṉ), being death, being birth; and, moreover, you [ever] work wonders (māyaṅkaḷ) and keep [them so]: what [manner of] bewilderings (mayakku) are these! Commentary. (பாசங்கள் நீக்கி) O you who have the sacred crown adorned with wellgrown, fragrant tuḷasī-leaves (sujāta-parimaḷa-tuḷasī-daḷa-bhūṣita), and who are most wondrous (atyāścarya-bhūta)! You must graciously explain the wonder (āścarya) [wherewith], having removed [my] inclination toward material objects (prākṛta-viṣayaprāvaṇya) and made me [one whose] sole sustenance is you (tvad-eka-dhāraka), you [yet] again keep [me] set in this material nature (prakṛti). Being the disposer of the body, soul, birth, death, and the rest (śarīra-jīva-janma-maraṇādi-nirvāhaka), you [ever] work the deceits (vañcana) that are ignorance and the rest (avidyādi), and keep [them so]. What [manner of] hard-to-know workings (durjñeya-pravṛtti) are these? — so he says.
+</details>
 </details>

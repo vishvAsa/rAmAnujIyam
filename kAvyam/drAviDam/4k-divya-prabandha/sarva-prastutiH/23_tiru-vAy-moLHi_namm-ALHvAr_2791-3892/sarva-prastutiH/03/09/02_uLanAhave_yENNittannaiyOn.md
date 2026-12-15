@@ -312,4 +312,38 @@ See nampiLLai‘s vyAkyAnam.
 - *endhai* … – Since the result does not stop with AzhwAr, he says “emperumAn is the lord of my entire clan”. What is the benefit of glorifying mortal beings who lack good qualities, who are very lowly and who are not apt goals, instead of glorifying the apt lord who has all auspicious qualities?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. What [profit] to compose poetry upon this [race of] men — who reckon themselves to be some [real] thing, and esteem their [own] wealth to be [true] wealth — forsaking my Father who truly abides at Kaṇṇaṉ-Kuṟuṅkuḍi girt with tank-fed fields, my Father, my Lord? Commentary. (Uḷaṉākavē) What profit is there in composing poetry upon these men — who regard themselves as some [real] thing (vastu) and esteem their [own] wealth to be [true] wealth — forsaking the Lord, who possesses boundless wealth (niravadhikasampat) and is a great ocean of eternal, faultless, boundless auspicious qualities (nityanirdoṣa-nissīma-kalyāṇa-guṇa-mahodadhi)? — thus he sets forth the theme previously stated (pūrva-prakṛta) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+உளனாகவே எண்ணித் தன்னை ஒன்றாகத்தன்செல்வத்தை*
+வளனாமதிக்கும் இம்மானிடத்தைக் கவிபாடியென்?*
+குளனார்கழனிசூழ் கண்ணன்குறுங்குடிமெய்ம்மையே*
+உளனாய எந்தையை எந்தைபெம்மானையொழியவே.
+
+**IAST-style transliteration**
+
+uḷaṉākavē eṇṇit taṉṉai oṉṟākattaṉcelvattai*
+vaḷaṉāmatikkum immāṉiṭattaik kavipāṭiyeṉ?*
+kuḷaṉārkaḻaṉicūḻ kaṇṇaṉkuṟuṅkuṭimeymmaiyē*
+uḷaṉāya entaiyai entaipemmāṉaiyoḻiyavē.
+
+**English translation of the pāsuram**
+
+Why sing of a mortal who imagines himself real and important and praises his meager wealth as abundance? Instead sing of my own Lord, the Lord of my fathers, who truly exists in Tirukkuṟuṅkuṭi, surrounded by fields and lovely ponds, and is complete in all excellence.
+
+**English translation of the commentary — Avatārikā**
+
+He reproves poets who leave the Lord, endowed with real and complete auspicious wealth, in order to praise humans who are almost nonexistent and whose supposed riches are no true riches.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Imagining himself real”: as the Vedic statement “असन्नेव स भवति” (*asann eva sa bhavati*, “he becomes as though nonexistent”) suggests, this ignorant person, although scarcely possessing true existence in the meaningful sense, regards himself as substantial and celebrates petty riches fitting his petty state as if they were genuine wealth. What benefit is there in praising him? “Tirukkuṟuṅkuṭi surrounded…”: ponds grace its fertile fields, and the Lord has made this sacred place so excellent that he regards it as “mine.” He stands there possessing in their fullness every one of the qualities described, as my Lord and the Lord of my lineage.
+</details>
 </details>

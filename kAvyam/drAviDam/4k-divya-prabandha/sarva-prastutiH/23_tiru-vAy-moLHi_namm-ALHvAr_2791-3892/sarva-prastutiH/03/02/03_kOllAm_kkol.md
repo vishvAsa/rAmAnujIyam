@@ -294,4 +294,38 @@ See nampiLLai‘s vyAkyAnam.
 - *chArvadhOr sUzhchchiyE* – Tell me a method to reach you. i.e., mercifully saying as in SrI bhagavath gIthA 18.66 “*sarvapApEbhyO mOkshayishyAmi*” (I will make you relieved of all sins).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொல்லா மாக்கோல் கொலை செய்து பாரதப்போர், எல்லாச் சேனையும் இருநிலத் தவித்த வெந்தாய், பொல்லா ஆக்கையின் புணர்வினை அறுக்கலறா, சொல்லாய் யானுன்னைச் சார்வதோர் சூழ்ச்சியே. Verse. O my Father who, in the Bhārata war, wielding the horse-goad — no [true] weapon — [yet] wrought slaughter, destroying all the armies upon the broad earth! O you [alone] able to cut the joining-karma of this vile body — declare, then, some device by which I may reach you. Commentary. (கொல்லா) When even your coming and entering [the world] as Śrī- Vāmana proved of no avail for me, again, out of your yearning (abhiniveśa) toward me, you came and were born as the sacred son of Śrī-Vasudeva, performing divine deeds supremely wondrous (niratiśayāścarya) and all-subduing (sarva-vaśīkaraṇa), and standing supremely accessible (sarva-sulabha) — yet even on that day I did not attain to reach your holy feet. This bondage to matter (prakṛti-sambandha), which works only ruin (anartha-kara) and which cannot be cut except by you — cut it yourself, and graciously look out some device by which I may reach you — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கொல்லாமாக்கோல் கொலைசெய்துபாரதப்போர்*
+எல்லாச்சேனையும் இருநிலத்து அவித்தஎந்தாய்*
+பொல்லாவாக்கையின் புணர்வினையறுக்கலறா*
+சொல்லாய்யான்உன்னைச் சார்வதோர்சூழ்ச்சியே.*
+
+**IAST-style transliteration**
+
+kollāmākkōl kolaiceytupāratappōr*
+ellāccēṉaiyum irunilattu avittaentāy*
+pollāvākkaiyiṉ puṇarviṉaiyaṟukkalaṟā*
+collāyyāṉuṉṉaic cārvatōrcūḻcciyē.*
+
+**English translation of the pāsuram**
+
+O my Lord who, at the Bhārata war, used the staff meant not to kill and brought down all the armies upon the broad earth! Tell me some means of reaching you—some strategy to cut through the evil bonds of this miserable body, bonds which I cannot sever!
+
+**English translation of the commentary — Avatārikā**
+
+The Lord came down as Kṛṣṇa to reach those who missed him as Śrī Vāmana. “I missed that incarnation too; you yourself must devise a way for me to attain you,” says the Āḻvār.
+
+**English translation of the commentary — Vyākhyāna**
+
+You descended with the purpose of taking possession of me, and in the Bhārata war employed the driving goad or staff associated with the peaceful work of plowing, an implement not intended for slaughter, to bring down whole armies and lay them upon the ground. “The evil body”: association with material nature, which can be removed only through your aid, is something I myself cannot cut away. Tell me, therefore, how I am to reach you.
+</details>
 </details>

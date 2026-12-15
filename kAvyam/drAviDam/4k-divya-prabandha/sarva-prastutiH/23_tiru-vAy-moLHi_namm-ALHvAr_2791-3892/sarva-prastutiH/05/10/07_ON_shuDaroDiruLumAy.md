@@ -268,4 +268,9 @@ See nampiLLai‘s vyAkyAnam.
 - *un thiru uruvE* – Are these \[forms, qualities etc\] for your sake to carefully hide them! As said in jithanthE sthOthram “*na thE rUpam … bhakthAnAm*” (your form, qualities etc are not for your sake but for your devotees only).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஒண்சுடரோ டிருளுமாய் நின்றவாறும் உண்மையோ டின்மையாய் வந்து, என் கண்கொளா வகை நீ கரந்தென்னைச் செய்கின்றன, எண்கொள் சிந்தையுள் நைகின்றேனென் கரியமாணிக்கமே! என்கண்கட்குத் திண்கொள்ள வொருநாள் அருளாயுன் திருவுருவே. Verse. The manner in which you stand [as] both bright radiance and darkness; and [how,] coming as both being and non-being, so that my eyes cannot take [hold of you], you hide [yourself] — the things you do to me: within [my] reckoning heart, I waste away. O my dark sapphire! Grant, for one day, your sacred form to my eyes, that [they] may firmly grasp [it]! Commentary. (ஒண்சுடர்) The manner in which [you] appear as true (mey) to those who resort to you (āśrita), and, as false (poy) to those who do not resort [to you], do not come to [their] hand; and the torments whereby, though present (sannihita) in [my] heart (hṛdaya), [you,] hiding [yourself] so that my eye cannot behold [you], torment me — [contemplating these,] I grow enervated (śithila) in the very longing (manoratha) I long [to fulfil]. You who graciously gave [me] your form's beauty to experience (anubhava) — grant, for one day, your sacred form to my eyes, so that I may behold [it] firmly (dṛḍha) — so he says.
+</details>
 </details>

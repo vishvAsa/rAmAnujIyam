@@ -242,4 +242,9 @@ See nampiLLai‘s vyAkyAnam.
 - *em kaNNan enRu irAp pagal pulambi* – Calling out in day and night saying “krishNa was obedient to me previously”, AzhwAr praised thirukkAtkarai which is the abode of emperumAn; as said in SrI rAmAyaNam sundhara kANdam 33.17 “*rAghavasya nivESanE*” (SrI rAma’s residence).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என் கண்ணன் கள்வம் எனக்குச் செம்மாய் நிற்கும் அங்கண்ணனுண்ட என்னாருயிர்க்கோது இது புன்கண்மை யெய்திப் புலம்பி யிராப்பகல் என்கண்ணனென்று அவன் காட்கரை யேத்துமே. Verse. My Kṛṣṇa's thievery stands radiant [and dear] to me. To this dear life of mine, which that One devoured — [this is its] cure: attaining a wretched piteousness (puṉkaṇmai), [it] laments night and day, [crying] "my Kṛṣṇa!", and extols his Kāṭkarai. Commentary. (என் கண்ணன்) "If one is once caught thus in his deceiving (vañcanā), can one not thereafter guard against it and not be caught again?" [If it be asked:] Day after day he comes, appearing to me as though he truly comes to take me as [his] servant, and — most fickle (ati-capala) — enjoys (bhoga) [me] so that my self's (ātman's) awareness is undone, and departs. Once he is gone, this self, after a long while, awakens (prabuddha), and, longing for him, cries "My Kṛṣṇa! My Kṛṣṇa!" and extols the Tirukkāṭkarai where he graciously abides — so he says.
+</details>
 </details>

@@ -311,4 +311,9 @@ Her friend asks “You are saying these words here, but would you be able to do 
   - *madal UrdhumE* – As she has decided to engage in madal, she is thinking “why should our thought and speech be contradictory?” and is saying about the same \[madal\]”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நாணும் நிறையும் கவர்ந்தென்னை நன்னெஞ்சம் கூவிக்கொண்டு, சேணுயர் வானத்திருக்கும் தேவபிரான் தன்னை, ஆணையென் தோழீ! உலகு தோறலர் தூற்றி, ஆம் கோணைகள் செய்து குதிரியாய் மடலூர்துமே. Verse. Having stolen [my] reserve and [my] fullness, and called away my good heart — the divine Benefactor (deva-pirāṉ) who dwells in the far-high heaven — I swear [it], O friend! Scattering scandal (alar) through all the world, doing what perverse [bold] deeds [I can], becoming brazen (kutiri), we will ride the maṭal! Commentary. (நாணும்) Having stolen [my] reserve and fullness, and called away my good heart, [he] the divine Benefactor who is enthroned in the Sacred Land where none can go — [him] whom even the never-wearying immortals cannot [fully] fathom — I swear it, O friend: scattering scandal through all the world, and doing all the [bold] deeds of daring (miṟukku) one can, becoming brazen, we will ride the maṭal — so she says.
+</details>
 </details>
