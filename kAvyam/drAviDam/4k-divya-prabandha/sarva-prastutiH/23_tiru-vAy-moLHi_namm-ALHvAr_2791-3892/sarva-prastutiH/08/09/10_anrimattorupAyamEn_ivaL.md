@@ -243,4 +243,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thiruvaruLAm ivaL nErpattadhE* – She attained him by his divine mercy. When asked “Is his divine mercy the only sign for their union? Is there any other sign?” parAnguSa nAyaki‘s friend says “*anRi maRROr upAyamen ivaL andhaN thuzhAy kamazhdhal*“.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அன்றி மற்றோருபாயமென் னிவளந்தண்டுழாய் கமழ்தல், குன்ற மாமணி மாடமாளிகைக் கோலக் குழாங்கள் மல்கி, தென்திசைத் திலதம் புரைக் குட்டநாட்டுத் திருப்புலியூர், நின்ற மாயப்பிராந் திருவருளாமிவள் நேர்பட்டதே. Verse. What other means (upāya) is there, besides [accepting this]? — that she is fragrant with the cool, lovely tuḻasī: what she has met with is the sacred grace of the Māyap-pirāṉ (wondrous Lord) who stands at Tiruppuliyūr in Kuṭṭanāṭu, [a town] like the ornamental tilaka-mark of the southern quarter, thronged with lovely clusters of gem-mansions and palaces high as hills. Commentary. (அன்றி) When [it is said], "Even granting he is endowed with all qualities — beauty, gracious accessibility, loving nature, lordship, good standing, omniscience, and the rest (saundarya-sauśīlya-praṇayitvaaiśvarya-vṛtta-vattva-sarvajñatva-ādi-sarva-guṇa-viśiṣṭa) — still it is not fitting to call off the marriage set in motion here" — [the friend replies:] What other means (upāya) is there? — and, naming a token to which even they would assent, [namely] "that she is fragrant with the cool, lovely tuḻasī," she says [again] that this maiden has united with the Māyap-pirāṉ who stands at Tiruppuliyūr — so she says.
+</details>
 </details>

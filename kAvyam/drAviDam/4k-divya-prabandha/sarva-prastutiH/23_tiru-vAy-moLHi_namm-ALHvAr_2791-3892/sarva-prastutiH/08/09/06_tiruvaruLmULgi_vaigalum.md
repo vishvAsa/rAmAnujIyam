@@ -246,4 +246,9 @@ When asked “How did you know this?” parAnguSa nAyaki‘s friend says,
 - *avan senRu …* – While he has the paramapadham which is hailed in mudhal thiruvandhAdhi 51 “*kalangAp perunagaram*” (paramapadham, the great town, which has no bewilderment) as his audience, he came here and presented himself. There are some areca trees which are said to be “*thiruvaruL kamugu*“. That is, instead of growing with water, they grow by the merciful glance of periya pirAttiyAr and sarvESvaran; the tender-natured parAnguSa nAyaki‘s lips resemble the fruit of such areca trees. Her situation is known from her mouth which is quite beautiful.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திருவருள் மூழ்கி வைகலும் செழுநீர்நிறக் கண்ணபிரான், திருவருள்களும் சேர்ந்தமைக் கடையாளம் திருந்தவுள, திருவருள் அருளால் அவன் சென்று சேர்தண் திருப்புலியூர், திருவருள் கமுகொண் பழத்தது மெல்லியல் செவ்விதழே. Verse. Plunged in [his] sacred grace day by day — of Kaṇṇapirāṉ [Kṛṣṇa] of rich-watered hue — there are perfect tokens (aṭaiyāḷam) that his sacred graces too have joined [with her]: the soft-natured one's red lips are like the fine fruit of the areca that grew by the sacred grace of him who, by [his own] grace, came and reached cool Tiruppuliyūr. Commentary. (திருவருள்) "Might not this fresh bloom (putukkaṇippu) and this wearing of wrought jewels arise [merely] from her [coming of] age (paruva) and from some sportive gesture (līlā-rūpa-ceṣṭā-viśeṣa)? What is the token (aṭaiyāḷam) [to show] that it came from the union she joined with Emperumāṉ of Tiruppuliyūr?" [If it be asked:] Is not her sacred coral [lip] like the fine fruit of the areca that grew by the sacred grace of Emperumāṉ, who entered and stood in that town to give himself (ātma-dāna) to all beings, moving and unmoving (cara-acara)? — so she says.
+</details>
 </details>

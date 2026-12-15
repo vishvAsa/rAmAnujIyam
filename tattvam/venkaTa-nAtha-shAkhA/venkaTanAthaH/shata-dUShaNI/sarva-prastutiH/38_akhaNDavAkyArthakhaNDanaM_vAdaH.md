@@ -269,3 +269,72 @@ title = "38 अखण्डवाक्यार्थखण्डनं वा�
 वत्सकुलजलधिकौस्तुभनृसिंहगुरुसुतेन सिंहदेवेन कृतायांशतदूषणीटीकायाम् अष्टात्रंशो वादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 38 — Refutation of an Absolutely Undivided Sentence-Meaning (*Akhaṇḍavākyārthakhaṇḍanam*)**
+
+**Expanded translation from the Sanskrit**
+
+> ज्ञानानन्दगुणोपेतं ज्ञानानन्दमयं महः ।
+> पायादपायाद्भवतो भवबन्धविधायकात् ॥
+
+May the splendour possessed of the qualities of knowledge and bliss, and replete with knowledge and bliss, protect us from the peril productive of bondage in the world.
+
+> सत्यज्ञानादिभिर्वाक्यैरखण्डं बोध्यमिच्छताम् ।
+> अहङ्करोमि मूर्खाणामहङ्करणखण्डनम् ॥
+
+“I undertake the breaking of the pride of those who insist that sentences beginning ‘truth,’ ‘knowledge,’ and the like convey an absolutely undivided meaning.”
+
+**The opponent's inference.** The proposed inference is: “The sentence whose meaning is disputed communicates an absolutely undivided reality, because it is a sentence of co-reference, like ‘This is that Devadatta.’” What precisely is an *akhaṇḍārtha*, an “undivided meaning”? Does it mean an object **without constituent parts**, one **incapable of division**, an object **without qualifiers**, the **qualified subject alone** without qualifiers, an object **without differences**, one **without positive qualifiers**, one **qualified subject** addressed by several expressions, or something else?
+
+The first two alternatives cannot establish the thesis: the human being Devadatta, offered as the example, is not without limbs and is not incapable of division, nor does the sentence teach those properties. Other examples fail in the same way. If the intended meaning is an object without qualifications, does the sentence **express the absence of qualifications**, or is the object merely **without qualifications in reality**? Under the first version, the allegedly unqualified object is being understood through the further qualification “without qualifications”; the thesis defeats itself. If the opponent says this is merely the object's nature rather than an attribute, the desired conclusion has been reduced to the trivial statement that a sentence conveys an object. Adding another synonym such as “indivisible” does not cure the problem. Under the second version, every sentence about Brahman with qualities would communicate ultimately the same unqualified thing on the opponent's account; the chosen premise “co-referential sentence” would be irrelevant. Likewise sentences such as “Devadatta is dark-skinned and young” ordinarily convey real distinctions without making Devadatta two people.
+
+If the fourth alternative means only that a particular subject is conveyed, that too is uncontroversial. If it means that the qualifiers conveyed by the words are *discarded*, what is the sense of “discarded”? Are the words supposed to **say** that they are discarded, is their absence merely alleged to be true of the object, or are the qualifications altogether outside the act of understanding? If the sentence expresses the discarding of qualifications, it expresses an additional qualification. If the absence of the qualities is only asserted to hold in the object, the earlier objections recur. If no one understands the qualities, that is contrary to the ordinary experience of competent listeners. The expressions “that” and “this” in “This is that Devadatta” do not assert the complete absence of all temporal or contextual features; otherwise the very recognition of an earlier and later presentation would fail.
+
+The fifth alternative, absence of all difference, cannot be deduced from a co-referential sentence either. Difference from falsehood, inertness and limitation may be conveyed by meaningful terms; neither these negations nor absence of difference from everything else is necessarily communicated by “this.” The absence of an intrinsic peer of Brahman is consistent with the genuine presence of various attributes. On the sixth alternative—absence only of **positive** qualities—negative qualifications will still differentiate the object. Why should negations be exempt when they perform the very differentiating function supposedly prohibited? The source illustrates:
+
+> भावो यथा तथाऽभावो निर्विशेषत्वबाधकः ।
+> अबाधकत्वे भावेऽपि बाधकत्वकथा मुधा ॥
+
+“As a positive property, so too its absence conflicts with complete featurelessness. If an absence does not do so, on what grounds is a positive property alone said to do so?”
+
+A qualified unity remains qualified whether the determinations are positive or negative. If the claim is merely that the sentence concerns **one qualified bearer**, the seventh alternative states precisely the realist conclusion: one referent may possess numerous qualities. Under any eighth unspecified alternative, if the meaning exceeds the bare act of mentioning something, some determinate aspect must be admitted; if it does not, the inference is trivial.
+
+**The alleged universal rule fails.** Does the inference refer only to “That thou art” and “Truth, knowledge, infinite Brahman,” or to every sentence of co-reference other than the Devadatta example? If only those two, it is defeated by other co-referential sentences that unmistakably describe qualified objects. If every such sentence, the statement is contradicted directly by sentences such as “Devadatta is dark, young and red-eyed.” The example “This is that Devadatta” offers an apparent need to reconcile two presentations, but no corresponding contradiction is present in “Devadatta is dark.” An inference from *sentencehood* is even broader and therefore more plainly inconclusive. For a collection of words to count as a meaningful sentence, it needs the relevant expectancy, compatibility and proximity; none of these, taken alone, abolishes distinctions.
+
+An alternative inference invokes a **definitional sentence** such as “The moon is that brilliant luminous body.” But a distinguishing mark used to identify an object is itself a feature conveying something about the identified thing. If “brilliant luminosity” is a ground on which the word moon is used, the expression distinguishes the moon from other luminous things and presents a qualified meaning. If it is merely an indicator, the indicator and indicated are still separately grasped and related. If one says “moon” means any light whatsoever, then every light would be the moon; if a specific sort of light is intended, the specificity is just the qualifier which the argument seeks to eliminate. Likewise defining the earth through its possession of scent gives a meaningful differentiation. A sentence that identifies one object through a characteristic has not demonstrated the absence of all characteristics.
+
+The opponent argues that the question “Which among these is the moon?” asks for the **thing itself**, not for its qualities; an answer giving a quality would thus be a different answer to a different question. But an answer that identifies the object by a characteristic answers precisely that question. Without grasping the characteristic, one would not know which object is intended. The qualified object and its differentiating mark are both relevant to the answer. An attempt to discard some word-meanings while retaining others through *jahad-ajahallakṣaṇā*, or to discard all ordinary meanings through *jahallakṣaṇā*, does not establish the original direct assertion. If the words are systematically used through indirect signification, their ordinary significations must first be understood; otherwise the selection of these words rather than unrelated ones is unexplained.
+
+**A counter-inference.** The contested sentence communicates a qualified thing because it is a meaningful sentence, like an accepted ordinary sentence. This accords with ordinary verbal understanding without resorting to a complicated prohibition of qualifications. The opponent might invoke passages calling Brahman without qualities; those are read as negating **defects** and unsuitable material qualities, not every auspicious divine attribute. If different qualifiers are said to entail distinct qualified subjects, what exactly is the step of reasoning? Does each difference of qualities give a difference of their **bearer**, of the **relation** to that bearer, of the **exclusion** of other things, or merely of the **cognition** that apprehends them? None necessarily follows. One Devadatta is young, dark-skinned, and intelligent; distinct qualifications and even distinct relations to qualifications do not make him several men.
+
+A negative restriction may distinguish one feature from another without excluding all other features of the same bearer. Being blue distinguishes a thing from being nonblue, not from simultaneously being a lotus. Otherwise the entirely ordinary sentence “blue lotus” would be self-contradictory. If a single qualifier excluded the object from **every other** qualifier, no second qualifier could ever be sensibly uttered. The opponent's attempt to make the additional terms negate the very qualities they denote is also unnatural: saying “truth” would have to signal the absence of truth, and saying “knowledge” the absence of knowledge. It would be simpler, on the opponent's own hypothesis, to say only “Brahman” and then rely on logic to infer the absence of everything else; but that destroys the proposed special significance of the whole sentence.
+
+If individual words merely awaken recollections of already grasped concepts, the co-referential sentence nonetheless conveys **their relation in one qualified bearer**. If different cognitions of the same object necessarily meant different objects, continued memory, recognition, instruction, dispute and ordinary conversation would become impossible. A memory and a present perception may have differing cognitive modes while remaining about the same thing. Similarly, a subject qualified in several ways is not thereby several subjects.
+
+**Recognition is not a proof of undividedness.** The opponent appeals to the fact that “This is that Devadatta” recognizes one and the same person under two presentations. Yet the recognition is possible precisely because the earlier and later presentations differ in their relation to time, place and prior acquaintance. It adds the meaningful relation of identity across those presentations. To say that the sentence conveys no distinction at all would obliterate what makes recognition different from the bare acquaintance “This is Devadatta.” The intended principal referent remains one person even while that person is understood through distinguishable aspects. The same interpretive principle applies to Upaniṣadic language.
+
+The attempt to read “Truth, knowledge, infinite Brahman” as exclusively **excluding falsehood, inertness and limitation** still concedes intelligible differentiating content. If these negatives were ultimately nothing, they would be incapable of excluding error; if genuine, they qualify Brahman in the relevant way. A sentence that provides a mark of identification has two distinguishable contributions—the thing indicated and the relevant mark—even if these are inseparably related. Such inseparability is not featurelessness.
+
+**Grammar, co-reference, and the whole meaning.** The opponent may say that if the words denote different properties, their grammatical co-reference is violated. But words with distinct grounds of application may refer to **one common substratum**: the same person can be one by reference while different words describe his differing attributes. The contradiction exists only if one first assumes that co-reference requires strict numerical identity of all the meanings of the terms; this is precisely what is disputed. Nor does the realist's account require an independently existent qualification unrelated to its bearer. A true qualifying relationship is enough.
+
+The denial of positive and negative qualifications would also render the conventional account of co-reference itself unusable; one could no longer say what it was about the words that made their common reference intelligible. The opponent's alternative that the words intend a bare object through an implicit procedure is neither demanded by grammar nor supported by the conduct of competent speakers. The source discusses successive further forms of this argument, including the difference between an intended and incidental qualification, and finds that each either tacitly acknowledges a qualified object or takes language away from its observable use.
+
+**The direct testimony of verbal understanding.** Finally, why struggle with competing inferences? When a competent listener hears a sentence such as “Truth, knowledge, infinite Brahman,” a meaning with significant qualifications arises immediately. The same is true of other scriptural sentences describing the Lord. The opponent cannot dismiss that result merely because it conflicts with a theory of ultimate featurelessness, for it would then become possible to deny the qualified meanings of all ordinary sentences by the same device. The relation of sentence to this genuinely experienced verbal cognition is itself a direct basis for the conclusion. Hence the teachings “That thou art” and “Truth, knowledge, infinite Brahman” convey qualified unity, not a featureless meaning.
+
+> इति शतदूषण्यां अखण्डवाक्यार्थखण्डनं अष्टत्रिंशो वादः ॥३८॥
+
+Thus ends the thirty-eighth debate refuting the notion of an absolutely indivisible sentence-meaning.
+
+**Explanation in simpler terms**
+
+The question is what language can communicate when different words describe one thing. “That is this Devadatta” refers to **one person**, but it does not remove his qualities, his history, or the two presentations through which he is recognized. Likewise, “Brahman is truth, knowledge, and infinity” may express genuine facts about **one divine reality**. Deśika analyzes eight meanings of “undivided,” then tests definitions, negations, analogies, and grammatical co-reference. His point is that **one referent does not mean zero distinctions**.
+
+---
+
+---
+</details>
+
+</details>

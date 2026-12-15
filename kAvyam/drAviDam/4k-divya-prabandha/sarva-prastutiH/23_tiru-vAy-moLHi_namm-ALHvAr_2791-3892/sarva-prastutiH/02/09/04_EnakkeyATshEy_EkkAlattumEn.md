@@ -298,4 +298,22 @@ emperumAn says “For you, I cannot do it always”.
 - *siRappE* – It is not required many times; just do it once. Even that, even if you shut the doors and do it to me behind the doors in seclusion without the knowledge of any one else. *siRappu* – ERRam (greatness), that is purushArtham (goal). That you should engage me in the goal that fits my true nature. Three more explanations – *siRappu* means mukthi (liberation), sampath (wealth of kainkaryam) and nanRi (gratitude). mukthi – In this, the liberation I accept from you is placing me exclusively for your service. sampath – the wealth of kainkaryam towards you. nanRi – my gratitude towards you.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எனக்கே யாட்செய் யெக்காலத்து மென்று, என் மனக்கே வந்திடை வீடின்றி மன்னி, தனக்கேயாக வெனைக் கொள்ளுமீதே, எனக்கே கண்ணனை யான்கொள் சிறப்பே. Verse. “Serve me alone, at all times” — [so saying,] coming into my very heart and abiding there without interval or break, that he take me to be for himself alone — this is the singular distinction that I obtain of Kaṇṇaṉ, for me alone. Commentary. (எனக்கே) He instructs the Lord in the manner in which he would have himself made a servant: “Graciously saying with your own lips, ‘Serve me alone at all times,’ and entering my heart and abiding there without leaving it even for a single moment, take me as subordinate (śeṣa) to yourself alone — even as the sacred vestment, the sandal-paste, the sacred garland, and the holy robes you wear are yours alone; this is the singular distinction that I, for me alone, obtain of Kaṇṇaṉ” — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+“At every time serve Me alone,” He came into my heart and remained there without interruption, claiming me entirely for Himself. This and this alone is the special treasure for which I receive my Kṛṣṇa.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The dependence upon the Lord (*pāratantrya*) that is the secret teaching of the Upaniṣads is precisely what he asks the Lord to bestow.
+
+**Vyākhyāna:** “Serve Me alone at every time”: He graciously instructed me so that I might sustain myself, then came into my heart and abided there without interruption. “Taking me for Himself”: As garlands and sandal paste exist for the pleasure of the one they adorn, He takes me as existing exclusively for His sake (*śeṣatva*). This is the unique goal for which I embrace Kṛṣṇa, not an independent pleasure owned by me.
+</details>
 </details>

@@ -890,6 +890,32 @@ There are two interpretations to the first line of the verse – 1) Celestial en
 ई पाशुरमुलोनि मॊदटि वरुसकि रॆंडु विवरणलु उन्नायि – 1) नर (मानवुडु) मरियु नारायण (भगवानुडु) रूपमुलो अवतरिंचिन श्रीमन्नारायणुनि देवलोक वासुलु सहस्र नामालतो कीर्तिंचारु.  2) श्रीवैकुंठंलो उन्न नारायणुडु श्री रामुडिगा नर अवतारमु दाल्चिनंदुकु नित्यसूरुलु सहस्र नामालतो अतडिनि कीर्तिंचारु. अलांटि ओ भगवानुडा! यशोद पिराट्टि निन्नु तन कुमारुडिगा भाविंचिंदि, कानी मा बाधल नुंडि माकु विमुक्ति लभिस्तुंदा? इदि पन्गुनि मासं कनुक, मन्मधुडु वच्चे ई दारिनि मेमु अलंकरिंचामु. कॊंटॆ चेतलतो अल्लरिपॆट्टे ओ श्री महालक्ष्मीपती! मा ई चिन्नि चिन्नि इसुक इळ्लनु कूलगॊट्टडानिकि इटुवैपु रावद्दु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O Nārāyaṇa, the Man whom a thousand names stand praising! If our aunt had not obtained you as her son, our torment would have been spared. Thinking, "This is the season when Kāma comes," we adorned the street-fronts through the days of Paṅkuni. O Śrīdhara who does us mischief, do not come and destroy our little houses.
+
+**English Translation of the Commentary**
+
+**"Praised by a thousand names"** recalls the Sahasranāma and announces the Lord's limitless auspicious qualities. The thousand does not restrict the number; it indicates a plenitude of names through which He is celebrated. The commentary explains that the many names reveal the many forms of His grace, while **Nārāyaṇa** is the principal name that expresses both His relation to all beings and His supremacy.
+
+The phrase **"Nārāyaṇa, the Man" (*nara*)** is used to hold together transcendence and human accessibility. The One established by the Veda as beyond all defect and as the ocean of auspicious qualities has become a boy who can stand in the girls' street. The commentary points to scriptural usage of *nara* and to the Lord's freely assumed human-like form: He is not reduced to an ordinary man; rather, His *saulabhya* is magnified.
+
+**"If our aunt had obtained you as her son..."** means Yaśodā's relation has given Him the freedom of neighborhood intimacy. The girls speak as though this were their misfortune: "Had you not been born so near us, we would not be tormented by your mischief." The complaint is reverse speech. The very accessibility that they blame is what their hearts desire.
+
+The commentary reads **"our torment would be removed"** with the playful double meaning: outwardly, "we would be spared your harassment"; inwardly, "only you can remove the torment caused by separation from you." Thus even their rebuke confesses dependence.
+
+**"Thinking this the season in which Kāma comes"** refers back to the first decad. They had prepared the streets in Paṅkuni for the observance connected with love. They tell Him: "We did not build these houses for your arrival; we were engaged in our own vow." This is deliberate concealment. The very vow was for Him.
+
+He objects, in effect: "If your work was not for Me, why may I not break it?" They answer by calling Him **Śrīdhara** - bearer of Śrī. The name usually announces beneficence, but here they make it ironic: "You who bear the compassionate Lady upon Your chest, why are You doing harm to us?" If He truly carries Śrī, Her mediating compassion should restrain His cruelty. Thus **"mischief-making Śrīdhara"** is a loving accusation intended to awaken His tenderness.
+
+**"Do not come and destroy our little house"**: the little house is literally the girls' sand construction, but the commentary also reads it as their fragile embodied and mental state. Their lives have been painstakingly arranged around Him. If He enters only to disturb and then depart, their condition becomes still less bearable. They therefore ask not that He remain far away, but that His coming be for fulfillment rather than torment.
+
+---
+</details>
 </details>
 ## ०२ इन्ऱुमुऱ्ऱुमुदुहुनोव इरुन्दिऴैत्तविच्चिऱ्ऱिलै
 
@@ -1596,6 +1622,32 @@ Fulfil our desire of enjoying the little house which we have built staying in th
 
 मेमु मा नडुमुलु नॆप्पॆट्टेला श्रमिंचि निर्मिंचुकुन्न ई गूळ्ळनि कदिलिंचकुंडा, ऒके चोटने उंडि आस्वादिंचि मा कोरिकनु नॆरवेर्चुमु. प्रळय समयंलो पसिकंदु रूपमु दाल्चि लेत मर्रि आकुपै पडुन्डॆ ओ भगवानुडा! मा कारणभूतुडवु अयिन ओ भगवानुडा! सर्व वेळला नी पट्ल माकु भक्ति उंडक पोवडानिकि कारणं मा पापमुलु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+All day today we sat working until our backs ached to make this little house. Look at it properly with your eyes and calm the longing we have taken upon ourselves. O our First Cause, who once became an infant and slept upon the banyan leaf! If compassion never rises in you toward us, that must be the fruit of our own sin.
+
+**English Translation of the Commentary**
+
+The girls show Him the labor embodied in the little house. **"All day"** is described in the commentary as feeling like an immeasurably long time because of their absorption. They sat, bent over the sand, until their backs hurt. The detail establishes both childish play and real effort.
+
+**"Look at it well with your eyes"**: they ask Him to do the smallest thing - appreciate what they have made. For those in love, even the beloved's glance is a great reward. The request also echoes the first decad's prayer for His favorable look. If He truly looks upon them, their inward desire will be cooled.
+
+**"Calm the longing we possess"** exposes what the sand-house complaint has been hiding. The real pain is *ārva*, yearning for Him. The construction is only a pretext that enables them to ask for a glance without openly begging for embrace.
+
+They then remind Him of the cosmic dissolution: **"You once became an infant and slept on the banyan leaf."** At the end of the universe He preserved all worlds within Himself while assuming the astonishing form of a child upon a tiny leaf. The commentary stresses the paradox: the sustainer of everything made Himself small, displaying inconceivable *saulabhya*.
+
+**"Our First Cause"** means He is the source, support, and continued existence of the girls themselves. If their very being comes from Him, it is unreasonable that He should be indifferent to the distress of what belongs to Him.
+
+Yet they add, **"If compassion does not arise, it is our sin."** The Lord is by nature compassionate; therefore the girls refuse, at the final level, to make cruelty His intrinsic fault. If His compassion seems blocked, the defect must lie in their own karmic obstruction. This is not a retreat from their loving accusation but a deeper expression of dependence: even while wounded, they preserve the truth of His auspicious nature.
+
+The commentary compares this to Śrī's own grief in sacred narrative: even those intimately united with the Lord can experience the appearance of separation because of the divine play, without any true defect in Him. Āṇḍāḷ's voice participates in that paradox.
+
+---
 </details>
 </details>
 ## ०३ कुण्डुनीरुऱैकोळरी मदयानैकोळ्
@@ -2419,6 +2471,34 @@ Oh one who is lying in the deep ocean of deluge like a powerful lion! Oh one who
 महा शक्तिवंतमैन सिंहं वलॆ लोतैन महा प्रळय सागरमुलो शयनिंचि उन्नवाडा! गजेंद्रुडि (एनुगु) दुःख निवारण चेसिन वाडा! निन्नु चूसिन तर्वात निन्नु कोरुतुन्न मम्मल्नि बाधिंचवद्दु. मेमु ई चिन्नि इळ्लनु गाजुलु धरिंचिन चेतुलतो ऎंतो श्रमिंचि ऒंड्रु मट्टितो निर्मिंचामु. क्षीरसागर तरंगालु नी दिव्य शय्यगा उन्न ओ भगवानुडा! इटुवैपु वच्चि मा ई चिन्न इसुक इळ्लनु नाशनं चेयवद्दु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O mighty lion who dwells in the deep waters! O you who released the elephant from its terrible seizure! Do not torment us, who become mad with love merely on seeing you, by casting sidelong glances. We strained our bracelet-wearing hands sifting the fine sand of the river-bed. O you who recline upon the clear-waved ocean, do not come and destroy our little house.
+
+**English Translation of the Commentary**
+
+**"Mighty lion dwelling in the deep waters"** joins power with repose. The Lord who reclines in the great ocean is no passive sleeper; He is like a lion, supreme and unopposed. The commentary hears in the phrase both the Ocean-reclining Lord and the heroic protector.
+
+**"You who freed the rutting elephant from its seizure"** refers to Gajendra. The elephant was caught and cried out; the Lord came solely because of dependence and distress. The girls make the precedent into an argument: "You rushed to one who suffered in water. We suffer before You now. Why do You not show the same protecting nature?"
+
+**"We become mad with love on seeing You."** Their condition is *ananya-bhogyatva*, *ananya-śeṣatva*, and *ananya-śaraṇatva* made emotional: they have no satisfying object, master, or refuge apart from Him. Therefore His beauty does not merely please; it overwhelms.
+
+The Lord, delighted by their love, looks from the corner of His eye. But they protest: **"Do not torment us with sidelong glances."** Such glances are especially powerful in bridal play. A full glance might grant reassurance; a teasing side-glance increases the fever. The commentary asks whether His eyes, which should be instruments of grace, have become weapons against the helpless.
+
+They then describe their labor: they sought the **fine sand of the river bed**, selected and sifted it, and worked with hands whose bracelets have grown loose under the stress of longing. The loose bracelets are themselves a traditional sign of emaciation in separation.
+
+The commentary notes the distributive force of their speech: each girl feels as though all the labor belonged to her alone. Pain and effort are intensely personal even when the play is communal.
+
+**"You who recline on the clear-waved ocean"** again reminds Him of His chosen place of accessibility for the sake of devotees. If His ocean-reclining state exists so that sages and gods may approach Him, why should the same Lord be useless to these girls standing directly before Him?
+
+Hence **"do not destroy our little house."** The appeal is: "Do not turn the very accessibility by which You save others into a new source of pain for us."
+
+---
+</details>
 </details>
 ## ०४ पॆय्युमामुहिल् पोल्
 
@@ -3205,6 +3285,32 @@ Oh one who has the divine complexion of a dark cloud which is pouring rain! Is y
 वर्षान्नि कुरिपिंचे मेघ वर्णमुतो उन्न ओ भगवानुडा! नी लीललतो मम्मुलनु मैमरपिंचि मुग्दुलनु चेसे नी दिव्य मुखमु ऎदैना माय मंदु लांटिदा? ऎर्रटि तामर कलुवललांटि दिव्य नेत्रमुलु कलवाडा! “वीळ्ळु तक्कुवैन वाळ्ळु” अनि नीवु अंटावेमोननि भयंतो निन्नु बाध पॆट्टकूडदनि मेमु निन्नु एमी अनडं लेदु. मा ई चिन्नि गूळ्ळनु पडगॊट्टि चॆल्लाचॆदरु चेयवद्दु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O you whose color is like a great rain-cloud! Your words and deeds inflame our infatuation and bewilder us. Is your face itself some magical spell? Because we are only frail young girls we will not speak words that truly hurt you. O red-lotus-eyed One, do not come and destroy our little house.
+
+**English Translation of the Commentary**
+
+The **rain-cloud color** again signifies the dark body that cools, nourishes, and attracts. Yet the one whose color should relieve heat has become the cause of love's fever.
+
+**"Your speech and your actions"**: everything about Kṛṣṇa is coordinated toward conquest. His words tease, reassure, deceive, and charm; His acts display strength, intimacy, and deliberate mischief. The girls cannot isolate a safe feature of Him.
+
+Hence **"Is Your face a magical mantra?"** It seems to contain a spell that makes them lose self-command. The commentary treats *māyā-mantra* not as an accusation of false divinity but as praise of incomprehensible attractiveness. His face accomplishes what ordinary magic only pretends to do: it takes possession of the mind.
+
+The girls say, **"We are frail girls; we will not say things that pain You."** They have abundant grounds for complaint, and the commentary imagines that if they stated all His faults in this play He Himself might be embarrassed. Yet love restrains their anger. They would rather suffer than seriously wound Him.
+
+This restraint exposes the asymmetry of the quarrel: He can break their houses because He knows their hearts; they cannot break His heart because their own nature will not permit it. Even their rebuke is a form of service.
+
+**"Red-lotus-eyed One"**: at the moment they say they will not hurt Him, His lotus eyes come before them. The beauty that caused the complaint immediately cancels the capacity for anger. The commentary presents this as a recurrent movement: they decide to resist, see His face or eyes, and melt again.
+
+So the repeated refrain **"do not destroy our little house"** becomes more tender than juridical. They are asking Him to spare the fragile form in which their love has temporarily found expression.
+
+---
+</details>
 </details>
 ## ०५ वॆळ्ळैनुण् मणऱ्
 
@@ -3455,6 +3561,32 @@ Oh mAdhava who has deceptive activites! Oh kESava! We have built these sieved, b
 माय लीललु चेसे ओ माधवा! ओ केशवा! वीधिलो अंदरू आश्चर्यपोयेला जल्लिंचिन चक्कटि तॆल्ल इसुकतो अंदमैन ई चिन्नि गूळ्ळनि कट्टामु. नीवु वीटिनि कूल्चेसिना मा मनसुलु मात्रमे विरिगि करिगिपोतायि, कानी मीपै माकु कॊंचॆं कूडा कोपं रादु. नी आ दिव्य मुखंलो कळ्ळु लेवा? आ कळ्ळतो नीवे चूडु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+With fine white sand we sifted and made little houses of wondrous form in the street. Even if you destroy the lovely design we have made, our hearts only run toward you and melt; we have not even a trace of anger. O deceitful Mādhava! O Kēsava! Are those not the eyes upon your very face?
+
+**English Translation of the Commentary**
+
+The girls emphasize the beauty of what He destroys. The sand is **white**, **fine**, and carefully sifted; the structures are **vicitra**, astonishing in design. They made them in the public street so that those who passed might delight in them. Destroying such work would ordinarily provoke anger.
+
+But they confess: **"Even if You destroy it, our hearts run toward You and melt."** The commentary takes *uḷḷam ōḍi urukal* literally as the mind rushing out of their control toward Him and dissolving. His *sauśīlya* and other qualities have seized the very faculty with which they might have judged Him.
+
+**"We have no anger at all."** The word *urōṭam* is explained as a transformation of anger or resentment. They cannot manufacture it. Their inability to be angry is one of the strongest signs of total attraction.
+
+Seeing their helplessness, the Lord may become bolder. So they try another tactic: **"O deceitful Mādhava!"** He is *Mādhava*, Lord of Śrī, but they call Him deceitful because He uses the very presence of Śrī and His own charm to overcome resistance. The commentary compares this to His famous divine stratagems, including the deception of Mahābali: His "deceit" is the strategy by which He takes possession of what already belongs to Him.
+
+**"O Kēsava"** recalls His beautiful hair and also His lordly name. They address Him more intimately precisely when pretending to rebuke.
+
+**"Are those not the eyes on Your face?"** Their meaning is: "If Your eyes really belong to that face, can they look upon our suffering and permit this?" Or, "How can we be angry when those eyes are there?" The commentary holds both tones together. The eyes both cause their defeat and ought, by their compassionate nature, to relieve it.
+
+The pāsuram therefore describes the collapse of opposition. The more He breaks, the more they melt; the more they try to accuse, the more His face overwhelms them.
+
+---
+</details>
 </details>
 ## ०६ मुऱ्ऱिलाद पिळ्ळैहळोम्
 
@@ -3685,6 +3817,30 @@ Oh warrior who built a dam across the ocean, destroyed the entire clan of demons
 
 महा समुद्रंपै आनकट्ट कट्टिन ओ धीरुडा! लंका नगरान्नि युद्दरंगंगा मार्चि राक्षस वंशान्नि मॊत्तं नाशनं चेसिन ओ योधुडा! इंका स्थनालु ऎदगनि चिन्नारुलमु मेमु. मेमु कट्टिन ई चिन्नि गूळ्ळनि नीवु कूल्चिवेयडंलो अंतरार्थमु एदो उंदि. मेमु आ अर्थान्नि इंका अर्थमु चेसुकोलेदु. मम्मल्नि इब्बंदि पॆट्टॊद्दु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+We are immature children; our breasts have not yet fully developed. Day after day you make our little houses your pretext and insist upon troubling us, but we have not learned that game. O heroic One who dammed the ocean, utterly destroyed the clans of rākṣasas, and made Laṅkā a field of battle, do not torment us.
+
+**English Translation of the Commentary**
+
+The girls now plead **immaturity**. "We are not fully grown; our breasts have not developed." The literal claim fits the cowherd-girl role, but the commentary also hears a tactical refusal: "We are not ready for the sort of intimate contest You are trying to begin."
+
+They accuse Him of using the **little house as a pretext**. He repeatedly returns, touches, kicks, and breaks the structures so that He can remain near them. They understand the intention but pretend not to understand the game.
+
+**"We have not learned this"** means they claim no training in the erotic sport into which He is drawing them. The very denial reveals awareness. Their speech protects feminine reserve while leaving the door open to His initiative.
+
+To check His boldness they call Him **the Hero who dammed the sea**. Rāma built the causeway across the southern ocean and destroyed the rākṣasa hosts. The commentary lingers on the greatness of that act: a deed that had never before been accomplished, undertaken to recover Sītā and uphold dharma.
+
+**"You made Laṅkā a battlefield."** Against mighty enemies He displayed valor. The girls ask why such *śaurya* is now turned upon defenseless children. "The heroism by which You overcame those who opposed You - must it be exercised against us, who are wholly favorable to You?"
+
+The rhetorical contrast is theological. The Lord's strength exists for the removal of obstacles and protection of the dependent. If the same strength appears as torment toward an *anukūla* devotee, something is inverted. Their plea asks Him to let His heroic nature resume its proper protective direction.
+
+---
 </details>
 </details>
 ## ०७ पेदनन् गऱि
@@ -3928,6 +4084,32 @@ If you speak these words with those who are experts in knowing the different way
 
 नीवु माट्लाडे रक रकाल माटलनु अर्थमु चेसुकोगलिगे वारितो ई माटलु माट्लाडिते, अदि नीकु बागुंटुंदि. मा लांटि अमायकुलैन अम्मायिलनु इब्बंदि पॆडिते नीकु वच्चे लाभमेमिटि?  सागर वर्णं कलिगि उन्नवाडा! महासमुद्रंपै आनकट्ट निर्मिंचिन ओ धीरुडा! मी दिव्य पत्नुलपै आन चेस्तुन्नामु, इक्कडिकि वच्चि मा ई चिन्नि गूळ्लनु कूल्चवद्दु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+If you spoke these things with women who properly understand their distinctions, it would be exceedingly delightful. What benefit is there in tormenting us children who know nothing at all? O One whose color is that of the surging ocean! Surrounded by your brides, you repaired the bridge of Setu; do not come and destroy our little house.
+
+**English Translation of the Commentary**
+
+**"Those who know the distinctions well"** are mature women who understand the shades, conventions, and hidden intentions of love-speech. With them, such teasing would have **great sweetness**. The girls claim they lack that competence.
+
+The commentary notes the cleverness: they are in fact producing extremely sophisticated loving speech while insisting they know nothing. Their very sentence proves that they understand the distinction they deny. This is bridal modesty expressed as argument.
+
+**"What profit is there in tormenting children who know nothing?"** Even if He seeks victory, victory over the inexperienced would bring no glory. If He wants the joy of reciprocal repartee, He should seek those able to answer. Thus either motive for His mischief is undermined.
+
+**"Ocean-hued One"** once more brings His beauty into the accusation. The surging ocean suggests depth and irresistible movement; their own minds surge toward Him in the same way.
+
+The phrase **"with Your brides surrounding You"** recalls His countless divine consorts and the abundance of those already fit to enjoy His company. "If You seek bridal play, You are not lacking partners; why pick on us?"
+
+**"You repaired Setubandha"** refers again to the Rāma incarnation. The commentary contrasts the arduous causeway, built with the service of the vānaras, with the tiny sand-house. He took immense care to establish that bridge; why does He take pleasure in destroying theirs?
+
+The word *tiruttināy* - "you set right, constructed, repaired" - is turned against Him: "You are famous for building a bridge; do not become famous for breaking the little work of girls who have no quarrel with You."
+
+---
 </details>
 </details>
 
@@ -4175,6 +4357,30 @@ Oh emperumAn who is holding the radiant divine disc on your divine hand! Oh one 
 
 नी दिव्य हस्तमुलो दिव्य तेजोमयमैन चक्रान्नि धरिंचिन ओ भगवानुडा! महा सागर स्वरूपुडा! गुंड्रपु मट्टि कुंडलु, वरि पॊट्टु, इसुकतो कट्टिन ई चिन्नि चिन्नि इळ्लनु पदेपदे नाशनं चेयडं वल्ल नीकु एमिटि लाभं? नी चेतितो ताकि, नी पादालतो तन्नि इब्बंदि पॆट्टकु. मनस्सु चेदुगा उन्नप्पुडु, चक्कॆर कूडा चेदुगा अनिपिस्तुंदनि नीकु तॆलियदा?
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+With our little round-mouthed pots, tiny winnowing trays, and sand we play as we please. What benefit is there in ruining our little houses? Do not touch us, kick them, and torment us, O you who hold the radiant discus in your hand! O Ocean-hued One, do you not know the pain caused even when one is bound and struck by a hand?
+
+**English Translation of the Commentary**
+
+The commentary carefully glosses the girls' **small utensils**: a little pot with a rounded mouth, a tiny winnowing tray, and the sand that serves as their building material. These childish objects heighten the mismatch between the Lord's cosmic majesty and His present opponent.
+
+**"We play as we please"**: the girls are engaged in harmless *līlā*. Their play does not obstruct Him. Therefore **"What benefit is there in destroying it?"** There is no dharmic, protective, or royal purpose that could justify the act. The only answer is that He wants contact with them.
+
+They expose the escalation: **"Do not touch, kick, and torment."** He first touches the little house, then kicks it, then uses bodily proximity to provoke them. The commentary plays with the ambiguity between His foot striking the sand and His body entering their sphere.
+
+They call Him **bearer of the radiant discus**. The discus belongs against enemies. "Is the weapon-bearing Lord of the universe now displaying His power against little girls?" The rebuke again redirects His strength from harassment to protection.
+
+The final line is difficult in the damaged transcript, but the commentary's sense is clear: even a creature that is bound and struck experiences pain; surely the Lord knows this. A traditional illustration recalls His own experiences of embodied play - including the apparently painful acts connected with Pūtanā or other episodes - to say, "You know what touch and bodily pain are; why inflict them carelessly?"
+
+**"Ocean-hued One"** softens the charge. They cannot finish a rebuke without remembering His beauty. The movement from complaint to visual delight is itself the rhythm of the decad.
+
+---
 </details>
 </details>
 
@@ -4435,6 +4641,36 @@ Oh gOvindha! Oh one who measured the entire earth with one foot and stretched th
 
 ओ गोविंदा! नी ऒक्क पादमुतो मॊत्तं भूमिनि कॊलिचि, रॆंडव पादान्नि आकाशान्नि, आ पै लोकालन्निंटिनी कॊलिचिनवाडा! नीवु  मा पॆरट्लोकि वच्चि, चिरुनव्वुतो उन्न  नी दिव्य मुखारविंदान्नि माकु चूपिंचि, मा हृदयालनु कॊल्लकॊट्टि दानितो पाटु मा ई चिन्नि चिन्नि इळ्लनु पडवेस्तावा? आपै दग्गरकु वच्चि मम्मल्नि आलिंगनं चेसुकुंटे, जनालु एमि अंटारु?
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Entering through the courtyard, showing us your face and giving that slight smile, are you entitled, O Govinda, to destroy both our little house and our minds? You once strode over the whole earth and grew until you measured the heavens. If you seize us and join body to body, what will those standing on this side say?
+
+**English Translation of the Commentary**
+
+The girls retreat to an enclosed place, thinking they can escape Him. The Lord, however, **enters through the courtyard**. The commentary describes their attempted collective strategy: "Let us all hide together where He cannot separately trouble us." But He finds them even there.
+
+Then He **shows His face**. This is the decisive weapon. They had tried to remain angry by avoiding Him; once His face appears, resistance collapses.
+
+He adds a **small smile** (*pun-muṟuval*). The smile is not broad laughter but a slight knowing curve that tells them He understands their strategy and their hidden love. The commentary emphasizes the power of this subtle expression: He does not need argument or force.
+
+Hence they say, **"Will You destroy our minds along with the little house?"** The sand structure can be rebuilt. Their *cintai*, once shattered and taken by Him, cannot be recovered. His real trespass is into consciousness.
+
+They call Him **Govinda**, the accessible protector, so that the name itself becomes a reproach: "Is this how the protector treats those who belong to Him?"
+
+**"You measured earth and heaven"** recalls Trivikrama. At that time He seized all worlds by right, extending His body beyond every limit. The girls imply that the same all-possessing nature is now focused upon them. He is not content with the little house; He wants their bodies and minds.
+
+Then comes the openly bridal line: **"If You seize us and make a bodily union, what will those standing nearby say?"** The commentary reads *mey-p-piṇakku* as bodily conjunction so close that two bodies appear as one. Their objection is not inner unwillingness but **public propriety**. Others are present.
+
+This explains the entire playful resistance. Their shame is not refusal of Him; it is concern for the convention proper to unmarried cowherd maidens. They effectively say, "If You insist on this before everyone, what reputation will remain for us - or for You?"
+
+The commentary explores several alternatives. Some teachers emphasize the shame of onlookers; others read the line as a challenge to His celebrated power: the One who measured the universe ought to know how to bring about union without placing His beloved in public embarrassment. In either case, the pāsuram moves from indirect complaint to nearly explicit acknowledgment of the desired embrace.
+
+---
 </details>
 </details>
 ## १० शीतैवायमुदमुण्डाय् ऎङ्गळ्
@@ -4717,6 +4953,58 @@ Oh one who drank the nectar of sIthAppirAtti’s lips! The little cowherd girls,
 
 वीधिलो आडुकुंटुन्न आ चिन्न गोपिकलु ऎंपॆरुमानुडितो “सीता पिराट्टि अधरामृतान्नि तागिनवाडा! मा ई चिन्न इळ्लनु पडगॊट्टवद्दु” अनि प्रार्थिंचारु. वेदालकु अनुगुणंगा नडुचुकुने श्री विल्लिपुत्तूर्कि नायाकुडैन पॆरियाळ्वार्ल कुमार्तॆ आंडाळ् रचिंचिन ई पदि पाशुरालनु पठिंचि आ पदालनु ग्रहिंचिनवारु ऎटुवंटि लोटु लेकुंडा श्रीवैकुंठं चेरुकुंटारु.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+"O you who drank the nectar of Sītā's mouth, do not destroy our little house!" - such are the childlike words of the cowherd girls playing in the street. Kōtai, daughter of Viṭṭucittan, lord of Villiputtūr where those whose vocation is the Veda flourish, uttered them in Tamil. Those who master that Tamil will reach Vaikuṇṭha without deficiency.
+
+**English Translation of the Commentary**
+
+The decad ends by revealing the deeper identity behind the play. **"You who drank the nectar of Sītā's mouth"** identifies Kṛṣṇa with Rāma, the one Supreme Lord across incarnations. The commentary understands the phrase through the intimacy of the divine couple: He knows the sweetness of the mouth of the supreme heroine Sītā; therefore He should understand the delicacy of the girls' love and not merely torment them.
+
+The reference also invokes Sītā's *puruṣakāra*, her compassionate mediation. The commentary recalls episodes in which Sītā protects even offenders, looks graciously upon those who seek refuge, and prevents the Lord's justice from falling without mercy. The surviving Sanskrit citations in this section are damaged, but their stated purport is clear: Sītā receives the distressed, mitigates severe punishment, and recommends the surrendered to Rāma. Therefore the girls effectively say, "You have tasted the grace embodied in Sītā; act now in accord with that grace."
+
+The commentary even recalls the traditional story of the **pigeon and dove**, where one who has sought refuge is protected despite the cost. The Lord, who teaches and embodies refuge-protection, should not fail those who stand helpless before Him.
+
+**"Do not destroy our little house"** consequently expands beyond the sand-building. The girls ask Him not to delay the manifestation of their true nature and the uninterrupted service for which they long. Destroying their fragile worldly play is acceptable only if He replaces it with enduring possession by Himself; mere disturbance followed by withdrawal is what they reject.
+
+**"The childlike words of the cowherd girls playing in the street"**: Āṇḍāḷ deliberately imitates their speech. The commentary stresses that the incompleteness or childishness is part of the dramatic mode. Beneath it lies exact knowledge of dependence and divine love.
+
+**Villiputtūr** is characterized by those whose mouth is occupied with the Veda and whose life is disciplined by Vedic practice. The source cites a Sanskrit verse, partly damaged, whose sense praises brahmins grounded in Veda, knowledge, and supreme dharma. The point is that Āṇḍāḷ's ecstatic cowherd speech arises not outside the Vedic tradition but at the heart of a community saturated with it.
+
+**Viṭṭucittan**, Periyāḻvār, is the pre-eminent teacher and leader of that sacred town, firm in paramaikāntya. Kōtai is his divine daughter and naturally reproduces, through *anukāra*, the speech and dispositions of the cowherd maidens.
+
+**"Those who master the Tamil from Kōtai's mouth"** receive more than poetry. Her mouth has joined Vedic truth to direct emotional experience. The commentary calls the Tamil a Drāviḍa-Vedānta-like revelation of dependence and service.
+
+They will reach **Vaikuṇṭha without deficiency** - without obstruction, incompleteness, or loss of the desired service. The fruit is the Lord's own eternal realm and uninterrupted *kainkarya*.
+
+**Concluding Note to the Second Tirumoḻi**
+
+The decad begins with the Supreme Nārāyaṇa of a thousand names and ends with His identity as Rāma, beloved of Sītā. Between those poles the transcendent Lord becomes a mischievous cowherd boy who breaks sand-houses, steals glances, smiles, touches, and finally presses toward embrace. This is not reduction of divinity but the full manifestation of *saulabhya*.
+
+The girls' resistance is likewise not rejection. They hide desire under complaint in order to preserve feminine reserve and intensify reciprocal play. Each accusation ultimately turns into praise; every appeal not to destroy the little house becomes an appeal not to destroy their minds through unfulfilled love.
+
+The commentary closes with salutations to the Āḻvārs, Emberumānār, and Śrī Parakāla Mahādeśika.
+
+**Thus ends the commentary on the Second Tirumoḻi, Nāmam Āyiram.**
+
+# Third Tirumoḻi — **Kōḻi Aḻaippatan Muṉṉam** (524–533)
+
+**Avatārikā**
+
+In the preceding tirumoḻi, the Lord came among the girls and destroyed the little sand-houses they had built. The commentary now describes a still more intimate episode. The girls reason among themselves: if they remain where Kṛṣṇa can find them, their agitation will only increase. Contact with Him brings delight, but when that contact is broken the pain of separation becomes even sharper. They therefore decide to go very early, before anyone else is awake, to a pond unknown to Him. They will go separately, by hidden ways, so that He cannot discover their plan.
+
+But the One who indwells all hearts knows their resolve before they act upon it. Delighted by their attempt to evade Him and desiring to show how completely their minds belong to Him, He follows. His dark body blends with the darkness. The girls remove their ornaments and outer garments on the bank and enter the water. Kṛṣṇa gathers the garments, climbs a kuruntu tree, and waits above them. When they discover what has happened, they are seized at once by embarrassment, anger, longing, and delight. Some plead with Him, some threaten Him, some reproach Yaśodā for allowing such a boy to roam freely, and some appeal to His heroic deeds as proof that conduct so petty is unworthy of Him. He remains unmoved until their supplication has ripened.
+
+The commentary insists that the episode is not to be read merely as ordinary erotic sport. For the devotees of the Lord it is an *anyāpadeśa*, an indirect representation of the soul’s relation to Him. Their nakedness signifies the removal of every independent support and every false ornament. The clothing they ask Him to return is compared to the soul’s proper divine adornment—knowledge, service, and the modes by which the self can stand before the Lord in its true nature. Their repeated folded-hands and entreaties represent *añjali* and prayer, universally accessible means of supplication. Scripture declares the greatness of *añjali* as the supreme gesture of appeal; what is sportive and secret for the gopīs becomes instruction for later devotees.
+
+Thus the commentary distinguishes two levels. For the cowherd girls there is literal Kṛṣṇa-sport, conducted under the special conditions of their divine love; for us there is the spiritual teaching that the embodied self, stripped of claims of autonomy, has no refuge except Him and begs from Him the restoration of the state fit for service. This is the sense in which the repeated requests—“give us the cloth,” “command the garment to be given,” “return our clothing”—are taken as prayers for the Lord to remove what obstructs the soul’s proper nature.
+
+---
 </details>
 </details>
 

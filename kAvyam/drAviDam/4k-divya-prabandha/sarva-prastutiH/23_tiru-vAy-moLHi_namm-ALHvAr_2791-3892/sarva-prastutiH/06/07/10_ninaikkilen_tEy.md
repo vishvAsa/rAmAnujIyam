@@ -272,4 +272,9 @@ See nampiLLai‘s vyAkyAnam.
 - *sella vaiththanaLE* – Two explanations – a) she placed her heart in going there, b) she went there to be seen by all of us. That is – a) she set out to go there; b) as she reached there, not to return, she made us also reach there.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நினைக்கிலேன் தெய்வங்காள்! நெடுங்கணிளமான் இனிப்போய் அனைத்துலகுமுடைய அரவிந்தலோசனனை தினைத்தனையும் விடாள் அவன்சேர் திருக்கோளூர்க்கே மனைக்கு வான்பழியும் நினையாள் செல்ல வைத்தனளே. Verse. I cannot [bear to] think [of it], O [you] gods! The long-eyed young doe — having gone, now — the lotus-eyed one (aravinda-locana) who possesses all the worlds, she will not let go [of him even] a millet-grain's [worth]; to Tirukkōḷūr where he abides, not thinking [even] of the great blame [it brings] upon [her] house, she has set [herself] to go! Commentary. (நினைக்கிலேன்) The long-eyed young doe, who cannot sustain herself (dhāraṇa) [for even] a single moment (kṣaṇa-mātra) without beholding the sacred eyes of him who, by the beauty of his sacred eyes, vanquishes all the worlds and makes [them his] servants — not thinking a whit that this [is] a blame [upon her] house (kuṭi-paḻi), has gone and entered Tirukkōḷūr where he abides. The excess of anguish (vyasanātiśaya) [of me,] parted from her, cannot [even] be thought [of] — [so] saying, and, [in] the extremity of her own helplessness (taṉ-ceyalaṟuti), she cries out [again], “O [you] gods!” — so she says.
+</details>
 </details>

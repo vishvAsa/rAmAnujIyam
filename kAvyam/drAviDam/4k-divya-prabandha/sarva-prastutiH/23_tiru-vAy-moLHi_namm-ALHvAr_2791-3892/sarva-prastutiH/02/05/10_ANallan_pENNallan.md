@@ -329,4 +329,22 @@ See nampiLLai‘s vyAkyAnam.
 - *kONai peridhu …* – To speak about sarvESvaran‘s nature of revealing so much to me, is very difficult.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆணல்லன் பெண்ணல்லன் அல்லா அலியுமல்லன், காணலுமாகான் உளனல்லன் இல்லையல்லன், பேணுங்கால் பேணுமுருவாகும் அல்லனுமாம், கோணை பெரிதுடைத்தெம் பெம்மானைக் கூறுதலே. Verse. He is not male, not female, nor is he a neuter that is neither; he cannot merely be seen; he is not [simply said to] exist, nor is he non-existent; when one cherishes him, he becomes the very form one cherishes, and yet he is [also] not [bound to it]. To speak of our Lord is a thing full of great crookedness [defying straight description]. Commentary. (ஆணல்லன்) Since he is dissimilar in kind to all things — male, female, neuter, and the rest — he is beyond the reach (agocara) of the means of knowledge (pramāṇa) that apply to those; and yet he is accessible to those who resort to him (āśrita-sulabha), possessing divine forms and deeds conformable to their wish (vivakṣānuguṇa), while being hard to attain (durlabha) for the unresorting. This quality by which he mingled with me is beyond all telling; and yet it is not possible to leave it untold — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He is not a male, nor female, nor a being of neither sex. He cannot be seen; He is not simply existent nor nonexistent. For those who love Him He becomes the form they cherish—and also is beyond it. How difficult it is to speak of our Lord!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** After declaring His distinction from male, female, neuter and every other worldly category, he says that union with so extraordinary a Lord cannot be fully described.
+
+**Vyākhyāna:** “Not man, not woman, not neuter”: He is unlike all such worldly entities. Women and neuters are explicitly mentioned, though His difference from men has already been stated, in order to show that men are no more like Him than the other two categories. “Cannot be seen”: He is not knowable through the same means of knowledge as these things; He is hard for those who do not seek Him, but readily accessible to those who do. If His worshippers think, “Let this be the form in which He appears to us,” He accepts that very form. Even in such a form He remains beyond the reach of those who have not sought Him. Attempting to describe how this Lord has mingled with me is therefore an undertaking of great difficulty, full of irregularity and bewilderment. The denials of existence and nonexistence do not deny His own real being, but worldly modes of characterizing it.
+</details>
 </details>

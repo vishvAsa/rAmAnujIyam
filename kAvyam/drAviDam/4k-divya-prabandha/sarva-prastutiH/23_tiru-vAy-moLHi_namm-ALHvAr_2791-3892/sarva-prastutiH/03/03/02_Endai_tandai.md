@@ -325,4 +325,38 @@ emperumAn is the primary relative in our ancestral chain; he is worshipped by t
 मन पूर्वीकुल अविछिन्नमैन परंपरलो ऎंबॆरुमान् प्रथमुडु; पुष्पमंडमु अनि पिलुवबडे तिरुमललो विकसिंचिन आ पुष्पालतो विश्वक्सेनुनितो पाटु अतडिनि नित्यसूरुलंदरू नित्यमू सेविस्तारु; अंतुलेनि कल्याण गुणालतो नल्लनि अतिसुंदर स्वरूपमुतो तिरुमललो निवासुडै उन्नाडु आ सर्वाधिकारुडु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Prior even to my Father, and his father, and his father's father; who, together with the celestials and the king of the celestials, rejoices in the flower-strewn Tiruvēṅkaṭam — the dark-hued Lord of endless glory. Commentary. (Entai tantai) If it be said, “Is not the supreme goal for all to go to the Sacred Land and render service to the Lord there?” — the reply: even the eternally perfected beings (nitya-siddha-puruṣa) in the Sacred Land, caught within the qualities of the Lord of Tiruvēṅkaṭam, come and render service at his very feet [here]. Therefore, to render service to the Lord of Tiruvēṅkaṭam — who, by his boundless auspicious qualities, made me a servant to his servants — this alone is our supreme goal (paramaprāpya). We must render service to him; come! — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+எந்தைதந்தைதந்தை தந்தைதந்தைக்கும்
+முந்தை* வானவர் வானவர்கோனொடும்*
+சிந்துபூமகிழும் திருவேங்கடத்து*
+அந்தமில்புகழ்க் காரெழிலண்ணலே.
+
+**IAST-style transliteration**
+
+entaitantaitantai tantaitantaikkum
+muntai* vāṉavar vāṉavarkōṉoṭum*
+cintupūmakiḻum tiruvēṅkaṭattu*
+antamilpukaḻk kāreḻilaṇṇalē.
+
+**English translation of the pāsuram**
+
+The beautiful, dark-cloud-hued Lord of endless fame dwells in Tiruvēṅkaṭam, where the immortals together with their king joyfully scatter flowers. He is the master of the immortals and of the master of immortals; he is the Lord of my father, my father’s father, and of every father before them.
+
+**English translation of the commentary — Avatārikā**
+
+One might say that the highest goal for everyone is service to the Lord in the supreme abode. But the Lord of Tiruvēṅkaṭam possesses endless beauty, gracious disposition, and other virtues that even the eternal dwellers of the supreme abode long to enjoy. He has made me his utterly dependent servant; therefore I must render him every sort of service.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The immortals with their leader”: the eternally free beings together with Śrī Viṣvaksena scatter flowers in offering. Their flowers become still fresher because of the cooling contact with the ground of Tirumalai. “Aṇṇal” means the sovereign Lord of all.
+</details>
 </details>

@@ -305,4 +305,38 @@ See nampiLLai‘s vyAkyAnam.
 - *paRRi* … – It is difficult to bring water from ocean to a higher place, but is easy to bring water from a higher place to ocean. Similarly, to bring back any one from paramapadham  (spiritual realm) to samsAram (material realm) is not acceptable for emperumAn‘s divine heart. His desire is to bring those in this material realm to the spiritual realm. Unlike the brAhmaNa who forced emperumAn to act against his will, for me who desired to go to paramapadham which is natural for me and pleasing to him – is there any sorrow? The children had to return since their karma (virtues/vices) were not exhausted yet. How did these children enter paramapadham where those who have exhausted their karma can only enter? This is because, the divine consorts wanted to manifest their independence \[to see krishNa\] and thus brought them over there. Unlike them \[he is desiring with full heart to go to paramapadham unlike the children who were forcefully taken there\], AzhwAr says “I started in thiruviruththam 1 ‘*inninRa nIrmai iniyAm uRAmai*‘ (I cannot tolerate this lowly samsAram any more) and concluded in thiruvAimozhi 10.7.10 ‘*mangavottu’* (Please agree to remove all my material attachments) – manifesting my detachment in samsAram; my devotion towards bhagavAn has grown as in thiruvAimozhi 7.3.6 ‘*kAdhal kadalin migap peridhAl*‘ (my love is greater than the ocean), thiruvAimozhi 7.3.8 ‘*maN thiNi gyAlamum Ezh kadalum nIL visumbum kazhiyap peridhAl*‘ (my love is greater than the world, seven oceans and great sky) and thiruvAimozhi 10.10.10 ‘*adhanil periya ennavA*‘ (my love which is greater than chith (sentient beings), achith (insentient beings) and ISwara (supreme lord)). As I desire to go to paramapahdam with great love, I have no sorrow”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Without [any] trouble, on a single day, in a single moment, driving the sturdy chariot so that they crossed all the worlds, with the wide-famed Pārtha (Arjuna) and the Vedic Brāhmaṇa mounted [beside him] — he who took the Vedic Brāhmaṇa's children, together with their bodies, from within his own radiant Light where he stood as flaming brilliance, and gave [them back] — holding fast to him, I have no grief at all. Commentary. (Iṭariṉṟiyē) Holding fast to him who, with Pārtha (Arjuna) — himself possessing the celebrated radiance (prathita-tejas) that is sole delight in servitude to his lotus-feet (sva-caraṇāravinda-śeṣataika-ratitva) — and the Vedic Brāhmaṇa mounted [beside him], on a single day, in a single moment, effortlessly (anāyāsena) drove the sturdy chariot so that they crossed all the worlds, and took the Vedic Brāhmaṇa's children, together with their bodies, from within his own Śrīvaikuṇṭha of boundless radiance (niravadhika-tejas) where they were, and gave [them back] — I have no grief at all — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+இடரின்றியேஒருநாளொருபோழ்தில் எல்லாவுலகுங்கழிய*
+படர்புகழ்ப்பார்த்தனும்வைதிகனும் உடனேறத்திண்தேர்கடவி*
+சுடரொளியாய்நின்றதன்னுடைச்சோதியில் வைதிகன்பிள்ளைகளை*
+உடலொடுங்கொண்டுகொடுத்தவனைப்பற்றி ஒன்றும் துயரிலனே.
+
+**IAST-style transliteration**
+
+iṭariṉṟiyēorunāḷorupōḻtil ellāvulakuṅkaḻiya*
+paṭarpukaḻppārttaṉumvaitikaṉum uṭaṉēṟattiṇtērkaṭavi*
+cuṭaroḷiyāyniṉṟataṉṉuṭaiccōtiyil vaitikaṉpiḷḷaikaḷai*
+uṭaloṭuṅkoṇṭukoṭuttavaṉaippaṟṟi oṉṟum tuyarilaṉē.
+
+**English translation of the pāsuram**
+
+On one day, within a single moment, he drove the strong chariot beyond all the worlds, taking with him renowned Arjuna and the Brahmin. Entering his own realm of radiant splendor, he brought back the Brahmin’s children in their bodies and restored them. Having taken refuge in him, I have no sorrow whatsoever.
+
+**English translation of the commentary — Avatārikā**
+
+He rejoices in contemplation of the great deed of retrieving the Brahmin’s sons.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Without distress, in one moment”: on a single day and in one *muhūrta*, without the least effort, he drove his chariot even beyond the enveloping regions outside the cosmic egg. Arjuna, of enormous fame, for whom the Lord had become protector, friend, messenger, charioteer, and every other form of attendant, and the Brahmin mounted the chariot with him. He drove it beyond all the products of material nature to primordial matter itself, the origin of all effects, without losing the chariot’s identity or form although it was a produced thing. “Into his splendor”: entering his own extraordinary divine abode, consisting of supramundane radiance, he recovered the Brahmin’s sons and returned them with their very bodies and at the very ages at which they had disappeared. Through refuge in such a Lord I am free from all suffering.
+</details>
 </details>

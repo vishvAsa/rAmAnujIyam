@@ -366,4 +366,24 @@ See nampiLLai‘s vyAkyAnam.
 - *en nenjinil uLAnE* – arrived into a (special) part (heart) of my body.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Whom [Pūtanā], setting Him on her hip and saying ‘drink the breast-milk,’ held out — He took it, and, that her treachery be undone, drank away her life with it — the Benefactor; the Lord who brought forth alike Nakkan (Śiva), Ayan (Brahmā), Indra, and the rest, the Wondrous One — He is [now] within my heart. (Okkalai vaiththu) He who is the creator (sraṣṭā) of the whole universe, from Brahmā down to the immovable; the controller  of  all  worlds  (sarva-jagan-niyantā);  the wondrous One, of a nature to destroy His devotees’ foes — when the sitting He had taken upon my hip became
+
+agreeable to me (sātmita), He came and sat upon my chest, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+When she placed Him upon her hip and offered Him her breast milk, He took it; that day He sucked so fiercely that the woman's life perished. He is the Lord who brought forth alike Śiva, Brahmā, Indra, and the others. That wondrous Lord is in my heart.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the fifth verse he says that the Lord, father even of Brahmā, Rudra, and others, removed all his obstructions and entered his heart.
+
+**Vyākhyāna:** “She offered” means she gave it. “He sucked until her life perished ...”: As a baby looks toward its mother's face while nursing, He looked upon Pūtanā's face, with the red of His coral-like mouth especially evident, and drank from her breast until her life departed. By this benefit He brought everyone under His loving rule. Another interpretation of the emphatic phrase is “so that He overcame the injury intended by her.” “Brought forth” means caused to arise. “Wondrous” expresses that He is astonishing in just these ways.
+</details>
 </details>

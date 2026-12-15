@@ -258,4 +258,9 @@ When asked “why are they appearing like that?”, she responds,
 - *en in uyirkkE* – To finish my good soul.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வாலியதோர் கனிகொல்? வினையாட்டியேன் வல்வினைகொல்? கோலந்திரள் பவளக் கொழுந்துண்டங் கொலோ? அறியேன் நீலநெடுமுகில் போல் திருமேனியம்மான் தொண்டை வாய் ஏலுந் திசையுளெல்லாம் வந்து தோன்று மென்னின்னுயிர்க்கே. Verse. Is it some ripe (vāliyatu) fruit? Is it the dire karma of me, the karma-bound one (viṉaiyāṭṭiyēṉ)? Is it a beautiful, rounded [thick] shoot-piece of coral (pavaḷa-koḻuntuuṇṭam)? I know not. The kōvai-fruit-[red] mouth (toṇṭai-vāy) of the Lord, whose sacred body is like a blue, tall cloud, comes and appears in all the fitting quarters, unto my sweet life (iṉ-uyir)! Commentary. (வாலியதோர்) Is it some fruit, ripe (pakva) and of nectar-juice (amṛtarasa)? Or [rather], is it my great sin (mahā-pāpa), [I who,] being afflicted (bādhaka) [thereby], was possessed of the natural anguish of separation (sahaja-viraha-vyasana)? Is it some tender cut-piece (muṟi) of coral, [that] quintessence-mass of beauty (saundaryasāra-samudāya)? None of these [it is]: [it is] the sacred coral[-mouth] of him whose divine form is like a lovely blue great cloud (nīla-mahā-valāhaka-ramaṇīya-divya-rūpa), and which is like the loveliest bimba-fruit (cārutara-bimba-sadṛśa) — [which,] joined with the beauty of his divine form (tadīya-divya-rūpa-saundarya-sahakṛta), comes and appears in all the quarters (dik), to make an end of me — so she says.
+</details>
 </details>

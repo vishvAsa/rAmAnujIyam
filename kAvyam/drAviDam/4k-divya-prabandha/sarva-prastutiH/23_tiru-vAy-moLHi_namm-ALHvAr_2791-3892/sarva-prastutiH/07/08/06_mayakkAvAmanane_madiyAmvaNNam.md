@@ -274,4 +274,9 @@ When asked “Where did we see that?” AzhwAr explains
 - *iuvai enna thuyarangaLE* – You are having these as enjoyable sport; but these are causing us great sorrow.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மயக்கா! வாமனனே! மதியாம் வண்ணமொன்றருளாய் அயர்ப்பாய்த் தேற்றமுமாய் அழலாய்க் குளிராய் வியவாய் வியப்பாய் வென்றிகளாய் வினையாய்ப் பயனாய்ப் பின்னும் நீ துயக்காய் நீ நின்றவாறு இவையென்ன துயரங்களே?. Verse. O bewilderer (mayakkā)! O Vāmana! Grant [me] some way (vaṇṇam) that I may understand (matiyām)! Being [the inner Self of] forgetting (ayarppu) and of clarity (tēṟṟam), being heat, being cold, being wonder (viyavu); being astonishment (viyappu), being victories, being deed (viṉai, karma), being fruit (payaṉ); and, moreover, you [are] confusion (tuyakku) — the way you [thus] stand: what [manner of] afflictions (tuyaram) are these? Commentary. (மயக்கா! வாமனனே!) You, [who are] the contriver (virakaṉ) able, [having] driven [me] mad (piccu ēṟṟi) by the beauty [that is] Śrī Vāmana, to accomplish for yourself whatever you resolve — graciously work some [way] that I may be possessed of clarity (teḷivu). Being the disposer of ignorance, knowledge, heat, cold, non-wonder, wonder, sin, merit, and their fruit (ajñāna-jñānoṣṇa-śītāvismaya-vismaya-pāpa-puṇya-tatphala-nirvāhaka), and, over and above that, the begetter of erroneous knowledge and the rest (anyathā-jñānādi-janaka) — the manner (prakāra) in which you [thus] stand: what suffering-natured [things] (duḥkhātmaka) are these! — so he says.
+</details>
 </details>

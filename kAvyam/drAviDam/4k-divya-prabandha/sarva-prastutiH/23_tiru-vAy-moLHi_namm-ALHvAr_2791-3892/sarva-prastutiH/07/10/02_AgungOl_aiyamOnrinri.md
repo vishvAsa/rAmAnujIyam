@@ -253,4 +253,9 @@ See nampiLLai‘s vyAkyAnam.
 - *mAgandha nIr …* – SrI SathrugnAzhwAn poured fragrant, cool water from SrI nandhigrAmam to SrI bharathwAja bhagavAn’s ASramam \[to welcome SrI rAma\] as said in SrI rAmAyaNam yudhdha kANdam 130.6 “*sinchanthu vasUdhAm kruthsnAm himaSIthEnavAriNA*” (Let the earth be drenched with cool water); similarly will I also be able to sprinkle greatly fragrant water and engage in favourable activities there?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆகுங்கொல்! ஐயமொன்றின்றி அகலிடம் முற்றவும் ஈரடியே யாகும் பரிசு நிமிர்ந்த திருக்குறளப்பன் அமர்ந்துறையும் மாகந்திகழ் கொடிமாடங்கள் நீடு மதிள் திருவாறன்விளை மாகந்த நீர்கொண்டு தூவி வலஞ்செய்து, கைதொழக் கூடுங்கோலோ? Verse. Shall it come to be! — Tiruvāṟaṉviḷai [of] the long ramparts and the tall (māka) banner-mansions [that] gleam in the sky, where the Father [as] the sacred Dwarf abides, dwelling — [he] who [once] rose up in such wise that the whole wide earth became [contained in but] two feet (īraṭi), with no doubt (aiyam) [of it] at all: sprinkling [it] with greatly-fragrant (mā-kanta) water, circumambulating [it], shall I be granted to worship [it] with folded hands? Commentary. (ஆகுங்கொல்) Sprinkling with water, cool as ice (hima-śītaḷa) and perfumed with fragrances, sandal, camphor, and the rest (candana-karpūrādi-sugandhavāsita), Tiruvāṟaṉviḷai — [which is] decked [and] adorned with banners [put up] for the great festival (mahotsava) [that is] the making [of me] to sing the Tiruvāymoḻi — where Śrī Vāmana is enshrined, [he] who graciously measured [the earth] so that the whole wide earth became [contained in but] two feet, with not a [single] doubt (sandeha): circumambulating [and] worshipping [it] with folded hands — shall it come to pass? — so he says.
+</details>
 </details>

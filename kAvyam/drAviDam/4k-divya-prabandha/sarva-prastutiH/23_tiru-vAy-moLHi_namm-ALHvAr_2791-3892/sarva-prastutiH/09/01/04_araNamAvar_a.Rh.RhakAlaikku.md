@@ -256,4 +256,11 @@ AzhwAr says “Even if you don’t offer anything, there is someone who comes fo
 - *illai kaNdIr sadhirE* – \[Other acts/means\] Involving too much effort with very little benefit – inferior; where there is less effort and best benefit – that is best. Saying “*namO*” (SaraNAgathi) is the effort \[means\]; “*samankoL vIdu*” (attaining SrIvaikuNtam) is the benefit.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அரணமாவர் அற்ற காலைக்கு என்றென்றமைக்கப் பட்டார் இரணங் கொண்ட தெப்பராவ ரின்றி யிட்டாலுமஃதே வருணித்தென்னே? வடமதுரைப் பிறந்தவன் வண்புகழே சரணென்றுய்யப் போகலல்லா லில்லை கண்டீர் சதிரே. Verse. Those who have been secured [as friends], again and again, [thinking] "they will be a fortress for the time of ruin" — they, once they have taken [what they wanted, like] a debt collected, will be [gone]; and if you give them nothing, it is the same. Why describe [it]? There is, behold, no [other] excellence (catir) but to go and be saved, taking as [your] refuge (caraṇ) the bounteous glory of him who was born in Vaṭamadurai. Commentary. (அரணமாவர்) Even if, by gifts of wealth and the like (dravya-dāna-ādi), you secure kinsfolk (bandhu) against calamity (āpat), they too, when calamity comes, will not help — being ingrates (kṛtaghna), as though you had never done them any good (anupakṛta). Therefore, giving them up, take as [your] refuge (śaraṇa) the auspicious qualities (kalyāṇa-guṇa) of him whose nature it is to protect those in distress (āpanna) — who, without
+
+expecting any benefit [in return] (upakāra-apekṣa), came and was born in Vaṭamadurai. That itself is [true] excellence (catir) — so he says.
+</details>
 </details>

@@ -299,4 +299,38 @@ See nampiLLai‘s vyAkyAnam.
 - *engu inith thalaip peyvanE* – How am I going to reach him? After having missed such “*dhULi dhAnam*” (favour in the form of the dust of his lotus feet – which is an easy way to reach him), will I be able to reach him by undergoing any test? AzhwAr is asking “After having missed out on the opportunity when he himself came and helped, how am I going to engage in any sAdhanam (karma yOgam, gyAna yOgam, bhakthi yOgam etc) and reach him?” and becoming hopeless.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கூவிக்கூவிக் கொடுவினைத் தூற்றுள் நின்று பாவியேன் பலகாலம் வழிதிகைத் தலமர்கின்றேன், மேவியன் றாநிரை காத்தவ னுலகமெல்லாம், தாவிய அம்மானை எங்கினித் தலைப்பெய்வனே? Verse. Crying and crying, standing within the thicket of cruel karma, I the sinner, for a long time, bewildered of the way, am tossed about. The Lord who, cleaving [to them], once guarded the cattle-herds, and who strode across all the worlds — where now shall I come upon him and reach him? Commentary. (கூவிக்கூவி) Standing within the thicket of cruel karma — impossible to escape (aśakya-niṣkramaṇa), and the seat of boundless suffering (niratiśayaduḥkhāspada) — I the sinner, for a long time, crying and crying, and not knowing the way to go and reach the Lord's holy feet, am bewildered and tossed about. I could not reach the feet of him who dwelt supremely accessible (sarva-sulabha) in Tiruvāyppāṭi (Gokula). [If it be said,] “Because he then dwelt in one particular region (deśa-viśeṣa), it might well happen that one could not reach him” — [the reply:] Even on the day when he strode across all the worlds, so that all souls dwelling in all regions (sarva-deśavartin) were caught within his holy feet, I did not attain to reach your feet. I who did not reach him then — when am I to reach him? If I do not, the perishing of this soul (ātman) is certain; and then his lordship (īśvaratva) would come to be defective (vikala). There is no reaching his holy feet by anything bounded by the self — thus, hopeless, he cries out.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கூவிக்கூவிக் கொடுவினைத்தூற்றுள்நின்று*
+பாவியேன்பலகாலம் வழிதிகைத்துஅலமருகின்றேன்*
+மேவியன்றாநிரைகாத்தவன் உலகமெல்லாம்*
+தாவியஅம்மானை எங்கினித்தலைப்பெய்வனே.
+
+**IAST-style transliteration**
+
+kūvikkūvik koṭuviṉaittūṟṟuḷniṉṟu*
+pāviyēṉpalakālam vaḻitikaittualamarukiṉṟēṉ*
+mēviyaṉṟāniraikāttavaṉ ulakamellām*
+tāviyaammāṉai eṅkiṉittalaippeyvaṉē.
+
+**English translation of the pāsuram**
+
+Calling and calling, caught in the mire of wicked karma, I, a sinner, have for so long wandered in confusion, unable to find the way. Where now can I meet the Lord who once willingly guarded the herds and strode across all the worlds?
+
+**English translation of the commentary — Avatārikā**
+
+“You extended great mercy to the world as Kṛṣṇa and as Śrī Vāmana; I have remained outside its reach. Can there still be any way for me to attain you?” In despair, the Āḻvār asks.
+
+**English translation of the commentary — Vyākhyāna**
+
+While stuck in saṃsāra, and unable to reconcile myself with that condition, I have cried repeatedly in profound anguish. Because of the abundance of my sins I have wandered confused for a very long time, not knowing the means to attain him. “He once guarded…”: with heartfelt willingness he grazed and guarded the cattle; beyond that, he measured all the worlds so that his feet should touch every head, thereby claiming the entire world in service. I missed him even then; what means of reaching him could remain for me now?
+</details>
 </details>

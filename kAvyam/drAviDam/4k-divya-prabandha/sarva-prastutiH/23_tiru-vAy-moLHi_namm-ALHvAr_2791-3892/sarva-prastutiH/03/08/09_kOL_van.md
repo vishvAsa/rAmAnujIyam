@@ -301,4 +301,38 @@ See nampiLLai‘s vyAkyAnam.
 - *unnai engyAnRu porundhuvanE* – When will I reach you who eliminated the hands of bANa and made him helpless?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. O thief who said to Māvali (Bali), “Give me three paces; I will take [them]”! O you, mighty on the bird (Garuḍa), who deceived Kaṃsa and, that the inner strength [pride] of Bāṇa might end, sheared off his thousand shoulders! — on what day shall I be united with you? Commentary. (Koḷvaṉ nāṉ) On what day shall I be united with you — who are one that knows the device to accomplish what he has purposed, whose sole nature is the destruction of the enemies of those who resort to him (āśrita-virodhi-nirasanaikasvabhāva), and who are able to destroy [those] enemies (virodhi-nirasana-samartha)? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கொள்வன்நான்மாவலி! மூவடிதாவென்ற
+கள்வனே!* கஞ்சனைவஞ்சித்து வாணனை
+உள்வன்மைதீர* ஓராயிரம்தோள்துணித்த
+புள்வல்லாய்!* உன்னைஎஞ்ஞான்றுபொருந்துவனே?
+
+**IAST-style transliteration**
+
+koḷvaṉnāṉmāvali! mūvaṭitāveṉṟa
+kaḷvaṉē!* kañcaṉaivañcittu vāṇaṉai
+uḷvaṉmaitīra* ōrāyiramtōḷtuṇitta
+puḷvallāy!* uṉṉaieññāṉṟuporuntuvaṉē?
+
+**English translation of the pāsuram**
+
+O clever One who said to Mahābali, “Give me three steps, for I shall take them”! O victor over Kaṃsa! O master of Garuḍa, who cut away a thousand arms from Bāṇa and destroyed his inward pride! When shall I come into union with you?
+
+**English translation of the commentary — Avatārikā**
+
+You know the means to protect those who seek refuge and possess the power to remove their opponents. When shall I reach you?
+
+**English translation of the commentary — Vyākhyāna**
+
+“I shall receive…”: you approached Mahābali with innocent-sounding speech, “O Mahābali, I desire three feet of land; give them,” and thereby took away all that he owned. “Kaṃsa…”: the evil he intended against you perished upon Kaṃsa himself. You effortlessly severed Bāṇa’s thousand arms, breaking his pride that “Rudra is on my side,” and you know how to direct Garuḍa intelligently in battle.
+</details>
 </details>

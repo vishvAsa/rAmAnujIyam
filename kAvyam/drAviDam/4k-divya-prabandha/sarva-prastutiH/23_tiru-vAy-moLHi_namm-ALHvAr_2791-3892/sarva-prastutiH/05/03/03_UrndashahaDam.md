@@ -299,4 +299,9 @@ The friend says “I am only advising you being fearful about the accusations of
 - *en seyyum* … – This is what I can tell you. Don’t tell me “people will hurl accusations. If you think that is what you think, tell me. I don’t care about the accusations of others. But I don’t want any worries in your heart”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஊர்ந்த சகடம் உதைத்த பாதத்தன், பேய்முலை சார்ந்து சுவைத்த செவ்வாயன் என்னை நிறை கொண்டான், பேர்ந்தும் பெயர்ந்தும் அவனோடன்றியோர் சொல்லிலேன், தீர்ந்தவென் தோழீ! என்செய்யு மூரவர் கவ்வையே? Verse. He of the foot that kicked the cart [Śakaṭāsura] that had rolled [up]; he of the red mouth that clung to and sucked the demoness's breast [Pūtanā's] — he has taken away my reserve. Turning this way and that, I can say [nothing] but of him [his affair]. O my resolved [steadfast] friend! What can the townsfolk's gossip do? Commentary. (ஊர்ந்த சகடம்) Even so, [when] the friend says, “Riding the maṭal is not for us,” [she replies:] By his divine deeds that surpass the divine and the human (atidaiva-atimānuṣa-divya-ceṣṭita) and by his beauty, he has taken away my reserve. Since [it is so], turning this way and that, I can hear and say [only] of his affair. If I myself say [I will do] some [one] thing, can you — you who ought first of all to be adorned [ready] to help me do it — [instead] hinder (pratibandha) me? What you hinder [it for] is [because] “the townsfolk will speak blame of us,” is it not? What [can that] do to us, vanquished [as we are] by his qualities (tad-guṇa-parājitā)? — so she says.
+</details>
 </details>

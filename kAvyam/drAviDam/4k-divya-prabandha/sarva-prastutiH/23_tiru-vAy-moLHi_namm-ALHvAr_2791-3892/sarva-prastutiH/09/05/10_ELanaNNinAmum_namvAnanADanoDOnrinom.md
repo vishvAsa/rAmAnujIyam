@@ -253,4 +253,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thazhai nalla …* – She says “ISvara’s wealth should become abundant”. ALavandhAr explains this as – She is saying like those who try to kill themselves will say ‘long live this world’. emperumAnAr explains this as – She is saying “The world should not go through my suffering”. bhattar explains this as – She is saying “While I am getting finished, the world will survive without suffering for my sorrow”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எழநண்ணி நாமும் நம் வானநாடனோ டொன்றினோம் பழன நன்னாரைக் குழாங்கள்காள்! பயின்றென்னினி ? இழை நல்ல வாக்கையும் பையவே புயக்கற்றது தழை நல்ல வின்பந் தலைப்பெய்து எங்குந் தழைக்கவே. Verse. Drawing near to rise [away], we too have become one with our Lord of the sky-land. O throngs of good herons of the fields! What [use] now in [your] persisting? [My] jewel-fine body too has slowly loosed [its] bond [with life] — that a fine, flourishing bliss might set in and flourish everywhere. Commentary. (எழ நண்ணி) "According to his purpose (karuttu), I too have ended. My body too has grown faint. O throngs of good herons of the fields! What [use] now in [your] persisting?" — and, further, [this verse tells that,] saying "May no one [ever] suffer the ordeal I have suffered," she [thus] ended — so this verse [says].
+</details>
 </details>

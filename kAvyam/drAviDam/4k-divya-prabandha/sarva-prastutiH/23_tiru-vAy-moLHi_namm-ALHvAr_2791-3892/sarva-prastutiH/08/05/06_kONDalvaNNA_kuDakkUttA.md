@@ -260,4 +260,9 @@ See nampiLLai‘s vyAkyAnam.
 - *oru nAL vandhu thOnRAyE* – Am I insisting that you do this (showing me your divine feet) for many days? To sustain me, you should mercifully appear one day.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொண்டல்வண்ணா! குடக்கூத்தா! வினையேன் கண்ணா! கண்ணா, என் அண்டவாணா! என்றுன்னை ஆளக் கூப்பிட்டழைத்தக்கால், விண்டன் மேல்தான் மண்மேல்தான் விரிநீர்க் கடல்தான் மற்றுத்தான், தொண்டனேனுன் கழல் காண ஒருநாள் வந்து தோன்றாயே. Verse. O cloud-hued one! O pot-dancer! O Kṛṣṇa of me the sinner! O my Kṛṣṇa, O Dweller of the [cosmic] sphere! — when I call out and summon you [to take me] as your servant, whether upon the sky, or upon the earth, or in the wide-watered sea, or anywhere else, come and appear one day, that I your servant may behold your anklets! Commentary. (கொண்டல் வண்ணா!) O cloud-dark one (megha- śyāmala)! O you of divine deeds that captivate every mind and eye (aśeṣamano-nayana-hāri-divya-ceṣṭita)! When I — fortune-bereft (bhāgya-hīna) — call out "My Kṛṣṇa! My Kṛṣṇa!" and summon you to accept me graciously as your servant, then, standing in the sacred Realm, or in the sacred cities upon the earth (bhūmi), or in the sacred ocean of milk, or in a [single] pillar [as Nṛsiṃha], come and appear one day, that I your servant may behold your anklets — so he says.
+</details>
 </details>

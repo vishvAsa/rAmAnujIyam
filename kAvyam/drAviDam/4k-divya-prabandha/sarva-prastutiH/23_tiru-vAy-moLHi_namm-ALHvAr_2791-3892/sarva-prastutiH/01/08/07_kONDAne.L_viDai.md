@@ -312,4 +312,24 @@ Further more,
   - He assumed my desires as his own. In other words, just like AzhwAr wants to enjoy emperumAn in paramapadham as he says in thiruvAimozhi 9.3.7 “*mAga vaikundham kANbadhaRku en manam EkameNNum*” (my heart constantly desires to see paramapadham), thiruviruththam 47 “*kaNNan viNNUr thozhavE sariginRadhu sangam*” (due to my longing to see emperumAn‘s paramapadham, I am becoming weak and my bangles are falling off as I become leaner), emperumAn too desires “Let us go to AzhwArthirunagari and enjoy AzhwAr there”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+He who subdued the seven bulls; who held the seven worlds within; performing His acts of cool grace, He became the very object of my thought.
+
+(Koṇḍān) He who bestowed on me the very love He shows in the Sacred Land — taking up my own longing to be united with Him as His dependent (śeṣatvena), and uniting with me — this One, to be enjoyable to me, still goes on performing endless divine deeds, beginning with the subduing of the seven bulls, he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He subdued the seven bulls and swallowed the seven worlds. He made His own unceasing attachment to me fulfil all that I could desire.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the seventh verse the Āḻvār says that the Lord Himself cultivated toward him the very desire that the Āḻvār cherished toward the Lord.
+
+**Vyākhyāna:** “He took the seven bulls ...”: He killed the seven bulls that obstructed union with Nappiṉṉai and retained the whole universe in His divine stomach. The point is that He removes whatever obstructs union with the Āḻvār, and that just as the universe cannot exist without Him, He cannot exist without the Āḻvār. “He made His own attachment ...”: He displayed the same passionate attachment He shows in the supreme abode and so accomplished what I had desired. This is another explanation of the expression.
+</details>
 </details>

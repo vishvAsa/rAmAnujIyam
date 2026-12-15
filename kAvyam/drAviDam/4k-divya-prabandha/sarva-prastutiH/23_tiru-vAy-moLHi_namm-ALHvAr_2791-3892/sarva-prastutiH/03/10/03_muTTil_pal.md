@@ -317,4 +317,38 @@ See nampiLLai‘s vyAkyAnam.
 - *en manaththup parivilanE* – AzhwAr says – Do I have any sorrow in my mind for “If I reach paramapadham I can enjoy him fully as said in thaiththirIya upanishath “*rasam hyEvAyam labdhvAnandhI bhavathi*” (this jIvAthmA reaches paramAthmA who is embodiment of all tastes, and acquires joy) but here in samsAram I can enjoy only a portion of it”? \[No. He is already enjoying here like he would in paramapadham\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The sole, unique Master of unbroken, manifold enjoyment; the [sweet] lump [of jaggery], the honey, the nectar, the good milk, the [ripe] fruit, the sugar-cane belonging to [all] the three worlds; he of the crown [decked] with cool, beautiful, honey-loosing tuḷasī — having bowed to him and fallen [wholly] into his cause [service], henceforth I have not, in my mind, even a moment's distress. Commentary. (Muṭṭil) Having bowed to the Lord — who is of eternally established, innumerable enjoyment (nitya-siddhāsaṃkhyeya-bhoga); free of any equal or superior (nirasta-samābhyadhika); the Lord of all (sarveśvara), yet who, in the world of men, as one of the same kind as men (manuṣya-sajātīyatayā), descended in the house of Vasudeva; who is common [belonging] to all the worlds; and who is the supreme object of enjoyment (parama-bhogya) — and having fallen [wholly] into his cause, all the suffering (duḥkha) in my mind has departed — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+முட்டில்பல்போகத்தொருதனிநாயகன் மூவுலகுக்குரிய*
+கட்டியைத்தேனையமுதை நன்பாலைக்கனியைக்கரும்புதன்னை*
+மட்டவிழ்தண்ணந்துழாய்முடியானைவணங்கி அவன்திறத்துப்
+பட்டபின்னை* இறையாகிலும் யான் என்மனத்துப்பரிவிலனே.
+
+**IAST-style transliteration**
+
+muṭṭilpalpōkattorutaṉināyakaṉ mūvulakukkuriya*
+kaṭṭiyaittēṉaiyamutai naṉpālaikkaṉiyaikkarumputaṉṉai*
+maṭṭaviḻtaṇṇantuḻāymuṭiyāṉaivaṇaṅki avaṉtiṟattup
+paṭṭapiṉṉai* iṟaiyākilum yāṉ eṉmaṉattupparivilaṉē.
+
+**English translation of the pāsuram**
+
+He is the one sovereign of countless unobstructed enjoyments, the sweet sugar, honey, nectar, pure milk, fruit, and sugarcane belonging to the three worlds. I have bowed to the Lord crowned with cool, fragrant tulasī and entered his service; since then I have not had the slightest sorrow in my mind.
+
+**English translation of the commentary — Avatārikā**
+
+Overpowered by joy at contemplating the Lord’s enjoyability, I have undertaken service to him, and therefore I have no mental sorrow.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Lord of countless enjoyments without obstruction”: he possesses immeasurable enjoyments which suffer no limitation, and he is the sovereign Lord of all, with every equal and superior excluded. “The sugar, honey, and so forth for the three worlds”: he is like all the sweet and delectable things in the world, which is equally open to everyone, yet his own supreme enjoyability admits of no measurement. Having entered the service of his divine feet, I am free from inward anguish. Another grammatical construction connects “the one unequalled sovereign” with “of the three worlds.”
+</details>
 </details>

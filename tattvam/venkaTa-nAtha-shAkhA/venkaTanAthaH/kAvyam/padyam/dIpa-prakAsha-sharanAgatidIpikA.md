@@ -47,6 +47,463 @@ vEdaantaacaarya varyo mE sannidhattaaM sadaa hrudi ॥
 
 Courtsey : Kumudham - Bhakthi Magazine slOkams and Commentary [[P6]] DEsikar in ThEr—Thooppul
 </details>
+
+
+<details><summary>अवतारिका - कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Śaraṇāgati Dīpikā**
+
+**Complete English Translation of the Kannada Transcript**
+
+**Source:** *Sarnagati Deepika Kannada NSA*  
+**Source coverage:** PDF pages 1-115, complete.  
+**Translation policy:** The complete meaningful text is translated without abridgment. Obvious page-number noise, printer marks, and other non-textual transcript noise are omitted. Where the transcript is corrupt or incomplete and a reading has been supplied from grammar and context, it is explicitly marked **[Reconstructed reading]**.
+
+---
+
+**Introduction**
+
+Among the great teachers who propagated the doctrine of Viśiṣṭādvaita established by Bhagavad Rāmānuja, Śrīmad Veṅkaṭanātha occupies a foremost place. He appeared in the thirteenth century CE and clarified, explained, and securely defended this siddhānta from every side. Śrīmad Veṅkaṭanātha was at once a supreme poet, philosopher, and devotee. Celebrated as *Kavitārkika-siṃha* and *Vedāntācārya*, he became renowned for profound scholarship, extraordinary genius, unsurpassed devotion to Bhagavān, and supreme detachment from everything other than Bhagavān. Among the saints of Bhāratavarṣa, the Ācārya holds a very exalted position.
+
+As Śrīmad Ācārya himself says, *triṃśadvāraṃ śrāvita-śārīraka-bhāṣyaḥ* - he taught the Śrībhāṣya thirty times and thereby established a great tradition of learning. Nor was that all. For the benefit of people of all times he composed a very large number of works. He wrote invaluable commentaries, expositions, and explanations upon the literary jewels of Bhagavad Rāmānuja. Works such as the *Tattvaṭīkā*, *Adhikaraṇa-sārāvalī*, *Tātparya-candrikā*, the commentaries on the Gadya texts, and the *Śatadūṣaṇī* belong to this class. He also wrote many independent works in which he comprehensively established the doctrines of the siddhānta, such as the *Nyāya-siddhāñjana*, *Nyāya-pariśuddhi*, *Tattva-muktā-kalāpa*, *Pāñcarātra-rakṣā*, *Saccaritra-rakṣā*, and *Śrīmad Rahasya-traya-sāra*.
+
+Just as he composed such imposing śāstric works, the Ācārya also created beautiful literary masterpieces such as the *Yādavābhyudaya*, *Haṃsa-sandeśa*, and *Saṅkalpa-sūryodaya*. The fact that he composed not only in Sanskrit but also in Tamil and Prakrit bears witness to the incomparable range of his learning. Distilling the essential meaning of the Tamil hymns sung by the Āḻvārs, he expressed it in Sanskrit prose works such as the *Dramiḍopaniṣat-tātparya-ratnāvalī* and *Dramiḍopaniṣat-saṅgraha*. In the Tamil corpus famous as the *Deśika-prabandham*, which stands alongside the Āḻvārs' Tamil hymns, he presented tattva, hita, and puruṣārtha with great subtlety. Nor did he stop there. In simple and beautiful stotras reflecting the depth of his devotional absorption, he poured forth a stream of indescribable devotion to Bhagavān. Śrīmad Ācārya was as great a poet as he was a master of śāstra, and as great a devotee as he was a poet. In him appeared a rare union of scholarship, poetry, and devotion.
+
+It was Śrīmad Veṅkaṭanātha who explained in a form fully consistent with śāstra, sampradāya, and practice the doctrine of prapatti that Bhagavad Rāmānuja had taught in a subtle manner. In his *Śrīmad Rahasya-traya-sāra* he carefully established the nature and accessories of śaraṇāgati, its procedure, its greatness, eligibility for śaraṇāgati, the duties to be performed after surrender, the place of prapatti among the means to mokṣa, and related matters, and thereby fixed the proper scope of the doctrine of prapatti. He answered the objections that could be raised against it and established the greatness of the doctrine also in Sanskrit works devoted to its defense.
+
+**[Reconstructed reading: several lines of the transcript here are badly corrupted.]** Had the Ācārya not explained this doctrine through such invaluable works, the teaching of śaraṇāgati would have remained permanently surrounded by doubt. His defense and firm establishment of this sampradāya are among the most important contributions made by Śrī Nigamānta Deśika to the Viśiṣṭādvaita siddhānta.
+
+Śrīmad Ācārya also set forth the doctrine of śaraṇāgati in devotional compositions. **[Reconstructed reading]** Works such as the *Nyāsa-daśaka*, *Nyāsa-tilaka*, and *Śaraṇāgati-dīpikā* belong to this group. The names *nyāsa* and *śaraṇāgati* are entirely appropriate, for these stotras expound the *nyāsa-vidyā*, the teaching of self-surrender. Of these, the *Nyāsa-daśaka* is the shortest. In ten graceful anuṣṭubh verses it presents the essential substance of this siddhānta. Its more extensive exposition is found in the *Śaraṇāgati-dīpikā*. This stotra is a lamp that illumines the doctrine of śaraṇāgati; and at the same time śaraṇāgati itself is the lamp that shows us Bhagavān.
+
+The stotra contains fifty-nine verses. The subjects treated in them may be understood as follows.
+
+In the very first verse the Ācārya declares the greatness of the sampradāya of śaraṇāgati. By calling it the *Yatīśvara-mahānasa-sampradāya*, “the tradition of the kitchen of the Lord of ascetics,” he indicates that this tradition of śaraṇāgati was especially dear to Bhagavad Rāmānuja. He further suggests that it has now reached full maturity in the form of this stotra and that these secret meanings were received by him through a highly trustworthy and authoritative lineage. The ingredients employed in the kitchen of Yatīśvara are not ordinary material ingredients. They are such realities as the nature of the self, the nature of Brahman, the attainment of Brahman, the means, and the fruit - realities that generate knowledge, devotion, and detachment. What is obtained here is the bliss of Brahman, which is the experience of the liberated. Thus, in the very first verse, after indicating the greatness of the siddhānta of prapatti, he wishes that those who know the siddhānta and are free from jealousy may obtain both knowledge of it and its benefit.
+
+The Ācārya then explains in whom such surrender is to be made and what benefit results from it.
+
+One jīva cannot be the ultimate protector of another jīva. Bhagavān, the Lord of all, alone is the protector of everyone. Unless we recognize our own limited knowledge and smallness and, with exclusive dependence, take refuge in Bhagavān, who is omniscient, omnipotent, the inner ruler of all, and the protector of all, no final good can be attained by us.
+
+That Bhagavān is the supporter, controller, master, and protector of the entire universe is declared in the words of verse 6, “Entering it, You sustain this universe from within.” He created and arranged this astonishing world. Dwelling as the *antaryāmin* within conscious and non-conscious entities, he sustains them. He alone is the Self of all these. The śrutis proclaim, “He whose body is the earth,” and “He whose body is the self,” thereby teaching that this entire world of moving and unmoving beings is his body. Just as our individual self supports, controls, and owns our body, Bhagavān supports, controls, and owns the entire world of conscious and non-conscious beings. For this very reason he is the Self of all. The existence of the world depends upon him, and the functioning of the world proceeds according to his will. As the owner of all, the Lord receives his own excellence through all these. The śruti describes this when it says, “the Lord of the universe, the Lord of the self.” Because he is thus the Self of all, Bhagavān is also the denotation of all words. The Ācārya praises this in verse 6: “All words ultimately fall upon You; therefore You are all.”
+
+Words that denote a body naturally extend to the embodied self. Since this universe is his body, every word that denotes an entity in the universe ultimately applies to Bhagavān, the inner Self of all. The Vedic statements “All the Vedas speak of that,” and “All the Vedas become one in that,” are cited in this connection. So too the verse:
+
+> “Some call this one Agni; others, Marut; others Prajāpati. Some call him Indra, the lord of the gods; others, the eternal Brahman.”
+
+Thus words such as *Agni* ultimately denote the Supreme Self who dwells within all. Because the Supreme Self is the *antaryāmin* of every entity, because all entities are the body of Bhagavān, and because all words function through the relation between body and Self, all words ultimately denote the Supreme Self. This is taught in the sūtra, “When a word is applied to moving or unmoving beings, that designation belongs derivatively to the indwelling Lord, because their existence depends on him.” Statements such as “All this indeed is Brahman,” “You pervade all, therefore You are all,” and “Viṣṇu is the lights; Viṣṇu is the worlds,” support this teaching. Thus Bhagavān is the Self of all, the supreme ruler of all, and the ultimate meaning of all words.
+
+This knowledge must arise in us if the delusion that we are independent is to disappear. Because we are servants of Bhagavān, what is proper to our very nature is to contribute to the delight and excellence of him who is our Master. Because we are *śeṣa*, existing for him, and because we have no independent existence apart from him, our supreme puruṣārtha is to reach the universal *Śeṣin*, the Lord to whom we belong. Knowledge of our *śeṣatva* makes us long to obtain service to him who is the Master of all.
+
+The Ācārya teaches in verse 6 that one who knows Bhagavān as Puruṣottama has, in the true sense, known everything in the world. Bhagavān himself explained his nature to Arjuna:
+
+> “There are two kinds of puruṣa in this world, the perishable and the imperishable. All beings are called the perishable, while the unchanging self is called the imperishable. But distinct from both is the Supreme Person, called the Paramātman, the immutable Lord who enters and sustains the three worlds. Because I transcend the perishable and am higher even than the imperishable, I am celebrated in the world and in the Veda as Puruṣottama.”
+
+Bhagavān is distinct from bound and liberated selves and from prakṛti; he pervades them all, controls them, and is their Master. One who knows him as Puruṣottama, in accordance with “knowing all, he worships Me with his whole being, O Bhārata,” surrenders himself to Bhagavān with his entire being.
+
+Bhagavān is the abode of all auspicious qualities and the opposite of every defect. This twofold characterization belongs to him. The śruti, “free from sin, free from old age, free from death, free from sorrow, free from hunger and thirst, whose desires are true and whose resolves are true,” establishes this twofold nature. His auspicious qualities are countless. As the traditional verse says, the number of arrows may be exhausted, the extent of the sky and earth may be exhausted, even intellect may reach exhaustion, but the qualities of Govinda never come to an end. Of these countless qualities six are principal: *jñāna, bala, aiśvarya, vīrya, śakti,* and *tejas*. The Ācārya sets them forth here.
+
+*Jñāna* is direct awareness of everything by oneself. *Bala* is the power to sustain everything without the least exertion. *Aiśvarya* is sovereign control - the possession of a will that no one can obstruct. *Vīrya* is remaining entirely free from transformation even while being the cause of all, sustaining all, and controlling all. *Śakti* is the capacity to become the material basis of all. *Tejas* is complete independence from the assistance of others in every operation. These six are the principal divine qualities.
+
+> “Although Your qualities are infinite, six are regarded as foremost. Through these, O Lord, this world is sustained, and the other qualities are contained within them.”
+
+From this it is understood that the many qualities useful for gathering devotees, protecting them, and so forth are extensions of these six. Each one of the six is itself the source of a stream of subsidiary qualities.
+
+> “Just as the jewels in the ocean cannot be counted, my child, so too the qualities of this Infinite Great One are beyond number.”
+
+The Ācārya contemplates this in verse 8.
+
+Just as Bhagavān possesses innumerable qualities useful in relation to his transcendence, beginning with omnipotence, he also possesses innumerable qualities that make him easily accessible. He creates the universe and, out of compassion, gives embodied forms to conscious selves so that they may perform the appropriate disciplines and attain him. The śruti glorifies this:
+
+> “I, desiring liberation, take refuge in that shining God who first created Brahmā and who indeed transmitted the Vedas to him, who reveals the knowledge of the Self.”
+
+The compassionate Lord not only created the lotus-born four-faced Brahmā but gave him knowledge in the form of the Veda. We know through the compassionate Ācāryas that he is the primordial Guru. In our contemplation of the guru-paramparā, beginning with our own Ācārya, we bow to the successive teachers and trace the line back to Bhagavān himself. Thus he is the primordial Guru who first bestowed knowledge. **[Reconstructed reading: several words and a cited passage in the transcript are badly damaged.]** The intended point is that those who desire mokṣa have no other final refuge, and that Bhagavān himself, through śāstra and through the Guru, illumines the path. All the manifold wonders in this world arise from his will.
+
+He is also the one who delights in all of them. Prakṛti is an object of enjoyment and the self is an enjoyer only through his resolve. To him both the conscious and the non-conscious orders are alike objects belonging to him. Just as transformations of the non-conscious world exist for his delight, so too the puruṣārthas that he grants to conscious beings ultimately give joy to him, the universal *Śeṣin*. Hence he is the principal enjoyer and beneficiary. The Ācārya illustrates this in verse 11 by comparing him to a sovereign who delights in decorating and giving enjoyments to a cherished bird or toy under his care.
+
+In ordinary life one may fashion an inanimate image, adorn it with ornaments, and delight in its beauty. Likewise one may keep a parrot in a cage, feed and nurture it, cause it to fly and play as one wishes, and rejoice in its happiness. In the same way, the universal Mother and Father, Lakṣmī-Nārāyaṇa, delight in the transformations of the non-conscious order and in the enjoyments bestowed upon conscious beings, as a king and queen delight in their play. Therefore there is nothing independently “ours.” Everything belongs to him; the protection of all of it belongs to him; even the fruit of our protection belongs to him. With this firm confidence we must seek refuge in him.
+
+Bhagavān not only grants us worldly experience but also grants liberation. Because he is endowed with qualities such as *vātsalya*, he is like a mother; because of his protecting qualities, he is also a father. He is the refuge of all and the well-wisher whose heart seeks our good. Because he is related to us in every such way, he alone is our unique refuge. He himself is also the means by which he is attained. Those who take refuge in him reach his divine abode and obtain the great bliss of his eternal *kaiṅkarya* (service). This is the teaching of verse 12.
+
+Who else possesses such supreme compassion? Apart from him, from whom could one seek refuge?
+
+> “When the accumulated fruits of karma ripen and one becomes disillusioned with everything from Brahmā downward, for such a detached person Vāsudeva alone is the supreme goal.”
+
+This teaches that Śrīman Nārāyaṇa is the refuge of all.
+
+> “The person whom Madhusūdana beholds at the moment of birth is to be known as sāttvika; he is the one who turns his thought toward liberation.”
+
+Thus persons of special good fortune receive at birth the glance of Madhusūdana, which destroys rajas and tamas, and become seekers of liberation. Such is the power of Bhagavān's gracious glance. This is contemplated in verse 13.
+
+It was said above that Bhagavān is the principal enjoyer and also that he impels us in our actions. If supreme agency and enjoyment belong to him, what then is our role? Do we possess agency at all? If we do not, how can merit and sin belong to us? This doubt arises. The sūtras teach that agency has been granted to us by Bhagavān and that our agency exists in dependence upon him. Bhagavān gives us body, senses, and instruments, together with powers of desire, knowledge, and action, and stands as our helper. He gives us śāstra as an unfailing lamp and shows us what is good and what is harmful.
+
+Just as Nala showed Damayantī, “This is the path to Vidarbha, and this is the road to Kosala,” Bhagavān makes known the good results that follow righteous action and the painful results that follow unrighteous action. He then gives us freedom to choose among them. Did he not tell Arjuna, “Act as you wish”? According to the tendencies we have formed, we choose one course or another, and the impartial Lord distributes the corresponding result. Thus responsibility for meritorious and sinful acts belongs to us. The jīvas are beginningless and karma too is beginningless; the Sūtrakāra defends this in the statement that if one objects that karma could not exist before differentiation, the reply is that both the selves and their karma are beginningless and that this is also established by scripture.
+
+Bhagavān himself says:
+
+> “These actions do not bind Me, O Dhanañjaya. I remain as one seated apart, unattached to those actions.”
+
+The selves are countless and their karmas differ endlessly, but Bhagavān has no attachment or partiality in the diverse karmas of countless beings.
+
+As he himself says, “I am equal toward all beings; none is hateful to Me and none is specially dear.” Bhagavān grants results according to the karma of conscious beings and is free from the defect of partiality. Beings are diverse because of karma - by birth, form, nature, knowledge, and innumerable other distinctions - yet in their dependence upon him he is equal toward all. He is the relative and well-wisher of everyone in every way. If he is compassionate, one may ask, why does he not immediately remove everyone’s suffering? The Ācārya answers in verse 14 that the Lord waits for the individual to turn toward him and seek protection.
+
+He is not cruel and he is not partial. He does not arbitrarily uplift some and destroy others. Whoever turns toward him and asks, “Protect me,” whoever that person may be, he protects. That is his resolve. He waits only for the conscious being's request for protection.
+
+> “Although the Lord of all is omniscient and ever compassionate, because embodied existence is governed by the order of karma, he waits for the request for protection.”
+
+This explains the point. “Friend of all beings” is one of his titles, yet it is his resolve to grant results according to each being's condition. Whatever anyone asks of him he is capable of granting, but he does not force gifts upon people merely according to his own preference. For this reason he is truly equal toward all and untouched by inequality or cruelty. Is he not the compassionate Lord who said, “Even if he were Rāvaṇa himself”? Once one understands this nature of his, would it be wise not to seek refuge in him and gain the supreme good from him? Those who understand his unconditional benevolence should place themselves and all that is theirs at his feet and become blessed.
+
+The Lord's loving concern cannot be adequately described. He is said to be dependent upon his devotees; he strives in many ways to bring his servants under the shelter of his own grace. To show the whole world that he is the protector of all and to generate faith in them, he descends in *vibhava* incarnations. As the śruti says, “Though unborn, he is born in many ways,” he takes incarnation by his own resolve. The Supreme Self explained the mystery of his incarnation to Arjuna. The avatāras are real; even in those avatāras Bhagavān's body is a divine, non-material body. The cause of incarnation is his unfailing resolve. The occasion for incarnation is the decline of dharma. The purpose of incarnation is the protection of the good. This is the mystery of Bhagavān's avatāra.
+
+> “He does not assume a body from compulsion, from karma, or from any external cause; his assumption of a body is solely for the protection of dharma.”
+
+Although Bhagavān is inconceivable and wondrous, beyond even the meditation and worship of Brahmā and the other gods, through immeasurable compassion and *vātsalya* he nevertheless assumes visible form in this world so that even children, cowherds, and ordinary people may approach him. In this he reveals the very summit of accessibility. Bhagavān himself teaches that those who truly know the mystery of his divine incarnations attain him:
+
+> “He who truly knows My divine birth and action, on abandoning the body, is not born again; he comes to Me, O Arjuna.”
+
+This is contemplated in verse 17.
+
+Even though he repeatedly assumes incarnations, people who fail to understand him do not take refuge in him. Bhagavān laments:
+
+> “Fools disregard Me when I take on a human form, not knowing My higher nature as the great Lord of beings.”
+
+Therefore, so that everyone at all times may approach him, he has manifested in the *arcā* form. The Lord who is served by Śrīdevī and Bhūdevī, who is filled with causeless and overflowing compassion, and who is known through Vedānta, becomes supremely accessible in temples such as Śrīraṅgam. His presence in the *arcā* form is itself proof of his extraordinary accessibility.
+
+The very Lord who is the supreme Light, whom the śruti praises as “By his light all this shines” and “That Light which shines beyond the highest heaven,” the unsurpassed radiance itself, restrains his brilliance and abides as Dīpaprakāśa. This is truly astonishing. In order that even ignorant and powerless people like us may behold him, that supremely compassionate one appears in this form.
+
+When Arjuna desired to see Bhagavān's universal form, the compassionate Lord not only revealed that wondrous divine form but also granted him divine sight, saying, “I give you the divine eye; behold My sovereign yoga.” Seeing that form, radiant like a thousand suns, Arjuna became overwhelmed and prayed, “Having seen this unprecedented form I rejoice, yet my mind trembles with fear. Show me once again that former form, O God; be gracious, O Lord of gods, O abode of the universe.” Bhagavān then concealed that overwhelming manifestation and showed his gentle form.
+
+Similarly, Bhagavān Kṛṣṇa appeared before Devakī in a four-armed form bearing conch, discus, mace, and lotus. Distressed by fear of Kaṃsa, the mother prayed, “O Self of the universe, withdraw this extraordinary form adorned with conch, discus, mace, lotus, and Śrī.” The Lord, full of accessibility, then assumed the appearance of an ordinary infant. In order that his devotees may easily serve him, the compassionate Hari conceals his divine brilliance and becomes visible to us. Thus the God known through Vedānta, higher than all, ruler of all, and Master of all, has appeared in the *arcā* form on the bank of the Vegavatī in sacred Kāñcī. This too is an act of his accessibility, as contemplated in verse 2.
+
+The Lord of the world, captivating the eyes and hearts of all, conceals his transcendence and displays his accessibility so as to win the minds of people. Otherwise, how could such a supreme reality become visible to us? How could he show us his divine form? How could he become subject to the mere words of surrender that we utter knowingly or unknowingly? The Ācārya calls Bhagavān *cāru-darśī* and praises his *vātsalya*. He alone deserves the praise: “He is satisfied by even a single small service and, because he regards the devotee as his own, does not remember even a hundred offenses.”
+
+The Ācārya further describes the Lord's loving activity in verse 12 by saying that he awakens those who are able to travel the Vedic path but have fallen asleep midway, and compassionately leads them toward their goal. There are two kinds of persons in the world. Some possess the capacity to perform spiritual disciplines and begin to walk the path of practice. The very fact that they have begun is a great virtue, but they may fall asleep midway. Bhagavān wakes such people, reminds them of their goal, encourages them to continue their journey, and reassures them with the teaching, “No doer of good ever comes to a bad end.” He labors so that they reach the object to be attained. Thus Bhagavān becomes their effective helper and means. These are people who possess the capacity to proceed; instruction alone is sufficient for them, after which they can continue toward the goal.
+
+The second kind are quite different. They possess no capacity to proceed at all. Very old people, tiny children, the disabled, and the blind must be carried by someone else. In the same manner, those who are utterly powerless are carried by the Lord himself to his own presence. Mere instruction is not enough for them. We are blind and without independent power of movement; we are therefore utterly dependent. The Lord himself carries people as helpless as we are. This is the highest expression of his compassion. If he himself is to become our means in this way, we must take refuge in him with exclusive dependence. This is the teaching of verse 15.
+
+The śruti summarizes that Bhagavān alone is both the one to be attained and the one who brings about attainment: “He is attained only by the one whom he chooses; to that person the Self reveals his own form.” The Bhāṣyakāra explains that the Lord is the one worthy of being chosen and that the person in whom unsurpassed love for Bhagavān arises becomes especially dear to Bhagavān. Those who love Bhagavān are loved by Bhagavān. When pleased with them, he causes them to adopt an appropriate means and brings their discipline to completion. Thus it is he who inspires a person to undertake bhakti or prapatti.
+
+For one who undertakes bhakti-yoga, from karma-yoga onward through the completion of upāsanā, whenever duties become impossible the compassionate Lord grants grace, removes obstacles born of sin, causes sattva to flourish, and brings the means of upāsanā to fruition. In this way he stands behind the means. For the one who undertakes śaraṇāgati for mokṣa, Bhagavān himself takes the place of every alternative means, such as upāsanā, and carries the matter through to its fruit. That there is no other path for us is supported by the traditional statement:
+
+> “Through supreme bhakti or through prapatti, O great sage, I am attained. I am not otherwise attainable by those who desire service to Me.”
+
+Thus the compassionate Lord causes conscious beings to undertake either bhakti or prapatti and uplifts them in a wondrous manner. This is contemplated in verse 16.
+
+He not only takes avatāras to protect conscious beings, but also stands in the form of the Guru to protect them. The Ācārya experiences this in verse 20: when the compassionate Lord assumes the body of a true Guru at the proper time, the bewildered intelligence of the self begins to turn toward its true nature.
+
+For a conscious being to attain liberation, taking refuge in an Ācārya is a principal cause. The greatness of the Ācārya is praised in the saying that even sinners, kṣatra-bandhus, and others attained liberation because they possessed an Ācārya; therefore one should become a person who has an Ācārya. The work of uplifting the self is accomplished through the Ācārya as the instrument of Bhagavān. In those whose minds are turned away from Govinda, the Ācāryas awaken discrimination through the teaching of śāstra. This too is one of Bhagavān's modes of protection.
+
+Bhagavān alone is also the giver of the fruit. Verse 24 says, “When pleased, You bring forth the desired fruits.” The wise therefore abandon difficult collections of self-accomplished means and, in their place, accept Bhagavān himself, who is omniscient and omnipotent, as taught in verse 25. Taking refuge in Bhagavān is our path. It is the great road to mokṣa. As the definition says:
+
+> “The prayerful conviction, ‘You alone become the means for me,’ is called śaraṇāgati; let it be directed toward this Lord.”
+
+If we seek refuge in the God who is omniscient, omnipotent, and naturally our well-wisher, our desired end is as good as accomplished.
+
+Thus, in this stotra Śrīmad Ācārya first establishes, through the opening group of verses, the Lord in whom śaraṇāgati is to be performed, and afterward explains the nature of the means that is to be undertaken by the aspirant.
+
+---
+
+In Viśiṣṭādvaita, Bhagavān himself is the principal means to mokṣa. The means to mokṣa is spoken of in two divisions: *siddhopāya* and *sādhyopāya*. Bhagavān is the *siddhopāya*, the eternally established means. Though the Lord is absolutely independent, he is impartial and free from cruelty. Therefore, in order that no charge of partiality or arbitrariness may arise, he causes us to undertake a *sādhyopāya* and makes that very act the pretext for protecting us. Because he grants fruits in accordance with karma, even the arising in us of faith in mokṣa is connected with special merits previously acquired, including unintentional good deeds. His compassion is the principal force that lifts us out of saṃsāra, while the particular *sādhyopāya* undertaken by us through special merit becomes the occasion for that grace.
+
+The means that obtains the favorable disposition of Bhagavān, the already-established means, is called the *sādhyopāya*. It is of two kinds, bhakti and prapatti. The Ācārya states:
+
+> “Because Śrīman, the treasure of compassion who brings about all human goals, is eternally established, the wise know him as the *siddhopāya*. Bhakti and prapatti are principally the causes that bring one under his favor; because they are to be accomplished by the seeker of the fruit, the wise call them *sādhyopāya*.”
+
+Śrī Nigamānta Mahādeśika has explained the nature of these means at length in the *Rahasya-traya-sāra* and in condensed form in this stotra.
+
+**Bhakti-yoga**
+
+Bhakti that functions as a means to mokṣa is called *bhakti-yoga*. Proper qualifications and preparatory disciplines are required before bhakti-yoga can be begun. Through study of the śāstras and association with holy and virtuous people, ordinary devotion arises in a person. Such a person must then practice karma-yoga and jñāna-yoga and attain direct realization of the self.
+
+Karma-yoga is that special form of action which is performed regularly together with the obligatory and occasional duties, with knowledge of the true nature of the self, as worship of Bhagavān, for the pleasure of Bhagavān, and without desire for personal fruits. Through karma-yoga the mind becomes pure and mastery over the senses is gained. Such a person becomes qualified for jñāna-yoga. Jñāna-yoga consists in continuous contemplation of the true nature of the self - the self that is distinct from prakṛti, that exists as the *śeṣa* and body of the Lord, and that is of the nature of consciousness. Direct realization of the self may arise directly through karma-yoga or through this jñāna-yoga. Such self-realization is the preliminary dawn of realization of the Supreme Self.
+
+One who realizes his own true nature understands that he exists solely for the Supreme Self. From then onward he continuously meditates with love upon the nature and qualities of Bhagavān, who is his supporter, controller, and *Śeṣin*. This special meditation, whose very form is unsurpassed love, is bhakti-yoga. It is to be practiced every day from that point until the day one departs for the supreme abode. Its continuity is compared to an unbroken stream of oil, and its clarity to direct perception.
+
+When this bhakti-yoga is practiced solely for the attainment of mokṣa, its initial mature stage is called *parabhakti*, an intense longing to know and behold Bhagavān. When parabhakti becomes intense, by Bhagavān's grace a full direct realization of Bhagavān arises; this is *parajñāna*. When, after directly experiencing the unsurpassed Lord in this way, an even greater intensity of love arises - an irresistible longing that this divine experience should never cease - that is *paramabhakti*. Pleased by it, the Lord of all grants the devotee eternal union with himself and eternal service.
+
+The practice of bhakti-yoga requires qualifications connected with birth and other prescribed conditions. It is not possible for persons deficient in knowledge, power, or both. Nor is it suited to those whose urgency for the fruit is so intense that they cannot tolerate delay. Those who possess such limitations may abandon bhakti-yoga, which is beyond their capacity, and undertake prapatti directly as the means to mokṣa.
+
+**Prapatti**
+
+The śāstras also prescribe surrender to Bhagavān for the removal of sins that obstruct the commencement of bhakti-yoga. In such a case śaraṇāgati or prapatti serves as an auxiliary to the means of mokṣa. Just as it can complete another means, it can also directly function as the means to mokṣa. Bhakti is therefore called a means to be practiced, whereas prapatti is the readily accomplished means. In bhakti-yoga Bhagavān is the object to be attained and bhakti is the means that leads to him. In prapatti, Bhagavān himself is both the object to be attained and the effective means of attainment. In the place occupied by prolonged bhakti-yoga, prapatti chooses Bhagavān himself.
+
+What, then, is prapatti? The word is derived from the verbal root *pad*, “to go” or “to attain.” Since roots expressing motion can also convey knowledge, the knowledge intended here takes the form of trust: “He will protect me.” In the word *prapatti*, the prefix *pra-* indicates the intensification of this trust. It therefore points to *mahā-viśvāsa*, great and unwavering confidence. Hence it is said, *prapattir viśvāsaḥ* - prapatti is trust. It is also called śaraṇāgati, “taking refuge,” or simply “seeking shelter.” Terms such as *nyāsa*, *nikṣepa*, and *tyāga* are also used. Because these words carry the sense of placing, entrusting, or offering, prapatti means offering oneself to Bhagavān and leaving the burden of one's protection to him.
+
+It is also called *ātma-yāga*, the sacrifice of the self. A sacrifice is a definite intention to offer a particular oblation to a particular deity. Here the special intention is: “I offer to Śrīman Nārāyaṇa the highest oblation, namely my own self.” In ordinary life, when we cannot accomplish a desired goal either by ourselves or through someone else, we seek the shelter of a capable and knowledgeable person who can accomplish it. The essence of śaraṇāgati is the prayer addressed to Bhagavān: “Without depending on any effort of mine, You Yourself must bring this desired end to fulfillment for me.” The Ācārya defines it in the *Śrīmad Rahasya-traya-sāra*:
+
+> “When a desired end is impossible to accomplish by oneself or by any other means whatsoever, the entrusting of the burden, accompanied by supplication, is called *prapadana*. Its distinctive conviction is: ‘From this point onward, without depending upon any effort of mine, You who are capable must accomplish that end.’”
+
+When we realize that we cannot accomplish our own protection, we pray to the Lord who is fully capable of accomplishing it: “You Yourself become the means for me, who am powerless, and grant it,” and we cast ourselves at his feet. That is śaraṇāgati. It involves the contemplation of our *śeṣatva*, complete servitude and dependence. Since we belong to him, there is in truth nothing that is “ours.” The conviction is that he protects what already belongs to him for his own purpose. Casting away the egoistic notions “I,” “mine,” and “for me,” and replacing them with “You,” “Yours,” and “for You,” we contemplate: “My self and all that is connected with me belong to him; the burden of their protection is his; the fruit of their protection is also his.” To seek refuge in him with this understanding is śaraṇāgati. The Ācārya says in the *Nyāsa-daśaka*:
+
+> “My self, the burden of my protection, and likewise the fruit of my protection are not mine at all; they belong only to Śrīpati. Knowing this, the wise person should place the self in him.”
+
+**Who Is Eligible for Prapatti?**
+
+Śrīmad Ācārya explains both the nature of prapatti and those who are eligible for it in verse 26, describing it as a means that is always appropriate, free from fear, independent of other means, universally open, and productive of every desired good. Prapatti is called a sixfold yoga. Just as in aṣṭāṅga-yoga the disciplines of yama, niyama, āsana, prāṇāyāma, pratyāhāra, dhāraṇā, and dhyāna are limbs while samādhi is the principal member, so in prapatti *ātma-nikṣepa*, the placing of oneself, is the principal member and the remaining five are its limbs.
+
+Prapatti is especially the means for those who are powerless. Those who are unable to practice bhakti-yoga, those who lack the required knowledge and other capacities, those who do not possess the qualifications of birth and disposition required for bhakti-yoga, those who cannot endure the long delay until bhakti-yoga reaches completion, and those who possess an intense longing to attain Bhagavān are eligible for prapatti. Prapatti applies equally to those who are otherwise qualified for bhakti-yoga and those who are not. It does not require karma-yoga, jñāna-yoga, meditation, and the other auxiliaries demanded by bhakti-yoga. Persons of every class and every condition of life have access to prapatti.
+
+Just as bhakti-yoga can produce desired results in this world and the next, prapatti also yields the fruit sought by the practitioner, whether worldly prosperity or liberation. Thus prapatti is suited to those incapable of bhakti and similar disciplines; it does not depend upon another means; it is open to all qualified seekers; it bestows all desired ends; it is easy to perform; it removes all that is undesirable; it gives its fruit quickly; and it is to be performed only once. It contains none of the dangers and difficulties of bhakti-yoga while possessing all its beneficial features. A practitioner of bhakti-yoga may have to wait until the exhaustion of prārabdha karma before obtaining the fruit; a prapanna need not wait in that way. According to the intensity of his longing, the prapanna may receive the sought fruit immediately or at the end of the present body.
+
+Prapatti is also counted among the Brahma-vidyās, as indicated by the sūtra that distinguishes vidyās by differences of designation and other features. Even for the completion of bhakti-yoga, prapatti is indispensable: without lovingly offering oneself and all that is one's at Bhagavān's lotus feet, no spiritual accomplishment is complete. Prapatti is therefore an essential auxiliary to bhakti, and it also functions directly as a means to mokṣa. Since the Lord, pleased by bhakti and prapatti, grants the fruit, prapatti becomes a direct means to liberation. Its superiority to bhakti-yoga is expressed in the traditional statement:
+
+> “Those who are devoted to righteous conduct, the pure, and those accomplished in Sāṅkhya and Yoga do not equal even a ten-millionth part of one who has taken refuge.”
+
+The śāstras state that three conditions are indispensable for performing prapatti. First is knowledge of the relationship between oneself and the Supreme Self; this is obtained from śāstra and the instruction of the Guru. Second is *ākiñcanya*, the realization that one has no capacity to accomplish the other means - karma, jñāna, and bhakti - by one's own strength. Third is *ananya-gatitva*, firm certainty that there is no protector other than Bhagavān. In addition, one must not seek any independent purpose apart from the attainment of Bhagavān. Those who possess these conditions are eligible to perform prapatti.
+
+**The Limbs of Prapatti**
+
+In verse 26, beginning with the sense “O Master, declaring that You Yourself are the means, they place their own burden upon You of infinite power,” the Ācārya describes the limbs of prapatti and the procedure of its performance. Prapatti, which is called a sixfold yoga, has five auxiliary limbs. *Ātma-samarpaṇa*, *nyāsa*, or *bhara-samarpaṇa* - entrusting the burden of one's protection - is the principal act. The five limbs describe the disposition in which that burden is to be entrusted.
+
+> “The resolve to do what is favorable, the abandonment of what is unfavorable, the confidence ‘He will protect me,’ the choosing of him as protector, self-surrender, and humility - these six constitute śaraṇāgati.”
+
+The resolve to do only what is favorable to Bhagavān and the renunciation of what is unfavorable to him are two limbs. One is positive engagement and the other is abstention. Together they establish the determination to do only what is pleasing to Bhagavān. The reason is that we are servants of the Supreme Self. When knowledge of our *śeṣatva* arises, we resolve in every way to follow the pleasure of the Lord of lords who is our Master. Through the resolve and practice of these two limbs we become followers of Bhagavān's command and avoid the danger of transgressing it.
+
+*Kārpaṇya* is contemplation of our helplessness. It is the destruction of the pride, “I can protect myself.” Our humility draws forth the compassion of Bhagavān. Remembering the reality of our exclusive dependence and the absence of any other refuge, we confess our inability. As the tradition states, humility causes the turning away from all other means and thus establishes exclusive reliance upon the one means.
+
+The Ācārya indicates *mahā-viśvāsa*, great confidence, in verse 27 through words meaning “free from all anxiety.” The statement “From the confidence ‘He will protect me’ arises the adoption of the desired means” explains its function. We entrust our protection only to someone whom we firmly believe capable of protecting us. This confidence is what later makes complete freedom from anxiety possible. When we understand our ignorance, smallness, and powerlessness, and Bhagavān's omniscience, greatness, omnipotence, and supreme compassion, the conviction arises that protection from him is certain. This confidence, which cannot be shaken by any contrary reasoning, is *mahā-viśvāsa*. Before prapatti it impels us to perform surrender; after prapatti it produces freedom from anxiety.
+
+To pray, “O Master, You Yourself become my means,” is *goptṛtva-varaṇa*, choosing him as protector. Mokṣa is a puruṣārtha just as dharma, artha, and kāma are puruṣārthas, and therefore, just as one petitions for other desired ends, one must explicitly petition for mokṣa. As the tradition says, choosing the protector consists in expressing one's own intention. Thus declaring one's desire for mokṣa is one limb of prapatti. If we never ask, there is no occasion for the Lord to grant the requested protection in the mode intended by śaraṇāgati. Therefore we must present our petition for mokṣa to the Supreme Self, the wish-fulfilling tree who can grant whatever fruit is sought.
+
+The five auxiliary limbs are therefore: the resolve to act favorably, abandonment of what is unfavorable, great confidence, humility, and choosing Bhagavān as protector. The entity that is to be protected must then be offered, together with these five, to the Supreme Self who is the protector. This is *ātma-nikṣepa*, the placing of oneself. This surrender is to be made only once.
+
+The Upaniṣadic image, “The Praṇava is the bow, the self is the arrow, and Brahman is said to be the target; it must be pierced without distraction, and the arrow must become one with the target,” compares it to the act of a steady archer. Prapatti, performed with great confidence and the other limbs, is once-for-all; it is not repeatedly performed. To repeat the same act as though the first were insufficient would imply incompleteness of confidence. Śaraṇāgati is also compared to the Brahmāstra. The Brahmāstra does not tolerate association with other weapons; similarly, prapatti must not be combined with another independent means. Only then does it fully bear fruit.
+
+In the *Śrīmad Rāmāyaṇa*, this kind of complete prapatti may be seen in the episode of Trijaṭā and in the episode of Vibhīṣaṇa's surrender. All these special meanings are contained in the Dvaya-mantra.
+
+**Complete Prapadana**
+
+Prapatti performed for the fruit of mokṣa is called complete prapatti. There are different classes of eligible seekers in the world. Bhagavān himself states in the Gītā that devotees are of four kinds. Seekers of prosperity, seekers of the experience of the self, and seekers of Bhagavān all approach Bhagavān; through prapatti all these kinds of fruits can be obtained. Yet those who, desiring only mokṣa, perform prapatti solely for the attainment of Bhagavān are exceedingly rare. The Ācārya therefore describes the acquisition of such prapannas as a gain that even Bhagavān longs to obtain, saying in verse 28, in effect, “O Dīpaprakāśa, after a very long time You obtain as Your own those who have cast their very selves at Your feet.”
+
+Lakṣmaṇa expressed this exclusive devotion when he said:
+
+> “I do not choose the conquest of heaven or immortality; nor do I desire the sovereignty of the worlds without You.”
+
+Devotees who desire nothing apart from Bhagavān are very rare.
+
+The tradition states:
+
+> “The entrusting of the burden of protection is common to all who seek any fruit; but the offering of one's very nature and of the fruit itself is an additional feature of those who desire mokṣa.”
+
+Thus specially blessed persons perform three forms of offering to Bhagavān: the offering of their very self, the offering of the fruit, and the offering of the burden of protection. Those who seek either mokṣa or another result entrust to Bhagavān the burden of protection. Those who seek other fruits are interested in the enjoyment of those fruits and are eager to experience them personally. But seekers of mokṣa contemplate that their own self and all objects connected with them belong to Bhagavān and therefore make *svarūpa-samarpaṇa*, the offering of their essential self. Along with entrusting the burden of protection to him, they contemplate that the benefit resulting from their protection also belongs to him, the principal enjoyer.
+
+The procedure of taking refuge in Bhagavān with the contemplation of *śeṣatva* is as follows. One must renounce the sense of agency, “I am the doer”; the sense of ownership, “This is mine”; and the claim to the fruit, “The result of this belongs to me.” One should contemplate the five auxiliary limbs beginning with the resolve to act favorably. With these contemplations, after bowing to the guru-paramparā and reciting the Dvaya-mantra, one offers oneself to the omnipotent Lord together with the offering of the self, the burden, and the fruit. This is complete prapatti.
+
+**[Reconstructed reading of a damaged Sanskrit quotation from the *Nyāsa-daśaka*:]** the intended sense is, “Place in the Lord these three - oneself as belonging to him, one's burden as subject to him, and one's purpose as his own.”
+
+When performing prapatti, different mantras may be employed according to the eligibility of the person. The Ācārya indicates this in verse 29 with the phrase “or another formula suitable to one's own eligibility.” One may perform surrender at Bhagavān's two feet either through Vedic mantras received in the line of tradition or through the sacred utterances of the divine seers such as Parakāla and Parāṅkuśa. Vedic mantras are accompanied by Praṇava; Tantric mantras are without Praṇava; statements from the Itihāsas and Purāṇas are open to all classes of eligible seekers. One should perform prapatti using a formula appropriate to one's own eligibility.
+
+The texts say that the principal mantras are Vedic and are accompanied by Praṇava, whereas those without Praṇava are called Tantric. Whether accompanied by Praṇava or not, these formulas can accomplish all purposes. Another traditional statement says that even where many mantras and many procedures are taught, the utterance “namo nārāyaṇāya” is capable of accomplishing all ends.
+
+Prapannas endowed with such great confidence are extremely rare. Those who avoid all contact with other deities as independent refuges and worship Bhagavān alone are *ekāntins*. Among them, those who are untouched even by desire for any other result are *paramaikāntins*. Having placed the burden of their protection at the feet of the omnipotent universal *Śeṣin*, unable to tolerate delay in attaining Bhagavān, and regarding service alone as their purpose, such supreme prapannas are indeed the most exalted.
+
+**How Is Prapatti Performed?**
+
+As explained above, knowledge of the true nature of oneself and of the Supreme is the basic cause of the practice of prapatti. For firm and unshakable knowledge of reality to arise, one must take refuge in an Ācārya. Ācārya-samāśrayaṇa is like the dawn preceding mokṣa. Through the compassion of Ācāryas who are learned in scripture and established in Brahman, discrimination arises in us. These supremely compassionate teachers show us the road to our uplift.
+
+There are several procedural modes of prapatti. Chief among them are *ukti-niṣṭhā*, *ācārya-niṣṭhā*, and *sva-niṣṭhā*. The fruit of all three is the same.
+
+In *ukti-niṣṭhā*, even if a person does not have detailed understanding of the limbs beginning with favorable resolve, he possesses humility born of the conviction that there is no refuge other than the Lord and confidence that the Lord will protect the one who seeks him. The Ācārya teaches a complete formula of prapatti, and the person repeats it and thereby surrenders. The illustration is that of innocent princes of a feudatory king who repeat, exactly as their attendants teach them, the words by which they seek shelter from the emperor. Even if they themselves do not understand the full meaning of what they say, the utterance is sufficient to draw the grace of the all-perfect Lord. Thus, even when detailed knowledge is absent, if the formula of surrender is repeated with trust as instructed, it bears fruit. This is the force of the teaching that the Dvaya, uttered in whatever valid manner one has been taught, brings the fruit of refuge.
+
+In *ācārya-niṣṭhā*, we ask the Ācārya to entrust the burden of our protection to Bhagavān on our behalf. The compassionate Ācārya then petitions Bhagavān for us. Our own direct act consists in taking refuge in the Ācārya. In this mode, the Ācārya performs śaraṇāgati to Bhagavān on behalf of each individual who has taken shelter in him. The *Śaraṇāgati-dīpikā* refers to this in verse 30, and related texts say, in effect, “The people have been entrusted to you, O foremost teacher, as subjects are entrusted to a fatherly king.”
+
+In *ukti-niṣṭhā* there is an act on the seeker's part, though clarity of knowledge may be limited. In *ācārya-niṣṭhā* there is no independent personal exertion of this kind, yet the fruit is still attained. The Ācārya illustrates the point in the *Nyāsa-tilaka*: a blind man reaches the road to Lord Raṅganātha by being guided, and a lame man placed inside a boat is carried across by the boatman.
+
+Those endowed with both knowledge and the capacity for the act may themselves directly perform prapatti to Bhagavān. This is called *sva-niṣṭhā*. Whichever of these modes is used, the fruit of prapatti is the same.
+
+The performance of prapatti involves three sets of duties: (1) duties prior to prapatti, (2) duties at the time of prapatti, and (3) duties after prapatti. These apply to every person who performs prapatti to the Lord.
+
+The preliminary duty is what must be done before prapatti. Taking refuge in an Ācārya, obtaining knowledge of tattva through the Ācārya, and securing the *puruṣakāra* are preliminary duties. What is *puruṣakāra*? When we wish to obtain the favor of one person, another person who can secure that favor for us acts as mediator or *puruṣakāra*. Śrīdevī is such a mediatrix for us: she causes Bhagavān not to dwell upon our faults and turns his gracious disposition toward us. Therefore we first seek refuge in Śrīdevī, obtain her grace, and then surrender to Bhagavān. Bhagavān then bestows his full grace upon us. Why not simply approach Bhagavān directly? Because such confidence is rare in us; the ever-gracious Goddess causes the Lord's mercy to flow toward us. This is the purport of the preliminary duty.
+
+The duty at the time of prapatti is to offer to the universal Master, together with the five limbs, ourselves, the burden of our protection, and the fruit of that protection. After this self-offering comes the subsequent duty. Those who have performed prapatti must, in the period after surrender, carry on Bhagavad-kaiṅkarya and Bhāgavata-kaiṅkarya suitable to their condition. This is the post-prapatti duty.
+
+These three types of duty have been described from the standpoint of the conscious self. Correspondingly, the universal Protector also has three kinds of function. His preliminary function is to be pleased with Śrīdevī, who is the *puruṣakāra*, and with her mediating activity. His function at the time of prapatti is to accept all the burdens entrusted by the conscious beings who seek refuge in him. His post-prapatti function is to bestow devotion and other goods that are ends in themselves and finally to grant complete service to himself. When our self-offering is made to the omnipotent Lord in this way, Bhagavān accepts the burden of our protection and grants us his service and the other fruits.
+
+**The Duties After Prapatti**
+
+Beginning with verse 30, whose sense includes the image of wearing *kaiṅkarya* like an auspicious marriage-thread amid exalted divine enjoyments, the Ācārya describes the post-prapatti duties of the surrendered person. The issue is how one who has surrendered to Bhagavān for mokṣa should live thereafter. In the *Rahasya-traya-sāra*, the Ācārya cites Bhagavad Rāmānuja's teaching on the conduct of a prapanna.
+
+A prapanna should not imagine that the journey or destiny of the self is under his independent control; it belongs to Bhagavān. To think otherwise would make the earlier self-surrender false. Nor should he imagine that the maintenance and course of the body are ultimately under his independent control; these proceed under karma. To claim absolute independence there would amount to rejecting śāstra. His real concern is therefore to engage, with body, speech, and mind, in the Bhagavad-kaiṅkarya that is his true goal. Five forms of such service are enumerated:
+
+1. To study the *Śrībhāṣya* and propagate its teaching.
+2. If one lacks the capacity for that, to study and propagate the sacred utterances of the great devotees, such as the Drāviḍa-prabandha.
+3. If one is not qualified even for that, to perform service in the Divya-deśas, such as making offerings, maintaining lamps, and offering garlands.
+4. If even that is beyond one's capacity, to contemplate the meaning of the Dvaya-mantra.
+5. If even that cannot be done, to remain under the shelter of a Vaiṣṇava who regards one as his own.
+
+As long as one remains in this world, one should delight in the company of Bhagavān's devotees and keep far away, with fear, from those who hate Bhagavān. One should carry service to Bhagavān through to service of the Bhāgavatas. The prapanna performs Bhagavad-kaiṅkarya purely as an end in itself, not for an ulterior reward.
+
+A traditional verse expresses the ideal: “Living always according to the fivefold daily discipline, worshipping Hari with pure substances such as flowers acquired righteously, according to one's ability - thus shall I pass my days.” Following the example of Bharata, who first offered everything to Rāma's sandals and acted only afterward in accordance with that trust, the prapanna remains absorbed in Bhagavad-service using wealth acquired by righteous means.
+
+Just as a married woman who desires to preserve the marital state safeguards her auspicious marriage-thread as something valuable in itself, the prapanna safeguards and practices the puruṣārtha of *kaiṅkarya*, beginning with Bhagavān and extending to the Bhāgavatas, as an end in itself. The *Rahasya-traya-sāra* explains with the analogy that a wife preserves the marriage-thread, garments, and other signs of marriage, and that the prapanna should similarly preserve the śāstrically ordained path of service to the Lord.
+
+One may raise a doubt. A conscious self surrenders to Bhagavān because of special good fortune; but what of the merits and sins accumulated before prapatti, and what of merit and sin acquired afterward? Must they not produce their fruits? The answer is that there is no such obstacle. Through the prapatti performed by the prapanna, as in Brahma-upāsanā, the entire stock of accumulated merit and demerit is destroyed. Not only that: apart from the portion of prārabdha karma that has been accepted as necessary for the continuance of the present body, other karmic obstructions are destroyed as well. The tradition states that this readily accomplished means is capable of destroying even a large portion of prārabdha. Furthermore, subsequent merit or demerit arising accidentally does not cling to the prapanna. Thus he becomes free from sin. The Sūtrakāra also describes the destruction of earlier and later sin upon the attainment of this knowledge and surrender.
+
+A prapanna does not deliberately perform sinful acts after surrender. If, through the force of karma, a deliberate fault nevertheless occurs, the Lord who is bound by the prapanna's surrender brings about its removal - either by causing expiatory acts to be performed or, if necessary, by giving a light corrective experience - and finally grants eternal service. We must understand that the fruit of validly performed prapatti never fails. As long as the present body remains, the prapanna should not transgress śāstric discipline; he should perform service in the form of obeying Bhagavān's commands and prohibitions.
+
+The traditional injunction is to preserve dharma, protect the family and social order, sustain the world, and maintain established boundaries, doing what is pleasing to the God of gods. A wise person should not even mentally abandon Vedic conduct. The Ācārya further explains in verse 35 that Bhagavad-kaiṅkarya must extend to Bhāgavata-kaiṅkarya, because dependence upon Bhagavān, the ocean of excellent qualities, naturally takes the form of service to his devotees as well.
+
+There are certain marks by which the conduct of a prapanna firmly established in tattva, hita, and puruṣārtha may be recognized. The following are signs of *svarūpa-niṣṭhā*, firm establishment in the true nature of the self:
+
+1. If others insult or dishonor him, he reflects on the distinction between self and body and abandons grief, knowing that the insult does not touch his true self.
+2. He feels compassion for those who insult him, because by doing so they become liable to sin.
+3. He feels gratitude toward them for reminding him of faults that may exist in him.
+4. He remains free from agitation, reflecting that they too act under the Lord's ordering and according to karmic circumstances.
+5. He rejoices that through such experiences some portion of his prārabdha karma is being exhausted.
+
+One in whom these signs are present may be known to possess firm establishment in the true nature of the self.
+
+The signs of firm establishment in the *upāya*, the means, include the following: he believes that apart from the Lord of all there is no one who is ultimately his refuge or benefactor; he does not become afraid even when circumstances arise that ordinarily cause fear of death; at such moments he rejoices that mokṣa is drawing near; having surrendered to Bhagavān he abandons independent effort regarding the final protection for which he surrendered; and he remains unburdened and fearless, knowing that the obtaining of what is favorable and the removal of what is unfavorable now lie with Bhagavān.
+
+**[Reconstructed reading: the transcript of the following list on the original pages is severely damaged.]** The signs of firm establishment in the puruṣārtha include remaining unattached to the bodily journey that proceeds according to karma, experiencing the unavoidable pleasant and unpleasant conditions of embodied life without possessiveness, not seeking worldly advancement as an independent goal, and cultivating increasing taste for the service that accords with one's true nature. The Ācārya explains in the *Rahasya-traya-sāra* that through such marks one may know the presence of firmness in one's *svarūpa*, *upāya*, and *puruṣārtha*.
+
+**Attainment of the Puruṣārtha**
+
+The prapanna who has thus taken exclusive refuge in Bhagavān begins, even while still in this world, to rejoice in the great bliss that awaits him. From now onward he lives a pure life, performing Bhagavad-kaiṅkarya with his entire being and looking only toward the attainment of Bhagavān. When the lifespan allotted by Bhagavān has been completed, then by Bhagavān's grace, at the final moment, remembering the divine name and being guided by him, he departs through the highest channel, leaves the body, travels by the *arcirādi-mārga* attended by the divine conductors, reaches the Supreme Brahman, and attains union with the Supreme Self in the sense taught by the śāstra.
+
+The śruti teaches that when the serene self rises from this body, reaches the Supreme Light, and manifests in its own true form, it attains its proper condition. The sūtra states, “Upon reaching, there is manifestation in one's own nature, because of the word ‘own.’” One may object that the self's own nature is eternally existent and therefore cannot be newly produced. The answer is given by the sūtra stating that it is “liberated,” in accordance with the scriptural promise. The self, freed from the body produced by karma and abiding in its natural nature, is spoken of as having “manifested” its true form. Its nature had previously been obscured by ignorance in the form of karma; when Brahman is attained, that obstruction ceases. This is what is meant by the manifestation of one's true nature.
+
+The liberated self inherently possesses the eight qualities beginning with freedom from sin, but in the state of saṃsāra they are obscured by karma and in liberation they shine clearly. Therefore the text says:
+
+> “Just as moonlike brilliance is not newly produced in a jewel when its dirt is washed away, so knowledge is not newly produced in the self when its defects are removed.”
+
+These qualities are not newly created; they become manifest. The Ācārya contemplates precisely this in verse 40 with words meaning, “the eternally established true nature shines forth.”
+
+The experience of the liberated self in whom the eight qualities have become manifest is described by scriptural statements such as: “He enjoys all desires together with the all-knowing Brahman”; “Then, shaking off merit and demerit, stainless, he attains supreme similarity”; and “They attain similarity to My nature.” The Sūtrakāra establishes the inseparability of this experience in the sūtra “because it is seen as non-separate.” Free from even the trace of ignorance and endowed with true knowledge, the liberated self directly realizes that it exists as a mode of Brahman and that the Supreme Person is the agent and ground of all.
+
+Accordingly, when it experiences “I am Brahman,” the meaning is not that the individual self becomes the independent Supreme, but that “I am of Brahman; Brahman is my inner Self, and I exist as his mode.” The liberated self experiences bliss comparable to that of the Supreme Person. Because the jīva remains the *śeṣa* of the Supreme Self, it does not acquire the unique lordship by which the Supreme rules and creates the universe. In other respects, however, it attains similarity to Bhagavān. The Sūtrakāra excludes cosmic governance from the liberated self because the creation and rulership of the universe belong uniquely to the Supreme; another sūtra teaches equality specifically in enjoyment. The Ācārya contemplates all of this in verse 40, saying that the liberated ones attain supreme equality with the Lord in the enjoyment proper to those fixed in his nature.
+
+Thus the conscious self, having performed prapatti to Bhagavān with exclusive dependence, obtains the eternal service of Bhagavān that is its true goal and becomes blessed.
+
+After establishing the nature of Bhagavān, who is the supreme object to be attained, the nature of the *sādhyopāya* to be undertaken for attaining him, and the state of attainment that results from it, the Ācārya uses the remaining part of the stotra to show how prapannas should daily pray for Bhagavān's grace in the period after surrender. In many ways he contemplates that the protection of those who have bowed to him is Bhagavān's own responsibility.
+
+Thus this stotra praises Bhagavān's nature, form, and qualities while teaching *tattva*, *hita*, and *puruṣārtha*. It contains the essential meaning of the *Śrīmad Rahasya-traya-sāra*. It is also a compendium of the Brahma-sūtras insofar as they explain the nature of the goal and the means. Following the model of Bhagavad Yāmunācārya's *Stotra-ratna*, it is a beautiful hymn intended to please Bhagavān, the very embodiment of rasa. At the same time it is a radiant lamp that illuminates the doctrine of śaraṇāgati together with its various distinctions.
+
+This doctrine of prapatti is not limited only to Śrīvaiṣṇavas. In one form or another, dependence on a supreme refuge appears among many seekers. Theistic Christians and Muslims believe in dependence upon God. Buddhists and Jains speak of taking refuge in the Buddha or the Tīrthaṅkaras. Other Vedāntic schools such as Advaita, Dvaita, and related traditions also acknowledge forms of surrender. Revered Śaṅkara Bhagavatpāda prayed, “O compassionate Nārāyaṇa, I take refuge at Your pair of lotus feet.” Śrī Madhusūdana Sarasvatī, in his exposition of the Gītā, extolled surrender to the Lord as the supreme secret of all śāstric teaching. Śrī Madhvācārya too proclaimed the greatness of surrender, declaring that śaraṇāgati bestows the fruit of mokṣa. Other Vaiṣṇava schools similarly assign a distinct place to taking refuge.
+
+All these traditions employ surrender to bring their respective disciplines to completion. They accept that, for the discipline they regard as the means to mokṣa to become fully effective, some form of surrender is indispensable. The distinct Viśiṣṭādvaita experience is that śaraṇāgati, besides completing other disciplines, can itself directly function as the means to mokṣa. In accordance with śruti, prapatti has therefore been practiced as a direct means to liberation from ancient times.
+
+The true nature of the liberated servant is to know Bhagavān's intention - through scripture here and through direct perception in liberation - and to act in accordance with it. When Bhagavān's intention is examined, it becomes clear that service to the Bhāgavatas is especially dear to him. The texts say, “My love is greater toward those who are devoted to My devotees; therefore the devotees of My devotees are especially worthy of worship”; they praise “love for the people devoted to Me”; and they declare, “Those who worship no other deity, who are dear to My devotees, and who take refuge in Me alone are proclaimed to be My devotees.” Thus one who is devoted to Bhagavān's devotees becomes especially dear to Bhagavān.
+
+Just as Bhagavān honors the devotee, saying, “The jñānī is My very self - such is My judgment,” he also honors the devotees of his devotees. This *Bhāgavata-śeṣatva*, belongingness and service to Bhagavān's devotees, arises because it is desired by Bhagavān; it also arises naturally from knowledge of their qualities and one's love for them. The objection that such service to Bhāgavatas might damage *paramaikāntitva*, exclusive devotion to Bhagavān, is not valid. It is precisely the conduct appropriate to the exclusive devotee, for it consists in following the will of one's Lord. This service to Bhāgavatas, arising from the knowledge that one is the *śeṣa* of Bhagavān, has no petty ulterior aim.
+
+Because such Bhāgavata-service exists even in the liberated state, it is natural; because it is occasioned by a special knowledge of one's relationship with Bhagavān, it also has a relational basis. There is no contradiction in Bhāgavatas being mutually *śeṣa* and, in a derivative sense, *śeṣin* to one another. By his independent will Bhagavān has conferred upon all his devotees a share in the privilege of being served by other devotees. All conscious selves belong to Bhagavān and are fit to be used as he wishes. Therefore, according to his will, service to and service by Bhāgavatas arise. In this way *Bhāgavata-śeṣatva* and Bhāgavata-kaiṅkarya become for them the very highest limit of the puruṣārtha.
+
+---
+
+
+**Śaraṇāgati Dīpikā — Text and Commentary**
+
+> May the illustrious Veṅkaṭanātha, the lion among poets and logicians, the foremost Vedāntācārya, ever dwell in my heart.
+</details>
+
+<details><summary>अवतारिका - परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Śrī Śaraṇāgati Dīpikā — Complete English Translation with the Traditional Commentaries**
+
+**Author of the mūla:** Śrī Vedānta Deśika (Śrī Veṅkaṭanātha / Nigamānta Mahādeśika)  
+**Commentaries in the 1910 Kumbakonam edition:** Gārgya Veṅkaṭācārya; Śrīśaila Tirumalai Nambi Rāghavārya; Tamil *Drāviḍa-pratipada-vyākhyā* of Kīdāmbi M. Rājagopālācārya.
+
+> **Editorial method.** This translation follows the uploaded 1910 scan. Page numbers, running heads, printer's ornaments, price lists, and other publishing noise are omitted. The Sanskrit mūla of each verse is given in Devanāgarī. The three commentarial strata are kept separate. Sanskrit or Tamil passages quoted inside a commentary are to be reproduced in the original script before their translation. Where the old Grantha/Tamil print is damaged or a reading cannot be recovered with certainty, this is marked explicitly as an editorial reconstruction rather than silently emended.
+>
+> **Current state of this working file:** the translation has now been extended through the authentic concluding verse, Śaraṇāgati Dīpikā 59. See the concluding source-fidelity note regarding portions of the old Grantha/Tamil commentaries that cannot be read literally from the scan.
+
+---
+
+**Opening Benediction**
+
+**Mūlam**
+
+> श्रीः ॥  
+> श्रीमान् वेङ्कटनाथार्यः कवितार्किककेसरी ।  
+> वेदान्ताचार्यवर्यो मे सन्निधत्तां सदा हृदि ॥
+
+**Translation**
+
+Śrī. May the illustrious Veṅkaṭanāthārya, the lion among poets and dialecticians, the eminent Vedāntācārya, ever be present in my heart.
+
+---
+
+**Tamil Padavurai — Introductory Verse**
+
+**Tamil Mūlam**
+
+> வேதாந்ததேசிகனும் வித்தகனுஞ் செய்தருளும்  
+> வேதாந்த நூலதனின் மேன்மை பெற — வேதநூல்  
+> செய்ய சரணகதியின் தீபிகைக்குத் தமிழுரையைச்  
+> செய்யவவன் ஸ்ரீணையே சேர்ப்பு.
+
+**[Editorial note: a few letters in the fourth pāda are indistinct in the scan; the wording above follows the most contextually coherent reading.]**
+
+**Translation**
+
+To bring out the excellence of the Vedāntic work graciously composed by Vedānta Deśika, that accomplished master, I undertake a Tamil exposition of the *Śaraṇāgati Dīpikā*; for accomplishing it, I resort to his auspicious feet.
+
+---
+
+**Tamil Padavurai — Avatārikā to the Work**
+
+**Kīdāmbi M. Rājagopālācārya**
+
+Śrī Nigamānta Mahādeśika, who bears the sacred names **Śrī Veṅkaṭanātha** and **Vedāntācārya**, has already graciously expounded the tradition of śaraṇāgati in the work called the **Śrī Rahasyatrayasāra**. He now sets forth that same śaraṇāgati-sampradāya, under the title **Śaraṇāgati Dīpikā**, in the form of a stotra consisting of sixty ślokas addressed to Bhagavān **Dīpaprakāśa**, who shines in beautiful Kāñcī.
+
+Of these verses, by the first two ślokas he performs an auspicious invocation (*maṅgala*) both through their words and through their subject-matter, so that the work which he has undertaken may proceed without obstacle and reach a happy completion. Accordingly, he begins the first with **“padmāpateḥ”** and the second with **“nityam.”**
+
+---
+</details>
+
+<details><summary>अवतारिका - परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**श्रीशरणागति-दीपिका — परम्परागत व्याख्याओं सहित सम्पूर्ण हिन्दी अनुवाद**
+
+**मूलग्रन्थकार:** श्रीवेदान्तदेशिक (श्रीवेङ्कटनाथ / श्रीनिगमान्तमहादेशिक)  
+**१९१० कुम्भकोणम् संस्करण में सम्मिलित व्याख्याएँ:** गार्ग्य वेङ्कटाचार्य; श्रीशैल तिरुमलै नम्बि राघवार्य; किडाम्बि एम्. राजगोपालाचार्यकृत तमिळ् *द्राविड-प्रतिपद-व्याख्या*।
+
+> **सम्पादकीय पद्धति।** अनुवाद उपयोगकर्ता द्वारा दिये गये १९१० के स्कैन का क्रम मानता है। पृष्ठ-संख्या, रनिंग-हेड, मुद्रक-अलंकरण, मूल्य-सूची आदि ग्रन्थेतर सामग्री छोड़ी गयी है। प्रत्येक श्लोक का मूल देवनागरी में दिया गया है। तीनों व्याख्याओं को पृथक् रखा गया है। व्याख्याकार जहाँ संस्कृत अथवा तमिळ् स्रोत उद्धृत करते हैं, वहाँ पहले मूल और उसके बाद अनुवाद दिया जायेगा। जहाँ पुराने ग्रन्थ-लिपि मुद्रण में अक्षर अस्पष्ट, भग्न अथवा संदिग्ध हैं, वहाँ बिना सूचना दिये पाठ नहीं बदला गया है; ऐसे स्थान स्पष्ट रूप से ‘सम्पादकीय पुनर्निर्माण’ के रूप में चिह्नित किये गये हैं।
+>
+> **अनुवाद-स्थिति:** यह फ़ाइल *शरणागति-दीपिका* के प्रामाणिक समापन-श्लोक ५९ तक पूर्ण की गयी है। पुराने ग्रन्थ-लिपि संस्कृत तथा प्रारम्भिक तमिळ् मुद्रण के जिन अंशों को स्कैन से अक्षरशः सुरक्षित रूप में पढ़ना सम्भव नहीं था, वहाँ इस सीमा को स्पष्ट रूप से चिह्नित करते हुए अत्यन्त संयत अर्थानुवाद दिया गया है।
+
+---
+
+**प्रारम्भिक मङ्गलाचरण**
+
+**मूलम्**
+
+> श्रीः ॥  
+> श्रीमान् वेङ्कटनाथार्यः कवितार्किककेसरी ।  
+> वेदान्ताचार्यवर्यो मे सन्निधत्तां सदा हृदि ॥
+
+**हिन्दी अनुवाद**
+
+श्रीः। कवियों और तार्किकों में सिंह के समान, श्रेष्ठ वेदान्ताचार्य, श्रीमान् वेङ्कटनाथार्य मेरे हृदय में सदा विराजमान रहें।
+
+---
+
+**तमिळ् पदवुरै — प्रारम्भिक वेण्बा**
+
+**तमिळ् मूलम्**
+
+> வேதாந்ததேசிகனும் வித்தகனுஞ் செய்தருளும்  
+> வேதாந்த நூலதனின் மேன்மை பெற — வேதநூல்  
+> செய்ய சரணகதியின் தீபிகைக்குத் தமிழுரையைச்  
+> செய்யவவன் ஸ்ரீணையே சேர்ப்பு.
+
+**[सम्पादकीय टिप्पणी: चतुर्थ पाद के कुछ अक्षर स्कैन में अस्पष्ट हैं; ऊपर का पाठ प्रसङ्ग और व्याकरण के अनुसार ग्रहण किया गया है।]**
+
+**हिन्दी अनुवाद**
+
+विद्वान् वेदान्तदेशिक द्वारा कृपापूर्वक रचित इस उत्कृष्ट वेदान्त-ग्रन्थ की महिमा स्पष्ट करने के लिए मैं *शरणागति-दीपिका* की तमिळ् व्याख्या करने का प्रयत्न करता हूँ; इसे सम्पन्न करने के लिए मैं उनके श्रीचरणों का आश्रय ग्रहण करता हूँ।
+
+---
+
+**तमिळ् पदवुरै — ग्रन्थ की अवतारिका**
+
+**किडाम्बि एम्. राजगोपालाचार्य**
+
+**श्रीवेङ्कटनाथ** तथा **वेदान्ताचार्य** इन पवित्र नामों से विख्यात श्रीनिगमान्तमहादेशिक ने **श्रीरहस्यत्रयसार** नामक ग्रन्थ में जिस शरणागति-सम्प्रदाय का विस्तारपूर्वक उपदेश किया है, उसी शरणागति-सम्प्रदाय को वे अब **शरणागति-दीपिका** नाम से, रमणीय काञ्ची में प्रकाशित होने वाले भगवान् **दीपप्रकाश** के विषय में, साठ श्लोकों के स्तोत्र-रूप में कृपापूर्वक प्रस्तुत करते हैं।
+
+इन श्लोकों में प्रथम दो श्लोकों द्वारा वे शब्द और अर्थ—दोनों रूपों से मङ्गल करते हैं, जिससे आरम्भ किया हुआ यह ग्रन्थ बिना किसी विघ्न के सुन्दर रूप से पूर्ण हो। इसी कारण प्रथम श्लोक **“पद्मापतेः”** से और द्वितीय श्लोक **“नित्यम्”** से आरम्भ होता है।
+
+---
+</details>
 </details>
 
 <details><summary>विश्वास-प्रस्तुतिः - 1</summary>
@@ -115,6 +572,178 @@ Third and Fourth Lines: mad-vAkya samvalitamapi ajahat-svabhAvam mAnyam YatIshva
 मद्वाक्य सं वलितमप्यजहत्स्वभावं  
 मान्यं यतीश्वर महानस सं प्रदायम् ॥ 1 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> May the great souls here who are inclined toward *prapadana* behold the venerable tradition of Yatīśvara's kitchen, now brought to maturity in the form of a hymn to the Lord of Padmā. Though wrapped in my own words, it does not abandon its original nature.
+
+**Word-by-word explanation:** “Of the Lord of Padmā” means of Śrīman Nārāyaṇa. “In the form of praise” means in the form of a stotra. “Being brought to maturity” means being properly prepared and ripened. Although “enveloped in my words,” it does not relinquish its own essential character. It is “venerable” because it is worthy of reverence and capable of uplifting all. “The tradition of Yatīśvara's kitchen” means the sampradāya associated with Bhagavad Rāmānuja's kitchen. Let the “great souls,” those firmly inclined toward prapatti, behold it here.
+
+The Ācārya states that the subject of this stotra is the tradition of śaraṇāgati that was especially dear to Bhagavad Rāmānuja. Praṇatārtihara, also known as Kiḍāmbi Āccān, was a beloved disciple who rendered culinary service to Bhagavad Rāmānuja. He received the secret meanings and the traditional meanings of the mantras and taught them to his disciples. Thereafter Śrīvātsya Rāmānuja received these secret meanings and instructed his sister's son, Śrīmad Veṅkaṭanātha, in them. Thus these teachings reached the author through a most trustworthy and authoritative lineage. The expression “the tradition of the kitchen” indicates that these are confidential meanings handed down through that intimate line of transmission.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> पद्मापतेः स्तुतिपदेन विपच्यमानं  
+> पश्यन्त्विह प्रपदनप्रवणा महान्तः ।  
+> मद्वाक्यसंवलितमप्यजहत्स्वभावं  
+> मान्यं यतीश्वरमहानससम्प्रदायम् ॥ १ ॥
+
+**English Translation**
+
+Let the great ones here, whose minds are inclined toward *prapadana*—surrender—behold the venerable tradition of **Yatīśvara's kitchen**, now being prepared in the form of praise of the Lord of Padmā. Though it is mingled with my words, it does not relinquish its own essential nature.
+
+The verse deliberately sustains a culinary metaphor: the *sampradāya* handed down from Rāmānuja is the preparation coming from the kitchen of **Yatīśvara**, while this stotra is the form in which that teaching is now “cooked” or brought to ripeness.
+
+---
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+**[Editorial reconstruction notice: the beginning of this Sanskrit commentary is printed in old Grantha type and several letters in the available scan are indistinct. The translation below follows the legible syntax, the repeated technical expressions of the verse, and the old Tamil padavurai printed immediately afterward. No doctrinal matter has been added from a modern commentary.]**
+
+Having begun a work whose subject is the teaching of refuge in the Lord, the author first indicates the venerable source from which the teaching has descended and the fitness of the great persons who are to examine it. The expression **“the great ones inclined toward prapadana”** refers to those whose disposition is firmly turned toward the established tradition of surrender and who are therefore competent to recognize its purport.
+
+The tradition itself is said to be **“prepared by means of a word of praise of the Lord of Padmā.”** Thus the present composition has the outward form of a stotra of Śrīman Nārāyaṇa, the husband of Śrī, while what is conveyed within that praise is the teaching of śaraṇāgati. The word *vipacyamāna*—“being cooked, matured, or prepared”—is appropriate because the verse is going to speak of the **mahānasa**, the kitchen, and therefore the figure is intentionally maintained.
+
+The author says **“though mingled with my words.”** This is an expression of humility. The sacred teaching does not derive its authority from the poet's own speech. His sentences are only the medium in which an already authoritative sampradāya is presented. Even after being joined to those words, it is **ajahat-svabhāva**: it does not abandon its own intrinsic character. Its purity, authority, and meaning remain what they were in the ācārya-paramparā.
+
+For that reason the tradition is called **mānya**, “worthy of honour,” for it has been received and honoured by the great teachers. **Yatīśvara** is Bhagavad Rāmānuja. The mention of his **mahānasa**, “kitchen,” is not casual: it points to the line of transmission associated with the ācārya who rendered the kitchen-service to Yatīśvara and through whom this teaching was handed down. Thus the phrase denotes not merely a kitchen in the ordinary sense but the revered **sampradāya descending from Yatīśvara through that service-lineage**.
+
+Accordingly, the injunction **“let them behold”** means: let those great persons who are established in prapatti examine, receive, and relish this teaching. What is being placed before them is not a newly invented doctrine; it is the old Yatīśvara-sampradāya served in the form of the present hymn.
+
+---
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+**[Editorial reconstruction notice: as with the preceding commentary, several Grantha characters are faint or broken. The translation preserves the recoverable line of explanation; doubtful individual readings are not represented as certain Sanskrit quotations.]**
+
+The author announces at the outset the subject, lineage, and purpose of the composition. **“Here”** means in this *Śaraṇāgati Dīpikā*. **“The great ones”** are not merely persons great by learning or status, but those whose minds are turned toward *prapadana*, the taking of refuge. They are invited to discern the teaching that is embedded in the stotra.
+
+By saying **“of the Lord of Padmā”**, the author identifies the Lord together with Śrī. By saying **“in the form of praise”**, he indicates the literary form adopted here. Yet the object being transmitted through that praise is the śaraṇāgati-sampradāya. The expression **vipacyamānam** suggests something brought to proper maturity as food is properly prepared; this anticipates and corresponds to the later word **mahānasa**.
+
+The phrase **“mingled with my words”** shows the author's self-effacement. His own speech has entered into the presentation, but the teaching is not therefore altered. **Ajahat-svabhāvam** means that it remains without abandoning its own true form. The author's words are an addition of expression, not a change in the substance of the tradition.
+
+The tradition is **mānya**, venerable and worthy of acceptance, precisely because it is the tradition of **Yatīśvara**, Śrī Rāmānuja. The qualification **mahānasa** recalls the transmission through the ācārya connected with Rāmānuja's kitchen-service. The expression therefore points to a concrete guru-paramparā and not merely to an attractive metaphor. The teaching of surrender presented in this work is to be recognized as that inherited teaching.
+
+Thus the sense of the whole is: “May the mahātmans who are devoted to prapatti behold in this hymn the honoured śaraṇāgati-sampradāya of Yatīśvara, cast into praise of Śrī's Lord; even though I have wrapped it in my own words, it remains unchanged in its essential nature.”
+
+---
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Word-by-word explanation**
+
+- **इह — iha:** in this world; here.
+- **प्रपदनप्रवणाः — prapadana-pravaṇāḥ:** those who are deeply inclined toward, or immersed in, the *prapatti-sampradāya*.
+- **महान्तः — mahāntaḥ:** the great persons.
+- **पद्मापतेः स्तुतिपदेन — padmāpateḥ stutipadena:** by the form of a stotra addressed to the husband of Kamalā, Śrī.
+- **विपच्यमानम् — vipacyamānam:** being properly prepared or brought to maturity in that form.
+- **मद्वाक्यसंवलितम् अपि — mad-vākya-saṃvalitam api:** even though it has become mixed with my own speech—speech which I regard, out of humility, as something impure or inferior.
+- **अजहत्स्वभावम् — ajahat-svabhāvam:** nevertheless retaining its pristine, pure nature without abandoning it.
+- **मान्यम् — mānyam:** honoured and celebrated as venerable by the great persons.
+- **यतीश्वरमहानससम्प्रदायम् — yatīśvara-mahānasa-sampradāyam:** the tradition of śaraṇāgati obtained through the line of the ācārya associated with the *mahānasa*-service—the kitchen-service—of **Yatīśvara, Bhagavad Rāmānuja**.
+- **पश्यन्तु — paśyantu:** let them behold it and rejoice in it.
+
+**Tātparya**
+
+May the great persons in this world who are immersed in the tradition of prapatti behold and rejoice in that śaraṇāgati-sampradāya which has an excellent connection with **the Lord, husband of Kamalā**, because it is presented in the form of a stotra of Dīpaprakāśa; which, although joined to the impurity that is my own speech, always retains its pure nature; which is celebrated with honour by the great; and which has come through the ācārya-line connected with the *mahānasa*-service of **Yatīśvara, Bhagavad Rāmānuja**.
+
+The words **“Padmāpati”** and **“Yatīśvara”** are themselves auspicious expressions. Since the work is begun with such auspicious words, they serve as a *maṅgala* for the successful completion of the book.
+
+Further, in saying **“though mingled with my words”**, the poet declares the lowliness he attributes to his own speech and, by contrast, the loftiness of the subject he has undertaken. This is the humility of a great person.
+
+There is another implication. Bhagavān dwells as the inner ruler (*antaryāmin*) even in an impure material body, a body comparable to a lowly hut. Yet, by association with that body, He does not Himself become impure; He remains perfectly pure. In the same way, this hymn, because it pertains to Bhagavān, does not lose its purity merely because it has become associated with what the poet calls the impurity of his own poor words. Its intrinsic purity remains intact.
+
+Finally, within this single śloka three excellences are indicated. By **“padmāpateḥ stutipadena”** there is praise of Bhagavān, the supreme object to be attained (*prāpya*). By **“yatīśvara-mahānasa-sampradāyam”** there is praise of the ācārya and the ācārya-paramparā. By **“iha ... paśyantu”**, inviting the great to behold it here, the exalted status of the śaraṇāgati-sampradāya that is the chosen subject of the work is declared.
+
+---
+
+*Continuation: Verse 2 and the succeeding commentaries will follow in sequence.*
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> पद्मापतेः स्तुतिपदेन विपच्यमानं  
+> पश्यन्त्विह प्रपदनप्रवणा महान्तः ।  
+> मद्वाक्यसंवलितमप्यजहत्स्वभावं  
+> मान्यं यतीश्वरमहानससम्प्रदायम् ॥ १ ॥
+
+**हिन्दी अनुवाद**
+
+यहाँ प्रपदन—अर्थात् शरणागति—की ओर पूर्णतः प्रवृत्त महापुरुष उस पूजनीय **यतीश्वर-महानस-सम्प्रदाय** का अवलोकन करें, जो पद्मा के पति भगवान् की स्तुति के रूप में यहाँ पकाया अथवा परिपक्व किया जा रहा है। मेरे वचनों से मिश्रित हो जाने पर भी वह अपने स्वाभाविक स्वरूप को नहीं छोड़ता।
+
+यहाँ जानबूझकर रसोई का रूपक रखा गया है—श्रीरामानुज से प्राप्त सम्प्रदाय मानो **यतीश्वर के महानस**, अर्थात् उनकी रसोई, से निकला हुआ पवित्र पकवान है; वर्तमान स्तोत्र उसी सिद्धान्त को भगवान् की स्तुति के रूप में प्रस्तुत करता है।
+
+---
+
+**गार्ग्य वेङ्कटाचार्य — व्याख्या**
+
+**[सम्पादकीय पुनर्निर्माण-सूचना: इस संस्कृत व्याख्या का आरम्भ पुराने ग्रन्थ-लिपि मुद्रण में है और उपलब्ध स्कैन में अनेक अक्षर धुँधले हैं। नीचे का अनुवाद स्पष्ट रूप से पढ़े जा सकने वाले वाक्य-क्रम, श्लोक के पुनरुक्त तकनीकी पदों और उसके तुरन्त पश्चात् मुद्रित प्राचीन तमिळ् पदवुरै के आधार पर किया गया है। किसी आधुनिक व्याख्या से नये सिद्धान्त इसमें नहीं जोड़े गये हैं।]**
+
+भगवान् में शरणागति के उपदेश को विषय बनाकर ग्रन्थ आरम्भ करते हुए आचार्य पहले उस पूजनीय स्रोत को सूचित करते हैं जिससे यह उपदेश परम्परा में प्राप्त हुआ है, और उन महापुरुषों की पात्रता भी बताते हैं जो इसका परीक्षण करें। **“प्रपदनप्रवण महान्तः”** वे हैं जिनकी वृत्ति स्थापित शरणागति-सम्प्रदाय की ओर दृढ़तापूर्वक झुकी हुई है और जो उसके तात्पर्य को पहचानने के अधिकारी हैं।
+
+यह सम्प्रदाय **“पद्मापति की स्तुति के पद द्वारा पकाया जा रहा है”**—ऐसा कहा गया है। अतः वर्तमान रचना का बाह्य रूप श्रीपति श्रीमन्नारायण का स्तोत्र है, किन्तु उस स्तुति के भीतर शरणागति-तत्त्व का उपदेश रखा गया है। *विपच्यमानम्*—“पकाया जा रहा है, परिपक्व किया जा रहा है”—यह पद उपयुक्त है, क्योंकि आगे **महानस**, रसोई, का उल्लेख होने वाला है; इस प्रकार रूपक जानबूझकर निरन्तर रखा गया है।
+
+आचार्य कहते हैं—**“मेरे वचनों से मिश्रित होने पर भी।”** यह उनकी विनय है। पवित्र सिद्धान्त को प्रामाण्य कवि की अपनी वाणी से नहीं मिलता। उनकी वाणी केवल उस पूर्वसिद्ध और प्रमाणित सम्प्रदाय को व्यक्त करने का माध्यम है। उन वचनों से संयुक्त होकर भी यह परम्परा **अजहत्स्वभाव** है—अपना स्वरूप नहीं छोड़ती। उसकी शुद्धता, प्रामाणिकता और तात्पर्य वही रहते हैं जो आचार्य-परम्परा में प्राप्त हुए थे।
+
+इसीलिए उसे **मान्यम्**—पूजनीय, सम्माननीय—कहा गया है, क्योंकि पूर्वाचार्यों ने उसे ग्रहण और सम्मान किया है। **यतीश्वर** से अभिप्राय भगवान् श्रीरामानुजाचार्य हैं। उनके **महानस**—रसोई—का उल्लेख आकस्मिक नहीं है। इससे उस आचार्य-परम्परा का संकेत है जो यतीश्वर की महानस-कैङ्कर्य-सेवा से सम्बद्ध आचार्य के माध्यम से चली। इसलिए यह पद साधारण रसोई मात्र का बोधक नहीं, बल्कि **यतीश्वर से उस सेवा-परम्परा द्वारा प्राप्त सम्प्रदाय** का बोध कराता है।
+
+अतः **“पश्यन्तु”** का भाव है—प्रपत्ति में स्थित वे महापुरुष इस उपदेश को देखें, स्वीकार करें और इसका आस्वादन करें। उनके सामने कोई नवनिर्मित सिद्धान्त नहीं रखा जा रहा; पुरातन यतीश्वर-सम्प्रदाय को ही इस स्तोत्र के रूप में परोसा गया है।
+
+---
+
+**श्रीशैल तिरुमलै नम्बि राघवार्य — व्याख्या**
+
+**[सम्पादकीय पुनर्निर्माण-सूचना: यहाँ भी ग्रन्थ-लिपि के अनेक अक्षर भग्न अथवा धुँधले हैं। नीचे का अनुवाद जितना पाठ निश्चयपूर्वक ग्रहण किया जा सका है, उतने अर्थ-क्रम को सुरक्षित रखता है; संदिग्ध पदों को निश्चित संस्कृत उद्धरण के रूप में प्रस्तुत नहीं किया गया है।]**
+
+आचार्य प्रारम्भ में ही इस रचना का विषय, परम्परा और प्रयोजन बताते हैं। **“इह”** का अर्थ है—इस *शरणागति-दीपिका* में। **“महान्तः”** से केवल विद्या या लौकिक प्रतिष्ठा से बड़े लोग अभिप्रेत नहीं हैं, बल्कि वे महात्मा हैं जिनका मन *प्रपदन*, अर्थात् शरणागति, की ओर प्रवृत्त है। उन्हीं को इस स्तोत्र में निहित तत्त्व को पहचानने के लिए आमन्त्रित किया गया है।
+
+**“पद्मापतेः”** कहकर भगवान् को श्री के साथ निर्दिष्ट किया गया है। **“स्तुतिपदेन”** से इस ग्रन्थ का साहित्यिक रूप बताया गया है। किन्तु स्तुति के भीतर जो वस्तु संप्रेषित हो रही है, वह शरणागति-सम्प्रदाय है। **विपच्यमानम्** शब्द उस वस्तु का बोध कराता है जो उचित रीति से पकाकर परिपक्व की जा रही हो; यह आगे आने वाले **महानस** पद के अनुरूप है।
+
+**“मेरे वचनों से मिश्रित”** कहने में ग्रन्थकार की आत्म-नम्रता है। उनकी वाणी इस परम्परा के साथ जुड़ी अवश्य है, किन्तु इससे परम्परा बदलती नहीं। **अजहत्स्वभावम्** का अर्थ है—अपने सत्य स्वरूप का त्याग न करना। ग्रन्थकार के शब्द अभिव्यक्ति में एक आवरण हैं; सिद्धान्त के तत्त्व में कोई परिवर्तन नहीं है।
+
+यह परम्परा **मान्यम्**, अर्थात् पूज्य और ग्राह्य, है क्योंकि यह **यतीश्वर**, श्रीरामानुजाचार्य, की परम्परा है। **महानस** विशेषण उनके रसोई-कैङ्कर्य से सम्बद्ध आचार्य-परम्परा का स्मरण कराता है। इसलिए यह पद एक निश्चित गुरु-परम्परा की ओर संकेत करता है, केवल काव्यालङ्कार नहीं है। इस ग्रन्थ में प्रस्तुत शरणागति-उपदेश को उसी विरासत में प्राप्त सिद्धान्त के रूप में समझना चाहिए।
+
+पूरे श्लोक का भाव इस प्रकार है—“प्रपत्ति-निष्ठ महात्मा इस स्तोत्र में श्रीपति की स्तुति के रूप में रखे हुए यतीश्वर के पूजनीय शरणागति-सम्प्रदाय का दर्शन करें। मैंने उसे अपनी वाणी में बाँधा है, फिर भी उसका निजस्वरूप तनिक भी परिवर्तित नहीं हुआ है।”
+
+---
+
+**किडाम्बि एम्. राजगोपालाचार्य — तमिळ् पदवुरै**
+
+**प्रतिपद-अर्थ**
+
+- **इह:** इस संसार में; यहाँ।
+- **प्रपदनप्रवणाः:** प्रपत्ति-सम्प्रदाय में गहरी रुचि और प्रवृत्ति रखने वाले।
+- **महान्तः:** महापुरुष।
+- **पद्मापतेः स्तुतिपदेन:** कमला के पति भगवान् की स्तुति के रूप द्वारा।
+- **विपच्यमानम्:** उसी रूप में सम्यक् पकाया अथवा परिपक्व किया जा रहा।
+- **मद्वाक्यसंवलितम् अपि:** मेरी अपनी वाणी से मिश्रित हो जाने पर भी—जिस वाणी को कवि विनयवश अशुद्ध या हीन मानते हैं।
+- **अजहत्स्वभावम्:** फिर भी अपनी निर्मल, स्वाभाविक शुद्धता को न छोड़ने वाला।
+- **मान्यम्:** महापुरुषों द्वारा आदरपूर्वक मान्य और प्रशंसित।
+- **यतीश्वरमहानससम्प्रदायम्:** यतीश्वर भगवान् श्रीरामानुजाचार्य की महानस-कैङ्कर्य, अर्थात् रसोई-सेवा, से सम्बद्ध आचार्य की परम्परा से प्राप्त शरणागति-सम्प्रदाय।
+- **पश्यन्तु:** उसका दर्शन करें और आनन्दित हों।
+
+**तात्पर्यम्**
+
+इस संसार में प्रपत्ति-सम्प्रदाय में निमग्न महापुरुष उस शरणागति-सम्प्रदाय का दर्शन कर प्रसन्न हों—जो कमला के पति भगवान् दीपप्रकाश की स्तुति-रूपता के कारण भगवान् से उत्तम सम्बन्ध रखता है; जो मेरी अपनी वाणीरूपी अशुद्धि से संयुक्त हो जाने पर भी सदा अपने शुद्ध स्वरूप में ही स्थित रहता है; जिसे महापुरुष आदरपूर्वक मानते हैं; और जो यतीश्वर भगवान् श्रीरामानुजाचार्य की महानस-सेवा से सम्बद्ध आचार्य-परम्परा द्वारा प्राप्त हुआ है।
+
+**“पद्मापति”** और **“यतीश्वर”**—दोनों मङ्गलवाचक शब्द हैं। अतः ऐसे मङ्गलमय शब्दों से ग्रन्थ आरम्भ करने पर वे आरम्भ किये गये ग्रन्थ की निर्विघ्न पूर्णता के लिए मङ्गल का कार्य करते हैं।
+
+फिर **“मेरी वाणी से मिश्रित होने पर भी”** कहकर कवि अपनी वाणी की हीनता और, उसके विपरीत, अपने द्वारा ग्रहण किये गये विषय की अत्यन्त उच्चता प्रकट करते हैं। यह महापुरुष की विनय है।
+
+इसका एक और आशय है। भगवान् इस अशुद्ध भौतिक शरीर—जो मानो एक तुच्छ झोंपड़ी है—में अन्तर्यामी रूप से निवास करते हैं। फिर भी उस शरीर के सम्बन्ध से भगवान् अशुद्ध नहीं होते; वे सदा परमशुद्ध ही रहते हैं। उसी प्रकार भगवान् से सम्बन्ध रखने वाली यह स्तुति कवि की अपनी ‘हीन वाणी’ रूपी अशुद्धि से जुड़ जाने पर भी अपनी शुद्धता नहीं खोती; उसका स्वभावतः निर्मल स्वरूप अक्षुण्ण रहता है।
+
+अन्त में, इसी एक श्लोक में तीन महिमाएँ प्रकट की गयी हैं। **“पद्मापतेः स्तुतिपदेन”** द्वारा प्राप्तव्य (*प्राप्य*) भगवान् की स्तुति है। **“यतीश्वरमहानससम्प्रदायम्”** द्वारा आचार्य और आचार्य-परम्परा की स्तुति है। और **“इह ... पश्यन्तु”** द्वारा, महापुरुषों को यहाँ इसका दर्शन करने का आमन्त्रण देकर, इस ग्रन्थ के प्रतिपाद्य शरणागति-सम्प्रदाय की महत्ता कही गयी है।
+
+---
+
+*आगे श्लोक २ तथा उसके पश्चात् की व्याख्याएँ क्रमशः जोड़ी जायेंगी।*
+</details>
 </details>
 
 
@@ -178,6 +807,230 @@ He is the matchless Para DEvathai (SamAdhika daridran). SwAmy DEsikan recognizes
 निर्व्याज निर्भर दया भरितं विभाति ।  
 वेदान्त वेद्यमिह वेगवती समीपे  
 दीप प्रकाश इति दैवतमद्वितीयम् ॥ 2 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> The incomparable Deity, eternally served by Śrī and Bhū, filled with causeless and boundless compassion, and known through the Vedānta, shines here near the river Vegavatī under the name Dīpaprakāśa.
+
+**Word-by-word explanation:** “By Śrī and by Vasudhā” means by Śrīdevī and Bhūdevī. He is eternally served by them. He is filled with compassion that is without any extraneous cause and without limit. He is “known through the Vedānta,” that is, through the Upaniṣads. This unique and incomparable Deity shines on the bank of the river Vegavatī under the name Dīpaprakāśa.
+
+The object to be praised was indicated in the previous verse; here the auspicious opening of the praise itself is performed. Being eternally served by Śrīdevī and Bhūdevī is a distinctive mark of Bhagavān. The śruti says, “Śrī and Lakṣmī are Your consorts.” Śrīdevī is wholly made of grace. As stated in the expression *ākāra-traya-sampannām*, she possesses the three modes of being *upāya*, *upeya*, and *puruṣakāra*. She causes Bhagavān not to take account of our faults, and she is the one who induces his favor toward us. That this transcendent Reality, although by nature the Supreme Light, has manifested visibly for everyone as Dīpaprakāśa on the bank of the Vegavatī at Kāñcīpuram is indeed a supreme wonder.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> नित्यं श्रिया वसुधया च निषेव्यमाणं  
+> निर्व्याजनिर्भरदयाभरितं विभाति ।  
+> वेदान्तवेद्यमिह वेगवतीसमीपे  
+> दीपप्रकाश इति दैवतमद्वितीयम् ॥ २ ॥
+
+**English Translation**
+
+Here, near the river Vegavatī, there shines the peerless Deity called **Dīpaprakāśa**—eternally attended by Śrī and by Vasudhā [Bhūdevī], filled to overflowing with causeless and unreserved compassion, and knowable through the Vedānta.
+
+---
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+**[Editorial reconstruction notice: the first Sanskrit commentary to this verse is printed in old Grantha type. Several akṣaras and two short supporting citations are indistinct in the scan. The connected prose below translates the recoverable explanation without supplying an unmarked quotation where the printed wording cannot be established.]**
+
+The word **nityam**, “always,” indicates that the service spoken of here is not occasional. The Lord is perpetually accompanied and served by His divine consorts. **Śriyā** means by Śrī, the divine Mother; **vasudhayā** means by Bhūdevī, who bears the earth-name *Vasudhā*. **Niṣevyamāṇam** means “being attended upon, worshipped, and served.” Thus the Lord is contemplated together with the two divine consorts who remain at His sides.
+
+Their presence is significant particularly in relation to those who seek refuge. They are not merely ornaments of His sovereignty. They stand in a relation of beneficent assistance toward the protection of the Lord's dependants, approaching Him on their behalf and favouring the removal of the faults that would otherwise stand against them.
+
+**Nirvyāja** means that His compassion does not wait upon some prior merit or independently produced qualification in the person who seeks Him. It is without a self-interested motive and without an external cause capable of accounting for it. **Nirbhara** indicates abundance and fullness. Thus **nirvyāja-nirbhara-dayā-bharitam** describes Him as completely filled—indeed overflowing—with compassion that is spontaneous and unrestricted.
+
+**Vedānta-vedyam** means that His true nature is made known by the Vedānta, that is, by the Upaniṣadic culmination of the Veda. The expression establishes His supreme nature: the One presented here in the accessible form of Dīpaprakāśa is none other than the Supreme Brahman taught by the Vedānta.
+
+**Iha**, “here,” and **vegavatī-samīpe**, “near the Vegavatī,” point to His concrete presence in this sacred place. Therefore the same Lord who is beyond ordinary apprehension and is known through Vedānta has made Himself easily accessible here. **Dīpaprakāśa iti** gives the name by which He is manifest in this shrine. **Daivatam advitīyam** means the Deity who is without a second—peerless, unequalled, and not surpassed by another divinity.
+
+The śloka consequently brings two aspects together. In His essential greatness He is the Vedānta-known Supreme; in His gracious accessibility He stands visibly near the Vegavatī, accompanied by Śrī and Bhū, with boundless compassion toward those who approach Him.
+
+**[Reconstructed passage: the damaged lines of this commentary contain brief scriptural support for the explanation of the Lord as Vedānta-vedya and for His inseparability from Śrī. The exact wording of those citations cannot be read with sufficient certainty from this scan, so they are not presented as verbatim mūla.]**
+
+---
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The verse beginning **nityam** describes the nature of the One who is to be resorted to.
+
+**Śriyā** means “by Śrīdevī”; **vasudhayā** means “by Bhūdevī.” **Niṣevyamāṇam** means “being continually attended upon by them on His two sides.” The adverb **nityam** conveys the permanence of this association: the Lord is never separated from the divine consorts.
+
+**Nirvyāja** signifies compassion that is not produced by some antecedent cause supplied by the recipient. His mercy does not arise only after a creature has first made itself worthy of mercy. **Nirbhara** means exceedingly full, complete, or abundant; and **dayā-bharitam** therefore means “filled throughout with compassion.” The compound as a whole expresses the fullness of His mercy toward the dependent soul.
+
+**Vedānta-vedyam** means “He who is to be known through the Vedāntas.” The purport is that the Person who stands in this arcā-form is the very Supreme Reality proclaimed by the Upaniṣads. The commentary accordingly connects this epithet with the Vedic teaching that the Supreme Person is the object to be known through the Veda.
+
+> वेदैश्च सर्वैरहमेव वेद्यः ।
+>
+> “By all the Vedas, I alone am to be known.”
+
+**[Editorial note: this Bhagavad-Gītā citation, 15.15, is used here to make explicit the sense of *vedānta-vedyam*. The surrounding Grantha print is faint, but this citation is identifiable from the surviving reading.]**
+
+**Iha** means “in this world, here at this place.” **Vegavatī-samīpe** means “in the vicinity of the river Vegavatī.” Thus the verse does not leave the Supreme as merely a remote object of Vedāntic contemplation: that very Lord is present here for devotees to approach. **Dīpaprakāśa** is His celebrated name in this place. **Daivatam** means the worshipful Lord; **advitīyam** means that there is no second equal or superior to Him.
+
+Accordingly, the śloka teaches at once His **paratva**, supreme transcendence, and His **saulabhya**, gracious accessibility. As the One known from Vedānta He possesses paratva; as Dīpaprakāśa standing here near the Vegavatī for worship, He displays extraordinary saulabhya. His eternal association with Śrī and Bhū and the fullness of His causeless compassion show why He is the proper refuge of the surrendered soul.
+
+---
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+By the first half of this śloka is taught the constant presence of **Śrīdevī and Bhūdevī**, who act as beneficent associates of Bhagavān in the protection of those who have sought Him. By the latter half are taught both Bhagavān's **paratva**—His supreme nature—and His **saulabhya**—His easy accessibility.
+
+**Word-by-word explanation**
+
+- **श्रिया — śriyā:** by Tirumagaḷ, Śrīdevī.
+- **वसुधया — vasudhayā:** by Bhūmagaḷ, Bhūdevī.
+- **निषेव्यमाणम् — niṣevyamāṇam:** being served and attended from both sides.
+- **निर्व्याज — nirvyāja:** without any external cause or condition.
+- **निर्भर — nirbhara:** full, abundant, complete.
+- **दया — dayā:** through compassion.
+- **भरितम् — bharitam:** completely filled.
+- **वेदान्त — vedānta:** by the end of the Veda, the Upaniṣads.
+- **वेद्यम् — vedyam:** to be known.
+- **अद्वितीयम् — advitīyam:** having no second; peerless.
+- **दैवतम् — daivatam:** Bhagavān, the worshipful Deity.
+- **दीपप्रकाश इति — dīpaprakāśa iti:** bearing the name “Viḷakkoḷivaṇṇan,” Dīpaprakāśa.
+- **इह — iha:** in this world, here.
+- **वेगवती-समीपे — vegavatī-samīpe:** in the vicinity of the river called Vegavatī.
+- **विभाति — vibhāti:** He shines forth at all times.
+
+**Tātparya**
+
+Bhagavān, the peerless Deity, shines perpetually in this world near the river Vegavatī under the name **Viḷakkoḷivaṇṇan—Dīpaprakāśa**. He is served on His two sides by Tirumagaḷ and Bhūmagaḷ; He is full of compassion that is not occasioned by any external cause; and He is the One made known by the culmination of the Veda, the Vedānta.
+
+**Further Note**
+
+The expression **“nityaṃ śriyā vasudhayā ca niṣevyamāṇam”** may be understood more fully as follows. Śrīdevī and Bhūdevī do not merely remain at His feet rendering service. For the sake of those who have taken refuge in Him, they stand on His two sides and request that He forgive the offences committed by those dependants and protect them without deficiency. Their service thus includes compassionate intercession for the *āśritas*.
+
+The commentator directs us to remember what Vedānta Deśika says in the *Godā-stuti*:
+
+> आर्द्रापराधिनि जनेऽप्यभिरक्षणार्थं  
+> रङ्गेश्वरस्य रमया विनिवेद्यमाने ।  
+> पार्श्वे परत्र भवती यदि तत्र नासीत्  
+> प्रायेण देवि वदनं परिवर्तितं स्यात् ॥
+
+**Translation:** O Devī! When Ramā [Śrī] makes her petition to Lord Raṅgeśvara for the protection even of a person steeped in offence, if you were not there on His other side, His face would probably turn away.
+
+Thus, the first half of the present śloka declares the abiding presence of **Śrī and Bhū**, who serve as compassionate helpers in Bhagavān's protection of those who have sought refuge. In the latter half, **vedānta-vedyam** states His paratva: He is the Supreme known by Vedānta. And the statement that He shines here by the Vegavatī as Dīpaprakāśa states the excellence of His saulabhya: the Supreme has made Himself directly approachable in arcā.
+
+**[Reconstructed reading:]** At the end the Tamil note records an alternative reading of one expression connected with **samīpa**. On that reading, the sense is to be taken as: “He possesses manifest presence in the vicinity of this sacred abode.” The exact printed form of the variant is indistinct in the scan; therefore only the commentator's stated sense is translated here.
+
+---
+
+*Continuation: Verse 3 and its three commentaries will follow in sequence.*
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> नित्यं श्रिया वसुधया च निषेव्यमाणं  
+> निर्व्याजनिर्भरदयाभरितं विभाति ।  
+> वेदान्तवेद्यमिह वेगवतीसमीपे  
+> दीपप्रकाश इति दैवतमद्वितीयम् ॥ २ ॥
+
+**हिन्दी अनुवाद**
+
+इस जगत् में, वेगवती नदी के समीप, **दीपप्रकाश** नाम से वह अद्वितीय देवता सदा प्रकाशित हैं—श्रीदेवी और वसुधा अर्थात् भूदेवी जिनकी निरन्तर सेवा करती हैं; जो किसी बाह्य कारण की अपेक्षा न रखने वाली, परिपूर्ण और प्रचुर दया से पूर्ण हैं; और जिन्हें वेदान्त के द्वारा जाना जाता है।
+
+---
+
+**गार्ग्य वेङ्कटाचार्य — व्याख्या**
+
+**[सम्पादकीय पुनर्निर्माण-सूचना: इस श्लोक की प्रथम संस्कृत व्याख्या पुराने ग्रन्थ-लिपि मुद्रण में है। कई अक्षर तथा दो लघु प्रमाण-वाक्य स्कैन में अस्पष्ट हैं। नीचे का अनुवाद जितना अर्थ-क्रम निश्चित रूप से प्राप्त होता है, उसे पूर्ण रूप से रखता है; जहाँ मूल उद्धरण निश्चित नहीं हो सका है वहाँ उसे बिना सूचना के संस्कृत-मूल के रूप में नहीं जोड़ा गया है।]**
+
+**नित्यम्** का अर्थ है—सदा, निरन्तर। यहाँ बतायी गयी सेवा कभी-कभी होने वाली नहीं है। भगवान् अपने दिव्य महिषियों से नित्य संयुक्त तथा नित्य सेवित हैं। **श्रिया** से श्रीदेवी और **वसुधया** से भूदेवी अभिप्रेत हैं। **निषेव्यमाणम्** का अर्थ है—उनके द्वारा सेवा, उपासना और परिचर्या किये जाते हुए। इस प्रकार भगवान् का ध्यान उन दोनों दिव्य देवियों के साथ किया जाता है जो उनके दोनों पार्श्वों में स्थित रहती हैं।
+
+आश्रितों के सम्बन्ध में उनका यह सान्निध्य विशेष अर्थ रखता है। वे केवल भगवान् के ऐश्वर्य की शोभा नहीं हैं। भगवान् के आश्रितों की रक्षा में वे हितकारिणी सहकारिणी बनती हैं, उनकी ओर से भगवान् के समीप निवेदन करती हैं और उन अपराधों की क्षमा चाहती हैं जो अन्यथा उन जीवों के प्रतिकूल हो सकते थे।
+
+**निर्व्याज** का अर्थ है—ऐसी दया जो शरण लेने वाले के किसी पूर्वकृत पुण्य अथवा उसके द्वारा स्वतन्त्र रूप से अर्जित योग्यता की प्रतीक्षा नहीं करती। उसमें कोई स्वार्थ अथवा बाहरी हेतु नहीं है। **निर्भर** का अर्थ है अत्यन्त पूर्ण, प्रचुर। अतः **निर्व्याजनिर्भरदयाभरितम्** का भाव है—भगवान् स्वाभाविक, अहैतुकी और अपार दया से सर्वथा परिपूर्ण हैं।
+
+**वेदान्तवेद्यम्** का अर्थ है—जिनका वास्तविक स्वरूप वेदान्त, अर्थात् वेद के उपनिषद्-भाग से जाना जाता है। इससे भगवान् का परमत्व सिद्ध होता है। यहाँ दीपप्रकाश के सुलभ अर्चारूप में स्थित वही परमब्रह्म हैं जिनका उपदेश वेदान्त करता है।
+
+**इह**—यहाँ; **वेगवतीसमीपे**—वेगवती नदी के समीप। ये पद भगवान् के इस पवित्र क्षेत्र में प्रत्यक्ष सान्निध्य को बताते हैं। जो भगवान् साधारण इन्द्रियों की पहुँच से परे हैं और वेदान्त से जाने जाते हैं, वही यहाँ भक्तों के लिए अत्यन्त सुलभ हुए हैं। **दीपप्रकाश इति** इस क्षेत्र में उनके प्रसिद्ध नाम को बताता है। **दैवतमद्वितीयम्**—ऐसा आराध्य देवता जिसका कोई दूसरा तुल्य अथवा उससे श्रेष्ठ नहीं है।
+
+अतः इस एक श्लोक में दो पक्ष एक साथ प्रकट होते हैं। स्वरूप-महिमा से वे वेदान्त-वेद्य परमात्मा हैं; सौलभ्य से वे वेगवती के समीप श्री और भू के साथ विराजमान, आश्रितों पर निरवधिक दया रखने वाले दीपप्रकाश हैं।
+
+**[पुनर्निर्मित अंश: इस व्याख्या की क्षतिग्रस्त पङ्क्तियों में भगवान् के ‘वेदान्तवेद्य’ होने तथा श्री के साथ उनके अविनाभाव-सम्बन्ध के समर्थन में छोटे प्रमाण-वाक्य हैं। स्कैन से उनका अक्षरशः पाठ पर्याप्त निश्चितता से नहीं निकलता; इसलिए उन्हें यहाँ शब्दशः मूल के रूप में नहीं दिया गया है।]**
+
+---
+
+**श्रीशैल तिरुमलै नम्बि राघवार्य — व्याख्या**
+
+**नित्यम्** से आरम्भ होने वाला यह श्लोक उस शरण्य भगवान् का स्वरूप बताता है जिनका आश्रय ग्रहण किया जाना है।
+
+**श्रिया** का अर्थ है श्रीदेवी द्वारा; **वसुधया** का अर्थ है भूदेवी द्वारा। **निषेव्यमाणम्**—उन दोनों के द्वारा भगवान् के दोनों पार्श्वों में निरन्तर सेवा किये जाते हुए। **नित्यम्** इस सम्बन्ध की शाश्वतता बताता है; भगवान् अपनी दिव्य महिषियों से कभी पृथक् नहीं हैं।
+
+**निर्व्याज** ऐसी दया का बोधक है जो प्राप्तकर्ता द्वारा पहले प्रस्तुत किये गये किसी कारण अथवा योग्यता से उत्पन्न नहीं होती। जीव पहले अपने को दया का पात्र सिद्ध करे तभी भगवान् दया करें—ऐसा नहीं है। **निर्भर** का अर्थ अत्यन्त पूर्ण और प्रचुर है; **दयाभरितम्**—दया से सर्वथा परिपूर्ण। सम्पूर्ण पद भगवान् की आश्रित-विषयक करुणा की पूर्णता को व्यक्त करता है।
+
+**वेदान्तवेद्यम्**—वेदान्तों द्वारा जाने जाने वाले। अभिप्राय यह है कि इस अर्चारूप में विराजमान पुरुष वही परमतत्त्व हैं जिनका प्रतिपादन उपनिषद् करते हैं। इस अर्थ को वह वैदिक-गीता-वचन से सम्बद्ध करते हैं कि परमात्मा ही समस्त वेदों के वेद्य हैं:
+
+> वेदैश्च सर्वैरहमेव वेद्यः ।
+>
+> **अनुवाद:** “समस्त वेदों द्वारा मैं ही जानने योग्य हूँ।”
+
+**[सम्पादकीय टिप्पणी: यह भगवद्गीता १५.१५ का वचन *वेदान्तवेद्यम्* के अर्थ को स्पष्ट करता है। आसपास का ग्रन्थ-मुद्रण धुँधला है, किन्तु यह उद्धरण पहचान में आता है।]**
+
+**इह**—यहाँ, इसी क्षेत्र में। **वेगवतीसमीपे**—वेगवती नदी के समीप। अतः जो परमात्मा वेदान्त से ज्ञेय हैं वे केवल दूरस्थ तत्त्व नहीं हैं; वही यहाँ भक्तों के समीप आकर सुलभ हुए हैं। **दीपप्रकाश** इस क्षेत्र में उनका प्रसिद्ध नाम है। **दैवतम्**—आराध्य भगवान्; **अद्वितीयम्**—जिनके समान अथवा जिनसे श्रेष्ठ कोई दूसरा नहीं है।
+
+इस प्रकार श्लोक एक साथ भगवान् का **परत्व** और **सौलभ्य** प्रकट करता है। वेदान्त-वेद्य होने से उनका परत्व सिद्ध होता है; वेगवती के समीप दीपप्रकाशरूप से उपस्थित होने में उनका विलक्षण सौलभ्य है। श्री और भू का नित्य-सान्निध्य तथा भगवान् की अहैतुकी, परिपूर्ण दया बताती है कि वे शरणागत के योग्य शरण्य हैं।
+
+---
+
+**किडाम्बि एम्. राजगोपालाचार्य — तमिळ् पदवुरै**
+
+**अवतारिका**
+
+इस श्लोक के पूर्वार्ध द्वारा उन **श्रीदेवी और भूदेवी** का नित्य-सान्निध्य बताया जाता है जो भगवान् के आश्रितों की रक्षा में हितकारिणी सहकारिणी हैं। उत्तरार्ध द्वारा भगवान् का **परत्व** और **सौलभ्य**—दोनों बताये जाते हैं।
+
+**प्रतिपद-अर्थ**
+
+- **श्रिया:** तिरुमगळ् अर्थात् श्रीदेवी द्वारा।
+- **वसुधया:** भूमगळ् अर्थात् भूदेवी द्वारा।
+- **निषेव्यमाणम्:** दोनों ओर से सेवा किये जाते हुए।
+- **निर्व्याज:** किसी बाह्य कारण अथवा अपेक्षा के बिना।
+- **निर्भर:** परिपूर्ण, अत्यन्त प्रचुर।
+- **दया:** करुणा से।
+- **भरितम्:** पूर्णतः भरे हुए।
+- **वेदान्त:** वेद के अन्तभाग, उपनिषद् द्वारा।
+- **वेद्यम्:** जाने जाने योग्य।
+- **अद्वितीयम्:** जिनका दूसरा नहीं; अनुपम।
+- **दैवतम्:** आराध्य भगवान्।
+- **दीपप्रकाश इति:** “विळक्कोळिवण्णन्”—दीपप्रकाश नाम से।
+- **इह:** इस जगत् में; यहाँ।
+- **वेगवती-समीपे:** वेगवती नामक नदी के समीप।
+- **विभाति:** वे सदा प्रकाशित होकर विराजते हैं।
+
+**तात्पर्यम्**
+
+श्रीदेवी और भूदेवी से दोनों ओर सेवा प्राप्त करते हुए, किसी अन्य कारण की अपेक्षा न रखने वाली परिपूर्ण दया से पूर्ण, वेदान्त द्वारा ज्ञेय और अद्वितीय आराध्य भगवान् इस जगत् में वेगवती नदी के समीप **विळक्कोळिवण्णन्—दीपप्रकाश** नाम से सदा प्रकाशित होकर विराजते हैं।
+
+**विशेष टिप्पणी**
+
+**“नित्यं श्रिया वसुधया च निषेव्यमाणम्”** का अधिक विस्तृत अर्थ यह है कि श्रीदेवी और भूदेवी केवल भगवान् के चरणों की सेवा करती हुई नहीं रहतीं। जिन जीवों ने भगवान् की शरण ली है, उनके लिये वे भगवान् के दोनों पार्श्वों में खड़ी होकर, उन आश्रितों से हुए अपराधों को क्षमा करने और किसी प्रकार की कमी के बिना उनकी रक्षा करने की प्रार्थना करती हैं। इस प्रकार उनका कैङ्कर्य शरणागतों के लिये करुणापूर्ण पुरुषकार भी है।
+
+इस विषय में व्याख्याकार *गोदास्तुति* में वेदान्तदेशिक के वचन को स्मरण कराते हैं:
+
+> आर्द्रापराधिनि जनेऽप्यभिरक्षणार्थं  
+> रङ्गेश्वरस्य रमया विनिवेद्यमाने ।  
+> पार्श्वे परत्र भवती यदि तत्र नासीत्  
+> प्रायेण देवि वदनं परिवर्तितं स्यात् ॥
+
+**अनुवाद:** हे देवि! जब अपराध से अत्यन्त लिप्त जीव की भी रक्षा के लिए रमा भगवान् रङ्गेश्वर के सम्मुख निवेदन करती हैं, तब यदि उनके दूसरे पार्श्व में आप उपस्थित न होतीं, तो सम्भवतः भगवान् अपना मुख दूसरी ओर फेर लेते।
+
+अतः इस श्लोक के पूर्वार्ध द्वारा आश्रित-रक्षण में सहकारिणी श्रीदेवी और भूदेवी का नित्य-सान्निध्य कहा गया है। उत्तरार्ध में **वेदान्तवेद्यम्** द्वारा भगवान् का परत्व—वे वेदान्त से ज्ञेय परमात्मा हैं—और वेगवती के समीप दीपप्रकाशरूप से विराजने के कथन द्वारा उनका विशिष्ट सौलभ्य प्रतिपादित है।
+
+**[पुनर्निर्मित पाठ:]** अन्त में तमिळ् टिप्पणी में **समीप**-सम्बन्धी एक वैकल्पिक पाठ दिया गया है। उस पाठ को ग्रहण करने पर अर्थ होगा—“इस पवित्र आलय के समीप उनका प्रत्यक्ष सान्निध्य है।” स्कैन में उस पाठ का अक्षररूप पूर्णतः स्पष्ट नहीं है, अतः यहाँ केवल व्याख्याकार द्वारा दिये गये अर्थ का अनुवाद रखा गया है।
+
+---
+
+*आगे श्लोक ३ और उसकी तीनों व्याख्याएँ क्रमशः जोड़ी जायेंगी।*
 </details>
 </details>
 
@@ -258,6 +1111,208 @@ That the Lord of ThirutthaNKA is “SaraNa Ukthi Vasyan” led SwAmy Dsikan to c
 स्तव्यं स्तव प्रियमतः शरणोक्ति वश्यं  
 स्तोतुं भवन्तमभिलष्यति जन्तुरेषः ॥ 3 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> You alone are the lamp of the worlds, and Your beloved is Your radiance. This beginningless darkness is to be dispelled by You both. Therefore this creature desires to praise You—the One worthy of praise, fond of praise, and made submissive by the utterance of surrender.
+
+**Word-by-word explanation:** You alone are the lamp for the entire world of moving and unmoving beings. To You, who are self-luminous, Your inseparable beloved Goddess is like radiance. By the two of You this long, beginningless darkness of ignorance is to be removed. Therefore this conscious being desires to praise You, who deserve praise, delight in praise, and become subject even to the utterance “I have taken refuge in You.”
+
+By this verse the Ācārya praises the Supreme Person who is the proper object of praise and asks for his favorable attention. Śrīdevī is inseparably united with Bhagavān, like radiance with a shining object, as expressed in the statement, “I am inseparable from Rāghava just as light is inseparable from the sun.” Just as a lamp and its light cannot be separated, so the divine couple remain eternally united.
+
+The words “long darkness” indicate karma, ignorance, latent impressions, and similar obscurations operating from beginningless time. Out of compassion Bhagavān removes this protracted darkness. As he himself declares: “For them alone, out of compassion, I, dwelling within their self, destroy the darkness born of ignorance with the shining lamp of knowledge.” Thus the Supreme Self dispels the darkness of our ignorance.
+
+The names “worthy of praise” and “lover of praise” occur in the *Viṣṇu-sahasranāma*. The expression “made submissive by an utterance of refuge” displays the very summit of his accessibility. He has given the assurance: “To one who has taken refuge even once and begs, ‘I am Yours,’ I grant fearlessness from all beings; this is My vow.” He also says: “Even one who has approached in the guise of friendship I shall never abandon.” It is enough merely to say, “I am Yours.” Such is the greatness of the One who becomes bound by an utterance of surrender.
+
+By saying that the darkness is “to be dispelled by You both,” it is indicated that Nārāyaṇa together with Śrīdevī is both the means and the goal. Thus Śrīdevī is established not only on the side of the *upeya*, the object to be attained, but also on the side of the *upāya*, the means.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> दीपस्त्वमेव जगतां दयिता रुचिस्ते  
+> दीर्घं तमः प्रतिनिवर्त्यमिदं युवाभ्याम् ।  
+> स्तव्यं स्तवप्रियमतः शरणोक्तिवश्यं  
+> स्तोतुं भवन्तमभिलष्यति जन्तुरेषः ॥ ३ ॥
+
+**English Translation**
+
+You alone are the lamp for the worlds, and Your beloved is Your radiance. By the two of You this long-enduring darkness is to be driven away. Therefore this creature desires to praise You—You who are worthy of praise, who delight in praise, and who become subject to the words of one who seeks refuge.
+
+---
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+**[Editorial reconstruction notice: substantial portions of the Sanskrit prose are legible in sense but not every Grantha akṣara can be established with certainty. The translation keeps each recoverable explanatory point; indistinct citations are marked rather than silently restored.]**
+
+The address is to Bhagavān as qualified by Lakṣmī. The preceding verse spoke of His perpetual association with Śrī and Bhū; here that inseparable relation is illustrated through the image of a **lamp and its radiance**. Bhagavān is the lamp; His beloved Śrī is its light or lustre. Just as one does not conceive the shining lamp as bereft of its radiance, so the Lord who is the refuge is not to be contemplated apart from the divine consort.
+
+**Jagatām dīpaḥ** means that He is the illuminator of all beings. A lamp removes darkness and makes objects manifest; in the same way Bhagavān removes the darkness that obstructs right knowledge and causes the reality of the self, the Lord, and the relationship between them to become known. The force of **tvam eva** is restrictive: it is You alone who possess this ultimate capacity to dispel the darkness binding the souls.
+
+**Dayitā te ruciḥ**: Your beloved consort is Your *ruci*, Your radiance. The word denotes brilliance, splendour, and that by which a lamp shines. The comparison simultaneously expresses intimacy and inseparability. Śrī does not stand outside the act of saving the dependent soul; the divine couple together are involved in bringing about its illumination and protection.
+
+**Yuvābhyām**, “by the two of You,” therefore refers to Bhagavān and Śrī. **Idaṃ tamaḥ**, “this darkness,” is the ignorance experienced by the bound soul. It is **dīrgham**, long continued—without a discoverable beginning in saṃsāra. The commentary explains this darkness not as mere absence of information but as the complex obstruction constituted by ignorance, doubt, and mistaken apprehension. It must be **pratinivartyam**, completely turned back and removed, by the grace of the divine couple.
+
+The second half explains why the speaker ventures upon praise. Bhagavān is **stavya**, worthy of praise, because He is complete in auspicious qualities. He is **stava-priya**, one who takes delight when those qualities are truthfully celebrated by His servants. This delight does not mean that He needs praise; rather, praise becomes an occasion for extending favour to the praising devotee.
+
+He is further **śaraṇokti-vaśya**—one who allows Himself to be brought under the power of the utterance of refuge. The expression points to His celebrated disposition toward the one who comes saying, in effect, “I am Yours; You are my refuge.” His sovereignty does not prevent Him from becoming obedient, as it were, to the appeal of the surrendered soul.
+
+For these reasons **eṣaḥ jantuḥ**, “this creature”—the author speaking of himself with humility—**abhilaṣyati stotum**, intensely desires to praise Him. The intended fruit of this praise is not worldly gain; it is the removal of ignorance through the gracious illumination of Śrī and the Lord.
+
+**[Indistinct quotation:]** the Sanskrit commentary contains short quoted phrases while explaining the Lord's responsiveness to the speech of surrender. The scan does not permit a secure letter-for-letter restoration of those phrases, so they are not represented here as exact mūla.
+
+---
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The verse says, in effect: “O Lord, You and Your beloved are to the worlds what a lamp and its lustre are to a dark place.”
+
+**Tvam eva dīpaḥ**—You alone are the lamp. A lamp has the function of removing obscurity and producing illumination; likewise the Lord, by His grace, removes the soul's obscuring ignorance and makes true knowledge arise. **Jagatām** means for all the worlds and their sentient beings, not for one limited class alone.
+
+**Te dayitā ruciḥ**—Your beloved Śrī is the radiance belonging to that lamp. The imagery makes the Lord and Śrī a single saving conjunction: the lamp is luminous through its radiance, and the radiance is the radiance of the lamp. The verse therefore continues the teaching of the preceding śloka concerning the divine consort's inseparable presence with the Lord.
+
+**Yuvābhyām** means “by You two,” the divine couple. The **darkness** to be removed is the jīva's beginningless bondage-producing ignorance. The commentary distinguishes within that obscuration the three familiar forms: (1) not knowing a thing as it is, (2) being suspended in doubt concerning it, and (3) apprehending it otherwise than it is. Because this saṃsāric obscuration has persisted without beginning, it is called **dīrgham**, “long.” Yet however old it is, it is **pratinivartyam**—capable of being abolished—through the two of You.
+
+Then the author states his reason for praising. The Lord is **stavya**, worthy to be praised because He is the abode of all auspicious attributes. He is **stava-priya**, pleased when those attributes are celebrated as they truly are. And He is **śaraṇokti-vaśya**: the words uttered by one taking refuge exercise a special claim upon Him. The Lord who is supremely independent voluntarily places Himself under the obligation of protecting the person who has sought Him as refuge.
+
+Consequently **eṣaḥ jantuḥ**—this finite creature, namely the speaker—desires to praise **bhavantam**, You. His desire to praise has a specific inner purpose: as the lamp and its radiance destroy darkness, may the divine couple remove his ignorance and make knowledge shine.
+
+**[Reconstructed sense:]** a small portion of the printed explanation connects “being subject to the word of refuge” with the Lord's established vow of protecting the surrendered. The exact citation printed there is too damaged to reproduce confidently; the translation therefore preserves its explanatory sense without manufacturing a Sanskrit quotation.
+
+---
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+O Lord who are always qualified by Lakṣmī! You are the refuge of all jīvas. Because all jīvas, by praising You, have their ignorance removed and obtain the illumination called knowledge, You and Tirumagaḷ shine in the world like a **lamp and its flame**. Therefore, says the author, “I too, though an ignorant person, desire to praise You.” This is the purport with which he begins, **“dīpas tvam.”**
+
+**Word-by-word explanation**
+
+- **जगताम् — jagatām:** for the whole world.
+- **त्वमेव — tvam eva:** You alone, O Lord.
+- **दीपः — dīpaḥ:** are the lamp—one who, like a lamp, removes darkness and causes illumination.
+- **ते — te:** for You; belonging to You.
+- **दयिता — dayitā:** Your beloved wife.
+- **रुचिः — ruciḥ:** is the radiance or flame.
+- **युवाभ्याम् — yuvābhyām:** by the two of You—Tirumagaḷ and Tirumāl, the divine couple.
+- **दीर्घम् — dīrgham:** long-continuing, extending without beginning through the succession of birth and death.
+- **इदम् — idam:** this, which is experienced here.
+- **तमः — tamaḥ:** darkness—namely the threefold ignorance consisting of (1) not knowing, (2) remaining in doubt, and (3) knowing a thing otherwise than it is.
+- **प्रतिनिवर्त्यम् — pratinivartyam:** fit to be removed; capable of being driven away.
+- **एषः जन्तुः — eṣaḥ jantuḥ:** this jīva.
+- **स्तव्यम् — stavyam:** You who, being complete in all auspicious qualities, are worthy of praise.
+- **स्तवप्रियम् — stava-priyam:** You who desire that Your distinctive auspicious qualities be spoken of and who take pleasure in being praised truthfully.
+- **शरणोक्तिवश्यम् — śaraṇokti-vaśyam:** You who become subject to the words of refuge uttered by those who have surrendered.
+- **भवन्तम् — bhavantam:** You.
+- **स्तोतुम् — stotum:** to praise.
+- **अभिलष्यति — abhilaṣyati:** he especially desires.
+
+**Tātparya**
+
+For the entire world, You alone, O Lord, are like a lamp: You remove the darkness called ignorance and bring forth the illumination of knowledge. Your beloved consort is the radiance of that lamp. By the two of You—Tirumagaḷ and Tirumāl—is removable the long-standing darkness that has accompanied the soul through saṃsāra: the threefold ignorance consisting in non-apprehension, doubtful apprehension, and wrong apprehension.
+
+This jīva therefore especially desires to praise You. You are worthy of praise because You are complete in every auspicious quality; You love true praise that speaks of Your special qualities; and You allow Yourself to become subject to the words of those who take refuge in You.
+
+The inner intention is: **“I desire to praise You so that my ignorance may be removed.”**
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> दीपस्त्वमेव जगतां दयिता रुचिस्ते  
+> दीर्घं तमः प्रतिनिवर्त्यमिदं युवाभ्याम् ।  
+> स्तव्यं स्तवप्रियमतः शरणोक्तिवश्यं  
+> स्तोतुं भवन्तमभिलष्यति जन्तुरेषः ॥ ३ ॥
+
+**हिन्दी अनुवाद**
+
+समस्त जगत् के लिए दीप तो आप ही हैं और आपकी प्रिया उस दीप की ज्योति हैं। आप दोनों के द्वारा इस दीर्घकालीन अन्धकार को दूर किया जाना है। इसलिए यह जीव आपकी स्तुति करना चाहता है—आप स्तुति के योग्य हैं, स्तुति से प्रसन्न होने वाले हैं और शरणागत के शरण-वचन के वश में हो जाते हैं।
+
+---
+
+**गार्ग्य वेङ्कटाचार्य — व्याख्या**
+
+**[सम्पादकीय पुनर्निर्माण-सूचना: संस्कृत गद्य का पर्याप्त भाग अर्थतः स्पष्ट है, किन्तु पुराने ग्रन्थ-लिपि मुद्रण के प्रत्येक अक्षर को निश्चित रूप से पढ़ना सम्भव नहीं। नीचे प्रत्येक प्राप्त व्याख्यात्मक बिन्दु रखा गया है; अस्पष्ट उद्धरणों को बिना सूचना के पुनर्निर्मित नहीं किया गया है।]**
+
+यह सम्बोधन लक्ष्मी-विशिष्ट भगवान् का है। पिछले श्लोक में श्री तथा भू के साथ भगवान् के नित्य-सम्बन्ध का वर्णन हुआ; यहाँ उसी अविभाज्य सम्बन्ध को **दीप और उसकी प्रभा** के दृष्टान्त से समझाया गया है। भगवान् दीप हैं और उनकी प्रिया श्री उस दीप की ज्योति हैं। जैसे प्रकाशित दीप को उसकी ज्योति से पृथक् नहीं माना जाता, वैसे ही शरण्य भगवान् को दिव्य-महिषी से पृथक् करके नहीं सोचना चाहिए।
+
+**जगतां दीपः**—समस्त जीवों को प्रकाशित करने वाले। दीप अन्धकार को हटाकर वस्तुओं को प्रकाशित करता है; उसी प्रकार भगवान् उस अज्ञान-अन्धकार को दूर करते हैं जो यथार्थ ज्ञान को ढँकता है, और जीव को अपने स्वरूप, भगवान् के स्वरूप तथा दोनों के सम्बन्ध का सत्य ज्ञान प्राप्त कराते हैं। **त्वमेव** का ‘एव’ अवधारणार्थक है—इस अन्तिम अज्ञान-निवृत्ति की सामर्थ्य आप में ही है।
+
+**दयिता ते रुचिः**—आपकी प्रिया आपकी *रुचि*, अर्थात् प्रभा अथवा ज्योति हैं। *रुचि* प्रकाश और कान्ति का बोधक है—वह जिससे दीप प्रकाशित होता है। इस उपमा द्वारा निकटता और अविनाभाव दोनों व्यक्त होते हैं। आश्रित-जीव के उद्धार में श्री बाहर खड़ी कोई असम्बद्ध सत्ता नहीं हैं; दिव्यदम्पती दोनों मिलकर उसके ज्ञान और रक्षण का अनुग्रह करते हैं।
+
+**युवाभ्याम्**—आप दोनों द्वारा, अर्थात् भगवान् और श्री द्वारा। **इदं तमः**—बद्ध जीव द्वारा अनुभूत यह अज्ञानरूपी अन्धकार। वह **दीर्घम्** है—संसार में अनादिकाल से चला आ रहा है। व्याख्या इसे केवल ‘सूचना के अभाव’ के अर्थ में नहीं लेती, बल्कि अज्ञान, संशय और विपरीत-ज्ञान से बने बहुविध आवरण के रूप में समझाती है। दिव्यदम्पती की कृपा से यह **प्रतिनिवर्त्यम्**, पूर्णतः निवृत्त किया जाने योग्य है।
+
+उत्तरार्ध में कवि बताता है कि वह स्तुति करने का साहस क्यों करता है। भगवान् **स्तव्य** हैं—समस्त कल्याणगुणों से परिपूर्ण होने के कारण स्तुति के योग्य। वे **स्तवप्रिय** हैं—सेवक द्वारा उनके गुणों का यथार्थ कीर्तन किया जाना उन्हें प्रिय है। इसका अर्थ यह नहीं कि उन्हें अपनी पूर्ति के लिए प्रशंसा की आवश्यकता है; भक्त की स्तुति भगवान् के अनुग्रह का निमित्त बनती है।
+
+फिर वे **शरणोक्तिवश्य** हैं—शरण ग्रहण करने वाले के वचन से स्वयं को मानो वश में कर देते हैं। “मैं आपका हूँ; आप ही मेरी शरण हैं” इस भाव से आये जीव की प्रार्थना पर उनकी विशेष रक्षक-वृत्ति जाग्रत होती है। उनका परम स्वातन्त्र्य शरणागत के प्रति इस स्वेच्छापूर्वक स्वीकार किये गये अधीनत्व के विरोध में नहीं है।
+
+अतः **एषः जन्तुः**—यह छोटा जीव, अर्थात् विनयपूर्वक स्वयं ग्रन्थकार—**स्तोतुमभिलष्यति**, आपकी स्तुति करने की तीव्र इच्छा करता है। इस स्तुति का प्रयोजन लौकिक फल नहीं, बल्कि श्री और भगवान् के अनुग्रह-प्रकाश से अज्ञान की निवृत्ति है।
+
+**[अस्पष्ट उद्धरण:]** शरण-वचन के प्रति भगवान् की वश्यता समझाते समय संस्कृत व्याख्या में कुछ लघु प्रमाण-वाक्य उद्धृत हैं। स्कैन से उनका अक्षरशः पाठ पर्याप्त निश्चित नहीं है; इसलिए यहाँ उन्हें कल्पित संस्कृत-मूल के रूप में नहीं दिया गया है।
+
+---
+
+**श्रीशैल तिरुमलै नम्बि राघवार्य — व्याख्या**
+
+श्लोक का भाव है—“हे भगवन्! आप और आपकी प्रिया अन्धकारमय स्थान में दीप और उसकी ज्योति के समान समस्त जगत् के लिए प्रकाशदाता हैं।”
+
+**त्वमेव दीपः**—आप ही दीप हैं। दीप का कार्य अन्धकार का निवारण और प्रकाश का उत्पादन है; उसी प्रकार भगवान् अपनी कृपा से जीव के आवरणरूप अज्ञान को हटाकर सत्य ज्ञान को प्रकट करते हैं। **जगताम्** का अर्थ है—सभी लोकों और उनके समस्त चेतन जीवों के लिए, केवल किसी एक सीमित वर्ग के लिए नहीं।
+
+**ते दयिता रुचिः**—आपकी प्रिया श्री उस दीप की ज्योति हैं। इस रूपक में भगवान् और श्री एक संयुक्त शरण्य-तत्त्व के रूप में प्रकट होते हैं: दीप अपनी ज्योति से प्रकाशित है और ज्योति दीप की ही ज्योति है। इस प्रकार यह श्लोक पिछले श्लोक में प्रतिपादित दिव्य-महिषी के नित्य-सान्निध्य को आगे बढ़ाता है।
+
+**युवाभ्याम्**—आप दोनों दिव्यदम्पती द्वारा। जिस **तमस्** को दूर करना है वह जीव का संसार-बन्धनकारी अनादि अज्ञान है। व्याख्या उस आवरण में तीन रूप भेद करती है—(१) वस्तु को न जानना, (२) उसके विषय में संशय रहना और (३) वस्तु को उसके वास्तविक रूप से भिन्न जानना। संसार का यह आवरण अनादि होने के कारण **दीर्घम्** कहा गया है; फिर भी यह **प्रतिनिवर्त्यम्**, दिव्यदम्पती की कृपा से निवृत्त होने योग्य है।
+
+इसके बाद कवि अपनी स्तुति का कारण बताता है। भगवान् **स्तव्य** हैं, क्योंकि वे समस्त कल्याणगुणों के आश्रय हैं। वे **स्तवप्रिय** हैं, क्योंकि भक्त जब उनके गुणों का यथार्थ कीर्तन करता है तब वे प्रसन्न होते हैं। और वे **शरणोक्तिवश्य** हैं—शरणागत का वचन उन पर विशेष अधिकार रखता है। सर्वथा स्वतन्त्र भगवान् स्वयं ही शरणागत-रक्षण का दायित्व स्वीकार कर, उसकी शरण-वाणी के मानो वश में हो जाते हैं।
+
+अतः **एषः जन्तुः**—यह अल्प जीव, स्वयं वक्ता—**भवन्तं स्तोतुमभिलष्यति**, आपकी स्तुति करना चाहता है। उसका आन्तरिक प्रयोजन यह है कि जिस प्रकार दीप और उसकी ज्योति अन्धकार को नष्ट करते हैं, उसी प्रकार दिव्यदम्पती उसके अज्ञान का निवारण कर ज्ञान का प्रकाश उत्पन्न करें।
+
+**[पुनर्निर्मित अर्थ:]** मुद्रित व्याख्या का एक छोटा अंश “शरणोक्तिवश्य” को भगवान् के प्रसिद्ध शरणागत-रक्षण-व्रत से जोड़ता है। वहाँ का मूल प्रमाण स्कैन में अत्यन्त अस्पष्ट है; अतः उसका सिद्धान्तार्थ रखा गया है, किन्तु कोई अनिश्चित संस्कृत उद्धरण गढ़कर नहीं दिया गया है।
+
+---
+
+**किडाम्बि एम्. राजगोपालाचार्य — तमिळ् पदवुरै**
+
+**अवतारिका**
+
+हे लक्ष्मी-विशिष्ट भगवन्! आप समस्त जीवों के **शरण्य** हैं। सब जीव आपकी स्तुति करके अज्ञान को दूर करते और ज्ञानरूपी प्रकाश प्राप्त करते हैं; इसलिए आप और तिरुमगळ् इस जगत् में **दीप और उसकी ज्योति** के समान प्रकाशित होते हैं। अतः आचार्य कहते हैं—“मैं भी, यद्यपि अज्ञानी हूँ, आपकी स्तुति करना चाहता हूँ।” इसी अभिप्राय से श्लोक **“दीपस्त्वम्”** से आरम्भ होता है।
+
+**प्रतिपद-अर्थ**
+
+- **जगताम्:** समस्त जगत् के लिए।
+- **त्वमेव:** हे भगवन्, आप ही।
+- **दीपः:** दीप हैं—दीप के समान अन्धकार को हटाकर प्रकाश उत्पन्न करने वाले।
+- **ते:** आपके लिए; आपका।
+- **दयिता:** आपकी प्रिय पत्नी।
+- **रुचिः:** ज्योति, कान्ति अथवा लौ।
+- **युवाभ्याम्:** आप दोनों—तिरुमगळ् और तिरुमाल्—दिव्यदम्पती द्वारा।
+- **दीर्घम्:** जन्म-मरण के अनादि प्रवाह के समान बहुत काल से चला आया।
+- **इदम्:** यह, जो यहाँ अनुभव किया जा रहा है।
+- **तमः:** अन्धकार—अर्थात् (१) न जानना, (२) संशय में रहना और (३) वस्तु को विपरीत रूप में जानना—इन तीन प्रकार के अज्ञान से बना अन्धकार।
+- **प्रतिनिवर्त्यम्:** दूर किया जाने योग्य; निवृत्त किया जा सकने वाला।
+- **एषः जन्तुः:** यह जीव।
+- **स्तव्यम्:** समस्त कल्याणगुणों से परिपूर्ण होने के कारण स्तुति के योग्य आप।
+- **स्तवप्रियम्:** अपने विशिष्ट गुणों का कथन सुनकर और यथार्थ स्तुति से प्रसन्न होने वाले आप।
+- **शरणोक्तिवश्यम्:** शरणागतों द्वारा कहे गये शरण-वचनों के वश में होने वाले आप।
+- **भवन्तम्:** आपको।
+- **स्तोतुम्:** स्तुति करने के लिए।
+- **अभिलष्यति:** विशेष रूप से इच्छा करता है।
+
+**तात्पर्यम्**
+
+समस्त जगत् के लिए, हे भगवन्, आप ही दीप के समान अज्ञानरूपी अन्धकार को हटाकर ज्ञानरूपी प्रकाश उत्पन्न करते हैं; आपकी प्रिय दिव्य-महिषी उस दीप की ज्योति हैं। तिरुमगळ् और तिरुमाल्—आप दोनों के द्वारा जन्म-मरणमय संसार में अनादिकाल से चले आये उस दीर्घ अज्ञान-अन्धकार को हटाया जा सकता है जो न जानने, संशय और विपरीत-ज्ञान के तीन रूपों में अनुभव होता है।
+
+अतः यह जीव आपकी स्तुति करना विशेष रूप से चाहता है। आप समस्त गुणों से परिपूर्ण होने के कारण स्तुति के योग्य हैं; अपने विशिष्ट गुणों की यथार्थ स्तुति से प्रसन्न होते हैं; और शरणागतों के शरण-वचन के वश में हो जाते हैं।
+
+इसका अन्तःभाव है: **“मैं अपने अज्ञान का निवारण कराने के लिए आपकी स्तुति करना चाहता हूँ।”**
+
+---
+</details>
 </details>
 
 
@@ -317,6 +1372,222 @@ SwAmy DEsikan, the Master of words due to the anugraham of Lord HayagrIvan chose
 आहुस्तदा प्रभृति दीप समावभासम्  
 आजानतो मरकत प्रतिमं वपुस्ते ॥ 4 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> The daughter of the Milk Ocean, coming from the lotus grove and desiring to sport in the river Vegavatī, embraced You closely. From that time, they say, Your body—naturally like an emerald—has shone with the radiance of a lamp.
+
+**Word-by-word explanation:** The daughter of the Milk Ocean, Śrīdevī, came from the lotus grove. Preparing to sport in the river Vegavatī, she embraced You tightly. From then onward, those who know the Vedānta say that Your naturally dark-blue, emerald-like divine and auspicious body shines with a lamp-like brilliance.
+
+Here the manner in which the Lord resides on the bank of the Vegavatī and his greatness there are described. He shines in this place qualified by Lakṣmī. Bhagavān's divine and auspicious body is dark like a rain cloud, but through the golden radiance of Śrīdevī, who dwells on his chest, it is suffused with golden brilliance. The śrutis praise him accordingly as “the divine-colored One beyond darkness,” as “golden from the very nails,” and with an image like a streak of lightning within a dark-blue rain cloud. This verse also suggests how the Lord on the bank of the Vegavatī came to be called both Marakatasvāmin and Dīpaprakāśa. Through the close embrace of Śrīdevī, the dark-cloud-hued Lord shines with a golden brilliance. Thus the Ācārya begins to contemplate the qualities of Bhagavān's divine form.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> पद्माकरादुपगता परिषस्वजे त्वां  
+> वेगासरिद्विहरणा कलशाब्धिकन्या ।  
+> आहुस्तदाप्रभृति दीपसमावभासम्  
+> आजानतो मरकतप्रतिमं वपुस्ते ॥ ४ ॥
+
+**Textual note:** the Devanāgarī mūla above normalizes the Grantha-script printing of the uploaded edition. The commentaries below are translated from the uploaded 1910 scan itself.
+
+**English Translation**
+
+The daughter of the Ocean, who delights in sporting in the river Vegā, came from the lotus-lake and embraced You. From that time onward, they say, Your body—which by its very nature resembles an emerald—has shone with a brilliance like that of a lamp.
+
+---
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+**[Editorial reconstruction notice: the commentary is in old Grantha type. Several akṣaras and one embedded citation are indistinct in the scan. The translation below follows the complete recoverable course of the prose; where the wording of a quotation cannot be established securely, that fact is stated instead of supplying a conjectural Sanskrit text.]**
+
+The verse continues the subject introduced in the preceding śloka, namely the close and inseparable association of Śrī with Bhagavān. There the Lord was spoken of as the lamp and His beloved as its radiance. Here the poet explains, by recalling the sacred local account, how that radiance became specially manifest in Dīpaprakāśa.
+
+The expression **padmākarāt upagatā** means that Śrī came forth from, or came by way of, the lotus-filled reservoir known in this sacred place as **Lakṣmī-saras**. The expression does not deny Her well-known manifestation from the Milk Ocean; for that very reason she is immediately called **kalaśābdhi-kanyā**, the Daughter of the Ocean. The intention is that the same Śrī who manifested from the Milk Ocean made another gracious manifestation here for the sake of association with the Lord in this kṣetra.
+
+**Vegā-sarid-viharaṇā** means that she makes the Vegā—Vegavatī—river the place of her sport. Having thus approached the Lord, **pariṣasvaje tvām**—she embraced You closely. The force of the expression is not that someone brought her and joined her to Him; she herself approached Him and herself performed the embrace. The local Purāṇic account is understood in this way.
+
+The consequence of that embrace is stated in the latter half. The Lord's body is **ājānataḥ marakata-pratimam**—from its own natural constitution it is comparable to an emerald, deep green-blue and lustrous. It did not first acquire its auspicious colour at the moment of the embrace; that beauty belongs to Him naturally. Yet **tadā-prabhṛti**, from the time of Śrī's embrace, that same naturally emerald-like divine body came to exhibit an extraordinary effulgence.
+
+Hence **dīpa-samāvabhāsam**: it shines like a lamp. The commentators understand the phrase as referring to a special splendour produced in manifestation by the conjunction of the Lord and Śrī, just as the preceding verse spoke of lamp and radiance together. **Āhuḥ**—“they say”—indicates the received account handed down concerning this sacred manifestation and the name **Dīpaprakāśa**.
+
+Thus the point is not that Bhagavān was previously without splendour. His form is eternally and naturally radiant. Rather, the embrace of Śrī provides the occasion on which that natural splendour appears in a specially manifest, lamp-like form to the devotees of this place. The name Dīpaprakāśa is therefore connected with the manifest radiance of the divine couple.
+
+**[Indistinct citation in the Grantha commentary:]** in the course of explaining the inseparability of Śrī and the Lord and the special splendour resulting from their conjunction, the commentator cites a short traditional passage. The scan does not permit a secure letter-for-letter restoration of the cited Sanskrit; its doctrinal point is the inseparable association of Śrī with Bhagavān. Because the reading is uncertain, no invented mūla is supplied here.
+
+---
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The commentator first gives the syntactic construction and individual senses of the compounds.
+
+**Vegā-sarid-viharaṇā**—she whose sport (*viharaṇa*) takes place in the river Vegā, that is, Vegavatī. **Kalaśābdhi-kanyā**—the divine daughter of the sacred ocean, Śrī Mahālakṣmī. **Padmākarāt**—from the lotus-reservoir, here understood as the celebrated **Lakṣmī-saras**. **Upagatā**—having come near, having approached. **Tvām**—You, O Dīpaprakāśa. **Pariṣasvaje**—she embraced You, joined You in a close embrace.
+
+The wording is significant: the daughter of the Ocean who is eternally the Lord's own consort appears in the local sacred reservoir and of her own accord comes to the Lord. The embrace is therefore an expression of the natural relation between the divine couple, not the establishment of a relation that had previously been absent.
+
+The latter half describes the Lord's form. **Ājānataḥ** means “by nature,” “from birth,” or “innately.” **Marakata-pratimam** means “resembling an emerald.” Thus **te vapuḥ**, Your divine body, is by its very nature like a flawless emerald in colour and lustre.
+
+**Tadā-prabhṛti**—from that time onward, namely from the time when Śrī embraced You. **Dīpa-sama-avabhāsam**—possessing an appearance or effulgence like a lamp; shining forth like a brightly burning lamp. **Āhuḥ**—so the elders and the sacred tradition declare.
+
+The sense is therefore: although Your divine body is naturally emerald-like, after the embrace of the Daughter of the Ocean its splendour became manifest with the brilliance of a lamp; and it is on account of this manifest splendour that the tradition speaks of You as Dīpaprakāśa.
+
+**[Reconstructed sense:]** the printed Sanskrit prose adds that the Purāṇic account of the kṣetra is to be understood in accordance with this sequence—Śrī's manifestation at the local lotus-lake, her approach to the Lord, her self-initiated embrace, and the specially manifest radiance of His form. The exact wording of a few Grantha syllables in this sentence is unclear, but no additional doctrinal proposition is required to obtain the stated sense.
+
+---
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+The commentator begins by recalling a Tamil statement cited from the **Attigiri-māhātmya**. The old print is not wholly clear at a few letters; the following reproduces the most plausible reading of the line as printed:
+
+> **[Reading partly uncertain]** “பிரிவில் ஒளியொடு நிழலும் அருகுறும் இரவியிலகுதல் பரவலாம்.”
+
+**Translation:** “[Their] inseparable association may be praised by comparison with light and shade remaining close to the sun.”
+
+He then connects the present verse with the preceding one, especially with the expression:
+
+> दयिता रुचिस्ते
+
+**Translation:** “Your beloved is Your radiance.”
+
+In accordance with what was stated there, from the time **Tirumagaḷ** came and united herself with You, You came to possess the celebrated name **Dīpaprakāśa**. The present verse explains that sacred occurrence, beginning with **padmākarāt**.
+
+**Word-by-word explanation**
+
+- **वेगासरिद्विहरणा — vegā-sarid-viharaṇā:** she who sports in the river called Vegavatī.
+- **कलशाब्धिकन्या — kalaśābdhi-kanyā:** Tirumagaḷ, the daughter who arose from the sacred Milk Ocean.
+- **पद्माकरात् — padmākarāt:** from the lotus-reservoir called **Lakṣmī-saras**.
+- **उपगता — upagatā:** having come near; having approached Your vicinity.
+- **त्वाम् — tvām:** You, O Lord.
+- **यदा — yadā:** when.
+- **परिषस्वजे — pariṣasvaje:** she embraced You; she took You into an embrace.
+- **आजानतः — ājānataḥ:** naturally, from Your very nature.
+- **मरकतप्रतिमम् — marakata-pratimam:** comparable to a green jewel, an emerald.
+- **वपुः — vapuḥ:** the divine auspicious body.
+- **ते — te:** Your.
+- **तदाप्रभृति — tadā-prabhṛti:** from that time onward.
+- **दीपसमावभासम् — dīpa-samāvabhāsam:** shining forth like a lamp.
+- **आहुः — āhuḥ:** they say; the elders declare.
+
+**Tātparya**
+
+Tirumagaḷ, who was born from the sacred Milk Ocean and who sports in the river Vegavatī, manifested from the reservoir called **Lakṣmī-saras**, came near You, and of her own accord embraced You. From that time onward, people say that Your divine and auspicious body—which by its own nature resembles the green emerald—shines forth like a lamp.
+
+The point is that the lamp-like splendour is specially manifest from the time of the embrace of Śrī. Thus the verse explains, in relation to the local sacred history, the name **Dīpaprakāśa**.
+
+**Note**
+
+The Tamil commentator adds a clarification on **“kalaśābdhi-kanyā pariṣasvaje.”** Just as Tirumagaḷ, having manifested from the Milk Ocean, herself attained Tirumāl, so here too Tirumagaḷ, having manifested from the lake called **Lakṣmī-saras**, herself came into Your presence and embraced You of her own accord. The Purāṇic account of the shrine is to be understood in precisely this manner.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> पद्माकरादुपगता परिषस्वजे त्वां  
+> वेगासरिद्विहरणा कलशाब्धिकन्या ।  
+> आहुस्तदाप्रभृति दीपसमावभासम्  
+> आजानतो मरकतप्रतिमं वपुस्ते ॥ ४ ॥
+
+**पाठ-टिप्पणी:** ऊपर का देवनागरी मूल अपलोड किये गये ग्रन्थ-लिपि-मुद्रण को सामान्यीकृत करके दिया गया है। नीचे की व्याख्याओं का अनुवाद इसी १९१० के अपलोड किये गये स्कैन से किया गया है।
+
+**हिन्दी अनुवाद**
+
+वेगा नदी में विहार करने वाली, समुद्र की कन्या श्री, कमल-सरोवर से आकर आपको आलिङ्गन कर गयीं। उस समय से, ऐसा आचार्यजन कहते हैं, आपका वह शरीर—जो स्वभावतः मरकत-मणि के समान है—दीप के समान विशेष प्रकाश से प्रकाशित होने लगा।
+
+---
+
+**गार्ग्य वेङ्कटाचार्य — व्याख्या**
+
+**[सम्पादकीय पुनर्निर्माण-सूचना: यह व्याख्या पुराने ग्रन्थ-लिपि-मुद्रण में है। स्कैन में कुछ अक्षर तथा एक अन्तःस्थ उद्धरण स्पष्ट नहीं हैं। नीचे संस्कृत गद्य की प्राप्त सम्पूर्ण अर्थ-धारा का अनुवाद दिया गया है; जहाँ उद्धरण का अक्षरशः पाठ निश्चित नहीं हो सकता, वहाँ अनुमान से संस्कृत-मूल गढ़ने के स्थान पर उसकी अनिश्चितता स्पष्ट कर दी गयी है।]**
+
+यह श्लोक पिछले श्लोक में आरम्भ किये गये विषय को आगे बढ़ाता है—अर्थात् श्री और भगवान् का अत्यन्त निकट तथा अविभाज्य सम्बन्ध। वहाँ भगवान् को दीप और उनकी प्रिया को उसकी ज्योति कहा गया था। यहाँ क्षेत्र-सम्बन्धी पवित्र आख्यान को स्मरण कराते हुए बताया जाता है कि दीपप्रकाश भगवान् में वह ज्योति विशेष रूप से किस प्रकार प्रकट हुई।
+
+**पद्माकराद् उपगता** का अर्थ है कि श्री इस पवित्र क्षेत्र में स्थित कमलों से युक्त सरोवर, अर्थात् **लक्ष्मी-सरस्**, से प्रकट होकर अथवा वहाँ से आकर भगवान् के समीप पहुँचीं। इससे उनका प्रसिद्ध क्षीराब्धि-सम्भव निषिद्ध नहीं होता; इसी कारण आगे उन्हें **कलशाब्धिकन्या**, समुद्र-कन्या, कहा गया है। अभिप्राय यह है कि क्षीरसागर से प्रकट हुई वही श्री इस क्षेत्र में भगवान् के साथ विशेष सान्निध्य के लिये पुनः करुणामय आविर्भाव करती हैं।
+
+**वेगासरिद्विहरणा**—वे वेगा अर्थात् वेगवती नदी को अपने विहार का स्थान बनाती हैं। इस प्रकार भगवान् के निकट आकर **परिषस्वजे त्वाम्**—उन्होंने आपको घनिष्ठ आलिङ्गन किया। इस प्रयोग का आशय यह है कि किसी अन्य ने उन्हें लाकर भगवान् से नहीं मिलाया; वे स्वयं आयीं और स्वयं आलिङ्गन किया। क्षेत्र के पुराण-वृत्तान्त को इसी प्रकार ग्रहण किया जाता है।
+
+उत्तरार्ध में उस आलिङ्गन का परिणाम कहा गया है। भगवान् का शरीर **आजानतो मरकतप्रतिमम्** है—अपने स्वभाव से ही मरकत-मणि के समान गम्भीर हरित-श्याम वर्ण और कान्ति वाला। भगवान् ने उस आलिङ्गन के समय पहली बार अपना दिव्य वर्ण प्राप्त नहीं किया; वह सौन्दर्य उनके स्वभाव में नित्य है। किन्तु **तदाप्रभृति**, श्री के उस आलिङ्गन के समय से, वही स्वभावतः मरकत-सदृश दिव्य शरीर एक विलक्षण प्रकाश के साथ विशेष रूप से प्रकट हुआ।
+
+इसलिए **दीपसमावभासम्**—दीप के समान प्रकाशित। व्याख्याकार इस पद को भगवान् और श्री के संयोग से अभिव्यक्त विशेष तेज के अर्थ में ग्रहण करते हैं; पिछले श्लोक में भी दीप और उसकी ज्योति का संयुक्त दृष्टान्त दिया गया था। **आहुः**—“कहते हैं”—से इस क्षेत्र में परम्परागत रूप से प्राप्त पवित्र आख्यान और **दीपप्रकाश** नाम की परम्परा का संकेत है।
+
+अतः आशय यह नहीं कि भगवान् पहले प्रकाशहीन थे। उनका स्वरूप नित्य और स्वाभाविक रूप से तेजोमय है। श्री के आलिङ्गन ने उस नित्य तेज को इस क्षेत्र में भक्तों के लिये विशेष दीप-सदृश प्रकाश के रूप में प्रकट होने का अवसर दिया। इस प्रकार दीपप्रकाश नाम दिव्यदम्पती की प्रकट संयुक्त-कान्ति से सम्बद्ध है।
+
+**[ग्रन्थ-लिपि-व्याख्या में अस्पष्ट उद्धरण:]** श्री और भगवान् की अविभाज्यता तथा उनके संयोग से प्रकट विशेष कान्ति को समझाते समय व्याख्याकार एक लघु पारम्परिक वचन उद्धृत करते हैं। स्कैन से उसका अक्षरशः संस्कृत पाठ सुरक्षित रूप से स्थापित नहीं हो सकता। उसका सिद्धान्तार्थ श्री और भगवान् का अविनाभाव है; अतः यहाँ कोई काल्पनिक संस्कृत-मूल प्रस्तुत नहीं किया गया है।
+
+---
+
+**श्रीशैल तिरुमलै नम्बि राघवार्य — व्याख्या**
+
+व्याख्याकार पहले पदों का अन्वय और पृथक्-पृथक् अर्थ बताते हैं।
+
+**वेगासरिद्विहरणा**—जिसका विहार वेगा अर्थात् वेगवती नदी में होता है। **कलशाब्धिकन्या**—पवित्र समुद्र से उत्पन्न दिव्य-कन्या, श्रीमहालक्ष्मी। **पद्माकरात्**—कमलों के सरोवर से; यहाँ प्रसिद्ध **लक्ष्मी-सरस्** अभिप्रेत है। **उपगता**—समीप में आकर, निकट पहुँचकर। **त्वाम्**—हे दीपप्रकाश, आपको। **परिषस्वजे**—उन्होंने आपको आलिङ्गन किया, आपको अपने घनिष्ठ आलिङ्गन में ले लिया।
+
+शब्द-प्रयोग का विशेष तात्पर्य है। समुद्र-कन्या, जो नित्य ही भगवान् की स्वकीय दिव्य-महिषी हैं, इस क्षेत्र के पवित्र सरोवर में प्रकट होकर स्वयं भगवान् के समीप आती हैं। इसलिए यह आलिङ्गन पहले से न रहने वाले किसी नये सम्बन्ध की स्थापना नहीं है, बल्कि दिव्यदम्पती के स्वाभाविक नित्य-सम्बन्ध की यहाँ की विशेष अभिव्यक्ति है।
+
+उत्तरार्ध भगवान् के दिव्य रूप का वर्णन करता है। **आजानतः** का अर्थ है—स्वभावतः, जन्म से ही, अपने मूल स्वरूप से। **मरकतप्रतिमम्**—मरकत-मणि के सदृश। अतः **ते वपुः**, आपका दिव्य शरीर, अपने स्वभाव से ही निर्दोष मरकत के समान वर्ण और कान्ति वाला है।
+
+**तदाप्रभृति**—उस समय से, अर्थात् जिस समय श्री ने आपको आलिङ्गन किया। **दीपसमावभासम्**—दीप के समान आभा वाला, प्रज्वलित दीप की भाँति प्रकाशित। **आहुः**—ऐसा आचार्यजन और पवित्र परम्परा कहते हैं।
+
+इस प्रकार पूर्ण अर्थ है: यद्यपि आपका दिव्य शरीर स्वभावतः ही मरकत-मणि के समान है, तथापि समुद्र-कन्या के आलिङ्गन के पश्चात् उसका तेज दीप के समान विशेष रूप से प्रकट हुआ; और इसी प्रकट प्रकाश के कारण परम्परा आपको **दीपप्रकाश** कहती है।
+
+**[पुनर्निर्मित अर्थ:]** संस्कृत व्याख्या का मुद्रित गद्य आगे यह सूचित करता है कि क्षेत्र-पुराण की कथा को इसी क्रम से समझना चाहिए—स्थानीय कमल-सरोवर में श्री का प्रादुर्भाव, भगवान् के समीप उनका स्वयं आना, उनका स्वतः किया हुआ आलिङ्गन और भगवान् के रूप की विशेष प्रकट कान्ति। इस वाक्य में कुछ ग्रन्थ-अक्षर स्पष्ट नहीं हैं; इसलिए केवल प्राप्त अर्थ रखा गया है।
+
+---
+
+**किडाम्बि एम्. राजगोपालाचार्य — तमिळ् पदवुरै**
+
+**अवतारिका**
+
+व्याख्याकार पहले **अत्तिगिरि-माहात्म्य** में उद्धृत एक तमिळ् वचन स्मरण कराते हैं। पुराने मुद्रण में कुछ अक्षर पूर्णतः स्पष्ट नहीं हैं; नीचे सबसे सम्भावित पाठ दिया जा रहा है:
+
+> **[पाठ कुछ अंशों में अनिश्चित]** “பிரிவில் ஒளியொடு நிழலும் அருகுறும் இரவியிலகுதல் பரவலாம்.”
+
+**अनुवाद:** “जैसे सूर्य के निकट प्रकाश और छाया अलग हुए बिना साथ रहते हैं, उसी प्रकार [उस अविभाज्य सम्बन्ध] की स्तुति की जा सकती है।”
+
+इसके बाद वे वर्तमान श्लोक को पिछले श्लोक के इस पद से जोड़ते हैं:
+
+> दयिता रुचिस्ते
+
+**अनुवाद:** “आपकी प्रिया आपकी ज्योति हैं।”
+
+पिछले श्लोक में इस प्रकार कहे जाने के अनुसार, जिस समय से **तिरुमगळ्** ने आकर आपके साथ संयोग किया, उसी समय से आपके लिए प्रसिद्ध **दीपप्रकाश** नाम प्रचलित हुआ। वर्तमान श्लोक **पद्माकरात्** से आरम्भ करके उसी पवित्र घटना को स्पष्ट करता है।
+
+**प्रतिपद-अर्थ**
+
+- **वेगासरिद्विहरणा:** वेगवती नामक नदी में विहार करने वाली।
+- **कलशाब्धिकन्या:** पवित्र क्षीरसागर से उत्पन्न तिरुमगळ्, श्री।
+- **पद्माकरात्:** **लक्ष्मी-सरस्** नामक कमल-सरोवर से।
+- **उपगता:** निकट आकर; आपके समीप पहुँचकर।
+- **त्वाम्:** आपको, हे भगवन्।
+- **यदा:** जब।
+- **परिषस्वजे:** उन्होंने आपको आलिङ्गन किया; आपको अपने आलिङ्गन में लिया।
+- **आजानतः:** स्वभावतः, मूल प्रकृति से ही।
+- **मरकतप्रतिमम्:** हरित मणि अर्थात् मरकत के समान।
+- **वपुः:** दिव्य-मङ्गल-विग्रह।
+- **ते:** आपका।
+- **तदाप्रभृति:** उस समय से आगे।
+- **दीपसमावभासम्:** दीप के समान प्रकाशित होने वाला।
+- **आहुः:** ऐसा कहते हैं; आचार्यजन बताते हैं।
+
+**तात्पर्यम्**
+
+पवित्र क्षीरसागर से उत्पन्न और वेगवती नदी में विहार करने वाली तिरुमगळ् **लक्ष्मी-सरस्** नामक सरोवर से प्रकट हुईं, आपके समीप आयीं और स्वयं आपको आलिङ्गन किया। उस समय से, ऐसा कहा जाता है, आपका दिव्य-मङ्गल-विग्रह—जो स्वभावतः हरित मरकत-मणि के समान है—दीप के समान विशेष प्रकाश से प्रकाशित होने लगा।
+
+तात्पर्य यह है कि श्री के आलिङ्गन के समय से वह दीप-सदृश कान्ति विशेष रूप से प्रकट हुई। इस प्रकार क्षेत्र-वृत्तान्त के आधार पर यह श्लोक **दीपप्रकाश** नाम की व्याख्या करता है।
+
+**टिप्पणी**
+
+तमिळ् व्याख्याकार **“कलशाब्धिकन्या परिषस्वजे”** पर विशेष स्पष्टीकरण देते हैं। जैसे क्षीरसागर से प्रकट हुई तिरुमगळ् स्वयं तिरुमाल् को प्राप्त हुई थीं, वैसे ही यहाँ **लक्ष्मी-सरस्** नामक सरोवर से प्रकट हुई तिरुमगळ् स्वयं आपके समीप आयीं और अपनी इच्छा से आपको आलिङ्गन किया। क्षेत्र-पुराण की कथा को भी इसी क्रम में समझना चाहिए।
+
+---
+</details>
 </details>
 
 
@@ -371,6 +1642,248 @@ The place where the Lord’s ThirumEni’s beauty and that of LakshmI Saras is t
 माधुर्य रम्यमनघं मणि भङ्ग दृश्यम् ।  
 वेगान्तरे वितनुते प्रतिबिम्ब शोभां  
 लक्ष्मी सरः सरसिजाश्रयमङ्गकं ते ॥ 5 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Lord, Your body is profound and beautiful, removes the weariness of beings, is charming with sweetness and free from defect, and is lovely like a splintered sapphire. Resting upon the lotus of Lakṣmī-saras, it spreads the beauty of its reflection in the midst of the Vegavatī.
+
+**Word-by-word explanation:** O Lord, Your divine and auspicious body possesses majesty and extraordinary beauty. It removes the threefold sufferings of those who serve You. It is delightful through its sweetness, entirely free from defect, and radiant like a broken piece of an indranīla jewel. Resting, as it were, on the lotus of Lakṣmī-sarovara, Your body diffuses the beauty produced by its reflection in the waters of the Vegavatī.
+
+There is a lake named Lakṣmī-sarovara on the bank of the Vegavatī, and Dīpaprakāśa Svāmin manifests there in exalted splendor. In this verse the Ācārya experiences the beauty of Bhagavān's divine body as if it were seated on the lotus of that lake and reflected in the Vegavatī. He then contemplates the qualities of that divine and auspicious form.
+
+Bhagavān is majestic through the manifestation of his lordship and is *subhaga* because he possesses extraordinary beauty. Praised as “the essence of every fragrance and every relish,” he steals the eyes and minds of all, is full of aesthetic charm, and is complete in sweetness. The word *anagha* indicates that he is the opponent of everything defective: he consists wholly of auspicious qualities and is utterly free from faults. He is delightful to behold. In the spirit of the saying, “He who does not see Rāma should reproach himself,” the person who does not behold such a Lord has only himself to blame. The previous verse declared that this supremely accessible Lord—beautiful to the worlds, the indwelling Self of all, and the Master of all—stands on the Vegavatī bank within the sight of every human eye.
+
+There is also a poetic double meaning in *Lakṣmī-saras*: it may refer to the Lakṣmī lake and, through a play of expression, to the splendor associated with Lakṣmī herself. On this reading both the lake and Bhagavān's divine body are seen as reflected in the Vegavatī.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> स्वामिन् गभीरसुभगं श्रमहारि पुंसां  
+> माधुर्यरम्यमनघं मणिभङ्गदृश्यम् ।  
+> वेगान्तरे वितनुते प्रतिबिम्बशोभां  
+> लक्ष्मीसरः सरसिजाश्रयमङ्गकं ते ॥ ५ ॥
+
+**English Translation**
+
+O Lord! **Lakṣmī-saras**, and Your body which is the abode of the Lotus-born Lady, are alike profound and beautiful, relieving the weariness of men, delightful through sweetness, spotless, and appearing like a fragment of a jewel. In the midst of the Vegā they spread forth the beauty of their reflected forms.
+
+**Translation note:** the verse is deliberately built on *śleṣa*—a set of expressions which can be applied both to **Lakṣmī-saras**, the sacred tank, and to **Bhagavān's divine body**. The old commentaries explicitly unpack both sides of the comparison.
+
+---
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+**[Editorial reconstruction notice: the Sanskrit commentary is printed in Grantha script and portions are faint. The dual explanation of the adjectives is clear from the prose and is confirmed by the contemporary Tamil padavurai printed in the same edition. Indistinct individual words are therefore translated by their recoverable contextual sense and are not presented as exact Sanskrit quotations.]**
+
+The poet now brings together two objects visible in this sacred place: **Lakṣmī-saras**, the tank connected with the manifestation of Śrī described in the preceding verse, and the divine body of Dīpaprakāśa, which is the abiding place of Śrī. Because both stand in relation to the river Vegavatī, the poet describes the beauty of their reflections in its water. The same adjectives are intentionally made to apply to both.
+
+**Gambhīra-subhagam.** With reference to the tank, *gambhīra* indicates great depth, and *subhaga* its beautiful, clear and pleasing appearance. With reference to the Lord's body, “depth” signifies the immeasurable profundity of His auspicious qualities, while *subhaga* indicates its captivating and gracious beauty.
+
+**Puṃsāṃ śrama-hāri.** The water of the sacred tank removes the physical fatigue of persons who bathe in it or resort to it. The Lord's divine form removes a deeper weariness: the distress of embodied beings wearied by saṃsāra, especially the threefold affliction (*tāpatraya*) of those who turn toward Him.
+
+**Mādhurya-ramyam.** The water is pleasant because of its sweetness and agreeableness for those who partake of it. The divine form is charming through its intrinsic *mādhurya*—its sweetness as an object of loving experience. The commentator connects this with Bhagavān's blissful nature and with the delight of contemplating Him together with Śrī.
+
+**Anagham.** The tank is free from impurity and defect; the Lord's body is absolutely free from every blemish. No trace of the defects belonging to material bodies is to be attributed to His divine auspicious form.
+
+**Maṇi-bhaṅga-dṛśyam.** Because of the clearness and sparkling movement of its water, the tank gives the appearance of pieces or facets of jewels. The Lord's body likewise appears as though fashioned from a flawless piece of a precious blue-green gem. The comparison continues the emerald imagery of the preceding verse.
+
+The compound **sarasijāśrayam aṅgakam te** refers to Your body as the abode of **Sarasijā—Śrī, the Lotus-born Lady**. The tank, on the other side of the śleṣa, is itself an abode and source of lotuses. Thus even this expression sustains the parallel between the sacred water and the Lord's person.
+
+Both—the sacred Lakṣmī-saras and Your divine body—produce **pratibimba-śobhā**, the beauty of a reflected image, **vegāntare**, within the river Vegā. The sacred tank stands near Vegavatī and its form is reflected in the river; the Lord likewise shines on its bank and His divine form is seen reflected in the water. The verse therefore displays their two reflections by a single sequence of double-significant expressions.
+
+The principal intention is to praise not merely natural scenery but the relation between Śrī, Her sacred place of manifestation, and the Lord who bears Her eternally. The external reflection in Vegavatī becomes a poetic image for the splendour of the divine couple made visible to devotees.
+
+---
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The commentator likewise treats the verse as a deliberate double description. **Lakṣmī-saras** is one subject and **te aṅgakam**, “Your body,” is the other; the intervening adjectives are to be understood appropriately with each.
+
+With the tank, **gambhīram** means unfathomably deep, while **subhagam** indicates limpid and attractive water. With Bhagavān's form, *gambhīra* refers to the immeasurable depth of His qualities and majesty, and *subhaga* to the loveliness that immediately attracts the mind.
+
+The tank is **śrama-hāri puṃsām**, a remover of men's fatigue, because immersion in or use of its cool waters relieves bodily exhaustion. The Lord's body is a remover of the fatigue of the servants who worship His feet, because its contemplation takes away the weariness and the threefold heat produced by saṃsāra.
+
+The tank is **mādhurya-ramyam** through the pleasant quality of its water. Bhagavān's form is *mādhurya-ramya* because it is itself an object of supreme relish and delight. The explanation adds that His nature is blissful and that His form, inseparably associated with Lakṣmī, is supremely fit to be experienced by the devotee.
+
+Both are **anagha**, faultless: the water is without pollution, and Bhagavān's divine body is untouched by the defects of ordinary material embodiment.
+
+Both are **maṇi-bhaṅga-dṛśya**. The pure, glittering water of Lakṣmī-saras can look like a mass or fragment of precious stones; Bhagavān's body appears like a beautiful section of a blue-green jewel. Thus the imagery of gem-like luminosity is maintained.
+
+The tank is an **āśraya of sarasijas**, a support and birthplace of lotuses. The Lord's **aṅgaka**, His divine body, is the **āśraya of Sarasijā**, the Lotus-born Śrī who dwells upon His chest. This is another intentional play on the same wording.
+
+Finally, **vegāntare pratibimba-śobhāṃ vitanute**: each extends the beauty of its reflection within the waters of Vegavatī. Lakṣmī-saras, being situated near the river, casts its image there; Dīpaprakāśa, shining on the bank of the Vegavatī, likewise displays His form by reflection in the river. This parallel reflection is the immediate poetic point of the verse.
+
+**[Indistinct quotation:]** the Sanskrit prose contains a short authority while explaining the Lord's *mādhurya* and blissful nature. The printed characters are not sufficiently clear to establish an exact mūla with confidence; therefore its sense—Bhagavān as intrinsically blissful and relishable—is translated without supplying a conjectural quotation.
+
+---
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+Because both **Lakṣmī-saras** and Bhagavān Dīpaprakāśa are situated near the Vegavatī and cast their reflections in the Vegavatī, the verse describes the special excellence of the Vegavatī and at the same time the greatness of Lakṣmī-saras. With this intention the poet begins with **“svāmin gambhīra-subhagam.”**
+
+**Word-by-word explanation: the two applications**
+
+- **स्वामिन् — svāmin:** O Lord! O Master!
+- **गभीरम् — gambhīram:**  
+  - of **Lakṣmī-saras:** of immeasurable depth;  
+  - of **Your divine body:** possessed of immeasurable, profound auspicious qualities.
+- **सुभगम् — subhagam:**  
+  - of the tank: pure, attractive and beautiful;  
+  - of Your body: exceedingly lovely and delightful to behold.
+- **पुंसां श्रमहारि — puṃsāṃ śrama-hāri:**  
+  - of the tank: removing the fatigue of persons who resort to its water;  
+  - of Your body: removing the weariness produced in the devotees who worship Your feet by the threefold heat of saṃsāra.
+- **माधुर्यरम्यम् — mādhurya-ramyam:**  
+  - of the tank: sweet and pleasant for drinking/experience;  
+  - of Your body: charming because Your nature is blissful and supremely relishable, and fit to be experienced in inseparable association with Lakṣmī.
+- **अनघम् — anagham:**  
+  - of the tank: free from impurity or defect;  
+  - of Your body: absolutely blemishless.
+- **मणिभङ्गदृश्यम् — maṇi-bhaṅga-dṛśyam:**  
+  - of the tank: because of the clarity and sparkling brilliance of the water, appearing like pieces of precious gems;  
+  - of Your body: appearing like a beautiful piece of a blue jewel.
+- **सरसिजाश्रयम् — sarasijāśrayam:**  
+  - of the tank: the place in which lotuses arise and abide;  
+  - of Your body: the abode of **Sarasijā**, Lakṣmī, the Lotus-born Lady.
+- **लक्ष्मीसरः — lakṣmī-saraḥ:** the sacred tank called Lakṣmī-saras.
+- **ते अङ्गकम् — te aṅgakam:** Your limbs, Your divine body—the body of the Lord who becomes subject to His devotees.
+- **वेगान्तरे — vegāntare:** in the middle/interior of the river Vegavatī.
+- **प्रतिबिम्बशोभाम् — pratibimba-śobhām:** the beauty produced by appearing there as a reflection distinct from the original form.
+- **वितनुते — vitanute:** displays fully, spreads out, makes manifest.
+
+**Tātparya**
+
+O Lord! Lakṣmī-saras is of immeasurable depth and clear beauty; it relieves the fatigue of those who enter its waters, is pleasant in its sweetness, is free from defect, appears through the clearness and sparkle of its water like a mass of jewels, and is the birthplace and dwelling of lotuses.
+
+In the same words, Your divine body is possessed of immeasurable auspicious qualities and captivating beauty; it removes the threefold saṃsāric weariness of those who worship Your feet; being of the nature of bliss it is supremely sweet and delightful, and is fit to be enjoyed together with Lakṣmī; it is without blemish; it appears like a flawless blue jewel; and it is the abode of Lakṣmī, the Lotus-born Lady.
+
+These two—Lakṣmī-saras and Your divine body—both display, within the Vegavatī, the extended beauty of their respective reflections.
+
+**Note on the śleṣa**
+
+Because **Lakṣmī-saras** is situated near the Vegavatī, its own form becomes reflected in the water of the Vegavatī. In the same way Bhagavān Dīpaprakāśa, who shines on the bank of the Vegavatī, displays His own divine form there by reflection. The poet has expressed these two facts together by **śabda-śleṣa**, verbal double meaning, and has made the comparison through the same series of words.
+
+**[Possible quoted source; reading uncertain:]** while explaining the Lord's intrinsic sweetness/bliss, the Tamil commentary preserves a short Sanskrit citation in Grantha. Its sense is that Bhagavān is of the nature of bliss or rasa. The letters are not sufficiently distinct in this scan for me to print the Sanskrit mūla as certain; it is therefore not silently reconstructed.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> स्वामिन् गभीरसुभगं श्रमहारि पुंसां  
+> माधुर्यरम्यमनघं मणिभङ्गदृश्यम् ।  
+> वेगान्तरे वितनुते प्रतिबिम्बशोभां  
+> लक्ष्मीसरः सरसिजाश्रयमङ्गकं ते ॥ ५ ॥
+
+**हिन्दी अनुवाद**
+
+हे स्वामिन्! **लक्ष्मी-सरस्** और कमलजा श्री के आश्रयभूत आपका दिव्य शरीर—दोनों ही गम्भीर और सुन्दर, मनुष्यों का श्रम हरने वाले, माधुर्य से रमणीय, निर्दोष और मणि के खण्ड के समान दिखाई देने वाले हैं। वे वेगा नदी के मध्य अपने-अपने प्रतिबिम्ब की शोभा को विस्तार से प्रकट करते हैं।
+
+**अनुवाद-टिप्पणी:** इस श्लोक की रचना जानबूझकर *श्लेष* पर आधारित है। एक ही विशेषण-समूह **लक्ष्मी-सरस्** नामक पवित्र सरोवर और **भगवान् के दिव्य-मङ्गल-विग्रह**—दोनों पर लागू होता है। पुरानी तीनों व्याख्याएँ इन दोनों अर्थों को पृथक् खोलती हैं।
+
+---
+
+**गार्ग्य वेङ्कटाचार्य — व्याख्या**
+
+**[सम्पादकीय पुनर्निर्माण-सूचना: संस्कृत व्याख्या पुराने ग्रन्थ-लिपि-मुद्रण में है और कुछ स्थान फीके हैं। विशेषणों का दोहरा प्रयोग संस्कृत गद्य से स्पष्ट है और इसी संस्करण में तुरन्त बाद छपी तमिळ् पदवुरै भी इसकी पुष्टि करती है। जहाँ कोई अक्षर निश्चित नहीं है वहाँ प्राप्त प्रसङ्गार्थ का अनुवाद किया गया है, उसे निश्चित संस्कृत उद्धरण के रूप में प्रस्तुत नहीं किया गया है।]**
+
+कवि अब इस पवित्र क्षेत्र में दिखाई देने वाले दो पदार्थों को एक साथ रखता है—पिछले श्लोक में वर्णित श्री के प्रादुर्भाव से सम्बद्ध **लक्ष्मी-सरस्**, और श्री के नित्य निवासरूप दीपप्रकाश भगवान् का दिव्य शरीर। दोनों वेगवती नदी के समीप होने के कारण नदी के जल में प्रतिबिम्बित होते हैं। कवि जानबूझकर एक ही विशेषणों को दोनों पर लागू करता है।
+
+**गभीरसुभगम्।** सरोवर के विषय में *गभीर* उसका अत्यन्त गहरा होना बताता है और *सुभग* उसके निर्मल, रमणीय और मनोहर रूप को। भगवान् के शरीर के विषय में ‘गाम्भीर्य’ उनके कल्याणगुणों की अगाधता का द्योतक है, और *सुभग* उस कृपामय सौन्दर्य का जो मन को तुरन्त आकर्षित करता है।
+
+**पुंसां श्रमहारि।** पवित्र सरोवर का जल उसमें स्नान करने अथवा उसका आश्रय लेने वाले मनुष्यों की शारीरिक थकावट दूर करता है। भगवान् का दिव्य रूप उससे भी गहन श्रम दूर करता है—संसार से थके जीवों का दुःख, विशेषतः उनके चरणों की सेवा करने वाले आश्रितों का आध्यात्मिक, आधिभौतिक और आधिदैविक तापत्रय।
+
+**माधुर्यरम्यम्।** सरोवर का जल अपने माधुर्य और सेवनयोग्यता के कारण प्रिय है। भगवान् का दिव्य रूप अपने स्वाभाविक *माधुर्य*—प्रेमपूर्वक अनुभव किये जाने योग्य परम मधुरता—से रमणीय है। व्याख्या इसे भगवान् के आनन्दस्वरूप होने और श्री के साथ संयुक्त उनके दर्शनानुभव की परम मधुरता से जोड़ती है।
+
+**अनघम्।** सरोवर मल और दोष से रहित है; भगवान् का शरीर सर्वथा निर्दोष है। प्राकृत देहों के दोषों में से कोई भी उनके दिव्य-मङ्गल-विग्रह में नहीं माना जा सकता।
+
+**मणिभङ्गदृश्यम्।** जल की निर्मलता और चमकती तरङ्गों के कारण सरोवर मानो रत्नों के खण्ड अथवा चमकीले मणि-समूह के समान दिखाई देता है। भगवान् का शरीर इसी प्रकार निर्दोष नील-हरित मणि के सुन्दर खण्ड के समान दिखाई देता है। इससे पिछले श्लोक का मरकत-दृष्टान्त भी आगे चलता है।
+
+**सरसिजाश्रयम् अङ्गकं ते**—आपका दिव्य शरीर **सरसिजा**, कमलजा श्री, का आश्रय है। श्लेष के दूसरे पक्ष में सरोवर स्वयं कमलों का आश्रय और उत्पत्ति-स्थान है। इस प्रकार यह पद भी सरोवर और भगवान् के शरीर के बीच समानता को निभाता है।
+
+दोनों—लक्ष्मी-सरस् और आपका दिव्य-मङ्गल-विग्रह—**वेगान्तरे**, वेगा नदी के भीतर, **प्रतिबिम्बशोभा** को प्रकट करते हैं। लक्ष्मी-सरस् वेगवती के समीप है, इसलिए उसका रूप नदी में प्रतिबिम्बित होता है; इसी प्रकार नदी के तट पर विराजमान भगवान् का दिव्य स्वरूप भी जल में प्रतिबिम्बित होता है। एक ही श्लेषपूर्ण पदमाला से कवि इन दोनों प्रतिबिम्बों की शोभा प्रकट करता है।
+
+मुख्य तात्पर्य केवल प्राकृतिक दृश्य की प्रशंसा नहीं है। श्री, उनके प्रादुर्भाव-स्थान और उन्हें नित्य धारण करने वाले भगवान्—इन तीनों का परस्पर सम्बन्ध यहाँ काव्यमय रूप में प्रकट होता है। वेगवती में दिखाई देने वाला बाह्य प्रतिबिम्ब भक्तों के सामने प्रकट दिव्यदम्पती की शोभा का भी संकेत बन जाता है।
+
+---
+
+**श्रीशैल तिरुमलै नम्बि राघवार्य — व्याख्या**
+
+यह व्याख्या भी श्लोक को द्वयर्थक वर्णन के रूप में ग्रहण करती है। एक विषय **लक्ष्मीसरः** है और दूसरा **ते अङ्गकम्**, “आपका शरीर”; बीच के विशेषण उचित प्रकार से दोनों पर लागू होते हैं।
+
+सरोवर के सम्बन्ध में **गभीरम्** का अर्थ है अत्यन्त गहरा और **सुभगम्** का अर्थ है निर्मल तथा आकर्षक जल वाला। भगवान् के रूप के सम्बन्ध में *गभीर* उनके गुण और महिमा की अगाधता को और *सुभग* मन को मोहित करने वाले सौन्दर्य को बताता है।
+
+सरोवर **पुंसां श्रमहारि** है, क्योंकि उसके शीतल जल का सेवन अथवा उसमें प्रवेश शरीर की थकावट को दूर करता है। भगवान् का शरीर उनके चरणों का आश्रय लेने वाले सेवकों का श्रम हरता है, क्योंकि उसका दर्शन संसारजनित थकावट और तापत्रय को दूर करता है।
+
+सरोवर **माधुर्यरम्यम्** है, क्योंकि उसका जल मधुर और प्रिय है। भगवान् का रूप अपने ही स्वरूपगत माधुर्य के कारण परम आस्वाद्य और रमणीय है। व्याख्या यह भी कहती है कि भगवान् आनन्दस्वरूप हैं और लक्ष्मी से अविभाज्य उनका रूप भक्त के अनुभव के लिए परम योग्य है।
+
+दोनों **अनघ** हैं—सरोवर का जल मल-दोष से रहित है और भगवान् का दिव्य शरीर सामान्य प्राकृत शरीर के समस्त दोषों से सर्वथा परे है।
+
+दोनों **मणिभङ्गदृश्य** हैं। निर्मल और चमकीला जल मानो रत्नों के अनेक खण्डों की भाँति दिखाई देता है; भगवान् का शरीर सुन्दर नील-हरित मणि के निर्दोष खण्ड के समान शोभित होता है।
+
+सरोवर **सरसिजों का आश्रय** है—कमलों का उत्पत्ति और निवास-स्थान। भगवान् का **अङ्गक**, उनका दिव्य शरीर, **सरसिजा**, कमलजा श्री का आश्रय है; श्री उनके वक्षःस्थल में नित्य निवास करती हैं। यह भी उसी शब्द के जानबूझकर किये गये दोहरे प्रयोग का एक अंश है।
+
+अन्त में **वेगान्तरे प्रतिबिम्बशोभां वितनुते**—दोनों वेगवती के जल में अपने प्रतिबिम्ब की शोभा फैलाते हैं। वेगवती के समीप स्थित लक्ष्मी-सरस् का रूप नदी में पड़ता है; उसी प्रकार वेगवती-तट पर प्रकाशमान दीपप्रकाश भगवान् का दिव्य रूप भी नदी के जल में प्रतिबिम्बित होता है। यही इस श्लोक का तात्कालिक काव्यार्थ है।
+
+**[अस्पष्ट उद्धरण:]** भगवान् के *माधुर्य* और आनन्दस्वरूपता को समझाते समय संस्कृत व्याख्या में एक लघु प्रमाण-वचन है। मुद्रित अक्षर इतने स्पष्ट नहीं कि उसका मूल पूर्ण निश्चय से दिया जा सके; अतः उसका अर्थ—भगवान् का स्वभावतः आनन्दमय और आस्वाद्य होना—अनूदित किया गया है, किन्तु अनुमानित संस्कृत उद्धरण नहीं गढ़ा गया।
+
+---
+
+**किडाम्बि एम्. राजगोपालाचार्य — तमिळ् पदवुरै**
+
+**अवतारिका**
+
+**लक्ष्मी-सरस्** और दीपप्रकाश भगवान् दोनों वेगवती के समीप स्थित हैं और वेगवती के भीतर अपने-अपने प्रतिबिम्ब प्रकट करते हैं। इसलिए इस श्लोक में एक ओर वेगवती की विशेषता और दूसरी ओर लक्ष्मी-सरस् की महिमा कही जाती है। इसी अभिप्राय से कवि **“स्वामिन् गभीरसुभगम्”** से आरम्भ करते हैं।
+
+**प्रतिपद-अर्थ — दोनों पक्ष**
+
+- **स्वामिन्:** हे स्वामिन्! हे प्रभो!
+- **गभीरम्:**  
+  - **लक्ष्मी-सरस्** के पक्ष में—जिसकी गहराई मापी नहीं जा सकती;  
+  - **आपके दिव्य शरीर** के पक्ष में—अपरिमेय और अगाध कल्याणगुणों से युक्त।
+- **सुभगम्:**  
+  - सरोवर के पक्ष में—निर्मल, सुन्दर और आकर्षक;  
+  - आपके शरीर के पक्ष में—अत्यन्त मनोहर और दर्शनीय।
+- **पुंसां श्रमहारि:**  
+  - सरोवर—उसका जल उपयोग करने वालों की थकावट दूर करता है;  
+  - आपका शरीर—आपके चरणों की सेवा करने वालों के संसारजन्य तापत्रय और श्रम को दूर करता है।
+- **माधुर्यरम्यम्:**  
+  - सरोवर—जिसका जल पीने/अनुभव करने में मधुर और प्रिय है;  
+  - आपका शरीर—आनन्दस्वरूप होने के कारण परम मनोहर और लक्ष्मी के साथ संयुक्त रूप में अनुभव करने योग्य।
+- **अनघम्:**  
+  - सरोवर—मल और दोष से रहित;  
+  - आपका शरीर—समस्त दोषों से रहित।
+- **मणिभङ्गदृश्यम्:**  
+  - सरोवर—जल की निर्मलता और चमक के कारण रत्न-खण्डों जैसा दिखाई देने वाला;  
+  - आपका शरीर—नीलमणि के सुन्दर खण्ड के समान दिखाई देने वाला।
+- **सरसिजाश्रयम्:**  
+  - सरोवर—कमलों का उत्पत्ति और निवास-स्थान;  
+  - आपका शरीर—**सरसिजा**, कमलजा लक्ष्मी का आश्रय।
+- **लक्ष्मीसरः:** लक्ष्मी-सरस् नामक पवित्र सरोवर।
+- **ते अङ्गकम्:** भक्तपरवश भगवान् आपका दिव्य शरीर और उसके अङ्ग।
+- **वेगान्तरे:** वेगवती नदी के भीतर/मध्य में।
+- **प्रतिबिम्बशोभाम्:** मूल वस्तु से पृथक् दिखाई देने वाले प्रतिबिम्ब की शोभा।
+- **वितनुते:** विस्तार से दिखाता है, फैलाता है, प्रकट करता है।
+
+**तात्पर्यम्**
+
+हे स्वामिन्! लक्ष्मी-सरस् अपरिमेय गहराई और निर्मल सौन्दर्य वाला है; उसके जल में प्रवेश करने वालों की थकावट दूर होती है; उसका जल मधुर है; वह दोषरहित है; जल की निर्मलता और चमक के कारण रत्न-खण्डों जैसा दिखाई देता है; और कमलों का उत्पत्ति तथा निवास-स्थान है।
+
+इन्हीं शब्दों से आपका दिव्य शरीर भी वर्णित होता है—वह अपरिमेय कल्याणगुणों और मनोहरता से युक्त है; आपके चरणों की सेवा करने वालों के संसारजन्य तापत्रय को दूर करता है; आनन्दस्वरूप होने के कारण परम मधुर और रमणीय है तथा लक्ष्मी सहित अनुभव किये जाने योग्य है; दोषरहित है; निर्दोष नीलमणि के खण्ड जैसा दिखाई देता है; और कमलजा लक्ष्मी का आश्रय है।
+
+ये दोनों—लक्ष्मी-सरस् और आपका दिव्य शरीर—वेगवती के भीतर अपने-अपने प्रतिबिम्ब की विशेष शोभा को विस्तार से प्रकट करते हैं।
+
+**श्लेष-विषयक टिप्पणी**
+
+लक्ष्मी-सरस् वेगवती के समीप होने के कारण वेगवती के जल में अपना रूप प्रतिबिम्बित करता है। इसी प्रकार दीपप्रकाश भगवान् वेगवती के तट पर विराजने के कारण उसी जल में अपना दिव्य रूप प्रतिबिम्बित करते हैं। कवि ने इन दोनों तथ्यों को **शब्द-श्लेष** के द्वारा एक ही विशेषण-माला में कहकर सुन्दर साम्य प्रकट किया है।
+
+**[सम्भावित उद्धरण; पाठ अनिश्चित:]** भगवान् के स्वाभाविक माधुर्य और आनन्दस्वरूपता को समझाते समय तमिळ् व्याख्या के भीतर ग्रन्थ-लिपि में एक छोटा संस्कृत प्रमाण दिया गया है। उसका तात्पर्य भगवान् का आनन्द अथवा रसस्वरूप होना है; स्कैन में अक्षर पर्याप्त स्पष्ट न होने के कारण यहाँ उसके संस्कृत मूल को निश्चित मानकर नहीं छापा गया है।
 </details>
 </details>
 
@@ -445,6 +1958,154 @@ He saw DhIpa PrakAsan as GIthAchAryan, Who drove away the darkness with His svay
 इत्यादि लक्षण गणैः पुरुषोत्तमं त्वां  
 जानाति यो जगति सर्वविदेष गीतः ॥ 6 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Entering the universe, You sustain it; You are its controller, its Śeṣin and Master, the Lord of Śrī, the One whose body is all things, and the primal cause. He who knows You as Puruṣottama through this group of characteristics is celebrated in the world as one who knows everything.
+
+**Word-by-word explanation:** Entering within, You sustain this universe of moving and unmoving things. You are its regulator. You are the Śeṣin, the Master to whom it belongs. You are the husband of Lakṣmī. All things constitute Your body, and You are their first cause. One who knows You as Puruṣottama by these and similar marks is called a knower of all in this world.
+
+Bhagavān is described here as Puruṣottama. The verse contemplates the substance of the fifteenth chapter of the *Śrīmad Bhagavad-gītā*, as summarized by Ācārya Yāmuna. Bhagavān is distinct from conscious and non-conscious entities. He governs them all, supports them, and owns them. His defining characteristics may be stated in many ways: he is the support of all, the Lord of Śrī, the indwelling Self whose body is all things, and the original cause of everything. In the words of the Gītā, “But the Supreme Person is another.” Thus one who knows him as Puruṣottama is said here to know everything.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūla**
+
+> आविश्य धारयसि विश्वममुष्य यन्ता  
+> शेषी श्रियःपतिरशेषतनुर्निदानम् ।  
+> इत्यादि लक्षणगणैः पुरुषोत्तमं त्वां  
+> जानाति यो जगति सर्वविदेष गीतः ॥ ६ ॥
+
+**Translation**
+
+Entering the universe, You sustain it; You are its ruler, its Śeṣin or Master, the Lord of Śrī, the One whose body is the entire universe, and its ultimate cause. He who knows You as the Supreme Person through this group of characteristics and others like them is proclaimed in the world as one who knows all.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The commentator explains that this verse begins a deliberate statement of Bhagavān's **paratva**, because surrender is to be directed only to one who possesses the complete qualifications of the protector. **Āviśya** means that the Lord enters all sentient and insentient entities as their inner Self; **dhārayasi** means that, without being supported by them, He supports their existence, capacities and continuance. Thus His entering is not the limitation of an embodied soul but the presence of the inner ruler.
+
+**Amuṣya yantā** means the regulator of this entire universe. **Śeṣī** means the One to whom all things belong and for whose sake they exist; consequently the natural condition of the jīva is service to Him. **Śriyaḥ patiḥ** excludes the idea of an isolated divinity: He is eternally united with Śrī, who participates in His protecting lordship and functions as the compassionate mediatrix. **Aśeṣa-tanuḥ** means that all cit and acit constitute His body while He is their indwelling Self. **Nidānam** means the first and ultimate causal ground from which the universe arises, in which it subsists, and into which it is withdrawn.
+
+The words **ityādi-lakṣaṇa-gaṇaiḥ** show that these are representative, not exhaustive, marks of the Supreme. The commentator connects the conclusion with the teaching of the Gītā concerning Puruṣottama: one who knows the Lord in this manner knows the truth to which all other knowledge is subordinated.
+
+> यो मामेवमसम्मूढो जानाति पुरुषोत्तमम् ।  
+> स सर्वविद् भजति मां सर्वभावेन भारत ॥
+>
+> “He who, free from delusion, thus knows Me as the Supreme Person is the knower of all and worships Me with his whole being.”
+
+[Editorial note: the old Grantha printing contains several short śruti/smṛti citations in this discussion; where their letters are indistinct I give only securely identifiable citations rather than conjecturing the rest.]
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+Rāghavārya takes the several predicates as a connected proof of Puruṣottamatva. The Lord is not merely a creator who stands outside creation. By entering it He becomes the inner controller; by sustaining it He reveals absolute supporting power; by being **Śeṣin** He establishes the śeṣa-śeṣi relation; by being **Śrīpati** He is inseparable from the divine Consort; by being **aśeṣa-tanu** He has all entities as His body; and by being **nidāna** He is the material and efficient causal ground in the Viśiṣṭādvaita sense.
+
+The verse therefore supplies the required **viṣaya-niyama** for prapatti: surrender is not indiscriminately made to any powerful being, but to the One who is sarva-śarīrin, sarva-niyantṛ, sarva-śeṣin and the universal cause. The wording recalls:
+
+> सर्वं खल्विदं ब्रह्म ।
+>
+> “All this indeed is Brahman.”
+
+and the Puruṣottama teaching in which the Lord declares Himself to enter and sustain the three worlds. Knowing all other things in their dependence upon Him is, in this sense, knowledge of all.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+Beginning here, the next three verses describe Bhagavān's **svarūpa**, His defining characteristics and His auspicious qualities, and thereby establish His supremacy. The verse begins with **āviśya** in order to show Him as the indwelling supporter of the universe.
+
+**Word-by-word explanation**
+
+- **विश्वम् आविश्य — viśvam āviśya:** entering the entire universe from within.
+- **धारयसि — dhārayasi:** You bear it and preserve it in existence.
+- **अमुष्य यन्ता — amuṣya yantā:** You are the regulator and controller of this universe.
+- **शेषी — śeṣī:** You are its Master, to whom everything belongs for service.
+- **श्रियःपतिः — śriyaḥ patiḥ:** You are the Lord and eternal Consort of Lakṣmī.
+- **अशेषतनुः — aśeṣa-tanuḥ:** all beings and things, without remainder, form Your body; You are the universal indwelling Self.
+- **निदानम् — nidānam:** You are the supreme and ultimate cause of everything.
+- **इत्यादि-लक्षण-गणैः — ityādi-lakṣaṇa-gaṇaiḥ:** through this collection of characteristics—supporting all, ruling all, being the universal Master, Śrīpati, the indwelling Self of all bodies, the cause of all, omniscient, and so forth.
+- **त्वाम् — tvām:** You, Dīpaprakāśa.
+- **पुरुषोत्तमम् — puruṣottamam:** as the Supreme Person, superior to the bound and liberated selves and to every other ruler.
+- **यः जानाति — yaḥ jānāti:** whoever knows thus.
+- **एषः सर्ववित् गीतः — eṣaḥ sarvavit gītaḥ:** that person is praised as a knower of all.
+- **जगति — jagati:** in this world, and specifically in the revealed teaching taught by the Lord.
+
+**Tātparya**
+
+O Lord! Entering all things You sustain them. You remain their controller and Master; You are Lakṣmī's Lord; all the universe forms Your body; and You are its supreme cause. Whoever knows You, endowed with these and the remaining marks of supreme lordship, as Puruṣottama is called a **sarvavit**, a knower of all. The point is that the truth about every entity is fully known only when its dependence upon the Supreme Self is known.
+
+The commentary explicitly recalls the Gītā's Puruṣottama passage, especially the Lord who “enters the three worlds and sustains them” and the declaration that the one who knows Him as Puruṣottama is **sarvavit**.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> आविश्य धारयसि विश्वममुष्य यन्ता  
+> शेषी श्रियःपतिरशेषतनुर्निदानम् ।  
+> इत्यादि लक्षणगणैः पुरुषोत्तमं त्वां  
+> जानाति यो जगति सर्वविदेष गीतः ॥ ६ ॥
+
+**हिन्दी अनुवाद**
+
+हे प्रभो! इस विश्व में अन्तर्यामी रूप से प्रवेश करके आप ही इसे धारण करते हैं; आप इसके नियन्ता हैं, इसके शेषी अर्थात् स्वामी हैं, श्री के पति हैं, सम्पूर्ण जगत् जिनका शरीर है ऐसे सर्वशरीरी हैं और समस्त जगत् के परम कारण हैं। इन तथा अन्य ऐसे लक्षण-समूहों से जो आपको पुरुषोत्तम जानता है, वही जगत् में **सर्ववित्**, सबको यथार्थतः जानने वाला, कहा गया है।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+व्याख्याकार बताते हैं कि यहाँ से भगवान् के **परत्व** की स्थापना आरम्भ होती है। शरणागति उसी के प्रति हो सकती है जिसमें रक्षण के लिए अपेक्षित सभी गुण पूर्णतः विद्यमान हों। **आविश्य** का अर्थ है—भगवान् समस्त चेतन और अचेतन वस्तुओं के भीतर उनके अन्तरात्मा के रूप में स्थित हैं। **धारयसि** का अर्थ है—वे स्वयं किसी अन्य पर आश्रित हुए बिना सबको सत्ता, सामर्थ्य और स्थिति प्रदान करके धारण करते हैं। अतः यह प्रवेश जीव की भाँति सीमित शरीरधारण नहीं, बल्कि अन्तर्यामित्व है।
+
+**अमुष्य यन्ता**—इस समस्त जगत् के नियन्ता; **शेषी**—सभी जिनके लिए और जिनकी सेवा के लिए अस्तित्व रखते हैं ऐसे स्वामी; **श्रियःपतिः**—श्री महालक्ष्मी के नित्य पति; **अशेषतनुः**—समस्त चित् और अचित् जिनका शरीर है; **निदानम्**—जिससे जगत् की उत्पत्ति, स्थिति और लय होते हैं ऐसा परम कारण।
+
+**इत्यादि-लक्षण-गणैः** शब्द बताता है कि ये लक्षण केवल उदाहरणरूप हैं; भगवान् की पूर्ण महिमा इनसे भी अधिक है। अन्तिम चरण भगवद्गीता की पुरुषोत्तम-विद्या की ओर संकेत करता है—भगवान् को इस प्रकार पुरुषोत्तम जानने वाला सब वस्तुओं को उनके वास्तविक आश्रय और सम्बन्ध सहित जानता है।
+
+> यो मामेवमसम्मूढो जानाति पुरुषोत्तमम् ।  
+> स सर्वविद् भजति मां सर्वभावेन भारत ॥
+>
+> “जो इस प्रकार मोहरहित होकर मुझे पुरुषोत्तम जानता है, वही सर्ववित् है और सम्पूर्ण भाव से मेरी भक्ति करता है।”
+
+**[सम्पादकीय टिप्पणी:]** पुरानी ग्रन्थ-लिपि में इस स्थान पर कई छोटे श्रुति-स्मृति उद्धरण हैं। जहाँ अक्षर निश्चित रूप से पढ़े नहीं जा सके वहाँ अनुमानित संस्कृत मूल छापने के स्थान पर केवल निश्चित रूप से पहचाने गये प्रमाण दिये गये हैं।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+राघवार्य इन सभी विशेषणों को पुरुषोत्तमत्व की क्रमबद्ध सिद्धि मानते हैं। भगवान् केवल बाहर खड़े सृष्टिकर्ता नहीं हैं। जगत् में प्रवेश करके वे अन्तर्यामि हैं; उसे धारण करके सर्वाधार हैं; **शेषी** होने से सभी का स्वामी-सेवक सम्बन्ध उन्हीं पर अवलम्बित है; **श्रीपति** होने से वे श्री के साथ अविनाभाव-सम्बन्ध से युक्त हैं; **अशेषतनु** होने से सभी चेतन-अचेतन उनका शरीर हैं; और **निदान** होने से वे जगत् के उपादान तथा निमित्त दोनों प्रकार के परम कारण हैं, जैसा विशिष्टाद्वैत में समझाया जाता है।
+
+यहाँ प्रपत्ति का **विषय-नियम** भी सिद्ध होता है—शरणागति किसी भी सामर्थ्यवान् देवता की ओर नहीं, बल्कि सर्वशरीरी, सर्वनियन्ता, सर्वशेषी और जगत्कारण परमात्मा की ओर होनी चाहिए। इसी अर्थ में श्रुति कहती है:
+
+> सर्वं खल्विदं ब्रह्म ।
+>
+> “यह समस्त जगत् वास्तव में ब्रह्म के अधीन और ब्रह्म-शरीर है।”
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अवतारिका**
+
+इस श्लोक से आरम्भ करके तीन श्लोकों द्वारा भगवान् के **स्वरूप**, **लक्षण** और **कल्याणगुणों** को बताते हुए उनका परत्व स्थापित किया जाता है। **आविश्य** शब्द से भगवान् का जगत् में अन्तर्यामी रूप से प्रवेश करके उसे धारण करना बताया गया है।
+
+**प्रतिपद-अर्थ**
+
+- **विश्वम् आविश्य:** समस्त जगत् के भीतर प्रवेश करके।
+- **धारयसि:** उसे धारण और सुरक्षित रखते हैं।
+- **अमुष्य यन्ता:** इस जगत् के नियन्ता और नियामक हैं।
+- **शेषी:** इसके स्वामी हैं; सब कुछ आपकी सेवा के लिए है।
+- **श्रियःपतिः:** श्री महालक्ष्मी के पति हैं।
+- **अशेषतनुः:** बिना किसी अपवाद के समस्त जगत् आपका शरीर है; आप सबके अन्तरात्मा हैं।
+- **निदानम्:** सबके परम कारण हैं।
+- **इत्यादि-लक्षण-गणैः:** धारण करना, नियन्तृत्व, स्वामित्व, श्रीपतित्व, सर्वशरीरित्व, सर्वकारणत्व, सर्वज्ञत्व आदि लक्षण-समूहों से।
+- **त्वाम्:** आपको, दीपप्रकाश भगवान् को।
+- **पुरुषोत्तमम्:** क्षर-अक्षर आदि सबसे परे परम पुरुष।
+- **यः जानाति:** जो इस प्रकार जानता है।
+- **एषः सर्ववित् गीतः:** वही सर्वज्ञ/सर्ववित् कहा गया है।
+- **जगति:** इस संसार में, विशेषतः भगवान् के गीता-उपदेश में।
+
+**तात्पर्यम्**
+
+हे भगवान्! आप समस्त पदार्थों में प्रवेश करके उन्हें धारण करते हैं; उनके नियन्ता और शेषी हैं; श्री के पति हैं; समस्त विश्व आपका शरीर है; और आप ही सबके परम कारण हैं। इन तथा अन्य दिव्य लक्षणों से जो आपको पुरुषोत्तम जानता है, वह वास्तव में सबको जानता है, क्योंकि प्रत्येक वस्तु की वास्तविक स्थिति तब ही समझ में आती है जब उसके परमात्मा पर आश्रय को समझा जाए।
+
+---
+</details>
 </details>
 
 
@@ -497,6 +2158,155 @@ This eternal, spiritual divine body (divya mangala ThirumEni), is SarIram for th
 सर्वा गिरस्त्वयि पतन्ति ततोऽसि सर्वः ।  
 सर्वे च वेद विधयस्त्वदनुग्रहार्थाः  
 सर्वाधिकस्त्वमिति तत्त्व विदस्तदाहुः ॥ 7 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Lord, this universe is Your body, just like Your auspicious divine form, the abode of all blessedness. All words ultimately terminate in You; therefore You are all. All Vedic injunctions are for the sake of obtaining Your favor. Thus those who know reality declare that You are supreme over everything.
+
+**Word-by-word explanation:** O Master, just as Your divine and auspicious form is the abode of every auspicious quality and the object of worship, so this whole universe of conscious and non-conscious entities is Your body. All ordinary and Vedic expressions have their final, primary reference in You, who exist as the inner Self of all modes. Therefore You are spoken of as “all.” Every Vedic injunction prescribing ritual action has as its purpose Your gracious satisfaction. Hence those who know the truth say that You surpass all.
+
+The previous verse taught that Bhagavān, being the inner Self of all, is supreme over all. This verse explains that because the entire moving and unmoving universe is his body, his supremacy follows and every word ultimately denotes him.
+
+Just as Bhagavān possesses his own divine and auspicious form as a body, he possesses the whole universe of moving and unmoving things as his body. Words denoting a body can, through the body–self relation, finally denote the indwelling self; accordingly all expressions ultimately point to him. Likewise, all Vedic injunctions concerning ritual actions exist for the sake of obtaining Bhagavān's satisfaction. Pleased by the respective actions, Bhagavān gives their fruits. It is not an impersonal *apūrva*, as the Mīmāṃsakas hold, that produces the result. Bhagavān's grace is the cause. In this way he is supreme over all.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūla**
+
+> विश्वं शुभाश्रयवदीश वपुस्त्वदीयं  
+> सर्वा गिरस्त्वयि पतन्ति ततोऽसि सर्वः ।  
+> सर्वं च वेदविधयस्त्वदनुग्रहार्थाः  
+> सर्वाधिकस्त्वमिति तत्त्वविदस्तदाहुः ॥ ७ ॥
+
+**Translation**
+
+O Lord! The universe is Your body, just as Your auspicious divine form is Your body. All words ultimately terminate in You; therefore You are present as the Self of all. And all Vedic injunctions have Your favour as their ultimate end. Hence the knowers of reality declare that You are superior to all.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The comparison **śubhāśrayavat** is important. The Lord's auspicious divine form is immediately His body, but the entire universe too is His body because it is completely supported, controlled and used by Him and exists for His purposes. Thus the body-self relation is not restricted to an individual jīva and its physical body. Everything sentient and insentient is a mode of Brahman.
+
+Because every ordinary word primarily denotes a body or qualified entity, and because every such entity has the Lord as its inner Self, the final or **paryavasāna** of all words is the Supreme. This does not erase distinctions among things; it explains their ultimate dependence. Hence **sarvā giraḥ tvayi patanti**.
+
+The same principle applies to Vedic rites. An injunction may speak of Indra, Agni or another devatā, yet the inner ruler of that deity and the ultimate receiver and giver of the fruit is Nārāyaṇa. Accordingly the commentator invokes the doctrine expressed in such statements as:
+
+> यस्य आत्मा शरीरम् ।
+>
+> “For whom the self is the body.”
+
+and:
+
+> अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च ।
+>
+> “For I alone am the enjoyer and Lord of all sacrifices.”
+
+Therefore the tattva-knowers declare Him **sarvādhika**, above Brahmā, Rudra, Indra and all others.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+Rāghavārya develops three connected reasons for the Lord's supremacy. First, the world is His śarīra. Second, all language reaches Him by the body-self relation. Third, all scriptural worship ultimately depends upon His sanction and grace. Consequently no independent sovereignty can be assigned to the subordinate deities named in particular rites.
+
+The word **sarvaḥ** is not taken as a denial of real plurality. He is “all” because all things are His body and He is their Self. Likewise, “all Vedic injunctions are for Your favour” means that even rites apparently directed elsewhere reach Him as the indwelling ruler and bear fruit only through Him. The wise therefore discriminate between the immediate named recipient and the Supreme recipient who is the inner Self of all.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+According to the śruti teachings that all beings have Him as their inner Self and that all words ultimately denote Him, Bhagavān is **sarva-śarīrī**, **sarvāntaryāmin**, **sarva-śabda-vācya**, and the ultimate Lord of all sacrificial action. Therefore He alone is superior to all.
+
+**Word-by-word explanation**
+
+- **ईश — īśa:** O sovereign Lord!
+- **विश्वम् — viśvam:** the whole universe.
+- **शुभाश्रयवत् — śubhāśrayavat:** like Your auspicious divine body, the object of the meditation of great yogins.
+- **वपुः त्वदीयम् — vapuḥ tvadīyam:** is Your body.
+- **सर्वाः गिरः — sarvāḥ giraḥ:** all expressions such as “Devadatta” and all other words.
+- **त्वयि पतन्ति — tvayi patanti:** ultimately terminate in and denote You, because You are the inner Self of what they immediately denote.
+- **ततः असि सर्वः — tataḥ asi sarvaḥ:** therefore You are “all,” that is, the Self who has all things as His modes and body.
+- **सर्वे वेदविधयः — sarve vedavidhayaḥ:** all Vedic injunctions, including nitya and naimittika rites such as Jyotiṣṭoma and the like.
+- **त्वदनुग्रहार्थाः — tvad-anugrahārthāḥ:** ultimately aim at Your favour; even when addressed to Indra and others, they reach You who indwell them.
+- **तत् — tat:** therefore.
+- **त्वम् सर्वाधिकः — tvam sarvādhikaḥ:** You are Lord above Brahmā and every other deity.
+- **इति तत्त्वविदः आहुः — iti tattvavidaḥ āhuḥ:** thus declare those who know reality.
+
+**Tātparya and note**
+
+The traditional definition of a body is recalled: whatever a conscious self is able to support, control and employ entirely for its own purposes while it exists is its body. That definition applies to the universe in relation to Bhagavān just as it applies to His divine form, though the modes are different. Hence the universe is truly His body.
+
+The commentary also explains that ritual addressed to subordinate deities does not establish their independence. The Lord dwelling within them is the ultimate enjoyer and bestower of results. Thus all speech and all Vedic practice culminate in Him, which is why the tattva-knowers pronounce Him **sarvādhika**.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> विश्वं शुभाश्रयवदीश वपुस्त्वदीयं  
+> सर्वा गिरस्त्वयि पतन्ति ततोऽसि सर्वः ।  
+> सर्वं च वेदविधयस्त्वदनुग्रहार्थाः  
+> सर्वाधिकस्त्वमिति तत्त्वविदस्तदाहुः ॥ ७ ॥
+
+**हिन्दी अनुवाद**
+
+हे ईश! जैसे आपका दिव्य मङ्गल-विग्रह आपका शरीर है, वैसे ही यह समस्त विश्व भी आपका शरीर है। सभी शब्द अन्ततः आप ही में पर्यवसित होते हैं; इस कारण आप सबके अन्तरात्मा रूप से “सर्व” हैं। वेद में विहित सभी कर्म भी अन्ततः आपकी अनुग्रह-प्राप्ति के लिए हैं। इसी से तत्त्वज्ञ कहते हैं कि आप सब से श्रेष्ठ और सबके ऊपर हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+**शुभाश्रयवत्** में गम्भीर उपमा है। भगवान् का दिव्य मङ्गल-विग्रह प्रत्यक्षतः उनका शरीर है; उसी प्रकार समस्त जगत् भी उनका शरीर है, क्योंकि वह पूरी तरह उनके द्वारा धारण, नियन्त्रित और अपने प्रयोजन में नियोजित किया जाता है। इस प्रकार शरीर-आत्मा सम्बन्ध केवल जीव और उसके स्थूल शरीर तक सीमित नहीं है; सभी चित्-अचित् पदार्थ परमात्मा के प्रकार और शरीर हैं।
+
+सामान्य शब्द पहले किसी शरीरयुक्त या विशिष्ट पदार्थ को बताते हैं; पर उस पदार्थ का अन्तरात्मा भगवान् हैं, अतः शब्द का अन्तिम **पर्यवसान** भगवान् में होता है। इससे भेद नष्ट नहीं होता, बल्कि सभी वस्तुओं का अन्तिम आश्रय स्पष्ट होता है। यही **सर्वा गिरस्त्वयि पतन्ति** का अर्थ है।
+
+वेद-विहित कर्मों में भी यही सिद्धान्त है। किसी यज्ञ में इन्द्र, अग्नि आदि देवताओं का नाम हो सकता है, पर उनके भीतर स्थित अन्तर्यामी नारायण ही अन्तिम भोक्ता और फलदाता हैं। अतः प्रमाणरूप से स्मरण किया जाता है:
+
+> यस्य आत्मा शरीरम् ।
+>
+> “जिसके लिए आत्मा शरीर है।”
+
+और:
+
+> अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च ।
+>
+> “सभी यज्ञों का भोक्ता और स्वामी मैं ही हूँ।”
+
+इसलिए तत्त्वज्ञ भगवान् को ब्रह्मा, रुद्र, इन्द्र आदि सबसे **सर्वाधिक** कहते हैं।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+राघवार्य तीन कारणों को जोड़ते हैं—जगत् भगवान् का शरीर है; सभी शब्द अन्ततः उन्हीं को बताते हैं; और सभी वैदिक अनुष्ठानों का वास्तविक फल उनकी प्रसन्नता और अनुग्रह पर निर्भर है। इससे अन्य देवताओं की स्वतन्त्र सत्ता सिद्ध नहीं होती।
+
+**सर्वः** का अर्थ यह नहीं कि वास्तविक भेद मिट गया; अर्थ है कि समस्त वस्तुओं को शरीररूप में धारण करने वाले आत्मा वे हैं। इसी प्रकार “सभी वेदविधि आपके अनुग्रह के लिए हैं” का अर्थ है कि बाह्यतः अन्य देवता के नाम से किया गया कर्म भी उसके अन्तर्यामी भगवान् तक ही पहुँचता है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अवतारिका**
+
+श्रुति के अनुसार भगवान् **सर्वशरीरी**, **सर्वान्तर्यामी**, **सर्वशब्दवाच्य** और सभी कर्मों के परम अधिपति हैं। इसलिए वे ही सबके ऊपर हैं।
+
+**प्रतिपद-अर्थ**
+
+- **ईश:** हे सर्वेश्वर!
+- **विश्वम्:** समस्त जगत्।
+- **शुभाश्रयवत्:** योगियों के ध्यान का विषय आपके दिव्य मङ्गल-विग्रह की भाँति।
+- **वपुः त्वदीयम्:** आपका ही शरीर है।
+- **सर्वाः गिरः:** देवदत्त आदि सभी नाम और सभी भाषिक शब्द।
+- **त्वयि पतन्ति:** अन्ततः आप में पर्यवसित होते हैं और आपको ही सूचित करते हैं।
+- **ततः असि सर्वः:** इसलिए आप सबके अन्तरात्मा रूप से “सर्व” हैं।
+- **सर्वे वेदविधयः:** ज्योतिष्टोम आदि नित्य-नैमित्तिक समस्त वेदविहित कर्म।
+- **त्वदनुग्रहार्थाः:** आपके अनुग्रह के लिए; इन्द्र आदि का नाम होने पर भी उनके अन्तर्यामी आप ही अन्तिम अधिष्ठाता हैं।
+- **त्वम् सर्वाधिकः:** आप ब्रह्मा आदि सभी से श्रेष्ठ हैं।
+- **तत्त्वविदः आहुः:** ऐसा तत्त्वज्ञ कहते हैं।
+
+**तात्पर्यम् तथा टिप्पणी**
+
+शरीर का पारम्परिक लक्षण यह है कि जिसे कोई चेतन आत्मा पूर्णतः धारण, नियन्त्रित और अपने प्रयोजन में नियोजित करता है वह उसका शरीर है। यही लक्षण भगवान् के सम्बन्ध में समस्त जगत् पर घटता है। अतः विश्व वास्तव में भगवान् का शरीर है।
+
+अन्य देवताओं को उद्दिष्ट यज्ञ भी उनकी स्वतन्त्रता सिद्ध नहीं करते। परमात्मा उनके अन्तर्यामी हैं और फल उनके अनुग्रह से प्राप्त होता है। इसलिए सभी शब्द और कर्म अन्ततः उसी परमेश्वर में जाकर पूर्ण होते हैं।
+
+---
 </details>
 </details>
 
@@ -560,6 +2370,120 @@ is devoted to establishing the Supremacy of Sriman NaarayaNan. He has no equal o
 शक्तिश्च तेज इति ते गुण षट्कमाद्यम् ।  
 सर्वातिशायिनि हिमोपवनेश यस्मिन्  
 अन्तर्गतो जगदिव त्वयि सद्गुणौघः ॥ 8 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Knowledge, strength, capacity to govern, heroic constancy, power, and splendor—these are Your six primary qualities. O Lord of the cool grove, You surpass all; and just as the universe is contained in You, the flood of auspicious qualities is contained within these six.
+
+**Word-by-word explanation:** *Jñāna* is knowledge, *bala* is strength, the capacity to regulate is *aiśvarya*, then comes *vīrya*, together with *śakti* and *tejas*. These constitute Your primary sixfold group of qualities. O Lord of the cool pleasure-garden, in You who surpass everything, the entire stream of auspicious qualities is included within these six, just as this universe of conscious and non-conscious things is included in You.
+
+Having contemplated Bhagavān's divine nature, the Ācārya now describes his auspicious qualities. He also teaches that the innumerable blessed attributes of Bhagavān are included within these six. The six qualities are present in all the *vyūha* forms, and their contemplation is required in all the Brahmavidyās.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūla**
+
+> ज्ञानं बलं नियमनक्षमताऽथ वीर्यं  
+> शक्तिश्च तेज इति ते गुणषट्कमाद्यम् ।  
+> सर्वातिशायिनि हिमोपवनेश यस्मिन्  
+> अन्तर्गतो जगदिव त्वयि सद्गुणौघः ॥ ८ ॥
+
+**Translation**
+
+Knowledge, strength, sovereign rulership, vīrya, power, and splendour—these are Your primary group of six qualities. O Lord of the cool grove, You surpass all; within this sixfold group the whole multitude of auspicious qualities is contained, as the universe is contained in You.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The six qualities are explained as the principal headings under which the Lord's innumerable auspicious qualities may be understood. **Jñāna** is immediate and unobstructed knowledge of all entities in all places and times. **Bala** is the ability to sustain the entire universe without fatigue. **Niyamana-kṣamatā**, corresponding to aiśvarya, is unrestricted sovereignty and capacity to command. **Vīrya** is remaining wholly unaffected and unchanged even while being the support and cause of all. **Śakti** is the power to accomplish every intended effect. **Tejas** is irresistible splendour and independence, by which He accomplishes His purpose without dependence on external aid.
+
+These are called **ādyam guṇa-ṣaṭkam**, not because the Lord has only six qualities, but because these six stand at the head of an unlimited ocean of auspicious attributes. In Him there is no defect whatsoever and no limit to excellence. The comparison “as the universe is contained in You” teaches that the remaining qualities are comprehended within these principal classes.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The commentator stresses **sarvātiśāyini**: each of these qualities exists in Bhagavān without contraction, dependence, interruption or rival. Jñāna is not acquired; bala is not accompanied by strain; aiśvarya is not delegated; vīrya is not diminished through activity; śakti never fails; and tejas cannot be obstructed. Hence they are divine in a manner categorically different from the limited qualities of bound selves and even the exalted powers of devas.
+
+The phrase **sad-guṇaughaḥ antar-gataḥ** is expansive. Compassion, vātsalya, sauśīlya, saulabhya, mādhurya, audārya, firmness, truthfulness and all other auspicious qualities are not excluded; the six are simply foundational divisions.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+Having established the Lord's essential supremacy, the verse now speaks of the principal auspicious qualities that qualify Him as the unfailing refuge.
+
+**Word-by-word explanation**
+
+- **ज्ञानम् — jñānam:** direct knowledge of all objects, their nature, states and relations, without dependence on sense-organs or instruction.
+- **बलम् — balam:** power to bear and sustain the worlds without exhaustion.
+- **नियमनक्षमता — niyamana-kṣamatā:** sovereign capacity to order, regulate and rule all beings; aiśvarya.
+- **वीर्यम् — vīryam:** remaining without loss, fatigue or transformation although engaged in creation, support and dissolution.
+- **शक्तिः — śaktiḥ:** the capacity by which every intended undertaking is accomplished.
+- **तेजः — tejaḥ:** irresistible splendour and self-sufficiency, so that no opposing force can hinder the divine will.
+- **इति ते गुणषट्कम् आद्यम् — iti te guṇa-ṣaṭkam ādyam:** these six are the foremost group of Your qualities.
+- **हिमोपवनेश — himopavaneśa:** O Lord of the cool grove, Tiruttaṅkā.
+- **सर्वातिशायिनि त्वयि — sarvātiśāyini tvayi:** in You, who excel and transcend everyone.
+- **यस्मिन् सद्गुणौघः अन्तर्गतः — yasmin sad-guṇaughaḥ antar-gataḥ:** in this sixfold division is included the entire flood of auspicious qualities.
+- **जगत् इव — jagat iva:** just as the whole universe is contained in and supported by You.
+
+**Tātparya**
+
+The Lord is a limitless treasure of auspicious qualities. The six—jñāna, bala, aiśvarya/niyamana, vīrya, śakti and tejas—are only the principal classification. All the innumerable qualities needed for protection and enjoyment of the devotees are included within them. The verse therefore completes the immediate proof that the One approached in śaraṇāgati is omniscient, omnipotent, independent and entirely auspicious.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> ज्ञानं बलं नियमनक्षमताऽथ वीर्यं  
+> शक्तिश्च तेज इति ते गुणषट्कमाद्यम् ।  
+> सर्वातिशायिनि हिमोपवनेश यस्मिन्  
+> अन्तर्गतो जगदिव त्वयि सद्गुणौघः ॥ ८ ॥
+
+**हिन्दी अनुवाद**
+
+ज्ञान, बल, नियमन-क्षमता अर्थात् ऐश्वर्य, वीर्य, शक्ति और तेज—ये आपके छह प्रधान गुण हैं। हे हिमोपवन-ईश! आप सबको अतिक्रमित करने वाले परमेश्वर हैं; जैसे समस्त जगत् आप में अन्तर्भूत है, वैसे ही आपके अनन्त कल्याणगुणों का समुदाय इस छः-गुण-विभाग में अन्तर्भूत माना जाता है।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+ये छह गुण भगवान् के अनन्त कल्याणगुणों के मुख्य वर्ग हैं। **ज्ञान**—देश, काल और वस्तु से अवच्छिन्न न होकर सबका प्रत्यक्ष ज्ञान। **बल**—समस्त जगत् को बिना श्रम के धारण करने की सामर्थ्य। **नियमन-क्षमता/ऐश्वर्य**—सब पर निर्बाध स्वामित्व और शासन। **वीर्य**—सृष्टि-स्थिति आदि करते हुए भी स्वयं किसी परिवर्तन या क्षय से अप्रभावित रहना। **शक्ति**—संकल्पित कार्य को पूर्ण करने की सामर्थ्य। **तेज**—अप्रतिहत प्रभा और ऐसी स्वातन्त्र्यशक्ति कि किसी बाह्य सहायक की आवश्यकता न हो।
+
+इन्हें **आद्य गुणषट्क** इसलिए कहा है कि केवल यही छह गुण हैं ऐसा नहीं, बल्कि ये अनन्त गुणसमुदाय के मूल विभाग हैं। भगवान् में दोष का सर्वथा अभाव और गुणों की अनन्तता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**सर्वातिशायिनि** शब्द पर विशेष बल है। भगवान् का ज्ञान अर्जित नहीं, बल श्रमयुक्त नहीं, ऐश्वर्य किसी से प्राप्त नहीं, वीर्य क्रिया से क्षीण नहीं, शक्ति कभी विफल नहीं और तेज किसी से दबाया नहीं जा सकता। इसीलिए जीवों अथवा देवताओं में देखे जाने वाले सीमित गुणों से इनका स्वरूप सर्वथा भिन्न है।
+
+करुणा, वात्सल्य, सौशील्य, सौलभ्य, माधुर्य, औदार्य, सत्यता आदि समस्त कल्याणगुण इसी अनन्त निधि के विस्तार हैं।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अवतारिका**
+
+भगवान् के परस्वरूप को स्थापित करने के बाद अब उन प्रधान गुणों को बताया जाता है जिनसे वे शरणागत के पूर्ण रक्षक सिद्ध होते हैं।
+
+**प्रतिपद-अर्थ**
+
+- **ज्ञानम्:** सब वस्तुओं को सब काल और सब अवस्थाओं में स्वयं प्रकाशित रूप से जानना।
+- **बलम्:** समस्त लोकों को बिना श्रम धारण करना।
+- **नियमनक्षमता:** सभी को नियन्त्रित करने की सार्वभौम सामर्थ्य; ऐश्वर्य।
+- **वीर्यम्:** जगत् की सृष्टि, धारण आदि करते हुए भी विकाररहित रहना।
+- **शक्तिः:** संकल्पित कार्य को पूर्ण कर देने की क्षमता।
+- **तेजः:** अप्रतिहत प्रताप और स्वातन्त्र्य, जिससे विरोधी भी बाधा नहीं दे सकते।
+- **ते गुणषट्कम् आद्यम्:** ये आपके छः प्रधान गुण हैं।
+- **हिमोपवनेश:** शीतल उपवन अर्थात् तिरुत्तङ्का के प्रभो!
+- **सर्वातिशायिनि त्वयि:** सब से श्रेष्ठ आप में।
+- **सद्गुणौघः अन्तर्गतः:** अनन्त कल्याणगुणों का पूरा समूह इन प्रधान वर्गों में अन्तर्भूत है।
+- **जगत् इव:** जैसे सम्पूर्ण जगत् आप में आश्रित है।
+
+**तात्पर्यम्**
+
+भगवान् अनन्त कल्याणगुणों की निधि हैं। ज्ञान, बल, ऐश्वर्य, वीर्य, शक्ति और तेज केवल उनका मुख्य वर्गीकरण है। रक्षण और भोग के लिए अपेक्षित कोई भी दिव्य गुण उनमें न्यून नहीं है।
+
+---
 </details>
 </details>
 
@@ -627,6 +2551,136 @@ AarOhana Kramam: When One reflects on the RahasyArthams, One should ascend from 
 विश्वं विधाय निगमानपि दत्तवन्तम् ।  
 शिष्यायिताः शरणयन्ति मुमुक्षवस्त्वाम्  
 आद्यं गुरुं गुरुपरं परयाऽधिगम्यम् ॥ 9 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Dīpaprakāśa, out of compassion You created this universe beginning with Brahmā and also gave the Vedas. Seekers of liberation, becoming disciples, take refuge in You—the primordial Guru, who is to be known through the succession of Gurus.
+
+**Word-by-word explanation:** O Dīpaprakāśa, moved by pity for sentient beings, You created this world of conscious and non-conscious entities, beginning with the four-faced Brahmā, and You also bestowed the Vedas. You are the first Guru, yet You are to be understood through one's own lineage of teachers. Those who desire mokṣa become disciples and take refuge in You.
+
+Until now Bhagavān has been described as the object to be attained. Here it is stated that, just as he is the *prāpya*, he is also the *prāpaka*, the one who brings about attainment. The verse unfolds the sense of the śruti: “I, desiring liberation, seek refuge in that God who first created Brahmā, who indeed imparted the Vedas to him, and who illumines knowledge of the Self.”
+
+According to the śruti that says the unmanifest merges into the imperishable and ultimately into the Supreme Deity, primordial *prakṛti*, which had become undifferentiated in the Supreme Self, evolves by his will into the twenty-four principles: *mahat*, *ahaṅkāra*, the five subtle elements, the five gross elements, and the eleven senses. Then, through the process of quintuplication, the cosmic egg is produced. The four-faced Brahmā arises from the lotus at Viṣṇu's navel. This is the aggregate creation, after which Brahmā carries out differentiated creation. The Supreme Self alone is the ultimate cause of all these stages. Manu too describes the sequence of creation: the Lord, wishing to bring forth diverse creatures from his own body, first produced the waters and placed his seed in them; the cosmic egg arose, radiant like a thousand suns, and in it was born Brahmā, grandfather of all the worlds.
+
+Creation and dissolution take place by Bhagavān's mere resolve: “By mind alone he creates and withdraws the universe.” Both are works of his compassion. Out of mercy toward the sentient beings who had become merged with primordial matter and were as though asleep through beginningless ignorance, he grants bodies, senses, and other instruments so that they may perform disciplines and attain mokṣa. Thus creation itself is an act of grace. Without embodiment no spiritual discipline can be undertaken. For those souls sunk in matter and sleeping under beginningless māyā, he gives bodies as instruments by which they can pursue their welfare; and, so that they may discriminate between what ought and ought not to be done, he compassionately grants śāstra. The *Dayāśataka* expresses this by saying that he dispels the darkness of creatures through the steady lamp consisting of śāstra. Thus Bhagavān, as the giver of knowledge in the form of the Veda, is the first Ācārya. The verse therefore contemplates him as both the goal and the means, as the cause of everything, and as our primordial Teacher.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūla**
+
+> दीपावभासदयया विधिपूर्वमेतत्  
+> विश्वं विधाय निगमानपि दत्तवन्तम् ।  
+> शिष्यायिताः शरणयन्ति मुमुक्षवस्त्वां  
+> आद्यं गुरुं गुरुपरम्परयाऽधिगम्यम् ॥ ९ ॥
+
+**Translation**
+
+O radiant Lord! Out of compassion You first fashioned this universe together with Brahmā and then bestowed the Vedas. Those who desire liberation become disciples and take refuge in You, the primordial Teacher who is reached through the succession of teachers.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse turns from divine supremacy to divine **ācāryatva**. At the beginning of creation Bhagavān creates the cosmic order, brings forth Brahmā according to the ordained sequence, and communicates the Veda so that embodied selves may know dharma, the nature of the Lord and the means to liberation. The gift of scripture is itself an act of **dayā**; without revelation beings immersed in beginningless karma could not independently discover the saving truth.
+
+Thus He is **ādya-guru**, the first teacher. Yet ordinary aspirants do not bypass the teacher-tradition. The phrase **guru-paramparayā adhigamyam** means that the primordial Teacher is rightly known through the chain of teachers beginning from Him and transmitted through the established sampradāya. The mumukṣu therefore becomes a disciple and surrenders to Bhagavān through the instruction received from a true ācārya.
+
+> यो ब्रह्माणं विदधाति पूर्वं  
+> यो वै वेदांश्च प्रहिणोति तस्मै ।  
+> ... मुमुक्षुर्वै शरणमहं प्रपद्ये ॥
+>
+> “I take refuge in Him who first brought forth Brahmā and who imparted the Vedas to him ... desiring liberation, I seek that refuge.”
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The commentator explains **vidhi-pūrvam** both with reference to Brahmā (*Vidhi*) and to ordered creation. Bhagavān establishes the creator, the world and the revelatory means by which the world may turn back toward Him. He is consequently not merely the object taught by Vedānta; He is the source of the teaching itself.
+
+**Śiṣyāyitāḥ** indicates genuine submission to instruction. Mumukṣus become teachable, receive the meanings of the rahasyas and the doctrine of surrender from the teacher-line, and through that line reach the Lord who stands at its beginning. This also guards the sampradāya: śaraṇāgati is not a private invention but a transmitted discipline rooted in the primordial Guru.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+After describing Bhagavān's supreme nature and qualities, the verse teaches that He is also the first ācārya and that the path to Him is received through the ācārya-paramparā.
+
+**Word-by-word explanation**
+
+- **दीपावभास — dīpāvabhāsa:** O Dīpaprakāśa, the radiant Lord.
+- **दयया — dayayā:** through Your compassion for bound beings.
+- **विधिपूर्वम् — vidhi-pūrvam:** first producing Brahmā and arranging creation according to order.
+- **एतत् विश्वम् विधाय — etat viśvam vidhāya:** having brought this universe into manifestation.
+- **निगमान् अपि दत्तवन्तम् — nigamān api dattavantam:** having also given the Vedas so that beings may know what is to be done and the means of attaining You.
+- **त्वाम् — tvām:** You.
+- **आद्यम् गुरुम् — ādyam gurum:** the first and original Teacher.
+- **गुरुपरम्परया अधिगम्यम् — guru-paramparayā adhigamyam:** properly known and reached through the succession of teachers.
+- **मुमुक्षवः — mumukṣavaḥ:** those who desire liberation.
+- **शिष्यायिताः — śiṣyāyitāḥ:** becoming disciples, placing themselves under instruction.
+- **शरणयन्ति — śaraṇayanti:** take as their refuge.
+
+**Tātparya**
+
+The same Lord who creates also teaches. Out of compassion He gives the Veda, establishes the chain of teachers, and makes Himself attainable through that chain. Therefore a mumukṣu does not abandon the ācārya and appeal to an abstract God independently; he learns through the proper paramparā and takes refuge in the Lord who is its primordial source.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> दीपावभासदयया विधिपूर्वमेतत्  
+> विश्वं विधाय निगमानपि दत्तवन्तम् ।  
+> शिष्यायिताः शरणयन्ति मुमुक्षवस्त्वां  
+> आद्यं गुरुं गुरुपरम्परयाऽधिगम्यम् ॥ ९ ॥
+
+**हिन्दी अनुवाद**
+
+हे प्रकाशमान दीपप्रकाश! करुणा से प्रेरित होकर आपने पहले ब्रह्मा आदि की क्रमपूर्वक रचना करके इस जगत् को बनाया और वेद भी प्रदान किये। मोक्ष की इच्छा रखने वाले जन शिष्यभाव ग्रहण करके गुरु-परम्परा से जाने जाने वाले आपको—आदि गुरु को—शरण ग्रहण करते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यहाँ भगवान् के **आचार्यत्व** की स्थापना है। सृष्टि के आरम्भ में वे ब्रह्मा को उत्पन्न करते हैं, जगत्-व्यवस्था स्थापित करते हैं और वेद प्रदान करते हैं, जिससे कर्मबद्ध जीव धर्म, परमात्मा और मोक्षोपाय को जान सकें। वेददान स्वयं करुणा का कार्य है; अनादि कर्म में डूबे जीव अपने बल से मुक्ति का रहस्य नहीं पा सकते।
+
+इसलिए भगवान् **आद्य गुरु** हैं। पर साधक गुरु-परम्परा को छोड़कर सीधे निजी कल्पना से उन्हें नहीं जानता। **गुरुपरम्परया अधिगम्यम्** का तात्पर्य है कि परम आदि-गुरु का यथार्थ ज्ञान उन्हीं से प्रवाहित प्रमाणिक आचार्य-परम्परा द्वारा प्राप्त होता है।
+
+> यो ब्रह्माणं विदधाति पूर्वं  
+> यो वै वेदांश्च प्रहिणोति तस्मै ।  
+> ... मुमुक्षुर्वै शरणमहं प्रपद्ये ॥
+>
+> “जो पहले ब्रह्मा को उत्पन्न करता है और उसे वेद प्रदान करता है ... मोक्ष की इच्छा वाला मैं उसी की शरण लेता हूँ।”
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**विधिपूर्वम्** में ब्रह्मा (*विधि*) का भी संकेत है और व्यवस्थित सृष्टि का भी। भगवान् सृष्टिकर्ता को, जगत् को और सत्यज्ञान के साधन वेद को स्थापित करते हैं। इसलिए वे केवल वेदान्त से जाने जाने वाले विषय नहीं, वेदान्त-उपदेश के आदिस्रोत भी हैं।
+
+**शिष्यायिताः** का अर्थ है—मुमुक्षु विनयपूर्वक शिष्य बनकर रहस्यार्थ ग्रहण करते हैं, और आचार्य-परम्परा से भगवान् तक पहुँचते हैं। शरणागति कोई निजी नयी रचना नहीं, आदिगुरु से प्राप्त सम्प्रदाय है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अवतारिका**
+
+भगवान् के स्वरूप और गुणों के बाद अब यह बताया जाता है कि वे प्रथम आचार्य हैं और उनकी प्राप्ति आचार्य-परम्परा से ही होती है।
+
+**प्रतिपद-अर्थ**
+
+- **दीपावभास:** हे प्रकाशस्वरूप दीपप्रकाश!
+- **दयया:** बन्धजीवों पर करुणा करके।
+- **विधिपूर्वम्:** पहले ब्रह्मा की उत्पत्ति तथा क्रमबद्ध सृष्टि करके।
+- **एतत् विश्वम् विधाय:** इस संसार को प्रकट करके।
+- **निगमान् अपि दत्तवन्तम्:** वेद भी प्रदान करके, जिससे जीव कर्तव्य और मोक्षमार्ग जानें।
+- **त्वाम्:** आपको।
+- **आद्यम् गुरुम्:** प्रथम और मूल गुरु को।
+- **गुरुपरम्परया अधिगम्यम्:** गुरु-परम्परा से यथार्थतः जाने और प्राप्त किये जाने वाले।
+- **मुमुक्षवः:** मोक्ष चाहने वाले।
+- **शिष्यायिताः:** शिष्यभाव ग्रहण करके।
+- **शरणयन्ति:** शरण लेते हैं।
+
+**तात्पर्यम्**
+
+जो भगवान् सृष्टि करते हैं वही जीवों को ज्ञान देने के लिए वेद भी प्रदान करते हैं और आचार्य-परम्परा की स्थापना करते हैं। इसलिए मुमुक्षु योग्य आचार्य से शिक्षा लेकर उसी आदिगुरु भगवान् की शरण जाता है।
+
+---
 </details>
 </details>
 
@@ -727,6 +2781,124 @@ Such is the lofty thoughts housed in the 10th slOkam of SrI SaraNAgathi DhIpikai
 दीप प्रकाश तदिह त्वदवाप्तये त्वाम्  
 अव्याज सिद्धमनपायं उपायमाहुः ॥ 10 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Dīpaprakāśa, through existence, preservation, activity, and the like, this entire universe is always appropriated by You alone for Your own purpose. Therefore, here, for attaining You, they declare You Yourself to be the independently established and unfailing means.
+
+**Word-by-word explanation:** O Dīpaprakāśa, through its existence, continued preservation, activity, and similar functions, this universe of conscious and non-conscious beings has, in creation, maintenance, dissolution, and liberation, been taken up by You Yourself for Your own end. For this very reason, to attain You, those who know declare You Yourself—the treasure of qualities—to be the *upāya* that is already established without dependence upon some other means and that can never fail.
+
+The preceding discussion said that Bhagavān is the *siddhopāya*, while a *sādhyopāya* performed by us is a means by which his gracious favor is obtained. Here, following another manner of expression found among the Ācāryas, it is explained that Bhagavān, the treasure-house of qualities, is himself the independent means requiring no other support. The reference to *svarūpa*, *sthiti*, and *pravṛtti*—our very being, continuance, and activity—indicates that Bhagavān is the principal beneficiary. Because Bhagavān possesses unrestricted sovereignty and all entities are completely dependent upon him, he is the naturally and independently established means. The śruti, “He is attained by the one whom he himself chooses,” teaches the same point.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūla**
+
+> सत्ता स्थिति प्रयतनप्रमुखैरुपात्तम्  
+> स्वार्थं सदैव भवता स्वयमेव विश्वम् ।  
+> दीपप्रकाश तदिह त्वदवाप्तये त्वां  
+> अव्याजसिद्धमनपायमुपायमाहुः ॥ १० ॥
+
+**Translation**
+
+O Dīpaprakāśa! Through existence, continuance, activity and the rest, this entire universe is always appropriated by You for Your own purpose and is dependent upon You alone. Therefore, for attaining You, the wise declare You Yourself to be the naturally established, unfailing means requiring no contrived pretext.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+All the states of a dependent entity—its very existence, preservation, activity, capacity and fruit—belong to the Lord. Nothing in the jīva is independent capital with which it can purchase liberation. **Svārtham upāttam** means that the universe is possessed by Bhagavān for His own divine purpose, as the body exists for its self. Therefore the very jīva who seeks Him is already His possession.
+
+From this dependence follows the doctrine of the **siddhopāya**. Bhagavān is not an artificial means produced by the aspirant's action. He is eternally existent, complete and capable of granting Himself. **Avyāja-siddha** means that His saving availability does not rest upon some independently efficacious human achievement; **anapāya** means that this means cannot fail or perish. The act of surrender does not create His power to save; it accepts Him as the already-established means.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+Rāghavārya contrasts the Lord with karma, jñāna and bhakti considered as difficult disciplines dependent on the aspirant's capacities. Since Bhagavān already owns, sustains and directs the jīva, He can Himself become the means for the jīva's attainment of Him. The relation is therefore profoundly natural: the owner protects what is His.
+
+The commentary preserves the traditional principle that one performs the prescribed disciplines for divine pleasure but abandons the notion that one's act independently produces mokṣa. [A short metrical authority in the scan is partly indistinct; its secure sense is: perform one's duties as commanded, relinquish the conceit that they are the saving means, and place that upāyatva in the Lord.]
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+Having shown the Lord as primordial teacher, the text now declares that He Himself is the **siddhopāya** for attaining Him. The world's dependence on Him supplies the reason.
+
+**Explanation**
+
+- **सत्ता — sattā:** existence itself.
+- **स्थिति — sthiti:** continuance and preservation.
+- **प्रयतन — prayatana:** activity, effort and the ability to function.
+- **प्रमुखैः — pramukhaiḥ:** by these and the remaining states and capacities.
+- **विश्वम् — viśvam:** the entire universe of selves and matter.
+- **भवता स्वयमेव — bhavatā svayam eva:** by You alone, without dependence on another.
+- **सदा स्वार्थम् उपात्तम् — sadā svārtham upāttam:** is eternally appropriated as existing for Your purpose and service.
+- **तत् — tat:** therefore, because this śeṣa-śeṣi dependence is natural.
+- **इह त्वदवाप्तये — iha tvad-avāptaye:** for attaining You as the supreme goal.
+- **त्वाम् — tvām:** You Yourself.
+- **अव्याजसिद्धम् — avyāja-siddham:** already established without needing an artificial pretext or an independent saving achievement on the jīva's part.
+- **अनपायम् — anapāyam:** unfailing, never lost and never ineffective.
+- **उपायम् आहुः — upāyam āhuḥ:** the knowers of the sampradāya teach as the means.
+
+**Tātparya**
+
+The jīva's existence, persistence, knowledge, action and capacity all belong to the Lord; consequently the jīva is never autonomous. The compassionate Master who already owns and sustains the soul is Himself the sure means to Himself. Prapatti therefore consists in accepting this divine saving agency rather than imagining an independent power in one's own act.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> सत्ता स्थिति प्रयतनप्रमुखैरुपात्तम्  
+> स्वार्थं सदैव भवता स्वयमेव विश्वम् ।  
+> दीपप्रकाश तदिह त्वदवाप्तये त्वां  
+> अव्याजसिद्धमनपायमुपायमाहुः ॥ १० ॥
+
+**हिन्दी अनुवाद**
+
+हे दीपप्रकाश! सत्ता, स्थिति, प्रयत्न आदि सभी अवस्थाओं में यह समस्त विश्व सदैव आप ही के प्रयोजन के लिए आप द्वारा धारण और स्वीकृत है। इसलिए आपको प्राप्त करने के लिए ज्ञानी आप ही को ऐसा स्वभावतः सिद्ध, कभी विफल न होने वाला उपाय कहते हैं जो किसी कृत्रिम बहाने पर निर्भर नहीं है।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+जीव की सत्ता, उसकी स्थिति, कर्म करने की शक्ति, ज्ञान और फल—सब भगवान् पर निर्भर हैं। जीव के पास ऐसा कोई स्वतन्त्र साधन-धन नहीं जिससे वह मोक्ष खरीद सके। **स्वार्थम् उपात्तम्** का अर्थ है कि विश्व भगवान् के प्रयोजन और सेवा के लिए है, जैसे शरीर आत्मा के लिए होता है।
+
+इसी पर **सिद्धोपाय** का सिद्धान्त आधारित है। भगवान् को साधक अपने कर्म से उत्पन्न नहीं करता; वे नित्य-सिद्ध, पूर्ण और स्वयं को प्रदान करने में समर्थ हैं। **अव्याजसिद्ध**—उनकी रक्षण-सामर्थ्य किसी जीव-निर्मित स्वतन्त्र कारण से सिद्ध नहीं होती; **अनपाय**—उनका उपायत्व कभी नष्ट अथवा विफल नहीं होता। प्रपत्ति भगवान् को उपाय नहीं बनाती; वह पहले से सिद्ध भगवान् को उपाय रूप में स्वीकार करती है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+कर्म, ज्ञान, भक्ति आदि साधनों में जीव की योग्यता और दीर्घ प्रयास अपेक्षित हो सकते हैं। पर भगवान् तो पहले से जीव के स्वामी, धारक और नियन्ता हैं; इसलिए वही अपने प्राप्त होने का उपाय बन सकते हैं। परम्परा का सिद्धान्त यह है कि नित्य-नैमित्तिक कर्म भगवान् की प्रसन्नता के लिए किये जायें, पर उनसे स्वतन्त्र मोक्षोत्पादकता का अहंकार न किया जाए।
+
+**[पाठ अस्पष्ट:]** इस स्थान पर ग्रन्थ-लिपि में एक लघु प्रमाण-पद्य है जिसका निश्चित तात्पर्य यही है कि कर्मादि भगवान् की प्रीति के लिए हों और उपायत्व भगवान् में ही न्यस्त किया जाए।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अवतारिका**
+
+आदि गुरु बताने के बाद अब भगवान् को ही स्वयं-सिद्ध मोक्षोपाय बताया जाता है। इसका कारण जीव-जगत् का उन पर सर्वथा आश्रित होना है।
+
+**प्रतिपद-अर्थ**
+
+- **सत्ता:** अस्तित्व।
+- **स्थिति:** टिके रहना और संरक्षण।
+- **प्रयतन:** क्रिया तथा प्रयत्न करने की शक्ति।
+- **प्रमुखैः:** इन तथा अन्य सभी अवस्थाओं और सामर्थ्यों द्वारा।
+- **विश्वम्:** समस्त चित्-अचित् जगत्।
+- **भवता स्वयमेव:** केवल आपके द्वारा।
+- **सदा स्वार्थम् उपात्तम्:** सदा आपके प्रयोजन और सेवा के लिए स्वीकार और धारण किया गया।
+- **तत्:** इसलिए।
+- **इह त्वदवाप्तये:** यहाँ आपको ही परम फल रूप से प्राप्त करने के लिए।
+- **त्वाम्:** आपको ही।
+- **अव्याजसिद्धम्:** जीव के किसी स्वतन्त्र कर्म से उत्पन्न न होकर पहले से सिद्ध।
+- **अनपायम्:** अविनाशी और कभी विफल न होने वाला।
+- **उपायम् आहुः:** आचार्य लोग उपाय कहते हैं।
+
+**तात्पर्यम्**
+
+जीव का अस्तित्व और उसकी हर शक्ति भगवान् से प्राप्त है; वह स्वतन्त्र नहीं। अतः उसका स्वामी और रक्षक भगवान् ही मोक्ष का निश्चित उपाय है। प्रपत्ति इसी नित्य-सिद्ध रक्षण को स्वीकार करना है।
+
+---
+</details>
 </details>
 
 
@@ -779,6 +2951,124 @@ This joint enjoyment of the sport of the Lord with His Divine consort is describ
 भोक्तृत्वमात्मनि निवेश्य निजेच्छयैव ।  
 पाञ्चालिका शुक विभूषण भोग दायी  
 सम्राडिवात्मसमया सह मोदसे त्वम् ॥ 11 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Mukunda, by Your own will You place the diversity of the three guṇas in unconscious matter as objects of enjoyment and place enjoyership in the selves. Then, together with Your equal consort, You rejoice like an emperor who adorns dolls and parrots and gives them objects of enjoyment.
+
+**Word-by-word explanation:** O Mukunda, by Your resolve alone You arrange in non-conscious matter the distinctions of sattva, rajas, and tamas, which make it an object of experience, and in the class of conscious selves You establish the capacity of enjoyment. Then, together with Lakṣmīdevī, who is equal to You, You delight like a universal monarch who ornaments dolls and parrots with garlands and jewels, supplies them with milk, butter, and other enjoyments, and takes pleasure in them.
+
+All conscious and non-conscious entities in the world exist and act in accordance with Bhagavān's will, and through all their activities the final delight belongs to him. Thus he is the principal enjoyer and beneficiary. Even our experiences in this world occur according to his resolve. Prakṛti is an object of enjoyment for the jīva, yet in the ultimate relation all of these entities themselves belong to and are enjoyed by Bhagavān. Knowing this, one should abandon the delusion of “I” and “mine” and take refuge in Bhagavān with exclusive dependence.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūla**
+
+> भोग्यं मुकुन्द गुणभेदमचेतनेषु  
+> भोक्तृत्वमात्मनि निवेश्य निजेच्छयैव ।  
+> पाञ्चालिकाशुकविभूषणभोगदायी  
+> सम्राडिवात्मसमया सह मोदसे त्वम् ॥ ११ ॥
+
+**Translation**
+
+O Mukunda! By Your own will You have placed varieties of qualities that make insentient things objects of enjoyment, and enjoyership in the selves. Like an emperor who provides garments, ornaments and enjoyments for his dolls or playthings, You rejoice together with Your equal, Śrī, by bestowing the objects and capacities of enjoyment.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse explains that the relation among enjoyer, object enjoyed and the power that connects the two is established by Bhagavān's will. Matter does not possess its pleasing colours, tastes, textures and other qualities independently; nor does the jīva possess enjoyership independently. The Lord assigns the appropriate **guṇa-bheda** to insentient objects and the capacity of experience to the conscious self.
+
+The royal analogy is a līlā analogy. A sovereign arranges dress, ornaments and food for figures or cherished playthings and enjoys the play together with his queen. Similarly, Bhagavān arranges the entire field of experience and, together with Śrī who is **ātma-samā**, rejoices in His cosmic sport. The analogy does not reduce conscious beings to inert toys; it stresses that their capacities and circumstances are bestowed and governed by the Lord.
+
+The commentary also remembers that the same power that supplies worldly experience supplies protection in danger and ultimately the imperishable state; Draupadī's inexhaustible garment and Vibhīṣaṇa's lasting kingship are traditional examples of His giving.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+Rāghavārya connects the verse with the Upaniṣadic triad of **bhoktṛ, bhogya and preritar**. The jīva is the experiencer, matter the experienced, and the Lord the supreme impeller who establishes their relation. Hence neither worldly pleasure nor the later liberation of the soul is outside divine governance.
+
+The phrase **ātma-samayā saha** is taken of Śrī as inseparably associated with Him and equal in fitness for divine enjoyment, while never compromising His unique supreme lordship. Their united divine sport manifests both His sovereignty and His gracious concern for dependent beings.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+The preceding verse declared Bhagavān Himself to be the means. This verse illustrates that Bhagavān alone is also the giver of all fruits—worldly enjoyments and mokṣa—because He establishes both what is enjoyed and the capacity to enjoy.
+
+**Word-by-word explanation**
+
+- **मुकुन्द — mukunda:** O giver of liberation!
+- **अचेतनेषु — acetaneṣu:** in insentient entities required for the maintenance and experience of embodied selves.
+- **गुणभेदम् — guṇa-bhedam:** diverse qualities—colour, taste and so forth—making them fit as objects of experience.
+- **भोग्यम् निवेश्य — bhogyam niveśya:** having established their enjoyability.
+- **आत्मनि — ātmani:** in the conscious jīva.
+- **भोक्तृत्वम् — bhoktṛtvam:** the capacity and status of being an experiencer.
+- **निजेच्छया एव — nijecchayā eva:** solely by Your own will and resolve.
+- **पाञ्चालिका-अशुक-विभूषण-भोग-दायी — pāñcālikā-aśuka-vibhūṣaṇa-bhoga-dāyī:** like one who gives garments, ornaments and provisions to dolls/play-figures; the explanation also remembers Your actual gifts of inexhaustible clothing and lasting prosperity to devotees.
+- **सम्राट् इव — samrāṭ iva:** like a universal emperor who arranges everything for his sport.
+- **आत्मसमया सह — ātma-samayā saha:** together with Śrī, who is inseparably associated with You and uniquely suited to share the divine enjoyment.
+- **मोदसे — modase:** You rejoice.
+
+**Tātparya and note**
+
+Bhagavān Himself makes insentient things fit for experience, makes jīvas capable of experience, joins them according to karma and divine purpose, protects in distress, and grants the imperishable enjoyment of liberation. The comparison to the emperor emphasizes lordship and līlā. The commentary further explains that in this world He makes the changing cit-acit universe the field of His sport, while in the eternal realm He delights by granting pure enjoyment to the nityas and muktas.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> भोग्यं मुकुन्द गुणभेदमचेतनेषु  
+> भोक्तृत्वमात्मनि निवेश्य निजेच्छयैव ।  
+> पाञ्चालिकाशुकविभूषणभोगदायी  
+> सम्राडिवात्मसमया सह मोदसे त्वम् ॥ ११ ॥
+
+**हिन्दी अनुवाद**
+
+हे मुकुन्द! अपनी इच्छा मात्र से आप अचेतन पदार्थों में ऐसे विविध गुण स्थापित करते हैं जिनसे वे भोग्य बनते हैं, और जीवात्मा में भोक्तृत्व स्थापित करते हैं। जैसे कोई सम्राट् अपनी क्रीडा की पाञ्चालिकाओं को वस्त्र, आभूषण और भोग्य पदार्थ देकर अपनी रानी के साथ आनन्द करता है, वैसे ही आप अपनी तुल्या श्री के साथ इस जगत्-लीला में आनन्द करते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+भोग्य पदार्थ, भोक्ता जीव और दोनों के बीच भोग-सम्बन्ध—तीनों की व्यवस्था भगवान् के संकल्प से है। अचेतन पदार्थों में रूप, रस, गन्ध आदि गुण स्वतन्त्रतः नहीं; जीव में अनुभव करने की शक्ति भी स्वतन्त्र नहीं। भगवान् अपनी इच्छा से उपयुक्त **गुणभेद** तथा भोक्तृत्व स्थापित करते हैं।
+
+सम्राट् की उपमा लीला को स्पष्ट करती है। राजा अपनी क्रीडोपकरण रूप पुतलियों के लिए वस्त्र, आभूषण और आहार आदि की व्यवस्था करता है और अपनी महारानी के साथ उस क्रीडा में आनन्द लेता है। इसी प्रकार भगवान् जगत् के समस्त अनुभव-विषय और सामर्थ्यों की व्यवस्था करके श्री के साथ लीला करते हैं। उपमा का उद्देश्य जीवों को जड़ पुतली कहना नहीं, उनकी पूर्ण परतन्त्रता दिखाना है।
+
+व्याख्या द्रौपदी को अनन्त वस्त्रदान और विभीषण को स्थायी राज्य प्रदान करने जैसे प्रसंगों को भी भगवान् के भोग और रक्षण-दातृत्व के उदाहरण रूप में स्मरण करती है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+यहाँ **भोक्ता–भोग्य–प्रेरिता** का उपनिषद्-सिद्ध सम्बन्ध है। जीव भोक्ता, अचेतन वस्तु भोग्य और भगवान् सर्वोच्च प्रेरक हैं जो दोनों का सम्बन्ध स्थापित करते हैं। इसी से संसार का अनुभव और मोक्ष—दोनों उनके नियमन से बाहर नहीं।
+
+**आत्मसमया सह** श्री को सूचित करता है, जो भगवान् से अविनाभाव-सम्बद्ध हैं और दिव्य आनन्द में सहभागिनी हैं।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अवतारिका**
+
+पिछले श्लोक में भगवान् को सिद्धोपाय कहा गया। अब उदाहरण द्वारा बताया जाता है कि भोग और मोक्ष के फलदाता भी वही हैं।
+
+**प्रतिपद-अर्थ**
+
+- **मुकुन्द:** हे मोक्षदाता!
+- **अचेतनेषु:** जीव-शरीर के निर्वाह और अनुभव के लिए उपयोगी अचेतन पदार्थों में।
+- **गुणभेदम्:** रूप, रस आदि भिन्न-भिन्न गुण।
+- **भोग्यम् निवेश्य:** उन्हें भोग्य बनाकर।
+- **आत्मनि:** चेतन जीव में।
+- **भोक्तृत्वम्:** सुख-दुःख आदि अनुभव करने की योग्यता।
+- **निजेच्छया एव:** केवल अपने संकल्प से।
+- **पाञ्चालिका-अशुक-विभूषण-भोग-दायी:** पुतली को वस्त्र-आभूषण देने वाले की तरह; साथ ही द्रौपदी के वस्त्र और भक्तों को भोग-सम्पत्ति देने वाले।
+- **सम्राट् इव:** राजाधिराज की भाँति।
+- **आत्मसमया सह:** अपने साथ अविनाभाव से स्थित श्री के साथ।
+- **मोदसे:** आनन्द करते हैं।
+
+**तात्पर्यम् तथा पाठभेद-सूचना**
+
+भगवान् ही अचेतन पदार्थों को भोग्य बनाते हैं, जीवों को भोक्तृत्व देते हैं, कर्म के अनुसार दोनों को जोड़ते हैं, आपत्ति में रक्षा करते हैं और अन्ततः अविनाशी मोक्ष देते हैं। सम्राट्-पाञ्चालिका दृष्टान्त से उनकी लीला और स्वामित्व बताया गया है। स्रोत में एक पाठभेद द्वारा राजा का अपनी पत्नी और बच्चों/क्रीडोपकरणों के साथ खिलाना-पिलाना और अलङ्कार कराना भी समझाया गया है; दोनों पाठों का अभिप्राय एक ही—जगत् और उसके भोगों की सर्वथा भगवदधीनता—है।
+
+---
 </details>
 </details>
 
@@ -866,6 +3156,128 @@ Thus concludes the powerful Twelfth SlOkam of SrI SaraNAgathi DhIpikai celebrati
 निः सीम नित्य निरवद्य सुख प्रकाशं  
 दीप प्रकाश सविभूति गुणं विशन्ति ॥ 12 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Dīpaprakāśa, the wise know You as mother, father, natural abode, refuge and means, well-wisher, and final goal. Having reached You, they enter the limitless, eternal, faultless radiance of bliss together with Your twofold vibhūti and auspicious qualities.
+
+**Word-by-word explanation:** O Dīpaprakāśa, You are the mother endowed with qualities such as *vātsalya*; the father endowed with protecting qualities; the natural residence and support that shares our joy and sorrow; the refuge and means; the benevolent friend whose heart seeks what is auspicious for us; and the goal to be attained. Thus You are every kind of relative. The good, who know their own nature and Yours, reach You and enter limitless, eternal, faultless blissful consciousness together with the glory of Your two vibhūtis and Your qualities.
+
+The previous verse explained the ground of worldly enjoyment. This verse now establishes Bhagavān as the giver of liberation. He is every kind of relation for us, as the familiar prayer says, “You alone are mother and father.” The first half of the verse explains the purport of the first half of the *Dvaya-mantra*; the second half explains the latter half. Since, in the first half, the word Nārāyaṇa is intended especially with reference to his being the refuge, one should contemplate chiefly such qualities as *vātsalya*, lordship, *sauśīlya*, accessibility, omniscience, omnipotence, unfailing resolve, supreme compassion, gratitude, firmness, fullness, and supreme generosity. All these are to be contemplated in the first half of this verse. The special nature of the means and the relevant truth are taught there. The latter half describes the special nature of the fruit.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūla**
+
+> त्वां मातरं च पितरं सहजं निवासं  
+> सन्तः समेत्य शरणं सुहृदं गतिं च ।  
+> निःसीमनित्यनिरवद्यसुखप्रकाशं  
+> दीपप्रकाशसविभूतिगुणं विशन्ति ॥ १२ ॥
+
+**Translation**
+
+O Dīpaprakāśa! The saints approach You as mother, father, natural kinsman, dwelling, refuge, true friend and final goal. They enter You—the One whose knowledge and bliss are boundless, eternal and faultless, and who is inseparably possessed of His divine manifestations and auspicious qualities.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse gathers every relation of protection and affection into Bhagavān. He is **mātṛ** because He bears and nourishes; **pitṛ** because He protects, disciplines and establishes the good; **sahaja** because His relation to the soul is beginningless and more intimate than acquired kinship; **nivāsa** because all beings abide in Him; **śaraṇa** because He removes danger; **suhṛt** because He seeks the soul's welfare without self-interested motive; and **gati** because He is both the way and the final destination.
+
+The state attained is not a finite heavenly pleasure. His essential consciousness and bliss are **niḥsīma**, without boundary; **nitya**, without temporal break; and **niravadya**, untouched by defect. Nor is the liberated experience an abstract isolation: Bhagavān is experienced **sa-vibhūti-guṇa**, together with His two vibhūtis and His infinite auspicious qualities.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The commentator reads **sametya** as approaching with clear knowledge of these relationships and then taking refuge. The saints do not invent a relationship by surrender; they recognize relations that already exist by the soul's nature. This recognition matures into śaraṇāgati.
+
+The final **viśanti** is therefore entry into intimate experience of the Lord rather than annihilation of individuality. The self continues as a conscious dependent servant and enjoys Bhagavān's endless, faultless bliss and attributes.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+The previous verses established that Bhagavān gives both enjoyment and liberation and that He alone is the sure means. This verse describes how the wise actually regard and approach Him.
+
+**Word-by-word explanation**
+
+- **त्वाम् — tvām:** You, Dīpaprakāśa, full of vātsalya, lordship and the other protective qualities.
+- **मातरम् — mātaram:** as a loving mother.
+- **पितरम् — pitaram:** as the father who protects and directs.
+- **सहजम् — sahajam:** as an inborn, natural kinsman whose relation is not newly produced.
+- **निवासम् — nivāsam:** as the abode in which all beings live.
+- **शरणम् — śaraṇam:** as the refuge that removes fear and danger.
+- **सुहृदम् — suhṛdam:** as the good-hearted friend who desires our welfare.
+- **गतिम् — gatim:** as the place and state finally to be attained by all selves.
+- **सन्तः समेत्य — santaḥ sametya:** the spiritually mature approach You with this understanding.
+- **निःसीम — niḥsīma:** limitless.
+- **नित्य — nitya:** unending and not altered by time.
+- **निरवद्य — niravadya:** entirely free from defect.
+- **सुखप्रकाशम् — sukha-prakāśam:** possessed of limitless knowledge and bliss inseparable from one another.
+- **सविभूतिगुणम् — sa-vibhūti-guṇam:** together with Your līlā-vibhūti, nitya-vibhūti and the multitude of auspicious qualities such as jñāna and śakti.
+- **विशन्ति — viśanti:** they attain and enter into the experience of You, that is, the liberated state.
+
+**Tātparya**
+
+Those who understand the soul's true nature take the Lord as every protective relation at once and surrender to Him. They thereby attain Him, not as a qualityless abstraction, but with His limitless consciousness and bliss, His eternal realm, His cosmic manifestation and His inexhaustible auspicious qualities.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> त्वां मातरं च पितरं सहजं निवासं  
+> सन्तः समेत्य शरणं सुहृदं गतिं च ।  
+> निःसीमनित्यनिरवद्यसुखप्रकाशं  
+> दीपप्रकाशसविभूतिगुणं विशन्ति ॥ १२ ॥
+
+**हिन्दी अनुवाद**
+
+हे दीपप्रकाश! सन्तजन आपको माता, पिता, स्वाभाविक बन्धु, निवास, शरण, हितैषी मित्र और परम गति—इन सब रूपों में समझकर आपके समीप आते हैं। वे आपको प्राप्त होते हैं, जो सीमाहीन, नित्य, निर्दोष ज्ञानानन्दस्वरूप हैं और अपनी दोनों विभूतियों तथा अनन्त कल्याणगुणों से संयुक्त हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+भगवान् में सभी रक्षणात्मक सम्बन्ध एकत्र हैं। माता की तरह पालन, पिता की तरह रक्षा और अनुशासन, **सहज** की तरह अनादि प्राकृतिक सम्बन्ध, **निवास** की तरह सबका आधार, **शरण** की तरह भय-निवारण, **सुहृत्** की तरह निष्काम हितचिन्तन और **गति** की तरह परम प्राप्तव्य—सब वही हैं।
+
+मोक्ष का फल सीमित स्वर्गीय सुख नहीं। भगवान् का ज्ञान और आनन्द **निःसीम**, **नित्य** और **निरवद्य** है। मुक्तजीव उन्हें गुणरहित शून्य के रूप में नहीं, बल्कि उनकी नित्य-विभूति, लीला-विभूति और अनन्त कल्याणगुणों सहित अनुभव करता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**समेत्य** का अर्थ है इन वास्तविक सम्बन्धों को पहचानकर समीप आना और शरण ग्रहण करना। प्रपत्ति कोई नया सम्बन्ध उत्पन्न नहीं करती; जीव भगवान् के साथ अपने नित्य स्वाभाविक सम्बन्ध को पहचानता है।
+
+**विशन्ति** का अर्थ व्यक्तित्व-लय नहीं, बल्कि भगवान् की अन्तरंग प्राप्ति और अनुभव है; जीव अपना ज्ञानस्वरूप तथा शेषत्व बनाये रखता है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अवतारिका**
+
+भगवान् भोग और मोक्ष दोनों के दाता और स्वयं उपाय हैं। अब बताया जाता है कि ज्ञानी उन्हें किस-किस सम्बन्ध से ग्रहण करते हैं।
+
+**प्रतिपद-अर्थ**
+
+- **त्वाम्:** वात्सल्य, स्वामित्व आदि गुणों से पूर्ण आपको।
+- **मातरम्:** स्नेहपूर्ण माता के रूप में।
+- **पितरम्:** रक्षण करने वाले पिता के रूप में।
+- **सहजम्:** जन्मजात, स्वाभाविक बन्धु के रूप में।
+- **निवासम्:** सभी जीवों के निवास और आधार रूप में।
+- **शरणम्:** भय दूर करने वाली शरण के रूप में।
+- **सुहृदम्:** निष्कपट हितैषी के रूप में।
+- **गतिम्:** सभी जीवों के परम प्राप्तव्य स्थान और पुरुषार्थ के रूप में।
+- **सन्तः समेत्य:** स्वरूपज्ञान प्राप्त महात्मा इस प्रकार समझकर आपकी शरण आते हैं।
+- **निःसीम:** जिसकी सीमा नहीं।
+- **नित्य:** काल से परिवर्तनरहित और नाशरहित।
+- **निरवद्य:** दोषरहित।
+- **सुखप्रकाशम्:** ज्ञान और आनन्द से परिपूर्ण।
+- **सविभूतिगुणम्:** लीला-विभूति, नित्य-विभूति और ज्ञान-शक्ति आदि अनन्त कल्याणगुणों सहित।
+- **विशन्ति:** आपको, अर्थात् परमपद-प्राप्ति को, प्राप्त होते हैं।
+
+**तात्पर्यम्**
+
+स्वरूपज्ञ सन्त भगवान् को माता से लेकर परमगति तक सभी आश्रय-सम्बन्धों का एकमात्र आधार मानकर शरण लेते हैं और अन्ततः उनके नित्य ज्ञानानन्द, विभूति और गुणों का अनुभव करते हैं।
+
+---
+</details>
 </details>
 
 
@@ -945,6 +3357,130 @@ This is the greatness of Swamy DEsikan and His Sri Sookthis, where He distills t
 द्वैपायन प्रभृतयस्त्वदवेक्षितानां  
 सत्त्वं विमुक्ति नियतं भवतीत्युशन्ति ॥ 13 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> If, at the birth of this creature, the glance of Brahmā or Śambhu falls upon him, connection with rajas and tamas arises like color from a dye. But Dvaipāyana and the other sages declare that in those looked upon by You, sattva arises in a form that surely leads to liberation.
+
+**Word-by-word explanation:** This jīva has wandered in saṃsāra from beginningless time. If at the time of birth the glance of Brahmā or Rudra falls upon him, association with rajas and tamas arises, just as an object is colored by a dye. But Vyāsa and the other sages say that in those upon whom Your compassionate glance falls there arises sattva that is fixed upon liberation.
+
+The verse teaches the extraordinary efficacy of Bhagavān's gracious glance. Connection with the Lord produces a sāttvika disposition directed toward release, whereas connection dominated by the lower guṇas leads elsewhere. This is why those who seek mokṣa should understand that there is no independent protector apart from him and should seek refuge in the compassionate Lord.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūla**
+
+> जन्तोरमुष्य जनने विधि शम्भु दृष्टौ  
+> रागादिनेव रजसा तमसा च योगः ।  
+> द्वैपायनप्रभृतयस्त्वदवेक्षितानां  
+> सत्त्वं विमुक्ति नियतं भवतीत्युशन्ति ॥ १३ ॥
+
+**Translation**
+
+At the birth of this creature, if it comes under the glance of Brahmā or Śambhu, connection with rajas or tamas arises as colour clings through a dye. But Vyāsa and the other great authorities declare that for those who are beheld by You, sattva arises in a form that surely leads to liberation.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse contrasts the effects of dependence upon beings themselves conditioned by particular cosmic functions with the Lord's liberating glance. Brahmā's office is associated with rajas and Rudra's with tamas; the aspirant who receives their determining influence acquires corresponding tendencies. The analogy is to a colourless substance taking the colour of a dye: association produces a strong colouring of disposition.
+
+Bhagavān's glance, by contrast, generates **sattva** conducive to true knowledge, devotion and liberation. This is not ordinary mixed sattva but the purity through which one turns toward the Supreme. Vyāsa and other authoritative teachers are invoked as witnesses.
+
+A traditional verse cited in the explanation has the sense:
+
+> जायमानं हि पुरुषं यं पश्येन्मधुसूदनः ...  
+>
+> “The person whom Madhusūdana beholds at birth ...”
+
+—the remainder connects that divine regard with the rise of sattva and the path to the highest good. [The exact continuation is not fully clear in this print and is not conjecturally supplied.]
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+Rāghavārya cautions that the verse is not an independent condemnation of every function performed by Brahmā or Rudra; it establishes the superiority of the Supreme Lord as the final liberating refuge. Rajas and tamas bind when predominating; the Lord's favour produces the clarity by which the soul recognizes its dependence and turns toward mokṣa.
+
+**Vimukti-niyataṃ sattvam** means sattva fixed toward liberation rather than sattva merely productive of limited merit. The determining factor is Bhagavān's gracious regard.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+After teaching Bhagavān as the sole refuge and giver of liberation, the verse establishes through an authoritative saying that Brahmā and Śiva do not independently bestow mokṣa and that the Lord's gracious glance uniquely generates the disposition leading to release.
+
+**Word-by-word explanation**
+
+- **अमुष्य जन्तोः — amuṣya jantoḥ:** of this jīva wandering through beginningless births and deaths.
+- **जनने — janane:** at birth.
+- **विधि-दृष्टौ — vidhi-dṛṣṭau:** when looked upon or determined by Brahmā.
+- **शम्भु-दृष्टौ — śambhu-dṛṣṭau:** when similarly affected by Śiva.
+- **रजसा तमसा च योगः — rajasā tamasā ca yogaḥ:** a powerful connection with rajas and tamas arises, corresponding to their cosmic functions.
+- **रागादिना इव — rāgādinā iva:** like a substance taking a strong colour from colouring matter or dye.
+- **त्वदवेक्षितानाम् — tvad-avekṣitānām:** for those who are graciously beheld by You.
+- **सत्त्वम् — sattvam:** the pure sāttvika disposition favorable to right knowledge.
+- **विमुक्ति-नियतम् — vimukti-niyatam:** certainly directed toward and culminating in liberation.
+- **द्वैपायनप्रभृतयः — dvaipāyana-prabhṛtayaḥ:** Vyāsa and the other great sages.
+- **इति उशन्ति — iti uśanti:** declare this to be so.
+
+**Tātparya**
+
+A jīva coloured by rajas or tamas continues in binding tendencies; a jīva upon whom the Supreme Lord's compassion falls receives the sattva that ripens into liberating knowledge and surrender. Hence the mumukṣu seeks the favour of Dīpaprakāśa as the ultimate source of mokṣa.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> जन्तोरमुष्य जनने विधि शम्भु दृष्टौ  
+> रागादिनेव रजसा तमसा च योगः ।  
+> द्वैपायनप्रभृतयस्त्वदवेक्षितानां  
+> सत्त्वं विमुक्ति नियतं भवतीत्युशन्ति ॥ १३ ॥
+
+**हिन्दी अनुवाद**
+
+इस जीव के जन्मसमय ब्रह्मा अथवा शम्भु की दृष्टि पड़ने पर, जैसे रंग लगाने वाले पदार्थ से वस्तु रंग जाती है, वैसे रजस् अथवा तमस् से गहरा सम्बन्ध होता है। किन्तु व्यास आदि महर्षि कहते हैं कि जिन पर आपकी कृपादृष्टि पड़ती है उनमें ऐसा सत्त्व उत्पन्न होता है जो निश्चित रूप से विमुक्ति की ओर ले जाता है।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+ब्रह्मा का कार्य रजोगुण से और रुद्र का कार्य तमोगुण से विशेष सम्बन्ध रखता है। उनके प्रभाव में आने वाले जीव में अनुकूल वृत्तियाँ जागती हैं, जैसे कोई वस्तु रंग में डुबोने पर उसी रंग से रंग जाती है। इसका उद्देश्य उनकी प्रत्येक क्रिया का अवमूल्यन नहीं, बल्कि परम मोक्षदाता की श्रेष्ठता दिखाना है।
+
+भगवान् की कृपादृष्टि से **विमुक्ति-नियत सत्त्व** उत्पन्न होता है—ऐसा शुद्ध सत्त्व जो तत्त्वज्ञान, भगवद्भक्ति और शरणागति को जन्म देकर मोक्ष तक पहुँचाता है। व्यास आदि इसका प्रमाण देते हैं।
+
+**[उद्धरण का कुछ भाग अस्पष्ट:]** स्रोत में *“जायमानं हि पुरुषं यं पश्येन्मधुसूदनः ...”* से आरम्भ होने वाला प्रमाण है; शेष पाठ स्कैन में पूर्ण निश्चित नहीं है, अतः अनुमानित रूप से नहीं जोड़ा गया।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+यहाँ मुख्य भेद बन्धक रजस्-तमस् और मोक्षानुकूल सत्त्व के बीच है। ब्रह्मा-रुद्र की चर्चा उनके गुणविशिष्ट लौकिक पदों के संदर्भ में है; अन्तिम मोक्ष हेतु सर्वेश्वर की कृपा ही निर्णायक है।
+
+**विमुक्ति-नियतम्** सामान्य पुण्यफलदायी सत्त्व नहीं, बल्कि मोक्ष की ओर स्थिर रूप से उन्मुख शुद्ध वृत्ति है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अवतारिका**
+
+पिछले दो श्लोकों में भगवान् को भुक्ति-मुक्ति का दाता और उन्हें पाने का शरणरूप उपाय बताया गया। अब प्रमाणपूर्वक दिखाया जाता है कि ब्रह्मा, शिव आदि स्वतन्त्र रूप से मोक्षदाता नहीं हैं; भगवान् की कृपादृष्टि ही मोक्षानुकूल सत्त्व उत्पन्न करती है।
+
+**प्रतिपद-अर्थ**
+
+- **अमुष्य जन्तोः:** अनादिकाल से जन्म-मरण में घूमते इस जीव के।
+- **जनने:** जन्म लेते समय।
+- **विधि-दृष्टौ:** ब्रह्मा की दृष्टि अथवा प्रभाव पड़ने पर।
+- **शम्भु-दृष्टौ:** शिव की दृष्टि अथवा प्रभाव पड़ने पर।
+- **रजसा तमसा च योगः:** रजस् और तमस् से दृढ़ सम्बन्ध उत्पन्न होता है।
+- **रागादिना इव:** जैसे रंगने वाले पदार्थ से कोई वस्तु गहरे रंग में रंग जाती है।
+- **त्वदवेक्षितानाम्:** जिन्हें आप कृपापूर्वक देखते हैं।
+- **सत्त्वम्:** शुद्ध सात्त्विक वृत्ति।
+- **विमुक्ति-नियतम्:** मोक्ष तक निश्चित रूप से पहुँचाने वाली।
+- **द्वैपायनप्रभृतयः:** व्यास भगवान् तथा अन्य महर्षि।
+- **उशन्ति:** ऐसा कहते और प्रमाणित करते हैं।
+
+**तात्पर्यम्**
+
+रजस् और तमस् जीव को संसार में बाँधते हैं; भगवान् की कृपादृष्टि ऐसा सत्त्व उत्पन्न करती है जो मोक्षोपयोगी ज्ञान और शरणागति को जन्म देता है। इसलिए मुमुक्षु का अन्तिम आश्रय दीपप्रकाश भगवान् ही हैं।
+
+---
+</details>
 </details>
 
 
@@ -1014,6 +3550,132 @@ In the Charama SlOkAdhikAram, SwAmy DEsikan elaborates brilliantly these tatthva
 स्वप्राप्तये तनुभृतां त्वरसे मुकुन्द  
 स्वाभाविकं तव सुहृत्त्वमिदं गृणन्ति ॥ 14 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Mukunda, equal toward the beginningless and unequal karmas, yet compassionate, You wait only for the pretext established by Yourself and hasten for embodied beings to attain You. The wise praise this as Your natural friendship.
+
+**Word-by-word explanation:** The karmas of beings are beginningless and mutually unequal, yet You remain equal toward all and full of mercy. You Yourself have prescribed the pretext—the disciplines such as bhakti and prapatti—by which Your protection may operate without the fault of partiality. Awaiting only that pretext, You hasten to bring embodied beings to Yourself. This, O Mukunda, is praised as Your innate benevolence toward all.
+
+Bhagavān is not cruel and does not arbitrarily favor some while abandoning others. He distributes fruits in accordance with the respective karmas of beings and, while remaining free from inequality and cruelty, gives them a path by which they may turn toward him. He waits only for the creature to show even a small inclination and to say, “Protect me.” Whoever makes that appeal, whatever his previous condition, becomes eligible for his protection. He does not force a fruit upon one who has not desired it; rather, in his impartiality he responds to the orientation of each jīva.
+
+The scriptures therefore describe him as “the friend of all beings.” His compassion is so great that while we delay in turning toward him, he is eager for us. When a person capable of receiving the supreme treasure asks only for small worldly ends, his situation is pitiable; yet Bhagavān still grants what is sought. The Lord's natural friendship consists in overlooking countless offenses in return for even a small favorable act, and in accepting the slightest genuine approach. Having understood such unconditional good will, would any wise person fail to place himself and all that belongs to him at the Lord's feet?
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūla**
+
+> कर्मस्वनादि विषमेषु समो दयालुः  
+> स्वेनैव कॢप्तमपदेशमवेक्षमाणः ।  
+> स्वप्राप्तये तनुभृतां त्वरसे मुकुन्द  
+> स्वाभाविकं तव सुहृत्त्वमिदं गृणन्ति ॥ १४ ॥
+
+**Translation**
+
+O Mukunda! Although the karmas of embodied beings are beginningless and unequal, You remain equal toward all and compassionate. Looking for some pretext fashioned by Yourself, You hasten so that embodied beings may attain You. The wise praise this as Your natural friendship toward them.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+Beginningless karma produces great inequality among jīvas—different bodies, capacities, desires, merits and faults. Yet Bhagavān Himself is **sama**, free from partiality and cruelty. His distribution of karmic results follows the jīvas' own beginningless deeds, while His own nature is compassionate.
+
+More than this, compassion does not remain passive. **Svenaiva kḷptam apadeśam avekṣamāṇaḥ** means that He looks for a saving pretext and, when necessary, Himself supplies it. A small namaskāra, a word of surrender, association with a devotee, residence in a holy place, or some other slight favorable act can be made the occasion for great grace. The merit of the verse lies in this paradox: the Lord is impartial, yet His very impartiality is joined with a universal eagerness to save.
+
+> समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः ।
+>
+> “I am equal toward all beings; none is hateful or specially dear to Me.”
+
+The succeeding part of that Gītā teaching also explains how turning toward Him evokes manifest favour.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+Rāghavārya takes **tvarase** seriously: it is the Lord who is in haste. The soul, dulled by karma, may not hurry toward liberation; the Lord hurriedly searches for an admissible opening through which mercy can operate without contradicting the moral order He Himself established. Hence the **apadeśa**, the pretext, is “made by Himself.”
+
+This eagerness is called **svābhāvika-suhṛttva**—friendship not produced by some later act of the jīva. Grace is therefore not an acquired mood in Bhagavān; it belongs to His eternal auspicious nature.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+The preceding verse spoke of His saving glance. This verse removes the doubt: “If His glance liberates, why is everyone not already liberated?” The inequalities belong to beginningless karma, not to partiality in the Lord.
+
+**Explanation**
+
+- **अनादि-विषमेषु कर्मसु — anādi-viṣameṣu karmasu:** while the jīvas' karmas are beginningless and mutually unequal.
+- **समः — samaḥ:** You remain impartial and just, with no causeless hatred or favouritism.
+- **दयालुः — dayāluḥ:** at the same time You are full of compassion.
+- **स्वेन एव कॢप्तम् अपदेशम् — svena eva kḷptam apadeśam:** some occasion or pretext which You Yourself arrange—however small—for extending grace.
+- **अवेक्षमाणः — avekṣamāṇaḥ:** watching for and accepting that occasion.
+- **तनुभृताम् — tanubhṛtām:** for embodied beings bound in saṃsāra.
+- **स्वप्राप्तये — sva-prāptaye:** so that they may attain You Yourself.
+- **त्वरसे — tvarase:** You hurry; Your eagerness exceeds theirs.
+- **मुकुन्द — mukunda:** O giver of mokṣa!
+- **इदम् तव स्वाभाविकं सुहृत्त्वम् — idam tava svābhāvikaṃ suhṛttvam:** this is Your natural, intrinsic friendship toward the souls.
+- **गृणन्ति — gṛṇanti:** the knowers celebrate it.
+
+**Tātparya**
+
+Karmic inequality explains the diversity of worldly conditions. Bhagavān's own disposition is equal compassion. Desiring to give Himself to the jīva, He seeks even the slightest favorable occasion and can Himself bring that occasion about. Thus the proper conclusion is not that divine grace is arbitrary but that divine friendship is intrinsic and intensely active.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> कर्मस्वनादि विषमेषु समो दयालुः  
+> स्वेनैव कॢप्तमपदेशमवेक्षमाणः ।  
+> स्वप्राप्तये तनुभृतां त्वरसे मुकुन्द  
+> स्वाभाविकं तव सुहृत्त्वमिदं गृणन्ति ॥ १४ ॥
+
+**हिन्दी अनुवाद**
+
+हे मुकुन्द! जीवों के कर्म अनादि और परस्पर विषम हैं, फिर भी आप स्वयं सबके प्रति सम और करुणामय हैं। अपने ही द्वारा रचित किसी छोटे से निमित्त की प्रतीक्षा करते हुए आप देहधारियों को अपनी प्राप्ति कराने के लिए शीघ्रता करते हैं। ज्ञानी इसे आपका स्वाभाविक सुहृत्त्व कहते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+अनादि कर्म से जीवों के शरीर, योग्यता, प्रवृत्ति, पुण्य-पाप और स्थितियाँ भिन्न हैं। भगवान् **सम** हैं—उनमें पक्षपात या क्रूरता नहीं। कर्मफल-विभाग जीवों के कर्मानुसार है; पर भगवान् का अपना स्वभाव करुणा है।
+
+**स्वेनैव कॢप्तम् अपदेशम्** का अर्थ है कि वे स्वयं कृपा करने के लिए कोई अवसर बना लेते हैं—थोड़ा नमस्कार, शरण की एक वाणी, भगवद्भक्त-सङ्ग, दिव्यदेशवास अथवा अत्यल्प अनुकूलता को महान् अनुग्रह का कारण बना लेते हैं। भगवान् केवल प्रतीक्षा नहीं करते; **त्वरसे**—वे स्वयं शीघ्रता करते हैं।
+
+> समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः ।
+>
+> “मैं सभी जीवों के प्रति सम हूँ; न कोई मुझसे द्वेष्य है न स्वतन्त्र रूप से प्रिय।”
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+राघवार्य **त्वरसे** पर बल देते हैं। कर्म से जड़ हुआ जीव मोक्ष की ओर उतनी शीघ्रता नहीं करता जितनी भगवान् उसे बचाने में करते हैं। भगवान् स्वयं स्थापित धर्मव्यवस्था को भंग किये बिना करुणा प्रकट करने योग्य कोई निमित्त ढूँढ़ते अथवा उत्पन्न करते हैं।
+
+इसी को **स्वाभाविक सुहृत्त्व** कहा है—जीव के किसी नये कर्म से भगवान् में करुणा पैदा नहीं होती; वह उनका नित्य गुण है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अवतारिका**
+
+यदि भगवान् की दृष्टि मोक्ष देती है, तो सभी जीव एक साथ मुक्त क्यों नहीं होते? इसका उत्तर है—विषमता जीवों के अनादि कर्मों की है; भगवान् में पक्षपात नहीं।
+
+**प्रतिपद-अर्थ**
+
+- **अनादि-विषमेषु कर्मसु:** जीवों के अनादि और असमान कर्म रहते हुए भी।
+- **समः:** आप सभी के प्रति सम हैं।
+- **दयालुः:** और अत्यन्त करुणामय हैं।
+- **स्वेन एव कॢप्तम् अपदेशम्:** अपनी ओर से उत्पन्न कोई छोटा-सा निमित्त या बहाना।
+- **अवेक्षमाणः:** उसी को देखकर स्वीकार करते हुए।
+- **तनुभृताम्:** संसार में देह धारण करने वाले जीवों की।
+- **स्वप्राप्तये:** अपनी प्राप्ति कराने के लिए।
+- **त्वरसे:** आप स्वयं अत्यन्त शीघ्रता करते हैं।
+- **मुकुन्द:** हे मोक्षदाता!
+- **इदम् तव स्वाभाविकं सुहृत्त्वम्:** यह आपका जन्मजात, नित्य हितैषी स्वभाव है।
+- **गृणन्ति:** ज्ञानी इसकी स्तुति करते हैं।
+
+**तात्पर्यम्**
+
+कर्म-विषमता संसार की भिन्नता का कारण है; भगवान् की ओर से समता और करुणा है। जीव को अपना बनाने के लिए वे उसकी थोड़ी-सी अनुकूलता को भी निमित्त बनाते हैं और कभी उस अनुकूलता की व्यवस्था भी स्वयं करते हैं।
+
+---
+</details>
 </details>
 
 
@@ -1068,6 +3730,138 @@ Such is the glory of DayA Devi and Her power over Lord DhIpa PrakAsan standing n
 प्रस्थान शक्ति रहितान् प्रतिबोध्य जन्तून् ।  
 जीर्ण स्तनन्धय जडान्धमुखानिवास्मान्  
 नेतुं मुकुन्द यतसे दयया सह त्वम् ॥ 15 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Beautiful One, You awaken those who possess the strength to travel but have fallen asleep upon the path of the Veda, and urge them onward. Yet, O Mukunda, by compassion You Yourself strive to carry us, who are like the aged, nursing infants, the dull, and the blind.
+
+**Word-by-word explanation:** Some persons have the ability to travel the path taught by the Veda but fall asleep along the way; You awaken them and enable them to proceed. We, however, are like very old persons, infants still at the breast, the mentally dull, and the blind—persons who lack even the power to travel. Out of compassion You Yourself undertake to lead such as us to the destination.
+
+The Ācārya here praises Bhagavān's benevolent work. There are two kinds of persons. Some have the capacity to perform disciplines. They have already entered the road of spiritual practice, and the very fact that they began is a great virtue. But if they fall asleep midway, Bhagavān awakens them, reminds them of their goal, urges them forward, and reassures them in the sense of the Gītā's statement that one who does good never comes to a bad end. Thus Bhagavān becomes the effective means for them. They possess the power to set out and need principally instruction and encouragement.
+
+Another class is entirely different. They have no power of movement at all. Just as a very old person, a small child, a helpless person, or a blind person must be physically carried by someone else, those who are utterly incapable must be taken up by Bhagavān himself. Mere instruction is not enough for them. We are such persons—blind, without the power to proceed, and completely dependent. The Lord himself carries such helpless beings. This is the summit of his compassionate action. Since he himself must become the means for us, we should seek refuge in him with exclusive dependence.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūla**
+
+> निद्रायितान् निगमवर्त्मनि चारुदर्शी  
+> प्रस्थानशक्तिसहितान् प्रतिबोध्य जन्तून् ।  
+> जीर्ण स्तनन्धयजडान्धमुखानिवास्मान्  
+> नेतुं मुकुन्द यतसे दयया सह त्वम् ॥ १५ ॥
+
+**Translation**
+
+O Mukunda, lovely to behold! The creatures have fallen asleep upon the Vedic road. Awakening those who possess the power to proceed, You strive, together with Your compassion, to lead even us—like the aged, suckling infants, the dull and the blind—who are unable to travel by ourselves.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The Veda has laid out the road to the supreme good, but saṃsārins lie upon that road as though asleep. Some, once awakened by śāstra and ācārya, possess the strength to undertake demanding disciplines. Others are comparable to the aged, infants, the mentally incapable or the blind: even when the road is shown, they cannot traverse it by their own strength.
+
+The Lord's compassion makes the decisive difference. He awakens those able to proceed and personally undertakes to conduct the helpless. The latter image is particularly apt for prapatti: inability to perform an arduous means does not disqualify one from divine protection when Bhagavān Himself becomes the guide and carrier.
+
+A Varāha teaching is remembered in the commentary:
+
+> अहं स्मरामि मद्भक्तं नयामि परमां गतिम् ।
+>
+> “I remember My devotee and lead him to the supreme goal.”
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The phrase **dayayā saha** almost personifies compassion as the Lord's inseparable companion in the rescue. The contrast is between those who can move after instruction and those whose incapacity is radical. The latter are not abandoned. Their very helplessness becomes the occasion for the Lord's direct guiding action.
+
+The four examples—aged person, suckling infant, dull person and blind person—cover different forms of incapacity: lack of bodily strength, immaturity, inability to understand and inability to see the path. The Lord compensates for all of them. Thus there is no independent human incapacity that can defeat the saving capacity of Mukunda.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+The previous verse showed that the Lord Himself seeks a pretext to save. Here His conduct is compared to that of one who awakens travellers and personally leads those who cannot travel unaided.
+
+**Word-by-word explanation**
+
+- **निगमवर्त्मनि — nigama-vartmani:** on the road laid down by the Veda, the path to the supreme good.
+- **निद्रायितान् जन्तून् — nidrāyitān jantūn:** creatures sleeping there through ignorance and negligence.
+- **चारुदर्शी — cāru-darśī:** O beautifully visible Lord; also, O One whose gracious sight is auspicious.
+- **प्रस्थानशक्ति-सहितान् — prasthāna-śakti-sahitān:** those who, once awakened, possess the ability to set out through the prescribed discipline.
+- **प्रतिबोध्य — pratibodhya:** awakening and instructing them through śāstra and ācāryas.
+- **जीर्ण — jīrṇa:** like an aged person without strength to walk.
+- **स्तनन्धय — stanandhaya:** like a nursing infant unable even to undertake the journey.
+- **जड — jaḍa:** like one lacking the ability to understand what must be done.
+- **अन्ध — andha:** like a blind person unable to discern the road.
+- **मुखान् इव अस्मान् — mukhān iva asmān:** us and others of these kinds, incapable of independently traversing the difficult way.
+- **नेतुम् — netum:** to lead and convey.
+- **दयया सह — dayayā saha:** together with Your compassion, which does not leave You.
+- **त्वम् यतसे — tvam yatase:** You Yourself make the effort.
+- **मुकुन्द — mukunda:** O giver of liberation!
+
+**Tātparya**
+
+Bhagavān does not merely publish a road and remain indifferent. He awakens those who can travel, and for those who cannot, He Himself becomes the conductor. Thus even the utterly incapable can attain the supreme state through His compassion. The verse prepares directly for the discussion of the alternative saving modes in the next verse.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> निद्रायितान् निगमवर्त्मनि चारुदर्शी  
+> प्रस्थानशक्तिसहितान् प्रतिबोध्य जन्तून् ।  
+> जीर्ण स्तनन्धयजडान्धमुखानिवास्मान्  
+> नेतुं मुकुन्द यतसे दयया सह त्वम् ॥ १५ ॥
+
+**हिन्दी अनुवाद**
+
+हे सुन्दर-दर्शन मुकुन्द! जीव वेदमार्ग पर मानो सोये पड़े हैं। जिनमें चल पड़ने की सामर्थ्य है उन्हें जगाकर आप मार्ग पर प्रवृत्त करते हैं; और हम जैसे—वृद्ध, दूध-पीते शिशु, जड़बुद्धि और अन्धे के समान स्वयं मार्ग चलने में असमर्थ—लोगों को आप अपनी दया के साथ स्वयं ले जाने का प्रयत्न करते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+वेद परम पुरुषार्थ का मार्ग बताता है, किन्तु संसार में जीव अज्ञान से उसी मार्ग पर सोये हुए हैं। कुछ जीव शास्त्र और आचार्य के द्वारा जगाये जाने पर कठिन साधनों को करने की क्षमता रखते हैं। अन्य वृद्ध, शिशु, जड़ अथवा अन्धे के समान हैं—मार्ग ज्ञात होने पर भी अपनी शक्ति से उसे पार नहीं कर सकते।
+
+यहीं भगवान् की दया विशेष रूप से प्रकट होती है। समर्थ को वे जगाते और साधन में लगाते हैं; असमर्थ को स्वयं ले जाते हैं। प्रपत्ति में यही मुख्य आश्वासन है कि कठिन साधन न कर सकने की अक्षमता भगवान् की रक्षणशक्ति को असमर्थ नहीं करती।
+
+> अहं स्मरामि मद्भक्तं नयामि परमां गतिम् ।
+>
+> “मैं अपने भक्त का स्मरण करता हूँ और उसे परमगति तक ले जाता हूँ।”
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**दयया सह** में करुणा को भगवान् की अविनाभाविनी सहचरी की तरह रखा गया है। वृद्ध में शारीरिक अशक्ति, शिशु में अपरिपक्वता, जड़ में विवेक-असमर्थता और अन्धे में मार्ग-दर्शन का अभाव—इन चारों से विभिन्न प्रकार की साधन-अक्षमता समझाई गयी है। भगवान् प्रत्येक कमी की पूर्ति स्वयं करते हैं।
+
+इसलिए जीव की कोई स्वतन्त्र अक्षमता ऐसी नहीं जो मुकुन्द की रक्षणसामर्थ्य पर सीमा लगा सके।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अवतारिका**
+
+पिछले श्लोक में बताया कि भगवान् स्वयं रक्षा का अवसर खोजते हैं। यहाँ उसे उस दयालु मार्गदर्शक के रूप में दिखाया गया है जो सोये यात्रियों को जगाता है और अशक्तों को स्वयं लक्ष्य तक पहुँचाता है।
+
+**प्रतिपद-अर्थ**
+
+- **निगमवर्त्मनि:** वेद द्वारा दिखाये गये परमगति के मार्ग पर।
+- **निद्रायितान् जन्तून्:** अज्ञान और प्रमाद से सोये हुए जीवों को।
+- **चारुदर्शी:** हे मनोहर दर्शन वाले, तथा कृपादृष्टि से देखने वाले प्रभो!
+- **प्रस्थानशक्ति-सहितान्:** जगाये जाने पर साधनमार्ग पर चलने की शक्ति रखने वालों को।
+- **प्रतिबोध्य:** शास्त्र और आचार्य द्वारा जगा और समझाकर।
+- **जीर्ण:** वृद्ध के समान चलने में अशक्त।
+- **स्तनन्धय:** दूध पीते बालक के समान स्वतन्त्र यात्रा में असमर्थ।
+- **जड:** समझने की शक्ति से रहित के समान।
+- **अन्ध:** मार्ग देखने में असमर्थ अन्धे के समान।
+- **मुखान् इव अस्मान्:** हम जैसे इन सब प्रकार की अक्षमता वाले जीवों को।
+- **नेतुम्:** स्वयं मार्ग दिखाकर लक्ष्य तक ले जाने के लिए।
+- **दयया सह:** अपनी करुणा के साथ।
+- **त्वम् यतसे:** आप स्वयं प्रयास करते हैं।
+- **मुकुन्द:** हे मोक्षदाता!
+
+**तात्पर्यम्**
+
+भगवान् केवल मार्ग बताकर अलग नहीं हो जाते। जो स्वयं साधन कर सकते हैं उन्हें जागृत करते हैं, और जो नहीं कर सकते उन्हें स्वयं ले चलते हैं। इस प्रकार अत्यन्त अकिञ्चन और अशक्त भी उनकी दया से परमगति पा सकता है। अगले श्लोक में इसी सिद्धान्त के आधार पर भक्ति, प्रपत्ति आदि विकल्पों का विवेचन होता है।
+
+---
 </details>
 </details>
 
@@ -1129,6 +3923,123 @@ When we have the rare opportunity to join in the divya Kaimkaryam of NithyArAdha
 तन्निष्ठ सं श्रय इतीव विकल्प्यमानम् ।  
 यं कं चिदेक मुपपादयता त्वयैव  
 त्रातास्तरन्त्यवसरे भविनो भवाब्धिम् ॥ 16 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Bhakti, or prapatti, or even the utterance of surrender, or refuge in one firmly established in these—by Yourself arranging any one of these, O Lord, embodied beings protected by You cross the ocean of becoming at the proper time.
+
+**Word-by-word explanation:** There are alternatives: bhakti; prapatti; the utterance expressive of taking refuge; or dependence upon a person who is firmly established in such surrender. By Your own grace You bring about one of these appropriate means for a soul. Thus protected by You, embodied beings cross the ocean of saṃsāra when the proper time arrives.
+
+The śruti teaches that Bhagavān himself is both the object to be attained and the one by whom attainment is brought about: “He whom this Self chooses, by him is the Self attained.” The Bhāṣyakāra explains that the person in whom unsurpassed love for Bhagavān arises is the one most beloved by Bhagavān. Whoever loves Bhagavān is in turn loved by Bhagavān. Pleased with such a person, the Lord causes him to adopt a suitable means and brings that undertaking to completion. Thus he is the one who induces the practice of either bhakti or prapatti.
+
+For one who undertakes bhakti-yoga, the compassionate Lord assists at points of incapacity throughout karma-yoga and the subsequent course up to the completion of upāsanā. He removes obstructive sin, increases sattva, and brings the chosen discipline to fruition. In this sense Bhagavān himself stands behind that upāya. For one who directly undertakes śaraṇāgati for mokṣa, Bhagavān himself occupies the place that would otherwise be filled by other means such as prolonged upāsanā and carries the process to its fruit. There is no path for us independent of him.
+
+The tradition therefore says in substance: “By bhakti or by supreme prapatti, O great sage, I am attained; there is no other way for those who desire service to Me.” In this way the compassionate Lord causes sentient beings to practice either bhakti or prapatti and astonishingly rescues them.
+
+The verse also accommodates the power of the very utterance of surrender and of refuge in Bhagavān's devotees. Even a sinner who truly utters words of taking refuge is embraced by the Lord's vow, “To one who has taken refuge even once and says ‘I am Yours,’ I grant fearlessness.” The protection of a true Bhāgavata likewise creates a saving relationship with Bhagavān. Thus, in differing conditions, Bhagavān provides the appropriate doorway and remains the real protector behind it. Those engaged in bhakti attain after the exhaustion of the relevant karma; independent prapannas attain according to the distinction between the intensely eager and the composed prapanna, but in every case the final crossing occurs by his protection.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> भक्तिः प्रपत्तिरथवा भगवंस्तदुक्तिः  
+> तन्निष्ठसंश्रय इतीव विकल्प्यमानम् ।  
+> यं कंचिदेकमुपपादयता त्वयैव  
+> त्रातास्तरन्त्यवसरे भविनो भवाब्धिम् ॥ १६ ॥
+
+**Translation**
+
+O Bhagavān! Bhakti, prapatti, the utterance of that surrender, or taking refuge in one who is established in it—whichever one of these is appropriately brought about by You—through that, embodied beings protected by You cross the ocean of becoming at the proper time.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse sets out the recognized modes by which the Lord brings a qualified soul to the saving means. **Bhakti** denotes the sustained discipline of bhakti-yoga. **Prapatti** denotes direct self-surrender. **Tad-ukti** is surrender performed through the prescribed utterance learned from an ācārya, and **tan-niṣṭha-saṃśraya** is dependence on one established in prapatti, especially the ācārya who undertakes the disciple's presentation to the Lord.
+
+The decisive expression is **tvayaiva upapādayatā**—it is You Yourself who bring about whichever saving course suits the person. The difference of procedure therefore does not compromise the Lord's primacy as saviour. At the end of embodied life, those whom He has thus protected cross **bhavābdhi**, the ocean of saṃsāra.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+Rāghavārya reads the verse as safeguarding both the diversity of śāstric upāyas and the unity of the ultimate protector. The alternatives are not independent powers standing beside Bhagavān. Their efficacy rests upon Him; He makes the chosen means possible, accepts it, and grants the promised fruit.
+
+In the prapatti tradition the wording also accommodates the well-known forms of niṣṭhā: self-performance, performance through the utterance taught by the teacher, and reliance upon the ācārya or a qualified Bhagavata. What varies is the human mode of recourse; what does not vary is the Lord who carries the protected soul across.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+After saying that the helpless are personally led by the compassionate Lord, the commentator explains the different ways in which a soul may be connected with the saving means.
+
+**Word-by-word explanation**
+
+- **भक्तिः:** bhakti-yoga, the prolonged contemplative means taught by śāstra.
+- **प्रपत्तिः:** direct surrender of oneself and one's burden to Bhagavān.
+- **तदुक्तिः:** the utterance expressive of such surrender, made as instructed by the ācārya.
+- **तन्निष्ठसंश्रयः:** taking refuge in one firmly established in that surrender, especially the ācārya.
+- **विकल्प्यमानम्:** spoken of as alternatives according to eligibility.
+- **यं कंचिदेकम्:** whichever single mode is suitable.
+- **त्वयैव उपपादयता:** brought into effect by You Yourself.
+- **त्राताः:** protected by You.
+- **अवसरे:** at the proper time, particularly the end of embodied life.
+- **भवाब्धिम् तरन्ति:** they cross the ocean of saṃsāra.
+
+**Tātparya**
+
+There is no contradiction between the several modes taught in the tradition. Different persons have different eligibility, but the Lord remains the inner cause of their success. For the incapable, prapatti and reliance upon the ācārya manifest His special accessibility.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> भक्तिः प्रपत्तिरथवा भगवंस्तदुक्तिः  
+> तन्निष्ठसंश्रय इतीव विकल्प्यमानम् ।  
+> यं कंचिदेकमुपपादयता त्वयैव  
+> त्रातास्तरन्त्यवसरे भविनो भवाब्धिम् ॥ १६ ॥
+
+**हिन्दी अनुवाद**
+
+हे भगवन्! भक्ति, प्रपत्ति, उस प्रपत्ति की उक्तिरूप अभिव्यक्ति, अथवा उसमें निष्ठित आचार्य का आश्रय—इनमें से जो एक साधन किसी जीव के लिए उचित हो, उसे भी आप ही सिद्ध करते हैं; और आपकी रक्षा प्राप्त जीव उचित समय पर भवसागर को पार कर जाते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+इस श्लोक में जीवों की भिन्न-भिन्न पात्रता के अनुसार मोक्षोपाय के विविध रूप बताये गये हैं। **भक्ति** दीर्घकालीन भक्ति-योग है। **प्रपत्ति** भगवान् में प्रत्यक्ष आत्मसमर्पण है। **तदुक्ति** आचार्य से उपदिष्ट वचनों द्वारा प्रपत्ति की अभिव्यक्ति है, और **तन्निष्ठसंश्रय** ऐसे आचार्य अथवा सिद्ध भक्त का आश्रय है जो उस प्रपत्ति में स्थित है और शिष्य को भगवान् के सम्मुख समर्पित करता है।
+
+मुख्य बात **त्वयैव उपपादयता** है—इनमें से कोई मार्ग स्वतन्त्र शक्ति से फल नहीं देता; भगवान् ही उसे योग्य बनाते, स्वीकार करते और अन्ततः जीव को पार कराते हैं।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+राघवार्य के अनुसार शास्त्र में उपाये अनेक दिखाई पड़ते हैं, परन्तु रक्षक एक ही है। भक्ति हो या प्रपत्ति, उनकी सिद्धि भगवान् पर आश्रित है। प्रपत्ति में स्वनिष्ठा, उक्तिनिष्ठा, आचार्यनिष्ठा आदि की विविधता इसी पात्रता-भेद से समझी जाती है।
+
+जीव की ओर से विधि बदल सकती है, किन्तु उसे भवसागर से पार कराने वाला भगवान् ही है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अवतारिका**
+
+पूर्व श्लोक में बताया गया कि अशक्त जीवों को भगवान् स्वयं ले जाते हैं। अब उन भिन्न प्रकारों का निर्देश है जिनसे जीव मोक्षोपाय से जुड़ सकता है।
+
+**प्रतिपद-अर्थ**
+
+- **भक्तिः:** दीर्घकाल तक किया जाने वाला भक्ति-योग।
+- **प्रपत्तिः:** भगवान् में प्रत्यक्ष शरणागति और भारसमर्पण।
+- **तदुक्तिः:** आचार्य द्वारा सिखाये गये वचनों के अनुसार प्रपत्ति का उच्चारण।
+- **तन्निष्ठसंश्रयः:** प्रपत्ति में स्थित आचार्य या योग्य भगवद्भक्त का आश्रय।
+- **विकल्प्यमानम्:** पात्रता के अनुसार विकल्परूप से कहा गया।
+- **यं कंचिदेकम्:** जो एक विधि उस जीव के लिए उचित हो।
+- **त्वयैव उपपादयता:** उसे भी आप ही सिद्ध और फलवती बनाते हैं।
+- **त्राताः:** आपकी रक्षा प्राप्त जीव।
+- **भवाब्धिं तरन्ति:** संसार-सागर से पार हो जाते हैं।
+
+**तात्पर्यम्**
+
+उपायों में भेद होने पर भी अन्तिम आश्रय भगवान् ही हैं। विशेषतः अशक्त जीव के लिए प्रपत्ति और आचार्याश्रय भगवान् की सहज उपलब्धता को प्रकट करते हैं।
+
+---
 </details>
 </details>
 
@@ -1214,6 +4125,110 @@ and “anaga janamabhi:” (blemishless avathArams, which has nothing to do with
 आत्मीय रक्षण विपक्षविनाशनार्थैः  
 सं स्थापयस्यनघ जन्मभिराद्य धर्मम् ॥ 17 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Sinless One, by diverse births that are genuine, non-material, never abandon Your own nature, and arise freely through Your divine sport, You establish the primordial dharma—for the protection of Your own and the destruction of their opponents.
+
+**Word-by-word explanation:** Your avatāras are of many kinds, but they are not deceptive or unreal. They are made of a non-material divine body and never involve abandonment of Your essential nature. They arise solely from Your own will and play. Their purpose is to protect those who belong to You and to destroy those opposed to them. By such births You restore the ancient and eternal dharma.
+
+The previous verses contemplated the Lord's protection in his transcendent, vyūha, and indwelling modes. Here the protection accomplished through avatāra is praised. Bhagavān assumes forms resembling the beings among whom he appears, so that his compassion may become directly visible and faith may arise in them. The Gītā declares: “Whenever there is decline of dharma and rise of adharma, I manifest Myself; for protecting the good, destroying the wicked, and establishing dharma, I come into being age after age.” Though unborn, he freely appears in many forms. His avatāra is not forced by karma; it is the expression of his own resolve, meant to delight intimate devotees and preserve the order of dharma.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> नानाविधैरकपटैरजहत्स्वभावैः  
+> अप्राकृतैर्निजविहारवशेन सिद्धैः ।  
+> आत्मीयरक्षणविपक्षविनाशनार्थैः  
+> संस्थापयस्यनघ जन्मभिराद्यधर्मम् ॥ १७ ॥
+
+**Translation**
+
+O sinless Lord! By births of many kinds, genuine and without deception, in which You never abandon Your own nature, which are non-material and arise by Your own free sport, and which are for protecting Your own and destroying their enemies, You re-establish the primordial dharma.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+This verse gathers the principal truths of **avatāra-rahasya**. The Lord's incarnations are many in form; they are real, not magical counterfeits; in them He does not lose His divine nature or auspicious qualities; His bodies are not products of ordinary prakṛti; and His descent is not compelled by karma, but proceeds from His free will.
+
+The purposes are likewise stated: protection of those who belong to Him, removal of hostile forces, and restoration of dharma. Thus His 'birth' must never be assimilated to the karmically compelled birth of bound souls.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The commentator stresses **ajahat-svabhāva**: even when the Lord appears as fish, tortoise, man, prince, cowherd, or in another form, omniscience, lordship, purity and His other natural excellences are not diminished. **Aprākṛta** excludes the defects inseparable from ordinary material bodies.
+
+**Nija-vihāra-vaśena siddhaiḥ** makes His freedom explicit. Incarnation is līlā and compassion, not bondage. Therefore the devotee may safely take every authentic avatāra as the same Supreme Person who is the refuge of all.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+Having shown the ways by which He saves individual souls, the verse now explains why the Supreme Himself descends into the world.
+
+**Explanation**
+
+- **नानाविधैः जन्मभिः:** through many incarnations such as Matsya, Kūrma, Rāma and Kṛṣṇa.
+- **अकपटैः:** real, not deceptive appearances.
+- **अजहत्स्वभावैः:** without surrendering His essential divine nature.
+- **अप्राकृतैः:** with bodies not composed of ordinary karmic matter.
+- **निजविहारवशेन सिद्धैः:** manifested solely by His own will and sport.
+- **आत्मीय-रक्षण:** for protecting those who are His own.
+- **विपक्ष-विनाशनार्थैः:** for destroying what opposes them and dharma.
+- **आद्यधर्मं संस्थापयसि:** You restore the eternal dharma.
+
+**Tātparya**
+
+The avatāra is an act of sovereign compassion. The Lord does not become a bound jīva by entering history; rather, without loss of transcendence, He makes Himself accessible and performs the protection of His dependants.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> नानाविधैरकपटैरजहत्स्वभावैः  
+> अप्राकृतैर्निजविहारवशेन सिद्धैः ।  
+> आत्मीयरक्षणविपक्षविनाशनार्थैः  
+> संस्थापयस्यनघ जन्मभिराद्यधर्मम् ॥ १७ ॥
+
+**हिन्दी अनुवाद**
+
+हे निष्पाप प्रभो! अनेक प्रकार के, वास्तविक, अपने स्वभाव को कभी न छोड़ने वाले, अप्राकृत, केवल अपने स्वेच्छाविहार से प्रकट हुए, अपने भक्तों की रक्षा और उनके विरोधियों के विनाश के लिए किये गये अवतारों द्वारा आप सनातन धर्म को पुनः स्थापित करते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यहाँ **अवतार-रहस्य** के प्रधान तत्त्व एकत्र हैं। भगवान् के अवतार अनेक रूपों में होते हैं; वे मिथ्या या मायिक अभिनय नहीं; उनमें भगवान् अपने ज्ञान, शक्ति, ऐश्वर्य आदि स्वाभाविक गुण नहीं खोते; उनका शरीर साधारण कर्मजन्य प्रकृतिदेह नहीं; और उनका जन्म कर्मवश नहीं, बल्कि स्वतन्त्र सङ्कल्प से होता है।
+
+उनका उद्देश्य अपने जनों की रक्षा, प्रतिकूल शक्तियों का विनाश और धर्म-स्थापना है। अतः भगवान् का “जन्म” बद्धजीव के जन्म जैसा नहीं समझना चाहिए।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**अजहत्स्वभाव** का अर्थ है कि मत्स्य, कूर्म, राम, कृष्ण आदि किसी भी रूप में वे अपनी दिव्यता नहीं त्यागते। **अप्राकृत** यह बताता है कि उनका दिव्य विग्रह रजस्-तमस् से दूषित भौतिक शरीर नहीं है।
+
+**निजविहारवशेन सिद्धैः** उनकी पूर्ण स्वतन्त्रता दिखाता है—अवतार लीला और दया है, कर्मबन्धन नहीं।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**प्रतिपद-अर्थ**
+
+- **नानाविधैः जन्मभिः:** मत्स्य, कूर्म, राम, कृष्ण आदि अनेक अवतारों से।
+- **अकपटैः:** वास्तव में प्रकट हुए, छलमात्र नहीं।
+- **अजहत्स्वभावैः:** अपने परम दिव्य स्वभाव को न छोड़ते हुए।
+- **अप्राकृतैः:** साधारण प्रकृतिजन्य शरीर से रहित।
+- **निजविहारवशेन:** अपनी इच्छा और लीला से।
+- **आत्मीय-रक्षण:** अपने भक्तों की रक्षा के लिए।
+- **विपक्ष-विनाशनार्थैः:** उनके विरोधियों का नाश करने के लिए।
+- **आद्यधर्मं संस्थापयसि:** सनातन धर्म की स्थापना करते हैं।
+
+**तात्पर्यम्**
+
+अवतार भगवान् की स्वतन्त्र करुणा है। वे संसार में आते हैं, पर संसारधर्म से बँधते नहीं।
+
+---
+</details>
 </details>
 
 
@@ -1277,6 +4292,111 @@ Swamy Desikan salutes this souseelya guNam of Lord DhIpa PrakAsan magnificently 
 नीरन्ध्रमाश्रयसि नीचजनान् तथाऽपि  
 शीलेन हन्त शिशिरोपवनेश्वर त्वम् ॥ 18 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Every station, low or high, is deeply submerged even in the droplets of the ocean of Your greatness. Yet, O Lord of the cool grove, by Your *sauśīlya* You closely associate even with lowly people. Ah, how astonishing!
+
+**Word-by-word explanation:** All positions—from the lowest creature up through exalted beings such as Brahmā and Rudra—are overwhelmed even by a mere spray from the boundless ocean of Your greatness. Nevertheless You, whose majesty is beyond measure, enter into intimate association with simple and lowly persons. This astonishing mingling of the supremely exalted with the humble is Your *sauśīlya*.
+
+This verse praises the *sauśīlya* displayed in the avatāras. The greatness of Bhagavān is immeasurable; Ācārya Yāmuna and the other masters describe it as an unfathomable ocean. Yet the universal refuge himself behaves as though he were in need of companionship and support from ordinary beings. As Rāma he befriended Guha, sought Sugrīva, addressed simple forest-dwellers with affection, honored elders, and moved among men without making them conscious of the infinite distance between their status and his own.
+
+*Sauśīlya* is precisely this: although supremely great, he mingles freely and intimately with those of low station in such a way that they feel no embarrassment or fear, while he himself never displays contempt or superiority. Rāma's affectionate relation with the Niṣāda king Guha is a celebrated example. Thus his majesty and his accessibility coexist without contradiction.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> निम्नोन्नतानि निखिलानि पदानि गाढं  
+> मज्जन्ति ते महिमसागरशीकरेषु ।  
+> नीरन्ध्रमाश्रयसि नीचजनांस्तथापि  
+> शीलेन हन्त शिशिरोपवनेश्वर त्वम् ॥ १८ ॥
+
+**Translation**
+
+All stations, low and high, are completely submerged even in the spray of the ocean of Your greatness. Yet, O Lord of the cool grove, astonishingly, by Your gracious **śīla** You enter into intimate association even with lowly people.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The immeasurable distance between the Supreme Lord and all created ranks is first established. Even Brahmā and the highest gods, no less than humble mortals, are insignificant before the ocean of His majesty. Against that background, His **sauśīlya** becomes all the more wonderful.
+
+Sauśīlya is the disposition by which one of unsurpassable greatness freely mingles with the lowly without self-consciousness or contempt. The expression **hanta** marks wonder: majesty would justify distance, yet His nature produces nearness.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The Lord's greatness does not make Him inaccessible. On the contrary, greatness joined with sauśīlya is precisely what makes His descent and intimacy spiritually meaningful. He does not merely tolerate the lowly from afar; **nīrandhram āśrayasi** suggests close, gapless association.
+
+This quality is one of the grounds of confidence in surrender: the prapanna need not fear that low status, ignorance, or former conduct will prevent the Supreme from accepting personal relationship.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+The preceding verse spoke of His descents. Here the commentator points to the divine quality revealed through them—sauśīlya.
+
+**Explanation**
+
+- **निम्नोन्नतानि पदानि:** every rank, from the lowest to the highest.
+- **महिम-सागर-शीकरेषु मज्जन्ति:** all are overwhelmed even by droplets from the ocean of Your greatness.
+- **तथापि:** even so.
+- **नीचजनान्:** people of low station and little qualification.
+- **नीरन्ध्रम् आश्रयसि:** You associate with them intimately, leaving no gap.
+- **शीलेन:** because of Your incomparable sauśīlya.
+- **हन्त:** what a wonder!
+- **शिशिरोपवनेश्वर:** O Lord of the cool grove, Tiruttaṅkā.
+
+**Tātparya**
+
+His supremacy and His accessibility are not opposed. The more His height is understood, the more astonishing His intimacy with the lowly becomes.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> निम्नोन्नतानि निखिलानि पदानि गाढं  
+> मज्जन्ति ते महिमसागरशीकरेषु ।  
+> नीरन्ध्रमाश्रयसि नीचजनांस्तथापि  
+> शीलेन हन्त शिशिरोपवनेश्वर त्वम् ॥ १८ ॥
+
+**हिन्दी अनुवाद**
+
+निम्न से उच्च तक सभी पद आपके महिमा-सागर की केवल छींटों में ही डूब जाते हैं; फिर भी, हे शिशिरोपवन के ईश्वर! आश्चर्य है कि अपने सौशील्य से आप अत्यन्त निम्न जनों से भी बिना दूरी के घनिष्ठ सम्बन्ध स्वीकार करते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+पहले भगवान् की अगाध महिमा स्थापित की गयी है—ब्रह्मा से लेकर साधारण जीव तक सभी उनकी महत्ता की तुलना में अत्यल्प हैं। इसी के बाद उनका **सौशील्य** और अधिक अद्भुत प्रतीत होता है।
+
+सौशील्य वह गुण है जिसके द्वारा परम महान् बिना अहङ्कार और तिरस्कार के अत्यन्त छोटे जीव के साथ भी सहजता से मिलते हैं। **हन्त** इसी विस्मय को व्यक्त करता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+भगवान् की महिमा उन्हें दूर नहीं करती; महिमा के साथ सौशील्य ही अवतारों को अर्थ देता है। वे केवल दूर से दया नहीं करते, बल्कि जीव को अपने निकट लाते हैं।
+
+इससे प्रपन्न को विश्वास होता है कि उसकी अल्पता भगवान् की स्वीकृति में बाधा नहीं।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**प्रतिपद-अर्थ**
+
+- **निम्नोन्नतानि पदानि:** छोटे से बड़े तक सभी लौकिक और दैविक पद।
+- **महिमसागरशीकरेषु मज्जन्ति:** आपकी महिमा-सागर की बून्दों में ही दब जाते हैं।
+- **तथापि:** ऐसा होते हुए भी।
+- **नीचजनान्:** अल्प पात्रता और निम्न स्थिति वाले लोगों को।
+- **नीरन्ध्रम् आश्रयसि:** आप उनसे बिना दूरी के निकट सम्बन्ध करते हैं।
+- **शीलेन:** अपने सौशील्य-गुण के कारण।
+- **हन्त:** कितना आश्चर्य!
+
+**तात्पर्यम्**
+
+भगवान् की परम महत्ता और उनकी सहज निकटता एक-दूसरे के विरोधी नहीं हैं; यही सौशील्य का चमत्कार है।
+
+---
+</details>
 </details>
 
 
@@ -1336,6 +4456,102 @@ Brahma-RudrAdhikaLs are sEshans to SrIman NaarAyaNan. He is the antharAthmA (ind
 स्वोक्त्यम्बरीष भय शाप मुखैश्च शम्भुं  
 त्वन्निघ्नमीक्षितवतामिह कः शरण्यः ॥ 19 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> The incidents of Kāśī, Vṛka, Andhaka, the bow, Bāṇa, the Gaṅgā, Rudra's birth and naming, the dialogues, and other accounts; Śambhu's own words; the episode of Ambarīṣa, fear, curses, and the like—all show Śambhu to be dependent upon You. For those who have seen these, who else here can be the refuge?
+
+**Word-by-word explanation:** The verse gathers a series of Itihāsa- and Purāṇa-based episodes: the destruction connected with Kāśī; the episode of Vṛka or Bhasmāsura; Andhaka; the story of the Vaiṣṇava bow; Bāṇāsura; the descent of the Gaṅgā; Rudra's origin, his very name, and dialogues concerning him; Rudra's own declarations; events associated with Ambarīṣa, fear and deliverance; curses and related episodes. In all of these Śambhu is shown as dependent upon the Supreme Lord in existence, preservation, power, and action. For one who understands these testimonies, who apart from Nārāyaṇa could be the ultimate refuge?
+
+An objection may be raised from avatāra narratives in which Rāma or Kṛṣṇa appears to honor Śiva, establish a liṅga, go to Kailāsa, or perform acts that resemble worship of another deity. The answer is that the Veda, Upaniṣads, Itihāsas, and Purāṇas consistently establish Śrīman Nārāyaṇa as the Supreme Reality, while Brahmā, Rudra, and all others are dependent upon him. Upaniṣadic words such as *Sat*, *Ātman*, *Ākāśa*, *Prāṇa*, *Jyotis*, and *Puruṣa*, when interpreted in their highest and final purport, refer to Nārāyaṇa, the cause of causes, protector, controller, and inner Self of all.
+
+Therefore acts of honor shown to Rudra within the Lord's avatāras are divine play enacted within worldly and scriptural convention; they do not diminish Nārāyaṇa's universal *śeṣitva* and supremacy. The many narratives alluded to in the verse themselves demonstrate that Rudra's power, protection, and very functioning depend upon the Supreme. The purport is not to disparage a revered deity, but to establish the sole ultimate refuge required by śaraṇāgati.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> काशीवृकान्धकशरासनबाणगङ्गा-  
+> संभूतिनामकृतिसंवदनाद्युदन्तैः ।  
+> स्वोक्त्यम्बरीषभयशापमुखैश्च शम्भुं  
+> तन्निघ्नमीक्षितवतामिह कः शरण्यः ॥ १९ ॥
+
+**Translation**
+
+For those who have understood, from the well-known episodes concerning Kāśī, Vṛka, Andhaka, the bow and arrow, the origin of Gaṅgā, names and deeds, and also from the incidents beginning with the fear and curse connected with Ambarīṣa, that Śambhu is dependent upon You—who here other than You can be the refuge?
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse strings together Purāṇic and Itihāsa episodes traditionally used to establish the final dependence of other deities upon Nārāyaṇa. The exact narrative references are compressed into single words. Their common purpose is not to deny honour to those deities, but to establish the hierarchy required for choosing the **ultimate śaraṇya**.
+
+**[Editorial note: several individual story-identifications in the old Grantha commentary are difficult to recover securely from the scan. They are therefore not expanded here beyond what the printed verse itself safely supports.]** The conclusion is clear: where liberation and unconditional refuge are concerned, the dependent cannot replace the independent Lord.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+Rāghavārya reads the cluster of episodes as cumulative evidence. Śambhu's greatness within the cosmic order is admitted, but the narratives reveal occasions of fear, limitation, receiving power, or dependence. Such dependence is incompatible with being the final, unconditioned refuge of all beings.
+
+Thus **kaḥ śaraṇyaḥ?** is rhetorical: once the scriptural hierarchy is understood, the seeker of mokṣa turns exclusively to the Supreme Nārāyaṇa.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+After praising the Lord's sauśīlya, the commentary establishes His unique supremacy as the One fit to be taken as final refuge.
+
+**Explanation**
+
+The verse recalls a series of traditional narratives involving Kāśī, Vṛkāsura, Andhaka and other episodes, together with the Ambarīṣa cycle. Their shared import is that the powers of other deities operate within an order ultimately governed by the Supreme Lord.
+
+- **शम्भुं तन्निघ्नम्:** Śambhu as dependent upon Him in the relevant sense.
+- **ईक्षितवताम्:** for those who have discerned this from the traditional narratives.
+- **इह कः शरण्यः:** who else, then, can be the final refuge here?
+
+**Tātparya**
+
+The verse concerns the choice of an ultimate saviour, not ordinary reverence. The one sought for mokṣa must be absolutely independent and capable of granting the final goal.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> काशीवृकान्धकशरासनबाणगङ्गा-  
+> संभूतिनामकृतिसंवदनाद्युदन्तैः ।  
+> स्वोक्त्यम्बरीषभयशापमुखैश्च शम्भुं  
+> तन्निघ्नमीक्षितवतामिह कः शरण्यः ॥ १९ ॥
+
+**हिन्दी अनुवाद**
+
+काशी, वृक, अन्धक, धनुष-बाण, गङ्गा की उत्पत्ति, नाम-कार्य आदि से सम्बन्धित प्रसिद्ध घटनाओं तथा अम्बरीष-सम्बन्धी भय और शापादि प्रसङ्गों से जिन्होंने यह जाना कि शम्भु भी आप पर आश्रित हैं—उनके लिए इस संसार में आपके अतिरिक्त कौन परम शरण्य हो सकता है?
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+श्लोक अनेक पुराण-इतिहास प्रसङ्गों को संक्षिप्त शब्दों में स्मरण कराता है। इनका प्रयोजन अन्य देवताओं का अपमान नहीं, बल्कि **परम शरण्य** का निर्णय है। मोक्षदाता वह होना चाहिए जो स्वयं किसी अन्य पर निर्भर न हो।
+
+**[सम्पादकीय टिप्पणी: पुराने ग्रन्थ-लिपि वाले व्याख्यान में दिये गये कुछ विशिष्ट कथा-सन्दर्भ स्कैन से निश्चयपूर्वक पढ़े नहीं जा सके; अतः उन्हें अनुमान से विस्तार नहीं दिया गया है।]**
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+राघवार्य इन प्रसङ्गों को सामूहिक प्रमाण के रूप में लेते हैं। शम्भु आदि देवताओं की महिमा अपने स्थान पर है, परन्तु शास्त्र उनमें भी परतन्त्रता दिखाता है। मोक्ष के परम आश्रय के लिए पूर्ण स्वातन्त्र्य आवश्यक है।
+
+अतः **कः शरण्यः?** का उत्तर स्वयंसिद्ध है—नारायण ही।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अवतारिका**
+
+सौशील्य की स्तुति के पश्चात् अब भगवान् की अद्वितीय सर्वोच्चता स्थापित की जाती है।
+
+**तात्पर्यम्**
+
+विभिन्न प्रसिद्ध कथाओं से यह दिखता है कि अन्य देवशक्तियाँ भी परमेश्वर द्वारा नियन्त्रित विश्व-व्यवस्था के भीतर कार्य करती हैं। इसलिए मोक्ष और अन्तिम शरण के विषय में परम स्वतन्त्र भगवान् ही आश्रय हैं।
+
+---
+</details>
 </details>
 
 
@@ -1381,6 +4597,108 @@ Oh Merciful Lord! You make these blessed souls fit to engage joyously in Your ka
 सं प्राप्त सद्गुरु तनोः समये दयाळोः  
 आत्मावधिर्भवति सं स्कृतधीः क्षणं ते ॥ 20 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> “Where is that all-pervading Lord, and where are we?”—beings frightened by the thought of approaching Him are, in a moment, made fit for Your service when, O Compassionate One, at the proper time You assume the body of a true Guru. Their instructed understanding then extends even to realization of the Self.
+
+**Word-by-word explanation:** Souls think, “How immeasurably great is that all-pervading Lord, and how small and unqualified are we?” and shrink from approaching him. At the appropriate time, the compassionate Lord appears in the form of a genuine Guru. Through instruction, those same beings are quickly made fit to follow and serve him; their understanding is educated all the way to knowledge of the true self and its relation to Bhagavān.
+
+Bhagavān does not protect only through avatāra. He also stands in the form of the Guru and carries out the work of rescue. For a sentient being to attain liberation, refuge in an Ācārya is a principal cause. The tradition praises the greatness of the teacher by recalling that even sinners and persons of low condition have become liberated through possessing an Ācārya; therefore one should be a person “with an Ācārya.” The work of uplift that is not accomplished merely by seeing an avatāra is accomplished through the mouth of the Ācārya.
+
+In beings whose minds have turned away from Govinda, the Ācāryas produce discrimination by teaching śāstra. This too is a mode of Bhagavān's protection. The Supreme is infinitely great, difficult for the finite mind to grasp, and therefore capable of producing fear in one conscious of one's own littleness. Out of compassion he becomes approachable as the teacher. The Ācārya reveals the relation between self and Lord—Master and servant, Śeṣin and śeṣa—and instructs the disciple in the service appropriate to that relation. Thus the disciple learns to pray in the spirit: “Apart from You I have no Lord; O Bhagavān, protect me.” The Ācārya is therefore understood as a manifestation or instrument of Hari's saving grace, transmitting a teaching that is scriptural, traditional, and free from doubt and error.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> क्वासौ विभुः क्व वयमित्युपसत्तिभीतान्  
+> जन्तून् क्षणात् त्वदनुवृत्तिषु योग्ययन्ती ।  
+> संप्राप्तसद्गुरुतनोः समये दयालोः  
+> आत्मावधिर्भवति शिक्षितधीः क्षणं ते ॥ २० ॥
+
+**Translation**
+
+Thinking, “Where is that all-pervading Lord, and where are we?”, creatures are afraid to approach. Yet Your compassion, having assumed the body of a true guru, makes them in an instant fit for conduct directed toward You. Through the teacher's instruction, O Compassionate One, the disciple's understanding becomes ordered toward You for the whole span of life.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The soul may be deterred by the contrast between divine greatness and its own littleness. The Lord answers this fear by becoming accessible through the **sad-guru**. The ācārya is thus an instrument of divine compassion, not merely an intellectual instructor.
+
+Through instruction, correction and personal example, the guru makes the disciple fit for **tad-anvṛtti**, a life oriented to the Lord's will. The phrase extending to the limit of the self/life indicates that such instruction is not a momentary lesson but establishes a lifelong disposition of service.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The commentator emphasizes that the teacher's salvific role derives from Bhagavān. It is the Lord's dayā that becomes concretely available as an ācārya. Therefore reverence toward the guru is inseparable from gratitude to the Lord.
+
+The frightened distance expressed by “Where is He, where are we?” is overcome not by diminishing God's greatness, but by His voluntarily descending into a relation in which teaching and surrender become possible.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+A doubt arises: if the Lord is so transcendent, how can a small and fault-filled jīva approach Him? The answer is the ācārya.
+
+**Explanation**
+
+- **क्व असौ विभुः, क्व वयम्:** where is the omnipotent Lord, and where are insignificant beings like us?
+- **उपसत्ति-भीतान्:** frightened to approach Him.
+- **संप्राप्त-सद्गुरु-तनोः:** when His compassion reaches them in the embodied form of a true ācārya.
+- **त्वदनुवृत्तिषु योग्ययन्ती:** it makes them fit for conduct pleasing to You.
+- **शिक्षितधीः:** their understanding is trained by instruction.
+- **आत्मावधिः:** lasting throughout life, up to the end of embodied existence.
+
+**Tātparya**
+
+The ācārya bridges the apparent distance between the Supreme and the helpless soul. His teaching is itself one of the forms taken by divine dayā.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> क्वासौ विभुः क्व वयमित्युपसत्तिभीतान्  
+> जन्तून् क्षणात् त्वदनुवृत्तिषु योग्ययन्ती ।  
+> संप्राप्तसद्गुरुतनोः समये दयालोः  
+> आत्मावधिर्भवति शिक्षितधीः क्षणं ते ॥ २० ॥
+
+**हिन्दी अनुवाद**
+
+“कहाँ वह सर्वशक्तिमान् प्रभु और कहाँ हम?”—ऐसा सोचकर जो जीव निकट आने से भयभीत होते हैं, आपकी दया सद्गुरु का शरीर धारण करके उन्हें क्षणमात्र में आपकी अनुवृत्ति के योग्य बनाती है; और उस गुरु से शिक्षित बुद्धि जीवनपर्यन्त आपकी ओर नियोजित हो जाती है।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+जीव अपनी लघुता और भगवान् की महिमा देखकर संकोच करता है। इस दूरी को भगवान् **सद्गुरु** के माध्यम से मिटाते हैं। आचार्य केवल ज्ञान देने वाला शिक्षक नहीं, भगवान् की दया का मूर्त साधन है।
+
+उसके उपदेश, अनुशासन और आचरण से शिष्य भगवान् के अनुकूल जीवन के योग्य बनता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+आचार्य की रक्षक भूमिका भगवान् से पृथक नहीं है। भगवान् की करुणा ही आचार्यरूप से उपलब्ध होती है। इसलिए गुरु-भक्ति अन्ततः भगवद्-कृपा के प्रति कृतज्ञता है।
+
+भगवान् की महानता घटाकर जीव को निकट नहीं लाया जाता; स्वयं भगवान् आचार्यरूप व्यवस्था बनाकर निकटता देते हैं।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**प्रतिपद-अर्थ**
+
+- **क्व असौ विभुः, क्व वयम्:** कहाँ परम महान् प्रभु और कहाँ हम अल्प जीव।
+- **उपसत्ति-भीतान्:** समीप जाने से भयभीत।
+- **सद्गुरुतनोः:** सद्गुरु के शरीर/रूप में प्रकट हुई दया।
+- **त्वदनुवृत्तिषु योग्ययन्ती:** आपकी इच्छा के अनुकूल आचरण के योग्य बनाती है।
+- **शिक्षितधीः:** गुरु-उपदेश से शिक्षित बुद्धि।
+- **आत्मावधिः:** देहावसान तक उस शिक्षा में स्थिर।
+
+**तात्पर्यम्**
+
+आचार्य भगवान् और जीव के बीच कृपामय सेतु है।
+
+---
+</details>
 </details>
 
 
@@ -1425,6 +4743,122 @@ That prepares them to engage in Bhakthi yOgam. They perform [[P79]] different Aa
 सन्तो जितासनतया स्ववशासु वर्गाः ।  
 प्रत्याहृतेन्द्रिय गणाः स्थिर धारणास्त्वां  
 ध्यात्वा समाधि युगळेन विलोकयन्ति ॥ 21 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Having made their minds fit by the yamas and niyamas, the saints master their postures and bring the inner functions under control. With the senses withdrawn and concentration made firm, they meditate upon You and behold You through the twofold samādhi.
+
+**Word-by-word explanation:** Through the disciplines called *yama* and *niyama* the practitioner makes the mind fit. Having conquered the bodily postures, he controls the vital and internal functions. He withdraws the group of senses from their objects, establishes steady *dhāraṇā*, meditates upon the Lord, and through the two kinds of samādhi reaches contemplative vision.
+
+This verse describes the classical discipline of yoga. Even the bliss of a yogin's samādhi reaches fulfillment only under refuge in Bhagavān. Those who worship the Cause of the universe and receive his grace are the ones who pass beyond saṃsāra and obtain eternal service. The śruti teaches in substance: “Knowing Him thus, one becomes immortal here.”
+
+The limbs of yoga are then explained. *Yama* is described in an expanded tenfold enumeration as ahiṃsā, truthfulness, non-stealing, brahmacarya, restraint, straightforwardness, patience, firmness, moderation in food, and purity. The *Yoga-sūtra* gives the familiar five: ahiṃsā, satya, asteya, brahmacarya, and aparigraha.
+
+*Niyama* is likewise explained as including austerity, contentment, faith in scripture, giving, worship of Īśvara, hearing established doctrine, modesty, right intention, japa, and vrata. The *Yoga-sūtra* lists purity, contentment, austerity, svādhyāya, and devotion to Īśvara.
+
+Āsana means a stable bodily posture. Texts such as the *Yoga-yājñavalkya* enumerate postures including svastika, gomukha, padma, vīra, siṃha, bhadra, mukta, and mayūra; the *Yoga-sūtra* characterizes āsana simply as “steady and comfortable.”
+
+Prāṇāyāma is regulation of the movement of breath and the vital airs. The *Yoga-sūtra* defines it as the interruption or regulation of inhalation and exhalation once posture has been established.
+
+Pratyāhāra is the withdrawal of the senses from their respective objects, so that they follow the mind rather than wandering outward. It is the deliberate recollection of the roaming senses.
+
+Dhāraṇā is fixing the mind on a definite locus, here in connection with contemplation of the self and the Lord. The *Yoga-sūtra* defines it as binding the mind to a place.
+
+Dhyāna is the uninterrupted flow of one cognition toward the chosen object. It includes clear mental contemplation of the self and, according to the particular practice, meditation upon Bhagavān with his nature, form, qualities, and glories.
+
+Samādhi is the culmination in which the inner self becomes firmly established in the Supreme Self as the object of contemplation. The commentary describes it as “the abiding of the individual self in Brahman.” The twofold samādhi referred to in the verse is explained in terms of meditation with a supporting form (*sālambana*) and the more inward mode that does not depend upon external support.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> योग्यं यमैश्च नियमैश्च विधाय चित्तं  
+> सन्तो जितासनतया स्ववशासुवर्गाः ।  
+> प्रत्याहृतेन्द्रियगणाः स्थिरधारणास्त्वां  
+> ध्यात्वा समाधियुगलेन विलोकयन्ति ॥ २१ ॥
+
+**Translation**
+
+The saints make the mind fit through yama and niyama; mastering posture, bringing the vital functions under control, withdrawing the group of senses, and possessing steady concentration, they meditate upon You and behold You through the twofold consummation of meditation and samādhi.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+This is the disciplined path of yoga as employed within bhakti-yoga. The sequence is intentional: ethical restraint, positive observance, mastery of posture, control of the vital functions, withdrawal of the senses, steady fixation, meditation and samādhi.
+
+The point is to show the rigor and sustained preparation required by this path. It is a genuine means for those qualified for it, but its difficulty prepares the contrast with prapatti in the succeeding verses.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+Rāghavārya interprets the limbs not as an autonomous non-theistic yoga but as disciplines culminating in contemplation of the Supreme Lord. Every preceding limb serves the steady vision expressed by **tvāṃ dhyātvā ... vilokayanti**.
+
+The verse therefore honours bhakti-yoga while also revealing why it cannot be the practical recourse of every bound soul.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **यम:** non-injury, truthfulness, continence and allied restraints.
+- **नियम:** purity, contentment, observance and allied disciplines.
+- **जितासनता:** mastery of prescribed posture.
+- **स्ववशासुवर्गाः:** bringing the vital functions, especially breath, under control.
+- **प्रत्याहृत-इन्द्रिय-गणाः:** withdrawing the senses from their objects.
+- **स्थिरधारणाः:** steady fixation of mind.
+- **ध्यात्वा:** meditating continuously on the Lord.
+- **समाधि:** culminating absorption in that contemplation.
+
+**Tātparya**
+
+Bhakti-yoga is a noble and scripturally valid path, but it demands long preparation, steadiness and capacity. This forms the background for Deśika's praise of the easier saving means of prapatti.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> योग्यं यमैश्च नियमैश्च विधाय चित्तं  
+> सन्तो जितासनतया स्ववशासुवर्गाः ।  
+> प्रत्याहृतेन्द्रियगणाः स्थिरधारणास्त्वां  
+> ध्यात्वा समाधियुगलेन विलोकयन्ति ॥ २१ ॥
+
+**हिन्दी अनुवाद**
+
+सन्तजन यम और नियम से चित्त को योग्य बनाकर, आसन को जीतकर, प्राणों को वश में करके, इन्द्रियों को विषयों से हटाकर और स्थिर धारणा प्राप्त करके आपका ध्यान करते हैं तथा ध्यान-समाधि की परिपक्व अवस्था में आपका साक्षात्कार करते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यह भक्ति-योग के अन्तर्गत योग-अनुशासन की क्रमबद्धता है—यम, नियम, आसन, प्राणनियमन, प्रत्याहार, धारणा, ध्यान और समाधि। इन सबका लक्ष्य भगवान् ही हैं।
+
+श्लोक इस मार्ग की वास्तविक महिमा के साथ उसकी कठिनता भी दिखाता है; यही आगे प्रपत्ति की सरलता को समझने का आधार बनता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+यह योग निरिश्वर या स्वतन्त्र साधना नहीं; हर अङ्ग भगवान् के ध्यान की तैयारी है। अन्तिम वाक्य **त्वां ध्यात्वा ... विलोकयन्ति** यही स्पष्ट करता है।
+
+भक्ति-योग श्रेष्ठ है, पर सभी जीव उसकी दीर्घ और कठोर साधना के अधिकारी नहीं।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अङ्ग**
+
+- **यम:** अहिंसा, सत्य, ब्रह्मचर्य आदि संयम।
+- **नियम:** शौच, सन्तोष, तप आदि अनुशासन।
+- **आसन:** स्थिर और शास्त्रोक्त आसन।
+- **प्राणनियमन:** श्वास-प्रश्वास और प्राणों का नियन्त्रण।
+- **प्रत्याहार:** इन्द्रियों को विषयों से हटाना।
+- **धारणा:** चित्त को एक स्थान पर स्थिर करना।
+- **ध्यान:** निरन्तर भगवच्चिन्तन।
+- **समाधि:** उस ध्यान की परिपक्वता।
+
+**तात्पर्यम्**
+
+भक्ति-योग का वैभव महान् है, पर उसकी कठिनता के कारण प्रपत्ति की आवश्यकता स्पष्ट होती है।
+
+---
 </details>
 </details>
 
@@ -1497,6 +4931,100 @@ In this twenty second slOkam of SrI SaraNAgathi DhIpikai, Swamy DEsikan refers t
 योगेन नाथ शुभमाश्रय मात्मवन्तः  
 सालम्बनेन परिचिन्त्य न यान्ति तृप्तिम् ॥ 22 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Lord, self-controlled persons, through *sālambana-yoga*, contemplate You whose face, eyes, hands, and feet are charming like lotuses, adorned with divine weapons, ornaments, garlands, and unguents, and whose body is the very abode of auspiciousness; they never reach satiety.
+
+**Word-by-word explanation:** Your face, eyes, hands, and feet possess lotus-like beauty. You are adorned with divine weapons, ornaments, flower-garlands, and fragrant unguents. Your divine and auspicious body is the support of all blessed qualities. Those who have mastered themselves contemplate this form through sālambana-yoga, and no matter how long they behold it in meditation they are never satisfied.
+
+After explaining yoga in general, the commentary now turns specifically to *sālambana* meditation. The purified mind is fixed upon the enchanting form of Bhagavān; his essential nature, divine form, auspicious qualities, ornaments, weapons, and glory are contemplated in detail. The joy produced by this meditation itself rests finally upon Bhagavān's grace and the refuge taken in him.
+
+The *Yoga-yājñavalkya* and related traditions describe a lotus in the heart, often visualized with eight petals, and teach meditation there upon Vāsudeva-Nārāyaṇa-Hari: four-armed, bearing conch, discus, and mace, adorned with crown and armlets, lotus-eyed, marked by Śrīvatsa, with a face lovely like the full moon, pure and luminous, clothed in bright garments, and possessing lotus-like feet. To contemplate the divine beauty and tenderness of such a form is inexhaustibly satisfying. Hence the verse says that the contemplatives never reach satiety in beholding him.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> पद्माभिरामवदनेक्षणपाणिपादं  
+> दिव्यायुधाभरणमाल्यविलेपनं त्वाम् ।  
+> योगेन नाथ शुभमाश्रयमात्मवन्तः  
+> सालम्बनेन परिचिन्त्य न यान्ति तृप्तिम् ॥ २२ ॥
+
+**Translation**
+
+O Lord! The self-controlled contemplate You by the supported form of yoga: Your face, eyes, hands and feet lovely like lotuses, adorned with divine weapons, ornaments, garlands and unguents. Meditating on this auspicious support, they never reach satiety.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+This is **sālambana-dhyāna**, meditation with a concrete divine support. The Lord's auspicious form is not an inferior concession but a legitimate and inexhaustible object of contemplation. Each limb, ornament and weapon is charged with beauty, protection and theological meaning.
+
+**Na yānti tṛptim** indicates that divine beauty does not produce the satiety caused by finite objects. Repeated contemplation increases longing and joy.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The commentator treats the form contemplated here as **divya-maṅgala-vigraha**, not a material body. The lotus comparisons indicate freshness, softness and beauty; weapons signify protection; ornaments and garlands manifest lordship and auspiciousness.
+
+The yogin's attention is stabilized because the Lord Himself provides a supremely attractive support for meditation.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **पद्माभिराम-वदन-ईक्षण-पाणि-पादम्:** face, eyes, hands and feet delightful like lotuses.
+- **दिव्यायुध:** divine weapons such as discus and conch.
+- **आभरण-माल्य-विलेपनम्:** divine ornaments, garlands and fragrant unguents.
+- **शुभम् आश्रयम्:** the supremely auspicious form serving as the support of meditation.
+- **सालम्बनेन योगेन:** through yoga resting upon such a visible/conceivable support.
+- **परिचिन्त्य:** contemplating repeatedly and in detail.
+- **न यान्ति तृप्तिम्:** they never say “enough”; the experience remains ever fresh.
+
+**Tātparya**
+
+The Lord's form is itself a saving object of meditation. The verse celebrates the inexhaustible sweetness of His auspicious body.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> पद्माभिरामवदनेक्षणपाणिपादं  
+> दिव्यायुधाभरणमाल्यविलेपनं त्वाम् ।  
+> योगेन नाथ शुभमाश्रयमात्मवन्तः  
+> सालम्बनेन परिचिन्त्य न यान्ति तृप्तिम् ॥ २२ ॥
+
+**हिन्दी अनुवाद**
+
+हे नाथ! आत्मसंयमीजन सालम्बन योग से आपके कमल-सुन्दर मुख, नेत्र, हाथ और चरण, दिव्य आयुध, आभूषण, मालाएँ और सुगन्धित लेपों से युक्त मंगलमय रूप का बार-बार चिन्तन करते हैं और कभी तृप्त नहीं होते।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यह **सालम्बन-ध्यान** है—भगवान् के दिव्यमङ्गलविग्रह को ध्यान का प्रत्यक्ष आधार बनाना। उनका प्रत्येक अङ्ग, आयुध और आभूषण सौन्दर्य, रक्षण और ऐश्वर्य का बोध कराता है।
+
+**न यान्ति तृप्तिम्** बताता है कि भगवान् की सुन्दरता सीमित भोग की तरह ऊब उत्पन्न नहीं करती; अनुभव जितना बढ़ता है, अनुराग उतना ही बढ़ता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+यह रूप साधारण भौतिक शरीर नहीं, दिव्यमङ्गलविग्रह है। कमलोपमा कोमलता और ताजगी दिखाती है; आयुध रक्षा को, और आभूषण प्रभुता को प्रकट करते हैं।
+
+ध्यान इसलिए स्थिर होता है कि भगवान् स्वयं परम आकर्षक आलम्बन हैं।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **पद्माभिराम:** कमल के समान मनोहर।
+- **वदन-ईक्षण-पाणि-पाद:** मुख, नेत्र, हाथ और चरण।
+- **दिव्यायुध:** शङ्ख, चक्र आदि दिव्य आयुध।
+- **आभरण-माल्य-विलेपन:** आभूषण, पुष्पमाला और सुगन्धित लेप।
+- **शुभम् आश्रयम्:** ध्यान का परम मंगलमय आधार।
+- **सालम्बनेन योगेन:** ऐसे रूप को आलम्बन बनाकर किया गया ध्यान।
+- **न यान्ति तृप्तिम्:** उसका आनन्द कभी समाप्त नहीं होता।
+
+---
+</details>
 </details>
 
 
@@ -1551,6 +5079,101 @@ sEyan aNiyan yavarkkum chinthaikkum gocaramallan --- ThiruvAimozhi: I.9.6 Swamy 
 मग्नास्त्रिसीम रहिते भवतः स्वरूपे ।  
 ताप त्रयेण विहतिं न भजन्ति सन्तः  
 सं सार घर्म जनितेन समाधिमन्तः ॥ 23 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Those endowed with samādhi, deeply immersed in Your nature—the vast ocean of bliss and knowledge that exceeds every measure and is unlimited in the three ways—are no longer afflicted by the threefold suffering produced by the heat of saṃsāra.
+
+**Word-by-word explanation:** Your nature is unlimited with respect to substance, place, and time. It is a great ocean of bliss and consciousness that cannot be measured by speech or mind. Saints possessed of excellent samādhi become deeply immersed in that nature of Yours, O universal Śeṣin. Once so immersed, they no longer undergo the affliction of the three sufferings—those arising from oneself, from other beings, and from higher natural or divine causes—which are produced by the burning heat of saṃsāra.
+
+The preceding verse taught how Bhagavān is directly contemplated through *sālambana-yoga*. This verse teaches that he is also the object of *nirālambana-yoga*. “Nirālambana” here does not mean the dissolution of awareness into a sheer absence without an object. It means becoming so completely absorbed in Bhagavān's own nature—beginningless, endless, inexpressible, a compact mass of knowledge and bliss—that awareness of everything else disappears. Meditation on Bhagavān together with form, qualities, and divine body is *sālambana*; concentrated contemplation of his essential nature is called *nirālambana*.
+
+The *Yoga-yājñavalkya* describes that object as the one pure, luminous Reality, all-pervading and firm like space; perfectly clear, stainless, eternal, without beginning, middle, or end; beyond grossness and minuteness, untouched, unseen by the physical eye, beyond ordinary taste and scent, immeasurable and incomparable; an undecaying mass of bliss, the truth, the cause of both manifest and unmanifest, the support of all, and the ground of the universe. It then speaks of “knowledge without guṇa.” This does not mean a Reality devoid of auspicious attributes. Rather, in this context, “nirguṇa-jñāna” means an absorption in Bhagavān's essential nature so complete that no other object is noticed.
+
+The next verse proceeds to show that the very same Bhagavān is the giver of fruits even to those who follow karma-yoga and the other disciplines.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> मानातिलङ्घि सुखबोधमहाम्बुराशौ  
+> मग्नास्त्रिसीमरहिते भवतः स्वरूपे ।  
+> तापत्रयेण विहतिं न भजन्ति भूयः  
+> संसारघर्मजनितेन समाधिमन्तः ॥ २३ ॥
+
+**Translation**
+
+Those possessed of samādhi, immersed in Your essential nature—the vast ocean of bliss and consciousness that exceeds all measure and is free from the three limitations—no longer undergo injury from the threefold afflictions produced by the heat of saṃsāra.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The contemplation now passes from the divine form to the Lord's limitless **svarūpa**. He is unbounded by spatial, temporal and object-limitation; His knowledge and bliss are beyond finite measure. Meditation on such a reality loosens the hold of saṃsāric identification.
+
+The **three tāpas** are the afflictions arising from oneself, from other beings, and from cosmic/natural forces. The one established in contemplation is no longer overwhelmed by them as before.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The imagery of immersion in an ocean is chosen to indicate that the contemplative consciousness is surrounded on all sides by awareness of the Lord's limitless nature. This is not identity of the jīva with Brahman, but profound absorption in the Supreme as object of meditation.
+
+Freedom from the three limitations belongs uniquely to the Lord; freedom from the tyranny of the three afflictions arises in the contemplative through relation to Him.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **मानातिलङ्घि:** exceeding all finite measure.
+- **सुख-बोध-महा-अम्बुराशि:** an immense ocean of bliss and consciousness.
+- **त्रि-सीमा-रहिते:** free from limitation by place, time and object.
+- **भवतः स्वरूपे मग्नाः:** immersed in contemplation of Your true nature.
+- **समाधिमन्तः:** those established in mature contemplation.
+- **संसार-घर्म-जनित तापत्रय:** the three kinds of burning affliction produced by saṃsāra.
+- **न भजन्ति भूयः:** they are no longer overcome by them.
+
+**Tātparya**
+
+The verse describes the nirālambana or svarūpa-oriented mode of contemplation and the peace born from steadfast realization of the Lord's limitless nature.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> मानातिलङ्घि सुखबोधमहाम्बुराशौ  
+> मग्नास्त्रिसीमरहिते भवतः स्वरूपे ।  
+> तापत्रयेण विहतिं न भजन्ति भूयः  
+> संसारघर्मजनितेन समाधिमन्तः ॥ २३ ॥
+
+**हिन्दी अनुवाद**
+
+जो समाधिसम्पन्न योगी आपके उस स्वरूप-सागर में निमग्न हैं जो अपरिमित सुख और ज्ञान से पूर्ण तथा देश, काल और वस्तु की तीन सीमाओं से रहित है, वे फिर संसारताप से उत्पन्न त्रिविध दुःखों से पीड़ित नहीं होते।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यहाँ ध्यान दिव्य रूप से आगे बढ़कर भगवान् के अपरिमित स्वरूप पर केन्द्रित है। वे देश, काल और वस्तु की सीमाओं से परे हैं और उनका ज्ञानानन्द माप से परे है।
+
+त्रिविध ताप—आध्यात्मिक, आधिभौतिक और आधिदैविक—ऐसे स्थिर ध्यान को पहले की तरह विचलित नहीं कर पाते।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+सागर में निमज्जन की उपमा सम्पूर्ण चित्त को भगवान् की अनन्त सत्ता से घिरा हुआ बताती है। इसका अर्थ जीव का ब्रह्म में लीन होकर भेद खो देना नहीं, बल्कि परमेश्वर में अखण्ड ध्यान है।
+
+भगवान् सीमातीत हैं; उनके ध्यान से जीव संसार-दुःख के बन्धन से ऊपर उठता है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **मानातिलङ्घि:** सभी सीमित मापों से परे।
+- **सुखबोधमहाम्बुराशिः:** अनन्त आनन्द और ज्ञान का महासागर।
+- **त्रिसीमरहितः:** देश, काल और वस्तु की सीमाओं से मुक्त।
+- **भवतः स्वरूपे मग्नाः:** आपके परम स्वरूप के ध्यान में निमग्न।
+- **तापत्रय:** शरीर-मनोदुःख, अन्य जीवों से दुःख और दैविक/प्राकृतिक दुःख।
+- **विहतिं न भजन्ति:** वे उनसे पराजित नहीं होते।
+
+---
 </details>
 </details>
 
@@ -1609,6 +5232,96 @@ All these three yOgams - Karma, Bhakthi and Jn~Ana yOgams are related to one ano
 त्वत्कर्म सक्त मनसामपि चापरेषां  
 सूते फलान्यभिमतानि भवान् प्रसन्नः ॥ 24 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Pleased with them, You Yourself bring forth the desired fruits for those who perform here the various karmas refined by meditation; for those who, with mind conquered, contemplate the one pure self; and also for the others whose minds are attached to actions performed as Your worship.
+
+**Word-by-word explanation:** In this world, populated by persons of differing qualifications, some perform sacrifices, gifts, and other actions that have been refined by special contemplations such as the *udgītha-upāsanā* and undertake them as means to their respective fruits. Others, with a controlled mind, meditate upon the one pure individual self, distinct from body, senses, mind, vital breath, and intellect. Still others perform the prescribed actions without attachment to their fruits, with a spirit of offering to You and as forms of Your worship. For all these classes of qualified practitioners, You, the universal Śeṣin, become gracious and produce the particular fruits they seek.
+
+This verse explains that karma-yoga, jñāna-yoga, and bhakti-yoga are all, in their proper form, worship of the one Supreme Self, the universal object of worship. There are two principal ways of attaining direct realization of Bhagavān: bhakti and prapatti. Bhakti as a direct means to mokṣa is called bhakti-yoga or parabhakti. Karma-yoga and jñāna-yoga function as limbs preparing for that bhakti-yoga. Realization of the individual self is a preliminary stage leading toward realization of Bhagavān, and karma-yoga together with jñāna-yoga serves the attainment of such self-realization. Yet in every case, even for those practicing karma-yoga and the related disciplines, it is Bhagavān, when pleased, who actually grants the result.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> धीसंस्कृतान् विदधतामिह कर्मभेदान्  
+> शुद्धं जिते मनसि चिन्तयतां स्वमेकम् ।  
+> त्वत्कर्मसक्तमनसामपि चापरेषां  
+> सूते फलान्यभिमतानि भवान् प्रसन्नः ॥ २४ ॥
+
+**Translation**
+
+Here, for those who perform the various karmas with understanding purified, for those who contemplate the pure self in a conquered mind, and also for others whose minds are attached to acts of service to You, You, being gracious, bring forth the fruits desired by each.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse embraces the graded disciplines of karma-yoga, jñāna-yoga and devotional service. Actions performed with proper understanding purify; contemplation of the distinct self deepens knowledge; acts consciously dedicated to the Lord mature toward devotion.
+
+The Lord, pleased with sincere discipline according to qualification, grants the corresponding fruit. Thus the śāstric plurality of disciplines is integrated under His governance.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+No discipline bears fruit independently. **Bhavān prasannaḥ sūte** makes the Lord's acceptance decisive. Even where śāstra prescribes a complex causal sequence, the fruition occurs under His will.
+
+The verse also prepares the next step: because all these demanding practices ultimately depend on Him, the wise may directly choose Him as the saving means when authorized by śāstra.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **धी-संस्कृतान् कर्मभेदान् विदधताम्:** those who perform prescribed acts with purified understanding and without selfish attachment.
+- **शुद्धं स्वम् एकम् चिन्तयताम्:** those who contemplate the pure self, distinct from the body.
+- **जिते मनसि:** with the mind brought under control.
+- **त्वत्कर्मसक्तमनसाम्:** those whose minds delight in works belonging to Your worship and service.
+- **अभिमतानि फलानि:** the fruits appropriate to their respective aspiration and discipline.
+- **भवान् प्रसन्नः सूते:** You, being gracious, cause those fruits to arise.
+
+**Tātparya**
+
+Karma, knowledge and devotion all function within the Lord's order. Their success is never independent of His sanction.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> धीसंस्कृतान् विदधतामिह कर्मभेदान्  
+> शुद्धं जिते मनसि चिन्तयतां स्वमेकम् ।  
+> त्वत्कर्मसक्तमनसामपि चापरेषां  
+> सूते फलान्यभिमतानि भवान् प्रसन्नः ॥ २४ ॥
+
+**हिन्दी अनुवाद**
+
+जो शुद्ध बुद्धि से विविध कर्मयोग करते हैं, जो जीते हुए मन में शुद्ध आत्मा का चिन्तन करते हैं, और जो आपके सेवा-कर्मों में मन लगाते हैं—उन सबके लिए प्रसन्न होकर आप उनकी पात्रता और अभिलाषा के अनुरूप फल उत्पन्न करते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यह कर्मयोग, ज्ञानयोग और भगवदनुकूल सेवा के क्रम को समेटता है। शुद्ध भावना से कर्म चित्त को निर्मल करते हैं; आत्मचिन्तन जीवस्वरूपज्ञान को दृढ़ करता है; भगवत्कर्म में आसक्ति भक्ति की ओर ले जाती है।
+
+किन्तु फल स्वतन्त्र साधन से नहीं—**भवान् प्रसन्नः सूते**—भगवान् की प्रसन्नता से ही प्राप्त होता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+शास्त्रीय साधना का कारण-क्रम सत्य है, पर उसके ऊपर भगवान् का शासन है। कोई योग अपने-आप फल देने वाली स्वतन्त्र शक्ति नहीं।
+
+यही विचार आगे इस निष्कर्ष की ओर ले जाता है कि जब कठिन साधन असम्भव हों, तब भगवान् को ही प्रत्यक्ष उपाय बनाया जा सकता है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **धीसंस्कृतान् कर्मभेदान्:** शुद्ध बुद्धि से किये जाने वाले निष्काम कर्म।
+- **शुद्धं स्वम् एकम् चिन्तयताम्:** शरीर से भिन्न शुद्ध आत्मस्वरूप का ध्यान।
+- **जिते मनसि:** संयमित चित्त में।
+- **त्वत्कर्मसक्तमनसाम्:** भगवान् की पूजा और सेवा में रत लोगों का।
+- **अभिमतानि फलानि:** पात्रता के अनुसार इच्छित फल।
+- **भवान् प्रसन्नः सूते:** आपकी कृपा से वे फल सिद्ध होते हैं।
+
+---
+</details>
 </details>
 
 
@@ -1662,6 +5375,101 @@ a The blessings of gaining links to SathsampradhAyam: The devout sishyan filled 
 प्रां शुं फलार्थ मभियाचति योगि चिन्त्य ।  
 एवं सदुष्करमुपाय गणं विहाय  
 स्थाने निवेशयति तस्य विचक्षणस्त्वाम् ॥ 25 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O One contemplated by yogins, just as a dwarf, abandoning the futile act of stretching his arms upward for a fruit beyond his reach, asks a tall man for it, so the discriminating person abandons the exceedingly difficult multitude of means and installs You in their place.
+
+**Word-by-word explanation:** O Lord who is the object of yogic contemplation, a short person may desire a fruit hanging beyond his reach. Realizing that merely stretching his arms upward will not obtain it, he gives up that effort and asks a tall and capable person to secure it. In the same way, a person who has arrived at a correct determination of reality abandons, precisely because of their extreme difficulty, the group of means consisting of karma, jñāna, and prolonged disciplines, and in their place places You—omniscient and omnipotent—as his means.
+
+The verse teaches the necessity of prapatti to Bhagavān. It is universally understood that a powerless person, unable to secure a desired result, asks someone who possesses the required capacity. When the desired end cannot be accomplished either by oneself or through an ordinary alternative, taking refuge in one who is capable, omniscient, and naturally well-disposed toward us is śaraṇāgati. The illustration itself makes clear that this is a means especially suited to one conscious of incapacity. It also makes equally clear that surrender must not be made to one who is himself powerless, but to the One who truly possesses the power to accomplish the result.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> उद्बाहुभावमपहाय यथैव खर्वः  
+> प्रांशुं फलार्थमभियाचति योगिचिन्त्य ।  
+> एवं सुदुष्करमुपायगणं विहाय  
+> स्थाने निवेशयति तस्य विचक्षणस्त्वाम् ॥ २५ ॥
+
+**Translation**
+
+O Lord contemplated by yogins! Just as a short man, giving up the futile stretching of his arms, asks a tall man for the fruit he seeks, so the discerning person, abandoning the collection of exceedingly difficult means, places You in their proper place as the means.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The analogy expresses the logic of prapatti. A short man may repeatedly stretch upward, yet the fruit remains beyond his reach. Wisdom lies not in denying the fruit or despising effort, but in recognizing limitation and requesting help from one who can obtain it effortlessly.
+
+Likewise, one who lacks eligibility for difficult yogas does not manufacture qualification. He abandons the claim of independent accomplishment and accepts the omnipotent Lord Himself as **upāya**.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+**Sthāne niveśayati tvām** means placing the Lord exactly where an effective means must stand. The surrendered person does not merely ask God to assist a separate self-powered means; he entrusts the saving task itself to Him.
+
+The analogy therefore teaches both **akiñcanya**, recognition of one's incapacity, and **mahā-viśvāsa**, confidence in the capable protector.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **खर्वः:** a short person unable to reach a high fruit.
+- **उद्बाहुभावम् अपहाय:** giving up useless repeated stretching of the arms.
+- **प्रांशुम् अभियाचति:** he asks a tall person who can easily reach it.
+- **फलार्थम्:** for the desired fruit.
+- **सुदुष्करम् उपायगणम् विहाय:** abandoning reliance on the many very difficult disciplines beyond one's capacity.
+- **विचक्षणः:** the discerning person who understands both his own limitation and the Lord's power.
+- **स्थाने त्वाम् निवेशयति:** he places You Yourself in the position of the saving means.
+
+**Tātparya**
+
+Prapatti is not laziness but discriminating dependence: one ceases to pretend that the unreachable can be attained by inadequate personal strength and entrusts oneself to the One who is fully capable.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> उद्बाहुभावमपहाय यथैव खर्वः  
+> प्रांशुं फलार्थमभियाचति योगिचिन्त्य ।  
+> एवं सुदुष्करमुपायगणं विहाय  
+> स्थाने निवेशयति तस्य विचक्षणस्त्वाम् ॥ २५ ॥
+
+**हिन्दी अनुवाद**
+
+हे योगियों के ध्यानगम्य प्रभो! जैसे छोटा कद वाला व्यक्ति ऊँचे फल तक पहुँचने के लिए बार-बार हाथ फैलाना छोड़कर किसी लम्बे व्यक्ति से वह फल माँगता है, वैसे ही विवेकीजन अत्यन्त कठिन उपायों को छोड़कर उनके स्थान पर आपको ही उपाय रूप से स्थापित करता है।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यह उपमा प्रपत्ति का तत्त्व स्पष्ट करती है। छोटा मनुष्य यदि अपनी सीमा न समझे तो केवल हाथ फैलाता रहेगा; विवेक यह है कि वह समर्थ व्यक्ति से सहायता माँगे।
+
+इसी प्रकार जो भक्ति-योग आदि कठिन साधनों का अधिकारी नहीं, वह असम्भव योग्यता का अभिनय नहीं करता; वह भगवान् को ही अपने मोक्ष का उपाय बनाता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**स्थाने निवेशयति त्वाम्** का अर्थ है—जहाँ वास्तविक उपाय होना चाहिए वहाँ भगवान् को रखना। प्रपत्ति में भगवान् किसी अन्य साधन के सहायक मात्र नहीं, स्वयं उपायरूप हैं।
+
+इसमें **अकिञ्चन्यता** और **महाविश्वास** दोनों हैं—अपनी असमर्थता का ज्ञान और रक्षक की पूर्ण क्षमता में विश्वास।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **खर्वः:** छोटा व्यक्ति जो ऊँचे फल तक नहीं पहुँच सकता।
+- **उद्बाहुभावम् अपहाय:** निष्फल हाथ फैलाना छोड़कर।
+- **प्रांशुम् अभियाचति:** समर्थ, लम्बे व्यक्ति से माँगता है।
+- **सुदुष्करम् उपायगणम् विहाय:** अपनी शक्ति से बाहर कठिन साधनों पर भरोसा छोड़कर।
+- **विचक्षणः:** विवेकी साधक।
+- **स्थाने त्वाम् निवेशयति:** आपको ही वास्तविक उपाय बनाता है।
+
+**तात्पर्यम्**
+
+प्रपत्ति आलस्य नहीं, बल्कि अपनी सीमा और भगवान् की असीम शक्ति का यथार्थ विवेक है।
+
+---
 </details>
 </details>
 
@@ -1726,6 +5534,99 @@ Swamy DEsikan conveys all these powerful ideas succinctly in this twenty sixth s
 शिक्षाविशेषसुभगं व्यवसाय सिद्धाः  
 सत्कुर्वते त्वयि मुकुन्द षडङ्ग योगम् ॥ 26 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Mukunda, those established in firm determination honor in You the six-limbed yoga that is suitable even for the perpetually incapable, free from danger, independent of other means, open to all, productive of every desired end, and made delightful and easy by the special instruction of the Ācārya.
+
+**Word-by-word explanation:** O Mukunda, this prapatti is practicable by those who lack the ability to undertake karma-, jñāna-, and bhakti-yoga. It involves no danger of failure of the kind attached to arduous disciplines, depends upon no other means, and is open to all without distinction of birth, family, sex, or personal quality. It can bring about every legitimate desired result. Through the particular instruction of an Ācārya it becomes readily accessible. Therefore the elders who possess firm conviction and practiced understanding honor this sixfold yoga and direct that it be performed in You, the omniscient and omnipotent Lord.
+
+Here the Ācārya summarizes the nature of prapatti. Śaraṇāgati is fitted for the powerless, free of the dangers associated with difficult disciplines, and applicable to all conscious beings. It brings about all desired ends and is easily learned from an Ācārya. It is held in high esteem by the great ones whose understanding is firmly settled. When a means of such power and accessibility is available, one should undertake it and thereby obtain fulfillment.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> नित्यालसार्हमभयं निरपेक्षमन्यैः  
+> विश्वाधिकारमखिलाभिमतप्रसूतिम् ।  
+> शिक्षाविशेषसुभगं व्यवसायसिद्धाः  
+> सत्कुर्वते त्वयि मुकुन्द षडङ्गयोगम् ॥ २६ ॥
+
+**Translation**
+
+O Mukunda! Those firm in resolve honour in You the six-limbed yoga of surrender: fit even for the perpetually weak or inactive, free from fear, independent of other auxiliary means, open to all, productive of every legitimate desired end, and made easy by its special instruction.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The greatness of prapatti is summarized through a series of qualifications. It does not demand the prolonged capacity required for bhakti-yoga; it is safe when properly undertaken; its essential efficacy does not depend on accumulating other means; and its eligibility is universal in a way the highly technical yogas are not.
+
+**Ṣaḍ-aṅga-yoga** anticipates the six components enumerated in the next verse. **Vyavasāya-siddhāḥ** are those whose certainty has matured through ācārya-instruction and śāstra.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The word **nityālasa-arha** should not be taken as praising negligence. It means that even one incapable of sustaining severe spiritual disciplines is not excluded. Prapatti is adapted to the helpless because its principal burden is transferred to the Lord.
+
+**Viśvādhikāra** emphasizes breadth of access, while **akhilābhimata-prasūti** indicates that surrender can be undertaken for the supreme end and, according to intention and scriptural propriety, for other desired ends as well.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **नित्यालसार्हम्:** suitable even to one lacking strength for long and difficult disciplines.
+- **अभयम्:** free from the fear of failure arising from inability to sustain those disciplines.
+- **अन्यैः निरपेक्षम्:** not dependent on a separate complex upāya.
+- **विश्वाधिकारम्:** open to all eligible seekers without the narrow restrictions of difficult yogas.
+- **अखिलाभिमतप्रसूतिम्:** capable of yielding the desired fruit, above all mokṣa.
+- **शिक्षाविशेषसुभगम्:** made accessible through special and clear ācārya-instruction.
+- **षडङ्गयोगम्:** surrender furnished with six limbs.
+- **त्वयि:** directed to You as the actual protector.
+
+**Tātparya**
+
+Prapatti is the mercifully accessible upāya precisely because the Lord's capacity, not the seeker's spiritual strength, is decisive.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> नित्यालसार्हमभयं निरपेक्षमन्यैः  
+> विश्वाधिकारमखिलाभिमतप्रसूतिम् ।  
+> शिक्षाविशेषसुभगं व्यवसायसिद्धाः  
+> सत्कुर्वते त्वयि मुकुन्द षडङ्गयोगम् ॥ २६ ॥
+
+**हिन्दी अनुवाद**
+
+हे मुकुन्द! दृढ़निश्चयीजन आपके प्रति उस षडङ्ग-योगरूप प्रपत्ति का आदर करते हैं जो दीर्घ साधना में असमर्थ व्यक्ति के लिए भी योग्य, निर्भय, अन्य जटिल साधनों से निरपेक्ष, व्यापक अधिकार वाला, समस्त उचित अभिलाषाओं को फल देने वाला और विशेष आचार्योपदेश से सुगम है।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+प्रपत्ति की विशेषताएँ एक-एक करके कही गयी हैं। यह भक्ति-योग जैसी दीर्घ साधना की शक्ति नहीं माँगती, इसके लिए अलग जटिल उपाये संचित करना आवश्यक नहीं, और इसकी पात्रता व्यापक है।
+
+**षडङ्गयोग** का संकेत अगले श्लोक में स्पष्ट होने वाले छह अङ्गों की ओर है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**नित्यालसार्हम्** का अर्थ पापपूर्ण आलस्य की प्रशंसा नहीं; अर्थ है कि जो दीर्घ तप, योग और उपासना में समर्थ नहीं, वह भी मोक्ष से वंचित नहीं। प्रपत्ति में मुख्य भार भगवान् पर रखा जाता है।
+
+**विश्वाधिकार** इसी कृपामय व्यापकता को दिखाता है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **नित्यालसार्हम्:** कठिन दीर्घ साधना में अशक्त के लिए भी सम्भव।
+- **अभयम्:** साधना टूट जाने के भय से मुक्त।
+- **अन्यैः निरपेक्षम्:** अलग जटिल उपायों पर निर्भर नहीं।
+- **विश्वाधिकारम्:** व्यापक पात्रता।
+- **अखिलाभिमतप्रसूतिम्:** उचित अभिलाषा, विशेषतः मोक्ष, देने में समर्थ।
+- **शिक्षाविशेषसुभगम्:** आचार्योपदेश से सरल और स्पष्ट।
+- **षडङ्गयोगम्:** छह अङ्गों से सम्पन्न प्रपत्ति।
+
+---
+</details>
 </details>
 
 
@@ -1781,6 +5682,98 @@ A great authority on Prapatthi has commented on the significance of Prapatthi th
 स्वामिन् भव स्वयमुपाय इतीरयन्तः  
 त्वय्यर्पयन्ति निज भारमपार शक्तौ ॥ 27 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Turning away from what is adverse to You and manifestly embracing what is favorable, then assuming helplessness and becoming entirely free from doubt, they say, “O Lord, become Yourself my means,” and place their own burden upon You, whose power is without limit.
+
+**Word-by-word explanation:** They resolve visibly to perform what is favorable to You and abandon what is opposed to You. They then bring forth *kārpaṇya*, the consciousness of helplessness, and possess *mahā-viśvāsa*, a great confidence from which excessive doubt has disappeared. Saying, “O Lord, You Yourself become my means,” they make *goptṛtva-varaṇa*, the choosing of You as protector. In You, who possess boundless power and complete capacity, they place the burden of their own protection.
+
+This verse explains the requisites and manner of prapatti. One should perform self-surrender to Bhagavān accompanied by the five auxiliaries: the resolve to do what is favorable (*ānukūlya-saṅkalpa*), abandonment of what is unfavorable (*prātikūlya-varjana*), great faith (*mahā-viśvāsa*), helpless humility (*kārpaṇya*), and the choice of the Lord as protector (*goptṛtva-varaṇa*). Full examples of these can be seen in the episode of Trijaṭā and, especially, in the account of Vibhīṣaṇa's śaraṇāgati in the *Śrīmad Rāmāyaṇa*.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> त्वत्प्रातिकूल्यविमुखाः स्फुरदानुकूल्याः  
+> कृत्वा पुनः कृपणतां विगतातिशङ्काः ।  
+> स्वामिन् भव स्वयमुपाय इतीरयन्तः  
+> त्वय्यर्पयन्ति निजभारमपारशक्तौ ॥ २७ ॥
+
+**Translation**
+
+Turning away from what is adverse to You, brightly resolved upon what is favourable, adopting helpless humility, and freed from excessive doubt, they say, “O Master, be Yourself the means,” and place their own burden upon You, whose power is limitless.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse gathers the limbs of prapatti: avoidance of what displeases the Lord, resolve to do what pleases Him, **kārpaṇya** or acknowledgment of helplessness, firm confidence that He will protect, choosing Him as protector, and the actual placing of one's burden upon Him.
+
+The final act, **nija-bhāra-arpaṇa**, gives unity to the preceding dispositions. The soul no longer maintains the claim that its protection is its own independent project.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+**Vigata-atiśaṅkāḥ** is not careless presumption. It is the removal of doubt after recognizing the Lord's truthfulness, compassion and omnipotence. **Svayam upāyaḥ bhava** expresses goptṛtva-varaṇa—the deliberate choice of Him as the protector.
+
+The one to whom the burden is transferred is **apāra-śakti**, infinitely capable. The surrender is therefore rational precisely because the contrast between the jīva's weakness and the Lord's power has been correctly understood.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**The six limbs**
+
+- **प्रातिकूल्य-वर्जन:** turning away from conduct opposed to His will.
+- **आनुकूल्य-सङ्कल्प:** resolving upon conduct pleasing to Him and beneficial to His creation.
+- **कार्पण्य:** honest recognition of one's spiritual poverty and inability.
+- **महाविश्वास:** freedom from the doubt that He may fail to protect.
+- **गोप्तृत्व-वरण:** “O Lord, You Yourself be my protector and means.”
+- **आत्मनिक्षेप / भारसमर्पण:** placing oneself and one's entire burden upon Him.
+
+**Tātparya**
+
+Prapatti is neither a bare sentence nor a merely emotional gesture. It is an integrated act of dependence rooted in right understanding and culminating in burden-transfer to the omnipotent Lord.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> त्वत्प्रातिकूल्यविमुखाः स्फुरदानुकूल्याः  
+> कृत्वा पुनः कृपणतां विगतातिशङ्काः ।  
+> स्वामिन् भव स्वयमुपाय इतीरयन्तः  
+> त्वय्यर्पयन्ति निजभारमपारशक्तौ ॥ २७ ॥
+
+**हिन्दी अनुवाद**
+
+जो आपके प्रतिकूल कर्मों से मुख मोड़ते हैं, अनुकूल आचरण का स्पष्ट सङ्कल्प करते हैं, अपनी दीन-असमर्थ स्थिति को स्वीकारते हैं और अत्यधिक शङ्का छोड़ देते हैं, वे कहते हैं—“हे स्वामिन्! आप स्वयं मेरे उपाय बनें”—और अपनी सम्पूर्ण रक्षा-भार को आपकी असीम शक्ति में समर्पित कर देते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यह प्रपत्ति के षडङ्ग बताता है—प्रतिकूल्यवर्जन, आनुकूल्यसङ्कल्प, कार्पण्य, महाविश्वास, गोप्तृत्ववरण और आत्मनिक्षेप/भारसमर्पण।
+
+इनका केन्द्र **निजभारमर्पयन्ति** है—जीव मोक्षरक्षा को अपनी स्वतन्त्र परियोजना न मानकर भगवान् को सौंप देता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**विगतातिशङ्का** असावधानी नहीं, बल्कि भगवान् की सत्यता, दया और शक्ति को जानकर यह विश्वास कि वे रक्षा करेंगे। **स्वयमुपायः भव** गोप्तृत्ववरण का स्पष्ट रूप है।
+
+भार जिस पर रखा जाता है वह **अपारशक्ति** है; इसलिए यह समर्पण तर्कसंगत और शास्त्रसम्मत है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**षडङ्ग**
+
+- **प्रतिकूल्यवर्जनम्:** भगवान् के प्रतिकूल आचरण का त्याग।
+- **आनुकूल्यसङ्कल्पः:** भगवान् को प्रिय आचरण करने का निश्चय।
+- **कार्पण्यम्:** अपनी असमर्थता का सत्य ज्ञान।
+- **महाविश्वासः:** भगवान् रक्षा करेंगे—इसमें दृढ़ विश्वास।
+- **गोप्तृत्ववरणम्:** भगवान् को एकमात्र रक्षक चुनना।
+- **आत्मनिक्षेपः / भारसमर्पणम्:** स्वयं और अपने रक्षण-भार को भगवान् में सौंप देना।
+
+---
+</details>
 </details>
 
 
@@ -1827,6 +5820,100 @@ Through the utterance of “nama-ukthi”, the mumukshu (one who desires Moksham
 श्रद्धाधनान् त्वदनुभूति विळम्ब भीतान् ।  
 दीप प्रकाश लभसे सुचिरात् कृतीव  
 न्यस्तात्मनस्तव पदे निभृतान् प्रपन्नान् ॥ 28 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Dīpaprakāśa, after a very long time You obtain, as though becoming one whose purpose is fulfilled, those prapannas who have turned away from other ends because they have no entitlement to them, who are rich in faith, who fear delay in experiencing You, who have placed themselves at Your feet, and who remain quietly firm in the means they have undertaken.
+
+**Word-by-word explanation:** Seekers of mokṣa, because their orientation disqualifies them from attachment to ordinary worldly attainments, turn their faces away from other goals. They possess the wealth of great faith. Since You are their universal Master and Śeṣin, they fear even the slightest delay in direct experience of You. They have placed the self at Your lotus feet and remain inwardly settled, with unwavering confidence in the upāya they have performed. Such prapannas, O Dīpaprakāśa, are so rare that when You obtain them after a long time, it is as though You Yourself have finally become *kṛtakṛtya*, one whose purpose has been accomplished.
+
+The previous verse stated the nature, procedure, auxiliaries, and eligibility of prapatti. This verse describes how rare the complete surrender performed specifically for mokṣa is. The Gītā says, “At the end of many births the man of knowledge takes refuge in Me,” and elsewhere speaks of one who reaches the supreme goal only after becoming perfected through many births. Such prapannas are therefore exceptionally rare.
+
+The Lord himself is poetically compared to one who has attained fulfillment. The gain of śaraṇāgati is the fulfillment of the one who seeks refuge, but the gain of a true prapanna is described as a new and precious gain even for the Lord who is the refuge. The greatness of the prapanna is expressed in precisely this way.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> अर्थान्तरेषु विमुखान् अधिकारहानेः  
+> श्रद्धाधिकांस्त्वदनुभूतिविलम्बभीतान् ।  
+> दीपप्रकाश लभसे सुचिरात् कृतीव  
+> न्यस्तात्मनस्तव पदे निभृतान् प्रपन्नान् ॥ २८ ॥
+
+**Translation**
+
+O Dīpaprakāśa! Those who turn away from other goals, who because of lack of eligibility for the difficult means possess heightened faith, who fear delay in experiencing You, and who quietly surrender themselves at Your feet—such prapannas You obtain after long ages as though You Yourself had gained a rare good fortune.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The prapanna is characterized negatively and positively: disinterest in lesser ends, recognition of ineligibility for demanding yogas, strong faith in the Lord, and unwillingness to accept a long delay in attaining Him. These produce the decisive act of self-deposit at His feet.
+
+The striking reversal is **labhase ... kṛtīva**: rather than saying merely that the soul gains the Lord, Deśika says that the Lord gains the surrendered soul as though He had at last obtained something precious. This reveals His vātsalya and eagerness for the jīva.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+**Nibhṛtān** indicates quiet, settled dependence. Having entrusted the burden, they do not agitate themselves by repeatedly recreating the upāya. Their faith rests in the accepted surrender.
+
+The Lord's delight in receiving such souls shows that prapatti is not an arrangement extracted reluctantly from Him. It accords with His own desire to recover the jīva.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **अर्थान्तरेषु विमुखान्:** turned away from goals other than Him.
+- **अधिकारहानेः:** recognizing lack of capacity for prolonged bhakti-yoga and allied disciplines.
+- **श्रद्धाधिकान्:** rich in faith precisely because they rely on His promise.
+- **त्वदनुभूति-विलम्ब-भीतान्:** afraid of delay in attaining and experiencing You.
+- **न्यस्तात्मनः:** those who have deposited themselves in You.
+- **तव पदे निभृतान्:** quietly established at Your feet after surrender.
+- **सुचिरात् कृतीव लभसे:** You receive them as one who has after long effort obtained a cherished treasure.
+
+**Tātparya**
+
+The surrendering soul does not merely seek the Lord; the Lord Himself longs for and rejoices in the recovery of that soul.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> अर्थान्तरेषु विमुखान् अधिकारहानेः  
+> श्रद्धाधिकांस्त्वदनुभूतिविलम्बभीतान् ।  
+> दीपप्रकाश लभसे सुचिरात् कृतीव  
+> न्यस्तात्मनस्तव पदे निभृतान् प्रपन्नान् ॥ २८ ॥
+
+**हिन्दी अनुवाद**
+
+हे दीपप्रकाश! जो अन्य पुरुषार्थों से विमुख हैं, कठिन साधनों की पात्रता न होने पर भी आपमें अधिक श्रद्धा रखते हैं, आपकी अनुभूति में विलम्ब से भयभीत हैं, और आपके चरणों में स्वयं को रखकर निश्चिन्त हो गये हैं—ऐसे प्रपन्नों को आप मानो बहुत काल बाद कोई दुर्लभ सौभाग्य प्राप्त करने वाले पुरुष की तरह आनन्दपूर्वक प्राप्त करते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+प्रपन्न की विशेषताएँ हैं—अन्य फल में अरुचि, अपने अधिकार की सीमा का ज्ञान, भगवान् में प्रबल विश्वास और उनके अनुभव में दीर्घ विलम्ब न चाहना। ये सब आत्मसमर्पण में परिणत होते हैं।
+
+विशेष बात यह है कि केवल जीव भगवान् को नहीं पाता; श्लोक कहता है कि भगवान् भी प्रपन्न को मानो अपना दुर्लभ धन पाकर प्रसन्न होते हैं। यह उनका वात्सल्य है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**निभृतान्** का अर्थ है समर्पण के बाद शान्त और स्थिर होना। प्रपन्न बार-बार नया उपाय बनाकर अपने मन को अशान्त नहीं करता; वह पहले किये भारसमर्पण में विश्वास रखता है।
+
+भगवान् का आनन्द यह बताता है कि प्रपत्ति उन पर थोपी गयी व्यवस्था नहीं, बल्कि जीव को वापस पाने की उनकी अपनी इच्छा के अनुरूप है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **अर्थान्तरेषु विमुखान्:** भगवान् से भिन्न फल न चाहने वाले।
+- **अधिकारहानेः:** भक्ति-योग आदि के लिए अपनी असमर्थता जानने वाले।
+- **श्रद्धाधिकान्:** भगवान् के वचन में विशेष विश्वास वाले।
+- **त्वदनुभूतिविलम्बभीतान्:** भगवान् की प्राप्ति में विलम्ब से भयभीत।
+- **न्यस्तात्मनः:** जिन्होंने स्वयं को भगवान् में रख दिया है।
+- **तव पदे निभृतान्:** चरणों में शान्त और निश्चिन्त स्थित।
+- **सुचिरात् कृतीव लभसे:** आप उन्हें मानो बहुत समय बाद दुर्लभ सौभाग्य की तरह पाते हैं।
+
+---
 </details>
 </details>
 
@@ -1900,6 +5987,98 @@ The final manthram of this section (Rg VEdam VI.29.6) acknowledges the Lord as a
 स्वाधि क्रिया समुचितैर्यदि वाऽन्यवाक्यैः ।  
 नाथ त्वदीय चरणौ शरणं गतानां  
 नैवायुतायुत कलाऽप्यपरैरवाप्या ॥ 29 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Lord, among those who have reached Your two feet as refuge by mantras transmitted in the Veda and related sources and suited to their particular eligibility, or by other authoritative sentences, even one ten-thousandth of one ten-thousandth of their greatness cannot be attained by those who resort to other means.
+
+**Word-by-word explanation:** O Master, persons take refuge in Your two feet through mantras known from the Veda and related revelation, received through the traditional lineage and suited to their individual eligibility; or they may do so through other authoritative statements transmitted in the śāstric and tantric traditions. The excellence of such persons cannot be approached by practitioners of other means—not even to the extent of one part in ten thousand of one part in ten thousand.
+
+The verse says that the eligibility and standing of the prapanna are superior to those of other practitioners. It also teaches that śaraṇāgati to Bhagavān may be undertaken by appropriately transmitted Vedic formulations or by authorized tantric formulations, according to the tradition and qualification of the practitioner.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> मन्त्रैरनुश्रवमुखेष्वधिगम्यमानैः  
+> स्वाधिक्रियासमुचितैर्यदिवाऽन्यवाक्यैः ।  
+> नाथ त्वदीय चरणौ शरणं गतानां  
+> नैवायुतायुतकलाप्यपरैरवाप्या ॥ २९ ॥
+
+**Translation**
+
+O Lord! Whether through mantras learned from the revealed scriptures and suited to one's own eligibility, or through other authorized sentences, for those who have taken Your two feet as refuge there is an attainment that cannot be obtained by others even in tens of thousands upon tens of thousands of times.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse recognizes different authorized verbal forms by which surrender may be expressed. The saving content does not depend upon one accidental wording; the decisive matter is that the words arise within the śāstric and ācārya tradition and genuinely express taking the Lord's feet as refuge.
+
+The hyperbolic reference to countless periods stresses the superiority of immediate dependence upon Him over remote and prolonged attempts that do not place Him in the position of upāya.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The commentator distinguishes the mantra or sentence from the surrender signified by it. The utterance is valid according to one's adhikāra and instruction, but its fruit rests in the relation thereby established with the Lord.
+
+Thus prapatti is not reduced to a magical formula. Authorized speech serves as the vehicle of a deliberate act of refuge.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **मन्त्रैः ... अधिगम्यमानैः:** by mantras transmitted through Veda and tradition.
+- **स्वाधिक्रिया-समुचितैः:** suited to the seeker's own eligibility and prescribed practice.
+- **अन्यवाक्यैः:** or by other accepted expressions of surrender taught by the ācārya.
+- **त्वदीय चरणौ शरणं गतानाम्:** of those who have taken Your feet as their refuge.
+- **आयुतायुतकलापि अपरैः न अवाप्या:** the same result is not secured by unrelated means even through immense stretches of time.
+
+**Tātparya**
+
+The essence lies in authentic refuge in the Lord, though its verbal expression may differ according to teaching and qualification.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> मन्त्रैरनुश्रवमुखेष्वधिगम्यमानैः  
+> स्वाधिक्रियासमुचितैर्यदिवाऽन्यवाक्यैः ।  
+> नाथ त्वदीय चरणौ शरणं गतानां  
+> नैवायुतायुतकलाप्यपरैरवाप्या ॥ २९ ॥
+
+**हिन्दी अनुवाद**
+
+हे नाथ! वेदादि श्रुति से प्राप्त और अपनी पात्रता के अनुरूप मन्त्रों द्वारा, अथवा आचार्य द्वारा उपदिष्ट अन्य अधिकृत वाक्यों द्वारा, जो आपके दोनों चरणों को शरण रूप से ग्रहण करते हैं—उनकी प्राप्ति दूसरे साधनों से दस-दस हजार दीर्घ प्रयत्नों में भी उपलब्ध नहीं होती।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+प्रपत्ति के वाचिक रूप पात्रता और परम्परा के अनुसार भिन्न हो सकते हैं। आवश्यक यह है कि वे शास्त्र और आचार्य से अधिकृत हों तथा वास्तव में भगवान् के चरणों को शरण रूप में ग्रहण करने का अर्थ व्यक्त करें।
+
+फल केवल शब्द की ध्वनि से नहीं आता; शब्द समर्पण का साधन है। अतः प्रपत्ति को किसी जादुई मन्त्र-उच्चारण तक सीमित नहीं करना चाहिए।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+मन्त्र और उसके द्वारा व्यक्त शरणागति में भेद रखना चाहिए। वचन उचित हो, परन्तु उसका तात्पर्य भगवान् को एकमात्र रक्षक मानना है।
+
+अत्यन्त दीर्घ अन्य प्रयत्नों की तुलना में प्रपत्ति की विशेषता यह है कि वह सीधे परम रक्षक को उपाय बनाती है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **मन्त्रैः अधिगम्यमानैः:** श्रुति-परम्परा से प्राप्त मन्त्रों द्वारा।
+- **स्वाधिक्रियासमुचितैः:** अपनी पात्रता और विधि के अनुरूप।
+- **अन्यवाक्यैः:** आचार्य द्वारा स्वीकृत अन्य शरणागति-वाक्यों द्वारा।
+- **त्वदीय चरणौ शरणं गतानाम्:** जिन्होंने आपके चरणों को ही आश्रय बनाया है।
+- **अपरैः न अवाप्या:** वही फल अन्य असम्बद्ध साधनों से प्राप्त नहीं होता।
+
+**तात्पर्यम्**
+
+वाक्य-भेद गौण है; वास्तविक तत्त्व भगवान् के चरणों में अधिकृत और सचेतन शरणागति है।
+
+---
 </details>
 </details>
 
@@ -1996,6 +6175,103 @@ prior to their ascent to ShrI VaikuNTham at the end of their earthly existence.
 मध्ये सतां महितभोग विशेष सिद्ध्यै  
 माङ्गल्य सूत्रमिव बिभ्रति किङ्करत्वम् ॥ 30 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Given to You by the foremost Ācāryas as a daughter is given by Janaka, and accepted in marriage by You, their Lord and husband, these souls bear servitude among the good like a *maṅgalya-sūtra*, for the attainment of the exalted and distinctive enjoyment of Your qualities and service.
+
+**Word-by-word explanation:** As King Janaka gave Sītā, so the foremost Ācāryas hand over the conscious beings to You, who alone are capable of protecting them. You, their husband and Śeṣin, receive them as in marriage. For the sake of obtaining the extraordinary joy of experiencing Your qualities and rendering service to You, those souls carry *kiṅkaratva*, the condition of servitude, among the community of prapannas just as a bride wears the auspicious marriage-thread.
+
+Beginning with this verse the post-surrender duties and disposition of the prapanna are described; here, in particular, the prapanna's steadfastness in his true nature is taught. Prapatti is pictured as a marriage between Bhagavān and the jīva. The Ācārya performs, as it were, the giving away of the bride in the form of *bhara-nyāsa*; Bhagavān, through accepting the burden, performs the equivalent of taking the bride's hand. The jīva's restless search for another protector ends here. From this point onward the prapanna becomes one whose sole desire is to please Bhagavān.
+
+In the sense of the traditional statement that all selves are, in relation to Bhagavān, like the feminine party, every self—irrespective of embodied sex—is a bride of the Lord. Having become the Lord's bride, the self belongs to him and should live like a faithful wife, conducting mind, speech, and body in a manner pleasing to that Supreme Person. Thus this marriage of the self is auspicious in its outcome and productive of blessedness.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> दत्ताः प्रजा जनकवत् तव देशिकेन्द्रैः  
+> पत्याऽभिनन्द्य भवता परिणीयमानाः ।  
+> मध्ये सतां महितभोगविशेषसिद्ध्यै  
+> माङ्गल्यसूत्रमिव बिभ्रति किङ्करत्वम् ॥ ३० ॥
+
+**Translation**
+
+Your foremost ācāryas give the souls to You as a father gives his daughter. Welcomed by You as the bridegroom and taken into union with You, they bear **kiṅkaratva**, servitude to You, like a sacred marriage-thread, in the assembly of the good, for the attainment of the exalted enjoyment of service.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The ācārya's role is expressed through the marriage analogy. He does not retain ownership over the disciple; he presents the disciple to the true Lord. Bhagavān accepts the offered soul and confirms a relationship of belonging.
+
+The mark of that relationship is **kiṅkaratva**. Just as the maṅgalya-sūtra signifies the enduring marital bond, service signifies the jīva's eternal bond of dependence and loving usefulness to the Lord.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The analogy also protects the disciple from imagining mokṣa as mere self-enjoyment. The 'marriage' is ordered toward **mahita-bhoga-viśeṣa**, the exalted joy of intimate service in the company of saints.
+
+Thus the ācārya's gift reaches fulfilment when the disciple consciously wears servitude as an ornament rather than treating it as humiliation.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **देशिकेन्द्रैः दत्ताः:** handed over by eminent teachers.
+- **जनकवत्:** as a father gives his daughter in marriage.
+- **पत्‍या भवता अभिनन्द्य:** joyfully accepted by You, the true Lord and bridegroom.
+- **परिणीयमानाः:** joined to You in a permanent relation of belonging.
+- **सतां मध्ये:** in the community of the righteous and liberated.
+- **किङ्करत्वम् बिभ्रति:** they bear the condition of service as their defining ornament.
+- **माङ्गल्यसूत्रम् इव:** like the auspicious marriage-thread.
+
+**Tātparya**
+
+The ācārya presents the disciple to Bhagavān, and the enduring sign of that relationship is not possession but joyful service.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> दत्ताः प्रजा जनकवत् तव देशिकेन्द्रैः  
+> पत्याऽभिनन्द्य भवता परिणीयमानाः ।  
+> मध्ये सतां महितभोगविशेषसिद्ध्यै  
+> माङ्गल्यसूत्रमिव बिभ्रति किङ्करत्वम् ॥ ३० ॥
+
+**हिन्दी अनुवाद**
+
+श्रेष्ठ आचार्य जीवों को पिता के समान आपको समर्पित करते हैं; आप पति के समान उन्हें आनन्द से स्वीकारते हैं। सन्तों की सभा में वे उत्कृष्ट भगवदनुभव और सेवा की सिद्धि के लिए **किङ्करत्व** को मानो माङ्गल्यसूत्र की तरह धारण करते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+आचार्य स्वयं शिष्य पर अन्तिम स्वामित्व नहीं रखता; वह उसे उसके वास्तविक स्वामी भगवान् को सौंपता है। विवाह-उपमा इसी समर्पण को सुन्दर ढंग से व्यक्त करती है।
+
+इस सम्बन्ध का स्थायी चिह्न **किङ्करत्व** है—भगवान् के लिए उपयोगी होकर सेवा करना। मोक्ष केवल सुख-भोग नहीं, नित्य सेवा का सम्बन्ध है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+आचार्य का दान शिष्य को भगवत्सम्बन्ध में स्थापित करता है। जैसे माङ्गल्यसूत्र वैवाहिक सम्बन्ध का चिह्न है, वैसे ही किङ्करत्व जीव के शेषत्व का चिह्न है।
+
+मोक्ष का आनन्द सेवा-विहीन आत्मकेन्द्रित सुख नहीं, भगवान् और उनके भक्तों की नित्य सेवा है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **देशिकेन्द्रैः दत्ताः:** श्रेष्ठ आचार्यों द्वारा भगवान् को समर्पित किये गये।
+- **जनकवत्:** जैसे पिता कन्या का विवाह करता है।
+- **पत्‍या भवता अभिनन्द्य:** भगवान् द्वारा प्रेमपूर्वक स्वीकारे गये।
+- **परिणीयमानाः:** स्थायी सम्बन्ध में स्थापित।
+- **किङ्करत्वम्:** सेवा ही जीव का अलङ्कार और पहचान।
+- **माङ्गल्यसूत्रम् इव:** जैसे विवाह का पवित्र सूत्र।
+
+**तात्पर्यम्**
+
+आचार्य जीव को उसके स्वामी भगवान् से जोड़ता है; उस सम्बन्ध का सार आनन्दमय नित्य सेवा है।
+
+---
+</details>
 </details>
 
 
@@ -2075,6 +6351,96 @@ Muktha Jeevan sees every thing in Parama Padham and through the power of his own
 आदेहपातमनघाः परिचर्यया ते  
 युञ्जानचिन्त्य युवराज पदं भजन्ति ॥ 31 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O One contemplated by yogins, consecrated by Your compassion so that You may bestow in the divine realm the sovereignty of unfailing service, these sinless persons, until the fall of the body, enjoy the status of a crown prince through service to You.
+
+**Word-by-word explanation:** O Lord contemplated by yogins, through Your perfect grace the prapannas have, as it were, received a consecration that prepares them for the empire of certain and eternal *kaiṅkarya* in Paramapada. Until their present body falls, they live free from sin and, through service to You consisting in obedience to commands and permissions, enjoy a position comparable to that of a crown prince awaiting coronation.
+
+This verse expands the “exalted enjoyment” mentioned previously. Scripture declares the liberated self to be *svarāṭ*, sovereign in the sense proper to liberation, and describes the imperishable Supreme as the highest sovereign. In liberation the self's eight natural qualities beginning with freedom from sin become manifest, and it enjoys the immense bliss of Bhagavad-anubhava. By Bhagavān's compassion it is installed in the kingdom of eternal service. Here the “consecration” points to taking refuge in Bhagavān following the instruction of a true Ācārya.
+
+After performing prapatti, the prapanna should live without transgressing the boundaries of śāstra and should maintain a life free from deliberate sin. Of the karmas accumulated before surrender, all except the portion already admitted for experience as the present *prārabdha* are destroyed. Later accidental faults do not bind in the same way when the prapanna remains properly established. He thus becomes *anagha*, one freed from the relevant stain of sin. Such a blessed person passes the remainder of life here by performing service to Bhagavān, like a crown prince who already belongs to the kingdom but awaits the formal accession.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> दिव्ये पदे नियतकिङ्करताधिराज्यं  
+> दातुं त्वदीयदयया विहिताभिषेकाः ।  
+> आदेहपातमनघाः परिचर्यया ते  
+> युञ्जानचिन्य युवराजपदं भजन्ति ॥ ३१ ॥
+
+**Translation**
+
+Consecrated by Your compassion so as to receive in the divine abode the sovereignty of perpetual service, the sinless ones, until the fall of the body, remain joined to Your service here and occupy, as it were, the position of crown princes.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The surrendered person's present life is interpreted as preparation for the full kingdom of service in Paramapada. The Lord's compassion has already performed the 'consecration'; what remains is the lapse of the present body.
+
+Until then, earthly Bhagavad- and Bhāgavata-kainkarya is analogous to the office of a **yuvarāja**, one already appointed to a royal destiny but not yet installed in its final form.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The verse removes the misconception that post-prapatti life is spiritually empty. Precisely because the final fruit is assured, the remaining life becomes dedicated service, performed without anxiety about self-procured liberation.
+
+**Niyata-kiṅkaratā-adhirājya** means the highest freedom is the unbroken capacity to serve, not independence from the Lord.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **त्वदीयदयया विहिताभिषेकाः:** already consecrated by Your grace.
+- **दिव्ये पदे:** in the supreme divine abode.
+- **नियतकिङ्करता-अधिराज्यम्:** the exalted and irreversible state of eternal service.
+- **आदेहपातम्:** until this body falls.
+- **परिचर्यया ते युञ्जानाः:** occupying themselves in Your service here.
+- **युवराजपदं भजन्ति:** they are like crown princes awaiting full installation.
+
+**Tātparya**
+
+Prapatti gives certainty regarding the final goal, while present life is filled with anticipatory service rather than passivity.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> दिव्ये पदे नियतकिङ्करताधिराज्यं  
+> दातुं त्वदीयदयया विहिताभिषेकाः ।  
+> आदेहपातमनघाः परिचर्यया ते  
+> युञ्जानचिन्य युवराजपदं भजन्ति ॥ ३१ ॥
+
+**हिन्दी अनुवाद**
+
+आपकी दया से वे मानो पहले ही अभिषिक्त हो चुके हैं कि दिव्य परमपद में नित्यकिङ्करत्व का महान् राज्य प्राप्त करें। देहपात तक वे यहाँ आपकी सेवा में लगे हुए मानो युवराज-पद को धारण करते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+प्रपन्न का वर्तमान जीवन परमपद की नित्य सेवा का पूर्वाभ्यास है। भगवान् की कृपा से अन्तिम फल निश्चित हो जाने पर भी संसार में शेष जीवन निष्क्रिय नहीं होता।
+
+यहाँ सेवा करना मानो उस राज्य के युवराज के समान है जिसका पूर्ण अभिषेक आगे होना है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+प्रपत्ति के बाद जीव मोक्ष की चिन्ता से मुक्त होकर सेवा में अधिक स्वतंत्र होता है। **नियतकिङ्करता-अधिराज्य** दिखाता है कि परम स्वातन्त्र्य वास्तव में भगवान् की नित्य सेवा की अखण्ड सामर्थ्य है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **त्वदीयदयया विहिताभिषेकाः:** आपकी दया से मानो अभिषिक्त।
+- **दिव्ये पदे:** परम दिव्य धाम में।
+- **नियतकिङ्करता-अधिराज्यम्:** अविच्छिन्न नित्य सेवा का महान् पद।
+- **आदेहपातम्:** इस शरीर के पतन तक।
+- **परिचर्यया ते युञ्जानाः:** आपकी सेवा में निरन्तर लगे रहते हैं।
+- **युवराजपदं भजन्ति:** मानो युवराज की स्थिति प्राप्त करते हैं।
+
+---
+</details>
 </details>
 
 
@@ -2149,6 +6515,98 @@ The sources of VaishNava Aagamic scholarship The experts at Kaanchi and MelkOte 
 सं ज्ञा विशेष नियमेन समर्चयन्तः  
 प्रीत्या नयन्ति फलवन्ति दिनानि धन्याः ॥ 32 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Those blessed persons whose qualifications are properly regulated worship You with love, according to the diverse Pāñcarātra method and also according to the Vaikhānasa path, observing the particular rules of sacred names; thus they make their days fruitful.
+
+**Word-by-word explanation:** You are to be worshipped by all. Some, according to their fixed entitlement, serve You by the Pāñcarātra Āgama, with its several authorized modes and siddhāntic divisions; others serve according to the Vaikhānasa tradition taught by sages such as Atri, Marīci, Bhṛgu, and others. Following the distinctive regulations of sacred nomenclature required in their respective systems, these fortunate persons worship You with great love and thereby make every day fruitful.
+
+The preceding verse spoke of the prapanna's service; this verse describes one form of such worship. The principal Āgamic systems relevant here are Pāñcarātra and Vaikhānasa. Because Pāñcarātra does not stand in contradiction to the Veda, it is accepted in full as authoritative. Each system itself contains authorized internal varieties, which are to be followed according to one's inherited and received sampradāya; mixing one tantra indiscriminately with another is not intended. This is indicated by the words “regulated qualification.”
+
+The reference to “particular designation” indicates that practitioners of the different traditions contemplate differing sets of divine names in accordance with their own system. Pāñcarātrikas, for example, employ names such as Vāsudeva, Saṅkarṣaṇa, Pradyumna, and Aniruddha, while the Vaikhānasa system uses its own ordered names such as Viṣṇu, Puruṣa, Satya, and Acyuta. The purport is that both are honored traditions and that their contemplations and ritual observances should remain coherent within their own respective systems. Through these they render service to Bhagavān.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> त्वां पाञ्चरात्रिकनयेन पृथग्विधेन  
+> वैखानसेन च पथा नियताधिकराः ।  
+> संज्ञाविशेषनियमेन समर्चयन्तः  
+> प्रीत्या नयन्ति फलवन्ति दिनानि धन्याः ॥ ३२ ॥
+
+**Translation**
+
+Those blessed persons whose eligibility is duly regulated worship You according to the distinct Pāñcarātra method and also according to the Vaikhānasa path, observing the particular names and rules proper to each; with loving worship they make their days fruitful.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse recognizes multiple authoritative Vaiṣṇava āgamic traditions. Pāñcarātra and Vaikhānasa have distinct procedures, technical designations and rules of eligibility, yet both are legitimate forms of worship of the same Supreme Lord when followed according to their own śāstra.
+
+The important qualification is **niyatādhikāra**: one should not mix systems arbitrarily or disregard the rules governing who performs which rite.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+Rāghavārya emphasizes that unity of object does not erase legitimate difference of procedure. The Lord accepts worship offered through the authorized path proper to the worshipper.
+
+Thus fidelity to one's received āgamic discipline itself becomes an expression of devotion and order.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **पाञ्चरात्रिकनयेन पृथग्विधेन:** by the Pāñcarātra system with its own distinctive procedures.
+- **वैखानसेन पथा:** by the Vaikhānasa way with its own rules.
+- **नियताधिकराः:** persons whose authority to perform the rites is duly determined.
+- **संज्ञाविशेषनियमेन:** following the particular technical names, mantras and regulations of the tradition concerned.
+- **समर्चयन्तः:** worshipping Bhagavān properly.
+- **प्रीत्या:** with love, not as a mere mechanical obligation.
+- **फलवन्ति दिनानि नयन्ति:** they make each day spiritually fruitful.
+
+**Tātparya**
+
+Authorized diversity within Bhagavad-ārādhana is accepted. The worshipper's task is faithful observance of the proper tradition rather than self-invented mixing.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> त्वां पाञ्चरात्रिकनयेन पृथग्विधेन  
+> वैखानसेन च पथा नियताधिकराः ।  
+> संज्ञाविशेषनियमेन समर्चयन्तः  
+> प्रीत्या नयन्ति फलवन्ति दिनानि धन्याः ॥ ३२ ॥
+
+**हिन्दी अनुवाद**
+
+नियत अधिकार वाले धन्यजन पाञ्चरात्र की विशिष्ट विधि से और वैखानस मार्ग से, प्रत्येक परम्परा के अपने नाम, नियम और विधान का पालन करते हुए आपकी आराधना करते हैं और प्रेमपूर्वक अपने दिनों को फलवान् बनाते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यह श्लोक पाञ्चरात्र और वैखानस दोनों अधिकृत वैष्णव आगममार्गों को स्वीकार करता है। दोनों की प्रक्रिया, मन्त्र, संज्ञा और अधिकार-व्यवस्था भिन्न हो सकती है, पर आराध्य एक ही परम भगवान् हैं।
+
+**नियताधिकराः** महत्वपूर्ण है—इन मार्गों का मनमाना मिश्रण नहीं, बल्कि अपने अधिकृत परम्परागत विधान का पालन करना चाहिए।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+आराध्य की एकता विधि की सभी भिन्नताओं को मिटा नहीं देती। भगवान् उस आराधना को स्वीकारते हैं जो शास्त्रानुसार उचित परम्परा से की गयी हो।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **पाञ्चरात्रिकनयेन:** पाञ्चरात्र आगम की विधि से।
+- **वैखानसेन पथा:** वैखानस मार्ग से।
+- **नियताधिकराः:** जिन्हें उस विधि का अधिकृत अधिकार प्राप्त है।
+- **संज्ञाविशेषनियमेन:** अपने-अपने आगम के विशिष्ट मन्त्र, नाम और नियमों से।
+- **समर्चयन्तः:** भगवान् की उचित पूजा करते हुए।
+- **प्रीत्या:** प्रेम से।
+- **फलवन्ति दिनानि:** प्रत्येक दिन को भगवत्सेवा से सार्थक बनाते हैं।
+
+---
+</details>
 </details>
 
 
@@ -2199,6 +6657,100 @@ In the previous slOkam, SwAmy DEsikan focused on the aarAdhanam done with one of
 भक्त्या यथार्ह विनिवेशित पत्र पुष्पा ।  
 मालेव काल विहिता हृदयङ्गमा त्वाम्  
 आमोदयत्यनुपराग धियां सपर्या ॥ 33 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> The worship of those whose minds are untouched by attachment and aversion delights You like a heart-pleasing garland: bound by the thread of the ordered duties of varṇa, āśrama, and the like, furnished with leaves and flowers properly offered in devotion, and prepared at the appropriate times.
+
+**Word-by-word explanation:** The worship is “bound” by the thread consisting of the ordered dharmas prescribed for the four varṇas and the āśramas beginning with brahmacarya. It is filled with devotion and contains the proper offering of leaves, flowers, and other suitable items. It is performed at the prescribed times and pleases the heart. Such worship, performed by persons whose understanding is not polluted by passion and hatred, delights You just as a beautiful flower-garland pleases when its flowers are correctly arranged on a strong thread.
+
+This verse teaches worship through the duties of varṇa and āśrama. A devotee should perform the karma and dharma prescribed for his or her station, in accordance with the Gītā's teaching that by being devoted to one's own proper work and worshipping the Lord through that work, a human being attains perfection. These duties are forms of Bhagavān's command. Scripture is therefore the authority for determining what is to be done and not done. The tradition states that śruti and smṛti are the Lord's own command, and that one who violates them is a transgressor of his order; even if such a person calls himself a devotee, the violation cannot be treated lightly. The entire course from prescribed karma up to bhakti is to be undertaken in accordance with śāstra.
+
+Devotion accompanying the proper performance of these duties delights Bhagavān. Those whose hearts are free from violent attachment and aversion are especially dear to him. Kṛṣṇa himself says: “He from whom the world does not shrink and who does not shrink from the world, who is free from excitement, anger, fear, and agitation—he is dear to Me.”
+
+The tradition also describes a subtler garland of flowers especially pleasing to Viṣṇu: ahiṃsā is the first flower; control of the senses another; compassion toward all beings another; forgiveness another; then knowledge, austerity, meditation, and truth. These eight flowers are said to be particularly dear to Viṣṇu. Thus the metaphor of the garland refers not merely to external worship but to a whole life ordered by śāstric duty and inward virtue.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> वर्णाश्रमादिनियतक्रमसूत्रबद्धाः  
+> भक्त्या यथार्हविनिवेशितपत्रपुष्पाः ।  
+> मालेव कालविहिता हृदयङ्गमा त्वां  
+> आमोदयत्यनुपरागधियां सपर्या ॥ ३३ ॥
+
+**Translation**
+
+Service to You, bound together by the ordered thread of varṇa, āśrama and the other prescribed disciplines, and furnished in devotion with leaves and flowers placed as appropriate, is like a garland arranged according to time: it delights You and enters the heart when offered by minds free from alien attachment.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The garland metaphor explains the relation between general devotion and ordered duty. A garland is beautiful because many flowers are held together by a thread; similarly, acts of worship become harmonious when structured by one's legitimate varṇa, āśrama, sūtra and daily obligations.
+
+**Anuparāga-dhī** indicates a mind not coloured by motives foreign to the Lord's pleasure. Such ordered worship becomes fragrant to Him.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The verse rejects both empty formalism and formless enthusiasm. Prescribed order is the thread; bhakti is the freshness and fragrance. Neither should be discarded.
+
+Temporal regulation—daily, fortnightly, annual and occasion-specific duties—also contributes to the 'garland' of a well-ordered religious life.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **वर्णाश्रमादि-नियतक्रम:** the proper sequence of duties belonging to one's station and stage of life.
+- **सूत्रबद्धाः:** tied together like flowers upon a thread by the discipline of one's śrauta/smārta sūtra and tradition.
+- **भक्त्या:** performed with devotion.
+- **यथार्ह-विनिवेशित-पत्र-पुष्पाः:** with each offering placed as fitting.
+- **कालविहिता:** performed at the proper times.
+- **माला इव:** like a well-made garland.
+- **त्वाम् आमोदयति:** it delights and 'fragrances' You.
+
+**Tātparya**
+
+A life of service becomes beautiful when devotion is organized through the lawful disciplines inherited from śāstra and ācārya.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> वर्णाश्रमादिनियतक्रमसूत्रबद्धाः  
+> भक्त्या यथार्हविनिवेशितपत्रपुष्पाः ।  
+> मालेव कालविहिता हृदयङ्गमा त्वां  
+> आमोदयत्यनुपरागधियां सपर्या ॥ ३३ ॥
+
+**हिन्दी अनुवाद**
+
+वर्ण, आश्रम आदि के नियत क्रम और सूत्र से बँधी, भक्ति से यथोचित पत्र-पुष्पों से सजायी गयी, समयानुसार की जाने वाली आपकी सपर्या मानो पुष्पमाला की तरह है; अनन्य चित्त वाले भक्त की ऐसी सेवा आपको सुगन्धित और प्रसन्न करती है।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+जैसे विविध पुष्प धागे से जुड़कर सुन्दर माला बनते हैं, वैसे ही दैनिक जीवन के विविध धर्म वर्ण, आश्रम, सूत्र और समय के अनुशासन से जुड़कर भगवदाराधना का सुन्दर रूप लेते हैं।
+
+भक्ति पुष्पों की ताजगी है और शास्त्रीय क्रम माला का सूत्र। केवल बाह्य विधि या केवल अनियमित भावना—दोनों अपूर्ण हैं।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+नित्य, नैमित्तिक और कालविशेष कर्तव्य भगवान् की सेवा में समाहित होने पर सपर्या का अंग बनते हैं। **अनुपरागधि** वह बुद्धि है जो अन्य स्वार्थरंग से दूषित न हो।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **वर्णाश्रमादिनियतक्रम:** अपनी जीवनस्थिति के शास्त्रोक्त कर्तव्य।
+- **सूत्रबद्धाः:** परम्परागत सूत्र-विधान से सम्बद्ध।
+- **भक्त्या:** प्रेमपूर्वक।
+- **यथार्हपत्रपुष्पाः:** प्रसङ्गानुसार उचित उपहार।
+- **कालविहिता:** उचित समय पर की गयी।
+- **मालेव:** सुन्दर माला के समान।
+- **त्वामामोदयति:** भगवान् को प्रसन्न करती है।
+
+---
 </details>
 </details>
 
@@ -2273,6 +6825,94 @@ MaRRumOr Dhaivam uLathenRu iruppArOdu uRRilEn, uRRathum UnnnadiyArkku adimai maR
 प्राप्तुं तवैव पद पद्म युगं प्रतीताः  
 पातिव्रतीं त्वयि वहन्ति परावरज्ञाः ॥ 34 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Brahmā, Girīśa, and all the other gods produce fruits comparable to hell when taken as independent ends. Casting them all aside, those who know the higher and the lower and are renowned for right understanding maintain toward You the fidelity of a devoted wife, desiring to reach Your pair of lotus feet alone.
+
+**Word-by-word explanation:** Brahmā, Rudra, and the other devas, when sought as separate final ends, can grant only limited fruits that, when compared with the bliss of Bhagavān, are like hell because they are impermanent and keep the soul within saṃsāra. Those excellent practitioners who know who is supreme and who is subordinate renounce all such independent recourse. Desiring to obtain only Your two lotus feet, they preserve toward You—omniscient, omnipotent, and the protector of all—the exclusive fidelity exemplified by a chaste and devoted wife.
+
+Those who worship Bhagavān but also worship other deities as separate recourses are described as middle-level practitioners. The highest *ekāntins*, however, serve Śrīman Nārāyaṇa alone as the universal cause for every puruṣārtha they legitimately seek. Higher still are the *paramaikāntins*: they do not set even another benefit as their goal, but worship Bhagavān simply in order to reach his lotus feet and enjoy the supreme bliss of serving him. This verse extols those exclusive, highest-qualified devotees. Just as an ideal wife maintains uninterrupted fidelity to her husband alone, the highest self should preserve exclusive devotion to Bhagavān, its one true Master.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> ब्रह्मा गिरीश इतरेऽप्यमरा य एते  
+> निर्धूय तान् निरयतुल्यफलप्रसूतीन् ।  
+> प्राप्तुं तवैव पदपद्मयुगं प्रतीताः  
+> पातिव्रतीं त्वयि वहन्ति परावरज्ञाः ॥ ३४ ॥
+
+**Translation**
+
+Those who know the hierarchy of higher and lower realities, determined to attain Your two lotus feet alone, set aside Brahmā, Giriśa and the other gods as givers of fruits that, compared with Your attainment, are like hell; toward You they maintain the fidelity of a devoted wife.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The comparison concerns exclusive dependence for the supreme goal. Even exalted heavenly fruits are temporary and therefore, to one who seeks mokṣa, comparable to suffering because they inevitably terminate and return the experiencer to saṃsāra.
+
+The prapanna's relation to the Lord is therefore **pātivratya**—exclusive, loyal and unshared in the matter of ultimate refuge.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The verse does not deny functional reverence within the cosmic order. It denies that finite deities and finite rewards should compete with the Supreme Lord as the chosen saviour and final end.
+
+Knowledge of **parāvara**, what is supreme and subordinate, naturally issues in exclusive śaraṇāgati.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **ब्रह्मा गिरीश इतरे अमराः:** Brahmā, Śiva and other devas.
+- **निरयतुल्यफलप्रसूतीन्:** their finite boons are, from the standpoint of mokṣa, as undesirable as hell because they end and return one to saṃsāra.
+- **तान् निर्धूय:** setting such rival dependence aside.
+- **तवैव पदपद्मयुगम् प्राप्तुम्:** desiring Your two lotus feet alone.
+- **परावरज्ञाः:** those who know the true hierarchy of realities.
+- **पातिव्रतीं त्वयि वहन्ति:** they maintain exclusive fidelity to You.
+
+**Tātparya**
+
+The prapanna's exclusivity concerns the ultimate protector and goal. Mokṣa-seeking devotion is undivided.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> ब्रह्मा गिरीश इतरेऽप्यमरा य एते  
+> निर्धूय तान् निरयतुल्यफलप्रसूतीन् ।  
+> प्राप्तुं तवैव पदपद्मयुगं प्रतीताः  
+> पातिव्रतीं त्वयि वहन्ति परावरज्ञाः ॥ ३४ ॥
+
+**हिन्दी अनुवाद**
+
+जो पर और अपर का यथार्थ ज्ञान रखते हैं, वे ब्रह्मा, गिरीश और अन्य देवताओं से प्राप्त सीमित फलों को—आपकी प्राप्ति की तुलना में नरकसमान अस्थायी समझकर—छोड़ देते हैं और केवल आपके चरणकमलों की प्राप्ति के लिए आपके प्रति पतिव्रता के समान अनन्यता रखते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यहाँ विषय अन्तिम शरण और परम फल का है। देवताओं के पद और वर अपने स्थान पर मान्य हैं, पर वे सीमित और क्षयी हैं। मोक्षकामी के लिए वे परम भगवत्प्राप्ति की तुलना में तुच्छ हैं।
+
+इसलिए प्रपन्न का भगवान् के प्रति सम्बन्ध **पातिव्रत्य** के समान अनन्य होता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+अन्य देवताओं का सामान्य सम्मान और परम आश्रय का चुनाव अलग विषय हैं। मोक्ष देने में परम स्वतन्त्र भगवान् ही एकमात्र शरण्य हैं।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **ब्रह्मा गिरीश इतरे अमराः:** ब्रह्मा, शिव आदि देवगण।
+- **निरयतुल्यफलप्रसूतीन्:** उनके अस्थायी फल मोक्ष की तुलना में दुःखद और तुच्छ हैं।
+- **तान् निर्धूय:** उन पर परम निर्भरता छोड़कर।
+- **तवैव पदपद्मयुगम्:** आपके चरणकमल ही परम लक्ष्य।
+- **परावरज्ञाः:** तत्त्वक्रम को जानने वाले।
+- **पातिव्रतीं त्वयि वहन्ति:** आपके प्रति एकनिष्ठ रहते हैं।
+
+---
+</details>
 </details>
 
 
@@ -2334,6 +6974,105 @@ We are the thankful inheritors of the sampradhAyam blessed to us by the Lord, wh
 भक्तेषु ते वर गुणार्णव पारतन्त्र्यात्  
 दास्यं भजन्ति विपणि व्यवहार योग्यम् ॥ 35 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Lord, ocean of excellent qualities, those who know Your qualities, because they are wholly dependent upon You, do not insist even upon their own essential śeṣatva that exists for whatever special use You desire; instead, among Your devotees they embrace a servitude fit, as it were, even for the marketplace.
+
+**Word-by-word explanation:** O Master, ocean of blessed qualities, the self's intrinsic condition of *śeṣatva* means that it stands ready to be used in whatever way You wish. Yet those who truly know Your qualities do not selfishly insist upon even that relation as though it were to be enjoyed only directly toward You. Because they are completely dependent upon You, they also embrace service toward Your devotees. Their willingness to be disposed of for the service of the Bhāgavatas is so complete that it is poetically compared to something available for transaction in the marketplace.
+
+Here Śrīmad Ācārya teaches steadfastness in *Bhāgavata-śeṣatva*. That the jīva is the *śeṣa*, the servant and belonging, of Bhagavān is established by the middle letter of the Praṇava and by the word *namaḥ*. Such a self exists by its very nature to bring satisfaction to Bhagavān. While bound, it learns Bhagavān's intention through śāstra; in liberation it knows that will directly. Acting in accordance with the Lord's intention is therefore integral to its true nature.
+
+When Bhagavān's intention is examined, it becomes clear that service to his devotees is especially pleasing to him. The tradition declares: “My love is greater toward those who are devoted to My devotees; therefore the devotees of My devotees are especially to be honored.” It praises “affection for the people devoted to Me,” and says: “Those who worship no other deity, who love My devotees, and who have taken refuge in Me alone are proclaimed to be My devotees.” Hence one who loves Bhagavān's devotee becomes especially dear to Bhagavān.
+
+Just as Bhagavān honors the jñānī with the words, “The jñānī is My very self—such is My judgment,” he similarly honors the devotees of devotees. This Bhāgavata-śeṣatva is established because it fulfills Bhagavān's will; it also arises from recognition of the devotees' qualities, in accordance with the principle that one becomes a servant through knowledge of another's excellence.
+
+The objection that Bhāgavata-śeṣatva would damage *paramaikāntitva* is invalid. It is precisely conduct consonant with supreme exclusivity, because it follows the will of one's sole Lord. Since this service to the Bhāgavatas arises from the knowledge that one is Bhagavān's śeṣa, it contains no petty ulterior motive. Because it continues even in the liberated state it is natural; because it is occasioned by the special knowledge of relation to Bhagavān, it also has a relational basis. There is no contradiction in Bhāgavatas being mutually śeṣa and, in a derivative sense, śeṣin toward one another. By his independent will Bhagavān has bestowed upon his devotees this privilege. Every conscious being belongs to the Lord and is available for whatever use pleases him. Therefore, according to his desire, the relations of serving and being served among Bhāgavatas arise.
+
+In this way Bhāgavata-śeṣatva and Bhāgavata-kaiṅkarya constitute the very summit of the puruṣārtha. Bhagavān's sovereignty and enjoyership themselves become manifest when he establishes his devotees in mutual relations of service and delights in them. Thus the verse teaches Bhāgavata-śeṣatva as the supreme mode of steadfastness after surrender.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> नाथ त्वदिष्टविनियोगविशेषसिद्धं  
+> शेषत्वसारमनपेक्ष्य निजं गुणज्ञाः ।  
+> भक्तेषु ते वरगुणार्णवपारतन्त्र्यात्  
+> दास्यं भजन्ति विपणिव्यवहारयोग्यम् ॥ ३५ ॥
+
+**Translation**
+
+O Lord! Those who know the true value of qualities, understanding that the essence of being Your dependent is specially fulfilled in employment according to Your desire, do not seek merely a private form of service for themselves; because of their dependence upon the ocean of Your excellent qualities, they embrace service to Your devotees—a service so concrete that it enters even ordinary mutual dealings.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The heart of **śeṣatva** is not the servant's self-chosen activity but readiness to be employed as the Master wishes. Since the Lord especially delights in service rendered to His devotees, Bhāgavata-kainkarya becomes a high expression of servitude to Him.
+
+The difficult phrase concerning ordinary dealings is taken to mean that this service is not confined to liturgical moments. It may enter practical, bodily, social and material acts performed for devotees.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The commentator distinguishes self-regarding spirituality from true pāratantrya. A servant does not insist, “I will serve only the Master directly and in the form I prefer.” He allows the Master's preference to determine the mode of service.
+
+Because Bhagavān is pleased by honour shown to His bhaktas, dāsya toward them is not a diversion from His service but its mature form.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **त्वदिष्ट-विनियोग-विशेष-सिद्धम्:** perfected by being employed exactly as You desire.
+- **शेषत्व-सारम्:** the essence of the jīva's nature as belonging to and existing for the Lord.
+- **निजम् अनपेक्ष्य:** without clinging to a self-chosen private notion of service.
+- **ते भक्तेषु:** toward Your devotees.
+- **वरगुणार्णव-पारतन्त्र्यात्:** because they are dependent on You, the ocean of excellent qualities, and therefore value what You value.
+- **दास्यम् भजन्ति:** they embrace servitude.
+
+**Tātparya**
+
+Bhāgavata-kainkarya is a privileged form of Bhagavad-kainkarya because it fulfils the Master's own preference.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> नाथ त्वदिष्टविनियोगविशेषसिद्धं  
+> शेषत्वसारमनपेक्ष्य निजं गुणज्ञाः ।  
+> भक्तेषु ते वरगुणार्णवपारतन्त्र्यात्  
+> दास्यं भजन्ति विपणिव्यवहारयोग्यम् ॥ ३५ ॥
+
+**हिन्दी अनुवाद**
+
+हे नाथ! गुणों का यथार्थ ज्ञान रखने वाले यह समझते हैं कि शेषत्व का सार आपकी इच्छा के अनुसार उपयोग में आना है। इसलिए वे केवल अपने चुने हुए प्रत्यक्ष भगवत्सेवा-रूप पर आग्रह न करके, आपके श्रेष्ठ गुणों के प्रति परतन्त्रता से आपके भक्तों की सेवा भी स्वीकारते हैं—ऐसी सेवा जो व्यवहारिक जीवन के साधारण कार्यों तक फैलती है।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+शेषत्व का अर्थ यह नहीं कि सेवक अपनी रुचि की सेवा चुने; वास्तविक शेष भगवान् की इच्छा के अनुसार नियोजित होता है। भगवान् अपने भक्तों की सेवा से विशेष प्रसन्न होते हैं, इसलिए भागवत-कैङ्कर्य भगवद्-कैङ्कर्य का उच्च रूप है।
+
+श्लोक का व्यवहार-सूचक पद बताता है कि यह सेवा केवल पूजा-मन्दिर तक सीमित नहीं; दैनिक, शारीरिक, सामाजिक और व्यावहारिक सहायता भी इसमें आती है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+यदि सेवक कहे कि “मैं केवल भगवान् की ही सेवा करूँगा, उनके भक्तों की नहीं,” तो उसमें अपनी रुचि का आग्रह शेष रह जाता है। वास्तविक परतन्त्रता में भगवान् की प्रिय वस्तु और भगवान् के प्रिय जन भी सेवा के विषय बनते हैं।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **त्वदिष्टविनियोगविशेषसिद्धम्:** आपकी इच्छा के अनुसार नियोजित होने में शेषत्व की सिद्धि।
+- **शेषत्वसारम्:** जीव का भगवान् के लिए अस्तित्व।
+- **निजमनपेक्ष्य:** केवल अपनी चुनी हुई सेवा पर आग्रह न रखना।
+- **ते भक्तेषु:** आपके भक्तों के प्रति।
+- **दास्यं भजन्ति:** सेवाभाव स्वीकारते हैं।
+
+**तात्पर्यम्**
+
+भागवत-सेवा भगवान् की इच्छा के कारण भगवत्सेवा का ही परिपक्व रूप है।
+
+---
+</details>
 </details>
 
 
@@ -2385,6 +7124,98 @@ and Bhaktha PrahlAdhan’s UpadEsam to his class mates (shravaNam Keertanam) com
 धीरास्तृणीकृत विरिञ्च पुरन्दराद्याः  
 कालं क्षिपन्ति भगवन् करणैरवन्ध्यैः ॥ 36 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Bhagavān, made secure by the good who have taken You alone as refuge, the steadfast keep far away from those who offend You as from snakes and the like. Treating the stations of Brahmā, Indra, and others as straw, they pass their time with senses made fruitful in Your service.
+
+**Word-by-word explanation:** Those of firm understanding, having taken refuge in You with great faith, become “with a protector” through association with the wise who have You alone as refuge. They avoid persons hostile to You just as one moves away from snakes, fire, and similar dangers. They regard even the high offices of Brahmā, Indra, and others as no more than blades of grass. With their senses rendered fruitful rather than wasted—because employed in service to You—they pass the remainder of their lives.
+
+A prapanna must live among many kinds of people. With reference to spiritual conduct, these can be viewed as favorable, hostile, and neutral. The favorable are the great Bhagavad-bhaktas. One should rejoice on seeing them, associate with them, serve them, and become immersed in the mutual delight expressed by the words “they rejoice and sport together.” Those who are actively hostile toward Bhagavān and his devotees should be avoided as one avoids snakes, fire, and other dangers. Neutral persons need not become the center of one's spiritual attention.
+
+Failure to maintain this discrimination generally arises from attachment to wealth and pleasure. For some petty worldly advantage a person may honor the hostile and neglect the favorable, thereby becoming liable to Bhagavān's displeasure. The prapanna should therefore keep his dealings pure and act in accordance with steadfastness in his own true nature. The texts say in substance that just as a householder is not pleased by one who dishonors his son, Bhagavān is not pleased by one who neglects his good devotees; and that a devotee should avoid close association with foolish, sinful, cruel revilers of Bhagavān and śāstra, for destructive company brings ruin.
+
+Thus the prapanna passes time in prescribed conduct and service. Compared with the attainment of Bhagavān's eternal service, all other offices, including those of Brahmā and Indra, are insignificant and therefore not desired. The tradition accordingly prays that our time may pass in the company of the good, dwelling with them and delighting in the hearing of truth.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> सद्भिस्त्वदेकशरणैर्नियतं सनाथाः  
+> सर्पादिवत् त्वदपराधिषु दूरयाताः ।  
+> धीरास्तृणीकृतविरिञ्चपुरन्दराद्याः  
+> कालं क्षिपन्ति भगवन् करणैरवन्ध्यैः ॥ ३६ ॥
+
+**Translation**
+
+O Bhagavān! Made secure by good people who take You alone as refuge, keeping far away from those who offend You as from serpents, regarding Brahmā, Indra and the like as mere straw in comparison with You, the steadfast spend their time without allowing their faculties to become fruitless.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+This is a concise portrait of post-prapatti conduct. The surrendered live in the company of devotees, avoid influences hostile to the Lord, maintain exclusive valuation of the supreme goal, and employ body, speech and mind in fruitful service.
+
+**Sā-nāthāḥ**—they live as persons who have a Lord. Their ethics therefore arise from belonging, not from fear that they must manufacture liberation by their own effort.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+Avoidance of offenders is compared to avoidance of serpents because association shapes disposition. The point is not hatred of persons but protection from attitudes that undermine devotion and service.
+
+Likewise, 'treating Brahmā and Indra as straw' refers to their rewards and status when compared with Bhagavad-anubhava, not to crude disrespect.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **त्वदेकशरणैः सद्भिः:** with saintly people whose sole refuge is You.
+- **सनाथाः:** living as those who know they possess a protector and master.
+- **त्वदपराधिषु सर्पादिवत् दूरयाताः:** keeping away from persons or attitudes that offend You, as one avoids a snake.
+- **तृणीकृत-विरिञ्च-पुरन्दर-आद्याः:** regarding even the highest finite stations as insignificant beside Your service.
+- **करणैः अवन्ध्यैः:** making the senses and faculties fruitful in service.
+- **कालं क्षिपन्ति:** thus they pass the remainder of life.
+
+**Tātparya**
+
+After surrender, life is disciplined by good association, avoidance of what harms devotion, exclusive orientation to the Lord, and constant kainkarya.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> सद्भिस्त्वदेकशरणैर्नियतं सनाथाः  
+> सर्पादिवत् त्वदपराधिषु दूरयाताः ।  
+> धीरास्तृणीकृतविरिञ्चपुरन्दराद्याः  
+> कालं क्षिपन्ति भगवन् करणैरवन्ध्यैः ॥ ३६ ॥
+
+**हिन्दी अनुवाद**
+
+हे भगवन्! आपके एकमात्र आश्रय बने सत्पुरुषों के संग से सनाथ हुए धीरजन, आपके अपराधी भावों और दुष्प्रभावों से सर्प के समान दूर रहते हैं, ब्रह्मा-इन्द्र आदि के सीमित पदों को तृणवत् मानते हैं और अपने शरीर, वाणी तथा इन्द्रियों को निष्फल न होने देकर समय व्यतीत करते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यह प्रपत्ति के बाद के जीवन का संक्षिप्त चित्र है—सत्सङ्ग, प्रतिकूल सङ्ग से दूरी, भगवान् के अतिरिक्त परम फल में अरुचि, और सभी करणों को सेवा में लगाना।
+
+**सनाथ** का अर्थ है—अब वह जीव अपने को अनाथ नहीं समझता; उसका स्वामी और रक्षक निश्चित है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+सर्प की उपमा व्यक्ति-घृणा के लिए नहीं, बल्कि ऐसे सङ्ग से सावधानी के लिए है जो भक्ति को नष्ट कर सकता है। ब्रह्मा-इन्द्र को तृणवत् कहना उनके व्यक्तित्व का अपमान नहीं, उनके सीमित पदों को भगवदनुभव की तुलना में तुच्छ मानना है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **त्वदेकशरणैः सद्भिः:** आपके अनन्य भक्तों के सङ्ग से।
+- **सनाथाः:** अपने प्रभु और रक्षक को जानकर।
+- **त्वदपराधिषु दूरयाताः:** भगवान्-विरोधी भाव से दूर।
+- **सर्पादिवत्:** जैसे विषैले सर्प से बचते हैं।
+- **तृणीकृतविरिञ्चपुरन्दराद्याः:** सीमित दैविक पदों को तुच्छ मानते हैं।
+- **करणैरवन्ध्यैः:** इन्द्रियों और कर्मेन्द्रियों को सेवा में सार्थक बनाते हैं।
+
+---
+</details>
 </details>
 
 
@@ -2435,6 +7266,95 @@ These ten IndhriyAs (DhravyAs) join with Manas (mind) at the time of the exit of
 भूतेष्वयं पुनरसौ त्वयि तैः समेति ।  
 साधारणोत्क्रमण कर्म समाश्रितानां  
 यन्त्रा मुकुन्द भवतैव यथा यमादेः ॥ 37 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Mukunda, for those who have taken refuge in You, just as for those subject to Yama and the rest, the common process of departure is brought about by You alone, the Controller: speech and the other senses merge into mind; that mind into the vital breath; the vital breath joins the jīva; and this jīva, united with the subtle elements, then comes to You.
+
+**Word-by-word explanation:** The bodily process of death is, at its general level, the same for those who have taken refuge in You and for ordinary persons under the governance of Yama and the cosmic order, because You are ultimately the Controller of both. The ten senses beginning with speech collect into the mind. That mind, together with the senses, is gathered into the vital breath. The vital breath joins the jīva. The jīva then becomes associated with the subtle elements; in this gathered condition the soul destined for liberation comes under Your direct guidance.
+
+This verse describes *utkrānti*, the departure of the jīva from the body. The indwelling Lord himself is the one who causes the self to depart from a body that has arisen under karma. He releases the jīva from the prison of the gross body through a definite order. Up to a point this process of departure is common to the knower of Brahman and to others. Scriptural passages describing the successive gathering or merging of functions—into mind, vital breath, the subtle elements, and finally under the supreme controller—are to be understood here.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> वागादिकं मनसि तत् पवने स जीवे  
+> भूतेष्वयं पुनरसौ त्वयि तैः समेति ।  
+> साधारणोत्क्रमणकर्मसमाश्रितानां  
+> यन्त्रा मुकुन्द भवतैव यथा यमादेः ॥ ३७ ॥
+
+**Translation**
+
+Speech and the other faculties merge into mind; mind into the vital breath; that into the jīva; the jīva again becomes connected with the elements, and with them comes to rest in You. O Mukunda, for those undergoing the common process of departure, You are the controller—just as You are the controller of Yama and the other cosmic powers.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse outlines the ordinary sequence of **utkrānti**, the withdrawal of faculties at death. Speech and senses cease into mind, mind is gathered into prāṇa, and the subtle complex remains associated with the jīva and the elements according to scriptural teaching.
+
+Yet this process is never autonomous. The Lord is the inner ruler of the departing soul, of the elements, and of Yama and all agencies connected with death.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+This general account prepares the special departure of the prapanna described next. Even before the distinctive path begins, the Lord's governance is universal.
+
+The word **yantrā** conveys controller/director. No cosmic official exercises final independent jurisdiction over one who belongs to the Supreme.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **वागादिकम् मनसि:** speech and the senses are withdrawn into mind.
+- **तत् पवने:** mind is gathered into the vital breath.
+- **स जीवे:** the vital function is associated with the departing jīva.
+- **भूतेषु:** the subtle elemental basis remains connected with it.
+- **त्वयि समेति:** all ultimately stand under You, their inner ruler.
+- **साधारण-उत्क्रमण-कर्म:** the general process of leaving the body.
+- **यमादेः यन्त्रा:** You control Yama and the other authorities as well.
+
+**Tātparya**
+
+Death itself is within Bhagavān's governance. The prapanna therefore need not imagine an independent hostile power standing between the soul and its Lord.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> वागादिकं मनसि तत् पवने स जीवे  
+> भूतेष्वयं पुनरसौ त्वयि तैः समेति ।  
+> साधारणोत्क्रमणकर्मसमाश्रितानां  
+> यन्त्रा मुकुन्द भवतैव यथा यमादेः ॥ ३७ ॥
+
+**हिन्दी अनुवाद**
+
+वाणी आदि इन्द्रियाँ मन में, मन प्राण में, प्राण जीव में, और जीव सूक्ष्म भूतों के साथ अन्ततः आप पर आश्रित होता है। हे मुकुन्द! सामान्य उत्क्रमण-क्रम में भी आप ही जीव के नियन्ता हैं, जैसे यमादि देवशक्तियों के भी नियन्ता आप ही हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+मृत्यु के समय इन्द्रियों की क्रमशः निवृत्ति उपनिषद् में कही गयी है—वाणी और अन्य इन्द्रियाँ मन में, मन प्राण में, और सूक्ष्म देह जीव के साथ आगे बढ़ती है।
+
+किन्तु यह सम्पूर्ण प्रक्रिया स्वतन्त्र नहीं। यम, तत्व और जीव—सभी भगवान् के अन्तर्यामित्व के अधीन हैं।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+यह सामान्य उत्क्रमण का वर्णन अगले श्लोक में प्रपन्न के विशेष मार्ग की भूमिका है। मृत्यु की प्रक्रिया में भी कोई शक्ति भगवान् से स्वतंत्र नहीं।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **वागादिकं मनसि:** वाणी और इन्द्रियाँ मन में लीन।
+- **तत् पवने:** मन प्राण में।
+- **स जीवे:** प्राण जीव से संयुक्त।
+- **भूतेषु:** सूक्ष्म भूतों का सम्बन्ध बना रहता है।
+- **त्वयि समेति:** सब अन्ततः आपके शासन में।
+- **यमादेः यन्त्रा:** यम आदि के भी नियन्ता आप हैं।
+
+---
 </details>
 </details>
 
@@ -2498,6 +7418,103 @@ a By the passage of , “sankalpita aayu: avadIn PrapannAn sapadi nija padE svay
 सङ्कल्पितायु रवधीन् सपदि प्रपन्नान् ।  
 हार्दः स्वयं निजपदे विनिवेशयिष्यन्  
 नाडीं प्रवेशयसि नाथ शताधिकां त्वम् ॥ 38 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Lord, whether in the southern or northern course of the sun, by night or by day, when the lifespan fixed by Your resolve reaches its end, You, dwelling in the heart, Yourself cause the prapannas to enter the hundred-and-first nāḍī, intending immediately to establish them in Your own abode.
+
+**Word-by-word explanation:** A prapanna's appointed lifespan proceeds according to Your resolve. Whether death occurs during *dakṣiṇāyana* or *uttarāyaṇa*, at night or in daytime, these distinctions do not obstruct him. You are the indwelling Lord in the heart. Desiring to place the surrendered soul in Your own non-material realm, You Yourself cause the jīva—together with the senses, vital airs, and subtle elements—to enter, at the time of departure, the hundred-and-first channel, the Brahma-nāḍī.
+
+The preceding verse described the part of departure common to knowers and non-knowers. This verse explains how the prapanna who knows Brahman leaves the body and proceeds toward Bhagavān.
+
+A prapanna may, according to the accepted terms of surrender, remain in embodiment until the appropriate moment; for some, liberation follows only after the dispositions linked with the present body are completed. The end of the relation with the present body is ordinarily the boundary of the waiting period. If one possessed complete *mahā-viśvāsa* at the time of prapatti, later weakness of understanding should not arise. If one later turns toward another deity as an independent refuge or becomes attached to another supposed means, that reveals weakness in one's confidence. The Lord gathers and corrects such tendencies, producing complete confidence and establishing the soul firmly in prapatti. For one free from such contrary turns there is no reason to fear delay beyond the time sought in surrender.
+
+For the prapanna, therefore, liberation is not restricted by the auspiciousness of day or night, bright fortnight or dark, northern or southern course of the sun. Statements praising daytime, the bright fortnight, or *uttarāyaṇa* as favorable to departure pertain to other contexts and to practitioners whose means has not reached the distinctive completion of prapatti. The Brahma-sūtras too teach that night does not obstruct the knower because the relevant relation endures as long as the body lasts, and that the southern course likewise does not invalidate attainment. Thus the prapanna can attain mokṣa at the time granted in accordance with the surrender.
+
+The latter half of the verse describes the distinctive passage of the knower at death. In the order previously stated, the senses, vital breath, and subtle elements gather around the jīva. The naturally benevolent indwelling Lord removes the pain of departure, leads the jīva out of the gross body, and causes it to enter the Brahma-nāḍī, which is the gateway to the *arcirādi-mārga*. From there it proceeds supported by the rays of the sun.
+
+Scripture speaks of innumerable channels radiating from the heart and describes one upward channel that pierces the solar sphere and leads beyond Brahma-loka toward the supreme goal. It also teaches that there are a hundred and one principal nāḍīs of the heart, one of which rises through the crown; one who ascends through it attains immortality, while the others lead to different departures. The compassionate indwelling Lord prevents the liberated-bound soul from going out through another channel and guides it specifically into the Brahma-nāḍī. Thus this verse praises Bhagavān's supreme beneficence even in the moment of death.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> सव्यान्ययोरयनयोर्निशि वासरे वा  
+> सङ्कल्पितायुरवधीन् सपदि प्रपन्नान् ।  
+> हार्दः स्वयं निजपदे विनिवेशयिष्यन्  
+> नाडीं प्रवेशयसि नाथ शताधिकां त्वम् ॥ ३८ ॥
+
+**Translation**
+
+O Lord! Whether in the southern or northern course of the sun, by night or by day, when the appointed span of life has ended, You Yourself, present in the heart, intending to place the prapannas in Your own abode, cause them to enter the nāḍī that is beyond the hundred.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The prapanna's departure is not dependent on auspicious calendrical circumstances. The distinctions of day and night or northern and southern solar course do not obstruct one whose mokṣa has been entrusted to the Lord.
+
+At the proper end of life, the indwelling Lord guides the soul into the **hundred-and-first nāḍī**, the channel associated in the Upaniṣadic teaching with the upward path of liberation.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The key assurance is **hārdaḥ svayam**—the Lord dwelling in the heart personally performs the guiding action. The prapanna is not required at the final moment to reconstruct a difficult meditative technique.
+
+The appointed life-span remains governed by prior determination, but once its limit is reached the Lord fulfils the protection He accepted.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **सव्य-अन्ययोः अयनयोः:** whether in dakṣiṇāyana or uttarāyaṇa.
+- **निशि वा वासरे वा:** whether death occurs by night or day.
+- **सङ्कल्पित-आयुरवधीन्:** when the life-span determined for the body is complete.
+- **प्रपन्नान्:** those who have surrendered.
+- **हार्दः:** You as the antaryāmin dwelling in the heart.
+- **निजपदे विनिवेशयिष्यन्:** intending to establish them in Your own supreme abode.
+- **शताधिकां नाडीं प्रवेशयसि:** You lead them through the nāḍī beyond the hundred, the liberating channel.
+
+**Tātparya**
+
+The Lord personally assumes responsibility for the prapanna's final departure; accidental time of death does not defeat His promise.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> सव्यान्ययोरयनयोर्निशि वासरे वा  
+> सङ्कल्पितायुरवधीन् सपदि प्रपन्नान् ।  
+> हार्दः स्वयं निजपदे विनिवेशयिष्यन्  
+> नाडीं प्रवेशयसि नाथ शताधिकां त्वम् ॥ ३८ ॥
+
+**हिन्दी अनुवाद**
+
+हे नाथ! उत्तरायण हो या दक्षिणायण, रात्रि हो या दिन—नियत आयु पूर्ण होने पर आप स्वयं हृदयस्थ अन्तर्यामी रूप से प्रपन्न को अपने धाम में स्थापित करने के लिए उसे सौ से अधिक, अर्थात् एक सौ पहली नाड़ी में प्रवेश कराते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+प्रपन्न का मोक्ष मृत्यु के बाह्य काल-शुभाशुभ पर निर्भर नहीं। दिन-रात्रि या उत्तरायण-दक्षिणायण उसकी भगवान्-स्वीकृत शरणागति को निष्फल नहीं कर सकते।
+
+आयु समाप्त होने पर भगवान् स्वयं उसे **एक सौ पहली नाड़ी** से ऊपर ले जाते हैं।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**हार्दः स्वयं** विशेष आश्वासन है—हृदय में स्थित भगवान् स्वयं मार्गदर्शक बनते हैं। अन्तिम क्षण में प्रपन्न को कोई जटिल योग-स्मरण स्वयं से सिद्ध नहीं करना पड़ता।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **अयनयोः:** उत्तरायण या दक्षिणायण में।
+- **निशि वा वासरे वा:** रात या दिन में।
+- **सङ्कल्पितायुरवधीन्:** नियत आयु समाप्त होने पर।
+- **हार्दः:** हृदयस्थ भगवान्।
+- **निजपदे विनिवेशयिष्यन्:** अपने परमपद में स्थापित करने की इच्छा से।
+- **शताधिकां नाडीं प्रवेशयसि:** एक सौ पहली नाड़ी से ऊपर ले जाते हैं।
+
+---
 </details>
 </details>
 
@@ -2583,6 +7600,114 @@ This is the fruit of travel by ArchirAdhi Maargam to ShrI VaikuNTham by the Mukt
 सं वत्सरो मरुदशीतकरः शशाङ्कः ।  
 सौदामनी जलपतिर्वलजित् प्रजेशः  
 इत्यातिवाहिक सखो नयसि स्वकीयान् ॥ 39 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Fire, day, the bright fortnight, the northern course, the year, wind, the sun, the moon, lightning, Varuṇa, Indra, and Prajāpati—making these *ativāhikas* Your friendly guides, You lead Your own people to Yourself.
+
+**Word-by-word explanation:** The deities presiding over flame, daytime, the bright half of the month, the northern course of the sun, the year, Vāyu, the sun, the moon, lightning, Varuṇa, Indra, Prajāpati, and the remaining stages of the bright path are the *ativāhikas*, divinely appointed conductors. You make them friends and escorts of the liberated-bound soul and through them lead those who belong to You toward Yourself.
+
+The previous verse described departure through the channel at the crown. This verse explains how the Lord who loves those dependent upon him brings the mumukṣu who has entered that channel through the successive guides of the *arcirādi-mārga*. The Upaniṣads say that those who know and those forest-dwellers who worship with faith and truth reach flame; from flame they reach day; from day the waxing fortnight; from that the six months of the sun's northern course; then the year, the world of the gods, the sun, lightning, and at lightning a superhuman person who conducts them onward to Brahman. The Brahma-sūtras, in discussing whether these stages are merely marks of the road or conscious guides, concludes from the scriptural indications that they are *ativāhikas*—presiding deities appointed by the Supreme Person who actively escort the traveler.
+
+The compassionate Bhagavān has assured his devotee in the sense, “I remember My devotee and lead him to the supreme goal.” He therefore remains the principal agent, transferring the soul from one boundary to the next until it reaches the divine abode. Honored by the presiding deities of flame, day, bright fortnight, the northern course, the year, and the subsequent stages, the liberated soul passes through the solar sphere and proceeds through the solar realm. It is then respectfully conducted through the domains symbolized by the moon, lightning, Varuṇa, Indra, and Prajāpati.
+
+Finally it reaches the Virajā, the boundary between the realm of *prakṛti* and Śrī Vaikuṇṭha. Crossing that river, it discards the subtle material body. Through the touch of the superhuman guide it receives a non-material divine body, is adorned with the ornaments of Brahman, and enters Śrī Vaikuṇṭha. The traditional descriptions speak of the lake called Airammadīya and the aśvattha called Somasavana, and of five hundred divine maidens welcoming and adorning the liberated soul. Divine fragrance, taste, and splendor enter it. With all barriers to Bhagavad-anubhava removed and its own true nature fully manifested, the liberated self enters eternal union with the Supreme whose greatness speech cannot exhaust. It obtains the unsurpassed wealth of eternal service pleasing to Bhagavān and is immersed in immeasurable bliss.
+
+Contemplation of this *arcirādi-gati* produces in the prapanna an increase of loving eagerness and is itself spiritually delightful. As the mind of one longing for Rāma races toward the lion among kings before the body arrives, so the prapanna repeatedly contemplates the path by which he will reach the Lord.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> अर्चिर्दिनं विशदपक्ष उदक्प्रयाणं  
+> संवत्सरो मरुदशीतकरः शशाङ्कः ।  
+> सौदामनी जलपतिर्वलजित्प्रजेशः  
+> इत्यातिवाहिकसखो नयसि स्वकीयान् ॥ ३९ ॥
+
+**Translation**
+
+Flame, Day, the bright fortnight, the northward course, the Year, Wind, the Sun, the Moon, Lightning, the Lord of Waters, Indra and Prajāpati—through these escorting deities as companions You lead those who are Your own.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse gives the sequence of the **arcirādi-mārga**. The stages are not merely places but divine agencies appointed to honour and conduct the liberated traveller from one region to the next.
+
+The repeated theological point is that these escorts serve the Supreme Lord's saving purpose. The prapanna journeys under royal protection, not as an uncertain wanderer.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The various **ātivāhikas** receive and hand onward the liberated soul. Their service manifests the Lord's sovereignty over the cosmic route.
+
+**Svaki-yān**—“those who are His own”—expresses the basis of the privilege: the traveller belongs to Him through accepted surrender.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Sequence**
+
+- **अर्चिः:** flame/light.
+- **दिनम्:** the deity of day.
+- **विशदपक्षः:** the bright fortnight.
+- **उदक्प्रयाणम्:** the northward course.
+- **संवत्सरः:** the Year.
+- **मरुत्:** Wind.
+- **अशीतकरः:** the Sun.
+- **शशाङ्कः:** the Moon.
+- **सौदामनी:** Lightning and the superhuman guide associated with it.
+- **जलपतिः:** Varuṇa.
+- **वलजित्:** Indra.
+- **प्रजेशः:** Prajāpati/Brahmā in the sequence.
+
+**Tātparya**
+
+The path to Paramapada is a ceremonially escorted passage arranged by the Lord for those who belong to Him.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> अर्चिर्दिनं विशदपक्ष उदक्प्रयाणं  
+> संवत्सरो मरुदशीतकरः शशाङ्कः ।  
+> सौदामनी जलपतिर्वलजित्प्रजेशः  
+> इत्यातिवाहिकसखो नयसि स्वकीयान् ॥ ३९ ॥
+
+**हिन्दी अनुवाद**
+
+अर्चि, दिन, शुक्लपक्ष, उत्तरायण, संवत्सर, वायु, सूर्य, चन्द्र, विद्युत्, वरुण, इन्द्र और प्रजापति—इन आतिवाहिक देवताओं को सहचर बनाकर आप अपने जनों को परमपद की ओर ले जाते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यह **अर्चिरादि मार्ग** का क्रम है। ये केवल स्थान नहीं, भगवान् द्वारा नियुक्त देवशक्तियाँ हैं जो मुक्तिपथ पर जीव का आदरपूर्वक स्वागत और आगे प्रेषण करती हैं।
+
+प्रपन्न अकेला यात्री नहीं; वह भगवान् की राजकीय व्यवस्था में सुरक्षित चलाया जाता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**स्वकीयान्**—“अपने जनों को”—श्लोक का भावात्मक केन्द्र है। आतिवाहिकों की सेवा इसलिए है कि यह जीव भगवान् का स्वीकार किया हुआ शरणागत है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अर्चिरादि क्रम**
+
+- **अर्चिः:** प्रकाश/अग्नि।
+- **दिनम्:** दिन-देवता।
+- **विशदपक्षः:** शुक्लपक्ष।
+- **उदक्प्रयाणम्:** उत्तरायण।
+- **संवत्सरः:** वर्ष-देवता।
+- **मरुत्:** वायु।
+- **अशीतकरः:** सूर्य।
+- **शशाङ्कः:** चन्द्र।
+- **सौदामनी:** विद्युत् तथा उससे सम्बद्ध अमानव पुरुष।
+- **जलपतिः:** वरुण।
+- **वलजित्:** इन्द्र।
+- **प्रजेशः:** प्रजापति।
+
+---
 </details>
 </details>
 
@@ -2673,6 +7798,97 @@ SwAmy DEsikan’s genius in condensing in one slOkam the deep thoughts of many B
 त्वल्लक्षणेषु नियतेष्वपि भोगमात्रे  
 साम्यं भजन्ति परमं भवता विमुक्ताः ॥ 40 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> When the jīva's own nature, eternally established, becomes manifest together with the exalted floods of qualities suited to its service as Your śeṣa, those liberated by You possess the characteristics assigned to them and attain supreme equality with You only in the matter of enjoyment.
+
+**Word-by-word explanation:** The self's real nature is not newly created in liberation; it is eternally established. When the obscurations produced by saṃsāra disappear, that nature becomes manifest together with the noble qualities appropriate for performing service to You as Your śeṣa. Certain attributes corresponding to Your own blessed condition arise in the liberated selves in a regulated way. Yet the liberated souls attain supreme similarity to You specifically in the enjoyment of bliss, not in the unique cosmic sovereignty that belongs to You alone.
+
+This verse describes the experience of Brahman in liberation. When conscious beings are released from saṃsāra and reach Bhagavān, the eight qualities taught by śruti become manifest in them: freedom from sin, freedom from old age, freedom from death, freedom from sorrow, freedom from hunger, freedom from thirst, true desire, and true resolve. The manifestation of the self's real nature is therefore accompanied by complete awareness of its *śeṣatva*. The liberated ones then gain supreme similarity with Bhagavān in the experience of bliss and become blessed through the immense joy of his eternal service.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> त्वच्छेषवृत्त्यनुगुणैर्महितैर्गुणौघैः  
+> आविर्भवत्ययुतसिद्धनिजस्वरूपे ।  
+> त्वल्लक्षणेषु नियतेष्वपि भोगमात्रे  
+> साम्यं भजन्ति परमं भवता विमुक्ताः ॥ ४० ॥
+
+**Translation**
+
+In the liberated state, the soul's own nature—eternally accomplished—becomes fully manifest together with exalted qualities suited to its life as Your dependent. Though the attributes that uniquely define You remain exclusively Yours, the liberated attain supreme equality with You in the matter of enjoyment.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+Liberation does not create the jīva's essential nature; it removes the obscuration that prevented its full manifestation. Knowledge, bliss and capacities suitable to eternal service unfold in harmony with the soul's status as **śeṣa** of Bhagavān.
+
+The Upaniṣadic language of **sāmya** must be carefully delimited. Equality concerns unrestricted bliss and knowledge appropriate to the liberated state, not Lordship over the universe, creation, dissolution, granting mokṣa, or other attributes unique to the Supreme.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+**Ayuta-siddha-nija-svarūpa** means the soul's real nature was never absent; bondage concealed its manifestation. Mokṣa is therefore revelation and fulfilment, not ontological merger into a different entity.
+
+The liberated become maximally like the Lord in enjoyment while eternally remaining distinct, dependent and fit for service.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **अयुतसिद्ध-निजस्वरूपे:** in the soul's own nature, eternally established and never truly destroyed.
+- **आविर्भवति:** it shines forth unobstructed when karma is removed.
+- **त्वच्छेषवृत्त्यनुगुणैः गुणौघैः:** with a multitude of excellent qualities suitable to eternal dependence and service to You.
+- **त्वल्लक्षणेषु नियतेषु:** while the defining powers unique to You remain exclusively Yours.
+- **भोगमात्रे साम्यम्:** equality only in the fullness of blissful experience.
+- **विमुक्ताः:** the liberated souls.
+
+**Tātparya**
+
+Mokṣa gives perfect manifestation of the jīva's own nature and supreme bliss, without abolishing the eternal distinction between the servant and the Lord.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> त्वच्छेषवृत्त्यनुगुणैर्महितैर्गुणौघैः  
+> आविर्भवत्ययुतसिद्धनिजस्वरूपे ।  
+> त्वल्लक्षणेषु नियतेष्वपि भोगमात्रे  
+> साम्यं भजन्ति परमं भवता विमुक्ताः ॥ ४० ॥
+
+**हिन्दी अनुवाद**
+
+मुक्त अवस्था में जीव का अनादिसिद्ध वास्तविक स्वरूप पूर्णतः प्रकट हो जाता है और आपकी शेषवृत्ति, अर्थात् नित्य सेवा के अनुकूल महान् गुण उसमें प्रकाशित होते हैं। आपके विशिष्ट ईश्वरधर्म—जगत्सृष्टि, शासन आदि—आपमें ही रहते हैं; परन्तु आनन्दभोग के विषय में मुक्त जीव आपसे परम साम्य प्राप्त करते हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+मोक्ष जीव का नया स्वरूप बनाना नहीं, उसके नित्य वास्तविक स्वरूप का आविर्भाव है। कर्म से ढका ज्ञान, आनन्द और सेवा-सामर्थ्य पूर्ण रूप से प्रकट होते हैं।
+
+उपनिषद् का **साम्य** सर्वथा अभेद नहीं। जगत्सृष्टि, नियमन, मोक्षदान आदि भगवान् के विशिष्ट धर्म मुक्त जीव को नहीं मिलते; साम्य मुख्यतः परम आनन्द और ज्ञान की पूर्णता में है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+जीव का स्वरूप पहले से सिद्ध है; बन्धन केवल उसकी अभिव्यक्ति रोकता है। मोक्ष में भेद नष्ट नहीं होता—सेवक और स्वामी का सम्बन्ध और भी पूर्ण रूप से प्रकट होता है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **अयुतसिद्धनिजस्वरूपे:** जीव का नित्य सिद्ध वास्तविक स्वरूप।
+- **आविर्भवति:** कर्मावरण हटने पर पूर्णतः प्रकट होता है।
+- **त्वच्छेषवृत्त्यनुगुणैः गुणौघैः:** आपकी नित्य सेवा के अनुकूल गुणों के साथ।
+- **त्वल्लक्षणेषु नियतेषु:** भगवान् के अनन्य ईश्वरधर्म भगवान् में ही रहते हैं।
+- **भोगमात्रे साम्यम्:** आनन्दानुभव में परम साम्य।
+
+**तात्पर्यम्**
+
+मोक्ष भेदरहित विलय नहीं, बल्कि जीव के शेषत्व, ज्ञान और आनन्द की पूर्ण सिद्धि है।
+
+---
+</details>
 </details>
 
 
@@ -2748,6 +7964,114 @@ SwAmy DEsikan longs here for such ParipoorNa BrahmAnandha Bhagavath anubhavam.
 आत्मा ममेति भगवन् भवतैव गीताः  
 वाचो निरीक्ष्य भरणीय इह त्वयाऽहम् ॥ 41 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Bhagavān, I have committed the offense of yearning for the glory of service to You that is attained in this manner by the sinless who have taken refuge in You alone. Yet, remembering Your own statement in the Gītā that the devotee is “My very self,” I must be borne and protected by You here.
+
+**Word-by-word explanation:** O Bhagavān, the splendor of Your eternal service is the attainment of those faultless devotees who have taken You alone as protector. I, though unqualified, have dared to desire that greatness and have thereby, as it were, committed an offense through my very boldness. Nevertheless, You Yourself have said in the Gītā concerning the true devotee, “He is My very self.” Keeping those words in view, I am therefore one whom You should bear, sustain, and protect in this world.
+
+In this verse the Ācārya defines the very limit of the puruṣārtha and declares that Bhagavān alone is our protector. He shows how one should ask the Lord to overlook one's offenses and preserve one. The devotee develops unsurpassed love for Bhagavān, who is his Self, Śeṣin, supporter, and Master. By Bhagavān's grace he receives perpetual union with him and becomes immersed in the immense bliss of divine experience. The overflow of that unsurpassed joy is *kaiṅkarya*. Hence attainment of Bhagavān's eternal service is the supreme human end.
+
+The traditional prayer says: “At all places, at all times, and in every condition, O Acyuta, I am Your servant, O Hṛṣīkeśa; again and again I am Your servant.” Another instruction says that the jīva should present itself with the declaration, “I am a servant.” Thus the highest end of the self is to obtain service to Bhagavān, its true Master.
+
+Scripture also describes those who attain *sāyujya*: intense devotees and ascetics, once liberated, become his unobstructed eternal servants. A traditional verse explains that after attaining complete dependence upon the Supreme Person and becoming free from bondage, the liberated soul gains a freedom incomparable with worldly autonomy and rejoices together with him. This “freedom” does not mean independence from Bhagavān; it means freedom from subjection to karma and unrestricted fitness for all forms of divine service.
+
+In the Gītā Bhagavān Kṛṣṇa says of the jñānī, “The jñānī is My very self—such is My judgment.” Thus, as the Ācārya's reasoning implies, protection of those who trust him is Bhagavān's own responsibility, just as self-preservation belongs naturally to oneself. He therefore protects them without counting their defects, in the spirit of “he is to be regarded as righteous.”
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> इत्थं त्वदेकशरणैरनघैरवाप्ये  
+> त्वत्किङ्करत्वविभवे स्पृहयाऽपराध्यन् ।  
+> आत्मा ममेति भगवन् भवतैव गीता  
+> वाचो निरीक्ष्य भरणीय इह त्वयाऽहम् ॥ ४१ ॥
+
+**Translation**
+
+O Bhagavān! By desiring the wealth of Your service, attainable by the sinless who take You alone as refuge, I may indeed have committed an offence. Yet, remembering the declaration made by You Yourself that the self is Yours, I am one who must be borne and protected here by You.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The tone now turns intensely personal. Deśika's humility makes even the desire for exalted service seem presumptuous when he compares himself with faultless prapannas. But that humility does not cancel śāstric truth: the self belongs to the Lord.
+
+If the jīva is His property, protection follows from ownership. Thus the plea is not a claim of personal merit but an appeal to the Lord's own statement and relationship to the soul.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The commentator balances **kārpaṇya** and **mahā-viśvāsa**. The first says, “I am unworthy”; the second says, “Still, I am Yours.” Proper surrender needs both and does not allow humility to collapse into despair.
+
+**Bharaṇīyaḥ** suggests one who is to be maintained, carried and protected by the master. The Lord's ownership therefore becomes the foundation of assurance.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Avatārikā**
+
+Having completed the doctrinal exposition of prapatti and the prapanna's journey, Deśika begins the section of direct personal appeal.
+
+**Explanation**
+
+- **त्वदेकशरणैः अनघैः:** by pure souls whose sole refuge is You.
+- **त्वत्किङ्करत्वविभवे:** in the exalted wealth of service to You.
+- **स्पृहया अपराध्यन्:** I may have offended by daring to desire such a high state.
+- **आत्मा मम इति भवतैव गीता वाचः:** You Yourself have declared that the self belongs to You.
+- **त्वया भरणीयः अहम्:** therefore I must be borne, maintained and protected by You.
+
+**Tātparya**
+
+The surrendered soul may be ashamed of its unworthiness, but it cannot deny the Lord's ownership. That ownership is stronger than self-condemnation.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> इत्थं त्वदेकशरणैरनघैरवाप्ये  
+> त्वत्किङ्करत्वविभवे स्पृहयाऽपराध्यन् ।  
+> आत्मा ममेति भगवन् भवतैव गीता  
+> वाचो निरीक्ष्य भरणीय इह त्वयाऽहम् ॥ ४१ ॥
+
+**हिन्दी अनुवाद**
+
+हे भगवन्! आपके एकमात्र आश्रय बने निष्पाप भक्तों को प्राप्त होने वाले आपके किङ्करत्व-वैभव की इच्छा करके मैं मानो अपराधी ही हुआ हूँ; फिर भी, “यह आत्मा मेरी है”—ऐसा आप स्वयं घोषित कर चुके हैं। उस आपके वचन को देखते हुए मुझे यहीं आपके द्वारा वहन और रक्षित किया जाना चाहिए।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यहाँ से ग्रन्थ की भाषा अत्यन्त व्यक्तिगत प्रार्थना बन जाती है। देśika अपनी दीनता के कारण इतना ऊँचा किङ्करत्व चाहने को भी साहस मानते हैं। फिर भी शास्त्रीय सत्य अचल है—जीव भगवान् का शेष और उनकी सम्पत्ति है।
+
+यदि आत्मा भगवान् की है, तो उसका रक्षण भी स्वामी का कर्तव्य है। यह दावा अपने पुण्य पर नहीं, स्वामित्व-संबन्ध पर आधारित है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+यहाँ **कार्पण्य** और **महाविश्वास** का सुन्दर संतुलन है। “मैं अयोग्य हूँ” कहना कार्पण्य है; “फिर भी मैं आपका हूँ” कहना महाविश्वास है। प्रपत्ति में दोनों आवश्यक हैं।
+
+**भरणीयः** का अर्थ है—जिसे स्वामी को सँभालना, वहन करना और सुरक्षित रखना है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**अवतारिका**
+
+प्रपत्ति, प्रपन्नाचार और परमपद-प्राप्ति का सिद्धान्त समाप्त करके आचार्य अब अपनी व्यक्तिगत शरणागति की प्रार्थना करते हैं।
+
+**प्रतिपद-अर्थ**
+
+- **त्वदेकशरणैः अनघैः:** निष्पाप अनन्य शरणागतों द्वारा।
+- **त्वत्किङ्करत्वविभवे:** आपकी महान् सेवा-संपदा में।
+- **स्पृहया अपराध्यन्:** ऐसी उच्च अवस्था चाहने में अपने को अपराधी मानते हुए।
+- **आत्मा मम इति भवतैव गीता वाचः:** आत्मा आपकी है—यह आपका ही कथन है।
+- **त्वया भरणीयः अहम्:** इसलिए मेरी रक्षा और निर्वाह आपका दायित्व है।
+
+**तात्पर्यम्**
+
+अपनी अयोग्यता का ज्ञान भगवान् के स्वामित्व को नकार नहीं सकता। वही स्वामित्व आश्वासन का मूल है।
+
+---
+</details>
 </details>
 
 
@@ -2804,6 +8128,100 @@ This BhUma GuNA or the infinite bliss aspect of Lord DhIpa PrakAsan is what SwAm
 का हानिरत्र मयि भोक्तरि ते भवित्री ।  
 दुष्येत् किमङ्घ्रि तटिनी तव देव सेव्या  
 दुर्वार तर्ष चपलेन शुनाऽवलीढा ॥ 42 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> You whose greatness is enjoyed by Padmā, Mahī, and the others—what loss can there be to You if I too become an enjoyer of it? Does Your sacred river, born from Your feet and served by the gods, become defiled when licked by a dog restless with irresistible thirst?
+
+**Word-by-word explanation:** Your immeasurable greatness is experienced by Śrīdevī, Bhūdevī, and the other eternally exalted ones. If I too am allowed to experience some of that greatness, what possible diminution can occur in You? The sacred Gaṅgā arises from Your feet and is worshipped by the gods. If a dog, tormented by unbearable thirst, happens to lick its water, does the river itself become impure? Certainly not. In the same way, my lowliness cannot diminish or pollute Your infinite glory.
+
+Bhagavān is the purifier even of the fallen, the auspiciousness of all that is auspicious, and his greatness is limitless. The slightest contact with his compassion sanctifies whatever it touches. The celestial Gaṅgā possesses the power to purify everything by mere contact, and the Lord from whose feet the Gaṅgā arose is still more so. As the inner Self of all conscious and non-conscious beings, the God of gods sanctifies them through his presence while remaining untouched by their defects.
+
+Bhagavān is the abode of all auspicious qualities and the opposite of every defect. The Brahma-sūtra teaches that the Supreme is everywhere characterized by both aspects: possession of all auspicious attributes and complete absence of imperfection. At the same time he is supremely accessible. He himself says, “I am equal toward all beings; none is hateful or specially dear to Me” in the sense that all may approach him without exclusion. Thus the verse praises his power to purify the fallen and asks him to grant the author too the experience of his divinity and preserve him.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> पद्मामहीप्रभृतिभिः परिभुक्तभूम्नः  
+> का हानिरत्र मयि भोक्तरि ते भवित्री ।  
+> दुष्येत् किमङ्घ्रितटिनी तव देव सेव्या  
+> दुर्वारतर्षचपलेन शुनाऽवलीढा ॥ ४२ ॥
+
+**Translation**
+
+You whose infinite excellence is enjoyed by Padmā, Bhūmi and the others—what loss could come to You if even I become one who enjoys You? O Lord, would the sacred river flowing from Your feet become defiled merely because a dog, frantic with unbearable thirst, licked its water?
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The poet continues his self-deprecating analogy. The Lord's greatness is inexhaustible and already the object of enjoyment of divine consorts and eternally liberated beings. A lowly soul's participation cannot diminish it.
+
+The Gaṅgā image is deliberately extreme: even contact with a despised creature cannot pollute what is intrinsically purifying. In the same way, the Lord's purity is not endangered by accepting a sinner.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The argument rests on the asymmetry between finite impurity and infinite purity. The Lord is not a limited object whose excellence can be consumed or reduced by another enjoyer.
+
+Thus the soul's lowliness should not be used as a reason for refusing divine experience; rather, it becomes the occasion for the Lord's purifying glory to manifest.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **पद्मा-मही-प्रभृतिभिः:** by Śrī, Bhūmi and the exalted divine associates.
+- **परिभुक्त-भूम्नः:** whose boundless greatness is already enjoyed by them.
+- **मयि भोक्तरि का हानिः:** what diminution can there be if even I am admitted to enjoyment?
+- **अङ्घ्रितटिनी:** the holy Gaṅgā arising from Your feet.
+- **शुना अवलीढा:** even if licked by a thirsty dog.
+- **दुष्येत् किम्:** would it thereby become impure? Certainly not.
+
+**Tātparya**
+
+Infinite divine purity is not damaged by receiving the impure; it transforms and purifies them.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> पद्मामहीप्रभृतिभिः परिभुक्तभूम्नः  
+> का हानिरत्र मयि भोक्तरि ते भवित्री ।  
+> दुष्येत् किमङ्घ्रितटिनी तव देव सेव्या  
+> दुर्वारतर्षचपलेन शुनाऽवलीढा ॥ ४२ ॥
+
+**हिन्दी अनुवाद**
+
+श्री, भूदेवी आदि जिनके अनन्त वैभव का अनुभव करती हैं, ऐसे आपके वैभव में यदि मेरे जैसा व्यक्ति भी भाग ले तो आपका क्या ह्रास होगा? हे देव! आपके चरणों से निकली पूज्य गङ्गा यदि असह्य प्यास से व्याकुल कुत्ते द्वारा भी चाट ली जाए, तो क्या वह अपवित्र हो जाती है?
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+भगवान् का वैभव सीमित वस्तु नहीं कि अधिक भोगियों से घटे। अनन्त पवित्रता निम्न जीव के सम्पर्क से दूषित नहीं होती; उलटे वह जीव को शुद्ध करती है।
+
+गङ्गा की उपमा जानबूझकर अत्यन्त विनम्र है। कवि स्वयं को कुत्ते के समान अल्प मानते हैं, पर भगवान् की पवित्रता को अक्षुण्ण मानते हैं।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+असीम भगवान् को किसी अयोग्य जीव का स्वीकार कोई हानि नहीं पहुँचा सकता। इसलिए जीव अपनी हीनता को भगवान् की प्राप्ति से वंचित होने का कारण न बनाए।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **पद्मामहीप्रभृतिभिः:** श्री, भूदेवी और अन्य दिव्य सहचरियाँ।
+- **परिभुक्तभूम्नः:** जिनके द्वारा आपके अनन्त वैभव का अनुभव होता है।
+- **मयि भोक्तरि का हानिः:** मेरे प्रवेश से क्या कमी आएगी?
+- **अङ्घ्रितटिनी:** चरणगङ्गा।
+- **शुना अवलीढा:** यदि प्यासा कुत्ता भी जल चाट ले।
+- **दुष्येत् किम्:** क्या गङ्गा दूषित हो जाएगी? नहीं।
+
+**तात्पर्यम्**
+
+भगवान् अयोग्य को स्वीकारकर अपवित्र नहीं होते; उनकी पवित्रता ही अयोग्य को शुद्ध करती है।
+
+---
 </details>
 </details>
 
@@ -2872,6 +8290,98 @@ SwAmy DEsikan invites the Lord as the supreme connoisseur of samsara naatakam of
 सं सार नाट्य रसिकस्य तवास्तु तृप्त्यै ।  
 प्रत्यक्पराङ्मुख मतेरसमीक्ष्य कर्तुः  
 प्राचीन सज्जन विडम्बन भूमिका मे ॥ 43 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Lord, may this role of mine—imitating the ancient good men, though my mind is turned away from the inner Self and I act without proper discrimination—serve for Your satisfaction, You who desire to gather beings of every kind and who delight in the drama of saṃsāra.
+
+**Word-by-word explanation:** O Master, my intelligence is turned away from contemplation of the inner self, and I often act without examining what is appropriate and inappropriate. Yet I have assumed the role of imitating the saints of old. You, on the other hand, desire to gather beings of every sort to Yourself and are, as it were, the connoisseur of the great drama called saṃsāra. Let even this imperfect performance of mine become material for Your delight.
+
+The verse teaches, with profound humility and humor, that even our defects may become an occasion for Bhagavān's gracious play. Much of what we call devotion—our speech, conduct, and outward religious behavior—may initially contain hypocrisy or imitation. We may put on the appearance of devotees so elaborately that even genuine devotees do not behave in precisely that theatrical manner. Yet the Lord can take pleasure even in this beginning. He may think, as it were, “How skillfully this person is acting,” and then pour forth his grace until the imitation grows into heartfelt devotion.
+
+Even if one's first appearance as a good person is only a role, that role itself is auspicious in tendency. What begins as imitation may, under the Lord's compassion, mature into intense and genuine bhakti. Bhagavān is eager to gather devotees from every direction. Even if someone has only put on the appearance of a devotee, he showers grace upon that person and transforms the performance into reality.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> सत्त्वानि नाथ विविधान्यभिसञ्जिघृक्षोः  
+> संसारनाट्यरसिकस्य तवाऽस्तु तृप्त्यै ।  
+> प्रत्यक्पराङ्मुखमतेरसमीक्ष्य कर्तुः  
+> प्राचीनसज्जनविडम्बनभूमिका मे ॥ ४३ ॥
+
+**Translation**
+
+O Lord! You delight in the drama of saṃsāra and gather beings of many kinds. Let even this role of mine—an unreflecting imitation of the ancient good people, performed by one whose mind is turned away from the inner self—serve somehow for Your satisfaction.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The poet calls his own religious conduct an imitation, not because the saints are false models but because he feels he has reproduced their external acts without possessing their inner purity. This is radical kārpaṇya.
+
+Yet even such defective imitation is offered to the Lord. If the whole world is His dramatic field, Deśika prays that this poor role too may be accepted within it.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+**Prācīna-sajjana-viḍambana** means copying the conduct of earlier saints while lacking their inward maturity. The poet refuses to claim spiritual achievements on the basis of outward resemblance.
+
+Still, offering the defective performance to the Lord transforms confession into surrender. He asks not for recognition but for acceptance.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **विविधानि सत्त्वानि:** beings of countless kinds and dispositions.
+- **संसारनाट्यरसिकस्य:** of You who oversee the vast drama of worldly existence.
+- **प्रत्यक्पराङ्मुखमतेः:** of me, whose mind has long been turned outward and away from the true self.
+- **असमीक्ष्य कर्तुः:** acting without proper reflection.
+- **प्राचीनसज्जनविडम्बनभूमिका:** a mere imitation of the role played by ancient saints.
+- **तव तृप्त्यै अस्तु:** may even this somehow satisfy You.
+
+**Tātparya**
+
+The verse confesses the gap between outer religious practice and inner realization while still placing the imperfect practice before the compassionate Lord.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> सत्त्वानि नाथ विविधान्यभिसञ्जिघृक्षोः  
+> संसारनाट्यरसिकस्य तवाऽस्तु तृप्त्यै ।  
+> प्रत्यक्पराङ्मुखमतेरसमीक्ष्य कर्तुः  
+> प्राचीनसज्जनविडम्बनभूमिका मे ॥ ४३ ॥
+
+**हिन्दी अनुवाद**
+
+हे नाथ! संसाररूपी नाटक में अनेक प्रकार के जीवों को ग्रहण करने वाले प्रभो! भीतर के आत्मतत्त्व से विमुख और बिना सम्यक् विचार के कर्म करने वाले मुझमें जो केवल प्राचीन सज्जनों के आचरण की नकल-जैसी भूमिका है, वह भी आपकी तृप्ति के लिए हो।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+कवि अपने बाह्य धार्मिक आचरण को प्राचीन महात्माओं की “नकल” कहकर अपने भीतर की अपरिपक्वता स्वीकारते हैं। इससे महात्माओं का आचरण छोटा नहीं होता; अपनी स्थिति का कार्पण्य व्यक्त होता है।
+
+फिर भी वह अपूर्ण भूमिका भी भगवान् को समर्पित है—संसार-नाटक के स्वामी उसे भी स्वीकारें।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**प्राचीनसज्जनविडम्बन** का अर्थ है—महात्माओं जैसा बाह्य रूप, पर उनके समान अन्तःशुद्धि नहीं। यह आचार्य की विनय है।
+
+अपनी कमी जानकर भी वह भगवान् से दूर नहीं जाता; दोषयुक्त साधना को भी भगवान् के चरणों में रखता है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **विविधानि सत्त्वानि:** अनेक प्रकार के जीव।
+- **संसारनाट्यरसिकस्य:** संसार-नाटक के नियन्ता।
+- **प्रत्यक्पराङ्मुखमतेः:** आत्मस्वरूप से विमुख बुद्धि वाला मैं।
+- **असमीक्ष्य कर्तुः:** बिना सम्यक् विवेक के कर्म करने वाला।
+- **प्राचीनसज्जनविडम्बनभूमिका:** पुराने महात्माओं का बाह्य अनुकरण।
+- **तव तृप्त्यै अस्तु:** वह भी आपकी प्रसन्नता का निमित्त बने।
+
+---
 </details>
 </details>
 
@@ -2950,6 +8460,98 @@ All of these thoughts flash through SwAmy DEsikan’s mind, when he seeks the in
 अन्यद् व्यतिक्रमण जातमनन्तमर्थ-  
 स्थाने दया भवतु ते मयि सार्वभौमी ॥ 44 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Lord, again and again I treat what ought not to be done as though it were my duty, and I abandon what ought to be done as though it were forbidden. My other transgressions are without end. Therefore let Your sovereign compassion toward me stand in the place of the means.
+
+**Word-by-word explanation:** O Master, I repeatedly perform prohibited conduct under the notion that it is something to be done. Conversely, I abandon what is obligatory, imagining it to be improper. Beyond these there is an endless mass of further transgressions. Therefore, in my case, let Your compassion—which has supreme sovereignty—occupy the very place of the upāya.
+
+When we remember our own helplessness and poverty of qualification, it becomes clear that nothing apart from Bhagavān's compassion can uplift us. A traditional verse says that a human being falls through failure to perform what is enjoined, through performance of what is condemned, and through failure to restrain the senses. Thus our fall arises from disobedience to Bhagavān's command.
+
+The mass of our offenses cannot be exhausted merely by undergoing their consequences. As another prayer says, there is not enough time even in the future to experience the flood of accumulated sin. Nor is it practically possible to destroy all of it through separate expiations. Bhagavān's compassion alone must protect us. Out of mercy he removes the sins, purifies the soul, and grants eternal union with himself. Therefore the author asks that divine compassion itself become the saving means.
+
+The tradition says in substance: even if one has been badly behaved, consumed everything indiscriminately, and been ungrateful, if with faith he takes refuge in the primordial Lord, know that creature to be rendered free of fault through the power of the Supreme Self. Thus all sins can be removed by the efficacy of Bhagavān's grace.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> कर्तव्यमित्यनुकलं कलयाम्यकृत्यं  
+> स्वामिन्नकृत्यमिति कृत्यमपि त्यजामि ।  
+> अन्यद्व्यतिक्रमणजातमनन्तमर्थ-  
+> स्थाने दया भवतु ते मयि सार्वभौमी ॥ ४४ ॥
+
+**Translation**
+
+O Master! Again and again I regard what must not be done as though it were obligatory, and I abandon what ought to be done as though it were forbidden. Beyond these, my transgressions are endless. Therefore, in the place of the means that should secure my good, let Your Dayā become sovereign over me.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The poet confesses both forms of śāstric failure: commission of prohibited acts and omission of prescribed acts. He adds that his faults exceed even these categories.
+
+Because self-remedy is inadequate, he appeals to **Dayā** to occupy the position from which the desired good is granted. Compassion is called **sārvabhaumī**, the empress among divine qualities.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The verse does not make sin irrelevant; it makes repentance and helplessness explicit. Deśika's argument is that the very abundance of fault rules out boasting in personal qualification.
+
+If strict desert alone were operative, there would be no hope. Therefore the sovereign quality appropriate to the sinner is divine compassion.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **अकृत्यं कर्तव्यमिति कलयामि:** I repeatedly mistake forbidden action for duty.
+- **कृत्यमपि अकृत्यमिति त्यजामि:** I neglect prescribed duty as if it need not be done.
+- **अन्यद् व्यतिक्रमणजातम् अनन्तम्:** countless further transgressions also exist.
+- **अर्थस्थाने:** in the place from which my true good is to be brought about.
+- **ते दया सार्वभौमी भवतु:** let Your compassion rule as sovereign.
+
+**Tātparya**
+
+The more fully the soul recognizes its disorder, the more exclusively it turns to the Lord's mercy rather than its own spiritual capital.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> कर्तव्यमित्यनुकलं कलयाम्यकृत्यं  
+> स्वामिन्नकृत्यमिति कृत्यमपि त्यजामि ।  
+> अन्यद्व्यतिक्रमणजातमनन्तमर्थ-  
+> स्थाने दया भवतु ते मयि सार्वभौमी ॥ ४४ ॥
+
+**हिन्दी अनुवाद**
+
+हे स्वामिन्! जिसे नहीं करना चाहिए उसे मैं बार-बार “करना ही चाहिए” मानता हूँ; और जिसे करना चाहिए उसे “न करने योग्य” समझकर छोड़ देता हूँ। इनके अतिरिक्त मेरे अतिक्रमण अनन्त हैं। अतः मेरे कल्याण के स्थान पर आपकी दया ही सार्वभौम साम्राज्ञी बनकर शासन करे।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+दो मूल दोष स्पष्ट हैं—निषिद्ध कर्म करना और विहित कर्म छोड़ना। इनके अतिरिक्त भी अनेक अपराध हैं। ऐसी स्थिति में आत्मबल पर आधारित उपाय का अभिमान निरर्थक है।
+
+इसलिए भगवान् की **दया** को ही फलदाता और प्रधान गुण के रूप में पुकारा गया है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+यहाँ पाप को छोटा नहीं किया गया; उसका पूर्ण स्वीकार है। पर उसी स्वीकार से कार्पण्य उत्पन्न होता है, और कार्पण्य दया के आश्रय को दृढ़ करता है।
+
+**सार्वभौमी** दया को भगवान् के गुणों की साम्राज्ञी बनाता है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **अकृत्यं कर्तव्यमिति:** निषिद्ध को कर्तव्य मान लेना।
+- **कृत्यमपि अकृत्यमिति त्यजामि:** विहित कर्म छोड़ देना।
+- **अन्यद्व्यतिक्रमणजातम् अनन्तम्:** अन्य अपराध भी अनन्त।
+- **अर्थस्थाने:** मेरे वास्तविक कल्याण के कारण-स्थान में।
+- **ते दया सार्वभौमी भवतु:** आपकी दया ही प्रधान होकर मेरी रक्षा करे।
+
+---
+</details>
 </details>
 
 
@@ -3015,6 +8617,103 @@ SwAmy DEsikan, the greatest among AchAryAs to interpret the subtle and the grand
 सं स्मारितस्त्वमसि तस्य शरण्य भावात्  
 नाथ त्वदात्त समया ननु मादृशार्थम् ॥ 45 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Lord, in former times You Yourself proclaimed, with regard to those who sought refuge in You, that compassion is the highest dharma. Because You are the refuge, I remind You of that teaching. Surely the vow You then undertook was meant precisely for people such as me.
+
+**Word-by-word explanation:** O Master, during Your earlier avatāras You Yourself declared toward those who approached You that *ānṛśaṃsya*, compassionate refusal to injure and willingness to protect, is the supreme dharma. Since You are by nature the protector of those who seek refuge, I now bring that teaching back to Your remembrance. The solemn undertaking You accepted cannot have been intended only for the faultless; surely it was for helpless persons exactly like me.
+
+Once we have performed śaraṇāgati, our protection belongs to Bhagavān however poor our own condition may be. The universal Lord descended as Śrī Rāma and behaved in the human manner, saying in effect, “I regard Myself as a man.” Through that avatāra he displayed supreme accessibility and personally taught the highest dharma. At the time of accepting Vibhīṣaṇa, he himself explained the greatness of śaraṇāgati.
+
+The Rāmāyaṇa teaching says that whether the refugee is distressed or arrogant, once he has sought another's protection, a noble person must protect him even at the cost of his own life. One should not kill a humbled person who stands with folded hands asking for refuge, even if he has previously been an enemy; compassion itself forbids it. Thus Rāma displayed the greatness of mercy.
+
+The Goddess is no less than the Lord in this gift of compassion. Sītā says in substance: “Whether they are sinful or virtuous, even if deserving punishment, compassion should be shown by the noble; no one is entirely free from offense.” In this spirit she protected the Rākṣasī women who had tormented her.
+
+Bhagavān has also vowed: “To one who has taken refuge in Me even once and asks, ‘I am Yours,’ I grant fearlessness from all beings; this is My vow,” and in the Gītā, “I shall free you from all sins; do not grieve.” For whose sake were such declarations made if not for persons like us—vessels of thousands of offenses, destitute of resources, and without any other refuge? Thus the Ācārya submits that precisely people of this kind are the proper recipients of the Lord's mercy. The sentiment is that of the great teachers who called themselves “an unsurpassed vessel for this compassion.”
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> यं पूर्वमाश्रितजनेषु भवान् यथावत्  
+> धर्मं परं प्रणिजगौ स्वयमानृशंस्यम् ।  
+> संस्मारितस्त्वमसि तस्य शरण्यभावात्  
+> नाथ त्वदात्तसमया ननु मादृशार्थम् ॥ ४५ ॥
+
+**Translation**
+
+O Lord! In former times You Yourself clearly proclaimed supreme compassion toward those who sought refuge as Your highest dharma. Because You are the One fit to be taken as refuge, You are now reminded of that very principle. Surely the pledges given by You were made precisely for people such as me.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The poet appeals to the Lord's own public commitments to protect the surrendered. The basis is not a private bargain but a divine principle repeatedly manifested in avatāra and śāstra.
+
+**Anṛśaṃsya**, refusal to abandon one who seeks protection, is treated as a supreme dharma of the protector. The sinner therefore invokes not merit but the consistency of the Lord's own character.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The commentator sees a deliberate boldness in **saṃsmāritaḥ**—“You are reminded.” A prapanna may respectfully hold Bhagavān to His own promise because the promise itself authorizes such confidence.
+
+The phrase **mādṛśārtham** is poignant: pledges of refuge have real purpose precisely when applied to those who otherwise have no recourse.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **आश्रितजनेषु:** toward people who seek refuge.
+- **परं धर्मम्:** the supreme obligation appropriate to the protector.
+- **अनृशंस्यम्:** compassionate refusal to abandon the vulnerable.
+- **स्वयं प्रणिजगौ:** You Yourself proclaimed it.
+- **शरण्यभावात्:** because Your very nature is to be the refuge.
+- **त्वदात्तसमयाः:** the assurances and pledges made by You.
+- **मादृशार्थम्:** they have their fullest meaning for sinners like me.
+
+**Tātparya**
+
+Divine promises would be empty if they applied only to the already pure. Their glory appears when helpless sinners invoke them in surrender.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> यं पूर्वमाश्रितजनेषु भवान् यथावत्  
+> धर्मं परं प्रणिजगौ स्वयमानृशंस्यम् ।  
+> संस्मारितस्त्वमसि तस्य शरण्यभावात्  
+> नाथ त्वदात्तसमया ननु मादृशार्थम् ॥ ४५ ॥
+
+**हिन्दी अनुवाद**
+
+हे नाथ! आपने पूर्वकाल में आश्रित जनों के विषय में करुणापूर्वक न त्यागने को अपना परम धर्म स्वयं घोषित किया था। आप शरण्य हैं, इसलिए उसी धर्म का आपको स्मरण कराया जा रहा है। आपके दिये हुए वचन तो निश्चय ही मेरे जैसे लोगों के लिए हैं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+रक्षक के रूप में भगवान् का वचन केवल इतिहास नहीं, वर्तमान प्रपन्न के लिए भी प्रमाण है। **अनृशंस्य** उस करुणाधर्म को दर्शाता है जिसमें शरणागत को त्यागना भगवान् के स्वभाव के विरुद्ध है।
+
+कवि अपना पुण्य नहीं दिखाता; भगवान् की प्रतिज्ञा दिखाता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+“आपको स्मरण कराया जा रहा है”—यह प्रपन्न का साहसी विश्वास है। भगवान् का ही वचन जीव को अधिकार देता है कि वह उस वचन का सहारा ले।
+
+यदि प्रतिज्ञाएँ केवल पवित्र लोगों पर ही लागू हों तो उनका शरणागतवत्सल्य-वैभव पूर्ण नहीं दिखेगा।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **आश्रितजनेषु:** शरण आये लोगों के प्रति।
+- **परं धर्मम्:** रक्षक का सर्वोच्च धर्म।
+- **अनृशंस्यम्:** क्रूरता का अभाव, करुणापूर्ण न-त्याग।
+- **स्वयं प्रणिजगौ:** आपने स्वयं घोषित किया।
+- **शरण्यभावात्:** आप स्वभावतः शरण्य हैं।
+- **मादृशार्थम्:** यही प्रतिज्ञाएँ मेरे जैसे दोषी जीवों के लिए सार्थक हैं।
+
+---
+</details>
 </details>
 
 
@@ -3065,6 +8764,95 @@ SwAmy DEsikan seeks the blessings of the Lord’s legendary KshamA guNam here an
 तैस्तैरसह्य वृजिनैरुदरं भरिस्ते ।  
 सत्यापिता शतमखात्मज शङ्करादौ  
 नाथ क्षमा न खलु जन्तुषु मद्विवर्जम् ॥ 46 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Your forbearance toward creatures—fed, as it were, by the unbearable sins of those who merely rise to say once, “Become my protector,” and proved true in the cases of Indra's son, Śaṅkara, and others—surely does not exclude me, O Lord.
+
+**Word-by-word explanation:** There are persons burdened with dreadful sins who nevertheless make even a single attempt to utter, “Be my protection.” Your patience and mercy seem almost to nourish themselves upon the magnitude of such unbearable offenses, because they provide an occasion for their display. This quality has already established its truth in the cases of the son of the hundred-sacrificing Indra—the crow demon—and in the case of Śaṅkara and others. Surely Your forgiveness toward living beings has not been defined with me alone as the exception.
+
+The Ācārya humbly submits that we too are fit recipients of Bhagavān's mercy. It is enough to ask him once for protection. He removes all our sins and provides his safeguarding. If he were not to protect one who has turned to him, the very title “protector of those who seek refuge” would be endangered. This recalls Ācārya Yāmuna's prayer, “Is this vow of Yours somehow made with me alone excluded?”
+
+The general force of Rāma's declaration is that even if the person approaching were not Vibhīṣaṇa but Rāvaṇa himself, once he came seeking refuge he should be brought in and given fearlessness. The Lord's mastery and his status as refuge are universal. Rāma has said that he does not speak a promise twice in the sense of making an empty or retractable statement. Therefore, to keep his own pledge from being falsified, Bhagavān must cause his compassion to operate even upon me. The author also appeals to residence in the Lord's own sacred domain as yet another reason for protection, even where other disciplines have not been properly performed.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> त्राणं भवेति सकृदुक्तिसमुद्यतानां  
+> तैस्तैरसह्यवृजिनैरुदरंभरिस्ते ।  
+> सत्यापिता शतमखात्मजशङ्करादौ  
+> नाथ क्षमा न खलु जन्तुषु मद्विवर्जम् ॥ ४६ ॥
+
+**Translation**
+
+O Lord! Your forbearance has proved vast enough to contain the unbearable sins of those who once rose to say, “Be my protection.” It was demonstrated in episodes such as that of the son of Indra and others. Surely Your forgiveness does not exclude me alone from among living beings.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse invokes celebrated examples in which grave offenders received protection after turning for refuge. The reference to Indra's son recalls the crow episode in the Rāmāyaṇa, where even a serious offender was spared once he sought shelter.
+
+The logic is a fortiori: if such cases fit within divine kṣamā, the poet cannot reasonably be the sole exception.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+**Sakṛd-ukti** stresses the decisive significance of sincere recourse, not the numerical repetition of words. The Lord's forgiveness is capacious enough to 'contain' sins that are otherwise unbearable.
+
+The poet's confidence remains humble because he does not deny his guilt; he argues only against the thought that his guilt can exceed the Lord's established mercy.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **त्राणं भव इति:** “Become my protection; save me.”
+- **सकृत्-उक्ति-समुद्यतानाम्:** of those who even once genuinely turn toward such a plea.
+- **असह्यवृजिनैः:** though burdened by terrible sins.
+- **ते क्षमा उदरंभरी:** Your forgiveness is capacious enough to contain them.
+- **शतमखात्मज...आदौ सत्यापिता:** this was demonstrated in well-known scriptural episodes beginning with Indra's son and others.
+- **मद्विवर्जं न खलु:** surely I alone cannot be excluded.
+
+**Tātparya**
+
+The precedents of scripture are meant to generate confidence in later prapannas, not merely to adorn old stories.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> त्राणं भवेति सकृदुक्तिसमुद्यतानां  
+> तैस्तैरसह्यवृजिनैरुदरंभरिस्ते ।  
+> सत्यापिता शतमखात्मजशङ्करादौ  
+> नाथ क्षमा न खलु जन्तुषु मद्विवर्जम् ॥ ४६ ॥
+
+**हिन्दी अनुवाद**
+
+हे नाथ! “मेरी रक्षा कीजिए”—ऐसा एक बार भी वास्तविक शरणभाव से कहने वालों के असह्य पापों को आपकी क्षमा अपने भीतर समा लेती है। इन्द्रपुत्र आदि प्रसिद्ध प्रसङ्गों में यह सिद्ध हो चुका है। निश्चय ही आपकी क्षमा सभी जीवों में केवल मुझे छोड़ देने वाली नहीं हो सकती।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+इन्द्रपुत्र काकासुर का प्रसङ्ग जैसे उदाहरण दिखाते हैं कि महान् अपराधी भी वास्तविक शरण में आने पर बचाया गया। इसीलिए शास्त्रीय इतिहास वर्तमान प्रपन्न के महाविश्वास का प्रमाण बनता है।
+
+**सकृदुक्ति** का बल संख्या पर नहीं, निर्णायक शरणभाव पर है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+कवि अपने पाप को नकारता नहीं; वह केवल यह मानने से इन्कार करता है कि उसका पाप भगवान् की क्षमा से बड़ा हो सकता है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **त्राणं भव:** “मेरी रक्षा बनिए।”
+- **सकृदुक्ति:** एक बार भी सच्चे शरणभाव से कहा गया वचन।
+- **असह्यवृजिनैः:** अत्यन्त भारी अपराधों से युक्त होने पर भी।
+- **ते क्षमा उदरंभरी:** आपकी क्षमा उन्हें अपने भीतर समा सकती है।
+- **मद्विवर्जम् न खलु:** मैं अकेला इसका अपवाद नहीं हो सकता।
+
+---
 </details>
 </details>
 
@@ -3142,6 +8930,100 @@ SwAmy DEsikan prays in this slOkam to DhIpa PrakAsan to bless him with the bhAgy
 साकेत सं भव चराचरजन्तु नीत्या  
 वीक्ष्यः प्रभो विषय वासितयाऽप्यहं ते ॥ 47 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Lord, though I know scarcely anything of the three disciplines beginning with karma, and though, thickly covered by desire and its companions, I engage in impure conduct, still You should regard me, simply because I dwell in Your sacred domain, according to the precedent of the moving and unmoving beings born in Sāketa.
+
+**Word-by-word explanation:** O Master, I do not properly know the nature of the three disciplines—karma, jñāna, and bhakti—nor can I perform them as required. Because I am overgrown with desire, anger, and the other passions, my conduct becomes sinful. Yet I dwell in a place belonging to You. Therefore You should look upon me according to the rule established at Sāketa, where Śrī Rāma granted liberation to all the moving and unmoving beings of Ayodhyā.
+
+The greatness of residence in Bhagavān's sacred place is taught here. We have neither exact knowledge of karma-, jñāna-, and bhakti-yoga nor the power to practice them properly. We are instead subject to desire and anger and continue to fall into sin. For such as us, only Bhagavān's causeless grace can provide the final uplift.
+
+The tradition therefore pleads: “We dwell in Your territory; whether in city or forest, You are our king and lord of the people, and so we are to be protected by You.” Simply because we reside in Bhagavān's divine domain, our protection should arise. Did not Śrī Rāmacandra grant mokṣa to the entire population of Sāketa, even to its moving and unmoving beings? Why, then, should that attainment not be extended to us?
+
+Known or unknown acts such as residence in a divine place can themselves become favorable beginnings that eventually lead one into the performance and completion of the saving means. In the *Raghuvīra-gadya*, the Ācārya praises Rāma as the One whose boundless, eternal glory was revealed by his granting a divine destination to the entire class of moving and unmoving beings born in Sāketa. Thus, by saying “even because I reside in Your domain,” the author means: even if I possess no other qualification, let my dwelling in Your sacred place be counted as sufficient ground for Your protection.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> कर्मादिषु त्रिषु कथां कथमप्यजानन्  
+> कामादिमेदुरतया कलुषप्रवृत्तिः ।  
+> साकेतसंभवचराचरजन्तुनीत्या  
+> वीक्ष्यः प्रभो विषयवासितयाऽप्यहं ते ॥ ४७ ॥
+
+**Translation**
+
+O Lord! I know hardly even the account of the three disciplines beginning with karma; thickened by desire and its companions, my conduct is impure. Yet, following the precedent of the moving and unmoving beings born in Sāketa, even though I am steeped in sense-objects, I too deserve to fall under Your saving glance.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+Deśika denies possession of the qualifications of karma-, jñāna- and bhakti-yoga. He goes further: he describes himself as saturated with desire and habituated to sensory life.
+
+His hope comes from the Rāma tradition that even creatures of Ayodhyā/Sāketa received elevation through the Lord's association and grace. The point is not automatic liberation by geography, but the abundance of grace manifested in the divine city.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The self-description intensifies **akiñcanya**. If one neither possesses the means nor purity, only the Lord's glance remains.
+
+The appeal to the beings of Sāketa functions as scriptural precedent: Bhagavān's compassion has reached recipients incapable of sophisticated yoga; therefore incapacity itself cannot disqualify one from grace.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **कर्मादिषु त्रिषु:** karma-, jñāna- and bhakti-yoga.
+- **कथां कथमपि अजानन्:** I scarcely know even how to speak of them, much less perform them.
+- **कामादिमेदुरतया:** being thickly overgrown with desire, anger and allied defects.
+- **कलुषप्रवृत्तिः:** my conduct is impure.
+- **साकेतसंभव-चराचर-जन्तु-नीत्या:** according to the precedent of creatures associated with holy Sāketa under Lord Rāma's grace.
+- **विषयवासितया अपि:** although deeply conditioned by sense-objects.
+- **वीक्ष्यः अहम्:** I too should become the object of Your saving regard.
+
+**Tātparya**
+
+The verse places radical spiritual incapacity directly before the Lord and asks that known precedents of grace be applied again.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> कर्मादिषु त्रिषु कथां कथमप्यजानन्  
+> कामादिमेदुरतया कलुषप्रवृत्तिः ।  
+> साकेतसंभवचराचरजन्तुनीत्या  
+> वीक्ष्यः प्रभो विषयवासितयाऽप्यहं ते ॥ ४७ ॥
+
+**हिन्दी अनुवाद**
+
+हे प्रभो! कर्मयोग, ज्ञानयोग और भक्ति-योग—इन तीनों की चर्चा तक मैं ठीक से नहीं जानता; कामादि दोषों से घना होकर मेरा आचरण मलिन है। फिर भी साकेत में जन्मे चर-अचर जीवों पर हुई आपकी कृपा की परम्परा से, विषयों में वासना रखने वाला मैं भी आपकी कृपादृष्टि का पात्र हूँ।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यह पूर्ण **अकिञ्चन्यता** है—न योग का अधिकार, न शुद्ध आचरण, न आत्मगौरव। आशा केवल भगवान् की कृपा में है।
+
+साकेत के चर-अचर जीवों का उदाहरण यह दिखाता है कि भगवान् की कृपा केवल गहन योगविद्या रखने वालों तक सीमित नहीं।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+असमर्थता को छिपाना नहीं, भगवान् के सामने रखना प्रपत्ति का स्वभाव है। शास्त्रीय कृपा-प्रसङ्ग जीव को निराशा से बचाते हैं।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **कर्मादिषु त्रिषु:** कर्म, ज्ञान और भक्ति योग।
+- **कथामप्यजानन्:** उनकी वास्तविक साधना तो दूर, चर्चा तक न जानने वाला।
+- **कामादिमेदुरतया:** काम, क्रोध आदि से भरा हुआ।
+- **कलुषप्रवृत्तिः:** अशुद्ध आचरण वाला।
+- **साकेतसंभवचराचरजन्तुनीत्या:** अयोध्या में भगवान् की व्यापक कृपा का उदाहरण।
+- **विषयवासितयापि:** विषयवासना होते हुए भी।
+- **वीक्ष्यः अहम्:** मैं भी आपकी कृपादृष्टि के योग्य बनूँ।
+
+---
+</details>
 </details>
 
 
@@ -3190,6 +9072,94 @@ Those who give false evidence end up in Rourvam, where they are torn apart by be
 एक क्षणे विपरिवर्त्य विलज्जमानाम् ।  
 मत्पाप राशि मथने मधुदर्प हन्त्रीं  
 शक्तिं नियुङ्क्ष्व शरणागतवत्सल त्वम् ॥ 48 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Lover of those who have sought refuge, employ in the destruction of the heap of my sins that power of Yours which can overturn in a single moment innumerable groups of hundreds of crores of lakhs of Brahmāṇḍas, and which would almost be ashamed of so small a task—the power that destroyed the pride of Madhu.
+
+**Word-by-word explanation:** O You whose *vātsalya* toward those who have sought refuge prevents You from dwelling on their faults, Your power can in a single instant create, transform, or overturn inconceivable multitudes of cosmic eggs—lakhs upon hundreds of crores without number. For such a power, even cosmic creation and destruction are, as it were, embarrassingly small accomplishments. It is the power that crushed the arrogance of the demon Madhu. Please direct that power now toward pulverizing the mountain-like accumulation of my sins.
+
+The previous verse argued that because we live under Bhagavān's sovereignty, he himself must protect us. Here the author asks him also to remove the sins that obstruct union with him. Bhagavān's power is immeasurable. It can create and destroy countless universes in an instant; such tasks are trivial when compared to what that power can do. A more fitting field for its magnificence, the poet says playfully, is the destruction of the boundless heap of our sin.
+
+Our accumulated offenses are so vast that no ordinary agency can destroy them. Since they stand as the obstacle preventing us from reaching him, we ask the Lord to shatter that burden, purify us, and lead us to himself. In the Lord who loves those who have surrendered, such a prayer cannot be fruitless.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> ब्रह्माण्डलक्षशतकोटिगणाननन्तान्  
+> एकक्षणे विपरिवर्त्य विलज्जमानाम् ।  
+> मत्पापराशिमथने मधुदर्पहन्त्रीं  
+> शक्तिं नियुङ्क्ष्व शरणागतवत्सल त्वम् ॥ ४८ ॥
+
+**Translation**
+
+O Lover of those who seek refuge! Employ, for crushing the heap of my sins, that power which destroyed the pride of Madhu and which could in a single instant overturn countless hosts of hundreds of crores of universes without strain or embarrassment.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The poet contrasts the apparent enormity of personal sin with the immeasurability of divine **śakti**. What seems insurmountable from the jīva's standpoint is negligible before the power that governs innumerable universes.
+
+The reference to Madhu also recalls the Lord's victorious power over primordial evil. The prapanna asks that this destructive energy be directed not against the sinner but against the sin.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+This distinction is important: the Lord is requested to preserve the dependent soul while annihilating the obstacle. Such action perfectly suits **śaraṇāgata-vātsalya**.
+
+No quantitative comparison between sin and divine capacity is meaningful. Infinite power renders the sinner's accumulation finite and conquerable.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **अनन्तान् ब्रह्माण्ड...गणान्:** innumerable universes beyond calculation.
+- **एकक्षणे विपरिवर्त्य:** capable of transforming or overturning them in a moment.
+- **मधुदर्पहन्त्रीम् शक्तिम्:** the victorious divine power that crushed Madhu's pride.
+- **मत्पापराशिमथने नियुङ्क्ष्व:** direct that power toward destroying my heap of sins.
+- **शरणागतवत्सल:** O tender lover of those who surrender.
+
+**Tātparya**
+
+For omnipotence, the prapanna's accumulated sin is not a serious obstacle. The plea is that divine power act medicinally upon the obstacle rather than punitively upon the surrendered soul.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> ब्रह्माण्डलक्षशतकोटिगणाननन्तान्  
+> एकक्षणे विपरिवर्त्य विलज्जमानाम् ।  
+> मत्पापराशिमथने मधुदर्पहन्त्रीं  
+> शक्तिं नियुङ्क्ष्व शरणागतवत्सल त्वम् ॥ ४८ ॥
+
+**हिन्दी अनुवाद**
+
+हे शरणागतवत्सल! वह आपकी शक्ति जो अनन्त लाखों-करोड़ों ब्रह्माण्डों को एक क्षण में उलट दे और मधु दैत्य के अभिमान का नाश कर दे, उसी शक्ति को मेरे पापराशि के मर्दन में नियोजित कीजिए।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+जीव को अपना पाप असाध्य पर्वत जैसा लगता है; भगवान् की दृष्टि से वह उनकी असीम शक्ति के सामने अत्यल्प है। श्लोक का आशय यही अनुपात दिखाना है।
+
+प्रपन्न प्रार्थना करता है कि दण्डकारी शक्ति जीव को नष्ट करने के बजाय पाप को नष्ट करे।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+शरणागतवत्सल्य का उचित रूप यही है—आश्रित को बचाकर बाधक दोष को हटाना। अनन्त शक्ति के सामने किसी पापराशि की संख्या निर्णायक नहीं।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **अनन्तान् ब्रह्माण्डगणान्:** अगणित ब्रह्माण्ड।
+- **एकक्षणे विपरिवर्त्य:** एक क्षण में बदल सकने वाली शक्ति।
+- **मधुदर्पहन्त्रीम्:** मधु का अभिमान नाश करने वाली।
+- **मत्पापराशिमथने:** मेरे पापों का मर्दन करने में।
+- **नियुङ्क्ष्व:** उसी शक्ति का प्रयोग कीजिए।
+
+---
 </details>
 </details>
 
@@ -3286,6 +9256,103 @@ Some of the present AchAryAs today follow the Ukthi nishtai. This is the case wi
 न्यस्तस्य पूर्वनिपुणैस्त्वयि नन्विदानीं  
 पूर्णे मुकुन्द पुनरुक्त उपाय एषः ॥ 49 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Let my prapatti performed here in the presence of the Ācārya stand as it is. Its faultless utterance, containing the meaning desired by You, has already become accomplished. Since the ancient masters have already placed me in You, who are complete, O Mukunda, this present means is really a repetition.
+
+**Word-by-word explanation:** Let the formal śaraṇāgati that I performed in the presence of my Ācārya remain as it was. The very utterance of surrender, free from defect and bearing the meaning intended by You, has already been made effective. More fundamentally, the ancient, accomplished Ācāryas have already entrusted me to You, the all-complete Lord. Therefore, O Mukunda, the prapatti that I now speak of is in one sense only a repetition of what has already been done on my behalf.
+
+The verse suggests that our protection belongs to Bhagavān by prior right and that we should not imagine ourselves to be independently giving him something that was truly ours. Ācārya Yāmuna expresses the correct attitude: “Whatever there is that I call mine, and whatever I am, all of it is already Yours, O Mādhava.”
+
+Our protection is also included within the surrender made by the earlier Ācāryas. In the spirit of the prayer, “Myself, all that belongs to me, and the entire aggregate of conscious and non-conscious things—accept them Yourself, O Varada, as instruments of Your service,” the ancient teachers offered not merely isolated individuals but all connected with them into Bhagavān's service. Because we stand in relation to those teachers, they have already placed the burden of our protection upon the Lord. Thus the prapatti we now articulate is, in this sense, a repetition.
+
+Yāmuna's prayer, “Look upon my grandfather Nāthamuni and be gracious; do not consider me as I am,” is to be contemplated here. We too ask Bhagavān to look upon our Ācāryas and protect us for their sake.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> आस्तां प्रपत्तिरिह देशिकसाक्षिका मे  
+> सिद्धा तदुक्तिरनघा त्वदपेक्षितार्था ।  
+> न्यस्तस्य पूर्वनिपुणैस्त्वयि नन्विदानीं  
+> पूर्णे मुकुन्द पुनरुक्त उपाय एषः ॥ ४९ ॥
+
+**Translation**
+
+Let my prapatti here, witnessed by the ācārya, stand. Its utterance has already been properly completed and has the meaning expected by You. For one who has already been placed in You by earlier competent teachers, O perfect Mukunda, to perform this upāya again would surely be needless repetition.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse is a major statement on the **non-repetition of prapatti**. Once genuine surrender has been properly undertaken under ācārya guidance and accepted by the Lord, it is not to be repeated as though the first act lacked efficacy.
+
+Later prayers, confessions and renewals of remembrance are not new prapattis in the technical sense. They are expressions of the relationship already established.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+**Deśika-sākṣikā** emphasizes the role of the teacher who knows the procedure and meaning. **Tad-uktiḥ siddhā** indicates that the prescribed expression has been completed with the intended content.
+
+Because the upāya is **pūrṇa** in the Lord, repetition would imply doubt regarding either His acceptance or His capacity. Therefore confidence itself requires non-repetition.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **देशिकसाक्षिका प्रपत्तिः:** surrender performed with the ācārya as witness/guide.
+- **तदुक्तिः सिद्धा:** the prescribed utterance and intention have already been completed.
+- **त्वदपेक्षितार्था:** containing the meaning You require in a true act of refuge.
+- **पूर्वनिपुणैः त्वयि न्यस्तस्य:** of one already entrusted to You by competent teachers.
+- **पुनरुक्त उपायः:** repeating the same saving act again.
+- **पूर्णे मुकुन्द:** because You are a complete and unfailing protector, repetition is unnecessary.
+
+**Tātparya**
+
+Technical prapatti is a once-for-all burden-transfer. Continuing devotion does not mean repeatedly recreating the saving contract.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> आस्तां प्रपत्तिरिह देशिकसाक्षिका मे  
+> सिद्धा तदुक्तिरनघा त्वदपेक्षितार्था ।  
+> न्यस्तस्य पूर्वनिपुणैस्त्वयि नन्विदानीं  
+> पूर्णे मुकुन्द पुनरुक्त उपाय एषः ॥ ४९ ॥
+
+**हिन्दी अनुवाद**
+
+मेरी वह प्रपत्ति जो आचार्य की साक्षी और मार्गदर्शन में सम्पन्न हुई, वह यथावत् स्थिर रहे; उसका उपदिष्ट वचन भी आपके अपेक्षित अर्थ सहित सिद्ध हो चुका है। हे पूर्ण मुकुन्द! जब पूर्व के निपुण आचार्यों ने मुझे आपमें समर्पित कर दिया है, तब इस उपाय को पुनः करना निश्चय ही पुनरुक्ति होगी।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यह प्रपत्ति की **अनावृत्ति**, अर्थात् बार-बार न किये जाने का प्रमुख प्रमाण है। एक बार अधिकृत आचार्य के उपदेश से वास्तविक भारसमर्पण हो जाने पर उसे बार-बार इस प्रकार नहीं करना चाहिए मानो पहली प्रपत्ति निष्फल थी।
+
+पश्चात् की प्रार्थनाएँ, स्मरण और दीनता प्रपत्ति की पुनरावृत्ति नहीं, उसी सिद्ध सम्बन्ध की अभिव्यक्ति हैं।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**देशिकसाक्षिका** आचार्य की प्रामाणिक भूमिका बताता है। **तदुक्तिः सिद्धा** का अर्थ है कि उपदिष्ट वचन और उसका अभिप्राय सम्पन्न हो चुका है।
+
+भगवान् पूर्ण और अच्युत उपाय हैं; बार-बार प्रपत्ति करना उनके पूर्वस्वीकार पर शङ्का जैसा हो सकता है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **देशिकसाक्षिका प्रपत्तिः:** आचार्य की साक्षी और मार्गदर्शन से की गयी शरणागति।
+- **तदुक्तिः सिद्धा:** उपदिष्ट वचन पूर्ण हुआ।
+- **त्वदपेक्षितार्था:** भगवान् द्वारा अपेक्षित वास्तविक समर्पणभाव सहित।
+- **त्वयि न्यस्तस्य:** जो पहले ही आपको सौंपा गया।
+- **पुनरुक्त उपायः:** उसी उपाय को फिर करना अनावश्यक पुनरुक्ति।
+
+**तात्पर्यम्**
+
+प्रपत्ति एक बार का वास्तविक भारसमर्पण है; महाविश्वास उसकी पुनरावृत्ति नहीं, उसकी सिद्धता पर विश्वास करता है।
+
+---
+</details>
 </details>
 
 
@@ -3343,6 +9410,94 @@ In this slOkam, SwAmy DEsikan appeals to the Lord not to examine whether his Pra
 एवं स्थिते त्वदपवाद निवृत्तये मां  
 पात्रीकुरुष्व भगवन् भवतः कृपायाः ॥ 50 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Or rather, You need not make any elaborate examination of how I surrendered and for what purpose. Rashly I have taken upon myself the designation “prapanna.” Since matters stand thus, O Bhagavān, make me a vessel of Your compassion so that reproach may not fall upon You.
+
+**Word-by-word explanation:** O Bhagavān, perhaps there is no need for You to scrutinize whether my act of surrender had every proper feature or whether I reflected correctly on its purpose. I am audacious enough to have assumed the very name “prapanna.” That designation is now publicly attached to me. In this situation, in order that blame should not arise against You as the protector of prapannas, please make me a recipient of Your grace.
+
+Here the Ācārya asks for Bhagavān's unconditional compassion. We have already acquired the designation “prapanna.” Even if the inner reality corresponding to that name is weak, there is no need for despair regarding protection, because the Lord has undertaken to protect the one who bears that relation to him. If he were not to protect such a person, he himself would incur the reproach that his vow failed.
+
+The author therefore subtly says that the fruit of our protection belongs to Bhagavān himself. Protect me, if only for Your own sake, so that Your own name, vow, and glory as the refuge of the surrendered may remain intact.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> यद्वा मदर्थपरिचिन्तनया तवालं  
+> संज्ञां प्रपन्न इति साहसिको बिभर्मि ।  
+> एवं स्थिते त्वदपवादनिवृत्तये मां  
+> पात्रीकुरुष्व भगवन् भवतः कृपायाः ॥ ५० ॥
+
+**Translation**
+
+Or perhaps Your mere concern for my welfare is enough, and I am audacious in bearing the title “prapanna.” Even so, O Bhagavān, in order that no reproach may attach to You, make me a fit recipient of Your grace.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The poet now questions even his own claim to the name prapanna. This is not doctrinal uncertainty about properly performed surrender but a further exercise of humility regarding his subjective worthiness.
+
+He then shifts the ground completely to the Lord's reputation: if one publicly bearing the relation of refuge were abandoned, the blemish would be spoken of in connection with the protector. Therefore grace should intervene.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+**Mad-artha-paricintanayā tava alam** can be taken to mean that the Lord's own benevolent thought is itself sufficient for rescue. The jīva's act is not the measure of divine capability.
+
+The word **sāhasika**—“bold, audacious”—again shows Deśika's refusal to turn prapatti into a basis for self-congratulation.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **मदर्थपरिचिन्तनया तव अलम्:** Your own gracious concern for my welfare is sufficient.
+- **प्रपन्न इति संज्ञाम् बिभर्मि:** I nevertheless bear the designation “one who has surrendered.”
+- **साहसिकः:** perhaps presumptuously, given my faults.
+- **त्वदपवादनिवृत्तये:** so that no blame or contradiction of Your reputation as protector may arise.
+- **भवतः कृपायाः पात्रीकुरुष्व:** make me a vessel of Your compassion.
+
+**Tātparya**
+
+The deepest assurance rests in the Lord's grace and honour, not in pride over possessing the label “prapanna.”
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> यद्वा मदर्थपरिचिन्तनया तवालं  
+> संज्ञां प्रपन्न इति साहसिको बिभर्मि ।  
+> एवं स्थिते त्वदपवादनिवृत्तये मां  
+> पात्रीकुरुष्व भगवन् भवतः कृपायाः ॥ ५० ॥
+
+**हिन्दी अनुवाद**
+
+अथवा, मेरे कल्याण के विषय में आपका स्वयं चिंतन ही पर्याप्त है; “मैं प्रपन्न हूँ” यह नाम धारण करना ही शायद मेरा साहस है। फिर भी, हे भगवन्! आपकी शरणागत-रक्षक की कीर्ति पर कोई दोष न आने पाए, इसलिए मुझे अपनी कृपा का पात्र बनाइए।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यहाँ कवि अपने “प्रपन्न” नाम पर भी अभिमान नहीं करता। तकनीकी प्रपत्ति की सिद्धता पर सन्देह नहीं, पर अपनी आन्तरिक पात्रता के विषय में विनय है।
+
+अब आधार पूर्णतः भगवान् की कीर्ति है—यदि शरणागत नाम से आपके पास आया जीव त्यक्त हो, तो दोष रक्षक पर कहा जाएगा। अतः दया हस्तक्षेप करे।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**मदर्थपरिचिन्तनया तव अलम्**—भगवान् का एक कृपापूर्ण विचार ही जीव की रक्षा के लिए पर्याप्त है। जीव की क्रिया भगवान् की शक्ति का माप नहीं।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **मदर्थपरिचिन्तनया तव अलम्:** मेरे विषय में आपका कृपाचिन्तन ही पर्याप्त।
+- **प्रपन्न इति संज्ञाम्:** “शरणागत” नाम।
+- **साहसिकः:** अपने दोष देखते हुए इसे धारण करना भी साहस मानता हूँ।
+- **त्वदपवादनिवृत्तये:** आपकी शरणागतवत्सल कीर्ति पर दोष न आने के लिए।
+- **कृपायाः पात्रीकुरुष्व:** मुझे कृपा का पात्र बनाइए।
+
+---
+</details>
 </details>
 
 
@@ -3393,6 +9548,101 @@ Additional Comments SwAmy DEsikan addresses the Lord of ThirutthaNkA as GuNesan 
 स्त्यानागसोऽपि सहसैव परिग्रहे वा ।  
 किं नाम कुत्र भवतीति कृपादिभिस्ते  
 गूढं निरूपय गुणेतर तारतम्यम् ॥ 51 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Lord of qualities, though stained by offense I bear the designation “one who has sought refuge.” Whether there is greater excellence in abandoning me or in immediately accepting me—secretly deliberate with Your compassion and the rest of Your qualities and determine where the real gradation of merit and defect lies.
+
+**Word-by-word explanation:** O sovereign of all auspicious attributes, I remain tainted by sins and yet bear the name of a person who has surrendered. Consider the two alternatives: casting me away or accepting me at once. Deliberate inwardly with Your compassion and Your other qualities and determine in which alternative true excellence lies and in which a defect would arise.
+
+We have committed offenses, yet we call ourselves surrendered. The author therefore asks Bhagavān to hold, as it were, an internal council of his qualities and decide whether he ought to receive or reject us. Divine compassion is strongly partial toward those who have approached him. Even toward persons who have violated his commands, the Goddess of Mercy obtains forgiveness from the Lord.
+
+Bhagavān's nature is to show mercy. Other qualities such as knowledge, power, justice, and sovereignty might, if considered alone, support punishment in response to sin; but compassion is wholly directed toward favor. It can argue with the other qualities, overcome their case for punishment, and secure both the desired good and protection of the dependent. The Ācārya has therefore sung, in substance: “O Mercy, if You were absent, the Lord's qualities—knowledge, strength, sovereignty, heroic constancy, power, and the rest—might themselves become defects for beings such as us.”
+
+When Bhagavān consults his compassion and other qualities over whether to reject or accept us, compassion will certainly plead our case and prevail; therefore our protection is assured. The *Dayāśataka* similarly imagines compassion speaking, with due dignity, in the great assembly of the Lord's qualities on behalf of sinners like us. The sense is: if You truly deliberate with Your own attributes, You will discover that accepting one who bears the name “surrendered” brings honor to Your nature, while abandoning him would bring loss. Therefore accept us and Yourself enjoy the benefit of that victory of compassion.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> त्यागे गुणेशशरणागतसंज्ञिनो मे  
+> स्त्यानागसोऽपि सहसैव परिग्रहे वा ।  
+> किं नाम कुत्र भवतीति कृपादिभिस्ते  
+> गूढं निरूपय गुणेतरतारतम्यम् ॥ ५१ ॥
+
+**Translation**
+
+O Lord of qualities! If You abandon me, who bears the name “one who has sought refuge,” despite my hardened sins—or if You at once accept me—what becomes of the relative standing of Your qualities such as compassion? Examine deeply where the hierarchy between those qualities and their opposites would then lie.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse personifies the divine qualities and turns the case of the sinner into a test of their supremacy. If compassion, forgiveness and affection toward the surrendered are defeated by sin, then contrary traits would seem stronger.
+
+The poet therefore asks the Lord to preserve the **tāratamya** in which auspicious qualities are sovereign and their opposites have no place in Him.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+This is theological rhetoric, not an accusation. Deśika knows that the Lord is flawless; precisely for that reason he argues that abandonment of the surrendered would not accord with His known guṇas.
+
+The sinner's case thus becomes the field in which compassion can demonstrate its superiority.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **गुणेश:** O Lord and treasure-house of auspicious qualities.
+- **शरणागतसंज्ञिनः मे:** of me who bears the name of a surrendered person.
+- **स्त्यानागसः अपि:** though my sins are hardened and abundant.
+- **त्यागे:** if You abandon me.
+- **सहसा परिग्रहे वा:** or if You immediately accept me.
+- **कृपादिभिः ते गुणैः:** in relation to Your compassion and allied qualities.
+- **गुणेतर-तारतम्यम्:** the relative superiority of auspicious qualities over their opposites.
+- **निरूपय:** consider and establish it.
+
+**Tātparya**
+
+Acceptance of the sinner is presented as the fitting victory of divine compassion over everything incompatible with the Lord's auspicious nature.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> त्यागे गुणेशशरणागतसंज्ञिनो मे  
+> स्त्यानागसोऽपि सहसैव परिग्रहे वा ।  
+> किं नाम कुत्र भवतीति कृपादिभिस्ते  
+> गूढं निरूपय गुणेतरतारतम्यम् ॥ ५१ ॥
+
+**हिन्दी अनुवाद**
+
+हे गुणेश! “शरणागत” नाम धारण करने वाले मुझ कठोर-पापी को यदि आप त्याग दें, अथवा तुरन्त स्वीकार लें—इन दोनों में आपकी कृपा आदि गुणों और उनके विपरीत भावों का वास्तविक तारतम्य कहाँ स्थापित होगा? इसे गहराई से विचारिए।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+कवि भगवान् के गुणों को मानो न्यायसभा में खड़ा करता है। यदि पाप दया और क्षमा को पराजित कर दे, तो दोष का पक्ष अधिक शक्तिशाली प्रतीत होगा—जो भगवान् के स्वरूप के विरुद्ध है।
+
+इसलिए पापी प्रपन्न की स्वीकृति भगवान् के कल्याणगुणों की विजय के अनुरूप है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+यह आरोप नहीं, भक्तिपूर्ण तर्क है। भगवान् दोषरहित हैं—इसी सत्य के आधार पर कवि कहता है कि शरणागत-त्याग उनके प्रसिद्ध गुणों से मेल नहीं खाता।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **गुणेश:** कल्याणगुणों के स्वामी।
+- **शरणागतसंज्ञिनः मे:** मुझे, जो शरणागत कहलाता हूँ।
+- **स्त्यानागसः अपि:** घने और कठोर पाप वाला होने पर भी।
+- **त्यागे:** यदि त्याग दें।
+- **सहसा परिग्रहे:** यदि तुरन्त स्वीकार लें।
+- **कृपादिभिः:** दया, क्षमा आदि गुणों के संदर्भ में।
+- **गुणेतरतारतम्यम्:** गुण और विपरीत भाव की वास्तविक श्रेष्ठता।
+
+---
 </details>
 </details>
 
@@ -3462,6 +9712,118 @@ shrIman! naarAyaNa! asharaNyasharaNya!" ---SaraNagathi Gadhyam Oh Lord saluted t
 शीलाधिकः श्रित वशः शुचिरत्युदारः ।  
 एतानि हातुमनघो न किलार्हसि त्वं  
 विख्यातिमन्ति बिरुदानि मया सहैव ॥ 52 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> You are the Master, an ocean of mercy, sweetness itself, full of forbearance, surpassing all in *sauśīlya*, subject to those who seek refuge, pure, and exceedingly generous. O Faultless One, surely You are not fit to abandon these famous titles together with me.
+
+**Word-by-word explanation:** O One utterly free from defect, You are the universal Master; an ocean of compassion; supremely sweet; endowed with inexhaustible patience; unsurpassed in intimate condescension; willingly dependent upon those who seek refuge; perfectly pure and purifying; and extraordinarily generous. These and similar celebrated titles have become known throughout the world. If You cast me off, these titles too would have to be cast away with me. Surely that is not fitting for You.
+
+Just as Ācārya Yāmuna contemplated Bhagavān's infinite qualities with expressions such as “self-controlled, generous, possessed of every excellence,” so here the Ācārya performs *sad-guṇānusandhāna*. He asks Bhagavān to protect, through protecting his dependents, the celebrated titles that arise from those qualities. If he saves us, the fruit and fame are his; if he abandons us, the loss is his, because the world-renowned names would be contradicted. Thus the author asks that the stream of his compassion flow upon us.
+
+He is the Master because, as scripture says, he is the ruler of all and every self is naturally his servant. A master bears responsibility for preserving what belongs to him; the benefit or loss that follows from the preservation or destruction of his property belongs to the owner.
+
+He is an ocean of compassion. Compassion is the desire to remove another's suffering without any selfish expectation—an urge to eliminate the pain of others wholly for their sake.
+
+He is “sweet” because his very nature is unsurpassed bliss: “Rasa indeed is He; Brahman is bliss.” He is sweet not only as the final fruit but also while functioning as the means. He himself says that devotees who speak of him constantly rejoice and delight in him. Texts praise him as pleasant-spoken, lovely to behold like the moon, and one whose beauty bewilders even the god of love.
+
+He stands foremost among the patient. Even terrible offenders can approach him because of his capacity for forgiveness. The crow-demon who committed an intolerable offense and then fell at Rāma's feet was protected by compassion. Sītā too counseled those in danger to seek Rāma, declaring him renowned as the knower of dharma and the protector of one who has taken refuge.
+
+He is supreme in *sauśīlya*, the quality by which a very great person mingles without reserve with the lowly. The Lord mixed intimately with Guha the hunter-chief, Sugrīva the lord of monkeys, Śabarī, Sudāmā, the hunchbacked woman, and the cowherd girls, manifesting this quality without measure.
+
+He is *śrita-vaśa*, subject to his dependents. Though independent of all, he freely makes himself dependent upon those who bow to him. The ruler of all worlds became Arjuna's charioteer and drove his vehicle because of love for the devotee.
+
+He is *śuci*, pure and purifying. Traditional texts say: “You alone, O Raghunandana, are the purifier of all beings”; “Govinda is called the purifier of purifiers”; “He is the most pure among the pure and the auspiciousness of the auspicious.” His sight, remembrance, and salutation sanctify. Freedom from sin and possession of the other spotless qualities also belong to this purity. Without even the scent of a defective quality, he is the very abode of all auspicious attributes.
+
+He is exceedingly generous. Bhagavān calls even those who receive benefit from him “noble” and greets seekers with kindness. His giving has no ordinary limit; ultimately he gives even himself. A traditional verse asks: “Who other than Nārāyaṇa is so generous—both able to be asked and able to give?” Hence, the poet concludes, if these glorious titles are to remain true, the Lord must accept and protect me.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> स्वामी दयाजलनिधिर्मधुरः क्षमावान्  
+> शीलाधिकः श्रितवशः शुचिरत्युदारः ।  
+> एतानि हातुमनघो न किलार्हसि त्वं  
+> विख्यातिमन्ति बिरुदानि मया सहैव ॥ ५२ ॥
+
+**Translation**
+
+You are the Master, an ocean of compassion, sweet, forgiving, unsurpassed in gracious character, subject to those who seek You, pure, and exceedingly generous. O Sinless One, surely You are not entitled to abandon, together with me, these famous titles of Yours.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+Each epithet supplies a distinct reason for protection. As **svāmī**, He owns the soul; as **dayā-jalanidhi**, He cannot be exhausted by misery; as **kṣamāvān**, He bears offences; as **śrita-vaśa**, He willingly allows the surrendered to bind Him through dependence.
+
+The playful argument is that rejecting the sinner would force the Lord to surrender His own celebrated names. The poet trusts those names more than he trusts himself.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The list is cumulative. No single quality stands alone; lordship, sweetness, purity, generosity and forgiveness converge upon protection.
+
+**Mayā sahaiva** is rhetorically powerful: “If You discard me, You would have to discard these titles along with me.” The prapanna's confidence is anchored in the inseparability of Bhagavān and His auspicious qualities.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation of the epithets**
+
+- **स्वामी:** the rightful owner and master of the jīva.
+- **दयाजलनिधिः:** an ocean of compassion.
+- **मधुरः:** intrinsically sweet and attractive.
+- **क्षमावान्:** infinitely forbearing toward faults.
+- **शीलाधिकः:** unsurpassed in condescending graciousness.
+- **श्रितवशः:** willingly responsive to those who seek refuge.
+- **शुचिः:** pure and free from defect.
+- **अत्युदारः:** supremely generous.
+
+**Tātparya**
+
+The prapanna pleads through the Lord's own names. Divine character itself guarantees that refuge is not meaningless.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> स्वामी दयाजलनिधिर्मधुरः क्षमावान्  
+> शीलाधिकः श्रितवशः शुचिरत्युदारः ।  
+> एतानि हातुमनघो न किलार्हसि त्वं  
+> विख्यातिमन्ति बिरुदानि मया सहैव ॥ ५२ ॥
+
+**हिन्दी अनुवाद**
+
+आप स्वामी हैं, दया-सागर हैं, मधुर हैं, क्षमाशील हैं, सौशील्य में श्रेष्ठ हैं, शरणागत के वश में हो जाने वाले हैं, पवित्र हैं और अत्यन्त उदार हैं। हे निष्पाप प्रभो! मुझे छोड़ने के साथ-साथ अपने इन विख्यात बिरुदों को भी छोड़ देना निश्चय ही आपके योग्य नहीं।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+प्रत्येक नाम रक्षा का अलग कारण है। **स्वामी** होने से जीव आपकी सम्पत्ति है; **दयाजलनिधि** होने से दुःख देखकर दया असीम है; **क्षमावान्** होने से अपराध सहते हैं; **श्रितवश** होने से शरणागत के प्रेम से स्वयं बँधते हैं।
+
+कवि का विनोदपूर्ण तर्क है—यदि मुझे त्यागेंगे तो ये बिरुद भी मेरे साथ त्यागने पड़ेंगे।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+सभी गुण मिलकर एक ही निष्कर्ष देते हैं—शरणागत की रक्षा। जीव का विश्वास अपने गुणों में नहीं, भगवान् के नामों में है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **स्वामी:** जीव के वास्तविक स्वामी।
+- **दयाजलनिधिः:** दया के अथाह सागर।
+- **मधुरः:** स्वभावतः मधुर।
+- **क्षमावान्:** अपराध सहने वाले।
+- **शीलाधिकः:** सौशील्य में अद्वितीय।
+- **श्रितवशः:** शरणागत के प्रेम से वशीभूत।
+- **शुचिः:** पूर्ण पवित्र।
+- **अत्युदारः:** असीम उदार।
+
+**तात्पर्यम्**
+
+प्रपन्न अपनी योग्यता नहीं, भगवान् के कल्याणगुणों को रक्षा का आधार बनाता है।
+
+---
 </details>
 </details>
 
@@ -3555,6 +9917,98 @@ SwAmy DEsikan recalls all these and reminds DhIpa PrakAsan of His own words duri
 देशिकोक्त्यन्तरेणेदम् मतम् परास्तम् एव।  
 अग्रिमे हि श्लोके व्याजापेक्षा स्पष्टा। 
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Knowing that on the seashore, on Dhanañjaya's chariot, and elsewhere You Yourself proclaimed in Your own words that You are the refuge of every creature, I see fearlessness as already granted to me by You for Your own sake, even though my offenses exceed those of a hundred Rāvaṇas.
+
+**Word-by-word explanation:** On the shore of the ocean in the Rāma avatāra, on Arjuna's chariot in the Kṛṣṇa avatāra, and in other places, Your universal accessibility as refuge was publicly announced by Your own speech. I know those declarations. Therefore, even though the quantity of my sin is greater than that of a hundred ten-headed Rāvaṇas, I regard the gift of fearlessness as already extended to me. And it has been given “for Your own sake,” because Your own truthfulness and reputation require the fulfillment of Your promise.
+
+The previous verse said that abandoning us would harm Bhagavān's own qualities. This verse establishes that his promise of fearlessness has already been made to us. Bhagavān himself publicly proclaimed his status as refuge for all beings. When Vibhīṣaṇa came seeking protection, Rāma declared on the seashore: “To one who has surrendered even once and begs, ‘I am Yours,’ I grant fearlessness from all beings; this is My vow.” He then commanded that the refugee be brought before him, saying in effect: “Whether this is Vibhīṣaṇa, Sugrīva, or even Rāvaṇa himself, bring him; I have already granted him fearlessness.” Thus Rāma made the principle known to the entire world.
+
+In the Kṛṣṇa avatāra, standing as Arjuna's charioteer, Bhagavān taught the supreme truth and gave the assurance: “Abandoning all dharmas, take refuge in Me alone. I shall free you from all sins; do not grieve.” These words create confidence in us. Even if our sins were a hundred times greater than Rāvaṇa's, the one Lord can release us from all of them.
+
+Fearlessness has therefore already been granted; our duty is only to avail ourselves of it. Because Bhagavān has accepted the heroic vow of protecting everyone who seeks him, without calculating gradations of qualification and fault as barriers to refuge, there is no fundamental obstacle to our protection. The expression “for Your own sake” points out that he must act consistently with his own speech. To preserve the truth of his vow, he must protect us. The Ācārya thus becomes absorbed in contemplation of Bhagavān's universal refuge-hood.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> वेला धनञ्जयरथादिषु वाचिकैः स्वैः  
+> आघोषितामखिलजन्तुशरण्यतां ते ।  
+> जानन् दशाननशताधिकागसोऽपि  
+> पश्यामि दत्तमभयं स्वकृते त्वया मे ॥ ५३ ॥
+
+**Translation**
+
+Knowing that by Your own spoken declarations—on the seashore, on Arjuna's chariot, and on other occasions—You proclaimed Yourself the refuge of all beings, I, though guilty of sins exceeding those of a hundred Rāvaṇas, see the gift of fearlessness as already granted by You for my sake.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The locations evoke major declarations of refuge: Rāma's vow in the context of Vibhīṣaṇa at the ocean shore and Kṛṣṇa's teaching on Arjuna's chariot, together with other scriptural assurances.
+
+The poet deliberately exaggerates his sin beyond Rāvaṇa's to show that the promise is not grounded in comparative innocence. A universal proclamation must remain universal even in a difficult case.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+**Svaiḥ vācikaiḥ**—“by Your own words”—makes the evidence direct. These are not merely devotees' interpretations of divine mercy; they are Bhagavān's public declarations.
+
+Therefore Deśika says **paśyāmi dattam abhayam**: he regards fearlessness as already given, because the Lord's word is reliable.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **वेला:** the seashore episode connected with Rāma's protection of the surrendered.
+- **धनञ्जयरथ:** the chariot of Arjuna, where Kṛṣṇa gave the Gītā's final assurance.
+- **आदिषु:** and other well-known occasions.
+- **अखिलजन्तुशरण्यताम् आघोषिताम्:** You publicly declared Yourself the refuge of all beings.
+- **दशाननशताधिकागसः अपि:** even though my sin exceeds that of a hundred Rāvaṇas.
+- **दत्तम् अभयम् पश्यामि:** I regard Your assurance of fearlessness as already granted to me.
+
+**Tātparya**
+
+A prapanna's confidence is scriptural and historical: it rests on Bhagavān's own repeated declarations.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> वेला धनञ्जयरथादिषु वाचिकैः स्वैः  
+> आघोषितामखिलजन्तुशरण्यतां ते ।  
+> जानन् दशाननशताधिकागसोऽपि  
+> पश्यामि दत्तमभयं स्वकृते त्वया मे ॥ ५३ ॥
+
+**हिन्दी अनुवाद**
+
+समुद्रतट, धनञ्जय के रथ और अन्य अवसरों पर अपने ही वचनों से आपने समस्त जीवों के शरण्य होने की घोषणा की है। यह जानकर मैं, चाहे मेरे अपराध सौ रावणों से भी अधिक हों, आपके द्वारा अपने लिए दिया हुआ अभय पहले से ही देखता हूँ।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+समुद्रतट का संकेत विभीषण-शरणागति में श्रीराम की प्रतिज्ञा की ओर है और धनञ्जयरथ गीता के अन्तिम आश्वासन की ओर। भगवान् का सार्वभौम शरणागत-रक्षकत्व उनके अपने वचनों से प्रमाणित है।
+
+इसलिए पाप की मात्रा वचन को निरस्त नहीं कर सकती।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**स्वैः वाचिकैः** महत्वपूर्ण है—यह भक्तों की कल्पना नहीं, भगवान् की अपनी घोषणा है। इसी से कवि कहता है **दत्तमभयं पश्यामि**—मैं अभय को दिया हुआ ही मानता हूँ।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **वेला:** समुद्रतट पर विभीषण-शरणागति का प्रसङ्ग।
+- **धनञ्जयरथ:** अर्जुन के रथ पर गीता का उपदेश।
+- **आदिषु:** अन्य प्रतिज्ञाएँ भी।
+- **अखिलजन्तुशरण्यताम्:** सब जीवों के लिए आश्रय होने की घोषणा।
+- **दशाननशताधिकागसः:** सौ रावणों से अधिक दोषी होने पर भी।
+- **दत्तम् अभयम्:** भगवान् का अभय मेरे लिए भी लागू है।
+
+---
+</details>
 </details>
 
 
@@ -3612,6 +10066,96 @@ SwAmy DEsikan’s logic is unassailable indeed! Our Kavi-Taarkika Simham’s poe
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अत्र व्याज-भूताऽपि प्रपत्तिर् अपेक्षितेत्य् अभिप्रायः स्पष्टः। 
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Having Yourself caused even my reluctant heart to utter these unprecedented words, “I am to be protected by You; my burden rests upon You,” do not, with Your qualities defeated by my faults, become like someone other than Yourself, Your labor made fruitless before the eyes of Your Consort.
+
+**Word-by-word explanation:** I have said, “I am one who must be protected by You; the burden of my protection has been placed upon You.” These are extraordinary words for a person such as me. Even if they did not arise from perfect heartfelt maturity, You Yourself caused me to utter them. Do not now allow my defects to appear stronger than Your auspicious qualities. Do not become like an ordinary powerless person by failing to protect me after having induced my surrender. Above all, do not let all this effort prove useless in the very presence of Your divine Consort.
+
+The prayer in this verse is that Bhagavān remain vigilant in our protection. It may be that we did not perform śaraṇāgati with a heart wholly purified and perfectly concentrated; nevertheless, the words of surrender have been uttered. That fact itself obliges his grace. The expression “having caused [me] to say” indicates that even the impulse and ability to utter the surrender formula came from him. Having inspired us to say it, it would not be fitting for him to fail afterward to protect us.
+
+If that happened, it would appear that our faults had defeated the sovereign of auspicious qualities, and the exertion by which he brought the words of refuge from our mouth would become useless. If this failure occurred in the presence of the divine Mahīṣī, Śrī herself, the impropriety would be still greater. Therefore, so that none of these unworthy consequences may arise, the Lord himself must bring our protection to completion in the manner appropriate to him.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> रक्ष्यस्त्वया तव भरोऽस्म्यहमित्यपूर्वान्  
+> वर्णानिमानहृदयानपि वाचयित्वा ।  
+> मद्दोषनिर्जितगुणो महिषीसमक्षं  
+> मा भूस्त्वदन्य इव मोघपरिश्रमस्त्वम् ॥ ५४ ॥
+
+**Translation**
+
+You have caused even this heartless me to utter the unprecedented words, “I am to be protected by You; I am Your burden.” Do not, before Your divine consort, let Your qualities be defeated by my faults, so that Your labour becomes fruitless like that of someone other than Yourself.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The very emergence of the words of surrender is attributed to the Lord. Even if the heart is dull, the act has arisen under divine and ācārya influence. The Lord is therefore asked to carry His own work to completion.
+
+The mention of **Mahīṣī**, the divine consort Śrī, invokes Her mediating compassion and the fittingness of the Lord's protective reputation in Her presence.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The contrast **mad-doṣa-nirjita-guṇaḥ** is intentionally impossible in theology but effective in prayer: “Do not allow my faults to appear stronger than Your qualities.”
+
+A finite protector may labour and fail; the omnipotent Lord must not resemble such a one. His protection should reach completion.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **रक्ष्यः त्वया:** “I am one who must be protected by You.”
+- **तव भरः अस्मि:** “I am Your burden; responsibility for me rests with You.”
+- **अहृदयानपि वाचयित्वा:** You have caused even me, whose heart is deficient, to utter these words.
+- **महिषीसमक्षम्:** in the presence of Śrī, Your divine queen and compassionate mediatrix.
+- **मद्दोषनिर्जितगुणः मा भूः:** do not let it seem that my sins defeated Your auspicious qualities.
+- **मोघपरिश्रमः मा भूः:** let Your saving effort not appear fruitless.
+
+**Tātparya**
+
+The occurrence of surrender is itself grace; the Lord is asked to complete what His grace has begun.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> रक्ष्यस्त्वया तव भरोऽस्म्यहमित्यपूर्वान्  
+> वर्णानिमानहृदयानपि वाचयित्वा ।  
+> मद्दोषनिर्जितगुणो महिषीसमक्षं  
+> मा भूस्त्वदन्य इव मोघपरिश्रमस्त्वम् ॥ ५४ ॥
+
+**हिन्दी अनुवाद**
+
+“मुझे आपके द्वारा रक्षित किया जाना चाहिए; मैं आपका भार हूँ”—ऐसे अद्भुत वचन आपने इस कठोरहृदय मुझसे भी कहलवाये हैं। अब, अपनी महिषी श्रीदेवी के समक्ष, ऐसा न हो कि मेरे दोष आपके गुणों को पराजित कर दें और आपका प्रयास किसी सीमित रक्षक की तरह व्यर्थ प्रतीत हो।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+शरणागति के वचन बोलने की प्रेरणा भी भगवान् की कृपा से है। जब उन्होंने ही जीव को इस सम्बन्ध में प्रवेश कराया, तो उसे पूर्ण फल तक पहुँचाना भी उनके अनुकूल है।
+
+श्रीदेवी का उल्लेख उनकी पुरुषकार-करुणा और भगवान् की रक्षा-प्रतिष्ठा को स्मरण कराता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**मद्दोषनिर्जितगुणः** भक्तिपूर्ण अतिशयोक्ति है—मेरे दोष आपके गुणों से बड़े न दिखें। भगवान् का कार्य किसी असमर्थ रक्षक की तरह अधूरा नहीं रह सकता।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **रक्ष्यः त्वया:** “आपको मेरी रक्षा करनी है।”
+- **तव भरः अस्मि:** “मैं आपका भार हूँ।”
+- **अहृदयानपि वाचयित्वा:** मुझ कठोरहृदय से भी यह कहलवाया।
+- **महिषीसमक्षम्:** श्रीदेवी की उपस्थिति में।
+- **मद्दोषनिर्जितगुणः मा भूः:** मेरे दोष आपके गुणों पर विजयी न दिखें।
+- **मोघपरिश्रमः मा भूः:** आपका कृपाप्रयास निष्फल न हो।
+
+---
 </details>
 </details>
 
@@ -3688,6 +10232,95 @@ SwAmy DEsikan appeals to the Lord here and asks Him to decide as to whether He s
 तन्मे भवच्चरण सङ्गवती मवस्थां  
 पश्यन्नुपाय फलयोरुचितं विधेयाः ॥ 55 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Lord, even that principal prapadana which must apparently be accomplished by oneself has in truth to be given by You Yourself through compassion. Therefore, seeing my condition—my longing to join Your feet—You Yourself must arrange what is appropriate both for the means and for the fruit.
+
+**Word-by-word explanation:** The principal act called prapadana is spoken of as something to be undertaken by the individual. Yet even that act must, at the deeper level, be granted by You through Your own compassion. Therefore look upon my present condition: I desire to reach and cling to Your feet. Since both the acquisition of the desired end and the successful operation of the means depend upon You, arrange Yourself whatever is fitting with respect to both the upāya and its fruit.
+
+When we perform prapatti to Bhagavān, it is he who first impels us, causes the act of surrender to arise from us, becomes pleased with it, bestows his eternal service, and finally delights in seeing us rejoice in perpetual union with him. Bhagavān is thus both our *upāya*, the saving means, and our *upeya*, the goal to be enjoyed.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> मुख्यं च यत्प्रपदनं स्वयमेव साध्यं  
+> दातव्यमीश कृपया तदपि त्वयैव ।  
+> तन्मे भवच्चरणसङ्गवतीमवस्थां  
+> पश्यन्नुपायफलयोरुचितं विधेयाः ॥ ५५ ॥
+
+**Translation**
+
+O Lord! Even that principal act of surrender which is to be accomplished by oneself must itself be given by You through grace. Seeing, then, my state bound to Your feet, arrange what is fitting both for the means and for its fruit.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse reaches a subtle theological point: even the jīva's act of surrender is not an independent achievement outside grace. Capacity, instruction, resolve and opportunity all arise under the Lord's favour.
+
+Therefore no contradiction exists between saying “prapatti is to be performed by the seeker” and “the Lord alone saves.” The human act is real, but its possibility and efficacy are encompassed by divine grace.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+**Svayam eva sādhya** indicates the personal, intentional character of surrender; no one can make the jīva's interior dependence unreal. Yet **tvayaiva dātavyam** insists that this very capacity is bestowed.
+
+The poet asks the Lord to bring both upāya and phala into proper congruence: accepted surrender should culminate in uninterrupted attachment to His feet.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **मुख्यं प्रपदनम्:** the principal act of surrender itself.
+- **स्वयमेव साध्यम्:** intentionally undertaken by the soul according to instruction.
+- **तदपि त्वयैव कृपया दातव्यम्:** even the ability and opportunity for it are gifts of Your grace.
+- **भवच्चरणसङ्गवतीम् अवस्थाम्:** my state of being attached to Your feet.
+- **उपायफलयोः उचितम्:** what is fitting to the accepted means and the promised fruit.
+- **विधेयाः:** bring that about for me.
+
+**Tātparya**
+
+Grace does not erase the soul's act; it grounds and completes it. Both surrender and its fruit are ultimately enclosed within divine mercy.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> मुख्यं च यत्प्रपदनं स्वयमेव साध्यं  
+> दातव्यमीश कृपया तदपि त्वयैव ।  
+> तन्मे भवच्चरणसङ्गवतीमवस्थां  
+> पश्यन्नुपायफलयोरुचितं विधेयाः ॥ ५५ ॥
+
+**हिन्दी अनुवाद**
+
+हे ईश! जो मुख्य प्रपत्ति जीव को स्वयं संकल्पपूर्वक करनी होती है, उसकी सामर्थ्य और अवसर भी आपकी कृपा से आप ही देते हैं। इसलिए मेरे आपके चरणों से जुड़ चुके इस भाव को देखकर उपाय और उसके फल दोनों के अनुरूप जो उचित हो, वही मेरे लिए कीजिए।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यह अत्यन्त सूक्ष्म तत्त्व है—प्रपत्ति जीव की वास्तविक क्रिया है, पर उसकी सामर्थ्य, ज्ञान, आचार्योपदेश और अवसर सब भगवान् की कृपा के भीतर आते हैं। इसलिए “जीव ने प्रपत्ति की” और “भगवान् ही रक्षक हैं”—दोनों में विरोध नहीं।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**स्वयमेव साध्यम्** प्रपत्ति की व्यक्तिगत, सचेतन प्रकृति बताता है; **त्वयैव दातव्यम्** उसके अनुग्रहाधीन होने को। फल उसी सिद्ध उपाय के अनुरूप भगवान् द्वारा प्रदान किया जाए।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **मुख्यं प्रपदनम्:** वास्तविक शरणागति।
+- **स्वयमेव साध्यम्:** जीव द्वारा संकल्पपूर्वक की जाने वाली।
+- **तदपि त्वयैव दातव्यम्:** उसकी क्षमता भी भगवान् की कृपा से।
+- **भवच्चरणसङ्गवतीम् अवस्थाम्:** भगवान् के चरणों से जुड़ी मेरी स्थिति।
+- **उपायफलयोरुचितम्:** स्वीकार किये उपाय और उसके फल के अनुरूप।
+
+**तात्पर्यम्**
+
+प्रपत्ति और उसका फल दोनों भगवान् की कृपा-व्यवस्था में स्थित हैं।
+
+---
+</details>
 </details>
 
 
@@ -3751,6 +10384,109 @@ In kaivalyam, ParamAthma- SaakshAthkaram is missing and the focus is on aathmAva
 प्रत्यक्परागनुभवैः परिघूर्णितं मां  
 त्वय्येव नाथ चरितार्थय निर्विविक्षुम् ॥ 56 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> O Lord, I have been whirled about by experiences of the inner self and of external objects that are small, unstable, productive of no true happiness, ending in unhappiness, mixed with suffering from the start, unfitting for me, and rooted in egoistic appropriation. Make me fulfilled, for I desire to enter You alone.
+
+**Word-by-word explanation:** Worldly and limited inner experiences are extremely small and unstable. They do not produce lasting happiness; they terminate in pain and are mixed with suffering even while they are being obtained and enjoyed. They are not suited to the real nature of the self, and they are rooted in *abhimāna*, the egoistic notions “I” and “mine.” I have been tossed about by both *pratyag-anubhava*, experience of the individual self isolated from Bhagavān, and *parāg-anubhava*, experience of external material objects. O Master, I now desire to enter You alone; make my existence meaningful by bringing that aspiration to fulfillment.
+
+The Ācārya here states the true nature of the puruṣārtha and exposes the defects of other objects. Our final aim should be Bhagavān alone. In the Gītā the Lord says: “By exclusive bhakti, O Arjuna, I can in this manner be truly known, seen, and entered.” Eternal union with Bhagavān and perpetual service to him constitute our supreme goal.
+
+Neither isolated enjoyment of the self apart from Bhagavān nor enjoyment of material objects is our true puruṣārtha. Everything other than Bhagavān is insubstantial in comparison with him. As a traditional maxim says, one should abandon what is entirely without essence, what has little essence, and even what possesses a higher but limited essence, and take hold of the highest essence hidden like a jewel in the ocean of śāstra. Therefore only Bhagavad-prāpti and the means leading to it are supremely worthy of acceptance.
+
+Even this attainment, however, depends upon Bhagavān's compassion, which is why the prayer is directed to him. *Pratyag-anubhava* here means mere self-experience; *parāg-anubhava* means experience of external sense-objects. Both, when divorced from Bhagavad-anubhava, bear the seven defects described in the verse: smallness, instability, absence of true happiness, an ending in pain, admixture with suffering, unsuitability to the self's nature, and dependence upon egoistic appropriation.
+
+These defects belong not only to ordinary earthly pleasures but also to heavenly enjoyments, the worlds of the gods, and positions such as Brahmā, Rudra, or Indra when treated as ends in themselves. Bhagavad-anubhava is categorically different. The texts therefore say that defects exist all the way up through the world of Brahmā and that wise persons consequently do not desire even heavenly attainment. Above Brahmā's realm is Viṣṇu's supreme abode, the pure, eternal Light known as the Supreme Brahman. Persons driven by hypocrisy, greed, pride, anger, malice, delusion, and sensory attachment cannot reach it; those free from possessiveness and ego, beyond the pairs of opposites, with controlled senses, and devoted to contemplative yoga attain that realm.
+
+Thus unlimited experience of Brahman is the supreme puruṣārtha, and the author asks that Bhagavān himself graciously bestow this highest fruit.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> अल्पास्थिरैरसुखजैरसुखावसानैः  
+> दुःखान्वितैरनुचितैरभिमानमूलैः ।  
+> प्रत्यक्परागनुभवैः परिघूर्णितं मां  
+> त्वय्येव नाथ चरितार्थय निर्विविक्षुम् ॥ ५६ ॥
+
+**Translation**
+
+O Lord! I have been whirled about by outward-turned experiences that are small, unstable, born through pain, ending in pain, mixed with suffering, unfitting, and rooted in egoistic appropriation. Make me fulfilled in You alone, as one who no longer wishes to enter them again.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The verse gives a compressed critique of worldly and heavenly pleasures. They are limited, temporary, difficult to obtain, unable to end suffering, mixed with anxiety, spiritually unsuitable, and sustained by the mistaken notion “this is for me.”
+
+Having tasted their circularity, the soul seeks fulfilment exclusively in Bhagavān.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+**Pratyak-parāg-anubhava** indicates experiences directed outward toward objects rather than inward toward the soul's true dependence and upward toward the Lord.
+
+The plea **tvayy eva caritārthaya** asks for existential completion, not merely relief from pain. Bhagavad-anubhava and kainkarya are the positive alternative to saṃsāric circulation.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**The defects of finite pleasures**
+
+- **अल्प:** small and inferior.
+- **अस्थिर:** impermanent.
+- **असुखज:** obtained through strain and pain.
+- **असुखावसान:** ending in sorrow.
+- **दुःखान्वित:** mixed with anxiety even while enjoyed.
+- **अनुचित:** unfitting for one whose true nature is service to the Lord.
+- **अभिमानमूल:** rooted in possessiveness and ego.
+- **परिघूर्णितम् मां:** I have been repeatedly spun around by such experiences.
+
+**Tātparya**
+
+Dispassion is not mere negation. The soul turns from finite pleasures because it has discovered the incomparable positive fulfilment of Bhagavān.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> अल्पास्थिरैरसुखजैरसुखावसानैः  
+> दुःखान्वितैरनुचितैरभिमानमूलैः ।  
+> प्रत्यक्परागनुभवैः परिघूर्णितं मां  
+> त्वय्येव नाथ चरितार्थय निर्विविक्षुम् ॥ ५६ ॥
+
+**हिन्दी अनुवाद**
+
+हे नाथ! मैं बाह्य विषयानुभवों से चक्कर खाता रहा हूँ—वे अल्प हैं, अस्थिर हैं, दुःख से प्राप्त होते हैं, दुःख में समाप्त होते हैं, बीच में भी दुःखमिश्रित हैं, मेरे वास्तविक स्वरूप के अनुकूल नहीं और अहं-ममत्व में जड़े हैं। अब मैं उनमें फिर प्रवेश नहीं करना चाहता; मुझे आपमें ही पूर्णार्थ बनाइए।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यह संसार और स्वर्ग के सीमित भोगों के दोषों की सूची है। वे छोटे, नश्वर, कठिन-साध्य, भयमिश्रित और अन्ततः दुःखकारी हैं। उनका मूल “मेरे लिए” वाला अभिमान है।
+
+भगवत्प्राप्ति इन दोषों का केवल निषेध नहीं, सकारात्मक और पूर्ण चरितार्थता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**प्रत्यक्परागनुभव** बाह्य विषयों की ओर बहती चेतना का संकेत है। जीव अपने वास्तविक शेषत्व से बाहर जाकर वस्तुओं में सुख खोजता है और पुनः चक्र में घूमता है।
+
+**त्वय्येव चरितार्थय**—भगवान् में ही जीवन का अर्थ पूर्ण हो।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+**सीमित भोगों के दोष**
+
+- **अल्प:** बहुत छोटा सुख।
+- **अस्थिर:** शीघ्र नष्ट होने वाला।
+- **असुखज:** परिश्रम और दुःख से प्राप्त।
+- **असुखावसान:** अन्त दुःख में।
+- **दुःखान्वित:** भोगते समय भी भय और चिन्ता।
+- **अनुचित:** जीवस्वरूप के अनुकूल नहीं।
+- **अभिमानमूल:** अहंकार और ममता पर आधारित।
+
+---
+</details>
 </details>
 
 
@@ -3810,6 +10546,98 @@ Once the three Tatthvams are clearly understood with AcArya anugrham - arising f
 कृत्वा त्वदन्य विमुखं कृपया स्वयं मां  
 स्फातिं दृशोः प्रतिलभस्व जगज्जनन्याः ॥ 57 ॥
 </details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> By true knowledge cause my hostile tendencies to be pacified; through service bring body, speech, and mind into complete harmony; by Your own compassion make me turned away from everything other than You; and thus obtain for Yourself the blossoming of the eyes of the Mother of the universe.
+
+**Word-by-word explanation:** Through *tattva-jñāna*, let my conduct that is opposed to Your will be brought to an end. Through Your worship and service, let the three instruments—body, speech, and mind—come into harmonious unity. Make me, by Your own grace, disinclined toward anything other than You. Then, O Lord, receive as Your own gain the blossoming and joyful expansion of the eyes of Śrī, the Mother of the universe.
+
+By showering grace upon us, Bhagavān makes us fit for his service; and by doing so he increases the happiness of Śrīdevī, the Mother of the worlds. Seeing the welfare of us, her children, Śrī's eyes bloom with joy and she turns that delighted glance toward Bhagavān. The delight of the Goddess, who is wholly compassionate and acts as *puruṣakāra*, is beyond measure when the Lord protects us.
+
+Since the joy of the Goddess is itself the joy of the God of gods, the fruit of our protection ultimately belongs to him as well. The verse therefore converts even our salvation into an argument for divine self-interest: protect us, and thereby gain the radiant happiness of Your own beloved Śrī.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> तत्त्वावबोधशमितप्रतिकूलवृत्तिं  
+> कैङ्कर्यलब्धकरणत्रयसामरस्यम् ।  
+> कृत्वा त्वदन्यविमुखं कृपया स्वयं मां  
+> स्फातिं दृशोः प्रतिलभस्व जगज्जनन्याः ॥ ५७ ॥
+
+**Translation**
+
+By Your grace, personally make me one whose contrary tendencies have been quieted by knowledge of reality, whose three instruments—body, speech and mind—have attained harmony through service, and who is turned away from everything other than You. Then receive for Yourself the widening, approving glance of the Mother of the universe.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The poet asks not merely for final rescue but for transformation of present conduct. True knowledge should extinguish hostile tendencies; body, speech and mind should converge in kainkarya; exclusivity toward the Lord should become stable.
+
+The charming final motive is that successful protection will delight Śrī. Her pleased glance becomes, as it were, the Lord's reward for saving the sinner.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+**Karaṇa-traya-sāmarasya** is inner integration. The body should not act against what speech praises, nor mind secretly desire what conduct renounces. Service harmonizes all three.
+
+By ending with the glance of Jagajjananī, Deśika places the prayer again within the inseparable divine couple: the Lord's mercy and Śrī's compassionate approval reinforce one another.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **तत्त्वावबोध:** right knowledge of jīva, Īśvara and their relation.
+- **शमितप्रतिकूलवृत्तिम्:** with conduct opposed to the Lord brought to rest.
+- **कैङ्कर्यलब्धकरणत्रयसामरस्य:** body, speech and mind brought into harmonious agreement through service.
+- **त्वदन्यविमुखम्:** turned away from rival refuges and goals.
+- **कृपया स्वयं कृत्वा:** You Yourself bring this transformation about by grace.
+- **जगज्जनन्याः दृशः स्फातिम्:** receive the expanded, delighted glance of the Mother of the world.
+
+**Tātparya**
+
+The complete prapanna is inwardly transformed for service; the Lord's successful rescue becomes pleasing even to Śrī Herself.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> तत्त्वावबोधशमितप्रतिकूलवृत्तिं  
+> कैङ्कर्यलब्धकरणत्रयसामरस्यम् ।  
+> कृत्वा त्वदन्यविमुखं कृपया स्वयं मां  
+> स्फातिं दृशोः प्रतिलभस्व जगज्जनन्याः ॥ ५७ ॥
+
+**हिन्दी अनुवाद**
+
+अपनी कृपा से स्वयं मुझे ऐसा बना दीजिए कि तत्त्वज्ञान से मेरी प्रतिकूल प्रवृत्तियाँ शान्त हों, कैङ्कर्य द्वारा शरीर-वाणी-मन तीनों में सामरस्य हो, और मैं आपसे भिन्न सभी आश्रयों से विमुख हो जाऊँ। तब जगज्जननी श्रीदेवी की प्रसन्न, विस्तृत कृपादृष्टि को आप अपना पुरस्कार रूप से प्राप्त कीजिए।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+कवि केवल अन्तिम मोक्ष नहीं, वर्तमान जीवन का आन्तरिक परिवर्तन माँगता है। तत्त्वज्ञान प्रतिकूलता को शान्त करे, सेवा शरीर-वाणी-मन को एक दिशा दे, और अनन्यता स्थिर हो।
+
+अन्तिम सुन्दर भाव यह है कि जीव की रक्षा करके भगवान् श्रीदेवी की प्रसन्न दृष्टि प्राप्त करें—मानो उनका पुरस्कार हो।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+**करणत्रयसामरस्य** का अर्थ है भीतर-बाहर का एकत्व—मन कुछ और चाहे, वाणी कुछ और कहे और शरीर कुछ और करे, ऐसा द्वन्द्व न रहे। सब सेवा में एक हों।
+
+श्रीदेवी का उल्लेख फिर दिव्यदम्पति की अविभाज्यता पर समाप्त करता है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **तत्त्वावबोध:** जीव, ईश्वर और उनके शेष-शेषि सम्बन्ध का यथार्थ ज्ञान।
+- **शमितप्रतिकूलवृत्तिम्:** भगवान्-विरोधी प्रवृत्ति शान्त हो।
+- **करणत्रयसामरस्य:** शरीर, वाणी और मन सेवा में एकरूप हों।
+- **त्वदन्यविमुखम्:** अन्य आश्रयों और लक्ष्यों से विमुख।
+- **कृपया स्वयं कृत्वा:** भगवान् स्वयं कृपा से यह परिवर्तन करें।
+- **जगज्जनन्याः दृशः स्फातिम्:** श्रीदेवी की प्रसन्न विस्तृत दृष्टि।
+
+---
+</details>
 </details>
 
 
@@ -3861,6 +10689,100 @@ Oh DayA DEvi! adiyEn pretended to cover Your limitless auspicious attributes thr
 यद्वाऽपराध पदवीष्वभिसं विशन्ति ।  
 स्तोकानुकूल्य कणिका वश वर्तिनस्ते  
 प्रीति क्षमा प्रसरयोरहमस्मि लक्ष्यम् ॥ 58 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> If praises such as these are acceptable to You, let it be so; or if they fall instead upon the path of offense, still I am an object for the expansion of either Your love or Your forgiveness, for You are governed even by the tiniest particle of favorable inclination.
+
+**Word-by-word explanation:** Perhaps these praises and related acts are pleasing and acceptable to You. Or perhaps, because of their inadequacy, they enter the category of offense. In either event, I remain a proper object of Your grace. If my effort contains even the slightest particle of favorable disposition, You are one who becomes subject to it. Therefore, if the praise pleases You, let Your affection expand toward me; and if it is an offense, let Your forgiveness expand toward me. Either way I am the target of one of Your auspicious qualities.
+
+As the stotra approaches its conclusion, the Ācārya asks for Bhagavān's favor through the very act of praising him. A natural fear arises: the Lord whom even the Vedas cannot praise to completion lies beyond speech and mind. How can we claim to praise him in a manner adequate to his nature? Perhaps our words, rather than being worthy praise, become offenses through their insufficiency.
+
+The śāstras repeatedly declare the inaccessibility of Bhagavān's full greatness. Speech returns from him without reaching its object. Even Rudra, Brahmā, and the great gods do not completely know the form, strength, influence, or nature of the Supreme Person. The Lord is therefore praised as inconceivable.
+
+The answer to the fear appears in the second half of the verse. If our praise is acceptable, his love has an occasion to flow toward us. If it is defective enough to count as an offense, his forgiveness has an occasion to flow toward us. Since the Lord is won over by even a tiny grain of favorability, in either case we become proper recipients of an auspicious divine response. Thus the Ācārya submits: whether through Your love or through Your patience, I am still Yours to bless.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> इत्थं स्तुतिप्रभृतयो यदि संमता स्युः  
+> यद्वापराधपदवीष्वभिसंविशन्ति ।  
+> स्तोकानुकूल्यकणिका वशवर्तिनस्ते  
+> प्रीतिक्षमाप्रसरयोरहमस्मि लक्ष्यम् ॥ ५८ ॥
+
+**Translation**
+
+If these acts beginning with praise are acceptable to You, then I am the object of Your love; and if instead they fall into the paths of offence, then I am the object of Your forgiveness. In either case, since even a tiny particle of favourable conduct brings one under Your sway, I become the target of either Your affection or the expansion of Your pardon.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+This verse closes the personal appeal with a remarkable dilemma in which both outcomes favour the prapanna. If the hymn is good, the Lord's delight is engaged; if defective, His forgiveness is engaged.
+
+The connecting principle is the acceptance of even **stoka-anukūlya-kaṇikā**, a minute particle of favourable orientation. Divine mercy can seize upon the smallest genuine opening.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The verse does not trivialize offence. Rather, after sincere surrender, even awareness of possible defect is turned into renewed dependence on divine kṣamā.
+
+Thus praise and repentance alike terminate in the Lord. The soul has nowhere else to go and does not create an independent refuge from its own spiritual performance.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **स्तुतिप्रभृतयः:** these acts beginning with the present hymn and allied devotional efforts.
+- **संमता स्युः:** if they are pleasing and acceptable to You.
+- **अपराधपदवीषु अभिसंविशन्ति:** or if, because of defects, they enter the category of offence.
+- **स्तोकानुकूल्यकणिका:** even a minute particle of favourable disposition toward You.
+- **प्रीति-प्रसर:** the expansion of Your affection when the act is accepted.
+- **क्षमा-प्रसर:** the expansion of Your forgiveness when the act is defective.
+- **अहम् लक्ष्यम्:** in either case, I become the object of Your auspicious quality.
+
+**Tātparya**
+
+The prapanna's final security lies in the Lord's guṇas: sincere good is loved, and acknowledged defect is forgiven.
+
+---
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> इत्थं स्तुतिप्रभृतयो यदि संमता स्युः  
+> यद्वापराधपदवीष्वभिसंविशन्ति ।  
+> स्तोकानुकूल्यकणिका वशवर्तिनस्ते  
+> प्रीतिक्षमाप्रसरयोरहमस्मि लक्ष्यम् ॥ ५८ ॥
+
+**हिन्दी अनुवाद**
+
+यदि इस प्रकार की मेरी स्तुति और अन्य भक्तिकर्म आपको प्रिय हों, तो मैं आपकी प्रीति का लक्ष्य हूँ; और यदि उनमें दोष होकर वे अपराध की श्रेणी में जाएँ, तो आपकी क्षमा का लक्ष्य हूँ। क्योंकि अनुकूलता की एक छोटी-सी कणिका भी आपके अनुग्रह को आकर्षित करती है, दोनों दशाओं में मैं आपकी प्रीति या क्षमा के विस्तार का पात्र हूँ।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+यह अद्भुत भक्तितर्क है—यदि स्तुति अच्छी है तो भगवान् प्रसन्न हों; यदि उसमें दोष है तो उनकी क्षमा सक्रिय हो। दोनों ओर प्रपन्न भगवान् के गुणों का ही आश्रय लेता है।
+
+**स्तोकानुकूल्यकणिका** भगवान् के उस वात्सल्य को दिखाती है जो बहुत छोटी वास्तविक अनुकूलता को भी कृपा का अवसर बना लेता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+इसका अर्थ अपराध को हल्का समझना नहीं। प्रपन्न अपनी त्रुटि को पहचानकर भी भगवान् से बाहर कोई दूसरा आश्रय नहीं बनाता; दोष होने पर क्षमा की ओर जाता है।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **स्तुतिप्रभृतयः:** यह स्तुति और अन्य भक्तिकर्म।
+- **संमता स्युः:** यदि भगवान् को प्रिय हों।
+- **अपराधपदवीषु संविशन्ति:** अथवा दोष के कारण अपराध बनें।
+- **स्तोकानुकूल्यकणिका:** भगवान् के प्रति थोड़ी-सी भी वास्तविक अनुकूलता।
+- **प्रीतिप्रसर:** स्वीकार होने पर प्रेम का विस्तार।
+- **क्षमाप्रसर:** दोष होने पर क्षमा का विस्तार।
+- **अहम् लक्ष्यम्:** दोनों दशाओं में मैं भगवान् के कल्याणगुण का पात्र बनता हूँ।
+
+---
 </details>
 </details>
 
@@ -3943,5 +10865,121 @@ shrImatE vE~nkatEshaaya vEdaanta guravE nama: ॥
 भूयस्तमिस्र शमनीं भुवि वेङ्कटेशः ।  
 दिव्यां स्तुतिं निरमिमीत सतां नियोगात्  
 दीपप्रकाश शरणागति दीपिकाख्याम् ॥ 59 ॥
+</details>
+
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+> Veṅkaṭeśa, because the subject was endowed with loving devotion and because of the special condition of his own intense bhakti, composed once again in this world, at the command of the good, this divine hymn that dispels deep darkness and is called *Dīpaprakāśa-Śaraṇāgati-Dīpikā*.
+
+**Word-by-word explanation:** Veṅkaṭanātha chose a subject filled with loving devotion toward Bhagavān. Impelled by the distinctive intensity of his own devotional state, and acting according to the request of good and holy persons, he composed yet another divine hymn in this world. It removes the darkness of ignorance and bears the name *Śaraṇāgati Dīpikā* addressed to Dīpaprakāśa—the “Lamp of Surrender” that illumines the path of taking refuge in the Lord.
+
+This final verse tells how the stotra came to be written. Even after composing many other hymns, the Ācārya produced this one as well. It is like a lamp that removes darkness: specifically, it is a lamp showing the śaraṇāgati to be performed toward Dīpaprakāśa. Because it is a “lamp,” the verse and its name also suggest the elements required by a lamp—*sneha*, which can mean both oil and loving affection or bhakti, together with the wick and the proper condition in which light is sustained.
+
+The hymn was composed in accordance with the request of good persons who had themselves taken refuge in Bhagavān. This also reveals the Ācārya's steadfast devotion to the Bhāgavatas. For conscious beings wandering in saṃsāra, the work serves as an encouragement to undertake śaraṇāgati. For those who have already surrendered, it is fit for daily contemplation as an end delightful in itself. Thus, from the intensity of Śrīmad Ācārya's bhakti toward Dīpaprakāśa, this *Śaraṇāgati Dīpikā* shines as an everlasting, unfailing lamp.
+
+> Salutations to the illustrious Veṅkaṭeśa, the lion among poets and logicians, the abode of auspicious qualities, the Guru of Vedānta.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+> स्नेहोपपन्नविषयः स्वदशाविशेषात्  
+> भूयस्तमिस्रशमनीं भुवि वेङ्कटेशः ।  
+> दिव्यां स्तुतिं निरमिमीत सतां नियोगात्  
+> दीपप्रकाशशरणागतिदीपिकाख्याम् ॥ ५९ ॥
+
+**Translation**
+
+Veṅkaṭeśa, taking as his subject the Lord endowed with **sneha**—both loving affection and the 'oil' of the lamp—and, according to the special nature of that subject, composed upon earth this divine hymn which repeatedly dispels deep darkness. At the command of the good, he fashioned it under the title **Dīpaprakāśa Śaraṇāgati Dīpikā**.
+
+**Gārgya Veṅkaṭācārya — Commentary**
+
+The concluding verse deliberately sustains the lamp metaphor through double meanings. **Sneha** can mean affection and oil; **daśā** can suggest condition and wick; **tamisra-śamanī** means dispelling darkness; **dīpikā** is both a lamp and an illuminating treatise.
+
+Thus the work is fittingly named: its praised deity is Dīpaprakāśa, and its doctrinal purpose is to illuminate śaraṇāgati and remove the darkness of wrong understanding.
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — Commentary**
+
+The colophon attributes composition to Veṅkaṭeśa under the direction of the **sat**, the revered elders and devotees. This again tempers authorship with obedience to the sampradāya.
+
+The hymn's radiance is doctrinal as well as devotional. It has explained the Lord's nature, the means of surrender, the life of the prapanna, the final journey, and the confidence born of divine qualities.
+
+**Kīdāmbi M. Rājagopālācārya — Tamil Padavurai**
+
+**Explanation**
+
+- **स्नेहोपपन्नविषयः:** having as subject the Lord full of affection; by word-play, a lamp supplied with oil.
+- **स्वदशाविशेषात्:** because of the special condition/nature of its subject; also suggesting the lamp's wick or state through śleṣa.
+- **भूयस्तमिस्रशमनीम्:** repeatedly dispelling dense darkness, especially false and inverted knowledge.
+- **दिव्यां स्तुतिम्:** this divine hymn of praise.
+- **सतां नियोगात्:** composed at the request or command of revered good persons.
+- **वेङ्कटेशः निरमिमीत:** Veṅkaṭeśa fashioned it.
+- **दीपप्रकाशशरणागतिदीपिकाख्याम्:** called the *Śaraṇāgati Dīpikā* on Dīpaprakāśa.
+
+**Tātparya**
+
+The title gathers together deity, doctrine and literary image: Dīpaprakāśa is the Lord of Light; śaraṇāgati is the teaching illuminated; and the stotra itself functions as a lamp that removes the darkness of misunderstanding.
+
+---
+
+**Concluding Note on the Uploaded Scan**
+
+The uploaded 1910 scan used for this working translation is defective at the end and does not preserve the entire printed conclusion of the original approximately 210-page edition. The authentic mūla concludes with verse 59 above. Some later printed collections add another verse beginning **“एतां दीपप्रकाशस्तुतिम्...”**, but the traditional note transmitted with the text states that this additional verse is not accepted by the sampradāya as Vedānta Deśika's own composition. It has therefore not been included as part of the mūla.
+
+**Translation Status**
+
+This working Markdown file now contains the mūla and English rendering through **verse 59**, together with separately labelled renderings of the three commentarial strata. Because the two Sanskrit commentaries are printed in old Grantha type and the Tamil commentary in an early Tamil font, portions that could not be recovered literally from the scan have been rendered semantically and conservatively rather than silently invented. Any quoted source whose exact wording could not be established has been omitted or marked rather than fabricated.
+</details>
+
+<details><summary>परम्परागत-व्याख्या (GPT 5.6 Sol. (हिन्दी))</summary>
+
+**मूलम्**
+
+> स्नेहोपपन्नविषयः स्वदशाविशेषात्  
+> भूयस्तमिस्रशमनीं भुवि वेङ्कटेशः ।  
+> दिव्यां स्तुतिं निरमिमीत सतां नियोगात्  
+> दीपप्रकाशशरणागतिदीपिकाख्याम् ॥ ५९ ॥
+
+**हिन्दी अनुवाद**
+
+वेङ्कटेश ने सत्पुरुषों की आज्ञा से इस दिव्य स्तुति की रचना की, जिसका विषय स्नेह से पूर्ण भगवान् हैं और जो अपने विषय की विशेष प्रकृति के कारण घने अज्ञान-अन्धकार को बार-बार दूर करने वाली है। इसका नाम है **दीपप्रकाश-शरणागति-दीपिका**। यहाँ *स्नेह* में प्रेम और दीप का तेल—दोनों अर्थों का, तथा *दीपिका* में दीप और प्रकाशक ग्रन्थ—दोनों का सुन्दर श्लेष है।
+
+**Gārgya Veṅkaṭācārya — व्याख्या**
+
+समापन-श्लोक पूरे ग्रन्थ की दीप-उपमा को पूर्ण करता है। **स्नेह** का अर्थ प्रेम भी है और दीप का तेल भी; **दशा** स्थिति के साथ दीप की बत्ती की ओर संकेत कर सकती है; **तमिस्रशमनी** अन्धकार नाश करती है; और **दीपिका** दीप तथा तत्त्वप्रकाशक ग्रन्थ दोनों है।
+
+इसलिए नाम सर्वथा उचित है—आराध्य दीपप्रकाश हैं और ग्रन्थ शरणागति-तत्त्व को प्रकाशित करता है।
+
+**Śrīśaila Tirumalai Nambi Rāghavārya — व्याख्या**
+
+आचार्य ने इसे अपनी स्वतन्त्र काव्य-अभिलाषा से नहीं, **सतां नियोगात्**—महान् सज्जनों की आज्ञा से—रचा। इससे ग्रन्थ फिर समप्रदायिक विनय पर समाप्त होता है।
+
+इस स्तुति में भगवान् का स्वरूप, प्रपत्ति, उसके अङ्ग, प्रपन्न का जीवन, अर्चिरादि मार्ग और भगवान् के गुणों पर महाविश्वास—सभी प्रकाशमान किये गये हैं।
+
+**Kīdāmbi M. Rājagopālācārya — तमिळ् पदवुरै का हिन्दी अनुवाद**
+
+- **स्नेहोपपन्नविषयः:** प्रेम से पूर्ण भगवान् इसका विषय; श्लेष से दीप में तेल।
+- **स्वदशाविशेषात्:** विषय की विशेष अवस्था; श्लेष से दीप की दशा/बत्ती का संकेत।
+- **भूयस्तमिस्रशमनीम्:** घने अज्ञान-अन्धकार को दूर करने वाली।
+- **दिव्यां स्तुतिम्:** यह दिव्य स्तोत्र।
+- **सतां नियोगात्:** सत्पुरुषों की आज्ञा से।
+- **वेङ्कटेशः निरमिमीत:** वेङ्कटेश ने रचा।
+- **दीपप्रकाशशरणागतिदीपिकाख्याम्:** “दीपप्रकाश शरणागति दीपिका” नामक।
+
+**तात्पर्यम्**
+
+देवता, सिद्धान्त और काव्यरूप—तीनों “दीप” में मिलते हैं: दीपप्रकाश भगवान् प्रकाशस्वरूप हैं, शरणागति इस ग्रन्थ का प्रकाशित तत्त्व है, और यह स्तोत्र स्वयं अज्ञान दूर करने वाला दीप है।
+
+---
+
+**अपूर्ण स्कैन के विषय में टिप्पणी**
+
+उपलब्ध 1910 का स्कैन मूल मुद्रित ग्रन्थ के अन्तिम भाग में दोषपूर्ण/अपूर्ण है। प्रामाणिक मूल-पाठ श्लोक ५९ पर समाप्त होता है। कुछ बाद की मुद्रित प्रतियों में **“एतां दीपप्रकाशस्तुतिम्...”** से आरम्भ एक अतिरिक्त श्लोक मिलता है, पर परम्परागत टिप्पणी के अनुसार वह श्रीवेदान्तदेशिक-कृत नहीं माना जाता; इसलिए उसे मूल-पाठ में सम्मिलित नहीं किया गया है।
+
+**अनुवाद की वर्तमान स्थिति**
+
+यह कार्यशील हिन्दी Markdown फ़ाइल अब **श्लोक ५९ तक** पहुँच गयी है। मूल श्लोक देवनागरी में दिये गये हैं और तीनों व्याख्या-स्तरों को अलग रखा गया है। पुराने ग्रन्थ-लिपि संस्कृत और प्रारम्भिक तमिळ् मुद्रण के जिन अंशों को स्कैन से शब्दशः सुरक्षित रूप में पढ़ना सम्भव नहीं था, वहाँ अर्थ को अत्यन्त संयम से प्रस्तुत किया गया है; अनिश्चित उद्धरणों को गढ़ा नहीं गया है।
 </details>
 </details>

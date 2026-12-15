@@ -299,4 +299,22 @@ See nampiLLai‘s vyAkyAnam.
 - *kaLiththEnE* – Just like worldly matters are filled with sorrow, experience of bhagavAn is fully joyful.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கடிவார் தண்ணந்துழாய்க் கண்ணன் விண்ணவர் பெருமான், படிவான மிறந்த பரமன் பவித்திரன் சீர், செடியார் நோய்கள் கெடப் படிந்து குடைந்தாடி, அடியேன் வாய் மடுத்துப் பருகிக் களித்தேனே. Verse. Kaṇṇaṉ of the fragrant cool tuḷasī, Lord of the celestials, the Supreme beyond [all bodily] form and heaven, the pure one — bathing and plunging and sporting in his glory (sīr) so that the rank, matted diseases perish, I, your servant, set my mouth to it, drank, and grew glad. Commentary. (கடிவார்) The Lord who is a boundless object of enjoyment; who is chief of the never-wearying immortals; who is Supreme (parama) because, even in the Sacred Land, he has none equal or superior to himself; and whose nature it is to remove every fault that obstructs union with himself in those who resort to him — into the flood of nectar (amṛta) that is his auspicious qualities I went and entered, and, bathing and plunging and sporting so that all my thirst was quenched, I set my mouth to it, drank, and grew glad, I your servant — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I, His servant, plunged, bathed deeply and drank to my heart's content the excellences of Kṛṣṇa, adorned with fragrant cool tulasī, the Lord of heaven, transcending the very form of the sky, the Supreme and Pure One, until my deep-rooted diseases vanished; and I rejoiced.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** He says that he has been able to experience and rejoice in the Lord's qualities with an enormous thirst for them.
+
+**Vyākhyāna:** “Fragrant cool tulasī”: Kṛṣṇa is adorned with sacred tulasī whose contact with His divine body causes streams of nectar to flow perpetually. “Lord of the celestials”: Through such beauty He conquers the tireless immortals (1.1.1) anew at every instant and binds them to His service. Even in the divine abode He has no equal in any respect; He surpasses everyone. For those who resort to Him in the material world, He removes sins that obstruct union with Him. I entered deeply into the Lord's auspicious qualities, plunged and bathed there until all my anguish from “Vāyum tiraiyukaḷum” (2.1) was dispelled. “Supreme beyond the form of heaven” may alternatively mean that even a cloud cannot compare with the complexion of His divine form. “Deep-rooted diseases” may also denote the afflictions and evils of *saṃsāra*.
+</details>
 </details>

@@ -332,4 +332,22 @@ When emperumAn asks “You want this and what more?”
 *IdhE* – AzhwAr says “*nin semmA pAdha paRputh thalai sErththu*” (Placing your divine lotus feet on my head) only is desired.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எம்மா வீட்டுத் திறமும் செப்பம், நின் செம்மா பாதபற்புத் தலைசேர்த் தொல்லை, கைம்மா துன்பம் கடிந்த பிரானே, அம்மா வடியேன் வேண்டுவதீதே. Verse. Whatever the mode of the most exalted Release, I set no store by it. O Benefactor who of old drove away the anguish of the great elephant! Setting your great, red lotus-feet upon my head [and abiding there] — O my Lord, this is what I, your servant, desire. Commentary. (எம்மா வீடு) Prompted by the mention of the goal — “O you who would enter that Land of endless goodness” — he distils the human end dear to his own heart (svābhimata-puruṣārtha) and prays for it. If it be asked, “Even in Śrīvaikuṇṭha, the most exalted of human ends, I have no desire — then in what does my desire lie?” [the answer:] “You must set your beautiful lotus-feet upon my head. And in doing so, it does not suffice that you come and do it [once] as you did for the noble elephant (Śrī- Gajendra); you must do it and abide so. This alone is what I, your servant, desire” — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+We shall say nothing of the greatness of the vast liberation! Set Your great, lovely lotus feet at once upon my head. O Benefactor who relieved the elephant's distress, my Lord—this alone is what I, Your servant, desire.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** I have no longing even for the supremely exalted goal of Śrī Vaikuṇṭha; I seek only that You place Your sacred feet upon my head.
+
+**Vyākhyāna:** “Liberation's greatness” signifies the matter of liberation; “we shall say nothing” means we do not make it our concern. “Place Your great red lotus feet on my head”: If the Lord asks what He should do, the answer is, “Place upon my head Your unsurpassably delightful feet, rosy within and dark on their outer surface.” Alternatively, the divine lotus feet are most venerable and already near at hand, so that they need not be difficult for those who seek refuge. “At once” (*ollai*) means now, without delay. “Benefactor who relieved the elephant's suffering”: You did the great good of removing the danger of Gajendra; that is the example. “I, Your servant”: If You ask whether I know the relationship necessary for fulfilling Your wish, I answer, “You are the Master, and I am the servant.” “Desire”: I am not demanding it as something rightfully due; I beg for it in loving preference. “This alone”: If one asks whether I want this service and some other supreme goal besides, this alone is sufficient.
+</details>
 </details>

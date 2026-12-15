@@ -143,3 +143,263 @@ title = "03 ऐकशास्त्र्यसमर्थनवादः"
 । वत्सकुलजलधिकौस्तुभनृसिंहगुरुसुतेन सिंहदेवेन कृतायांशतदूषणीटीकायां तृतीयो वादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 3 — Defence of the Unity of the Vedic Science of Inquiry**
+
+*Aikaśāstryasamarthanavādaḥ tṛtīyaḥ*
+
+**Translation**
+
+> त्रय्यन्ताः कर्मभागेन सौहार्दं समधिश्रिताः ।
+> मुक्तिं यद्भजनादाहुस्तमनन्तमुपास्महे ॥
+
+We worship that Infinite One whose worship, the final portions of the three Vedas declare, in harmony with their ritual portion, leads to liberation.
+
+It has already been established that study undertaken in response to the injunction to study—or the injunction to teach—has as its object the entire body of Vedic recitation, including its subsidiary limbs and its concluding, highest portion. Inquiry into the meaning of that study, undertaken either through desire or through injunction, likewise concerns the whole, for there is nothing that restricts the scope of either injunction or desire.
+
+You may object: “Granted, there can be no limitation when the investigation is prompted by an injunction. But when it is prompted by personal desire, a limitation is possible, because someone may pursue only as much as that desire reaches.” Not so, for this position cannot withstand the alternatives. Is the proposed limitation a confinement of inquiry to Brahman, or to ritual action? Not the first, since a person may desire any or all of the four human ends, and there is no contradiction in seeking their enjoyment successively. People with interests in both kinds of goal certainly exist. If you reply that a person may happen to desire only one particular goal and can inquire only into its particular subject, we could equally ask what becomes of those whose minds are disordered by materialist thought, who seek only two worldly ends and have no confidence in any of the four ends disclosed by the Veda; or of those prevented by incapacity or calamity. If you answer that the unqualified person has no authority, and Mīmāṃsā is undertaken for those qualified for its purpose, exactly the same answer applies to the three divisions of Vedic investigation. Leave aside desire for a particular human goal: desire to expound the whole Veda can itself motivate inquiry into the whole. Thus investigation cannot be restricted to Brahman alone.
+
+Nor can inquiry be limited to ritual action alone. The Mīmāṃsaka who would leave it as a body without a head can be answered even by the Mīmāṃsakas who would have it as a head without a body. For verbal instruction can communicate an already established reality as well as something to be accomplished. Knowledge of a thing may be intrinsically meaningful through hearing and the other means; even when it is subsidiary to the performance of a means, this does not negate knowledge of already existing things required for its performance. Even one who contends that the self, as subordinate to ritual action, must be studied through some separate science must concede that the inquiry into the embodied self is a part of the wider science; such knowledge cannot be obtained in the proposed manner otherwise. The assertion of the deniers of the Veda that the Vedānta is devoid of content, like a wood-apple whose contents an elephant has eaten, is thereby rejected.
+
+You may say: “Let the inquiry be limited to Brahman alone, for when a superior human goal is apprehended, the maxim ‘Why resort to something inferior when the lotus is available?’ becomes applicable” [alluding to *Stotraratna* 25]. That does not work, because it would follow that no one should ever study ritual action. If you accept that consequence, direct experience contradicts you. You might respond that some persons do not apprehend the superior end. But is this because they have not studied the concluding portion of the Veda, or because they lack the necessary subsidiary conditions? It is not the first, for the injunction to study has already been shown to encompass the entirety. It is not the second either, for the relevant subsidiary disciplines are included in the comprehensive study. The injunction to study the Veda with its limbs cannot suddenly lose its force in precisely this one domain; otherwise the same defect would extend elsewhere. In such a case, where could any scriptural inquiry begin?
+
+Perhaps adherents of ritual Mīmāṃsā follow the wrong path because of the deep force of beginningless bad dispositions, even after gaining the necessary knowledge. No: you too accept ritual actions as the right path when employed as means to the desire for knowledge. If you maintain that discussion of rituals is merely subordinate to the inquiry into Brahman, then the unity of the science has already been conceded, since one cannot assign the rites their place as means to the desire for knowledge without examining what they are and how they are performed. This is all the more true when such inquiry serves actual knowledge of Brahman.
+
+You might say that some person whose impurities were reduced by extraordinary merit from an earlier birth can acquire the desire for knowledge without effort, and therefore need not investigate the rituals that engender it. But the same reasoning would allow someone whose impurities are completely eliminated to possess settled knowledge, perhaps by recollection of a former life, without beginning inquiry into Brahman at all. If you answer that the latter inquiry is undertaken by a person qualified for it, the same applies to one qualified for both: such a person may undertake both. Neither injunction nor desire can make an unqualified person qualified. Even the Veda does not command something that cannot possibly be done.
+
+When it is established that knowledge, rather than being an activity to be performed throughout one's life, is the means to release, examination of virtuous actions becomes unavoidable, since such actions are to be continually performed in order to increase that knowledge or sustain the desire to acquire it. One cannot be certain that the strength of actions from former births will keep the desire for knowledge alive throughout the whole of this life. Because powerful adverse actions, whether old or new, may obstruct it, virtuous actions should always be cultivated. Otherwise one might equally give up a prescribed rite for rain on the ground that earlier deeds alone should bring rain.
+
+Nor does the injunction to perform daily and occasional duties cease once the desire to know has arisen, because those injunctions depend on such factors as one's *varṇa* and *āśrama*. Perhaps they cease once identification with caste and life-stage ceases. But what precisely is the cessation of such identification? Is it the cessation of a mistaken belief in the existence of *varṇa* and *āśrama*? Or the cessation of the mistake that those properties inhere in the self? Or the cessation of the mistake that the body is identical with the self? Or the cessation of a supposed error about the self's connection to the body bearing those characteristics? Or the actual destruction of the body itself?
+
+The first cannot be accepted, for it has not been established that *varṇa* and *āśrama* do not exist. Not the second: even ritual Mīmāṃsakas, who know the self as a being capable of otherworldly experience, need not imagine that bodily caste inheres literally in the self. Were that false attribution required, there would be nobody qualified for rites. For instructions about duty are not addressed to someone simply because that person confuses body and self. Not the third: correction of the body-self confusion, being the very means of establishing confidence in a self distinct from the body, rather establishes suitability for actions yielding results beyond this life. Not the fourth: the relationship with the body is real, so it cannot be dismissed as a mere error. Not the fifth: if the physical body had perished, inquiry into Brahman could not begin either, and perception and the other means of knowledge would be contradicted.
+
+If you say that you intend only the negation of the body's ultimate reality, there is no distinction: on your view its lack of ultimate reality is already accepted in the period in which a person is eligible for ritual action. Moreover, the considerations by which you would abolish qualification for ritual action would equally abolish qualification for hearing the Vedānta and related practices; there would be no inquiry into Brahman. This is not an acceptable result, for the opponent admits such inquiry before the arising of true knowledge.
+
+Next you may say: “The discussion of ritual Mīmāṃsā is not useful in the inquiry into Vedānta, so the two are not one science.” But its supposed uselessness has not been established. What is its use? To begin with, the logical principles laid out in the former are employed in the latter. The account of valid means of knowledge, established by removing internal and external grounds of alleged invalidity, is useful throughout. The section concerning the gathering together of qualities depends upon the principles for distinguishing passages. The principles of scriptural statement, indication, context, and the rest treated in the third book apply everywhere. Analysis of the ritual use of rules governing *varṇa* and *āśrama* becomes important when one considers whether duties arise on account of knowledge or of one's stage of life. In discussing the soul's route after death, the ordering principles of the fifth book are employed. In treating the person entitled to knowledge, the discussion of agency receives further application. The principles of transference and adaptation apply in statements such as:
+
+> तदेव रूपं यदमुष्य रूपम् ।
+
+“That is precisely its form which is the form of the other” [Chāndogya, as cited].
+
+Thus the meaning of Vedānta must be investigated through precisely those interpretive principles whose nature has been established in ritual Mīmāṃsā. Some additional principles arise in Vedānta, and it also teaches the nature of sacrifices and similar practices that are auxiliary to knowledge. Otherwise the meaning of statements beginning:
+
+> यज्ञेन ।
+
+“By sacrifice ...” would not be understood, for someone who does not know the particular meaning of the words cannot determine the meaning of the sentence. Moreover, ritual applications are indeed prescribed in the appropriate passages, and those too require an explanation of the nature of the rites.
+
+Your further assertion was that the apprehension of an especially excellent goal ought to direct inquiry exclusively to the Vedānta portion. Is that apprehension merely preliminary or fully determined? Not merely preliminary, for in the ritual texts too expressions such as:
+
+> अपाम सोमममृता अभूम ।
+
+“We drank Soma; we became immortal” [Taittirīya Saṃhitā, as cited], and:
+
+> अक्षय्यं ह वै चातुर्मास्ययाजिनः सुकृतं भवति ।
+
+“The good merit of the performer of the Cāturmāsya sacrifice indeed becomes imperishable” [Āpastamba Śrautasūtra, as cited], convey an initial appearance of imperishable reward. Conversely, in the Brahman-related portion expressions such as:
+
+> न प्रेत्य संज्ञाऽस्ति ।
+
+“After departure there is no awareness” [Bṛhadāraṇyaka, as cited], might initially appear to deny a desirable final state.
+
+If you object that attention to surrounding passages establishes those ritual declarations as praise, whereas the latter texts have the highest end of life as their actual intended meaning, there remains no help for your restriction: such a determination is not available before inquiry and thus cannot be used to prescribe in advance what is to be investigated. Nor can the relevant apprehension be fully determinate, for without Mīmāṃsā such a determination is not achieved. If it can be had simply from instruction by someone who knows the truth, even Vedāntic inquiry would be unnecessary; the teacher's instruction would establish Brahman's nature and correct error without it.
+
+Therefore, taking account of one and the same person's eligibility for all the human ends taught by the Veda, there is a single science consisting of twenty *lakṣaṇas* [the book-divisions of the Mīmāṃsā tradition], whose sections are related as what is explained and what explains it.
+
+It follows that the supposed division into two sciences on the ground of differences of object, purpose, and eligible student is also rejected. In a general sense, the subject is Vedic meaning, the purpose is a human end, and the eligible person is one seeking it; no fundamental difference has been established. Subsidiary differences in object do not prevent unity of a science. Otherwise the sections consisting of six chapters or other subdivisions would each have to become a separate science. Nor does it follow that, because the various branches of learning all relate to Vedic meaning, they must lose their separate identities. Their diversity is maintained by their different contributions and services. In the same manner *itihāsa* and *purāṇa*, being closely allied, are regularly counted as one branch of learning. The great sages have not separately enumerated the two Mīmāṃsās here in the way they enumerate *dharmaśāstra*.
+
+But how can compositions by two different authors be one treatise? The objection fails. One author may undertake several works, while several artisans may build a single chariot, temple tower, or enclosure. You may say literary composition is different. But one learned author is seen to produce multiple treatises, while works such as explanatory writings on Pāṇini and the *Kādambarī* are accepted as single compositions even though more than one author contributes to them. If you ask what proves such differences of authorship, we may ask the same about the authorship of the Mīmāṃsā of action and the Mīmāṃsā of Brahman. If the answer is the succession of teachers who transmitted the text, the same kind of evidence applies to both.
+
+You may now argue that the two must be distinct because their doctrines contradict one another. What is the alleged contradiction? That one teaches duality and the other nonduality? No, for they are not making incompatible assertions about one and the same matter. The Vedānta does not proclaim the absolute identity of the fruits, instruments, and modes of performance that the ritual section explains, in the sense in which it discusses the unity of Brahman.
+
+Perhaps the contradiction lies in one teaching the reality of the world and the other its unreality. But if you interpret the Vedānta as chiefly teaching the world's falsity, there is no evidence that the ritual portion chiefly intends to establish the world's ultimate reality. On your own principles, the relations among result, instrument, and ritual could be expounded within practical or empirical conventions even without ultimate reality. Otherwise Vedāntic inquiry, since it depends on distinctions among evidence, reasoning, and the like, would itself be contradicted. By your test, the study of meditation on qualified Brahman and its fruits would also need to constitute yet another separate science.
+
+When, however, Brahman as known from Vedānta is understood, as we contend, as endowed with boundless excellent qualities and glories and as the one worshipped through all properly performed acts, there is not even a trace of contradiction. You might propose another contradiction: the ritual Mīmāṃsā is said to be without a Lord, while Vedānta affirms one. Not so, for no rejection of the Lord occurs in Jaimini's Sūtras; the utterances of later interpreters need not be regarded as authoritative on this question. For this reason the position of a theistic Mīmāṃsā is by no means wholly unknown and is indeed referred to even by opponents.
+
+The commentators have accepted the section concerning deities as subsidiary to the ritual portion, and quote its Sūtras with expressions such as:
+
+> तदुक्तं संकर्षे ।
+
+“This was stated in the Saṅkarṣa [section].”
+
+At the close of that section it is said:
+
+> अन्ते हरौ तद्दर्शनात् ।
+
+“At the culmination, [the teaching rests] in Hari, because that is seen [in the texts].”
+
+The formula:
+
+> स विष्णुराह हि ।
+
+“For it declares that He is Viṣṇu,”
+
+establishes that all worship of the various deities culminates in Him, since He pervades them as their innermost self. And it concludes:
+
+> तं ब्रह्मेत्याचक्षते तं ब्रह्मेत्याचक्षते ।
+
+“They call Him Brahman; they call Him Brahman.”
+
+By presenting that same deity as the Supreme Brahman taught in Vedānta, the section establishes that the Lord is under discussion both generally and specifically, according to the tradition of those who know the truth.
+
+Consequently, the discussion of the deity in the ritual section of Mīmāṃsā is aimed merely at establishing the importance of the prescribed ritual. Why need it attempt to prove the bodies and other features of supersensible deities? The opponents can be answered simply by affirming that the ritual as enjoined has the capacity to yield its fruit. The students who have not yet studied Vedānta would not be persuaded by more elaborate teaching, and profound hidden meanings should not be declared abruptly. On this reading, the passages about deities in the sections on Brahman and on ritual are consistent.
+
+Nor does the claim that the sacrificial material is stronger than the deity serve as evidence that the deity's form and other properties are unreal. Differences in relative strength can be accounted for simply by whether a thing is nearer to or farther from one's immediate apprehension. Although the ritual status of the material itself is not sensuously perceptible, the substance itself is perceptible, and therein lies the difference. In this manner the theistic interpretation of Mīmāṃsā should be understood to be without contradiction throughout.
+
+You might nevertheless say that the Brahmasūtras cite Jaimini's view as an opposing position in such statements as:
+
+> मध्वादिष्वसम्भवादनधिकारं जैमिनिः ।
+>
+> धर्मं जैमिनिरत एव ।
+>
+> शेषत्वात्पुरुषार्थवादो यथाऽन्येष्विति जैमिनिः ।
+>
+> परामर्शं जैमिनिरचोदनाच्चापवदति हि ।
+>
+> परं जैमिनिर्मुख्यत्वात् ।
+>
+> ब्राह्मेण जैमिनिरुपन्यासादिभ्यः ।
+>
+> भावं जैमिनिर्विकल्पामननात् ।
+
+“Jaimini holds that there is no entitlement regarding the honey-knowledge and similar meditations because [the necessary condition] is impossible”; “Jaimini holds it to be duty, for this very reason”; “Jaimini considers it a statement of an end, as in other cases, because it is subsidiary”; “Jaimini rejects [a certain inference from] reference to an order of life, since there is no injunction and there is a prohibition”; “Jaimini understands the Supreme, because it is primary”; “Jaimini understands [the body to be] made of Brahman, owing to the description and the other reasons”; “Jaimini understands [the liberated soul to have] existence/form, because the alternative has been declared.” [Individual sūtra readings and references are reproduced from the supplied transcription; the translations indicate their argumentative function, and the laconic sūtras depend on their contexts.]
+
+But the argument fails, for slight disagreements about subordinate matters cannot separate the central subject of a science. It is precisely for such reasons that explanatory *vārttikas* are written upon treatises. When portions of an earlier-built temple are corrected and the remainder constructed, does the structure lose its unity? So too differences here may be reconciled by revision. Alternatively, Jaimini's views are rehearsed and rejected in some places so that people of weaker understanding will not mistake an assertion made in an expansive treatment for the final truth.
+
+Moreover, Jaimini is often accepted in the formulas “Thus it was stated, thus it was stated.” In particular, Bādarāyaṇa expressly cites Jaimini by name to support positions Bādarāyaṇa himself accepts:
+
+> साक्षादप्यविरोधं जैमिनिः ।
+>
+> सम्पत्तेरिति जैमिनिस्तथा हि दर्शयति ।
+>
+> अन्यार्थं तु जैमिनिः प्रश्नव्याख्यानाभ्यामपि चैवमेके ।
+>
+> तद्भूतस्य तु नातद्भावो जैमिनेरपि नियमात्तद्रूपाभावेभ्यः ।
+
+“Jaimini holds that even direct [reference] is not contradictory”; “Jaimini considers it to be due to identification, for [scripture] shows this”; “But Jaimini understands it as serving another purpose, on account of question and answer; and so do some [recensions]”; “For one who has become such, Jaimini too holds that there is no return to the former condition, owing to the governing restriction and the absence of indications of its former form.” [The source's wording of these compressed sūtras is retained.]
+
+And the venerable Jaimini himself cites his own teacher Bādarāyaṇa in support of his account of the authority of the Vedic word:
+
+> औत्पत्तिकस्तु शब्दस्यार्थेन सम्बन्धस्तस्य ज्ञानमुपदेशो व्यतिरेकश्चार्थेऽनुपलब्धे तत्प्रमाणं बादरायणस्यानपेक्षत्वात् ।
+
+“But the relation of word to meaning is intrinsic; its cognition is instruction, and when its object is not available by other means it is a valid means of knowledge, because it is independent—so holds Bādarāyaṇa” [Pūrva-Mīmāṃsā Sūtra, as transcribed].
+
+Jaimini's discipleship under Bādarāyaṇa is well known from the *Mahābhārata* and other texts, which mention:
+
+> सुमन्तुं जैमिनिं बैल्वं वैशम्पायनमेव च ।
+
+“Sumantu, Jaimini, [Bailva], and Vaiśampāyana.”
+
+You might object that this establishes only that Jaimini was a disciple of Vyāsa, not Bādarāyaṇa. True; but Vyāsa is the Bādarāyaṇa in question, as tradition says:
+
+> द्वीपे बदरिकामिश्रे बादरायणमच्युतम् ।
+> पराशरात्सत्यवती पुत्रं लेभे परन्तपम् ॥
+
+“O scorcher of foes, in an island amidst the badarī trees, Satyavatī received from Parāśara the unfailing son Bādarāyaṇa” [Mahābhārata, as cited].
+
+If you say that the name Bādarāyaṇa can be applied to someone other than Vyāsa, nevertheless the surpassing traditional fame of Vyāsa as the teacher of the deepest meanings establishes that he is intended here. The *Mahābhārata* passage states:
+
+> तपोविशिष्टादपि वैवसिष्ठान्मुनिसत्तमात् ।
+> मन्ये ज्येष्ठतमं त्वाऽद्य रहस्यज्ञानवेदने ॥
+
+“Today I consider you even greater in the knowledge of secret truths than the excellent sage of the line of Vasiṣṭha, distinguished by austerity.”
+
+Thus Vyāsa is accepted here in the traditional transmission. Indeed, Vācaspati and others, even when proceeding upon the opponent's philosophical position, also take Vyāsa to be the author of the Brahmasūtras.
+
+Even in those Brahmasūtra passages where Jaimini's view is put forward as an objection, the reality of deities, the reality of Supreme Brahman, the attainment by the liberated soul of likeness to Supreme Brahman, and the reality of bodily form and similar characteristics are still implied. This strengthens the conclusion that the earlier sections on ritual and deities have an intended purport other than the denial of such realities. Bādarāyaṇa, as Jaimini's teacher, could not have been ignorant of Jaimini's meaning in the way later interpreters sometimes are. It is therefore proper to attribute to them mutual agreement and an appropriate division of their tasks, as happens in other enterprises.
+
+With all of this in mind the venerable Bodhāyana said:
+
+> संहितमेतच्छारीरकं जैमिनीयेन षोडशलक्षणेनेति शास्त्रैकत्वसिद्धिः ।
+
+“This [inquiry into] the embodied self is connected with Jaimini's sixteen-*lakṣaṇa* [work]; thus the unity of the science is established” [Bodhāyana Vṛtti, as cited].
+
+The author of the *Śrībhāṣya* took this statement as his basis and elaborated it.
+
+If you still ask what has been offered as proof that the Mīmāṃsās of ritual action and of Brahman are a single science or a single coherent composition, we ask in return: what proof have you yourself ascertained for the unity of the twelve chapters of the ritual portion and the four chapters of the treatise on the embodied self considered separately? You may reply that each has a single principal topic, qualified by its distinctive order and connections, containing compatible subsidiary subjects, distinguished from other sciences, and serving a characteristic purpose through its organized treatment. But what establishes all that? Examine it closely yourself, or abandon claims of unity everywhere.
+
+Therefore, from:
+
+> अथातो धर्मजिज्ञासा ।
+
+“Now, therefore, inquiry into duty [*dharma*]” [Pūrva-Mīmāṃsā Sūtra 1.1.1],
+
+up to:
+
+> अनावृत्तिः शब्दादनावृत्तिः शब्दात् ।
+
+“There is no return, on the authority of scripture; there is no return, on the authority of scripture” [Brahmasūtra 4.4.22],
+
+there is one Mīmāṃsā science, twenty-*lakṣaṇa* in extent, arranged into three divisions concerning ritual action, the deities, and the Supreme Deity. This is what is conveyed by the *Śrībhāṣya* passage beginning “the Mīmāṃsā science ...”
+
+*Thus ends the Third Vāda, defending the unity of the science, in the Śatadūṣaṇī of Śrī Vedānta Deśika.*
+
+**Explanation of Vāda 3 in simple terms**
+
+**The controversy.** Classical Vedic interpretation has an inquiry into prescribed rites (*Pūrva-Mīmāṃsā*) and an inquiry into Brahman (*Uttara-Mīmāṃsā*, or Vedānta). The question is whether they are fundamentally separate intellectual projects or mutually supporting divisions of one Vedic science. Deśika argues for unity: traditionally, twenty *lakṣaṇas* are counted across the ritual, deity, and Brahman portions.
+
+**The unity of the Veda.** Someone studying the Veda does not encounter two unrelated revelations. Ritual instructions, Upaniṣadic teaching, moral duties, meditations, and liberation all belong to the same corpus. The fact that one person seeks a worldly reward and another seeks liberation does not create two unrelated sciences. Different goals can be pursued by one person, and one science can contain several subsidiary objectives.
+
+**Knowledge is not the enemy of duty.** A possible objection is that once a person wants liberation, the study of sacrifices is useless. Deśika answers that action can prepare and sustain the desire for knowledge, and that obligations tied to the embodied person's life do not disappear merely because the self is not the body. Knowing that the soul differs from the body is, in fact, part of what allows one to understand rites whose fruits are realized beyond this life. His argument depends on his acceptance that the embodied person's relevant relations and responsibilities are real.
+
+**Shared methods of interpretation.** The ritual Mīmāṃsā develops methods for deciding what a Vedic sentence commands, what its terms denote, how context affects meaning, and how separate passages fit together. The Vedāntin needs those methods too. The scriptural assertion that Brahman is to be known by sacrifice is not intelligible unless the reader also understands the sacrifices being discussed. Thus the two kinds of inquiry support one another methodologically, not merely by historical association.
+
+**Apparent doctrinal disagreements do not prove two scriptures.** An opponent might contrast nonduality with ritual distinctions, or an allegedly atheistic Jaimini with theistic Vedānta. Deśika first points out that an Advaitin cannot make such a simple distinction: on Advaita's own account, distinctions employed in scriptural study are valid in the empirical order. Then he advances his Viśiṣṭādvaita reading, on which ritual action is a mode of worshipping a genuinely existing Supreme Person, and there is no clash to explain away.
+
+**Jaimini and Bādarāyaṇa.** Deśika cites traditions identifying Jaimini as a disciple of Vyāsa/Bādarāyaṇa, passages where each philosopher acknowledges the other, and Bodhāyana's statement of the unity of the sciences. Differences over individual interpretive points do not break up a common project any more than revisions to parts of a temple make it cease to be one temple. His argument is partly historical and partly hermeneutic; the claimed authorships, textual divisions, and cross-references are positions within the traditional Sanskrit scholastic transmission.
+
+**The larger conclusion.** One begins by interpreting duties and sacrificial actions, proceeds through consideration of deities, and culminates in the Supreme Lord and liberation. The final part does not destroy the first; it helps explain its ultimate significance. This prepares Deśika's larger thesis that true knowledge, prescribed worship, and divine grace belong to one intelligible path rather than to two mutually hostile accounts of reality.
+
+**Editorial notes to Vāda 3**
+
+- References to the *Saṅkarṣa-kāṇḍa* and its quoted sūtras, and quotations assigned in the supplied transcription to particular Brahmasūtra locations, are rendered as found in the source; the source contains inconsistent reference forms, so these have **not** been silently normalized.
+- The transcription occasionally joins separate words and distorts proper names. Where the intended Sanskrit name or familiar phrase was clear, English spacing and transliteration have been regularized without changing the argument. Other uncertain details remain visibly qualified in the translation.
+
+**Supplementary source collation: the twenty characteristics of one Mīmāṃsā**
+
+Deśika's presentation is not merely that the two Mīmāṃsās happen to agree. He argues for **one continuous exegetical discipline** dealing with Vedic injunctions, deities and the supreme deity. The duty of study embraces the whole Veda, its accessories and its terminal portions. Therefore a desire to understand what has been studied normally embraces the entire corpus, unless a valid restriction is shown. Neither a distinctive interest in worldly ends nor an interest in liberation supplies a universal rule by which **only** ritual or **only** Brahman can be examined. Persons may legitimately wish for both kinds of benefit, and preliminary knowledge of ritual is relevant even to the path of Brahman-inquiry.
+
+The earlier Mīmāṃsā establishes such interpretive principles as the means of deciding valid verbal testimony; relating a common injunction to particular rites; distinguishing separate topics; weighing explicit words, indications and context; and explaining extension from one ritual to another. Deśika shows that these very methods are indispensable in the Upaniṣads. Thus, when the Upaniṣads say that one seeks Brahman “through sacrifice,” the meaning and procedure of sacrifice are not to be freshly invented without the discipline that explains them. If ritual duties continue in ordinary qualified life and can serve as supports for the development of knowledge or devotion, inquiry into them cannot be dismissed as irrelevant once Brahman has become the final aim.
+
+Another objection claims that because liberation is the **supreme** end, the student should bypass all lesser ends. Deśika replies that this would incorrectly imply that no knowledgeable person would ever inquire into ritual duty. One cannot save the argument by supposing the ritual seeker has never studied the Upaniṣads, for the duty of study concerns the whole Veda. Nor can one claim that the required inquiry has already been completed merely from the teacher's words, without making the Brahman inquiry itself similarly redundant.
+
+He then turns to Jaimini and Bādarāyaṇa. It is insufficient to infer a complete contradiction between the two traditions because Bādarāyaṇa occasionally introduces Jaimini's view as an objection. Limited disagreements about subsidiary matters need not fracture a **single enterprise**, any more than repair and extension of an existing building create an entirely unrelated structure. The two authors also cite one another with approval. Deśika points to the tradition that Jaimini studied under Vyāsa, who is Bādarāyaṇa, and that a teacher's formulation of one section and a student's formulation of another is no obstacle to a united body of doctrine.
+
+The tradition of the **Saṃkarṣa or Devatākāṇḍa** provides the intermediate link between the ritual and Brahman sections. The source quotes the closing orientation of that tradition toward Hari:
+
+> अन्ते हरौ तद्दर्शनात्
+
+“Finally, [it is established] in Hari, since this is what is indicated.”
+
+> स विष्णुराह हि
+
+“He is Viṣṇu, for [scripture] says so.” [The exact grammatical context is abbreviated in the transcript.]
+
+> तं ब्रह्मेत्याचक्षते तं ब्रह्मेत्याचक्षते
+
+“They call that very one Brahman; they call that very one Brahman.”
+
+These passages are cited to argue that the deities honoured through different rites have the indwelling supreme Lord as their ultimate ground, so ritual devotion and the Upaniṣadic recognition of Brahman need not conflict. The name and exact form of the Devatākāṇḍa sources would require a separate textual edition to verify, and Deśika's argument is being translated, not independently proved by the present editor.
+
+Deśika cites Bodhāyana's conception of the system as one coordinated body and closes by identifying the sequence from:
+
+> अथातो धर्मजिज्ञासा
+
+“Now, therefore, the inquiry into dharma,”
+
+to:
+
+> अनावृत्तिश्शब्दादनावृत्तिश्शब्दात्
+
+“There is no return, because scripture says so; no return, because scripture says so.”
+
+The intended whole is a **twenty-section** treatment of duty, deity, and supreme deity, not two mutually cancelling sciences.
+
+---
+
+---
+</details>
+
+</details>

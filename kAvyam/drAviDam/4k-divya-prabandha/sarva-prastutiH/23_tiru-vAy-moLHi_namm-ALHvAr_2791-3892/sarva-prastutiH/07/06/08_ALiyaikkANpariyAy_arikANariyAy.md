@@ -271,4 +271,9 @@ See nampiLLai‘s vyAkyAnam.
 - *adarththAnaiyum kANdungolO* – Just as he destroyed the demoniac forces, would we see him after he eliminates our hurdles, and will we end up seeing him?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆளியைக் காண் பரியாய் அரி காண் நரியாய் அரக்கர் ஊளையிட்டு அன்றிலங்கை கடந்து பிலம் புக்கொளிப்ப மீளியம் புள்ளைக் கடாய் விறன்மாலியைக் கொன்று, பின்னும் ஆளுயர் குன்றங்கள் செய்து அடர்த்தானையும் காண்டுங்கொலோ? Verse. [Like] a horse beholding a lion (āḷi); [like] a jackal [beholding] a lion (ari) — so that the rākṣasas, howling, on that day fled beyond Laṅkā and entered the nether-pit (pilam) and hid — driving the fierce, beautiful bird [Garuḍa], [he] slew the mighty Māli, and, moreover, [heaping the slain into] tall man-[high] hills, crushed [them]: shall we behold him too? Commentary. (ஆளியை) So that all the rākṣasas [who were] left [after] the slaying (hata-śeṣa) — like a horse that has beheld a lion (āḷi), and like a jackal that has beheld a lion (siṃha) — most fearful (bhīta-bhīta), howling, fled from Laṅkā and entered the nether region (rasātala) and hid: even as [he,] mounting the shoulder of Periya Tiruvaṭi (Garuḍa) — [who is] death (mṛtyu-bhūta) to the hostile (pratikūla) — went and crushed Laṅkā, and slew, together with [their] armies (sa-sainya), Māli and Sumāli of great strength and prowess (atibala-parākrama): [so,] when [will he,] removing my sins (pāpa) that are the obstacle (virodhin), show me himself? — so he says.
+</details>
 </details>

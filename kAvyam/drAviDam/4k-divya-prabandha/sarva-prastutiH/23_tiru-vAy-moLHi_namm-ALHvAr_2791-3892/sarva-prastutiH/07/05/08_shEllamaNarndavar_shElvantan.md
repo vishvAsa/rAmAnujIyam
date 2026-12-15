@@ -245,4 +245,9 @@ See nampiLLai‘s vyAkyAnam.
 What is so great about protecting someone who approaches emperumAn with purushakAram (recommendation) of another person? \[the reference here is to the previous pAsuram where mArkkaNdEyA’s narrative was mentioned\] Is it comparable to the quality of narasimhan emperumAn‘s protection with lion’s head and human’s body, when one’s own father \[prahlAdha’s father\] has become inimical? This is the quality of protecting as said in periya thirumozhi “*peRRAr peRRozhindhAr pinnu ninRadiyEnukku uRRAnAy vaLarththu*” (after my parents abandoned me, you remained my relative and raised me).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+செல்ல வுணர்ந்தவர் செல்வன் தன் சீரன்றிக் கற்பரோ? எல்லையிலாத பெருந்தவத்தால் பல செய்மிறை அல்லலமரரைச் செய்யும் இரணியனாகத்தை மல்லலரியுருவாய்ச் செய்த மாயமறிந்துமே. Verse. Would those who have understood deeply learn [aught] but the glory (cīr) of the Wealthy One (celvaṉ)? — [even] having known the wonder (māyam) he wrought, [becoming] the mighty (mallal) lion-form (ari-uru), [upon] the body of Hiraṇya, who, [puffed up] by boundless great austerity (peruṅ-tavam), did many outrages and wrought affliction (allal) upon the immortals! Commentary. (செல்ல வுணர்ந்தவர்) [Even] having known the wonder (āścarya) [wherewith], bearing the man-lion form of immeasurable measure (aparimita-parimāṇanṛsiṃha-rūpa-dhara), he split the body (śarīra) of Hiraṇya — [he who,] by the strength of his [own] austerity (tapo-bala), was an all-round obstacle (sarva-prakāra-bādhaka) to the gods — would those possessed of discernment learn [aught] but that quality of tender love toward those who resort to him (āśrita-vātsalya-guṇa) of him who possesses the unsurpassed wealth [that is] union with those who resort to him (āśrita-saṃśleṣa-rūpaniratiśaya-sampat)? — so he says.
+</details>
 </details>

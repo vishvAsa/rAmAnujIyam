@@ -308,4 +308,32 @@ See nampiLLai‘s vyAkyAnam.
 - *kavarAdha* … – There is no use of my knowledge which is not liked by such emperumAn. What is the use of this knowledge which is similar to the vanvAsa gyAnam \[knowledge/thoughts of sIthAp pirAtti, where she desired to stay under the guidance of rishis (sages) in their hermitage, during her pregnancy\], which led to her second separation from SrI rAma? Such knowledge only leads to separation \[from him\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தளிர்நிறத்தால் குறைவில்லாத் தனிச்சிறையில் விளப்புற்ற, கிளிமொழியாள் காரணமாக் கிளரரக்கன் நகரெரித்த, களிமலர்த் துழாயலங்கல் கமழ்முடியன் கடல்ஞாலத்து, அளிமிக்கான் கவராத அறிவினால் குறைவிலமே. Verse. For the sake of her of parrot-speech, flawless in sprout-[tender] hue, who suffered in the solitary prison [of Laṅkā], he burnt the city of the swelling [proud] demon [Rāvaṇa]; he of the fragrant crown [decked] with the joyous-blossoming tuḷasī- garland, [full] of surpassing grace (aḷi) in the sea-girt world — since he does not desire it, by my wisdom (aṟivu) I have no lack. Commentary. (தளிர் நிறத்தால்) Hearing from Tiruvaṭi (Hanumān), who reported [it], how Pirāṭṭi — a great ocean of measureless beauty (aparimita-saundarya-mahodadhi), of tender speech (kala-bhāṣiṇī) — abode in the aśoka-grove (aśoka-vanikā), he burnt Rāvaṇa, the enemy of [their] union (saṃśleṣa-virodhi), together with his sons, kinsfolk, and city (saputra-jana-bāndhava-nagara), by the fire of [his] arrows (śarāgni); and, abiding together with Pirāṭṭi, protected the world; then, having bathed [in the sacred ablution], adorned with anointing of supremely fragrant divine garlands (niratiśayasugandha-divya-mālyānulepana),  decked  with  divine  ornaments  (divya-bhūṣaṇabhūṣita). Since he does not desire [it], by my wisdom I have no lack — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தளிர்நிறத்தாற்குறைவில்லாத் தனிச்சிறையில்விளப்புற்ற
+கிளிமொழியாள்காரணமாக் கிளரரக்கன்நகரெரித்த
+களிமலர்த்துழாயலங்கல்கமழ்முடியன் கடல்ஞாலத்து
+அளிமிக்கான்கவராத அறிவினாற்குறைவிலமே.
+
+**IAST transliteration**
+
+taḷirniṟattāṟkuṟaivillāt taṉicciṟaiyilviḷappuṟṟa
+kiḷimoḻiyāḷkāraṇamāk kiḷararakkaṉnakareritta
+kaḷimalarttuḻāyalaṅkalkamaḻmuṭiyaṉ kaṭalñālattu
+aḷimikkāṉkavarāta aṟiviṉāṟkuṟaivilamē.
+
+**Verse translation:** For the parrot-voiced Lady, confined in a lonely prison, he burned the mighty demon's city; his crown is fragrant with a garland of blossoming tulasī filled with honey. He is the great benefactor to those in this ocean-girdled world. If he does not delight in it, what value is there in my discernment?
+
+**Commentary — introductory note:** Intelligence serves no purpose if the son of Daśaratha, supremely affectionate toward his beloved, does not desire it.
+
+**Commentary — detailed explanation:** The Lady who possesses the color of a tender sprout and complete beauty was confined among rākṣasīs, as the divine messenger reported from her own lips. Alternatively, the verse recalls her publicly renowned imprisonment for the sake of those taking refuge in the Lord. For the parrot-voiced Pirāṭṭi, Rāma destroyed Rāvaṇa's prosperous city. His crown remains fragrant with flowering, honey-filled tulasī; this also indicates the splendor in which he returned and was enthroned. “Full of compassion in this world” means that he is especially disposed to grace toward beings in saṃsāra.
+</details>
 </details>

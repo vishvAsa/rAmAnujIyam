@@ -392,4 +392,11 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நாகணைமிசை நம்பிரான் சரணேசரண் நமக்கென்று, நாடொறும் ஏகசிந்தையனாய்க் குருகூர்ச் சடகோபன் மாறன், ஆக நூற்ற அந்தாதி யாயிரத்துள் இவையுமோர் பத்தும் வல்லார், மாக வைகுந்தத்து மகிழ்வெய்துவர் வைகலுமே. Verse. [Thinking,] “the feet, the very feet, of our Benefactor [reclining] upon the serpent-couch are [our sole] refuge (śaraṇa) for us,” [and,] day by day, of single[- pointed] thought (eka-cintai) — of the antādi[-chained] thousand that Caṭakōpaṉ Māṟaṉ of Kurukūr composed as a whole (āka nūṟṟa); of the thousand, those able [to recite] these ten too shall attain joy (makiḻvu) in high Vaikuṇṭha, day by day. Commentary. (நாகணை மிசை) Reposing upon Tiruvaṉantāḻvāṉ (Ādiśeṣa) — whose nature it is [that,] even if the Lord [should] think to disregard (upekṣā) those who have taken refuge (śaraṇa), he does not let [Him] disregard [them, but] makes [Him] take [them] up (viṣayīkaraṇa); [thinking,] “the holy feet of the Lord, [ever] the benefactor toward those who resort to him (āśrita-viṣaya-upakāraka), are [our sole] refuge (śaraṇa) for us,” the Āḻvār, who day by day had only this one heart's-desire (manoratha) — of the thousand which, for the sake of his [own] sustenance, impelled by the Lord's qualities (bhagavad-guṇa-prerita), he uttered: those who have learned these ten too shall go to Śrīvaikuṇṭha and be granted to experience the Lord eternally (nityānubhava) — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+❦ ❧ C O L O P H O N Here ends the English rendering of the Ārāyirappaḍi (Six- Thousand-Paḍi) commentary of Tirukkurukaippirāṉ Piḷḷāṉ — Kurukeśvarācārya, the disciple of Śrī Rāmānuja — upon the Fourth and Fifth Pattu of Nammāḻvār's Tiruvāymoḻi, comprising the twenty decades from Oru nāyakamāy (4.1) to Māṟāḷaṉ paṇimin (5.10), two hundred and twenty verses in all, with the master's full gloss on each. ஆழ்வார் திருவடிகளே ஶரணம் எம்பெருமானார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம் • • •
+</details>
 </details>

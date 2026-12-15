@@ -236,4 +236,9 @@ See nampiLLai‘s vyAkyAnam.
 - *izhandhadhu mANbE* – He manifested his masculine aspects \[valourous acts\] and captured her femininity. mANbu also implies beauty.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சாயக்குருந்தம் ஒசித்த தமியற்கு மாயச் சகடம் உதைத்த மணாளற்கு, பேயைப் பிணம்படப் பாலுண்பிரானுக்கு, என் வாசக்குழலி இழந்தது மாண்பே. Verse. To the peerless one (tamiyaṉ) who snapped the kuruntu[-tree] so that it fell; to the bridegroom who kicked the wondrous [deceitful] cart [Śakaṭa]; to the Benefactor who drank the milk [and life] of the demoness (Pūtanā) so that she fell a corpse — my [girl] of the fragrant tresses has lost her excellence (māṇpu)! Commentary. (சாயக்குருந்தம்) Vanquished by the beauty of [his] sacred face, adorned with the beads of sweat born of the toil (āyāsa-sveda-kaṇikālaṅkṛta) of destroying the deceitful cart, Pūtanā, the kunda[-demon], and the [other] asuras (kṛtrima-śakaṭa-pūtanā- kundādy-asura-nirasana) — [the face of him who,] coming from the milk-ocean, made his sacred descent (avatāra) in the sacred mansion of Śrī Vasudeva — she has lost her [own] excellence — so she says.
+</details>
 </details>

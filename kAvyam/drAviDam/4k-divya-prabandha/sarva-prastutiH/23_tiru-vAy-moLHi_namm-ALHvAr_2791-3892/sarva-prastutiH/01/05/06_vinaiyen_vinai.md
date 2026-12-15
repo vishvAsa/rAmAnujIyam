@@ -418,4 +418,24 @@ What is the cause for this simplicity of emperumAn?
   - Am I suffering since I can protect myself? \[No – I have no ability to protect myself. You have to protect me\]
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+O medicine that cures the karma of me, the karma-laden! O Leader of the celestials! O Kēśava! O Foremost of the settled cowherd-clan! O great Wondrous One! O Mādhava! O You who pierced the seven marā trees, thick with branch and foliage! O Śrīdhara! ‘You are such; You are of such names’ — saying this, I, Your servant, melt away. (Vinaiyen) ‘O You whose condescension removed the karma — my very sense of unworthiness — that barred my union with You! O supremely bountiful One, who go on giving Yourself to the immortals that know no weariness! O You whose nature is to destroy Your devotees’ foes! O You who come wherever Your devotees are and make Yourself easy for them! O You who bear a matchless fond infatuation (vyāmoha) toward Your devotees! O You of matchless enjoyability! O You who act at Your devotees’ bidding! O You whose nature is loving attachment (praṇaya)! O You of such deeds and qualities and more! — because I cannot reach Your feet, I cry aloud and am utterly cast down. Grant that I may reach Your sacred feet that blossom with honey.’
+
+TRANSLATOR’S NOTE A litany of the Lord’s intimacy-names (Kēśava, Govinda, Mādhava, Śrīdhara — the Kṛṣṇa-epithets). ‘Piercing the seven marā trees’ recalls Kṛṣṇa felling the seven trees with a single arrow; here it stands for His power to remove every obstacle between Himself and the devotee.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O cure for the karma of me, a sinner! O chief of the heavenly ones, Keśava! O origin of the cowherd clan dwelling together in houses, wondrous Lord, Mādhava! O Śrīdhara, who pierced the seven richly branching *marā* trees with a single arrow! Thinking “You are thus, and bear such names,” I, Your servant, waste away.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the sixth verse, because the Lord does not yet grant the Āḻvār's wish at the moment he wishes it, remembrance of His qualities and deeds afflicts him, and he becomes exceedingly faint.
+
+**Vyākhyāna:** “O remedy for me, a sinner ...”: When I sought to withdraw from service lest it dishonour You, You convinced me that serving You would instead heighten Your glory, and restored me to service. You are Master of the tireless immortals and source even of Brahmā and Rudra, yet You Yourself entered the homes of cowherds and became the sustaining cause of their clan. Through wondrous divine deeds such as stealing butter You stole the hearts and eyes of all. You possess Śrī as Your Consort; this is the basis of Your gracious concern for devotees. “The seven trees ...”: To make the great king Sugrīva trust Him and enter His service, He pierced seven vast *marā* trees whose luxuriant branches made them difficult to distinguish as individual targets. “Śrīdhara”: In shooting them He displayed heroic fortune (*vīra-lakṣmī*). “You are such, and bear such names”: You possess qualities and deeds like these, and the sacred names that express them!
+</details>
 </details>

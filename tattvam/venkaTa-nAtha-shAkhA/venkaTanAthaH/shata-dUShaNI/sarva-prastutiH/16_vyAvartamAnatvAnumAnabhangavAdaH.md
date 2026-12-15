@@ -89,3 +89,61 @@ title = "16 व्यावर्तमानत्वानुमानभङ�
 वत्सकुलजलधिकौस्तुभेन नृसिंहगुरुसुतेनसिंहदेवेन कृतायां शतदूषणीटीकायां षोडशोवादस्समाप्तः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 16 — Refutation of the Inference from Differentiation to Unreality (*Vyāvartamānatvānumānabhaṅgavāda*)**
+
+**Close translation from the Sanskrit**
+
+> विश्वं व्यावर्तमानत्वान्निवर्तयितुमिच्छतः ।
+> निवर्तयामः कुमतीन् कथासंग्रामसीमतः ॥
+
+Let us drive from the field of disputation the misguided thinkers who wish to dismiss the universe on the ground that it is distinguished or excluded from something else.
+
+The proposed inference runs thus: “Pots and the like are not ultimately real, because they are subject to differentiation or exclusion (*vyāvartamānatva*); whatever has that characteristic is unreal, as the superimposed snake upon a rope or other such appearances. Whatever is real is not excluded, as the rope which serves as the substrate of a supposed snake, or Brahman which supports everything.” The opponent adds that unless differentiated objects are unreal there can be no distinction between real and unreal things.
+
+**What exactly is the characteristic called ‘being excluded’?** Is it (1) being different from something else; (2) not existing somewhere, at some time, or under some condition; (3) being subject to destruction; (4) being the counterpositive of a negation in the very substrate where it was apprehended; (5) appearing only at some particular time or place; or (6) something else?
+
+**1. Difference from something else.** This reason is inconclusive, for even Brahman differs from your own experienced world. At the beginning of his commentary your teacher declared the object and subject of the notions “you” and “I” to be incompatible in nature like darkness and light:
+
+> युष्मदस्मत्प्रत्ययगोचरयोर्विषयविषयिणोस्तमः प्रकाशवद्विरुद्धस्वभावयोरितरेतरभावानुपपत्ति
+
+“The object and subject respectively presented through the notions ‘you’ and ‘I,’ being opposite in nature like darkness and light, cannot be identical.” [Quotation cited by Deśika from Śaṅkara’s introduction.]
+
+If Brahman's otherness from the world is said to be unreal, the consequence should be its **real identity** with the world, just as the supposed difference of a pot from itself cannot stand. Then either the supposed unreality of the world infects Brahman, or Brahman's reality establishes the world's reality. You might assign real difference to the world alone and unreal difference to Brahman; but a real difference on either side makes Brahman really different, defeating the inference and your nondualism. If both differences are unreal, Brahman itself has the alleged mark of unreality.
+
+**2. Nonexistence in some place or time.** This does not cause unreality. The silver falsely seen in an oyster-shell is unreal because it is **not present where it is believed to be**, not because genuine silver happens to be absent somewhere else. Were mere absence under some description enough, Brahman would be unreal too, since you do not say Brahman exists in the form of nonexistence or as the indescribable thing distinct from existence and nonexistence. If the proposed inference merely states that an object is absent where it is absent, we agree; it does not prove the object unreal everywhere. A pot cannot be present in all places at all times. If even shop silver existed everywhere, the falsely imagined silver in a shell would become real, and the distinction between cause and effect would disappear.
+
+**3. Being liable to destruction.** The example fails. When the imagined rope-snake is corrected, we do not judge that a snake was **destroyed**; rather, we learn that the imagined snake was never there. Sublation (*bādha*) removes a false attribution, whereas destruction (*vināśa*) is the loss of an actual thing's existing state. We properly speak of a snake's destruction when a genuine snake is killed with a stick. Liability to destruction therefore points toward an object which existed in space and time, the opposite of the opponent's intended conclusion.
+
+**4. Being negated in the very substrate where it was perceived.** This characteristic does not belong to ordinary pots. We do not naturally correct “Here is a pot” by saying “This is not a pot” in the manner in which we correct “This is silver” when inspecting the oyster-shell. The opponent suggests that the universal “existent” is a shared substrate and, when we say “there is a cloth,” the cloth excludes the pot within that one existent. But in “the pot exists” and “the cloth exists,” existence is apprehended as a property of the pot or cloth, not as some separately perceived place in which objects stand. It functions as ‘moves’ or ‘is large’ does in “the pot moves” and “the cloth is large.” Nor is Brahman, though all-pervading, the object apprehended in every such common statement.
+
+**5. Being manifest only sometimes or somewhere.** Mere intermittent awareness has no bearing on truth: a real object may not be seen when the conditions of its perception are absent. Not being known at one time does not contradict its being correctly known at another. If absence from awareness made an object unreal, Brahman would be unreal on your position because before liberation it is concealed by *avidyā*. Otherwise, why argue that knowledge is needed to disclose what is not presently manifest and that ignorance veils Brahman? If Brahman always has some form of manifestation, the same may be said of pots in their proper time. Moreover, the divine consciousness recognized by scripture eternally knows pots and all other objects; even the illusory shell-silver is presented in a mistaken cognition. The point is not whether **we** always think of every object, for neither side grants that we continually think of Brahman as the object of ordinary consciousness.
+
+Does eternal cognition determine reality, or does **non-sublation** determine it? If the former, a cognition's freedom from defects is already sufficient to make it authoritative; its eternality adds nothing, while defective cognition can persist without gaining validity. If the latter, accurate though intermittent pot-cognition is non-sublated, so the pot's reality must be admitted.
+
+Therefore neither differentiation nor persistence proves either reality or unreality. What distinguishes illusion from truth is the **appropriately placed correction**, not a thing's being different from other things:
+
+> वाधश्शुक्त्यादिधीरत्र व्यावृत्तिर्भ्रमसंशयः ।
+> मिथ्यात्वं रजताद्यर्थस्वरूपाभाव उच्यते ॥
+
+“Here sublation is cognition concerning the shell [which corrects the false silver]; exclusion concerns confusion or doubt; and the falsity of silver and the like consists in the absence of the alleged object in its own nature [where it was imagined].” [The initial spelling *वाधः* is retained as found in the supplied transcript; *बाधः* is contextually expected.]
+
+**6. Any further meaning of exclusion.** If it is merely another term for sublation, or for the cessation of the false content brought about by sublation, the proposed characteristic is absent from ordinary pots. If it means anything weaker, it has no necessary connection with unreality. Negative concomitance also fails: Brahman, supposedly never unreal, is different from everything else and is not itself located as every other object.
+
+The same treatment defeats the inference from **common persistence or non-differentiation**. It likewise dismantles the proposed collection of proofs that the universe is unreal because it is distinct, limited to a place, sublatable, or insentient. The alleged dilemma—that accepting real differentiated objects abolishes the difference between truth and falsehood—fails because true and false presentations are discriminated through legitimate sublation and its absence.
+
+*Here ends the sixteenth discussion, refuting the inference from differentiation to unreality.*
+
+**Explanation in simple terms**
+
+The opponent says: “Everything that can be distinguished from something else is unreal.” Deśika forces the opponent to define “distinguished.” **Difference** cannot prove unreality, because Brahman too differs from other alleged things. **Limited location or duration** cannot prove it, because a real pot exists only where and when it exists. **Perishability** cannot prove it, because being destroyed is unlike an illusion being corrected. **Sublation** does distinguish an illusion, but ordinary pots are not sublated where they are correctly apprehended. **Limited awareness** cannot prove it, because valid knowledge need not be eternal. The point is that we must test how an object is known and corrected, rather than pronouncing the whole perceived world false simply because its objects differ.
+
+---
+
+---
+</details>
+
+</details>

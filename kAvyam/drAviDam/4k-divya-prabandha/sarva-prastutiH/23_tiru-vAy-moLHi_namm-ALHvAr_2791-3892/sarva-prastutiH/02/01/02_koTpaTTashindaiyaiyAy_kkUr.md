@@ -344,4 +344,22 @@ See nampiLLai‘s vyAkyAnam.
 - *kAmuRRAyE* – You have reached a stage where you just don’t have the desire to get that garland, but you will live if you get that and you will perish if you don’t get that.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கோட்பட்ட சிந்தையையாய்க் கூர்வாய அன்றிலே, சேட்பட்ட யாமங்கள் சேரா திரங்குதியால், ஆட்பட்ட எம்மே போல் நீயும் அரவணையான், தாட்பட்ட தண்டுழாய்த் தாமம் காமுற்றாயே. Verse. O sharp-beaked aṉṟil bird, your heart carried off! Through the long-drawn watches of the night you do not sleep, but cry aloud in anguish. Like me who have become his bondservant, have not you too come to long for the cool tuḷasī garland resting at the feet of Him who reclines upon the serpent? Commentary. (கோட்பட்ட) O sharp-beaked aṉṟil! Your heart being carried off (apahṛta), through the long, drawn-out nights you do not sleep but cry out in grief. Like me, have not you too come to desire the sacred tuḷasī at the feet of Periya-perumāḷ? — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O sharp-beaked *anril* bird, with your mind carried away! Through the lengthening watches of the night you do not come to your bed, but cry pitifully. Like us, who have been made His servants, have you too longed for the cool tulasī garland resting against the feet of the Lord who reclines upon the serpent?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Hearing the dreadful voice of an *anril* bird separated from its mate, the heroine grieves for it and addresses it.
+
+**Vyākhyāna:** “Your mind carried away”: Your heart has been stolen; and your cry is so piercing that one who hears it cannot preserve his composure. O *anril*, through the painfully long periods of night, you do not join your resting place and you suffer so visibly that those who see you must pity you. “Like us who have been enslaved”: You too, unable to bear suffering, as we are who have entered the very traces of servitude, desire the intimate service afforded when the Lord reclines on His divine serpent-bed in the company of Periya Pirāṭṭiyār (Śrī). Is that why you endure this sorrow?
+</details>
 </details>

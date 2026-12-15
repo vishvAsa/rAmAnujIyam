@@ -411,4 +411,24 @@ Meditating upon the fully beautiful wealth (which includes everything without le
 अति सुंदरमैन अतडि संपदपै ध्यानिंचडं (इंदुलो ऒक्क वस्तुवुनु कूडा वदलकुंडा प्रतिदी अतडि संपदे), प्रतिदी अंदंगा अतडि अधीनमुलो उंदन्न सत्यान्नि तॆलुसुकोवडं, परस्पर संबंधान्नि तॆलुसुकोवडं कूडा ई संपदलो भागमौतुंदि. ऒक सारि मन यदार्थ संबंधान्नि अर्थं चेसुकुन्न तर्वात, मनमु अतडि संपद / आस्तिलो भागमैपोतामु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Beholding all this comprehensive, resplendent wealth, [and knowing] ‘this splendour entire is the Lord’s’, merge within. (Adaṅgezhil) ‘Even though He is affectionate by nature, when one sees Him possessed of this cosmic glory — His retinue of sport (līlōpakaraṇa) — and of the non-material great  glory  that  is  His  retinue  of  enjoyment (bhogōpakaraṇa), can one really go and draw near?’ To this: the very moment one reflects, ‘all that splendour is the splendour of my own Master,’ one may approach without any diffidence. Reflecting thus, go without hesitation and render service, he says.
+
+TRANSLATOR’S NOTE God’s overwhelming majesty could seem to keep the small soul at bay. The cure is the relational thought: this is my Master’s wealth. A servant is not abashed by the grandeur of his own lord’s house; he belongs to it. Ownership by God converts awe into intimacy.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Seeing the whole magnificent wealth in all its beauty, know that this entire splendour belongs to the Lord, and inwardly settle yourself in Him.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The seventh verse meets another objection: “Even if He is affectionate, His glorious twofold domain is immeasurable; insignificant people like us cannot embrace Him and therefore cannot take refuge.” By contemplating one's relationship to the Lord, one can sustain oneself without fearing one's own smallness and can approach Him.
+
+**Vyākhyāna:** “Seeing all the wealth of comprehensive beauty”: Contemplate all the beautiful riches in their entirety. “The Lord ...”: Recognize that all this extraordinary wealth belongs to my Master, and recognize oneself also as included within His lordly domain (*vibhūti*).
+</details>
 </details>

@@ -298,4 +298,22 @@ Further, AzhwAr removes emperumAn‘s doubts,
 - *irundhu* – being free from burden – Oh most generous! Oh destroyer of madhu! How (Why) will I leave you?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வள்ளலே, மதுசூதனா, என் மரகத மலையே, உன்னை நினைந்து, எள்கல் தந்த எந்தாய் உன்னை யெங்ஙனம் விடுகேன், வெள்ளமே புரை நின்புகழ் குடைந்தாடிப் பாடிக் களித்துகந்துகந்து உள்ள நோய்களெல்லாம் துரந் துய்ந்து போந்திருந்தே. Verse. O bounteous one, O Madhusūdana, O my emerald mountain! O my Father who made me melt at the thought of you! How could I ever let you go? — I who, plunging and sporting, singing and rejoicing again and again in your glory that is like a flood, and driving away all the diseases within, have come through into safety. Commentary. (வள்ளலே) O you whose nature it is to give yourself to those who resort to you (ātma-dāna); O you whose nature it is to destroy their enemies; O my supreme object of enjoyment; O you who made me of such a disposition (prakṛti) that I melt into water at the thought of you! Plunging and sporting, singing and rejoicing again and again in the flood of nectar that is such auspicious qualities of yours, and driving away all the diseases within, I have come through into safety — how then could I let you go? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O generous Madhusūdana! My emerald mountain, my Father who made me despise all besides You when I think of You! How could I abandon You, after diving into the flood of Your fame, singing and dancing in repeated delight, driving out all inner ailments, and being saved?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Having experienced You who give Yourself without cause and are endowed with auspicious qualities, especially the destruction of obstacles, is there any possible means by which I could abandon You?
+
+**Vyākhyāna:** “Generous One”: You are supremely liberal; You remove the obstacles that prevent enjoyment of Yourself. “My emerald mountain”: You bestowed upon me the experience of Your immeasurable beauty which relieves all weariness. “Father who gave me contempt when I remembered You”: You gave me the nature of despising all external objects after tasting You. Alternatively, You caused me to become wholly absorbed in You whenever I experienced You. “Flood of Your glory”: I plunged into Your immeasurable auspicious qualities, leaving none unexplored; through the great joy arising from them I danced, sang, rejoiced and loved You, with delight increasing at every instant. You dispelled all the distress caused by remembering my unworthiness and by separation; I obtained deliverance and came to abide at Your sacred feet.
+</details>
 </details>

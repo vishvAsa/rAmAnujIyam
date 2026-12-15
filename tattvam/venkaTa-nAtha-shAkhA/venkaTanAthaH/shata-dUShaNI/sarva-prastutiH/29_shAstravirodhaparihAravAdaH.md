@@ -151,3 +151,118 @@ title = "29 शास्त्रविरोधपरिहारवादः"
 इति वत्सकुलजलाधि नृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणी टीकायाम् एकोनत्रिंशः वादः समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 29 — Reconciliation of Scripture with Perception**
+
+**Translation**
+
+> विदितमनुवदन्तो विश्वमेतद्यथावद्विदधति निगमान्ताः केवलं यन्मयत्वम् । अविदितबहुभूमा नित्यमन्तर्विधत्तां हयवरवदनोऽसौ सन्निधिस्सन्निधिं नः ॥
+>
+> May the horse-faced Lord, whose boundless greatness is not fully known, ever establish His presence within us: the Upaniṣads, acknowledging the world already known as it truly is, teach only that it is pervaded by and dependent on Him.
+
+The opponent asserts that where scripture and perception contradict each other, scripture has superior authority. Otherwise passages teaching nonduality would lose their validity, and familiar errors such as mistaking the body for the self would become impossible to correct. There is a genuine conflict, he says, because perception presents a manifold world of differences, whereas the nondual texts negate all such multiplicity. The negation cannot be confined to a particular place, time, or form, for revelation says:
+
+> नेह नानास्ति किंचन ।
+>
+> “Here there is no plurality whatsoever.” [Bṛhadāraṇyaka Upaniṣad; reference as transmitted in the source.]
+
+> तस्मान्न विज्ञानमृतेऽस्ति किंचित्क्वचित्कदाचिद्विज वस्तुजातम् ।
+>
+> “Therefore, apart from consciousness, no class of things exists anywhere, at any time, O twice-born.” [Viṣṇupurāṇa 2.12.43, as quoted.]
+
+Another passage speaks of three abodes or dreams:
+
+> त्रय आवसथास्त्रयः स्वप्नाः ।
+>
+> “There are three abodes, three dreams.” [The source marks its reference as uncertain.]
+
+This, according to the opponent, calls even waking and sleep dreamlike and therefore unreal. It cannot be inverted to mean that dreams, like waking things, are real, since “dream” commonly indicates falsity, whereas “abode” does not establish reality by its ordinary lexical force. Nor can affirmative scriptures teaching plurality restrict the meaning of negative scriptures, for a negation responds to an earlier affirmation and, by the Mīmāṃsā rule concerning later cancellation (*apaccheda*), is stronger. The opponent maintains that two contradictory descriptions of one established reality cannot simply be combined or treated as optional.
+
+If perception and scripture are truly opposed, either both must be invalid or one must correct the other, as with the illusory snake and the rope or shell and silver. Both cannot be invalid, since only the two alternatives of truth and falsity are available, and scriptural negation itself is not met with a further corrective negation. Ordinary affirmative statements present their content, while negative statements explicitly reject the content of another proposition. Therefore scripture's negation should prevail.
+
+The opponent acknowledges that perception does sometimes correct perception, as when a shell is recognized instead of silver, and that an inference can correct an apparent recognition of a single continuous flame by proving the presence of successive flames. Hence perception is not always stronger merely because it is immediate. An inference depends on prior perception of an invariable relation, yet may still overturn another perceptual judgment. Mere priority in time likewise does not establish superior authority, for later valid correction can defeat an earlier perception. Neither does mere lateness automatically determine truth; the relevant criterion, says the opponent, is that one of two contradictory cognitions has an available alternative explanation while the other does not. A faulty causal origin provides such an explanation of error.
+
+Scriptural knowledge, he argues, arises from a faultless cause. The Veda has no human author whose ignorance, deceit, carelessness, or incapacity might corrupt it. It is preserved through uninterrupted tradition and interpreted with the help of supporting texts and Brahman-inquiry. Perception of differences, by contrast, is liable to defects. Even if ordinary ocular defects such as cataracts or jaundice are absent, a beginningless **latent impression of plurality** (*bhedavāsanā*) allegedly affects perception, just as other impressions can produce illusions. This tendency proceeds in a beginningless succession, like seeds and sprouts. Therefore knowledge of featureless nonduality derived from the defect-free Upaniṣads corrects the perceptually apparent multiplicity of the world.
+
+We reply. The threat that Advaita scripture becomes invalid unless it defeats perception assumes the very interpretation in dispute. Revelation can be understood in a sense compatible with genuine perception, whether that sense affirms qualified nonduality or teaches a genuine distinction in its proper place. Nor does avoiding conflict require us to accept a mistaken identification of body and soul. Scripture corrects bodily self-identification **in agreement with** the valid distinction between the inward knower and the outward body already available through direct experience. If scripture automatically cancelled every ordinary difference whenever one can construe an expression as identifying different things, then sentences identifying the sacrificial post with the sun would require us to believe there is no difference between post and sun. Such sentences have a ritual or figurative meaning rather than cancelling elementary perception.
+
+The opponent claims that sweeping negative sentences cannot be restricted. But even a universal negative may be understood in relation to its domain and purpose, as is clear in the reconciliation of the prohibition “One should not injure” with Vedic prescriptions concerning specific ritual acts. The requirement to account for context does not vanish merely because a sentence is expressed universally. In the relevant Upaniṣadic passages, where the discussion concerns the complete dependence of the world on the Supreme Self, the denial is a denial of the world's **independent** existence, not of every conscious and insentient reality which qualifies Brahman. When one says “Devadatta alone is here; there is no other,” the intended denial concerns a second comparable person, not Devadatta's limbs, qualities, family relationships, or other properties. The cited verse from *Saṃvitsiddhi* makes the same point:
+
+> यथा चोलनृपः सम्राडद्वितीयोऽस्ति भूतले । इतितत्तुल्यनृपतिनिवारणपरं वचः ॥ न तु तत्पुत्रतद्भृत्यकलत्रादिवारणम् ॥
+>
+> “Just as the statement ‘The Chola emperor is without a second on earth’ denies another ruler comparable to him, it does not deny his children, servants, wife, and the rest.” [The original source contains a slight variation in the first verse; the reading is normalized contextually.]
+
+When scripture explains the natural identity of the individual soul, its statement that bodily characteristics are superimposed denies the body's status **as the self**; it does not deny that bodies exist. Just as the silver thought to reside in a shell is unreal *there* without all genuinely existing silver becoming unreal, the body's imagined selfhood is false without the body itself becoming nonexistent. Where scripture teaches the similarity of liberated souls, the differences generated by embodiment, pleasure and pain, and karma are said not to be intrinsic properties of the self. Such a declaration is like saying that people of the same kind are not naturally distinguished by the temporary colours imparted by substances touching them. Passages denying qualities negate the **defects and unworthy attributes** of the Supreme, not His scripturally taught perfections. Similar interpretive attention should be given to “Being alone existed” and related teachings.
+
+The passage describing three conditions as “dreams” need not make waking, dream, and deep sleep equally unreal. Figurative comparison can operate through different selected features. Calling a person “fire” might praise his reddish glow, his intense heat, or his purifying austerity; the word does not literally turn him into fire. Here an appropriate similarity is that, just as dream experiences are produced by the Lord and are experienced under karmically governed conditions rather than the individual's absolute control, the experiences of waking and sleep likewise depend on the Lord and on karma. Such a reading retains scriptural intention without denying valid perceptions.
+
+> औपचारिकवाक्येषु योग्यमेवोपचर्यते । तत्तत्प्रकरणादिभ्यस्तद्विशेषोऽपि सिध्यति ॥
+>
+> “In figurative sentences the transferred meaning is the appropriate one; its particular sense is determined by the respective context and other indications.”
+
+The claim that every negative scriptural text automatically defeats every affirmative text through *apaccheda* also fails; the special cancellation rule does not apply indiscriminately to all passages that seem to have contrary subjects. Furthermore the opponent's assertion that no later teaching could deny nondual scripture forgets the Madhyamaka Buddhist, who proposes the emptiness even of consciousness. The opponent may dismiss his statements as erroneous, but then he must give a non-circular account of why they are erroneous. He himself describes Vedic cognitions as arising within ignorance, and merely naming different kinds of error does not show why one error would necessarily trump another. That many persons believe a claim valid also does not determine the underlying reality.
+
+The proposed hierarchy between perception and scriptural cognition is thus unsupported. In particular the thesis that **a latent impression of difference is a defect** depends upon already knowing that distinctionless nonduality is true. Yet the opponent claims to know distinctionless nonduality through scripture *only because* perception is corrupted by that very defect. This is mutual dependence:
+
+> शास्त्रेण निर्विशेषत्वे सिद्धे स्याद्भेदवासना । दोषस्तद्दोषभावे च सिद्धे स्यान्निर्विशेषधीः ॥
+>
+> “If featurelessness is established by scripture, the impression of difference becomes a defect; and only if that impression is first proved defective does cognition of featurelessness become established.”
+
+There is no independent reason to classify every impression of difference as a cognitive defect. On the same principle an impression of nondifference could be called a defect. Moreover, differentiated understanding is indispensable even for **reading scripture**. Without recognizing separate roots and suffixes, words and sentences, their meanings, the syntactic expectation of words for one another, their proximity, and their mutual compatibility, no scriptural sentence can convey a definite meaning. The scriptural interpretation offered to destroy difference thus presupposes real differentiation in its own expression and understanding. One cannot arbitrarily say the tendency to discriminate is defective only in sensory cognition and valid in scripture; its supposed defectiveness has been inferred solely from its alleged opposition to nonduality, while that nonduality is supposedly established only after treating perception as defective. The same circle can be expanded: perception is erroneous because scripture teaches featurelessness, scripture teaches featurelessness because the impression of difference is defective, and the impression is defective because perception is erroneous.
+
+The opponent may invoke an **impression of nondifference** which prepares the mind to understand “That thou art” and other texts. But even an apprehension of nondifference presupposes distinguishing the items whose difference is negated, or at least understanding the terms of the sentence and their relations. An impression that depends upon knowledge of distinctions cannot consistently condemn all such knowledge as error. Insofar as the nondifference-sentence is understood through words and their syntactic differences, it too shares the alleged defect. Why should one cognition then overrule the other?
+
+Does the supposed impression of nondifference assist understanding by an observable process or by an unseen power? On the first account, words can communicate their intended meanings, even surprising or nonexistent things, when the usual linguistic conditions are met. Otherwise poetic invention, the description of unfamiliar objects, debate about a doctrine not previously known, and the Veda's capacity to teach something new would all collapse. On the second account, the opponent has not supplied the needed mechanism. The ordinary recognized conditions for verbal understanding—expectation, proximity, and semantic compatibility—must still be present. If meditation on nonduality had first to prepare every listener before scripture could convey nonduality, no one could understand the initial instruction needed to undertake that meditation. One cannot invoke such an impression to generate direct perception from a verbal sentence either, since the distinction between verbal cognition and sense-perception has already been defended:
+
+> न शब्दजन्यं प्रत्यक्षं प्रत्यक्षत्वाद्यथेतरत् । व्यवस्थाभञ्जने तु स्यात्सर्वमानेषु संकरः ॥
+>
+> “Cognition generated by a word is not sense-perception, because [the latter's] directness differs from it. Abolishing the distinction would confuse all means of knowledge.”
+
+> अन्त्यप्रत्यक्षवेद्यं तु ब्रह्म चेदधिकान्वितम् । सविशेषत्वमेव स्यान्न चेत्प्राग्वच्च संसृतिः ॥
+>
+> “If Brahman apprehended in a final direct realization is presented with further determinations, qualified reality follows; if not, the preceding difficulty remains [and bondage is not resolved].” [The second verse is rendered contextually because of its compressed wording.]
+
+Thus differences in the modes of cognition cannot be erased by saying that scriptural cognition is ultimately as immediate as perception.
+
+The example of the repeated flame also fails to show that an inference may overturn **all the perceptions upon which it relies**. The inference to successive flames does not invalidate the very perceptual observation of the concomitance and events that justify it. It only corrects a particular judgment, “This is the same flame,” which is liable to error because a rapidly renewed or substituted flame can appear continuous when its replacement has not been observed. Similarity and failure to perceive the change explain the mistaken recognition. The inference remains dependent on valid perception. By contrast the Advaitin interpretation would dismiss not only one perceptual misidentification but **every apprehension of real plurality**, including the differentiations through which the Veda is understood and the evidence by which different cognitions are compared.
+
+Finally, if a further judgment purports to decide that scripture is stronger than perception, that judgment itself must distinguish between the two, their statements, causes, and relations. It too would be included among the apparently differentiated cognitions invalidated by the proposed scripture. How can scripture establish its own superiority by destroying the means through which that superiority is assessed? The opponent's appeals to a valid truth emerging from an untruth are answered in another debate. Therefore the passages denying plurality must be interpreted **without overthrowing the existence of the differentiated realities validly established by perception and other means of knowledge**.
+
+Thus concludes the twenty-ninth debate.
+
+**Explanation of Vāda 29**
+
+This is one of the most significant interpretive chapters. The opponent says: **“Perception shows many things, but scripture teaches only one; scripture outranks perception, so the many things must be unreal.”** Deśika does not deny Vedic authority. Rather, he denies that Vedic authority demands such an extreme contradiction with valid perception. “There is no second emperor” does not mean the emperor has no limbs or servants; analogously “Brahman is without a second” need not mean Brahman lacks a real world dependent upon Him. The claim that body is not self also corrects **the identification** of body and self, not the body's actual existence. A text comparing waking to dreaming can be read according to a contextually appropriate similarity—such as dependence on divine governance—without assuming that all states are nonexistent. The central epistemological challenge is a **circle**: Advaita calls perceptions of difference defective because nonduality is true, but claims nonduality is proven only after dismissing those perceptions as defective. Moreover scriptural language itself requires real distinctions among letters, words, grammar, and meanings. Deśika's approach is to interpret apparently conflicting passages through their subjects, purposes, and contexts so that scripture explains reality more deeply without arbitrarily cancelling the world it teaches us to understand.
+
+**Supplementary source collation: scripture, perception, and the alleged power of negation**
+
+The opponent claims that when ordinary perception reveals a world of distinctions while some scriptural sentences deny plurality, **scripture must override perception**. Otherwise the non-dual teaching would fail, and the error of mistaking the body for the self could not be corrected. The opponent also argues that the scriptural negatives cannot be narrowed to a particular place, time, or kind of difference.
+
+> नेह नानास्ति किंचन
+
+“There is no plurality here whatsoever.”
+
+On this account, the explicit negation of multiplicity is later and logically stronger than the perceptions it negates. Deśika does not deny scriptural authority; he denies that this procedure licenses the **unqualified destruction of every independent source of knowledge**. A scriptural sentence has words, meanings, syntactic relationships, and an identifiable context. Determining all these relies on ordinary distinctions recognized through perception and other means of knowledge. If the thesis removes their reliability in every case, it simultaneously undermines the reasoning by which one decides what the scriptural sentence negates.
+
+He examines the supposed fault called **the residual impression of plurality** (*bhedavāsanā*). Can this impression be pronounced a cognitive defect independently of already establishing distinctionless non-duality? If not, the argument is circular: non-duality is supposedly proved only because perception is defective; perception is deemed defective only because non-duality is already proved. Deśika summarizes the mutual dependence in a verse:
+
+> शास्त्रेण निर्विशेषत्वे सिद्धे स्याद्भेदवासना ।
+> दोषस्तद्दोषभावे च सिद्धे स्यान्निर्विशेषधीः ॥
+
+“Only once scripture has proved distinctionlessness can the habit of perceiving differences be declared a fault; only after that habit has been declared faulty can there be knowledge of distinctionlessness.”
+
+Nor can the opponent reserve the label *defective impression* for perception alone. Understanding any sentence requires distinctions between root and suffix, word and word, expressed object and qualification, syntactic expectancy and suitable connection. Even understanding “identity” presupposes the things being compared or denied; an *impression of non-difference* cannot work as the opposite's automatic guarantee of truth. If a mental conditioning is inherently suspect, the interpretative conditioning enabling the non-dual teaching must also be examined.
+
+The example of **two successive flames mistaken for one continuing flame** is then discussed. Such mistaken re-identification can be corrected by reasons dependent on trustworthy observations. There is no proof that the correcting inference overturns *all* perception, including the perception through which its own inferential relation was learned. The mistaken identity of flames has an identifiable ground for error, such as similarity and failure to notice an interval. That limited case cannot support the sweeping claim that ordinary perceptual knowledge of all difference is delusive.
+
+In the final argument Deśika asks by which means one knows that scripture is stronger than perception. If that means itself knows a distinction between the relevant authorities, the proposed all-encompassing negation would invalidate the very adjudication that established scripture's precedence. His preferred solution is to interpret scriptural **negations of difference without destroying the reality of the world, selves, and the differentiated acts of understanding scripture**. The present supplement preserves these major steps but does not certify literal equivalence for every internal alternative in the original.
+
+---
+
+---
+</details>
+
+</details>

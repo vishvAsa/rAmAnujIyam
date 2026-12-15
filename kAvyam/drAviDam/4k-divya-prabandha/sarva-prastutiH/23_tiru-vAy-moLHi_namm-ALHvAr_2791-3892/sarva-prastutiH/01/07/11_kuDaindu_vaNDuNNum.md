@@ -419,4 +419,24 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam
 jIyar thiruvadigaLE charaNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Him of the tulasī crown where bees plunge and drink, Śaṭhakōpan of southern Kuṛugūr attained; of the thousand densely-woven garland of words, these ten shatter afflictions and drive them away in flight. · phala-śruti · (Kudaindhu vaṇṇuṇṇum) This Thiruvāimozhi itself makes all the sorrows of those able in it break apart and flee, he says. Śrī: The sacred feet of the Āzhwār are our refuge. The sacred feet of Thirukurugai Pirān Piḷḷān are our refuge.
+
+Thiruvāimozhi 1.8 — “ōdum Puḷḷēri” The Lord’s straightforwardness: His sovereignty, His descents, and His union The Āzhwār graciously tells that our Lord, whose refuge-giving is of the nature of joy, abides having effected union with His devotees — even with a sentient being who cannot reach Him by any of the three instruments (thought, word, and deed) — through His quality of straightforwardness (ārjava). TRANSLATOR’S NOTE This decad is composed in very short couplets linked as an antādi — the last word of each verse opening the next — a garland-chain running unbroken through all eleven. It moves in a single sweep: from the Lord’s transcendent sovereignty in Vaikuṇṭha, down through His hill-shrine at Vēṅkaṭam, into His playful descents, and at last into His intimate union with the Āzhwār’s own body — ārjava, divine ‘straightness,’ being the guileless directness with which the Highest stoops to the lowest.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+These ten in the densely woven thousand words of Śaṭhakōpan of southern Kurukūr, who reached the Lord crowned with basil into which bees plunge to drink honey, will shatter and drive away afflictions.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In conclusion he declares that this decade uproots all evils that obstruct devotion (*bhakti*).
+
+**Vyākhyāna:** The Lord is supremely delightful, wearing on His head sacred basil into which bees plunge and drink honey. The Āḻvār became drawn to Him as exclusively His, like those bees that plunge into the basil for its honey. These ten belong to his thousand verses, woven densely with words.
+</details>
 </details>

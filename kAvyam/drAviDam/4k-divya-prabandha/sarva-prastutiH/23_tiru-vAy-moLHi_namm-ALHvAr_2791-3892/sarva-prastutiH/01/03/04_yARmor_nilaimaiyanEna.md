@@ -354,4 +354,24 @@ Similar to nampiLLai‘s vyAkyAnam.
 - *piNakkE* – Since the devotees see everything, they will constantly be performing mangaLAsAsanam. Since the others do not see anything, they will not even approach him. In between these, AzhwAr is happy to see the emperumAn eternally.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Our Lord, whom none can know to be ‘of such a nature’; our Lord, whom any can easily know to be ‘of such a nature’; our Lord, who bears a thousand names and many more besides — He has a name and a form, and He has none: herein the [seeming] contradiction [is resolved]. (Yārumor) In being hard for the hostile (pratikūla) to know: however exalted they may be, it is hard for them to know Him as ‘of such-and-such a nature.’ In being easy for the favourable (anukūla) to know: however lowly they may be, it is easy for them to know Him as ‘of such-and-such a nature.’ And what is easy [for them] to know? That He is possessed of innumerable auspicious qualities, and moreover,  for  the  protection  of  His  devotees,  of innumerable divine forms. Thus, because no name and no form of His appear to them, the hostile say ‘He is not’; and
+
+because they do appear to the favourable, these say ‘He is’ — and so about Him there are these conflicting positions, he says. TRANSLATOR’S NOTE The apparent contradiction — He is unknowable, yet easily known; He has form, yet has none — dissolves once we see that the difference lies not in Him but in the knower. To the loving heart He shows names and forms without number; to the hostile He withdraws into hiddenness. This sets up the next verse’s remedy for the confusion.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Our Lord is difficult for anyone to know as being of one particular nature; our Lord is easy for anyone [who takes refuge] to know as being of one particular nature. He possesses a thousand names and countless others. Whether He has a name or form, or has neither, is the perennial dispute.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** If it is asked whether the divine incarnations are altogether inaccessible to understanding, the fourth verse answers that they are supremely accessible to those who seek Him and extraordinarily difficult for those who do not.
+
+**Vyākhyāna:** “Difficult for anyone ...”: However intelligent they may be, those who do not seek Him cannot know even a gross outline of His form. Yet to those who have taken refuge He becomes such that even persons wholly without learning can discern Him as “thus.” He possesses innumerable sacred names designating His qualities, deeds, and so forth, and countless forms besides. “Name and form ...”: Of all these names and forms, non-devotees deny the existence of even one, while devotees affirm them all. Such is the perpetual disagreement. In repeatedly saying “our Lord,” the Āḻvār dwells upon His being easy for devotees and difficult for non-devotees.
+</details>
 </details>

@@ -400,4 +400,38 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உயிரினால் குறைவில்லா உலகேழ் தன் உள்ளொடுக்கி, தயிர்வெண்ணெ யுண்டானைத், தடங்குருகூர்ச் சடகோபன், செயிரில் சொல்லிசை மாலை யாயிரத்து ளிப்பத்தால் வயிரம்சேர் பிறப்பறுத்து வைகுந்தம் நண்ணுவரே. Verse. Him who drew the seven worlds — flawless [entire] in life — into subsiding within himself, and [yet] ate the curd-butter [as a child]; of the flawless-worded garlands of song of Caṭakōpaṉ of vast Kurukūr; of the thousand, by these ten — cutting off the diamond-hard [round of] birth, [reciters] shall reach Vaikuṇṭha. Commentary. (உயிரினால்) Those able [to recite] this flawless (niravadya) Tiruvāymoḻi, uttered of the Lord — who, being the protector of all the worlds, replete with the whole class of beings, from the gods down to the immobile [plants] (devādi-sthāvarānta-sakalabhūta-jāta-paripūrṇa-sarva-loka-pālaka), [yet] descended in the form of a man and the rest (manuṣyādi-rūpeṇa avatīrṇa) and became accessible to those who resort to him (āśrita-sulabha) — shall, becoming ones from whom all obstacles are removed (nirastasamasta-pratibandhaka), reach Vaikuṇṭha — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · FOURTH PAT TU · DECADE 9 4.9 — “Naṇṇātār muṟuvalippa” நண்ணாதார் முறுவலிப்ப நல்லுற்றார் கரைந்தேங்க Still burnt by the fire of grief born of separation from the Lord, the Āḻvār is now further burnt by the great fire of living among the non-Vaiṣṇavas — worldly folk devoid of the joy of union with the Lord, whose lives are consumed by craving for house, land, wealth, and kin, and who work only sorrow for others. Reflecting that to perish is better than such company, he begs the Lord, again and again, either to draw him to His holy feet or to let him die; and in the last verses declares that the Lord has granted his prayer and joined him to those feet.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+உயிரினாற்குறைவில்லா உலகேழ்தன்னுள்ளொடுக்கித்
+தயிர்வெண்ணெயுண்டானைத் தடங்குருகூர்ச்சடகோபன்
+செயிரில்சொல்லிசைமாலை ஆயிரத்துளிப்பத்தால்
+வயிரஞ்சேர்பிறப்பறுத்து வைகுந்தம்நண்ணுவரே.
+
+**IAST transliteration**
+
+uyiriṉāṟkuṟaivillā ulakēḻtaṉṉuḷḷoṭukkit
+tayirveṇṇeyuṇṭāṉait taṭaṅkurukūrccaṭakōpaṉ
+ceyirilcollicaimālai āyirattuḷippattāl
+vayirañcērpiṟappaṟuttu vaikuntamnaṇṇuvarē.
+
+**Verse translation:** Caṭakōpaṉ of spacious Kurukūr sang of the Lord who draws all seven worlds into himself and eats curds and butter. Those who master these ten faultless musical garlands among his thousand verses will cut away the strong bonds of birth and enter Vaikuṇṭha.
+
+**Commentary — concluding note:** Those who know the decade concerning the Lord who is both the Supreme Sovereign and easily approached by those seeking refuge will end the hardened misery of saṃsāra and enter the divine land.
+
+**Commentary — detailed explanation:** He governs all the worlds, comprising countless souls, by the mere force of his will; yet he comes into the households of devotees in incarnate form and has their offerings and possessions as what sustains him. “Ceyir” means fault or blemish; thus the songs are faultless.
+
+*நஞ்சீயர் திருவடிகளே ஶரணம் — Nanjīyar tiruvaṭikaḷē śaraṇam: The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

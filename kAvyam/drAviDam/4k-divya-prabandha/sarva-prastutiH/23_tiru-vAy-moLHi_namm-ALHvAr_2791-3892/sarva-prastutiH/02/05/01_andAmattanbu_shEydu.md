@@ -341,4 +341,22 @@ What is the reason for his uniting with me like this?
 - *thiru udambE* – after falling at the lotus feet, one will naturally (get to) enjoy the divine body of emperumAn. As said in manu smrithi 12.122 “…*rukmAbham*…” (one who has a golden form) – his body started shining like gold after uniting with AzhwAr.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அந்தாமத்தன்பு செய்தென்னாவி சேரம்மானுக்கு, அந்தாம வாழ்முடி சங்காழி நூலாரமுள, செந்தாமரைத் தடங்கண் செங்கனிவாய் செங்கமலம், செந்தாமரை யடிக்கள் செம்பொன் திருவுடம்பே. Verse. To my Lord who, having shown [me] beautiful, garland-like love, came to dwell within my soul — [His are] the crown of life bright with beautiful garlands, the conch and discus, the sacred thread and ornaments; the wide red-lotus eyes, the red ripe-fruit lips like red lotus, the feet like red lotus, and the sacred body of ruddy gold. Commentary. (அந்தாமத்தன்பு) He now tells of the union in which the Lord mingled with him, and of the abundance (samṛddhi) it produced. Turning upon me the very love (prema) he bears toward his eternal, flawless, supremely auspicious divine abode (nityanirdoṣa-niratiśaya-kalyāṇa-divya-dhāman), he came — adorned with all his divine ornaments and weapons (sarva-divya-bhūṣaṇāyudha-bhūṣita), endowed with the auspicious qualities beginning with unsurpassed beauty, and bearing his divine form of the lustre of refined gold (tapta-jāmbūnada-prabha) — and mingled with me — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+My Lord, who lovingly joined my soul, has a beautiful garland, glorious crown, conch, discus, sacred thread and necklace; broad red-lotus eyes, fruit-red lips, red-lotus hands and feet, and a divine body of reddish gold.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The Āḻvār speaks of the added radiance that has arisen in the Lord through His union with him, attended by all His divine ornaments and attendants, precisely as the Āḻvār had longed.
+
+**Vyākhyāna:** “Beautiful garland and love”: The Supreme Lord came into union with me, bestowing upon me the depth of loving absorption which He displays toward the inhabitants of His divine realm. His splendid garland, radiant divine crown, Śrī Pāñcajanya conch, divine discus, ornaments and the rest had formerly lacked their proper splendour because He was separated from me; upon our reunion they became so radiant that they seemed to have come into existence only then. The word *tāmam* may alternatively indicate brilliance or *tejas*. “Great red-lotus eyes”: Through the intensity of delight His sacred eyes expanded and blossomed like a broad pond full of open lotuses.
+</details>
 </details>

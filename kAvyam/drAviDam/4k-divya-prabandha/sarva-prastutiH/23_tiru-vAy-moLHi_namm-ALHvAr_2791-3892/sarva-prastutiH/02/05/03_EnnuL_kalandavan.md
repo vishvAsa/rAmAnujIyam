@@ -289,4 +289,22 @@ See nampiLLai‘s vyAkyAnam.
 - *than uL kalavAdhadhu epporuLum thAn ilaiyE* – When those objects do not depend on him, they are as good as non-existing due to the true nature of all objects (being dependent on him); he feels to be non-existing when separated from AzhwAr due to their loving relationship.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என்னுள் கலந்தவன் செங்கனிவாய் செங்கமலம், மின்னும் சுடர்மலைக்குக் கண் பாதம் கை கமலம், மன்னு முழு வேழுலகும் வயிற்றினுள, தன்னுள் கலவாத தெப்பொருளும் தானிலையே. Verse. He who mingled within me — for the lightning-bright radiant mountain [that is his form], the red ripe-fruit lips are red lotus, and the eyes, feet, and hands are lotus; the whole of the abiding seven worlds are within his belly; there is no single thing that is not mingled within him. Commentary. (என்னுள்) He who possesses the divine form of supreme auspicious qualities, and who by his mere will (sva-saṅkalpa) is [the cause of] the very being, subsistence, and activity of all things (samasta-vastu-svarūpa-sthiti-pravṛtti), has mingled within me — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He who mingled within me has fruit-red lips and lotus-like eyes, feet and hands upon a mountain of flashing splendour. All seven enduring worlds lie in His stomach: not one thing exists that is not included within Him.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Not only Rudra and the others but all the worlds depend upon the Lord. Yet in separation from me He suffered, as the worlds would suffer without Him; by rejoining me He became utterly full and splendid.
+
+**Vyākhyāna:** “A mountain of flashing light”: His divine body has grown and shines brilliantly because He has united with me. “The seven enduring worlds”: All the worlds remain in existence by depending upon His will (*saṅkalpa*). No thing exists in the first place without His divine mind as its necessary support.
+</details>
 </details>

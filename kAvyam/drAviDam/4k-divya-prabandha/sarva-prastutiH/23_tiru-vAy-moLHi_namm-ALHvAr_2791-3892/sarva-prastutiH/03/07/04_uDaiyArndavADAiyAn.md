@@ -315,4 +315,38 @@ See nampiLLai‘s vyAkyAnam.
 - *idai Ar* … – In every moment of every birth, without any break. Instead of manifesting decorated beauty externally \[as done by emperumAn\] and enslaving us, they are our natural \[without any such condition\] lords. Alternatively – For those who are surrendered to SrIman nArAyaNan, I am wondering “how amazing it is to see them taking shelter of the divine couple together” and declaring that I am their servant. Even if they don’t think themselves as my lords, they are our lords \[in my opinion\]. Our distinguished lords.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. He of the well-fitting sacred garment; he of the neck-ornament; he of the girdlecord; he of the golden thread at his side; he of the golden crown and yet many more ornaments — the servants of the servants of holy Nārāyaṇa, who bears [all these] with [natural] grace of bearing: those, behold, are, through every intervening birth, our great ones [masters]. Commentary. (Uṭaiyārnta) Those who are servants to those who, vanquished by the beauty of the Lord — adorned with innumerable divine ornaments (asaṃkhyeya-divyabhūṣaṇa) that are supremely fragrant (niratiśaya-sugandha), supremely sweet to the touch (niratiśaya-sukha-sparśa), of unsurpassed brilliance (niratiśayaujjvalya), and eternally established (nitya-siddha) — are his servants: those, behold, are, through every intervening birth, our great ones — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+உடையார்ந்தஆடையன் கண்டிகையன்உடைநாணினன்*
+புடையார்பொன்னூலினன் பொன்முடியன்மற்றும்பல்கலன்*
+நடையாவுடைத்திருநாரணன் தொண்டர்தொண்டர்கண்டீர்*
+இடையார்பிறப்பிடைதோறு எமக்கு எம்பெருமக்களே.
+
+**IAST-style transliteration**
+
+uṭaiyārntaāṭaiyaṉ kaṇṭikaiyaṉuṭaināṇiṉaṉ*
+puṭaiyārpoṉṉūliṉaṉ poṉmuṭiyaṉmaṟṟumpalkalaṉ*
+naṭaiyāvuṭaittirunāraṇaṉ toṇṭartoṇṭarkaṇṭīr*
+iṭaiyārpiṟappiṭaitōṟu emakku emperumakkaḷē.
+
+**English translation of the pāsuram**
+
+Nārāyaṇa bears exquisite clothing, a neck ornament, a jeweled girdle, a sacred golden thread, golden crown and countless ornaments. Behold, the servants of the servants of this glorious Lord are our great masters through all intervening births.
+
+**English translation of the commentary — Avatārikā**
+
+Those who serve Śrīvaiṣṇavas captivated by the beauty of the Lord’s ornaments are my masters.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The beautifully arranged garment”: the divine waistcloth is worthy of his waist and appears to flower upon it; there are ornaments placed about the neck, a girdle worn at the waist, the sacred thread, the divine crown, and many other ornaments that eternally belong to the wealthy Lord Nārāyaṇa. The servants of his servants are our masters in every unbroken sequence of births. “Pudaiyār”: the region at his sides is filled with the luster cast by his own ornaments.
+</details>
 </details>

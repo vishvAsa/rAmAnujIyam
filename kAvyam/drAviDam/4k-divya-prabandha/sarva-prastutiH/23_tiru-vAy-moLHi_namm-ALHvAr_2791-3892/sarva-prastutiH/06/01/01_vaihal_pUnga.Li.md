@@ -288,4 +288,9 @@ When asked “Should I not inform him these in a poem?”,
 - *vinaiyAttiyEn kAdhal solleer* – The love of tender-hearted is not the same as that of the hard-hearted; inform him my love which is even greater than that of the tender-hearted. parAnguSa nAyaki tells the storks – only due to lack of a messenger he has not arrived yet, if you go and inform him, he will certainly come.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வைகல் பூங்கழிவாய் வந்து மேயும் குருகினங்காள்! செய்கொள் செந்நெலுயர் திருவண்வண்டூருறையும் கைகொள் சக்கரத்து என் கனிவாய்ப் பெருமானைக் கண்டு கைகள் கூப்பிச் சொல்லீர் வினையாட்டியேன் காதன்மையே. Verse. O flock of herons (kuruku) that come and feed [each] day at the flowery backwater! Beholding my Benefactor of the fruit-[red] mouth, who holds the discus in [his] hand, [and] who dwells in Tiruvaṇvaṇṭūr where the red paddy rises high in the tilled fields — fold [your] wings [as hands] and tell [him] the love-longing (kātaṉmai) of me, the ill-fated woman! Commentary. (வைகல் பூங்கழிவாய்) A certain Pirāṭṭi, who had united with and [then] been parted from the Lord, [speaks:] having, by his boundless beauty (niravadhikasaundarya), robbed away all my faculties (sarva-karaṇa) and gone, the Lord [now] forgets me through the boundless lordship (niravadhikaiśvarya) [he enjoys] at Tiruvaṇvaṇṭūr. Beholding him, fold your wings [as] hands and tell [him] — for my sake — the love-longing of me, the ill-fated woman. So she graciously speaks, addressing certain herons (kuruku) — so she says.
+</details>
 </details>

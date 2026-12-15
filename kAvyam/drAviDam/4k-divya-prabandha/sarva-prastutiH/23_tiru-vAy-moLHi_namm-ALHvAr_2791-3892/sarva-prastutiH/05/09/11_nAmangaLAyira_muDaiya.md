@@ -295,4 +295,11 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நாமங்க ளாயிரமுடைய நம்பெருமானடிமேல், சேமங்கொள் தென்குருகூர்ச் சடகோபன் தெரிந்துரைத்த, நாமங்களாயிரத்துள் இவை பத்தும் திருவல்லவாழ், சேமங்கொள் தென்னகர்மேல் செப்புவார் சிறந்தார் பிறந்தே. Verse. Upon the feet of our Benefactor who possesses a thousand names — the thousand names that Caṭakōpaṉ of southern Kurukūr, [who] took [the Lord for his] safe refuge (cēmam), discerned and uttered; of [these] thousand names, these ten, upon Tiruvallavāḻ, the safe-[refuge] southern city — those who recite [them] are, [though] born [in saṃsāra], the most excellent [of all]. Commentary. (நாமங்கள்) Upon the holy feet of him who possesses a thousand names and is renowned as the Lord of all (sarveśvaratvena prasiddha) — [these are] like the thousand sacred names that the Āḻvār, who took [Him for] his protection (rakṣā), discerned and graciously uttered. Among the thousand [verses] that set forth (pratipādaka) [the Lord's] qualities, deeds, and the rest (guṇa-ceṣṭitādi), those able to recite this Tiruvāymoḻi, joining [it] to the southern city [that is] the safe refuge (cēmam) [which is] Tiruvallavāḻ, are, [even while] dwelling in transmigration (saṃsāra), the most excellent of all — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · FIFTH PAT TU · DECADE 10 5.10 — “Piṟantavāṟum” பிறந்தவாறும் வளர்ந்தவாறும் பெரிய பாரதம் Not granted union at Śrīvaramaṅkalanakar, Tirukkuṭantai, or Tiruvallavāḻ, the Āḻvār is utterly melted whenever he contemplates the Lord's wondrous deeds — his birth and growing up, the sports of Kṛṣṇa, the Bhārata war, the churning of the ocean, the striding of the worlds, and the descents of Fish, Boar, and Dwarf. Each contemplation of these marvels (āścarya) enters his very core and consumes his soul, and, too weakened by longing to bear them, he takes the Lord as his refuge (śaraṇa), praying that his enervation be removed and that he be given the strength to hold on and experience Him fully. This decade closes the Fifth Pattu.
+</details>
 </details>

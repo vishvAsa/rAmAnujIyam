@@ -312,4 +312,9 @@ See nampiLLai‘s vyAkyAnam.
 - *urukkum* – This is how emperumAn melted AzhwAr’s heart.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பெய்யும் பூங்குழல் பேய்முலை யுண்ட பிள்ளைத் தேற்றமும், பேர்ந்தோர் சாடிறச் செய்ய பாதமொன் றால் செய்த நின் சிறுச் சேவகமும், நெய்யுண் வார்த்தையுள், அன்னை கோல்கொள்ள நீயுன் தாமரைக் கண்கள் நீர்மல்க, பையவே நிலையும் வந்தென் னெஞ்சை யுருக்குங்களே. Verse. The child-wisdom (piḷḷai-tēṟṟam) [that was in you] when [you,] a child, sucked the breast of the demoness (Pūtanā) of flower-strewn tresses; and your little-hero's-deed (ciṟu-cēvakam) done with one red foot, so that a cart [Śakaṭa], moving, was shattered; and the manner in which, in the matter of the butter-eating, when [your] mother took a rod [to chastise you], you [stood] gently [and cowering], your lotus-eyes brimming with tears — [these all] come and melt my heart! Commentary. (பெய்யும் பூங்குழல்) The savour-knowledge (rasa-jñāna) that was in the child-state (piḷḷaittaṉam) [wherein you] sucked the breast of Pūtanā, [she] of the flowerstrewn tresses; and, above that, the manly deed (āṇpiḷḷaittaṉam) in the prowess (tiṟamai) whereby you kicked, with one red sacred foot, a cart [Śakaṭa] that came rolling through the possession of an asura (asurāveśa); and the manner in which — in the occasion of the report (vārtā-prastāva), “he has stolen butter,” [your] loving (snehinī) mother taking a twig into [her] hand — you, [who are] utterly beautiful (atyantasundara), stood cowering, [crying] “I am being beaten,” so that [your] eyes, like lotusblooms befitting you, brimmed with tears through fear (accam): [these all] came and stood to turn my heart to water — so she says.
+</details>
 </details>

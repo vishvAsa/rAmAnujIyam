@@ -295,4 +295,22 @@ See nampiLLai‘s vyAkyAnam.
 - *en mAdhavanE* – the aspect of emperumAn \[husband of SrI mahAlakshmi\] which won him over me. AzhwAr is saying “SrIman nArAyaNan is my lord”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நாரணன் முழுவேழுலகுக்கும் நாதன் வேதமயன், காரணம் கிரிசை கருமமிவை முதல்வனெந்தை, சீரணங்கமரர் பிறர் பலரும் தொழுதேத்த நின்று, வாரணத்தை மருப்பொசித்த பிரானென் மாதவனே. Verse. Nārāyaṇa, Lord of all the seven worlds, made of the Veda, first cause of the cause, the act, and the effect — my Father; who, while the glorious goddess (Śrī), the immortals, and many others stood worshipping and praising, broke off the tusk of the elephant — He is my Benefactor, my Mādhava. Commentary. (நாரணன்) This establishes (upapādana) the lordship (īśvaratva) set forth [by the word] “the Lord (Īśa).” Being the inner Self of all (sarvāntarātma-bhūta), Lord of all worlds (sarva-lokeśvara), knowable through all the Vedas (sarva-veda-vedya), and the sustaining agent (nirvāhaka) of cause, act, and effect — yet, to become an object of my enjoyment, while Periya-Pirāṭṭi and the never-wearying immortals stood worshipping and praising him, and, his strength thereby increased (saṃvardhita-bala), he broke off the tusk of the elephant — that Benefactor, Mādhava: through him, my people of the seven-times-seven births have become the folk of Keśava — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Nārāyaṇa, Lord of all seven worlds, whose essence is revealed by the Veda, is the first cause of instruments, acts and results, our Father. Celestials of great glory and many others bow and praise Him. The Benefactor who broke the elephant's tusk is my Mādhava.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** [No distinct introductory note is present in the transcript; the following continuous explanation serves this purpose.]
+
+**Vyākhyāna:** He is Master of every world and governs the instrumental means of action, the actions themselves and the outcomes they bring forth. This is the Lord most abundantly proclaimed in the Veda. He graciously descended as Kṛṣṇa, stood to receive the praise and prostrations of the eternally free beings, whose nature is nonmaterial and excellent, and of many others, and performed the great kindness of wrenching off the tusk of the elephant Kuvalayāpīḍa. Thus He rightly bears the name Nārāyaṇa. That Lord, the Consort of Śrī, became attached to me and accepted me as His servant. Some interpret the expression “celestials of great glory” (*cīr aṇaṅku*) as referring specifically to Periya Pirāṭṭiyār, the great divine Consort.
+</details>
 </details>

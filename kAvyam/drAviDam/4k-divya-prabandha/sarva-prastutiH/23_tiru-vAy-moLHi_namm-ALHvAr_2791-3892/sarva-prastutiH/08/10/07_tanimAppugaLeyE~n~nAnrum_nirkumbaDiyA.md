@@ -313,4 +313,11 @@ emperumAn, incarnates with the intent to engage in creation, to have his disting
 “पर ब्रह्म” अने शब्दमुलो विवरिंचिनट्लुगा, भगवानुडु सृष्टि गुरिंचि ध्यानिस्तू तन सर्व कारणत्व गुणान्नि चूपिस्तू सृष्टिंचालने  उद्देश्यंतो अवतरिस्तारु, अतडु प्राधमिक सृष्टिलो भागमुगा मुल्लोकालनु सृष्टिंचाडु; अटुवंटि अत्युन्नत भगवानुडि अति लेत दिव्य पादाल क्रिंद स्थानान्नि पॊंदेकंटे, अतडि गूणालनि कीर्तिस्तू अतडि दासुलुगा उन्न अत्युत्तम भागवतुल संबंधमु नित्यमु कलगालि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தனிமாப்புகழே யெஞ்ஞான்றும் நிற்கும் படியாய்த் தான்தோன்றி முனிமாப் பிரம முதல்வித்தாய் உலகமூன்றும் முளைப்பித்த
+
+தனிமாத் தெய்வத் தளிரடிக்கீழ்ப் புகுதலன்றி யவனடியார் நனிமாக் கலவியின்பமே நாளும் வாய்க்க நங்கட்கே. Verse. Save entering beneath the tender feet of the solitary great Deity — who, self-manifest so that his matchless great glory abides forever, and as the contemplating great Brahman [became] the primal seed, made the three worlds sprout forth — may the deep, great bliss of union with his devotees be ours to gain, day by day! Commentary. (தனிமாப் புகழே) Now that the experience of the Lord (bhagavad-anubhava) that nourishes (vardhaka) the servitude to the devotees (bhāgavata-śeṣatva) which I have gained and am experiencing here, this very moment, has also been attained here — I need no [other] experience of the Lord that would be an obstacle (virodhi) to this. May the happiness of union with the devotees (bhāgavata-saṃśleṣa-sukha), nourished by the experience of the Lord that nourishes this (vardhakabhagavad-anubhava-saṃvardhita), be ours day by day! — so he says.
+</details>
 </details>

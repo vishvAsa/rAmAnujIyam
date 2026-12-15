@@ -244,4 +244,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thiru aruL aRigilEn* – This is not an act in true knowledge; would one not stop at proper limit when acting per true knowledge? Love will destroy all rules.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அறிகிலேன் தன்னுள் அனைத்துலகும் நிற்க நெறிமையால் தானும் அவற்றுள் நிற்கும் பிரான் வெறிகமழ் சோலைத் தென்காட்கரை யென்னப்பன் சிறிய வென்னாருயிருண்ட திருவருளே. Verse. I cannot fathom it — the sacred grace (tiru-aruḷ) by which he, the Lord in whom all the worlds abide, [and] who himself by [his own] method (neṟimai) abides within them, devoured this little dear life of mine — my Father of southern Kāṭkarai of fragrance-wafting groves. Commentary. (அறிகிலேன்) "When he is thus ardently attached (abhiniviṣṭa) in your regard, is there any harm?" [If it be asked:] When ardently attached (abhiniviṣṭa), should it not suffice for him to consort and deal [with me] without transgressing due bounds (neṟi kēḍāmai), as he consorts and deals with his other dependents (āśrita)? Must he enjoy (bhoga) me and deal [with me] in a way that oversteps [all] bounds? I can see no end to this ardent attachment (abhiniveśa) — so he says.
+</details>
 </details>

@@ -281,6 +281,33 @@ title = "०३ प्रधान-प्रतितन्त्राधिक
 (सा।सं।) -स्तत्प्रतिपाद्यं सङ्गृह्णाति ।
 </details>
 
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**III. Pradhāna-pratitantrādhikāra — The Principal Distinctive Doctrine**
+
+**[Reading restored from context]**
+
+> By the fixed relations beginning with being supported by Him, this universe is the body of the First Cause; in its existence, continuance, activity, and fruits it is dependent upon Him. One who sees the universe in this way, beholding the Lord as though in the mirror of the *vyāpaka-mantra*, penetrates the true intention of the profound, uncreated words of the Veda.
+
+**Introduction**
+
+In the preceding sections it was stated that the highest purport of Vedānta is the sacred *Rahasya-traya*. The three secrets gather together and indicate, in a concise form, the essential meanings of the principles to be known. In the present chapter the author establishes which principle is uniquely and principally distinctive of our doctrine and is therefore called the **principal pratitantra**, the chief doctrine peculiar to this system. He graciously gathers that teaching into a single verse.
+
+The distinctive doctrine is this: all sentient and insentient reality is the body of the Lord of all, and the Lord of all is its indwelling Self. Just as our own self is the self of our body, Viśveśvara is the Self of the entire universe. If this doctrine is not admitted, the remaining positions of our system do not stand coherently; and without it many passages of revelation cannot be reconciled in their primary sense.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**III. प्रधान-प्रतितन्त्राधिकार — मुख्य असाधारण सिद्धान्त**
+
+**[प्रसंग से पाठ पुनःस्थापित]**
+
+> आश्रितता आदि नियत सम्बन्धों के कारण यह सम्पूर्ण विश्व आदिकारण परमपुरुष का शरीर है; और इसकी सत्ता, स्थिति, प्रवृत्ति तथा फल—सब उसी पर आश्रित हैं। जो साधक व्यापक-मन्त्ररूपी दर्पण में भगवान् के भीतर विश्व को इस प्रकार देखता है, वह गम्भीर, अपौरुषेय वेदवाक्यों के यथार्थ अभिप्राय में प्रवेश करता है।
+
+**भूमिका**
+
+पूर्ववर्ती प्रकरणों में कहा गया कि वेदान्त का परम तात्पर्य पवित्र **रहस्यत्रय** में निहित है। ये तीन रहस्य ज्ञातव्य तत्त्वों के प्रधान अर्थों को संक्षेप में एकत्र करके सूचित करते हैं। अब यह स्थापित करना है कि हमारे सिद्धान्त के लिए कौन-सा तत्त्व विशिष्ट और प्रधान है, जिसे **प्रधान प्रतितन्त्र** कहा जा सकता है। आचार्य उसी प्रधान तत्त्व को एक श्लोक में संक्षेप से अनुगृहीत करते हैं।
+</details>
 </details>
 
 ## शरीरात्म-भाव-स्तुतिः
@@ -599,6 +626,94 @@ y que tienen el significado más profundo.
 इप्पडि ऎप्पॊऴुदुम् आधेयं विधेयं शेषमॆऩ्ऱदाले ऎऩ् सॊल्लिऱ्ऱायिऱ्ऱॆऩ्ऩ, अदै विवरिक्किऱार्.  
 सत्तेत्यादियाल् सत्ता = स्वरूप
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The verse is therefore to be understood word by word. **“This universe”** means the totality of sentient and insentient beings, and thus includes both *vibhūtis*, the eternal realm and the realm of divine play. **“By rules beginning with ādheyatva”** indicates three relations. *Ādheyatva* is the condition of having the Supreme Self as one’s principal support. *Niyāmyatva* is the condition of having Him as one’s principal controller. *Śeṣatva* is the condition of existing solely for His purpose, with no independent purpose of one’s own. By these and related relations the whole universe is the body of the Supreme Person, the primal cause of the world.
+
+The second half says that in **existence (*sattā*)**, **continuance or stability (*sthema/sthiti*)**, **effort or activity (*prayatna/pravṛtti*)**, and **fruits (*phala*)**—such as experience, liberation, and the results appropriate to each being—the entire universe is dependent upon Bhagavān. That is to say: the individual is His body, He is the individual’s Self, and the individual’s nature, continuance, activity, and attained fruits are all under His sovereignty.
+
+The expression **“seen in the mirror of the vyāpaka-mantra”** refers to the *mūla-mantra*. It is called the *vyāpaka*, “all-pervading,” mantra because the relation of body and indwelling Self, the relation of *śeṣa* and *śeṣin*, and the Lord’s all-pervasiveness are taught in it. Just as an object is seen plainly in a mirror, these meanings are seen clearly in that mantra. One who sees the six auspicious qualities and the Supreme Self in this manner grasps the true intention of the profound and beginningless, authorless Vedic speech.
+
+The Vedas are called **profound** because their intended meaning cannot be grasped by those of little learning or by those who lack the proper tradition; they are called **uncreated speech** because they have no human composer and are beginningless. The correct “movement of mind” or intention of those Vedic statements is their principal purport: body-words ultimately extend to the indwelling Self who possesses those bodies.
+
+This principal doctrine must first be known. Only when it is known does the whole teaching become clear. Only then can one understand one’s own nature, continuance, and activity; only then the supreme human end; only then the means of attaining that end; only then the nature of the Brahman who is to be attained; only then the distinctive import of Viśiṣṭādvaita; and only then can the Vedic texts be understood in mutual harmony. For this reason it is the **principal** and **chief pratitantra** of our system.
+
+Other schools, not having correctly grasped this intention from the Vedic sentences, did not arrive at their proper primary meaning. This is why the Veda is described here as profound and uncreated.
+
+The traditional definition of a body is: **that substance which, while existing solely for the purpose of a conscious being and not for an independent purpose of its own, is supported, controlled, and enjoyed by that conscious being, is his body.** Hence being supported by a conscious principle, being controlled by it, and being for its enjoyment or purpose are the marks of bodyhood. Since all three belong to the world in relation to the Lord who is its primal cause, the entire world is the body of the Lord of the universe, and He is the Self of all of it.
+
+This body–Self relation between the world and Īśvara is taught repeatedly in the seventh *brāhmaṇa* of the fifth chapter of the Bṛhadāraṇyaka Upaniṣad. There are many further scriptural authorities. The Bhagavad-gītā 11.13 says, in substance, that Arjuna beheld the entire universe, divided in many ways, gathered in one region of the body of the God of gods. Smṛti says, “Having resolved, from His own body …”; the Viṣṇu Purāṇa and other texts declare, “the entire world is Your body,” “whatever exists is the body of Viṣṇu,” “all these are His form,” and “all this is indeed the body of Hari.”
+
+Thus, when it is said, **“This universe is dependent on Him in existence, continuance, activity, and fruits,”** it means that all these are dependent upon the Lord’s nature and will. The acquisition of existence by all sentient and insentient entities depends upon the Supreme Self; their continuance, their activities, and their results likewise depend upon Him. Every worldly enjoyment of the sentient being, attainment of the supreme Brahman-world, kaivalya, and liberation—all are under the Supreme Self.
+
+To have one’s existence, continuance, and activity dependent upon the Lord’s very nature is *ādheyatva*. To exist, through His will, only for Him is *śeṣatva*. Because the universe is Bhagavān’s body, its existence, continuance, activity, and so on are dependent upon Him. Conversely, because those are dependent upon Him, relations such as being supported, governed, and existing as His *śeṣa* necessarily apply to the universe. Therefore the entire universe is His body, and He is the Self of all. This is the principal doctrinal conclusion.
+
+Scripture, Smṛti, Itihāsa, and Purāṇa provide many authorities for this teaching. The question may nevertheless arise: without bringing in other śāstras, where is this distinctive doctrine manifested in the very “secrets” that are held to be the essence of śāstra? The answer is that these meanings are taught with great clarity in the *mūla-mantra*. Hence the phrase **“seen in the mirror of the vyāpaka-mantra.”** The word “mirror” is used because the doctrine appears there as distinctly as an image in a polished mirror.
+
+A subtle object becomes clear with the aid of a magnifying mirror; similarly the doctrine of the Supreme Self that is presented more subtly in many Vedic passages appears with exceptional clarity in the *vyāpaka-mantra*. By the strength of this distinctive doctrine our teachers assign the primary meaning to the Vedic texts that teach difference, non-difference, and the passages that reconcile the two, and thereby demonstrate their mutual consistency. Other systems, supposing these texts to conflict with one another and then resorting to secondary or figurative meanings in order to reconcile them, end up assigning unintended meanings to revelation.
+
+Accordingly, our central teaching is this: every sentient and insentient entity in all worlds is His body, and the Lord, as the indwelling One, is their Self. Their nature, continuance, and activity arise under Him. Consequently words that primarily denote bodies extend, through the inseparable body–Self relation, to the Supreme Self who possesses those bodies.
+
+The **difference-texts** declare the distinction between the individual self and the Supreme Self—for example, “two birds, inseparable companions,” “the knower and the non-knower, the ruler and the ruled,” and passages speaking of the enjoyer, the enjoyed, and the impeller. The **non-difference texts** refer to the indwelling Self qualified by His body, such as “Existence alone, dear one, was this in the beginning” and “all this indeed is Brahman.” The **reconciling texts** explicitly supply the body–Self relation, such as “whose body is the earth,” “whose body is the self,” and “all this has That as its Self.”
+
+Therefore each word in the world, when it denotes a thing that is the Lord’s body, can ultimately signify the Supreme Self as the indwelling possessor of that body.
+
+**How the teaching is contained in the Mūla-mantra**
+
+How are all these distinctive meanings taught in the *mūla-mantra*?
+
+From the word **Nārāyaṇa**, understood through the compound-analysis *nārāṇām ayanam*—“the ground or abode of the *nārās*”—He is established as the support of all eternal entities and, by implication, of the world as a whole. The *praṇava* contains *a*, *u*, and *m*. The word **namaḥ**, when analysed as *na* + *maḥ*, teaches “not for me.” The sense is that the individual self, denoted by *ma*, belongs exclusively to Viṣṇu, denoted principally by *a*, and does not belong to itself. This reveals *śeṣatva* and shows that the very attainment of the self’s nature is from the Supreme Self.
+
+Taken both as an undivided word and in analysed form, **namaḥ** rejects independent self-ownership and autonomy. This teaches *niyāmyatva*, being governed by Him. From the derivation *nārāṇām ayanam* in **Nārāyaṇa**, He is also understood as the one in whom all beings rest and by whom they are sustained. Further, the dative **Nārāyaṇāya** teaches that every form of *kaiṅkarya* is for Nārāyaṇa alone. By the construction “not for me, but for Nārāyaṇa,” even one’s activities and their fruits are seen to be under the Lord. Thus all the stated relations are manifested in the *mūla-mantra*.
+
+By saying “vyāpaka-mantra,” the text may also include the eight-syllabled mantra and the other pervasive mantras such as the Viṣṇu and Vāsudeva mantras. In the present context the required mantra is the Aṣṭākṣara, and hence that is the one principally intended. Yet in the other pervasive mantras also, since the Lord of all abides as the inner ruler of everything, His lordship over all is clearly expressed. This may be another reason why the revered Ācārya uses the generic expression *vyāpaka* here.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+वह विशिष्ट सिद्धान्त यह है कि समस्त चेतन और अचेतन तत्त्व सर्वेश्वर का शरीर हैं और सर्वेश्वर उन सबका अन्तर्यामी आत्मा है। जैसे हमारे शरीर का आत्मा हमारा जीवात्मा है, वैसे ही समस्त विश्व का आत्मा विश्वेश्वर है। यदि इस सिद्धान्त को न माना जाए तो हमारे दर्शन के अन्य तत्त्व परस्पर संगत नहीं रह सकते; और अनेक श्रुतिवाक्यों का मुख्यार्थ भी सामञ्जस्यपूर्वक नहीं बैठता।
+
+अतः श्लोक के पदों का क्रमशः अर्थ समझना चाहिए। **“यह विश्व”** से समस्त चेतन-अचेतन समुदाय अभिप्रेत है; इससे लीला-विभूति और नित्य-विभूति दोनों समाविष्ट हैं। **“आधेयत्व आदि नियमों से”**—इसमें तीन प्रधान सम्बन्ध आते हैं। *आधेयत्व* का अर्थ है परमात्मा को अपना मुख्य आधार मानकर उसी पर आश्रित होना। *नियाम्यत्व* का अर्थ है उसी को अपना परम नियन्ता मानना। *शेषत्व* का अर्थ है केवल उसी के प्रयोजन के लिए रहना, अपने लिए किसी स्वतन्त्र प्रयोजन का न होना। इन तथा इनके समान सम्बन्धों के कारण सम्पूर्ण विश्व जगत् के आदिकारण परमपुरुष का शरीर है।
+
+आगे कहा गया है कि **सत्ता**, **स्थिति**, **प्रयत्न अथवा प्रवृत्ति**, और **फल**—भोग, मोक्ष तथा प्रत्येक जीव को मिलने वाले अन्य फलों सहित—इन सबमें पूरा विश्व भगवान् के अधीन है। अर्थात् जीव भगवान् का शरीर है, भगवान् उसका आत्मा है, और जीव का स्वरूप, स्थिति, प्रवृत्ति तथा उसे प्राप्त होने वाले फल सभी भगवान् के अधीन हैं।
+
+**“व्यापक-मन्त्ररूपी दर्पण में दृष्ट”** से मूलमन्त्र अभिप्रेत है। उसे *व्यापक-मन्त्र* इसलिए कहा जाता है कि उसमें शरीर-शरीरी-भाव, शेष-शेषि-भाव और भगवान् का सर्वव्यापकत्व प्रतिपादित है। जैसे दर्पण में वस्तु स्पष्ट दिखाई देती है, वैसे ही ये सिद्धान्त उस मन्त्र में प्रत्यक्ष रूप से दीखते हैं। जो साधक भगवान् में इन अर्थों और उनके दिव्य गुणों को देखता है, वह गम्भीर और अनादि अपौरुषेय वेदवाणी के वास्तविक तात्पर्य को ग्रहण करता है।
+
+वेद को **गम्भीर** इसलिए कहा गया है कि अल्पश्रुत अथवा परम्परा से रहित व्यक्ति उसके अभिप्राय को सहज नहीं समझ सकता। उसे **अकृतक वाणी** इसलिए कहा गया है कि उसका कोई मानवीय कर्ता नहीं, वह अनादि है। उन वेदवाक्यों की यथार्थ चित्तवृत्ति अर्थात् मुख्य तात्पर्य यह है कि शरीरवाचक शब्द अन्ततः उस शरीरी परमात्मा तक पहुँचते हैं जो उन शरीरों का अन्तर्यामी है।
+
+इस प्रधान सिद्धान्त को सबसे पहले जानना आवश्यक है। इसे जानने पर ही समस्त विषय स्पष्ट होते हैं। तभी अपने स्वरूप, स्थिति और प्रवृत्ति का ज्ञान होता है; तभी परम पुरुषार्थ का बोध होता है; तभी उसके साधन का ज्ञान होता है; तभी प्राप्तव्य परब्रह्म का स्वरूप जाना जाता है; तभी विशिष्टाद्वैत का विशिष्ट तात्पर्य प्रकट होता है; और तभी सभी श्रुतियों का परस्पर सामञ्जस्य समझ में आता है। इसलिए यही हमारे लिए प्रधान और मुख्य **प्रतितन्त्र** है।
+
+अन्य मतों ने वेदवाक्यों से इस तात्पर्य को ठीक प्रकार ग्रहण नहीं किया; इसलिए उन्हें उनका यथार्थ मुख्यार्थ प्राप्त नहीं हुआ। इसी कारण यहाँ वेदवाणी को “गम्भीर” और “अकृतक” कहा गया है।
+
+शरीर की परम्परागत परिभाषा यह है: **जो द्रव्य किसी चेतन सत्ता के अपने प्रयोजन के लिए ही रहे, जिसका स्वतन्त्र प्रयोजन न हो, और जो उसी चेतन सत्ता द्वारा धारण, नियन्त्रित तथा भोग्य हो—वह उसका शरीर है।** अतः किसी चेतन से धारण किया जाना, उससे नियन्त्रित होना और उसके प्रयोजन अथवा भोग के लिए रहना—ये शरीरत्व के लक्षण हैं। ये तीनों सम्बन्ध सम्पूर्ण जगत् में आदिकारण जगदीश्वर के प्रति पाए जाते हैं; इसलिए पूरा जगत् उनका शरीर है और वे सबके आत्मा हैं।
+
+जगत् और ईश्वर का यह शरीर-शरीरी-भाव बृहदारण्यक उपनिषद् के पञ्चम अध्याय के अन्तर्यामि-प्रकरण में अनेक प्रकार से प्रतिपादित है। इसके अतिरिक्त भी बहुत से प्रमाण हैं। भगवद्गीता 11.13 में अर्जुन द्वारा सम्पूर्ण विश्व को अनेक रूपों में विभक्त होकर देवदेव के शरीर के एक देश में देखा जाना कहा गया है। स्मृति में “अपने शरीर से संकल्प करके…” जैसे वचन हैं; विष्णुपुराणादि ग्रन्थों में “समस्त जगत् आपका शरीर है,” “जो कुछ है वह विष्णु का शरीर है,” “वे सब उसी का वपु हैं,” तथा “यह सब हरि का शरीर है” जैसे अनेक प्रमाण मिलते हैं।
+
+अतः **“यह विश्व सत्ता, स्थिति, प्रयत्न और फल में उसी के अधीन है”** का अर्थ है कि ये सब भगवान् के स्वरूप और संकल्प पर आश्रित हैं। समस्त चेतन-अचेतन पदार्थों का स्वरूपलाभ परमात्मा से है; उनकी स्थिति, उनकी प्रवृत्ति और उनके फल भी उन्हीं के अधीन हैं। जीव के समस्त ऐहिक भोग, परब्रह्मलोक की प्राप्ति, कैवल्य और मोक्ष—सब परमात्मा के अधीन हैं।
+
+भगवान् के स्वरूप पर अपनी सत्ता, स्थिति और प्रवृत्ति की निर्भरता को *आधेयत्व* कहते हैं। उनके संकल्प द्वारा केवल उन्हीं के प्रयोजन के लिए रहना *शेषत्व* है। जगत् भगवान् का शरीर है, इसलिए उसकी सत्ता, स्थिति, प्रवृत्ति आदि उन्हीं के अधीन हैं। अथवा, क्योंकि ये सब उन्हीं के अधीन हैं, इसलिए जगत् पर आधेयत्व, नियाम्यत्व और शेषत्व जैसे सम्बन्ध सिद्ध होते हैं। अतः सम्पूर्ण जगत् उनका शरीर है और वे सबके आत्मा हैं—यही मुख्य सिद्धान्त है।
+
+इस मत के लिए श्रुति, स्मृति, इतिहास और पुराणों में अनेक प्रमाण हैं। फिर भी प्रश्न हो सकता है कि अन्य शास्त्रों को एक ओर रखकर, शास्त्र-सार माने गए रहस्यत्रय में यह प्रतितन्त्र कहाँ स्पष्ट होता है? उत्तर यह है कि मूलमन्त्र में यह सिद्धान्त अत्यन्त स्पष्ट रूप से प्रतिपादित है। इसी हेतु कहा गया—**“व्यापक-मन्त्ररूपी दर्पण में दृष्ट।”** “दर्पण” शब्द इसलिए आया है कि ये अर्थ उसमें वैसे ही स्पष्ट दिखाई देते हैं जैसे स्वच्छ दर्पण में प्रतिबिम्ब।
+
+जिस प्रकार सूक्ष्म वस्तु आवर्धक दर्पण से अधिक स्पष्ट होती है, उसी प्रकार अनेक श्रुतियों में कुछ सूक्ष्म रूप से प्रतिपादित परमात्म-तत्त्व व्यापक-मन्त्र में अत्यन्त स्पष्ट हो जाता है। अपने प्रतितन्त्र की शक्ति से हमारे आचार्य भेदश्रुतियों, अभेदश्रुतियों और उन दोनों का समन्वय करने वाली घटकश्रुतियों—तीनों को मुख्यार्थ में लेकर उनका परस्पर सामञ्जस्य दिखाते हैं। अन्य सिद्धान्त जब उन्हें परस्पर विरोधी मानकर सामञ्जस्य के लिए लाक्षणिक अर्थ ग्रहण करते हैं, तब श्रुतियों में अनभिप्रेत अर्थ आरोपित कर बैठते हैं।
+
+अतः हमारा मुख्य सिद्धान्त यह है: सभी लोकों में स्थित प्रत्येक चेतन और अचेतन सत्ता भगवान् का शरीर है और भगवान्, शरीरी होकर, उसका अन्तर्यामी आत्मा हैं। सबका स्वरूप, स्थिति और प्रवृत्ति उन्हीं के अधीन है। इसलिए शरीरवाचक प्रत्येक शब्द, उस शरीर के साथ अविनाभाव से जुड़े हुए उसके अन्तर्यामी परमात्मा तक भी पहुँचता है।
+
+**भेदश्रुतियाँ** जीव और परमात्मा का भेद बताती हैं—जैसे “दो सुपर्ण, परस्पर संयुक्त,” “ज्ञ और अज्ञ, ईश और अनीश,” तथा भोक्ता, भोग्य और प्रेरक का भेद बताने वाले वचन। **अभेदश्रुतियाँ** शरीरविशिष्ट शरीरी को बताती हैं—जैसे “हे सोम्य, प्रारम्भ में यह केवल सत् था” तथा “यह सब निश्चय ही ब्रह्म है।” **घटकश्रुतियाँ** दोनों का सम्बन्ध स्पष्ट करती हैं—जैसे “जिसकी पृथ्वी शरीर है,” “जिसका आत्मा शरीर है,” तथा “यह सम्पूर्ण जगत् उसी को आत्मा रूप से धारण करता है।”
+
+इसीलिए जगत् का प्रत्येक शब्द, जिस वस्तु को प्रत्यक्षतः कहता है वह भगवान् का शरीर होने से, अन्ततः उसके अन्तर्यामी परमात्मा को भी सूचित कर सकता है।
+
+**मूलमन्त्र में इस सिद्धान्त का प्रतिपादन**
+
+अब प्रश्न है कि ये सभी प्रतितन्त्रार्थ मूलमन्त्र में कहाँ और कैसे प्रकट होते हैं।
+
+**नारायण** पद को *नाराणाम् अयनम्*—“नारों का आश्रय”—रूप षष्ठी-तत्पुरुष से ग्रहण करने पर वे समस्त नित्य पदार्थों के आधार सिद्ध होते हैं; और उसी से जगत् का आधेयत्व ज्ञात होता है। प्रणव में *अकार, उकार, मकार* हैं। **नमः** पद को *न + मः* रूप में विभाजित करके समझने पर “मेरे लिए नहीं” का अर्थ प्रकट होता है। मकारवाच्य जीव, अकारवाच्य विष्णु के लिए ही है, अपने लिए नहीं। इससे *शेषत्व* प्रकट होता है और यह भी ज्ञात होता है कि आत्मा का स्वरूपलाभ परमात्मा से ही है।
+
+**नमः** को अखण्ड और सखण्ड दोनों प्रकार से लेने पर आत्मा की स्वतन्त्रता का निषेध होता है; इससे *नियाम्यत्व* सिद्ध होता है। **नारायण** पद में *नाराणाम् अयनम्* व्युत्पत्ति से वे सभी के आश्रय और धारक ज्ञात होते हैं। फिर **नारायणाय** की चतुर्थी यह बताती है कि सभी प्रकार का कैङ्कर्य केवल नारायण के लिए है। “मेरे लिए नहीं, नारायण के लिए”—इस योजना से जीव की प्रवृत्ति और उसके फल भी भगवान् के अधीन सिद्ध होते हैं। इस प्रकार ऊपर कहे गए सभी भाव मूलमन्त्र में प्रकट हैं।
+
+“व्यापक-मन्त्र” पद से अष्टाक्षर के साथ विष्णु और वासुदेव आदि व्यापक मन्त्रों का भी सामान्यतः स्मरण हो सकता है। किन्तु इस प्रकरण में अपेक्षित मन्त्र अष्टाक्षर ही है, इसलिए वही प्रधान अभिप्रेत है। तथापि अन्य व्यापक मन्त्रों में भी सर्वेश्वर सबमें अन्तर्यामी रूप से स्थित हैं और इसलिए सब पर उनका स्वामित्व स्पष्ट है। सम्भवतः इसी कारण आचार्य ने यहाँ सामान्य “व्यापक” शब्द का प्रयोग किया है।
+</details>
 </details>
 
 ## प्रतितन्त्रत्वम्
@@ -755,6 +870,41 @@ exclusivo de todos los demás.
 पॊरुळऱियमुडियाद अकृतक गिराम् = ऒरुवराल् इयऱ्ऱप्पडामल् अनादिया
 युळ्ळ सॊऱ्कळिऩ् (वेदङ्गळिऩ्) चित्तवृत्तिम् = मऩ निलैयै - करुत्तै
 गाइते = आऴ्न्दु अऱिगिऱाऩ्.
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**The Section on the Principal Distinctive Doctrine (*Pradhāna-pratitantrādhikāra*)**
+
+Salutations to Śrī.
+
+Salutations to Śrī Rāmānuja.
+
+Salutations to Śrī Nigamānta Mahādeśika.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Explanation of the word *pratitantra***
+
+For the sake of making the principles easy to understand, the teaching is now set out in the form of questions and answers.
+
+**1. What is a pratitantra?**  
+It is a meaning or doctrinal position that is distinctive of one’s own system and is not accepted in that same form by the other systems.
+
+For a doctrine to deserve the name **principal pratitantra** in the full sense, it should provide three kinds of service: (1) by means of it, apparently differing Vedic passages must be capable of receiving harmonious meanings without mutual contradiction; (2) it must give complete support to one’s own system; and (3) it must serve to refute opposed systems. The chapter-summary establishes the first of these points, while the subsequent discussion also establishes the remaining ones.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**“प्रतितन्त्र” शब्द का अर्थ**
+
+तत्त्वों को सबके लिए सरल बनाने के उद्देश्य से आगे कुछ विषय प्रश्नोत्तर रूप में बताए जाते हैं।
+
+**1. प्रतितन्त्र क्या है?**  
+ऐसा अर्थ अथवा सिद्धान्त जो अन्य सिद्धान्तियों द्वारा उसी रूप में स्वीकार न किया जाए और जो अपने ही दर्शन का विशेष, असाधारण मत हो।
+
+किसी सिद्धान्त को यथार्थ अर्थ में **प्रधान प्रतितन्त्र** कहने के लिए उससे तीन प्रकार का उपकार होना चाहिए: (1) उसके द्वारा श्रुतिवाक्यों को परस्पर विरोधरहित, सामञ्जस्यपूर्ण अर्थ दिया जा सके; (2) वह अपने सिद्धान्त की पूर्ण स्थापना करे; और (3) विरोधी मतों के निरसन में सहायक हो। अधिकार-संग्रह में प्रथम पक्ष और आगे की विवेचना में शेष पक्ष भी सिद्ध किए जाते हैं।
 </details>
 </details>
 
@@ -997,6 +1147,128 @@ como su alma más interna).
 ऎप्पोदुम् धारकऩ् (आदारम्) ऎप्पोदुम् नियन्ता.  
 (नियमिक्किऱवऩ्) ऎप्पो
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Beginning with dependence as the supported ...
+
+**Sāraprakāśikā**
+
+The three mysteries have now been declared the highest essence because they clearly illuminate reality, means, and human goal. The distinctive nature of these topics is presented sequentially through twenty-nine sections. Of these, the first eight explain the nature of the person eligible for *prapatti*. Then two sections deal with *bharanyāsa* together with its ancillary elements. The next ten treat the result. After those teachings, four sections stabilize the meanings already taught. Then three sections each connect the words and sentences of the three mysteries. Finally two sections teach the duties of the ācārya who communicates such meanings and the duties of the disciple.
+
+Even among the sections dealing with the eligible person, the first four primarily teach the realities necessary for understanding the eligible person's nature. The first of these is based on the principle: if the soul desires true existence, it should always understand the Lord's ownership and its own natural condition. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Having established that among the meanings of the highest essence, the three mysteries, the first matter to be known is the distinctive doctrine, the author begins another section to show that the body-self relation between the Lord and those ruled by him is precisely the principal distinctive doctrine. **[Text cut in transcript.]**
+
+**Mūlam**
+
+... of the primal Cause, the body ...
+
+**Sāraprakāśikā**
+
+Because, as stated in “If one knows Brahman as existing, then they know him as truly existing,” knowledge of the relation is the ground for meaningful discourse about true existence, and because the *śeṣa-śeṣin* relation determines the nature of the dependent thing, the author summarizes the section whose subject is the body-body-owner relation that embodies this dependence. The verse beginning “through the laws of dependence ...” has the following sense: “Seeing that this universe, in its existence, continuance, activity, and fruit, depends upon him, and that by the rules beginning with being supported it is the body of the primordial Cause, one's mental activity penetrates the intent of the profound, uncreated words of the Veda, when Bhagavān is seen as an all-revealing mirror.”
+
+“Through the rules beginning with being supported” means through three principles: being supported, being controlled, and existing as *śeṣa*. “Of the primal Cause” means of him who is recognized as the cause even of Brahmā, Śiva, and the other secondary causes; the universe is spoken of as his body.
+
+This leads to a definition: “That substance, in whatever state it exists, which for as long as it exists is supported by a particular conscious being, is in that state the body of that conscious being.” If one merely says “supported,” an axe and similar instruments would be included, because they too are held. To exclude them, the condition “for as long as it exists” is added. If that alone were said, an eternal substance that is a body in one condition but remains existent in another condition after the body-state has ceased could be improperly excluded; therefore “in whatever state” is added. “Substance” excludes qualities and actions. If only this much were said, a body supported by one conscious being could become the body of everyone; therefore “of which conscious being” is added. If even this were said without more, the *dharma-bhūta-jñāna* of the self could be included; to exclude it, the term “conscious being” must be understood as the substantive self qualified by consciousness.
+
+Since the word “conscious being” denotes the self as qualified by sentience, an apparent circularity involving knowledge as its own support does not arise; knowledge is not supported by knowledge in the relevant sense. To exclude generated objects that are merely temporarily held and then destroyed, the definition intends support of such a kind that the thing cannot naturally exist apart from that support. If one says that “being supported” means having existence, continuance, and activity dependent upon the nature of the supporter, this threatens to collapse the definition of support into that of control, because both would ultimately be dependence upon the conscious being. Yet the distinction can be preserved by treating the knowledge that defines the supporter merely as what delimits the support relation, while control is specifically dependent upon volition.
+
+An objection arises regarding yogins such as Saubhari, who operate many bodies although the self is atomic and located in only one body. If consciousness is not itself the delimiter, how can the other bodies be his? The answer is that a yogin's *dharma-bhūta-jñāna* pervades the other bodies and connects the yogin with them; therefore they too can be bodies. Another objection asks how knowledge can function where the self is not spatially present. The same reasoning by which knowledge's operation beyond the atomic self is explained applies here. For bodyhood, what matters is the kind of support relevant to that relation, and in that specific relation knowledge may function as delimiter.
+
+Otherwise an unconscious thing that supports another unconscious thing would either itself become a body improperly or bodyhood would fail where it should apply. There is no scriptural proof that *dharma-bhūta-jñāna* itself is a body of its self. Even if pots and other objects support qualities such as color, their own nature itself explains that support and no additional delimiter is required. Thus no over-extension occurs. Enough of this elaboration.
+
+A second definition is: “That substance, in whatever state, which for as long as it exists is by its nature to be controlled by a particular conscious being, is in that state the body of that conscious being.” Here again “conscious being” means the self qualified by consciousness. Hence there is no over-extension to the self's *dharma-bhūta-jñāna*, because that knowledge is not controlled by the self in exactly the same intrinsic way relevant to this definition. The objection that the qualifying term would then be redundant is answered by distinguishing control of the substantive from control of modes of knowledge. The control relevant here is the soul's direction of knowledge toward what is useful for mokṣa and away from what is useless, in accordance with statements such as “What shall I do with that by which I do not become immortal?” “That is action which does not bind,” “That is knowledge which liberates,” “Other action is only toil,” and “One should take the most essential śāstra.”
+
+Thus the soul controls its knowledge by directing it away from non-liberative subjects and toward liberative meanings. In such a case the controlled thing is knowledge qualified by a particular state, while the controller is the self qualified by a state of volition arising after awareness of the relevant scriptural authorities. The general rule that controller and controlled must be distinct does not fail, because the controlling qualification is the volitional state, analogous to childhood and other states delimiting a person. Thus the controlling relation pertains to the self as qualified by volition, and the controlled relation to knowledge as qualified by its corresponding orientation. There is therefore no contradiction.
+
+The same principle applies to Saubhari's additional bodies: mere atomic consciousness does not itself possess the power to control all of them, but the expanded *dharma-bhūta-jñāna* supplies the relevant connection. “Substance” again excludes actions and qualities. “For as long as it exists, it is incapable of being without relation” excludes a body, senses, breath, axe, and similar things that may be connected only temporarily. Someone may object that breath and senses, once the body begins, remain connected until death and thus seem to satisfy the condition. But senses arise from sāttvika ahaṅkāra before the gross elements are fully formed, and prāṇa as a form of vāyu also precedes the embodied relation; no evidence establishes relation to this particular soul at those earlier stages. After liberation, abandoned senses remain in the cosmic process and eventually dissolve along with the subtle elements. Therefore they are not incapable of existence apart from relation throughout their full existence.
+
+“In whatever state” also excludes cases in which a substance is connected in one condition but not in another. The term is not merely for avoiding impossibility: relative to Bhagavān, all substances in all their states are established by śruti as his body, including eternal entities; thus the definition is possible and “in whatever state” is required to avoid under-extension. “To be controlled” excludes things such as diseases, medicines, and other factors that may affect bodies but are not themselves controlled as bodies. The precise functional range of a body's controllability must be determined from scripture, inference, and observed concomitance. A human body is not controlled so as to perform the functions of a bird-body; nor does Bhagavān transform a conscious being, which is his body, into prakṛti or time; nor is prakṛti or time controlled so as to become volitional. Thus bodyhood involves regulation within the appropriate class of functions.
+
+This also removes the objection that stone and wood could not be bodies because no control is visible. The specific control present there is extremely subtle and not accessible to ordinary perception. One cannot argue that what is unseen is impossible; lack of perceptibility only removes perceptual proof, not the possibility established by other pramāṇas. Scripture teaches a concealed power in apparently inert forms, and this allows even pots and similar objects to be treated as related to the Lord in ways that make prayers for their liberation meaningful. Where disease obstructs control even in a body normally capable of it, the word “by nature” in the definition prevents under-extension: the natural capacity for control remains though temporarily obstructed. Likewise Bhagavān's being voluntarily controllable by his devotees does not make him a body, because that controllability is not a natural mode of dependence.
+
+A third definition is: “That substance, in whatever state, which for as long as it exists is incapable of not being a *śeṣa* of a particular conscious being, is in that state his body.” “Incapable of not being *śeṣa*” excludes servants and dependents who may become *śeṣa* of another by gift or other convention. The negative formulation also excludes the objection that a body, though serving other purposes through its own acts, would cease to be an intrinsic *śeṣa* of its owner.
+
+A fourth equivalent formulation is: “That substance, in whatever state, which is an inseparably established qualifier of a conscious being, is his body.” If one said only “qualifier,” a staff would be included; therefore “inseparably established” is added. If only that were said, qualities and actions would be included; therefore “substance” is added. Because an eternal bodily substance may persist after ceasing to be a body in a particular relation, “in whatever state” is necessary. “Of which conscious being” prevents one person's body from becoming everyone's body. “Conscious being” excludes *dharma-bhūta-jñāna*, since knowledge is not in the required way an inseparably established substantive qualifier of the self. Other bodies identified by “I am this” may be inseparably connected with consciousness, but they are not thereby substantive qualifiers of bare consciousness; they qualify the concrete conscious self. Diseases and similar conditions are excluded because, although inseparable from the body for a time, they are not inseparably established in the conscious subject as sports and other bodily acts may be. A body possessed by another is excluded because it lacks the required inseparable relation throughout its existence. **[The transcript breaks off during the final technical qualification.]**
+
+**Mūlam**
+
+This universe depends upon him in existence, continuance, effort, and fruit. Seeing this ... seeing Bhagavān in the all-pervading mirror ...
+
+**Sāraprakāśikā**
+
+The word “qualifier” is used in the sense of something genuinely subordinate, so there is no over-extension to Bhagavān even though he may voluntarily assume the role of a qualifier. The author now explains what is meant by “being supported” and the related terms. “Existence” is origination or possession of one's nature; “continuance” is persistence through time; “effort” is activity and other operation; “fruit” is attainment of the desired result and the like. “Dependent on him” means dependent upon Bhagavān. Thus the dependence of all sentient and insentient reality upon Bhagavān is this: their existence, continuance, and activity depend upon Bhagavān's own nature and will, and their supreme purpose is solely to serve his purpose.
+
+“This universe” means everything, sentient and insentient, which direct perception and other pramāṇas may at first present as though independent. Seeing it as Bhagavān's body means seeing it, in accordance with the Mūla-mantra's grammatical structure—through the dative relation and the relevant compounds—as *śeṣa*, controlled, and a body of Bhagavān. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+When Bhagavān is both material and efficient cause, the whole universe is his body. “Existence” means essential existence; “continuance” means persistence through another time; “effort” means activity and related operations; “fruit” means attainment of the desired result. The universe depends upon him in all these. Thus all that is seen depends upon Bhagavān. “Seeing” means seeing it through the knowledge produced by Upaniṣadic teaching heard from the gurus. **[Text cut in transcript.]**
+
+**Mūlam**
+
+... the mental activity penetrates the intent of the profound, uncreated words. [10]
+
+**Sāraprakāśikā**
+
+In the Mūla-mantra, “seeing in the all-pervading mirror” means that the mantra acts like a mirror because it reveals simultaneously and in proper relation the distinctive and common meanings concerning all sentient and insentient beings. It shows the sentient being's servitude, atomicity, knowing nature, and other essential traits; the insentient's perishability and other traits; and Īśvara's status as their *śeṣin*, controller, and all-pervader. When Bhagavān is thus seen in the Mūla-mantra as an all-revealing mirror, the intention of the profound Vedāntic sentences becomes intelligible. In accordance with the sūtra, “The designation of the moving and unmoving is ultimately of him, because the term denotes the body only secondarily and because his presence is in it,” words that literally denote bodies culminate in the indwelling owner of those bodies. Thus one understands the purport of the Vedānta.
+
+The three relevant relations are: being supported, namely having existence, continuance, and activity dependent upon Bhagavān's nature; being controlled, namely having existence, continuance, and activity dependent upon his will; and *śeṣatva*, namely having Bhagavān's purpose as one's sole supreme purpose. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The word “thus” again refers to Bhagavān as possessing the body-relation already established by meaning. The Mūla-mantra is an “all-pervading mirror”: there is nothing relevant that it fails to teach, and like a mirror it enables simultaneous cognition of meanings that are otherwise scattered and remote. When Bhagavān is seen in that mirror as qualified by bodyhood and the other relations, the mental intention of the profound, hidden, uncreated Vedic utterances is grasped. **[Text cut in transcript.]**
+
+**Mūlam**
+
+... mental intention. [10]
+
+The “distinctive doctrine” (*pratitantra*) is that which no other system accepts and which is peculiar to one's own doctrine. What, then, is the matter that is distinctive to the Vedāntins of our tradition? It is the body-self relation between all sentient and insentient entities and the Lord. In this relation Bhagavān possesses body-ownership; he is by rule their supporter and controller and their *śeṣin*. Sentient and insentient things possess bodyhood; by rule they are supported by Īśvara and stand as his *śeṣa*. Bhagavān, as supporter and controller, brings about their existence, persistence, and activity both through his own nature and through his will. **[Reconstructed from Tamil-Sanskrit prose with OCR.]**
+
+**Sāraprakāśikā**
+
+Because the Mūla-mantra teaches in the universe dependence upon Bhagavān, being controlled by him, and having his purpose as one's sole purpose, one who knows Bhagavān through the Mūla-mantra in this manner determines that Śrīman Nārāyaṇa alone is the ultimate ground of the intent of the Vedānta, in accordance with declarations such as, “He is the highest object expressed by words” and “there is the eternal foundation of all speech.” [11]
+
+The author then explains the word *pratitantra* and the verse: it means what others do not accept and what is distinctive to one's own doctrine. “With regard to substances” means in dependence upon the substances themselves. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The commentator first explains the meaning of *pratitantra*. In the phrase “body-self relation and the like,” “and the like” includes *śeṣatva* and related relations. The three definitions of body are intended: by rule being supported in the appropriate manner; by rule being controlled; and by rule being a *śeṣa*. “In whatever state that substance exists” must be included, and “of a conscious being” excludes the self's own *dharma-bhūta-jñāna*, which is not itself supported as a distinct substantive body of the self. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The body–indwelling-Self relation**
+
+**2. Among the meanings known to the Vedāntins, what is both distinctive and principal to our darśana?**  
+It is chiefly the relation of body and indwelling Self between sentient and insentient entities on the one hand and Īśvara on the other, together with the consequences of that relation.
+
+The whole universe, in every state of sentient and insentient reality, is the Lord’s body, and the Lord is its Self and indwelling possessor. Hence the two cannot exist as wholly unrelated entities. Revelation says, “whose body is the earth,” “whose body are the waters,” “whose body are all beings,” and so on; therefore all sentient and insentient things are the Lord’s body. Again, “all this has That as its Self” shows that Īśvara, as the indwelling Self, is the Self of all.
+
+The phrase “and the relations beginning with this” also includes the truths that the Lord is denoted ultimately by all words and that He is the ultimate object of all worship. **Being denoted by all words** means that every word, through the body it directly denotes, ultimately reaches Him. Words such as “pot,” “cloth,” “god,” “human being,” “animal,” and the rest denote entities that are His bodies and therefore, through those qualifying bodies, reach the indwelling Lord. For the same reason all acts of worship finally reach Him: sacrifices, rites, austerities, gifts, and acts addressed to particular deities or to the Lord’s devotees ultimately become offerings to the Supreme Lord.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**शरीर-शरीरी-भाव**
+
+**2. वेदान्तियों में प्रसिद्ध तत्त्वों में हमारे दर्शन के लिए असाधारण और प्रधान अर्थ कौन-सा है?**  
+चेतन-अचेतन वस्तुओं और ईश्वर के बीच शरीर-शरीरी-भाव का सम्बन्ध और उससे निकलने वाले अन्य सम्बन्ध।
+
+यह जगत्—अर्थात् चेतन और अचेतन की सभी अवस्थाएँ—भगवान् का शरीर है; भगवान् उसका आत्मा और शरीरी हैं। इसलिए दोनों का पूर्णतः असम्बद्ध रूप से अलग रहना सम्भव नहीं। श्रुति कहती है—“जिसकी पृथ्वी शरीर है,” “जिसके जल शरीर हैं,” “जिसके सभी भूत शरीर हैं,” आदि। अतः समस्त चेतन-अचेतन भगवान् का शरीर हैं। “यह सब उसी को आत्मा रूप से धारण करता है” कहने से ईश्वर इन सबका अन्तर्यामी आत्मा सिद्ध होते हैं।
+
+“सम्बन्ध आदि” कहने से यह भी ग्रहण होता है कि भगवान् **सर्वशब्दवाच्य** तथा **सर्वकर्माराध्य** हैं। *सर्वशब्दवाच्यत्व* का अर्थ है कि सभी शब्द अपने प्रत्यक्ष वाच्य शरीर के द्वारा अन्ततः भगवान् को सूचित करते हैं। “घट,” “पट,” “देव,” “मनुष्य,” “पशु” आदि सभी शब्द जिन वस्तुओं को कहते हैं वे भगवान् के शरीर हैं; इसलिए उन शरीररूप विशेषणों के द्वारा वे अन्तर्यामी परमात्मा तक पहुँचते हैं। इसी प्रकार यज्ञ, याग, तप, दान आदि कर्म किसी विशेष देवता अथवा भगवद्भक्त को लक्ष्य करके किए जाएँ, अन्ततः सर्वेश्वर को ही अर्पित होते हैं।
+
+**3. ईश्वर का शरीरी होना क्या है?**  
+चेतन-अचेतन द्रव्यों के प्रति, जब तक उनकी सत्ता है, उनका **नियमपूर्वक धारक, नियन्ता और शेषि** बने रहना।
+
+शरीरवाचक शब्द अन्ततः शरीरी में पर्यवसित होते हैं। “मनुष्य” शब्द शरीर को कहता है, किन्तु उसी शरीर के माध्यम से शरीरधारी आत्मा का बोध होता है। इसी प्रकार “देव,” “घट” आदि शब्द भी, जिन वस्तुओं को कहते हैं वे परमात्मा के शरीर होने से, अन्ततः उन शरीरों के शरीरी परमात्मा तक पहुँचते हैं। इसी कारण शास्त्र कहता है कि समस्त वाणी उन्हीं में जाकर समाप्त होती है।
+</details>
 </details>
 
 ### ईश्वर-शरीरित्वम्
@@ -1125,6 +1397,25 @@ para cuyos propósitos existen.
 **शरीरम् ऎऩ्ऱाल् ऎऩ्ऩ, शरीरी ऎऩ्ऱाल् ऎऩ्ऩ**  
 ईश्वरऩे शरीरी (आत्मा) ऎऩप्पडुगिऱाऩ्। इव्विदम् कूऱुम् कारणम् ऎऩ्ऩ? सचेतन असचेतनङ्गळ् (द्रव्यम्) उळ्ळवरैयिल् अवऱ्ऱैत् ताङ्गुबवऩागवुम् (तारगऩ्), अवैगळै नियमिप्पवऩागवुम्, अवऱ्ऱिऩ् ऎजमाऩऩागवुम् इवऩे उळ्ळाऩ्। सचेतन असचेतनङ्गळ् अवऩुडैय शरीरमाग इरुक्कुम् कारणम् ऎऩ्ऩ? अवऩाल् ताङ्गप्पट्टु उळ्ळऩ, अवऩाल् नियमिक्कप्पट्टु उळ्ळऩ, तङ्गळ् वाऴ्नाळ् मुऴुवदुम् ऎजमाऩऩागिय अवऩुक्कागवे उळ्ळऩ।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**3. What does it mean to say that Īśvara is the indwelling Self (*śarīrin*)?**  
+It means that with respect to sentient and insentient substances, for as long as they possess existence, He is **regularly and inseparably their supporter, controller, and śeṣin**—the One for whose sake they exist.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यह सम्बन्ध आकस्मिक नहीं। **“नियमेन”** शब्द का अर्थ है—जब तक ये वस्तुएँ ईश्वर की अपृथक्सिद्ध विशेषणरूप सत्ता रखती हैं, तब तक वे अनिवार्य रूप से उन्हीं से धृत, उन्हीं से नियन्त्रित और उन्हीं के लिए स्थित रहती हैं।
+
+विशेषण दो प्रकार के हैं। **पृथक्सिद्ध-विशेषण** वह है जिसे विशेष्य से अलग किया जा सकता है; जैसे राम द्वारा पहना हुआ कुण्डल राम से अलग किया जा सकता है। **अपृथक्सिद्ध-विशेषण** वह है जिसका उस विशेष्य से उस सम्बन्ध में पृथक् अस्तित्व सम्भव नहीं; जैसे श्वेत वस्त्र की श्वेतता को उसी वस्त्र से अलग नहीं किया जा सकता। चेतन-अचेतन तत्त्व ईश्वर के अपृथक्सिद्ध विशेषण हैं; इसलिए शरीर-शरीरी-भाव सिद्ध होता है।
+
+केवल किसी अर्थ में धारक, नियन्ता अथवा भोक्ता होना पर्याप्त नहीं। हम कोई भार उठाते हैं, वह हमसे धृत होता है, पर वह हमारा शरीर नहीं। यदि किसी वस्तु की स्थिति ऐसी हो कि वह नियमपूर्वक हमारे धारण के बिना रह ही न सके, तब बात भिन्न होगी। इसी तरह सेवक को हम नियन्त्रित करते हैं, पर वह हमारा शरीर नहीं; साधारण नियन्त्रण से शरीरत्व सिद्ध नहीं, अपितु नियत और स्वरूपगत नियन्त्रण से। कोई आभूषण हमारे भोग का साधन हो सकता है, पर वह हमारा शरीर नहीं। परन्तु चेतन-अचेतन भगवान् के नियमपूर्वक शेष हैं और भगवान् उनके शेषि हैं। अतः इन लक्षणों को उनके कठोर, अविनाभावी अर्थ में ग्रहण करने पर शरीरत्व सिद्ध होता है।
+
+इसलिए चेतन द्रव्य जब तक अस्तित्व रखता है, ईश्वर से धृत है और इस कारण उनका शरीर है; जब तक अस्तित्व रखता है, उन्हीं से नियन्त्रित है और इस कारण उनका शरीर है; जब तक अस्तित्व रखता है, उन्हीं के प्रयोजन और भोग के लिए है और इस कारण उनका शरीर है। जीव नित्य है; इसलिए वह नित्य ही भगवान् का शरीर है।
+
+शरीरत्व की परिभाषा में *आधेयत्व, नियाम्यत्व और शेषत्व*—इन तीनों को संयुक्त रूप से कहना चाहिए या इनमें से प्रत्येक, अपने नियत-अविनाभावी अर्थ में, शरीरत्व सिद्ध करने के लिए पर्याप्त है—इस प्रस्तुति में आचार्यों के वाक्य कुछ भिन्न दिखते हैं। श्रीभगवद्रामानुज तीनों को संयुक्त रूप में प्रस्तुत करते प्रतीत होते हैं, जबकि श्रीनिगमान्त महादेशिक संकेत करते हैं कि उचित अर्थ ग्रहण करने पर प्रत्येक सम्बन्ध स्वयं भी शरीरभाव को प्रकाशित कर सकता है। तात्त्विक निष्कर्ष में भेद नहीं है।
+</details>
 </details>
 
 ### चिद्-अचिच्-छरीरता
@@ -1211,6 +1502,24 @@ a lo largo de su existencia.
 धर्मज्ञानं स्वविशिष्टधार्यमिति भावः ।  
 यदवस्थमित्यभावे वियुक्तावस्थायां धार्यत्वादि विरहादिदानीं शरीरे
 अव्याप्तिस्स्यादिति यदवस्थमित्युक्तम् ।
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Because all words denoting bodies have their completion in the possessor of the body, a word such as “man” first denotes the human body but, through that body, makes us understand the self that possesses it. In the same manner “god,” “pot,” and so forth, when applied to entities that are bodies of the Supreme, ultimately reach the Supreme Self who possesses them. Hence the scriptural declaration that all words fall into Him or terminate in Him: they finally teach Him.
+
+The relation is not accidental. The word **“regularly” (*niyamena*)** means that so long as these entities exist as inseparable qualifications of Īśvara, He is unfailingly their support, ruler, and *śeṣin*.
+
+Qualifiers are of two kinds. A **separable qualifier (*pṛthak-siddha-viśeṣaṇa*)** can be separated from the qualified object—for example, an ornament worn by Rāma can be removed from him. An **inseparable qualifier (*apṛthak-siddha-viśeṣaṇa*)** cannot exist apart from the qualified object in the relation in question, as whiteness cannot be separated from a white cloth while remaining that very whiteness of that cloth. Sentient and insentient realities are inseparable qualifiers of Īśvara. Thus the body–Self relation is established.
+
+It is not enough merely to be a supporter, a controller, or an enjoyer in some loose sense. We carry a load, and the load is supported by us, but it is not our body. If, however, a thing’s very continued existence were such that it could not remain except as regularly supported by us, the relation would be of a different order. Similarly, we control a servant, but the servant is not thereby our body. Mere control does not establish bodyhood; regular and constitutive control does. Again, an ornament may be enjoyed by us, yet it is not our body. But sentient and insentient entities are **regularly** *śeṣas* of Īśvara and He is their *śeṣin*. Thus the three marks, understood in their strict and constitutive sense, establish bodyhood.
+
+Therefore, for as long as a conscious substance exists at all, it is sustained by Īśvara and is thus His body. For as long as it exists, it is governed by Him and is thus His body. For as long as it exists, it is for His enjoyment and purpose, and is thus His body. The individual self is eternal; accordingly it is eternally the Lord’s body.
+
+There is some difference of presentation among teachers concerning whether all three marks—*ādheyatva*, *niyāmyatva*, and *śeṣatva*—must jointly be stated as the definition of bodyhood or whether any one, understood in its strict inseparable form, can sufficiently establish it. Śrī Bhagavad-Rāmānuja appears to state the three together, whereas Śrī Nigamānta Mahādeśika indicates that each, when properly understood, is independently adequate to bring out the body-relation. The intended doctrine is not different.
+
+**4. What, then, is bodyhood in sentient and insentient things?**  
+It is their being substances inseparably connected with Īśvara, always supported by Him, always controlled by Him, and existing as His *śeṣa*—as what exists for His purpose and enjoyment.
 </details>
 </details>
 
@@ -1337,6 +1646,36 @@ como con, [^22] cada uno de estos dos (svarūpa y saṅkalpa).
 उलगिल् चेतनाचेतन द्रव्यङ्गळुक्कु ईश्वरऩ् आधारमॆऩ्बदु काणप्पडामैयाल् शास्त्रमूलमाग इदै इसैयवेण्डुम्.  
 कुणङ्गळागिल् आधारमिऩ्ऱि इरुक्क मुडियादु.  
 द्रव्यङ्गळुक्कु आधारम् अवच्यम् वेण्डुमो ऎऩ्ऱु आक्षेपम् वरुम् ऎऩक् करुत्तिऱ्कॊण्डु उरैक्किऱार् अदॆङ्ङऩे इत्यादियाल्.
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+For sentient entities the condition is bodyhood: by rule they are supported by Īśvara, by rule controlled by him, and by rule his *śeṣa*. For sentient and insentient entities Bhagavān is their supporter and controller. As supporter, through his own nature he causes their existence, continuance, and activity; as controller, through his will he causes their existence, continuance, and activity.
+
+**Sāraprakāśikā**
+
+“Through his own nature” means that Bhagavān's own existence functions as the ground enabling their existence, continuance, and activity; this is support. “Through his will” means that their existence, continuance, and activity arise dependent upon his resolve; this is control. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The three definitions of body are: that which, in a given state, is necessarily supported in the appropriate manner by a conscious being; that which is necessarily subject to his direction; and that which is necessarily his *śeṣa*. “Substance” excludes qualities and actions; “by rule” excludes merely occasional cases. “Appropriate manner” means that each thing is supported in a way fitting its own nature—not that eternal things are supported exactly like temporary things or heavy things like light things. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**5. What is meant by saying that Īśvara supports and controls sentient and insentient things?**  
+By His own essential nature and by His will He is the ground that makes possible for each entity the existence, continuance, and activity appropriate to it. By His very nature He grounds their acquisition of existence and their continuance; by His will He brings about and governs their particular activities.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**4. चेतन-अचेतनों का शरीरत्व क्या है?**  
+ईश्वर से सदा संयुक्त रहना, सदैव उन्हीं से धृत और नियन्त्रित होना और उनके शेष—अर्थात् उनके प्रयोजन तथा भोग के लिए स्थित द्रव्य—रूप रहना।
+
+**5. ईश्वर चेतन-अचेतनों के धारक और नियन्ता कैसे हैं?**  
+अपने स्वरूप और अपने संकल्प के द्वारा वे प्रत्येक द्रव्य को उसके योग्य सत्ता, स्थिति और प्रवृत्ति प्रदान करने के मूल कारण हैं। अपने स्वरूप से वे चेतन-अचेतनों के स्वरूपलाभ और स्थिति का आधार हैं; अपने संकल्प से उनकी विशेष प्रवृत्तियों का नियमन करते हैं।
 </details>
 </details>
 
@@ -1543,6 +1882,37 @@ de todas las sustancias (sensibles y no sintientes) que no sean él.
 अदुबोल् ईश्वरऩिडमुळ्ळ गुणङ्गळ् ईश्वरऩुक्कु शरीरमागा.  
 गुणङ्गळुक्कु शरीरत्वमिल्लैये जीवगुणङ्गळै जीवशरीरमाग व्यवहरिप्पदिल्लैये ऎऩ्ऱु विशेषविवेकम् सॆय्ग.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+How is this to be understood? Just as a self supports its own essential attributes and its established qualifying properties, Bhagavān, through his own nature, is the support of all substances other than himself.
+
+**Sāraprakāśikā**
+
+Although Bhagavān's being the support of all means that the existence, persistence, and activity of all depend upon him, this principle applies to qualities and actions too. Yet scripture says that he is “without action” and “without color,” so one might wonder how he can be directly the substrate of every quality and action. The author therefore distinguishes direct and mediated modes of support. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Substance” serves to exclude qualities and actions. “By rule” excludes incidental dependence. “Appropriate manner” signifies a mode of support suited to the thing supported. An objection is then raised: if a self can directly support its own essential properties although it is partless, how are composite and larger substances supported? **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**6. How is this to be understood?**  
+Just as Īśvara is the immediate substratum of the attributes that reveal His own essential nature, and also of the auspicious qualities that qualify that already established nature, so by His own nature He is the immediate ground of every substance other than Himself. He is likewise the ground of the qualities inhering in those substances, mediately through the substances in which those qualities reside.
+
+Attributes are of two classes. **Svarūpa-nirūpaka-dharmas** are those indispensable attributes by which the nature of a thing is determined. An ordinary example is the characteristic configuration that identifies a cow. **Nirūpita-svarūpa-viśeṣaṇas** are further qualities belonging to an entity whose nature is already established—for example, other bodily characteristics of a cow such as the form of its hoofs or horns.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**6. यह कैसे?**  
+जैसे ईश्वर अपने स्वरूप को प्रत्यक्षतः प्रकाशित करने वाले धर्मों तथा स्थापित स्वरूप को विशिष्ट करने वाले कल्याणगुणों के साक्षात् आश्रय हैं, वैसे ही स्वयं से भिन्न समस्त द्रव्यों के भी अपने स्वरूप से साक्षात् आधार हैं। उन द्रव्यों में आश्रित गुणों के वे उन्हीं द्रव्यों के माध्यम से आधार हैं।
+
+गुण दो प्रकार के हैं। **स्वरूप-निरूपक-धर्म** वे हैं जिनके बिना वस्तु का स्वरूप निर्धारित नहीं होता। साधारण उदाहरण के रूप में गो के वे लक्षण लिए जा सकते हैं जिनसे उसका गोत्व पहचाना जाता है। **निरूपित-स्वरूप-विशेषण** वे अन्य गुण हैं जो स्वरूप निर्धारित हो जाने के पश्चात् उसमें विद्यमान रहते हैं—जैसे गो के खुर, सींग आदि विशेषताएँ।
+</details>
 </details>
 
 #### सद्वारकता
@@ -1614,6 +1984,11 @@ de las cualidades que pertenecen a ellos.
 <details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
 
 द्रव्यङ्गळ् ईश्वरऩुक्कु नेरागत्ताऩ् आधेयमागुम् ऎऩ्बदिल्लैयॆऩ्ऱु अऱिविक्क मेले जीवर्गळाले इत्यादि.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+In the case of Īśvara, the attributes that reveal His essential nature include truth/reality, knowledge, infinitude, bliss, and freedom from impurity; qualities such as knowledge in its functional excellence, power, compassion, and parental tenderness qualify that established divine nature. As the derivation of the word **Nārāyaṇa** itself indicates, the Lord is the foundation of substances. As for the qualities existing in those substances, He is their foundation through those substances as their immediate loci.
 </details>
 </details>
 
@@ -1705,6 +2080,13 @@ de los cuerpos apoyados por los Jīvas.
 अविशेषेण, सर्वाधारत्व श्रवणात् ।  
 “निष्क्रियं शान्तमवर्णम चक्षुःश्रोत्र” मिति ॥
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+ईश्वर में सत्यत्व, ज्ञानत्व, अनन्तत्व, आनन्दत्व और अमलत्व जैसे धर्म उनके स्वरूप के निरूपक हैं; ज्ञान की पूर्णता, शक्ति, करुणा, वात्सल्य आदि स्थापित दिव्यस्वरूप के कल्याणगुण हैं। **नारायण** शब्द की व्युत्पत्ति से ही ज्ञात होता है कि भगवान् सभी द्रव्यों के आधार हैं। उन द्रव्यों में रहने वाले गुणों के वे उन द्रव्यों के द्वारा आधार हैं।
+
+कुछ आचार्य कहते हैं कि जीव स्वयं भगवान् के शरीर हैं, इसलिए जीवों द्वारा धारण किए गए स्थूल शरीरों के भी भगवान् **जीव के माध्यम से** आधार हैं। अन्य आचार्य कहते हैं कि जीव का माध्यम स्वीकार करते हुए भी भगवान् अपने स्वरूप से उन स्थूल शरीरों के परम आधार हैं। दोनों प्रकार से जीव द्वारा धारण किया गया शरीर भी भगवान् के विश्वशरीर में सम्मिलित है। **[प्रसंग से पाठ पुनःस्थापित]** पाठ का तात्पर्य है कि इस शरीरत्व को दोनों दृष्टियों से कहा जा सकता है—शरीरधारी जीव के माध्यम से और समस्त तत्त्वसमूह के परम आधार भगवान् की दृष्टि से।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1790,6 +2172,22 @@ e indirectamente a través de los Jīvas,
 <details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः (यान्त्रिक-पाठः)</summary>
 
 (सा।सं।) धार्यत्वमित्यत्र उभय साधारणं धार्यत्व प्रयोजकमाह ।
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+The qualities that determine each thing are supported by their respective substrates. Some say that the bodies borne by individual selves are supported by Bhagavān through those selves; others say that even those bodies are directly supported by him as well. **[Reconstructed from mixed OCR.]**
+
+**Sāraprakāśikā**
+
+The Lord who is the support of every substance is, by an argument from the stronger case, also the support of the qualities and actions that depend upon those substances. The śruti denying qualities concerns the absence of limiting material qualities in his own nature, not the denial of his relation to the qualities of things. Objection: by the same reasoning, if the individual soul bears its body, the body and its qualities could be said to be supported by the individual soul rather than directly by Bhagavān. How then can Bhagavān be the direct support of every substance? The answer distinguishes two accepted explanations. Even if Bhagavān supports certain bodies through the individual selves who immediately support them, he remains the ultimate support of all. Alternatively, there is no contradiction in saying that, because both soul and body are substances dependent upon Bhagavān, both are directly supported by him. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Some teachers say that because the individual selves are the Lord’s bodies, He is the ground of the physical bodies borne by those selves **through the selves**. Other teachers say that even while this mediation through the self is admitted, the Lord by His own nature remains the ultimate ground of those physical bodies as well. In either explanation the bodily organism borne by the soul is included within the Lord’s universal body. **[Reading restored from context]** The text indicates that this bodyhood may be spoken of in both ways: through the jīva who bears the body and, ultimately, directly with reference to the Lord as the ground of the whole complex.
 </details>
 </details>
 
@@ -1933,6 +2331,21 @@ depende completamente de la existencia de su apoyo (i. E.) Isvara.
 सिलरावार् सोमासियाण्डाऩ्.  
 अवर् षडर्थसंक्षेपत्तिलुम् विवरण ग्रन्थत्तिलुम् अव्वाऱु कूऱियिरुप्पदाग न्यायसिद्धाञ्जनत्तिल् अरुळिऩर्.  
 स्वरूपत्तालुम्—साक्षात्तागवुम् ऎऩ्ऱबडि, इङ्गे सिल आचार्यर्गळ् ऎऩ्ऱु आचार्य पदप्रयोगत्ताले इन्द पक्षमे श्रीभाष्यतत्त्वरत्नाकरादिसंमत सिद्धान्तमॆऩ्ऱदाम्, विरिवु, न्या.सि.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Because all entities of both the realm of play (*līlā-vibhūti*) and the eternal realm (*nitya-vibhūti*) are never separated from Īśvara, their existence and, by implication, their continuance are dependent on the very nature of the Lord who is their substratum. Since He is the qualified whole and sentient and insentient entities are His inseparable qualifications, their existence cannot be conceived in total separation from Him.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+लीला-विभूति और नित्य-विभूति में स्थित सभी चेतन-अचेतन तत्त्व ईश्वर से कभी पृथक् नहीं होते। अतः उनकी सत्ता और, “आदि” शब्द से, उनकी स्थिति भी, उनके आश्रय सर्वेश्वर के स्वरूप पर निर्भर है। ईश्वर विशेष्य हैं और चेतन-अचेतन उनके अपृथक्सिद्ध विशेषण; इसलिए उन विशेषणों की सत्ता को उनसे पूर्णतः पृथक् नहीं माना जा सकता।
+
+**भगवान् के संकल्प पर निर्भरता**
+
+**7. सभी वस्तुओं की सत्ता ईश्वर के संकल्प पर निर्भर है—इसका क्या अर्थ है?**  
+अनित्य वस्तुएँ समयविशेष में प्रकट भगवान् के संकल्प से उत्पन्न होती हैं; और नित्य वस्तुएँ उनके इस अपरिवर्तनीय संकल्प से सदा वैसी ही रहती हैं कि वे नित्य रहें। यहाँ “अनित्य संकल्प” का अर्थ भगवान् में किसी दोषपूर्ण परिवर्तन से नहीं, बल्कि किसी कालविशेष में किसी कार्य को उत्पन्न करने वाला संकल्प है। “नित्य संकल्प” का अर्थ है नित्य वस्तुओं के नित्य रहने की उनकी कभी न बदलने वाली इच्छा।
 </details>
 </details>
 
@@ -2082,6 +2495,23 @@ existir para siempre por su voluntad eterna.
 नित्यङ्गळुक्कु जन्यत्वरूप-अधीनत्वं सेरादु.  
 प्रयोज्यत्वरूप अधीनत्वं कूडुम् लोकत् तिल् धर्मङ्गळुडैय स्वरूपं धर्म्यधीनं ऎऩ्गिऱोम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Dependence on the Lord’s will**
+
+**7. What is meant by saying that the existence of all things is dependent upon Īśvara’s will?**  
+Non-eternal things are produced through His temporally manifested will; eternal things abide eternally through His unchanging will that they should remain so. “Temporal will” here means a volition manifested at a particular time with respect to a created effect. “Eternal will” means His never-reversed willing that eternal entities remain eternal.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+नित्य वस्तुओं का उनके संकल्प पर निर्भर होना यह नहीं बताता कि वे उसी संकल्प से **उत्पन्न** हुई हैं। यदि ऐसा कहा जाए तो जीवात्मा आदि सभी नित्य तत्त्व भी उत्पाद्य मानने पड़ेंगे, जो युक्त नहीं। अभिप्राय यह है कि भगवान् के संकल्प से सर्वथा निरपेक्ष होकर उनकी सत्ता सम्भव नहीं; किन्तु नित्य तत्त्वों के विषय में भगवान् का संकल्प कभी विपरीत नहीं होता। इसलिए उनका नित्यत्व और ईश्वराधीनता दोनों संगत हैं।
+
+नित्य वस्तुओं में ये सम्मिलित हैं: (1) भगवान् के स्वरूप-निरूपक धर्म और उनके समस्त कल्याणगुण; (2) नित्य-विभूति की समस्त वस्तुएँ—शुद्धसत्त्व, भगवान् के भोगोपकरण, छत्र-चामर, दिव्य भूषण, दिव्य आयुध, दिव्य महिषियाँ, द्वारपाल, मुक्तजन तथा भगवान् का दिव्यमङ्गल-विग्रह; और (3) लीला-विभूति में प्रकृति का मूल तत्त्व तथा जीवात्माएँ।
+
+अनित्य कार्य भगवान् के संकल्प से उत्पन्न होते हैं और उत्पन्न होने के बाद भी उसी संकल्प के अनुसार परिवर्तन प्राप्त करते हैं। यदि उनका संकल्प हो तो वस्तुएँ अपनी सामान्य शक्ति से विपरीत अवस्था भी धारण कर सकती हैं। देवासुरयुद्ध के बाद यक्षरूप से भगवान् के प्रकट होने की प्रसिद्ध कथा इसका उदाहरण है। देवताओं को विजय मिलने पर वे अहंकार करने लगे कि हमने असुरों को जीता। उनके गर्व को तोड़ने के लिए भगवान् यक्षरूप में प्रकट हुए। अग्नि उनके पास आया। यक्ष ने पूछा—“तुम्हारी शक्ति क्या है?” अग्नि ने गर्व से कहा—“मैं जला सकता हूँ।” यक्ष ने एक तृण रखकर कहा—“इसे जला दो।” अग्नि असमर्थ रहा। फिर वायु आया। उसने कहा—“मैं सबको उड़ा सकता हूँ।” यक्ष ने उसी तृण को हिलाने को कहा; वायु भी असमर्थ होकर लज्जित हुआ। अतः जैसा कहा गया है—“उसके बिना तृण भी नहीं हिलता।” सत्यसंकल्प भगवान् की इच्छा के बिना किसी वस्तु की सत्ता, स्थिति अथवा शक्ति स्थिर नहीं रहती।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2189,6 +2619,61 @@ por su naturaleza esencial ".
 
 इच्छात एवेति, “नित्यं प्रियास्तव तु केचन ते हि नित्याः
 इत्यभियुक्ता विवेचितवन्त इति भाव:
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Thus some teachers say that Bhagavān is the support of those bodies mediately, while others say he is also their direct support. In this way, because everything is an inseparably established qualifier of Bhagavān's own nature, the existence and other states of all things have him as their ground.
+
+**Sāraprakāśikā**
+
+The latter view is more satisfactory, since scripture does not prohibit a direct relation between Bhagavān and substances and there is no obstacle to his being the support of all without distinction. This also accords with the subsequent reference to what is “accepted by the teachers.”
+
+An objection asks: even if a produced thing may depend upon Bhagavān, how can an eternal entity do so? The answer is that, just as eternal atoms in Nyāya can nevertheless stand in inseparable relations, eternal entities too may be inseparably established as Bhagavān's qualifiers. Since all is inseparable from Īśvara, existence, continuance, and activity may depend upon his nature. How can they also depend upon his will? The answer is that, just as Saubhari's bodily states depend both upon the yogin's own nature and upon his will, so the universe can depend both upon Bhagavān's nature and upon his resolve. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The author states the common basis that allows both mediate and immediate support: inseparable establishment as a qualifier. Even what is eternal may stand in such dependence. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The existence and other states of all these substances also depend upon his will. In the case of non-eternal entities there is a new or episodic will corresponding to their origination; in the case of eternal entities the sustaining will is eternal. This meaning is established by the teaching, “By your will alone all the entities of the universe ...” **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+Scripture declares that everything is Bhagavān's body: “The earth is his body,” “the self is his body,” and so forth. Therefore the existence of all things depends upon his resolve. The author distinguishes the manner of that dependence. Even though the existence of every entity ultimately rests on Bhagavān's will, the state of a non-eternal object involves a will corresponding to its production, whereas the continued existence of eternal realities corresponds to an eternal divine will. **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+An objection says that this appears contradictory. The author answers with the example of Viśvāmitra and others, who by the power of austerity sustained Triśaṅku and other beings. In statements concerning heaven and earth, the designation of support is made with reference to the specific kind of regulation that prevents a thing from losing its appointed place. Thus the modes of support and control may differ. In the phrase “in this way, dependent upon will,” scripture such as, “Who indeed could breathe or live if this blissful ether were not present?” shows that Bhagavān's own nature is required as the support. Thus his nature is the cause of existence and other states, while his resolve specifies their order. The two do not become redundant because they function in distinct modes. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Having explained dependence upon Bhagavān's nature, the author now gives an illustration of dependence upon his resolve. “So that it may not fall” cannot be accounted for by nature alone, for then nothing would ever fall. The distinction between the two forms of support therefore prevents redundancy. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+To say that eternal things depend upon His will does **not** mean that they are produced from that will. If so, the eternal self and all other eternal realities would have to be called products, which is untenable. The intended meaning is that without the Lord’s will they would have the logical capacity not to subsist; in the actual order, however, His will with respect to eternal entities never assumes the opposite form. Hence their eternity and their dependence on Him are fully compatible.
+
+The eternal realities include: (1) the Lord’s own essential attributes and the totality of His auspicious qualities; (2) everything in the eternal realm—pure *sattva*, the Lord’s instruments of enjoyment, parasols and fly-whisks, divine ornaments, divine weapons, divine attendants and gatekeepers, the *muktas*, and the Lord’s divine auspicious form; and (3) in the realm of divine play, primordial matter in its relevant eternal aspect and the individual selves.
+
+Non-eternal effects are produced by the Lord’s will; and even after production they undergo transformations in accordance with that will. Indeed, if He so wills, things may exhibit states contrary to their ordinary capacities. The well-known episode of the devas and the mysterious Yakṣa illustrates this. After victory over the asuras, the gods became proud, thinking the victory their own. To break their pride, the Lord appeared before them as a Yakṣa. Agni approached. Asked what power he possessed, Agni boasted that he could burn. The Yakṣa placed a blade of grass before him and told him to burn it; Agni could not. Then Vāyu came. Asked his power, he said he could sweep everything away. The Yakṣa told him to move that blade of grass; Vāyu too failed and stood humbled. Thus, as the saying has it, “without Him even a blade of grass does not move.” Without the will of Him whose resolve is unfailing, no entity maintains its state or power.
+
+The revered Kūrattāḻvān expresses precisely this meaning in the *Śrī Vaikuṇṭha Stava*. **[Reading restored from context]** The verse says in substance: “The existence of every entity in the universe is by Your will. Yet some things dear to You are eternal. Their own nature is eternally dependent on Your command. Your auspicious qualities, whose existence is never otherwise, are our illustration.” The point is that every entity obtains its nature through dependence on His will; among them, some are eternally willed by Him to exist in the same manner, and therefore are eternal. The unfailing and ever-present auspicious qualities of the Lord themselves show how something may be eternal while still being dependent upon Him.
+
+Thus the word **Nārāyaṇa**, through the word *nara* and its derivation, teaches that the eternal entities signified by it are perpetually dependent upon Him and abide in Him according to His will.
+**Support through His nature and through His will**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+पूज्य कूरत्ताऴ्वान् ने *श्रीवैकुण्ठस्तव* में इसी अर्थ को संक्षेप से विवेचित किया है। **[प्रसंग से पाठ पुनःस्थापित]** श्लोक का आशय है: “इस विश्व के पदार्थों की सत्ता केवल आपकी इच्छा से है। फिर भी उनमें कुछ आपको सदा प्रिय होने से नित्य हैं। उनका स्वस्वरूप सदा आपके आदेश के अधीन है। आपके वे कल्याणगुण जो कभी विपरीत अवस्था नहीं लेते, हमारे लिए इसका उदाहरण हैं।” अर्थात् सभी पदार्थों का स्वरूप भगवान् के संकल्पाधीन है; उनमें कुछ के विषय में उनका संकल्प सदा एक-सा रहता है, इसलिए वे नित्य हैं। भगवान् के नित्य, अमोघ कल्याणगुण यह दिखाते हैं कि किसी वस्तु का नित्य होना और फिर भी भगवान् पर निर्भर होना परस्पर विरोधी नहीं।
+
+इस प्रकार **नारायण** पद में *नर* और उसकी व्युत्पत्ति के द्वारा यह बोध होता है कि उससे सूचित नित्य तत्त्व भगवान् के संकल्प से सदा उन्हीं में आश्रित और उन्हीं के अधीन रहते हैं।
+**भगवान् के स्वरूप और संकल्प—दोनों से धारण**
 </details>
 </details>
 
@@ -2507,6 +2992,31 @@ La palabra 'apoyada' (en el Śloka) significa
 निऱुत्तुगैयैप् पऱ्ऱ = निऱुत्तुगै यॆऩ्गिऱ पॊरुळैक् कॊळ्वदऱ्काग...  
 “द्यौरिति. स्वर्गलोकमुम्, चन्द्रऩ् सूर्यऩ् नक्षत्रङ्गळ् कूडिय आगासमुम् तिक्कुगळुम् पूमियुम् पॆरुङ्गडलुम् महात्मावाऩ वासुदेवऩिऩ् सङ्गल्प्प सक्तियाल् धरिक्कप्पडुगिऩ्ऱऩ ऎऩ्ऱु च्लोकार्त्तम्. विधृतानि ऎऩ्बदऱ्कु विऴामल् काक्कप्पडुगिऩ्ऱऩ ऎऩ्ऱु पॊरुळागैयाल् गुरुत्वमुळ्ळ वस्तुक्कळे विऴक्कूडुमागैयाल् इन्द च्लोकम् गुरुद्रव्यविषयमॆऩ्ऱु तॆरियुम्. खं ऎऩ्गिऱ आकाशमुम् पञ्चीकृतमाऩ पिऱगु गुरुद्रव्यमागलाम्. कीऴ् नोक्किच् चॆल्लुम् वस्तुक्कळुक्कुप्पोले मेऱ्पुऱम् मुदलाऩविडम् सॆल्लुम् वस्तुक्कळुक्कुम्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Scripture also says that massive and weighty bodies—the planets, stars, and the like—are upheld by His resolve and move according to His regulation. **[Reading restored from context]** A cited verse says in substance:
+
+> Heaven, together with moon, sun, and stars; space, the directions, the earth, and the great ocean—these are upheld by the power of the great Vāsudeva.
+
+“Upheld” means that each remains in its appointed region without falling away from its ordained position. Earlier, support and governance were explained through the Lord’s nature as the ground of the existence, continuance, and activity of sentient and insentient things. One might therefore object that it is improper now to say that the sun, moon, and other great bodies are “upheld by His will.” The answer is that śāstra expressly teaches His will as the reason they remain fixed in their respective regions. Just as Viśvāmitra is said to have held Triśaṅku suspended by the power of his resolve, the Supreme Lord by His resolve assigns the great cosmic bodies to their proper courses and regions. Thus His supporting function is spoken of both with respect to His essential nature and with respect to His will.
+
+The Upaniṣadic statement, **“Under the command of this Imperishable One, O Gārgī, heaven and earth, sun and moon, stand held in their places,”** conveys the same point. The worlds, sun, moon, and other entities possess their states and perform their activities under His governance. If His will is the operative principle for the existence, continuance, and activities of all things, one may ask what role remains for His **nature** as their support. The text therefore distinguishes the two.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+शास्त्र यह भी कहता है कि ग्रह, नक्षत्र आदि महान् और गुरुतर द्रव्य भगवान् के संकल्प से धारण किए जाते हैं और उनके नियमन के अनुसार गति करते हैं। **[प्रसंग से पाठ पुनःस्थापित]** उद्धृत श्लोक का आशय है:
+
+> चन्द्र, सूर्य और नक्षत्रों सहित द्युलोक, आकाश, दिशाएँ, पृथ्वी और महासागर—ये सब महात्मा वासुदेव की शक्ति से धारण किए हुए हैं।
+
+“धारण किए हुए” का तात्पर्य है कि वे अपने-अपने नियत स्थान में स्थित रहते हैं और उससे गिरते नहीं। पहले भगवान् के स्वरूप द्वारा चेतन-अचेतन की सत्ता, स्थिति और प्रवृत्ति का आधार होना बताया गया था। अतः कोई शंका कर सकता है कि सूर्य, चन्द्र आदि को भगवान् के “संकल्प से धृत” कहना कैसे उचित है। उत्तर यह है कि शास्त्र स्पष्ट रूप से कहता है कि वे भगवान् के संकल्प से अपने-अपने स्थान में स्थिर रहते हैं। जैसे विश्वामित्र ने अपने संकल्पबल से त्रिशङ्कु को अन्तरिक्ष में स्थिर किया था, वैसे ही भगवान् अपने संकल्प से महान् ब्रह्माण्डीय पिण्डों की गति और स्थान नियत रखते हैं। इसलिए धारण-कार्य स्वरूप से भी कहा जाता है और संकल्प से भी।
+
+उपनिषद् का वचन—**“हे गार्गि, इसी अक्षर के शासन में द्यावा-पृथिवी, सूर्य और चन्द्र धृत होकर स्थित हैं”**—इसी अर्थ को प्रकट करता है। लोक, सूर्य, चन्द्र आदि भगवान् के शासन से अपनी सत्ता प्राप्त करते और नियत व्यापार करते हैं। अब यदि उनका संकल्प ही सभी वस्तुओं की सत्ता, स्थिति और प्रवृत्ति का प्रयोजक है, तो उनके **स्वरूप** का आधारत्व किस प्रकार समझा जाए—इसी शंका का समाधान आगे किया जाता है।
+
+**8. जिन वस्तुओं की सत्ता, स्थिति और प्रवृत्ति भगवान् की इच्छा पर निर्भर है, उनके लिए परमात्मा का स्वरूप क्या करता है?**  
+भगवान् का संकल्प उन वस्तुओं को ऐसी स्थिति में स्थापित करता है कि उनका अस्तित्व परमात्मा के स्वरूप पर आश्रित रहे। श्रुति कहती है—“उसने संकल्प किया: मैं बहुत होऊँ, प्रजा रूप में प्रकट होऊँ।” समस्त चेतन-अचेतन उनका शरीर हैं; इसलिए वे उनके संकल्पाधीन हैं, और वही संकल्प उन्हें उनके स्वरूपाश्रित रूप में रखता है। अतः वे **ईश्वरेच्छाधीन** भी हैं और **ईश्वरस्वरूपाश्रित** भी।
+</details>
 </details>
 
 #### स्वरूप-नियोगः
@@ -2626,6 +3136,11 @@ que estos objetos deben ser apoyados por su naturaleza esencial (svarūpa).
 प्रवृत्तिक्कुक् कारणमाग अङ्गीगरिक्क वेण्डिय सङ्कल्पत्तिऱ्कु सत्तास्तिदिगळुम् अदीऩङ्गळॆऩ्ऱिसैन्दुविट्टबिऱगु सत्तास्तिदिगळुक्कुत् तऩियाग स्वरूपाधीनत्वं इसैयवेण्डावे ऎऩ्ऱु सङ्गिक्किऱार् इप्पडि इत्यादियाल्.  
 परमात्माविऩुडैय इत्यादि.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+हर बार “प्रवृत्ति” को पृथक् दोहराने की आवश्यकता नहीं। जब सत्ता और स्थिति भगवान् के स्वरूप और संकल्प पर आश्रित सिद्ध हो गईं, तब उन्हीं पर आधारित प्रवृत्तियाँ भी स्वतः उसी निर्भरता में आ जाती हैं। “इस प्रकार सभी वस्तुएँ ईश्वरस्वरूपाश्रित और ईश्वरेच्छाधीन हैं”—यह वाक्य उसी पूर्ण सिद्धान्त को पुनः स्थापित करता है।
+</details>
 </details>
 
 ### निगमनम्
@@ -2718,6 +3233,11 @@ también de la voluntad de Iśvara.
 स्वरूपम् सङ्कल्पम् इरण्डिऱ्कुम् अधीनमागैक्कु शास्त्रमेयऩ्ऱि अनुभवमुम् साधकमागलामॆऩ्ऱु जीवविषयत्तै उदाहरिक्किऱार् लोकत्तिलुम् इत्यादियाल्.  
 स्वरूपाश्रितमुमाय् = स्वरूपत्तिऱ्कु आधेयमुमाय्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+इसका लौकिक दृष्टान्त जीव और उसके शरीर का सम्बन्ध है। शरीर अपने अन्तर्यामी जीवात्मा के स्वरूप पर आश्रित है और देहधारी क्रिया के क्षेत्र में उसकी इच्छा के अधीन भी रहता है। जब तक जीव शरीर में है, शरीर की संगठित स्थिति बनी रहती है; जीव के निकलते ही शरीर नष्ट और विकृत होने लगता है। इससे ज्ञात होता है कि देह की जीवनयुक्त स्थिति जीवात्मा की उपस्थिति और स्वरूप पर आश्रित है।
+</details>
 </details>
 
 ### लोके प्रत्यक्षम्
@@ -2802,6 +3322,21 @@ y también por la voluntad del yo.
 
 सङ्कल्पाश्रितमुमाय् = सङ्कल्पाधीनमुमाय् इन्द जीवऩुक्कु इदु शरीरमाग वेण्डुमॆऩ्ऱु ऎम्बॆरुमाऩ् सङ्गल्प्पिप्पदाल् अवऩवऩुक्कु अददु आधेयमुम् विधेय मुम् शेषमुमागिऱदु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**8. If the existence, continuance, and activity of things are dependent upon the Supreme Lord’s will, what does the Lord’s own nature do for them?**  
+His will establishes these objects as entities whose very being rests upon the nature of the Supreme Self. Scripture says, “He willed: May I become many; may I be born forth.” Because all sentient and insentient entities are His body, they are dependent upon His will; and that very will places them in the relation of dependence upon His own essential nature. Thus they are both **dependent on His will** and **grounded in His nature**.
+
+The text need not separately repeat “activity” every time. Once existence and continuance are established as dependent upon His nature and will, the activities that presuppose that existence are thereby included. The subsequent statement, “Thus all things are grounded in the nature of Īśvara and subject to the will of Īśvara,” restates the complete position.
+
+A familiar example is the relation of an individual soul to its own body. The body rests upon the nature of the indwelling self and, within the sphere of embodied agency, is also subject to that self’s volition. While the jīva remains in the body, the body retains its organized state; when the jīva departs, the body collapses and decays. From this contrast we understand that the body’s organized life rests upon the presence and nature of the indwelling self.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+निद्रा आदि अवस्थाओं में, जब जीव जाग्रत संकल्प का प्रयोग नहीं कर रहा होता, तब भी शरीर जीव के स्वरूप पर आश्रित रहकर चलता है। सुषुप्ति, मूर्छा आदि में जाग्रत इच्छा न रहने पर भी शरीर की स्थिति बनी रहती है। किन्तु जाग्रतावस्था में खड़ा होना, चलना, एक स्थान से दूसरे स्थान जाना आदि क्रियाओं में जीव का संकल्प सहकारी होता है। इस प्रकार जीव के उदाहरण से स्वरूपाश्रितता और संकल्पाश्रितता का भेद समझ में आता है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2851,6 +3386,29 @@ Se sabe que es apoyado por el Svarūpa o la naturaleza esencial del alma.
 अऴिगैयाले, विनाशितया
 तद्विनाशित्वं सङ्कल्पाभावप्रयुक्तं वा स्वरूपाश्रितत्वाभावप्रयुक्त वा कथं निश्चीयत इत्यत आह
 सङ्कल्पमिल्लाद इति ।
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+How does Bhagavān regulate these things? The Supreme Self's will assigns these substances their respective functions. Thus all things depend upon the nature of Īśvara and upon the will of Īśvara. In ordinary experience too, body and body-owner stand in a relation in which the body depends upon the owner's nature and intention. **[Reconstructed from OCR.]**
+
+**Sāraprakāśikā**
+
+The author demonstrates this with the example drawn from ordinary life. Having established the two modes of being supported and controlled, he now displays *śeṣitva* by citing accepted usage. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Because Bhagavān is all-pervasive, the inseparable qualifiers that belong to him wherever they exist are supported by his own nature. Their assignment to particular places and functions, however, depends upon his resolve. Thus the two kinds of support are fruitful and non-redundant.
+
+**Mūlam**
+
+When the individual self leaves the body, that body perishes; therefore this dependence is understood particularly in relation to the self. In conditions such as waking and death, when something is sustained so that it does not fall away, that mode is called “being supported”; the mode in which it is directed in its functions is called “being controlled.”
+
+**Sāraprakāśikāsaṅgraha**
+
+An objection says that in both cases Bhagavān seems merely to be a supporter, not a separate controller, so a body-definition containing “controlled” would be impossible. The author therefore explains the second relation distinctly through these ordinary examples. **[Text cut in transcript.]**
 </details>
 </details>
 
@@ -2913,6 +3471,13 @@ y no su voluntad (o saṅkalpa).
 इदि लिदि।  
 इत्थं प्रथम
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The same point is evident in sleep and other states in which the jīva is not consciously exercising a waking volition. In deep sleep, fainting, and similar states the body continues because it remains grounded in the self, even though no waking decision is operating. In waking activity, however, standing, moving, going from one place to another, and comparable acts occur with the cooperation of the jīva’s volition. Thus with the embodied soul one can distinguish dependence upon the self’s nature from dependence upon its particular willing.
+
+The analogy has limits. The Supreme Lord is of unfailing will (*satya-saṅkalpa*), and the states of His universal body are wholly under His sovereignty. The finite jīva is dependent and does not control the existence of its own body in that absolute fashion: old age, death, and similar events are not subject merely to the jīva’s wish. Still, for ordinary bodily acts such as moving, standing, and performing intentional actions, the jīva’s willing functions as a cooperating condition. The example is given only to clarify the conceptual distinction.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2972,6 +3537,11 @@ Está sostenido por la voluntad o Saṅkalpa del alma.
 विऴादबडि, यथा पतन न स्यात्तथा।  
 ताङ्गुम्बोदु, अवस्थानसमये ऎऩ्ऩक्कडवदु, इति भवतीत्यर्थः
 इयान्विशेषः ।
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यह दृष्टान्त पूर्ण समानता के लिए नहीं है। परमेश्वर सत्यसंकल्प हैं; उनके विश्वशरीर की अवस्थाएँ पूर्णतः उनके शासन में हैं। परतन्त्र जीव अपने शरीर की सत्ता को पूर्ण रूप से नियंत्रित नहीं करता; जरा, मृत्यु आदि केवल उसकी इच्छा से नहीं रुकते। तथापि सामान्य देहगत क्रियाओं में उसकी इच्छा सहकारी कारण बनती है। दृष्टान्त का प्रयोजन केवल भेद को स्पष्ट करना है।
 </details>
 </details>
 
@@ -3103,6 +3673,16 @@ Se dice que está controlado y dirigido por este último (niyāmyatva).
 तत् = आगैयाले इह-इच् चचेतनङ्गळ् विषयत्तिले उपायोपेयत्वे-उपायमायिरुक्कैयुम् उपेयमायिरुक्कैयुम् तव = उऩक्कु, तत्त्वम् = मुक्यस्वरूपमागुम्, न तु गुणौ = उपायत्व उपेयत्वङ्गळ् उपसर्जनमल्ल; औपाधिकमल्ल, अतः = इदऩाल्-इप्पडि तॆळिन्दिरुप्पदाल् त्वाम् = उऩ्ऩै अव्याजं शरणम् = व्याजमागाद मुक्यमाऩ सरणमाग अल्लदु अव्याजम् = वेऱॊरु प्रयोजनत्तैक् कॊळ्ळामल् अभजम् = अडैन्देऩ् ऎऩ्ऱदाम्.  
 इदऩ् करुत्तावदु— पतिं विश्वस्य ऎऩ्गिऱ उपनिषद्वाक्यमाऩदु तिरुमालैच् चचेतनासचेतनङ्गळ् ऎल्लावऱ्ऱिऱ्कुम् शेषी ऎऩ्गिऱदु.  
 शेषशेषिभावमाऩदु ऎऩ्ऩ ऎऩ्ऱु आराय्न्दु परगतातिशयाधानेच्छया उपादेयत्वमेव यस्य स्वरूपम् स शेषः ; परः शेषी ऎऩ्ऱु वेदार्थसङ्ग्रहत्तिल् अरुळिऩार् अदऩ् पॊरुळै उपादत्ते ऎऩ्ऱ पूर्वार्धत्तिल् सङ्ग्रहिप्पदाल् वेदत्तिलेये इव्वाऱु सॊल्लप्पट्टदॆऩ्ऱार् ऒऩ्ऱुक् काग ऒऩ्ऱैक् कॊळ्ळुम् पोदु मुदलॊऩ्ऱु शेषियागुम्.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Accordingly, the universe’s being grounded in the Lord’s **nature** is what is here called *ādheyatva*, while its being subject to His **will and governance** is *niyāmyatva*.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अतः जगत् का भगवान् के **स्वरूप** पर आश्रित होना यहाँ *आधेयत्व* है, और उनके **संकल्प तथा शासन** के अधीन होना *नियाम्यत्व* है।
 </details>
 </details>
 
@@ -3310,6 +3890,91 @@ cómo Iśvara es el Śeṣin de todos:
 **ईश्वरऩुडैय ऎजमाऩत्तऩ्मै**  
 ईश्वरऩ् अऩैवरिऩ् ऎजमाऩऩाग उळ्ळाऩ् ऎऩ्ऱे कूऱ वेण्डुम् - कारणम् अवऩुक्कागवे अऩैत्तुम् उळ्ळऩ। श्रीरङ्गराजस्तवत्तिल् (२-८७) - उबादत्ते सत्ता स्तिदि नियमन आत्यै: सित् असिदौ स्वम् उत्तिच्य श्रीमान् इदि वददि वागौबनिषदी । उपायोबेयत्व तदिह तव तत्वम् न तु कुणौ अदस्त्वाम् श्रीरङ्गेसय सरणमव्याजमबजम् - इन्द उलगिल् उळ्ळ अऩैत्तैयुम् उण्डाक्कुवदु, उण्डाक्किय अऩैत्तियुम् निलै निऱुत्तुवदु, अवऱ्ऱै नियमिप्पदु पोऩ्ऱवऱ्ऱैच् चॆय्वदऩ् मूलम् श्रीरङ्गनाच्चियारुडऩ् कूडियवऩाग उळ्ळ श्रीरङ्गनादऩ्, सचेतन-असचेतनङ्गळैत् तऩदु प्रयोजऩत्तिऱ्कागवे ऎऩ्ऱु उणर्त्तुगिऱाऩ्, इव्विदमागवे उबऩिषत्तुक्कळ् कूऱुगिऩ्ऱऩ। श्रीरङ्गनादा! नी शेषियाग (ऎजमाऩऩ्) उळ्ळदाल् जीवऩ् अडैयवेण्डिय इडमागवुम्(उपेयम्), अव्विदम् अडैयप् पिऩ्बऱ्ऱ वेण्डिय मार्गमागवुम्(उपायम्) नीये उळ्ळाय्। इदु उऩदु स्वबावमागवे उळ्ळदु, उऩ्ऩिडम् एदो ऒरु कालत्तिल् वन्दु पुगुन्द तऩ्मै अऩ्ऱु। आगवे, श्रीरङ्गत्तिल् उऱैबवऩे! वेऱु पयऩ् करुदामल् उऩ्ऩिडम् सरणम् पुगुन्देऩ् - ऎऩ्ऱार्। आग, सचेतन-असचेतनङ्गळ् तङ्गळुक्काग इल्लै, अवऩुक्कुप् पयऩ्बडुवदऱ्कागवे उळ्ळऩ। अवऱ्ऱिऩ् स्वबावमे अवऩुक्काग इरुप्पदागुम्। इव्विदम् अवऱ्ऱैत् तऩदु पयऩुक्कागक् कॊळ्ळुम्बोदु अवऩदु कुणङ्गळ् प्रकाशिक्किऩ्ऱऩ।
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+The Lord is the *śeṣin* of all. The Upaniṣadic speech itself, referring to him, says “the Glorious One” and presents everything as existing for him. Here his status as both means and goal is not an accidental quality but his very nature.
+
+**Sāraprakāśikā**
+
+The author first completes the distinction between the two preceding relations and then explains the third body-definition. Scripture beginning with “beyond the waters ...” and ending with “his name is great glory,” as well as “Being alone, he did not delight,” and smṛti such as “Bhagavān delights with beings as a child with toys,” teach that the Lord reclining on the ocean creates sentient and insentient reality for his own divine purpose. Therefore, in accordance with statements such as, “This varied acquisition of bodies is to be offered to Īśvara; the person is born for that,” all activities undertaken by one who seeks mokṣa must be understood as dependent upon Bhagavān. For that reason Bhagavān, the *śeṣin*, is intrinsically both means and goal.
+
+His being “the truth” in this status means that it is primary and natural, because he is the principal correlate of the service performed by the individual soul and because he himself is what is to be attained. It is not merely a secondary attribute, as in sacrificial ritual where the rite such as Jyotiṣṭoma may appear as primary. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The second body-definition has thus been established; now the third is shown. “Existence” means connection at the first moment; “continuance” means persistence of what has come into being; “regulation” includes directing and restraining; “and so on” includes the bestowal of results. These are different modes of causal dependence. “Referring to himself” means referring to his own excellence. “As means and goal” means as protector and *śeṣin*. “Truth” means natural and intrinsic, not adventitious. **[Text cut in transcript.]**
+
+**Mūlam**
+
+As one says, “Therefore, O Lord reclining in Śrīraṅga, I have sought you as refuge without ulterior motive,” all these exist solely for his purpose. By them he himself becomes endowed with manifest excellence.
+
+**Sāraprakāśikā**
+
+Objection: even in ordinary Vedic rites performed for worldly or heavenly results, Bhagavān is ultimately the one who enables the action and all the fruits are in fact portions of his manifestation. Even when the performer does not recognize the rite as worship of Bhagavān or the result as given by him, the result still depends upon him. Why then should Bhagavān's being both means and goal be said to be primary only in liberation from bondage?
+
+The answer is that in the experience of ordinary ritual results there may be no awareness of Bhagavān at all; therefore he is not consciously experienced there as means and goal. But release from bondage cannot occur without knowledge of Bhagavān, and after release all fruits are experienced precisely as manifestations of Bhagavān. Therefore in the liberative context Bhagavān alone is primarily both means and goal. Thus, “I sought you as refuge without ulterior motive” means: because my nature, continuance, and activities are for your purpose, the burden of my protection and the fruit of that protection alike belong to you. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Ulterior motive” means independent desire for a separate fruit. “Without ulterior motive” means without such desire. This is the intended sense of the authoritative statement. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The Lord as the universal Śeṣin**
+
+**9. What does it mean to say that Īśvara is the Śeṣin of all?**
+
+The Upaniṣadic teaching, summarized by Śrī Parāśara Bhaṭṭar, is quoted:
+
+> **[Reading restored from context]** “Śrīmān accepts sentient and insentient reality, through granting existence, continuance, governance, and the rest, entirely with Himself as the end for which they exist. Thus speaks the Upaniṣadic word. Therefore, in Your case, being the means and being the goal are intrinsic to Your very reality and are not accidental qualities. O Lord reclining at Śrīraṅgam, for that reason I have taken You alone as the guileless refuge.”
+
+By saying that the Lord is *śeṣin* of **all**, the statement includes both realms, every sentient and insentient entity in them, and even Śrī Mahālakṣmī as eternally inseparable from the Lord. Scriptural and traditional passages also make clear the inseparability of Śrī and the Lord. Lakṣmaṇa’s words are cited in the sense: “O Rāghava, neither Sītā nor I can live even for a moment separated from You.” Another passage states that the divine consort is the beloved of the Lord who is the Śeṣin of all, while she too possesses her own distinctive relation to Him. These citations are brought to show that the Lord’s status as support, governor, and universal Śeṣin is scripturally established.
+
+The verse of Parāśara Bhaṭṭar is then explained. **Śrīmān**, Nārāyaṇa inseparably united with Śrī Mahālakṣmī, “accepts” all sentient and insentient entities by bestowing and maintaining their existence, preserving them, regulating them, granting experiences, and finally granting liberation, all **with Himself as their purpose**. The Upaniṣads teach this. Consequently His being the **means of attainment (*upāya*)** and the **object to be attained (*upeya*)** is not an adventitious excellence added to Him from outside; it belongs to the truth of what He is.
+
+Therefore the devotee says to Śrī Raṅganātha: “I have sought You as my refuge, without pretext, without bargaining, and without seeking an ulterior return.” The word *avyāja* can also be understood as qualifying the taking of refuge itself: the surrender is free of ulterior purpose. Just as the servant’s true end is the Lord alone, his refuge too is the Lord alone.
+
+The purport is this. At dissolution sentient and insentient reality abides in a subtle state. At creation the Lord brings it into gross manifestation, causes name and form to appear, enters all beings as their indwelling Self, and conducts the divine play. Their existence, continuance, and governance are therefore under Him. Further, He makes the sentient capable of experience and the insentient into objects and instruments of experience. All of this is **“for Himself” (*svam uddiśya*)**—for His divine purpose, enjoyment, and play.
+
+The Brahma-sūtra phrase **“as in the world, mere play” (*lokavat tu līlā-kaivalyam*)** and the saying “Bhagavān rejoices with beings as a child with playthings” are cited to illuminate this divine play. Numerous Upaniṣadic passages likewise show that the creation, maintenance, governance, and use of sentient and insentient reality are the Lord’s sport and that all rests in Him.
+
+Yet the Lord is never to be conceived as isolated from Śrī. The saying “He did not delight when alone” is recalled. In every divine activity He is eternally with His consort; she is His *sahadharmacāriṇī*, sharing His divine purposes. Their creative, sustaining, and saving activity is therefore the activity of the **divine couple**, Śrī and Nārāyaṇa, in inseparable unity.
+
+Because the entire manifestation is for the purpose of the divine couple, They are not only the **means** for the worldly and transcendent welfare of souls but also the **goal** to be enjoyed and served. Their *upāyatva* and *upeyatva* are natural and intrinsic, not contingent attributes. Even when the individual has committed offences, the Lord’s true nobility is manifested precisely in showing goodness to the offender. The traditional maxim says: “What merit is there in being good only to one who has done good? He who is good even to one who has done harm is truly called good.” Thus, by some gracious pretext, He becomes both means and goal even for the offending soul.
+
+The devotee therefore recognizes Śrī and Nārāyaṇa as the causelessly compassionate refuge who seek no repayment from us. The teaching is summarized in the sense: **“Śrīmān Nārāyaṇa, whose body is the whole universe, is our Lord; He grants liberation and is the One to be enjoyed by the liberated.”** Hence the divine couple alone are the supreme reality for us and the refuge to whom we resort.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**भगवान् का सर्वशेषित्व**
+
+**9. ईश्वर सर्वशेषि हैं—इसका क्या अर्थ है?**
+
+श्रीपराशरभट्ट द्वारा संक्षेपित औपनिषदिक भाव का श्लोक उद्धृत है:
+
+> **[प्रसंग से पाठ पुनःस्थापित]** “श्रीमान् भगवान् चेतन और अचेतन को सत्ता, स्थिति, नियमन आदि प्रदान करके केवल अपने ही प्रयोजन के लिए स्वीकार करते हैं—ऐसा उपनिषद्-वाणी कहती है। इसलिए आपके लिए उपायतत्त्व और उपेयतत्त्व आपके स्वरूपगत सत्य हैं, बाहर से आए हुए गुण नहीं। हे श्रीरङ्गशय, इसी कारण मैंने आपको निष्कपट शरण के रूप में ग्रहण किया है।”
+
+भगवान् को **सर्वशेषि** कहने में दोनों विभूतियाँ, उनमें स्थित सभी चेतन-अचेतन, और भगवान् से नित्य अविभक्त श्रीमहालक्ष्मी भी सम्मिलित हैं। श्री और भगवान् की अविभाज्यता दर्शाने के लिए परम्परागत वचन दिए जाते हैं। लक्ष्मण का कथन इस अर्थ में उद्धृत है—“हे राघव, न सीता और न मैं, आपसे वियुक्त होकर एक मुहूर्त भी जीवित रह सकते हैं।” अन्य वचन में भगवान् की दिव्यपत्नी को सर्वशेषि ईश्वर की प्रिय बताया गया है और उसका भी उनसे विशिष्ट सम्बन्ध प्रतिपादित है। इन प्रमाणों से भगवान् का आधारत्व, नियन्तृत्व और सर्वशेषित्व स्पष्ट किया जाता है।
+
+पराशरभट्ट के श्लोक की व्याख्या इस प्रकार है। **श्रीमान्**—अर्थात् श्रीमहालक्ष्मी से नित्य संयुक्त नारायण—समस्त चेतन-अचेतन की सत्ता देते हैं, उनकी स्थिति बनाए रखते हैं, उन्हें नियन्त्रित करते हैं, भोग प्रदान करते हैं और अन्ततः मोक्ष देते हैं; यह सब वे **अपने ही प्रयोजन** के लिए स्वीकार करते हैं। उपनिषद् यही बताती हैं। इसलिए उनका **उपायत्व** और **उपेयत्व** बाहर से प्राप्त कोई विशेष गुण नहीं, बल्कि उनके स्वरूप का ही सत्य है।
+
+इसीलिए भक्त श्रीरङ्गनाथ से कहता है—“मैंने आपको निष्कपट शरण के रूप में ग्रहण किया है; किसी बहाने, सौदे अथवा प्रत्युपकार की अपेक्षा से नहीं।” *अव्याज* को शरणग्रहण का विशेषण भी माना जा सकता है—ऐसी शरणागति जिसमें अन्य प्रयोजन नहीं। जैसे सेवक का परम प्रयोजन भगवान् अकेले हैं, वैसे ही उसकी शरण भी वे ही हैं।
+
+तात्पर्य यह है कि प्रलय में चेतन-अचेतन सूक्ष्मावस्था में रहते हैं। सृष्टिकाल में भगवान् उन्हें स्थूलावस्था में प्रकट करते हैं, नाम-रूप प्रदान करते हैं, सबमें अन्तर्यामी आत्मा होकर प्रवेश करते हैं और अपनी लीला चलाते हैं। उनकी सत्ता, स्थिति और नियमन सब भगवान् के अधीन हैं। वे चेतनों में भोक्तृत्व की सामर्थ्य और अचेतनों में भोग्यत्व की स्थिति उत्पन्न करते हैं। यह सब **“स्वमुद्दिश्य”**—अपने दिव्य प्रयोजन, आनन्द और लीला के लिए है।
+
+ब्रह्मसूत्र का वचन **“लोकवत् तु लीलाकैवल्यम्”** तथा यह कथन कि “भगवान् भूतों के साथ वैसे क्रीड़ा करते हैं जैसे बालक खिलौनों से”—इसी दिव्य लीला को स्पष्ट करते हैं। अनेक उपनिषद्वाक्य भी बताते हैं कि चेतन-अचेतन की सृष्टि, स्थिति, नियमन और उपयोग भगवान् की लीला है और सब उन्हीं पर आश्रित है।
+
+किन्तु भगवान् को कभी श्री से पृथक् नहीं मानना चाहिए। “एकाकी रमण नहीं करता” का भाव स्मरण कराया गया है। प्रत्येक दिव्य क्रिया में वे अपनी दिव्य पत्नी के साथ हैं; श्री उनकी *सहधर्मचारिणी* हैं। सृष्टि, पालन और रक्षण की गतिविधि इसलिए अविभाज्य **दिव्यदम्पति—श्री और नारायण—** की संयुक्त दिव्य लीला है।
+
+सम्पूर्ण जगत् दिव्यदम्पति के प्रयोजन के लिए प्रवर्तित है; अतः वे जीवों के लौकिक और पारलौकिक कल्याण के **उपाय** ही नहीं, बल्कि प्राप्तव्य **उपेय** भी हैं। उनका उपायत्व और उपेयत्व स्वाभाविक है, औपाधिक नहीं। जीव अपराधी हो तब भी उसकी ओर करुणा करना भगवान् की साधुता की वास्तविक महिमा है। नीति-वचन है—“जो उपकारी के प्रति अच्छा है, उसकी साधुता में विशेष क्या? जो अपकारी के प्रति भी अच्छा है, वही सचमुच साधु कहलाता है।” अतः वे किसी कृपामय व्याज से अपराधी जीव के लिए भी उपाय और उपेय बनते हैं।
+
+भक्त इसीलिए श्री-नारायण को निष्कारण करुणामय शरण मानता है जो हमसे कोई प्रत्युपकार नहीं चाहते। शिक्षा का सार इस अर्थ में दिया गया है: **“श्रीमान् नारायण, जिनका शरीर सम्पूर्ण जगत् है, हमारे पति हैं; वे मोक्षदाता हैं और मुक्तों के भोग्य हैं।”** अतः दिव्यदम्पति ही हमारे लिए परतत्त्व और परमाश्रय हैं।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3480,6 +4145,20 @@ Esto está siendo Śeṣī.
 अतिशयवाऩागै ऎऩ्गिऱ अतिशय
 पदत्ताल् परगतातिशय ऎऩ्गिऱ भाष्यकार श्रीसूक्तियै स्मरिप्पित्तदाम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+What then does it mean that the Lord is *Śeṣin*? He accepts and enjoys the sentient and insentient entities that He has arranged **for His own divine purpose**, although the very nature of those entities is to exist for another. Their highest good lies precisely in being useful to Him. The Upaniṣads teach that all sentient and insentient reality exists for the Supreme Person. For insentient things, their fulfilment consists in being enjoyed by Him. For conscious beings, even worldly experience and liberation ultimately enter into His divine play and enjoyment; and the soul’s own true good consists in becoming an object and instrument of His service.
+
+The apparent worldly notion that the individual soul treats insentient things and other persons merely as objects for its own independent enjoyment is therefore a delusion. Their final orientation is to the Supreme Lord.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+भगवान् के *शेषि* होने का अर्थ यह है कि जिन चेतन-अचेतन तत्त्वों को उन्होंने अपने दिव्य प्रयोजन के लिए व्यवस्थित किया है, वे सब उनके उपयोग और आनन्द के लिए हैं। उन वस्तुओं का स्वभाव ही परार्थता है। उनका सर्वोच्च कल्याण भगवान् के प्रयोजन में लगना है। उपनिषद् बताते हैं कि समस्त चिदचिद्वस्तु परमपुरुष के लिए है। अचेतन का सार्थकत्व भगवान् का भोग्य बनने में है। चेतनों के लौकिक भोग और मोक्ष भी अन्ततः भगवान् की लीला और आनन्द में प्रवेश करते हैं; और जीव का अपना सच्चा प्रयोजन उनके कैङ्कर्य का पात्र और साधन बनना है।
+
+लौकिक दृष्टि में जीव अचेतन पदार्थों तथा अन्य जीवों को केवल अपने स्वतन्त्र भोग का साधन मानता है; यह भ्रम है। सबका अन्तिम परार्थत्व परमेश्वर में है।
+</details>
 </details>
 
 ## ज्ञान-फलम्
@@ -3612,6 +4291,15 @@ y por existir únicamente para su maestro?"
 आधाराधेयभावत्ताले इत्यादियिल् नियमत्
 तैयुम् सेर्त्तुक्कॊळ्ग.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The benefit of understanding the support–dependent relation**
+
+**10. What benefit comes to the individual from knowing these relations of support and supported, Śeṣin and śeṣa, controller and controlled?**
+
+First, one gains true knowledge of one’s own nature. Just as the Lord’s essential and auspicious qualities never exist apart from Him and are therefore inseparable qualifications, so the individual understands: **I can never exist apart from the Lord; my very self is an inseparable dependent mode of Him.** This is the gain of *svarūpa-jñāna*.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3706,6 +4394,15 @@ Incluso como sus propios atributos Jñāna y Śakti o poder.
 <details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
 
 अपृथक्सिद्धस्वरूपलाभमावदु स्वात्मस्वरूपं परमात्मा- पृथक्सिद्धम् ऎऩ्गिऱ तॆळिवु.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**आधार-आधेयादि भावों के ज्ञान का प्रयोजन**
+
+**10. आधार-आधेय, शेष-शेषि और नियन्ता-नियाम्य भावों को जानने से जीव को क्या फल मिलता है?**
+
+पहला फल है अपने स्वरूप का यथार्थ ज्ञान। जैसे भगवान् के स्वरूपधर्म और कल्याणगुण उनसे कभी पृथक् न होकर अपृथक्सिद्ध विशेषण हैं, वैसे ही जीव समझता है—**मैं सर्वेश्वर से कभी पृथक् होकर स्वतन्त्र सत्ता नहीं रखता; मेरा स्वभाव ही उनका अविनाभावी, परतन्त्र प्रकार होना है।** यही *स्वरूपज्ञान-लाभ* है।
 </details>
 </details>
 
@@ -3849,6 +4546,18 @@ adecuado para la concepción que tiene sobre su naturaleza.
 
 आत्माभिमानेति तिरुवाय्मॊऴि 9-4-4ल्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Second, from understanding the relation of Śeṣin and *śeṣa*, the soul acquires a taste for the **puruṣārtha corresponding to its true nature**. A person who identifies with the body desires food, drink, house, pleasure, and other bodily ends. One who has loosened bodily identification may desire subtler enjoyments. One who thinks merely “I am a self of knowledge and bliss” may seek isolated self-experience or *kaivalya*. But one who knows “I am the servant, the *śeṣa*, of the Lord” develops desire for liberation whose essence is uninterrupted **kaiṅkarya** to Him.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+दूसरा फल शेष-शेषि-भाव के ज्ञान से होता है। जीव अपने **स्वरूपानुकूल पुरुषार्थ** में रुचि प्राप्त करता है। देहाभिमानी व्यक्ति अन्न, पान, गृह, आराम आदि में रुचि रखता है। जिसका देहाभिमान घटा है वह सूक्ष्मतर भोग चाहता है। जो केवल “मैं ज्ञानानन्दस्वरूप आत्मा हूँ” इतना ही जानता है वह आत्मानुभवमात्र *कैवल्य* की ओर आकृष्ट हो सकता है। किन्तु जो जानता है—“मैं भगवान् का दास, उनका शेष हूँ”—वह ऐसे मोक्ष की इच्छा करता है जिसका स्वरूप भगवान् का अखण्ड **कैङ्कर्य** है।
+
+इन विभिन्न अभिरुचियों में अन्तिम ही जीव के वास्तविक स्वरूप के अनुरूप है। मनुष्य के लिए अन्न, देवताओं के लिए अमृत, कुत्ते के लिए अपवित्र आहार, पशु के लिए तृण—जैसे उनकी जीवनोपयोगी वस्तुएँ हैं, वैसे ही श्रेष्ठ भागवत के लिए **भगवत्कैङ्कर्य ही जीवन है।**
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3965,6 +4674,81 @@ no requiere ninguna ayuda auxiliar para ayudarlo.
 <details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
 
 ईट्टु अरुम्बदवुरैयिल्, ‘इदु पिळ्ळैयिऩ् वचनं’ ऎऩ्ऱु कूऱप्पॆऱ्ऱदु.
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+What benefit does the individual soul gain from understanding this support-supported relation and the other relations? Through the support relation it gains knowledge of its inseparable dependence, like the dependence of its own knowledge, power, and other qualities. Through the *śeṣa-śeṣin* relation it understands the true orientation of selfhood and purpose. **[Reconstructed from OCR.]**
+
+**Sāraprakāśikā**
+
+An objection says: the particular ritual a person performs is a means only for that performer, not for others. Likewise Bhagavān, if accepted as a means by one person, should become a means only for that person; otherwise there would be over-extension. Thus perhaps Bhagavān's being a means depends upon a person's act of acceptance and is not intrinsic. This is not so. Scripture calls Bhagavān “the bridge to immortality” and says “He is rasa, bliss itself,” without restricting the corresponding persons. Hence his status as means and goal is unconditional with respect to all.
+
+Still, not everyone is liberated simultaneously, because beginningless causes of divine restraint keep the bound soul in saṃsāra. Only when those causes are removed through bhakti or prapatti, by the Lord's own favor, is Bhagavān attained. Thus the Lord, the *śeṣin* of all, while enjoying his divine play, causes his own favor to arise at the proper opportunity in accordance with each being's karma and liberates them. His status as means and goal therefore remains intrinsic.
+
+The point is also that all beings have the Lord's excellence as their sole purpose. The author now asks what practical use there is in knowing the three relations already established—being supported, being controlled, and being a *śeṣa*. Their use is to establish the self's defining attributes: having no other support, no other purpose, and no other refuge. Wrong knowledge of the self, taste for inferior goals based upon that error, and adoption of means for those inferior ends obstruct engagement in the means appropriate to the supreme goal. Thus the knowledge produced by these relations removes those obstacles. “According to one's identification ...” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The commentator states the defining characteristic of *śeṣitva*: being the one for whose purpose another exists. He then introduces the question of the extraordinary benefit produced in a seeker by these support-supported relations, which are the principal distinctive doctrine. **[Text cut in transcript.]**
+
+**Mūlam**
+
+A person's taste for a goal accords with the identity he assumes. Through the *śeṣa-śeṣin* relation and the controller-controlled relation, the soul acquires a taste for the goal appropriate to its true nature and understands the corresponding means.
+
+**Sāraprakāśikā**
+
+Scripture says, in effect, “What one identifies with determines what one seeks.” Food is proper for human beings, nectar for the gods, refuse for dogs, grass for cattle; the good live by service alone. Just as one who identifies as an animal desires grass, one who identifies as a human desires human food, and one who identifies as a god desires nectar, so one who identifies oneself as *śeṣa* naturally desires *kainkarya*.
+
+Through the *śeṣa-śeṣin* relation, the knowledge “I am the Lord's *śeṣa*” gives rise to the conviction that the burden of protecting me belongs to him alone. Through knowledge that one is controlled by Bhagavān, one recognizes that one has no independence in actions intended for the excellence of the supreme *śeṣin*. Thus knowledge that Bhagavān himself is the means arises. Therefore the means is Bhagavān himself, corresponding to the human goal of *kainkarya* without any independent purpose other than him. This principle is common to the practitioner of bhakti and the practitioner of prapatti.
+
+The distinction is only this: Bhagavān, the *śeṣin* of all, himself causes a person with such knowledge and capacity for worship to undertake bhakti; the person who has the same knowledge but is incapable of bhakti is caused to undertake *bharanyāsa*. Thus both means are equally congruent with the soul's true nature. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Inseparably established nature” means obtaining knowledge that one's nature is inseparably dependent. The cited maxim concerning different foods according to different identities explains “according to self-identification.” The goal corresponding to the self's true nature is the state of *kainkarya* performed solely for the *śeṣin*. The special means is this: for the protection of his own dependent, who is controlled by him and has no other resource, the Lord himself is the proper means. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Thus one comes to know the means that is independent of any other support. Therefore, from these relations, the conscious self is understood as having no other support, no other purpose, and no other refuge.
+
+The statement that the means is “independent” means that its capacity to protect does not depend upon the soul's independent control. When an ordinary person performs some action, he depends upon other assisting factors not under his control; but for Bhagavān all such factors are under his own control. Hence he is independent of another means. Since the ācāryas say he is the Lord of all, the intended restriction is the exclusion of every other independent protector. These meanings are taught by the three mysteries. **[Reconstructed from OCR.]**
+
+**Sāraprakāśikā**
+
+Because bhakti and prapatti are merely occasions, and they too remain dependent upon Bhagavān, the Lord's independence is not compromised. The author then answers the question: what defining characteristics of the self follow from these relations? From inseparable dependence together with being supported comes “having no other support.” From *śeṣatva* comes “having no other purpose.” From inseparable dependence together with being controlled comes “having no other refuge.”
+
+“Having no other support” excludes the insentient from being the ultimate ground, because sentient beings and Bhagavān are not equally supported by another. “Having no other purpose” means, while desiring Bhagavān's pleasure, absence of expectation from anything other than him; this too distinguishes the conscious soul from insentient things. “Having no other refuge” means being fit to know oneself as protected by Bhagavān, in the absence of any other means or protector. The “other” excluded by *ananya* includes all independent alternatives. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The conviction is: “The Lord himself is the means already present for me.” The author concludes the results of the stated relations as dispositions to be contemplated by the conscious soul: “Therefore from these ...”
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Among these different possible inclinations, only the last conforms fully to the soul’s true nature. For ordinary beings, food is life; for the gods, nectar; for a dog, impure food; for cattle, grass. In the same way, for the highest devotees who know their *śeṣatva*, **service to the Lord itself is life and nourishment**.
+
+Third, understanding that the Lord is both the Śeṣin and the supreme controller yields knowledge of the means appropriate to one’s nature. The Lord Himself is the **siddhopāya**, the already-established and independently effective Means. According to capacity, śāstra may prescribe *bhakti* or *prapatti* as the soul’s adopted discipline; but the causal efficacy behind all these is the compassionate Lord Himself. Right disposition, attainment of a true teacher, and the performance of bhakti or prapatti are all possible through Him. Thus the soul learns that He alone is the fundamental saviour.
+
+The knowledge of these three relations therefore produces three decisive recognitions:
+
+1. Because the Lord is the soul’s sole foundation, the soul understands itself as **ananya-ādhāra**—having no other ultimate support.
+2. Because the soul is His *śeṣa*, it recognizes itself as **ananya-prayojana**—existing for no independent end other than Him. Therefore in liberation it desires uninterrupted service to Him alone.
+3. Because He is the supreme controller and Śeṣin, the soul recognizes Him as the **siddhopāya** and becomes **ananya-śaraṇa**—one who has no other ultimate refuge or saving means.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+तीसरा फल यह है कि भगवान् को शेषि और परम नियन्ता जानने से जीव अपने स्वरूपानुकूल उपाय को समझता है। स्वयं भगवान् **सिद्धोपाय** हैं—नित्य सिद्ध, स्वतन्त्र और वास्तविक मोक्षोपाय। साधक की योग्यता के अनुसार शास्त्र भक्ति अथवा प्रपत्ति जैसे साध्योपाय का विधान करता है; पर उन सबके पीछे कार्यकारक शक्ति कृपासागर भगवान् की ही है। सात्त्विक संस्कार, सद्गुरु की प्राप्ति, और भक्ति अथवा प्रपत्ति का अनुष्ठान—सब उन्हीं की कृपा से सम्भव हैं। अतः जीव समझता है कि मूल रक्षक वही हैं।
+
+इन तीन सम्बन्धों का यथार्थ ज्ञान जीव में तीन निर्णायक भाव उत्पन्न करता है:
+
+1. भगवान् ही एकमात्र आधार हैं—इससे जीव **अनन्याधार** है, उसका कोई अन्य परम आधार नहीं।
+2. जीव भगवान् का शेष है—इससे वह **अनन्यप्रयोजन** है, भगवान् के अतिरिक्त उसके अस्तित्व का कोई स्वतन्त्र प्रयोजन नहीं; इसलिए मोक्ष में वह अखण्ड भगवत्कैङ्कर्य चाहता है।
+3. भगवान् परम नियन्ता और शेषि हैं—इससे वे ही **सिद्धोपाय** हैं और जीव **अनन्यशरण** है, उसके लिए कोई अन्य परम रक्षक या मोक्षोपाय नहीं।
 </details>
 </details>
 
@@ -4095,6 +4879,20 @@ y no tiene otro protector que Bhagavān.
 <details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
 
 श्री देशिकऩ् गद्यभाष्यत्तिले “आत्माभिमानानुगुणपुरुषार्थव्यवस्थया। भगवत्पारतन्त्र्यादि प्रबुद्धस्य सुखायते॥” ऎऩ्ऱवाऱु मुऴु च्लोकमुळ्ळदु.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+These are not incidental states but qualities expressive of the soul’s true nature: **no other support, no other end, no other refuge.** Śrīmān Nārāyaṇa alone is the soul’s basis, the One for whom it exists, and its saving destination.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+ये आकस्मिक गुण नहीं, बल्कि जीव के स्वरूप को प्रकट करने वाले धर्म हैं—**अन्य आधार नहीं, अन्य प्रयोजन नहीं, अन्य शरण नहीं।** श्रीमान् नारायण ही आधार हैं, उन्हीं के लिए जीव है, और वही उसका परम गन्तव्य तथा रक्षक हैं।
+
+अचेतन में ये तीन भाव सचेतन अर्थ में नहीं कहे जा सकते, क्योंकि कोई जीव उसका निकट आधार अथवा उपयोगकर्ता हो सकता है। किन्तु जीवात्मा अपने सत्य स्वरूप में केवल परमेश्वर का है।
+
+यहाँ श्रीमहालक्ष्मी के विषय में शंका हो सकती है—क्या जीव उन पर भी आश्रित, उनके प्रयोजन का और उनकी शरण लेने वाला नहीं? उत्तर है कि नारायण सदा **श्रीविशिष्ट** हैं। “अन्य आधार नहीं, अन्य प्रयोजन नहीं, अन्य शरण नहीं”—ये सभी कथन **श्रीविशिष्ट नारायण** के विषय में हैं, कभी महालक्ष्मी से पृथक् नारायण के विषय में नहीं। अतः विरोध नहीं।
 </details>
 </details>
 
@@ -4282,6 +5080,40 @@ y no está impregnado de nada menos que Nārāyana.
 इदु मेल्विवरण वाक्यत्ताले स्पष्टमागुम्.  
 समासत्वयत्तालुम् इदि नाराणामयनं ऎऩ्गिऱ तत्पुरुष समासत्ताले आधारत्वं सॊल्लप्पॆऱ्ऱदु, नारम् अयनं यस्य ऎऩ्ऱ बहुव्रीहि समासत्तिल् नारमाऩ जगत् परमात्मावुक्कु आदारमागादागैयाले अयन
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+An insentient object cannot possess these three in the conscious sense because a sentient user may also serve as its immediate support and beneficiary. But the individual self, properly understood, belongs solely to the Supreme Lord.
+
+A question arises concerning Śrī Mahālakṣmī: is not the soul also dependent upon Her, useful to Her, and does it not resort to Her? The answer is that Nārāyaṇa is **eternally qualified by Śrī**; the expressions “no other support, purpose, or refuge” refer to **Śrī-viśiṣṭa Nārāyaṇa**, Nārāyaṇa never separated from Mahālakṣmī. Thus there is no contradiction.
+
+**These meanings are taught by the three Rahasyas**
+
+The text now shows that all the meanings established above—support, governance, *śeṣatva*, bodyhood, having no other support, no other end, and no other refuge—are contained in the three sacred mantras.
+
+**In the Mūla-mantra**
+
+In the first secret, the *mūla-mantra*, the word **Nārāyaṇa** yields both a *tatpuruṣa* and a *bahuvrīhi* analysis. Through these are known His being the support and all-pervading ground of reality; and through these, the soul’s state of having no other support and its true dependent nature are established.
+
+As a *ṣaṣṭhī-tatpuruṣa*, **Nārāyaṇa = nārāṇām ayanam**, “the ayana of the nāras.” The *nārās* are the eternal sentient and insentient realities. From the verbal sense associated with *ayana*, He is understood as the **goal reached**, the **One who brings about attainment**, and the **abode or support in whom all rest**. Thus Nārāyaṇa’s supportership, the soul’s dependence upon Him, and its having no other ultimate support are made explicit.
+
+As a *bahuvrīhi*, the expression signifies **He for whom the nāras are an ayana**, that is, He who has all the eternal realities denoted by *nara* as His abode/body and who pervades them as their inner Self. This indicates His all-pervasiveness and, consequently, His universal control; it also implies the jīva’s state of being controlled. The term “and so forth” in the root exposition includes these further implications.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**ये सब अर्थ रहस्यत्रय में प्रतिपादित हैं**
+
+अब यह दिखाया जाता है कि ऊपर स्थापित अर्थ—आधारत्व, नियाम्यत्व, शेषत्व, शरीरत्व, अनन्याधारत्व, अनन्यप्रयोजनत्व और अनन्यशरणत्व—तीनों रहस्यों में निहित हैं।
+
+**मूलमन्त्र में**
+
+प्रथम रहस्य मूलमन्त्र में **नारायण** शब्द को *तत्पुरुष* और *बहुव्रीहि*—दोनों प्रकार से ग्रहण किया जाता है। इनसे भगवान् का धारकत्व और सर्वव्यापकत्व ज्ञात होता है; और उसी से जीव का अनन्याधारत्व तथा परतन्त्र स्वरूप प्रकाशित होता है।
+
+षष्ठी-तत्पुरुष रूप में **नारायण = नाराणाम् अयनम्**—“नारों का अयन।” *नार* नित्य चेतन-अचेतन तत्त्व हैं। *अयन* की धात्वर्थ-व्युत्पत्ति से भगवान् **प्राप्य**, **प्रापक** और **आधार**—तीनों रूप में समझे जाते हैं: वे प्राप्त किए जाते हैं, वे स्वयं प्राप्ति कराते हैं, और उन्हीं में सब स्थित है। इससे नारायण का आधारत्व, जीव का आधेयत्व और अनन्याधारत्व प्रकट होता है।
+
+बहुव्रीहि रूप में अर्थ है—**जिसके लिए नार स्वयं अयन हैं**, अर्थात् जिसके शरीर/आश्रय-रूप में सभी नित्य तत्त्व स्थित हैं और जिनमें वे अन्तर्यामी होकर व्यापते हैं। इससे उनका व्यापकत्व और फलतः सर्वनियन्तृत्व तथा जीव का नियाम्यत्व सूचित होता है। मूल व्याख्या का “आदि” शब्द इन अर्थों को भी ग्रहण करता है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4424,6 +5256,15 @@ y que no tiene otro refugio ni protector que él.
 तद्गर्भमाऩ अदैक् करुत्तिल् कॊण्ड पदं प्रणवम्.  
 पारतन्त्र्यत्तैक् करुत्तिल् कॊण्ड पदम् नमः ऎऩ्बदु, अच्चॊल्लुक्कु, ऎऩक्कु स्वातन्त्र्यमिल्लै ऎऩ्बदु पॊरुळागैयाले पारतन्त्र्यं सिद्धिक्कुम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**नारायणाय** की चतुर्थी भगवान् के प्रति कैङ्कर्य सिखाती है और इसलिए **अनन्यप्रयोजनत्व** स्थापित करती है। परार्थता बताने वाला प्रणव और स्वतन्त्र स्वामित्व तथा स्वोपायत्व का निषेध करने वाला **नमः**—इन दोनों से जीव का **अनन्यप्रयोजनत्व** तथा **अनन्यशरणत्व** भी प्रकट होता है।
+
+उपनिषद्-प्रसिद्ध व्याख्या में **ॐ** में *अ, उ, म* तीन अंश हैं। *अ* विष्णुवाचक और *म* जीववाचक है। *उ* की एक व्याख्या अवधारणार्थक **एव** के रूप में की जाती है। तब अर्थ होता है—**मकारवाच्य जीव अकारवाच्य विष्णु का ही है, किसी अन्य का नहीं।** इससे विशिष्ट शेषत्व और स्वतन्त्र प्रयोजन का अभाव सिद्ध होता है।
+
+दूसरा पद **नमः** रक्षण के विषय में आत्मस्वातन्त्र्य का निषेध करता है। इसे *न + मः* रूप में विभक्त करके “मेरे लिए नहीं; मेरे द्वारा नहीं” का भाव ग्रहण होता है। जीव अपने मोक्ष को स्वतन्त्र रूप से सिद्ध करने वाला नहीं। इस परतन्त्रता से **अनन्यशरणत्व** प्रकट होता है—भगवान् के अतिरिक्त किसी स्वतन्त्र रक्षक उपाय पर आश्रय न रखना।
+</details>
 </details>
 
 ### द्वय-मन्त्रः
@@ -4514,6 +5355,65 @@ La idea de que el Jīva no tenga otro apoyo (ādhāra) es evidente (de la palabr
 
 अनन्यशरणत्वं भक्तऩुक्कुम् उण्डागिलुम् मन्त्ररत्नादिकळिल् प्रपन्नऩुक्काऩ पुष्कलमाऩ अनन्यशरणत्वत्तैक् कॊळ्वदु.  
 उभयभागत्तालुम् = इरण्डु खण्डङ्गळिल् नारायण ऎऩ्ऱ सप्तत्तिलुळ्ळ अयऩसप्तत्तालुम्.
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+How are these meanings obtained from the first rahasya? Through the word *Nārāyaṇa*, by the Tatpuruṣa and Bahuvrīhi compounds, one knows his being the supporter, the all-pervader, and so on, and thereby the soul's nature as having no other support.
+
+**Sāraprakāśikā**
+
+The implied competitor of the word *ananya* is Bhagavān qualified by Lakṣmī; hence these are defining traits of the soul. The author shows that the stated meanings are taught by the three mysteries. In the Mūla-mantra, which has three principal units, the final word supplies the knowledge of a nature qualified by having no other support and related traits. The first unit communicates “having no other purpose,” and the second “having no other refuge.” Thus he begins, “In the word Nārāyaṇa ...” “Controller, all-pervader, and so forth” are meanings of the word. “Having no other support and so forth” includes having no other pervader and related results. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The commentator shows how the Mūla-mantra communicates these meanings. The Tatpuruṣa compound establishes Bhagavān as supporter; the Bahuvrīhi establishes him as all-pervader. Since the universal supporter and universal pervader cannot himself depend upon another support, the soul's exclusive dependence upon him follows. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The first two units contain the ideas of *parārthya* and *pāratantrya*: from these follow “having no other purpose” and “having no other refuge.” In the Dvaya, which makes the act of prapatti explicit, the first half reveals “having no other refuge,” the second “having no other purpose,” while in both halves the word Nārāyaṇa reveals “having no other support.” The Carama-śloka too is to be understood according to this same division.
+
+**Sāraprakāśikā**
+
+“Through both halves” means through the word *Nārāyaṇa* in each of the two halves. In the Carama-śloka, “having no other refuge” is known directly from the words “take refuge in me alone.” “Having no other purpose” is known from the single Lord who is both what is attained and what brings attainment. “Having no other support” is known from the final assurance “do not grieve,” which shows that the protector carries the entire burden of the one who has become his dependent. “Division” means the allocation of these meanings to the respective words and clauses. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Because *oṃ* means “I am *śeṣa* of him alone,” it contains *parārthya*, being for another's purpose. Because *namaḥ* means “I am not mine,” it contains *pāratantrya*, dependence upon another. From *parārthya* follows “having no other purpose,” since the dependent's highest purpose is only the superior person's purpose. From *pāratantrya* follows “having no other refuge,” since the one upon whom a person depends is himself that person's refuge. Through the Nārāyaṇa-words in both halves of the Dvaya, the Tatpuruṣa sense reveals “having no other support.” **[Text cut in transcript.]**
+
+**Mūlam**
+
+In this way the Carama-śloka prescribes the practicable means for bringing under one's favor the already-established means. Yet, for the period in which one undertakes it, certain matters are necessarily to be contemplated. **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+Objection: if every one of these meanings is conveyed in each of the three mysteries, then once one has served its purpose the others seem unnecessary. The author answers that each has a distinct practical function, so all three remain most worthy of adoption. The Carama-śloka teaches the prescription and eligibility for the means and functions as the sentence that brings the practicable act into effect. That may seem sufficient for performing the means; why then is the Aṣṭākṣara needed? Because correct knowledge of the nature of the practitioner, the nature of the goal, and the nature of the one who grants the fruit is necessarily required. The Aṣṭākṣara supplies this. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The Carama-śloka gives “having no other refuge” directly; “having no other purpose” is known from the unity of the one who is both means and goal; “having no other support” from the assurance “do not grieve,” which shows that the Lord himself bears the burden. “This division” is the division such as “this is *śeṣa*, this is *śeṣin*.” Although all three mysteries determine the self and the other topics, the universal “mirror” function belongs especially to the Aṣṭākṣara, and therefore its special use is now explained. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The dative in **Nārāyaṇāya** teaches *kaiṅkarya* directed to Him and thus establishes **ananya-prayojanatva**, existing for no end other than Him. The *praṇava*, which teaches the soul’s existence for another, and **namaḥ**, which teaches the rejection of independent self-ownership and self-reliance, together manifest the soul’s **ananya-prayojanatva** and **ananya-śaraṇatva**.
+
+In **oṃ**, according to the Upaniṣadic analysis, there are three phonetic elements: *a*, *u*, and *m*. *A* primarily denotes Viṣṇu; *m* denotes the individual self. One interpretation takes *u* as the restrictive particle “only.” The resulting sense is: **the jīva denoted by m belongs to Viṣṇu denoted by a alone, and to no one else.** This teaches exclusive *śeṣatva* and therefore the absence of any independent purpose.
+
+The second word, **namaḥ**, denies self-ownership in the matter of protection. Analysed as *na* + *maḥ*, it conveys: **“not mine; not by me.”** The soul does not possess independent agency or self-sufficiency in securing its own salvation. From this dependence comes **ananya-śaraṇatva**, resort to no independent saving means apart from the Lord.
+
+**In the Dvaya-mantra**
+
+The *Dvaya* is the mantra that makes the performance of *śaraṇāgati* manifest. In its **first member**, “I take refuge … I surrender,” the soul’s having no other refuge is explicit. In its **second member**, which culminates in service to Nārāyaṇa, the soul’s having no other end is explicit. In **both members**, the word Nārāyaṇa teaches that there is no other ultimate support. Thus all three truths appear in the Dvaya.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**द्वयमन्त्र में**
+
+द्वयमन्त्र शरणागति के अनुष्ठान को प्रकाशित करता है। उसके **पूर्वखण्ड**—“मैं शरण ग्रहण करता हूँ, प्रपत्ति करता हूँ”—में अनन्यशरणत्व स्पष्ट है। **उत्तरखण्ड** में नारायण के कैङ्कर्य की प्रार्थना से अनन्यप्रयोजनत्व प्रकट है। और **दोनों खण्डों** में उपस्थित नारायण-शब्द से अनन्याधारत्व सिद्ध होता है। इस प्रकार तीनों भाव द्वय में हैं।
 </details>
 </details>
 
@@ -4624,6 +5524,24 @@ or by implication or purport arising indirectly from the meaning of the words.
 <details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
 
 शाब्दमागवुम् इदि.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**In the Carama-śloka**
+
+The same three meanings are also found in the Lord’s final teaching. “**Take refuge**” directly teaches that no other saving means is to be relied upon. “**In Me alone**” makes the Lord alone both the attaining means and the One to be attained, and thus implies that there is no independent end apart from Him. “**I shall release you from all sins; do not grieve**” shows that He Himself removes the impurity and obstacle of His own dependent soul; thus the soul has no other foundation for salvation. These meanings are expressed partly directly by the words and partly by necessary implication.
+
+One might ask: if all three meanings occur in each of the three secrets, are all three secrets really necessary? Would not one suffice? The answer is that each has a distinct function.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**चरमश्लोक में**
+
+ये तीनों भाव भगवान् के चरमोपदेश में भी मिलते हैं। “**शरणं व्रज**” सीधे अनन्यशरणत्व सिखाता है। “**मामेकम्**” से भगवान् ही एकमात्र प्रापक और प्राप्य हैं—इससे अनन्यप्रयोजनत्व अनिवार्यतः प्रकट होता है। “**मैं तुम्हें सभी पापों से मुक्त कर दूँगा; शोक मत करो**” से ज्ञात होता है कि अपने शरीरभूत जीव का मल और बाधा भगवान् स्वयं दूर करते हैं; इस प्रकार मुक्ति में कोई दूसरा आधार नहीं। कुछ अर्थ शब्द से प्रत्यक्ष और कुछ आवश्यक तात्पर्य से सिद्ध होते हैं।
+
+यदि तीनों अर्थ तीनों रहस्यों में हैं तो प्रश्न उठता है—क्या तीनों रहस्य आवश्यक हैं? एक ही पर्याप्त क्यों नहीं? उत्तर यह है कि प्रत्येक का पृथक् प्रयोजन है।
 </details>
 </details>
 
@@ -4783,6 +5701,24 @@ Como en un pequeño espejo que refleja formas más grandes. +++(5)+++
 वेदत्तिऱ्कु उपबृंहणमाऩ श्रीमत्रामायणत्तिल् “स भ्रातुः”, ऎऩ्गिऱ श्लोकद्वयत्ताले द्वयमन्त्रार्थं विवरिक्कप्पट्टिरुप्पदु पोल् तिरुमन्त्रत्तिल् कीऴ्च्चॊऩ्ऩ अर्थङ्गळुम्.  
 पलविडङ्गळिल् विळक्कप्पट्टिरुप्पदै धारणसौकर्यत्तिऱ्काग अप्पुळ्ळार् अरुळिच् चॆय्द वगैयै इङ्गे विवरित्तुक् कूऱुगिऱार्.  
 इदिल् इत्यादियाल्.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The **Carama-śloka** commands the adopted means (*sādhyopāya*) of surrender for bringing the already-established Means (*siddhopāya*), the Lord, into saving relation with the soul. The **Dvaya** is the practical mantra of that surrender, expressing and enacting its disposition. The **Mūla-mantra**, like a small mirror in which a large object can be seen in concentrated form, teaches all the principal truths that must be contemplated at the time of that surrender—who the Lord is, who the self is, what their relation is, and what the true goal is. Hence all three are necessary and mutually complementary.
+
+**The Mūla-mantra as a compendium of everything to be known**
+
+The tradition now explains how the Mūla-mantra contains, in summary, all matters that must be known. The teachers transmit a concise interpretation received from their predecessors.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**चरमश्लोक** सिद्धोपाय भगवान् को अपने रक्षण में प्रवृत्त कराने के लिए साधक से अपेक्षित *साध्योपाय* शरणागति का विधान करता है। **द्वय** उसी शरणागति का अनुष्ठानात्मक मन्त्र है, जो उसकी वृत्ति को व्यक्त करता है। **मूलमन्त्र** छोटे दर्पण की तरह है जिसमें विशाल वस्तु संक्षेप से दिखाई देती है; वह शरणागति के समय ध्यान में रखने योग्य सभी मुख्य तत्त्व बताता है—भगवान् कौन हैं, जीव कौन है, दोनों का सम्बन्ध क्या है और सच्चा प्रयोजन क्या है। इसलिए तीनों आवश्यक और परस्पर पूरक हैं।
+
+**मूलमन्त्र—समस्त ज्ञातव्य अर्थों का संग्रह**
+
+अब परम्परा यह बताती है कि मूलमन्त्र सभी ज्ञातव्य तत्त्वों को संक्षेप में कैसे समेटता है। आचार्य अपने पूर्वाचार्य से प्राप्त एक संक्षिप्त रहस्यार्थ आगे प्रदान करते हैं।
 </details>
 </details>
 
@@ -5005,6 +5941,71 @@ Y luego el Jīva que requiere su protección.
 तॆऩ्ऱुम् वियन्दु इव्वऩुसन्धानत्तिल् ऎऩ्ऱ सॊल्लैयुम् सेर्त्तार्.  
 अग्रतः प्रययौ रामः सीता मध्ये सुमध्यमा ।
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+The sacred Aṣṭākṣara clarifies all these matters concisely, like a small mirror that displays very large forms. In the first syllable one should understand them also through the example “Rāma went in front ...”
+
+**Sāraprakāśikā**
+
+The author illustrates and removes the objection with the “small mirror.” The Aṣṭākṣara's power to reveal all that is necessarily required is shown by a traditional ācārya explanation. In the verse, “Rāma went in front, Sītā in the middle, and Lakṣmaṇa, bow in hand, followed behind,” the protector appears first, then Lakṣmī, then Lakṣmaṇa as the one protected and dependent. Similarly, through the sounds *a*, *u*, and *m* one recognizes in order the protector, the mediating Puruṣakāra, and the protected soul. This indicates both the relation of *śeṣatva* qualified by Lakṣmī and the soul's being protected by them. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The two later mysteries are reminders of the same meaning and serve as operative sentences, while the Aṣṭākṣara alone provides the primary, comprehensive experience. Hence the image of the mirror. Objection: does the Mūla-mantra really present the meanings in proper order? In *oṃ*, when one first reflects “*m* is the self that belongs to *a*,” the self may seem the primary intended subject and Bhagavān secondary. The answer is the example of Rāma's chariot: even if Arjuna appears superficially central, consideration of his power shows that Bhagavān alone is truly primary. Likewise examination of the dative and the full syntax establishes Bhagavān's primacy. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The implications found in the first word, **oṃ**, may be understood through two illustrative scriptural scenes: Arjuna’s chariot and the Rāmāyaṇa statement **“Rāma proceeded in front”**. In *oṃ* are the three elements *a, u, m*. *A* denotes Viṣṇu and *m* the individual self. The intervening *u* admits more than one traditional explanation. On the restrictive interpretation, it functions like **eva**, “alone,” teaching that the self belongs exclusively to the Lord. The continuation develops these implications in detail.
+
+**The two traditional explanations of *u* in the Praṇava**
+
+The exclusive relation just stated is also taught by the traditional verse:
+
+> “The letter *a* is said to denote Viṣṇu, and the letter *m* denotes the jīva. The eternal relation between the two is made known by *u*.”
+
+The same point is set out in the opening verse attributed here to Hañci Bhaṭṭar. Its purport is that *a* denotes Viṣṇu, who brings about the origination, preservation, and dissolution of the universe; *m* denotes the jīva; and the Praṇava teaches the relation between these two. **[Reading restored from context: several syllables of the Sanskrit verse are defective in the scan.]** Thus the relation of *śeṣin* and *śeṣa* between the Lord and the jīva is established.
+
+This truth may be seen in the scene of **Arjuna’s chariot**. Śrī Kṛṣṇa, the *śeṣin*, stands in front as charioteer and directs; Arjuna, who is *śeṣa*, acts in the battle under His direction, and all that activity is ultimately for the Lord. Śrī Nigamānta Mahādeśika gives expression to this in the *Yādavābhyudaya*: the Lord, while mounted upon and protecting both the warrior and the chariot, visibly displays the primordial division of realities—Lord, conscious self, and insentient matter—and, with the universal Protector in front and the dependent one behind, the chariot bears the very arrangement suggested by the Praṇava. **[Reading restored from context: the printed Sanskrit verses are partly corrupt in OCR; the translation follows the intelligible sense of the text and commentary.]**
+
+The point is not merely that three realities—*acit*, *cit*, and Īśvara—must be admitted from the Veda. They are beginninglessly together in a definite relation. On Arjuna’s chariot, Śrī Kṛṣṇa, the Lord of all, is in front as the One who drives and protects; Arjuna and the chariot are behind and are governed by Him. The arrangement therefore makes visible the meaning: **the jīva denoted by *m* is dependent upon Viṣṇu denoted by *a*, and is governed by Him.**
+
+There is also a **second explanation of *u***: *u* denotes **Śrī, Mahālakṣmī**. The traditional verse says in substance:
+
+> “By *a* is denoted Viṣṇu, Hari, Lord of all worlds. By *u* is denoted Lakṣmī, inseparably associated with Viṣṇu. The letter *m* denotes the servant of both. Such is the meaning of the Praṇava.”
+
+Accordingly, the jīva, who is servant, is *śeṣa* to the divine couple—Viṣṇu and Lakṣmī, the Lord and Lady of all worlds—and every form of its *kaiṅkarya* belongs to Them both, not to anyone independently of Them.
+
+The same order is illustrated by the Rāmāyaṇa statement:
+
+> “Rāma went in front; Sītā, the slender-waisted, was in the middle; behind them followed Lakṣmaṇa, bow in hand.”
+
+Rāma in front signifies the Lord; Sītā in the middle shows that Śrī too is inseparably associated with Him and is the Mistress to whom the servant belongs; Lakṣmaṇa, following both with bow in hand, represents the jīva as servant of both. His very bearing of the bow shows that **service to Them is his natural function**. His declaration, “I shall do everything,” likewise displays the jīva’s nature as one whose entire activity is *kaiṅkarya*. Thus the Rāmāyaṇa scene exhibits both the exclusive *śeṣatva* and the *pāratantrya* taught in the Praṇava.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+प्रथम पद **ॐ** में निहित अभिप्राय को दो शास्त्रीय दृश्यों से समझा जा सकता है—अर्जुन का रथ और रामायण का वाक्य **“राम आगे चले।”** ॐ में *अ, उ, म* तीन अंश हैं। *अ* विष्णुवाचक और *म* जीववाचक है। मध्य का *उ* परम्परा में एकाधिक प्रकार से व्याख्यात है। अवधारणार्थक व्याख्या में वह **एव—“ही”** का अर्थ देता है और सिखाता है कि जीव केवल भगवान् का है। आगे इसी का विस्तृत निरूपण है।
+
+**प्रणव के *उकार* की दो पारम्परिक व्याख्याएँ**
+
+अभी प्रतिपादित अनन्य-सम्बन्ध को परम्परागत श्लोक भी सिखाता है—
+
+> “अकार विष्णुवाचक कहा गया है और मकार जीववाचक है। उन दोनों का नित्य-सम्बन्ध उकार से प्रकाशित होता है।”
+
+यही विषय यहाँ हञ्चि भट्टार के नाम से उद्धृत प्रथम श्लोक में भी निरूपित है। उसका तात्पर्य यह है कि *अ* उस विष्णु का वाचक है जो जगत् की उत्पत्ति, रक्षा और प्रलय करता है; *म* जीव का वाचक है; और प्रणव उन दोनों के सम्बन्ध का उपदेश करता है। **[प्रसंग से पाठ पुनःस्थापित: संस्कृत श्लोक के अनेक अक्षर मुद्रित/OCR-पाठ में विकृत हैं।]** इससे भगवान् और जीव का *शेषि–शेष* सम्बन्ध सिद्ध होता है।
+
+इस तत्त्व को **अर्जुन के रथ** में प्रत्यक्ष उदाहरण के समान देखा जा सकता है। शेषी श्रीकृष्ण आगे सारथि होकर स्थित हैं और प्रेरणा देते हैं; शेषभूत अर्जुन उनके नियमन में युद्धरूप समस्त कर्म करता है, और वह समस्त प्रवृत्ति अन्ततः स्वामी के लिए ही है। श्रीनिगमान्त महादेशिक अपने *यादवाभ्युदय* में इस भाव को व्यक्त करते हैं—भगवान् योद्धा और रथ, दोनों की रक्षा करते हुए आदिकालिक तत्त्व-विभाग को दृश्य कर देते हैं; सर्वरक्षक आगे है, उसके अधीन रहने वाला पीछे है, अतः रथ की व्यवस्था प्रणव के अर्थ को ही मानो मूर्त करती है। **[प्रसंग से पाठ पुनःस्थापित: उद्धृत संस्कृत श्लोकों का OCR अत्यन्त विकृत है; अनुवाद ग्रन्थकार की स्पष्ट व्याख्या के अनुसार है।]**
+
+अर्थ केवल इतना नहीं कि वेद से *अचित्, चित्* और ईश्वर—ये तीन तत्त्व मानने चाहिए। ये तीनों अनादिकाल से एक निश्चित सम्बन्ध में साथ-साथ विद्यमान हैं। अर्जुन के रथ में सर्वेश्वर श्रीकृष्ण आगे रथ चलाने और रक्षा करने वाले हैं; अर्जुन और रथ पीछे हैं और उनके द्वारा नियन्त्रित हैं। अतः दृश्य व्यवस्था यह अर्थ प्रकट करती है—**मकारवाच्य जीव अकारवाच्य विष्णु के अधीन है और उन्हीं से नियन्त्रित है।**
+
+उकार की **दूसरी व्याख्या** भी है—*उ* का अर्थ **श्री, महालक्ष्मी** है। परम्परागत श्लोक का भाव है—
+
+> “अकार से समस्त लोकों के ईश्वर हरि विष्णु कहे जाते हैं। उकार से विष्णु से अविच्छिन्न लक्ष्मी कही जाती हैं। मकार उन दोनों के दास को बताता है; यही प्रणव का लक्षण है।”
+</details>
 </details>
 
 #### नमो - भागवत-कैङ्कर्यम्
@@ -5167,6 +6168,76 @@ y este último en obedecer y servir a Bharata).
 सियिल् चतुर्थियिऩ् अर्थत्तिऱ्कुम् अडैवाग अप्पुळ्ळार् अरुळिच्चॆय्द
 उदाहरणङ्गळै मेले अरुळिच्चॆय्गिऱार्.  
 द्वितीयेत्यादियाल्.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The second word, *namaḥ*, illustrated by Bharata and Śatrughna**
+
+The meanings arising from the second word of the Mūla-mantra, **namaḥ**, both directly from the word and by implication, may be understood from the histories of **Bharata** and **Śatrughna**. The Ācārya’s intention is that the principal meanings of the Mūla-mantra can be contemplated through the conduct of Sītā, Rāma, Lakṣmaṇa, Bharata, and Śatrughna.
+
+In the foregoing illustration Sītā and Rāma stand for the supreme Reality, while Lakṣmaṇa, the servant-jīva, shows that service is his very nature. From “Sītā in the middle” it is further shown that, although the jīva is *śeṣa* to the Lord, it is also *śeṣa* to Lakṣmī, who is inseparably united with Him.
+
+Bharata would not rule the kingdom that came to him through his mother’s independent scheme. He regarded himself always as dependent upon Śrī Rāma, made his *pāratantrya* manifest, and devoted himself to the service of Rāma’s sandals. Thus the import of **namaḥ** becomes visible: “I, the jīva denoted by *m*, am *śeṣa* to the Lord denoted by *a* alone; I am not my own.” This is the soul’s exclusive *śeṣatva* and dependence.
+
+Once *śeṣatva* to Bhagavān is admitted, the soul also has *śeṣatva* to **Śrī** and to **Bhagavatas**. Śrī’s lordship over the jīva is supported both by the Praṇava teaching in which *u* denotes Lakṣmī and by statements such as:
+
+> “The twofold *vibhūti* is *śeṣa* to Me and to My consort.”
+
+The text then gathers **Bhagavata-śeṣatva** under the implication of *namaḥ*. There is no defect of “belonging to another” in this, because the Lord Himself delights in His devotees. The Gītā says, “He is exceedingly dear to Me,” and, “The man of knowledge is My very self, in My view.” Since Bhagavān Himself ordains and loves service to His Bhagavatas, service to them does not contradict exclusive belonging to Him.
+
+The excellence of Bhagavata-śeṣatva is taught at greater length elsewhere from the Padma Purāṇa, Bhāgavata, Mahābhārata, and other authorities. The Rāmāyaṇa too displays it vividly. **Śatrughna**, being constantly devoted to the service of the supreme Bhagavata Bharata, attained his end with particular ease. The verse says in substance that when the sinless Bharata went to his maternal uncle’s home, Śatrughna—“the perpetual destroyer of enemies”—was **taken along by him out of affection**. The word “taken” is used to show Śatrughna’s conspicuous dependence upon Bharata.
+
+Likewise, the four rākṣasas who came taking refuge with the great Bhagavata **Vibhīṣaṇa** obtained the presence of Śrī Rāma, the Supreme Person, without obstruction. Vibhīṣaṇa himself encountered at least a momentary impediment before acceptance, whereas his companions, by adhering to him, had none. The text therefore praises the greatness of Bhagavata-śeṣatva in a verse whose sense is:
+
+> “Worship of the glorious Bhagavatas is superior to the prescribed worship of Bhagavān; transgressing a Śrī Vaiṣṇava is more grievous than showing disrespect to Śrī Viṣṇu; and the sanctifying contact associated with the devotees of Acyuta is of surpassing greatness. Therefore remain always attentive in relation to them.”
+
+**[Reading restored from context: the final pādas of this Sanskrit verse are badly damaged in the transcript; only the sense explicitly explained by the Kannada commentary is translated.]**
+
+Thus Śrīman Nārāyaṇa, qualified by Lakṣmī, is the *śeṣin*; the jīva is *śeṣa* to the divine couple and to the supreme Bhagavatas. The conduct of Sītā, Rāma, Lakṣmaṇa, Bharata, and Śatrughna displays these truths.
+
+**“I do not exist apart from You; You do not exist apart from me”**
+
+The text next turns from the implications of the Praṇava and *namaḥ* to the word **Nārāyaṇa**. It cites the Tamil statement:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अतः दासरूप जीव समस्तलोक-मिथुन विष्णु और लक्ष्मी—दिव्य दम्पति—दोनों का शेष है; उसका प्रत्येक प्रकार का कैङ्कर्य उन्हीं दोनों के लिए है, उनसे स्वतन्त्र किसी अन्य के लिए नहीं।
+
+रामायण का यह वचन उसी क्रम को दृष्टान्तरूप से दिखाता है—
+
+> “राम आगे चले; सुन्दर-कटि सीता मध्य में थीं; और धनुष धारण किए लक्ष्मण उनके पीछे चले।”
+
+आगे राम स्वामी का द्योतन करते हैं। मध्य में सीता यह दिखाती हैं कि श्री उनसे अविच्छिन्न हैं और सेवक की स्वामिनी भी हैं। दोनों के पीछे धनुष लेकर चलने वाले लक्ष्मण जीव का रूपक हैं, जो दोनों का दास है। उनका धनुष धारण करना भी यह बताता है कि **उन दोनों का कैङ्कर्य करना ही उसका स्वाभाविक धर्म है।** “मैं सब कुछ करूँगा” जैसी उनकी प्रतिज्ञा भी जीव के सर्वाङ्गीण कैङ्कर्य-स्वभाव को प्रकाशित करती है। इस प्रकार रामायण का यह प्रसंग प्रणव में निहित जीव के अनन्यार्ह-शेषत्व और पारतन्त्र्य—दोनों को प्रकट करता है।
+
+**द्वितीय पद *नमः*—भरत और शत्रुघ्न के चरित्र द्वारा**
+
+मूलमन्त्र के दूसरे पद **नमः** से शब्दतः और अर्थतः जो तत्त्व निकलते हैं, उन्हें **भरत** और **शत्रुघ्न** के वृत्तान्तों से समझना चाहिए। आचार्य का अभिप्राय यह है कि सीता, राम, लक्ष्मण, भरत और शत्रुघ्न के आचरण से मूलमन्त्र के मुख्य अर्थों का अनुसन्धान किया जा सकता है।
+
+पूर्व उदाहरण में सीता-राम परम तत्त्व का निर्देश करते हैं और दासभूत लक्ष्मण यह बताते हैं कि सेवा ही जीव का स्वरूप है। “सीता मध्य में” से यह भी प्रकट होता है कि जीव भगवान् का शेष होने के साथ-साथ उनसे अविच्छिन्न श्रीलक्ष्मी का भी शेष है।
+
+भरत ने माता की स्वतन्त्र योजना से प्राप्त राज्य को अपने अधिकार की वस्तु मानकर स्वीकार नहीं किया। वे सदा अपने को श्रीराम के अधीन मानते रहे, अपना पारतन्त्र्य प्रकट किया और श्रीराम की पादुकाओं की सेवा में प्रवृत्त हुए। इस प्रकार **नमः** का अर्थ जीवित उदाहरण में प्रकट होता है—“मकारवाच्य मैं जीव अकारवाच्य भगवान् का ही शेष हूँ; मैं अपना नहीं हूँ।” यही अनन्य-शेषत्व और पारतन्त्र्य है।
+
+भगवच्छेषत्व स्वीकार होने पर जीव का **श्री-शेषत्व** और **भागवत-शेषत्व** भी सिद्ध होता है। श्री के प्रति शेषत्व प्रणव की उस व्याख्या से सिद्ध है जिसमें उकार लक्ष्मीवाचक है, और ऐसे प्रमाण-वचनों से भी—
+
+> “उभय-विभूति मेरे और मेरी पत्नीरूप श्री—दोनों की शेषभूता है।”
+
+इसके बाद ग्रन्थ **भागवत-शेषत्व** को भी *नमः* के तात्पर्य में ग्रहण करता है। इसमें “किसी दूसरे का शेष हो जाना” नामक दोष नहीं आता, क्योंकि भगवान् स्वयं अपने भक्तों से अत्यन्त प्रसन्न होते हैं। गीता के वचन हैं—“वह मुझे अत्यन्त प्रिय है” और “ज्ञानी तो मेरे मत में मेरा आत्मा ही है।” जब भगवान् स्वयं भागवत-सेवा को विधान और प्रेम करते हैं, तब भागवतों की सेवा भगवान् के प्रति अनन्य-सम्बन्ध के विरुद्ध नहीं होती।
+
+भागवत-शेषत्व का उत्कर्ष पद्मपुराण, भागवत, भारत आदि प्रमाणों से आगे विस्तार से सिद्ध किया गया है। रामायण भी इसे अत्यन्त स्पष्ट करता है। **शत्रुघ्न**, जो परमभागवत भरत की सेवा में सदा तत्पर रहे, बहुत सरलता से अपने प्रयोजन को प्राप्त हुए। श्लोक का भाव है कि जब निष्पाप भरत मातुलकुल जा रहे थे, तब “नित्य-शत्रुघ्न” शत्रुघ्न को प्रेमपूर्वक **अपने साथ ले गए**। “ले गए” पद से भरत के प्रति शत्रुघ्न का पारतन्त्र्य विशेष रूप से सूचित है।
+
+इसी प्रकार परमभागवत **विभीषण** का आश्रय लेकर आए चार राक्षस बिना किसी बाधा के परमपुरुष श्रीराम के सान्निध्य में पहुँच गए। स्वयं विभीषण की स्वीकृति में क्षणभर का अवरोध हुआ, परन्तु उनके आश्रित साथियों के लिए वैसा अवरोध भी नहीं आया। अतः भागवत-शेषत्व की महिमा की प्रशंसा एक श्लोक में इस भाव से की गई है—
+
+> “श्रीमद्भागवतों की अर्चना भगवान् की विधिपूर्वक पूजा से भी श्रेष्ठ कही गई है; श्रीविष्णु के अनादर से भी श्रीवैष्णव का उल्लङ्घन अधिक गुरुतर है; और अच्युत के भक्तों से सम्बद्ध पावन संस्पर्श की महिमा अत्यधिक है। इसलिए उनके विषय में सदा सावधान रहो।”
+
+**[प्रसंग से पाठ पुनःस्थापित: संस्कृत श्लोक के उत्तरार्ध के अनेक अक्षर नष्ट/विकृत हैं; यहाँ केवल कन्नड़ टीका द्वारा स्पष्ट किए गए अर्थ का अनुवाद है।]**
+
+इस प्रकार लक्ष्मीविशिष्ट श्रीमन्नारायण शेषी हैं; जीव दिव्यदम्पति और परमभागवतों का शेष है। सीता, राम, लक्ष्मण, भरत और शत्रुघ्न के चरित्र इस तत्त्व को मूर्त रूप में दिखाते हैं।
+
+**“मैं आपके बिना नहीं; आप भी मेरे बिना नहीं”**
+
+अब ग्रन्थ प्रणव और *नमः* के तात्पर्यों के बाद **नारायण** शब्द की व्याख्या करता है और तमिल वचन उद्धृत करता है—
 </details>
 </details>
 
@@ -5402,6 +6473,79 @@ y en śrīrāma también, quien se fue con ellos.
 वोमॆऩ्ऱ निऩैवालुम्, परद राज्यत्तिऱ्कु सिऱिदुम् सेदम्
 तगादॆऩ्ऱ कृपैयालुम् कूड अऴैत्तुच्चॆल्ल माट्टादिरुन्द
 रामऩ् तऩ्ऩडिच्चोदिक्कु ऎऴुन्दरुळुम्बोदु कोसल तसऐन्दुक् कळै विट्टिरुक्कमाट्टामल् अऴैत्ते सॆऩ्ऱऩऩे.
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+In the second unit, through the nature of the word and through the nature of its meaning, one understands the conduct of Bharata and Śatrughna. One should also understand the relation indicated by the Tamil declaration: “O Nārāyaṇa, see that I cannot exist without you; and you cannot exist without me.”
+
+**Sāraprakāśikā**
+
+In the second unit, *namaḥ*, the very form of the word communicates complete dependence upon Bhagavān, for it is interpreted: “I am not mine; I belong only to Bhagavān.” The nature of the meaning further communicates service to the devotees. Dependence upon Bhagavān becomes fully practiced only when, understanding Bhagavān's command—“Therefore my devotees are to be worshiped especially”—one also performs *bhāgavata-kainkarya*.
+
+The Tamil declaration means: “O Nārāyaṇa, I do not exist without you; you too do not exist without me.” By the Tatpuruṣa and Bahuvrīhi senses it teaches the impossibility of mutual separation. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+In the order of meaning, Bhagavān is primary. In the order of sounds too, the objection does not arise: in the Rāmāyaṇa verse, the meanings of *a* and *u*, the two *śeṣins*, appear first like Rāma and Sītā, while the self denoted by *m* appears afterward like Lakṣmaṇa. The word *namaḥ* directly conveys exclusive dependence upon Bhagavān, while its implied meaning includes dependence upon the *bhāgavatas*. This second meaning is not unknown: Bharata, who lived in subordination to the sandals in the kingdom he did not desire, exemplifies exclusive dependence upon Bhagavān, while Śatrughna's life in subordination to Bharata exemplifies dependence upon the foremost devotee. The Tamil verse then illustrates the two meanings of *Nārāyaṇa*: he is that upon whom the *naras* depend for existence and continuance, and he is one who cannot remain apart from them. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+> “O Nārāyaṇa, see! I do not exist apart from You; and You do not exist apart from me.”
+
+Its meaning is: **I have no existence apart from You, the support of all; and, when the matter is properly considered, You too are never without me.** Without the Lord the jīva cannot exist. Conversely, without the sentient and insentient realities as His inseparable modes or body, the Lord would not be describable in the manifested relational forms “the Supreme,” “Parabrahman,” “Lord of all,” and the like. This does not imply equality or mutual independence; it expresses the inseparable **support-supported, controller-controlled, body-Self relation**.
+
+**The two compounds in the word *Nārāyaṇa***
+
+The word **Nārāyaṇa** admits two principal grammatical analyses.
+
+First, as a **ṣaṣṭhī-tatpuruṣa**: *nārāṇām ayanam*—“the *ayana* of the nāras.” The *nāras* are the aggregate of eternal realities; *ayana* conveys that He is their **goal, the One through whom attainment occurs, and their support or abiding ground**.
+
+Second, as a **bahuvrīhi**: *nārāḥ ayanaṃ yasya saḥ*—“He whose *ayana* is the nāras,” that is, He who has the eternal realities themselves as His abode/body and remains within them as **Antaryāmin**, their inner Self.
+
+Both senses are present in the cited Tamil verse: its first clause is suited to the *tatpuruṣa* sense and its second to the *bahuvrīhi* sense.
+
+To make these meanings vivid, the text takes as its illustration the people of **Kosala** and Śrī Rāma, the perfectly endowed son of Emperor Daśaratha.
+
+For the *tatpuruṣa* sense, consider the condition of the kingdom when Rāma departed for the forest in order to preserve his father’s truth. Sumantra reports to Daśaratha:
+
+> “O great king, in your realm, wasted by sorrow for Rāma, even the trees, though bearing flowers, sprouts and buds, are withered. The rivers are heated and diminished in water; the ponds and lakes are affected; the forests and pleasure-groves have dried leaves.”
+
+The point is that, in separation from Rāma, Kosala’s moving and unmoving beings seemed bereft of their very vitality. When Rāma returned and was consecrated king, the reverse is expressed by the statement, **“the trees were ever flowering and ever fruitful.”** Thus the relation to the sustaining Lord is made perceptible through the example.
+
+The *bahuvrīhi* sense—He who indwells and governs all—is illustrated by what happened when Śrī Rāma finally entered the **Sarayū** on His way to the supreme abode. The narrative says that all the moving and unmoving beings followed Him. Those human beings who entered the waters of the Sarayū abandoned their human bodies, ascended celestial vehicles, and obtained a divine state; even animals that reached the river obtained radiant divine bodies, and the moving and unmoving beings that came to the bank attained a divine destination. **[Reading restored from context: several Sanskrit words in the cited verses are corrupt, but the Kannada explanation is clear.]**
+
+Another verse describes the people of Ayodhyā shedding tears and being overcome by the force of grief when they contemplated separation from Rāma. From these passages the text draws the contemplative point that the Lord does not stand unrelated to the jīvas, nor can the jīvas subsist apart from Him: their **ādhāra-ādheya** and **niyāmaka-niyāmya** relation is real and inseparable.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+> “हे नारायण! देखिए—मैं आपके बिना नहीं हूँ; और आप भी मेरे बिना नहीं हैं।”
+
+अर्थ यह है—**समस्त के आधार आपसे पृथक् मेरा अस्तित्व नहीं; और यथार्थतः विचार करने पर आप भी मुझसे रहित नहीं रहते।** भगवान् के बिना जीव की सत्ता नहीं। दूसरी ओर, चित्-अचित् तत्त्व उनके अविच्छिन्न प्रकार/शरीर न हों तो सम्बन्धात्मक रूप से उन्हें “पर”, “परब्रह्म”, “सर्वेश्वर” आदि कहना सम्भव न होगा। इससे किसी प्रकार की समानता अथवा परस्पर स्वतन्त्रता अभिप्रेत नहीं; अभिप्राय वास्तविक **आधार–आधेय, नियामक–नियाम्य और शरीर–शरीरी सम्बन्ध** है।
+
+***नारायण* शब्द के दो समास**
+
+**नारायण** शब्द की दो मुख्य समास-व्युत्पत्तियाँ हैं।
+
+पहली, **षष्ठी-तत्पुरुष**—*नाराणाम् अयनम्*, अर्थात् “नारों का अयन।” *नार* नित्य पदार्थों के समुदाय हैं; *अयन* से वे उनके **प्राप्य, प्राप्ति कराने वाले तथा आधार/आश्रय** ज्ञात होते हैं।
+
+दूसरी, **बहुव्रीहि**—*नाराः अयनं यस्य सः*, अर्थात् “जिसके लिए नार ही अयन हैं”; भाव यह कि नित्य पदार्थ उन्हीं का आश्रय/शरीर हैं और वे उनमें **अन्तर्यामी**, उनके आत्मा होकर स्थित हैं।
+
+उद्धृत तमिल वचन में दोनों अर्थ हैं—प्रथम भाग तत्पुरुषार्थ और द्वितीय भाग बहुव्रीह्यार्थ को सूचित करता है।
+
+इन अर्थों को अनुभवगम्य बनाने के लिए ग्रन्थ **कोसल देश** और दशरथ महाराज के सर्वगुणसम्पन्न पुत्र श्रीराम को दृष्टान्त बनाता है।
+
+तत्पुरुषार्थ के लिए उस दशा को देखिए जो सत्यरक्षण के लिए राम के वनगमन के पश्चात् राज्य में हुई। सुमन्त्र ने दशरथ से कहा—
+
+> “हे महाराज! आपके राज्य में राम-वियोग के दुःख से क्षीण होकर पुष्प, अंकुर और कलियों से युक्त वृक्ष भी मुरझा गए हैं। नदियों का जल तप्त और अल्प हो गया है; ताल और सरोवर सूख रहे हैं; वन और उपवनों के पत्ते शुष्क हो गए हैं।”
+
+अर्थ यह है कि राम से वियोग में कोसल के चराचर मानो अपनी जीवनी-शक्ति ही खो बैठे। जब राम लौटे और उनका राज्याभिषेक हुआ तो विपरीत स्थिति “**वृक्ष नित्य पुष्पित और नित्य फलित थे**” कहकर व्यक्त की गई। इससे पोषक-आधार भगवान् से सम्बन्ध का दृष्टान्त स्पष्ट होता है।
+
+बहुव्रीह्यार्थ—सबमें अन्तर्यामी और नियन्ता होना—उस प्रसंग से समझाया गया है जिसमें श्रीराम परमपदगमन के लिए **सरयू** में प्रवेश करते हैं और समस्त चराचर उनका अनुसरण करते हैं। वर्णन है कि जिन मनुष्यों ने सरयू में प्रवेश किया, उन्होंने मानुष देह त्यागकर दिव्य विमानों को प्राप्त किया; पशुओं ने भी नदी का जल प्राप्त कर प्रकाशमय दिव्य शरीर धारण किए; और तट तक पहुँचने वाले चराचर ने दिव्य गति पाई। **[प्रसंग से पाठ पुनःस्थापित: उद्धृत संस्कृत श्लोकों में कई पद विकृत हैं; कन्नड़ व्याख्या स्पष्ट है।]**
 </details>
 </details>
 
@@ -5672,6 +6816,99 @@ y que dejó los pies de Rāma para acompañar a su devoto, Bharata.
 इदुवुम् इवरुडैय अवतार विशेषमाऩ
 ऎऩ्ऱविडत्तिल् करुदप्पॆऱुम्.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+This relation denoted by Nārāyaṇa is to be understood through the people of Kosala and the son of Daśaratha. The *parārthya* and *pāratantrya* which appeared in the first two units attain their highest limit in the third unit. In the dative ending, one should understand the service desired by the *śeṣin* through the conduct of Iḷaya Perumāḷ and through the conduct of the divine Sandal, his special manifestation. **[Reconstructed from Tamil-Sanskrit prose.]**
+
+**Sāraprakāśikā**
+
+This also indicates being supported and being pervaded. “Parārthya reaching its highest limit” means extending all the way to the devotees. When *parārthya* and *pāratantrya* reach that limit, the dative in *Nārāyaṇāya* establishes the prayability of *kainkarya* to Bhagavān. “The divine Sandal” means the Pādukā. From Rāmānuja/Lakṣmaṇa's conduct together with Rāma one understands service to Bhagavān as having Bhagavān alone for its purpose; from the Pādukā's withdrawal and remaining with Bharata one understands service to the devotee as having the devotee alone for its purpose, in accordance with “I shall provide for your security and welfare.” Scripture says that the Lord's sandals are a manifestation of Śeṣa, and thus the Pādukā is treated as his special form.
+
+The expression “this is the method graciously taught by Appuḷḷār for contemplating the meaning of the Tirumantra” indicates a compact illustrative method for making the Aṣṭākṣara's meaning clear. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Because both *parārthya* and *pāratantrya* are rooted in the same relation, Lakṣmaṇa's “I shall do everything” is the service desired by the *śeṣin* and was prayed for as the fruit by the dependent Lakṣmaṇa. The Pādukā, however, accepted as fruit the cessation of service directly desired by itself when the *śeṣin* desired it to remain with Bharata. Therefore there is no impossibility in the service desired by the *śeṣin* becoming the dependent's own highest fruit. “The highest limit” means the final extent. “As a method” means as an explanatory means. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The dative of *Nārāyaṇāya*: kaiṅkarya as the purpose of dependence**
+
+The first two words of the Mūla-mantra—the Praṇava and **namaḥ**—teach, in their fullest form, *śeṣatva* and *pāratantrya* toward Bhagavān and Bhagavatas. These are the principal causes or foundations for the **kaiṅkarya** expressed by the dative ending in the third word **Nārāyaṇāya**. That service is what the jīva most deeply requires, and it is undertaken for the delight of the Lord and of His beloved Bhagavatas.
+
+This can be recognized in two complementary forms. **Lakṣmaṇa** shows *pravṛtti-rūpa-kaiṅkarya*, active service, in his resolve, “I shall do everything.” The **divine sandals**, a special manifestation connected with Lakṣmaṇa/Śeṣa, show *nivṛtti-rūpa-kaiṅkarya*: in obedience to Rāma’s command they withdraw from Rāma, return with Bharata, and rule in accordance with His will. Service may therefore consist either in doing what the Lord commands or in refraining and withdrawing when that is His command.
+
+The explicit dative in **Nārāyaṇāya** teaches that all the jīva’s service is for Śrīman Nārāyaṇa and also for those Bhagavatas who are exceedingly dear to Him. In the syntactic connection **namaḥ Nārāyaṇāya**, the service is shown to be **for the Lord alone and not for the self**. Thus the *śeṣatva* and *pāratantrya* taught in the first two words reach their practical fulfilment in the dative of the third.
+
+Lakṣmaṇa understood this *parārthya* and *pāratantrya* perfectly. Speaking before Sītā to Rāma, he says in substance:
+
+> “O Kākutstha, I am dependent upon You. Though You remain here for a hundred years, I am still under You. Do not leave the choice to me; You Yourself point out the pleasing place and command me, ‘Make the dwelling here.’”
+
+His point is: “I am one whose being is for another; I am not independent. You must command me, and then I act.” Again he says:
+
+> “I shall become fulfilled, and Your purpose too will be accomplished.”
+
+The doctrine expressed is that **our own fulfilment lies precisely in service whose object is the Lord’s purpose**. The text also recalls the description beginning “dwelling, bed, seat, sandals, garment, pillow …,” in which the various forms of service are enumerated. The sandal is itself a *śeṣa*-object, and Lakṣmaṇa is the incarnation of Śeṣa; this provides the link with the following illustration.
+
+**Bharata and the Pādukā: the splendour of dependence**
+
+Bharata made an immense effort to bring Rāma back and refused to assume kingship on his own. When Rāma nevertheless would not return, Bharata was prepared even for a further extreme act. Rāma then gave him His sandals and commanded him. Bharata immediately received the order upon his head, took leave of Rāma, withdrew, and went to Nandigrāma. This history vividly discloses the *pāratantrya* signified by the dative in **Nārāyaṇāya**.
+
+Śrī Keṭṭilūr Narasiṃhācārya cites verses of the *Pādukā-sahasra* for contemplation here. One verse is explained thus: when the Pādukā, adhering to Rāma’s command, rested upon the head of the supreme devotee Bharata, **Lakṣmaṇa, who is Śeṣa-bhūta, saluted it from afar as though saluting his own manifested form**. There is nothing strange in this, because the same Lord who appeared as Daśaratha’s son is Śrī Raṅganātha, and the eternal relation of Lord and Śeṣa is being displayed in another form. **[Reading restored from context: the Sanskrit text of the verse is damaged; translation follows the commentary’s explanation.]**
+
+Another verse praises the Pādukā’s *nivṛtti*-service:
+
+> “O Goddess, jewel-sandal of the Lord of Raṅga! By the daring with which you accepted the commanded return, you surpassed even Maithilī in the splendour of *pāratantrya*.”
+
+The purport is that Rāma had urged Sītā to remain in Ayodhyā, but she would not accept separation and even spoke harsh words to insist on accompanying Him. The Pādukā, however painful separation from Rāma was, accepted His command to go back. In that manifestation of obedience it displays an extraordinary height of dependence.
+
+Śrī Keṭṭilūr Narasiṃhācārya accordingly divides *kaiṅkarya* here into four forms: **(1) parārthya-kaiṅkarya, (2) pāratantrya-kaiṅkarya, (3) Bhagavata-parārthya-kaiṅkarya reaching a high limit, and (4) Bhagavata-pāratantrya-kaiṅkarya reaching its highest limit.** The first two appear in Lakṣmaṇa’s active service: “I shall do everything” displays *parārthya*, and “I am dependent; command me” displays *pāratantrya*. The latter two are displayed in the Pādukā’s obedient withdrawal and its relation to the supreme Bhagavata Bharata.
+
+One may object: Bharata himself installed the Pādukā upon the throne and worshipped it as his deity, offering all royal service to it; yet the commentary has just spoken of the Pādukā as rendering service to Bharata. Is this not contradictory? No. The mutual relation of *śeṣa* and *śeṣin* among Bhagavatas will be established later in the *Paramārtha-kāṣṭhādhikāra*. **Mutual service gives mutual excellence.** By the Pādukā’s service Bharata’s excellence as a supreme devotee was manifested; by Bharata’s royal service the glory of the Pādukā was manifested. Through such reciprocal Bhagavata-kaiṅkarya the Supreme Self dwelling within both is pleased. This is a well-established principle.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+एक अन्य वचन अयोध्यावासियों को राम-वियोग की कल्पना से अश्रु बहाते और शोकवेग से अभिभूत बताता है। इन वचनों से ग्रन्थ का ध्यानार्थ यह है कि भगवान् जीवों से असम्बद्ध नहीं और जीव भगवान् से पृथक् टिक नहीं सकते। उनका **आधार–आधेय** तथा **नियामक–नियाम्य** सम्बन्ध वास्तविक और अविच्छिन्न है।
+
+***नारायणाय* की चतुर्थी—पारतन्त्र्य का प्रयोजन कैङ्कर्य**
+
+मूलमन्त्र के पहले दो पद—प्रणव और **नमः**—अपने पूर्ण तात्पर्य में भगवद् तथा भागवत *शेषत्व* और *पारतन्त्र्य* सिखाते हैं। यही तीसरे पद **नारायणाय** की चतुर्थी से व्यक्त **कैङ्कर्य** के प्रधान कारण हैं। यह सेवा जीव की अत्यन्त अपेक्षित उपलब्धि है और भगवान् तथा उनके प्रिय भागवतों की प्रीति के लिए की जाती है।
+
+इसे दो पूरक रूपों में समझना चाहिए। **लक्ष्मण** “मैं सब कुछ करूँगा” इस भाव से *प्रवृत्तिरूप कैङ्कर्य* दिखाते हैं। **दिव्य पादुका**, जो लक्ष्मण/शेष से विशेष सम्बन्ध रखने वाला अवतार-रूप है, *निवृत्तिरूप कैङ्कर्य* दिखाती है—राम की आज्ञा मानकर वे राम से दूर होती हैं, भरत के साथ लौटती हैं और उनकी इच्छा के अनुसार राज्य का भार सँभालती हैं। अतः सेवा कभी स्वामी की आज्ञा के अनुसार करना है और कभी उनकी आज्ञा से रुकना या लौटना।
+
+**नारायणाय** की व्यक्त चतुर्थी यह सिखाती है कि जीव का समस्त कैङ्कर्य श्रीमन्नारायण और उनके अत्यन्त प्रिय भागवतों के लिए है। **नमः नारायणाय** की वाक्य-योजना में यह सेवा **नारायण के लिए है, अपने लिए नहीं**। इसलिए पहले दो पदों में प्रतिपादित शेषत्व और पारतन्त्र्य तीसरे पद की चतुर्थी में व्यवहारिक पूर्णता पाते हैं।
+
+लक्ष्मण इस *पारार्थ्य* और *पारतन्त्र्य* को पूर्णतः जानते थे। सीता की उपस्थिति में राम से कहते हैं—
+
+> “हे काकुत्स्थ! मैं आपके अधीन हूँ। आप यहाँ सौ वर्ष भी रहें, तब भी मैं आपका परतन्त्र ही हूँ। निर्णय मुझ पर न छोड़िए; आप स्वयं रमणीय स्थान बताकर मुझे आज्ञा दें—‘यहाँ निवास बनाओ।’”
+
+उनका अभिप्राय है—“मेरा अस्तित्व परार्थ है; मैं स्वतन्त्र नहीं। आप आज्ञा देंगे, तभी मैं करूँगा।” पुनः वे कहते हैं—
+
+> “मैं कृतार्थ हो जाऊँगा, और आपका प्रयोजन भी सिद्ध होगा।”
+
+अर्थात् **हमारी कृतार्थता उसी सेवा में है जिसका लक्ष्य भगवान् का प्रयोजन है।** ग्रन्थ “निवास, शय्या, आसन, पादुका, वस्त्र, उपधान…” से आरम्भ होने वाले सेवा-प्रकारों को भी स्मरण कराता है। पादुका स्वयं शेषरूप सेवा-वस्तु है और लक्ष्मण शेषावतार हैं; इससे आगे का दृष्टान्त जुड़ता है।
+
+**भरत और पादुका—पारतन्त्र्य की पराकाष्ठा**
+
+भरत ने राम को वापस लाने का महान् प्रयत्न किया और स्वतन्त्रतः राज्य ग्रहण करने से इनकार किया। जब राम लौटने को तैयार न हुए, तब भरत और भी कठोर संकल्प के लिए तत्पर हुए। राम ने अन्ततः अपनी पादुकाएँ देकर उन्हें आज्ञा दी। भरत ने तुरन्त उस आज्ञा को शिरोधार्य किया, राम को प्रणाम कर निवृत्त हुए और नन्दिग्राम लौट गए। यह वृत्तान्त **नारायणाय** की चतुर्थी में निहित पारतन्त्र्य को अत्यन्त स्पष्ट करता है।
+
+श्री केट्टिलूर नरसिंहाचार्य यहाँ ध्यान के लिए *पादुकासहस्र* के श्लोक उद्धृत करते हैं। एक श्लोक का अर्थ इस प्रकार समझाया गया है—जब पादुका राम की आज्ञा स्वीकार कर परमभक्त भरत के शिर पर विराजी, तब **शेषभूत लक्ष्मण ने दूर से उसे मानो अपने ही प्रकट रूप के समान नमस्कार किया**। इसमें आश्चर्य नहीं, क्योंकि दशरथपुत्र के रूप में अवतीर्ण वही स्वामी श्रीरङ्गनाथ हैं और नित्य शेष–शेषि सम्बन्ध एक अन्य रूप में प्रकट हो रहा है। **[प्रसंग से पाठ पुनःस्थापित: श्लोक का संस्कृत पाठ क्षत है; अर्थ टीका के अनुसार दिया गया है।]**
+
+दूसरा श्लोक पादुका के निवृत्तिरूप कैङ्कर्य की प्रशंसा करता है—
+
+> “हे देवी! हे रङ्गपति की रत्नपादुके! स्वामी की आज्ञा से लौट जाने का साहस स्वीकार करके आपने पारतन्त्र्य की विभूति में मैथिली को भी अतिक्रमित कर दिया।”
+
+तात्पर्य यह है कि राम ने सीता को अयोध्या में रहने को कहा था, किन्तु उन्होंने वियोग स्वीकार नहीं किया और साथ चलने के लिए कठोर वचन तक कहे। पादुका ने राम-वियोग अत्यन्त दुःखद होने पर भी उनकी लौटने की आज्ञा स्वीकार की। इस आज्ञापालन में पारतन्त्र्य का विलक्षण उत्कर्ष दिखाई देता है।
+
+श्री केट्टिलूर नरसिंहाचार्य यहाँ कैङ्कर्य को चार भेदों में रखते हैं—**(1) पारार्थ्य-कैङ्कर्य, (2) पारतन्त्र्य-कैङ्कर्य, (3) उत्कर्ष-सीमा तक पहुँचा भागवत-पारार्थ्य-कैङ्कर्य, और (4) पराकाष्ठा तक पहुँचा भागवत-पारतन्त्र्य-कैङ्कर्य।** पहले दो लक्ष्मण की प्रवृत्तिरूप सेवा में हैं—“मैं सब कुछ करूँगा” पारार्थ्य को और “मैं परतन्त्र हूँ; मुझे आज्ञा दें” पारतन्त्र्य को प्रकट करता है। उत्तर के दो पादुका की आज्ञाकृत निवृत्ति और परमभागवत भरत से उसके सम्बन्ध में प्रकाशित होते हैं।
+
+यह प्रश्न हो सकता है—भरत ने स्वयं पादुका को सिंहासन पर स्थापित कर आराध्यदेवता की तरह पूजा और समस्त राजोपचार अर्पित किए; फिर पादुका को भरत की सेवा करती हुई कैसे कहा जा सकता है? इसमें विरोध नहीं। भागवतों में परस्पर *शेष–शेषि-भाव* का विरोध न होना आगे *परमार्थकाष्ठाधिकार* में सिद्ध होगा। **परस्पर सेवा से परस्पर अतिशय उत्पन्न होता है।** पादुका की सेवा से भरत का परमभक्तत्व विशेष रूप से प्रकाशित हुआ; भरत की राजसेवा से पादुका की महिमा बढ़ी। इस परस्पर भागवत-कैङ्कर्य से दोनों के अन्तर्यामी परमात्मा प्रसन्न होते हैं। यह सिद्ध विषय है।
+</details>
 </details>
 
 #### स्रोतः
@@ -5756,6 +6993,15 @@ fueron atendidos por Śrī Appullar.
 अस्य प्रकारेण, शेषित्वं चेतना
 </details>
 
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The entire sequence involving Sītā, Rāma, Lakṣmaṇa, Bharata, and Śatrughna is a contemplative method for the meaning of the Mūla-mantra graciously taught by the author’s revered teacher **Kaḍāmbi Appuḷḷār**. He was the brother of Śrī Nigamānta Deśika’s mother Toṭārambā and thus his maternal uncle, and from him Deśika received instruction in all the śāstras. A traditional verse states that by the age of twenty he had obtained all the arts and sciences from his maternal uncle, Ātreya Rāmānuja. **[Reading restored from context: the verse’s OCR is defective, but this is the explicit explanation in the commentary.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+सीता, राम, लक्ष्मण, भरत और शत्रुघ्न के इन समस्त वृत्तान्तों को मूलमन्त्रार्थ के अनुसन्धान का उपाय मानना लेखक के गुरुवर **कडाम्बि अप्पुळ्ळार** की अनुगृहीत शिक्षा है। वे श्रीनिगमान्त महादेशिक की माता तोटारम्बा के भ्राता, अर्थात् उनके मातुल थे, और उन्हीं से देशिक ने समस्त शास्त्रों का अध्ययन किया। परम्परागत श्लोक कहता है कि बीसवें वर्ष तक उन्होंने अपने मातुल आत्रेय रामानुज से समस्त कलाएँ प्राप्त कर ली थीं। **[प्रसंग से पाठ पुनःस्थापित: श्लोक का OCR विकृत है; यह अर्थ स्वयं टीका में स्पष्ट है।]**
+</details>
 </details>
 
 #### अन्ययोर् अन्वयः
@@ -5850,6 +7096,28 @@ debe entenderse en la misma línea.
 यिरुप्पदु अऱैगुऱैयागिल् रामऩ् नियमित्तालुम् अयोत्तिक्कुत्
 तिरुम्बामल् अङ्गे निऩ्ऱुविडुम्बडियाम् परिपूर्ण पारतन्त्र्यमागै
 याले निवर्त्तिक्कामलिरुक्क मुडियविल्लै.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The same relations in the Dvaya and the Carama-śloka**
+
+Exactly as these meanings have been shown in the Mūla-mantra, they are to be recognized in the **Dvaya** and the **Carama-śloka**.
+
+In the Dvaya, the opening expression **Śrīman Nārāyaṇa** gives the knowledge of the One who protects us. The text cites the Lakṣmī-tantra to the effect that **Hṛṣīkeśa together with Lakṣmī, the Goddess whose form is compassion, is the Protector taught by all the Siddhāntas/Vedāntas**. **[Reading restored from context: the Sanskrit line is partly illegible.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**यही सम्बन्ध द्वय और चरमश्लोक में**
+
+मूलमन्त्र में जिस प्रकार ये अर्थ व्यक्त हुए, उसी प्रकार **द्वयमन्त्र** और **चरमश्लोक** में भी उन्हें समझना चाहिए।
+
+द्वय के आरम्भिक **श्रीमन्नारायण** पद से अपने रक्षक का ज्ञान होता है। यहाँ लक्ष्मीतन्त्र का आशय उद्धृत है—**करुणामयी देवी लक्ष्मी के साथ हृषीकेश ही समस्त सिद्धान्त/वेदान्तों में प्रतिपादित रक्षक हैं।** **[प्रसंग से पाठ पुनःस्थापित: संस्कृत पंक्ति आंशिक रूप से अस्पष्ट है।]**
+
+**प्रपद्ये**—“मैं शरण ग्रहण करता हूँ”—के उत्तमपुरुष प्रयोग से जीव रक्ष्य और शेष ज्ञात होता है। आगे **नारायणाय** की स्पष्ट चतुर्थी बताती है कि स्वामी का कैङ्कर्य करना ही जीव का स्वरूप है।
+
+चरमश्लोक में **माम्** से ईश्वर रक्षक और **त्वाम्** से जीव रक्ष्य तथा शेष ज्ञात होता है। जब भगवान् बाधाओं को दूर कर देते हैं, तब मोक्ष और उसके साथ कैङ्कर्य-प्राप्ति होती है।
 </details>
 </details>
 
@@ -6024,6 +7292,42 @@ Y esta es la forma en que debemos entender mientras pronunciamos los mantrās.
 तऱ्कागवे काष्टा प्राप्त ऎऩ्गिऱ विशेषणम्, भगवत्पारार्थ्य-पारतन्त्र्यङ्
 कळुक्कागवल्ल ऎऩ्ऱु सङ्गिक्कलाम्.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+According to this method one should understand the meanings present in the Dvaya and the Carama-śloka. Of these, the Lord has natural *śeṣitva*; with respect to sentient and insentient beings this is a common attribute, while with respect to the conscious soul there is the special relation of ownership.
+
+**Sāraprakāśikā**
+
+“In this way” means according to this method. In the first half of the Dvaya the first word communicates the protector, because scripture says, “Together with Śrī, who is compassion itself, Hṛṣīkeśa is sung as the protector in every siddhānta and in the Vedānta.” The following word communicates the protected soul, and the fifth word communicates *kainkarya*. In the Carama-śloka, “me” first communicates the protector; “you” communicates the protected; and through the liberation from all sins one understands the arising of unhindered *kainkarya*. Once the obstruction is broken, service arises of itself.
+
+Among the relations mentioned, *śeṣa-śeṣin* is especially important because it determines the conscious soul's identity. The author therefore says, “of these ...” “This is mine” culminates in ownership; “I am *śeṣa*” culminates in servitude. By showing how *śeṣatva* and *śeṣitva* culminate in the pair ownership and servitude, he also shows that this relation is revealed by the mantra. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The *śeṣa* and *śeṣin* are to be contemplated in forms that distinguish them from others. Since the bare abstractions *śeṣatva* and *śeṣitva* do not themselves supply the full concrete distinction, the soul should be contemplated as servant and Bhagavān as owner, the specific traits that arise from those relations. The commentator asks where in the mantra this relation is revealed. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**शेषित्व और शेषत्व से स्वामित्व और दासत्व**
+
+तीनों रहस्यों में ईश्वर का **शेषित्व** चित् और अचित्—दोनों के विषय में सामान्य सम्बन्ध है। किन्तु जब उसी सम्बन्ध का अनुसन्धान उस **चेतन जीव** के विषय में किया जाता है जो इसे जान सकता है, तब वही विशेष रूप से भगवान् का **स्वामित्व** और जीव का **दासत्व** बनता है।
+
+जीव चेतन है, इसलिए उसे जानना चाहिए—“सर्वेश्वर मेरे शेषी हैं और मैं उनका शेष हूँ।” जब यह सम्बन्ध चेतन रूप में जाना जाता है तो भाव बनता है—“वे मेरे स्वामी हैं; मैं उनका दास हूँ।” इसके विपरीत अपने को मानना स्वरूपहानि है।
+
+कैकेयी का आचरण इसका निषेधात्मक दृष्टान्त है। उसने ऐसा कहा मानो उसके पुत्र भरत का “राम के प्रेष्य-दासभाव को प्राप्त होना” कोई अनिष्ट हो। भरत के वास्तविक स्वरूप—रामदासत्व—को दोष मानने के कारण वह निन्दित हुई। इसके विपरीत भरत स्वयं जानते थे कि वे स्वामी के दास हैं। उन्होंने माता की निन्दा की, वन में गए और राम को वापस लाने का प्रयत्न किया। उनका कथन इस भाव का है—
+
+> “हे महाबाहो! मैं आपके सामने हूँ; आप मुझे आज्ञा देने के अधिकारी हैं। यदि आप, श्रेष्ठ भर्ता-स्वामी होकर, हम अपने भृत्यों का शासन और रक्षण न करें तो हमारी दशा क्या होगी?”
+
+इसके साथ ऐसा दृष्टान्त है कि रोपा और पाला हुआ वृक्ष यदि फल ही न दे तो प्रयत्न निष्फल हो जाता है। भरत ने इस प्रकार अपने स्वरूप की रक्षा की। इसलिए ग्रन्थ कहता है कि ऐसा अनुसन्धान करना ही उचित है।
+
+उन्होंने दासत्व को आचरण से भी प्रकट किया। रामायण कहती है—**“तब भरत ने पादुकाओं को अपने शिर पर रखा।”** उन्होंने **उनके अधीन रहकर राज्य चलाया** और **हर कार्य पादुकाओं को निवेदित किया**। श्रीराम स्वामी हैं और भरत दास। अतः **ज्ञात शेषित्व ही चेतन आश्रित के सम्बन्ध में स्वामित्व है, और चेतन जीव द्वारा ज्ञात शेषत्व ही दासत्व है।**
+
+यदि पूछा जाए कि “स्वामी” और “दास” शब्द मूलमन्त्र में कण्ठतः नहीं हैं, तो उत्तर है—मन्त्र सामान्य सम्बन्ध को प्रत्यक्ष बताता है और उसका चेतन-विशेषरूप अनिवार्य अर्थ से सिद्ध होता है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6099,6 +7403,15 @@ Pero somos Śeṣas en el sentido especial también de ser sus siervos (dāsāh)
 तद्व्यावृत्ताकारता ।  
 अतस्ताभ्यां चेतने फलिततद्विशेष धर्मरूप दासत्व - स्वामित्वाकारेण शेष
 शेषिणावनुसन्धेया वित्याह।
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+जीव का **शेषत्व** सामान्य रूप में चित्-अचित् दोनों में पाया जाने वाला धर्म है; किन्तु जब इस सम्बन्ध का आश्रय चेतन जीव हो और वह उसे जाने, तब उसे विशेषतः **दासत्व** रूप से विचारना चाहिए। इसी प्रकार भगवान् का सामान्य शेषित्व ऐसे चेतन दास के सम्बन्ध में **स्वामित्व** बनता है।
+
+प्रणव में यह सामान्य शेष–शेषि सम्बन्ध प्रथम अक्षर *अ* में लुप्त चतुर्थी के अर्थ से प्रकाशित माना गया है। अकार के साथ अन्तर्निहित **-आय**—“उसके लिए”—का भाव ग्रहण किया जाता है। अवधारणार्थक व्याख्या में *उ* = **एव**, “ही”, और *म* = जीव। अतः वाक्यार्थ होता है—**“मकारवाच्य जीव केवल श्रीमन्नारायण का शेष है।”** इससे जीव शेष और परमात्मा शेषी सिद्ध होते हैं। दोनों चेतन होने से दासत्व और स्वामित्व अर्थतः सिद्ध होते हैं।
+
+यही बात **नारायणाय** में भी है। उसकी स्पष्ट चतुर्थी बताती है कि मकारवाच्य जीव का समस्त कैङ्कर्य श्रीमन्नारायण के लिए है। अतः सामान्य शेष–शेषि सम्बन्ध शब्द से प्रत्यक्ष और, दोनों पक्ष चेतन होने के कारण, “दास–स्वामी” का विशेष सम्बन्ध अर्थतः सिद्ध है।
 </details>
 </details>
 
@@ -6195,6 +7508,18 @@ Significa - para 'a' o 'bhagavān'.
 <details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
 
 अप्पोदु भागवद कैङ्कर्यमागिऱ
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The first-person verbal form **prapadye**, “I take refuge,” presents the jīva as the one to be protected, the dependent *śeṣa*. In the later word **Nārāyaṇāya**, the explicit dative teaches that rendering service to the Lord is the jīva’s very nature.
+
+In the Carama-śloka, **mām**, “Me,” presents the Lord as Protector, while **tvām**, “you,” presents the jīva as the one protected and therefore as *śeṣa*. When the obstructions are removed by Him, the attainment of liberation and, with it, the attainment of *kaiṅkarya* follow.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**नारायण** शब्द की व्युत्पत्ति से भी यही सिद्धान्त बताया जा सकता है। ग्रन्थ ऐसे श्लोक उद्धृत करता है जिनका भाव है—
 </details>
 </details>
 
@@ -6310,6 +7635,33 @@ se revela en el significado o la implicación.
 इवऱ्ऱिल् इत्यादि.  
 शेषत्वम् सचेतनम् असचेतनम् इरण्डुक्कुम् पॊदु वागुम् शेषित्वमुम् इरण्डिऱ्कुम् उण्डु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**From śeṣitva and śeṣatva to svāmitva and dāsatva**
+
+In all three Rahasyas the Lord’s **śeṣitva** is a relation common to both sentient and insentient entities. When that relation is contemplated specifically with reference to a **sentient jīva capable of knowing it**, it culminates in the more specific notions of **svāmitva**, the Lord’s mastership, and **dāsatva**, the jīva’s servantship.
+
+A conscious self, precisely because it possesses knowledge, ought to know: “The Lord of all is my *śeṣin*; I am His *śeṣa*.” When known in this conscious mode, the relation becomes: “He is my Master; I am His servant.” To contemplate oneself otherwise is a loss of one’s proper nature.
+
+The conduct of Kaikeyī provides the negative illustration. She spoke as though it were a calamity that her son Bharata would “come into the condition of a servant of Rāma.” Because she treated **dāsabhāva toward Rāma**, which is Bharata’s true nature, as an evil, she is censured. Bharata, by contrast, knew that he was the Lord’s servant. He rebuked his mother, went to the forest, and tried to bring Rāma back. His words amount to:
+
+> “Here am I, O mighty-armed one; You ought to command me. If You, the best of masters, do not govern and protect us, Your servants, what becomes of us?”
+
+The accompanying comparison is that a planted and tended tree is pointless if it never bears fruit. Bharata thus preserved the truth of his own nature. This is why the text says that such contemplation is what one **ought** to perform.
+
+He then made his servantship visible in action. As the Rāmāyaṇa says, **“Bharata then placed the sandals upon his head.”** He administered the kingdom **dependent upon them**, and he **reported/offered everything to the sandals**. Rāma is the Master and Bharata the servant. Therefore, **śeṣitva when knowingly apprehended as a relation to a conscious dependent is svāmitva; śeṣatva when knowingly apprehended by the conscious self is dāsatva.**
+
+One might object that the words “master” and “servant” do not occur explicitly in the Mūla-mantra. The answer is that the mantra first teaches the more general relation and the specific conscious form follows necessarily.
+
+The jīva’s **śeṣatva** is a property common, at the general level, to both sentient and insentient entities. But when the entity that possesses this relation is a conscious self and recognizes it, the relation must be contemplated in its special form as **dāsatva**. Similarly, the Lord’s general *śeṣitva* becomes *svāmitva* in relation to such a conscious servant.
+
+In the Praṇava this general *śeṣa-śeṣi* relation is revealed in the first letter *a* through the dative sense understood as elided. The *a* is interpreted with an implicit **-āya**: “for Him.” Since *u* on the restrictive interpretation means **eva**, “alone,” and *m* denotes the jīva, the syntactic sense becomes: **“The jīva denoted by *m* is *śeṣa* to Śrīman Nārāyaṇa alone.”** Hence the jīva is *śeṣa* and the Supreme Self *śeṣin*. Because both are conscious, servantship and mastership follow by implication.
+
+The same is true in the word **Nārāyaṇāya**. Its explicit dative says that all service of the jīva denoted by *m* is directed to Śrīman Nārāyaṇa. The general *śeṣa-śeṣi* relation is therefore expressed directly, while, because both terms are conscious, the particular relation “servant–Master” is understood by necessary implication.
+
+The point can also be established through the etymology of **Nārāyaṇa**. The text cites verses to the effect:
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6397,6 +7749,43 @@ y la relación específica de Swami o Master que se obtiene en el caso de Jivās
 इत्थं सामान्यं शेषत्वं शेषित्वञ्च विशेषे पर्यवसाययित्वा तदनुसन्धानस्य किं फलमित्यत्राह.  
 इदिलिदि.  
 इप्पडीदि.
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+These relations culminate in specific forms that are to be contemplated. Because the soul's *śeṣatva* is its natural condition, it should specifically contemplate itself as servant. The general relation of *śeṣa* and *śeṣin* is revealed in the first syllable and in the dative ending. The special form of this relation—ownership—is established for the conscious soul and Bhagavān through the word Nārāyaṇa, in both its general and specific senses.
+
+**Sāraprakāśikā**
+
+The general *śeṣa-śeṣin* relation is shown by the first syllable and the dative. In the word *Nārāyaṇa*, the dative communicates generally that Bhagavān is the correlate of excellence and service, while the specific relation to *kainkarya* is understood from the meaning. The author then states the result of *śeṣatva* culminating in servitude. Although a dative used in the sense “for the sake of” may communicate only some action performed for another, the principle is that one's being *śeṣa* involves one's action becoming service. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The special concrete forms—servitude and ownership—are derived through semantic capacity. The relation-bearing suffix and the contextual sense together yield them. The author now says what practical result follows from reducing the general notions of *śeṣatva* and *śeṣitva* to these specific forms: a servant's goal is service; an owner's goal is the increase of his own excellence. Thus through servitude and ownership the distinct positions of soul and Lord, as opposed to insentient things, are made clear. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+> “The principles/entities sprung from or related to *nara* are called *nārāḥ*; because He is their *ayana*, He is remembered as Nārāyaṇa.”
+
+and:
+
+> “The waters are called *nārāḥ*, for the waters are the offspring of Nara; because they were formerly His *ayana*, He is called Nārāyaṇa.”
+
+The commentary applies the derivation doctrinally: the sentient and insentient realities are called *nārāḥ* through their relation to the imperishable Lord; He is their support and, as inner ruler, takes them into dependence upon Himself. Thus *śeṣatva* and *śeṣitva* arise from the word, and *dāsatva* and *svāmitva* from its necessary sense. Alternatively, *narāḥ* may be understood as “those that do not perish,” namely the eternal realities; their aggregate is *nāra*, and He is their *ayana*, support. On the *bahuvrīhi* analysis, He is the One whose *ayana*, abode/body, is this aggregate of eternal realities and who pervades it by His will. Either way, the same relationships are manifested.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+> “नर से उत्पन्न अथवा नर से सम्बद्ध तत्त्व *नार* कहे जाते हैं; उन्हीं का अयन होने से वे नारायण कहलाते हैं।”
+
+और—
+
+> “आपः ‘नार’ कही गई हैं, क्योंकि जल नर की सन्तति हैं; प्राचीनकाल में वे उनका अयन थीं, इसलिए वे नारायण कहलाए।”
+
+टीका इस व्युत्पत्ति को सिद्धान्ततः लगाती है—चित् और अचित् पदार्थ अविनाशी भगवान् से सम्बन्ध के कारण *नार* हैं; वे उनके आधार हैं और वे अन्तर्यामी होकर उन्हें अपने अधीन रखते हैं। इस प्रकार शब्द से शेषत्व–शेषित्व और आवश्यक तात्पर्य से दासत्व–स्वामित्व सिद्ध होते हैं। अथवा *नराः* का अर्थ “न नश्यन्ति”—जो नष्ट नहीं होते, नित्य पदार्थ—किया जा सकता है; उनके समुदाय का नाम *नार* है और भगवान् उनका *अयन*, आधार हैं। बहुव्रीहि-पक्ष में वही नित्य पदार्थ उनका अयन—आश्रय/शरीर—हैं और वे अपने सङ्कल्प से उनमें अनुप्रविष्ट हैं। दोनों पक्षों से वही सम्बन्ध प्रकट होता है।
 </details>
 </details>
 
@@ -6492,6 +7881,29 @@ Debido a que el Jīva es su sirviente o dāsa.
 
 दासस्य किल कैंकर्यं पुरुषार्थः ।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**दासत्व और स्वामित्व स्वयं कृतार्थता क्यों हैं**
+
+अब ग्रन्थ बताता है कि चेतन सम्बन्ध के ये विशेष रूप—दासत्व और स्वामित्व—दोनों पक्षों की उचित पूर्णता को उत्पन्न करते हैं।
+
+सामान्य **शेषत्व** से चेतन जीव पर परार्थ कोई कर्तव्य आता है। वही जब विशेषतः **दासत्व** रूप में अनुभव किया जाता है तो वह कर्तव्य **कैङ्कर्य** बन जाता है—स्वरूप-प्रयोजनरूप सेवा। इसी प्रकार शेषभूत जीव की सेवा से शेषी सर्वेश्वर का एक अतिशय प्रकट होता है; जब उनका सम्बन्ध **स्वामित्व** रूप में जाना जाता है, तब उस दास की सेवा को स्वीकार करना मानो स्वामी के लिए भी *पुरुषार्थ*, अर्थात् उनके स्वामिभाव के अनुरूप आनन्द का विषय, हो जाता है। अतः जब शेष–शेषि सम्बन्ध दो चेतन पक्षों द्वारा जाना जाता है, तब उसका पूर्ण अनुभवरूप एक ओर दासत्व और दूसरी ओर स्वामित्व है।
+
+यही भाव गीता के वचन में भी है—
+
+> “तुम जो करते हो, जो खाते हो, जो यज्ञ में अर्पित करते हो, जो देते हो और जो तप करते हो—हे कौन्तेय, वह सब मुझे अर्पित करके करो।”
+
+सामान्य शेषत्व की दृष्टि से जो केवल कर्तव्य अथवा अल्प कर्म था, वही दासत्व-बुद्धि से स्वामी को समर्पित होने पर वास्तविक **कैङ्कर्य** बन जाता है। चेतन जीव के लिए वही परम पुरुषार्थ है।
+
+किन्तु पूर्णकाम परमपुरुष के लिए यह “लाभ” कैसे हो सकता है? उसके पूर्व का गीता-श्लोक कहता है—
+
+> “जो भक्त मुझे भक्ति से पत्र, पुष्प, फल अथवा जल अर्पित करता है, उस शुद्धचित्त भक्त का प्रेमपूर्वक अर्पित पदार्थ मैं स्वीकार करता हूँ।”
+
+श्रीभाष्यकार “मैं स्वीकार करता हूँ” का भाव इस प्रकार बताते हैं—**भगवान् स्वभावतः अपरिमित और निरतिशय आनन्द के अनुभव में स्थित रहते हुए भी, भक्त द्वारा प्रेम से अर्पित पत्र, पुष्प, फल आदि को ऐसे ग्रहण करते हैं मानो उन्हें कोई ऐसी अत्यन्त प्रिय वस्तु मिल गई हो जो उनकी इच्छा की पहुँच से भी बहुत दूर थी।** इस प्रकार स्वामी सेवक के छोटे-से अर्पण को भी अपने लिए महान् प्राप्ति मानते हैं। इससे उनके स्वामिभाव की अद्भुत सौशील्य-कृपा प्रकट होती है।
+
+यहाँ एक परम्परागत श्लोक भी उद्धृत है जिसका भाव है कि एकान्तबुद्धि भक्त भगवान् से सम्बन्धित जो भी कर्म करते हैं, भगवान् अत्यन्त स्नेह से उन सबको स्वयं अपने लिए स्वीकार करते हैं। **[प्रसंग से पाठ पुनःस्थापित: संस्कृत पाठ आंशिक रूप से विकृत है।]** दासत्व, स्वामित्व और जीव के अल्प कैङ्कर्य से दोनों ओर उत्पन्न आनन्द का यही भाव **नारायणाय** से अर्थतः भगवान् के तदीय भागवतों तक भी विस्तृत होता है।
+</details>
 </details>
 
 ### स्वामि-पुरुषार्थः
@@ -6560,6 +7972,29 @@ Esta gloria consiste en el disfrute del servicio, que es su puruṣārtha.
 <details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
 
 ईश्वरऩ् शेषि, जीवऩ् शेषऩ्.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Why dāsatva and svāmitva are themselves fulfilments**
+
+The text next explains that these special conscious forms—servantship and mastership—produce the proper fulfilment of both terms of the relation.
+
+From the general condition of *śeṣatva*, the conscious self has a certain obligation to act for another. When this is realized specifically as **dāsatva**, that obligation becomes **kaiṅkarya**, service performed as the very purpose of one’s being. Correspondingly, from the service rendered by the *śeṣa*, an excellence accrues to the Lord as *śeṣin*; when His relation is realized specifically as **svāmitva**, this accepted service is, as it were, a *puruṣārtha*—a source of delight proper to His role as Master. Thus, when the relation of *śeṣa* and *śeṣin* is knowingly apprehended by two conscious terms, its full experiential form is servantship on the one side and mastership on the other.
+
+This is also the intention of the Gītā verse:
+
+> “Whatever you do, whatever you eat, whatever you offer in sacrifice, whatever you give, and whatever austerity you undertake—O son of Kuntī, do that as an offering to Me.”
+
+What was merely an obligation or small act when viewed under the general heading of *śeṣatva* becomes true *kaiṅkarya* when it is offered to the Master in the awareness of *dāsatva*. Such service is the highest human end for the conscious self.
+
+But how can it be a “gain” for the Supreme Person, who lacks nothing? The preceding Gītā verse says:
+
+> “Whoever offers Me with devotion a leaf, a flower, a fruit, or water—that offering, made with devotion by the pure-minded one, I accept.”
+
+Śrī Bhāṣyakāra explains the words “I accept” in substance as follows: **although the Lord eternally abides in the natural experience of unsurpassed, limitless bliss, when a devotee offers a leaf, flower, fruit, or the like out of loving devotion, He receives it as though He had obtained something extraordinarily dear that lay far beyond the range even of His desire.** Thus the Lord treats the servant’s tiny offering as a great acquisition for Himself. This reveals the astonishing graciousness of the Master.
+
+A traditional verse cited in this connection says that whatever actions persons of single-pointed understanding perform in relation to Him, the Lord, out of overflowing affection, receives them all as though for Himself. **[Reading restored from context: the Sanskrit is partially defective.]** The same meanings—servantship, mastership, and the mutual delight arising from the jīva’s small service—also extend, by implication from **Nārāyaṇāya**, to the Lord’s own Bhagavatas.
 </details>
 </details>
 
@@ -6701,6 +8136,49 @@ y ser sujeto incondicionalmente a su control.
 स्वम् = सॊत्तु, अदैयुडैयवऩ् स्वामि.  
 स्वत्वम् शेषत्वम् पोले चेतनाचेतनसाधारणम्—स्वामित्वमॆऩ्बदु अचेतनत्तिऱ्किल्लै.  
 चेतनऩाऩ ईश्वरऩुक्कु शेषित्वत्तैच् चॊऩ्ऩाल् अदु स्वामित्वमे यॆऩ्बदु सॊल्लामले विळङ्गुम्, अदु पोल् चेतनऩाऩ जीवऩुक्कु शेषत्वत्तैच् चॊऩ्ऩाल् अदु तासत्वमॆऩ्बदुम् तॆरियवरुम्.
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+From the general relation, the action proper to a *śeṣa* becomes *kainkarya* and therefore the soul's human goal. Through the specific *śeṣitva* of the Lord, his own increase of manifested excellence is the corresponding goal. Thus the conscious soul is one who is to be protected and is unable to protect itself independently; the Lord is the unconditional *śeṣin* and unconditional controller. The soul is unconditionally his *śeṣa* and is unconditionally controlled by him. The owner's protection of his possession and the capable person's protection of the incapable are both established by ordinary experience.
+
+**Sāraprakāśikā**
+
+Because servitude is a mode of activity that produces the *śeṣin*'s excellence, it takes the form of *kainkarya*. This is how *śeṣatva* yields the human goal. Likewise *śeṣitva* culminates in ownership. Since Bhagavān is the unconditional *śeṣin* and controller, and the soul the unconditional *śeṣa* and controlled being, the primary obligation to protect the soul belongs to Īśvara, not to the soul itself. “The owner protects what belongs to him” and “the capable protects the incapable” are ordinary worldly principles. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Even after the distinct forms of servant and owner are established, one must distinguish this divine relation from ordinary human master-servant relations. The author therefore says that, unlike ordinary cases, the soul cannot independently protect itself. The worldly examples themselves help: an owner protects his possession, and one with power protects one without power. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The relation of Protector and protected**
+
+Having established that the Lord regards even the jīva’s slight *kaiṅkarya* as a great benefit, a question arises. Why is it necessarily the Lord who must protect the jīva? What exactly makes the jīva the one to be protected and the Lord the Protector? The text now gathers the **rakṣaka-rakṣya** relation within the ninefold relationship between Lord and self.
+
+In the matter of protecting conscious beings, **Īśvara alone has the inherent fitness and power to protect**. The jīvas, whose activity is itself dependent upon Him, do not possess independent fitness or power to save themselves. The decisive reason is that the Lord is their **unconditioned (*nirupādhika*) śeṣin and controller**, while the jīva is His **unconditioned śeṣa and controlled being**.
+
+That is, apart from Him the jīva has no other independent *śeṣin* and no other ultimate controller. Since He is universal Controller and omnipotent, there is no other equal Protector. Conversely, the jīva is utterly dependent; hence it is naturally the object of His protection. Yāmunācārya expresses this mutual fitness in the sense:
+
+> “Apart from You I have no Master; apart from me You have no one so fit to be the object of compassion. Having obtained this relation, O Lord, do not abandon me.”
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**रक्षक और रक्ष्य का सम्बन्ध**
+
+यह सिद्ध करने के बाद कि भगवान् जीव के अल्प कैङ्कर्य को भी महान् उपकार के समान ग्रहण करते हैं, प्रश्न उठता है—जीव की रक्षा भगवान् को ही क्यों करनी चाहिए? जीव रक्ष्य और भगवान् रक्षक किस कारण से हैं? अब ग्रन्थ नवविध सम्बन्ध में **रक्षक–रक्ष्य सम्बन्ध** को समेटकर बताता है।
+
+चेतन जीवों की रक्षा में **ईश्वर ही स्वाभाविक रूप से योग्य और समर्थ हैं**। जिन जीवों की अपनी प्रवृत्ति भी उनके अधीन है, उनमें स्वतन्त्र आत्मरक्षण-योग्यता और शक्ति नहीं। इसका मूल कारण है कि भगवान् उनके **निरुपाधिक शेषी और नियन्ता** हैं, जबकि जीव उनके **निरुपाधिक शेष और नियाम्य** हैं।
+
+अर्थात् भगवान् को छोड़कर जीव का कोई दूसरा स्वतन्त्र शेषी अथवा परम नियामक नहीं। वे सर्वनियामक और सर्वशक्तिमान हैं, अतः कोई अन्य समान रक्षक नहीं। दूसरी ओर जीव पूर्णतः परतन्त्र है; इसलिए वह स्वभावतः भगवान् के रक्षण का विषय है। यामुनाचार्य इसी परस्पर-योग्यता को इस भाव से व्यक्त करते हैं—
+
+> “आपके बिना मेरा कोई नाथ नहीं; और मेरे बिना आपकी दया के योग्य ऐसा कोई रक्ष्य नहीं। हे पूर्ण प्रभो! ऐसा सम्बन्ध प्राप्त करके मुझे मत त्यागिए।”
+
+**[प्रसंग से पाठ पुनःस्थापित: संस्कृत श्लोक का मुद्रित पाठ क्षत है; अनुवाद टीका की व्याख्या के अनुसार है।]**
 </details>
 </details>
 
@@ -6851,6 +8329,22 @@ y de los fuertes para proteger a los débiles.
 तासत्वमॆऩ्गिऱ विशेषत्तै यऱियामऱ् पोऩाल् कैङ्कर्यम् पुरुषार्त्तमॆऩ्ऱ चतुर्त्तियिऩ् तात्पर्यम् सिद्धिक्कादु.  
 अदऩाल् तऩ्ऩै दासऩाग निऩैक्कवेण्डुम् अदऱ्कागवे "मकारस्तु तयोर्दासः ऎऩ्ऱदु. अवऩै शेषि ऎऩ्ऱऱिन्ददाल्, 'शेषऩाल् शेषिक्कु अतिशयम्' ऎऩ्ऱ इव्वळवु ताऩ् तॆरियुम्. स्वामि ऎऩ्ऱऱिन्द पोदु स्वामित्वम् चेतनऩुक्के यागैयाल् अन्द अतिशयम् पुरुषार्त्तरूपमाग सिद्धिक्कुम्. शेषित्व नियन्तृत्वादिगळै ईश्वरऩिडत्तिल् निरुपाधिकमागवुम् शेषित्व नियाम्यत्वादिगळै जीवऩिडत्तिल् निरुपाधिकमागवुम् अऱिन्दपोदु जीवरक्षणत्तिल् ईश्वरऩुक्कु उरिमै सिद्धिक्किऱदु. नित्यरैयुम् मुक्तरैयुम् अवर्गळिडत्तिलिरुन्दु उपायत्तै ऎतिर्पार्क्कामल् रक्षिप्पदु पोल् संसारिगळैयुम् रक्षिक्कलागादो ऎऩ्ऩिल्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**[Reading restored from context: the printed Sanskrit verse is damaged; the translation follows the explanation.]**
+
+The qualifier **nirupādhika**, “unconditioned,” is important. A jīva may have conditioned superiors and controllers—mother, father, teacher, and others. Yet none of them is the primary, intrinsic saving Means that bestows the supreme end. The principal **Siddhopāya** is the Lord alone. Teachers and the practice of *prapatti* function as divinely appointed occasions or instrumental means; they do not replace Him as the independent Protector.
+
+A worldly analogy makes the point clear. It is proper for an owner to protect what belongs to him, and it is proper for one who is fully capable to protect one who is incapable. Here the Lord is both the true Owner and the all-capable One, while the jīva is both His possession and profoundly incapable. Protection therefore falls naturally to Him.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यहाँ **निरुपाधिक** पद महत्त्वपूर्ण है। जीव के माता, पिता, गुरु आदि सोपाधिक स्वामी या नियन्ता हो सकते हैं; पर वे परम पुरुषार्थ देने वाले मूल स्वतन्त्र रक्षक-उपाय नहीं। प्रधान **सिद्धोपाय** भगवान् ही हैं। गुरु और प्रपत्ति-अनुष्ठान उनकी व्यवस्था में निमित्त अथवा अवसररूप हैं; वे स्वतन्त्र रक्षक के रूप में भगवान् का स्थान नहीं लेते।
+
+लोकदृष्टान्त से बात और स्पष्ट है। स्वामी का अपनी वस्तु की रक्षा करना उचित है और समर्थ का असमर्थ की रक्षा करना भी उचित है। यहाँ भगवान् वास्तविक स्वामी और सर्वसमर्थ दोनों हैं, जबकि जीव उनकी वस्तु और अत्यन्त असमर्थ दोनों है। अतः रक्षा का भार स्वाभाविक रूप से भगवान् पर आता है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6983,6 +8477,28 @@ a la Ley del Karma).
 मत्स्वामिन: . श्रूयते हि, “पतिं विश्वस्येति” उक्तं हि “मच्छेषभूता सर्वेषामीश्वरी मम वल्लभा । तस्याश्च
 जगतश्चाहमीश्वरो लोकविश्रुत” इति । तुलै इत्यादि । निस्समोहमिति विचित्र सन्निवेशवद्विग्रह
 ।विशिष्टतया स्थितिमतः । सवश्वरत्वसूचकतुळसामालालकृताकराटिनश्च शरारतया
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+This does **not** mean that the jīva need undertake nothing whatever. The Lord, while Himself remaining the established saving Means, protects the karma-bound jīva by causing that jīva to resort to the means appropriate to its condition. Because embodied beings are under karma, it is fixed in the Lord’s own resolve that He save them **by bringing them to an upāya**. If, despite obstructive karma, He simply liberated everyone without distinction and without any fitting turn toward Him, objections concerning arbitrariness and lack of order would arise. He therefore graciously causes the soul to adopt the means and then protects it.
+
+The Ācārya’s cited teaching on the **majesty of the Lord’s resolve** has this purport: the effort to rescue the jīva, deluded by identification with a body ruled by the senses and fallen into the distress of saṃsāra, is itself an immense undertaking of Śrīman Nārāyaṇa. His mere resolve is powerful enough to save; yet the manner in which that resolve operates displays His compassionate order.
+
+The Lord’s compassion may be spoken of as **with a cause** and **without a cause**, according to the stage considered. When He saves a particular jīva at the final stage, He makes some saving response or *upāya* arise in that jīva; in that sense the saving act has an occasion. Yet the compassion that prepared everything beforehand is causeless from the jīva’s side: He gave the soul a body equipped with organs, brought the śāstras into existence, provided good teachers to teach those śāstras, manifested in incarnations, appointed teachers, generated devotees, and arranged innumerable other aids. All these are expressions of **nirhetuka-dayā**, grace not produced by prior merit of the soul.
+
+**A summary in the words of the tradition**
+
+The text next compresses the preceding doctrine into a Tamil verse. Its meaning is approximately:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+इसका अर्थ यह **नहीं** कि जीव को किसी प्रकार की प्रवृत्ति ही न करनी हो। भगवान् स्वयं सिद्धोपाय रहते हुए कर्मवश्य जीव की रक्षा इस प्रकार करते हैं कि उसे उसकी अवस्था के अनुरूप उपाय का आश्रय लेने की ओर प्रवृत्त करते हैं। बद्धजीव कर्म के अधीन है, इसलिए भगवान् के सङ्कल्प में यह व्यवस्था है कि उसे **उपाय में प्रवृत्त कराकर** बचाया जाए। यदि प्रतिकूल कर्म होते हुए भी बिना किसी योग्य अभिमुखता के सबको तत्काल मुक्त कर दिया जाए तो वैषम्य और व्यवस्था-विरोध जैसी आपत्तियाँ उठेंगी। इसलिए वे कृपापूर्वक आत्मा में उपाय-ग्रहण कराते हैं और फिर रक्षा करते हैं।
+
+आचार्य द्वारा उद्धृत भगवान् के **सङ्कल्प-महिमा** सम्बन्धी वचन का अभिप्राय यह है—इन्द्रियों के अधीन शरीर को आत्मा मानकर संसार-दुःख में पड़े जीव को छुड़ाने का उद्योग स्वयं श्रीमन्नारायण का अत्यन्त महान् कार्य है। उनका मात्र सङ्कल्प रक्षण में समर्थ है, परन्तु उस सङ्कल्प की कार्यप्रणाली भी उनकी करुणामयी व्यवस्था को प्रकट करती है।
+
+भगवान् की दया को प्रसङ्गानुसार **सहेतुक** और **निर्हेतुक**—दोनों कहा जा सकता है। किसी विशिष्ट जीव की अन्तिम रक्षा के समय वे उस जीव में कोई रक्षणोपयोगी प्रत्युत्तर अथवा *उपाय* उत्पन्न कराते हैं; उस दृष्टि से रक्षण का एक अवसर/हेतु है। पर उस अवस्था तक पहुँचाने वाली उनकी पूर्वकृपा जीव की ओर से निर्हेतुक है—उन्होंने करणयुक्त शरीर दिया, शास्त्रों की रचना की, शास्त्र सिखाने वाले सद्गुरु दिए, विभवावतार ग्रहण किए, आचार्यों को स्थापित किया, भक्तों को उत्पन्न किया और असंख्य सहायकों की व्यवस्था की। ये सब जीव के पूर्व-उपार्जन से उत्पन्न न हुई **निर्हेतुक दया** के कार्य हैं।
 </details>
 </details>
 
@@ -7223,6 +8739,69 @@ con la corona de las hojas de Tulsi
 पक्षत्तै स्ताबिप्पदऱ्कुप् पोल् अद्वैतियादिगुत्रुष्टि निरासत्तिऱ्
 कुम् कारणमे ऎऩ्गिऱार् यदीति.  
 च्लोकत्तिऩाले.
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+When the Lord protects, it is not fitting to say that some other independent means must be activated in order for him to protect. He is the sustaining foundation who gives the soul its state and the Lord who directs it. **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+**[Continuation reconstructed from the preceding passage.]** The Lord is the one crowned with a garland of sacred *tulasi*. He is the one who, as the indwelling Self of all, stands without equal or superior, possessing sovereignty over all, controlling all, being the *śeṣin* of all, and having everything as his body. “Having become the body” means: all these entities are the body of Bhagavān.
+
+**Sāraprakāśikāsaṅgraha**
+
+There is nothing whatever in the world that is devoid of *śeṣatva*, being controlled, and the other such relations; hence everything is said to be the *śeṣa* of my Lord. Scripture indeed says, “the Lord of the universe,” and it is also declared: “She is the sovereign Lady of all who are my *śeṣas*, and I am the Lord of her and of the universe, renowned throughout the worlds.” The expression beginning with “*tulasi* ...” indicates that he stands in a wondrously constituted divine form, free from delusion, crowned and adorned with the *tulasi* garland that signifies his universal lordship, while all things exist as his body.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+> He has given us our standing/existence; He is the Support who bears us; He alone, possessing unsurpassed power, governs us as Lord. There is not a single thing that is not His. None is equal to Him. We, who are His body, are naturally and without price His servants. This is the true purport known by the knowers of the Veda.
+
+**[Reading restored from context: the Tamil-Manipravala verse is heavily damaged in OCR; each clause is translated according to the detailed Kannada gloss that follows.]**
+
+The commentary explains each expression.
+
+“He gave the state/existence” means that the existence, continuance, and activity of all sentient and insentient entities depend upon His resolve. The Upaniṣadic declaration is cited: **“Under the governance of this Imperishable, heaven and earth, the sun and moon, remain upheld.”** Another verse says in substance that the celestial world with sun, moon and stars, space, the quarters, earth, and the great ocean are upheld by the power of Vāsudeva. Hence the Lord is the **Support of all**.
+
+“He governs” means that all beings belong to the class of things governed, while He alone is the final Governor. The scriptural statements cited include **“the inner ruler, the knower of beings, the Self of all”** and the teaching of Yājñavalkya concerning Him “who, dwelling within all beings, controls them from within.” Therefore the Lord pervades everything, bears everything, governs everything, and is the Self of everything. Other conscious beings may be supports or controllers in a conditioned and limited sense, but **Śrīman Nārāyaṇa alone is the unconditioned Support and Controller**.
+
+“There is not one thing that is not His” denies the theory that creation, maintenance, and dissolution belong independently to different deities. Since the existence and activity of all things are dependent upon Nārāyaṇa’s will, the entire moving and unmoving universe belongs to Him as *śeṣa*. Scriptural declarations such as “There is none equal to or greater than Him” establish that He is without equal or superior.
+
+“Everything is His” teaches His universal *śeṣitva*. The commentary adds that **Śrī Mahālakṣmī too is śeṣin over all**, inseparably with Him. This does not create two competing independent Lords. Between the divine couple there is perfect unity of purpose, like the harmonious affection of an ideal husband and wife; their lordship over the universe is undivided and concordant. The text cites the traditional sense: “I am Lord of all; so too is My beloved, the Lady of all; therefore I am Lord of the world,” establishing the shared sovereignty of the divine couple.
+
+“We are His body” points to the doctrine already established: all sentient and insentient reality is His body and He is its Self. The reference to the Lord crowned with the **tulasī garland** evokes His auspicious divine form. “We are servants without price” means that our dāsatva is natural, intrinsic, and unconditioned—not purchased, contracted, or produced by some external circumstance. Scriptural declarations such as **“all these are servants of the Lord”** support this.
+
+Finally, “the true meaning known by the knowers of the Veda” says that this is the genuine purport grasped by the great Bhagavatas who understand the subtle meaning of Vedic revelation. They reconcile the Veda, Smṛti, Itihāsa, and Purāṇa without forcing secondary meanings where the direct sense is possible. Their interpretation, not readings that create unnecessary conflict among the authorities, is the true śāstric meaning.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**परम्परागत पद्य में उपसंहार**
+
+अब पूर्व सिद्धान्त को एक तमिल पद्य में संक्षेप किया गया है। उसका भाव लगभग यह है—
+
+> उसी ने हमें सत्ता दी; वही हमें धारण करने वाला आधार है; वही अतुलनीय सामर्थ्य से हमें नियन्त्रित करने वाला स्वामी है। एक भी वस्तु ऐसी नहीं जो उसकी न हो। उसका कोई समकक्ष नहीं। हम, जो उसका शरीर हैं, बिना किसी मूल्य अथवा बाह्य कारण के स्वभावतः उसके दास हैं। यही वेदवेत्ताओं द्वारा जाना गया सत्यार्थ है।
+
+**[प्रसंग से पाठ पुनःस्थापित: तमिल-मणिप्रवाल पद्य का OCR अत्यन्त विकृत है; प्रत्येक पद का अनुवाद उसके पश्चात् दी गई विस्तृत कन्नड़ व्याख्या के अनुसार है।]**
+
+“उसने सत्ता दी” का अर्थ है कि सभी चित्-अचित् पदार्थों की सत्ता, स्थिति और प्रवृत्ति उसके सङ्कल्पाधीन है। उपनिषद्-वचन उद्धृत है—**“इस अक्षर के प्रशासन में द्युलोक और पृथ्वी तथा सूर्य और चन्द्र धारण किए हुए स्थित हैं।”** दूसरा प्रमाण कहता है कि सूर्य-चन्द्र-नक्षत्रयुक्त द्युलोक, आकाश, दिशाएँ, पृथ्वी और महासागर महात्मा वासुदेव के वीर्य से धारण किए गए हैं। अतः भगवान् **समस्त के धारक** हैं।
+
+“नियन्त्रित करता है” का अर्थ है—समस्त वस्तुएँ नियाम्य हैं और अन्तिम नियन्ता वे ही हैं। प्रमाणों में **“अन्तःप्रत्यक् शास्ता, जनों का ज्ञाता, सर्वात्मा”** तथा याज्ञवल्क्य का वह उपदेश है जिसमें “जो समस्त भूतों में भीतर स्थित होकर उन्हें भीतर से नियन्त्रित करता है” कहा गया है। इसलिए भगवान् सबमें अनुप्रविष्ट, सबके धारक, सबके नियन्ता और सबके आत्मा हैं। अन्य चेतन किसी सीमित सोपाधिक अर्थ में धारक या नियन्ता हो सकते हैं, पर **श्रीमन्नारायण ही निरुपाधिक धारक और नियन्ता हैं।**
+
+“एक भी वस्तु ऐसी नहीं जो उसकी न हो” से उस सिद्धान्त का निषेध होता है जिसमें सृष्टि, स्थिति और संहार को स्वतन्त्र रूप से पृथक् देवताओं में बाँटा जाए। सभी वस्तुओं की सत्ता और प्रवृत्ति नारायण के सङ्कल्पाधीन है, अतः समस्त चराचर जगत् उनका शेष है। “उसके समान या उससे अधिक कोई नहीं” जैसे श्रुति-वचन उनके निस्समाभ्यधिकत्व को सिद्ध करते हैं।
+
+“सब उसका है” उनके सार्वभौम शेषित्व को बताता है। टीका यह भी कहती है कि **श्रीमहालक्ष्मी भी उनके साथ अविच्छिन्न रूप से समस्त की शेषिणी हैं।** इससे दो परस्पर-विरोधी स्वतन्त्र ईश्वर नहीं बनते। दिव्यदम्पति में आदर्श दाम्पत्य की भाँति पूर्ण एकमतता और एकप्रयोजनता है; जगत् पर उनका स्वामित्व संयुक्त और अविरोधी है। परम्परागत भाव है—“मैं समस्त का ईश्वर हूँ; मेरी प्रिय पत्नी भी समस्त की ईश्वरी हैं; इस प्रकार मैं जगत् का ईश्वर हूँ।” इससे दिव्यदम्पति का संयुक्त ऐश्वर्य प्रतिपादित है।
+
+“हम उसका शरीर हैं” पूर्वसिद्ध तत्त्व की ओर संकेत है—समस्त चित्-अचित् उसका शरीर और वह सबका आत्मा है। शिर पर **तुलसीमाला** धारण करने वाले प्रभु का उल्लेख उनके दिव्यमङ्गलविग्रह का स्मरण कराता है। “हम बिना मूल्य उसके दास हैं” का अर्थ है कि दासत्व स्वाभाविक, निरुपाधिक और नित्य है; वह किसी क्रय, अनुबन्ध या बाह्य परिस्थिति से उत्पन्न नहीं। “ये सभी उसके दास हैं” जैसे प्रमाण इसी को पुष्ट करते हैं।
+
+अन्ततः “वेदवेत्ताओं का सत्यार्थ” यह बताता है कि वेद के सूक्ष्म तात्पर्य को जानने वाले महाभागवत इसी अर्थ को यथार्थ मानते हैं। वे वेद, स्मृति, इतिहास और पुराण का परस्पर विरोध किए बिना सामञ्जस्य स्थापित करते हैं और जहाँ मुख्यार्थ सम्भव हो वहाँ अनावश्यक लाक्षणिक अर्थ नहीं थोपते। ऐसे भागवतोत्तमों की व्याख्या ही यथार्थ शास्त्रार्थ है।
+
+**प्रधान प्रतितन्त्र का फल**
+
+पूर्वोपदेश ने जगत् और ईश्वर के शरीर–आत्मभाव को सिद्ध कर उसकी महान् उपयोगिता दिखा दी। उससे कई प्रमुख लाभ होते हैं।
 </details>
 </details>
 
@@ -7513,6 +9092,115 @@ disminuirán de inmediato.
 मॆल्लाम् अबार्त्तमॆऩ्ऱु विट्टुविडुवरॆऩ्ऱबडि.  
 प्रदाऩप्रदितन्त्रादिगारम् मुऱ्ऱुम्
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Without being bought for any price, we are his servants - this alone is the true meaning established by the knowers of the Veda. ॥10॥
+
+If some highly discerning person in this last age knows the doctrine taught by the emperor among renunciants as the dawn that dispels the darkness of ignorance ...
+
+**Sāraprakāśikā**
+
+“Without price” means without purchase; “we” means ourselves; “are servants” means precisely that we are servants; “the Vedic knowers” means those grounded in the Veda; “the true meaning” means the reality. The purport is that the entire class of selves is, without any adventitious qualification, the servant of Bhagavān, and this is the purport of all Vedānta. ॥10॥
+
+An objection may be raised. Some now maintain absolute difference alone; others teach absolute non-difference alone; still others establish difference-and-non-difference; some even establish independence for sentient and insentient beings, and some establish a Lordless doctrine. In such circumstances, it might seem impossible to speak of the universe as the body of Bhagavān - a relation that depends on knowing that the existence, persistence, activity, and fruit of all things are dependent on him.
+
+To answer this, the Bhāṣyakāra has exhibited as the decisive, school-defining principle the body-Self relation, which reconciles the primary sense of scriptural statements expressed in general terms, those expressed in specific terms, those employing words uniquely applicable to Bhagavān, the causal texts, and the texts of difference. This is the integrating scripture that removes all contrary notions. If in this age even one person knows this relation clearly, then the clamor of rival positions, founded on excessive argument and noisy causalistic disputation, collapses at once. **[Some words are corrupt in the transcript; the sentence has been reconstructed from context.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The stainless conviction of the knowers of the Veda is simply this: servitude to him is our nature. ॥10॥
+
+Thus one who knows the distinctive principle of the established siddhānta is able to stand against the clamor of erroneous doctrines. Hence the author says, “If some person knows this ...” “There” means in that debate. “With insistence on one point” means that each rival loudly presses his own single thesis concerning the denial of Bhagavān's embodiment of the universe and related truths. **[The transcript notes that some sentences are missing here.]**
+
+**Mūlam**
+
+If, in the last age, some supremely discerning person knows it, then the noisy flood of dialectical controversy, swelling through eager attempts to establish each separate doctrine, vanishes there at once. ॥11॥
+
+Thus, in the works of the illustrious Veṅkaṭanātha, Vedāntācārya, in the *Śrīmad Rahasya Traya Sāra*, ends the third chapter, the Chapter on the Principal Distinctive Doctrine.
+
+Salutations to the illustrious Nigamānta Mahādeśika.
+
+**Sāraprakāśikā**
+
+The words “taught by the emperor among renunciants” refer to what the Bhāṣyakāra taught, with supporting proofs, in the commentary on the sūtras beginning, “Because of abiding [in them] ... the whole [is his body], but not because of similarity to an illustration.”
+
+“The dawn opposed to the darkness of ignorance” means a principle like daybreak that destroys the forms of darkness opposed to true knowledge: the error of identifying the non-self with the self, expressed in the statement, “The notion ‘self’ in what is not the self, and ‘mine’ in what is not one's own, is ignorance”; the error of regarding the self as independent; and the consequent error of denying the Lord. A *pratitantra* is a doctrine established independently within one's own system but rejected by another system.
+
+“The last age” means the Kali age, which texts describe as obstructing knowledge of reality: “Because in Kali men and women become attached to sin; learning is not attained, nor purity of mind. ... In Kali, people with false marks and corrupted inner faculties, harmed by heretical doctrines, will not worship Viṣṇu, the Lord of the universe and creator of all.” The rarity of such discernment is indicated by “some person,” in accordance with declarations such as “Among thousands of human beings ...” and “Who knows me in reality?”
+
+“Supremely discerning” (*vipaścit-tama*) means the most excellent among those whose minds see the many things of the universe as the body of Bhagavān. Because he possesses knowledge of Bhagavān's control and related relations - knowledge praised as bringing complete fulfillment in passages such as, “King Yama, son of Vivasvān, is he who dwells in your heart; if your dispute is with him, do not go to the Gaṅgā or to the Kurus” - he is called supremely discerning.
+
+“There, in one place” means: when some learned person possessing the knowledge taught by the Bhāṣyakāra - that all things are Bhagavān's body and so forth - is present nearby. “At once” means in the very first stage, without having to pass through three or four successive rounds. “The establishment of each doctrine” means the defense of each of their respective views. “Eagerness” means passionate insistence on establishing it. The expression modifies the clamor: the disputants, puffed up by argument, loudly display themselves. **[The final words of this sentence are cut in the transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Through pride”; “swelling” means expanding and displaying itself. Since the debate spreads continuously like a surging wave, it is compared to a flood.
+
+**Mūlam**
+
+... the clamor of the flood of dialectical discussions of reasoners, swelling as they strive to establish their respective doctrines. ॥11॥
+
+Thus ends the third chapter, the Chapter on the Principal Distinctive Doctrine, in the *Śrīmad Rahasya Traya Sāra*.
+
+Salutations to Śrī.
+
+Salutations to Śrī Rāmānuja.
+
+Salutations to Śrī Nigamānta Mahādeśika.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Fruit of the principal distinctive doctrine**
+
+The previous teaching has thus established the body-Self relation between the universe and Īśvara and shown its great usefulness. It yields, among other things, the following results.
+
+First, it removes the claim that only some Upaniṣadic passages are primary while others must be subordinated or cancelled. **All the relevant śrutis are authoritative in their primary sense**, and there is no relation of one set simply negating another. The same body-Self doctrine establishes harmony between Śruti, Smṛti, Itihāsa, and Purāṇa.
+
+Second, where some passages emphasize unity and others emphasize difference, it avoids imposing figurative meanings merely to save a system. The distinction of the Lord, the jīvas, and matter is real; their inseparable unity is also real through the relation of body and Self. Thus the apparently divergent classes of Vedic statements are mutually consistent.
+
+The concluding verse says in substance:
+
+> “This distinctive doctrine, taught by the sovereign among ascetics, is like dawn-light that dispels the darkness of ignorance. If, in this last age, some highly discerning person knows it, then in that one person the tumultuous waves of causal arguments by which the various rival doctrines try to establish themselves quickly come to rest.”
+
+**[Reading restored from context: the Sanskrit metre is damaged in the transcript; translation follows the word-by-word gloss.]**
+
+“**Taught by the sovereign among ascetics**” refers to **Śrī Bhāṣyakāra, Bhagavad Rāmānuja**. In the *Śrībhāṣya*, especially when explaining the Brahma-sūtras concerning Brahman’s relation to the world, he establishes from abundant śruti that all sentient and insentient reality is the Lord’s body and He is its Self. The same analogy by which our body belongs to its individual self is shown to apply, without defect, to the universe and the Supreme Self. Hence this doctrine is rightly called that taught by the “emperor of yatis.”
+
+The title is not merely honorific. The commentary recounts that Rāmānuja carefully examined the true nature and duties of the renunciant. Some rival ascetic traditions abandoned marks belonging to Vedic Brāhmaṇa discipline, such as the sacred thread, tuft, *ūrdhva-puṇḍra*, and the appropriate staff. To demonstrate that such abandonment was not proper, he sent his eminent disciple **Kūrattāḻvān** to debate his former teacher Yādava Prakāśa. Yādava Prakāśa was won over to the Viśiṣṭādvaita teaching, accepted the proper Vaiṣṇava sacraments and ascetic marks, and took the name **Govinda Bhaṭṭa**. Rāmānuja then instructed him to compose the *Yatidharma-samuccaya*, setting forth with authorities the duties of yatis that he had come to recognize. For such reasons the designation **Yati-sārvabhauma**, sovereign among ascetics, is especially appropriate.
+
+The doctrine is called the **dawn that dispels the darkness of avidyā** because ignorance gives rise to fundamental inversions: regarding the non-self body as the self; regarding the dependent self as independently owned; and even confusing the servant-self with the Supreme Self. The principal doctrine removes these errors. It also removes such further delusions as denial of Īśvara or the claim that the entire world is merely unreal.
+
+Yet clear knowledge of this doctrine is rare in Kali-yuga, when heterodox views multiply. The text recalls the prediction that people, corrupted by false doctrines, will cease to honour Viṣṇu, the Creator and Lord of the universe. Hence a person who, through accumulated merit, instruction, and divine grace, truly understands this doctrine is called **highly discerning**. The Gītā too says that among thousands of human beings scarcely one strives for perfection, and among those who strive and attain, scarcely one knows the Lord in truth.
+
+To be **vipaścit-tama**, supremely discerning, is to understand the manifold sentient and insentient entities as belonging to Bhagavān in the body-Self relation. Before such a knower, the great noises of rival theories lose their force: theories that deny a Lord, that make atoms the ultimate cause, that posit Prakṛti alone, that posit only Prakṛti and Puruṣa, or that accept only a qualityless Brahman while dissolving the world. The second chapter of the *Śrībhāṣya* refutes such incompatible doctrines in accordance with Śruti and reason. Once the body-Self doctrine taught by Yatirāja is grasped, the clamour of those rival positions subsides.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+प्रथम, यह मत दूर होता है कि उपनिषद् के केवल कुछ वाक्य मुख्य हैं और बाकी को गौण अथवा बाधित करना पड़ेगा। **सभी सम्बद्ध श्रुतियाँ अपने मुख्यार्थ में प्रमाण हैं**, और एक वर्ग दूसरे को सरलतः निरस्त नहीं करता। यही शरीर–शरीरी सिद्धान्त श्रुति, स्मृति, इतिहास और पुराण में भी परस्पर सामञ्जस्य स्थापित करता है।
+
+द्वितीय, जहाँ कुछ वाक्य अभेद और अन्य भेद पर बल देते हैं, वहाँ किसी मत को बचाने के लिए लाक्षणिक अर्थों की आवश्यकता नहीं। ईश्वर, जीव और प्रकृति का भेद वास्तविक है; और शरीर–आत्म सम्बन्ध से उनकी अविच्छिन्न एकता भी वास्तविक है। इस प्रकार भिन्न प्रकार की श्रुतियाँ परस्पर विरोधी नहीं रहतीं।
+
+समापन-श्लोक का भाव है—
+
+> “यतियों के सार्वभौम द्वारा प्रतिपादित यह प्रतितन्त्र अविद्यारूप अन्धकार को हटाने वाली प्रभात-किरण के समान है। इस अन्तिम युग में यदि कोई परम-विवेकी इसे जान ले, तो उसी एक ज्ञानी के समक्ष अपने-अपने मत की स्थापना के लिए उठने वाली प्रतिपक्षियों की हेतुकथाओं की कोलाहल-तरङ्गें शीघ्र शान्त हो जाती हैं।”
+
+**[प्रसंग से पाठ पुनःस्थापित: संस्कृत पद्य का पाठ विकृत है; अनुवाद पद-पद की कन्नड़ व्याख्या पर आधारित है।]**
+
+“**यतिसार्वभौम द्वारा कहा गया**” का निर्देश **श्रीभाष्यकार भगवान् रामानुज** की ओर है। *श्रीभाष्य* में, विशेषतः ब्रह्मसूत्रों में ब्रह्म और जगत् के सम्बन्ध का निरूपण करते हुए, वे विपुल श्रुति-प्रमाण से सिद्ध करते हैं कि समस्त चित्-अचित् भगवान् का शरीर है और भगवान् उसका आत्मा। हमारे शरीर और जीवात्मा के सम्बन्ध का दृष्टान्त वहीं परमात्मा और जगत् पर दोषरहित रूप से लागू किया गया है। इसलिए यह प्रतितन्त्र “यतिसार्वभौम-कथित” ठीक ही कहा गया है।
+
+यह पद केवल सम्मानसूचक नहीं। टीका बताती है कि रामानुज ने यतिधर्म का स्वरूप और उसके कर्तव्यों का गम्भीर परीक्षण किया। कुछ अन्य मतों के संन्यासियों में वैदिक ब्राह्मणधर्म के चिह्न—यज्ञोपवीत, शिखा, ऊर्ध्वपुण्ड्र और उचित दण्ड—त्यागने की प्रथा थी। इस त्याग की अनुचितता दिखाने के लिए उन्होंने अपने परमशिष्य **कूरत्ताळ्वान्** को पूर्वगुरु यादवप्रकाश के साथ वाद के लिए भेजा। यादवप्रकाश विशिष्टाद्वैत सिद्धान्त से प्रभावित होकर वैष्णव संस्कार और उचित यतिचिह्न स्वीकार करते हैं तथा **गोविन्द भट्ट** नाम धारण करते हैं। रामानुज ने उन्हें प्रमाणपूर्वक ज्ञात यतिधर्म को प्रकाशित करने के लिए *यतिधर्मसमुच्चय* की रचना की आज्ञा दी। इसी कारण **यतिसार्वभौम** पद उनके लिए विशेषतः सार्थक है।
+
+इस सिद्धान्त को **अविद्या-अन्धकार का प्रभात** इसलिए कहा है कि अविद्या मूल विपर्यास उत्पन्न करती है—अनात्मा शरीर को आत्मा मानना, परतन्त्र जीव को स्वतन्त्र मानना, और यहाँ तक कि दासभूत आत्मा को परमात्मा समझ लेना। प्रधान प्रतितन्त्र इन भ्रान्तियों को दूर करता है। वह ईश्वर का निषेध अथवा सम्पूर्ण जगत् को मात्र मिथ्या कहने जैसी अन्य भ्रान्तियों को भी हटाता है।
+
+फिर भी कलियुग में, जहाँ अपसिद्धान्तों की बहुतायत है, इस तत्त्व का स्पष्ट ज्ञान दुर्लभ है। यहाँ वह भविष्यवाणी स्मरण की गई है कि पाषण्डमतों से आक्रान्त लोग सर्वजगत्कारण विष्णु की आराधना से विमुख होंगे। इसलिए संचित सुकृत, आचार्योपदेश और भगवत्कृपा से इस प्रतितन्त्र को यथार्थतः जानने वाला पुरुष **परम-विवेकी** कहलाता है। गीता भी कहती है कि सहस्रों मनुष्यों में कोई एक सिद्धि के लिए प्रयत्न करता है और प्रयत्नशील सिद्धों में भी कोई विरला भगवान् को तत्त्वतः जानता है।
+
+**विपश्चित्तम** वह है जो विविध चित्-अचित् पदार्थों को भगवान् के शरीर–आत्मसम्बन्ध में जानता है। ऐसे ज्ञानी के सामने अनेक प्रतिपक्षी सिद्धान्तों का शोर निष्प्रभ हो जाता है—ईश्वर का निषेध करने वाला मत, परमाणुओं को सर्वकारण मानने वाला मत, केवल प्रकृति को कारण मानना, केवल प्रकृति–पुरुष द्वैत मानना, अथवा जगत् को विलीन करके केवल निर्गुण ब्रह्म मानना। *श्रीभाष्य* के द्वितीय अध्याय में ऐसे विरोधी मत श्रुति और युक्ति से निरस्त किए गए हैं। यतिराज-प्रतिपादित शरीर–शरीरी सिद्धान्त ग्रहण होने पर इन मतों का कोलाहल शान्त होता है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7582,4 +9270,25 @@ disminuirán de inmediato.
 इति सारप्रकाशिकासङ्ग्रहे प्रधानप्रतितन्त्राधिकार स्तृतीयः ॥
 </details>
 
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The commentary presents **Śrī Nigamānta Mahādeśika himself** as a striking historical example. When rival teachers challenged the Śrī Vaiṣṇavas at Śrīraṅgam and the community sought assistance, Deśika was called from Kāñcīpuram. He met the opponents in debate, defeated their arguments, and afterwards composed the work *Śatadūṣaṇī* embodying the refutations. Hence the verse’s phrase “in that one person” applies with special force to him. The traditional saying is recalled that, had the fence named “Nigamānta Deśika” not protected the field of Viśiṣṭādvaita, the goats of alien doctrines would have grazed it bare.
+
+The principal point, therefore, is that one who has truly assimilated the teaching of Yati-sārvabhauma can readily recognize and answer doctrines contrary to the Veda.
+
+**Thus ends the Kannada exposition Ācārya-hṛdayānveṣiṇī, composed by Vijayarāghavācārya of Tirunārāyaṇapuram, on the Third Adhikāra of the Śrīmad Rahasya-traya-sāra, the Pradhāna-pratitantrādhikāra.**
+
+---
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+टीका **श्रीनिगमान्त महादेशिक स्वयं** को इसका प्रभावशाली ऐतिहासिक उदाहरण बताती है। श्रीरङ्ग में अन्य सिद्धान्तियों का आक्रमण होने पर वहाँ के महाश्रीवैष्णवों ने उपाय न देखकर देशिक को काञ्चीपुरम् से बुलाया। उन्होंने अकेले वाद कर प्रतिपक्षियों को पराजित किया और उन्हीं वाद-विषयों को बाद में *शतदूषणी* ग्रन्थ में व्यवस्थित किया। इसलिए श्लोक का “उसी एक पुरुष में” पद विशेष रूप से उन पर लागू होता है। परम्परागत उक्ति है कि यदि विशिष्टाद्वैत-क्षेत्र की रक्षा करने वाली “निगमान्त देशिक” नामक बाड़ न होती, तो अपसिद्धान्तों की बकरियाँ उस खेत को चर जातीं।
+
+मुख्य तात्पर्य यही है कि यतिसार्वभौम के सिद्धान्त को सम्यक् ग्रहण करने वाला व्यक्ति वेदविरोधी सिद्धान्तों को सरलता से पहचान और निरस्त कर सकता है।
+
+**इस प्रकार तिरुनारायणपुरम् के विजयाराघवाचार्यकृत कन्नड़ व्याख्या ‘आचार्यहृदयान्वेषिणी’ में श्रीमद्रहस्यत्रयसार के तृतीय अधिकार ‘प्रधान-प्रतितन्त्राधिकार’ का समापन हुआ।**
+
+---
+</details>
 </details>

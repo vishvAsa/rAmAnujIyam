@@ -351,4 +351,38 @@ See nampiLLai‘s vyAkyAnam.
 - *thaN kadal vattaththuLLIr solleer* – Though you are unlike us \[who are knowledgeable\], after assuming a \[human\] form and still not engaging in devotion towards bhagavAn, you being similar to those who are engaged in mundane pleasures – please tell me. In this world that is surrounded by ocean, both wise and unwise people will be present; AzhwAr says that this principle is easy to understand for both wise and unwise people.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Kaṇṇaṉ, of the hue of the dark rain-cloud, who showed grace to the elephant caught in the grip of the crocodile in the pond of the dense, lush, flowering grove — those who do not, telling of my Lord and singing, rise up and soar and leap [in ecstasy] — what use is there in them, tell me, O you within the cool sea-girt round [of earth]? Commentary. (Moymmām pūmpoḻil) What purpose is served by those who do not sing of, and, singing, rise up and soar and leap over, the Lord who possesses boundless tender love for those who resort to him (niravadhika-āśrita-vātsalya) — that same love by which he showed grace, of his own accord, to the elephant that stood caught in the crocodile's grip, powerless to do anything for itself? — thus he reproaches (nindā) them — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மொய்ம்மாம்பூம்பொழில்பொய்கை முதலைச்சிறைப்பட்டுநின்ற*
+கைம்மாவுக்கு அருள்செய்த கார்முகில்போல்வண்ணன்கண்ணன்*
+எம்மானைச்சொல்லிப்பாடி எழுந்தும்பறந்தும்துள்ளாதார்*
+தம்மால்கருமமென்? சொல்லீர்தண்கடல்வட்டத்துள்ளீரே!
+
+**IAST-style transliteration**
+
+moymmāmpūmpoḻilpoykai mutalaicciṟaippaṭṭuniṉṟa*
+kaimmāvukku aruḷceyta kārmukilpōlvaṇṇaṉkaṇṇaṉ*
+emmāṉaiccollippāṭi eḻuntumpaṟantumtuḷḷātār*
+tammālkarumameṉ? collīrtaṇkaṭalvaṭṭattuḷḷīrē!
+
+**English translation of the pāsuram**
+
+O inhabitants of the earth encircled by cool seas! Kṛṣṇa, our dark-cloud-colored Lord, compassionately saved the great elephant caught in the crocodile’s jaws amid crowded groves and flower-filled ponds. Tell me: what is the purpose of those who cannot leap, spring, and dance while singing his name?
+
+**English translation of the commentary — Avatārikā**
+
+Those who remain unmoved while remembering the Lord’s tender love (*āśrita-vātsalya*) in saving Śrī Gajendra have been born to no purpose.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Crowded flower-filled grove” means the vast and beautiful sacred grove. “Kaimmā” means elephant. “Kṛṣṇa, our cloud-colored Lord” means Kṛṣṇa, who has enslaved me through his lovely form. “Speaking and singing”: those who cannot speak of him, sing as his qualities overcome them, and feel their hearts throb so that they cannot stay where they are but seem ready to fly—what purpose do their very existence and being serve, in this world or the next? People of the earth, answer! “You within the girdle of cool seas” implies that human birth on this earth has as its purpose remembrance of the Lord’s qualities.
+</details>
 </details>

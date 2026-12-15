@@ -399,4 +399,32 @@ Singing on and dancing for another dhEvathA who cannot be named, worshipping him
 इतर देवतलनु स्तुतिंचि पाडुट आडुट, वाळ्ळनि अनेक रकालुगा आराधिंचुट, शास्त्र विधंगा वाळ्ळनि मरिंतगा आश्रयिंचडं, अनेक जन्मलनॆत्ति परुगुलाडटं, इवन्नी मीरु गमनिंचि सर्वकारकुडैन सर्वेश्वरुडिकि दासुलुकंडि, समस्थ देवतलचे स्तुतिंपबडुतू गरुड ध्वजमुतो आ आळ्वार्तिरुनगरिलो कॊलुवै उन्न सर्वेश्वरुडिकि शरणु वेडुकॊंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஓடியோடிப் பலபிறப்பும் பிறந்து மற்றோர் தெய்வம், பாடியாடிப் பணிந்து பல்படிகால் வழியேறிக் கண்டீர், கூடி வானவ ரேத்த நின்ற திருக்குருகூரதனுள், ஆடு புட்கொடி யாதிமூர்த்திக் கடிமை புகுவதுவே. Verse. Running and running [through saṃsāra], being born in many births, singing of and dancing to and bowing before some other deity, mounting the path by many degrees — behold, [you have gained nothing]! In Tirukkurukūr where the celestials, gathered, stand extolling [him], [the way is] to enter into servitude to the primal Being of the [Garuḍa-]bird banner [that flutters]. Commentary. (ஓடியோடி) If [it be asked], “Are not goals such as Release accomplished by resorting to other deities?” — Down all this beginningless time (anādi-kāla), up to now, what profit (prayojana) have you gained by resorting to other deities? Therefore, forsaking these other deities, [the way is] to resort to the holy feet of the Benefactor who stands resplendent [at Kurukūr] — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஓடியோடிப்பலபிறப்பும்பிறந்து மற்றோர்தெய்வம்
+பாடியாடிப்பணிந்து பல்படிகால்வழியேறிக்கண்டீர்
+கூடிவானவரேத்தநின்ற திருக்குருகூரதனுள்
+ஆடுபுட்கொடியாதிமூர்த்திக்கு அடிமைபுகுவதுவே.
+
+**IAST transliteration**
+
+ōṭiyōṭippalapiṟappumpiṟantu maṟṟōrteyvam
+pāṭiyāṭippaṇintu palpaṭikālvaḻiyēṟikkaṇṭīr
+kūṭivāṉavarēttaniṉṟa tirukkurukūrataṉuḷ
+āṭupuṭkoṭiyātimūrttikku aṭimaipukuvatuvē.
+
+**Verse translation:** Running again and again through many births, you sing, dance, bow to other gods, and climb many successive paths. See for yourselves what it has brought you! Instead enter into servitude to the Primal Lord, whose banner bears the dancing bird, who stands in Kurukūr where the heavenly ones gather and praise.
+
+**Commentary — introductory note:** If you seek other deities for desired results, you merely obtain again the very kinds of fruits you have obtained from them through countless ages. Give them up, therefore, and seek the glorious Lord of Kurukūr.
+
+**Commentary — detailed explanation:** After moving through birth after birth according to your karma, you have earnestly resorted to different deities over and over, receiving the various human ends that they can grant. You already know from experience the nature of those results, so there is no need for further investigation. What, then, should be done? Become servants of the Supreme Lord, cause of the world, who dwells in Kurukūr and is worshipped together by all the deities whom you imagine to be supreme. His banner bears Garuḍa, the great divine bird who dances in delight arising from the contemplation of his own servitude to the Supreme Lord, and by this emblem proclaims the Lord's protective nature.
+</details>
 </details>

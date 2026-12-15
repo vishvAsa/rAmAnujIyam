@@ -311,4 +311,32 @@ See nampiLLai‘s vyAkyAnam.
 - *kUyp paNi koLLE* – Like saying “Give some food and engage in work” \[AzhwAr is saying “invite me and engage me in kainkaryam”\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொண்டாட்டும் குலம்புனைவும் தமருற்றார் விழுநிதியும், வண்டார் பூங்குழலாளும் மனையொழிய வுயிர்மாய்தல், கண்டாற்றேன் உலகியற்கை கடல்வண்ணா! அடியேனைப் பண்டேபோல் கருதாதுன் அடிக்கே கூய்ப் பணிகொள்ளே. Verse. [When,] the festive honours, the pride of lineage, the kinsfolk and relatives, the choice riches, and the wife of flower-decked tresses where bees throng, and the house [all] left behind — the life perishes: I cannot bear to behold [this] worldly way. O seahued one! Not reckoning me, your servant, as of old [but regarding me anew], call me to your feet alone and take me into service. Commentary. (கொண்டாட்டும்) The anguish (vyasana) I suffer, seeing the [very] nature (prakṛti) of these worldly folk — who, even in the state of death (maraṇa-daśā), are downcast (viṣaṇṇa), [crying] “We have lost [our] honours, kinsmen, kinsfolk, wealth, wife,  dwelling,  and  the  rest  (saṃbhāvanā-abhijana-jñāti-bandhu-dhana-kaḷatrabhavanādi),” and are not [at all] spent upon you — is not like the anguish I of old suffered, parted from you. It is most unbearable (atidussaha). O you of immeasurable greatness (aparicchedya-māhātmya)! Quickly, from this anguish, call me to your holy feet and take me into service — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கொண்டாட்டும்குலம்புனைவும் தமருற்றார்விழுநிதியும்
+வண்டார்பூங்குழலாளும் மனையொழியவுயிர்மாய்தல்
+கண்டாற்றேனுலகியற்கை கடல்வண்ணா! அடியேனைப்
+பண்டேபோற்கருதாது உன்னடிக்கேகூய்ப்பணிகொள்ளே.
+
+**IAST transliteration**
+
+koṇṭāṭṭumkulampuṉaivum tamaruṟṟārviḻunitiyum
+vaṇṭārpūṅkuḻalāḷum maṉaiyoḻiyavuyirmāytal
+kaṇṭāṟṟēṉulakiyaṟkai kaṭalvaṇṇā! aṭiyēṉaip
+paṇṭēpōṟkarutātu uṉṉaṭikkēkūyppaṇikoḷḷē.
+
+**Verse translation:** Praise, high birth, kinsfolk, relatives, splendid treasure, a woman with flower-fragrant hair, and one's household are left behind when life ends. I cannot bear to witness this way of the world! O ocean-colored Lord, do not regard me as before; summon me to your feet and employ me as your servant!
+
+**Commentary — introductory note:** I cannot bear to see people perish while all their nobility, relationships, and possessions remain. Draw me to your feet and take me into service, where I shall not need to contemplate such suffering.
+
+**Commentary — detailed explanation:** Admiration, noble lineage, relatives, connections, precious riches, a supremely delightful wife, and the home suited to such wealth—everything remains behind while the person himself dies. I cannot endure seeing this worldly state. “O ocean-hued one”: do not regard the distress I suffer by contemplating their sorrow as merely equal to the anguish I suffer by being separated from you. Instead show me your beautiful, fatigue-dispelling form and relieve my misery.
+</details>
 </details>

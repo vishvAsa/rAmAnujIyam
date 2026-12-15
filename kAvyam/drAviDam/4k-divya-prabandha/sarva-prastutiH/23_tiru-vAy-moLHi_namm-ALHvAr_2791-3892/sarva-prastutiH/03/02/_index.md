@@ -142,4 +142,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+In the second Tiruvāymoḻi, the Āḻvār is like someone overwhelmed by thirst who finds perfectly prepared cool water close at hand, but whose mouth is shut so that he cannot drink. The object of his enjoyment is near, and his desire is intense, yet because of the object’s greatness he cannot receive and enjoy it. He sees his incapacity as the contraction of the faculties caused by association with material nature and is deeply distressed. He thinks: “For every soul to reach his feet, the Lord created the world and assumed many incarnations within it. Yet neither creation nor those incarnations has served its purpose in my case. Must there be no way for me to cast off material attachment and reach him?” On the verge of perishing in despair, he sees the Lord standing on Tirumalai, so that even those who missed the earlier incarnations need not lose him. Thus he revives and ends in joy.
+</details>
 </details>

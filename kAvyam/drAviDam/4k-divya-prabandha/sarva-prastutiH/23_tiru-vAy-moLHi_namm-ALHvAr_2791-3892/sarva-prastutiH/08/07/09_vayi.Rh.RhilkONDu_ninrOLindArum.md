@@ -234,4 +234,9 @@ See nampiLLai‘s vyAkyAnam.
 - *madhiyAlE* – \[ammangi\] ammAL explains this as AzhwAr saying “I have known about emperumAn’s nature” \[mathi is explained as gyAnam\]. Alternatively, parASara bhattar explains “*mathi:* implies *anumathi:* (permission) – I simply gave him permission”. That is, AzhwAr saying “When he entered, I simply did not stop him” \[When emperumAn tries to help us, if we don’t stop him, that is sufficient for him to shower his grace. This is termed as aprathishEdham, vilakkAmai – non-prohibition\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வயிற்றில் கொண்டு நின்றொழிந்தாரும் யவரும் வயிற்றில் கொண்டு நின்றொரு மூவுலகும் தம் வயிற்றில் கொண்டு நின்ற வண்ணம் நின்ற மாலை வயிற்றில் கொண்டு மன்னவைத்தேன் மதியாலே. Verse. Both those [gods, like Brahmā] who [themselves] hold [beings] within their belly [and rule them], and all [beings]; and the three worlds that he holds within his belly — Māl, who stood thus, holding [all] within his belly, holding [them so] — Him I have held within my belly [i.e. within me] and fixed [there] firmly, by [my] understanding (mati). Commentary. (வயிற்றில் கொண்டு) I have come to know the manner of Emperumāṉ — who governs (niyamana) the cosmic eggs (aṇḍa), the fourfaced [Brahmās] dwelling within the eggs, and all the classes of creatures (samasta-jantu), from the gods down to unmoving things (deva-ādi-sthāvaraanta) who follow the command of those four-faced ones — by [but] a single portion of the thousand[-fold reach] of his own will (sva-saṅkalpa-sahasraeka-deśa), so he says.
+</details>
 </details>

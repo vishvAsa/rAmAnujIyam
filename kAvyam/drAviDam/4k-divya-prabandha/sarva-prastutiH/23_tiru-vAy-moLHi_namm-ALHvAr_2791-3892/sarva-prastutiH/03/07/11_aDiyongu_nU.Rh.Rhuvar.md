@@ -365,4 +365,44 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The tall [expansive] One who on that day, the hundred [Kauravas] who rose up perishing, showed grace to the Five — the humble services (kuṟṟēval) of Caṭakōpaṉ of southern Kurukūr; these ten of the servitude-laden thousand, [set] upon [being at] the very end [of the chain] of his devotees — if one can learn them to the full, the round of taking birth shall come to its end. Commentary. (Aṭiyōṅku) Those able to learn to the full this Tiruvāymoḻi — which declares that service to any Śrīvaiṣṇavas whatsoever, those who are servants vanquished by the innumerable auspicious qualities of the Lord (vātsalya-sauśīlyakāruṇya-saundarya-saugandhya-saukumāryādy-asaṃkhyeya-kalyāṇa-guṇa) who, out of his boundless tender love (niravadhika-vātsalya) toward the Pāṇḍavas, destroyed Duryodhana and the rest, [his] enemies puffed up with lordship and strength (aiśvaryabala-darpita), is the supreme goal (parama-prāpya) — for such, all the obstacles to their sole delight in servitude to the devotees (bhāgavata-śeṣataika-ratitva-virodhi) shall depart — so he says. Āḻvār tiruvaḍigaḷē śaraṇam — refuge at the sacred feet of the Āḻvār. Tirukkurukaippirāṉ Piḷḷāṉ tiruvaḍigaḷē śaraṇam — refuge at the sacred feet of Tirukkurukaippirāṉ Piḷḷāṉ.
+
+TIRUVĀYMOḺI · THIRD PAT TU · DECADE 8 3.8 — “Muḍiyānē” The longing that arose earlier — “when, oh when, shall my eyes behold the resounding anklet-feet of the Benefactor who drove the chariot?” — swells to its height; and the Āḻvār, sunk utterly low (atyantam avasanna) through the grief of not obtaining sight in accordance with that longing, cries out that he must experience the Lord with all his faculties (sarva-karaṇa) and in every way. Verse by verse a chain of vocatives is taken up, and each names a faculty — heart, speech, hands, eyes, ears, soul — that pines for the Lord.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அடியோங்குநூற்றுவர்வீய அன்று ஐவர்க்கருள்செய்த
+நெடியோனை* தென்குருகூர்ச்சடகோபன் குற்றேவல்கள்*
+அடியார்ந்த ஆயிரத்துள் இவைபத்துஅவன்தொண்டர்மேல்
+முடிவு*ஆரக்கற்கிற்கில் சன்மம்செய்யாமைமுடியுமே.
+
+**IAST-style transliteration**
+
+aṭiyōṅkunūṟṟuvarvīya aṉṟu aivarkkaruḷceyta
+neṭiyōṉai* teṉkurukūrccaṭakōpaṉ kuṟṟēvalkaḷ*
+aṭiyārnta āyirattuḷ ivaipattuavaṉtoṇṭarmēl
+muṭivu*ārakkaṟkiṟkil caṉmamceyyāmaimuṭiyumē.
+
+**English translation of the pāsuram**
+
+The vast Lord who favored the five and brought the entrenched hundred to destruction was praised in a thousand songs of intimate service by Caṭakōpaṉ of southern Kurukūr. Those able to learn fully these ten concerning his servants will bring to an end the necessity of repeated birth.
+
+**English translation of the commentary — Avatārikā**
+
+Those who learn this Tiruvāymoḻi, which establishes service to the Lord’s devotees as the highest goal, will pass beyond saṃsāra, the obstacle to that goal.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The entrenched hundred”: he bestowed upon the Pāṇḍavas every conceivable favor until Duryodhana and the hundred Kauravas, firmly rooted in their kingdom, were destroyed; yet he remained disposed as though he had done nothing sufficient. “The intimate service”: among the thousand Tiruvāymoḻi verses, complete in their metrical parts and expressive of the closest kinds of service, this decade establishes that servitude to Vaiṣṇavas is itself the human end. Whoever can study these ten so that their meaning penetrates the heart will obtain release from rebirth.
+
+*Nanjīyar tiruvaṭikaḷē śaraṇam — The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

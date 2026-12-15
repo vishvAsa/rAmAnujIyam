@@ -570,4 +570,26 @@ The most generous nammAzhwAr who is the leader of the distinct/beautiful AzhwArt
 अंदमैन अळ्वार्तिरुनगरिकि नायकुडु, अत्यंत उदारुडु अयिन नम्माळ्वार्, महा ज्ञानुडु, महा कृपतो जीवात्मकि वास्थव ज्ञानान्नि विवरिंचिन वारि वॆय्यि पासुरमुललो ई दशाब्दं विलक्षणमैनदि. ई प्रपंचान्नि सृष्टिंचिन भगवान् यॊक्क दय, क्षम, औदार्यमु मॊदलैन गुणालनु किर्तिस्तुंदि. अटुवंटि ई दशाब्दं मन  संसार बंधमुलनु निर्मूलिंचि करुणामयुडैन अळगर् ऎंबॆरुमान् यॊक्क दिव्य पादालनु चेरुकुनेला चेस्तुंदि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பொருளென் றிவ்வுலகம் படைத்தவன் புகழ்மேல், மருளில் வண்குருகூர் வண்சடகோபன், தெருள் கொள்ளச் சொன்ன ஓராயிரத்து ளிப்பத்து, அருளுடையவன் தாளணைவிக்கும் முடித்தே. Verse. Upon the glory of Him who created this world, deeming it [a worthy] end — bounteous Caṭakōpaṉ of bounteous Kurukūr, free of [all] delusion, uttered, that clarity might arise, [these verses] of the one thousand; these ten, at the last, bring [one] to the feet of the gracious One. Commentary. (பொருளென்று) Bounteous Caṭakōpaṉ of Kurukūr — free of the least trace of ignorance (ajñāna-gandha) concerning the qualities of Him who, deeming that the flourishing (samṛddhi) of the transmigrating souls (saṃsārin ātmā) is his own purpose, wrought the creation of the world for the sake of that flourishing — uttered these [verses] so that all might know the Lord as though beholding him directly; and these ten, at the end, unite [one] with the feet of Aḻakar (the Beautiful One) — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+B O O K T H I R T E E N · B H A G A VA D -V I ṢA YA M The Third Pattu
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Of the distinctive thousand composed with clear understanding by generous Sadagopan of generous Kurukūr, free from bewilderment, upon the fame of Him who created this world regarding it as something of value—these ten will end birth and bring the reciter to the gracious Lord's feet.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** At the conclusion he says that this Tiruvāymoḻi itself ends the cycle of birth for its students and brings them to the sacred feet of Aḻagar.
+
+**Vyākhyāna:** “He created the world regarding it as valuable”: Although repeated creations often appeared fruitless, the Lord created this world thinking that it might, someday, serve its proper purpose. “Generous Sadagopan of Kurukūr”: The Āḻvār, without the least trace of ignorance regarding the Lord's auspicious qualities, spoke these verses among the thousand in a manner intended to awaken still greater clarity in those who hear them than in himself. These ten therefore lead to the gracious feet of the Lord.
+
+The second centum of the *Tiruvāymoḻi*, with the Nine-Thousand-Paṭi Commentary of Nanjīyar, is complete. Refuge at the sacred feet of Nanjīyar.
+</details>
 </details>

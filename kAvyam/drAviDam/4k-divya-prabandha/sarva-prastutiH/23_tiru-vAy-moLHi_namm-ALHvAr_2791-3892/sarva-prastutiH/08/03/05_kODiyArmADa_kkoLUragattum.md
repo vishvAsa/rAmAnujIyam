@@ -263,4 +263,11 @@ See nampiLLai‘s vyAkyAnam.
 - *paNiyAyE* – Did your divine feet or shoulders become tired? Mercifully tell me; kindly grant me the opportunity to massage your shoulders or the divine feet whichever are tired. AzhwAr is asking emperumAn to speak so that he can find out the fatigue from the pitch of his tone. AzhwAr is thinking – even in dhivyadhESams, nothing is impossible for him; it is just that he has vowed not to speak, he is remaining silent.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொடியார் மாடக் கோளூரகத்தும் புளிங்குடியும் மடியாதின்னே நீ துயில் மேவி மகிழ்ந்தது தான் அடியார் அல்லல் தவிர்த்த அசைவோ? அன்றேல், இப் படி தான் நீண்டு தாவிய அசைவோ? பணியாயே. Verse. In banner-decked, mansion-rich Kōḷūr and in Puḷiṅkuṭi, without ceasing [to sleep], you delight even thus in slumber. Is this the weariness of having ended your devotees' distress? Or is it the weariness of stretching tall and striding across this earth? Tell me! Commentary. (கொடியார்) When [the Āḻvār], having gone and entered Tirukkōḷūr and Tiruppuḷiṅkuṭi — where [the Lord] stays with banners raised, as if to give himself (ātma-dāna) to his dependents, [saying] "that famine [of separation] must end" — and, finding that he neither looks upon [him] with his sacred eyes, nor utters a single word, nor performs a single divine deed (divya-ceṣṭita), but slumbers on unbrokenly — [the Āḻvār,] beholding this, suspects (śaṅkā) that some affliction (vyasana) has befallen
+
+him, and grieves: Is your unbroken slumber from the weariness born of destroying the enemies of your dependents (āśrita-virodhi-nirasana-janita- śrama)? Or from the weariness born of striding across the three worlds (trailokya-vikramaṇa-janita-śrama)? — thus, out of affliction, he speaks.
+</details>
 </details>

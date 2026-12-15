@@ -209,4 +209,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction (*Avatārikā*)**
+
+**Second Centum, First Tiruvāymoḻi — “Vāyum tiraiyukaḷum.”** At the close of the preceding decade the Āḻvār spoke of the Lord as “the jewel, the Kṛṣṇa of the celestials, his own unique ornament” (1.10.11). Recollecting the Lord's *saulabhya* (accessibility), desirability and beauty, he sought an outward, bodily union with Him. That union did not come. Until now he had immersed himself in the Lord's qualities; now, separated from Him, he is distressed. Unlike in “Añciṟaiya maṭanārāy” (1.4), he sees not even anyone fit to carry a message: all objects appear, just like himself, to be suffering separation from the Lord. Bewilderment at their pain intensifies his own sorrow. He describes his condition indirectly (*anyāpadeśa*). A heroine once united with the Lord and subsequently separated from Him is driven, in the deep darkness of midnight, by her inability to endure, into the grove adjoining her house and the shore. Lakṣmaṇa, when speaking of separation from Rāma, compared his inability to survive to a fish taken out of water, and Sītā too suffered in separation. But this heroine supposes that absolutely everything in the world—even things occupied with other concerns—is suffering separation from the Lord just as she is. Contemplation of their grief doubles hers. As afflicted people endure by joining others who are afflicted and lamenting with them, she laments with these things and thus sustains herself.
+</details>
 </details>

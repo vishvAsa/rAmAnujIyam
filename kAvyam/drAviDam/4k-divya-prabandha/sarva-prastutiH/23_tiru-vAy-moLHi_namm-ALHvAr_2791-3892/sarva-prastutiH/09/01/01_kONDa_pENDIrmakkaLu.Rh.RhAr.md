@@ -277,4 +277,9 @@ In addition to the affirmation, AzhwAr is showing the same meaning in negation a
 - *illai kaNdIr thuNaiyE* – AzhwAr is not instructing to hold on to emperumAn when there is someone else to protect during danger; one can sustain oneself by holding on to him or cease to exist.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொண்ட பெண்டிர் மக்களுற்றார் சுற்றத்தவர் பிறரும், கண்டதோடு பட்டதல்லால் காதல் மற்று யாதுமில்லை, எண்டிசையும் கீழும் மேலும் முற்றவுமுண்ட பிரான், தொண்டரோமா யுய்யலல்லா லில்லை கண்டீர் துணையே. Verse. The wives one takes, children, kinsfolk, relatives, and others too — save [their] love, which lasts only as long as they see [you] and share [your fortune], there is no [true] love at all. There is, behold, no [other] help but to be saved by becoming servants of the Lord who swallowed the eight directions, the below, and the above — [all] entirely. Commentary. (கொண்ட பெண்டிர்) The Āḻvār, who longed (apekṣā) to enjoy this treasure of service to the devotees (bhāgavatakaiṅkarya-rūpa-sampat) together with those whose sole delight is service to the devotees (bhāgavata-kaiṅkarya-rati), but who did not find such people (tathā-vidha) in this world — so that, even by making the people of this world themselves into those of sole delight in servitude to the devotees (bhāgavata-śeṣataika-rati), he might enjoy this experience (bhoga) with them — as a means (upāya) to [that] sole delight, turns to them and says: giving up the relationships with wife and the rest (kaḷatra-ādi), [bonds of] love conditioned [by self-interest] (sopādhika-sneha), there is no [other] protector (rakṣaka) but to be saved by becoming the slaves of Emperumāṉ — the friend without cause (akāraṇa-suhṛt), the great benefactor (mahā-upakāraka) who, at the time of dissolution (praḷaya-kāla), held all beings in his sacred belly and preserved them — so he says.
+</details>
 </details>

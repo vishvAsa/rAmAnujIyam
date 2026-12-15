@@ -245,4 +245,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kEttum uNarndhumE* – Will those who analyse the means, by hearing and meditating, surrender unto anything other than the divine feet of mAyan (amazing emperumAn)? In comparison to giving up his own divine form and assuming a lowly form, to save the earth which was consumed by deluge, is the act of creating the universe with his divine vow, without minimising any of his qualities such as being the cause of the universe etc, a match?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சூழல்கள் சிந்திக்கில் மாயன் கழலன்றிச் சூழ்வரோ? ஆழப்பெரும் புனல் தன்னுள் அழுந்திய ஞாலத்தை தாழப்படாமல் தன்பாலொரு கோட்டிடைத் தான்கொண்ட கேழல் திருவுருவாயிற்றுக் கேட்டுமுணர்ந்துமே. Verse. If one thinks [on his] wiles, would [one] resort to any but the feet of the wondrous one (Māyaṉ)? — [even] hearing and understanding how he became the sacred Boar-form (kēḻal tiru-uru), [and] took, upon one tusk on his side, so that [it] sank not low, the world [that had been] sunk within the deep, great waters! Commentary. (சூழல்கள்) Just as a mother (mātā), through the excess of [her] tender love (vātsalyātiśaya), falls in and lifts out her child (prajā) [that has] fallen into a well — [so, when he,] bearing the Boar-form (varāha-rūpa-dhara), went in a moment (kṣaṇa) and dived and lifted out the Earth (pṛthivī), [that had been] sunk (nimagna) in the nether region (rasātala): [even] having heard this great quality, and holding in memory (smaraṇa) what was heard (śruta-māna) — were one to think “I must accomplish some gaining of a human end (puruṣārtha-lābha) for myself,” would [one] resort to (āśraya) any but the holy feet of that wondrous one (āścarya-bhūta)? — so he says.
+</details>
 </details>

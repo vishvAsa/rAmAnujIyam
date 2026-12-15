@@ -304,4 +304,38 @@ See nampiLLai‘s vyAkyAnam.
 - *Adhum il …* – Adhumil kAlam – samsAra kAlam (that time when I did not have anything good in me like adhvEsham (no hatred), Abhimukhyam (friendliness) towards bhagavAn). That is, \[*Adhumil kAlaththu*\] at that time when I had nothing in me to attain him, \[endhai\] he himself announced his eternal fatherly relationship with me, \[*achchudhan*\] protected me without leaving me ever, \[*amalan*\] doing all these unconditionally without expecting anything from me in return and uplifted me as if it is his fortune; Alternative explanation – \[*Adhumil kAlaththu*\] during praLaya kAlam (the time of deluge when nothing exists) when everything is in subtle state \[where I cannot do anything\], \[*endhai*\] considering that he is the lord, when there is no name or form for these AthmAs, \[*achchudhan*\] bearing them and protecting them, \[*amalan*\] though he mingled with everyone as one with these chith and achith, still their defects did not touch him. bhagavAn when pervaded in all chith (sentient) and achith (insentient) whether they are in gross (manifested) forms or in subtle (unmanifested) forms, their defects don’t touch him. This is due to the fact that bhagavAn is present in them out of his own will/desire \[unlike jIvAthmAs who enter into a material body due to being pushed by their karma – so their knowledge gets impacted by the type of their body and the bodily activities\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Shall I call him a gem of [finest] kind? Shall I call him lustrous gold, or pearl? Shall I call him a fine diamond of [pure] kind? Shall I call him the unfailing-gloried Light? Shall I call him the primal, beautiful Radiance (ādi-cōti)? Shall I call him the primal, beautiful Person (ādi-puruṣa)? — my Father in the beginningless time, the imperishable (Acyuta), the stainless (Amala). Commentary. (Sātimāṇikkam) [This] tells that, possessing such a divine form (evaṃvidha-divya-rūpa), he abides in glory in the Sacred Land (Tirunāṭu) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சாதிமாணிக்கமென்கோ? சவிகொள்பொன்முத்தமென்கோ?*
+சாதிநல்வயிரமென்கோ? தவிவில்சீர்விளக்கமென்கோ?*
+ஆதியஞ்சோதியென்கோ? ஆதியம்புருடனென்கோ?*
+ஆதுமில்காலத்தெந்தை அச்சுதன் அமலனையே.
+
+**IAST-style transliteration**
+
+cātimāṇikkameṉkō? cavikoḷpoṉmuttameṉkō?*
+cātinalvayirameṉkō? tavivilcīrviḷakkameṉkō?*
+ātiyañcōtiyeṉkō? ātiyampuruṭaṉeṉkō?*
+ātumilkālattentai accutaṉ amalaṉaiyē.
+
+**English translation of the pāsuram**
+
+Shall I call Acyuta, the faultless Lord who became my refuge when I had none, a perfect sapphire, resplendent gold or pearl, an excellent diamond, a lamp of unfailing beauty, the primal Light, or the primordial Person?
+
+**English translation of the commentary — Avatārikā**
+
+The Āḻvār describes the radiant objects, beginning with precious gems, that belong to the Lord as his dominion.
+
+**English translation of the commentary — Vyākhyāna**
+
+“A perfect sapphire”: shall I call him a gem produced in the mine? “Shining gold or pearl”: shall I call him gold possessed of abundant luster, or a pearl of beautiful quality? “The unfailing light”: shall I call him radiance whose excellence is never interrupted? “The primal Light”: he possesses as his dominion the supreme abode, whose brilliance is of an extraordinary kind. “The primordial Person”: he is the cause of all, distinct from everything else, and dwells in the supreme abode. “My father Acyuta, the stainless”: when I had no one to rely on, he, entirely of his own initiative and without cause on my part, took me as his servant and preserved me from wasting away.
+</details>
 </details>

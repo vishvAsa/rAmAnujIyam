@@ -250,3 +250,92 @@ title = "36 आत्माद्वैतभङ्गः वादः"
 वत्सलधिकौस्तुभनृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणीटीकायां षट्त्रिंशोवादस्समाप्तः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 36 — Refutation of One Individual Self in All Bodies (*Ātmādvaitabhaṅgaḥ*)**
+
+**Expanded translation from the Sanskrit**
+
+> नमस्त्रेधा विभक्तानामात्मनामन्तरात्मने ।
+> ब्रह्मणे हयवक्त्राय बन्धमोक्षैकहेतवे ॥
+
+Salutation to Horse-faced Brahman, the indwelling Self of souls distinguished in three categories, the one ultimate ground of bondage and liberation.
+
+**The opponent's position and proposed inferences.** Those who profess the absolute nonduality of selves maintain that there is only one self appearing as many through different bodily adjuncts, just as the one moon appears in many ripples or the sage Saubhari assumes numerous bodies. They frame several inferences: “All bodies whose ownership is in dispute are ensouled by **me**, because they are bodies, just as my acknowledged body is”; “All waking bodies are imagined through **my** ignorance, since they are bodies or since they are imagined, just as the body I see in a dream”; “Every self is I, because it is conscious, like myself”; “Every pleasure and pain is enjoyed by me, because it is pleasure or pain, like my own”; and corresponding inferences formulated from Devadatta's standpoint. Different bodies are supposed not to require different selves, since Saubhari's many bodies do not. Similar arguments, the opponent says, can be framed from differences of organs. To posit many selves needlessly multiplies entities.
+
+**The opponent's treatment of evidence for plurality.** An objection appeals to incompatible features: one is wise, another foolish, one happy, another unhappy. Gautama's tradition recognizes many selves from the distribution of experiences; Sāṅkhya also argues for a plurality of *puruṣas* from fixed patterns of birth, aging, death, unequal functioning, and distinctions in the qualities. If the same subject possessed contradictory features, the opponent would also have to admit the identity of true and false realities and eventually a universal nihilism. The opponent answers that the relevant notion of opposition is the inability of contraries to coexist **in one locus**. But the distinctness of those loci is what the objection seeks to infer from opposition; this is circular, he says. Pots and cloths are different because their distinctive forms are plain, but the self is without such differentiating properties. If all differences finally vanished, the opponent even claims this would suit his doctrine. The apparent contradiction between the opponents' inferences and perception is thus dismissed.
+
+A further objection is that one subject should remember or recognize experiences acquired in another body. The opponent counters that a single acknowledged person does not remember every experience of previous lives, distant days, or yesterday's food. Impressions may be lost or weak. Memories of earlier births are known among *jātismaras*, and the apparent failure of mutual recollection among present persons might likewise arise from variations of ignorance or adjuncts. Those who know reality, he says, such as Prahlāda and Vāmadeva, remember their identity with all. He cites:
+
+> सर्वगत्वादनन्तस्य स एवाहमवस्थितः ।
+> मत्तस्सर्वमहं सर्वमयि सर्वं सनातने ॥
+
+“Because the Infinite is all-pervading, I abide as that very one. Everything is from me; I am all; all abides in me, the eternal.”
+
+The Vāmadeva passage is likewise invoked:
+
+> अहं मनुरभवं सूर्यश्च
+
+“I became Manu and the Sun.” The tales of Bharata, Ṛbhu, and Nidāgha are said to teach the same thing. Indeed, if all persons are really myself, any apparent recognition of another person's pleasure is already recognition of my own pleasure. The statement “I do not feel the king's happiness” is supposedly corrected by the fact that happiness is experienced **in the king's body**, which is another location of the same self. The opponent says that perception reveals one's own self but cannot by itself reveal another person's self as **different**. One might infer another conscious person from his conduct, but not infer that he is someone other than oneself. Even the assertions “I am different from him” and “he is different from me” require proof that the other party is first known as different. Differences in acquaintance or recollection, it is argued, may be associated with places, times, and adjuncts, much as a pervasive entity's conjunction with one object does not automatically entail conjunction in every locality.
+
+The opponent then marshals Upaniṣadic statements:
+
+> नेह नानास्ति किञ्चन
+
+“There is no plurality here whatsoever,” and
+
+> यत्र त्वस्य सर्वमात्मैवाभूत्तत्केन कं पश्येत्
+
+“Where everything has become the self, through what could one see whom?” together with statements about fear arising from a second and several Smṛti comparisons of one space appearing divided among pots, one moon reflected in different waters, and the single air producing different musical notes through holes in a flute. The *Gītā* is cited:
+
+> सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि ।
+> ईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः ॥
+
+“The yogin whose mind is disciplined sees the self dwelling in all beings and all beings in the self; he sees equally everywhere.”
+
+The opponent denies that his theory destroys the distinction between bonded and liberated beings. On a theory of one Brahman with one ignorance, there has not truly been anyone liberated **before** the imagined cosmic delusion ends. Scriptural claims that Śuka or Vāmadeva attained release are like narratives of liberation occurring within a dream. Alternatively, with one ignorance imagined for each jīva-reflection, each could be liberated upon the removal of its own ignorance while others remain. Thus, the opponent concludes, the difference of selves is imagined.
+
+**Deśika's reply: what does “me” mean in these inferences?** Does “me” designate the conscious “I” (*ahaṃ-artha*), bare consciousness accompanying it, or a witness supposedly beyond both? The first is inconsistent with the opponent's own denial that the “I”-notion is the true self even in the acknowledged body. To assert that every body is ensouled by “my” non-self violates the thesis; to reinstate the “I” as the self contradicts the opponent's foundational account. The second alternative also fails in the example: the Śrīvaiṣṇava does not identify the bare property or nature of awareness with the self that possesses it. To call bodies “ensouled by” something acknowledged not to be a self is contradictory. As for a witness apart from both, it has already been challenged. If the intended witness is instead the Supreme Lord, the conclusion is granted: every body is under the Lord's indwelling governance, even though a living creature is immediately embodied there. Such a universal divine indwelling does not establish that all individual selves are one. The ambiguity infects the other inferences involving “my” and “I.”
+
+**The dream-body analogy does not prove private imagination.** The claim that waking bodies are imagined by my ignorance is not established by dreams. Scripture itself describes the Lord's production of dream objects:
+
+> न तत्र रथा न रथयोगा न पन्थानो भवन्ति अथ रथान् रथयोगान्पथः सृजते स हि कर्ता
+
+“There are no chariots there, no teams of chariots, no roads; rather, He creates chariots, teams and roads, for He is the maker.” The *Brahmasūtra* discussion of creation in the dream-state supports the divine causal account. Accordingly, dream objects are not shown to be simply arbitrary objects created by this individual alone. Moreover, the proof that waking bodies are imaginings is obstructed by the reality of the world already established; the premise “because imagined” has not been proved.
+
+**Consciousness is not numerical identity.** “Every self is I because conscious” either says merely that every self is an “I” to itself—something we accept—or claims that the persons are numerically one, which conflicts with opposed attributes. If consciousness is the proposed reason, it is not proved to be a sufficient ground of selfhood in the opposing system, where particular states of cognition are themselves distinguished from the single eternal consciousness. If merely having a conscious nature is intended, the argument applies as well to the consciousness that is an attribute of the soul in our system; it cannot prove the identity of those souls. To posit a general class of selfhood, moreover, presupposes distinct individuals in which the class is instantiated.
+
+**Pleasure, pain, and moral activity.** The claim that all pleasure and pain are enjoyed by me is contrary to first-person apprehension. If every injury to another produces literally my own suffering, why would people knowingly injure others? Rational agents do not generally seek their own injury merely to bring themselves suffering. Nor can the opponent reply that those who realize nonduality would never engage in conflict: the actions of Vāsudeva Himself, and of Arjuna instructed by Him, are presented in a world of distinct duties and beings. A self conceived as eternally liberated and free from contact with pleasure and pain is not, on the opponent's own premises, literally their experiencer. The opponent's own example of enjoying pleasure is accordingly defective.
+
+The same objections apply to inferences replacing “me” with “Devadatta's self.” The claim that different bodies require no different souls is either trivially true because each is indwelt by the one Supreme Self, or false if it means that none has its own distinct individual soul. An unexplained burden of “many entities” is no objection where perception, testimony, and the distribution of experiences require them.
+
+**A counter-inference from memory.** The self of one person is different from the self of another because it is never the possessor of **memories produced by that other's experiences**; this can be stated by direct inference or by its contraposition. Were I literally the person who had every experience available to my teacher, why would I have to hear his instruction in order to acquire that information? If the opponent already knows my intentions as his own, why must he ask, dispute, and answer me? These examples establish a relevant asymmetry in present experience, not merely a failure to recall some distant incident. An inference with fewer words is not automatically stronger than one conforming to established evidence. If it were, crude inferences from “knowability” or “nameability” would defeat all determinate proofs.
+
+**Opposition and distinct loci.** The opponent said that contradiction can only be known once different loci have been established and that such loci can only be established through contradiction. But this argument would abolish the distinction between white and black as readily as that between knowledge and ignorance. If opposition is accepted anywhere, its corresponding application here requires explanation. If no opposition is accepted anywhere, genuine dispute and even the opponent's distinction between truth and falsehood disappear. The verses in the source point out that one who seeks to **prevent** all opposition thereby relies on the very distinction between opposition and non-opposition. Perception of contrary properties and their bearers is enough to justify the inference to different subjects. One may perceive one's own difference directly, and infer another's difference through observable signs of knowledge, happiness, or unhappiness not found in oneself. The left and right hands are distinct despite belonging to one person; so too inference can establish opposed relational terms without direct access to every subject in isolation.
+
+The examples of memories from earlier lives do not overturn the ordinary distribution of recollection. A particular memory depends on suitable, sufficiently vivid impressions; this does not prove that everyone is one person. Differences of adjuncts do not inherently prevent mutual awareness: Saubhari's alleged multiple bodies are precisely offered because one agent may apprehend events across those bodily differences. If the difference of internal organs is sufficient to divide conscious experience, why not admit the difference of outer organs also? One person can coordinate seeing with touching or experiences of right and left hands; these cases show a single owner of distinct instruments, not numerical identity among all owners.
+
+**Scriptural passages resolved.** The sayings of Prahlāda and Vāmadeva refer to awareness of the indwelling Supreme Self, who is the inner self of all. Thus the seer's identification with all is an identification **through the one Lord**, not a claim that each individual has literally experienced everything suffered by every other. If spiritual realization required directly experiencing all beings' suffering as one's own, such realization would produce an appalling enlargement of suffering rather than freedom from it. Likewise, scriptural denials of plurality describe the one Brahman inclusive of all conscious and unconscious entities, without admitting another independent ultimate reality outside Him. A person surrounded by his own body, adornments and possessions may be called “one person” without denying that the many items exist. Texts distinctly asserting “the one among the many” must also be honoured. The purpose of Mīmāṃsā is harmonization through differentiation of intended topics, not arbitrary suppression of one set of scriptures by another.
+
+In Smṛti, the negation of distinctions among souls may deny the permanence of distinctions arising from bodies, species and karmic circumstances, while asserting their common character as conscious selves. A human does not become divine, animal or plant **by essence** simply because the soul is associated with one of those bodies. This interpretation harmonizes with statements that souls are alike in relevant ways. Analogies of reflected moons and space in pots may, when applied to the Lord, illustrate His immunity from the defects of the things He pervades; when applied to selves they need not establish numerical identity.
+
+**Bondage and release.** If every appearance of distinct persons and the liberation of particular saints is only an imagined event in one Brahman, what motivates a seeker to pursue liberation at all? The liberation of the opponent's own teachers would be unreal, and any liberation expected in the future would be no more real. One either makes bondage eternal and impossible to remove, or declares that it never existed and renders all disciplines purposeless. A theory of separate imagined jīvas and ignorances does no better if the only ultimately real being remains the one Brahman; its “individual liberation” collapses into a difference between alleged sublations. The same difficulties confront natural identity of jīva and God despite temporary differences of adjuncts.
+
+To object that endlessly many past cycles would eventually have liberated **all** souls ignores the possibility that an indefinite number of souls and cycles continue, just as the destruction of innumerable pots does not prevent other pots from existing. Nor does common membership in the class of selves require identical histories. The Lord is eternally free because the relevant sources establish His absence of the causes of bondage. Individual selves can likewise differ in whether and when the necessary associated causes arise. A bare capacity to be bound does not entail that the particular contributing causes must occur; a seed without the necessary conditions need not sprout. For a liberated self the future return of bondage is excluded by the definitive removal of its causes and the texts promising non-return. The appropriate evidence for these special conditions has to be consulted rather than ruled out by a general inference from “all are selves.”
+
+> इति शतदूषण्यां आत्माद्वैतभङ्गः षट्त्रिंशो वादः ॥३६॥
+
+Thus ends the thirty-sixth debate, refuting the absolute nonduality of individual selves.
+
+**Explanation in simpler terms**
+
+Deśika's central question is **whose experiences are whose?** People share the property of consciousness and all depend upon the same God, but that does not make their individual lives numerically identical. The opposing inferences keep switching meanings of “I,” “self,” and “consciousness.” A universal indwelling Lord explains shared dependence without denying individual subjects. The difference becomes especially important for memory, karma, teaching, the distinct progress of different seekers, and the reality of liberation.
+
+---
+
+---
+</details>
+
+</details>

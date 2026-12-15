@@ -2,6 +2,103 @@
 title = "+१९ पॆरिय-तिरुवन्दादि नम्माऴ्वर् २५८५ २६७१"
 
 +++
+<details><summary>उत्तमूर् वीरराघवाचार्यः - अवतारिका (GPT 5.6 Sol.)</summary>
+
+# Periya Tiruvandādi - Vyākhyā of Uttamur Vīrarāghavācārya
+
+**Complete English Translation**
+
+**Source:** Transcripted Maṇipravāḷa (Tamil + Sanskrit) text supplied by the user.  
+**Work:** *Periya Tiruvandādi* of Nammāḻvār, with the *Prabandha Rakṣai* / vyākhyā of Uttamur Vīrarāghavācārya.
+
+The translation below follows the order of the transcript. Obvious non-contentual transcription noise, repeated running headers, and page-number artifacts have been omitted. Technical Śrīvaiṣṇava and Vedānta terms are retained in transliteration where an English equivalent would flatten the intended distinction.
+
+---
+
+# Avatārikai - Introduction
+
+**Śrī:**  
+At the sacred feet of Āḻvār, Emperumānār, and Deśika - refuge.
+
+**Nammāḻvār's Periya Tiruvandādi - Prabandha Rakṣai**
+
+**Sanskrit Benediction**
+
+**Original**
+
+सुरभिलमधुस्यन्दि स्फीत प्रपुल्ल फलस्फुरद्  
+विपिन कुरुकानाथो वीक्ष्य प्रमोर्हदयं स्फुटम् ।  
+तदनुगुण धोस्तत् कल्याण प्रभाव विभावनः  
+व्यतनुत महान्तादिं यं स प्रसीदतु मे स्वयम् ॥
+
+**IAST Transliteration**
+
+surabhila-madhu-syandi-sphīta-praphulla-phala-sphurad-  
+vipina-kurukānātho vīkṣya pramodahṛdayaṃ sphuṭam |  
+tadanuguṇa-dhostat-kalyāṇa-prabhāva-vibhāvanaḥ  
+vyatanuta mahāntādiṃ yaṃ sa prasīdatu me svayam ||
+
+**English Translation**
+
+May the Lord of Kurukā, beholding the flourishing groves that pour forth fragrant honey, their fruits and blossoms shining in abundance, and with his heart manifestly filled with delight - he who revealed this *Mahāntādi* in order to make known the auspicious greatness befitting that experience - himself be gracious to me.
+
+**English Translation of the Introduction**
+
+Among the Divya Prabandhas composed by Nammāḻvār, *Periya Tiruvandādi* is the third, and it is the seventh Divya Prabandha in the *Iyaṟpā*. It is called an *antādi* because a word occurring, approximately, at the end of one pāsuram becomes the opening of the following pāsuram. It is called the **Periya** ("Great") Tiruvandādi in consideration of its excellence over the other Tiruvandādis; the designation does not refer to the number of verses.
+
+In *Tiruviruttam*, Āḻvār desired to be released from this false state that is *prakṛti* and not to become subject to ignorance (*ajñāna*), inverted knowledge (*viparīta-jñāna*), and the like. When Emperumān consoled him by granting, while he was still within the realm of *prakṛti*, a full experience of himself, *Tiruvāśiriyam* arose. In that direct realization (*sākṣātkāra*), Āḻvār experienced what the Lord's sacred intention toward him was, and that it could not be shaken. He then clearly understood that, henceforth, in accordance with the Lord's resolve for the welfare of the world (*loka-hita*), the best way for him to pass his time was to remain engaged in the experience of the Lord's qualities. Taking as his companion the mind which, without any effort of his own and even before him, had already plunged into this experience, he reveals in this work the *parama-bhakti* present within him.
+
+The elders who have attained clarity regarding all four Divya Prabandhas of Āḻvār (see the third *Śriyaḥpati* passage in the *Īḍu*) compare Āḻvār's successive states with the states of Śrī Bharata. Bharata possessed an unshakeable devotion to Rāma, who was both the eldest and supreme in qualities. His mother Kaikeyī, not understanding his true nature, committed cruelties in the hope of making him king. After seeing these, Bharata could not endure even residence in such an Ayodhyā. Like a sage afflicted by *prakṛti* who strives to recover the implements necessary for his religious life, he gathered his mother, ministers, priests, citizens, and all the rest and set out for Citrakūṭa so that he might remain only as Rāma's servant. Up to that point, Bharata's condition corresponds to Āḻvār's condition in *Tiruviruttam*.
+
+The delight Bharata obtained on beholding Rāma at Citrakūṭa corresponds to Āḻvār's state in *Tiruvāśiriyam*. Then, in conformity with Rāma's will, until the time arrived when he could again attain him, Bharata left the dreadful Ayodhyā and lived nearby at Nandigrāma. He caused the whole kingdom to remain attached in proper order to Rāma's sandals, and he passed his time speaking only of his absorption in the experience of Rāma's qualities. This corresponds to the state in the present *Periya Tiruvandādi*. Finally, when Rāma returned, Bharata rose to crown him, to become his servant, and to obtain life together with him; this corresponds to the state in the subsequent *Tiruvāymoḻi*.
+
+Thus, through his four Divya Prabandhas, Nammāḻvār manifested the successive states of Bharata, who in the *Śrīmad Rāmāyaṇa* is the foremost example for devotees, and thereby taught that every sentient being should attain these states. Accordingly, the intense disposition to spend one's time praising, bowing to, and worshipping the Lord shines throughout this work. Āḻvār himself indicates this in pāsurams 84 and 86.
+
+---
+
+# Taniyan and Its Commentary
+
+The *taniyan* pertaining to Āḻvār in connection with this Divya Prabandha is as follows.
+
+**Taniyan**
+
+**Tamil Mūlam**
+
+முந்துற்ற நெஞ்சே! முயற்றி தரித்துரைத்து  
+வந்தித்து வாயார வாழ்த்தியே, சந்த முருகு ஊருஞ்  
+சோலை சூழ் மொய்பூம் பொருநல்  
+குருகூரன் மாறன் பேர் கூறு.
+
+**IAST Transliteration**
+
+muntuṟṟa neñcē! muyaṟṟi taritturaittu  
+vantittu vāyāra vāḻttiyē, canta muruku ūruñ  
+cōlai cūḻ moypūm porunal  
+kurukūraṉ māṟaṉ pēr kūṟu.
+
+**English Translation**
+
+O mind that went ahead of me! With earnest effort, retain and expound it; worship him and praise him with a mouth filled to overflowing. Utter the sacred names of Māraṉ of Kurukūr, surrounded by beautiful, luxuriant groves from which fragrant honey flows, beside the flower-thronged Porunal river.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss.** *muntuṟṟa* - already, beforehand, attached to good action; *neñcē* - O my mind, you; *muyaṟṟi tarittu* - bearing effort, or, through effort, retaining without forgetting Āḻvār's *Śrī Sūkti*; *uraittu* - expounding it by commentary; *vantittu* - worshipping Āḻvār; *vāy āra* - so that speech is filled to fullness; *vāḻtti* - being one that praises everything; *muruku ūrum* - flowing with honey; *cantam cōlai* - groves endowed with excellence; *cūḻ* - surrounded by; *moypū* - dense and beautiful flowers; *porunal* - the Tāmraparṇī river; *kurukūraṉ* - he who appeared in Tirukkurukūr; *māraṉ* - Nammāḻvār; *pēr kūṟu* - utter his sacred names.
+
+The words *muyaṟṟi* and *muntuṟṟa* occur in the first pāsuram of this Tiruvandādi. Their incorporation here indicates that this is the *taniyan* belonging to that work. Āḻvār addressed his mind because of his longing for Emperumān. This verse is constructed on the same pattern in order to teach that whatever Āḻvār said concerning Emperumān, we must apply in our own case to Āḻvār.
+
+*T aritturaittu* can be explained either as "meditating upon Āḻvār and speaking of his greatness" or as "retaining his *Śrī Sūkti* and explaining it." In the manner of the *Periya Tiruvandādi*, all of this also has Emperumān as its ultimate subject.
+
+One may ask: after saying "retain, expound, worship, and praise," why is the mind then told to utter Āḻvār's name? Should not all the former acts follow only after the name has first been uttered? The answer is that the suffix in *vāḻtti* is used in an agentive sense and qualifies the mind: "being one that praises." It is comparable to the usage in the Sanskrit expression *abicaran yajeta*. The sense is: if you continue uttering Māraṉ's sacred name, the fruit will be that you will be enabled to retain and expound his teaching, worship him, and praise him with full speech.
+
+Some also take *cantam* in the sense of sandalwood, giving the expression the meaning "sandalwood groves."
+
+Just as Arjuna was granted the vision of the universal form and then commanded, *yudhyasva ... raṇe sapatnān* - "fight your enemies in battle" - so Emperumān granted Āḻvār a full experience of himself within the sphere of *prakṛti* and commanded him to remain merely the instrument and compose the Divya Prabandhas for the welfare of the world. Āḻvār accepted that command and, accordingly, celebrates and takes as his companion the mind that, without effort on his part, had already become immersed in the Lord.
+
+---
+
+# Periya Tiruvandādi
+</details>
+
 <details><summary>N. Ranganathan (en)</summary>
 
 *By N.Ranganathan (`sadagopan.org`, GD072, English).*
@@ -2632,6 +2729,50 @@ iyaRRuvAy – praise
 We will move on to the 2^(nd) pAsuram, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+முயற்றி சுமந்தெழுந்து முந்துற்ற நெஞ்சே!  
+இயற்றுவாய் எம்மொடு நீ கூடி, நயப்புடைய  
+நாவீன் தொடைக் கிளவியுள் பொதிவோம்  
+நற்பூவைப் பூவீன்ற வண்ணன் புகழ்.
+
+**IAST Transliteration**
+
+muyaṟṟi cumanteḻuntu muntuṟṟa neñcē!  
+iyaṟṟuvāy emmoṭu nī kūṭi, nayappuṭaiya  
+nāvīṉ toṭaik kiḷaviyuḷ potivōm  
+naṟpūvaip pūvīṉṟa vaṇṇaṉ pukaḻ.
+
+**English Translation of the Pāsuram**
+
+O mind that went before me! Rise, bearing determined effort. Join with me and compose! Within the well-linked words born from a tongue overflowing with love, let us enclose the glories of the Lord whose hue is brought to mind by the excellent kāyā-flower.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss.** *muyaṟṟi cumantu* - bearing enthusiasm (*utsāha*); *eḻuntu* - rising with energy; *muntuṟṟa neñcē* - O mind that became attached before I did; *nī emmoṭu kūṭi* - joining me also with yourself; *iyaṟṟuvāy* - compose poetry; *nayappu uṭaiya* - exuding affection; *nā īṉ* - produced by the tongue; *toṭai kiḷaviyuḷ* - within words possessing fine conjunction and sequence; *nal pūvaippū* - the excellent kāyā-flower; *īṉṟa vaṇṇaṉ* - the Lord whose color is produced in our thought by that flower; *pukaḻ* - his excellences; *potivōm* - let us fill/enclose them therein.
+
+The mind had left Āḻvār and gone to Emperumān, as in the expression, "O solitary mind that went behind that bird." When it then bore effort, *Tiruviruttam* arose. When Emperumān drew near in order to grant Āḻvār a full experience, the mind rose in exhilaration through that experience, and *Tiruvāśiriyam* arose. Now Āḻvār himself sets out to sing poetry in conformity with the Lord's sacred intention, and he asks the mind, which had gone ahead, to take him also along with it. The implication is that composing a Divya Prabandha has now become even more desirable to Āḻvār than it had been before. Since the same is true in *Tiruvāymoḻi*, there too he says, "O my mind, worship and rise."
+
+The mind alone cannot do anything apart from Āḻvār, and Āḻvār also cannot do anything without the mind. Alternatively, the syntax may be: "O mind that went ahead! Rise bearing effort and compose." This resembles the *taniyan*, where *muntuṟṟa* is separated from *muyaṟṟi* and the following words. "Bearing effort" also implies that what is now to be composed must surpass what has been composed thus far.
+
+Before this work, four Āḻvārs had already composed Tiruvandādi prabandhas. Āḻvār therefore says: "Rise bearing effort and compose in such a way that this will shine above them." The mind had joined with those Āḻvārs and composed their works; now it is requested to join with him and compose. The minds are numerically distinct, but this is a way of speaking generically. Because of its superiority to those works, this is called the *Periya* Tiruvandādi. If one merely counts verses, it actually contains thirteen fewer.
+
+Do not remain inactive because those earlier Āḻvārs have already composed such works; nor should you think that nothing higher can be said than what they have said. Examine their compositions too and rise bearing renewed effort. Since this prabandha repeatedly addresses and instructs the mind, and because it ends with an injunction to strive, it appears that the work itself concludes in "effort" and serves as an introductory prelude (*upodghāta*) to the following prabandha.
+
+The word "bearing" also indicates the extent of the undertaking: however many obstacles may arise, even if no hearer is present, one must not abandon it. By saying "join us and compose," primacy is placed upon the mind. In accordance with "actions are performed by the guṇas of *prakṛti*" (*prakṛteḥ kriyamāṇāni guṇaiḥ karmāṇi*), agency is figuratively attributed to the mind because nothing can be done without it. Later, in "let us enclose," Āḻvār also states his own agency.
+
+"The loving tongue" - just as the mind went ahead, his tongue too has gone ahead. It has become so intent on praising the Lord that Āḻvār feels, "It is no longer under my control." Thus he teaches that the tongue also becomes a companion together with the mind.
+
+Though the mind is dependent upon the self and cannot literally go ahead of the self, the expression indicates its extraordinary eagerness, just as Sītā says to Rāma, *agratas te gamiṣyāmi mṛdnantī kuśakaṇṭakān* - "I shall go before you, crushing the kuśa grass and thorns." Is it not proper to praise and summon in this fashion the mind that is to be taken as one's companion? Further, "the mind goes first; speech comes after" (*manaḥ pūrvo vāg uttara...*): the mind sets out before the other senses. This is why he addresses the mind rather than speech.
+
+*Toṭai-kiḷavi* means words with an excellent mutual joining, as in the Sanskrit statement that because words stand in fraternal relationship they are delightful to the ears. "The hue produced by the kāyā-flower" indicates that, in keeping with a Lord of such beauty and softness, the prabandha too should be simple, graceful, and full of relish. (1)
+
+---
+</details>
 </details>
 
 ## ०२ पुहऴ् वोम्
@@ -2781,6 +2922,54 @@ mAl kaNdAy – bewilderment, please see.
 We will take up the 3^(rd) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+புகழ்வோம் பழிப்போம் புகழோம் பழியோம் இகழ்வோம் மதிப்போம் மதியோம்-இகழோம், மற்று  
+எங்கண்மால் செங்கண்மால் சீறல் நீ தீவினையோம்  
+எங்கண்மால் கண்டாயிவை.
+
+**IAST Transliteration**
+
+pukaḻvōm paḻippōm pukaḻōm paḻiyōm ikaḻvōm matippōm matiyōm-ikaḻōm, maṟṟu  
+eṅkaṇmāl ceṅkaṇmāl cīṟal nī tīviṉaiyōm  
+eṅkaṇmāl kaṇṭāyivai.
+
+**English Translation of the Pāsuram**
+
+We shall praise; we shall blame. We shall not praise; we shall not blame. We shall disparage; we shall esteem. We shall not esteem; we shall not disparage anything else. O our Māl, red-eyed Māl, do not grow angry! Know that all these acts of us, sinners though we are, arise only from our infatuated love for you.
+
+**English Translation of the Commentary**
+
+Having taken the mind as his companion and begun to praise the Lord, Āḻvār petitions Emperumān: even if faults and deficiencies occur, he should look upon their exclusive devotion (*ananya-bhakti*) and show grace; even words that appear to be blame should be understood as having praise itself for their intention.
+
+**Word-by-word gloss.** *eṅkaḷ Māl* - Māl who is deeply infatuated with us; *ceṅ-kaṇ Māl* - Viṣṇu with red eyes; *pukaḻvōm* - we shall celebrate you; *paḻippōm* - we shall blame you; *pukaḻōm* - we shall not praise another; *paḻiyōm* - we shall not even blame another; *matippōm* - we shall place esteem in you; *ikaḻvōm* - we shall find fault with you; *matiyōm* - we shall not esteem another; *ikaḻōm* - nor shall we consider faults in another; *nī cīṟal* - do not become angry on seeing our apparent blame; *ivai* - all the acts spoken of above; *tīviṉaiyōm* - we who habitually perform wicked deeds; *eṅkaḷ Māl kaṇṭāy* - know that they are all nothing but our intense attachment to you.
+
+It is the way of the world to praise when favorable circumstances arise, to blame when unfavorable ones occur, and at other times to have nothing at all to do with Emperumān. Set that aside. When I and my mind say, "You are the cause of Brahmā, Rudra, all the gods, and the aggregate universe; yet toward us, who have been created by you, you are the sovereign of good people possessed of extraordinary infatuation," we are praising you. But when we call you "red-eyed Māl," since redness of the eyes can also result from anger, the very designation may appear to blame you by suggesting that anger is your condition.
+
+Or even when we say "the one with lotus-red eyes," your eyes possess color, softness, breadth, coolness, and countless other excellences surpassing the lotus petal. Comparing them with an inferior lotus therefore becomes a kind of blame. Likewise, you are the cause, by a mere fraction of your resolve, not only of infinite crores of cosmic eggs but also of the wondrous activities of the eternal realm. To praise you merely as "the creator of Brahmā and the others" is to describe you through a very small measure of your power, and thus too becomes blame.
+
+If, on account of this difficulty, one asks why we should begin praising at all and thereby end up blaming, and suggests that speech could take something else as its object: we, whose minds do not go to anything else and who have no taste for praising men or other beings, will not praise anything else. If one says, "Then do not compose hymns. Let your speech instead take as its object the blaming of things far inferior to Emperumān," would we, exclusive devotees who do not even begin conversation about anything else, take them up merely for the sake of blame? No.
+
+If it is said that the defect arises only when something is spoken aloud, and that one may silently meditate in the mind with reverence, even that becomes disparagement. As will be stated below, when one possessing immeasurable greatness is estimated through only a few tiny manifestations of greatness, such as deeds in an incarnation, the very act of estimation becomes belittlement. Yet we do not send the mind anywhere else; therefore both esteem and disparagement occur only with respect to you.
+
+Thus you should not become angry and ask, "Is it proper that, while refusing to turn to anything else and appearing to praise and esteem me, you should in fact blame and belittle me?" Examine instead and graciously recognize that the cause is simply our immeasurable *vyāmoha*, our intense loving infatuation, directed only toward you.
+
+The order is conceptually "we praise, we blame; we esteem, we disparage." For the pleasure of alliteration, *ikaḻvōm* is placed earlier in the second sequence. It may also mean: "Descending into the act of praising, we become blamers; descending into the act of esteeming, we become disparagers." Since it already follows that if we do not praise we will not thereby become blamers, it would be redundant to interpret *pukaḻōm paḻiyōm* simply as "we shall refrain from praising you and therefore refrain from blaming you." One can, however, give it this special point: apart from the blame that unintentionally arises from inadequacy in praise, we never possess a deliberate intention to blame. Better still, we interpret the words as "we shall neither praise nor blame anyone else," in order to state explicitly the exclusive direction of the mind.
+
+The words may also be reordered as "we shall not blame; we shall not praise": when we descend into praise, it becomes blame; if, wishing to avoid blame, we abandon praise altogether, then praise disappears completely - what are we to do? The same reasoning applies to the next line.
+
+For "we disparage; we esteem," consider expressions such as "O thief who stole and ate the churned butter" and "O crest-jewel among adulterous thieves!" If we seemingly insult you in this manner, you may take the act, arising from devotion to you, as our true esteem. Without such intimate "insult," it does not amount to fully valuing you. To address you only through your supremacy - "O Lord of all! O Nārāyaṇa! O Supreme beyond the supreme!" - is less sweet to you than to call you "Govinda! Gopāla! Beloved of the cowherd women!" If we forget this and on some occasions describe only your majesty, it seems almost to cause you displeasure. Yet if someone says "thief" without devotion and without understanding the inner meaning, as Śiśupāla and others did, then too there is anger. Thus we stand unable to decide what is good and what is bad. Whatever form our speech takes, it is enough if you recognize that the sole cause is the *māl*, the overpowering love, we have placed in you.
+
+Accordingly, this prabandha arose from a love resembling *parama-bhakti*, produced after the direct realization corresponding to *para-jñāna*. Some take *māl* to mean bewilderment (*bhrama*). On that interpretation, our immediately alternating thoughts - "we shall praise," then "we shall not praise," and so forth - are the confusion caused by deeds done in the past; what can we do? Therefore, do not be angry. If it is asked where confusion remains when one has clearly understood that praising becomes blame and abstaining from praise is better, the answer may be that despite this clarity one nevertheless plunges into praise; that very fact shows the continuing overpowering confusion.
+
+If *māl* means intense attachment, why does Āḻvār call himself one of evil deeds? Because, as stated above, his very praising and estimating of the immeasurable Lord become "bad acts" through their inevitable limitation. Intense attachment can arise through bewilderment as well; even when one knows something to be mistaken, it may arise as the fruit of previous karma. The idea expressed in the next pāsuram, that love itself does all this, can already be understood here. Recall Poigai Āḻvār's verse (73): "O mind, you will praise, you will blame the Lord adorned with fresh tulasī; you will disparage him and contemplate him." (2)
+
+---
+</details>
 </details>
 
 ## ०३ इवैयन्ऱे नल्ल
@@ -2902,6 +3091,42 @@ seyaRpAladhu en – what is there to carry out
 
 We will move on to the 4^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+இவையன்றே நல்ல இவையன்றே தீய  
+இவையென்றிவை யறிவனேலும், இவை யெல்லாம்  
+என்னாலடைப்பு நீக்கொண்ணாதிறைவனே!  
+என்னால் செயற்பாலதென்?
+
+**IAST Transliteration**
+
+ivaiyaṉṟē nalla ivaiyaṉṟē tīya  
+ivaiyeṉṟivai yaṟivaṉēlum, ivai yellām  
+eṉṉālaṭaippu nīkkoṇṇātiṟaivaṉē!  
+eṉṉāl ceyaṟpālateṉ?
+
+**English Translation of the Pāsuram**
+
+I may know, "These are not good; these are not evil; these things are of such-and-such a nature." Even so, O Lord, I am incapable by myself either of accepting or rejecting all these. What is there that can truly be done by me?
+
+**English Translation of the Commentary**
+
+Āḻvār submits his dependent nature: "Do not make me alone the cause by saying that I act either through confusion or through an infatuation that persists despite knowledge. As in the teachings that *prakṛti* will impel you and that the Lord dwells in the heart-region of all beings, O Arjuna, you, the Lord, are the principal cause of this too."
+
+**Word-by-word gloss.** *ivai* - among acts such as praise, those of this sort; *nalla aṉṟu* - are not good; *ivai* - those of this sort; *tīya aṉṟu* - are not evil; *ivai ivai eṉṟu aṟivaṉ ēlum* - even if I know clearly that each of these has precisely this character; *ivai ellām* - all acts, good and evil; *aṭaippu* - accepting, assenting to; *nīkku* - abandoning; *eṉṉāl oṇṇātu* - I cannot do either independently; *iṟaivaṉē* - O Lord of all; *eṉṉāl ceyalpālatu eṉ?* - knowing this, what is there that I can do by myself? Nothing.
+
+Persons who are drawn into evil actions by a certain desire may nevertheless restrain the movement of desire through discrimination if they have studied the scriptural prohibitions. Similarly, if the conviction becomes firmly established in the mind that our praises themselves turn into blame, one might suppose that we can stop them and adopt some other permissible course. But I dance exactly as you, dwelling as inner controller (*antaryāmin*), make me dance; not one activity of mind, speech, or body is done by me in absolute independence. Even if this activity is faulty, having seen that I have risen bearing effort, you, who act with regard for the effort undertaken by the creature (*kṛta-prayatnāpekṣa*), seem determined to conduct it to completion.
+
+Below, Āḻvār says that the *vyāmoha* and love residing in him are what act. Here he considers the Lord himself to be the principal agent; therefore he directly addresses him as *iṟaivaṉē*, "O Lord." One should remember the two manners of statement found in the Gītā: in one, the guṇas of *prakṛti* perform the actions; in another, expressed in "renouncing all actions in me" (*mayi sarvāṇi karmāṇi sannyasya*), the Supreme Self is treated as the ultimate doer.
+
+The phrase can also be construed: "Even though I know these activities of praise and the like as these - as good and evil respectively..." (3)
+
+---
 </details>
 </details>
 
@@ -3025,6 +3250,58 @@ AzhwAr now says the reason for this.
 
 We will move on to the 5^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+என்னில்மிகு புகழார் யாவரே, பின்னையும் மற்று எண்ணில் மிகுபுகழேன் யானல்லால், என்ன  
+கருஞ் சோதிக் கண்ணன் கடல் புரையும் சீலப்  
+பெருஞ்சோதிக்கு, என் நெஞ்சாள் பெற்று.
+
+**IAST Transliteration**
+
+eṉṉilmiku pukaḻār yāvarē, piṉṉaiyum maṟṟu eṇṇil mikupukaḻēṉ yāṉallāl, eṉṉa  
+karuñ cōtik kaṇṇaṉ kaṭal puraiyum cīlap  
+peruñcōtikku, eṉ neñcāḷ peṟṟu.
+
+**English Translation of the Pāsuram**
+
+Who possesses a glory greater than mine? And if one examines again, who else besides me has such surpassing glory - now that my mind has obtained servitude to my Kṛṣṇa, the dark-radiant one, the great Light whose gracious nature swells like the ocean?
+
+**English Translation of the Commentary**
+
+The introductory sense is as follows. The Lord says, as it were: "Āḻvār! Having perceived my heart, you summoned your mind and entered upon praise. Immediately you said, 'We shall praise, we shall blame,' and then, 'I cannot accept or reject by myself.' What is your intention? Do you lament because you think you ought to withdraw from praise since it becomes blame, but are unable to do so? For one who belongs to me, beauty lies in acting so as to delight my heart. It is only proper for a servant to praise his master.
+
+"Moreover, unlike ordinary persons, I am truly worthy of praise, delighted by praise, and indeed myself a praiser - *stavyaḥ stavapriyaḥ stotā*. If you, who received flawless knowledge from me, withdraw from praising even after I have granted you full experience, who will come forward to praise me thereafter? Speech such as yours is meant only to drive away those who descend into praise without understanding.
+
+"A *stotra* means stating qualities that are actually present. In the world people commonly think that praising someone means attributing to him a quality belonging to one superior to him, because there always exists someone higher. Praise directed to me is not of that sort, since no one is higher than I. To know and speak the qualities that are truly in me is itself praise. A discriminating person would not consider the attribution of someone else's qualities to himself to be praise.
+
+"Nor is there a rule that the praiser must enumerate all qualities. My qualities are limitless and cannot be fully spoken. If for that reason everyone remained silent, the world might mistakenly suppose that, just as you refrain from attributing faults to me because I have none, you refrain from speaking qualities because I have none. Therefore even the Veda, before declaring that I am beyond the reach of speech and mind, strives to speak the excellence of my qualities as far as it can.
+
+"Even if you speak a single quality, the same quality may seem to occur in another, yet because it exists in me too it can function as my praise. Still, a quality in another does not exist in the same mode as it does in me. In me it is dependent upon no one else; in others that very quality exists only in dependence upon me. Seeing this distinctive character in each quality, the praise becomes praise of me in a supreme sense.
+
+"There is no fault even in calling me 'the crest-jewel among adulterous thieves.' What is a defect in another is a quality in me. As another Āḻvār says: 'Even if you rebuke the deeds for which the cowherd woman struck him, spend your time speaking only of the wondrous Lord adorned with fresh tulasī; thus will your fault depart.' Everything that removes fault through speech about me falls within the domain of praise.
+
+"Nor is the simile 'eyes like red lotuses' defective. People say, 'The sun moves like an arrow.' Does that diminish the sun? The intended point is only that, just as an arrow moves without stopping midway or delaying, the sun too proceeds steadily. Likewise, in comparing my eyes to the lotus, the intended aspects are selected; one does not imply that they are hot or small or possess every limitation of the comparison. Therefore you must not withdraw from praising me.
+
+"If your purpose in the two previous pāsurams was only to reveal the truth that you lack the power to praise me fully, yet, driven by love, entered upon praise and know that I myself cause that praise to proceed, rather than to announce an actual withdrawal - then I too will praise you who praise me, thereby making meaningful my own name *stotā*, 'the praiser.' Just as the one who knows that I cannot be fully known is precisely the one who truly knows me, the person who says, 'I cannot praise you fully,' is precisely the one who has praised me rightly. And your speech of loving quarrel is delightful like the speech of a wife in a lovers' quarrel."
+
+Thus, having been praised by Emperumān himself and instructed in the truth, Āḻvār - who belongs to him - sees the glory that has come to him and rejoices greatly, like a wife who has been honored by her husband.
+
+**Word-by-word gloss.** *eṉṉa* - my own; *karu-cōti* - possessing dark radiance; *kaṇṇaṉ* - Kṛṣṇa; *kaṭal puraiyum* - resembling the ocean; *cīlam* - gracious nature; *peruñ-cōtikki* - to the Supreme Light; *eṉ neñcu* - my mind; *āḷ peṟṟu* - having obtained the state of servitude; *eṉṉil* - than my glory; *miku pukaḻār* - one with greater glory; *yāvar?* - who is there? no one; *piṉṉaiyum* - once again; *eṇṇil* - if examined; *miku pukaḻēṉ yāṉ allāl* - apart from me, who possess surpassing glory; *maṟṟu yāvar uḷar?* - who else is there?
+
+I began praising him with my mind, with the understanding that he is the one who causes everything, with the knowledge that we are incapable of praising properly, and with immense desire. At the very beginning of my words, the Lord's dark bodily radiance shone forth; his sacred eyes blossomed; in delight he surged like the ocean, yet remained majestic; and he became a Light that dispels all my darkness. I have become the servant of that Lord who praises me. Henceforth the singing of his praise itself is my essential nature (*svarūpa*). There is no glory higher than such glory, and none besides me has obtained it.
+
+Āḻvār's inner intention will become manifest in the pāsurams "those who saw" (15), "did we try to escape?" (39), and also in pāsuram 44 beginning "the mode." The first and second lines do not merely repeat the same sense. First he says that no one's glory exceeds his. Then he examines whether perhaps someone else may have obtained glory equal to his and concludes that there is no such person either.
+
+*Peṟṟu* means "having obtained," "after obtaining," an absolutive transformation. *Cīlapp eru-* should be divided as "great through gracious nature," qualifying the Light; it need not be construed as "one possessing *śīla*."
+
+A modern interpretation raises an objection: Āḻvār previously said that his praise is really blame and lamented his inability to withdraw from it; how can he immediately say that no one's glory exceeds his? It answers that just as surrendering the self (*ātma-samarpaṇa*) and then regretting having surrendered it are not contradictory, so too here. This is an artificial construction. If each person, having undertaken *prapatti* and surrendered the self, must afterward express remorse - "How could I surrender to you something that was already yours?" - then the original act of self-surrender becomes false knowledge, like a mere ritualized visualization. It would be worse than a wedding instruction such as, "Step upon the stone; after stepping, say that you did not step upon it." One should understand instead the profound meaning of Āḷavandār's verse as carefully explained by Śrī Deśika in the *Artha-pañcaka/Artha-sāra* tradition. The manner in which the present pāsuram arises has already been set out at length in the introduction to it; there too it is clear that the previous pāsurams were not aimed at ceasing praise. (4)
+
+---
 </details>
 </details>
 
@@ -3155,6 +3432,38 @@ eRREyO – how wonderful it is!
 
 We will move on to the 6^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பெற்ற தாய் நீயே பிறப்பித்த தந்தை நீ மற்றையாராவாரும் நீ பேசில், எற்றேயோ மாய! மா மாயவளை மாயமுலை வாய்வைத்த  
+நீயம்மா! காட்டும் நெறி.
+
+**IAST Transliteration**
+
+peṟṟa tāy nīyē piṟappitta tantai nī maṟṟaiyārāvārum nī pēcil, eṟṟēyō māya! mā māyavaḷai māyamulai vāyvaitta  
+nīyammā! kāṭṭum neṟi.
+
+**English Translation of the Pāsuram**
+
+You alone are the mother who truly bore me; you are the father who caused my birth; and, rightly speaking, whoever else may stand in such relations is also you. O wondrous one! O Master, you who placed your mouth upon the deceitful breast of that greatly deceitful woman so that she perished - how astonishing is the path you show!
+
+**English Translation of the Commentary**
+
+Āḻvār now contemplates that Emperumān not only produced him and gave salutary instruction but performed every form of benefaction and became for him mother, father, teacher, and all other relations. The Āḻvār who had said "we shall praise, we shall blame" now has praise predominating in this pāsuram. In the preceding verses blame appeared more prominent, though even there the inner intention was praise.
+
+**Word-by-word gloss.** *nī ē* - you alone, who are every kind of relation; *peṟṟa tāy* - the mother who truly gives birth; *nī piṟappitta tantai* - you are the father who is the cause of birth; *maṟṟaiyār āvār-um* - all others, such as the ācārya; *pēcil nī* - if the matter is correctly stated, they too are you; *māya!* - O wondrous one; *mā māyavaḷ* - Pūtanā, the woman of great deceit; *māya* - so that she released her life; *mulai vāy vaittu* - placing your sacred mouth upon her breast; *ammā!* - O Master; *nī kāṭṭum neṟi* - the way you thereby displayed; *eṟṟē* - what an astonishing thing! Alternatively: "The path you show me for praising you is indeed extraordinarily wondrous."
+
+I can praise you by saying that, unlike ordinary mother and father, you also feed me true knowledge and become the ācārya and all other beneficent relations. Yet consider this: when you are the true mother in such a way that even the woman conventionally called one's mother might be said not to be mother in comparison, another woman came claiming the role of mother and tried to deceive you. When we remember what you did then, it becomes difficult to decide whether she was the deceitful one or you were the greater master of wondrous stratagem! It is as though you said: "You have assumed the disguise of a mother in order to kill me? I, who truly am mother, shall be the one to kill you."
+
+You are mother, father, and ācārya. Because you inflict appropriate correction upon hostile beings, you are also the father who gives beneficial instruction. By arranging their death through yourself so that it becomes expiation for their sin, you act as their ācārya as well. Pūtanā is invoked here in order to reveal all these meanings. You are ācārya by instruction too, and you are the indwelling controller of all.
+
+*Māyavaḷ* means "the woman possessing deceit"; the final *-ai* may function merely as a metrical particle. (5)
+
+---
 </details>
 </details>
 
@@ -3294,6 +3603,50 @@ emperumAn says with his divine mind “But I have given you deep knowledge and d
 We will move on to the 7^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நெறிகாட்டி நீக்குதியோ, நின்பால் கருமா  
+முறிமேனி காட்டுதியோ, மேல் நாள்-அறியோமை  
+என்செய்வானெண்ணினாய் கண்ணனே! ஈதுரையாய்  
+என்செய்தாலென் படோம் யாம்.
+
+**IAST Transliteration**
+
+neṟikāṭṭi nīkkutiyō, niṉpāl karumā  
+muṟimēṉi kāṭṭutiyō, mēl nāḷ-aṟiyōmai  
+eṉceyvāṉeṇṇiṉāy kaṇṇaṉē! īturaiyāy  
+eṉceytāleṉ paṭōm yām.
+
+**English Translation of the Pāsuram**
+
+Will you point out a path concerning yourself and then send us away? Or will you show us your dark, great, tender-shoot-like body? O Kṛṣṇa, what have you resolved to do with us, who do not know what lies ahead? Tell us this. Whatever you do - what state is there that we shall not undergo?
+
+**English Translation of the Commentary**
+
+Āḻvār indicates in a single-minded manner that all the praise he performs is not a limb of *upāya-bhakti* undertaken as a means. It is simply a self-fruitful act (*svayaṃ-prayojana*) performed by one who has already taken refuge.
+
+**Word-by-word gloss.** *kaṇṇaṉē* - O Kṛṣṇa, controller of all; *niṉpāl* - concerning you; *neṟi kāṭṭi* - teaching certain acts belonging to a means such as *bhakti*; *nīkkutiyō* - will you remove us from acts of service that are ends in themselves? Or, *karu mā muṟi mēṉi* - your dark, excellent body resembling a tender shoot; *kāṭṭutiyō* - will you show it and thus make our action one accompanied by direct enjoyment of the fruit? *mēl nāḷ aṟiyōmai* - us who do not know what is to come in future; *eṉ ceyvāṉ* - what, you who see all; *eṇṇiṉāy* - have you resolved to do? *ītu uraiyāy* - tell us this; *eṉ ceytāl* - whatever you do; *yām eṉ paṭōm* - what would we not experience?
+
+Will you act like King Nala, who directed his wife Damayantī - who followed only him - by saying, "This is the road to Vidarbha; this one goes to Kosala," and then sent her away, thus keeping her from attaining him? In a previous birth Nārada ate the remnants of food consumed by devotees and thereby became purified. In the forest you then granted him a vision of yourself, but afterward showed him a path and withdrew, telling him in effect that he should obtain an excellent birth and practice *bhakti-yoga* with that aim. To Arjuna and others you showed the universal form and then again taught karma-yoga, jñāna-yoga, and bhakti-yoga, causing their commitment to those disciplines to grow.
+
+Are you now going to make me praise you and thereby create in me the delusion, "If I can do this, I can surely proceed step by step through bhakti-yoga as well; what is impossible if Emperumān is pleased?" - and then, after showing such a path, send me away? Or will you refrain from imposing the labor of meditation on the essential nature of the Supreme Self, show me instead your exceedingly beautiful dark body, tender as a young shoot, make me plunge into its experience as an end in itself, and allow me to rejoice in the certainty of liberation as soon as this body falls? I do not know.
+
+When we examine the days that have already passed, we know that beginningless time has been wasted. If we knew a way to conclude that, even should many births remain ahead, every one of them would only grant ever-increasing experience of you and thus be comparable to residence in Paramapada, there would be no need for so much anxiety. But for us, who do not know the future, fear is immeasurable. The mind is pained by the thought that even an excellent birth can still become the occasion for many sufferings.
+
+One who is wholly dependent must, of course, assent to whatever you do. Yet please declare that you will not show us a path and then remove us from yourself; remove our fear. The word *niṉpāl*, "concerning you," indicates that there is no doubt that you would never direct us toward some different fruit: we know that you intend us to attain you alone. Moreover, since *niṉ* points to the essential nature of the Supreme Self, and meditation upon that essential nature is principal in bhakti-yoga as a means to mokṣa, the question is whether you will place us on that path.
+
+The subsequent phrase speaks only of the "dark great body" in order to teach that those who have taken refuge (*prapannas*) and are devoted to service should be absorbed in the experience of the divine form. *Karu-mā-muṟi-mēṉi* is also explained as "a body like a dark, great, tender shoot." *Mēl nāḷ aṟiyōmai* can alternatively mean "us who have remained ignorant from beginningless time." The plural "we" includes Āḻvār, his instruments and body, and those who are connected with him.
+
+Emperumān possesses both sovereignty (*svātantrya*) and causeless compassion (*nirhetuka-kṛpā*). Through causeless compassion he has established good paths by which jīvas may easily rise. According to whichever of those paths a person has actually entered, the Lord labors to bring that person to increasingly higher states; at that point compassion responding to a relevant condition (*sahetuka-kṛpā*) operates. One should understand the truth that he does not, through arbitrary sovereignty, bring ruin upon persons who are fit objects of his grace; nor does he, merely through bare causeless compassion, grant mokṣa to some persons for no reason whatsoever. The fuller discussion belongs elsewhere.
+
+Thus this pāsuram amounts to a prayer: "Grant that all this praise of you remain wholly in the category of the fruit itself, without entering into the category of a means." (6)
+
+---
+</details>
 </details>
 
 ## ०७ यामे अरुविनैयोम्
@@ -3427,6 +3780,38 @@ The lines should be rearranged to read *ammA nin pAdhaththarugu – en nenjinAr 
 We will take up the 8^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+யாமே அருவினையோம் சேயோம், என்னெஞ்சினார்  
+தாமேயணுக்கராய்ச் சார்ந்தொழிந்தார், பூமேய செம்மாதை நின்மார்பில் சேர்வித்துப், பாரிடந்த  
+அம்மா நின் பாதத்தருகு.
+
+**IAST Transliteration**
+
+yāmē aruviṉaiyōm cēyōm, eṉṉeñciṉār  
+tāmēyaṇukkarāyc cārntoḻintār, pūmēya cemmātai niṉmārpil cērvittup, pāriṭanta  
+ammā niṉ pātattaruku.
+
+**English Translation of the Pāsuram**
+
+We alone, burdened with hard-to-remove karma, remain far away. But my honored mind has itself drawn near and settled close beside your feet - O Master who, keeping the red-hued Lady dwelling on the lotus joined to your chest, raised up the earth!
+
+**English Translation of the Commentary**
+
+In the preceding pāsuram, when I said "we," I did not mean that I included the mind with myself. Is it not something that never departs from you? Its fortune is not available to me, my body, or the other senses. This verse teaches: if you draw near with that dark tender-shoot-like body, then we too may approach, bow, perform worship, and become fulfilled.
+
+**Word-by-word gloss.** *pū mēya* - she who dwells upon the lotus; *cem mātai* - the red-hued Lady, Śrī; *niṉ mārvil* - on your sacred chest; *cērvittu* - keeping her joined there; *pār iṭanta* - who raised the earth; *ammā!* - O universal Master; *eṉ neñciṉār* - my esteemed mind; *aṇukkarāy* - having drawn near; *niṉ pātattu aruku* - to the proximity of your sacred feet; *cārntu oḻintār* - has reached and remained there; *aru-viṉaiyōm yām ē* - we alone possess sins difficult for others even to conceive; *cēyōm* - and therefore remain very far away.
+
+"We" means myself, my bodily and sensory instruments, and the people associated with me. When you took the Varāha incarnation and descended to raise the earth that lay sunk in the nether region, Periya Pirāṭṭiyār remained inseparably manifest, in accordance with "she is Viṣṇu's inseparable one" (*viṣṇor eṣā anapāyinī*), because she is the *sahadharmacāriṇī*, the co-participant in the work of protecting the worlds. Seeing the distinctive qualities of both her and you, my mind has remained intimately with you like a member of the inner palace retinue. Because we have committed great sin, we alone stand apart, unable to approach and obtain union.
+
+Since you are "the delight of us also and of the Lady upon the flower," you cherish us who are on this earth just as you cherish that red-hued Lady. Is it fitting that we should fail to receive union with you? Such is the sense. (7)
+
+---
+</details>
 </details>
 
 ## ०८ अरुहुम् शुवडुम्
@@ -3558,6 +3943,42 @@ pEsIr – please tell (yourself)
 
 We will take up the 9^(th) pAsuram, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அருகும் சுவடும் தெரிவுணரோம், அன்பே பெருகும் மிக இதுவென்? பேசீர், பருகலாம்  
+பண்புடையீர்! பாரளந்தீர்! பாவியேம் கண்காண்பரிய  
+நுண்புடையீர்! நும்மை நுமக்கு.
+
+**IAST Transliteration**
+
+arukum cuvaṭum terivuṇarōm, aṉpē perukum mika ituveṉ? pēcīr, parukalām  
+paṇpuṭaiyīr! pāraḷantīr! pāviyēm kaṇkāṇpariya  
+nuṇpuṭaiyīr! nummai numakku.
+
+**English Translation of the Pāsuram**
+
+We perceive neither your drawing near nor any trace that would indicate it, yet our love for you alone grows ever greater. Why is this? Tell us! O you whose qualities can be drunk like nectar, you who measured the earth, you whose subtle nature is difficult for the eyes of sinners such as us to behold - explain this concerning you, for you.
+
+**English Translation of the Commentary**
+
+Though we are far away, there is still ground for confidence that we shall be united with him.
+
+**Word-by-word gloss.** *pāviyēm* - we sinners; *kaṇ kāṇpu* - for our eyes to see; *ariya nuṇpu* - possessing a subtlety impossible to grasp; *uṭaiyīr* - O Lord who possesses it; *parukal ām* - fit to be drunk like nectar; *paṇpu uṭaiyīr* - O one possessing auspicious qualities; *pār aḷantīr* - O one who measured the earth so that all could come into contact with you; *nummai arukum* - your drawing near to us; *cuvaṭum* - a sign appropriate to that nearness; *terivu uṇarōm* - we have not clearly perceived either; nevertheless *numakku aṉbu ē* - love directed only to you; *miku perukum* - continues to grow more and more; *itu eṉ? pēcīr* - what is the cause? Please say.
+
+O Lord of Śrī! Though Guha, Sugrīva, Śabarī, Kuchela and others were very lowly in worldly estimation, you who are superior to all mixed intimately with them and dealt with them freely. We have heard this many times. We also know of your Trivikrama incarnation, when you touched every single living being in the world with your sacred feet, leaving none aside. We therefore continue to experience qualities such as your *sauśīlya* and *saulabhya*. Yet, unlike those earlier devotees, you are now difficult for our eyes to behold, and we have no way to see you.
+
+Nor do we perceive that you have drawn near in a manner that would give us confidence, "We shall see him after a short time." If we at least perceived some sign of approaching nearness, we could remain joyful; but even that is absent. In such a condition one might think, "He is difficult for us to see," and cease exertion. Instead, love grows more and more, making such indifference impossible.
+
+Some possess love because they have drawn near, attained the Lord, experienced him, and have the "trace" of the relish of that experience. Some love because they perceive that he is drawing near. Some, even when he has not yet drawn near, love because they see some sign that he will. We have none of these. Why then does love continue to increase? Because of complete confidence in scriptural declarations such as "I am equal toward all beings" (*samo 'haṃ sarvabhūteṣu*). Even when he does not draw near, love does not depart. How can a servant who belongs to you, the owner, become independent and abandon you? It remains in great longing, resolved to attain you someday. Since our own sin is the cause of not seeing you now, love remains exceedingly strong, taking as its goal the certainty that at least when all those sins are destroyed we shall attain you.
+
+The words *nummai numakku* syntactically join the two clauses of the first line: "drawing near to you" and "love for you." Because Āḻvār is directly speaking to Emperumān, one could initially complete the sentence without explicitly adding these words; it would naturally be understood that the nearness and love concern him. Yet someone might wonder whether Āḻvār had placed attachment in something else, or whether the "nearness" and "love" referred to the Lord's devotees. To remove such doubt, he closes with the emphatic *nummai numakku* - "you; for you." (8)
+
+---
 </details>
 </details>
 
@@ -3703,6 +4124,48 @@ Now, we get back to the main pAsuram.
 We will move on to the 10^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நுமக்கடியோமென்றென்று நொந்துரைத்தென்?, மாலார்  
+தமக்கவர்தாம் சார்வரியரானால், எமக்கினி  
+யாதானுமாகிடுகாண் நெஞ்சே!, அவர் திறத்தே  
+யாதானும் சிந்தித்திரு.
+
+**IAST Transliteration**
+
+numakkaṭiyōmeṉṟeṉṟu nonturaitteṉ?, mālār  
+tamakkavartām cārvariyarāṉāl, emakkiṉi  
+yātāṉumākiṭukāṇ neñcē!, avar tiṟattē  
+yātāṉum cintittiru.
+
+**English Translation of the Pāsuram**
+
+What is gained by repeatedly crying in anguish, "We are your servants," if he himself is difficult to approach even for those whose hearts are filled with love? O mind, from now on let whatever may happen to us happen. Concerning him alone, keep thinking - in whatever manner you can.
+
+**English Translation of the Commentary**
+
+The previous pāsuram expands the point that the reason love increases is our essential servitude to him. It also prevents the suspicion that when Āḻvār asked, "Why does love alone grow so greatly?" he wished to abandon such love.
+
+**Word-by-word gloss.** *neñcē* - O my mind; *mālār tamakku* - even in the case of those filled with love; *avar tām* - that very Lord of the quality of measuring the earth; *cārvu ariyar āṉāl* - if he remains difficult to approach; then *numakku aṭiyōm eṉṟu eṉṟu* - repeatedly saying, "We are your servants," meaning "therefore graciously grant us vision"; *nontu uraittu eṉ?* - what is gained by speaking in extreme anguish? *emakku* - for us who desire nothing else; *iṉi* - after we have submitted this to him; *yātāṉum ākiṭukāṇ* - let whatever will happen, happen. Alternatively, "You, mind, may even become anything at all, including hostile to us." *yātāṉum* - whether you think he will favor us or not favor us; *avar tiṟattē* - concerning him alone; *cintittu iru* - maintain your existence by remaining in thought of him.
+
+If *mālār tamakku* is construed as "toward Emperumān," it joins *nontu uraittu eṉ*. The construction given above is more natural. *Mālār* means those who possess love, devotees. Though the padavurai below differs slightly, the older commentarial tradition too primarily intends the construction given above. According to that tradition, "if he himself is difficult to approach for those filled with love" means: "if the one who formerly performed all these deeds and lived as one wholly at the disposal of his devotees now himself remains difficult for them to attain."
+
+In the Rāma incarnation, when Rāma at first did not consent to take Pirāṭṭi into the forest, he heard the agitated words of Sītā overwhelmed by love and then made clear that his true intention was indeed to take her, and did so. The older commentary beautifully uses this example in another context. But one can also show an instance where the Lord remained difficult even for those full of love. Draupadī cried: *hā kṛṣṇa! dvārakāvāsa! kvāsi? yādavanandana! imām avasthāṃ samprāptām anāthāṃ kim upekṣase?* - "Alas, Kṛṣṇa! Dweller in Dvārakā! Where are you, delight of the Yādavas? Why do you neglect me, helpless and reduced to this condition?" It is as though she said: "Perhaps you consider residence in Dvārakā, delighting the Yādavas, the important thing. Where are you? Are you at least there? Should you not be here now, making those present understand that you are seeing this state with your own eyes, and completing everything immediately? Nothing is happening!"
+
+Although she cried so intensely, he did not visibly come. Later Kṛṣṇa himself revealed how the pain of that memory grew like unpaid debt accruing interest: *govindeti yad ākrandat kṛṣṇā māṃ dūravāsinam* - "When Kṛṣṇā cried 'Govinda!' to me who was dwelling far away..." The expressions "dwelling far away" and "cried aloud" must be carefully noticed.
+
+Thus Āḻvār says: if our anguished cry is to be fruitless in the way Draupadī's and others' cries seemed outwardly fruitless, why keep crying? We will only become the cause of pain in his heart. Better to remain silent. Yet, O mind, do not stop approaching him merely because he is unapproachable to us who are joined to you. Stand only on his side.
+
+You may think, "Can I avoid thinking, 'You neglected devotees in this way'?" If you wish, think even that. Or think instead, "Whatever the Lord does is for good." But in no circumstance may you change the understanding that he is our Master. If you do, you have no existence; then all our existence too will disappear. Is he like some other deity whom one may approach if convenient and abandon otherwise? We did not take hold of him for the sake of some other result. One who has taken hold of him for his pleasure must value precisely whatever way is pleasing to him.
+
+*Ākiṭukāṇ* has been explained as if *ākiṭu* meant "let it happen." But it can more directly mean "you become [whatever]." O mind, if you continue thinking of him while he does not approach, my body and senses may all perish. Do not abandon him for our sake on that account. Do not say, like one who fears the fate of Cintayantī, "Since I cannot reach him and he too remains out of reach, everything will die; therefore I will stop thinking." Become anything at all with respect to us. Even if, through thought of him, you become the destroyer of us, that too is welcome. Only do not abandon thought of him. (9)
+
+---
+</details>
 </details>
 
 ## १० इरुनाल्वरीरैन्दिन् मेलॊरुवन्,
@@ -3832,6 +4295,40 @@ A – a sound made in wonder \[as in nAmA\]
 We will move on to the 11^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+இருநால்வர் ஈரைந்தின் மேலொருவர், எட்டோடு ஒரு நால்வர் ஓரிருவரல்லால், திருமாற்கு யாமார் வணக்கமார் ஏபாவம் நன்னெஞ்சே!  
+நாமா மிகவுடையோம் நாழ்.
+
+**IAST Transliteration**
+
+irunālvar īraintiṉ mēloruvar, eṭṭōṭu oru nālvar ōriruvarallāl, tirumāṟku yāmār vaṇakkamār ēpāvam naṉṉeñcē!  
+nāmā mikavuṭaiyōm nāḻ.
+
+**English Translation of the Pāsuram**
+
+Apart from the eight, the one above twice-five, the twelve formed by eight and four, and the unique pair - who are we before the Lord of Śrī? What is our bowing worth? Alas, O good mind! We indeed possess an excess of *nāḻ* - fault-filled, boastful, empty speech.
+
+**English Translation of the Commentary**
+
+When we weigh the gods, who possess greatness through birth, intelligence, and power, against ourselves, who are low in every respect, there is no justification for lamenting that the one who measured the worlds has not approached us. Āḻvār speaks with the thought that deeds such as measuring the worlds were for the sake of those exalted gods. Some also explain the verse as an expression of pain: "He remains available to those intent on other goals, but forgets those who are filled with love for him."
+
+**Word-by-word gloss.** *iru nālvar* - twice four, the eight Vasus; *īr aintiṉ mēl oruvar* - twice five is ten, with one above it, the eleven Rudras; *eṭṭōṭu oru nālvar* - eight plus four, the twelve Ādityas; *ōr iruvar* - the unique pair, the two Aśvins; *allāl yām* - we, who are not these; *Tirumāṟku ār?* - how much do we amount to before Śriyaḥpati, the Lord of Śrī? *vaṇakkam ār?* - of what account is our worship? *nal neñcē* - O excellent mind; *ē pāvam* - alas, what misery; *nām mika nāḻ uṭaiyōm* - we possess very great fault in the form of wrong or vain speech; *ā* - an exclamation of distress.
+
+The thirty-three gods - eight Vasus, eleven Rudras, twelve Ādityas, and two Aśvins - have attained positions superior in every respect through immense exertion in previous births. Indeed, distinctions such as divine disposition (*daiva-sampat*) and demonic disposition (*āsura-sampat*) are spoken of in terms of the qualities exemplified by such beings. Therefore, if the Lord goes before the thirty-three immortals and removes their burden, that is perfectly fitting. His measuring of the worlds and taking all creatures under his protective regard was for their sake as well.
+
+The gods obtained imperishable wealth through a mere drop of the nectar of the compassionate sidelong glance of Śrī. The Lord, deeply attached to her, consequently has affection for them too. What resources do we possess for performing service fitting for him? When great lords themselves bow before him, his glory as *tam īśvarāṇāṃ paramaṃ maheśvaram* - "the supreme Great Lord of those who are lords" - becomes manifest. What is added to him by the bowing of people as low as we are? In such a situation, our boastful prattle - "Who has glory greater than mine?" and "what is gained by my anguished cry?" - is itself a great sin.
+
+*Nāḻ* is explained by some as shameless, presumptuous swagger; expanded, it means empty verbal display. More generally it can mean fault. Why does Āḻvār speak so highly of gods who are devoted to results other than the Lord himself? Because when Emperumān honors them, it would be sinful for us to fix our gaze upon their defects and speak in a way contrary to his sacred intention. We should instead notice the excellences they possess. The *Harivaṃśa* says that persons who have understood Emperumān well and entered upon yoga, but then become *yoga-bhraṣṭas*, are born among Pitṛs and gods. Their excellence is therefore very great indeed.
+
+"Alas, O good mind!" - in some persons even the mind does not go toward Emperumān. You are not like that; as a good mind, you are exceedingly worthy of celebration. If we cannot approach as you do, it is because of our terrible sin. Were that sin small, then through your affection even we, who are connected with you, would obtain good. But it is not so. Even this must gradually disappear through the beginning of your association with him. Therefore the earlier command stands: "Remain thinking in some way or other only of him." *Vaṇakkam ār* is also explained as "what sort of thing is our bowing?" Both readings accord with the padavurai. (10)
+
+---
+</details>
 </details>
 
 ## ११ नाऴालमर् मुयन्ऱ
@@ -3948,6 +4445,42 @@ nin valiyE – is it any great skill (for you)?
 
 We will move on to the 12^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நாழாலமர் முயன்ற வல்லரக்கனின்னுயிரை  
+வாழா வகை வலிதல் நின் வலியே, ஆழாத  
+பாரும் நீ வானும் நீ காலும் நீ தீயும் நீ  
+நீரும் நீயாய் நின்ற நீ.
+
+**IAST Transliteration**
+
+nāḻālamar muyaṉṟa vallarakkaṉiṉṉuyirai  
+vāḻā vakai valital niṉ valiyē, āḻāta  
+pārum nī vāṉum nī kālum nī tīyum nī  
+nīrum nīyāy niṉṟa nī.
+
+**English Translation of the Pāsuram**
+
+You who stand as the earth that does not sink, as space, as wind, as fire, and as water - was it really any special display of your might that you struck down the fierce Rākṣasa, who entered battle through empty boastfulness, so that his cherished life could no longer remain in that body?
+
+**English Translation of the Commentary**
+
+Having reflected that one must not fall into the demonic and rākṣasic disposition, and that *nāḻ*, vain arrogance, is unfit for us, Āḻvār addressed his mind as "O good mind." Seeing Āḻvār's firmness, Rāma, who destroyed the king of the Rākṣasas, appears before him. Āḻvār now speaks directly to him with intimacy.
+
+**Word-by-word gloss.** *nāḻāl* - through empty, proud speech; *amar muyaṉṟa* - one who strove in battle; *val arakkaṉ* - the fierce Rākṣasa Rāvaṇa; *iṉ uyirai* - his dear, pleasant self/life; *vāḻā vakai* - so that it could no longer live in that body made of the five elements; *āḻāta pār-um nī āy* - you being the earth that does not sink into water; *vāṉ-um nī āy* - you being space; *kāl-um nī āy* - you being air; *tī-um nī āy* - you being fire; *nīr-um nī āy* - you being water; *niṉṟa nī valital* - you who stand as the inner ruler of all these, striking him down; *niṉ vali ē?* - is that some special measure of your prowess?
+
+Rāvaṇa knew, from many indications, that he would be defeated. Yet he abducted Pirāṭṭi, valued his own satisfaction above everything, continued to utter vain boasts however many people restrained him, entered battle, and tried to preserve his own life through such acts as awakening the sleeping Kumbhakarṇa. To remove the self of such a Rāvaṇa from that body so that it could no longer dwell there is not in itself astonishing.
+
+The earth, water, fire, air, and space that constituted the material cause of his body are themselves you, in the sense that you stand as their inner controller and they cannot remain separated from you even for an instant. More fundamentally, you are the indwelling ruler of *prakṛti* and its antecedent states; when they transform into the elements, you continue to stand qualified by and through them. When you, who are thus the cause of the creation and dissolution of all, remove Rāvaṇa's life, how much can that act count as a display of your strength?
+
+The expression "you, standing as these" teaches the doctrine that it is the qualified reality (*viśiṣṭa*) that is both cause and effect. "His dear life" means that his life was dear not only to himself and his associates, but also to you. Therefore you separated it from that body with the intention of gradually elevating him. Some explain the verse also as: "For you who corrected even me, overcoming the Rākṣasa is no great feat"; and as teaching that you are the ruler of elements whose natures are mutually opposed. (11)
+
+---
 </details>
 </details>
 
@@ -4077,6 +4610,42 @@ His heart tells him “Now tell me as to what is to be done”. AzhwAr says . . 
 
 We will go on to the 13th pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நீயன்றே ஆழ் துயரில் வீழ்விப்பான் நின்றுழன்றாய்  
+போயொன்று சொல்லியென்? போ நெஞ்சே, நீயென்றும்  
+காழ்த்துபதேசம் தரினும் கைக்கொள்ளாய், கண்ணன்தாள்  
+வாழ்த்துவதே கண்டாய் வழக்கு.
+
+**IAST Transliteration**
+
+nīyaṉṟē āḻ tuyaril vīḻvippāṉ niṉṟuḻaṉṟāy  
+pōyoṉṟu colliyeṉ? pō neñcē, nīyeṉṟum  
+kāḻttupatēcam tariṉum kaikkoḷḷāy, kaṇṇaṉtāḷ  
+vāḻttuvatē kaṇṭāy vaḻakku.
+
+**English Translation of the Pāsuram**
+
+Was it not you who stood tirelessly at work only to cast me into deep sorrow? What is gained by going on and saying one thing after another? Enough, O mind! Though I have always given you mature instruction, you would not accept it. Know now that your proper occupation is only to praise the feet of Kṛṣṇa.
+
+**English Translation of the Commentary**
+
+Āḻvār has been alternately addressing the mind and the Lord. The mind says to Āḻvār: "You called me a good mind, yet then said, 'We possess much *nāḻ*,' as though our speech itself were defective. In that case, abandon the project of praising Emperumān. What can be done while retaining such a corrupt faculty of speech?"
+
+Āḻvār prepares to answer: the texts say, *mana eva manuṣyāṇāṃ kāraṇaṃ bandhamokṣayoḥ* - "the mind alone is the cause, for human beings, of bondage and liberation." How then can you say there is no fault in you? Can speech do anything without your operation? The mind could answer in turn: "Just as speech is dependent on me, I too am dependent on you, the self. So it is not I who throw you into deep sorrow; you throw yourself into it." Āḻvār could then say: "When I remain in my pure nature I do not act so; I become like this only under karma. And karma is your action, is it not?" The mind could reply: "Even if karma is my action, the knowledge, desire, and effort required for it belong to you." The inquiry could go on endlessly: are all these dependent upon Emperumān, or upon karma?
+
+Instead of descending into that debate, Āḻvār says: "If you are dependent upon me, then listen firmly to what I say and strive only to praise Kṛṣṇa. Do not fail to rise merely because you do not feel like bearing the required effort. Leave that dispute and stand in this established practice."
+
+**Word-by-word gloss.** *neñcē* - O mind; *āḻ tuyariḷ* - in the deep ocean of sorrow from which one cannot easily rise; *vīḻvippāṉ* - with the purpose of making me fall and remain there; *niṉṟu uḻaṉṟāy* - you have ceaselessly operated; *nī aṉṟē?* - was it not you? *pōy oṉṟu colli eṉ?* - what comes from going on to say yet another thing? *pō* - cease standing here merely to cast me down; *nī eṉṟum* - throughout beginningless saṃsāra; *kāḻttu upadēcam tariṉum* - even though I give you fully matured, complete instruction; *kaikkoḷḷāy* - you do not accept it - at least accept it now; *kaṇṇaṉ tāḷ* - the sacred feet of Kṛṣṇa; *vāḻttuvatu ē* - praising them alone; *vaḻakku kaṇṭāy* - know that this is your rightful practice.
+
+*Kāḻtal* means becoming mature or complete. From beginningless time, you have been pressing me down into the sorrow of saṃsāra. Kṛṣṇa, the universal governor and giver of happiness to all creatures, has brought you now into a state in which you can enter the path to mokṣa; for that very reason you may praise him. The point is that one must not abandon praise merely because mistakes may occur in praising. (12)
+
+---
 </details>
 </details>
 
@@ -4211,6 +4780,44 @@ emperumAn further asks AzhwAr “What is the desire that you wish to have fulfil
 We will take up the 14^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வழக்கொடு மாறுகொளன்று, அடியார் வேண்ட  
+இழக்கவும் காண்டுமிறைவ! இழப்புண்டே?  
+எம்மாட்கொண்டாகிலும் யான் வேண்ட, என் கண்கள்  
+தம்மால் காட்டுன் மேனிச்சாய்.
+
+**IAST Transliteration**
+
+vaḻakkoṭu māṟukoḷaṉṟu, aṭiyār vēṇṭa  
+iḻakkavum kāṇṭumiṟaiva! iḻappuṇṭē?  
+emmāṭkoṇṭākilum yāṉ vēṇṭa, eṉ kaṇkaḷ  
+tammāl kāṭṭuṉ mēṉiccāy.
+
+**English Translation of the Pāsuram**
+
+O Lord, this request is not contrary to proper usage. We have seen that when servants beg, a master may even set ordinary convention aside. Is there really any loss here? Since I ask, accept at least our servitude and show the radiance of your body so that I may behold it with these very eyes of mine.
+
+**English Translation of the Commentary**
+
+The mind says to Āḻvār: "Although I have always remained dependent upon you, you accuse me of causing your sorrow. In the same way, all the senses are dependent upon me; nevertheless, when they grasp an attractive object, they pull even me under their control. Among the senses the eye is foremost. If you arrange for it to see Emperumān's form, which is superior to every object, then the eye will pull us toward precisely what we desire, and that will be favorable to us. One must see first and then praise." Hearing this, Āḻvār petitions the Lord to manifest himself to his external eyes. This avatārikai is to be inferred from pāsuram 14.
+
+**Word-by-word gloss.** *iṟaiva!* - O Master of all; *vaḻakkoṭu māṟu koḷ aṉṟu* - there is nothing contrary to proper convention; *aṭiyār vēṇṭa* - when a servant requests; *iḻakkavum kāṇṭum* - we have seen the owner/master even give up ordinary convention; *iḻappu uṇṭē?* - and in the present case there is no real loss; *yāṉ vēṇṭa* - since I now pray; *em āḷ koṇṭākilum* - accepting at least our state of servitude; *uṉ mēṉi cāy* - the radiance of your divine body; *eṉ kaṇkaḷ tammāl* - by means of these external eyes of mine; *kāṭṭu* - cause me to see it.
+
+Fearing that Emperumān might refuse even if he asked, Āḻvār first establishes the proper basis for the request. "O Lord! There is nothing contrary to convention in my making a petition. Moreover, when servants request something, it is itself the master's convention, out of affection for them, even to set convention aside and bestow the favor. Do you not grant mokṣa even to those who have not practiced bhakti-yoga? You granted Arjuna the vision of the universal form.
+
+"The Veda says that you cannot be seen by Vedic learning, austerity, and the like but must be seen through bhakti; therefore there is no loss of principle in granting vision here. Even without outstanding meritorious karma, one may see through bhakti. Since you showed yourself even to Arjuna, who did not yet know how to perform all karma with full *sāttvika-tyāga*, you need not demand some additional claim of servitude. Yet I am in fact your servant as well; therefore, if only by graciously accepting my servitude, please grant the vision.
+
+"I have also understood that you have declared, in effect, 'I will not protect merely because the relation "I am Lord and you are servant" exists; I grant when the creature actively longs for me.' Therefore I do actively request. Let me see the radiance of your divine body with these very eyes, so that my acts may become service to you and the praise concerning you may be fulfilled - not for some separate fruit of my own."
+
+Some explain *iḻakkavum* as "even at the cost of giving up one's very life." (13)
+
+---
+</details>
 </details>
 
 ## १४ शायाल् करियानै
@@ -4335,6 +4942,44 @@ nI yAr – how lowly are you (in comparison with pUthanA)?
 We will move on to the 15^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சாயால் கரியானை யுள்ளறியாராய் நெஞ்சே!  
+பேயார் முலைகொடுத்தார் பேயராய், நீ யார் போய்த்  
+தேம்பூண் சுவைத்து ஊனறிந்தறிந்தும், தீவினையாம்  
+பாம்பார்வாய்க் கைநீட்டல் பார்த்தி.
+
+**IAST Transliteration**
+
+cāyāl kariyāṉai yuḷḷaṟiyārāy neñcē!  
+pēyār mulaikoṭuttār pēyarāy, nī yār pōyt  
+tēmpūṇ cuvaittu ūṉaṟintaṟintum, tīviṉaiyām  
+pāmpārvāyk kainīṭṭal pārtti.
+
+**English Translation of the Pāsuram**
+
+O mind! Pūtanā, failing to know inwardly the dark-hued one, gave him her breast and thereby truly became "the demoness." But who, then, are you? From beginningless time you have gone on tasting sense-food that wastes the self; though you have again and again known its defect, you still try stretching your hand into the very mouth of the serpent that is evil karma.
+
+**English Translation of the Commentary**
+
+Because Emperumān has not become visible to the eyes, it would not be proper for the mind to enter some other object. Therefore Āḻvār turns to the mind and gives it mature instruction: "Are you as undiscerning as Pūtanā? Why go toward other objects? Even if the eye sees something, is it not your duty immediately to remember its defects and prevent attachment?" Some introduce the verse differently: Āḻvār reflects once more on his own unfitness and says that, if he is to approach the Lord at all, it can only be like Pūtanā's approach.
+
+**Word-by-word gloss.** *neñcē* - O my mind; *pēyār* - the demoness Pūtanā; *cāyāl kariyāṉai* - Kṛṣṇa, dark in hue; *uḷ aṟiyār āy* - failing to know his true inner nature; *pēyar āy* - becoming one for whom the name "demon" is fully justified; *mulai koṭuttār* - placed her breast in his mouth. *nī yār?* - if she is the demoness, what sort of being must you be? For you *pōy* - throughout beginningless time; *tēmpu* - that which causes the self to waste away; *ūṇ* - the foods of the senses, sound and so forth; *cuvaittu* - tasting and experiencing them; *ūṉ* - the defect in them; *aṟintu aṟintum* - though knowing it very well, repeatedly; *tīviṉai ām* - which are dreadful karmic deeds; *pāmpār vāy* - into the mouth of serpents; *kai nīṭṭal pārtti* - you nevertheless try putting your hand there.
+
+Kṛṣṇa was dark and thereby concealed his supreme greatness. Pūtanā, not understanding the truth of his incarnation, gave him breast-milk filled with poison without considering that the result would be her own destruction. Thus the name *pēy*, demoness, became fully appropriate to her.
+
+But you have been immersed in saṃsāra from beginningless time. If even Pūtanā, who did not know, is rightly called a demoness, then for you, who know the defects repeatedly and yet remain undiscerning, we would have to discover some name beyond "demon" before addressing you properly. Poison is not necessarily present in an ordinary breast; it was deliberately placed in Pūtanā's breast on that occasion. But can the mouth of a venomous serpent ever be presumed free from poison? Yet you dare to stretch your hand into the mouth of the serpent that is evil action.
+
+He concealed himself by taking a dark form, but the harmful character of karmic acts is not hidden. It is plainly seen that the self wastes away as one continually feeds the senses. Beyond that, all the defects in the semblance of pleasure produced by sense objects have repeatedly been known by you. To enter them despite such knowledge is exactly like knowingly putting one's hand into the mouth of a poisonous serpent.
+
+I cannot think what name beyond "demon" is fitting for you. Seeing your bad quality, we must almost address Pūtanā respectfully as "the venerable demoness." Even if the senses pull you because they fall upon objects, you possess discrimination and can use it to withdraw. One need not first obtain a direct visible manifestation of Emperumān for that. Alternatively, "Who are you?" can mean, "What relation of kinship do you have to Pūtanā, to act so much like her?" (14)
+
+---
+</details>
 </details>
 
 ## १५ पार् त्तोर्
@@ -4453,6 +5098,40 @@ But, what is to be analysed?
 
 We will take up the 16^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பார்த்தோர் எதிரிதா? நெஞ்சே!, படுதுயரம் பேர்த்தோதப் பீடழிவாம் பேச்சில்லை, ஆர்த்தோதம்  
+தம்மேனிதாள் தடவத் தாம்கிடந்து தம்முடைய  
+செம்மேனிக் கண்வளர்வார் சீர்.
+
+**IAST Transliteration**
+
+pārttōr etiritā? neñcē!, paṭutuyaram pērttōtap pīṭaḻivām pēccillai, ārttōtam  
+tammēṉitāḷ taṭavat tāmkiṭantu tammuṭaiya  
+cemmēṉik kaṇvaḷarvār cīr.
+
+**English Translation of the Pāsuram**
+
+O mind, examine it and see: can this be an enemy? If one turns away from deeds that bring crushing sorrow and instead recites the glory of him who lies there while the roaring ocean caresses his body and feet, and whose own red-hued eyes "grow" in divine sleep, there is no question of the self's greatness diminishing.
+
+**English Translation of the Commentary**
+
+Just as examining the defects of sense objects prevents you from falling into them, so too, if you examine the excellence of his qualities, you will not fall into those objects.
+
+**Word-by-word gloss.** *neñcē* - O mind; *ōtam ārttu* - the ocean roaring; *tam mēṉi tāḷ taṭava* - its waves caressing his divine body and feet; *tām kiṭantu* - he himself lying in repose; *tammuṭaiya* - uniquely his own; *cem mēṉi* - red-hued; *kaṇ vaḷarvār* - the Lord whose sacred eyes "grow," that is, who sleeps in yogic repose; *cīr* - his auspicious qualities; *paṭu tuyaram* - acts that produce suffering; *pērttu ōta* - turning away from them and reciting his qualities; *pīṭu aḻivu ām* - "this would diminish the dignity or excellence of the self"; *pēccu illai* - there is no room at all for such a claim; *etir itā?* - can this practice be hostile? *pārttu ōr* - examine, know, and contemplate it.
+
+There is no measure to Emperumān's *saulabhya*, his easy accessibility. The ocean continues to roar. Does he think, "This noise is an obstacle to my sleep"? No. He lies there while its waves stroke his divine body and feet. The ocean, rejoicing ever more in its own good fortune, continues its delighted roar. Out of love for it his sacred eyes shine red. We should therefore come forward to recite the auspicious qualities of this Lord in yogic sleep.
+
+If, instead of plunging into the many karmic acts that produce great sorrow, we become absorbed in reciting him, there is no question of the self's dignity diminishing through those acts as it would by being worn away through saṃsāra; rather there is only fullness and increase. Therefore this activity is not an enemy to us. It is precisely the enemy of our falling into karma. If you understand this much, you will not fall into sense objects.
+
+Some take *etir itā pārttu* as "see it directly before your eyes"; and some take *pīṭu aḻivu illai* as "there is no diminution of Emperumān's greatness." (15)
+
+---
 </details>
 </details>
 
@@ -4573,6 +5252,40 @@ AzhwAr says further whether he couldn’t have obtained this earth from mAvali (
 
 We will go on to the 17^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சீரால் பிறந்து சிறப்பால் வளராது பேர் வாமனாகாக்கால் பேராளா, மார்பாரப்  
+புல்கி நீயுண்டுமிழ்ந்த பூமி நீரேற்பரிதே?  
+சொல்லு நீ யாமறியச் சூழ்ந்து.
+
+**IAST Transliteration**
+
+cīrāl piṟantu ciṟappāl vaḷarātu pēr vāmaṉākākkāl pērāḷā, mārpārap  
+pulki nīyuṇṭumiḻnta pūmi nīrēṟparitē?  
+collu nī yāmaṟiyac cūḻntu.
+
+**English Translation of the Pāsuram**
+
+O great ruler! If you had not appeared in such glory and, without growing through the ordinary distinction of childhood, remained in the very form that made the name "Vāmana" yours - would it have been impossible for you simply to receive as a gift the earth that you had already embraced against your chest as Varāha and swallowed and emitted at other times? Think it through and tell us, so that we may understand.
+
+**English Translation of the Commentary**
+
+Having thus instructed and joined the mind with himself, Āḻvār becomes absorbed in the Lord's qualities, as stated in the previous verse. He first takes the Vāmana incarnation as an example and speaks directly with Emperumān.
+
+**Word-by-word gloss.** *pēr āḷā* - O great Lord who rules all, or O one who becomes wonderfully subject to others; *cīrāl piṟantu* - appearing here in a birth full of auspicious distinction, as in the Rāma and Kṛṣṇa incarnations; *ciṟappāl vaḷarātu* - without being specially cherished and gradually growing day by day and stage by stage; *pēr Vāmanaṉ āka akkāl* - had you not appeared at once in such a way that the very name "Vāmana" would remain fixed; *nī mārpu āra pulki* - you who, in the Varāha incarnation, embraced the earth until your sacred chest was filled by contact with her; *uṇṭu umiḻnta* - and at other times swallowed and emitted her at dissolution and creation; *pūmi* - that earth, your own world; *nīr ēṟpu* - when it was offered in gift, your receiving it; *aritē?* - was that otherwise impossible? *yām aṟiya* - so that we may have clarity; *cūḻntu nī collu* - reflect and tell us.
+
+You are the Lord of all, and you had already taken the Varāha incarnation and embraced and recovered this earth. Since at every cosmic cycle it is swallowed and emitted by you, it is in any event yours. You could simply have taken such an object away from Mahābali and handed it effortlessly to Indra. Or you could have begun at once with the Trivikrama form in which you visibly appear as the great ruler and completed the gift. Yet you chose instead to receive the earth as alms from Mahābali, because you wished to reveal his generosity; your generosity in making his generosity shine is itself extraordinary.
+
+Even if you wished to receive it as alms, did you have to become a celibate student? Even then, did you have to remain so truly a dwarf that the name "Vāmana" would continue to cling to you even after you became Trivikrama? And even if you wished to be a student, could you not, like in the Rāma and Kṛṣṇa incarnations, remain ten months in a proper womb, be born as an infant, grow day by day, and eventually become a young brahmacārin who goes to beg?
+
+Considering everything, I think you desired to become subject to whatever way your devotees spoke of you and thereby earn the title "great ruler precisely by becoming one ruled by them." The gods requested help, and in that very instant you appeared and went forth. If you yourself will examine this and answer, then I too can consider whether all my questions have truly been answered. In other words, graciously grant me understanding. *Vāman* means Vāmana. (16)
+
+---
 </details>
 </details>
 
@@ -4718,6 +5431,42 @@ Let us now consider the pAsuram from the point of view of the followers of emper
 We will move on to the 18^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சூழ்ந்தடியார் வேண்டினக்கால் தோன்றாதுவிட்டாலும் வாழ்ந்திடுவர் பின்னும் தம் வாய் திறவார், சூழ்ந்தெங்கும்  
+வாள்வரைகள் போலரக்கன் வன் தலைகள் தாமிடியத்  
+தாள்வரை வில்லேந்தினார் தாம்.
+
+**IAST Transliteration**
+
+cūḻntaṭiyār vēṇṭiṉakkāl tōṉṟātuviṭṭālum vāḻntiṭuvar piṉṉum tam vāy tiṟavār, cūḻnteṅkum  
+vāḷvaraikaḷ pōlarakkaṉ vaṉ talaikaḷ tāmiṭiyat  
+tāḷvarai villēntiṉār tām.
+
+**English Translation of the Pāsuram**
+
+He who took up the mountain-like bow rooted firm at its base, so that the fierce heads of the Rākṣasa, shining like mountains, were shattered all around - even when devoted servants carefully beg him and he does not manifest as they request, he still grants them life with himself; and even afterward, he may not open his mouth at all.
+
+**English Translation of the Commentary**
+
+Āḻvār had asked, "You tell me," but Emperumān remained silent. Āḻvār therefore intends to say: "Even if you do not speak, you are still one who grants life in union," and composes this verse.
+
+**Word-by-word gloss.** *eṅkum cūḻntu* - examining in every direction; *arakkaṉ* - Rāvaṇa the Rākṣasa; *vaṉ talaikaḷ tām* - his own hard, powerful heads; *vāḷ varaikaḷ pōl* - like shining mountains; *iṭiya* - so that they are split and fall; *tāḷ varai* - a bow firm at its base and mountain-like; *vil ēntinār tām* - Rāma who held that bow. *cūḻntu* - after careful consideration; *aṭiyār vēṇṭiṉakkāl* - when servants petition him; *tōṉṟātu viṭṭālum* - even if he does not appear in accordance with the request; *vāḻntiṭuvar* - he nevertheless grants them life, a life of union/experience; *piṉṉum* - even afterward; *tam vāy tiṟavār* - not only may he fail to appear, he may remain without speaking at all.
+
+Rāma repeatedly cut away Rāvaṇa's heads, which sprang back again and again. It is as though he kept examining, "From where are these rising in this way?" and continued casting down the Rākṣasa's heads just as the monkeys cast mountains into the ocean to build the bridge. The bow he planted remained unmoving like a mountain. Did he say anything to anyone? No. Yet he completed the task. Even after completing it, he remained without speech and without arrogance.
+
+Similarly, though devotees beg, "You must appear to us," he may not visibly manifest. Yet in one manner or another he continues to grant them the life that consists in experiencing him. He may not even speak. Such is his nature. In *tāḷ-varai*, *tāḷ* can mean the lower part of the bow; alternatively, rather than comparing "mountains" only with the falling heads, *tāḷ-varai* itself may mean "a mountain firm at its base," used as the comparison for the bow.
+
+The elders accept two syntactic explanations for this pāsuram. According to one, Emperumān himself goes around the devotees and entreats them in return, "Come and attain me." Even if they do not appear to him and fail to submit, he patiently passes the time without complaint and, even in private with Pirāṭṭi, never speaks disparagingly about his devotees. This is an interpretation centered on one of his auspicious qualities. According to another, when the devotees petition Emperumān and he does not appear, they themselves continue living without saying anything about the nonappearance, firmly accepting, "Let it happen according to his sacred will." In that construction, *vill ēntinār tām* joins the clause "even if he does not appear."
+
+The construction shown in the padavurai differs from both. In the second line, it is syntactically more fitting to connect *cūḻntu* with "he took up the bow" than with "the heads were shattered." (17)
+
+---
+</details>
 </details>
 ## १८ ताम्बालाप्पुण्डालु मत्तमिम्बु
 
@@ -4841,6 +5590,38 @@ sollu – please say it yourself, ….
 We will take up the 19^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தாம்பாலாப்புண்டாலும் அத்தமும்பு தானிளக பாம்பாலாப்புண்டு பாடுற்றாலும், சோம்பாது இப்  
+பல்லுருவையெல்லாம் படர்வித்த வித்தா!, உன்  
+தொல்லுருவை யாரறிவார்? சொல்லு.
+
+**IAST Transliteration**
+
+tāmpālāppuṇṭālum attamumpu tāṉiḷaka pāmpālāppuṇṭu pāṭuṟṟālum, cōmpātu ip  
+palluruvaiyellām paṭarvitta vittā!, uṉ  
+tolluruvai yāraṟivār? collu.
+
+**English Translation of the Pāsuram**
+
+O wondrous Seed who, without the least weariness, causes all these manifold forms to spread and multiply! Though you were bound with a rope, and later were bound and tormented by a serpent so that even the earlier rope-marks seemed to fade beneath the newer wounds - who has known your ancient, eternal form? Tell me.
+
+**English Translation of the Commentary**
+
+Not only does he sometimes remain unmanifest even when devotees request him; he also manifests and lives among them even when devotees themselves rebuke him. Yet, Āḻvār says, his real transcendent form remains unseen.
+
+**Word-by-word gloss.** *cōmpātu* - without the slightest weariness; *ip pal uruvai ellām* - all the many forms seen in this world; *paṭarvitta vittā!* - O wondrous seed that makes them continue and multiply more and more; *nī tāmpāl* - by Yaśodā's churning-rope; *āppu uṇṭālum* - though you received binding; *at taḻumpu tāṉ iḷaka* - so that the mark left by that binding itself seemed to soften or fade; *pāmpāl* - by the serpent Kāliya; *āppu uṇṭu* - being bound again; *pāṭu uṟṟālum* - suffering distress; *uṉ tol uruvai* - your ancient, primordial divine form; *yār aṟivār?* - who has known it? No one; *collu* - if anyone has, tell me.
+
+Your submission to Yaśodā in the Kṛṣṇa incarnation is exceedingly wondrous. Caught red-handed in the theft of freshly churned butter, you were tied to the mortar and struck with the churning-rope; it seems we must say that the mark of that blow never left you even to the end. Thus you were directly hurt by a devotee. Then, for the sake of devotees, you descended so low that even non-devotees hurt you. Kāliya coiled around you, compressed you, and bit you; the wounds he made rose so prominently that the older rope-marks seemed hidden. When we think of the suffering you underwent in that pool, the mind trembles.
+
+We call you so easily accessible. Yet who, even now, has seen your true divine body? Your greatness as the Seed cannot be exhausted by description. The astonishing sentient and insentient beings continue to develop in ever new forms and varieties. Your divine body, the primal cause of them all, is non-material (*aprākṛta*), not a locus for flesh, blood, scars, and the like. All incarnation-forms arise from and in dependence upon that body. Who can know the greatness of such a body? Who has seen that body with these physical eyes? This is the sense. (18)
+
+---
+</details>
 </details>
 
 ## १९ शॊल्लिल् कुऱैयिल्लै
@@ -4960,6 +5741,46 @@ nI kAN – you please see
 We will go on to the 20^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சொல்லிற் குறையில்லை சூதறியா நெஞ்சமே  
+எல்லிப்பகலென்னாதெப்போதும், தொல்லைக்கண்  
+மாத்தானைக்கெல்லாம் ஓரைவரையே மாறாகக் காத்தானைக் காண்டும் நீ காண்.
+
+**IAST Transliteration**
+
+colliṟ kuṟaiyillai cūtaṟiyā neñcamē  
+ellippakaleṉṉāteppōtum, tollaikkaṇ  
+māttāṉaikkellām ōraivaraiyē māṟākak kāttāṉaik kāṇṭum nī kāṇ.
+
+**English Translation of the Pāsuram**
+
+O mind that does not know his stratagems! There is no defect in saying it: without distinguishing night from day, at all times we shall see the one who protected the peerless five, making them stand opposed to all the vast armies gathered from ancient times. You will see - examine this for yourself.
+
+**English Translation of the Commentary**
+
+Though it is difficult to see the primordial Seed-form, Āḻvār tells the mind that Kṛṣṇa's incarnation-form can indeed be seen.
+
+**Word-by-word gloss.** *elli pakal eṉṉātu* - without distinction of night and day; *eppōtum* - at all times; *cūtu aṟiyā* - not knowing his hidden stratagem; *neñcamē* - O my mind; *tollaikkaṇ* - amid ancient accumulated trouble, or among a host gathered over long time; *mā tāṉaikku ellām* - against all the great armies; *māṟu āka* - as their enemy/opponent; *ōr aivarai ē* - the unique five Pāṇḍavas alone; *kāttāṉai* - Kṛṣṇa who protected them at all times, night and day; *kāṇṭum* - we shall see him; *nī kāṇ* - you will see - examine it; *collil* - in the statement I make to you; *kuṟai illai* - there is no defect in any respect.
+
+O my mind! You are always performing a mental direct vision of Emperumān, night and day. Because he has blessed you so greatly, you have never learned his "deception," his way of appearing inaccessible. We - the body and senses - are the ones who know that. Even so, we too shall see him.
+
+Why? Because Kṛṣṇa gave the five Pāṇḍavas, who were like his own life-breaths, the strength to annihilate vast armies whose sole purpose was to harm them in many ways, leaving none standing. He himself protected them by night, when they slept, and by day, when even while awake they lacked power. When we remember such condescension, we are compelled to trust that he will remove our enemies as well and manifest to us. You should examine this. There is no defect in this statement.
+
+Do not think, "Even if the statement has no formal defect, perhaps it has no corresponding reality; then one could simply remain silent." The statement is not deficient in truth either. Even if we do not see him now, our seeing him is certain. The fact that he grants you vision is itself one ground for this confidence.
+
+The wording of this pāsuram admits several interpretations. "There is no defect in speech" can mean: there is no fault in speaking about the Lord; however much one says, it can never amount to saying everything, so one should continue speaking more and more. "O mind that does not know stratagem" can mean: O mind unable to distinguish benefit and harm, or unable to know the means of seeing him. *Tollaikkaṇ* can mean "within the old [long accumulated] mass"; *mā-tāṉai* can mean an army great in strength and immense in number, or an army so great that the ancient earth itself bends beneath it.
+
+The elders, supplying a few understood words, explain *kāṇṭum nī kāṇ* as: "If we set out to see him with the confidence 'we shall see,' know that we can indeed see him as he truly is." It may also be taken as a single exclamatory sentence comparable to *paśya mṛgo dhāvati* - "Look, the deer is running!" We have separated it as above after considering which construction best suits the natural sense.
+
+Another possible meaning is: "O mind, just as you continue operating in seeing him, do not remain doubtful about operating in speech as well. Keep describing him; the speech will not be fruitless." Or: if we fail to speak and praise him, that is the defect; if we do sing him, karma is destroyed. (19)
+
+---
+</details>
 </details>
 
 ## २० काणप्पुहिलऱॆवु कैक्कॊण्ड
@@ -5073,6 +5894,52 @@ nANap padumanRE – should it not feel shy?
 
 We will take up 21^(st) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+காணப்புகில் அறிவு கைக்கொண்ட நன்னெஞ்சம்  
+நாணப்படுமன்றே நாம் பேசில், மாணி  
+யுருவாகிக் கொண்டுலகம் நீரேற்ற சீரான்  
+திருவாகம் தீண்டிற்றுச் சென்று.
+
+**IAST Transliteration**
+
+kāṇappukil aṟivu kaikkoṇṭa naṉṉeñcam  
+nāṇappaṭumaṉṟē nām pēcil, māṇi  
+yuruvākik koṇṭulakam nīrēṟṟa cīrāṉ  
+tiruvākam tīṇṭiṟṟuc ceṉṟu.
+
+**English Translation of the Pāsuram**
+
+If we rush to see, would not the good mind that has grasped true knowledge be ashamed? And if we presume to speak, the matter is this: the glorious Lord assumed the form of a young brahmacārin, received the worlds with water of donation, and then his sacred body itself went forth and touched the whole world.
+
+**English Translation of the Commentary**
+
+Why is Āḻvār urging the mind to act in this way? Would it not act in speech by itself? This pāsuram is understood as Āḻvār speaking with his own faculty of speech. Its purpose is to establish that we must not think, "We can immediately see him perfectly; we can completely describe him." We are not independent in either matter. The mind may feel shame at our presumption, but it should not abandon what is appropriate; it must continue doing what is possible.
+
+**Word-by-word gloss.** *māṇi uru āki* - assuming the form of a brahmacārin; *ulakam koṇṭu* - intending and receiving the world; *nīr ēṟṟa* - receiving the water that confirms the gift; *cīrāṉ* - the Lord of excellent qualities; *tiru ākam* - his exalted divine body; *ceṉṟu tīṇṭiṟṟu* - went forth and, without effort from others, touched the world. *nām kāṇappukil pēc il* - if we attempt to see him, and if we attempt to speak of him; *aṟivu kaikkoṇṭa* - having obtained true experiential knowledge concerning him; *nal neñcam* - the good mind; *nāṇappaṭum aṉṟē?* - would it not be ashamed?
+
+At first, seeing Emperumān as a diminutive student, one might think that he had contracted himself precisely so that no one could touch his divine body. But the later history of Trivikrama showed that he accepted the worlds in charity because he himself wished to touch the whole world. Therefore, before we have acquired knowledge adequate to him, to rush forward trying to "touch" and see that body, and before we know his reality fully, to try to speak of him exactly as he is, do not appear proper to the mind; for the mind already knows him in a deeper manner. It judges both our impatience to see and our confidence that we can easily speak him to be unfitting.
+
+Āḻvār therefore says, as it were, to his body and speech: "Do not be ashamed merely because the mind sees your inadequacy. As far as possible, there is no fault in speaking. We said 'we can see him' only to encourage you." In this verse *neñcam* is not a vocative. Further, the phrases "if we set out to see" and "if we speak" do **not** mean that all effort on our part is intrinsically wrong and that only the Lord may act by "taking us up." The older commentary is explicit: what makes the mind ashamed is attempting to see without the requisite knowledge and attempting to speak as though one could state the reality exactly as it is.
+
+Accordingly, this verse cannot be made to mean that the jīva's act of self-directed acceptance (*svagata-svīkāra*) is in every respect forbidden and only Emperumān's act of taking the jīva (*paragata-svīkāra*) is proper. If the jīva's effort itself were improper, the pāsurams that follow could never arise. Even the claim, "It alone befits the self to pray that he himself should come and accept us," would collapse: if only he is to accept, why should we pray? If merely thinking of taking hold of him were itself improper, then because a conscious being cannot remain utterly inactive and must say or do something, this would produce incoherence. One should rather behave with even greater discipline here than in other matters that one recognizes to be improper.
+
+Seeing, speaking, and making an effort toward them are all dependent upon him. Yet one must not conclude that he will accept us even if we refuse to follow the way he himself has shown for seeing him. Otherwise all salutary instruction would be pointless. These matters are made clear at length in the works of Śrī Deśika.
+
+Thus our attempt to see and our attempt to speak are very small acts and succeed only through the grace of the Trivikrama Lord whose body touched all the worlds. Understanding this, one should join with the mind and proceed. Those who perform such activity as a means toward mokṣa must proceed in this very way; and those who, as an end in itself, wish to see him, embrace him, and worship him also receive that experience through this way. Nevertheless, understand that he himself remains the principal means (*pradhānopāya*).
+
+Another syntactic construction is also possible. "If we attempt to see with the eyes, the good mind that has grasped knowledge will be ashamed. But if we speak of how the glorious Lord's divine body went and touched the world when he received it in gift, then it will **not** be ashamed." Hence, for now, speaking is the better course. Or: "If we speak the truth, this is what we must say - the mind would be ashamed if we presumptuously tried to see with the eyes the Lord whose sacred body touched the world." Therefore we should not now rush toward visible sight; having spoken about the eyes that long to see, Āḻvār turns toward continued association with speech, which longs to describe.
+
+Of the two acts mentioned in the preceding verse, speaking and seeing, speaking must come first. Seeing will later be obtained through the gracious glance of the supremely compassionate Trivikrama who measured the world. If one asks, "If we keep passing the time only in speech, will actual vision ever occur?" this verse also answers that. Once the mind has grasped the knowledge required for seeing the Lord who measured the world, that very mind will eventually be ashamed to leave off seeing and remain with mere speech; when the time comes, the mind itself will join with the eyes. There is therefore no need for anxiety.
+
+The depth of Āḻvār's words is difficult to fathom. For this very reason it is truly the **Periya** Tiruvandādi. (20)
+
+---
 </details>
 </details>
 
@@ -5198,6 +6065,42 @@ In the rest of the pAsuram, AzhwAr explains the nature of the divine feet which 
 We will move on to the 22^(nd) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சென்றங்கு வெந்நரகில் சேராமல் காப்பதற்கு  
+இன்றிங்கென் நெஞ்சாலிடுக்குண்ட, அன்றங்குப்  
+பாருருவும் பார்வளைத்த நீருருவும் கண்புதையக்  
+காருருவன் தான் நிமிர்த்த கால்.
+
+**IAST Transliteration**
+
+ceṉṟaṅku vennarakil cērāmal kāppataṟku  
+iṉṟiṅkeṉ neñcāliṭukkuṇṭa, aṉṟaṅkup  
+pāruruvum pārvaḷaitta nīruruvum kaṇputaiyak  
+kāruruvaṉ tāṉ nimirtta kāl.
+
+**English Translation of the Pāsuram**
+
+The feet which that dark-hued Lord stretched forth there on that day, so that the whole form of earth and the waters encircling the earth were hidden from sight, are today, here, compressed within my mind - in order to protect me from going there and entering the blazing hells.
+
+**English Translation of the Commentary**
+
+This answers those who might say, "How can one such as us, who has performed deeds fit to make us fall into burning hells, ever see him?" At the same time it expands the earlier statement that the good mind has "taken hold of knowledge." From this point, several pāsurams describe the removal of undesirable results (*aniṣṭa-nivṛtti*).
+
+**Word-by-word gloss.** *pār uruvum* - the entire earth; *pār vaḷaitta nīr uruvum* - the total mass of ocean that encircles the earth; *kaṇ putaiya* - so that no place remains visible; *kār uruvaṉ tāṉē* - the Lord himself, possessing a dark divine body; *aṉṟu* - at the time when the gods prayed to him; *aṅku* - there, in Mahābali's sacrificial enclosure; *nimirtta kāl* - the sacred feet he stretched out; *aṅku ceṉṟu* - going there, to Yama's realm; *vem narakil* - into the terrible hells; *cērāmāl* - so that I will not enter them; *kāppataṟku* - in order to protect me; *iṉṟu iṅku* - now, here; *eṉ neñcāl* - by my mind; *iṭukku uṇṭa* - have been enclosed and compressed within it.
+
+I had said that my mind has acquired knowledge of the glorious one who received the worlds in charity. The sacred feet raised by him spread so far and wide that the whole terrestrial region of the cosmic egg, including all its uneven terrain, and the waters that surround it were covered and hidden. Those feet, existing in that place and at that time, are now present in this place and at this time, fully contained within my tiny mind, though that mind seems utterly disproportionate to their vast dimensions.
+
+Why has this happened? In order to protect me from falling into the blazing hells, and, by causing me to speak these pāsurams, to protect others through me as well. If he protects from such dreadful results as hell itself, what doubt can there be that he will remove all lesser undesirables?
+
+*Kaṇ putaiya* cannot here mean the familiar expression "to cover the eyes with the hands." It is enough to take *putaiya* in the sense "to be hidden," while *kaṇ* means "place" or "region." This allows the phrase to include not only this earth and the ocean immediately around it but the vast terrestrial sphere of the whole cosmic egg and all the waters occupying and surrounding its regions. Hence *kāl* is to be understood collectively as "feet." Since it is a neuter noun it can serve for singular or plural, and the plural verb *iṭukku uṇṭa* is thereby appropriate. *Uṇṭa* stands for plural *uṇṭaṉa*, a finite form without the expected linking element. (21)
+
+---
+</details>
 </details>
 
 ## २२ काले पॊदत्तियरिन्दु
@@ -5313,6 +6216,48 @@ kaththuvarAm – called out
 
 We will move on to the 23^(rd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+காலே பொதத்திரிந்து கத்துவராம் இனநாள்  
+மாலார் குடி புகுந்தா ரென்மனத்தே, மேலால்  
+தருக்கு மிடம் பாட்டினொடும் வல்வினையார் தாம், வீற்  
+றிருக்குமிடம் காணாதிளைத்து.
+
+**IAST Transliteration**
+
+kālē potattirintu kattuvarām iṉanāḷ  
+mālār kuṭi pukuntā reṉmaṉattē, mēlāl  
+tarukku miṭam pāṭṭiṉoṭum valviṉaiyār tām, vīṟ  
+ṟirukkumiṭam kāṇātiḷaittu.
+
+**English Translation of the Pāsuram**
+
+Now that Māl, the Lord madly in love with me, has entered my very mind and made it his dwelling, my mighty karmas - swollen with the wealth of their former dominance over every good deed - find no place where they can sit enthroned. In these days they will wander until their feet ache and cry out in exhaustion.
+
+**English Translation of the Commentary**
+
+How can we avoid hell while powerful karmas remain that suppress every existing merit, rise ever higher, and torment us? Āḻvār explains.
+
+**Word-by-word gloss.** *mālār* - the Lord possessed of intense infatuated love for me; *eṉ manattē* - in my very mind; *kuṭi pukuntār* - has entered in order to reside there permanently. Therefore *valviṉaiyār tām* - even my mighty karmas; *mēlāl tarukkum* - which rise above good karma, oppress it, and become proud; *iṭampāṭṭiṉoṭum* - together with their wealth and grandeur; *vīṟṟirukkum iṭam kāṇātu* - unable to find a place in which to sit enthroned; *iṉa nāḷ* - in days such as these; *kāl ē pota* - until their feet become sore; *tirintu* - wandering everywhere; *kattuvar* - they will wail aloud; *ām* - certainly so.
+
+The mighty karmas in me are tyrannical kings, and not ordinary ones. Whatever good karma I may have accumulated, they crush it, rise above it, become tremendously arrogant, and sit enthroned in the wealth constituted by their cruel results. But now our Lord, moved by supreme compassion and extraordinary loving attachment, has entered my mind as a permanent resident, never again to depart. Therefore these karmas have gone out searching for another place where they can display themselves with the full magnificence of their wealth.
+
+But if they leave before Emperumān has found and assigned them some other place, where can they enter? They cannot remain in me, yet they cannot enter anywhere else. During these intervening days they wander here and there unable to find a throne, their feet aching, crying and lamenting bitterly. This is certain.
+
+*Ina nāḷ* means "such days," that is, the interval after Emperumān has entered my mind and before I leave my body. Before he entered, these karmas were enthroned in me with ample room. When I cast off the body and enter the *arcirādi-mārga*, Emperumān, seeing what opponents they are, will assign them the destination appropriate to them. Yet they lack the patience to remain powerless until then. They think, "We must display our former greatness; what is the use of existing without anyone even knowing that we are here?" So they wander wherever they can, only to find every door closed.
+
+Taking *ina nāḷ* as *in nāḷ*, "these days," gives the same sense. Some interpret *mēlāl* as "in former days" or as "in the days to come." *Iṭampāṭu* means wealth, magnitude, or spaciousness. "Not finding a place" does not mean no place will ever be allotted; it means that at present none is visible.
+
+One should recall here all that Periyāḻvār says in *Neykkuṭattai* (5.2): "O faded, mighty karmas and diseases, behold a mightier karma for you! Do not enter here, do not enter here; go away and save yourselves without being broken. This is the sacred temple cherished by the Lord who grazes the cattle. Know that you have no foothold here - depart!" and so on.
+
+In reality karmas are insentient. They have no feet, do not wander, and do not cry. But because of the severe sufferings that arise through them, Āḻvār personifies them as powerful persons and speaks in this manner. (22)
+
+---
 </details>
 </details>
 
@@ -5440,6 +6385,42 @@ AzhwAr tells his heart further “Whether he protects us or not, no one can deny
 We will take up the 24^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+இளைப்பாய் இளையாப்பாய் நெஞ்சமே சொன்னேன்  
+இளைக்க நமன்தமர்கள் பற்றி, இளைப்பெய்த  
+நாய்தந்து மோதாமல் நல்குவான் நல் காப்பான்  
+தாய் தந்தையெவ்வுயிர்க்கும் தான்.
+
+**IAST Transliteration**
+
+iḷaippāy iḷaiyāppāy neñcamē coṉṉēṉ  
+iḷaikka namaṉtamarkaḷ paṟṟi, iḷaippeyta  
+nāytantu mōtāmal nalkuvāṉ nal kāppāṉ  
+tāy tantaiyevvuyirkkum tāṉ.
+
+**English Translation of the Pāsuram**
+
+O mind, whether you grow weary or refuse to grow weary, remember what I have already told you. The very one who may graciously prevent Yama's servants from seizing us until we are exhausted and from setting dogs upon us to increase our torment, and who may also refrain from such favor, is himself the mother and father of every living being.
+
+**English Translation of the Commentary**
+
+The powerful karmas, as though addressing Āḻvār's mind, say: "You accuse us of arrogance. Look now at the arrogance in you because you think, 'He has entered me!' We lie hidden without even a visible place to remain, yet you declare that we wander until our feet ache and cry out." Since even in this elevated state freedom from egoism is essential, Āḻvār reflects that even the good mind which has attained knowledge must prevent pride arising from that knowledge. Seeing the mind afraid that Emperumān may punish whatever egoism has appeared, he instructs it.
+
+**Word-by-word gloss.** *neñcamē* - O mind; *iḷaippāy* - you may become weary, wondering what will happen; *iḷaiyāppāy* - or you may not become weary at all; *coṉṉēṉ* - I have already told you; do not forget. Namely: *namaṉ tamarkaḷ* - Yama's attendants; *iḷaikka paṟṟi* - seizing us and weakening us; *iḷaippu eyta* - causing yet further distress; *nāy tantu* - producing dogs for our punishment; *mōtāmāl* - not sending them against us; *nalkuvāṉ* - the one who may show gracious favor; *nal kāppāṉ / nalkāppāṉ* - and the one who may withhold that favor; *tāṉ* - that very Lord; *evvuyirkkum* - for every living being; *tāy tantai* - is mother and father.
+
+There are two common dispositions of the mind in this world. One remembers its faults and becomes exhausted with anxiety: "What will happen to me?" Another boldly disregards everything and refuses to care. When the Lord sees a mind that becomes weary in repentance, he acts like a mother: he shows grace so that Yama's servants do not seize it by the neck and torment it. When he sees a mind that does not become weary at all, he may watch without intervention while they seize it and then inflict additional sufferings, such as setting red dogs, black dogs, and mad dogs upon it; in this he acts like a father intent upon corrective discipline.
+
+Yet for every individual being he is both mother and father. Therefore, O mind, whatever condition you assume, I, the self, cannot abandon my mother and father. You exist for my sake; remain in whatever state is required for my true good. It is best to cast away egoism and related faults. If by some route they nevertheless arise, immediately become weary and repent. But do not imagine that because one who knows incurs greater punishment for deliberate error, Yama's attendants and their dogs must certainly fall upon us.
+
+"I have told you" refers back to pāsuram 5: "You are the mother who bore me; you are the father who caused my birth." In accord with the pair "you may grow weary / you may not grow weary," we have explained the corresponding pair "he may show favor / he may withhold favor." (23)
+
+---
+</details>
 </details>
 
 ## २४ ताने तनित्तोन्ऱल्
@@ -5565,6 +6546,40 @@ Now, through *anvayam* (connection or assertion) he establishes the same fact.
 We will move on to the 25^(th) pAsuram, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தானே தனித்தோன்றல் தன்னளப்பொன்றில்லாதான்  
+தானே பிறர்கட்கும் தற்றோன்றல், தானே  
+இளைக்கிற் பார் கீழ்மேலா மீண்டமைப்பானானால்  
+அளக் கிற்பார் பாரின் மேலார்.
+
+**IAST Transliteration**
+
+tāṉē taṉittōṉṟal taṉṉaḷappoṉṟillātāṉ  
+tāṉē piṟarkaṭkum taṟṟōṉṟal, tāṉē  
+iḷaikkiṟ pār kīḻmēlā mīṇṭamaippāṉāṉāl  
+aḷak kiṟpār pāriṉ mēlār.
+
+**English Translation of the Pāsuram**
+
+He alone shines independently, unique, with nothing equal to him. The very manifestation by which he becomes known to others too arises from him alone. Only when he neglects do people in the world become overturned; and he alone again sets them right and protects them. If so, who upon this earth can measure his greatness?
+
+**English Translation of the Commentary**
+
+One must cling only to him with the attitude: "You may remove my suffering, or you may leave it unremoved; I have no other refuge." If he is not protector, no other can protect; and when he comes forward to protect, no one can prevent it. Āḻvār expands precisely this in saying that the one who grants favor or withholds it is himself mother and father.
+
+**Word-by-word gloss.** *tāṉē* - without dependence upon another cause; *taṉi* - distinct from the entire universe; *tōṉṟal* - his manifestation or existence; *taṉ aḷappu oṉṟu illātāṉ* - one who has nothing equal to himself; *piṟarkaṭkum* - for other sentient beings; *taṉ tōṉṟal-um* - his manifestation to them; *tāṉē* - arises from himself alone; *tāṉ ē iḷaikkil* - only when he neglects or withholds care; *pār kīḻ mēl ām* - the beings of the world are thrown into disorder; *īṇṭu amaippāṉ tāṉē* - and he alone again immediately sets them in order and protects; *āṉāl* - therefore; *pāriṉ mēl ār* - which being on this earth; *aḷakkiṟpār?* - could measure his greatness?
+
+One should recall here Bhaṭṭar's *Śrī Sūkti*: *ananyādhīna-kalyāṇam anya-maṅgala-kāraṇam advandvam* - his auspiciousness depends upon no other, he is the cause of auspiciousness in others, and he is without a peer; and Śrī Deśika's statement: *tvayi rakṣati rakṣakaiḥ kim anyaiḥ? tvayi cārakṣati rakṣakaiḥ kim anyaiḥ?* - "When you protect, what need is there of other protectors? And when you do not protect, what can other protectors do?"
+
+The pāsuram teaches that even if suffering arises at some time, we must remain firm in the confidence that he himself will again gather us up and protect us. For the pleasure of alliteration one may divide the phrase as *īṇṭu* - "here/again." The elders divide it as *mīṇṭu* - "again." Why not simply say "immediately"? Because in some cases he protects after allowing a delay; the wording leaves room for that. (24)
+
+---
+</details>
 </details>
 
 ## २५ आरानु मादानुम्
@@ -5676,6 +6691,42 @@ mARRinEn – removed
 
 Let us take up the 26^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஆரானுமாதானும் செய்ய அகலிடத்தை  
+ஆராய்ந்தது திருத்தலாவதே?, சீரார்  
+மனத் தலைவன் துன்பத்தை மாற்றினேன், வானோர்  
+இனத்தலைவன் கண்ணனால் யான்.
+
+**IAST Transliteration**
+
+ārāṉumātāṉum ceyya akaliṭattai  
+ārāyntatu tiruttalāvatē?, cīrār  
+maṉat talaivaṉ tuṉpattai māṟṟiṉēṉ, vāṉōr  
+iṉattalaivaṉ kaṇṇaṉāl yāṉ.
+
+**English Translation of the Pāsuram**
+
+Let anyone do whatever he may. Can I range over this vast earth, investigate everyone, and correct each person's conduct? I, for my part, have removed the severe distress that lay in my excellent mind - through Kṛṣṇa, the one who is leader of the host of the heavenly eternals.
+
+**English Translation of the Commentary**
+
+Having firmly concluded, "Who on earth can measure him?" Āḻvār's mind became settled. One may ask whether everyone in the world can attain such clarity. Āḻvār sees that some people delight in speaking in ways that diminish the Lord's greatness and reflects: "Why should we lose our own experience by trying to correct all of them? They fall under the statement 'when he neglects, the world is overturned'; perhaps the promise 'he will again set them right' will one day operate in their case through Emperumān himself." Rejoicing that his own mind has become settled, he speaks this verse.
+
+**Word-by-word gloss.** *ārāṉum* - whoever may have been born in a condition in which discrimination is possible; *ātāṉum* - whatever act may contradict the excellence of the true human goal; *ceyya* - let them do it if they will; *akal iṭattai* - the whole broad earth; *ārāyntu* - descending into inquiry about who is what; *atu tiruttal āvatē?* - can I really correct each person's particular conduct? *yāṉ* - I, though living among such people; *cīr ār manattu* - in my already knowledge-bearing good mind; *talai-vaṉ tuṉpattai* - the severe sorrow born of fear that some trace of egoism might arise; *vāṉōr iṉam talaivaṉ* - the leader of the assembly of the Nitya-sūris; *kaṇṇaṉāl* - through him who incarnated as Kṛṣṇa; *māṟṟiṉēṉ* - I removed it.
+
+Emperumān, wishing to set the world in order, has commanded me to compose poetry. That task is not easy. Many are outright nāstikas. Many who are āstikas nevertheless do not accept the authority of the Veda. Among those who accept it, many grasp *tattva*, *hita*, and *puruṣārtha* incorrectly. Even among those who understand these correctly, many remain wholly absorbed in this-worldly concerns. Many seek otherworldly fruits mediated by other deities; some even ask our own Lord, the leader of the eternal host, to grant them those lesser fruits. Can correcting all such people be easy?
+
+If I compose poetry in Tamil, will that alone transform the conduct of every inhabitant of this broad earth spread among many languages? Therefore, though born in the excellent human birth, let people do whatever they choose. If correcting them is possible, who would object to it? But our immediate cause for joy is this: through the compassion of Hṛṣīkeśa, who wished to join us with the host of the eternals, incarnated as Kṛṣṇa, and became supremely accessible and gracious, I have now removed the distress that remained in my own mind despite its prior acquisition of knowledge because that knowledge had not yet become fully settled.
+
+*Ceyya* here functions as a finite verbal expression in the sense "let them do." (25)
+
+---
 </details>
 </details>
 
@@ -5812,6 +6863,46 @@ When asked whether he had anything in his hand to achieve this, AzhwAr says . . 
 Let us move on to the 27^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+யானுமென்நெஞ்சு மிசைந்தொழிந்தோம், வல்வினையைக்  
+கானும் மலையும் புகக்கடிவான், தானோர்  
+இருளன்ன மாமேனி யெம்மிறையார் தந்த  
+அருளென்னும் தண்டாலடித்து.
+
+**IAST Transliteration**
+
+yāṉumeṉneñcu micaintoḻintōm, valviṉaiyaik  
+kāṉum malaiyum pukakkaṭivāṉ, tāṉōr  
+iruḷaṉṉa māmēṉi yemmiṟaiyār tanta  
+aruḷeṉṉum taṇṭālaṭittu.
+
+**English Translation of the Pāsuram**
+
+My mind and I have now fully agreed: with the staff called grace, given by our Lord whose great body is like peerless darkness itself, we shall beat the mighty karmas and drive them away until they flee into forests and mountains.
+
+**English Translation of the Commentary**
+
+Āḻvār expands the earlier phrase "I, through Kṛṣṇa" and rejoices both in driving away karmas and in the fact that, though the world at large may not agree, he himself has come into agreement with his mind.
+
+**Word-by-word gloss.** *ōr iruḷ tāṉ aṉṉa* - like unique darkness itself, so that one might say "this is darkness incarnate"; *mā mēṉi* - possessing an exalted dark form; *em iṟaiyār* - our Master; *tanta aruḷ eṉṉum taṇṭāl* - by the staff called compassion that he has bestowed; *valviṉaiyai* - all the powerful evil karmas; *aṭittu* - striking them; *kāṉum malaiyum* - into forests and mountains; *puka kaṭivāṉ* - in order to drive them there; *yāṉum eṉ neñcum* - I and my mind; *icaintu oḻintōm* - have become thoroughly willing and united in resolve.
+
+These mighty karmas not only disturb life in this city of the body, which is the "city of Brahman," but threaten the very life of the self. We have therefore agreed that there is nothing for it but to take up a staff and beat them, driving them away. The Lord, whose incomparable dark body entered the cave of the heart without our even knowing he was coming, supplied us with a staff that one would not ordinarily recognize as a staff at all - namely his compassion. If they are beaten and chased with that, they will no longer be able to remain in town or village; they must flee into forests and mountains and perish there.
+
+The mention of forests and mountains also carries the wish that these karmas should reach places where karmas even more dreadful than themselves are due to bear fruit, and there too suffer without obtaining their own intended results. *Kaṭital* means removal or driving away; the suffix *-vāṉ* gives the sense "for the purpose of driving away."
+
+In the preceding pāsuram Āḻvār said "I removed [the distress] through Kṛṣṇa," indicating that his own agency in the act of removal is dependent upon Kṛṣṇa. Here also, although "striking" and "driving away" are acts performed by Āḻvār, he says they are done "with the staff of grace given by the Lord," identifying the Lord's grace as the instrument. Once he has said "given by the Lord," the pāsuram does not directly make the Lord the grammatical agent of the striking. And because it says "with the staff" rather than "the staff struck," the staff itself is not the agent either. The sense is that Āḻvār, taking the staff supplied by the Lord, performs the striking.
+
+By representing grace as a staff, the verse implies a conscious agent distinct from that instrument; by saying the Lord gave it, it indicates that the recipient is the one who wields it. Therefore this pāsuram does not deny agency to Āḻvār. Merely stating agency does not mean that the agency arose independently; that point is the same here as in the preceding pāsuram. Kṛṣṇa's primacy was already established there. Here it is further clarified that he is primary specifically as one qualified by compassion.
+
+Whether that grace is *sahetuka* or *nirhetuka* must be understood from the relevant scriptural authorities. What may be taken here is that whatever small thing we do is at most the pretext (*vyāja*) occasioning the manifestation of his compassion, not the principal cause of the result. (26)
+
+---
+</details>
 </details>
 ## २७ अडियाल् पडिकडन्द
 
@@ -5931,6 +7022,60 @@ The verse can be rearranged to read *nediyAy seRi kazhalgaL thAL nimirththuch ch
 We will take up the 28^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அடியால் படி கடந்த முத்தோ, அதன்றேல்  
+முடியால் விசும்பளந்த முத்தோ, நெடியாய்  
+செறிகழல்கள் (கொள்)தாள் நிமிர்த்துச் சென்றுலகமெல்லாம்  
+அறிகிலமால் நீயளந்தவன்று.
+
+**IAST Transliteration**
+
+aṭiyāl paṭi kaṭanta muttō, ataṉṟēl  
+muṭiyāl vicumpaḷanta muttō, neṭiyāy  
+ceṟikaḻalkaḷ (koḷ)tāḷ nimirttuc ceṉṟulakamellām  
+aṟikilamāl nīyaḷantavaṉṟu.
+
+**English Translation of the Pāsuram**
+
+O Tall One! When you stretched forth your ankleted feet and went on to measure all the worlds, we cannot tell what that radiance-delight of yours was: was it the joy with which your feet crossed and measured the earth? Or, if not that, the joy with which your crowned head spanned the heavens?
+
+**English Translation of the Commentary**
+
+Seeing the delight that arose in Emperumān when Āḻvār and his mind became united in resolve, Āḻvār remembers and describes the joy of the Trivikrama incarnation.
+
+**Word-by-word gloss.** *neḍiyāy!* - O exalted, tall Lord; *ceṟi kaḻal koḷ tāḷ* - the sacred feet adorned with closely fitting anklets; *nimirttu ceṉṟu* - stretching and spreading them everywhere; *ulakam ellām* - all the worlds; *nī aḷanta aṉṟu* - when you measured them; *māl* - the radiance, exhilaration, or delight that arose in you; *aṭiyāl paṭi kaṭanta* - from crossing and measuring the cosmic earth with your foot; *muttō?* - was it that joy? *atu aṉṟēl* - if it was not that joy; *muṭiyāl* - with your crowned head; *vicumpu aḷanta* - pervading and measuring the upper regions; *muttō?* - was it that joy? *aṟikilam* - we cannot know.
+
+It is not immediately obvious what the repeated word *muttu* refers to. A sentence cannot normally stand with only a predicate and no stated subject, and there seems to be no prior mention of pearls (*muttu*) either. The elders therefore explain it in three ways.
+
+**First explanation.** *Muttu* is taken as a Tamilized form of the Sanskrit *mugdha*. Though *maugdhya* can mean simplicity or enchantment, *mugdha* is also well established in the sense "beautiful, charming." The meaning then becomes: "Was it the beauty with which you measured the earth by your feet, or the beauty with which you measured the heavens by your head?"
+
+**Second explanation.** Because the apparent subject corresponding to this predicate is absent in the verse, some abandon that construction and instead take *kaṭanta* and *aḷanta* as finite verbs - "they crossed," "they measured" - while *muttu* means actual pearls in the plural. Thus: "Was it the pearls in the closely fitting anklets that measured the earth by the feet, and the pearls in the crown - as in the phrase 'the white-pearl head-ornament' from *Tiruviruttam* 50 - that measured the heavens?" The point is descriptive hyperbole. If one says that neither the foot nor the head did the measuring, but the pearls upon them were themselves so vast as to measure the worlds, how immense must the feet and head of the Tall One have been! In this explanation the interrogative *-ō* in *muttō* expresses doubt such as "did the foot measure, or did some other jewel there, pearl-like, measure?" But *atu aṉṟēl*, "if not that," sits somewhat awkwardly with this interpretation.
+
+**Third explanation.** Therefore another interpretation takes *muttu* from the Sanskrit root/noun *mud*, joy: *mud prītiḥ pramodo harṣaḥ* - joy, pleasure, exhilaration. One must supply a subject: "the exhilaration that is now running through you." The sense becomes: when I said, "My mind and I have become united; with the staff called the grace given by the Lord we shall beat the karmas," the joy that arose in you - is it comparable to the joy with which your feet crossed the earth, or to the joy with which your head measured the heavens? The exclamatory particle *āl* indicates Āḻvār's amazement: merely hearing this small declaration from us, you experienced such enormous delight!
+
+At *aṟikilam āl*, one may divide as *aṟikilam, māl* and take *māl* to mean splendor or radiance. Then, following the first explanation: "We do not know whether the splendor that arose in you when you measured all the worlds was the beauty of crossing the earth or the beauty of measuring the heavens." Or one may make *māl* itself the present radiance running through him: "Is this present radiance the joyous splendor produced then by measuring the earth with your foot, or, if not, the splendor produced by measuring heaven with your head?"
+
+One can also avoid making the present radiance explicit in the verse and simply say: "When you measured all the worlds, we do not know whether the splendor that arose in you came from measuring the earth with your feet or the heavens with your head." This is essentially the padavurai explanation above. How then is this pāsuram connected with the previous one? It can be connected in a manner akin to the elders' first explanation: in the previous pāsuram Āḻvār described the Lord as having a body like peerless darkness; now, absorbed in the splendor of that great body, he continues his description.
+
+Alternatively, when Āḻvār says, "My mind and I have become united," he sees the delight that arises in Emperumān and rejoices in it. He then examines whether that joy is to be considered greater than, or equal to, the joy of the Trivikrama incarnation. The thought is this. When you asked for three paces of land and then obtained the entire earth with a single step, and with two steps measured the entire terrestrial sphere of the cosmic egg, you must have experienced great delight. If the complexion you displayed then was caused by that joy, the radiance you now display is greater still.
+
+Perhaps your joy in Trivikrama came from giving every being contact with your sacred feet and declaring, as it were, "Whatever good acts you perform, I receive them at my feet." That would be joy arising from ordinary devotees. But there is a higher delight expressed by the traditional Sanskrit verse: **"Whatever acts are performed by those whose understanding is fixed in exclusive devotion, all of them the Lord himself receives upon his head."** In your dependence upon such devotees, you bow and accept their acts with your head. The delight you now experience because of my exclusive orientation is of this latter kind. Therefore the joy with which, in the Trivikrama incarnation, your crown measured the heavens may perhaps be taken as comparable to your present joy.
+
+Why, when only the foot had to do the measuring, did you enlarge not merely the foot but the whole divine body, so that your head too reached the heavens? When Kṛṣṇa killed the horse-demon Keśin, he enlarged only the sacred arm inserted into its mouth. You could similarly have enlarged only the foot for measuring. Instead the whole body grew. One reason is that, when measuring before the eyes of all, the body bearing that enormous foot had to appear proportionately beautiful. Another is surely your joy in indicating, "I receive upon my very head the acts of those who possess divine disposition in an exceptional degree." Thus the head-measuring may, in one way, be compared with the present delight.
+
+Yet we do not even know what exactly produced your joy on that earlier occasion. Only after knowing its cause could we investigate whether anything there is truly comparable to this present joy. Therefore the deeper conclusion is that we really know nothing at all that equals it. The words *atu aṉṟēl*, "if not that," are accommodated in this explanation as well.
+
+One can move away altogether from asking whether the earlier joy is equal to the present one and say instead: the radiance now present in you **is itself** the joy with which you then crossed the earth. After all, was not your measuring of the worlds undertaken in order somehow to gain me? Or again, the present radiance is itself the joy with which your head then measured heaven, because the very purpose for which the head measured then is now being fulfilled through the acts I perform as a *paramaikāntin*. The idea that Emperumān's incarnations and hardships are undertaken in order to obtain Āḻvār himself is repeatedly found in the *Tiruvāymoḻi* commentaries and elsewhere.
+
+The reading is commonly *ceṟi kaḻalkaḷ tāḷ*. Some ask whether *ceṟi kaḻal tāḷkaḷ* would be more natural. It is possible to say that each sacred foot bears several heroic anklets, but then the compound *ceṟi kaḻal tāḷ* itself is sufficient; why introduce a plural that creates difficulty? Therefore some accept as preferable the old reading *ceṟi kaḻal koḷ tāḷ* - "feet bearing closely fitting anklets." (27)
+
+---
+</details>
 </details>
 
 ## २८ अन्ऱे नम्
@@ -6049,6 +7194,42 @@ When AzhwAr said in the 26^(th) pAsuram that he and his heart are now in harmony
 
 We will move on to the 29^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அன்றே நம் கண் காணு மாழியான், காருருவம்  
+இன்றே நாம் காணாதிருப்பதுவும், என்றேனும்  
+கட்கண்ணால் காணாதவவ்வுருவை நெஞ்சென்னும் உட்கண்ணேல் காணுமுணர்ந்து.
+
+**IAST Transliteration**
+
+aṉṟē nam kaṇ kāṇu māḻiyāṉ, kāruruvam  
+iṉṟē nām kāṇātiruppatuvum, eṉṟēṉum  
+kaṭkaṇṇāl kāṇātavavvuruvai neñceṉṉum uṭkaṇṇēl kāṇumuṇarntu.
+
+**English Translation of the Pāsuram**
+
+The very moment the inner eye called the mind, through true contemplation, beholds that form which the eye that is merely called "eye" can never by itself behold, then our external eye too will see the dark form of the discus-bearing Lord. Our present condition of "not seeing" lasts only until that day - not beyond it.
+
+**English Translation of the Commentary**
+
+In pāsuram 19 Āḻvār said, "We too shall see the one who protected them - you will see." The intervening pāsurams answered questions arising from that statement. He now explains when the promised "we shall see" will occur.
+
+**Word-by-word gloss.** *eṉṟēṉum* - at any time at all; *kaṇ kaṇṇāl kāṇāta* - not seen by the external organ that merely bears the name "eye"; *av uruvai* - that divine form; *neñcu eṉṉum* - that which is called mind; *uḷ kaṇ* - the inner eye; *uṇarntu kāṇumēl* - if through contemplation it obtains direct realization in meditation; *aṉṟē* - in that very moment; *nam kaṇ* - our external eye too; *āḻiyāṉ* - the Lord bearing the sacred discus; *kār uruvam* - his dark divine body; *kāṇum* - will see. *nām kāṇātu iruppatu-um* - the scriptural condition that "we do not / cannot see"; *iṉṟē* - lasts only up to that point, not afterward.
+
+Because *kār uruvam* explicitly describes blackness, it is clear that the subject is the divine body and not the essential nature of the Supreme Self. Likewise, in the third line the demonstrative "that form" naturally points back to this bodily form. Therefore the verse says nothing here about direct cognition of the bare *paramātma-svarūpa*. The Āḻvārs are, for the most part, absorbed in meditation on his divine form.
+
+Accordingly, the verse cannot mean: "Only after the inner eye has seen the essential nature of the Supreme Self will the external eye be able to see the divine auspicious body." Dhruva and others saw the divine body even without first seeing the intrinsic nature of the self; and the Gītā teaches meditation upon the Lord's form even prior to jñāna-yoga.
+
+Emperumān's divine form itself is not ordinarily visible to the physical eye, as indicated by statements such as, "His form does not stand within ordinary sight; no one sees him with the eye." The external eye does not apprehend the form's true mode of being. Even seeing incarnation-forms is not necessarily seeing them as they truly are. If so, how can one see a divine form that is not physically standing before one? It can be seen when one receives a divine eye (*divya-cakṣus*) through Emperumān's grace.
+
+Ordinarily, by hearing and reflecting upon the truth, and then attaining meditative direct realization (*dhyāna-rūpa sākṣātkāra*) of that form, the external eye too, assisted by the power born of yoga, can see the divine form even if it is very far away or hidden from ordinary sight. Philosophers such as the Tārkikas also admit that persons endowed with yogic power can apprehend objects not only through the mind but even through transformed external senses. Therefore, if mental direct realization is obtained first, physical vision will follow. This is why Āḻvār earlier said, "We shall see - you will see." (28)
+
+---
 </details>
 </details>
 
@@ -6179,6 +7360,38 @@ In the previous pAsuram, AzhwAr had lamented “*inRE nAm kANAdhiruppadhuvum*”
 We will move on to the 30^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+உணர வொருவர்க்கெளியனே செவ்வே இணரும் துழாயலங்கலெந்தை, உணரத்  
+தனக்கெளியரெவ்வளவர் அவ்வளவனானால் எனக்கெளியன் எம்பெருமான் இங்கு.
+
+**IAST Transliteration**
+
+uṇara voruvarkkeḷiyaṉē cevvē iṇarum tuḻāyalaṅkalentai, uṇarat  
+taṉakkeḷiyarevvaḷavar avvaḷavaṉāṉāl eṉakkeḷiyaṉ emperumāṉ iṅku.
+
+**English Translation of the Pāsuram**
+
+Can our Father, adorned with a flourishing garland of tulasī, really be easy for anyone to know perfectly? Yet if Emperumān makes himself available only to the extent that those who belong to him are capable of knowing him, then here, even in this world and in this condition, he is easy for me too.
+
+**English Translation of the Commentary**
+
+One might ask: "Even you, who received from him knowledge free of delusion, do not see the Lord?" Āḻvār answers.
+
+**Word-by-word gloss.** *iṇarum tuḻāy* - flourishing, blossoming sacred tulasī; *alaṅkal entai* - our Father adorned with its garland; *oruvarukku* - for anyone whatever; *cevvē uṇara eḷiyaṉē?* - is he really easy to know fully and exactly? *taṉakku eḷiyar* - those who are subordinate to him; *uṇara evvaḷavar* - to whatever extent they possess capacity to know him; *emperumāṉum* - the Supreme Lord; *avvaḷavaṉ āṉāl* - if he presents himself only to that corresponding extent; *iṅku* - here in this world and condition; *eṉakku eḷiyaṉ* - then he is knowable to me as well.
+
+The single word *cevvē*, "exactly, completely," already indicates that no one can fully know him, though each may know something. By saying "flourishing tulasī" Āḻvār expresses both the Lord's incomparable majesty and his enjoyability. *Iṇartal* means flourishing densely with shoots and flowers. The thought is that tulasī grows more splendidly merely by touching the Lord's divine body than it could in its own soil. When garlands are worn by other gods they merely do not fade; when Emperumān wears one, the elders say, it actually grows there more vigorously than on the earth.
+
+The latter lines permit two explanations. First: all these persons are limited beings and cannot truly know Emperumān. If he were only as great as the measure of their ability to know, then even I could know him. Since that is absurd, who can claim fully to know him? On this reading *eṉakku eḷiyaṉ* means "he would be easy for me [too]."
+
+Second: seeing the measure of devotion that these lowly and dependent persons place in him, he grants an experience of himself precisely corresponding to that measure. Therefore I too am continually experiencing him in accordance with the measure proper to me. On this latter construction one mentally supplies "even so" at the beginning of the third line, and takes *āṉāl* in the sense "therefore." "The easy one becomes easy" means that he makes himself accessible according to the devotee's capacity. (29)
+
+---
+</details>
 </details>
 
 ## ३० इङ्गॆल्लै पण्डुपोल्
@@ -6303,6 +7516,42 @@ The essence of this pAsuram is that sins will be removed if one meditates on emp
 We will take up the 31^(st) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+இங்கில்லை பண்டுபோல் வீற்றிருத்தல், என்னுடைய  
+செங்கண்மால் சீர்க்கும் சிறிதுள்ளம், அங்கே  
+மடியடக்கி நிற்பதனில் வல்வினையார் தாம், மீண்டு அடியெடுப்பதன்றோ அழகு.
+
+**IAST Transliteration**
+
+iṅkillai paṇṭupōl vīṟṟiruttal, eṉṉuṭaiya  
+ceṅkaṇmāl cīrkkum ciṟituḷḷam, aṅkē  
+maṭiyaṭakki niṟpataṉil valviṉaiyār tām, mīṇṭu aṭiyeṭuppataṉṟō aḻaku.
+
+**English Translation of the Pāsuram**
+
+There is no longer room here for sitting enthroned as in former days. My mind is too small even for the glory of my red-eyed Māl, who is madly attached to me. Mighty karmas, rather than standing here cramped with their garments tucked in, would do better to turn away and take their steps at once toward the place where they must go.
+
+**English Translation of the Commentary**
+
+Seeing that the inner eye called the mind has entered upon vision, Āḻvār says, with the tenderheartedness proper to him: "There is no longer any place here for karmas. Rather than remain pointlessly and be beaten with the staff, it would be more dignified for them to withdraw on their own."
+
+**Word-by-word gloss.** *eṉṉuṭaiya ceṅkaṇ Māl* - the red-lotus-eyed Lord dear to me, who is himself madly attached to me; *cīrkkum* - even for his greatness; *eṉṉuṭaiya uḷḷam* - my mind; *ciṟitu* - is too small. Therefore, for the karmas, *iṅku* - in this mind; *paṇṭu pōl* - as formerly; *vīṟṟiruttal illai* - there is no possibility of sitting proudly enthroned. Therefore *valviṉaiyār tām* - the karmas waiting to give their results; *maṭi aṭakki* - even with their garments tucked in and themselves compressed; *niṟpataṉil* - rather than stand here; *aṅkē / mīṇṭu* - to the place to which they must go, turning away from here; *aṭi eṭuppatu aṉṟō* - is it not better to take up their feet and depart; *aḻaku* - that is what would be graceful and proper.
+
+"Even for his greatness" recalls Periyāḻvār's expression: "Together with his serpent couch, the beautiful Milk Ocean, the lotus-born Lady, and himself, he came and entered the inner chambers." The mind is already too small even to accommodate him together with his attendants and splendors. Some take *cīr* specifically as his auspicious qualities. The particle *-um* conveys: if there is not even enough room for the beloved object, how could there be room for an undesirable one?
+
+If *aṅkē* is explained as "in the place where they formerly sat enthroned," it would merely refer again to the mind already designated by "here." Better is to understand it as "to the place where they are to go," joining it with "take a step toward that very place."
+
+What does "tucking in the garment" mean? Because there is no spacious room to spread the thighs, the karmas cannot sit enthroned. They stand up, contracting themselves so as not to fall upon those nearby. At the same time, fearing that red-eyed Māl and his attendants will resent even their standing close, they do not let their clothing flare outward; they gather it between the thighs and shrink the whole body in fear.
+
+*Mīṇṭu* means turning away from this place. If divided instead as *īṇṭu*, the sense "quickly, immediately" is more fitting than "from this place." (30)
+
+---
+</details>
 </details>
 
 ## ३१ अऴहु मऱॆवोमाय्
@@ -6415,6 +7664,46 @@ AzhwAr explains next as to for whom we are carrying out service.
 
 We will go on to the 32^(nd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அழகு மறிவோமாய் வல்வினையைத் தீர்ப்பான்  
+நிழலுமடிதாறுமானோம, சுழலக்  
+குடங் கடலை மீதெடுத்துக் கொண்டாடி, அன்று அத் தடங்கடலை மேயார் தமக்கு.
+
+**IAST Transliteration**
+
+aḻaku maṟivōmāy valviṉaiyait tīrppāṉ  
+niḻalumaṭitāṟumāṉōma, cuḻalak  
+kuṭaṅ kaṭalai mīteṭuttuk koṇṭāṭi, aṉṟu at taṭaṅkaṭalai mēyār tamakku.
+
+**English Translation of the Pāsuram**
+
+Seeking to remove our mighty karmas, we came to know his beauty; and thereby we became both his shadow and the sandals at his feet - for him who once, taking pots and balancing them high upon his head so that they spun as he danced, performed the pot-dance, and who dwells in that vast Milk Ocean.
+
+**English Translation of the Commentary**
+
+If we strive to behold within the mind Śriyaḥpati, who is endowed with divine qualities and a divine auspicious form, merely for the removal of powerful karma, then along with the removal of the undesirable there comes, as its natural culmination, the attainment of the desired good. Therefore we may remain dependent upon him and receive that attainment.
+
+**Word-by-word gloss.** *valviṉaiyai* - karmas that must necessarily yield their fruit; *tīrppāṉ* - for the purpose of removing them; *aḻagum aṟivōmāy* - becoming knowers of him and of his beauty; *aṉṟu* - in the Kṛṣṇa incarnation; *kuṭaṅkaḷ eṭuttu* - taking many clay pots; *talā mītu koṇṭu* - arranging them in rows upon head, shoulders, and hands; *cuḻala āṭi* - dancing so that they all turn without falling; *at taṭaṅkaṭal mēyār tamakku* - for him who resides in that vast Milk Ocean; *niḻalum* - as his bodily shadow; *aṭi-tāṟum* - as sandals fitting the measure of his sacred feet; *āṉōm* - we came to be.
+
+Our initial intention was the removal of undesirable results: even karmas that cannot be removed by expiations and must otherwise be exhausted only by undergoing their fruit. We meditate on him for this *aniṣṭa-nivṛtti*. But the attainment of the desired good (*iṣṭa-prāpti*) is naturally bound up with that and arrives of itself.
+
+To "know him" does not mean knowing an attributeless Brahman. One must know him together with his beauty. "Beauty" can mean his exalted auspicious qualities, or the beauty of his divine body. On the latter understanding, once the form filled with beauty, grace, and loveliness is known, the extraordinary auspicious qualities that support and befit that all-powerful divine form become manifest through it as well.
+
+What is "his beauty" here? He is the one who, resolved upon protecting all, lies upon the Milk Ocean; and near to us he took the Kṛṣṇa incarnation, mixed freely with the cowherds, and himself performed the pot-dance that they loved to celebrate. Some, for the sake of the present context, take "beauty" also in the sense of an *upāya*, a means.
+
+By knowing him, not only were our karmas destroyed: we became his shadow and the sandals at his feet. Like a shadow, we attained supreme likeness (*parama-sāmya*) to him - standing when he stands, going wherever he goes, sitting when he sits, and so forth. Yet having attained supreme likeness we did not become independent; we also became his *aṭi-tāṟu*, the footwear at his feet. *Tāṟu* means measure, so *aṭi-tāṟu* means something measured to his feet - sandals. We became those upon whom he places his feet and who thereby perform every form of service.
+
+At *kuṭaṅkaṭalai* one may divide as "pots" and "head": dancing with pots set upon the head. *Koṇṭāṭi* means dancing with the pots. Can one say "he who, having danced, dwells in the Ocean," when he already dwelt there before the dance? Yes, because after completing the activities of the Kṛṣṇa incarnation he returned there. Though *āṭi* could be taken as an agentive form, there is no defect in treating it as an absolutive: "for him who rests in the Milk Ocean after the perspiration of the pot-dance has passed."
+
+The older commentary appears at this point to have read *maṉṟil* in place of *aṉṟu at*. *Maṉṟu* means assembly: either the gathering of cowherds, or the great assembly of gods and ṛṣis who had gathered to behold the dance. One could also construe: "for him who dwelt in the vast Ocean and then came here and danced with pots upon his head." Yet the wording chosen indicates that there exists another stable realm in which service to him can be performed. The phrase "for him who dwells in the vast Ocean" can itself gesture further upward toward the eternal realm. (31)
+
+---
 </details>
 </details>
 
@@ -6544,6 +7833,44 @@ Where have we seen this behaviour in emperumAn?
 We will take up the 32^(nd) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தமக்கடிமை வேண்டுவார் தாமோதரனார் தமக்கு, அடிமை செய்யென்றால் செய்யாது, எமக்கென்று  
+தாம் செய்யும் தீவினைக்கே தாழ்வுறுவர் நெஞ்சினார்,  
+யாம் செய்வது இவ்விடத்திங்கு யாது.
+
+**IAST Transliteration**
+
+tamakkaṭimai vēṇṭuvār tāmōtaraṉār tamakku, aṭimai ceyyeṉṟāl ceyyātu, emakkeṉṟu  
+tām ceyyum tīviṉaikkē tāḻvuṟuvar neñciṉār,  
+yām ceyvatu ivviṭattiṅku yātu.
+
+**English Translation of the Pāsuram**
+
+Even if we tell the mind, "Serve Dāmodara, who desires that beings be servants of himself," it refuses to serve him. Thinking "I exist for myself," it becomes subject instead to the very evil karmas it performs for itself. In this place, in this world of *prakṛti*, what good can we possibly do?
+
+**English Translation of the Commentary**
+
+If, after knowing Emperumān's beauty, one asks why Āḻvār seeks service in another place by saying "for him who dwells in the vast Ocean," rather than simply wishing to serve him here, he answers: "In this place the service we seek cannot be carried out without obstruction. First of all, there is no guarantee that even this mind will remain as it now is."
+
+**Word-by-word gloss.** *tamakku* - for himself, or directed toward himself; *aṭimai vēṇṭuvār* - he who desires the condition of servitude; *Dāmodaraṉār tamakku* - toward Śrī Kṛṣṇa, the Supreme Self, Dāmodara; *aṭimai cey* - "O mind, perform servitude"; *eṉṟāl* - even if so instructed; *neñciṉār* - our mind; *ceyyātu* - may refuse; *emakku eṉṟu* - thinking "for myself," imagining itself independent; *tām ceyyum* - performed by itself; *tīviṉaikkē* - to cruel sins; *tāḻvu uṟuvar* - it becomes subordinate. *iṅku* - in this state; *ivviṭattu* - in this realm of *prakṛti*; *yām yātu ceyvatu?* - what can we do here? We cannot reliably accomplish the good.
+
+Because Emperumān is the universal *śeṣin*, he desires that all beings, like the Nitya-sūris, live absorbed in service directed to him. Yet when he sees someone who desires to become his servant, the greatness of his affection for dependents (*āśrita-vātsalya*) makes **him** desire to become that devotee's servant. Anyone who understands how he lay bound and yearning under Yaśodā's churning-rope can easily recognize how far his own servitude to devotees extends.
+
+Though he is so noble and the supreme Master, he is a Great Person who himself values servitude. Should not we therefore serve him and rejoice in his qualities? One cannot guarantee that the mind will agree. It may arise in the spirit of "You are mine; I am my own" and attempt to exist independently for itself. Then its servitude to the Supreme Self disappears, karmas become its rulers, and it falls under their domination.
+
+What can we do, in this condition and in this realm of *prakṛti*, whose very causes are sufficient to bring us to such a low state? Only after attaining the condition described by "whose desires are true, whose resolves are true" (*satyakāmaḥ satyasaṅkalpaḥ*) can one perform faultless service, together with him, for all endless time. That is naturally obtained there, in the transcendent realm. This world, as far as it extends, is a place that continually inserts obstacles into service.
+
+It is unnecessary to suppose that Āḻvār's own mind has now actually turned away from experience of Emperumān. As indicated in the avatārikai, he is describing the ordinary nature of mind and the senses in the world.
+
+*Emakku* can mean "for itself," referring to the mind; alternatively, Āḻvār may include himself in the plural "for us." *Neñciṉār* is an honorific-looking form used ironically for the mind because, like the five senses in the expression "the five torment the self with petty pleasures until the life is bewildered," it refuses to remain subordinate and causes suffering. In *iṅkiyātu*, the vowel changes under the influence of the following *y*. (32)
+
+---
+</details>
 </details>
 
 ## ३३ यादानुमॊन्ऱऱियिल् तन्नु
@@ -6661,6 +7988,40 @@ Would emperumAn be happy if the chEthana offers something which is not his, but 
 
 We will take up the 34^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+யாதானுமொன்றறியில் தன்னுகக்கில், என்கொலோ யாதானும் நேர்ந்தணுகாவாறுதான், யாதானும்  
+தேறுமா செய்யா வசுரர்களை, நேமியால் பாறுபாறாக்கினான் பால்.
+
+**IAST Transliteration**
+
+yātāṉumoṉṟaṟiyil taṉṉukakkil, eṉkolō yātāṉum nērntaṇukāvāṟutāṉ, yātāṉum  
+tēṟumā ceyyā vacurarkaḷai, nēmiyāl pāṟupāṟākkiṉāṉ pāl.
+
+**English Translation of the Pāsuram**
+
+Even a little knowledge of him gives delight to oneself. Why then should one fail to acquire at least some fitness and approach the Lord who, with his discus, cut into pieces the Asuras who would do nothing at all by which they might rise and be saved?
+
+**English Translation of the Commentary**
+
+Even a small measure of servitude to Emperumān produces only bliss; therefore a conscious being should never abandon it. At the same time Āḻvār indicates the suffering that comes from becoming subordinate to evil karma.
+
+**Word-by-word gloss.** *yātāṉum tēṟum ā ceyyā asurarkaḷai* - the Asuras who did nothing whatsoever that could cause them to rise or recover; *nēmiyāl* - with his sacred discus; *pāṟu pāṟu ākkiṉāṉ pāl* - toward the Lord who cut them to pieces; *yātāṉum oṉṟu aṟiyil* - if even a little knowledge concerning him is obtained; *taṉ ukakkil* - it brings delight to oneself; *yātāṉum nērntu* - becoming qualified to at least some small extent; *aṇukā āṟutāṉ* - the condition of not approaching him; *eṉkolō* - why should that be?
+
+Set aside the question of going to another realm in order to perform service perfectly. Even in this world, knowing him a little produces astonishing joy. When that is so, how can it be reasonable not to gain at least some small fitness and approach him?
+
+What do people do instead of approaching? The opening words can also be read with that question in mind. They learn some material object or rejoice in it; or they enter another experience and "delight themselves" in enjoyment of their own self. They become qualified for some unrelated activity, descend into it, and thereby ruin themselves, rather than approaching him. At the very least they could approach him so that he might remove the obstacles that produce this condition. Without him no one truly recovers.
+
+Even for those in bad condition, an unknown meritorious act (*ajñāta-sukṛta*) or an accidental meritorious act (*yadṛcchā-sukṛta*) can begin the process of restoration. But if no such good at all exists and they become full Asuras, there is not merely absence of desired attainment; there is positive attainment of the undesirable. The worldly sovereignty they seek turns them into complete Asuras and makes them proper objects of his punitive suppression.
+
+On the other hand, even a small good is gradually favorable, as in "Even a little of this dharma protects from great fear" (*svalpam apy asya dharmasya trāyate mahato bhayāt*). Without becoming Asuras, if persons approach him even in connection with understanding some material object or with the goal of self-experience, good can result. But when even a little direct knowledge of him produces a bliss superior to all these, why does the world persist in this other course? (33)
+
+---
 </details>
 </details>
 
@@ -6792,6 +8153,42 @@ Is it only the beauty of emperumAn which is making AzhwAr to behave like this? .
 We will move on to the 35^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பாலாழி நீ கிடக்கும் பண்பை, யாம் கேட்டேயும் காலாழும் நெஞ்சழியும் கண் சுழலும், நீலாழிச்  
+சோதியாய் ஆதியாய்! தொல்வினை யெம்பால் கடியும்  
+நீதியாய்! நிற்சார்ந்து நின்று.
+
+**IAST Transliteration**
+
+pālāḻi nī kiṭakkum paṇpai, yām kēṭṭēyum kālāḻum neñcaḻiyum kaṇ cuḻalum, nīlāḻic  
+cōtiyāy ātiyāy! tolviṉai yempāl kaṭiyum  
+nītiyāy! niṟcārntu niṉṟu.
+
+**English Translation of the Pāsuram**
+
+O Radiance like the deep blue ocean! O primal Cause! O righteous Way that cuts away our beginningless karma! Merely hearing of the gracious manner in which you lie upon the Milk Ocean makes us stand fixed in attachment to you: our feet sink and fail, the mind faints, and the eyes reel.
+
+**English Translation of the Commentary**
+
+Āḻvār explains in one way the statement that even a little knowledge produces delight and absorption.
+
+**Word-by-word gloss.** *nīl āḻi cōtiyāy* - O one with the radiance of a blue ocean; *ātiyāy* - O cause of all; *empāl tolviṉai* - the beginningless sins existing in us; *kaṭiyum nītiyāy* - O way/order of righteousness that destroys them; *nī pālāḻi kiṭakkum paṇpai* - your distinctive quality of reclining upon the Milk Ocean; *yām kēṭṭēyum* - merely on our hearing of it through scripture; *niṉ cārntu niṉṟu* - clinging only to you and standing fixed there; *kāl āḻum* - the feet sink and cannot move; *neñcu aḻiyum* - the mind dissolves or faints; *kaṇ cuḻalum* - the eyes whirl and lose ordinary orientation.
+
+You reside in Paramapada. Why then do you recline amid the Milk Ocean like another blue ocean lying inside a white one? Because you are the primal cause, and you intend to become also the source of the incarnations you will perform within the world you created. You lie there in order to establish righteous means that cut away our ancient karmas and, through those means, yourself destroy the karmas and grant us experience.
+
+The qualities that cause you to recline there, the qualities manifested as the results of that reclining, and the beauty of the reclining itself - merely hearing of these through scripture makes a firm resolve arise: "We must cling only to him." Then all bodily and internal faculties strain to obtain you and become fixed in you. The feet lose strength and sink where they stand; the mind's ordinary power of thought disappears, as though one has fainted; the eyes turn and reel.
+
+Love for you is the cause of all this; the immediate cause of the love is merely **hearing**. If such supreme delight overwhelms the self through the tiny knowledge consisting only in hearing, what need is there to ask what happens when you are directly realized as you truly are?
+
+Although *nītiyāy* could superficially be read adverbially as "in accordance with justice," that would require treating it as an altered participial form. The commentators therefore prefer to take it as a vocative: "O righteous means/order!" (34)
+
+---
+</details>
 </details>
 
 ## ३५ निन्ऱु मिरुन्दुम्
@@ -6918,6 +8315,44 @@ Who is such an entity?
 We will take up the 36^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நின்றுமிருந்தும் கிடந்தும் திரிதந்தும்  
+ஒன்றுமோவாற்றான் என்னெஞ்சகலான், அன்றங்கை  
+வன்புடையால் பொன் பெயரோன் வாய் தகர்த்து மார்விடந்தான்  
+அன்புடையனன்றே யவன்.
+
+**IAST Transliteration**
+
+niṉṟumiruntum kiṭantum tiritantum  
+oṉṟumōvāṟṟāṉ eṉṉeñcakalāṉ, aṉṟaṅkai  
+vaṉpuṭaiyāl poṉ peyarōṉ vāy takarttu mārviṭantāṉ  
+aṉpuṭaiyaṉaṉṟē yavaṉ.
+
+**English Translation of the Pāsuram**
+
+Standing, sitting, reclining, wandering about - never able to rest even a little, he does not leave my mind. Is not that Lord full of love for us - he who, on that day, with the mighty blow of his beautiful hand struck the mouth of the golden-named Hiraṇya and tore open his chest?
+
+**English Translation of the Commentary**
+
+This pāsuram expands the earlier description of him as the primal source of the incarnations and as the destroyer of hostile karma, and it explains the love implied in the phrase "the quality with which you recline."
+
+**Word-by-word gloss.** *niṉṟum iruntum kiṭantum* - assuming in many Divya Deśas the postures of standing, sitting, and reclining; *tiritantum* - wandering in the incarnations through forests and other places; *oṉṟum ōvu āṟṟāṉ* - unable to bear resting even a little; *eṉ neñcu akalāṉ* - never leaving my mind; *aṉṟu* - when Prahlāda was persecuted; *am kai* - with his beautiful divine hand; *vaṉ puṭaiyāl* - with a powerful blow; *poṉ peyarōṉ* - Hiraṇya, "the golden one"; *vāy takarttu* - smashing his mouth; *mārbu iṭantāṉ* - tearing open his chest; *avaṉ aṉbu uṭaiyaṉ aṉṟē?* - is not that Narasiṃha full of love for us?
+
+In *tiritantum*, *tiri* is the main verb and *taru* an auxiliary. It can refer to his processions through streets during temple festivals, or to all his wanderings during incarnations. Did he ever think, "I have performed so many incarnations; that is enough"? No. All those incarnations were for the purpose of bringing me under his sway. If he did not now remain inseparably present in my mind, all those earlier efforts would have become fruitless from their own intended standpoint. Therefore he remains there without leaving.
+
+Indeed, it was for this purpose that he first reclined upon the Milk Ocean; therefore the depth of his gracious nature cannot be adequately spoken.
+
+That he is even more than mother and father is sufficiently proved by Prahlāda. Hiraṇyakaśipu, though Prahlāda's own father, persecuted this foremost exemplar among those who suffer for devotion. To protect him, the Lord manifested as Narasiṃha, yet also ensured that the word of Brahmā, who had granted Hiraṇya's boon, would not become false. Many weapons, thinking of the softness of the Lord's flower-like divine hands, seemed ready to say, "Let me go first!" But he stopped them all. By his power to unite what normally cannot be united, he caused that very beautiful soft hand to become capable of a crushing blow. He struck in the mouth the Asura whose hard body shone like gold and who was accordingly called Hiraṇya, tore open his broad chest, and thereby showed that **he himself** is the eternal Father. This is enough to establish that his loving nature is immeasurable.
+
+*Ōvāṟṟāṉ* is also split by some as *ō!* - an exclamation of wonder - plus *āṟṟāṉ*. *Aṅkai* can mean "beautiful hand," as translated above, or simply "palm." The *Harivaṃśa* (1.41.51) records Hiraṇya's boon in the sense: "Let my death not come by weapon or missile, mountain or tree, dry or wet thing; he who can destroy me with a single blow of the hand, together with my servants, forces and vehicles - let that one be my death." Thus his being killed by a blow of the hand accords with the boon itself. (35)
+
+---
+</details>
 </details>
 
 ## ३६ अवना मिवनामुवनाम्,
@@ -7043,6 +8478,44 @@ avanE evanElum Am – that kaNNan will be protector in all ways
 We will take up the 37^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அவனாமிவனாம் உவனாம், மற்றும்பர்  
+அவனாமவனென்றிராதே, அவனாம்  
+அவனே எனத் தெளிந்து கண்ணனுக்கே தீர்ந்தால்  
+அவனே யெவனேலுமாம்.
+
+**IAST Transliteration**
+
+avaṉāmivaṉām uvaṉām, maṟṟumpar  
+avaṉāmavaṉeṉṟirātē, avaṉām  
+avaṉē eṉat teḷintu kaṇṇaṉukkē tīrntāl  
+avaṉē yevaṉēlumām.
+
+**English Translation of the Pāsuram**
+
+Do not think: "There he is of one kind, here he is of another, nearby in the intermediate region yet another, and in heaven another still," as though he assumed material bodies. Understand clearly that that very beloved Lord is always **that same one**, eternally possessed of a non-material divine form. If one becomes exclusively devoted to Kṛṣṇa, then that very Lord can become whatever form his devotees desire.
+
+**English Translation of the Commentary**
+
+Because Hiraṇyakaśipu's boon stipulated that death should not come from man or beast, Emperumān assumed a form that could be called neither simply man nor simply lion. From this some might infer that he too possesses a body made of *prakṛti* and conclude that meditation on such incarnation-forms is inappropriate. To remove this misconception, Āḻvār teaches the principle expressed elsewhere as "whatever form his devotees love, that form he becomes": in every case he remains of non-material (*aprākṛta*) form.
+
+**Word-by-word gloss.** *avaṉ* - that beloved Lord; *avaṉ ām* - in Paramapada he is of non-material form; *ivaṉ ām* - here in this world he appears in forms corresponding to earthly creatures; *uvaṉ ām* - in the nearby intermediate region he may appear in forms appropriate there; *maṟṟu umbar avaṉ ām* - and in heaven in forms found there; *eṉṟu irātē* - do not think these are material bodies; *avaṉ* - that same beloved one; *avaṉē ām* - is always only the one of non-material form; *eṉa teḷintu* - gaining this clarity; *kaṇṇaṉukkē tīrntāl* - if one becomes exclusively devoted as an upāsaka to Kṛṣṇa, whose body merely appears as though material; *avaṉē* - that same non-material Lord; *evaṉēlum ām* - possesses, in non-material mode, every form his devotees desire.
+
+Wherever Emperumān appears in the three worlds, one must never think that the corresponding form is material. It is non-material just like the form of Para-Vāsudeva. To imagine him as possessing a *prākṛta* body is error. Therefore forms such as Śrī Kṛṣṇa's are themselves *aprākṛta*, and meditating upon them is excellent.
+
+For the person who understands this and worships him, he comes for experience in precisely the form that person loves and regards as the goal, in accordance with the Gītā: *ye yathā māṃ prapadyante tāṃs tathaiva bhajāmy aham* - "As people approach me, so do I reciprocally approach them."
+
+There are other interpretations. One may take the verse to reject thoughts such as: "Emperumān is difficult to obtain; he is easy; he is somewhere in between; or perhaps he is so exalted as to be altogether unreachable." Instead, understand *avaṉ avaṉē* as "he is indeed what he truly is - supremely accessible." If one obtains that clarity, he becomes every kind of relation and support. The commentators note that because the verse says "that one" rather than "this one," one may in context supply the sense "the accessible one" consistently.
+
+Or again: without doubt whether the supreme Lord is Para-Vāsudeva, Brahmā, Śiva, or Indra, and without the inverted understanding that one among Brahmā and the others is the Supreme, clearly know that Vāsudeva alone is Lord. If one then becomes absorbed in his incarnation-forms, **he himself becomes Brahmā and the others for that devotee**, in the sense that he grants even the fruits those deities are ordinarily thought to grant. Instead of approaching a different deity for each fruit, if one remains an *ekāntin* and takes refuge in him alone for everything, he himself bestows all. These possible readings may be considered. (36)
+
+---
+</details>
 </details>
 
 ## ३७ आमाऱऱिवुडैया रावदरिदन्ऱे
@@ -7161,6 +8634,38 @@ karamE amai – engage firmly
 
 We will take up the 38^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஆமாற் அறிவுடையாராவது அரிதன்றே  
+நாமே அது உடையோம் நன்னெஞ்சே? பூமேய்  
+மதுகரமே தண் துழாய் மாலாரை, வாழ்த்தாம் அதுகரமே அன்பாலமை.
+
+**IAST Transliteration**
+
+āmāṟ aṟivuṭaiyārāvatu aritaṉṟē  
+nāmē atu uṭaiyōm naṉṉeñcē? pūmēy  
+matukaramē taṇ tuḻāy mālārai, vāḻttām atukaramē aṉpālamai.
+
+**English Translation of the Pāsuram**
+
+O good mind! Is it not rare indeed to possess knowledge in the way that is truly fitting? Yet we - you and I - possess it. Therefore, with love, set yourself firmly in the single act of praising Māl, the Lord of boundless loving attachment, adorned with cool tulasī in whose blossoms bees that roam among flowers settle and dwell.
+
+**English Translation of the Commentary**
+
+Having in one way established that Kṛṣṇa himself is Para-Vāsudeva, the attainable goal, and the supreme object of enjoyment, Āḻvār praises the mind because, in accord with the opening command "rise bearing effort," it has indeed risen; he now tells it to remain firmly established in composing praise.
+
+**Word-by-word gloss.** *nal neñcē* - O good mind; *ām āṟu* - in the fitting and proper manner; *aṟivu uṭaiyār āvatu* - becoming one who has true clarity; *aritu aṉṟē?* - is that not difficult to obtain? *nām ē atu uṭaiyōm* - yet you and I possess that knowledge; *pū mēy matukaram ē* - bees that wander among flowers; *taṇ tuḻāy* - cool sacred tulasī in which they settle; *mālār-ai* - the Lord filled with loving infatuation toward dependents; *vāḻttām atu* - in the act of praising him; *aṉpāl* - with devotion; *karam ē amai* - be firmly planted, fixed without wavering.
+
+Even approaching Emperumān is difficult. Rarer still in the world is one who clearly knows that he alone is the true object of enjoyment, that the self is his *śeṣa*, and therefore that the fitting life is to praise him without seeking a separate result for oneself. O good mind, you have remained with me and helped me possess precisely that state.
+
+Now see how all the bees that wander through many kinds of flowers abandon them and settle specifically in the tulasī blossoms. From this very image one may understand the instruction to abandon other fruits and take him alone as the goal. Therefore stand deeply rooted in one act only: praising the Supreme Lord who visibly teaches this truth and who possesses immeasurable loving attachment toward those who seek refuge. Do not place love in any fruit other than him. (37)
+
+---
 </details>
 </details>
 
@@ -7282,6 +8787,40 @@ When his heart tells him that only those who go to paramapadham and see him coul
 We will take up the 39^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அமைக்கும் பொழுதுண்டே ஆராயில் நெஞ்சே  
+இமைக்கும் பொழுதுமிடைச்சி, குமைத்திறங்கள்  
+ஏசியேயாயினுமீன் துழாய் மாயனையே பேசியே போக்காய் பிழை.
+
+**IAST Transliteration**
+
+amaikkum poḻutuṇṭē ārāyil neñcē  
+imaikkum poḻutumiṭaicci, kumaittiṟaṅkaḷ  
+ēciyēyāyiṉumīṉ tuḻāy māyaṉaiyē pēciyē pōkkāy piḻai.
+
+**English Translation of the Pāsuram**
+
+O mind, if one examines the cruelty of *prakṛti*, is there ever a time that will conveniently set us in contemplation of him? Therefore, without wasting even the time of an eyelid's blink, keep speaking only of the wondrous Lord adorned with sweet tulasī - even if what you speak is merely the humiliations and hardships he suffered at the hands of the cowherd woman. Thus remove the error.
+
+**English Translation of the Commentary**
+
+Since all his acts exist for the protection of those who seek him, there is no need to fear that speaking of some of those acts will amount to blaming him. Such speech itself removes our faults. Therefore, Āḻvār says, speak freely of these extraordinary qualities.
+
+**Word-by-word gloss.** *neñcē* - O my mind; *ārāyil* - if one examines the cruelty of *prakṛti*; *amaikkum poḻutu uṇṭē?* - will there ever be an opportune time that of itself settles us in Emperumān? *iṭaicci* - Yaśodā, the cowherd woman; *kumai tiṟaṅkaḷ* - the forms in which he suffered under her chastisement; *ēciyē āyiṉum* - even if by speaking of them in apparently demeaning language; *īṉ tuḻāy* - adorned with sweet tulasī; *māyaṉai ē* - only the wondrous Person; *imaikkum poḻutum* - even during the instant of an eyelid's blink; *pēciyē* - continue speaking; *piḻai pōkkāy* - thereby remove the error.
+
+It would be awkward to construe "even the time of blinking" directly with "is there an opportune time?" - as though one time were assigned inside another. Better to join "even the time of a blink" with "keep speaking." One must speak only of the wondrous Lord at all times.
+
+Otherwise, a person is continually falling into and serving the many objects that are transformations of *prakṛti*. If even the single instant of a blink becomes available, speaking of him during that instant is enough to remove error. Nor must such speech always describe only his obvious majesty. It is enough even to speak of the suffering he underwent when the cowherd woman, thinking him a thief, bound and struck him.
+
+"Even the time of a blink" can also mean "without leaving even the smallest interval unused, at all times." If joined with the preceding phrase, the sense would be: "Do we possess even a single blinking instant that can be called an 'opportune time' in which we may rest without speaking of him?" No instant should be wasted. The fuller meaning of "remove the error" is explained by the next pāsuram. (38)
+
+---
+</details>
 </details>
 
 ## ३९ पिऱैक्क मुयन्ऱोमो?
@@ -7401,6 +8940,48 @@ pEsAi – please tell
 
 We will move on to the 40^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பிழைக்க முயன்றோமோ நெஞ்சமே பேசாய் தழைக்கும் துழாய் மார்வன் தன்னை-அழைத்து, ஒருகால்  
+போயுபகாரம் பொலியக் கொள்ளாது அவன் புகழே  
+வாயுபகாரம் கொண்ட வாய்ப்பு.
+
+**IAST Transliteration**
+
+piḻaikka muyaṉṟōmō neñcamē pēcāy taḻaikkum tuḻāy mārvaṉ taṉṉai-aḻaittu, orukāl  
+pōyupakāram poliyak koḷḷātu avaṉ pukaḻē  
+vāyupakāram koṇṭa vāyppu.
+
+**English Translation of the Pāsuram**
+
+O mind, tell me: did we set out to ruin this opportunity? Instead of merely calling once upon the Lord whose chest bears flourishing tulasī, going away to Paramapada and there receiving the resplendent benefit of full experience and service, we have received here this rare opportunity in which the service of the mouth consists solely in speaking his glory.
+
+**English Translation of the Commentary**
+
+Why say "remove the error by speaking"? If we wish to attain the enjoyable Lord, it is true that faults must depart. But if there is an easier way to remove them, why proceed in this elaborate manner? Further, if we are already to experience him here, what exactly does "remove the fault" mean? Āḻvār explains.
+
+**Word-by-word gloss.** *taḻaikkum tuḻāy* - sacred tulasī that sprouts and flourishes through contact with his body; *mārvaṉ taṉṉai* - him who wears it on his chest; *orukāl* - at one brief moment; *aḻaittu* - calling out, "Become my refuge"; *pōy* - going to Paramapada; *poliya* - becoming resplendent there; *upakāram koḷḷātu* - not taking there the benefaction of his direct experience and service; *avaṉ pukaḻ* - his qualities and glory; *vāy upakāram ē* - the service rendered specifically through the mouth; *koṇṭa vāyppu* - the opportunity obtained here; *piḻaikka* - to spoil, lose, or destroy it; *muyaṉṟōmō?* - did we really make an effort to do that? *neñcamē! pēcāy* - O mind, you tell me.
+
+Because the preceding verse said "remove the fault," do not suppose that Āḻvār now wishes to wash away every impurity of the self, immediately go to Paramapada, have his essential nature fully manifest in a non-material body, and perform all forms of service there. If that were the sole intention, his interest in praising the Lord **now** would become secondary. Instead, how extraordinary is the opportunity obtained here: without yet going there and taking those transcendent enjoyments, one's mouth can already become useful by describing his glory.
+
+Do not imagine that we have tried to destroy this opportunity. Therefore in the previous pāsuram "remove the fault" means specifically: remove the fault of passing the time here **without** speaking of him. The elders too explain *piḻai* as "error, wrong," with this intention. It does not mean "remove all other sins." Pāsuram 44 will make this even clearer.
+
+When the present opportunity for enjoyment of his qualities is regarded as good, abandoning it would indeed be a fault. By contrast, when one reaches the later state expressed by "like living under one roof with a serpent, the heart can no longer endure and pushes this embodied residence away," leaving the world is not a fault. Āḻvār is not here uncertain whether he has or has not tried to abandon the opportunity. If he already possessed the final urgency seen at the conclusion of *Tiruvāymoḻi*, the subsequent pāsurams of this work would never arise. At present he is acting according to Emperumān's sacred intention by remaining in this service; therefore he treats this very opportunity as supreme and tells the mind not to suppose that they have tried to abandon it. The reason the mind might have thought otherwise is indicated in the avatārikai.
+
+The first line can alternatively be divided: *piḻaikka muyaṉṟōm, ō neñcamē* - "O mind, have we not striven to be saved?" Then *piḻaikka* means "to survive, be liberated." The opportunity consisting in oral service is precisely what we have undertaken as the means of our being saved. *Pēcāy* then means "speak," continuing the previous instruction: even if you must speak of apparently humiliating deeds, speak only of the wondrous Lord.
+
+*Orukāl* may be joined with *aḻaittu* or with *pōy*. One explanation is: call upon him on a single occasion with a cry such as "Vāsudeva, become my refuge," perform *prapatti*, which can be accomplished in a moment, and - if it is *ārta-prapatti* - go immediately to him and obtain complete experience and service. Āḻvār sets aside even that possibility for the moment. Or, if the *prapatti* is *dṛpta-prapatti*, one might think, "When mokṣa comes eventually, I can serve him; meanwhile I will pass my time here in sense-experience." Āḻvār rejects that too.
+
+Although experience and service after going there are superior in themselves, the benefit directed toward **others** - correcting those who are here - is, at this moment, higher than the benefit directed merely toward oneself. Whatever Emperumān at a given time desires in his sacred heart is at that time our own true *prayojana*. Therefore the present service of teaching and praising here is now supreme. The following pāsuram agrees with this.
+
+*Mārvaṉ taṉṉai* can join "calling him"; *upakāram* can join "not taking [that benefaction]." One may also construe: "without going, receiving the resplendent benefit, and calling to oneself the Lord whose chest bears tulasī." Āḻvār does **not** mean that calling upon Emperumān here is intrinsically improper. Though he could perform *ārta-prapatti* and immediately obtain him, Āḻvār, the foundational teacher of the line of prapannas, chooses *dṛpta-prapatti*: he does not demand immediate departure to Paramapada but remains absorbed in this present opportunity. (39)
+
+---
 </details>
 </details>
 
@@ -7526,6 +9107,46 @@ vali – is strength (for us)
 We will take up the 41^(st) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வாய்ப்போ இதுவொப்ப மற்றில்லை வா நெஞ்சே!  
+போய்ப்போ ஒய் வெந்நரகிற் பூவியேல், தீப்பால  
+பேய்த்தாய் உயிர்கலாய் பாலுண்டு, அவளுயிரை  
+மாய்த்தானை வாழ்த்தே வலி.
+
+**IAST Transliteration**
+
+vāyppō ituvoppa maṟṟillai vā neñcē!  
+pōyppō oy vennarakiṟ pūviyēl, tīppāla  
+pēyttāy uyirkalāy pāluṇṭu, avaḷuyirai  
+māyttāṉai vāḻttē vali.
+
+**English Translation of the Pāsuram**
+
+O mind, come and join me here! There is no other opportunity equal to this. Do not go wandering elsewhere and make me enter the burning hell of separation. The real strength, the supreme good, is only to praise him who drank the life-destroying milk of the wicked demoness that came as a mother, and by drinking it destroyed her very life.
+
+**English Translation of the Commentary**
+
+One might object: to preserve the opportunity of rendering oral service by speaking his glory, do we not need to know his existence and activities in Paramapada? Directly seeing these requires that faults be removed and that we go there. Therefore, is not the primary opportunity actually obtaining **him there**, rather than remaining with the present opportunity? Āḻvār answers.
+
+**Word-by-word gloss.** *vā neñcē* - O mind, come; enter and remain in this subject; *itu oppa* - equal to the opportunity described below; *maṟṟu vāyppu illai* - no other fortune exists; *pōy pōy* - leaving this and going elsewhere; *vem narakil* - into cruel hell; *pūviyēl* - do not cause me to enter; *tī pāla* - of wicked nature; *pēy-tāy* - the demoness who came in the form of a mother; *uyir kalāy pāl uṇṭu* - drinking the milk that wars against and destroys life; *avaḷ uyirai māyttāṉai* - him who thereby destroyed her life itself; *vāḻttu ē* - praising him alone; *vali* - is strength, the superior course.
+
+O mind, do not think: "We should first go to Paramapada, see the beauty of Emperumān residing there, and only then use the mouth to sing his glory." If, until that time, you leave off speaking his qualities here, you will fall into a great hell and make me fall as well. There is no opportunity superior to praising him here.
+
+What astonishing activity is there in Paramapada? Enjoyment in the midst of a place where suffering can occur is especially sweet. In that transcendent realm, who comes with evil intention like Pūtanā, who wished to kill the Lord of all? What opportunity exists there for the astonishing removal of enemies in the manner in which, under the mere appearance of drinking milk, he destroyed her very life? If praise is uttered because one fears that some danger may touch the Lord, can such a mode of praise arise there? Therefore no opportunity equals praising, in this world, the incarnation-sports he performed here. Continue precisely this.
+
+*Uyir-kalāy pāl uṇṭu - avaḷ uyirai māyttāṉai* is also explained as "mixing her life with the milk, he drank and ended her life," or "drinking the milk together with her life." To avoid unnecessary repetition and preserve the natural flavor, we have translated it as "drinking the milk that destroys the lives of others, he destroyed her life." *Kalāyttal* can mean fighting or warring; thus *uyir-kalāy-pāl* means milk mixed with poison and hostile to life. If the reading is *kaḷāy*, the distinction between *ḷ* and *l* may simply be orthographic in transmission. Another division is *uyirkaḷ āy*, taking the milk as something that separates or destroys living beings; *āytal* can mean separating.
+
+*Pōy pō oy* represents metrical division of an extended *pōy*. "Burning hell" does not necessarily mean literal hell here. According to the saying, "That which is with you is heaven; that which is without you is hell" (*yaḥ tvayā saha sa svargaḥ, nirayo yaḥ tvayā vinā*), separation from Emperumān itself is hell. Remaining indifferent without speaking of him is hell. Do not make me enter that. Whatever is utterly opposed to a person's deepest good becomes that person's hell.
+
+*Pūviyēl* means "do not cause [me] to enter," a negative causative imperative formed from *puku*, "enter." (40)
+
+---
+</details>
 </details>
 
 ## ४१ वलिय मॆननिनैन्दु
@@ -7648,6 +9269,40 @@ ippAr pal nALum niRkum – this earth stabilised for a long time
 
 We will move on to the 42^(nd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வலிய மெனநினைந்து வந்தெதிர்ந்த மல்லர் வலிய முடி யிடிய வாங்கி, வலிய நின்  
+பொன்னாழிக்கையால் புடைத்திடுதி, கீளாதே  
+பல் நாளும் நிற்கும் இப்பார்.
+
+**IAST Transliteration**
+
+valiya meṉaniṉaintu vantetirnta mallar valiya muṭi yiṭiya vāṅki, valiya niṉ  
+poṉṉāḻikkaiyāl puṭaittiṭuti, kīḷātē  
+pal nāḷum niṟkum ippār.
+
+**English Translation of the Pāsuram**
+
+O mighty one! The wrestlers came against you thinking, “We are strong.” With your strong and beautiful hand that bears the discus you struck their powerful heads so that they were torn loose and fell. This earth, which did not split apart then, will surely remain standing for many ages.
+
+**English Translation of the Commentary**
+
+Having joined himself with the mind that rejoiced in this excellent opportunity for praise, Āḻvār now addresses Emperumān directly and praises him.
+
+**Word-by-word gloss.** *valiya* — O strong one, O Kṛṣṇa; *valiyam ena niṉaintu* — thinking, “We are powerful”; *vantu etirnta mallar* — the wrestlers who came near and opposed you in combat; *valiya muṭi* — their strong heads; *niṉ poṉ āḻi-kaiyāl* — with your beautiful hand that bears the discus; *iṭiya vāṅki* — causing them to crash down, severing them from the neck; *puṭaittiṭuti* — you struck them down; *ip pār* — this earth; *kīḷātē* — without being split or shattered; *pal nāḷum niṟkum* — will continue to stand for many, many years.
+
+Since there is otherwise no separate vocative, *valiya* in *valiya niṉ* is taken as a vocative, “O mighty one!” It can alternatively qualify the hand: “with your powerful hand.” O Kṛṣṇa! Earlier I said that when the demoness came deceitfully to destroy you, you behaved as though you did not know her intention and destroyed her. Likewise, Cāṇūra, Muṣṭika, and the other wrestlers, imagining themselves very strong, came to defeat you in combat; effortlessly you struck their heads and killed them.
+
+Some might have thought then that your hand, adorned with beautiful discus-shaped ornaments, was suitable only for beauty and not for strength. A few indeed knew that, because it is the divine hand that bears the radiant Sudarśana, it must be supremely powerful; yet at the time even Viśvāmitra prayed, in effect, “May there be well-being for the Rāghavas and victory for them.” The earth ought to have split apart in fear at such a sight. Since it did not perish then, and since it has now directly witnessed you strike down those heads and has learned how powerful your divine hand is, it will endure for many ages. There is also the sense that, because you removed the burden of the earth, it can now remain for a long time without strain.
+
+*Valiyam* is a first-person plural finite form, “we are strong.” *Kīḷātē* may also be connected with *puṭaittiṭuti*: unlike Keśi, Hiraṇya, and others whom you tore open bodily, you killed these wrestlers without splitting their bodies, merely by striking their heads. This pāsuram may also be understood as alluding to the destruction of Madhu and Kaiṭabha. (41)
+
+---
 </details>
 </details>
 
@@ -7784,6 +9439,42 @@ maRRu oruvarkku AvAn pugA – will not be subservient to anyone else
 We will move on to the 43^(rd) pAsuram.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பாருண்டான் பாருமிழ்ந்தான் பாரிடந்தான் பாரளந்தான் பாரிட முன்படைத்தானென்பரால், பாரிட  
+மாவானும் தானானாலாரிடமே, மற்றொருவர்க்கு  
+ஆவான் புகாவாலவை.
+
+**IAST Transliteration**
+
+pāruṇṭāṉ pārumiḻntāṉ pāriṭantāṉ pāraḷantāṉ pāriṭa muṉpaṭaittāṉeṉparāl, pāriṭa  
+māvāṉum tāṉāṉālāriṭamē, maṟṟoruvarkku  
+āvāṉ pukāvālavai.
+
+**English Translation of the Pāsuram**
+
+He swallowed the earth; he brought the earth forth again; he lifted the earth; he measured the earth; and, they declare, in the beginning he created the earth itself. If that very Lord is also the ground and support of the earth, where else could there be a refuge? Those deeds do not belong, as dependent acts, to any other being.
+
+**English Translation of the Commentary**
+
+Why say merely that he slew the wrestlers and thereby enabled the earth to remain? Every beneficent act connected with the earth belongs to him alone.
+
+**Word-by-word gloss.** *pār uṇṭāṉ* — at dissolution he kept the earth within his stomach; *pār umiḻntāṉ* — at creation he brought the earth forth; *pār iṭantāṉ* — in the Varāha incarnation he raised the earth out of the nether region; *pār aḷantāṉ* — as Trivikrama he measured it with two strides; *muṉ* — at the primordial creation; *pār iṭam paṭaittāṉ* — he created the whole earth; *eṉpar* — so the authoritative knowers declare of Nārāyaṇa. Further, *pār iṭam āvāṉum tāṉ āṉāl* — if that same Nārāyaṇa is also the support and ground of the earth; *ār iṭamē?* — who else can possibly be its refuge? *maṟṟu oruvarkku āvāṉ avai pukā* — those acts cannot come to belong to or exist for any other conscious being.
+
+In the second and fourth lines *āl* can be merely an expletive. According to an older interpretation, the first *āl* has the causal sense, “because.” Then *pār iṭam āvāṉum tāṉ* may mean that he himself is the vast earth, or that he is all the objects situated upon it. Since authoritative teachers speak of Emperumān as the one who swallowed, emitted, raised, measured, and created it, the meaning is that the earth and indeed everything is he in the sense of being his body and dependent upon him. The Vedic statement, *sarvaṃ khalv idaṃ brahma tajjalān iti* — “All this indeed is Brahman, for from him it arises, in him it lives, and into him it dissolves” — likewise declares Brahman to be all because Brahman is the cause of creation, sustenance, and dissolution of all.
+
+“Brought forth” refers to the creation occurring at the beginning of an intermediate cycle, while “created before” refers to the primordial creation performed prior to Brahmā's secondary creation. All agree that *ār iṭamē?* means, “Who else can be the world's support and refuge?”
+
+Two explanations are given for *pukāvāl avai*. One takes *avai* as the classes of conscious beings dwelling upon the earth: they do not become *śeṣa*, dependents belonging ultimately to any other lord. The other takes *avai* as the deeds just listed: those deeds are not subordinate to or performed on behalf of another. Since conscious beings have not been introduced in the immediate context, the earlier commentators preferred the second explanation.
+
+Following the padavurai, the overall purport is this. It is he who swallowed and emitted the earth, and during its continuance raised and measured it. Beyond these acts, authoritative knowers affirm that he himself created the entire earth at the primordial creation. Unlike Brahmā and others, who perform limited acts of creation within the world, the very Lord who performs these acts is also the earth's principal support and its inner ruler (*antaryāmin*). Therefore the earth, whose very support he is, can resort only to him for what it needs, not to another. He is consequently the one who “swallows” and “emits” it and performs all the other acts. Moreover these acts cannot be *śeṣa* to another; just as he is the ultimate support, he is also the supreme *śeṣin*, the final Lord to whom all belongs. Or *āvāṉ* can mean “come into existence”: such deeds cannot arise in another being. Thus, because he alone is fit to be the refuge and because no one else can perform these acts, the authoritative teachers describe him as the one who swallowed, emitted, raised, measured, and created the earth. (42)
+
+---
+</details>
 </details>
 
 ## ४३ अवयमॆन निनैन्दु
@@ -7891,6 +9582,42 @@ manam thuyarai mAykkum vagai uNdO – is there any way by which they can remove 
 
 We will take up the 44^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அவ(வை)யமென நினைந்து வந்தசுரர்பாலே நவையை நளிர்விப்பான் தன்னை, கவையில்  
+மனத்துயர வைத்திருந்து வாழ்த்தாதார்க்குண்டோ மனத்துயரை மாய்க்கும் வகை.
+
+**IAST Transliteration**
+
+ava(vai)yameṉa niṉaintu vantacurarpālē navaiyai naḷirvippāṉ taṉṉai, kavaiyil  
+maṉattuyara vaittiruntu vāḻttātārkkuṇṭō maṉattuyarai māykkum vakai.
+
+**English Translation of the Pāsuram**
+
+The gods came to him, remembering, “He alone grants fearlessness,” and he removed the humiliation that had fallen upon them. For those who do not enthrone that Lord as supreme in an undivided mind, dwell absorbed in him, and praise him, can there be any way at all to destroy the sorrow of the mind?
+
+**English Translation of the Commentary**
+
+Because he is the giver of every fruit, he is the refuge not only of the earth but also of the gods. Āḻvār therefore teaches that one should abandon other sought-for fruits and devote oneself simply to praising him.
+
+**Word-by-word gloss.** *niṉaintu* — remembering the meaning of scripture; *avayam ena* — thinking, “He is the giver of *abhaya*, fearlessness”; *vanta* — having come and taken refuge; *surar pālē* — from among the gods; *navaiyai naḷirvippāṉ taṉṉai* — the Supreme Lord who removes the disgrace or affliction that rested upon them; *kavai il manattu* — in a mind that is not split into two; *uyara vaittu* — placing him as the highest reality; *iruntu* — remaining immersed in experience of him; *vāḻttātārkku* — for those who do not praise him; *mana-tuyarai* — the suffering that arises in the mind; *māykkum vakai uṇṭō?* — is there any way to destroy it? There is not.
+
+When the gods were tormented by Madhu, Hiraṇyakaśipu, Rāvaṇa, and others, and when they suffered such calamities as the sin of Brahmin-slaying arising from severing Brahmā's head, they remembered the Lord's declaration, “I grant fearlessness to all beings,” and sought refuge in him. The Supreme Lord removed their deficiencies. We too must, like them, take refuge in that Supreme Being who removes the gods' distress; it is not fitting to make those very gods, themselves afflicted and dependent, our ultimate refuge.
+
+Nor is it enough merely to hold him somewhere in the mind. One must not vacillate in two directions — “Shall I seek him, as the gods did, for some other fruit, or regard him himself as the attainable goal?” One must clearly establish him as the highest among all things to be attained. Then, firmly understanding that we are his *śeṣa*, his possession and servant, we should recognize that praising him is itself the fitting activity and become absorbed in it. If instead a person imagines a separate benefit for himself, he remains anxious over whether it will be obtained, lost, or otherwise altered. Such mental suffering disappears only by becoming established in the single activity of praising him.
+
+At *avayam*, because of the antādi linkage, some consider the reading *avaiyam*. Even then they may take the meaning as *avayam*, “fearlessness.” Or *avaiyam* can mean “assembly, multitude,” yielding “the gods who came in a multitude.” If the division is *asurar*, “Asuras,” one may construe, “he came against the host of Asuras, thinking them a multitude fit to be destroyed.” The words may also be divided as “remembering and coming,” or “remembering and rejoicing.”
+
+In *vanta surar pālē*, the seventh-case ending *pālē* most naturally connects with *naḷirvittal*, but since that produces difficulty, the gloss takes it as “the disgrace that had been among the gods.” Alternatively, to preserve alliteration, one may divide *vantu asurar pālē*: Emperumān, knowing himself to be the one who grants refuge to dependents and having resolved to grant such safety, turns humiliation upon the Asuras who do not come to him for refuge. *Naḷirvittal* can mean making cold, causing to tremble, or driving away; hence the principal translation above. Since *naḷir* can also mean coldness, hostility, or greatness, the phrase can be explained as increasing the Asuras' disgrace, or as directing that disgrace toward them. The emphatic *ē* in *pālē* is then appropriate, since he turns upon the Asuras the very suffering they inflict on others.
+
+*Kavai il* means “without a fork.” *Kavai* is the fork of a tree and, metaphorically, any two-way division. Here it denotes imagining one thing as the goal and another as the means, wavering of mind, or attachment to some other object. (43)
+
+---
 </details>
 </details>
 
@@ -8026,6 +9753,44 @@ In bhattar’s interpretation, the term *vinai* refers to the sinful deed of not
 We will move on to the 45^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வகை சேர்ந்த நன்னெஞ்சும் நாவுடைய வாயும்  
+மிகவாய்ந்து வீழாவெனிலும், மிகவாய்ந்து  
+மாலைத்தாம் வாழ்த்தா திருப்பரிது வன்றே  
+மேலைத்தாம் செய்யும் வினை.
+
+**IAST Transliteration**
+
+vakai cērnta naṉṉeñcum nāvuṭaiya vāyum  
+mikavāyntu vīḻāveṉilum, mikavāyntu  
+mālaittām vāḻttā tirupparitu vaṉṟē  
+mēlaittām ceyyum viṉai.
+
+**English Translation of the Pāsuram**
+
+Even if the good mind, fashioned to aid the self, and the mouth endowed with a capable tongue do not of themselves gain the great fortune of falling deeply into devotion, should they fail, after careful discrimination, to praise Māl, the Lord of loving attachment, that very failure is the sin they lay up for the future.
+
+**English Translation of the Commentary**
+
+It is wrong to suppose that mind and speech are simply uncontrollable by us. The self possesses a genuine, though dependent, capacity to discipline and direct them. Āḻvār therefore expands the activity of the self implied in the previous instruction to “place him high in an undivided mind.”
+
+**Word-by-word gloss.** *vakai cērnta* — possessing the mode by which they can assist the self; *nal neñcum* — the good mind; *nā uṭaiya vāyum* — the mouth furnished with a tongue capable of articulate activity; *mika vāyntu* — having obtained extraordinary good fortune; *vīḻā eṉilum* — even if they do not of themselves become deeply immersed in the matter of Bhagavān; *tām* — they themselves should at least; *mika āyntu* — carefully examine the distinction between the Lord and all other things; *mālai* — that Lord who is lovingly infatuated with his dependents; *vāḻttātu iruppar itu aṉṟē* — their remaining without praising him; *mēlai tām ceyyum viṉai* — is precisely the sin they add for the future.
+
+Emperumān has constituted mind and speech as instruments subservient to the self. It is specifically in a human birth that the mind becomes capable of examining many subjects and speech, equipped with the tongue, becomes capable of discussing many subjects. For these two faculties to become deeply attached specifically to Tirumāl requires still greater opportunity and extraordinary good fortune. There are some who possess such intense attachment from the beginning of life. Even where that does not occur spontaneously, one should gradually direct both mind and speech into a careful discrimination of higher and lower realities until they acquire such attachment.
+
+If, having been given these capacities, we fail to use them, fail to recognize his loving concern for us and the manner in which we should conduct ourselves toward him, and remain without praising him, then just as we have accumulated sins until now, we continue adding sins for the future.
+
+It is said that Bhaṭṭar and Piḷḷai Tirunaṟaiyūr Araiyar each gave a distinct interpretation of this pāsuram. According to Bhaṭṭar, the mind that exists to produce knowledge in the self and the mouth that exists to praise the Lord become *mika vāyntu* — overcome by an increase of *rajas* and *tamas* — and therefore do not fall toward Sarveśvara. Even so, if they do not examine him and praise him, that is the sin by which they cause saṃsāra to continue in the future.
+
+According to Araiyar, mind and speech may in one respect have become connected with Emperumān, while not yet becoming absorbed in all his qualities. If even henceforth they do not engage in deeper inquiry and absorption, that condition is *mēlai tām ceyyum* — the result of the sins they committed previously. The two interpretations arise by giving different senses to *mika vāyntu* and *mēlai tām ceyyum*. When *mika vāyntu* is understood as “with *rajas* and *tamas* increasing greatly,” the phrase is an elliptical participial construction. The explanation in the word-gloss is also valid: *vāyppu* naturally denotes an opportunity or fortune obtained in relation to a good object. *Iruppar* may form an independent sentence; alternatively, the phrase may mean, “if they are such persons, this is the character of their remaining so.” (44)
+
+---
+</details>
 </details>
 
 ## ४५ विनैयार् तरमुयलुम्
@@ -8135,6 +9900,42 @@ What did he worship? AzhwAr responds saying . . . .
 
 We will move on to the 46^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வினையார் தர முயலும் வெம்மை(யை)யஞ்சித்  
+தினையாம் சிறிதளவுஞ் செல்ல, நினையாது  
+வாசகத்தால் ஏத்தினேன் வானோர் தொழுதிறைஞ்சும்  
+நாயகத்தான் பொன்னடிக்கள் நான்.
+
+**IAST Transliteration**
+
+viṉaiyār tara muyalum vemmai(yai)yañcit  
+tiṉaiyām ciṟitaḷavuñ cella, niṉaiyātu  
+vācakattāl ēttiṉēṉ vāṉōr toḻutiṟaiñcum  
+nāyakattāṉ poṉṉaṭikkaḷ nāṉ.
+
+**English Translation of the Pāsuram**
+
+Fearing the fierce suffering that accumulated karmas strive to bring upon us, I did not resolve to let even a millet-grain's measure of time slip away. Though I am but one of little knowledge, with speech I praised the golden feet of the sovereign Lord whom the dwellers of the eternal heaven bow to and worship.
+
+**English Translation of the Commentary**
+
+One should not remain idle toward Emperumān on the pretext, “Only after I am perfectly equipped to perform the whole undertaking should I begin.” Āḻvār teaches that one should, like himself, come forward and praise to the extent one presently understands.
+
+**Word-by-word gloss.** *viṉaiyār tara muyalum* — the sins that strive to produce their result for us; *vemmai añci* — fearing their cruelty; *tiṉai ām siṟitu aḷavu* — even the tiny measure of a millet grain; *cella niṉaiyātu* — not thinking of allowing it to pass away; *vāṉōr* — the residents of Paramapada; *toḻutu iṟaiñcum* — bowing and worshipping; *nāyakat-tāṉ poṉ aṭikaḷ* — the golden feet of the Lord possessed of complete sovereignty; *nāṉ* — I, though of meagre knowledge; *vācakattāl ēttiṉēṉ* — praised them with speech.
+
+According to the scriptural description, the eternal *sūris* are beginninglessly comparable to the Lord in freedom from defect, and even they bow down and render worship to the Lord of both *vibhūtis*. How then could I, a saṃsārin who is a seat of egoism and other faults, presume to praise his exceedingly enjoyable feet? Yet that did not make me refrain from praise. Nor should one imagine that I began only now, after gaining clarity; I praised him before as well. For if I had failed to praise him, karmas would have fallen one upon another and the sufferings they produce for me would have become immeasurably heavy.
+
+Therefore I praised him without allowing even a millet-sized interval of time to be wasted in some other thought. Once I made the attempt, courage arose. Another construction is: fearing the cruelties inflicted by karma, I did not even think of moving away a tiny distance; I remained where I was and praised. Thus everyone should praise without fleeing in fear, and also without allowing even a tiny interval to be diverted to another subject. One should know that if Vāsudeva is not contemplated even for a *muhūrta* or a moment, that omission itself is loss, great wonder, delusion, and distortion: *yat muhūrtaṃ kṣaṇaṃ vāpi vāsudevo na cintyate, sā hāniḥ tan mahat chidraṃ sā bhrāntiḥ sā ca vikriyā*. Knowing that even a single moment away from Emperumān leaves room for increasingly grave misfortune, one should fear the suffering produced by that very act of separation and should not even mentally entertain such departure.
+
+If the reading is *vemmaiyai*, there is a looseness of case construction. *Siṟitaḷavum cella* may mean “fearing and moving even a little distance away,” or “allowing even a small period of time to pass in vain.” The first explanation takes the phrase spatially and connects *añci* with *cella*; the second takes it temporally and connects *añci* with *niṉaiyātu*. *Iṟaiñcum* joins with “golden feet.” *Nāyakat-tāṉ* means one who possesses *nāyakam*, lordship or greatness. The plural *aṭikkaḷ* is an intensified form where one might ordinarily expect *aṭikaḷ*. Alternatively it may be split as *aṭi-k-kaḷ*, suggesting the honey-like sweetness of the flower-like feet — “the divine feet where honey blossoms,” as another Āḻvār says. Or *kaṇ* may be separated to indicate the vastness or greatness of the feet. *Viṉaiyār* denotes previously accumulated evil karma; it can also denote the very “karma” consisting in leaving him and becoming separated. (45)
+
+---
 </details>
 </details>
 
@@ -8266,6 +10067,44 @@ AzhwAr describes further as to what he says every day.
 We will take up the 47^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நாங்கூறும் கூற்றாவதித்தனையே, நாணாளும்  
+தேங்கோத நீருருவன் செங்கண்மால், நீங்காத  
+மாகதியாம் வெந்நரகிற் சேராமற் காப்பதற்கு நீ கதியாம் நெஞ்சே! நினை.
+
+**IAST Transliteration**
+
+nāṅkūṟum kūṟṟāvatittaṉaiyē, nāṇāḷum  
+tēṅkōta nīruruvaṉ ceṅkaṇmāl, nīṅkāta  
+mākatiyām vennarakiṟ cērāmaṟ kāppataṟku nī katiyām neñcē! niṉai.
+
+**English Translation of the Pāsuram**
+
+This alone is the substance of what we shall say day after day: the red-eyed Māl, whose form is like the deep, gathered waters of the sea, is the imperishable and supreme goal; and, to protect us from entering the burning hell of saṃsāra, he himself is the means. O mind, keep this in thought.
+
+**English Translation of the Commentary**
+
+Just as we have praised until now, we must continue praising henceforth. And just as one exhorts others to do so, I must keep telling my own mind the same thing, for the cruelty of *prakṛti* is beyond description. Thus Āḻvār instructs his mind to remain in this state.
+
+**Word-by-word gloss.** *nāḷ nāḷum* — every day; *nām kūṟum kūṟṟu āvatu* — the speech we utter; *ittaṉaiyē* — has only this much as its essential content; *tēṅku ōtam* — the amassed, deep ocean; *nīr uruvaṉ* — he whose form is like its water; *cem kaṇ māl* — Tirumāl with red divine eyes; *nīṅkāta mā kati ām* — is the imperishable and exalted object to be attained; *vem narakil cērāmal kāppataṟku* — to protect us from entering the fierce hell that is saṃsāra; *kati ām* — he is also the means; *neñcē, nī niṉai* — O mind, remember this.
+
+What else remains for us but to continue praising Emperumān just as we have praised him until now? When he himself is both *upeya*, the goal, and *upāya*, the means, why should we think of anything apart from him? O mind, if you constantly hold this truth in awareness, the activity of praising him will likewise continue without interruption.
+
+Some read *nāṉ kūṟum*, “what I say,” but *nām kūṟum* fits the alliterative beauty especially well. In Tamil, *nām* can sometimes be used where “I” is intended. *Kūṟṟu* means saying, speech. One construction is: “This alone is what I speak”; the next three lines then specify what “this” is. Another is: “O mind, the speech spoken jointly by you, me, and the faculty of speech has until now consisted solely in praise concerning Emperumān, and nothing else.” On this reading *nāḷ nāḷum* connects very naturally: throughout the whole span of our life, what we speak is speech concerning Emperumān. If *nāḷ nāḷum* is connected forward, it can modify the command “remember every day.”
+
+*Tēṅkōta nīr uruvaṉ.* When emphasizing the Lord's surging majesty one can compare him to a roaring sea, as in “the one whose colour is that of the resounding ocean.” Here, to communicate tranquility and depth, the comparison is to the sea as gathered and settled. *Ōta-nīr*: both words can refer to the sea, though *nīr* here may specifically mean its water, or “watery quality.”
+
+The first occurrence of *kati* denotes the *upeya*, the goal; the second denotes the *upāya*, the means. In *nī katiyām*, though *nī* appears earlier for metrical/alliterative beauty, syntactically it belongs to the latter sentence. The grammatical subject of both finite predicates is the red-eyed Māl.
+
+By “burning hell” Āḻvār includes all ends other than mokṣa. The command “remember” must not be misconstrued as meaning that nothing whatever in the way of prescribed practice may be performed. According to one's eligibility, some activity may indeed be required; otherwise one would violate scriptural injunction. But even when such an act is performed, it is not an independent means. One must understand that **he**, pleased through the act he causes us to perform, is the true means. That is the awareness taught here. Just as, together with all the attributes of both his *vibhūtis*, he himself is the goal, so too, together with the acts of the nature of distinctive knowledge that he causes through us, he himself is the means. (46)
+
+---
+</details>
 </details>
 
 ## ४७ निनैत्तिऱैञ्जि मानिडवरॊन्ऱिरप्परॆन्ऱे,
@@ -8393,6 +10232,44 @@ emakku uNdO – do we (who have your grace), have?
 
 We will take up the 48^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நினைத்திறைஞ்சி மானிடவ ரொன்றிரப்ப ரென்றே  
+நினைத்திடவும் வேண்டா நீ நேரே, நினைத்திறைஞ்ச  
+எவ்வளவ ரெவ்விடத்தோர் மாலே!, அதுதானும்  
+எவ்வளவு முண்டோ எமக்கு?
+
+**IAST Transliteration**
+
+niṉaittiṟaiñci māṉiṭava roṉṟirappa reṉṟē  
+niṉaittiṭavum vēṇṭā nī nērē, niṉaittiṟaiñca  
+evvaḷava revviṭattōr mālē!, atutāṉum  
+evvaḷavu muṇṭō emakku?
+
+**English Translation of the Pāsuram**
+
+O Māl! Do not even suppose that human beings will rightly understand you, worship you directly, and ask you for some desired fruit. How many are capable of such understanding and direct worship, and in what place are such people found? And as for us, is there even the slightest measure of that attachment to any separate fruit? There is none.
+
+**English Translation of the Commentary**
+
+The Lord might say: “Āḻvār! You declared that I am the means for protecting you from the burning hell. Am I the means only for that? I grant every fruit. Did I not say, ‘Four kinds of virtuous people worship me, Arjuna: the distressed, the seeker of knowledge, the seeker of wealth, and the knower’? Should you not state that too?” Āḻvār answers in his heart: “My Lord! Who, standing directly before you and knowing what you are, could ask you for some other fruit? Alas, people fail to understand your nature and wander elsewhere! I mentioned mokṣa alone because I have not even the least interest in those other fruits; indeed it is for this very reason that I called all other ends ‘hell.’” With this response in mind he speaks this pāsuram.
+
+**Word-by-word gloss.** *mālē* — O Lord filled with loving attachment; *niṉaittu* — understanding that you are the giver of all fruits; *iṟaiñci* — worshipping you alone; *māṉiṭavar oṉṟu irappar* — human beings will ask some fruit; *eṉṟu nī niṉaittiṭavum vēṇṭā* — do not even think this; for *niṉaittu nērē iṟaiñca* — to understand in that way and worship you directly; *e aḷavar?* — how many have such knowledge? *e iṭattōr?* — in what region do such persons dwell? Further, *emakku* — for me and my mind, who have entered upon praising you; *atutuāṉum* — even that attachment to a separate result; *e aḷavum uṇṭō?* — does it exist even in the slightest degree? No.
+
+As the Gītā says, *kṣipraṃ hi mānuṣe loke siddhir bhavati karmajā* — “In the human world, success born of action comes quickly.” It is the habitual tendency of human beings to approach other deities in order to obtain some desired benefit. Persons who directly approach **you** for wealth and similar ends are therefore rare. “How many?” When people desire a fruit, they generally ask only how it can be obtained quickly; who investigates whether it is unfitting to go to an improper refuge to obtain it? “In what place?” If they dwelt in the world of the gods, they might perhaps see those deities in their proper dependent status and, following their example, approach you even for other fruits. But these people live on earth, where the dominion and apparent superiority of the various deities loom especially large.
+
+In truth, though rare, there are indeed some who approach you, and it is also true that you bestow those fruits. I do not deny their existence. But since I myself have not the slightest interest in such goals, I spoke only of what persons like me seek — protection from saṃsāra and attainment of you. This must come from you alone.
+
+*Nērē* indicates approaching him directly rather than by way of another deity. Some explain it as “with him as both what is to be attained and the means of attainment.” Then one must supply after “do not think” something like “when even that is absent”: if people do not even approach you for another result, how much less will they worship you while understanding you yourself as both goal and means? On the straightforward construction, *nērē* means “without another as intermediary.” The Gītā says: *ye 'py anya-devatā-bhaktā yajante śraddhayānvitāḥ, te 'pi mām eva kaunteya yajanty avidhi-pūrvakam* — “Even those devoted to other deities who worship with faith worship me alone, O Kaunteya, though not according to the proper rule.” Thus worship of another deity ultimately reaches him, but it is not direct worship of him. If *nērē* is taken as “properly, according to śāstra” and connected with *niṉaittu*, it also brings out the force of *avidhi-pūrvakam*.
+
+An older explanation seems to understand the middle clause differently: “Who, and to what extent, can truly conceive and worship you as both goal and means? O *Māl*, are you not one whose greatness cannot be circumscribed?” Here *māl* means “the great one.” The intent is that even when someone knows you, because the ordinary mind habitually imposes limitations, he tends to regard you like the other deities and does not conceive you “straight,” that is, as you really are. Under this interpretation, “Does even that exist for us?” means, “Can attachment to other fruits exist in us who have received from you faultless, unclouded knowledge?” Whichever interpretation is adopted, the doctrinal point stands. (47)
+
+---
 </details>
 </details>
 
@@ -8528,6 +10405,42 @@ Instead of this, we could also interpret the meaning in another way – we can c
 
 We will take up the 49^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+எமக்கியாம் விண்ணாட்டுக்கு உச்சமதாம் வீட்டை அமைத்திருந்தோம் அஃதன்றே ஆமாறு, அமைப்பொலிந்த  
+மென்தோளி காரணமா வெங்கோட்டேறேழுடனே  
+கொன்றானையே மனத்துக் கொண்டு.
+
+**IAST Transliteration**
+
+emakkiyām viṇṇāṭṭukku uccamatām vīṭṭai amaittiruntōm aḵtaṉṟē āmāṟu, amaippolinta  
+meṉtōḷi kāraṇamā veṅkōṭṭēṟēḻuṭaṉē  
+koṉṟāṉaiyē maṉattuk koṇṭu.
+
+**English Translation of the Pāsuram**
+
+For ourselves we have fixed upon that release which is higher even than the heavenly world — is not that the fitting course? — by holding in the mind none but Kṛṣṇa, who for the sake of Nappinnai, she of tender arms whose beauty surpasses bamboo, destroyed together the seven bulls with their fierce horns.
+
+**English Translation of the Commentary**
+
+The Lord asks, “You say, ‘Does even the least of that attachment to other fruits exist in us?’ Very well, let it be absent. What, then, **do** you possess?” Āḻvār answers.
+
+**Word-by-word gloss.** *amaippu olinta* — surpassing the symmetry and beauty of bamboo; *mel tōḷi* — Nappinnai of soft shoulders; *kāraṇam ā* — on account of her, as the object to be won; *vem kōṭu ēḻu ēṟu* — the seven bulls with fierce horns; *uṭanē koṉṟāṉaiyē* — Kṛṣṇa who destroyed them all together, in a moment; *yām manattu koṇṭu* — we have placed him in our mind for praise; *viṇ nāṭṭukku* — above the celestial realm; *uccam atu ām vīṭṭai* — mokṣa, the release superior to it; *emakku amaittu iruntōm* — we have established that as what belongs to us; *ām āṟu aḵtu aṉṟē?* — is that not the fitting way? It is indeed.
+
+*Emakku yām* contracts to *emakkiyām*. Nappinnai's shoulders possess softness together with a fresh, rounded beauty surpassing green bamboo. Desiring to obtain her, Kṛṣṇa learned that the seven fierce-horned bulls had been set as the bride-price of valour (*vīrya-śulka*). He effortlessly cast them down and broke their horns. Remembering the love he showed toward one who sought him, becoming absorbed in his *saulabhya*, his easy accessibility, and realizing that praising him **here** is itself great, I have regarded even liberation, which stands higher than the heavenly worlds, as something whose proper place for me is determined only in relation to him. Hence nothing whatsoever of the attachment to lesser fruits mentioned in the preceding pāsuram exists in me.
+
+Because *vīṭu* here can denote Paramapada, *viṇṇāṭu*, “heavenly country,” is taken by some to mean the worlds of Brahmā, Rudra, and other deities, which are below it. Other old explanations are also transmitted. One takes *amaittu iruttal* as “setting aside, deciding that it is not wanted”; *viṇṇāṭu* then denotes *aiśvarya*, celestial prosperity, and *vīṭu* denotes *kaivalya*, isolation of the self, which stands above worldly prosperity. Thus: “We have set aside and renounced even *kaivalya*, which is higher than *aiśvarya*.”
+
+A further interpretation recalls the declaration, “Apart from this taste of experiencing him here, even if I could go and rule Indra's heaven I would not desire that pleasure.” On this view Āḻvār, eager to enjoy Emperumān here, says that he has for the moment set aside even Paramapada, the mokṣa higher than the world of the gods. *Amaittal* can mean restraining, enclosing, reducing, or regarding as secondary; hence this explanation.
+
+Even if *amaippu* is taken positively as “making something fit,” one can explain: we have made fit for ourselves an experience higher even than the “heavenly country” of Paramapada — namely the present, this-worldly experience of Brahman and the act of praising him, while still not released from embodied life. From this standpoint even Paramapada is, for the present purpose, placed below the sweetness of this service. Thus, in accordance with Śrī Deśika's words, *nātha naḥ tṛṇam anyad anyad api vā* — “O Lord, every other thing whatsoever is as straw to us” — the previous pāsuram rejected *aiśvarya*, and this one rejects every independent fruit all the way up to mokṣa, expressing complete absorption in the Lord's praise. All of this was compressed in the previous statement, “Does any measure of it exist for us?” (48)
+
+---
 </details>
 </details>
 
@@ -8679,6 +10592,46 @@ pirindhu Odum vittu – will run (towards him), leaving \[us\]
 We will take up the 50^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கொண்டல்தான் மால்வரைதான் மாகடல்தான் கூரிருள்தான் வண்டறாப்பூவைதான் மற்றுத்தான், கண்டநாள்  
+காருருவம் காண்தோறும் நெஞ்சோடும், கண்ணனார்  
+பேருருவென்றெம்மைப் பிரிந்து.
+
+**IAST Transliteration**
+
+koṇṭaltāṉ mālvaraitāṉ mākaṭaltāṉ kūriruḷtāṉ vaṇṭaṟāppūvaitāṉ maṟṟuttāṉ, kaṇṭanāḷ  
+kāruruvam kāṇtōṟum neñcōṭum, kaṇṇaṉār  
+pēruruveṉṟemmaip pirintu.
+
+**English Translation of the Pāsuram**
+
+Whenever it sees a cloud, a great dark mountain, the vast dark sea, dense darkness, a kāyā flower never deserted by bees, or indeed anything else with a dark appearance, my mind leaves me and runs toward it, thinking, “This is the magnificent divine form of Kṛṣṇa.”
+
+**English Translation of the Commentary**
+
+The question is raised: “Nappinnai actually obtained Kṛṣṇa here before her eyes. Do **you** obtain him in that way?” Āḻvār answers over this and the next pāsuram.
+
+**Word-by-word gloss.** *koṇṭal tāṉ* — a mere cloud; *māl varai tāṉ* — a dark or great mountain; *mā kaṭal tāṉ* — the vast dark sea; *kūr iruḷ tāṉ* — intense darkness; *vaṇṭu aṟā pūvai tāṉ* — the kāyā flower from which bees never depart; *maṟṟu tāṉ* — or anything else whatsoever; *kaṇṭa nāḷ* — on the day it sees such a thing; *kār uruvam kāṇ tōṟum* — whenever it beholds merely a dark form; *kaṇṇaṉār pēr uruvam eṉṟu* — thinking it the majestic divine body of Lord Kṛṣṇa; *neñcu emmai pirintu ōṭum* — my mind separates from me and runs toward it.
+
+When Nappinnai saw Kṛṣṇa directly, her mind could naturally run toward him. My mind, without seeing him, runs even when it sees something that merely resembles him — a forest, a cuckoo, a peacock, a *karuvaḷai* flower, a *kaḷaṅgani* fruit, and so forth, as in *Nācciyār Tirumoḻi* 9.4. If it sees some such object even once, it remains there for the whole day. The appearance resembling the vision of him grows vivid, and the mind begins to think that obtaining him must be easy.
+
+If I were close beside my mind, I could demonstrate by other modes of perception — touch, smell, exact bodily configuration, and so on — that the object is not his form. But I am not there to restrain it. Therefore, when it sees a cloud or one of the other objects, it seizes only the similarity of colour to Emperumān's body, decides, “It is Emperumān,” and runs to it. Whether Emperumān is actually obtainable nearby is a different matter. In imagining that it has seen him, my mind becomes like Nappinnai's mind, which truly did see him.
+
+In *māl varai* and *mā kaṭal*, *māl* and *mā* can convey either greatness or darkness; take whichever sense best fits. The earlier teachers glossed them as “dark mountain” and “dark sea.” The kāyā flower by itself resembles his colour; if bees too remain clustered upon it, how much stronger the resemblance!
+
+Why both *kaṇṭa nāḷ* and *kāṇ tōṟum*? One may divide: “on a day when it sees the cloud and the other specifically named things; whenever it sees some **other** dark form.” Or, according to the elders, pause after *kaṇṭa nāḷ kār uruvam*: even after being instructed, “Look, that is not he,” the poet adds “whenever it sees,” showing that the delusion repeats. Another explanation is that there is no distinction of one day or two days: on **every** day on which it sees such forms, it reacts in the same way; *kaṇṭa nāḷ* thus reinforces *kāṇ tōṟum*.
+
+One may also separate *kaṇṭa nāḷ* and construe it with what follows: even if it sees the object only once, it runs not merely for that instant but remains occupied with it throughout that day. Or: when it sees the cloud and the other objects, or anything else, it does not attend to their individual differences; whenever it sees simply the common feature, a “dark form,” it runs. Once the distinct characteristics of cloud, mountain, sea, and so on are clearly recognized, it may cease running; but when only the dark shape is perceived, it runs. Since “darkness” cannot literally be seen apart from some shaped bearer, the expression “dark form” is like saying “he sees the hawk-form”: it means that the object's specific configuration has not yet been clearly discriminated.
+
+On this last construction the words follow their surface order most naturally. *Pēr uruvu*, “great form,” can also suggest that on seeing something as vast as a cloud the mind thinks, “Could not the one who assumed the immense Trivikrama form possess precisely such a body?” (49)
+
+---
+</details>
 </details>
 
 ## ५० पिरिन्दॊन्ऱु नोक्कादु
@@ -8810,6 +10763,42 @@ validhE kol – how did it become so hardened?
 We will take up the 51^(st) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பிரிந்தொன்று நோக்காது தம்முடைய பின்னே  
+திரிந்துழலும் சிந்தனையார் தம்மை, புரிந்தொருகால்  
+ஆவா வெனவிரங்கா ரந்தோ வலிதேகொல்  
+மாவாய் பிளந்தார் மனம்.
+
+**IAST Transliteration**
+
+pirintoṉṟu nōkkātu tammuṭaiya piṉṉē  
+tirintuḻalum cintaṉaiyār tammai, purintorukāl  
+āvā veṉaviraṅkā rantō valitēkol  
+māvāy piḷantār maṉam.
+
+**English Translation of the Pāsuram**
+
+Those whose thought, separated from every other object and looking at nothing else, wanders continually behind him — does he not lovingly take pity on them even once, crying, “Ah, alas!”? How grievous! Is the heart of him who split the mouth of the great horse-demon Keśi perhaps made of stone?
+
+**English Translation of the Commentary**
+
+Having described how his own mind runs after the Lord, Āḻvār now says that many others too live in constant thought of him and laments that the Lord has not shown them pity as he did toward Nappinnai.
+
+**Word-by-word gloss.** *pirintu* — separated from him, or separated from all other objects; *oṉṟu nōkkātu* — attending to nothing else; *tammuṭaiya piṉṉē* — following only behind him; *tirintu uḻalum* — continually roaming, now through his essential nature, now his divine form, supremacy, *sauśīlya*, and other qualities; *cintanaiyār tammai* — devotees whose minds are thus occupied; *purintu orukāl* — regarding them with affection, at least once; *ā ā ena* — crying “Ah! Ah!” in compassion; *iraṅkār* — he does not show pity; *antō!* — alas, what suffering! *mā vāy piḷantār* — Kṛṣṇa who split the mouth of Keśi in horse-form; *maṉam valitu ē kol* — is his heart perhaps hard like stone?
+
+You ask whether Emperumān comes near to me as he did to Nappinnai. I have already described how **my mind** follows him. There are likewise many people who think of nothing else and whose thought continuously follows his essential nature, divine form, qualities, and especially his supremacy, accessibility, and intimate graciousness. When people follow him in this way at all times, should he not at least once feel a cry of pity arise — “Ah, alas!” — toward them? If he loves them, how can he fail to show compassion? To consider this is painful; if one examines only the outward facts, one is almost forced to say that his heart is hard.
+
+Consider the cowherd women. In Gokula he brought all the gopīs completely under his sway and even performed the *rāsa*-sport with them. Their minds too wandered continually behind him. For their sake he repeatedly removed hostile forces, including the destruction of Keśi. Indeed, the slaying of the horse-demon was among the last great acts he performed in Vṛndāvana. Having split Keśi's mouth and gone to Mathurā, did he ever return again to see those gopīs? Or at least the most distinguished among them, such as Rādhā and Pālikā? Leaving even them aside, did he return to Nappinnai, who until then had scarcely been separated from him even for a day? Yet after he went to Mathurā, all of them continued to possess minds that wandered only behind him. From the visible course of events, therefore, one feels compelled to call his heart “hard.”
+
+Still, perhaps the omniscient Lord has some reason hidden from us, by knowing which we would understand that his heart is not truly hard. The pāsuram leaves room for that possibility in the interrogative *kol*. (50)
+
+---
+</details>
 </details>
 
 ## ५१ मनमाळु मोरैवर्
@@ -8932,6 +10921,44 @@ Unlike engagement with such worldly matters which only gives rise to dissatisfac
 
 We will take up the 52^(nd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மனமாளுமோரைவர் வன்குறும்பர் தம்மை  
+சினமாள்வித்தோரிடத்தே சேர்த்து, புனமேய  
+தண்துழாயானடியைத் தாம் காணுமஃதன்றே வண்துழாம் சீரார்க்கு மாண்பு.
+
+**IAST Transliteration**
+
+maṉamāḷumōraivar vaṉkuṟumpar tammai  
+ciṉamāḷvittōriṭattē cērttu, puṉamēya  
+taṇtuḻāyāṉaṭiyait tām kāṇumaḵtaṉṟē vaṇtuḻām cīrārkku māṇpu.
+
+**English Translation of the Pāsuram**
+
+Those five matchless, violent mischief-makers that rule even the mind — the senses — should have their angry turbulence subdued and be gathered into the one object alone. Then, through the mind itself, one should behold the feet of him who wears cool tulasī flourishing as in rich soil. Is not this the true excellence of noble people whose abundant virtues spread everywhere?
+
+**English Translation of the Commentary**
+
+If, then, one has understood that the Lord's heart appears hard, why direct the mind toward him at all? Āḻvār answers.
+
+**Word-by-word gloss.** *maṉam āḷum* — those that can even bring the mind under their control; *ōr aivar* — the incomparable group of five; *vaṉ kuṟumbar tammai* — the powerful and wicked mischief-makers, namely the five senses; *ciṉam māḷvittu* — making their anger and turbulent passions cease; *ōr iṭattē cērttu* — gathering them into one single object, Emperumān; *puṉam mēya taṇ tuḻāyāṉ aṭiyai* — the feet of him whose cool tulasī flourishes as though rooted in fertile soil; *tām kāṇum aḵtu* — one's beholding them by the mind itself; *vaṇ tuḻām cīrārkku* — for great persons whose noble qualities are generous and wide-spreading; *māṇpu aṉṟē?* — is that not beauty and excellence?
+
+The senses are said to be subordinate to the mind; in actual experience, however, the senses often seize control of the mind itself. Those five are therefore called fierce mischief-makers. One should remove *rāga*, *dveṣa*, and the other disturbances, make the senses subordinate to the mind, join them together with the mind to the one supremely enjoyable divine body of the Lord, and seek to see his feet. To behold him with the mind in this way is true beauty.
+
+Those who become subject to the senses, directing anger toward some other object or even toward the Lord, cannot be called people whose virtues are generous and expansive. The generosity of virtue consists in refusing to impute faults to others. Its “spreading” consists in extending one's regard toward them as possessors of good qualities. Thus it is improper either to attribute fault to Emperumān because “he did not show pity,” or to withdraw from contemplation of his *vātsalya* and other auspicious qualities.
+
+Seeing him with the outer senses, as one sees external objects, is not the greatest achievement; nor is it reasonable to lament simply because such external sight is absent. The higher course is to withdraw those senses from external objects, collect them into the mind, and behold him with that inner eye. Indeed, when he occasionally grants an external manifestation, it is in order to establish and strengthen precisely this inner vision.
+
+After Kṛṣṇa had left the gopīs and did not return to them, they met him again at Kurukṣetra through the course of divine providence. There he told them in substance: “Do you refrain from thinking me ungrateful? Union and separation occur under the operation of karma. Devotion to me is what leads to mokṣa. The fact that the love which will bring you to me has arisen with such force in you is itself your great fortune.” This is taught in *Bhāgavata Purāṇa* 10.82. Therefore the intended teaching is that one should become a person of generous, far-spreading virtue and behold him with the eye of the mind. One may recall here the *Perumāḷ Tirumoḻi* decade beginning “Even if you do not prevent the sorrow you give me...”
+
+*Ōr iṭattē* can also mean “in the mind alone.” *Puṉam mēya*: the tulasī becomes especially luxuriant by resting upon Emperumān's divine body, just as a plant thrives when rooted in fertile ground. The correct reading is *tām kāṇum*, “they themselves behold,” not *tāṉ kāṇum*. *Tuḻām* is a contracted form of *tuḻāvum*, “spreading, ranging.” *Māṇpu* means beauty or greatness. One should remember the Upaniṣadic statement, *kaścid dhīraḥ pratyag-ātmānam aikṣad āvṛtta-cakṣur amṛtatvam icchan* — “A certain wise one, desiring immortality, turned his sight inward and beheld the inner self.” (51)
+
+---
 </details>
 </details>
 
@@ -9107,6 +11134,44 @@ AzhwAr says further on that this feature is applicable not only to the sensory p
 We will move on to the 53^(rd) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மாண்பாவித்தஞ்ஞான்று மண்ணிரந்தான் மாயவள் நஞ்சு  
+ஊண்பாவித்துண்டான தோருருவம், காண்பான் நங் கண் அவா மற்றொன்று காணுறா சீர்பரவாது  
+உண்ணவாய் தானுறுமோ வொன்று.
+
+**IAST Transliteration**
+
+māṇpāvittaññāṉṟu maṇṇirantāṉ māyavaḷ nañcu  
+ūṇpāvittuṇṭāṉa tōruruvam, kāṇpāṉ naṅ kaṇ avā maṟṟoṉṟu kāṇuṟā cīrparavātu  
+uṇṇavāy tāṉuṟumō voṉṟu.
+
+**English Translation of the Pāsuram**
+
+Our eyes long to behold that incomparable form of him who, on that day, assumed the manner of a young brahmacārin and begged the earth, and who made the poison of the deceitful Pūtanā into food and consumed it. They will not turn to behold another thing. And will this mouth, instead of spreading his glory, become attached to consuming something else? Surely not.
+
+**English Translation of the Commentary**
+
+This pāsuram expands the instruction “gather those five fierce mischief-makers into one place.” By citing the eyes, chief among the organs of knowledge, and the mouth/speech, chief among the organs of action, Āḻvār indicates that **all** the senses are to remain absorbed in one object.
+
+**Word-by-word gloss.** *a ñāṉṟu* — when the time came to subdue Mahābali; *māṇ pāvittu* — displaying the state of a brahmacārin; *maṇ irantāṉ* — he who begged three paces of land; *māyavaḷ nañcu* — the poison of the deceitful Pūtanā; *ūṇ pāvittu* — making it into food; *uṇṭāṉatu* — the Lord who ate it; *ōr uruvam* — his incomparable divine form; *kāṇpāṉ* — to see and enjoy it; *nam kaṇ avām* — our eyes are eager; *maṟṟu oṉṟu kāṇ uṟā* — they do not turn toward seeing anything else; *vāy tāṉ* — and our mouth; *cīr paravātu* — abandoning the recitation of his auspicious qualities; *oṉṟu uṇṇa uṟumō?* — will it become attached to consuming something else? It should not.
+
+That he who is eternally the Lord of Śrī should become a tiny brahmacārin and beg for land is itself astonishing. Later he became Trivikrama in a manner that would make even masters of illusion exclaim, “What wonder is this!” Yet something still more astonishing occurred when, in his infancy, the deceitful Pūtanā lovingly lifted him like a true mother and offered him her breast: the poison she had applied became for the Teacher of the world, as it were, a delicious sweet food — “it became tasteful to the Lord of the universe.”
+
+Our eyes desire to see both the beautiful form with which he enchanted Mahābali and the exquisite infant form in which he drank poison. They have no wish for other objects. Likewise speech has entered the state expressed as “the mouth will praise none but him”: it wants only to describe the auspicious qualities of such a Lord.
+
+*Māṇ pāvittu*: *māṇ* denotes the state of a *māṇi*, a brahmacārin. The sense is that, though not truly limited to that condition, he enacted the role of a young celibate student. *Ūṇ pāvittu* means “making it food.” Thus the two occurrences of *pāvittu* are understood with two closely related senses: “enacting/assuming” and “making into.”
+
+Some explain *kaṇ avā* as “the eyes have desire.” Because *kaṇ* is carried forward into *kāṇ uṟā*, the plural “eyes” is understood. One may even divide the preceding as *kaṇ avām* / *kaṇ avāvum*, comparable to the contraction *tuḻām* from *tuḻāvum*.
+
+*Paravātu* means “without praising.” *Vāy* can denote the physical mouth or the faculty of speech. Strictly, eating is done not by speech but by the mouth, or by the tongue considered as another sense-organ. Yet because the same mouth is the locus of both tongue and speech and serves as the instrument of eating and of praise, there is no difficulty in saying that it should praise him rather than eat something else. Alternatively, if “eating by speech” is metaphorically taken as “uttering some statement,” the sense is: speech will not utter anything else instead of praising him. (52)
+
+---
+</details>
 </details>
 
 ## ५३ ऒन्ऱुण्डु शॆङ्गण्
@@ -9229,6 +11294,44 @@ AzhwAr proves that this is due to the perplexity in his mind . . . .
 
 We will take up the 54^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஒன்றுண்டு செங்கண்மால்! யானுரைப்பது, உன்னடியார்க்கு  
+என்செய்வ னென்றே யிருத்தி நீ, நின்புகழில்  
+வைகுந்தம் சிந்தையிலும் மற்றினிதோ நீயவர்க்கு  
+வைகுந்த மென்றருளும் வான்.
+
+**IAST Transliteration**
+
+oṉṟuṇṭu ceṅkaṇmāl! yāṉuraippatu, uṉṉaṭiyārkku  
+eṉceyva ṉeṉṟē yirutti nī, niṉpukaḻil  
+vaikuntam cintaiyilum maṟṟiṉitō nīyavarkku  
+vaikunta meṉṟaruḷum vāṉ.
+
+**English Translation of the Pāsuram**
+
+O red-eyed Māl! There is one thing I must say. You remain forever thinking, “What more can I do for my servants?” Yet is the heaven you grant them, called Vaikuṇṭha, truly sweeter than their very mind abiding here in your glory? Surely not.
+
+**English Translation of the Commentary**
+
+Having taught the greatness of fixing the mind on Emperumān together with all the senses, Āḻvār now demonstrates that greatness from the Lord's own standpoint and thereby reveals his extraordinary affection for his devotees.
+
+**Word-by-word gloss.** *cem kaṇ māl* — O Lord with red divine eyes, full of loving attachment; *yāṉ uraippatu oṉṟu uṇṭu* — there is one matter I will state clearly; *eṉ ceyvaṉ* — “What shall I do [for them]?”; *eṉṟē* — with this intention alone; *uṉ aṭiyārkku* — toward your servants; *nī irutti* — you remain. Further, *niṉ pukaḻil vaikum tam cintaiyilum* — compared with the meditation of those whose minds abide in your qualities; *vaikuṇṭam eṉṟu avarkku nī aruḷum vāṉ* — the supreme heaven you grant them under the name Vaikuṇṭha; *maṟṟu iṉitō?* — is that other thing truly sweeter? No.
+
+*Uṉ aṭiyārkku* may also be connected with “I shall say”: “I will tell your devotees this truth as well — that you are always thinking only, ‘What can I do for them?’ and that even the Vaikuṇṭha you grant is not more delightful than the state in which they hold you in their minds.”
+
+However much he has done, he never regards it as enough; he keeps thinking, “What more can I do?” Did he not say that Draupadī's cry remained in his heart like an unpaid debt accumulating interest? Even after doing so much for her, he did not think he had done anything sufficient. Rather, he regarded **her cry to him** as though she had conferred a special benefit upon him. According to the saying that he bears even a mere *añjali* as a crushing burden of indebtedness, the smallest act performed by one who has become his servant appears enormous to him. Therefore even granting Paramapada does not make him feel that he has given an adequate return.
+
+Is this only a description of the Lord's subjective feeling? No. Even in reality, though Vaikuṇṭha is praised as supremely great, the point under discussion need not make it greater than the present state. “Vaikuṇṭha” is the place of the *vikuṇṭhas*, those free of every obstruction. There the residents have no obstacle either in knowledge or in conduct. Reaching that realm and gaining such freedom is indeed great. Yet there, the mind does not rest upon his *pukaḻ*, his glorious acts, **in the same way as here**. Here “glory” especially includes the destruction of enemies and the manifestation of *saulabhya* and *sauśīlya*. What enemy exists for those already in Paramapada? Wonder and joy at seeing the Lord destroy a powerful enemy arise precisely for minds that feel vulnerable and fear hostile forces.
+
+Thus, if the matter is examined from this angle, the experience of embodied devotees who are deeply absorbed in Emperumān possesses a distinctive relish not duplicated there. If he leaves them in saṃsāra for this purpose, however, they must also undergo suffering; if he takes them to Paramapada, this particular emotional mode diminishes. Perhaps, Āḻvār suggests, this is why the Lord himself seems unable to find a single uncomplicated answer to the question, “What more shall I do for them?” (53)
+
+---
 </details>
 </details>
 
@@ -9390,6 +11493,44 @@ AzhwAr explains further on, as to why the sin ran away. . . .
 We will move on to the 55^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வானோ மறிகடலோ மாருதமோ தீயகமோ  
+கானோ ஒருங்கிற்றும் கண்டிலமால், ஆனீன்ற  
+கன்றுயரத் தாமெறிந்து காயுதிர்த்தார் தாள் பணிந்தோம்  
+வன் துயரை யாவா மருங்கு.
+
+**IAST Transliteration**
+
+vāṉō maṟikaṭalō mārutamō tīyakamō  
+kāṉō oruṅkiṟṟum kaṇṭilamāl, āṉīṉṟa  
+kaṉṟuyarat tāmeṟintu kāyutirttār tāḷ paṇintōm  
+vaṉ tuyarai yāvā maruṅku.
+
+**English Translation of the Pāsuram**
+
+We bowed at the feet of him who seized the calf born of a cow, hurled it high, and made the fruits fall from the tree. And our hard afflictions — our sins — vanished so completely that we do not see them even nearby. Ah, wonder! Where did they all go: to the sky, the surging sea, the wind, the fire, or the forest?
+
+**English Translation of the Commentary**
+
+One might ask whether, even when we are absorbed in inward contemplation here, obstacles will not interfere. Āḻvār answers that, because we have bowed to the Lord who destroys even an enemy that comes disguised as a familiar companion, our sins disappeared without leaving any trace of where they went.
+
+**Word-by-word gloss.** *āṉ īṉṟa kaṉṟu* — the calf apparently born from one of the cows being tended, namely Vatsāsura in calf-form; *tām uyara eṟintu* — he, knowing it to be an Asura, whirled and hurled it upward; *kāy utirttār* — he who thereby made the wood-apple fruits fall; *tāḷ paṇintōm* — we have taken refuge in his feet; *vaṉ tuyarai* — the sins that until then clung to and afflicted us; *maruṅgum kaṇṭilam* — we do not see them even nearby; *ā ā, āl* — wonder upon wonder; therefore, *oruṅkiṟṟu* — where did all that misery go? *vāṉō* — into the sky? *maṟi kaṭalō* — into the ocean whose waves roll and overturn? *mārutamō* — into the wind? *tī akamō* — into fire? *kāṉō* — into the forest? Where indeed?
+
+Vatsāsura entered one of the calves apparently born of the cows Kṛṣṇa himself tended and tried to harm him while remaining indistinguishable from the rest. The Lord recognized him, seized the calf by the legs, whirled it until its life left, and hurled it upon a wood-apple tree so that the fruits fell as well. Thus by a single effort he destroyed both hostile forces. We bowed to the feet of that omniscient and omnipotent Lord. At that very moment the sins that had clung to us without leaving vanished so thoroughly that they cannot be seen even beside us. Did they fly upward into the sky, plunge downward into the sea, get blown sideways by the wind, get burned by fire, or set out on a “great departure” and disappear into a vast forest? In any event they will not return to us.
+
+One may recall here Śrī Deśika's verse beginning *mātar bhārati* in the *Nyāsa-tilaka*, which contemplates *prapatti* as the act by which obstacles to *kaiṅkarya* are removed.
+
+The received reading is *oruṅkiṟṟum kaṇṭilam*, not *oruṅkiṟṟuk kaṇṭilam*, and the elders likewise accepted it. If *kaṇṭilam* were directly connected with *oruṅkiṟṟu*, the word *maruṅgu* would be left without syntactic connection. Periyavāccāṉ Piḷḷai therefore explains that the sentence ends with *oruṅkiṟṟu*, “it went somewhere,” while *um kaṇṭilamāl* joins with *maruṅgu*: “we did not see it even nearby.” *Oruṅkiṟṟu* is thus a finite verb. Or it may mean “the place where it gathered itself.” The particle *um* coordinates two propositions: we bowed, **and** the sins were no longer seen. Hence there was not even the smallest interval between the bowing and their disappearance.
+
+Another explanation is: “We did not see the hard sorrow that had stood upon us either upon us any longer or even nearby.” The exclamation *ā ā* expresses both, “What cruelty these mighty sins possessed!” and “What greatness belongs to *prapatti*!” According to the older explanation, *āl* means “therefore.” *Maṟi-kaṭal* is the sea whose waves overturn from below to above. (54)
+
+---
+</details>
 </details>
 ## ५५ मरुङ्गोद मोदुम्
 
@@ -9519,6 +11660,40 @@ Next, the pAsuram says about the place where emperumAn carried out sAdhanAnushtA
 
 We will take up the 56^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மருங்கோதம் மோதும் மணி நாகணையார்  
+மருங்கெ வரவரியரேலும், ஒருங்கே  
+எமக்கவரைக் காணலாமெப்பொழுதுமுள்ளால் மனக்கவலை தீர்ப்பார் வரவு.
+
+**IAST Transliteration**
+
+maruṅkōtam mōtum maṇi nākaṇaiyār  
+maruṅke varavariyarēlum, oruṅkē  
+emakkavaraik kāṇalāmeppoḻutumuḷḷāl maṉakkavalai tīrppār varavu.
+
+**English Translation of the Pāsuram**
+
+Even if he who reclines upon the jeweled serpent, beside whom the ocean's waves strike, cannot leave that couch and come near us, we can behold him inwardly at all times, complete and undivided. Thus the anxiety of the mind concerning his coming is removed.
+
+**English Translation of the Commentary**
+
+Since the obstacles have disappeared without trace, nothing prevents us from seeing him inwardly here; nor need there be anxiety merely because there is no external physical union.
+
+**Word-by-word gloss.** *maruṅgu ōtam mōtum* — beside Śeṣa the waves of the ocean strike; *maṇi nāgam* — Ananta, whose hoods bear jewels; *aṇaiyār* — he who has him as his couch; *maruṅgē vara* — to leave that couch and come near us; *ariyar ēlum* — even if that is difficult; *varavu* — concerning his coming; *maṉak-kavalai* — the anxiety in our mind; *tīrppār avarai* — that serpent-couched Lord who removes it; *oruṅgē* — in one complete and unified manner; *eppoḻutum emakku kāṇal ām* — we can see him at all times.
+
+The waves of the Milk Ocean strike the mountain-like body of Tiruvanantāḻvān, cooling him and making him an especially pleasing couch for Emperumān. The Lord may be unable, as it were, to leave such a couch and come here. Since what pleases **him** is also what matters most to us, we have no mental grief that “he has not come.” And precisely because he has removed that grief, I continually behold him inwardly in one unified mode — full, of the nature of love, together with Śrī and all his attendants. Nothing is lacking.
+
+Some construe *tīrppār varavu* as “the serpent-couched Lord who, **by his coming**, removes the mind's anxiety.” That would imply that anxiety remains until he actually comes. Since Āḻvār's present intention is that there is no anxiety even if he does not come externally, we have instead taken *varavu* in the locative sense: “the anxiety concerning his coming is removed.” It can also mean “he removes the very arising of mental anxiety.” If one nevertheless wishes to preserve a secondary strand in which Āḻvār does long for his coming, the instrumental construction, “he will remove the anxiety by his arrival,” is also possible.
+
+Or one may treat *maṉak-kavalai tīrppār varavu* as a separate sentence: even if he cannot come now, we can behold him completely within; if we continue to behold him in this way, then in due course he will come and by his arrival remove the remaining anxiety of the mind. This too is grammatically defensible. (55)
+
+---
 </details>
 </details>
 
@@ -9665,6 +11840,40 @@ If no activity had been performed as means, would the benefit be small? AzhwAr r
 We will move on to the 57^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வரவாறொன்றில்லையால் வாழ்வினிதால், எல்லே!  
+ஒருவாறொருவன் புகாவாறு, உருமாறும்  
+ஆயவர்தாம் சேயவர்தாம் அன்றுலகம் தாயவர்தாம்  
+மாயவர் தாம் காட்டும் வழி.
+
+**IAST Transliteration**
+
+varavāṟoṉṟillaiyāl vāḻviṉitāl, ellē!  
+oruvāṟoruvaṉ pukāvāṟu, urumāṟum  
+āyavartām cēyavartām aṉṟulakam tāyavartām  
+māyavar tām kāṭṭum vaḻi.
+
+**English Translation of the Pāsuram**
+
+There is no means of my own by which this blessed experience came to me, yet the life of direct realization is wonderfully sweet — ah, what marvel! The wondrous Lord, who alters the display of his transcendent form, who though himself supreme became a cowherd, who is still far from some, and who once measured all the worlds, has himself shown a path by which a person unable to enter the other disciplines may come to him.
+
+**English Translation of the Commentary**
+
+Āḻvār rejoices that even this inner direct realization has arisen for him without the prescribed discipline of *bhakti-yoga* having been performed by him as an independent means.
+
+**Word-by-word gloss.** *varavu āṟu oṉṟu illai* — there is no means of my own by which this present life of realization came; *vāḻvu iṉitu* — yet this direct experience is exceedingly sweet; *āl, āl, ellē* — wonder, wonder, what marvel! *uru māṟum* — he who modifies the way his supremacy and other transcendent features are displayed; *āyavar tām* — though he remains himself, he became a cowherd; *cēyavar tām* — even then he remains very distant for some; *aṉṟu ulagam tāyavar tām* — when the time came to subdue Mahābali, he measured the entire world, filled with the righteous and unrighteous alike; *māyavar tām kāṭṭum vaḻi* — the path shown by that wondrous Lord himself; *oru āṟu* — apart from the graded disciplines of karma-, jñāna-, and bhakti-yoga; *oruvan pukāvāṟu* — so that one who is incapable of entering them need not enter them: namely, the path of *prapatti*.
+
+Some connect *oru āṟu oruvan pukāvāṟu uru māṟum*: he changes his own mode and himself carries the burden so that incapable persons need not perform those arduous disciplines. That is the sense under that construction.
+
+Rather than interpreting *kāṭṭum vaḻi varavāṟu oṉṟillai* as “there is no path at all shown by him,” it is more fitting to take *kāṭṭum vaḻi* as *prapatti* and *oru āṟu* as the other course culminating in *bhakti-yoga*. The three exclamatory expressions *āl*, *āl*, and *ellē* can appropriately be distributed over three separate clauses, each marking a distinct wonder. (56)
+
+---
+</details>
 </details>
 
 ## ५७ वऴित्तङ्गु अल्
@@ -9798,6 +12007,40 @@ AzhwAr asks further that for one who annihilated the demon hiraNya (hiraNya kash
 
 We will take up the 58^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வழித்தங்கு வல்வினையை மாற்றானோ நெஞ்சே  
+தழீ இக்கொண்டு போரவுணன் தன்னை, சுழித்தெங்கும்  
+தாழ்விடங்கள் பற்றிப் புலால் வெள்ளந் தானுகள  
+வாழ்வடங்க மார்விடந்த மால்.
+
+**IAST Transliteration**
+
+vaḻittaṅku valviṉaiyai māṟṟāṉō neñcē  
+taḻī ikkoṇṭu pōravuṇaṉ taṉṉai, cuḻitteṅkum  
+tāḻviṭaṅkaḷ paṟṟip pulāl veḷḷan tāṉukaḷa  
+vāḻvaṭaṅka mārviṭanta māl.
+
+**English Translation of the Pāsuram**
+
+O mind! Will Māl, who seized the battling Asura Hiraṇya in his embrace and tore open his chest so that the flood of flesh and blood swirled and ran through every hollow place and his life came to an end, fail to remove the terrible karmas that stand obstructing our path? Surely he will remove them.
+
+**English Translation of the Commentary**
+
+After saying that the experience is sweet and that the Lord “changes his form,” Āḻvār remembers how Emperumān manifested in a form impossible to classify and himself destroyed the false life and hostile obstacle confronting Prahlāda. By that example he establishes that the Lord himself bears the burden of the prapanna and accomplishes what must be done.
+
+**Word-by-word gloss.** *neñcē* — O my mind; *pōr avuṇaṉ taṉṉai* — the Asura Hiraṇya engaged in combat; *taḻīik koṇṭu* — taking him in an embrace, holding him down so he could not rise; *pulāl veḷḷam tāṉ* — the flood of his flesh and blood; *tāḻviṭaṅgaḷ paṟṟi* — flowing into all the low-lying places; *eṅgum cuḻittu ukaḷa* — swirling and rolling everywhere; *vāḻvu aṭaṅga* — so that his life ended; *mārbu iṭanta māl* — the loving Lord who tore open his chest; *vaḻi taṅgu val viṉaiyai* — the cruel karmas lodged as obstacles in our path; *māṟṟāṉō?* — will he not remove them? Removing them is his very nature.
+
+Prahlāda's own experience of the Lord did not diminish in the least. Nevertheless, when one looks from the standpoint of the world and according to Hiraṇyakaśipu's intention, the Asura's acts were thoroughly evil. Unable to endure the persecution, the Lord suddenly appeared in a form that could be called neither human nor lion. He seized the boon-strengthened Asura who still rushed into battle, tore open his mighty chest, and caused a flood of blood to pour forth. If he acted so for Prahlāda, what doubt can there be that he will remove the terrible karmas that arise specifically as obstacles and afflictions for devotees like us?
+
+*Vaḻi taṅgu* means “intruding and standing on the road,” like a stranger who has come to lodge where he does not belong; the karmas ought to have gone elsewhere. *Taḻīi* means “embracing, clasping.” *Pōr* may also be understood adverbially, “in battle.” (57)
+
+---
 </details>
 </details>
 
@@ -9942,6 +12185,42 @@ In the same way, AzhwAr is asking for non-forgetfulness and establishes his atta
 We will take up the 59^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மாலே! படிச்சோதி மாற்றேலினி, உனது  
+பாலே போற்சீரில் பழுத்தொழிந்தேன், மேலால்  
+பிறப்பின்மை பெற்றடிக்கீழ்க் குற்றேவலன்று  
+மறப்பின்மை யான் வேண்டும் மாடு.
+
+**IAST Transliteration**
+
+mālē! paṭiccōti māṟṟēliṉi, uṉatu  
+pālē pōṟcīril paḻuttoḻintēṉ, mēlāl  
+piṟappiṉmai peṟṟaṭikkīḻk kuṟṟēvalaṉṟu  
+maṟappiṉmai yāṉ vēṇṭum māṭu.
+
+**English Translation of the Pāsuram**
+
+O Māl! From now on, do not remove the radiant realization of your divine form. I have ripened completely in your auspicious qualities, delicious like milk. The treasure I ask for is not merely that, later, I should gain freedom from birth and perform service beneath your feet; what I ask is never to forget you.
+
+**English Translation of the Commentary**
+
+Āḻvār declares that, just as for Prahlāda, what he wants is the experience of Emperumān **here and now**.
+
+**Word-by-word gloss.** *mālē* — O great and loving Lord; *iṉi* — henceforth; *uṉatu paṭi cōti māṟṟēl* — do not remove the awareness, the luminous appearance, of your divine form; *pālē pōl uṉatu cīril* — in your auspicious qualities, sweet and nourishing like milk; *paḻuttu oḻintēṉ* — I have become fully mature and ripened in mind; *yāṉ vēṇṭum māṭu* — the wealth I seek; *maṟappiṉmai* — is non-forgetfulness of you; *mēl āl* — at some later time; *piṟappu iṉmai peṟṟu* — attaining absence of further birth; *aṭi-k-kīḻ kuṟṟēval* — rendering intimate service under your feet; *aṉṟu* — is not, by itself, what I am asking for now.
+
+If I were not absorbed in your auspicious qualities, meditation on you might conceivably fail to be delightful. But because that absorption has become extremely strong in me, the manifestation of you that arises is itself transformed into pure love. From now on, do not make that manifestation cease.
+
+You bear the name *Māl*, which suggests both supremacy and loving accessibility. Yet I am not now asking merely, “Grant me Paramapada so that I may perform uninterrupted service there.” Grant instead that for all time and even through seven times seven births I should never forget you, so that this manifestation may continue without interruption exactly as it is. If, when the karma that has begun to bear fruit is exhausted, you say that you will grant me mokṣa because there is no other course, what can I do against your will? But the thing I **ask you for now** is perpetual experience of you here. The intention is: do not take away this present absorption merely in order to give me the other one.
+
+*Paṭi-cōti*: *cōti* normally means radiance, but here it is taken in the sense of conscious manifestation or appearance. “Non-forgetfulness is what I desire” should be remembered in connection with the prayer, “Whether my dwelling be in heaven or on earth ... even at death may I contemplate your two feet”: the essential petition is that remembrance never change. (58)
+
+---
+</details>
 </details>
 
 ## ५९ माडे वरप्पॆऱुव
@@ -10074,6 +12353,40 @@ AzhwAr is asking whether the reason for their delaying this process is in line w
 
 Let us take up the 60^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மாடே வரப்பெறுவராமென்றே வல்வினையார்  
+காடானுமாதானும் கைக்கொள்ளார், ஊடேபோய்ப்  
+பேரோதம் சிந்து திரைக்கண்வளரும் பேராளன்  
+பேரோதச் சிந்திக்கப் பேர்ந்து.
+
+**IAST Transliteration**
+
+māṭē varappeṟuvarāmeṉṟē valviṉaiyār  
+kāṭāṉumātāṉum kaikkoḷḷār, ūṭēpōyp  
+pērōtam cintu tiraikkaṇvaḷarum pērāḷaṉ  
+pērōtac cintikkap pērntu.
+
+**English Translation of the Pāsuram**
+
+The terrible karmas withdraw the moment one merely thinks of reciting the names of the sovereign Lord who reclines amid the spray of the great waves in the Milk Ocean; yet they do not go away and take possession of some forest or other distant place. They linger nearby, thinking, “Perhaps we shall again get a chance to return to his side.”
+
+**English Translation of the Commentary**
+
+Earlier Āḻvār said: “We bowed to Emperumān's feet; our hard afflictions went off somewhere — perhaps to the sky, the sea, the wind, the fire, or the forest.” It is possible that, even **before** the bowing, the karmas had already decided they could no longer remain when we merely formed the intention to recite his name. Yet they did not go far away. Why? They may be wandering nearby in the hope that, because the removal produced by the mere intention of name-recitation is so effortless, they might somehow return and trouble us again. Āḻvār thus brings out a distinction between the thought of *nāma-saṅkīrtana* and the decisive protection of *prapatti*. The avatārikai becomes clear when one attends closely to the words “thinking to recite the name” in the pāsuram.
+
+**Word-by-word gloss.** *val viṉaiyār* — the cruel karmas; *pēr ōtam* — the great Milk Ocean; *ūṭē pōy* — going into its midst; *cintu tirai* — the waves that break and scatter upon the serpent couch; *kaṇ vaḷarum* — he who reposes in yogic sleep; *pēr āḷaṉ* — the sovereign Lord of all; *pēr ōta cintikka* — as soon as one thinks of uttering his divine names; *pērntu* — they move away from us; *kāṭāṉum ātāṉum kaik-koḷḷār* — but they do not go and settle in a forest or any other place; because *māṭē varap peṟuvar ām eṉṟē* — they think, “Perhaps we may be able to come back and remain nearby again.”
+
+*Māṭu* here means “side, vicinity”; in the previous pāsuram it meant “wealth.” *Kāṭāṉum* deliberately recalls the earlier “perhaps the forest,” while *ātāṉum* includes the other possibilities such as “the sky.” Some connect *ūṭē pōy* with *tirai*: the great waves travel into the midst and strike the couch. *Cintu tirai* are waves that scatter. Because the mountain-like serpent couch prevents the full force of the waves from crashing directly upon Emperumān, only cool spray falls pleasantly over his divine body.
+
+One may object: in the earlier pāsuram all the sins were said to have gone, whereas here sins are again spoken of as remaining. Some resolve this by saying that, when Āḻvār reflects afresh on the cruelty of this world that gives darkness, it now appears to him as though karmas might still lurk nearby. Yet even the wisest experience the difficulties of embodied existence, and we need not interpret the verse in a way that contradicts Āḻvār's conviction that his inner realization of the Lord will never be destroyed. Therefore we have explained it as a comparison of two stages: the mere thought of name-recitation drives the sins away, while *prapatti* secures their definitive inability to obstruct. Accordingly, *eṉṟē* is taken not as an uncertain “perhaps,” but with emphatic force, “thinking precisely thus.” (59)
+
+---
 </details>
 </details>
 
@@ -10213,6 +12526,46 @@ AzhwAr tells his heart further “Before you choose either of the two paths whic
 We will take up the 61^(st) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பேர்ந்தொன்று நோக்காது பின்நிற்பாய் நில்லாப்பாய்  
+ஈன் (ஈர்ந்த?) துழாய்மாயனையே யென் நெஞ்சே, பேர்ந்தெங்கும்  
+தொல்லைமா வெந்நரகிற் சேராமற் காப்பதற்கு  
+இல்லை காண் மற்றோரிறை.
+
+**IAST Transliteration**
+
+pērntoṉṟu nōkkātu piṉniṟpāy nillāppāy  
+īṉ (īrnta?) tuḻāymāyaṉaiyē yeṉ neñcē, pērnteṅkum  
+tollaimā vennarakiṟ cērāmaṟ kāppataṟku  
+illai kāṇ maṟṟōriṟai.
+
+**English Translation of the Pāsuram**
+
+O my mind! Having turned from everything else, remain following only the wondrous Lord who wears delightful, cool tulasī; or if you fail to remain so, then fail — yet understand this much clearly: there is no other Lord who can protect us from being cast away from happiness and entering the ancient, vast, burning hell of saṃsāra in any creation.
+
+**English Translation of the Commentary**
+
+If contemplation of Emperumān itself drives away karma, one might suppose that merely thinking about reciting the name of that great Lord is superfluous. Āḻvār therefore speaks to his mind in a certain manner in order to make explicit the doctrinal point that the Lord alone rescues us from the descent into hell.
+
+**Word-by-word gloss.** *eṉ neñcē* — O my mind; *pērntu* — having turned away from other objects, or from the wondrous Lord if the syntax is taken negatively; *oṉṟu nōkkātu* — without directing attention elsewhere; *īṉ/īrnta tuḻāy māyaṉaiyē* — only the wondrous Lord adorned with enjoyable, cool tulasī; *piṉ niṟpāy* — continue standing behind him, following him; *nillāppāy* — if you do not remain, then do not. *eṅgum* — in any cycle of creation; *pērntu* — being cast away from the region of happiness; *tollai mā vem narakil* — into the ancient, immense, fierce hell; *cērāmal kāppataṟku* — to protect us from reaching it; *maṟṟu ōr iṟai illai kāṇ* — know that there is no other Lord.
+
+Emperumān wears in abundance exquisitely enjoyable garlands of cool tulasī. His supremacy is manifest, and yet the more one experiences him, the more he appears ever-new and astonishing. Therefore you, my good mind, will naturally continue thinking of him; once you have thought of him, you will not depart and turn to something else. Even if you fail to remain so, so be it: the result is merely that you lose a special positive enjoyment. There is no doubt, however, about the removal of the great negative evil. Who besides him can rescue us from the fierce hells that are recreated in every cosmic cycle, just as the heavenly worlds are, and whose stream of recurrence is beginningless? He alone is Lord. He himself has definitively taught that even resolving to utter his name can accomplish such protection.
+
+Śrī Deśika likewise sings: *ramā-dayita raṅga-pūra-maṇi kṛṣṇa viṣṇo hare, trivikrama janārdana triyuga-nātha nārāyaṇa; itīva śubha-nāmadhēyāni yaḥ paṭhati ... na tasya yama-vaśyatā, naraka-pāta-bhītiḥ kutaḥ* — in substance, “He who recites such auspicious names as Beloved of Ramā, Jewel of Śrīraṅgam, Kṛṣṇa, Viṣṇu, Hari, Trivikrama, Janārdana, Lord of the three ages, Nārāyaṇa — how could he be subject to Yama, and whence could he have fear of falling into hell?”
+
+The alliteratively fitting reading may be *īrntuḻāy*, comparable to forms such as *īrntamiḻ*.
+
+This pāsuram is not spoken in rejection of the mind; it uses the address to disclose a doctrinal truth. One might ask: “Only the *nitya-vibhūti* is literally beginningless and endless; can hell be like that?” Some answer by citing the Gītā, *śukla-kṛṣṇe gatī hy ete jagataḥ śāśvate mate*, where both the bright and dark routes are called abiding or eternal. The permanence of a “place” can be said of both. Paramapada is specially called *nitya-vibhūti* because those who reach it never return.
+
+But this must not be misunderstood as saying that the Gītā's “dark path” is the path to hell, or that hell is beginningless and endless in exactly the same sense as Paramapada. The dark route is the smoke-led path connected with return from heavenly worlds. *Prakṛti* itself is without beginning and end in the relevant sense, but all material worlds, including hells, have beginnings and endings in each cycle. They are called beginningless only in the sense of an untraceably beginningless **continuum** (*pravāhānādi*). The word-gloss above makes this distinction clear. The *nitya-vibhūti*, by contrast, has neither origination nor destruction. (60)
+
+---
+</details>
 </details>
 
 ## ६१ इऱै मुऱैयान्
@@ -10341,6 +12694,42 @@ The rest of the pAsuram mentions about what kainkaryam the celestial entities ca
 
 We will take up the 62^(nd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+இறைமுறையான் சேவடி மேல் மண்ணளந்த வந்நாள்  
+மறைமுறையால் வானாடர்கூடி, முறை முறையின்  
+தாதிலகு பூத்தெளித்தா லொவ்வாதே, தாழ்விசும்பின்  
+மீதிலகித் தான் கிடக்கும் மீன்.
+
+**IAST Transliteration**
+
+iṟaimuṟaiyāṉ cēvaṭi mēl maṇṇaḷanta vannāḷ  
+maṟaimuṟaiyāl vāṉāṭarkūṭi, muṟai muṟaiyiṉ  
+tātilaku pūtteḷittā lovvātē, tāḻvicumpiṉ  
+mītilakit tāṉ kiṭakkum mīṉ.
+
+**English Translation of the Pāsuram**
+
+Do not the stars that shine upon the vast, far-stretching sky resemble the pollen-bright flowers that, on the day he measured the earth, the dwellers of heaven gathered and, according to Vedic ordinance and the order proper to each of their ranks, showered upon the red foot of him who alone possesses true lordship?
+
+**English Translation of the Commentary**
+
+Āḻvār wishes to expand the statement “know that there is no other Lord” by showing, through the Trivikrama incarnation, that he alone is the universal sovereign. His gaze falls upon the sky and the stars shining there, and he draws them into his experience of Trivikrama through a striking poetic fancy.
+
+Ciṟiyāccāṉ is quoted as saying: “Just as ordinary people cannot turn their minds away from sound and the other sense-objects, the Āḻvārs cannot turn away from the subject of Bhagavān.” The earlier teachers therefore explain that whenever objects of the world entered their awareness, the Āḻvārs naturally perceived them with Emperumān placed foremost. One should not ask how this pāsuram arises without direct connection to the preceding one; the connection is precisely this movement from “he alone is Lord” to the image of all the gods worshipping his Trivikrama foot.
+
+**Word-by-word gloss.** *tāḻ visumpiṉ mītu tāṉ ilaki kiṭakkum mīṉ* — the stars shining over the extended heavens; *maṇ aḷanta a-nnāḷ* — on that day when he measured the worlds; *iṟai muṟaiyāṉ* — he whose proper status is that of the Lord; *cē aṭi mēl* — upon his red divine foot; *vāṉāṭar kūṭi* — the inhabitants of the heavenly regions, Brahmā, Rudra, and the other gods, having assembled; *maṟai muṟaiyāl* — according to the injunctions of the Veda; *muṟai muṟaiyiṉ* — in the graded order corresponding to their several stations; *tātu ilaku pū teḷittāl* — if they scattered flowers radiant with pollen; *ovvātē?* — do the stars not look exactly like those flowers?
+
+Look at these stars shining in the immense sky. When Emperumān, measuring the earth, extended one red foot everywhere upward, Brahmā, Rudra, and the other gods gathered. Following Vedic prescription, and understanding that the Tall Lord alone possesses lordship intrinsically whereas whatever lordship they themselves have is adventitious and derivative, they stood in rows according to the hierarchy assigned to each by scripture and showered upon that divine foot fresh flowers rich with pollen. The stars now shining in the sky seem to be those very flowers still glittering upon the foot. The pāsuram therefore establishes that he, whom all gods worship, alone is truly Lord.
+
+In *tāḻ-visumpu*, *tāḻ* can mean “long, extended.” Alternatively it may suggest that, when he took the Trivikrama form, the sky itself lay humbled beneath him. In *mītu ilakit tāṉ*, *tāṉ* may be merely expletive: “on the sky itself.” Or the meaning can be that the flowers, as it were, remained shining on the sky rather than falling elsewhere. The entire heaven full of stars thus appears as though his red foot had expanded through it and the gods' flower-offerings remained scattered upon it. *Mīṉ* means “star.” (61)
+
+---
 </details>
 </details>
 
@@ -10473,6 +12862,44 @@ peru marundhu Am – is a great medicine
 
 We will move on to the 63^(rd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மீனேன்னும் கம்பின் வெறியென்னும் வெள்ளிவேய்  
+வானென்னும் கேடிலா வான்குடைக்குத், தானோர்  
+மணிக்காம்பு போல் நிமிர்ந்து மண்ணளந்தான், நங்கள்  
+பிணிக்காம் பெரு மருந்து பின்.
+
+**IAST Transliteration**
+
+mīṉēṉṉum kampiṉ veṟiyeṉṉum veḷḷivēy  
+vāṉeṉṉum kēṭilā vāṉkuṭaikkut, tāṉōr  
+maṇikkāmpu pōl nimirntu maṇṇaḷantāṉ, naṅkaḷ  
+piṇikkām peru maruntu piṉ.
+
+**English Translation of the Pāsuram**
+
+The sky is an imperishable vast parasol: the stars are its ribs, the round moon and Venus and the other bright bodies are its silver ornaments. He rose upright beneath it like its unique sapphire-studded shaft and measured the earth. That Lord is, beyond merely saving us from hell, the great medicine for the disease of our saṃsāra.
+
+**English Translation of the Commentary**
+
+Āḻvār now imagines those very stars as the ribs of a royal parasol and continues contemplating Trivikrama's greatness. The Lord does not merely prevent a fall into hell; he is the supreme medicine that removes the entire disease of saṃsāra.
+
+**Word-by-word gloss.** *mīṉ eṉṉum kampiṉ* — having as its ribs the long stars; *veṟi eṉṉum* — round bodies such as Venus and the moon; *veḷḷi vēy* — as its silver tubes or ornaments; *kēṭu ilā vāṉ eṉṉum vāṉ kuṭaikku* — for the vast parasol called the sky, not easily destroyed; *tāṉ ōr maṇi-k-kāmpu pōl nimirntu* — he himself rose like its incomparable shaft fashioned of a dark-blue gem; *maṇ aḷantāṉ* — and measured the earth; *piṉ* — beyond that, or thereafter; *naṅgaḷ piṇikku* — for our disease of saṃsāra; *peru maruntu ām* — he is the great remedy that cures everything.
+
+If the reading is *kampil*, the locative has the sense “in which the ribs are,” hence still “possessing ribs.” *Kampu* means a small rod or branch. Āḻvār imagines the stars as the supporting ribs by which the cloth of a parasol is held spread out. Since the other luminous objects are compared to silver and jewels, some explain the stars too as lofty substances like pearls.
+
+Though *mati eṉṉum* (“the moon called...”) would have produced easy alliteration, the text has *veṟi eṉṉum*, “roundness,” because a royal parasol requires many ornaments arranged above and below; this allows the moon together with Venus and other bright planets to be included. *Vēy* denotes a hollow tube, reed, or tubular ornament.
+
+The word *tāṉ* indicates that Emperumān's divine body rose up to and beyond the sky; therefore the **whole body** can be conceived as the sapphire shaft of the cosmic parasol. One may alternatively restrict the image to his raised left leg.
+
+*Piṉ* can mean “for all later time,” or simply “in addition to what was said previously.” It may also mean, “since the preceding pāsuram has established him as the one worshipped by all gods.” (62)
+
+---
 </details>
 </details>
 
@@ -10614,6 +13041,54 @@ The water laden cloud (which reached the ocean) after losing the air which pushe
 We will take up the 64^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பின்துரக்கும் காற்றிழிழந்த சூல்கொண்டல் பேர்ந்தும் போய்  
+வன் திரைக்கண் வந்தணைந்த வாய்மைத்தே, அன்று  
+திருச்செய்ய கேமியான், தீயரக்கி மூக்கும்  
+பருச்செவியுமீர்ந்த பரன்.
+
+**IAST Transliteration**
+
+piṉturakkum kāṟṟiḻiḻanta cūlkoṇṭal pērntum pōy  
+vaṉ tiraikkaṇ vantaṇainta vāymaittē, aṉṟu  
+tirucceyya kēmiyāṉ, tīyarakki mūkkum  
+parucceviyumīrnta paraṉ.
+
+**English Translation of the Pāsuram**
+
+A rain-heavy cloud, lowered by the wind that drives it back, moves away and then returns to settle amid the strong waves: it has the very likeness of that Supreme Lord who once, bearing the beautiful red discus, went forth, caused the nose and great ears of the wicked demoness Śūrpaṇakhā to be cut, and then returned again to the ocean of firm waves.
+
+**English Translation of the Commentary**
+
+After looking at the stars in the sky and seeing them as the fresh flowers once showered upon the Trivikrama foot, Āḻvār sees a dark cloud that had been driven forward by the wind and then carried back again. He joins that too to the experience of Emperumān, comparing it to the cloud-dark Rāma who entered an incarnation, accomplished its purpose, and then returned to his previous divine station.
+
+**Word-by-word gloss.** *piṉ turakkum* — driving it back toward the place from which it came; *kāṟṟu iḻinta* — lowered or made to descend by the wind; *cūl koṇṭal* — a cloud pregnant with rain; *tiru* — possessed of auspicious majesty; *ceyya kēmi-yāṉ* — he who bears the red discus; *tī arakki* — the evil demoness Śūrpaṇakhā; *mūkkum* — her nose; *paru ceviyum* — her large ears; *īrnta paraṉ* — the Supreme Lord who caused them to be cut; *aṉṟu* — at the time of Rāvaṇa's oppression; *pōy* — going forth into incarnation; *pērntum* — returning again; *vaṉ tiraik-kaṇ* — to the firm-waved Milk Ocean; *vantu aṇainta vāymaittē* — the cloud possesses the very likeness of his coming back and reclining there.
+
+A storm cloud rises and moves through the sky. Then a contrary wind drives it backward and makes it descend. Seeing this, Āḻvār remembers the cloud-dark Lord. He imagines the lightning flashing upon the cloud as the radiant red Sudarśana in the Lord's hand; the cloud's first movement outward becomes the incarnation undertaken for the destruction of all Rākṣasas, beginning with the punishment of the wicked demoness whose nose and ears were cut; and its being driven back and lowered again becomes Rāma's return to the Milk Ocean after completing the incarnation. Though the actual cutting of Śūrpaṇakhā's nose and ears was performed by Lakṣmaṇa, it is properly treated as Rāma's act because Lakṣmaṇa acted as his servant and by his command.
+
+The textual reading and syntax of this pāsuram require extended discussion. The commentators read *kāṟṟiḻanta* in one transmission, while *kāṟṟiḻinta* is another old reading. Nampiḷḷai presented to Nañjīyar a new construction regarded as superior. Before that, two other constructions had been current; in both, the first two lines supply the simile and the latter two the object compared.
+
+The first older construction is: “The Supreme Lord who bears the divine discus and cut the evil demoness's nose resembles the cloud which, lacking a wind to keep driving it onward, returns and joins the sea.” On this interpretation, because *paraṉ* is masculine while *vāymaittu* is a neuter predicative form, one must effectively alter the construction to something like *vāymaiyaṉ*. To remove this defect a second explanation arose. There *paṭi*, “the condition/form,” is supplied after *paraṉ*: “the condition of the Supreme Lord has the likeness of the rain-cloud returning to the sea.” Apart from inserting this unexpressed word, the meaning does not materially differ from the first explanation.
+
+Nampiḷḷai rejected both and, without adding any missing word, made *koṇṭal*, “cloud,” the grammatical subject of the neuter predicate *vāymaittu*. On his construction, the words up to “cloud” describe the object being compared, while from *pērntum pōy* onward the comparison itself is supplied: “The cloud has the likeness of that Supreme Lord — the red-discus bearer who caused the evil demoness's nose and great ears to be cut — going forth and then returning again to the strong-waved ocean.” In this explanation, *vaṉ tiraikkaṇ vantaṇainta* no longer says that a cloud departed from and then returned to the physical sea; it describes Emperumān returning to the Milk Ocean. This is the superior construction.
+
+A question then arises: if the Lord who returned to the ocean is the simile, should not the cloud too be explicitly said to return to the place from which it came? From *piṉ turakkum kāṟṟiḻanta* one might understand only “a cloud lacking a wind that continues to push it onward,” not necessarily that it returned. To answer this under the reading *iḻanta*, one must labor to infer that the absence of a forward-driving wind implies the cloud's return.
+
+To avoid that difficulty, the present commentary slightly adjusts the account. Two old readings are actually attested: *kāṟṟiḻanta* (“having lost the wind”) and *kāṟṟiḻinta* (“having been lowered by the wind”). Both are well known in the mūla and commentary editions. Those who gave the first two constructions naturally preferred *iḻanta*, since they understood “joining the waves” as the cloud's return to the sea. But no inquiry was then made into which reading Nampiḷḷai himself intended. Moreover, under that reading the qualifying phrase becomes nearly superfluous, and taking *piṉ turakkum* to mean “a wind following from behind and pushing” is not natural; one would more readily expect an expression equivalent to “driving forward.”
+
+If instead we read *kāṟṟiḻinta* and understand “a cloud acted upon by a wind that drives it backward,” everything in Nampiḷḷai's comparison is directly represented: *piṉ*, “backward,” already implies that the cloud had first moved forward from one place; it then returns. There is no need to insist that the cloud literally arose from the sea and returned to the same sea. The Āḻvār is gazing at the sky; it is enough that a cloud moved from one region of the sky to another and, under a reversing wind, came back. He compares that visible motion with Emperumān's going forth from his prior station and returning to it. Thus *kāṟṟiḻinta* is best understood as the reading agreeable to Nampiḷḷai: “made to descend by the wind,” “subdued by the wind,” or “having the wind descend upon it.” If one can obtain the same sense from *iḻanta*, that reading may be retained. Periyavāccāṉ Piḷḷai's commentary says merely “the wind that drives backward,” not specifically “standing behind and driving,” which supports this interpretation.
+
+*Pērntum pōy*: since *vantu* occurs later, *pōy* cannot naturally mean “having gone away from the cloud's current point” and is understood of the Lord “going forth from the Milk Ocean to the place of incarnation.” *Tiru-ceyya-nēmi-yāṉ* can also be split as “the beautiful red-discus bearer who is joined with Śrī.” It is well known that Śrī flashes like lightning, and equally that the discus shines like lightning — compare “flashing like the discus.” The phrase “bearing the beautiful red discus” suggests the Lord's pre-incarnation transcendent status; “cutting” suggests the state during the incarnation; and “the Supreme Lord returning again” suggests the return to the prior condition. At the same time, the word *paraṉ* marks that his supremacy persists even during incarnation.
+
+The variant *pari-cevi*, “horse-like ears,” is much less well attested; *pari* would mean horse. Since *kāṟṟiḻinta* is both well attested and contextually fitting, it should not be discarded merely to accommodate a rarer reading elsewhere. (63)
+
+---
+</details>
 </details>
 
 ## ६४ परनामवनादल् पाविप्पराहिल्,
@@ -10732,6 +13207,57 @@ kalandhu thozhAvE – will they not join together and worship him?
 
 We will take up the 65^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பரனா மவனாதல் பாவிப்பராகில்  
+உரனா லொருமூன்று போதும், மரமேழன்று  
+எய்தானைப் புள்ளின்வாய் கீண்டானையே, அமரர்  
+கைதான் தொழாவே கலந்து.
+
+**IAST Transliteration**
+
+paraṉā mavaṉātal pāvipparākil  
+uraṉā lorumūṉṟu pōtum, maramēḻaṉṟu  
+eytāṉaip puḷḷiṉvāy kīṇṭāṉaiyē, amarar  
+kaitāṉ toḻāvē kalantu.
+
+**English Translation of the Pāsuram**
+
+If the gods reflect that the one who has descended here is truly the Supreme, will not their hands join together in worship, with their whole heart, at all three times of every day, before him who in the Rāma incarnation once pierced the seven trees and who in the Kṛṣṇa incarnation split the beak of Bakāsura?
+
+**English Translation of the Commentary**
+
+Āḻvār clarifies that the one who is Supreme before and after an incarnation is equally Supreme **during** the incarnation. Why speak only of Trivikrama? If the gods recognize the supremacy present in the Rāma and Kṛṣṇa incarnations also, they cannot refrain from worshipping him.
+
+A second contextual explanation is also possible. Even if reciting his names prevents one from falling into hell, someone may fear that the gods themselves could obstruct continued experience of him. The preceding three pāsurams have displayed his greatness as the emperor over all deities. For one who understands this, all the gods stand with folded hands toward such a devotee just as they do toward the Lord. On this reading too there is no need to fear them as obstacles.
+
+**Word-by-word gloss.** *amarar* — the gods; *avaṉ* — the one who has incarnated; *paraṉ ātal* — his being the Supreme Person; *pāvippar ākil* — if they reflect upon and understand it; *aṉṟu maram ēḻu eytāṉai* — him who in the Rāma incarnation pierced seven *sāla* trees with one arrow; *aṉṟu puḷḷiṉ vāy kīṇṭāṉai* — him who in the Kṛṣṇa incarnation split the mouth of Bakāsura; *oru mūṉṟu pōtum* — at each of the three daily periods; *uraṉāl* — with the heart, with full inner awareness; *amarar kai kalantu toḻāvē?* — will not the hands of the gods join and worship him?
+
+Rāma concealed his supremacy from ordinary humans, not from the gods. Hence after Rāvaṇa's destruction Brahmā, Rudra, and the others assembled and openly declared his divine status. Moreover he had incarnated in response to their own prayer, so they could hardly be wholly unaware. Even if they momentarily fall under Māyā and forget, a little reflection restores their knowledge. Therefore, however ordinary he may appear in human form, they cannot but fold their hands and worship him.
+
+To reassure the distrustful Sugrīva, Rāma displayed superhuman strength by sending a single arrow through seven trees, a mountain, and into the nether regions. Kūrattāḻvān celebrates the wonder in a Sanskrit verse:
+
+*śālān hi sapta sa-girīn sa-rasātalān yān*  
+*ekeṣu manda-javato nirapatrayas tvam;*  
+*teṣv eka-vivyathana-khinna-kapi-praṇunnaṃ*  
+*śākhāmṛgaṃ mṛgayase sma kathaṃ sahāyam?*
+
+“You pierced the seven sāla trees, together with mountain and nether regions, with a single arrow, without fatigue. Yet how wondrous that you wandered seeking as ally a forest-monkey who could be worn out merely by shaking one of those trees and who might even be defeated by another monkey!”
+
+Likewise, in the Kṛṣṇa incarnation he removed the fear of the cowherds, who did not yet understand his greatness, by splitting the beak of Bakāsura; the commentary refers to the explanation of Periyāḻvār's pāsuram beginning *paḷḷattil mēyum*.
+
+Supremacy during incarnation is even more explicitly announced in the Kṛṣṇa incarnation than in the Rāma incarnation. Kṛṣṇa himself says, *avajānanti māṃ mūḍhā mānuṣīṃ tanum āśritam, paraṃ bhāvam ajānanto mama bhūta-maheśvaram* — “Fools disregard me when I have assumed a human form, not knowing my supreme nature as the great Lord of beings.” The mention here of “him who split the bird's mouth” deliberately reinforces that point. This construction accords well with both the arrangement of the pāsuram and the older commentary.
+
+Another interpretation is also given. Though less natural syntactically, its doctrinal meaning is sound: “If human beings, taking as their object the one who pierced the seven trees and split the bird's mouth precisely in his incarnation-state, continually contemplate with their heart that he is the Supreme, then the gods themselves will fold their hands and worship **those humans**.” To obtain this reading one must carry the clause after *pāvippar ākil*, supply “taking refuge in” after “him who split,” supply “human beings” as the subject of “contemplate,” and supply “those who contemplate” as the object of “worship” instead of the immediately preceding Lord. These are the syntactic costs of the reading. The second avatārikai above was included to accommodate it.
+
+In *paraṉām*, *ām* may be expletive. *Uraṉ* means strength or awareness. Since Sanskrit *uras* can yield Tamil *uram*, and in Vedic usage words for heart can imply devotion — compare *hṛdā manīṣā* — one may take *uraṉ* here as devotion if desired. Even if one keeps *uram*, the alliteration is not greatly harmed, but the instrumental would normally be *urattāl*; to preserve meter, *m/n* alternation yields *uraṉāl*. *Kai-tāṉ*: *tāṉ* is merely expletive. (64)
+
+---
 </details>
 </details>
 
@@ -10862,6 +13388,44 @@ What is that, which has to be done?
 
 We will take up the 66^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கலந்து நலியும் கடுந்துயரை நெஞ்சே!  
+மலங்க வடித்து மடிப்பான், விலங்கல் போல்  
+தொன்மாலைக் கேசவனை நாரணனை மாதவனைச்  
+சொன்மாலை எப்பொழுதும் சூட்டு.
+
+**IAST Transliteration**
+
+kalantu naliyum kaṭuntuyarai neñcē!  
+malaṅka vaṭittu maṭippāṉ, vilaṅkal pōl  
+toṉmālaik kēcavaṉai nāraṇaṉai mātavaṉaic  
+coṉmālai eppoḻutum cūṭṭu.
+
+**English Translation of the Pāsuram**
+
+O mind! In order to batter, confuse, and crush the severe afflictions that cling together and torment us, always adorn with garlands of words the ancient Māl whose love stands mountain-like, Keśava, Nārāyaṇa, Mādhava, the Lord of Śrī.
+
+**English Translation of the Commentary**
+
+Up to pāsuram 45 Āḻvār had continued praising Emperumān with the declaration, “I praised with speech.” In pāsuram 46 he turned to the mind — “O mind, remember!” — and entered an extended discussion of that meditative remembrance. Having now completed it, he returns to the earlier activity of adorning the Lord with verbal garlands and commands that this be done at all times.
+
+**Word-by-word gloss.** *neñcē* — O my mind; *kalantu* — joining themselves together; *naliyum* — tormenting us; *kaṭum tuyaraip* — the severe sins and sufferings; *malaṅga aṭittu* — striking them so that they reel in confusion; *maṭippāṉ* — in order to crush and trample them; *vilaṅkal pōl* — like a mountain; *tol mālai* — the Lord whose loving attachment is beginningless; *kēcavaṉai* — Keśava, Lord of Brahmā and Rudra, or slayer of Keśi; *nāraṇaṉai* — the one denoted by the name Nārāyaṇa; *mātavaṉai* — Mādhava, the consort of Śrī; *col-mālai* — with garlands of words; *eppoḻutum cūṭṭu* — adorn him at all times; make him resplendent through ceaseless praise.
+
+O mind, do not suppose that a small verbal garland placed once upon Nārāyaṇa will suffice and that thereafter every sin has vanished forever. Severe sins do not merely afflict one by one; they combine and torment jointly. Even while knowledge and speech concerning Emperumān are present, certain deeply rooted karmic tendencies can remain intermixed and cause pain. Because *sattva*, *rajas*, and *tamas* coexist in body and mind, their effects too become intermingled. Just as criminals may be beaten and trampled until their minds are confounded, we must seek repeated ways of destroying these hostile tendencies.
+
+For persons who still possess such body and senses, it is not easy to pass even a moment without some fault. Therefore, both to deny faults an opportunity to arise and to remove whatever does arise from moment to moment, keep adorning the Lord ceaselessly with garlands of words and make him rejoice in the blemish-removing fragrance of praise.
+
+His loving attachment to us has been mountain-like from beginningless time. He is the one who, as Keśava, destroys hostile forces such as Keśi and removes evil; he alone is the cause of all; the auspicious qualities of Nārāyaṇa are beyond the tongue's capacity to exhaust; and as Mādhava he shines together with the great Goddess, who brings us near him, blesses us, and causes us to receive his grace. Such a Lord alone is our object of worship. Therefore, since sins continue to fall away as we go on speaking of him, continue placing the verbal garland upon him without cessation.
+
+*Vilaṅkal pōl* may alternatively be taken as an adjective of Emperumān himself, “mountain-like.” *Keśava* can be explained as “the one who slew the Asura Keśi and thereby removes every evil,” or “the one of beautiful hair,” in addition to the theological derivation mentioned above. (65)
+
+---
 </details>
 </details>
 
@@ -10995,6 +13559,46 @@ adhu sonnEn – I have instructed (you) this previous meaning.
 
 We will take up the 67^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சூட்டாய நேமியான் தொல்லரக்கனின்னுயிரை  
+மாட்டே துயரிழைத்த மாயவனை, ஈட்ட  
+வெறிகொண்ட தண் துழாய் வேதியனை, நெஞ்சே!  
+அறிகண்டாய் சொன்னேன் அது.
+
+**IAST Transliteration**
+
+cūṭṭāya nēmiyāṉ tollarakkaṉiṉṉuyirai  
+māṭṭē tuyariḻaitta māyavaṉai, īṭṭa  
+veṟikoṇṭa taṇ tuḻāy vētiyaṉai, neñcē!  
+aṟikaṇṭāy coṉṉēṉ atu.
+
+**English Translation of the Pāsuram**
+
+O mind, know now that wondrous Lord: he bears the sharp and splendid discus; he brought suffering close upon the cherished life of the ancient Rākṣasa Rāvaṇa; he wears cool tulasī whose clustered fragrance spreads richly; he is the One known through the Veda. Understand him — I have already told you the means for doing so.
+
+**English Translation of the Commentary**
+
+Having instructed the mind to adorn the Lord continually and thereby remove the sins that arise from moment to moment, Āḻvār now says: with the obstacles thus cleared away, obtain all the knowledge of him that becomes manifest.
+
+**Word-by-word gloss.** *neñcē* — O my mind; *cūṭṭu āya nēmi-yāṉ* — he who possesses the sharp, or splendidly ornamented, divine discus; *tol arakkaṉ* — Rāvaṇa, a Rākṣasa of ancient standing; *iṉ uyirai* — his cherished life or self; *māṭṭē* — right beside him, in the midst of his own people; *tuyar iḻaitta* — he who brought suffering upon it; *māyavaṉai* — the Lord of wondrous power; *īṭṭa/eṇṭa veṟi koṇṭa taṇ tuḻāy* — he whose cool tulasī garlands are closely gathered and rich in fragrance; *vētiyaṉai* — the Lord known by the Veda; *aṟi kaṇṭāy* — know and realize him now; *atu coṉṉēṉ* — I have already told you that secret, the means for this knowledge.
+
+*Cūṭṭāy* may be divided as *cūṭu āy*: though *cūṭu* can mean a head-ornament, here it would mean ornament generally. It may also be taken from “heat,” giving “the exceedingly hot discus.” In the Rāma incarnation the Lord wielded the Śārṅga bow, so the discus functioned there chiefly as an ornament. The point would then be: although he possessed the blazing discus, he did not even need to give it an opportunity; he destroyed the enemy with arrows alone. Rāvaṇa only later realized, after suffering, the truth expressed in the thought, “I consider the heroic Rāghava to be Nārāyaṇa himself, free of all defect.” The epithet “discus-bearer” hints that the very Cakrapāṇi had become Rāma.
+
+*Tol arakkaṉ*: Rāvaṇa had been a Rākṣasa for a very long time; he had even fought Anaraṇya, an ancient king of that dynasty. *Iṉ uyirai māṭṭē tuyar iḻaitta*: if *uyir* means the self, one may ask whether one should say “he caused suffering **to** the self.” The case is understood without explicit marking. Further, *iṉ uyir* can mean the self that had always enjoyed pleasure and arrogantly expected only further pleasure; the Lord caused even that self to taste distress. *Māṭṭē* then emphasizes that this happened right there before Rāvaṇa's attendants. Rāvaṇa had suffered solitary defeats elsewhere, from Vāli and others; but here the special humiliation was that suffering came upon him amid all his sons, ministers, kinsmen, and servants.
+
+If *iṉ uyir* means “dear life-breath,” the sense is that Rāvaṇa prized his life. When, after the first battle, Rāma thoroughly humiliated him and then said, *gacchānujānāmi* — “Go; I permit you to depart and return” — Rāvaṇa did not refuse to retreat on the grounds that flight from battle was shameful. He left because of his attachment to life. The word *iṉ*, “sweet, dear,” indicates this. Yet the Lord brought suffering right beside that dear life. The commentary recalls how, remembering Rāma's arrows “shining like Brahmā's staff and flashing like lightning,” the lord of the Rākṣasas trembled, sat among his people trying to steady his body, cried out “I have been defeated by a human!” and hastened to awaken Kumbhakarṇa. Alternatively, the phrase may allude to the terrible repeated severing of Rāvaṇa's heads in battle.
+
+*Māyavaṉ*: Rākṣasa “illusion” consists in engaging in cruel acts without understanding one's true position. Emperumān's *māyā* is the opposite marvel: he hides his limitless power and presents himself as though equal to Rāvaṇa and the others. *Īṭṭa* is connected with the greatness proclaimed of him by Brahmā and the gods. *Īṇṭu*, “drawn near,” may have been strengthened for alliteration; or *īṭṭam* can mean a gathered cluster.
+
+Why does Āḻvār say “I told **that**” rather than “I told this”? *Atu* does not refer simply to the content of this pāsuram. It refers to the hidden principle already taught: if you continually adorn him with verbal garlands and thereby keep removing karmic obstructions, knowledge of him will grow and become manifest. That is the secret previously stated. (66)
+
+---
 </details>
 </details>
 
@@ -11132,6 +13736,40 @@ When his heart asks him as to what it should do, AzhwAr tells it . . . .
 
 We will move on to the 68^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அதுவோ நன்றென்றங்கமருலகோ வேண்டில் அதுவோ பொருளில்லை யன்றே, அதுவொழிந்து மண்ணின்றாள்வேனெனிலும் கூடும் மடநெஞ்சே!  
+கண்ணன் தாள் வாழ்த்துவதே கல்.
+
+**IAST Transliteration**
+
+atuvō naṉṟeṉṟaṅkamarulakō vēṇṭil atuvō poruḷillai yaṉṟē, atuvoḻintu maṇṇiṉṟāḷvēṉeṉilum kūṭum maṭaneñcē!  
+kaṇṇaṉ tāḷ vāḻttuvatē kal.
+
+**English Translation of the Pāsuram**
+
+O simple mind! If, thinking “That higher state is excellent,” you desire the world where the immortals eternally dwell — even that is no independent goal of worth. The very moment such desire arises, abandon it. Even if you choose instead to remain here upon earth and rule it, that can be acceptable — provided you learn only this: praise the feet of Kṛṣṇa.
+
+**English Translation of the Commentary**
+
+Āḻvār explains what the knowledge just spoken of is for. Its highest expression is not a separate desire to obtain mokṣa, but the continuing act of praising the Lord.
+
+**Word-by-word gloss.** *maṭa neñcē* — O unknowing, innocent mind; *atu ō naṉṟu eṉṟu* — if, thinking “that higher state is good”; *aṅgu amar ulagu ō vēṇṭil* — you desire the world of the eternal *sūris* above; *atu ō poruḷ illai* — even that, viewed as a separate end, is not the true *puruṣārtha*; *aṉṟē* — at the very moment you begin to desire it; *atu oḻintu* — let that desire fall away; *maṇ niṉṟu āḷvēṉ eṉilum* — even if you say, “I shall remain upon earth and rule”; *kūṭum* — that too can be compatible; therefore *kaṇṇaṉ tāḷ vāḻttuvatē kal* — learn and practice only the praising of Kṛṣṇa's feet.
+
+One may think that leaving this world and going upward is necessarily superior, and therefore desire Paramapada, the highest among all upper worlds and the abode filled with eternal *sūris*. Yet even that is not the thing to be sought **as something independent of the Lord's present service**. At the very instant the mind begins to desire it as a separate fruit, let that desire go and prefer to remain here praising Kṛṣṇa. If necessary, I might even remain on earth as a great king ruling it. According to the Upaniṣadic style, “Let him be a vigorous young man, learned and strong,” one may posit whatever earthly excellence one likes. None of that is objectionable if the praise of the Lord is never abandoned.
+
+Those who think, “That other world is better than this one,” and seek heavenly regions learn from scripture itself that those realms contain many forms of suffering. Suppose one sets those aside and seeks the deathless Paramapada filled with the eternal *sūris*, saying “That indeed is good.” There the sufferings of the lower heavens do not exist, but from the angle presently under discussion it is still “not the thing.” One may object: “But Paramapada contains complete experience of Brahman!” Certainly. Yet when the distinctive sweetness of praising him **here** is examined, even that transcendent experience does not appear to Āḻvār as a separate goal to be coveted at the expense of the present service. Therefore it is best to remain on earth and praise.
+
+Even if one says “I will remain on earth and rule,” there is no fault if such worldly activity can coexist with unbroken praise. Could the same not be said of heaven? The Upaniṣad itself teaches gradations: “Here the self is seen as in a mirror; in the world of the Fathers as in a dream; in the Gandharva world as a reflection in water; in Brahmā's world as light and shade distinctly joined” — the *yathādarśe* passage of the *Kaṭha Upaniṣad*. Just before this it also warns that failure to realize here entails grave loss. In those enjoyment-worlds, it is much harder than in this *karma-bhūmi* to turn away from their pleasures and maintain praise directed solely to Emperumān.
+
+The first interrogative *ō* in *atuvō* marks how highly the mind esteems that fruit; the *ō* in *ulagō* marks the teacher's astonishment at the mind's desire; the second *atuvō* carries disparagement of the supposed goal. The reading is not *atu ōr poruḷ*, “that is one object.” *Amar-ulagu* can mean “the world of the immortals” or “the permanently abiding world.” In the older commentary *aṉṟē* is connected with the preceding sentence; joining it below is less elegant. One may also read it rhetorically as “Is not what I say correct?” if desired. (67)
+
+---
 </details>
 </details>
 
@@ -11281,6 +13919,42 @@ The reference is to a narration regarding a sage saubhari who took fifty human f
 We will take up the 69^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கல்லும் கனைகடலும் வைகுந்த வானாடும்  
+புல்லென்றொழிந்தன கொல் ஏ பாவம், வெல்ல  
+நெடியான் நிறங்கரியானுள் புகுந்து நீங்கான்  
+அடியேனது உள்ளத்தகம்.
+
+**IAST Transliteration**
+
+kallum kaṉaikaṭalum vaikunta vāṉāṭum  
+pulleṉṟoḻintaṉa kol ē pāvam, vella  
+neṭiyāṉ niṟaṅkariyāṉuḷ pukuntu nīṅkāṉ  
+aṭiyēṉatu uḷḷattakam.
+
+**English Translation of the Pāsuram**
+
+The lofty dark Lord, whose greatness surpasses all other greatness, has entered the inmost chamber of this servant's heart and refuses to leave. Alas! Have the sacred hill, the roaring Milk Ocean, and the heavenly realm of Vaikuṇṭha therefore become for him mere grass — abandoned and empty?
+
+**English Translation of the Commentary**
+
+Āḻvār has declared his own preference: rather than going to Paramapada, he delights in remembering and praising the Lord here. He now reveals that Emperumān's own preference seems to correspond exactly to this.
+
+**Word-by-word gloss.** *vella neṭiyāṉ* — the one so exalted that he surpasses every lofty reality; *niṟam kariyāṉ* — the Lord dark in complexion; *aṭiyēṉatu uḷ pukuntu* — entering the body and inner awareness of me, his servant; *uḷḷattu akam nīṅkāṉ* — he does not leave the innermost chamber of the heart. Therefore, *kallum* — even Tirumalai, the sacred hill; *kanai-kaṭalum* — the resounding Milk Ocean; *vaikuṇṭa vāṉāṭum* — and the heavenly country of Vaikuṇṭha, Paramapada; *pul eṉṟu oḻintana kol?* — have they become empty, dismissed by him as mere grass? *ē pāvam!* — alas, what a pitiable state!
+
+Though vast enough to be manifest simultaneously throughout all worlds, this dark Lord has somehow entered the heart of me, his lowly servant, and, judging it the most congenial place, remains without leaving. It therefore appears that he has abandoned Tirumalai, the Milk Ocean from which he came there, and even Vaikuṇṭha itself. Perhaps he has regarded all of them as insignificant as blades of grass. Since he has left them, perhaps they have become grass-grown wastelands, utterly empty. Āḻvār exclaims in pity: “Alas! Has he emptied those places so completely that the residents there can no longer enjoy him?”
+
+The commentary compares this to the princesses married by the sage Saubhari. Each, believing that the sage had abandoned all her sisters and loved her alone, lamented to her father when he came to inspect their welfare: “Our lord the sage has left all my sisters and cares only for me!” In the same affectionate exaggeration Āḻvār grieves for the supposed abandonment of the Lord's other abodes.
+
+*Kal*, “stone/hill,” functions by implication for all the Lord's sacred terrestrial temples, with Tirumalai as the representative foremost shrine. (68)
+
+---
+</details>
 </details>
 
 ## ६९ अहञ्जिवन्द कण्णिन
@@ -11408,6 +14082,42 @@ aRkku adalAm – who can trouble?
 We will take up the 70^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அகஞ் சிவந்த கண்ணினராய் வல்வினைய ராவார்  
+முகஞ் சிதைவராமன்றே முக்கி, மிகுந்திருமால்  
+சீர்க்கடலை யுள் பொதிந்த சிந்தனையேன் தன்னை  
+ஆர்க்கடலாம் செவ்வே யடர்த்து.
+
+**IAST Transliteration**
+
+akañ civanta kaṇṇiṉarāy valviṉaiya rāvār  
+mukañ citaivarāmaṉṟē mukki, mikuntirumāl  
+cīrkkaṭalai yuḷ potinta cintaṉaiyēṉ taṉṉai  
+ārkkaṭalām cevvē yaṭarttu.
+
+**English Translation of the Pāsuram**
+
+Those terrible karmas, with eyes red inwardly in hostility, struggled against me and only ruined their own faces. Since my mind has enclosed within itself the ocean of auspicious qualities belonging to the mighty Lord of Śrī, who can now press me down successfully and overcome me?
+
+**English Translation of the Commentary**
+
+After imagining that the Lord has left his three great abodes and entered his heart, Āḻvār momentarily wonders whether anyone might forcibly take him away from there. He himself removes that thought.
+
+**Word-by-word gloss.** *val viṉaiyar āvār* — those fierce entities called karmas; *akam civanta kaṇṇiṉar āy* — having eyes inwardly reddened with hostile anger; *mukki* — exerting themselves with great difficulty; *mukam citaivar ām aṉṟē* — did they not end merely with their own faces ruined, their power destroyed? Therefore, *mikum tirumāl* — the Lord of Śrī possessed of surpassing power; *cīr-kaṭalai* — the ocean of his auspicious qualities; *uḷ potinta* — having enclosed it within; *cintanaiyēṉ taṉṉai* — me, whose mind is thus filled; *cevvē aṭarttu* — pressing down firmly and properly; *ārkku aṭal ām?* — who can possibly overpower me?
+
+If someone is to press me down and separate the Lord from my heart, he would have to do so by means of my own old karmas. But those karmas have already labored as much as they could and failed to injure me; their effective force has collapsed. Śrī, her lovingly attached Lord, and their auspicious qualities now remain as causes ensuring that my mind cannot lose them. Therefore the Lord will not depart from this place.
+
+The karmas' “eyes becoming red” means that they seize an occasion when circumstances favorable to them and hostile to us arise. *Mukki*, “straining,” indicates that they gain some auxiliary support favorable to their attack. “Their faces are ruined” means that their power to produce effects is destroyed. Thus the verse teaches that Emperumān's power exceeds the power of karma.
+
+Alternatively, *mikum*, “surpassing,” may qualify *cintanaiyēṉ*: “me whose contemplation has become superior [to karma].” Then the meaning is: what can karma do to me when I have become stronger than karma through contemplation? It is contemplation of Śrī, the Lord, and the other divine realities that produces this superiority. *Cīr-kaṭal* is the vast collective ocean of auspicious qualities. Grammatically it is more fitting to understand “the ocean of the qualities **of Tirumāl**” than to equate Tirumāl himself directly with that ocean, though the latter is rhetorically possible. (69)
+
+---
+</details>
 </details>
 
 ## ७० अडर् पॊन्
@@ -11528,6 +14238,46 @@ yAdhu Agil yAdhu – what does it matter, whatever happens?
 
 We will take up the 71^(st) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அடர்பொன் முடியானை ஆயிரம் பேரானைச்  
+சுடர்கொள் சுடராழியானை, இடர்கடியும்  
+மாதாபிதுவாக வைத்தேன் எனதுள்ளே  
+யாதாகில் யாதே இனி.
+
+**IAST Transliteration**
+
+aṭarpoṉ muṭiyāṉai āyiram pērāṉaic  
+cuṭarkoḷ cuṭarāḻiyāṉai, iṭarkaṭiyum  
+mātāpituvāka vaittēṉ eṉatuḷḷē  
+yātākil yātē iṉi.
+
+**English Translation of the Pāsuram**
+
+Within my heart I have established as my mother and father the Lord with the splendid close-fitting golden crown, the Lord of a thousand names, the Lord bearing the radiant discus whose brilliance subdues every other light. He removes affliction. From now on, whatever may occur, what suffering can truly come to me?
+
+**English Translation of the Commentary**
+
+One may ask: even if previously accumulated karma has lost its power, can sins performed **after** surrender not afflict him? Āḻvār answers that because the Lord himself is the object of his meditation, even such later karma cannot independently produce suffering.
+
+**Word-by-word gloss.** *aṭar poṉ muṭiyāṉai* — him who has a dense, fitting, splendid golden coronation-crown; *āyiram pērāṉai* — him of the thousand names; *cuṭar koḷ* — whose brilliance reduces all other lights to insignificance; *cuṭar āḻiyāṉai* — him who bears the luminous discus; *iṭar kaṭiyum* — he who cuts away suffering; *mātā pitu āka* — as mother and father; *eṉatu uḷḷē vaittēṉ* — I have established him in my heart; *iṉi* — now that distress has been cut away; *yātu ākil* — whatever act or circumstance may occur; *yātu ē?* — what suffering can arise? None.
+
+His crown is perfectly proportioned to his beautiful head, to his sovereignty over both *vibhūtis*, and to all the other divine ornaments on his body; it possesses extraordinary excellence and beauty. As *Tiruvāymoḻi* says, “many and many are the ornaments, many and many the names,” he possesses thousands of names that remove karmas. He bears a discus so radiant that the splendors of the sun and other luminaries appear as darkness beside it. I meditate upon precisely this Lord as my mother and my father. By that meditation he has assumed toward me the role of the one who removes distress.
+
+Consequently, just as previously accumulated sins are destroyed, later sins do not adhere in a way that can independently generate their fruit. Even if, without realizing it, I commit some faults, or if others, unaware of my intention, perform rites or acts on my behalf meant to produce some result for me, the painful experience of those fruits need not arise as an independent bondage. The doctrinal principle is the non-adherence of post-surrender sin (*uttara-pāpa-aśleṣa*) corresponding to the destruction of prior sin.
+
+Some explain *yātākil yātē* as “even if suffering comes, let it come; it makes no difference.” Such an attitude is indeed appropriate for a *śeṣa*, one who belongs entirely to the Lord. Nevertheless, since the pāsuram explicitly says “he removes distress,” the present commentary takes the primary sense as “no distress will arise.” Because the preceding discussion concerned earlier karma, this pāsuram is understood particularly with reference to later karma. Scripture establishes that, whether merit or sin occurs afterward in the relevant accidental or inadvertent modes, it does not bind the prapanna by independently producing its ordinary fruit. Such categories as *prāmādika* — faults arising through inadvertence — are relevant here.
+
+Other mothers and fathers are primarily concerned with giving a body to a living being. This Lord, by contrast, seeks both to prevent the necessity of receiving another body and to remove distress even in the body already given. Hence the defining characteristic “one who cuts away suffering” belongs to him as Mother and Father in the fullest sense.
+
+*Cuṭar-koḷ cuṭar-āḻi* could simply mean “the discus that is itself radiance and possesses the radiance called effulgence.” Since that is rather commonplace, the stronger interpretation given above — that its light overwhelms all other lights — is preferable. (70)
+
+---
 </details>
 </details>
 
@@ -11661,6 +14411,44 @@ How can I talk about your greatness or your simplicity?
 We will take up the 72^(nd) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+இனி நின்று நின்பெருமை யானுரைப்பதென்னே?  
+தனி நின்ற சார்விலா மூர்த்தி!, பனிநீர்  
+அகத்துலவு செஞ்சடையானாகத்தான் நான்கு  
+முகத்தான் நின் உந்தி முதல்.
+
+**IAST Transliteration**
+
+iṉi niṉṟu niṉperumai yāṉuraippateṉṉē?  
+taṉi niṉṟa cārvilā mūrtti!, paṉinīr  
+akattulavu ceñcaṭaiyāṉākattāṉ nāṉku  
+mukattāṉ niṉ unti mutal.
+
+**English Translation of the Pāsuram**
+
+O incomparable Lord who stands alone and depends upon no other support! What occasion is there for me, knowing my own measure, to stand here and attempt to speak the fullness of your greatness? Śiva, whose red matted locks are traversed by the cool waters of Gaṅgā, has his place within your body, and four-faced Brahmā has your divine navel as his source.
+
+**English Translation of the Commentary**
+
+Immediately after mentioning the immeasurability of his sovereignty, ornaments, divine names, and weapons, Āḻvār feels that the Lord cannot truly be exhausted in speech. At the same time, the relation “mother and father” from the preceding pāsuram is not peculiar to Āḻvār alone: the Lord stands in that causal relation to the whole universe. Therefore he indicates the Lord's causal priority even over Brahmā and Rudra and, while declaring that he cannot adequately speak him, proceeds to speak precisely that greatness.
+
+**Word-by-word gloss.** *paṉi nīr akattu ulavu* — within whose locks the cool Gaṅgā moves about; *cem caṭaiyāṉ* — Śiva with red matted hair; *ākattāṉ* — has a place in his divine body; *nāṉku mukattāṉ* — four-faced Brahmā; *niṉ unti mutal* — has your divine navel as his causal source. *iṉi* — now, after all this has already been said; *taṉi niṉṟa* — standing incomparable and alone; *cārvu ilā* — requiring no other support; *mūrtti!* — O Lord! *niṉ perumai* — your greatness; *niṉṟu* — undertaking to tell it completely; *yāṉ uraippatu eṉ?* — what possibility is there that I, knowing my own limitation, could speak it?
+
+Śiva bears matted locks so vast that the Gaṅgā, which can flood the three worlds, seems to wander bewildered within that forest of hair; yet this Śiva performs austerity directed toward you, arises from your forehead, and occupies the right side of your divine body. Four-faced Brahmā, who in one context is even called the father of that Śiva, is himself born from the lotus of your navel and remains there. Thus you are the one among the so-called three forms who is the support of the other two.
+
+When I see, in addition, the sovereignty, divine names, and other excellences already described; when I understand that you alone are both the efficient and material cause of the world, both the attainable goal and the means; when I see that you stand without equal and require no other refuge — what can I choose to speak, and how much can I possibly say? Yet out of longing I still attempt it. You are the one described as *vidhi-śiva-sanakādyair dhyātum atyanta-dūram* — far beyond the reach even of Brahmā, Śiva, Sanaka, and the others in meditation.
+
+*Cārvu ilā*: just as he is the *antaryāmin* of all, there is no other inner ruler above him. The Lord himself says in substance: “The gods take refuge in Rudra; Rudra takes refuge in Brahmā; Brahmā takes refuge in me, O king; I take refuge in no one.” Nor is there any goal superior to him. Yet this incomparable one is also spoken of as one member of the Trimūrti, because he directly assumes the preserving form within the threefold cosmic administration.
+
+*Ākattāṉ*: Brahmā says of Rudra, “I was born from his grace in one causal context; you indeed were born from his wrath.” Rudra therefore both originates from the Lord — “Rudra, born of anger, arose from the forehead” — and stands on his right side; compare the Tamil tradition, “the one who burned the triple cities is at his right.” Because both “forehead” and “right side” are intended, the general word *ākam*, “body,” is used. Brahmā's origin and residence are in the navel-lotus. The pāsuram consequently teaches that Emperumān is the cause of the origination and subsistence of Brahmā and Rudra and, through them, of the cosmic functions. Hence he is Mother and Father not merely to Āḻvār but to all. (71)
+
+---
+</details>
 </details>
 
 ## ७२ मुदलान्तिरुवुरुवम् मून्ऱॆन्
@@ -11788,6 +14576,48 @@ AzhwAr clearly establishes next that it is emperumAn who is causative factor for
 
 Let us move on to the 73^(rd) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+முதலாம் திருவுருவம் மூன்றென்பர், ஒன்றே  
+முதலாகும் மூன்றுக்குமென்பர், முதல்வா!  
+நிகரிலகு காருருவா! நின்னகத்தன்றே  
+புகரிலகு தாமரையின் பூ.
+
+**IAST Transliteration**
+
+mutalām tiruvuruvam mūṉṟeṉpar, oṉṟē  
+mutalākum mūṉṟukkumeṉpar, mutalvā!  
+nikarilaku kāruruvā! niṉṉakattaṉṟē  
+pukarilaku tāmaraiyiṉ pū.
+
+**English Translation of the Pāsuram**
+
+Some say that the three glorious forms are equally first causes; others say that one principle beyond all three is the source of the three. O First Cause of all! O Lord whose dark forms shine without equal! Is not the radiant flower of the lotus-creeper — the navel-lotus from which Brahmā arises — within you yourself?
+
+**English Translation of the Commentary**
+
+One may object: “If all three members of the Trimūrti are eminent, how can one of them alone be called the incomparable, unsupported Lord? Or, if there is some principle beyond all three that causes them, then the cloud-dark Viṣṇu himself cannot be described that way.” Āḻvār praises Emperumān while clarifying this doctrinal confusion.
+
+**Word-by-word gloss.** *mutal ām tiru uruvam mūṉṟu eṉpar* — some say that the three excellent forms, Brahmā, Viṣṇu, and Rudra, are all causes of the world; *mūṉṟukkum oṉṟē mutal ākum eṉpar* — others say that a single separate reality is the cause even of those three; *mutalvā!* — O one who alone is the first cause of everything; *nikar ilaku kār uruvā!* — O Lord of dark forms that shine as though nothing can equal them; *pukar ilaku tāmaraiyiṉ pū* — the brilliant flower of the lotus-creeper, the navel-lotus; *niṉ akattatu aṉṟē?* — is it not situated in you?
+
+It is incorrect both to say that the three forms responsible respectively for creation, maintenance, and dissolution are equal, and to argue that because scripture says Brahmā, Viṣṇu, and Rudra “arise,” there must be a fourth principle above them and therefore Viṣṇu cannot be supreme. O First One! There is no causal reality above you. Texts describe many dark forms in ways that resemble your divine body; such darkness properly belongs to you. It is wrong to make Brahmā your equal, for does he not arise from the lotus of your own navel? And who could place Śiva, born later than Brahmā, above or equal to you who are the cause even of Brahmā?
+
+The śāstras repeatedly establish that Brahmā and Rudra undergo various sufferings arising from their karmic condition, seek refuge in you for their removal, proceed by the path you prescribe, and carry out assigned cosmic functions under your command. A well-known statement says in substance: *sṛṣṭi-sthity-anta-karaṇīṃ brahma-viṣṇu-śivātmikām sa saṃjñāṃ yāti bhagavān eka eva janārdanaḥ* — “The one Bhagavān Janārdana assumes the three designations Brahmā, Viṣṇu, and Śiva in connection with creation, maintenance, and dissolution.” Since the one known distinctively as Bhagavān and Janārdana — Nārāyaṇa — is thus the ground of the three cosmic functions, there is no doubt that Nārāyaṇa is the First. The Veda likewise states: *eko ha vai nārāyaṇa āsīt; na brahmā, neśānaḥ* — “Nārāyaṇa alone existed; not Brahmā, not Īśāna.”
+
+The remaining question is how to understand the three forms in relation to that Nārāyaṇa. Are all three simply direct incarnational forms of Nārāyaṇa? Or should Viṣṇu, like Brahmā and Rudra, be considered an individual jīva occupying a cosmic office? Or are Brahmā and Rudra jīvas while the form specifically called Viṣṇu is a direct manifestation of Nārāyaṇa? The distinction can be recognized without difficulty. Scripture does not describe the existence of Viṣṇu as karmically conditioned in the manner in which it describes Brahmā and Rudra. The Rāmāyaṇa and Mahābhārata clearly identify Rāma and Kṛṣṇa — incarnations of Viṣṇu — as incarnations of Nārāyaṇa. In the Gītā Arjuna repeatedly addresses Kṛṣṇa by names such as Janārdana and Madhusūdana, whereas Brahmā and Rudra are nowhere addressed as though those names were their own proper synonyms. Poets freely use Viṣṇu, Nārāyaṇa, Kṛṣṇa, and related names as mutually referring divine appellations, but they do not use Brahmā and Rudra as direct synonyms in the same manner. A fuller examination of scriptural passages makes the distinction still clearer. Therefore **you alone** are the incomparable Lord who stands without dependence upon another; and precisely for this reason Āḻvār says, “How can I speak your greatness?”
+
+The phrase *nikar ilaku kār uruvā* admits several explanations. It may mean, “O one whose dark body shines comparable to a cloud,” though then one must mentally supply “cloud.” Or one may take *kār uru* as the dark forms found in the world — clouds, sky, and the like — and make **his** body the standard of comparison: “O Lord who has many worldly dark forms shining as your likenesses.” This develops the imagery of the preceding pāsurams. Another reading is: “O one possessing the mutually comparable dark forms called Nārāyaṇa, Viṣṇu, Rāma, Kṛṣṇa, and so on.” On that understanding those are all divine incarnational forms, whereas the forms of Brahmā and Rudra are the forms of jīvas, in accordance with the *Tiruneduntāṇḍakam* line: “One form is golden, one red fire, one like the great sea; when the three forms are seen, they become one radiance — the cloud-form is the form of our Lord.”
+
+*Niṉ akattatu*: *akam* means place — “it is in you”; more specifically, the lotus blossoms from the creeper arising from your divine navel. *Pukar ilaku* means brilliant. Scripture says, “Having generated me also in the divine lotus, shining like the sun, from the navel...” The lotus itself can symbolize the earth, as another Purāṇic statement says that from the watery body of Viṣṇu arose the earth in lotus-form, furnished with mountains, oceans, and so on. Still another statement identifies it with the cosmic egg: “That egg became golden, equal in brilliance to a thousand rays; in that egg arose Brahmā, grandfather of all worlds.”
+
+Because the Viṣṇu Purāṇa, the Sahasranāma tradition, Mahābhārata, Rāmāyaṇa, and other scriptures consistently describe all this as arising from Viṣṇu, Āḻvār teaches that Tirumāl, the First Cause, assumes the Viṣṇu and other divine manifestations, while Brahmā and Rudra remain dependent servants within his cosmic administration. (72)
+
+---
 </details>
 </details>
 
@@ -11922,6 +14752,38 @@ migavE pUrikkum – will greatly puff up \[due to pride\]
 We will take up the 74^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பூவையும் காயாவும் நீலமும் பூக்கின்ற  
+காவிமலரென்றுங் காண்டோறும், பாவியேன்  
+மெல்லாவி மெய்மிகவே பூரிக்கும், அவ்வவை  
+யெல்லாம் பிரானுருவே யென்று.
+
+**IAST Transliteration**
+
+pūvaiyum kāyāvum nīlamum pūkkiṉṟa  
+kāvimalareṉṟuṅ kāṇṭōṟum, pāviyēṉ  
+mellāvi meymikavē pūrikkum, avvavai  
+yellām pirāṉuruvē yeṉṟu.
+
+**English Translation of the Pāsuram**
+
+Whenever I see the blooming *pūvai*, the kāyā flower, the blue water-lily, or the dark *kāvi* blossom, my tender life and body — sinful me, who does not see him directly — swell exceedingly with joy, thinking, “Each and every one of these is the very form of my Lord.”
+
+**English Translation of the Commentary**
+
+Āḻvār now expands one aspect of the preceding address, “O Lord whose dark forms shine as likenesses of you.”
+
+**Word-by-word gloss.** *pāviyēṉ* — I, sinful in that I am prevented from seeing him directly; *mel āvi mey* — my tender life and body; *pūkkiṉṟa pūvaiyum* — the blossoming *pūvai* flower; *kāyāvum* — the kāyā blossom; *nīlamum* — the blue water-lily; *kāvi malar* — the dark water-lily; *eṉṟum kāṇ tōṟum* — whenever, on any day, I see them; *a avai ellām pirāṉ uruvē eṉṟu* — thinking, “All these are surely the divine form of the Lord who at least grants me the sight of his likenesses”; *mika ē pūrikkum* — my life and body swell and expand greatly.
+
+*Pūvai* and *kāyā* may be two varieties within one broad floral class, just as *nīlam* and *kāvi* may be varieties related to one another. I, sinful as I am, pass my time seeing mere likenesses, becoming overwhelmed with delight, then recovering discrimination, and repeating the process again and again. When will I behold the true divine body itself? Yet by calling him *pirāṉ*, “beneficent Lord,” Āḻvār celebrates even the present condition: at least he has graciously allowed these resembling forms to become visible. (73)
+
+---
+</details>
 </details>
 
 ## ७४ ऎन्ऱु मॊरुनाळॊऴियामैयानिरन्दाल्,
@@ -12050,6 +14912,42 @@ pudai peridhE – appears to be on an elevated place (such that his mercy will n
 
 We will take up the 75^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+என்றும் ஒருநாள் ஒழியாமை யானிரந்தால்  
+ஒன்றுமிரங்கார் உருக்காட்டார், குன்று  
+குடையாக ஆ காத்த கோவலனார் நெஞ்சே!  
+புடைதான் பெரிதே புவி.
+
+**IAST Transliteration**
+
+eṉṟum orunāḷ oḻiyāmai yāṉirantāl  
+oṉṟumiraṅkār urukkāṭṭār, kuṉṟu  
+kuṭaiyāka ā kātta kōvalaṉār neñcē!  
+puṭaitāṉ peritē puvi.
+
+**English Translation of the Pāsuram**
+
+O mind! Though I beg him constantly, without letting even a single day pass, the cowherd Lord who lifted a mountain as an umbrella and protected the cattle shows not even a little pity and does not reveal his form to me. It seems that only one region of this earth is truly exalted!
+
+**English Translation of the Commentary**
+
+Āḻvār expands the lament contained in the word “sinful me.”
+
+**Word-by-word gloss.** *oru nāḷ oḻiyāmai* — without allowing even one day to pass; *eṉṟum yāṉ irantāl* — though I beg him at all times; *kuṉṟu kuṭai āka* — making Govardhana mountain into an umbrella; *ā kātta* — protecting the cows beneath it; *kōvalaṉār* — the cowherd Lord; *oṉṟum iraṅkār* — does not show even a little mercy; *uru kāṭṭār* — does not reveal his divine body; *neñcē* — O mind; *puvi* — this earth; *puṭai tāṉ peritē* — apparently only one particular side or region of it possesses greatness.
+
+Earlier I spoke as though there were no anxiety about his coming: “Even if the serpent-couched Lord cannot come near, we can always behold him inwardly.” Even then, however, my thought was only, “He will come near after a little while; from now until then I should not despair.” Thus I remain one who continually calls, “Come that I may see you one day,” without letting even a single day pass. He is one who ordinarily protects when begged even **once**. What then is this strange conduct?
+
+Those cows under Govardhana did not beg him even once, yet he lifted an entire mountain, inverted it into an umbrella, and protected them. Does he mean, “I am merely a *Gopāla*, protector of cows; I am not a protector of you people”? Does he mean that he protects all living beings in that region but not here? Perhaps one side of the earth alone is truly great; perhaps our region is raised like a high mound over which the stream of his gracious nature cannot flow. We must conclude that we lack the excellence those creatures possessed. His love for the gopīs overflowed so abundantly that it extended even to their cows. If not even such affection appears toward one who directly begs him here, then those inhabitants of that other region of the earth were indeed extraordinarily great. Āḻvār turns these possibilities over in grief.
+
+Some interpret *puṭai* as “mound, elevation” and explain: “The place where we live is too elevated, too high for the water of his graciousness to reach.” Since *puṭai* is more commonly “side, region,” the word-gloss above takes it that way. The older explanation involving water, high ground, and low ground is therefore a conceptual commentary rather than a literal lexical parsing. A gloss such as “the earth there was broad/ample” likewise does not directly yield the intended image of one side being elevated. The emphatic *tāṉ* fits especially well with the reading adopted here: “that side alone.” (74)
+
+---
 </details>
 </details>
 
@@ -12198,6 +15096,46 @@ Since AzhwAr has mercifully called himself as great (*periyan*) in this pAsuram,
 We will move on to the 76^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+புவியும் இருவிசும்பும் நின்னகத்த, நீ என்  
+செவியின்வழி புகுந்தென்னுள்ளாய், அவிவின்றி யான் பெரியன் நீ பெரியை யென்பதனை யாரறிவார்?  
+ஊன்பருகு நேமியாய் உள்ளு.
+
+**IAST Transliteration**
+
+puviyum iruvicumpum niṉṉakatta, nī eṉ  
+ceviyiṉvaḻi pukunteṉṉuḷḷāy, aviviṉṟi yāṉ periyaṉ nī periyai yeṉpataṉai yāraṟivār?  
+ūṉparuku nēmiyāy uḷḷu.
+
+**English Translation of the Pāsuram**
+
+O bearer of the discus that drinks the flesh and blood of enemies! Earth and the vast heavens are within you; yet you entered through the narrow path of my ear and remain, without ever perishing, inside my heart. Then am I the greater, or are you the greater? Who can determine this? Consider it yourself.
+
+**English Translation of the Commentary**
+
+The Lord responds: “Āḻvār, you grieve that I have not granted you outward sight. Instead remember that I have shown compassion by making it possible for you to see me always with the inner eye. If you rejoice in this condition, that pleases me. If you saw my divine body with the outer eye, the mind would become fixed upon that single visible manifestation and might not grasp me in my fullness.” Delighted by this answer, Āḻvār speaks.
+
+**Word-by-word gloss.** *ūṉ paruku nēmi-yāy* — O Lord whose discus drinks the flesh and blood of enemies; *puviyum* — the terrestrial world; *iru visumpum* — the vast upper world or transcendent heaven; *niṉ akatta* — are within you; *nī* — you who contain them; *eṉ ceviyiṉ vaḻi pukuntu* — entering by the path of my ears; *avivu iṉṟi* — without destruction or cessation; *eṉ uḷḷāy* — you remain within my mind. Thus *yāṉ periyaṉ* — perhaps I am the greater; *nī periyai* — perhaps you are the greater; *eṉpataṉai yār aṟivār?* — who can know which statement is correct? *uḷḷu* — you yourself reflect and decide.
+
+O Lord who destroys every enemy! As the Gītā says, “Behold here, gathered in one place in my body, the whole universe with moving and unmoving beings,” you pervade all lower and upper worlds. Therefore you are unquestionably great. Yet this immeasurably great one enters through the tiny passage of my ear and takes up permanent residence in the mind located within my heart. When I see that I can bring the great Lord through my ear and establish him inside, I seem to be greater still, because a portion of me serves as the support of one so vast.
+
+On the other hand, you yourself are the agent both of entering and of remaining within. If the vast one can dwell in a tiny place by his own power, that too is a special greatness belonging to **you**. I cannot determine how the matter should finally be settled. Should I call myself great because you yourself praise the knower in such statements as *vāsudevaḥ sarvam iti sa mahātmā sudurlabhaḥ* — “Rare indeed is that great soul who knows ‘Vāsudeva is all’,” and *jñānī tv ātmaiva me matam* — “The knower is, in my view, my very self”? Or should I call only you great because scripture teaches that everything depends upon you? You yourself must examine and decide.
+
+One may take *puvi* as the entire material realm and *iru visumpu* as the *nitya-vibhūti*. Then the verse directly teaches the omnipresence of the Supreme Self. *Niṉ akatta* is a finite predication, “they are within you,” though one may syntactically carry it forward: “you who possess earth and both heavens within yourself.” That reading makes his dwelling inside the Āḻvār, **together with everything contained in him**, even more astonishing.
+
+“Through my ear” raises a question. Nammāḻvār received unclouded knowledge directly by grace rather than through ordinary instruction by a human ācārya. How then can he speak of the ear as the channel? Even though no one formally instructed him, the utterances of knowers throughout both *vibhūtis* in praise of the Lord can be said continually to have entered his hearing. Hence the phrase is appropriate.
+
+*Avivu iṉṟi*: if the worlds disappear at dissolution, the Lord's particular relation of pervasion to their manifest forms changes. But whether they are manifest or unmanifest, my inner knowledge continues without destruction to take you, together with all, as its object. The question “I am great; you are great — who can know?” asks which of these two alternatives is correct.
+
+If one insists that Āḻvār's final judgment is specifically “I alone am greater,” one would have to punctuate: “I am great,” and then take “Who knows that **you** are great?” as a challenge denying the latter. But the older commentary favors the balanced interpretation first given, where the wonder lies precisely in the irresolvable comparison. The epithet “discus that drinks flesh” once more highlights his ability to eliminate obstacles. (75)
+
+---
+</details>
 </details>
 
 ## ७६ उळ्ळिलुमुळ्ळन्तडिक्कु, विनैप्पडलम्
@@ -12328,6 +15266,50 @@ AzhwAr says further “if my heart will grow just by thinking of you \[emperumAn
 
 We will move on to the 77^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+உள்ளிலும் உள்ளம் தடிக்கும், வினைப்படலம்  
+விள்ள விழித்துன்னை மெய்யுற்றால், உள்ள  
+உலகளவும் யானுமுளனாவன் என்கோலோ  
+உலகளந்த மூர்த்தி உரை.
+
+**IAST Transliteration**
+
+uḷḷilum uḷḷam taṭikkum, viṉaippaṭalam  
+viḷḷa viḻittuṉṉai meyyuṟṟāl, uḷḷa  
+ulakaḷavum yāṉumuḷaṉāvaṉ eṉkōlō  
+ulakaḷanta mūrtti urai.
+
+**English Translation of the Pāsuram**
+
+Even when I merely think of you, my heart swells. If, when the mass of karma falls away, realization becomes fully awake and I truly attain you, shall I too expand until I exist throughout the measure of all the worlds? O Lord whose form measured the worlds, tell me: how can this be?
+
+**English Translation of the Commentary**
+
+The Lord says: “Āḻvār, you are examining whether you are ‘greater’ than I am. Is this only a question of spiritual capacity, or also of physical magnitude? Surely you cannot attain the measure I displayed as Trivikrama.” Āḻvār replies that even this requires examination.
+
+**Word-by-word gloss.** *ulagu aḷanta mūrtti!* — O Lord whose divine body measured the whole universe; *uṉṉai uḷḷilum* — even when I merely think of you; *uḷḷam taṭikkum* — my heart swells and expands; *viṉai paṭalam viḷḷa* — after the mass of sins breaks apart and disappears; *viḻittu* — gaining the conditions needed for awareness to become fully clear; *uṉṉai mey uṟṟāl* — if I attain a direct realization of you, firm and of the nature of love; *uḷḷa ulagu aḷavum* — throughout the measure of all existing worlds; *yāṉum uḷaṉ āvaṉ* — perhaps I too will expand and be present; *eṉ kol?* — can such a thing be? *urai* — you tell me.
+
+Even ordinary remembrance or mental consideration of you makes my heart expand with joy. As knowledge becomes clearer and clearer, I expect this swelling to increase. If your meditation acquires complete vividness step by step, the heart will grow, and with it, as it were, this body that contains it. Then perhaps the mind and its body will become larger even than what you displayed in the Trivikrama incarnation.
+
+One might object: “If the mind remains inside the body, how can the mind grow to the size of the worlds without the body becoming still larger?” But when **your feet alone** measured the worlds as Trivikrama, how vast was the body that possessed those feet, and where exactly did that body extend? If you explain that mystery, I can explain mine in the same manner. And if this small embodied being can somehow grow to pervade the worlds, might not even my self — though atomic in essential size and without bodily parts — expand in knowledge until it becomes, functionally, all-pervasive? Thus perhaps I am “great” in every sense after all; this too must be examined.
+
+If *viḻittu* is taken as “you looking upon me,” it would require an ellipsis: “when you cast your gracious glance.” To avoid that strain, the older teachers also explain it as “gaining direct realization of you.” In reality neither the mind, nor body, nor atomic self literally expands in substance, and therefore Āḻvār says *eṉ kol?*, “what can this mean?” The verse is a poetic expression of the extraordinary joy produced by vivid inward realization.
+
+*Mey uṟṟāl*: literally “if one touches the real/body.” To “touch” through knowledge is to realize directly. An older glossator explains this as inward mental realization here, whereas in Paramapada it would be external direct perception. If the latter is intended, “I shall be present throughout the worlds” could refer to the liberated expansion of *dharma-bhūta-jñāna*, attributive consciousness, everywhere. Following that approach one might translate: “If I reach you in Paramapada, my knowledge will become all-pervasive.” Yet since such expansion through divine grace is doctrinally expected, the exclamation *eṉ kol?* loses some of its force. Hence the present commentary prefers the immediate inward realization here.
+
+Another construction is: *uṉṉai viḻittu* — “realizing you directly”; *eṉatu mey uṟṟāl* — “if my body too acquires the swelling already described of the heart,” then “I shall become as large as the world.” Or *mey uṟutal* can mean “becoming truly, firmly established,” without relation to any separate fruit — that is, attaining a realization transformed into pure love.
+
+A further interpretation takes *mey uṟṟāl* literally as “if I touch your divine body.” Mere meditation already makes my heart swell; if the obstructing karma departs, outward sight arises, and I physically unite with your divine form, perhaps I shall expand everywhere. Is the jīva then to become spatially pervasive like Īśvara? Is it because you reflect upon this paradox that you have not granted me external manifestation?
+
+Finally, in accordance with the avatārikai to the previous pāsuram, one can take a nearly opposite nuance. It is good that meditation makes the heart swell because it yields complete mental realization. But if the karma obstructing external sight disappears and I directly see and physically unite with you, the mind together with the outer eye may become arrested exclusively in that one visible body. Then what becomes of my present ability to “exist throughout the worlds” through knowledge, realizing you as the one who contains both earth and the vast heaven? Perhaps you withhold external manifestation precisely so that this complete inward vision is not reduced. (76)
+
+---
 </details>
 </details>
 
@@ -12463,6 +15445,48 @@ maRRu ilEn kaNdAy – I am without anyone, please consider
 
 We will take up the 78^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+உரைக்கிலோர் சுற்றத்தார் உற்றாரென்றாரே  
+இரைக்கும் கடற்கிடந்த எந்தாய்!, உரைப்பெல்லாம்  
+நின்னன்றி மற்றிலேன் கண்டாய், எனதுயிர்க்கோர்  
+சொன்னன்றி யாகும் துணை.
+
+**IAST Transliteration**
+
+uraikkilōr cuṟṟattār uṟṟāreṉṟārē  
+iraikkum kaṭaṟkiṭanta entāy!, uraippellām  
+niṉṉaṉṟi maṟṟilēṉ kaṇṭāy, eṉatuyirkkōr  
+coṉṉaṉṟi yākum tuṇai.
+
+**English Translation of the Pāsuram**
+
+O my Father reclining in the roaring ocean! If the truth is spoken, who is there that can genuinely be called friend or kinsman other than you? Know that all my speech is of you; I have no other. For my very life, the goodness contained in even one word concerning you becomes a complete support.
+
+**English Translation of the Commentary**
+
+Āḻvār now contemplates Emperumān as every possible kind of relation and support.
+
+**Word-by-word gloss.** *iraikkum kaṭal kiṭanta entāy* — O my Father who reclines in the resounding Milk Ocean; *uraikkil* — if one speaks according to the truth; *cuṟṟattār* — friends and associates; *uṟṟār* — relatives and kinsmen; *eṉṟu ār?* — who indeed can be called such, apart from you? *uraippu ellām* — all such modes of address and all my speech; *niṉ aṉṟi maṟṟu ilēṉ* — I possess none apart from you; *eṉatu uyirkku* — for my self; *ōr col naṉṟi* — the beneficent power of even one divine word; *tuṇai ākum* — becomes the support that supplies everything.
+
+O Emperumān! You delight in the bodily union spoken of in the previous pāsuram and eternally dwell in the Milk Ocean, whose waves continually roar. You alone are every kind of relation even for all beings within the sphere of *prakṛti*. Who else truly deserves the names friend or relative? I have understood this and therefore call you “mother,” “father,” and every other relation. I speak only of you. I perform *saṅkīrtana* only of your divine names. I will cry, “Lotus-eyed Vāsudeva, Viṣṇu, bearer of the earth, Acyuta, bearer of conch and discus — become my refuge!” I will continually recite the *Dvaya* with understanding of its meaning, in accordance with the instruction of the elders. And in the mode of contemplating that meaning, I will compose and utter pāsurams concerning you.
+
+Among all these words I speak, the beneficent force of **one single word** is enough to protect me. Whatever should be accomplished by all conceivable friends and relatives, and even whatever they could never accomplish, the goodness of one word about you can accomplish in full. Therefore this alone is the supreme support.
+
+Or one may understand “one word” as one of the Lord's own scriptural assurances: *mā śucaḥ* — “Do not grieve”; *abhayaṃ sarva-bhūtebhyo dadāmi* — “I grant fearlessness to all beings”; *jñānavān māṃ prapadyate, vāsudevaḥ sarvam iti* — “The knower takes refuge in me, realizing ‘Vāsudeva is all’”; or the declaration that Nārāyaṇa is mother, father, brother, dwelling, refuge, friend, and goal. Any one such statement is itself support. Some people may neglect these words; the prapanna should instead acquire *naṉṟi* toward them — here, firm grateful confidence or *mahā-viśvāsa*. “As great as a person's trust, so great is his attainment.”
+
+An older explanation of the upper lines may be: “There is nothing to be spoken except you; even a single word becomes support in a difficult condition.” Some also construe *ākum* not as the finite predicate but adjectivally: “The helper who, by one word such as *mā śucaḥ*, does good to my self, and the one who is every support that can be spoken of — apart from **you**, I have no other.”
+
+Why ask “Who are they?” rather than simply say “There are no other friends or relatives”? The elders give a charming answer. Āḻvār asks “Who?” as though he wants the Lord himself to respond, “There are no others; I alone am here.” He phrases it as a question because he longs to hear that answer from the Lord's own lips. Another explanation is more metaphysical: all those whom the world calls friends and relatives are themselves bodies whose inner ruler is the Lord; therefore, at the deepest level, **he** is the one present as all those relations. One may consult the Gītā-bhāṣya on *gatir bhartā prabhuḥ sākṣī nivāsaḥ śaraṇaṃ suhṛt*.
+
+This does **not** mean that, because relatives and friends are forms through which the Lord is present as inner ruler, one may simply praise and worship them instead. The phrase “the goodness of one word becomes support” removes that possibility: one must take Emperumān himself directly as the support. If “Who are they?” is understood as “What can any of them really accomplish?”, the pāsuram contains, in reverse order, the complete sense of the traditional definition of *prapatti*: “When one's desired goal cannot be accomplished by any other, the request made with great confidence to that One alone as the sole means is *prapatti*, *śaraṇāgati*.” (77)
+
+---
 </details>
 </details>
 
@@ -12603,6 +15627,40 @@ uN – enjoy
 We will take up the 79^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+துணை நாள் பெருங்கிளையும் தோல் குலமும், சுற்றத்  
+திணை நாளுமின்புடைத்தாமேலும், கணைநாணில்  
+ஓவாத் தொழில் சார்ங்கன் தொல்சீரை நன்னெஞ்சே!  
+ஓவாத வூணாக வுண்.
+
+**IAST Transliteration**
+
+tuṇai nāḷ peruṅkiḷaiyum tōl kulamum, cuṟṟat  
+tiṇai nāḷumiṉpuṭaittāmēlum, kaṇaināṇil  
+ōvāt toḻil cārṅkaṉ tolcīrai naṉṉeñcē!  
+ōvāta vūṇāka vuṇ.
+
+**English Translation of the Pāsuram**
+
+O good and discerning mind! Even if day after day one possesses helpers, long life, a great line of children and descendants, an ancient noble family, and the happiness of living surrounded by close relations, consume as your unfailing food the beginningless auspicious qualities of the Lord of Śārṅga, whose work of protection never lets the arrow rest upon the bowstring.
+
+**English Translation of the Commentary**
+
+The preceding question, “Who are friends and relatives?” must not be misconstrued to mean, “Only those who lack worldly relations need seek the Lord; if such relations exist, one may stop with them.” Āḻvār now explicitly teaches that even when all varieties of relatives and supports are visibly present, one should not remain dependent upon them.
+
+**Word-by-word gloss.** *nal neñcē* — O discerning mind; *nāḷum* — every day; *tuṇai* — helpers and support; *nāḷ* — long life; *peru kiḷai* — a flourishing line of sons, grandsons, and descendants; *tol kulam* — an old, unmixed, distinguished lineage; *cuṟṟattu iṇai* — union with relatives and companions living nearby; *iṉpu uṭaittu ām ēlum* — even if one possesses all such forms of happiness; *nāṇil kaṇai ōvā toḻil* — whose protective warfare is such that the arrow never rests idle upon the bowstring; *cārṅgaṉ* — the Lord who bears the Śārṅga bow; *tol cīrai* — his beginningless auspicious qualities; *ōvāta ūṇ āka uṇ* — consume them as imperishable, inexhaustible nourishment.
+
+It is not the rule that persons without helper, family, or relation should resort to Emperumān while persons who possess them should immerse themselves in those worldly comforts. O mind capable of distinguishing good from bad, even if such pleasures remain present day after day, examine their smallness, instability, and perishability. Then recognize the antiquity and imperishability of the auspicious qualities of Kākutstha, who ever stands with hand and bow ready to protect those who seek him. Live by enjoying **that** delight instead.
+
+The repeated inclusive particles in the list — helper, lineage, relatives, and so forth — emphasize how difficult and prized these worldly advantages ordinarily are. Even granting all of them at their fullest, they are not to displace the Lord as the real support and nourishment. (78)
+
+---
+</details>
 </details>
 
 ## ७९ उण्णाट्टु त्तेशनऱे\!
@@ -12735,6 +15793,44 @@ onRAga mechchumE – will it consider that as an entity?
 Let us take up the 80^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+உண்ணாட்டுத் தேசன்றே, ஊழ்வினையை யஞ்சுமே  
+விண்ணாட்டை யொன்றாக மெச்சுமே, மண்ணாட்டில்  
+ஆராகி எவ்விழிவிற்றானாலும், ஆழியங்கைப்  
+பேராயற்காளாம் பிறப்பு.
+
+**IAST Transliteration**
+
+uṇṇāṭṭut tēcaṉṟē, ūḻviṉaiyai yañcumē  
+viṇṇāṭṭai yoṉṟāka meccumē, maṇṇāṭṭil  
+ārāki evviḻiviṟṟāṉālum, āḻiyaṅkaip  
+pērāyaṟkāḷām piṟappu.
+
+**English Translation of the Pāsuram**
+
+In this earth, whatever one's caste may be and however low one's occupation, a birth in which one becomes servant to the great Cowherd whose beautiful hand bears the discus — is that not true honor in one's own country? Will such a person fear ancient karma? Will he praise even the heavenly realm as though it were some independent goal?
+
+**English Translation of the Commentary**
+
+Even if one's lineage and occupation are deficient by worldly standards, there is no higher *puruṣārtha* than obtaining service to Kṛṣṇa.
+
+**Word-by-word gloss.** *maṇ nāṭṭil* — in this earthly world; *āḻi am kai* — bearing the discus in his beautiful hand; *pēr āyarkku* — for the great cowherd Kṛṣṇa; *āḷ ām piṟappu* — a birth in which one becomes his servant; *ār āki* — whatever caste or community that person may belong to; *e iḻiviṟṟu ālum* — and however low an occupation he may have; *uḷ nāṭṭu tēcu aṉṟē?* — is it not distinction and honor in one's very own land? *ūḻ viṉaiyai añcumē?* — would such a person fear the sins accumulated for long ages? *viṇṇāṭṭai oṉṟāka meccumē?* — would he regard Paramapada or heaven itself as an independent *puruṣārtha*?
+
+The Lord possesses a divine hand so beautiful that it can lend beauty even to the Sudarśana discus. He nevertheless descended into the socially humble cowherd clan, uplifted those people, and thereby displayed the truth, “Even by being born there, he becomes excellent.” What matters, therefore, is becoming the servant of that Lord. Inquiry into “What caste?” and “What occupation?” is secondary and, at the decisive level, futile.
+
+Scripture and the Āḻvārs repeatedly teach this. “Even if they are of low birth, if they are our Lord's servants...” “Even if they are persons who perform deficient or blameworthy acts...” “If they establish you, O Lord whose chest bears Śrī, shining within their mind, and possess a mind joined to you, then even if they had amassed karma by killing and burning all the beings of the earth, they will not undergo the fruit of that terrible karma.” Thus one need not fear old accumulated sin.
+
+Nor is living in Paramapada a *puruṣārtha* superior to becoming his servant here, from the perspective of the distinctive relish under discussion. A person who remains respected in his own country, even while receiving modest material gain, may regard that as a greater distinction than going abroad to accumulate extraordinary wealth. Likewise, it is rare to obtain in this realm of *prakṛti*, surrounded by obstacles, a birth whose very life is service to him. That is the birth to be desired. What need is there for the “heavenly country” where certain modes of experiencing his *sauśīlya* and other incarnation-qualities do not arise? The “home country” of such service here is what one should cherish. Was it not precisely for this that the discus-bearing Lord himself came as a cowherd? We should remain where **he desires to come**, in order to give him joy when he approaches.
+
+Another interpretation takes *uḷ-nāṭṭu tēcu* as “the distinction obtained in the inner/home country that is Paramapada, a realm naturally belonging to us through our relation with him”: service here is equal in dignity to that. Then *viṇṇāṭṭai oṉṟāka meccumē?* can refer instead to ordinary heavenly happiness: “Would he value the pleasures of heaven as true pleasure?” — in the spirit of the prayer, “I do not choose ascent to the world of the gods.” (79)
+
+---
+</details>
 </details>
 
 ## ८० पिऱप्पिऱप्पु मूप्पु
@@ -12857,6 +15953,42 @@ EdhamE enRallAl eNNuvanE – will I think of it as anything other than being the
 
 We will take up the 81^(st) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பிறப்பிறப்பு மூப்புப் பிணி துறந்து, பின்னும்  
+இறக்கவு மின்புடைத்தாமேலும், மறப்பெல்லாம்  
+ஏதமேயென்றல்லாலெண்ணுவனே, மண்ணளந்தான்  
+பாதமே யேத்தாப் பகல்.
+
+**IAST Transliteration**
+
+piṟappiṟappu mūppup piṇi tuṟantu, piṉṉum  
+iṟakkavu miṉpuṭaittāmēlum, maṟappellām  
+ētamēyeṉṟallāleṇṇuvaṉē, maṇṇaḷantāṉ  
+pātamē yēttāp pakal.
+
+**English Translation of the Pāsuram**
+
+Even if one abandons birth, death, old age, and disease and, beyond merely removing suffering, possesses exceedingly great bliss, I cannot regard the state in which the feet of the Lord who measured the earth are not praised as anything but sheer calamity — for it is complete forgetfulness of him.
+
+**English Translation of the Commentary**
+
+The preceding pāsuram praised a birth in which one becomes his servant. That does not mean one must actually be serving without interruption at every instant for the birth to be excellent; even one occasion of genuine service makes such a life luminous. What follows from this is that a state wholly **incapable** of such service is unsuitable for us. One might propose *kaivalya*, isolated self-experience, as a condition free from worldly birth and perhaps therefore favorable. Āḻvār rejects it.
+
+**Word-by-word gloss.** *piṟappu iṟappu mūppu piṇi tuṟantu* — abandoning birth, death, old age, and disease; *piṉṉum* — not merely attaining removal of these evils; *iṉpum iṟakka uṭaittu ām ēlum* — even if it possesses bliss in great abundance, exceeding ordinary happiness; *maṇ aḷantāṉ pādam ēttā pakal* — the period in which the feet of Trivikrama are not praised; *maṟappu ellām* — is total forgetfulness; *ētam ē eṉṟu allāl eṇṇuvaṉē?* — could I think of it as anything other than a great evil? I could not.
+
+In accordance with the aspiration for “release from old age and death,” *kaivalya* is free of birth, aging, and dying. There is no experience of ordinary sorrow there. Nor is it merely the absence of suffering: the self, whose nature is knowledge and bliss, is experienced in its own purity. Such self-experience is far superior to the enjoyment of material *aiśvarya* and may continue for an immense duration. Nevertheless, I do not regard it as a true independent *puruṣārtha*.
+
+Indeed, from the present standpoint the period of *kaivalya* is worse than the period of worldly enjoyment, because during it there is not even a moment of remembering Emperumān — much less praising him. A state of complete non-remembrance of the Supreme Person, who is the very form of supreme bliss, must be judged *ētam*, ruin or calamity, not *mōdam*, joy. Only those who do not know how to obtain the Supreme Person's bliss could regard isolated self-experience as the highest fruit.
+
+*Iṟakka*: the verbal root can carry the sense of exceeding or becoming abundant; alternatively it may mean crossing beyond — bliss beyond worldly *aiśvarya*. *Pakal*, “day,” stands for the entire period in which *dharma-bhūta-jñāna* operates expansively. It is bad enough to imagine a condition where attributive consciousness has no object; but once it does cognize something, to forget him and seize another object as ultimate is still more unfitting. (80)
+
+---
 </details>
 </details>
 
@@ -12987,6 +16119,42 @@ Who is that entity?
 We will take up the 82^(nd) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பகலிரா என்பதுவும் பாவியாது, எம்மை  
+இகல் செய்திருபொழுதுமாள்வர், தகவாத்  
+தொழும்பர் இவர் சீர்க்கும் துணையில ரென்றோரார்  
+செழும்பரவை மேயார் தெரிந்து.
+
+**IAST Transliteration**
+
+pakalirā eṉpatuvum pāviyātu, emmai  
+ikal ceytirupoḻutumāḷvar, takavāt  
+toḻumpar ivar cīrkkum tuṇaiyila reṉṟōrār  
+ceḻumparavai mēyār terintu.
+
+**English Translation of the Pāsuram**
+
+The Lord who knowingly dwells in the splendid Milk Ocean does not calculate, “These people are lowly servants unworthy of compassion; they have no capable guide to instruct them.” Without even considering whether it is day or night, he contends with us and, at both times, insists upon making us his servants.
+
+**English Translation of the Commentary**
+
+One should not say that people turn from the Supreme Self toward *kaivalya* because obtaining him is too difficult. Just as a person already absorbed in sense-pleasure lacks taste for the Supreme Self, so too the newly discovered delight of the self can itself create attachment to self-experience. That attraction must be overcome by discrimination. One should know that the Supreme Lord is extremely accessible. In contrast to the state of *kaivalya*, where one never knows him, the natural state here is to belong to him at all times.
+
+**Word-by-word gloss.** *terintu* — knowing everything clearly; *ceḻum paravai mēyār* — the Lord who dwells in the excellent, flourishing ocean; *ivar* — these conscious beings; *takavā toḻumbar* — are lowly servants apparently unfit to receive compassion; *cīrkkum tuṇai ilar* — they have no excellent helper or teacher to make them understand properly; *eṉṟu ōrār* — yet he does not investigate these facts as grounds for neglecting them; *pakal irā eṉpatuvum pāviyātu* — without even considering the difference “this is day, this is night”; *iru poḻutum* — at both periods, hence always; *ikal ceytu* — contending, arguing, and pressing against our resistance; *emmai āḷvar* — he makes us his servants.
+
+Why did he leave Paramapada and come to recline in the Milk Ocean? Because he knowingly determined: “These conscious beings will not easily understand me; **I must descend nearer to them**.” Even if in fact their lowly condition makes them appear unworthy vessels of grace, and even if there is no teacher at hand who can make them understand him clearly, he does not convert those deficiencies into reasons for staying away. Without dwelling on any such obstacle, he approaches precisely to make us his servants.
+
+Even if we remain somewhat indifferent, or place the mind upon another object, he contends with us, competes against our misplaced attachment, and forcibly brings us under his lordship. He does this at all times, without distinction of day and night. This servitude has no natural destruction. Therefore one who remembers such *saulabhya* need not fear, “What if *kaivalya* comes and ruins me?” When the mind turns inward to see the self, if it remembers and loves his auspicious qualities, there is no fall into isolated self-enjoyment.
+
+*Emmai*, “us,” is taken generally to include all conscious beings, which makes the plural *ivar*, “these persons,” appropriate. It would not be fitting for Āḻvār merely to boast of his own individual greatness. Nor would the Lord normally use a respectful plural *ivar* if he intended only to despise them as “low servants.” Rather, the pāsuram is spoken generally to give courage to everyone: despite our condition, he is the one who comes after us. (81)
+
+---
+</details>
 </details>
 
 ## ८२ तॆरिन्दुणर् वॊन्ऱिन्मैयाल्
@@ -13114,6 +16282,50 @@ vALA irundhozhindhEn – I had spent purposelessly
 
 We will move on to the 83^(rd) pAsuram.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தெரிந்துணர் வொன்றின்மையால் தீவினையேன் வாளா  
+இருந்தொழிந்தேன் கீழ்நாள்களெல்லாம், கரந்துருவின்  
+அம்மானை யஞ்ஞான்று பின் தொடர்ந்த, ஆழியங்கை  
+அம்மானை ஏத்தாதயர்த்து.
+
+**IAST Transliteration**
+
+terintuṇar voṉṟiṉmaiyāl tīviṉaiyēṉ vāḷā  
+iruntoḻintēṉ kīḻnāḷkaḷellām, karanturuviṉ  
+ammāṉai yaññāṉṟu piṉ toṭarnta, āḻiyaṅkai  
+ammāṉai ēttātayarttu.
+
+**English Translation of the Pāsuram**
+
+Because, though I knew many things, I lacked the one true awareness, I — sinful one — wasted all my former days in emptiness, forgetful and without praising the Lord Rāma of the beautiful ringed hand, who on that day followed behind the wondrous deer whose real Rākṣasa form was concealed.
+
+**English Translation of the Commentary**
+
+“I too,” Āḻvār tells others, “passed a very long time like everyone else without knowing him. Therefore do not think your past ignorance is now an obstacle to obtaining him.” In this way he gives courage to others.
+
+**Word-by-word gloss.** *kīḻ nāḷkaḷ ellām* — all former days and births; *tīviṉaiyēṉ* — I, possessed of terrible karmas; *karanta uruvin am māṉai* — that beautiful deer, Mārīca, whose true Rākṣasa form was concealed; *a ñāṉṟu* — at Pañcavaṭī on that occasion; *piṉ toṭarnta* — the Lord who went behind it in pursuit; *āḻi am kai ammāṉai* — Śrī Rāma, my Lord, whose beautiful hand bore a ring, or whose hand belongs truly to the discus-bearing Supreme; *ayarttu* — through forgetfulness and loss of awareness; *ēttātu* — without praising him; *terintu* — although I knew many other things and was born with capacity for knowledge; *uṇarvu oṉṟu iṉmaiyāl* — because the single knowledge concerning Bhagavān was absent; *vāḷā iruntu oḻintēṉ* — I remained uselessly and let life pass in vain.
+
+Sītā saw the golden-jeweled deer and was delighted. She expressed the wish that, even if it could not be captured alive, at least its skin might be obtained so that she could sit upon it together with Rāma. Following the path of her love, the Lord went after the deer. Mārīca, however, had come with the opposite intention: he would not even leave his skin as a benefit to them. He also needed eventually to cry “Alas, Sītā! Alas, Lakṣmaṇa!” Therefore he had resolved to die after abandoning the deer-form and revealing his Rākṣasa body; until then his true form remained concealed.
+
+This scene shows how the Lord exerts himself in conformity with the wish of one who has sought him. He could have struck the deer from where he stood, yet he also accepted the role of the hunter and ran behind it. Mārīca, in turn, continued in deer-form and ran until he had drawn Rāma very far away. Earlier he had told Rāvaṇa in substance: “After killing me, Rāma will soon kill you as well. If I die struck by the one who will destroy you, I shall have accomplished my purpose.” Thus Rāma's pursuit of Mārīca was also the first movement toward Rāvaṇa's destruction. One should notice the Lord's eagerness for the protection of the good and the establishment of dharma. Enemies themselves become fulfilled by dying at his hands; those without enmity become fulfilled by praising him. He delights in making everyone his own even if, as the preceding pāsuram says, he must “contend” with them.
+
+Just as the beautiful deer concealed a different underlying form for a purpose, this Lord too concealed his supreme divine form and enacted a human form before the world while following it. Ordinary people thought — and many still think — that he was simply a man running because he desired a deer. Why then does Āḻvār call him *āḻi-am-kai ammāṉ*, “the Lord with the beautiful ringed/discus hand”? Perhaps because they saw the auspicious ring worn on Rāma's hand, not because the Sudarśana itself was visibly in his hand. Yet devotees long to see him with “discus and hand” together. The weapon-discus that ordinarily serves him became, as it were, a reassuring ornamental sign for Sītā even in this incarnation; perhaps for that reason, unlike the other royal items Kaikeyī excluded, this symbol remained associated with his hand.
+
+I wasted so many births without praising such a Lord. I may have possessed knowledge of the entire phenomenal world and performed countless astonishing works, but because of that very proliferation of external knowledge the **one** real awareness was missing. The Veda says: *tam evaikaṃ jānatha, anyā vāco vimuñcatha* — “Know that One alone; abandon other words.” One should know that by knowing which the causal reality is known and, through it, all becomes truly understood. Because I lacked that single awareness in which everything is included, I became a man of evil karma. Yet now the very Lord appears to me as the one who “followed behind,” with his beautiful divine hand. What can equal his accessibility?
+
+*Terintu uṇarvu*: rather than contracting it as “discerned awareness,” the elders prefer dividing “though I knew [other things], [the one] awareness was absent.” I knew distinctions such as “this is ten, this is eight,” and yet lacked the one awareness; I knew many things but failed to know the One — what a marvel of inversion!
+
+*Karanta uruvin* means “possessing a concealed form,” with a compound transformation. If divided as *karantu uru iṉ*, one would have to supply an additional verb: “that deer which lived concealing its form and was pleasant to see.” Hence the older explanation of that division is better treated as a conceptual gloss rather than the immediate grammatical construction.
+
+One may ask: across all his former births, did Āḻvār really possess broad knowledge while somehow never recognizing the Lord? Since births differ, the word *ayarttu*, “forgetting,” provides the answer. Forgetfulness can affect even what was once known. Thus *terintu* may be carried into this clause: “I may at times have known, but because I did not know with sustained urgency, I knew and then forgot.” Such a condition is common to beginningless saṃsāra. The lesson is that from **now** one must not forget. (82)
+
+---
 </details>
 </details>
 
@@ -13246,6 +16458,42 @@ When asked “There are many faults in us which make us become unsuitable. What 
 
 We will move on to the 84^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அயர்ப்பாய் அயராப்பாய் நெஞ்சமே! சொன்னேன்  
+உயப்போம் நெறி இதுவே கண்டாய், செயற்பால அல்லவே செய்கிறுதி நெஞ்சமே! அஞ்சினேன்  
+மல்லர்நாள் வல்வினனை வாழ்த்து.
+
+**IAST Transliteration**
+
+ayarppāy ayarāppāy neñcamē! coṉṉēṉ  
+uyappōm neṟi ituvē kaṇṭāy, ceyaṟpāla allavē ceykiṟuti neñcamē! añciṉēṉ  
+mallarnāḷ valviṉaṉai vāḻttu.
+
+**English Translation of the Pāsuram**
+
+O mind, perhaps you will forget; perhaps you will not forget. Still I tell you this: this alone is the path by which we shall live and be saved. O mind, you keep doing what ought not to be done, and I have become afraid. Praise Kṛṣṇa, the mighty one who snatched away the lifetime of the wrestlers.
+
+**English Translation of the Commentary**
+
+When Āḻvār remembered the former days wasted without praising Emperumān, fear arose: “What if this happens again?” He also knows that the mind will not now forget. Yet mere non-forgetfulness is not enough; one must also remember **to praise** him. Āḻvār tells the mind that this very activity is his life-support.
+
+**Word-by-word gloss.** *neñcē* — O mind; *ayarpāy* — perhaps you will forget the Lord; *ayarāppāy* — or perhaps you will remain without forgetting; nevertheless, *neñcamē* — O mind; *ceyal pāla allavē ceykiṟuti* — you keep doing actions that are not fitting; therefore *añciṉēṉ* — I have become afraid; *mallar nāḷ vavviṉaṉai* — Kṛṣṇa who stole away and ended the lifetime of the wrestlers; *vāḻttu* — praise him; *uyappōm neṟi ituvē* — this alone is the path by which we shall be saved and truly live; *coṉṉēṉ* — this is what I tell you.
+
+Because you are a mind formed of *prakṛti*, forgetfulness too is one of your tendencies. You may therefore forget him. Or perhaps from now on you will not forget him at all. Let that be. I must still give this instruction. Why? Even while not forgetting him, you sometimes withdraw, thinking: “He is immeasurably exalted; we cannot adequately describe his qualities. If we set out to praise and speak wrongly, our words may amount to blame. Better to remain silent.” Then you turn aside and begin doing other things that are even less fitting. That possibility frightens me.
+
+Therefore, however imperfect your speech, let him take it as praise and, with love, praise **him alone**. Otherwise I cannot sustain life. This is not merely “the means by which we shall attain mokṣa.” Even to pass the present lifetime pleasantly I possess no other support. If you will praise him, you and I can live together.
+
+Why address *neñcē* twice? It may indicate the two dangers: the mind can either fail to know Emperumān at all or know him yet fail to praise. Or, in accordance with “the mind alone is the cause of bondage and release for human beings,” the mind is common to both evil and good possibilities, so Āḻvār calls it twice to impress both upon it.
+
+The mind might answer: “But I **am** praising him already.” Āḻvār's response is: “Yes; precisely because you are the mind, you may forget or not forget. I am not speaking as though my mere command creates the action. I am telling you only this truth: praise is what sustains us.” (83)
+
+---
 </details>
 </details>
 
@@ -13396,6 +16644,44 @@ The pAsuram should be rephrased to *vAzhththi avan adiyaip pUppunaindhu nin thal
 We will move on to the 85^(th) pAsuram next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வாழ்த்தி அவனடியைப் பூப்புனைந்து, நின் தலையைத்  
+தாழ்த்திருகை கூப்பென்றால் கூப்பாத - பாழ்த்தவிதி  
+எங்குற்றா யென்றவனை யேத்தாதென் னெஞ்சமே!  
+தங்கத்தான் ஆமேலும் தங்கு.
+
+**IAST Transliteration**
+
+vāḻtti avaṉaṭiyaip pūppuṉaintu, niṉ talaiyait  
+tāḻttirukai kūppeṉṟāl kūppāta - pāḻttaviti  
+eṅkuṟṟā yeṉṟavaṉai yēttāteṉ ṉeñcamē!  
+taṅkattāṉ āmēlum taṅku.
+
+**English Translation of the Pāsuram**
+
+O my mind, doomed by a wretched fate — though scripture says, “Praise him; adorn his feet with flowers; bow your head; join your two hands in reverence,” you do not even fold the hands. If you can remain alive without crying in praise, “Where are you, my Lord?”, then remain so if you are able!
+
+**English Translation of the Commentary**
+
+Praise alone is not enough. O mind, you rule all the senses and the body. Is it sufficient to direct only speech toward him? Unless body and all faculties engage in his service, you fall under a ruinous destiny; indeed, you yourself cannot truly endure. Āḻvār therefore urges the mind toward the other forms of *kaiṅkarya* as well.
+
+**Word-by-word gloss.** *avaṉ aṭiyai vāḻtti* — praise the Lord's divine feet; *pū puṉaintu* — adorn them with flowers; *niṉ talaiyai tāḻttu* — lower your head at his feet; *iru kai kūppu* — join both hands in *añjali*; *eṉṟāl* — though such injunction is given; *kūppāta* — you do not even fold your hands; *pāḻtta viti* — possessing a ruinous fate; *eṉ neñcamē* — O my mind; *eṅgu uṟṟāy eṉṟu* — crying, “Lord, where are you?”; *avaṉai ēttātu* — without calling and praising him thus; *taṅkat tāṉ ām ēlum taṅgu* — if you are somehow capable of sustaining yourself, then stay and endure.
+
+O mind, do you think it enough to remain where you are and comfortably praise him with words alone? Is that all śāstra commands? One must praise; one must pluck flowers, bring them, weave them, and offer them; one must place the head at his feet and bow deeply; one must stand with folded hands. Yet here you neither pluck flowers nor offer them nor lower the head. Even if, because your mind is fixed in praise, some of these actions are temporarily impossible, is folding the hands not at least something that **ought** to be done? Why do you not even do that? Instead, while praising, your hands move here and there in unrelated gestures. What a ruinous destiny, in which all forms of service cannot be brought together!
+
+The mind may answer: “For the moment praise is possible. Flower-offering and bowing become possible only when Emperumān stands visibly before us.” If you truly care about that, then while praising him why not cry as Draupadī did: “Alas, Kṛṣṇa, dweller in Dvārakā, where are you, O delight of the Yādavas?” — literally, “Where have you gone?”
+
+“What if, as in her case at that moment, he remains inaccessible to us too?” Then that is the “ruinous fate”; but does that justify not calling? Fold your hands; call; if possible, run to wherever he is; do everything. Even after all these instructions, if you remain inert toward him, that too is the ruinous destiny. In reality you will not be able to endure such inactivity. But if you **can** endure, then remain — stay here and patiently continue the praise until all the longings for full bodily and sensory service can be gathered and completed. In any event you must gradually reach the state in which every sense is directed toward him.
+
+“Your head”: can the head literally belong to the mind? It is called the mind's head because the bodily head is under the mind's control. Alternatively, the clauses from “praise” through “fold the hands” are not commands personally uttered by Āḻvār to the mind; they are the injunctions of śāstra addressed to the jīva. Then *niṉ*, “your,” refers to the jīva, and *eṉṟāl* means “although scripture has thus enjoined.” (84)
+
+---
+</details>
 </details>
 ## ८५ तङ्गामुयऱ्ऱिय वाय्
 
@@ -13523,6 +16809,40 @@ AzhwAr shows the reason for having a doubt like this, in the latter half of the 
 
 We will take up the 86^(th) pAsuram next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தங்கா முயற்றியவாய்த் தாழ்விசும்பின் மீது பாய்ந்து  
+எங்கே புக்கெத்தவஞ் செய்திட்டனகொல், பொங்கோதத்  
+தண்ணம் பால் வேலைவாய்க் கண்வளரும், என்னுடைய  
+கண்ணன் பால் நன்னிறங் கொள்கார்.
+
+**IAST Transliteration**
+
+taṅkā muyaṟṟiyavāyt tāḻvicumpiṉ mītu pāyntu  
+eṅkē pukkettavañ ceytiṭṭaṉakol, poṅkōtat  
+taṇṇam pāl vēlaivāyk kaṇvaḷarum, eṉṉuṭaiya  
+kaṇṇaṉ pāl naṉṉiṟaṅ koḷkār.
+
+**English Translation of the Pāsuram**
+
+These clouds possess a tireless effort: they rush over the broad heavens and enter who knows what places. What austerity did they perform that they came to possess the beautiful, cooling dark color of my Kṛṣṇa, who reposes in yogic sleep in the lovely, cool Milk Ocean with its surging waves?
+
+**English Translation of the Commentary**
+
+The previous pāsuram taught not merely, “Scripture says it, therefore perform it,” but more strongly, “You cannot even sustain yourself without such service.” By directing body and senses toward Emperumān, one passes time without worldly attachment and thereby gives no opportunity for fresh karma and its fruits — the removal of evil is attained as well.
+
+Āḻvār begins to say “the dark-bodied Lord,” but then wonders how clouds acquired any resemblance at all to that divine body. As *Tiruviruttam* had twice imagined, perhaps they must have performed immense austerities. “Ah! Ah! If even insentient clouds exerted themselves so greatly, can **we**, conscious beings, remain idle? Should we not, like them, employ body and senses?” With this thought he contemplates the clouds' supposed austerity.
+
+**Word-by-word gloss.** *poṅgu ōtam* — with waves rising high; *taṇ am pāl vēlai vāy* — in the cool and beautiful Milk Ocean; *kaṇ vaḷarum* — the Lord who reposes in yogic sleep; *eṉṉuṭaiya kaṇṇaṉ pāl* — belonging to my Kṛṣṇa; *nal niṟam* — the lovely, soothing dark color that relieves the heat of separation; *koḷ kār* — the clouds that have acquired it; *taṅgā muyattiya vāy* — possessing effort that does not stop or remain idle; *tāḻ visumpiṉ mītu pāyntu* — rushing over the broad, extended sky; *eṅgē pukku* — entering where — perhaps the sea and many other places; *e tavam ceytiṭṭaṉa kol?* — what sort of austerity did they complete?
+
+These clouds once wandered white and unnoticed, without anyone according them special honor. They remained for long periods in the sky heated by the sun and other luminaries. As though that austerity were still insufficient, they then entered the ocean, stayed there for a long time as cool bodies of water, and afterward appeared again in the heavens possessing the dark color of Kṛṣṇa. If even a mere **share of his color** requires so much exertion, what austerities would be needed to gain his full divine beauty? That is the poetic force of the pāsuram. (85)
+
+---
 </details>
 </details>
 
@@ -13663,6 +16983,52 @@ Since AzhwAr is similar to yudhistra who thinks of others as just like himself, 
 
 We will next move on to the last (87^(th)) pAsuram in this prabandham.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கார்கலந்த மேனியான் கைகலந்த வாழியான்  
+பார்கலந்த வல்வயிற்றான் பாம்பணையான், சீர்கலந்த  
+சொன்னினைந்து போக்காரேல் சூழ்வினையின் ஆழ் துயரை  
+என்னினைந்து போக்குவர் இப்போது?
+
+**IAST Transliteration**
+
+kārkalanta mēṉiyāṉ kaikalanta vāḻiyāṉ  
+pārkalanta valvayiṟṟāṉ pāmpaṇaiyāṉ, cīrkalanta  
+coṉṉiṉaintu pōkkārēl cūḻviṉaiyiṉ āḻ tuyarai  
+eṉṉiṉaintu pōkkuvar ippōtu?
+
+**English Translation of the Pāsuram**
+
+He has a divine body whose color is mingled into the cloud, a discus that rests joined to his divine hand, a mighty stomach within which the whole earth once lay contained, and the serpent Ādiśeṣa as his couch. If people do not pass their time remembering words suffused with the auspicious qualities of such a Lord, by thinking of what else can they pass this present life and escape the deep suffering produced by the karmas that surround them?
+
+**English Translation of the Commentary**
+
+After marveling at the clouds' austerity, Āḻvār now returns to the thought he had originally intended to express.
+
+**Word-by-word gloss.** *cūḻ viṉaiyiṉ* — produced by the karmas that surround them on every side; *āḻ tuyarai* — deep suffering; *kār kalanta mēṉiyāṉ* — he whose bodily color has been mingled into the cloud; *kai kalanta āḻiyāṉ* — he whose discus is joined to and touches his divine hand; *pār kalanta val vayiṟṟāṉ* — he whose mighty divine stomach once contained the earth and all the worlds; *pāmpu aṇaiyāṉ* — he who has Ādiśeṣa as his couch; *cīr kalanta col niṉaintu* — contemplating utterances permeated by his auspicious qualities; *pōkkār ēl* — if they do not undertake to pass their time in this way; *eṉ niṉaintu* — thinking of what else; *ip pōtu pōkkuvar?* — how will they pass this present span of life?
+
+As in the declaration, “By reading, hearing, bowing, worshipping, and serving I passed my time,” the proper occupation of prapannas is to spend their life contemplating the sacred utterances (*Śrī-sūktis*) that contain the Lord's qualities and deeds. Otherwise one merely wastes one's life and falls again into the fruits of karma. If a prapanna willingly remains here for a little while, it is precisely for this purpose.
+
+Nor is it necessary that everyone compose **new** poetry about Emperumān. It is enough to remember and recite the words graciously given by the earlier teachers. Indeed, these possess a special power to remove the deep suffering caused by surrounding karma, a power even greater than that of one's own improvised speech. One may therefore say that Āḻvār also hints here that disciples should become deeply absorbed in **his own Śrī-sūkti**, this Divya Prabandha.
+
+*Kār kalanta*: only a little of his bodily color has been mixed into the cloud; the cloud does not possess the divine color in its fullness. *Kai kalanta*: Emperumān does not need to grasp the discus as though forcibly holding a separate object. Sudarśana is himself a *nitya-sūri* and, eager for the contact of the Lord's hand, comes of his own accord and stands joined to it.
+
+*Cīr kalanta*: the preceding clauses mention the divine body, weapon, cosmic *vibhūti*, and couch or enjoyment-instrument. Whenever words describe his actions in relation to any of these, one of his *cīr*, auspicious qualities, is necessarily present and mingled in the description. Such “words suffused with qualities” include the Veda, Itihāsa, Purāṇa, Pāñcarātra, Divya Prabandha, and the sayings of the earlier ācāryas.
+
+Grammatically, *pōkkār ēl* and *pōkkuvar* would most naturally take the same direct object. But because *ip pōtu*, “this present time,” is explicitly available for the second verb, the commentary divides: “If they do not remove the deep suffering caused by surrounding karma [by remembering such words], with what thought will they pass this life?” One might object that *tuyar*, suffering, could itself be the object in both places. Suffering can arise from *sañcita* karma or from *prārabdha* karma. The suffering due to accumulated karma that has not begun to fructify is already removed by the undertaking of the saving means. Thus the future suffering that would otherwise arise after this birth has been dealt with. *Prārabdha*-suffering, however, is what occurs during this very life. One could therefore take the verse as saying that such present suffering too should be prevented through remembrance of sacred words.
+
+Yet even *prārabdha*-suffering can, in suitable cases, be removed through a distinct surrender; hence it would be too restrictive to say that **only** remembrance of sacred utterance can remove it. The central point is rather that sacred speech is the proper way to **pass one's time well**. Because that very occupation also lightens sorrow, no independent occupation is needed merely for the latter.
+
+One could also construe *cūḻ viṉaiyiṉ āḻ tuyarai* as a bahuvrīhi adjective of *ip pōtu*: “this present time, characterized by the deep sorrow of surrounding karma — if they do not pass it by remembering words mingled with his qualities, by thinking of what will they pass it?” But turning the phrase into an adjective is less natural.
+
+If suffering is present, one ought to pass the time by remembering him and the karma whose fruit is being exhausted, not by immersing oneself in thoughts of the transient pleasures of this painful world. Such distraction neither removes sorrow nor turns the time into “good time.” If one says, “Perhaps I can pass it by bowing and worshipping rather than by verbal remembrance,” even those practices are inseparable from the sacred words that give them their meaning. (86)
+
+---
 </details>
 </details>
 
@@ -13966,5 +17332,45 @@ When asked “though you know his nature fully and remain confident that he will
 - *ARRal mikkAn* – Even after uprooting the enemies, crowning dharma puthra (yudhishtra) and having draupadhi tie her hair, he mercifully returned to paramapadham saying “*nAthisvasthamanA:*” (I am not having a satisfied mind). ARRal indicates poRai (patience). Alternatively, it means vali (strength). Implies, he has the strength to destroy everything.
 - *periya paranjOdhi pukka ariyE* – Even after reaching paramapadham where kamsa, dhuryOdhana et al are not present, instead of thinking “we are amidst the nithyasUris”, he remained with the same anger of dealing with kamsa, dhuryOdhana, karNa et al and holding the weapon.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+இப்போதும் இன்னும் இனிச் சிறிது நின்றாலும்,  
+எப்போதுமீதே சொல் என் நெஞ்சே, எப்போதும்  
+கைகழலா நேமியான் நம்மேல் வினைகடிவான்  
+மொய்கழலே யேத்த முயல்.
+
+**IAST Transliteration**
+
+ippōtum iṉṉum iṉic ciṟitu niṉṟālum,  
+eppōtumītē col eṉ neñcē, eppōtum  
+kaikaḻalā nēmiyāṉ nammēl viṉaikaṭivāṉ  
+moykaḻalē yētta muyal.
+
+**English Translation of the Pāsuram**
+
+O my mind! Now, afterward, and even if we remain here a little longer in the future, let this alone be your speech at every time: strive to praise only the beautiful, full divine feet of him whose discus never leaves his hand, the Lord who cuts away the karmas upon us. At all times, make this your effort.
+
+**English Translation of the Commentary**
+
+O mind, do not think that because I asked, “By thinking of what will **they** pass this time?”, I was merely instructing other people and that our own praising is already complete. If one thinks of anything else, one has not removed deep suffering but has invited it back. Therefore I stated this as the good of everyone.
+
+Nor should you regard all the praise you have offered until now as a finished accomplishment. It is only the foundation. The house that must be built upon it still lies ahead. What is required is continually to **strive** to praise; one must not think, “I rose bearing effort and have now completed the work.” The *Tiruvāymoḻi* is the principal work still to come. With the thought that the fulfillment of this movement is yet to become fully sweet and complete, Āḻvār addresses his mind.
+
+**Word-by-word gloss.** *eṉ neñcē* — O my mind; *eppōtum kai kaḻalā nēmi-yāṉ* — he whose discus never at any time leaves his hand; *nam mēl viṉai kaṭivāṉ* — he who cuts away the karmas resting upon us; *moy kaḻalē* — only his beautiful, full, closely formed divine feet; *ētta muyal* — continue striving to praise them; *ippōtum* — at this very time; *iṉṉum* — afterward as well; *iṉi ciṟitu niṉṟālum* — even if we remain here for some additional time in the future; *eppōtum* — at every time; *ītē col* — let this alone be what you say.
+
+One construction is: “What I shall tell you at all times is only this: strive to praise his crowded-beautiful feet.” Others explain *ītē col* as “Speak only this — utter his divine names.” The older commentary says, “Say this very thing,” that is, continue uttering the speech that itself constitutes praise. Another possibility is to connect it with the preceding pāsuram: “At all times utter precisely those words suffused with his auspicious qualities.”
+
+The opening line makes clear that even after all this instruction, what exists is still **effort toward praise**, not a claim that praise has been completed. There will never be a time when the proper statement is “you have finished praising”; the word remains always *muyal*, “strive.”
+
+Alternatively, construe the first line as *iṉi ippōtum iṉṉum ciṟitu niṉṟālum*: after composing so many Prabandhas, **now** at the end of this one, and later also while composing the *Tiruvāymoḻi*, even if at times praise pauses briefly so that flowers may be offered, the head bowed, and bodily worship performed, yet throughout every available period “say only this” — utter the sacred words suffused with his qualities.
+
+*Kaṭivāṉ* may be taken as a finite verb, “he will remove the karma,” or the clause may be understood, “to remove karma, [praise] the one whose discus never leaves his hand.” Some take *kaṭivāṉ* as a noun, “the remover”: the discus is needed for conquering external enemies, but he does not require it in order to cut away karma. *Moy* in *moy-kaḻal* suggests closeness, fullness, compact beauty, and luxuriant form. *Muyal* therefore returns to the opening of the entire work: while continuing to speak, rise bearing renewed effort for what is still to be spoken. (87)
+
+---
 </details>
 </details>

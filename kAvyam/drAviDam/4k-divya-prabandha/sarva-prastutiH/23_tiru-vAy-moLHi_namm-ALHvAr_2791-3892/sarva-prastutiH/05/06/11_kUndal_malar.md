@@ -331,4 +331,11 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கூந்தல் மலர்மங்கைக்கும் மண்மடந்தைக்கும் குலவாயர் கொழுந்துக்கும் கேள்வன் தன்னை வாய்ந்த வழுதி வளநாடன் மன்னு குருகூர்ச் சடகோபன் குற்றேவல் செய்து, ஆய்ந்த தமிழ்மாலை ஆயிரத்துள் இவையுமோர் பத்தும் வல்லார், உலகில் ஏய்ந்த பெருஞ் செல்வத்தராய்த் திருமால் அடியார்களைப் பூசிக்க நோற்றார்களே. Verse. The Consort (kēḷvaṉ) of the Lady of the [lotus-]flower and the [flowing] tresses (Śrī), and of the Lady Earth (Bhū), and of the tender shoot of the noble cowherd-clan (Nappiṉṉai) — of the Tamil garland pondered [and composed] by Caṭakōpaṉ of abiding Kurukūr, of the fair land of the fitting Vaḻuti [king], having done [Him] humble service (kuṟṟēval); of the thousand, those able [to recite] these ten too are [thereby] granted — becoming possessed of great wealth [fitting for] the world — to worship [render service to] the servants of Tirumāl. Commentary. (கூந்தல்) Caṭakōpaṉ of abiding Kurukūr — who drew near, by imitation (anukāra), to the Consort of the Lady of the [lotus-]flower and the tresses, and the Lady Earth, and the tender shoot of the noble cowherd-clan — [these ten] which he uttered, having pondered [them], as a service of speech (vācika-kaiṅkarya); of the thousand, those able [to recite] these ten shall become possessed of great wealth (peruñ-celvam) such as all in the world celebrate, and shall be granted to do the dealings (vṛtti) dear (priya) to the Śrīvaiṣṇavas — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · FIFTH PAT TU · DECADE 7 5.7 — “Nōṟṟa nōṉpilēṉ” நோற்ற நோன்பிலேன் நுண்ணறிவிலேன் Finding no support in himself, the Āḻvār casts himself wholly upon the Lord enshrined at Śrīvaramaṅkalanakar: “I have practised no penance, I have no subtle wisdom, I possess none of the means — karma-yoga, jñāna-yoga, bhakti-yoga. Yet, unable to sustain myself an instant without you; and since you yourself came and dwelt here to take me up; and since this self of mine, being your servant, would be your own loss were you to cast it off — take me up by your own causeless grace (nirhetuka).” It is the decade of surrender: the Lord's feet are declared to be both the goal and the sole means.
+</details>
 </details>

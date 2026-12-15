@@ -331,4 +331,38 @@ krishNa who is residing in thiruvEngadam is the one who destroys old age  that 
 तिरुमललो कॊलुवै उन्न आ कृष्णुडि लेत तामर पाद पद्मालनु तम मनस्सुलो वाक्कुलो ऎवरैते निलुपुकुंटारो, वारि जन्म, मृत्यु, जरा, व्याधुल बाधलनु आ एडु कॊंडलवाडु नाशनमु चेस्ताडु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. He makes wasting old age, birth, death, and disease to perish — the Cowherd of Tiruvēṅkaṭam — for those who set his fresh-blossoming lotus feet within their mouths and within their minds. Commentary. (Ōyu mūppu) If it be asked, “Is not the Lord of Tiruvēṅkaṭam [himself] the goal — why does he say that the Sacred Hill is the goal?” — the reply: since the goalhood (prāpyatva) of the Lord of Tiruvēṅkaṭam too comes through his connection with the Sacred Hill, the Sacred Hill itself is the goal — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஓயும் மூப்புப் பிறப்பு இறப்புப்பிணி*
+வீயுமாறுசெய்வான் திருவேங்கடத்
+தாயன்* நாள்மலராம் அடித்தாமரை*
+வாயுள்ளும்மனத்துள்ளும் வைப்பார்கட்கே.
+
+**IAST-style transliteration**
+
+ōyum mūppup piṟappu iṟappuppiṇi*
+vīyumāṟuceyvāṉ tiruvēṅkaṭat
+tāyaṉ* nāḷmalarām aṭittāmarai*
+vāyuḷḷummaṉattuḷḷum vaippārkaṭkē.
+
+**English translation of the pāsuram**
+
+For those who place in mouth and mind the lotus feet of Kṛṣṇa, the cowherd who dwells on Tiruvēṅkaṭam, old age, birth, death, and sickness will cease, through his power to end all such sorrow.
+
+**English translation of the commentary — Avatārikā**
+
+Not even the whole of the sacred hill is needed to grant service and remove impediments. The Lord of Tiruvēṅkaṭam himself, who forms the hill’s essential presence, suffices.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Old age, birth and death cease”: every misery associated with birth and all its consequences comes to an end. “Sickness…”: the Lord, readily approachable by all because he stands on Tirumalai, is the remover of every affliction. Such is the result for those who experience his supremely delightful divine feet through thought, speech, and bodily action.
+</details>
 </details>

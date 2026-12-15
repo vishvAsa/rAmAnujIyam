@@ -122,4 +122,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+The Lord observes that separation from him has left the Āḻvār utterly prostrate but, in the very instant of their separation, has also produced in him the flourishing health of devotion (*bhakty-ārogya*) capable of enjoying him in fullness. Out of grace the Lord grants him direct vision of himself. He is the ultimate purport of Veda, Itihāsa, and other authoritative texts, inaccessible even to Brahmā and the rest, and perpetually meditated upon in discussions of the auspicious object of contemplation (*śubhāśraya*). He possesses sovereignty exclusively his own. In divine Śrī Vaikuṇṭha, in the city called Ayodhyā and Aparājitā in the Vedas, in a heavenly hall of bliss upon a divine couch, he sits with Mahālakṣmī, possessing all auspicious qualities, decked with every ornament and weapon, receiving the everlasting service of the flawless immortals. From that seat he governs both his dominions, the eternal and the temporal. For the rescue of the surrendered he descends in divine and human forms, performing beautiful deeds which steal the minds and eyes of all. He is the master, refuge, and unsurpassed delight of the self. Seeing this Lord by his grace, the Āḻvār offers prostrations and praise, completes all forms of service, and feels utterly fulfilled. Having obtained the Lord, he rejoices that nobody in either dominion is his equal.
+</details>
 </details>

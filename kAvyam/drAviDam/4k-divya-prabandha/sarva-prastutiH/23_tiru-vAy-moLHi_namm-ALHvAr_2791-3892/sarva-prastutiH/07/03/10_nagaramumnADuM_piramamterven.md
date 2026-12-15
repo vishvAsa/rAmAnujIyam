@@ -294,4 +294,9 @@ When asked “When he is not thinking to eliminate your enemies and unite with y
 - *enai UzhiyAnE* – It has been many eons. How long has he been planning to steal my heart just as he planned to destroy dhuryOdhana et al?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நகரமும் நாடும் பிறவும் தேர்வேன் நாணெனக்கில்லை என் தோழிமீர்காள் ! சிகரமணி நெடுமாட நீடு தென்திருப்பேரையில் வீற்றிருந்த மகர நெடுங்குழைக் காதன் மாயன் நூற்றுவரை யன்று மங்க நூற்ற நிகரில் முகில் வண்ணன் நேமியான் என் நெஞ்சங் கவர்ந்தெனை யூழியானே. Verse. [The] city, and countryside, and [all] else — [these] I seek out [and reckon nothing of]! I have no shame (nāṇ), O my friends! He of the makara-[fish] long ear-pendants, enthroned in Teṉ Tiruppērai [that stretches] long [with its] jewelled, high mansions [and their] pinnacles (śikhara); the wondrous one (Māyaṉ) who on that day spun out the destruction of the Hundred [Kauravas]; the peerless cloud-hued one, [he] of the discus, has stolen my heart [and held me his] for [all] the aeons (ūḻi)! Commentary. (நகரமும்) When the friends say, “if you go alone to Teṉ Tiruppērai where he is enthroned, will not the town and countryside and everyone else speak blame of you?” — [and] when she says, “it is those [very ones] that I am seeking [and reckon as nothing]” — when the friends say again, “if [they] speak blame, will it not be a shame (lajjā) to you?” — [she says:] by his auspicious qualities of unsurpassed, wondrous beauty and the rest (niratiśayāścarya-saundaryādi-kalyāṇa-guṇa), and by his wondrous divine deeds (āścaryadivya-ceṣṭita), my heart and my shame have been robbed away (apahṛta) — for how many ages (kāla) [now]! Therefore, henceforth, [I will] go, [even] I [alone], to Teṉ Tiruppērai — [so] she resolves (adhyavasāya) — so she says.
+</details>
 </details>

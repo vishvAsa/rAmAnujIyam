@@ -337,4 +337,38 @@ See nampiLLai‘s vyAkyAnam.
 - \[*manam*\] Are you lacking the tool \[don’t you have your own mind\]?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. The Supreme who stood [there] while the celestials extolled and praised him; the Supreme Radiance; the graceful youth who linked the round-dance (kuravai); the jewelhued; the pot-dancer; the Lord who, mounting the serpent, took his repose upon the surging sea — set your mind on praising him without ceasing, night and good day, for ever. Commentary. (Paravi) Set your mind on praising, without ceasing, night and good day, for ever, the Lord who is unceasingly praised (anavarata saṃstūyamāna) by the neverwearying immortals; who possesses unsurpassed radiance (niratiśaya-tejas); who, though reclining on the serpent-couch (nāga-paryaṅka-śāyin), descended in the house of Vasudeva (vasudeva-gṛhe avatīrṇa); whose sole nature is union with those who resort to him (āśrita-saṃśleṣaika-svabhāva); who is accessible to them (āśrita-sulabha); and who has supremely charming divine deeds (atimanohara-divya-ceṣṭita) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பரவிவானவரேத்தநின்ற பரமனைப்பரஞ்சோதியை*
+குரவைகோத்த குழகனை மணிவண்ணனைக்குடக்கூத்தனை*
+அரவமேறியலைகடலமரும் துயில்கொண்டஅண்ணலை*
+இரவும் நன்பகலும்விடாது என்றும் ஏத்துதல் மனம்வைம்மினோ.
+
+**IAST-style transliteration**
+
+paravivāṉavarēttaniṉṟa paramaṉaipparañcōtiyai*
+kuravaikōtta kuḻakaṉai maṇivaṇṇaṉaikkuṭakkūttaṉai*
+aravamēṟiyalaikaṭalamarum tuyilkoṇṭaaṇṇalai*
+iravum naṉpakalumviṭātu eṉṟum ēttutal maṉamvaimmiṉō.
+
+**English translation of the pāsuram**
+
+Resolve to praise him always, night and bright day without interruption—the supreme Radiance whom immortals praise, the youthful Lord who joined the kuravai dance, the gem-hued pot-dancer, the Master who reclines upon the serpent in the billowing sea!
+
+**English translation of the commentary — Avatārikā**
+
+The son of Śrī Nandagopa, Kṛṣṇa, descended in a form even more accessible than Rāma, the son of Daśaratha. Resolve to take refuge in him continually.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Praised by the immortals”: he has none equal or superior, and the undeluded immortals, captivated by his beauty and other virtues, praise him in their ecstasy almost without restraint, causing his splendor to shine more brightly. Though so exalted, he became Nandagopa’s son, joined the *kuravai* dance, drew the cowherd girls into love, and mingled with them. Thereby he appeared beautiful like a jewel of immense value. He also performed the pot dance so that everyone, not only the women, might enjoy him. To recover from the weariness of these exploits he reclined on Śrī Ananta in the ocean of milk. Such a One is of unsurpassed delight.
+</details>
 </details>

@@ -243,4 +243,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction to the decade (*Avatārikā*)**
+
+In the eighth *Tiruvāymoḻi* the Āḻvār teaches that when the Lord unites with sentient beings, whether liberated or bound, one of the two parties must accommodate the other. Since it is easier for Him to make Himself suited to them than to reform them completely, He contracts or adapts His essential manifestation, divine form, deeds, and other attributes in order to become a fitting companion to them, much as one devises a way to raise water to an elevated place when the high ground requires it. Thus He joins Himself to them.
+</details>
 </details>

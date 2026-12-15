@@ -345,4 +345,32 @@ emperumAn asks “Why should I do it immediately?”.
 - *sAmARE paNi* – You should ensure that I am freed from my body; emperumAn asks “Why are you just praying to be freed from your body like a kEvalar \[one who is focussed on kaivalyam\]?”. That is because, AzhwAr‘s desire is to first be freed from being in the midst of samsAris, as said in Saunaka samhithA “*varamhuthavahajvAlA pancharAntharvyavasthithi: \| naSaurichinthAvimukha jana samvAsavaiSasam \|\|*” (It is better to be in the midst of a forest fire than to be present in the midst of those who are not interested in meditating upon krishNa). For one who is caught in a forest fire, he will first seek out for water and shade, then only will he look for enjoyable aspects; similarly, AzhwAr too requests to be first freed from his body to avoid being present amidst samsAris.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நண்ணாதார் முறுவலிப்ப நல்லுற்றார் கரைந்தேங்க, எண்ணாராத் துயர் விளைக்கும் இவையென்ன உலகியற்கை?, கண்ணாளா! கடல் கடைந்தாய்! உனகழற்கே வரும் பரிசு, தண்ணாவா தடியேனைப் பணிகண்டாய் சாமாறே. Verse. [So that] those unrelated [enemies] smile [in scorn], and [one's] good kinsfolk melt and grieve — [these lives] that yield uncountable sorrow: what [kind of] worldly ways are these? O you with [gracious] eyes! O you who churned the sea! Without delay, ordain for me, your servant, the way whereby I may come to your feet alone — [or] the way to die. Commentary. (நண்ணாதார்) While [still] being burnt by the fire of grief born of separation from the Supreme Person (parama-puruṣa-viśleṣa-janita-śokāgni), the Āḻvār is [now further] burnt by the great fire (mahāgni) that is [his] living-together (sahavāsa) with the non-Vaiṣṇavas (avaiṣṇava) — those devoid of the sole joy-and-sorrow of unionwith and separation-from the Lord (bhagavat-saṃśleṣa-viśleṣaika-sukha-duḥkha-rahita), devoid of the knowledge that sole delight in subordination to the Lord is [the goal] (bhagavac-cheṣataika-ratitva-jñāna-rahita), whose sole joy and sorrow is the gaining or not-gaining of material objects other than the Lord (bhagavad-vyatirikta-prākṛta-viṣayalābhālābhaika-sukha-duḥkha). What is this course of the world — which, through craving for house, land, wealth, and the rest (gṛha-kṣetra-dhanādi-viṣaya-spṛhā), by seizing them from others, is such that the hostile rejoice and the favourable grieve, yielding only sufferings to others (para-duḥkha), and is not such as to be spent upon the Lord? For me, dwelling in this world is hard. Therefore, either look upon me coolingly with your utterly cool sacred eyes — whose sole nature is to accomplish what those who resort to you desire (āśrita-samīhita-nirvartanaika-svabhāva), replete with measureless compassion (aparimita-kāruṇya-paripūrṇa) — and draw me out from the midst of these to your holy feet; or else, quickly, graciously make me perish — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+நண்ணாதார்முறுவலிப்ப நல்லுற்றார்கரைந்தேங்க
+எண்ணாராத்துயர்விளைக்கும் இவையென்னவுலகியற்கை?
+கண்ணாளா! கடல்கடைந்தாய்! உனகழற்கேவரும்பரிசு?
+தண்ணாவாதடியேனைப் பணிகண்டாய்சாமாறே.
+
+**IAST transliteration**
+
+naṇṇātārmuṟuvalippa nalluṟṟārkaraintēṅka
+eṇṇārāttuyarviḷaikkum ivaiyeṉṉavulakiyaṟkai?
+kaṇṇāḷā! kaṭalkaṭaintāy! uṉakaḻaṟkēvarumparicu?
+taṇṇāvātaṭiyēṉaip paṇikaṇṭāycāmāṟē.
+
+**Verse translation:** Those who hate us smile, while good relations dissolve into grief; countless sorrows arise. What is this way of the world? O Lord of compassion! O churner of the ocean! What way is there for me to reach your feet? Take me, your servant, before any delay, so that I may die to this state!
+
+**Commentary — introductory note:** “You are competent to save all and govern everything. I cannot bear to see these souls subjected to boundless sorrow. Either end their distress, or remove me so that I need not contemplate it,” he prays to the Lord.
+
+**Commentary — detailed explanation:** What sort of worldly existence is this, producing sorrows without number, making enemies smile with delight and loving friends and family sink into grief? “Lord of compassion, churner of the ocean”: you are naturally compassionate and, even by undertaking immense labor, accomplish the desires of those who seek refuge in you. Deliver me from this body without delay so that I may reach your sacred feet.
+</details>
 </details>

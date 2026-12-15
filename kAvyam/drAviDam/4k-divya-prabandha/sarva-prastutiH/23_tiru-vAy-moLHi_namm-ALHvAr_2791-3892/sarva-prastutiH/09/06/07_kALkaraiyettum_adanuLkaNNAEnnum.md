@@ -231,4 +231,11 @@ See nampiLLai‘s vyAkyAnam.
 - *en Ar uyir kOL uNdE – kOL kuRaipattadhu* – Even after consuming my AthmA fully (there was some remainder in me); AzhwAr is thinking that there is still some enjoyment left in self, since emperumAn is still pursuing AzhwAr; since AzhwAr remains in anguish still, he thinks that there is still something left in self. AzhwAr is thinking that a sarvagya (omniscient) \[lord\] will not show so much love in something which does not exist.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காட்கரையேத்தும் அதனுள் கண்ணா! என்னும் வேட்கை நோய் கூர நினைந்து கரைந்துகும் ஆட்கொள்வானொத்தென்னுயிருண்ட மாயனால் கோட்குறை பட்டது என்னுருயிர் கோளுண்டே. Verse. As the longing-malady swells — thinking, "O Kṛṣṇa within [the shrine] that they extol at Kāṭkarai!" — [my heart] melts and drips away. By the Māyaṉ who, seeming as one who would take [me]
+
+as [his] servant, devoured my life, my dear life has been laid low, seized [away]. Commentary. (காட்கரை ஏத்தும்) Thus, when, through the longing to see him, [she] thought of him and cried out and grew faint (avasanna), he again, as before, comes like one who would take me as [his] servant, entered, enjoyed (bhoga) my life to its ending, and then again became one who does not enjoy [it, withholding himself] — so he says.
+</details>
 </details>

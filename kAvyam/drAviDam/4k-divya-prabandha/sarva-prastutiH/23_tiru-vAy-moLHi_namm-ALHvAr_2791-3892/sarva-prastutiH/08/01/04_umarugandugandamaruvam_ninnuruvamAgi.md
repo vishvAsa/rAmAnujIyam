@@ -279,4 +279,11 @@ See nampiLLai‘s vyAkyAnam.
 - *ennudai Ar uyirEyO* – Oh one who is the reason for my sustenance! emperumAn being enjoyable for dhEvas and poisonous for asuras, is that which sustains AzhwAr.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உமருகந்துகந்த வுருவம் நின்னுருவமாகி உன்தனக்கு அன்பரானா ரவர் உகந்தமர்ந்த செய்கை யுன்மாயை அறிவொன்றுஞ் சங்கிப்பன் வினையேன் அமரது பண்ணி யகலிடம் புடைசூழ் அடுபடையவித்த அம்மானே! அமரர்தம் அமுதே! அசுரர்கள் நஞ்சே! என்னுடை யாருயிரேயோ!
+
+Verse. Whatever form your people delight in becomes your form; and those who grow devoted to you, and the deeds in which they delight and dwell — [all this] is your wondrous power (māyā). [Yet] I the sinner doubt [even this], my scrap of knowledge shaken. O Lord (ammāṉ) who, waging war, quelled the slaying hosts that ringed the broad earth! O Nectar of the immortals (amarar)! O Poison to the asuras! O my very own dear life-breath! Commentary. (உமருகந்து) You whose very enjoyment (sva-bhoga) lies solely in destroying the enemies of your dependents; who are the supreme object of enjoyment (parama-bhogya) for your dependents; whose very nature is to annihilate their enemies; and who are my support (dhāraka) — that single quality of yours, tender love toward your dependents (āśritavātsalya), which takes the form of divine incarnations and divine deeds subordinate to the will of your dependents (āśritecchādhīna), is my sole support. But because you do not come, I have fallen to doubting even that — [wondering] whether, through my own sin (pāpa), it too may be false — so he says.
+</details>
 </details>

@@ -340,4 +340,22 @@ Have these words not been uttered before? Those were not the same.
 - *sikkenavE pidiththEn koL* – You have to realise that even if you (who caused me to surrender unto you) leave me, I will not leave you. Here, AzhwAr is saying “*mA sucha:”* (don’t grieve) \[krishNa said “*mA sucha:*” in bhagavath gIthA 18.66 comforting arjuna that once he fully surrenders, he need not grieve about the hurdles; here, AzhwAr is comforting emperumAn that he will not leave him\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வைகுந்தா மணிவண்ணனே, என்பொல்லாத் திருக்குறளா, என்னுள் மன்னி, வைகும் வைகல் தோறும் அமுதாய வானேறே, செய்குந்தா வருந்தீமை யுன்னடியார்க்குத் தீர்த்தசுரர்க்குத் தீமைகள் செய்குந்தா, உன்னை நான் பிடித்தேன் கொள் சிக்கெனவே. Verse. O Lord of Vaikuṇṭha, O jewel-hued one, O my dear [seemingly-]flawed little sacred Dwarf! O celestial Bull who, abiding firm within me, is nectar to me day after day! O you who remove the evils that befall your servants and who work evils upon the asuras! I have grasped you — take heed, hold me fast! Commentary. (வைகுந்தா) O you who dwell in Śrīvaikuṇṭha (śrī-vaikuṇṭha-nilaya); who are accessible to those who resort to you (āśrita-sulabha); who possess boundless beauty; who, entering and abiding within me, became to me the supreme object of enjoyment ever-new (apūrvavat parama-bhogya); who are chief of the never-wearying immortals; whose nature it is to remove all the sins of those who resort to you — sins destructible by the mere experience of you (anubhavaika-vināśya) — and to bring about sufferings for the hostile (pratikūla); and who are stainless (nirmala) — you I have grasped as the supreme thing to be attained (parama-prāpya) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O Vaikuṇṭha! Jewel-hued Lord! My lovely little dwarf! O heavenly Bull who abides in me and is fresh ambrosia each day! You remove the evils committed against Your servants and send calamities upon the demons. I have grasped You firmly; know that I will never release You!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The Lord fears, “What shall I do if this Āḻvār lets Me go?” The Āḻvār removes His excessive anxiety.
+
+**Vyākhyāna:** “Vaikuṇṭha, jewel-coloured, my lovely dwarf”: Though utterly full and surpassingly beautiful, You made Yourself supremely accessible to me. Just as You unite with the tireless immortals, You entered and remain united with me; each day You are newly delightful, as if never enjoyed before. “Lovely” (*pollā*) is said as one avoids the evil eye of others; alternatively it is an inverted figure of speech, apparently denying what it praises. “You do away with evils”: You prevent the sins which otherwise must be exhausted through experience from visiting those who have sought refuge in You, and turn those calamities against the enemies of Your devotees. Such is Your beneficent disposition. You have come in great attachment and joined me. I, who was separated from You and had become as a stranger, have now taken fast hold of You and will never release You. It is enough that You graciously accept this assurance.
+</details>
 </details>

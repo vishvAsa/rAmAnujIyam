@@ -260,4 +260,9 @@ See nampiLLai‘s vyAkyAnam.
 - *numarOdE* – As said in SrI rAmAyaNam bAla kANdam 1.99 “*saputhra pauthra: sagaNa:*” (along with children, grand children and other relatives), with all relatives. It is said in Apathsthamba dharma “*AchAryavath AchArya puthrE vruththi:*” (one should treat AchArya’s son as the AchArya himself).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எங்கானலகங்கழிவாய் இரை தேர்ந்திங்கினிதமரும் செங்கால மடநாராய்! திருமூழிக்களத்துறையும் கொங்கார் பூந்துழாய் முடி யெங்குடக்கூத்தர்க்கென் தூதாய் நுங்கால்கள் என்தலைமேற் கெழுமீரோ நுமரோடே. Verse. O red-legged, gentle heron, seeking prey in the backwatermarsh of our seashore-grove and sweetly dwelling here! Being my messenger to our pot-dancer of the honey-laden, flowery tuḻasī crown, who dwells at Tirumūḻikkaḷam — will you and your kin set your feet upon my head [as reward]? Commentary. (எங்கானல்) This love born of contemplating [his] qualities (guṇa-anusandhāna-janita-prīti) — a love pregnant with non-attainment (aprāpti-garbha) — [now] turns, and the aspect of non-attainment (aprāpti-aṃśa) itself rises uppermost, and [the Āḻvār] sends a messenger by way of allegory (anyāpadeśa). [She says:] By his beauty and by his deeds he vanquished me and made me [his] servant — in such a way that I could not endure (dhāraṇa) his parting from me — and, having consorted with me, went and dwelt at Tirumūḻikkaḷam. You must tell my plight to that Emperumāṉ. I remain your very servant — [so] she entreats the herons — so she says.
+</details>
 </details>

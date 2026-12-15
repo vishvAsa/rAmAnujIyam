@@ -310,4 +310,22 @@ See nampiLLai‘s vyAkyAnam.
 - *alladhu illai Or kaNNE* – “*Or kaN*” (one \[unique\] protection) – if we try to explain this in any other manner (that someone else is protector) it will not make any sense, like the eyes in the peacock feathers (which don’t see). \[for example, we see some other controllers like brahmA et al, in this world\]. For those who see mAl (SrIman nArAyaNan) as protector, others will be seen as dependents only.  This is thiNNam – dhrudam – certain. Like it is said in ithihAsams/purANams “*sathyam sathyam punas sathyam …*” (I declare the truth again and again). AzhwAr declares emperumAn‘s supremacy positively in “*nam kaNNan kaN*” and rejects others’ supremacy in “*alladhu illai*“.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திண்ணன் வீடு முதல் முழுதுமாய், எண்ணின் மீதிய னெம்பெருமான், மண்ணும் விண்ணுமெல்லா முடனுண்ட, நங் கண்ணன் கண்ணல் லதில்லையோர் கண்ணே. Verse. Being the whole cause — from firm liberation (vīṭu) onward; our Lord who is beyond all reckoning; our Kaṇṇaṉ who at once swallowed the earth and the heavens and all — there is no protecting eye, no other refuge, than Kaṇṇaṉ. Commentary. (திண்ணன் வீடு) He who bestows every human end beginning with liberation (mokṣa), who possesses auspicious qualities beyond the reach of speech and mind, who is my Master, and who is the protector of all souls (sarvātma-saṃrakṣaka) — the Lord of bounteous Tuvarai — He alone is the Lord (Īśvara) in this universe. There is no other Īśvara. In this there is not a single doubt — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Our Lord, firm and unfailing, possesses everything beginning with liberation, and transcends every count. Our Kṛṣṇa swallowed earth and heaven and all together: there is no eye to this universe other than Kṛṣṇa Himself.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In this first verse he affirms that Kṛṣṇa alone is Lord of this world.
+
+**Vyākhyāna:** “Firm” (*tiṇṇam*) means unshakable, stable. “Everything beginning with liberation” means that He bestows all human ends (*puruṣārthas*), liberation being the first and foremost. Alternatively, “firm, possessing everything beginning with liberation” means that He possesses every domain, beginning with the eternal realm of *paramapada*, which never perishes. “Beyond counting”: He possesses innumerable auspicious qualities. At the danger of universal dissolution, He took all worlds, beginning with the earth, into His divine stomach together, without making distinctions between them. This Kṛṣṇa of ours is the very eye of the universe. Calling Him “our Kṛṣṇa” refers to His well-known nature as protector.
+</details>
 </details>

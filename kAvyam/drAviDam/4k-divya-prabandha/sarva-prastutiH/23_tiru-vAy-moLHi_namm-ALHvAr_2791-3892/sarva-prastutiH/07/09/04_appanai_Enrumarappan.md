@@ -236,4 +236,9 @@ When asked “Now, will you be able to forget him even if he causes harm to you?
 - *sIr kaNdE* – On meditating upon such qualities such as seelam (simplicity) etc, when will I forget my benefactor?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அப்பனை யென்று மறப்பனென்னாகியே தப்புதலின்றித் தனைக்கவி தான் சொல்லி ஒப்பிலாத் தீவினையேனை யுய்யக் கொண்டு செப்பமே செய்து திரிகின்ற சீர்கண்டே. Verse. The Father — when [shall] I forget [him]? — [he who,] becoming me (eṉṉākiyē) [and,] without slip (tapputal inṟi), himself uttering poems of himself; taking up [and saving] me, of matchless (oppilā) evil karma, and [ever] doing pure right (ceppam) [to me] — beholding [his] glory (cīr) [that] moves so! Commentary. (அப்பனை) Taking me for [his] instrument, singing poems — and [yet,] uttering [them] so as not to slip (tappā); and, [though] I was of matchless evil karma (oppilā-tīvinaiyēṉ), taking me [as his] servant to [my very] soul (ātmānta), and moving about doing higher and higher good (naṉmai) [to me] — beholding [his] glory (cīr), when [shall] I forget the Father? — so he says.
+</details>
 </details>

@@ -299,4 +299,22 @@ See nampiLLai‘s vyAkyAnam.
 - *AzhAndhu nondhAyE* – did you become flattened by his compassion and thus feel pained \[due to separation from such compassionate emperumAn\]?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இருளின் திணிவண்ணம் மாநீர்க்கழியே, போய், மருளுற் றிராப்பகல் துஞ்சிலும் நீ துஞ்சாயால், உருளும் சகடம் உதைத்த பெருமானார், அருளின் பெருநசையா லாழாந்து நொந்தாயே. Verse. O great-watered backwater, dense-hued as darkness! Though night and day pass, deranged as you are, you do not sleep. Have not you too, through a great craving for the grace of the great Lord who kicked and shattered the rolling cart, sunk down and grown sick? Commentary. (இருளின்) O backwater of great waters, dense-hued as the darkness! You lie there with your senses undone, and though night and day come to their end you do not sleep. Like me, have not you too, through the intense yearning (abhiniveśa) to be united with the great Lord who kicked and shattered the rolling cart (śakaṭa), sunk down and grown sick? — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O great watery backwater, dark and dense as darkness itself! Bewildered and lost, you remain awake when night and day alike should pass. Have you sunk deep into suffering because of your great hope for the grace of the Lord who kicked the rolling cart?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the darkness, unable to distinguish dry ground from water, she enters a backwater and supposes that it too has been overwhelmed by its hope in the Lord, cast down and grieved as she is.
+
+**Vyākhyāna:** “Dark as condensed darkness”: O backwater with great masses of water resembling a concentration of darkness! You are completely bewildered: even when time comes to an end, your own suffering does not end. “The Lord who kicked the rolling cart”: Kṛṣṇa won all conscious beings into His service by rescuing them when He kicked the cart driven by an asura. You have plunged into profound, endless pain because of the great hope that, just as He removed that danger, He will also save you from this one.
+</details>
 </details>

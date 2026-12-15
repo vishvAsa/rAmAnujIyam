@@ -275,4 +275,11 @@ See nampiLLai‘s vyAkyAnam.
 - *avanudai aruL peRum pOdhu aridhE* – It is difficult to get his mercy. If we get that, we can protect our own life as well.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+யாமுடை நெஞ்சமும் துணையன்றாலோ! ஆ புகு மாலையு மாகின்றாலோ! யாமுடை யாயன் தன் மனங் கல்லாலோ! அவனுடைத் தீங்குழலீருமாலோ! யாமுடைத் துணையென்னுந் தோழிமாரும் எம்மின் முன்னவனுக்கு மாய்வராலோ! யாமுடை யாருயிர் காக்குமாறென் ! அவனுடை யருள் பெறும் போதரிதே.
+
+Verse. The heart we have is no companion — alas! The cattle-indriving evening too is coming on — alas! The heart of our cowherd [is] stone — alas! His sweet flute cuts [me] — alas! And even the girlfriends [we] call our companions die for his sake before [we do] — alas! How is our dear life to be guarded? — the moment to gain his grace is hard [to come by]! Commentary. (யாமுடை நெஞ்சமும் துணையன்றாலோ) [That] my heart ceases to be a companion; [that] the cattle and the evening, which should come [back] with him, come without him; [that] his heart — whose nature it is to be unable to endure (dhāraṇa) parting from us even for a moment (kṣaṇa) — is now able to remain parted from us; [that] the exceedingly sweet (ati-madhura) sound of his flute stands, remembered (smṛta), and cuts [me]; [that] the girl-friends who should be [our] companions in every state (sarva-avasthā), unable to bear the affliction (vyasana) I suffer in parting from him, grow faint before [I do]; [that] the gaining of his grace (kṛpā) is hard for us — now, how is my life to be guarded? — so she says.
+</details>
 </details>

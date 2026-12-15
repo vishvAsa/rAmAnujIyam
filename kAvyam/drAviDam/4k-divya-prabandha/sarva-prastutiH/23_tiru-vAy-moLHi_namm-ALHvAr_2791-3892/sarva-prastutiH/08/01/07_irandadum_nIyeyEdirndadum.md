@@ -278,4 +278,9 @@ After explaining the intrinsic taste in a step by step manner \[starting from mi
 - *pinnai thOL maNandha pErAyA* – AzhwAr’s enjoyment rests on the divine couple. As emperumAn gives pleasure to samsAris \[worldly people to attract them\], nappinnaip pirAtti gives pleasure to the blissful emperumAn. For AzhwAr, their beautiful togetherness is the object of enjoyment.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இறந்ததும்நீயே யெதிர்ந்ததும்நீயே நிகழ்வதோ நீயின்னேயானால் சிறந்த நின் தன்மை யது விது வுது வென்று அறிவொன்றுஞ் சங்கிப்பன் வினையேன் கறந்தபால் நெய்யே! நெய்யினின் சுவையே! கடலினுளமுதமே! அமுதிற் பிறந்த வின் சுவையே ! சுவையது பயனே ! பின்னை தோள் மணந்த பேராயா ! Verse. The past is you, the future is you, the present too is you. This being so, your exalted nature — "it is this, it is that, it is yonder" — I the sinner, bereft of knowledge, [can only] doubt. O Ghee of the milk that is milked! O Sweetness within the ghee! O Nectar within the ocean! O sweet Savour born of that nectar! O Fruit of that savour! O great Cowherd (pērāyā) who embraced the shoulders of Nappinnai! Commentary. (இறந்ததும் நீயே) You who are the Self (ātman) and protector of every kind of creature born in the past, the future, and the present — I have come to doubt even this boundless compassion (niravadhika-kāruṇya) of yours, [wondering] whether it be false. "Why does he doubt so gravely?" [If it be asked:] When one is deprived of the sight of you, who are the boundless object of enjoyment (niravadhika-bhogya), will not such doubt arise? — so he says.
+</details>
 </details>

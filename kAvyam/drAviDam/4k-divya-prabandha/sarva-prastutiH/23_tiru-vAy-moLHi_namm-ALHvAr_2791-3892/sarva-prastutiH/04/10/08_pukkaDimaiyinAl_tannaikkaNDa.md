@@ -381,4 +381,32 @@ rudhra, the benefactor, who is known as nagna, due to being dhigambara, during p
 रुद्रुडु दिगंबरंगा उंडुट वलन अतडिनि ‘नग्न’ अनि पिलुस्तारु. तन पुराणमु द्वारा प्रसिद्दि चॆंदिन मार्कण्डेयुडिनि प्रळयं समयंलो रक्षिंचगा, अतडि सेवकु मॆच्चि रुद्रुडु प्रत्यक्षमै दर्शनमिच्चि, नारायणुनि कृपतो मार्कण्डेयुनि उद्दरणकै भगवत्भक्तुडिगा चेसाडु. अंदुवल्ल, सर्वोन्नतुडु, सर्वकारकुडु अयिन नारायणुडु पच्चनि आकुलतो,  तॆल्लनि पूलतोटललो कप्पि उन्न  आळ्वार्तिरुनगरिलो कॊलुवै उन्नाडु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+புக்கடிமையினால் தன்னைக்கண்ட மார்க்கண்டேயன் அவனை நக்கபிரானு மன்றுய்யக் கொண்டது நாராயணனருளே கொக்கலர் தடந்தாழை வேலித் திருக்குருகூரதனுள் மிக்க ஆதிப்பிரான் நிற்க மற்றைத் தெய்வம் விளம்புதிரே. Verse. Even that Mārkaṇḍeya who, entering into servitude, beheld [the Lord] himself — [and even] the naked Benefactor (Rudra) [who saved him] on that day — [what] saved him was the grace of Nārāyaṇa. In Tirukkurukūr, hedged by wide screw-pines where herons alight [and flowers open], while the surpassing primal Benefactor stands [here], do you [still] talk of some other deity? Commentary. (புக்கடிமையினால்) If [it be objected], “Was it not by resorting to Rudra that Mārkaṇḍeya obtained what he desired (svābhilaṣita)?” — He too obtained what he desired [only] by the grace (prasāda) of Nārāyaṇa. In that [event], Rudra was merely the mediator (puruṣakāra-mātra). Therefore, forsaking Nārāyaṇa, who is thus the Lord of all (sarveśvara), what other deity do you [go on] celebrating? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+புக்கடிமையினால்தன்னைக்கண்ட மார்க்கண்டேயனவனை
+நக்கபிரானுமன்றுய்யக்கொண்டது நாராயணனருளே
+கொக்கலர்தடந்தாழைவேலித் திருக்குருகூரதனுள்
+மிக்கவாதிப்பிரான்நிற்க மற்றைத்தெய்வம்விளம்புதிரே.
+
+**IAST transliteration**
+
+pukkaṭimaiyiṉāltaṉṉaikkaṇṭa mārkkaṇṭēyaṉavaṉai
+nakkapirāṉumaṉṟuyyakkoṇṭatu nārāyaṇaṉaruḷē
+kokkalartaṭantāḻaivēlit tirukkurukūrataṉuḷ
+mikkavātippirāṉniṟka maṟṟaitteyvamviḷamputirē.
+
+**Verse translation:** Mārkaṇḍeya, who saw Śiva through the service he rendered, was saved in those days only through Nārāyaṇa's grace, though the Lord of the ascetics interceded. While the prosperous Primal Lord dwells in Kurukūr, encircled by great screw-pines with blossoms white as cranes, why do you speak of any other god?
+
+**Commentary — introductory note:** “Did not the holy Mārkaṇḍeya worship Rudra and obtain what he desired?” In that event, Rudra served only as the mediator (*puruṣakāra*); it was our Supreme Lord who granted the requested boon.
+
+**Commentary — detailed explanation:** “Having seen him through service” means that Mārkaṇḍeya approached through service and saw the deity. “By grace” means by the Lord's favor (*prasāda*). The divine Lord who is the cause of the world, endowed with the wealth of sovereignty and other excellences, dwells in Kurukūr surrounded by rows of large screw-pines (*tāḻai*) flowering in the whiteness of cranes. When he is present there, what other deities are you discussing?
+</details>
 </details>

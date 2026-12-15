@@ -327,4 +327,32 @@ Those (emperors) who have at their feet the other kings themselves worshipping, 
 चक्रवर्तुल काळ्ळ यंदु उंडि तमनु आराधिस्तुन्न इतर राजुलनु पट्टिंचुकोकुंडा  बयटनुंडि वच्चे तंबुरु ध्वनुलनु आनंदिस्तुंटारु. अटुवंटि चक्रवर्तुलु, गालिलो ऒक चिन्न अणुवुला पनिकिराकुंडा अवुतारु. काबट्टि, सुवासनलु वॆदजल्ले तुलसितो अलंकरिंचबडिन किरीटान्नि धरिंचिन कृष्णुनि दिव्य पाद पद्मालनु ध्यानिंचंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அடிசேர் முடியினராகி யரசர்கள் தாம் தொழ, இடிசேர் முரசங்கள் முற்றத்தியம்ப இருந்தவர், பொடிசேர் துகளாய்ப் போவர்களாதலின் நொக்கென கடிசேர் துழாய்முடிக் கண்ணன் கழல்கள் நினைமினோ. Verse. Those who sat [enthroned] while [other] kings, their crowns [bowed] to touch [the victor's] feet, worshipped [them], and while thunder-like drums resounded in the courtyard — these too will become mingled dust and pass away. Therefore, at once, meditate on the feet of Kaṇṇaṉ of the fragrant tuḷasī-crown! Commentary. (அடி சேர்) Thus not only is lordship (aiśvarya) impermanent (asthira); those who enjoy lordship (aiśvarya-bhoktṛ) are themselves utterly impermanent (atyanta asthira). Therefore, at once, meditate on the Lord — of boundless enjoyability (niratiśaya-bhogya-bhūta) and accessible to those who resort to him (āśrita-sulabha) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அடிசேர்முடியினராகி அரசர்கள்தாந்தொழ
+இடிசேர்முரசங்கள் முற்றத்தியம்பவிருந்தவர்
+பொடிசேர்துகளாய்ப்போவர்க ளாதலில்நொக்கெனக்
+கடிசேர்துழாய்முடிக் கண்ணன்கழல்கள்நினைமினோ.
+
+**IAST transliteration**
+
+aṭicērmuṭiyiṉarāki aracarkaḷtāntoḻa
+iṭicērmuracaṅkaḷ muṟṟattiyampaviruntavar
+poṭicērtukaḷāyppōvarka ḷātalilnokkeṉak
+kaṭicērtuḻāymuṭik kaṇṇaṉkaḻalkaḷniṉaimiṉō.
+
+**Verse translation:** Those seated while kings bowed so that their crowns touched their feet, while thunderous drums sounded in their courtyards, will depart, reduced to mere dust and particles. Therefore at once think on the ankleted feet of Kṛṣṇa, whose crown is adorned with fragrant tulasī!
+
+**Commentary — introductory note:** Those whom other kings once approached with homage, while they themselves paid those kings no consideration, will lose their power and become persons whom no one respects.
+
+**Commentary — detailed explanation:** Other rulers came and bowed, their crowns touching these sovereigns’ feet, regarding themselves as blessed; drums sounded in the courtyards as loudly as thunder. But those once so enthroned will become so disregarded that it is inadequate even to say they are despised as insignificant dust. Hence, to escape such humiliation and secure true dignity, promptly contemplate the divine feet of Kṛṣṇa, supremely enjoyable, whose crown is adorned with holy tulasī whose fragrance increases each moment owing to the beauty of his divine locks, and which signifies his lordship over all riches.
+</details>
 </details>

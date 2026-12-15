@@ -231,4 +231,9 @@ When asked “what is the benefit?” AzhwAr says,
 - *senRu …* – Those who can walk up to thirumalA are greatly fortunate; as said in SrI rAmAyaNam ayOdhyA kANdam 64.69 “*nathE manushyA dhEvAsthE …*” (Those who will see SrI rAma’s beautiful form after fifteen years, are not manushyas, but dhEvas), AzhwAr is meditating upon emperumAn‘s Seela guNam (quality of simplicity) and saying. For those who are blinded by love, being unable to reach is the same irrespective of the destination being paramapadham or thirumalA.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இன்றிப் போக இருவினையுங் கெடுத்து ஒன்றி யாக்கை புகாமை யுய்யக் கொள்வான் நின்ற வேங்கடம் நீள்நிலத்துள்ளது சென்று தேவர்கள் கைதொழுவார்களே. Verse. To save [us] — destroying the twofold karma so that it be gone, and [keeping us] from entering a [new] joined-together body — [the Lord] stands at Vēṅkaṭam, [which] is [here] within the wide earth; [there] the gods go and worship with joined hands. Commentary. (இன்றிப்போக) "Must one go to the sacred Realm to see him? Is it not here, close by, on the sacred hill [Tiruvēṅkaṭam], that he stands?" [If it be asked:] What is that to me? Are not those who go there and do service the immortals that know no languor (ayarvaṟum amarar)? — so he says.
+</details>
 </details>

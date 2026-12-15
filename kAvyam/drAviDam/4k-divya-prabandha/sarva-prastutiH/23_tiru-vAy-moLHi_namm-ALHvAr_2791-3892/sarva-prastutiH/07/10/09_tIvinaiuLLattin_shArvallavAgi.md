@@ -245,4 +245,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kai thozhak kUdum kol ennum en sindhanaiyE* – My heart is not obedient to me, as said in SrI rAmAyaNam uththara kANdam 40.16 “*bhAvO nAnyathra gachchathi*” (hanuman says – my mind will not focus on anyone else).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தீவினையுள்ளத்தின் சார்வல்லவாகித் தெளிவிசும்பேறலுற்றால் நாவினுள்ளும் உள்ளத்துள்ளும் அமைந்த தொழிலினுள்ளும் நவின்று யாவரும் வந்து வணங்கும் பொழில் திருவாறன்விளையதனை மேவி வலஞ்செய்து கைதொழக் கூடுங்கொல் என்னும் என்சிந்தனையே. Verse. [So that] evil karmas be not [things] that can cleave to [one's] heart, [and,] when [one] sets [oneself] to ascend to the clear sky [the Sacred Land] — [there,] uttering [it] in [their] tongues, and in [their] hearts, and in the [very] work fitted [to them] — all (yāvarum) come and worship [it]: my thought (cintaṉai) [ever] says, “shall I be granted, cleaving to that grove-[girt] Tiruvāṟaṉviḷai, circumambulating [it], to worship [it] with folded hands?” Commentary. (தீவினை) [If it be asked,] “Is Tiruvāṟaṉviḷai [then] the goal (prāpya) — and not, [rather,] the Sacred Land?” — [When,] with all obstacles cast off (nirasta-samastapratibandhaka), [one] sets [oneself] to ascend to the clear sky — [yet,] on beholding Tiruvāṟaṉviḷai, [one would] leave the Sacred Land, and, taking this [very place] as the goal (prāpya), experience [it] with all [one's] faculties (sarva-karaṇa). For those in the Sacred Land too, this [Tiruvāṟaṉviḷai] is the goal. My heart too [ever] longs (manoratha), “shall I be granted, cleaving to Tiruvāṟaṉviḷai, circumambulating [it], to worship [it] with folded hands?” That [very place] is the goal — so he says.
+</details>
 </details>

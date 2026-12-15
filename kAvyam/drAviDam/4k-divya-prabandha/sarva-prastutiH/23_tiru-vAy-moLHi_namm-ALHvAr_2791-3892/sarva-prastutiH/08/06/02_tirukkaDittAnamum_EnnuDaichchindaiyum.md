@@ -238,4 +238,9 @@ When asked “What happened to the hurdles?” AzhwAr says “they met with the 
 - *oruvan* – emperumAn who remained as the lone warrior.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திருக்கடித்தானமும் என்னுடைச் சிந்தையும், ஒருக்கடுத் துள்ளே உறையும் பிரான் கண்டீர், செருக்கடுத் தன்று திகைத்த அரக்கரை, உருக்கெட வாளி பொழிந்த ஒருவனே. Verse. The Lord who dwells within, holding Tirukkaṭittāṉam and my thought together as one — behold him! — is that peerless One who, on that day, rained arrows so that the form of the rākṣasas, maddened with battlepride and bewildered, was destroyed. Commentary. (திருக்கடித்தானமும்) Still further he graces [me]. He has graciously taken both Tirukkaṭittāṉam and my heart together as his abode. Who is he? — Behold, it is the peerless One (advitīya) who, on that day, rained arrows so that the form of the rākṣasas — battle-crazed and bewildered — was destroyed, so he says.
+</details>
 </details>

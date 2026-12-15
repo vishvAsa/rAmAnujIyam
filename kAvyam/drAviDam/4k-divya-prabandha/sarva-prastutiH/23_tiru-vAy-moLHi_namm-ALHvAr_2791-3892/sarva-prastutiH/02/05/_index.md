@@ -177,4 +177,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction (*Avatārikā*)**
+
+**Fifth Tiruvāymoḻi — “Antāmattu aṉpu.”** When the elephant-devotee Gajendra cried out in anguish, the Lord rose in great distress at the sound, removed all his suffering and made him perfectly happy. Likewise the Lord, an ocean of compassion, heard the Āḻvār's distressed cries and Himself felt great pain. Reproaching His own nature as protector—“Have I really governed and protected the world well?”—He hurried to him, removed all his anguish and made him wholly satisfied. By union with the Āḻvār He Himself became exceedingly radiant and deeply attached to him. He disclosed and bestowed upon him His essential nature, form, auspicious qualities, domains, divine ornaments, wondrous actions and the other objects of His divine enjoyment, considering Himself to have fulfilled His own purpose in doing so. Overwhelmed with joy and astonishment, the Āḻvār describes and enjoys the abundance he has received.
+</details>
 </details>

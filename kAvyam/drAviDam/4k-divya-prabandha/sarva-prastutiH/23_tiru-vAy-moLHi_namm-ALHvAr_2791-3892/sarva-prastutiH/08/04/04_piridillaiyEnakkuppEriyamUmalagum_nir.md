@@ -270,4 +270,11 @@ See nampiLLai‘s vyAkyAnam.
 - *adi iNai alladhu Or araNE* – Nothing else other than his divine feet, is our protection.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பிறிதில்லை யெனக்குப் பெரிய மூவுலகும் நிறையப் பேருருவமாய் நிமிர்ந்த குறியமாணெம்மான் குரைகடல் கடைந்த கோலமாணிக்க மென்னம்மான், செறிகுலை வாழை கமுகு தெங்கணிசூழ் திருச்செங்குன்றூர் திருச்சிற்றாறு அறிய, மெய்ம்மையே நின்ற எம்பெருமான் அடியிணை யல்லதோ ரரணே.
+
+Verse. I have no other — the twin feet of my Lord, the short dwarf-lad who rose up as a vast form to fill the great three worlds; my Lord, the beautiful ruby who churned the roaring sea; who stands truly [manifest] at Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr, girt by clustered plantain, areca, and coconut, so that [his devotees] may know him — his feet are my one and only fortress. There is no other. Commentary. (பிறிதில்லை) He who made me his servant, captivated by his supremely lovely dwarf-boy form (niratiśaya-ramaṇīya-māṇavakarūpa-kiṅkarī-kṛta-mad-ātmaka);  who,  growing  his  own  great  form (saṃvardhita-svakīya-mahad-rūpa), filled the whole wide three worlds (paripūrṇa-vistīrṇa-bhuvana-traya); who churned the loud-roaring ocean of milk (mathita-mahā-rava-payonidhi); of divine form like a blue gem, the very essence of beauty (saundarya-sāra-nīla-ratna-sadṛśa-divya-rūpa); my master (svāmin) — apart from the twin feet of that Emperumāṉ, who has graciously stood at Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr, encircled by rows of plantain, areca, and coconut heavy with clusters of fruit (bahuḷa-phalapuñja-kadaḷī-pūga-nāḷikera-rāji-parivṛta), so that his dependents (āśrita) may know him as he truly is — there is no other fortress — so he says.
+</details>
 </details>

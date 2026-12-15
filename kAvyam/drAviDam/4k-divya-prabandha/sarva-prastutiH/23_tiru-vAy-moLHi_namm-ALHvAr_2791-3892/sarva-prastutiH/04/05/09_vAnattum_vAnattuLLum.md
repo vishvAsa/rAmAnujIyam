@@ -308,4 +308,32 @@ Alternative explanation,
 - *ini mARu uNdE* –  Should I say specifically “*agal vAnam*” (the spiritual realm) \[as in previous pAsuram\]? There is no one in both the realms \[spiritual and material realm\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வானத்தும் வானத்துள்ளும்பரும் மண்ணுள்ளும் மண்ணின்கீழ்த் தானத்தும், எண்டிசையும் தவிராது நின்றான் தன்னை, கூனற் சங்கத் தடக்கையவனைக் குடமாடியை வானக் கோனைக், கவி சொல்ல வல்லேற்கினி மாறுண்டே ? Verse. He who stands, without ceasing, in the heaven and in [what is] above the heaven, and in the earth and in the region beneath the earth, and in [all] the eight directions; he of the broad hand [bearing] the curved conch; the pot-dancer; the King of heaven — for me, who am able to speak [his] poem, is there henceforth any rival? Commentary. (வானத்தும்) The Lord — who is the Self (ātma-bhūta) of the upper worlds, heaven and the rest (svargādy-uparitana-loka), and the lower worlds, earth and the rest (pṛthivyādy-adhastana-loka), and of all the moving and unmoving things within them (tad-antarvarty-akhila-carācara); the bearer of conch, discus, and mace (śaṅkhacakra-gadā-dhara); who, for the sake of protecting those who resort to him, descended in the form of a man and the rest (manuṣyādi-rūpeṇa avatīrṇa); of supremely charming divine deeds (atimanohara-divya-ceṣṭita); the Lord of Śrīvaikuṇṭha — is even that Lord of all (sarveśvara) himself a match for me, who am able to compose his poem? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வானத்தும்வானத்துள்ளும்பரும் மண்ணுள்ளும்மண்ணின்கீழ்த்
+தானத்தும் எண்திசையும்தவிராதுநின்றான்தன்னை
+கூனற்சங்கத்தடக்கையவனைக் குடமாடியை
+வானக்கோனைக் கவிசொல்லவல்லேற்கு இனிமாறுண்டே.
+
+**IAST transliteration**
+
+vāṉattumvāṉattuḷḷumparum maṇṇuḷḷummaṇṇiṉkīḻt
+tāṉattum eṇticaiyumtavirātuniṉṟāṉtaṉṉai
+kūṉaṟcaṅkattaṭakkaiyavaṉaik kuṭamāṭiyai
+vāṉakkōṉaik kavicollavallēṟku iṉimāṟuṇṭē.
+
+**Verse translation:** He dwells without omission in the heavens and their depths, in the earth and below the earth, in every station and all eight directions. He bears the curved conch in his great hand and performs the pot-dance; he is the Lord of heaven. Who can rival me, who can sing his praise?
+
+**Commentary — introductory note:** He rejoices that he can enter into every manifestation of the Lord—his pervasion, incarnations, and other modes—and celebrate them in verse.
+
+**Commentary — detailed explanation:** He is constantly present throughout the higher worlds beginning with heaven, throughout the lower worlds beginning with earth, and within every creature there, whether a god, human, or another kind of being. Carrying conch, discus, and mace, he descends with his supramundane divine body in human and other forms for the deliverance of those who seek refuge in him, and performs especially captivating deeds such as the pot-dance. Who could rival me when I am able to make songs of this Lord of Śrī Vaikuṇṭha?
+</details>
 </details>

@@ -293,6 +293,40 @@ See nampiLLai‘s vyAkyAnam.
 - *Or thunbam ilanE* – If he blesses me to embrace and enjoy his spiritual divine auspicious form when I am in this material body, when I shed this body and go to paramapadham seeking the same thing, would he make that difficult to attain? \[So, I have no such sorrows\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. While his own sorrowless radiant Light stood [ever] in its [own supreme] state, [yet] appearing in the birth of men who abound in sorrow, coming that eyes might behold [him], working [his wondrous] deeds, the Lord who brings [souls] to enter his divine state-world — cramming myself with the glory of Kaṇṇaṉ the wondrous, of sorrowless quality, I have not a single sorrow. Commentary. (Tuyaril) Together with his own peculiar divine form of unsurpassed radiance, the adversary of all that is to be shunned (samasta-heya-pratyanīka-niratiśayatejo-viśiṣṭa-svāsādhāraṇa-divya-rūpa); descending as one of the same kind as men, the seat of all that is to be shunned (samasta-heyāspada-manuṣya-sajātīyatayā avatīrṇa); coming within the sight of all men's eyes (sakala-manuja-nayana-viṣayatāṃ gata); working divine deeds that ravish the minds and eyes of all people (aśeṣa-jana-manonayana-hāri-divya-ceṣṭitāni kurvāṇa); whose nature it is to make manifest (āviṣkṛ) his own lordly nature (aiśvara-svabhāva) in this world; the wondrous one (āścarya-bhūta); endowed with auspicious qualities that are the adversary of all that is to be shunned (heya-pratyanīka-kalyāṇa-guṇa) — cramming myself with the glory of Kaṇṇaṉ, I have not a single sorrow — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+துயரில்சுடரொளிதன்னுடைச்சோதி நின்றவண்ணம்நிற்கவே*
+துயரில்மலியும்மனிசர்பிறவியில் தோன்றிக்கண்காணவந்து*
+துயரங்கள்செய்துதன்தெய்வநிலை உலகில் புகவுய்க்கும் அம்மான்*
+துயரமில்சீர்க்கண்ணன்மாயன்புகழ்துற்ற யான்ஓர்துன்பமிலனே.
+
+**IAST-style transliteration**
+
+tuyarilcuṭaroḷitaṉṉuṭaiccōti niṉṟavaṇṇamniṟkavē*
+tuyarilmaliyummaṉicarpiṟaviyil tōṉṟikkaṇkāṇavantu*
+tuyaraṅkaḷceytutaṉteyvanilai ulakil pukavuykkum ammāṉ*
+tuyaramilcīrkkaṇṇaṉmāyaṉpukaḻtuṟṟa yāṉōrtuṉpamilaṉē.
+
+**English translation of the pāsuram**
+
+Retaining his own sorrowless, luminous, transcendent splendor, he appeared in human birth amid suffering people for their eyes to behold. Through wondrous acts he drew them in and brought them to his divine realm. Having partaken of the faultless fame of that wondrous Kṛṣṇa, I have not the least grief.
+
+**English translation of the commentary — Avatārikā**
+
+“Having experienced the boundless beauty of Kṛṣṇa, there remains no trace of sorrow in me.”
+
+**English translation of the commentary — Vyākhyāna**
+
+“In his sorrowless splendor…”: he retained along with himself his incomparable, supramundane, radiant divine form, opposed to everything undesirable, while descending among human beings immersed in an ocean of suffering. He came to protect them and appeared within the range of their eyes; through his beauty and other virtues he drew them profoundly toward himself. “His divine nature in the world”: revealing his supramundane being to worldly people, he took them all into his service. By so astonishing an action he revealed himself as the wondrous one, Kṛṣṇa, distinguished by auspicious qualities and opposed to every fault. Of his glory I have been enabled to partake.
+</details>
 </details>
 
 १\) तानु देवकि वसुदेवरिगॆ मगनागि जन्मिसुवुदागि आश्वासनॆ कॊट्टन्तॆये, कंसासुरनु अवरन्नु सॆरॆयल्लिट्टिरुवागले, आ सॆरॆमनॆयल्ले, शङ्खचक्रधरनागि, चतुर्भुजनागि, पीताम्बरधारियागि तन्न स्वस्वरूपदल्लिये देवकिय गर्भदल्लि जनिसि अवरिगॆ कोरिकॊण्डनु. अवरॊडनॆ मातनाडिदनु. तन्नन्नु अल्लिन्द नंअगोकुलक्कॆ ऒय्दु, अल्लि नन्दगोपन मडदि यशोदॆय मग्गुलल्लि मलगिसि, आगले अवळु हडॆद हॆण्णुमगुवन्नु तम्मल्लिगॆ तन्दिरिसिकॊळ्लबेकॆन्दू मत्तु कंसन कैगॆ अदन्नु ऒप्पिसबेकॆन्दू हेळिदनु. वसुदेवनु अदन्नु यारिगू तिळियद हागॆ नडॆसलु ऎल्ल बगॆय अनुकूलगळन्नू ऒदगिसिकॊट्टनु. 

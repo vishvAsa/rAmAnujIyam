@@ -287,4 +287,9 @@ They asked – \[Others – people of the town\] What would those who don’t li
 - *en sollAr ugavAdhavarE* – Your dear girls who have lightning like waist would speak to you harshly. What will those who cannot tolerate your separation say?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பிணக்கி யாவையும் யாவரும் பிழையாமல் பேதித்தும் பேதியாதது ஓர் கணக்கில் கீர்த்தி வெள்ளக் கதிர்ஞான மூர்த்தியினாய்! இணக்கி எம்மை எம் தோழிமார் விளையாடப் போதுமினென்னப் போந்தோமை உணக்கி நீ வளைத்தால் என் சொல்லா ருகவாதவரே! Verse. O you of the radiant, knowledge-embodied form (jñāna-mūrti), of the flood of immeasurable glory, who — [while] setting apart, [each] unfailingly [in its own kind, at creation,] all things and all beings — [yourself] alter not! When our friends coaxed us, saying “come, let us play,” and we came — [if] you, [now,] parching (uṇakki) and hemming us in, encircle us, what will they [not] say — those who love you not? Commentary. (பிணக்கி) [Reflecting,] “if he thus works [his] wiles (kṛtrima) and will not let us play here, let us go from here,” she [made] to go with her friends; [and, when] he encircled (vaḷai) them, [saying] “I will not let [you] go,” [she says:] Us — who came, unknowing, to play — if you, [the] Lord of all (sarveśvara), throw down [and enthrall] by your boundless beauty (niravadhika-saundarya) and encircle [us], what blame will they not speak of you, those who love you not? They will say, “his union (saṃśleṣa) with them has come to pass”! Therefore this is not fitting — [thus] she reproaches (upālambha) him — so she says.
+</details>
 </details>

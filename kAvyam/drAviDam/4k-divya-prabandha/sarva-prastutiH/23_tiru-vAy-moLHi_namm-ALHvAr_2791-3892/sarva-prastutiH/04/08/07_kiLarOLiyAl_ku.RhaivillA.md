@@ -327,4 +327,32 @@ See nampiLLai‘s vyAkyAnam.
 - *kavarAdha* … – parAnkuSa nAyaki says “What is the use of such bangle which is worn when emperumAn with such divine form himself does not come and pursue me?”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கிளரொளியால் குறைவில்லா அரியுருவாய்க் கிளர்ந்தெழுந்து, கிளரொளிய இரணியனதகல் மார்பம் கிழித்துகந்த, வளரொளிய கனலாழி வலம்புரியன் மணிநீல, வளரொளியான் கவராத வரிவளையால் குறைவிலமே. Verse. Rising up, surging, as the man-lion form (Hari) flawless in mounting radiance, he clove and rejoiced [in tearing] the broad breast of the radiant-blazing Hiraṇya; he of the swelling-radiant fiery discus and the right-whorled conch, of jewel-blue [hue], of mounting radiance — since he does not desire it, by my streaked bangles (vari-vaḷai) I have no lack. Commentary. (கிளர்) Rising up, surging, as a man-lion form (ari-uru) possessed of a radiance like a hundred thousand suns arisen at once (yugapad-udita-dinakara-śatasahasra-tejaḥ-sadṛśa) — utterly unassailable (atyantam anabhibhavanīya) and most unbearable (atidussaha) through [his] boundless wrath toward Hiraṇya (hiraṇya-viṣayaniravadhika-roṣa); he clove the exceedingly strong and valiant Hiraṇya (atibalaparākrama) with his sacred nail and grew glad (prahṛṣṭa); and, Hiraṇya [now] slain (nihata-hiraṇya), all his wrath stilled (praśāntāśeṣa-roṣa), thereby endowed with an utterly cool, all-favourable, boundless radiance (atiśītala-sarvānukūla-niravadhika-tejas); and, since Hiraṇya's breast had already been rent by his sacred nails, his own effort [with weapons] to that end being [now] without object (nirviṣaya), [he stood] endowed with the divine weapons, conch, discus, and the rest, [wielded] with exceedinglyheightened wrath (atipravṛddha-roṣānvita-śaṅkha-cakrādi-divyāyudha-upeta). Since he does not desire [it], by my streaked bangles I have no lack — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கிளரொளியாற்குறைவில்லா அரியுருவாய்க்கிளர்ந்தெழுந்து
+கிளரொளியவிரணியனது அகல்மார்பங்கிழித்துகந்த
+வளரொளியகனலாழி வலம்புரியன்மணிநீல
+வளரொளியான்கவராத வரிவளையாற்குறைவிலமே.
+
+**IAST transliteration**
+
+kiḷaroḷiyāṟkuṟaivillā ariyuruvāykkiḷarnteḻuntu
+kiḷaroḷiyaviraṇiyaṉatu akalmārpaṅkiḻittukanta
+vaḷaroḷiyakaṉalāḻi valampuriyaṉmaṇinīla
+vaḷaroḷiyāṉkavarāta varivaḷaiyāṟkuṟaivilamē.
+
+**Verse translation:** Rising in a fierce lion-form of brilliant light, he tore open the broad chest of the radiant Hiraṇya and rejoiced; with flaming discus and right-spiraling conch, his dark-blue gem-like splendor increases. If he does not delight in them, what value have my striped bangles?
+
+**Commentary — introductory note:** He grew so fierce that Hiraṇya, the enemy of the devotee, could not withstand him and was destroyed. What use are my extraordinary bracelets if he does not desire them?
+
+**Commentary — detailed explanation:** His intense radiance increased as he assumed the mighty lion-form and appeared roaring with anger. He effortlessly tore apart Hiraṇyakaśipu's expansive chest; his delight arose because his devotee's enemy had been removed. Hiraṇya died immediately from the divine nails, before the conch, discus, and other weapons could claim him. In their fury at being deprived of their prey, the divine weapons seemed to breathe fire. “The increasing light of blue gems” describes the Lord’s cool, boundless radiance once his anger subsided.
+</details>
 </details>

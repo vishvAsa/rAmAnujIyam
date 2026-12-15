@@ -375,4 +375,24 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+விடலில் சக்கரத் தண்ணலை, மேவல் விடலில் வண்குருகூர்ச் சடகோபன் சொல், கெடலி லாயிரத்துள் ளிவை பத்தும், கெடலில் வீடு செய்யும் கிளர்வார்க்கே. Verse. The Lord of the discus that is never let go — of the imperishable thousand verses uttered, in unwavering devotion, by Caṭakōpaṉ of bounteous Kurukūr, for those who rise up [in fervour with] these ten, [the Lord] shall grant the Release that never perishes. Commentary. (விடலில்) When the Āḻvār thus prayed, the Lord, [answering] just as he prayed, entered the Sacred Hill and united with the Āḻvār in such wise as never to part from him — even as [the discus] is united with Tiruvāḻiyāḻvāṉ (the Sudarśana). Those who master this Tiruvāymoḻi, which tells of that Lord, shall obtain the boon that the Āḻvār obtained — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · SECOND PAT TU · DECADE 10 2.10 — “Kiḷaroḷi iḷamai” கிளரொளி இளமை The Āḻvār now experiences the Sacred Hill of Tirumāliruñcōlai, on which the Lord who mingled with him has taken his stand. Because it is the place in which He abides, the Lord's sacred body has become, like the groves there, supremely cool and, everflourishing, endowed with the auspicious qualities of radiance, youthful splendour, and the rest. Verse by verse he urges: resort to the Hill while the faculties are still sound, forsaking base deeds and material longings; and each verse ends by naming this the wise, fruitful, right, and truly worthwhile thing to do.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Of the imperishable thousand hymns spoken by generous Sadagopan of Kurukūr, whose love never releases the Lord who never releases His discus, these ten give unfailing liberation to those who recite them with devotion.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Those who approach this Tiruvāymoḻi with faithful attention receive from it the very object of attainment the Āḻvār has defined.
+
+**Vyākhyāna:** “The Lord who never releases the discus”: The Supreme Lord never puts down the divine discus He holds. Indeed, He might say, “Only if I laid aside the discus would I ever abandon My dependants—how could you instruct Me, ‘Never let me go’?” “The generous Sadagopan who would never let go”: Even if the Lord were to release him, the Āḻvār could not bear to release the Lord. His generosity consists in helping others by composing verses that make this experience accessible. “Ten among the imperishable thousand”: Among the thousand that carry not the slightest taint of misfortune for those who learn them, these ten give to those who enter them with faith the attainment defined in verse four—being taken wholly for the Lord's sake, without even the scent of egoistic self-appropriation. This is the imperishable liberation they bestow.
+</details>
 </details>

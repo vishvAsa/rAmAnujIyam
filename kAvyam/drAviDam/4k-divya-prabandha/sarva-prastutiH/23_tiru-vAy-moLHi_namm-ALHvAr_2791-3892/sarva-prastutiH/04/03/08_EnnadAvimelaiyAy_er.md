@@ -279,4 +279,32 @@ See nampiLLai‘s vyAkyAnam.
 - *enRu uraikka vallEnE* – How can I sing such praNayithva (great love) of yours?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என்னதாவி மேலையாய் ஏர்கொள் ஏழுலகமும், துன்னி முற்றுமாகி நின்ற சோதி ஞான மூர்த்தியாய், உன்ன தென்ன தாவியும் என்ன துன்ன தாவியும் இன்ன வண்ணமே நின்றாய் என்றுரைக்க வல்லேனே ?. Verse. O you who rest upon my soul; who, pervading all the seven beautiful worlds and becoming [their] all, stand [as their inner Self], the radiant embodiment of knowledge (jñāna-mūrti)! That your soul is my soul and my soul is your soul — that you stood [united with me] in just this manner — am I able [at all] to tell it? Commentary. (என்னதாவி) O you who, having entered within all the worlds as their controller (niyantṛtayā sarva-lokāntaḥpraviṣṭa), and being one whose every desire is [already] attained (avāpta-samasta-kāma), yet became my sole support (mad-ekadhāraka)! — Speaking of the manner in which he had united with him — that my soul came to be at your disposal, and your divine essential nature (divyātma-svarūpa) came to be at my disposal, so [wholly] did you unite with me — and finding that [saying] too falls short of everything, he says [further] that it is beyond all telling to say “in suchand-such a manner did you unite with me” — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+என்னதாவிமேலையாய் ஏர்கொளேழுலகமும்
+துன்னிமுற்றுமாகிநின்ற சோதிஞானமூர்த்தியாய்
+உன்னதென்னதாவியும் என்னதுன்னதாவியும்
+இன்னவண்ணமேநின்றாய் என்றுரைக்கவல்லேனே.
+
+**IAST transliteration**
+
+eṉṉatāvimēlaiyāy ērkoḷēḻulakamum
+tuṉṉimuṟṟumākiniṉṟa cōtiñāṉamūrttiyāy
+uṉṉateṉṉatāviyum eṉṉatuṉṉatāviyum
+iṉṉavaṇṇamēniṉṟāy eṉṟuraikkavallēṉē.
+
+**Verse translation:** You are above my soul, the radiant embodiment of knowledge pervading the seven lovely worlds in their entirety. My soul belongs to you, yet your soul belongs to me! How can I ever explain precisely the manner in which you remain thus?
+
+**Commentary — introductory note:** The intimate union between the Lord and the Āḻvār is such that each has become the ground of the other's essential nature, continuance, and activities; it exceeds description.
+
+**Commentary — detailed explanation:** You are all-pervading and incapable of being lost to me, so that you may unite with me; for that purpose your essential nature is knowledge itself. Alternatively, through the intensity of joy born of this union with me, your domain has been made fresh, and you pervade it in your fullness as one whose nature is knowledge. “My soul is yours”: my self is entirely at your disposal. “Yours is mine”: even your divine Self has come to be at my disposal. It is not possible to describe the precise manner in which you yourself have come to seek me out and stand before me.
+</details>
 </details>

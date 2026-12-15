@@ -346,4 +346,22 @@ What is the reason for AzhwAr saying “*ini*” confidently?
 - *thAnum killAn* – srI rAmAyaNam sundhara kANdam 51.32 “…*haryarukhsagaNa sannidhau…*” (srI rAma vowed in the assembly of vAnaras (monkeys) that he will destroy those who kidnapped sIthA). When nappinnai’s purushakAram is there, why would he dispose me of? \[Just like srI rAma protected sIthA per his vow, he will protect me too\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Even were He to loosen me, He cannot make my good heart depart from Him — He who delights in the long, bamboo-like arms of Piṉṉai, the majestic, primordial, whole cause of the ancient immortals. (Ennai) Because He is tender toward His devotees (āśrita-vatsala), He too will not let me go. And even if, through some deficiency of quality in me, He should think to let me go — the Lord of all cannot, even by His own power, let go of my heart; and through [my] bond with that heart, He cannot let go of me either. Why can He not let go of the heart? Because that [heart] is the very service that belongs to Nappiṉṉai Pirāṭṭī, he says. TRANSLATOR’S NOTE A subtle and beautiful stroke: the devotee’s heart is already Śrī-Nappiṉṉai’s own possession. The Lord cannot release it without trespassing on Her domain — so the Mother’s claim on the soul becomes the guarantee that the Lord will never abandon it.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Even were He to loosen His hold upon me, He cannot now separate from Himself my good heart, which has entered His service after seeing the glorious ancient Lord of the immortals delight in the long, bamboo-like arms of Nappiṉṉai.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** [There is no separately labelled introductory explanation for this verse in the transcript.]
+
+**Vyākhyāna:** In the eighth verse he says that although the Lord might somehow release me, even He, omnipotent, cannot now take away from Himself my good heart that has entered His service after beholding the beauty of the eternal Lord of the tireless immortals dwelling with Nappiṉṉai. “Nappiṉṉai's long and flourishing arms” indicates His superior dignity in enjoying those long, swelling shoulders. The shoulders may also be compared with bamboo stems.
+</details>
 </details>

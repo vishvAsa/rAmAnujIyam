@@ -308,4 +308,9 @@ They said “Alright. Listen. We will give you a good idea”.
 - *pOy irundhE kuzhal Udhu* – When we say one thing, you don’t do something else; you go to fertile lands where your dearest ones will assemble, stay there and play the flute.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+போகு நம்பீ! உன் தாமரைபுரை கண்ணிணையும் செவ்வாய் முறுவலும் ஆகுலங்கள் செய்ய அழிதற்கே நோற்றோமே யாம்? தோகை மாமயிலார்கள் நின்னருள் சூடுவார் செவியோசை வைத்தெழ ஆகள் போகவிட்டுக் குழலாது போயிருந்தே. Verse. Be gone, O Nampi! Your pair of lotus-like eyes and your red-mouthed smile — [are we] doomed to be destroyed [by them] as they work [our] anguish? [Are we] such [women]? There are peacock-[graceful] women [with] great plumage who will wear your grace: driving the cows out to pasture, sit apart and play [your] flute so that [its] earsound may rouse them! Commentary. (போகு நம்பீ) Through the nectar-rain (amṛta-varṣa) of the words I [thus] spoke concerning the Lord, he revived, became filled with unsurpassed love (niratiśayaprīti), and his sacred eyes and sacred coral[-mouth] freshened [in beauty]. [Seeing this,] and taking all this to have come to him on account of THEM [the other women, she says:] behold, we are [women] born to waste away (avasannā), having longed for this beauty and not obtained [it], and to die; we are not born to behold this beauty and live. There are peacock-graceful women who will wear your grace. You too, go there and deal [lovingly] with them. — And [when] he [still] came not: if, going, you know not the means (upāya) to meet them, then there is a good means. What is it? — Driving the cows far out to pasture and, sitting apart, playing that sweet flute you sound for the cowherd-women [alone, go play it]! — so she says.
+</details>
 </details>

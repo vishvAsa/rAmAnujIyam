@@ -322,4 +322,32 @@ Alright, we will stop. Why don’t you give us the remedy?
 - *ivaL uRRa nOykkum aru marundhAgum* – It is the rare medicine too for her disease. Just by bringing it closer, she will be cured.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இது காண்மின் அன்னைமீர் இக்கட்டுவிச்சி சொற்கொண்டு, நீர் எதுவானும் செய்தங்கோர் கள்ளும் இறைச்சியும் தூவேல்மின், மதுவார் துழாய்முடி மாயப்பிரான் கழல் வாழ்த்தினால், அதுவே யிவளுற்ற நோய்க்கும் அருமருந்தாகுமே. Verse. Behold this, O mothers! Taking the word of this soothsayer-woman, do not, doing whatever [rite], scatter there liquor and flesh. If you [but] bless the feet of the wondrous Benefactor of the honey-dripping tuḷasī-crown — that itself will become the rare medicine for the disease that has befallen her. Commentary. (இது காண்மின்) Taking the word of this soothsayer-woman, do not, doing whatever [rite], scatter there liquor and flesh. If [it be asked] “what else, then, is to be done?” — bless the feet of the wondrous Benefactor of the honey-dripping tuḷasī- crown. If you [so] bless [them], that itself will be the rare medicine for the disease that has befallen her; and that alone is fitting (yukta). This is certain (niścita) — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+இதுகாண்மின்அன்னைமீர்! இக்கட்டுவிச்சிசொற்கொண்டு நீர்
+எதுவானும்செய்து அங்கோர்கள்ளும் இறைச்சியும்தூவேன்மின்
+மதுவார்துழாய்முடி மாயப்பிரான்கழல்வாழ்த்தினால்
+அதுவேஇவளுற்றநோய்க்கும் அருமருந்தாகுமே.
+
+**IAST transliteration**
+
+itukāṇmiṉaṉṉaimīr! ikkaṭṭuviccicoṟkoṇṭu nīr
+etuvāṉumceytu aṅkōrkaḷḷum iṟaicciyumtūvēṉmiṉ
+matuvārtuḻāymuṭi māyappirāṉkaḻalvāḻttiṉāl
+atuvēivaḷuṟṟanōykkum arumaruntākumē.
+
+**Verse translation:** See this, mothers! Do not act on this diviner's words, offering liquor and meat and whatever else may be demanded. If you bless and praise the feet of the wondrous Lord with honey-dripping tulasī in his crown, that alone will be the rare medicine for this girl's illness.
+
+**Commentary — introductory note:** Refrain from unworthy actions and sing blessings upon the Lord's feet. Such praise will end all her afflictions.
+
+**Commentary — detailed explanation:** The friend turns her face toward the mothers and firmly forbids them: you are distinguished women; do not rely on the untrustworthy speech of a lowly fortune-teller, perform unsuitable rites, and defile this Vaiṣṇava household with objectionable offerings. Rather, pronounce auspicious praise (*maṅgalāśāsana*) upon the divine feet of the Supreme Lord, whose extraordinary beauty includes the supremely delightful tulasī upon his head. This is what the girl herself desires and what is proper for her; it will be her celebrated remedy. The expression “for her affliction too” may mean that both the mothers' sorrow and the girl's illness will thereby end.
+</details>
 </details>

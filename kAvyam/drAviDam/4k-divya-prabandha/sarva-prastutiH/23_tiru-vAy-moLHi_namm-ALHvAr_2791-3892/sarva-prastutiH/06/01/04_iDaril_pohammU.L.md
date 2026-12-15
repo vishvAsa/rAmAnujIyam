@@ -261,4 +261,9 @@ See nampiLLai‘s vyAkyAnam.
 - *oruththi urugum enRu uNarththuminE* – Inform him that this is the suffering of one woman.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இடரில் போகம் மூழ்கி இணைந்தாடும் மடவன்னங்காள்! விடலில் வேதவொலி முழங்கும் தண்திருவண்வண்டூர் கடலின் மேனிப்பிரான் கண்ணனை நெடுமாலைக் கண்டு உடலம் நைந்தொருத்தி உருகுமென்றுணர்த்துமினே. Verse. O tender swans (aṉṉam) that, plunged in distress-free enjoyment, sport [together] joined [in pairs]! Beholding the Benefactor of the sea-[hued] body, Kaṇṇaṉ, the tall Māl, [enshrined] in cool Tiruvaṇvaṇṭūr — where the unbroken sound of the Veda resounds — make known [to him] that a certain woman, her body wasting, is melting [away]! Commentary. (இடரில்) Beholding him — a treasury of the host of auspicious qualities: beauty, easy accessibility, tender love, and the rest (saundarya-saulabhya-vātsalya-kalyāṇaguṇa-gaṇa-nidhi) — “Alas! such is the plight a certain woman suffers!” — [thus] tell [him]. So she graciously speaks, addressing certain swans — so she says.
+</details>
 </details>

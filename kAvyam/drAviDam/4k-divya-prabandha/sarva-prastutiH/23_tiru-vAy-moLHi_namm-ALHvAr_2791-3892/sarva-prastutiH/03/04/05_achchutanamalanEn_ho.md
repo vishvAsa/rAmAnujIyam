@@ -318,4 +318,38 @@ See nampiLLai‘s vyAkyAnam.
   - *kani* *enkO pAl enkEnO* – Should I call him a fruit that is very sweet? Should I call him milk?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Shall I call him the imperishable (Acyuta), the stainless (Amala)? Shall I call him the sought-after great medicine that destroys the karma of his servants? Shall I call him the nectar of the [milk-]ocean of good? Shall I call him a lump of that [very] sweetness? Shall I call him the six-flavoured feast? Shall I call him the ghee-savoured distilled essence? Shall I call him ripe fruit? Shall I call him milk? Commentary. (Accutaṉ) [This] tells that he is the adversary of all faults (aśeṣa-doṣapratyanīka), of the nature of eternal union with those who resort to him (nitya-saṃśleṣasvabhāva), of the nature of dispelling all the sufferings of those who resort to him (āśrita-jana-samasta-duḥkha-nirasana-svabhāva), and the supreme object of enjoyment (parama-bhogya) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அச்சுதனமலனென்கோ? அடியவர்வினைகெடுக்கும்*
+நச்சுமாமருந்தமென்கோ? நலங்கடலமுதமென்கோ?*
+அச்சுவைக்கட்டியென்கோ? அறுசுவையடிசிலென்கோ?*
+நெய்ச்சுவைத்தேறலென்கோ? கனியென்கோ? பாலென்கேனோ?
+
+**IAST-style transliteration**
+
+accutaṉamalaṉeṉkō? aṭiyavarviṉaikeṭukkum*
+naccumāmaruntameṉkō? nalaṅkaṭalamutameṉkō?*
+accuvaikkaṭṭiyeṉkō? aṟucuvaiyaṭicileṉkō?*
+neyccuvaittēṟaleṉkō? kaṉiyeṉkō? pāleṉkēṉō?
+
+**English translation of the pāsuram**
+
+Shall I call him Acyuta and the stainless One? Or the great desired medicine that destroys his servants’ karmas, the sweet nectar of the ocean, a lump of sweetness, rice delicately cooked with all six flavors, clarified butter, honey, fruit, or milk?
+
+**English translation of the commentary — Avatārikā**
+
+All objects possessing delectable taste belong to the Lord as his dominion.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Acyuta, the stainless”: he never departs from his relation with the eternal dominion and is free from the defect of neglecting anyone who shows even the least movement toward refuge in him; rather, he receives such people. “The great medicine”: the mighty medicine desired by all. “That taste”: the flavor resembling the nectar mentioned earlier. “The flavor of ghee or honey”: the phrase may be separated so that he asks, “Shall I call him the taste of clarified butter? Shall I call him honey?”
+</details>
 </details>

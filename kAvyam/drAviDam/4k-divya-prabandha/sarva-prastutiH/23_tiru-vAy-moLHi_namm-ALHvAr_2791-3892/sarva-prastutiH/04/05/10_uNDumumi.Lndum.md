@@ -310,4 +310,32 @@ See nampiLLai‘s vyAkyAnam.
 - *inba mAri* – Cloud which showers happiness. Seeing how enjoyable this is for me, how enjoyable will this be for those who are favourable towards emperumAn? He himself said in thiruvAimozhi 9.4.9 “*thoNdarkkamudhuNNAch chol mAlaigaL sonnEn*” (I have sung these garlands of words, to be drunk as nectar for the devotees).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உண்டும் உமிழ்ந்தும் கடந்தும் இடந்தும் கிடந்தும் நின்றும், கொண்ட கோலத்தொடு வீற்றிருந்தும் மணங்கூடியும், கண்ட வாற்றால் தனதே யுலகென நின்றான் தன்னை, வண்தமிழ் நூற்க நோற்றேன் அடியார்க் கின்பமாரியே. Verse. Swallowing [the worlds] and spewing [them] forth; striding [across them] and cleaving [up the earth]; reposing [on the sea] and standing; being enthroned in the beautiful form [he has] taken; and joining [Nappiṉṉai] in wedding — he who stood [showing], by the way [each] beheld [him], that the world is his own — for [singing] him in bounteous Tamil poetry I have done [my] penance — [he who is] a rain of bliss to [his] servants. Commentary. (உண்டும்) I have gained a great good fortune (mahā-bhāgya) for singing the Tiruvāymoḻi to him — who stood [showing] that the world is his own, by his own divine deeds: swallowing, spewing forth, striding across, uplifting, reposing, standing, being seated, uniting [in wedlock], and the rest of the deeds upon the whole universe (nikhila-jagan-nigaraṇodgiraṇa-kramaṇoddharaṇa-śayana-sthānāsana-saṃśleṣādisvakīya-divya-ceṣṭita); by his own peculiar divine beauty (svāsādhāraṇa-divyasaundarya); and by his own divine form (svakīya-divya-rūpa). If those who are dear to the Lord should hear this Tiruvāymoḻi — which reveals the true nature of the Lord's essential nature, form, qualities, and glory (bhagavat-svarūpa-rūpa-guṇa-vibhūtiyāthātmya-pradarśaka), utterly sweet (atimadhura), of supremely lovely composition (atiramaṇīya-saundarya-sandarbha), and of utterly sweet melody (atimadhura-svara) — what [rapture] will befall them? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+உண்டும்உமிழ்ந்தும்கடந்தும்இடந்தும் கிடந்தும்நின்றும்
+கொண்டகோலத்தொடுவீற்றிருந்தும் மணங்கூடியும்
+கண்டவாற்றால் தனதேயுலகெனநின்றான்தன்னை
+வண்தமிழ்நூற்கநோற்றேன் அடியார்க்குஇன்பமாரியே.
+
+**IAST transliteration**
+
+uṇṭumumiḻntumkaṭantumiṭantum kiṭantumniṉṟum
+koṇṭakōlattoṭuvīṟṟiruntum maṇaṅkūṭiyum
+kaṇṭavāṟṟāl taṉatēyulakeṉaniṉṟāṉtaṉṉai
+vaṇtamiḻnūṟkanōṟṟēṉ aṭiyārkkuiṉpamāriyē.
+
+**Verse translation:** He swallowed, emitted, strode, lifted up, reclined, stood, sat enthroned in splendid form, and was joined with his beloved; through all these modes he proclaimed, “The world is mine.” I have obtained the blessed fortune of composing generous Tamil songs about him—a shower of delight for his servants.
+
+**Commentary — introductory note:** Remembering the sweetness of the hymns he is composing, he wonders how much delight good Śrīvaiṣṇavas who hear them will experience.
+
+**Commentary — detailed explanation:** Through the many divine deeds beginning with swallowing and emitting the worlds, the Lord shows that the entire universe is his dependent possession (*śeṣa*). “Sitting enthroned in his assumed beauty” means arranging himself attractively so as to delight the eyes and minds of all. “Joined in marriage” means union with the Lady who presides over the Earth. “I was privileged to compose bountiful Tamil literature” means I have gained the good fortune of singing Tiruvāymoḻi. Its Tamil is “bountiful” because it can show the Lord as he truly is. “A shower of bliss” means a rain-cloud producing delight.
+</details>
 </details>

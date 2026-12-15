@@ -314,4 +314,32 @@ See nampiLLai‘s vyAkyAnam.
 - *viyan gyAlaththu vIyavE* – The clarity acquired through the bhagavath anubhavam (experience of bhagavAn) made AzhwAr say that even while being in this material realm, all my sins are eradicated. Another explanation – unlike the shadow of palm tree which is only useful for itself, all the karmas of everyone in this material realm where I live are destroyed. Yet another explanation – since AzhwAr says “*viyal gyAlam*” (vast world) as if it is a different place, some say that “AzhwAr mercifully recites ‘*vIRRindhu Ezhulagu*‘ as if he is speaking from paramapadham (spiritual realm)”. Due to his mood, it appears that he is one among those residents of paramapadham as his divine heart is always attached there. *viyal gyAlam* means wonderful world and vast world.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மைய கண்ணாள் மலர்மேலுறைவாளுறை மார்பினன், செய்ய கோலத் தடங்கண்ணன் விண்ணோர் பெருமான் தன்னை மொய்ய சொல்லா லிசைமாலைகளேத்தி யுள்ளப் பெற்றேன், வெய்ய நோய்கள் முழுதும் வியன் ஞாலத்து வீயவே. Verse. He on whose breast dwells the dark-eyed one who dwells upon the [lotus-]flower (Śrī); he of the red, beautiful, wide eyes; the Lord of the sky-dwellers — extolling [him] with garlands of song in close-knit words, I have been granted to hold [him] within [me], so that my fierce diseases perish wholly, [even while I dwell] in the wide world. Commentary. (மையகண்ணாள்) So that my fierce diseases perish wholly — [even while I remain] in this [material] world (prakṛti) — I have been granted, extolling [him] with garlands of song in beautiful words, to hold within [me] the Lord: who, seated at ease (sukhāsīna) upon the serpent-couch (bhogi-bhoga-paryaṅka) together with Periya Pirāṭṭi, of eyes like blue lotus-petals half-opened (vidaḷad-indīvara-locanā), thereby ruling the sovereignty of all the worlds (sarva-lokādhirājya); who, through the boundless love born of union with her (tat-saṃśleṣa-janita-niratiśaya-prīti), is of red, beautiful, wide eyes; and who is surrounded by his innumerable divine retinue — Ananta, Garuḍa (vainateya),  Viṣvaksena,  and  the  rest  (ananta-vainateya-viṣvaksena-prabhṛtyasaṅkhyeya-divya-parijana-parivṛta) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மையகண்ணாள்மலர்மேலுறைவாள் உறைமார்பினன்
+செய்யகோலத்தடங்கண்ணன் விண்ணோர்பெருமான்தன்னை
+மொய்யசொல்லால் இசைமாலைகளேத்தி உள்ளப்பெற்றேன்
+வெய்யநோய்கள்முழுதும் வியன்ஞாலத்துவீயவே.
+
+**IAST transliteration**
+
+maiyakaṇṇāḷmalarmēluṟaivāḷ uṟaimārpiṉaṉ
+ceyyakōlattaṭaṅkaṇṇaṉ viṇṇōrperumāṉtaṉṉai
+moyyacollāl icaimālaikaḷētti uḷḷappeṟṟēṉ
+veyyanōykaḷmuḻutum viyaṉñālattuvīyavē.
+
+**Verse translation:** He whose chest is the dwelling of the dark-eyed Lady who lives upon the lotus, he of lovely, great, reddish eyes, Lord of the immortals: with thickly woven garlands of tuneful words I have praised and contemplated him, so that every fierce suffering may vanish even in this wide world.
+
+**Commentary — introductory note:** He declares that the cause of this great sovereignty is the Lord's status as the husband of Lakṣmī (*Lakṣmīnāthatva*).
+
+**Commentary — detailed explanation:** The great Lady, dark-eyed and dwelling upon the lotus, loves his chest even more than the lotus. Pouring forth her gaze through her sacred eyes, she resides there eternally. Through the intensity of union with her, his great and lovely eyes become red like those of a person intoxicated with wine. Such beauty is not wasted like light shining into an empty region, for he possesses the eternally free attendants to enjoy it. I have sung and contemplated this Lord by closely arranged garlands of musical words. “Fierce diseases”: even while remaining upon this earth, all the sufferings of saṃsāra depart; alternatively, all the sufferings throughout the world are destroyed.
+</details>
 </details>

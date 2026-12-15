@@ -328,4 +328,22 @@ Up till this, the reasons for AzhwAr‘s doubt are listed.
 - *nI* – you who are the bearer of me
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+முன்நல் யாழ் பயில் நூல் நரம்பின் முதிர்சுவையே, பன்னலார் பயிலும் பரனே, பவித்திரனே, கன்னலே, அமுதே, கார்முகிலே, என் கண்ணா, நின்னலாலிலேன் காணென்னை நீ குறிக்கொள்ளே. Verse. O ripe sweetness of the string of the good yāḻ (lute) practised in the ancient art! O Supreme whom the eloquent celebrate! O purifier! O cane-sugar! O nectar! O dark rain-cloud! O my Kaṇṇaṉ! I have none but you, see — do you take me to heart. Commentary. (முன் நல்) Being a boundless object of enjoyment to all the senses (sarvakaraṇa); being of such a nature as to give yourself to all who are dear to your feet; and being of such a nature as to destroy every fault that obstructs the enjoyment of you in them — you gave yourself to me without cause (nirhetuka). There is no support (dhāraka) for me but you; henceforth do not forsake me! — so [he cries]; and out of the excessive apprehension (ati-śaṅkā), “Might some breach (bhaṅga) come to the union that has begun for me with the Lord?”, he beseeches the Lord.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O ripe sweetness produced by the string of an ancient, fine yāḻ, tuned according to its art! O Supreme One ever enjoyed by the worthy! O Pure One, sugarcane, nectar, dark cloud, my Kṛṣṇa! See, I have no existence apart from You: keep me in Your thought.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Fearing that this union might be interrupted, he asks the Lord to remember that he has no nature capable of surviving separation.
+
+**Vyākhyāna:** “Sweetness of the ancient, good yāḻ-string”: O One as delightful as the fully matured musical flavour arising from the string of a venerable and excellent *yāḻ*, correctly prepared according to the rules of the science concerning that instrument and cultivated through practice! “Supreme One enjoyed by the good”: The tireless immortals, who have never been touched by even the scent of *saṃsāra*, enjoy You constantly; yet the delight You offer is never exhausted. You also remove the worldly fixation of those in *saṃsāra* and turn them toward Yourself. Another explanation is: You remain inexhaustibly delightful though many good people devoted to Your feet enjoy You continually, and You remove the obstacles to their experience of You. “Sugarcane, nectar, dark cloud”: You are unsurpassably delightful and supremely generous; without any cause in me, You gave me Yourself. I cannot continue to exist without You.
+</details>
 </details>

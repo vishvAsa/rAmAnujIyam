@@ -334,4 +334,9 @@ Mother of parAnguSa nAyaki does not allow her to see nambi saying that she i
 ऎत्तैन उद्यानवनालु चुट्टू व्यापिंचि उन्न तिरुक्कुरुंगुडि नंबिनि चूसिन तरुवात, कल्पक लतनि पोलि उंडे अतडि पॊडवैन दिव्य नासिकमु (मुक्कु) , तामरनु पोलि उंडे अतनि दिव्य नेत्रालु, ऎर्रटि पंडु वंटि अतटि दिव्य अदरमुलु, नील वर्णमुतो चतुर्भुजालनु धरिंचिन उन्न अतडि दिव्य स्वरूपमु ना हृदयान्नि निंपि वेसिन तरुवात इक ऎप्पटिकी ऎगताळिकि गुरि अवुतारनि परांगुश नायकि  तल्लि, आमॆनु नंबिनि चूडटानिकि अनुमतिंचट्लेदु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மேலும் வன்பழி நங்குடிக்கிவள் என்றன்னை காண கொடாள் சோலைசூழ் தண்திருக் குறுங்குடி நம்பியை நான்கண்டபின், கோலநீள் கொடிமூக்கும் தாமரைக் கண்ணும் கனிவாயும், நீலமேனியும் நான்கு தோளுமென் நெஞ்சம் நிறைந்தனவே. Verse. “This one will [yet] work upon our house grievous blame, and more” — [so saying,] [my] mother does not let [me] behold [him]. After I beheld the Nampi of cool Tirukkuṟuṅkuṭi girt with groves, the beautiful, long, creeper-[like] nose, and the lotuseyes, and the fruit-[red] mouth, and the blue body, and the four shoulders — have filled my heart! Commentary. (மேலும் வன்பழி) “[Not this time only, but] hereafter too, this one will work upon our house a blame that abides [and lasts],” — [so] her mother, giving [her] no room to behold the Nampi, guards [her]. After I beheld the Nampi of Tirukkuṟuṅkuṭi, hemmed by groves — the beauties of [his] divine limbs (divyāvayava), beginning with the sacred nose, which is like a creeper that has put forth a beautiful shoot — have entered so as to fill my heart, and torment [me] — so she says.
+</details>
 </details>

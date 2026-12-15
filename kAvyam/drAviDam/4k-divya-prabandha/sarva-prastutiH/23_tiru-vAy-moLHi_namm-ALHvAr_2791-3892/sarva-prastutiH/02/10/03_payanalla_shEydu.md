@@ -333,4 +333,22 @@ Oh heart! There is no use in performing useless activities. emperumAn is like a 
 ओ हृदयमा! पनिकिरानि पनुलनु चेयडंलो ऎटुवंटि उपयोगं लेदु. नल्लनि मेघमु लांटि भगवानुडु, नीटि बिंदुवुलनु तनलो दाचुकॊनि, नेल नीरु (समुद्रं) अनि तेडा चूपिंचकुंडा समानंगा वाटिपैन वर्षान्नि कुरिपिस्ताडु; अति सुलभुडु, आकर्षणीयमैन तोटलतो चुट्टुमुट्टि उन्न तिरुमालिरुंजोलैलो अतडु नित्य निवासमुंटुन्नाडु. आ तिरुमल पर्वतान्नि चेरुकोवालनुकोवडं,  तापत्रेय पडटं ई आत्मकि सहजमु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பயனல்ல செய்து பயனில்லை நெஞ்சே, புயல்மழை வண்ணர் புரிந்துறை கோயில், மயல்மிகு பொழில்சூழ் மாலிருஞ்சோலை, அயன்மலை யடைவதது கருமமே. Verse. There is no profit, O heart, in doing profitless deeds! The temple where the raincloud-hued One dwells by his own will, Māliruñcōlai girt with bewildering groves — to reach the outlying hill of that [place] — that is the [true] task. Commentary. (பயனல்ல) There is no profit in doing deeds void of purpose (prayojana- śūnya), O heart! Therefore, forsaking these, reach the outlying hill of that Māliruñcōlai — the temple where He stands giving himself to those who resort to him (ātma-dāna), with groves that enrapture even those who enter, by their own enjoyability (bhogyatā). That alone is our supreme good (parama-hita) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O heart, doing what is fruitless yields no true fruit! The right task is to reach even the neighbouring hill of Māliruñcōlai, surrounded by enchanting groves, the beloved temple of Aḻagar, whose hue is that of a rain-filled cloud.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** He says that even reaching a mountain adjoining Tirumalai is an act worthy of undertaking.
+
+**Vyākhyāna:** “Raincloud-hued Lord”: Aḻagar pours forth all that He has in generosity like a rain-bearing cloud that gives water without discrimination between land and water. “Groves that bewilder”: The divine groves are so delightful and shaded that those who enter become overwhelmed and lose their ordinary sense of direction. Since the Lord freely gives Himself at this place, even its adjoining hills are worth reaching.
+</details>
 </details>

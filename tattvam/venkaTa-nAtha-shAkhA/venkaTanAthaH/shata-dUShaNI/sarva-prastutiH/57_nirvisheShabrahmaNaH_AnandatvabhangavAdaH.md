@@ -47,3 +47,82 @@ title = "57 निर्विशेषब्रह्मणः आनन्द�
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 57 — Distinctionless Brahman Cannot Be Established as Bliss**
+
+*Nirviśeṣabrahmaṇa Ānandatvabhaṅgavādaḥ — saptapañcāśaḥ*
+
+**Close translation of the complete argument**
+
+> ब्रह्मण्यानन्दशब्देन दर्शितां गुडजिह्विकाम् ।
+> निर्विशेषगृहीतानां वादिनां विलुनाम्यहम् ॥
+
+I shall cut away the deceptive sweetness, like a morsel of jaggery offered to the tongue, which the word “bliss,” applied to Brahman, seems to offer to disputants who insist upon a Brahman without distinctions.
+
+Indeed, the scriptural statements include:
+
+> विज्ञानमानन्दं ब्रह्म ।
+
+“Brahman is knowledge and bliss.”
+
+> आनन्दो ब्रह्म ।
+
+“Bliss is Brahman.”
+
+> कं ब्रह्म खं ब्रह्म ।
+
+“*Ka* [happiness] is Brahman; *kha* [space] is Brahman.”
+
+What, then, does it mean to call Brahman *bliss*? If you say it means happiness, we ask what that happiness is. Is it (1) being something experienced as agreeable; (2) being an agreeable experience; (3) mere agreeableness; (4) nothing but the cessation of suffering; (5) the very nature of consciousness; or (6) another property of some sort?
+
+**Not the first:** your system does not accept that Brahman is an object that can be experienced. If you reply that its objecthood is valid at the empirical level, then Brahman's being blissful would itself be merely empirical; at the ultimate level, Brahman would not be blissful. Worse, agreeableness would be present during the empirical condition and disappear when that condition ends. Consequently embodied existence would be the state worth choosing, and liberation the state to avoid, since it would destroy the supposed happiness!
+
+Perhaps you mean that even one occasion of being apprehended agreeably indicates an enduring blissfulness throughout the existence of a thing. Then **every** worldly object would be blissful as long as it exists, since any such object may at some time be agreeable, as is taught by statements beginning:
+
+> वस्त्वेकमेव दुःखाय …
+>
+> तदेव प्रीतये भूत्वा …
+
+“The very same thing becomes a source of suffering …” and “The same thing may become a source of delight …” [Only the openings of the two cited verses occur in the supplied transcription.] Thus experience accompanied by the world would itself become preferable: why surrender the possession of a thousand for five hundred? [That is the maxim invoked here.]
+
+You may say that when a person experiences agreeable objects there is no experience of Brahman's bliss. But that is contrary to your admission that Brahman is eternally self-luminous. The problems with a supposed greater or lesser clarity of its manifestation are treated elsewhere. Further, its being *experienced* cannot be established if no experiencing subject is admitted distinct from it. Your appeal to a subject at the empirical level has already been answered.
+
+**Not the second:** if being an agreeable *experience* means that there is something besides the fact of experiencing which makes the experience agreeable, distinctionlessness has been abandoned. If there is nothing beyond being an experience, the qualification “agreeable” is redundant and the two expressions become synonyms. If they mean different things but neither qualifies the other, their connection fails, like saying “the pot is a cloth.”
+
+**Not the third:** agreeableness is relative; it is necessarily agreeableness *to something or someone*. Your system cannot admit the necessary relation. If you say that Brahman is agreeable to itself, admitting the relational constitution of this claim violates your doctrine; without that relation, the supposed agreeableness founded on it disappears. If you say that it is agreeable to itself **as mixed with ignorance**, then when ignorance is removed the agreeableness would again disappear, with the unwanted result already explained.
+
+**Not the fourth:** defining bliss as mere freedom from suffering lies outside the intention of the Upaniṣads and would make bliss a mere absence. If you answer that the cessation of suffering in Brahman constitutes a positive thing denoted by “happiness,” the accepted possibility of a **neutral** state refutes you, as does the experience of pleasure upon tasting sugar and the like by someone who was already free from pain. Otherwise, how would you answer a person who maintained in reverse that pain is merely the cessation of happiness? If you say the answer is simply to accept both definitions, then neither pain nor pleasure would be established as a positive condition.
+
+You may object that someone who treats one positive condition as the absence of another cannot fairly press this difficulty. That does not help: the neutral state can be distinguished through differing circumstances, and the nature of the states can be determined independently. Moreover, the Upaniṣads describe the condition of deep sleep as free from suffering and record instruction about the true self to one who says, in effect, “I do not perceive anything enjoyable there.” This itself shows that the blissful nature of the Self is something **beyond** a bare cessation of suffering.
+
+**Not the fifth:** knowledge and bliss cannot be strictly identical, because both are conjoined in the scriptural expression:
+
+> विज्ञानमानन्दं ब्रह्म ।
+
+“Brahman is knowledge and bliss.”
+
+This is not a dictionary entry merely giving synonymous names, nor a purposeless recital of words, so that the conjunction could be ignored. If being consciousness alone sufficed to establish bliss, you should have stopped after establishing Brahman as knowledge; why labour to prove bliss as well? You may say that the effort merely removes the suspicion that the two are nonsynonymous. There is no such dispute; and, even if there were, the nonsynonymy recognized throughout ordinary language could not be erased by such exertion. Some experiences, moreover, are actually painful: this conflicts with the assertion that knowledge as such is happiness.
+
+If you say we only *mistakenly* apprehend some cognitions as painful, that will not do. If knowledge were clearly experienced as happiness, pain could not be superimposed on it while the opposite character of happiness was being apprehended. One does not superimpose painfulness upon something manifestly appearing precisely as pleasurable.
+
+**Not the sixth:** a wholly different property from which agreeableness has been excluded could not be denoted by the word “bliss.” If agreeableness is restored to its definition, the same difficulties return. Likewise, the alternative whether such a property differs or does not differ from the nature of knowledge has already been answered in the preceding alternatives.
+
+Therefore the advocate of pure consciousness without distinguishing features cannot establish, in any of these ways, that Brahman is bliss.
+
+> ॥ इति शतदूषण्याṃ निर्विशेषब्रह्मण आनन्दत्वभङ्गवादः सप्तपञ्चाशः ॥५७॥
+
+Thus ends Vāda 57, “Refutation of Blissfulness in Distinctionless Brahman.” **Transcription note:** The closing word for the title is garbled in the supplied copy; the readable chapter title supplies the identification.
+
+**Explanation of the vāda in simpler terms**
+
+Deśika is not denying that Brahman is blissful. He is arguing that the Advaitin cannot make sense of **bliss as a meaningful predicate** while also insisting that Brahman has absolutely no real attributes, relations, or internal distinctions. If happiness is the pleasantness of an experience, it seems to require an experiencer. If it is only a feature of empirical life, it vanishes in liberation. If it is simply consciousness, the scriptures' use of both “knowledge” and “bliss” becomes meaningless, and the fact that some experiences are painful is difficult to explain. If it is merely the absence of pain, neutral states and the pleasure of someone already pain-free provide counterexamples. Viśiṣṭādvaita instead can take bliss to be a genuine excellence of Brahman, whose nature includes infinitely many real auspicious qualities.
+
+---
+
+---
+</details>
+
+</details>

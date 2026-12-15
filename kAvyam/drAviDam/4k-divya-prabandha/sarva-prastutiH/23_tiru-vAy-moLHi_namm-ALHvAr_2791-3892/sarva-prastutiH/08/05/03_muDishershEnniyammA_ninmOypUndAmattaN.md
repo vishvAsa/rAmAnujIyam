@@ -264,4 +264,11 @@ See nampiLLai‘s vyAkyAnam.
 - *thU nIr mugil* – Cloud which has absorbed pure water. You should present yourself so that all your internal coolness and compassion are visible in your form itself.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+முடிசேர் சென்னியம்மா! நின் மொய்பூந்தாமத் தண்துழாய் கடிசேர் கண்ணிப் பெருமானே! என்றென்றேங்கி யழுதக்கால் படிசேர் மகரக்குழைகளும் பவளவாயும் நால்தோளும் துடிசேரிடையுமமைந்தது ஓர் தூநீர் முகில்போல் தோன்றாயே. Verse. O Lord on whose crowned head [the crown] sits! O great Lord of the fragrant tuḻasī chaplet, of thick flowery garlands! — saying this again and again, yearning and weeping, [I long that] you would appear, like a purewatered cloud, complete with your fitting makara ear-pendants, your coral mouth, your four shoulders, and your drum-slender waist. Commentary. (முடிசேர்) O you who possess a mass of curls (aḷaka-bhāra), made [still] lovelier by the surpassingly fragrant tuḻasī (niratiśaya-parimaḷatulasī-lalitatara)! — crying this again and again, yearning and weeping, [I long that] you would come and appear like a rain-cloud (payoda) full of pure water (vimala-salila-paripūrṇa), graced [as you are] with the beauty of
+
+makara ear-pendants set close upon the loops of your ears (karṇa-pāśa-susaṃśliṣṭa-makara-kuṇḍala), your lower lip like coral (vidruma-sadṛśaadhara), your four arms (catur-bāhu), and your exceedingly slender waist (tanutara-madhya-śobhita). But you do not so appear — so he says.
+</details>
 </details>

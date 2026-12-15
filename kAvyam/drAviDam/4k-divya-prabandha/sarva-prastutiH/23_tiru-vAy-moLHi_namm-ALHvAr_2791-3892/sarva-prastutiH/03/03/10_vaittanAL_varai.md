@@ -340,4 +340,38 @@ thirumalai is glorified due to its similarity in its form to ananthan (AdhiSEsha
 तिरुमल लोनि एडु कॊंडलु, विप्पिन पडगलतो सर्वेश्वरुडिकि मॆत्तनि शय्यगा उन्न आदिशेषुनि पोलि उन्न कारणंगा तिरुमल कीर्तिंपबडुतू वस्तुंदि; अटुवंटि विशालमैन दिव्य तिरुमल कॊंडलु, अंदमैन पुव्वुलतो, तोटलतो सुसंपन्नमै  उंदि; मी इंद्रियालु मरियु हृदयं क्षीणिंचकमुंदे,  मी जीवितंलोनि अंतिम दश प्रारंभमैय्यॆलोगा वॆळ्लि तिरुमल  कॊंडकु चेरुकोंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. Before the limit of the appointed span of days draws near, and you go and grow faint and weary — reach it: Tiruvēṅkaṭam of Him who [rests] upon the hooded serpentcouch, [reach] its thick groves, its dense flower-filled tanks, its slopes. Commentary. (Vaitta) Therefore, go with all speed and experience the Sacred Hill — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வைத்தநாள்வரை எல்லைகுறுகிச்சென்று*
+எய்த்திளைப்பதன் முன்னம்அடைமினோ*
+பைத்தபாம்பணையான் திருவேங்கடம்*
+மொய்த்தசோலை மொய்பூந்தடந்தாழ்வரே.
+
+**IAST-style transliteration**
+
+vaittanāḷvarai ellaikuṟukicceṉṟu*
+eyttiḷaippataṉ muṉṉamaṭaimiṉō*
+paittapāmpaṇaiyāṉ tiruvēṅkaṭam*
+moyttacōlai moypūntaṭantāḻvarē.
+
+**English translation of the pāsuram**
+
+Before our appointed days draw to their limit and we become too exhausted to make the journey, approach the thick-groved, flower-filled foothills of Tiruvēṅkaṭam, where the Lord lies upon the serpent whose hoods bloom with joy.
+
+**English translation of the commentary — Avatārikā**
+
+Overcome by the abundance of his joy, the Āḻvār urges everyone: “Take refuge even in the sacred foothills.”
+
+**English translation of the commentary — Vyākhyāna**
+
+“Before the day’s limit…”: before the span of life appointed by the Lord for going to the hill shrinks to its end, and before one grows faint and distressed, unable even to think of Tirumalai, seek refuge there. “The serpent couch…”: Śrī Ananta’s hoods open in delight at the surpassing happiness of contact with the Lord. Yet the sacred foothills, with their dense holy groves and flower-covered ponds, are even more enjoyable to the Lord than that couch.
+</details>
 </details>

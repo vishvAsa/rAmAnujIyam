@@ -296,4 +296,22 @@ Further,
 - *nambi paRpanAbanaiyE* – Are you going to eat sand leaving him \[saying – what else can you do in a worthy manner after leaving emperumAn\]? See his completeness of auspicious qualities; see his bodily beauty; you have already seen how he favoured us.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+இருடீகேச னெம்பிரா னிலங்கை யரக்கர் குலம், முருடு தீர்த்த பிரானெம்மா னமரர் பெம்மானென் றென்று, தெருடியாகில் நெஞ்சே, வணங்கு திண்ணமறியறிந்து, மருடியேலும் விடேல் கண்டாய் நம்பி பற்பநாபனையே. Verse. “Hṛṣīkeśa, my Benefactor; the Benefactor who cleared away the ruggedness [destroyed the clan] of the demons of Laṅkā; my Master; chief of the immortals” — if you have understood, O heart, worship [him]; knowing this for a certainty, even should you grow bewildered, do not let go, see, of Nampi Padmanābha! Commentary. (இருடீகேசன்) “He who by his beauty and by his deeds made me his slave; chief of the never-wearying immortals” — so, again and again, extol, meditate on, and worship him. O heart, take this up as a beautiful thing, and, even should you ever forget in bewilderment, do not let go of Nampi Padmanābha! — thus he makes his own heart the object of his charge.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O mind, if you have understanding, continually recall, “Hṛṣīkeśa, our Benefactor, the Lord who ended the fierceness of Laṅkā's demonic race, our Master, the Master of the immortals!” Worship with certainty. Know Him truly; even if bewilderment comes, do not abandon our perfect Padmanābha.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The Āḻvār instructs his own heart never to abandon the One who has bestowed such exceptional kindness.
+
+**Vyākhyāna:** “Hṛṣīkeśa”: As He once rescued the world by ending the arrogance of Rāvaṇa in the demonic lineage of Laṅkā, He gave me the great benefit of turning all my senses away from other objects through the power of His beauty. “Our Master, Master of the celestials”: Reflect intensely that He, although Lord of the tireless immortals, has accepted me as His servant. O heart, if you possess understanding, experience Him and hold this conviction most firmly. “Know, know”: Recognize that He must not be abandoned; even if awareness of our own unworthiness tempts you to think “We should release Him,” never let go of this Lord who is full of all good qualities and supremely beautiful.
+</details>
 </details>

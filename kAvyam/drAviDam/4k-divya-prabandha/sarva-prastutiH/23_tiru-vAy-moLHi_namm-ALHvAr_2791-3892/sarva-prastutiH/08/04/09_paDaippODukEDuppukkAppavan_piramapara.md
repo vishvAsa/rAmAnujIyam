@@ -268,4 +268,11 @@ When asked “who is that person who has everything at his disposal?” AzhwAr s
 - *thiruchchengunRUril …* – emperumAn who is eternally residing in thiruchchiRRARu in thiruchchengunRUr is the one who performs creation, sustenance and annihilation.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+படைப்பொடு கெடுப்புக் காப்பவன் பிரம பரம்பரன் சிவப் பிரானவனே இடைப்புக் கோருருவு மொழிவில்லை யவனே புகழ்வில்லை யாவையுந் தானே கொடைப் பெரும் புகழாரினையர் தன்னானார் கூரிய விச்சையோ டொழுக்கம் நடைப்பலி யியற்கைத் திருச்செங்குன்றூரில் திருச்சிற்றா றமர்ந்த நாதனே.
+
+Verse. He is the one who creates, destroys, and protects; He is Brahmā the transcendent; He is the Lord Śiva. Entering within [as inner self], there is no single form left out — He is all; there is no [adequate] praise; He is all things himself. [Such is] the Lord who dwells at Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr, whose way of life is [that of brahmins] of great, generous fame, of keen learning joined with [right] conduct, and of the customary [daily] offerings. Commentary. (படைப்பொடு) The Lord who dwells at Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr — a place inhabited (adhyāsyamāna) by divine folk (divyajana) who are supremely generous (paramodāra), of good repute (vyapadeśya), like unto himself (sva-sadṛśa), knowers of the truths and meanings of all the Vedas without remainder (niratiśaya-sakala-veda-tattvaartha-jña), of conduct conformed to their knowledge (jñāna-anuguṇacaritra), engaged in the whole round of rites — the five great sacrifices (pañca-mahā-yajña) and the rest, ever performed (nitya-anuṣṭhīyamāna) — He, both by way of the forms of Brahmā and Rudra and by his own [proper] form (brahma-rudra-rūpeṇa svena rūpeṇa ca), is the cause of the creation, maintenance, and dissolution of the whole universe (nikhila-jagat-sṛṣṭisthiti-saṃhāra-hetu-bhūta); he is the inner Self of the whole class of things (samasta-vastu-jāta-antar-ātma-bhūta); he is denoted by every word (sarva- śabda-vācya). In this matter there is no [adequate] praise. I know not how to praise him — so he says.
+</details>
 </details>

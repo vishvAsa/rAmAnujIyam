@@ -275,4 +275,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thiruppuLingudik kidandhAnE* – *irundharuLAy* – You mercifully showed your beautiful reclining posture; you should also show your beautiful seated posture!
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கிடந்தநாள் கிடந்தா யெத்தனை காலங்கிடத்தி யுன்திருவுடம்பசையத், தொடர்ந்து குற்றேவல் செய்து தொல்லடிமை வழிவரும் தொண்டரோர்க் கருளித் தடங்கொள் தாமரைக்கண் விழித்து நீயெழுந்துன் தாமரைமங்கையும் நீயும் இடங்கொள் மூவுலகுந் தொழ விருந்தருளாய் திருப்புளிங்குடிக் கிடந்தானே. Verse. You have lain [reclining] all the days you have lain — how long [more] will you lie, [wearying] your sacred body? Showing grace to [your] servants who, following [you] in unbroken succession, do intimate service and come down the line of ancient servitude, open your broad lotus eyes, rise up, and — you and your lotus-lady [Śrī] together — abide [so] that the wide-spread three worlds may worship [you]! O you who recline at Tiruppuḷiṅkuṭi! Commentary. (கிடந்த நாள்) O Lord who reclines [thus] on and on in one posture! Does your sacred body not ache? [Rather,] not letting your sacred body ache — for the sake of me your servant, one day, opening your sacred eyes as a lotus-pool opens in bloom, and rising up, abide, you and your lotus-lady, [so] that all this world may flourish! — so he says.
+</details>
 </details>

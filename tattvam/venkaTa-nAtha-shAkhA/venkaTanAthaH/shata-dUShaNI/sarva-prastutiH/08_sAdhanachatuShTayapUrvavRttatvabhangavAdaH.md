@@ -210,3 +210,272 @@ title = "08 साधनचतुष्टयपूर्ववृत्तत�
 ॥ वत्सजलधिकौस्तुभनृसिंहगुरु सुतेन सिंहदेवेन कृतायां शतदूषणीटीकायाम् अष्टमो वादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 8 — The Refutation of the Claim that the Four Qualifications Must Precede Brahman-Inquiry**
+
+*Sādhanacatuṣṭayapūrvavṛttatvabhaṅgavādaḥ, aṣṭamaḥ*
+
+**Translation**
+
+**Invocation**
+
+> शास्त्रैक्ये विषयाद्यभेदनियते सङ्गत्यधीन क्रमे
+> कर्माऽऽलोच्य तदङ्गिकामथ परां विद्यामुपादित्सुभिः।
+> यस्तद्वेद्यतया स्वयंफलतयाऽप्यारोहति ज्ञेयतां
+> कुर्वीतैष विभुः श्रिया सह मम स्वान्तं निजान्तः पुरम् ॥
+
+May that all-pervading Lord, who becomes the object of knowledge both as the object revealed by the supreme knowledge and as its very fruit, make my heart His own inner palace together with Śrī. Those desirous of acquiring that supreme knowledge, of which karma is an auxiliary, first examine karma, in accordance with the sequence dependent on the connection between the subjects of a single science, whose unity is determined by the absence of an essential division in subject matter and the other relevant factors.
+
+**The meaning of *atha* and what must precede the inquiry**
+
+At the beginning of the work the author of the sūtras employs *atha*, a word abundantly and famously used to express succession. Accordingly, when such succession is possible, one must acknowledge that this is the sense intended. Its possibility requires something distinctive that necessarily occurred before, together with some point in communicating that fact. Otherwise there is no meaningful assertion of succession. This is evident in a beginning such as “Now, instruction concerning yoga” (*atha yogānuśāsanam*).
+
+One cannot arbitrarily select a preceding blink, the opening of the eyes, or the passage of a fly: such things happen everywhere and there is no purpose in mentioning them. For the same reason one cannot nominate eating or similar necessities common to human activity as the required preceding event; these are not specially connected with the present inquiry. Attention, the connection of self with mind, and comparable requisites are not distinctive causes of this particular investigation because they are common to all branches of learning. A complete causal apparatus could indeed be cited; but merely describing it as an apparatus would again describe what is common to every undertaking. The word must indicate some specific cause that differentiates the set of requirements relevant here.
+
+Our opponent says that the required antecedent is the *fourfold equipment* beginning with discrimination between eternal and non-eternal things. This fourfold set, he says, is invariably required for inquiry into Brahman; specifying it serves the useful function of identifying the qualified student. We shall examine this assertion.
+
+**The first qualification: discrimination of eternal and non-eternal things**
+
+First, what is this discrimination? Is it knowledge of the form, “This thing is eternal; this thing is non-eternal”? Or is it the construction devised by Vācaspati, according to which the “eternal-and-non-eternal thing” is something located in both the eternal and the non-eternal, namely the properties of being worthy of acceptance and worthy of abandonment?
+
+The first explanation does not work, because such discrimination has not been established prior to hearing Vedānta. It is precisely there that the eternality of self and related realities, and the non-eternality of ether and the like, are to be distinguished. The proposal therefore makes each part depend upon the other:
+
+> वेदान्तश्रवणे सिद्धे नित्यानित्यविवेकधीः ।
+> नित्यानित्यविवेकेन वेदान्तश्रवणं त्विति ॥
+
+“The discernment of eternal and non-eternal is obtained when Vedānta has been heard; yet the hearing of Vedānta is to occur through that very discernment!”
+
+If you say that the discrimination is learned from another system, it may be a mistaken discrimination. Vaiśeṣikas and others take ether and certain other entities to be eternal, while Buddhists and others regard selves as non-eternal or deny their existence. Perhaps, you say, one should study the nearer systems of Sāṃkhya and Yoga. But if they already establish discrimination between self and non-self, what remains for an inquiry into Brahman? A treatise must yield something not obtainable elsewhere.
+
+You may say it is undertaken for knowledge of further distinctive attributes. That is impossible for the utterly distinctionless reality you advocate. If you propose the establishment of the sole reality of the self, your goal is already attained by certitude of your own self's eternal and unstained nature: the question whether other selves exist would be like examining the teeth of a crow. An inquiry meant to ascertain the falsity of what differs from the self receives the same answer; that conclusion is easily available even in Buddhist doctrine. A Yogācāra teacher says:
+
+> अविभागोऽपि वित्त्यात्मा विपर्यासितदर्शनैः ।
+> ग्राह्यग्राहकसंवित्तिभेदवानिव लक्ष्यते ॥
+
+“Although the nature of consciousness is without division, to those whose vision is distorted it appears as though divided into the apprehended, the apprehender and apprehension.”
+
+Perhaps you distrust this teaching because it comes from a treatise contrary to the Veda. In that case you should not put your confidence in Sāṃkhya and the other systems that the sūtra-author likewise intends to refute. There is no relevant difference in their status simply because some of them are closer to your view. “We accept only their portions that do not contradict the Veda,” you say. Why, then, the hostility toward Buddhist writers? Your own position draws on many of their assertions. More importantly, **before** hearing Vedānta, how can you know which portions agree and which contradict it? The old reciprocal dependence returns.
+
+If trust in a well-wishing father or other trustworthy instructor is the basis for your selection, the same instruction can immediately give you the discrimination of eternal and non-eternal things. Why then expend effort upon the fanciful constructions of Sāṃkhya? “Let the instructor give me everything,” you might say, “what harm is there?” The harm is that there is no reason to hear Vedānta. If the instructor's statement alone establishes every truth, one can remain complacent, like a lazy believer accepting without investigation. Discrimination of self and non-self is the purpose of this discriminative exercise; once achieved, there is nothing further requiring knowledge. If something further truly remains, you have already contradicted the thesis that Brahman admits no distinctions.
+
+Suppose one nevertheless studies or teaches to obtain reputation, profit, worship or the amusement of lecturing. You would then have acquired a remarkable possession of tranquillity and the other qualifications: desire and anger themselves would become the reason for hearing Vedānta! And if one studies for reputation and profit, what role would prior discrimination of eternal and non-eternal things play?
+
+You may say that the investigation should be undertaken because it is enjoined. But investigation serves the ascertainment of meaning. If a certain conclusion has already been established through authoritative instruction, why labour needlessly? It would make hearing the Mīmāṃsā a meritorious performance producing some unseen result, like circumambulation or respectful salutation, contrary to its actual purpose. We have already shown that hearing Mīmāṃsā is not independently enjoined in this fashion. Even if it were enjoined, the discrimination forming one of its supposed subordinate requirements would itself depend upon the investigation that belongs to the method of fulfilment. Being attained by reconciling apparently conflicting passages, it could not be a prior condition.
+
+If you do insist upon an enjoined hearing of Vedānta, why are you angry at the inquiry into ritual action? It is stated:
+
+> स्थाणुरयं भारवाहः किलाभूत् अधीत्य वेदं न विजानाति योऽर्थम् ।
+
+“He who has studied the Veda without knowing its meaning has become like a mere post carrying a burden.” [Citation to Yāska's *Nirukta* is given in the supplied text; the transcript is not here critically corrected.]
+
+Consequently investigation of the portion concerning ritual action must precede inquiry into the portion concerning Brahman. Someone who has never studied the Veda cannot properly undertake the proposed hearing of Vedānta, since he lacks the requisite eligibility. Nor is study of the Upaniṣads alone prescribed for anyone as the purpose of Vedic study. The injunction
+
+> स्वाध्यायोऽध्येतव्यः ।
+
+“The Veda belonging to one's own branch is to be studied,”
+
+comprehends the whole, without a restriction to the Upaniṣads; no separate injunction commands study of the Upaniṣads alone. When the whole has been studied, the associated intention to understand its meaning also extends to the whole. Therefore see that the discussion of karma must be undertaken, whether before or after inquiry into Brahman.
+
+Now, if the Upaniṣads were studied only after acquiring the fourfold equipment, why should a person thus qualified afterward seek to investigate actions he had supposed unnecessary or opposed to his aim? The reasonable alternative is that inquiry into action was already completed. When action has been examined first, desire to know Brahman can naturally arise in the manner described by the scripture:
+
+> परीक्ष्य लोकान् कर्मचितान् ब्राह्मणो निर्वेदमायात् ।
+
+“Having examined the worlds accumulated through action, the Brāhmaṇa should arrive at dispassion.” [Muṇḍaka Upaniṣad 1.2.12.]
+
+Thus order itself requires an antecedent investigation of karma.
+
+**The same order holds when inquiry is motivated by desire**
+
+The sequence stands even when hearing arises from desire rather than direct command. The person who has studied the entire Veda, with its auxiliaries and Upaniṣadic conclusion, obtains a preliminary understanding of the purposes of all its sections. The ritual and Brahman portions alike present human ends, some limited but excellent, others without limit. Desire regarding both therefore seeks an order in which to proceed.
+
+Since Vedic recitations generally begin with ritual material, the ordinary main sequence of the text guides the order of their explanatory investigation as well, just as the order of subordinate recitations may follow the principal recitation. And since people ordinarily first incline to the familiar three human aims and to the successful performance of actions, there is also a sequence grounded in the purposes themselves:
+
+> काङ्क्षन्तः कर्मणां सिद्धिं यजन्त इह देवताः ।
+> क्षिप्रं हि मानुषे लोके सिद्धिर्भवति कर्मजा ॥
+
+“Desiring success from actions, people worship the deities here, for success produced by action comes swiftly in the human world.” [Bhagavadgītā 4.12.]
+
+Again, the instruction of worship accompanied by sacrifices, as in “through sacrifice, through giving,” and other scriptural passages presupposes knowledge of the nature of sacrifices. The very terms that occur in such injunctions must be understood; the nature of yajña cannot be learned without the prior investigation of action. The same holds where sacrifices are figuratively or analogically employed in the description of meditative practices.
+
+Consider the *udgītha* meditations. They are principally discussed in the Brahman-inquiry because their object involves viewing something under the aspect of Brahman. Yet their practical basis lies in components of sacrificial rites. The relevant parts of those rites must be understood first. In several distinct ways, therefore, desire also directs the student to ritual Mīmāṃsā before the Brahman portion.
+
+**Why the *udgītha* meditations require both branches of Mīmāṃsā**
+
+Even a subject brought into an investigation incidentally should serve some purpose within that investigation. Granted that the *udgītha* meditations and the like can be brought in because they too are kinds of knowledge, what is the point of examining them here? “Those who practise rites should examine them to improve their rites,” you answer. But according to your own position a person devoted to action is not qualified to enter the Brahman-science in the first place.
+
+Perhaps you imagine that a knower of rites can enter halfway through and investigate the portion useful to him. That will not work: he cannot examine meditations in which ritual constituents are contemplated as Brahman while the nature of Brahman remains undetermined. This is the point of the *Śrībhāṣya* statement:
+
+> उद्गीथाद्युपासनानि कर्मसमृद्ध्यर्थान्यपि ब्रह्मदृष्टिरूपाणि ब्रह्मज्ञानापेक्षाणि ।
+
+“Though meditations on the udgītha and the like are for perfecting the rites, since they involve contemplation of something as Brahman they require knowledge of Brahman.”
+
+You may reply that a person interested in action must therefore also investigate Brahman. But this already establishes the unity of the two inquiries as one science, and, by the preceding reasoning, their order. You would have proved only the reverse assignment of what is subordinate and what is principal.
+
+Alternatively, of what use is study of those meditations to one who knows Brahman on your own terms? If you say he must teach them to those who know rites, he ought for the same reason to investigate the rites themselves. If their purpose is to improve actions performed for the desire to know Brahman, the effort is again misplaced: upon arising of the desire to know, the student, by your account, has already commenced the hearing, and such meditations could not be justified as the means of obtaining a desire already obtained. We have also established that rites aid knowledge itself, not merely the desire to acquire it; the proposed category of rites assisting only desire thus fails.
+
+Perhaps the sole point is to distinguish those meditations from the Brahman-knowledge proper. Such a distinction can be achieved in one short topic, whereas the meditations are repeatedly discussed in different ways in this very treatise. It cannot account for the larger inquiry.
+
+It follows that one who knows only ritual matters cannot independently elucidate the *udgītha* meditations, because he needs knowledge of Brahman; and one who knows only the supposed Brahman-inquiry cannot elucidate them independently, because he needs knowledge of the ritual. Their discussion therefore belongs to the person conversant with both. The *Brahmasūtras* accordingly take up the subject only after establishing Brahman's nature.
+
+In the present science, these meditations are directly connected with the principal subject. To seek their chief use is to find an important function: by enhancing the quality of subordinate rites, they assist the earlier accomplishment of knowledge, which is the principal undertaking. The *Śrībhāṣya* says:
+
+> तान्यपि कर्माण्यनभिसंहितफलानि ब्रह्मविद्योत्पादकानीति तत्साद्गुण्यापादकान्येतानि सुतरामिहैव सङ्गतानि ।
+
+“Those very actions, performed without seeking their own fruits, give rise to knowledge of Brahman; therefore these [meditations] that enhance the perfection of such actions are especially appropriate here.”
+
+There is a further reason to investigate action first. The familiar principle says:
+
+> अत्के चेन्मधु विन्देत किमर्थं पर्वतं व्रजेत् ।
+> इष्टस्यार्थस्य संसिद्धौ को विद्वान् यत्नमाचरेत् ॥
+
+“If someone finds honey nearby, why climb a mountain? When the desired object is already obtained, what intelligent person undertakes further exertion?”
+
+[The supplied reading `अत्के` is uncertain; the sense of the argument is clear from the remainder of the verse.] If one could attain immortality through action alone, why would one seek immortality through knowledge assisted by rites, or through a combination of rite and knowledge? The issue was already raised. Thus this consideration, too, impels inquiry into action first.
+
+Once actions have been analysed, the student's mind is experienced in reasoning and he discovers that actions produce limited and impermanent fruits, despite their increasingly excellent forms and results. Statements such as “Having examined the worlds produced by action,” which had previously given only a preliminary impression, can then be determined in accordance with their real meaning because the investigation confirms them. Recognizing that the infinite and enduring fruit cannot be secured by actions alone, the student receives a preliminary understanding that this fruit is attained through knowledge supported by preceding meritorious acts. His strong desire to know arises without the earlier impediments. At that point he properly commences the *Śārīraka* inquiry. This is the established order.
+
+**Why prior study of an independent doctrine is not the solution**
+
+How can there even be an opportunity to learn discrimination of eternal and non-eternal from a different philosophical system? Before initiation a child eats what comes to him and thinks chiefly of filling his stomach; there is no realistic occasion to study some other system. After initiation he is appointed to study the Veda. Having completed Vedic study, he is urged—by injunction or by desire—to investigate its meaning, and those motivations do not cease without a complete investigation of the twenty-section Mīmāṃsā.
+
+We admit that people who proceed out of this prescribed order do not, by that fact alone, acquire eligibility for the authorized inquiry. Otherwise anyone who simply reads a copied Veda, without the prescribed discipline and without learning its auxiliaries, would at once be qualified for Mīmāṃsā. The same reasoning could award the right to inquire into Brahman to Buddhists and others who wish merely to refute our teaching.
+
+Thus the supposed prior discrimination acquired from another cause is like a sweet imagined in one's hopes rather than an actual prerequisite. If someone without it cannot begin inquiry, but the one who possesses it can obtain it only through that inquiry, reciprocal dependence arises again. This is the intention of the *Śrībhāṣya* passage:
+
+> नित्यानित्यवस्तुविवेकादयश्च मीमांसाश्रवणमन्तरेण न संपत्स्यन्ते ।
+
+“Discrimination of eternal and non-eternal realities, and the other requirements, cannot be attained without hearing Mīmāṃsā.”
+
+**The second interpretation of discrimination also fails**
+
+The same reasoning refutes the second proposed interpretation. If one first ascertains eternal and non-eternal objects through a means of knowledge and then distinguishes the acceptability and rejectability residing in them, the earlier problem simply recurs: one needs inquiry to ascertain what one was required to know before inquiry.
+
+If discrimination instead means the general maxim that whatever is eternal ought to be accepted and whatever is non-eternal rejected, it is a foolish maxim. Even an eternal thing is not to be sought when it is not a human good, and even a non-eternal thing may be sought if it is conducive to the human good. Indeed, the very means of liberation requires the performance of activities that, considered as activities, are non-eternal.
+
+Perhaps the intended rule is that among the human ends the eternal one alone should be sought. But such merely conditional discrimination, “if there is an eternal fruit, seek it,” will prompt investigation into ritual action too. It is not distinctive of Brahman-inquiry. Ritual scripture itself appears to teach an imperishable result:
+
+> अपाम सोमममृता अभूम ।
+
+“We have drunk Soma and become immortal.”
+
+> अक्षय्यँ ह वै चातुर्मास्ययाजिनः सुकृतं भवति ।
+
+“Truly, the meritorious result of the performer of the Cāturmāsya rites is imperishable.”
+
+These passages also give rise, at first sight, to uncertainty about eternal rewards. “But in fact the rewards are not eternal,” you may say. What of it? That is not yet established to a person undertaking the inquiry. If he is supposed to know it already through an authoritative teacher, the same teacher could tell him directly that an eternal fruit exists; then it would be pointless to insert the qualification “if it exists.” If he trusts the general report that the eternal fruit exists, he could equally trust an instruction distinguishing which things are eternal and which non-eternal. Inquiry into the Upaniṣadic sentences would again become useless.
+
+**Tranquillity, self-control and the other qualifications**
+
+Now consider the possession of tranquillity, control of the senses, and other disciplines. Do you mean the immediate attentive composure required to hear a discourse? Or do you mean actual mastery over the senses as stated in texts such as:
+
+> शान्तो दान्तः ... आत्मन्येवात्मानं पश्येत् ।
+
+“Having become tranquil, self-controlled ... one should behold the self in the self.”
+
+We admit that the first kind assists hearing, but it is common to listening to every treatise and cannot serve as a distinctive prerequisite for hearing Vedānta. Even listeners to Sāṃkhya and other treatises must possess such momentary calm and attention.
+
+The second kind is not described by the cited scripture as a means specifically to **hearing**; it is designated a means to **seeing** or directly realizing the self. It is illegitimate to argue that, since seeing is a consequence of hearing, all the means of seeing must be subsidiary constituents of hearing. That would neglect what is actually stated and invent what the text does not state. We have already rejected both the opponent's theory that knowledge cannot be enjoined and his theory of perception generated by words (Vādas 4 and 7). The role of tranquillity and the other disciplines as auxiliaries to Brahman-knowledge itself can be learned from the *Śama-damādhikaraṇa* (Brahmasūtra 3.4.21 and following). How then could these be prescribed, in this specific technical capacity, as preceding the beginning of the very science that determines their role?
+
+The point is gathered in the verse:
+
+> शान्त्यादयो विधास्यन्ते विद्याङ्गत्वेन संयुताः ।
+> शास्त्रारम्भे कथं तेषामुपयोगस्त्वयोच्यते ॥
+
+“Tranquillity and the other disciplines will be enjoined as auxiliaries of knowledge. How can you declare them useful as qualifications already established at the very commencement of the science?”
+
+The *Śrībhāṣya* includes these among the preceding considerations through the word “and so forth” in “discrimination of the eternal and non-eternal and so forth.” Their fitness as auxiliaries itself requires ascertaining their assignment through the rules of connection (*viniyoga*). Such assignment is determined by revealed statement (*śruti*), indicatory sign (*liṅga*), and other criteria, discussed in the third part of ritual Mīmāṃsā. Hence, once again, investigation of ritual action must come before Brahman-inquiry.
+
+**Dependence on the interpretive principles of the earlier Mīmāṃsā**
+
+It might be possible to explain the rules of scriptural statement, indicatory sign, and the rest within Brahman-Mīmāṃsā itself, where they are needed. But because of their general relevance and the special relation between the topics, the general exposition belongs to the third part of the earlier Mīmāṃsā. Here one should employ the principles already established; one need not undertake the original labour of establishing them again.
+
+The reference to that third section is illustrative rather than exhaustive. How can inquiry into Brahman, which is a subject taught by the Veda, proceed without first establishing the Veda's authority? The establishment of that authority is the task of the first chapter of the earlier Mīmāṃsā. And how could the validity of scriptural directions, which would otherwise be difficult to implement, be fixed without the second chapter's distinction between works and between their intended subject matters? How could one even consider whether the different meditations described as acts of knowledge are identical or distinct? Accordingly the criteria beginning with difference of wording (*śabdāntara*) receive special treatment there.
+
+The use of the principles governing assignment, including revealed statement and indicatory mark, is evident in many places. The investigation whether the *udgītha* meditations belong to ritual performance or contribute to a person's independent end depends upon the application of the relevant principles from the earlier fourth section. The order of the various transporting deities on the path beginning with light (*arcis*) is considered with the support of the rules about sequence analysed in the fifth section, with its six subdivisions. Questions about the eligibility of various persons for Brahman-knowledge, including their duties associated with social and religious stages, draw upon the principles in the discussion of the agent (*kartṛ*). When scripture says, for example, “Each of those is as extensive as the one preceding,” the principles of transference or analogy (*atideśa*) and other rules must likewise be brought to bear.
+
+Even the author of the *Brahmasūtras*, as your own commentators acknowledge, cites the general principles already established in ritual Mīmāṃsā, saying “That has been stated” and the like. One should not allege that the Brahman-sūtra author is indolent and borrows other people's conclusions rather than stating what really belongs to his subject. The proper connection of each principle with its original discussion has already been demonstrated.
+
+You may object that we can independently examine the Veda's validity and other questions using familiar reasoning, without needing Jaimini's treatise. Even then the antecedence of investigation of ritual subject matter cannot be denied. If someone navigating the great ocean of inquiry receives Jaimini as his helmsman, surely that assistance may be forgiven! By the same reasoning, a person of the extraordinary intellect you claim might neglect Bādarāyaṇa's sūtras too; there would be no difference. And the sequence now defended arises not from rivalry over whether it is Jaimini's or Bādarāyaṇa's work but from the character of the subject matters themselves. Why resent it? Thus the reference to the third section for establishing the auxiliary role of tranquillity and other disciplines serves to reveal the dependence of Brahman-inquiry on **the entire** prior ritual investigation.
+
+**Desire for liberation and renunciation of transient pleasures**
+
+We do acknowledge that detachment from enjoyment in this world and the next, and the desire for liberation, can form a distinctive and useful antecedent. The *Śrībhāṣya* says:
+
+> अधिगताल्पास्थिरफलकेवलकर्मज्ञानतया संजातमोक्षाभिलाषस्य अनन्तस्थिरफलब्रह्मजिज्ञासा ह्यनन्तरभाविनी ।
+
+“For one who knows that action by itself yields only limited and impermanent results, and in whom desire for liberation has arisen, inquiry into Brahman, whose fruit is infinite and lasting, comes subsequently.”
+
+Nevertheless we prefer to explain *atha* by the antecedence of **investigation into action**, because the word naturally indicates the particular order of the student's intellectual activity, and because that investigation itself provides the basis for the two dispositions just admitted. Specifying the preceding inquiry into action also indicates how the initially attractive but limited fruit of action ceases to obstruct the pursuit of Brahman; it shows that inquiry into Brahman can begin without an obstacle. It conveys that the student knows the meanings of ritual terms required to understand sentences employing sacrificial concepts. It indicates acquisition of the various principles of reasoning that yield real understanding of Brahman and His worship. It also shows that the means—actions offered without desire for their limited fruits—which assist the liberating meditation have been properly determined. Therefore mention of prior inquiry into action has a precise and substantial purpose.
+
+If you demand that only the **immediately** antecedent condition be stated, then, on your own theory, you should mention desire for liberation alone. You explain that the earlier qualifications are included because they serve that desire. The same explanation applies to our mention of prior inquiry into action; and our interpretation has the additional advantages just explained and avoids reciprocal dependence.
+
+This also answers those who hold that being afflicted by the three kinds of suffering (*tāpatraya*) is the required antecedent. Affliction alone also prompts the study of medicine, charms, politics, and other subjects, and cannot specifically characterize Brahman-inquiry. If the affliction is understood as continuing until one is dissatisfied with all pleasures known by experience or tradition, we have already shown that this discernment depends upon examining the fruits of action.
+
+Even Sāṃkhya writers say:
+
+> दुःखत्रयाभिघाताज्जिज्ञासा तदपघातके हेतौ ।
+> दृष्टे साऽपार्था चेन्नैकान्तात्यन्ततोऽभावात् ॥
+
+“Because of the affliction of the threefold suffering there arises inquiry into its means of removal. If that seems unnecessary because a visible means exists, it is not so: such a means does not remove suffering certainly and finally.” [Sāṃkhyakārikā 1; the source transcript has an evident numeral and other irregularities in the citation.]
+
+And again:
+
+> दृष्टवदानुश्रविकः स ह्यविशुद्धिक्षयातिशययुक्तः ।
+
+“A means learned through scripture resembles the visible means, for it is attended by impurity, perishability, and degrees of excellence.” [The source's reading is corrupt; compare Sāṃkhyakārikā 2.]
+
+Accordingly, in the *Śrībhāṣya* too, affliction is considered as reinforced by an examination of action:
+
+> तापत्रयातुरैरमृतत्वाय स एव जिज्ञास्यः ।
+
+“It is He alone whom persons tormented by the three kinds of suffering should inquire into for immortality.”
+
+And scripture says:
+
+> परीक्ष्य लोकान् कर्मचितान् ब्राह्मणो निर्वेदमायात् ।
+
+“Having examined the worlds attained through action, the Brāhmaṇa comes to dispassion.”
+
+Therefore, in the sūtra
+
+> अथातो ब्रह्मजिज्ञासा ।
+
+“Now, therefore, the inquiry into Brahman,”
+
+the sūtra-author does not intend succession upon the fourfold equipment as an independent prerequisite. He intends succession upon inquiry into action. The author of the ancient *vṛtti* states:
+
+> वृत्तात् कर्माधिगमादनन्तरं ब्रह्मविविदिषा ।
+
+“After the preceding apprehension of karma comes the desire to know Brahman.” [Attributed here to the Bodhāyana-vṛtti.]
+
+This view was accepted by Bhāskara too. Even those Mīmāṃsakas who do not acknowledge the Lord, when they say that Mīmāṃsā commences so that one who has studied the whole Veda may know its entire meaning, must implicitly admit that an investigation beginning with action has the examination of Brahman as its culmination. Nor can the science be said to end with the twelve chapters alone, for Śabara and others cite sūtras from the supplementary *Saṅkarṣa-kāṇḍa*. Some of your own authors also accept the investigation of the Upaniṣadic portion as the conclusion of the science. Thus the matter stands.
+
+*Here ends the eighth discussion, the refutation of the contention that possession of the fourfold equipment is the necessarily preceding condition, in the Śatadūṣaṇī of Śrī Veṅkaṭanātha, Vedāntācārya, Lion among Poets and Logicians, Independent Master of Every System.*
+
+**Explanation of Vāda 8 in straightforward terms**
+
+The dispute concerns the **first word of the Brahmasūtras**: *atha*, “now.” Both disputants think that *now* should imply a meaningful prior preparation. The question is which preparation deserves to be mentioned.
+
+The Advaitin proposes four qualifications: distinguishing the eternal from the non-eternal, dispassion toward transient rewards, virtues such as calm and control of the senses, and a desire for liberation. Deśika does **not** argue that these are worthless. He argues that it would be circular to make an already completed discrimination between eternal and non-eternal things a condition of beginning the inquiry intended to discover those very truths. If another teacher or system has already taught everything needed, what unique task remains for Vedānta?
+
+He then defends a **continuous study of the Veda**. The ritual sections establish how instructions, indicative signs, context, sequence, eligibility, and the relation between principal and subsidiary acts are interpreted. Those same rules are repeatedly used in the Brahmasūtras. Meditation upon aspects of sacrifice, such as *udgītha*, cannot be explained with knowledge of Brahman alone or ritual alone: one needs both. Moreover, performance of duties without attachment to their limited results contributes to the preparation and growth of liberating knowledge.
+
+The source passage about the three kinds of suffering marks a further distinction. Suffering by itself can motivate a visit to a physician, the use of ritual remedies or political action. For it to turn the student specifically toward liberation, the student must recognise the inadequacy of limited results. Deśika argues that this recognition is reached most intelligibly after examining the karmic results taught by the Veda.
+
+The conclusion is that *atha* most properly recalls earlier **karma-Mīmāṃsā**, not an independently completed list of four spiritual qualifications. The resulting view is associated with the older Bodhāyana tradition: the two inquiries form a continuous undertaking, with knowledge of the Supreme Person and His worship as its culminating concern. The argument is partly philosophical, partly exegetical and partly about the sequence of learning; it is not a simple rejection of ethics, self-control, or renunciation.
+
+**Editorial notes**
+
+The Sanskrit transcript supplied for this vāda contains noisy or uncertain readings around the verse beginning `अत्के चेन्मधु विन्देत`, the Sāṃkhya quotations, and a few internal sūtra references. I have translated their defensible contextual meanings and flagged those passages without pretending to possess a freshly collated critical edition. The explanatory section above is editorial; it is not a translation of a historical commentator.
+
+---
+
+---
+
+---
+</details>
+
+</details>

@@ -327,4 +327,32 @@ Since he is the rakshaka (protector), would he let his belongings suffer?
 - *Eka mUrththikku – pUsum sAndhu en nenjamE* – For his divine form which is known as in chAndhOgya upanishath “*sarvagandha:*” (source of all fragrances), would my heart be suitable?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பூசும் சாந்தென் னெஞ்சமே புனையும் கண்ணி எனதுடைய, வாசகம் செய் மாலையே வான் பட்டாடையு மஃதே, தேசமான அணிகலனும் என்கை கூப்புச் செய்கையே, ஈசன் ஞால முண்டுமிழ்ந்த எந்தை யேக மூர்த்திக்கே. Verse. The sandal-paste smeared [on him] is my very heart; the garland he wears is my [words of] praise; the lofty silk garment is that same [praise]; the splendid adorningornament too is the act of my folded hands — for the Lord, my Father, the sole Being who swallowed and spewed forth the world. Commentary. (பூசும் சாந்து) For the Lord — whose supreme-lordly nature (sarveśvarasvabhāva) is known from his swallowing and spewing forth all the worlds (nikhilabhuvana-nigiraṇodgiraṇāvagata), who is of ever-one form (sadaikarūpa), and who dwells in Śrīvaikuṇṭha (śrī-vaikuṇṭha-nilaya) — my every single act toward him: remembrance, praise, the folding of hands, and the rest (mat-kṛta smṛti-kīrtanāñjali-prabhṛty-ekaikavṛtti), has become his divine perfume-anointing, his divine garland, his divine garment, and all his instruments of enjoyment, [including] the divine ornaments of unsurpassed brilliance and the rest (divya-gandhānulepana-divya-mālyāmbara-niratiśaya-dīpti-yuktadivya-bhūṣaṇādi-sarva-bhogopakaraṇa). What a bewilderment of love (vyāmoha) is this in one [such as he]! — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பூசும்சாந்துஎன்னெஞ்சமே புனையும்கண்ணிஎனதுடைய
+வாசகம்செய்மாலையே வான்பட்டாடையும்அஃதே
+தேசமானஅணிகலனும் என்கைகூப்புச்செய்கையே
+ஈசன்ஞாலமுண்டுமிழ்ந்த எந்தைஏகமூர்த்திக்கே.
+
+**IAST transliteration**
+
+pūcumcāntueṉṉeñcamē puṉaiyumkaṇṇieṉatuṭaiya
+vācakamceymālaiyē vāṉpaṭṭāṭaiyumaḥtē
+tēcamāṉaaṇikalaṉum eṉkaikūppucceykaiyē
+īcaṉñālamuṇṭumiḻnta entaiēkamūrttikkē.
+
+**Verse translation:** My heart is the sandal paste you wear; my words the flower-garland you adorn yourself with; those very words are your precious silk garment; my folded hands are your radiant ornaments—O my Lord, the unique One, who swallowed and brought forth the worlds!
+
+**Commentary — introductory note:** The Āḻvār rejoices that his remembrance, speech, and other activities have become fragrant paste and all the other adornments of the Lord.
+
+**Commentary — detailed explanation:** “Anointing paste” means sandal paste that must be applied in order for him to be sustained. “The garland he wears” is a flower garland gladly adorned. “Silk garment” is the especially esteemed divine garment or turban. “Radiant ornament” means an ornament that increases splendor. “The Lord”: he is the ruler of all, protector of the world in many different ways, and, by those acts, especially my own Lord, possessing a form unlike all others.
+</details>
 </details>

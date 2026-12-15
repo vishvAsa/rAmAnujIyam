@@ -348,4 +348,22 @@ Thinking that stealing (without the knowledge of the victim) and taking away (wh
 ऒक वस्तुवुनि आ यजमानिकि तॆलिसो लेदा तॆलियकुंडनो दॊंगिलिंचुट धनं संपादिंचडानिकि सरळमैन मार्गमनि भाविंचडं तप्पु, अलांटि तप्पुडु पनुललो पाल्गॊनकूडदु; बदुलुगा तिरुमालिरुंजोलैलोकि प्रवेशिंचडान्नि लक्ष्यंगा पॆट्टुकोवालि; द्वापर युगंलो गीतोपदेशं चेसिन परमात्मुडि नित्य निवासं ई तिरुमल; नॆमळ्ळु समूहालुगा विहरिस्तू, विकसिंचिन पुष्पालतो  ऎत्तैन चॆट्लतो विशालमैन तोटलनु कलिगि उन्न प्रदेशमिदि. मादुऱु अंटे मग नॆमळ्ळु तम आड नॆमळ्ळुतो कलिसि निवसिस्तुन्नट्लु  विवरिंचबडिंदि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சூதென்று களவும் சூதும் செய்யாதே, வேதமுன் விரித்தான் விரும்பிய கோயில், மாதுறு மயில்சேர் மாலிருஞ்சோலை, போதவிழ் மலையே புகுவது பொருளே. Verse. Deeming it “a [clever] scheme,” do not commit theft and trickery — the temple beloved of Him who of old expounded the Veda, Māliruñcōlai where beautiful peahens gather: to enter that blossom-opening hill — that is the [true] substance. Commentary. (சூதென்று) Do not, imagining that you are performing the deed that is the true human goal (puruṣārtha), commit theft and artifice (caurya-kṛtrima): to go and enter the Sacred Hill — desirable (spṛhaṇīya) even to the Lord himself, that Lord of the great quality (mahā-guṇa) who, in the holy Gītā, graciously declared that he himself is the one to be established (pratipādya) by all the Vedas — that alone is the supreme human goal (parama-puruṣārtha) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Do not pursue trickery, theft or gambling, thinking them clever ways. Enter the flower-laden hill of Māliruñcōlai, where peacocks gather with their mates: the beloved temple of Him who long ago expounded the meaning of the Veda. That alone is the true good.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** He closes as he began, teaching by many approaches that Tirumalai is itself the highest end to be attained.
+
+**Vyākhyāna:** “Do not engage in tricks”: Do not treat finding an opportunity for trickery or theft as cleverness; do not steal in someone's presence or devise fraud. “He who expounded the Veda”: Through the sacred Gītā the Lord unfolded the meaning of the Vedas. He loves this temple because there He can show Himself, the very purport of the Veda, to those who take refuge. “Peacocks with their mates”: The beings living there flourish in pairs in a state of perpetual spring, on Māliruñcōlai, where buds are constantly opening. Entry into this mountain is the highest purpose. Another explanation of “peacocks with their mates” takes the expression as referring to peacocks possessing particular softness or tenderness.
+</details>
 </details>

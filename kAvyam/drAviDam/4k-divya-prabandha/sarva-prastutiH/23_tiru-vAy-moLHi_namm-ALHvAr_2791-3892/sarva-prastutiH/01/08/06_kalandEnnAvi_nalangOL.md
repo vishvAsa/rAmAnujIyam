@@ -287,4 +287,22 @@ Are you the only one who was caught by him like that?
 - *pulan koL mANAy nilam koNdAnE* – mahAbali too was captured by him; he did not give himself to bhagavAn (like me), but only gave a little bit of land. Assuming a form that will enchant all the senses, emperumAn grabbed the earth which was considered by mahAbali as his own.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The Lord who, mingling, took captive my soul’s goodness; becoming the sense-ravishing [dwarf] student, He took the earth. (Kalandhen āvi) He who, by the union He effected with me, conquered me and made me His servant — in order to be an object of enjoyment (bhogya) to me — showed His beautiful sacred form that steals the minds and eyes of all, won over Mahābali, and took this world [as Vāmana], he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+The gracious Lord mingled with my self and took me as His own. He won the earth by showing the captivating form of a dwarf.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the sixth verse the Āḻvār illustrates how the Lord who united with him made him belong exclusively to Himself.
+
+**Vyākhyāna:** “Mingled with my self ...”: Uniting with me, He gained something precious within my self and took possession of me. “By showing the little dwarf ...”: Just as He displayed His dwarf form, which could captivate all the sense faculties, and obtained the land from Mahābali.
+</details>
 </details>

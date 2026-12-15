@@ -342,4 +342,22 @@ nampiLLai beautifully explains that emperumAn should not leave AzhwAr by giving
 - *ini engup pOginRadhE* – Even if you leave, you have to take me along with you. Would you unite with me seamlessly and still leave alone?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எந்தாய் தண் திருவேங்கடத்துள் நின்றாய் இலங்கை செற்றாய், மராமரம் பைந்தாளேழுருவ வொரு வாளி கோத்த வில்லா, கொந்தார் தண்ணந்துழாயினா யமுதே, உன்னை யென்னுள்ளே குழைத்தவெம் மைந்தா, வானேறே, இனியெங்குப் போகின்றதே? Verse. O my Father who stood within cool Tiruvēṅkaṭam! O you who crushed Laṅkā! O bowman who fitted a single arrow to pierce the seven green-trunked marā trees! O you of the cool, beautiful tuḷasī thick with clustered flowers! O nectar! O my mighty youth who dissolved yourself within me! O celestial Bull! — where now is there for you to go? Commentary. (எந்தாய்) Having graciously shown me, as an object of my enjoyment, the manner of your entering and standing within the Sacred Hill (Tiruvēṅkaṭam), your sacred descents (avatāra), your divine deeds, the beauty of your form, the manner of your abiding as Lord of Vaikuṇṭha (vaikuṇṭha-nātha), and all else besides, you have dissolved yourself into one with me within me. Where now is there for you to go? Even were you to say, “I shall go,” would you be able to go? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O Father, who stand in cool Tiruvēṅkaṭam, who destroyed Laṅkā, whose bow shot one arrow through seven *marā* trees with green, spreading trunks! O nectar adorned with clustered cool tulasī, my youthful Lord who has mingled Himself within me, O heavenly Bull—where could You now go?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Having captivated me by revealing Your qualities and deeds, You have joined me so inseparably that You now have no way of going away.
+
+**Vyākhyāna:** “O Father”: For the purpose of taking me into Your service, You stand graciously in Tirumalai, a mountain of unsurpassable delight. “The seven marā trees”: You pierced effortlessly with one arrow all seven trees with broad, spreading trunks. “Clustered” (*kontār*) signifies luxuriant growth. “My youthful One, who mingled with me”: You joined me so that separation is impossible and through this union displayed youth renewed afresh. “Heavenly Bull” serves as an image for the vigorous fullness of this union.
+</details>
 </details>

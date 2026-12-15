@@ -373,4 +373,38 @@ For those who performed the activity of carrying the word “*nama:*” in their
 तिरुमललो नित्यनिवासुडै उन्न स्वामि पट्ल “नमः” अने पदान्नि वारि मनस्सुलो तलंचि, अनुसरिंचे वारिकि, वाळ्ळु आर्जिंचिन गत पापालु, उत्तरागमुलु (शरणागति तरुवात पोगुचेसुकुन्न पापालु) कालि बूडिद अवुतायि; इदि निजं. प्रतिकूल अंशालु अवंतकवे मायमौतायि काबट्टि, वारु भगवत् अनुभवंलो मात्रमे पाल्गॊनि वारि स्वभावानिकि अनुगुणंगा परमानंदान्नि पॊंदुतारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. For those who have taken up the one duty that may be [called such] — [merely] to say “Namaḥ” (obeisance) to the dweller in Vēṅkaṭam — [all] the karmas [heaped] to fall upon the body, wholly [are consumed]; [thus] they do for themselves only what is good. Commentary. (Vēṅkaṭaṅkaḷ) If it be asked, “What is the means (upāya) to obtaining this goal?” — the reply: merely to utter that single word “Namaḥ” to the dweller in Vēṅkaṭam — a thing open to all (sarvādhikāra) and utterly easy (atyanta-sukara) — and thereby the sins that obstruct service (kaiṅkarya-pratibandhaka-pāpa) and the sins yet to be committed (kariṣyamāṇa-pāpa) will all be burnt away (dagdha) without remnant. Thereafter one may perform whatever one delights in [in service] — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வேங்கடங்கள் மெய்ம்மேல்வினைமுற்றவும்*
+தாங்கள்தங்கட்கு நல்லனவேசெய்வார்*
+வேங்கடத்துறைவார்க்கு நமவென்ன
+லாங்கடமை* அதுசுமந்தார்கட்கே.
+
+**IAST-style transliteration**
+
+vēṅkaṭaṅkaḷ meymmēlviṉaimuṟṟavum*
+tāṅkaḷtaṅkaṭku nallaṉavēceyvār*
+vēṅkaṭattuṟaivārkku namaveṉṉa
+lāṅkaṭamai* atucumantārkaṭkē.
+
+**English translation of the pāsuram**
+
+All the evil deeds borne by the body will perish. Those who act for their own true good have only this easy obligation: to say, “I am the Lord of Tiruvēṅkaṭam’s servant; I belong to him, not to myself.”
+
+**English translation of the commentary — Avatārikā**
+
+Will karma that obstructs service not become a hindrance? The Āḻvār declares that it will perish of itself as soon as one consents to serve.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The impediments”: the three kinds of debts, the sins associated with embodiment, and later and earlier evil deeds—*uttarāgha* and *pūrvāgha*—all perish of themselves. Alternatively, this line affirms with certainty that they will perish. “Those who do what is good for themselves”: what is sufficient for them is to perform the service that is truly their goal. “To say ‘namaḥ’ to the Lord dwelling in Vēṅkaṭam”: it is enough that one apply oneself to this mere declaration, which is both proper and easy for the self: “I belong to the Lord of Tiruvēṅkaṭam; I am not my own property.”
+</details>
 </details>

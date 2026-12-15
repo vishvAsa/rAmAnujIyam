@@ -298,4 +298,9 @@ He said “But I also need some one to dislike”. They said,
 - *unakkum iLaidhE kanmamE* – Even for you who are an expert in mischievous acts, this is childish. Some relationship is necessary between you and the ones who are affected by your mischievous acts – isn’t it?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+குழகி எங்கள் குழமணன் கொண்டு கோயின்மை செய்து கன்மமொன்றில்லை பழகி யாமிருப்போம் பரமே யித்திருவருள்கள்! அழகியார் இவ்வுலகு மூன்றுக்கும் தேவிமை தகுவார் பலருளர் கழகமேறேல் நம்பீ உனக்கும் இளைதே கன்மமே. Verse. Toying [with us], taking our clay-figure (kuḻamaṇaṉ) and doing [us] wrong (kōyiṉmai) — there is no purpose [in it]! We [who] would abide [contentedly, keeping] our distance — are these [your] sacred graces within our reach [to bear]? There are many beautiful [women] fit for the queenship of [all] these three worlds. Do not mount into our circle (kaḻakam), O Nampi! This deed is [too] mean (iḷaitu) even for you! Commentary. (குழகி) The Lord, who at first hesitated (kūci) to approach her, [now,] taking her very words as his handhold, becomes fearless (nirbhaya) and approaches, and takes up the clay-figure (kuḻamaṇaṉ) that lay by her side. [To which she:] “Toying [with us] and taking our clay-figure and undoing [our play] — what profit (prayojana) [is it] to you?” — “I took [it] for the sake of my own self-sustenance (ātma-dhāraṇa),” says he. — “We are not of old [used] to these lies! Shall we become the object of this boundless yearning (niravadhika abhiniveśa) of yours?” — “Is there any longed-for object (spṛhaṇīya-viṣaya) for me but you?” says he. — There are ever so many, more beautiful than [any] in the three worlds (trailokya), fit to be a consort (devī) to you [alone]. Let that be; do not, at the first, come intruding into our circle (pariṣad): this is a deed [too] mean even for you — so she says.
+</details>
 </details>

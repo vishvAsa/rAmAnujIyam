@@ -306,4 +306,32 @@ How did you know \[Did you know through SAsthram\]?
 - *kUttariya* … – You accepted me at your divine feet which are difficult to attain by self-effort of even great personalities. I am not saying these based on hearsay, but based on personal experience \[nAn kaNdEn\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கூட்டுதி நின்குரைகழல்கள் இமையோரும் தொழாவகைசெய்து, ஆட்டுதி நீ யரவணையாய்! அடியேனும் அஃதறிவன், வேட்கையெல்லாம் விடுத்தென்னை யுன் திருவடியே சுமந்துழல, கூட்டரிய திருவடிக்கள் கூட்டினை நான் கண்டேனே. Verse. You join [devotees to] your resounding feet; [yet, at times,] making it so that even the [immortal] gods cannot worship [them], you make [them] dance [in longing], O you of the serpent-couch! I too, your servant, know that [way of yours]. Loosing all [my other] cravings, you have joined me — so that I bear about your holy feet alone — to those holy feet hard to attain: I have [now] seen [it]! Commentary. (கூட்டுதி) That you join those who resort to you (āśrita) — however lowly they be — to your holy feet, though you are hard to attain (durlabha) even for Brahmā and the rest: this thing, renowned (prathita) in the world so that even I, your servant, know [it], I have seen you do in my own case. How? — So that all the boundless suffering born of living-together with worldly folk whose sole enjoyment is material objects  (prākṛta-viṣayaika-bhoga-laukika-jana-sahavāsa-janita-niravadhika-duḥkha) should depart, and preceded by dispassion toward material objects (prākṛta-viṣayavairāgya-pūrvaka), you have joined me — so that I bear about your holy feet alone — to your holy feet hard to attain — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கூட்டுதிநின்குரைகழல்கள் இமையோரும்தொழாவகைசெய்து
+ஆட்டுதிநீஅரவணையாய் அடியேனு மதுவறிவன்
+வேட்கையெல்லாம்விடுத்தென்னை உன்திருவடியேசுமந்துழலக்
+கூட்டரியதிருவடிக்கள் கூட்டினைநான்கண்டேனே.
+
+**IAST transliteration**
+
+kūṭṭutiniṉkuraikaḻalkaḷ imaiyōrumtoḻāvakaiceytu
+āṭṭutinīaravaṇaiyāy aṭiyēṉu matuvaṟivaṉ
+vēṭkaiyellāmviṭutteṉṉai uṉtiruvaṭiyēcumantuḻalak
+kūṭṭariyatiruvaṭikkaḷ kūṭṭiṉaināṉkaṇṭēṉē.
+
+**Verse translation:** You unite some with your ringing feet, and make others wander so that even the immortals cannot worship them. O serpent-couched Lord, I too understand that it is you who does this! You have removed every other desire, joined me to your otherwise inaccessible feet, and let me bear them in service; I have seen and understood this.
+
+**Commentary — introductory note:** The Lord shows his presence in the eternal realm, ending all the Āḻvār's sufferings. He rejoices: “You removed my desires for what is not you, gave me your otherwise inaccessible feet, and allowed me to experience them.”
+
+**Commentary — detailed explanation:** When you so choose, you join even those who are utterly unqualified to your feet, just as you joined Ananta to them. Conversely, even those of great qualification whom you do not choose you repel by showing sense objects, leaving them wandering without the ability to see you. The scriptures and the world know this about you, and I know it too. How? By cutting off my attachments to outer objects, you made me flourish in the sole activity of service (*kaiṅkarya*) at your feet. Though those feet cannot be obtained by the strength of one's own arms, you joined them to me and enabled me to enjoy them.
+</details>
 </details>

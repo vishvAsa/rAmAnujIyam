@@ -284,4 +284,11 @@ See nampiLLai‘s vyAkyAnam.
 - *vel pOr Azhi valavanai* – Desiring for sarvESvaran who is having in his right hand, the divine sudharSana chakra which wins every battle it enters.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கூடச் சென்றேன் இனியென் கொடுக்கேன்? கோல்வளை நெஞ்சத் தொடக்கமெல்லாம், பாடற்றொழிய இழந்து வைகல் பல்வளையார் முன் பரிசழிந்தேன், மாடக்கொடிமதிள் தென்குளந்தை வண்குடபால் நின்ற மாயக் கூத்தன் ஆடற்பறவை யுயர்த்த வெல்போர் ஆழிவலவனை ஆதரித்தே.
+
+Verse. I went to be joined with him — what have I now left to give? My rounded bangles, my heart, and all the rest I have lost till nothing remains, and day by day I have lost my dignity before women of many bangles — having yearned for the discus-wielding victor in war (āḻi-valavaṉ), who raised the dancing bird (Garuḍa) on his banner, the wondrous dancer who stood upon the bounteous western side of southern Kuḷantai with its turreted, banner-decked ramparts. Commentary. (கூடச் சென்றேன்) "Just as before, by longing for him, you lost your accoutrements (upakaraṇa), so — rather than lose what still remains — better if you desisted from longing for him?" [If it be asked:] Having yearned after and gone to be joined with him — who stands in the supremely generous (paramodāra) western quarter of Tirukkuḷantai, that ornament of the southern direction (dakṣiṇa-dik-tilaka), adorned with mansions like the peaks of the golden mountain (hemagiri) and encircled by ramparts bright with banners; who is there with Garuḍa (Vainateya) as his mount, his right arm at rest [now that] his discus (Sudarśana) has vanquished the host of foes; and who stands so as to be beautiful as though well-rounded (suvṛtta) — I lost my rounded bangles, my heart, and all the rest till nothing remained, and lost my whole nature (svabhāva) before women of many bangles. "What have I now left to give?" she says.
+</details>
 </details>

@@ -99,3 +99,198 @@ title = "06 विविदिषासाधनत्वभङ्गवाद�
 ॥वत्सकुलजलधिकौस्तुभनृसिंहगुरुसुतेन सिहन्देवेन कृतायां शतदूषणीटीकायां षष्ठो वादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 6 — Refutation of the Thesis That Sacrifices Are Means Merely to the Desire to Know**
+
+*Vividhiṣāsādhanatvabhaṅgavādaḥ, ṣaṣṭhaḥ*
+
+**Translation**
+
+> दृष्टानुश्रविकार्थजातविमुखान् पुंसोऽधिकृत्य श्रुतौ
+> यज्ञादिर्यदुपास्तिसाधनतया साक्षाद्विधिं प्राप्नुते ।
+> लीलाभोगविभूतियुग्मभरितस्वात्मप्रदानोन्मुखः
+> श्रीमानस्तु स मे समस्तदुरितोत्ताराय नारायणः ॥
+
+May Śrīman Nārāyaṇa deliver me from every evil. He is ready to bestow Himself, endowed with the twofold splendour of His divine play and enjoyment; scripture directly enjoins sacrifice and the like as means to meditation on Him for persons who have turned away from objects of enjoyment known through experience and scriptural report.
+
+It is contended that in the scriptural passage
+
+> तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन ।
+
+“Brāhmaṇas desire to know Him through recitation of the Veda, sacrifice, gifts, and austerity without destroying the body,”
+
+sacrifice and the other acts are prescribed as means to the **desire to know** (*vividhiṣā*), not as means to knowledge (*vedana*) itself. The opponent gives two reasons: knowledge could not be so produced in the nature of things, and the scriptural wording itself says “they **desire to know**,” not “they know.”
+
+We reply: what exactly is the alleged contradiction with the nature of things? Is it (1) that knowledge cannot be caused by sacrifices and similar acts; (2) that these acts are opposed to quietude and the other auxiliaries of knowledge; (3) that they procure the familiar three human purposes and thus oppose liberation, which is the fruit of knowledge of reality; (4) that acts prescribed as obligations of a life-stage cannot also serve as auxiliaries to knowledge without confusing what is obligatory and what is occasional; or (5) some further objection?
+
+The first possibility is unsound. On what evidence is the inability to produce knowledge established? Is it that knowledge has arisen **without** sacrifice and the like, or that it has **failed** to arise even when they have been performed? The first is not proved: there is no established case, ancient or recent, of an eligible aspirant gaining this knowledge without the performance of the relevant purificatory duties. The second proves nothing, for an effect arises from the **complete collection of causes**, not from one cause in isolation. In many instances some defect may be present in the performance, the agent or another necessary auxiliary.
+
+Otherwise how would you trust a rite such as the *citrā* that is said to bring a particular animal or another prescribed fruit? “Because scripture enjoins it as a means to that result,” you say. If scripture enjoins acts here as means to knowledge, trust it in the same way. If you are unwilling to trust scripture concerning the production of knowledge, you could not securely accept that it enjoins those acts as means to the desire for knowledge either, since both causal relationships are learned from scripture. Nor should you revive the Cārvāka suggestion that an outcome may or may not follow whether someone acts or does not act. Instances of non-occurrence despite the presence of one cause would threaten your interpretation equally.
+
+This also answers the assertion that knowledge, whether a cognition produced by a sentence or a connected series of remembrances produced by impressions, has no need of action. A desire too arises dependent upon cognition of what is favourable to its subject: one might equally ask how it could need action. If the answer is that ritual action purifies the inner organ (*antaḥkaraṇa*), precisely the same answer supports its role in producing knowledge. Why forget the principle, attested by competent thinkers, that where the same defect occurs on both sides neither can use it as a special objection?
+
+Moreover you ignore scriptural and traditional assertions such as:
+
+> कषाये कर्मभिः पक्के ततो ज्ञानं प्रवर्तते ।
+
+“When impurities have been ripened [and exhausted] through actions, knowledge then arises.” [Mahābhārata, Śāntiparvan, as cited in the supplied text.]
+
+The second option also fails. Quietude and similar virtues govern actions that are not enjoined, or those that are prohibited; they do not compete with the duties prescribed as auxiliaries to knowledge. Of the enjoined duties, scripture and tradition say:
+
+> धर्मेण पापमपनुदति ।
+
+“By dharma one drives away evil.”
+
+> कषायपक्तिः कर्माणि ज्ञानं तु परमागतिः ।
+
+“Actions ripen away the impurities, but knowledge is the supreme end.”
+
+These support the assistance that action gives to knowledge, not a rivalry between quietude and action.
+
+The third option is invalid too. Where one acts without a desire for their ordinary fruits, the pursuit of the three familiar human aims does not arise. Even a rite such as the *Jyotiṣṭoma*, capable of producing different fruits under different circumstances, must be understood by everyone as having its effect fixed through the particular intention with which it is performed.
+
+For the same reason the fourth objection fails. An act may be assigned a place as an obligatory duty and also as an auxiliary to knowledge, without any unacceptable conjunction of an obligatory and a contingent prescription, because the respective *assignments* (*viniyoga*) are different.
+
+All of this is explicitly expressed in the *Brahmasūtras*:
+
+> सर्वापेक्षा च यज्ञादिश्रुतेरश्वत् ।
+
+“[Knowledge] depends on all [the prescribed auxiliaries], because scripture speaks of sacrifice and the rest, as [in the analogy of] the horse.” [Brahmasūtra 3.4.26, as cited.]
+
+> शमदमाद्युपेतः स्यात्तथाऽपि तु तद्विधेः तदङ्गतया तेषामप्यवश्यानुष्ठेयत्वात् ।
+
+“One should possess tranquillity, control and the other disciplines; nevertheless they too must be practised as its auxiliaries because that is enjoined.” [The supplied text cites Brahmasūtra 3.4.27 with an expanded explanation; the whole wording should not be mistaken for a critically verified sūtra text.]
+
+> विहितत्वाच्चाश्रमकर्मापि ।
+
+“Obligatory duties of one's stage of life also [serve the purpose], because they are enjoined.” [3.4.32, as cited.]
+
+> सहकारित्वेन च ।
+
+“And because they are auxiliary.” [3.4.33, as cited.]
+
+> अग्निहोत्रादि तु तत्कार्यायैव तद्दर्शनात् ।
+
+“But the Agnihotra and the like are directed precisely to that purpose, because scripture shows this.” [Citation numbering retained from the supplied transcript; the precise sūtra locus requires verification.]
+
+As for your careful inspection of the word **“desire to know,”** it is a very superficial inspection. You have neglected parallel scriptural expressions:
+
+> सोऽन्वेष्टव्यः, स विजिज्ञासितव्यः ।
+
+“He is to be sought; He is to be desired to be known.”
+
+> तद्विजिज्ञासितव्यम् ।
+
+“That is to be desired to be known.”
+
+> श्रोतव्यो मन्तव्यो निदिध्यासितव्यः ।
+
+“He is to be heard about, reflected upon, and steadily meditated upon.”
+
+You do not yourself interpret the verbal form bearing the desiderative ending in such passages as an independent injunction merely to **wish** to do something. Rather, the desire is already intelligible from the injunction concerning the means of a human purpose, and the expression states or repeats it. The injunctions to meditate and the like explain how the intended action should be undertaken.
+
+**Opponent:** Although a desiderative is verbally prominent, we take the primary meaning of the verbal root to be more important because desire naturally concerns the thing desired. Thus the utterance effectively enjoins knowledge, not desire.
+
+**Reply:** Then you should interpret the present passage, too, as concerning knowledge, because it has the same purport as the many scriptural and traditional affirmations:
+
+> क्रियावानेष ब्रह्मविदां वरिष्ठः ।
+
+“The one endowed with activity is the foremost of knowers of Brahman.”
+
+> कर्मणैव हि संसिद्धिम् ।
+
+“Through action alone, indeed, [they attained] perfection.” [Bhagavadgītā 3.20, cited in part.]
+
+> कषाये कर्मभिः पक्वे ततो ज्ञानं प्रवर्तते ।
+
+“When impurities have been ripened by actions, knowledge arises thereafter.”
+
+In ordinary speech too the instrument is commonly connected with what the underlying verb expresses, as in “He wishes to kill with a sword,” or “He wishes to go with a horse.” One understands the sword and horse as instruments of killing and going, rather than as instruments that directly produce the wishes.
+
+**Opponent:** In those examples a sword or a horse cannot actually generate the **desire** to kill or go; causal concomitance establishes their connection with killing and going. Hence one has no choice but to connect the instrument with the underlying root. The present case is different: rites purify the inner instrument and increase the preponderance of *sattva*, making them equally capable of assisting both knowledge and the desire for knowledge.
+
+**Reply:** We have already shown that the sentence's intended subject is not desire in isolation. Furthermore the alleged special connection of ritual action with desire is itself impossible for the following reason. The person qualified to perform the sacrifices as one who **wishes to wish to know**—does he already wish to know at that moment, or does he not?
+
+If he does, his desire for knowledge is already present. It is not something still to be produced by the sacrifice. The account becomes circular: a desire to know must already arise before the desire for that desire; that second desire then leads to actions supposed to generate the very desire with which the sequence began. Depending upon which of these stages is included or omitted, the same argument produces self-dependence or reciprocal dependence.
+
+If he does **not** wish for knowledge, the supposed desire to desire knowledge is likewise absent, since it has knowledge as its object. One wishes to possess a desire for knowledge only by considering that desire an instrument to knowledge, and knowledge in turn a means to liberation or another desired end.
+
+**Opponent:** There is first a weak desire, meaning a mere inclination toward knowledge. What is then produced is a strong desire sufficient to produce action.
+
+**Reply:** If this intensified desire has not arisen, the old difficulty returns; if it has arisen, it cannot be what remains to be produced. No one who does not desire knowledge with appropriate force will independently desire the stronger desire or endure the hardships involved in performing its means.
+
+It is sometimes argued that medicines are prescribed to **create hunger or thirst**. Does that not show that an action may produce a desire? No. A person desires food or drink from a general understanding that it is agreeable, but his current illness obstructs the ability to take nourishment. Medicine is directed at removing that temporary obstacle, not at producing the elementary nature of the desire itself. If you accept the same explanation for sacrifice, conceding that knowledge is generally desired but impurity due to *rajas* and *tamas* temporarily obstructs it, then you have already abandoned the special theory that scripture enjoins sacrifice **to produce desire**. You have instead assigned the sacrifice the subsidiary work of purifying the inner organ.
+
+**Opponent:** That is no contradiction, for the purification is an intermediate operation.
+
+**Reply:** Then admit that it is likewise an instrument to knowledge, since any purification preceding and promoting knowledge can serve as an intermediate operation toward that knowledge itself. This agrees with the statements:
+
+> क्रियावानेष ब्रह्मविदां वरिष्ठः ।
+
+“The one engaged in activity is the foremost of Brahman-knowers.”
+
+> कषाये कर्मभिः पक्वे ततो ज्ञानं प्रवर्तते ।
+
+“Knowledge arises when the impurities have matured through action.”
+
+> पुण्यं प्रज्ञां वर्धयति क्रियमाणं पुनःपुनः ।
+
+“Meritorious action, performed again and again, increases insight.”
+
+Therefore ritual actions are indeed means to knowledge.
+
+**Objection from the doctrine that acts are means to devotion**
+
+**Opponent:** The difficulty you raise about sacrifice as a means to the desire to know would equally trouble your own claim that it is a means to **devotion** (*bhakti*). Does a person who already has devotion to the Lord wish for devotion? If he does, devotion is already established and cannot still be produced. If he lacks devotion, why would he seek it at all? And if you distinguish stages of devotion, the same difficulty remains.
+
+**Reply:** Not so. Devotion is a special kind of knowledge characterized by love (*prīti*). Love admits degrees. Even writers on worldly attachment recognize that love can grow through the character of the beloved, repeated contemplation, medicines and other conditions. The relevant question is merely whether a person could desire such an increase.
+
+If reliable evidence establishes a further fruit from a degree of love beyond the love already attained, the person can quite naturally desire that higher degree. Desiring an increase does not imply that the increased degree already exists. The same is true of knowledge: having acquired a general understanding, one can undertake further effort for a particular understanding. Otherwise the very possibility of a desire to know in ordinary life would be abolished.
+
+**Opponent:** Then grant the same possibility of increasing the desire to know!
+
+**Reply:** Not in the sense you require. Desire for **a particular knowledge** arises as soon as that particular end is represented as desired; one cannot coherently say that a person first wants merely to know in general and only afterward independently wants to know the specified thing, while taking the first wish to be the exact object of a second wish. A new species of desire, independent of its particular desired object, does not arise simply from an intensity difference.
+
+Devotion, by contrast, increases in its experienced character because progressively richer features of the beloved object are manifested and enjoyed. Thus degrees of love are intelligible. If you propose that the desire to know also increases on account of increasingly specific features of its object, you must first admit a desire for the knowledge of **that specifically characterized object**. And once such a desire for knowledge is already present, it cannot itself be the desired effect of the actions supposedly performed to produce it.
+
+Therefore sacrifice and the other rites are **not** enjoined as means merely to the desire to know.
+
+This is the purport of the *Śrībhāṣya* statement:
+
+> एवंरूपायाः ध्रुवानुस्मृतेः साधनानि यज्ञादीनि कर्माणि ।
+
+“Sacrifices and the other actions are means to continuous remembrance of this kind,”
+
+followed by its reference to the sūtra beginning:
+
+> यज्ञादिश्रुतेरश्वत् ।
+
+“Because of the scriptural mention of sacrifice and the rest, as [in the analogy of] the horse.”
+
+*Here ends the sixth discussion, the refutation of the doctrine that the acts are means only to the desire to know, in the Śatadūṣaṇī of Śrī Veṅkaṭanātha.*
+
+**Explanation of Vāda 6 in straightforward terms**
+
+A scriptural passage says people seek Brahman “through Vedic recitation, sacrifice, gifts and austerity.” Does this mean the rites produce the **desire to know**, or do they help bring about the **knowledge or sustained contemplation** itself?
+
+The opposing position emphasizes that the text uses a form meaning “desire to know.” Deśika replies that ordinary and scriptural idiom often connects an instrument with the **underlying action**: a sword is an instrument for cutting or killing, not a machine for generating the wish to cut or kill. Equally, sacrifice can be an instrument to knowledge through purification of the mind.
+
+He then addresses practical objections. A rite does not fail to contribute merely because knowledge does not arise immediately after one particular performance. A result depends on all the necessary conditions. Tranquillity is not an objection to duty performed without attachment to worldly results; rather, those duties and tranquillity can cooperate. The same rite can have different subsidiary functions under different prescriptions.
+
+The most distinctive part is the attack on **wanting to want**. If you already want to know Brahman, no rite is needed simply to manufacture that desire. If you do not want to know, why would you spend effort obtaining the desire to know? Deśika distinguishes this from wanting **more devotion**: love and sustained contemplation can have genuine degrees, so one may reasonably seek a greater degree of something one already values. The chapter ends by defending sacrificial duties as aids to the growth of meditative knowledge, not merely aids to producing an initial wish for it.
+
+**Editorial note**
+
+Some quoted sūtra texts in the supplied transcript run together with a commentator's explanation, and several chapter or verse numbers are inconsistent. I have marked the composite wording and avoided claiming that the citations have been independently critically verified.
+
+---
+
+---
+
+---
+</details>
+
+</details>

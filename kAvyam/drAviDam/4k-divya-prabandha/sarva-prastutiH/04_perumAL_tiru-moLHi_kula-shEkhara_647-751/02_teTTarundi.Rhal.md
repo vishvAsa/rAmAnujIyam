@@ -224,6 +224,96 @@ When asked “How many such people would you like to see?” AzhwAr says
 We will take up the 2nd pAsuram in the next article.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தேட்டரும் திறல் தேனினைத் தென்னரங்கனைத், திருமாதுவாழ்  
+வாட்டமில் வனமாலை மார்வனை வாழ்த்தி மால்கொள் சிந்தையராய் ஆட்டமேவி யலந்தழைத்து அயர்வெய்தும் மெய்யடியார்கள் தம் ஈட்டங் கண்டிடக் கூறுமேல் அது காணும் கண்பயனாவதே.
+
+**IAST Transliteration**
+
+tēṭṭarum tiṟal tēṉiṉait teṉṉaraṅkaṉait, tirumātuvāḻ  
+vāṭṭamil vaṉamālai mārvaṉai vāḻtti mālkoḷ cintaiyarāy āṭṭamēvi yalantaḻaittu ayarveytum meyyaṭiyārkaḷ tam īṭṭaṅ kaṇṭiṭak kūṟumēl atu kāṇum kaṇpayaṉāvatē.
+
+**English Translation of the Pāsuram**
+
+If it should be granted that I behold the gathered company of the true servants who bless and praise the honey-sweet Lord of beautiful southern Araṅgam — honey whose strengthening power is beyond investigation — the Lord whose chest, where the Divine Lady dwells, bears the never-fading Vanamālā; who, their minds seized by love, give themselves to dancing, wander in ecstasy, cry out his sacred names, and finally lose ordinary consciousness — then that sight alone would indeed be the very purpose for which eyes exist.
+
+**English Translation of the Commentary**
+
+“Difficult to investigate” qualifies the strength: the Lord is like honey, and this honey gives the strength required for divine experience and *kaiṅkarya*; the power produced by it is itself difficult even to measure. He is the Lord who dwells in beautiful southern Araṅgam, whose sacred chest is the joyous residence of Periya Pirāṭṭi and bears the Vanamālā that never fades. The true devotees sing *pallāṇḍu* for him, their minds become possessed by loving infatuation, they plunge into dancing, wander bewildered by bliss, call him aloud by many sacred names, and finally become oblivious to themselves. If one receives the fortune of seeing such an assembly, seeing *them* is the true fruit of possessing eyes.
+
+The Āḻvār reflects: “At first I prayed, ‘When will my eyes see the dark gem, the tender Lord?’ But I have now reached a conclusion higher than that: the greater delight is to see and rejoice in the assembly of his servants.” The cause of love for the Bhāgavatas is precisely their *bhāgavata-tva*, their being devotees of Bhagavān. What constitutes that? They experience the Lord of Śrīraṅgam and the great Goddess who shines upon his chest with the Vanamālā as one drinks delicious honey; they sing benedictions for *his* sake without asking for any private reward; love-filled meditation overwhelms them and makes them dance; in the confusion of bliss their voices choke as they cry out to him to make himself theirs; and they lose ordinary self-awareness.
+
+“Strength-giving honey difficult to investigate”: honey is said to possess the power to impart strength. The strength received from this divine honey is beyond investigation. Prahlāda’s father attempted in many ways to destroy him, yet could not harm him in the least. Why? Because Prahlāda was immersed in the experience of the Lord, established in the delight of remembrance. The transcript cites the following, in a somewhat corrupt form:
+
+**Cited Sanskrit (transcript reading)**
+
+न विवादात्मलो गात्रं तत् स्मृत्याह्लाद संस्थितः
+
+**IAST**
+
+na vivādātmalō gātraṃ tat-smṛty-āhlāda-saṃsthitaḥ.
+
+**Translation in Context**
+
+“His very body remained unharmed, because he was established in the delight produced by remembrance of Him.”
+
+That divine experience imparted extraordinary strength even to his body.
+
+Some instead take “difficult to seek/find” as an adjective of the Lord himself: “the Lord who cannot easily be found by searching.” Since, however, there is no separate accusative ending between the expressions, the present commentary prefers to construe the phrase with “strength.” The Veda itself describes the Lord through the imagery of honey. The transcript recalls expressions such as “Brahman is honey to me; may it be honey to me,” and the Chāndogya statement:
+
+**Cited Sanskrit**
+
+आदित्यो वा देवमधु।
+
+**IAST**
+
+ādityo vā deva-madhu.
+
+**Translation**
+
+“The sun is indeed the honey of the gods.”
+
+In the Chāndogya context the sun itself is contemplated as honey; whether the word Āditya there ultimately denotes Bhagavān as the indwelling ruler of the sun is a separate question.
+
+One should not interpret “difficult to seek” to mean, “He is not properly experienced if we seek him; only when he comes seeking us without any effort from our side is experience abundant.” If that were true, no one need undertake the exertion of bhakti-yoga, and the scriptural injunctions concerning both bhakti and prapatti would become pointless. Even this Āḻvār’s strenuous longing to go and see Śrīraṅgam would be meaningless.
+
+Nor is it consistent with the sources to say that Vasudeva lost the opportunity to enjoy Kṛṣṇa’s childhood merely because he exerted himself, whereas Nanda, supposedly making no effort, was spontaneously favored by Bhagavān. Each received the degree of divine experience corresponding to effort and merit accumulated in prior births. Later, in youth, the direct experience passed from Nanda to Vasudeva. If absence of effort were superior, why did the Lord leave Nanda and approach Vasudeva? The Āḻvār himself later calls Devakī “divine Devakī.” The Veda, like the Gītā, teaches that the Lord looks graciously upon one who knows him, and that one who receives such grace is blessed. Yet the individual’s knowing alone is not sufficient; the Lord, the already-established means (*siddhopāya*), remains the principal means.
+
+**Cited Sanskrit — Bhagavad Gītā 7.17**
+
+प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः।
+
+**IAST**
+
+priyo hi jñānino ’tyartham ahaṃ sa ca mama priyaḥ.
+
+**Translation**
+
+“For I am exceedingly dear to the person of knowledge, and that person is dear to me.”
+
+“Vanamālā”: some explain *vanam* as “beautiful,” hence “beautiful garland.” A lexicon gives the term as the name of a particular garland:
+
+**Cited Sanskrit**
+
+आपादपद्मं या माला वनमालेति सा मता।
+
+**IAST**
+
+āpāda-padmaṃ yā mālā vanamāleti sā matā.
+
+**Translation**
+
+“The garland that extends down to the lotus-feet is known as the Vanamālā.”
+
+One might object that *vanamālā* is a Sanskrit compound, so Tamil *vanam* cannot simply be glossed “beautiful.” Yet in commentary on the Kena Upaniṣad, *vanam* is explained through *vananīyam*, “that which is worthy of being desired or adored,” so the sense “a desirable/beautiful garland” remains possible. Another view is that *Vanamālā* is the proper name of one specific garland of the Lord; an ordinary person does not acquire the title merely by wearing a garland hanging to the feet.
+
+“Wandering and crying out”: the reading *alantu* accords with the earlier commentators’ gloss *alamāntu*, “wandering in bewilderment.” Some read *alarntu* and explain it as “with mouth opened wide.” (1)
+</details>
 </details>
 ## ०२ तोडुलामलर् मङ्गैतोळिणै
 
@@ -409,6 +499,54 @@ SrI vaishNavas, the followers of emperumAn, keep recalling the amazing activitie
 
 We will next take up the 3rd pAsuram.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தோடுலா மலர் மங்கை தோளிணை தோய்ந்ததும் சுடர் வாளியால்  
+நீடுமாமரம் செற்றதும் நிரை மேய்த்ததும் இவையே நினைந்து ஆடிப்பாடி யரங்கவோ! என்றழைக்குந் தொண்டர் அடிப்பொடி  
+ஆடநாம் பெறில், கங்கை நீர் குடைந்தாடும் வேட்கை யென்னாவதே.
+
+**IAST Transliteration**
+
+tōṭulā malar maṅkai tōḷiṇai tōyntatum cuṭar vāḷiyāl  
+nīṭumāmaram ceṟṟatum nirai mēyttatum ivaiyē niṉaintu āṭippāṭi yaraṅkavō! eṉṟaḻaikkun toṇṭar aṭippoṭi  
+āṭanām peṟil, kaṅkai nīr kuṭaintāṭum vēṭkai yeṉṉāvatē.
+
+**English Translation of the Pāsuram**
+
+If we gain the fortune of bathing and rolling in the dust beneath the feet of those servants who, remembering only these deeds — his embracing the twin shoulders of the Divine Maiden born from the many-petalled lotus, his felling the tall, massive trees with one radiant arrow, and his herding the cattle — dance and sing and cry, “O Araṅga! O!” then what possible desire could remain in us to plunge and bathe in the waters of the Gaṅgā?
+
+**English Translation of the Commentary**
+
+When the Lord’s love toward those who seek refuge was displayed, Pirāṭṭi delighted in it and embraced him. The Rāmāyaṇa says:
+
+**Cited Sanskrit**
+
+तं दृष्ट्वा शत्रुहन्तारं महर्षीणां सुखावहम्।  
+बभूव हृष्टा वैदेही भर्तारं परिषस्वजे॥
+
+**IAST**
+
+taṃ dṛṣṭvā śatruhantāraṃ maharṣīṇāṃ sukhāvaham |  
+babhūva hṛṣṭā vaidehī bhartāraṃ pariṣasvaje ||
+
+**Translation**
+
+“Seeing him, the destroyer of enemies and bringer of happiness to the great sages, Vaidehī became delighted and embraced her husband.”
+
+When she embraced him in appreciation of his love for the refuge-seekers, he too embraced both her shoulders and felt, “Now I possess my all.” The phrase about embracing the shoulders of the lotus-maiden may also allude to the churning of the Milk Ocean, when he obtained Pirāṭṭi and embraced her.
+
+To dispel the distrust of Sugrīva, who had sought refuge in him, Rāma took an arrow capable of splitting mountain and earth and with a single shot pierced and felled the seven mighty *sāla* trees. Yet, leaving even these great acts aside, it is especially astonishing that one who was not by birth an ordinary cowherd willingly undertook to herd cattle. The Lord who gained majesty by union with Periya Pirāṭṭi, out of love for the cowherd women who approached him, also loved the cowherds and their cattle, took up the herding staff, followed them into the forest, grazed them, and delighted in doing so.
+
+The devotees contemplate all this and cry out, “O Araṅga! O, what a wonder! What love Raṅgan has for those who seek him!” If one can roll and rise covered in the dust of the feet of such servants, the benefit exceeds even bathing in the Gaṅgā. Among forms of bathing, full immersion is regarded as especially excellent. Being covered by the dust raised by cows is itself called *vāyavya-snāna*, an “air-bath.” How much more impossible is it to finish describing the greatness of the dust of the feet of devotees of the Cowherd-King!
+
+The Gaṅgā arose from Raṅgan’s sacred foot and washes away external and internal impurity through immersion. Yet superior to bathing in that water is bathing in the apparent “dirt” that is the dust clinging to the feet of his devotees. “To bathe in the dust” may mean rolling on the ground where they stand, or being covered by the dust that rises from the crowd of devotees as they dance, sing, and move about.
+
+The pronoun “we” is significant. Bathing in the Gaṅgā removes the sin of the one who bathes. Bathing in this foot-dust benefits even those connected with the person who bathes in it. Why, then, should we who possess here an effortless, immediate, safe, and extraordinary means of benefit think longingly of the distant Gaṅgā? (2)
 </details>
 </details>
 ## ०३ एऱडर् त्तदु
@@ -599,6 +737,38 @@ The followers of emperumAn, while being in the divine courtyard inside SrI ranga
 
 We will take up the 4th pAsuram, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஏறடர்த்ததும் ஏனமாய் நிலம் கீண்டதும், முன் இராமனாய்  
+மாறடர்த்ததும் மண்ணளந்ததும் சொல்லிப்பாடி, வண் பொன்னிப்பேர் ஆறு போல் வரும் கண்ணநீர் கொண்டு அரங்கன் கோயில் திரு முற்றம்  
+சேறு செய் தொண்டர் சேவடிச் செழுஞ்சேறு என் சென்னிக் கணிவனே.
+
+**IAST Transliteration**
+
+ēṟaṭarttatum ēṉamāy nilam kīṇṭatum, muṉ irāmaṉāy  
+māṟaṭarttatum maṇṇaḷantatum collippāṭi, vaṇ poṉṉippēr āṟu pōl varum kaṇṇanīr koṇṭu araṅkaṉ kōyil tiru muṟṟam  
+cēṟu cey toṇṭar cēvaṭic ceḻuñcēṟu eṉ ceṉṉik kaṇivaṉē.
+
+**English Translation of the Pāsuram**
+
+I shall make the rich mud from the red feet of the servants my ornament upon the head — those servants who sing of his crushing the bulls, of his becoming the Boar and raising the earth, of his formerly becoming Rāma and crushing his enemies, and of his measuring the worlds, and whose tears flow like the mighty and generous river Ponni until they turn the sacred courtyard of Raṅgan’s temple into mud.
+
+**English Translation of the Commentary**
+
+In the previous pāsuram the Āḻvār declared that bathing in the devotees’ foot-dust is superior to plunging into the Gaṅgā. Here he says that, among the ornaments placed upon the forehead after bathing, the finest is the mud made in Raṅgan’s sacred courtyard by the flood of tears that pours forth from the devotees’ devotion. It is fit to be worn even in the center of the *tirumaṇ-kāppu* upon the forehead.
+
+The acts recalled are these: as Varāha, the Lord raised the earth upon his tusk; as Trivikrama, he measured the worlds; as Rāma, the emperor’s son, he crushed hostile enemies; as Kṛṣṇa, for Nappinnai’s sake, he subdued the seven fierce bulls. The devotees recite these deeds in song.
+
+“Like the great river Ponni”: the Kāverī flows encircling Araṅgam; the tears are so abundant that it appears as if that very river has entered the temple courtyard. Nor is the comparison to the Kāverī at a time of small flow, but to the mighty rainy-season flood. Thus the expression indicates both the countless multitude of devotees and the extraordinary abundance of tears streaming from their eyes.
+
+“Courtyard” indicates the open, unpaved ground, where there is no shortage of dust and earth. It may also be understood as earth gathered through the sacred service of sweeping and cleaning the precinct. “I shall make it an ornament for my head” is also interpreted dramatically: “I shall cast away my royal crown and make this mud my true head-ornament.”
+
+In the preceding pāsuram Kṛṣṇa’s avatāra was mentioned last because, chronologically among the avatāras referred to there, it came later. But because Kulacēkara repeatedly contemplates the Kṛṣṇa manifestation and gives it special prominence, he begins with it here. (3)
 </details>
 </details>
 ## ०४ तोय् त्तण्
@@ -804,6 +974,52 @@ During his incarnation as krishNa, emperumAn had simultaneously eaten cooled and
 **Eththi vAzhththum** – my mind will praise these SrI vaishNavas thinking “These SrI vaishNavas are involved with the amazing activities of emperumAn”. It will pray that this engagement with emperumAn continues forever.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தோய்த்த தண் தயிர் வெண்ணெய் பாலுடனுண்டலும் உடன்றாய்ச்சி கண்டு  
+ஆர்த்த தோளுடை எம்பிரான் என்னரங்கனுக் கடியார்களாய்  
+நாத்தழும்பெழ நாரணாவென்றழைத்து மெய் தழும்பத் தொழுதேத்தி இன்புறுந் தொண்டர் சேவடி யேத்தி வாழ்த்து மென் நெஞ்சமே.
+
+**IAST Transliteration**
+
+tōytta taṇ tayir veṇṇey pāluṭaṉuṇṭalum uṭaṉṟāycci kaṇṭu  
+ārtta tōḷuṭai empirāṉ eṉṉaraṅkaṉuk kaṭiyārkaḷāy  
+nāttaḻumpeḻa nāraṇāveṉṟaḻaittu mey taḻumpat toḻutētti iṉpuṟun toṇṭar cēvaṭi yētti vāḻttu meṉ neñcamē.
+
+**English Translation of the Pāsuram**
+
+My heart will praise and bless the red feet of those servants who belong to my Raṅgan — our benefactor whose shoulders were bound when the cowherd mother saw him, became angry, and tied him after he had eaten the well-set cool curd together with butter and milk — servants who cry “Nārāyaṇa!” until calluses form upon their tongues, prostrate and worship until marks form upon their bodies, praise him, and rejoice.
+
+**English Translation of the Commentary**
+
+The child Kṛṣṇa watched for the moment when the curd had properly set. Climbing with the help of his companions and reaching the pots hung high on the *uṟi*, he brought them down upon his shoulders, ate the curd so that none remained to become butter, then ate the butter too, and even drank the milk from which curd and butter would otherwise be produced, leaving the vessels empty. A cowherd woman — Yaśodā — saw him, became greatly agitated and angry, and tightly bound his shoulders.
+
+But was she merely some ordinary cowherd woman? Was she not in truth his mother? Indeed, does this transcendent Lord really have a mother in the ordinary sense at all? Yet he remained so submissive, as though instructing all people that devotion toward one’s mother is obligatory and that, when one has committed an offense, one ought to accept correction. At one time, as the famous episode says, he was bound around waist and body and fastened to the mortar. Here the memory is of his shoulders being bound together while he stood upon the mortar he had climbed in order to reach the hanging pots.
+
+The devotees become overwhelmed by the thought:
+
+**Cited Tamil**
+
+எத்திறம் உரலினோடிணைந் திருந்தேங்கிய எளிவே
+
+**IAST**
+
+ettiṟam uraliṉōṭiṇaintiruntēṅkiya eḷivē.
+
+**Translation**
+
+“What astonishing simplicity and accessibility — that he remained bound together with the mortar!”
+
+Becoming servants through contemplation of such *saulabhya*, they serve the Lord with all three instruments — mind, speech, and body. The Āḻvār says that his heart desires nothing more than to praise and bless such devotees.
+
+“Empirān,” “our Lord/benefactor,” is plural in reference because the sweetness of the Lord whose shoulders were bound was experienced by the devotees of that earlier time as well as by us. “My Raṅgan” is singularly possessive because the Āḻvār himself, here and now, experiences that same accessible Lord in the form of Raṅgan.
+
+“Prostrating until the body is callused”: just as they utter the name Nārāyaṇa again and again until the tongue itself becomes thickened, the phrase makes visible that they prostrate repeatedly, again and again. Whether such repeated prostration, exceeding an apparent minimal ritual requirement, arises from bare overflowing devotion or from devotion united with scripturally regulated reverence is a matter the sensitive reader should examine with discrimination. There is no need to expand that question further here. (4)
+</details>
 </details>
 ## ०५ पॊय् शिलैक्कूरलेऱ्ऱॆरुत्त
 
@@ -982,6 +1198,50 @@ emperumAn, during his incarnation as krishNa, destroyed seven bulls, which were 
 
 We will take up the 6th pAsuram, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+In the earlier verses the Āḻvār directed all three instruments toward the Bhāgavatas: first bodily action, then speech. He now contemplates the mind itself being used in their service.
+
+**Tamil Mūlam**
+
+பொய்சிலைக் குரலேற்றெருத்தமிறுத்துப் போரர வீர்த்தகோன்  
+செய்சிலைச் சுடர் சூழொளித் திண்ண மாமதிள் தென்னரங்கனாம் மெய்சிலைக் கருமேகமொன்று தம் நெஞ்சில் நின்று திகழப் போய் மெய்சிலிர்ப்பவர் தம்மையே நினைந்து என் மனம் மெய் சிலிர்க்குமே.
+
+**IAST Transliteration**
+
+poycilaik kuralēṟṟeruttamiṟuttup pōrara vīrttakōṉ  
+ceycilaic cuṭar cūḻoḷit tiṇṇa māmatiḷ teṉṉaraṅkaṉām meycilaik karumēkamoṉṟu tam neñcil niṉṟu tikaḻap pōy meycilirppavar tammaiyē niṉaintu eṉ maṉam mey cilirkkumē.
+
+**English Translation of the Pāsuram**
+
+My mind truly thrills when I think only of those whose bodies thrill as, for a long time, there shines established within their hearts that one true dark cloud — southern Araṅgan, encircled by the radiance of massive, firm, beautifully constructed walls — the sovereign who broke the necks of the bellowing, mountain-like false bulls that were really demons, and who drove away the battle-serpent Kāliya.
+
+**English Translation of the Commentary**
+
+The “false bulls” were not genuine bulls but demons wearing bull-forms; they were mountain-like and came bellowing. Kṛṣṇa broke their necks. He also removed from the pool the serpent Kāliya, who had advanced for battle. The Lord now appears as southern Araṅgan, surrounded by great, solid walls built of finished stone and radiant with natural and reflected light. He is a true dark cloud bearing a bow upon his body; devotees fix this form in the heart, remain immersed in it for a long time, and their bodies erupt in horripilation. The Āḻvār meditates upon those devotees in the same manner that they meditate upon Raṅgan, and his *mind itself* thrills with joy.
+
+Several grammatical constructions are possible. “Mountain-like voice” may be joined as “the bulls whose angry bellowing was thunderous.” *Cey-cilai* may mean “made of stone.” “Radiance surrounded by rays” may be divided as “radiant light,” with “surrounded” joined upward to “walls surrounded [by…].” Another reading is “surrounded by radiant light.” *Cuṭar* can denote the sun, yielding the sense that the walls rise so high that sun and moon seem to circle around them. Or the phrase may mean “possessing a surrounding radiance like the brilliance of red stones.”
+
+“True bow/cloud”: one need not treat “cloud” and “bow” as two wholly separate objects, for a rainbow is a portion of cloud colored by the rays of the sun. The Lord’s dark form, upon which shine lotus-like limbs, the yellow garment, and red-hued Pirāṭṭi, is therefore likened to a dark cloud carrying a true bow. He is also a cloud because he rains down whatever those who approach him desire.
+
+“My mind truly thrills”: ordinarily one says that the body thrills because its hairs stand on end. One should not object, “Can a mind have horripilation?” The word “truly” emphasizes that the mind too genuinely experiences a corresponding expansion and delight. In our Siddhānta the mind is treated as possessing parts or extension; as the Upaniṣadic statement says:
+
+**Cited Sanskrit**
+
+अन्नमयं हि सोम्य मनः।
+
+**IAST**
+
+annamayaṃ hi somya manaḥ.
+
+**Translation**
+
+“Dear one, the mind is indeed formed from food.”
+
+Thus the mind can contract and expand. Here “thrilling” means rejoicing and blossoming. Periyavāccāṉ Piḷḷai’s striking explanation should be read without distortion: “The condition that overtakes their bodies overtakes my heart.” That is, what ordinarily affects a tangible, contact-bearing substance is here said to affect the incorporeal inner instrument. (5)
 </details>
 </details>
 ## ०६ आदियन्तमनन्तमऱ् पुतमान
@@ -1193,6 +1453,56 @@ Thus far, through the first four terms, emperumAn has been explained as the lord
 We will take up the 7th pAsuram of this decad, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Even if one cannot go to Araṅgam and prostrate before the devotees there, it is enough to see the devotees as they travel everywhere and to love them wherever one happens to be. Declaring that this alone is what he desires in birth after birth, the Āḻvār clearly reveals the settled disposition of his own heart.
+
+**Tamil Mūlam**
+
+ஆதியந்த மனந்தமற்புத மான வானவர் தம்பிரான்  
+பாதமாமலர் சூடும் பத்தியிலாத பாவிகள் உய்ந்திடத்  
+தீதில் நன்னெறி காட்டியெங்குந் திரிந்து அரங்கனெம்மானுக்கே  
+காதல்செய் தொண்டர்க்கு எப்பிறப்பிலும் காதல் செய்யும் என் நெஞ்சமே.
+
+**IAST Transliteration**
+
+ātiyanta maṉantamaṟputa māṉa vāṉavar tampirāṉ  
+pātamāmalar cūṭum pattiyilāta pāvikaḷ uyntiṭat  
+tītil naṉṉeṟi kāṭṭiyeṅkun tirintu araṅkaṉemmāṉukkē  
+kātalcey toṇṭarkku eppiṟappilum kātal ceyyum eṉ neñcamē.
+
+**English Translation of the Pāsuram**
+
+My heart will love, in every birth, the servants who love only our Lord Raṅgan — the wondrous, immeasurable reality who exists before the world and after it and is benefactor even to the Nityasūris — servants who travel everywhere, showing by teaching and practice the faultless good path, so that sinners such as us, who lack the devotion required to wear his great lotus-feet upon our heads, may be uplifted.
+
+**English Translation of the Commentary**
+
+The Lord is “beginning and end” in the sense that he exists before the manifested world and remains after it; he is infinite and immeasurable; he is a wondrous reality and the benefactor and master even of the eternal residents of the divine realm. His feet are supreme red lotuses. We, because of sin, may lack the devotion required to bear those feet upon the head. For the uplift of people such as us, his servants wander through every region, displaying the faultless Vaiṣṇava path by both instruction and personal observance. The Āḻvār’s heart therefore loves, in every possible birth, precisely those servants whose love is fixed exclusively on our Lord Raṅgan.
+
+What should those do who either do not recognize Raṅgan as the Supreme Deity, or who recognize him but do not possess such intense bhakti that they cannot live without directly going and seeing him? To remove their sin and gain true benefit, they should cultivate immeasurable love for his devotees and place themselves under their authority. Śāṇḍilya explains why the Lord causes his devotees to travel from place to place:
+
+**Cited Sanskrit**
+
+निर्धनांश्चरतो लोके वृत्त्यर्थमिह सात्त्विकान् ।  
+नावमन्येत तैर्लोकं पवित्रीकुरुते हरिः ॥  
+ये पावयन्ति धरणीं चरणैः पाञ्चकालिकाः ।  
+दर्शनात् स्पर्शनात् तेषां कृतार्थाः सर्वदेहिनः ॥ ४-८८-८९ ॥
+
+**IAST**
+
+nirdhanāṃś carato loke vṛttyartham iha sāttvikān |  
+nāvamanyeta tair lokaṃ pavitrīkurute hariḥ ||  
+ye pāvayanti dharaṇīṃ caraṇaiḥ pāñcakālikāḥ |  
+darśanāt sparśanāt teṣāṃ kṛtārthāḥ sarva-dehinaḥ || 4.88-89 ||
+
+**Translation**
+
+“One must not despise sāttvika devotees who, being without wealth, travel through the world for their livelihood. Hari uses them to purify the world. Those observers of the five daily periods sanctify the earth with their very feet; by seeing them and by contact with them, all embodied beings become fulfilled.”
+
+Thus poverty or travel does not diminish a Bhāgavata. The Lord himself sends such people through the world so that others may be sanctified by their darśana, touch, and presence. (6)
+</details>
 </details>
 ## ०७ कारिनम् पुरैमेनि
 
@@ -1386,6 +1696,36 @@ SrI ranganAthan is having a divine form, matching a group of clouds. He has whit
 We will take up the 8th pAsuram of this decad, next.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+காரினம்புரை மேனி நற்கதிர் முத்தவெண்ணகைச் செய்யவாய்  
+ஆரமார்வன் அரங்கனென்னும் அரும் பெருஞ்சுடரொன்றினைச்  
+சேரும் நெஞ்சினராகிச் சேர்ந்து கசிந்திழிந்த கண்ணீர்களால்  
+வார நிற்பவர் தாளிணைக்கொரு வாரமாகும் என் நெஞ்சமே.
+
+**IAST Transliteration**
+
+kāriṉampurai mēṉi naṟkatir muttaveṇṇakaic ceyyavāy  
+āramārvaṉ araṅkaṉeṉṉum arum peruñcuṭaroṉṟiṉaic  
+cērum neñciṉarākic cērntu kacintiḻinta kaṇṇīrkaḷāl  
+vāra niṟpavar tāḷiṇaikkoru vāramākum eṉ neñcamē.
+
+**English Translation of the Pāsuram**
+
+My heart has an incomparable attachment to the twin feet of those who, having hearts that unite themselves with that one rare and immense radiance called Raṅgan — whose body resembles a mass of rain-clouds, whose white smile shines like a row of lustrous pearls, whose mouth is red, and whose chest is adorned with necklaces — gather together, melt, and stand amid the streaming flood of tears that pours down from their eyes.
+
+**English Translation of the Commentary**
+
+The devotees fix themselves upon one divine radiance in which darkness, whiteness, and redness are wonderfully combined: the Lord’s dark cloud-like body, the white pearl-like smile, and the red sacred lips. From that contemplation a flood of blissful tears arises, and they stand immersed in it. The Āḻvār wants his own mind to remain fixed upon those devotees in exactly the same way.
+
+The earlier authorities agree that “good radiance” qualifies “pearl,” not Araṅgan: his smile is white like a row of pearls possessing excellent brilliance. “Smile” may refer metonymically to the row of teeth that is the seat of the smile; or one may join “red mouth” with “smile,” describing the red lips together with the white smile. Another interpretation is: within the good radiance of the cloud-like body, the red sacred mouth shines together with a pearl-like white smile.
+
+In “by the tears,” the instrumental ending *-āl* may be merely an expletive/metrical particle, without requiring a strong causal sense. (7)
+</details>
 </details>
 ## ०८ मालैयुऱ्ऱकडल् किडन्दवन्
 
@@ -1557,6 +1897,32 @@ emperumAn is reclining on thiruppARkadal which is throwing out waves due to its 
 
 We will take up the 9th pAsuram of this decad, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+It is understandable that a person might become overwhelmed upon entering the temple and directly beholding Tirumāl. But is it fitting for a great king to become “mad” merely on seeing certain men who themselves wander about in divine madness? The Āḻvār answers that objection.
+
+**Tamil Mūlam**
+
+மாலையுற்ற கடல் கிடந்தவன் வண்டு கிண்டு நறுந்துழாய்  
+மாலையுற்ற வரைப் பெருந் திருமார்வனை மலர்க்கண்ணனை மாலையுற்றெழுந்து ஆடிப்பாடித் திரிந்தரங்கன் எம்மானுக்கே மாலையுற்றிடுந் தொண்டர் வாழ்வுக்கு மாலையுற்றது என்னெஞ்சமே.
+
+**IAST Transliteration**
+
+mālaiyuṟṟa kaṭal kiṭantavaṉ vaṇṭu kiṇṭu naṟuntuḻāy  
+mālaiyuṟṟa varaip perun tirumārvaṉai malarkkaṇṇaṉai mālaiyuṟṟeḻuntu āṭippāṭit tirintaraṅkaṉ emmāṉukkē mālaiyuṟṟiṭun toṇṭar vāḻvukku mālaiyuṟṟatu eṉṉeñcamē.
+
+**English Translation of the Pāsuram**
+
+My heart has become passionately enamored of the life of those servants who are themselves utterly ensnared by our Lord Raṅgan — the one who reclined in the majestic Milk Ocean, whose great mountain-like sacred chest bears a fragrant tulasī garland into which bees plunge, and whose eyes are lotus-flowers — servants who, overcome by love, rise because they cannot remain seated, wander from place to place, dancing and singing, and become bound in love to Raṅgan alone.
+
+**English Translation of the Commentary**
+
+The very Lord who reclines in the Milk Ocean, difficult for devotees here to reach and see, has graciously become Periya Perumāḷ reclining at Śrīraṅgam so as to be accessible to them. He is also the one who has manifested in the many other Divya-deśas. Just as bees never leave his tulasī garland because they seek its fragrance and honey, and just as Periya Pirāṭṭi remains upon his chest declaring in effect, “I will never leave,” so the devotees become mad for the grace of his glance. They roam everywhere, singing in every manner, thinking, “Everything is our Raṅgan; he is the very one who reclined in the Milk Ocean.” The Āḻvār says: “I too have come to desire their state of life.”
+
+The repeated word *māl* carries a deliberate sequence of meanings: greatness; infatuation; a garland/noose or state of being caught; and desire. Only in the second line is *mālai* simply a noun “garland,” from Sanskrit *mālā*. “The ocean that attained *māl*” can also mean the ocean that surged into waves because of contact with the Lord — a sense derived from *māl* as intense love or agitation. “Wandering” recalls the earlier verse’s “wandering everywhere.” (8)
 </details>
 </details>
 ## ०९ मॊय् त्तु
@@ -1752,6 +2118,30 @@ The followers of emperumAn shed tears of joy, like a rainfall; they develop goos
 **maRRaiyAr muRRum piththarE** – only all those who do not become mad as a result of this devotion, are said to be mad. Those who remain calm, without such bewilderment, are said to be mad even if they are wise such as sanaka, sanandha et al \[sons of brahmA born through his mind\].
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மொய்த்துக் கண்பனி சோர மெய்கள் சிலிர்ப்ப ஏங்கியிளைத்து நின்று எய்த்துக் கும்பிடு நட்டமிட்டு எழுந்தாடிப்பாடி யிறைஞ்சி யென் அத்தனச்சன் அரங்கனுக்கு அடியார்களாகி, அவனு(ரு)க்கே பித்தராமவர் பித்தரல்லர்கள் மற்றையார் முற்றும் பித்தரே.
+
+**IAST Transliteration**
+
+moyttuk kaṇpaṉi cōra meykaḷ cilirppa ēṅkiyiḷaittu niṉṟu eyttuk kumpiṭu naṭṭamiṭṭu eḻuntāṭippāṭi yiṟaiñci yeṉ attaṉaccaṉ araṅkaṉukku aṭiyārkaḷāki, avaṉu(ru)kkē pittarāmavar pittarallarkaḷ maṟṟaiyār muṟṟum pittarē.
+
+**English Translation of the Pāsuram**
+
+Those who become servants of Raṅgan, my master and father, and are mad for him alone — their tears gather thickly and fall, their bodies thrill, they yearn and grow faint, stand exhausted and helpless, become physically weakened, perform the dance of prostration, rise, dance, sing, and bow — they are not mad at all. All the others are completely mad.
+
+**English Translation of the Commentary**
+
+The tears in their eyes gather densely and pour down; every limb erupts in horripilation. Because they do not yet see him directly they grow faint with longing and exhausted, stand motionless not knowing what to do, and their bodies themselves become weak. They perform “the dance of prostration,” bowing in the poverty and helplessness of their condition as though begging him to reveal his own form. Recovering from prostration, they rise, dance, sing, bow again, and devote themselves to service of Śrīraṅganātha, who is both the Āḻvār’s master and his father. These are the people called “mad” because they speak constantly only of him.
+
+But they are not insane in the sense of speaking whatever arises from lack of discrimination. Even Sanaka and the other sages, even Janaka and the other wise kings, if they lacked this absorption, would in the deeper sense be mad. Those who spend themselves upon worldly enjoyments, lack the discrimination to hold onto Īśvara, and chatter aimlessly about other things are the true madmen.
+
+There appears to have been a reading preferred by the commentators: “to those who have become servants.” On that reading, the devotees first become servants of Bhagavān and then become “mad” for other such servants; it thus teaches both servitude to Bhagavān and servitude to the Bhāgavatas. With the more usual reading, “having become servants, mad for him alone,” the sense is: “The devotees of Bhagavān who are my masters are not mad. Only if they were mad could I, who am attached to them, properly be called mad. It is you who are not like them who are the true madmen.” “Completely mad” may also mean “mad at all times, mad through and through.” (9)
+</details>
 </details>
 ## १० अल्लि मामलर्
 
@@ -1928,6 +2318,89 @@ The true followers of emperumAn render service, without any boundary, to SrI ran
 - Being affectionate towards the wealth of kainkaryams of followers
 - Being mad about the followers.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அல்லி மாமலர் மங்கைநாதன் அரங்கன் மெய்யடியார்கள் தம்  
+எல்லையில் அடிமைத் திறத்தினில் என்றுமேவு மனத்தனாம் கொல்லி காவலன் கூடல் நாயகன் கோழிக்கோன் குலசேகரன்  
+சொல்லினின் தமிழ்மாலை வல்லவர் தொண்டர் தொண்டர்களாவரே.
+
+**IAST Transliteration**
+
+alli māmalar maṅkainātaṉ araṅkaṉ meyyaṭiyārkaḷ tam  
+ellaiyil aṭimait tiṟattiṉil eṉṟumēvu maṉattaṉām kolli kāvalaṉ kūṭal nāyakaṉ kōḻikkōṉ kulacēkaraṉ  
+colliṉiṉ tamiḻmālai vallavar toṇṭar toṇṭarkaḷāvarē.
+
+**English Translation of the Pāsuram**
+
+Those who master this sweet Tamil garland of the words of Kulacēkara — guardian of Kolli, lord of Kūṭal, king of Kōḻi, whose mind ever delights in the boundless modes of servitude toward the true servants of Raṅgan, the Lord of the Divine Maiden born from the great lotus with inner petals — will themselves become servants of the servants.
+
+**English Translation of the Commentary**
+
+Contemplating the greatness of those who are servants of Periya Pirāṭṭi and Perumāḷ, Kulacēkara disregarded his own status as lord of many cities and used all his royal wealth only for service to those devotees, remaining absorbed in servitude toward them. The phala-śruti declares that those who relish the sweetness of his words in this Tirumoḻi will themselves attain that same state.
+
+*Alli* means the inner petal of the lotus. “In the limitless servitude” can be interpreted as “at the far limit of servitude,” that is, at the extreme Bhāgavata end of the chain, in accord with the famous Tamil expression:
+
+**Cited Tamil**
+
+அடியாரடியார் தம்மடியாரடியார் தமக்கடியாரடியார்தம் அடியார்
+
+**IAST**
+
+aṭiyāraṭiyār tammaṭiyāraṭiyār tamakkaṭiyāraṭiyārtam aṭiyār.
+
+**Translation**
+
+“The servant of the servants of the servants of the servants of his servants.”
+
+Kulacēkara himself expresses the same ideal in Sanskrit:
+
+**Cited Sanskrit (Tamil-script form preserved in the transcript)**
+
+த்வத்ப்ருத்யப்ருத்ய பரிசாரகப்ருத்யப்ருத்ய ப்ருத்யஸ்ய ப்ரத்ய இதி மாம் ஸ்மர லோகநாத
+
+**IAST**
+
+tvad-bhṛtya-bhṛtya-paricāraka-bhṛtya-bhṛtya-bhṛtyasya bhṛtya iti māṃ smara lokanātha.
+
+**Translation**
+
+“O Lord of the worlds, remember me as the servant of the servant of the servant who serves the servants of your servants.”
+
+Likewise, the phrase “true servants” may itself include those successive servants-of-servants, in keeping with the celebrated divine quality *mad-bhakta-jana-vātsalyam*, “tender affection for the people who are my devotees.” On this interpretation, “limitless” means that he does not restrict service by saying, “Only this much is proper toward devotees; anything further belongs only to the Lord.” Rather, he accepts boundless servitude toward the Bhāgavatas.
+
+The commentary also records a geographical tradition: Kolli was a Cōḻa military seat, Kūṭal a Pāṇḍya military/capital seat, and Kōḻi a Cēra city. The titles therefore present Kulacēkara as sovereign over all three regions. (10)
+
+**Colophon**
+
+The sacred feet of the Āḻvārs, Emperumāṉār, and Deśika are our refuge. Thus ends the commentary in *Prabandha-rakṣā* on Perumāḷ Tirumoḻi 2, “Tēṭṭarum.”
+
+---
+# Third Tirumoḻi — “Meyyil Vāḻkkai”: Detachment from Worldly Life
+
+**Introductory Commentary**
+
+Only through the grace of the Lord’s servants are *ahaṅkāra* and *mamakāra* removed, the self and its instruments purified, and extraordinary knowledge produced. As scripture says:
+
+**Cited Sanskrit**
+
+न ह्यम्बुमयानि तीर्थानि न देवा मृच्छिलामयाः ।  
+ते पुनन्त्युरुकालेन दर्शनादेव साधवः ॥
+
+**IAST**
+
+na hy ambumayāni tīrthāni na devā mṛcchilāmayāḥ |  
+te punanty urukālena darśanād eva sādhavaḥ ||
+
+**Translation**
+
+“Sacred waters are not holy merely because they are made of water, nor are deities holy merely because their images are made of clay or stone. Such things purify only after long association; the holy devotees purify by their very sight.”
+
+Thus, through the Āḻvār’s servitude toward Raṅgan’s devotees, a remarkable detachment from wealth and sensual enjoyments grew ever stronger. This Tirumoḻi arose from that state.
 </details>
 </details>
 

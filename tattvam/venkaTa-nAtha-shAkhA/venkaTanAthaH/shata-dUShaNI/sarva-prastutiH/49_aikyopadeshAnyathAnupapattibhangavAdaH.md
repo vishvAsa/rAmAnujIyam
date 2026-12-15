@@ -50,3 +50,72 @@ title = "49 ऐक्योपदेशान्यथानुपपत्त�
 वत्सकुलजलधिकौस्तुभनृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणी टीकायाम् एकोन पञ्चाशोवादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 49 — Refutation of the Claim That Identity Statements Cannot Be Explained Otherwise (*Aikyāpadeśānyathānupapatti-bhaṅga-vāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> त्रिविधचिदचिदन्तर्यामितां प्राप्य तिष्ठन्निखिलनिगमनिष्टैर्नित्यमैक्योपदेशैः ।
+> भ्रमममलधियां यो वारयत्येकभक्त्या भवतु शरणवाणी तत्पदे शाश्वती नः ॥
+
+“May our speech of refuge abide forever at the feet of Him who, dwelling as the inner ruler of the threefold conscious and nonconscious reality, dispels the error of those of stainless understanding through the many scriptural teachings of unity, when these are received with single-minded devotion.” [The expression concerning threefold conscious and nonconscious reality is retained close to the supplied compound rather than harmonized with an external taxonomy.]
+
+**The Advaitin's argument.** The opponent says that, without adopting some other explanation, teachings of identity such as
+
+> तत्त्वमसि ।
+
+“You are that,” and
+
+> क्षेत्रज्ञं चापि मां विद्धि ।
+
+“Know Me also as the knower of the field,”
+
+cannot be explained. Therefore we must posit ignorance in Brahman itself, although Brahman is perfectly pure, together with the mistaken cognition of difference. It cannot be maintained that identity is not communicated by these passages, nor that it is communicated without being intended: co-reference (*sāmānādhikaraṇya*) culminates in unity, and even proponents of the unity of a qualified whole accept unity as such. This is not co-reference by way of superimposition, because the sentences occur in contexts meant to communicate reality. Nor is it figurative usage founded upon relationship or the like, for there is no defeating consideration necessitating that move.
+
+It is true that our own position also makes use of *lakṣaṇā* (secondary indication). Yet we do not abandon what is conveyed principally by co-reference—**real identity**. If, to safeguard that identity, all that has to be abandoned is an ancillary element supplied by the basis for a word's application, or something of that sort, there is no fault. One cannot combine real difference with real nondifference, for that is contradictory; for the same reason one cannot discard both. To discard identity would moreover contradict the intention of the scriptural teaching, and the resulting position would collapse into emptiness. The identity statement is not an injunction to view one thing as another (*dṛṣṭi-vidhi*), because it does not form a single syntactic unit with an injunction to meditate, and even if such a connection existed there is no indication that it has the intended *dṛṣṭi* sense.
+
+Thus both the identity and the difference of the individual self and the Supreme appear to us. Just as one must admit a defect that produces the appearance of a double moon although there is only one moon, so one must admit ignorance as the cause of perceiving a distinction between selves. The identity-teaching then has a definite purpose: it uproots the mistaken difference founded on that ignorance, saying, as it were, “There is only one moon.”
+
+**Our reply.** If identity-teaching truly were otherwise inexplicable, it might become necessary to posit ignorance and mistaken difference in perfectly pure Brahman. **But the identity-teaching can be explained otherwise, and in fact its correct explanation is otherwise.** We have shown elsewhere that co-reference can be grounded in the relation of body to indwelling self (*śarīra–ātma-bhāva*). Here it is impossible to intend numerical identity of the two intrinsic natures, for their properties are opposed. Otherwise, in a statement identifying a sacrificial post and the sun (*yūpa–āditya*), you would be equally compelled to invent a defect responsible for an illusory distinction between them. The relevant incompatibility is the same. Nor does a secondary interpretation of co-reference necessarily surrender unity, since on such an interpretation the terms still, in their respective ways, apply to one single ultimate referent.
+
+Because co-reference has another coherent explanation, your invention of ignorance and other conditions intrinsically opposed to pure Brahman is groundless. And we have established elsewhere that the teaching itself becomes untenable on a doctrine which regards the distinction to be corrected as an illusion caused by ignorance. One cannot rescue an alleged explanatory impossibility by inventing something else whose very possibility is itself unestablished. We have already shown that the nature of ignorance is incoherent. If you go still further and boast that impossibility is precisely the ornament of your theory, why not from the outset declare the identity statement itself “impossible”? You may say that this would make the statement nonauthoritative. Yet its authoritativeness is secured by the account we give. Or, even if one were to accept for argument's sake its loss of authoritativeness, why run a long circuit to reach what is ultimately the result of your own invention of ignorance? If the ending point is nonauthoritativeness, one might as well admit it at the start.
+
+**The symmetrical difficulty.** Why do you not argue, by appeal to the supposed impossibility of interpreting the teachings of **difference** otherwise, that ignorance must produce a delusion of unity in selves that really are different? If you fear that this would make the texts teaching unity communicate what is not real, then avoid also the ignorance which, on your theory, causes delusory difference; otherwise the texts teaching **difference** must similarly communicate nonreality. No Vedic passage is the maidservant of another, to be tormented for the other's sake. In fact, the teachings of difference have the additional support of perception and other sources of cognition.
+
+Neither should it be said that the very nature of difference is impossible to determine and that scriptures teaching it may therefore be discredited. The nature of nondifference, too, could be pronounced indeterminable by precisely comparable arguments, and then the scriptures which teach nondifference would suffer the same fate. Moreover, on the strength of your own manner of reasoning from otherwise-unexplainability, why not posit that there is *no cognition of difference in the first place*? If you object that perception and the other means of knowledge contradict that claim, then turn your attention to the unblemished scriptural testimony to difference, which likewise contradicts your theory.
+
+You may say that an identity teaching is possible even where the difference being corrected is only an illusion—as when one tells a person who sees two moons that there is one moon. But an identity teaching is equally possible when Brahman, free from ignorance and the defects you have alleged, is mistaken for something numerically one with a self that really differs from it. You ask, “Why would anyone generate a delusion of identity in what is really distinct?” We ask in return, “Why would anyone generate a delusion of difference in what is really identical?” If you reply that a special result may be obtained by meditation, the same explanation can be proposed on the other side.
+
+You may say that in this passage there is neither the unity of syntax with an injunction to meditation nor an indication of a *dṛṣṭi*-injunction. **That objection is reciprocal**: the same difficulties apply to your use of the passage. If you say that the requisite indication can be seen by connecting it with a more distant context, why should such a connection not be made here as well?
+
+Indeed, consider whether one should not infer, precisely from the impossibility of compromising Brahman's intrinsic purity, **either** that there is no such teaching of an absolute identity between it and the individual self, **or** that the teaching exists but has another purpose, **or** even that its identity-appearance is connected with some error. It is no answer to say that Brahman's impurity is only unreal. For then one could similarly answer that the supposedly impossible identity-teaching is unreal, without positing a corresponding error as its necessary explanatory ground.
+
+Finally, the teaching
+
+> क्षेत्रज्ञं चापि मां विद्धि ।
+
+“Know Me also as the knower of the field,”
+
+is explicitly given in a context dependent on knowledge of the truth. It is extraordinary, therefore, to use the very teaching that communicates the truth to **invent an ignorance** which must somehow lie behind it! This has been stated plainly in the commentary on the *Bhagavadgītā*. The *Śrībhāṣya* also demonstrates it, beginning with the statement quoted here only in part:
+
+> नाप्यैक्योपदेशान्यथानुपपत्त्या …
+
+“Nor [may ignorance be assumed] because the teaching of identity cannot otherwise be explained …” [The source gives only the opening of this citation.]
+
+> ॥इति शतदूषण्याम् ऐक्यापदेशान्यथानुपपत्तिभङ्गवादः एकोनपञ्चाशः ॥
+
+“Thus ends the forty-ninth debate, refuting the claim that the identity teaching is inexplicable otherwise.”
+
+**Explanation of the vāda**
+
+This chapter is about the *need* for the Advaitin's theory of ignorance. The opponent reasons from the identity statements to absolute numerical unity, then says that ordinary experience of difference must be an illusion; the illusion requires *avidyā*. Deśika replies that the initial premise is not mandatory: one indwelling Brahman can be referred to by names of the dependent realities that constitute His body without cancelling their real distinctions. He also tests the fairness of the opponent's hermeneutic: if texts of unity are automatically primary and difference-texts are demoted to illusion, what non-circular argument makes the preference legitimate? A philosophy ought not invoke an elaborate, itself-incoherent ignorance when the scriptural expressions admit another consistent interpretation.
+
+---
+
+---
+</details>
+
+</details>

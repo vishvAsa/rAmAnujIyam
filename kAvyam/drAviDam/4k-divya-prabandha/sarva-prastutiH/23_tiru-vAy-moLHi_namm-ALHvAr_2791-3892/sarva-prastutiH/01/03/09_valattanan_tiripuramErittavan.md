@@ -393,4 +393,24 @@ Similar to nampiLLai‘s vyAkyAnam.
 - *ivai avan thuyakkE* – As explained in gIthA 7.14 “*mama mAyA dhurathyayA*” (my material world is difficult to cross over) – for those who are unfortunate, he does not allow them close to him and when they try to move away from him, he lets them do that. Since he is indifferent towards you, you cannot understand his glories.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+On His right is Rudra who burned the three cities; from His navel, rising upon the [lotus-]seat, came the four-faced Brahmā; the fair worlds Brahmā fashioned, and Brahmā himself, become manifest, and again He indwells His own world; if one sets out to tell them, these [glories] lie yet deeper within, without end — all these are His bewildering play. (Valatthanan) He is the cause of the essential nature, the abiding, and the activity of Rudra, of the worlds created by the four-faced Brahmā, and of the four-faced Brahmā himself; and further, out of tender love for His devotees (āśrita-vātsalya), He comes in His own [divine] form and makes divine descents within the world — which is His own śeṣa — so that His devotees may behold Him. If one sets out to tell His qualities, these too lie deeper and deeper within, without end. ‘Why, then, do not all alike come to know Him who possesses these qualities and take
+
+refuge in Him?’ To those who have no love for Him, He so keeps them bewildered (moha) that they cannot know Him as He is, he says. TRANSLATOR’S NOTE The verse ranks the great gods below Viṣṇu: Rudra on His right, Brahmā from His navel — both, with their worlds, are His effects, and He indwells them still. The closing note explains the earlier “hiddenness”: the loveless are left in moha, not by divine cruelty but as the natural fruit of a heart turned away.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Rudra, who burned Tripura, has a place upon His right side; the four-faced creator rises upon the lotus of His navel, and the fair world made by him is manifest. Yet He remains in His own world; to tell the whole truth, all these are within His belly. Such are His wondrous, bewildering acts.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The ninth verse teaches that the Supreme Lord's incarnation in the worlds that form His own domain has the purpose of enabling devotees to behold and enjoy Him.
+
+**Vyākhyāna:** “At His right side ...”: Rudra, capable of burning the three cities and similar deeds, occupies the Lord's right side. The four-faced Brahmā arises upon the divine navel-lotus, and Brahmā's created world also exists there in uncontracted form. These descriptions imply every form of protection provided through them. “The good world” is the land where the Lord may come to incarnate and unite with devotees. “All these are also in His belly”: If we begin to speak of His qualities, there is no finishing. Another meaning is that He protects the universe by holding it in His divine stomach. “These are His wondrous bewilderments”: Why does everyone not understand that this is His nature? Because the Lord produces doubt and false understanding in those who turn away from Him, rendering Him inaccessible to their knowledge.
+</details>
 </details>

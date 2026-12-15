@@ -321,4 +321,11 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கலியுக மொன்றுமின்றிக்கே தன்னடியார்க் கருள் செய்யும், மலியும் சுடரொளி மூர்த்தி மாயப்பிரான் கண்ணன் தன்னை, கலிவயல் தென்னன் குருகூர்க் காரிமாறன் சடகோபன், ஒலிபுகழாயிரத் திப்பத்து உள்ளத்தை மாசறுக்குமே. Verse. Kaṇṇaṉ, the wondrous Benefactor, the form of abounding radiant light, who shows grace to His own servants [so that] the Kali age is [as] nothing — of the soundingglory thousand of Kārimāṟaṉ Caṭakōpaṉ of southern Kurukūr of noisy [fertile] fields; these ten shall cleanse the heart of [its] stain. Commentary. (கலியுகம்) This Tiruvāymoḻi, uttered of the Lord — whose nature it is, when those who resort to Him desire (svāśrita apekṣā), to make even the Kali age into the Kṛta age (kṛta-yuga) — shall dispel all obstacles that are contrary to Vaiṣṇava-hood (vaiṣṇavatva-virodhi-sakala-virodha) — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · FIFTH PAT TU · DECADE 3 5.3 — “Māsaṟu cōti” மாசறு சோதி என் செய்யவாய் மணிக் குன்றத்தை A heroine, long sunk in the anguish of separation, resolves to “ride the maṭal” — the Tamil convention whereby a lovelorn one publicly proclaims their love and shames the beloved — to attain the Lord even at the cost of scandal. Her friend (tōḻi) tries to dissuade her: is he worthy? will not the town blame you? But, vanquished by the Lord's boundless qualities and caught in the net of them, the heroine insists, verse by verse, that she is past all reckoning of fitting and unfitting, and will ride the maṭal come what may.
+</details>
 </details>

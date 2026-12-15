@@ -354,4 +354,38 @@ I will say “emperumAn is the controller/leader of nithyasUris”. If I say so,
 “नित्यसूरुलनु नियंत्रिंचुवाडु भगवान्” अनि नेनंटानु. नेनला अनडंलो एमैन गॊप्पदनं उंदा? लेदु. ऎंदुकंटे, असंपूर्णुडु अति अल्पुडैन नातो, परिपूर्णुडु अनंतकोटि मंगळ गुणालुन्न तानु नित्य संबंधान्नि पॆट्टुकुन्नाडु. तिरुमललो स्थिरनिवासुडै उन्न (अतनि सरळत तॆलुस्तुंदि) कारणंगा अतडु परिपूर्णमैन, प्रकाशवंतमैन रूपान्नि पॊंदाडु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. If I say, “He is Lord to the celestials” — is that [any] glory to the Lord of Tiruvēṅkaṭam? — I who am base, who have not one whit of worth, upon whom he yet set his love: to the Supreme radiant Light! Commentary. (Īcaṉ) He who, having formed attachment (saṅga) to me — so lowly that one would say “there is none lower, by essential nature, by disposition, and by every other mode (svarūpa, svabhāva, sarva-prakāra)” — graciously gave himself to me as my object of enjoyment (bhogya): for this Lord of that great quality (mahā-guṇa), is his giving himself [merely] to the never-wearying immortals any [special] eminence? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஈசன்வானவர்க்கென்பன் என்றால்* அது
+தேசமோ திருவேங்கடத்தானுக்கு?
+நீசனேன் நிறைவொன்றுமிலேன்* என்கண்
+பாசம்வைத்த பரஞ்சுடர்ச்சோதிக்கே.
+
+**IAST-style transliteration**
+
+īcaṉvāṉavarkkeṉpaṉ eṉṟāl* atu
+tēcamō tiruvēṅkaṭattāṉukku?
+nīcaṉēṉ niṟaivoṉṟumilēṉ* eṉkaṇ
+pācamvaitta parañcuṭarccōtikkē.
+
+**English translation of the pāsuram**
+
+If I say that he is the Lord of the immortals, is that truly praise of the Lord of Tiruvēṅkaṭam? The supreme Radiance has set his affection upon me, a lowly creature wholly devoid of excellence!
+
+**English translation of the commentary — Avatārikā**
+
+For the one who developed attachment to me, the lowest of beings, is the fact that he gives himself to the eternally free beings even a distinction worth mentioning?
+
+**English translation of the commentary — Vyākhyāna**
+
+“Lowly, without any fullness”: I am a repository of everything opposed to the nature of the self, without even a trace of the self’s proper virtues. “He has affection for me”: by cherishing me and uniting with me, he has become more splendid than ever.
+</details>
 </details>

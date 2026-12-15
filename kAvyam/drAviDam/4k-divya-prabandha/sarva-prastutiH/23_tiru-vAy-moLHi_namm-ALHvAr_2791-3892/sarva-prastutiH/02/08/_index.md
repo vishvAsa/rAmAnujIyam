@@ -152,4 +152,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction (*Avatārikā*)**
+
+**Eighth Tiruvāymoḻi — “Aṇaivatu aravaṇai.”** Having made his own associates like himself, the Lord looked upon this and judged even it insufficient. He began to bestow upon the Āḻvār and those with him His sovereignty and enjoyment attainable by liberated souls. That delight is uniquely His, with Periya Pirāṭṭiyār—according to the *Paryaṅka-vidyā*—and Ananta, His couch, together with the tireless immortals, as His attendants. Even Brahmā and others, however exalted, cannot obtain it by their bodily prowess; those who cling to His feet obtain it without effort, though they themselves have no claim. It is without the least trace of sorrow, composed of supreme bliss, wholly auspicious, manifest to its enjoyers, infinite, exalted. The Lord, Consort of Śrī and Sovereign of all, is able to arrange all that is needed and has undertaken to grant this state to the Āḻvār and his associates. Delighted by this, the Āḻvār wishes everyone to share such enjoyment. He teaches the Lord's power to bestow liberation and His sovereignty which underlies that power, concluding with satisfaction that, unlike those who depend on lesser things, he has come to enjoy Him alone.
+</details>
 </details>

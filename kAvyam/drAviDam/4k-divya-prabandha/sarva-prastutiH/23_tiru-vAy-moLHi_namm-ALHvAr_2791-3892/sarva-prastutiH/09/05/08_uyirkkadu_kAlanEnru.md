@@ -261,4 +261,11 @@ When they asked “What did we do?” She says,
 - *paNbudaiyIrE* – While there is apt relationship and odedience, you are having great humility! \[sarcasm\] You are being merciless towards your protector!
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உயிர்க்கது காலனென்று உம்மை யானிரந்தேற்கு நீர்
+
+குயிற்பைதல்காள்! கண்ணன் நாமமே குழறிக் கொன்றீர் தயிர்ப்பழஞ் சோற்றொடு பாலடிசிலுந் தந்து சொல் பயிற்றிய நல்வளமூட்டினீர் பண்புடையீரே!. Verse. To me, who entreated you [saying] "to my life it is Death," O cuckoo-fledglings, you [still] warble Kṛṣṇa's very name and [so] have killed [me]! I who fed you old curd-rice with milk-pudding and trained you to speak, giving [you] good nurture — [and this is] your [return, you] "well-mannered" ones! Commentary. (உயிர்க்கது) When I entreated you, "If [you] utter Kṛṣṇa's sacred names, I shall die; you must not utter them," you [still] uttered those very [names] and killed [me]! A fine reward (prayojana) have I got for rearing you! — so she grieves at her cuckoos.
+</details>
 </details>

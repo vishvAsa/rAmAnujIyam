@@ -293,6 +293,24 @@ See nampiLLai‘s vyAkyAnam.
 - *unnaich chindhai seydhu seydhu* – on meditating upon you, who worked hard to make me think about you, is there any reason for me to leave you?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உய்ந்து போந்தென் னுலப்பிலாத வெந்தீவினைகளை நாசஞ் செய்து, உனது அந்தமிலடிமை யடைந்தேன் விடுவேனோ, ஐந்துபைந்தலை யாடரவணை மேவிப் பாற்கடல் யோகநித்திரை, சிந்தை செய்த வெந்தாய் உன்னைச் சிந்தை செய்து செய்தே. Verse. Coming through into safety, destroying my endless, cruel evil deeds, I have attained your endless service — shall I let it go? O my Father who, resting upon the couch of the five-hooded dancing serpent in the milk-ocean, entered into yogic slumber! — meditating upon you, again and again. Commentary. (உய்ந்து) Experiencing you, who repose upon Tiruvaṉantāḻvāṉ (Ādiśeṣa) — who dances in joy through the love (prīti) born of the experience of you — while you [in turn] savour your own divine form and qualities; and having come through into safety, and having destroyed my endless great sufferings (mahā-duḥkha), I have attained your endless service. Shall I now let it go? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+You made me live and destroyed my endless, cruel sins; I have reached Your boundless service—could I ever leave You? O my Father, reclining in contemplative sleep on the dancing, five-hooded serpent in the Milk Ocean! I think of You and think of You.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Since I have obtained eternal service (*nitya-kaiṅkarya*), can there be any possibility of my abandoning You?
+
+**Vyākhyāna:** “Made me live”: I received true standing in my essential nature (*svarūpa-sadbhāva*) and became different from ordinary worldly beings. You destroyed my actions, dreadful and without discernible end. “The five-hooded serpent”: In the Milk Ocean, the divine serpent's five hoods have blossomed through delight in union with You and gently move in a fashion suitable for Your resting upon them. You recline there in *yoga-nidrā*, divine contemplative repose consisting in thought directed to the protection of the world. By showing this gracious quality, You accepted me as Your servant. I continually remember the One who bestowed such favour.
+</details>
 </details>
 
 पाल्गडलल्लि, ऐदुहॆडॆगळ, तलॆयाडिसुत्तिरुव सर्पद हासुगॆयन्नु सेरि, योगनिद्दॆयल्लि चिन्तिसुत्तिद्द नन्न स्वामिये, निन्नन्नु बिडदॆ चिन्तिसिद्दरिन्दले, उज्जीवनगॊण्डु, नन्न क्रूरवाद पापगळन्नु नाशपडिसि, अन्त्यविल्लद सेवॆयन्नु पडॆदिद्देनॆ. \(अदन्नु\) बिट्टुबिडुवॆनो? 

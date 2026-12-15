@@ -2,6 +2,45 @@
 title = "११ तिरुक्-कुरुन्-दण्डकम् - तिरुमङ्गै-आऴ्वार्"
 +++
 
+<details><summary>उत्तमूर् वीरराघवाचार्यः - अवतारिका (GPT 5.6 Sol.)</summary>
+
+# Tirukkuṟuntāṇḍakam with *Prabandha Rakṣā*
+
+**Complete Translation with Tamil Mūlam, IAST, and Full English Vyākhyāna**
+
+**Source:** *Tirukkuruntandakam Vyakhya Uttamur* (transcribed Tamil text)
+
+**Editorial note.** This edition translates the supplied Manipravala transcript in full. Obvious transcript noise (such as stray running-section numbers) is omitted, but meaningful introductory material, glosses, grammatical explanations, doctrinal discussions, alternative interpretations, quotations, concluding remarks, and the colophon are retained. Unmistakably corrupt readings may be cautiously repaired; uncertain repairs are marked **[Editorial reconstruction]** or **[Reading uncertain]**. Technical Śrīvaiṣṇava and Vedānta terminology is retained in transliteration where an English substitute would flatten the distinction. Tamil pāsurams are retained before a script-faithful scholarly Roman transliteration.
+
+---
+
+**Śrīḥ**
+
+**Refuge at the sacred feet of the Āḻvārs, Emperumānār, and Deśika.**
+
+**Tirukkuruntāṇḍakam with the Commentary Called *Prabandha Rakṣā**
+
+**Introductory Sanskrit Verse**
+
+**English Translation**
+
+**[Editorial reconstruction based on the transmitted wording and the commentary that follows.]** I bow to him who, having attained understanding, became intent upon pilgrimage to the sacred *arcā*-shrines; who praised the Lord’s *vibhava* manifestations; who came to find existence in *saṃsāra* unbearable; and who, like a child unwilling to abandon its own mother, composed this short *Tāṇḍaka* for his own Lord.
+
+**Introduction**
+
+In the *Periya Tirumoḻi*, Āḻvār first became firmly established in the Nārāyaṇa-mantra, then went to the Divya Deśas and experienced the Lord in His *arcā* forms, and also entered into the experience of His *vibhava* incarnations. His inability to bear the distress of *saṃsāra* grew ever more intense. He explained his anguish through many similes, such as “like a tree living on the bank of a river.” At that time the Lord remained silent in order to increase Āḻvār’s longing. When this became unbearable, Āḻvār, taking hold of the One who lifted the mountain, understood that He alone must become the means for quenching his thirst, and accordingly began to experience Him through all three instruments—mind, speech, and body.
+
+The earlier teachers indicated what must be said here in their introduction to the *Tiruneḍuntāṇḍakam*: “Even though he cried out in this way, and even though the child continued crying, the Lord did not show His face, so that the thirst for experiencing Him might arise to its fullest—like a mother who does not yet feed even a child whose indigestion has passed and who is crying with hunger. Unable to endure even for a single moment, he became possessed by a great thirst. Just as one who falls into water drinks that very water and pours that water over oneself, he too thought, ‘I shall somehow sustain myself by speaking of Him with my mouth, bowing to Him with my head, and thinking of Him in my heart,’ and he commenced precisely this in the *Tirukkuruntāṇḍakam*.”
+
+It may also be said that, because Āḻvār had cried out at the end of the *Periya Tirumoḻi* desiring to attain liberation quickly, the Lord now came forward to grant him experience in such a way that he would no longer feel the misery of *saṃsāra*; and thus Āḻvār experiences Him here in many ways.
+
+If it is asked, “If the Lord complied with him here and granted a fine experience, why is He spoken of as though He did not grant it?”, the answer is this. Even when the Lord raises a devotee step by step, a sense of lack continues until complete experience is attained. If instead one becomes excessively delighted merely by what has already been obtained, one may become bewildered by the intoxication of that bliss and even lose what one has. Therefore, to show that devotees continue with a sense of incompleteness, the Lord who has not yet granted the total fruit is spoken of as though He had granted nothing at all. In reality, Āḻvār’s inner mind has already passed beyond its former state.
+
+A *tāṇḍakam* is a type of *prabandha*. Since this one is in the six-*cīr* *kaḻi-neḍil-āciriyaviruttam* metre, it is called the “Short Tāṇḍakam” (*Kuruṇtāṇḍakam*). When there are eight *cīr*, it is the “Long Tāṇḍakam” (*Neḍuntāṇḍakam*). Toṇḍaraḍippoḍi Āḻvār’s *Tirumālai* is in the same *viruttam* metre. Because this *prabandha* arose after Āḻvār’s mind, by the Lord’s grace, forgot and crossed beyond the sorrow of *saṃsāra* and became immersed in the experience of Him, it may be understood as a *Tāṇḍakam* in that sense as well. Like the *Tirumālai*, this work too may be said to take the Lord of Śrīraṅgam as its principal deity. Yet Āḻvār repeatedly speaks of Kṛṣṇa of Gokula.
+
+---
+</details>
+
 <details><summary>V. Sadagopan (en)</summary>
 
 *By V.Sadagopan (`sadagopan.org`, SS104, English).*

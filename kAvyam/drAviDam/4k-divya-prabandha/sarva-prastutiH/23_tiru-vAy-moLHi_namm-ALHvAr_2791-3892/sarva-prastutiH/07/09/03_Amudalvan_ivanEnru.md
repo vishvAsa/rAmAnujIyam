@@ -240,4 +240,9 @@ See nampiLLai‘s vyAkyAnam.
 - *enRu maRappanO* – Since I had previously forgotten him from time immemorial, would I forget even if the future which is available for me to think about him is changed to make me forget him? As it was difficult for me to think about him previously, now it is difficult for me to forget him; now, will I be able to forget him ever?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆமுதல்வன் இவனென்று தற்றேற்றி என் நா முதல் வந்து புகுந்து நல்லின்கவி தூமுதல் பத்தர்க்குத் தான் தன்னைச் சொன்ன என் வாய் முதலப்பனை என்று மறப்பனோ? Verse. Making [me] clear about himself, [that] “he is the [true] Primal Cause (ām mutalvaṉ)” — coming [and] entering upon my tongue (nā mutal), and, to the pure, first (tū- mutal) devotees (bhakta), telling himself [in] good, sweet poems — the Father (appaṉ) upon my mouth (vāy mutal): when [shall] I forget [him]? Commentary. (ஆமுதல்வன்) Making [me] know himself as he [truly] is, [that] “yes — this one is the Lord of all (sarveśvara)” (ām — ivaṉē sarveśvaraṉ); and controlling my tongue (nā niyamana), coming [and] entering [upon it] — [the doing of] this great benefit (mahopakāra), [wherewith] I tell himself [in] poems (kavi) [that are] good and sweet, an enjoyment (bhogya) for the never-wearying immortals: when [shall] I forget [it]? — so he says.
+</details>
 </details>

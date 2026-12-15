@@ -288,4 +288,32 @@ See nampiLLai‘s vyAkyAnam.
 - *maRRa* … – For parAnkuSa nAyaki who is distinguished to be cured only by this remedy, you try to apply only this as the remedy.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தணியும் பொழுதில்லை நீரணங்காடுதிர் அன்னைமீர், பிணியும் ஒழிகின்ற தில்லை பெருகு மிதுவல்லால், மணியின் அணிநிற மாயன் தமரடி நீறுகொண்டு, அணிய முயலின் மற்றில்லை கண்டீரிவ் வணங்குக்கே. Verse. There is no moment [when] she grows calm [while] you dance the deity-dance, O mothers; nor does the malady cease — it does but grow, that is all. Save that you strive to adorn [her], taking the dust of the feet of the devotees of the wondrous one, of the beautiful jewel-hue — there is nothing else [that avails], behold, for this affliction (aṇaṅku). Commentary. (தணியும்) [She] tells what the “white powder” [truly] is. By this deitydancing you do, not the least bliss (sukha-leśa) is born for her, even for a single moment (kṣaṇa-mātra). Not only that — the malady does not cease either; it does but grow. Therefore, save that one strives to adorn [her], taking the dust of the feet of the devotees of the wondrous one, of the beautiful jewel-hue — there is no other remedy (parihāra) for her — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தணியும்பொழுதில்லை நீரணங்காடுதிர்அன்னைமீர்
+பிணியும்ஒழிகின்றதில்லை பெருகுமிதுவல்லால்
+மணியினணிநிறமாயன்தமரடிநீறுகொண்டு
+அணியமுயலின் மற்றில்லைகண்டீர்இத்வணங்குக்கே.
+
+**IAST transliteration**
+
+taṇiyumpoḻutillai nīraṇaṅkāṭutiraṉṉaimīr
+piṇiyumoḻikiṉṟatillai perukumituvallāl
+maṇiyiṉaṇiniṟamāyaṉtamaraṭinīṟukoṇṭu
+aṇiyamuyaliṉ maṟṟillaikaṇṭīritvaṇaṅkukkē.
+
+**Verse translation:** Mothers, there is no moment at which the illness subsides while you persist in these spirit-dances. Instead of decreasing, it increases! If you undertake to adorn her with dust from the feet of those devoted to the wondrous Lord, whose hue is that of a beautiful gem, there is no other cure for this affliction.
+
+**Commentary — introductory note:** If they begin to apply the dust of the feet of Śrīvaiṣṇavas, that itself is the medicine; there is no other treatment for her suffering.
+
+**Commentary — detailed explanation:** You continue your possession-dances without stopping, and this only increases the disease; they have not even slightly reduced it. “The devotees of the gem-complexioned Lord” are Śrīvaiṣṇavas captivated by his beauty and auspicious attributes.
+</details>
 </details>

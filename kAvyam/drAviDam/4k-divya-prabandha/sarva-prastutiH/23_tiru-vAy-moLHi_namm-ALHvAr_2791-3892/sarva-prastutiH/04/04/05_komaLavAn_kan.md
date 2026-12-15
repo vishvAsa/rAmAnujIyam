@@ -317,4 +317,32 @@ At that time, a serpent goes by; she starts following it. That is the bhOga prAv
 - *seyginRa kUththu* – dramas he plays.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கோமளவான் கன்றைப்புல்கிக் கோவிந்தன் மேய்த்தன என்னும், போமிள நாகத்தின் பின்போய் அவன் கிடக்கை யீதென்னும், ஆமள வொன்றும் அறியேன் அருவினை யாட்டியேன் பெற்ற, கோமள வல்லியை மாயோன் மால் செய்து செய்கின்ற கூத்தே. Verse. Embracing the tender, fine calves, she says, “These are what Govinda grazed!”; going after a young serpent gliding away, she says, “This is his [couch] where he reposes!”; I know nothing at all of what will come [of it] — the dance the wondrous one plays, having wrought love-madness upon the tender vine [my daughter] whom I of cruel karma bore. Commentary. (கோமளம்) Embracing the tender, fine calves, she says, “These are what Govinda grazed.” Going after a young serpent gliding away, she embraces it, [saying] that this youthfulness, softness (mārdava), and beauty can belong to none but Tiruvaṉantāḻvāṉ (Ādiśeṣa), who is united with the Lord — therefore, “This is his [couch] where he reposes.” I know not what will come of the dance the wondrous one plays [with] the tender vine whom I of cruel karma bore — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கோமளவான்கன்றைப்புல்கிக் கோவிந்தன்மேய்த்தனவென்னும்
+போமிளநாகத்தின்பின்போய் அவன்கிடக்கைஈதென்னும்
+ஆமளவொன்றுமறியேன் அருவினையாட்டியேன்பெற்ற
+கோமளவல்லியைமாயோன் மால்செய்துசெய்கின்றகூத்தே.
+
+**IAST transliteration**
+
+kōmaḷavāṉkaṉṟaippulkik kōvintaṉmēyttaṉaveṉṉum
+pōmiḷanākattiṉpiṉpōy avaṉkiṭakkaiīteṉṉum
+āmaḷavoṉṟumaṟiyēṉ aruviṉaiyāṭṭiyēṉpeṟṟa
+kōmaḷavalliyaimāyōṉ mālceytuceykiṉṟakūttē.
+
+**Verse translation:** She clasps a tender calf and says, “Govinda tended these!” She follows a young moving snake and says, “This is his bed!” I cannot comprehend the extent of the delusion wrought by the Wondrous Lord upon my delicate creeper-daughter, whom I, unfortunate woman, have borne.
+
+**Commentary — introductory note:** The mother declares that she does not know how far her daughter’s anguish will extend before it ends.
+
+**Commentary — detailed explanation:** She embraces young, tender cow-calves and rejoices, thinking that they have become so splendid through Kṛṣṇa’s care. Following a young serpent, she says, “This is his couch.” “I of terrible karma”: the mother blames the sin which has made her witness her tender daughter in such a state. The wondrous Lord displays his own affection and thereby drives her into this frenzy: such is the spectacle of his play with her.
+</details>
 </details>

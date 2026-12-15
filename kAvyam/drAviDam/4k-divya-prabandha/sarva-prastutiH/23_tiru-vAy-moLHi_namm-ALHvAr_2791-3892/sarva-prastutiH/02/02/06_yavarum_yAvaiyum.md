@@ -285,4 +285,22 @@ See nampiLLai‘s vyAkyAnam.
 - *em Azhi am paLLiyArE* – Since he is in this samsAram (material realm), he speaks on behalf of all the residents here and says “to protect us, you have descended here and having this kshIrArNavam as a beautiful bed”. It is explained in thamizh nigaNdu (grammar book) “*pAyalum paLLiyum pAzhiyum padukkai*” (Bed is indicated by the following words pAyal, paLLi, pAzhi). Thus, he is the ISwara (lord and master) because he is the one who helps during difficulties and he is most beautiful.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+யவரும் யாவையு மெல்லாப் பொருளும், கவர்வின்றித் தன்னுளொடுங்க நின்ற, பவர்கொள் ஞான வெள்ளச் சுடர்மூர்த்தி, அவரெம் ஆழியம் பள்ளியாரே. Verse. He in whom all persons and all things whatsoever came to rest, contained within himself without confusion — the radiant Form who is a spreading flood of knowledge — He is our Lord who reclines upon the beautiful sea. Commentary. (யவரும்) He possesses the whole universe set within himself without crowding (asambādha); He possesses natural, innate omniscience (svābhāvikasārvajñya); and He who dwells upon the ocean of milk (kṣīrārṇava-niketana) — the Lord of bounteous Tuvarai — is the Lord of all — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+All people, all beings and every thing He holds within Himself without confusion; His radiant form is a flood of vast knowledge. He is the One who lies upon our ocean.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Because He preserves in His sacred stomach all things, conscious and nonconscious, He alone is Lord.
+
+**Vyākhyāna:** “Everyone, everything, all objects”: all conscious (*cit*) and nonconscious (*acit*) entities without one exception. “Held within without confusion”: At dissolution He receives them into His divine stomach in such a way that they do not press painfully against one another. Endowed with the boundless flood of His knowledge and a divine body constituted of radiance, He graciously reclines upon the waters of the deluge for the benefit of the world.
+</details>
 </details>

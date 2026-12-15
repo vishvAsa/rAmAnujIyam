@@ -338,4 +338,9 @@ I am not having any other protector, whether you eliminate my sorrow or not; oh 
 ‌नीवु ना दुःखालनु तॊलगिंचिना तॊलगिंचक पोयिना नीवु तप्पा नाकु वेरे रक्षण लेदु; दिव्य चक्रायुधान्नि धरिंचि अद्भुत सौंदर्यमु कलिगि तिरुक्कुडंदैलो दयतो विश्रमिस्तुन्न ओ भगवानुडा! ना शरीरमु बलहीनपडिनप्पुडु, प्राणमु वणुकुतू ई शरीरान्नि विडिचिपॆट्टे अंतिम दश वच्चिनप्पुडु, ऎट्टि परिस्थितिलो मानसिक स्थितिनि नेनु कोल्पोकुंडा नी दिव्य पादालनु  पट्टुकॊनि उंडेला अनुमतिंचुमु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+களைவாய் துன்பம் களையா தொழிவாய் களைகண் மற்றிலேன், வளைவாய் நேமிப் படையாய்! குடந்தைக் கிடந்த மாமாயா, தளரா வுடலம் எனதாவி சரிந்து போம் போது, இளையா துனதாள் ஒருங்கப் பிடித்துப் போத இசை நீயே. Verse. You may remove [my] suffering; you may [choose] not to remove [it] — I have no other recourse (kaḷaikaṇ). O you of the curved-mouthed discus-weapon! O great wondrous one who lie in Kuṭantai! When the body slackens [and] my life (āvi) slips away, grant, you [yourself], that [I], not faltering, holding fast [and] together [to] your feet, may go [forth]! Commentary. (களைவாய் துன்பம்) You may remove [my] suffering; you may [choose] not to remove [it]; do as your sacred heart [wills]. For me there is no other recourse (gati) than you. Was it not for the sake of removing the sufferings of me, your servant, that you hold the sacred discus, and that you entered Tirukkuṭantai? Therefore [now] — [my] body slackening, [my] life slipping away — before this self (ātman) perishes, quickly draw [me] to your holy feet — so he says.
+</details>
 </details>

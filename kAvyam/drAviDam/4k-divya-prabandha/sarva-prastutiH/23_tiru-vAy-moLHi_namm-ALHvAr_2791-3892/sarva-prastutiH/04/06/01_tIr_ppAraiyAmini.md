@@ -364,4 +364,32 @@ See nampiLLai‘s vyAkyAnam.
 - *ivaL …* – parAnkuSa nAyaki who was captivated by such act of emperumAn. As said in mahAbhAratham when bhIma tells hanumAn “*nirguNa: paramAthmA saudhEhanthE vyApyathisthtathi*” (the paramAthmA (SrI rAma) who has no inauspicious qualities is well pervaded and manifested in your body), is the sArathya vEsham (the form of emperumAn being a charioteer) not visible in her body? Her heart was shaken and she became bewildered for the one who controlled the chariot; if an ocean shakes, should it not be by the manthara mountain \[when the dhEvas and asuras churned the ocean, it became wild\]? She who is blessed with “*mayarvaRa madhi nalam*” (faultless knowledge and devotion), does not become bewildered for his supremacy in paramapadham, but only for his simplicity as the charioteer. When those who are blessed with faultless knowledge and devotion become bewildered, would it not be for emperumAn‘s *ASritha pArathanthriyam* (his subservience towards his devotees)? One who eliminated the sorrows of arjuna is now causing sorrow for parAnkuSa nAyaki. He removed the sorrow of a man, but is causing sorrow for a helpless woman.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தீர்ப்பாரை யாமினி யெங்ஙனம் நாடுதும் அன்னைமீர், ஓர்ப்பாலிவ் வொண்ணுதல் உற்ற நன்னோயிது தேறினோம், போர்ப்பாகு தான் செய்தன் றைவரை வெல்வித்த, மாயப்போர்த் தேர்ப் பாகனார்க் கிவள் சிந்தை துழாய்த் திசைக்கின்றதே. Verse. How, now, shall we [ever] seek out those who [can] cure [her], O mothers? On [careful] reflection, we have discerned this good disease that has befallen this brightbrowed one. For the charioteer of the wondrous war — who, on that day, himself making the war's array, gave the Five the victory — this one's mind, wandering [in longing], is [thus] deranged. Commentary. (தீர்ப்பாரை யாமினி) Pirāṭṭi, parted from the Lord, became utterly sunk (atyantam avasannā) and fell into a swooning state (moha-daśā). Her sacred mother and kinsfolk, seeing her despondency (avasāda), asked a soothsayer-woman (kaṭṭuvicci), who said it was wrought by a petty deity (kṣudra-deva-kṛta), and that its remedy was the propitiation of that [deity] (tat-prīṇana). Out of the excess of their affection (snehātiśaya), they resolved, “If we can [only] have her [made well], even by resorting to some deity, that is our very gain (ātma-lābha),” and set about that propitiation. Then Pirāṭṭi's sacred friend (tōḻi) says: what you intend is neither fitting nor a remedy; the disease is not what you suppose. Having ascertained “how did this disease come upon her?”, we have known the good disease that has befallen her: it came from longing for, and not obtaining, the charioteer of the wondrous war, who arrayed the army so that Duryodhana and the rest trembled, and gave the Five the victory. Where shall we seek those who [can] cure this disease, O mothers? — so she turns back the deeds they do by way of remedy — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+தீர்ப்பாரையாம்இனி எங்ஙனம்நாடுதும்? அன்னைமீர்!
+ஓர்ப்பால்இவ்வொண்ணுதல் உற்றநல்நோயிதுதேறினோம்
+போர்ப்பாகுதான்செய்து அன்றைவரைவெல்வித்த மாயப்போர்த்
+தேர்ப்பாகனார்க்கு இவள்சிந்தைதுழாய்த்திசைக்கின்றதே.
+
+**IAST transliteration**
+
+tīrppāraiyāmiṉi eṅṅaṉamnāṭutum? aṉṉaimīr!
+ōrppālivvoṇṇutal uṟṟanalnōyitutēṟiṉōm
+pōrppākutāṉceytu aṉṟaivaraivelvitta māyappōrt
+tērppākaṉārkku ivaḷcintaituḻāytticaikkiṉṟatē.
+
+**Verse translation:** Mothers, where shall we now seek someone who can cure her? After reflection we have discerned the noble affliction that has seized this bright-browed girl: her mind reels in longing for the wondrous charioteer who ordered the battle and gained victory for the five!
+
+**Commentary — introductory note:** The friend identifies the cause of the girl's affliction and dissuades the mothers from the supposed cures they are attempting.
+
+**Commentary — detailed explanation:** “Where shall we seek someone to cure her?” means, “Who, unlike ourselves, can remain sufficiently composed to remove this affliction?” “After reflection”: by examining the matter, we have understood the desirable love-sickness of this girl of beauty beyond the ordinary world. Kṛṣṇa personally made every arrangement for the war, including the ordering of the armies; he brought victory to the five Pāṇḍavas, beginning with Dharmaputra, and drove the sacred chariot in that astonishing battle. Her inner faculty is distracted and loses its composure because she longs to attain him.
+</details>
 </details>

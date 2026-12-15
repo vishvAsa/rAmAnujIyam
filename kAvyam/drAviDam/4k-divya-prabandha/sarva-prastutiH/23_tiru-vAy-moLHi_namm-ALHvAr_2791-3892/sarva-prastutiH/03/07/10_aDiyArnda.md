@@ -278,4 +278,38 @@ See nampiLLai‘s vyAkyAnam.
 - *adiyAr* … – As said in SvEthASvathara upanishath “*thamISvarANam paramam mahESvaram*” (that bhagavAn is the supreme lord for those who are considered as lords here \[in the material realm\]”, like there is no one superior to bhagavAn in lordship, AzhwAr takes up a position where there is no one superior to him in servitude. Like one who desires for wealth would want to have more wealth than other persons of his clan, more wealth than kshathriyas \[who rule huge kingdoms\], then the position of indhra \[being the lord of celestial world\] and finally even the position of brahmA \[being the lord of a whole material world containing 14 layers\], AzhwAr too desires for the ultimate state of servitude. \[Is he desiring for a particular level of servitude?\] Even now he is not stopping \[with seven level of adiyArs\] due to his preference/desire; but he is stopping since the poetic meter does not allow any more words in this pAsuram. \[Would it not be contrary to worldly understanding if we wanted to be servitors of the lowest of chaNdALas if they are devoted to bhagavAn?\] nanjIyar said “If we manifest servitude towards vaishNavas against the worldly understanding, then we will be regarded as being faithful to nammAzhwAr‘s desire”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. To my Father-Benefactor — who pressed the base of the earth [with his measuring feet], swallowed the earth, and in the guise of a peerless infant took his rest, doing the sweet [play] of yoga-slumber upon the banyan-leaf — [we are] the servants of the servants of the servants of the servants of the servants of the servants of his servants' servants. Commentary. (Aṭiyārnta) We are the servants, down the chain, of the servants of those who are servants, vanquished by the qualities of compassion, beauty, and the rest (kāruṇya-saundaryādi-guṇa) of him — who measured this world, swallowed it, and reposed upon the banyan-leaf — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+அடியார்ந்தவையமுண்டு ஆலிலையன்னவசஞ்செய்யும்*
+படியாதுமில்குழவிப்படி யெந்தைபிரான்தனக்கு*
+அடியாரடியார்தம்மடியாரடியார் தமக்கு
+அடியாரடியார்தம்* அடியாரடியோங்களே.
+
+**IAST-style transliteration**
+
+aṭiyārntavaiyamuṇṭu ālilaiyaṉṉavacañceyyum*
+paṭiyātumilkuḻavippaṭi yentaipirāṉtaṉakku*
+aṭiyāraṭiyārtammaṭiyāraṭiyār tamakku
+aṭiyāraṭiyārtam* aṭiyāraṭiyōṅkaḷē.
+
+**English translation of the pāsuram**
+
+Our father and Lord swallowed the earth once measured by his feet, and, with a peerless infant’s form, rested upon a banyan leaf. We are servants of the servants of the servants of the servants of the servants of the servants of his servants!
+
+**English translation of the commentary — Avatārikā**
+
+Just as seekers after wealth desire ever higher riches beyond what they already have, the Āḻvār, attracted to the wondrous behavior of the infant on the banyan leaf, desires the furthest possible limit of servitude to the servants of those devoted to him.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The world reached by his feet”: he placed the entire world, measured by his divine feet, within his belly, yet made a place for himself on a banyan leaf, as if even that leaf could sufficiently contain him. With the incomparable charm of his babyhood he took me into service and gave me life. To this Lord the chain of servitude to servants proceeds without end.
+</details>
 </details>

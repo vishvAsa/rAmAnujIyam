@@ -257,4 +257,9 @@ When asked “who is this person?” AzhwAr says
 - *nangaL pirAn avanE* – He is the only benefactor who will protect us. By the avadhAraNam (exclusivity indicated by “***E***” in *avanE*), it is indicated that it is not apt for us to pray for our result saying “*kUvudhal varudhal seydhidAy*“.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஓராயிரமாய் உலகேழளிக்கும், பேராயிரங் கொண்டதோர் பீடுடையன் காராயின காளநன் மேனியினன் நாராயணன் நங்கள் பிரானவனே. Verse. He of the greatness that holds a thousand names — each one becoming a thousandfold, protecting the seven worlds; he of the fine dark body like the [rain-]cloud; Nārāyaṇa — he is our Lord. Commentary. (ஓராயிரம்) When [the Āḻvār] had thus prayed [in 9.2], Emperumāṉ graciously said, "Must you pray thus? Do you not know the tangle of affection I bear you in my inmost heart?"; and contemplating (anusandhāna) those words, he becomes glad. [The Lord] who — each single sacred name becoming a thousandfold — has the thousand names that protect the seven worlds; who is endowed with innumerable auspicious qualities: omniscience, omnipotence, true resolve, compassion, gracious accessibility, tender love, and the rest (sarvajñatva-sarvaśaktitva-satya-saṅkalpatvakāruṇya-sauśīlya-vātsalya-ādy-asaṅkhyeya-kalyāṇa-guṇa-viśiṣṭa); of divine form like a blue rain-cloud, endowed with immeasurable qualities: beauty, fragrance, tenderness, loveliness, youth, and the rest  (saundarya-saugandhya-saukumārya-lāvaṇya-yauvana-ādyaparimita-guṇa-viśiṣṭa-nīla-megha-nibha-divya-rūpa) — that this very Nārāyaṇa should be the sovereign of all (sarveśvara)! — [thus,] all the vexation (innāppu) in his sacred heart being ended, he experiences (anubhava) the sovereignty over all (sarveśvaratva) of Emperumāṉ — so he does.
+</details>
 </details>

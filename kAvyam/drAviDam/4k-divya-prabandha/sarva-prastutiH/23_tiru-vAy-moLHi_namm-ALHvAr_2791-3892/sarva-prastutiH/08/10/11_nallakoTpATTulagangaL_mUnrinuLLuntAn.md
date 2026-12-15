@@ -419,4 +419,11 @@ emperumAn is pervading in the expansive three worlds and is having lotus flower
 मुल्लोकाललो आणुवणुवुना व्यापिंचि उन्न भगवानुडु, सुंदमैन कमल नयनमुलु कलवाडु;  अंदमैन आह्लादकरमैन आळ्वार्तिरुनगरिनि नियंत्रिंचु नम्माळ्वार्ल दिव्य पलुकुलतो सृष्टिंचबडिन वॆय्यि पाशुरमुललो ई पदिगान्नि अभ्यसिंचि पठिंचगलिगे वारु, गृहस्थाश्रमंलो तम भार्य पिल्ललु मॊदलैनवारितो विशिष्ठ तदीय शेषत्व स्थितिलो जीविस्तारु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நல்ல கோட்பாட்டுலகங்கள் மூன்றினுள்ளுந் தான் நிறைந்த அல்லிக்கமலக்கண்ணனை அந்தண் குருகூர்ச் சடகோபன் சொல்லப்பட்ட வாயிரத்துள் இவையும் பத்தும் வல்லார்கள் நல்ல பதத்தால் மனைவாழ்வர் கொண்ட பெண்டிர் மக்களே. Verse. On the petalled-lotus-eyed one who himself fills all the three worlds of good order — of the thousand uttered by Caṭakōpaṉ of the fair, cool
+
+Kurukūr, those who master these ten too will, in good estate (pada), flourish in [their] household, together with the wives and children they have taken. Commentary. (நல்ல) Those who master this Tiruvāymoḻi — which sets forth (pratipādana) Emperumāṉ, whose sacred eyes freshly bloomed (putukkaṇitta) with the delight (prīti) he gained on entering the world where the Āḻvār, of sole delight in servitude to the devotees (bhāgavata- śeṣataika-rati), dwelt — will gain servitude to the devotees (bhāgavata- śeṣatva) here [itself], and flourish together with [their] household (saparigraha) — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+</details>
 </details>

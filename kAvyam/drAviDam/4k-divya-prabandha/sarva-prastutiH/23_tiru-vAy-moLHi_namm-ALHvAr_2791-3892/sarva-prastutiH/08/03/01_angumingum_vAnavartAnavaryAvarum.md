@@ -262,4 +262,9 @@ See nampiLLai‘s vyAkyAnam.
 - *enbar saraNamE* – They would say that he is the means to fulfil their desires. There is none who realises that he is the desirable goal and is most tender-natured; \[instead\] they will send him to seek alms and face the arrows of the enemies.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அங்குமிங்கும் வானவர் தானவர் யாவரும் எங்கும் இனையை யென்று உன்னை யறியகிலா தலற்றி அங்கஞ் சேரும் பூமகள் மண்மகள் ஆய்மகள் சங்குசக்கரக் கையவனென்பர் சரணமே. Verse. There and here — the celestials, the demons, and all beings everywhere, unable to know you as "you are thus," clamour and call the One whose body Śrī, Bhūmi, and the cowherd-lady [Nīḷā] adorn, the One with conch and discus in his hands, [no more than] their means [to petty ends]. Commentary. (அங்குமிங்கும்) [The Āḻvār] graciously tells how, thus parted from Emperumāṉ and afflicted (vyasana), he is left without any companion (tuṇai). All the selves (ātman) — gods, demons (dānava), and the rest — that abide in the heavenly worlds beginning with svarga, in this world, and everywhere else, not knowing you as you truly are, "such is He," take you — who are the Lord (nāyaka) of Lakṣmī, Bhūmi, and Nīḷā; bearer of conch, discus, and mace (śaṅkha-cakra-gadā-dhara); the supremely attainable (parama-prāpya) — as a mere means (upāya) to the petty lordship (kṣudra-aiśvarya) that is all they seek. Therefore they are no companions to me — so he says.
+</details>
 </details>

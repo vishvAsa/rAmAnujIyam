@@ -281,4 +281,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kodiyEn …* – I who have committed sins to hear words said by my daughter who is imitating emperumAn. \[kOlangaLE\] the actions of my daughter; the efforts of my daughter.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொடிய வினை யாதுமிலனே என்னும் கொடிய வினை யாவேனும் யானே என்னும், கொடிய வினை செய்வேனும் யானே என்னும் கொடிய வினை தீர்ப்பேனும் யானே என்னும், கொடியா னிலங்கை செற்றேனே என்னும் கொடிய புள்ளுடையவ னேறக் கொலோ?, கொடிய வுலகத்தீர்க் கிவையென் சொல்லுகேன் கொடியேன் கொடியென் மகள் கோலங்களே? Verse. “I am one who has no cruel karma at all” — she says; “The cruel karma [itself] is I myself” — she says; “It is I myself who [also] work the cruel karma [-fruit on the hostile]” — she says; “It is I myself who [also] dispel the cruel karma [of the favourable]” — she says; “It is I who crushed the Laṅkā of the cruel [Rāvaṇa]” — she says. Has He of the fierce [Garuḍa-]bird descended [into her]? O [you] of the cruel world, what shall I tell of these — the [wondrous] guises of my daughter, [I] the cruel one, [she] the cruel [afflicted] one? Commentary. (கொடியவினை) She says, “I have no karma that is cruel — [karma] that torments [men] as it torments those subject to karma (karma-vaśya).” She says, “they are at my disposal.” She says, “it is I who [also] ripen for the hostile (pratikūla) the cruel sin (pāpa).” She says, “it is I who [also] dispel the cruel deed for the favourable (anukūla).” She says, “the Laṅkā of the cruel [Rāvaṇa] I laid waste at a stroke.” Has He, who has the great bird (Garuḍa) — cruel to the adversary (pratipakṣa) — for [His] mount (vāhana), come and descended [into her]? What shall I tell you — you who greatly harass [me], “tell, tell,” [about] the [wondrous] moods of my daughter, [I] who wrought the sin worthy of suffering thus? — so she says.
+</details>
 </details>

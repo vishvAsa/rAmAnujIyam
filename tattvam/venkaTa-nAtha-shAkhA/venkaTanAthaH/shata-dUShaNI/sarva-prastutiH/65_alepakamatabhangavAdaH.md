@@ -503,3 +503,470 @@ title = "65 अलेपकमतभङ्गवादः"
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 65 — Refutation of the Doctrine of Non-Adherence of Sin (*Alepaka-mata-bhaṅga-vāda*)**
+
+**Expanded translation from the supplied Sanskrit**
+
+> अशेषाश्रमबाह्यानामीश्वराज्ञाभरश्रमात् ।
+> अलेपकदशाभाजामवलेपोऽत्र लुप्यते ॥
+
+“Here the arrogance of those who hold themselves free from the burden of the Lord's commands, stand outside every āśrama, and claim a state in which actions cannot stain them, is removed.”
+
+There are some in this world who, abandoning all duties belonging to *varṇa* and *āśrama*, make themselves similar to the Cārvākas; they mingle indiscriminately with every group, even those whom traditional law treated as outcastes, reject the constraints of injunction and prohibition, and, while calling themselves “knowers of Brahman” by a special definition of their own, throw the world into confusion. Good people avoid even a conversation or debate with them, believing such contact dangerous, and withdraw at the sight of them. Seers have said that speaking with persons who carry outward marks of ascetics without genuine observance, neglect purity and sacred obligations, and reject gifts and ancestral offerings incurs grave fault. The passage is cited in the text as:
+
+> पुंसां जटाभरणमौण्ड्यवतां वृथैव …
+> मोघाशिनामखिलशौचबहिष्कृतानाम् …
+> … संभाषणादपि नरा नरकं प्रयान्ति ॥
+
+“People fall into hell even through conversation with men whose matted hair or shaven heads are merely ornaments, whose eating is vain, who are excluded from the discipline of purity, and who abandon the obligations specified there.” [The quoted line has competing words in the supplied transcript; the omitted middle portion has not been reconstructed.]
+
+Although, Deśika says, the same special fall cannot be assigned to people who were not regarded as eligible for the twice-born duties under discussion, he invokes traditional penalties against unauthorized hearing, teaching, and disturbance of Vedic observances. A traditional saying is quoted:
+
+> कपिलाक्षीरपानेन ब्राह्मणीगमनेन च ।
+> शूद्रे वेदाक्षरेणैव निष्कृतिर्न विधीयते ॥
+
+“For the offences here enumerated, including the hearing of a Vedic syllable by a Śūdra [in this cited legal tradition], no expiation is prescribed.” **Context note:** these are caste-restrictive prescriptions cited by the medieval author, not recommendations adopted by the translator. Nevertheless, in hope of restoring proper observance, Deśika undertakes the debate at some distance, as it were, from those he has censured. He cites a traditional justification for the necessity of instruction, even when the discussion would ordinarily be avoided:
+
+> यत्किञ्चिदपि कुर्वाणो विद्वद्गुरुनियोगतः ।
+> तेषां वचनसामर्थ्यात् प्रायश्चित्तीयते न च ॥
+
+“Even one performing an act of whatever kind at the order of a learned preceptor does not incur the need for expiation through the authority of that teacher's direction.” [The reading is somewhat rough.]
+
+**Is the claimed condition an āśrama?**
+
+Is the condition in which you live, condemned by reputable persons, an *āśrama* or not? If it is an āśrama, is it **a fifth distinct āśrama** beyond the four, or one of the four?
+
+It is **not a fifth**, because there is no prescription for a fifth āśrama in śruti, Smṛti, Itihāsa, or Purāṇa. Statements such as:
+
+> अथाश्रमं चरमं सम्प्रविश्य ।
+
+“Then entering the final āśrama,”
+
+refer plainly to the established āśrama of renunciation. The word *carama* means “last” and does not create a previously unknown fifth institution. You might cite descriptions of **sixteen** āśramas; these result from dividing the **four** into four varieties each.
+
+Nor can your observance be counted as **one of the four**. First, you yourself do not ordinarily admit that it is so; secondly, if you did, you would become bound to follow the authoritative texts. If you say that a rule of knowledge itself establishes a new special āśrama, speak that claim quietly in the presence of the Vedic learned, who will not admit persons who have not performed their required expiations to that stage. Your prolonged disregard of duties cannot be repaired by an effortless formula. Nor can you claim that unrestrained conduct itself is a great vow peculiar to your order, since no such vow is prescribed. If limitless unrestrained indulgence were the final sacred observance, why would the scriptures encumber people with innumerable burdensome rules that do not serve any human purpose?
+
+Perhaps you claim the **paramahaṃsa** kind of renunciation. But the Śāṭyāyanaka and other Upaniṣads, and the Smṛtis of Parāśara, Dattātreya, and others, specifically distinguish the *paramahaṃsa* while prescribing a manner of life and dress contrary to yours. You cannot make the general prescriptions of Manu and others concerning vessels, water strainers, pots, topknots, sacred threads, and threefold staffs apply to nobody. Disagreement persists even with one-staff renunciants who relinquish the sacred thread; the arguments of Bhāskara and Yādavaprakāśa can expose the basis of that dispute, as explained in the preceding vāda. How much more doubtful is your proposed condition, which expressly resembles non-Vedic practices? We already established that discussions of single and threefold staffs concern primary and secondary observances, not an arbitrary exemption.
+
+**The proposed division between visible and hidden paramahaṃsas**
+
+You may now say: “There are **two** kinds of *paramahaṃsa*: one whose dress and practices are openly marked, and one whose dress and practices are concealed. The Jābāla and Kauṣītaki texts, and the Bodhāyana, Śaunaka, Kratu, Kāpila, and Viśvāmitra traditions, as well as the Mahābhārata and various Purāṇas, prescribe staff and other signs; these establish the openly marked kind. But the Vājasaneya, Taittirīya, Ātharvaṇa, Bāṣkala and other sources, and the Gītā, Itihāsa, and Bhāgavata, speak of **abandoning everything**; these establish a hidden variety.”
+
+No. We shall show that the language of renunciation is chiefly concerned with **abandonment of attachment to fruits, egoistic agency, and the like**. Your suggested twofold classification is not supported merely by passages that can coherently bear those meanings.
+
+You may appeal specifically to a Maitrāyaṇīya Brāhmaṇa passage and the related Lokākṣi Gṛhya text. The former describes a wandering renunciant as wearing one garment, shaven, using his belly as a bowl, dwelling in solitude, entering a village for alms, and keeping purity; it says that he may (*kāmam*) take **one** bamboo staff. You infer from *kāmam* that the staff is optional. The latter describes the *paramahaṃsa* rite of renunciation, including cutting hair and casting aside a thread, and subsequently says that, proceeding silently in one direction, he may (*yadīcchēt*) take from the officiant a straight, bark-covered staff of his own height with the mantras:
+
+> इन्द्रस्य वज्रोऽसि ।
+> सखा मे गोपाय ।
+
+“You are Indra's thunderbolt.” “Friend, protect me.”
+
+You infer an unrestricted option from the words “if he wishes.” Likewise, a Vaikhānasa passage describes *paramahaṃsas* residing at tree roots, deserted houses, or cemeteries, either with clothes or without them (*sāmbarā digambarā vā*), and as unconcerned with pairs such as dharma and adharma, truth and falsehood, purity and impurity. You take “clothed or unclothed” as distinguishing the visible and the hidden mode.
+
+Further, the *Paramahaṃsa Upaniṣad* censures a **wooden** staff and recommends the **staff of knowledge** (*jñāna-daṇḍa*); so you conclude that a physical staff cannot be primary. Passages are cited:
+
+> न दण्डं न शिखां न यज्ञोपवीतं नाच्छादनं चरति परमहंसः ।
+
+“The paramahaṃsa does not carry a staff, topknot, sacred thread, or covering.”
+
+> ज्ञानदण्डो धृतो येन एकदण्डी स उच्यते ।
+> काष्ठदण्डो धृतो येन सर्वाशी ज्ञानवर्जितः ।
+> स याति नरकान् घोरान् महारौरवसंज्ञकान् ॥
+
+“He who carries the staff of knowledge is called the one-staff renunciant; the one who, without knowledge, carries a wooden staff and eats indiscriminately goes to the terrible hells called Mahāraurava.”
+
+Viṣṇu is quoted as saying:
+
+> अन्नार्थं लिङ्गमुद्दिष्टं न मोक्षार्थं विधीयते ।
+
+“External insignia are prescribed for securing food, not as the means of liberation.”
+
+And *Mokṣadharma* is invoked:
+
+> यतेः सत्यपि लिङ्गेऽस्मिन् ज्ञानमेव हि कारणम् ।
+> निर्मोक्षायेह दुःखस्य लिङ्गग्रामो निरर्थकः ॥
+> काषायधारणं मौण्ड्यं त्रिविष्टब्धं कमण्डलुः ।
+> लिङ्गान्यन्नार्थमेतानि न मोक्षायति मे मतिः ॥
+
+“Even when a renunciant has the insignia, knowledge alone is the cause of release from suffering; the collection of marks is itself useless for that release. Wearing saffron, shaving, the staff, and the water-pot are marks that serve for food, not for liberation—such is my view.”
+
+Other passages are read as promising liberation through absence of insignia or recommending an “unmanifest mark and unmanifest practice” (*avyakta-liṅga, avyakta-ācāra*). This, the opponent says, is the established twofold *paramahaṃsa* system.
+
+**Why these passages do not establish the proposed twofold order**
+
+These assertions are unsatisfactory. Even if the cited texts have venerable authors, expressions with other contexts and purposes do not establish your precise classification. Some quotations are textually or authoritatively uncertain: they are not cited by interpreters favourable to the proposed position such as Vijñāneśvara, and they were not decisively used to answer objections by learned opponents such as Yādava and Bhāskara. The solution is therefore twofold: some alleged authorities cannot confidently be established as śruti at all; others must be read according to their **different intended subjects**.
+
+The Maitrāyaṇīya and Lokākṣi passages do not need to prescribe an option between **staff and no staff**. The familiar option under discussion is between **one staff and three staffs**. The words can mean “He may accept one bamboo staff—or else the threefold staff.” “If he wishes” can similarly mean, “If he wishes to take a single staff, let him do so; otherwise let him take three staffs.” Otherwise how could a person described as “unclothed” (*jātarūpadhara*) also be receiving a staff? A man is not born carrying a bamboo staff, and even you do not recognize an unclothed, loose-haired, one-staff renunciant as your norm. If you say that he receives saffron dress at the same time as the staff, what is your evidence? If other Smṛtis supply it, you should use those same Smṛtis to resolve the apparent staff option as we have done. The described undressed stage may be the moment immediately **before** taking up the fresh insignia, followed by acceptance of the threefold or temporary onefold staff and robe.
+
+It is reckless to restrict the taking of a staff to **unlearned** renunciants, since the passage is itself addressed to a knower. Would you say that seers such as Kapila, Pañcaśikha, and Durvāsas, the great teachers such as Śaṅkara who carry the appropriate insignia, or the lines of Nāthamuni, Bhāskara, and Yādavaprakāśa, are all unlearned merely because they bear a staff? Such a claim pleases only a mind already committed to the conclusion.
+
+The Vaikhānasa text does not give a technical option between “visible” and “hidden” orders. It uses varied descriptions to praise **freedom from possession**. Just as the possibility of staying under a tree, in an empty house, or in a cremation ground does not institute three rigid orders, “clothed or unclothed” does not establish the requested fixed division. Nor does “for them there is no dharma or adharma, truth or falsehood, purity or impurity” grant permission to do evil or speak falsehood. If so, the permission would apply equally to the **openly marked** paramahaṃsas included by the same text, which even the opponent does not intend. Such statements indicate renunciation of binding attachment to pursuits beyond the duties appropriate to the order, not permission to violate its constitutive rules.
+
+As to the *Paramahaṃsa Upaniṣad*, the disparagement of a wooden staff is directed to **praising the staff of knowledge**, according to the interpretive principle:
+
+> न हि निन्दा निन्द्यं निन्दितुं प्रवर्तते, अपि तु निन्दितादितरत्प्रशंसितुम् ।
+
+“Censure need not be intended merely to condemn what it names, but may serve to praise something different from that which is censured.”
+
+Just as the criticism of sacrifice conducted at the wrong time can praise the correct time, the apparent criticism of the wooden staff can praise true knowledge. Otherwise **everyone** bearing the physical staff would be condemned to Mahāraurava, as if carrying it were one of the gravest sins; you would have to shun all staff-bearing renunciants. By the same reasoning, references to abandoning the topknot, thread, and covering have other intended aspects and cannot override direct prescriptions. Likewise, Smṛtis criticising insignia are chiefly directed against bearers of the marks who **lack the corresponding inner duties**. Their contexts make this plain.
+
+The statement “with unmanifest insignia and unmanifest conduct” naturally enjoins **concealment** of one's signs of greatness and conduct so that others will not show undue deference; it does not say “having no insignia and practising no conduct.” No special hidden-paramahaṃsa order of the sort proposed has therefore been demonstrated. The allowed distinctions between threefold and single staff, as already discussed, remain a different matter.
+
+The *Bhāgavata* is also cited as saying, in listing renunciants, that the last is *niṣkriya* (“without works”). But what follows? This alone does not establish a special hidden mode. The first three forms can be distinguished from a more advanced last form without turning *niṣkriya* into a new fifth class. And *niṣkriya* can mean relatively free from an abundance of **earlier kinds of activity**, just as someone with little wealth is called “poor”; it need not mean lacking every activity whatever. You yourself do not admit that **all** paramahaṃsas perform absolutely no acts, for this would abolish your own division between visible and hidden practices.
+
+One might invoke the prestige of Śaṅkara, described by his followers as a master of all scripture and reasoning, who in his *Upadeśasāhasrī* allegedly defended abandonment of all varṇa-and-āśrama duties. Merely praising the authority of the teacher does not force acceptance of a position contradicted by evidence. Those who contest Śaṅkara's doctrine of qualificationless nonduality and the alleged unreality of the world on the basis of scriptural proof are not obliged to accept every unrelated claim he supports. Arguments from bodilessness used to defend abandonment of duties have already been answered in the debate over liberation in embodied life: the body's connection to pleasure, pain, and prescribed action is established by experience, and the self's intrinsic distinction from the body does not make duties imposed upon **the embodied person** meaningless. Scripture which speaks of the self beyond the body does not thereby require the delusion that the body **is** the self. Thus the proposed unrestrained *paramahaṃsa* condition cannot be established.
+
+
+
+**Can knowledge eliminate every need for rules?**
+
+You may reply, “The real *paramahaṃsas* are persons indifferent to external sense-objects, who turn from forbidden actions and carry the true signs of renunciation. We call ourselves paramahaṃsas only in name.” But even the genuine persons so described do not abandon the insignia and duties appropriate to their particular āśrama.
+
+Moreover, what exactly is the **indifference to sense-objects** which is said to prevent prohibited acts? Is it complete indifference to **all** sound, touch, form, taste, and smell, or only to **some** objects? It is not the first: even among the persons you call realized, one does not find every aspect of interest absent while chewing and swallowing food. If you say that their apparent eating is unreal, the answer is too ungrateful even to contemplate: people who regard you as knowers of Brahman honour you at the first seat and offer you daily the four kinds of food according to your liking. How would they feel on being told that their offerings and your enjoying them are simply unreal? Moreover, by the same reasoning by which the enjoyments of a knower are cancelled, the enjoyments of the unknowing are cancelled: then **everyone** would enjoy the supposed indifference to objects without effort.
+
+If only **some** things are disliked, is the point a mere indifference to whatever objects happen to be disliked, or a specific avoidance of **prohibited** things? If the former, there is nothing special to knowers of Brahman, since other people too dislike some things. If the latter, why is the prohibited object disliked? Is it simply regarded as unpleasant, or is it recognized as a cause of harm **because scripture prohibits it**?
+
+It cannot be mere unpleasantness without further explanation. Does the object strike **every** person as unpleasant, like a weapon, fire, or thorns; does it strike **knowers alone** as unpleasant; or is no specific pleasantness perceived in it? The first contradicts common experience. The second contradicts the experience of the knowers themselves: when meat and similar foods are properly prepared, you cannot say that their response invariably resembles disgust at bitter neem. It is equally contrary to what observers infer from people's actions. If the defenders reply that the knowers only **pretend** to be pleased, like actors, we ask for the purpose of such a deliberate performance. An intention to deceive others or produce enjoyment in them has not been established. If the purpose is the knower's own benefit, the claimed complete indifference disappears. Eating and acting for desired objects cannot be explained as utterly unintentional.
+
+Perhaps the premise is rather that they **do not deliberately perform forbidden acts at all**. Still, unintentional prohibited actions can occur even in a knower. Freedom from *deliberate* misconduct follows from recognizing that forbidden action is a cause of harm **on the authority of scripture**. This is therefore the second account. But then the knower is guided by the **prohibitory** portions of scripture, and on the same grounds must also acknowledge its **positive prescriptions**. That is precisely what the opponent wishes to avoid, as indicated by the verse they themselves quote:
+
+> दग्धाखिलाधिकारत्वात् ब्रह्मज्ञानाग्निना मुनिः ।
+> वर्तमानः श्रुतेर्मूघ्नि नैव स्याद्विधिकिङ्करः ॥
+
+“Because the fire of Brahman-knowledge has burnt away all his eligibility for prescribed duties, the sage who stands at the summit of Vedic teaching is no servant of injunctions.”
+
+If that verse belongs to the **beyond-āśrama** theory, while the ordinary āśrama theory admits the two kinds of rule, then follow the dress and conduct enjoined for that āśrama, and we have no remaining quarrel.
+
+You may say that even without subordination to scripture, the knower abstains from prohibited acts merely because of deeply rooted **habits of abstention**. But such impressions restrain something **recognized as forbidden**. What is forbidden to someone who does not know Brahman would not, on your doctrine, remain forbidden to the knower. If it is no longer forbidden, the reason for automatic abstention disappears. Otherwise an ex-student entering household life would never perform acts once prohibited in student-life because he still had the habits of that earlier stage. If you say that household injunctions make such acts possible, what of ornaments and other acts **neither prescribed nor forbidden** in the new stage? The problem remains. If past prohibition alone creates a lifelong impression restraining activity even when the prohibition has ceased, the knower should abandon **every** kind of activity, since any given act has at some time been forbidden to persons of certain eligibility, place, or time.
+
+If you accept such complete inactivity as the knower's condition, we reply that it is not seen outside deep meditation or sleep. We do not deny that someone absorbed in samādhi can be temporarily inactive. But when that person returns to activity, injunctions and prohibitions again confront him.
+
+Perhaps he deliberately abstains for the **good of society** (*loka-saṃgraha*). Then the abstention is a restraint imposed by a recognised purpose, not an intrinsic incapacity to desire a forbidden object. The same social purpose will support observance of **positive** duties; indeed fear of harm caused to the community is itself a kind of responsiveness to what scripture forbids. Or perhaps the relish of Brahman-experience makes every smaller forbidden enjoyment tasteless. That would equally remove the desire for permitted but nonobligatory enjoyments, and the condition described would once again be that of samādhi, not ordinary active life. The same answers apply to the claim that an aged knower simply loses the capacity to enjoy certain pleasures. Distaste arising from lack of access or fear of powerful restrainers may occur, but such externally conditioned abstention cannot prove liberation from scriptural rules. Whenever the feared obstacle disappears, the possibility of indulgence returns.
+
+**A proposed condition outside every āśrama**
+
+The same refutation of intrinsic indifference applies to the theory of a condition beyond all āśramas. Why is **not belonging to an āśrama** supposed to be legitimate? (1) Because scripture expressly enjoins it? (2) Because it is implied by some indication (*liṅga*)? (3) Because the person cannot fulfil the duties? Or (4) for some other reason? None suffices.
+
+**Not the first.** There is no demonstrated positive injunction establishing this non-āśrama state. By contrast, hundreds of traditional statements explicitly prohibit remaining outside an āśrama, such as:
+
+> अनाश्रमी न तिष्ठेत्तु दिनमेकमपि द्विजः ।
+
+“A twice-born person should not remain without an āśrama even for a single day.”
+
+There is no grounds for arbitrarily restricting this injunction to persons who are **not** knowers: that restriction would require some contrary positive prescription concerning knowers, which has not been produced. Even for knowers, the issue is not that scripture forbids an inexpressible freedom from all āśramas, but that it forbids **unregulated conduct**. The Upaniṣad says:
+
+> नाविरतो दुश्चरितान्नाशान्तो नासमाहितः ।
+> नाशान्तमानसो वापि प्रज्ञानेनैनमाप्नुयात् ।
+
+“One who has not ceased from misconduct, who is not peaceful or collected, whose mind is not pacified, cannot attain Him even through knowledge.”
+
+You may cite texts which declare that sin does not adhere to a knower, as water does not adhere to a lotus leaf:
+
+> तद्यथा पुष्करपलाश आपो न श्लिष्यन्त एवमेवंविदि पापं कर्म न श्लिष्यते ।
+
+“Just as water does not cling to a lotus leaf, so sinful action does not cling to the person who knows thus.”
+
+Or the *Gītā*:
+
+> अनिष्टमिष्टं मिश्रं च त्रिविधं कर्मणः फलम् ।
+> भवत्यत्यागिनां प्रेत्य न तु सन्न्यासिनां क्वचित् ॥
+
+“Unpleasant, pleasant, and mixed—these three fruits of action arise after death for non-renouncers, but never for renouncers.”
+
+The answer is that passages which disallow misdeeds have already fixed the scope of the non-adherence teaching. It concerns **unintentional acts**, and exceptional acts in hardship, rather than deliberate transgressions. Bādarāyaṇa says:
+
+> सर्वान्नानुमतिश्च प्राणात्यये तद्दर्शनात् ।
+
+“Permission to eat all foods applies in danger to life, as that is seen [from scripture],”
+
+and:
+
+> शब्दश्चातोऽकामकारः ।
+
+“And scriptural wording [distinguishes] what is not done deliberately.”
+
+If you cite:
+
+> कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः ।
+
+“Doing works here alone, one should desire to live a hundred years,”
+
+followed by “action does not cling to the person,” we respond that the teaching concerns **detached action** auxiliary to knowledge or else praises knowledge. This is indicated by sūtra interpretations referred to in the source, including:
+
+> नाविशेषात् ।
+> स्तुतयेऽनुमतिर्वा ।
+
+“Not without distinction”; “Or permission [is given] for the sake of praise.”
+
+You might ask why the prohibition of misconduct should not similarly be interpreted as having some other purpose. No plausible alternative subject or purpose has been shown. If it is said merely to praise knowledge by contrast with wrongdoing, that is already the point: knowledge cannot accomplish what it is meant to accomplish **in someone who refuses to desist from misconduct**. The passage is not content simply to prohibit “attaining knowledge”; it says that someone not desisting from misconduct **does not attain Him**. An analogy to a statement denying a specific kind of food prepared with milk does not help; the context plainly presents conditions for **attaining Brahman**, and Brahman is not something already attained independently in the way that food may be available without a particular preparation.
+
+You may say that abstention from misconduct is needed only **to produce** knowledge, while after knowledge has arisen it is no longer needed and unrestrained action becomes permissible. But the scriptural phrase “cannot attain **Him**,” rather than merely “cannot attain knowledge,” makes misconduct an impediment to the **goal** itself. Moreover, we have argued that knowledge must be **continued up to final departure**. Therefore the disciplines needed for the continued and strengthened practice of knowledge must accompany it up to liberation. Passages like “doing works here” must consequently be understood as praising knowledge or prescribing action ancillary to knowledge, rather than granting lifelong freedom to do whatever one wishes.
+
+The same applies to *Gītā* verses praising the saving power of knowledge:
+
+> अपि चेदसि पापेभ्यस्सर्वेभ्यः पापकृत्तमः ।
+> सर्वं ज्ञानप्लवेनैव वृजिनं संतरिष्यसि ॥
+> यथैधांसि समिद्धोऽग्निर्भस्मसात्कुरुतेऽर्जुन ।
+> ज्ञानाग्निस्सर्वकर्माणि भस्मसात्कुरुते तथा ॥
+
+“Even if you are the worst sinner among sinners, you shall cross all evil by the boat of knowledge; as a blazing fire turns fuel to ashes, Arjuna, so the fire of knowledge turns actions to ashes.”
+
+> ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः ।
+> लिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥
+
+“The one who acts dedicating action to Brahman and abandoning attachment is not stained by sin, as a lotus leaf is not wetted by water.”
+
+> यस्य नाहङ्कृतो भावो बुद्धिर्यस्य न लिप्यते ।
+> हत्वापि स इमाँल्लोकान्न हन्ति न निहन्यते ॥
+
+“One without egoistic agency, whose understanding is not stained, does not [in that ultimate sense] kill or become bound by killing, even were he to kill these people.”
+
+These verses either **remove identification with agency and attachment to results from duty being performed** or praise the greatness of a particular knowledge. They do not provide an indication that arbitrary misconduct is allowed. Similarly, after stating:
+
+> अपिचेत्सुदुराचारो भजते मामनन्यभाक् ।
+> साधुरेव स मन्तव्यस्सम्यग्व्यवसितो हि सः ॥
+
+“Even if a person of very bad conduct worships Me with undivided devotion, he is to be regarded as good, for his resolution is right,”
+
+the *Gītā* immediately continues:
+
+> क्षिप्रं भवति धर्मात्मा शश्वच्छान्तिं स गच्छति ।
+
+“He quickly becomes righteous and attains enduring peace.”
+
+The following clause explains the previous clause; it does not establish a permanent license for bad conduct.
+
+
+
+**The injunction to remain “like a child” does not enjoin childish misconduct**
+
+**Objection.** The Upaniṣad says:
+
+> तस्माद्ब्राह्मणः पाण्डित्यं निर्विद्य बाल्येन तिष्ठासेत् ।
+
+“Therefore, having passed beyond learnedness, the Brahmin should wish to abide in childlikeness.” Does this prescription of *bālya* not establish freedom of behaviour and eating as one pleases?
+
+**Answer.** Here “childlikeness” cannot mean literally possessing the state of a child at a particular age: age cannot be assumed by an act of will. One can, however, adopt the conduct of a child **in the particular respect of not disclosing one's eminence**. That is what the instruction prescribes. Otherwise it would contradict the preceding prohibitions. Bādarāyaṇa accordingly says:
+
+> अनाविष्कुर्वन्नन्वयात् ।
+
+“Without displaying [one's greatness], because of the connection [of the teaching].” The Smṛti likewise tells the wise yogin:
+
+> जानन्नपि हि मेधावी जडवल्लोकमाचरेत् ।
+> सम्मानना परां हानिं योगर्धेः कुरुते यतः ॥
+
+“Even though he knows, an intelligent person should move among people as though dull, because honour brings great harm to yogic accomplishment.” The conduct in question is a means to humility and yoga, not a dispensation to violate a prohibition.
+
+Deśika then examines the statements of Sanatsujāta. They begin with the man who sees the indwelling Self in all beings, who regards all as related through the Self of all, and who can therefore declare, in the language of the inner Self:
+
+> अहमेवास्मि वो माता पिता पुत्रोऽस्म्यहं पुनः ।
+> आत्माऽहमस्य सर्वस्य यच्च नास्ति यदस्ति च ।
+
+“I am your mother, your father, and again your son; I am the self of everything here, whatever exists and whatever does not.” These are to be understood in the setting of realisation of Brahman as the inner Self, not as a declaration that one's embodied personality may do whatever it likes. Sanatsujāta describes the proper conduct of such a person, and recommends that the nature of his spiritual attainments remain concealed. He also condemns mistaking the self for what it is not:
+
+> योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते ।
+> किं तेन न कृतं पापं चोरेणात्मापहारिणा ॥
+
+“What sin has not been committed by the thief of his own self, who apprehends the self as being otherwise than it really is?” The instruction that a disciplined and wise person should *appear* undiscerning means precisely that he should avoid honour while remaining disciplined. Passages speaking of concealment of one's own power, silence, and the avoidance of respect make the same point.
+
+A Taittirīya passage also describes a knower behaving like a dancer or madman, with altered movement and speech, and says that people may then reproach him, whereby his sin is removed. This is an observance in which appearance or ridicule aids the removal of sin; it does **not** prescribe adultery, indulgence in prohibited things, or the cessation of obligatory and occasional duties. Manu states:
+
+> सम्मानाद्ब्राह्मणो नित्यमुद्विजेत विषादिव ।
+> अमृतस्येव चाकाङ्क्षेदवमानस्य सर्वदा ॥
+
+“A Brahmin should always shrink from honour as from poison and long for disrespect as for nectar.” Other Smṛtis commend the wise person whose learning and good conduct are not conspicuous, who moves as though blind, dull, or mute, who **does not abandon his own observance** (*svācārasya aparityāgaḥ*), conceals his influence, and does not grasp after possessions. The decisive phrase is the explicit preservation of his proper conduct.
+
+Thus the second alleged ground for exemption, an inferential indication supplied by these texts, also fails. An inferred indication does not prevail against direct scriptural instruction. Nor has the inference actually been established.
+
+**Jaḍabharata: the concealment of a yogin, not license for misconduct**
+
+The *Viṣṇupurāṇa* recounts that Bharata, after discarding a previous body, was born in a pure family of yogins with recollection of his earlier birth. He knew the teaching of the scriptures and perceived the self as distinct from matter, and the same self in relation to all beings. Nevertheless, after his initiation he did not recite the lesson given by his teacher, accepted no formal instruction in the ordinary fashion, replied in rustic and unintelligent-sounding words, wore soiled clothing, and allowed others to despise him. The stated explanation is:
+
+> सम्मानना परां हानिं योगर्धेः कुरुते यतः ।
+> जनेनावमतो योगी योगसिद्धिं च विन्दति ॥
+> तस्माच्चरेत वै योगी सतां वर्त्म न दूषयेत् ।
+
+“Because honour seriously injures yogic accomplishment, the yogin, despised by the public, obtains success in yoga. Therefore the yogin should conduct himself **without corrupting the path of the good**.” Reflecting upon a saying attributed to Hiraṇyagarbha, Bharata displayed himself with the appearance of a dull or deranged man, accepted whatever simple food came, and was put to work in the fields by relatives. The king of Sauvīra's official later took him for a man suitable to carry a palanquin. Another passage says that yogins of unrecognised identity wander the world in various forms for the benefit of people.
+
+Nothing in this narrative says that Bharata intentionally performed irreligious acts or overturned religious discipline. His nonperformance of some ritual actions is accounted for by the particular brahmacārin condition attributed to him. Most importantly, the narrator expressly says that he did not spoil the path of the good. The *Bhāgavata* depicts him wearing the sacred thread, asking:
+
+> कस्त्वं निगूढश्चरसि द्विजानां बिभर्षि सूत्रं कतमोऽवधूत ।
+
+“Who are you, who walk concealed among the twice-born and wear the thread? What sort of wandering ascetic are you?” Thus “concealed” means concealing distinction, not being without an order of life. “Though initiated, he did not recite the Veda taught by his teacher” does not negate the initiation. That he did not engage in ordinary repeated instruction may be explained by recollection from a former birth or by mastering the teaching at one hearing. Deśika offers these as interpretive possibilities, not as textual claims about every such ascetic.
+
+**Durvāsas, Ṛbhu, Śuka, and Saṃvarta**
+
+The occasional madman-like vows associated with Durvāsas and others may similarly seek the fruit of being despised; they are not constant abandonment of every āśrama. Durvāsas is also represented as subsequently adopting the renunciant's dress and staff. **Objection.** But Ṛbhu, Śuka, and Saṃvarta are sometimes described as naked. **Reply.** Nakedness itself can constitute a special traditional vow of particular qualified persons, enduring rain, wind, and heat. It does not establish the unrestricted condition sought by the opponent. Moreover, if Saṃvarta were wholly outside the orders of life, how was he selected as an officiating priest by a king? Officiating belongs to a qualified ritual condition. Particular rites can accommodate exceptional life circumstances, but these do not turn the entire structure of eligibility upside down.
+
+**Objection.** In the account of Śuka, hundreds of courtesans are said to have rushed toward him, and the women of the inner apartments showed him their beautiful garden and attended him after his meal. **Reply.** It has not been proved that he took prohibited food or associated with them in a prohibited fashion. They may be described as serving him because, after he had eaten suitably offered food, the female attendants waited on him with fans and other implements. The narrative chiefly tests Śuka's observance of celibacy. The supposed indication of forbidden eating is therefore unsupported. When Śuka later asks Janaka:
+
+> विज्ञाते तु परे तत्त्वे प्रत्यक्षे हृदि शाश्वते ।
+> किमवश्यं हि वस्तव्यमाश्रमेषु वनेषु च ॥
+
+“When the supreme, eternal reality has been immediately known in the heart, why must one necessarily live in the āśramas or in the forest?” Janaka's answer recommends the performance of the duties of those orders **without attachment**.
+
+**Objection.** The same narrative says that without knowledge and discriminative realisation there is no liberation; knowledge comes through the guru; a teacher is a boatman and knowledge a boat; after crossing one should abandon both. It then says:
+
+> त्यज धर्ममधर्मं च त्यज सत्यानृते अपि ।
+> उभे सत्यानृते त्यक्त्वा येन त्यजसि तं त्यज ॥
+
+“Abandon righteousness and unrighteousness; abandon truth and falsehood. Having abandoned both truth and falsehood, abandon also that by which you abandon them.” **Reply.** The abandonment of boatman and boat is after one has **crossed**, so it cannot show that the assisting teacher and knowledge are unnecessary before liberation. Likewise another verse interprets abandoning dharma and adharma as the abandonment of attachment and wrongdoing, not the repudiation of prescribed observance:
+
+> त्यज धर्ममसङ्कल्पात्त्यजाधर्ममहिंसया ।
+
+“Abandon [self-interested attachment to] dharma through the absence of self-regarding resolve; abandon adharma through harmlessness.” The conjunction of these statements must govern how the stronger-sounding injunctions are understood.
+
+The *Bhāgavata* describes the appearance of the youthful Vyāsa's son, Śuka, walking alone, satisfied with his own gain, followed by children, unclothed, with dishevelled hair, and with **unrecognisable marks** (*alakṣya-liṅga*). Deśika takes “unrecognisable” as concerning the concealing of ordinary bodily marks through this particular naked observance, not as a categorical teaching that Śuka has no religious qualification or discipline at all. In the *Aśvamedhika* account, Saṃvarta, son of Aṅgiras, moves about naked, appearing mad and unsettling the people; yet he is expressly introduced as **righteous** (*dhārmika*) and associated with recurrent attendance at a holy place, Kāśī. The narrative praises a peculiar outward vow, not a repudiation of righteousness.
+
+**The Ajagara teaching and the distinction between accepting what comes and seeking what is forbidden**
+
+The opponent next points to the “python-vow” (*ājagara-vrata*). Bhīṣma tells Yudhiṣṭhira of Prahlāda's conversation with a tranquil Brahmin, who appears unconcerned with the ordinary pursuit of dharma, wealth, and pleasure. Prahlāda first praises him as peaceful, restrained, free from envy, and discerning even while moving like a child. Consequently, the line that the Brahmin “does not attend to dharma and wealth or pursue pleasure” concerns **desire-driven** pursuits, not desertion of duty. Otherwise it would conflict with the speaker's later reference to accepting what is *dharmya*—consistent with dharma.
+
+The Brahmin speaks of impermanence and of the awareness that all creatures are marked for death; he eats what comes without effort, sometimes a large meal, sometimes nothing for days, sometimes coarse particles or oil-cake, sometimes rice and rich food; he wears bark-cloth, linen, skins, or costly garments as they happen to be available; he sleeps sometimes on the ground and sometimes in a mansion. The principle of his observance is stated in the citation:
+
+> न सन्निपतितं धर्म्यमुपभोगं यदृच्छया ।
+> प्रत्याचक्षे न चाप्येनमनुरुन्धे सुदुर्लभम् ।
+
+“I do not reject a lawful enjoyment that has come of itself; nor do I pursue it when it is difficult to obtain.” The words **lawful enjoyment** must be retained. The yogin refrains from chasing rare pleasure, but this does not license prohibited food or conduct. Further verses praise one who wanders without begging for honour, accepting available clothing and lodging, concealing oneself from praise, and remaining silent. These describe **unattachment**, not rejection of all injunctions. The appearance of dullness is repeatedly explained in terms of the avoidance of respect.
+
+The *Bhāgavata* also describes the apparently extraordinary *ājagara* and cow-or-deer-like observances of Ṛṣabha, including eating, drinking, and bodily activity in ways disapproved by ordinary society. Deśika construes these as special yogic vows by which the yogin courts contempt and curbs vanity. Even here, he says, the narrative's praise of *pāramahaṃsya-dharma*, marked by devotion, knowledge, and detachment, shows that it is **a particular discipline**, not an instruction to overthrow the structure of religious commands.
+
+**The avadhūta's twenty-four teachers and the expression “eating everything”**
+
+King Yadu questions a wandering, fearless Brahmin who appears happy and unstained by greed while others are burned by desire. The wanderer answers that he learned from twenty-four teachers, beginning with the earth, wind, space, water, fire, moon, and sun. The lessons include the yogin's nonattachment like the wind, and being unpolluted like fire:
+
+> विषयेष्वाविशन् योगी नानाधर्मेषु सर्वतः ।
+> गुणदोषव्यपेतात्मा न विषज्येत वायुवत् ॥
+> तेजस्वी तपसा दीप्तो दुर्घर्षोदरभाजनः ।
+> सर्वभक्षोऽपि युक्तात्मा नाधत्ते मलमग्निवत् ॥
+
+“The yogin may come into contact with diverse things and their characteristics, yet remain unattached like the wind. Blazing with austerity, powerful and hard to overcome, even when likened to a fire that consumes all, the disciplined person does not take on impurity.” Deśika takes “eating all” as a **comparison in praise**, marked by the particle *api* (“even”), not as a norm cancelling food rules. The earlier question itself identifies the wanderer's freedom from possession and conceit, and that remains the intended reply.
+
+**Objection.** Some mendicants use their palm as a bowl. The cited instruction says:
+
+> स्तोकं स्तोकं ग्रसेद्ग्रासान् देहो वर्तेंत यावता ।
+> गृहानहिंसन्नातिष्ठेद्वृत्तिं माधुकरीं मुनिः ।
+> सायन्तनं श्वस्तनं वा न संगृह्णीत भिक्षितम् ।
+> पाणिपात्रोदरामात्रो मक्षिकेव न स्रंग्रही ।
+
+“The sage should take morsels little by little, just enough to maintain the body, subsisting on alms without troubling homes. He should not store alms for the evening or tomorrow; with hand as bowl and stomach as measure, he should not collect, like the bee.” **Reply.** This concerns the **abandonment of permanent vessels and hoarding**, not license regarding anything edible. Some traditions allow the renunciant temporarily to collect alms in a fallen leaf folded into a receptacle; the operative rule is about nonpossession.
+
+Another cited instruction speaks of the knowledgeable, detached devotee leaving behind external *liṅgas* and āśramas and moving beyond injunction, playing like a child, moving like a dullard, speaking like a madman, and taking whatever lodging, clothes, and food arise. Deśika again takes this as prescribing inner freedom from egoistic agency **while doing what is appropriate**. Otherwise, why does the very sentence use an injunction—“he should move” (*caret*)—to enjoin conduct allegedly beyond every injunction? The interpretation must avoid that contradiction.
+
+**Vararuci, special vows, and the examples of deities**
+
+The opponent cites words attributed to Vararuci:
+
+> देहजात्यादिसम्बन्धान् वर्णाश्रमसमन्वितान् ।
+> भावानेतान् परित्यज्य स्वं भावं भावयेद्बुधः ।
+> सर्वोपाधिविनिर्मुक्तं चैतन्यं यन्निरन्तरम् ।
+> तद्ब्राह्मणमिति ज्ञात्वा कथं वर्णाश्रमी भवेत् ॥
+
+“The wise person should relinquish conceptions arising from connection with body, birth, and the social and religious orders, and contemplate his own real nature. Knowing the continuous consciousness free from limiting adjuncts as Brahman, how can he remain subject to an āśrama?” If this is the teaching of a trustworthy sage, Deśika says it must be interpreted consistently with the authoritative prescriptions for these very orders, as an instruction in contemplating the pure self distinct from the body. If instead it purports to overthrow all those prescriptions by speculative argument alone, he rejects its authority, comparing that move with materialistic doctrines attributed to Bṛhaspati. The Vidura narrative is also dealt with under the earlier account of nonattachment.
+
+A restrictive Smṛti verse lists six acts, including independent recitation, austerity, pilgrimage, wandering asceticism, mantra practice, and deity worship, as grounds of fall for certain women and Śūdras outside their specified duties. Deśika acknowledges that there are, however, **particular permissions** for specific vows even among persons outside the three traditionally initiated classes, just as special renunciation may be allowed to a Kṣatriya. The situation does not establish the omission of the sacred thread by one who was never invested with it in the first place. Naked ascetics who are authoritative examples maintain exceptional celibacy; the Vedic references to wind-clad sages concern such ascetic discipline, not possession of fine garments, indiscriminate sensual indulgence, or reproduction without restraint. Sanatkumāra and the other ever-young sages are presented as remaining childlike while absorbed in meditation on Brahman.
+
+The naked observance of Paśupati is, on one approach, a particular Pāśupata vow whose religious eligibility requires independent proof. A different account treats certain divine acts as belonging to independent divine power and explicitly refuses to make them rules for ordinary practitioners:
+
+> न देवचरितं चरेत् ।
+
+“One should not imitate the conduct of a deity.” A further Smṛti says:
+
+> दृष्टो धर्मव्यतिक्रमः साहसं च पूर्वेषाम् ।
+> तेषां तेजोविशेषेण प्रत्यवायो न विद्यते ।
+> तदन्वीक्ष्य प्रयुञ्जानः सीदत्यवरजः ॥
+
+“Transgressions of conventional rules and daring actions are seen among the ancients; through their extraordinary power these do not cause the same injury to them. An inferior person who imitates them meets ruin.” Deśika invokes the distinction whether the subject is an omnipotent Lord or another person endowed with exceptional *tejas*; neither grants carte blanche to an ordinary aspirant.
+
+For the same reason, the Lord's free play as the son of Nanda, including the encounters with the cowherd women, cannot justify the opponent's conduct. Deśika appeals to Parāśara's explanation that Bhagavān is not subject to karmic compulsion, and that the women's attachment to Him can be a means to liberation. In his interpretation the Lord, while adopting the role of the cowherd boy, was not legally subject to all the duties that would apply when later adopting the role of an adult Kṣatriya of the Yadu line. The girls had sought the Lord Himself as their spouse through vows connected with former births and divine manifestation. The Lord's granting their desires is not a human transgression. When Kṛṣṇa manifests the role of Vasudeva's son, the narratives depict Him as rigorously observing ritual duties:
+
+> न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किञ्चन ।
+> नानवाप्तमवाप्तव्यं वर्त एव च कर्मणि ॥
+
+“Arjuna, there is nothing I must do in the three worlds, nothing unattained that I need obtain; nevertheless I continue to act.” Other cited accounts show Mādhava performing water-rites, recitation, fire-oblations, and worship of the rising sun. At the restoration of the child in Uttarā's womb, burned by Aśvatthāman's weapon, the Lord solemnly invokes His truth and celibate integrity:
+
+> यदि मे ब्रह्मचर्यं स्यात् सत्यं च मयि तिष्ठति ।
+> अव्याहतं ममैश्वर्यं तेन जीवतु बालकः ॥
+
+“If I possess celibate purity and truth abides in Me, and My sovereign power is unobstructed, by that let the child live.” Here again, the cited divine actions cannot be used as precedents for unrestricted human conduct.
+
+**“Beyond the āśramas,” “abandon all dharmas,” and the Gītā's meaning of renunciation**
+
+One might take the *Śvetāśvatara Upaniṣad*'s concluding reference to the person who is *atyāśramin* to establish a fifth or unregulated condition. Deśika answers that the term can denote someone established in a **distinguished** order, or a person who has passed through three earlier stages into the remaining order, or some other meaning not at odds with the explicit provisions of the texts. The words cannot abolish hundreds of clearer injunctions.
+
+The Gītā's statements about doing “bodily action only,” abandoning all undertakings, and “abandoning all dharmas,” must be understood—according to context—as renouncing the **appropriation of the fruits**, self-conceited agency, and reliance upon separate means as independent of God; or as having a particular previously defined set of actions in view. Arjuna asks for the nature of *sannyāsa* and *tyāga*. The Lord answers:
+
+> एतान्यपि तु कर्माणि सङ्गं त्यक्त्वा फलानि च ।
+> कर्तव्यानीति मे पार्थ निश्चितं मतमुत्तमम् ॥
+> नियतस्य तु संन्यासः कर्मणो नोपपद्यते ।
+> मोहात्तस्य परित्यागस्तामसः परिकीर्तितः ॥
+
+“Even these actions are to be performed, relinquishing attachment and their fruits; this, Arjuna, is My decided and highest judgment. The renunciation of obligatory action is inappropriate; abandoning it through delusion is declared to be dark (*tāmasa*).” Therefore the verse saying that one who delights in the self “has nothing to do,” and whose benefit is not dependent on action or nonaction, concerns either the condition of **liberation** or **absorption in samādhi**, rather than the general life of one still engaged in actions.
+
+Likewise, “Not through action, not through progeny, not through wealth, but through renunciation some attained immortality”; “renunciation surpassed [the other austerities]”; and the question “Why should we study, sacrifice, or seek children when for us the Self is the world of Brahman?” must be distributed, as appropriate, between special forms of dedication and the surrender of possessions, consequences, and independent claims to attainment. Even if the words “relinquishing all āśramas” could be read somewhere, the earlier contextual distinctions would still apply. In fact the Upaniṣad establishes the three branches of duty and says that the person established in Brahman gains immortality:
+
+> त्रयो धर्मस्कन्धाः ।
+> ब्रह्मसंस्थोऽमृतत्वमेति ।
+
+“There are three branches of dharma ... The one established in Brahman attains immortality.” Again it describes the man who continues in his discipline for **his whole life**, reaches Brahmaloka, and does not return. Elsewhere the author contrasts works lacking knowledge, whose fruits terminate, with works guided by knowledge that participate in an enduring goal. Hence one should not construe the texts as requiring the deliberate abandonment of every appropriate duty while living.
+
+Nor should little-known or damaged books, or texts suspected of tendentious insertions, be preferred over clear and well-known Śruti, Smṛti and Itihāsa. Even genuine but obscure passages must, Deśika argues, be interpreted in agreement with established teachings. This completes the rejection of the alleged **third ground** for non-āśrama status: neither a valid implied scriptural teaching nor an inference from putative *jīvanmukti* has been supplied. The claim that an eternally liberated person automatically belongs to every āśrama fares no better, because the teaching about the means to liberation distinguishes the relevant conditions.
+
+**The remaining proposed grounds for being outside every āśrama**
+
+**Fourth: the behaviour of earlier teachers.** Perhaps, says the opponent, Gaudapāda and Hari and others behaved thus; this supplies authoritative precedent. Deśika rejects the inference and challenges the qualifications of the claimed exemplars; by this method, he asks, why not treat Dharmakīrti and representatives of Buddhist or materialist traditions as norms simply because they practised what they taught? If the opponent admits that any public manner of life can be adopted to win support and a livelihood, Deśika replies that he has now confessed the very pragmatism for which he censures materialists. To the objection that such persons are actually *called* knowers of Brahman, he replies that a conventional name can rest on confusion, just as lofty religious titles are sometimes attributed to people who do not live up to them. A self-description or honorific bestowed by dependents does not independently establish spiritual knowledge.
+
+**Fifth: fear of disrupting contemplation through ritual obligations.** Deśika grants that this at least states an intelligible **motive**: the person is reluctant to endure the trouble of prescribed duties because these seem to interrupt meditation on the self. But dislike of labor is not a religious exemption. For an able person, wilful neglect incurs either need for expiation or the consequences provided by the texts. The Gītā calls an abandonment produced merely by the fear of bodily inconvenience **rājasa**, or passion-governed:
+
+> दुःखमित्येव यत्कर्म कायक्लेशभयात्त्यजेत् ।
+> स कृत्वा राजसं त्यागं नैव त्यागफलं लभेत् ॥
+
+“Whoever abandons action because it is painful, from fear of bodily hardship, performs passionate renunciation and does not obtain its fruit.”
+
+**Sixth: incapacity.** Incapacity would be relevant if it were **genuine and unavoidable**: scripture does not command the impossible. But a person able to do the same acts as others, while claiming privately to be incapable, has shown no real exemption. Traditional witnesses to deeds are invoked:
+
+> आदित्यचन्द्रावनिलोऽनलश्च द्यौर्भूमिरापो हृदयं यमश्च ।
+> अहश्च रात्रिश्च उभे च सन्ध्ये धर्मश्च जानाति नरस्य वृत्तम् ॥
+
+“The sun, moon, wind, fire, heaven, earth, waters, heart, Yama, day and night, both twilights, and Dharma know the conduct of a person.” Even in the absence of a particular spouse or household condition, the duties genuinely common to the person remain; remedies and consequences are specified if they are omitted.
+
+**Seventh: a general claim that no sin adheres to the knower.** This has already been rejected: a broad assertion is insufficient when the opponent cannot identify a specific, authoritative permission for **deliberate wrongdoing**. No immunity from intentionally committed misdeeds follows.
+
+**Final objection: honouring devotees irrespective of social rank**
+
+**Objection.** Do you not yourselves honour devotees of Bhagavān even among those whom your inherited social classifications regard as low-born? Why, then, do you condemn an overthrow of social boundaries while allowing this special treatment?
+
+**Reply.** Deśika distinguishes two cases. First, there is the **honour or icon-worship of devotees who have become liberated**. They have, by the particular power of devotion to Bhagavān, exhausted ignorance, past action, latent tendencies, and embodied relations, and manifest a likeness to the Lord. According to the texts about worship of devotees, an image resembling the former embodied appearance of such a liberated devotee may be installed and worshipped as an identifying representation. The devotee is now beyond former social affiliations, analogous to Ananta, Garuḍa, and Viṣvaksena, and moves with the Lord in the liberated condition. Thus the honour given to such an image is governed by its own scriptural teaching, not by a supposed freedom to disregard all conduct.
+
+Second, there is the **honour owed to living devotees** still embodied. Such devotees acquire a genuine excellence through devotion, which is to be acknowledged. But, Deśika argues within the historical system of his text, this does not entail declaring that their embodied conditions never existed, or discarding every conventional differentiation in practical conduct. One may pay respect mentally and verbally even where particular forms of physical interaction were restricted by those conventions. He uses the analogy of honoring one's own mother despite observances governed by particular bodily conditions. The scriptural principle is:
+
+> मद्भक्तान् शूद्रसामान्यान्नावमन्येत बुद्धिमान् ।
+
+“A wise person should not treat My devotees with contempt as if they were merely ordinary Śūdras.” He adds the analogy of beings or officials honored through the favour of a king: that particular exaltation must be recognized without automatically erasing all differences among the people honored. Because Bhagavān is the King of kings, association with Him confers a special dignity. Ananta, Garuḍa, and other ancient devotees are also portrayed as freely assuming incarnate forms; their installation and worship should be decided by the rules governing such devoted beings, comparable in this respect to worship of divine manifestations such as Rāma and Kṛṣṇa.
+
+Thus, Deśika concludes, honouring devotion and liberated devotees is not the same proposition as granting an embodied knower unrestricted licence to perform forbidden deeds. The opponent's final attempt to claim a symmetrical inconsistency fails.
+
+> इति शतदूषण्याम् अलेपकमतभङ्गवादः पञ्चषष्टितमः ॥
+
+“Thus ends the sixty-fifth debate in the *Śatadūṣaṇī*, refuting the doctrine of non-adherence [of sin].”
+
+**Explanation in simple terms**
+
+The opponent's claim is that once a person truly knows Brahman, the ordinary categories of duty, prohibition, and social observance no longer apply; spiritually speaking, nothing can stain that person. Deśika's criticism is not that a genuine knower lacks unusual freedom from worldly ambition. His criticism is that **detachment is being confused with moral impunity**. He asks what textual authority creates a fifth order outside the four recognized āśramas, or declares misconduct permissible for all knowers. He believes neither exists.
+
+A series of celebrated narratives looks, on a cursory reading, like evidence for a life outside norms: Jaḍabharata behaves as if foolish, Śuka is depicted naked, Saṃvarta wanders wildly, the python-vow welcomes food and lodging without conventional planning, and the avadhūta says he has learned from wind and fire. Deśika keeps pointing to qualifying details: Jaḍabharata explicitly **does not damage the path of good conduct**; the python-vow accepts what is **lawful** without pursuit; concealment of greatness means reducing conceit, not acquiring the right to harm others; and religiously extraordinary or divine beings do not furnish automatic precedents for an ordinary person. Even strong-sounding commands to “abandon all” are interpreted by their contexts as releasing grasping after merit, egoistic agency, and fruit, while ordinary obligations continue during embodied life.
+
+His final distinction is important for his own Viśiṣṭādvaita position: devotional excellence must be respected, including in those previously excluded from social honor, but this does not prove his opponents' broader claim that all religious forms are intrinsically void. These social arguments are descriptive of a historical religious text and its legal assumptions, not claims that those traditional hierarchies ought to be imposed today.
+
+**Source note:** The supplied Sanskrit contains uncertain and sometimes corrupt textual readings, especially in long inherited quotations. This chapter preserves major Sanskrit excerpts and follows the sequence of the source argument; it is a close extended rendering, **not** a line-for-line critical translation of every quoted verse.
+
+---
+
+---
+</details>
+
+</details>

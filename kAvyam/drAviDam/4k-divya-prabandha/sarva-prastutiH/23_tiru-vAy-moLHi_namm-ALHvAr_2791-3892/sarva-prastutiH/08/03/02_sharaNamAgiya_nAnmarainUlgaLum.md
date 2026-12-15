@@ -268,4 +268,11 @@ See nampiLLai‘s vyAkyAnam.
 - *ALAyE* – Why are they considered as servitors? Just as those who desire to serve bhagavAn, they too had *bhagavath bhajanam* (worshipping him) and they too had *anthima smruthi* (thoughts in the final moments before death).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சரணமாகிய நான்மறை நூல்களுஞ் சாராதே மரணந்தோற்றம் வான்பிணி மூப்பென்று இவை மாய்த்தோம் கரணப் பல்படை பற்றறவோடுங் கனலாழி அரணத்திண் படையேந்திய ஈசற்கு ஆளாயே. Verse. Not resorting even to the four Vedas that [others take as their] refuge — [saying] "we have made an end of these: death, birth, great disease, old age" — [they cling only to] becoming servants of the Lord (Īśa) who bears the fiery discus, that firm weapon of protection, merely to make the manifold weapons of the senses flee without a hold.
+
+Commentary. (சரணமாகிய) Having said that the seekers of lordship (aiśvarya-arthin) are no companions to him, he now says that the seekers of kaivalya (kaivalya-arthin) too are no companions to him. "We too, having left the scriptures (śāstra) that prescribe the means to lordship and taken up the scripture that prescribes the means to liberation (mokṣa), and having meditated upon the Supreme Person (parama-puruṣa) — possessed of a nonmaterial, uniquely-his-own divine form (aprākṛta-sva-asādhāraṇa-divyarūpa), bearer of conch, discus, and mace — as the auspicious support [for meditation] (śubhāśraya), and having conquered the senses (indriya-jaya), have grasped as our goal (prāpya) only the path of cessation from transmigratory existence (saṃsāra-nivṛtti-mārga). We have not grasped his sacred feet as our goal." Therefore you too are no companions to me — so he says. Because of a certain likeness (sāmya) between himself and them in dispassion (vairāgya) toward lordship and worldly things, he refers to the kaivalya-seekers by the word "we" (asmac-chabda).
+</details>
 </details>

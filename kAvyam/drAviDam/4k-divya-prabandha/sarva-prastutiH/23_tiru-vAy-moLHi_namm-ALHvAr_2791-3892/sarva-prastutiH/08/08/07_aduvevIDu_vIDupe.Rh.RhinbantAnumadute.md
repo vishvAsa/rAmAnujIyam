@@ -243,4 +243,9 @@ See nampiLLai‘s vyAkyAnam.
 - *eyththAr eyththArE* – They will greatly suffer by repeatedly weakening; meditating upon the true nature of AthmA without the proper practice of yOga SASthram or without being supported by bhagavAn, is of no use.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அதுவே வீடு வீடுபேற்றின்பந்தானுமது தேறி எதுவே தானும் பற்றின்றி யாதுமிலிகளாகிற்கில் அதுவே வீடு வீடுபேற்றின்பந்தானுமது தேறாது எதுவே வீடு ஏதின்பம் என்றெய்த்தா ரெய்த்தா ரெய்த்தாரே. Verse. That [self-manifestation] itself is release, and the bliss of gaining release is that very [self]. Being sure of this, if [any] become wholly without any [material] attachment, void of all — that itself is release, and the bliss of release is that. But those who, unsure of this, [keep asking] "What is release? What is [its] bliss?" — such have [only] wearied, wearied, wearied [in vain]. Commentary. (அதுவே வீடு) This very manifestation of the essential nature of the self (ātma-svarūpa-āvirbhāva) is [what is called] liberation (mokṣa); and the happiness (sukha) gained on attaining liberation is that very [manifestation] — so determining (adhyavasāya), if one relinquishes all attachment to objects other [than the self] (vyatirikta-viṣaya-saṅga), then liberation (mokṣa), whose mark is the manifestation of the essential nature of the self (ātma-svarūpa-āvirbhāva-lakṣaṇa), comes to hand. To those who do not act thus, it does not come to hand: they merely go on transmigrating (saṃsāra) — so he says.
+</details>
 </details>

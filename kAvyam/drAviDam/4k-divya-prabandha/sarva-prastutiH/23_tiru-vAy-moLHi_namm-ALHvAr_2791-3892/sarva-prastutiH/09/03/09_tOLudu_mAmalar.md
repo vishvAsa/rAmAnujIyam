@@ -239,4 +239,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thazhuvum ARu aRiyEn* – I don’t know the means to unite with your divine feet. Due to my weakness, it is difficult to reach first; even if I reach, I will be unable to do any service, thinking about your ultimate simplicity.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தொழுது மாமலர் நீர் சுடர் தூபங் கொண்டு எழுதுமென்னும் இது மிகையாதலின் பழுதில் தொல்புகழ்ப் பாம்பணைப் பள்ளியாய்! தழுவுமாறறியேன் உன தாள்களே. Verse. To worship, taking great flowers, water, lamp, and incense, and rise up — [even] this is [too] much [for me]; O you who repose on the serpent-couch, of flawless ancient glory! I know not how to embrace your feet. Commentary. (தொழுது) "What is the obstacle to your going there and doing service?" [If it be asked:] Am I — utterly abased (atyantam apakṛṣṭa) — worthy (arha) to do service at your sacred blossom-feet, which are served (paricarita) by the divine persons (divya-puruṣa) headed by Śeṣa [Ananta], the serpent-eater [Garuḍa], and the rest — [all] endowed with the auspicious qualities that are the opposite of all to be shunned (heya-pratyanīka-kalyāṇa-guṇaviśiṣṭa)? — so he says.
+</details>
 </details>

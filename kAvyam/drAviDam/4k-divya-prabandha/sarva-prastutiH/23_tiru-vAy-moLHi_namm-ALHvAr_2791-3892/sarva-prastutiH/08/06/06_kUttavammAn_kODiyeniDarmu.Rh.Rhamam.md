@@ -240,4 +240,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kuRik koNmin* – Keep this in your mind, instead of thinking that this is just said for the assembly.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கூத்தவம்மான் கொடியேனிடர் முற்றவும், மாய்த்த வம்மான் மதுசூத வம்மானுறை, பூத்த பொழில் தண் திருக்கடித்தானத்தை, ஏத்த நில்லா குறிக்கொண்மின் இடரே. Verse. The dancer-Lord; the Lord who wholly destroyed the distress of me the ill-fated; the Lord Madhusūdana — [go] to praise the cool Tirukkaṭittāṉam of blossoming groves where he dwells; [your] distress will not stay — mark this! Commentary. (கூத்தவம்மான்) Out of the delight (prīti) [in the thought] that all this abundance (samṛddhi) came from resorting to (āśrayaṇa) Tirukkaṭittāṉam — and reflecting that, just as [the Lord] destroyed the hostile demons Madhu, Kaiṭabha, and the rest, so, by the manifesting of his own qualities and deeds (svakīya-guṇa-ceṣṭita-āviṣkāra), he removed my sorrow (duḥkha) born of separation from him (sva-viśleṣa-janita) — [the Āḻvār,] calling the Śrīvaiṣṇavas, "Come, let us praise the Tirukkaṭittāṉam where the [Lord] who did this dwells!", praises and enjoys [it] together with them.
+</details>
 </details>

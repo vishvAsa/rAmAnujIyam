@@ -301,4 +301,38 @@ See nampiLLai‘s vyAkyAnam.
 - *amarar thozhap paduvArE* – They will be glorified by nithyasUris. Those nithyasUris who are always in the presence of bhagavAn and sing/dance as said in thaiththiriya upanishath “*ahamannam ahamannam ahamannam*” (I am enjoyed by him – emphasised 3 times), will glorify them \[who are singing and dancing for emperumAn in this material relam\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. My Father of northern Tiruvēṅkaṭam of the streaming waters and cool, beautiful cascades — those who, uttering his many names and raving, while others call them “madmen,” entering many towns and not entering, dancing while worldly folk laugh, and, their fervour overflowing, reel [in ecstasy] — they are the ones worshipped [even] by the immortals. Commentary. (Vārpuṉal) Those who, raving and uttering the sacred names of the Lord of Tiruvēṅkaṭam — who, standing on the boundlessly enjoyable (niratiśaya-bhogya) Sacred Hill, made me his servant — dance with agitated, ecstatic movements (sasaṃbhrama-ceṣṭita), their yearning (abhiniveśa) intensified, so that non-Vaiṣṇavas call them madmen and worldly folk (laukika) laugh, whether men be present or absent, without distinction — and for whom that very [laughter] is a support (uttambhaka) — are more excellent (śreṣṭha) even than the never-wearying immortals — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வார்புனலந்தண்ணருவி வடதிருவேங்கடத்தெந்தை*
+பேர்பலசொல்லிப்பிதற்றிப் பித்தரென்றேபிறர்கூற*
+ஊர்பலபுக்கும்புகாதும் உலோகர்சிரிக்கநின்றாடி*
+ஆர்வம்பெருகிக்குனிப்பார் அமரர்தொழப்படுவாரே.
+
+**IAST-style transliteration**
+
+vārpuṉalantaṇṇaruvi vaṭatiruvēṅkaṭattentai*
+pērpalacollippitaṟṟip pittareṉṟēpiṟarkūṟa*
+ūrpalapukkumpukātum ulōkarcirikkaniṉṟāṭi*
+ārvamperukikkuṉippār amarartoḻappaṭuvārē.
+
+**English translation of the pāsuram**
+
+Those who recite many names of my father dwelling at northern Tiruvēṅkaṭam with its cold, flowing waterfalls, wander singing them so that others call them mad, and dance with increasing passion as people laugh—these will be worshiped by the immortals.
+
+**English translation of the commentary — Avatārikā**
+
+Even while living in saṃsāra, those who become captivated by the virtues of the Lord of Tiruvēṅkaṭam, whom all must seek at all times, are superior even to the immortals beyond ignorance.
+
+**English translation of the commentary — Vyākhyāna**
+
+“The flowing waters…”: the Lord of Tiruvēṅkaṭam stands upon the supremely delightful sacred mountain and has made me his servant. They continually recite both names that signify him through his dominion and names distinctive to him alone. “Others call them mad”: non-Vaiṣṇavas pronounce them insane. In relation to Vaiṣṇavas, even the scorn of non-Vaiṣṇavas may become something to be desired. “In many towns…”: whether people are present or absent, they dance, full of impassioned movements, treating the laughter of worldly people almost as the rhythmic beat of their dance.
+</details>
 </details>

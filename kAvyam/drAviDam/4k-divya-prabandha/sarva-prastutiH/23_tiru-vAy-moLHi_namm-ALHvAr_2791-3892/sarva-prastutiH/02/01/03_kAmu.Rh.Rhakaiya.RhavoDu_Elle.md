@@ -346,4 +346,22 @@ See nampiLLai‘s vyAkyAnam.
 - *kanai kadalE* – instead of calling out, you are stuttering in sorrow! It is also explained as “sea which makes loud noise”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+காமுற்ற கையறவோ டெல்லே இராப்பகல், நீ முற்றக் கண்டுயிலாய் நெஞ்சுருகி யேங்குதியால் தீமுற்றத் தென்னிலங்கை யூட்டினான் தாள்நயந்த, யாமுற்ற துற்றாயோ வாழி கனைகடலே. Verse. With the helplessness of longing — alas! — night and day you sleep not at all; your heart melts and you cry out in yearning. O resounding sea, long may you live! Have not you too come to suffer what I have suffered, I who longed for the feet of Him who fed all southern Laṅkā to the fire? Commentary. (காமுற்ற) Because you longed for the Lord and did not obtain him, you neither sleep by night nor by day; your heart melts and you cry out in yearning. O sea — have not you too come to suffer just what I suffered, I who longed for the feet of Him who set all of southern Laṅkā ablaze with fire? Alas! — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Alas, roaring ocean! In the helplessness brought by longing, you sleep neither by night nor by day; your heart melts and you languish. Have you suffered what we suffer, through desire for the feet of Him who fed the whole southern Laṅkā to fire? May you flourish!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Looking at the noisy ocean, she says, “Alas, have you too been seized by Rāma's excellence and suffered what I have suffered?”
+
+**Vyākhyāna:** “Helplessness brought by desire”: the suffering caused by not obtaining the beloved object. The address “Alas!” (*ellē*) is the sort of call one makes to a companion; she addresses the sea because she regards it as a fellow sufferer. Without distinguishing day, ordinarily suited to wakefulness, from night, ordinarily suited to sleep, you never sleep at all. Your heart has loosened and melted, and you languish without strength to sustain yourself. “He who filled Laṅkā with fire”: Have you suffered exactly what we suffered through desire for the sacred feet of the Lord who made Laṅkā a feast for the flames, to the very satisfaction of the fire? “Entirely” (*muṟṟa*) may also mean that the whole of Laṅkā was involved.
+</details>
 </details>

@@ -99,3 +99,61 @@ title = "12 सन्मात्रग्राहिप्रत्यक्�
 वत्सकुलजलधिकौस्तुभनृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणीटीकायां द्वादशो वादसमाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 12 — Refutation of Perception as Apprehending Mere Existence (*Sanmātragrāhipratyakṣabhaṅgavāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> यस्य सत्त्वेन विश्वस्य सत्ता सदसदात्मनः ।
+> प्रत्यक्षाद्यपरिच्छेद्यं तत्सदैकमुपास्महे ॥
+
+We worship that one Reality, not circumscribed by perception and the other means of cognition, through whose existence the world with its existing and non-existing modes exists.
+
+The opponent, desirous of avoiding the conflict between scripture and perception, says: “Precisely when they conflict scripture must be judged stronger. Yet we see no conflict at all: **perception, like scripture, discloses only existence without qualifications**. In cognitions such as ‘the pot exists’ or ‘the cloth exists,’ what is directly presented is the undifferentiated existing thing; the forms ‘pot’ and ‘cloth’ arise through error. Just as in the illusion ‘this is silver’ we distinguish the unsublated presentation ‘this’ from the falsely superimposed ‘silver,’ so here bare being is genuinely perceived while distinctions are mistakenly added.”
+
+The opponent argues further: in a cognition of “the pot exists,” both affirmation of the pot and exclusion of the cloth appear. Since positive existence and negative exclusion cannot be numerically the same, the two must be distinguished. But can a single **momentary** perception know both an object and its difference? It cannot know them **simultaneously**, the opponent says, because apprehending a difference requires prior apprehension of its locus and the thing from which it differs. It cannot know them **in succession**, since the momentary cognition that first apprehended the bare object has disappeared before the later discrimination. Perception cannot apprehend difference alone without any object supporting it. Therefore perception apprehends only the object's unqualified nature, which the opponent identifies with mere existence. Inferential and other cognitive means, allegedly dependent upon perception, cannot establish real distinctions if perception cannot do so. Besides, if difference is a kind of nonexistence, it must be known through a distinct sixth means of knowledge, not perception. Later conceptual thought, mistaken for continuing perception, supplies the illusion of differentiated objects.
+
+**Our reply.**
+
+> भेदापह्नवलोभेन भेदं विधिनिषेधयोः ।
+> स्वयं समर्थयन् मूर्खः स्ववाग्वज्ज्रेण खण्डितः ॥
+
+“One who, through eagerness to deny difference, himself establishes the difference between affirmation and denial is struck down by the thunderbolt of his own words.”
+
+Qualified differences that are fit to be perceived are perceived **in the very same moment** as their qualified objects. The *Śrībhāṣya* points out that even a perceptual cognition confined to one moment can apprehend an object's arrangement and such determinations as its being a cow; nothing remains that needs a second moment merely on that account. Genera, qualities, configurations and the objects they characterize can be apprehended together by a common perceptual process. We do not posit a further hidden entity called “difference” over and above such genuinely distinct natures and qualities. Even the opponent's example “a pot exists” uses pothood and similar determinations to explain difference. The apprehension of **pothood itself** requires no remembered contrasting pot. When pothood is considered explicitly *as a difference* from something else, a contrasting object may indeed be relevant. This is a distinction between **apprehending a distinguishing nature** and **comparing it with a counterpositive**, not evidence that ordinary perception is of bare being alone.
+
+Nor can the opponent's suggested cancellation of “pot” while preserving “being” be accepted without a genuine corrective cognition. The several ways in which a real cognition of a pot differs from the false appearance of shell-silver are examined in the adjacent debates on difference and sublation.
+
+Consider the proposed impotence of inferential and other forms of cognition. Does this mean they are not means of knowing anything, that they all establish only non-difference, or that they lack authority only when establishing difference? The first two oppose clear experience and the opponent's own undertaking. The third remains unsupported unless a real defeater is shown. If inference had authority only when it repeated what bare perception already knew, how could it disclose anything supersensible? The opponent would be forced toward the view of the Cārvāka who accepts perception alone. Why then resist the Cārvāka and hope to preserve Vedic authority regarding merit, demerit and ultimate reality? If signs, inferences and relations are themselves mere imagined distinctions, it is better to say openly that inference is no means of knowledge at all, rather than selectively refusing its authority about difference. One who claims that scripture can know something beyond or contrary to perception cannot consistently exclude inference simply because it exceeds the perceptual object.
+
+Nor does attributing difference to a **sixth means of knowledge**, apprehension of absence, resolve the temporal objection. Suppose perception previously presents the locus, memory brings forward the counterpositive, and the sixth means in a single instant apprehends the absence. Why cannot the same two preliminaries allow a **later perception** to apprehend the distinction? If different perceptual moments cannot cooperate, why should one moment of perception and another of non-apprehension cooperate better? The relevant contribution of previous perception and recollection is accepted in both cases. The theory of a subsequent purely conceptual appearance wrongly classified as perception faces the same reply.
+
+The opponent's theory also contradicts ordinary conduct. If everyone perceives only bare existence, a person seeking a horse would not stop upon perceiving a buffalo: both would present exactly the same “it exists.” Every word referring to a definite object could be recalled at any perceptual presentation, and words would become interchangeable. One episode of sensory awareness could scarcely differ from remembering another, since both would reveal the same bare content. Distinctions between sight, hearing and other senses, or between blind, deaf and normally sensing persons, would likewise lose their explanatory ground. But experience displays their separate fields.
+
+Nor does this theory really reconcile perception with the Upaniṣads. If scripture merely repeated what perception already establishes, its distinctive teaching would be needless. Worse, Brahman would become a **perceptual object**, contradicting the teaching that ordinary eyes and speech do not grasp it:
+
+> न चक्षुषा गृह्यते नापि वाचा
+
+“It is not grasped by the eye, nor by speech.”
+
+The cited scriptural and traditional passages contrast the fleshly eye with purified apprehension of Brahman. Moreover the opponent's own arguments treat what is **seen as an object** as inert, destructible or illusory. If perception grasped Brahman as bare existence, those arguments would threaten Brahman itself.
+
+Finally, how did you decide that “existing” expresses the very nature of every object but “pot” and “cloth” merely express false differences? Because being is repeated in multiple cognitions, while pot and cloth exclude each other? Non-being too is repeated in “the pot does not exist” and “the cloth does not exist.” Must **non-being** then be the essential nature of all things? Pothood is absent from cloth, but existence too is absent from nonexistence. Existence and nonexistence are therefore **characteristics predicated of determinate objects**, not an independently perceived, featureless common entity. The particular pot is itself perceived as distinct from other objects, a bearer of pothood, existence and countless characteristics. Even a shared quality of “being” belongs to the various things; it is not thereby the universal Brahman underlying them as a perceptual object.
+
+Thus ordinary perception has diverse, **qualified** objects, not one subjectless, featureless “existence.” The other means of knowledge can be authoritative concerning appropriately qualified objects as well.
+
+*Here ends the twelfth vāda, refuting the allegation that perception takes bare existence as its sole object.*
+
+**Explanation in simple terms**
+
+The opponent tries to reconcile scripture and perception by saying that when we see a pot we really perceive only “being”; the pot's pothood is a mental mistake. Deśika says that our perception already presents the pot **as** a pot. Needing to think of other pots or cloths to describe its difference is not the same as being unable to see its distinguishing nature. If all perception were identical apprehension of mere existence, nobody could use the senses to distinguish a horse from a buffalo, or seeing from hearing. Deśika also warns that identifying Brahman with an ordinary perceptual object would contradict scriptural teaching about Brahman's transcendence.
+
+---
+
+---
+</details>
+
+</details>

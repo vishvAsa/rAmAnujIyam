@@ -404,4 +404,24 @@ See nampiLLai‘s vyAkyAnam.
 - *thAn Or uruvanE* – In the first two lines AzhwAr enjoyed bhagavAn‘s ultimate supremacy and in the next two lines AzhwAr enjoyed bhagavAn’s ultimate simplicity – in both cases AzhwAr becomes amazed. AzhwAr who was walking away fast from emperumAn slows down a bit thinking about his simplicity.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+He who, [bidding] ‘do you create the wombs [of beings],’ created the full Four-faced Brahmā — [from whom came] the many celestials and sages, skilled in [worldly] ways, born of wondrous wombs; He far beyond all knowing; He who spanned every quarter with His [one] foot; He, the Mother of all diverse souls: He is the One [peerless] Being.
+
+(Māyonigalāy) When the Āzhwār had thus withdrawn through contemplating his own lowliness, our Lord — unable to bear the parting — pondered, ‘What is the means to console him?’ and revealed His quality of gracious condescension (sauśīlya): He who is the cause of the four kinds of beings, from gods down to the immovable, and the cause even of Brahmā, their cause; who, though of a greatness beyond speech and mind, yet — with no distinction of consideration — protects all souls alike with the affection of a mother (mātṛvat). Beholding Him thus, the Āzhwār, in the excess of his love, extols Him: ‘He is the One [peerless] Being.’ TRANSLATOR’S NOTE The Lord’s response to the withdrawal is not a display of majesty but of sauśīlya — the great One’s effortless mingling with the lowly — imaged as a mother’s impartial love. ‘He spanned every quarter with His foot’ recalls Trivikrama; the mother-simile will prove decisive, for a mother is not disgraced by tending even her dirtiest child.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He created mighty, full-powered four-faced Brahmā and instructed him to create gods and sages who take exalted births and learn their proper ways. Yet He is far beyond every knowledge; with His feet He measured all the directions, and toward every living being He is a mother. He alone is of this incomparable nature.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the third verse, when the Āḻvār has gone very far from service, considering himself unfit even to say he is unworthy, the Lord captivates him again by displaying the *sauśīlya*, tender parental love (*vātsalya*), and other qualities evident in His form as Trivikrama.
+
+**Vyākhyāna:** “Exalted births ...”: He created the mighty Brahmā with the commission, “Create gods and sages born in forms higher than humanity, who learn the forms of propriety appropriate to their births.” “Far beyond all knowledge”: He cannot be comprehended even by the knowledge of Brahmā and others, however extraordinary it may be. “All the directions ...”: Without distinction between high and low, He measured all the worlds, bringing His feet into contact with every object. He extends motherly solicitude to everyone, even those inferior by birth, conduct, or other conditions. Astonished, the Āḻvār contemplates this quality in One who is uniquely such.
+</details>
 </details>

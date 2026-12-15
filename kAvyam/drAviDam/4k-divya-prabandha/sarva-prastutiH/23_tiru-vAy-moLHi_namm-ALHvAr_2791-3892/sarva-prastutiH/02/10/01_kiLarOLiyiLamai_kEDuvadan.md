@@ -345,4 +345,22 @@ thirumalai which is known as thirumAlirunjOlai due to being surrounded by garden
 चुट्टू आह्लादकरमैन ऎत्तैन चॆट्ल तोटलतो उन्न तिरुमालिरुंजोलै अनि पिलुवबडे तिरुमल, अद्भुतमैन सामर्ध्यालुन्न सर्वेश्वरुडि दिव्य धाममु.  ज्ञानं तेजस्सु विकसिंचे दशलो उन्न युवत इटुवंटि तिरुमलनि चेरुकोवडं श्रेष्ठमु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கிளரொளி யிளமை கெடுவதன் முன்னம், வளரொளி மாயோன் மருவிய கோயில், வளரிளம் பொழில்சூழ் மாலிருஞ்சோலை, தளர்விலராகில் சார்வது சதிரே. Verse. Before the up-springing radiance of youth is lost — the temple where the everbrightening wondrous One (Māyōṉ) abides, Māliruñcōlai girt with growing young groves — if you are not [yet] enfeebled, to resort to it is the wise and fitting thing. Commentary. (கிளரொளி) He experiences the Sacred Hill on which the Lord who mingled with him has taken his stand. Because it is the place in which He abides, the Lord's sacred body has become, like the groves there, supremely cool (atiśītala) and, ever-flourishing (ativardhiṣṇu), endowed with the auspicious qualities of radiant splendour, youthfulness, and the rest (aujjvalya-yauvanādi-kalyāṇa-guṇa). Go and worship (bhaj) that Tirumāliruñcōlai, so that, while the faculties are still capable (karaṇa-pāṭava), all your affliction (kleśa) may be ended. This is the supreme goal — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Before the rising radiance of youth fades, it is wise, if one has the strength, to approach Māliruñcōlai, encircled by fresh, flourishing groves: the temple where the wondrous, ever-radiant Lord delights to dwell.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** To attain Tirumalai itself is the unsurpassable supreme goal of life.
+
+**Vyākhyāna:** “Before youth's splendour fades”: Before the bodily instruments lose their capacity and readiness, one should approach Tirumalai. The wondrous Lord derives added loveliness through His relationship with the hill; overcome by His own immeasurable enjoyment of it, He refuses to leave His temple there. The divine groves grow luxuriantly from contact with that sacred ground and stay perpetually young and tender. “If not weakened”: Those who can approach should not incur the misfortune of dwelling elsewhere and neglecting the hill; it is wisdom and great good fortune to seek it.
+</details>
 </details>

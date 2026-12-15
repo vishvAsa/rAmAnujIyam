@@ -242,4 +242,11 @@ Alernatively,
 - *thagavu anRu enRu uraiyIrE* – While he has love and tenderness, you inform him that this is an act of a merciless person. You inform him that he did what is done by one who does not fear killing a woman.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பூந்துழாய் முடியார்க்குப் பொன்னாழிக் கையாருக்கு ஏந்து நீரிளங்குருகே! திருமூழிக்களத்தாருக்கு
+
+ஏந்து பூண்முலை பயந்து என்னிணைமலர்க்கண் நீர் ததும்ப தாம் தம்மைக் கொண்டகல்தல் தகவன்றென்றுரையீரே. Verse. O young stork of uplifted [graceful] gait by the waters! To him of the flowery tuḻasī crown, of the golden-discus hand, [him] of Tirumūḻikkaḷam — say: "That you should take yourself away [from her] — while [her] jewel-bearing breasts pale and the tears brim in her twin flower-eyes — is not [an act of] fitting grace (takavu)!" Commentary. (பூந்துழாய்) O young stork of uplifted [gait] by the waters! Say [to him]: "That you take yourself away — while [her] jewel-bearing breasts pale and the tears brim in her twin flower-eyes — does not befit your compassion (kṛpā)!" — so she says.
+</details>
 </details>

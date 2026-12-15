@@ -277,4 +277,17 @@ When asked as to who are they trying to understand,
 - *emmAnai en Azhi vaNNanai* – emperumAn who revealed his nature of being filled with auspicious qualities to me like placing an ocean in a small area created by a foot step. Thus, one can understand emperumAn only when he reveals himself and those who try with their own efforts cannot understand him.
 </details>
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Can anyone measure Dāmodara, the singular First Cause who swallowed the world? Even those who worship knowing that He cannot be measured, and even Śiva and the four-faced Brahmā, who are His embodied forms, cannot know the full measure of our ocean-hued Lord.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Even Brahmā and others who pride themselves on their knowledge of the Lord cannot adequately know Him.
+
+**Vyākhyāna:** “Dāmodara, the singular First Cause”: Those who truly know that He is the cause of the universe, companion and protector in the danger of dissolution, and gracious toward those who take refuge, worship Him asking, “Could anyone ever measure such a One?” Even Rudra and Brahmā, whose intimate dependence upon Him is like that of a body upon its indwelling Self, cannot delimit the Lord who poured the ocean of His qualities toward me and accepted me as His servant.
+</details>
 </details>

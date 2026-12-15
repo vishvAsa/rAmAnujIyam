@@ -562,3 +562,193 @@ title = "01 ब्रह्मशब्दवृत्त्यनुपपत�
 वत्सकुल-जलधि-कौस्तुभ-नृसिंह-गुरु-सुतेन सिंहदेवेन कृतायां शतदूषणी-टीकायां प्रथमो वादस् समाप्तः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 1 — The Inapplicability of the Word *Brahman* on the Opponent's Interpretation**
+
+*Brahmaśabdavṛttyanupapattivādaḥ prathamaḥ*
+
+**Translation**
+
+**Opening benedictory verses**
+
+> समाहारस्साम्नां प्रतिपदमृचां धाम यजुषां लयः प्रत्यूहानां लहरिविततिर्बोधजलधेः ।
+>
+> कथादर्पक्षुभ्यत्कलिकथककोलाहलभवं हरत्वन्तर्ध्वान्तं हयवदनहेषाहलहलः ॥१॥
+
+May the tumult of the neighing of the Horse-faced Lord—an assemblage of the Sāmans, the very counterpart of the Ṛks, the abode of the Yajuses, and a succession of waves from the ocean of knowledge, which brings obstructions to an end—dispel the inner darkness produced by the clamour of disputants of the age of Kali, agitated by their pride in disputation.
+
+> इदंप्रथमसम्भवत्कुमतिजालकूलङ्कषा मृषामतविषानलज्वलितजीवजीवातवः ।
+>
+> क्षरन्त्यमृतमक्षरं यतिपुरन्दरस्योक्तयश्चिरन्तनसरस्वतीचिकुरबन्धसैरन्ध्रिकाः ॥२॥
+
+The utterances of the king of ascetics [Rāmānuja] pour forth imperishable nectar. They sweep away the newly arising thickets of erroneous doctrines; they are the life-restoring medicine for souls scorched by the poisonous fire of false opinions; and they adorn, like attendants arranging the braided hair, the ancient goddess of sacred speech.
+
+> प्राचीमुपेत्य पदवीं यतिराजदृष्टां तत्सन्निकृष्टमपि वा मतमाश्रयन्तः ।
+>
+> प्राज्ञा यथोदितमिदं शुकवत्पठन्तः प्रच्छन्नबौद्धविजये परितो यतध्वम् ॥३॥
+
+You learned persons, following the ancient path perceived by Yatirāja [Rāmānuja], or adopting even a teaching close to his, strive on every side to defeat the disguised Buddhists. Recite this work just as it has been set forth, even if only like parrots.
+
+> वादाहवेषु निर्भेत्तुं वेदमार्गविदूषकान् ।
+> प्रयुज्यतां शरश्रेणी निशिता शतदूषणी ॥४॥
+
+In the battles of debate, let the sharp array of arrows called the *Śatadūṣaṇī* be employed to pierce those who misrepresent the Vedic path.
+
+**The first contention**
+
+At the outset of the treatise, then:
+
+> विचारविषयत्वेन सूत्रकृद्यदसूत्रयत् ।
+> परोक्ता ब्रह्मशब्दस्य वृत्तिरत्र निरस्यते ॥
+
+Here we refute the manner of signification of the word *brahman* proposed by the opponents in regard to that which the author of the Sūtras has set down as the subject of inquiry.
+
+In the doctrine that Brahman is entirely without distinctions, does the word *brahman* have primary signification anywhere, or does it not? If it does not, the consequence is that it is not a properly functioning word. Should you say that this is acceptable to those who acknowledge that the proper status of words itself is unreal, then, alas, every word would equally lack proper status. And when the distinction between correct and incorrect words disappears, what purpose is served by the Vedas together with their subsidiary disciplines? If a word lacks a primary meaning, other modes of signification founded upon that meaning, as well as its capacity to indicate something by implication, are impossible; how, then, could it communicate anything at all in any situation? This is not a newly established conventional expression or a corrupted form of a word, which might communicate through the supposition that it possesses expressive power. Whatever proper word is imagined as the source of such a corrupted form would, in turn, be eliminated by the same alternatives concerning signification.
+
+Perhaps it will be said: “Such is the special power of the word *brahman* that, even without having a primary meaning, it eternally indicates Brahman by secondary implication (*lakṣaṇā*).” This is like seeing the grandson of a barren woman! Secondary implication is the operation of a word upon something other than its primary referent, provided that other thing is related to its primary meaning. You alone may speak of such an operation even when its basis is absent. Moreover, our great Mīmāṃsaka would then have to accept that all words, being without primary meaning, could indicate their respective objects secondarily. Who, knowing the principle you have asserted, would tolerate the burden of postulating primary expressive powers anywhere? In claiming that a word devoid of primary meaning indicates Brahman, you have, by another route, thrown even that alleged indication into the domain of mere convention. The doctrine that Brahman is inexpressible will be refuted when the doctrine concerning verbal expression is examined.
+
+If, however, the word *brahman* does possess primary signification, is that with respect to something other [than the Brahman of your system], or to the very thing under inquiry? It cannot be the first. If the word were used without any ground for its application, it would again become improper. For even a word supposedly applied arbitrarily is taught by those learned in language as having the individual form itself for its ground of application. And *brahman* is not such a word: there is no evidence for this, and it contradicts its derivation.
+
+If its application does have a ground, then its employment with respect to *prakṛti* and other things has been explained as figurative, on account of their possessing some small portion of the excellence associated with Brahman. For there is no established common generic form continuing through all those objects that could constitute the ground of application. Mere greatness or the capacity to cause growth would be too extensive a ground, as with such words as “great”; and positing many distinct expressive powers is needlessly cumbersome. Extraordinary greatness and similar characteristics, considered merely as such, become the occasion for figurative use according to the principle governing the word *bhagavat*. Otherwise figurative signification would altogether disappear.
+
+The qualifying expression:
+
+> यत्साक्षादपरोक्षाद्ब्रह्मेति ।
+
+“That which is Brahman, immediate and not mediate” [Bṛhadāraṇyaka Upaniṣad; reference as transcribed], indicates that applications elsewhere are not primary. And it is stated in the traditional text:
+
+> तस्मिन्नेव ब्रह्मशब्दो मुख्यवृत्तो महामुने ।
+
+“O great sage, in that one alone does the word *brahman* function in its primary sense” [Garuda tradition, as cited].
+
+Statements such as:
+
+> द्वे ब्रह्मणी वेदितव्ये ।
+
+“Two Brahmans are to be known,” are intended to include a primary and a nonprimary instance together, just as in expressions such as:
+
+> त्रीणि तेजांसि न स्पृशेत् ।
+
+“One must not touch the three fires [or fiery things].”
+
+Nor can the word have its primary application to the opponent's own object of inquiry, since that object cannot bear examination whether taken as pure [unconditioned] Brahman or as Brahman qualified by an adjunct. In what you regard as pure, distinctionless Brahman, there is no basis for the traditional explanation:
+
+> बृहति बृंहयतीति ।
+
+“It is great, and it makes [others] great.”
+
+You may say that those characteristics belong to it insofar as it is the substratum of appearances and the source of the entire illusory manifestation. That is not so, because in the pure state you accept neither of these two characteristics. Otherwise they would belong to it even in liberation, so that liberation itself would need to be liberated.
+
+If you say that the derivation only supplies an incidental indicator, this too fails, because there is no obstacle to understanding it as a genuine qualifier. Scripture itself assigns greatness and the power of making great as the ground on which the term is used, saying:
+
+> तस्मादुच्यते परं ब्रह्मेति ।
+
+“Therefore it is called the Supreme Brahman.”
+
+And tradition states:
+
+> बृहत्त्वाद्बृंहणत्वाच्च तद्ब्रह्मेत्यभिधीयते ।
+
+“Because of its greatness and because it causes growth, it is designated *brahman*” [Viṣṇu Purāṇa, as cited]. This is like the explanation:
+
+> गोत्वाभिसम्बन्धाद्गौः ।
+
+“It is called a cow by virtue of its connection with cowhood” [Śābara Bhāṣya].
+
+You might concede that Brahman's possession of those distinguishing characteristics is valid at the empirical level. But how, then, does the word operate in relation to pure Brahman? If you say the pure Brahman is also understood through those characteristics, its signification there is no longer primary. The alternative that conditioned Brahman alone is the primary referent must also be rejected if you intend the naturally existing omniscience and similar attributes established by scripture, for that would contradict your doctrine. The alternative that Brahman is qualified by defects such as ignorance, admitted by your own view, will be shown to be unsupported by perception and inference, scripture, tradition, or the Sūtras.
+
+Moreover, in the case of pure Supreme Brahman, the alleged primary employment of the word *bhagavat*, whose object is qualified by flawless and exalted attributes, would conflict with its established derivation. The praise uttered in the Bhagavad Gītā:
+
+> परं ब्रह्म परं धाम पवित्रं परमं भवान् ।
+
+“You are the Supreme Brahman, the supreme abode, the supreme purifier” [Bhagavad Gītā 10.12; the supplied transcription gives an erroneous reference], would be inexplicable, as would the association of *brahman* with expressions such as “the supreme purifier.” If the word only secondarily indicated a distinctionless entity, no act of praise could occur: praise consists precisely in affirming attributes as belonging to the qualified possessor of those attributes. Nor do statements taken with their preceding and following contexts establish a qualityless Brahman anywhere.
+
+Further, what must be known here in order to remove ignorance: Brahman qualified by an adjunct, or Brahman without adjuncts? If the former, then that object can also be grasped through its defining features—whether those are incidental characteristics or essential characteristics—without requiring the word *brahman* to denote an undifferentiated entity; and our desired conclusion follows. Liberation, furthermore, would then be attainable from knowledge that is not knowledge of ultimate reality, since you accept that such knowledge is itself unreal. If the latter, an instructor who has not acquired a meaningful linguistic usage for the unconditioned reality cannot speak of it appropriately.
+
+If you say that the indicated thing is what is subsequently to be inquired into, defined, and purified of erroneous associations, then that same word *brahman*, by allegedly indicating the distinctionless entity, would already have made it known, indicated it, and removed its qualifications: inquiry and the rest would be unnecessary. Nor is inquiry here enjoined for an unseen result, such that we should tolerate a pointless repetition of an action already performed.
+
+Suppose you reply: “All this is worthwhile because instruction makes known the application of the word *brahman* to unconditioned Brahman to someone who did not know it.” Is that application primary or secondary? If primary, the original contradiction returns, for your theory had exhausted primary signification in communicating conditioned Brahman. You admit only secondary indication of the unconditioned. Or, if you accept direct denotation of it, why this hostility to denoting Supreme Brahman furnished with omniscience and other attributes? If the application is secondary, it does not fit an instruction such as “Study the primary meaning of the word *brahman*,” for that instruction cannot appropriately mean “Learn the method of indicating an implied meaning.”
+
+Nor is an instruction simply to learn the implied meaning independently intelligible. One must first establish such grounds as the impossibility of the primary meaning before secondary indication can be taught; here that impossibility has not been established in advance. If it had been established, what need would remain for questions and answers after distinctionless Brahman was already understood?
+
+Perhaps you say: “It is already certain that the primary meaning is impossible, but the particular secondary meaning is not yet known. This is the occasion for questions and answers.” Let it not be so. By what is the primary meaning contradicted—perception, inference, reasoning, or an authoritative text of that sort? Not by perception, which cannot contradict something beyond the senses. Not by inference or mere reasoning, which cannot contend against the eternal revealed texts. Not by another revealed sentence, for there is no sentence saying “It is not great” or “It does not make great.” If you maintain that texts using expressions such as “without qualities” establish the negation, then the proposed question is once again groundless, for those very texts would already convey what the student wished to know. Nor is your reading of those texts legitimate; it will be shown [in Vāda 52] that they concern something noncontradictory and have a different intended purport.
+
+You may reply that a student, uncertain because of apparently conflicting revealed statements, asks what kind of thing the word *brahman* is meant to express. That will not work: describing Brahman through an incidental definition, such as being the cause of the universe, or through an essential definition, such as being free from defects, would still leave the alleged uncertainty unresolved on your assumptions. And one who deliberates whether Brahman has qualities or lacks them cannot conclude that it is without qualities from the assertion that it is the cause of the universe. Rather, causation of everything necessarily implies omniscience, and scriptural words such as “all-knowing” and “knower of all” express that omniscience directly. This is precisely the greatness that should be ascertained.
+
+Again, it might be urged: “A student who does not yet know the distinction between a primary and an indicative meaning hears in general that Brahman is to be inquired into by those seeking liberation and asks for its definition. Let the teacher, who knows everything required, teach the definition of the distinctionless thing that is indicated by the word *brahman*.” This also fails, because the assertion that seekers of liberation must inquire into a distinctionless object is itself without a foundation. On the contrary, passages such as:
+
+> तमेवं विद्वान् ।
+
+“Knowing Him thus” [Puruṣasūkta, as cited] teach that immortality is gained through knowledge of the Supreme Person distinguished by His sovereignty, auspicious qualities, form, and activities. These passages have not been invalidated.
+
+Therefore the word *brahman* means just what the revealed text, as heard, conveys. Yāska, too, explains:
+
+> ब्रह्म परिबृढं सर्वतः ।
+
+“Brahman is that which is great in every respect” [Nirukta, as cited].
+
+With all of this in view, the *Śrībhāṣya* says:
+
+> ब्रह्मशब्देन च स्वभावतो निरस्तनिखिलदोषोऽनवधिकातिशयासंख्येयकल्याणगुणगणः पुरुषोत्तमोऽभिधीयते ।
+
+“By the word *brahman* is directly designated the Supreme Person, who by nature is free from every defect and possesses innumerable auspicious qualities of unsurpassable excellence.”
+
+“Is designated” means “is made known through primary signification.” Accordingly, this argument should be understood as refuting all who say that Brahman is something that does not possess such a name or such a nature. By its two qualifications the statement also discloses the derivational force of the words *brahman* and *puruṣottama*.
+
+*Thus ends the First Vāda, concerning the inapplicability of the word Brahman on the opponent's interpretation, in the Śatadūṣaṇī of Śrī Veṅkaṭanātha, the lion among poets and disputants, independent master of every system, Vedāntācārya.*
+
+**Explanation of Vāda 1 in simple terms**
+
+**The central question.** If Brahman is absolutely without any attributes or distinctions, how can the word *brahman* meaningfully identify it? Deśika is not denying Brahman's transcendence. He is disputing the Advaitin's claim that the ultimate referent is devoid even of real greatness, omniscience, agency, or other positive determinations.
+
+**First line of argument: words require some basis for signification.** A word ordinarily signifies an object by a recognized relation between the word and its meaning. *Mukhyavṛtti* is this primary use; *lakṣaṇā* is a secondary or indicative use. For example, in the expression “the village is on the Ganges,” “Ganges” may indirectly indicate the riverbank because a real river and a riverbank can be related. But the primary meaning cannot be abolished altogether and then treated as if an ungrounded secondary meaning remained. Deśika says that a word that has no primary signification cannot acquire a secondary signification out of nothing.
+
+**Second line: the derivation is meaningful.** The discussion takes *brahman* as naming that which is great and that which makes others great. Such greatness cannot be real, on the opponent's premises, in a Brahman wholly stripped of distinguishing characteristics. Saying that Brahman is great only when joined to *avidyā* or conditioning adjuncts merely shifts the word's primary application to a conditioned, ultimately nonreal appearance. On that account the ultimate unconditioned entity remains, at best, an indirect referent.
+
+**Third line: the language of revelation and praise.** Scripture speaks of the Supreme as the cause of the world, knowing all, and being a supreme purifier. A statement praising something as pure, great, or all-knowing is not meaningful praise unless the praised object actually possesses what is being praised. Deśika argues that one should read apparently negative language about Brahman in a way compatible with the positive scriptural descriptions, rather than let the negative texts cancel all attributes.
+
+**Fourth line: the problem of teaching and inquiry.** If the word has already conveyed the distinctionless entity, subsequent questioning and defining it become redundant. If it has not, on what linguistic basis can the teacher refer to it in the first place? And before claiming that a literal reading must be abandoned, the opponent must show where scripture actually contradicts literal greatness. Neither sensory perception nor unaided logic can disprove the scriptural teaching of a supersensible reality.
+
+**Deśika's positive conclusion.** Brahman is *Puruṣottama*: the Supreme Person, naturally free from all faults and endowed with infinitely excellent auspicious attributes. These are not temporary appearances imposed by ignorance. The word *brahman* refers to Him primarily, not through an indirect maneuver that dissolves His attributes. The wider dispute concerns two approaches to interpretation: whether texts about ultimacy remove all real qualifications, or whether they remove limiting and defective qualities while retaining perfect ones.
+
+**Supplementary source collation: the word *Brahman* and its primary sense**
+
+The opening argument in the Sanskrit proceeds through two separate alternatives, which should not be blurred. **First**, if the term *brahman* never has a primary meaning, the opponent cannot begin by invoking its *lakṣaṇā* (secondary indication). Secondary signification normally moves from a primary referent to something related to it. A word with no primary referent cannot be saved simply by declaring that it *always* signifies something else indirectly. **Second**, if it does have a primary meaning, Deśika asks whether that meaning belongs to an object other than the intended supreme Brahman or to Brahman itself. A different primary referent would leave the supreme Brahman to be indicated only indirectly, which is not the proposed direct scriptural teaching. But the claim that the featureless Brahman is itself the word's primary referent conflicts with the **reason for the word's application**, namely greatness and the ability to make others great.
+
+> यत्साक्षादपरोक्षाद्ब्रह्म
+
+“That which is directly and immediately Brahman.” Deśika cites the qualification as evidence that another application of the word can be non-primary.
+
+> तस्मिन्नेव ब्रह्मशब्दो मुख्यवृत्तो महामुने
+
+“In that [supreme] one alone the word *brahman* is employed in its primary sense, O great sage.” [The supplied source attributes this to the *Garuḍa* tradition.]
+
+> द्वे ब्रह्मणी वेदितव्ये
+
+“Two [things called] Brahman should be known.” Deśika argues that juxtaposing multiple uses of the word need not give both the same primary standing: as in a text mentioning three “fires,” there can be an intended combination of primary and extended uses.
+
+A further reply concedes, hypothetically, that a conditioned form of Brahman might be described as “great,” while a pure, unconditioned form is reached *through* that description. Deśika answers that this is itself **indirect signification** of the unconditioned reality, not a proof that the word has that reality as its primary meaning. If the conditioning qualities are omniscience and other auspicious perfections directly taught by scripture, the opponent contradicts his own featureless doctrine. If they are defects such as ignorance superimposed upon the Lord, the attributes have no reliable foundation in perception, inference, scripture, tradition, or the Brahmasūtras.
+
+The argument against a purely indirect *brahman* also bears on the familiar formula of praise “supreme Brahman, supreme abode, supreme purifier”: praise predicates excellences of a real subject. A qualification-free object, reached only by a second-order indication that strips away all qualities, cannot be praised in that sense. Similarly when the opposition is between the **conditioned** and **unconditioned** object of knowledge, Deśika asks what the inquirer is actually expected to learn. If mere reception of the word already delivered the wholly featureless referent, the later inquiry would be redundant. If it does not deliver it, the opponent needs a credible account of how further verbal exposition will do so.
+
+Finally Deśika brings together Yāska's derivation and Rāmānuja's statement of the intended object:
+
+> ब्रह्म परिबृढं सर्वत
+
+“Brahman is supremely expanded, or great, in every respect.” [The final form of the source's citation is textually rough.]
+
+> ब्रह्मशब्देन च स्वभावतो निरस्तनिखिलदोषोऽनवधिकातिशयासंख्येयकल्याणगुणगणः पुरुषोत्तमोऽभिधीयत
+
+“By the word *brahman* is denoted the Supreme Person, naturally free from every defect and possessing innumerable hosts of unsurpassed auspicious qualities without limit.” [Minor joining of source words is editorial; the Sanskrit quotation is retained in Devanāgarī.]
+
+Deśika makes explicit that *abhidhīyate* means **signified by the word in its primary function**, not simply hinted at by indirect association. That semantic conclusion is the stated aim of the first debate.
+
+---
+
+---
+</details>
+
+</details>

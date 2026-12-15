@@ -284,4 +284,9 @@ To those who attained emperumAn’s ultimately enjoyable divine feet, he will re
 भगवानुडि दिव्य तिरुवडिकि शरणागतुलैन वारिकि वारि दग्गर अतडु उंडि  आनंदिंचि वारिनि अनुभविस्ताडु; इतर कोरिकल रूपंलो उन्न मन व्याधिनि मटुमायमु चेस्ताडु. चावुपुट्टुकलतो मन संबंधान्नि अतडु तॊलगिस्ताडु, आपै मळ्ळी इंकॊक जन्मनॆत्ते अवसरं लेकुंडा अतडि शाश्वत सेवतो मनल्नि स्वीकरिस्तारु. विलुवैन रत्नालु मरियु बंगारमुतो कट्टबडिन कोटलतो चुट्टु मुट्टि उन्न तिरुक्कण्णपुरंलो, अच्चं परमपदमुलो उन्नट्ले उन्न भगवानुडि दिव्य पादालनु मीरु नित्यमू आराधिंचेला चूडंडि. आराधिंचि तरिंचंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அணியனாகும் தனதாளடைந்தார்க்கெல்லாம் பிணியுஞ் சாரா பிறவி கெடுத்தாளும் மணிபொனேய்ந்த மதிள்சூழ் திருக்கண்ணபுரம் பணிமின் நாளும் பரமேட்டி தன் பாதமே. Verse. To all who reach his feet, he becomes near; nor will malady come [to them]; destroying [their] birth, he rules [them]. Day by day, bow to the feet of the Supreme One (paramēṭṭi) [enshrined at] Tirukkaṇṇapuram, girt by ramparts wrought with gems and gold! Commentary. (அணியன்) Thus, removing the sorrows (duḥkha) of all who have grasped his sacred feet alone as the thing to be attained (prāpya), and the transmigration (saṃsāra) that is the cause of sorrow (duḥkha-hetu), he becomes easily accessible (sulabha) to them. Therefore, to gain Emperumāṉ — who graciously abides at Tirukkaṇṇapuram as [he does] in Śrī Vaikuṇṭha — grasp his sacred feet alone as [your] means (upāya). For this there is no fixed time (kāla-niyama); one may resort [to him] whenever one wishes — so he says.
+</details>
 </details>

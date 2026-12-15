@@ -307,4 +307,11 @@ sarvESvara has amazing nature, form, qualities and wealth; even if I attained su
 सर्वेश्वरुडु अद्भुतमैन स्वभावं, स्वरूपं, गुणालु मरियु ऐश्वर्यमु कलिगि उंटाडु; सर्वेश्वरुडि कृपतो सरैन नडवडिनि अलवर्चुकॊनि नित्यमू प्रकाशमु वॆदजल्ले आतडि दिव्य तिरुवडिनि यंदु आनंदमुगा उंडिपोयिनप्पटिकी, इंतकु मुंदु विवरिंचिन ऐश्वर्यमु  कैवल्यमु मॊदलैनवि साधिंचिनप्पटिकी, ई क्षुद्र अणगारिन शरीरंलो जन्मिंचि अतडि गुणालनु नेर्चुकॊनि अतडिनि कीर्तिस्तू तेनॆल कवितलनु पाडुतू आनंदिंचडानिकि सरितूगुतुंदा?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வழிபட்டோட வருள் பெற்று மாயன் கோல மலரடிக்கீழ் சுழிபட்டோடுஞ் சுடர்ச்சோதி வெள்ளத்து இன்புற்றிருந்தாலும் இழிபட்டோடுமுடலினிற் பிறந்து தன்சீரி யான் கற்று மொழிபட்டோடுங் கவியமுதம் நுகர்ச்சியுறுமோ முழுதுமே. Verse. Even were I to obtain the grace to worship and hasten [to him], and to abide in bliss beneath the Māyaṉ's beautiful blossom-feet, within the eddying, streaming flood of radiant light [of Vaikuṇṭha] — would that wholly equal [this]: being born in a lowly, perishing body, and, having
+
+learned his glory (sīr), tasting the nectar of poetry that pours forth in flowing words [about him]? Commentary. (வழிபட்டோட) "[But] for the selves (ātman) that revolve in the transmigratory path, that great obstacle (virodhi-rūpa-saṃsāramārga-parivartin), is not the attainment of the delight of the experience of the Lord that nourishes servitude to the devotees (bhāgavata-śeṣatvavardhaka-bhagavad-anubhava-prīti-siddhi) [the goal]?" [If it be asked:] That delight of the experience of the Lord, [obtained only] upon the cessation of transmigration  (saṃsāra-nivṛtti-pūrvaka-bhagavad-anubhava-prīti)  — would it equal the delight (prīti) that comes from experiencing Emperumāṉ here, by means of the Tiruvāymoḻi? — so he says.
+</details>
 </details>

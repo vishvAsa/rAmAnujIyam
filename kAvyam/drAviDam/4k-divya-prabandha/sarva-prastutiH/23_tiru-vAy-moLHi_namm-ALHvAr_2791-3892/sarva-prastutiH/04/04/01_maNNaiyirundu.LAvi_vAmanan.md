@@ -372,4 +372,32 @@ While they are looking at her and thinking “she looks confused”, she is look
 - *pey vaLaiyIrE* – Oh ones with bangles! Like those who remain without wetting their feet even in great flood, you are remaining firmly with your bangles! Can you tell me how you retain your bangles? I will also try to apply that to my daughter \[In traditional literature, it is shown that when in sorrow of separation, one becomes weak and the bangles will slip from the hands\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மண்ணை யிருந்து துழாவி வாமனன் மண்ணிது என்னும், விண்ணைத் தொழுதவன் மேவு வைகுந்த மென்று கை காட்டும், கண்ணையுள் நீர்மல்க நின்று கடல்வண்ணன் என்னும் அன்னே! என் பெண்ணைப்பெருமயல்செய்தாற்கென்செய்கேன்பெய்வளையீரே Verse. Sitting, she rakes the earth and says, “This is the earth [that] Vāmana [measured]!”; she worships the sky and points with her hand, saying, “This is the Vaikuṇṭha where he abides!”; standing with her eyes brimming with tears, she says, “O sea-hued one!” — O mother! For him who has wrought this great love-madness upon my girl, what am I to do, O you [ladies] wearing bangles? Commentary. (மண்ணையிருந்து) Unable to endure the anguish (vyasana) of being parted from the Lord, she [reflects] that this earth is what was joined to his holy feet when of old he measured this world; and, taking [comfort in] this earth, out of that love (prīti) she says, “This is the earth [measured by] Vāmana, [Lord] of me his servant.” Taking the sky (ākāśa) to be the Sacred Land by the likeness of name (nāma-sāmya), she worships it and points with her hand, saying, “This is the Vaikuṇṭha where he abides.” And when she does not [find and] see him, standing with her eyes brimming with tears, she calls, “O sea-hued one!” “For him who has wrought this great love-madness upon my girl, what am I to do, O you who wear bangles?” — so she wails — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மண்ணையிருந்துதுழாவி வாமனன்மண்ணிதுவென்னும்
+விண்ணைத்தொழுதுஅவன்மேவு வைகுந்தமென்றுகைகாட்டும்
+கண்ணையுண்ணீர்மல்கநின்று கடல்வண்ணனென்னுமன்னே! என்
+பெண்ணைப்பெருமயல்செய்தார்க்கு என்செய்கேன்பெய்வளையீரே.
+
+**IAST transliteration**
+
+maṇṇaiyiruntutuḻāvi vāmaṉaṉmaṇṇituveṉṉum
+viṇṇaittoḻutuavaṉmēvu vaikuntameṉṟukaikāṭṭum
+kaṇṇaiyuṇṇīrmalkaniṉṟu kaṭalvaṇṇaṉeṉṉumaṉṉē! eṉ
+peṇṇaipperumayalceytārkku eṉceykēṉpeyvaḷaiyīrē.
+
+**Verse translation:** She sits touching the earth and says, “This is the earth that Vāmana measured!” She worships the sky, points upward, and says, “This is the Vaikuṇṭha where he dwells!” She stands with tears welling in her eyes and says, “He whose color is the sea!” Alas, bangle-wearing women, what can I do for my daughter, whom he has driven into such bewilderment?
+
+**Commentary — introductory note:** The mother explains her daughter's behavior to those who have come to inquire and grieves: “The Lord has driven her to such distraction; what can I do?”
+
+**Commentary — detailed explanation:** She repeatedly touches the ground out of reverence, because it is the earth measured by Śrī Vāmana. Owing to a similarity of names, she worships the visible sky as the Vaikuṇṭha where he eternally dwells. Attempting to say this, her strength fails; she resorts instead to pointing with her hand. Unable to behold his presence in the eternal realm, tears fill her eyes; unable to bear the separation, she remembers his divine complexion like that of the auspicious sea and says, “He of the ocean-hue!” “Alas!” is an expression of utter helplessness, as is the variant “O!” “Women whose bangles fit!” expresses the mother's grief that she cannot see her own daughter with her hands and bangles intact, as the women before her still are.
+</details>
 </details>

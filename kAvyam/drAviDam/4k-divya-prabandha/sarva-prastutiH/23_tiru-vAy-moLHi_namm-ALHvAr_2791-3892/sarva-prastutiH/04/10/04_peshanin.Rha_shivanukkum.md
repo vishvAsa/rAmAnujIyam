@@ -402,4 +402,32 @@ sarvESvaran (SrIman nArAyaNan) is the only lord for rudhra who is spoken \[as lo
 रुद्रुडिकि, ब्रह्मकि, इतर देवतलकि एकैक  प्रभुवु सर्वेश्वरुडु (श्रीमन्नारायणुडु);  रुद्रुनि चेतिलो नुंडि कपालमु ऎला मायमु चेयबडिंदो मीरु महाभारतंलो चूडवच्चु; सर्वेश्वरुडु देवुडु काडनि अल्पंगा भोदिंचे  लिंग पुरणमु मॊदलैनवाटिनि प्रमाणमुगा भाविंचे अनुमानिकुलकु वच्चे प्रयोजनं एमिटि? गॊप्प कोटलु चुट्टू व्यपिंचि उन्न तिरुनगरिलो अंदमैन दिव्य तेजस्सुतो विराजिल्लि उन्न भगवानुडु सहजंगाने अंदरिकी देवुडु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பேச நின்ற சிவனுக்கும் பிரமன் தனக்கும் பிறர்க்கும் நாயகனவனே, கபாலநன் மோக்கத்துக் கண்டுகொள்மின், தேச மாமதிள் சூழ்ந்தழகாய திருக்குருகூரதனுள், ஈசன் பாலோர் அவம்பறைத லென்னாவ திலிங்கியர்க்கே? Verse. He alone is the Master (nāyaka) of Śiva who stands [thus much] spoken of, and of Brahmā, and of [all] others — in the [matter of] the good release from the skull (kapāla), behold and take [the proof]! In beautiful Tirukkurukūr, girt with splendid great ramparts, [where] the Lord (Īśaṉ) [abides] — what will come of some vain babble [for another], for the liṅga-wearers (iliṅgiyar)? Commentary. (பேச நின்ற) If [it be objected], “Surely the supreme lordship (sarveśvaratva) of Brahmā and Rudra is established by inference (anumāna)?” — that inference is contradicted by scripture (śāstra-bādhita), [as by] the Purāṇic account: how Nārāyaṇa, begged for alms by [Rudra bearing the skull], tore his own side with his nailtip, and a stream of blood flowed for a divine thousand years, yet the skull was not filled; how Rudra's curse [of the clinging skull] was removed only at Avimukta by Viṣṇu's grace, the skull then shattering a thousandfold “like wealth gained in a dream”; and how Śaṅkara, harried by the Andhakas, went for refuge to Vāsudeva, who created Śuṣka-revatī to drink up all their blood in a moment; and by such texts as “By Brahmā was I of old created.” Therefore the Master (nāyaka) even of Brahmā, Rudra, and the rest — whom you call “Īśvara” — is that Nārāyaṇa — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பேசநின்றசிவனுக்கும் பிரமன்தனக்கும்பிறர்க்கும்
+நாயகனவனே கபாலநன்மோக்கத்துக்கண்டுகொண்மின்
+தேசமாமதிள் சூழ்ந்தழகாய திருக்குருகூரதனுள்
+ஈசன்பாலோரவம்பறைதல் என்னாவது? இலிங்கியர்க்கே.
+
+**IAST transliteration**
+
+pēcaniṉṟacivaṉukkum piramaṉtaṉakkumpiṟarkkum
+nāyakaṉavaṉē kapālanaṉmōkkattukkaṇṭukoṇmiṉ
+tēcamāmatiḷ cūḻntaḻakāya tirukkurukūrataṉuḷ
+īcaṉpālōravampaṟaital eṉṉāvatu? iliṅkiyarkkē.
+
+**Verse translation:** He is Lord even of the Śiva whom people celebrate, of Brahmā, and of the others. Understand this from the release of the skull that clung to Śiva! What is gained by the false disputation of those who wear sectarian marks against the Lord residing within splendid, fortress-walled Kurukūr?
+
+**Commentary — introductory note:** The logicians and Vaiśeṣikas who argue for a supreme Śiva put forward an inference: the composite universe is an effect, and as an effect it must have a maker. To specify that maker, they use the names “Īśa” and “Īśāna” appearing in Upaniṣadic passages, and argue by inference and additional considerations that Rudra is the highest reality. The Āḻvār counters by appealing to the well-known accounts of Brahmā having his head cut off, the resulting sin that caused Rudra to wander begging with Brahmā’s skull, and the Supreme Lord's gracious liberation of him from that skull. These narratives of the Itihāsas and Purāṇas provide an indicative sign (*liṅga*). The revealed teaching concerning the Supreme Lord as the true object of the word and sound *a* also supports the conclusion. Such authoritative scriptural statements and indicative signs prevail over the weak arguments derived from mere designation (*samākhyā*). They supply the grounds for both determining the true Lord and rejecting the contrary inference as defeated by stronger evidence. By the established Upaniṣadic method the Āḻvār proves that Nārāyaṇa is the Supreme Lord and that the speculations of these mistaken interpreters are futile.
+
+**Commentary — detailed explanation:** “Of Śiva spoken of as Lord”: Nārāyaṇa, known from the Upaniṣads, is Lord of the Rudra whom you call supreme, of Rudra's father Brahmā, and of everyone else. Recognize this through the famous liberation from the skull (*kapāla-mokṣa*). The temple at Kurukūr is surrounded by lovely walls endowed with defensive splendor so great that it cannot be overcome. As the Supreme Lord himself dwells there, the production of specious arguments attempting to establish his non-sovereignty is futile for speculative sectarians.
+</details>
 </details>

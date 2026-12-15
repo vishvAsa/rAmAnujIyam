@@ -359,4 +359,24 @@ AzhwAr recollects his help towards everyone as well as specifically towards his 
 - *pinnai yAn ottuvEnO* – When he is prepared to leave in any case, why would I agree to his wish? Just like my karma pArathanthriyam (being bound by karma), is there any imperfection in his ASritha pArathanthriyam (being bound to his devotees)? When I don’t let him leave, can he leave? piLLAn explains it  as “How can I sustain myself if I let him leave?”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The Benefactor who tore up [and raised] the great earth; moreover, He whose crown is thatched with fragrant, mingled tulasī bloom;
+
+the Wondrous One who pierced the marā trees — were He to say He will not stay within me, would I then allow it? (Pirān) ‘What if He Himself should let go?’ To this: He who conquered me by His most enchanting divine deeds and His beauty, and made me His servant — were He to say ‘I will let him go,’ would I let Him go? he says. TRANSLATOR’S NOTE The decad pivots here. Verses 1.7.4–6 are the Āzhwār’s vow — I will never let Him go. Verses 1.7.7–9 turn it around: even should He wish to, He cannot let me go. Love is shown to bind from both sides.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He is the benefactor who lifted the vast earth; His crown is adorned with fragrant, mingled basil flowers. He is the wondrous archer who shot the *marā* trees. If He should not dwell within me, could I ever consent to leave Him?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The sixth verse answers the question, “What if He Himself should leave you?” The Āḻvār asks whether he could agree to give up the One who defeated his resistance through His divine deeds and joined Himself to him.
+
+**Vyākhyāna:** “The benefactor ...”: His sacred crown is adorned with beautiful, fragrant basil gathered into a garland. He rescued the earth submerged in the ocean of dissolution and, like one utterly devoted to His dependants, did what they commanded Him. By these deeds He brought me into service. “Mingled flowers and basil” can also mean a basil garland interspersed with other blossoms.
+</details>
 </details>

@@ -129,4 +129,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+Having first reflected upon the defects of other human ends and then upon the Lord's unique excellence, the Āḻvār longs to unite and converse with the supremely enjoyable Lord. When he cannot attain that union, he becomes distressed. The thirst that arose in “Muṭiyāṉē,” though previously overwhelmed by other experiences, now reappears and expands into a powerful desire to behold even the Lord's deeds that are distant in both place and time. Unable to obtain what he desires, he passes beyond his ordinary condition. The Āḻvār expresses, by indirect representation (*anyāpadeśa*), his relatives' grief at his state: a mother tells the Lord of her daughter, who suffers from loving him without attaining him.
+</details>
 </details>

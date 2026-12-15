@@ -1,6 +1,153 @@
 +++
 title = "+१३ मुदल् तिरुवन्दादि-पॊय्है-आळ्ःवार् २०८२ २१८१"
 +++
+<details><summary>उत्तमूर् वीरराघवाचार्यः - अवतारिका (GPT 5.6 Sol.)</summary>
+
+# **Mudhal Thiruvandhadhi - Complete English Translation of Uttamur Viraraghavacharya’s Commentary** 
+
+**Srih**
+
+**At the sacred feet of Azhvar, Emberumanar, and Desikan.**
+
+**Prabandha Raksha, composed by Sri Uttamur Tirumalai Nallan Chakravarti Viraraghavacharya**
+
+**Mudhal Thiruvandhadhi - Introduction**
+
+The _Mudhal Thiruvandhadhi_ is the first Divya Prabandham in the thousand verses known as the _Iyarpa_ . 
+
+The author of this Prabandham is Poigai Azhvar. He is the first among the three who are known as the Mudhal Azhvars, the First Azhvars. These three - Poigai Muni, Bhutattazhvar, and Peyazhvar - all manifested in Tondainadu. Each appeared in a different kind of flower; hence the Sanskrit verse refers to them as _suris born from flowers_ . Poigai Azhvar, the first of them, appeared in a lotus in a pond north of Tiruvehka in Kanchi, the foremost of the seven cities that bestow liberation. Bhutattazhvar appeared in a kurukkatti flower at the Divya Desam Tirukkadalmallai. Peyazhvar appeared in a red water-lily in a well at Tirumayilai, that is, Mylapore. Thus all three were _ayonija_ , not born from a womb. It seems no one has recorded in detail such matters as how they were brought up. Although Tirumazhisai Azhvar too manifested in a very ancient age, only his life-story has been narrated somewhat extensively. From the very moment of manifestation, these Azhvars knew the meaning of the Vedas together with all their ancillary limbs and branches, and they possessed extraordinary mastery of refined Tamil. They should be regarded as the first among those who rendered the Veda into Tamil. 
+
+These great souls went from place to place beholding the divine forms of Sri Narayana who had graciously taken residence in temples. The experience of His qualities was for them their very sustenance, nourishment, and delight. By chance, all three entered Tirukkovalur at the same time and became immersed in the experience of Ayanar, the Lord there, in His Trivikrama form. That night there was heavy rain. Poigai Azhvar lay down in the narrow entrance-passage of the hermitage of the sage Mrikandu. Since the Lord had manifested at that place precisely in order to become directly visible to Mrikandu, Bhutattazhvar too, driven there by the rain, came to the dwelling of that exalted devotee and knocked at the door, asking, “Is there room here?” Poigai Azhvar replied, “A place in which one person can lie down is enough for two to sit,” and welcomed him. Later Peyazhvar came in the same way and asked. They replied, “A place in which two can sit is enough for three to stand,” and welcomed him as well. 
+
+After the three had stood together for a short while, they experienced an unbearable crowding, as though someone else were pressing among them. They could not see who was causing it. They understood clearly that this was the pressure of Nedumal, the Supreme Lord, delighted by their assembly. The Lord wished to bring forth through them Prabandhams that would secure the welfare of the world. In accordance with His divine will, and as an overflowing flood of their experience of Him, they joyfully sang in the Tamil language known to the many. Each of them composed one hundred verses. Because the word occurring at the end of one verse appears at the beginning of the following verse, as in the _Tiruvaymoli_ , these works are called _andhadhi_ . They came to be distinguished as the First, Second, and Third Tiruvandhadhi. The final verse also ends with the word with which the first verse begins; thus the entire work forms a continuous _andhadhi_ . By “the word at the end,” one may understand any linking unit - a letter, a word, a metrical unit, a particle, a line, or the like. 
+
+The one Lord manifests in many modes - _para_ , _vyuha_ , _vibhava_ , the indwelling form in the heart, and _archa_ . Therefore it is characteristic of the Azhvars that, while offering _mangalasasanam_ to one particular form, they lovingly recollect and enjoy the greatness of several of His forms together. Although many kinds of contemplative recollection move through these Prabandhams, it is clear from the preceding history that the three Azhvars composed them with the Lord of Tirukkovalur as their principal object. The Lord of that Divya Desam is celebrated as Trivikrama and as Ayanar; correspondingly, the Azhvars immerse themselves especially in the experience of those two manifestations. This is evident in many places in the Mudhal Thiruvandhadhi. For example, verse 77 says: 
+
+“Venkata, Vinnagar, Vehka, and the golden city of long Koval, whose lovely moat never dries - in these four places He stood, sat, reclined, and walked. If one says this, great affliction will perish.” 
+
+1 
+
+Here the Azhvar first mentions Tiruvengadam, the first place to which the Lord descends in His archa manifestation, then Vaikuntha, His original abode, then Vehka, the place of the Azhvar’s own manifestation, and finally, with special emphasis, Tirukkovalur, the place he is presently experiencing. What was stated in the opening verse as “may the ocean of distress depart” is here restated as “great distress will perish.” 
+
+Verse 86 says: 
+
+“You and Sri Mahalakshmi stood there, O gracious One who raised the hill and shielded against the pelting cold rain! Not passing beyond the doorway, not entering inside, You now occupied the narrow passage at beautiful flower-filled Koval.” 
+
+This verse indicates that the Lord, together with Piratti, stood in the narrow passage at Tirukkovalur and pressed among them. From the very first verse the Azhvar has Trivikrama in mind. In between, he elaborately describes the deeds performed when the Lord incarnated as Krishna. In the final verse too he speaks together of the red feet that kicked the cart and of the foot of Trivikrama that spread in a single stride. Therefore Tirukkovalur, where the Lord shines in both these forms, is being indicated throughout. 
+
+Sri Desika says that just as the Ganga that flowed from the sacred foot of Trivikrama divided into three streams, the Prabandham concerning Him issued through these Azhvars in three divisions. 
+
+Poigai Azhvar thought that the Lord could not be seen without a great lamp and therefore imagined an external lamp, making the blazing sun itself the flame. Bhutattazhvar declared that when love and the other requisites for the inner lamp - the flame of knowledge - are absent, external instruments cannot reveal Him; therefore the inner lamp itself must be lit. The lamp was thus kindled. Peyazhvar then clarified that the object to be seen by that light is not merely Narayana, but Sri-Narayana, Narayana inseparably united with Sri, and so began, “I beheld Sri; I beheld the golden body.” All three Azhvars strongly revealed the supremacy of Sri. Poigai Azhvar says, “You and Sri Mahalakshmi stood there.” In Bhutattazhvar’s Prabandham, verse 60 likewise teaches Piratti’s greatness, as will be explained in detail there. Peyazhvar begins with Sri herself and, just as in the middle, speaks of Sri extensively at the end as well. 
+
+That these very first Azhvars are centered on the sacred Ashtakshara mantra is clear from statements such as, “There is a tongue in the mouth; there is the utterance that ceaselessly says ‘Namo Narayana’ ” (1.60). They speak very strongly of the inferiority of other deities and of the supremacy of Sri Narayana. This can be seen from verses such as: 
+
+“The first are the three; and among those three, the First is He whose hue is that of the surging sea. Apart from the grace of that primordial Good One, the grace of the many in this sea-girt world is fruitless.” (1.15) 
+
+The commentary on that verse will explain special points such as the way in which the verse itself can be understood as indicating that these three are the first among the Azhvars. 
+
+In the _Srimad Rahasya-traya-sara_ , Sri Desika remembers these three Azhvars along with all the others. Beyond this, in the _Acharya-kritya-adhikara_ , he is especially captivated by the radiance of the lamp they lit and praises them in the following verse: 
+
+“Once, the wondrous Cowherd, wishing to bestow grace upon His wealth, pressed upon and distressed the three ancient ones fit to sing. Then, to dispel the darkness of the land and make clear the path at the twilight of the four Vedas, these true lamps revealed the way in the very passage of the house.” 
+
+The meaning is as follows. The wondrous Lord who incarnated as a cowherd because He wished to protect not merely human beings but cattle as well is supremely compassionate. All bound conscious beings are His _madu_ - His wealth - and are like the Kaustubha gem to Him. Wishing to show grace to them and remove the fear that had come upon the Veda, the treasure of the Brahmanas, He once performed a wondrous act: He entered among these three and pressed them tightly, causing them distress. Those three were the ancient ones among the Azhvars. Why did He press them rather than the great rishis such as Mrikandu who had lived before them? Because these Azhvars, endowed with full knowledge of the Vedas and Vedangas, were uniquely qualified to compose songs by which all people on earth could understand the supreme truth. As Valmiki excelled in Sanskrit, they excelled in refined Tamil. When He entered among them and pressed them, they became overwhelmed by His gracious accessibility and His solemn resolve to protect all beings. They then revealed, through the three divine 
+
+2 
+
+Tiruvandhadhis, the three realities - _tattva_ , _hita_ , and _purushartha_ - taught by the three Vedantas, as though those three Prabandhams had come specifically to express the meanings of the three Rahasyas. 
+
+A lamp placed in the narrow passage of a house illuminates both the inside and the outside. In the same way these true lamps, by clarifying the meanings concealed in the Vedas, illumined both the whole realm of words and the whole realm of meanings. It is the Lord’s very nature to reveal meanings in exquisite Tamil through Acharyas and thereby bless all people, age after age. Sri Narayana, who manifested under the star Tiruvonam, caused Poigai Azhvar also to manifest under Tiruvonam. When Poigai joined the devotees Bhutattazhvar and Peyazhvar, the Lord made the meaning of the Veda emerge through them. Later, the supreme truths that were spread widely by many Azhvars and great Acharyas were caused to be expounded without error through Sri Desika, who too manifested under Tiruvonam. Thus the Lord became one whose purpose was fully accomplished. This should be understood in the context of Sri Desika’s verse. 
+
+Sri Desika further says, in effect, that Krishna - the Brahman as Meaning, like a sugarcane growing on the bank of the Pennai river - was pressed among these three Azhvars and thereby became the sugar of Brahman as Sound in the form of the three Prabandhams, increasing the sweetness of the honey of His lotus feet: 
+
+- “Born from the pressing by the sages beginning with Kasara [Poigai], the abundant juice of You who are lovely like sugarcane on the bank of the Pennai surely assumes the condition of freshly made sugar within the honey of Your lotus feet, a sweetness enjoyed by none other than You.” 
+
+When one looks at the opening verses of the three Prabandhams, it becomes apparent that they respectively give primacy to knowledge, devotion, and direct realization; therefore it is said that each has its own special focus. These Azhvars had, of course, already directly realized the Lord, but in that one narrow passage He deliberately made them display this sequence for the benefit of the world. The point is that merely hearing through an Acharya is not enough: one must also engage in reflection and meditation and thereby arrive at direct realization. As soon as the crowding began, there arose the inference, “It is the Lord Himself who is pressing us.” Poigai Azhvar then composed his hundred verses; knowledge in the form of devotion arose; beginning from that, another Prabandham was composed; and finally the Lord granted direct realization to all three. The third Azhvar then openly expressed that realization in his Prabandham. 
+
+**Subham - Auspicious completion.**
+
+**Commentary on the Taniyan**
+
+**Srih**
+
+**At the sacred feet of Azhvar, Emberumanar, and Desikan.**
+
+**Prabandha Raksha, composed by Sri Uttamur Tirumalai Nallan Chakravarti Viraraghavacharya**
+
+**Mudhal Thiruvandhadhi - Taniyan Commentary**
+
+The _taniyan_ for Poigai Azhvar’s divine Prabandham, composed by Mudaliyandan, is as follows: 
+
+- “He manifested in Kanchi, surrounded by beautiful groves and fields rich with screw-pine. Poigai Piran, the mighty bull among poets, lovingly composed the rare Tamil garland of one hundred linked verses, so that the Lord’s devotees upon earth might flourish and the proper ways might become manifest everywhere.” 
+
+**Word-by-word meaning**
+
+- **kavignar** - among those who know and compose refined Tamil poetry; 
+
+- **por eru** - one who shines like a mighty bull in battle; 
+
+- **kaidai ser** - joined with fields; 
+
+- **pu pozhil suzh** - surrounded by beautiful groves; 
+
+- **Kacchi nagar** - in the city called Kanchi; 
+
+- **vandu uditta** - one who came down from Vaikuntha and manifested; 
+
+- **Poigai Piran** - the Azhvar called Poigai Azhvar, a supreme benefactor; 
+
+- **vaiyattu** - upon the earth; 
+
+3 
+
+- **adiyavargal** - devotees of Bhagavan; 
+
+- **vazha** - so that they may flourish; 
+
+- **padi vilanga** - so that all necessary modes and truths may become clear everywhere; 
+
+- **parindu** - out of affectionate concern; 
+
+- **aru Tamil** - in rare and precious Tamil; 
+
+- **nutrandhadhi** - the first Prabandham of one hundred verses formed as an _andhadhi_ ; 
+
+- **seydan** - he brought it into being. 
+
+The place where Poigai Azhvar manifested is sacred Kanchi. Kanchi is foremost among the seven cities that bestow liberation. Was it not for this reason that Brahma came here wishing to perform the Asvamedha sacrifice? This is the Satya-vrata Kshetra. Whatever vow anyone undertakes here necessarily yields its fruit many times over. Because Brahma came and worshipped Perarulalan here, the city came to be called Kanchi. The traditional verse says: 
+
+- “ ‘Ka’ is a name of Brahma. Hari was worshipped there by him. Therefore the city, which increases sacred merit, became renowned as Kanchi.” 
+
+There is another derivation as well. The city is elongated and somewhat circular, like a girdle or waist-thread worn by Bhudevi; hence it is called Kanchi. On both sides are fields, tanks, and groves, creating a spacious and pleasant environment for the people. This is why the taniyan says that Kanchi is “surrounded by beautiful groves and joined with kaidai.” Because of the excellence of the sacred waters of Tiruvehka, beautiful groves flourish there. _Kaidai_ may also mean the screw-pine. 
+
+In that city, one of the Nitya Suris who serve in endless supreme bliss - Panchajanya Azhvan, the divine conch - was commanded by the Lord of Paramapada to manifest near the sanctum of Yathoktakari, “He who acts exactly as spoken.” He appeared in a golden lotus in a pond. Therefore he is known by the sacred name Poigai Azhvar. This is summarized in the Sanskrit verse: 
+
+- “I take refuge in Saroyogi, born in Kanchi in the month of Tula under Sravana, from a fresh lotus in the water, in the Dvapara age, as an amsa of Panchajanya.” 
+
+Just as the Lord Himself manifested under Tiruvonam, so did this Azhvar. Only one who has a connection with _sravana_ , hearing, can give what is truly worthy of being heard. His sacred utterance stands in the position of the Upanishadic command, “He is to be heard; He is to be reflected upon.” Because the Azhvar manifested in a pond he possessed coolness; because he manifested in a lotus, he possessed coolness, fragrance, and similar excellences; and because the lotus is the abode of Periya Piratti, he also acquired the disposition of extending grace to others. Thus he became _Piran_ , the great benefactor. 
+
+Moreover, his Prabandham is neither an injunction in the manner of the Veda nor instruction like the friendly counsel found in the Puranas. Rather, like the First Poet Valmiki, who arose from an anthill - a “mound of hearing” - he composed a Prabandham whose words captivate the heart like the honeyed speech of a beloved wife. At the same time, the work does not produce corrupt tendencies such as worldly erotic passion; it gives primacy to serenity and culminates in the supreme human goal. For this reason he is called the mighty bull among poets. 
+
+Because he both manifested under Sravana and is the foremost of poets, his similarity to Sri Desika becomes especially striking. Again, whether one speaks of poets or of _jna_ - learned disputants - Poigai Piran advances at the forefront in their contests; thus the phrase also conveys the idea of being foremost among poets and dialecticians. Here the resemblance to Sri Desika becomes still closer. Among the three who were pressed together in the narrow passage, Poigai Azhvar was the first to step forward and begin composing; the other two followed the path he established. Hence he is called the bull among poets. The next line also suggests that Sri Desika’s ability to bestow words that endure as long as one ascends toward heaven has its precedent in him. 
+
+He composed the hundred-verse _andhadhi_ so that devotees might live and flourish during their time upon earth - or, alternatively, so that the devotees of the whole world might flourish everywhere and at all times. If one asks why this great champion among poets composed in Tamil, the answer is that he manifested for precisely that purpose. Like sunrise, he arose in order to make the sun itself into a lamp, adorn the Lord with a garland of words, and dispel the darkness of the world. Tamil possesses a quality absent from other languages; therefore it is called rare or precious Tamil. The epithet “rare” may also qualify the hundred-verse _andhadhi_ : a work of such a kind was indeed exceedingly rare at that time. Its being composed as an _andhadhi_ also makes the work tightly connected, revealing that its meanings too are mutually linked. 
+
+4 
+
+“So that the _padi_ may become manifest” can mean: so that all the various states and fruits attained through learning the Vedas and Vedangas, performing karma-yoga and the other disciplines, and finally reaching Paramapada may all become clear from this one work. _Padi_ may also mean “so that it may shine on earth,” though the word _vaiyattu_ , “on earth,” already conveys that. _Padi_ may mean the Lord’s divine body, and that is included in the preceding interpretation. It can also mean “as an exemplar.” 
+
+Why did he do this? “Out of affectionate concern” ( _parindu_ ). Out of love for the Lord, he composed it as an overflowing flood of devotion. Or, seeing the suffering of the world, he was moved with grief and, out of supreme compassion, lovingly composed it for the world’s sake. With this, the characteristics of a trustworthy teacher ( _apta_ ) are fully stated. The _Nyaya-bhashya_ says, in substance: “An apta is one who has directly realized reality, who is pained by the suffering of others and strives to remove it, and who therefore teaches what he has known without concealing it.” 
+
+At the very outset Poigai Azhvar announces the subject and purpose of the Prabandham he is about to compose. Since he has directly experienced the power that the Lord bestowed upon him, he speaks as though the Prabandham had already been completed. 
+
+**Subham - Auspicious completion.**
+
+# **Mudhal Thiruvandhadhi** 
+
+**Srih. At the sacred feet of Azhvar, Emberumanar, and Desikan.**
+
+The _Mudhal Thiruvandhadhi_ , composed by Poigai Azhvar in the _Iyarpa_ ; _Prabandha Raksha_ composed by Sri Uttamur T. Viraraghavacharya, disciple at the sacred feet of Sri Rangaramanuja Mahadesikan (Sri Kozhiyalam Swami), the Paramahamsa Parivrajaka and Ubhaya-Vedantacharya.
+</details>
+
 <details><summary>तोताद्रि-सारथिः - तनियन् (en)</summary>
 
 thaniyan for mudhal thiruvandhAdhi was divined by mudhaliyANdAn:

@@ -233,4 +233,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kANak karudhum karuththE* – My mind was eager to see. It is desiring to see his divine feet which are having contrasting complexion \[red colour\] to his divine form \[black colour\] which in turn is having contrasting complexion \[white colour\] of the mattress.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+அரியாய வம்மானை யமரர் பிரானைப் பெரியானைப் பிரமனை முன் படைத்தானை, வரிவாளரவினணைப் பள்ளி கொள்கின்ற கரியான் கழல் காணக் கருதுங் கருத்தே. Verse. My heart longs to see the anklets of the dark One — the Lord who became the man-lion; the Lord of the immortals; the Great One; who of old created Brahmā; who reposes upon the couch of the striped, bright serpent [Ādiśeṣa]. Commentary. (அரியாய) If it be asked what it is I seek: my heart longs to see the anklets of the dark One — who, being the cause (kāraṇa-bhūta) even of Brahmā, lord of the [cosmic] egg (aṇḍaadhipati), is the sovereign of all (sarveśvara); the sovereign of the immortals that know no languor; endowed with divine beauty that captivates the minds and eyes of all men (sakala-jana-mano-nayanahāri-divya-saundarya-viśiṣṭa); who came and reposes in the ocean of milk to give himself (ātma-dāna) to his dependents (āśrita) — so he says.
+</details>
 </details>

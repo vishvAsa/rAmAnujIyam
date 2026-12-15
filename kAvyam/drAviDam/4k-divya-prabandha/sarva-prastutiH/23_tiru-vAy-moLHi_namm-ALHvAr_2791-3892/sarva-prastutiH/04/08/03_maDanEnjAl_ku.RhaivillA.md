@@ -302,4 +302,32 @@ See nampiLLai‘s vyAkyAnam.
 - *niRaivu* – modesty. That is, the feminine nature, where a woman does not reveal to others, what is in her mind.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மடநெஞ்சால் குறைவில்லா மகள் தாய் செய்தொரு பேய்ச்சி, விடநஞ்ச முலைசுவைத்த மிகுஞானச் சிறுகுழவி, படநாகத் தணைக்கிடந்த பருவரைத்தோள் பரம்புருடன், நெடுமாயன் கவராத நிறையினால் குறைவிலமே. Verse. The little child of surpassing knowledge who sucked the venom-poison breast of a certain demoness who, [feigning] a mother flawless in tender heart, made herself [her daughter's likeness]; the Supreme Person (parama-puruṣa) of mountain-broad shoulders who lay upon the hooded serpent-couch — since that tall wondrous one (Neṭumāyaṉ) does not desire it, by my [maidenly] fullness (niṟaivu) I have no lack. Commentary. (மடநெஞ்சால்) The tall wondrous one (Neṭumāyaṉ) — who reposes on the serpent-couch (nāga-paryaṅka-śāyin), of sacred shoulders grown [broad] through the boundless bliss of that contact (tat-saṃsparśa-niravadhika-sukha); the Supreme Person (puruṣottama); the little child of surpassing knowledge who sucked the poisonbreast, so that the demoness (Pūtanā) — who came having made her heart and her form [seem] favourable (anukūla), like the heart and form of [his] sacred mother Yaśodā Pirāṭṭi — should perish. Since he does not desire [it], by my [maidenly] fullness I have no lack — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மடநெஞ்சால்குறைவில்லா மகள்தாய்செய்தொருபேய்ச்சி
+விடநஞ்சமுலைசுவைத்த மிகுஞானச்சிறுகுழவி
+படநாகத்தணைக்கிடந்த பருவரைத்தோட்பரம்புருடன்
+நெடுமாயன்கவராத நிறைவினாற்குறைவிலமே.
+
+**IAST transliteration**
+
+maṭaneñcālkuṟaivillā makaḷtāyceytorupēycci
+viṭanañcamulaicuvaitta mikuñāṉacciṟukuḻavi
+paṭanākattaṇaikkiṭanta paruvaraittōṭparampuruṭaṉ
+neṭumāyaṉkavarāta niṟaiviṉāṟkuṟaivilamē.
+
+**Verse translation:** The infant of transcendent wisdom drank the deadly milk of a demoness disguised as a loving mother; he reclines upon the serpent couch, broad-shouldered as a mountain, Supreme Person of wondrous greatness. If he does not delight in it, what value is there in my modest self-restraint?
+
+**Commentary — introductory note:** What use is my composure, if he who is utterly unique and who formerly showed such extraordinary attachment toward me no longer desires it?
+
+**Commentary — detailed explanation:** Pūtanā assumed the form of a woman resembling compassionate Yaśodā, though she was unsurpassed in deceit. The divine infant sucked her poisoned breast and destroyed her, having even in infancy the great knowledge to discern that this was not his mother’s milk. He reclines upon Ananta, whose hoods spread open at the touch of his body, and possesses shoulders vast as mountains. He is the Supreme Person (*puruṣottama*).
+</details>
 </details>

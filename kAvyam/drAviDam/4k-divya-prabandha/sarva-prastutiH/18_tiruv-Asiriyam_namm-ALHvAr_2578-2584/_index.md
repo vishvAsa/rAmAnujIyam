@@ -1,6 +1,96 @@
 +++
 title = "+१८ तिरुवासिरियम् नम्माळ्ःवर् २५७८-२५८४"
 +++
+<details><summary>उत्तमूर् वीरराघवाचार्यः - अवतारिका (GPT 5.6 Sol.)</summary>
+
+# Tiruvāciriyam — Complete English Translation
+
+**Uttamur Viraraghavacharya’s *Prabandha Rakṣā* Commentary**
+
+**Source:** Transcribed Maṇipravāḷa (Tamil + Sanskrit) text supplied by the user. Obvious transcription noise, repeated headers, page numbers, and collection marks have been omitted; substantive content has been retained.
+
+---
+
+**Śrīḥ**
+
+At the sacred feet of Āḻvār, Emberumānār, and Deśika - refuge.
+
+*Prabandha Rakṣā*, composed by Śrī Uttamur Tirumalai Nallān Cakravarti Vīrarāghavācārya.
+
+Commentary on the taniyans of the Four Thousand Divine Prabandhams.
+
+# Tiruvāciriyam
+
+**Introductory Sanskrit Verse**
+
+**English Translation**
+
+May the second prabandha of Śrī Śaṭhakopa be gracious to me - a work suffused with the complete vision of the Lord who is pleased by the sight of detachment.
+
+**Introduction**
+
+*Tiruvāciriyam* is the second among the Divya Prabandhams graciously composed by Nammāḻvār and the sixth in the *Iyaṟpā*. It is called *Tiruvāciriyam* because it is composed according to the mode of *āciriyappā*, which belongs to *akavaṟpā*, one of the five divisions of Tamil metrical composition beginning with *veṇpā*.
+
+It is said to be the essence of the Yajur Veda. The Yajur-mantras do not possess a fixed arrangement of *pādas* or metrical quarters. Although *āciriyappā* has lines, its only general restriction is that it extends beyond three lines; consequently, even though there are lines, there is no rigidly fixed arrangement of pādas. Moreover, the final line may have three or four metrical units, so there too there is no fixed arrangement. Thus, like a Yajur-mantra, it seems to have something of the character of *gadya*, prose-like utterance.
+
+In a sacrifice the four principal ṛtviks are the Hotṛ, Adhvaryu, Udgātṛ, and Brahmā. The Ṛg, Yajus, Sāman, and Atharva Vedas respectively explain what is to be performed by them. Among these priests, the Adhvaryu has the greatest amount of practical activity, and those acts are known through the Yajur Veda. Therefore, just as there is an especially close connection between the actual performance and experience of sacrifice and the Yajur Veda, so too there is an especially close connection between this *Tiruvāciriyam* and the experience of Emberumān, the deity worshipped by the sacrifice.
+
+Āḻvār, having been granted by that worshipful Deity the flawless knowledge expressed by *mayarvaṟa mati-nalam*, produced all the Prabandhams as a flood overflowing from his own experience. Among them, this prabandha reveals that, at the time of its composition, Āḻvār had obtained a complete, direct experience (*pūrṇa-pratyakṣānubhava*) of Him. In the first pāsuram he concludes simply with the vocative “O One of the red feet!” without proceeding to state any action or request, unlike the explicit appeal, “Standing in truth, graciously hear the petition made by Your servant.” From this very absence of any further expressed action, it becomes clear that he had become immersed in the experience of Him.
+
+Āḻvār desired not to sink in the mire of karma in the false ground of saṃsāra, but to attain Emberumān in the realm of truth and render service to Him. Emberumān intended to grant that final attainment only at the end of this birth, after the divine utterances - the fruits of Āḻvār’s avatāra - had come forth. Until then, lest Āḻvār be overwhelmed by unbearable sorrow, He graciously bestowed here itself the same fullness of experience enjoyed by those in Paramapada. For Āḻvār this was perhaps like the arising of *parajñāna* in one who has entered *parabhakti*.
+
+Thus one may also understand Āḻvār’s four prabandhams as indicating the four aspects found in the devotee: *parabhakti*, *parajñāna*, *paramabhakti*, and *bhagavat-prāpti*. For one endowed with *parabhakti*, attachment to ordinary objects is absent and the experience of Him alone is dear; this is the purport of *Tiruviruttam*. *Tiruvāciriyam* arose through a fullness of experience resembling *parajñāna*. *Tiruvantāti*, by expressing Āḻvār’s uncontrollable love, is saturated with *paramabhakti*. *Tiruvāymoḻi* may be understood as speaking of Āḻvār’s attainment of Him. *Tiruvāciriyam* also teaches that the Deity worshipped by the rites enjoined in the Yajur Veda and the other Vedas is none other than Emberumān.
+
+One who recites this *Tiruvāciriyam* first recites the taniyan on Āḻvār as follows.
+
+---
+
+# Taniyan
+
+**English Translation of the Taniyan**
+
+Let us praise without ever forgetting Him who came and manifested in the Kali age so that the people of the earth might truly live; who, through the *āciriyappā*, unfolded the precious Vedic scripture; the preceptor, Parāṅkuśa, who is adorned with the radiant garland of vakula blossoms. Let us place him in a mind untouched by blemish and ever sing his praise.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss**
+
+- **kaliyukattē** - in the Kali age.
+- **kāciṉiyōr tām vāḻa** - so that all those dwelling on the earth might live and prosper spiritually.
+- **vantu utittu** - having come and graciously manifested upon the earth.
+- **āciriyappā ataṉāl** - through the *Tiruvāciriyam* prabandha composed in the *āciriyappā* metre.
+- **aru maṟai nūl** - the precious and difficult Vedic śāstras.
+- **virittāṉai** - him who graciously expounded them in detail.
+- **tēcikaṉai** - the preceptor, and specifically the ācārya of Nāthamuni.
+- **tikaḻ vakuḷam tārāṉai** - him who wears the shining garland of *makuḻam* or vakula flowers.
+- **parāṅkucaṉai** - Nammāḻvār, Parāṅkuśa.
+- **mācu aṭaiyā maṉattu vaittu** - meditating on him in a mind free from fault or stain.
+- **maṟavāmal** - without forgetting him even for a moment.
+- **vāḻttutum** - let us offer him auspicious praise, as one sings *pallāṇḍu*.
+
+The Kṛta and other earlier yugas were times in which people were capable of studying many portions of the Vedas. Knowing that such extensive study would not be possible in Kali Yuga, Vedavyāsa divided the Vedas, assigning one recension to one lineage and another recension to another lineage. To make people clearly understand the essential truth and meaning of the entire Veda, he also graciously composed the Itihāsas and Purāṇas. He further bestowed the favor that women and Śūdras too might hear those works and thereby gain some knowledge. Appearing in Dvāpara Yuga, he thus made provision for the needs of Kali Yuga.
+
+Nammāḻvār, recognizing that in the course of time even those means would decline, manifested in Kali Yuga as a special avatāra of Emberumān, coming from the higher world. He adopted the regional language so that women and Śūdras could recite and learn these teachings. He also foresaw that even Brāhmaṇas and others might abandon Vedic study and training in Sanskrit and become bereft of a path. Therefore he graciously composed the Divya Prabandhams. All of them expound only the inner meaning of the four Vedas. They are conducive to the true flourishing of everyone on the earth. One of them is this *Tiruvāciriyam*.
+
+In the *Sampradāya Pariśuddhi*, Śrī Deśika has graciously taught that “in Kali Yuga, after Brahmā, Nandī, and the others, Nammāḻvār became the ācārya.” In accordance with that teaching, this taniyan calls him *deśika*. Āḻvār, as the teacher, taught in a way that revealed in himself both knowledge of the Vedic meaning and direct realization of Brahman, in keeping with the description:
+
+> **śrotriyaṃ brahma-niṣṭham** - “one learned in revelation and firmly established in Brahman.”
+
+Through such instruction, the tumult of Kali was dispelled. By condemning the worship of other deities with the image “while the mother who gave birth is present, one bathes the wooden plank,” and by refuting other doctrines, his name *Parāṅkuśa* - “the goad against opposing systems” - became firmly established. Delighted by him, the Lord honored him with the vakula garland, and thus he became the one resplendent with that garland.
+
+Knowing the greatness of such an Āḻvār, let us fix on him a stainless attachment. Let us remove both the impurity proliferated by Kali and the impurity of directing our vision toward other deities. With the firm clarity gained through such devotion to the guru, let us remain grateful and praise him, in accordance with the saying:
+
+> **போற்றியுகப்பதும் புந்தியிற் கொள்வதும் பொங்கு புகழ் சாற்றி வளர்ப்பதும் சற்றல்லவோ முன்னம் பெற்றதற்கே**
+>
+> *pōṟṟi ukappatum puntiyiṟ koḷvatum poṅku pukaḻ cāṟṟi vaḷarppatum caṟṟallavō muṉṉam peṟṟataṟkē*
+>
+> “Is it not the least repayment for what was received before, to rejoice in praising him, to hold him in one’s mind, and to proclaim and increase his swelling glory?”
+
+That is the import of the taniyan.
+
+---
+</details>
+
 **दिव्यप्रबन्दम् – मूरनॆय साविर – तिरुवाशिरियम्**
 
 <details><summary>तोताद्रि-सारथिः - तनियन् (en)</summary>
@@ -485,6 +575,83 @@ Let us enjoy the 2nd pAsuram next.
 सिवन्द पॆरिय मेगत्तै इडुप्पिले कट्टि, मिगवुम् सिवन्द किरणङ्गळैयुडैय सूर्यऩैत् तलैयिले वैत्तुक्कॊण्डु, अऴगिय कुळिर्न्द किरणङ्गळैयुडैय सन्दिरऩै अणिन्दु, नक्षत्रङ्गळागिय पल ऒळिबिऴम्बुगळैक् कॊण्डुळ्ळ, पवळम् पोऩ्ऱ सिवन्द इडङ्गळै उडैय ऒळिविडुम् पच्चै निऱत्तिल् इरुक्कुम् मरगद मलै ऒऩ्ऱु (ऎम्बॆरुमाऩुक्कु उदारणम्). अन्द मलै, कडलुक्कुत् तलैवऩाऩ वरुणऩुडैय अलैगळागिऱ कैगळिऩ् मेले सयऩित्तुक्कॊण्डिरुप्पदुबोल् उळ्ळदु। अडुत्तु इन्द उदारणत्ताल् सॊल्लप्पट्ट ऎम्बॆरुमाऩै विळक्कुगिऱार्। पीदाम्बर (वस्त्रम्), किरीडम्, कण्डि मुदलाऩ पल विदमाऩ पॊरुत्तमाऩ, तगुदियाऩ आबरणङ्गळैयुम् अणिन्दु, ऒळिविडुम् तिरुप्पवळङ्गळुम् (उदडुगळुम्), तिरुक्कण्गळुम् सिवन्दिरुक्कुम्बडियागवुम्, (अन्द सिवन्द निऱत्तै) वॆऱ्ऱिगॊण्डु तिरुमेऩियिल् पच्चै निऱम् नऩ्गु ऒळिविडुम्बडियागवुम्, ऎदिरिगळै अऴिप्पदिल् नच्चुत् तऩ्मै वाय्न्द सॆयल्गळैयुडैयवऩागवुम्, कविऴ्न्दिरुन्द तलैगळै उडैयवऩुमाऩ आदिसेषऩागिऱ पडुक्कैयिल् एऱि, अलै वीसुम् तिरुप्पाऱ्कडलिऩ् नडुवे जगत्तैक् काप्पदऱ्काऩ उणर्वुडऩ् योगनित्रैयिल् सयऩित्तुळ्ळाऩ्। अन्द ऎम्बॆरुमाऩ् सिवऩ्, प्रह्मा, इन्द्रऩ् मुदलाऩ तेवर्गळुडैय कूट्टमुम् कैगूप्पि वणङ्गुम्बडि सयऩित्तुक्कॊण्डुळ्ळाऩ्। ऎल्ला उलगत्तिऩ् उऱ्पत्तिक्कुम् कारणमायुळ्ळ तिरुनाबीगमलत्तै उडैयवऩ्। ऒप्पऱ्ऱ, ऎल्लोरैयुम् विडप् पॆरियवऩाऩ ऎम्बॆरुमाऩे! मूऩ्ऱु उलगङ्गळैयुम् अळन्द तिरुवडिगळै उडैयवऩे!
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Introductory Note**
+
+Āḻvār had prayed to approach the Lord of the immortals so that false knowledge and the other evils described previously would no longer afflict him. The Lord then drew near and graciously ensured that there would be no deficiency in Āḻvār’s knowledge. Just as one endowed with *parabhakti* obtains *parajñāna*, and just as Arjuna was granted the vision of the universal form, Āḻvār came to possess a complete experience of the Lord.
+
+Immersed in that supreme experience - which makes wicked conduct and the impure body intolerable - he beheld the Lord’s vast form qualified by all sentient and insentient beings. He therefore imagines that form as an emerald mountain and attempts to enjoy it through a series of comparisons. Yet, seeing that the Lord transcends every comparison, and seeing also that the world finds it difficult to understand a new object without any familiar analogue, Āḻvār embraces an *abhūtopamā*, an impossible or unprecedented simile, and gives expression to that experience.
+
+**English Translation of the Pāsuram**
+
+O peerless, great Lord, whose navel bears the lotus! O One whose red sacred feet measured the three worlds!
+
+It is as though an emerald mountain of radiant green light were clothed in vast crimson clouds, crowned with the intensely red-rayed sun, adorned with the lovely-rayed moon, decked everywhere with many shining stars, and furnished with coral-red openings - and as though that mountain were reclining upon the hands, the waves, of the king of the ocean.
+
+So do You recline in the midst of the tossing Milk Ocean: clad in yellow silk, wearing crown, ornaments, and many splendid jewels; the brilliance of Your coral mouth and eyes glowing red, while above that redness the green hue of Your body shines out in striking contrast; mounted upon the couch of the serpent with branching hoods whose work is poison, established in the difficult-to-fathom yogic sleep; while Śiva, Brahmā, Indra, and all the hosts of gods beginning with them stand with joined palms and worship You.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss**
+
+- **cekkar mā mukil uṭuttu** - wearing great red clouds as though they were a garment.
+- **mikka ceñcuṭar pariti cūṭi** - wearing at the summit the sun, whose rays are intensely red.
+- **am cuṭar matiyam pūṇṭu** - wearing upon the body the moon whose rays delight and give bliss.
+- **pala cuṭar puṉainta** - adorned everywhere with many lights, namely the stars.
+- **pavaḷam cem vāy** - having red “mouths” or openings because coral is present all over it.
+- **tikaḻ** - shining forth beyond all that redness.
+- **pacu cōti maratakam kuṉṟam** - a mountain of emerald stones possessing green radiance.
+- **kaṭalōṉ** - the king of the ocean.
+- **kaimicai** - upon his “hands,” namely the waves.
+- **kaṇ vaḷarvatu pōl** - if such a mountain could be imagined as reclining there, then in accordance with that comparison:
+- **pītakam āṭai** - the yellow garment, the *pītāmbara*.
+- **muṭi** - the sacred coronation-crown.
+- **pūṇ mutalā mētaku palkalaṉ** - many fitting ornaments, beginning with the neck ornaments.
+- **aṇintu** - having put all these on.
+- **vāyavum** - of the sacred coral mouth.
+- **kaṇṇavum** - and of the sacred eyes.
+- **cōti civappa** - as their brilliance glows red.
+- **mītiṭṭu** - above or over that red brilliance.
+- **paccai mēṉi** - the green color of the sacred body.
+- **mikap pakaippa** - appearing in very strong contrast to it.
+- **eṟi kaṭal naṭuvuḷ** - in the midst of the Milk Ocean that throws up waves.
+- **nañcu viṉai** - possessing the function of poison, that is, emitting venom.
+- **kavar talai** - having branched or spreading hoods.
+- **araviṉ** - of Ādiśeṣa.
+- **amaḷi ēṟi** - ascending the sacred serpent-couch.
+- **aṟituyil amarntu** - remaining in *yoga-nidrā*, the wondrous, difficult-to-comprehend sleep.
+- **civaṉ, ayaṉ, intiraṉ ivar mutal aṉaittōr** - all, beginning with Rudra, Brahmā, Indra, and the rest.
+- **teyvakkulāṅkaḷ** - the hosts of deities.
+- **kaitoḻa** - worshipping in añjali with joined hands.
+- **kiṭanta** - He who graciously reclines while they serve Him.
+- **tāmarai unti** - He who has the red lotus at His sacred navel.
+- **taṉipperu nāyaka** - O incomparable Lord of all!
+- **mū ulaku aḷanta** - O One who expanded so as to measure the three worlds!
+- **cē aṭiyōy** - O One whose sacred feet are red!
+
+Just as the universal form was shown to Arjuna, Tirumāl granted Āḻvār the vision of His reclining form in the Milk Ocean. As the scriptural expression says:
+
+> **ब्रह्माणमीशं कमलासनस्थम्**  
+> *brahmāṇam īśaṃ kamalāsanastham*  
+> “Brahmā, the lord, seated upon the lotus,”
+
+so here too Āḻvār beholds Him while Śiva, Brahmā, Indra, and all the hosts of gods worship Him.
+
+Because the Lord’s sacred body is immense, Āḻvār calls it a mountain. To say that the mountain itself is made of emerald is precisely the *abhūtopamā*, the unprecedented or impossible simile. The picture of red clouds, sun, moon, and stars all gathered together and shining upon it is entirely imaginative. By this Āḻvār indicates that there is truly nothing equal to Him.
+
+The correspondences between the elements of the simile and the Lord are to be joined as follows: the crimson great cloud corresponds to the yellow garment; the red-rayed sun to the crown; the beautiful-rayed moon to an ornament; the many stars to the many jewels; the coral-red mouth-like regions to the Lord’s mouth and eyes with their brilliance; the shining green radiance to the green body that rises above and contrasts with the redness; the tossing ocean to the Milk Ocean; the ocean’s “hands,” the waves, to the serpent couch; the “fingers” of those hands to the serpent’s branching hoods; and the mountain to the great Lord.
+
+**naccu-viṉai** means the act of continuously emitting poison. In the phrase **pavaḷac cevvāy**, “mouth” refers to regions or openings in the imagined mountain: the idea is that coral is found everywhere there.
+
+The moon is described as **am-cuṭar**, “of beautiful or delightful rays,” because it is cool and bliss-giving, unlike the sun. Here too one may imagine it as red in color like the other elements. In that case the word **pūṇ**, “ornament,” may be taken specifically as referring to the Kaustubha, for authoritative texts establish that the Kaustubha shines with a ruby-like (*padmarāga*) radiance. If one instead understands the ordinary white moon, then *pūṇ* may refer to some other ornament worn around the neck. Either interpretation is acceptable.
+
+Most importantly, Āḻvār stops with the vocative **aṭiyōy**, “O One of the sacred feet!” He does not proceed to state anything further. This itself makes clear that Āḻvār had sunk completely into the experience of Him. (1)
+
+---
+</details>
 </details>
 
 ## ०२ उलहुपडाइत्तुण्डवॆन्दै, अऱैकऴल्
@@ -744,6 +911,101 @@ Let us move on to the 3rd pAsuram.
 
 ऎल्ला उलगङ्गळैयुम् स्रुष्टित्तु, पिऩ्बु प्रळयत्तिऩ्बोदु अवऱ्ऱै विऴुङ्गिय ऎऩ् स्वामियागिय ऎम्बॆरुमाऩुडैय ओसैसॆय्युम् वीरक्कऴलैयुडैय तिरुवडिगळागिऱ ऒळिविडुम् अऴगिय तामरैप् पूवै अणिवदऱ्काग आसैयिऩाल् निऱैन्द आत्मावाऩदु उरुगि विऴुन्ददु। अदऩाल् उण्डाऩ पक्तियिऩ् उरुविल् इरुक्कुम् अऩ्बॆऩ्ऩ , पक्तियिऩाल् एऱ्पडुम् प्रीदियिलुळ्ळ इऩिमै ऎऩ्ऩ, इवैगळिलुळ्ळ इऩिमैयिऩ् उयर्न्द निलैयाऩ अमुदक् कडलिल् मूऴ्गियिरुक्कुम्बडियाऩ मेऩ्मैयै विट्टु ताऴ्न्द प्रयोजऩत्तिऱ्काग अल्लल्बडुबवर्गळ् अलैयट्टुम्। सॆल्वत्तुडऩ् कूडिय तऩ्मैयॊडुम्, अऴियाद मिगुन्द वलिमैयॊडुम्, मूऩ्ऱु उलगङ्गळुडऩुम् कूड मेलाऩ पुरुषार्त्तमाऩ मोक्षत्तैप् पॆऱ्ऱालुम्, तॆळिन्द ञाऩत्तैयुडैय पॆरियोर्गळुडैय अबिप्रायम् इवैगळैप् पॆऱ निऩैक्कुमो?
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Introductory Note**
+
+Āḻvār longed to avoid falling into the desolation that is Prakṛti and to enjoy Paravāsudeva in Paramapada. Emberumān, however, wished to keep him here for some time in the service of revealing the Divya Prabandhams, and therefore bestowed here itself the experience that is obtained there. Immersed in that experience, Āḻvār came to understand: “Was it not only for this experience that I was hurrying to the heavenly realm? If it is available here itself, then this is greater, because here there are also other services that delight His divine will.” Thus he graciously declares that he has no separate attachment to Paramapada. He further says that this is not peculiar to himself: all those of clear understanding think in the same way. He therefore speaks generally of the experience of the elders.
+
+**English Translation of the Pāsuram**
+
+Our Father is He who creates the worlds and withdraws them into Himself. To wear upon one’s head the radiant lotus-feet that bear resounding anklets, the precious self, filled with longing, melts and dissolves. From that straight and true love arises affection, and in that affection flows the clarified honey of bliss - a flood of nectar that is the experience of Him.
+
+Abandoning the excellence consisting in that flood of nectar, would the discerning mind ever think of accepting, even if offered, the very nature naturally joined with Śrī, imperishable great might, sovereignty over the three worlds, and even the blessed state of mokṣa? Never. Let those who struggle for some other petty object go on struggling for it.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss**
+
+- **ulaku** - all the worlds.
+- **paṭaittu uṇṭa** - He who creates them and also consumes or withdraws them in dissolution.
+- **entai** - Tirumāl, my Father.
+- **aṟai kaḻal** - having anklets or heroic foot-ornaments that resound.
+- **cuṭar pū** - possessing light and beauty.
+- **tāmarai** - the lotus of His sacred feet.
+- **cūṭutaṟku** - in order to wear them upon the head.
+- **avā ār uyir** - the precious jīvātman filled with desire, or the rare self whose very being is full of longing.
+- **uruki ukka nēriya** - becoming involved and melting to the point of dissolution; alternatively, being upright or direct in such melting.
+- **kātal** - love belonging to bhakti.
+- **aṉpil** - in the aspect called *sneha*, affectionate attachment.
+- **iṉpu īṉ** - producing delight.
+- **tēṟal amutam** - the nectar that is like clarified honey.
+- **veḷḷattāṉ ām ciṟappu viṭṭu** - setting aside the excellence constituted by its overwhelming flood.
+- **teḷḷiyōr** - those of clear understanding.
+- **kuṟippu** - the discerning disposition or intention of their mind.
+- **tiruvoṭu** - together with all prosperity, and especially in conjunction with Śrī, the Divine Consort.
+- **maruviya iyaṟkai** - the nature inseparably joined to Her.
+- **māyā peru viṟal** - great prowess that never perishes.
+- **ulakam mūṉṟiṉoṭu** - along with the rulership of all the worlds.
+- **nal vīṭu** - the blessed sovereignty of mokṣa.
+- **peṟiṉum** - even if all these could be obtained together.
+- **koḷvatu eṇṇumō?** - would they desire to accept them? They would not.
+- **oru poruṭku** - for any trivial or petty fruit.
+- **acaivōr** - those who exert themselves and become agitated.
+- **acaika** - let them go on exerting themselves.
+
+Śrīman Nārāyaṇa, our Father, creates and dissolves the worlds age after age out of His compassion. His delightful lotus-feet, adorned with heroic anklets, shine with light and possess surpassing beauty. If the self reaches the state of bearing those feet upon its head and being wholly engaged in His service, then the Lord Himself celebrates that soul in the words:
+
+> **वासुदेवः सर्वमिति स महात्मा सुदुर्लभः**  
+> *vāsudevaḥ sarvam iti sa mahātmā sudurlabhaḥ*  
+> “That great soul who knows ‘Vāsudeva is everything’ is exceedingly rare.”
+
+When one regards Him alone as the totality of all human ends and melts in longing to attain Him alone, the condition is bhakti, defined in the traditional expression:
+
+> **स्नेहपूर्वम् अनुध्यानं भक्तिरित्यपि धीयते**  
+> *sneha-pūrvam anudhyānaṃ bhaktir ity api dhīyate*  
+> “Continuous meditation preceded by affectionate love is also called bhakti.”
+
+Within that bhakti, in the particular aspect called *sneha*, one establishes a desire such as that expressed in the prayer:
+
+> **मा प्रीतिरविवेकानां विषयेष्वनपायिनी ।  
+> त्वामनुस्मरतः सा मे हृदयान्मापसर्पतु ॥**
+>
+> *mā prītir avivekānāṃ viṣayeṣv anapāyinī |  
+> tvām anusmarataḥ sā me hṛdayān māpasarpatu ||*
+>
+> “May the unfailing attachment that the undiscerning have toward sense-objects never depart from my heart as I constantly remember You.”
+
+The great excellence for us is to remain immersed in the nectar-flood that is the experience of Tirumāl, where bliss flows like honey from such loving attachment.
+
+Suppose, even in this very world, one were to obtain everlasting wealth and power, lordship over all aggregate and individual universes and over all jīvas, and even mokṣa, which is superior to these and is the highest of the commonly spoken-of human ends. The discerning would cast all of them aside. They would throw even mokṣa together with worldly dominion into the category of things to be neglected. With hearts melting, they would consider the savoring of the rasa of devotion to Him alone to be supreme and would desire to live in this world for the sake of that experience.
+
+The reason such extraordinary longing arises is that the object being tasted is itself *tēṟal* - clarified, concentrated sweetness like refined honey. Yet each jīvātman, failing to understand that all worldly fruits are petty, abandons this, abandons even the next higher state of *nal-vīṭu*, and runs here and there after whatever it happens to imagine to be excellent, wasting its life. What lack of discernment! The intention of the discriminating alone is truly worthy of being called intention.
+
+For me, this experience now obtained here has itself generated the desire that it continue right here without interruption. I no longer possess even a separate longing for residence in Vaikuṇṭha; my longing is simply that this experience continue.
+
+**An alternative interpretation**
+
+There is also another way to understand this pāsuram. It is evident that the words of this pāsuram closely gather and expand the meaning of *Tirucchandaviruttam* 108:
+
+**English Translation**
+
+Even if I were to reach the realms of Brahmā and Rudra - whose boons themselves perish - and the realm of the thousand-eyed ruler together with all his dominion; even if I were to attain the enjoyment that is mokṣa and sit established in it, would my mind entertain anything other than the desire to be united with Him? Never.
+
+Accordingly, the expression **teḷḷiyōr kuṟippu**, “the intention of the clear-sighted,” may primarily allude to the intention of Tirumaḻisai Āḻvār. It is significant that he does not merely say, “I will not accept the enjoyment called mokṣa; I will accept only the desire to be united with Emberumān.” Instead he says, “even while having attained the enjoyment called mokṣa and sitting established in it.” Thus he speaks of continuing to possess the desire for union even during the experience of mokṣa itself.
+
+Therefore he is not rejecting residence in Vaikuṇṭha. Rather, even while enthroned in Vaikuṇṭha, desire for ever-increasing experiences and services to Him continues to grow. In the same manner here, the point is not that one rejects *nal-vīṭu* as such, but that one would reject any conception of mokṣa devoid of the excellent current of experience and service in which the self melts in eagerness to wear the Lord’s lotus-feet and becomes restless with enthusiasm for many forms of service. Even upon attaining mokṣa, one desires the continual increase of such experience and service. Unlike petty fruits, this is not something one seeks in order to become satisfied and then abandon after acquisition.
+
+The imagination that the experience of qualified Brahman (*saguṇa-brahmānubhava*) is merely an inferior stage, and that liberated souls remain there desiring to become one with a supposedly higher nirguṇa Brahman, has no foundation. The Supreme Self remains eternally the creator and withdrawer of the worlds and eternally our Father; there is no later state in which He becomes devoid of attributes. Our longing to wear His sacred feet upon our heads and remain immersed in His experience continues to increase forever. Those who understand in this way are the truly “clear-sighted.” Hence Parāṅkuśa, like Bhaktisāra, also refutes alien doctrines by firmly showing that the experience now obtained by him is not an illusory experience fabricated by māyā, but a real one.
+
+The words **oru poruṭku acaivōr acaika**, “let those who struggle for some other object go on struggling,” may also be read with reference to Advaitins who exert themselves for what they call the one nirguṇa Brahman: let them exert themselves in vain. Some Advaitins even propound that, through knowledge of reality, one acquires the very condition of Īśvara. If so, one might say that one could obtain every divine status: the nature eternally united with Śrī, the power of creating the worlds, lordship over all worlds, and, together with these, the mokṣa-state of being free from sin and opposed to every defect.
+
+Yet the discerning would refuse all such claims. Being the Lord of Śrī (*śriyaḥ-patitva*), being the cause of the universe (*jagat-kāraṇatva*), being the ruler of the universe (*jagad-īśvaratva*), and eternal faultlessness (*nitya-nirdoṣatva*) are all unique and incommunicable attributes of Him. There is no greater evil than imagining that these too may be acquired by us. Our supreme fortune is simply to bear His feet upon our heads and remain submerged in that nectar-flood of loving service. This is what the expression beginning with **tiruvoṭu** teaches. All this is already condensed in Tirumaḻisai Āḻvār’s pāsuram: “I shall retain only the desire to be united with Him; I shall not seek identity with Him.” (2)
+
+---
 </details>
 </details>
 
@@ -1010,6 +1272,72 @@ Let us proceed to the 4th pAsuram next.
 मूऩ्ऱु उलगङ्गळुम् (मेल्, नडु, कीऴ्) नल्वऴियिल् सॆल्लुम्बडियाग तिरुवुळ्ळत्तिल् निऩैप्पवऩाय्, अव्वुलगङ्गळिल् उळ्ळवर्गळ् अऩैवरुम् ऒरु निलैयिल् इरुन्दु तॊऴुगैयागिऱ, वेदत्तिल् परमऩागक् काट्टप्पट्टदिऩ् मूलम् प्रसित्तमाऩ पुगऴैयुडैयवऩाय्, तऩ् आणैयै नऩ्ऱाग नडत्तुबवऩाय्, प्रह्मा, रुत्रऩ्, इन्द्रऩ् आगिय तेवर्गळैक् काट्टिलुम् उयर्न्दवऩाय्, आबरणङ्गळिऩ् ऒळियैयुडैय तिरुमार्बैयुडैयवऩाय् इरुप्पवऩ् ऎम्बॆरुमाऩ्। मलै पोऩ्ऱ उयरमाऩ् अलैगळ् मोदुम्, पॆरिय मलैगळ् नडुङ्गुम्बडियाग, इडि मुऴक्कम् पोऩ्ऱ कोषमाऩदु मिगुन्दिरुप्पदाऩ कुळिर्न्द कडलै, पडत्तै उडैय सर्प्प राजावागिय वासुगियिऩुडैय उडलै मिगप्पॆरिय मन्दर मलैयिल् सुऱ्ऱिक् कडैन्दवऩुम्, ऒप्पऱ्ऱ परदॆय्वमाऩ ऎम्बॆरुमाऩुक्कु अडियार्गळाऩ श्रीवैष्णवर्गळुक्कु इऩि नाङ्गळ् ऒव्वॊरु कल्बत्तिलुम् इडैविडामल् अडियवर्गळाम्बडियाऩ इप्पेऱु किडैक्कुमो?
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Introductory Note**
+
+In the previous pāsuram, the phrase “the excellence constituted by a flood of clarified nectar” included not only service to Bhagavān but also service to His devotees. The next pāsuram explains that service to the devotees is not merely something needed for a short time as a means of engaging us in service to Bhagavān; rather, like service to Bhagavān itself, it is to be desired eternally for as long as the self exists.
+
+**English Translation of the Pāsuram**
+
+Will it at least hereafter come to pass that, age after age without cessation, we may be servants of the servants of that peerless, supreme Deity - He who, holding firmly in His will that the three worlds should follow the right path and worship Him together, makes His famous command effective; who is foremost among the three deities; whose radiant chest shines; and who, in the cool Milk Ocean filled with the roar of thunder and waves like mountains that make even mighty mountains tremble, wound the body of the many-hooded serpent-king around the broad Mandara mountain and made it revolve?
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss**
+
+- **neṟi paṭa** - so that beings may proceed along the good and proper path.
+- **kuṟippil koṇṭu** - holding this firmly in His mind or divine intention.
+- **mūṉṟu ulakam** - the three worlds.
+- **uṭaṉ vaṇaṅku** - such that all together are capable of worshipping Him.
+- **tōṉṟu pukazh** - possessing very manifest and widely renowned fame.
+- **āṇai mey peṟa naṭāya** - He who causes His command to be carried out so that it becomes fruitful and effective.
+- **teyvam mūvaril mutalvaṉ āki** - being Viṣṇu, the foremost among the three divine forms Viṣṇu, Brahmā, and Rudra.
+- **cuṭar viḷaṅku akalattu** - having a sacred chest made radiant by effulgence.
+- **varai purai tirai poru** - the ocean in which waves resembling mountains clash and surge.
+- **peru varai veruvu uṟa** - such that even a great mountain would be frightened.
+- **urum mural oli mali** - filled abundantly with sounds like the rumbling of thunder.
+- **naḷir kaṭal** - the cool Milk Ocean.
+- **paṭam aravu aracu uṭal** - with the body of Vāsuki, the foremost serpent, possessed of many hoods.
+- **taṭa varai** - the broad Mandara mountain.
+- **cuḻaṟṟiya** - He who rotated it in the act of churning.
+- **taṉi mā teyvattu** - of the incomparable and supreme Deity, the Lord of Śrī.
+- **aṭiyavarkku** - to His servants.
+- **ūḻi ūḻitōṟu** - in every kalpa, age after age.
+- **ōvātu** - without interruption.
+- **nām āḷ āka** - that we may remain servants.
+- **iṉi icaiyum kol** - will it at least from now onward come to pass?
+
+Until the clear knowledge arises that we are servants of Emberumān, so long as the delusion persists that we ourselves are independent, the thought that we should become servants of the Bhāgavatas does not arise. Even after some people begin to think of themselves as His servants, they may reason by a principle such as **guṇānāṃ ca parārthatvāt** - that subordinate attributes exist for the sake of another - and still imagine themselves to be merely on an equal footing with other devotees rather than becoming their servants. That distorted understanding must not arise. We must be servants even of His servants. May this determination remain permanently established in us.
+
+Whenever we fail to attain this state, we are transgressing His command. The Lord, whose greatness is such that all the three worlds should resolve to walk in this manner and worship Him, also intends to discipline those who do not live according to His command and makes that command operate exactly as it ought. He instituted this order because He Himself is the foremost among the three forms Brahmā, Viṣṇu, and Rudra.
+
+By śāstra He has instructed us that, abandoning other fruits because we do not desire them, we should abandon other deities; and once those deities themselves are not wanted, what need is there for association with those attached to other deities? We are to worship Him and His devotees alone. Anyone who hears in detail the episode of the churning of the Milk Ocean can easily understand that this very Viṣṇu is the supreme among the deities.
+
+Among the objects that arose from the ocean, He received on His sacred chest the Kaustubha, the most excellent jewel and the presiding divine object cherished by all beings. The radiant Śrī, the Great Goddess, shining like lightning, also came and took Her seat upon His sacred chest, causing it to shine.
+
+The ocean hurled waves like mountains. If a great mountain were placed beside such an ocean, even that mountain would seem to tremble. When it would itself be difficult for the gods merely to stand there, how could they possibly carry Mandara mountain to that place? In such winds they and the mountain would alike be flung away. Only the Lord who graciously reclines in the midst of that very wave-filled ocean could accomplish the task.
+
+The natural sound of those waves resembles thunder. Clouds too gather there and increase the thunderous roar. In such a place, moved by immense *vātsalya* - the tender affection that makes Him wish to protect those who have sought Him and to grant with concern even the small fruits they happen to desire - He Himself brought Mandara mountain, planted it in the middle of the ocean, wound the poisonous serpent Vāsuki around it as a churning rope, and Himself made the great mountain revolve. By His own conduct He thereby established that He Himself is the Deity superior to Brahmā, Rudra, and the others.
+
+Thus, both through instruction and through action, He revealed His supremacy. He brought about the removal of Durvāsas’s curse from the three worlds, restored them to Indra’s control, and caused all beings to praise Him. May we obtain, throughout all the future ages, the service of those who are servants of this Śrīman Nārāyaṇa. This is the meaning.
+
+**Grammatical and textual observations**
+
+**kuṟippil koṇṭu** may mean either “having attained clarity and determination in our own minds” or “in accordance with Emberumān’s divine intention.” **neṟippaṭa** may mean either “because one has come onto the good path” or “so that one may enter the good path.”
+
+**vaṇaṅku** can be understood as “worthy or capable of being worshipped” and then connected with **mutalvaṉ**, “the foremost One.” If understood as “causing worship,” it may instead be linked to **pukazh**, meaning “the fame that makes Him an object of worship.”
+
+**āṇai** means command, namely the injunctions of śāstra. **mūvaril mutalvaṉāki** can also be explained as “being the cause of Brahmā, Rudra, and Indra.” That interpretation may be accepted by connecting the expression with the three deities mentioned in the seventh pāsuram.
+
+For **veruvuṟa**, some read **veru vara**; *veru* means fear. **urum mural** is a compact form meaning thunderous rumbling.
+
+In **uṭal taṭavarai cuḻaṟṟiya**, the more fitting sense is not “he rotated the body upon the mountain,” but “with the serpent’s body that had been bound around it, he rotated the mountain.” (3)
+
+---
+</details>
 </details>
 
 ## ०४ ऊऴिदोऱाऴि योवादु,
@@ -1262,6 +1590,72 @@ Let us see 5th pAsuram next.
 
 ऎव्वगैप्पट्ट उलगङ्गळुम्, ऎव्वगैप्पट्ट प्राणिगळुम् इल्लादवाऱु मुऩ्बे कडन्दुबोऩ मिगवुम् नीण्ड, अदावदु उलगम् अऴिन्दिरुन्द कालत्तिल्, कणक्किलडङ्गाद जीवरासिगळुक्कॆल्लाम् पॆऱुवदऱ्करियऩाय्, ऒप्पऱ्ऱ, तुणैयिल्लाद तऩिक् कारणमागत् ताऩे निऩ्ऱाऩ्। अन्निलैयिल् इव्वुलगिल् सिऱन्द तेवदैयाऩ प्रह्मा ऎऩ्गिऱ पूर्णमाऩ मुळैयैयुम्, मूऩ्ऱु कण्गळैयुडैय रुत्रऩुडऩ्, पल तेवदैगळैयुम् पडैत्तु, इवर्गळै ऒव्वॊरु कार्यत्तुक्कु सङ्गल्बित्तु (सक्तियैक् कॊडुत्तु), मूऩ्ऱु उलगङ्गळैयुम् पडैत्त तिरुनाबियैयुडैयवऩाय्, आच्चर्य सक्तियैयुडैयवऩाय्, परदेवदैयाय्, परम कारणबूदऩाऩऩ ऎम्बॆरुमाऩिऩ् तिरुवडिगळै, ऊऴिदोऱुम् (कल्बङ्गळ्दोऱुम्) इडैविडामल् “वाऴि” ऎऩ्ऱु नाम् मङ्गळासासऩम् सॆय्दु तॊऴुम् पाक्यम् किडैक्कुमा?
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Introductory Note**
+
+In the previous pāsuram Āḻvār longed: “Will it ever become possible for us always to render service to the servants of Emberumān?” Service to His devotees and service to Emberumān are mutually related as cause and effect. Therefore, when one says “service to His servants,” it does not mean that service to Emberumān has been abandoned. Indeed, this servitude keeps extending onward through the entire line of His servants.
+
+To explain this, Āḻvār expands the earlier expression “being the foremost.” He indicates that by serving the devotees and receiving their grace, one ceases to desire any separate benefit for oneself, comes to understand the flourishing and well-being of Emberumān Himself as the fruit, and acquires an ever-deepening clarity that He alone is Supreme.
+
+**English Translation of the Pāsuram**
+
+Will it ever be granted that, age after age without interruption, we may worship and cry “May they flourish!” to the sacred feet - the great first foundation - of the wondrous Lord whose navel produced the three worlds?
+
+At the great desolation of dissolution, when every kind of world and every person has disappeared, He alone becomes the incomparable, solitary seed and cause of all the mighty realities, otherwise exceedingly difficult to attain. From Himself He first brings forth the luxuriant sprout that is the divine four-faced Brahmā; beginning with him He produces the three-eyed Lord Śiva and many other gods; and from His navel He brings forth the three worlds.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss**
+
+- **mēl varum** - that which comes after the preceding creation; the dissolution that follows it.
+- **yā vakai ulakamum yāvarum** - all insentient universes of every kind and all sentient beings such as gods and humans.
+- **illā perum pāḻ kālattu** - in the time of the great dissolution when they have ceased to exist in manifest form.
+- **irum poruṭku ellām** - for all the selves and realities that had existed in greatness.
+- **arum peṟal tāṉ** - He who is difficult or impossible for them to attain then.
+- **oru taṉi** - incomparable, without a second.
+- **ellā vitamumāṉa vittu āki** - becoming the seed or cause in every relevant sense.
+- **teyvam nāṉmukam** - the divine four-faced Brahmā.
+- **koḻu muḷai** - the rich, flourishing sprout.
+- **īṉṟu** - first bringing him forth.
+- **mukkaṇ** - the one with three eyes.
+- **īcaṉoṭu** - along with Lord Śiva.
+- **pala tēvu nutali** - beginning the creation of many deities.
+- **mū ulakam viḷaitta** - producing all sentient and insentient entities contained in the three worlds.
+- **unti** - He who possesses the sacred navel from which this unfolds.
+- **māyam kaṭavuḷ** - the wondrous, astonishing Deity.
+- **mā mutal** - the great and principal cause; alternatively, the source of the wealth of service.
+- **aṭiyē** - those sacred feet alone.
+- **ūḻitōṟu ūḻi** - at all times, even through the cycles of dissolution.
+- **vāḻiya eṉṟu** - praising, “May they flourish!”
+- **ōvātu** - without cessation.
+- **yām toḻa** - that we may worship.
+- **icaiyum kol** - will it come to pass? That alone is what is desired.
+
+Some explain **mēl varum** as “that which had passed long before.” If it is understood instead in its more direct lexical sense, “that which comes following creation,” the word retains its natural meaning and also indicates the alternating succession of creation and dissolution.
+
+One may separate **irum poruṭkellām arumpeṟal** and take it as a qualification of Emberumān, while connecting **perum pāḻkkālattu** with **taṉivittu oru tāṉ āki**: “in the great time of dissolution He alone becomes the solitary seed.” Alternatively, the phrase may mean that, during dissolution, He becomes exceedingly difficult for the great selves to attain.
+
+At dissolution the sentient beings are incapable of attaining Him. Seeing their condition, the compassionate Lord becomes the seed of renewed creation, in accordance with the traditional expression:
+
+> **अचितविशिष्टान् प्रलये जन्तून् अवलोक्य जातनिर्वेदः**  
+> *acit-viśiṣṭān pralaye jantūn avalokya jāta-nirvedaḥ*  
+> “Beholding the beings at dissolution, qualified then by insentient matter, He is moved by compassionate concern.”
+
+Thus, however exalted the beings may have been before dissolution, even if by nature they possessed such characteristics as freedom from ordinary sin, and even if they are enduring entities that are not themselves destroyed, they cannot then attain Emberumān by their own activity.
+
+**taṉivittu oru tāṉ āki** teaches that up to the creation of Brahmā - including the cosmic egg and, before it, the five great elements and the other principles - the Lord Himself produces everything without using even a single jīva as an independent pretext or agent. He is therefore the one unique seed.
+
+For a pot, clay is the material cause (*upādāna-kāraṇa*) and the potter is the efficient cause (*nimitta-kāraṇa*); there are two distinct causes. In contrast, the Supreme Self alone is both the material and efficient cause of the universe. Nor does His creation require any independent auxiliary cause (*sahakāri-kāraṇa*) comparable to the wheel, stick, and other implements required for producing a pot. Hence He is the solitary seed.
+
+By calling Brahmā the **koḻumuḷai**, the luxuriant sprout, Āḻvār indicates that Brahmā is the aggregate of embodied jīvas at the head of secondary creation and that from him proceed the Prajāpatis and the rest of manifest creation. Yet even in the creation performed by Brahmā, Emberumān remains within as the inner ruler (*antaryāmin*) and directs the process. This is what is taught by the words beginning with “the three-eyed one and many gods.”
+
+The word **māmutal** needs further attention. Since Emberumān has already been declared the causal source, here *mutal* may be understood as referring specifically to His sacred feet. Within Emberumān’s divine body, the place where His servants take hold is precisely His feet. The moment one grasps them, He does not withdraw but bestows His grace. Therefore those feet are the root-cause of the servant’s welfare. Alternatively, **mā** may mean the wealth or Lakṣmī of *kaiṅkarya*, and **māmutal** then means “the source of that wealth of service.” (4)
+
+---
 </details>
 </details>
 
@@ -1535,6 +1929,66 @@ Let’s see the 6th pAsuram next.
 
 परमगारणऩाऩ उऩ्ऩुडैय तिरुवडियागिऱ ऒरु पूवैक् कविऴ्त्तुप् परप्पि पूमि मुऴुवदैयुम् कैगॊण्डुम्, अऴगिय ऒळिमिगुन्द पूवैप् पोऩ्ऱ मऱ्ऱॊरु तिरुवडियै प्रह्मा ऎऩ्गिऱ तेवदैयिऩ् उलगमाऩदु अदिसयप्पट्टु मगिऴुम्बडियुम्, अव्वुलगिल् उळ्ळ तेवदैगळ्, सरियाऩ वऴियिल् सॆल्लुगैयै मुऱैप्पडि काट्टुम् सास्त्रवऴिप्पडि वणङ्गुम्बडियुम्, आगासत्तिल् सॆलुत्तिऩाय्। तामरैप्पूक्कळ् निऱैन्द काडु मलर्न्दाल् पोल् इरुक्कुम् तिरुक्कण्गळोडु कूड, पऴम् पोऩ्ऱ सिवन्द तिरुप्पवळत्तै (उदडुगळै) उडैयदाय्, परन्द आयिरम् सूर्यर्गळ् उदित्ताऱ्पोल् इरुक्किऱ पल किरीडङ्गळैयुम्, कऱ्पगच् चोलै पोलिरुक्किऱ आयिरम् तिरुत्तोळ्गळैयुम् उडैयवऩाय्, ऎल्लारैयुंविड उयर्न्दवऩाय् विळङ्गुगिऱ ऎम्बॆरुमाऩैत् तविर मऱ्ऱॆवर्क्कुम् इव्वुलगमाऩदु अडिमैप्पट्टदो?
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Introductory Note**
+
+Emberumān showed Āḻvār how, in the Trivikrama avatāra, He especially manifested His condition as the Lord of all, superior to Brahmā and all the other deities, and intent upon blessing every sentient being. Āḻvār experiences that manifestation and, precisely because of it, declares that He alone ought to be attained.
+
+**English Translation of the Pāsuram**
+
+O Vast One! One of Your lotus-feet, the prime seat of the wealth of service, You turned downward and made blossom, bringing the whole earth beneath it. The other radiant lotus-foot You sent upward into heaven, to the wonder and delight of the inhabitants of the divine four-faced Brahmā’s realm, while the gods, each according to rank and rule, were set upon the proper way of worship.
+
+You appeared with eyes like a dense grove of blooming lotuses and a mouth like ripe fruit; with a crown blazing as though a thousand mighty suns had blossomed together; and with a thousand shoulders flourishing like innumerable groves of wish-fulfilling trees. Can the world be the servant of anyone other than You?
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss**
+
+- **mā mutal** - the primary seat or source of the wealth of service (*kaiṅkarya*); alternatively, an address to the great primal cause.
+- **aṭi pōtu** - the sacred feet that resemble lotus blossoms.
+- **oṉṟu kaviḻttu** - placing one foot downward without raising it upward.
+- **alartti maṇ muḻutum akappaṭuttu** - making that lotus bloom and bringing the whole earth beneath that foot.
+- **oṇ cuṭar** - beautiful and radiant.
+- **aṭi pōtu oṉṟu** - the other sacred lotus-foot.
+- **nāṉmukaṉ puttēḷ nāṭu viyantu uvappa** - so that the inhabitants of the world of the deity Brahmā, the four-faced one, marvel and rejoice.
+- **vāṉavar neṟīi** - setting the gods in the proper path.
+- **muṟai muṟai vaḻipaṭa** - so that they worship according to the proper rule and according to their respective authority and rank.
+- **viṇ celīi** - sending that foot upward into the higher world.
+- **tāmaraik kāṭu malar kaṇṇōṭu** - having sacred eyes like lotus flowers growing densely together as a whole grove.
+- **kaṉi vāy** - having a sacred coral mouth like a ripe kōvai fruit.
+- **uṭaiyatum āy** - appearing with a body possessing these features.
+- **āyiram iru nāyiṟu** - a thousand great suns.
+- **malarnta aṉṉa muṭi** - a sacred crown shining as though those suns had blossomed together.
+- **kaṟpakam kāvu palpala aṉṉa** - resembling many, indeed innumerable, groves of wish-fulfilling kalpaka trees.
+- **āyiram taḻaitta tōḷ** - possessing a thousand flourishing shoulders.
+- **neṭiyōykku allatum** - apart from You, the Vast Trivikrama.
+- **ulaku aṭiyatu ō?** - is it fitting that the world should be servant to anyone else?
+
+Because the pāsuram later directly addresses Emberumān as **neṭiyōy**, “O Vast One,” **māmutal** may also be taken as a nearby vocative: “O great primal cause!” If not so taken, it qualifies **aṭi**, “foot.” In that case **mā** means exalted, while **mutal-aṭi** can mean the first foot - the foot first placed, namely the right sacred foot.
+
+The verbal participles **alartti**, “making bloom,” **akappaṭuttu**, “bringing under,” and **celīi**, “sending forth,” are to be syntactically connected with the term qualifying the Vast One whose shoulders “flourished.” **puttēḷ** means a deity.
+
+The construction is **neṟīi vaḻipaṭa**: “placing them in the proper path so that they may worship.” Those who stand upon that path and worship include the four-faced Brahmā and all the other gods. In order to construe the expression as “having stationed them so that they worship,” without transposing the words, some propose a variant reading **niṟīi** instead of **neṟīi**. This is only a conjectural reading.
+
+**uṭaiyatum āy** has the force of **uṭaiyaṉum āy**, “being one who possesses these,” and thus qualifies the Vast One. Alternatively it can mean “being the sacred body that possesses them.” Even if one says “being the sacred body,” the meaning “being He who possesses that sacred body” is understood.
+
+The phrase **iru nāyiṟu āyiram malarntaṉṉa** is to be connected with the crown. There is no authoritative basis for saying that He possessed a thousand crowns; therefore the comparison is between His single crown and the light of a thousand suns. It is like the celebrated expression:
+
+> **கதிராயிரமிரவி கலந்தெரித்தாலொத்த நீள்முடியன்**
+>
+> *katir āyiram iravi kalantu erittāl otta nīḷ muṭiyaṉ*
+>
+> “He whose lofty crown resembles a thousand-rayed suns gathered together and blazing as one.”
+
+Āḻvār says that “a thousand shoulders flourished” because, according to his divine intention, in the Trivikrama avatāra too - as in the universal form - the Lord manifested a thousand shoulders.
+
+Thus the Supreme Person made the entire world subject to His sacred feet, and Brahmā, Rudra, and all the other deities stood in fear and worshipped Him according to their proper order. By that very act He made known that it is altogether unfitting for the world to become servant to anyone other than Himself. (5)
+
+---
 </details>
 </details>
 
@@ -1822,6 +2276,88 @@ We shall take up the last pAsuram in this prabandham, next.
 
 इन्द पूमियै मुदलिल् उण्डाक्कि, वराहवदार कालत्तिल् अण्डत्तिल् सुवऱ्ऱिलिरुन्दु इडन्दु ऎडुत्तु, प्रळयत्तिलिरुन्दु काप्पाऱ्ऱ अदै अमुदु सॆय्दु, मीण्डुम् वॆळिये उमिऴ्न्दु, त्रिविक्रमावदारम् सॆय्दु अळन्दु, अदऱ्कु मेल् इव्वुलगै ऎप्पडिक् काप्पाऱ्ऱुवदु ऎऩ्ऱु सिन्दै सॆय्दु, काप्पाऱ्ऱुम्बडियाऩ आदि कारणऩुम्, पर तेवदैयाऩवऩ् श्रीमन्नारायणऩ्। इन्द ऎम्बॆरुमाऩ् पुगलाग इरुक्क, अवऩै विट्टु, अवऩुडैय सॊत्तागच् चॊल्लप्पट्ट, पलवगैप्पट्ट, अवरवर्गळ् अऱिन्द तेवदैगळै आदरिप्पदु ऎदैप्पोल् इरुक्किऱदु ऎऩ्ऱाल्, तऩ्ऩुडैय ताऴ्न्द पुत्तियै पॆरियोर्गळ् मऩदिल्बडुम्बडिक् काण्बित्तु, पल नऩ्मैगळैच् चॆय्द, पॆऱ्ऱ तायिरुक्क अवळैविट्टु ऒरु मणैयै (पलगैयै) नीराट्टुवदु पोलिरुक्किऱदु। अन्द तेवदैगळिऩ् सॆयल्गळ् हिंसिक्कै मुदलाऩ सॆय्यत्तगाद कारियङ्गळैच् चॆय्गैयागिऱ इप्पडिप्पट्ट तऩ्मैयैयुडैयवै। अवर्गळ् कॊडुक्कुम् पलमुम् तुक्कत्तुडऩ् कूडिय सुगमागुम्। आगैयाल् अवर्गळैच् चॆऩ्ऱु वणङ्गुगै, अनादियाय्, पॆरियदाय् आच्चर्यत्तैच् चॆय्यक् कूडिय संसारत्तिलिरुन्दु नीङ्गुवदऱ्काग इल्लामल्, पलविदमाय्, पॆरियदाय् मोहत्तै उण्डाक्कक्कूडिय सप्तम् मुदलिय उलग सुगङ्गळिल् नऩ्ऱाग अऴुन्दुगैक्कुक् कारणमागुम्। ऐयो! ऐयो! इन्द उलगत्तिऩ् इयल्बु इप्पडि वरुन्दुम्बडि इरुक्किऱदे!
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Introductory Note**
+
+Why speak only of the deed of the Trivikrama avatāra? Many other deeds of His avatāras, no less than śāstra itself, clearly reveal His supremacy. Seeing that the world nevertheless remains ruined by failing to understand this, Āḻvār grieves and asks how such a condition can even be described.
+
+**English Translation of the Pāsuram**
+
+Ah! Ah! What a nature the world has acquired!
+
+While the mother who gave birth is present, it bathes a mere wooden plank. The great primal God, the true Deity, stands before it - He who creates the world, raises it up, swallows it, brings it forth again, measures it, and wisely protects it according to the need of each time. Yet the world cherishes as gods various peripheral beings known only to itself, displaying as though reasonable the arrogant independence born of its own paltry understanding.
+
+It strives after whatever deeds it can manage, beginning even with acts of killing, and by conduct of this sort sinks trembling into manifold great delusions from which there is no escape within the ancient and astonishing succession of births that grants suffering under the appearance of pleasure. Such, alas, has become the nature of the world!
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss**
+
+- **ōō** - an exclamation of extreme astonishment: “Ah! How astonishing!”
+- **īṉṟōḷ irukka** - while the mother who actually gave birth is present and available to be honored.
+- **maṇai nīrāṭṭi** - bathing or ceremonially washing a wooden plank or seat instead.
+- **paṭaittu** - creating in the primordial creation.
+- **iṭantu** - raising the earth up in the Varāha avatāra.
+- **uṇṭu** - taking it into His sacred stomach at an intermediate dissolution.
+- **umiḻntu** - bringing it forth again in a renewed creation.
+- **aḷantu** - bringing it beneath His sacred feet in the Trivikrama avatāra by measuring it.
+- **tērntu** - discerning and acting appropriately according to time and circumstance.
+- **ulaku aḷikkum** - protecting and blessing the worlds.
+- **mutal peru** - the immeasurably great One who is the cause of everything.
+- **kaṭavuḷ niṟpa** - while the true God Himself stands there awaiting worship.
+- **puṭai pala** - various beings situated in different corners, peripheral and non-primary.
+- **tāṉ aṟi** - known or recognized only to oneself.
+- **teyvam** - beings such as Brahmā and Rudra treated as independent gods.
+- **pēṇutal** - cherishing and worshipping them as deity.
+- **taṉātu pul aṟivu āṇmai** - the arrogant sense of independence produced by one’s own petty intelligence.
+- **poruntak kāṭṭi** - presenting it as though it were fitting and reasonable.
+- **kolvaṉa mutalā** - beginning with such actions as killing living beings in sacrifice.
+- **vallaṉa (allaṉa)** - all the things one is capable of doing; alternatively, by dividing the word as **allaṉa**, “improper and unscriptural acts.”
+- **muyalum iṉaiya ceykai** - conduct of this sort, in which one exerts oneself in such undertakings.
+- **iṉpu tuṉpu aḷi** - giving sufferings that outwardly appear as pleasures.
+- **tol mā māyam** - beginningless and exceedingly astonishing delusion.
+- **piṟaviyuḷ nīṅkā** - unable to escape from the succession of births.
+- **pal mā māyattu** - amid many great and harmful delusive objects and entanglements.
+- **naḷirntu aḻuntum ā** - remaining sunk and submerged with trembling.
+- **ulakiṉatu iyalvē** - this has become the very nature of the world.
+
+This entire pāsuram can be construed as a single sentence; there is no need to break it into many independent sentences. The final expression **aḻuntumā** joins directly with **ulakiṉatu iyalvu**, “the nature of the world,” and therefore the whole forms one syntactic unit. The segment beginning with **paṭaittu**, “creating,” and extending through **poruntak kāṭṭi**, “displaying as fitting,” expands the comparison **īṉṟōḷ irukka maṇai nīrāṭṭi**, “while the mother is present, bathing the plank.” Consequently, at **pēṇutal** an instrumental relation is understood: “by cherishing or worshipping [those other deities].”
+
+The situation resembles the reproach:
+
+> **பெற்ற தாயிருக்க மணைவெந்நீராட்டுதிரோ மாற்றாத தகவற்றீரே**
+>
+> *peṟṟa tāy irukka maṇai vennīr āṭṭutirō māṟṟāta takavaṟṟīrē*
+>
+> “While the mother who gave you birth is present, do you pour the warm bathing water upon the wooden plank, O people devoid of proper understanding?”
+
+What kind of action is that?
+
+Regarding the expression “bathing the plank,” some Smṛti texts are said to prescribe that a woman who has given birth should bathe immediately together with the child. It is said that customs of that sort are still found in certain regions such as Kerala or among certain communities. One explanation therefore understands the image with reference to such a custom: instead of arranging the prescribed bath for the mother, one absurdly bathes the wooden plank. That would obviously be inappropriate.
+
+Yet the general purport may be explained even more clearly as follows. Suppose a son neglects to care for his own mother. Others instruct him that he must not violate the śāstric command:
+
+> **मातृदेवो भव**  
+> *mātṛ-devo bhava*  
+> “Regard your mother as a deity.”
+
+If he then constructs from wood a figure resembling his mother, bathes it and offers it every form of service, while allowing his actual mother to lie nearby without even food to eat, can he be said to have fulfilled the meaning of śāstra? Would the heart of the mother whom he ought to recognize as “mine” become cool and satisfied merely because that wooden plank is bathed? Or could the insentient plank itself become pleased by his services and grant him the desired fruits? The situation here is to be understood in precisely the same way.
+
+The first act mentioned is **paṭaittu**, “creating,” because the metaphor had called Him the mother who gave birth. Even a mother who physically gives birth does not protect her child with the degree of affection with which He protects the world. When the earth sank into the lower regions, He lifted it without allowing the slightest danger. When necessary He again concealed it in His own stomach; knowing the proper time, He brought it forth and made it manifest; and in the Trivikrama avatāra He did not leave even one place untouched by His feet. Is there any other mother who labors in so many ways solely for the sake of her offspring?
+
+**puṭai pala** means “in many corners,” that is, wherever one happens to look. Alternatively, the idea may be of subordinate deities installed in the peripheral directions around the Supreme Lord who is properly established as the principal image. Some connect **pala**, “many,” directly with **teyvam**, “deities.”
+
+**tāṉ aṟi** may mean that nobody else even knows that such and such a being is supposed to be a god; that being merely regards itself as a god. Or it may mean “one who makes itself known by its own claim.” Another possibility is that the worldly worshipper arbitrarily constructs or designates some object as a deity and then cherishes it. On that interpretation **tāṉ** refers to the worldly person who performs the worship.
+
+**taṉātu** means “one’s own”; the lengthening of the form is a grammatical variation and can suggest the long duration of the delusion. **mutalā vallaṉa** can be divided as “beginning with these, whatever actions one is capable of doing.” Alternatively it may be divided **mutalā allaṉa**, “beginning with such acts that are improper, contrary to śāstra.” The words **ceykai**, “conduct,” and **aḷi**, “giving,” may both serve as qualifications either of *māyā* or of *birth*.
+
+The other deities keep us like sheep and cattle, causing through us the activities useful to themselves and preventing us from rising higher, devising ways to keep us serving them and sunk in worldly existence. The Lord, by contrast, takes even some tiny pretext, lifts us from this desolation to the higher state, and grants a life of bliss without the least suffering. Can the world truly forget such a Lord and behave in this manner? This is Āḻvār’s lament. (6)
+
+---
 </details>
 </details>
 
@@ -2178,5 +2714,69 @@ We shall take up the 21^(st) pAsuram next.
 
 सम्हारत्तुक्कुक् कारणमाऩ, कुळिर्न्द सन्द्रऩैत् तलैयिल् वैत्तिरुक्कुम् रुत्रऩुम्, स्रुष्टिक्कुक् कारणमाऩ नाऩ्गु मुगङ्गळैयुडैय प्रह्मावुम्, इळम् तळिर् पोऩ्ऱ ऒळियैयुडैय, तेवर्गळिऩ् तलैवऩाऩ इन्द्रऩुम्, इवर्गळ् तॊडक्कमाऩ ऎल्लाविदमाऩ लोगङ्गळुम्, ऎल्लाच् चेदऩर्गळुम् उट्पड, पूमियुम्, नीरुम्, नॆरुप्पुम्, काऱ्ऱुम्, ऒळियाल् व्याबिक्कप्पट्टिरुक्कुम् आगासमुम्, मलर्न्द किरणङ्गळैयुडैय सन्द्र सूर्यर्गळुम्, मऱ्ऱुमुळ्ळ ऎल्लाप्पॊरुळ्गळुम्, ओरे कालत्तिल् तऩ् तिरुवयिऱ्ऱिल् ऒरु सिऱु पगुदियिल् सेरुम्बडि, ऒरु पॊरुळुम् वॆळिप्पडादबडि ऎल्लावऱ्ऱैयुम् उळ्ळे इरुक्कुम् वण्णम् उण्डु, तऩ् तिरुवयिऱ्ऱिले मऱैत्तु वैत्तुक् कॊण्डु, ओर् आलिऩिलैमेल् सयऩित्तिरुप्पवऩाय्, ऎऩ्ऩुडैय स्वामियाय्, पॆरियवऩाय्, अळविट्टऱिय मुडियादवऩाय्, आच्चर्य सक्तियैयुडैय श्रीमन्नारायणऩैत् तविर, वेऱु पॆरिय ऒरु तेवदैयै नाम् पुगलागक् कॊण्डुळ्ळोमो?
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Introductory Note**
+
+It is improper for the world to abandon Śrīman Nārāyaṇa and worship another deity. Āḻvār has lamented that it nevertheless does so. But in matters of this kind we need not follow the world and perish with it. We must remain established in a single, unwavering determination, and those who depend upon us should likewise become firm in the same way. Teaching this, Āḻvār now expands upon the Lord’s condition during the intermediate dissolution.
+
+**English Translation of the Pāsuram**
+
+When every kind of world and every being - beginning with the matted-haired one who bears the cool moon, the four-faced deity, and the radiant lord of the immortals - together with earth, water, fire, air, the vast luminous sky, the shining sun and moon and all else, are contained within Him; when even the causal principles have no external manifestation and everything is hidden within His sacred stomach, compressed into the tiny body of an infant - then our great wondrous Lord reclines upon a single, matchless banyan leaf.
+
+Apart from that great Wonder who is our Lord, do we, who belong to Him, possess any other deity whatsoever? No.
+
+**English Translation of the Commentary**
+
+**Word-by-word gloss**
+
+- **yā vakai ulakamum** - all the many kinds of worlds.
+- **naḷir mati caṭaiyaṉum** - Śiva, who bears the cool moon in his matted hair.
+- **nāṉmukaṉ kaṭavuḷum** - the deity called the four-faced Brahmā.
+- **taḷir oḷi imaiyavar talaivaṉum** - Indra, lord of the gods, whose radiance continually sprouts and increases.
+- **mutal āyavarum** - all beings beginning with these.
+- **akappaṭa** - so that they are all included within Him.
+- **nilam nīr tī kāl** - earth, water, fire, and air.
+- **cuṭar iru vicumpum** - the great shining ether or sky illuminated by the stars.
+- **malar cuṭar piṟavum** - the other fully shining luminaries, the moon and the sun.
+- **ciṟitu uṭal mayaṅka** - all these immense entities becoming inactive and compressed within a tiny body.
+- **oru poruḷ** - even the causal principles such as Prakṛti, Mahat, and Ahaṅkāra.
+- **puṟappāṭu iṉṟi** - having no outward manifestation.
+- **muḻuvatum akappaṭa karantu** - concealing everything in His sacred stomach, with all of it contained within.
+- **ōr āl ilai** - upon the unique tender leaf of the banyan tree.
+- **cērnta em perumā māyaṉai allatu** - apart from our wondrous Person, greater than all the things that rest contained within Him, who graciously reclines there.
+- **maṟṟum oru mā teyvam** - any other lesser deity whatsoever.
+- **yām uṭaiyamō?** - could we, who are ourselves the property of Tirumāl, accept such another as our deity?
+
+**On the three deities mentioned**
+
+**naḷirmati c caṭaiyaṉum**: Śiva wears matted hair and practices austerity. He places the cool moon upon his head to alleviate the heat of that austerity. Thus he is himself a worshipper, not the ultimate object of worship. Another explanation merely notes that, even while wearing matted hair as an ascetic, he bears the moon as a source of cool comfort. The intention here goes only this far; there is no aim of abusive disparagement.
+
+**nāṉmukak kaṭavuḷum**: Brahmā is described in the scriptural statement:
+
+> **ब्रह्मा चतुर्मुखोऽजायत**  
+> *brahmā caturmukho 'jāyata*  
+> “The four-faced Brahmā was born.”
+
+He was born from Nārāyaṇa with four faces so that he could recite the four Vedas granted by Him and simultaneously look in all four directions while carrying out the work of creation. The other deities celebrate him as a great god, but he too is included within the Lord at dissolution.
+
+**taḷiroḷi**: Indra’s radiance continually increases because, after the three worlds had been lost through the curse of the sage Durvāsas, Emberumān caused him to regain them through the gracious glance of the Great Goddess Śrī.
+
+**ciṟituṭaṉ mayaṅka** may mean that these vast entities become contained within something exceedingly small. Alternatively the phrase may be divided as **ciṟitu uṭal mayaṅka**, “they become enclosed in the small body,” namely the body of the infant Lord.
+
+**Concluding exposition of the prabandha**
+
+Thus the course of the whole *Tiruvāciriyam* may be understood. Āḻvār possessed an immense longing not to sink in the false ground, the mire of māyā, but to experience the Great Wonder Himself. Tirumāl, wishing Āḻvār to remain here in order to raise up this world, bestowed upon him here itself His own complete experience. Just as Arjuna obtained the vision of the universal form and just as one firmly established in *parabhakti* obtains *parajñāna*, Āḻvār received that experience.
+
+Immersed in the experience of the Lord’s wondrous sacred body together with its divine ornaments, weapons, and attendants, he firmly concluded that there is no human end higher than service to Him. He further taught that, just as the gods once approached the churning of the nectar-ocean so as to attain immortality, we are here to live under His command; we must become servants both of Him and of His servants; and, having received the grace of those devotees, we should stand praising Him without desiring any separate reward.
+
+He showed that this teaching is established also by the deeds of the avatāras, such as Trivikrama and Kūrma. Yet, despite all this, the world remains unaware, behaves like one who bathes a wooden plank while the mother who gave birth stands present, and sinks into delusive births. Āḻvār grieved over that condition.
+
+He therefore proclaimed throughout this *Tiruvāciriyam* the doctrine of *paramaikāntya*, exclusive and total dedication: Śrīman Nārāyaṇa, the universal cause even of Brahmā, Rudra, Indra, and all the deities, is our sole Master; we are servants of Him alone. We are to follow the conduct of the *paramaikāntins*, those exclusively devoted to Him, and to establish that exclusive devotion firmly and widely. (7)
+
+---
 </details>
 </details>

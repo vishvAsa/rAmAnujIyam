@@ -290,4 +290,32 @@ But there is restriction while you say that.
 - *kANa vandhu* – This is SabdhAdhi vishaya prAvaNyam \[attachment towards sense enjoyment\] of AzhwAr \[i.e., his senses too are attached to bhagavAn only\]; sollAy is explained in two ways – “come and tell me” as well as “you are not even coming and telling me this”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஈவிலாத தீவினைகள் எத்தனை செய்தனன் கொல்? தாவி வையம் கொண்ட எந்தாய்! தாமோதரா! என்றென்று கூவிக் கூவி நெஞ்சுருகிக் கண்பனி சோர நின்றால், பாவி நீ யென் றொன்று சொல்லாய் பாவியேன் காணவந்தே. Verse. How many unending, evil karmas have I done, I wonder? “O my Father who, striding, took the world! O Dāmodara!” — [crying] thus, again and again, though I stand, my heart melting, tears streaming from my eyes — [yet] come before me, sinner that I am, and say [at least] one thing: “You, sinner [that you are, are not fated to see me]”! Commentary. (ஈவிலாத) O you who, making unending divine descents in the form of a man and the rest (manuṣyādi-rūpeṇa aparyanta-divyāvatāra), protect those who resort to you (āśrita-paritrāṇa)! — [crying] thus, again and again, though I stand, my heart melting, tears streaming from my eyes: if I have not [after all] done the good fortune (bhāgya) [needed] to behold you, then, that I may know myself hopeless (nirāśa), come before my eyes and say [at least], “Behold, you have not done the good fortune [needed] to behold me,” O Benefactor! And still, since the Lord says nothing at all — “For the Lord to disregard (upekṣā) me thus, how many thousand sins must I have done — sins that would not be exhausted though one experienced [their fruits] for the whole span of time (kāla-tattva)?” — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+ஈவிலாததீவினைகள் எத்தனைசெய்தனன்கொல்?
+தாவிவையங்கொண்டஎந்தாய்! தாமோதரா! என்றென்று
+கூவிக்கூவிநெஞ்சுருகிக் கண்பனிசோரநின்றால்
+பாவிநீயென்றொன்றுசொல்லாய் பாவியேன்காணவந்தே.
+
+**IAST transliteration**
+
+īvilātatīviṉaikaḷ ettaṉaiceytaṉaṉkol?
+tāvivaiyaṅkoṇṭaentāy! tāmōtarā! eṉṟeṉṟu
+kūvikkūvineñcurukik kaṇpaṉicōraniṉṟāl
+pāvinīyeṉṟoṉṟucollāy pāviyēṉkāṇavantē.
+
+**Verse translation:** How many inexhaustible evil deeds have I performed? I cry repeatedly, “O my Lord who leaped and measured the earth! Dāmodara!” My heart melts, and tears pour from my eyes. Yet you do not come and say even one word: “You are sinful and unworthy of seeing me.”
+
+**Commentary — introductory note:** He laments that the Lord neither reveals himself nor says something such as “You have not earned the merit of seeing me,” so that the Āḻvār might at least give up hope.
+
+**Commentary — detailed explanation:** What and how many sins have I committed that cannot be exhausted simply by undergoing their results? “You who strode across and took the earth”: without distinguishing good people from evil, you effortlessly gave each what they desired, and through that favor made me your servant. “Dāmodara”: one who is exceptionally tender toward those who take refuge in him. When I repeatedly call these names in a terrible voice, my inner faculty becomes liquid and tears stream from my eyes. Yet you do not respond to relieve my uncertainty.
+</details>
 </details>

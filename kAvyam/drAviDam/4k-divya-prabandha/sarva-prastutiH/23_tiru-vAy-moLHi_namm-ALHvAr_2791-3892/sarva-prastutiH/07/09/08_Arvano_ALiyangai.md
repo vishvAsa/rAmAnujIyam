@@ -237,4 +237,9 @@ When asked “What favour did he do, which makes you remain unsatisfied even aft
 - *in kavi sonna thiRaththukku* – For the manner in which the sweet poems were spoken. Other qualities become useless \[in comparison to this quality of making me sing his glories\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆர்வனோ? ஆழியங்கை எம்பிரான் புகழ் பார் விண் நீர் முற்றுங் கலந்து பருகிலும் ஏர்விலா என்னைத் தன்னாக்கி என்னால் தன்னைச் சீர் பெற இன்கவி சொன்ன திறத்துக்கே. Verse. Would I be sated? — even were [I] to drink, mingling [them] all together, [the whole of] earth, sky, [and] water [as vessels], [in praise of] the glory of my Benefactor of the discus in [his] beautiful hand — for the [wondrous] manner (tiṟam) in which, making me, the graceless one, his own, and through me, [so that it] gains glory (cīr), he uttered sweet poems of himself! Commentary. (ஆர்வனோ) That quality (guṇa) [wherewith], taking me, he sang poems [so] that he too [thereby] comes to be [glorified] — even were [I] to experience [it] with the speech and other instruments (vāg-ādy-upakaraṇa) of [all] the innumerable souls (asaṅkhyeyātman) dwelling within this cosmic-egg (aṇḍāntar-vartin), and the speech and other instruments of the never-wearying immortals, would I [ever] be sated? — so he says.
+</details>
 </details>

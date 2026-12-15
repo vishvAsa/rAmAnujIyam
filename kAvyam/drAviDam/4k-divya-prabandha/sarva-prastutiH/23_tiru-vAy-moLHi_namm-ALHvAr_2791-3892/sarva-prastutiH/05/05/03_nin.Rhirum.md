@@ -327,4 +327,9 @@ You, the mothers who first instigated me into this love, are speaking unsavoury 
 ओ तल्लुलारा! मीरु मॊदट नन्नु पुरिगॊलिपि, प्रेरेपिंचि ई प्रेमलोकि नॆट्टि, नेनु निश्चेष्टुनैनाननि, बलहीनमैननानि इप्पुडु लांछनालु वेस्तुन्नारु; विशाल भवनालतो सुसंपन्नमैन तिरुक्कुरुंगुडिलो निवासुडै उन्न नंबिनि, अतडि गधा, विल्लु, खड्गमु, शंखचक्रमुलनु आस्वादिंचिन तरुवात, अवन्नी ना कळ्ळल्लो निलिचिपॊयायि. अदेविधंगा, अवि ना मनस्सुलो नुंडि वॆळ्ळट्लेदु कूडा.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நின்றிடும் திசைக்கும் நையுமென்று அன்னையரும் முனிதிர், குன்ற மாடத் திருக்குறுங்குடி நம்பியை நான் கண்டபின், வென்றி வில்லும் தண்டும் வாளும் சக்கரமும் சங்கமும், நின்று தோன்றிக் கண்ணுள் நீங்கா நெஞ்சுள்ளும் நீங்காவே. Verse. “She stands [transfixed]; she is dazed; she pines” — [so] you, mothers, chide [me]. After I beheld the Nampi of Tirukkuṟuṅkuṭi of hill[-like] mansions, the victory- [giving] bow, and the mace, and the sword, and the discus, and the conch, standing [ever] before me, depart not from [my] eye, nor from within [my] heart. Commentary. (நின்றிடும்) You, [my] mothers, who know that [I am] caught in the Nampi's [qualities of] valour and the rest (śauryādi), reproach [me], [saying] “She stands stock-still (stabdhā), she loses [her] wits, she grows faint (śithilā).” After I beheld the Nampi of Tirukkuṟuṅkuṭi, which has tall mansions like hills — the whole class of divine weapons (divyāyudha-varga), the victory-giving bow and the rest, appear [to me] without ceasing (nirantara), [as vividly] as though [they were] outside [before me] — so she says.
+</details>
 </details>

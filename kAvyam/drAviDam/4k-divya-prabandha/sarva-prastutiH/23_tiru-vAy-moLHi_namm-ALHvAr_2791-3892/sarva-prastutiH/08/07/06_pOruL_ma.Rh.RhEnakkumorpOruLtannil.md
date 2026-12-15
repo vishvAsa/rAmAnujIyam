@@ -254,4 +254,11 @@ When asked “Why? Is there no one who can accept him?” AzhwAr says,
 - *kaN …* – The eyes which shower their cool glance at those who fall at the feet, the eyes which will lift them up and embrace them, the lips which will speak sweet words and the divine navel which is enjoyable for them. Didn’t thiruppANAzhwAr say in amalanAdhipirAn 3 “*undhi mEladhanRO*” (my mind is fully dependent on your navel).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பொருள் மற்றெனக்கும் ஓர் பொருள் தன்னில் சீர்க்கத் தருமேல் பின்னை யார்க்கு அவன் தன்னைக் கொடுக்கும்! கருமாணிக்கக் குன்றத்துத் தாமரை போல் திருமார்வு கால் கண் கை செவ்வாயுந்தியானே. Verse. If he were to give me some [other] thing better than [the thing that is] himself, to whom then would he [ever] give himself? — He whose sacred chest, feet, eyes, hands, red mouth, and navel are like lotuses upon a mountain of dark ruby. Commentary. (பொருள் மற்றெனக்கும்) If, apart from the treasure (sampat) that is himself, he were to give me some other, better treasure — [that would mean] there is none else to take him, possessed of the treasure of boundless beauty (niravadhika-saundarya-sampat). But it is not thus that
+
+he gave himself to me as an object of enjoyment (bhogya): it is [purely] his attachment (abhiniveśa) toward me, so he says.
+</details>
 </details>

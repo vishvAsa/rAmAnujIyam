@@ -414,4 +414,24 @@ emperumAn is the controller of all entities for their actions (such as standing,
 ‌‌समस्थ तत्वमुल क्रियलनु (निलबडटं, कूर्चोवडं, पडुकोवडं, नडवडं मॊदलैनवि) मरियु निष्क्रियात्मकत चर्यलनु (निलबडकपोवडं, कूर्चोवकपोवडं, पडुकोक पोवडं, नडवक पोवडं) भगवानुडु नियंत्रिस्ताडु. इटुवंटि ऎंबॆरुमान् ग्रहिंच शक्यं कानि विशिष्थतगलिगिनवाडु. प्रामाणिक ऋजुवुलैन शास्त्रमुचे दृढीकरिंचबडिन अतडु ना प्रभुवु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+They stood, they sat, they lay, they roamed; they did not stand, did not sit, did not lie, did not
+
+roam; ‘of one settled nature’ — hard is He to think of even so: He of the ever-one nature stands as the [remover of] our afflictions. (Ninranar) This verse declares that all the activity and cessation of activity (pravṛtti-nivṛtti) of all things, sentient and insentient, is dependent upon the will (saṅkalpa) of the Supreme Person. TRANSLATOR’S NOTE Where verses 3–5 traced being and worship to God, this verse traces doing to Him: every motion and rest of every creature happens by His will. The paired opposites (“stood … did not stand”) underline that no act occurs outside His sovereign saṅkalpa.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+They stand, sit, lie down, and move; they do not stand, sit, lie down, or move. His manner cannot at any time be defined as just one such manner. He, of the ever-unchanging nature, is our Lord.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The sixth verse explains that every activity and cessation of activity (*pravṛtti* and *nivṛtti*) of all entities, sentient and insentient, depends upon the divine will.
+
+**Vyākhyāna:** “They stand, they sit ...”; “ever of one nature”: Since He exists in endlessly many modes, it is impossible, by selecting a single mode, ever to delimit Him as “only thus.” His very nature is beyond all limitation. This is the Lord firmly established by unimpeachable authoritative testimony. The possessive “our” announces the Āḻvār's own gain. Since in the fourth verse the dependence of the essential natures of things was established, this verse emphasizes the dependence of activity and inactivity upon Him. This is analogous to the injunction “One purchases soma with a reddish, tawny-eyed [cow]” (अरुणया पिङ्गाक्ष्या सोमं क्रीणाति; *aruṇayā piṅgākṣyā somaṃ krīṇāti*), where the qualities such as redness are precisely what the injunction enjoins.
+</details>
 </details>

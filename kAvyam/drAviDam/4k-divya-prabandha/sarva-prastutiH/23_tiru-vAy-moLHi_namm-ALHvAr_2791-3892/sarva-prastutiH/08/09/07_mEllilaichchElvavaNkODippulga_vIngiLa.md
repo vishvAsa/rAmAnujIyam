@@ -261,4 +261,11 @@ See nampiLLai‘s vyAkyAnam.
 - *im madavaral* – She who was obedient towards me previously, is now saying she cannot be rescued by anyone.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மெல்லிலைச் செல்வ வண்கொடிப்புல்க வீங்கிளந்தாள் கமுகின், மல்லிலை மடல்வாழை யீன் கனி சூழ்ந்து மணம் கமழ்ந்து, புல்லிலைத் தெங்கினூடு கால் உலவும் தண் திருப்புலியூர், மல்லலம் செல்வக்கண்ணன் தாள் அடைந்தாள் இம் மடவரலே. Verse. This maiden has reached the feet of the abundant, rich Kaṇṇaṉ [dwelling in] cool Tiruppuliyūr — where the breeze roves among the coarseleaved coconut palms, [past] the areca whose swelling young trunks are embraced by rich soft-leaved creepers, and the strong-leaved plantain whose ripening fruit sheds fragrance all around. Commentary. (மெல்லிலை) "Is not the beauty of her sacred coral [lip] natural (svābhāvika) to her? This is no token of her having united with him. But does he himself possess the loving nature (praṇayitva) fit for consorting
+
+and dealing with her?" [If it be asked:] It is into the very flood of his loving nature (praṇayitva) — which, not contained within himself, swelled forth like a flood [reaching] even the unmoving things (sthāvara) in that town, so that they too became holders of mutual union (paraspara-saṃśleṣa-dhāraka) — that she has sunk — so she says.
+</details>
 </details>

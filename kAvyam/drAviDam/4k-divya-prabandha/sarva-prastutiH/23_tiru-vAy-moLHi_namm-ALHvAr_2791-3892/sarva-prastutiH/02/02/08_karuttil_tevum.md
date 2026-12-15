@@ -277,4 +277,22 @@ See nampiLLai‘s vyAkyAnam.
 - *iyalvinarE* – Who has this as true nature?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கருத்தில் தேவு மெல்லாப் பொருளும், வருத்தித்த மாயப் பிரானையன்றி, ஆரே திருத்தித் திண்ணிலை மூவுலகும் தம்முள் இருத்திக் காக்கு மியல்வினரே ?. Verse. Save the wondrous Benefactor who, by his intent, brought forth with effort the gods and every thing — who else has the nature to set right the three firm-standing worlds, establish them within himself, and protect them? Commentary. (கருத்தில்) If it be asked, “Are not creation and protection done by different agents (bhinna-kartṛka)? Is there anyone who says these have the Supreme Person as their sole agent?” — the reply: just as it is the very mother who bore the child that fittingly protects it (putra-trāṇa), so it is fitting that the one who created should protect. Therefore it is the Supreme Person himself who protects; both creation and protection have the Supreme Person as their sole agent (parama-puruṣaika-kartṛka) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Apart from the wondrous Benefactor who creates gods and all things by His thought, who has the power to set the three worlds right, establish them firmly within Himself, and preserve them?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Because creation and preservation take place through His will (*saṅkalpa*), He alone is Lord.
+
+**Vyākhyāna:** “By thought”: Who but this astonishing Lord brought forth all entities, gods and the rest, through His own resolve? “Setting them right”: It is His nature to place the three worlds in a stable and fitting condition, hold them within His resolve and preserve them.
+</details>
 </details>

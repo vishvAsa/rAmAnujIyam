@@ -376,4 +376,22 @@ When asked “But, is there nothing we need to do?” AzhwAr says “Yes, there
 - *thunjum pOdhum vidAdhu thodar kaNdAy* – Even if I say I am “unqualified” and try to leave, you have to hold on to him. vislEsham (separation) is explained as vinAsam (destruction). For him thunjudhal (getting destroyed) means separation as explained in srI rAmAyaNam ayOdhyA kANdam 31.5 “*muhUrththamapi jIvAva:*” (we will stay alive for only a moment after separating from you – said by srI lakshmaNa to srI rAma). AzhwAr says “even I  tell you leave him, you don’t leave him”.  He further says “You drink bhagavAn just like drinking medicine” and “You enjoy emperumAn from whom pirAtti is saying ‘*agalagillEn iRaiyum*‘”.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+O heart, you are good, you are good! Having you, what shall we not do? What lack is left to us now? The strong young One, the Bridegroom of the Flower-Lady — let Him not go even in the hour of dying: follow Him, mark you! (Neñjamē) Seeing that, even before he had spoken, his own sacred heart had already fallen at His feet, the Āzhwār, rejoicing, says: ‘Good, good! Having got you, what is impossible for us? What lack is there for us now?’ And extolling his own sacred heart, he adds: ‘Now, in no state whatever, let Him go, mark you!’
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O heart, you are good, exceedingly good! If we have you, what can we not do? What lack can there now be? Never cease to follow Him, even when you die—the ever-youthful One, the Bridegroom of the lotus-Lady.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the fourth verse he recalls his own lowliness and addresses his heart: “Even if you reach the point of perishing through separation, hold to Him without ever abandoning Him.”
+
+**Vyākhyāna:** “O heart, you are good, very good”: He praises his heart as extraordinarily distinguished. “If we have you ...”: Having you, who are well disposed to the Lord rather than hostile whenever His matter is discussed, what can we not accomplish? What lack remains? “The youthful One ...”: He possesses everlasting youth. “The Bridegroom of the lotus-Lady”: He enjoys Periya Pirāṭṭi, the supremely delightful divine Consort.
+</details>
 </details>

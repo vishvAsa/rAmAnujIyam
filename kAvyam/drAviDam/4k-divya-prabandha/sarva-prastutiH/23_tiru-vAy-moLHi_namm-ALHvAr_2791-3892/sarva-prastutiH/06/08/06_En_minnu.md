@@ -275,4 +275,9 @@ See nampiLLai‘s vyAkyAnam.
 - *thI vinaiyEn* – forget about you going there, speaking to him, his arrival etc; see my sin – I have become like the one who lost one’s child. Instead of him and I both being together, celebrating you, I am sinful enough to get my desire fulfilled through you. There is nothing inferior to sending one’s own children to bring over the one who is very dear \[Here, the birds are considered as parAnguSa nAyaki‘s children, and emperumAn as her consort\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என் மின்னு நூல் மார்வன் என் கரும்பெருமான் என் கண்ணன் தன் மன்னு நீள் கழல் மேல் தண்துழாய் நமக்கன்றி நல்கான் கன்மின்களென்று உம்மை யான் கற்பியா வைத்த மாற்றஞ்சொல்லி சென்மின்கள் தீவினையேன் வளர்த்த சிறுபூவைகளே! Verse. My [Lord] of the breast [decked] with the lightning-[bright sacred] thread, my dark Benefactor, my Kaṇṇaṉ — the cool tuḷasī upon his abiding, long feet he grants to none but us! “Learn [this]!” — [so] saying, telling the reply I taught and set [in] you, go, O little mynahs that I, the evil-fated one, reared! Commentary. (என் மின்னு நூல் மார்வன்) When [she] beseeches her mynahs, [whom] she reared, to say “Is this your fitting way?”, and when they [still] did not go — taking [it] that they stayed [thinking] “and if he does not do what we desire, what then?” — [she says:] my Kaṇṇaṉ, who has appointed (parikalpita) his divine form, adorned with his own innumerable divine ornaments (svakīyāsaṅkhyeya-divya-bhūṣaṇa-bhūṣita), and himself, as an enjoyment (bhogya) for me alone, grants the cool tuḷasī upon his abiding, long feet to none but us. Therefore, go this instant! — so she says.
+</details>
 </details>

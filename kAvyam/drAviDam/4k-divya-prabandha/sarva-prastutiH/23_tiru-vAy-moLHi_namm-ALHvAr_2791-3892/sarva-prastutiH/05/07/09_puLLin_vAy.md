@@ -326,4 +326,9 @@ You (emperumAn), the amazing person, revealed confidential aspects by killing ba
 अद्भुतमैन व्यक्तित्वमुन्न ओ ऎंबॆरुमान्! बकासुरुडिनि, यमळ, अर्जुन मरियु सप्त वृषभालनु (ऎद्दुलनु) वधिंचि रहस्यांशालनु वॆल्लडि चेसिनवाडा; अंदमैन नल्लनि माणिक्यमुवले मॆरिसे स्वरूपमु उन्नवाडा! नालुगु वेदाललो स्पष्टत मरियु नैपुण्यं उन्नवारु निवसिंचे सिरीवरमंगै दिव्य देशमुलो कॊलुवै उन्नवाडा! वेरे ए आश्रयं लेनि नाकु, नी दिव्य पादालनु पॊंदे उपायान्नि अनुग्रहिंचि नन्नु नीवु उद्धरिंचुमु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+புள்ளின் வாய் பிளந்தாய்! மருதிடை போயினாய்! எருதேழ் அடர்த்த, என் கள்ள மாயவனே! கருமாணிக்கச் சுடரே, தெள்ளியார் திருநான் மறைகள் வல்லார் மலிதண் சிரீவர மங்கை, உள்ளிருந்த எந்தாய். அருளாய் உய்யுமா றெனக்கே. Verse. O you who split the [demon-]bird's beak! O you who went between the marutu- [trees]! O my cunning wondrous one (kaḷḷa-māyavaṉ) who crushed the seven bulls! O radiance of dark sapphire! O my Father who dwells within cool Śrīvaramaṅkai, abounding [with those] mighty in the clear, sacred four Vedas! Show grace — a way of salvation (uyyum āṟu) for me! Commentary. (புள்ளின் வாய்) O you who vanquished me by your supremely charming divine deeds (atimanohara-divya-ceṣṭita) and your boundless beauty (niravadhikasaundarya) and made me your servant! O my Father who dwells within Śrīvaramaṅkai, made abundant (samṛddha) by the divine folk (divya-jana) who are foremost among the knowers of the whole Veda with its auxiliaries (sāṅga-sakala-veda-vid-agresara), and who have your pair of lotus-feet as [their] sole means (tvac-caraṇāravinda-yugaḷaikaupāya)! Show grace — a way of salvation for me — so he says.
+</details>
 </details>

@@ -352,4 +352,22 @@ When asked “Why should anyone try for the benefit of someone else?”, AzhwAr 
 - *pirAnaiyE* – just like he mesmerized those girls and made them to be totally surrendered to him, he did the same to me. How can I leave him?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Shall I let Him go — my lamp, my life-breath, the Lord who came unbidden midway [in my life] and takes me up to save me; the Benefactor who, working His secret deeds, darts and casts His glance into the eyes of the young cowherd-girls? (Viduvēnō) With no cause [on their part], appearing in the eyes of the young women of the cowherd village, doing certain deeds in secret unseen by any other, and looking upon them with His sacred eyes, He won them over and united with them. Just so, with no cause, He came, showed me His qualities and deeds, won me over by these, became my very sustenance (dhāraka), and by that union with me redeems me. Shall I let go such a Lord (nātha)? he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Could I give up my lamp, my very life, the Master who intervened and took me in hand for my salvation—the Lord who, after stealing from the young cowherd women, looked straight into their eyes and conquered them with His playful glance?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the fifth verse he asks how he could abandon the Lord who, with no preceding cause in the Āḻvār, took him into His care while he was entirely preoccupied elsewhere, just as He captured the cowherd women through the beauty of His divine eyes.
+
+**Vyākhyāna:** “My lamp ...”: While I was utterly occupied with other things, He revealed His auspicious qualities and dispelled all ignorance concerning Himself. Without reason arising from me, He approached, produced knowledge, confidence (*viśrambha*), and devotion toward Himself, revived me, and accepted my service. “Having stolen ...”: After stealing butter and the like, He faced young cowherd girls who came to complain, “He stole it!” He looked at them secretly and intimately, so that no one else perceived it, and overcame them with His glance, leaving them unable even to answer back. “Looking into their eyes” may also mean that His eyes were sent within theirs as messengers. The word for this action may signify the practice of a clever rogue; it may also mean casting a playful, coquettish glance (*savilāsa*).
+</details>
 </details>

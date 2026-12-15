@@ -361,4 +361,9 @@ Oh emperumAn who is having SrI SArnga bow which is shooting fire-faced arrows 
 प्रपंचान्नि दगदगलाडिंचिन कॄर राक्षसुलपै अग्नि धरिंचिन बाणाल वर्षं कुरिपिंचे श्री सारङ्गमु धरिंचिन ओ भगवानुडा! पराक्रमवंतुडु, अतिलोक सुंदरुडु तनकु तगिन भर्तगा पॊंदिनदि श्रीमहालक्ष्मि, अलांटि शत्रुवुलनु वधिंचिन तरुवात संतृप्तिपडुतू दिव्य मुख कांतिनि वॆदजल्लुवाडा! सकल देवतलु, ऋषुलु कोरुकुनेवाडु तिरुमाललो कॊलुवै उन्नाडु. जयिंचलेनि ना पापालॆन्नो,  पुष्पालतो दिव्यंगा अलंरिंचि उन्न नी दिव्य पादालनु चेरकुंडा नन्नु आपुतुन्नायि; दयतो नी दिव्य पादालनु चेरुकुने मार्गालनु नाकु नेर्पुमु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆவாவென்னா துலகத்தை யலைக்கும் அசுரர் வாணாள் மேல் தீவாய் வாளி மழைபொழிந்த சிலையா! திருமாமகள்கேள்வா! தேவா! சுரர்கள், முனிக்கணங்கள் விரும்பும் திருவேங்கடத்தானே! பூவார் கழல்கள் அருவினையேன் பொருந்துமாறு புணராயே. Verse. O you of the bow, that rained fire-mouthed arrows upon the life-days of the asuras who, saying no “Ah, ah!” [of pity], harass the world! O Consort of the sacred great Lady (Śrī)! O God! O you of Tiruveṅkaṭam, whom the gods and the hosts of sages long for! Join [me], so that I, of dire karma, may reach [your] flower-[decked] feet! Commentary. (ஆவா என்னாது) Even as, unable to bear the anguish of the world afflicted (upadruta) by the merciless (nirghṛṇa) asuras, you rained a rain of arrows (śaravarṣa) upon the life-breaths (prāṇa) of those asuras, so that they were burnt up (dagdha), and made the world free of affliction (nirupadrava) — [so,] appointing (parikalpita) for me some means (upāya), unprecedented (apūrva), such as I could [never contrive], to reach your boundlessly-enjoyable (niravadhika-bhogya) holy feet, [feet] that stood, with Pirāṭṭi, upon the sacred hill longed for even by the eternally-established persons (nitya-siddhapuruṣa): by that means, join me graciously and remove all my suffering (samasta-duḥkha) — so he beseeches — so he says.
+</details>
 </details>

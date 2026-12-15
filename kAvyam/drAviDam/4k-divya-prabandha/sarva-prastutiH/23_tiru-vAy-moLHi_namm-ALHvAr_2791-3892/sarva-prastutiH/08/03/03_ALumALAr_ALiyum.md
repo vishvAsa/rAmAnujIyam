@@ -268,4 +268,9 @@ See nampiLLai‘s vyAkyAnam.
 - *gyAlaththE* – Am I unnecessarily fearing for emperumAn, while being in paramapadham? Why wouldn’t I fear when he is present in this world which has those who shoot brahmAsthram at him, who bind him with the nAgapASam (a type of weapon), who deceitfully invite him to make wrestlers attack him and who offer him a false throne \[which leads to a deep pit\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆளுமாளார் ஆழியும் சங்கும் சுமப்பார் தாம் வாளும் வில்லுங் கொண்டு பின்செல்வார் மற்றில்லை தாளுந்தோளும் கைகளையாரத் தொழக் காணேன் நாளும் நாளும் நாடுவன் அடியேன் ஞாலத்தே. Verse. There are none to serve him; he must bear his discus and conch himself; there is no other to follow behind with sword and bow. His feet and shoulders I do not find before me to worship to my hands' fill. Day after day I, his servant, seek him in this world. Commentary. (ஆளுமாளார்) By occasion of [reflecting upon] his own aloneness (tanimai), and thinking then of the Lord's aloneness — saying "I did not get to help him in his aloneness" — he speaks of his own aloneness. When [the Lord] set out to destroy Mārīca, or to destroy Khara and Dūṣaṇa, he went bearing his own conch, discus, and the rest of his divine weapons (divya-āyudha) himself, without a companion. "There is no other to follow behind with sword and bow." When he sets out, I do not get to bear his divine weapons, nor to worship his sacred feet and sacred shoulders to the relieving of my hands' thirst [for them]. Like Pirāṭṭi [Sītā], of whom it is said, "Sītā wailed, cast away in a lonely forest like a girl-child" (kāntāra-madhye vijane visṛṣṭā bāleva kanyā vilalāpa sītā) — longing to behold him, day after day I lie alone in this wilderness that is the world and cry out — so he says.
+</details>
 </details>

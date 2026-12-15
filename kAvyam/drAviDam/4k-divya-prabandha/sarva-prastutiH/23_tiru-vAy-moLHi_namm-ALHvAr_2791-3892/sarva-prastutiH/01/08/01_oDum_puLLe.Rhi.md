@@ -350,4 +350,24 @@ See nampiLLai‘s vyAkyAnam.
 - *ammAnE* – Though, he is the master for all irrespective of one being nithyasUri (eternally free soul) or nithyasamsAri (bound soul), he still engages with them like this.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The Lord who mounts the coursing bird, who wears the cool tulasī, who abides enduring, and holds all those [worlds] in His sway.
+
+(ōdum  puḷ)  Here  is  told  the  divine  sovereignty (divya-aiśvarya) of our Lord who has united with him. In this first verse, His sovereignty in the Sacred Land (Vaikuṇṭha) is told.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Our Lord rides upon the swift-moving bird, adorns Himself with cool basil, and delights unceasingly in those [who serve Him] through all time.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the first verse the Āḻvār describes how the Lord mingles with those who are eternally perfect (*nitya-siddhas*).
+
+**Vyākhyāna:** “Mounting the moving bird ...”: When Garuḍa desires to carry Him, the Lord mounts him and moves about. When the moment is fitting for wearing sacred basil, He places it upon Himself before its freshness and beauty diminish. “Continuing ...”: For as long as time continues, the Supreme Lord unites with these eternal attendants with the greatest eagerness and affection.
+</details>
 </details>

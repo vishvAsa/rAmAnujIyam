@@ -383,4 +383,32 @@ Even after seeing clearly emperumAn creating many different dhEvathAs and their
 अनेक देवतलनु, वाळ्ळकि विस्तारमैन अनेक लोकालु सृष्टिंचि, प्रळय कालमुलो आ लोकालन्निंटिनी तानु म्रिंगि तनलो दाचिपॆट्टुकॊनि, प्रळयमु तरुवात वाटिनि तनलो नुंचि बयटिकि उम्मि वाटिकि स्थानमिच्चि, वाटिनि संरक्षिंचाडु सर्वेश्वरुडु अनि तॆलुसुकुन्न तरुवात कूडा मीकु स्पष्टत रालेदु. तिरुनगरि भगवानुडि प्राकारं (स्वरूपमु) लो भागमु कानि स्वतंत्र देवतलु ऎवरू लेरु;  समस्थ देवतलु नमस्करिंचि पूजिंचबडुतुन्न वाडतडु; ओ! अनेक दिव्य लोक वासुलारा! अलांटि दैवमु इंकॆवरैना उंटे चॆप्पंडि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பரந்த தெய்வமும் பல்லுலகும் படைத் தன்றுடனே விழுங்கிக், கரந்து மிழ்ந்து கடந்திடந்தது கண்டும் தெளியகில்லீர், சிரங்களால் அமரர் வணங்கும் திருக்குருகூரதனுள், பரன்திற மன்றிப் பல்லுலகீர் ! தெய்வம் மற்றில்லை பேசுமினே. Verse. Having created the widespread deities and the many worlds, and on that day swallowed [them] all together, hidden [them] and spewed [them] forth, strode [across them] and clove [up the earth] — [though] you have seen [all] this, you [still] will not become clear [in mind]. In Tirukkurukūr where the immortals bow with [their] heads — save the affair of the Supreme (paraṉ), there is no other deity, O [people of] many worlds! Speak [if there be]! Commentary. (பரந்த) Beholding Nārāyaṇa's divine deeds — the swallowing, spewing forth, striding, uplifting, and the rest upon the whole universe (nikhila-jagannigaraṇodgiraṇa-kramaṇoddharaṇādi),  which  betoken  the  supreme  lordship (sarveśvaratva) established by such sayings [the infant on the banyan-leaf holding all the worlds within his belly; “he who at dissolution swallows the world like a jujube in sport — go to that Hari for refuge”; “Viṣṇu strode this out”; “he strode three paces”; the vast Boar that entered the nether world to uplift the earth] — [yet] you will not [come to] know that He alone is the Lord of all (sarveśvara). Other than He, there is no other deity. If there be [one], establish it by some means of proof (pramāṇa) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பரந்ததெய்வமும்பல்லுலகும்படைத்து அன்றுஉடனேவிழுங்கிக்
+கரந்துமிழ்ந்துகடந்திடந்தது கண்டும்தெளியகில்லீர்
+சிரங்களாலமரர்வணங்கும் திருக்குருகூரதனுள்
+பரன்திறமன்றிப்பல்லுலகீர்! தெய்வம்மற்றில்லைபேசுமினே.
+
+**IAST transliteration**
+
+parantateyvamumpallulakumpaṭaittu aṉṟuuṭaṉēviḻuṅkik
+karantumiḻntukaṭantiṭantatu kaṇṭumteḷiyakillīr
+ciraṅkaḷālamararvaṇaṅkum tirukkurukūrataṉuḷ
+paraṉtiṟamaṉṟippallulakīr! teyvammaṟṟillaipēcumiṉē.
+
+**Verse translation:** You have seen him create the many great gods and worlds, swallow and hide them within himself, bring them forth, stride across them, and raise them up. Yet you cannot understand! Peoples of many worlds, in Kurukūr, where the immortals bow their heads, there is no deity independent of that Supreme One. Speak up if you think otherwise!
+
+**Commentary — introductory note:** These divine deeds, beginning with the swallowing and preservation of the worlds, demonstrate that he alone is supreme. Let anyone who does not accept this come and discuss the matter with me.
+
+**Commentary — detailed explanation:** He created numerous, extensively powerful deities, of whom one might be tempted to suspect supreme sovereignty, along with many worlds suited to their habitation. “You cannot understand” means exactly that you still fail to grasp their meaning. No deity exists independently of the supremely exalted Lord who stands in glory at Kurukūr; all are his dependents (*śeṣa*). If you assert that some independently sovereign deity exists, offer a reasoned demonstration.
+</details>
 </details>

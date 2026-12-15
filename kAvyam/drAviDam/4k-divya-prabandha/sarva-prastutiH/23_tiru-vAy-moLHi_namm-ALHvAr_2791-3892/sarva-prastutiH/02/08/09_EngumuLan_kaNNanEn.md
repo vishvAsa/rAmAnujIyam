@@ -285,4 +285,22 @@ See nampiLLai‘s vyAkyAnam.
 - *en singap pirAn perumai* – Can the supremacy of narasimha emperumAn who favoured his devotees, be analysed by someone now?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+எங்கும் உளன் கண்ணனென்ற மகனைக் காய்ந்து, இங்கில்லையால் என்றிரணியன் தூண் புடைப்ப, அங்கப்பொழுதே அவன் வீயத் தோன்றிய, என் சிங்கப்பிரான் பெருமை யாராயும் சீர்மைத்தே. Verse. Enraged at his son who said, “Kaṇṇaṉ is present everywhere,” and crying, “He is not here!”, Hiraṇya struck the pillar; and in that very instant [the Lord] appeared, so that he perished — is the greatness of my man-lion Benefactor a thing that anyone can [fully] investigate? Commentary. (எங்கும்) Is the majesty of the supreme lordship (sarveśvaratva-mahimā) of the Lord — who, for the sake of one who resorted to him (āśrita), made manifest to sight (pratyakṣa) his being the inner Self of all (sarvāntarātmatva) — within the compass of anyone's investigating? That being so, take refuge in this Lord who is thus [supreme] — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Hiraṇya grew enraged at his son for saying “Kṛṣṇa is everywhere”; crying “He is not here!” he struck a pillar. At that very instant my Lion-Lord appeared there and killed him. Who is capable of examining the full greatness of that deed?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** To make even those who deny His omnipresence acknowledge it, Narasiṃha manifested Himself from the pillar at the very instant of Prahlāda's need. Who can adequately investigate the greatness of that manifestation?
+
+**Vyākhyāna:** *Vīya* means to perish, die or come to an end. The instant appearance in the pillar and the destruction of Hiraṇyakaśipu substantiate the claim that the Lord pervades every place and answers the need of His devotee without delay.
+</details>
 </details>

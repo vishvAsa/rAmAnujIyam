@@ -442,4 +442,24 @@ Similar to nampiLLai‘s vyAkyAnam.
 - *puRaththanan* – For others (kauravas for example), even in such state of being so humble, they cannot approach/accept him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+He whose very nature is to come [to us] with ease, taking countless births beyond limit; His radiant, full auspiciousness beginningless and undecaying; He, of the lucid state that is release itself, unceasingly the Lord of all — with grace that pours down, He is within and without, everywhere present and complete. (Elivarum) Having set out to tell how our Lord becomes easy of access by taking divine descents (avatāra), and, in the course of it, having contemplated the matchless accessibility by which He remained bound to the mortar and trembling, the Āzhwār — [normally] one not sunk in material nature — became, for a long while, as though sunk in material nature [overwhelmed with feeling]; and then again he expounds the accessibility that is his theme. In being accessible, He — without regard to the exaltedness or lowliness of the births and deeds He assumes — becomes accessible by taking endless births, coming as one of the same kind as His devotees (āśrita-sajātīya). And when He is born, He comes without setting aside a single one of His qualities — eternally established, full of the perfect bliss of His auspicious qualities, granter of the liberation that is the direct vision of Himself, Lord of all, and all the rest. Being born thus, affectionately giving Himself (ātma-dāna) to His devotees, He is easy of access; while to non-devotees He remains hard, he says.
+
+TRANSLATOR’S NOTE The crucial doctrine of avatāra here: in descending, God does not shed His divinity. Unlike a soul forced into birth by karma, He is born by will, keeping every perfection intact even in the cradle. The “accessible” and the “hard” are one fact seen from two sides — love opens the door that pride cannot find.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+His nature makes Him readily approachable, and He takes innumerable births without limitation or fixed condition. His full, radiant auspiciousness has neither beginning nor end. Without losing His power to bestow liberation and clear realization, He is Lord of all, abiding inside and outside, with compassionate grace.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the second verse, the Āḻvār, having become overwhelmed by reflection upon the Lord's accessibility, regains his natural condition and instructs others systematically about that very quality.
+
+**Vyākhyāna:** “Whose nature brings ease”: It is His nature to be equally accessible to all. “Taking births innumerable and without restriction”: His incarnations are without distinctions of superior and inferior species, or exalted and humble activities. Alternatively “without a fixed state” and “without boundary” can mean that He may reveal His transcendence within His incarnations whenever He wishes. “Radiant, complete excellence”: The auspicious qualities that shine with special brilliance in His incarnations. “Without beginning or destruction”: There is no time at which those qualities first arose or will cease; they are eternal. “Bestowing release ...”: He remains endowed with everything, beginning with the power to grant the perfect clarity called liberation. “With compassion ...”: Treating the protection of devotees as His own benefit, He is subject to their wishes, yet inaccessible to those who do not approach Him. “Established thus” indicates this very condition.
+</details>
 </details>

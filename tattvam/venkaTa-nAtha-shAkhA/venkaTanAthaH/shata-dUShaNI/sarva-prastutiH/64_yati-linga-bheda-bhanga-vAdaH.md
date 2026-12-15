@@ -783,3 +783,209 @@ jAbAlopaniShat, even if it is considered authentic and not a concoction (after c
 भाष्यकारैर् अपि सूचितम् इति ॥
 
 **॥इति शतदूषण्यां यति-लिङ्ग-भेद-भङ्ग-वादः चतुःषष्टितमः॥ [[P64]]**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 64 — Refutation of Differences in the Insignia of Renunciants (*Yati-liṅga-bheda-bhaṅga-vāda*)**
+
+**Expanded translation from the supplied Sanskrit**
+
+> श्रितान् परमहंसतां परमहं स इत्युक्तितः त्रयीपथमसौगतान् कपटसौगतान् खण्डयन् ।
+> मुर्निजयति लक्ष्मणो मुदमुदञ्चयन्नञ्चतां मुकुन्दगुणमौक्तिकप्रकरशुक्तिभिः सूक्तिभिः ॥
+
+“Victorious is the sage Lakṣmaṇa [Rāmānuja], who, having embraced the condition of a *paramahaṃsa* and proclaiming ‘I am the supreme swan,’ refutes disguised Buddhists who have departed from the path of the three Vedas. By his noble sayings, which are shells containing clusters of pearls—the qualities of Mukunda—he causes joy to rise in those who honour him.” [The opening is textually rough in the supplied transcript; the rendering follows the identifiable imagery.]
+
+The more recent *paramahaṃsas*, Śaṅkara and others, are questioned about their adoption of an external appearance: **Why do they discard the sacred thread** (*brahmasūtra*, *yajñopavīta*)? Is there (1) no scriptural rule applying it to *paramahaṃsas*; (2) a specific text that cancels a more general obligation; (3) a genuine choice between keeping and discarding it, neither carrying an adverse consequence; (4) a cessation of the subsidiary obligation because the principal duty itself has ceased; or (5) merely an earlier custom to that effect?
+
+**The sacred thread: the first alternative**
+
+**Not the first.** Scripture and tradition prescribe the thread both generally and specifically. The general applicability to twice-born persons is inherent and undisputed. We first set out its applicability to renunciants generally. Vasiṣṭha speaks of one “wearing the sacred thread and carrying a water-pot.” Aṅgiras says:
+
+> यतीनां त्रीणि शुक्लानि भवन्त्येतानि नित्यशः ।
+> यज्ञोपवीतं दन्ताश्च तथा जन्तुनिवारणम् ॥
+
+“A renunciant has these three constantly clean things: the sacred thread, the teeth, and the implement for warding off living creatures.”
+
+Śaunaka describes accepting a saffron garment, receiving the threefold staff with the words “Protect me, O friend,” and accepting the sacred thread with the mantra *tac cham yor āvṛṇīmahe*. Dattātreya prescribes:
+
+> मोक्षाश्रमे स्मृतं वस्त्रं रक्तं यद्धातुरञ्जितम् ।
+> कार्यं यज्ञोपवीतं तु सितं नवगुणान्वितम् ॥
+
+“In the renunciant stage the remembered garment is the red one dyed with mineral colour; the sacred thread to be made is white and composed of nine strands.”
+
+Traditions also prohibit abandoning the thread generally. Medhātithi says not to discard the accepted threefold staff and related objects unless damaged; a damaged one should be cast into water with a prescribed utterance and replaced. The new staff may be taken with the Gāyatrī or the *praṇava*, the sacred thread with *tac cham yoḥ*, and the water vessel with the water hymns (*āpo-liṅga*). Aṅgiras enumerates the marks by which a renunciant is known:
+
+> यतेर्लिङ्गं प्रवक्ष्यामि येनासौ लक्ष्यते यतिः ।
+> ब्रह्मसूत्रं त्रिदण्डं च वस्त्रं जन्तुनिवारणम् ॥
+> शिक्यं पात्रं ब्रुसी चैव कौपीनं कटिवेष्टनम् ।
+> यस्यैतद्विद्यते लिङ्गं स यतिर्नेतरो यतिः ॥
+
+“I shall explain the distinctive signs of the renunciant: the sacred thread, threefold staff, clothing, implement for protecting living beings, carrying sling, vessel, broom, loincloth and waist-band. The one possessing these marks is a renunciant, not some other.”
+
+The remembered tradition even declares a fault in the abandonment of the thread. Atri speaks of twice-born people who, deluded and living by sophistical reasoning, abandon the three-deity sacred thread, symbolically connected with Brahmā, Viṣṇu, and Śiva; he says they fall from the paths to heaven and liberation. Although *vipra* may in isolation be general, the context concerns renunciation and therefore has the specialized scope in question; the general wording reflects the commonality of the fault. Uśanas expressly declares:
+
+> ब्रह्मसूत्रपरित्यागाद्ब्रह्मचारी गृही वनी ।
+> परिव्राट् चापि पतति तस्मात्तन्न परित्यजेत् ॥
+
+“Through abandoning the sacred thread the student, householder, forest-dweller, and wandering renunciant alike fall; therefore one should not abandon it.”
+
+Texts also prescribe expiation for discarding it. Atri requires six *kṛcchra* observances. Vṛddhajābāli says that a meditative mendicant bereft of the thread finds his rites fruitless; he must undergo six *Prājāpatya* expiations accompanied by the Gāyatrī, repeat the consecration, and again wear the thread. Hārīta similarly prescribes expiatory observances for eating and other acts done without the sacred thread, including repeated properly performed disciplines as the manuscript states.
+
+It is reported that Yādavaprakāśa, having abandoned the thread without sufficient examination, later regretted it. When learned people from many regions assembled for the festival journey of Vāsudeva and were asked for their authoritative judgment, they replied by prescribing expiation. You may ask whether this does not establish that such renunciants are fallen. The old authorities had already determined that condition **before** expiation. The observance of renunciant duties along with these insignia continues to be accepted without dispute by reputable persons, just as are the duties laid down by Manu and others.
+
+**Special applicability to paramahaṃsas**
+
+The thread is thus established generally for renunciants, but texts also prescribe it **specifically** for *paramahaṃsas*. A Śāṭyāyanaka Upaniṣad passage, presented at length, describes the learned person free from desire and debt, inwardly peaceful, self-controlled, patient, and seeking Brahman. After entering the final āśrama he wanders the earth contemplating the world as Brahman and bearing Viṣṇu's insignia. In the *paramahaṃsa* condition he retains the five prescribed outward articles as appropriate to his circumstances. The text explicitly gives the following verses:
+
+> त्रिदण्डमुपवीतं च वासः कौपीनवेष्टनम् ।
+> शिक्यं कवचमित्येतद्बिभृयाद्यावदायुषम् ।
+> त्रिदण्डं वैष्णवं लिङ्गं विप्राणां मुक्तिसाधनम् ।
+> निर्वाणं सर्वधर्माणामिति वेदानुशासनम् ॥
+
+“One should bear throughout life the threefold staff, sacred thread, garment, loincloth or girdle, carrying sling, and protective covering. The threefold staff is the Vaiṣṇava insignia of twice-born persons, a means toward release: such is the Vedic teaching concerning the culmination of duties.” [The precise referent of *nirvāṇaṃ sarvadharmāṇām* in this transmitted verse is not fully clear.]
+
+The same source divides renunciants into four: *kuṭīcaka*, *bahūdaka*, *haṃsa*, and *paramahaṃsa*, and says that **all** bear the marks of Viṣṇu, contemplate the nature of Brahman through the Self, and maintain good conduct. Parāśara's Smṛti elaborates the same Upaniṣad. *Kuṭīcakas* arrange a hermitage through their children, abandon lust, anger, greed, pride, and envy, formally renounce, and keep the staff, water-filter, saffron robe, and thread. They devote themselves to bathing, purity, sipping water, recitation, Vedic study, celibacy, and spiritual knowledge, taking from their children only the food necessary to sustain life. *Bahūdakas*, carrying the staff, water-pot, strainer, sling, and thread, study Vedānta and receive alms from households of righteous Brahmins. *Haṃsas* wear the staff, water-filter, sling, thread, and red or saffron robes; they practise fasts and severe observances, including *kṛcchra*, *atikṛcchra*, *Cāndrāyaṇa*, *Sāntapana*, and other prescribed disciplines, and dwell in sanctified regions rich in cattle and twice-born people.
+
+*Paramahaṃsas* likewise carry the staff, filter, sling, and thread and have inner and outer garments. They stay one night in a village, or limited nights in towns, pilgrimage places, and regions, receive alms from Brahmin households in a makeshift leaf-cup, avoiding specified seasonings, take no more than eight mouthfuls, devote themselves to twilight worship, and dwell at the roots of trees. Each of the four classes is thus described as pursuing liberation by a **different mode of life**, not by rejecting the common insignia.
+
+Atri and other authorities corroborate the point that the distinctions among the four renunciants concern their **conduct** rather than a divergence in their essential marks. The verses say that the four mendicants share common signs, and that their separate names come from the differences of practice, with the *paramahaṃsa* as the fourth and highest. The Vaiṣṇava threefold staff with its water-purifying implement remains their common emblem. Thus both the Śāṭyāyanaka and the Parāśara traditions support the specific applicability of the sacred thread to the *paramahaṃsa*. The second suggested explanation—cancellation by a special command—also fails.
+
+**Alleged commands to discard the thread**
+
+One may correctly allow that a specific injunction can restrict a general rule; but **one specific rule cannot be overridden by an imagined specific rule**. The specific provision we cite is visible, whereas the one the opponent requires is not. You may cite:
+
+> नखानि निकृत्य यज्ञोपवीतं विसृजेत् ।
+
+“Having cut the nails, he should discard the sacred thread.”
+
+But another Vedic passage explicitly supplies the sequence: he discards his **old** garment, sacred thread, and water-pot and receives **new** ones upon entering the renunciant order. The command to discard and the command to take thus have different objects—the old articles and the new—and their apparent contradiction disappears without elaborate conjecture. A generally worded command to cast aside a thread can legitimately be restricted to the **old** thread; it cannot override a particular injunction prescribing a **new** one, just as a general prohibition such as “Do not injure” is harmonized with a specific injunction. The verb “discard” cannot casually be made to mean “do not accept another”; that would be a figurative distortion. It naturally takes as its object what was formerly worn. If the direction to accept new articles is disregarded, one would end up discarding the staff and other insignia too, contrary to the special passages quoted earlier.
+
+For the same reason:
+
+> बहिस्सूत्रं त्यजेद्बुधः ।
+
+“The wise man should discard the outward thread,”
+
+may concern the **previous** sacred thread. The opponent objects that the Veda allows entry into renunciation from the stage of Vedic student, from householdership, or from forest life; some students have no **second** thread to discard. How can the rule apply to them? We reply by comparison: how would one apply to all students the injunction to shave the head **with its topknot**, when some students of the Chāndogya tradition do not have that topknot? If the topknot prescription is applied where its object exists, the thread-discarding prescription can be similarly limited to cases where its specified object exists.
+
+Furthermore, to avoid a conflict with other authorities, *bahiḥ-sūtram* may be read as an indeclinable compound, giving the sense that everything **other than the thread** should be abandoned. That would enjoin complete detachment consonant with renunciation, without prescribing the loss of the sacred thread itself. The direction to shave *saśikham* (“with the topknot”) can likewise be construed as performing the remaining shaving **while retaining** the topknot, just as another prescription may link an accessory with an act. It need not be read on the pattern of consuming food “with ghee,” since that reading conflicts with numerous other sources.
+
+There are also passages such as:
+
+> यदक्षरं परं ब्रह्म तत्सूत्रमिति कल्पयेत् ।
+> यमिनो ज्ञानशिखिनः शिखायज्ञोपवीतिनः ॥
+
+“One should contemplate imperishable supreme Brahman as the true thread; the restrained ones have knowledge for their topknot and sacred thread.”
+
+You take this to forbid old and new physical threads alike. No: the passage has another purpose. Does it refer to a knower already accomplished in Brahman, to one who **wishes to know**, or especially to a *paramahaṃsa*? In the first case its natural purpose is praise of spiritual knowledge. Bādarāyaṇa himself, considering the texts “One should live a hundred years doing one's works” and “Work does not adhere to the person,” has explained the permission granted to work in terms of praise. The present expression praises the physical topknot and thread **endowed with knowledge**, borne throughout life. In the second case it would be a genuine injunction to reflective attention, made explicit by “one should contemplate” (*kalpayet*). There is no need to invent an unseen function if a visible benefit is possible. Neither of these senses makes the words a special āśrama rule. The third could be accepted if a particular āśrama duty were mentioned, but none is. Even with an āśrama context, the wording may be praise offered to someone regretting abandonment of a **second** thread during the transition from household life. There is no direct command here, and an actual prohibitory command would conflict with the texts cited above.
+
+Even if the disputed statement had no other intended meaning, the result would at most be a **choice** in the presence of mutually strong texts; it would not establish an absolute ban. Otherwise the ban should equally extend to *kuṭīcakas* and the other orders, since the passage is not expressly limited to *paramahaṃsas*. The opponent may search for some otherwise unattested Vedic testimony favourable to his school. But what is its authority if it conflicts with plainly preserved Vedic passages and numerous Smṛtis, is unknown to interpreters such as Vijñāneśvara, and is cited without an answer by opponents such as Bhāskara and Yādavaprakāśa? Nor do the alleged pronouncements by Vyāsa and others appear in the manuscripts known to Deśika or in earlier citations. An obscure attribution cannot overpower direct Vedic testimony and numerous established Smṛti traditions. Merely putting Vyāsa's name on a passage does not create the speech of Vyāsa.
+
+The claim that rejection of the thread by the *paramahaṃsa* derives from the **Pāñcarātra** also fails. No such command has been shown in the authoritative Pāñcarātra materials, and even if a passage were found, a contextually consistent interpretation ought to be sought. The central concern of the Pāñcarātra is expounding worship that pleases the Supreme Brahman, the Lord, and particular matters connected with it, not revising established rules of conduct. Nor does the passage invoked from the Vedic part connected with *Nirukta* and accepted by followers of the Lord prescribe the removal of thread and other insignia. Deśika finds no such injunction in Śāṇḍilya's aphorisms or the securely transmitted Sātvata and related Saṃhitās. The reader should scrutinize any alleged interpolation made by partisans.
+
+We have therefore established that the sacred thread prescribed by general rules for twice-born persons, general rules for renunciants, **and specific rules for paramahaṃsas** is not cancelled by a demonstrable particular prohibition.
+
+**Why there is no optional freedom to discard it**
+
+**The third alternative**—an unrestricted option to keep or discard the thread—is also untenable. There is no unavoidable contradiction between the texts when their respective topics are properly assigned. Texts shown to have another purpose carry insufficient strength to force a genuine option. Only when commands of equal force genuinely conflict and no other interpretation is available does *vikalpa* become necessary. Nor can there be an equal free choice between a weightier and a lighter rule, since the weightier command would thereby become ineffective through nonperformance. When both are possible, no one rationally selects the inferior option without cause. There may be a primary and secondary observance if a genuine, otherwise inexplicable lesser prescription is established; but that has not occurred here, and proponents of the opposing practice themselves refuse to call theirs merely secondary. The pursuit of inner knowledge does not license the abandonment of an exterior duty by someone capable of fulfilling it.
+
+Deśika quotes a sharp satirical verse circulated by the opposing teachers:
+
+> कन्थां वहसि दुर्बुद्धे गर्दभेनापि दुर्भराम् ।
+> शिखायज्ञोपवीताभ्यां कस्ते भारः प्रसज्यते ॥
+> सन्ध्यावन्दनवेलायां मुक्तोऽहमिति मन्यसे ।
+> खण्डलड्डुकवेलायां दण्डमादाय धावसि ॥
+
+“Fool, you carry a patched garment too burdensome even for a donkey; how can the topknot and sacred thread weigh you down? At the hour of twilight worship you think, ‘I am liberated’; but when the time comes for pieces of sweetmeat you run with your staff!”
+
+Even Vijñāneśvara, though a respected interpreter, says that wearing the thread is optional because of the words “discard the sacred thread.” Deśika treats this as an attempt to protect a prior view, because the necessary conditions for such a choice have not been met.
+
+**Why the thread cannot be abandoned because ritual duty has ceased**
+
+**Not the fourth alternative.** We have refuted the claim that the duties of a knower cease absolutely. Moreover, those who defend the proposed renunciation still perform acts such as reciting *oṃ* and sipping water. The injunction
+
+> तस्माद्यज्ञोपवीत्येवाधीयीत ।
+
+“Therefore one should study while wearing the sacred thread,”
+
+is not lightly ignored. Even the naturally occurring acts of eating and other everyday activities are, in the cited traditions, subject to expiation if performed without the prescribed thread.
+
+**Not the fifth alternative.** A mere earlier custom contrary to Vedic testimony is not authoritative. The Purāṇas do not show a universal rejection of the thread among renunciants such as Pañcaśikha and Durvāsas. No such practice has been established even for figures such as Dhanañjaya who imitate renunciants. It does not harmonize with traditions attached to Bhāskara, Yādavaprakāśa, Bhagavān Nāthamuni, and the broader received usages invoked here; opposing partisans have also introduced conflicting customs. We therefore conclude, according to the tradition and evidence argued for in this chapter, that **paramahaṃsas too should wear the sacred thread**.
+
+**The threefold staff and the single staff**
+
+The same reasoning discredits any inflexible rule requiring the *paramahaṃsa* to carry **one** staff in preference to the **threefold** staff (*tridaṇḍa*). The threefold staff is generally prescribed for renunciants, expressly for *paramahaṃsas*, and the four kinds of renunciants are said to share their signs. A Bodhāyana and related passage reads:
+
+> न चात ऊर्ध्वं शुक्लमंबरं बिभृयात् एकदण्डी त्रिदण्डी वा ।
+
+“After this, he should not wear white clothing; he may bear one staff or three staffs.”
+
+Even if accepted as an option, it cannot establish an **exclusive** rule that one staff belongs to *paramahaṃsas* while three belong only to other renunciants, since the statement applies generally. If you say that this is no loss, we reply that it is at least the loss of the rule you had claimed. Moreover, as Bhāskara and Yādava explain, a fully equivalent option between more and less authoritative forms is untenable. It should be resolved as a distinction between **primary** and **secondary** practice. Vyāsa explicitly praises the threefold staff:
+
+> त्रिदण्डधारणं शस्तम् ।
+
+“The bearing of the threefold staff is commended.”
+
+Hārīta and Medhātithi assign carrying one staff to an **emergency** when three cannot be obtained. Hārīta describes the proper smooth bamboo *tridaṇḍa* with bark and matching joints, bound by an appropriate cord, and permits a single bamboo, palāśa, or bilva staff temporarily if the water filter or threefold staff is lost; the renunciant must continue to search diligently for three staffs. Medhātithi says:
+
+> यावन्न स्युस्त्रयो दण्डास्तावदेकेन पर्यटेत् ।
+
+“Until the three staffs are available, one should wander with one.”
+
+This cannot be arbitrarily restricted to someone who began by carrying three staffs, because the original general passage does not specify such a prior condition. A person might from the start lack the threefold staff; the permission is applicable to his need but remains secondary, rather than a new principal institution.
+
+Moreover, the threefold staff has support from direct Vedic testimony, while the alleged freedom of choice is Smṛti-based. The duty of carrying three staffs is supported both by śruti and Smṛti; the alternative rests only on a small number of Smṛtis. Statements on the unique authority of Manu and the censure of Smṛtis opposed to Manu are also invoked. Numerous authorities, among them Dakṣa, Bṛhaspati, Śāṇḍilya, Atri, Dattātreya, and Hārīta, prescribe the threefold staff. One pair says:
+
+> मेखलाजिनदण्डेन ब्रह्मचारीति लक्ष्यते ।
+> गृहस्थो यष्टिवेदाद्यैर्नखरोमैर्वनाश्रितः ॥
+> त्रिदण्डेन यतिश्चेति लक्षणानि पृथक् पृथक् ॥
+
+“The student is recognized by girdle, deerskin, and staff; the householder by [his appropriate signs and ritual implements]; the forest-dweller by nails and hair; and the renunciant by the threefold staff: their marks are distinct.”
+
+Śāṇḍilya says, “Having collected three staffs, one should carry them in the prescribed manner.” Atri calls the threefold staff with water strainer the Vaiṣṇava sign. Dattātreya says:
+
+> त्रिदण्डिरूपधृग्विप्रः साक्षान्नारायणः स्मृतः ।
+> त्रिदण्डी पूज्यते येन विष्णुस्तेन प्रपूजितः ॥
+
+“A twice-born person bearing the threefold-staff form is remembered as Nārāyaṇa directly. Whoever honours the threefold-staff renunciant thereby honours Viṣṇu.”
+
+Other quoted verses praise the eight-syllable mantra, reverence for the renunciant, and the threefold staff through which the ancient Vedic dharma is said to have been protected against its detractors. Hārīta expressly commands the renunciant to carry the threefold staff as a form of Viṣṇu without delay. Vṛddha-Dakṣa prescribes bamboo staffs with proper joints. Deśika says that hundreds of similar Smṛti statements could be cited but are not written out for fear of excessive length.
+
+Thus the direct scriptural commendation of the threefold staff, the greater weight of supporting traditional passages, the explicit restriction of one staff to cases of nonavailability, and the distinction between primary and secondary practices show that **three staffs are the principal form for all four classes of renunciants**. One staff may be used as a secondary, emergency accommodation by any of them.
+
+**The topknot (*śikhā*)**
+
+The same reasoning defeats the practice of removing the topknot on entering the *paramahaṃsa* order. All four kinds of renunciants are said to share their signs, and no effective special injunction removes the topknot. Expressions like “shaven or possessing a topknot” must be interpreted, like “one staff or three staffs,” in primary and secondary senses. Some individuals may have no hair on their head because of disease or another cause. Śaunaka, Likhita, Gālava, Atri, and others preserve the wearing of the topknot; Gālava even prescribes expiation for shaving designated regions in violation of the rule.
+
+Texts also employ the word “shaving” (*muṇḍana*) when the topknot is expressly **excluded**. Likhita says:
+
+> पौर्णमास्यां शिखावर्जं मुण्डयेत शिरो यतिः ।
+
+“On the full-moon day the renunciant should shave the head, **excepting the topknot**.”
+
+Likhita adds accommodations for illness, lack of opportunity, and dangers from rulers or robbers. Medhātithi says:
+
+> कक्षोपस्थशिखावर्जं मुण्डयेत शिरो यतिः ।
+
+“The renunciant should shave [as prescribed], excluding armpits, private parts, and the topknot.”
+
+Other quoted injunctions say to shave at the changes of season while excluding these regions, with limits on intervals between shavings. Thus “shaving” and “tonsure” can denote removing the **other** hair, not necessarily the topknot. If an optional reading is still admitted, the meaning contrary to the usual preservation of the topknot is secondary. Deśika also reports that the senior teachers construe the particle *vā* in a conjunctive sense, preserving both stated elements when feasible.
+
+Therefore the *paramahaṃsa* should retain one sacred thread and, as the primary rule of the tradition defended here, the threefold staff and topknot. Deśika concludes that this is also indicated by the *Śrībhāṣya*'s use of the word *ucita*, “appropriate,” when speaking of the duties of one's *varṇa* and *āśrama*.
+
+> ॥इति शतदूषण्यां यतिलिङ्गभेदभङ्गवादः चतुःषष्टितमः ॥
+
+“Thus ends the sixty-fourth debate, refuting differences in the external signs of renunciants.”
+
+**Explanation of the vāda**
+
+This chapter is a **historical, internal scriptural argument** about who should retain the *yajñopavīta*, *tridaṇḍa*, and *śikhā*. Deśika opposes a renunciant custom, associated here with Śaṅkara's followers, that dispenses with some of these visible marks. His proof has several distinct stages: an obligation can arise from a general class; it may also be specifically imposed on a subgroup; a command to **replace old insignia** should not be confused with a command to abandon them forever; statements that praise **knowledge as the true thread** need not forbid wearing the physical thread; and a weaker alternative such as a single staff may be an emergency accommodation, not an equally authoritative principal rule. The discussion is important for understanding the traditional Viśiṣṭādvaita *tridaṇḍi* ideal, but its quotations and legal conclusions should not be taken as a universally accepted account of Hindu renunciant traditions. Source names and historical assertions are translated as Deśika uses them; their authorship and textual transmission require independent critical examination.
+
+---
+
+---
+</details>
+
+</details>

@@ -327,4 +327,22 @@ AzhwAr is showing examples to establish that results fructify even without desir
 - *kaNdu koNdAnai nIyumE* – You, who have the ability to reject his favour, are seeing it now. During praLayam (annihilation), the universe does not have the ability to reject his favour. But here, we have no reason to reject his favours. Since in those cases (measuring worlds etc), they received his mercy unexpectedly, they could not reject \[But you (heart/mind) having knowledge, could have rejected his favour, but you did not – so you are to be appreciated\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Do you see, O heart, how [our] ends now bear fruit — coming to pass with never a plan of ours at all? He who held the seven worlds within, who took them in three strides — Him you too have beheld and made your own! (Kaṇḍāyē neñjē) ‘Him who held the seven worlds within, who took them in a single three-step — you too and I have been granted to behold. O heart, do you see how prosperities (samṛddhi) arise for us, coming to us unthought-of (acintita)!’ — thus he experiences [Him] together with his own sacred heart.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Have you seen, O heart, how things are accomplished? He comes and joins us without even an effort of thought on our part. You too have beheld Him who consumed the seven worlds and took them all with three steps.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the fifth verse he describes how the Lord unexpectedly accepted him without the Āḻvār having even turned a thought toward Him.
+
+**Vyākhyāna:** “Things are accomplished”: The various desired ends come to hand. “Joining” means obtaining the fruit. “He swallowed the seven worlds and claimed them with three steps”: Both deeds illustrate that He protects even those who have no thought of seeking protection. “You yourself have seen”: Need we search for other examples? You yourself, who lacked even the slightest trace of desire, have after all directly experienced Him.
+</details>
 </details>

@@ -289,4 +289,9 @@ When the day was ending, emperumAn rose in the form of narasimha, who helps hi
 सायं संध्यावेळलो भगवानुडु तन भक्तुडिनि रक्षिंचुटकु नरसिंह रूपान्नि धरिंचाडु. नलु दिशललो विस्तरिंचिन ऎर्रटि आकाशमु क्रिंद संध्या समयंलो   हिरण्यकषिपुनि चील्चि रक्तपु मडुगुलो आ राक्षसुडिनि वधिंचाडु; आतडु आ राक्षसुडिनि चंपिन विधि ऎला उंडिंदंटे, ऒक सिंहमु पर्वतान्नि चील्चि नट्लुगा अनिपिंचिंदि.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+போழ்து மெலிந்த புன்செக்கரில், வான்திசை சூழுமெழுந்து உதிரப்புனலா, மலை கீழ்து பிளந்த சிங்கமொத்ததால், அப்பன் ஆழ்துயர் செய்தசுரரைக் கொல்லுமாறே. Verse. In the faint red twilight [when] the day [had] waned, the sky and [all] quarters round about welling up [and] becoming a flood of blood — it was as [when] a lion split [the mountain] from below the mountain — [ah,] the way my Father slew the asura [Hiraṇya] who wrought deep suffering! Commentary. (போழ்து) So that the whole hollow of [all] the worlds (sakala-bhuvanavivara) [became] filled with a flood of blood (rudhira-pūra-pūrita) at the hour of the western twilight (paścima-sandhyā-samaya) — as [when] a lion (siṃha), mounting the peak of Meru (meru-śikhara), split the peak of Meru — [so] my Father, making Hiraṇya afflicted (vyathita), split [him] — what [a thing was] the way [of it]! — so he says.
+</details>
 </details>

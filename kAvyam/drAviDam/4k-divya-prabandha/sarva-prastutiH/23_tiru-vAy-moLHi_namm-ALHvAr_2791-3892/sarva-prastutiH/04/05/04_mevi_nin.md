@@ -303,4 +303,32 @@ Previously, AzhwAr explained about those who were initially focussed on ulterior
 - *yAn aRiyEn* – We can only get drowned in the experience and cannot speak about it. Even upakAra smruthi (remembering the favour with gratitude) is his.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மேவி நின்று தொழுவார் வினை போக மேவும் பிரான், தூவியம் புள்ளுடையான் அடலாழியம்மான் தன்னை, நாவிய லாலிசை மாலைக ளேத்தி நண்ணப் பெற்றேன், ஆவியென் னாவியை யானறியேன் செய்த வாற்றையே. Verse. The Benefactor who [ensures] that the karma of those who, drawing near, stand and worship departs; he who possesses the beautiful, feathered bird (Garuḍa); the Lord of the mighty discus — extolling [him] with garlands of song by the tongue's [craft], I have been granted to draw near [him]. He is the soul (āvi) of my soul; I know not the manner [of grace] he has wrought. Commentary. (மேவி நின்று) The “sky-dwellers” spoken of above are the divine persons (divya-puruṣa): the great bird (Garuḍa), the sacred discus, the sacred conch, Tiruvaṉantāḻvāṉ (Ādiśeṣa), Śrī Senāpati (Viṣvaksena), and the rest. I have been granted, singing the Tiruvāymoḻi, to unite with the Lord — whose pair of lotus-feet are attended (paricaryamāṇa-caraṇāravinda-yugaḷa) by those divine persons; whose nature is to dispel all the suffering of the folk endowed with devotion (bhakti-yukta-jana-samastaduḥkhāpanodana-svabhāva); and whose nature is union with them (tat-saṃśleṣasvabhāva). That he should thus take to himself (viṣayīkṛ) me, utterly base (atyantanikṛṣṭa)! — such is the [wondrous] quality-fullness (guṇavattā) of that One — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மேவிநின்றுதொழுவார் வினைபோகமேவும்பிரான்
+தூவியம்புள்ளுடையான் அடலாழியம்மான்தன்னை
+நாவியலால்இசைமாலைகளேத்தி நண்ணப்பெற்றேன்
+ஆவியென்னாவியை யானறியேன்செய்தவாற்றையே.
+
+**IAST transliteration**
+
+mēviniṉṟutoḻuvār viṉaipōkamēvumpirāṉ
+tūviyampuḷḷuṭaiyāṉ aṭalāḻiyammāṉtaṉṉai
+nāviyalālicaimālaikaḷētti naṇṇappeṟṟēṉ
+āviyeṉṉāviyai yāṉaṟiyēṉceytavāṟṟaiyē.
+
+**Verse translation:** He joins his devotees so that the karma of those who turn to him and worship will disappear; he possesses the feathered bird and the mighty discus. I have been able to approach and sing this Lord in musical garlands produced by my tongue. I cannot comprehend the great benefit he has bestowed upon my soul!
+
+**Commentary — introductory note:** He reflects with wonder upon the great favor performed for himself, utterly lowly, by the Lord of the flawless immortals.
+
+**Commentary — detailed explanation:** He lovingly unites with those who seek him for no purpose other than him, removing all their miseries. He possesses Garuḍa, the great divine bird of beautiful appearance, and the discus whose nature is the expulsion of enemies. “Tūvi” means feather or wing. The “heavenly ones” repeatedly mentioned in these songs include Garuḍa and beings like him. I have been allowed to praise and enjoy him with Tiruvāymoḻi, arising from the mere motion of speech without anguish of mind. He who is the inner self of all beings has bestowed a benefit upon my utterly lowly self whose measure I cannot determine.
+</details>
 </details>

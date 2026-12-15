@@ -300,4 +300,24 @@ See nampiLLai‘s vyAkyAnam.
 - *guNam kezhu koLgaiyinAnE* – Just like an ocean having unlimited precious stones/gems/pearls in it, emperumAn who is having unlimited auspicious qualities. One who has such auspicious qualities naturally in full. AzhwAr says he is going through the same emotions like nithyasUris who are sarvagyas (omniscient).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+My limbs dance as if a deity possessed them; I bow and worship the Lord — He, the vessel where gather the qualities the immortals, each disputing [the others], babble of. (Aṇaṅgena) He is the vessel for the gathering of the auspicious qualities which the immortals that know no weariness experience out of [all] order — each disputing with the rest, urging that the quality he experiences surpasses those the others experience. Him, the Lord of
+
+all, I experienced; and in the excess of love, standing like one god-possessed, I danced out of order, bowed to Him, and won this very [dancing-service] for my nature, he says. TRANSLATOR’S NOTE A vivid picture of heaven: the immortals quarrelling in love, each insisting his favourite divine attribute — compassion, or beauty, or power — is the greatest, while the Lord is the single vessel in whom all of them meet without conflict.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+My body dances as though a divine power had entered it, and continually bows in worship to the Lord of overflowing qualities, over whom the immortals quarrel in their desire to be first and babble in delight.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the fourth verse he says that his inclination toward God has become eternal, like that of the *nityasūris*. Alternatively he says that his body reveres and worships the Lord who possesses many qualities.
+
+**Vyākhyāna:** “My body dances as if possessed ...”: Overcome by the Lord's qualities, my body dances as though a deity had entered it, and it has acquired the permanent disposition of bowing in worship. “The Lord ...”: He is the Lord of all, the meeting place of qualities over which the tireless immortals almost contend, each saying, “Let me be first!”, and about which they babble like people assembled together in overwhelming excitement.
+</details>
 </details>

@@ -306,4 +306,38 @@ What is the basis for the cause of such disgrace?
 - *paranjOdhi* – As said in nArAyaNa sUktham “*nArAyaNa parOjyOthi:*” (SrIman nArAyaNan, the supreme light), he is different from all other entities \[so, worldly praises will not be able to do justice to his greatness\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கட்டுரைக்கில் தாமரை நின் கண்பாதம் கையொவ்வா, சுட்டுரைத்த நன் பொன்னுன் திருமேனி ஒளி ஒவ்வாது, ஒட்டுரைத்திவ் வுலகுன்னைப் புகழ்வெல்லாம் பெரும்பாலும், பட்டுரையாய்ப் புற்கென்றே காட்டுமால் பரஞ்சோதீ!. Verse. To tell it truly, the lotus is no match for your eyes, feet, hands; the fine gold assayed [in fire] is no match for the radiance of your sacred body. And yet, likening [these], this world praises you — but for the most part these similes appear as dull, faded stuff [beside you], O Supreme Radiance (Parañcōti)! Commentary. (கட்டுரைக்கில்) To speak truly, the lotus cannot serve as an illustration (nidarśana) for your eyes, feet, and hands; the fine assayed gold cannot serve as an illustration for your sacred body. Yet, though this be so, this world praises you by uttering these as illustrations (dṛṣṭānta). And all these that are uttered as illustrations not only fail to be [adequate] illustrations, but bring low-estimation (nikarṣa) upon you — [so saying,] he speaks of the beauty inherent in the divine limbs (divyāvayava) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+கட்டுரைக்கில்தாமரை நின்கண்பாதம்கையொத்வா*
+சுட்டுரைத்தநன்பொன் உன்திருமேனியொளியொத்வாது*
+ஒட்டுரைத்துஇத்வுலகுன்னைப் புகழ்வெல்லாம்பெரும்பாலும்*
+பட்டுரையாய்ப்புற்கென்றே காட்டுமால்பரஞ்சோதி.
+
+**IAST-style transliteration**
+
+kaṭṭuraikkiltāmarai niṉkaṇpātamkaiyotvā*
+cuṭṭuraittanaṉpoṉ uṉtirumēṉiyoḷiyotvātu*
+oṭṭuraittuitvulakuṉṉaip pukaḻvellāmperumpālum*
+paṭṭuraiyāyppuṟkeṉṟē kāṭṭumālparañcōti.
+
+**English translation of the pāsuram**
+
+If one speaks accurately, the lotus cannot compare with your eyes, feet, or hands; carefully refined gold cannot equal the brilliance of your divine body. All the praises that this world contrives and attaches to you, for the most part, prove merely inadequate words and make their own poverty conspicuous, O supreme Radiance!
+
+**English translation of the commentary — Avatārikā**
+
+Since nothing can serve as a genuine likeness to Aḻagar’s beauty, the world’s praises cannot add any excellence to him; instead, they merely incur the fault of expressing him inadequately.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Kaṭṭuraikkil” means “if one speaks.” “Oṭṭuraittu” means speaking of things as though they were comparable to you; “āvaṉa” means likenesses. “Perumpālum” means “to a very great degree.” “Paṭṭuraiyāy”: the words fail to express the thing as it truly is, and therefore do not signify it adequately. “Puṟkeṉṟē kāṭṭum”: they bring the defect of inadequacy to light. “Supreme Radiance”: you possess such a surpassing beauty that praise conducted through examples and comparisons cannot fittingly describe you.
+</details>
 </details>

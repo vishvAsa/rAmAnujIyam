@@ -311,4 +311,13 @@ See nampiLLai‘s vyAkyAnam.
 - *nOy aRukkumE* – It will eradicate the disease of separation from bhagavAn; one need not unite and separate, and then suffer by falling at the feet of animals/birds; one will enter the abode where there is no separation.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஒழிவின்றித் திருமூழிக்களத்துறையும் ஒண்சுடரை
+
+ஒழிவில்லா அணிமழலைக் கிளிமொழியாள் அலற்றிய சொல் வழுவில்லா வண்குருகூர்ச் சடகோபன் வாய்ந்துரைத்த அழிவில்லா ஆயிரத்து இப்பத்தும் நோயறுக்குமே. Verse. On the bright radiance that dwells unceasingly at Tirumūḻikkaḷam — the words a [lady] of unceasing, lovely, lisping parrot-speech cried out — [these] flawless [words], well uttered by Caṭakōpaṉ of bounteous Kurukūr: these ten of the imperishable thousand cut off [all] malady (nōy). Commentary. (ஒழிவின்றி) By the words in which a Pirāṭṭi, of a nature unable to endure (dhāraṇa) parting from Emperumāṉ, cried out on parting from him — these ten, in which Caṭakōpaṉ of bounteous Kurukūr, of a nature like unto hers (tat-sadṛśa-svabhāva), cried out on parting from Emperumāṉ, will remove the malady (vyādhi) that is separation from him (tad-viśleṣa-rūpa) — so he says. ஆழ்வார் திருவடிகளே ஶரணம். The sacred feet of the Āḻvār are [our] refuge.
+
+T i r u vāy m o ḻi 9 . 8 திருவாய்மொழி ஒன்பதாம் பத்து Ninth Pattu · Decade 8
+</details>
 </details>

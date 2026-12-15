@@ -202,4 +202,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction to the decade (*Avatārikā*)**
+
+In the ninth *Tiruvāymoḻi*, just as the Lord granted Arjuna divine vision appropriate to seeing Him after devotion arose from hearing of His glorious manifestations and Arjuna wanted to behold and enjoy Him directly, and then restored him by displaying His utterly wonderful universal form (*viśvarūpa*), the Supreme Lord now acts toward the Āḻvār. As sovereign of all, Consort of Śrī, supreme connoisseur of divine delight, and One captivated by the Āḻvār's devotion and of a single taste with him, He sees the fitness for devotion produced by the Āḻvār's contemplation of His straightforward graciousness (*ārjava*) in the preceding decade. He shows him His many modes in which He is exceedingly delightful to all His enjoyers, whether divine Consorts, attendants, or others. He then joins the Āḻvār in the ways in which He joins all those others, with all the Āḻvār's limbs and senses, and according to his own desire, giving him the intimacy needed to remedy everything he has lost since beginningless time. The Āḻvār experiences this and rejoices.
+</details>
 </details>

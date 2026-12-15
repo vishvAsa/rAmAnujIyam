@@ -453,4 +453,24 @@ See nampiLLai‘s vyAkyAnam.
 - *sErumARu vinaiyEnE* – Please bless me to be at your lotus feet – I am so sinful like someone who is served food but disallowed to eat the same. Here, AzhwAr says “*vinaiyEn*” to indicate his sinful nature which stops him from enjoying emperumAn even after approaching him.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+O Mādhava, who took to Your chest the gentle, doe-eyed Lady! O Govinda, who with the pellet-bow shot so that the crookedness was undone! O jewel-hued One of heaven-filling radiance! O Madhusūdana! Grant Your grace, that I, karma-laden, may reach Your sacred feet that blossom with honey.
+
+(Mānēy nōkki) Though the Āzhwār had been won over by our Lord’s condescension, the Lord reasoned: ‘If I go and unite with him again of My own accord, he will withdraw as before through his sense of unworthiness. Let him rather long that “He must unite with us of Himself”; when he grows impatient with longing, that will serve for union with him’ — and so held back. The Āzhwār therefore now longs for Him: ‘O You who bear the name “Mādhava,” for Your one enjoyment is the glance of Lakṣmī and union with Her; who, to protect Your devotees, came and were born of the same kind as men; who, disregarding the disgrace in Your devotees, take them as Your own and then remove the faults in them; who protect even creatures born in animal wombs; who possess all the worlds and the Sacred Land, filled with Your own splendour; who bear a spotless, ravishing divine form; whose very nature is to destroy Your devotees’ foes — grant that I, karma-laden, may reach Your sacred feet that blossom with honey.’ TRANSLATOR’S NOTE A tender psychological turn: the Lord deliberately holds back, not from indifference but to let the Āzhwār’s longing ripen into the wish that God come unbidden. The name Mādhava (‘Consort of Lakṣmī”) is savoured because Śrī’s presence is precisely what makes the Lord forgiving of the devotee’s faults.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O Mādhava, who hold upon Your chest the gentle Lady with a doe-like glance! O Govinda, who straightened the hunchback's hump by flicking the bow-shaped pellet! O jewel-hued Lord, radiant as the heavens, O Madhusūdana, show mercy so that I, a sinner, may reach Your sweet, honey-like blossoming feet.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Having consented, the Āḻvār finds the Lord still delays His appearance, thinking, “If I reveal Myself at once, he will withdraw again as before; I shall wait until he himself begs Me.” The Āḻvār therefore prays that He may bring him to His feet and grant him service there.
+
+**Vyākhyāna:** “Doe-like glance ... Mādhava”: You most properly bear the name Mādhava because Periya Pirāṭṭi, whose gaze is gentle like that of a deer, dwells upon Your divine chest. “O Govinda, who removed the hump ...”: You straightened the hunchback who provided scented ointments by striking the hump with a little finger-bow, so effortlessly that no other limb of hers was harmed. The meaning is that He accepts devotees without examining their faults and afterward removes even those faults. More precisely, the Lord took aim with a little finger-bow at her vulnerable point and released it so that her hump disappeared. Some say that as mischievous deeds are fitting for the son of Nandagopa, the text attributes the prank to Him and then calls Him “Govinda.” “Radiant as the heavens ...”: You whose brilliance fills the divine abode, whose colour is supremely desirable, and whose nature is to remove the enemies of those who seek You—be pleased to enable me, a sinner, to obtain Your feet, which are incomparable objects of enjoyment. Although he has consented to serve at those feet, he grieves that they are still not attained, and says, “I, a sinner.”
+</details>
 </details>

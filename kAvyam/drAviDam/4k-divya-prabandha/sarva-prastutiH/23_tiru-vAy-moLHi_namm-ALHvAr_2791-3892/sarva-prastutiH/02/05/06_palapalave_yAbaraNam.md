@@ -290,4 +290,22 @@ See nampiLLai‘s vyAkyAnam.
 - *pAmbaNai mElARkEyO* – AzhwAr is showing an example of an aspect where emperumAn is enjoying all such variety of pleasures. AdhiSeshan (serpent) is soft (sparSa indhriyam – touch); has nice fragrance (grANa indhriyam – smell), delight to watch (rUpa indhriyam – eyes). Like this, all pleasures are present. \[Oh! indicates the manifestation of delight\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பலபலவே யாபரணம் பேரும் பலபலவே, பலபலவே சோதி வடிவு பண்பெண்ணில், பலபல கண்டுண்டு கேட்டுற்று மோந்தின்பம், பலபலவே ஞானமும் பாம்பணை மேலாற்கேயோ. Verse. Many, many are his ornaments; many, many too his names; many, many the radiant forms; his qualities, if one reckon them; many, many the joys of seeing, tasting, hearing, touching, smelling; and many, many too the [modes of] knowledge — all these belong to Him who rests upon the serpent-couch. Commentary. (பலபலவே) He who possesses innumerable divine ornaments, innumerable auspicious qualities, innumerable radiant auspicious divine forms, innumerable divine enjoyments, and innumerable divine [modes of] knowledge, who reclines on the serpent-couch (nāga-paryaṅka-śāyin), and who is thus utterly complete (paripūrṇa) — even so, He mingled with me — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+His ornaments are many and many; His names are many and many; innumerable His shining forms and qualities. Countless the pleasures of seeing, eating, hearing, touching and smelling; countless the forms of knowledge possessed by Him who lies on the serpent-bed!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** He experiences the countless divine ornaments and other excellences of the Lord who united with him.
+
+**Vyākhyāna:** All through this verse “many, many” means that if one attempts to enumerate the forms and characteristics of Him who reclines upon the serpent couch, His ornaments, sacred names expressive of His qualities and activities, divine forms, pleasures available to all the senses and modes of knowledge are found to be without number. “Knowledge” may alternatively mean the instruments of cognition, the eyes and other senses that produce knowledge. “He upon the serpent-bed” is an inclusive indication that the Lord possesses accessories and delights appropriate to every sense-organ, rather than to only one or another.
+</details>
 </details>

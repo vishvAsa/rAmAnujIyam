@@ -559,4 +559,30 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam
 jIyar thiruvadigaLE charaNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+The jewel; Kṛṣṇa of the celestials; who is His own [sole] ornament — Śaṭhakōpan of southern Kuṛugūr [sang Him]: of the thousand that render service by [their] words, if one learns these ten unflaggingly, that learning will bear its fruit.
+
+· phala-śruti · (Maṇiyai) This Thiruvāimozhi — uttered as an act of service (śeṣa-vṛtti) to our Lord, who, though Kṛṣṇa of the celestials, was [made] easy for me, and who is His own [sole] ornament — for those who learn it and do not [merely] rest content, that very learning will bear its fruit, he says. Śrī: The sacred feet of the Āzhwār are our refuge. The sacred feet of Thirukurugai Pirān Piḷḷān are our refuge. Here ends the First Pattu (the first hundred) of the Ārāyirappaḍi — the ‘Six-Thousand-Unit’ commentary — of Thirukurugai Pirān Piḷḷān upon the Thiruvāimozhi of Nammāzhwār: ten decads, one hundred and ten verses, rendered into English together with the commentator’s gloss and the translator’s explanatory notes. The First Pattu moves as a single arc — from the Lord’s supremacy  (paratva,  1.1),  through  the  counsel  of renunciation (1.2) and the descent into accessibility (saulabhya, 1.3); through the anguish of separation (1.4) and the drama of unworthiness answered by divine condescension (sīla, 1.5); through the open invitation to all (1.6), the sweetness of service (1.7), the guileless nearness of the descents (ārjava, 1.8), and the tender, limb-by-limb union (1.9) — to rest, at the last, in the Lord’s wholly causeless grace (nirhetuka-kṛpā, 1.10), which asks nothing of the soul and gives everything, and which alone secures the soul’s own hold upon God.
+
+Śrī: The sacred feet of Nammāzhwār are our refuge. The sacred feet of Thirukurugai Pirān Piḷḷān are our refuge.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+These ten among the thousand words that came to serve Śaṭhakōpan of southern Kurukūr, concerning Kṛṣṇa, the jewel and ornament of the immortals: if those who study them do so with unbroken earnestness, their learning will surely bear fruit.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In conclusion the Āḻvār says that those who learn these ten will obtain the unsurpassed human goal of service to the Lord. Alternatively, learning these very verses is itself sufficient.
+
+**Vyākhyāna:** “The jewel ...”: He is His own ornament, Master of the tireless immortals, and easily approachable to those who seek Him. “Southern Kurukūr ...”: These ten of the thousand were served by words which were completely obedient to the Āḻvār. Alternatively, the thousand are the service he rendered to the Lord through words. “Together ...”: If they study with intentional, earnest faith (*śraddhā*) and proper commitment, the learning will indeed be attained.
+
+Refuge at the sacred feet of Nanjīyar.
+
+Here ends the Nine-Thousand-Paṭi Commentary on the First Centum of the *Tiruvāymoḻi*.
+</details>
 </details>

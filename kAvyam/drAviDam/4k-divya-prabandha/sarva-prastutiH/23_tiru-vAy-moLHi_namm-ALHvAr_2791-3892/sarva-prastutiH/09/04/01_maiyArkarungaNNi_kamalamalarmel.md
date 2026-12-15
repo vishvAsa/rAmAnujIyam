@@ -261,4 +261,9 @@ See nampiLLai‘s vyAkyAnam.
 - *en kaNNE* – The difference between samsAris’ \[materialistic perons’\] desire and AzhwAr‘s desire is the same as AzhwAr’s desire and his eyes’ desire. They have the greatness of being AzhwAr’s eyes \[the primary sense\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மையார் கருங்கண்ணி கமலமலர் மேல் செய்யாள் திருமார்வினிற் சேர் திருமாலே! வெய்யார் சுடராழி சுரிசங்கமேந்தும் கையா! உன்னைக் காணக் கருதுமென் கண்ணே. Verse. O Tirumāl on whose sacred chest abides the red[-hued] lady [Śrī], dark-eyed with collyrium, [seated] upon the lotus-blossom! O you whose hands bear the fierce, radiant discus and the whorled conch! My eye longs to see you. Commentary. (மையார் கருங்கண்ணி) The Āḻvār — who, fearless (nirbhīka) through his contemplation of Emperumāṉ's gracious condescension (sauśīlya-anusandhāna), and set upon experiencing him (tad-anubhava), but, that not coming to hand, was himself grown faint (avasanna), all his faculties grown faint (avasanna-sarva-karaṇa) — says: My eye longs to see your beauty — [you] whose sole enjoyment is union with the sidelong glance of Lakṣmī (lakṣmī-kaṭākṣa-saṃśleṣa-eka-bhoga), who are subject to her (tat-paravaśa), whose hands are adorned with the divine weapons, the conch and discus (śaṅkha-cakra-divya-āyudha-bhūṣita-kara) — so he says.
+</details>
 </details>

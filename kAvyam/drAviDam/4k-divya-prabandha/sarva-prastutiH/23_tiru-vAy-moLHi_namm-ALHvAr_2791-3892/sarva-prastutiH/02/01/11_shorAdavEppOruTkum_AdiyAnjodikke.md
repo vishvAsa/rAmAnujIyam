@@ -372,4 +372,24 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam
 jIyar thiruvadigaLE charaNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+சோராத வெப்பொருட்கும் ஆதியாம் சோதிக்கே, ஆராத காதல் குருகூர்ச் சடகோபன், ஓராயிரம் சொன்ன அவற்றுளிவை பத்தும், சோரார் விடார் கண்டீர் வைகுந்தம் திண்ணெனவே. Verse. To the very Light that is the unfailing source of all beings whatsoever, Caṭakōpaṉ of Kurukūr bears an unslaked love. Of the thousand verses he uttered, these ten — behold! — those who let them not slip, who lose them not, shall assuredly gain Vaikuṇṭha, most surely. Commentary. (சோராத) Beholding the Lord who came and manifested himself in order to revive the Āḻvār, who was on the point of perishing through the anguish of separation from him, the Āḻvār too was revived; and through his own revival he saw that the Lord's supreme lordship (sarveśvaratva) stood entire and unimpaired, and rejoiced, taking delight in the thought, “Have I not obtained the Lord's supreme lordship whole and unimpaired!” Experiencing thus the Lord's supreme lordship, he uttered this Tiruvāymoḻi out of the boundless longing he bears toward the Lord who is thus the Lord of all; and those who do not let it go shall never on any day be parted from the Lord. This is certain — so he says. ஆழ்வார் திருவடிகளே ஶரணம் The sacred feet of the Āḻvār are our refuge. திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம் The sacred feet of Tirukkurukaippirāṉ Piḷḷāṉ are our refuge.
+
+TIRUVĀYMOḺI · SECOND PAT TU · DECADE 2 2.2 — “Tiṇṇaṉ vīṭu” திண்ணன் வீடு முதல் Revived by the Lord's manifestation, and out of the surpassing love that has arisen in him, the Āḻvār now establishes, with reasons, the supreme lordship (sarveśvaratva) that was set forth [at the close of the previous decade]. Throughout the ten he declares, from one aspect after another, that the Lord of bounteous Tuvarai (Dvārakā) alone is the Īśvara of this universe, and that there is no other.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Listen! Sadagopan of Kurukūr, whose love never finds satisfaction, sang a distinctive thousand verses to the undiminishing Light, the First Cause of all things. Those who do not neglect or abandon these ten will assuredly attain Vaikuṇṭha.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** At the conclusion the Āḻvār declares with certainty that those who learn this Tiruvāymoḻi will reside eternally in the divine realm.
+
+**Vyākhyāna:** “The unfailing Light, source of everything”: The Supreme Lord is Lord of every entity without exception. By coming into union with the Āḻvār He restored his very existence. “Love that can never be satisfied”: His devotion was so limitless that he imagined even all the things in the world, though engaged in entirely different pursuits, to be grieving over separation from the Lord just as he did. “A single thousand” (*ōr āyiram*) points to the extraordinary, distinctive character of the thousand hymns.
+</details>
 </details>

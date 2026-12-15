@@ -200,6 +200,36 @@ Through the last two lines AzhwAr says that he is aware of *paramAthmA* who is t
 Next, we will take up the second pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மெய்யில் வாழ்க்கையை மெய்யெனக் கொள்ளும், இவ் வையந் தன்னொடும் கூடுவதில்லையான்  
+ஐயனே! அரங்கா! என்று அழைக்கின்றேன்  
+மையல் கொண்டொழிந்தேன் என்றன் மாலுக்கே.
+
+**IAST Transliteration**
+
+meyyil vāḻkkaiyai meyyeṉak koḷḷum, iv vaiyan taṉṉoṭum kūṭuvatillaiyāṉ  
+aiyaṉē! araṅkā! eṉṟu aḻaikkiṉṟēṉ  
+maiyal koṇṭoḻintēṉ eṉṟaṉ mālukkē.
+
+**English Translation of the Pāsuram**
+
+I will not associate with this world that takes bodily life to be true life. I call out, “O Master! O Araṅga!” I have become wholly possessed by love for my own Māl, the Lord who himself is mad with love for me.
+
+**English Translation of the Commentary**
+
+The worldly goals of sovereignty and enjoyment (*aiśvarya*) and isolated self-experience (*kaivalya*) are small and impermanent. I have therefore abandoned association with people who wander through this world treating those things as the true *puruṣārthas*. Just as the three-syllabled cry “Govinda!” can bring the supreme goal, I too call my Raṅgan — the wondrous Lord who compassionately becomes “mad” with love for even such lowly servants — by the three-syllabled cry “Ai-ya-nē! A-raṅ-gā!” and have become mad for him alone.
+
+People of the world may show affection toward me only until they obtain some desired benefit. The Lord, however, loves me without ulterior motive and without ever abandoning me, and he himself is the supreme goal. Is it not therefore proper that I become infatuated with him?
+
+*Meyyil* admits several analyses. It may be split *mey il*, “without truth,” so that the world takes an unreal life to be real. Or the meaning may be: “it places life in false things rather than in the true Reality.” On the ordinary locative reading, *mey* means body: it treats the life arising through the body — the life of wealth and worldly enjoyment — as the true life. Another interpretation is that, abandoning the life that consists in experiencing Paramātman, people treat as the supreme goal the lives of *aiśvarya* and *kaivalya* connected with the sentient and insentient entities that constitute the Lord’s real body. Thus this first verse briefly summarizes the kinds of detachment that the following verses will elaborate.
+
+“Together with this very world” deliberately includes everyone in the world without exception. The demonstrative “this” and the conjunctive “even/also” further suggest: “Although I too possess a body, relatives, and other things just like the people of this world — all of which pull me toward it — I still refuse association with it.” Even while remaining where destruction could have overtaken me, I have escaped that ruin. The conjunctive particle may also indicate accumulation with the further objects rejected in the subsequent verses. (1)
+</details>
 </details>
 ## ०२ नूलिनेरिडैयार् तिऱत्तेनिऱ्
 
@@ -343,6 +373,34 @@ In the subsequent two lines, AzhwAr says that he shows involvement, which the ot
 
 We will take up the 3rd pAsuram of this decad, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Among those immersed in worldly goals, the deepest attachment is sensual pleasure. The Āḻvār says he has abandoned it at the root.
+
+**Tamil Mūlam**
+
+நூலினேரிடையார் திறத்தே நிற்கும்  
+ஞாலந்தன்னொடும் கூடுவதில்லை யான்  
+ஆலியா அழையா அரங்கா! என்று  
+மாலெழுந்தொழிந்தேன் என்றன் மாலுக்கே.
+
+**IAST Transliteration**
+
+nūliṉēriṭaiyār tiṟattē niṟkum  
+ñālantaṉṉoṭum kūṭuvatillai yāṉ  
+āliyā aḻaiyā araṅkā! eṉṟu  
+māleḻuntoḻintēṉ eṉṟaṉ mālukkē.
+
+**English Translation of the Pāsuram**
+
+I will not associate with the world that stands absorbed in women whose waists are slender as thread. Dancing and crying aloud, “Araṅga!”, I have become completely possessed by surging love for my own Māl.
+
+**English Translation of the Commentary**
+
+Women so beautiful that their waists are compared to thread really do exist; the world becomes absorbed in their beauty and remains fixed upon them. The Āḻvār says, “I am not like that.” By mentioning the waist and then saying “in their sphere,” the pāsuram implies infatuation with the beauty of all their limbs, not merely the waist. *Āliyā* and *aḻaiyā* are both verbal participles in the old grammatical form: dancing and calling out “Araṅgā!” he becomes ever more overwhelmed with love for the Lord who is himself passionately attached to him. (2)
 </details>
 </details>
 ## ०३ मारनार् वरिवॆञ्जिलैक्काट्टैय्युम्
@@ -489,6 +547,34 @@ I do not mingle with the people of this world, who roam around under the control
 
 **piththanE** – AzhwAr says that he is affectionate towards one who is like this.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Some who avoid looking at the waist and other bodily features may think there is no fault in looking at the face; then the curved eyebrow, like Cupid’s bow, destroys their discrimination. The Āḻvār therefore says that he will not associate even with those who retain a subtler attachment to sensual pleasure.
+
+**Tamil Mūlam**
+
+மாரனார் வரிவெஞ்சிலைக்காட் செய்யும் பாரினாரொடும் கூடுவதில்லை யான்  
+ஆரமார்வன் அரங்கன் அனந்தன், நல்  
+நாரணன் நரகாந்தகன் பித்தனே.
+
+**IAST Transliteration**
+
+māraṉār variveñcilaikkāṭ ceyyum pāriṉāroṭum kūṭuvatillai yāṉ  
+āramārvaṉ araṅkaṉ aṉantaṉ, nal  
+nāraṇaṉ narakāntakaṉ pittaṉē.
+
+**English Translation of the Pāsuram**
+
+I will not associate with the people of this earth who make themselves servants of the beautiful, cruel bow of Manmatha. I am mad instead for Nārāyaṇa — the good Lord, Raṅgan whose chest bears necklaces, the infinite one, the destroyer of hell.
+
+**English Translation of the Commentary**
+
+The people of the world become targets of Manmatha’s bow, lose their minds, fall into the net of women, perish, and enter hell. I refuse association with them and instead hold fast to the husband of the great Lotus-Lady, the very Manmatha of Manmatha.
+
+Cupid’s bow is truly cruel: it destroys the beauty and integrity of the limbs, produces ill health, destroys the soul’s strength, and leads to severe suffering in hell. By contrast, the wielder of Śārṅga is “good Nārāyaṇa”: Lord of both divine manifestations, filled with immeasurable compassion for those who seek him. He not only removes a person from hell but enables that person always to experience his beauty and live in bliss. (3)
 </details>
 </details>
 ## ०४ उण्डिये उडैये
@@ -637,6 +723,46 @@ In the last two lines, he says that he is involved fully with emperumAn.
 We will next take up the 5th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+One may grant detachment from erotic torment and attachment to Araṅgan whose chest bears garlands. Yet even after the passions of youth subside, every living person must eat, dress, and maintain the body. How, then, can one avoid association with the world? The Āḻvār replies.
+
+**Tamil Mūlam**
+
+உண்டியே யுடையே உகந்தோடும், இம் மண்டலத்தொடுங் கூடுவதில்லை யான்  
+அண்டவாணன் அரங்கன் வன் பேய்முலை  
+உண்டவாயன் தன் உன்மத்தன் காண்மினே.
+
+**IAST Transliteration**
+
+uṇṭiyē yuṭaiyē ukantōṭum, im maṇṭalattoṭuṅ kūṭuvatillai yāṉ  
+aṇṭavāṇaṉ araṅkaṉ vaṉ pēymulai  
+uṇṭavāyaṉ taṉ uṉmattaṉ kāṇmiṉē.
+
+**English Translation of the Pāsuram**
+
+I will not associate with the people of this world who run eagerly after food and clothing alone. See! I am a madman for Raṅgan, the Lord of the higher realm, the cowherd whose mouth drank from the breast of the fierce demoness Pūtanā.
+
+**English Translation of the Commentary**
+
+Food and clothing are certainly necessary for one who remains alive. The fault lies not in using what is necessary but in refusing to be content with what comes, making food and clothing themselves the central concern, craving endless varieties of them, and running everywhere for their sake. We should instead stand in the condition expressed by the traditional maxim preserved in the transcript:
+
+**Cited Sanskrit (transcript form)**
+
+yena kena cid ācchannaḥ, yena kena cid āśitaḥ.
+
+**Translation**
+
+“Clad in whatever happens to be available and fed by whatever happens to come.”
+
+In that state, where is there any real fellowship with the worldlings who live only for such pursuits?
+
+The emphatic particle in “food indeed, clothing indeed” may simply point to these necessities as objects: “food and clothing, these.” Or it may indicate an important distinction: unlike women and sensual entanglements, food and clothing cannot be absolutely abandoned; yet one should take only as much as is required at the proper time.
+
+“Aṇḍavāṇaṉ”: in correspondence with “this earthly sphere” and with the word “dweller/lord,” *aṇḍam* is best understood as the higher world, sky, or Paramapada. Earlier commentators also explain the compound as “the ruler of those who dwell within the cosmic sphere.” “The mouth that ate” may be read literally as “the mouth that consumed [Pūtanā’s milk].” (4)
+</details>
 </details>
 ## ०५ तीतिल् नन्नॆऱिनिऱ्
 
@@ -782,6 +908,66 @@ In the next two lines, AzhwAr says that it is because of his infatuation with em
 
 We will next take up the 6th pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+The preceding verse has also implied indifference toward material gain. Even among those who do not care for profit, however, some strive for fame, reputation, honors, and public worship. The Āḻvār says he will not join that class either.
+
+**Tamil Mūlam**
+
+தீதில் நன்னெறி நிற்க அல்லாது செய் நீதியாரொடும் கூடுவதில்லை யான்  
+ஆதி யாயன், அரங்கன் அந்தாமரைப்  
+பேதை மாமணவாளன் தன் பித்தனே.
+
+**IAST Transliteration**
+
+tītil naṉṉeṟi niṟka allātu cey nītiyāroṭum kūṭuvatillai yāṉ  
+āti yāyaṉ, araṅkaṉ antāmaraip  
+pētai māmaṇavāḷaṉ taṉ pittaṉē.
+
+**English Translation of the Pāsuram**
+
+Though the faultless good path stands clearly taught, I will not associate with those who treat practices outside it as righteousness. I am mad for Raṅgan — the primal cause, the one who became a cowherd, the great bridegroom of the lovely maiden of the lotus.
+
+**English Translation of the Commentary**
+
+“Those whose justice consists in doing what is otherwise”: this refers to people who take tamasic, non-scriptural observances themselves to be righteous. The Bhagavad Gītā describes them:
+
+**Cited Sanskrit — Bhagavad Gītā 17.5-6**
+
+अशास्त्रविहितं घोरं तप्यन्ते ये तपो जनाः ।  
+दम्भाहङ्कारसंयुक्ताः कामरागबलान्विताः ॥  
+कर्शयन्तः शरीरस्थं भूतग्राममचेतसः ।  
+मां चैवान्तःशरीरस्थं तान्विद्ध्यासुरनिश्चयान् ॥
+
+**IAST**
+
+aśāstra-vihitaṃ ghoraṃ tapyante ye tapo janāḥ |  
+dambhāhaṅkāra-saṃyuktāḥ kāma-rāga-balānvitāḥ ||  
+karśayantaḥ śarīra-sthaṃ bhūta-grāmam acetasaḥ |  
+māṃ caivāntaḥ-śarīra-sthaṃ tān viddhy āsura-niścayān ||
+
+**Translation**
+
+“Those people who undertake terrible austerities not enjoined by scripture, joined to hypocrisy and egoism and driven by desire, passion, and force, tormenting the aggregate of elements in the body and also me who dwell within the body — know them to be of demonic resolve.”
+
+“The great bridegroom of the lotus maiden”: compare the Rāmāyaṇa statement:
+
+**Cited Sanskrit**
+
+अप्रमेयं हि तत् तेजो यस्य सा जनकात्मजा।
+
+**IAST**
+
+aprameyaṃ hi tat tejo yasya sā janakātmajā.
+
+**Translation**
+
+“Immeasurable indeed is the splendor of him whose consort is that daughter of Janaka.”
+
+He is so great that Periya Pirāṭṭi herself seeks him as refuge. Or: he has become great through her; or *mā* may directly mean Lakṣmī, so he is “the bridegroom of the lotus-born Lakṣmī.” Those of demonic disposition do not receive her gracious glance; consequently there is no occasion for him to glance upon them either. But when people enter the scriptural path, she, embodiment of compassion, looks upon them, and for her sake he too casts his grace upon them. (5)
 </details>
 </details>
 
@@ -936,6 +1122,34 @@ I do not mingle with those who do not carry out service to emperumAn. I do not c
 We will take up the 7th pAsuram of this decad.
 </details>
 </details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having rejected all benefits available in this world, he now rejects heavenly prosperity in the next as well. Accordingly, he says that he will not associate even with those who perform scripturally sanctioned *kāmya-karmas* for such results.
+
+**Tamil Mūlam**
+
+எம்பரத்தர் அல்லாரொடும் கூடலன் உம்பர் வாழ்வை ஒன்றாகக் கருதிலன்  
+தம்பிரான் அமரர்க்கு அரங்கநகர்  
+எம்பிரானுக் எழுமையும் பித்தனே.
+
+**IAST Transliteration**
+
+emparattar allāroṭum kūṭalaṉ umpar vāḻvai oṉṟākak karutilaṉ  
+tampirāṉ amararkku araṅkanakar  
+empirāṉuk eḻumaiyum pittaṉē.
+
+**English Translation of the Pāsuram**
+
+I will not associate with those who are not wholly detached like me; I do not regard life in the heavenly worlds as any real goal. In every birth I am mad for our benefactor who dwells in the city of Araṅgam, the Lord even of the immortals.
+
+**English Translation of the Commentary**
+
+“Those who are not *em-parattar*”: *param* may mean “deity,” or it may mean complete renunciation. Thus the phrase can signify either those who desire heavenly fruits and treat Indra and other gods as ultimate lords rather than recognizing our Lord as Lord, or simply those who have not renounced everything as I have. There is also a variant reading “I do not consider,” paralleling “I do not associate.”
+
+“Seven births” can mean birth after birth in the conventional series of seven; alternatively it may be explained as birth in the seven worlds. In every such condition, his single madness is for the Lord of Araṅgam. (6)
+</details>
 </details>
 ## ०७ ऎत्तिऱत्तिलुम् यारॊडुम्
 
@@ -1084,6 +1298,62 @@ emperumAn removed the thought in my mind by which I could attain whatever I desi
 
 We will take up next, the 8th pAsuram of this decad.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+One might say: “You have renounced desire, restrained the senses, and abandoned longing for heaven. Yet surely you can associate with detached persons who understand the eternal, knowledge-and-bliss nature of the individual self and seek *kaivalya*, the experience of that self. Moreover, even one with no personal attachment must remain a friend of all beings and pass through worldly life; can all interaction with the world be avoided? And for the sake of Bhagavad- and Bhāgavata-kaiṅkarya, as well as the discernment required to perform it, there may sometimes be reasons to honor or praise other deities or adherents of other traditions.” The Āḻvār rejects even this route to ordinary worldly association and expands the previous description of the Lord as his benefactor.
+
+**Tamil Mūlam**
+
+எத்திறத்திலும் யாரொடுங் கூடும், அச் சித்தந் தன்னைத் தவிர்த்தனன் செங்கண்மால்  
+அத்தனே அரங்காவென்றழைக்கின்றேன் பித்தனாயொழிந்தேன் எம்பிரானுக்கே.
+
+**IAST Transliteration**
+
+ettiṟattilum yāroṭuṅ kūṭum, ac cittan taṉṉait tavirttaṉaṉ ceṅkaṇmāl  
+attaṉē araṅkāveṉṟaḻaikkiṉṟēṉ pittaṉāyoḻintēṉ empirāṉukkē.
+
+**English Translation of the Pāsuram**
+
+The red-lotus-eyed Māl has removed from me that disposition by which, in any respect whatsoever, I might join myself to anyone other than his devotees. I cry, “O my Master! O Araṅga!” and have become permanently mad for our great benefactor alone.
+
+**English Translation of the Commentary**
+
+The opening words answer all the objections raised above. One who is a friend of all beings certainly wishes that everyone should live well and attain uplift. But that does not require continually mingling with them in ways that make one abandon the path prescribed by śāstra for oneself. A *paramaikāntin* should therefore keep his own proper discipline foremost.
+
+“That mind”: the demonstrative “that” marks such a disposition as something very far removed from the Āḻvār. “Red-eyed Māl” is the Lord whose loving glance has followed him from the womb onward. The commentary cites:
+
+**Cited Sanskrit**
+
+जायमानं हि पुरुषं यं पश्येन्मधुसूदनः ।  
+सात्त्विकः स तु विज्ञेयः स वै मोक्षार्थचिन्तकः ॥
+
+**IAST**
+
+jāyamānaṃ hi puruṣaṃ yaṃ paśyen madhusūdanaḥ |  
+sāttvikaḥ sa tu vijñeyaḥ sa vai mokṣārtha-cintakaḥ ||
+
+**Translation**
+
+“That person upon whom Madhusūdana casts his glance from birth should be known as sāttvika; he is one who turns his thought toward mokṣa.”
+
+The Lord does not merely make such a person auspicious in the womb and then withdraw; he continues to glance upon him repeatedly. As the Gītā says:
+
+**Cited Sanskrit**
+
+ददामि बुद्धियोगं तम्।
+
+**IAST**
+
+dadāmi buddhi-yogaṃ tam.
+
+**Translation**
+
+“I grant him that discipline of understanding.”
+
+Thus the Lord himself is so lovingly intent upon the devotee that he causes the devotee to strive toward obtaining him alone. (7)
 </details>
 </details>
 ## ०८ पेयरे यॆनक्कियावरुम्,
@@ -1237,6 +1507,44 @@ To me, all the people of this world are mad only. I too am mad for those people.
 
 We will take up the last pAsuram of this dead, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Most people in the world do not praise this “madness” of yours. Should one not consider whether a single person ought to live in accordance with the many, rather than stand opposed to them? The Āḻvār answers.
+
+**Tamil Mūlam**
+
+பேயரே எனக்கு யாவரும், யானுமோர் பேயனே எவர்க்கு மிது பேசி யென்?  
+ஆயனே! அரங்கா! என்றழைக்கின்றேன் பேயனாயொழிந்தேன் எம்பிரானுக்கே.
+
+**IAST Transliteration**
+
+pēyarē eṉakku yāvarum, yāṉumōr pēyaṉē evarkku mitu pēci yeṉ?  
+āyaṉē! araṅkā! eṉṟaḻaikkiṉṟēṉ pēyaṉāyoḻintēṉ empirāṉukkē.
+
+**English Translation of the Pāsuram**
+
+To me, everyone who is not a Bhāgavata appears mad; to all of them, I too appear one madman. What is gained by arguing about this? I cry, “O Cowherd! O Araṅga!” I have become mad for our benefactor alone.
+
+**English Translation of the Commentary**
+
+There is no valid principle that says, “What the majority thinks must be true, and what one person thinks against the majority cannot be true.” If the one person possesses knowledge while the many lack it, what the knower understands and says is true. True knowledge is, as the cited maxim says, knowledge of the Lord who governs all things:
+
+**Cited Sanskrit**
+
+tad jñānam ajñānam ato ’nyad uktam.
+
+**Translation**
+
+“That is knowledge; what is other than that has been called ignorance.”
+
+Is mere knowledge of worldly things, together with the belief that running after petty rewards is “wisdom,” really knowledge? No. Since people of this world are thus lacking in discrimination, they are the ones who are truly “mad.” Yet, not knowing the Lord themselves, they call the person who knows him mad; that too is another form of their confusion.
+
+What is gained by arguing endlessly? The Āḻvār will not change merely because the world speaks against him, and the world is not easily reformed either. His understanding has come from śāstra. It became firm through knowledge of the countless ways in which the Lord came as the cowherd Kṛṣṇa and revealed his *sauśīlya*, mingling freely with all. Beyond even the *vibhava* avatāras, those great qualities have become directly and visibly manifest in the *arcā* form of Raṅgan. Hence his knowledge is immediate and clear.
+
+Thus, even if he appears deranged to others, the only sense in which he accepts the label “mad” is that he is mad with love for the Lord. If, on seeing him, the world were reformed and everyone became a Bhāgavata, then he would associate with everyone without exception, and no one would call anyone else mad. All would possess true discernment. The implied longing is: “When will our Lord become manifest as Lord to all?” (8)
 </details>
 </details>
 
@@ -1402,6 +1710,45 @@ kulaSEkhara AzhwAr has an engaging mind as well as deep affection towards the di
 
 We will take up the 4th decad, next.
 </details>
+</details>
+
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (GPT 5.6 Sol.)</summary>
+
+Having reached the point of saying “What is gained by speaking about this?”, the Āḻvār has no desire to add another argumentative pāsuram. He therefore stops after eight substantive verses and gives the concluding phala-śruti, showing the path by which others too may cease to be “mad” in the worldly sense.
+
+**Tamil Mūlam**
+
+அங்கையாழி அரங்கன் அடியிணை  
+தங்கு சிந்தைத் தனிப்பெரும் பித்தனாய்  
+கொங்கர் கோன் குலசேகரன் சொன்ன சொல் இங்கு வல்லவர்க்கு ஏதமொன்றில்லையே.
+
+**IAST Transliteration**
+
+aṅkaiyāḻi araṅkaṉ aṭiyiṇai  
+taṅku cintait taṉipperum pittaṉāy  
+koṅkar kōṉ kulacēkaraṉ coṉṉa col iṅku vallavarkku ētamoṉṟillaiyē.
+
+**English Translation of the Pāsuram**
+
+For those who master here these words spoken by Kulacēkara, king of the Koṅgu/Cēra people — who became the unique, great madman separated from the world, with his mind abiding at the twin feet of Raṅgan who bears the discus in his beautiful hand — there will be no defect whatsoever in this world.
+
+**English Translation of the Commentary**
+
+The established reading is “having become mad” (*pittaṉāy*), and it is syntactically joined to “spoke”: “Kulacēkara, having become such a madman, spoke these words.” Some read *pittaṉām*. His madness is “unique” because it separates him from ordinary worldly people, and “great” because it cannot be removed or destroyed. The mind that has permanently settled at Raṅgan’s twin feet is precisely the cure for all the defects described in this Tirumoḻi. Those who learn these verses will therefore be free of fault. (9)
+
+**Colophon**
+
+The sacred feet of the Āḻvārs, Emperumāṉār, and Deśika are our refuge. Thus ends the commentary in *Prabandha-rakṣā* on Perumāḷ Tirumoḻi 3, “Meyyil.”
+
+---
+# Fourth Tirumoḻi — “Ūṉēṟu Celvattu”: Longing for Any Birth on Tiruvēṅkaṭam
+
+The Āḻvār had said, “In all seven births I shall remain mad for my Lord.” One may object: “Can such divine madness persist in every possible birth? If one is born again, must one not, to some extent, fall into experiences belonging to *prakṛti*? And is it certain that every birth will be as a great emperor or an exalted Brāhmaṇa? One might be born as an animal, as a human being who performs service for others, or even as a plant.”
+
+The red-eyed Lord who has enabled the Āḻvār to withdraw from worldly people will ensure that in whatever birth he takes, that divine madness suffers no diminution. Wishing to make those who possess supreme devotion to him comparable to the liberated, the Lord brought into this *līlā-vibhūti* his own non-material sporting mountain (*aprākṛta-krīḍāśaila*) from Paramapada, so that he might sport here with his devotees. He caused it to shine here under the name Vēṅkaṭa and made it a place that destroys all the karmas of devotees. Just as in Paramapada, he removes all obstacles to the experience of himself and permits no contraction of knowledge. Thus, by his grace, beings are born there even in animal and plant forms while inwardly enjoying him like liberated souls.
+
+That ocean of supreme compassion, Kṛṣṇa, will bestow such grace upon me also; therefore I shall be born there. It is precisely to protect those who have become mad for him that he brought this immense, non-material mountain here. Those born there do not lose their inward vision. So there is no need to ask, “What if, among divine, animal, human, and plant births, you obtain not the exalted divine birth but one of the lower kinds?” I shall gladly be born on Tiruvēṅkaṭam as an animal, as a human servant, or as a plant. Indeed, I positively desire those births. The Āḻvār now declares them one after another.
 </details>
 </details>
 

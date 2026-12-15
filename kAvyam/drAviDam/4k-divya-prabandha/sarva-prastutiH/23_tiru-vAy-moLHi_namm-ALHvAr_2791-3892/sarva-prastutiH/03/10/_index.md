@@ -101,4 +101,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**English translation of the decade introduction**
+
+In the tenth Tiruvāymoḻi, unlike worldly people who are unworthy objects of praise, the Āḻvār has gained the ability to spend his time remembering the Lord’s divine incarnations, divine qualities, and manifold deeds undertaken for the protection of the universe. He reflects, “What further object could I possibly desire beyond this?” Recognizing that his faculties are now fit to be devoted to the Lord and that he has thereby reached fulfillment, he rejoices exceedingly.
+</details>
 </details>

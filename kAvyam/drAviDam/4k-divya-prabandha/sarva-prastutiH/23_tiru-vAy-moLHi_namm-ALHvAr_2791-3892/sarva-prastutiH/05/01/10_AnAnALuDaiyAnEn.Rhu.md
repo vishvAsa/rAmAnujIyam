@@ -287,4 +287,9 @@ See nampiLLai‘s vyAkyAnam.
 - *kAr vaNNanE* – He appears like a laden cloud which is ready to rain. He does not appear like an empty cloud which already had shed the rain.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆனான் ஆளுடையானென்றஃதே கொண்டுகந்து வந்து, தானே யின்னருள் செய்தென்னை முற்றவும் தானானான், மீனா யாமையுமாய் நரசிங்கமுமாய்க் குறளாய், கானாரேனமுமாய்க் கற்கியாமின்னம் கார்வண்ணனே. Verse. “He has become [mine]; he has [me for his] possessor [servant]” — taking that alone [that mere fact], rejoicing, he came, and himself, of his own accord, showing sweet grace, made me wholly his [own]. Becoming the Fish, and the Tortoise, and the Man-Lion, and the Dwarf, and the forest-ranging Boar, [and] the Kalki yet to come — [such is] the cloud-hued one! Commentary. (ஆனானாளுடையானென்று) Taking only this much — that he had contemplated (anusandhāna) the union which he [himself] wrought with me — rejoicing, he came, and himself, of his own accord, showing sweet grace, united with me in such wise that [I,] who before this had never united with him at all, could not [now] be seen as [in any way] apart [from him]; and he showed me, as objects of my enjoyment (bhogya), all the divine descents (sarva-divyāvatāra) that he had made before this. Therefore, as for all these sacred descents that he made before — and the further [ones] he must [yet] make for my sake, out of his yearning (abhiniveśa) toward me — is there any end [to them]? — so he says.
+</details>
 </details>

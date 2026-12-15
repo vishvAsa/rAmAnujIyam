@@ -259,4 +259,9 @@ See nampiLLai‘s vyAkyAnam.
 - *vem sudaril thAn adumE* – Explained as burning more than hot fire as well as burning like hot fire. The favourable aspect \[cool breeze\] appears different during separation, like the difference between ordinary fire and hellish fire.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+தெய்வங்காள்! என் செய்கேன்? ஓரிரவேழ் ஊழியாய், மெய் வந்து நின்றெனதாவி மெலிவிக்கும் கைவந்த சக்கரத்தென் கண்ணனும் வாரானால், தை வந்த தண்தென்றல் வெஞ்சுடரில் தானடுமே. Verse. O [you] gods! What shall I do? One [single] night, become seven aeons, comes truly and stands [here] and makes my life waste away. My Kaṇṇaṉ of the discus that fits [his] hand comes not — [and] the cool south wind that has come [in the month of] Tai scorches [me] worse than fierce fire-rays! Commentary. (தெய்வங்காள்) One [single] night, become seven aeons (ūḻi), comes and makes my life waste away. My Kaṇṇaṉ of the discus that stands in [his] hand — [ready to] smite (poru) wherever [he] intends — does not come. The south wind, utterly cool (atiśītaḷa) in the winter season (hemanta-kāla), scorches [me] worse than fierce firerays. O [you] gods, what shall I do? — so she says.
+</details>
 </details>

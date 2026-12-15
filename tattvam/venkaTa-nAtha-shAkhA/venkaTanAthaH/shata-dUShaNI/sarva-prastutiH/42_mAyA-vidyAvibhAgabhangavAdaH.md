@@ -62,3 +62,59 @@ title = "42 मायाऽविद्याविभागभङ्गवा�
 वत्सकुलजलधिकौस्तुभनृसिंह गुरुसुतेन सिम्हदेवेन कृतायां शतदूषणीटीकायां द्विचत्वारिंशोवादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 42 — Refutation of the Division Between Māyā and Avidyā (*Māyāvidyāvibhāgabhaṅgavādaḥ*)**
+
+**Close translation from the supplied Sanskrit**
+
+> य एको दुर्लङ्घ्यत्रिगुणनिजमायानिगलितैर्विचित्रैः क्षेत्रज्ञैर्विहरति सोजासहचरः ।
+> जगत्सर्गक्षेमक्षपणपरिकर्मीणमहिमा दयालुर्देवोऽसौ तुरगवदनस्तारयतु नः ॥
+
+May that merciful Horse-faced Lord, the companion of Lakṣmī, who alone engages with the manifold selves bound by the difficult-to-transcend fetters of His own three-guṇa *māyā*, and whose power is capable of the creation, preservation, and dissolution of the universe, convey us across [saṃsāra].
+
+**The proposal.** To those who try to save Brahman from defect by calling the ignorance ascribed to Brahman *māyā*, we ask: what is the difference between *māyā* and *avidyā*? They reply that *māyā* causes confusion in others, whereas *avidyā* causes confusion in oneself. But does Brahman deceive others without apprehending them, or while apprehending them? Not without apprehending them. A magician does not intentionally confuse people whom he never apprehends; the word “magician” designates a person possessing the purpose of deceiving others. Otherwise jewels, mantras, and herbs that bring about delusion would themselves have to be called magicians.
+
+If Brahman does apprehend the others, by what means does He apprehend them? Is this apprehension intrinsic to Him, occasioned by ignorance, or occasioned by that very *māyā*? Not intrinsically, for an object apprehended through faultless awareness would acquire truth, and natural knowership would have to be admitted in Brahman. Not through ignorance: that simply restores the doctrine of ignorance belonging to Brahman; moreover, once ignorance explains everything, a separate *māyā* is unnecessary. Not through *māyā*, because *māyā*, on the definition offered, is an instrument for deluding those **already apprehended**, not for producing their initial apprehension. To say that it performs both functions still makes it *avidyā* insofar as it causes the apprehension of unreal others.
+
+**A more refined distinction.** The opponent now defines *avidyā* as the cause of an erroneous appearance, as in the appearance of silver in mother-of-pearl. *Māyā*, by contrast, supposedly reveals all things distinct from Brahman **as unreal**, without misleading Brahman about them. One who understands shell-silver to be unreal is not thereby ignorant; otherwise every correcting cognition would be caused by ignorance. Similarly, an omniscient Lord can know the illusions of individual souls along with the objects appearing within those illusions without Himself being deluded. Were the Lord wholly unaware of their errors, He would fail to be omniscient and would not undertake to remove the delusion of those who seek refuge in Him. Therefore, says the opponent, Brahman's awareness of unreal objects as unreal does not make His *māyā* a form of ignorance.
+
+**Reply: the alleged “others” must still be explained.** Does Brahman know things distinct from Himself to be unreal because **His own** error produces them, or because **someone else's** error produces them, or merely under some third description? In the first case the unwanted ignorance in Brahman is plain. In the second, the recognition of the *others* as beings whose errors produce those objects must itself be explained. Positing another observer of those observers leads to regress. Nor can one say that, when someone apprehends “the son of a barren woman imagined by an illusion,” the only delusion involved belongs to that impossible son and none belongs to the person apprehending him. A merely verbal label does not establish the imagined subject required to account for the experience. In the third case, without determining that the other beings are products of error, Brahman cannot determine them to be *unreal* in the intended sense. Here unreality is not simple nonexistence; it is an appearance occupying the same alleged locus as its own absolute absence.
+
+Furthermore, if Brahman already knows the prospective victims to be unreal, He cannot coherently desire to deceive them. A magician does not perform tricks for reflections, painted men, or sons of barren women. Such behaviour would undermine his sanity. As the cited verse says:
+
+> अचेतनेषु मायावी मायामोचक एव वा ।
+> उभावुन्मत्तपदवीमश्नुवाते मनीषिणाम् ॥
+
+“A maker of illusion toward unconscious things, and even a dispeller of illusion for such things, are both regarded by the intelligent as belonging to the class of madmen.” The same objection would attach to Brahman deliberately directing *māyā* toward others known to be merely unreal; that amounts to ignorance in Brahman after all.
+
+**A new definition through what is advantageous.** The opponent says that, although the prospective subjects must be apprehended, and apprehension of unreal beings requires a defect, the so-called *māyā* is not *avidyā*. Avidyā is a cause of apprehending unreality as something **undesirable**; Brahman's *māyā* reveals its objects to Him as advantageous, like the enjoyable playthings of a dream. This is also unsuccessful. A condition wholly conducive to a good cannot be called a *defect* in the relevant sense. Once it is called a defect, its connection with some unwanted result must be acknowledged; otherwise every cause contributing to any outcome would be either indiscriminately a virtue or indiscriminately a fault, abolishing the distinction.
+
+The opponent objects that “defect” merely means an adventitious rather than natural feature, as with an optical condition that causes double vision. Yet even the defect behind double vision is called a defect by reference to some unwanted consequence. If every adventitious aid to seeing were a fault, eye ointment used to reveal a hidden treasure would be a fault as well. Besides, why would rational people labour to cure double vision if the condition contained no undesirable element?
+
+**Could māyā instead be an excellence of Brahman?** The opponent therefore proposes that *māyā* is not a defect at all but a virtue serving His purposes. Is it something that ought to be eliminated? If so, is that elimination willed by Brahman or caused by something else? If Brahman wills its removal, it cannot be wholly advantageous, for one does not seek to remove what contains no undesirable aspect. It cannot be eliminated by other beings, whose knowledge and power are bounded and who are themselves under Brahman's spell; they could hardly deprive the omniscient, immeasurably powerful Lord of a world-producing capacity that brings Him boundless benefit. Nor can it suddenly disappear without a cause: that would make its termination inexplicable and expose it to the charge of momentariness; with no difference in conditions it might just as well have disappeared earlier. Consequently it remains perpetually associated with Brahman's own nature.
+
+Suppose the opponent accepts that *māyā* is eternal. Is this eternally associated *māyā* ultimately real like Brahman, or unreal? If real, it is a second reality, contrary to the nondualist interpretation of scripture. To make it simply part of Brahman's essence avoids the verbal difficulty only by abolishing the distinction between Brahman and *māyā*: a Brahman described as pure, self-only consciousness can no longer have an independent power to see and deceive others. If seeing others is also intrinsic to Brahman, the position of the advocates of a qualified Brahman has been conceded.
+
+If *māyā* is unreal and nevertheless eternal, by what means can its unreality be established? An appearance never sublated cannot simply be pronounced false. Nor does the example of the double-moon perception help: the opponent's account of the continuance of an appearance after its sublation has already been challenged. If even an eternal, unabrogated feature is declared unreal, how will the traditional saying that what is indestructible is real be interpreted? And how will Brahman's own claim to reality be defended, once the division between a genuine and an invalid means of knowledge has been loosened?
+
+**Does Brahman see māyā as real or unreal?** If as real, ignorance is again attributed to Brahman. If as unreal, why would Brahman wish to play with it and be absorbed in the play it produces? A thoughtful person who apprehends the playthings, the game, and their very appearance as false cannot be supposed to take delight in that game on that basis alone. One might object that children or deranged persons amuse themselves with reflections. But in those cases the reality of the things or their appearances is not apprehended as false in the way proposed. If Brahman is made like an ignorant child, He becomes unreliable, unable to guide others out of delusion, and unworthy of the seeker of release. Scriptural illustrations of the deity “playing like a child” do not imply likeness in every respect, any more than they establish literal childhood.
+
+There is a final difficulty: if the jīva and Brahman are ultimately one, ignorance in the jīva is ignorance in Brahman too. But if they are really different, the promised release through knowledge of their absolute identity cannot be maintained. Hence the distinction between *māyā* and *avidyā* can consistently save Brahman from ignorance only in a system that admits: *māyā* is a real power; the blessed Lord is not deluded; the real selves who may be deluded are distinct from Him; and He sees their actual condition correctly. It cannot do this for a theory in which only one undifferentiated consciousness is ultimately real.
+
+> इति शतदूषण्यां मायाविद्याविभागभङ्गवादः द्विचत्वारिंशः ॥४२॥
+
+Thus ends the forty-second debate, refuting the proposed division between *māyā* and *avidyā*.
+
+**Explanation in simpler terms**
+
+The doctrine under challenge says that God has a power that deludes **other people**, without Himself being ignorant. Deśika asks whether these other people really exist. If they are unreal, what is God trying to accomplish by deceiving unreal beings? If they are real, the strict claim that there is only Brahman has been surrendered. He further asks whether the divine power is harmful, useful, real, unreal, temporary, or eternal. Every option has consequences, and merely calling the same power *māyā* rather than *avidyā* does not remove them. The Śrīvaiṣṇava alternative retains a real divine power, real individual selves, and the Lord's undiminished knowledge.
+
+---
+
+---
+</details>
+
+</details>

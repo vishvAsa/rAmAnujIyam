@@ -411,4 +411,24 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam
 jIyar thiruvadigaLE charaNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+These ten of the flawless thousand that Śaṭhakōpan uttered of Mādhava, with no evil or blemish — those able to recite them will not be [re]born. · phala-śruti · (Mādhavan pāl) In such a way that no harm comes to himself who sings the verses, nor to our Lord who is sung of, nor to the verses themselves — those able to recite these ten of the thousand that Śaṭhakōpan uttered of Mādhava will not enter saṃsāra, which is the very obstacle  to  union  with  the  Lord (bhagavat-saṃśleṣa-virodhi), he says. Śrī: The sacred feet of the Āzhwār are our refuge. The sacred feet of Thirukurugai Pirān Piḷḷān are our refuge.
+
+Thiruvāimozhi 1.7 — “Piravith Thuyarara” The worship of the easily-worshipped Lord is itself joy The Āzhwār graciously tells that the worship of our Lord, who is easily worshipped (svārādha), is itself of the nature of joy (sukha).
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+These ten in the thousand flawless verses which Śaṭhakōpan uttered without fault or arrogance about Mādhava: those capable of reciting them shall not be born again.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The concluding verse declares the fruit obtained by learning this *Tiruvāymoḻi*.
+
+**Vyākhyāna:** The thousand are free of any fault attaching to the poet, the one who receives the poem, or the poetry itself. The present decade is free both from the error (*tītu*) of thinking merely of the exaltation of the Lord as Śrī's Consort and from the humiliation (*avam*) of dwelling upon the worshipper's lowliness in a manner that prevents worship. Those who can study it will not again be born in *saṃsāra*, the dam obstructing the progress of *bhakti-yoga*. “Ētam” means a fault. Some say “tītu,” “avam,” and “ētam” each designate respectively the three kinds of defect—those belonging to poet, recipient, and poem.
+</details>
 </details>

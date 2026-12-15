@@ -314,4 +314,22 @@ Who is the person who makes himself available in such mortal forms?
   - easily approachable – he is like the banks of a river where we can step in and immerse.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஓவாத் துயர்ப் பிறவி யுட்பட மற்றெவ்வெவையும், மூவாத் தனிமுதலாய் மூவுலகும் காவலோன், மாவாகி யாமையாய் மீனாகி மானிடமாம், தேவாதி தேவபெருமா னென் தீர்த்தனே. Verse. Being the unaging sole first cause of everything else besides — including the grief-laden, ceaseless birth — the guardian of the three worlds; becoming Horse, Tortoise, Fish, and Man; the great Lord, God of gods, my purifier. Commentary. (ஓவா) This expounds the phrase “He is joined [to all].” Because he is the setter-in-motion of the wheel of transmigration (saṃsāra-cakra-pravartaka); because he is the cause of the gods Brahmā, Īśāna (Rudra), and the rest, and the Master of the never-wearying immortals; because he is the adversary of all faults (aśeṣa-doṣapratyanīka); and because, carrying on the activities proper to gods, men, and the rest (deva-manuṣyādi-vyāpāra), he is the protector of the whole world — He is the Lord of all — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He is the unfailing first cause and guardian of the three worlds, of incessant sorrowful birth and everything besides. Appearing as horse, tortoise, fish and human, He is the Lord, God of gods, my holy Purifier.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The Lord appears in forms such as Hayagrīva to protect all the worlds He has created. The verse develops the claim in the opening verse that He becomes of every class of being.
+
+**Vyākhyāna:** “Sorrowful birth without end”: He does not disregard anything, not even birth that continually produces pain, or abandon the world as useless; He is the sustaining cause of all things. “God of gods”: He is the primordial Lord even of Brahmā and other gods, the Master of the tireless immortals. “My Purifier” (*tīrttaṉ*): He has removed from me the disposition to seek any other end than Himself.
+</details>
 </details>

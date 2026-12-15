@@ -355,4 +355,22 @@ See nampiLLai‘s vyAkyAnam.
 - *nenjam kOtpattAyE* – You also lost your heart! Not just bodily suffering – you are suffering in your heart too!
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வாயுந் திரையுகளும் கானல் மடநாராய், ஆயும் அமருலகும் துஞ்சிலும் நீ துஞ்சாயால், நோயும் பயலைமையும் மீதூர வெம்மே போல், நீயும் திருமாலால் நெஞ்சம் கோட்பட்டாயே. Verse. O tender crane that dwells in the grove by the backwater where the waves break and leap! Though your mothers, who never sleep, and the world of the gods, which by its very nature never sleeps, should sleep — you do not sleep. Therefore, like me over whom the affliction and the pallor of longing surge, have not you too had your heart carried off by Tirumāl? Commentary. (வாயும்) O tender crane that abides in the backwater where the waves break and leap! Though your mothers and companions, who do not sleep even when you sleep, and the world of the gods (devaloka), which by its very nature does not sleep, should sleep, you do not sleep. Therefore — have not you too, like me who am overwhelmed by the affliction and pallor of separation (viraha-vyasana-vaivarṇya), come to long for the Lord? — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O gentle heron of the shore where the waves break against the mouth of the waters! Even if my mother and the world of the sleepless immortals should sleep, you do not sleep. As with us, who are overwhelmed by love's sickness and pallor, has Tirumāl stolen away your heart too?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Seeing a heron intently concentrating on its food, the heroine supposes that its mind too has been carried off by the Lord, as hers has, and asks in grief, “Alas! Has this happened to you as well?”
+
+**Vyākhyāna:** “O heron of the shore where waves break”: O heron dwelling on the littoral, suffering and bearing the battering of the waves as they come up over your head! Even if my mother, who keeps vigil on account of my distress, and even the heavenly world, whose nature is never to sleep, could sleep, you do not. “Sickness and pallor”: Like us, overcome by the anguish of separation and the change of complexion caused by it, have you too been robbed of your heart by the Bridegroom of the lotus-born Lady, the One called “the husband of the flower-born maiden” (1.10.4)?
+</details>
 </details>

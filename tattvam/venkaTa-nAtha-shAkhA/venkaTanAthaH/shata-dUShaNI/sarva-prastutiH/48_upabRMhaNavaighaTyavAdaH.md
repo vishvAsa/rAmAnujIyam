@@ -50,3 +50,66 @@ title = "48 उपबृंहणवैघट््यवादः"
 वत्सकुलजलधिकौस्तुभनृसिंहगुरुसुतेन सिंहदेवेन कृतायां शतदूषणी टीकायाम् अष्टचत्वारिंशो वादस्समाप्तः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Vāda 48 — The Incoherence of the Alleged Scriptural Elucidation (*Upabṛṃhaṇa-vaighaṭya-vāda*)**
+
+**Close translation from the supplied Sanskrit**
+
+> गुणविभूतिविशेषविचित्रितं निगमसीमनि यत्समधीमहे ।
+> स्मृतिपुराणशतैरुपबृंहितं तदिदमस्तु सदा हृदयेषु नः ॥
+
+“May that which we contemplate at the culmination of the Vedas, wonderfully varied by its particular auspicious qualities and manifestations, and elucidated by hundreds of Smṛtis and Purāṇas, always abide in our hearts.”
+
+**The position being examined.** It is maintained that the identity of the self and Brahman—which is pure consciousness and devoid of all qualifications—is established by the end of the Veda, and that the Smṛtis, Purāṇas, and related works *elucidate* or *supplement* (*upabṛṃhayanti*) this meaning. The authors of the *Śrībhāṣya* have already demonstrated, by considering each passage's context and related indications, the actual meaning of those texts. Here something is said about the general principle.
+
+Since we have shown that words as such cannot convey an absolutely qualificationless entity, how much less could particular forms of words convey it! Since we have also determined that the entire assembly of the Upaniṣadic texts has qualified Brahman as its object, how could we accept that their elucidating works expound a qualificationless Brahman? But suppose that you continue to regard the Veda as teaching what lacks every qualification. **What does it mean for another work to elucidate that teaching?** Is the elucidation merely a repetition of what was said? Is it making that teaching manifest or more explicit? Is it describing some further object not stated in the source? Or is it something else?
+
+**It is not mere repetition.** Something which only repeats what has been stated is not normally called an elucidation; moreover, it would accomplish nothing. You may say that the purpose is to establish or strengthen something already known. That will not do. Once the Veda's reliability and the correct interpretation of its sentence have been investigated, a mere repetition offers no additional certainty. And if you do not trust the Veda itself, how could you trust humanly composed texts, in which defects such as error and inadvertence are possible? You cannot simply adopt an explicitly Buddhist position and infer the authority of those texts from their agreement with your view. Nor can the authority of an elucidation be made dependent on a *further* elucidation, for that entails an infinite regress. If you say that it needs no further elucidation, then on your own reasoning it too should attract the very distrust you directed toward the Veda. If you propose that the two attain credibility by mutually agreeing, that is no improvement. A stream of convictions produced by repeatedly attending to the **same** Vedic sentence can equally agree with itself; on your account this would have to provide the additional justification you seek, and the principle would prove far too much.
+
+**Nor can the supposed elucidation be the manifestation of something previously obscure.** On the qualificationless theory there is no room for that process. Whatever qualificationless thing is heard has already been manifested by the Veda itself. If something *additional* is made apparent, qualification must inevitably enter, so the elucidation and what it elucidates no longer correspond. Even if the additional features are declared unreal, how can a text that communicates unreality elucidate a text that communicates reality? Perhaps you mean that the Smṛti makes apparent the Brahman's very nature already understood by one person but not another. That too fails, since the Smṛti would not then be an auxiliary of the Veda as such. If you say that it makes a person receptive to the Veda and thereby assists it, ask whether the Veda's result has already been obtained. If it has, why is receptivity still needed? If it has not, on what grounds would the alleged auxiliary already be capable of making the person receptive?
+
+**Nor is the description of a wholly further object an elucidation.** Otherwise Vedic portions dealing with mutually distinct subjects would, merely on that ground, have to count as mutual elucidations. The fourth possibility also fails. We have eliminated both complete difference of subject and identity of subject without any increment of information. We have also eliminated an additional content which, in relation to the original, would oppose true knowledge to false knowledge. Thus the only remaining possibility is an *incomplete* or *lesser* communication. But here also the claimed status of elucidation does not arise. Insofar as the source already states something, the other text is unnecessary; insofar as it has not stated something, the absence of that statement cannot itself constitute elucidation.
+
+Furthermore, if the additional content communicated by the Veda is true, then Brahman must be qualified. If it is false, the result is that the Veda communicates nonreality, whereas the human composition does not—a reversal of the position you ought to defend. Nor may you escape by saying, “Let there be no such elucidation.” The various discussions of the *Śārīraka* [Brahmasūtras and their interpretation] repeatedly cite concordant Smṛti passages. Otherwise you would also be obliged to discard supporting rational arguments (*anugrāhaka-tarka*). Abandoning those conflicts with authoritative statements of seers concerning the teaching of dharma.
+
+**Our own position incurs no such difficulty.** The Veda itself reveals Brahman as possessing infinite qualities and manifestations; the elucidating texts can make Brahman more distinct by communicating many further qualities and manifestations not previously apprehended by the individual reader. These are not necessarily “non-Vedic” just because a reader has not encountered them. The vast tree of the Veda has innumerable branches, scattered in different directions, and such a point may lie concealed in some one of its recesses. People who have heard only a small part of that tree, and who are not yogins, cannot ascertain everything it contains. It is therefore intelligible that accomplished yogins should compose texts elucidating it for their benefit.
+
+Indeed, how many important conclusions are there—even about branches of the Veda still recited—which are initially unapprehended or doubtful and become determinate only through an elucidating text? If this never occurred, whence would the differences of opinion among disputants about Vedic meaning arise? Nor does disagreement between various works claiming to elucidate the Veda make certainty impossible. We distinguish among them by whether they contradict the text that they profess to elucidate. **This is why**, in the Smṛti-adhikaraṇa of the *Śārīraka*, the teaching attributed to Kapila and others is set aside. Where Smṛtis such as Manu's do not conflict with the underlying Vedic revelation, an opposed Smṛti such as Kapila's lacks authority: it can neither elucidate the Veda nor displace the Veda's teaching.
+
+Consequently, we do not accept an elucidation of the Veda drawn from Purāṇas classified as *tāmasa*, *rājasa*, or mixed, when such a procedure rests on ignorance of the distinctions among the Purāṇas. The *Matsya Purāṇa* is quoted, with its discussion beginning “the greatness of Agni and Śiva,” and culminating in the following lines:
+
+> सात्त्विकेष्वथ कल्पेषु माहात्म्यमधिकं हरेः ।
+> तेष्वेव योगसंसिद्धा गमिष्यन्ति परां गतिम् ॥
+
+“In the sāttvika kalpas, Hari's greatness is pre-eminent; it is in these that those who have attained perfection in yoga will reach the highest goal.” **Quotation note:** the supplied text cites the preceding portion only by its opening words; the omitted portion has not been invented here.
+
+The *Śrībhāṣya* itself has indicated the entire matter in substance in this definition:
+
+> उपबृंहणं नाम विदितसकलवेदतदर्थानां स्वयोगमहिमसाक्षात्कृतवेदतत्त्वार्थानां वाक्यैः स्वावगतवेदवाक्यार्थव्यक्तीकरणम्, सकलशाखानुगतस्य वाक्यार्थस्याल्पभागश्रवणदुरवगमत्वेन तेन विना निश्चयायोगादुपबृंहणं हि कार्यमेव ।
+
+“*Elucidation* is the making explicit of the meaning of Vedic sentences as understood by persons who know the entire Veda and its meaning, and who have directly realized the true subject matter of the Veda through the greatness of their yoga. Since the meaning permeating all the branches is difficult to ascertain from hearing only a small portion, and certainty without such elucidation is not possible, elucidation must indeed be undertaken.”
+
+Thus, if elucidation is generally impossible on the hypothesis of a qualificationless reality, while the meaning of a Veda left without elucidation cannot be securely determined, the doctrine that the Veda teaches the qualificationless is itself destructive of the Veda. Tradition also records:
+
+> इतिहासपुराणाभ्यां वेदं समुपबृहंयेत् ।
+> बिभेत्यल्पश्रुताद्वेदो मामयं प्रतरिष्यति ॥
+
+“One should elucidate the Veda by means of Itihāsa and Purāṇa. The Veda fears a person of little learning, thinking, ‘This person may misunderstand me.’”
+
+> ॥ इति शतदूषण्याम् उपबृंहणवैघट््यवादः अष्टचत्वारिंशः ॥
+
+“Thus ends the forty-eighth debate, concerning the incoherence of the proposed elucidation.”
+
+**Explanation of the vāda**
+
+The opponent says the Upaniṣads teach a completely attribute-free Brahman, and that Purāṇas and Smṛtis explain this truth. Deśika asks what an *explanation* could add to a truth held to exclude every feature. Repeating exactly the same proposition adds nothing; introducing qualities contradicts the premise; introducing fictional qualities does not clarify reality; and introducing a disconnected object is not elucidation. His positive theory depends upon a different starting point: Brahman actually has innumerable qualities, so further scriptural and traditional statements can communicate aspects not yet understood. An important second point is that not every later text becomes equally authoritative by claiming agreement: purported elaborations must be evaluated for fidelity to the Vedic teaching they explain. His use of a traditional hierarchy of Purāṇas is part of his argument, not an independently established modern textual classification.
+
+---
+
+---
+</details>
+
+</details>

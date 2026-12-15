@@ -20,6 +20,11 @@ title = "१७ शास्त्रीय-नियमनाधिकारः
 (17) El capítulo sobre las ordenanzas impuestas por los Śāstras.Página 227
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+१७. शास्त्रीयनियमनाधिकारः (शास्त्रों द्वारा विहित नियमों का अधिकार)
+</details>
+
 <details><summary>मूलम्</summary>
 
 १७ शास्त्रीय-नियमनाधिकारः
@@ -221,6 +226,29 @@ title = "१७ शास्त्रीय-नियमनाधिकारः
 आज्ञारूप कैङ्कर्यम् आवच्यगमाग विरुन्दाल्दाऩे कैङ्कर्य रूपमागच् चॆय्य वेण्डुम्.  
 उलगिल् ऎल्लोरुम् नित्य कर्मानुष्टानम् सॆय्वदु काम्य उपायत्तिल् अदिगारम् पॆऱुवदऱ्काग.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Chapter Seventeen: Regulation by Scripture (*Śāstrīya-niyamanādhikāra*)**
+
+**Invocation:**
+
+श्रीः । श्रीनिवासाय नमः । श्रीमते रामानुजाय नमः । श्रीमते निगमान्तमहादेशिकाय नमः ॥
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**सप्तदशाधिकारः—शास्त्रीयनियमनाधिकारः**
+
+**मङ्गलाचरण—**
+
+श्रीः । श्रीनिवासाय नमः । श्रीमते रामानुजाय नमः । श्रीमते निगमान्तमहादेशिकाय नमः ॥
+
+पूर्वाधिकार के अन्त में बताया गया कि कृतकृत्य प्रपन्न को भी वेदशास्त्र द्वारा नियत आचरण की मर्यादा रखनी चाहिए। किन्तु शङ्का है: जिसने शरणागति से उपाय सिद्ध कर लिया और फलाभिलाषा नहीं रखी, उसे नित्य-नैमित्तिक कर्मों की क्या आवश्यकता? वह मुक्त के समान कहा गया है। मुक्तों को वर्णाश्रमधर्म के बन्धन नहीं; वे भगवान् की इच्छा समझकर स्वेच्छा से सेवा करते हैं। प्रपन्न भी ऐसा क्यों न करे? सम्भव है नित्यकर्म सम्बन्धी विधि केवल अप्रपन्नों के लिए हो। फिर श्रीरामानुज के चरमोपदेश में श्रीभाष्यप्रवचन आदि का उल्लेख मिलता है; नित्यनैमित्तिक की पृथक् गणना नहीं। क्या उनका पालन इच्छाधीन है? श्री यामुनाचार्य का प्रीतिपूर्वक कर्म करने का उपदेश भी क्या इसी का द्योतक है?
+
+इस अधिकार में इन सबका समाधान है। मुक्तिसाधन की अपेक्षा समाप्त होने पर भी देहधारी प्रपन्न की शास्त्रवश्यता समाप्त नहीं होती। विधिविहित आचार का त्याग अपने और दूसरों के लिए अनेक अनर्थों का कारण है। “सर्वधर्मान् परित्यज्य” का अर्थ सम्पूर्ण विहित कर्म छोड़ देना नहीं। आरम्भिक श्लोक में यही सिद्धान्त है—[मुद्रित लिप्यन्तरण में विकृति होने से कतिपय पद सम्भावित रूप में पुनर्निर्मित हैं।]
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
@@ -267,6 +295,11 @@ Dado que (a diferencia del mukta) **no puede leer** la mente del Señor directam
 y dado que el camino ha **sido ordenado** para nosotros por el **mandato** del Señor omnipotente
 y desde que, al **alejarse** de ese camino,  
 Inmediatamente **traerá**, sobre sí mismo y en otros, males de varios tipos.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+मुकुन्द पर अपनी रक्षा का दायित्व रखकर, और संसार से मुक्त हुए जनों के समान निष्पाप होकर, प्रपन्न अपने बन्धन से मुक्ति-पर्यन्त शास्त्रों में विहित मार्ग पर चलता है—क्योंकि, मुक्त के विपरीत, वह भगवान् के मन को साक्षात् नहीं पढ़ सकता, और क्योंकि यह मार्ग हमारे लिए सर्वशक्तिमान् भगवान् की आज्ञा द्वारा विहित है, और क्योंकि उस मार्ग से भटककर वह तत्काल अपने ऊपर तथा अन्यों के ऊपर नाना प्रकार के अनिष्ट ले आएगा।
 </details>
 
 <details><summary>मूलम् (सं॰प॰)</summary>
@@ -396,6 +429,65 @@ La Prapanna **debería tener** el Śāstra para su guía:
 मुक्तवत् ऎऩ्बदु इवऩुक्कु प्रारब्धभंग इरुन्दालुम् अनेकमागक् कर्मम् कऴिन्ददाल् उळ्ळ मुक्त साम्यत्तैच् चॊल्लुगिऱदु.  
 मुक्तवत् ऎऩ्बदै स्वयमविधित ऎऩ्ऱविडत्तिल् अन्वयित्ताल्, मुक्तऩ् ताऩागवे तऩ् धर्मबूद
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The previous chapter concluded by insisting that a surrendered person must remain within the order established by the Veda. Yet questions arise. A person who has accomplished surrender no longer needs to perform rites in order to earn a particular spiritual fruit. Why should he continue obligatory daily and occasional rites? He is compared to one already liberated. The liberated are not subject to the social and ritual duties that govern embodied persons; they serve the Lord directly in accordance with His wish. May not the surrendered person act equally freely? Perhaps the commands to perform daily observances are addressed only to persons who have not surrendered. Moreover, among the final instructions of Rāmānuja to his disciples, the propagation of the *Śrībhāṣya* is spoken of, but daily and occasional rites are not separately enumerated. Might these therefore be optional? And does not Yāmuna's language of performing acts out of love imply that their performance arises from devotion, not binding injunction?
+
+The chapter answers all these doubts. Even the accomplished surrendered person remains subject to scripture while embodied. Abandoning the prescribed order produces several forms of harm, both for himself and for others, even though his own ultimate salvation is no longer something to be produced by those actions. It is particularly important not to interpret “abandon all dharmas” as a licence to throw away every prescribed action. The opening verse [partly restored from the corrupted transcription] expresses the matter:
+
+मुकुन्दे निक्षिप्य स्वभरमनघो मुक्तवदसौ
+स्वतन्त्राज्ञासिद्धां स्वयमविदितस्वामिहृदयः ।
+परित्यागे सद्यः स्वपरविविधानर्थजननाद्
+अलङ्घ्यामामोक्षादनुसरति शास्त्रीयसरणिम् ॥
+
+*Having placed his own burden upon Mukunda, this faultless man is like one liberated. Yet, unlike the liberated, he does not know the Lord's mind by himself. He therefore follows until liberation the inviolable path of scripture, founded on the Independent Lord's command, because abandoning it immediately causes many evils for himself and for others.*
+
+<!-- Source PDF pp. 83–84. -->
+
+The verse calls the person *anagha*, without the relevant stain, because, having put the burden of his protection upon the Lord of Śrī, he has been freed from past sins not already bearing fruit and from the adhesion of later involuntary sin. He is like one liberated to the extent that his means has been accomplished and his deliverance is assured. The *Brahmasūtra* passage on the destruction of previous sin and the non-adhesion of subsequent sin upon attainment of knowledge is cited with its Upaniṣadic foundation. This comparison is deliberately two-sided: “like one liberated” describes the security of his spiritual destination, **not** an identical status with respect to everything that the liberated can do or leave undone.
+
+The liberated soul is free from material connexion and, in the manifestation of its own true form, knows the Master's intention directly. The surrendered person, while still living with a body conditioned by earlier karma, does not know that intention by himself. For knowing what is to be done and what avoided, scripture remains his means of knowledge. The *Gītā* teaches that scriptural instruction is the authority in deciding action and non-action. Hence the daily and occasional actions required of him are still to be performed. “Until liberation” signifies the time from surrender through the end of bodily existence and the attainment of the Lord's abode. The relevant duties attach to embodied life, its birth and circumstances; they are not permanent properties of the soul in its liberated condition. The Independent Lord has assigned those duties as His commands, expressed through *śruti* and *smṛti*. Because He is independent, one cannot evade His ordering by pleading that the duties no longer produce the fruit of liberation.
+
+<!-- Source PDF pp. 85–86. -->
+
+The word “inviolable” indicates that the scriptural commands and prohibitions are not open to deliberate transgression. The *Viṣṇudharma* is cited [the first verse is restored from a damaged reading]:
+
+श्रुतिस्मृतिर्ममैवाज्ञा यस्तामुल्लङ्घ्य वर्तते ।
+आज्ञाच्छेदी मम द्रोही मद्भक्तोऽपि न वैष्णवः ॥
+
+*Śruti and smṛti are My command. Whoever acts by overstepping them breaks My command and betrays Me; though he calls himself My devotee, he is no Vaiṣṇava.*
+
+Another text adds that even someone otherwise dear to the Lord ceases to be dear when he violates the order set by the Veda. The consequence of dropping the prescribed observances is not only a distant or hypothetical loss. One produces “many evils for self and others at once.” For oneself, the commentary mentions the harm associated in the scriptures with neglect of obligations—bodily misfortunes are given as examples—and, more centrally, a disturbance of one's proper devotional condition through causing offence to Bhagavān and His devotees. For others, the danger is imitation. The *Gītā* says:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+मुकुन्दे निक्षिप्य स्वभरमनघो मुक्तवदसौ
+स्वतन्त्राज्ञासिद्धां स्वयमविदितस्वामिहृदयः ।
+परित्यागे सद्यः स्वपरविविधानर्थजननाद्
+अलङ्घ्यामामोक्षादनुसरति शास्त्रीयसरणिम् ॥
+
+*मुकुन्द में अपने रक्षण का भार रखकर पापरहित हुआ प्रपन्न मुक्त के समान है। फिर भी वह मुक्त की भाँति अपने आप स्वामी का हृदय नहीं जानता। अतः स्वतन्त्र प्रभु की आज्ञा से सिद्ध, उल्लङ्घन न करनेयोग्य शास्त्रमार्ग को मोक्षप्राप्ति तक मानता है; क्योंकि उसके त्याग से तत्काल उसके और दूसरों के अनेक अनर्थ उत्पन्न होते हैं।*
+
+<!-- मूल पीडीएफ पृष्ठ ८३–८४। -->
+
+जिसने श्रीपति के चरणों में रक्षण का भार समर्पित किया, वह अप्रारब्ध पूर्वपाप तथा अनिच्छाकृत उत्तरपाप के असङ्ग के कारण *अनघ* कहलाता है। उपाय सम्पन्न हो चुका और अन्तिम सद्गति निश्चित है—इसी सीमा में वह *मुक्तवत्* है। पूर्वपाप के क्षय एवं आगे के पाप का अश्लेष बतानेवाला ब्रह्मसूत्र और छान्दोग्यश्रुति का उपदेश यहाँ स्मरण कराया गया है। “मुक्तवत्” का दृष्टान्त दो प्रयोजनों से दिया है: एक ओर मोक्षनिश्चय में साम्य, दूसरी ओर सभी व्यवहारों में साम्य न होना।
+
+मुक्त आत्मा प्रकृतिसम्बन्ध से रहित होकर अपने स्वरूप में प्रकट होता है और प्रभु के मनोभाव को प्रत्यक्ष जान सकता है। देहधारी प्रपन्न अभी प्रारब्ध के कारण बद्धदशा में है; उसे स्वामी के अभिप्राय का ऐसा स्वतः साक्षात्कार नहीं। कार्य और अकार्य के निर्णय में उसका प्रमाण शास्त्र है। गीता का उपदेश है कि क्या करना और क्या नहीं करना, इस विषय में शास्त्र को प्रमाण मानो। इसलिए विहित नित्य-नैमित्तिक कर्मों को करते रहना आवश्यक है। “मोक्ष तक” का अभिप्राय भारन्यास के बाद देहावसान तथा प्रभुप्राप्ति तक की अवधि है। वर्णाश्रमधर्म शरीर, जन्म और प्रारब्धजन्य परिस्थिति से सम्बद्ध हैं; मुक्त जीव के नित्यस्वरूप के अपरिवर्तनीय धर्म नहीं। सर्वस्वतन्त्र भगवान् ने श्रुति-स्मृतिरूप आज्ञाओं से उन्हें व्यवस्थित किया है। यह कहना कि कर्मों से अब नया मोक्षफल उत्पन्न नहीं करना, उनकी आज्ञा के पालन से छूट पाने का तर्क नहीं है।
+
+<!-- मूल पीडीएफ पृष्ठ ८५–८६। -->
+
+*अलङ्घ्याम्* का अर्थ है कि विधि-निषेध का जानबूझकर उल्लङ्घन अनुमत नहीं। *विष्णुधर्म* से उद्धरण है—[क्षतिग्रस्त पाठ से पुनर्निर्माण।]
+
+श्रुतिस्मृतिर्ममैवाज्ञा यस्तामुल्लङ्घ्य वर्तते ।
+आज्ञाच्छेदी मम द्रोही मद्भक्तोऽपि न वैष्णवः ॥
+
+*श्रुति और स्मृति मेरी ही आज्ञा हैं। जो उन्हें लाँघकर चलता है, वह मेरी आज्ञा तोड़कर मुझसे द्रोह करता है; मेरा भक्त कहलाने पर भी वैष्णव नहीं।*
+
+दूसरे वचन में भी कहा है कि वेदनियत मर्यादा लाँघनेवाला, अन्यथा प्रिय होते हुए भी, आज्ञाभङ्ग के कारण प्रभु को प्रिय नहीं रहता। *स्वपरविविधानर्थजननात्* में “तत्काल अपने और दूसरों को अनेक अनर्थ” का अर्थ है। अपने लिए विहित कर्म का त्याग तथा निषिद्ध कर्म का ग्रहण दोषरूप है; शास्त्रों में ऐसे त्याग से शारीरिक दुःख के उदाहरण भी दिये हैं, पर अधिक गम्भीर विषय भगवद्भागवतापराध द्वारा स्वरूप को आघात है। दूसरों के लिए अनर्थ इस कारण है कि विद्वान् प्रपन्न का अनुकरण होता है। गीता कहती है—
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -447,6 +539,13 @@ La Prapanna **tiene** que **prestar servicio** a Bhagavān y a Bhāgavatas.
 Ahora **se le puede preguntar** si **surge** este **servicio**  
 de su deseo y de acuerdo con los Śāstras  
 o de su mero deseo sin ninguna referencia en absoluto a los Śāstras.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+प्रपन्न को शास्त्र ही अपना मार्गदर्शक बनाना चाहिए
+
+अब तक यह कहा गया है कि शेष-रूप अपने सम्बन्ध के कारण, प्रपन्न को भगवान् की तथा भागवतों की सेवा करनी है। अब यह प्रश्न किया जा सकता है कि यह सेवा उसकी इच्छा से तथा शास्त्रों के अनुसार उत्पन्न होती है, अथवा शास्त्रों का कोई विचार किए बिना केवल उसकी इच्छा से।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -536,6 +635,7 @@ o de su mero deseo sin ninguna referencia en absoluto a los Śāstras.
 ऒरु शास्त्रीय मार्गत्तैत् तऩ्ऩिष्टप्पडि कॊळ्ळलामॆऩ्ऱु अदऩ्
 पॊरुळ्.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,6 +676,11 @@ Entonces el servicio que **debe prestar**
 **debería ser** de acuerdo con el Śāstra;
 en asuntos donde el Śāstra **ofrece** una opción o alternativas,
 **Puede seguir** su propia **discreción**.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+उत्तर इस प्रकार है—जो मनुष्य अज्ञान के अन्धकार से परिपूर्ण इस जगत् में है, उसके लिए शास्त्र उस मार्ग को दिखाने वाले दीप के रूप में आवश्यक है जिस पर उसे चलना चाहिए। अतएव जो सेवा उसे करनी है, वह शास्त्र के अनुसार होनी चाहिए; जिन विषयों में शास्त्र विकल्प अथवा वैकल्पिक साधन देता है, उनमें वह अपने विवेक का अनुसरण कर सकता है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -658,6 +763,39 @@ en asuntos donde el Śāstra **ofrece** una opción o alternativas,
 
 इदऩै शास्त्रम् विकल्पित्तवऱ्ऱिल् यथारुचि ऎऩ्ऱरुळिऩार्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः ।
+स यत्प्रमाणं कुरुते लोकस्तदनुवर्तते ॥ (३.२१)
+
+*Whatever an eminent person does, others do likewise; whatever standard he establishes, the world follows.*
+
+People watching a learned surrendered person abandon observances may themselves neglect their prescribed actions. The commentator is concerned particularly about the opinion that knowledge alone matters for liberation and therefore action is wholly unnecessary. Such an interpretation of “abandon all dharmas” is inconsistent with the *Gītā*'s earlier instruction to perform one's own work and attain perfection through it. The surrender taught in its concluding chapter does not cancel the binding order of scriptural conduct. The surrendered person must attend to regulations concerning bathing, the five great sacrifices, food and the other routine observances. His chief occupation is service to the Lord and His devotees, but it is undertaken within the discipline given by the Lord Himself.
+
+<!-- Source PDF pp. 87–88. -->
+
+**Scriptural regulation of service itself.** Is the service performed by one who belongs to the Lord and His devotees to be shaped by a taste that consults scripture, or may it be guided simply by personal preference without consulting it? The answer explains the chapter's name. In the vast, dark world the embodied person needs the light provided by scripture. The darkness is ignorance due to the soul's bondage to nature; it conceals knowledge of the soul's own nature and of the Supreme. The Lord compassionately provided scripture as a steadfast hand-lamp. Unlike an ordinary oil lamp, it is not extinguished when the fuel is spent, and its illumination does not vary from moment to moment. A lamp placed at one fixed location becomes less useful as its user walks away; this hand-lamp accompanies the person, retaining its unfailing light. Thus the Lord's will, which embodied knowledge cannot apprehend unassisted, is made manifest through His commands in *śruti* and *smṛti*.
+
+Accordingly, service in thought, word and body is to be carried out *yathāśāstram*, in accordance with scripture. Where scripture itself provides a genuine alternative, *vikalpa*, one may choose according to personal inclination among the alternatives it permits. Personal preference has a place **within** scriptural permission, not in replacing the authority that tells one what pleases the Lord. The teaching of the ācārya is also binding guidance; the Upaniṣadic injunction to a departing student is recalled, together with its instruction to perform only faultless deeds and not the others. An episode from Yatirāja's final instruction supplies the illustration of a choice among approved forms of service.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः ।
+स यत्प्रमाणं कुरुते लोकस्तदनुवर्तते ॥ (३.२१)
+
+*श्रेष्ठ जन जो आचरण करता है, दूसरे उसी का अनुकरण करते हैं; वह जिसे प्रमाण मानता है, संसार उसके पीछे चलता है।*
+
+यदि प्रतिष्ठित प्रपन्न नित्यकर्म छोड़ दे तो अज्ञानी उसका अनुकरण करके कर्मभ्रष्ट हो सकते हैं। व्याख्याकार विशेष रूप से उस भ्रम से सावधान करते हैं कि मोक्ष के लिए ज्ञान मुख्य होने से सारे कर्म निरर्थक हैं। “सर्वधर्मान् परित्यज्य” का ऐसा अर्थ पहले दिये गये स्वकर्मानुष्ठान के उपदेश से मेल नहीं खाता। स्नान, पञ्चमहायज्ञ, भोजन और अन्य व्यवहार में भी प्रपन्न को शास्त्रीय व्यवस्था माननी है। उसके लिए प्रधान प्रयोजन भगवद्भागवतकैङ्कर्य है, किन्तु उसका अनुष्ठान स्वयं प्रभु द्वारा दिये नियमों के अन्तर्गत होता है।
+
+<!-- मूल पीडीएफ पृष्ठ ८७–८८। -->
+
+**कैङ्कर्य का भी शास्त्रानुकूल नियमन।** भगवान् तथा भागवत का शेष होकर जो सेवा की जाए, वह शास्त्र की अपेक्षा रखनेवाली रुचि से हो अथवा शास्त्र से निरपेक्ष निजी अभिरुचि से? यही इस अधिकार के नाम का विषय है। प्रकृतिबद्ध जीव के ज्ञान को अविद्या ढक लेती है। उसे अपना स्वरूप और ब्रह्मस्वरूप भली-भाँति ज्ञात नहीं। ऐसे अन्धकारपूर्ण विशाल संसार में भगवान् ने शास्त्ररूपी स्थिर हस्तदीप प्रदान किया। साधारण तैलदीप का तेल समाप्त हो तो वह बुझ जाता है; उसकी ज्योति घट-बढ़ सकती है। स्थिर हस्तदीप न तेल के क्षय से बुझता है, न समय के साथ बदलता है। दूर रखा दीप चलते हुए मनुष्य को कम प्रकाश देगा; हाथ में दीप साथ-साथ चलकर लगातार मार्ग दिखाता है। ऐसे ही शास्त्ररूप प्रकाश से भगवान् का अभिप्राय ज्ञात होता है। “श्रुति-स्मृति मेरी आज्ञा हैं”—अर्थात् उनका विधान प्रभु की इच्छा प्रकट करता है।
+
+अतः कायिक, वाचिक और मानसिक कैङ्कर्य *यथाशास्त्रम्* करना चाहिए। जहाँ शास्त्र स्वयं दो या अधिक विकल्प दे, वहीं अपनी रुचि से स्वीकृत विकल्प चुन सकते हैं। रुचि की स्वतन्त्रता शास्त्रीय अनुमति के भीतर है, उसके स्थान पर नहीं। आचार्योपदेश भी मार्गदर्शक है। उपनिषद् का “आचार्य छात्र को अनुशासन करता है” तथा “अनवद्य कर्मों का ही सेवन करो, अन्य का नहीं” उपदेश यहाँ स्मरण है। श्री यतिराज का चरमोपदेश यह दर्शाता है कि विहित कैङ्कर्यों में अनेक विकल्प कैसे रह सकते हैं।
+</details>
+
 </details>
 
 ## भाष्यकारोपदेशः
@@ -821,6 +959,13 @@ Los **llamó** a su lado
 कडवदॆऩ्बदु ऎङ्ङऩे ऎऩ्ऱु केळ्वियाम्.  
 ऎम्बॆरुमाऩार्श्रीसूक्तियि
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF pp. 89–90. -->
+
+When Rāmānuja understood that his departure for the Lord's abode was near, the disciples who had taken refuge at his feet were overwhelmed. The account says that he remained for a long life, even beyond the ordinarily cited hundred-year span, for the welfare of the world; the tradition gives his lifespan as 120 years. Unable to bear separation from him, some disciples spoke of giving up their own bodies. Rāmānuja summoned them and forbade it in the strongest terms. Swearing by the feet of his own revered teacher Āḷavandār, he declared that those who died deliberately because of separation from him could not claim the relation of discipleship to him. This made them still more distressed; they asked what, instead, they should do. His compassionate answer begins with a principle that concerns every surrendered person.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -852,6 +997,13 @@ y les **ordenó** dolor de **ofensa** a Aḷavandār
 **No pensar** en **quitarse** las propias vidas  
 debido a su tristeza a su muerte.  
 "Ellos (si lo **hacen**) **no tendrán** conexión conmigo", **dijo**.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'यह कैसे?'—यह प्रश्न किया जा सकता है।
+
+जब श्रीरामानुज इस लोक से प्रस्थान करने को थे, तब उन्होंने अपने प्रमुख शिष्यों को अत्यन्त शोकग्रस्त देखा। उन्होंने उन्हें अपने पास बुलाया और आळवन्दार के प्रति अपराध की चेतावनी देते हुए आज्ञा दी कि वे उनकी मृत्यु के शोक के कारण अपने प्राण त्यागने का विचार न करें। उन्होंने कहा—'यदि वे ऐसा करेंगे, तो उनका मुझसे कोई सम्बन्ध नहीं रहेगा।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -903,6 +1055,14 @@ debido a su tristeza a su muerte.
 देहत्यागम् पण्णियवर्गळुक्कु श्रीबादम् किडैक्कुमॆऩ्ऱु विपरीत
 माय् मुडिगिऱदे.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ ८९–९०। -->
+
+श्रीरामानुज को अपने परमपदगमन का समय निकट प्रतीत हुआ। परम्परा में उनकी आयु एक सौ बीस वर्ष कही गयी है और उनका इस संसार में दीर्घ निवास लोकसङ्ग्रह के लिए समझाया गया है। प्रिय शिष्यों ने गुरु-वियोग के दुःख से स्वयं भी देहत्याग का प्रस्ताव किया। यतिराज ने उन्हें समीप बुलाकर दृढ़ निषेध किया। अपने महागुरु आऴवन्दार के चरणों की शपथ लेकर कहा: जो मेरे वियोग में जानबूझकर प्राणत्याग करेगा, उसका मुझसे शिष्यसम्बन्ध नहीं माना जाएगा। इस कठोर निषेध से शिष्य और व्याकुल हुए तथा उन्होंने पूछा कि अब कर्तव्य क्या है। दयालु यतिशेखर ने सब प्रपन्नों पर लागू होनेवाला उपदेश आरम्भ किया।
+</details>
+
 </details>
 
 ### वृत्ति-सूचन-प्रार्थना
@@ -1066,6 +1226,15 @@ his surrender of responsibility (prapatti or ātma samarpaṇam) must have been 
 Su **rendición** de la responsabilidad (Prapatti o ātma Samarpaṇam) **debe haber sido** falsa o insincera.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यह सुनकर वे शोक से भर गए और प्रार्थना की कि उन्हें बताया जाए कि तत्पश्चात् उन्हें क्या करना चाहिए। श्रीरामानुज का यह उत्तर था—
+
+'यदि कोई मनुष्य प्रपन्न हो गया है, तो उसकी आत्मा का मोक्ष भगवान् का दायित्व है, और उसे स्वयं उससे कोई सरोकार नहीं है।'
+
+'यदि वह यह समझता है कि उससे उसका कोई सरोकार है, तो उसका दायित्व-समर्पण (प्रपत्ति अथवा आत्म-समर्पण) अवश्य ही मिथ्या अथवा निष्कपटता-रहित रहा होगा।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 उण्डॆऩ्ऱिरुन्दाऩागिल् आत्मसमर्पणम् पॊय्यामित्तऩै, 
@@ -1127,6 +1296,17 @@ Su **rendición** de la responsabilidad (Prapatti o ātma Samarpaṇam) **debe h
 पिऱगु देहावसानत्तिल् मोक्षम् निच्चयमाऩबडियाल् नम्मुडैय साऩ्
 नित्यत्ताल् आत्मयात्रैक्कु आवदॆऩ्ऩ?
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+A person's “journey of the self”—the attainment of its final, blessed destination—is subject to Bhagavān. After proper surrender through the teacher, the burden of protecting the self and bringing it to the promised end has been placed upon the Lord of Śrī. If the surrendered person now imagines himself independently responsible for securing that end, the act of surrender would have been empty or false. The acknowledged condition of having no other refuge would not then have been genuinely accepted. This, however, does not mean permission to neglect what is assigned to the person during embodied life.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+जिसने आचार्यमुख से भारन्यास करके स्वरूप, रक्षण तथा फल का भार श्रीपति पर रख दिया, उसकी *आत्मयात्रा*—आत्मा को अन्तिम सद्गति तक पहुँचाने का कार्य—भगवान् के अधीन है। “उसके विषय में भी मुझे स्वतन्त्र प्रयत्न करके फल सुरक्षित करना है” ऐसा सोचे तो पहले किया आत्मसमर्पण असत्य हो जाएगा। अपने को अनन्यगतिक मानकर प्रभु में भार रखने का भाव फिर वास्तविक न रहा। इस कथन से देहधारी जीवन के शेष कर्तव्यों का निषेध नहीं होता।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1185,6 +1365,13 @@ Y **no debería sentirse** ansioso por eso.
 करैदल् कवलैप्पडुत्तल्.  
 इव्वळवाल् देहत्यागम् सॆय्वदु सास् त्र विरुद्धम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF pp. 91–92. -->
+
+The “journey of the body”—its maintenance, sustenance and the circumstances through which it passes—is subject to the working-out of *prārabdha* karma, under the Lord's direction. If the person imagines the result to be produced by himself independently of God, he adopts the outlook of one who denies divine governance. The Lord has already willed the circumstances appropriate to the karma with which this birth began. Thus he need not be consumed by anxiety about either the soul's final journey or the body's course. This assertion is **not** a denial of agency. The *Brahmasūtras* affirm the soul's agency as necessary for scripture to have meaning, while also teaching that its agency is dependent upon the Supreme. The surrendered person performs what the Lord directs without imagining that he himself independently determines the outcome.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1242,6 +1429,11 @@ Y **no debería sentirse** ansioso por eso.
 
 **करैन्दानाहिल्**-अदक्कागि योचिसिदरॆ नास्तिकनागुत्तानॆ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ ९१–९२। -->
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1294,6 +1486,11 @@ tiene algo más por hacer.
 
 आद्दरिंद **उभय यात्रॆ** - आत्म क्षेम, देह पोषण रूपवाद ऎरडु विधवाद यात्रॆ-गति, विषयवागि इवनु माडबेकाददु एनू इल्ल.  
 आदरॆ मनस्सु, वाक्कु, शरीर इवुगळॆंब करणत्रयगळन्नु उपयोगिसि बेकाददन्नु माडिकॊंडु स्वेच्छॆयागि सुत्तबहुदे ऎंदरॆ, अदु इवन स्वरूपक्कॆ उचितवल्ल.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+*देहयात्रा*—शरीर का पोषण और उसमें घटनेवाली परिस्थितियाँ—भगवत्सङ्कल्प से नियोजित प्रारब्धकर्म के अनुसार चलती हैं। “मैं ही स्वतन्त्र होकर इसका सम्पूर्ण फल उत्पन्न करता हूँ” समझना ईश्वरनियमन को न मानने जैसा है। प्रभु ने जन्म के समय ही कर्मानुसार देह की परिस्थिति नियत की है। इस कारण आत्मयात्रा और देहयात्रा दोनों के विषय में चिन्ताग्रस्त होने की आवश्यकता नहीं। फिर भी इससे जीव का कर्तृत्व मिटता नहीं। ब्रह्मसूत्र जीव को कर्ता मानते हैं, जिससे शास्त्रीय विधियाँ सार्थक हों; साथ ही उसका कर्तृत्व परमेश्वराधीन कहा गया है। अतः प्रपन्न कर्तव्य करता है, पर फल को अपना स्वतन्त्र सृजन नहीं मानता।
 </details>
 </details>
 
@@ -1451,6 +1648,20 @@ Cuál es el objetivo de su existencia.
 **प्राप्यमान** वित्यादि भगवद्भागवत कैंकर्यगळु प्राप्तगळु.  
 अवुगळन्नु माडि आफलानुभवगळल्लि तन्न करणवन्नु उपयोगिसबेकु.  
 अंदरॆ आ कैंकर्यगळन्नु माडबेकु ऎंदु तात्पर्य.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Can one therefore let mind, speech and body roam wherever one wishes? Certainly not: arbitrary behaviour is contrary to the servant's nature. The surrendered person no longer needs to devise an independent *means* for securing liberation, but his three instruments of action must be employed in the *end* to be enjoyed—service to the Lord and to His devotees. The two principal concerns are the undertaking of the means and the performance of the service that is the end. In the first, surrender has accomplished its task; in the second, there remains abundant scope for mind, speech and body. Lakṣmaṇa's “I shall do everything” supplies the model of such unreserved readiness to serve. The disciples ask what forms of this service can be taken up during the remaining time of bodily life.
+
+<!-- Source PDF pp. 93–94. -->
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+क्या तब मन, वाणी और शरीर से जैसा चाहे वैसा आचरण करे? नहीं; स्वच्छन्द व्यवहार सेवक के स्वरूप के अनुरूप नहीं। मोक्ष पाने का उपाय भारन्यास से सम्पन्न हो चुका, किन्तु प्राप्यरूप कैङ्कर्य में तीनों करणों को लगाना शेष है। मोक्षार्थी के लिए दो प्रधान बातें हैं—उपाय और उसके पश्चात् प्रयोजनरूप सेवा। उपाय में प्रपन्न कृतकृत्य है; कैङ्कर्य में उसे मनो-वाक्-काय से प्रवृत्त रहना चाहिए। लक्ष्मण का “मैं सब करूँगा” इसी तत्परता का दृष्टान्त है। शिष्य पूछते हैं कि अब देहावसान तक कौन-से कैङ्कर्य किये जा सकते हैं।
+
+<!-- मूल पीडीएफ पृष्ठ ९३–९४। -->
 </details>
 </details>
 
@@ -1734,6 +1945,16 @@ para **servir** en templos sagrados santificados (por los Alvars),
 अनध्ययन कालगळल्लि श्री भाष्य प्रवचनवु उचितवल्लदिरुवाग, आ कालदल्लि दिव्य प्रबंध कालक्षेप माडबहुदु.  
 अवकाशविरुवाग इतर कैंकर्यगळन्नू माडबहुदॆंदर्थ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Five forms of approved service.** Rāmānuja's answer offers five kinds, to be performed according to one's competence. A person may carry out one, several, or all, as ability allows. First, one may study the *Śrībhāṣya* from a teacher and propagate its teaching. Second, if not qualified for that, one may hear and learn the revealed Tamil hymns of the Āḻvārs and help spread them. Third, if unable to undertake that work, one may support the divine places celebrated by the Āḻvārs. This includes supplying materials for offering food (*amudupaḍi*), the means of decorating and adorning the deity (*śāttupaḍi*)—sandal paste, camphor, fragrant substances, vestments and ornaments—and lamps and flower garlands. Fourth, one may contemplate the meaning of the Dvayamantra. Fifth, if unable even to do that, one may live under the affection and protection of a Śrīvaiṣṇava who accepts one as “mine,” conducting oneself in dependence upon him and performing service that pleases him.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**कैङ्कर्य के पाँच अधिकृत रूप।** यतिराज ने पाँच प्रकार बताये। अपनी योग्यता के अनुसार एक, अनेक अथवा सभी का अनुष्ठान किया जा सकता है। प्रथम, श्रीभाष्य को गुरुमुख से पढ़कर उसके सिद्धान्त का प्रचार। द्वितीय, उसकी योग्यता न हो तो आऴ्वारों के द्राविड प्रबन्ध सुनकर, सीखकर उनका प्रचार। तृतीय, यह भी न बन सके तो आऴ्वारों द्वारा मङ्गलाशासन से प्रतिष्ठित दिव्यदेशों में सेवा। उसमें अमुदुपडि—नैवेद्य की सामग्री, शात्तुपडि—भगवद्विग्रह के लिए चन्दन, कर्पूर, वस्त्र, दिव्यकवच और आभूषण, तथा दीप और पुष्पमालाओं का समर्पण सम्मिलित है। चतुर्थ, द्वयमन्त्र के अर्थ का अनुसंधान। पञ्चम, यह भी न बने तो किसी श्रीवैष्णव के अभिमान एवं संरक्षण में रहना जो हमें अपना मानता हो; उसके अधीन होकर उसकी प्रसन्नता के लिए कैङ्कर्य करना।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1780,6 +2001,13 @@ para **servir** en templos sagrados santificados (por los Alvars),
 
 [[P1434]]
 
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The five are not rival religions or alternative ultimate ends; they are accessible forms of *kaiṅkarya* within the one discipline. The commentator explains that study and exposition of the *Śrībhāṣya*, and learning, reciting and transmitting the Tamil *prabandhas*, are themselves included in scripture-directed activity. He recalls scriptural statements prescribing the hearing of hymns that explain Vedic meaning and the *Gītā*'s commendation of teaching its deepest secret to devotees. A verse of the *Prapannāmṛta* is also cited as witnessing to Yatirāja's parting instruction: work for the *Śrībhāṣya* or the Tamil hymns, serve in sacred places, contemplate the Dvaya, or dwell under the care of a great devotee. Having imparted this direction, Yatirāja departed for the eternal abode. The example illustrates legitimate choice among several instructed services, not personal licence to set aside scripture.
+
+<!-- Source PDF pp. 95–96. -->
 </details>
 </details>
 
@@ -1875,6 +2103,13 @@ y **pasar** su vida con él
 [[P1435]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+ये पाँच पृथक् परमप्रयोजन नहीं, एक ही सेवा के योग्यतानुसार मार्ग हैं। श्रीभाष्याध्ययन-प्रवचन और तमिऴ् प्रबन्धों का पाठ तथा उपदेश भी शास्त्रीयनियमन के अन्तर्गत हैं। व्याख्याकार वैदिकार्थ का विस्तार करनेवाली भक्तगाथाएँ सुनाने का विधान और भक्तों को गूढ़ भगवद्गीतार्थ बताने का श्रीकृष्णोपदेश स्मरण कराते हैं। *प्रपन्नामृत* का एक श्लोक भी यतिराज के चरमोपदेश का साक्षी कहा है: श्रीभाष्य अथवा द्राविड प्रबन्ध का प्रचार, दिव्यदेशसेवा, द्वयार्थानुसंधान या भागवत के अभिमान में निवास। यह कहकर यतिराज परमपद को गये। उनका वचन शास्त्रानुमत विकल्प का उदाहरण है; शास्त्र की उपेक्षा का नहीं।
+
+<!-- मूल पीडीएफ पृष्ठ ९५–९६। -->
+</details>
 </details>
 
 ### सावधानतापेक्षाः
@@ -1927,6 +2162,15 @@ has to avoid pitfalls in front of him by behaving carefully in three matters.
 > El hombre que está **calificado** para vivir de esta manera  
 **tiene** que **evitar** dificultades frente a él  
 al **comportarse** cuidadosamente en tres asuntos.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'शरीर का पोषण उसके पूर्वकर्म पर निर्भर करता है, और उसे उसके विषय में चिन्तित नहीं होना चाहिए।'
+
+'यदि वह उसके विषय में चिन्तित होता है, तो वह नास्तिक है।'
+
+'अतएव न अपने आध्यात्मिक कल्याण के विषय में, न अपने शारीरिक कल्याण के विषय में, उसे और कुछ करना है।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2028,6 +2272,7 @@ al **comportarse** cuidadosamente en tres asuntos.
 अडि वैप्पदऱ्कु मुऩ्बे. वैक्कुमिडम् ऎव्वाऱु उळदु ऎऩ्ऱु कण्डु
 तगुन्दविडत्तिल् वैप्पदु पोल् नाम् यारिडम् इदु सॆय्गिऱोमॆऩ्ऱु मुऩ्ऩे कवऩित्तुच् चॆय्यवेण्डुमॆऩ्ऱबडि.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2098,6 +2343,11 @@ y (3) aquellos que no son ni uno ni el otro.
 
 **अवैयावन** - आ मूरु अंशगळु यावुवु ऎन्दरॆ हेळुत्तारॆ :- मॊदलु लोकद जनरन्नु अनुकूलरु, प्रतिकूलरु, अनुभयरॆन्दु विभागिसि, अवरुगळ विषयदल्लि हेगॆ नडॆदुकॊळबेकॆम्बुवदन्नु तिळिसुत्तारॆ. 
 
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Three kinds of people one meets.** A person who acts by these rules must also be circumspect in relations with others. As one walking carefully watches the place for the next step lest he fall into a pit, so one must attend to scriptural conduct in dealing with those around oneself. The text divides people, for this devotional purpose, into three classes. The *anukūlas*, the favourable, are Śrīvaiṣṇavas who know Viṣṇu as the supreme reality and are devoted to Him. The *pratikūlas*, the opposed, are those hostile to Bhagavān: the commentary includes people who assert that some other deity is the independent supreme and those whose conduct is contrary to His commandments. The *anubhayas*, the neither-favourable-nor-opposed, are ordinary worldly people who display neither devotion to Viṣṇu as the Supreme nor enmity toward Him.
 </details>
 </details>
 
@@ -2288,6 +2538,11 @@ y (3) aquellos que no son ni uno ni el otro.
 संसारिगळु.
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**लोगों के तीन वर्ग।** इस प्रकार के कैङ्कर्य करनेवाले प्रपन्न को दूसरों के सम्बन्ध में सावधानी रखनी चाहिए। जैसे आगे पाँव रखने का स्थान देखे बिना चलनेवाला गड्ढे में गिर सकता है, वैसे शास्त्रीय आचार को देखे बिना व्यवहार करने से अनर्थ है। इस प्रयोजन से संसार के जन तीन वर्गों में विभक्त हैं। *अनुकूल*—श्रीमन् महाविष्णु को परतत्त्व जानकर उनमें भक्तिवाले श्रीवैष्णव। *प्रतिकूल*—भगवान् से द्वेष रखनेवाले, दूसरे देवता को स्वतन्त्र परतत्त्व माननेवाले अथवा प्रभु की आज्ञाओं के विपरीत चलनेवाले। *अनुभय*—इन दोनों से भिन्न साधारण संसारी जिनमें न विशेष भगवद्भक्ति दिखती है, न भगवद्द्वेष।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2368,6 +2623,20 @@ y (otros) objetos **queridos**.
 [[P1437]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+One's conduct must be suited to the actual relation. On seeing a favourable Bhagavata, one should respond with the pleasure with which one greets sandalwood and flowers, cool moonlight and a gentle southern breeze, or cherished persons and objects. The three sets of comparisons point respectively to the sweetness of service to the Lord, to the removal of the distress caused by worldly existence, and to exceptional delight. Fellowship with such Bhagavatas refreshes the person, removes suffering, and is itself precious. The text now proceeds to describe conduct toward each class in detail.
+
+<!-- Source PDF pp. 97–98. -->
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अनुकूल श्रीवैष्णव को देखकर चन्दन-पुष्प, शीतल चन्द्रिका, मन्द दक्षिण समीर और प्रियजन के समान प्रसन्न होना चाहिए। चन्दन-पुष्प का दृष्टान्त भगवत्कैङ्कर्य की रमणीयता, चन्द्रिका और वायु का दृष्टान्त संसारतापशमन तथा प्रियवस्तु का दृष्टान्त विशेष भोग्यता बताता है। भागवतों का सहवास सुखदायक, दुःखनिवारक और हृदयप्रिय है। अब तीनों वर्गों के प्रति आचरण का पृथक् विवरण आगे आता है।
+
+<!-- मूल पीडीएफ पृष्ठ ९७–९८। -->
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2447,6 +2716,11 @@ como a la **vista** de la serpiente y el fuego.
 सर्पवु विषपूरितवु मनुष्यरन्नु कडिदु कॊल्लुत्तदॆ.  
 अग्नियु आश्रयाशि-मनॆगॆ बॆंकि हच्चिकॊंडरॆ मनॆयल्लिरुववरन्नॆल्ला अंदरॆ अनुबंधिगळन्नू सेरिसि सुट्टु बिडुत्तदॆ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**प्रतिकूल और उदासीन के प्रति व्यवहार।** भगवद्द्वेषियों को साँप और अग्नि के समान भयजनक संग मानकर बचना चाहिए। उनके सहवास से प्रपन्न शास्त्रमर्यादा भङ्ग करके उन्हीं की तरह भगवन्निग्रह का पात्र बन सकता है। व्याख्याकार एक सूक्ति स्मरण कराते हैं जिसका भाव है कि शौरि के चिन्तन से विमुख लोगों के मध्य रहने की अपेक्षा अग्निपञ्जर में निवास भी श्रेयस्कर है। दृष्टान्त सहवास से होनेवाली साधनहानि बताता है, किसी के प्रति हिंसा का उपदेश नहीं। अनुकूल और प्रतिकूल, दोनों से पृथक् संसार में आसक्त उदासीन जनों को काष्ठ तथा मिट्टी के ढेले के सदृश समझना है। अर्थात् उनकी संगति को भागवतसंगति के समान प्रधान आध्यात्मिक आश्रय न बनाये। फिर भी महत्त्वपूर्ण भेद है: यदि ऐसा व्यक्ति भगवान् के प्रति अनुकूल होने लगे तो उसे सद्ज्ञान देकर उपयुक्त आचरण तथा उपाय का मार्ग बताना चाहिए। यदि वह अनुकूल न बने, तब “अहो, उत्तम अवसर होते हुए भी इसने ज्ञान नहीं पाया” सोचकर उस पर करुणा करनी चाहिए, क्रोध नहीं।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2517,6 +2791,11 @@ como a la **vista** de la serpiente y el fuego.
 <details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
 
 तृणवत्करित्तु - पुल्लैप्पोले सादगमुम् पादगमुमागाददॆऩ्ऱु पावित्तु, सन्दोष पयङ्गळै विट्टु; इव्वळवाल् प्रतिकूलादिगळुक्कु प्रवचनादिगळ् सॆय्यलागादॆऩ्ऱु तेऱुम् अवर्गळे पाक्यवसत्ताले भगवत् द्वेषत्तै विट्टु तत्त्वम् अऱिय रुचियुळ्ळवराऩाल् अप्पोदु उपदेश अदिगारिगळागलाम्, इरामऱ् पोऩालुम् इवऩ् अवर्गळै द्वेषिक्कामल् अवर्गळुक्कु नल्ल तसै
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Conduct toward opponents and the indifferent.** Those hostile to the Lord are to be avoided as one avoids a cobra or fire. Their society may lead the surrendered person to transgress scripture and to become subject, like them, to divine displeasure. The commentary recalls a saying which prefers even dwelling in a cage of flames to companionship with those who turn away from remembrance of Śauri. The comparison identifies the spiritual danger of voluntary association; it does not invite hostility or harm to such persons. People who are neither favourable nor hostile, being absorbed in worldly life, are compared to wood and clods of earth. The devotee is not to place the value of their companionship on the same level as that of Bhagavatas. There is, however, an important qualification. If such a person becomes receptive to the Lord, the surrendered one should exert himself to communicate sound knowledge, encouraging appropriate means and conduct. If the person does not respond, he should regard the condition with compassion—“Alas, while such a favourable occasion was available, he has not acquired the knowledge!” Compassion, rather than anger, is the fitting response.
 </details>
 </details>
 
@@ -2685,6 +2964,20 @@ De lo contrario, **debe lástima** su triste destino.
 सॆय्य वॊट्टादॊऴिगिऱदु = कीऴ्च्चॊऩ्ऩबडि मूवरिडम् मुव्वगैयाग नडक्कच् चॆय्यामलिरुप्पदु.  
 अर्थगामङ्गळिल् प्रावण्यम्—अव्विरु पुरुषार्त्तदिलुम् विशेष नोक्कु प्रावण्यत्ताल् मुऩ् सॊऩ्ऩ रीति माऱिऩाल् ऎऩ्ऩ दोषमॆऩ्बदै विवरिक्किऱार् अर्थेति.  
 अर्थगामङ्गळै विडवेण्डुमॆऩ्ऱु सॊल्लामल् अदऱ्काग वैष्णवर्गळै अनादरिक्कक् कूडादॆऩ्ऱदाल् शास्त्र विरुद्धमाऩ अर्थगामङ्गळ् तगावागिलुम् अविरुन्दमाऩवै कूडुम्.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The text next asks why a surrendered person might reverse these three dispositions. The principal cause given is strong attachment to *artha* and *kāma*, wealth and pleasure. Even an elderly person who has performed surrender may, because of the force of his remaining karma, retain worldly inclinations. The instruction therefore does not presume that one who has surrendered is incapable of distraction. Knowledgeable persons overcome the hold of wealth and pleasure and orient their lives to dharma and liberation. The dangers arising when worldly desire governs relationships are described in turn.
+
+<!-- Source PDF pp. 99–100. -->
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+इन तीनों के प्रति उचित व्यवहार उलटने का कारण क्या है? प्रधान कारण *अर्थकामप्रावण्य* है। भारन्यास कर चुके वृद्ध में भी प्रारब्ध की प्रबलता से धन और भोग का आकर्षण रह सकता है; इसलिए प्रपन्न को विचलन से सर्वथा असम्भव मानना ठीक नहीं। ज्ञानी अर्थकाम की दासता घटाकर धर्म और मोक्ष में मन लगाते हैं। लौकिक अभिलाषा से सम्बन्धों को उलट देने पर जो हानि होती है, उसका क्रमशः विवेचन है।
+
+<!-- मूल पीडीएफ पृष्ठ ९९–१००। -->
 </details>
 </details>
 
@@ -2925,6 +3218,24 @@ como una reina que, mientras su Señor es un emperador,
 क्षुत्र जन्तुक्कळ् = कीऴ्मक्कळ्.  
 मडिप्पिच्चै पुक्काल्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+First, if one despises Śrīvaiṣṇavas for the sake of worldly profit or gratification, the Lord is angered as an emperor would be if someone insulted his sons in his very presence. These devotees are His beloved children. He purposes to cleanse others through their association; the commentary quotes a statement to that effect and recalls the divine affirmation that the wise devotee is dear to Him as His very self. Dishonouring such a person is therefore not a small social discourtesy but an offence against the Lord's own affection. The history of Durvāsas' hostility to Ambarīṣa is subsequently adduced as an example of this principle.
+
+Second, if one courts opponents of the Lord for the sake of wealth or pleasure, the comparison is to the chief queen of a universal monarch going to beg a trifle from persons of low standing. Her husband, who has the power to grant everything she needs, would regard the behaviour with pain and displeasure. So too a soul that belongs to the Lord, the giver of everything desired, abandons confidence in Him and seeks benefits through the hostile worship of lesser independent powers. The husband-and-wife relation between the Lord and the soul illustrates this offence, just as the father-and-son relation illustrated the neglect of Bhagavatas. These are two among the traditional ways of describing the soul's relationship with the Supreme. The text mentions the fates of people who affronted great devotees—Durvāsas and Ambarīṣa, those who insulted Śamīka or other sages—and those who sided with the antagonistic Duryodhana, including Aśvatthāman, Bhīṣma, Droṇa and Karṇa, as reminders of the consequences of wrong associations. These are cited as the commentator's scriptural exempla, not as licence for private retaliation.
+
+<!-- Source PDF pp. 101–104. -->
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+प्रथम, धन अथवा काम के लिए श्रीवैष्णवों की अनादरपूर्वक उपेक्षा करने पर सर्वेश्वर ऐसे रुष्ट होते हैं जैसे सम्राट् अपने सामने पुत्र का अपमान होने पर रुष्ट हो। भगवद्भक्त उनके परमप्रिय पुत्रों के समान हैं। व्याख्या में उद्धृत वचन का अभिप्राय है कि वे अपने भक्तों के माध्यम से पापबद्ध जनों का उद्धार कराना चाहते हैं। गीता का “ज्ञानी मेरा आत्मा है”—इस प्रीतिविशेष का भी स्मरण है। अतः भागवत की अवमानना केवल सामाजिक असभ्यता नहीं, प्रभु के प्रियजन का अपराध है। दुर्वासा द्वारा अम्बरीष का अनादर आगे इसी भाव के उदाहरण में आता है।
+
+द्वितीय, धन-भोग के लिए प्रतिकूलों का आदर करना ऐसा है जैसे सार्वभौम राजा की पटरानी, जब पति सब इच्छाएँ पूरी कर सकता हो, तुच्छ व्यक्तियों से भिक्षा माँगने जाए। राजा को उस व्यवहार से दुःख एवं रोष होगा। वैसे ही सर्वकामदाता श्रीपति को छोड़कर अन्य स्वतन्त्र आश्रय से मनोरथ पूर्ति चाहना प्रपन्न के स्वरूप के विरुद्ध है। प्रथम दृष्टान्त में पिता-पुत्र सम्बन्ध और दूसरे में पति-पत्नी सम्बन्ध लिया है; दोनों जीव और ईश्वर के परम्परागत अनेक सम्बन्धों में से हैं। टीका भागवतों के अपमान सम्बन्धी कथाएँ—अम्बरीष और दुर्वासा, शमीकादि ऋषियों का अपमान—तथा दुर्योधन का साथ देनेवाले अश्वत्थामा, भीष्म, द्रोण और कर्ण के प्रसङ्ग भी याद कराती है। उनका प्रयोजन अशुभ संगति के दुष्परिणाम दिखाना है, किसी को निजी दण्ड देने का अधिकार देना नहीं।
+
+<!-- मूल पीडीएफ पृष्ठ १०१–१०४। -->
+</details>
 </details>
 
 #### अनुभयेषु
@@ -3135,6 +3446,17 @@ como una reina que, mientras su Señor es un emperador,
 पाषाणम्—कल्.  
 कार्यगरमायिऱ्ऱिल्लैयागादे—कार्यगरमायिऱ्ऱु = कार्यगरमागै इल्लैयऩ्ऱो ऎऩ्ऱबडि.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+तृतीय, सांसारिक प्रयोजन से उदासीनों को भागवतों के समान आदर देना ऐसा है जैसे व्यक्ति रत्न और पत्थर अथवा सोना और लोहा का भेद ही न जाने। सर्वेश्वर सोचते हैं कि प्रपन्न का प्राप्त विशिष्ट ज्ञान उसके आचरण में कार्यकारी नहीं हुआ। इस प्रकार अनुकूल का तिरस्कार भगवद्रोष का, प्रतिकूल की स्वार्थवश आराधना भगवान् की अप्रसन्नता का और उदासीन को प्रधान आध्यात्मिक संगति मानना विवेक के निष्फल रहने का कारण बनता है। श्रीरामानुज के चरमोपदेश का यह अधिक विस्तृत विवरण *प्रपन्नामृत* के सड़सठवें अध्याय में बताया गया है।
+
+उस दीर्घ वर्णन के अंश यहाँ उद्धृत हैं। श्रीरङ्गम् के शिष्य यतिराज से भविष्य के आचरण का प्रश्न करते हैं। वे कहते हैं: प्रपन्न का अदृष्ट मोक्षफल ईश्वराधीन है; दृश्य देहव्यापार प्रारब्धकर्मानुसार है। दोनों में स्वतन्त्र फलोत्पादक होने का विचार नहीं रखना चाहिए। मोक्ष की प्राप्ति को पुनः अपनी स्वतन्त्र चिन्ता का विषय बनाये तो आत्मसमर्पण व्यर्थ हुआ। विहित कार्यों को स्वयं मुक्ति देनेवाला उपाय मानकर न करे, अपितु भगवत्कैङ्कर्य समझकर करे। तत्पश्चात् वे श्रीभाष्य के अध्ययन-प्रचार, पराङ्कुशादि आऴ्वारों की दिव्यसूक्तियों के पाठ और उपदेश, दिव्यदेशकैङ्कर्य, प्रिय दिव्यदेश तिरुनारायणपुरम् में निवास, द्वयार्थानुसंधान और श्रेष्ठ श्रीवैष्णव के अभिमान में रहने का विधान देते हैं।
+
+*प्रपन्नामृत* में अन्य विवरण भी हैं। प्रचारयोग्यता न होने पर अहङ्काररहित होकर यदवाचल में छोटी-सी कुटी बनाकर निवास कर सकते हैं। द्वयमन्त्रार्थ का ध्यान कर सकें तो जीवनपर्यन्त निरालस्य उसमें प्रवृत्त रहें। यदि मन उसमें भी न लगे तो उस ज्ञान-भक्तिसम्पन्न महात्मा वैष्णव के आज्ञानुसार रहें जो “यह मेरा अपना है” ऐसा स्नेह रखता हो। यह सब यथायोग्यता और शास्त्रीय मर्यादा में है। फिर विष्णुद्वेषियों को विरोधी, विष्णुभक्तों को अनुकूल और शेष सामान्य बद्धजनों को अनुभय बताया गया। अनुकूल के संग से तत्त्वज्ञान और निःश्रेयससिद्धि में सहायता; विरोधी संग से भगवद्भक्तिहानि; और उदासीन के साथ विवेकपूर्ण व्यवहार का निर्देश है। अर्थकाम के लिए अनुकूल को छोड़कर विरोधी को पूजना सम्राट् के पुत्र का अपमान अथवा सम्पन्न पति को छोड़कर तुच्छजनों से भिक्षा माँगनेवाली रानी की दशा के समान है। अनुकूल एवं अनुभय का भेद न रखना सुवर्ण-लौह या रत्न-कंकड़ की भिन्नता न जानना है। अन्त में वेदादरयुक्त, अहङ्कारविहीन, विषयवासना से निवृत्त महात्मा श्रीवैष्णव गुरुओं के सहवास का आदेश है; उनसे कल्याण प्राप्त होता है।
+
+<!-- मूल पीडीएफ पृष्ठ १०५–१०६। -->
+</details>
 </details>
 
 ### धर्माविरुद्धार्थ-कामयोस् तात्पर्यम्
@@ -3171,6 +3493,19 @@ In connection with this code of conduct prescribed by Śrī Rāmānuja for the p
 <details><summary>Español</summary>
 
 En relación con este Código de Conducta **prescrito** por Śrī Rāmānuja para Prapanna,
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'यदि ऐसा है, तो यह प्रश्न किया जा सकता है कि क्या मनुष्य अपने तीन प्रकार के करणों—मन, वाणी तथा शरीर—से जो चाहे वह करता हुआ विचरण कर सकता है। उत्तर यह है कि ऐसा करना उसके स्वरूप के अनुरूप नहीं है।'
+
+'यह सत्य है कि उपाय अथवा साधन के विषय में उसे और कुछ नहीं करना है, किन्तु उसे इन—मन, वाणी तथा शरीर—को सेवा के सम्पादन की ओर प्रवृत्त करना चाहिए, जो उसके अस्तित्व का लक्ष्य है।'
+
+पाँच प्रकार की सेवाएँ हैं जो वह अपने शेष जीवन में कर सकता है—
+
+(1) श्रीभाष्य का अध्ययन करना और उससे प्राप्त ज्ञान का प्रसार करना।
+
+(2) यदि इसके योग्य न हो, तो आळ्वारों के ग्रन्थों का अध्ययन करना और उनके ज्ञान का प्रसार करना।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3224,6 +3559,14 @@ En relación con este Código de Conducta **prescrito** por Śrī Rāmānuja par
 सीऱुम् वॆऱुत्तिरुक्कुम् ऎऩ्ऱ सॊऱ्कळाल् अदऩ्मूलम् अनिष्टमुम् विळैयुमॆऩवुम् कुऱित्तदाम्.  
 च्रीभाष्यकारर्वार्त्तैयिल् अर्थगामङ्गळ् अडियाग ऎऩ्ऱ वाक्यत्तिऩ् करुत्तै वॆळिप्पडुत्तिक् कॊण्डु इङ्गु अरुळिच्चॆय्ददॆल्लाम् शास्त्रत्तै प्रमाणमागक् कॊण्डे ऎऩ्ऱु प्रपन्नऩुक्कु शास्त्र वच्यदैयै स्ताबिप्पदऱ्काग विवरिक्किऱार् इप्पडि इत्यादि याल्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Third, if one honours the worldly indifferent as though they were spiritual guides merely for the sake of wealth and pleasure, the Lord views one's acquired knowledge as having failed to become effective in conduct. The analogy is a person who cannot tell a jewel from an ordinary stone, or gold from iron. The special value of devotion has not been recognized. Thus contempt for the favourable provokes His anger, attachment to the hostile brings His displeasure, and preference for indifferent company shows that spiritual understanding has not been made operative. The exact wording of these judgements is drawn from the tradition of Rāmānuja's parting discourse as transmitted in the *Prapannāmṛta*, chapter 67.
+
+The commentator now adduces portions of that longer account, extending the episode already related. The disciples at Śrīraṅgam ask Yatirāja how they should conduct themselves. He says that whoever has surrendered should not worry about the unseen fruit of salvation, which is under the Lord, nor about the seen affairs of embodied life, which proceed according to karma. If he imagines his surrendered destiny to be independently managed by himself, his surrender is false. Thus he should remain without the anxiety born of imagining autonomous control over the two journeys. He must not perform actions with the mentality that they are an independent *upāya* producing liberation; he should understand his proper actions as service to Bhagavān. Rāmānuja then sets out study and propagation of the *Śrībhāṣya*, the recitation and teaching of the hymns of Parāṅkuśa and the other Āḻvārs, worship in the divine places, residence in places beloved of the Lord such as Tirunārāyaṇapuram, contemplation of the Dvaya, and service under a great Vaiṣṇava's affectionate guardianship.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3314,6 +3657,15 @@ En relación con este Código de Conducta **prescrito** por Śrī Rāmānuja par
 इङ्गे स्वैरि ऎऩ्ऱ पाडमुम् उण्डु.  
 स्वेच्चैयागत् तिरियुम् विटातिगळ् स्वैरिगळ्.  
 परेति.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**धन और काम की शास्त्रबद्ध सीमा।** चरमोपदेश में निषेध है कि आपत्ति में भी दुराचारिणी, नित्यकर्मत्यागी, पतित अथवा भगवद्द्वेषी से छोटे सिक्के या थोड़े धान का भी अनुचित दान ग्रहण न करो। इसका अभिप्राय है कि धर्मसेवा के लिए आवश्यक धन भी निषिद्ध उपायों से नहीं लेना चाहिए। अन्य उद्धरण में कहा है कि जो दूसरे के दोष खोजने में जन्मान्ध, परस्त्रीविषय में नपुंसक और परनिन्दा में मूक हों, वे प्रभु को अत्यन्त प्रिय हैं। यहाँ शब्दों का भाव है—परदोषान्वेषण से विरति, परस्त्री के प्रति विषयासक्ति का अभाव और निन्दा से संयम। इनसे धर्मविरुद्ध अर्थ तथा काम का निषेध सिद्ध है। उन्हें दूर से ही त्यागना चाहिए। जब साधारण धार्मिक व्यक्ति के लिए वे वर्ज्य हैं तो प्रपन्न के लिए और भी।
+
+धर्माविरुद्ध धन और भोग भी तीन प्रकार की संगति का नियम उलटने का बहाना नहीं होने चाहिए। भगवद्भागवतसेवा के लिए धनार्जन साधारणतः अधर्म नहीं, पर उसी के नाम पर चोरी, व्यभिचार अथवा दूसरा निषिद्ध कार्य कभी अनुमत नहीं। “मेरा अर्थसाधन स्वयं अधर्म नहीं” कहकर अनुकूल का तिरस्कार, प्रतिकूल का स्वार्थपूर्ण आदर या उदासीन को भागवततुल्य स्थान देना नहीं चाहिए। शास्त्र प्रयोजन और उसे पाने के साधन, दोनों को नियन्त्रित करता है। अब तीनों नियमों के पृथक् प्रमाण दिये जाते हैं।
+
+<!-- मूल पीडीएफ पृष्ठ १०७–१०९। -->
 </details>
 </details>
 
@@ -3536,6 +3888,19 @@ Los adecuados, los inadecuados y los que no son de estos dos.
 दूरतो निरस्तङ्गळ्—अपेक्षिक्कवे कूडादवैगळ्.  
 उपाधियाग—कारणमाग.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The *Prapannāmṛta* account adds details. Someone unable to teach may live in a small dwelling at the Lord's beloved Yādavācala, having put aside ego. If one can contemplate the Dvayamantra, one should do so tirelessly as long as one lives. If one's mind cannot be engaged even in that, one should stay humbly under the instructions of an accomplished Vaiṣṇava who knows and loves one as his own. Such options are undertaken in accordance with capacity. The text then presents the three classes: those opposed to Viṣṇu, those favourable to Him, and the ordinary bound persons who are neither. Fellowship with the favourable yields proper knowledge and assists liberation; the devotee should rejoice in their company as in beloved things. Fellowship with the opposed should be avoided as a danger. The indifferent are not to be mistaken for one's chief spiritual association. To dismiss devotees and cultivate opponents for wealth and pleasure is as insulting to the Lord as insulting an emperor's son before him, or as a queen making humiliating requests of an inferior while her husband stands able to provide. To place indifferent and favourable company on the same level shows failure to distinguish gold from iron or a jewel from a stone. The discourse ends by directing the disciples to honour and dwell with eminent Vaiṣṇava teachers who have renounced worldly cravings and are devoted to the Veda; such company helps secure what is good.
+
+<!-- Source PDF pp. 105–106. -->
+
+**Scriptural limits on seeking wealth and pleasure.** The same parting instructions explicitly forbid acceptance of even a small gift or a small quantity of grain, even in difficulty, from persons classified in the quotation as habitually immoral, fallen from obligatory observance or hostile to the Lord. The exposition's point is that money needed for religious service must not be acquired through prohibited sources. Another quoted verse commends those who are “born blind to the faults of others, eunuchs toward others' wives, and mute in regard to slander.” The idioms indicate not scrutinizing others to find faults, not harbouring sexual desire toward others' spouses, and not indulging in defamatory speech. These injunctions rule out *artha* and *kāma* opposed to dharma. Such pleasures and acquisitions are to be rejected from afar, not merely avoided when convenient. If they are forbidden to an ordinary religious person, they are all the more incompatible with the conduct of one who has surrendered.
+
+Nor can permissible wealth or pleasure be made into a pretext for reversing the three kinds of association. Fundraising for service to Bhagavān or a Bhagavata can be permissible, but it does not justify theft, sexual misconduct, or other forbidden acts. One cannot say “my financial interest is not intrinsically irreligious” and then disregard the instruction to honour the favourable, avoid corrupting opposition, and keep indifferent company in its proper place. The limits set by the Lord apply both to the end proposed and to the means taken to reach it. The commentator proceeds to cite separate authorities for each of the three rules.
+
+<!-- Source PDF pp. 107–109. -->
+</details>
 </details>
 
 ### शब्द-प्रमाणम्
@@ -3614,6 +3979,16 @@ Que aquellos que son adecuados **no deben ser tratados** sin tener en cuenta **s
 पिऱरुडैय दोषत्तैक् काण्बदु तूषिप्पदॆल्लाम् अर्थगामङ्गळडियागत् ताऩिरुक्कुमॆऩ्ऱु करुत्तु.  
 पलऩै नोक्काद पोदुम् सॆय्वदु तवऱे.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+For not neglecting the favourable, the *Śāṇḍilyasmṛti* is quoted [restoration uncertain]:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अनुकूल का अनादर न करने के लिए *शाण्डिल्यस्मृति* का वचन है—[कुछ शब्दों का पुनर्निर्माण सम्भावित है।]
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3657,6 +4032,13 @@ Que aquellos que son adecuados **no deben ser tratados** sin tener en cuenta **s
 > “A un hogar **no le gusta** alguien que **trata** a su hijo con desprecio;  
 > Así también a Bhagavān **no le gustan**  
 > **quienes no tratan** a sus bhaktas con el debido respeto ".
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+(3) यदि (2) करने में समर्थ न हो, तो आळ्वारों द्वारा पवित्र किए गए मन्दिरों में—भोजन पकाकर, चन्दन बनाकर, दीप जलाकर, तथा मन्दिरों में उपयोग के लिए मालाएँ गूँथकर—सेवा करना।
+
+(4) यदि (3) करने में समर्थ न हो, तो द्वय के अर्थ का ध्यान करना।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3726,6 +4108,27 @@ Que aquellos que son adecuados **no deben ser tratados** sin tener en cuenta **s
 
 अनादृतेति (4).
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+अनादृतसुतं गेही पुरुषं नाभिनन्दति ।
+तथा नार्चितसद्भक्तं भगवान्नाभिनन्दति ॥
+
+*Just as a householder does not approve of a man who dishonours his son, so the Lord does not approve of one who fails to honour a true devotee.*
+
+The word “just as” in the second half is to be carried back to the first. The parent is displeased at the dishonour shown to his child. The Lord, full of auspicious qualities, is likewise not pleased with failure to respect a distinguished devotee, and the enjoyment of His grace is thereby obstructed.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अनादृतसुतं गेही पुरुषं नाभिनन्दति ।
+तथा नार्चितसद्भक्तं भगवान्नाभिनन्दति ॥
+
+*जैसे गृहस्वामी अपने पुत्र का अनादर करनेवाले व्यक्ति से प्रसन्न नहीं होता, वैसे भगवान् अपने सच्चे भक्त का सत्कार न करनेवाले से प्रसन्न नहीं होते।*
+
+द्वितीय पङ्क्ति के *तथा* से पहली पङ्क्ति में *यथा* का अध्याहार है। पिता अपने पुत्र की उपेक्षा को स्वीकार नहीं करता; सर्वकल्याणगुणसम्पन्न भगवान् भी प्रिय महाभागवत की अनादरपूर्ण उपेक्षा से प्रसन्न नहीं होते। उनकी कृपा का अनुभव इसमें बाधित होता है।
+</details>
+
 </details>
 
 #### प्रतिकूल-संसर्ग-फले
@@ -3749,6 +4152,11 @@ That those who are unsuitable should not be associated with, is declared in the 
 <details><summary>Español</summary>
 
 Que los que **no son adecuados** no deben estar asociados, **se declara** en el Mahābhārata:
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+(5) यदि (4) करने में समर्थ न हो, तो किसी ऐसे श्रीवैष्णव की सद्भावना प्राप्त करना जो उसके प्रति अनुकूल हो और उसे अपना अनुयायी माने, और उसी के साथ अपना जीवन बिताना।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3803,6 +4211,17 @@ Que los que **no son adecuados** no deben estar asociados, **se declara** en el 
 
 उलगिल् क्रुहस्त्तऩाऩवऩ् तऩ् मगऩै अनादरिक्किऩ्ऱ पुरुषं—वेलैक्कारऩै, न अभिनन्दति—कॊण्डाडुवदिल्लै; अदु पोल् भगवाऩ् आप्त पक्तर्गळै अर्चियादवऩैक् कॊण्डाड माट्टाऩ्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+For avoiding company harmful to devotion, the *Mahābhārata* is cited:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+प्रतिकूलसंग निषेध में *महाभारत* का उद्धरण है—
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3897,6 +4316,22 @@ No habrá ningún beneficio de bañarse en las aguas sagradas ".
 अवरोडु कलप्पुण्डवरुक्कुमिल्लै.  
 मूढैरिति.  
 अज्ञाऩिगळुम् पाबत्तिले पऱ्ऱुळ्ळवरुम् क्रूर स्वबावमुळ्ळवरुम् पाञ्जरात्र तूषगर्गळुम् सेरत् तगादवर्गळ्.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+ये द्विषन्ति महात्मानं न स्मरन्ति च केशवम् ।
+न तेषां पुण्यतीर्थेषु गतिः संसर्गिणामपि ॥
+
+*Those who hate great Keśava or do not remember Him gain no saving benefit at holy bathing places; neither do those who share their company.* [The wording of the first half follows the Kannada text; its precise Sanskrit recension should be checked.] The exposition explains that bathing in the Gaṅgā, Yamunā and other sacred waters cannot undo the offence if one persists in hostility or in harmful association. A further *Śāṇḍilyasmṛti* passage warns against company with the ignorant, those devoted to wrongdoing, the cruel, and those who condemn the divine scriptures: such association can destroy even a devotion previously present. The force of the instruction is to protect one's remembrance and obedience rather than to claim that an individual can judge every other person's hidden spiritual state.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+ये द्विषन्ति महात्मानं न स्मरन्ति च केशवम् ।
+न तेषां पुण्यतीर्थेषु गतिः संसर्गिणामपि ॥
+
+*जो महात्मा केशव से द्वेष करते हैं अथवा उनका स्मरण नहीं करते, उन्हें पुण्यतीर्थों में भी अपेक्षित फल नहीं; उनके सहवासियों को भी नहीं।* [पहली पङ्क्ति की संस्कृत पाठभिन्नता जाँचने योग्य है।] भाव यह कि भगवद्द्वेष और हानिकारक सहवास के रहते गङ्गा-यमुना स्नान का पुण्यफल प्राप्त नहीं होता। *शाण्डिल्यस्मृति* का दूसरा वचन अज्ञानियों, पापासक्तों, क्रूरों और भगवच्छास्त्रदूषकों के सहवास से दूर रहने को कहता है; ऐसा संग पहले से विद्यमान भगवत्प्रीति को भी नष्ट कर सकता है। उपदेश का प्रयोजन अपनी भक्ति और आज्ञापालन की रक्षा है, न प्रत्येक व्यक्ति की छिपी अन्तःस्थिति पर निर्णायक दावा।
 </details>
 </details>
 
@@ -4008,6 +4443,17 @@ Entonces también se dice:
 प्रतिकूल-संसर्गस्य भगवत्-प्रेम-विनाशकत्वं प्रतपादि । 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जो मनुष्य इस प्रकार जीवन बिताने के योग्य है, उसे तीन विषयों में गर्तों (विघ्नों) से बचना है—(1) अनुकूल जन, (2) प्रतिकूल जन, तथा (3) जो न अनुकूल हैं न प्रतिकूल।
+
+अनुकूल श्रीवैष्णव हैं। प्रतिकूल वे हैं जो भगवान् के शत्रु हैं। जो न अनुकूल हैं न प्रतिकूल, वे संसार में स्थित जन हैं।
+
+प्रपन्न अनुकूल जनों को देखकर वैसे ही आनन्दित होगा जैसे चन्दन, पुष्प, चाँदनी तथा दक्षिण वायु को देखकर। जो न अनुकूल हैं न प्रतिकूल, उन्हें देखकर वह इस प्रकार आचरण करेगा मानो काष्ठ अथवा पत्थर देख रहा हो, और उनके प्रति तृण के समान उदासीनता का व्यवहार करेगा। यदि वे अनुकूल (ग्रहणशील) हों, तो उसे उन्हें सत्य का ज्ञान प्रदान करना चाहिए; अन्यथा उसे उनके शोचनीय भाग्य पर दया करनी चाहिए।
+
+धन तथा विषय-सुख की अभिरुचि ही ऐसे आचरण के मार्ग में बाधक है। यदि ऐसी अभिलाषा के कारण कोई मनुष्य किसी श्रीवैष्णव के प्रति अनादर अथवा तिरस्कार का व्यवहार करता है, तो वह भगवान् के क्रोध को उसी प्रकार भड़काता है जैसे कोई मनुष्य राजा की उपस्थिति में राजकुमार का अपमान करके राजा के क्रोध को भड़काता है। यदि इसी कारण से वह प्रतिकूल जनों के अधीन बना रहता है, तो वह भगवान् की घृणा को भड़काता है, जैसे किसी सम्राट् की महिषी अयोग्य जनों से भिक्षा माँगे। यदि वह उनके प्रति सम्मान का व्यवहार करता है जो न अनुकूल हैं न प्रतिकूल, तो भगवान् उसके प्रति कोई आदर नहीं रखेंगे, क्योंकि उसका ज्ञान उस व्यक्ति के समान है जो रत्न तथा पत्थर के बीच भेद नहीं कर सकता।
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऎऩ्ऱु प्रतिकूलसंसर्गम् भगवत्प्रेमत्तैयऴिक्कुमॆऩ्ऱु सॊल्लप्पट्टदु। 
@@ -4036,6 +4482,7 @@ Entonces también se dice:
 **ऎन्रु** - ऎम्बदागि, **प्रतिकूल-संसर्गम्** - प्रतिकूलरॊन्दिगॆ सेरिरुवदु, **भगवत्प्रेमत्तै** - नमगॆ भगवन्तनल्लिरुव भक्तियन्नु **अळिक्कमॆन्रु** - होगलाडिसुवदॆन्दु **शॊल्लप्पट्टदु** - हेळल्पट्टितु.
 
 </details>
+
 </details>
 
 #### उदासीन-त्यागे
@@ -4088,6 +4535,16 @@ Que aquellos que **no son** ni el uno ni el otro
 [^mk_437_1]: शांडिल्य स्मृति 3-18. कुलटा-कुलवन्नु बिट्टु अतिक्रमिसि नडॆयुव सूळॆ. षंड-नपुंसक, भ्रष्ट वैरि–शत्रु, काकिणी-बडिकासु.
 
 [^mk_438_5]: शांडिल्य स्मृति (1-121) मूढैः :-आत्मज्ञान शून्यरागि, अदरिंद पापाचरणॆ माडुववरॊडनॆयू, हागॆये क्रूर स्वभावदिंद कूडदवरॊडनॆयू, भगवच्छास्त्रगळन्नु दूषिसुवरॊडनॆयू संबंधवन्नु माडकूडदु. इवरॊडनॆ संबंधवन्नु बॆळॆसिदर भगवद्भक्तियु नाशवागि होगुत्तदॆ.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+For maintaining detachment from merely worldly company, the speech of Nārada is cited [first words provisionally restored]:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+उदासीनसंग की सीमा के लिए नारदजी का कथन दिया है—[कन्नड लिप्यन्तरण से सम्भावित संस्कृत पाठ:]
 </details>
 </details>
 
@@ -4189,6 +4646,26 @@ Que aquellos que **no son** ni el uno ni el otro
 अद्यप्रभृति इति.  
 हे लोका:—साधारण जनङ्गळे!
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+अद्यप्रभृति हे लोका यूयं यूयं वयं वयम् ।
+अर्थकामपरा यूयं नारायणपरा वयम् ।
+नास्ति सङ्गतिरस्माकं युष्माकं च परस्परम् ।
+वयं तु किङ्करा विष्णोर्यूयमिन्द्रियकिङ्कराः ॥
+
+*From this day, people of the world, you follow your course and we ours. Your minds are set on wealth and pleasure; ours upon Nārāyaṇa. Our chosen pursuits do not coincide: we serve Viṣṇu, while you serve the senses.* The distance described is a distinction in the ends of life and a refusal to make sense-enjoyment one's master. It stands alongside the earlier direction to teach those who show receptiveness and to respond with compassion to those who do not.
+
+<!-- Source PDF pp. 110–112. -->
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अद्यप्रभृति हे लोका यूयं यूयं वयं वयम् ।
+अर्थकामपरा यूयं नारायणपरा वयम् ।
+नास्ति सङ्गतिरस्माकं युष्माकं च परस्परम् ।
+वयं तु किङ्करा विष्णोर्यूयमिन्द्रियकिङ्कराः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4260,6 +4737,13 @@ Que aquellos que **no son** ni el uno ni el otro
 नीङ्गळ् अर्थगामङ्गळिले नोक्कुळ्ळवर्गळ्, नाङ्गळ्
 नारायणऩिडत्तिल्, उङ्गळुक्कुम् ऎङ्गळुक्कुम् सेर्क्कैयिल्लै, नाङ्गळ्
 विष्णुवुक्कु अडिमैगळ्; नीङ्गळ् इन्द्रियङ्गळुक्कु.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+*हे संसार के लोगो! आज से तुम अपने प्रयोजन में रहो और हम अपने में। तुम धन और भोग में लगे हो; हम नारायण में। हमारे जीवन का प्रधान आश्रय एक नहीं: हम विष्णु के सेवक और तुम इन्द्रियों के सेवक हो।* इसका आशय इन्द्रियभोग को अपना स्वामी न मानना है। वह पूर्वोक्त उपदेश के साथ ही पढ़ना चाहिए कि अनुकूल बननेवाले को तत्त्वज्ञान दो और अनुकूल न बननेवाले के प्रति करुणा रखो।
+
+<!-- मूल पीडीएफ पृष्ठ ११०–११२। -->
 </details>
 </details>
 
@@ -4504,6 +4988,74 @@ Se **puede preguntar**:
 इवऱ्ऱैप् पोल् मऱ्ऱवऱ्ऱैयुम् शास्त्र
 मुऱैयिलेये नडत्तवेण्डुम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Rāmānuja and Yāmuna both intend observance of scripture.** Having cited the parting instructions so fully, the commentator returns to the opening doubt: Rāmānuja's list names particular services but does not expressly enumerate every obligatory rite. Likewise Yāmuna's *Gītārthasaṅgraha* says that the devotee should perform the series of acts culminating in devotion “because it is pleasing,” or “solely from love.” Do these texts exclude scriptural obligation? The answer is no. Rāmānuja's command to “look where one puts the next foot” itself indicates attention to the scriptural rule that distinguishes what is permitted from what is not. The *Gītā*'s teaching that scripture is the standard of action and inaction tells one how to make the distinction. The five named services are illustrative and selective: they bring out the core of appropriate service, but do not annul the other prescribed daily and occasional acts. Even study and propagation of the *Śrībhāṣya* must follow proper methods, including the relation between teacher and pupil; one cannot teach, study, worship or act merely as fancy dictates and assume that the Lord must enjoy it. The verse on works done outside scriptural authority being *āsura*, contrary to divine command, is recalled.
+
+Nor does Yāmuna's phrase about love imply freedom to ignore injunctions. Love describes the devotional intention with which the prescribed action is done, not an alternative source of permission to do whatever one pleases. Yāmuna himself condemns action not warranted by scripture, whether it is called sacrifice, austerity or gift. The following exposition will explain further how his words concern the distinction between performing duties in expectation of fruit and performing them out of devotion, while retaining the governing force of the rule. Thus neither great teacher contradicts the Lord's command to use scripture as the authority for what is to be done.
+
+<!-- Source PDF pp. 113–114. -->
+
+**Three reasons why the surrendered must respect the scriptural path.** The argument just given is brought together in three parts. First, Rāmānuja explicitly rejects a life of doing whatever one happens to wish; unrestricted wandering in the exercise of mind, word and body is not the surrendered person's true nature. Second, Yāmuna declares conduct contrary to scripture to be *āsura*, opposed to the divine disposition and to the Lord's command. Third, the Lord Himself says that *śruti* and *smṛti* are His orders, so that violating them is betrayal of Him even if the violator calls himself a devotee. Together these authorities establish that service must remain subject to scriptural rule as long as the body lasts. They agree with one another because their intention is precisely to uphold the Lord's wish.
+
+Yāmuna's statement, a synopsis of the seventeenth chapter of the *Gītā*, is quoted:
+
+अशास्त्रमासुरं कृत्स्नं शास्त्रीयं गुणतः पृथक् ।
+लक्षणं शास्त्रसिद्धस्य त्रिधा सप्तदशोदितम् ॥२१॥
+
+*Everything contrary to scripture is demonic; what is scriptural is distinguished by the qualities, and the scripture-established threefold characterization is taught in the seventeenth chapter.* [The second half is a conjectural reconstruction from the printed Kannada transcription.] The commentary explains that action outside scripture is not acceptable: it transgresses God's command and does not yield the approved fruit. Scripturally authorized conduct, however, is itself distinguished according to the qualities governing the performer. The chapter discusses the words *oṃ*, *tat*, and *sat* as applied to sacrifices and other acts. The expositor interprets these in relation to ordinary Vedic observances, observances carried out by seekers of release, and those performed in differing orientations to their fruits. Because Yāmuna explicitly censures the unscriptural here, it is untenable to interpret his later injunction to act “out of love” as abolishing the rule.
+
+<!-- Source PDF pp. 115–116. -->
+
+The disputed verse from the *Gītārthasaṅgraha* is then explained phrase by phrase [Sanskrit spelling partly restored]:
+
+निजकर्मादि भक्त्यन्तं कुर्यात् प्रीत्यैव कारितः ।
+उपायतां परित्यज्य न्यसेद् देवे तु तामभीः ॥
+
+*One should perform one's own prescribed duties, beginning there and extending as far as devotion, because one is made to do so for the Lord's pleasure. Renouncing the notion that these are one's independent means, one should repose that responsibility in the Lord, without fear.*
+
+“Beginning with one's own work” includes the daily and occasional actions prescribed for one's condition, and sacrifices and the other relevant observances. “Ending with devotion” covers even the discipline of devotion. “Out of love” means that the Lord is the one for whose delight these actions are undertaken, and that He Himself causes the servant to perform them. “Renouncing their status as a means” rules out conceiving them as an independent device to produce liberation. It does **not** rule out performance of the actions. The surrendered person's conviction is that the Lord alone is the effective means and the bestower of the fruit; he is therefore fearless, having committed the burden to Him. The commentator recalls the maxim that even an unwise person does not act without a purpose, and explains that the purpose here is not an independently earned reward but the pleasure of the Lord. Yāmuna's *prītyaiva*, “from love alone,” thus excludes fruit-seeking as the governing thought, not the commands that determine what duty is.
+
+If an opponent insists that *prītyaiva* chiefly emphasizes the extraordinary motivating power of love in prescribed service, the result is still the same. The phrase *nijakarma*, “one's own duty,” itself presupposes that the particular actions belong to the performer according to a rule. What is appropriate for him and what is not is learned from scripture; it is not established by a preference that claims to stand above it. The beginning and end of the series—prescribed work and devotion—must themselves be identified according to scripture. Thus Yāmuna's wording supports regulation rather than displacing it.
+
+<!-- Source PDF pp. 117–118. -->
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**श्रीरामानुज और यामुनाचार्य, दोनों का शास्त्रानुसरण अभिप्रेत है।** चरमोपदेश के प्रमाणों के पश्चात् आरम्भिक शङ्का लौटती है। यतिराज ने विशेष कैङ्कर्यों का नाम लिया, प्रत्येक नित्यकर्म की गणना नहीं की। यामुनाचार्य ने *गीतार्थसङ्ग्रह* में कर्म से भक्तिपर्यन्त अनुष्ठान “प्रीति के कारण ही” करने को कहा। क्या इनसे शास्त्रीय बाध्यता हट गयी? नहीं। “आगे पाँव रखने की भूमि देखकर चलो”—यतिराज का यह वचन स्वयं शास्त्रविहित कार्य-अकार्य का विचार करने का उपदेश है। गीता का “कार्या-कार्यार्थ में शास्त्र ही प्रमाण है” उसका विवेचन करता है। पाँच विशेष कैङ्कर्य अन्यों के निषेधार्थ नहीं, वरन् सारभाग के उदाहरण हैं। श्रीभाष्य का अध्ययन-उपदेश भी गुरु-शिष्यक्रम तथा शास्त्रीय विधि से ही होगा; इच्छानुसार बिना नियम के करने से वह भगवत्प्रीतिकर नहीं ठहरता। अशास्त्रविहित यज्ञ, तप और दान को आसुर कहनेवाला प्रमाण भी स्मरण है।
+
+इसी प्रकार यामुनाचार्य का “प्रीत्येव” शास्त्र की जगह स्वच्छन्दता नहीं देता। वह विहित कर्म को फलव्यापार समझकर करने के स्थान पर प्रेमपूर्वक भगवत्कैङ्कर्य मानकर करने की मनोवृत्ति बताता है। यामुनाचार्य स्वयं अशास्त्रीय यज्ञ, तप, दान आदि की निन्दा करते हैं। आगे इस वाक्य का और विश्लेषण है। इसलिए इन महाचार्यों का उपदेश और भगवान् का शास्त्र को कार्य-अकार्यनिर्णय का प्रमाण बताना परस्पर विरोधी नहीं।
+
+<!-- मूल पीडीएफ पृष्ठ ११३–११४। -->
+
+**प्रपन्न के शास्त्रानुसरण के तीन प्रमाण।** पहले का तर्क तीन बिन्दुओं में समाहित है। प्रथम, श्रीरामानुज ने स्पष्ट कहा कि मन, वाणी और शरीर से इच्छानुसार भटकना प्रपन्न का स्वरूप नहीं। द्वितीय, यामुनाचार्य ने अशास्त्रीय आचरण को आसुर और भगवदाज्ञाविरुद्ध बताया। तृतीय, स्वयं भगवान् श्रुति-स्मृति को अपनी आज्ञा कहकर उनके उल्लङ्घन को, भक्त के द्वारा किये जाने पर भी, द्रोह कहते हैं। इन तीनों से सिद्ध है कि देहधारण तक कैङ्कर्य शास्त्रनियमन के अधीन है। आचार्यों का अभिप्राय परस्पर तथा भगवदभिप्राय से एक है।
+
+यामुनाचार्य का गीतासप्तदशाध्यायसङ्ग्रहरूप वचन है—[संस्कृत पाठ में कुछ सम्भावित संशोधन हैं।]
+
+अशास्त्रमासुरं कृत्स्नं शास्त्रीयं गुणतः पृथक् ।
+लक्षणं शास्त्रसिद्धस्य त्रिधा सप्तदशोदितम् ॥२१॥
+
+*समस्त अशास्त्रीय आचरण आसुर है। शास्त्रसम्मत आचरण गुणभेद से भिन्न-भिन्न है; सत्रहवें अध्याय में शास्त्रसिद्ध आचरण के तीन विभाग बताये गये हैं।*
+
+अशास्त्रीय कर्म प्रभु की आज्ञा के विरुद्ध होने से त्याज्य और अभीष्टफलविहीन है। शास्त्रीय कर्म के भी गुणानुसार भेद हैं। *ॐ, तत्, सत्* के प्रयोग की गीता में व्याख्या है। टीकाकार सामान्य वैदिक कर्म, मोक्षाभिलाषियों के कर्म और फलाभिसन्धियुक्त कर्म के भिन्न स्वरूपों से उनका सम्बन्ध दिखाते हैं। जहाँ यामुनाचार्य अशास्त्रीय कर्म की ऐसी निन्दा करते हैं, वहाँ आगे “प्रीति से ही कर्म करे” को शास्त्रत्याग का विधान बताना अशक्य है।
+
+<!-- मूल पीडीएफ पृष्ठ ११५–११६। -->
+
+*गीतार्थसङ्ग्रह* के विवादित श्लोक का पदार्थ करते हैं—[संस्कृत के कुछ पद क्षतिग्रस्त पाठ से सम्भावित रूप में हैं।]
+
+निजकर्मादि भक्त्यन्तं कुर्यात् प्रीत्यैव कारितः ।
+उपायतां परित्यज्य न्यसेद् देवे तु तामभीः ॥
+
+*अपना विहित कर्म आरम्भ से भक्तिपर्यन्त, भगवान् द्वारा प्रीतिपूर्वक प्रवृत्त कराया गया समझकर करे। उन कर्मों को स्वतन्त्र उपाय मानने की बुद्धि त्यागकर उस उपायभार को निर्भय होकर भगवान् में रखे।*
+
+“निजकर्मादि” में अपने वर्णाश्रमोचित नित्य-नैमित्तिक कर्म तथा यज्ञादि आते हैं। “भक्त्यन्तम्” से भक्तियोगपर्यन्त का समावेश है। “प्रीत्यैव कारितः” का अर्थ है कि प्रभु की प्रीति के लिए वही प्रभु हमसे सेवा कराते हैं। “उपायतां परित्यज्य” का अभिप्राय उन कर्मों में स्वतन्त्र मोक्षसाधनत्व की बुद्धि छोड़ना है, न कर्मों को ही छोड़ देना। सर्वफलप्रद परमेश्वर स्वयं उपाय हैं; उन पर भार रखकर प्रपन्न निर्भय होता है। “कोई मूर्ख भी बिना प्रयोजन के कार्य नहीं करता” इस न्याय का यहाँ उत्तर है कि अभीष्ट प्रयोजन व्यक्तिगत फल का स्वतन्त्र उपार्जन नहीं, भगवत्प्रीति है। अतः *प्रीत्येव* फलसाधनबुद्धि को हटाता है, शास्त्रीय आज्ञा को नहीं।
+
+मान लें कोई कहे कि “प्रीति से ही” का मुख्य आशय शास्त्रविहित कार्य में प्रेम की विशेष प्रेरकता है; तब भी शास्त्रनियमन का निषेध नहीं होता। *निजकर्म* शब्द से ही सिद्ध है कि ये व्यक्ति के लिए उपयुक्त और विहित कर्म हैं। “मेरे लिए कौन-सा कार्य है और कौन-सा अकार्य”, यह विवेक शास्त्र से ही मिलता है। निजकर्म और भक्तियोग, दोनों के स्वरूप का प्रमाण भी शास्त्र है। इसीलिए यामुनाचार्य की वाणी शास्त्र का विरोध नहीं, समर्थन करती है।
+
+<!-- मूल पीडीएफ पृष्ठ ११७–११८। -->
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4576,6 +5128,16 @@ Se **puede preguntar**:
 विष्णु किंकरनल्ल ऎंदु **अडिमैकॊळ्ळुहिर**-कैंकर्यवन्नु स्वीकरिसुव भगवंतनु कृपॆ माडि हेळिरुवुदरिंदलू, प्रपन्ननाद इवनु शरीरदॊडनॆ ई लोकदल्लि इरुव पर्यंत शास्त्रवश्यनागिरबेकॆंबुदु **तिरुवुळ्ळम्**-श्री भाष्यकारर हृदय.
 
 [^mk_440_1]: अशास्त्रमासुरं कृत्स्नं शास्त्रीयं गुणतः पृथक्। लक्षणं शास्त्रसिद्धस्य त्रिधा सप्तदशोदितम्॥ गीतार्थ संग्रह (21) शास्त्रविरुद्धवाददु ऎल्ला असुर स्वभाववादद्दु. शास्त्रीयवादद्दु सत्त्वोत्तर गुणदिंद माडल्पडुवुदाद्दरिंद बेरॆ. शास्त्रसिद्धवाद कर्मवु सात्विक, राजस, तामसवॆंदु मूरु विधवागिदॆ. अवुगळ लक्षणवु गीतॆय हदिनेळने अधिकारदल्लि हेळिदॆ.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**A direct authority concerning the surrendered person.** Perhaps, the objection continues, Yāmuna was speaking about the aspirant practising devotion, not someone who has fully surrendered. The exposition therefore quotes the *Lakṣmītantra* from its chapter on surrender. The passage, presented in the name of Śrī herself, expressly addresses a wise person who has undertaken refuge [some words in the Sanskrit transcription are uncertain]:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**प्रपन्नविषयक प्रत्यक्ष प्रमाण।** यदि फिर कहा जाए कि यामुनाचार्य का कथन भक्तियोगी पर लागू है, पूर्ण शरणागत पर नहीं, तो *लक्ष्मीतन्त्र* के प्रपत्त्यध्याय से स्वयं श्री का वचन सुनना चाहिए—[कन्नड पाठ से पुनर्निर्मित श्लोक; कतिपय अक्षर संदिग्ध हैं।]
 </details>
 </details>
 
@@ -4655,6 +5217,30 @@ Como dice Aḷavandār,
 
 [^mk_441_1]: गीतार्थ संग्रह 32. निजकर्म– तन्न वर्णाश्रमगळिगॆ अनुगुणवागि शास्त्रगळु विधिसिरुव कर्मगळन्नू, भक्ति योगवन्नू प्रीति पूर्वकवागिये माडबेकु. हागॆ माडुवाग आ कर्मगळे मोक्षक्कॆ साधनगळॆंब बुद्धियन्नु बिट्टु, मोक्षक्कॆ साक्षादुपायनाद भगवंतनल्लि अवुगळन्नु अर्पिसबेकु. अंदरॆ भगवत्प्रीत्यर्थवागि माडुत्तेनॆंदु अनुसंधान माडबेकु. अदरिंद प्रीतनाद भगवंतनु मोक्षवन्नु कॊडुत्तानॆ. अवने उपायवॆंदर्थ. अभीः–देवतांतरगळु एनु माडुत्तवॆयो ऎंब भयविरबारदु,
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+अविप्लवाय धर्माणां पालनाय कुलस्य च ।
+सङ्ग्रहाय च लोकस्य मर्यादास्थापनाय च ॥
+प्रियाय मम विष्णोश्च देवदेवस्य शार्ङ्गिणः ।
+मनीषी वैदिकाचारं मनसापि न लङ्घयेत् ॥
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अविप्लवाय धर्माणां पालनाय कुलस्य च ।
+सङ्ग्रहाय च लोकस्य मर्यादास्थापनाय च ॥
+प्रियाय मम विष्णोश्च देवदेवस्य शार्ङ्गिणः ।
+मनीषी वैदिकाचारं मनसापि न लङ्घयेत् ॥
+
+*धर्मों के अविच्छिन्न पालन, कुल के संरक्षण, लोकसङ्ग्रह, मर्यादा की स्थापना तथा मुझ लक्ष्मी और देवाधिदेव शार्ङ्गधनुर्धर विष्णु की प्रीति के लिए विवेकी पुरुष वैदिक आचार को मन से भी न लाँघे।*
+
+पाँच कारण हैं। शास्त्रविहित धर्म अक्षुण्ण रहें। कुल और गुरु-शिष्यपरम्परा सुरक्षित रहें। लोकसङ्ग्रह हो—अज्ञजन श्रेष्ठ प्रपन्न का अनुसरण करके ठीक मार्ग पर आयें। धर्ममर्यादा स्थापित रहे और उसके सामाजिक उदाहरण का लोप न हो। अन्त में भगवान् तथा श्री को प्रसन्नता हो। गीता का लोकसङ्ग्रह के लिए कर्म करने का उपदेश स्मरणीय है। *मनसापि* कहने से मन में भी मर्यादा का उल्लङ्घन वर्ज्य है; तब वाणी तथा शरीर से करना और भी अनुचित है। इसीलिए प्रपन्न की शास्त्रवश्यता के विषय में लक्ष्मीतन्त्र का प्रमाण निर्णायक रूप से दिया है।
+
+<!-- मूल पीडीएफ पृष्ठ ११९–१२०। -->
+
+**मर्यादाभङ्ग का अनिष्ट।** लक्ष्मीतन्त्र आगे दृष्टान्त देता है। किसी राजा ने प्रजाहित तथा कृषि के विकास के लिए सुन्दर नदी अथवा सिंचाई की धारा बनायी। राजा का अत्यन्त प्रिय पुत्र भी, भले स्वयं उस जल का इच्छुक न हो, उसका बाँध तोड़कर उसे नष्ट करे तो राजदण्ड का भागी बनेगा। इसी प्रकार प्रपन्न शरणागति के कारण परमप्रिय है, पर अपनी मुक्ति के लिए विशेष कर्मफल की आवश्यकता न रहने पर भी वेदनिर्मित मर्यादा तोड़े तो स्वामी की अप्रसन्नता होगी। उद्धृत श्लोक के कुछ अंश इस प्रकार हैं—[पाठ आंशिक रूप से क्षतिग्रस्त:]
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4683,6 +5269,11 @@ are inconsistent with his Nature which is godl.
 
 Esas secciones que **se oponen** a los Śāstras  
 **son inconsistentes** con su naturaleza que es piadosa.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+श्रीरामानुज ने आगे उपदेश दिया—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4747,6 +5338,7 @@ Esas secciones que **se oponen** a los Śāstras
 वैष्णवऩल्लऩॆऩ्ऱदाम्.  
 तऩ् इष्टप्पडि सॆय्वदु तगादु, अवऩ्
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4815,6 +5407,46 @@ Esas secciones que **se oponen** a los Śāstras
 **"श्रुतिः** - वेदवु, **स्मृति** - स्मृतियू सह, **मम आज्ञैव** - नन्न आज्ञा-रूपवादुदॆ, आदुदरिन्द, **यः** - यावनु, **तां** - आ आज्ञॆयन्नु **उल्लङ्घ्य** - मीरि, **वर्तते** - प्रवर्तिसुत्तानो, **सः** - आतनु, **आज्ञा-च्छेदी** - आज्ञॆयन्नु निराकरिसिदवनु, आदुदरिन्द **मम द्रोही** - ननगॆ द्रोह माडिदवनु, आतनु, **मद्-भक्तो ऽपि** - नन्नन्नु स्मरिसुव भक्तनादरू, **न वैष्णवः** - आतनु विष्णु-सम्बन्धवुळ्ळवनल्लवादुदरिन्द आतनिगॆ याव विध श्रेयस्सू इल्लवॆम्ब भाववु"
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+*For the non-disruption of the dharmas, the preservation of one's lineage, the right guidance of the world, the establishment of the proper bounds of conduct, and for the pleasure of Me and of Viṣṇu, the God of gods who bears the Śārṅga bow, a discerning person should not transgress Vedic conduct even in thought.*
+
+Five reasons are enumerated. One must not destroy the continuance of the Veda-enjoined duties. One must protect the family and the orderly succession of teacher and pupil, which also belongs to the idea of a lineage. One must assist the world's welfare: less-informed people imitate what they see those of acknowledged standing do. One must preserve and display the bounds of right conduct, instead of erasing them through a public example of indiscipline. And one must give pleasure to Śrī and to the Lord of Śrī. The *Gītā*'s command to act in view of the welfare and cohesion of the world is recalled. Because the text says “even in thought,” overt infringement by speech or bodily action is still more plainly excluded. This is why the *Lakṣmītantra* is presented as decisive against the claim that surrender dissolves every obligation.
+
+<!-- Source PDF pp. 119–120. -->
+
+**The consequence of crossing the boundary.** The *Lakṣmītantra* next illustrates what happens when a person especially favoured by a ruler destroys one of the ruler's useful public works. The text compares scriptural order to a beautiful river or irrigation channel created by a king for the benefit of the people and for abundant crops. Even his favourite son or other beloved person, though he has no need of the water for his own purposes, may not break the bank and ruin it. If he does so, the king will punish him. Correspondingly, a person dear to the Lord through surrender must not destroy the limit established by His Veda, even if his own salvation no longer depends upon earning the fruit of its particular works. One portion of the transmitted verse reads [restoration partly uncertain]:
+
+यथा हि वल्लभो राज्ञो नदीं राज्ञा प्रवर्तिताम् ।
+लोकोपयोगिनीं रम्यां बहुसस्यविवर्धिनीम् ॥
+लङ्घयेत् ... अनपेक्षोऽपि तां प्रति ।
+एवं विलङ्घयन् मर्त्यो मर्यादां वेदनिर्मिताम् ।
+प्रियोऽपि न प्रियोऽसौ मे मदाज्ञाव्यतिवर्तनात् ॥
+
+*As a person beloved of a king, despite having no need of a river made by that king for the welfare and nourishment of his subjects, would offend the king by destroying its bank, so a mortal who breaks the bounds laid down by the Veda, although previously dear to Me, ceases to be dear because he has overstepped My command.*
+
+Here the river's public usefulness recalls the *Gītā*'s emphasis on the welfare of the world; its beauty conveys that conformity to the Lord's ordinance is fitting and delightful for a servant. The clause “even though without need of it” answers the argument that the completed means makes the action unnecessary for one's own salvation. The favoured prince is the surrendered person: he is deeply loved, yet favour does not make it acceptable for him to damage the Lord's order. The commentator stresses that this passage is directed to the surrendered and cannot be dismissed as an instruction solely for others.
+
+<!-- Source PDF pp. 121–122. -->
+
+**Displeasure, expiation, and the assured goal.** What if a surrendered person transgresses and thereby incurs the Lord's displeasure? The text says that if he does not undertake the appropriate expiation—here expressed as seeking forgiveness and renewed recourse to the Lord—he may, before liberation, undergo an unwelcome consequence suited to his condition. The severity and timing should not be confused with the cancellation of the Lord's promise of final protection. An aspirant relying on another means may not be constrained to obtain liberation in this very life and may undergo further births. A surrendered person who has entrusted the burden with the prayer for the goal at the end of this body is, by that commitment, not destined to another birth; correction may occur within this life through the remaining portion of his karmic experience. An alternative explanation transmitted by a commentator interprets “suited to the condition” as referring specifically to a comparatively small correction suitable for one whose burden has been laid down. The main point is that the absence of a new need to earn salvation does **not** mean that later transgression is without consequences.
+
+Some people contend that a surrendered person needs no expiation whatever for subsequent offences because the compassionate Lord must simply overlook them. The exposition rejects that conclusion. If he has incurred divine displeasure through disobedience, it is right to acknowledge the wrong and seek pardon; the Lord's promised protection is not an indulgence to offend Him. The commentator distinguishes penalties falling within embodied life from the promised final destination, and cautions against turning the certainty of deliverance into indifference to the Lord's feeling.
+
+<!-- Source PDF pp. 123–124. -->
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यथा हि वल्लभो राज्ञो नदीं राज्ञा प्रवर्तिताम् ।
+लोकोपयोगिनीं रम्यां बहुसस्यविवर्धिनीम् ॥
+लङ्घयेत् ... अनपेक्षोऽपि तां प्रति ।
+एवं विलङ्घयन् मर्त्यो मर्यादां वेदनिर्मिताम् ।
+प्रियोऽपि न प्रियोऽसौ मे मदाज्ञाव्यतिवर्तनात् ॥
+
+*जैसे प्रिय राजपुत्र को अपने लिए उपयोग न होने पर भी जनोपकारी नदी के बाँध को तोड़ने से राजा का दण्ड मिलेगा, वैसे वेदनिर्मित मर्यादा का अतिक्रमण करनेवाला, पहले मुझे प्रिय होने पर भी, मेरी आज्ञाभङ्ग के कारण अप्रिय हो जाता है।*
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4837,6 +5469,11 @@ Esas secciones que **se oponen** a los Śāstras
 <details><summary>Español</summary>
 
 ~~ Además ~~ Esto ha sido dicho por el Señor, que tiene derecho a nuestro servicio.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'मनुष्य को किसी भी परिस्थिति में, और संकट-काल में भी, किसी अव्यभिचारिणी स्त्री (अ-सती), नपुंसक, पतित अथवा शत्रु से कोई भेंट—एक कौड़ी भी—स्वीकार नहीं करनी चाहिए।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4863,6 +5500,7 @@ Esas secciones que **se oponen** a los Śāstras
 त्तिल् प्रीतियो अदैच् चॆय्यलामॆऩ्ऱु तॆरिवदाल् शास्त्रीयमे
 वेण्डुमॆऩ्बदिल्लै यॆऩ्गिऱ आक्षेपत्तैप् परिहरिक्किऱार् निजेति.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4931,6 +5569,19 @@ Mientras **viva** en el cuerpo.
 [[P1455]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+नदी का जनोपकार गीता के लोकसङ्ग्रह को स्पष्ट करता है। “रमणीय” विशेषण से शास्त्रीय मर्यादा सेवक के लिए प्रिय एवं शोभनीय बतायी है। “उस नदी की अपने लिए अपेक्षा न होते हुए भी” कहने से सिद्ध है कि स्वयं मोक्षफल के साधन की आवश्यकता न होना सार्वजनिक मर्यादा तोड़ने की अनुमति नहीं। प्रिय राजपुत्र प्रपन्न का दृष्टान्त है, जो भगवदनुग्रह का पात्र है, पर उस प्रियता के कारण स्वामी के विधान को बिगाड़ नहीं सकता। व्याख्याकार विशेष कहते हैं कि वचन प्रपन्न पर ही लागू है; उसे अप्रपन्न के लिए कहकर अलग नहीं किया जा सकता।
+
+<!-- मूल पीडीएफ पृष्ठ १२१–१२२। -->
+
+**भगवदप्रीति, प्रायश्चित्त और निश्चित मोक्ष।** प्रपन्न से यदि शास्त्रमर्यादाभङ्ग हो और भगवदप्रीति उत्पन्न हो, तो क्या करना है? उसका प्रायश्चित्त, यहाँ क्षमा माँगकर पुनः शरणागति करना, अवलम्बन करे। न करे तो मुक्ति से पूर्व अपनी स्थिति के अनुरूप कोई अप्रिय फल भोग सकता है। इसका अर्थ भगवान् की अन्तिम रक्षणप्रतिज्ञा टूटना नहीं। अन्य उपाय में लगे साधक का मोक्ष आवश्यक रूप से इसी जन्म में हो, यह नियम नहीं; उसे अन्य जन्म भी हो सकता है। जिस प्रपन्न ने इस देह के अन्त में परमपदप्राप्ति का भार प्रभु पर रखा है, उसके लिए दूसरी देह की अपेक्षा नहीं। उसके प्रारब्ध के अन्तर्गत इसी जीवन में शिक्षा सम्भव है। किसी उत्तरव्याख्याकार ने “अधिकारानुरूप” का अर्थ न्यस्तभार प्रपन्न के अनुरूप अल्पदण्ड बताया है। भिन्न अर्थ होने पर भी मुख्य बिन्दु यह है कि उपाय की पूर्णता उत्तरापराध के फल से सम्पूर्ण उदासीनता की अनुमति नहीं देती।
+
+कुछ लोग कहते हैं कि प्रपन्न के उत्तरापराध में प्रायश्चित्त की कोई आवश्यकता नहीं, क्योंकि करुणामय भगवान् उन्हें स्वतः क्षमा कर देंगे। यह मत यहाँ स्वीकार नहीं। आज्ञाभङ्ग से अप्रसन्नता हुई तो अपराध स्वीकार कर क्षमा माँगना उचित है। प्रभु की रक्षा-प्रतिज्ञा अपराध करते रहने का विशेषाधिकार नहीं। देहयात्रा के भीतर सम्भव अप्रिय परिणाम और अन्तिम मोक्षप्राप्ति को अलग-अलग समझना चाहिए।
+
+<!-- मूल पीडीएफ पृष्ठ १२३–१२४। -->
+</details>
 </details>
 
 ## यामुनोपदेशः
@@ -4975,6 +5626,11 @@ Uno **debe realizar** todo, **dirigido** por el amor solo (del Señor).
 Uno **debe renunciar** a la noción de que estos **son** upāyas o medios (para alcanzar los fines de uno).  
 Uno **debe colocar** el upāya, sin miedo, en Dios;  
 (es decir) uno **debe darse** cuenta de que Bhagavān es solo el upāya) ".
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'वे मुझे प्रिय हैं जो अन्यों के दोषों के प्रति जन्म से अन्धे हैं, अन्यों की स्त्रियों के विषय में नपुंसक हैं, और अन्यों की निन्दा के विषय में मूक हैं।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5056,6 +5712,21 @@ Uno **debe colocar** el upāya, sin miedo, en Dios;
 
 ऎऩ्ऩुडैय मगिऴ्च्चिक्कागवुम्, अऩैवरुक्कुम् तेवऩुम् सार्ङ्गम् ऎऩ्ऩुम् विल्लै उडैयवऩुम् आगिय ऎम्बॆरुमाऩिऩ् मगिऴ्च्चिक्कागवुम् आगुम्।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+For a person whose nature is governed by *sattva*, the greatest distress is not fear of physical punishment but the knowledge that he has displeased Bhagavān. The soul has sought the company of the pure, the teaching of the ācārya, and surrender for precisely the sake of the Lord's pleasure. If the outcome of his own act is divine displeasure, he regards it as worse than hell. This is a comparison concerning his grief; it is not a statement that the surrendered soul must fall into hell. A verse is cited to the effect that Bhagavatas do not become Yama's subjects. The words of Yama in the *Viṣṇupurāṇa* likewise direct his servant to keep away from those who sincerely say, “Lotus-eyed Vāsudeva, Viṣṇu, Upholder of the earth, infallible Bearer of conch and discus, be our refuge.” The author also recalls his *Abhītistava*, which speaks of release from the fear of hell.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+सत्त्वप्रधान प्रपन्न के लिए शारीरिक दण्ड का भय मुख्य नहीं; “मेरे कारण भगवान् अप्रसन्न हुए” यह ज्ञान ही सबसे बड़ा क्लेश है। भगवत्प्रीति के लिए ही उसने सत्सङ्ग, आचार्योपदेश और भारन्यास प्राप्त किये। यदि अपनी चेष्टा से अप्रीति हुई, तो उसे नरक से भी अधिक दुःखद मानता है। यह उसकी मनोव्यथा का दृष्टान्त है; इसका अर्थ प्रपन्न को वास्तविक नरकप्राप्ति का निर्णय नहीं। एक वचन भागवतों को यमलोक से रहित बताता है। *विष्णुपुराण* में यम अपने दूत को उन भक्तों से दूर रहने को कहते हैं जो “हे कमलनयन वासुदेव! हे विष्णु! हे धरणीधर! हे अच्युत! हे शङ्खचक्रपाणि! आप हमारे शरण बनें” कहते हैं। *अभीतिस्तव* में भी नरकपतनभय के निवारण की चर्चा है।
+
+प्रपन्न का क्लेश प्रभु के कैङ्कर्यसुख से सम्बन्धित है। सीताजी के समान, जिनका भाव है कि राम का साथ स्वर्ग और राम का वियोग नरक है, वह भगवदप्रीति को असह्य वियोग मानता है। अपने अपराध से प्रभुसान्निध्य के अनुभव में विलम्ब भी उसे पीड़ा देता है। इसलिए केवल “मेरा मोक्ष तो निश्चित है” सोचकर निश्चिन्त नहीं रहता, अपितु क्षमा माँगकर उपयुक्त पुनःशरणागति से अप्रीति दूर करता है। टीका बताती है कि आगे चरमश्लोकाधिकार में भी सिद्ध होगा: जानबूझकर अपराध करना प्रपन्न के सामान्य स्वरूप के अनुकूल नहीं; फिर भी हो जाए तो विधिवत् प्रायश्चित्त से शान्त हो सकता है।
+
+<!-- मूल पीडीएफ पृष्ठ १२५–१२६। -->
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5147,6 +5818,41 @@ y esta idea **se elabora** en
 प्रीत्यैव ऎऩ्गिऱ
 एवकारत्ताल् प्रीति सॆय्विक्किऱदे यल्लदु शास्त्रम् सॆय्विक्किऱदिल्लै
 यॆऩ्ऱु शास्त्र निषेधम् सॆय्वदु इल्लै.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+क्षमा माँगने के बाद भगवान् की अप्रसन्नता शमित होती है। वे स्वभावतः *सर्वभूतानां सुहृत्*, सभी जीवों के मित्र हैं। वे जगत्पिता और जगद्गुरु भी हैं। पिता का पुत्र से और गुरु का शिष्य से स्वाभाविक स्नेह रहता है; फिर परमेश्वर का सभी चेतनों से सहज सौहार्द होना आश्चर्य नहीं। तथापि पुत्र अथवा शिष्य का अनुचित कर्म उस स्नेह में प्रसङ्गविशेष से अप्रसन्नता ला सकता है। वैसे देह-इन्द्रियसम्बन्ध से जीव के अपराध भगवान् को अप्रिय होते हैं। उस अप्रीति के शमन तक भक्त को मानो काँटा चुभने जैसा क्लेश रहता है। इसीलिए वह क्षमायाचना और शरणागति द्वारा शीघ्र समाधान चाहता है।
+
+किन्तु कुछ व्यक्ति प्रपन्न कहलाकर भी भगवदप्रीति से दुःखी नहीं दिखते, प्रायश्चित्त भी नहीं करते। उनके लिए “असह्य क्लेश” कैसे कहेंगे? उत्तर है—जिसमें प्रभु की अप्रसन्नता से तनिक भी वेदना नहीं, उसमें प्रभु के प्रति यथार्थ प्रेम तथा कैङ्कर्यरुचि है या नहीं, इस पर सन्देह हो सकता है। *प्रीतिरूपमनुध्यानं भक्तिः*—प्रेमपूर्ण अनुध्यान ही भक्ति है। प्रेम हो तो सेवा की तीव्र इच्छा भी होगी। मुक्ति का स्वरूप भी प्रभुसन्निधि में नित्य कैङ्कर्य है। प्रभुप्रीति और सेवासाम्राज्य की अभिलाषा न हो तो प्रपत्तिस्वरूप की सिद्धि स्वतः मान लेना उचित नहीं। सच्चा सेवक अपराध जानकर दुःखी होता है और अप्रीति के शमन का प्रयत्न करता है।
+
+<!-- मूल पीडीएफ पृष्ठ १२७–१२८। -->
+
+**रहस्यत्रय में शास्त्रीयनियमन का स्थान।** शास्त्रीय आज्ञापालन यदि इतना आवश्यक है, तो तीन रहस्यों के अर्थ में इसका स्थान होना चाहिए। वह भगवद्प्रीति के विरोधियों की निवृत्ति के अनुसंधान में है। “मैं प्रभु को हर्षित करूँगा” इस वचन से मुख्य प्रयोजन भगवत्प्रीति स्पष्ट है। उनकी आज्ञा तोड़ना उसी प्रयोजन का विरोधी है; अतः उसका परित्याग करना आवश्यक। शास्त्र प्रभु की आज्ञा है, इसलिए शास्त्रपालन प्रभु को प्रसन्न करने की इच्छा से अलग नहीं। मूलमन्त्र तथा द्वय के *नमः* से सेवा और उसके फल में स्वतन्त्र ममकार का त्याग सूचित है। चरमश्लोक का “मैं सब पापों से मुक्त करूँगा” भी आदेश-विरुद्ध अपराधों की निवृत्ति का स्मरण कराता है। प्रभु जिन दोषों से छुड़ाते हैं, उन्हीं में लगे रहने की अनुमति इस वचन में नहीं है।
+
+अब उपायकर्तव्य की पूर्णता से पूर्व और पश्चात् शास्त्रानुसरण का भिन्न प्रयोजन बताया जाता है। जिसने भक्ति अथवा प्रपत्ति के उपाय का कार्य अभी पूरा नहीं किया, उसके लिए नियमपालन उपाय की पूर्णता में बाधाओं का निवारण है। जिसने भारन्यास करके उपाय पूरा कर लिया, उसके लिए नियमपालन प्राप्यकैङ्कर्य में बाधा तथा भगवदप्रीति का निवारण है। यह भेद अगले पृष्ठ पर आगे स्पष्ट होता है।
+
+<!-- मूल पीडीएफ़ के पृ. १२९–१३०। -->
+
+**शास्त्रानुसार कैङ्कर्य के दो प्रयोजन।** पहले किया गया भेद ध्यान में रखना चाहिए। जिसने मोक्षोपाय का अनुष्ठान अभी पूरा नहीं किया है, उसके लिए विधिपालन उस उपाय की सिद्धि में आने वाले विघ्नों को दूर रखता है और भगवान् की प्रसन्नता का कारण बनता है। जिसका शरणागति-रूप उपाय सम्पन्न हो चुका है, उसके लिए यही पालन कोई नया मोक्षोपाय नहीं हो जाता। वह आज्ञालङ्घन से उत्पन्न अप्रसन्नता को दूर रखता और भगवान् को प्रसन्न करता है। इस प्रकार एक ही विहित कर्म का प्रयोजन कर्ता की स्थिति के अनुसार भिन्न हो सकता है। भोग की कामना रखने वाला और मोक्ष की आकांक्षा रखने वाला शरणागति करते समय एक ही फल का संकल्प नहीं करता। इसी प्रकार नित्य कर्तव्यों के अतिरिक्त, भगवान् से अनुमत कोई सेवा भी उनकी प्रसन्नता के लिए की जा सकती है; उसे मोक्ष के साधन के साथ मिला नहीं देना चाहिए।
+
+इस भेद को स्पष्ट करने के लिए आचार्य स्वयं कारिकाएँ कहते हैं। शास्त्रीय कैङ्कर्य की पद्धति दो प्रकार की है—आज्ञा और अनुज्ञा:
+
+> आज्ञानुज्ञाविभागेन द्विधा शास्त्रीयपद्धतिः ।
+> निग्रहानुदयायाद्या परा तत्तत्फलाप्तये ॥१०॥
+
+*आज्ञा और अनुज्ञा के भेद से शास्त्रीय पद्धति दो प्रकार की है। पहली भगवान् के निग्रह का प्रसङ्ग न आने देने के लिए है और दूसरी अपने-अपने विहित फल की प्राप्ति के लिए है।* [अनुमानपूर्वक पाठ-संशोधन: मुद्रित श्लोक के कुछ अक्षर अस्पष्ट हैं।]
+
+आज्ञा-कैङ्कर्य करना अनिवार्य है। उसका त्याग भगवान् की आज्ञा का उल्लङ्घन होने से दोष उत्पन्न करता है; विधिपूर्वक अनुष्ठान करने से वह अप्रसन्नता नहीं होती। अनुज्ञा-कैङ्कर्य सर्वत्र अनिवार्य न होकर शास्त्र द्वारा स्वीकृत है। उसकी विधि में निर्दिष्ट फल उसका विशेष प्रयोजन है। प्रपन्न के लिए उस फल के स्थान पर भगवान् की प्रसन्नता अभीष्ट हो सकती है; बन्धनकारी लौकिक फल नहीं। दोनों ही भगवत्कैङ्कर्य हैं, किन्तु उन्हें न करने का परिणाम समान नहीं है।
+
+> अनुज्ञया प्रवृत्तेऽपि क्रमकोपादिसम्भवे ।
+> आज्ञातिक्रमदोषः स्यादतो नियमो दुरत्ययः ॥११॥
+
+*अनुज्ञा के आधार पर आरम्भ किये हुए कर्म में भी यदि विहित क्रम का भङ्ग आदि हो, तो आज्ञालङ्घन का दोष होता है। अतः शास्त्रीय नियम का अतिक्रमण नहीं किया जा सकता।* [प्रथम चरण का पाठ अनुमानपूर्वक सुधारा गया है।]
+
+किसी सेवा का करना वैकल्पिक होने से उसे मनमाने ढङ्ग से करने की छूट नहीं मिलती। उसका आरम्भ करने पर क्रम, देश, काल, सामग्री और अनुष्ठाता की अवस्था—इन सबके विषय में शास्त्र द्वारा बताये नियम मानने होंगे। इनका उल्लङ्घन करने पर उसके अनुष्ठान से सम्बन्धित आज्ञा का अतिक्रमण होता है। कर्म की अनुज्ञा प्रत्येक प्रकार के अनुष्ठान की अनुज्ञा नहीं है।
+
+<!-- मूल पीडीएफ़ का पृ. १३१। -->
 </details>
 </details>
 
@@ -5241,6 +5947,59 @@ a el **servicio prescrito** en el Śāstra.
 प्रीतियिऩाल् कैङ्कर्यम् सॆय्यत्तॊडङ्गि शास्त्रत्तैक् कॊळ्
 ळुगिऱाऩ्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The surrendered person suffers because his own deed has disturbed the relation of delight in service. Like Sītā, who said that dwelling with Rāma is heaven and separation from Him is hell, he experiences the prospect of the Lord's displeasure as an intolerable deprivation. Even delay in the welcome manifestation of the Lord's presence is painful to him. Accordingly he does not remain content with a theoretical assurance that the destination cannot be lost. He asks forgiveness and performs the appropriate renewed act of surrender, thereby removing the displeasure. The discourse notes that later, in the chapter on the concluding verse of the *Gītā*, the teacher will explain that a deliberate offence is not characteristic of the true surrendered person's disposition, yet, if one does occur, its fault can be removed by proper expiation.
+
+<!-- Source PDF pp. 125–126. -->
+
+The explanation continues: after pardon has been sought, the Lord's displeasure subsides. The Lord is by nature the friend of every being—“the friend of all creatures,” as the *Gītā* says. He is also the universal father and preceptor. A parent has spontaneous love for a child and a teacher for a pupil; it is not surprising that the Lord has an even greater natural goodwill toward souls. Yet a child's or pupil's misconduct can introduce displeasure into the personal relation without destroying the parent or teacher's underlying love. In the same way a sentient being's wrongful conduct, undertaken through body and senses, occasions displeasure in the Lord. Until it is appeased the true servant experiences the condition as the prick of a sharp thorn. It is therefore fitting that he hasten to obtain forgiveness through the appointed form of penitence and renewed surrender.
+
+An objection arises from experience: some who call themselves surrendered do not grieve at divine displeasure and make no attempt to have it appeased. How can the commentary say that it must be painful to them? It answers that if the prospect of displeasing the Lord causes no distress at all, there is reason to question whether the requisite love of the Master and appetite for service have been present. In this tradition *bhakti* is described as loving meditation upon the Lord. Where that love is active, a desire to serve follows. The liberated goal itself is defined as unceasing service in His presence. If someone neither loves the Lord nor longs for that end, the characteristics of effective surrender cannot simply be assumed. One who truly longs for the Lord's service notices an offence, sorrows over displeasure, and seeks to remove it. This is why the commentary describes the grief as intense without claiming that everyone who verbally professes surrender necessarily feels it.
+
+<!-- Source PDF pp. 127–128. -->
+
+**The place of scriptural obedience in the three secret mantras.** If regulation by scripture is so integral to surrender, it ought to be evident in the *rahasyatraya*. The exposition finds it where the renunciation of what obstructs the Lord's delight is contemplated. The purpose of service is to make Bhagavān glad, as the declaration “I shall cause Him to rejoice” expresses. Transgression of His commandments is contrary to that purpose and therefore must be contemplated as an obstacle to be abandoned. Scripture is the Lord's command, so obedience is inseparable from the wish to delight Him. The word *namaḥ* in the Mūlamantra and the Dvaya excludes claiming service and its enjoyment as independently one's own. Similarly, the promise “I shall free you from all sins” in the *caramaśloka* brings to mind the offences that arise from violating the Lord's injunctions and prohibitions, and the need to cease committing them. These words are not a warrant to continue the very conduct from which the Lord grants release.
+
+The conclusion distinguishes persons still engaged in completing the chosen means from those whose surrender has already been completed. For the former, observance prevents obstacles to the full undertaking of the means. For the latter, it removes obstacles to the desired enjoyment and service and avoids the Lord's displeasure. This distinction begins at the close of this page and is developed in the continuation.
+
+<!-- Source PDF pp. 129–130. -->
+
+**Two purposes of regulated service.** The distinction just drawn must be preserved. When a person has not yet completed the means undertaken for liberation, the proper observance of injunctions safeguards the undertaking against impediments and brings the Lord's favourable disposition. For one whose act of surrender has been completed, such observance is not a fresh means to acquire what has already been secured. It prevents displeasure arising from disobedience and gives pleasure to the Lord. The same outwardly prescribed action can thus have a different bearing upon the actor's spiritual condition. Those who seek worldly enjoyment and those who seek liberation likewise do not approach surrender with precisely the same intended result. Nor is every action beyond the obligatory ones excluded from service: where the Lord permits an additional service, it may be undertaken for His delight without confusing it with the means of liberation.
+
+To prevent misunderstanding, the author formulates the distinction in verses of his own. The path of scripturally regulated service is of two kinds, divided into what is *commanded* (*ājñā*) and what is *permitted* (*anujñā*):
+
+> आज्ञानुज्ञाविभागेन द्विधा शास्त्रीयपद्धतिः ।
+> निग्रहानुदयायाद्या परा तत्तत्फलाप्तये ॥१०॥
+
+*By the division into command and permission, the scriptural path is twofold. The former serves to prevent the occurrence of chastisement; the latter is for attaining the particular result belonging to the act.* [Conjectural restoration: the Sanskrit syllables of this verse are partly indistinct in the scan.]
+
+The first class is compulsory service. To omit it incurs the fault of contravening the Lord's command; performing it according to scripture prevents His displeasure. The second class is an undertaking sanctioned rather than universally commanded. Its principal purpose is the particular good mentioned in its own prescription; for the surrendered person that good may be understood as the Lord's pleasure, rather than some binding worldly reward. Both are service to Bhagavān, but their omission has different consequences.
+
+> अनुज्ञया प्रवृत्तेऽपि क्रमकोपादिसम्भवे ।
+> आज्ञातिक्रमदोषः स्यादतो नियमो दुरत्ययः ॥११॥
+
+*Even in an undertaking begun by permission, if the prescribed order is disrupted or other transgressions arise, there is the fault of infringing a command. Thus the rule cannot be passed over.* [Conjectural restoration: the first half-line is damaged.]
+
+Merely because the undertaking itself is optional, a person is not free to carry it out however he likes. Once one undertakes it, the rules governing the order, place, time, materials and condition of the performer are binding. A defect in those prescribed matters is a violation of the command governing its performance. What was permitted as an act is not thereby permitted in every manner of execution.
+
+<!-- Source PDF p. 131. -->
+
+**An example: offering a garland.** Making a flower garland for Śrī Hari is an instance of permitted service. Still, purity of the place and flowers, the prescribed order and suitable time must be observed. The text cites a hierarchy of materials: flowers cultivated in one's own garden are excellent; flowers obtained from the wild are of a middle grade; bought flowers are inferior; flowers taken improperly from another's grounds are still more objectionable. The cited verse also mentions flowers brought by hand or in cloth and those which have fallen by themselves. [Reading uncertain: the Sanskrit citation's detailed enumeration is corrupt; its general distinction between proper and improper acquisition is clear.] The colours of the flowers are considered as well; the commentary particularly mentions white and yellow among suitable colours, rather than indiscriminately using every variety.
+
+The rules for gathering *tulasī* provide a still clearer case. Scriptural and traditional passages are cited against plucking it on certain days and occasions, including Tuesday and Friday, certain beginning-of-the-year observances, saṅkrānti, the new-moon day, Dvādaśī, and times such as midday, night and twilight. The exact wording of the citation is indistinct, and the enumeration should be read as that of this commentary rather than silently normalized to another ritual manual. When gathering on a day is forbidden, leaves collected beforehand may be offered. Another passage contrasts flowers which have become stale with *tulasī* leaves, which remain fit for worship when gathered earlier:
+
+> वर्ज्यं पर्युषितं पुष्पं न वर्ज्यं तुलसीदलम् ।
+
+*Stale flowers are to be rejected; a tulasī leaf is not to be rejected on that account.*
+
+The Lord is said to be displeased by worship lacking the required tulasī. These instructions must be reconciled by gathering it on an allowed occasion and preserving it for worship. The same principle of regulated procedure governs offerings of food, divine worship and service to Bhagavatas. An optional act is not exempt from rules once it is undertaken.
+
+<!-- Source PDF pp. 132–134. -->
+
+**A single act may answer two purposes.** It might be objected that optional service is performed through love and to make the Lord's face blossom with delight, whereas the obligatory daily and occasional rites are performed merely to avoid the fault of omission. If so, it might seem that the obligatory rites are not service inspired by love. To answer this, the author sets out a further verse:
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5324,6 +6083,22 @@ Se muestra que la naturaleza de estos karmas
 “उपायतांपरित्यज्य”, ऎंदु उत्तरार्धदल्लि स्पष्टपडिसिरुवंतॆ, ई कर्मवे मोक्षक्कॆ उपायवॆंब बुद्धियन्नु बिडबेकॆंबुदे तात्पर्य.
 </details>
 
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**पुष्पमाला का उदाहरण।** श्रीहरि को माला समर्पित करना अनुज्ञा-कैङ्कर्य है। तथापि स्थान, फूलों की शुद्धि, उचित क्रम और समय का नियम इसमें भी है। उद्धृत शास्त्रवचन के अनुसार अपने उद्यान में उत्पन्न पुष्प उत्तम, वन से प्राप्त पुष्प मध्यम, क्रय किये हुए पुष्प अधम और दूसरे की भूमि से अनुचित रीति से लाये पुष्प उससे भी हीन माने गये हैं। हाथ में या वस्त्र में लाये गये तथा अपने आप गिरे हुए पुष्पों की भी चर्चा है। [पाठ अनिश्चित: उद्धृत संस्कृत पद्य की विस्तृत सूची विकृत है; उचित-अनुचित प्राप्ति का मुख्य भेद स्पष्ट है।] पुष्पों के वर्ण में भी विचार किया गया है; व्याख्या में पीत और श्वेत पुष्पों के औचित्य का विशेष उल्लेख है, न कि सभी प्रकार के पुष्पों को बिना भेद स्वीकार कर लिया गया है।
+
+तुलसी तोड़ने के विषय में देश-काल-नियम और भी स्पष्ट है। इस टीका में मंगलवार, शुक्रवार, कुछ युगादि-दिवसों, सङ्क्रान्ति, अमावास्या, द्वादशी तथा मध्याह्न, रात्रि और सन्ध्याकाल आदि में तुलसी-ग्रहण का निषेध उद्धृत है। उद्धरण का ठीक-ठीक पाठ अस्पष्ट है; इसलिए इस सूची को इसी टीका में वर्णित नियम के रूप में समझें, किसी दूसरे पूजापद्धति-ग्रन्थ से चुपचाप मिलाकर सुधारा हुआ पाठ न मानें। निषिद्ध दिन के लिए पहले से लायी हुई तुलसी उपयोगी है। बासी फूल और पहले तोड़े गये तुलसीदल में भेद बताने वाला वचन है:
+
+> वर्ज्यं पर्युषितं पुष्पं न वर्ज्यं तुलसीदलम् ।
+
+*बासी फूल त्याज्य है; किन्तु इसी कारण तुलसीदल त्याज्य नहीं है।*
+
+तुलसीविहीन पूजा भगवान् को प्रिय नहीं—ऐसा भी कहा गया है। दोनों विधानों का मेल यही है कि ग्रहण के अनुमत समय में तुलसी लाकर पूजाकाल के लिए रखी जाए। नैवेद्य, भगवदाराधन और भागवतसेवा में भी इसी प्रकार उचित क्रम तथा देश-काल आदि के नियमों का पालन आवश्यक है।
+
+<!-- मूल पीडीएफ़ के पृ. १३२–१३४। -->
+
+**एक कर्म में दो प्रयोजनों का समावेश।** यहाँ शङ्का होती है—अनुज्ञा-कैङ्कर्य तो प्रेमपूर्वक भगवान् के मुख पर उल्लास लाने के लिए किया जाता है, पर नित्य-नैमित्तिक कर्म केवल प्रत्यवाय से बचने के लिए किये जाते हैं। तब क्या आज्ञा-कैङ्कर्य प्रेमरूप सेवा नहीं हुआ? इसका उत्तर अगली कारिका में दिया गया है:
+</details>
 </details>
 
 ## कर्मसु शास्त्रीय-नियमे प्रमाणम्
@@ -5442,6 +6217,11 @@ Se muestra que la naturaleza de estos karmas
 > Para la **preservación** de la ley moral definida en los Śāstras,
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+धर्म के विरुद्ध धन तथा भोगों की खोज तो सबके लिए, अप्रपन्नों-सहित, पहले से ही निषिद्ध है। अतएव, धर्म के अविरुद्ध धन तथा भोगों के विषय में भी, प्रपन्न को अनुकूल, प्रतिकूल तथा तटस्थ जनों के प्रति उचित आचरण से विचलित नहीं होना चाहिए।
+</details>
+
 <details><summary>मूलम्</summary>
 
 अविप्लवाय धर्माणां पालनाय कुलस्य च । संग्रहाय च लोकस्य मर्यादास्थापनाय च ॥ 
@@ -5513,6 +6293,7 @@ Se muestra que la naturaleza de estos karmas
 शास्त्र विहित  
 धर्मङ्गळ् अऴियामैक्कागवुम् कुलत्तैक् काप्पदऱ्कागवुम् लोक सङ्ग्रहत्तिऱ्कागवुम् वर्णाच्रम वरम्बै स्त्ताबिप्पदऱ्कागवुम् ऎऩक्कुम् तेवदेवऩाय् सार्ङ्गमॆऩ्ऩुम् विल्लैयाळ्गिऩ्ऱवऩाऩ विष्णुवुक्कुम् इष्टबूर्त्तिक्कागवुम् विवेकियाऩ प्रपन्नऩ् वैदिग आचारत्तै मीऱ मऩत्ताल् कूड निऩैक्कलागादु.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5749,6 +6530,29 @@ Se muestra que la naturaleza de estos karmas
 त्रुष्टान्दत्तिल् शूलं आरोहेत् ऎऩ्बदऱ्किणङ्ग तार्ष्टान्दिगत्तिल् अनिष्टत्तैक् कॊळ्ळवेण्डुम्.  
 शूल पदमे वयिऱ्ऱु वलियैच् चॊल्वदाल् मऱ्ऱ वादैगळुक्कुम् उपलक्षणमाय् तार्ष्टान्दिगत्तिऱ्कुमागलाम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+> प्रत्यवायपरिहारे फलान्तरसमन्विते ।
+> तत्र संवलितं प्राहुरधिकारं विचक्षणाः ॥१२॥
+
+*Where the avoidance of the fault of omission is joined to another result, the discerning speak of a combined qualification.* [Conjectural restoration of partly damaged Sanskrit.]
+
+In obligatory service, *pratyavāya-parihāra* means removing the fault that would come through neglecting the Lord's command. The other fruit is bringing Him pleasure. The learned therefore say that both purposes are joined in such service. There need not be two performances, one to avert the fault and another to please Him. The example of Agnihotra is offered: it has an injunction for lifelong observance and may also be employed in relation to a specified desired result. The *Brahmasūtra* is cited for the compatibility of the two uses; the precise reading of the sūtra in this impression is uncertain. Similarly, the occasional *jāteṣṭi* after the birth of a son averts the omission of the prescribed rite and purifies the child for the appropriate sacramental life. A single proper performance accomplishes these two effects.
+
+A further objection arises. If the same act answers daily obligation and a particular desired result, will performing it simply as a daily obligation automatically grant the other reward too? The reply depends on the distinct qualifications. A rite performed expressly for a desired result can at the same time discharge the general obligation, because the performer possesses both the relevant desire and the obligation to lead a scripturally regulated life. But a person who performs it solely as an obligatory act does not thereby acquire a reward requiring a separate desire-based qualification.
+
+> नित्यकाम्यस्वरूपैक्ये विनियोगपृथक्त्वतः ।
+> फलार्थं क्रियमाणेऽपि नित्यं भवति तन्त्रतः ॥१३॥
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+> प्रत्यवायपरिहारे फलान्तरसमन्विते ।
+> तत्र संवलितं प्राहुरधिकारं विचक्षणाः ॥१२॥
+
+*जहाँ प्रत्यवाय के परिहार के साथ अन्य फल का भी सम्बन्ध हो, वहाँ विद्वान् सम्मिलित अधिकार का प्रतिपादन करते हैं।* [श्लोक का अंश अनुमानपूर्वक सुधारा गया है।]
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5797,6 +6601,15 @@ Se muestra que la naturaleza de estos karmas
 > **es hermoso** en sí mismo  
 > y **causa abundancia** de cultivos, -
 > Incluso él **será empalado** por **haberlo hecho**;
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+अनुकूल जनों के प्रति अनादर का व्यवहार नहीं करना चाहिए—यह शाण्डिल्यस्मृति (4-86) में घोषित है—
+
+'गृहस्थ उसे प्रिय नहीं मानता जो उसके पुत्र के प्रति अनादर का व्यवहार करता है; इसी प्रकार भगवान् उन्हें प्रिय नहीं मानते जो उनके भक्तों के प्रति समुचित सम्मान का व्यवहार नहीं करते।'
+
+प्रतिकूल जनों के साथ संसर्ग नहीं करना चाहिए—यह महाभारत में घोषित है—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5850,6 +6663,7 @@ Se muestra que la naturaleza de estos karmas
 
 अनपेक्षोऽपि तां प्रति = नदियिऩ् अपेक्षैयिल्लादवऩ् ऎऩ्ऱु त्रुष्टान्दत्तिऱ् सॊऩ्ऩदु दार्ष्टान्तिकत्तिल् नित्यकर्मावाऩदु काम्य कर्मादिगारत्तिऱ्कु योक्यदैयैयुम् पक्ति निष्टऩुक्कु पक्ति वृत्तियैयुम् सॆय्वदाल् प्रपन्नऩ् तऩक्कु अवै यिल्लैयागैयाल् इवऩ् नित्यकर्माविऩ् अपेक्षै यिरादवऩागिलुम् ऎऩ्ऱ पॊरुळैक् कुऱिक्कुम्.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5887,6 +6701,11 @@ Se muestra que la naturaleza de estos karmas
 > Así también aunque **sea querido**  
 > El hombre que **viola las ordenanzas** de los Vedas **no es** mi favorito  
 > en la medida en que él **viola** mis órdenes.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'जो परमेश्वर केशव से द्वेष करते हैं और उनका ध्यान नहीं कर सकते—उन्हें, तथा जो उनके साथ आदरपूर्वक संसर्ग करते हैं, उन्हें, पवित्र जल में स्नान से कोई लाभ नहीं होगा।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5934,6 +6753,7 @@ Se muestra que la naturaleza de estos karmas
 देहान्तरमॆडुत्तु नरगादिगळै यनुबविप्पदिल्लै; अप्पडिप्पट्ट पाबत्तिऱ्कुम् प्रपन्नऩाय् देहावसानत्तिल् मोक्षम् पॆऱवेण्डियिरुप्पदाल् इङ्गुळ्ळ कालत्तिऱ्कुळ् लगुदण्डऩेयेयाम्.  
 इदु उण्मै निलै; आऩा
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6014,6 +6834,11 @@ Si, **habiendo ofendido** al Señor,
 La Prapanna **no busca perdón**,  
 **producirá**, antes de **alcanzar** Mukti,
 algún mal u otro de acuerdo con su calificación específica.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+और—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6131,6 +6956,7 @@ algún mal u otro de acuerdo con su calificación específica.
 अदागि ई भगवंतन **अ प्रीतिगॆ क्षमैकॊंडिलनाहिल्** – प्रायश्चित प्रपत्त्यादिगळन्नु माडि क्षमापणॆ बेडदॆ इद्दरॆ, शास्त्रोल्लंघनदिंद **अधिकारानुरूपमाह**—इत्यादि कालवन्नु निर्देशिसदॆ प्रपत्ति माडिदवनिगॆ जन्मांतरवु संभविसि शिक्षॆयन्नु नुभविस बेकागबहुदु, भक्तनिगू सह कर्मावसानदल्लि मोक्षवु एर्पडुवुदरिंद जन्मांतरवु संभविसि शिक्षॆयु एर्पडुवुदु.  
 देहावसानदल्लि मोक्षवन्नु अपेक्षिसि प्रपत्ति माडिदवनिगॆ ई जन्मदल्लिये “खंजा भवंति, काणाभवंति” इत्यादि श्रुत्यनुसार कालु कुंटागि, कण्णु तिळियदॆ, इदे मॊदलाद यावुदादरू ऒंदु अनिष्टवु उंटागुत्तदॆ.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6158,6 +6984,19 @@ That apart, there is no greater hell (for the prapanna) than the displeasure cau
 
 Aparte, **no hay** mayor infierno (para la Prapanna)  
 que el **disgusto causado** a Bhagavān.+++(5)+++
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'मनुष्य को मूर्खों के साथ, पाप में आसक्त जनों के साथ, स्वभाव से क्रूर जनों के साथ, तथा जो भगवान् के शास्त्रों (पाञ्चरात्र) की निन्दा करते हैं उनके साथ संसर्ग नहीं करना चाहिए। उनके साथ संसर्ग भक्ति का अन्त कर देगा।'
+
+तटस्थ जनों के प्रति तृण के समान व्यवहार करना चाहिए—यह इस प्रकार व्यक्त किया गया है—
+
+'हे संसारी जनो! आज से, तुम जो हो सो हो और हम जो हैं सो हैं। तुम धन तथा भोगों की खोज में हो; हम नारायण की खोज में हैं। तुम्हारे और हमारे बीच कोई संगति नहीं हो सकती। हम भगवान् के सेवक हैं; तुम इन्द्रियों के दास हो।'
+
+प्रपन्न को भाष्यकार द्वारा विहित पाँच सेवाओं को शास्त्र के अनुसार सम्पन्न करना चाहिए, ठीक वैसे ही जैसे सन्ध्यावन्दन जैसे कर्तव्यों को। श्रीरामानुज का तात्पर्य यह है कि चूँकि भगवान् ने शास्त्रों के पालन की आज्ञा दी है, अतएव प्रपन्न को जीवन-पर्यन्त उनके अनुसार सेवा करनी चाहिए—इन्हें उपाय मानने की धारणा का त्याग करके, और साधन को केवल भगवान् पर रखकर।
+
+शास्त्रों का पालन इन प्रयोजनों के लिए करना है—धर्म-उल्लंघन से बचने, कुल की रक्षा करने, अज्ञानियों का मार्गदर्शन करने, नैतिक विधान की रक्षा करने, तथा श्री एवं भगवान् की प्रसन्नता के लिए। जो प्रिय भक्त भी वैदिक विधानों का उल्लंघन करता है, वह भगवान् का प्रियपात्र नहीं है। ऐसा उल्लंघन (भगवान् की) अप्रसन्नता लाता है, जो प्रपन्न के लिए, जब तक क्षमा न माँगी जाए, सबसे बड़ा नरक है। यदि ऐसी अप्रसन्नता पर कोई पीड़ा अनुभव न हो, तो भक्ति ही सन्दिग्ध है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6247,6 +7086,7 @@ que el **disgusto causado** a Bhagavān.+++(5)+++
 **सत्वप्रकृतियान-विवनुक्कु**—इत्यादि सत्वगुणवन्ने स्वभाववन्नागि उळ्ळ ई प्रपन्ननिगॆ—आरंभदल्लिये सत्वप्रचुरनागि आचार्य समाश्रयण माडि तत्वहित पुरुषार्थगळ ज्ञानवन्नु संपादिसि भगवंतनन्ने उपायवागियू प्राप्यनागियू आश्रयिसिद ई प्रपन्ननिगॆ **भगवद प्रीतिक्कु मेल्पट्ट नरकमिल्लै** राजसतामस प्रकृतिगळु हॊंदुव रौरवादि नरकगळु सत्तोत्तरनागि प्रपन्ननागि इष्टुकाल भगवंतनिगॆ प्रियनागिद्दु ईग भगवदप्रीतिगॆ पात्रनागुवुदक्किंत, हॆच्चल्ल, हीगॆ भगवदप्रीतियन्नु नरकवागि नॆनॆदुकॊळ्ळदवनिगॆ भगवत्प्रीत्यैक प्रयोजनत्ववु सिद्धिसलारदाद्दरिंद पुरुषार्थदल्लि निष्ठॆयिल्ल.  
 अदु हीनवादरॆ मुमुक्षुत्ववे हीनवागुत्तदॆ.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7443,6 +8283,13 @@ En ese rito, **hay una mezcla** de competencia (adhikāra) según los estudiosos
 पलऩुम् सॊल्लप्पट्टिरुप्पदाल् ऒरुदरम् अनुष्टिप्पदाऩालुम् यावज्जीवं
 अग्निहोत्रं जुहोति, पिऴैत्तिरुक्किऱ वरैयिल् अग्निहोत्रम् सॆय्युम्बडि नैमित्तिग विधि वेऱु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+आज्ञा-कैङ्कर्य में *प्रत्यवायपरिहार* का अर्थ आज्ञा न मानने से होने वाले दोष की निवृत्ति है। दूसरा फल भगवन्मुखोल्लास है। विद्वानों के अनुसार नित्य-नैमित्तिक कर्म इन दोनों प्रयोजनों से युक्त हैं। एक फल के लिए एक अनुष्ठान और दूसरे के लिए दूसरा अनुष्ठान करना आवश्यक नहीं। अग्निहोत्र का उदाहरण दिया जाता है: जीवनपर्यन्त उसके अनुष्ठान की आज्ञा है और एक विशिष्ट काम्य फल की दृष्टि से भी उसका विनियोग हो सकता है। दोनों विनियोगों की सम्भावना के लिए ब्रह्मसूत्र का निर्देश है; यहाँ उद्धृत सूत्र का मुद्रित पाठ स्पष्ट नहीं है। उसी प्रकार पुत्रोत्पत्ति के अवसर पर जातेष्टि न करना दोष का कारण है; उसके अनुष्ठान से एक ओर वह दोष दूर होता है और दूसरी ओर पुत्र के संस्कारादि की शुद्धि होती है। एक विधिसम्मत अनुष्ठान से दोनों प्रयोजन सिद्ध होते हैं।
+
+अब प्रश्न उठता है कि यदि एक ही कर्म नित्य कर्तव्य और काम्य फल दोनों से सम्बन्धित है तो उसे केवल नित्य-कर्म मानकर करने पर काम्य फल अपने आप मिल जाएगा? उत्तर है—नहीं। नित्यकर्म और काम्यकर्म के अधिकार भिन्न हैं। विशेष फल की इच्छा से किया हुआ कर्म नित्यकर्म भी पूरा कर सकता है, क्योंकि कर्ता में फल की इच्छा और शास्त्रसम्मत आचरण का सामान्य अधिकार दोनों रहते हैं। पर जिसने केवल नित्यकर्म की बुद्धि से किया, उसमें काम्य फल पाने के लिए आवश्यक विशेष इच्छारूप अधिकार नहीं है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7486,6 +8333,11 @@ Cuando **se prescribe** el mismo karma
 como uno rito nitya (obligatorio) y también kamya (en aras de un beneficio),  
 el acto o el rito **realizado** para el beneficio específico  
 servirá (también) como el **rendimiento** de la NITYA (por esa **actuación** única).
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+संक्षेप में—शास्त्र के विधान अदीक्षित जनों में प्रपत्ति के विघ्नों को दूर करते हैं, और दीक्षित जनों में भगवान् की अप्रसन्नता को रोकते हैं। अनिवार्य (नित्य) अनुष्ठान दण्ड से बचाते हैं; वैकल्पिक (काम्य) अनुष्ठान लाभ लाते हैं, किन्तु यदि अशुद्ध रूप से किए जाएँ, तो वे भी अपराध उत्पन्न करते हैं। शास्त्र, संसार की रात्रि में चन्द्रमा के समान, प्रपन्न के लिए एकमात्र प्रकाश हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7552,6 +8404,40 @@ servirá (también) como el **rendimiento** de la NITYA (por esa **actuación** 
 आद्दरिंद काम्यानुष्ठानदिंद नित्यवु सिद्धिसुत्तदॆ.  
 नित्यकर्मदिंद काम्य फलक कर्मवु सिद्धिसुवुदिल्ल.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+*When the form of the obligatory and desire-motivated act is one, although their applications differ, an act performed for a desired fruit also fulfils the obligation through that same performance.* [Conjectural restoration: compare the damaged printed text.]
+
+Thus one Sandhyāvandana need not be repeated merely because it fulfils more than one scriptural application. If performed with a particular permitted fruit in view, the same act satisfies the obligation and averts its omission. For a *prapanna*, however, the worldly fruit is not the aim: the desired fruit is the pleasure of Bhagavān. The formula of intention is accordingly appropriate:
+
+> श्रीभगवदाज्ञया श्रीमन्नारायणप्रीत्यर्थम् ।
+
+*By the command of the blessed Lord, for the pleasure of Śrīman Nārāyaṇa.*
+
+The act should also be accompanied by *sāttvika-tyāga*, renunciation of the false idea that one is the independent agent, owner or enjoyer of the result. Otherwise a desire for binding results might attach itself to the rite. The seeming asymmetry—an act done for an optional fruit can also complete the obligatory requirement, while an act done only from obligation cannot claim every optional fruit—is not unreasonable. The desire is present in the first case but absent in the second; the general qualification to perform prescribed duties exists in both. The elimination of the omission-fault does not itself depend on first cultivating a separate desire to escape that fault. That is why the objection at the beginning of the next page does not stand.
+
+<!-- Source PDF pp. 135–137. -->
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+> नित्यकाम्यस्वरूपैक्ये विनियोगपृथक्त्वतः ।
+> फलार्थं क्रियमाणेऽपि नित्यं भवति तन्त्रतः ॥१३॥
+
+*नित्य और काम्य कर्म का स्वरूप एक होने पर, यद्यपि उनके विनियोग अलग हों, फल के लिए किया गया वही एक अनुष्ठान नित्यकर्म भी हो जाता है।* [अनुमानपूर्वक पाठ-संशोधन।]
+
+इसलिए सन्ध्यावन्दन को काम्य और नित्य फल के लिए दो बार दुहराने की आवश्यकता नहीं। किसी शास्त्रानुमत विशेष फल की इच्छा से किया गया वही कर्म नित्य आज्ञा का पालन कराके प्रत्यवाय दूर करता है। किन्तु कृतकृत्य प्रपन्न के लिए लौकिक काम्य फल प्रयोजन नहीं है; उसे भगवान् की प्रसन्नता ही अभीष्ट है। इसलिए वह संकल्प करता है:
+
+> श्रीभगवदाज्ञया श्रीमन्नारायणप्रीत्यर्थम् ।
+
+*श्रीभगवान् की आज्ञा से श्रीमन्नारायण की प्रसन्नता के लिए।*
+
+उसके साथ *सात्त्विकत्याग* भी करना चाहिए—कर्म के स्वतंत्र कर्तृत्व, स्वामित्व और फलभोक्तृत्व की मिथ्या बुद्धि छोड़कर। इससे बन्धनकारी फल की कामना नहीं लगती। आपत्ति हो सकती है कि काम्यभाव से किया कर्म नित्य भी कैसे हो जाता है, किन्तु नित्यभाव से करने पर काम्य फल क्यों नहीं मिलता? इसका कारण दोनों के अधिकारों में भेद है। पहली दशा में विशेष फल की इच्छा रहती है और शुद्ध आचरण का सामान्य अधिकार भी बना रहता है। दूसरी दशा में विशेष इच्छारूप अधिकार नहीं रहता। प्रत्यवाय की निवृत्ति के लिए उससे बचने की पृथक् इच्छा का होना अनिवार्य नहीं है। इसलिए अगले पृष्ठ के आरम्भ में उठायी गयी शङ्का भी ठीक नहीं है।
+
+<!-- मूल पीडीएफ़ के पृ. १३५–१३७। -->
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -7763,6 +8649,34 @@ Tal es la opinión de los académicos competentes.
 शास्त्रमे कैविळक्कॆऩ्ऱार्.  
 अदे चन्द्रऩॆऩ्गिऱार् निऩ्ऱऩम् इदि.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Omission of a permitted service.** Once compulsory duties have been accounted for, what of the other permitted services suitable to a surrendered soul? If these are also genuine *kaiṅkarya*, is neglecting one of them an offence just like omitting Sandhyāvandana? No. In services established solely by permission, non-performance means the loss of their particular benefit, not the commission of the offence of neglecting a command:
+
+> अनुज्ञामात्रसिद्धेषु कैङ्कर्येषु विचक्षणैः ।
+> अकृतौ तत्फलालाभो न तु दोष इतीरितम् ॥१४॥
+
+*With regard to services established by permission alone, the discerning have declared that, if they are not performed, their respective fruits are not obtained, but no fault is incurred.* [Conjectural restoration of minor corruptions in the printed verse.]
+
+Here *anujñāmātra-siddha* expressly excludes the compulsory services. *Akṛtau* means upon not performing the act; *tat-phala-alābha* means merely not receiving the result assigned to that act; *na tu doṣaḥ* means there is no fault of omission. Sacrifice, gifts and austerities undertaken under such permissions furnish the examples. Giving a gift may please the Lord, but the mere fact that one did not perform that particular optional act does not produce *pratyavāya*. Likewise, making a garland for Śrīnivāsa delights Him when done properly; failure to make that particular garland is not itself a fault. The point is attributed to the learned, not presented as a private invention of the commentator: he intends to remain within the received scriptural understanding.
+
+Nevertheless a *prapanna*, whose very nature is to seek the Lord's delight constantly, will fittingly undertake permitted service according to his circumstances. He must not do so from desire for cattle, sons, heaven or other binding rewards. Whether the service is commanded or permitted, *sāttvika-tyāga* is required in its performance. The verse's restriction to what is established “by permission alone” must not be expanded to cancel the obligatory status of daily or occasional duties.
+
+The five verses may now be collected together. Sandhyāvandana, offerings to gods, seers and ancestors, *brahmayajña*, the midday observance and *vaiśvadeva* are listed as daily duties. Occasional ancestral rites on prescribed occasions are among the *naimittika* acts. Visiting divine places, lighting lamps, rendering service to devotees and undertaking other specially permitted observances are discussed among *anujñā-kaiṅkaryas*. Daily and occasional duties must be performed at the stipulated times according to procedure, with the intention of fulfilling the Lord's command and giving Him pleasure. Their desire-based rewards are not what the fulfilled surrenderer seeks; *sāttvika-tyāga* prevents the claim to such rewards. An unsurrendered performer might undertake a rite with its promised result in view and still discharge the obligatory duty inherent in it.
+
+Permitted services need not all be undertaken; omitting a particular one entails neither the omission-fault nor the result that undertaking it would have brought. A *prapanna* may perform one only for divine pleasure; another performer might seek its assigned fruit. But **once either person begins it, the rules for its performance are not optional**. Contravening them incurs the fault of disobeying scripture, just as contravening the procedure for a compulsory rite does. So long as the soul is joined to material nature and suffers contraction of knowledge due to karma, the gracious lamp of scripture is required to dispel ignorance. The Lord's will cannot be reliably manufactured from one's own guesses or disputation. This is why the author now quotes a Tamil verse concerning scriptural light.
+
+<!-- Source PDF pp. 137–140. -->
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**अनुज्ञा-कैङ्कर्य न करने का परिणाम।** आज्ञाकर्म के विषय में यह स्थापित हो गया कि उसे करना ही चाहिए और न करने में दोष है। पर कृतकृत्य प्रपन्न के स्वरूप के अनुकूल अन्य अनेक अनुज्ञा-कैङ्कर्य भी हैं। यदि वे भी सेवा हैं तो क्या उनका अननुष्ठान आज्ञाकर्म के अननुष्ठान के समान दोष है? नहीं। जिन कर्मों की सिद्धि केवल अनुज्ञा से हुई है, उन्हें न करने पर उनका अपना फल नहीं मिलता; आज्ञात्याग का दोष नहीं होता:
+
+> अनुज्ञामात्रसिद्धेषु कैङ्कर्येषु विचक्षणैः ।
+> अकृतौ तत्फलालाभो न तु दोष इतीरितम् ॥१४॥
+</details>
 </details>
 
 ## उपसंहारः
@@ -7970,6 +8884,38 @@ A nosotros que **vivimos** en la noche oscura (de Saṁsāra),
 ए अऩ्ऱि—इन्द वेदमागिऱ चन्द्रऩुडैय निला अल्लामल्, अल्लदु इन्द मऱै मूलमाऩ, 'नऩ्ऱु इदु तीयदु इदु' ऎऩ्गिऱ मदिया(अऱिवा)किऱ इऩिय चन्द्रनिला अल्लामल्, अडिक्कु अडि आर्.  
 पुनः पुनः परवुगिऩ्ऱ इरुळ्-अज्ञानमाऩ इरुळै, तीर्क्क = नीक्क, अडि उळदे = कारणम् एदेऩुम् इरुक्किऩ्ऱदो-इल्लैये ऎऩ्ऱबडि स्वबुत्तियो शास्त्र मूलमल्लाद परोपदेशमो तर्क्कङ्गळो सादुवाऩ कैङ्कर्यत्तै अऱिविक्क वियला.  
 वेऱु वऴि
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The light of the Veda.** [Tamil quotation, partially recovered from Kannada-script transliteration; the beginnings of the lines are especially damaged:]
+
+> நிலமளந்தான் … நின்ற நன்முறையில் …  
+> இது நன்று இது தீது என்று நடத்திய நான்மறையால் …  
+> … நம் திருவடிகள் … நின்ற நம் நிலை …  
+> இம்மதியின் நிலவன்றி அடிக்கடி இருள் தீர அடியுளதே ॥२४॥
+>
+> [Reading uncertain: this is an indicative reconstruction of the visible phrases, not a verified critical Tamil text.]
+
+*By the four Vedas, which direct us by saying “this is right, this is wrong,” we remain established in the condition of service to the feet of the One who measured the earth. In the night of our embodied ignorance, what way is there to drive off the ever-growing darkness, except the moonlight of this scriptural moon?* [Translation of the purport supplied in the Kannada exposition; some Tamil wording is not recoverable.]
+
+“The One who measured the earth” is Trivikrama, who as Vāmana begged Bali for three steps of land and then measured the worlds. The epithet calls attention to the Lord's uncaused mercy for the inhabitants of the earth, without first reckoning their high and low positions. His feet are the shelter by which that grace may be approached. Prahlāda, who sought that shelter, received protection; Bali, his descendant, is described as not having approached it in the same manner, despite receiving the touch of the Lord's foot, and as being sent to Sutala. The exposition develops this episode to teach that adharma cannot be justified by a merely ostensible observance of dharma, and that the Lord may employ extraordinary means to check it. The allusion is used here principally to illuminate His mercy in giving embodied souls bodies, senses and the lamp of śāstra:
+
+> शास्त्रमयेन स्थिरप्रदीपेन ।
+
+*By the steady lamp made of scripture.* [The source ascribes the expression to the *Dayāśataka* (18); the surrounding Sanskrit is not fully quoted.]
+
+In this verse, “this is good” means conforming to scriptural injunction; “this is bad” means contradicting injunction or prohibition. The four Vedas teach the difference and make a life of divine service possible. The state of the eternal and released souls is uninterrupted service pleasing to the Lord, and the earthly aspirant seeks to stand in its likeness. The embodied soul, however, suffers limited knowledge. Its state is likened to night; its recurrent and accumulating ignorance to darkness. The moon is scripture and its moonlight is the knowledge obtained from it. One should not suppose one's own obscured knowledge can dispel the darkness unaided.
+
+What is included under “scripture”? Primarily the beginningless Vedas, handed down in an uninterrupted succession of utterance and recitation from Brahmā onward, together with their authoritative interpretation. To harmonize passages that appear to conflict, the seers have explained the śruti and supplied its correct enlargement. The commentary includes the major Upaniṣads, the *Śārīraka-mīmāṃsā* or Brahmasūtras, the law-books such as the *Manusmṛti*, the Bhagavadgītā, Rāmāyaṇa, Mahābhārata and Bhāgavata, the sāttvika Purāṇas such as the Viṣṇupurāṇa and Padmapurāṇa, the Bhāgavata/Pāñcarātra teaching, and the utterances of the Āḻvārs and Ācāryas. Its claim of authority is expressed within the framework of the tradition; the foundational proofs are śruti and the Upaniṣads, which the other works explain rather than replace.
+
+The *Gītā* is quoted on the consequences of casting aside scripture:
+
+> यः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः ।
+> न स सिद्धिमवाप्नोति न सुखं न परां गतिम् ॥
+>
+> तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ ।
+> ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि ॥
 </details>
 </details>
 
@@ -8396,6 +9342,56 @@ y también de **presagios**, signos, sueños y similares.
 स्वप्नत्तिल् काण्बदुम्
 प्रमाणमागुम्, आदिबदत्ताल् उबश्रुतियैयुम् कॊळ्वदु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+*Whoever abandons scriptural rule and follows the prompting of his own wishes gains neither accomplishment, nor happiness, nor the highest goal. Therefore scripture is your authority for determining what is to be done and not done; knowing what its ordinance teaches, you ought to act here accordingly.* (Bhagavadgītā 16.23–24.)
+
+The first statement teaches by negation: one who disregards the Lord's prescription does not secure either well-being here or the highest destination. The second is the corresponding affirmative instruction. The embodied individual is not omniscient. Scripture instructs him about the supreme reality, the human end, the means of attaining it and the service that delights its object. Thus “the moonlight of the Veda” is not a decorative metaphor alone; it names the knowledge by which practice can be guided.
+
+<!-- Source PDF pp. 141–144. -->
+
+**Ways of ascertaining the Lord's intention.** In a Sanskrit verse the teacher lists several kinds of evidence by which a discerning person seeks the wish of the Supreme Regulator. [The metrical text on these pages is extensively corrupted; the following is a conjectural presentation of recoverable portions, not a secure edition.]
+
+> श्रुतिस्मृत्याचारैः स्वमतिगतिभिः शुद्धमनसां  
+> सुसङ्कल्पैर्धर्म्यैः कुलचरणदेशादिसमयैः ।  
+> नियोगैर्योग्यानां नियमयितुरादेरभिमतं  
+> निमित्तस्वप्नाद्यैरपि निपुणमन्विच्छति बुधः ॥३९॥
+
+*The discerning person carefully seeks the intention of the primal Ruler through śruti, smṛti and accepted practice; through personal judgment where appropriate; through the holy resolves of purified minds; through lawful family and regional customs; through the direction of the worthy; and, in a subordinate way, through signs and dreams.* [Conjectural restoration; see the explanation for the author's intended categories.]
+
+First and foremost stand śruti and smṛti, together with the conduct of good people who know them. These are not independent permissions to ignore revelation: the later forms of evidence must be governed by the earlier. *Śruti* is the root. Smṛti explicates it; the observance of those learned in both shows how their intent is put into practice. No proposed reading may turn a prohibition into a free choice merely on someone's assertion.
+
+Second, there are occasions on which revelation itself allows an alternative. Only within such a sanctioned choice can the aspirant's own inclination determine which course he follows. For example, the commentary speaks of different approaches associated with devotion and surrender, and of ritual timings for which the authoritative texts specify alternatives. It cites a *Brahmasūtra* passage on legitimate alternatives and the sameness of the result; the printed citation is uncertain. These passages authorize preference **where choice has been granted**, not wherever the mind happens to desire a different rule. The discussion mentions the reckoning of a boy's year for initiation from conception or from birth as an illustration of a textually grounded issue of timing.
+
+Third, the sound resolve of a person of purified heart, directed toward a genuinely righteous object, may indicate what is fitting when no contrary scriptural direction intervenes. The well-known line is invoked:
+
+> सतां हि सन्देहपदेषु वस्तुषु प्रमाणमन्तःकरणप्रवृत्तयः ।
+
+*In matters that occasion doubt, the movement of the hearts of the good is a means of discernment.*
+
+The context is doubt, not arbitrary desire. The sacred writings were not composed to make their own authority unnecessary. On the contrary, the author refers to Vyāsa's composition of the Brahmasūtras as a means of deciding difficult questions of Vedic interpretation.
+
+Fourth, a family's accepted observance, its Vedic branch, and the usage of its locality may determine details that the foundational texts leave open, provided those customs are themselves lawful. Traditions governing the marriage rite, such as the taking of the hand and the tying of an auspicious cord in different communities, are given as examples of custom-sensitive distinctions. The commentary likewise mentions differences in where a *śikhā* is worn and in wearing the *ūrdhvapuṇḍra*, as well as occasions for *upākarma* observed by different Vedic branches, such as a lunar mansion or full-moon day. These are reported as the work's examples; their mention does not authorize abolishing the governing rites or violating explicit prohibition. The scriptural principle is introduced through the familiar declaration:
+
+> वेदोऽखिलो धर्ममूलं स्मृतिशीले च तद्विदाम् … ।
+
+*The entire Veda is the root of dharma, as are the remembered teachings and proper conduct of those who know it …* [The source quotes only the opening here.]
+
+Fifth, directions received from qualified, learned, venerable devotees may settle a matter for one who is not competent to interpret every passage alone. Such counsel stands within the authority of scripture, not outside it. Finally, auspicious signs, dreams and similar indications may be noted in suitable cases, but do not overrule clear teaching. The object throughout is the Lord's intention, not the establishment of a private authority rivalling His word.
+
+<!-- Source PDF pp. 145–146. -->
+
+The remaining examples clarify how each of these sources of guidance is to be understood. The date of an observance may vary with the Vedic branch and lineage: one lineage keeps the occasion by the Śravaṇa lunar mansion, another by a different reckoning. The Kṛṣṇāṣṭamī observance differs between the Mannār and Toḻappar traditions; each may still be acceptable to Kṛṣṇa when it follows its proper accepted rule. Regional conditions also matter. The example given is that residents south of the Narmadā observe *upākarma* in the Karkaṭaka month, while northern residents may observe it in Siṃha. Observances connected with Ekādaśī and saṅkrānti can likewise differ by the governing textual rule and its application. Such variation is not arbitrary licence: it belongs to an authorized lineage, locality or interpretive tradition.
+
+The instruction of the **worthy** is next explained. The worthy are established in goodness and dharma, uphold the practice of śruti, and are pure in conduct. When there is doubt about the propriety of receiving a girl in marriage, their considered direction may be followed. If observance of Ekādaśī coincides with a religious duty requiring food, a qualified person's direction may settle whether taking fruit is permissible. If an Ācārya's *tirunakṣatra* and the associated *sāttumurai* occur on Dvādaśī, one might wonder whether the prescribed *pāraṇa* or the occasion of Bhagavata worship should take precedence. The direction of competent persons resolves the practical conflict. Their capacity to judge comes from conformity to śāstra, not from personal independence of it.
+
+Sixth are indications such as good or bad omens and dreams. The exposition regards favourable signs as intimations of divine favour, adverse signs as indications of what may be unfavourable. It also records a customary procedure in which, after worship, slips are placed at the Lord's feet and one is drawn through the officiating priest, in order to discern what should be done. A traditional verse is cited to the effect that Hari brings guidance in this age through the guru, dream and the priest who officiates at the end of worship. One saying used is:
+
+> अर्चकस्तु हरिः साक्षात् ।
+
+*The officiating priest is indeed Hari Himself.* [The full preceding Sanskrit citation is damaged and is not silently reconstructed.] These are the commentary's descriptions of religious practice. Importantly, the six modes form a hierarchy: the later is considered only when the earlier does not settle the matter. An omen cannot override śruti, and the word of an unqualified person cannot set aside the command of scripture.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8527,5 +9523,107 @@ y también de **presagios**, signos, sueños y similares.
 शेषमागच् चिल क्लेसङ्गळै इङ्गु अनुबविप्पदाऩालुम् यमदेशम्
 पोवदिल्लै यॆऩ्ऱु अदऩ् पॊरुळागलाम्.  
 आगैयाल् दोषबोक्य ऩाऩ भगवानुक्कुम् अप्रीतियुमिल्लै यॆऩ्ऩलाम्.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Here ends the Kannada explanation, *Ācārya-hṛdayānveṣiṇī*, composed by Tirunārāyaṇapuram Vijayarāghavācārya, of the seventeenth chapter, the chapter on regulation by scripture. Obeisance to Śrīnivāsa Mahādeśika.
+
+<!-- Source PDF pp. 147–149. -->
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+*केवल अनुज्ञा से सिद्ध कैङ्कर्यों के विषय में विद्वानों ने कहा है कि न करने पर उनसे सम्बन्धित फल नहीं मिलता, किन्तु दोष नहीं होता।* [मुद्रित पाठ के कुछ अक्षर अनुमानपूर्वक सुधारे गये हैं।]
+
+*अनुज्ञामात्रसिद्धेषु* का अभिप्राय है—जो सेवा आज्ञाकर्म नहीं है। *अकृतौ* अर्थात् न करने पर; *तत्फलालाभः* अर्थात् उसके फल की अप्राप्ति मात्र; *न तु दोषः* अर्थात् प्रत्यवाय नहीं। यज्ञ, दान, तप आदि के अनुज्ञारूप प्रसङ्ग इसके उदाहरण हैं। दान करने से भगवान् प्रसन्न होते हैं; कोई विशेष दान न करने मात्र से प्रत्यवाय नहीं आता। उसी प्रकार श्रीनिवास को माला समर्पित करने से वे प्रसन्न होते हैं, पर उस विशेष माला का न बनाया जाना अपने आप दोष नहीं है। आचार्य *विचक्षणैः इतीरितम्* कहकर बताते हैं कि यह केवल उनका निजी मत नहीं, शास्त्रज्ञ विद्वानों का कथन है। यहाँ मनमाने युक्तिवाद से नया नियम बनाने का अभिप्राय नहीं।
+
+फिर भी प्रपन्न का स्वरूप भगवान् का सदा आनन्द बढ़ाने के अनुकूल है; अतः अवसरानुसार अनुज्ञासेवाएँ करना उसके लिए उचित है। उन्हें पशु, पुत्र, स्वर्ग आदि बन्धक फलों की कामना से नहीं करना चाहिए। आज्ञा और अनुज्ञा—दोनों प्रकार की सेवा का अनुष्ठान सात्त्विकत्यागपूर्वक हो। कारिका में “अनुज्ञामात्र” शब्द होने से नित्य-नैमित्तिक आज्ञाकर्म उसके विषय नहीं हैं।
+
+इन पाँच कारिकाओं का सङ्ग्रह यह है। सन्ध्यावन्दन, देव-ऋषि-पितृतर्पण, ब्रह्मयज्ञ, माध्याह्निक और वैश्वदेव आदि नित्यकर्म हैं। विहित अवसरों के श्राद्ध आदि नैमित्तिक हैं। दिव्यदेशयात्रा, दीपसमर्पण, भागवतकैङ्कर्य तथा दूसरे विशेष अनुमत कर्म अनुज्ञाकैङ्कर्य कहे जाते हैं। नित्य-नैमित्तिक कर्म शास्त्रोक्त समय और क्रम से, भगवदाज्ञा का पालन और उनकी प्रीति समझकर करने चाहिए। प्रपन्न को उनके काम्य फल अपेक्षित नहीं हैं; सात्त्विकत्याग से उनका स्वार्थपूर्ण ग्रहण नहीं होता। जो प्रपन्न नहीं है, वह फलार्थ अनुष्ठान करते हुए भी उसी कर्म का नित्य कर्तव्य पूरा कर सकता है।
+
+सभी अनुज्ञाकर्म करना अनिवार्य नहीं है। जो नहीं किया, उसका फल नहीं मिलेगा और उसका अननुष्ठान-दोष भी नहीं होगा। प्रपन्न उसे केवल भगवत्प्रीति के लिए करे; अन्य कर्ता शास्त्रोक्त फल के लिए भी कर सकता है। किन्तु **दोनों में से जो भी अनुज्ञाकर्म आरम्भ करे, उसे उसकी अनुष्ठान-विधि माननी होगी।** विधि का उल्लङ्घन आज्ञाकर्म की प्रक्रिया का उल्लङ्घन करने के समान दोष उत्पन्न करता है। जब तक जीव का प्रकृति से सम्बन्ध है और कर्मवश ज्ञान संकुचित है, तब तक उसके अज्ञान का अन्धकार भगवान् की कृपा से प्राप्त शास्त्रदीप से ही नष्ट किया जा सकता है। अपनी कल्पना और तर्क से भगवदभिप्राय निर्धारित नहीं किया जा सकता। इसी विषय में आगे तमिल पाशुरम् उद्धृत है।
+
+<!-- मूल पीडीएफ़ के पृ. १३७–१४०। -->
+
+**वेदरूप चन्द्र का प्रकाश।** [तमिल उद्धरण का कन्नड़-लिप्यन्तर कुछ स्थानों पर दूषित है; नीचे प्रत्यक्ष शब्दों के आधार पर सम्भावित पाठ दिया है, सम्पूर्ण प्रमाणित मूल नहीं:]
+
+> நிலமளந்தான் … நின்ற நன்முறையில் …  
+> இது நன்று இது தீது என்று நடத்திய நான்மறையால் …  
+> … நம் திருவடிகள் … நின்ற நம் நிலை …  
+> இம்மதியின் நிலவன்றி அடிக்கடி இருள் தீர அடியுளதே ॥२४॥
+>
+> [पाठ अनिश्चित; यह टीका में दिखाई देने वाले पदों का संकेतात्मक पुनर्गठन है।]
+
+*पृथ्वी मापने वाले भगवान् के चरणों की सेवा की स्थिति में, “यह अच्छा है, यह बुरा है” कहकर आचरण सिखाने वाले चार वेदों से हम प्रतिष्ठित होते हैं। देहसम्बन्धी अज्ञान की रात में बार-बार बढ़ते अन्धकार को दूर करने के लिए शास्त्ररूप चन्द्रमा की चाँदनी को छोड़कर दूसरा उपाय क्या है?* [अनुवाद कन्नड़ व्याख्या के अभिप्राय के आधार पर है; सम्पूर्ण तमिल पाठ सुरक्षित नहीं।]
+
+यहाँ पृथ्वी मापने वाले त्रिविक्रम हैं। वामनरूप में उन्होंने बलि से तीन पग भूमि माँगी और त्रिविक्रमरूप में लोकों को माप लिया। इस नाम से पृथ्वीलोक के जीवों पर उनकी निर्हेतुक कृपा का स्मरण होता है; ऊँच-नीच की स्थिति देखकर वे कृपा को सीमित नहीं करते। उनकी कृपा प्राप्त करने का आश्रय उनके चरण हैं। प्रह्लाद ने वे चरण ग्रहण कर रक्षा पायी; टीका में उसके वंशज बलि के विषय में कहा गया है कि चरणस्पर्श होने पर भी उसने उसी प्रकार आश्रय नहीं लिया और सुतल भेजा गया। धर्म के बहाने अधर्म करने से अधर्म धर्म नहीं बन जाता; उसके निग्रह के लिए भगवान् असाधारण उपाय भी कर सकते हैं। यहाँ यह प्रसङ्ग मुख्यतः उनकी कृपा को समझाने के लिए है, क्योंकि उन्होंने देहधारी जीव को करण, कलेवर और शास्त्र का दीप प्रदान किया:
+
+> शास्त्रमयेन स्थिरप्रदीपेन ।
+
+*शास्त्र से बने स्थिर दीपक द्वारा।* [उद्धरण का निर्देश *दयाशतक* १८ के लिए है; पूर्ण श्लोक यहाँ नहीं दिया गया।]
+
+“यह अच्छा है” अर्थात् शास्त्र की विधि के अनुकूल है, अतः करने योग्य है। “यह बुरा है” अर्थात् विधि-निषेध के विरुद्ध है, अतः त्याज्य है। चार वेद इस प्रकार धर्म की प्रवृत्ति कराते हैं। नित्य-मुक्त जीवों की स्थिति भगवान् की प्रसन्नता के लिए नित्य कैङ्कर्य की है; साधक उसी स्थिति की ओर उन्मुख होता है। किन्तु देहधारी जीव का ज्ञान सीमित है। उसका देहसम्बन्ध रात्रि के समान, बढ़ता हुआ अज्ञान अन्धकार के समान, शास्त्र चन्द्रमा के समान और शास्त्रजन्य ज्ञान उसकी चाँदनी के समान है। अपने आवृत ज्ञानमात्र से यह अन्धकार दूर नहीं किया जा सकता।
+
+“शास्त्र” से क्या समझें? मुख्यतः अनादि वेद, जिनका उच्चारण-परम्परा द्वारा ब्रह्मा आदि से सम्प्रदाय में आगमन बताया गया है, और उनका प्रमाणसम्मत विवरण। परस्पर विपरीत प्रतीत होने वाले श्रुतिवाक्यों का सामञ्जस्य सरल नहीं; ऋषियों ने उपबृंहण द्वारा उनका ठीक अर्थ समझाया। इस टीका में प्रमुख उपनिषद्, शारीरकमीमांसा अर्थात् ब्रह्मसूत्र, मनुस्मृति आदि स्मृतियाँ, भगवद्गीता, रामायण, महाभारत, भागवत, विष्णुपुराण और पद्मपुराण जैसे सात्त्विक पुराण, भागवत अथवा पाञ्चरात्र शास्त्र तथा आळ्वार और आचार्यों की सूक्तियाँ शास्त्रीय प्रमाण के अन्तर्गत गिनी गयी हैं। यह उसी परम्परा का प्रमाणविभाग है। सबका मूल प्रमाण श्रुति-उपनिषद् हैं; अन्य ग्रन्थ उनका उपबृंहण करते हैं।
+
+भगवद्गीता में कहा गया है:
+
+> यः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः ।
+> न स सिद्धिमवाप्नोति न सुखं न परां गतिम् ॥
+>
+> तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ ।
+> ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि ॥
+
+*जो मनुष्य शास्त्रविधि छोड़कर अपनी इच्छा से आचरण करता है, वह न सिद्धि प्राप्त करता है, न सुख, न परम गति। इसलिए क्या करना है और क्या नहीं करना है—इस निर्णय में शास्त्र तुम्हारा प्रमाण है। शास्त्रविधान जानकर तुम्हें यहाँ कर्म करना चाहिए।* (भगवद्गीता १६.२३–२४)
+
+प्रथम वचन व्यतिरेक द्वारा कहता है कि आज्ञात्याग करने वाला इस लोक का हित या परगति नहीं पाता। द्वितीय अन्वय द्वारा शास्त्रानुसार प्रवृत्ति का उपदेश करता है। जीव सर्वज्ञ नहीं है। परम तत्त्व, पुरुषार्थ, उसे पाने का उपाय और उसे प्रिय सेवा—इन सबका ज्ञान उसे शास्त्र से लेना है। अतः “वेद की चाँदनी” केवल उपमा नहीं, आचरण का मार्ग दिखाने वाला ज्ञान है।
+
+<!-- मूल पीडीएफ़ के पृ. १४१–१४४। -->
+
+**भगवदभिप्राय जानने के प्रमाण।** एक संस्कृत पद्य में आचार्य ने परम नियन्ता के अभिमत का विचार करने के अनेक साधन गिनाये हैं। [इन पृष्ठों का पद्य बहुत दूषित है; निम्नलिखित पाठ उपलब्ध पदों का अनुमानपूर्वक रूप है, आलोचनात्मक प्रमाणित पाठ नहीं:]
+
+> श्रुतिस्मृत्याचारैः स्वमतिगतिभिः शुद्धमनसां  
+> सुसङ्कल्पैर्धर्म्यैः कुलचरणदेशादिसमयैः ।  
+> नियोगैर्योग्यानां नियमयितुरादेरभिमतं  
+> निमित्तस्वप्नाद्यैरपि निपुणमन्विच्छति बुधः ॥३९॥
+
+*बुद्धिमान् मनुष्य श्रुति, स्मृति, सदाचार, जहाँ शास्त्र ने विकल्प दिया हो वहाँ अपनी युक्त अभिरुचि, शुद्धचित्त व्यक्तियों के धर्म्य सङ्कल्प, कुल और देश की शास्त्रानुकूल परम्परा, योग्य महात्माओं के निर्देश तथा गौण रूप से निमित्त और स्वप्न आदि के द्वारा आदि-नियन्ता के अभिमत को सावधानी से खोजता है।* [सम्भावित पाठ-संशोधन; आशय नीचे की कन्नड़ व्याख्या से स्पष्ट होता है।]
+
+सबसे पहले श्रुति, स्मृति और उन्हें जानने वाले सज्जनों का आचार है। इनमें श्रुति मूल है। स्मृति उसका विवरण देती है और ज्ञानीजन का आचरण उन विधानों की व्यवहार में स्थिति दिखाता है। पीछे आने वाले प्रमाण पहले को निरस्त नहीं कर सकते। केवल किसी के कहने से निषेध को स्वतन्त्र विकल्प नहीं बना दिया जा सकता।
+
+दूसरा, जहाँ स्वयं शास्त्र दो या अधिक वैध विकल्प बताता है, वहाँ साधक अपनी रुचि के अनुसार उनमें से एक ग्रहण कर सकता है। टीका में भक्ति और प्रपत्ति से सम्बद्ध मार्गों तथा कुछ अनुष्ठानों के समय-विकल्पों का उदाहरण आता है। वैध विकल्प तथा फल की समानता के विषय में ब्रह्मसूत्र का उल्लेख है; छपा हुआ सूत्रपाठ अस्पष्ट है। गर्भाधान अथवा जन्म के आधार पर उपनयन के वर्ष की गणना का विषय भी पाठ-समर्थित विकल्प के उदाहरण में आया है। **विकल्प वहीं है जहाँ शास्त्र ने विकल्प दिया हो**, केवल इसलिए नहीं कि मनुष्य मन से कोई दूसरा क्रम पसन्द करता है।
+
+तीसरा, शुद्ध हृदय वाले सत्पुरुष का धर्मानुकूल सङ्कल्प सन्देह के प्रसङ्ग में उचित आचरण का संकेत बन सकता है, बशर्ते उसके विरुद्ध कोई स्पष्ट शास्त्रवचन न हो। प्रसिद्ध उक्ति है:
+
+> सतां हि सन्देहपदेषु वस्तुषु प्रमाणमन्तःकरणप्रवृत्तयः ।
+
+*सत्पुरुषों के लिए सन्देहवाले विषयों में उनके अन्तःकरण की प्रवृत्ति भी प्रमाण होती है।*
+
+यह सन्देह की अवस्था का कथन है, इच्छानुसार नियम बना लेने का नहीं। कठिन वेदार्थों का निश्चय करने के लिए ही व्यास ने ब्रह्मसूत्रों का प्रणयन किया—टीका इसका स्मरण कराती है।
+
+चौथा, कुल, वेदशाखा और देश के शास्त्रानुकूल आचार उन विवरणों को निर्धारित कर सकते हैं जिनके विषय में मूलवचन ने स्थान छोड़ा हो। विवाह में पाणिग्रहण और माङ्गल्यसूत्रबन्धन जैसे अलग-अलग समुदायों में प्रचलित व्यवहार उदाहरणरूप से कहे गये हैं। शिखा का स्थान, ऊर्ध्वपुण्ड्रधारण तथा भिन्न शाखाओं में नक्षत्र अथवा पूर्णिमा के आधार पर उपाकर्म का समय भी चर्चित हैं। इन्हें टीका द्वारा दिये गये परम्परागत उदाहरण ही समझना चाहिए। इनके आधार पर मूल विहित कर्म समाप्त नहीं किया जा सकता और न स्पष्ट निषेध का उल्लङ्घन किया जा सकता है। इस प्रसङ्ग में स्मृतिवचन का आरम्भ उद्धृत है:
+
+> वेदोऽखिलो धर्ममूलं स्मृतिशीले च तद्विदाम् … ।
+
+*सम्पूर्ण वेद धर्म का मूल है; उसे जानने वालों की स्मृति और शिष्ट आचार भी …* [यहाँ उद्धरण केवल आरम्भ तक है।]
+
+पाँचवाँ, योग्य और शास्त्रज्ञ भगवद्भक्त महापुरुष के निर्देश से वह विषय निश्चित किया जा सकता है जिसे अकेला साधक नहीं समझ पाता। उनका उपदेश भी शास्त्र की मर्यादा के भीतर है, उससे बाहर नहीं। छठा, उचित अवसर पर निमित्त, स्वप्न आदि संकेतों का विचार किया जा सकता है, किन्तु वे स्पष्ट शास्त्रीय विधान का प्रतिषेध नहीं कर सकते। इन सभी उपायों का लक्ष्य भगवान् का अभिप्राय खोजना है, अपनी रुचि को उनकी आज्ञा के बराबर स्थापित करना नहीं।
+
+<!-- मूल पीडीएफ़ के पृ. १४५–१४६। -->
+
+शेष उदाहरण इन प्रमाणों का व्यावहारिक क्षेत्र स्पष्ट करते हैं। वेदशाखा और सम्प्रदाय के अनुसार किसी अनुष्ठान की तिथि अलग हो सकती है; कोई परम्परा श्रवण नक्षत्र को प्रधान मानती है और दूसरी अन्य गणना का अनुसरण करती है। मन्नार और तोळप्पर-सम्प्रदायों में कृष्णाष्टमी का आचरण अलग होने पर भी अपनी-अपनी मान्य विधि से किया हुआ आचरण श्रीकृष्ण को प्रिय हो सकता है। देशभेद का उदाहरण नर्मदा के दक्षिण और उत्तर निवासियों का है: दक्षिण में कर्काटक-मास और उत्तर में सिंह-मास में उपाकर्म का व्यवहार कहा गया है। एकादशी और सङ्क्रान्ति सम्बन्धी अनुष्ठानों में भी वाक्य और सिद्धान्त के अनुसार भेद सम्भव है। यह स्वेच्छाचार नहीं, प्रमाणसम्मत शाखा, कुल और देश का व्यवहार है।
+
+**योग्यजन का नियोग** पाँचवाँ प्रमाण है। योग्य वही हैं जो सत्त्वगुण और धर्म में निरत, श्रुति के धर्म का प्रवर्तन करने वाले तथा आचरण से शुद्ध हों। कन्या का विवाह में ग्रहण उचित है या अनुचित—ऐसी शङ्का में उनका विचार ग्रहणीय है। एकादशी के साथ कोई धर्मकार्य आने पर फलाहार उचित है या नहीं, इस विषय में भी योग्य व्यक्ति का आदेश निर्णायक हो सकता है। आचार्य के तिरुनक्षत्र और सम्बन्धित सात्तुमुरै का दिन द्वादशी को पड़े तो समयबद्ध पारणा प्रधान है या भागवताराधना—इस विवाद का निराकरण भी योग्यजन करते हैं। उनकी योग्यता का आधार शास्त्रानुकूलता है, उससे स्वतन्त्र अधिकार नहीं।
+
+छठे प्रकार में शुभाशुभ निमित्त तथा स्वप्न कहे गये हैं। टीका के अनुसार शुभ शकुन भगवदनुकूलता का और अशुभ शकुन प्रतिकूलता का संकेत हो सकते हैं। पूजा के पश्चात् भगवान् के चरणों के समीप पर्चियाँ रखकर अर्चक द्वारा एक निकालने की प्रचलित विधि भी इसमें गिनी गयी है। उद्धृत श्लोक का अभिप्राय है कि कलियुग में गुरु, स्वप्न और पूजा के अन्त में अर्चक के द्वारा हरि हित का बोध करा सकते हैं। एक उद्धरण है:
+
+> अर्चकस्तु हरिः साक्षात् ।
+
+*अर्चक साक्षात् हरि हैं।* [इसके पहले का संस्कृत उद्धरण अस्पष्ट है; कल्पना से पूरा नहीं किया गया है।] यह टीका में वर्णित धार्मिक व्यवहार है। विशेष नियम यह है कि पहले-पहले कहे गये प्रमाण के अनुपलब्ध होने पर ही पीछे वाले का आश्रय लें। श्रुति के विरुद्ध स्वप्न, या प्रमाणसम्मत विधि के विरुद्ध अयोग्य मनुष्य की आज्ञा, ग्राह्य नहीं।
+
+इस प्रकार तिरुनारायणपुरम् विजयाराघवाचार्य द्वारा रचित *आचार्यहृदयान्वेषिणी* नामक कन्नड़ अर्थ-तात्पर्य सहित *श्रीरहस्यत्रयसार* का सत्रहवाँ, शास्त्रीयनियमनाधिकार समाप्त हुआ। श्रीश्रीनिवासमहादेशिकाय नमः।
+
+<!-- मूल पीडीएफ़ के पृ. १४७–१४९। -->
 </details>
 </details>

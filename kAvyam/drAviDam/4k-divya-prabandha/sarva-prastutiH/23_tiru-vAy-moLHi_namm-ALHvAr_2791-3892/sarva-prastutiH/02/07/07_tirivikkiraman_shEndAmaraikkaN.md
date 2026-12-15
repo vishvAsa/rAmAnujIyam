@@ -285,4 +285,22 @@ This joy is not limited for one day and gone the next day –
 - *en vAmananE vallai kAN* – Is this vAmana form the tool for you to give and take? By showing this vAmana form you have reformed my mind and given a new look to it; it is this same beauty through which you took away the worlds which mahAbali considered as his own; AzhwAr becomes delighted saying “*vallai kAN*” (you are very capable).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+திரிவிக்கிரமன் செந்தாமரைக்க ணெம்மானென் செங்கனிவாய் உருவில் பொலிந்த வெள்ளைப்பளிங்கு நிறத்தனனென்றென்று, உள்ளிப் பரவிப் பணிந்து பல்லூழியூழி நின் பாத பங்கயமே, மருவித்தொழும் மனமே தந்தாய் வல்லை காணென் வாமனனே. Verse. “Trivikrama, my red-lotus-eyed Lord of the red ripe-fruit lips, of a form radiant as bright white crystal” — so, again and again meditating, extolling, and bowing, you have given me a mind that clings to and worships your lotus feet alone, age upon age. Able are you, see, O my Vāmana! Commentary. (திரிவிக்கிரமன்) “He of wondrous divine deeds (āścarya-divya-ceṣṭita); he of the lovely eyes like awakened, tender lotuses (prabuddha-mugdhāmbuja-cārulocana); he of the beautiful sacred coral lips; he of the pure smile (śuci-smita) — by these he made me his slave” — so, again and again meditating, extolling, and bowing, you have given me a mind that at all times clings to and worships your lotus feet alone. Able are you, see, O my Benefactor, able! Are you not the one able to do all that none else can do! — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O Trivikrama, my red-lotus-eyed Lord, my One with fruit-red lips and a form gleaming like white crystal! Thinking of You again and again, praising and bowing, You gave me a mind that clings to and worships Your lotus feet through age upon age. See how powerful You are, my Vāmana!
+
+**English Translation of the Commentary**
+
+**Avatārikā:** You gave me a mind which takes as its only end the experience of You by recollecting Your qualities, praising You and prostrating. Is there anything difficult for You, who are Vāmana?
+
+**Vyākhyāna:** “My red fruit-like mouth”: He captivated me by setting the deep red colour of His divine lips alongside the striking whiteness of His form, gleaming like a pure pearl or crystal. “Thinking and thinking”: You made me recollect You repeatedly, speak in a way that breaks all ordinary sequence, and fall in worship when overwhelmed by Your qualities. You bestowed a mind that would serve Your sacred feet as its sole purpose for as long as time endures. “My Vāmana” is an expression of delight in the Lord's gracious power.
+</details>
 </details>

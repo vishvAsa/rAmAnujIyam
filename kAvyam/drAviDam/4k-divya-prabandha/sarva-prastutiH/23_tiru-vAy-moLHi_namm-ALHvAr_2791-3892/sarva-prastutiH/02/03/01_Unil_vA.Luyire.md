@@ -353,4 +353,22 @@ How did they mix?
 - *thEnum pAlum kannalum …* – For this, thirumAlai ANdAn explains it saying he heard it this way from ALavandhAr – Like two objects of the same species mixed (seamlessly); that is, honey and honey mixing, milk and milk mixing, ghee and ghee mixing, sugar and sugar mixing, necatar and nectar mixing”. But emperumAnAr gives a different explanation – AzhwAr takes these sweet objects as samples for all different flavours and says “we enjoyed all such flavours in our union”. As explained in chAndhOgya upanishath “*sarvagndhas sarvarasa:*” (bhagavAn is the source of all fragrances and flavours), AzhwAr mixed with such (tasteful) emperumAn. When two entities (paramAthmA and jIvAthmA) who have gyAnam (knowledge), Anandham (bliss) unite, they unite in such a way that all flavours are manifested. Even in ALavandhAr‘s explanation, when two objects of the same species mix, the quantity increases – so , here AzhwAr is not talking about merging (eliminating of individual identity of jIvAthmA/paramAthmA as explained in adhvaitha philosophy) – he is only highlighting the seamless union.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஊனில் வாழுயிரே நல்லை போ உன்னைப் பெற்று, வானுளார் பெருமான் மதுசூத னென்னம்மான், தானும் யானுமெல்லாம் தன்னுள்ளே கலந்தொழிந்தோம், தேனும் பாலும் நெய்யும் கன்னலு மமுதுமொத்தே. Verse. O life that lives within this flesh, you have done well! Having gained you, my Lord Madhusūdana, Lord of the heaven-dwellers, my Master — He and I, in every way, have wholly mingled within himself, like honey and milk and ghee and cane-sugar and nectar all in one. Commentary. (ஊனில் வாழுயிரே) He tells how the Lord, who came and manifested himself in order to revive him, was united with him. The Lord — whose sole delight is union with those who resort to him (āśrita-saṃśleṣaika-bhoga), whose very nature is to destroy the enemies of those who resort to him, and who is my Master — He and I have wholly mingled within himself in every way, so that within this union all savours (rasa) arise. O heart, that even while remaining in this material realm (prakṛti) have gained and now live in that state of having the Lord as one's sole enjoyment (bhagavad-ekabhogatva) which is to be relished [only] on reaching the Sacred Land! It is by gaining you that all this abundance (samṛddhi) has flourished — thus he extols his heart, saying, “You have done well, done well.”
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O life dwelling in this body! How fortunate and good you are that I have obtained you! The Lord of heaven, Madhusūdana, my Master, and I have mingled completely in one another—like honey, milk, ghee, sugarcane juice and ambrosia mingling together.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** “The Lord and I have united so completely that immeasurable joy was born. All this prosperity was brought about through you!” He congratulates his own heart.
+
+**Vyākhyāna:** “O life dwelling in flesh”: O heart which lives even while joined to material nature, sustained by the Lord's qualities alone! Alternatively he recalls the former state, when the heart survived by taking material nature itself as its support. “How good, how good you are!” is a warm expression of praise. “Having obtained you”: Because you became favourable to me, He, although Lord of the tireless immortals (1.1.1), removed every obstacle to union with me and accepted me as His servant. Thereupon He, the unsurpassably delightful Lord, and I, who had suffered desperately through the inability to unite with Him according to my longing—as related in “Vāyum tiraiyukaḷum” (2.1)—joined in such completeness that all happiness came to reside in that union. When delightful substances blend, every flavour is experienced together. The several substances mentioned stand as illustrations of every delightful thing.
+</details>
 </details>

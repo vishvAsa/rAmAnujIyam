@@ -270,4 +270,9 @@ See nampiLLai‘s vyAkyAnam.
 - *maNivaNNan nAmamE* – She uttered the words which reveal his physical beauty only. Instead of speaking about his qualities or his wealth, she speaks to imply that she was captivated by his physical beauty. What is her state? What is our state? Your svarUpa gyAnam \[understanding about his true nature, that we should wait for him and not cross any limits\] is as good as her rUpa gyAnam \[attachment towards his physical beauty which makes her cross all limits\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நோக்கும் பக்கமெல்லாம் கரும்பொடு செந்நெலோங்கு செந்தாமரை வாய்க்கும் தண்பொருநல் வடகரை வண்தொலைவில்லிமங்கலம் நோக்குமேல் அத்திசையல்லால் மறுநோக்கிலள் வைகல் நாடொறும் வாய்க்கொள் வாசகமும் மணிவண்ணன் நாமமே இவளன்னைமீர்! Verse. On every side she looks — [the town] where, [with] sugar-cane and red paddy rising, red lotus abounds — bounteous Tolaivillimaṅkalam on the north bank of the cool Poruṉal: if she looks, save toward that quarter she looks no other way, day by day; and the speech her mouth takes up is but the name of the jewel-hued one, O mothers! Commentary. (நோக்கும்) From the day [you] took [her] into bounteous Tolaivillimaṅkalam on the north bank of the Poruṉal — girt round with sugar-cane [stalks] laden with a flood of nectar-juice (amṛta-rasaugha-nirbharekṣu-kāṇḍa), rice ripened [golden] like gold (kanaka-sadṛśa-pariṇata-śāli), and lotus-blooms [full-]replete with a flood of upwelling, outflowering  nectar-fluid  (samucchrita-samutphulla-makaranda-pūra-paripūrṇāravindaparivṛta) — she sees, with [her] eyes, nothing but that quarter; she speaks, with [her] mouth, nothing but the name of the jewel-hued one. Can she now be turned back (nivartana)? — so she says.
+</details>
 </details>

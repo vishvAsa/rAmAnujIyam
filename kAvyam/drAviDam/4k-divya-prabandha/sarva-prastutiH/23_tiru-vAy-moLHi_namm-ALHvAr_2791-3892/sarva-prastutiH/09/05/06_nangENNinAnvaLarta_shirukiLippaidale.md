@@ -241,4 +241,11 @@ See nampiLLai‘s vyAkyAnam.
 - *kUttuNdu nInginAn* – He united with me, and separated knowing my nature quite well; aren’t your ways/acts enjoyable only when he is with me? Wouldn’t only rAvaNa et al torment those who are separated? Would the favourable ones torment too?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நன்கெண்ணி நான் வளர்த்த சிறுகிளிப் பைதலே ! இன்குரல் நீ மிழற்றேல் என்னாருயிர்க் காகுத்தன் நின் செய்ய வாயொக்கும் வாயன் கண்ணன் கைகாலினன் நின் பசுஞ்சாம நிறத்தன் கூட்டுண்டு நீங்கினான்.
+
+Verse. O little parrot-fledgling I reared, thinking [it] good! Do not you warble [your] sweet voice! The Kākutstha [Rāma] of my dear life — Kṛṣṇa, whose mouth is like your red mouth, whose hands and feet [are like yours], of your fresh dark-green (sāma) hue — having shared [my] union, has departed. Commentary. (நன்கெண்ணி) Was it not so that you might not utter his sacred names in the season of his parting that I reared you? That being so, do not — showing your form, which is like his sacred form, and on top of that uttering his sacred names — hurt me! — so she says, turning to her parrot.
+</details>
 </details>

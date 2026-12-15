@@ -319,4 +319,22 @@ Why are you saying this? Are contemplating upon bhagavAn and speaking about him 
 - *endhai …* – nithyasUris who cannot sustain themselves even for a moment without thinking about bhagavAn, out of such overflowing experience say out of their heart “Oh the one who cares for us! Oh our master!” What have I done by glorifying bhagavAn with such wealth!
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+‘My Father!’ and ‘my Lord!’ — thus I, the sinful one, keep Him in my mind and speak Him — the opulent One whom the celestials, saying ‘our Father, our Lord,’ keep within their minds and speak. (Endhaiyē) The Āzhwār, thus experiencing our Lord together with his sacred heart, now looks upon His exaltedness and his own lowliness, and reproaches himself (garhā): ‘That Śrīmān whom the unwearying immortals hold within their minds and utter — I have, as it were, made a pauper (daridra) [by taking Him upon my base tongue]! What a base one am I!’ TRANSLATOR’S NOTE Even at the summit of union, the old self-reproach of decad 1.5 flickers back — the devotee feels his unworthiness the more keenly the closer he is drawn. But here it no longer drives him to withdraw: the next verses show that his own senses, and the Lord’s grip, have made withdrawal impossible.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+I, a sinner, keep in mind and speak of Him as “My Father! My Lord!”—that glorious One of whom the immortals lovingly think and say, “My Father, my Lord!”
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the seventh verse he withdraws in shame: “I, utterly lowly, have erred by thinking and speaking with mind and speech of the Lord who is incomparably exalted.”
+
+**Vyākhyāna:** “My Father ...”: I call Him my own intimate kinsman and Master. “My Father, my Lord ...”: The tireless immortals alone are fitted to contemplate and speak of the Lord. With love they think upon Him, and, unable to contain their affection, utter “My Father, my Lord!” By that they do Him due honour; He is worthy of such praise.
+</details>
 </details>

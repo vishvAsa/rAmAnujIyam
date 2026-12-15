@@ -357,4 +357,38 @@ See nampiLLai‘s vyAkyAnam.
   - Do I have the dissatisfaction of  “not having this experience in paramapadham” after enjoying that same experience of his divine qualities in this material realm, which is explained in thaiththiriya upanishath “*sO’SnuthE sarvAn kAmAn*” (the jIvAthmA enjoys all auspicious qualities with bhagavAn)?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Verse. He of goodness who, making many, many births [descents] and appearing manifest, bearing conch and discus and bow, the mighty pestle, the bright sword and the mace, riding the bird, warred with weapons so that the mighty rākṣasas and asuras of the world perished — I, who have been granted to extol his glory, have no lack whatsoever. Commentary. (Saṉmam palapala) I, who have been granted to extol thus the qualities of Him of the great quality — who, making innumerable divine descents (asaṃkhyeyadivyāvatāra) and appearing manifest, coming within the sight of all men's eyes (sakalamanuja-nayana-viṣayatāṅgata), bearing the divine weapons, conch, discus, Śārṅga bow, pestle, sword, and the rest, and riding the bird (Garuḍa), destroyed with their armies the asuras and rākṣasas of surpassing strength and valour in this world — what lack have I now? — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+சன்மம்பலபலசெய்துவெளிப்பட்டுச் சங்கொடுசக்கரம்வில்*
+ஒண்மையுடையஉலக்கைஒள்வாள்தண்டுகொண்டுபுள்ளூர்ந்து*உலகில்
+வன்மையுடைய அரக்கர் அசுரரை மாளப்படைபொருத*
+நன்மை உடையவன்சீர்பரவப்பெற்ற நான்ஓர்குறைவிலனே.
+
+**IAST-style transliteration**
+
+caṉmampalapalaceytuveḷippaṭṭuc caṅkoṭucakkaramvil*
+oṇmaiyuṭaiyaulakkaioḷvāḷtaṇṭukoṇṭupuḷḷūrntu*ulakil
+vaṉmaiyuṭaiya arakkar acurarai māḷappaṭaiporuta*
+naṉmai uṭaiyavaṉcīrparavappeṟṟa nāṉōrkuṟaivilaṉē.
+
+**English translation of the pāsuram**
+
+He appeared in many, many births, mounted Garuḍa, bearing conch, discus, bow, brilliant ploughshare, sword, and mace, and fought with weapons to destroy the mighty rākṣasas and asuras. I have obtained the blessing of praising his excellent qualities, and therefore I lack nothing.
+
+**English translation of the commentary — Avatārikā**
+
+Summarizing the whole decade, he declares that he has joyfully enjoyed the auspicious qualities of the Lord who repeatedly descends to protect his devotees and remove their enemies.
+
+**English translation of the commentary — Vyākhyāna**
+
+“Appearing in many births”: the invisible, who cannot ordinarily be seen by anyone, makes himself visible through innumerable incarnations. “Might” describes the resistance of the demons to being softened even by the sight of his beauty. “Weapons” means instruments of battle. “Goodness” in this context includes his unwillingness to spare those who are actively hostile to his devotees. “I, who was able to praise his glory”: I have obtained the fortune of contemplating his auspicious qualities with my faculties dissolved in loving feeling.
+</details>
 </details>

@@ -274,4 +274,9 @@ See nampiLLai‘s vyAkyAnam.
 - *nadandhu* *enganE pugum kol* – The mother is thinking that even if her daughter walks, she will not reach. \[Why?\] She is thinking that since her daughter walks like a swan as said in periya thirumozhi 11.2.5 “*annamennadaip pUnguzhali*” (one who gracefully walks like a swan and has beautiful hair), she will not reach there.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மல்குநீர்க் கண்ணொடு மையலுற்ற மனத்தனளாய் அல்லும் நன்பகலும் நெடுமால் என்றழைத்து இனிப்போய் செல்வம் மல்கி அவன் கிடந்த திருக்கோளூர்க்கே ஒல்கியொல்கி நடந்து எங்ஙனே புகுங்கொலொசிந்தே! Verse. With eyes brimming with tears, [her] mind seized by love-madness (maiyal), calling by night and good day, “O tall Māl!” — having gone, now, to Tirukkōḷūr, where wealth abounds [and] he reposes, faltering and faltering [as she] walks — how, [O] how, drooping (ociṇtu), does she enter [in]? Commentary. (மல்கு நீர்) Not gaining union with him through all those times that come, appointed (kḷpta) [for] beholding [and] uniting with the Lord, [her] eyes brimming with tears, calling “O tall Māl! O tall Māl!” — now, this [girl] — [herself,] through her anguish of separation (viraha-vyasana) and [her] tenderness (saukumārya), grown excessively sunk (atimātram avasannā) [and] withered (parimlānā) — I am not granted to behold the manner in which she walks and goes and enters Tirukkōḷūr, where wealth abounds [and] he reposes — so she says.
+</details>
 </details>

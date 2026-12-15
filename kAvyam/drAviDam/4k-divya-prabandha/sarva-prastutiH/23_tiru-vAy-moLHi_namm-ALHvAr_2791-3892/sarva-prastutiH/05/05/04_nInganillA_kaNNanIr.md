@@ -322,4 +322,9 @@ You who engaged me in nambi to start with, are scolding me saying “her flowing
 मुंदु नुंडि नंबिवैपु नन्नु तोसिंदि नुव्वु, इप्पुडु नन्नु “आमॆ कन्नीळ्लु आगडं लेदु” अनि माटलंटुन्नावु; तेनॆलु कारे तोटलु कलिगि उन्न तिरुक्कुरुंगुडिलो  ताजा तुळसि माललनु धरिंचि आकट्टुकुने स्वरूपमुतो उन्न नंबिनि अनुभविंचिन तरुवात, अतनि आधिपत्यान्नि ऎत्तिचूपे आकर्षणीयमैन अतडि किरीटमु, अतडि स्वरुपानिकि चक्कगा हत्तुकॊनि उन्न पट्टु पीतांबरमु, अतडि तीग लांटि सन्निनि नडुमु मॊदलैनवि नन्नु आकर्षिंचि नाकु दग्गरैनायि. इप्पुडु इक्कड तप्पॆवरिदि?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நீங்கநில்லாக் கண்ண நீர்களென்று அன்னையரும் முனிதிர், தேன்கொள் சோலைத் திருக்குறுங்குடி நம்பியை நான் கண்ட பின், பூந்தண் மாலைத் தண்டுழாயும் பொன்முடியும் வடிவும், பாங்கு தோன்றும் பட்டும் நாணும் பாவியேன் பக்கத்தவே. Verse. “[Her] tears will not stand [dry, but flow] without ceasing” — [so] you, mothers, chide [me]. After I beheld the Nampi of Tirukkuṟuṅkuṭi of honey-laden groves, the cool tuḷasī of the beautiful, cool garland, and the golden crown, and the [whole] form, and the silk garment that shows [so] becomingly, and the waist-cord — are [ever] at the side of me, the sinner! Commentary. (நீங்க நில்லா) You, my mothers, who know “she cannot sustain herself (dhāraṇa) if parted from the Nampi,” reproach [me, saying], “[Her] tears do not cease.” After I beheld the Nampi of Tirukkuṟuṅkuṭi, which has sacred groves that pour forth honey — the beautiful-to-behold (darśanīya), cool sacred shoulder-garland, and the sacred coronation-diadem (abhiṣeka) of unsurpassed radiance (niratiśaya-dīpti-yukta), and the sacred body, and the silk that shows fit for [his] sacred waist, and the loose waist-cord — stand at the side of me, who wrought the sin (pāpa) of not being granted to experience [them], though I beheld [them], and torment me — so she says.
+</details>
 </details>

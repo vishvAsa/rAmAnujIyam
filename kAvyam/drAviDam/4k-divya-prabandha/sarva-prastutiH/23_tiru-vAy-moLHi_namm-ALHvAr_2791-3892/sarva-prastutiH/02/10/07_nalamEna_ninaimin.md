@@ -307,4 +307,22 @@ Instead of being immersed in this hell named samsAram (material realm), keep thi
 ई संसारमने नरकंलो मुनिगे कन्ना,  मच्चलेनि चंद्रुडु उन्न ई तिरुमललो शेषि शेषत्व भावान्नि अत्युन्नत लक्ष्यंगा मन मदिलो उंचुकोवालि.  भूमिनि पैकॆत्तिन वराह पॆरुमाळ् अवतारमॆत्तिन भगवान् ई तिरुमललो नित्य निवासुडै उन्नाडु.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நலமென நினைமின் நரகழுந்தாதே, நிலமுன மிடந்தான் நீடுறை கோயில், மலமறு மதிசேர் மாலிருஞ்சோலை, வலமுறை யெய்தி மருவுதல் வலமே. Verse. Think of it as your good; sinking not into hell — the temple where He who once dug up the earth [as Boar] abides long, Māliruñcōlai where the sin-cleansing moon gathers: to attain and cleave to it, going round in due reverence, is the [true] strength. Commentary. (நலம்) Think of this alone as the goal; do not think of anything else as the goal. With no [other] purpose (ananya-prayojana), circumambulate and cleave to the Sacred Hill — which He who once dug up the earth took as his temple for all time, and which begets the stainless knowledge of the Supreme Person (parama-puruṣa-nirmalajñāna-janaka). This alone is the supreme goal — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Regard it as the good; do not sink into hell. It is strength and victory to reach Māliruñcōlai and come round it reverently—the permanent temple of Him who once raised the earth, the hill reached by the stainless moon.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** To be favourably disposed toward Tirumalai at the very mention of its name is itself victory.
+
+**Vyākhyāna:** “Think of it as good”: Know this as the true goal of human life and do not descend into the hell of pursuit of other ends. “He who raised the earth”: Rather than lamenting that we could not see the Lord who as Varāha lifted the world, we should approach His permanent dwelling, Tirumalai. The moon touches the hill's peaks and, rubbing against them, loses even its dark blemish. Approach the place in reverence and delight and become friendly to it.
+</details>
 </details>

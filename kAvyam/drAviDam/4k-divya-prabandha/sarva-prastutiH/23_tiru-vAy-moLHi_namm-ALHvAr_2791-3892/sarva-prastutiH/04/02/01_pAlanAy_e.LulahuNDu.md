@@ -306,4 +306,32 @@ See nampiLLai‘s vyAkyAnam.
 - *valli* – She is in the state as said in SrI rAmAyaNam ayOdhyA kANdam 119.36 “*pathi samyOga sulabham vaya:*” (janaka, the father of sIthA, drowned in an ocean of sorrow thinking about his daughter ready to be married \[and yet not finding the right groom for her\]).
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+பாலனா யேழுலகுண்டு பரிவின்றி, ஆலிலை யன்னவசஞ் செய்யும் அண்ணலார், தாளிணை மேலணி தண்ணந் துழாயென்றே மாலுமால், வல்வினையேன் மடவல்லியே. Verse. “The cool, beautiful tuḷasī that adorns the paired feet of the Lord who, as an infant, swallowed the seven worlds and, untroubled, did the sweet [play of] yogaslumber upon the banyan-leaf!” — [crying only] this, my tender creeper[-like daughter], [child] of me of cruel karma, is bewildered [with longing]. Commentary. (பாலனாய்) She longs to obtain, in this present time, the sacred tuḷasī that was worn upon the feet of the Lord when, in childhood, out of childlike play he swallowed these seven worlds now visible, and, without a trace of any ill from it (aniṣṭagandha), reposed upon the banyan-leaf. “That she should long for a thing which even the all-powerful Lord (sarva-śakti) himself cannot bring about — this is [the fruit of] my sin (pāpa)!” — so laments her sacred mother — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+பாலனாய் ஏழுலகுண்டுபரிவின்றி
+ஆலிலைஅன்னவசஞ்செய்யும் அண்ணலார்
+தாளிணைமேலணி தண்ணந்துழாயென்றே
+மாலுமால் வல்வினையேன்மடவல்லியே
+
+**IAST transliteration**
+
+pālaṉāy ēḻulakuṇṭupariviṉṟi
+ālilaiaṉṉavacañceyyum aṇṇalār
+tāḷiṇaimēlaṇi taṇṇantuḻāyeṉṟē
+mālumāl valviṉaiyēṉmaṭavalliyē
+
+**Verse translation:** “The cool, lovely tulasī adorning the paired feet of the Lord who, as an infant, swallowed the seven worlds and lay without discomfort upon a banyan leaf!” Thus my tender creeper-like daughter loses herself again and again—alas for my grievous karma!
+
+**Commentary — introductory note:** The mother grieves that her daughter longs at this very moment for the tulasī placed upon the sacred feet of the Supreme Lord reclining upon the banyan leaf.
+
+**Commentary — detailed explanation:** “Without discomfort” means without suffering. “Performing such acts” means turning from one side to the other. “Loses herself” means that she becomes bewildered. In calling her own karma powerful, the mother means that her daughter’s longing for such inaccessible things must be due to the mother's own past deeds. “Tender” indicates that the daughter continues to insist upon the very thing she has thought of.
+</details>
 </details>

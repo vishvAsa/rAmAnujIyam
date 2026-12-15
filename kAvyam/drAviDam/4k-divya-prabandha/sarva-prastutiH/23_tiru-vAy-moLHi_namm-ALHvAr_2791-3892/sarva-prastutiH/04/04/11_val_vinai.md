@@ -378,4 +378,38 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வல்வினை தீர்க்கும் கண்ணனை வண்குருகூர்ச் சடகோபன், சொல்வினையால் சொன்ன பாடல் ஆயிரத் துள்ளிவை பத்தும், நல்வினை யென்று கற்பார்கள் நலனிடை வைகுந்தம் நண்ணி, தொல்வினை தீரவெல்லாரும் தொழுதெழ வீற்றிருப்பாரே. Verse. Of Kaṇṇaṉ who dispels cruel karma — the song sung, by the craft of words, by Caṭakōpaṉ of bounteous Kurukūr; of the thousand, these ten, those who learn [them] as [their] good work (nal-viṉai) shall reach the Vaikuṇṭha amid [all] good, and, their ancient karma dispelled, shall be enthroned while all worship and rise [before them]. Commentary. (வல்வினை தீர்க்கும்) Those who, with no [other] purpose (ananyaprayojana), learn these ten of the thousand songs sung, by the craft of words, of the Lord — whose nature it is to dispel all the suffering of the folk who resort to him (āśritajana-samasta-duḥkhāpanodana-svabhāva), and who is accessible to those who resort to him (āśrita-sulabha) — shall reach the Vaikuṇṭha amid [all] good, and shall be enthroned while all worship and rise [before them] — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · FOURTH PAT TU · DECADE 5 4.5 — “Vīṟṟiruntu ēḻulakum” வீற்றிருந்து ஏழுலகும் தனிக்கோல் செல்ல Having, by the Lord's boundless compassion (niravadhika-kāruṇya), seen him with his eyes, worshipped to his hands' content, and been granted to sing the Tiruvāymoḻi with his mouth — the Lord enthroned in Śrīvaikuṇṭha upon Ananta together with Śrī, surrounded by his unlimited retinue — the Āḻvār overflows with joy, declaring, verse after verse, that he now has no lack whatsoever, and that his fierce karma-diseases are scorched away.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+வல்வினைதீர்க்கும்கண்ணனை வண்குருகூர்ச்சடகோபன்
+சொல்வினையாற்சொன்னபாடல் ஆயிரத்துள்இவைபத்தும்
+நல்வினையென்றுகற்பார்கள் நலனிடைவைகுந்தம்நண்ணித்
+தொல்வினைதீரஎல்லாரும் தொழுதெழவீற்றிருப்பாரே.
+
+**IAST transliteration**
+
+valviṉaitīrkkumkaṇṇaṉai vaṇkurukūrccaṭakōpaṉ
+colviṉaiyāṟcoṉṉapāṭal āyirattuḷivaipattum
+nalviṉaiyeṉṟukaṟpārkaḷ nalaṉiṭaivaikuntamnaṇṇit
+tolviṉaitīraellārum toḻuteḻavīṟṟiruppārē.
+
+**Verse translation:** These ten among the thousand songs which Caṭakōpaṉ of bountiful Kurukūr uttered, by the force of his words, concerning Kṛṣṇa who removes grievous karma—those who learn them as a meritorious act will reach delightful Vaikuṇṭha, be freed from ancient karma, and sit in glory as all bow before them.
+
+**Commentary — concluding note:** Those who study this decade will be delivered from the sufferings of saṃsāra and dwell in the eternal land, where there is not even a trace of separation from the Lord, honored by all.
+
+**Commentary — detailed explanation:** This is one of the thousand Tiruvāymoḻi hymns spoken by the Āḻvār under the irresistible force of the Lord’s qualities, concerning Kṛṣṇa, whose very nature is the removal of his devotees’ sorrows. Even those who learn this decade simply because they regard doing so as good or meritorious, though not yet inspired by deep personal love, will attain that result.
+
+*நஞ்சீயர் திருவடிகளே ஶரணம் — Nanjīyar tiruvaṭikaḷē śaraṇam: The sacred feet of Nanjīyar are my refuge.*
+
+---
+</details>
 </details>

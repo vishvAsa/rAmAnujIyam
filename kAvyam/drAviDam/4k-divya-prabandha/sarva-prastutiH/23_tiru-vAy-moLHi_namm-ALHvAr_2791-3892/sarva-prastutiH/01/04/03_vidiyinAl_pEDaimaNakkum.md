@@ -459,4 +459,24 @@ Similar to nampiLLai‘s vyAkyAnam.
 - *ennIrE* – You do your duty of informing him – if he does not come it will be his fault. When he hears your tone, he will understand my suffering and come to me.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+O soft-gaited swans that, by good fortune, mate with your beloveds!
+
+To the thief who, by cunning, as the dwarf-boy begged away the worlds, say: ‘A certain woman, mindless [with grief], her whole understanding troubled within, swoons, crying — will my cruel karma never perish?’ (Vidhiyināl) ‘If one has done sin, must one not undergo its fruit until it is exhausted?’ To this she has the birds say: ‘Is my sin, then, of such a kind that it will not perish even after I undergo it for all time? — asking thus, a certain woman, her whole mind troubled within, has lost her senses.’ Tell this, she bids, to Him who conquered me by His divine deeds — addressing some swans that, by great good fortune, live united with one another. TRANSLATOR’S NOTE ‘The thief who begged the worlds’ is Vāmana–Trivikrama, who as a dwarf-brahmacārin asked Bali for three paces and then ‘stole’ all three worlds. The heroine’s complaint that her karma outlasts even endless suffering dramatises the soul’s helplessness — the very helplessness that, in the tradition, makes divine grace (not self-effort) the only recourse.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O swans of gentle gait, who by good fortune enjoy union with your mates! Tell the cunning One who intelligently took the form of a dwarf and begged the world: “Will the severe karma of this witless woman never come to an end? Her whole understanding is troubled and overcome with confusion.”
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The heroine supposes He thinks, “Must each person not inevitably experience the results of the sins he or she committed?” She therefore asks the swans to intercede: “The accumulated sin of Cintayantī, the cleverest among such women, could be destroyed through suffering; will my sin alone never be exhausted by experience?”
+
+**Vyākhyāna:** “By good fortune ...”: O swans who by the fortune I once possessed unite with your mates and have an attractive gait owing to the joy of union! Convey this to Him who, through the wisdom of His mind (*buddhi-yoga*), assumed Vāmana's guise and naturally captivates by His qualities, actions, and the rest. “A certain woman”: By merely calling her “a woman,” He will Himself know exactly who she is. “Her whole understanding ...”: Tell Him that the entire breadth of knowledge she received through divine favour, knowledge that was free from delusion, is now utterly agitated and confused.
+</details>
 </details>

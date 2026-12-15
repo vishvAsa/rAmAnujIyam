@@ -260,4 +260,9 @@ See nampiLLai‘s vyAkyAnam.
 - *adi …* – Even in my thoughts, there is nothing other than his divine feet, which will be considered as refuge.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+என்னமர் பெருமான் இமையவர் பெருமான் இருநில மிடந்த எம்பெருமான் முன்னை வல்வினைகள் முழுதுடன் மாள என்னையாள்கின்ற வெம்பெருமான் தென்திசைக் கணி கொள் திருச்செங்குன்றூரில் திருச்சிற்றாற்றங்கரை மீபால் நின்ற வெம்பெருமான் அடியல்லால் சரண் நினைப்பிலும் பிறிதில்லை யெனக்கே. Verse. My close-dwelling Lord; the Lord of the celestials; my Lord who dug up the vast earth; my fierce Lord who rules me so that my ancient cruel karmas all perish together; my Lord who stands on the upper bank of Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr, ornament of the southern quarter — apart from His feet I have, even in thought, no other refuge. Commentary. (என்னமர்) He whose sole enjoyment [is normally] union with the supreme sages (parama-sūri-saṃśleṣa-eka-bhoga) — being [now such that] his sole enjoyment is union with me (mat-saṃśleṣa-eka-bhoga); my master (svāmin); who, as he lifted up the earth (bhūmi) sunk in the great ocean, lifted me up too — me sunk (nimagna) in the great ocean of boundless affliction born of separation from him (sva-viraha-janitaniravadhika-vyasana-mahārṇava); who grants me the sole enjoyment of service to himself (sva-viṣaya-kaiṅkarya-eka-bhoga-prada) — apart from the sacred feet of that Emperumāṉ, who stands on the upper bank of Tiruccciṟṟāṟu in Tiruccceṅkuṉṟūr, ornament of the southern quarter (dakṣiṇa-dig-bhāga-bhūṣaṇa), I have, even in thought, no other goal (prāpya) — so he says.
+</details>
 </details>

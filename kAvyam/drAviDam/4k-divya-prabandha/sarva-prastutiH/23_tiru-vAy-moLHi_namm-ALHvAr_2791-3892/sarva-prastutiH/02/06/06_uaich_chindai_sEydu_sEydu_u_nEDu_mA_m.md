@@ -281,4 +281,22 @@ See nampiLLai‘s vyAkyAnam.
 - *mudiyAdhadhu en enakkE* – When you are readily appearing to fulfil the vow of your devotee, what is impossible for me? \[nothing is impossible\].
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+உன்னைச் சிந்தை செய்து செய்துன் நெடுமா மொழியிசை பாடியாடி, என் முன்னைத் தீவினைகள் முழுவே ரரிந்தனன் யான், உன்னைச் சிந்தையினாலிகழ்ந்த இரணியன் அகல்மார்வங்கீண்ட, என் முன்னைக் கோளரியே, முடியாததென் னெனக்கே?. Verse. Meditating and meditating upon you, singing and dancing to the music of your long, great words [the Veda], I have cut away, root and all, my former evil deeds. O my primeval man-lion who tore open the broad breast of Hiraṇya that despised you in his mind! — what is there that cannot be accomplished for me? Commentary. (உன்னை) Thus experiencing you with all my faculties (sarva-karaṇa), I have driven away all my obstacles (samasta-pratibandhaka). O you whose nature it is to accomplish the desire (iṣṭa) of one who resorts to you even before he asks it! — what is there that cannot be accomplished for me? All this abundance (samṛddhi) has flourished through your grace (prasāda) — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Thinking and thinking of You, singing Your lofty, great words in melody and dancing, I have cut out my former evil deeds to the very roots. O my ancient Lion who tore open the broad chest of Hiraṇya because he despised You in his mind, what could still remain unattained by me?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** When the Lord asks, “What remains for you to receive?” the Āḻvār answers: “What have I not received? I have obtained everything.”
+
+**Vyākhyāna:** “Thinking of You again and again”: I unceasingly meditate on You, the unsurpassably delightful One. Impelled by love and delight, I sing and dance to beautiful music the immeasurably sweet hymns of Your greatness. In this way I have destroyed all the past impediments, down to their roots, along with their lingering impressions (*vāsanās*). “My ancient Lion”: You were already my benefactor of old when You, as Narasiṃha, tore apart the broad breast of Hiraṇyakaśipu, who inwardly despised You despite Your incomparable sweetness. What further end could I lack?
+</details>
 </details>

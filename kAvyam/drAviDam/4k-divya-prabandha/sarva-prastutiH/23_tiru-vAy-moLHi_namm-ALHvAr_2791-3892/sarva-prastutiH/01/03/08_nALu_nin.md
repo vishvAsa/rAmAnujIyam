@@ -420,4 +420,24 @@ Similar to nampiLLai‘s vyAkyAnam.
 - *valamE* – strong/best. Instead of approaching him and others, even if he is approached at the end of one’s life, it will lead to fruitful result. From this we can understand that, even if one is surrendered to someone other than bhagavAn throughout one’s life, there is no benefit; but if one surrenders even at the last moment to bhagavAn, (best) result is certain to be accomplished.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+Our ancient, cruel karma that torments us without cease will perish then and there; there remains no want. Washing the mind clean of impurity, worship each day the auspicious feet of our Lord who holds Śrī; and even at the hour of death, to pass with such worship — that is the true strength. (Nāḷunindru adum) When, seeking no other end, we worship the auspicious feet of our Lord who holds Śrī, all our cruel karma — which ceaselessly obstructs us, accumulated over vast time, opposed to the enjoyment of the Lord — perishes the very moment we bow. Thereafter there is never any want; we may enjoy our Lord as we have longed to. ‘But do those who have reached their last hour, lacking the time and strength to accomplish the discipline of devotion, which requires long practice and great effort, simply lose out?’ To this: even in that last state, let one perform toward Him but a single añjali (folding of the hands), or a single utterance, or a single remembrance — and that too is [as good as the full] bhakti-yoga, he says.
+
+TRANSLATOR’S NOTE A tender pastoral turn. Long, arduous bhakti-yoga is not the only door: at the very end, one gesture of the joined palms, one  word,  one  remembrance  of  Him  suffices.  This foreshadows the tradition’s teaching on prapatti — that the Lord asks not for a heavy price but for the turning of the heart.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+Our ancient, cruel karma, which afflicts us every day, will at once perish, with nothing remaining lacking. Thoroughly cleanse the mind of its impurities; every day worship the faultless feet of our blessed Lord, the Consort of Śrī. Even at life's end, to die with such reverence is best.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** The eighth verse declares the Lord's relation to Śrī (*śrīyaḥ-patitva*) as the reason He is worthy of worship, and teaches that the moment one begins worship, all the karma obstructing that worship ceases.
+
+**Vyākhyāna:** “Every day ...”: Our old and very cruel karmas, afflicting us incessantly each day, are completely destroyed the moment we begin to take refuge; everything desirable becomes fulfilled. “Cleansing the mind ...”: Remove from the mind every doubt, beginning with “Is this one the Lord, or some other?” Worship every day the sacred feet of our Lord who possesses Śrī and who disregards the offences of those who have sought Him. “Even at the moment of dying ...”: It may be asked whether persons in their final stage, lacking the time and bodily powers to cultivate *bhakti-yoga* over a long period, must simply perish without fulfilment. Even if at that very stage they commence with a single reverential bow and life then ends, that is better even than the highest love (*parabhakti*).
+</details>
 </details>

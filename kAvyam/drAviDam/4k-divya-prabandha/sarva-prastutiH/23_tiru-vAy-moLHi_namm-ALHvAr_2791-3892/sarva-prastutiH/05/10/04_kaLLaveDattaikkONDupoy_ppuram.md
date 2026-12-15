@@ -296,4 +296,9 @@ See nampiLLai‘s vyAkyAnam.
 - *uLLam uL kudaindhu* – Entering into my heart and overwhelming it, and tormenting the AthmA which is said in SrI bhagavath gIthA 2.24 “*achchEdhya: … adhAhya*:” (cannot be cut, burnt). Entering through the mind which is the gateway for knowledge and melting the AthmA into fluid and finishing it.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கள்ளவேடத்தைக் கொண்டுபோய்ப் புறம்புக்கவாறும், கலந்தசுரரை உள்ளம் பேதம் செய்திட்டுயிருண்ட உபாயங்களும், வெள்ள நீர்ச்சடையானும் நின்னிடை வேறலாமை விளங்க நின்றதும், உள்ளமுள் குடைந்தென் உயிரை யுருக்கி யுண்ணுமே. Verse. The manner in which, taking on a deceptive [disguising] guise (kaḷḷa-vēṭam), [you] went and entered within [Tripura]; and the devices (upāyaṅkaḷ) whereby, sowing division in the hearts of the asuras [there] who had joined together, [you] drank [their] life; and the manner in which the [Rudra] of the flood-water[-Ganges] matted-locks stood [manifest] so that his non-difference [dependence] upon you was made clear — [these,] delving deep within my heart, melt my soul (uyir) and consume [it]! Commentary. (கள்ள வேடத்தை) The manner in which, taking on a beautiful guise (veṣa) such as would steal away the hearts of [all] who beheld [it], [you] entered into Tripura; and the devices (viraku) whereby, joining with the asuras and destroying [their] Vedic faith (vaidika-śraddhā), [you] wrought their loss of life (prāṇa-hāni); and the manner in which the Rudra who bore the Ganges (gaṅgā) stood [manifest] so that it should be renowned (prasiddha) [that] he is dependent on you (tvad-adhīna): [these,] entering within [my] inner faculty (antaḥkaraṇa) and delving [deep], turn my soul (ātman) to water and consume [it] — so he says.
+</details>
 </details>

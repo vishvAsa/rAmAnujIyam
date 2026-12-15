@@ -273,4 +273,22 @@ See nampiLLai‘s vyAkyAnam.
 - *perum puNarppu engum pulanE* – His activities which are conducted via brahmA et al (creation etc) and his great activities which he himself performs; such great activities are well known everywhere.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+புணர்க்கு மயனா மழிக்கு மரனாம், புணர்த்த தன்னுந்தியோ டாகத்து மன்னி, புணர்த்த திருவாகித் தன்மார்வில் தான்சேர், புணர்ப்பன் பெரும்புணர்ப் பெங்கும் புலனே. Verse. He is Aja (Brahmā) who joins together [in creation]; he is Aran (Rudra) who destroys; abiding, with his conjoined navel, in his own body; being the Śrī he has joined to himself, she who resides upon his own breast — he is the great Contriver; his great contriving is everywhere manifest. Commentary. (புணர்க்கும்) To Brahmā the world-creator (jagat-sraṣṭṛ) he gives his navel as a resort; to Rudra the world-destroyer (jagat-saṃhartṛ) he gives his own sacred body as a resort; to Pirāṭṭi, Sovereign-Lady of all the worlds (sarva-lokeśvarī), he gives his sacred breast; and he reclines graciously upon Tiruvaṉantāḻvāṉ (Ādiśeṣa). Thus the divine deeds of the Lord, which are the very marks of his supreme lordship (sarveśvaratva-cihna), may be seen directly everywhere — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+He is Brahmā who creates and Hara who dissolves, having joined the one to His navel and the other to His body. With Śrī joined inseparably to His breast, His great activity of union and government is manifest everywhere.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Developing “He Himself is the source of those two,” he shows that the sovereignty of the Consort of Śrī is manifest everywhere in His actions.
+
+**Vyākhyāna:** “Brahmā who creates, Hara who destroys”: He gave their respective locations to Brahmā the creator in the divine navel-lotus and to Rudra the destroyer in His divine body, and is the governing support of both. The navel's relationship to Brahmā is that it is his place of birth. “Joined with Śrī”: His great activity is the sustaining and creation of the world while He lies upon the one ocean at dissolution, accompanied by Periya Pirāṭṭiyār, who rests against His breast. Alternatively, the expression means that He performs deeds worthy of His own incomparable stature.
+</details>
 </details>

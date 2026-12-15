@@ -312,4 +312,32 @@ If it is so effortless \[like just reciting the divine names\], would the benefi
 - *ivaLaip peRudhirE* – There \[with respect to petty deities\], whatever may be the effort, the benefit is small/nothing; here, the effort is just reciting the divine names, and the benefit is great in redeeming her. If you recite the names, you will get her, otherwise you will lose her.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+மருந்தாகும் என்றங்கோர் மாயவலவை சொற் கொண்டு, நீர் கருஞ்சோறும் மற்றைச் செஞ்சோறும் களனிழைத்தென் பயன்? ஒருங்காகவே யுலகேழும் விழுங்கி உமிழ்ந்திட்ட, பெருந்தேவன் பேர் சொல்ல கிற்கில் இவளைப் பெறுதிரே. Verse. Taking the word of some deceitful, cunning woman [who says] “it will be a remedy,” what avails it that you lay out the [offering-]ground with black rice and the other red rice? If you [but] can utter the name of the great Divinity who, all at once, swallowed the seven worlds and spewed [them] forth — you shall have her [made well]. Commentary. (மருந்தாகும்) Taking the word of some soothsayer-woman — a deceiver (vañcakā), of the sort to speak whatever comes to her — what profit (prayojana) is there that you lay out the [offering-]ground with black rice and the other red rice? If you [but] utter the sacred name of the great Divinity who, all at once, swallowed the seven worlds and spewed [them] forth, you may have her [made well] — so she says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**Tamil Mūlam**
+
+மருந்தாகுமென்று அங்கோர்மாயவலவைசொற்கொண்டு நீர்
+கருஞ்சோறும்மற்றைச்செஞ்சோறும் களனிழைத்தென்பயன்?
+ஒருங்காகவே  உலகேழும் விழுங்கியுமிழ்ந்திட்ட
+பெருந்தேவன்பேர்சொல்லகிற்கில் இவளைப்பெறுதிரே
+
+**IAST transliteration**
+
+maruntākumeṉṟu aṅkōrmāyavalavaicoṟkoṇṭu nīr
+karuñcōṟummaṟṟaicceñcōṟum kaḷaṉiḻaitteṉpayaṉ?
+oruṅkākavē  ulakēḻum viḻuṅkiyumiḻntiṭṭa
+peruntēvaṉpērcollakiṟkil ivaḷaippeṟutirē
+
+**Verse translation:** Why prepare offerings of dark and red rice in sacrificial places merely on the deceitful words of a fraudulent enchantress, believing them to be a cure? If you can utter the name of the Great God who once swallowed all seven worlds together and brought them forth again, you will recover this girl.
+
+**Commentary — introductory note:** What benefit is there in taking the lying counsel of a deceitful diviner and scattering rice of different colors to deities characterized by rajas and tamas? Sing instead the names of the Supreme Lord, the companion in calamity, and you will have her restored to you.
+
+**Commentary — detailed explanation:** “Preparing ritual grounds” means placing these offerings in the supposed places where the deities become present, according to the rules laid down by that diviner. “All together” means at one time. “If you are able to say his name” means precisely that: if you can utter the Lord's names.
+</details>
 </details>

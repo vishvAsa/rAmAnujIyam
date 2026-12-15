@@ -475,4 +475,24 @@ Similar to nampiLLai‘s vyAkyAnam.
 - *vaippuNdAl en seyyumO* – Even if he imprisons you, is it not something noble? Like sIthA pirAtti who herself allowed to be imprisoned by rAvaNa to release the dhEva sthrIs (celestial women) from the prison of rAvaNa – this will be greatly glorified as a noble gesture.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+O gentle heron of the lovely wings, so worthy of pity! You, together with your lovely-winged mate, taking pity on me and crying ‘alas, alas,’ go as my sent messenger to Him who bears the fierce-winged bird upon His banner; and if He should keep you in harsh prison — what would it matter [were it borne for my sake]? A certain lady, who had united with our Lord and then been parted from Him, sees before her a pair of herons living in union; and — her discernment lost through the excess of her grief, unable to reckon that they cannot
+
+understand her words — because she beholds their nature of loving union, she takes them to be as capable of feeling as herself. Addressing them, and since it would be unseemly to speak to the male bird, by propriety (aucitya) she speaks to the female: ‘You who possess the means to go, the moment and to the place you wish; who have union itself for your very sustenance (dhāraka); and who cannot bear [others’] suffering — take pity on me and go as my messenger to our Lord, who has for His divine mount the great bird (Garuḍa), whose nature is to remove every sorrow of His devotees, and tell Him my plight.’ When the birds still did not go, she thinks, ‘What if He does not accept the words I send?’ — and, taking them still not to have gone, she says: ‘Would One so tenderly loving to His devotees fail to accept? And even if He should place you in the harsh prison that is His not-accepting my words — would it not be well, were all that too borne for my sake? So it must be done.’ TRANSLATOR’S NOTE This  decad  inaugurates  the  Āzhwār’s  celebrated nāyikā-bhāva:  he  speaks  as  a  love-lorn  heroine (parāṅkuśa-nāyikī) separated from her beloved, the Lord. It follows the classical Tamil / Sanskrit dūta (messenger) convention — also used by Kālidāsa’s Meghadūta — in which the pining lover sends birds and clouds to carry word to the absent beloved. Piḷḷān reads the whole as an allegory of the soul’s desperation in separation from God, and of a love so total it would count even the messengers’ imprisonment a small price.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O gentle heron with lovely wings, merciful one! You and your handsome-winged mate, please take pity on me and cry “Alas!” Go as my messenger to Him whose banner bears the bird of fierce wings. If He should confine you in a cruel prison, what would that matter, if the confinement is for my sake?
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the first verse the heroine sees herons united with their mates in the garden. As a woman, she addresses the female, one of her own kind, and asks her to convey her anguish to the Lord.
+
+**Vyākhyāna:** “Lovely-winged ...”: O pleasing heron, bright with union with your mate and possessing wings that can carry you wherever you wish! You, capable of helping at such a time, and your mate, who obeys you and has handsome means of travel, should together pity this afflicted woman with an “Alas!” “To Him who raises the fierce-winged bird”: How are you to recognize Him when you get there? She gives the identifying sign: His banner carries the great bird Garuḍa, whose wings are terrible to His foes. Or she calls the bird “fierce” because He, carried away upon its wings, suddenly left her, as in the phrase “Akrūra of cruel heart” (अक्रूरः क्रूरहृदयः; *akrūraḥ krūrahṛdayaḥ*), where Akrūra's name is paradoxically contrasted with his action. “If you go as my messenger”: For one who suffers extreme distress. “If He confines you in a hard prison”: Though she begs, they do not set out. Imagining that they fear He may reject their words simply because they come from her, she says that if He confines them in the harsh prison of failing to acknowledge their service, “Is not suffering imprisonment for the good of another something prized among our people?” She speaks on the basis of what is renowned in her own community.
+</details>
 </details>

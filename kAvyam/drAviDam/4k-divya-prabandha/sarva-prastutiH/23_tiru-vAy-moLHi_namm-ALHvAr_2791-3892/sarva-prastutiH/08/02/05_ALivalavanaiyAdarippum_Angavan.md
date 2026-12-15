@@ -272,4 +272,11 @@ When the friends ask “Is he not difficult to attain?” she says “don’t yo
 - *ninaikkungAl* – If we set out to analyse his greatness. If the distinguished emperumAn becomes easy to approach, can I pursue him or give him up?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+ஆழிவலவனை யாதரிப்பும் ஆங்கவன் நம்மில் வரவுமெல்லாம் தோழியர்காள் நம்முடையமே தான் சொல்லுவதோ இங்கரியது தான் ஊழிதோறூழி யொருவனாக நன்குணர்வார்க்கு முணரலாகா சூழலுடைய சுடர்கொளாதித் தொல்லை யஞ்சோதி நினைக்குங்காலே. Verse. The longing for the discus-wielder, and his coming to us — O friends, is any of that ours to command? For here is the hard thing: when one thinks upon that ancient, beautiful radiance — the resplendent Sun [of glory] full of wondrous ways (cūḻal) — even those who know well, aeon upon aeon, cannot come to know him as one [whole]. Commentary. (ஆழிவலவனை) "He is not to be won by longing; he is hard to attain (duṣprāpa); do not long for him!" [If it be objected, she
+
+replies:] When one sets out to contemplate the sovereign of all (sarveśvara), the supreme Light (paramjyotis) — was it we who initiated either the longing for that One who wields conch, discus, and mace (śaṅkha-cakragadā-dhara), possessing divine deeds (divya-ceṣṭita) that even sages foremost among the wise (jñānavatām agresara), such as Sanaka and the rest, cannot know as one though they join their efforts aeon upon aeon, and possessing innumerable auspicious qualities beginning with his splendour (tejas) — or the coming of that One to such as us who long for him? He being thus hard to attain, how many are they who long for him, and how many who obtain him? Is it so easy a thing to say, "He is hard to attain; do not long for him," that one should simply say it? — so she says.
+</details>
 </details>

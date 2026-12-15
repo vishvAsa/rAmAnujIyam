@@ -537,6 +537,30 @@ Oh black *kAndhaL* flowers (a kind of lily)! Where is that emperumAn kaNNan who 
 ओ नल्लनि कांदळ् पुष्पमा (ऒक रकमैन कलुव पुष्पमु)! निन्नु चक्कगा अलंकरिंचि, नापै युद्दानिकि पंपिन नल्लनि महासमुद्रं वंटि दिव्य स्वरूपमुतो उन्न आ कृष्ण भगवानुडु ऎक्कड उन्नाडु? नेनु ऎवरि वद्दकि वॆळ्लि ना मॊर चॆप्पुकोवालो नाकु निजंगा तॆलियट्लेदु. ना मनस्सु कूडा नाकु सहकरिंचकुंडा अंदमैन आ तुलसी मालनु  कोरुतुंदि. अय्यो!
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O kār-kōṭal flowers! Where has the dark-ocean-colored One gone after arraying you in battle-form and sending you to wage war upon me? To whom can I now carry my complaint? Alas, I am unable even to keep my heart for myself; it runs together with His beautiful tulasī garland.
+
+**English Translation of the Commentary**
+
+The kār-kōṭal flowers bloom precisely in the season associated with His promised return. Their dark color recalls the complexion of the Lord, and their very appearance therefore functions like a deliberately prepared army. Āṇḍāḷ addresses them as warriors: **“He has put you into battle-array and sent you against me.”** The commentary stresses that she does not imagine the flowers to be autonomous enemies. The true commander is the dark, ocean-colored Lord whose form they reproduce.
+
+The word “battle” is appropriate because she has already been weakened by separation. To confront a strong opponent with a full army is one thing; to send an army against a woman whose life is barely maintained is a display of overwhelming force. She therefore reads their simultaneous blooming as His strategy: He Himself remains unseen while His color surrounds her from every direction.
+
+**“Where has He gone?”** He has sent the weapons but concealed the wielder. If He stood before her she could plead directly, quarrel, surrender, or be consoled by His face. By remaining hidden He leaves her to suffer from His manifestations without access to the source.
+
+She asks, **“To whom shall I make my complaint?”** Ordinarily one appeals from an offender to some higher authority. Here there is none. The Lord is *Sarveśvara*; all worlds are His domain. Nor can she appeal to His possessions against Him, for the flowers themselves are His. The commentary turns the apparently playful question into a statement of His absolute sovereignty.
+
+Even her own heart cannot serve as an independent ally. It has gone after the lovely tulasī garland on His chest. The garland is inseparable from Him, fragrant with His body, and thus draws the heart as surely as He does. The phrase **“I cannot create/keep a heart for myself”** expresses the completion of dispossession: He possesses her body, mind, and heart, while she is left only with the awareness of their loss.
+
+The lament **“antō!”** marks the extremity. If she had a heart separate from Him, that heart might console her against the flowers; but the heart itself has joined His side. Thus Lord, world, garland, and inner faculty form one coalition, while she stands without independent support.
+
+---
+</details>
 </details>
 ## ०२ मेऱ्ऱॊन्ऱिप्पूक्काल् मेलुलहङ्गळिन्
 
@@ -782,6 +806,30 @@ Oh lily flowers which have blossomed at a high level! Instead of burning me with
 
 ऎत्तुकि ऎदिगिन ओ कलुव पुव्वुलारा! वेदमुलु वॆल्लडिंचि नट्लु, उन्नत लोकमैन परमपदमुलो नित्य निवासुडै उन्न सर्वोन्नतुडि दिव्य कुडि हस्थमुलो कनिपिंचे दिव्य चक्रमा! नी दिव्य तेजमुतो नन्नु इला दहिंचक, कैवल्य निष्ठर्ल (तम आत्मनु तामु अनुभविंचुवारु) गोष्ठिलो नन्नु चेर्चवा? अनगा इंदुलो अंतरार्धं एमिटंटे, भगवानुडि नुंडि इला विरह वेदनतो बाध पडे कंटे कैवल्य मोक्षंलो तननु तानु अनुभविंचडं मेलु अनि अर्थं.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O lofty-blooming flowers! Do not burn us like the fierce radiance of the discus that rises in the right hand of the Primal Lord of the Vedas, the Light that rises above all the higher worlds. Could you not instead place me among the company of those who have taken another writ—those turned toward a different goal?
+
+**English Translation of the Commentary**
+
+Looking upward after the first assault, she sees the tall, brilliantly colored flowers. Their fiery hue calls to mind the Sudarśana discus shining in the Lord's right hand. The same Lord whose dark body was represented by the previous flowers is now represented through His weapon. Thus there is no escape by changing the direction of her gaze.
+
+The commentator expands **“the Light above the higher worlds.”** Beyond the material worlds lies the supreme realm, self-luminous and beyond darkness. There the Lord, known through the Veda, shines together with the nityas and muktas whose radiance mutually enhances one another. The discus in His right hand is itself an intolerable brilliance. The flower before Āṇḍāḷ reproduces that brilliance on a small scale, but to a body heated by separation even the resemblance burns like fire.
+
+**“Do not burn me.”** Sudarśana burns the Lord's enemies and protects those who belong to Him. These flowers, however, seem to reverse that function by burning one who loves Him. Her complaint therefore has a theological edge: a form resembling His protective weapon ought not to behave toward His servant as the weapon behaves toward an enemy.
+
+In desperation she asks to be placed among **“those who have taken another writ”** (*māṟṟōlai paṭṭavar*). The commentary explains this striking phrase through those who seek a different end, especially *kaivalya*, isolated enjoyment of the self. Such an end is utterly inferior to Bhagavad-anubhava, and for a true servant it is not genuinely desirable. Her request is therefore the hyperbole of unbearable separation: “If love of Him produces this fire, put me among those who do not seek Him at all.”
+
+The commentator carefully prevents a doctrinal misunderstanding. Āṇḍāḷ has not changed her ultimate goal. One whose essential nature is service to the Lord cannot truly prefer self-enjoyment. The statement exposes the magnitude of the pain, just as a person in acute fever may ask for something contrary to ordinary preference. Her very inability to cease remembering Him proves that the alternative is impossible.
+
+The verse thus contrasts two fires: the discus that rightly destroys opposition to God, and the fire of separation that seems to destroy the lover herself. She asks the flowers either to stop acting like the former upon her or somehow to move her outside the field of this consuming love—knowing that the latter cannot actually happen.
+
+---
 </details>
 </details>
 ## ०३ कोवैमणाट्टि नीयुन्
@@ -1042,6 +1090,32 @@ Oh fruit from hedge creeper who is like a lady! You should not remove my life wi
 दॊंड तीगपै लेडिला उन्न ओ पंडु! मी अंदमैन पंड्लतो ना प्राणान्नि तीयकुमा! भगवानुडिकि संबंधिंचिन विषयालंटे नाकॆंतो भयमु. नाकु संबंधिंचिन विषयालकु वस्ते शेषशायि (आदिशेषुनिपैन पव्वलिंचि उन्नवाडु) अयिन आ भगवानुडिकि रॆंडु नालुकलु उन्नायि. तानु शयनिंचि उन्न सर्पमुवले अतनु कूडा ऒक निर्लज्जुडु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O lady kōvai-creeper! Do not take away my life with your luxuriant fruit. We are already afraid of the Beautiful-Mouthed One. Alas, because sinful I was born, the Lord upon the serpent-bed, like His serpent, seems now to have two tongues toward shameless me.
+
+**English Translation of the Commentary**
+
+The kōvai creeper bears rich red fruit. Its color and shape recall the Lord's lips, and Āṇḍāḷ therefore addresses it respectfully as **“maṇāṭṭi,” lady/bride.** The creeper has the feminine beauty and fragrance appropriate to such an address, but that very beauty becomes destructive because it reproduces the mouth she longs to taste.
+
+She asks it not to **“make my life disappear.”** Earlier objects wounded by resemblance; this one attacks the remaining life-principle itself. The Lord's mouth is remembered not abstractly but through the experience of sweetness associated with it. The commentator connects this with her earlier questioning of Pāñcajanya about the fragrance and taste of His mouth. What she once sought through inquiry now appears before her in a cruel substitute.
+
+**“We fear the Beautiful-Mouthed One.”** Beauty should attract, yet because He has spoken reassuring words and then remains absent, even the mouth that uttered them becomes frightening. The fear is not hatred but fear of being overcome again by promises whose fulfillment is delayed.
+
+Then comes the biting accusation: the Lord reclining on Ādiśeṣa has, **like His serpent-bed, two tongues.** A serpent literally has a forked tongue; a person figuratively has “two tongues” when speech is inconsistent. The commentator takes the phrase as the heroine's anguished charge that His former assurances and His present conduct do not agree.
+
+This accusation is possible only because His essential truthfulness is firmly known. The commentary therefore asks how the one celebrated as *satyavāk* could be false. If a property utterly foreign to His nature appears, it is the lover's bewilderment that names it so. In fact, His words cannot ultimately fail; the delay creates the appearance of contradiction.
+
+She calls herself **“sinful”** because she was born only to witness such an apparent transformation, and **“shameless”** because despite accusing Him of double speech she cannot relinquish Him. A person with ordinary shame might turn away from a lover who behaves thus; her ontological belonging to Him makes withdrawal impossible.
+
+The commentary delights in the paradox: she protects His reputation even while attacking it. By saying that her own sinful birth has made Him appear double-tongued, she implicitly relocates the fault from His nature to her misfortune. Her complaint is therefore itself a form of fidelity.
+
+---
+</details>
 </details>
 ## ०४ मुल्लैप्पिराट्टि नीयुन्
 
@@ -1297,6 +1371,32 @@ Oh jasmine creeper who is like a lady! Oh one who has the quality of depth in he
 
 ओ लेडी लांटि मल्लॆ तीगा! लोतैन गुणं (आमॆ भावालनु सुलभंगा बयटपॆट्टदु) उन्नदाना! नीवु पुष्पिंचे तीरुतो नन्नु हिंसिंचवद्दु, भगवानुडि मुत्याल वंटि दिव्य पलु वरुस नाकु गुर्तुकु वस्तुंदि. नेनु नीकु लॊंगिपोतुन्नानु. शूर्पनख मुक्कुनि कोसि तरिमिकॊट्टिन दशरथ चक्रवर्ति कुमारुडि माट अबद्धं अयिते, पॆरियाळ्वार्ल कुमार्तॆगा ना जन्म कूडा अबद्धं अवुतुंदि (प्रयोजनं उंडदु).
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O Lady Mullai! Do not cause me misery with your little smiles. O beautiful one, I take refuge in you. If the word of the young Lord who cut off the nose of the savage rākṣasī should prove false, then surely my having been born too is false.
+
+**English Translation of the Commentary**
+
+The mullai jasmine opens in white blossoms like a gentle smile. After the red fruit reminded her of His lips, these flowers recall the smile that plays upon those lips. She calls the creeper **Pirāṭṭi**, “Lady,” both because of its feminine loveliness and because, in her helplessness, she treats even a flower as one to whom refuge may be declared.
+
+**“Do not produce suffering through your smiles.”** A smile is normally the smallest and sweetest sign of favor. Here even that minimal resemblance is enough to overwhelm her. The commentary notes the progressive refinement of the assault: dark body, weapon-radiance, red mouth, and now smile. Every divine feature has an analogue in the season.
+
+She says **“I am your refuge-seeker”** to the flower. This is not a replacement of the Lord as ultimate refuge; rather it dramatizes how a person deserted by the apparent protector appeals even to His likenesses not to cooperate in the injury. The commentator repeatedly distinguishes such emotional addresses from genuine worship of another deity.
+
+The verse then turns from the flower to Rāma, **the young prince who caused the rākṣasī's nose to be cut.** Śūrpaṇakhā approached with improper desire and was disfigured; Rāma is remembered as the uncompromising prince whose word and conduct uphold truth and order. The same Supreme Person is Kṛṣṇa, the beloved she awaits.
+
+**“If His word is false…”** The point is not that she seriously admits divine falsehood. Her certainty is that His promise must be true. If something so foundational as Rāma's truth could fail, then an equally foundational truth in her own life—her birth as Periyāḻvār's daughter—would also become meaningless.
+
+The commentary draws out the significance of that birth. She is not merely an isolated woman claiming the Lord by personal emotion. She stands within the *sambandha* of Periyāḻvār, whom the Lord has accepted. The Lord may delay toward her considered alone, but He cannot make the ācārya's relationship fruitless. Hence **“my birth would be false”** means: if the Lord's promise can fail, then the saving force of my birth in Viṣṇucitta's line would also fail—and that cannot be.
+
+Thus the verse contains the seed of the decad's conclusion. The mullai's smile still torments, but beneath the anguish a firmer basis of confidence appears: His truthfulness and her ācārya-sambandha.
+
+---
 </details>
 </details>
 ## ०५ पाडुम् कुयिल्
@@ -1556,6 +1656,30 @@ Oh cuckoos who are singing! What sort of a song is this cacophony? If emperumAn 
 ओ कोकिललारा!  ऎलांटि अपस्वरमैन रागालु तीस्तुन्नारु? ऎत्तैन तिरुवेंगडं कॊंडलु तन निवासमुगा उन्न आ ऎंबॆरुमानुडु वच्चि नन्नु कुदुटपरचिनपुडु वच्चि अप्पुडु पाडुमु. गरुड ध्वजमु उन्न आ भगवानुडु इक्कडकु वच्चि नातो एकं अयिनप्पुडु, निन्नु पिलिचि नी पाटलु विंटामु.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O singing cuckoos! What is the use of this song? If the Lord of good Vēṅkaṭa gives us a life, then come and sing. If the One whose banner bears the dancing Garuḍa comes, grants grace, and unites with me, then call out; we shall listen to your songs.
+
+**English Translation of the Commentary**
+
+The cuckoos sing sweetly in the grove. Their song would ordinarily be suited to lovers who are united or to those confidently awaiting union. To Āṇḍāḷ in her present state it is mistimed. She therefore asks, **“What sort of song is this?”** The question means: what purpose can music serve when the listener has no stable life left with which to enjoy it?
+
+The Lord is **the ruler of auspicious Vēṅkaṭa**, the hill celebrated as a place of refuge and accessibility. If He first **“gives us a life,”** the cuckoos may return. Life here does not mean merely physiological survival. Her true life is His presence; until He grants that, the body is only an unsupported residue.
+
+The commentary sees an order of dependence: first divine grace, then survival, then sensory enjoyment. The cuckoo cannot repair the fundamental lack by supplying pleasant sound. A secondary pleasure has meaning only after the primary relation to the Lord is restored.
+
+She further identifies Him by the **Garuḍa-banner**. Garuḍa is ever ready for the Lord's service and swiftly carries Him to devotees. The banner therefore intensifies the question: He possesses the very emblem of rapid rescuing service; why does He not come? If that Lord actually arrives and **graciously unites** with her, she will summon the birds herself.
+
+The phrase **“we shall hear your songs”** is deliberately conditional. The commentary notes that she does not reject the cuckoos forever. Their song is not intrinsically hostile; its present untimeliness makes it painful. Once union restores the natural order, the same sound will become welcome.
+
+This distinction is characteristic of the decad. External objects are neither independently auspicious nor independently harmful. Their effect depends upon relation to Him. In separation the sweetest song kills; in union it serves the bliss of the divine couple and the servant.
+
+---
+</details>
 </details>
 
 ## ०६ कणमामयिल् हाळ्
@@ -1801,6 +1925,30 @@ Oh great peacocks who are in a flock! I fall at your divine feet which practice 
 गुंपुलु गुंपुलुगा उन्न ओ नॆमळ्ळारा! कृष्ण परमात्मुनि पोलिन अंदमैन रूपमुतो सुंदर नृत्यं चेसे मी दिव्य पादाल वद्द पडि नेनु मिम्मुलनु प्रार्थिस्तुन्नानु. दयचेसि मी नृत्यान्नि आपंडि. विप्पिन वेयि पडगलतो आदिशेषुनि शय्यपै शाश्वतंगा पव्वलिंचि उंडे अळगिय मणवाळन् (अंदमैन वरुडु) नन्नु सृष्टिंचिनदि मी काळ्लपै पडटं कॊरके.
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O great flocks of peacocks! Resembling the sacred form of Kṛṣṇa, you practice and perform your splendid great dance; I fall at your feet. See the condition in which the Bridegroom who for countless ages reclines upon the hooded serpent-couch has placed me.
+
+**English Translation of the Commentary**
+
+A flock of peacocks appears, their dark shimmering bodies and luxuriant plumage reproducing Kṛṣṇa's beauty. Unlike a single flower, they also move. Their dance therefore becomes a living imitation of His playful form. Unable to endure it, she **falls at their feet** and asks them to stop.
+
+The commentary lingers on the apparent impropriety: should Āṇḍāḷ, whose proper refuge is the Lord, bow to birds? The act is not theological worship. It is the desperate gesture of one who begs the instruments of her torment for mercy. More deeply, because the peacocks resemble Him, even her fall before them is directed through the resemblance toward Him.
+
+**“You resemble Kṛṣṇa's sacred form.”** The peacock's color evokes His complexion; the spread tail evokes ornament; the dance evokes His līlā. The cumulative likeness leaves her no defensive distance between sign and memory.
+
+She asks them to **“see the condition in which the Bridegroom has placed us.”** The Lord is called Bridegroom because the relationship is already established; separation does not make Him a stranger. He reclines through endless time upon Ādiśeṣa, who serves Him in total intimacy. That image contrasts painfully with her exclusion: the serpent enjoys continuous bodily contact while His bride is reduced to falling before peacocks.
+
+The word **“many, many ages”** also removes any possible excuse of inexperience. He is eternally skilled in receiving service and giving intimacy to those who belong to Him. The Lord who gives Ādiśeṣa uninterrupted proximity surely knows what separation does to a dependent lover.
+
+Her appeal to the peacocks is therefore an accusation addressed indirectly to Him: “Look what your dance makes visible; look what the Bridegroom has done to His own bride.” The commentary hears both anger and confidence—the anger of one who has the right to complain because the relationship itself cannot be broken.
+
+---
+</details>
 </details>
 ## ०७ नडमाडित्तोकैविरिक्किन्ऱ मामयिल्
 
@@ -2043,6 +2191,32 @@ Oh peacocks which are spreading your feathers while dancing! I, a sinner, do not
 पुरि विप्पि नाट्यमाडे ओ नॆमळ्ळारा! मी नाट्यान्नि ना कळ्ळतो चूडलेनि पापिनि नेनु. कुंडलतो नृत्यं चेसिन आ गोविंदुडु नन्नु पूर्तिगा मोहिंचि वेदिंचि बाधिस्तुन्नाडु. ना मुंदु मीरु इला नाट्यमाडटं सरैनदेना?
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O great peacocks who dance and spread your plumes! Sinful I have no capital left with which to behold your dancing. The pot-dancing performer, Govinda, exercised His sovereignty and took me together with all that I possessed. Is not that enough for you as well?
+
+**English Translation of the Commentary**
+
+The peacocks do not stop. They spread their tails and continue dancing. Āṇḍāḷ therefore makes the plea sharper: **“I have no capital with which to see your dance.”** The commentary explains *mutal* as the basic resource required for experience—above all the senses, mind, strength, and life that would allow one to look and enjoy. Kṛṣṇa has already appropriated all of these.
+
+She calls herself **“sinful”** not because love of Him is sinful, but because her fate leaves her alive enough to encounter repeated reminders while depriving her of the means to bear them. Even the eyes that see the peacocks are no longer experienced as her own resources.
+
+The Lord is **“the pot-dancing dancer.”** Kṛṣṇa once performed the *kuṭakkūttu*, making Himself available to all and delighting the people through playful movement. That earlier public accessibility contrasts with His present concealment. The peacocks imitate the very dance-form by which He once captivated everyone.
+
+He is also **Govinda**, guardian and lord of the cows, one renowned for intimate accessibility. Yet this Govinda has **“performed lordship”** (*kōmiṟai ceytu*) over her: He asserted ownership and took her entirely as His property. The commentary reads this positively at the level of ontology—she is indeed His *śeṣa*—but painfully at the level of experience, because the Owner has taken the property and then hidden Himself.
+
+**“He took me with my possessions.”** Body, senses, mind, ornaments, feminine fullness, and independent capacity have all been seized. In earlier verses her bangles, color, and heart departed; here the process is summarized as complete appropriation.
+
+She asks the peacocks whether this is **not enough**. If they too continue to dance, they act as though some remnant remains for them to plunder. Her rhetorical point is that there is nothing left to take. Their dance can only torment what Kṛṣṇa already owns.
+
+The commentator notes the sweetness beneath the reproach: to say “He took me as His possession” is also to confess the highest truth of *śeṣatva*. Even in distress she cannot describe herself except as His property.
+
+---
+</details>
 </details>
 ## ०८ मऴैये मऴैये
 
@@ -2273,6 +2447,30 @@ Oh cloud! Just like smearing paste on the outside and melting the wax within, em
 ओ मेघमा! पैन लेपनमु चेसि  लोपल मैनमु करिगिंचिनट्ले, ऎत्तैन तिरुवेंकट कॊंडलपै नित्य निवासुडै उन्न आ ऎंबॆरुमानुडु नन्नु बाह्यंगा आलिंगनं चेसुकुन्नाडु कानी लोपलि नुंडि ना प्राणान्नि करिगिंचि नाशनं चेस्तुन्नाडु. नालो निवासमै उन्न आ भगवानुनि आलिंगनमु चेसुकॊनि एकं अयिन तर्वात नीवु वर्षं कुरिपिस्तावा?
 </details>
 </details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O rain, O rain! As wax enclosed within an outer coating of clay is melted by pouring heat, you pour down. Can you make the beautiful Lord who stands in good Vēṅkaṭa become caught within my heart, stand so that I may embrace Him, and then pour upon me until I melt and dissolve?
+
+**English Translation of the Commentary**
+
+She now addresses the rain itself. Rain ordinarily cools, but the image she gives is paradoxical: a wax figure enclosed in clay can be heated so that the wax within melts and drains away. Her body is like the outer casing; the heart and life within are already melting through love.
+
+The commentator interprets **“pouring”** in two directions. The rain falls physically from outside, while the heat of separation works inwardly. She asks the rain to coordinate these forces not for mere destruction but for fulfillment: first bring the Lord into manifest embrace, then let the body melt under the intensity of union.
+
+The desired Lord is **the beautiful Lord of Vēṅkaṭa**. He already stands in a form accessible to devotees. The problem is not that He lacks a body or location; it is that the form standing there has not become present to her senses. Hence **“make Him be caught in my heart”** means let the inward contemplation become outwardly realized.
+
+She does not ask simply for a mystical interior vision. **“Let me embrace Him.”** The commentary repeatedly insists upon the concreteness of her bridal desire: the inward Lord must become the directly attainable Lord whose body can be embraced. Her experience will then correspond to the fullness of the soul's loving service.
+
+The wax image also expresses total self-loss. When wax melts, the former shape cannot preserve itself. Similarly, she does not seek to maintain an autonomous identity for separate enjoyment. Let the form called “I” dissolve in the act of belonging and service, provided that dissolution occurs in His embrace.
+
+Thus rain, which had been another seasonal torment, is converted into a potential assistant. If it can bring about the sequence **presence → embrace → melting**, she welcomes the very force that otherwise makes separation worse.
+
+---
+</details>
 </details>
 ## ०९ कडले कडले
 
@@ -2494,6 +2692,30 @@ Oh ocean! emperumAn churned you, agitated you, entered you and stole the essence
 
 ओ महा समुद्रमा! ऎंबॆरुमानुडु निन्नु अल्लकल्लोलमु चेसि चिलिकि नीलो प्रवेशिंचि नीलो नुंडि अमृत रसान्नि \[श्री महालक्ष्मि\] दॊंगिलिंचाडु. अदे विधंगा, महोपकारि अयिन आ ऎंबॆरुमानुडु नालो प्रवेशिंचि ना जीवितान्नि छिन्नाभिन्नमु चेशाडु. नीवु वॆळ्लि ना बाधनि तन शय्य अयिन तिरुअनन्ताळ्वाव् (आदिशेषुडु) कि विवरिस्तावा?
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O ocean, O ocean! He churned you and disturbed you, entered into your body and removed your very essence. That same wondrous One has entered my body and stands there draining my life. Go and tell all my sufferings to the serpent-couch!
+
+**English Translation of the Commentary**
+
+The sea is now her interlocutor because it too has experienced the Lord's invasive activity. During the churning He caused the ocean to be violently agitated and drew out its treasures and nectar. Āṇḍāḷ recognizes in that history an analogue to her own condition.
+
+**“He entered your body and removed the oozing essence.”** The commentary treats the language of entering and extracting as an intimate analogy. The Lord did not merely act upon the ocean externally; He made its interior yield what was hidden there. Likewise He has entered her through memory, beauty, words, and love, and now draws out the very moisture of life.
+
+She calls Him **Māyan**, the wondrous Lord whose actions cannot be measured by ordinary logic. He can preserve by destroying and destroy the devotee's composure through the very qualities that should preserve. The same marvelous power appears in cosmic churning and in the inward churning of a lover.
+
+Why tell the **serpent-bed** rather than the Lord directly? Ādiśeṣa enjoys uninterrupted bodily proximity and knows the pressure, weight, fragrance, and movements of His reclining body. As one perpetually intimate with Him, the serpent is a suitable intermediary. The commentary also treats the couch as one who can understand what it means to have the Lord “inside” or upon oneself.
+
+There is a further reproach. The ocean's churning ended with nectar and auspicious treasures; her churning has not yet yielded union. She asks a fellow recipient of divine disturbance to carry the report to one who lies constantly beneath Him.
+
+**“Tell all my sufferings.”** She does not reduce the message to a single request. Every phase—the stolen bangles, fading color, sleeplessness, melting heart, attacks by flowers and birds—is to be narrated. The serpent-couch, hearing the totality, may urge its Lord to complete what He has begun.
+
+---
 </details>
 </details>
 ## १० नल्लवॆन् तोऴि
@@ -2783,6 +3005,50 @@ Oh my dear friend! Our emperumAn who is reclining on the bed of thiruvandhAzhwAn
 
 ओ ना प्रिय मित्रमा! आदिशेषुनि तल्पमुपै पव्वलिंचि उन्न मन भगवानुडु श्री महालक्ष्मिकि पति अयिनंदुन सुसंपन्नुडु. आतडु महोन्नतुडु. मरोवैपु मनमु अति अल्पुलमु. इलांटि स्थितिलो मनमु एमि चेयगलमु? श्रीविल्लिपुत्तूरुकि नायकुडैन पॆरियाळ्वार्लु तन नियंत्रणलो उन्न आ भगवानुडिनि साध्यमैन रीतिलो वारु आह्वानिस्ते, आ भगवानुडिनि आराधिंचे अदृष्टं मनकि कूडा कलुगुतुंदि.
 </details>
+</details>
+
+
+<details><summary>पेरिय-परकाल-यतिः (GPT 5.6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O my good friend! He who lies upon the serpent-bed is complete, wealthy, and great; we are small human beings—what can we do? If Viṭṭucittar of Villiputtūr can, by his power, cause his Lord to come, then we shall see.
+
+**English Translation of the Commentary**
+
+After exhausting appeals to flowers, birds, rain, and sea, Āṇḍāḷ turns to her intimate friend. Her speech becomes sober. The Lord upon Ādiśeṣa is **Nambar**, complete; **Selvar**, possessed of all wealth; and **Periyar**, immeasurably great. She and her companions are **small human beings**. What independent leverage can they exercise over Him?
+
+The commentary does not take this as resignation or abandonment. It is the relinquishment of self-powered strategy. She has tried sending messengers, bargaining with nature, making vows, rebuking His representations, and keeping herself alive by memory. None of these can compel the sovereign Lord. The question **“What can we do?”** therefore expresses *ākiñcanya*, the recognition of having no independent means.
+
+At precisely this point she names **Viṭṭucittar of Villiputtūr—Periyāḻvār.** The shift is the theological climax of the decad. Her confidence no longer rests on her own intensity of love but on the accepted relationship between the Lord and her father-ācārya.
+
+She significantly calls the Lord **“his Lord”** (*taṅkaḷ tēvarai*). The commentator explains that Periyāḻvār has a possessive intimacy with Him through devotion and service. The Lord who may appear inaccessible to the daughter is bound by affection to the ācārya. If Viṣṇucitta chooses to bring Him, the matter will be accomplished.
+
+**“If he can cause Him to come, we shall see.”** This is not serious uncertainty concerning the ācārya's efficacy. It is modest language after the failure of all personal attempts. The commentary presents *ācārya-sambandha* as the remaining—and decisive—support. One received through the ācārya is not abandoned merely because direct experience is delayed.
+
+The commentator illustrates this through the traditional understanding of the ācārya as **ghaṭaka**, the one who joins the two parties. Devotees show special affection to those connected with a beloved ācārya; the Lord likewise receives the disciple through that bond. The soul's personal qualifications are not the final basis of acceptance.
+
+The verse therefore resolves the whole sequence. The natural world can neither save nor finally destroy her; her own effort cannot produce the Lord; His greatness makes coercion impossible. But her birth and relation to Periyāḻvār are not accidental facts. In that sambandha she rests. The Bridegroom who reclines on the serpent may be infinitely great, yet He is also **Periyāḻvār's Lord**, and that relation will bring Him.
+
+---
+
+**Conclusion to the Tenth Tirumoḻi**
+
+The decad begins with “To whom can I complain?” and ends by identifying the one relationship through which the complaint can reach its end. Every likeness of Kṛṣṇa had become hostile because the original remained absent. Yet the final answer is not to renounce His likenesses or to seek another deity or another goal. It is to abandon confidence in independent means and stand within the sambandha bestowed by the ācārya.
+
+The commentary therefore reads the last pāsuram as much more than a daughter's confidence in her biological father. Viṣṇucitta is the accepted servant whose relation to the Lord becomes the daughter's spiritual asset. This is the doctrinal foundation for the next stage of the work, where the suffering is carried directly before the Lord of Śrīraṅgam.
+
+# Eleventh Tirumoḻi — **Tām Ukakkum** / Śrīraṅgam (607–616)
+
+**Avatārikā**
+
+Āṇḍāḷ had ended the previous decad by placing her confidence in Periyāḻvār's relationship to the Lord. Yet the Lord still does not immediately appear. The commentary compares the extremity of her condition to Bhīṣma lying upon the bed of arrows: she remains alive, but every moment of continued separation is pain. Her mothers and other women come near, asking about her state and trying to console her. Their very presence gives her someone before whom the disparity in the Lord's conduct can be spoken aloud.
+
+The complaint now moves especially toward the Lord of Śrīraṅgam. He is not an inaccessible transcendent deity: He reclines visibly upon Ādiśeṣa, receives worship, and is renowned as the refuge of the worlds. That public accessibility makes His failure to look toward her harder to understand. She contrasts what He gladly keeps in His own hands with what He lets fall from hers; His universal sovereignty with His appropriation of her little ornaments; His ancient acts of rescue with His present indifference; and His celebrated truthfulness with the experience of delay.
+
+The commentary repeatedly insists that these are the reproaches of **praṇaya**, intimate love, not denial of His qualities. Precisely because His protection, truth, compassion, and ownership are certain, she can argue from them against His present conduct. The final pāsuram again returns to Periyāḻvār: if the Lord's own great statement that He loves those who love Him seems false in her case, the ācārya who heard that statement must be the one who establishes its truth.
+
+---
 </details>
 </details>
 

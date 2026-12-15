@@ -234,4 +234,11 @@ Each pAsuram is discussed subsequently.
 - pAsuram 10
 - pAsuram 11
 </details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (प्रवेशः) (GPT 6 Sol.)</summary>
+
+**Introduction to the decade (*Avatārikā*)**
+
+In the tenth *Tiruvāymoḻi*, the Āḻvār observes that the Lord Himself is the cause of every entity, including intellect. He has produced in the Āḻvār to an unsurpassed degree all the conditions required for divine union: a special kind of spiritual knowledge, the absence of aversion (*adveṣa*), even merely taking notice of Him (*gaṇanā*), and supreme devotion. The Lord has then joined Himself to him in limitless intimacy. The Āḻvār is at peace, realizing both that the Lord will unite with others possessing these dispositions as He did with him, and that He Himself produces the required dispositions in whomever He chooses.
+</details>
 </details>

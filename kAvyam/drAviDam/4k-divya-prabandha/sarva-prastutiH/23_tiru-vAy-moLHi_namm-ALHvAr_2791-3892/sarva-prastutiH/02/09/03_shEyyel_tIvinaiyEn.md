@@ -289,4 +289,22 @@ emperumAn says “But should I not bless everyone like that?”
 - *enakkE* – AzhwAr says – you bestow this on me only, who is standing in front of you and praying for that.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+செய்யேல் தீவினையென் றருள் செய்யும், என் கையார் சக்கரக் கண்ணபிரானே, ஐயார் கண்ட மடைக்கிலும் நின்கழல் எய்யாதேத்த, அருள் செய்யெனக்கே. Verse. “Do not do evil deeds!” — so [saying], you show grace, O my Kaṇṇaṉ-Benefactor of the discus-laden hand! Even when the phlegm chokes and stops the throat [at death], grant to me that I may praise your feet unwearied. Commentary. (செய்யேல்) O you who, showing the beauty of your hand and holy discus, turned aside my inclination (prāvaṇya) toward objects other [than you] and made me inclined toward your holy feet — grant me the grace, O Benefactor, that even in the state of departure [from the body] (utkrānti-daśā) I may praise your holy feet without flagging — so he says.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+O my beneficent Lord Kṛṣṇa, with the discus filling Your hand, who graciously commands me not to commit sin! Even when phlegm clogs my throat, grant me the strength to praise Your feet without weariness.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** Grant that, even in the miserable state of departure from the body, I may not weaken but may continue praising Your sacred feet.
+
+**Vyākhyāna:** “Graciously saying, ‘Do not commit evil acts’”: O Kṛṣṇa, the great Benefactor who, by displaying the beauty of Your hand together with the divine discus, removed my attachment to objects external to You! “When the throat is obstructed”: even when an abundance of phlegm binds and obstructs my throat at the time of death. The prayer asks that such bodily hindrances not interrupt the praise of His feet.
+</details>
 </details>

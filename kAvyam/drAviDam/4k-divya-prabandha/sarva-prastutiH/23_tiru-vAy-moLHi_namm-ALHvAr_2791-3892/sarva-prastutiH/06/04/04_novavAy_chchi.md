@@ -284,4 +284,9 @@ See nampiLLai‘s vyAkyAnam.
 - *enakku en ini vENduvadhE* – Now, there is nothing to be attained for me.
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+நோவ ஆய்ச்சி உரலோடார்க்க இரங்கிற்றும், வஞ்சப்பெண்ணைச் சாவப் பாலுண்டதும் ஊர் சகடமிறச் சாடியதும் தேவக்கோலப்பிரான் தன் செய்கை நினைந்து மனங்குழைந்து மேவக்காலங்கள் கூடினேன் எனக்கு என்னினி வேண்டுவதே. Verse. How, when the cowherd-woman, [to his] hurt, bound [him] to the mortar, he yielded [and grew still]; how he drank the milk [and life] of the deceitful [demon-]woman [Pūtanā] so that she died; how he kicked the rolling cart [Śakaṭa] so that it shattered — thinking of the deeds of the Benefactor of divine, beautiful form, [my] heart softening, I have joined [with] the times [in loving union]. What have I, now, to want? Commentary. (நோவ ஆய்ச்சி) The manner in which he was supremely accessible (parama-sulabha) to those who resort to him, [so accessible] that [his mother] could bind [him] to the mortar; and how he wrought the destroying of his enemies, Pūtanā and Śakaṭa (tad-virodhi-pūtanā-śakaṭa-nirasana); and, beginning [with these], the [other] divine deeds — [these] I have been granted to experience with love (sneha). For me, is there anything, now, to want? — so he says.
+</details>
 </details>

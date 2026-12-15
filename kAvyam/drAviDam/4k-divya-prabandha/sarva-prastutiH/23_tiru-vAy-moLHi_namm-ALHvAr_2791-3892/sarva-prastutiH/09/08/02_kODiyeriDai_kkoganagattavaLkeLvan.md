@@ -242,4 +242,11 @@ See nampiLLai‘s vyAkyAnam.
 - *aNugap peRu nAL evaikolO* – When will I reach that abode \[of thirunAvAy\]?
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+கொடியேரிடைக் கோகனகத்தவள் கேள்வன் வடிவேல் தடங்கண் மடப்பின்னை மணாளன் நெடியானுறை சோலைகள் சூழ் திருநாவாய் அடியேனணுகப் பெறுநாள் எவை கொலோ? Verse. The consort of the lady of the red lotus [Śrī], of a waist [slender] as a creeper; the bridegroom of gentle Piṉṉai [Nīḷā] of broad eyes [sharp] as a whetted spear; the Tall One (Neṭiyāṉ) — [his] dwelling, Tirunāvāy, girt by groves — when shall be the days that I, the servant, obtain to draw near [it]?
+
+Commentary. (கொடியேரிடை) When shall it be that I go and enter Tirunāvāy, where he graciously abides together with Periya Pirāṭṭiyār [Śrī] and Nappiṉṉai Pirāṭṭi [Nīḷā]? — so he says.
+</details>
 </details>

@@ -377,4 +377,24 @@ vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam
 jIyar thiruvadigaLE SaraNam
 </details>
 </details>
+
+<details><summary>तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ् - आऱायिरप्पडि (GPT 5.5 Th?)</summary>
+
+வாட்டமில் புகழ் வாமனனை, இசை கூட்டி வண்சடகோபன் சொல், அமை பாட்டோ ராயிரத்திப் பத்தால், அடி சூட்டலாகு மந்தாமமே. Verse. Vāmana of unfading glory — through this decade of the fitting thousand verses of bounteous Caṭakōpaṉ, set to music, one may lay a beautiful garland upon his feet. Commentary. (வாட்டமில்) Since, when the Āḻvār was thus sunk, the Lord came and manifested himself so that all his dejection (avasāda) departed — this Tiruvāymoḻi, which tells of the Lord who possesses the unfading auspicious qualities of loving devotion, tender parental affection, compassion, gracious accessibility, and the rest (praṇayitva-vātsalya-kāruṇya-sauśīlyādi-kalyāṇa-guṇa), may be laid as a beautiful sacred garland (tirumālai) upon his holy feet — so he says. ஆழ்வார் திருவடிகளே ஶரணம் திருக்குருகைப்பிரான் பிள்ளான் திருவடிகளே ஶரணம்
+
+TIRUVĀYMOḺI · SECOND PAT TU · DECADE 5 2.5 — “Antāmattaṉpu” அந்தாமத்து அன்பு செய்து The Āḻvār tells of the union in which the Lord who manifested himself mingled with him, and of the abundance that arose from it, dwelling throughout on the beauty of the Lord's divine form, his ornaments and weapons, his qualities, and his inexhaustible enjoyability.
+</details>
+
+<details><summary>नञ्जीयर् - ओन्बदिऩायिरप्पडि (GPT 6 Sol.)</summary>
+
+**English Translation of the Pāsuram**
+
+From the fitting thousand hymns of generous Sadagopan, who joined music in praise of Vāmana of undiminished fame, these ten enable one to adorn oneself with the lovely garland at His feet.
+
+**English Translation of the Commentary**
+
+**Avatārikā:** In the conclusion he declares that those who learn these ten may serve the Lord by offering and wearing His divine garland at His feet, without having to suffer all the pain that the Āḻvār suffered.
+
+**Vyākhyāna:** “Vāmana of unfading fame”: He came into union amid this dreadful desolation and restored the Āḻvār to life; therefore His auspicious qualities are complete, without any diminution. “Joined with music”: the verses have been arranged for melody. “Fitting songs”: these compositions are suitable and complete both in richness of meaning (*artha-pauṣkalya*) and richness of expression (*śabda-pauṣkalya*).
+</details>
 </details>
