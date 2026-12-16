@@ -49,6 +49,11 @@ This is the significance of the declarations that Brahman is sheer bliss and kno
 
 एवं च सत्य् अभेदो वा भेदो वा द्व्यात्मकता वा वेदान्तवेद्यः को ऽयम् अर्थः समर्थितो भवति ।  
 </details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+एवं सर्व-श्रुत्य्-अनुरोधेन चोदयति — "एवं च" इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -107,6 +112,11 @@ The passages proclaiming unity have a well-established significance.
 
 सर्वस्य वेदवेद्यत्वात् सर्वं समर्थितम् । 
 </details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+उत्तरम् आह — "सर्वस्य" इति ।
+</details>
 </details>
 
 
@@ -161,6 +171,14 @@ Through the conception of Brahman and the world as constituting soul and body, i
 <details><summary>मूलम्</summary>
 
 सर्वशरीरतया सर्वप्रकारं ब्रह्मैवावस्थितम् इत्य् अभेदः समर्थितः । 
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+कथं सर्वं [[समर्थितमित्यवाह|समर्थितम् इत्य् अत्राह]] —  
+"सर्व" इति ।  
+परैर् उक्तो ऽभेदो भेदाभेदौ च भेद-श्रुति-विरोधाद् अमुख्यत्वाच् च न प्रामाणिकाः ।  
+भेद-श्रुत्य्-अविरुद्धौ भेदाभेदौ, अभेदश् च अस्मद्-अभिमता इति, अस्माकं भेद-पक्ष एव इत्य् अभिप्रायः ।
 </details>
 </details>
 

@@ -69,6 +69,13 @@ If you were to say that the jiva-part is different from the other part which is 
 
 तस्माद् विलक्षणो ऽयं जीवांश इति चेत् - आगतो ऽसि तर्हि मदीयं पन्थानम् । 
 </details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+अगत्या परेण विलक्षणत्वाभ्युपगमं शङ्कते — तस्मात् इति ।  
+अभ्युपगमन-प्रतिपत्तिं दूषयति — आगतो ऽसि इति ।  
+अपसिद्धान्त-प्रसङ्ग इत्य् अर्थः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -108,6 +115,13 @@ This error results from your taking the identity taught in the Upanishads as ide
 <details><summary>मूलम्</summary>
 
 ईश्वरस्य स्वरूपेण तादात्म्यवर्णने स्याद् अयं दोषः । 
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+भवत्-पक्षे त्व् अभेद-श्रुतिर् अमुख्यार्था स्यात् ।  
+मुख्यार्थ-स्वीकारे उक्त-दोषापातः स्यात् इति शङ्कायां  
+तं परिहर्तुं स्वरूपेण तादात्म्य-वर्णने तं दोषम् अनुमन्यते — ईश्वरस्य इति ।
 </details>
 </details>
 
@@ -165,6 +179,11 @@ Not merely is there no error, but there is also the merit of fully elucidating t
 <details><summary>मूलम्</summary>
 
 आत्मशरीरभावेन तु तादात्म्यप्रतिपादने न कश्चिद् दोषः । 
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+तर्हि कथं भवता तादात्म्यं वर्ण्यते इत्य् अत्राह — आत्म इति ।
 </details>
 </details>
 
@@ -225,6 +244,13 @@ Further, it has already been stated that the same thing cannot be both different
 
 प्रत्युत निखिलभुवननियमनादिर् महान् अयं गुणगणः प्रतिपादितो भवति । 
 </details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+न केवलं दोषाभावः,  
+मङ्गल-गुण-सिद्धिः इत्याह — प्रत्युत इति ।  
+आदि-शब्देन धारकत्व-शेषित्वाद्य् उच्यते ।
+</details>
 </details>
 
 
@@ -283,5 +309,11 @@ And further, the passages embodying co-ordinate predication are taken in their d
 <details><summary>मूलम्</summary>
 
 सामानाधिकरण्यं च मुख्यवृत्तम् ।
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+तर्हि अमुख्यत्वं स्याद् इत्य् अत्राह — सामानाधिकरण्यं च इति ॥  
+एवम्, श्रुतेर् जीव-ब्रह्मणोः भेदाभेद-परत्वं दूषितम् ।
 </details>
 </details>
