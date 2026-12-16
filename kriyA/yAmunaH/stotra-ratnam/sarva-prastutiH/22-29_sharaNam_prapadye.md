@@ -1,6 +1,7 @@
 +++
 title = "२२-२९ शरणम् प्रपद्ये"
 +++
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
@@ -55,6 +56,118 @@ There is an interpretation which holds that the Bhagavad Gita itself says at one
 Before leaving this verse of Yamuna, we may refer also to verse 22 of Kulasekhara Alvar's Mukunda Mala. Says Kulasekhara "O, mortals, please listen to me. I concisely declare unto you, what is supremely good. You are immersed in samsara, rife with severe afflictions and dangerous situations, like successive waves. Keeping aside varied and different kinds of knowledge, start repeating continously in your mind "Om Namo Narayana". Thereafter, prostrate to the Lord with love".
 
 It may be added that this sloka of Yamuna is recited, as a matter of convention, by the Sri Vaishnavaites, when they go to a temple for the worship of the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr declaring his qualification, engages the prapaththi (surrender) which came about \[in previous pAsuram\]. This SlOkam can also be explained as practicing the means which is apt for the goal which was explained previously. Previously, in SlOkam 15 “*thvAm Seela*” and SlOkam 16 “*ullangitha*“, ALavandhAr said evil-minded people would not know your glories; good people would know your glories. In SlOkam 21 “*namO nama:*“, ALavandhAr explained that only those who understand their nature to be subservient for bhagavAn would attain him; for those who consider themselves to be independent, it would be impossible to attain him. \[Here, \] ALavandhAr says, while surrendering, one cannot do it with their own strength; one should surrender unto bhagavAn highlighting one’s Akinchanya (lack of any possession).
+
+*na dharmanishtO’smi na chAthmavEdhI*  
+*na bhakthimAmsthvachcharaNAravindhE \|  
+akinchanO’nanyagathiS SaraNya!*  
+*thvathpAdhamUlam SaraNam prapadhyE \|\|*
+
+**Word by word meaning**
+
+SaraNya – Oh my lord who is apt to be surrendered to!  
+dharma nishta: na asmi – I am not firm on karma yOgam:  
+Athma vEdhI cha na asmi – I do not have the knowledge about the self;  
+thvath charaNa aravindhE – in your divine lotus feet  
+bhakthimAn na – do not have bhakthi (devotion);  
+akinchana: – having no means  
+ananya gathi: – me who is having no other refuge  
+thvath pAdha mUlam – your divine lotus feet  
+SaraNam prapadhyE – firmly accept as the means
+
+**Simple Translation**
+
+Oh my lord who is apt to be surrendered to! I am not firm on karma yOgam: I do not have the knowledge about the self; I do not have bhakthi (devotion) at your divine lotus feet; I who is having having no other means and no other refuge, firmly accept your divine lotus feet as the means.
+
+**vyAkyAnam (Commentary)**
+
+- *na dharma nishtO’smi* – Neither I am saying “I am \[not a\] dhArmika” (well established follower); nor I am saying “I am a nAsthika” (one who completely disregards dharma); But I am saying “I have no attachment to any dharma”. bhagavAn will abandon us and say “you try to uplift yourself”, if we have some thing in us to make others think about us as a “dhArmika” or to make ourselves believe that “I have something good in me \[to attain bhagavAn\]”. \[So\] ALavandhAr is saying “I have no attachment to any self-efforts which lead to your divine feet”.
+- *na cha Athma vEdhI* – I will not impose on you to accept me like those who are engaged in the process of self-realisation. When only those who have rid their sins by practicing karma yOga, will realise the true self, and when such engagement in karma yOga is not present, it is implied that there is no gyAna yOga \[which is a result of such karma yOga\], why is ALavandhAr explicitly saying there is no gyAna \[yOga\]? As said in SrI bhagavath gIthA 7.19 “*bahUnAm janmanAm anthE gyAnavAn*” (after many births one becomes a gyAni), since due to previous efforts, one may be born as gyAni and be engaging in gyAna yOga. ALavandhAr says that he does not have such engagement as well.
+- *thvach charaNAravindhE na bhakthimAn* – I do not have incessant devotion towards the infinitely enjoyable divine feet of you who is the lord for this AthmA \[me\]. bhakthi \[yOga\] has karma \[yOga\] and gyAna \[yOga\] as anga \[limbs\]; when there is no karma and gyAna, how can there be bhakthi? As explained for gyAna yOga, if the bhakthi was acquired from the efforts in previous births, that may be present. ALavandhAr says that he does not have such bhakthi \[yOga\] too. thirumAlai 25 “*kuLiththu mUnRu analai*” (taking bath and engaging in fire yagya), thiruvAimozhi 5.7.1 “*nORRa nOnbu*” (karma yOga which involves austerities), thiruppAvai 28 “*kaRavaigaL pin senRu*” (Going behind the cattle to the forest) \[all these pAsuram explain in great detail, the same principle explained in this SlOkam\].
+- *akinchana:* – I have none of these – anuthApam (remorse \[for not having such aspects), Athma guNams (good qualities) which bring about these yOga, the ability or desire of a qualified person and so on.
+- *ananya gathi:* – When you don’t have such aspects in you, do you have any other rakshaka (protector) to give shelter? ALavandhAr is saying “I have no other person to provide shelter?”; as said in thiruvAimozhi 5.7.1 “*unnai vittu onRum ARRakiRkinRilEn*” (I am unable to sustain myself without you), without bhagavAn nothing can be done.
+- *SaraNya* – One who is apt to be the refuge, for those who have nothing in them.
+- *thvath pAdha mUlam* – The divine feet of your highness. The divine feet are said as mUlam (root/cause), they are exclusively thought about, even without considering his divine qualities and other limbs.
+- *SaraNam prapadhyE* – I cling on to them as that which will remove the hurdles first and bestow kainkaryam (service) eventually. ahirbudhnya samhithA 37.29 “*upAyE gruharakthrOS …*” (SaraNam generally indicates means, house, protector; here it is explaining upAyam (means) only). ahirbudhnya samhithA 37.30 and 37.31 “*aham asmi aparAdhAnAm Alaya: …*” (“I am the abode of all faults; I have no means \[to protect myself\]. I have no refuge other than you. Let you be my means” – the thought with this prayer is called SaraNAgathi. Let this be done towards bhagavAn). SvEthASvathAra upanishath “*yO brahmANam vithadhAthi pUrvam .. mumukshurvai SaraNam aham prapadhyE*” (That SrIman nArAyaNan who blessed brahmA with all the knowledge during creation … I am surrendering unto that brahmam).
+
+Thus, the adhikAri svarUpam (nature of the qualified person \[to engage in SaraNAgathi\]) and SaraNAgathi prayOgam \[how surrender is done\] are explained.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**slOkam 22** – ALavandhAr declaring his qualification, engages in prapaththi (surrender) which came about \[in previous pAsuram\]. This SlOkam can also be explained as practicing the means which is apt for the goal which was explained previously.
+
+*na dharmanishtO’smi na chAthmavEdhI  
+na bhakthimAmsthvachcharaNAravindhE \|  
+akinchanO’nanyagathiS SaraNya!  
+thvathpAdhamUlam SaraNam prapadhyE \|\|*
+
+Oh my lord who is apt to be surrendered to! I am not firm on karma yOgam: I do not have the knowledge about the self; I do not have bhakthi (devotion) at your divine lotus feet; I who am having having no other means and no other refuge, firmly accept your divine lotus feet as the means.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 22** –
+
+श्रीआळवन्दार् स्वामीजी अपनी योग्यता की घोषणा करते हुए, प्रपत्ति (समर्पण) में संलग्न होते हैं जो पहले \[पिछले पासुर में\] आया था। इस श्लोक में उस साधन के अभ्यास के विषय में समझाया गया है जो लक्ष्य प्राप्ति के लिए उपयुक्त है।
+
+*न धर्मनिष्ठोस्मि न चात्मवेदि  
+न भक्तिमांस्त्वच्चरणारविंदे ।*
+
+*अकिञ्चनो’नन्यगतिश्शरण्य!  
+तवत्पादमूलं शरणं प्रपध्ये ॥*
+
+हे भगवान, आपके ही श्रीचरण आत्मसमर्पण करने के लिए उपयुक्त है! मैं कर्म योग पर दृढ़ नहीं हूं; मुझे स्वयं के बारे में ज्ञान नहीं है; आपके श्रीचरणकमलों में मेरी भक्ति नहीं है; मैं जिसके पास और कोई साधन नहीं है, और कोई अन्य शरण नहीं है, मैं दृढ़ता से आपके दिव्य श्रीचरणकमलों को साधन के रूप में स्वीकार करता हूं।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् २२** –आळवन्दार् तऩ्ऩुडैय तगुदियैच् चॊल्लि, मुऩ् पासुरत्तिल् सॊल्लप्पट्ट सरणागदियैच् चॆय्गिऱार्। अल्लदु – मुऩ्बु सॊऩ्ऩ कुऱिक्कोळुक्कुत् तगुन्द वऴियै अऩुष्टिप्पदै अरुळिच्चॆय्गिऱार् ऎऩ्ऱुम् सॊल्ललाम्।
+
+*न तर्मनिष्टो’स्मि नसात्मवेदी  
+नबक्ति मांस्त्वच् चरणारविन्दे \|  
+अगिञ्जनो’नन्यगदिश् शरण्य!  
+त्वत् पाद मूलम् शरणम् प्रबत्ये \|\|*
+
+सरणडैयत् तगुन्द स्वामिये! नाऩ् कर्म योगत्तिल् निलैयाग इल्लै; ऎऩ्ऩिडत्तिल् आत्म ञाऩमुम् इल्लै; ऎऩ्ऩिडत्तिल् उऩ् तिरुवडिगळ् विषयमाऩ पक्तियुम् इल्लै; इप्पडि वेऱु उबायमुम् पुगलुम् इल्लाद नाऩ्, उऩ् तिरुवडिगळैये उबायमाग उऱुदियाग एऱ्ऱुक्कॊळ्गिऱेऩ्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक- 22*** – आळवंदार् तम्म अधिकारवन्नु घोषिसि (हिंदिन श्लोकदल्लि बंद) प्रपत्तियन्नु आचरिसुतिद्दारॆ. हिंदॆ विवरिसल्पट्ट उपेयक्कॆ तक्क उपयद आचरणॆयॆंदू, ई श्लोकवन्नु विवरिसबहुदु.  
+***न दर्मनिश्ठोऽस्मि न चात्मवेदी  
+न भक्तिमान् त्वचरणारविंदे ।  
+आकिंचन्योन्यगति- शरण्य!  
+त्वत्पादमूलम् शरणम् प्रपद्ये ॥***  
+शरण्यनाद भगवंतने कर्मयोगदल्लि नानु स्थिरनल्ल, आत्मज्ञानवु नन्नल्लि इल्ल, निन्न चरणारविंदगळल्लि भक्तियू इल्लदवनाद नानु, बेरोंदु उपायविल्लदॆ हागलि बेरॊंदु शरणवु(गति) इल्लदॆ निन्न पादपंकजगळन्नॆ उपायवागि स्विकरिसुत्तेनॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 22 –** आळवंदार्लु, तन अर्हतनु चाटुतू प्रपत्तिलो (मुनुपटि पासुरमुलो चॆप्पिन) निमग्नमवुतुन्नारु. ई श्लोकमु आ लक्ष्यानिकि (प्रपत्ति) समुचितमैन साधन गुरिंचि विवरिस्तुन्नारु.
+
+न धर्मनिष्टोऽस्मि न चात्मवेदी  
+न भक्तिमां स्त्वच्चरणारविंदे।  
+अकिंचनोऽनन्यगतिश्शरण्य  
+त्वत्पादमूलं शरणं प्रपद्ये॥
+
+शरणागतवत्सलुडवैन ओ भगवानुडा! नेनु कर्म योगमुपै स्थिरत लेनिवाडिनि- नेनु स्वरूप ज्ञानमु लेनिवाडिनि; नी दिव्य चरणमुल यंदु भक्ति लेनिवाडिनि; ए साधनमु ए रक्षणलेनि नेनु स्थिरततो दृढंगा नी दिव्य चरणालनु साधनमुगा स्वीकरुस्तुन्नानु.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -149,6 +262,119 @@ This concept of helplessly standing before the Lord as He is the only refuge is 
 We may refer in this connection to Sloka 29 in the Daya Satakam of Vedanta Desika. While Yamuna says that he has com41 mitted sinful deeds thousands of times and that there is no sinful deed that he has not committed, Desika says "O Daya, when the foremost among sinners is present here, how are You able to survive on the limited sins of others, which will not be sufficient to fill your stomach"? 
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+When bhagavAn opines “Don’t worry that you don’t have anything favourable towards me; as long as you don’t have prohibited practices which will destroy the qualifications you may have earned, I will create virtues in you and will bestow the goal too”, ALavandhAr says “I am complete with unfavourable aspects”.
+
+*na nindhitham karma thadhasthi lOkE*  
+*sahasraSO yanna mayA vyadhAyi \|*  
+*SO’ham vipAkAvasarE mukundha!*  
+*krandhAmi samprathyagathis thavAgrE \|\|*
+
+**Word by word meaning**
+
+mukundha – Oh lord who bestows liberation!  
+yath nindhitham karma – those prohibited actions  
+mayA – by me  
+sahasraSa: – thousands of times  
+na vyadhAyi – not performed  
+thath – such evil actions  
+lOkE – in SAsthram \[world indicates SAsthram which conducts the world\]  
+na asthi – not present;  
+sa: aham – I, who is of such nature,  
+vipAka avasarE samprathi – right now, when \[such actions\] culminate into results  
+agathi: – due to having no other refuge  
+thava agrE – in front of your highness  
+krandhAmi – crying
+
+**Simple Translation**
+
+Oh lord who bestows liberation! Those prohibited actions which were not performed by me thousands of times, are not present in SAsthram \[world indicates SAsthram which conducts the world\]; right now, when \[such actions\] culminate into results, I am crying in front of your highness, due to having no other refuge.
+
+**vyAkyAnam (Commentary)**
+
+- *sahasraSO yanna mayA vyadhAyi, nindhitham karma that lOkE nAsthi* – Forbidden actions which are done by me thousands of times, athipAthaka (very cruel), mahApAthaka (greatly cruel) actions. They are not even highlighted in SAsthram. SAsthram may prohibit several actions, but a person need not engage in all such actions \[I engage in all such prohibited actions\].
+- *sOham* – \[such I\] After engaging in such prohibited actions, I neither engage in atonement nor I have remorse for having done such actions.
+- *vipAkAvasarE* – At that stage, when such actions reap their results which can only be experienced to have them exhausted.
+- *mukundha!* – *mukthi bhUmi pradha* (Oh bestower of the land of liberation)! \[Calling emperumAn by this name\] After having realised that “your highness is the only means to uplift one who is such difficult state”. sAthvatha samhithA 16.23 “*dhurAchArO’pi sarvASI kruthagnO nAsthika: …*” (Even if one is engaged in forbidden activities, eats anything, ungrateful and atheist since time immemorial, if only he surrenders unto bhagavAn with full faith, consider him to be faultless by the greatness of bhagavAn); SrI rAmAyaNam yudhdha kANdam 18.3 “*… dhOshO yadhyapi thasya syAth sathAmEthadhagarhitham \|\|*” (I will never abandon this vibhIshaNa who approached me in a friendly manner. Whether he has faults or not, virtuous people will not condemn acceptance of him); SrI rAmAyaNam sundhara kANdam 38.35 “*… vadhArham api kAkuthstha: krupayA paryapAlayath \|\|*” (Though kAkAsura was qualified to be killed, SrI rAma, who is the apt refuge, saved kAkAsura by his own grace); yajur vEdham kANdam 6.5 “… *thasmAdhapi vadhyam prapannam na prathiprayachchanthi*” (Thus, one who takes shelter, even if he is a murderer, he cannot be exposed); ahirbudhnya samhithA 37.33 and 37.34 “*anEnaiva prapannasya bhagavantham sanAthanam \| thasyAnubandhA: pApmAnas sarvE naSyanthi thath kshaNAth \|\| kruthAnyEna sarvANi thapAmsi thapathAm vara \| sarvE thIrthAs sarvayagyAs sarvadhAnAni thath kshaNath \|\| kruthAnyEthEna mOkshaScha thasya hasthE na samSaya: \|\|*” (For the one who surrenders unto that ancient bhagavAn with this manthram, all sins are destroyed at once. Oh best among sages! he has performed all austerities, visited all holy rivers/abodes, performed all sacrifices and charities at once. mOksham (liberation) too is readily available for him. There is no doubt about this).
+- *agathi:* – Other than your highness’s simplicity, considering my lack of refuge as the only reason \[you have to protect me\].
+- *samprathi krandhAmi* – Like those who have pursued difficult means, \[without doing any of that\] I am crying so loud so that you cannot conceal yourself from me and others will blame you with lack of good qualities \[for not helping me\].
+- *thavAgrE* – in front of your highness, who said \[as SrI rAma\] in SrI rAmAyaNam AraNya kANdam 10.9 “*… hrIrEshA hi mamAthulA \| …*” (Oh sages! Let you all kindly be happy. Since I have been attained by you who are well qualified, I am feeling more embarassment than before).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**slOkam 23** – When bhagavAn opines “Don’t worry that you don’t have anything favourable towards me; as long as you don’t have prohibited practices which will destroy the qualifications you may have earned, I will create virtues in you and will bestow the goal too”, ALavandhAr says “I am complete with unfavourable aspects”.
+
+*na nindhitham karma thadhasthi lOkE  
+sahasraSO yanna mayA vyadhAyi \|  
+sO’ham vipAkAvasarE mukundha!  
+krandhAmi samprathyagathis thavAgrE \|\|*
+
+Oh lord who bestows liberation! Those prohibited actions which were not performed by me thousands of times, are not present even in SAsthram \[world indicates SAsthram which conducts the world\]; right now, when \[such actions\] culminate into results, I am crying in front of your highness, due to having no other refuge.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 23** –
+
+जब भगवान कहते हैं, “चिंता मत करो कि तुम्हारे पास मेरे लिए कुछ भी अनुकूल नहीं है; जब तक तुम में निषिद्ध आचरण नहीं हैं जो तुम्हारे द्वारा अर्जित योग्यताओं को नष्ट कर देंगे, मैं तुम में सद्गुण उत्पन्न करूंगा और लक्ष्य भी प्रदान करूंगा”, इस पर श्रीआळवन्दार् स्वामीजी कहते हैं, “मैं सभी प्रतिकूल गुणों से पूर्ण हूं”।
+
+*न निन्दितं* *कर्म तदस्ति लोके  
+सहस्रशो यन्न मया व्यधायि ।*
+
+*सो’हम विपाकावसरे मुकुन्द!  
+क्रन्दामि सम्प्रत्यगतिस्तवाग्रे ॥*
+
+हे प्रभु, आप मुक्ति प्रदायक हैं! वे निषिद्ध कर्म, जो शास्त्र में भी वर्णित नहीं हैं \[दुनिया को संचालित करने वाले शास्त्र\] वह मेरे द्वारा हजारों बार किए गए, अभी, जब \[ऐसे कर्म\] परिणाम में परिणत होते हैं, तो मैं कोई अन्य शरण न होने के कारण आप महामहिम के समक्ष रहा रुदन कर रहा हूँ।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् २३** – ऎम्बॆरुमाऩ् “उम्मिडत्तिल् नऩ्मैगळ् इल्लै ऎऩ्ऱालुम् सरि; आऩाल् उम्मुडैय तगुदियैक् कुलैक्कुम् तडै सॆय्यप्पट्ट विषयङ्गळिल् ईडुबाडु इल्लामल् इरुन्दाले, नाऩे उमक्कु नऩ्मैगळै उण्डाक्कि पेऱ्ऱैयुम् कॊडुप्पेऩ्” ऎऩ्ऱु सॊल्लुवदाग ऎण्णि “नाऩ् तीमैगळिऩ् मुऴुमैयाऩ वडिवमाग इरुक्किऱेऩ्” ऎऩ्गिऱार् आळवन्दार् ।
+
+*न निन्दिदम् कर्म तदस्ति लोगे  
+सहस्रशो यन्न मया व्यदायि \|  
+सो’हम् विबागावसरे मुगुन्द!  
+क्रन्दामि सम्ब्रत्यगदिस् तवाक्रे \|\|*
+
+मोक्षत्तैक् कॊडुक्कुम् स्वामिये! पल्लायिरम् मुऱै ऎऩ्ऩाल् सॆय्यप्पडाद निन्दिक्कप्पट्ट कर्मङ्गळ् सास्त्रङ्गळिलेये इल्लै; इप्पॊऴुदु, ऎऩ्ऩुडैय पाबङ्गळ् पलऩ् कॊडुक्कुम् समयत्तिल्, वेऱु पुगल् इल्लाददाल्, नाऩ् तेवरीर् तिरुमुऩ्बे निऩ्ऱु कदऱुगिऱेऩ्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक 23*** – भगवान् , “नन्न विषयदल्लि याव आनुकूल्यविल्लदिद्दरु , निम्मल्लि अर्जित आनुकूल्यवन्नु इल्लदिद्दरु , नानु निम्मल्लि गुणगळन्नु तंदु उपेयवन्नू नीडुवॆनु.” ऎंदु हेळिदरु. आळवंदार्, “नानु पूर्णवागि दोशगळिंदलॆ भरितनागिद्देनॆ.  
+***न निन्दितम् कर्म तदस्ति लोके  
+सहस्रशो यन्न मया व्यदायि ।  
+सोऽहम् विपाकावसरे मुकुन्द!  
+क्रन्दामि सम्प्रत्यगतिस् तवाग्रे ॥***  
+मोक्षवन्नु प्रसादिसुव भगवंतने ! साविरबारि निन्निंद माडद निशिद्ध कर्मगळु शास्त्रशल्लु इल्ल \[(शास्त्रवन्नु) लोक(ऎंदिद्दु) लोकवन्नु निर्वहुसुवुदरिंद\] , ईग (आ कर्मगळु) विपाक( पक्व) दशॆयल्लिरुवाग बेरोंदु गतियिल्लदॆ निम्म मुंदॆ अळुतिद्दॆनॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 23 –** “नन्नु चेरुकोलेवनि नीवु चिंतिंचकु, नीवार्जिंचिन ई अर्हतनु नाशिंपजेयु चॆडु अलवाट्लु नीलो लेनंतवरुकु इदि साध्यमु. नीलो सद्गुणालनु सृष्ठिंचि गम्यानिकि चेरुस्तानु” अनि भगवान् अभयमिस्तुन्नारु. “अन्नी प्रतिकूलमैन अंशालतो कूडिन वाडिनि नेनु” अनि आळवंदार्लु बदुलिस्तुन्नारु.
+
+न निंदितं कर्म तदस्ति लोके  
+सहस्रशो यन्न मया व्यधायि।  
+सॊऽहं विपाकावसरे मुकुंद!  
+क्रन्दामि संप्रत्यगति स्तवाग्रे॥
+
+मोक्षान्नि प्रसादिंचे ओ भगवानुडा! नेनु पाल्पडिन ई निषेद चर्यलु शास्त्रमुलो कूडा लेवु. ई चर्यलन्नी कर्मलुगा मारतायन्न भयंतो नी मुंदु मॊरपॆट्टुकुंटुन्नानु. नीवे रक्षिंचालि अनि भावमु.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 न निन्दितं कर्म तदस्ति लोके सहस्रशो यन्न मया व्यधायि ।  
@@ -211,6 +437,115 @@ O Ananta, I am getting drowned in the great ocean of transmigratory existence. A
 In this sloka, Yamuna says that both the saviour and the saved stand benefited. The one to be saved had said in the previous sloka that he is standing before the Lord, crying helplessly. He is drowning in the samsaric ocean. He sees the Lord and finds a shore in the ocean, which is limitless. The Lord finds in the drowning person, one who is fit and eligible to receive His mercy. He has found the most appropriate person to justify his appellation as the Merciful Lord.
 
 Parts of sloka 12 and Sloka 13 of Mukunda Mala may be recalled in this connection. Says Kulasekhara Alwar in the second half of the Sloka 12 "...They struggle in the perilous water of sense indulgence. They have no raft to carry them to any shelter. Lord Vishnu is the only boat which can save them when they surrender to the Lord". And again in Sloka 13: "O mind! Do not be afraid (anxious) as to how you are to cross this ocean of material existence. Devotion to the lotus eyed Lord Krishna, will surely take you to the ocean's shore".
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+emperumAn asks “When your history reflects this \[full of defects\], why are you crying out as if its my fault?”, ALavandhAr says “When I was submerged in the ocean of samsAram \[material realm\], you announced your presence out of unconditional grace; I am calling out to you as per prAng nyAyam (due to being present in front) as said in thiruvAimozhi 10.10.2 “*kUsam seyyAdhu koNdAy ennaik kUvikkoLLAy vandhandhO*” (You accepted me without seeing my defects, now you should also carry me to paramapadham immediately), I am calling out to you since your grace is the means to attain your divine feet as well, considering you are the only protector”; ALavandhAr says “Like it is a great fortune for me to attain you, for your grace too, I am an apt gain”.
+
+*nimajjathO’nanthabhavArNavAnthaS*  
+*chirAya mE kUlamivASi labdha: \|*  
+*thvayApi labdham bhavagavannidhAnIm*  
+*anuththamam pAthramidham dhayAyA: \|\|*
+
+**Word by word meaning**
+
+anantha – Oh my lord who is not limited (by place, time and entities)!  
+bhava arNava antha: – in the ocean of samsAram,  
+chirAya nimajjatha: mE – to me who is submerged for a very long time  
+kUlam iva labdha: aSi – you came like a shore;  
+bhagavan! – Oh bhagavAn!  
+thvayA api – by you too  
+idhAnIm – now  
+dhayAyA: anuththamam pAthram idham labdham – for your grace too, I am attained as an apt recipient
+
+**Simple Translation**
+
+Oh my lord who is not limited (by place, time and entities)! You came like a shore to me who is submerged for a very long time in the ocean of samsAram; oh bhagavAn! now, to your grace too, I am attained as an apt recipient.
+
+**vyAkyAnam (Commentary)**
+
+- *ananthabhavArNavAnthar nimajjatha:* – (*anantha!*) Oh one who is devoid of three types of limitations (by place, time and entity)! ALavandhAr is saying “even if my engagement in the material realm can be measured, but your greatness cannot be measured”. Also explained as – Citing worldly ocean as an example for this ocean of material realm, ALavandhAr is saying that emperumAn is his only saviour as he is drowning in this world as said in thiruvAimozhi 5.1.9 “*AvArAr thuNai enRu alai nIrk kadaluL azhundhum*” (Who will be my saviour when I am drowning in this wavy ocean?).
+- *chirAya* – I who is submerged since time immemorial. I who knows only to drown and not to rescue myself.
+- *kUlam iva labdhO’Si* – As said in periyAzhwAr thirumozhi 5.3.7 “*un pEraruLAl ikkaraiyERi*” (Reaching the shore by your grace), you became attained by me like seeing the shore where exactly one is drowning.
+- *thvayApi labdham* – Your highness too gained. Just like I attained your highness, you who roamed around seeking for devotees as said in thiruvAimozhi 2.7.6 “*edhir sUzhal pukku*” (come across from the opposite side), attained me.
+- *bhagavan* – Do I have to tell this to you who is complete in gyAnam etc \[bhagavAn indicates the possessor of six qualities viz gyAna, bala, aiSvarya, vIrya, Sakthi, thEjas\]?
+- *idhAnIm* – In this difficult times, when even your highness gave up on me.
+- *anuththamam pAthram* – the most apt recipient \[of your grace\].
+- *idham* – This AthmA who is the top-most in desiring for a protector.
+- *dhayAyA:* – Only if there is something to be protected, your grace will become complete.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 24** – ALavandhAr calls out to emperumAn saying “your grace is the only refuge for me”; ALavandhAr says “Like it is a great fortune for me to attain you, for your grace too, I am an apt gain”.
+
+*nimajjathO’nanthabhavArNavAntha:  
+chirAya mE kUlamivASi labdha: \|  
+thvayApi labdham bhavagavannidhAnIm  
+anuththamam pAthramidham dhayAyA: \|\|*
+
+Oh my lord who is not limited (by place, time and entities)! You came like a shore to me who is submerged for a very long time in the ocean of samsAram; oh bhagavAn! Now, to your grace too, I am attained as an apt recipient.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 24** –
+
+श्रीआळवन्दार् स्वामीजी भगवान को पुकारते हुए कहते है, “आपकी कृपा ही मेरे लिए एकमात्र आश्रय है”; श्रीआळवन्दार् स्वामीजी कहते हैं, “जिस प्रकार आपको प्राप्त करना मेरे लिए सौभाग्य की बात है, उसी प्रकार आपकी कृपा के लिए भी मैं एक उपयुक्त पात्र हूँ”।
+
+*निमज्जतो’नन्तभवार्णवान्त-  
+चिराय मे कूलमिवासी लब्ध- ।*  
+*त्वया’पि लब्धं भगवन्निधानीम्  
+अनुत्तमं पात्रमिदं दयाया- ॥*
+
+हे प्रभु, जो (स्थान, समय और तत्वों से) सीमित नहीं है! अनंत समय से इस संसार सागर में डूबे हुये मेरे लिए आप किनारे के समान आए है। हे भगवान! अब, आप ही की कृपा से, मैं भी आपकी कृपा का एक उपयुक्त पात्र हुआ हूँ।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् २४** – आळवन्दार् ऎम्बॆरुमाऩै अऴैत्तु “उऩ्ऩुडैय करुणैये ऎऩक्किरुक्कुम् ऒरे पुगल्” ऎऩ्गिऱार्; आळवन्दार् “उऩ्ऩै अडैवदु ऎऩक्कु ऎप्पडि ऒरु पाक्यमो, उऩ्ऩुडैय करुणैक्कुम् नाऩे तगुदियाऩ पेऱु” ऎऩ्गिऱार्।
+
+*निमज्जदो’नन्द पवार्णवान्द:  
+सिराय मे कूलमिवासि लप्त: \|  
+त्वयाबि लप्तम् पवगवन्निदानीम्  
+अनुत्तमम् पात्रमिदम् तयाया: \|\|*
+
+तेस काल वस्तुक्कळिऩाल् ऎल्लैयिलाद स्वामिये! इन्द संसारक् कडलिल् पल कालमाग मूऴ्गियिरुक्कुम् ऎऩक्कु नी करैयैप् पोले वन्दाय्; पगवाऩे! उऩ्ऩुडैय करुणैक्कु नाऩे तगुन्द पात्तिरम्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+**श्लोक- 24** – आळवंदार् ,”निन्न कृपॆये ननगॆ शरणु” ऎंदु ऎंबॆरुमानन्नु कुरितु कूगुतिद्दारॆ. आळवंदार्, “निन्नन्नु हॊंदुवुदु ननगॆ हेगॆ महाभाग्यवो हागॆये निन्न कृपॆगु नानु सूक्त पात्रनु.  
+***निमज्जतोऽनन्तभवार्णवान्तः  
+चिराय मे कूलमिवाशि लब्दः ।  
+त्वयापि लब्दम् भवगवन्निदानीम्  
+अनुत्तमम् पात्रमिदम् दयायाः ॥***  
+अनंतनॆ! ( देशदिंदागलि कालदिंदागलि वस्तुविंदागलि परिच्छॆद रहितनु) दीर्घ कालदिंद संसारार्णवदल्लि सम्मग्ननाद (चॆन्नागि मुळुगिद) ननगॆ तीरवागि बंदिद्दीय. ओ भगवान्! निन्न कृपॆगू सूक्त पात्रनागिद्देनॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 24 –** “नी कृपये नाकु रक्ष” अनि आळवंदार्लु भगवान्नि वेडुकुंटुन्नारु; “निन्नु चेरुकोवडं ना अदृष्टं, नी कृपकि नेनु कूडा तगिन वाडिने” अनि आळवंदार्लु तॆलुपुतुन्नारु.
+
+निमज्जतोऽनंतभवार्ण वांतः  
+चिराय मे कूलमिवाऽसि लब्दः।  
+त्वयाऽपि लब्दं भगवन्निदानीं  
+अनुत्तमं पात्रमिदं दयायाः॥
+
+अनंतुडवैन ओ भगवानुडा! दीर्घकालमुगा संसार सागरमुलो मुनिगि उन्न नाकु नीवु ऒक ऒड्डु वंटि वाडवु; ओ भगवानुडा! नी कृपकु नेनु समुचित पात्रुडिनि अय्यानु.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -298,6 +633,117 @@ Alavandar says that he is accustomed to experiencing miseries, as miseries were 
 Alavandar submits that if the Lord does not save him, he who has sought the Lord's protection after surrendering to him, it is the reputation of the Lord that will suffer. He says that he would not suffer because being made to experience some more miseries would be a normal experience for him! 
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+emperumAn asks “When you have fully placed your responsibilities on me, your nature should be as said in SrI rAmAyaNam sundhara kANdam 9.30 “… *thath thasya sadhruSam bhavEth*“ (SrI rAma himself destroying lankA and rescuing me is that which will fit his nature – so I will wait for his arrival); this being the case, why are you insisting upon me to help you now?”, ALavandhAr replies “I am not asking you to remove my tragedy; when your devotees suffer in this world, it is a blemish for the glory of your highness; so, I request you to remove that”.
+
+*abhUthapUrvam mama bhAvi kim vA*  
+*sarvam sahE mE sahajam hi dhu:kham \|*  
+*kinthu thvadhagrE SaraNAgathAnAm*  
+*parAbhavO nAtha! na thE’nurUpa: \|\|*
+
+**Word by word meaning**
+
+nAtha – Oh my lord!  
+mama – for me  
+abhUtha pUrvam – previously not occurred  
+kim vA dhu:kham bhAvi? – what grief is going to occur from now onwards?  
+sarvam sahE – I am tolerating all these sorrows;  
+dhu:kham mE sahajam hi – sorrows are born along with me;  
+kinthu – but  
+thvath agrE – in the presence of your highness  
+SaraNAgathAnAm parAbhava: – an insult for those who are surrendered unto you  
+thE na anurUpa: – does not fit your stature.
+
+**Simple Translation**
+
+Oh my lord! What new grief is going to occur to me which have not occurred previously? I am tolerating all these sorrows; sorrows are born along with me; but for those who are surrendered unto you, an insult in the presence of your highness, does not fit your stature.
+
+**vyAkyAnam (Commentary)**
+
+- *abhUtha pUrvam mama bhAvi kim vA* – For me who have routinely had many sorrows such as naraka vAsa (residing in hell), garbha vAsa (residing in the womb), janana (birth), maraNa (death) etc., is there any new sorrow which I have not experienced before? “*kim kshEpE*” (“Is there?” implies “negation” here).
+- *sarvam sahE* – ALavandhAr is not talking about tolerating diseases, insult by others, cold/heat and grief due to separation from emperumAn. He is talking about the amazing aspect – AthmA is eternal; time is beginning-less; AthmA is tolerating and surviving this situation for so long instead of becoming destroyed.
+- *mE sahajam hi dhu:kham* – Since time immemorial, as I am identified with karma (actions in the cycle of birth/death), isn’t the result of such karma also not part of my identity?
+- *kinthu* – Even more unbearable aspect is present.
+- *thvath agrE* – In front of you who is sarvaSEshi (lord of all) and is omnipresent.
+- *SaraNAgathAnAm parAbhava:* – For those who have fully placed their responsibilities on you, the suffering that was inflicted upon by their attachment towards world pleasures in the form of Sabdha (sound) etc \[sparSa (touch), rUpa (form), rasa (taste), gandha (smell)\]. ananya prayOjanars (those who are focussed on bhagavAn‘s pleasure only) would consider the presence of these worldly pleasures itself as suffering as said in thiruvAimozhi 6.9.9 “*pAviyEnaip pala nI kAttip paduppAyO?*” (Are you trying to finish me by showing these worldly pleasures?), thiruvAimozhi 6.9.8 “*kiRi seydhennaip puRaththittinnam keduppAyO*” (Are you trying to spoil me further by tactfully engaging me in external pleasures?). ALavandhAr used plural “*SaraNAgathAnAm*” (those who are surrendered) to indicate that when one devotee is suffering, it affects other devotees. As said in thiruvAimozhi 8.1.3 “… *enganam thERuvar umar*” (Since you don’t appear in front of me when I desire to see you, how will devotees (like me) would have faith in your protector-ship?), even those who are full at your disposal, will unnecessarily doubt your protection.
+- *nAtha* – If I am an independent person, what impact does it have on you? When an “owned entity” is suffering, isn’t that a suffering for the owner?
+- *thE na anurUpa:* – It does not fit the stature of your highness who said in SrI bhagavath gIthA 18.66 “*sarva pApEbhyO mOkshayishyAmi*” (I make them relieved of all sins). ALavandhAr is saying “such insult to emperumAn is not bearable by me”.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 25** – emperumAn asks “When you have fully placed your responsibilities on me, your nature should be as said in SrI rAmAyaNam sundhara kANdam 9.30 “… thath thasya sadhruSam bhavEth“ (SrI rAma himself destroying lankA and rescuing me is that which will fit his nature – so I will wait for his arrival); this being the case, why are you insisting upon me to help you now?” ALavandhAr replies “I am not asking you to remove my tragedy; when your devotees suffer in this world, it is a blemish for the glory of your highness; so, I request you to remove that”.
+
+*abhUthapUrvam mama bhAvi kim vA  
+sarvam sahE mE sahajam hi dhu:kham \|  
+kinthu thvadhagrE SaraNAgathAnAm  
+parAbhavO nAtha! na thE’nurUpa: \|\|*
+
+Oh my lord! What new grief is going to occur to me which has not occurred previously? I am tolerating all these sorrows; sorrows are born along with me; but for those who are surrendered unto you, an insult in the presence of your highness, does not fit your stature.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 25** –
+
+भगवान पूछते हैं, “जब आपने अपनी सभी प्रकार से मेरा शरण ग्रहण किया है, तो आपका स्वभाव श्रीरामायण के सुंदर-कांड 39.30 में जैसा कहा गया है उस प्रकार का होना चाहिए… “तत्तस्य सदॄषं भवेत् “(श्रीराम स्वयं लंका को नष्ट कर और मेरी रक्षा करें, यह उनकी प्रकृति के अनुरूप है- इसलिए मैं उसके आने का इंतज़ार करूँगी); इस प्रकार से इस स्थिति में आप मुझसे अभी मदद करने के लिए क्यों आग्रह कर रहे हो?” श्रीआळवन्दार् स्वामीजी उत्तर देते हैं, “मैं आपसे अपने दुखों को दूर करने के लिए प्रार्थना नहीं कह रहा हूँ; परंतु जब आपके शरणागत दास इस संसार में पीड़ित होते हैं, तो श्रीमान यह आपकी महिमा के लिए एक कलंक है; इसलिए, मैं आपसे इसे दूर करने का अनुरोध करता हूं।”
+
+*अभूतपूर्वं मम भावि किं वा  
+सर्वं सहे मे सहजं हि दु-खम् ।*
+
+*किंतु त्वदग्रे शरणागतानां  
+पराभवो नाथ! न ते’नुरुप- ॥*
+
+हे भगवान! मुझे ऐसा कौन सा नवीन दुःख होने वाला है जो पहले नहीं हुआ? मैं इन सब दुखों को सह रहा हूँ; दुख मेरे साथ जन्में हैं; परन्तु आपके शरणागतों को होने वाला दुख, आप महामहिम के समक्ष अपमान स्वरूप है, आपके अनुरूप नहीं है।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् २५** – ऎम्बॆरुमाऩ् “उम्मुडैय पारत्तै मुऴुवदुमाग ऎऩ्ऩिडम् वैत्त पिऩ्बु, नीर् श्रीरामायणम् सुन्दर काण्डम् ९.३०इल् ‘तत् तस्य सत्रुशम् पवेत्’ (श्रीरामऩे लङ्गैयै अऴित्तु ऎऩ्ऩै रक्षिप्पदे अवऩ् तऩ्मैक्कुच् चेर्न्ददु – आगैयाल् नाऩ् अवर् वरुम् वरै कात्तिरुप्पेऩ्) ऎऩ्ऱबडि इरुक्कवेण्डामो? ऎदऱ्काग उडऩे नाऩ् उमक्कु उदव वेण्डुम् ऎऩ्ऱु निर्बन्दम् सॆय्गिऱीर्?” ऎऩ्ऱु केट्क, आळवन्दार् “ऎऩ्ऩुडैय तुयरत्तैप् पोक्कुम्बडि नाऩ् केट्कविल्लै; उऩ्ऩुडैय अडियार्गळ् इव्वुलगिल् तुऩ्बप्पट्टाल् अदु उऩ्ऩुडैय पॆरुमैक्कुत् ताऩे अवप्पॆयर्; अदैप् पोक्किक्कॊळ्ळुम्बडि प्रार्त्तिक्किऱेऩ्” ऎऩ्गिऱार्।
+
+*अबूद पूर्वम् मम पावि किंवा  
+सर्वम् सहे मे सहजम् हि तु:क्कम् \|  
+किन्दु त्वदक्रे शरणागदानाम्  
+पराबवो नाद! न ते’नुरूब: \|\|*
+
+स्वामिये! इदुवरै अऩुबविक्काद ऎन्दप् पुदिय तुऩ्बम् ऎऩक्कु एऱ्पडप्पोगिऱदु इप्पोदु? इन्दत् तुऩ्बङ्गळै नाऩ् पॊऱुत्तुक्कॊळ्गिऱेऩ्; इवै ऎऩ्ऩुडऩ् पिऱन्दवै; आऩाल् उऩ्ऩिडम् सरणडैन्दवर्गळुक्कु तेवरीरिऩ् तिरुमुऩ्बे ऒरु अवमाऩम् एऱ्पट्टदु ऎऩ्ऱाल्, अदु तेवरीरुडैय पॆरुमैक्कुच् चेरादु।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक- 25 –*** “नन्नल्लि निम्म भारवॆल्लवू समर्पिसिदमेलॆ श्री रामायणद सुंदर खंडदल्लि ‘तत् तस्य सदृशम् भवेत्’ (9.30 तन्न स्वरूपक्कॆ प्राप्तवादद्दु- ताने लंकॆयन्नु नशिसि नन्ननु रक्षिसुवुदु – आदरिंद अवन आगमदवरॆगु कायुवॆनु)’ ऎंदतॆ इरुवुदल्लदॆ ईगले रक्षिसलु एकॆ निर्बंदिसुतिद्दीर”, ऎंदु भगवान् केळिदाग. आळवंदार्, “नानु नन्न धुःखवन्नु दूरमाडलु हेळुतिल्ल; निन्न भक्तरु ई लोकदल्लि धुःखिसुवुदु निन्न महिमॆगे कळॆ.  
+***अभूतपूर्वम् मम भावि किम् वा  
+सर्वम् सहे मे सहजम् हि धुःखम् ।  
+किन्तु त्वदग्रे शरणागतानाम्  
+पराभवो नाथ! न ते\$नुरूप- ॥***  
+हे नाथ! पूर्ववुंटागद याव होस धुःखवु ननगॆ संभविसदु; ई धुःखगळॆल्लवन्नु सहिसुतिद्देनॆ, इवु(धुःखगळु) ननगॆ सहजवागि (नन्नोंदिगे हुट्टिदंतहदु) बंदंतहदु, आदरॆ निन्न मुंदॆ निन्न शरणागतर तिरस्कारवु निनगॆ अनुरूपवादद्दल्ल
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 25 –** “नी संपूर्ण भारान्नि नापै उंचिनप्पुडु, नी स्वभावमु श्री रामायणमुलो सुंदर कांडमु 9.30लो “…तत् तस्य सदृषं भवेत्” (श्री रामुडु स्वयंगा वच्चि लंकनु नाशनमु चेसि नन्नु रक्षिंचुट वारि मर्याद – कावुन नेनु वारि कॊसं ऎदुरुचूस्तानु) अन्नट्टुगा उंडालि, निन्नु रक्षिंचमनि ऎंदुकु पट्टुपट्टावु?” अनि भगवानुडु अडुगगा, “ना दुःखान्नि पोगॊट्टमनि नेनु वेडुकोवडं लेदु; नी लोकमुलो नी भक्तुलु बाधपडुतुंटे अदि नी औन्नत्यानिकि मच्च वंटिदि; अंदुकनि, बाधलु पोगॊट्टमनि विन्नपिंचुकुंटुन्नानु” अनि आळवंदार्लु बदुलिस्तुन्नारु.
+
+अभूतपूर्वं मम भावि किं वा  
+सर्वं सहे मे सहजं हि दुःखं।  
+किं तु त्वदग्रे शरणागतानां  
+पराभवो नाथ! न तेऽनुरूपः ॥
+
+ओ ना स्वामि! नेननुभविंचनि दुःखालंटू एमि मिगिलुन्नायि? दुःखालनु भरिस्तूने वस्तुन्नानु; अवि नातो पाटु पुट्टायि. कानी नी समक्षंलो नी शरणागतुलु बाधलनुभविंचुट नी औन्नत्यानिकि समुचितमु कादु.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अभूतपूर्वं मम भावि किं वा सर्वं सहे मे सहजं हि दुःखम् ।  
@@ -371,6 +817,120 @@ ruShaa nirasto.api shishuH stanandhayo na jaatu maatushcharaNau jihaasati Swamy 
 This sloka continues from the previous one. In sloka 25, Alavandar had said that if the Lord does not protect, it is the reputation of the Lord that would suffer. Alavandar now has a doubt. Since the Lord is secure about His reputation and since he (Alavandar) had made a confession of his sins, the Lord may refuse to accept him because of his transgressions. He may push him away. Alavandar brings in the simile of the baby clinging to the mother and says that he cannot be pushed away. Alavandar says that he would not give up clinging to the feet of the Lord, even if the Lord wishes to push him away.
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+bharatha remained attached to SrI rAma even when SrI rAma refused to return to ayOdhyA
+
+**Introduction**
+
+ALavandhAr says “Even when you abandon me disregarding the adverse impact on your own greatness, I will not give up on you” and manifests his mahA viSvAsam (unshakeable faith) which is a result of his agathithva (lack of any other refuge).
+
+*nirAsakasyApi na thAvadhuthsahE*  
+*mahESa! hAthum thava pAdhapankajam \|*  
+*rushA nirasthO’pi Sisu: sthanandhayO*  
+*na jAthu mAthuScharaNau jihAsathi \|\|*
+
+**Word by word meaning**
+
+mahESa! – Oh sarvESvara (lord of all)!  
+nirAsakasya api – even (if you) pushed (me) aside  
+thava – your  
+pAdha pankajam thAvath – divine lotus feet  
+hAthum – to let go of  
+na uthsahE – I will not dare;  
+sthanandhaya: SiSu: – nursing baby  
+rushA – out of anger  
+nirastha: api – pushed away (by the mother)  
+mAthu: – mother’s  
+charaNau – feet  
+jAthu – never  
+na jihAsathi – would not live to leave
+
+**Simple Translation**
+
+Oh sarvESvara (lord of all)! Even (if you) pushed (me) aside, I will not dare to let go of your divine lotus feet; \[just like, even\] if a nursing baby was pushed away (by the mother) out of anger, \[the baby\] would never like to leave the mother’s feet.
+
+**vyAkyAnam (Commentary)**
+
+- *nirAsakasyApi* – As protecting others is natural for your highness, there is no reason for you to refuse me; but if such you, mercilessly refuse me.
+- *thava pAdha pankajam thAvath hAthum na uthsahE* – I do not have the confidence to live giving up your divine feet which are my protection, apt for me and enjoyable. As said in perumAL thirumozhi 5.2 “*kaNdAr igazhvanavE kAdhalan thAn seydhidinum koNdALai allAl aRiyAk kulamagaL pOl*” (Even if the husband insulted me in public, a chaste wife will not have faith in any one other than him), even if you fail to protect me, I have no where to go.
+- *mahESa* – Oh natural lord as said in SvEthASvathara upanishath 6.7 “*thamISvarANAm paramam mahESvaram*” (the supreme lord of those who are considered as lords), SrI bhagavath gIthA 18.61 “*ISvaras sarvabhUthAnAm*” (the lord of all creatures)! Can I go and seek out upliftment in this samsAram (material realm) where relationships are acquired by one’s karma? When there is natural friendship and relationship with you as said in SrI bhagavath gIthA 5.29 “*suhrudham sarvabhUthAnAm*” (being the friend of all creatures) and mahAbhAratham AraNya parvam 192.56 “*sarvEshAmEva lOkAnAm pithA mAthA cha mAdhava: \| …*” (lakshmInAtha (lord of Sri mahAlakshmi) is the father and mother of all worlds; Oh best among men! you surrender unto him who is the apt refuge) respectively, can I seek out these else where to be uplifted?
+- *sthanandhayaS SiSu: rushA nirasthO’pi* – When an infant baby sustains by mother’s milk, even when the mother angrily abandons that baby, the baby has no ability to protect itself and fully depends on the mother – such stage is explained here. This AthmA is always under the protection of bhagavAn only and remains always dependent on him. perumAL thirumozhi 5.1 “*arisinaththAl InRa thAy agaRRidinum maRRavaL than aruL ninaindhE azhum kuzhavi*” (the infant will cry out for the mother’s mercy, even when the mother herself pushed the infant away due to anger). “*InRa thAy*” (mother who gave birth to the child) and “*arisinam*” (great anger) are virudhdha dharmam (contradictory principles) – they would not occur in the same person. Even if the father at times becomes angry for the well-being of the child, it does not happen in the case of mother \[i.e., she never becomes angry, similarly, bhagavAn will never refuse any one\].
+- *jAthu* – never – whether she is angry or she is affectionate.
+- *mAthuS charaNau na jihAsathi* – Like, the child will hold on to the foot tightly even if the mother pushes the child away with her foot instead of her hand.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**slOkam 26** – ALavandhAr says “Even when you abandon me disregarding the adverse impact on your own greatness, I will not give up on you” and manifests his mahA viSvAsam (unshakeable faith) which is a result of his agathithva (lack of any other refuge).
+
+*nirAsakasyApi na thAvadhuthsahE  
+mahESa! hAthum thava pAdhapankajam \|  
+rushA nirasthO’pi Sisu: sthanandhayO  
+na jAthu mAthuScharaNau jihAsathi \|\|*
+
+Oh sarvESvara (lord of all)! Even (if you) pushed (me) aside, I will not dare to let go of your divine lotus feet; \[just like, even\] if a nursing baby was pushed away (by the mother) out of anger, \[the baby\] would never like to leave the mother’s feet.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 26** –
+
+श्रीआळवन्दार् स्वामीजी कहते हैं, “यहां तक कि जब आप अपनी महानता पर प्रतिकूल प्रभाव की परवाह किए बिना मुझे छोड़ भी देते हैं, तब भी मैं आपको नहीं छोड़ूंगा” और इस प्रकार भगवान पर अपने महाविश्वास (अटूट विश्वास) को प्रकट करते है जो उनके अगतित्व (और कोई गति/ शरण न होना) का परिणाम है।
+
+*निरासकस्यापि न तावदुत्सहे  
+महेश! हातुं तव पादपङ्कजम् ।*
+
+*रुषा निरस्तो’पी शिशु- स्तनन्धय-  
+न जातु मातुश्चरणौ जिहासति ॥*
+
+हे सर्वेश्वर (सबके स्वामी) ! यद्यपि (आप) मुझे दूर धकेल दे, तब भी मैं आपके दिव्य चरण कमलों से प्रथक होने की हिम्मत नहीं करूंगा; \[ठीक वैसे ही\] जैसे एक दूधमुहाँ शिशु, जिसे (माँ द्वारा) गुस्से से दूर धकेल दिया भी जाए है, परंतु वह \[बच्चा\] कभी भी माँ के चरणों को नहीं छोड़ेगा।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् २६** – आळवन्दार् “नी उऩ्ऩुडैय पॆरुमैक्कु एऱ्पडुम् तोषत्तैयुम् पार्क्कामल् ऎऩ्ऩैक् कैविट्टालुम्, नाऩ् उऩ्ऩै विडमाट्टेऩ्” ऎऩ्ऱु तऩ्ऩुडैय अगदित्वत्तिऩाले (वेऱु पुगलिल्लाद निलैयिऩाले) उण्डाऩ महा विश्वासत्तै वॆळियिडुगिऱार्।
+
+*निरासगस्याबि न तावदुत्सहे  
+महेश! हादुम् तव पाद पङ्गजम् \|  
+रुषा निरस्तो’पि शिशु: स्तनन्दयो  
+न जादु मादुश् सरणौ जिहासदि \|\|*
+
+सर्वेश्वरऩे! नी ऎऩ्ऩैत् तळ्ळिऩालुम्, नाऩ् उऩ्ऩुडैय तिरुवडित् तामरैगळै विडत् तुणिय माट्टेऩ्; पाल्गुडिक्कुम् कुऴन्दैयैत् तायाऩवळ् कोबत्तिल् तळ्ळिऩालुम्, अक्कुऴन्दै तायिऩ् कालै विडामल् इरुक्कुमाबोले।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक- 26*** – आळवंदार्, “निन्न महिमॆगॆ कळंकवॆंदु नन्ननु निराकरिसिदरु निन्नन्नु नानु बिडनु.” ऎंदु हागु तम्म अगतित्वदिंद बंदिरुव महा विश्वासवन्नु व्यक्तपडिसुत्तारॆ.  
+***निरासकस्यापि न तावदुत्सहे  
+महेश! हातुम् तव पादपंकजं* *।  
+रुशा निरस्तोऽपि शिसुः स्थनंधयो  
+न जातु मातुश्चरणौ जिहासति ॥***  
+ओ सर्वेश्वरनॆ! ननु (निन्निंद) तळ्ळल्पट्टरु, निन्न पदारविंदगळन्नु ऎंदू बिडनु ; स्थन्यपान माडुव मगुवु (तन्न तायियिंद) कोपदिंद तळ्ळल्पट्टरु, अदु तन्न तायिय पादगळन्नु ऎंदू बिडदु.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 26 –** “नी गॊप्पतनानिकि मच्च एर्पडुतुंदनि नीवु नन्नु वदिलि पॆट्टिना, नेनु निन्नु वदलनु” अनि आळवंदार्लु तम अनन्यगतित्वमु (निश्चलमैन नम्मकमु) फलितमुगा आर्जिंचिन महा विश्वासमुनु प्रदर्शिस्तुन्नारु.
+
+निरासकस्यापि न तावदुत्सहे  
+महेश! हातुं तव पादपंकजं।  
+रुषा निरस्तोऽपि शिशुः स्तनंदयो  
+न जातु मातु श्चरणौ जिहासति॥
+
+ओ सर्वेश्वरुडा! ऒकवेळ नीवु नन्नु तोसिपुच्चिना, नी दिव्य चरणमुलनु नेनॆन्नडू विडुवनु; ऒकानॊक परिस्थितिलो, तल्लि तन पसिपापनु तोसिना, आ पसि बिड्ड मात्रमु आ तल्लिनि पट्टुकॊने उंटाडु.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 निरासकस्यापि न तावदुत्सहे महेश! हातुं तव पादपङ्कजम् ।  
@@ -436,6 +996,118 @@ My mind which is firmly set upon your nectar-yielding lotus feet, cannot desire 
 In the previous sloka, Yamuna had said that even if the Lord were to push him away, he wold not give up clinging to the feet of the Lord. Yamuna now explains the reason. He says that he would cling only to the nectar yielding Lotus-feet of the Lord and not desire anything else. He brings in the simile of a bee seeking honey. Will a bee seeking honey, give up a honey laden lotus flower, for a thorny flower? "Amritasyandi padapankaja" means the nectar laden lotus feet. Really speaking, achieving this is not the object. Liberation or moksha is what is meant here. Liberation can be attained, only by clinging to the feet of the Lord. Hence, it is His feet which are sought as a refuge.
 
 It is the seeking of or clinging to the feet which is important. Kulasekhara Alwar puts this across, forcefully, in Sloka 25 of Mukunda Mala. "All glories to Lord Narayana!. Without remembrance of His lotus feet, recitation of the scriptures is a cry in wilderness, regular observance of the severe vows enjoined in the Vedas is only a way to lose weight, discharge of prescribed pious duties amounts to mere pouring of oblations onto the ashes and bathing at various sites is no better than an elephant's bath." 
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr says “Is it only because of my ananya gathithva (lack of any other refuge) which makes me never leave you? My mind which is drowned in your enjoyable nature, will not seek anything else”.
+
+*thavAmruthasyandhini pAdhapankajE*  
+*nivESidhAthmA gathamanyadhichchathi? \|*  
+*sthith’ravindhE makarandhanirbharE*  
+*madhuvrathO nEkshurakam hi vIkshathE \|\|*
+
+**Word by word meaning**
+
+amruthasyandhini – generating abundance of nectar  
+thava pAdha pankajE – at your divine lotus foot  
+nivESitha AthmA – my mind which is placed (by your grace)  
+anyath – anything else  
+katham – how  
+ichchthi – will desire?  
+makarantha nirbharE – filled with honey  
+aravindhE – reddish lotus flower  
+sthithE sathi – when present  
+madhuvratha: – bee  
+ikshurakam – grass flower  
+na vIkshathE hi – will not even see!
+
+**Simple Translation**
+
+How will my mind which is placed (by your grace) at your divine lotus foot generating abundance of nectar, desire for anything else? When reddish lotus flower filled with honey is present, will a bee even see a grass flower?
+
+**vyAkyAnam (Commentary)**
+
+- *thavAmruthasyandhini pAdha pankajE* – At the divine feet of your highness, which are apt and enjoyable. The enjoyability of his divine feet is well established through Sruthi (vEdha vAkyams) as in yajur vEdham 2.4.6 \[and vishNu sUktham\] “*vishNO: padhE paramE madhva uthsa:*” (from the supreme feet of vishNu, nectar originates and flows), thaiththirIya upanishath “*rasOvai sa:*” (bhagavAn is embodiment of taste) and thiruvAimozhi 1.5.5 “*thEnE malarum thiruppAdham*” (divine feet which is the source of honey).
+- *nivESidhAthmA* – my mind which is attached to your divine feet by the unconditional grace of your highness. When this mind which was engaged in tasteless and inapt objects, to engage fully at your lotus feet which is enjoyed by the nithyasUris (eternally free souls of paramapadham), would it not need your mercy to do so?
+- *katham anyath ichchathi* – As said in SrI bhagavath gIthA 7.1 “*mayyAsaktha manA: pArtha!*” (Oh son of kunthI! having your mind fully attached to me), the mind which is attached to the divine feet of your highness, how could it show attachment to anything else? After knowing your distinguished nature, how will this mind which is the entry to consciousness, desire for anything else?
+- *aravindhE makarantha nirbharE sthithE sthithi* – When reddish lotus flower, which is very soft, and filled with honey, is waiting to be enjoyed by enjoyers.
+- madhu vratha: – A creature which sustains by nectar/honey only; also explained as – a creature which has the vow to drink honey from where it is available in abundance.
+- *ikshurakam na vIkshathE* – For a (muLLip pU) grass flower which is difficult to acquire and even if acquired, it would not have much honey in it. Not only one will not search for such flower, but would not even take a look at them if they are presented \[due to their inferior nature\].
+- *hi* – \[surprise\] Do I have to explain this to your highness? This is already well known. Would one not be as said in perumAL thirumozhi 5.5 “*engup pOy uygEn un iNai adiyE adaiyan allAl*” (where will go and find a refuge, if your divine feet are not present).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 27** – ALavandhAr says “Is it only my ananya gathithva (lack of any other refuge) which makes me never leave you? My mind which is drowned in your enjoyable nature, will not seek anything else”.
+
+*thavAmruthasyandhini pAdhapankajE  
+nivESidhAthmA gathamanyadhichchathi? \|  
+sthith’ravindhE makarandhanirbharE  
+madhuvrathO nEkshurakam hi vIkshathE \|\|*
+
+How will my mind which is placed (by your grace) at your divine lotus foot generating abundance of nectar, desire for anything else? When reddish lotus flower filled with honey is present, will a bee even see a grass flower?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 27** –
+
+श्रीआळवन्दार् स्वामीजी कहते हैं, “क्या यह केवल मेरी अनन्य गतित्व (और कोई गति/ शरण न होना) है जो मुझे आपको कभी छोड़ने नही देती है? मेरा मन जो आपके आनंदमय स्वभाव में डूबा हुआ है, वह और कुछ नहीं खोजेगा।
+
+*तवामृतस्यन्दिनी पादपङ्कजे  
+निवेशितात्मा गतमन्यदिच्छति ।*
+
+*स्थिते’रविन्दे मकरन्दनिर्भरे  
+मधुव्रतो नेक्षुरकं हि वीक्षते ॥*
+
+क्या मेरा मन, जो (आपकी कृपा से) आपके दिव्य चरणकमलों पर स्थित है, ऐसे दिव्य चरण जिन से अनंत अमृत धारा बहती है, वह मन और किसी वस्तु की चाहना करेगा? जब शहद से भरा लाल कमल का फूल उपस्थित हो, तब क्या मधुमक्खी घास के फूल को देखेगी?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् २७** –आळवन्दार् “अनन्यगदित्वत्तिऩाल् मट्टुमा नाऩ् उऩ्ऩैप् पिरियामल् इरुक्किऱेऩ्? उऩ्ऩुडैय पोक्यमाऩ तऩ्मैयिल् ऎऩ् मऩम् मूऴ्गियिरुप्पदाल्, नाऩ् वेऱु विषयङ्गळै विरुम्ब माट्टेऩ्” ऎऩ्गिऱार्।
+
+*तवाम्रुदस्यन्दिनि पाद पङ्गजे  
+निवेशिदात्मा कदम् अन्यदिच्चदि? \|  
+स्तिदे’रविन्दे मगरन्दनिर्प्परे  
+मदुव्रदो नेक्षुरगम् हि वीक्षदे \|\|-*
+
+अदिगमाऩ तेऩैप् पॆरुक्कुम् उऩ्ऩुडैय तिरुवडिगळिल्, उऩ्ऩुडैय क्रुबैयिऩाल् पदिन्दिरुक्कुम् ऎऩ् मऩम्, वेऱु विषयङ्गळै ऎप्पडि आसैप्पडुम्? तेऩ् निऱैन्द सिवन्द तामरै इरुक्कुम्बॊऴुदु, ऒरु वण्डाऩदु मुळ्ळिप्पूवै विरुम्बादऩ्ऱो?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक- 27*** – आळवंदार्, “निन्नन्नु बिडदॆ इरलु कारणवु केवल अनन्यगितित्ववे ? निन्न भोग्यतॆयल्लि मुळुगिरुव नन्न मनस्सु बेरॊंदन्नु अर्थिसदु.  
+***तवामृतस्यन्दिनि पादपङ्कजे  
+निवेशितात्मा कथमन्यदिच्छति? ।  
+स्थित्तेऽरविन्दे मकरंदनिर्भरे  
+मदुव्रतो नेक्षुरकं हि वीक्शते ॥***  
+अम्रृतवन्नु स्रविसुत्तिरुव निन्न पादारविंदगळल्लि समर्पिसल्पट्ट नन्न मनस्सु हेगॆ इतर विषयगळन्नु इच्छिसुवुदु ? मधुविनिंद भरितवाद कॆंदावरॆ इदल्लि ऒंदु जेनु कोळवळिकॆयन्नु (ऒंदु क्षुद्र पुष्पवु) नोडुवुदो.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 27 –** “ना यॊक्क अनन्य गतित्वमु मात्रमे निन्नॆन्नडू विडुवनीय कुंडा चेसेदि? नी स्वरूपानुभवमुलो मुनिगिन ना मनस्सु इक देनिनी आशिंचदु” अनि आळवंदार्लु तॆलियजेस्तुन्नारु.
+
+तवामृत स्यंदिनि पादपंकजे  
+निवेशिदात्म कथमन्य दिच्चति।  
+स्थितेऽरविंदे मकरंद निर्भरे  
+मधुव्रतो नेक्षुरकं हि वीक्षते॥
+
+दिव्य मकरंदमु वॆदजल्लुतुन्न नी दिव्य चरण कमलमुल वद्द स्थिरमै उन्न ना मनस्सु, इंकेदैना ऎला कोरुकुंटुंदि? तेनॆतो निंडिन ऎर्रनि कमलमु मुंदुन्न तरुवात, तेनीग गड्डि पूवुलनु ऎला चूस्तुंदि?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -504,6 +1176,127 @@ In the previous sloka, we found Alavandar submitting that he would not let go of
 The word "Anjali" can be interpreted as "am" and "jalayati", meaning what makes the Lord melt like water. In this sloka, the ease with which the "anjali" can be offered is mentioned in the first two lines, while its efficacy is mentioned in the next two lines.
 
 We may recall in this context, sloka 20 of Mukunda Mala. Says Kulasekhara Alwar, "O lotus-eyed Lord, may our lives be enriched constantly in this manner, palms of our hands reverently brought together in prayer for your Grace and protection. Our heads bowed down and our bodies thrilled by the fervour of devotion, indicated by the hair standing on end, our voice choked with feelings of deep devotion, our eyes swimming in tears of joy as a result of the delight of the nectar of meditation on your lotus feet". The Anjali tersely referred to by Yamuna is elaborated upon by Kulasekhara.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+In SlOkam 22 “*na dharma nishtOsmi*“, ALavandhAr said “I have no favourable aspects to get your divine feet”; in SlOkam 23, he said “Not just that, I am filled with unfavourable aspects and if such person like myself gets your divine feet, that is by your grace only”; in SlOkam 24, he said “if hurdles trouble me who is fully surrendered unto you, it will be a blemish in your greatness”; in SlOkam 25, he said “if you disregard that aspect and abandon me also, I have no where else to go”. Now, emperumAn asks “Do you think that the physical surrender you performed in SlOkam 22 ‘*thvath pAdham mUlam SaraNam prapadhyE*‘ would be sufficient?” and ALavandhAr replies “Why? Do I need to perform surrender through my mind, speech and body \[together\]? As said in SrI rAmAyaNam yudhdha kANdam 18.27 ‘*badhdhAnjaliputam dhInam yAchantham SaraNAgatham* \| …’ (Oh torturer of enemies! Even if an enemy performs surrender by joining his palms or by his mind or by prayers through speech, one should not hurt him to avoid acquiring the bad reputation of “He is merciless”), is an anjali (joining the palms and praying) not sufficient?”.
+
+*thvadhanghrimudhdhiSya kadhA’pi kEnachith*  
+*yathA thathA vA’pi sakruthkruthO’njali \|*  
+*thadhaiva mushNAthyaSubhAnyaSEshathaS*  
+*SubhAni pushNAthi na jAthu hIyathE \|*
+
+**Word by word meaning**
+
+thvath anghrim udhdhiSya – towards your divine feet  
+kadhApi – at any time  
+kEnachith – any one  
+yathA thathA vA api – in any manner  
+sakruth – once  
+krutha: – performed  
+anjali – anjali (joining the palms)  
+thadhaiva – immediately  
+aSubhAni – sins  
+aSEshatha: – without a trace  
+mushNAthi – removes;  
+SubhAni – auspicious aspects  
+pushNAthi – nurtures;  
+jAthu – never  
+na hIyathE – diminishes
+
+**Simple Translation**
+
+If an anjali (joining the palms \[indicating physical surrender\]) is performed by any one at any time in any manner, immediately that removes the sins without a trace; nurtures auspicious aspects; \[such auspiciousness\] never diminishes.
+
+**vyAkyAnam (Commentary)**
+
+- *thvadhangrim* – The infinitely enjoyable and easily approachable divine feet of you who is the natural lord of all. With this, the divine feet being the prApya (goal), prApaka (means) and prAptha (aptly attainable) is explained.
+- *udhdhiSya* – Considering them as the ultimate goal; with this prayOjanAnthra vyAvruththi (differentiating himself from those who are behind other goals) is explained.
+- *kadhApi* – \[any time\] the time when the desire dawns; With this, the distinguishing factor from jyOthishtOma etc \[karma yOga etc\] which depend on performing them during vasantha ruthu (spring season), grIshma ruthu (summer season) etc., Sukla paksha (bright fortnight), krishNa paksha (dark fortnight),pUrvAhNa (forenoon), aparAhNa (afternoon) etc., is established.
+- *kEnachith* – \[any one\] With this, the distinguishing factor from karmas which require specially qualified persons such as thraivarNika (brAhmaNa, kshathriya, vaiSya), gruhamEdhi \[some karmas are to be performed by married persons only\], krishNa kESavthva \[some karmas are to be performed by those having black hair only\], vEdhavEdhAnga vidhyA \[those who learned vEdham and its angams\] etc., is established. Thus, for SaraNAgathi, everyone is qualified.
+- *yathA thathA* – highlights that there is no prakAra niyathi \[procedures\]. With this, the distinguishing factor from those karmas highlighted in SAsthram which need to be done in a strict procedural manner, is established.
+- *vA api* – With this, the distinguishing factor from prescribed karmas which follow certain rules, is established.
+- *sakruth krutha:* – \[when performed even once\] With this, the distinguishing factor from nithya karma \[daily rituals to be done until the last day\] which is suitable for each individual, is established.
+- *anjali:* – the easily doable nature \[of joining the palms\] is highlighted, distinguishing it from aSvamEdha yAgam etc which expects wife to be present along with the doer, and those karmas which have other ancillary requirements.
+- *thadhaiva* – \[at once\] differentiates it from those karmas (actions) which bear fruit at a different place, different time or in a different body.
+- *aSubhAni aSEshatha:* – Removal of all sins without scope for return. SrI bhagavath gIthA 18.66 “*sarva pApEbhyO mOkshayishyAmi*” (I will free you from all sins). Thus, this is different from karmas where each sin need to be removed by performing individual prAyaSchiththam (atonement) such as chAndhrAyaNa vratham, kruchram etc.
+- *mushNAthi* – musha – sthEyE – will be robbed off. Driven out without any trace as said in thiruvAimozhi 8.10.1 “*vanjiththu … muRRum thavirndha*” (all sins are completely taken away) and in periyAzhwAr thirumozhi 5.4.3 “*summenAdhE kai vittOdi*” (unable to breathe, ran away from me).
+- *SubhAni pushNAthi* – Not only eliminating the hurdles, will also fulfil the desires. By plural (SubhAni) – parabhakthi, paragyAnam, paramabhakthi, dhESaviSEsha prApthi (reaching paramapadham), bhagavallAbham (attaining bhagavAn), kainkaryam which is the result of reaching paramapadham are explained. With this, the prescribed karmas, where each of which will lead to one goal such svarga etc is differentiated.
+- *na jAthu hIyathE* – Even after bestowing all of these, he remains complete. This differentiates bhagavAn from those karmas which become diminished after bearing fruits. bharathvAja samhithA “*anjali: paramA mudhrA kshipram dhEvaprasAdhinI*” (This act of performing anjali quickly pleases bhagavAn), SrI bhagavath gIthA 9.2 “*susukham karththumavyayam*” (this is easy to perform and does not perish after the act). How is that the anjali which is in the form of a physical action, remains complete even after the action is complete? That is because, this is done by an ananya prayOjana (one who does not seek anything else other than bhagavAn) \[here, ALavandhAr\], ISvara who became pleased, even after bestowing everything, thinks that he has not done anything. mahAbhAratham udhyOga parvam 47.22 “… *ruNam pravruththamiva mE hrudhayAnnApasarpathi \|\|*” (dhraupathi called out to me saying “*gOvindha!*” from far and I am unable to shed that cry like a debt (which grew manifolds due to interest build up)); periya thiruvanthAdhi 56 “*unnadiyArkku en seyvanenRE iruththi nI*” (After bestowing a lot to your devotees, you remain eagerly “what more can I do to them?”).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 28** – ALavandhAr asks ”Is an anjali (joining the palms and praying) not sufficient for you to help me?”.
+
+*thvadhanghrimudhdhiSya kadhA’pi kEnachith  
+yathA thathA vA’pi sakruthkruthO’njali \|  
+thadhaiva mushNAthyaSubhAnyaSEshatha:  
+SubhAni pushNAthi na jAthu hIyathE \|\|*
+
+If an anjali (joining the palms \[indicating physical surrender\]) is performed by any one at any time in any manner, immediately that removes the sins without a trace; nurtures auspicious aspects; \[such auspiciousness\] never diminishes.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 28** –
+
+श्रीआळवन्दार् स्वामीजी पूछते हैं, “क्या एक अंजलि (हथेलियाँ जोड़कर प्रार्थना करने की मुद्रा) आपके लिए मुझ पर कृपा करने के लिए पर्याप्त नहीं है?”।
+
+*त्वदङ्घ्रिमुद्दिश्य कदा’पि केनचित्  
+यथा तथा वा’पि सकृत्कृतो’ञ्जलि- ।*
+
+*तदैव मुष्णात्यशुभान्यशेषत-  
+शुभानि पुष्णाति न जातु हीयते ॥*
+
+यदि किसी के द्वारा अंजलि मुद्रा (हथेलियों को जोड़कर प्रणाम करने की मुद्रा \[शारीरिक समर्पण का संकेत\]) किसी भी समय किसी भी रूप में की जाती है, तो उससे उसके सभी पाप तुरंत बिना किसी निशान के समाप्त हो जाते है; सभी शुभ पक्षों का पोषण होता है; और ऐसी शुभता कभी कम नहीं होती।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् २८** – आळवन्दार् “ऎऩक्कु नी उदवुवदऱ्कु नाऩ् ऒरु मुऱै अञ्जलि (कै कूप्पुदल्) सॆय्वदु अमैयादो?” ऎऩ्ऱु अरुळिच्चॆय्गिऱार्॥
+
+*त्वदङ्ग्रिम् उत्तिश्य कदा’पि केनसित्  
+यदा तदा वा’पि सक्रुत्क्रुदो’ञ्जलि \|  
+तदैव मुष्णात्यशुबान्यशेषद:  
+शुबानि पुष्णादि नजादु हीयदे \|\|*
+
+कायिग सरणागदियैक् कुऱिक्कुम् ऒरु अञ्जलियै यार् ऎच्चमयत्तिल् ऎव्वाऱु सॆय्दालुम्, अदु ऎल्लाप् पाबङ्गळैयुम् अडियोडु उडऩे पोक्किविडुम्; मङ्गळङ्गळै वळर्क्कुम्; अन्द मङ्गळङ्गळ् अऴियामल् इरुक्कुम्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक- 28*** – आळवंदार्, “ननगॆ उपकरिसलु अंजलियोंदॆ पर्याप्तवल्लवॆ ?”, ऎंदु केळुतिद्दारॆ.  
+***त्वदंग्रिंमुद्दिश्य कदाऽपि केनचित्  
+यथा तथा वाऽपि सकृत्कृतोऽञ्जलि ।  
+तदैव मुष्णात्यशुभान्यशेषतः  
+शुभानि पुष्णाति न जातु हीयते ॥***  
+यारिंदादरु यावादाददरोंदु कालदल्लि यावुदादरोंदु रीतियल्लि माडिद अंजलि ऒडनॆ पापगळन्नु अशेषवागि दूरमाडि, शुभगळन्नु वृद्धिसुत्तदॆ (इंतह मंगळवु) ऎंदु क्षयिसुवुदु.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 28 –** ” नीवु नाकु सहायं चेयडानिकि ऒक अंजलि (रॆंडु चेतुलु जोडिंचि प्रार्थिंचुट) सरिपोदा?” अनि आळवंदार्लु अडुगुतुन्नारु.
+
+त्वदंघ्रिमुद्धिश्य कदापि केनचित्  
+यथा तता वाऽपि सकृत्कृतोऽंजलिः।  
+तदैव मुष्णात्यशुभान्यशेषतः  
+शुभानि पिष्णाति न जातु हीयते॥
+
+ऎवरैना, ऎप्पुडैना, ए विधंगानैना अंजलि \[शारीरिक शरणागतिनि सूचिस्तुंदि\] पॆट्टिनप्पुडु, अदि आनवालु लेकुंडा वॆंटने पापालनु तॊलगिंचि; मंगळ गुणालनु पॆंचुतुंदि; अटुवंटि मंगळ गुणालु ऎन्नडू क्षीणिंचवु.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -583,6 +1376,115 @@ Swamy Adidevananda’s Translation: A drop from the nectar-ocean of love to Your
 Just a drop from the nectar-ocean of love to Your feet immediately extinguishes the blazing conflagration called "samsara". Thereafter, it bestows supreme bliss. "Samsara" has been referred to as a burning conflagration or what is called "davagni" ("dava asu sukshanim"). Fire is put out by water. Hence, the love bestowed on the feet of the Lord is compared to an ocean and is referred to as "amritasindhu". As it is a nectar-ocean, an entire ocean is not required. Just a drop ("sikarah") will do. Just as quantities of water are not required to put out the fire, much time is also not required. The conflagration can be put down in an instant ("kshanena"). After the conflagration put out, there is supreme bliss.
 
 One may, with advantage, refer to Sloka 23 of Mukunda mala. Says Kulasekhara, "The holy formula of Sri Krishna is an unparalleled mantra to cut off everything hostile to one's good. It is the sum total of the mantras consisting of the sacred Upanishadic statements. It is the mantra which rescues one from "samsara". It is the mantra that expels the accumulated darkness. It is the only mantra for the attainment of complete Lordship (freedom and mastery). It is the mantra that completely delivers those who are bitten by the snake of addiction to passions. O my tongue, always chant this mantra so that you may attain the fruition of your life." 
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+Is even anjali which makes one tired, required? As said in thiruvAimozhi 9.1.7 “*sindhippE amaiyum*” (just a thought is sufficient), isn’t it sufficient to have done surrender through the mind to have the hurdles removed and to attain paramapadham?. With this, mAnasa prapaththi (mental surrender) which is said in SrI rAmAyaNam yudhdha kANdam 18.27 “*dhInam*” (through mind), is explained. Also, it can be said that, SlOkam 22 “*na dharma nishtOsmi*” indicates vAchika prapaththi (verbal surrender), SlOkam 28 “*thvadhangrimudhdhisya*” indicates kAyika prapaththi (physical surrender) and this SlOkam indicates mAnasIka prapaththi (mental surrender). Alternatively – it can also be said that parabhakthi which is the result of the surrender is explained in SlOkam 28 “*thvadhangrimudhdhisya*” and SlOkam 29 “*udhIrNa*“.
+
+*udhIrNasamsAradhavASuSukhsaNim*  
+*kshaNEna nirvApya parAm cha nirvruthim \|*  
+*prayachchathi thvachcharNAmbuja*  
+*dhvayAnurAgAmruthasindhuSIkara: \|\|*
+
+**Word by word meaning**
+
+thvath charaNa aruNa ambuja dhvaya anurAga amrutha sindhu sIkara: – a droplet in the ocean of love for your two reddish divine lotus feet  
+udhIrNa samsAra thava ASuSukshaNim – fiercely burning forest fire of samsAram (material bondage)  
+kshaNEn – within a moment  
+nirvApya – extinguish it  
+parAm – superior  
+nirvruthim cha – bliss too  
+prayachchathi – gives
+
+**Simple Translation**
+
+A droplet in the ocean of love for your two reddish divine lotus feet extinguishes the fiercely burning forest fire of samsAram (material bondage) within a moment and gives superior bliss too.
+
+**vyAkyAnam (Commentary)**
+
+- *udhIrNa samsAra dhava ASuSukshaNim* – Forest fire which is burning fiercely. Here, forest fire is compared to samsAram (material bondage), as in the forest which is engulfed with forest fire, the fire cannot be extinguished, it is to highlight that, in this samsAram one gets destroyed by ignorance etc and cannot be saved. AthmA is said to be adhAhyam (cannot be burnt), only by material fire. But a samsAri (bound soul) would be made to be like burnt cloth as said in thaiththirIya upanishath Anandhavalli 6 “*asannEva …*” (When a person does not know about God, he is as good as matter).
+- *kshaNEna nirvApya* – Extinguishing that fire at once as said in thaiththirIya upanishath Anandhavalli 7 “*atha SO’bhayangathO bhavathi*” (At once, he becomes free from fear of this samsAram). Since it is said in SlOkam 28 “*thadhaiva mushNAthi …*” (sins are removed at once) and here “*kshaNEna nirvApya*” (extinguishes the fire at once), ALavandhAr says that for such adhikAri (who has surrendered), there is no delay in attaining the result. As said in chAndhOgya upanishath 5.24.3 “*yathEshIkamathUlamagnau prOktham pradhUyEtha*” (Like cotton placed in fire disappears without a trace, all his sins are extinguished), ISvara will distribute his sufferings to his enemies \[and thus relieve him from them\].
+- *parAncha nirvruthim prayachchathi* – \[bhagavAn\] will bestow him the stay in the divine abode of paramapadham where he will be blissful without any burdens. The bliss which is explained in muNdaka upanishath 3.1.3 “*niranjana: paramam sAmyam upaithi*” (jIvAthmA attains equality (in eight qualities) with supreme lord), SrI bhagavath gIthA 14.2 “*mama sAdharmyamAgathA:*” (those who have this knowledge, will acquire form etc that equals mine) and chAndhOgya upanishath 7.25.2 “*sa svarAd bhavathi*” (that mukthAthmA becomes relieved from bondage of karma).
+- *thvach charaNAruNAmbuja* … – A droplet in the ocean of loving devotion at the infinitely enjoyable divine feet of you who is the apt lord and easily attainable. “*aruNa*” (reddish) indicates the contrasting beauty \[i.e., black and red combination\]. “*ambuja*” indicates the taste acquired from the softness, coolness, fragrance etc.
+- *dhvayam* – the unique taste which is present as a result of the combination of the matching divine feet. With this, the divine feet are explained as those which induce the devotion.
+- *anurAga* – the pleasure with great faith on the divine feet; also explained as the bhakthi which is useful in rendering kainkaryam (service) and which is acquired as a result of the prapaththi (surrender); kainkaryam is an outcome of love.
+- *amrutha* – Not only it is being *svayam prayOjanam* (naturally enjoyable) due to sweetness of the object of meditation \[i.e., the divine feet\], it is also for the well-being of the self \[like nectar which brings immortality\].
+- *sindhu sIkara:* – To fulfil one’s desire, one does not need all the great attachment as said in thiruvAimozhi 10.10.10 “*adhanil periya en avA*” (my great desire which is greater than everything) \[just a droplet of that love is sufficient\].
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 29** – This SlOkam indicates mAnasIka prapaththi (mental surrender). Alternatively – it can also be said that parabhakthi which is the result of the surrender is explained in SlOkam 28 “thvadhangrimudhdhisya” and SlOkam 29 “udhIrNa“.
+
+*udhIrNasamsAradhavASuSukhsaNim  
+kshaNEna nirvApya parAm cha nirvruthim \|  
+prayachchathi thvachcharNAmbuja  
+dhvayAnurAgAmruthasindhuSIkara: \|\|*
+
+A droplet in the ocean of love for your two reddish divine lotus feet extinguishes the fiercely burning forest fire of samsAram (material bondage) within a moment and gives superior bliss too.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 29** –
+
+यह श्लोक मानसिक प्रपत्ति (मानसिक समर्पण) को प्रकाशित करता है। वैकल्पिक रूप से – यह भी कहा जा सकता है कि परभक्ति, जो समर्पण का परिणाम है, उसकी श्लोक 28 ” त्वधंघ्रिमुद्धिश्य……..” और श्लोक 29 “उदीर्ण….” में व्याख्या की गई है।
+
+*उदीर्णसंसारदवाशुशुक्षणिं  
+क्षणेन निर्वाप्य परां च निर्वृतिम् ।*
+
+*प्रयच्छति त्वच्चरणारुणाम्बुज –  
+द्वयानुरागामृतसिन्धुशीकर- ॥*
+
+आपके दो लाल रंग के दिव्य चरणकमालों के प्रेम सागर की एक बूंद भी इस संसार समान जंगल की भयंकर जलती हुई आग को पल भर में बुझा देती है और श्रेष्ठ आनंद भी देती है।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् २९** – इन्द च्लोगम् माऩसीग प्रबत्तियैक् काट्टुम्। अल्लदु – २८ मऱ्ऱुम् २९आम् च्लोगङ्गळिल् सरणागदियिऩ् पलऩाऩ परबक्तियै विळक्कुवदाग अमैन्दिरुक्कुम्।
+
+*उदीर्ण संसार तवाशुशुक्षणिम्  
+क्षणेन निर्वाप्य पराञ्ज निर्व्रुदिम् \|  
+प्रयच्चदि त्वच् चरणारुणाम्बुज  
+त्वयानुरागाम्रुद सिन्दु शीगर:\|\|*
+
+उऩ्ऩुडैय सिवन्द तिरुवडित् तामरैगळिल् कॊळ्ळुम् अऩ्बुक् कडलिल् ऒरु सिऱु तुळिये मिगवुम् उक्रमाग ऎरियुम् काट्टुत्ती पोऩ्ऱ संसारत्तै ऒरु क्षणत्तिले पोक्कि, उयर्न्द आऩन्दत्तैयुम् कॊडुक्कुम्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक-29*** – ई श्लोकदल्लि मानस प्रपत्तियन्नु तोरुत्तदॆ ,अथवा श्लोक 28 “त्वदंग्रिंमुद्दिश्य”,दल्लि हागु श्लोक 29 “उदीर्ण”दल्लि माडिद शरणागति जनित परभक्तियन्नु तॊरुत्तदॆ ऎंदू हेळबहुदु.  
+***उदीर्णसंसारदवाशुशुक्षणिम्  
+क्षणेन निर्वाप्य पराम् च निर्वृतिम् ।  
+प्रयच्छति त्वचारणारुणंबुज  
+द्वयानुरागामृतसिन्दुशीकरः ॥***  
+निन्न कॆंपाद दिव्य पादद्वदल्लिन भक्तिय अमृतसागरदिंद ऒंदु हनियु प्रज्वलिसुत्तिरुव  
+संसारवॆंब काड्गिच्चन्नु ऒंदु क्षणदल्लि आरिसि श्रेष्ठवाद आनंदवन्नु कोडुत्तदॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 29 –**ई श्लोकमु मानसिक प्रपत्ति गुरिंचि तॆलुपुतुंदि. प्रत्याम्नायंगा – श्लोकमु 28 “त्वदंग्रिमुद्दिश्य” मरियु श्लोकमु 29 “उदीर्ण” ललो विवरिंचिन नट्टुगा, शरणागति प्रतिफलंगा परभक्ति लभिस्तुंदनि चॆप्पवच्चु.
+
+उदीर्ण संसार दवाशुशुक्षणिं  
+क्षणेन निर्वाप्य परां च निर्वृतिं।  
+प्रयच्चति त्वच्छरणारुणांबुज  
+द्वयानुरागामृतसिंधुशीकरः॥
+
+नी ऎर्रनि लेत दिव्य चरण कमलमुल यंदु भक्ति, महासागरमुलो ऒक चिन्न बिंदुवु वंटिदैना सरे, संसारमु (लौकिक बंधनमुलु) यॊक्क कार्चिच्चुनि ऒक्क क्षणमुलो आर्पिवेयुटतो पाटु दिव्य परमानंदमुनु कूडा अनुग्रहिस्तुंदि.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

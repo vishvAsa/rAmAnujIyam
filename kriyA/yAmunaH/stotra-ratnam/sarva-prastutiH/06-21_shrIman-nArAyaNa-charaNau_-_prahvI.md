@@ -1,6 +1,7 @@
 +++
 title = "०६-२१ श्रीमन्-नारायण-चरणौ - प्रह्वीभावः"
 +++
+
 ## परत्व-सौलभ्ये, प्रतिज्ञा
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -61,6 +62,119 @@ What does Sri Yamuna mean by referring to the feet, which are adorning one's hea
 In this context, we may refer to two stanzas, in two other great works. Sri Vedanta Desika writes in Sloka (2) of Sri Bhagavad Dhyana Sopanam:......the lotus like feet of Sri Ranganatha, which bear the unbounded fragrance of the Vedas, which are saluted by the Brahmas, with their heads bent down, which manifested on the golden banks of the Cauvery, filled with swans and which are lovingly fondled by the lotus like hands of Lakshmi and Bhudevi, are reflected in the well of my thoughts..." While Sri Yamuna says that the feet are the crest of the Vedas, Sri Desika says that they bear the unbounded fragrance of the Vedas.
 
 Sri Narayana Bhattathiri in his 'Narayaneeyam' says in Dasaka 100: "O Lord, Thou ocean of mercy, O Krishna, O Lord of Guruvayur! May Thy feet which are the most charming of your limbs to the lordly sages, and to Thy devotees, the feet which are the tender sprouts of the celestial tree which showers on them their desired objects grant me, seated as they always are in my heart, the prosperity of complete bliss supreme, dispelling all my distress". Sri Yamuna calls the Lord "aravinda vilochana". He says that the eyes have the glow of the red lotus. In the 'Narayaneeyam', Bhattathiri describes the eyes as follows: "May Thy pair of eyes, O Lord, be cast on me, who am helpless - those eyes charming with great lustre and of the shape of the wide petals of a red lotus, of very lovely pupils and cooling the world with their charming glances of mercy....." In the Sundara Kanda, Sita is bemoaning her fate. She suffers pangs of agony that she is not able to see Lord Ramachandra while others are able to see Him and have the good fortune to feast their eyes on His eyes, which are like "blossoming petals".
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+bhagavAn is the first benefactor as said in thiruvAimozhi 2.3.2 “*aRiyAdhana aRiviththa aththA! nI seydhana . . . .*” (Oh lord who revealed those unknown experiences! your favours…”. As said in thiruvAimozhi 7.9.7 “*vaikunthanAgap pugazha*” (emperumAn making AzhwAr praise him as the lord of SrIvaikuNtam), since praises are dear to him (ISwara), and also praising emperumAn is dear to the AchAryas, with the intent to praise him, briefly explaining the upAyam (means) and upEyam (goal), starts praising bhagavAn.
+
+*yanmUrdhni mE SruthiSirassu cha bhAthi yasmin  
+asman manOrathapadhas sakalassamEthi \|*  
+*sthOshyAmi na: kuladhanam kuladhaivatham thath  
+pAdhAravindham aravindhavilOchanasya \|\|*
+
+**Word by word meaning**
+
+yath – that emperumAn’s divine feet  
+mE mUrdhni – on my head  
+SruthiSirassu cha – in vEdhAntham also  
+bhAthi – shining  
+yasmin – on which divine feet  
+asman manOratha padha: sakala: – all our overflowing love  
+samEthi – reaches beautifully  
+na: kula dhanam – being wealth of our clan  
+kula dhaivatham – being (dependable) deity of our clan  
+aravindha vilOchanasya thath pAdha aravindham – the divine lotus feet of puNdarIkAksha (lotus eyed lord)  
+sthOshyAmi – I am going to praise
+
+**Simple Translation**
+
+I am going to praise the divine lotus feet of puNdarIkAksha (lotus eyed lord) who is being the wealth of our clan and being the (dependable) deity of our clan, on whose divine feet all our overflowing love reaches beautifully, whose divine feet are on my head and also in vEdhAntham.
+
+**vyAkyAnam (Commentary)**
+
+- *mE mUrdhni* … – ALavandhAr highlights his own inferior nature, his servitude that came about due to being captivated by emperumAn‘s beauty and like light in darkness, the divine feet acquiring shine after coming in contact with his head. With this, his beauty etc which is pivotal in his being the upAyam (means) and his consideration of accepting the AthmA as his own benefit are highlighted. ALavandhAr says that he attained what is prayed by his devotees as in thiruvAimozhi 9.2.2 “*thalaikkaNiyAy*” (as a decoration to my head). Since he is the lord, he treats everyone in this manner \[placing his divine feet on the heads\]; since ALavandhAr is a grateful person, he discusses that \[with joy\].
+- *Sruthi sirassu cha bhAthi* – His divine feet are shining in the vEdhAntham as well. With this, his being the goal, being greater than all, being the abode of all auspiciousness and being difficult to attain are explained. With the ‘*cha’kAram* (as well), as he kept his divine feet on vEdhAntham and ALavandhAr‘s head, ALavandhAr is explaining emperumAn‘s affection towards him. cha Sabdham may also indicate avadhAraNam (exclusive nature) and explain that the saulabhyam (simplicity) of placing emperumAn’s divine feet on his head, is the nature of emperumAn’s divine feet. As said in thiruvAimozhi 10.7.8 “*thiruppARkadalE en thalaiyE*” (kshIrAbdhi (milk ocean) is my head).
+- *yasmin asman manOratha padhas sakalas samEthi* – As said in sthOthra rathnam 60 “*pithA thvam mAthA thvam …*” (You are my father, you are my mother and so on), all my material and spiritual desires are blending into your divine feet.
+- *sthOshyAmi* – With my words I perform service to the divine feet which are the goal, are distinguished and which favour me.
+- *na: kula dhanam* – dhanam (wealth) is that which helps when in danger and always enjoyable. kula: dhanam implies it was acquired without any effort from self \[acquired as hereditary wealth\] and acquired naturally.
+- *kula dhaivatham* – That bhagavAn who bestows this wealth and is the refuge. With these, the prApyam (goal) and prApakam (means) which are to be revealed in this prabandham are highlighted.
+- *thath pAdha aravindham* – the divine lotus feet which are to be spoken about.
+- *aravindha vilOchanasya* – The one who has divine eyes which create this taste/attachment \[for him in us\] as said in jithanthE sthOthram 1 “*jithanthE puNdarikAksha*” (Let the lotus-eyed lord be victorious), which have a motherly affection \[towards us\] as said in thiruviruththam 42 “*than kAl paNindha en pAl empirAna thadam kaNgaL*” (the wide eyes which show their lordship over me who is surrendered unto his divine feet) and which are enjoyed by nithyasUris as said in thiruvAimozhi 2.6.3 “*thAmaraik kaNNanai viNNOr paravum thalaimaganai*” (lotus-eyed lord who is the leader, worshipped by nithyasUris). Such emperumAn‘s eyes. This implies, emperumAn’s joy in seeing ALavandhAr‘s efforts to praise him, is revealed in his eyes; or, emperumAn is mercifully glancing at ALavandhAr who set out to praise him.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 6 –** As said in thiruvAimozhi 7.9.7 “vaigunthanAgap pugazha” (emperumAn making AzhwAr praise him as the lord of SrIvaikuNtam), since praises are dear to him (ISwara), and also praising emperumAn is dear to the AchAryas, with the intent to praise him, briefly explaining the upAyam (means) and upEyam (goal), starts praising bhagavAn.
+
+*yanmUrdhni mE SruthiSirassu cha bhAthi yasmin  
+asman manOrathapadhas sakalassamEthi \|  
+sthOshyAmi na: kuladhanam kuladhaivatham thath  
+pAdhAravindham aravindhavilOchanasya \|\|*
+
+I am going to praise the divine lotus feet of puNdarIkAksha (lotus eyed lord) who is being the wealth of our clan and being the (dependable) deity of our clan, on whose divine feet all our overflowing love reaches beautifully, whose divine feet are seen on my head and also in vEdhAntham.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 6 –**
+
+जैसा कि तिरुवाइयमौळी 7.9.7 में कहा गया है “वैगुन्तनागप् पुगळ” (आळ्वार भगवान की कृपा से उनकी स्तुति श्रीवैकुण्ठ के स्वामी के रूप में करते है)। क्योंकि भागवतों द्वारा की गयी स्तुति भगवान को प्रिय है, और भगवान का गुणगान करना आचार्यों को भी प्रिय है, तो भगवान की प्रशंसा करने के आशय से, संक्षेप में उपाय (साधन) और उपेय (लक्ष्य) की व्याख्या करते हुए, भगवान की स्तुति करने लगते हैं।
+
+*यन्मूर्ध्नि मे श्रुतिशिरस्सु च भाति यस्मिन्  
+अस्मन् मनोरथपथस् सकलस्समेति ।*
+
+*स्तोश्यामि नः कुलधनम् कुलदैवतम् तत्  
+पादारविन्दम् अरविन्दविलोचनस्य ॥*
+
+मैं ,श्रीपुण्डरीकाक्ष के दिव्य चरणकमलों की स्तुति करने जा रहा हूँ, जो हमारे कुल के धन हैं और हमारे कुल के (भरोसेमंद) आराध्य हैं, जिनके दिव्य चरणों में हमारा सारा प्रेम पहुँचता है, जिनके दिव्य चरण मेरे शीष पर है और वेदांत में भी है।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ६ –** तिरुवाय्मॊऴि ७.९.७इल् “वैगुन्दऩागप् पुगऴ” (आऴ्वार् “श्रीवैगुण्डनादऩ्” ऎऩ्ऱु ऎम्बॆरुमाऩैप् पुगऴुम्बडि ऎम्बॆरुमाऩ् सॆय्दाऩ्) ऎऩ्ऱु सॊऩ्ऩबडि, ऎम्बॆरुमाऩुक्कुक् कॊण्डाट्टङ्गळ् विरुप्पम् ऎऩ्बदालुम्, ऎम्बॆरुमाऩैक् कॊण्डाडुवदु आसार्यर्गळुक्कुम् विरुप्पम् ऎऩ्बदालुम्, ऎम्बॆरुमाऩैक् कॊण्डाडुम् ऎण्णत्तुडऩ्, ऎम्बॆरुमाऩे उबायम् (वऴि) मऱ्ऱुम् उबेयम् (कुऱिक्कोळ्) ऎऩ्ऱु सुरुक्कमागच् चॊल्लि, ऎम्बॆरुमाऩैक् कॊण्डाडत् तॊडङ्गुगिऱार् आळवन्दार्।
+
+*यन् मूर्त्नि मे श्रुदिशिरस्सु स पादि यस्मिन्  
+अस्मन् मनोरदबदस् सगलस्समेदि \|  
+स्तोष्यामि न: कुलदनम् कुलदैवदम् तत्  
+पादारविन्दम् अरविन्दविलोसनस्य \|\|*
+
+पुण्डरीगाक्षऩिऩ् (तामरैक् कण्णऩिऩ्) तिव्य तिरुवडिगळैक् कॊण्डाडप् पोगिऱेऩ्। इन्द ऎम्बॆरुमाऩे नम् कुलत्तुक्कु तऩमागवुम्, तॆय्वमागवुम् विळङ्गुगिऱाऩ्। नम्मुडैय अदिगमाऩ पक्ति ऎल्लाम् अन्द ऎम्बॆरुमाऩिऩ् तिरुवडिगळिले पोय्च् चेरुम्। अन्द ऎम्बॆरुमाऩिऩ् तिरुवडिगळे ऎऩ्ऩुडैय तलैयिलुम्, वेदान्दत्तिलुम् काणप्पडुगिऩ्ऱऩ।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक-6*** – “वै*गुन्तनागप् पुगऴ*” (7.9.7.तिरुवाय्मॊऴियल्लि ऎम्पॆरुमान् आऴ्वारन्नु श्रीवैकुंठनाथनागि स्तुतिसुवंतॆ माडुत्तिद्दानॆ) हेळिदंतॆ, तनगु(ईश्वरनिगॆ) स्तवगळु प्रियवादरिंद हागु आचार्यरिगू भगवद्-स्तुति प्रियवादरिंदलु, उपाय-उपेयगळन्नु विवरिसुत्ता स्तुतिसुव इच्छॆयिंद अरंबिसुत्तारॆ.
+
+***यन्मूर्द्नि मे श्रुतिशिरस्सु च भाति यस्मिन्  
+अस्मन् मनोरतपदस् सकलस्समेति ।  
+स्तोश्यामि नः कुलदनम् कुलदैवतम् तत्  
+पादारविन्दम् अरविन्दविलोचनस्य ॥***  
+वेदांतदल्लू नन्न शिरस्सिनल्लु प्राकाशिसुत्तिरुव नम्म कुलधनवु (अलंबिसल्तक्कदाद) कुलदेवतॆयाद पुण्डरीकाक्षन याव दिव्य पादपंकजगळल्लि नम्म प्रवहसुत्तिरुव भक्तियु सुंदरवागि सेरुवुदो अंतः श्रीपादगळन्नु नानु स्तुतिसुवॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 6** – तिरुवाय्मॊळि 7.9.7 “वैगुंदनाग प्पुगळ” (श्रीवैकुंठनाथुडनि भगवान् आळ्वार् चेत पॊगिडिंचुकुंटुन्नारु), ऎंदुकनगा पॊगड्तलु आयनकु (ईश्वर) इष्टमु कनुक. पैगा पॆरुमाळ्ळनु कीर्तिंचडं आचार्युलकु महाप्रीति कनुक. अंदुवलन पॆरुमाळ्ळनु स्तुतिंचे उद्देश्यमुतो उपाय उपेयमुलनु विवरिस्तू कीर्तिंचडं मॊदलुपॆडुतुन्नारु.
+
+*यन्मूर्ध्नि मे शृतिशिरस्सु च भाति यस्मिन्*  
+*अस्मन्मनोरथपथः सकलः समेति।*  
+*स्तोष्यामि नः कुलधनं कुलदैवतं तत्*  
+*पादारविंदं अरविंदविलोचनस्य॥*
+
+वेद वेदांताललो गोचरिंचे आ दिव्य चरणाले ना शिरस्सुपै कनबडे आ पादपद्मालु. अवि मनकु कुलदैवमु वंटिवि. मन वंशानिके संपदलांटिवि. पॊंगि प्रवहिस्तुन्न मन भक्ति ऎवरि दिव्य पादालयंदु वॆळ्लि चेरुतुंदो, आ पुंडरीकाक्षुनि चरण कमलमुलनु नेनु कीर्तिंचॆदनु.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -132,6 +246,126 @@ In the previous sloka, Sri Yamuna had stated that he is going to hymn the feet o
 What does Yamuna mean by saying that even Brahma and Siva cannot adequaely describe even a shower-particle of the greatness of the Lord which is like an ocean? One may refer to the13 Srimad Bhagavad Gita. Arjuna asks Lord Krishna as to who he is? The Lord, after replying that He is the Universe, says (Chapter 7) "veiled by my Maya, I am not manifest to all. This deluded world does not recognise Me as the unborn and immutable". Lord Krishna explains that His powers are greater than those of Vayu and Indra, that His lustre is more brilliant than that of Aditya and Agni and that He is the cause of all and the Lord of all. A doubt may still linger - He may be greater than Agni, Vayu, Aditya and Indra, but how is it that even Siva and Brahma cannot even describe His greatness? A reference to the Gita is again necessary. Arjuna tells the Lord that he agrees that Krishna is great, but will he show him the Universal Form? The Lord shows the Vishvaroopa. Arjuna says (Chapter XI)".......I behold, O Lord, in Your body, all the gods, and all the diverse hosts of beings, Brahma, Siva, who is in the seers, the lustrous snakes. With manifold arms, stomachs, mouths and eyes, I behold Your infinite Form on all sides. I see no end, no middle or the beginning too of You, O Lord of the Universe, O You of Universal Form...." The Supreme Lord therefore encompassed both Brahma, Siva and the learned sages. Obviously, they are in no position to describe even a shower particle of the greatness of the Lord.
 
 In Skandha II, Chapter 1 of the Srimad Bhagavatham Sri Suka gives a sermon in reply to a question by Parikshit. He advises Parikshit, who is facing imminent death, to meditate on the cosmic Form of the Lord and goes on to describe the Form. In the description, he explains how the Lord encompasses all gods, Brahma, Siva, Vayu, Indra and others. He concludes, ".....He, is the one and only Lord. He enjoys all objects of the world, through the mental modification of all beings. Worship that Lord, who is Truth and Bliss. Do not cultivate attachment for any other...." Hence, no one can really describe the greatness of this ocean that is the Lord. In Sloka 19 of the Mukunda Mala, Kulasekhara Alwar, expresses much the same view. Says he, ".... Once the Lord has been seen, this planet becomes a speck of dust, all the waters of the oceans become mere droplets, fire a petty spark of little consequence, the winds become just a faint sigh, all space but a minute hole, gods like Brahma and Rudra insignificant manifestaitons and the denizens of the heavens become small insects. Indeed, the magnificence of the Lord transcends all limitations....." These are the reasons why Sri Yamuna says that when Brahma and Siva cannot adequately describe the glory of the Lord, it is foolhardy on his part to venture to do so.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr rues himself saying “brahmA, Siva, sages like sanaka et al get drowned right at the shore of the ocean of bhagavAn when trying to praise him; but I set out to comprehensively praise such bhagavAn”, and withdraws from the effort as arjuna gave up fighting after setting out to fight as said in SrI bhagavath gIthA 1.47 “*visrujya saSaram chApam*” (dropped the bow along with the arrows).
+
+*thathvEna yasya mahimArNavaSIkarANu:  
+SakyO na mAthumapi SarvapithAmahAdhyai: \|*  
+*karthum thadhIyamahimasthuthimudhyathAya  
+mahyam namO’sthu kavayE nirapathrapAya \|\|*
+
+**Word by word meaning**
+
+yasya – that emperumAn‘s  
+mahima arNava SIkara aNu: – even a small atom in a droplet of the ocean of greatness  
+Sarva pithAmahAdhyai: api – by Siva, brahmA et al  
+thathvEna – truly  
+mAthum – to measure  
+na Sakya: – impossible  
+thadhIya mahima sthuthim – praises about such emperumAn’s greatness  
+karthum – to do  
+udhyadhAya – one who has set out  
+nirapathrapAya – shameless  
+kavayE – one claims to be a poet  
+mahyam – for me  
+nama: asthu – should be saluted myself
+
+**Simple Translation**
+
+It is impossible for Siva, brahmA et al to truly measure even a small atom in a droplet of the ocean of greatness of that emperumAn. I who has set out to do \[sing\] praises about such emperumAn’s greatness shamelessly claiming to be a poet, should salute myself \[for this laughable effort\].
+
+**vyAkyAnam (Commentary)**
+
+- *thathvEna* – ISwara’s svarUpa (nature) etc \[forms, qualities, activities\] as they are.
+- *yaysa* – He who is famous for his endless qualities as said in mathsya purANam and varAha purAnam 74.40 “*yathA rathnAni jaladhE: …*” (Like the gems in the ocean are countless, emperumAn‘s qualities are also countless).
+- *mahima arNava SIkarANu:* – An atom of the ocean of qualities; the small portion that came into contact from a droplet; very insignificant portion.
+- *mAthum na Sakya:* – Cannot even be comprehended by the mind.
+
+By whom?
+
+- *Sarva pithAmahAdhyair api* – (Sarva) by rudhra who has great knowledge as said in mathsya purANam 67.41 “… *ISwarAth gyAnamanvichchEth* …” (One should pray to sUrya for health, agni for wealth, Siva for knowledge and nArAyaNa for liberation) and is said to be “*sarva samharthA*” (destroyer of all); (pithAmaha) and by brahmA who is the teacher of rudhra and creator of the \[material\] universe; *Adhi* (and so on) indicates sages such as sanaka who are fully focussed on bhagavAn and vEdham which is meant to give good advice to all \[None of these can grasp even an atomic portion of emperumAn‘s greatness\]; \[this incapability is attributed to these personalities\] since it is explained in 8th SlOkam “*sadhA sthuvantha: vEdhA:*” (vEdhams are always praising you) and in 47th SlOkam “*vidhi Siva sanakAdhyai:*” (for brahmA, rudhra and sages such as sanaka et al).
+- *thadhIya mahima sthuthim karthum udhyathAya* – Not only I set out to comprehensively praise his glories, I also try to sing non-existing glories of him.
+- *mahyam namO’sthu* – Instead of saluting emperumAn, I should be saluting myself for attempting such an impossible task.
+- *kavayE* – \[Poet\] who tries to narrate different aspects.
+- *nirapathrapAya* – Being shameless. For not feeling shameful thinking “My glorification of him will only bring disrepute to him \[due to my lowly nature\]”.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 7** – ALavandhAr withdraws from the effort as arjuna gave up fighting after setting out to fight as said in SrI bhagavath gIthA 1.47 “visrujya saSaram chApam” (dropped the bow along with the arrows).
+
+*thathvEna yasya mahimArNavaSIkarANu:  
+SakyO na mAthumapi SarvapithAmahAdhyai: \|  
+karthum thadhIyamahimasthuthimudhyathAya  
+mahyam namO’sthu kavayE nirapathrapAya \|\|*
+
+It is impossible for Siva, brahmA et al to truly measure even a small atom in a droplet of the ocean of greatness of that emperumAn. I who have set out to do \[sing\] praises about such emperumAn’s greatness shamelessly claiming to be a poet, should salute myself \[for this laughable effort\].
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 7** –
+
+श्री भगवत गीता 1.47 में कहा गया है कि “विसृज्य सशरं चापं ” (बाणों के साथ धनुष को गिरा दिया) अर्थात अर्जुन ने युद्ध के लिए निकलने के बाद युद्ध का त्याग कर दिया, उसी प्रकार श्रीआळवन्दार् भी प्रयास से पीछे हट गए।
+
+*तत्वेन यस्य महिमार्णवशीकराणुः  
+शक्यो न मातुमपि शर्वपितामहाद्यैः ।*
+
+*कर्तुम् तदीयमहिमस्तुतिमुद्यताय  
+मह्यम् नमो’स्तु कवये निरपत्रपाय ॥*
+
+भगवान की महानता के सागर की एक बूंद में व्याप्त एक छोटे से परमाणु को भी सही मायने में मापना शिव, ब्रह्मा आदि के लिए भी असंभव है। मैं, निर्लज्जतापूर्ण कवि होने का दावा करते हुए जो ऐसे भगवान की महानता का गुणगान करने \[गाने\] के लिए निकला हूँ, इसके लिए मुझे \[इस हँसने योग्य प्रयास के लिए\] स्वयं का अभिवादन करना चाहिए।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ७** – श्री कीदै १.४७इल् “विस्रुज्य ससरम् साबम्” (विल्लैयुम् अम्बुगळैयुम् कीऴे नऴुवविट्टाऩ्) ऎऩ्ऱु सॊऩ्ऩबडि अर्जुऩऩ् ऎप्पडि युत्तत्तिलिरुन्दु पिऩ्वाङ्गिऩाऩो, आळवन्दारुम् तऩ् मुयऱ्सियिल् इरुन्दु पिऩ्वाङ्गुगिऱार्।
+
+*तत्वेन यस्य महिमार्णव शीगराणु:  
+शक्यो न मादुमबि शर्व पिदामहात्यै: \|  
+कर्त्तुम् तदीय महिमस्तुदि मुत्यदाय  
+मह्यम् नमो’स्तु कवये निरबत्रबाय \|\|*
+
+ऎम्बॆरुमाऩिऩ् पॆरुमै ऎऩ्ऩुम् कडलिल् ऒरु तिवलैयिल् इरुक्कुम् ऒरु अणुविऩ् अळवुगूड रुत्रऩ्, प्रह्मा पोऩ्ऱवर्गळाल् अळक्कमुडियादु। कविञऩ् ऎऩ्ऱु वॆट्कमिल्लामल् सॊल्लिक्क्कॊण्डु, अप्पडिप्पट्ट ऎम्बॆरुमाऩिऩ् पॆरुमैगळैप् पाडत् तॊडङ्गियदै निऩैत्तु (इप्पडिप्पट्ट नगैप्पिऱ्कुरिय सॆयलै निऩैत्तु) ऎऩ्ऩै नाऩे वणङ्गिक्कॊळ्गिऱेऩ्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक-7*** अर्जुननु “विस्रुज्य सशरम्  
+चापम्” (धनुशन्नु बाणगळॊंदिगॆ कॆळगॆ बिट्टनु) श्री भगवद्गीते 1.47रल्लि हेळिदंतॆ हॊरट युध्दवन्नु त्यजिसिदंतॆ आळवंदार् (स्तुतिसुव) विवरिसुत्तारॆ
+
+***तत्वेन यस्य महिमार्णवशीकराणु-  
+शक्यो न मातुमपि शर्वपितामहाद्यैः ।  
+कर्तुम् तदीयमहिमस्तुतिमुद्यताय  
+मह्यम् नमो£स्तु कवये निरपत्रपाय ॥***  
+भगवद्वैभवद आर्णवदिंद शिव ब्रह्मादिगळिंद अणुमात्रवू अरियलु असाध्यवाद ऎम्पॆरुमानिन महिमॆयन्नु निर्लज्जनागि कवियॆंदु करॆदुकॊंडु स्तुतिसलु हॊरट नन्ननु नाने ( ई परिहास्य कार्यक्कॆ) नमस्करिसुत्तेनॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 7** – श्री भगवद्गीत 1.47 लो “विसृज्य सशरं चापं” अनि उपदेशिंचबडिंदि, युद्दभूमिलो अर्जुनुडु तन गांडीवान्नि क्रिंद पॆट्टि तानु युद्दमु चेयननि निश्चयिंचुकुन्नट्टुगा आळवंदार्लु कूडा तम प्रयत्नानान्नि विरमिंचुकुंटारु.
+
+*तत्वेन यस्य महिमार्णवशीकराणुः*  
+*शक्यो न मातुमपि सर्वपितामहाद्यैः।*  
+*कर्तुं तदीयमहिमस्तुतिमुद्यताय*  
+*मह्यं नमोऽस्तु कवये निरपत्रपाय॥*
+
+ब्रह्म रुद्रादुलकु कूडा भगवानुनि विशाल औन्नत्य सागरमुलोनि ऒक चिन्न बिंदुवु यॊक्क ऒक अणुवुनि कूडा कॊलव साध्यमु कादु. नन्नु नेनु कविगा चाटुकुंटू अटुवंटि भगवानुनि गॊप्पतनान्नि कीर्तिस्ताननि सिग्गुपडकुंडा बयलुदेरिन नन्नु नेनु नमस्करिंचुकोवालि (हास्यास्पदंगा).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -209,6 +443,124 @@ In the previous sloka, Sri Yamuna had deprecatingly referred to his limitations 
 15 In the Gita, the Lord explains to Arjuna how He is present in every thing in the Universe. When Arjuna requests that he would like to see the Form, the Lord says (Chapter 11) "...Behold My forms, O Arjuna, hundreds upon thousands, manifold, divine, varied in hue and shape. Behold the Adityas, the Vasus, the Rudras, the two Asvins and the Maruts. Behold Arjuna, many marvels not seen before. Behold here, O Arjuna, the whole Universe with its mobile and immobile things centered in My body and whatever else you desire to see...." What does Arjuna see? He saw the Lord ".........with innumerable mouths and eyes, many marvellous aspects, many divine ornaments and many divine weapons. Wearing celestial garlands and raiments, anointed with divine perfumes, full of all wonders, resplendent, boundless and facing all directions. If a thousand suns were to rise at once in the sky, the resplendent splendour may perhaps be like that one". "Arjuna behold the whole Universe with its manifold divisions gathered together in one spot, within the body of the God of gods....." It is no wonder that Alavandar feels that he cannot adequately describe that glory. But would even Brahma not be able to do so? In Skanda VIII chapter 6 of the Srimad Bhagavatham, at the combined instance of the devas who had been worsted by the asuras, Brahma hymns the Supreme Lord. Says he "....May Thou be pleased to fulfil the object with which we, with all the protective deities of the quarters have sought shelter at Thy lotus feet. Where is the need to represent that object further to Thee, who dwellest both within and without all beings and therefore knows the innermost thoughts of all? We, including Siva, the devas and myself are maintaining a separate existence from Thee, as sparks from fire. What power of understanding have we, limited beings before the Lord". How can he adequately describe the glory of the Lord? Obviously, if Brahma cannot adequately describe, the Vedas cannot do so either. There is a verse in the Mukundamala (Sloka 25) wherein Kulasekhara Alwar, refers contemptuously to the inability of the Vedas to help a devotee, in contradistinction to the devotion to the feet of the Lord. Says the Alwar, "All glories to Lord Narayana. Without remembrance of His Lotus feet, recita3 tion of scriptures is a cry in wilderness, regular observance of the vows in the Vedas is only a way to lose weight, the discharge of prescribed pious duties amounts to mere pouring of oblations onto the ashes and bathing at holy places is no better than an elephant's bath...." Such is the power of the devotion to the feet of the Lord. Alavandar speaks about the futility of describing such greatness.
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+Like ISwara motivated arjuna who withdrew from the battle to say as in SrI bhagavath gIthA 18.73 “*karishyE vachanam thava*” (I will fight as you said), here, he motivates ALavandhAr saying – even those with limited capabilities have praised emperumAn according to their gyAnam (knowledge) and Sakthi (ability) as said in “*ishukshayAnnivarthanthE …* ” (Soldiers are returning due to lack of arrows and not because of having destroyed the earth and the sky). Similarly, poets are withdrawing due to lack of knowledge on their part and not because of completely singing the qualities of gOvindha) and in thiruvAimozhi 5.8.4 “*kANum aLavum sellum kIrthiyAy*” (one who has qualities that grow as much as others can see); you too can praise \[me\] in this manner; vishNu dharmam 1 “*sA jihvA yA harim sthauthi*” – that which praises hari, only that is called tongue); the mouth is present only to praise me; as said in SrIvishNu sahasranAmam “*sthavya: sthavapriya:*” (he is praiseworthy and he likes to be praised), it is dear to me to be praised. Hearing this, ALavandhAr becomes convinced \[to praise emperumAn\].
+
+*yadhvA SramAvadhi yathAmathi vApyaSaktha:  
+sthaumyEvamEva kalu thE’pi sadhA sthuvantha: \|*  
+*vEdhASchathurmukhamukhAScha mahArNavAntha:  
+kO majjathOraNukulAchalayOrviSEsha: \|\|*
+
+**Word by word meaning**
+
+yadhvA – Or  
+aSkatha: (aham) – incapable me  
+Srama avathi – until becoming tired  
+yathAmathi vA api – as much as I know  
+sthaumi – shall praise;  
+sadhA – always  
+sthuvantha: – praise  
+thE vEdhA: api – the vEdhams  
+chathur mukhAScha – four-headed brahmA et al  
+Evam Eva khalu – in this manner only (praising);  
+mahA arNava antha: – inside a huge ocean  
+majjathO: – submerge  
+aNu kulAchalayO: – (small) atom, (big) mountain  
+ka: viSEsha: – what is the difference?
+
+**Simple Translation**
+
+Or, I who am incapable shall praise until becoming tired or as much as I know; in this manner only the vEdhams that always praise, the four-headed brahmA et al are praising; what is the difference between a (small) atom and a (big) mountain which are submerged inside a huge ocean?
+
+**vyAkyAnam (Commentary)**
+
+- *yadhvA* – \[Or\] answering the question \[of why he continues to praise\]; ALavandhAr is saying “My previous statement of ‘I cannot do this’ does not make sense”.
+- *SramAvadhi yathAmathi vA* – \[I shall praise\] until I become tired or until to the limit of my gyAnam; Alternatively explained as – One can only praise to the extent of his/her knoweldge and ability.
+- *aSakthOpi sthaumi* – Even if I am incapable in all aspects, I am praising.
+- *sadhA sthuvantha: vEdhAS chathurmukha mukhAScha Evam Eva khalu thE’pi* – Those who are able to identify thyAjya (what is to be given up) and upAdhEya (what is to be pursued) and able to give up that which needs to be given up and pursue that which needs to be pursued.
+- *sadhA sthuvantha: vEdhA:* – vEdhams which are always united with (focussed) on bhagavAn.
+- *chathurmukha mukhAScha* – brahmA and rudhra who live for dhvi parArdha span of time \[1 parArdha – 50 years of brahmA’s life, each year of brahmA’s life = 360 days, each day of brahmA’s life = 1000 chathur (four) yuga cycles and same amount of passive time in the night of brahmA\] and sages sanaka et al who can glorify emperumAn to the maximum.
+- *Evam Eva khalu* – Only according to the gyAnam (knowledge) and Sakthi (ability). thaiththirIya upanishath Anandhavalli 9.1 “*yathO vAchO nivarthanthE …*” (the words returned being unable to glorify bhagavAn‘s quality of bliss fully and even the mind cannot comprehend that); SrIvishNu purANam 1.9.59 “*yannAyam bhagavAn brahmA jAnAthi paramam padham*” (That abode which is not known to brahmA even); nAnmugan thiruvanthAdhi 10 “*mAmalarAn vArsadaiyAn vallarE allarE vAzhththu*” (brahmA who is born in the best flower and rudhra who has matted hair are not capable of praising bhagavAn); mUnRAm thiruvanthAdhi 21 “*pEsuvAr evvaLavu pEsuvar avvaLavE*” (emperumAn’s glories are as much as the speaker’s speech); mahAbhAratham mOksha dharmam 179.4 “*na grAhya: kEnachith kvachith*” (brahmA says – bhagavAn is not known by anyone including myself, rudhra and everyone else). Wehn asked “Even if this is the case, is there not difference between you and them?”, ALavandhAr says – Though vEdham is different from \[i.e., greater than\] brahmA and rudhra, they are all the same in being unable to fully speak about bhagavAn; similarly, even if they are different from \[i.e., greater than\] me, there is no difference in being unable to fully speak about him.
+
+When asked “Is there an example?”, ALavandhAr says
+
+- *maha arNAva anthar majjathOr aNu kula achalayO: kO viSEsha:* – While very minute object (like a mustard seed) and a mountain are significantly different, when they are inside an ocean, there is no difference.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 8** – Like ISwara motivated arjuna who withdrew from the battle to say as in SrI bhagavath gIthA 18.73 “karishyE vachanam thava” (I will fight as you said), here, he motivates ALavandhAr saying “the mouth is present only to praise him; as said in SrIvishNu sahasranAmam ‘sthavya: sthavapriya:’ (he is praiseworthy and he likes to be praised), it is dear to me to be praised”. Hearing this, ALavandhAr becomes convinced \[to praise emperumAn\].
+
+*yadhvA SramAvadhi yathAmathi vApyaSaktha:  
+sthaumyEvamEva kalu thE’pi sadhA sthuvantha: \|  
+vEdhASchathurmukha mukhAScha mahArNavAntha:  
+kO majjathOraNukulAchalayOrviSEsha: \|\|*
+
+Or, I who am incapable shall praise until becoming tired or as much as I know; in this manner only the vEdhams that always praise, the four-headed brahmA et al are praising; what is the difference between a (small) atom and a (big) mountain which are submerged inside a huge ocean?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 8** –
+
+जैसे भगवान ने युद्ध से पीछे हट गये अर्जुन को प्रेरित किया, जिस पर अर्जुन ने श्रीभगवत गीता 18.73 में कहा “करिष्ये वचनं तव ” (जैसा आपने कहा था, मैं लड़ूंगा), उसी प्रकार यहाँ, भगवान श्रीआळवन्दार् को प्रेरित करते है और कहते है कि “मुख केवल भगवान की स्तुति करने के लिए उपस्थित है; जैसा कि श्रीविष्णु सहस्रनाम में कहा गया है ‘स्तव्य- स्तवप्रिय-’ (भगवान प्रशंसनीय है और उन्हें प्रशंसा पसंद है), प्रशंसा के लिए मुझे प्रिय है”। यह सुनकर, श्रीआळवन्दार् आश्वस्त हो जाते हैं \[भगवान की स्तुति करने के लिए\]।
+
+*यद्वा श्रमावधि यथामथि वाप्यशक्तः  
+स्तौम्येवमेव खलु ते’पि सदा स्तुवन्तः ।*
+
+*वेदाश्चतुर्मुख मुखाश्च महार्णवान्तः  
+को मज्जतोरणुकुलाचलयोर्विशेषः ॥*
+
+या, मैं जो असमर्थ हूं, भगवान की प्रशंसा तब तक करूंगा जब तक मैं थक न जाऊँ अथवा जितना मैं जानता हूं; इस प्रकार सदा स्तुति करने वाले वेद, और चतुर्मुख ब्रह्मा आदि, जो स्तुति कर रहे हैं; तब एक (छोटे) परमाणु और एक (बड़े) पर्वत में क्या अंतर है, जो एक विशाल महासागर के अंदर डूबा हुआ है?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ८** – युत्तत्तिलिरुन्दु पिऩ्वाङ्गिय अर्जुऩऩै श्री कीदै १८.७३इल् “करिष्ये वसऩम् तव” (नी सॊल्लुम्बडि नाऩ् युत्तम् सॆय्गिऱेऩ्) ऎऩ्ऱु सॊल्लुम्बडि उऱ्सागप्पडुत्तिय ऎम्बॆरुमाऩ्, आळवन्दारै “वाय् पडैत्त पयऩ् अवऩैक् कॊण्डाडुवदऱ्के; श्रीविष्णु सहस्रनामत्तिल् ‘स्तव्य: स्तवप्रिय:’ (अवऩ् कॊण्डाडत्तगुन्दवऩ्; अवऩ् कॊण्डाट्टङ्गळै विरुम्बुबवऩ्)” ऎऩ्ऱु सॊल्लुम्बडि उऱ्सागप्पडुत्तिऩाऩ्। इदैक् केट्ट आळवन्दार्, ऎम्बॆरुमाऩैक् कॊण्डाडुवदु ऎऩ्ऱु मुडिवॆडुत्तार्।
+
+*यत्वा श्रमावदि यदामदि वाप्यशक्त:  
+स्तौम्येवमेव कलु ते’पि सदा स्तुवन्द: \|  
+वेदाश्सदुर्मुग मुगाश्स महार्णवान्द:  
+को मज्जदोर् अणुगुलासलयोर् विशेष: \|\|*
+
+अल्लदु, सक्तियऱ्ऱ नाऩ् सोर्वडैयुम् वरैयिलो ऎऩक्कुत् तॆरिन्द अळविलो अवऩैक् कॊण्डाडुवेऩ्; इव्वाऱे, वेदङ्गळुम्, नाऩ्गु मुगङ्गळैक् कॊण्ड प्रह्मा मुदलियवर्गळुम् ऎम्बॆरुमाऩैक् कॊण्डाडुगिऩ्ऱऩर्; कडलुक्कुळ् मूऴ्गि इरुक्कुम् सिऱु कूऴाङ्गल्लुक्कुम् पॆरिय मलैक्कुम् ऎऩ्ऩ वित्तियासम् उळ्ळदु? (ऒऩ्ऱुम् इल्लै)
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक 8 –*** अर्जुननन्नु ईश्वरनु “करिश्ये वचनम् तव”(नीनु हेळिदंतॆ युध्दवन्नु माडुत्तेनॆ) श्री भगवद्गीते 18.73 ऎंदु हेळुवंतॆ माडिदंतॆ, वाक्किन(बायिन) प्रयोजनवु तन्नन्नु स्तुतिसुवुदे ऎंदू , श्रीविष्णुसहस्रनामदल्लि “स्तव्यः स्तवप्रियः” (स्तुतिसलु तक्कवनु हागु स्तुतियिंद प्रियनागुववनु) ऎंदु हेळिदंतॆ स्तुतियु ननगॆ प्रियवादद्दु ऎंदु प्रॆरिसलु, आळवंदार् स्तुतिसलु निश्चयिसुत्तारॆ.  
+***यद्वा श्रमावदि यतामति वाप्यशक्तः  
+स्तौम्येवमेव कलु ते£पि सदा स्तुवंतः ।  
+वेदाश्चतुर्मुख मुखाश्च महार्णवान्त-  
+को मज्जतोरणुकुलाचलयोर्विशेष- ॥***  
+भगवद्वैभवद आर्णवदिंद शिव ब्रह्मादिगळिंद अणुमात्रवू अरियलु असाध्यवाद ऎम्पॆरुमानिन महिमॆयन्नु निर्लज्जनागि कवियॆंदु करॆदुकॊंडु स्तुतिसलु हॊरट नन्ननु नानॆ ( ई परिहास्य कार्यक्कॆ) नमस्करिसुत्तेनॆ
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 8** – युद्धभूमिलो तन गांडीवान्नि क्रिंद पॆट्टि तानु युद्धमु चेयननि निश्चयिंचुकुन्न अर्जुनुडिनि श्री कृष्णुडु भगवद्गीत लो 18.73 “करिष्ये वचनं तव” (नीवु चॆप्पिनट्लु नेनु युद्दमु चेसॆदनु) अनि प्रोत्सहिंचिनट्टुगा, इक्कड आळवंदार्लनु प्रॊत्सहिस्तू इला तॆलुपुतुन्नारु “नोरुन्नदि केवलमु स्तुतिंचडानिके; श्री विष्णु सहस्रनाम स्तोत्रंलो ‘स्तव्यः स्तवप्रियः’ (आयन स्तुतिंपतगिनवाडु, स्तुति प्रियुडु) स्तुतिंपबडटं नाकु अतिप्रियमु”. इदि विन्न आळवंदार्लु पॆरुमाळ्ळनि स्तुतिंचडानिकि एकीभविस्तारु.
+
+*यद्वा श्रमावधि यथामति वाप्यशक्तः*  
+*स्तौम्येवमेव खलु तेऽपि सदा स्तुवंतः।*  
+*वेदाश्चतुर्मुख मुखाश्च महार्णवांतः*  
+*को मज्जतोरणुकुलाचलयोर्विशेषः॥*
+
+ई असमर्धुडिकि तॆलिसिनंत अलसिपोयेवरकु निन्नु कीर्तिस्तानु; इदे विधंगा वेदमुलु, चतुर्मुख ब्रह्म मॊदलैनवारु कूडा आ सर्वेश्वरुडिनि पॊगिडारु; कानी महासागरमुलो मुनिगे ऒक चिन्न अणुवुकि पॆद्द पर्वतानिकि मध्य तेडा एमुंदि? मुनिगे प्रमादं रॆंडिंटिकि उंदि.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद्वा श्रमावधि यथामति वाऽप्यशक्तस्स्तौम्येवमेव खलु तेऽपि सदा स्तुवन्तः ।  
@@ -273,6 +625,130 @@ ALavandhAr introduces himself as “Yesha: sthOthaa” instead of saying aham st
 O Lord, who confers grace, I deserve Your Grace, not because of the excellence of my poetic efforts, but because of the strain undergone by me in extolling You. Since I am dull, it is but natural that I should undergo a strain in hymning You. To receive Your Grace is therefore appropriate.
 
 A person earns Grace either because of his innate merit or because his condition warrants qualities of pity (mercy). In the previous sloka, Alavandar had said that neither Brahma and others, nor he were in a position to describe the glory and greatness of the Lord, as both were not capable of doing justice to such an effort (except that one may be a mountain and the other an atom). In this sloka, Alavandar highlights another aspect. He says that it may come naturally to Brahma and others to extol the Lord, but he is dull and therefore cannot extol the Lord in a natural, easy flowing manner. He has to do it with strain. He says that his condition is pitiable and therefore there is justification for the Lord to confer grace on him. Alavandar says that it is because of the kindness of the Lord that he is emboldened to write the hymn. How does Alavandar infer that the Lord is kind? He refers to the  Lord as "abja netra" or the Lord whose eyes are like the red lotus. The red lotus is a gentle (tender) flower. The eyes of the Lord are also therefore soft, tender and kind. The glance he directs towards Alavandar has to be necessarily gentle and kind. We must contrast the use of 'abja netra" with the word used in sloka 6 "aravinda vilochanasya".
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+\[Now, \] ALavandhAr says “I am more qualified than brahmA et al to praise bhagavAn. It is not that glorifying bhagavAn will bring about his mercy \[upon the one who glorifies\]; rather the pain one takes upon oneself to glorifying emperumAn will cause emperumAn to shower his mercy upon him; since I am very dumb, I can easily try hard to praise him compared to brahmA et al \[who already have some intelligence and may not try very hard\] and thus I am more qualified to bhagavAn“.
+
+*kinchaisha SakthyathiSayEna na thE’nukampya:*  
+*sthOthApi thu sthuthikruthEna pariSramENa \|*  
+*thathra Sramasthu sulabhO mama mandhabudhdhE:*  
+*ithyudhyamO’yamuchithO mama chApjanEthra \|\|*
+
+**Word by word meaning**
+
+kincha – further  
+Esha: sthOthA – me who is praising  
+Sakthi athiSayEna – greatness of my ability  
+thE – for you  
+na anukampya: – not qualified to have you shower your mercy;  
+api thu – but  
+sthuthi kruthEna pariSramENa – becoming tired in praising you (qualified to have you shower your mercy);  
+hE abjanEthra – oh reddish eyed lord!  
+thathra – in this case  
+mandha budhdhE: – having very little intelligence  
+mama thu – for me  
+Srama: – fatigue  
+sulabha: – will easily occur;  
+ithi – thus  
+mama cha – for me only  
+ayam udhyama: – this effort  
+uchitha: – is apt.
+
+**Simple Translation**
+
+Further, I am not qualified to have you shower your mercy due to greatness of my abilities to praise you; but I am qualified to have you shower your mercy due to becoming tired in praising you; in this case, I will become fatigued easily due to having very little intelligence; thus, this effort \[of praising you\] is only apt for me \[in comparison with brahmA et al\].
+
+**vyAkyAnam (Commentary)**
+
+- *kincha* – Further, ALavandhAr says “Not just equality with brahmA et al, there is a reason for me to have more qualification than them to praise bhagavAn“.
+- *Esha sthOthA* – Being different from samsAris due to having friendliness towards bhagavAn, \[I am the one who\] engaged in praising bhagavAn thinking “this is the purpose of having the mouth”.
+- *Sakthi athiSayEna na thE’nukampya:* – I am not getting your blessing due to having the ability to praise you.
+- *thE* – ALavandhAr saying “You who has boundless greatness which cannot be praised comprehensively by vEdham and nithyasUris, like to be elaborately praised”; Alternatively, ALavandhAr is saying “Since you have wonderful qualities and as a result of that, like the praises even of the samsAris (worldly people); such you for whom, my sthOthram is too great \[due to me being greater than samsAris\]”.
+- *api thu* – Otherwise; Alternatively – being asked a question in a friendly manner.
+- *sthuthi kruthEna pariSramENa* – You shower your mercy on seeing some one having great desire to praise you, and not having the ability to do so, becoming very tired being unable to glorify you.
+- *thathra* – this being the case;
+- *Sramasthu sulabhO mama* – I have this fatigue/tiredness in abundance.
+- *thu* – *thu* can be considered as avathAraNa (exclusivity) indicating, only I have this fatigue.
+- *mandha budhdhE:* – the cause for such fatigue is highlighted; that is “having very little intelligence”.
+- *ithi* – in this manner; thus;
+- *ayamudhyama:* – this effort of beginning to praise as said in 6th SlOkam “*sthOshyAmi*“.
+- *uchithO mama cha* – *cha* may indicate avadhAraNa (exclusivity) to say “This effort is apt only for me”; it can be samuchchaya (conjunction) with previous SlOkam to say “This effort is apt for me too as for vEdham, brahmA et al”.
+- *abjanEthra* – As said in SrIvishNu purANam 1.20.16 “*avalOkanadhAnEna bhUyO mAm*” (prahlAdha says – Protect me by glancing at me again) and in thiruvAimozhi 9.2.1 “*un thAmaraik kaNgaLAl nOkkAy*” (glance at me with your lotus eyes), praying for uninterrupted completion of the sthOthram \[grantham\] by mercifully glancing with your beautiful divine eyes; Alternatively – it is explaining how emperumAn‘s divine eyes became lovingly cool seeing ALavandhAr‘s firm conviction to continue praising him as in thiruvAimozhi 1.10.10 “*senthAmaraik kaNNodu maRappaRa ennuLLE manninAn*” (He arrived to remain firmly in my heart with his divine reddish lotus eyes, so that I never forget him).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 9** – Now, ALavandhAr says that he is more qualified to bhagavAn praise than brahmA et al.
+
+*kinchaisha SakthyathiSayEna na thE’nukampya:  
+sthOthApi thu sthuthi kruthEna pariSramENa \|  
+thathra Sramasthu sulabhO mama mandhabudhdhE:  
+ithyudhyamO’yamuchithO mama chApjanEthra \|\|*
+
+Further, I am not qualified to have you shower your mercy due to greatness of my abilities to praise you; but I am qualified to have you shower your mercy due to becoming tired in praising you; in this case, I will become fatigued easily due to having very little intelligence; thus, this effort \[of praising you\] is only apt for me \[in comparison with brahmA et al\].
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 9** –
+
+अब, श्रीआळवन्दार् कहते हैं कि वे ब्रह्मा आदि की तुलना में भगवान की स्तुति के लिए अधिक योग्य हैं।
+
+*किञ्चैष शक्त्यतिशयोन न ते’नुकम्प्यः  
+स्तोतापि तु स्तुति कृतेन परिश्रमेण ।*
+
+*तत्र श्रमस्तु सुलभो मम मन्दबुद्देः  
+इत्युद्यमो’यमुचितो मम चाप्जनेत्र ॥*
+
+इसके अलावा, मैं आपकी प्रशंसा करने की अपनी क्षमताओं के कारण आप के द्वारा कृपा करने के योग्य नहीं हूं; परन्तु मैं इस विधि आपकी कृपा के योग्य हूँ क्योंकि आपकी स्तुति करते हुए मैं थक गया हूँ; थकान अर्थात अत्यंत कम बुद्धि होने के कारण मैं आसानी से थक जाऊँगा; इस प्रकार, यह प्रयास \[आपकी स्तुति करने का\] केवल मेरे लिए \[ब्रह्मा वगैरह की तुलना में\] उपयुक्त है।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ९** – इदिल्, आळवन्दार् ताऩ् प्रह्मा मुदलियवर्गळैविड ऎम्बॆरुमाऩैक् कॊण्डाडुवदऱ्कुत् तगुदि पडैत्तवर् ऎऩ्ऱु अरुळिच्चॆय्गिऱार्।
+
+*किञ्जैष शक्त्यदिशयेन न ते’नुगम्ब्य:  
+स्तोदाबि तु स्तुदिक्रुदेन परिश्रमेण \|  
+तत्र श्रमस्तु सुलबो मम मन्दबुत्ते:  
+इत्युत्यमो’यमुसिदो मम साप्जनेत्र \|\|*
+
+मेलुम्, ऎऩ्ऩुडैय कविदै पाडुम् सिऱन्द तिऱमैयाल्, नी करुणैयैप् पॊऴियुम् निलैयिल् नाऩ् इल्लै; आऩाल्, उऩ्ऩैक् कॊण्डाड मुयऩ्ऱु सोर्वडैयुम् तऩ्मैयै उडैयवऩ् आगैयाल्, नी ऎऩ् मीदु उऩ् करुणैयैप् पॊऴियलाम्; ऎऩक्कु मिगवुम् कुऱैन्द ञाऩमे उळ्ळदाल्, ऎळिदिल् सोर्वडैन्दु विडुवेऩ्; आगैयाल्, उऩ्ऩैक् कॊण्डाडुम् इम्मुयऱ्सि प्रह्मा मुदलियवर्गळैक् काट्टिलुम्, ऎऩक्के मिगवुम् पॊरुत्तमाग उळ्ळदु।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोक 9 – ईग आळवंदार् ब्रह्मादिगळिगिंतलु स्तुतिसलु अर्हरॆंदु हेळुतिद्दारॆ.  
+***किञ्चैश शक्त्यतिशयेन न तेध्नुकम्प्यः  
+स्तोतापि तु स्तुति कृतेन परिश्रमेण ।  
+तत्र श्रमस्तु सुलभो मम मन्दबुद्देः  
+इत्युद्यमोयमुचितो मम चाप्जनेत्र ॥***  
+इदल्लदॆ, नानु निन्नन्नु स्तुतिसलु शक्तनॆंब वैभवदिंद निन्न अनुकंपवन्नु वर्षिसलु अन्हर्हनु, स्तुतिसुव कृत्यदल्लि परिश्रमदिंद निन्न अनुकंपावर्षक्कॆ तक्कवनु, इदरल्लि नन्न मंदबुध्दियिंद सुलभवागि श्रमगोळ्ळुव ननगॆ (स्तुतिरूपदल्लिऎउव) ई प्रयत्नवु (ब्रह्मादिगळन्नु होलिसिदरॆ) उचितवे (प्राप्तवे) आगिदॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 9** – ई श्लोकमुलो, पॆरुमाळ्ळनु स्तुतिंचुटकु तनकि ब्रह्म कंटे ऎक्कुव अर्हत उंदनि आळवंदार्लु अंटुन्नारु.
+
+*किंचैष शक्त्यतिशयेन न तेऽनुकंप्यः*  
+*स्तोताऽपि तु स्तुति कृतेन परिश्रमेण।*  
+*तत्र श्रमस्तु सुलभो मम मंदबुद्धेः*  
+*इत्युद्यमोऽयमुचितो मम चाप्जनेत्र॥*
+
+निन्नु स्तुतिंचगल सामर्थ्यमु नाकु कलदनि, आ कारणमुगा नी कृपा वर्षानिकि नेनु अर्हुडनु कानु; कानी निन्नु स्तुतिंचि अलसिनंदुकु नी कृपा वर्षानिकि अर्हुडनु; ई स्थितिलो, अल्पज्ञानिनि काबट्टि त्वरगा अलसिपोतानु; कावुन, ई प्रयत्नमु नाकु सरैनदि (ब्रह्म मॊदलैनवारितो पोलिस्ते).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -355,6 +831,127 @@ In the previous sloka, Alavandar had justified his attempt to hymn the Lord. He 
 It is due to the Grace of the Lord that creation takes place. He shows His Grace further on those who deserve to be created. If His Grace were not to be there, these worlds would not be there ("tatah amooni bhuvanaani bhavitum eva na alam"). It is because of his Grace, that these worlds have evolved. Alavandar develops the theme further. He says that as one who is naturally interested in the welfare of His subjects irrespective of whether they involve His Grace or not, it is not strange that the Lord should have special love for those who seek the refuge of His feet. Alavandar is thereby stating that just as the Lord had shown His Grace even on the other creations, there was nothing surprising in His showering compassion on him, because of which Alavandar is now readying himself to write the Stotra.
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+After having raised the objection to praise and been convinced , ALavandhAr explains emperumAn‘s parathvam (supremacy) which makes him the refuge, in the subsequent five SlOkams. In this first SlOkam (among the five), ALavandhAr mercifully explains emperumAn’s supremacythrough “*gathi sAmAnya*” nyAya (method where the goal is the same but path is different) where in the common words such as sath, brahma etc., nArAyaNan is explained as the jagath kAraNam (cause of the universe) in the form of kAraNa vAkya (words/phrases that rest on the cause/root). Also explained as – ALavandhAr is wondering about emperumAn’s compassion by comparing the two aspects:
+
+- when he started praising, emperumAn gave his merciful glance which was triggered by his vAthsalyam (motherly affection);
+- during total deluge, with a compassionate heart, you \[emperumAn\] created chEthanas \[gave them bodies\] by showering his special mercy, and manifested your friendly nature to propel their friendliness towards you who is the benefactor, to have them engage in \[righteous\] actions and withdraw from \[sinful\] actions.
+
+*nAvEkshasE yadhi thathO bhuvanAnyamUni*  
+*nAlam prabhO bhavithumEva kutha: pravruththi: \|*  
+*Evam nisargasuhrudhi thvayi sarvajanthO:*  
+*svAmin na chithramidhamASrithavathsalathvam \|\|*
+
+**Word by word meaning**
+
+prabhO – Oh my lord!  
+na avEkshasE yadhi – if (you) had not bestowed your merciful glance  
+thatha: – after the total deluge  
+amUni bhuvanAni – these worlds  
+bhavithumEva na alam – would not have been created;  
+pravruththi: kutha: – it is obvious that no actions would have occurred \[if the worlds were not created to start with\]  
+svAmin – Oh lord!  
+Evam – in this manner  
+sarva janthO: – for all creatures  
+nisarga suhrudhi – being a natural friend  
+thvayai – in you  
+ASritha vathsalathvam idham – this quality of manifesting motherly affections towards your devotees  
+na chithram – not strange
+
+**Simple Translation**
+
+Oh my lord! if (you) had not bestowed your merciful glance after the total deluge, these worlds would not have been created; it is obvious that no actions would have occurred \[if the worlds were not created to start with\]; Oh lord! in this manner, it is not strange to see this quality of manifesting motherly affections towards your devotees, when you are the natural friend for all creatures.
+
+**vyAkyAnam (Commentary)**
+
+- *nAvEkshasE yadhi* – As said in chAndhOgya upanishath 6.2.3 “*thadhaikshatha bahu syAm prajAyEyEthi*” (That parabrahmam, vowed to become many), if he did not mercifully glance at the chEthanas who were as good as asath (insentient) \[before creation, all souls are in a subtle state without any form or name, and acquire form and name as part of creation\]. Instead of looking at the sins committed by the chEthanas since time immemorial, emperumAn, out of his compassion, mercifully glanced at them looking at their miserable state; \[if not for his compassion\] there is none who will question him “Why did you not show your mercy at them?”.
+- *thatha:* – Explaining the \[non-existing\] gap between emperumAn vowing “*bahu syAm*” (let me become many) and the creation occurring \[i.e., it happens instantaneously\].
+- *amUni bhuvanAni bhavithumEva nAlam* – \[Without the mercy of emperumAn\] the 14 layered words which are the abodes from where one can pursue worldly pleasure and liberation, will not even be created. Speaking in negation is to establish the principle firmly. thaiththirIya upanishath Anandhavalli 7 “*kO hyEnvAnyAn ka: prANyAth*” (Who in this world can attain worldly pleasure or liberation if not for bhagavAn‘s presence?), SrI bhagavath gIthA 10.39 “*na thadhasthi vinA yath syAnmayA bhUtham charAcharam*” (there is no movable/immovable object that exists without me).
+- *kutha: pravruththi:* – When they don’t even come into existence without your vow, how can they engage in action \[without you\]? All of creation, action and inaction are based on your mercy only.
+- *prabhO* – Highlighting his aiSwarya (wealth/control) in the context of jagath kAraNathva (being the cause for the universe).
+- *sarva janthO: Evam nisarga suhrudhi* – You were feeling alone as said in mahOpanishath “*sa EkAkI na ramEtha*” (nArAyaNa who was alone during deluge was not joyful) even though nithya vibhUthi (spiritual realm – SrIvaikuNtam) is \[always\] present, gave bodies and senses to jIvAthmAs \[in the material realm\] to make them brahmA, rudhra et al up to animals and plants, and became relieved of your own sorrow; towards you who is such unconditional well-wisher of all.
+- *svAmin* – Due to your relationship \[being the lord\], you have to consider the creation of these worlds as your own benefit. bhattar (denoted by the word “abhyuktha” (revered)) too said in SrI rangarAja sthavam uththara Sathakam 88 “*… svamudhdhiSya … upAdhaththE …*” (Oh SrIranganAtha! upanishath declares “SrIman nArAyaNan accepts chEthanas (sentient entities) and achEthanas (insentient entities) as his own through srushti (creation), sthithi (sustenance), niyamanam (control) etc”. Thus you being the means and goal is natural for you and nothing artificial. Thus I too acquired you as the unconditional means). Oh one who has exclusive lordship over all chEthana and [achEthana](http://ponnadi.blogspot.in/2013/03/thathva-thrayam-achith-what-is-matter.html)!
+- *idham ASritha vathsalathvam na chithram* – Is the vAthsalyam in you towards me to make me qualified to praise you who is beyond the comprehension of everyone’s words and mind, surprising? SrI rAmAyaNam 18.36 “*kimathra chithram …*” (Oh knower of dharma! lord of all! bestower of joy! What is surprising in saying that you who is filled with sathva guNam (goodness) and who remains in virtuous path, spoke beautiful words?).
+
+By jagath kAraNathvathvam (being the cause of the universe), his being greater than everyone is established; By atharva SikhA “*kAraNam thu dhyEya:*” (meditate upon that which is the cause), his being refuge for everyone is established; since it is said in thaiththirIya upanishath Anandhavalli 7 “*Esha hyEvAnandhayAthi*” (He only gives pleasure to jIvAthmA), his prApyathvam (his being the goal) is established; since he performs srushti, etc as his own benefit, his sarva svAmithvam (being the lord of all) is established; since he motivated ALavandhAr to engage in praising him by manifesting his friendly nature, his ASritha vAthsalyam (motherly affection towards his devotees) is established.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 10** – After stepping back from praising emperumAn and then having been convinced to praise, ALavandhAr explains emperumAn‘s parathvam (supremacy) which makes him the refuge, in the subsequent five SlOkams. In this first SlOkam (among the five), ALavandhAr mercifully explains emperumAn’s supremacy through kAraNa vAkyas (passages in SAsthram which speak about emperumAn being the origin).
+
+*nAvEkshasE yadhi thathO bhuvanAnyamUni  
+nAlam prabhO bhavithumEva kutha: pravruththi: \|  
+Evam nisarga suhrudhi thvayi sarvajanthO:  
+svAmin na chithram idham ASritha vathsalathvam \|\|*
+
+Oh my lord! if (you) had not bestowed your merciful glance after the total deluge, these worlds would not have been created; it is obvious that no actions would have occurred \[if the worlds were not created to start with\]. Oh lord! In this manner, it is not strange to see this quality of manifesting motherly affection towards your devotees, when you are the natural friend for all creatures.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 10** –
+
+भगवान के गुणगान से पीछे हटने और पुनः उनके गुणगान करने के लिए आश्वस्त होने के बाद, श्रीआळवन्दार् भगवान के परत्वम (सर्वोच्चता) की व्याख्या करते है, और बाद के पांच श्लोकों में शरणागति को दर्शाते है। इस पहले श्लोक (पांचों में से) में, श्रीआळवन्दार् दयापूर्वक “कारण वाक्य” (शास्त्र के वे अंश, जो भगवान ही आधारभूत है, इस बात की चर्चा करते हैं) के माध्यम से भगवान की सर्वोच्चता की व्याख्या करते हैं।
+
+*नावेक्षसे यदि ततो भुवनान्यमूनि  
+नालं प्रभो ! भवितुमेव कुतः प्रव्रुत्तिः* ।
+
+*एवं निसर्ग सुह्रुदि त्वयि सर्वजन्तोः  
+स्वामिन् न चित्रम् इदं आश्रित वत्सलत्वम् ॥*
+
+हे भगवान! यदि (आप) ने सम्पूर्ण जलप्रलय के बाद अपनी दया दृष्टि नहीं की होती, तो ये संसार नहीं बनते; यह स्पष्ट है कि कोई भी कार्य नहीं हुआ होता \[यदि दुनिया को शुरू करने के लिए नहीं बनाया गया होता\]। हे प्रभो! इस प्रकार, जब आप सभी प्राणियों के स्वाभाविक मित्र हैं, तो अपने भक्तों के प्रति मातृ स्नेह प्रकट करने के इस गुण को देखना असामान्य नहीं है।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् १०** – ऎम्बॆरुमाऩैक् कॊण्डाडुवदिलिरुन्दु पिऩ्वाङ्गि, पिऱगु ऎम्बॆरुमाऩाल् समादाऩम् सॆय्यप्पट्ट आळवन्दार्, ऎम्बॆरुमाऩैप् पुगलाग आक्कुम् अवऩुडैय परत्वत्तै, इऩि वरुम् ऐन्दु च्लोगङ्गळिल् अरुळिच्चॆय्गिऱार्। अदिल्, इन्द मुदल् च्लोगत्तिल्, आळवन्दार् सास्त्रत्तिल् इरुक्कुम् कारण वाक्यङ्गळैक् कॊण्डु (ऎम्बॆरुमाऩिलिरुन्दे ऎल्लाम् उरुवागिऩ्ऱऩ ऎऩ्ऱु सॊल्बवै) ऎम्बॆरुमाऩिऩ् परत्वत्तै अरुळिच्चॆय्गिऱार्।
+
+*नावेक्षसे यदि तदो पुवनान्यमूनि  
+नालम् प्रबो पविदुमेव कुद: प्रव्रुत्ति: \|  
+एवम् निसर्क्क सुह्रुदि त्वयि सर्वजन्दो:  
+स्वामिन् नसित्रमिदमाश्रिद वत्सलत्वम् \|\|*
+
+ऎम्बॆरुमाऩे! महा प्रळयत्तुक्कुप् पिऩ्, नी उऩ्ऩुडैय करुणैक् कडाक्षत्तैक् काट्टविल्लै ऎऩ्ऱाल्, इव्वुलगङ्गळ् पडैक्कप्पट्टिरुक्कादु; वेऱु ऎन्द निगऴ्वुगळुम् नडन्दिरुक्कादु ऎऩ्बदुम् तॆळिवु। ऎम्बॆरुमाऩे! इप्पडि नीये ऎल्लोरुडैय इयऱ्कैयाऩ नण्बऩाग इरुप्पदाल्, नी उऩ्ऩुडैय अडियार्गळिडम् तायऩ्बैक् काट्टुवदैप् पार्प्पदिल् ऒरु आच्चर्यमुम् इल्लै।
+
+आदारम् –
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक 10 –*** भगवद्स्तुतियिंद हिंजेरि, स्तुतिसलु निर्णयिसि, मुंदिन ऐदुश्लोकगळल्लि शरण्यनागिमाडुव परत्ववन्नु विवरिसुतिद्दारॆ. इदन्नु तम्म कृपॆयिंद कारणवाक्यगळिंद भगवद्परत्ववन्नु विवरिसुतिद्दारॆ.  
+***नावेक्शसे यदि ततो भुवनान्यमूनि  
+नालम् प्रभो भवितुमेव कुतः प्रवृउत्तिः ।  
+एवम् निसर्ग सुहृउदि त्वयि सर्वजन्तोः  
+स्वामिन् न चित्रम् इदम् आश्रित वत्सलत्वम् ॥***  
+ओ नाथने! प्रलयदनंतर निन्न दयाकटाक्षदिंद अनुग्रहिसदिद्दरॆ ,ई लोकगळु श्रुष्टवागदिरुवुदु, (लोकगळॆ इल्लदिद्द्डल्लि) हाव प्रवृत्तियागलि हेगॆ साद्य. हे प्रभो! ऎल्लरिगु सहज सुहृत्ताद (मित्रनाद) निन्न ई आश्रितवत्सलत्ववॆंब गुणवन्नु प्रकाशिसुवुदरल्लि यावुदॆ आश्चर्यवूयिल्ल.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 10** – भगवानुनि स्तुतिंचुटनु मॊदट विरमिंचुकॊनि आ तरुवात ऒप्पुकुन्न आळवंदार्लु, भगवानुनि परत्वमे तनकि आश्रयमनि तरुवाति ऐदु श्लोकाललो विवरिस्तुन्नारु. इंदुलोनि मॊदटि श्लोकमुलो, कृपतो आळवंदार्लु कारणवाक्यालतो (भगवानुडे मूलमनि घोषिंचे शास्त्रमुलोनि कॊन्नि गद्यमुलु) भगवत् आधिपत्य गुण विवरणनु अंदिस्तुन्नारु.
+
+*नावेक्षसे यदि ततो भुवनान्यमूनि*  
+*नालं प्रभो भवितुमेव कुतः प्रवृत्तिः।*  
+*एवं निसर्ग सुहृदि त्वयि सर्वजंतोः*  
+*स्वामिन् न चित्रमिदं आश्रित वत्सलत्वं॥*
+
+ओ भगवंतुडा! प्रळयमु तरुवात नीवु करुणतो नी कृपादृष्टिनि वॆदजल्लकपोयि उंटे, ई सृष्टि उंडेदि कादु; ओ भगवान्! ई विधमुगा, नीवु समस्त जीवुलकु दातवैनप्पुडु, प्रत्येकिंचि नी भक्तुल पट्ल मातृवात्सल्यं चूपटंलो अतिशयोक्ति लेदु.
+</details>
+</details>
+
 <details><summary>वेङ्कटनाथार्यः</summary>
 
 नावेक्षस इति ॥ अथवा अल्पशक्तेः स्वस्य स्तुत्यौचित्यातिशयवचनेन  
@@ -431,6 +1028,125 @@ The Vedas proclaim that first was the Parama Purusha (Narayana). He created Brah
 
 "Satamakhah" or the one who performed one hundred yajnas is Indra. Alavandar says that Brahma, Siva and Indra are just drops ("viprushah") in the ocean of the greatness of the Lord. In this connection, the earlier comments in respect of Sloka 8 may please be seen. In the presence of the Lord, Brahma, Siva, Indra and others are mere specks. We may also recall the episode of Ajamila, recounted in the Srimad Bhagavatham. Ajamila had led a licentious life. When he was about to die, out of fear, he called the name of his youngest son, Narayana. The attendants of Yama  came there to take him to the abode of Yama. At the same time, the attendants of Lord Narayana came there and after thwarting the attempts of Lord Yama, they took him away (as Ajamila, just before dying had called the name of the Supreme Lord, albeit accidentally). The attendants of Yama were puzzled and went back to their master as to why the directions of Yama could not be implemented. Lord Yama replied"....Different from me, there is an overlord for this world, with its moving and unmoving beings. In Him, all this world is spread, as a piece of cloth is spread on the warp and woof. From a particle of Him are born Brahma and Maheshvara who create, and dissolve the universe. The whole is held by Him as an ox by its nose-string...... The devotees of the Lord are protected from all fears, including that from myself, the God of Death..." Alavandar therefore says that Brahma, Siva and other muktas are but a drop in the ocean of His greatness.
 
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+In this pAsuram the parathva lakshaNam (identity of supremacy) is explained. In the previous pAsuram, through gathi sAmAnya nyAyam, nArAyaNa is established as the supreme lord. In this pAsuram, ALavandhAr explains bhagavAn‘s supremacy which is established in nArAyaNa anuvAkam and is the explanation of all of vEdhAntham in highlighting that the words such as Siva, Sambhu etc also indicate nArAyaNa only.
+
+*SvAbhAvikAnavadhikAthiSayESithruthvam*  
+*nArAyaNa thvayi na mrushyathi vaidhika: ka: \|*  
+*brahmA SivaS Sathamakha: parama: svarAtithi*  
+*EthE’pi yasya mahimArNavaviprushasthE \|\|*
+
+**Word by word meaning**
+
+nArAyaNa – Oh nArAyaNa!  
+brahmA – brahmA  
+Siva – Siva  
+Sathamakha: – indhra  
+parama: svarAt – mukthAthmA (liberated soul) who is greater than the previously mentioned dhEvathAs and not bound by karma  
+ithi EthE api – all of these said persons  
+yasya thE – (such great) your  
+mahima arNava viprusha: – a drop in the ocean of your greatness  
+thvayi – in (such) you  
+svAbhAvika – natural  
+anavadhika athiSaya – having boundless greatness  
+ISithruthvam – aiSwarya (ability to control)  
+ka: vaidhika: – which vaidhika (one who practices vEdham)  
+na mrushyathi – cannot tolerate?
+
+**Simple Translation**
+
+Oh nArAyaNa! brahmA, Siva, indhra and mukthAthmA who is not bound by karma and greater than all of those dhEvathAs – all of these said persons are like a drop in the ocean of your greatness; which vaidhika (one who practices vEdham) cannot tolerate your aiSwarya (ability to control) which is natural and having boundless greatness?
+
+**vyAkyAnam (Commentary)**
+
+- *svAbhAvika* …
+  - By *svAbhAvika* (natural), \[bhagavAn‘s control/wealth is \] differentiated from the control/wealth of brahmA et al which are acquired based on their karma, and are temporary as a result of that and hence \[due to the temporary nature\] are mixed with sorrow.
+  - By *anavadhika* and *athiSaya* (boundless greatness), the control/wealth of bhagavAn is differentiated from nithyasUris (eternally free souls) and mukthAthmAs (liberated souls). Even though the control/wealth of nithyas and mukthas which are highlighted in chAndhOgya upanishath 7.25.2 “*sa svarAd bhavathi*” (that mukthAthmA becomes relieved from bondage of karma) and chAndhOgya upanishath 3.7.1 “*sathyakAmas sathyasankalpa:*” (having desire and vow which will never remain unfulfilled), they are attained by bhagavAn’s sanction and are with boundaries \[in comparison to bhagavAn’s abilities\].
+  - By *ISithruvthvam* (ability to control) which is a distinct quality, the entity “*nirviSEsha chin mAthram*” (there is no attribute and pure knowledge is brahmam) which is explained by vEdhAnthis \[mAyAvAdha scholars\] who are influenced by baudhdha principle, is differentiated.
+- *nArAyaNa* – “nArAyaNa anuvAkam which declares that all common words such as sath, brahmA etc and specific words such as Siva, Sambhu etc., rest on lord nArAyaNa” is remembered here.
+- *thvayi* – towards you who is explained as the most supreme in all vEdhAnthams and who is the apt lord for the jIvAthmA.
+- *na mrushyathi* – one who cannot tolerate the control/wealth of you that is explained so far.
+- *vaidhika: ka:* – it means “such person is not to be considered as brAhmaNa”. brahmANda purANam “*ya: puthra: pitharam dhvEshti tham vidhyAdhanyarEthasam \| yO vishNum sathatham dhvEshti tham vidhyAdhanthyarEthasam \|\|*” (One who loathes his father, can be known to be born of some one else; one who constantly loathes vishNu, can be known to be born of a chaNdALa), padhma purANam “*vishNu bhakthi vihInO yassarvaSAsthrArtha vEdhyapi \| brAhmaNyam thasya na bhavEth thasyOthpaththir nirUpyathAm \|\|*” (Though one knows the meanings of all of SAsthram, if he lacks devotion towards vishNu, he does not have brAhmaNyam. His birth can be verified). Why are words such as Siva, Sambhu etc reveal nArAyaNan only, when brahmA, rudhra et al are credited with SarvESvarathvam (being the supreme) in thaiththirIya samhithA 4.2.8 “*hiraNyagarbhas samavaththAgrE bhUthasya jAtha: pathirEka ASIth*” (At first, hiraNyagarbha (bhagavAn who has in him, the collection of all the creatures) who is lord of everyone was present \[hiraNyagarbha commonly indicate brahmA\]), rig ashtakam 3.6.19 “*na kirindhra thadhuththarO na jyAyO asthi vruthrahan*” (Oh indhra! there is none higher than you; Oh one who killed vruthra! there is none greater than you), SvEthASvathara upanishath 3.2 “*EkO hi rudhrO na dhvithIyAya thasthu:*” (rudhra is only one; there is no one to assist him) and so on? Why is it that those people are accused to be not understanding these pramANams (texts) properly? The higher truth is explained in nArAyaNa anuvAkam (sUktham) 11 “*sa brahmA sa Sivas sEndhras sOkshara: paramas svarAt \|\|*” (That paramAthmA (bhagavAn) is \[the antharyAmi for\] brahmA, he is \[the antharyAmi for\] Siva, he is \[the antharyAmi for\] indhra, he is the \[the antharyAmi for\] liberated soul who is greater than these dhEvathAs such as brahmA, Siva, indhra et al and free from bondage), and so on. Since indhra who is a well known jIvAthmA and mukthAthmA who is fully surrendered to bhagavAn are spoken along with brahmA and rudhra, their non-supremacy is clearly established.
+- *EthE’pi* – These personalities who are considered as lords in this world and who are considered as servitors.
+- *yasya* – \[That personality\] As said in SrI bhAgavatham 2.5.15 “*nArAyaNaparA vEdhA:*” (vEdhams speak about nArAyaNan), his great fame in all of vEdhAntham is remembered.
+- *mahima arNava viprushasthE* – ALavandhAr says “nArAyaNa anuvAkam explained that they are like a drop in the ocean of sarvESvara’s greatness”.
+- *yasya thE* – ALavandhAr mercifully explains the well established fame of bhagavAn in Sruthi and his realisation of that meaning.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 11** – In this pAsuram the parathva lakshaNam (identity of supremacy) is explained.
+
+*SvAbhAvikAnavadhikAthiSayESithruthvam  
+nArAyaNa thvayi na mrushyathi vaidhika: ka: \|  
+brahmA SivaS Sathamakha: parama: svarAtithi  
+EthE’pi yasya mahimArNavaviprushasthE \|\|*
+
+Oh nArAyaNa! brahmA, Siva, indhra and mukthAthmA ,who is not bound by karma and greater than all of those dhEvathAs – all of these said persons are like a drop in the ocean of your greatness; which vaidhika (one who practices vEdham) will not tolerate your aiSwarya (ability to control) which is natural and having boundless greatness?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 11–**
+
+इस पासूर में परत्व लक्षण (सर्वोच्चता की पहचान) की व्याख्या की गई है।
+
+*स्वाभाविकानवधिकातिषयेशितृत्वम  
+नारायण त्वयि न मृष्यति वैदिक- क- ।*
+
+*ब्रह्मा शिवश्शतमख परम- स्वराडिति  
+एते’पि यस्य महिमार्णवविप्रुशस्थे ॥*
+
+हे नारायण! ब्रह्मा, शिव, इंद्र और मुक्तात्मा, जो कर्म से बंधे नहीं हैं और उन सभी दूसरे देवताओं से बड़े हैं – ये सभी व्यक्ति आपकी महानता के सागर में एक बूंद के समान हैं; कौन सा वैदिक (वेद का अभ्यास करने वाला) आपके ऐश्वर्य (नियंत्रण करने की क्षमता) को वहन नहीं करेगा जो स्वाभाविक है और जिसमें असीम महानता है?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ११** – इदिल्, ऎम्बॆरुमाऩिऩ् परत्व लक्षणम् (अडैयाळम्) विळक्कप्पडुगिऱदु।
+
+*स्वाबाविगानवदिगादिशयेशित्रुत्वम्  
+नारायण त्वयि न म्रुष्यदि वैदिग: क: \|  
+प्रह्मा शिवश् शदमग: परम: स्वराडिदि  
+एदे’पि यस्य महिमार्णव विप्रुषस्ते \|\|*
+
+नारायणऩे! उऩ्ऩुडैय पॆरुमैक् कडलिल् ऒरु तिवलैयैप् पोऩ्ऱवर्गळे (कर्मत्तुक्कु वसप्पट्ट) प्रह्मा, सिवऩ्, इन्दिरऩ् आगियोरुम्, इन्द तेवदैगळैविडच् चिऱन्दवर्गळाऩ, कर्मत्तुक्कु वसप्पडाद मुक्तात्माक्कळुम्; उऩ्ऩुडैय इयऱ्कैयाऩ मऱ्ऱुम् ऎल्लैयिल्लाद पॆरुमैयै उडैय ऐच्वर्यत्तै (आळुमैयै) ऎन्द वैदिगऩ् पॊऱुक्कमाट्टाऩ्?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक 11*** – ई श्लोकदल्लि परत्व लक्षणवु विवरिसलागिदॆ.  
+***स्वाभाविकानवदिकातिशयेशितृत्वं  
+नारायण त्वयि न मृष्यति वैदिकः कः ।  
+ब्रह्मा शिवश् शतमखः परमः स्वराडिति  
+एतेऽपि यस्य महिमार्णवविप्रुशस्ते ॥***  
+हे नारायणने! ब्रह्मा, शिव, इंद्र , कर्मवष्यरल्लदवरू हागु ई ऎल्ला देवतॆगळिगिंतलू श्रेष्ठराद मुक्तात्मगळॆल्लरु निन्न वैभवद सागरदल्लि हनिसदृशरु; निन्न अवधियिल्लद स्वभाविक ऐश्वर्यवन्नु (नियमन सामर्थ्यवन्नु) याव वैदिकनु \[वैदिक (धर्मवन्नु) आचरिसुववनु\] सहिसनु ?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 11 –**ई पाशुरमुलो परत्व गुणमु (आधिपत्य गुणमु) गुरिंचि विवरिंचबडिंदि.
+
+स्वाभाविकानवधिकातिशयेशितृत्वं  
+नारायण त्वयि न मृष्यति वैदिकः कः।  
+ब्रह्मा शिवश्शतमखः परमः स्वराडिति  
+एतेऽपि यस्य महिमार्णवविप्रुषस्ते॥  
+
+ओ नारायणा! ब्रह्म, शिवुडु, इंद्रुडु, कर्म बंधमुलकु अतीतमै देवतलकु कंटे उन्नतुलैन मुक्तात्मलु – वीरंदरू नी औन्नत्यमु अने समुद्रमुलो ऒक चिन्न बिंदुवु वंटि वारु; नी सहजसिद्धमैन ऐश्वर्यमुनु, अंतुलेनि गॊप्पतनान्नि ए वैदिकुडु अंगीकरिंचडु?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -539,6 +1255,106 @@ While commenting on Sloka 7, we had referred to the Srimad Bhagavad Gita. The Lo
 
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+In this pAsuram, instead of the (common and specific) names which cause doubts about the identity of the person, ALavandhAr is mercifully explaining the names which are individually complete and are able to clearly identify the supremacy of emperumAn.
+
+*kaSSrI; Sriya: paramsathvasamASraya: ka: ka: puNdarIkanayana: purushOththama: ka: \|*  
+*kasyAyuthAyuthaSathaikakalAmSakAmSE viSvam vichithrachidhachithpravibhAgavruththam \|\|*
+
+**Word by word meaning**
+
+SrIya: SrI: ka: – Who is the wealth of SrI: (SrI mahAlakshmi)?  
+paramasathva samASraya: ka: – Who has pure goodness in him?  
+puNdarIka nayana: ka: – Who is lotus-eyed?  
+purushOththama: ka: – Who is known as purushOththama (best among men)?  
+kasya – Whose  
+ayutha ayutha Satha Eka kalA amSaka amSE – one small fraction of (thousandth of thousandth of many crores sized) vow/will  
+viSvam – \[sustains\] all of this world  
+vichithra chith achith pravibhAga vruththam – having diversified categories of chEthana (sentient entities) and [achEthana (insentient entities)](http://ponnadi.blogspot.in/2013/03/thathva-thrayam-achith-what-is-matter.html)?
+
+**Simple Translation**
+
+Who is the wealth of SrI: (SrI mahAlakshmi)? Who has pure goodness in him? Who is lotus-eyed? Who is known as purushOththama? Whose one small fraction of (thousandth of thousandth of many crores sized) vow/will sustains all of this world which is having diversified categories of chEthana (sentient entities) and achEthana (insentient entities)?
+
+**vyAkyAnam (Commentary)**
+
+- *ka: SrI: Sriya:* – Every chEthana and achEthana other than ISvara himself is surrendered to SrI mahAlakshmi for their existence etc. Who else other than you is the refuge for such SrI mahAlakshmi for her sustenance? kim (who) – kshEpE (dismissal); i.e., there is none other than yourself. Explained in SrI sUktham 9 “*ISvarIm sarvabhUthAnAm*” (the goddess of all creatures), nILA sUktham, thaiththirIya samhithA 4.4.12 “*asyESAnA jagathO vishNupathnI*” (goddess of all, divine consort of vishNu), periya thirumozhi 7.7.1 “*thiruvukkum thiruvAgiya selvA*” (emperumAn who is the wealth of SrI mahAlakshmi).
+- *parama sathva samASraya: ka:* – With the adjective “*parama*“, “*parama sathva*” is differentiated from rajas (passion), thamas (ignorance) and sathva (goodness) too which is read along with the other too. Who is having the forms which are the abode of pure goodness? Explained in SvEthASvathara upanishath 3.12 “*mahAn prabhurvai purusha: sathvasyaisha pravarthaka:*” (Oh great personality! \[bhagavAn\] the one who can bestow the results \[of mOksham (liberation). He is the nurturer of pure goodness), purusha sUktham uththarAnuvAkam 2 “*Adhithya varNam thamasa: parasthAth*” (shining like sun, one who is beyond material nature).
+- *ka: puNdarIka nayana:* – Who is the one who has divine eyes which reveal his supremacy, which have the satisfaction of bliss of his own experience and which highlight his compassion etc towards his devotees? Explained in chAndhOgya upanishath 1.6 and 1.7 “*thasya yathA kapyAsam puNdarIkam Evam akshiNI*” (The two divine eyes of SrIman nArAyaNan who is parabrahamam, resemble a lotus flower that was blossomed by morning sun’s rays), SrIvishNu purANam 1.4.26 “*mahAvarAha: sputapadhmalOchana:*” (bhagavAn in the form of great pig (wild boar) with blossomed lotus-eyes), jithanthE sthOthram 1 “*jithanthE puNdarIkAksha*” (Let the lotus-eyed lord be victorious), periya thirumozhi 7.7.9 “*thAyA aLikkinRa thaN thAmaraik kaNNA!*” (Oh broad-lotus-eyed lord who protects like a mother!).
+- *purushOththama: ka:* – Who else is greater than you? Your highness, who is a trustworthy person yourself said in SrI bhagavath gIthA 15.18 “*yasmAth ksharamathIthO’hamaksharAdhapi chOththama: \| athO’smi lOkE vEdhE cha prathitha: purushOththama; \|\|*” (Since I am more knowledgeable than bound soul in this world who has varying levels of knowledge and the liberated soul who is complete in knowledge, I am well-known in Sruthi and smruthi as purushOththama).
+- *kasyAyutha …* – On whose minute portion, i.e., one small fraction of (thousandth of thousandth of many crores sized) vow/will, this variegated universe which has many chEthana and achEthana entities are sustained? Variegated achith (insentient entities) include ether etc. Variegated chith (sentient entities) include the four types of bodies \[dhEva (celestial), manushya (human), thiryak (animal) and sthAvara (plant)\] acquired by jIvAthmAs based on their karma and the aspects which are enjoyed by those four types of entities. amSam – explained as a fraction of his size; also explained in context of time – the world remaining for a small fraction of time. Explained in purusha sUktham 13 “*pAdhOsya viSvA bhUthAni*” (all of this material realm \[which contains unlimited purANam 1.9.53 “*yasyAyuthAyuthAmSAmSE …*” (We worship that parabrahmam on whose fraction of capacity the whole world is sustained), “*mErOrivANur yasyaithath …*” (this material realm for bhagavAn is like a an atom in front of huge mEru mountain), SrI bhagavath gIthA 10.42 “*vishtabhyAhamitham kruthsnamEkASEna sthithO jagath*” (I behold these worlds with a minute fraction of my abilities).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 12** – In this pAsuram, instead of the (common and specific) names which cause doubts about the identity of the person, ALavandhAr is mercifully explaining the names which are individually complete and are able to clearly identify the supremacy of emperumAn.
+
+*kaSSrI: Sriya: paramsathvasamASraya: ka:  
+ka: puNdarIkanayana: purushOththama: ka: \|  
+kasyAyuthAyuthaSathaikakalAmSakAmSE viSvam vichithrachidhachithpravibhAgavruththam \|\|*
+
+Who is the wealth of SrI: (SrI mahAlakshmi)? Who has pure goodness in him? Who is lotus-eyed? Who is known as purushOththama? Whose one small fraction of (thousandth of thousandth of many crores sized) vow/will sustains all of this world which is having diversified categories of chEthana (sentient entities) and achEthana (insentient entities)?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 12**–
+
+इस पासूर में, भगवान की पहचान के बारे में संदेह उत्पन्न करने वाले (सामान्य और विशिष्ट) नामों के अपेक्षा, श्रीआळवन्दार स्वामीजी दयापूर्वक उन नामों की व्याख्या कर रहे हैं जो व्यक्तिगत रूप से पूर्ण हैं और स्पष्ट रूप से भगवान की सर्वोच्चता की पहचान कराने में सक्षम हैं।
+
+*कश्श्री : श्रिय- परमसत्वसमाश्रय- क-  
+क- पुंडरिकनयन- पुरुषोत्तम- क- ।*
+
+*कस्यायुतायुतशतैककलांशकांशै विश्वं  
+विचित्रचिदचित्प्रविभागवृत्तम ॥*
+
+श्रीजी (श्री महालक्ष्मी) का धन कौन है? शुद्ध सत्वता किसके पास है? कमल नयन कौन हैं? पुरुषोत्तम के नाम से किन्हें जाना जाता है? किसके संकल्प/ व्रत का एक छोटा सा अंश (कई करोड़ आकार के हजारवें हिस्से का) इस संसार जिसमें चेतन और अचेतन की विविध श्रेणियां हैं, को संभालता और बनाए रखता है?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् १२** –इदिल्, आळवन्दार्, सन्देहत्तुक्कु इडमळिक्कुम् पॊदुप् पॆयर्गळैच् चॊल्लामल्, तऩ्ऩडैये मुऴुमैयाऩ मऱ्ऱुम् ऎम्बॆरुमाऩिऩ् परत्वत्तै नऩ्ऱाग वॆळियिडुम् तिरुनामङ्गळै अरुळिच्चॆय्गिऱार्।
+
+*कश्श्री: श्रिय: परमसत्व समाश्रय: क:  
+क: पुण्डरीगनयन: पुरुषोत्तम: क: \|  
+कस्यायुदायुद शदैग कलाम्शगाम्शे  
+विश्वम् विसित्र सिदसित् प्रविबाग व्रुत्तम्\|\|*
+
+श्री: ऎऩ्ऱु सॊल्लप्पडुम् श्री महालक्ष्मियिऩ् सॆल्वम् यार्? यारिडत्तिल् सुत्त सत्वम् उळ्ळदु? यार् पुण्डरीगाक्षऩ्? यार् पुरुषोत्तमऩ् ऎऩ्ऱु सॊल्लप्पडुबवऩ्? यारुडैय सङ्गल्बत्तिऩ् ऒरु सिऱु पगुदि, पलवगैप्पट्ट सेदऩर्गळ् मऱ्ऱुम् असेदऩप्पॊरुळ्गळाग विरिन्दिरुक्कुम् इव्वुलगत्तैत् ताङ्गुगिऱदु?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक**-12*** – ई श्लोकदल्लि आळवंदार् याव व्यक्तियन्नु अन्वयिसुत्तिदॆयॆंदु संशयवेळुव सर्वनामगळॊ विशेषनामगळल्लदॆ स्वतःपूर्णवागिरुव हागु स्पष्टवागि भगवद्परत्ववन्नु तोरुव नामगळन्नु तम्म कृपॆयिंद विवरिसुत्तिद्दारॆ.  
+***कश्श्रीः*  *श्रियः*  *परम्सत्वसमाश्रयः*  *कः**  * *कः*  *पुण्डरीकनयनः*  *पुरुषोत्तमः*  *कः* *।  * *कस्यायुतायुतशतैककलांशकांशे*  *विश्वम्**  * *विचित्रचिदचित्प्रविभागवृत्तम्* *॥***  
+‘श्री’यिगू(श्रीमहालक्ष्मिगू) श्रीयादवनु यारु ? तावरॆयंतॆ कण्गळन्नु हॊंदिरुववनु यारु? पुरुषॊत्तमनु यारु? यार संकल्पद हत्तु साविर भागगळल्लि ऒंदन्नु पुनः हत्तु साविरवन्नागि माडि आ ऒंदु भागवन्नु नूरर भागवन्नागि माडि आ अल्पभागद अत्यल्पभागदिंद धरिसुवुदु.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 12 –** ई पाशुरमुलो गुर्तिंचडानिकि संदेहास्पदमुगा अनिपिंचे साधारण नामालकु बदुलुगा, भगवानुडि ईशितृत्व गुणान्नि स्पष्ठमुगा तॆलिपे पूर्ण नामालनु कृपतो मनकु आळवंदार्लु तॆलियजेस्तुन्नारु.
+
+कश्श्रीः श्रियः परमसत्वसमाश्रयः कः  
+कः पुण्डरीकनयनः पुरुषोत्तमः कः।  
+कस्यायुतायुतशतैककलांशकांशे विश्वं  
+ विचित्रचिदचित्प्रविभागवृत्तं॥
+
+(श्री महालक्ष्मि) श्रीः कि संपद ऎवरु? शुद्द सत्वमुगा उन्नवारॆवरु? कमल नेत्रुडु ऎवरु? पुरुषोत्तमुडनि ऎवरिनि पिलुस्तारु? ऎवरि ऒक चिन्न अंशमु मात्र संकल्पमु चेत चेतनाचेतनुलतो कूडिन ई ब्रह्मांडमुलोनि समस्थ लोकमुलु भरिंपबडतायि/संरक्षिंपबडतायि?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कश्श्रीः श्रियः? परमसत्त्वसमाश्रयः कः? कः पुण्डरीकनयनः? पुरुषोत्तमः कः? ।  
@@ -642,6 +1458,113 @@ Alavandar next refers to "daityapida" - the difficulties created by the daityas 
 In the last line of the Sloka, Alavandar says that Siva was. rendered holy by carrying on his head, water issued from the Lord's feet (sva sirodhritena kasya padodakena sa sivah"). The reference is to the river Ganga. The Vishnu Purana tells us (Part II Section IX) that Ganga issues from the toenail of the big toe of Vishnu's left foot. She removes all sins. Ganga then surrounds the moon, who is increased in lustre by her contact. She then falls on the Mount Sumeru and then flows in different directions as Alakananada, Sita, Chakshu and Bhadra. Alakananda, which flows southwards, is borne on the head by Mahadeva, for more than a hundred years. She then issues from the braided locks of Sambhu. It is to this, Sri Yamuna makes a reference to explain the supremacy of the Lord.
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr explains kshEthragyathva (being jIvAthmA) of brahmA rudhra et al and parathva (supremacy) of bhagavAn through incidents from ithihAsam and purANam.
+
+*vEdhApahAragurupAthaka dhaithyapIdAdhi*  
+*Apath vimOchanamahishtapalapradhAnai: \|*  
+*kOnya: prajApaSupathI paripAthi kasya*  
+*pAdhOdhakEna sa Sivas svaSirOdhruthEna \|\|*
+
+**Word by word meaning**
+
+vEdha apahAra – Stealing of vEdham  
+guru pAthaka – sin acquired due to plucking own father’s head  
+dhaithya pIdA Adhi – grief inflicted by asuras etc  
+Apath vimOchana – removing those dangers  
+mahishta pala pradhAnai: – bestowing of great results  
+anya: ka: – who else (other than you)  
+prajA paSu pathI paripAthi – protected brahmA who is known as prajApathi and Siva who is known as paSupathi?  
+sa: Siva: – that Siva  
+sva SirO dhruthEna – beholding on his head  
+kasya pAdha udhakEna – by whose SrIpAdha thIrtham (holy water which washed the feet)  
+Siva: (abhUth) – became pure?
+
+**Simple Translation**
+
+Who else (other than you) protected brahmA who is known as prajApathi and Siva who is known as paSupathi, by removing the dangers such as stealing of vEdham \[brahmA losing vEdham\], sin acquired due to plucking own father’s head \[rudhra plucking the head of brahmA\] and grief inflicted by asuras \[for indhra et al dhEvathAs\] etc? Beholding on his head, by whose SrIpAdha thIrtham (holy water which washed the feet), that Siva became pure?
+
+**vyAkyAnam (Commentary)**
+
+- *vEdhApahAra* – Explaining how brahmA was given the divine vision into vEdham as said in SvEthASvathara upanishath 6.18 “*yO vai vEdhAmScha*” (one \[bhagavAn\] who instructed the vEdham to brahmA), such vEdham was stolen by asuras (demons), brahmA became drowned in an ocean of sorrow after losing vEdham, emperumAn helped brahmA by destroying the enemies, rescuing vEdham and giving it back to him. mahAbhAratham SAnthi parvam 357.31 “*thathO hruthEshu vEdhEshu brahmANam kaSmalO’viSath \| thathO vachanamISAnam prAha vEdhair vinAkrutha: \|\| brahmA – vEdhA mE paramam chakshu: vEdhA mE paramam dhanam \| vEdhA mE paramam dhAma vEdhA mE brahma chOththamam \|\| mama vEdhA hruthAs sarvE dhAnavAbhyAm balAdhitha: \| andhakArA imE jAthA lOkA vEdhair vivarjithA: \|\| vEdhAdhruthE hi kim kuryAm lOkAn vai srashtumudhyatha: \| ahO batha mahath dhu:kham vEdhanASanajam mama \|\| prAptham dhunOthi hrudhayam mAm thu SOkAmayasthvayam \|\| …. jagrAha vEdhAnakilAn rasAthalagathAn hari: \| prAthAchcha brahmaNE rAjan \| thathas svAm prakruthim yayau \|\| thathasthayOr vadhEnAsu vEdhOpaharaNEna cha \| SOkApanayanam chakrE brahmaNa: purushOththama: \|\|*” (Subsequently, after the vEdhams were stolen brahmA lost his mind. He spoke to ISvara thus – vEdhams are my superior eyes; they are my superior wealth; they are my superior radiance; they are my supreme brahmam. By the strength of asuras, the vEdhams are stolen from here. The world is surrounded with darkness due to the loss of vEdhams. What will I who started creating the worlds, do? Alas! I am inflicted with this great sorrow due to the loss of vEdhams. This disease of sorrow is torturing my mind… hari retrieved the vEdhams from rasAthala (one of the lower regions) and gave it to brahmA. Oh king! brahmA regained his composure after that. In this manner, by killing the demons madhu and kaitabha and retrieving the vEdhams, purushOththama eradicated brahmA’s grief ) and so on.
+- *guru pAthaka* – rudhra, out of arrogance cut the head of brahmA who is lOkaguru (universal teacher) and his own father and became a sinner. bhagavAn protected rudhra by eliminating his sins and gave life to brahmA whose head was cut-off. SrImathsya purANam 182 “*dhEvIm prathi rudhra: – thatha: krOdhaparIthEna sarakthanayanEna cha \| vAmAngushtanakAgrENa chinnam thasya SirO mayA \|\| brahmA – yasmAdhanaparAdhasya SiraS chinnam thvayA mama \| thasmAchchApasamAvishta: kapAlIthvam bhavishyasi \|\| rudhra: – brahmahA”kulithO bhUthvA charan thIrthAni bhUthalE \| thathO’ham gathavAn dhEvi himavantham SilOchchayam \|\| thathra nArAyaNaS SrImAn mayA bhikshAm prayAchitha: \| thathasthEna svakam pArSvam nakAgrENa vidhAritham \|\| mahathi sravathI dhArA thasya rakthasya nissruthA \|\| vishNu prasAdhAth suSrONi \| kapAlam thath sahasradhA \| sputitham bahudhA yAtham svapnalabdham dhanam yathA \|\|*” (rudhra told dhEvi (pArvathi) – Subsequently, by me who was angry with reddish eyes, that brahmA’s head was plucked with my left thumb’s nail. brahmA – Since you cut off my faultless head, you shall be cursed and will be a kapAli (one who has my skull stuck to your hand). rudhra – Oh dhEvi! I went around many holy places being afflicted with brahmahaththi dhOsham (killing of a brAhmaNa) and worried and finally reached the himAchala mountain. I begged for alms from SrIman nArAyaNan there. He then scrapped a part of his body with his nail. Blood started flowing from there…. Oh beautiful lady! by the grace of vishNu, that kapAlam (skull) broke into thousands of pieces and disappeared like wealth acquired in dream \[wealth acquired in dream disappears once woken up from sleep\]) and so on.
+- *dhaithya pIdAdhi Apath vimOchana* – hiraNya, rAvaNa et al; asuras from thripura (three towns); Adhi indicates curse of dhurvAsa rishi etc. Removing the dangers of dhEvathAs from these situations.
+- *mahishta pala pradhAnai:* – \[Not only he rescued them from dangers\] Though they are jIvAthmAs, emperumAn bestowed them great honours such as \[rudhra\] to be famously known as “*ISvara*” all over the world \[and brahmA to be considered as creator and so on\]. \[pramANams (authentic texts) quoted to establish that these dhEvathAs are also jIvAthmAs who are bound in this material world\] mahAbhAratham sabhA parvam 14.8 “*yuga kOti sahasrANi vishNumArAdhya padhmabhU: \| punasthrailOkyadhAthruthvam prApthavAnithi SuSruma \|\|*” (We hear that brahmA who is born in a lotus flower worships vishNu for 1000 crore yugams and again attains the position of being the lord of 3 worlds \[upper, middle and lower layers\]”, narasimha purANam “*brahmAdhayas surAs sarvE vishNumArAdhya thE purA \| svam svam padhamanuprApthA: kESavasya prasAdhatha: \|\|*” (brahmA and other dhEvathAs previously worshipped vishNu and retained their positions by the grace of kESava), mahAbhAratham sabhA parvam “*EvamEshO’surANAm cha surANAnchApi sarvaSA: \| bhayAbhayankara: krishNas sarvalOkESvara: prabhu: \|\|*” (In this manner, our lord and the lord of all the worlds, krishNa, always gives asuras (demons) and dhEvas (celestial beings) fear and protection respectively at all times).
+- *kOnya* … – Who fully protects prajApathi and paSupathi from the dangers caused by themselves and others to them?
+- *kasya pAdha udhakEna …* – The holy water from whose divine feet is held by rudhra in his matted hair, to make him Siva – Sudhdha (pure)? Who else is as pure as you to purify him when he brings upon impurity in him? ISvara samhithA – brahmA’s words – “*dhravibhUthas thadhA dharmO haribhakthyA mahAmunE \| gruhIthvA dharma pAnIyam padham nAthasya dhushtayE \|\| kshALitham parayA bhakthyA pAdhyArgyAdhibhirarchitham \| thadhambu pathitham dhrushtvA dhadhAra SirasA hara: \|\| pAvanArtham jatAmadhyE yOgyO’smIthyavadhAraNAth \| varshAythAnyatha bahUn ka mumOcha thadhA hara: \|\|”* (Oh best among rishis! (When bhagavAn measured the worlds) at that time, dharmam (the deity for righteousness) out of devotion towards hari, assumed the form of water. I took that dharmam in the form of water and washed the divine feet of jagannAtha with great devotion. I also offered arghyam (washing the hand), pAdhyam (washing the feet) etc in worship. Looking at the \[holy\] water falling down, Siva firmly believing “I am qualified to accept this holy water \[to purify myself\]”, accepted the falling water in his matted hair on his head to purify himself. After that, he retained the water in there for thousands of years, without letting it go), periyAzhwAr thirumozhi 4.7.3 “… *chathumukan kaiyil chadhuppuyan thALil chankaran sadaiyil thangi …*” (gangA stayed in the hands of four-headed brahmA, and at the feet of four-handed vishNu and at the head of Sankara), periyAzhwAr thirumozhi 4.7.2 “*nalam thigazh sadaiyAn mudik konRai malarum nAraNan pAdhath thuzhAyum kalandhizhi punal*” (\[gangA\] water which flows down with the konRai flower from rudhra who has good qualities and the thuLasi from the divine feet of SrIman nArAyaNan) and so on.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 13** – ALavandhAr explains kshEthragyathva (being jIvAthmA) of brahmA rudhra et al and parathva (supremacy) of bhagavAn through incidents from ithihAsam and purANam.
+
+*vEdhApahAragurupAthaka dhaithyapIdAdhi  
+Apath vimOchanamahishtapalapradhAnai: \|  
+kOnya: prajApaSupathI paripAthi kasya  
+pAdhOdhakEna sa Sivas svaSirOdhruthEna \|\|*
+
+Who else (other than you) protected brahmA who is known as prajApathi and Siva who is known as paSupathi, by removing the dangers such as stealing of vEdham \[brahmA losing vEdham\], sin acquired due to plucking own father’s head \[rudhra plucking the head of brahmA\] and grief inflicted by asuras \[for indhra et al dhEvathAs\] etc? By holding whose SrIpAdha thIrtham (holy water which washed the feet) on his head did Siva become pure?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 13**–
+
+श्रीआळवन्दार स्वामीजी इतिहास और पुराणों की घटनाओं के माध्यम से ब्रह्मा, रुद्र, आदि के क्षेत्रज्ञत्व (जीवात्मा होने) और भगवान के परत्व (सर्वोच्चता) होने की व्याख्या करते हैं।
+
+*वेदापहार गुरुपातक दैत्यपीडादि  
+आपात विमोचनमहिष्टफलप्रदानै- ।*  
+
+*कोन्य- प्रजापशुपती परिपाति कस्य-  
+पादोदकेन स शिवस्स्वशिरोधृतेन ॥*
+
+(भगवान के अलावा) और किसने, ब्रह्मा जो प्रजापति हैं और शिव जो पशुपति हैं, उनके अनेकों संकटों को दूर करके उनकी रक्षा की है, जैसे वेदों की चोरी \[ब्रह्मा द्वारा वेदों को खोना\], अपने पिता के सिर को तोड़ने के कारण प्राप्त पाप \[रुद्र द्वारा ब्रह्मा का सिर तोड़ना\] और असुरों द्वारा दिया गया दुःख \[इंद्र और अन्य देवताओं के लिए\] आदि? किसके श्रीपाद तीर्थ (गंगाजी का पवित्र जल, जो भगवान के चरण कमल से निकली है) को अपने शीश पर धारण करने से शिव शुद्ध हो गए थे?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् १३** – आळवन्दार् प्रह्मा, रुत्रऩ् आगियोरिऩ् क्षेत्रज्ञत्वत्तैयुम् (जीवात्मावाग इरुक्कुम् तऩ्मैयैयुम्) पगवाऩिऩ् परत्वत्तैयुम्, इदिहास मऱ्ऱुम् पुराणङ्गळिल् उळ्ळ सरित्रङ्गळैक् कॊण्डु अरुळिच्चॆय्गिऱार्॥
+
+*वेदाबहार कुरुबादग तैत्यबीडादि  
+आबत् विमोसन महिष्ट पल प्रदानै: \|  
+को’न्य: प्रजा पशुबदी परिबादि कस्य  
+पादोदगेन स शिवस् स्वशिरोत्रुदेन \|\|*
+
+प्रजाबदि ऎऩ्ऱु सॊल्लप्पडुम् पिरमऩैयुम्, पसुबदि ऎऩ्ऱु सॊल्लप्पडुम् रुत्रऩैयुम् मऱ्ऱुम् इन्दिरऩैयुम् मुऱैये अवर्गळुक्कु वन्द आबत्ताऩ वेदम् तिरुडप्पट्टु अदै इऴन्ददैयुम्, तऩ्ऩुडैय तन्दैयिऩ् तलैयैक् किळ्ळिय पाबत्तैयुम्, असुरर्गळाल् एऱ्पट्ट तुऩ्बत्तैयुम् पोक्कियवऩ् यार्? यारुडैय श्रीबाद तीर्त्तत्तैत् तलैयिल् ताङ्गि, रुत्रऩ् पुऩिदत्तऩ्मैयै अडैन्दाऩ्?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक* *13*** – आळवंदार् इतिहास पुराणगळिंद व्यक्तवागिरुव ब्रह्मरुद्रादिगळ क्षेत्रज्ञत्ववन्नु भगवद्परत्ववन्नु विवरिसुतिद्दारॆ.  
+***वेदापहारगुरुपातक*  *दैत्यपीडादि**  * *आपत्*  *विमोचनमहिष्ठपलप्रदानैः* *।  * *कोन्यः*  *प्रजापशुपती*  *परिपाति*  *कस्य**  * *पादोदकेन*  *स*  *शिवस्*  *स्वशिरोदृतेन* *॥***  
+प्रजापतियॆंदु अरियल्पडुव ब्रह्मनन्नु ,पशुपतियॆंदु अरियल्पडुव रुद्रनन्नु, वेदद अपहार (ब्रह्मा वेदवन्नु कळॆदुकॊळ्ळुवुदु), तंदॆय तलॆयन्नॆ कीळुवुदरिंद बंद पाप(रुद्रनु ब्रह्मन शिरस्सन्नु कीळुवुदु) ,असुररिंद बंद दुःखदंतः( इंद्रादि देवतॆगळिगॆ) अपायगळन्नु निवरिसिदवनु (नीने अल्लवॆ) यारु. यार श्रीपादतीर्थवन्नु धरिसुवुदरिंद शिवनु शुद्धनादनु ?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु13 –** ब्रह्म मरियु रुद्रुलु मॊदलैनवारि क्षेत्रज्ञ्यत्वमुनु (जीवात्मगा उंडटं), भगवानुडि परत्वमुनु (सर्वाधिकारमु/आधिपत्यमु) पुराण इतिहासमुललोनि घटनल द्वारा इक्कड मनकु आळवंदार्लु विवरिस्तुन्नारु.
+
+वेदापहार गुरुपातक दैत्यपीडदि  
+आपद्विमोचनमहिष्ठ फलप्रदानैः।  
+कोऽन्यः प्रजापशुपती परिपाति कस्य   
+पादोदकेन स शिवः स्वशिरोधृतेन॥
+
+प्रजापति अनि पिलुवबडे ब्रह्मनु, पशुपति अनि प्रसिद्दुलैन शिवुडिनि, वेदापहरणमु (ब्रह्म वेदमुलनु कोल्पोयिनपुडु) मरियु तन तंड्रि शिरस्सुनु छेदिंचिन पातकमु (ब्रह्म शिरस्सुनि शिवुडु छेदिंचिनपुडु) कलिगिनपुडु, असुरुल बाधलु (इंद्रुडिकि मरियु इतर देवतलकि) वंटि प्रमादालनु तॊलगिंचि रक्षिंचिनदि नीवुकाक ऎवरु? ऎवरि श्रीपाद तीर्थमुनु तन शिरस्सुन धरिंचि शिवुडु पुनीतुडैनाडु?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 वेदापहारगुरुपातकदैत्यपीडाद्यापद्विमोचनमहिष्ठफलप्रदानैः ।  
@@ -722,6 +1645,120 @@ Alavandar then goes on to ask, parenthetically, who is there in this world who a
 In the third line of this sloka appears the word "krantva". We have translated it as" striding over the world". The reference is obviously to the Trivikrama avatara, when the Lord as Vamana covered the earth in one stride, the heaven in another stride and having nothing else to offer, Bali offered his head as the resting Dace for the third stride (See Sloka 31, coming later). There is an interpretation that this world refers not merely to the Vamana Avatara, but to the omnipresence of the Lord, abiding in all beings, both within and without, so as to keep one pulsating with life. It is said that this is what is referred to when the striding of the Lord is referred to by Alavandar.
 
 Alavandar concludes that one can have no doubt ("sakyasankah") that any one else has the Supreme Lordship ("paravan") or Rulership of this world.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr concludes explaining the supremacy of bhagavAn through logic and reasoning which are favourable to pramANam (SAsthram, authentic scriptures).
+
+*kasyOdharE haravirinchimukha: prapancha:*  
+*kO rakshadhImamajanishta cha kasya nAbhE: \|*  
+*krAnthvA nigIrya punarudhgirathi thvadhanya:*  
+*ka: kEna vaisha paravAnidhi SakyaSanka: \|\|*
+
+**Word by word meaning**
+
+hara virinchi mukha: – Siva, brahmA etc  
+prapancha: – world  
+kasya udharE – (subdued) in whose stomach?  
+imam – this world  
+ka: rakshathi – who is protecting?  
+kasya nAbhE: – from whose navel  
+ajanishta – (this world) was created?  
+thvath anya: ka: – other than you  
+(imam) – this world  
+krAnthvA – (during thrivikrama avathAram) measured  
+nigIrya – (during avAnthara praLayam (intermediate deluge)) swallowed  
+puna: udhgirathi – and spat out again?  
+Esha: – this world  
+kEna vA – by who else  
+paravAn ithi – having lord  
+Sakya Sanka: – can there even be a doubt?
+
+**Simple Translation**
+
+In whose stomach Siva, brahmA et al and the world were subdued? Who is protecting this world? From whose navel (this world) was created? Who else other than you measured, swallowed and spat out this world again? Can there even be a doubt on the lordship of this world? \[undoubtedly, it is you only\]
+
+**vyAkyAnam (Commentary)**
+
+- *kasyOdharE hara virinchi mukha: prapancha:* – In whom, all creatures starting with brahmA, Siva were subdued during the total deluge? As said in chAndhOgya upanishath 6.2.1 “*sadhEva sOmya idhamagra ASIdhEkamEva adhvithIyam*” (Dear child! this world (which is seen with many names and forms), during total deluge remained as brahmam which is none as sath as one entity (due to lack of names and forms), without a second (since there is none like that), remained for dhvi parArdha kAlam (100 years of brahmA’s life) without names and forms, and becomes subdued in sarvESvaran as said in subAla upanishath 2 “*thama: parE dhEva EkIbhavathi*” (mUla prakruthi (primordial matter) named thamas, became subdued in sarvESvaran). As said in mahAbhAratham SAnthi parvam 210.24 “*brahmAdhishu pralinEshu nashtE lOkE charAcharE \| AbhUthasamplavE prApthE praleenE prakruthau mahAn \|\| Ekas thishtathi viSvAthmA sa thu nArAyaNa: prabhu: \|\|*” (When brahmA et al all are destroyed, the movable and immovable entities of the world become destroyed, five great elements are finished and mahath (the great element) becomes subdued in to mUla prakruthi (primordial matter), only the one who is the sarvAntharyAmi (in-dwelling super soul of all) remains. He is nArAyaNa, the sarvaswAmi (lord of all)), when it comes to working based on karma, there is no difference between \[great personalities\] brahmA et al and \[minute entities\] ant etc.
+- *kO rakshyathi* – Who is protecting the world which contains rudhra, brahmA et al? SrI vishNu purANam 1.22.21 “*na hi pAlana sAmarthyamruthE sarvESvaram harim \| …*” (Oh wise person! Except for hari who is well situated in sustaining others, no one has the ability to give protection), para samhithA “*na sampadhAm samAhArE vipadhAm vinivarthanE \| …*” (I have not seen any one other than purushOththama who is capable of bestowing wealth and removing the dangers without a trace).
+- *ajanishta cha kasya nAbhE:* – From whose stomach, the unmanifested universes came into existence? In mAhAbhAratham, in relation to mArkaNdEya rishi “*srujathas thasya dhEvasya padhmam sUryasamaprabham \| nAbhEr vinissrutham thasya thathrOthpanna: pithAmaha: \|\|*” (When that lord started creating, a lotus shining like sun arose from his navel and brahmA appeared in that lotus), mahAbhAratham “*yaththath padhmamabhUth pUrvam thathra brahmA vyajAyatha \| brahmaNaSchApi sambhUthaS Siva ithyavadhAryathAm \|\| SivAth skandhas sambabhUva Ethath srushti chathustayam \|\|*” (From the lotus flower which appeared from bhagavAn‘s navel, brahmA was born. It should be known that Siva was born from brahmA. From Siva, skandha was born. These are the four stages of creation in the beginning) and so on.
+- *krAnthvA* – Who placed his feet on everyone starting from brahmA upto a blade of grass? ALavandhAr asks if the one who placed the divine feet is the lord or the one whose head was trampled is the lord? vishNu dharmam mAngaLyasthavam “s*angais surANAm …*” (Let that hari who placed his feet over the dhEvathAs, humans et al, be with me to bring all auspiciousness to me) .
+- *nigIrya punarudhgirathi* – \[spitting out again\] during intermediary deluges.
+- *thvadhanya: ka:* – Who else is the wholesome protector other than you?
+- *kEna vaisha paravAn ithi SakyaSanka:* – Is there still doubt that there is some other person who is lording over? As said in “*sandhigdhE kalu nyAya: pravarthathE*” (Only in doubtful matters, one can try to apply logic to clarify the doubt) – there is no question of doubting some one else to be supreme. One is the creator, other is the created; one is the lord, other is servant; one is Sriya:pathi (lord of SrImahAlakshmi), other is umApathi (lord of pArvathi); one is puNdarIkAksha (lotus-eyed), other is virUpAksha (with unusual (three) eyes); one is garudavAhanan (who rides garuda), other is vrushabhvAhanan (who rides a bull); one is sinner (rudhra with kapAla attached to his hand), other is purifier (vishNu who relieved rudhra from his sin); one is purushOththama (supreme purusha – lord), other is purusha (jIvAthmA); one (rudhra) beholds the lotus feet on his head, other (vishNu) being the owner of those lotus feet ; one is worshipped by nithyasUris (eternally free souls), other is worshipped by vEthALas (ghosts); in this manner when there is so much difference between rudhra and vishNu like darkness and light respectively, and since rudhra is one among us jIvAthmAs, there is no question of doubting him to be the supreme; same rule applies to brahmA also and thus he too cannot be considered as the supreme.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 14** – ALavandhAr concludes (the series of these five pAsurams) explaining the supremacy of bhagavAn through logic and reasoning which are favourable to pramANam (SAsthram, authentic scriptures).
+
+*kasyOdharE haravirinchimukha: prapancha:  
+kO rakshadhImamajanishta cha kasya nAbhE: \|  
+krAnthvA nigIrya punarudhgirathi thvadhanya:  
+ka: kEna vaisha paravAnidhi SakyaSanka: \|\|*
+
+In whose stomach Siva, brahmA et al and the world were subdued? Who is protecting this world? From whose navel (this world) was created? Who else other than you measured, swallowed and spat out this world again? Can there even be a doubt on the lordship of this world?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 14**–
+
+श्री आळवन्दार स्वामीजी यहाँ (इन पांच पासूरों की श्रृंखला के निष्कर्ष स्वरूप) भगवान की सर्वोच्चता की व्याख्या करते है, जो ऐसे न्याय-संगत तर्क और बुद्धि विवेक पर आधारित है, जो प्रमाणों (अर्थात शास्त्र, प्रामाणिक शास्त्र) के अनुकूल हैं।
+
+*कस्योदरे हरविरिञ्चमुख- प्रपंच-  
+को रक्षतीममजनिष्ट च कस्य नाभे- ।*
+
+*क्रान्त्वा निगीर्य पुनरद्गिरति त्वदन्य-  
+क- केन वैष परवानिति शक्यशङ्क- ॥*
+
+किसके उदर में शिव, ब्रह्मा आदि और संसार वशीभूत थे? इस दुनिया की रक्षा कौन कर रहा है? किसकी नाभिकमल से (यह संसार) उत्पन्न हुआ? आपके अलावा और किस ने इस दुनिया को नाप कर, निगल कर, फिर से उगल दिया? क्या इस संसार की प्रभुता पर तनिक भी संदेह हो सकता है?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् १४** – आळवन्दार् ऎम्बॆरुमाऩिऩ् परत्वत्तै सास्त्रत्तुक्कु अऩुगूलमाऩ न्यायत्तिऩ् मूलमाग निरूबित्तु, (इन्द ऐन्दु पासुरङ्गळिऩ् तॊडरै) मुडिक्किऱार्।
+
+*कस्योदरे हरविरिञ्जिमुग: प्रबञ्ज:?  
+को रक्षदीमम् अजऩिष्टस कस्य नाबे:?\|  
+क्रान्द्वा निगीर्य पुनरुत्किरदि त्वदन्य:  
+क:? केन वैष परवानिदि शक्यशङ्ग: \|\|*
+
+यारुडैय वयिऱ्ऱिल् रुत्रऩ्, प्रह्मा मुदलियवर्गळुम् इव्वुलगमुम् अडङ्गियदु? यार् इन्द उलगत्तैक् काप्पवऩ्? यारुडैय तिरुनाबियिलिरुन्दु इव्वुलगम् पडैक्कप्पट्टदु? उऩ्ऩैत् तविर वेऱु याराल् इव्वुलगम् अळक्कप्पट्टु, विऴुङ्गप्पट्टु मीण्डुम् वॆळिये उमिऴप्पट्टदु? इव्वुलगत्तिऩ् तलैवऩ् यार् ऎऩ्बदिल् सन्देहम् इरुक्क मुडियुमा?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोकम्* *14*** – भगवद्परत्ववन्नु (विवरिसुव ई ऐदु श्लोकगळ रूपदल्लिरुव) विवरणॆयन्नु निगमिसि आळवंदार् प्रमाणाभिमतवागिरुव (शास्त्रक्कॆ अनुगुणवागिरुव) तर्क हागु अनुमानदिंद भगवद्परत्ववन्नु विवरिसुतिद्दारॆ.
+
+***कस्योदरे*  *हरविरिञ्चिमुखः*  *प्रपञ्चः**  * *को*  *रक्षतीममजनिष्ट*  *च*  *कस्य*  *नाभेः* *।  * *क्रान्त्वा*  *निगीर्य*  *पुनरुद्गिरति*  *त्वदन्यः**  * *कः*  *केन*  *वैष*  *परवानिति*  *शक्यशङ्कः* *॥***  
+यार उदरदल्लि(होट्टॆयल्लि) शिव ब्रह्मादिगळु इद्दरो? यारु ई जगत्तन्नु रक्षिसुत्तिरुवनो? यार नाभियिंद (ई ) लोकद शृष्टियायितो ? नीनल्लदॆ बेरॆयवरारु ई विश्ववन्नु व्यापिसि, नुंगि उगुळिदनु ? निन्न ई लोकस्वामित्वदल्लि शंकॆयू साधवॆ ?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 14 –**भगवानुडि आधिपत्य लक्षणान्नि प्रमाणमुल (शास्त्रमु, प्रामाणिकमैन ग्रंथालु) आधारमुतो तर्कमु मरियु तार्किकमुगा आळवंदार्लु विवरिंचि मुगिस्तुन्नारु (ऐदु पासुरमुल शृंखल).
+
+कस्योदरे हरविरिंचमुखः प्रपंचः  
+को रक्षतीममजनिष्ठ च कस्य नाभेः  
+क्रांत्वा निगीर्य पुनरुद्गिरति त्वदन्यः  
+कः केन वैष परवानिति शक्यशंकः ॥
+
+समस्त लोकमुलु, ब्रह्म, शिवुडु मॊदलैनवाळ्लु ऎवरि उदरमुलो इमिडि उन्नारु? ऎवरु ई लोकालकु रक्षणनिस्तुन्नारु? ऎवरि नाभि नुंडि ई लोकमुलु सृष्टिंचबड्डायि? नीवु काक इंकॆवरु ई सृष्टिनि कॊलिचि, म्रिंगि मरला उम्मगलरु? ई समस्त लोकमुलपै नी आधिपत्यमुपै ऒक अणुवु मात्रमु कूडा संदेहमु उंडवच्चा?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -805,6 +1842,151 @@ He is greater than the greatest because he has an exalted "satva" nature ("param
 One can know the greatness of the Lord by reading the scriptures, which are authoritative because they are Satva in tenor. The greatness can be known also from the precepts of the knowers of the Truth ("prakhyata daiva paramartha vidam mataischa). Vyasa, Parasara, Valmiki, Yajnavalkya and Sanaka, are all knowers of the Truth. One's attention is invited to sloka 17 of Mukunda Mala. Kulasekhara Alwar says ".....Hear my fellowmen, to this remedy for the illness of birth and death, given out by ascetics like Yajnavalkya, who are adepts in Yoga. Within You, there is a Supreme Light, the immortal and immeasurable Krishna. That is the supreme medicine. Take it always. That will confer on you absolute bliss". It is to this Alavandar makes a references ("daiva vidam").
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+In the “*nAvEkshasE*” SlOkam \[10\], the kAraNathva (bhagavAn being the cause of everything) which is explained in vEdhAntha sUthram 1.2 “*janmAdhi asya yatha:”*(brahmam is the one from whom creation etc occurs) is highlighted. In the “*svAbhAvika*” SlOkam \[11\], the principles \[importance of bhagavAn’s qualities\] explained in guNopasamhAra section \[section which deals with experiencing bhagavAn with all his auspicious qualities\] of vEdhAntha sUthra are highlighted. In the “*ka: SrIS Sriya:*” SlOkam \[12\], the principles explained in the 3rd chapter of vEdhAntha sUthra are highlighted and in “*vEdhApahAra*” SlOkam \[13\], the principles explained in upabrumhaNam (ithihAsas and purANas) are highlighted. In the “*kasyOdharE*” SlOkam \[14\], supremacy established by logical reasoning which follows the line of SAsthram is explained. Now, in this SlOkam, while this is clearly established through authentic texts, as said in SrI bhagavath gIthA 16.20 “*AsurIm yOnimApannA:*” (being born as asura), thinking “alas! these demoniac people are missing out on him!”, feels sorrow for the loss of such people. Alternative explanation – Let this distinguished lord be not seen by demoniac people as said in thiruvAimozhi 1.3.4 “*yArumOr nilaimaiyan ena aRivariya emperumAn*” (emperumAn is such that he cannot be perceived by \[envious\] people as “He is of such qualities”).
+
+*thvAm SeelarUpacharithai: paramaprakrushta*  
+*sathvEna sAthvikathayA prabalaiScha SAsthra: \|*  
+*prakhyAthadhaivaparamArthavidhAm mathaiScha*  
+*naivAsuraprakruthaya: prabhavanthi bOdhdhum \|\|*
+
+**Word by word meaning**
+
+thvAm – you (who is superior to all)  
+Seela rUpa charithai: – with your Seela guNam (the quality of simplicity), form (which is glorified by the vEdham) and (divine) activities  
+parama prakrushta sathvEna – your abode/wealth which is filled with pure goodness  
+sAthvikatathayA prabalaiScha SAsthrai: – SAsthrams which are strong/firm because of their nature of goodness  
+prakhyA thadhaiva paramArtha vidhAm – of those who know in truth about the renowned lord  
+mathai: cha – their opinions/principles  
+Asura prakruthaya: – demoniac people  
+bOdhdhumEva – to know  
+na prabhavanthi – are incapable
+
+**Simple Translation**
+
+\[Alas!\] The demoniac people are incapable to know you (who is superior to all) who is known through
+
+- your Seela guNam (the quality of simplicity), form (which is glorified by the vEdham) and (divine) activities,
+- your abode/wealth which is filled with pure goodness,
+- SAsthrams which are strong/firm because of their nature of goodness and
+- through the opinions of those who know in truth about the renowned lord.
+
+**vyAkyAnam (Commentary)**
+
+- *thvAm* – You who is superior to all, and apt \[lord\] for this jIvAthmA.
+- *Seela* – As said in “*Seelam hi nAma mahathO mandhais saha nIrandhrENa samSlEsha:*” (Seelam means, a great person mixing freely with an inferior person). The nature \[of lord\] that is explained in “*nAvEkshasE*” SlOkam. That is, though he is sarvAdhika (greater than all), considering the loss and gain of the jIvAthmAs as his own, taking up their uplifting on himself as said in chAndhOgya upanishath 6.2.3 “*bahu syAm*” (Let me become many).
+- *rUpa* – The form which is described as “*ka: puNdarIka nayana:*“. chAndhOgya upanishath 1.7 “*hiraNyaSmaSrur hiraNyakESa ApraNakAth sarva Eva suvarNa: \| thasya yathA kapyAsam puNdarIkamEvam akshiNI \|\|*” (bhagavAn having gold-like shining moustache, gold-like shining hair and limbs; his eyes resemble a lotus blossomed by the sun); nArAyaNa sUktham 11 “*neela thOyadha madhyasthA vidhyullEkEva bhAsvarA*” (Shining like a lightning in the middle of a cloud); mahAbhAratham SAnthi parvam 206.60 “*na bhUtha sangha samsthAnO dhEhO’sya paramAthmana:*” (The divine body of paramAthmA is not made of the five elements (earth, water, fire, air and ether)); varAha purANam 14.41 “*na thasya prAkruthA mUrthir mAmsamajjAsthi sambhavA*” (He does not have a body which is connected to material nature, which is made of flesh, bone marrow, bone etc) and so on.
+- *charithai:* – and by the divine activities which are beyond human capability as highlighted in “*krAnthvA nigIrya punarudhgirathi*” and “*vEdhApahAra guru pAthaka*“.
+- *parama prakrushta sathvEna* – and by his abode which is made of pure goodness as said in “*parama sathva samASraya: ka:*“. rig ashtakam 5.6.24.12 “*kshayanthamasya rajasa: parAkE*” (in paramapadham (spiritual realm) which is beyond the mUla prakruthi (primordial matter) which has rajO guNam (passion) etc); purusha sUktham uththara anuvAkam 2 “*thamasa: parasthAth*” (beyond the primordial matter); SrI pAncharAthram “*svasththAdhArakam sathvam miSrasthvAth vilakshaNam*” (pure goodness which sustains others, and which is different from goodness which is mixed with passion and ignorance) and so on.
+- *sAthvikathayA prabalaiScha SAsthrai:* – by the portion of vEdham which gives good advice to sAthvika (virtuous) people. By strong/firm SAsthrams as indicated by brahmA in the mode of goodness in SrI mAthsya purANam 53.63 starting with “*agnE: Sivasya mAhAthmyam …*” (when in the mode of ignorance, agni, Siva are glorified) and highlighting “*sAthvikEshvatha kalpEshu mAhAthmyamadhikam harE:*” (when in the mode of goodness, vishNu is glorified).
+- *prakhyAthadhaiva paramArtha vidhAm mathaiScha* – By the principles of the knowers of the renowned lord \[great personalities such as parASara bhagavAn, manu, vEdha vyAsa, SrI Saunaka, Apasthamba, vAlmIki and so on\]. SrIman nArAyaNan is well established as the supreme lord in srushti vAkhyam (the sacred hymns relating to creation), nArAyaNa anuvAkam (sUktham), subAlOpanishath, antharyAmi brAhmaNam etc.
+
+Such lord …
+
+- *thvAm Asura prakruthaya:* – those with cruel activities, about your highness who is superior to all.
+- *bOdhdhumEva na prabhavanthi* – They are not capable of knowing you. SrI bhagavath gIthA 16.20 “*AsurIm yOnimApannA:*” (being born as asura) and so on.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 15** – In this SlOkam, while this is clearly established through authentic texts, as said in SrI bhagavath gIthA 16.20 “*AsurIm yOnimApannA:*” (being born as asura), thinking “Alas! These demoniac people are missing out on him!”, ALavandhAr feels sorrow for the loss of such people. Alternative explanation – Let this distinguished lord be not seen by demoniac people as said in thiruvAimozhi 1.3.4 “*yArumOr nilaimaiyan ena aRivariya emperumAn*” (emperumAn is such that he cannot be perceived by \[envious\] people as “He is of such qualities”).
+
+*thvAm SeelarUpacharithai: paramaprakrushta  
+sathvEna sAthvikathayA prabalaiScha SAsthrai: \|  
+prakhyAthadhaivaparamArthavidhAm mathaiScha  
+naivAsuraprakruthaya: prabhavanthi bOdhdhum \|\|*
+
+\[Alas!\] The demoniac people are incapable of knowing you (who is superior to all) who is known through
+
+- your Seela guNam (the quality of simplicity), form (which is glorified by the vEdham) and (divine) activities,
+- your abode/wealth which is filled with pure goodness,
+- SAsthrams which are strong/firm because of their nature of goodness and
+- through the opinions of those who know the truth about you.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 15**–
+
+इस श्लोक में जो बताया गया है, जबकि वह स्पष्ट रूप से प्रामाणिक ग्रंथों के माध्यम से भी स्थापित किया गया है, जैसा कि श्री भगवत गीता 16.20 में कहा गया है “आसुरीं योनिमापन्ना” (असुर के रूप में जन्म लेना), यह सोचते हुए कि “हाय! ये आसुरी लोग आपको जानने का सुअवसर खो रहे हैं!” श्रीआळवन्दार स्वामीजी को ऐसे लोगों कि क्षति का दुख होता है। वैकल्पिक व्याख्या – इन विशिष्ट भगवान को आसुरी लोगों द्वारा नहीं देखा जाना चाहिए जैसा कि तिरुवाइमोळि 1.3.4 में कहा गया है “यारुमोर निलैमैयन् एन अरिवरीय एम्पेरुमान”, अर्थात भगवान ऐसे है कि उन्हें \[ईर्ष्यालु\] लोग नहीं समझ सकते क्योन्की उनके “ऐसे गुण है”)।
+
+*त्वां शीलरूपचरितै- परमप्रकृष्ट-  
+सत्वेन सात्विकतया प्रबलैश शास्त्रै- ।*
+
+*प्रख्यातदैवपरमार्थविदां मतैश्च*  
+*नैवासुरप्रकृतय- प्रभवन्ति बोध्दुम् ॥*
+
+\[शोक!\] आसुरी लोग, आपको जानने में असमर्थ हैं (अर्थात भगवान को, जो सर्वश्रेष्ठ है), जिनके विषय में हम इस प्रकार से जानते है-
+
+• आपका शील गुण (सरलता का गुण), रूप (जिसे वेद द्वारा महिमामंडित किया जाता है) और (दिव्य) गतिविधियाँ,
+
+• आपका निवास/ संपत्ति जो शुद्ध सत्व से परिपूर्ण है,
+
+• शास्त्र जो अपनी अच्छाई की प्रकृति के कारण दृढ़ हैं और
+
+• उन लोगों की सम्मति के माध्यम से जो आपके विषय में सच्चाई जानते हैं।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् १५** – इदिल्, सास्त्रत्तिऩ् मूलम् नऩ्ऱाग निरूबिक्कप्पट्टालुम्, श्री पगवत् कीदै १६.२०इल् “आसुरीम् योऩिमाबऩ्ऩा:” (असुरप् पिऱवियिल् पिऱन्दु) ऎऩ्ऱु सॊऩ्ऩबडि, “ऐयो! इप्पडिप्पट्ट असुर कुणम् उडैयवर्गळ् ऎम्बॆरुमाऩै इऴक्किऱार्गळे” ऎऩ्ऱु अवर्गळ् इऴवुक्कु आळवन्दार् वरुन्दुगिऱार्। अल्लदु – आळवन्दार्, इप्पडिप्पट्ट पॆरुमैयैयुडैय ऎम्बॆरुमाऩै असुरत्तऩ्मैयुडैयवर्गळ् पार्क्कक्कूडादु ऎऩ्ऱु तिरुवाय्मॊऴि १.३.४इल् “यारुमोर् निलैमैयऩ् ऎऩ अऱिवरिय ऎम्बॆरुमाऩ्” (अवऩिडत्तिल् विरोदम् पाराट्टुबवर्गळाल् “इवऩ् इऩ्ऩ तऩ्मैयै उडैयवऩ्” ऎऩ्ऱु पुरिन्दु कॊळ्ळ मुडियादवऩ्) आऴ्वार् अरुळिच्चॆय्द क्रमत्तिल् अरुळिच्चॆय्गिऱार्।
+
+*त्वाम् शील रूब सरिदै: परम प्रक्रुष्ट  
+सत्वेन सात्त्विगदया प्रबलैश्स शास्त्रै: \|  
+प्रक्याददैव परमार्त्त विदाम् मदैश्स  
+नैवासुर प्रक्रुदय: प्रबवन्दि पोत्तुम् \|\|*
+
+\[ऐयो!\] ऎल्लोरैयुम् विड उयर्न्दवऩाऩ उऩ्ऩै असुरर्गळ् अऱिन्दु कॊळ्ळ मुडियादु। उऩ्ऩै अऱिन्दु कॊळ्ळुम् वगैगळ्:
+
+- उऩ्ऩुडैय सील (ऎळिमै) कुणम्, वेदत्तिल् कॊण्डाडप्पट्ट रूबङ्गळ् मऱ्ऱुम् तिव्यमाऩ लीलैगळ्
+- सुत्त सत्वत्ताल् निऱैन्दिरुक्कुम् उऩ्ऩुडैय परमबदम्
+- तऩ्ऩिडम् इरुक्कुम् नऩ्मैयिऩाल् तिडमाग इरुक्कुम् सास्त्रम्
+- उऩ्ऩैप् पऱ्ऱिय उण्मैयै अऱिन्दवर्गळिऩ् अबिप्रायत्तिऩ् मूलम्
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक**-15 –*** ई श्लोकदल्लि ***“**आसुरीम्*  *योनिमापन्नाः**”*** ऎंदु हेळिदंतॆ, सुदृडवागि शास्त्र प्रमाणसिध्दवादरु, “अय्यो! ई आसुर स्वभाववन्नुळ्ळवरु अवनन्नु कळॆदुकॊळ्ळुत्तिद्दारॆ !” ऎंदु आळवांदार् इंतवर नष्ठवन्नु कंडु दुःखिसिसुतिदरॆ. अथव इन्निंदु निर्वाह- इंतः विलक्षणन भगवंतनु “यारुमोर् निलैमैय ऎन अऱिवरिय ऎम्पॆरुमान्” \[तिरुवाय्मोऴि 1.3.4: (मात्सर्ययुक्तरिंद) इंतः गुणान्वितनॆंदु अरियलागदंतवनु, ऎम्पॆरुमान्\] ऎंदु हेळिदंतॆ इंतः विलक्षणनान भगवंतनु आसुर प्रकृतिगळिंद काणदिरलि  
+***त्वाम्*  *शीलरूपचरितैः*  *परमप्रकृष्ट**  * *सत्वेन*  *सात्विकतया*  *प्रबलैश्च*  *शास्त्रैः* *।  * *प्रख्यातदैवपरमार्थविदाम्*  *मतैश्च**  * *नैवासुरप्रकृतयः*  *प्रभवन्ति*  *बोद्धुम्* *॥***  
+(अय्यो !) (सर्व श्रेष्टने!) निन्नन्नु आसुर स्वभाववुळ्ळवरु ई रीतियल्लि
+
+- निन्न शील गुणवन्नु(सौशील्य गुण) ,(वेदगळिंद श्लाघिसल्पट्ट निन्न) रूपवन्नु हागु दिव्यचेष्टितगळिंद,
+- निन्न सत्वमयवाद लोक/ ऐश्वर्यगळिंद,
+- सुदृडवाद सात्विक शास्त्रगळिंद,
+- निन्नन्नु तत्त्वतः (यथार्थवागि) तिळिदवर अभिप्रायगळिंदलू
+- तिळियल्पडुवनॆंदु अरियलु समर्थरल्ल.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 15 –** ई श्लोकमुलो, प्रामाणिक ग्रंथाल द्वारा इदि स्पष्ठंगा स्थापिंचबडिंदि, श्री भगवद्गीत 16.20 लो चॆप्पिनट्टुगा “आसुरीं योनिमापन्नाः” (असुरुनिगा जन्मिंचि), अय्यो! ई असुर प्रवृत्ति गल जनुलु निन्नु तॆलुसुकोलेक दिगजारुतुन्नारे अनि आळवंदार्लु चिंतिस्तुन्नारु. मरो विवरण – विशिष्टत गल भगवानुडिनि, ई असुर प्रवृत्ति जनुलु चूडकूडदु अनि तिरुवाय्मॊळि 1.3.4 “यारुमोर् निलैमैयन् ऎन अऱिवरिय ऎंबॆरुमान्” (असूयकल जनुलु भगवानुडु” इंतटि विशिष्ट गुणमुलु कलवारु” अनि तॆलुसुकोलेरु) अनि चॆप्पबडिंदि.
+
+त्वां शीलरूपचरितैः परमप्रकृष्ट  
+सत्त्वेन सात्त्विकतया प्रबलैश्च शास्त्रैः।  
+प्रख्यातदैव परमार्थविदां मतैश्च  
+नैवासुरप्रकृतयः प्रभवंति बोद्धुं॥    
+
+\[अय्यो!\]क्रिंद विषयमुल द्वारा निन्नु तॆलुसुकुने वीलु उन्ननु, असुर प्रवृत्ति गल मनुषुलु अत्युन्नतुडवैन निन्नु ग्रहिंचलेरु.
+
+- नी शील गुणमु (सरळ स्वभावमु), स्वरूपमु (वेदमु चेत स्तुतिंपबडिन) मरियु दिव्य लीललु,
+- शुद्द सत्त्वमुतो निंडि उन्न नी निलयमु/ऐश्वर्यमु,
+- शास्त्रमुलु वाटि सत्त्व गुणमु कारणमुगा बलंगा / दृढंगा उन्नायि.
+- नी गुरिंचि सत्यमु नॆरिगिन वारि अभिप्रायमुलु/आलोचनल द्वारा.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 त्वां शीलरूपचरितैः परमप्रकृष्टसत्त्वेन सात्त्विकतया प्रबलैश्च शास्त्रैः ।  
@@ -877,6 +2059,112 @@ Because of His Maya, the Lord is not perceived by all, except by those who have 
 
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+As said in SrI bhagavath gIthA 9.13 “*mahAthmanas thu mAm …*” (but the great souls who are pure, know me and worship me without placing their mind in anything else), those good souls who attain you are able to see you; and ALavandhAr thinks that those good souls attaining him as said in thiruvAimozhi 1.3.4 “*yArumOr nilaimaiyan ena aRiveLiya emperumAn*” (emperumAn is such that he can be perceived by \[devoted\] people as “He is of such qualities”) and considers it \[them knowing/attaining emperumAn\] as his (ALavandhAr‘s) own benefit.
+
+*ullangitha thrividha SImasamAdhiSAyi*  
+*sambhAvanam thava paribradimasvabhAvam \|*  
+*mAyAbalEna bhavathA’pi nigUhyamAnam*  
+*paSyanthi kEchidhaniSam thvadhananyabhAvA: \|\|*
+
+**Word by word meaning**
+
+ullangitha – crossed over (beyond)  
+thrividha SIma – having three types of measurements (kAla (time), dhESa (place) and vasthu (entity))  
+*(ullangitha) sama athiSAyi sambhAvanam* – (crossed over (beyond) ) having doubt of “if there is anyone equal or higher?”  
+thava paribradima svabhAvam – your prabhuthva (lordship)  
+mAyA balEna – by amazing ability  
+bhavathA nigUhyamAnam api – even when concealed by you  
+thvath ananya bhAvA: – those who think about you exclusively  
+kEchith – some great souls  
+aniSam – all times  
+paSyanthi – are seeing
+
+**Simple Translation**
+
+Those (few) great souls who think about you exclusively are seeing your prabhuthva (lordship) which is beyond having three types of measurements (kAla (time), dhESa (place) and vasthu (entity)) and is beyond any doubt of “if there is anyone equal or higher?”, even when your such lordship was concealed by you by your amazing ability.
+
+**vyAkyAnam (Commentary)**
+
+- *ullangitha* – Your lordship which is without the three types of limits and is beyond doubt of anything equal or greater. By being vibhu (all pervading), there is no limit by place/space; by being nithyam (eternal), there is no limit by time; by being the prakAri (substratum) of everything and due to no other entity being able to sustain in separation from you, there is no limit by entity; there is none who is equal to him or greater than him present.
+- *mAyA balEna* – concealing with the strength of prakruthi (material nature) which hides bhagavAn‘s svarUpam; his having amazing abilities which make the divine form of bhagavAn look like material forms.
+- *bhavathApi nigUhyamAnam* – you who is said as in nAnmugan thiruvanthAdhi 60 “*AL pArththuzhi tharuvAy*” (searches for devotees); even when you concealed your greatness as said in SrI rAmAyaNam yudhdha kANdam 120.11 “*AthmAnam mAnusham manyE*” (SrI rAma – I consider myself as a human), SrIvishNu purANam 5.3.12 “*aham vO bAndhavO jAtha:*” (krishNa – I consider myself as your (cowherds) relative).
+- *paSyanthi kEchidhaniSam thvath ananyabhAvA:* – Those great souls who are sath prakruthi (good people) will see you as you are at all times.
+- *thvath ananyabhAvA:* -Those who don’t have thoughts about anything but you; those who don’t know any means other than you; also said as those who know nothing other than you as the target of their knowledge.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 16** – ALavandhAr thinks about noble souls reaching ermperumAn due to emperumAn’s simplicity and considers it \[their knowing/attaining emperumAn\] as his (ALavandhAr‘s) own benefit.
+
+*ullangitha thrividha sImasamAdhiSAyi  
+sambhAvanam thava paribradimasvabhAvam \|  
+mAyAbalEna bhavathA’pi nigUhyamAnam  
+paSyanthi kEchidhaniSam thvadhananyabhAvA: \|\|*
+
+Those (few) great souls who think about you exclusively are seeing your prabhuthva (lordship) which is beyond the three types of limitations (kAla (time), dhESa (place) and vasthu (entity)) and is beyond any doubt of “Isthere anyone equal or higher then you?”, even when your such lordship was concealed by you by your amazing ability.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 16**–
+
+श्रीआळवन्दार स्वामीजी महान आत्माओं द्वारा भगवान तक पहुँचने के बारे में विचार करते हैं जो कि भगवान की सादगी के कारण ही संभव है और इसे \[उनके द्वारा भगवान को जानने/प्राप्त करने\] वह (श्रीआळवन्दार स्वामीजी) अपना लाभ मानते हैं।
+
+*उल्लङ्घित त्रिविध सीमसमातिशायी  
+संभावनं तव परिब्रढिमस्वभावं ।*
+
+*मायाबलेन भवता’पी निगुह्यमानं  
+पश्यन्ती केचिदनिशं त्वदनन्यभावा- ॥*
+
+वे (कुछ) महान आत्माएं, जो विशेष रूप से सिर्फ आपके विषय में ही विचार करते हुए आपके प्रभुत्व को देखते हैं, जो तीन प्रकार की सीमाओं (काल (समय), देश (स्थान) और वस्तु (इकाई)) से परे है और “क्या कोई आपके बराबर या उच्चतर है?” इस प्रकार के संदेह से भी परे है। वह भी तब जब आपके ऐसे स्वामित्व/ आधिपत्य को आपने अपनी अद्भुत क्षमता से छुपाया हुआ है।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् १६** –ऎम्बॆरुमाऩिऩ् ऎळिमैयिऩाल् अवऩै अडैयुम् उयर्न्द आत्माक्कळैप् पऱ्ऱि ऎण्णिय आळवन्दार्, अवर्गळुक्कुक् किडैत्त पेऱु तऩक्कुक् किडैत्तदाग निऩैक्किऱार्।
+
+*उल्लङ्गिद त्रिविद सीमसमादिशायि  
+सम्बावनम् तव परिप्रडिम स्वबावम् \|  
+मायाबलेन पवदा’पि निगूह्यमानम्  
+पश्यन्दि केसिदनिशम् त्वदनन्य पावा: \|\|*
+
+उऩ्ऩुडैय स्वामित्वत्तै नी उऩ्ऩुडैय आच्चर्य सक्तियिऩाल् मऱैत्तुक् कॊण्डालुम्, उऩ्ऩैये निऩैत्तुक् कॊण्डिरुक्कुम्, मिगवुम् उयर्न्द आत्माक्कळ् काल, तेस, वस्तुक्कळुक्कु अप्पाऱ्पट्ट उऩ्ऩुडैय स्वामित्वत्तै उणर्न्दु, “ऎम्बॆरुमाऩुक्कु सममागवो अवऩैविड उयर्न्दवरागवो ऎवरेऩुम् उण्डो?” ऎऩ्ऱु सन्देहम् कॊळ्ळामल् इरुप्पार्गळ्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक**-16*** – आळवंदार् ऎम्पॆरुमानिन सौलभ्यवन्नु कंडु अवनन्नु हॊंदुव महानरबग्गॆ चिंतिसि (अवरु ऎम्पॆरुमानन्नु सेरुवुदन्ने) अदन्नॆ तम्म प्रयोजनवॆंदु भाविसुत्तिद्दारॆ.  
+***उल्लङ्गित*  *त्रिविद*  *सीमसमादिशायि**  * *सम्भावनम्*  *तव*  *परिब्रडिमस्वभावम्* *।  * *मायाबलेन*  *भवता**ऽ**पि*  *निगूह्यमानम्**  * *पश्यन्ति*  *केचिदनिशम्*  *त्वदनन्यभावाः* *॥***
+
+त्रिविधपरिच्छेदरहितवाद (कालदिंद, देशदिंद हागु वस्तुविंद) हागु निस्संदेहवागि “निनगॆ समरागलि अधिकरागलि इल्लदिरुवंतह प्रभुत्ववु, निन्न आश्चर्य शक्तियिंद मरैयिसल्पट्टद्दागिदरू कॆलवु महानरु निन्नन्ने एकचित्तरागि नोडुतिद्दारॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 16 –** भगवान् यॊक्क सौशील्य गुणमु कारणंगा परमपदानिकि चेरुकुन्न उत्तम जीवात्मल गुरिंचि तलुचुचू आळवंदार्लु तनकदि (आ जीवात्मलु परमपदमु चेरुट) लाभमु अनि भाविंचुचुन्नारु. 
+
+उल्लंगित त्रिविध सीमसमातिशायि  
+संभावनं तव परिब्रढिमस्वभावं ।   
+मायाबलेन भवताऽपि निगूह्यमानं  
+पश्यंति केचि दनिशं त्वदनन्यभावाः॥
+
+नीवु तप्पा वेरॆवरिनि तलचनि आ गॊप्प आत्मलु काल, देश, वस्तुवुल परिमितुलकु अतीतमैन नी स्वामित्वमुनु गुरिंचे तलचुचू, “नीकु समानमैन वारु, लेदा नी कंटे गॊप्पवारु ऎवरैना उन्नारा?” अन्नटुवंटि संदेहालकु मिंचि, नी अद्भुतमैन सामर्ध्यंतो नी स्वामित्वमु दाचिनप्पुडु कूडा नी स्वामित्वमुपै मात्रमे दृष्थि उंचुतारु.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 उल्लङ्घितत्रिविधसीमसमातिशायिसंभावनं तव परिब्रढिमस्वभावम् ।  
@@ -932,6 +2220,116 @@ The cosmic egg (sphere) consisting of the cosmic worlds, with all their inner co
 The process of creation has to be understood, for one to get a clear understanding of this. In Skanda II of chapter 5 of the Srimad Bhagavatham, there is a detailed exposition of creation. After the dissolution, the Supreme Person Vasudeva alone remains. He being desirous of manifesting as the many, takes up Kala (Time), Karma (efficiencies of work) and Svabhava (nature) that approached Him, without any effort on His part. Associated with Him, Time became capable of disturbing the equilibrium of the gunas, Nature of evolving into categories and efficiencies of work enabled the emergence of Mahat-tattva. From the Mahat-tattva came egoity (ahankara) which transformed into the three gunas, Rajas, Tamas and Sattva. From these were evolved space, sound, wind, prana, fire, water, earth, mind etc. The categories required for creation were evolved, but remained separate. The Lord activized them and made them into the macrocosmic and microcosmic types. The combination of these categories produced the cosmic shell in the causal waters. The Lord entered into the shell as the Jiva. Breaking the shell from inside, He came out as the Universal Form. Parts of His body below the waist became the seven inferior worlds and parts of His body above the waist became the seven superior worlds. The 14 worlds therefore came out of the Universal Form. The various parts of the Form became wind, smell, Sun, Moon etc. Thus the Universal Form (Virat) comprises all the elements with the Supreme Lord transcending all the manifestations. Brahma emerged from the navel of the Lord and directed by the Lord, created the worlds. The Lord manifests as the universe of a million forms by assuming the Gunas, though the Lord Himself is not subject to the gunas. The primary descent (or manifestation) of the Lord is the Viratpurusha and all things distinguishable from Him are His vibhutis, divine powers and attributes.
 
 The above detailed explanation has been summarized by Alavandar in Sloka 17. It may be recalled that we had explained how the Virat encompasses earth, water etc. The Vishnu Purana, while dealing with Sarga (creation) {Section II} says "in that cosmic egg sprang mountains and islands, oceans, light, deities, asuras and human beings. And, that egg was environed ten times successively with water, fire, air, ether and bhutadi....." This is what Alavandar is referring to as "dasottarani avaranani".
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+Here ALavandhAr explains the variety of entities which are controlled by bhagavAn and which are required to be the target of his sarvESvarathva (lordship over everything) which was explained previously.
+
+*yadhaNdam aNdAnthara gOcharam cha yath*  
+*dhaSOththarANyAvaraNAni yAni cha \|*  
+*guNA: pradhAnam purusha: param padham*  
+*parAthparam brahma cha thE vibhUthaya: \|\|*
+
+**Word by word meaning**
+
+yath aNdam – that brahmANdam \[the 14 layered oval shaped universe under the control of brahmA\]  
+aNdAnthara gOcharam cha yath – whatever is inside the aNdam  
+dhaSa uththarANi AvaraNAni cha – those \[seven\] AvaraNas (enclosures) \[which cover the aNdam\] each of which is 10 times bigger in size than the previous one (all of these)  
+guNA: – qualities viz sathva (goodness), rajas (passion) and thamas (ignorance)  
+pradhAnam – and [prakruthi (matter)](http://ponnadi.blogspot.in/2013/03/thathva-thrayam-achith-what-is-matter.html)  
+purusha: – and the collection of jIvAthmAs (sentient entities)  
+param padham – and SrIvaikuNtam (spiritual realm)  
+parAth param – the collection of nithyasUris who are greater than mukthAthmAs (who are greater than dhEvathAs starting with brahmA et al)  
+brahma cha – dhivya mangaLa vigraham (divine auspicious form)  
+thE vibhUthaya; – are your bodies/forms
+
+**Simple Translation**
+
+That brahmANdam \[the 14 layered oval shaped universe under the control of brahmA\], whatever is inside the aNdam, those \[seven\] AvaraNas (enclosures) \[which cover the aNdam\] each of which is 10 times bigger in size than the previous one and all of these, qualities viz sathva (goodness), rajas (passion) and thamas (ignorance), and prakruthi (matter), and the collection of jIvAthmAs (sentient entities), and SrIvaikuNtam (spiritual realm), and the collection of nithyasUris who are greater than mukthAthmAs (who are greater than dhEvathAs starting with brahmA et al), and the divine auspicious form(s) are all your bodies/forms.
+
+**vyAkyAnam (Commentary)**
+
+- *yadhaNdam* – As each aNdam having 14 layers, and the countless such aNdams as said in SrIvishNu purANam 2.7.27 “*aNdAnAnthu sahasrANAm*” (thousands of aNdams).
+- *aNdAnthara gOcharancha yath* – the collection of entities such as the lord of the aNda \[brahmA\], indhra, the protectors of the directions, kings, plants, animals etc, which reside in the aNdam.
+- *dhaSOththarANi …* – Further the \[seven\] different enclosures, where each of them in the form of water, fire, wind, ether, bhUthAdhi (layer of ahankAra), mahAn (the great element), and prakruthi (matter), and where each of them is greater than the previous one by a factor of 10, in the order in which they have been mentioned.
+- *guNA:* – the three qualities viz sathva, rajas and thamas which are the cause for bondage, as the matter binds a chEthana (soul) through the three qualities.
+- *pradhAnam* – the changeless region \[mUla prakruthi – primordial matter\]. The reason for separately identifying guNams and the matter which has those guNams, is to establish that the sAnkhya philosophy which says that the qualities are the cause for creation, is avaidhika (unacceptable as per vEdham).
+- *purusha:* – Collection of badhdhAthmAs (bound souls); Since “*andAnthara gOcharam*” already explains the bound souls in vyashti state \[variegated creation by brahmA\], this explains the bound souls in samashti state \[collection of AthmAs during initial creation directly by bhagavAn\].
+- *param padham* – parama padham (SrIvaikuNtam) which has abundance of bliss \[unlike this materialistic realm where joy is mixed with sorrow\]; muNdaka upanishath 2.2.10 “*hiraNmayE parE lOkE … jyOthishAm jyOthis thadhyadhAthmavidhOvidhu:*” (that world which is made of abundance of gold, … the brightest among the brightness is known by paramAthma gyAnis (those who know paramAthmA)); thaiththirIya brAhmaNam 2.8.9.6 “*paramE vyOman*” (in the highest (spiritual) sky); thaiththirIya AraNyakam 1.2 “*sOSnuthE sarvAn kAmAn saha brahmaNA vipaSchithA*” (jIvAthmA enjoys all the auspicious qualities of bhagavAn, along with him); purusha sUktham 13 “*thripAdhasyAmrutham dhivi*” (parama padham has 3 quarters of his wealth \[and material realm has 1 quarter of his wealth\]); purusha sUktham 1.18 “… *yathra pUrvE sAdhyAs santhi dhEvA:*” (Those dhEvas in parama padham know that abode as a great one); mahAbhAratham AraNya parvam 136.18 and 136.23 “*athyarkAnaladhIptham thath sthAnam vishNOr mahAthmana: \| svayaiva prabhayA rAjan! dhushprEksham dhEvadhAnavai: \|\| thathra gathvA punarnEmam lOkamAyAnthi bhAratha \|\|*” (The abode of vishNu the great, is brighter than the brightness of sun and fire. Oh king! Due to such brightness it can not be seen by dhEvathAs and asuras. Oh descendant of bharatha! One who reaches that abode does not return to this material realm); in this manner, parama padham is explained.
+- *parAth param* – mukthas (liberated souls) are greater than brahmA et al; nithyas (eternally free souls) are greater than such mukthas.
+- *brahma cha* – The divine auspicious form which is indicated by the word “brahma”, which is abundant with pure goodness, abundant with radiance, being the abode of beauty, tenderness etc, being big and having the ability to make others big. SrIvishNu purANam 1.22.63 “*sa paras sarvaSakthInAm brahmaNas samanantharam \| mUrtham brahma …*” (bhagavAn is greater than the strength of all (his forms such as bound souls, liberated souls, divine form etc). The divine form of vishNu which is known as brahmam is a confidante of him. Oh most fortunate! hari is the antharyAmi of everything which is known as brahmam). chathu:SlOkI 4 “*SAnthAnantha mahavibhUthi paramam yadhbrahma rUpam harE:* *mUrtham brahma thathOpi thathpriyatharam rUpam yadhathydhbhutham* \| *yAnyanyAni yathAsukam viharathO rUpANi sarvANi thAni* *Ahu: svairanurUparUpavibhavair gAdOpagUdAnithE \|\|*” (hari’s svarUpam which is faultless, boundless, having the huge spiritual and material realm, which is great and is indicated by the word brahma; his divine auspicious forms are even more pleasing to himself, much more magnificent, and makes brahmam to be known as “with form”; his other forms which occur per his divine desire – it is said that all of these are embraced by your \[SrI mahAlakshm’s\] matching svarUpam (nature), rUpam (form) etc).
+- *thE vibhUthaya:* – Since the words vibhUthi and SarIra are synonyms, his wealth is subservient to him like a body to the soul. SrIvishNu purANam 1.22.31 “*vibhUthayO harErEthA jagathas srushtihEthava:*” (Progenitors like brahmA, dhaksha et al, time, and all creatures of the world are the body of hari who is the cause of this creation); SrIvishNu purANam 1.22.86 “*yAni mUrthAnyamUrthAni yAnyathrAnyathra vA kvachith \| santhi vai vasthujAthAni thAni sarvANi thadhvapu: \|\|*” (Whatever is with form or without form, the collection of all entities which are here, there and everywhere at any time, they are all bodies of that paramAthmA); SrIvishNu purANam 1.22.38 “… *thath sarvam vai harEsthanu:*” (Whatever is created, they are all bodies of hari) and so on. In this way, SAsthram popularly uses the word vibhUthi (wealth) and SarIram (body) as synonyms.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 17** – Here ALavandhAr explains the variety of entities which are controlled by bhagavAn and which are required to be the target of his sarvESvarathva (lordship over everything) which was explained previously.
+
+*yadhaNdam aNdAthara gOcharam cha yath  
+dhaSOththarANyAvaraNAni yAni cha \|  
+guNA: pradhAnam purusha: param padham  
+parAthparam brahma cha thE vibhUthaya: \|\|*
+
+\(1\) brahmANdam \[the 14 layered oval shaped universe under the control of brahmA\], (2) whatever is inside the aNdam, (3) those \[seven\] AvaraNas (enclosures) \[which cover the aNdam\] each of which is 10 times bigger in size than the previous one and all of these,(4) qualities viz sathva (goodness), rajas (passion) and thamas (ignorance), (5) mUla prakruthi (primordial matter), (6) the collection of jIvAthmAs (sentient entities), (7) SrIvaikuNtam (spiritual realm), (8) the collection of nithyasUris who are greater than mukthAthmAs (who are greater than dhEvathAs starting with brahmA et al), and (9) the divine auspicious form(s) are all your bodies/forms.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 17**–
+
+यहाँ श्रीआळवन्दार स्वामीजी विभिन्न प्रकार की संस्थाओं की व्याख्या करते हैं, जो भगवान द्वारा नियंत्रित होती हैं और जो उनके सर्वेश्वरत्व (सभी पर प्रभुत्व) को सिद्ध करता है, जिसे पहले समझाया गया है।
+
+*यदण्डं अण्डान्तर* *गोचरं च यत्  
+दशोत्तराण्यावरणानि यानि च ।*
+
+*गुणाः प्रधानं पुरुशः परं पदं  
+परात्परं ब्रह्म च ते विभूतयः॥*
+
+\(1\) ब्रह्माण्ड \[ब्रह्मा के नियंत्रण में 14 परतों वाला अंडाकार आकार का ब्रह्मांड\], (2) जो कुछ भी अंड के अंदर है, (3) वे \[सात\] आवरण (बाढ़ा) \[जो अंड को आच्छादित करते हैं\] जिनमें से प्रत्येक अपने पिछले के 10 गुना है और उन सभी की तुलना में आकार में बड़ा, (4) गुण जैसे सत्व (अच्छाई), रजस (राग) और तमस (अज्ञान), (5) मूल प्रकृति (प्राथमिक पदार्थ), (6) जीवात्माओं का संग्रह (चेतन संस्थाएं), (7) श्रीवैकुंठम (आध्यात्मिक क्षेत्र), (8) नित्यसूरियों का समूह जो मुक्तात्माओं से श्रेष्ठ हैं (जो ब्रह्मा और अन्य से शुरू होने वाले देवताओं से श्रेष्ठ हैं), और (9) दिव्य शुभ रूप हैं, ये सभी आपके शरीर/रूप है।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् १७** – इदिल् आळवन्दार् पगवाऩाले निर्वहिक्कप्पडुम्, मुऩ्बु विळक्कप्पट्ट अवऩुडैय सर्वेच्वरत्वत्तुक्कु उट्पट्ट पलविदमाऩ वस्तुक्कळै अरुळिच्चॆय्गिऱार्।
+
+*यदण्डम् अण्डान्दर कोसरम् स यत्  
+तशोत्तराण्यावरणानि यानि स \|  
+कुणा: प्रदानम् पुरुष: परम् पदम्  
+परात्परम् प्रह्म स ते विबूदय: \|\|*
+
+१\) प्रह्माविऩ् आळुगैक्कुट्पट्ट, १४ लोगङ्गळ् कॊण्ड प्रह्माण्डम्, २) अन्द अण्डत्तुक्कुळ् इरुक्कुम् वस्तुक्कळ्, ३) ऒव्वॊरु अण्डत्तै मूडिक्कॊण्डिरुक्कुम्, मुन्दैय आवरणत्तैप्पोले पत्तु मडङ्गु अळवुळ्ळ, सप्त आवरणङ्गळ्, ४) सत्वम्, रजस्, तमस् आगिय कुणङ्गळ् ५) मूल प्रक्रुदि ६) इव्वुलगिल् इरुक्कुम् पत्तात्माक्कळ् (कट्टुप्पट्ट आत्माक्कळ्), ७) श्रीवैगुण्डम् ८) (तेवदैगळैविड उयर्न्दवर्गळाऩ) मुक्तात्माक्कळैविड उयर्न्दवर्गळाऩ नित्यसूरिगळ् ९) उऩ्ऩुडैय तिय्व मङ्गळ विक्रहङ्गळ् आगिय ऎल्लाम् उऩक्कु सरीरङ्गळे।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक**-17*** – इल्लि आळवंदार् भगवदधीनदल्लिरुव हागु हिंदॆ हेळल्पट्ट तन्न सर्वेश्वरत्वक्कॆ पात्रवागिरुव वस्तु-वैचित्र्यवन्नु विवरिसुतिद्दारॆ.  
+***यदण्डम्*  *अण्डातर*  *गोचरम्*  *च*  *यत्**  * *दशोत्तराण्यावरणानि*  *यानि*  *च* *।  * *गुणाः*  *प्रदानम्*  *पुरुषः*  *परम्*  *पदम्**  * *परात्परम्*  *ब्रह्म*  *च*  *ते*  *विभूतयः* *॥***  
+(1) ब्रह्मन अधीनदल्लिरुव \[14 पदरगळन्नु हॊंदिरुव जगत्तु\] ब्रह्मांडवन्नु,(2)अंडदल्लिरुववु यावॊ अवन्नु,(3)\[अंडवन्नु अवर्तिसुव आ ऒंक्किंद ऒंदु हत्तष्ठु दॊड्डदागिरुव ऒंदॊंदु आवरणवन्नु हागु समग्रवाद सप्त आवरणगळन्नु(4)सत्व(ऒळ्ळॆयद्दु / श्रेयस्करवादद्दु) रजस्(आसॆ) हागु तमस्गळन्नु(अज्ञान)(5)मूल प्रकृतियन्नु(6) जीवत्मगळ समष्टियन्नु(गुंपु)(7) श्रीवैकुंठवन्नु (8) \[ब्रह्मादि देवतॆगळिंद उत्कृष्टराद\] मुक्तात्मगळिंदलू परराद नित्यसूरिगळ समष्टियन्नु हागु(9) दिव्य विग्रहवु(गळु) निन्न शरीरवु अथवा रूपगळु.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 17 –** भगवानुडि चेत नियंत्रिपबडे विविध रकाल तत्वाल गुरिंचि मुंदु विवरिंचिन विधमुगा अतनि सर्वेश्वरत्वमुन (समस्तमुनकु प्रभुत्वमु) कु अवसरमैनवि आळवंदार्लु इक्कड विवरिस्तुन्नारु.
+
+यदंडमंडातर गोचरंच यत्  
+दशोत्तराण्यावरणानि यानि च ।  
+गुणाः प्रधानं पुरुषः परं पदं  
+परात्परं ब्रह्म च ते विभूतयः॥
+
+(1)ब्रह्मांडमु \[ब्रह्म नियंत्रणलो अंडाकारमुलो उन्न 14 लोकमुलु\], (2) अंडमु लोपल उन्नवन्नी, (3) सप्त आवरणमुलु (ऒकटि कंटे ऒकटि 10 रॆट्लु पॆद्ददैनदि अयि अंडमुनु कम्मे ऒक पॊर लांटिदि), (4) सत्त्व , रजस्सु, तमस्सु लनबडे त्रिगुणमुलु (5) मूल प्रकृति (मूल तत्त्वमु) (6) अन्नि जीवात्मल समूहमु (चेतन तत्त्वमुलु) (7) श्री वैकुंठमु (नित्य विभूति) (8) मुक्तात्मल कंटे गॊप्पवारैन नित्यसूरुल समूहमु (वारे ब्रह्म नुंडि मॊदलु अंदरु देवतल कंटे उन्नतमैन वारु) (9) दिव्य मंगळ स्वरूपमु (स्वरूपमुलु) समस्थमू नी शरीरमुलु/रूपमुलु.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1050,6 +2448,130 @@ He is pure. There are two types of purity - physical and mental. One who does go
 Having listed out the above qualities, Alavandar concludes by stating that the Lord is a nectar ocean of all auspicious attributes ("samasta kalyanaguna amritodadhi").
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr previously spoke about the greatness of SaraNya (refuge – the lord) and in this pAsuram, to eliminate the thought of hesitation in us thinking “How can I approach such ubhaya vibhUthi nAtha (the lord of both worlds)?”, explains twelve qualities which are those who let the devotees engage in him. Alternatively – Previously bhagavAn‘s sarvESvarathvam (supremacy) is explained and now he speaks about his qualities which are apt to be spoken about.
+
+*vaSI vadhAnyO guNavAn rujuS Suchir*  
+*mrudhurdhayALur madhurassthiras sama: \|*  
+*kruthI kruthagyasthvamasi svabhAvathas*  
+*samasthakalyANaguNAmruthOdhdhi: \|\|*
+
+**Word by word meaning**
+
+vaSI – controlled (by his devotees)  
+vadhAnya: – generous (of presenting himself to his devotees)  
+guNavAn – having sauSeelya (excellence in disposition, presenting himself to everyone without discrimination)  
+ruju: – honest (in mind, words and actions)  
+Suchi: – having purity (to show his mercy unconditionally)  
+mrudhu: – one who cannot bear the separation from his devotees  
+dhayALu: – compassionate (cannot bear the sorrow of his devotees)  
+madhura: – sweet  
+sthira: – firm in protecting (his devotees)  
+sama: – being equal (for all who surrender unto him)  
+kruthI – engage in actions (of his devotees, considering them to be his own)  
+kruthagya: – grateful towards his devotees even for the smallest of their acts  
+thvam – you  
+svabhAvatha: – naturally  
+samastha kalyANa guNa amrutha udhadhi: asi – being a nectarean ocean of auspicious qualities
+
+**Simple Translation**
+
+You are naturally a nectarean ocean of auspicious qualities such as being controlled (by your devotees), being generous (of presenting himself to your devotees), having sauSeelya (excellence in disposition, presenting himself to everyone without discrimination), being honest (in mind, words and actions), having purity (to show his mercy unconditionally), unable to bear the separation from his devotees, compassionate (cannot bear the sorrow of his devotees), sweet, firm in protecting (your devotees), being equal (for all who surrender unto him), one who engages in actions (of his devotees, considering them to be his own) and grateful towards his devotees even for the smallest of their acts.
+
+**vyAkyAnam (Commentary)**
+
+- *vaSI* – Explains that bhagavAn will have full control of the previous explained supremacy. With this too, it is established that he is even more valuable, since he has supremacy and good qualities as well \[just having one of them is not so great\]. bruhadhAraNyaka upanishath 6.4.22 “*sarvasya vaSI sarvasyESAnas sarvasyAdhipathi:*” (One who controls everything; he is the lord of everything,; he is the ruler of all); sahasranAmam “*jagath vaSE varthathEdham*” (everything is under the control of krishNa). Alternatively – explains that those who are favourable towards his divine feet, he is under their control. SrI rAmAyaNam bAla kANdam 31.4 SrI rAma tells viSvAmithra “*imau sma muniSArdhUla! kinkarau sampasthithau \| AgyApaya yathEshtam vai SAsanam karavAva kim \|\|*” (Oh best among sages! We are near you to serve your highness. You can order us. What should we do?); mahAbhAratham krishNa tells yudhishtra “*AgyApaya mahAbAhO! brUhi yaththE vivakshitham \| karishyAmi hi thath sarvam yathvam vakshyaSi bhAratha \|\|*” (Oh mighty armed! You express what you desire! Order me. Oh dharmaputhra! Whatever you say, I will do that fully); mahAbhAratham “*svayamEva harir vavrE viprapAdhAvanEjanam*” (Hari himself washed the divine feet of the brAhmaNas \[who are dear to him\]); varadharAja sthavam 20 “*anyAdhInathvam …*” (While vEdhas speak about your independence, we see that you are dependent \[on your devotees\] …). If one thinks that his subservience towards his devotees is for others, that is not correct – purely out of his own independent will, he takes that upon himself since there is no one to control him.
+- *vadhAnya:* – What is the act of such ASritha pArathanthriya (one who is submissive towards his devotees)? He bestows himself and his properties to his devotees – that generosity is explained here. “*priyavAg thAnaSeelaScha vadhAnya: parikIrthitha:*” (One who speaks sweetly and is generous, is said as “*vadhAnya*“); yajur vEdham kAtakam 7.5.36 “*ya AthmadhA baladhA:*” (That paramapurusha (supreme lord) who gives himself and the mental strength to enjoy him); SrI rAmAyaNam ayOdhyA kANdam 16.27 “… *sa sarvANarthinO dhrushtvA samEthya prathinandhya cha \|\|*” (That SrI rAma, looking at those who came to accept alms from him, welcomed them, gave them joy and united with his friends); SrI bhagavath gIthA 7.18 “… *udhArAs sarva EvaithE gyAnIthvAthmaiva mE matham*” (All \[four\] of them are generous, but the gyAni is the one who sustains (me) – this is my principle); jithanthE sthOthram 1.5 “*na thE rUpam …*” (my forms etc are not for me but for my devotees).
+- *guNavAn* – His Seela guNam (quality of mixing with others freely) which he uses to retain those who move away from him thinking about their own inferior nature and bhagavAn‘s superior quality of bestowing himself and his properties. Since this section is dealing guNams (qualities), here “*guNavAn*” is not a common term indicating auspicious qualities as said in“*Seelam hi nAma mahathO mandhais saha nIrandhrENa samSlEsha:*” (Seelam means, a great person mixing freely with an inferior person), here it is talking about Seela guNam. Since it is said “*guNyatha: ithi guNa:*” (that which is likeable is called guNa), as guNa cannot be left out by the one who is experiencing \[bhagavAn\], here, guNa indicates Seela. This is like the word “*SAla*” which indicates a tree as well as a specific type of a tree. purusha sUktham “*ajAyamAna*: … ” (the unborn, assumes many births), Starting with SrI rAmAyaNam bAla kANdam 1.2 vAlmIkI asks “*kO nvasmin sAmparatham lOkE guNavAn kaScha vIryavAn …*” (Who is with guNam (qualities) in this world now? Who is very potent now?) and nAradha responds SrI rAmAyaNam bAla kANdam 1.8 “… *ikshvAku vamSa prabhavO rAmO nAma guNAkara:*” (That SrI rAma, the descendant of ikshvAku dynasty, has the best qualities). As said in SrI rAmAyaNam ayOdhyA kANdam 1.7 “*babhUva guNavaththara: \| sa hi dhEvairudhIrNasya …*” (Due to the prayers of dhEvas to have rAvaNa killed, the ancient vishNu appeared in this mortal world; Such Sri rAma is greater than his supreme state of vishNu, in qualities), the effect of Seela guNam is avathAram (incarnation).
+- *ruju:* – While appearing like this \[in this mortal world\], since different people have different tastes, he presents himself to elevate them as water is pushed up into higher plains. Arjava means being harmonious in his mind, thoughts and speech towards his devotees. sundhara bAhusthavam 30 “*yajjAthIyO yAdhruSO yathsvabhAva: … thajjAthIya: thAdhruSa: thath svabhAva:*” (Out of his vAthsalyam towards his devotees, sundhararAja unites with them based on their birth, activities, qualities etc); SrIvaikuNta sthavam 66 “*thadhvai thathAsthu kathamO’yamayO svabhAvaO yAvAn yathAvidhaguNO bhajathE bhavantham \| thAvAmsthathAvidhaguNas thadhInavruththi: samSlishyaSi thvamiha thEna samAnadharmA \|\|*” (Leave aside what was explained before. How amazing is his nature! (that is) In whichever nature, form, qualities etc., one worships you, you unite with him by presenting him yourself with such nature, qualities, actions which are submissive under him and with practices which are similar to his).
+- *Suchi:* – While helping others, instead of looking for some favour in return, you are so pure that you help them without any expectations. As said in manu smruthi 5.106 “… *yO’rthE Suchis sa hi Suchir na mrudhvAriSuchi: Suchi: \|\|*” (Among all aspects of purity, one who is pure \[unperturbed\] with wealth is considered to be pure; one who merely purifies himself by soil and water is not pure), here it also explains the purity of bhagavAn who elevates a nithya samsAri (eternally bound soul) into the level of nithyasUri (eternally liberated soul) simply due to the sambandham \[relationship between bhagavAn and AthmA\]. SrI rAmAyaNam uththara kANdam 82.9 agasthya muni says “*pAvanas sarvalOkAnam thvamEva raghunandhana*” (Oh raghunandhana \[SrI rAma\]! you are the one who purifies all the worlds). In karma kANdam – garuda purANam 219.6 to 219.9 “*bhakthirashtavidhA hyEshA yasmin mlEchchE’pi varthathE \| sa viprEndhrO muni: SrImAn sa yathis sa cha paNditha: \|\| mayA pUjyas sadhA chAlau madhbhaktha: SvapchO’pi ya: \| thasmai dhEyam thathO grAhyam sa cha pUjyO yathA hyaham \|\|*” (The mlEchcha \[one who is outside the varNASrama system\], who has these eight types of bhakthi, he is the top-most of brAhmaNa who meditates upon (bhagavAn); he is the one who has the wealth of kainkaryam; he is a renunciate; he is a scholar; though he is a chaNdALa, my devotee is always to worshipped along with me. One can give (knowledge to) him; and can accept (knowledge) from him; he is always venerable at par with me.
+- *mrudhu:* – Since he treats them like this while being together, it is understood that he cannot bear their (his devotees) separation. Since the context is about Athma guNam (qualities of his nature), this shows the tenderness in his heart. SrI rAmAyaNam sundhara kANdam 36.42 hanumAn tells sIthA “*naiva thamSAn na maSakAn …*” (Since Sri rAma’s mind is fixated on you, he does not even drive away the flies, ants, worms and snakes from his body); SrI rAmAyaNam sundhara kANdam 66.10 SrI rAma tells hanumAn “*na jIvEyam kshaNamapi …*” (I cannot even bear sIthA’s separation for a moment); SrI rAmAyaNam yudhdha kANdam 5.9 “*avagAhyArNavam svapsyE …*” (Oh lakshmaNa! let me dive deep into the ocean without you and sleep there, so I can cool down the scorching love \[of separation\]).
+- *dhayALu:* – dhayA means “Unable to bear the sorrow of his devotee’s sorrows” – *paradhu:ka asahatvam*. mahOpanishath “*sa EkAkI na ramEtha*” (nArAyaNa who was alone during deluge was not joyful); SrI rAmAyaNam ayOdhyA kANdam 2.42 “*vyasanEshu manushyANAm bhruSam bhavathi dhukkitha:*” (He feels the pain of the suffering of lowest of humans); if this is explained commonly, his mercy towards his devotees is incomprehensible. SrI bhagavath gIthA 7.17 “… *priyO hi gyAninO’thyartham aham sa cha mama priya: \|\|*” (Among these four, the gyAni who is always united with me and is exclusively devoted to me is the best. For such gyAni, I am very dear and he too is dear to me); SrI rAmAyaNAm sundhara kANdam 15.50 hanumAn says “*sthrI praNashtEthi kAruNyAth*” (out of compassion due to thinking “a woman was abducted” …); SrI rAmAyaNam sundhara kANdam 38.35 “*sa tham nipathitham*” (Sri rAma protected … the one \[kAkAsura\] who fell on the ground ….).
+- *madhura:* – emperumAn‘s sweetness is explained here – he is so sweet that even if he is merciless he cannot be given up. That is, being relishable for each entity in its own way. thaiththirIya upanishath “*rasOvai sa:*” (bhagavAn is embodiment of taste); thaiththirIya upanishath Anandhavalli 7 “*Esha hyEvAnandhayAthi*” (He only gives pleasure to jIvAthmA); thaiththirIya upanishath “*rasam hyEvAyam labdhvAnandhI bhavathi*” (this jIvAthmA reaches paramAthmA who is embodiment of all tastes, and acquires joy) and so on.
+- *sthira:* – If some one shows little attachment towards such relish-able emperumAn, he remains the one who removes the fear of such devotees, even when his own confidantes become enemies. SrI rAmAyaNam yudhdha kANdam 18.3 “*na thyajEyam kathanchana*” (I will never abandon this vibhIshaNa who approached me with friendship); SrI rAmAyaNam yudhdha kANdam 18.33 “*abhayam sarva bhUthEbhya:*” (I will protect you from everyone); periyAzhwAr thirumozhi 4.9.2 “*en adiyAr adhu seyyAr …*” (emperumAn to pirAtti – my devotees would not engage in wrong-doings, even if they do, it is with good intent).
+- *sthira:* – He will remain unperturbed, even if his devotees engage in unfavourable acts.
+- *sama:* – Being equal to all those who surrender unto him in spite of the shortcomings in their gyAnam (knowledge), vruththa (actions) etc. SrI bhagavath gIthA 9.29 “*samOham sarva bhUthEshu*” (I am equally disposed towards all creatures); thiruvAimozhi 1.6.3 “*Idum eduppum ilAdhAn*” (bhagavAn’s quality of not rejecting any one due to their defects and not accepting any one due their qualities (i.e., being neutral towards every one)); thiruvAimozhi 1.6.5 “*koLgai koLAmai ilAdhAn*” (bhagavAn who does not accept some (seeing their good qualities) and reject others (seeing their bad qualities)).
+- *kruthI* – Would be ready to accept orders \[from his devotees\]; If some one surrenders unto as mentioned here, he would consider their duties/responsibilities as his own. When a devotee attains bhagavAn, bhagavAn will consider that as his own benefit. SrI rAmAyaNam bAla kANdam 1.85 “*abhishichya …*” (vibhIshaNa who was crowned by SrI rAma); SrI rAmAyaNam ayOdhyA kANdam 31.24 “… *thava chArtha: prakalpyathE*” (your desire will be fulfilled).
+- *kruthagya:* – In this manner, even after doing so many favours, he would always consider their simple favourable act as something very great. He will be ignorant their offences. sahasranAmam “*avigyAthA sahasrAmsu:*” (He is ignorant (about his devotees’ mistakes) and knowledgeable (about his devotees’ noble acts)). He will also be ignorant of his favours \[he will not consider them to be great\]. His nature is explained in mahAbhAratham udhyOga parvam 47.22 “… *ruNam pravruththamiva mE hrudhayAnnApasarpathi \|\|*” (dhraupathi called out to me saying “*gOvindha!*” from far and I am unable to shed that cry like a debt (which grew manifolds due to interest build up)). *kruthagya:* is also explained as emperumAn always feeling bad for not helping his devotees enough. SrI rAmAyaNam yudhdha kANdam 124.19 “*SirasA yAchatha:”* (SrI rAma says – bharatha, my dear brother, requested me with great anxiety, but I did not fulfill his request).
+- *thvamaSi* – In comparison to bhagavAn (the abode of the qualities) himself, the qualities don’t shine \[bhagavAn outshines his qualities\]; alternative explanation – the qualities too shine due to the contact with bhagavAn.
+- *svabhAvatha;* – These qualities are not imaginary/fabricated. Alternative explanation – they are natural and cannot be said as acquired subsequently.
+- *samastha kalyANa guNmaruthOdhadhi:* – All the qualities \[individually\] are auspicious, infinitely enjoyable and are like an ocean for those who pursue them. “*ishukshayAnnivarthanthE … mathikshayAnnivarthanthE na gOvindha guNakshayAth*” (Soldiers are returning due to lack of arrows and not because of having destroyed the earth and the sky; similarly people withdraw from glorifying gOvindha due to shortcomings in their knowledge and not because of having completed glorifying his qualities).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 18** – ALavandhAr previously spoke about the greatness of SaraNya (refuge – the lord) and in this pAsuram, to eliminate the thought of hesitation in us thinking “How can I approach such ubhaya vibhUthi nAtha (the lord of both worlds)?”, explains twelve qualities which are those which let the devotees engage in him. Alternatively – Previously bhagavAn‘s sarvESvarathvam (supremacy) is explained and now he speaks about his qualities which are apt to be spoken about.
+
+*vaSI vadhAnyO guNavAn rujuS Suchir  
+mrudhurdhayALur madhurassthiras sama: \|  
+kruthI kruthagyasthvamasi svabhAvathas  
+samasthakalyANaguNAmruthOdhdhi: \|\|*
+
+You are naturally a nectarean ocean of auspicious qualities such as (1) being controlled (by your devotees), (2) being generous (of presenting yourself to your devotees), (3) having sauSeelya (excellence in disposition,(4) presenting yourself to everyone without discrimination), (5) being honest (in mind, words and actions), (6) having purity (to show your mercy unconditionally), (7) being unable to bear the separation from your devotees, (8) being compassionate (cannot bear the sorrow of your devotees), (9) being sweet, firm in protecting (your devotees), (10) being equal (for all who surrender unto you), (11) being one who engages in actions (of your devotees, considering them to be your own) and (12) being grateful towards your devotees even for the smallest of their acts.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 18**–
+
+श्रीआळवन्दार स्वामीजी ने पहले “**शरण्य”** (शरण – भगवान) की महानता के बारे में बात की थी और इस श्लोक में, हममें जो झिझक है कि “मैं ऐसे उभय विभूति नाथ (दोनों दुनिया के स्वामी) तक कैसे पहुँच सकता हूं?”, उसको समाप्त करने के लिए भगवान के ऐसे बारह गुणों की व्याख्या करते है जो भक्तों को भगवान में लगाती हैं। वैकल्पिक रूप से – पहले भगवान के सर्वेश्वरत्वम (सर्वोच्चता) की व्याख्या की गई है और अब वे भगवान के उन गुणों के बारे में बोलते हैं जिनके बारे में बात करना उपयुक्त है।
+
+*वशी वदान्यो गुणवान् रुजुश्शुचिर्  
+मृदुर्दयालुर् मधुरस्थिरस् सम- ।*
+
+*कृती कृतज्ञस्त्वमसी स्वभावत-  
+समस्तकल्याणगुणामृतोदधि- ॥*
+
+आप स्वाभाविक रूप से शुभ गुणों के अमृत सागर हैं जैसे (1) नियंत्रित होना (अपने भक्तों द्वारा), (2) उदार होना (अपने आप को अपने भक्तों के सामने प्रस्तुत करना), (3) सौशील्य (स्वभाव में उत्कृष्टता), (4) स्वयं को बिना किसी भेदभाव के सभी के लिए प्रस्तुत करना, (5) ईमानदार होना (मन, वचन और कर्म में), (6) पवित्रता (निर्हेतुक अपनी दया प्रदान करना), (7) अपने भक्तों से वियोग को सहन करने में असमर्थ होना, (8) दयालु होना (अपने भक्तों का दुःख सहन नहीं कर सकना), (9) मधुर होना, रक्षा में दृढ़ होना (अपने भक्त की), (10) एक समान होना (उन सभी के लिए जो आपके प्रति समर्पण करते हैं), (11) कर्मों में संलग्न होना (अपने भक्तों के लिए, उन्हें अपना समझकर) और (12) अपने भक्तों के प्रति उनके छोटे से छोटे कृत्य के लिए भी आभारी होना।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् १८** – आळवन्दार् मुऩ्बु शरण्यऩाऩ (पुगल्) ऎम्बॆरुमाऩिऩ् पॆरुमैगळैप् पेसिऩार्। इदिल् “इप्पडिप्पट्ट उबय विबूदि नादऩै नाम् ऎप्पडि अणुगुवदु?” ऎऩ्ऱ तयक्कत्तैप् पोक्क, अवऩुडैय अडियार्गळ् ईडुबडुम् पऩ्ऩिरण्डु कुणङ्गळै अरुळिच्चॆय्गिऱार्। मुऩ्बु पगवाऩिऩ् सर्वेश्वरत्वत्तै अरुळिय आळवन्दार्, इप्पॊऴुदु अवऩुडैय पेसत्तगुन्द कुणङ्गळै अरुळिच्चॆय्गिऱार्।
+
+*वशी वदान्यो कुणवान् रुजुश् शुसिर्  
+म्रुदुर् तयाळुर् मदुरस् स्तिरस् सम: \|  
+क्रुदी क्रुदज्ञस्त्वमसि स्वबावदस्  
+समस्त कल्याण कुणाम्रुदोददि:\|\|*
+
+नी इयऱ्कैयागवे अमुदक् कडल् पोऩ्ऱ इऩिमैयाऩ कुणङ्गळै उडैयवऩ्। उऩ् कुणङ्गळावऩ १) उऩ् अडियार्गळुक्कु वसप्पट्टवऩ् २) उऩ्ऩुडैय अडियार्गळुक्कु उऩ्ऩैये तरुम् कुणत्तै उडैयवऩ् ३) ऎल्लोरिडमुम् कलन्दु पऴगुम् सौशील्यत्तै उडैयवऩ् ४) उळ्ळम् उरै सॆयल्गळिल् नेर्मै उडैयवऩ् ५) निर्हेदुगमाग क्रुबै पण्णुम् परिसुत्तियै उडैयवऩ् ६) अडियार्गळिऩ् पिरिवैत् ताङ्ग मुडियादवऩ् ७) अडियार्गळिऩ् तुयरैत् ताङ्ग मुडियाद करुणै उळ्ळम् कॊण्डवऩ् ८) इऩिमैयाऩवऩ् ९) अडियार्गळैक् काप्पदिल् उऱुदियाग इरुप्पवऩ् १०) उऩ्ऩिडम् सरणडैन्दवर्गळिडत्तिल् सममाग इरुप्पवऩ् ११) उऩ् अडियार्गळिऩ् सॆयल्गळै उऩ् सॆयल्गळाग निऩैत्तुच् चॆय्बवऩ् १२) अडियार्गळिऩ् सिऱु उदविगळुक्कुम् नऩ्ऱियुडऩ् इरुप्पवऩ्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक-18 –*** आळवंदार् हिंदॆ शरण्यन(गति- भगवान्) वैभवववन्नु हेळिदरु, हागु ई पासुरदल्लि, “इंतः उभय-विभूति-नाथन्नु हेगॆ आश्रयिसलि” ऎंब शंकॆयन्नु दूरमाडलु, भक्तर तन्नन्नु अनुभविसुवंतॆ माडुव 12 गुणगळन्नु विवरिसुत्तिद्दारॆ. अथवा हिंदॆ भगवंतन सर्वेश्वरत्ववु विवरिसल्पट्टितु, हागु ईग हेळलु प्राप्तवाद अवन गुणगळन्नु हेळुतिद्दारॆ.  
+***वशी वदान्यो गुणवान् ऋजुश् शुचिर्  
+मृदुर्दयाळुर् मधुरस् स्थिरस् समः ।  
+क्रुती क्रुतज्ञस्त्वमसि स्वभावतस्  
+समस्तकल्याणगुणामृतोददिः ॥***  
+नीनु स्वभावतःवे (1) (भक्तर) अधीनदल्लिरुववनु ,(2) (भक्तरिगॆ निन्नन्नु प्रकाशिसुवंतह) उदारनु ,(3) सौशील्यवन्नु उळ्ळवनु(उत्तम स्वभाववन्नु हॊंदिरुववनु) ,(4)याव तारतम्यवु इल्लदॆ ऎल्लरॊंदिगू पळगुवनु ,(5)(मनो-वाक्-कायगळल्लि) आर्जवदिंदिरुवनु ,(6)(निर्हेतुककरुणॆयन्नु- याव कारणविल्लदॆ तोरुव करुणॆयन्नु तोरुव ) शुद्धियन्नु उळ्ळवनु ,(7)भक्तर-विश्लेशवन्नु ताळलारदवनु ,(8)(भक्तर धुःखवन्नु ताळलारदंतह) दयॆयन्नु उळ्ळवनु ,(9)मधुरवागिरुवनु, (भक्तरन्नु रक्षिसुवुदरल्लि ) स्थिरवागिरुवनु(10)(निनल्लि शरणाद) ऎल्लरिगु समनागिरुववनु ,(11)\[भक्तरन्नु तन्नवरॆंदु भाविसुत्ता अवर\] कार्यगळल्लि प्रवर्तिसुववनु, (12)भक्तर चिक्क कार्यदिंदलू कृतज्ञतॆयन्नु तोरुववंतह कल्याण गुणगळ अमृत-सागरनु.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 18 –** मुनुपटि पाशुरमुलो शरण्यमु यॊक्क गॊप्पतनमु गुरिंचि विवरिंचारु, इप्पुडु ई पाशुरमुलो, “आ उभय विभूति नाथुन्नि (रॆंडु लोकमुल नाथुडु) ऎला चेरुकॊनगलनु”? अन्न संकोचमुलुमनलो नुंडि तॊलगिंचडानिकि, भगवान्तो तानु मुडिपडि उंडे 12 गुणमुल विवरण इव्वबडिंदि. अदी काकुंडा – मुनुपु भगवानुडि सर्वेश्वरत्वमु (आधिपत्यमु) विवरिंचबडिंदि, इप्पुडु कीर्तिंच दग्ग वारि महोन्नत गुणमुलनु तॆलुपुतुन्नारु.
+
+वशी वदान्यो गुणवान् ऋजुः शुचिः  
+मृदुर्दयालुर् मधुरस्थिरः समः।  
+कृती कृतज्ञस्त्वमसि स्वभावतः  
+समस्तकल्याणगुणा मृतोदधिः॥
+
+नीवु सहजमुगाने दिव्य मंगळ गुणमुल मकरंद सागरमु वंटि वाडवु. अवि एमनगा – 1. नियंत्रिंप बडेवाडु (तन भक्तुलचेत), 2. उदारत (भक्तुलपट्ल) कलिगि उंडुट 3. सौशील्यत, 4. विवक्षत लेकुंडा प्रति ऒक्करि पट्ल समानत प्रदर्शिंचुट, 5. निजायिती (बुद्दि, कर्मणा, वाचा) उंडुट, 6. परिशुद्दत 7. नी भक्तुल नुंडि विरहमुनु भरिंचकुंडुट, 8. करुणतो उंडुट (भक्तुल बाधनु सहिंचकुंडुट), 9. माधुर्यं, दृढमैन संरक्षण इच्चुवाडु, 10. समानत्वमु (शरणागतुल पट्ल), 11. कार्यमुललो पाल्गॊनुट (भक्तुल, वारु तन सॊंतमनि भाविंचि) 12. नी भक्तुल चेसिन चिन्न पनिकि कूडा कृतज्ञत चूपुट.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 वशी वदान्यो गुणवानृजुश्शुचिर्मृदुर्दयालुर्मधुरः स्थिरः समः ।  
@@ -1135,6 +2657,111 @@ In the previous sloka, it has been said that the auspicious qualities (attribute
 The Taitiriya Upanishad consists of three chapters - the Siksavalli, the Anandavalli and the Briguvalli. The chapters are divided into Aranyakas (lessons). Lesson 8 of Anandavalli says as follows "....This is an assessment of Bliss. Let it be supposed that there is a youth, in the prime of youth and that to him belongs the entire earth laden with all riches. We have in him one measure of human joy. One hundred such units of human joy, a sage full of revelation and free from all cravings will possess. One hundred units of such joy will make the joy of the highest gods. One hundred units of such joy is the joy of Indra, and one hundred units of joy of Indra is the joy of Brihaspati. One hundred units of such joy is the joy of Prajapati while one hundred units of such joy is the joy of Brahma. Thus, the bliss of the best man, Gandharvas, Pitrus, Ajanadevas, Karmadevas, Devas, Indra, Brihaspati, Prajapati and Brahma goes on increasing, with the joy of Brahma being billion million times of the joy of the best man. The Brihadaranyaka Upanishad also has a description of a similar hierarchy of bliss, leading to the bliss that is Brahman. Alavandar says that the Vedas, inspite of such hierarchical calculations are unable to find the limits of the Ananda of the Lord. Sri Yamuna states that when the Upanishads could not calculate in respect of even one attribute (Ananda) of the Lord, how can the Vedas compute the attributes in entirety ("tvad ekaika guna avadhipsaya)? 
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr says just like bhagavAn‘s auspicious qualities are countless, each quality in itself is boundless.
+
+*uparyuparyubjabhuvO’pi pUrushAn*  
+*prakalpya thE yE SathamithyanukramAth \|*  
+*giras thvadhEkaikaguNAvadhIpsayA*  
+*sadhA sthithA nOdhyamathO’thiSErathE \|\|*
+
+**Word by word meaning**
+
+abjabhuva: upari upari api – more and more for brahmAs  
+thE yE Satham ithi anukramAth – by reciting “*thE yE Satham*” (such hundred) repeatedly  
+pUrushAn prakalpya – imagining new brahmAs  
+thvath Ekaika guNa avadhi IpsayA – desiring to see the boundary of your each quality  
+sadhA sthithA: – always focussed on  
+gira: – vEdha vAkyams (sacred sounds/hymns)  
+udhyamatha: – crossing over the starting stage  
+na athiSErathE – have not moved forward
+
+**Simple Translation**
+
+By reciting “*thE yE Satham*” (such hundred) repeatedly for more and more brahmAs, vEdha vAkyams (sacred sounds/hymns) are always focussed on imagining new brahmAs, desiring to see the boundary of your each quality, have not moved forward crossing over the starting stage.
+
+**vyAkyAnam (Commentary)**
+
+- *abjabhuva: uparyupari thE yE SathamithyanukramAth pUrushAn prakalpya:* – Being born in the divine naval without separation, on top of brahmA who learned \[vEdham\] directly from him \[bhagavAn\], placing that brahmA at the level of a human being, in the manner of thaiththirIya upanishath Anandhavalli “*thE yE Satham*” (the bliss of such hundred persons together) starting with the bliss of such a human being and increasing the bliss to another brahmA, and repeating the same with many imaginary brahmAs of great potential \[by multiplying the bliss 100s of times at every step\].
+- *Ekaika guNAvadhIpsayA sadhA sthithA gira:* – The sacred texts which are always existing and desiring to see the boundary \[ultimate state\] of Anandha guNam (bliss). By saying “*Ekaika (Eka Eka)*” (only one), it implies bhagavAn‘s features like his youth etc which brings about bliss. “*sadhA sthithA gira:*” also indicates the nithyathva (eternal) and apaurushEyathva (author-less) nature of vEdham. Since “*gira:*” (sounds/hymns) is used instead of saying *vEdha akshara rASi* (collection of letters), as said in SrIvishNu purANam 1.5.63 “… *vEdha SabdhEbhya EvAthau …*” (brahmA named the creatures starting with dhEvathAs, their forms, and explanations for vaidhika activities \[by learning them\] from the words of vEdham), even laukIka Sabdhams (worldly words) are derived from vaidhika Sabdhams (scriptural texts) only.
+
+How did they \[hymns/texts\] see the qualities of bhagavAn?
+
+- *nOdhyamadhO’thiSErathE* – While they ventured into the qualities of bhagavAn, they could not move a step forward. thaiththirIya upanishath Anandhavalli 8 – Starting with “*saishAnandhasya mImAmsA bhavathi*” (the bliss of brahmam (bhagavAn) is analysed here) and goes up to “*sa EkO brahmaNa Anandha:*” (This is brahmA’s bliss). As said in thaiththirIya upanishath Anandhavalli 8 “*yuvA syAth*” (Let him be a youthful man \[as the texts are trying to analyse the bliss from the best possible starting point\]), the youthful nature is attributed to the svarUpa (true nature) and guNams (qualities); it can also indicate the thEjas (glow) acquired by the youthful nature. *adhyAyaka – gyAnam* (knowledge); *ASishta: – Sakthi* (power/capability); *dhradishta: – vIrya* (bravery); *balishta: – balam* (Strength); *thasyEyam – aiSvaryam* (wealth/opulence). SrIvaikuNta sthavam 51 “*thrayyudhyathA thava yuvathvamukhair guNaugai: …*” (vEdham tried to explore your bliss which was nourished by your countless qualities such as youth etc and measured it saying “thE yE Satham” (hundred times of that) and declared loudly “he cannot be comprehended by the mind and speech”). and so on.
+- *udhyamatha:* – started.
+- *nAthiSErathE* – \[but\] the ability to cross over is not present.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 19** – ALavandhAr says that just as bhagavAn‘s auspicious qualities are countless, each quality in itself is boundless.
+
+*uparyuparyubjabhuvO’pi pUrushAn  
+prakalpya thE yE SathamithyanukramAth \|  
+giras thvadhEkaikaguNAvadhIpsayA  
+sadhA sthithA nOdhyamathO’thiSErathE \|\|*
+
+By reciting “*thE yE Satham*” (such hundred) repeatedly for more and more brahmAs, vEdha vAkyams (sacred sounds/hymns) are always focussed on imagining new brahmAs, desiring to see the boundary of your each quality, and have not moved forward crossing over the starting stage.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 19**–
+
+श्रीआळवन्दार स्वामीजी कहते हैं कि जिस प्रकार भगवान के शुभ गुण असंख्य हैं, उसी प्रकार प्रत्येक गुण भी अपने आप में असीम है।
+
+*उपर्युपर्युब्जभुवो’पी पूरुषान्  
+प्रकलप्य ते ये शतमित्यनुक्रमा*त्* ।*
+
+*गिरस् त्वदेकैकगुणावधीप्सया  
+सदा स्थिता नोद्यमतो’तिशेरते ॥*
+
+अधिक से अधिक ब्रह्मा के लिए “ते ये शतं” (ऐसे सौ) का बार-बार पाठ करके, वेद वाक्य (पवित्र ध्वनियाँ / भजन) हमेशा नए ब्रह्मा की कल्पना करने पर केंद्रित होते हैं, जो आपके प्रत्येक गुण की सीमा को देखने की इच्छा रखते हैं, और जो अभी तक प्रारंभिक चरण से आगे नहीं बढ़े सके हैं।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् १९** – इदिल्, ऎप्पडि पगवाऩिऩ् तिरुक्कल्याण कुणङ्गळुक्कु ऎल्लै इल्लैयो अदेबोल ऒव्वॊरु कुणत्तुक्कुम् ऎल्लै इल्लै ऎऩ्गिऱार् आळवन्दार् ।
+
+*उबर्युबर्यप्ज पुवो’पि पूरुषान्  
+प्रगल्प्य ते ये शदमित्यनुक्रमात् \|  
+किरस् त्वदेगैग कुणावदीप्सया  
+सदा स्तिदा नोत्यमदो’तिशेरदे \|\|*
+
+वेद वाक्यङ्गळ् “तेये सदम्” (इदु पोऩ्ऱ नूऱु) ऎऩ्ऱु मीण्डुम् मीण्डुम् पुदिय प्रह्माक्कळै कऱ्पऩै सॆय्दु, उऩ्ऩुडैय ऒरु (आऩन्दम् ऎऩ्ऩुम्) कुणत्तिऩ् ऎल्लैयैक् काण मुयऩ्ऱु, सिऱिदळवुम् मुऩ्ऩेऱामल्, आरम्ब निलैयिलेये इरुक्किऩ्ऱऩ,
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक**-19-*** आळवंदार् हेगॆ भगवानिन कल्याण गुणगळु अनंतवो अदे रीतियल्लि प्रतियॊंदु गुणवु तन्नल्लॆ अपरिमितवागिदॆ.  
+***उपर्युपर्युब्जभुवो**£**पि*  *पूरुषान्**  * *प्रकल्प्य*  *ते*  *ये*  *शतमित्यनुक्रमात्* *।  * *गिरस्*  *त्वदेकैकगुणावधीप्सया**  * *सदा*  *स्थिता*  *नोद्यमतो**£**ति* *शेरते* *॥  *** निन्न प्रतियॊंदु गुणद मिति(सीमॆयन्नु) नोडलु इच्छिसुत्ता ऎंदू हॆच्चु ब्रह्मगळन्नु कल्पिसुत्ता अवरिगॆ “ते ये शतम्”(नूररष्टु) ऎंदु हेळुत्तलॆ इद्दरु वेदवाक्यगळु स्वल्पवु मुंदॆ सागलिल्ल.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 19 –**भगवानुडि कळ्याण गुणमुलु असंख्याकमैनट्ले वारि पत्रि गुणमु दानिकदे अनंतमैनदि अनि आळवंदार्लु विवरिस्तुन्नारु.
+
+उपर्युपर्यब्जभुवोऽपि पूरुषान्  
+प्रकल्प्य ते ये शतमित्यनुक्रमात्।  
+गिरस्त्वदेकैक गुणावदीप्सया    
+सदा स्थिता नोद्यमतोऽतिशेरते॥
+
+“ते ये शतं” (इटुवंटि नूरु) अनि ऎन्नो ऎन्नो ब्रह्मल कोसमु जपिंचडं,कॊत्त ब्रह्मलनु ऊहिंचुकोवडंपै वेद वाख्यमुलु दृष्थि पॆट्टि उंडगा, नी प्रति गुणमु यॊक्क सरिहद्दुनि परिशीलिंचालने आशतो, प्रारंभ दशनु कूडा इंका दाटि मुंदुकु वॆळ्ळलेदु.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपर्युपर्यब्जभुवोऽपि पूरुषान्प्रकल्प्य ते ये शतमित्यनुक्रमात् ।  
@@ -1197,6 +2824,122 @@ The underlying idea is that the Lord indulges in the repetitive process of creat
 In the previous sloka it has been stated that the divine attributes of the Lord are inestimable. It would then be pointless to say that while his attributes are numerous, there is no one to attain them. Alavandar therefore hastens to say in this sloka that there are many devotees who are available to take advantage of the immense wealth of the Lord.
 
 An alternate interpretation has also been given to this sloka. Creation, sustenance and dissolution of the universe and attainment of liberation are all a play for the mukta purushas, Brahma and others. The Vedic injunctions fall in line with the inclination of Your devotees. What this means is that Brahma and others have been entrusted the assignment of creation of the universe and other activities. It is because of the grace of the Lord they are able to discharge their duties with ease. They are making the sentient beings as devotees of the Lord. They are showing the path to liberation. All these have become a play for Brahma and others. If so, need one say separately about the capabilities of the Lord? 
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr now explains the greatness of the devotees who are the enjoyers of the previously explained qualities of bhagavAn. Alternative explanation – If there is so much greatness for those devotees who acquired such greatness from bhagavAn as said in brahma sUthram 1.1.20 “*asminnasya cha thadhyOgam SAsthi*” (Sruthi explains blissful togetherness of jIvAthmA with brahmam which is blissful), it is obvious that bhagavAn’s greatness cannot be measured.
+
+*thvadhASrithAnAm jagadhudhbhavasthithi*  
+*praNASasamsAravimOchanAdhaya: \|*  
+*bhavanthi leelA vidhayaScha vaidhikAs*  
+*thvadhIya gambhIra manOnusAriNa: \|\|*
+
+**Word by word meaning (1)**
+
+thvadhASrithAnAm – for your devotees (like brahmA et al)  
+jagath udhbhava sthithi praNASa samsAra vimOchana Adhaya: – creating the world, protecting, annihilating, helping to cross over the samsAra (material realm\|), etc  
+leelA bhavanthi – are like sports;  
+vaidhikA: vidhaya: cha – the rules of vEdham too  
+thvadhIya gambhIra manOnusAriNa: bhavanthi – follow the deep divine hearts of your devotees
+
+**Simple Translation (1)**
+
+For your devotees (like brahmA et al) creating the world, protecting, annihilating, helping to cross over the samsAra (material realm), etc., are like sports; the rules of vEdham too follow the deep divine hearts of your devotees.
+
+**Word by word meaning (2)**
+
+jagath udhbhava sthithi praNASa samsAra vimOchana Adhaya: – creating the world, protecting, annihilating, helping to cross over the samsAra, etc  
+leelA – (your) sports  
+thvath ASrithAnAm bhavanthi – exist for your devotees;  
+vaidhikA: vidhaya: cha – the rules of vEdham too  
+thvadhIya gambhIra manOnusAriNa: bhavanthi – follow your deep divine heart
+
+**Simple Translation (2)**
+
+Creating the world, protecting, annihilating, helping to cross over the samsAra, etc are your sports and they exist for your devotees only. The rules of vEdham too follows your deep divine heart
+
+**vyAkyAnam (Commentary)**
+
+- *thvadhASrithAnAm …* – brahmA, rudhra et al and the four mAnasa kumAras (sons) of brahmA viz sanaka et al and so on. If brahmA et al who acquired the skills of udhbhava (creation), sthithi (sustenance), praNASa (annihilation), samsAra vimOchanAdhaya: (lead others to liberation) etc., from you through your instructions and engage in in them, when those devotees who are exclusively existing for you are to do the same (creation etc), it will be for their sport. When the mukthAthmAs (liberated souls) enjoy with you, they make their gyAthis (relatives) appear in front of them, through their sankalpam (divine will). brahma sUthram 4.4.8 “*sankalpAdhEva thachruthE:*” (mukthAthmAs create with their will. Since Sruthi (vEdham) says so). chAndhOgya upanishath 8.2.1 “*sankalpAdhEvAsya pitharassamuththishtanthi*” (If the mukthAthmA desires to see his forefathers, those forefathers appear in front of him through his sankalpam (divine will)). They (liberated souls) do not engage in creation etc \[and only engage in serving bhagavAn in SrIvaikuNtam\], not because they are incapable but because they are not meant to do. “*Adhi*” (in the end of this part of the SlOkam – Adhaya:) indicates other aspects such as assuming multiple forms and controlling them etc. brahma sUthram 4.4.17 “*jagath vyApAra varjam*” (mukthAthmA’s wealth is \[exclusive engagement with brahmam only\] without any engagement in worldly creation etc; this is because creation etc., are attributed to brahmam only; also \[for mukthAthmA\] does not have the scope \[of such creation etc\]); brahma sUthram 4.4.21 “*bhOga mAthra sAmya lingAchcha*” (due to mukthAthmA being identified as the one having equality \[with bhagavAn\] in enjoying brahmam, there is no engagement in creation etc \[for mukthAthmA\]).
+- *jagadhudhbhavasthithi* *praNASasamsAravimOchanAdhaya: leelA thvadhASrithAnAm bhavanthi* – Alternative explanation – bhagavAn engages in creation etc based on the wishes of mumukshus (those devotees of bhagavAn who are desiring to be liberated). While bhagavAn’s nature is unsurpassed enjoyability, he is said as samsAra vimOchaka (one who liberates others from samsAram) due to the desires of his devotees. By “*Adhi*” (in the end of this part of the SlOkam – Adhaya:), his many incarnations for the aforementioned purpose, his assuming many forms during the divine rAsa krIdA (romantic sport) and so on.
+- *vidhayaScha vaidhikA:* – Independent vaidhika rules such as “*idham kuru\| idham mA kArshI: \|\|*” (Do this; Don’t do this).
+- *thvadhIya gambhIra manOnusAriNa:* – \[Such rules\] are following the deep hearts of those who are surrendered to you exclusively without any expectation. *gambhIrathva (*depth) for manas (mind/heart) is – instead of engaging in lowly wealth (worldly wealth) etc and being *ananya prayOjana* (exclusively pleasing bhagavAn only). SvEthASvathara upanishath 1.1 “*brahmavAdhinO vadhanthi*” (brahmavAdhis (knowers of brahmam/bhagavAn) are saying); thaiththirIya AraNyaka 1.9 “*sa hOvAcha vyAsa: pArASarya:*” (Spoken by sage parASara’s son, illustrious vyAsa); thaiththirIya upanishath SikshAvalli 11 “*atha yathi thE karma vichikithsA vA vruththa vichikithsA vA syAth \| yE thathra brAhmaNAs sammarSina: \| yukthA AyukthA: \| alUkshA dharmakAmA: syu: \| yathA thE thathra varthEran \| thathA thathra varthEthA: \|*” (If you get any doubts in karma (ritual activities) or AchAram (practices), you follow what is done by brAhmaNas who are experts in analysis, engaged in vEdha SAsthram, capable in all matters, devoid of kAma (lust) and krOdha (anger) and desirous of dharma (virtuous activities)). For those who are not fully engaged in bhagavath vishayam (matters related to bhagavAn) as defined in thiruvAimozhi 9.6.2 “*ninaithoRum sollum thoRum nenjidindhugum*” (every time I think about him, every time I speak/hear about him, my heart becomes broken), SAsthram ordains \[to engage them in him in a procedural manner\] as in bruhadhAraNyaka upanishath 6.6.6 “*nidhidhyASithavya:*” (\[bhagavAn\] should be meditated upon), bruhadhAraNyaka upanishath 6.4.21 “*vigyAya pragyAm kurvItha brAhmaNa:*” (Knowledgeable brAhmaNa should know about that paramAthmA through hearing and thinking and meditate upon him) and muNdaka upanishath 2.2.6 “*OmithyEva dhyAyathAthmAnam*” (Meditate upon paramAthmA, considering him as “Om”). Alternative explanation – Also explained as following your deep heart. vishNu dharmam 6.31 “*Sruthi: smruthir mamaivAgyA yasthAmullanghya varththathE \| AgyAchchEthI mam dhrOhI madhbhakthO’pi na vaishNava: \|\|*” (vEdham and smruthi are my orders. One who fails to follow such orders, is considered to have violated my orders; he is a traitor; even if he is my devotee, he is not a vaishNava).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 20** – ALavandhAr now explains the greatness of the devotees who are the enjoyers of the previously explained qualities of bhagavAn. Alternative explanation – If there is so much greatness for those devotees who acquired such greatness from bhagavAn as said in brahma sUthram 1.1.20 “*asminnasya cha thadhyOgam SAsthi*” (Sruthi explains blissful togetherness of jIvAthmA with brahmam which is blissful), it is obvious that bhagavAn’s greatness cannot be measured.
+
+*thvadhASrithAnAm jagadhudhbhavasthithi  
+praNASasamsAravimOchanAdhaya: \|  
+bhavanthi leelA vidhayaScha vaidhikAs  
+thvadhIya gambhIra manOnusAriNa: \|\|*
+
+For your devotees (like brahmA et al) creating the world, protecting, annihilating, helping to cross over the samsAra (material realm), etc., are like sports; the rules of vEdham too follow the deep divine hearts of your devotees.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 20**–
+
+श्रीआळवन्दार स्वामीजी अब उन भक्तों की महानता की व्याख्या करते हैं जो पहले बताए गए भगवान के गुणों के भोक्ता हैं। वैकल्पिक व्याख्या – यदि उन भक्तों के लिए इतनी महानता है जिन्होंने भगवान से इतनी महानता प्राप्त की है जैसा कि ब्रह्म सूत्र 1.1.20 में कहा गया है “अस्मिन्नस्य च तद्योगं शास्ति ” (श्रुति ब्रह्म के साथ जीवात्मा की आनंदमय एकता की व्याख्या करती है, जो आनंदमय है), यह स्पष्ट है कि भगवान की महानता को मापा नहीं जा सकता।
+
+*त्वदाश्रितानां जगदुद्भवस्थिति  
+प्रणाशसंसारविमोचनादया- ।*
+
+*भवन्ति लीला विदयश्च वैदिका-  
+त्वदीय गंभीर मनोनुसारिण- ॥*
+
+आपके भक्तों के लिए (जैसे ब्रह्मा आदि) संसार की रचना करना, रक्षा करना, संहार करना, संसार (भौतिक क्षेत्र) को पार करने में सहायता करना आदि, सभी आपके लिए क्रीड़ा के समान हैं; वेद के नियम भी आपके भक्तों के गहन दिव्य हृदयों का पालन करते हैं।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् २०** – आळवन्दार् मुऩ्बु अरुळिच्चॆय्द पगवत् कुणङ्गळै अऩुबविक्कुम् अडियार्गळिऩ् पॆरुमैयै अरुळिच्चॆय्गिऱार्। अल्लदु – प्रह्म सूत्रम् १.१.२०इल् “अस्मिन्नस्य स तत्योगम् शास्ति” (वेदम् जीवात्मा परमात्मावुडऩ् आऩन्दमागक् कूडियिरुक्कुम् आऩन्दत्तै विळक्कुगिऱदु) ऎऩ्ऱु सॊऩ्ऩबडि पगवाऩिडत्तिलिरुन्दु अडैन्द पॆरुमैयै उडैय अडियार्गळिऩ् पॆरुमैये मिगप् पॆरियदु ऎऩ्ऱाल्, अन्द पगवाऩिऩ् पॆरुमै अळविडमुडियाददु ऎऩ्बदु तॆळिवु ऎऩ्गिऱार्।
+
+*त्वदाश्रिदानाम् जगदुत्पव स्तिदि  
+प्रणाश संसार विमोसनादय: \|  
+पवन्दि लीला विदयश्स वैदिगा:  
+त्वदीय कम्बीर मनोनुसारिण: \|\|*
+
+प्रह्मा मुदलाऩ उऩ् अडियार्गळुक्कु इव्वुलगैप् पडैप्पदु, काप्पदु, अऴिप्पदु मऱ्ऱुम् इन्द संसारत्तै कडक्क उदवुवदु आगियवै ऎळिय विळैयाट्टाग इरुक्कुम्; वेदत्तिऩ् विदिगळुम्गूड उऩ्ऩुडैय अडियार्गळिऩ् आऴमाऩ नॆञ्जङ्गळैये तॊडरुम्।
+
+आदारम् –
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक- 20 –*** ईग आळवंदार् हिंदॆ हेळल्पट्ट भगवद्-गुण-रसिकराद भक्तर वैभवन्नु विवरिसुतिद्दारॆ, अथवा (इन्नोंदु निर्वाह) ***“अस्मिन्नस्य च तद्योगम् शास्ति”***(ब्रह्म सूत्रम् 1.1.20-जीवात्म परमात्मर अनंदमयवाद सायुज्यवन्नु श्रुति विवरिसुवुदु) ऎंदु हेळिदंतॆ भगवंतनिंद भक्तरु इंतह वैभवन्नु हॊंदिद्दारॆंदरॆ, भगवंतन वैभववु (परीक्षिसि) हेळलु साध्यवॆंदु स्पष्टवागिदॆ.  
+***त्वदाश्रितानाम् जगदुद्भवस्तिति  
+प्रणाशसंसारविमोचनादयः ।  
+भवन्ति लीला विदयश्च वैदिकास्  
+त्वदीय गंभीर मनोनुसारिणः ॥***  
+(ब्रह्मादिगळंतह) निन्न भक्तरिगॆ जगत् शृष्टि , रक्षणॆ , संहार , संसार तरणादिगळु क्रीडॆयंतिवॆ; वेदद नियमगळू सह निन्न भक्तर आळवाद दिव्य हृदयवन्ने अनुसरिसुवुदु.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 20 –** मुनुपु विवरिंचिन भगवत्गुणमुलनु आनंदिंचे नी भक्तुल गॊप्पतनमुनु इप्पुडु आळवंदार्लु विवरिस्तुन्नारु. मरॊक विवरण – ब्रह्म सूत्रमु 1.1.20 “अस्मिन्नस्य च तद्योगं शास्ति” (आनंदकरमैन ब्रह्मतो जीवात्म यॊक्क परमानंदकरमैन कलयिक अनि शृति यॊक्क विवरण) लो विवरिंचिनट्टुगा भगवत् गुणानुभवान्नि आनंदिंचे भक्तुलु अंत गॊप्पवारैनपुडु, मरि भगवानुनि यॊक्क गॊप्पतनान्नि इक कॊलवलेमनि स्पष्टंगा तॆलुस्तुंदि.
+
+त्वदाश्रितानां जगदुद्भवस्थिति  
+प्रणाश संसार विमोचनादयः।  
+भवंति लीला विधयश्च वैदिकाः  
+त्वदीय गंभीर मनोऽनुसारिणः
+
+नीवु शृष्ठि चेयुट, संरक्षिंचुट, नाशनमु चेयुट, संसार सागरमुनु दाटुटलो सहकरिंचुट मॊदलैनवि नी यॊक्क भक्तुलकु ऒक क्रीडवंटिदि; वेद वाक्कुलु कूडा लोतैन नी भक्तुल हृदयाविष्करणमे चेस्तायि.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1266,6 +3009,112 @@ Swamy Adidevananda’s Translation: Obeisance again and again to You who are bey
 In this sloka, Sri Yamuna offers obeisance to the Lord, after referring to the greatness of the Lord. The Lord is beyond the reach of speech and mind. The Lord is smaller than the smallest and bigger tha he biggest. The Lord Himself has said in the Gita (Chapter X) "......There is no limit to My divine manifestations...Every such ing as is glorious, brilliant and powerful, know that to be a partial manifestation of My glory." The Lord is therefore beyond the reach of speech and mind.
 
 It may appear, as a first reaction, that there is a contradiction between the first senten of the sloka which says that the Lord is beyond the reach of the speech and mind and the second sentence which says that the Lord the sole object of the mind and speech. There is really no contradiction, because in the second sentence what is referred is the "object" (ie) what is sought to be achieved. The glory of the Lord may be beyond description but if the bject is the attainment of the Lord it is possible because the Lord can do anything (He is infinitely powerful) including making us attain Him and He is: finitely merciful ("ananta maha vibhutaye, ananta dayaika sindhave"). The Lord himself has said in the Gita (Chapter IX) "Fix your mind on me, be devoted to Me, worship me and make obeisance to Me; thus linking yourself with me and entirely depending on me, you shall come to me..." Again in Chapter X it is said ".....!n order to shower My grace on them, I, dwelling in their heart, dispel the darkness born of ignorance, by the shining light of wisdom.....On those ever united through meditation with Me and worshipping Me with love, I confer that Yoga of wisdom, through which they come to Me..." In this connection, one may peruse sloka 19 of Mukunda Mala which also speaks about the immeasurable transcendence of the Lord. Says Kulasekhara Alwar "Once the Lord has been seen, this planet becomes a speck of dust, all the waters of the ocean become just a faint sigh, all space but a minute hole, gods like Brahma and Rudra insignificant manifestations and the denizens of the heavens become like small insects. Indeed, the magnificence of the Lord transcends all limitations...." In this sloka, Alavandar uses the words "Namo namo" in every line. This is to emphasise the depth of devotion he has for the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+Being won over by the previously explained bhagavAn‘s greatness came about from his true nature, his wealth/control which came about from his inseparable relationship with ubhaya vibhUthi (paramapadham (spiritual realm) and samsAram (material realm)), his simplicity which came about from his great qualities, ALavandhAr meditates upon the greatness of bhagavAn who is the refuge, as done by SvEtha dhvIpa vAsis (residents of SvEtha dhvIpam) in jithanthE sthOthram 1 “*jithanthE*” (Let him be victorious), as done by arjuna in SrI bhagavath gIthA “*nama: purasthAdhatha prushtathasthE*” (I bow down to you, in front of you and behind you) and as done by nammAzhwAr in thiruvAimozhi 1.3.4 “*yArum Or nilaimaiyan*” (anyone to know him that he in “such and such manner”). Also explained as – Having previously explained the nature of the goal, here the nature of the person who pursues that goal is explained. Another explanation – Having previously explained the nature of bhagavAn, the refuge, here he highlights the nature of SaraNAgathi (the process of surrender) which is going to be explained subsequently.
+
+*namO namO vAngmanasAthibhUmayE*  
+*namO namO vAngmanasaikabhUmayE \|*  
+*namO namO’nanthamahAvibhUthayE*  
+*namO namO’nanthadhayaikaSindhavaE \|\|*
+
+**Word by word meaning**
+
+vAng manasa athibhUmayE – to you who is beyond the reach of the speech and mind (of those who try to know you by their own efforts)  
+nama: nama: – namaskAram, namaskAram (salutations! salutations!);  
+vAng manasa Eka bhUmayE – to you who is within the reach of the speech and mind (of those who have known you, by your grace)  
+namO nama: – namaskAram (salutation);  
+anantha mahA vibhUthayE – to you who have boundless great wealth  
+namO nama: – namaskAram (salutation);  
+anantha dhayA Eka SindhavE – to you who is an ocean of mercy  
+namO nama: – namaskAram (salutation).
+
+**Simple Translation**
+
+My namaskAram, namaskAram (salutations! salutations!) to you who is beyond the reach of the speech and mind (of those who try to know you by their own efforts); my namaskAram (salutation) to you who is within the reach of the speech and mind (of those who have known you, by your grace); my namaskAram (salutation) to you who have boundless great wealth; my namaskAram (salutation) to you who is an ocean of mercy.
+
+**vyAkyAnam (Commentary)**
+
+- *vAngmanasAthibhUmayE namO nama:* – For you who is beyond the reach of the speech and mind of those who try to know about you through their own efforts, however greatly knowledgeable they are. thaiththirIya upanishath Anandhavalli 9.1 “*yathO vAchO nivarthanthE …*” (the words returned being unable to glorify bhagavAn‘s quality of bliss fully and even the mind cannot comprehend that); SrIvishNu purANam 1.9.59 “*yannAyam bhagavAn brahmA jAnAthi purushOththamam*” (That purushOththama who is not known to brahmA even). “*nama:*” indicates the true nature of AthmA, which is free from ahankAram. SrIvishNu purANam 6.7.11 “*anAthmani Athma budhdhiryA asvE svamithi yA mathi: \|*  
+  *avidhyAtharusambhUthibIjamEthath dhvividhA sthithtam \|\|” (*Considering that which is not AthmA (i.e., body) as AthmA and considering that which is not one’s property (i.e., AthmA and that which is owned by the AthmA which are fully owned by bhagavAn) as one’s own are the two seeds for this tree of samsAram (which is the cycle of birth and death based on one’s actions). Here ahankAram is considering the AthmA as body – dhEhAthma abhimAnam. mamakAram is considering oneself as the owner – sva svAthanthriyam). “*ahamapi na mama \| bhagavatha EvAhamasmi* *ithyEvam amamathAm yOjayathyathO nam ithi*” (nama: is said to be the bestower of the thinking “I am not for me; I am a servitor of bhagavAn”). mahAbhAratham SAnthi parvam13.4 “*dhvayaksharasthu bhavEnmruthyus thryaksharam brahmaNa: padham \|*” (two lettered word “*mama*” (mine) leads to material realm; three lettered word “*na mama*” (not mine) leads to eternal liberation) and so on. Since “*nama:*” is synonymous to SaraNAgathi, it also highlights that. Repetition of “*nama:*” is due to being captivated with its meaning. thaiththirIya AraNyaka 4 “*sakruththE agnE nama: \| dhvishthE nama: \| thristhE nama: \| chathusthE nama: \| panchakruthvasthE nama: \| dhaSakruthvasthE nama: \| SathakruthvasthE nama: \| AsahasrakruthvasthE nama: \| aparimithakruthvasthE nama: \|\|*” (Oh agni (presiding deity for fire)! I salute you once; twice; thrice; four times; five times; ten times; hundred times; upto thousand times; countless times).
+- *vAngmanasaika bhUmayE nama:* – For you who is within the reach the speech and mind of those who know you by your grace. SrI bhagavath gIthA 10.5 “*bhavanthi bhAvA bhUthAnAm maththa Eva pruthagvidhA:*” (The gyAnam etc of the creatures occur due to my sankalpam (divine will) only) and so on.
+- *anantha mahA vibhUthayE* – For you who is the lord of the two immeasurable vibhUthis (realms/wealth). You are beyond the reach of speech and mind because you are the lord of the immeasurable wealth.
+- *anantha dhayaika SindhavE* – For you who is an ocean of immeasurable mercy which makes you within the reach of speech and mind. You mercy’s infinite nature is such that you who is omnipotent, is understood/controlled by a cowherd girl as said in SrIvishNu purANam 5.6.14 “… *yadhi SaknOshi gachcha thvam …*” (yaSOdhA tied the mischievous krishNa into a mortar with a rope and angrily told him “Oh one with mischievous activities! if you are capable, free yourself and go now”).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 21** – ALavandhAr meditates upon the greatness of bhagavAn who is the refuge. Also explained as – Having previously explained the nature of the goal, here the nature of the person who pursues that goal is explained. Another explanation – Having previously explained the nature of bhagavAn, the refuge, here he highlights the nature of SaraNAgathi (the process of surrender) which is going to be explained subsequently.
+
+*namO namO vAngmanasAthibhUmayE  
+namO namO vAngmanasaikabhUmayE \|  
+namO namO’nanthamahAvibhUthayE  
+namO namO’nanthadhayaikaSindhavaE \|\|*
+
+My namaskAram, namaskAram (salutations! salutations!) to you who are beyond the reach of the speech and mind (of those who try to know you by their own efforts); my namaskAram to you who are within the reach of the speech and mind (of those who have known you, by your grace); my namaskAram to you who have boundless great wealth; my namaskAram to you who are an ocean of mercy.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 21** –
+
+श्री आळवन्दार् स्वामीजी, भगवान, जो कि हमारे शरण हैं, उनकी महानता का ध्यान करते हैं। जैसा की समझाया गया है – पहले लक्ष्य की प्रकृति की व्याख्या करने के बाद, यहां उस लक्ष्य का प्राप्त करने वाले व्यक्ति की प्रकृति को समझाया गया है। एक अन्य व्याख्या – पहले भगवान, जो हमारे शरण है, उनकी व्याख्या करने के बाद, यहां उन्होंने शरणागति (समर्पण की प्रक्रिया) की प्रकृति पर प्रकाश डाला, जिसे बाद में समझाया जाएगा।
+
+*नमो नमो वाङ्गमनसातिभूमये  
+नमो नमो वाङ्गमनसैकभूमये ।*
+
+*नमो नमो’नन्तमहाविभूतये  
+नमो नमो’नन्तदयैकसिंधवे ॥*
+
+मेरा नमस्कार! नमस्कार!, हे भगवान आपको,जो वाणी और मन की पहुंच से परे हैं (उन लोगों के लिए जो आपको अपने प्रयासों से जानने की कोशिश करते हैं); मैं आपको नमस्कार करता हूं जो वाणी और मन की पहुंच के भीतर हैं (उनके लिए जो आपकी कृपा से आपको जानते हैं,); मेरा नमस्कार आपको, जिनके पास अपार धन है; आपको मेरा नमस्कार, जो दया के सागर हैं।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् २१** –शरण्यऩाऩ ऎम्बॆरुमाऩिऩ् पॆरुमैगळै त्याऩिक्किऱार्। अल्लदु – मुऩ्बु उबेयत्तै (कुऱिक्कोळै) विळक्किऩार्, इङ्गे अदै अडैय विरुम्बुबवरिऩ् तऩ्मैयै विळक्कुगिऱार्। मऱ्ऱॊरु विळक्कम् – मुऩ्बु शरण्यऩाऩ पगवाऩिऩ् तऩ्मैयै विळक्किय आळवन्दार्, इङ्गे मेले विळक्कप्पडुम् सरणागदियिऩ् तऩ्मैयै वॆळियिडुगिऱार्।
+
+*नमो नमो वाङ्मनसादिबूमये  
+नमो नमो वाङ्मनसैग पूमये \|  
+नमो नमो’नन्द महा विबूदये  
+नमो नमो’नन्द तयैग सिन्दवे \|\|*
+
+तऩ् मुयऱ्सियाल् अऱिय मुयल्बवर्गळिऩ् वाक्कुक्कुम् मऩदुक्कुम् ऎट्टाद उऩक्कु ऎऩ्ऩुडैय नमस्कारङ्गळ्, ऎऩ्ऩुडैय नमस्कारङ्गळ्; उऩ्ऩुडैय करुणैयाल् उऩ्ऩै अऱिन्दवर्गळिऩ् वाक्कुक्कुम् मऩदुक्कुम् ऎट्टुबवऩाऩ उऩक्कु ऎऩ्ऩुडैय नमस्कारङ्गळ्, ऎऩ्ऩुडैय नमस्कारङ्गळ्; ऎल्लैयिल्लाद ऐच्वर्यत्तै उडैय उऩक्कु ऎऩ्ऩुडैय नमस्कारङ्गळ्, ऎऩ्ऩुडैय नमस्कारङ्गळ्; करुणैक्कडलाऩ उऩक्कु ऎऩ्ऩुडैय नमस्कारङ्गळ्, ऎऩ्ऩुडैय नमस्कारङ्गळ्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक- 21 –*** आळवंदार् शरण्यनाद भगवद्वैभववन्नु ध्यानिसुतिद्दारॆ. हीगल्लदॆ हिंदॆ प्राप्य स्वरूपवन्नु विवरिसिदरु, इल्लि अदन्नु अर्थिसुत्तिरुववन स्वरूप विवरिसल्पडुत्तिदॆ, हीगल्लदॆ हिंदॆ भगवद् स्वरूपवु विवरिसिदमेलॆ, इल्लि नंतर विवरिसल्पडुव शरणागतिय स्वरूपवन्नु तोरुतिद्दारॆ ऎंदु विवक्षित वागिदॆ.  
+***नमो नमो वाङ्ग्मनसातिभूमये  
+नमो नमो वाङ्ग्मनसैकभूमये ।  
+नमो नमोऽनन्तमहाविभूतये  
+नमो नमोऽनन्तदयैकसिन्दवे ॥***  
+(स्वप्रयत्नदिंद निन्नन्नु तिळियलु प्रयत्निसुववर) मनस्सु हागु वाक्किगॆ अतीतनाद निनगॆ नमस्कारगळु. (निन्न अनुग्रहदिंद निन्नन्नु तिळिदवरिगॆ) वाक् हागु मनस्सिनिंदलॆ अनंतवाद महदैश्वर्ययुक्तनाद निनगॆ नमस्कारगळु; दयॆय सागरनाद निनगॆ नमस्कारगळु.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 21 –** रक्षकुडैन भगवानुडि गॊप्पतनान्नि गुरिंचि आळवंदार्लु ध्यानिस्तुन्नारु. मरोला विवरिस्तू – इंतकु मुंदु लक्ष्यमु यॊक्क स्वभावान्नि विवरिंचिनट्टुगा, इक्कड लक्ष्य साधकुडि स्वभावान्नि विवरिस्तुन्नारु. मरॊक विवरण – इंतकु मुंदु रक्षकुडैन भगवानुडि स्वरूप विवरण इव्वबडिंदि, तरुवात शरणागति स्वरूपमु (शरणागति विधानमु) गुरिंचि क्रमंगा विवरिंचबडुचुन्नदि.
+
+नमो नमो वाज्ञ्मनसातिभूमये  
+नमो नमो वाज्ञ्मनसैकभूमये।  
+नमो नमोऽनंतमहाविभूतये  
+नमो नमोऽनंत दयैकसिंधवे ॥
+
+तम स्वप्रयत्नाल द्वारा निन्नु तॆलुसुकोवालनि प्रयत्निंचेवारि वाक् मनस्सुलकु गोचरं कानि नीकु ना नमस्कारमुलु, नमस्कारमुलु; नी अनुग्रहमुतो निन्नु तॆलुसुकुन्नवारि वाक् मनस्सुल अधीनुडवैन नीकु ना नमस्कारमुलु; अनंत ऐश्वर्यमु कलिगिन नीकु ना नमस्कारमुलु; कृपा समुद्रुडवैन नीकु ना नमस्कारमुलु.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

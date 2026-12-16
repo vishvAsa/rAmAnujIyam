@@ -36,6 +36,11 @@ Co-ordinate predication is the application of two terms to a single entity throu
 
 सामानाधिकरण्यं हि द्वयोः पदयोः प्रकारद्वयमुखेनैकार्थनिष्ठत्वम् । 
 </details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+कथं मुख्य-वृत्तत्वम् इत्य् अत्राह — सामानाधिकरण्यम् इति ।
+</details>
 </details>
 
 
@@ -69,5 +74,10 @@ On our view co-ordinate predication is given its straight and primary significan
 <details><summary>मूलम्</summary>
 
 तस्य चैतस्मिन् पक्षे मुख्यता ।  
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+ततः किम् ? [[इत्यलाह|इत्य् अत्राह]] — तस्य च इति ।
 </details>
 </details>

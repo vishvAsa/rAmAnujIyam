@@ -78,6 +78,13 @@ Those who posit that the material cause and the efficient cause are different en
 
 निमित्तोपादानयोस् तु भेदं वदन्तो वेदबाह्या एव स्युः-   
 </details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+[[केचिद वैदिकाः|केचिद् अवैदिकाः]] भगवत उपादानत्वं रुद्रस्य निमित्तत्वं च [[वदन्नि|वदन्ति]],  
+"उपादानं तु भगवान्, निमित्तं तु महेश्वरः" इति ।  
+तन् निराकरोति निमित्तोपादानयोः इति ।
+</details>
 </details>
 
 
@@ -125,6 +132,11 @@ All the aggregates of Shruti passages also would negate that position;
 <details><summary>मूलम्</summary>
 
 जन्माद्यस्य यतः  
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+सूत्र-श्रुति-विरोधाभ्यां [[वेदमुपपादयति|वेद-बाह्यत्वम् उपपादयति]] जन्मादि इति ।
 </details>
 </details>
 
@@ -275,6 +287,11 @@ such as, ‘Being alone, all this was in the beginning, one only, without a seco
 एकम् एवाद्वितीयम् 
 
 </details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+"[[देव|सद् एव]]" इत्य् उपादानत्वम् ।
+</details>
 </details>
 
 
@@ -297,6 +314,11 @@ such as, ‘Being alone, all this was in the beginning, one only, without a seco
 
 > तद् ऐक्षत  
 बहु स्यां प्रजायेयेति  
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+"अद्वितीयं ... तद् ऐक्षत" इत्यादिना तस्यैव निमित्तत्वम् ।
 </details>
 </details>
 
@@ -332,6 +354,12 @@ such as, ‘Being alone, all this was in the beginning, one only, without a seco
 यतो द्यावापृथिवी निष्टतक्षुः  
 > ब्रह्माध्यतिष्ठद् भुवनानि धारयन् 
 
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+"ब्रह्म स वृक्ष आसीत्" इत्य् उपादानता ।  
+"ब्रह्माध्यतिष्ठत्" इति तस्यैव निमित्तत्वम् ।
 </details>
 </details>
 
@@ -383,6 +411,12 @@ such as, ‘Being alone, all this was in the beginning, one only, without a seco
 तस्य नाम महद्यशः 
 
 </details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+"सर्वे निमेषाः" इति काल-विशिष्टस्य निमेषादीन् प्रत्य् उपादानत्वम् ।  
+"न तस्येशे" इति निमित्तत्वम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -413,6 +447,13 @@ such as, ‘Being alone, all this was in the beginning, one only, without a seco
 
 > सर्वस्य वशी सर्वस्येशानः  
 
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+"नेह नानास्ति" इत्य् उपादानत्वम्,  
+ब्रह्म-कार्यत्वेन [[अब्रह्मात्मकनिषेधात्|अब्रह्मात्मकत्व-निषेधात्]] ।  
+"सर्वस्य वशी" इति निमित्तत्वम् ।
 </details>
 </details>
 
@@ -482,5 +523,12 @@ Great fame is His", (6) There is nothing here of plurality (nana), (7) "He has e
 
 इत्यादिसर्वश्रुतिविरोधाच्च ।
 
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+"पुरुष एवेदं सर्वम्" इति निमित्तत्वम्, उपादानत्वं च ।  
+"उतामृतत्वस्येशानः" इति तस्यैव [[मुक्तिदम्|मुक्तिदत्वम्]] ।  
+"नान्यः" इति [[व्यतिरिक्तोपार्यानिषेधः|व्यतिरिक्तोपाय-निषेधः]] ॥
 </details>
 </details>

@@ -238,6 +238,110 @@ Sri Nathamuni is like a deep ocean of divine love ("agadha bhagavad bhakti sindh
 This is precisely what the Lord had said in the Srimad Bhagavad Gita (Chapter 12). The Lord had explained the path of knowledge and the path of devotion to the manifest and to the unmanifest. Arjuna has a doubt. He asks the Lord "Those devotees, whoever integrated, those who meditate on you and those again, who meditate on the Imperishable and Unmanifest - which of these have, greater knowledge of Yoga? The Lord replies "Those, who, ever integrated with Me and possessed of supreme faith, worship Me, focussing their minds on Me - these are considered by Me the highest among the Yogins".
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+In first SlOkam, as a person who sets out to praise some one, he will praise that person’s wealth, and since for a vaishNava, his real wealth is gyAnam (knowledge) and vairAgyam (detachment), ALavandhAr salutes nAthamunigaL‘s excellence in both of them. It is said in mudhal thiruvanthAdhi 43 “*thanamAya thAnE kai kUdum*” (wealth such as paramabhakthi etc will occur themselves), that for a vaishNava, bhakthi etc are the wealth.
+
+*namO’chinthyAdhbhudhAklishta gyAna vairAgyarASayE \|*  
+*nAthAya munayE’gAdhabhagavadh bhakthisindhavE \|\|*
+
+**Word by word meaning**
+
+achinthya – incomprehensible  
+adhbhutha – amazing  
+aklishta – easily attained (by the grace of bhagavAn)  
+gyAna – of the knowledge  
+vairAgya – of the detachment  
+rASayE – like a collection  
+munayE – one who meditates upon bhagavAn  
+agAdha bhagavadhbhakthi sindhavavE – ocean of deep devotion towards bhagavAn  
+nAthAya – to nAthamunigaL  
+nama: – I offer my salutations
+
+**Simple Translation**
+
+I offer my salutations to nAthamunigaL who is a collection of incomprehensible, amazing knowledge and detachment which were easily attained (by the grace of bhagavAn), who meditates upon bhagavAn and is an ocean of deep devotion towards bhagavAn.
+
+**vyAkyAnam (Commentary)**
+
+- *nama:* – ALavandhAr is saying “I am not for me; I am a servitor of periya mudhaliyAr (nAthamunigaL)” as said in “*ahamapi na mama \| bhagavatha EvAhamasmi* …” (nama: is said to be the bestower of the thinking “I am not for me; I am a servitor of bhagavAn”). As said in vishNu shadaksharI \[vishNu manthram\] “*namO vishNavE*“, ALavandhAr says “*namO nAthAya*” out of gratitude. This is common practice as seen in “*namO vishNavE*“, mahAbhAratham SAnthi parvam 344.45 “*nama ithyEva vAdhina:*” (The definition of the residents of SvEtha dhvIpa applies to the mukthAthmAs (liberated souls) as well. They are always performing anjali (joined palms out of reverence); they are blissful as a result of that; they constantly recite “*nama:*“), yajur AraNyakam 4 “*nama rushibhyO manthrakrudhabhya:*” (I salute the rishis who have realized the manthra), vishNu dharmam 90 “*thEshAmapi namO nama:*” (I salute those who salute yagya varAha bhagavAn). Since ISwaramunigaL (nAthamunigaL’s father) auspiciously named him SrIranganAthan, he came to be known as nAthan.
+
+With the desire to explain such nAthamunigaL’s nature, ALavandhAr proceeds further.
+
+- achinthya – implies that we cannot think that nAthamunigaL‘s knowledge etc are like some one else’s \[there is no comparable person to him\]; also, explains that even most knowledgeable person cannot estimate his qualities such as knowledge etc.
+- adhbutha – since previous *iyaththArAhithyam* (inability to measure/determine) is explained, here it explains that for one who understands his qualities within their ability, his knowledge etc are enjoyable \[amazing\].
+- aklishta – Unlike vyAsa et al who acquired their knowledge through self efforts, since his knowledge etc were acquired by the grace of bhagavAn as said in SrI bhagavath gIthA 10.10 “*dhadhAmi budhdhiyOgam tham*” (for those who are desirous to be with me always and worship me, I lovingly bestow the knowledge to reach me) and in thiruvAimozhi 1.1.1 “*mayarvaRa madhi nalam aruLinan*” (bhagavAn blessed me with faultless knowledge and devotion), there was no difficulty \[in acquiring them\].
+- gyAna – gyAnam (knowledge) is knowing about thathva thrayam – chith (sentient entities), [achith (insentient entities)](http://ponnadi.blogspot.in/2013/03/thathva-thrayam-achith-what-is-matter.html) and ISwara (God). That is, knowing that AthmA is exclusive servitor of ISwara, achith is to be given up and ISwara is the controller of both. gyAnam means knowing this aspect; It is explained that any knowledge other than on bhagavAn, only leads to disaster and is very lowly as said in SrIvishNu purANam 6.5.87 “*thath gyAnam agyAnamathO’nyadhuktham*” (That which leads to supreme lord is gyAnam; everything else is agyAnam (ignorance)) and SrIvishNu puraNam 1.19.41 “*vidhyAnyA SilpanaipuNam*” (that which leads to mukthi is gyAnam; everything else is as good as stitching sandals \[just a skill to get a task completed\]).
+- vairAgya – As a result of this distinguished knowledge, one would be desireless in anything other than bhagavath vishayam. periya thirumozhi 6.1 “*vENdEn manai vAzhkkaiyai*” (I don’t want the householder’s life).
+- rASayE – rASi means collection/group.
+- gyAna rASayE – vairAgya rASayE – While gyAna and vairAgya are mentioned in singular, why is there a mention of “*rASayE*” (collection)? Since bhagavAn’s svarUpa (nature) etc \[rUpa (forms), guNa (qualities) etc\] are many, the target of knolwedge is also many. As said in vihagESvara samhithai “*pitharam mAtharam …*” (Oh bhagavAn! I give up my father, mother, wife, children, relatives, friends, teachers, wealth etc with the traces and surrender unto your divine feet which measured the worlds), since there are many aspects to be given up – collection of vairAgyam is also applicable. It can also be said that all the knowledge and detachment of wise people are contained in nAthamunigaL’s knowledge and detachment. This can be seen in chAndhOgya upanishath 4.1.4 “*yath kinchith prajAs sAdhu kurvanthi yasthadhvEdha yathsa vEdha sa mayaithadhuktha ithi*” (whatever good deeds performed by anyone, they are found in raikva; whatever is known to raikva is what everyone else knows. Such raikva is spoken by me now) and in SrIbhAshyam 1.3.33 “*lOkE yathkinchith sAdhvanushtitham karma yachcha sarva chEthanagatham vigyAnam thadhubhayam yadhIyagyAnakarmAnthargatham sa raikva ithi Aha*” (All karma (good deeds) and gyAna (knowledge) of the world are seen in one person and that person is raikva).
+- munayE – As said in SrIvishNu purANam 1.17.39 “*na vivEdhAthmanO gAthram*” (That prahlAdha who was bitten by deadly snakes and having his mind focussed on krishNa, due to being situated in blissful meditation of bhagavAn, did not realise his body) and “*paSyannapi na dhrushtavAn*” (Not seeing while seeing), constantly meditating upon emperumAn who is to be meditated upon. periya thirumozhi 9.3.3 “*Edhu seydhAl maRakkEn mananE*” (What will make me forget you? \[I cannot forget you\]) and thiruvAimozhi 5.3.5 “*en nenjam avan enRE kidakkum*” (my heart is always attached to him). When he was meditating upon krishNa, even the king’s arrival did not disturb him.
+- agAdha bhagavath bhakthi sindhavE – While bhakthi is a tranformation of knowledge, it is separately highlighted to explain the abundance of that and the importance of that. bhakthi is anububhUshai (desire for affectionate engagement) as said in linga purANam uththara bhAgam “*snEhapUrvam anuidhyAnam bhakthi:*” (repeated friendly meditation is called bhakthi) and “*svAmini dhAsasya snEhamayI sthithi:*” (the state of friendship of a servitor towards his master). The term “bhagavAn” (bhagavath) indicates emperumAn’s form in paramapadham. He remains with all six qualities \[gyAna, bala, aiSwarya, vIrya, Sakthi, thEjas\] in perfection as said in “*vAsudhEvO’si pUrNa:*” (You remain complete with six qualities).
+- agAdha – akshObhya (unshakeable). Another meaning – cannot be measured; no one can be steady in it.
+- sindhavE – thiruvAimozhi 7.3.6 “*kAdhal kadalin migap peridhu*” (my love for you is greater than the ocean) and periya thirumozhi 4.9.3 “*Asai ennum kadal*” (the ocean of desire), while ISwara himself cannot be steady in it, he is immersed in it.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 1** – In first SlOkam, ALavandhAr salutes nAthamunigaL‘s excellence in the real wealth of gyAnam and vairAgyam.
+
+*namO’chinthyAdhbhudhAklishta gyAna vairAgyarASayE \|  
+nAthAya munayE’gAdhabhagavadh bhakthisindhavE \|\|*
+
+I offer my salutations to nAthamunigaL who is a collection of beyond-comprehension, amazing knowledge and detachment, which were easily attained (by the grace of bhagavAn), who meditates upon bhagavAn and is an ocean of deep devotion towards bhagavAn.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 1** –
+
+इस प्रथम श्लोक में श्री आळवन्दार् स्वामीजी, श्रीनाथमुनी स्वामीजी के ज्ञान और वैराग्य रूपी यथार्थ संपत्ति का वंदन करते है।
+
+*नमो’चिंत्याद्भुधाक्लिष्ट ज्ञान वैराग्यराश्ये ।*  
+*नाथाय मुनये’गाधभगवद् भक्तिसिंधवे ॥*
+
+मैं श्रीनाथमुनि स्वामीजी को नमस्कार करता हूं, जो बुद्धि से परे अद्भुत ज्ञान और वैराग्य का संग्रह हैं, वह ज्ञान आर वैराग्य उन्हें (भगवान की कृपा से) सरलता से प्राप्त है, वह जो भगवान का ध्यान करते हैं और भगवान के प्रति असीम भक्ति के सागर हैं।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् १** – मुदल् श्लोगत्तिल्, आळवन्दार् श्रीमन्नादमुऩिगळिऩ् उण्मैयाऩ सॆल्वमाऩ ञाऩम् मऱ्ऱुम् वैराक्यम् आगियवऱ्ऱिऩ् पॆरुमैयै वणङ्गुगिऱार्।
+
+*नमो’सिन्द्यात्पुदाक्लिष्ट ज्ञान वैराक्य राशये \|  
+नादाय मुनये’काद पगवत् पक्ति सिन्दवे \|\|*
+
+निऩैवुक्कु अप्पाऱ्पट्ट, उयर्न्द ञाऩम् मऱ्ऱुम् वैराक्यम् आगियवऱ्ऱिऩ् कूट्टत्तै ऎम्बॆरुमाऩिऩ् करुणैयाल् श्रीमन्नादमुऩिगळ् ऎळिदिल् अडैन्दार्। अवर् ऎप्पॊऴुदुम् पगवाऩैये त्याऩित्तिल् कॊण्डिरुप्पवर्। पगवत् पक्तिक् कडलाग इरुप्पवर्। इप्पडिप्पट्टवरै वणङ्गुगिऱेऩ्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक 1*** – मॊदल श्लोकदल्लि आळवंदार् यतार्थवाद धनवाद ज्ञान-वैराग्यगळल्लि नाथमुनिगळ उत्कर्षवन्नु नमस्करिसुत्तारॆ.  
+***नमोचिन्त्याद्भुदाक्लिष्ट ज्ञान वैराग्यराशये ।  
+नाथाय मुनयेगाधभगवद् भक्तिसिन्दवे ॥***
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 1** – ई मॊदटि श्लोकमुलो, असलु निधियैन ज्ञान वैराग्यमुल यंदु नाथमुनुलकुन्न समर्थतकि आळवंदार्लु नमस्करिस्तुन्नारु.
+
+*नमोऽचिंत्याध्भुताक्लिष्ट ज्ञानवैराग्यराशये।*  
+*नाथाय मुनयेऽगाध भगवद्भक्ति सिन्धवे॥*
+
+भगवद्भक्तिलो लोतैन सागरमु वंटिवारु, भगवदनुग्रहंतो मन ऊहकंदनि अद्भुत ज्ञानवैराग्यालु कलिगि, नित्यं भगवत् ध्यानंलो उंडे नाथमुनुलकु ना नमस्कारमुलु.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 नमोऽचिन्त्याद्भूताक्लिष्टज्ञानवैराग्यराशये ।  
@@ -312,6 +416,126 @@ In the previous sloka, Sri Alavandar had paid obeisance to Sri Nathamuni. Since 
 A doubt may arise as to the appropriateness of paying obeisance to the feet of the Acharya, both before and after obtaining liberation ("atra paratra chapi"). Should not the refuge, after obtaining the liberation, be with the Lord? The answer is two fold. Firstly, it is common to refer to those who have obtained liberation from this world as persons who have attained the feet of the Acharya. Secondly, the Bhagavathas are to be worshipped in preference to the Bhagavan.
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+Through the first SlOkam, the greatness of nAthamunigaL‘s knowledge etc relating to bhagavAn‘s parathvam (supremacy) was explained. In this SlOkam, the ultimate greatness of nAthamunigaL’s knowledge etc relating to bhagavAn’s avathArams is explained. Alternatively, it is explained “his knowledge etc (explained in previous SlOkam) instead of being curtailed in him, is flooding down to me (ALavandhAr)”.
+
+*thasmai namO madhujidhangri sarOja thathva  
+gyAnAnurAga mahimAthiSayAnthasImnE \|*  
+*nAthAya nAthamunayE’thra parathra chApi  
+nithyam yadhIya charaNau SaraNam madhIyam \|\|*
+
+**Word by word meaning**
+
+athra – in this world  
+parathra cha api – in the other world as well  
+nithyam – always  
+yadhIya charaNau – the divine feet of that SrIman nAthamunigaL  
+madhIyam SaraNam – my refuge  
+madhujith – emperumAn who killed madhu  
+angri sarOja – about the divine lotus feet of  
+thathva gyAna anurAga – true knowledge and devotion  
+mahimAthiSaya anthasImnE – being the pinnacle of greatness  
+nAthAya – one who is \[my\] lord  
+thasmai nAthamunayE – for that nAthamunigaL  
+nama: – salutations
+
+**Simple Translation**
+
+My salutations to SrIman nAthamunigaL whose divine feet are always my refuge in this world and the other world as well, who is the pinnacle of greatness of true knowledge and devotion at the divine lotus feet of emperumAn, who killed madhu, and one who is \[my\] lord.
+
+**vyAkyAnam (Commentary)**
+
+- *thasmai nama:* – ALavandhAr is saying “I am his servant, again and again” as said in SrIvishNu purANam 1.19.79 “*namasthasmai namasthasmai*” (prahlAdha says – I salute the great personality, I salute him) and in SrI bhagavath gIthA 11.39 “*namO namasthE’sthu sahasrakruthva:*” (I salute you thousand times).
+- *madhujith* – As he appeared as anirudhdha and destroyed \[demon named\] madhu, the first weed, it is saying that he will eliminate the hurdles to reach bhagavAn.
+- *angri* – \[attachment towards the “divine feet”\] Explaining that periya mudhaliyAr is captivated by such quality of bhagavAn as said in SrI rAmAyaNam sundhara kANdam kishkinthA kANdam 4.12 “*guNair dhAsyamupAgatha:*” (lakshmaNa – I am surrendered to SrI rAma’s qualities), and his ananyArha SEshathvam (exclusive servitorship towards bhagavAn).
+- *sarOja* – The enjoyability which cannot be given up, even if the \[eternal\] sambandham is not recognized, is explained. Lotus flower is a false comparison when it comes to the blossomed state, freshness, coolness, fragrance etc., \[of the divine feet of bhagavAn\].
+- *thathva gyAna* – true knowledge means knowing about his avathArams (incarnations) and ASritha pArathanthriyam (his subservience towards his devotees). He himself mercifully said in SrI bhagavath gIthA 4.9 “*janma karma cha mE dhivyam Evam yO vEththi thathvatha: \| thyakthvA dhEham punar janma nithi mAmEthi sO’rjuna \|\|*” (Oh arjuna! One who realises my divine birth and my divine activities truly, he does not take birth again \[in this material realm\]; he reaches me). purusha sUktham “*thasya dhIrA: parijAnanthi yOnim*” (Only the wise know his incarnations); SrI rAma also mercifuly said in SrI rAmAyaNam yudhdha kANdam 19.21 “*ahathvA rAvaNam sankyE* …” (I will not enter ayOdhyA without destroying rAvaNa along with his clan in the battle. I take this vow on my brothers) and SrI rAmAyaNam ayOdhyA kANdam 97.8 “*yadhvinA bharatham thvAm cha SathrugnanchApi mAnadha \| bhavEnmama sukham kinchith bhasmasAth kuruthAm SikI*” (Oh one who brings glories \[lakshmaNa\]! If there is any joy for me in the absence of bharatha, yourself and Sathrugna, let that joy be burnt into ashes). SrI rAmAyaNam AraNya kANdam 10.19 “*apyaham jIvitham jahyAm* …” (SrI rAma tells sIthA – I may abandon my own life, yourself along with lakshmaNa, but will never abandon my vow. Specifically, I will never abandon the vow given for brAhmaNas). SrI rAmAyaNam AraNya kaNdam 111.7 “*AthmAnam nAthivarthEthA*: …” (vaSishta says – Oh rAghava! By accepting bharatha’s request, you will remain without abandoning your nature of being subservient to your devotees).
+- *anurAga* – anurAga means unsatiated love without enjoying these aspects.
+- *mahimAthiSayAntha sImnE* – One who is the pinnacle of such great knowledge and love for bhagavAn. *mahimA – mahathva* (greatness). As explained in thaiththirIya upanishath “thE yE Satham” (100 times of such bliss), starting with the bliss of a human and reaching upto the bliss of ISwara, nAthmunigaL’s love towards bhagavAn has no limits.
+- *nAthAya* – my lord.
+- *nAtha munayE* – He is glorified as “Oh the lord of this dharSanam (school of philosophy)” by those who remain as said in thiruvAimozhi 2.7.6 “*madhusUdhanai anRi maRRilEn*” (we exist only for madhusUdhanan). One who has the thathva (knowledge) and hitham (means) firmly in his heart. “*thasmai nama:*” (I salute such nAthmunigaL).  
+  When asked by bhagavAn “if you are devoted to him out of gratitude, would you not need him for goals in this \[material\] world and in the other \[spiritual\] world?”, he says
+- *athra parathra chApi* – In this material realm and in paramapdham, the destination.
+- *nithyam* – nithyam is also explained as daily, as in nithya agnihOthram, which implies agnihOthram is performed at certain times of the day. Here nithyam means “always”.
+- *yadhIya charaNau* – the divine feet which transformed me into my current state \[of knowledge, devotion etc\].
+- *SaraNam* – both upAyam (means) and upEyam (goal).
+- *madhIyam* – periya mudhaliyAr‘s divine feet are both upAyam and upEyam for me. That is, since he instructed that bhagavAn is the upAyam when I was in the worldly state, since he mercifully nurtured devotion towards bhagavAn which instills firm faith, since he will make me enter the assembly of nithyasUris after reaching paramapadham, and since his being the goal like the nithyasUris, he himself is considered as my goal.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 2** – In this SlOkam, the ultimate greatness of nAthamunigaL’s knowledge etc relating to bhagavAn’s avathArams is explained. Alternatively, it explains “his knowledge etc (explained in previous SlOkam) instead of being curtailed in him, is flooding down to me (ALavandhAr)”.
+
+*thasmai namO madhujidhangri sarOja thathva  
+gyAnAnurAga mahimAthiSayAnthasImnE \|  
+nAthAya nAthamunayE’thra parathra chApi  
+nithyam yadhIya charaNau SaraNam madhIyam \|\|*
+
+My salutations to SrIman nAthamunigaL whose divine feet are always my refuge in this world and the other world as well, who is the pinnacle of greatness of true knowledge and devotion at the divine lotus feet of emperumAn, who killed madhu, and one who is \[my\] lord.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 2 –**
+
+इस श्लोक में, भगवान के अवतारों से संबंधित श्रीनाथमुनि स्वामीजी के ज्ञान आदि की परम महानता का वर्णन किया गया है। वैकल्पिक रूप से, यह समझातें हैं कि “उनका ज्ञान आदि (जो पिछले श्लोक में समझाया गया है) उसमें सीमित रहने के बजाय, मुझ (आळवन्दार्) तक बह रहा है”।
+
+*तस्मै नमो मधुजिधंग्री सरोज तत्व-  
+ज्ञानानुराग महिमातीशयांतसीम्ने ।*
+
+*नाथाय नाथमुनये’त्र परत्र चापि  
+नित्यं यदीय चरणौ शरणं मदीयम् ॥*
+
+मधु नामक राक्षस का वध करने वाले भगवान श्रीमन्नारायण के दिव्य चरणकमलों में श्रीमान् श्रीनाथमुनि स्वामीजी का सच्चा ज्ञान और सच्ची भक्ति थी। ऐसे श्रीमान नाथमुनि स्वामीजी के दिव्य चरण हमेशा इस दुनिया में और दूसरी दुनिया में भी मेरी शरण हैं। वे \[मेरे\] नाथ/ स्वामी हैं। मेरा ऐसे श्रीनाथमुनि स्वामीजी के श्रीचरणों में नमस्कार।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् २** – इदिल्, पगवत् अवदारङ्गळिल् श्रीमन् नादमुऩिगळुक्कु इरुन्द ञाऩम् आगियवऱ्ऱिऩ् मेलाऩ सिऱप्पु विळक्कप्पडुगिऱदु। अल्लदु, “(मुन्दैय श्लोगत्तिल् सॊल्लप्पट्ट) ञाऩम् मुदलियवै अवरिडमे तङ्गामल्, ऎऩ्ऩळवुम् पॆरुगि वरुगिऱदु” ऎऩ्ऱु आळवन्दार् अरुळिच्चॆय्गिऱार्।
+
+*तस्मै नमो मदुजिदङ्ग्रि सरोज तत्व  
+ज्ञानानुराग महिमादिशयान्दसीम्ने \|  
+नादाय नाद मुनये’त्र परत्र साबि  
+नित्यम् यदीय सरणौ शरणम् मदीयम् \|\|*
+
+मदु ऎऩ्ऩुम् असुरऩैक् कॊऩ्ऱ ऎम्बॆरुमाऩिऩ् तिरुवडिगळिल् सिऱन्द ञाऩम् मऱ्ऱुम् पक्तियिऩ् वडिवमाग विळङ्गुबवर् श्रीमन् नादमुऩिगळ्। अवरुडैय तिरुवडिगळे ऎऩक्कु इव्वुलगिलुम् परमबदत्तिलुम् पुगलाग इरुक्कुम्। अवरे ऎऩ् तलैवर्। इप्पडिप्पट्टवरै नाऩ् वणङ्गुगिऱेऩ्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक 2 –*** ई श्लोकदल्लि भगवदवतारद बग्गॆ नाथमुनिगळ ज्ञानद वैभवतमत्ववन्नु विवरिसल्पडुत्तिदॆ अथवा “(हिंदिन श्लोकदल्लि विवरिसल्पट्ट) अवर ज्ञानादिगळु अवरल्लि निल्लदल्लदॆ तम्मवरॆगु (आळवंदार्) बरुत्तिदॆ” ऎंब (अर्थवन्नु) विवरिसुत्तिदॆ.  
+तस्मै नमो मदुजिदङ्घ्रि सरोज तत्व  
+ज्ञानानुराग महिमातिशयान्तसीम्ने ।  
+नाथाय नाथमुनये***त्र परत्र चापि  
+नित्यम् यदीय चरणौ शरणम् मदीयम् ॥***  
+मधुवन्नु संहरिसिद ऎम्पॆरुमानिन पादकममलगळल्लि यथार्थ ज्ञान हागु भक्तिय महिमॆय माहात्म्यॆय अंतवादवराद श्रीमन्नाथमुनिगळ दिव्य चरणगळे ननगॆ ई लोकदल्लु हागु बेरियदाद (श्रीवैकुंठदल्लि) ननगॆ ऎंदिगू शरणु.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 2** – ई श्लोकमुलो, नाथमुनुलकु भगवद् अवतारमुलकु संबंधिंचिन उत्तम ज्ञानमु गुरिंचि विवरण इव्वबडिंदि. अलागे, “वारि ज्ञानमु वारितोने परिमितमु काकुंडा, पॊंगि ना (आळवंदार्ल) वरकु प्रसरिंचुन्नदि” अनि विवरिस्तुन्नारु.
+
+*तस्मै नमो मधुजिदंघ्रिसरोजतत्त्व*  
+*ज्ञानानुराग महिमातिशयांतसीम्ने।*  
+*नाथाय नाथमुनयेऽत्र परत्र चापि*  
+*नित्यं यदीय चरणौ शरणं मदीयं॥*
+
+मधुवनॆडि राक्षसुडिनि वधिंचिन भगवान् दिव्य पादपद्माल यंदु उत्तम ज्ञानभक्तुलकु पराकाष्ट अयिन नाथमुनुल दिव्य तिरुवडिये इह परलोकाललो कूडा नाकु आश्रयमु, नाकु स्वामियैन अटुवंटि श्रीमन्नाथमुनुलकु ना नमस्कारालु.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्मै नमो मधुजिदङ्घ्रिसरोजतत्त्वज्ञानानुरागमहिमातिशयान्तसीम्ने ।  
@@ -379,6 +603,125 @@ Obeisance again to Nathamuni, the best among those who know and who practise div
 Sri Alavandar is paying obeisance once again to the crown jewel among the sages ("yaminaam varaaya"). Why? Because, Sri Nathamuni, by his precepts ("Srisuktis) made Bhakti Yoga to shine in this world. These precepts are like the torrential flow of the ocean of divine love, a love which has no limits. A tank, which is full, has the sluice opened so that the bunds may not be breached by the rushing waters. This is called "parivaha". Thus, by calling the holy precepts as "bhakti parivaha", we are being reminded that if we do not imbibe this divine love and if we do not practise it, 2 8 Sri Yamunacharya's then this body which is compared to a tank will be breached (that is, destroyed).
 
 It is believed that the precepts of Nathamuni referred to here are (perhaps) what were recorded by Nathamuni in his great work "Nyaya Tattva" or the Yogarahasya which have become extinct today. (Please see the Introduction, wherein a reference has been made to the works of Sri Yamunacharya). In those days, the works must have been current and Yamuna has made a reference to them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+nammAzhwAr with madhurakavi AzhwAr and nAthamunigaL on either side
+
+**Introduction**
+
+Like a thirsty person’s thirst does not get quenched by drinking more and more water, ALavandhAr is saying “I am his servitor, again and again”. Since nAthamunigaL‘s gyAnam, bhakthi etc are centered on achyutha, who does not abandon his devotees, such gyAnam, bhakthi etc will not be curtailed in himself and will gush in as a flood into samsAram (material realm) which is not an apt place to enjoy bhagavAn \[as it facilitates material enjoyment only\] – such is the greatness of his gyAnam and bhakthi.
+
+*bhUyO namO’parimithAchyutha bhakthi thathva  
+gyAnAmruthAbdhi parivAha Subair vachOpi: \|*  
+*lOkE’vathIrNa paramArtha samagra bhakthi  
+yOgAya nAthamunayE yaminAm varAya \|\|*
+
+**Word by word meaning**
+
+aparimitha – unlimited  
+achyutha bhakthi – devotion towards bhagavAn  
+thathva gyAna – true knowledge  
+(these) amruthAbdhi – nectarean ocean  
+parivAha – overflowing  
+Subhai: vachOpi: – with auspicious words  
+lOkE – in this world  
+avathIrNa – one who has incarnated  
+paramArtha – being the ultimate benefit  
+samagra – being complete  
+bhakthi yOgAya – having bhakthi yOga  
+yaminAm varAya – best among the yOgis  
+nAthamunayE – to nAthamunigaL  
+bhUya nama: – again my salutations
+
+**Simple Translation**
+
+Again my salutations to nAthamunigaL who has incarnated in this world in the form of auspicious words overflowing from the ocean of unlimited devotion towards bhagavAn and true knowledge, who is the ultimate benefit, who is complete, who is having bhakthi yOga and is best among the yOgis.
+
+**vyAkyAnam (Commentary)**
+
+- *bhUyO nama:* – Again salutations; as said in SrI bhagavath gIthA 11.39 “namO namasthE’sthu sahasrakruthva:” (I salute you thousand times).
+- *aparimitha* – Unlimited as in the case of floods which reach everywhere.
+- *achyutha* – Without limitation in qualities such as niyanthruthva (controlling ability), svAmithva (lordship) etc; also explained as unchanging \[remaining the same in all circumstances\]; another explanation – never slipping from the state of existing for his devotees; as said in thiruvAimozhi 3.5.11 “*Arndha pugazh achchudhan*” (one who does not abandon his devotees, being complete in his qualities) and in thiruvAimozhi 3.6.8 “*naman thamarkkaru nanjinai achchudhan thannai*” (one who does not abandon his devotees, being poison to the servitors of yama) – emperumAn will not leave his devotees to themselves or at the disposal of others.
+- *bhakthi thathva gyAnAnruthAbdhi parivAha Subhair vachObhi:* – With the words of overflowing nectarean ocean of devotion and true knowledge. Since bhagavAn is the upAyam (means), gyAnam and bhakthi are part of enjoyable aspects and are unlimited. parivAha means the overflowing emotions in the form of words like water overflowing as flood. Subhair vachOpi – auspiciousness in the speech – as said in SrI rAmAyaNam kishkinthA kANdam 3.31 “avistharamasndhigdham” (the words that originate from the chest and throat of hanumAn, are in perfect meter, not too expansive, without any doubts and breaks and in proper pace).
+- *lOkE* – In the samsAram which is a high plateau for bhakthi (devotion) to occur. As said in thaiththirIya bhruguvalli 9 “*saishA bhArgavI vAruNi vidhyA \| paramE vyOman prathishtithA \|\|*” (this knowledge was explained by bhrugu to varuNa; it remains fixed in paramapadham), the bhakthi which is well established in paramapadham, is distributed in this material realm as said in thiruvAimozhi 7.5.1 “*nAnmuganAr peRRa nAttuLE naRpAlukkuyththanan*” (transformed the people of this world created by brahmA, to be situated in goodness).
+- *avathIrNa* – The incarnation of devotees is also similar to incarnation of bhagavAn, which are meant for real uplifting of others.
+- *paramArtha* – being the ultimate benefit.
+- *samagra* – being complete as said in thiruvAimozhi 10.10.10 “adhanil periya” (greater than everything).
+- *bhakthi yOgAya* – having bhakthi. Here bhakthi and thathva gyAna are indicated by the word bhakthi yOga since they go hand in hand.
+- *yaminAm varAya* – As said in thiruvAimozhi 3.8 “*mudiyAnE*” decad, being the leader of those who have their senses exclusively focussed on bhagavAn only; one who is pursued by those who are as said in mudhal thiruvanthAdhi 11 “*vAy avanai allAdhu vAzhththAdhu*” (My mouth/speech will not glorify anyone other than emperumAn).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 3 –** Like a thirsty person’s thirst does not get quenched by drinking more and more water, ALavandhAr is saying “I am his servitor, again and again”.
+
+*bhUyO namO’parimithAchyutha bhakthi thathva  
+gyAnAmruthAbdhi parivAha Subair vachOpi: \|  
+lOkE’vathIrNa paramArtha samagra bhakthi  
+yOgAya nAthamunayE yaminAm varAya \|\|*
+
+Again my salutations to nAthamunigaL who has incarnated in this world in the form of auspicious words overflowing from the ocean of unlimited devotion towards bhagavAn and true knowledge, who is the ultimate benefit, who is complete, who is having bhakthi yOga and is best among the yOgis.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 3 –**
+
+जैसे प्यासे की प्यास अधिक से अधिक पानी पीने से नहीं बुझती, वैसे ही श्रीआळवन्दार् कह रहे हैं कि “मैं उनका दास हूँ, बारंबार”।
+
+*भूयो नमो’परिमिथाच्युत भक्ति तत्त्व*  
+*नामृताबद्धि परिवाह शुभैर्वचोभि- ।*
+
+*लोके’वतीर्ण परमार्थ समग्र भक्ति-  
+योगाया नाथमुनये यमिनाम् वराय ॥*
+
+श्रीनाथमुनि स्वामीजी को फिर से मेरा नमस्कार, जिन्होंने भगवान के प्रति असीमित भक्ति और सच्चे ज्ञान के सागर से बहते हुए शुभ शब्दों के रूप में इस संसार में अवतार लिया है, जिनका अवतार हमारे लिए परम कृपा/उपकार है, जो पूर्ण हैं, जिनमें भक्ति योग है और जो योगियों में सबसे श्रेष्ठ हैं।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ३ –** तागम् उळ्ळ ऒरुवऩ् नीरै मेलुम् मेलुम् परुगियुम् तागम् तीरामल् इरुप्पदैप्पोले, आळवन्दार् “मीण्डुम् मीण्डुम् नाऩ् श्रीमन् नादमुऩिगळिऩ् तॊण्डऩ्” ऎऩ्ऱु अरुळिच्चॆय्गिऱार्।
+
+*पूयो नमो’परिमिदाच्युद पक्ति तत्व  
+ज्ञानाम्रुदाप्ति परिवाह शुबैर् वसोबि: \|  
+लोगे’वदीर्ण परमार्त्त समक्र पक्ति  
+योगाय नादमुनये यमिनाम् वराय \|\|*
+
+पगवाऩिडत्तिल् ऎल्लै इल्लाद पक्तिक् कडलिल् इरुन्दु पॆरुगिय मङ्गळगरमाऩ वार्त्तैगळ् मऱ्ऱुम् उण्मै ञाऩम् वन्दु पिऱन्ददैप् पोले इरुप्पवर् श्रीमन् नादमुऩिगळ्। अवरे सिऱन्द कुऱिक्कोळ्। अवर् पूर्त्तियैयुम् पक्तियोगत्तैयुमुडैयवर्। योगिगळिल् सिऱन्दवर्। अवरुक्कु मीण्डुम् ऎऩ् वणक्कङ्गळ्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक 3*** – दाहदिंड्गिरुववनु हॆच्चिन गात्रदल्लि नीरन्नु कुडियुत्तिद्दरू तीरदंतह दाहशण्तॆ आळवंदार्, “पुनःपुनः नानु अवर दासनु” ऎंदु हेळुतिद्दारॆ.  
+***भूयो नमोपरिमिताच्युत भक्ति तत्व  
+ज्ञानामृताब्दि परिवाह शुबैर् वचोपि- ।  
+लोकेवतीर्ण परमार्थ समग्र भक्ति  
+योगाय नाथमुनये यमिनाम् वराय ॥***  
+अपरिमितवाद भगवद्भक्तियु हागु तत्वज्ञानद सागरदिंद प्रवहसुत्तिरुव मंगळ श्रीसूक्तिगळ(वचनगळ) रूपदल्लि अवतरिसिदवरु, परमप्रप्यरु, पूर्णरु, भक्तियोगवन्नु होंदिरुववरु हागु योगिगळल्लि शेष्टराद नाथमुनिगळिगॆ पुनः नमस्करिसुत्तेनॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 3** – दप्पिकतो उन्न मनिषि दाहमु ऎन्नि नीळ्ळु त्रागिना तीरनट्टुगा, “नेनु ऎंत कालमैन वारि दासुडिने” अनि आळवंदार्लु तॆलुपुतुन्नारु.
+
+*भूयो नमोऽपरिमिताच्युत भक्तितत्व*  
+*ज्ञानामृताब्धि परिवाह शुभैर्वचोभिः ।*  
+*लोकेऽवतीर्ण परमार्थ समग्र भक्ति*  
+*योगाय नाथमुनये यमिनां वराय॥*
+
+भक्ति योग उपासकुलु, योगुललो उत्तमुलु, संपूर्णुलु, अत्युत्तम हितमुनॊसगुवारु, शुद्द सत्व भक्तिज्ञान सागरमु नुंडि पॊंगिन सत्यवचनालकु प्रतिरूपंगा ई भूमिपैन अवतरिंचिन नाथमुनुलकु मळ्ळी मळ्ळी ना नमस्कारमुलु.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -457,6 +800,128 @@ Obeisance to Sri Parasara, who wrote the gem among the Puranas, the Vishnu Puran
 In the earlier slokas, Alavandar had paid obeisance to Sri Nathamuni. Here he pays obeisance to Parasara who retold the Vishnu Purana. Among the 18 Maha puranas, it is a gem ("Purana Ratnam"). It states things with clarity and with lustre. The Tattvatraya-chit, achit and Isvara are explained in the Purana.
 
 Why does Sri Yamuna pay obeisance to Parasara? Parasara was the grandson of Vasishta. Due to the enmity between Vasishta and Vishvamitra, Vishvamitra arranged to see that all the one hundred sons of Vasishta were devoured by rakshasas. When Parasara came to know that his father had been killed by a rakshasa, he went about exterminating all the rakshasas. Vasishta interceded 9 and told his grandson that the rakshasas, in general, had not killed his father, that he was showing excessive wrath and that it was only the foolish who displayed their passions in this manner. He advised Parasara that anger eats into one's asceticism and that pious people should show asceticism. Parasara accepted the advice and Vasishta was gratified. At that time, Pulastya, father of the rakshasas arrived there and blessed Parasara that he would master all the branches of knowledge. Since Parasara had not killed all of his (Pulastya's) sons he conferred a boon. He said that he would be the author of the Purana and Samhitas. Thus, when Maitreya asked Parasara to tell him about the creation of the Universe, Parasara replied that he would completely retell the Purana, that the Universe had sprung from Vishnu, that the creation, maintenance, and destruction of the Universe is done by Vishnu, as Vishnu is the Universe. This is the reason why, Yamuna pays obeisance to Parasara.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+Not only the \[people of the\] world would pursue periya mudhaliyAr’s (nAthamunigaL) gyAnam (knowledge) etc; due to the approval of parASara rishi, who is a renowned vaidhika scholar of the principles put-forth by nAthamunigaL, the authenticity of these principles is explained. Both SrI parASara bhagavAn and nAthamunigaL have a similarity in their nature. parASara rishi’s attachment towards krishNa and his magnanimity \[of presenting these important principles, through SrIvishNu purANam\] towards the world, are found in nAthamunigaL too. Due to these reasons, ALavandhAr salutes SrI parASara bhagavAn.
+
+*thathvEna yaSchidhachIdhISwara thath svabhAva  
+bhOgApavarga thadhupAyagathIrudhAra: \|*  
+*sandharSayan niramimItha purANarathnam  
+thasmai namO munivarAya parASarAya \|\|*
+
+**Word by word meaning**
+
+udhAra: ya: – that magnanimous parASara  
+chith achith Iswara thath svabhAva bhOga apavarga thadhupAya gathi: – the [three entities](http://ponnadi.blogspot.com/p/thathva-thrayam.html) namely chith (sentient entities), [achith (insentient entities](http://ponnadi.blogspot.in/2013/03/thathva-thrayam-achith-what-is-matter.html)) and ISwara (God), their nature, the pleasures (of this material realm), mOksham (liberation), the means for pleasure and liberation, and the goal reached by the jIvAthmAs  
+thathvEna – as they are (truthfully)  
+sandharSayan – explaining clearly  
+purANa rathnam – SrIvishNu purANam, gem (best) among purANams  
+niramimItha – who mercifully gave  
+thasmai – such  
+munivarAya – best among rishis  
+parASarAya – for parASara  
+nama: – salutations
+
+**Simple Translation**
+
+My salutations to that magnanimous parASara rishi who is best among rishis, who mercifully gave SrIvishNu purANam, gem (best) among purANams which clearly explains the [three entities namely chith (sentient entities), achith (insentient entities) and ISwara (God)](http://ponnadi.blogspot.com/p/thathva-thrayam.html), their nature, the pleasures (of this material realm), mOksham (liberation), the means for pleasure and liberation, and the goal reached by the jIvAthmAs, as they are (truthfully).
+
+**vyAkyAnam (Commentary)**
+
+- *thathvEna* – Explaining the principles that are to be known, as they are.
+- *ya:* – highlighting the renowned nature of parASara rishi through the authentic sacred texts as in thaiththirIya AraNyaka 1.9 “*sa hOvAcha vyAsa: pArASarya:*” (Spoken by sage parASara’s son, illustrious vyAsa)
+- *chith* – gyAthA (knower). SrIvishNu purANam 2.13.71 “*AthmA SudhdhO’ksharaSSAnthO nirguNa: prakruthE: para: \| pravrudhyapachayau nAsya EkasyAkhilajandhushu \|\|*” (AthmA is free from blemishes such as karma; indestructible; devoid of hunger, thirst etc; free from three qualities of sathva, rajas and thamas; greater than matter; for the AthmA who remains the same in all creatures, there is neither expansion nor contraction). *nirguNa* means being free from \[mixed mode of\] sathva, rajas and thamas \[he is rather, Sudhdha sathva\];*EkasyAkhilajandhushu* means AthmA remaining the same while accepting bodies of dhEva (celestial), manushya (human), thiryak (animal) and sthAvara (plant). Spoken by bhagavAn himself in SrI bhagavath gIthA 5.19 “*nirdhOsham hi samam brahma*” (free from defect (of being related to worldly matters) and (due to that) AthmA which is equal, is known as brahma (AthmA)) and in SrI bhagavath gIthA 5.18 “*paNdithAs samadharSina:*” (The wise see equally).
+- *achith* – achEthana (matter – insentient entities). manthirka upanishath “*vikArajananIm agyAm*” (one that causes changes, devoid of knowledge). parASara too explains this in SrIvishNu purANam 1.2.20 and 1.2.21 “*thriguNam thajjagadhyOniranAdhiprabhavApyayam \| akshayyan …*” (imperishable; has sathva, rajas and thamas qualities; that which has no cause, birth and death, is the cause for the world).
+- *ISwara* – the controller of both chith and achith; SrIvishNu purANam 6.4.40 “*paramAthmA cha sarvEShmAdhAra: paramESwara: \| vishNunAmA sa vEdhEshu vEdhAnthEshu cha gIyathE \|\|*” (paramAthmA is the abode for everyone and is the controller for everyone. He is glorified as vishNu in vEdham and vEdhAntham). SrIvishNu purANam 1.2.10 and 1.2.12 “*para: parANAm parama: paramAthmAthmasamsthitha: \| rUpavarNAdhinirdhESaviSEshaNavivarjitha: \|\| sarvathrAsau samasthancha vasathyathrEthi vai yatha: \| thathassa vAsudhEvEthi vidhvadhbhi: paripatyathE \|\|*” (paramAthma who is greater than the greats, one who lacks anyone greater than him, one who is the abode for himself – is devoid of attributes such as (mundane) form, color etc, name. He is known by the scholars as vAsudhEva) and so on.
+- *thath svabhAva* – Their nature; SrIvishNu purANam 2.7.29 “*pradhAnancha pumAmSchaiva sarvabhUthAthmabhUthayA \| vishNuSakthyA mahAbudhdhE vruthau samSrayadharmiNau \|\|*” (Oh most intelligent! prakruthi and purusha who are together, all creatures are pervaded by the power of vishNu who is the soul \[of every entity\]” and so on.
+- *bhOga* – Sabdha (sound) etc \[sparSa (touch), rUpa (vision), rasa (taste), gandha (smell)\] which are enjoyed by all badhdha chEthana (bound souls) starting from the top-most brahmA to the lowest ant, based on their karma.
+- *apavarga* – mOksha (liberation). For the chEthanas who are frightened by seeing the defects such as insignificance and impermanence, of the worldly pleasures of Sabdha (sound) etc., there are two types of liberation – AthmaprApthi (self-realisation) where one is freed from all worldly sorrows and bhagavathprApthi (service to bhagavAn) which is full of exclusive bliss. This is explained by parASara in SrIvishNu purANam 1.6.38 “*yOginAmamrutham sthAnam svAthmasanthOshakAriNAm*” (eternal place for the yOgis who are inclined towards enjoying self only). SrIvishNu purANam 1.18.22 “*thadhasya thrividhasyApi dhu:khajAthasya … bhEshajam bhagavath prApthi:*” (Eternally engaged in blissful service of bhagavAn is the medicine for my three types of sorrows) and so on.
+- *thadhupAya gathI:* – the different means to attain worldly pleasure and liberation. nithya naimiththika karmAnushtAnam (performing all daily and specific/occasional routines which are ordained in SAsthram for each individual) is the means for worldly pleasure; performing karma gyAna yOga etc with their ancillary aspects is the means for AthmaprApthi (self enjoyment); bhakthi yOga along with karma yOga and gyAna yOga, and prapaththi (surrender) are the means for bhagavath prApthi.
+- *udhAra:* – Instead of expecting the samsAris (mundane people) to request him \[to give good advice\] or to get something in return \[for his advice\], looking only at their pathetic situation \[of suffering in this material realm\], favoured them \[with these principles\] like a cloud which cannot resist raining.
+- *sandharSayan* – without any doubts and defects, explaining them clearly.
+- *niramimItha* – He revealed the inaccessible meanings of vEdham in a short treatise as said in nAnmugan thiruvanthAdhi 1 “*anthAdhi mElittu aRiviththEn Azh poruLai*” (I revealed the deep knowledge \[of vEdham\] in this nAnmugan thiruvanthAdhi prabandham which is in anthAdhi style (last word of one pAsuram is part of the first word of the next pAsuram).
+- *purANa rathnam* – As said in narasimha purANam 3.33 “*sargaScha prathisargaScha vamSa manvantharANi cha \| vamSAnucharitham chaiva purANam pancha lakshaNam \|\|*” (A purANam is that which has the following crucial features – srushti (details about creation), praLayam (details about deluge), vamSam (the various heritages), manvantharam (details about manus) and vamSAnucharitham (the branches and various historical aspects)) – this SrIvishNu purANam is a grantham which matches such features fully. Also explained as per the literal meaning of purANam which is “purApi navam purANam” – one which is ancient, yet it looks new every time one looks at it; that is, the enjoyability of the grantham can never be destroyed.
+- *rathnam* – Four qualities are explained – revealing the principles clearly, being compact, being dependable while in danger and the bearers of the purANam are well recognized \[these qualities apply to both a precious gem and SrIvishNu purANam\].
+- *muniuvarAya* – being blessed by great sages like vaSishta, pulasthya et al and thus having their greatness; also explained as, being pursued/honoured by great sages.
+- *parASarAya* – para indicates others such as bAhya (those who reject vEdhas) and kudhrushti (those who accept vEdhas but misinterpret them); he tortured them with the arrows of authentic sacred texts and established the vaidhika system; also explained as, one who is victorious over rajas and thamas qualities by his control over senses.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 4** – ALavandhAr salutes SrI parASara bhagavAn due to his contribution in the form of SrIvishNu purANam.
+
+*thathvEna yaSchidhachIdhISwara thath svabhAva  
+bhOgApavarga thadhupAyagathIrudhAra: \|  
+sandharSayan niramimItha purANarathnam  
+thasmai namO munivarAya parASarAya \|\|*
+
+My salutations to that magnanimous parASara rishi who is the best among rishis, who mercifully gave SrIvishNu purANam, gem (best) among purANams which clearly explains the [three entities namely chith (sentient entities), achith (insentient entities) and ISwara (God)](http://ponnadi.blogspot.com/p/thathva-thrayam.html), their nature, the pleasures (of this material realm), mOksham (liberation), the means for pleasures in this material realm and liberation from this realm, and the goal reached by the jIvAthmAs, as they are (truthfully).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 4** –
+
+इस श्लोक में, श्रीआळवन्दार्, श्री पराशर भगवान को श्रीविष्णु पुराण के रूप में उनके योगदान के कारण प्रणाम करते हैं।
+
+*तत्वेन यश्चिदचिदीश्वर तत्स्वभाव-  
+भोगापवर्ग तधुपायगतीरुधार- ।*
+
+*संदर्शयन् निरमिमीत पुराणरत्नम  
+तस्मै नमो मुनिवराय पराशराय* ॥
+
+उन उदार श्रीपराशर ऋषि को मेरा नमस्कार, जो ऋषियों में सर्वश्रेष्ठ हैं और जिन्होंने स्पष्ट रूप से तीन तत्वों- चित्, अचित् और ईश्वर (तत्व त्रय) की व्याख्या, उन तत्वों के गुण, सुख (इस भौतिक क्षेत्र के), मोक्ष (मुक्ति), इस भौतिक जगत में सुख के साधन और इस क्षेत्र से मुक्ति के साधन, और जो लक्ष्य जीवात्माओं द्वारा प्राप्त किया जा सकता है इन सब विषयों का स्पष्टीकरण देनेवाला, पुराणों में मणि (सर्वोत्तम)- श्रीविष्णु पुराण हमें दयापूर्वक प्रदान किया।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ४** – श्रीविष्णु पुराणत्तै अळित्तु उबगारम् सॆय्द श्री परासर पगवाऩै आळवन्दार् वणङ्गुगिऱार्।
+
+*तत्वेन यश्सिदसिदीश्वर तत् स्वबाव  
+पोगाबवर्क्क तदुबाय कदीरुदार: \|  
+सन्दर्शयन् निरमिमीद पुराणरत्नम्  
+तस्मै नमो मुनिवराय पराशराय \|\|*
+
+रिषिगळिल् तलै सिऱन्दवराऩ, उदार कुणत्तै उडैयवराऩ परासर रिषिक्कु ऎऩ् वणक्कङ्गळ्। इवरे सित् (आत्माक्कळ्), असित् (असेदऩप् पॊरुट्कळ्), ईच्वरऩ्, इवर्गळुडैय तऩ्मैगळ्, इव्वुलग इऩ्बङ्गळ्, मोक्षम्, इव्वुलग इऩ्बम् मऱ्ऱुम् मोक्षम् आगियवऱ्ऱै अडैयुम् वऴि, आत्माक्कळाल् अडैयप्पडुम् कुऱिक्कोळ् आगियवऱ्ऱै उळ्ळबडि, पुराणङ्गळिल् रत्ऩमाऩ श्रीविष्णु पुराणत्तिल् अरुळिच्चॆय्दवर्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक 4*** – श्रीविष्णु पुराणवन्नु (कॊडुगॆयागि अनुग्रहिसिदरिंद) श्री पराशर भगवानन्नु नमस्करिसुत्तारॆ.  
+***तत्वेन यश्चिदचीदीश्वर तत् स्वभाव  
+भोगापवर्ग तदुपायगतीरुदारः ।  
+सन्दर्शयन् निरमिमीत पुराणरत्नम्  
+तस्मै नमो मुनिवराय पराशराय ॥***  
+विशदवागि (स्पष्टवागि) चित्(चेतन/ज्ञानवन्नु होंदिरुव द्रव्य), अचित्(अचेतन/ ज्ञान रहितवाद द्रव्य) हागु ईश्वरनन्नु (भगवान्), अवुगळ स्वरूपवन्नु(याथात्म्यवन्नु), (ऐहलोकिक) भोगगळन्नु, मोक्षवन्नु, ऐहलोकिक भोगगळिगॆ हागु मोक्षक्कॆ साधनॆगळन्नु जीवात्मनिंद प्राप्यवन्नु यथार्थवागि (सत्यवागि) विवरिसुवंतः पुराणगळल्लि रत्नवाद (उत्तमवादंतः) श्रीविष्णु पुराणवन्नु अनुग्रहिसिद उदारराद ऋषिश्रेष्टराद पराशर ऋषिगॆ नन्न नम्सकारगळु.
+
+श्रीः  
+श्रीमते रामानुजाय नमः
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 4** – विष्णु पुराणमु रूपंलो तनकि सहकारमंदिंचिन श्री पराशर भगवानुनिकि आळवंदार्लु नमस्करिस्तुन्नारु.
+
+*तत्त्वेन यश्चिदचिदीश्वर तत्स्वभाव*  
+*भोगापवर्ग तदुपायगतीरुदारः।*  
+*संदर्शयन् निरमिमीत पुराणरत्नं*  
+*तस्मै नमो मुनिवराय पराशराय॥*
+
+चित्(चेतनुलु), अचित्(अचेतनुलु), ईश्वर(भगवान्) गुरिंचि, वाटि रूपगुणाल गुरिंचि, सुख दुःखालु, मॊक्षमु, मॊक्ष साधनमुल गुरिंचि, जीवात्मलु साधिंचवलसिन लक्ष्यमु गुरिंचि विसृतमुगा विवरिंचे पुराणमुलन्निंटिलो मणि वंटिदैन श्रीविष्णुपुराणमुनु मनकंदिंचिन ऋषुललो उत्तमुडैन पराशर महर्षिकि ना वंदनालु.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -554,6 +1019,137 @@ As great as the Vishnu Puranam is the Tiruvaymozhi of Nammalvar-the adherents of
 There is also an interpretation, whereunder, the words "adyasya nah kulapateh" are interpreted as referring to the Lord. Since, the feet of the Lord rest on the sathari (Sri Sathagopa), the concluding words "anghri yugalam" refer to Sri Nammalvar. This may also be correct, as there is a reference to "vakula" flowers. Nammalvar is also called as "vakulabharanar".
 
 Sri Yamuna shows his great humility. It is not just obeisance he is offering. He uses the words "moordhna pranamami".--I offer my salutations by bowing my head. Any one who surrenders, with all his limbs, will undoubtedly reach God earlier.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr is falling at the divine feet of nammAzhwAr and surrenders unto him due to the following reasons:
+
+- This gyAnam (explained in previous SlOkam) instead of remaining available only for a select few and to make it available for everyone, he compiled dhrAvida brahma samhithA (thiruvAimozhi in divine thamizh), added fragrance with his devotion which was blessed by emperumAn himself as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhi nalam aruLinan*” (bhagavAn blessed me with faultless knowledge and devotion) with his enchanting compassion-dripping words which will even melt trees as said in thiruvAimozhi 6.5.9 “*marangaLum irangum vagai*“.
+- nAthamunigaL acquired this knowledge by the grace of nammAzhwAr‘s divine feet.
+- nammAzhwAr too is greatly attached to krishNa’s qualities like nAthamunigaL and SrI parASara bhagavAn. This can be understood by his own words in thiruvAimozhi 1.3.1 “*eththiRam*” (How is this possible that the supreme lord is in this form of a little boy?!), thiruvAimozhi 5.10.3 “*neyyuN vArthaiyuL annai kOl koLLa*” (as soon as mother yaSOdhA hears the butter-theft of krishNa, she will pick up the cane to punish him) and thiruvAimozhi 6.7.1 “*ellAm kaNNan*” (krishNa is everything for me).
+
+*mAthA pithA yuvathayas thanayA vibhUthi:  
+sarvam yadhEva niyamEna madhanvayAnAm \|*  
+*Adhyasya na: kulapathEr vaguLAbhirAmam  
+SrImath thadhangriyugaLam praNamAmi mUrdhnA \|\|*
+
+**Word by word meaning**
+
+math anvayAnAm – for my descendants  
+niyamEna – always  
+mAthA – mother  
+pithA – father  
+yuvathaya: – women (wives)  
+thanaya: – children  
+vibhUthi: – great wealth  
+sarvam – everything else (that is not mentioned here)  
+yath Eva – that AzhwAr’s divine feet  
+na: – for us  
+Adhyasya kulapathE: – leader and head of the clan, his  
+vakuLa abhirAmam – decorated with magizha flowers  
+SrImath – having SrIvaishNavaSrI (wealth of kainkaryam)  
+thath angriyugaLam – those two divine feet  
+mUrdhnA – with my head  
+praNamAmi – worship, bow down
+
+**Simple Translation**
+
+nammAzhwAr‘s divine feet are always mother, father, women \[spouse\], children, great wealth and everything else (that is not mentioned here) for \[me and\] my descendants. I worship and bow down with my head at the two divine feet of such AzhWAr, who is the leader and the head of our \[vaishNava\] clan, who is decorated with magizha flowers and is having SrIvaishNavaSrI (wealth of kainkaryam).
+
+**vyAkyAnam (Commentary)**
+
+- *mAthA* – praying by doing penance etc., for the pregnancy, bearing great pains for pregnancy, keeping the foetus in her womb for ten months, experiencing great suffering during delivery, taking care in the toddler stage with great patience, bearing the harsh words of the child once he/she grows up, without leaving him, always looking to fulfil the child’s desires – AzhwAr is like such a caring mother doing \[spiritual\] favours.
+- *pithA* – While the mother is the one who carried the child, it was the father who planted the seed in her to start with, and is the eternal well-wisher. AzhwAr is like such a father.
+- *yuvathaya:* – The damsels who are dear to him even more than the mother and father – like them AzhwAr is very pleasing to the heart.
+- *thanayA:* – The son who was given birth at the cost of her youth, the one who gives joy during his childhood, one who protects after maturing and the one who helps for the next life to facilitate avoiding the hell named “*puth*” (by doing virtuous rites etc). AzhwAr is like such a dear son.
+- *vibhUthi:* – As none of these is considered worthy when there is no wealth, AzhwAr is like the desirable wealth which makes everything worthy.
+- *sarvam* – Those other pleasure-giving aspects which are not mentioned here.
+- *yadhEva* – By the exclusivity in “Eva”, it is implied unlike AzhwAr who is focussed exclusively on emperumAn as said in thiruvAimozhi 5.1.8 “*sElEy kaNNiyar*” (fish-eyed damsels etc everything is emperumAn for me), ALavandhAr is exclusively focussed on AzhwAr \[even discarding emperumAn\].
+- *niyamEna* – Always. Even while going to emperumAn, it is only due to emperumAn being dear to AzhwAr and not due to any other reason.
+- *madhanvayAnAm* – For descendants by birth and knowledge as said in bhOja champu kishkinthA kANdam 10 “*vidhyayA janmanA vA*” (hanumAn who is a son of sUrya and vAyu by acquiring knowledge and birth respectively).
+- *Adhyasya* – being the first and foremost AchArya for vaidhika descendants (followers of vEdham).
+- *na: kulapathE:* – Like a woman would follow her husband’s clan, ALavandhAr is declaring AzhwAr to be the gOthra (heritage) and rishi (presiding sage of the family).
+- *vakuLAbhirAmam* – the divine feet which are decorated with the divine magizham flower. This explains the enjoyability of the divine feet due to its fragrance. It is differentiating them from the divine feet of emperumAn which has the fragrance of thiruththuzhAy (thuLasi) as said in thiruvAimozhi 4.2.2 “*nalladi mElaNi nARu thuzhAy*“.
+- *SrImath* – always together with SrIvaishNavaSrI (wealth of kainkaryam). Being close to bhagavAn is explained as wealth as in SrI rAmAyaNam yudhdha kANdam 16.17 “*anthariksha gathas SrImAn*” (SrI vibhIshaNAzhwAn, the most wealthy person who has started his airborne journey towards SrI rAma), vishNu dharmam 68th chapter “*sathu nAgavaraS SrImAn*” (that gajEndhrAzhwAn is endowed with wealth of kainkaryam) and SrI rAmAyaNam bAla kANdam 1.18.29 “*lakshmaNO lakshmI sampanna:*” (lakshmaNa who is endowed with kainkarya SrI). Also explained as ALavandhAr saying “nammAzhwAr who has the wealth which is the origin for my wealth”.
+- *thath angri yugaLam* – One can only say “that pair of divine feet” and cannot speak comprehensively about them.
+- *yugaLam* – having the beauty of being together.
+- *praNamAmi mUrdhnA* – On thinking about AzhwAr’s divine feet, he cannot simply say “nama:” (salutations) and stop with that; he immediately places his head on AzhwAr’s divine feet. With this, it is established that, for the mumukshus (those desiring for liberation), those who are the upakAraka (benefactors) are to be shown servitude to and to be praised. How can there be two lords for some one \[i.e., how can one declare bhagavAn (lord) and bhAgavatha (bhagavAn’s devotee) both as masters\]? As two masters are identifiedin mImAmsA, one for yAgam (sacrifice) and another for purOdASa (havis – offering), bhagavAn is the pradhAna SEshi (primary lord/master) and thadhIya (devotees) are dhvAra SEshi (masters/lords who open the doors to bhagavAn). Alternatively – bhagavAn is nirupAdhika SEshi (unconditional lord – he is naturally connected to every entity) and bhAgavatha SEshathvam (servitude towards bhAgavathas (devotees)) is sOpAdhika (conditional) due to the relationship of theirs with bhagavAn. He highlights these to indicate that the gyAnam, bhakthi etc which facilitate the commencement of his sthOthram, are wealth presented by his grandfather (ancestors).
+
+In the first three SlOkams, ALavandhAr explained periya mudhaliyAr’s (nAthamunigaL) predominant gyAnam (knowledge) and bhakthi (devotion); in the fourth SlOkam, he explained that such knowledge and devotion are in line with vEdham \[and vaidhikas\]; in the fifth SlOkam, he says that he got this knowledge \[and devotion\] by the grace of AzhwAr.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 5** – ALavandhAr is falling at the divine feet of nammAzhwAr and surrenders unto him.
+
+*mAthA pithA yuvathayas thanayA vibhUthi:  
+sarvam yadhEva niyamEna madhanvayAnAm \|  
+Adhyasya na: kulapathEr vaguLAbhirAmam  
+SrImath thadhangriyugaLam praNamAmi mUrdhnA \|\|*
+
+nammAzhwAr‘s divine feet are always mother, father, woman \[spouse\], children, great wealth and everything else (that is not mentioned here) for \[me and\] my descendants. I worship and bow down with my head at the two divine feet of such AzhWAr, who is the leader and the head of our \[vaishNava\] clan, who is decorated with magizha flowers and is having SrIvaishNavaSrI (wealth of kainkaryam).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 5** –
+
+श्रीआळवन्दार्, श्रीशठकोप स्वामीजी के दिव्य चरणों में प्रणाम करते है और शरणागति करते है।
+
+*माता पिता युवतयस्तनया विभूति-  
+सर्वं यदेव नियमेन मदन्वयानाम् ।*
+
+*आध्यस्य न- कुलपतेर्वकुलाभिरामं  
+श्रीमत् तदंघ्रियुगलम् प्रणमामि मुर्धना ॥*
+
+श्रीशठकोप स्वामीजी के दिव्य चरण हमेशा \[मेरे और\] मेरे वंशजों के लिए माता, पिता, स्त्री \[पति/पत्नी\], बच्चे, महान-धन और बाकी वह सब कुछ हैं, जो यहां वर्णित नहीं है। मैं ऐसे आळ्वार के दिव्य चरणों में शीष झुकाकर नमन करता हूं, जो हमारे \[वैष्णव\] वंश के अग्रणी और मुखिया हैं, जो मजीझा के फूलों से सुशोभित हैं और जिनके पास श्रीवैष्णवश्री (कैंकर्य का धन) है।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ५** – आळवन्दार् नम्माऴ्वार् तिरुवडिगळिल् विऴुन्दु अवरिडत्तिल् सरणडैगिऱार्।
+
+*मादा पिदा युवदयस् तनया विबूदि:  
+सर्वम् यदेव नियमेन मदन्वयानाम् \|  
+आत्यस्य न: कुलबदेर् वगुळाबिरामम्  
+श्रीमत् तदङ्रि युगळम् प्रणमामि मूर्त्ना \|\|*
+
+नम्माऴ्वारिऩ् तिरुवडिगळे ऎऩक्कुम् ऎऩ् कुलत्तवर्गळुक्कुम्, ताय्, तन्दै, मऩैवि, मक्कळ्, सिऱन्द सॆल्वम् मऱ्ऱुम् ऎल्लामागुम्। मगिऴ मालैयाल् अलङ्गरिक्कप्पट्टु इरुक्कुम्, कैङ्गर्यच् चॆल्वत्तै उडैयरायिरुक्कुम्, नम् वैष्णव कुलत्तुक्कुत् तलैवराऩ नम्माऴ्वारिऩ् इरण्डु तिरुवडिगळिल् ऎऩ् तलैयै वैत्तु वणङ्गुगिऱेऩ्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+**श्लोक-5** – आळवंदार् नम्माऴ्वारिन दिव्य पादगळिगॆ बिद्दु अवरल्लि शरणागुत्तारॆ.  
+***माता पिता युवतयस् तनया विभूतिः  
+सर्वम् यदेव नियमेन मदन्वयानाम् ।  
+आद्यस्य नः कुलपतेर् वगुळाभिरामम्  
+श्रीमत् तदङ्घ्रियुगळम् प्रणमामि मूर्द्ना ॥***  
+तायि ,तंदॆ , युवति(पत्नि) पुत्र, संपत्तु हागु (उल्लिखितवल्लद) मत्तॆल्लवु (ननगू) नन्न संततिगू नम्माऴ्वारिन दिव्य पादगळे. नम्म (श्रीवैष्णव) कुलद नाथरु श्रीवैष्णवश्री(कैंकर्यश्री)युक्तरु वकुळपुष्पगळिंद अलंकृतराद आऴ्वारिन दिव्यपादगळिगॆ शिरसा नमस्करिसुत्तेनॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+**श्लोकमु 5** – नम्माळ्वार्ल दिव्य पादालयंदु आळवंदार्लु शरणागति चेयुचुन्नारु.
+
+*माता पिता युवतयस्तनया विभूतिः*  
+*सर्वं यदेव नियमेन मदन्वयानाम्।*  
+*आद्यस्य नः कुलपतेर्वकुळाभिरामं*  
+*श्रीमत्तदंघ्रि युगळं प्रणमामि मूर्ध्ना ॥*
+
+नम्माळ्वार्ल दिव्य पादालु ना वंशस्थुलकु नित्यं तल्लि तंड्रुल वंटिवि. ऎल्लकालमुललो स्त्री (भार्य) संतान संपद वंटिवनि इक्कड प्रस्ताविस्तुन्नारु. श्रीवैष्णवश्रीतो (कैंकर्य संपद), वकुळ पुष्पालंकरणतो उन्नटुवंटि श्रीवैष्णव कुलाधिपति अयिन आळ्वारुनि ना शिरस्सु वंचि नमस्करिस्तुन्नानु.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

@@ -21,6 +21,24 @@ title = "४ शान्तानन्त-महा-विभूति"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Your connection with the Lord in all His Forms is spoken here. His magnificent Form in parama padham, or something which is more alluring and pleasing to you than that, or Whichever He assumes for your Pleasure as leelA (play) all these Forms are embraced by you with great pleasure and in full measure. Thus pirAtti‘s connect with Him in all His positions are stated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+भगवान के अनेक रूपों में उनकेसाथ आपके सारे संबंधकी यहाँ प्रस्तावना हैं। परमपद में उनकी शोभायमान रूप या उससे भी अधिक सुंदर तथा आपकी इच्छानुसार कोई रूप या आपके आनंद के प्रति भगवान जो भी रूप अपनाए उनकी लीला मान वे सारी आप आनंद से स्वीकार करती हैं। इस प्रकार भगवान से पिराट्टि के सारे संबंध स्थापित किये जाते हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+पगवाऩुडैय ऎल्ला वगैयाऩ उरुवङ्गळिलुम् उऩ् सम्बन्दम् उण्डॆऩ्बदु इदिल् पेसप्पडुगिऱदु। अमैदियोडु मुडिविल्लाद मगाविबूदि ऎऩ्ऩुम् परमबदत्तिल् श्री महाविष्णुवुक्कुत् तिरुमेऩियाग उळ्ळ ऎन्द उरुवमो अदैविड मिगवुम् पिरियमाऩ उरुवम् ऎदुवो, ऎदु आच्चर्यमाऩदो सुगत्तुक्केऱ्ऱवाऱु अव्वप्पोदु ऎडुक्कप्पट्ट लीलैयाग ऎडुक्किऩ्ऱ वेऱु पल उरुवङ्गळो अन्द ऎल्ला उरुवङ्गळुम् तऩदु तगुन्द उरुवङ्गळुडऩ् पॆरुमैयुडऩुम् अऴुन्दि आलिङ्गऩम् सॆय्यप्पट्टवैये। इदऩाल् पगवाऩुडैय ऎल्ला निलैगळिलुम् पिराट्टियिऩ् सेर्त्ति सॊल्लप्पट्टदु।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 शान्तानन्तमहाविभूति परमं यद्ब्रह्म रूपं हरेर्मूर्तं ब्रह्म ततोऽपि तत्प्रियतरं रूपं यदत्यद्भतम् ।  
