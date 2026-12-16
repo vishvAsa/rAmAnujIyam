@@ -26,3 +26,7 @@ Source: [आङ्ग्लिकेन](https://archive.org/details/prapannapar
 </details>
 
 प्रपन्नपारिजातः  
+
+> **TODO: Pending details** — paid-LLM proofreading pending for:
+> - `hi_sImA-mishrA_adhyayana.md` — paid/human Hindi+Sanskrit proofread + headings pending; see file top.
+> Remove when the pending pass is completed; details in each file.

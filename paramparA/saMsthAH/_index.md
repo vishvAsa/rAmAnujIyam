@@ -24,3 +24,7 @@ Vishvakshema Trust, founded by Sri. U. Ve. N. Viraraghavacharya Swami, was estab
 Vainavan Kural, a monthly bilingual magazine was established in the year २००८ with the objective of preserving and propagating the spiritual wisdom of SriVaishnava school of thought as propounded by the Azhwars and Acharyas, echoing the core Vedic philosophy. Steered by seasoned journalists Sri. Rangarajan and Sri. Kalyanaraman, the magazine has become a common household name in the religious magazine world within a short span of time through its impressive articles by renowned and authentic scholars, printing and paper quality and its interactive approach with the readers. Through the Tamil and English editions, the magazine intends to guide and inspire today’s younger generation in leading a spiritually enriching life. 
 
 For more details mail to vainavankural  @  yahoo.com
+
+> **TODO: Pending details** — paid-LLM proofreading pending for:
+> - `udyAna-patrikA_1961-62.md` — paid Sanskrit proofread, hyphenation, and article headings pending; see file top.
+> Remove when the pending pass is completed; details in each file.
